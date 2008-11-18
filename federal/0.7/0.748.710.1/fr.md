@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Convention du 14 septembre 1963 relative aux infractions et à certains autres actes survenant à bord des aéronefs"
 lang: "fr"
-version: "2005-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20050914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20050914-fr-pdf-a.pdf"
+version: "2008-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20081119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20081119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 9 octobre 19701
 Instrument de ratification déposé par la Suisse le 21 décembre 1970
 Entrée en vigueur pour la Suisse le 21 mars 1971
 
-(Etat le 15 novembre 2005)
+(Etat le 15 janvier 2009)
 
 Les Etats Parties à la présente Convention sont convenus des dispositions suivantes:
 
@@ -413,7 +413,7 @@ ou d’une institution spécialisée.
 
 Aviation
 
-Champ d’application le 14 septembre 2005
+Champ d’application le 15 janvier 20094
 Etats parties
 
 Ratification
@@ -421,11 +421,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Afghanistan
 Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Andorre*
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -456,106 +459,81 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine*
-Hong Kong* a
-Macao* b
-Chypre
-Colombie
-Comores
 
 15 avril
-26 mai
-1er décembre
-12 octobre
-16 décembre
-24 février
-19 juillet
-21 novembre
-23 juillet
-23 juin
-22 juin
-7 février
-5 février
-15 mai
-9 février
-25 juillet
-4 avril
-3 février
-6 août
-19 mai
-30 mars
-25 janvier
-5 juillet
-7 mars
-16 janvier
-14 janvier
-23 mai
-28 septembre
-6 juin
-14 juillet
-22 octobre
-24 mars
-7 novembre
-4 octobre
-24 janvier
-14 novembre
-5 juin
-6 décembre
-31 mai
-6 juillet
-23 mai
-
-10
-
-Entrée en vigueur
-
 1977 A
+26 mai
 1972 A
-1997 A
+1er décembre 1997 A
+12 octobre
 1995 A
-1969
+16 décembre 1969
+17 mai
+2006 A
+24 février
 1998 A
+19 juillet
 1985 A
-1969
+21 novembre 1969
+23 juillet
 1971 A
+23 juin
 2003 A
+22 juin
 1970 A
+7 février
 1974 A
+5 février
 2004 A
+15 mai
 1975 S
+9 février
 1984 A
+25 juillet
 1978 A
+4 avril
 1972
+3 février
 1988 A
+6 août
 1970
+19 mai
 1998 A
+30 mars
 2004 A
+25 janvier
 1989 A
+5 juillet
 1979 A
+7 mars
 1995 S
+16 janvier
 1979 A
+14 janvier
 1970
+23 mai
 1986 A
-1989 A
+28 septembre 1989 A
+6 juin
 1969
+14 juillet
 1971 A
+22 octobre
 1996 A
+24 mars
 1988 A
-1969
+7 novembre 1969
+4 octobre
 1989 A
+24 janvier
 1974 A
-1978 A
-1997
-1999
-1972 A
-1973
-1991 A
 
 14 juillet
 24 août
 1er mars
 10 janvier
 16 mars
+15 août
 25 mai
 17 octobre
 19 février
@@ -586,18 +564,17 @@ Entrée en vigueur
 5 février
 2 janvier
 24 avril
-12 février
-1er juillet
-20 décembre
-29 août
-4 octobre
-21 août
+
+4
+
+10
 
 1977
 1972
 1998
 1996
 1970
+2006
 1998
 1985
 1970
@@ -628,12 +605,9 @@ Entrée en vigueur
 1970
 1990
 1974
-1979
-1997
-1999
-1972
-1973
-1991
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Infractions et certains autres actes survenant à bord des aéronefs- Conv.
 
@@ -644,12 +618,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chine
+Hong Kong* a
+Macao* b
+Chypre
+Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Nord) *
+Corée (Nord)*
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 Cuba*
 Danemark
@@ -673,6 +653,7 @@ Grèce
 Grenade
 Guatemala*
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
 Haïti
@@ -681,14 +662,13 @@ Hongrie
 Iles Cook
 Iles Marshall
 Inde*
-Indonésie*
-Iran
-Iraq
-Irlande
-Islande
-Israël
-Italie
 
+14 novembre
+5 juin
+6 décembre
+31 mai
+6 juillet
+23 mai
 13 novembre
 20 juillet
 9 mai
@@ -718,6 +698,7 @@ Italie
 28 août
 17 novembre
 18 janvier
+17 octobre
 27 février
 20 décembre
 26 avril
@@ -726,18 +707,17 @@ Italie
 12 avril
 15 mai
 22 juillet
-7 septembre
-28 juin
-15 mai
-14 novembre
-16 mars
-19 septembre
-18 octobre
 
 0.748.710.1
 
 Entrée en vigueur
 
+1978
+1997
+1999
+1972 A
+1973
+1991 A
 1978
 1977 A
 1983 A
@@ -767,6 +747,7 @@ Entrée en vigueur
 1978 A
 1970
 1994 A
+2008 A
 1991 A
 1972 A
 1984 A
@@ -775,103 +756,86 @@ Entrée en vigueur
 2005 A
 1989 A
 1975 A
-1976
-1976 A
-1974 A
-1975
-1970 A
-1969
-1968
 
-11 février
-18 octobre
-7 août
-20 mai
-22 janvier
-1er septembre
-8 octobre
-13 mai
-4 décembre
-8 septembre
-13 mai
-13 mai
-15 juillet
-3 mars
-30 décembre
-31 mars
-4 décembre
-25 juin
-10 octobre
-1er juillet
-10 décembre
-14 avril
-4 avril
-14 septembre
-2 avril
-29 août
-26 novembre
-15 février
-18 avril
-28 mai
-19 mars
-25 juillet
-7 juillet
-3 mars
-11 juillet
-13 août
-20 octobre
-6 décembre
-29 septembre
-13 août
 12 février
-14 juin
-18 décembre
-4 décembre
-
 1979
+1er juillet
+1997
+20 décembre 1999
+29 août
+1972
+4 octobre
+1973
+21 août
+1991
+11 février
+1979
+18 octobre
 1977
+7 août
 1983
+20 mai
 1971
+22 janvier
 1973
-1970
+1er septembre 1970
+8 octobre
 1991
+13 mai
 2001
-1969
-1992
+4 décembre 1969
+8 septembre 1992
+13 mai
 1975
+13 mai
 1980
+15 juillet
 1981
+3 mars
 1970
-1969
+30 décembre 1969
+31 mars
 1994
-1969
+4 décembre 1969
+25 juin
 1979
+10 octobre
 1970
+1er juillet
 1971
+10 décembre 1970
+14 avril
 1970
-1970
+4 avril
 1979
-1994
+14 septembre 1994
+2 avril
 1974
+29 août
 1971
-1978
+26 novembre 1978
+15 février
 1971
+18 avril
 1994
+15 janvier
+2009
+28 mai
 1991
+19 mars
 1973
+25 juillet
 1984
+7 juillet
 1987
+3 mars
 1971
+11 juillet
 2005
+13 août
 1989
+20 octobre
 1975
-1976
-1976
-1974
-1976
-1970
-1969
-1969
 11
 
 0.748.710.1
@@ -885,6 +849,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Indonésie*
+Iran
+Iraq
+Irlande
+Islande
+Israël
+Italie
 Jamaïque
 Japon
 Jordanie
@@ -915,21 +886,21 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique*
 Myanmar
+Namibie
 Nauru
 Népal
 Nicaragua
-Niger
-Nigéria
-Norvège
-Nouvelle-Zélande
-Oman*
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
 
+7 septembre
+28 juin
+15 mai
+14 novembre
+16 mars
+19 septembre
+18 octobre
 16 septembre
 26 mai
 3 mai
@@ -960,25 +931,25 @@ Palaos
 20 juin
 2 juin
 24 juillet
+20 décembre
 6 janvier
 23 mai
+19 décembre
 17 mai
 15 janvier
 24 août
-27 juin
-7 avril
-17 janvier
-12 février
-9 février
-25 juin
-31 juillet
-11 septembre
-12 octobre
 
 12
 
 Entrée en vigueur
 
+1976
+1976 A
+1974 A
+1975
+1970 A
+1969
+1968
 1983 A
 1970
 1973 A
@@ -1009,21 +980,21 @@ Entrée en vigueur
 1997 A
 1983 A
 1990 A
+2007 S
 2003 A
 1996 A
+2005 A
 1984 A
 1979 A
 1973 A
-1969
-1970
-1967
-1974 A
-1977 A
-1982 A
-1995 A
-1973
-1995 A
 
+6 décembre
+29 septembre
+13 août
+12 février
+14 juin
+18 décembre
+4 décembre
 15 décembre
 24 août
 1er août
@@ -1054,21 +1025,21 @@ Entrée en vigueur
 18 septembre
 31 août
 22 octobre
+3 juin
 6 avril
 21 août
+19 mars
 15 août
 15 avril
 22 novembre
-4 décembre
-6 juillet
-4 décembre
-13 mai
-10 mai
-23 septembre
-29 octobre
-10 décembre
-10 janvier
 
+1976
+1976
+1974
+1976
+1970
+1969
+1969
 1983
 1970
 1973
@@ -1099,20 +1070,13 @@ Entrée en vigueur
 1997
 1983
 1990
+2006
 2003
 1996
+2006
 1984
 1979
 1973
-1969
-1970
-1969
-1974
-1977
-1982
-1995
-1973
-1996
 
 Infractions et certains autres actes survenant à bord des aéronefs- Conv.
 
@@ -1123,230 +1087,206 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande*
+Oman*
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
 Panama
-16 novembre
 Papouasie-Nouvelle-Guinée*
-6 novembre
 Paraguay
-9 août
 Pays-Bas*
-14 novembre
 Antilles néerlandaises
-Aruba
-30 décembre
 Pérou*
-12 mai
 Philippines
-26 novembre
 Pologne
-19 mars
 Portugal
-25 novembre
 Qatar
-6 août
 République centrafricaine
-11 juin
 République dominicaine
-3 décembre
 République tchèque
-25 mars
 Roumanie*
-15 février
 Royaume-Uni*
-29 novembre
 Anguilla
-1er décembre
 Russie*
-3 février
 Rwanda
-17 mai
 Sainte-Lucie
-31 octobre
-Saint-Vincent-et-les Grenadines18 novembre
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-23 mars
 Samoa
-9 juillet
+Sao Tomé-et-Principe
 Sénégal
-9 mars
-Serbie-et-Monténégro
-6 septembre
+Serbie
 Seychelles
-4 janvier
 Sierra Leone
-9 novembre
 Singapour
-1er mars
 Slovaquie
-20 mars
 Slovénie
-18 décembre
 Soudan
-25 mai
 Sri Lanka
-30 mai
 Suède
-17 janvier
 Suisse
-21 décembre
 Suriname
-10 septembre
-Swaziland
-15 novembre
-Syrie*
-31 juillet
-Tadjikistan
-20 mars
-Tanzanie
-12 août
-Tchad
-30 juin
-Thaïlande
-6 mars
-Togo
-26 juillet
-Tonga
-13 février
-Trinité-et-Tobago
+
+27 juin
+7 avril
+17 janvier
+12 février
 9 février
+25 juin
+31 juillet
+11 septembre
+12 octobre
+16 novembre
+6 novembre
+9 août
+14 novembre
 
 0.748.710.1
 
 Entrée en vigueur
 
+1969
+1970
+1967
+1974 A
+1977 A
+1982 A
+1995 A
+1973
+1995 A
 1970
 1975 S
 1971 A
 1969
-1985
+
+12 mai
 1978 A
-1965
+26 novembre 1965
+19 mars
 1971 A
-1964
+25 novembre 1964
+6 août
 1981 A
+11 juin
 1991 A
-1970 A
+3 décembre 1970 A
+25 mars
 1993 S
+15 février
 1974 A
-1968
-1982
+29 novembre 1968
+1er décembre 1982
+3 février
 1988 A
+17 mai
 1971 A
+31 octobre
 1983 A
-1991 A
+18 novembre 1991 A
+23 mars
 1982 S
+9 juillet
 1998 A
+4 mai
+2006 A
+9 mars
 1972
-2001 S
+6 septembre 2001 S
+4 janvier
 1979 A
-1970 A
+9 novembre 1970 A
+1er mars
 1971 A
+20 mars
 1995 S
-1992 S
+18 décembre 1992 S
+25 mai
 2000 A
-1978 A
-1967
-1970
-1979 S
-1999 A
-1980 A
-1996 A
-1983 A
-1970 A
-1972 A
-1971 A
-2002 A
-1972 A
-
-14 février
-16 septembre
-7 novembre
-12 février
-2 septembre
-1er janvier
-10 août
-4 décembre
-17 juin
-4 décembre
-5 décembre
-9 septembre
-3 mars
-1er janvier
-16 mai
-4 décembre
-1er décembre
-3 mai
-15 août
-29 janvier
-16 février
-7 juillet
-7 octobre
-7 juin
-27 avril
-4 avril
-7 février
 30 mai
-1er janvier
-25 juin
-23 août
-28 août
-4 décembre
-21 mars
-25 novembre
-13 février
-29 octobre
-18 juin
-10 novembre
-28 septembre
-4 juin
-24 octobre
-14 mai
-9 mai
+1978 A
+17 janvier
+1967
+21 décembre 1970
+10 septembre 1979 S
 
-1971
-1975
-1971
+4 décembre 1969
+6 juillet
 1970
+4 décembre 1969
+13 mai
 1974
-1986
-1978
-1969
-1971
-1969
-1981
-1991
-1971
-1993
-1974
-1969
-1982
-1988
-1971
-1984
-1992
-1978
-1998
-1972
-1992
-1979
-1971
-1971
-1993
-1991
-2000
-1978
-1969
-1971
-1975
-2000
-1980
+10 mai
+1977
+23 septembre 1982
+29 octobre
+1995
+10 décembre 1973
+10 janvier
 1996
-1983
-1970
-1972
+14 février
 1971
-2002
+16 septembre 1975
+7 novembre 1971
+12 février
+1970
+2 septembre 1974
+10 août
+1978
+4 décembre 1969
+17 juin
+1971
+4 décembre 1969
+5 décembre 1981
+9 septembre 1991
+3 mars
+1971
+1er janvier
+1993
+16 mai
+1974
+4 décembre 1969
+1er décembre 1982
+3 mai
+1988
+15 août
+1971
+29 janvier
+1984
+16 février
+1992
+7 juillet
+1978
+7 octobre
+1998
+2 août
+2006
+7 juin
 1972
+27 avril
+1992
+4 avril
+1979
+7 février
+1971
+30 mai
+1971
+1er janvier
+1993
+25 juin
+1991
+23 août
+2000
+28 août
+1978
+4 décembre 1969
+21 mars
+1971
+25 novembre 1975
 13
 
 0.748.710.1
@@ -1360,6 +1300,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Swaziland
+Syrie*
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
@@ -1372,6 +1321,15 @@ Yémen
 Zambie
 Zimbabwe
 
+15 novembre
+31 juillet
+20 mars
+12 août
+30 juin
+6 mars
+26 juillet
+13 février
+9 février
 25 février
 30 juin
 17 décembre
@@ -1394,6 +1352,15 @@ b
 
 Entrée en vigueur
 
+1999 A
+1980 A
+1996 A
+1983 A
+1970 A
+1972 A
+1971 A
+2002 A
+1972 A
 1975 A
 1999 A
 1975 A
@@ -1406,6 +1373,15 @@ Entrée en vigueur
 1971 A
 1989 A
 
+13 février
+29 octobre
+18 juin
+10 novembre
+28 septembre
+4 juin
+24 octobre
+14 mai
+9 mai
 26 mai
 28 septembre
 16 mars
@@ -1418,6 +1394,15 @@ Entrée en vigueur
 13 décembre
 6 juin
 
+2000
+1980
+1996
+1983
+1970
+1972
+1971
+2002
+1972
 1975
 1999
 1976
@@ -1437,11 +1422,11 @@ internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm
 obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
-(RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du
-5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du
-1er juillet 1997.
-Du 7 juillet 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+(RAS) de la République populaire de Chine. En vertu de la déclaration chinoise
+du 5 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir
+du 1er juillet 1997.
+Du 7 juillet 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base
+d'une déclaration d'extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 6 déc. 1999, la convention est également applicable
-à la RAS Macao à partir du 20 déc. 1999.
+En vertu de la déclaration chinoise du 6 déc. 1999, la Convention est également
+applicable à la RAS Macao à partir du 20 déc. 1999.

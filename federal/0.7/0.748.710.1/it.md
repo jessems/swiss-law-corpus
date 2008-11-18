@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Convenzione del 14 settembre 1963 concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili"
 lang: "it"
-version: "2005-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20050914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20050914-it-pdf-a.pdf"
+version: "2008-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20081119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20081119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,16 +13,16 @@ Traduzione1
 
 0.748.710.1
 
-Convenzione infrazioni e taluni altri atti commessi
+Convenzione
+concernente le infrazioni e taluni altri atti commessi
 a bordo di aeromobili
-concernente le
 Conchiusa a Tokio il 14 settembre 1963
 Firmata dalla Svizzera il 31 ottobre 1969
 Approvata dall’Assemblea federale il 9 ottobre 19702
 Ratificata dalla Svizzera con strumento depositato il 21 dicembre 1970
 Entrata in vigore per la Svizzera il 21 marzo 1971
 
-(Stato 15 novembre 2005)
+(Stato 15 gennaio 2009)
 
 Gli Stati partecipanti alla presente convenzione, hanno convenuto le disposizioni
 seguenti:
@@ -116,7 +116,7 @@ regione che non appartenga al territorio di uno Stato, soltanto se l’ultimo pu
 decollo o il successivo punto d’atterramento previsto è situato sul territorio di uno
 Stato diverso da quello d’immatricolazione, oppure se l’aeromobile vola ulterior2
 
-Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
+Infrazioni e taluni altri atti commessi a bordo di aeromobili. Conv.
 
 0.748.710.1
 
@@ -218,7 +218,7 @@ Per l’assistenza giudiziaria tra la Svizzera e gli Stati Uniti d’America, ve
 LF del 3 ott. 1975 relativa al Tratt. concluso con gli Stati Uniti d’America sull’assistenza
 giudiziaria in materia penale (RS 351.93).
 
-Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
+Infrazioni e taluni altri atti commessi a bordo di aeromobili. Conv.
 
 0.748.710.1
 
@@ -295,7 +295,7 @@ favorevole di quello concesso ai propri cittadini in casi analoghi.
 
 6
 
-Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
+Infrazioni e taluni altri atti commessi a bordo di aeromobili. Conv.
 
 0.748.710.1
 
@@ -367,7 +367,7 @@ presente convenzione.
 
 8
 
-Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
+Infrazioni e taluni altri atti commessi a bordo di aeromobili. Conv.
 
 0.748.710.1
 
@@ -411,7 +411,7 @@ membri dell’organizzazione delle Nazioni Unite o di una loro istituzione speci
 
 Aviazione
 
-Campo di applicazione il 14 settembre 2005
+Campo d'applicazione il 15 gennaio 20095
 Stati partecipanti
 
 Ratifica
@@ -422,6 +422,7 @@ successione (S)
 Afghanistan
 Albania
 Algeria*
+Andorra*
 Angola
 Antigua e Barbuda
 Arabia Saudita
@@ -451,19 +452,17 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
 Hong Kong* a
 Macao* b
-Cipro
-Colombia
-Comore
-Congo (Brazzaville)
 
 15 aprile
 1° dicembre
 12 ottobre
+17 maggio
 24 febbraio
 19 luglio
 21 novembre
@@ -493,15 +492,14 @@ Congo (Brazzaville)
 24 marzo
 7 novembre
 4 ottobre
+25 marzo
 30 giugno
 24 gennaio
 14 novembre
 5 giugno
 6 dicembre
-31 maggio
-6 luglio
-23 maggio
-13 novembre
+
+5
 
 10
 
@@ -510,6 +508,7 @@ Entrata in vigore
 1977 A
 1997 A
 1995 A
+2006 A
 1998 A
 1985 A
 1969
@@ -539,19 +538,17 @@ Entrata in vigore
 1988 A
 1969
 1989 A
+1993 S
 1970 A
 1974 A
-1978 A
+1978
 1997
 1999
-1972 A
-1973
-1991 A
-1978
 
 14 luglio
 1° marzo
 10 gennaio
+15 agosto
 25 maggio
 17 ottobre
 19 febbraio
@@ -581,19 +578,20 @@ Entrata in vigore
 22 giugno
 5 febbraio
 2 gennaio
+1° gennaio
 28 settembre
 24 aprile
 12 febbraio
 1° luglio
 20 dicembre
-29 agosto
-4 ottobre
-21 agosto
-11 febbraio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1977
 1998
 1996
+2006
 1998
 1985
 1970
@@ -623,17 +621,14 @@ Entrata in vigore
 1988
 1970
 1990
+1993
 1970
 1974
 1979
 1997
 1999
-1972
-1973
-1991
-1979
 
-Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
+Infrazioni e taluni altri atti commessi a bordo di aeromobili. Conv.
 
 Stati partecipanti
 
@@ -642,18 +637,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba*
-Côte d’Ivoire
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
-Emirati Arabi Uniti
+Emirati Arabi Uniti*
 Estonia
 Etiopia*
 Figi
@@ -674,26 +674,26 @@ Grenada
 Guatemala*
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras*
 India*
 Indonesia*
-Iran
-Iraq
-Irlanda
-Islanda
-Isole Cook
-Isole Marshall
 
+31 maggio
+6 luglio
+23 maggio
+13 novembre
 20 luglio
 9 maggio
 19 febbraio
 24 ottobre
+3 giugno
 5 ottobre
 12 febbraio
-3 giugno
 17 gennaio
+3 dicembre
 3 dicembre
 12 febbraio
 13 febbraio
@@ -718,30 +718,30 @@ Isole Marshall
 17 novembre
 18 gennaio
 27 febbraio
+17 ottobre
 20 dicembre
 26 aprile
 8 aprile
 22 luglio
 7 settembre
-28 giugno
-15 maggio
-14 novembre
-16 marzo
-12 aprile
-15 maggio
 
 0.748.710.1
 
 Entrata in vigore
 
+1972 A
+1973
+1991 A
+1978
 1977 A
 1983 A
 1971
 1972 A
+1970 A
 1993 S
 2001 A
-1970 A
 1967
+1970 A
 1969
 1975 A
 1980 A
@@ -766,26 +766,26 @@ Entrata in vigore
 1970
 1994 A
 1991 A
+2008 A
 1972 A
 1984 A
 1987 A
 1975 A
 1976
-1976 A
-1974 A
-1975
-1970 A
-2005 A
-1989 A
 
+29 agosto
+4 ottobre
+21 agosto
+11 febbraio
 18 ottobre
 7 agosto
 20 maggio
 22 gennaio
+1° settembre
 8 ottobre
 13 maggio
-1° settembre
 4 dicembre
+3 marzo
 3 marzo
 13 maggio
 13 maggio
@@ -810,26 +810,26 @@ Entrata in vigore
 15 febbraio
 18 aprile
 28 maggio
+15 gennaio
 19 marzo
 25 luglio
 7 luglio
 20 ottobre
 6 dicembre
-29 settembre
-13 agosto
-12 febbraio
-14 giugno
-11 luglio
-13 agosto
 
+1972
+1973
+1991
+1979
 1977
 1983
 1971
 1973
+1970
 1991
 2001
-1970
 1969
+1971
 1970
 1975
 1980
@@ -854,17 +854,12 @@ Entrata in vigore
 1971
 1994
 1991
+2009
 1973
 1984
 1987
 1975
 1976
-1976
-1974
-1976
-1970
-2005
-1989
 
 11
 
@@ -879,6 +874,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iran
+Iraq
+Irlanda
+Islanda
+Isole Cook
+Isole Marshall
 Israele
 Italia
 Kazakstan
@@ -908,21 +909,21 @@ Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico*
 Myanmar
+Namibia
 Nauru
 Nepal
 Nicaragua
 Niger
-Nigeria
-Norvegia
-Nuova Zelanda
-Oman*
-Paesi Bassi*
-Antille olandesi
-Aruba
-Pakistan
 
+28 giugno
+15 maggio
+14 novembre
+16 marzo
+12 aprile
+15 maggio
 19 settembre
 18 ottobre
 18 maggio
@@ -952,25 +953,25 @@ Pakistan
 20 giugno
 2 giugno
 24 luglio
+20 dicembre
 6 gennaio
 23 maggio
+19 dicembre
 17 maggio
 15 gennaio
 24 agosto
 27 giugno
-7 aprile
-17 gennaio
-12 febbraio
-9 febbraio
-14 novembre
-4 giugno
-30 dicembre
-11 settembre
 
 12
 
 Entrata in vigore
 
+1976 A
+1974 A
+1975
+1970 A
+2005 A
+1989 A
 1969
 1968
 1995 A
@@ -1000,21 +1001,21 @@ Entrata in vigore
 1997 A
 1983 A
 1990 A
+2007 S
 2003 A
 1996 A
+2005 A
 1984 A
 1979 A
 1973 A
 1969
-1970
-1967
-1974 A
-1977 A
-1969
-1974
-1985
-1973
 
+29 settembre
+13 agosto
+12 febbraio
+14 giugno
+11 luglio
+13 agosto
 18 dicembre
 4 dicembre
 16 agosto
@@ -1044,21 +1045,21 @@ Entrata in vigore
 18 settembre
 31 agosto
 22 ottobre
+3 giugno
 6 aprile
 21 agosto
+19 marzo
 15 agosto
 15 aprile
 22 novembre
 4 dicembre
-6 luglio
-4 dicembre
-13 maggio
-10 maggio
-12 febbraio
-2 settembre
-1° gennaio
-10 dicembre
 
+1976
+1974
+1976
+1970
+2005
+1989
 1969
 1969
 1995
@@ -1088,22 +1089,16 @@ Entrata in vigore
 1997
 1983
 1990
+2006
 2003
 1996
+2006
 1984
 1979
 1973
 1969
-1970
-1969
-1974
-1977
-1970
-1974
-1986
-1973
 
-Infrazioni e taluni altri atti commessi a bordo di aeromobili - Conv.
+Infrazioni e taluni altri atti commessi a bordo di aeromobili. Conv.
 
 Stati partecipanti
 
@@ -1112,6 +1107,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nigeria
+Norvegia
+Nuova Zelanda*
+Oman*
+Paesi Bassi*
+Antille olandesi
+Aruba
+Pakistan
 Palau
 Panama
 Papua Nuova Guinea*
@@ -1123,8 +1126,6 @@ Qatar
 Regno Unito*
 Anguilla
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania*
 Ruanda
 Russia*
@@ -1132,9 +1133,10 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria*
@@ -1148,14 +1150,15 @@ Sudan
 Suriname
 Svezia
 Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
 
+7 aprile
+17 gennaio
+12 febbraio
+9 febbraio
+14 novembre
+4 giugno
+30 dicembre
+11 settembre
 12 ottobre
 16 novembre
 6 novembre
@@ -1167,8 +1170,6 @@ Trinidad e Tobago
 29 novembre
 1° dicembre
 11 giugno
-25 marzo
-3 dicembre
 15 febbraio
 17 maggio
 3 febbraio
@@ -1176,6 +1177,7 @@ Trinidad e Tobago
 18 novembre
 23 marzo
 9 luglio
+4 maggio
 4 gennaio
 9 marzo
 6 settembre
@@ -1192,18 +1194,19 @@ Trinidad e Tobago
 10 settembre
 17 gennaio
 21 dicembre
-15 novembre
-20 marzo
-12 agosto
-6 marzo
-26 luglio
-13 febbraio
-9 febbraio
 
 0.748.710.1
 
 Entrata in vigore
 
+1970
+1967
+1974 A
+1977 A
+1969
+1974
+1985
+1973
 1995 A
 1970
 1975 S
@@ -1215,8 +1218,6 @@ Entrata in vigore
 1968
 1982
 1991 A
-1993 S
-1970 A
 1974 A
 1971 A
 1988 A
@@ -1224,6 +1225,7 @@ Entrata in vigore
 1991 A
 1982 S
 1998 A
+2006 A
 1979 A
 1972
 2001 S
@@ -1240,14 +1242,15 @@ Entrata in vigore
 1979 S
 1967
 1970
-1999 A
-1996 A
-1983 A
-1972 A
-1971 A
-2002 A
-1972 A
 
+6 luglio
+4 dicembre
+13 maggio
+10 maggio
+12 febbraio
+2 settembre
+1° gennaio
+10 dicembre
 10 gennaio
 14 febbraio
 16 settembre
@@ -1259,8 +1262,6 @@ Entrata in vigore
 4 dicembre
 1° dicembre
 9 settembre
-1° gennaio
-3 marzo
 16 maggio
 15 agosto
 3 maggio
@@ -1268,6 +1269,7 @@ Entrata in vigore
 16 febbraio
 7 luglio
 7 ottobre
+2 agosto
 4 aprile
 7 giugno
 27 aprile
@@ -1284,14 +1286,15 @@ Entrata in vigore
 25 novembre
 4 dicembre
 21 marzo
-13 febbraio
-18 giugno
-10 novembre
-4 giugno
-24 ottobre
-14 maggio
-9 maggio
 
+1970
+1969
+1974
+1977
+1970
+1974
+1986
+1973
 1996
 1971
 1975
@@ -1303,8 +1306,6 @@ Entrata in vigore
 1969
 1982
 1991
-1993
-1971
 1974
 1971
 1988
@@ -1312,6 +1313,7 @@ Entrata in vigore
 1992
 1978
 1998
+2006
 1979
 1972
 1992
@@ -1328,13 +1330,6 @@ Entrata in vigore
 1975
 1969
 1971
-2000
-1996
-1983
-1972
-1971
-2002
-1972
 
 13
 
@@ -1349,6 +1344,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
@@ -1360,10 +1362,17 @@ Uzbekistan
 Vanuatu
 Venezuela*
 Vietnam*
-Yemen
+Yemen (Sana'a)
 Zambia
 Zimbabwe
 
+15 novembre
+20 marzo
+12 agosto
+6 marzo
+26 luglio
+13 febbraio
+9 febbraio
 25 febbraio
 17 dicembre
 30 giugno
@@ -1381,6 +1390,13 @@ Zimbabwe
 
 Entrata in vigore
 
+1999 A
+1996 A
+1983 A
+1972 A
+1971 A
+2002 A
+1972 A
 1975 A
 1975 A
 1999 A
@@ -1396,6 +1412,13 @@ Entrata in vigore
 1971 A
 1989 A
 
+13 febbraio
+18 giugno
+10 novembre
+4 giugno
+24 ottobre
+14 maggio
+9 maggio
 26 maggio
 16 marzo
 28 settembre
@@ -1411,6 +1434,13 @@ Entrata in vigore
 13 dicembre
 6 giugno
 
+2000
+1996
+1983
+1972
+1971
+2002
+1972
 1975
 1976
 1999
@@ -1427,17 +1457,17 @@ Entrata in vigore
 1989
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm oppure ottenuti presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int/cgi/airlaw_fr.pl oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
 Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è
 applicabile anche alla RAS Hong Kong dal 1° lug. 1997.
 b Dal 7 lug. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
 d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
 amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
-20 dic. 1999.
+cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
 *
 
 14
