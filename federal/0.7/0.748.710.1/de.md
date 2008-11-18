@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Abkommen vom 14. September 1963 über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2005-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20050914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20050914-de-pdf-a.pdf"
+version: "2008-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20081119/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20081119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1970
 In Kraft getreten für die Schweiz am 21. März 1971
 
-(Stand am 15. November 2005)
+(Stand am 15. Januar 2009)
 
 Die Vertragsstaaten dieses Abkommens haben folgendes vereinbart:
 
@@ -40,8 +40,7 @@ Handlungen, welche, gleichviel ob sie strafbare Handlungen darstellen oder
 nicht, die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an
 Bord gefährden oder gefährden können oder welche die Ordnung und Disziplin an Bord gefährden.
 
-2. Vorbehaltlich der Bestimmungen des Kapitels III findet dieses Abkommen
-Anwendung auf strafbare oder andere Handlungen, die eine Person an Bord eines in
+2. Vorbehaltlich der Bestimmungen des Kapitels III findet dieses Abkommen Anwendung auf strafbare oder andere Handlungen, die eine Person an Bord eines in
 einem Vertragsstaat eingetragenen Luftfahrzeugs begeht, während sich dieses im
 Flug oder auf der Oberfläche der hohen See oder eines anderen Gebiets ausserhalb
 des Hoheitsgebietes eines Staates befindet.
@@ -50,8 +49,7 @@ dem Augenblick an, in dem zum Zwecke des Starts Kraft aufgewendet wird, bis zu
 dem Augenblick, in dem der Landelauf beendet ist.
 4. Dieses Abkommen findet keine Anwendung auf Luftfahrzeuge, die im Militär-,
 Zoll- oder Polizeidienst verwendet werden.
-Art. 2
-Unbeschadet des Artikels 4 und ausgenommen, dass es die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord erfordert, dürfen Bestimmungen
+
 AS 1971 312; BBl 1970 I 33
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -65,6 +63,8 @@ AS 1971 311
 
 Luftfahrt
 
+Art. 2
+Unbeschadet des Artikels 4 und ausgenommen, dass es die Sicherheit des Luftfahrzeugs oder der Personen oder Sachen an Bord erfordert, dürfen Bestimmungen
 dieses Abkommens nicht dahin ausgelegt werden, dass sie im Falle von Zuwiderhandlungen gegen Strafgesetze, die politischen Charakter haben oder auf einer
 benachteiligten Unterscheidung in rassischer oder religiöser Hinsicht beruhen, zu
 einer Massnahme ermächtigen oder sie verlangen.
@@ -81,6 +81,9 @@ ausgeübt wird, nicht aus.
 Art. 4
 Ein Vertragsstaat, der nicht der Eintragungsstaat ist, darf ein Luftfahrzeug im Flug
 nicht behindern, um seine Strafgerichtsbarkeit über eine an Bord begangene strafbare Handlung auszuüben, es sei denn in folgenden Fällen:
+
+2
+
 a)
 
 Die strafbare Handlung wirkt sich im Hoheitsgebiet dieses Staates aus;
@@ -103,26 +106,24 @@ e)
 die Ausübung der Gerichtsbarkeit ist notwendig, um die Beachtung einer
 Verpflichtung dieses Staates aus einer mehrseitigen internationalen Übereinkunft zu gewährleisten.
 
-Kapitel III
-Befugnisse des Luftfahrzeugkommandanten
-Art. 5
-1. Die Bestimmungen dieses Kapitels findet keine Anwendung auf strafbare und
-andere Handlungen, die eine Person an Bord eines im Flug befindlichen Luftfahrzeugs im Luftraum des Eintragungsstaats oder über der hohen See oder einem anderen Gebiet ausserhalb des Hoheitsgebiets eines Staates begangen hat oder zu be2
-
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
 begangene Handlungen - Abk.
 
 0.748.710.1
 
-gehren im Begriff ist, es sei denn, dass der letzte Abflugort oder der Ort der nächsten
+Kapitel III
+Befugnisse des Luftfahrzeugkommandanten
+Art. 5
+1. Die Bestimmungen dieses Kapitels findet keine Anwendung auf strafbare und
+andere Handlungen, die eine Person an Bord eines im Flug befindlichen Luftfahrzeugs im Luftraum des Eintragungsstaats oder über der hohen See oder einem
+anderen Gebiet ausserhalb des Hoheitsgebiets eines Staates begangen hat oder zu begehren im Begriff ist, es sei denn, dass der letzte Abflugort oder der Ort der nächsten
 vorgesehenen Landung in einem anderen Staat als dem Eintragungsstaat liegt oder,
 dass das Luftfahrzeugs anschliessend mit der noch an Bord befindlichen Person in
 den Luftraum eines anderen Staates als den des Eintragungsstaates einfliegt.
 2. Im Sinne dieses Kapitels gilt ungeachtet des Artikels 1 Absatz 3 ein Luftfahrzeug
 als im Flug befindlich von dem Augenblick an, in dem alle Aussentüren nach dem
 Einsteigen geschlossen worden sind, bis zu dem Augenblick, in dem eine dieser
-Türen zum Aussteigen geöffnet wird. Im Fall einer Notlandung finden die Bestimmungen dieses Kapitels weiterhin Anwendung auf die an Bord begangenen strafbaren und anderen Handlungen, bis zuständige Behörden eines Staates die Verantwortung für das Luftfahrzeug und für die Personen und Sachen an Bord
-übernehmen.
+Türen zum Aussteigen geöffnet wird. Im Fall einer Notlandung finden die Bestimmungen dieses Kapitels weiterhin Anwendung auf die an Bord begangenen strafbaren und anderen Handlungen, bis zuständige Behörden eines Staates die Verantwortung für das Luftfahrzeug und für die Personen und Sachen an Bord übernehmen.
 Art. 6
 1. Hat der Luftfahrzeugkommandant ausreichende Gründe für die Annahme, dass
 eine Person an Bord des Luftfahrzeugs eine strafbare oder andere Handlung nach
@@ -139,8 +140,7 @@ um die Ordnung und Disziplin an Bord aufrechtzuerhalten;
 
 c)
 
-um es ihm zu ermöglichen, diese Person zuständigen Behörden zu übergeben oder sie in Übereinstimmung mit den Bestimmungen dieses Kapitels
-abzusetzen.
+um es ihm zu ermöglichen, diese Person zuständigen Behörden zu übergeben oder sie in Übereinstimmung mit den Bestimmungen dieses Kapitels abzusetzen.
 
 2. Der Luftfahrzeugkommandant kann von anderen Besatzungsmitgliedern verlangen oder sie ermächtigen sowie Fluggäste auffordern oder ermächtigen, jedoch nicht
 von ihnen verlangen, ihn bei Zwangsmassnahmen gegen eine Person, der gegenüber
@@ -149,21 +149,21 @@ auch ohne diese Ermächtigung angemessene vorbeugende Massnahmen treffen,
 wenn sie ausreichende Gründe für die Annahme haben, dass ein solches Vorgehen
 unmittelbar notwendig ist, um die Sicherheit des Luftfahrzeugs oder der Person oder
 Sachen an Bord zu gewährleisten.
+
+3
+
+0.748.710.1
+
+Luftfahrt
+
 Art. 7
 1. Zwangsmassnahmen, die gegen eine Person in Übereinstimmung mit Artikel 6
 getroffen worden sind, dürfen nicht über einen Ort hinaus aufrechterhalten werden,
 an dem das Luftfahrzeug landet, es sei denn,
 a)
 
-dieser Ort liegt im Hoheitsgebiet eines Nichtvertragsstaats und dessen
-Behörden verweigern die Erlaubnis zum Absetzen dieser Person oder die
-Zwangsmassnahmen sind in Übereinstimmung mit Artikel 6 Absatz 1 Buchstabe c getroffen worden, um ihre Übergabe an zuständige Behörden zu
-ermöglichen;
-3
-
-0.748.710.1
-
-Luftfahrt
+dieser Ort liegt im Hoheitsgebiet eines Nichtvertragsstaats und dessen Behörden verweigern die Erlaubnis zum Absetzen dieser Person oder die
+Zwangsmassnahmen sind in Übereinstimmung mit Artikel 6 Absatz 1 Buchstabe c getroffen worden, um ihre Übergabe an zuständige Behörden zu ermöglichen;
 
 b)
 
@@ -198,6 +198,14 @@ er in Übereinstimmung mit dem vorstehenden Absatz zu übergeben beabsichtigt,
 den Behörden dieses Staates seine Absicht, die Person zu übergeben, und die Gründe
 dafür mitzuteilen.
 3. Der Luftfahrzeugkommandant übermittelt den Behörden, denen er in Übereinstimmung mit diesem Artikel den einer strafbaren Handlung Verdächtigen übergibt,
+
+4
+
+Strafbare und bestimmte andere an Bord von Luftfahrzeugen
+begangene Handlungen - Abk.
+
+0.748.710.1
+
 die Beweismittel und Auskünfte, die nach dem Recht des Eintragungsstaates des
 Luftfahrzeugs rechtmässig in seinem Besitz sind.
 Art. 10
@@ -207,21 +215,14 @@ Fluggast, der Eigentümer oder Halter des Luftfahrzeugs noch die Person, für di
 Flug ausgeführt worden ist, in einem Verfahren wegen der Behandlung, die einer
 durch die Massnahmen betroffenen Person widerfahren ist, zur Verantwortung
 gezogen werden.
-4
-
-Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
-
-0.748.710.1
 
 Kapitel IV
 Widerrechtliche Inbesitznahme eines Luftfahrzeugs
 Art. 11
-1. Wenn eine Person an Bord widerrechtlich durch Gewalt oder Drohung mit
-Gewalt ein im Flug befindliches Luftfahrzeug behindert oder in Besitz genommen
-oder sonst zu Unrecht die Herrschaft darüber ausgeübt hat oder im Begriff ist, eine
-solche Handlung zu begehen, treffen die Vertragsstaaten alle geeigneten Massnahmen, um die Herrschaft des rechtmässigen Kommandanten über das Luftfahrzeug
-wiederherzustellen oder aufrechtzuerhalten.
+1. Wenn eine Person an Bord widerrechtlich durch Gewalt oder Drohung mit Gewalt ein im Flug befindliches Luftfahrzeug behindert oder in Besitz genommen oder
+sonst zu Unrecht die Herrschaft darüber ausgeübt hat oder im Begriff ist, eine solche
+Handlung zu begehen, treffen die Vertragsstaaten alle geeigneten Massnahmen, um
+die Herrschaft des rechtmässigen Kommandanten über das Luftfahrzeug wiederherzustellen oder aufrechtzuerhalten.
 2. In den Fällen des vorstehenden Absatzes gestattet der Vertragsstaat, in dem das
 Luftfahrzeug landet, den Fluggästen und der Besatzung, ihre Reise so bald wie
 möglich fortzusetzen, und gibt das Luftfahrzeug und seine Ladung den zum Besitz
@@ -235,15 +236,6 @@ andern Vertragsstaat eingetragen ist, eine Person auf Grund des Artikels 8 Absat
 abzusetzen.
 Art. 133
 1. Jeder Vertragsstaat übernimmt eine Person, die ihm der Luftfahrzeugkommandant auf Grund des Artikels 9 Absatz 1 übergibt.
-2. Hält ein Vertragsstaat es in Anbetracht der Umstände für gerechtfertigt, so nimmt
-er jede Person, die einer Handlung nach Artikel 11 Absatz 1 verdächtig ist, sowie
-jede Person, die er übernommen hat, in Haft oder trifft andere Massnahmen, um ihre
-Anwesenheit sicherzustellen. Die Haft und die anderen Massnahmen müssen mit
-dem Recht dieses Staates übereinstimmen; sie dürfen nur so lange aufrechterhalten
-werden, wie es vernünftigerweise notwendig ist, um die Einleitung eines Strafverfahrens oder Auslieferungsverfahrens zu ermöglichen.
-3. Einer auf Grund des vorstehenden Absatzes in Haft befindlichen Person wird jede
-Erleichterung gewährt, damit sie mit dem nächsten zuständigen Vertreter des Staates, dessen Staatsangehörigkeit sie besitzt, unmittelbar verkehren kann.
-
 3
 
 Für die Rechtshilfe zwischen der Schweiz und den Vereinigten Staaten von Amerika
@@ -256,6 +248,14 @@ von Amerika über gegenseitige Rechtshilfe in Strafsachen (SR 351.93).
 
 Luftfahrt
 
+2. Hält ein Vertragsstaat es in Anbetracht der Umstände für gerechtfertigt, so nimmt
+er jede Person, die einer Handlung nach Artikel 11 Absatz 1 verdächtig ist, sowie
+jede Person, die er übernommen hat, in Haft oder trifft andere Massnahmen, um ihre
+Anwesenheit sicherzustellen. Die Haft und die anderen Massnahmen müssen mit
+dem Recht dieses Staates übereinstimmen; sie dürfen nur so lange aufrechterhalten
+werden, wie es vernünftigerweise notwendig ist, um die Einleitung eines Strafverfahrens oder Auslieferungsverfahrens zu ermöglichen.
+3. Einer auf Grund des vorstehenden Absatzes in Haft befindlichen Person wird jede
+Erleichterung gewährt, damit sie mit dem nächsten zuständigen Vertreter des Staates, dessen Staatsangehörigkeit sie besitzt, unmittelbar verkehren kann.
 4. Jeder Vertragsstaat, dem eine Person auf Grund des Artikels 9 Absatz 1 übergeben wird oder in dessen Hoheitsgebiet ein Luftfahrzeug nach Begehung einer in
 Artikel 11 Absatz 1 erwähnten Handlung landet, führt unverzüglich eine vorläufige
 Untersuchung zur Feststellung des Sachverhalts durch.
@@ -279,6 +279,14 @@ Artikel 13 Absatz 2 oder das Zurückschicken der betroffenen Personen gelten nic
 als rechtmässige Einreise in das Hoheitsgebiet eines Vertragsstaats im Sinne seiner
 Rechtsvorschriften über die Einreise oder den Aufenthalt von Personen; dieses
 Abkommen berührt nicht die Rechtsvorschriften eines Vertragsstaats über die Ausweisung von Personen aus seinem Hoheitsgebiet.
+
+6
+
+Strafbare und bestimmte andere an Bord von Luftfahrzeugen
+begangene Handlungen - Abk.
+
+0.748.710.1
+
 Art. 15
 1. Vorbehaltlich des Artikels 14 steht es einer Person, die in Übereinstimmung mit
 Artikel 8 Absatz 1 abgesetzt, in Übereinstimmung mit Artikel 9 Absatz 1 übergeben
@@ -288,17 +296,10 @@ Bestimmungsort ihrer Wahl zu begeben, sofern nicht nach dem Recht des Landestaat
 2. Vorbehaltlich seiner Rechtsvorschriften über Einreise, Aufenthalt, Auslieferung
 und Ausweisung gewährt ein Vertragsstaat, in dessen Hoheitsgebiet eine Person in
 Übereinstimmung mit Artikel 8 Absatz 1 abgesetzt, in Übereinstimmung mit Artikel
-9 Absatz 1 übergeben oder wegen des Verdachts, eine in Artikel 11 Absatz 1
-erwähnte Handlung begangen zu haben, abgesetzt worden ist, dieser Person eine
+9 Absatz 1 übergeben oder wegen des Verdachts, eine in Artikel 11 Absatz 1 erwähnte Handlung begangen zu haben, abgesetzt worden ist, dieser Person eine
 Behandlung, die hinsichtlich ihres Schutzes und ihrer Sicherheit nicht weniger
 günstig ist als die Behandlung, die der betreffende Staat seinen Angehörigen unter
 ähnlichen Umständen gewährt.
-6
-
-Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
-
-0.748.710.1
 
 Kapitel VI
 Sonstige Vorschriften
@@ -319,8 +320,13 @@ Art. 18
 Bilden Vertragsstaaten Betriebsgemeinschaften für den Luftverkehr oder internationale Betriebsstellen, die in keinem bestimmten Staat eingetragene Luftfahrzeuge
 einsetzen, so bezeichnen diese Staaten je nach Lage des Falles einen von ihnen, der
 für die Zwecke dieses Abkommens als Eintragungsstaat gilt; sie zeigen dies der
-Internationalen Zivilluftfahrt-Organisation an, die allen Vertragsstaaten dieses
-Abkommens davon Kenntnis gibt.
+7
+
+0.748.710.1
+
+Luftfahrt
+
+Internationalen Zivilluftfahrt-Organisation an, die allen Vertragsstaaten dieses Abkommens davon Kenntnis gibt.
 
 Kapitel VII
 Schlussbestimmungen
@@ -329,15 +335,7 @@ Dieses Abkommen liegt bis zum Zeitpunkt seines Inkrafttretens nach Artikel 21 f�
 jeden Staat zur Unterzeichnung auf, der zu diesem Zeitpunkt Mitglied der Vereinten
 Nationen oder einer der Sonderorganisationen ist.
 Art. 20
-1. Dieses Abkommen bedarf der Ratifikation durch die Unterzeichnerstaaten
-gemäss ihren verfassungsrechtlichen Bestimmungen.
-
-7
-
-0.748.710.1
-
-Luftfahrt
-
+1. Dieses Abkommen bedarf der Ratifikation durch die Unterzeichnerstaaten gemäss ihren verfassungsrechtlichen Bestimmungen.
 2. Die Ratifikationsurkunden werden bei der Internationalen Zivilluftfahrt-Organisation hinterlegt.
 Art. 21
 1. Dieses Abkommen tritt, sobald zwölf Unterzeichnerstaaten ihre Ratifikationsurkunden zu dem Abkommen hinterlegt haben, zwischen diesen Staaten am neunzigsten Tag nach Hinterlegung der zwölften Ratifikationsurkunde in Kraft. Für jeden
@@ -355,6 +353,14 @@ Art. 23
 1. Jeder Vertragsstaat kann dieses Abkommen durch eine an die Internationale
 Zivilluftfahrt-Organisation gerichtete Notifikation kündigen.
 2. Die Kündigung wird sechs Monate nach Eingang der Notifikation bei der Internationalen Zivilluftfahrt-Organisation wirksam.
+
+8
+
+Strafbare und bestimmte andere an Bord von Luftfahrzeugen
+begangene Handlungen - Abk.
+
+0.748.710.1
+
 Art. 24
 1. Jede Streitigkeit zwischen Vertragsstaaten über die Auslegung oder Anwendung
 dieses Abkommens, die nicht durch Verhandlungen beigelegt werden kann, wird auf
@@ -369,14 +375,6 @@ Vertragsstaat, der einen solchen Vorbehalt gemacht hat, durch den vorstehenden
 Absatz nicht gebunden.
 3. Ein Vertragsstaat, der einen Vorbehalt nach dem vorstehenden Absatz gemacht
 hat, kann diesen Vorbehalt jederzeit durch eine an die Internationale ZivilluftfahrtOrganisation gerichtete Notifikation zurückziehen.
-
-8
-
-Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
-
-0.748.710.1
-
 Art. 25
 Mit Ausnahme des in Artikel 24 vorgesehenen Falles sind Vorbehalte zu diesem
 Abkommen nicht zulässig.
@@ -407,8 +405,6 @@ den Eingang jeder Erklärung oder Notifikation nach Artikel 24 und den Zeitpunkt
 Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Abkommen unterschrieben.
 Geschehen zu Tokio am vierzehnten September neunzehnhundertdreiundsechzig in
 drei Urschriften, in englischer, französischer und spanischer Sprache.
-Dieses Abkommen wird bei der Internationalen Zivilluftfahrt-Organisation hinterlegt, bei der es nach Artikel 19 zur Unterzeichnung aufgelegt wird; diese Organisation übermittelt allen Mitgliedstaaten der Vereinten Nationen oder der Sonderorganisationen beglaubigte Abschriften.
-(Es folgen die Unterschriften)
 
 9
 
@@ -416,7 +412,17 @@ Dieses Abkommen wird bei der Internationalen Zivilluftfahrt-Organisation hinterl
 
 Luftfahrt
 
-Geltungsbereich am 14. September 2005
+Dieses Abkommen wird bei der Internationalen Zivilluftfahrt-Organisation hinterlegt, bei der es nach Artikel 19 zur Unterzeichnung aufgelegt wird; diese Organisation übermittelt allen Mitgliedstaaten der Vereinten Nationen oder der Sonderorganisationen beglaubigte Abschriften.
+(Es folgen die Unterschriften)
+
+10
+
+0.748.710.1
+
+Strafbare und bestimmte andere an Bord von Luftfahrzeugen
+begangene Handlungen - Abk.
+
+Geltungsbereich am 15. Januar 20094
 Vertragsstaaten
 
 Ratifikation
@@ -424,12 +430,13 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten*
 Albanien
 Algerien*
+Andorra*
 Angola
 Antigua und Barbuda
 Äquatorialguinea
@@ -461,13 +468,7 @@ Hongkong* a
 Macau* b
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
-Dänemark
-Deutschland
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
+Côte d’Ivoire
 
 15. April
 1977 B
@@ -475,6 +476,8 @@ El Salvador
 1975 B
 1. Dezember 1997 B
 12. Oktober 1995 B
+17. Mai
+2006 B
 24. Februar
 1998 B
 19. Juli
@@ -536,15 +539,6 @@ El Salvador
 1972 B
 3. Juni
 1970 B
-17. Januar
-1967
-16. Dezember 1969
-3. Dezember 1970 B
-10. Juni
-1992 B
-3. Dezember 1969
-13. Februar
-1980 B
 
 14. Juli
 1977
@@ -554,6 +548,8 @@ El Salvador
 1998
 10. Januar
 1996
+15. August
+2006
 25. Mai
 1998
 17. Oktober
@@ -612,23 +608,17 @@ El Salvador
 22. Januar
 1973
 1. September 1970
-4. Dezember 1969
-16. März
-1970
-3. März
-1971
-8. September 1992
-3. März
-1970
-13. Mai
-1980
 
-10
+4
 
-Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+11
 
 0.748.710.1
+
+Luftfahrt
 
 Vertragsstaaten
 
@@ -637,8 +627,14 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dänemark
+Deutschland
+Dominikanische Republik
+Dschibuti
+Ecuador
+El Salvador
 Estland
 Fidschi
 Finnland
@@ -651,6 +647,7 @@ Grenada
 Griechenland
 Guatemala*
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras*
@@ -676,13 +673,16 @@ Kenia
 Kirgisistan
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)*
-Korea (Süd-)
-Kroatien
-Kuba*
 
+17. Januar
+1967
+16. Dezember 1969
+3. Dezember 1970 B
+10. Juni
+1992 B
+3. Dezember 1969
+13. Februar
+1980 B
 31. Dezember 1993 B
 18. Januar
 1972
@@ -704,6 +704,8 @@ Kuba*
 17. November 1970
 18. Januar
 1994 B
+17. Oktober
+2008 B
 20. Dezember 1972 B
 26. April
 1984 B
@@ -747,18 +749,17 @@ Kuba*
 1973
 23. Mai
 1991 B
-13. November 1978
-20. Juli
-1977 B
-9. Mai
-1983 B
-19. Februar
-1971
-5. Oktober
-1993 N
-12. Februar
-2001 B
 
+4. Dezember 1969
+16. März
+1970
+3. März
+1971
+8. September 1992
+3. März
+1970
+13. Mai
+1980
 31. März
 1994
 10. Oktober
@@ -780,6 +781,8 @@ Kuba*
 1971
 18. April
 1994
+15. Januar
+2009
 19. März
 1973
 25. Juli
@@ -822,23 +825,13 @@ Kuba*
 1973
 21. August
 1991
-11. Februar
-1979
-18. Oktober
-1977
-7. August
-1983
-20. Mai
-1971
-8. Oktober
-1991
-13. Mai
-2001
-11
+
+12
 
 0.748.710.1
 
-Luftfahrt
+Strafbare und bestimmte andere an Bord von Luftfahrzeugen
+begangene Handlungen - Abk.
 
 Vertragsstaaten
 
@@ -847,8 +840,14 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)*
+Korea (Süd-)
+Kroatien
+Kuba*
 Kuwait*
 Laos
 Lesotho
@@ -874,8 +873,10 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik*
 Myanmar
+Namibia
 Nauru
 Nepal
 Neuseeland
@@ -884,16 +885,18 @@ Niederlande*
 Aruba
 Niederländische Antillen
 Niger
-Nigeria
-Norwegen
-Oman*
-Österreich
-Pakistan
-Palau
-Panama
-Papua-Neuguinea*
-Paraguay
 
+13. November 1978
+20. Juli
+1977 B
+9. Mai
+1983 B
+19. Februar
+1971
+5. Oktober
+1993 N
+12. Februar
+2001 B
 27. November 1979 B
 23. Oktober
 1972 B
@@ -938,10 +941,12 @@ Paraguay
 1983 B
 24. Juli
 1990 B
+20. Dezember 2007 N
 6. Januar
 2003 B
 23. Mai
 1996 B
+19. Dezember 2005 B
 17. Mai
 1984 B
 15. Januar
@@ -956,22 +961,19 @@ Paraguay
 1974
 27. Juni
 1969
-7. April
-1970
-17. Januar
-1967
-9. Februar
-1977 B
-7. Februar
-1974 B
-11. September 1973
-12. Oktober
-1995 B
-16. November 1970
-6. November 1975 N
-9. August
-1971 B
 
+11. Februar
+1979
+18. Oktober
+1977
+7. August
+1983
+20. Mai
+1971
+8. Oktober
+1991
+13. Mai
+2001
 25. Februar
 1980
 21. Januar
@@ -1012,10 +1014,14 @@ Paraguay
 1983
 22. Oktober
 1990
+3. Juni
+2006
 6. April
 2003
 21. August
 1996
+19. März
+2006
 15. August
 1984
 15. April
@@ -1029,27 +1035,11 @@ Paraguay
 1986
 2. September 1974
 4. Dezember 1969
-6. Juli
-1970
-4. Dezember 1969
-10. Mai
-1977
-8. Mai
-1974
-10. Dezember 1973
-10. Januar
-1996
-14. Februar
-1971
-16. September 1975
-7. November 1971
-
-12
-
-Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+13
 
 0.748.710.1
+
+Luftfahrt
 
 Vertragsstaaten
 
@@ -1058,8 +1048,17 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Nigeria
+Norwegen
+Oman*
+Österreich
+Pakistan
+Palau
+Panama
+Papua-Neuguinea*
+Paraguay
 Peru*
 Philippinen
 Polen
@@ -1072,11 +1071,12 @@ St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1094,16 +1094,22 @@ Tadschikistan
 Tansania
 Thailand
 Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien*
-Türkei
-Turkmenistan
-Uganda
-Ukraine*
 
+7. April
+1970
+17. Januar
+1967
+9. Februar
+1977 B
+7. Februar
+1974 B
+11. September 1973
+12. Oktober
+1995 B
+16. November 1970
+6. November 1975 N
+9. August
+1971 B
 12. Mai
 1978 B
 26. November 1965
@@ -1124,6 +1130,8 @@ Ukraine*
 14. September 1971 B
 9. Juli
 1998 B
+4. Mai
+2006 B
 21. November 1969
 17. Januar
 1967
@@ -1161,24 +1169,21 @@ Ukraine*
 1972 B
 26. Juli
 1971 B
-13. Februar
-2002 B
-9. Februar
-1972 B
-30. Juni
-1970 B
-25. März
-1993 N
-25. Februar
-1975 B
-17. Dezember 1975 B
-30. Juni
-1999 B
-25. Juni
-1982 B
-29. Februar
-1988 B
 
+6. Juli
+1970
+4. Dezember 1969
+10. Mai
+1977
+8. Mai
+1974
+10. Dezember 1973
+10. Januar
+1996
+14. Februar
+1971
+16. September 1975
+7. November 1971
 10. August
 1978
 4. Dezember 1969
@@ -1200,6 +1205,8 @@ Ukraine*
 13. Dezember 1971
 7. Oktober
 1998
+2. August
+2006
 19. Februar
 1970
 4. Dezember 1969
@@ -1240,26 +1247,13 @@ Ukraine*
 1972
 24. Oktober
 1971
-14. Mai
-2002
-9. Mai
-1972
-28. September 1970
-1. Januar
-1993
-26. Mai
-1975
-16. März
-1976
-28. September 1999
-23. September 1982
-29. Mai
-1988
-13
+
+14
 
 0.748.710.1
 
-Luftfahrt
+Strafbare und bestimmte andere an Bord von Luftfahrzeugen
+begangene Handlungen - Abk.
 
 Vertragsstaaten
 
@@ -1268,8 +1262,17 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien*
+Türkei
+Turkmenistan
+Uganda
+Ukraine*
 Ungarn
 Uruguay
 Usbekistan
@@ -1283,6 +1286,23 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+13. Februar
+2002 B
+9. Februar
+1972 B
+30. Juni
+1970 B
+25. März
+1993 N
+25. Februar
+1975 B
+17. Dezember 1975 B
+30. Juni
+1999 B
+25. Juni
+1982 B
+29. Februar
+1988 B
 3. Dezember 1970 B
 26. Januar
 1977 B
@@ -1304,6 +1324,21 @@ Zypern
 31. Mai
 1972 B
 
+14. Mai
+2002
+9. Mai
+1972
+28. September 1970
+1. Januar
+1993
+26. Mai
+1975
+16. März
+1976
+28. September 1999
+23. September 1982
+29. Mai
+1988
 3. März
 1971
 26. April
@@ -1331,8 +1366,6 @@ a
 
 b
 
-14
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
@@ -1346,3 +1379,11 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bilde
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
 auch in der SAR Macau anwendbar.
+
+15
+
+0.748.710.1
+
+16
+
+Luftfahrt
