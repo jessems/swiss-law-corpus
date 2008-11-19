@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocole du 30 novembre 1999 à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexes)"
 lang: "fr"
-version: "2006-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20060424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20060424-fr-pdf-a.pdf"
+version: "2008-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20081120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20081120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 18 mars 20051
 Instrument de ratification déposé par la Suisse le 14 septembre 2005
 Entré en vigueur pour la Suisse le 13 décembre 2005
 
-(Etat le 16 mai 2006)
+(Etat le 20 novembre 2008)
 
 Les Parties,
 déterminées à appliquer la Convention sur la pollution atmosphérique transfrontière
@@ -1204,7 +1204,7 @@ réduction des
 –75 %
 –58 %
 
-Nouvelle teneur selon l'ajustement entré en vigueur le 24 avril 2006 (RO 2006 1885).
+Nouvelle teneur selon l’ajustement entré en vigueur le 24 avril 2006 (RO 2006 1885).
 
 21
 
@@ -5585,19 +5585,24 @@ techniques ayant une efficacité équivalente démontrable, ou que la réduction
 
 Protection de l'équilibre écologique
 
-Champ d’application le 17 février 200618
+Champ d’application le 20 novembre 200818
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Allemagne
+Belgique
 Bulgarie*
+Chypre
 Communauté européenne
+Croatie*
 Danemarka
 Espagne
 Etats-Unis*
 Finlande
+France
+Hongrie
 Lettonie
 Lituanie
 Luxembourg
@@ -5613,12 +5618,17 @@ Suède
 Suisse
 
 21 octobre
+13 septembre
 5 juillet
+11 avril
 23 juin
+7 octobre
 11 juin
 28 janvier
 22 novembre
 23 décembre
+10 avril
+13 novembre
 25 mai
 2 avril
 7 août
@@ -5645,12 +5655,17 @@ b
 Entrée en vigueur
 
 2004
+2007
 2005
+2007 A
 2003 A
+2008
 2002
 2005
 2004
 2003
+2007
+2006
 2004
 2004 A
 2001
@@ -5666,12 +5681,17 @@ Entrée en vigueur
 2005
 
 17 mai
+12 décembre
 3 octobre
+10 juillet
+17 mai
+5 janvier
 17 mai
 17 mai
 17 mai
 17 mai
-17 mai
+9 juillet
+11 février
 17 mai
 17 mai
 17 mai
@@ -5687,12 +5707,17 @@ Entrée en vigueur
 13 décembre
 
 2005
+2007
+2005
+2007
+2005
+2009
 2005
 2005
 2005
 2005
-2005
-2005
+2007
+2007
 2005
 2005
 2005
@@ -5707,13 +5732,13 @@ Entrée en vigueur
 2005
 2005
 
-Déclarations.
-Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
-être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou
-obtenus à la Direction du droit international public (DDIP),
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
+(http://www.dfae.admin.ch/traites).

@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen)"
 lang: "de"
-version: "2006-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20060424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20060424-de-pdf-a.pdf"
+version: "2008-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20081120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20081120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. März 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. September 2005
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 16. Mai 2006)
+(Stand am 20. November 2008)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung durchzuführen;
@@ -43,7 +43,8 @@ bilaterale Verhandlungen über die Verringerung der Emissionen von Stickstoffoxi
 und flüchtigen organischen Verbindungen führen, um das Problem der grenzüberschreitenden Auswirkungen von Ozon anzugehen;
 des Weiteren in Anerkennung dessen, dass Kanada eine weitere Verringerung der
 Schwefelemissionen bis 2010 durch die Durchführung der landesweiten «Acid Rain
-Strategy for Post-2000» (Strategie gegen den sauren Regen nach der JahrtausendAS 2006 259; BBl 2004 3013
+Strategy for Post-2000» (Strategie gegen den sauren Regen nach der Jahrtausendwende)
+AS 2006 259; BBl 2004 3013
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
 Ausgabe dieser Sammlung.
@@ -56,14 +57,13 @@ AS 2006 257
 
 Schutz des ökologischen Gleichgewichts
 
-wende) vornehmen wird und dass die Vereinigten Staaten sich zur Durchführung
-eines Programms zur Verringerung von Stickstoffoxiden im Osten der Vereinigten
-Staaten sowie zur Verringerung von Emissionen verpflichtet haben, die notwendig
-sind, um die nationalen Luftqualitätsnormen für partikelförmige Stoffe zu erfüllen;
+vornehmen wird und dass die Vereinigten Staaten sich zur Durchführung eines
+Programms zur Verringerung von Stickstoffoxiden im Osten der Vereinigten Staaten
+sowie zur Verringerung von Emissionen verpflichtet haben, die notwendig sind, um
+die nationalen Luftqualitätsnormen für partikelförmige Stoffe zu erfüllen;
 entschlossen, hinsichtlich der luftverunreinigenden Stoffe und ihrer Wirkung einen
 Multi-Komponenten-Ansatz zu verfolgen, um die Überschreitung der kritischen
-Eintragsraten und Konzentrationen zu verhindern oder auf ein Minimum zu
-beschränken;
+Eintragsraten und Konzentrationen zu verhindern oder auf ein Minimum zu beschränken;
 unter Berücksichtigung der Emissionen durch bestimmte bestehende Tätigkeiten und
 Anlagen, die für den derzeitigen Grad der Luftverunreinigung verantwortlich sind,
 sowie der Entwicklung künftiger Tätigkeiten und Anlagen;
@@ -104,16 +104,13 @@ Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 in Anbetracht dessen, dass es nach dem am 31. Oktober 19884 in Sofia angenommenen Protokoll betreffend die Bekämpfung von Emissionen von Stickstoffoxiden
 oder ihres grenzüberschreitenden Flusses und dem am 18. November 19915 in Genf
 angenommenen Protokoll betreffend die Bekämpfung von Emissionen flüchtiger
-organischer Verbindungen oder ihres grenzüberschreitenden Flusses bereits
-Bestimmungen zur Bekämpfung von Emissionen von Stickstoffoxiden und flüchtigen
+organischer Verbindungen oder ihres grenzüberschreitenden Flusses bereits Bestimmungen zur Bekämpfung von Emissionen von Stickstoffoxiden und flüchtigen
 organischen Verbindungen gibt und dass die Technischen Anhänge dieser beiden
-Protokolle bereits technische Anleitungen zur Verringerung dieser Emissionen
-enthalten;
+Protokolle bereits technische Anleitungen zur Verringerung dieser Emissionen enthalten;
 ferner in Anbetracht dessen, dass es nach dem am 14. Juni 19946 in Oslo angenommenen Protokoll betreffend die weitere Verringerung von Schwefelemissionen
-bereits Bestimmungen zur Verringerung von Schwefelemissionen gibt, um zur
-Verminderung der sauren Depositionen durch Senkung der Überschreitungen der
-kritischen Schwefeldepositionen, die aus den kritischen Eintragsraten versauernder
-Stoffe entsprechend dem Beitrag oxidierter Schwefelverbindungen zur Gesamtdeposition versauernder Stoffe im Jahr 1990 abgeleitet worden sind, beizutragen;
+bereits Bestimmungen zur Verringerung von Schwefelemissionen gibt, um zur Verminderung der sauren Depositionen durch Senkung der Überschreitungen der kritischen Schwefeldepositionen, die aus den kritischen Eintragsraten versauernder Stoffe
+entsprechend dem Beitrag oxidierter Schwefelverbindungen zur Gesamtdeposition
+versauernder Stoffe im Jahr 1990 abgeleitet worden sind, beizutragen;
 des Weiteren in Anbetracht dessen, dass dieses Protokoll die erste Übereinkunft im
 Rahmen des Übereinkommens ist, die sich speziell mit reduzierten Stickstoffverbindungen befasst;
 eingedenk dessen, dass die Verringerung der Emissionen dieser Stoffe weiteren
@@ -219,8 +216,7 @@ Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
 
-13. bedeutet «kritische Konzentrationen» Schadstoffkonzentrationen in der
-Atmosphäre, oberhalb deren nach dem heutigen Wissensstand unmittelbare
+13. bedeutet «kritische Konzentrationen» Schadstoffkonzentrationen in der Atmosphäre, oberhalb deren nach dem heutigen Wissensstand unmittelbare
 nachteilige Auswirkungen auf Rezeptoren wie Menschen, Pflanzen, Ökosysteme oder Materialien auftreten können;
 14. bedeutet «Gebiet, in dem Massnahmen zur Verminderung von Schadstoffemissionen durchgeführt werden» (Pollutant emissions management area)
 oder «PEMA» ein in Anhang III unter den in Artikel 3 Absatz 9 festgelegten
@@ -229,17 +225,14 @@ Bedingungen bestimmtes Gebiet;
 Einrichtung, Anlage oder Ausrüstung, das oder die Schwefel, Stickstoffoxide,
 flüchtige organische Verbindungen oder Ammoniak direkt oder indirekt in
 die Atmosphäre freisetzt oder freisetzen kann;
-16. bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder
-wesentliche Veränderung nach Ablauf von einem Jahr nach dem Inkrafttreten
-dieses Protokolls begonnen wurde. Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des
-Umweltnutzens einer Veränderung zu entscheiden, ob diese wesentlich ist.
+16. bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder wesentliche Veränderung nach Ablauf von einem Jahr nach dem Inkrafttreten
+dieses Protokolls begonnen wurde. Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Veränderung zu entscheiden, ob diese wesentlich ist.
 Art. 2
 
 Ziel
 
-Ziel dieses Protokolls ist es, die Emissionen von Schwefel, Stickstoffoxiden,
-Ammoniak und flüchtigen organischen Verbindungen, die anthropogenen Ursprungs
-sind und von denen angenommen werden kann, dass sie aufgrund von Versauerung,
+Ziel dieses Protokolls ist es, die Emissionen von Schwefel, Stickstoffoxiden, Ammoniak und flüchtigen organischen Verbindungen, die anthropogenen Ursprungs sind
+und von denen angenommen werden kann, dass sie aufgrund von Versauerung,
 Eutrophierung oder bodennahem Ozon infolge weiträumigen grenzüberschreitenden
 atmosphärischen Transports nachteilige Auswirkungen auf die menschliche Gesundheit, die natürlichen Ökosysteme, Materialien und landwirtschaftliche Kulturen
 haben, zu begrenzen und zu verringern, und soweit wie möglich zu gewährleisten,
@@ -277,8 +270,7 @@ Grundlegende Verpflichtungen
 jenem Anhang angegebenen Fristen ihre jährlichen Emissionen und hält sie auf
 diesem Stand. Jede Vertragspartei begrenzt ihre jährlichen Emissionen umweltschädigender Verbindungen mindestens entsprechend den Verpflichtungen in Anhang II.
 2. Jede Vertragspartei wendet die in den Anhängen IV, V und VI festgelegten
-Grenzwerte auf jede neue ortsfeste Quelle innerhalb einer in jenen Anhängen
-genannten Kategorie ortsfester Quellen an, und zwar vor Ablauf der in Anhang VII
+Grenzwerte auf jede neue ortsfeste Quelle innerhalb einer in jenen Anhängen genannten Kategorie ortsfester Quellen an, und zwar vor Ablauf der in Anhang VII
 angegebenen Fristen. Als Alternative kann eine Vertragspartei andere Strategien zur
 Emissionsminderung anwenden, die für alle Kategorien von Quellen zusammen zu
 äquivalenten Gesamtemissionen führen.
@@ -369,10 +361,7 @@ Hoheitsbereich nicht befolgen.
 
 11. Kanada und die Vereinigten Staaten von Amerika legen bei der Ratifikation,
 Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zum Protokoll dem
-Exekutivorgan ihre jeweiligen Verpflichtungen zur Emissionsverringerung hinsichtlich Schwefels, Stickstoffoxiden und flüchtigen organischen Verbindungen zur
-automatischen Einbeziehung in Anhang II vor.
-12. Die Vertragsparteien nehmen vorbehaltlich des Ergebnisses der ersten nach
-Artikel 10 Absatz 2 vorgesehenen Überprüfung und spätestens ein Jahr nach
+Exekutivorgan ihre jeweiligen Verpflichtungen zur Emissionsverringerung hinsichtlich Schwefels, Stickstoffoxiden und flüchtigen organischen Verbindungen zur automatischen Einbeziehung in Anhang II vor.
 
 7
 
@@ -380,7 +369,8 @@ Artikel 10 Absatz 2 vorgesehenen Überprüfung und spätestens ein Jahr nach
 
 Schutz des ökologischen Gleichgewichts
 
-Abschluss derselben Verhandlungen über weitere Verpflichtungen zur Emissionsverringerung auf.
+12. Die Vertragsparteien nehmen vorbehaltlich des Ergebnisses der ersten nach
+Artikel 10 Absatz 2 vorgesehenen Überprüfung und spätestens ein Jahr nach Abschluss derselben Verhandlungen über weitere Verpflichtungen zur Emissionsverringerung auf.
 Art. 4
 
 Informations- und Technologieaustausch
@@ -401,8 +391,7 @@ den Informations- und Erfahrungsaustausch über die Entwicklung umweltfreundlich
 
 c)
 
-direkte Kontakte und Zusammenarbeit der Industrien, einschliesslich
-Gemeinschaftsunternehmen und
+direkte Kontakte und Zusammenarbeit der Industrien, einschliesslich Gemeinschaftsunternehmen und
 
 d)
 
@@ -422,10 +411,8 @@ Vorschriften und Gepflogenheiten die Bereitstellung von Informationen für die b
 
 a)
 
-die nationalen jährlichen Emissionen von Schwefel, Stickstoffoxiden,
-Ammoniak und flüchtigen organischen Verbindungen sowie Fortschritte
-hinsichtlich der Einhaltung nationaler Emissionshöchstmengen oder anderer
-in Artikel 3 genannter Verpflichtungen;
+die nationalen jährlichen Emissionen von Schwefel, Stickstoffoxiden, Ammoniak und flüchtigen organischen Verbindungen sowie Fortschritte hinsichtlich der Einhaltung nationaler Emissionshöchstmengen oder anderer in
+Artikel 3 genannter Verpflichtungen;
 
 b)
 
@@ -457,8 +444,7 @@ flüchtige organische Verbindungen in Produkten, einschliesslich ihrer Kennzeich
 
 c)
 
-Möglichkeiten der Bewirtschaftung von Siedlungsabfällen, die flüchtige
-organische Verbindungen enthalten;
+Möglichkeiten der Bewirtschaftung von Siedlungsabfällen, die flüchtige organische Verbindungen enthalten;
 
 d)
 
@@ -536,8 +522,7 @@ die Schwefel, Stickstoffoxide, Ammoniak und flüchtige organische Verbindungen e
 i)
 
 sofern kosteneffizient, Massnahmen zur Verringerung von Emissionen aus
-Produkten im Abfall, die flüchtige organische Verbindungen enthalten,
-anwenden.
+Produkten im Abfall, die flüchtige organische Verbindungen enthalten, anwenden.
 
 2. Jede Vertragspartei sammelt und hält Informationen verfügbar über:
 a)
@@ -550,8 +535,7 @@ b)
 
 die Auswirkungen der Immissionskonzentrationen und der Depositionen von
 Schwefel, Stickstoffverbindungen, flüchtigen organischen Verbindungen und
-Ozon auf die menschliche Gesundheit, terrestrische und aquatische
-Ökosysteme und Materialien.
+Ozon auf die menschliche Gesundheit, terrestrische und aquatische Ökosysteme und Materialien.
 
 3. Jede Vertragspartei kann strengere als die in diesem Protokoll geforderten Massnahmen ergreifen.
 Art. 7
@@ -572,10 +556,8 @@ die Massnahmen, die sie zur Durchführung dieses Protokolls getroffen hat.
 Ausserdem gilt:
 i) Wendet eine Vertragspartei nach Artikel 3 Absätze 2 und 3 andere Strategien zur Emissionsminderung an, so dokumentiert sie die angewandten
 Strategien und die Erfüllung der Anforderungen nach jenen Absätzen;
-ii) erachtet eine Vertragspartei bestimmte Grenzwerte nach Artikel 3
-Absatz 3 unter Berücksichtigung von Kosten und Nutzen als technisch
-und wirtschaftlich nicht machbar, so erstattet sie Bericht und rechtfertigt
-es;
+ii) erachtet eine Vertragspartei bestimmte Grenzwerte nach Artikel 3 Absatz 3 unter Berücksichtigung von Kosten und Nutzen als technisch und
+wirtschaftlich nicht machbar, so erstattet sie Bericht und rechtfertigt es;
 
 b)
 
@@ -654,8 +636,7 @@ Die Vertragsparteien fördern Forschung, Entwicklung, Überwachung und Zusammena
 
 a)
 
-die internationale Harmonisierung von Methoden zur Berechnung und
-Bewertung nachteiliger Auswirkungen, mit denen die durch dieses Protokoll
+die internationale Harmonisierung von Methoden zur Berechnung und Bewertung nachteiliger Auswirkungen, mit denen die durch dieses Protokoll
 erfassten Stoffe in Verbindung gebracht werden, zur Verwendung bei der
 Festlegung von kritischen Eintragsraten und kritischen Konzentrationen und,
 sofern angebracht, die Ausarbeitung von Verfahren für eine solche Harmonisierung;
@@ -667,8 +648,7 @@ und flüchtige organische Verbindungen;
 
 c)
 
-die Verbesserung der Überwachungsmethoden und -systeme sowie der
-Modellierung des Transports, der Konzentrationen und der Depositionen von
+die Verbesserung der Überwachungsmethoden und -systeme sowie der Modellierung des Transports, der Konzentrationen und der Depositionen von
 Schwefel, Stickstoffverbindungen und flüchtigen organischen Verbindungen
 sowie der Bildung von Ozon und sekundären partikelförmigen Stoffen;
 
@@ -714,8 +694,7 @@ Energien;
 
 i)
 
-die Wirksamkeit von Techniken zur Begrenzung von Ammoniak für landwirtschaftliche Betriebe und ihre Wirkung auf die lokale und regionale
-Deposition;
+die Wirksamkeit von Techniken zur Begrenzung von Ammoniak für landwirtschaftliche Betriebe und ihre Wirkung auf die lokale und regionale Deposition;
 
 j)
 
@@ -781,8 +760,7 @@ c)
 
 Art. 11
 
-die Verfahren, die Methoden und der Zeitplan für diese Überprüfungen werden von den Vertragsparteien auf einer Tagung des Exekutivorgans festgelegt. Die erste derartige Überprüfung beginnt spätestens ein Jahr nach
-Inkrafttreten dieses Protokolls.
+die Verfahren, die Methoden und der Zeitplan für diese Überprüfungen werden von den Vertragsparteien auf einer Tagung des Exekutivorgans festgelegt. Die erste derartige Überprüfung beginnt spätestens ein Jahr nach Inkrafttreten dieses Protokolls.
 Beilegung von Streitigkeiten
 
 1. Im Fall einer Streitigkeit zwischen zwei oder mehr Vertragsparteien über die
@@ -850,15 +828,13 @@ der Vertragsparteien ihre Annahmeurkunde beim Verwahrer hinterlegt haben, in
 Kraft. Für jede andere Vertragspartei treten Änderungen am neunzigsten Tag nach
 dem Zeitpunkt in Kraft, zu dem die Vertragspartei ihre Urkunde über die Annahme
 derselben hinterlegt hat.
-4. Änderungen der Anhänge dieses Protokolls, ausgenommen die in Absatz 3
-genannten Anhänge, bedürfen der einvernehmlichen Annahme durch die auf einer
+4. Änderungen der Anhänge dieses Protokolls, ausgenommen die in Absatz 3 genannten Anhänge, bedürfen der einvernehmlichen Annahme durch die auf einer
 Tagung des Exekutivorgans anwesenden Vertragsparteien. Eine Änderung eines
 dieser Anhänge tritt nach Ablauf von neunzig Tagen nach dem Zeitpunkt, zu dem sie
 der Exekutivsekretär der Kommission allen Vertragsparteien weitergeleitet hat, für
 die Vertragsparteien in Kraft, die dem Verwahrer keine Notifikation nach Absatz 5
 vorgelegt haben, sofern mindestens sechzehn Vertragsparteien keine solche Notifikation eingereicht haben.
-5. Jede Vertragspartei, die eine Änderung eines Anhangs, ausgenommen die in
-Absatz 3 genannten Anhänge, nicht genehmigen kann, notifiziert dies dem Verwahrer
+5. Jede Vertragspartei, die eine Änderung eines Anhangs, ausgenommen die in Absatz 3 genannten Anhänge, nicht genehmigen kann, notifiziert dies dem Verwahrer
 schriftlich innerhalb von neunzig Tagen ab dem Zeitpunkt der Mitteilung ihrer
 Annahme. Der Verwahrer setzt unverzüglich alle Vertragsparteien über jede dieser
 15
@@ -1000,8 +976,7 @@ A. Für Vertragsparteien innerhalb des geographischen Anwendungsbereichs
 des EMEP
 5. Die Ermittlung der kritischen Eintragsraten (im Sinne des Art. 1) im Hinblick
 auf Stickstoffeinträge mit düngender Wirkung (Eutrophierung) erfolgt nach dem
-«Manual on methodologies and criteria for mapping critical levels/loads and
-geographical areas where they are exceeded». Sie stellen die Höchstmenge der von
+«Manual on methodologies and criteria for mapping critical levels/loads and geographical areas where they are exceeded». Sie stellen die Höchstmenge der von
 einem Ökosystem langfristig ohne Schädigung tolerierbaren eutrophierenden
 Stickstoffdeposition dar. Alle von den Vertragsparteien gemeldeten kritischen Eintragsraten werden zusammengefasst und für die integrierte Bewertungsmodellierung
 verwendet, um bei der Festlegung der Emissionshöchstmengen in Anhang II als
@@ -1018,9 +993,9 @@ akkumulierte Exposition über einem Schwellenwert von 40 ppb) bezeichnet. Der
 AOT40-Wert wird durch Addieren der Differenz zwischen der stündlichen Konzentration (in ppb) und 40 ppb für jede Stunde berechnet, in der die Konzentration
 40 ppb überschreitet.
 7. Die langfristige kritische Ozonkonzentration für landwirtschaftliche Kulturen bei
-einem AOT40 von 3.000 ppb.h für Mai–Juli (als typische Vegetationsperiode verwendet) und während der Stunden mit Tageslicht wurde zur Bestimmung von
-gefährdeten Gebieten herangezogen, in denen die kritische Konzentration überschritten wird. In der für dieses Protokoll durchgeführten Berechnung mit dem
-integrierten Bewertungsmodell wurde als Richtschnur für die Festlegung der Emissionshöchstmengen in Anhang II eine bestimmte Verringerung der Überschreitungen
+einem AOT40 von 3.000 ppb.h für Mai–Juli (als typische Vegetationsperiode verwendet) und während der Stunden mit Tageslicht wurde zur Bestimmung von gefährdeten Gebieten herangezogen, in denen die kritische Konzentration überschritten
+wird. In der für dieses Protokoll durchgeführten Berechnung mit dem integrierten
+Bewertungsmodell wurde als Richtschnur für die Festlegung der Emissionshöchstmengen in Anhang II eine bestimmte Verringerung der Überschreitungen
 angestrebt. Die langfristige kritische Ozonkonzentration für landwirtschaftliche
 Kulturen wird auch als Grundlage für den Schutz anderer Pflanzen wie etwa Bäume
 und die natürliche Vegetation betrachtet. Derzeit werden weitere wissenschaftliche
@@ -2298,8 +2273,8 @@ keines der Stundenmittel den Grenzwert um 100 % überschreitet.
 12
 
 Unter Überwachung ist eine umfassende Tätigkeit zu verstehen, die das Messen von
-Emissionen, das Erstellen von Massenbilanzen usw. umfasst. Sie kann kontinuierlich oder
-diskontinuierlich durchgeführt werden.
+Emissionen, das Erstellen von Massenbilanzen usw. umfasst. Sie kann kontinuierlich
+oder diskontinuierlich durchgeführt werden.
 
 33
 
@@ -2397,9 +2372,9 @@ O2-Bezugsgehalt beträgt 6 % bei festen Brennstoffen und 3 % bei anderen Brennst
 Schutz des ökologischen Gleichgewichts
 
 10. An Land installierte Verbrennungsturbinen mit einer thermischen Nennleistung
-von über 50 MWth: Die NOx-Grenzwerte in mg/Nm3 (bei einem O2-Gehalt von 15 %
-) gelten für eine einzelne Turbine. Die Grenzwerte in Tabelle 2 gelten erst ab einer
-Last von über 70 %.
+von über 50 MWth: Die NOx-Grenzwerte in mg/Nm3 (bei einem O2-Gehalt von
+15 %) gelten für eine einzelne Turbine. Die Grenzwerte in Tabelle 2 gelten erst ab
+einer Last von über 70 %.
 Grenzwerte für NOx-Emissionen aus an Land installierten
 Verbrennungsturbinen
 Tabelle 2
@@ -2632,8 +2607,7 @@ einschlägige Dokumente über mobile Quellen geregelt wird;
 b)
 
 bedeutet «Klebebeschichtung» jeder Prozess, bei dem Klebstoff auf eine
-Oberfläche aufgetragen wird, ausgenommen Klebebeschichtungen und
-Laminierungen zusammen mit Druckprozessen bzw. bei Holz- und Kunststofflaminierungen;
+Oberfläche aufgetragen wird, ausgenommen Klebebeschichtungen und Laminierungen zusammen mit Druckprozessen bzw. bei Holz- und Kunststofflaminierungen;
 
 c)
 
@@ -2686,14 +2660,12 @@ mit einem Höchstgewicht von mehr als 12 t;
 e)
 
 bedeutet «Bandblechbeschichtung» Prozesse, bei denen Bandstahl, rostfreier
-Stahl, beschichteter Stahl, Kupferlegierungen oder Aluminiumstreifen in
-einem fortlaufenden Prozess mit einer filmbildenden Beschichtung oder
-einem Laminat beschichtet werden;
+Stahl, beschichteter Stahl, Kupferlegierungen oder Aluminiumstreifen in einem fortlaufenden Prozess mit einer filmbildenden Beschichtung oder einem
+Laminat beschichtet werden;
 
 f)
 
-bedeutet «chemisch Reinigen und Trockenreinigen» industrielle oder
-gewerbliche Prozesse, bei denen flüchtige organische Verbindungen in einer
+bedeutet «chemisch Reinigen und Trockenreinigen» industrielle oder gewerbliche Prozesse, bei denen flüchtige organische Verbindungen in einer
 Anlage zur Reinigung von Kleidungsstücken, Möbeln oder ähnlichen
 Verbrauchsgütern eingesetzt werden, ausgenommen die manuelle Entfernung
 von Flecken in der Textil- und Bekleidungsindustrie;
@@ -2703,8 +2675,7 @@ g)
 bedeutet «Herstellung von Beschichtungen, Lacken, Druckfarb- und Klebstoffen» die Herstellung von Beschichtungsprodukten, Lacken, Druckfarbund Klebstoffen sowie deren Zwischenprodukte, die in derselben Anlage
 durch Mischung von Pigmenten, Harzen und Klebstoffen mit organischen
 Lösungsmitteln oder anderen Trägerstoffen hergestellt werden. Zu dieser
-Kategorie gehören auch Dispersion, Vordispersion, Erzielen einer bestimmten Viskosität oder Farbtönung sowie die Abfüllung der Endprodukte in
-Behälter;
+Kategorie gehören auch Dispersion, Vordispersion, Erzielen einer bestimmten Viskosität oder Farbtönung sowie die Abfüllung der Endprodukte in Behälter;
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
@@ -2751,8 +2722,7 @@ i)
 
 bedeutet «Herstellung pharmazeutischer Produkte» chemische Synthese,
 Fermentation, Extraktion, Mischung und Fertigstellung pharmazeutischer
-Produkte sowie die Herstellung von Halbfertigprodukten in derselben
-Anlage;
+Produkte sowie die Herstellung von Halbfertigprodukten in derselben Anlage;
 
 41
 
@@ -2782,8 +2752,7 @@ und sonstigen pflanzlichen Bestandteilen, Verarbeitung trockener Rückstände
 zur Herstellung von Tierfutter, Klärung von Fetten und pflanzlichen Ölen aus
 Samen und anderen pflanzlichen und/oder tierischen Bestandteilen;
 
-m) bedeutet «Nachbehandlung von Fahrzeugen» jegliche industrielle oder
-gewerbliche Beschichtung und die damit zusammenhängende Entfettung wie:
+m) bedeutet «Nachbehandlung von Fahrzeugen» jegliche industrielle oder gewerbliche Beschichtung und die damit zusammenhängende Entfettung wie:
 i) die Beschichtung von Strassenfahrzeugen oder Teilen im Zuge einer
 Reparatur, Konservierung oder Verschönerung ausserhalb der Fertigungsanlagen,
 ii) die originale Beschichtung von Strassenfahrzeugen oder Teilen mit
@@ -2841,8 +2810,7 @@ Lösungsmittel, wenn sie für die Tätigkeit wieder eingesetzt werden;
 
 u)
 
-bedeutet «Grenzwert» die maximale Menge eines in den Abgasen einer
-Anlage enthaltenen gasförmigen Stoffes, die beim normalen Betrieb nicht
+bedeutet «Grenzwert» die maximale Menge eines in den Abgasen einer Anlage enthaltenen gasförmigen Stoffes, die beim normalen Betrieb nicht
 überschritten werden darf. Sofern nichts anderes angegeben ist, wird er als
 Schadstoffmasse pro Volumen der Abgase (soweit nicht anders angegeben in
 mg C/Nm3), bezogen auf Standardbedingungen für Temperatur- und Druck
@@ -2856,8 +2824,7 @@ oder Toxizität, unterschieden);
 
 v)
 
-bedeutet «normaler Betrieb» sämtliche Betriebszeiten ausser An- und
-Abfahren der Anlage und Wartungsarbeiten;
+bedeutet «normaler Betrieb» sämtliche Betriebszeiten ausser An- und Abfahren der Anlage und Wartungsarbeiten;
 
 w) werden «für die menschliche Gesundheit schädliche Stoffe» in zwei Kategorien aufgeteilt:
 i) halogenierte VOCs, die ein potentielles Risiko irreversibler Auswirkungen haben, und
@@ -2891,12 +2858,10 @@ Schutz des ökologischen Gleichgewichts
 
 analysen sowie Referenzmessverfahren zur Kalibrierung von Messeinrichtungen sind auf der Grundlage der Normen des Europäischen Komitees für
 Normung (CEN) oder der Internationalen Organisation für Normung (ISO)
-durchzuführen. Bis zur Entwicklung von CEN- oder ISO-Normen sind
-nationale Normen anzuwenden;
+durchzuführen. Bis zur Entwicklung von CEN- oder ISO-Normen sind nationale Normen anzuwenden;
 c)
 
-sofern NMVOC-Emissionsmessungen erforderlich sind, sollten sie kontinuierlich durchgeführt werden, wenn die NMVOC-Emissionen über 10 kg
-organischer Kohlenstoff (Gesamt C) pro Stunde in der nach der Abgasreinigungsanlage liegenden Abgasrohrleitung liegen und die Anlage im Jahr mehr
+sofern NMVOC-Emissionsmessungen erforderlich sind, sollten sie kontinuierlich durchgeführt werden, wenn die NMVOC-Emissionen über 10 kg organischer Kohlenstoff (Gesamt C) pro Stunde in der nach der Abgasreinigungsanlage liegenden Abgasrohrleitung liegen und die Anlage im Jahr mehr
 als 200 Stunden in Betrieb ist. Bei anderen Anlagen sind zumindest diskontinuierliche Messungen erforderlich. Um die Einhaltung dieser Bestimmung
 nachzuweisen, dürfen auch eigene Verfahren eingesetzt werden, sofern sie
 gleich streng sind;
@@ -2940,12 +2905,10 @@ Auswirkungen» zugeordnet ist), sofern der Massenstrom aller zu berücksichtigen
 
 b)
 
-2 mg/m3 (als Masse einzelner Verbindungen) auf Emissionen flüchtiger
-organischer Verbindungen (denen die folgenden Gefahrensätze zugeordnet
+2 mg/m3 (als Masse einzelner Verbindungen) auf Emissionen flüchtiger organischer Verbindungen (denen die folgenden Gefahrensätze zugeordnet
 sind: kann Krebs verursachen, vererbbaren genetischen Schaden hervorrufen,
 Krebs durch Inhalieren verursachen, das ungeborene Kind schädigen oder die
-Fruchtbarkeit beeinträchtigen), sofern der Massenstrom aller zu
-berücksichtigenden Verbindungen mindestens 10 g/h beträgt.
+Fruchtbarkeit beeinträchtigen), sofern der Massenstrom aller zu berücksichtigenden Verbindungen mindestens 10 g/h beträgt.
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
@@ -2964,14 +2927,12 @@ Emissionsminderungen zu erzielen, die denen entsprechen, die bei Anwendung der g
 b)
 
 für diffuse NMVOC-Emissionen gelten die im Folgenden vorgegebenen
-Werte für diffuse Emissionen als Grenzwerte. Sofern der zuständigen
-Behörde jedoch nachgewiesen werden kann, dass dieser Wert für eine
-bestimmte Anlage technisch und wirtschaftlich nicht machbar ist, kann die
-zuständige Behörde für diese Anlage eine Ausnahme erteilen, sofern für die
-menschliche Gesundheit und die Umwelt keine signifikanten Risiken erwartet
-werden. Bei solchen Ausnahmefällen muss der Betreiber der zuständigen
-Behörde zufriedenstellend nachweisen, dass die beste verfügbare Technik
-angewandt wird.
+Werte für diffuse Emissionen als Grenzwerte. Sofern der zuständigen Behörde jedoch nachgewiesen werden kann, dass dieser Wert für eine bestimmte
+Anlage technisch und wirtschaftlich nicht machbar ist, kann die zuständige
+Behörde für diese Anlage eine Ausnahme erteilen, sofern für die menschliche
+Gesundheit und die Umwelt keine signifikanten Risiken erwartet werden. Bei
+solchen Ausnahmefällen muss der Betreiber der zuständigen Behörde zufriedenstellend nachweisen, dass die beste verfügbare Technik angewandt
+wird.
 
 7. Die Grenzwerte für VOC-Emissionen aus den in Nummer 3 definierten Kategorien von Quellen sind in den Nummern 8 bis 21 festgelegt.
 8. Lagerung und Vertrieb von Ottokraftstoffen:
@@ -3536,8 +3497,7 @@ d
 20a, b
 20a, c
 
-Wenn Techniken eingesetzt werden, die die Wiederverwendung rückgewonnener
-Lösungsmittel gestatten, gilt der Grenzwert 150 mg C/Nm3.
+Wenn Techniken eingesetzt werden, die die Wiederverwendung rückgewonnener Lösungsmittel gestatten, gilt der Grenzwert 150 mg C/Nm3.
 Anstatt des Abgaskonzentrationsgrenzwerts und des Grenzwerts für diffuse Emissionen
 von NMVOCs kann ein Gesamtgrenzwert von 5 % des eingesetzten Lösungsmittels
 angewandt werden.
@@ -3584,8 +3544,7 @@ c
 Anstatt des Abgaskonzentrationsgrenzwerts und des Grenzwerts für diffuse Emissionen
 von NMVOCs kann ein Gesamtgrenzwert von 5 % des eingesetzten Lösungsmittels
 angewandt werden.
-Wenn Techniken eingesetzt werden, die die Wiederverwendung rückgewonnener
-Lösungsmittel gestatten, gilt der Grenzwert 150 mg C/Nm3.
+Wenn Techniken eingesetzt werden, die die Wiederverwendung rückgewonnener Lösungsmittel gestatten, gilt der Grenzwert 150 mg C/Nm3.
 Der Grenzwert für diffuse Emissionen schliesst keine Lösungsmittel ein, die als Teil einer
 Zubereitung in einem verschlossenen Behälter verkauft werden.
 
@@ -3806,8 +3765,8 @@ PN1180»;
 
 g)
 
-«CCME. Environmental Code of Practice for Vapour Recovery during
-Vehicle Refueling at Service Stations and Other Gasoline Dispersing Facilities. (Stage II) April 1995. PN1184»;
+«CCME. Environmental Code of Practice for Vapour Recovery during Vehicle Refueling at Service Stations and Other Gasoline Dispersing Facilities.
+(Stage II) April 1995. PN1184»;
 
 55
 
@@ -4022,14 +3981,11 @@ zur Überprüfung der Einhaltung
 Beschreibung bestimmt, die zu überprüfen ist:
 a)
 
-Überprüfung der Einhaltung der in Nummer 6 Buchstabe a des Anhangs
-erwähnten Minderungsmöglichkeit mit einem Gesamtgrenzwert ausgedrückt
+Überprüfung der Einhaltung der in Nummer 6 Buchstabe a des Anhangs erwähnten Minderungsmöglichkeit mit einem Gesamtgrenzwert ausgedrückt
 als Lösungsmittelemissionen je Fertigungseinheit oder entsprechend anders
 lautender Festlegung im Anhang:
-i) für alle Tätigkeiten, bei denen die in Nummer 6 Buchstabe a des
-Anhangs erwähnte Minderungsmöglichkeit verwendet wird, soll der
-Managementplan für Lösungsmittel zur Ermittlung des Verbrauchs
-jährlich erstellt werden. Der Verbrauch lässt sich nach folgender Gleichung ermitteln:
+i) für alle Tätigkeiten, bei denen die in Nummer 6 Buchstabe a des Anhangs erwähnte Minderungsmöglichkeit verwendet wird, soll der Managementplan für Lösungsmittel zur Ermittlung des Verbrauchs jährlich
+erstellt werden. Der Verbrauch lässt sich nach folgender Gleichung ermitteln:
 C = I1 – O8
 Parallel hierzu sollen die in Beschichtungen verwendeten Feststoffe
 ermittelt werden, damit für jedes Jahr die Jahresreferenzemission und die
@@ -4099,8 +4055,7 @@ gewährt werden;
 
 b)
 
-der Referenzpunkt für die Minderung von Emissionen soll so weit wie möglich den Emissionen entsprechen, die sich ohne Minderungsmassnahme
-ergeben hätten.
+der Referenzpunkt für die Minderung von Emissionen soll so weit wie möglich den Emissionen entsprechen, die sich ohne Minderungsmassnahme ergeben hätten.
 
 3. Der folgende Plan gilt für Anlagen, bei denen von einem konstanten Gehalt an
 Feststoffen ausgegangen werden kann, der für die Bestimmung des Referenzpunkts
@@ -4140,8 +4095,7 @@ ermittelt. Feststoffe sind alle Materialien in Beschichtungen, Druckfarben, Lack
 flüchtige organische Verbindungen verflüchtigt haben;
 ii) die jährlichen Referenzemissionen werden errechnet, indem die nach
 Ziffer i ermittelte Menge mit dem entsprechenden Faktor aus der nachstehenden Tabelle multipliziert wird. Die zuständigen Behörden dürfen
-diese Faktoren einzelnen Anlagen anpassen, um die dokumentierte
-gesteigerte Wirksamkeit bei der Verwendung von Feststoffen zu verdeutlichen.
+diese Faktoren einzelnen Anlagen anpassen, um die dokumentierte gesteigerte Wirksamkeit bei der Verwendung von Feststoffen zu verdeutlichen.
 Tätigkeit
 
 Multiplikationsfaktor für Buchstabe b Ziffer ii
@@ -4232,8 +4186,7 @@ VII festgelegt.
 A. Vertragsparteien mit Ausnahme von Kanada und den Vereinigten Staaten
 von Amerika
 Personenkraftwagen und leichte Nutzfahrzeuge
-4. Die Grenzwerte für Kraftfahrzeuge mit mindestens vier Rädern, die für die
-Beförderung von Personen (Kategorie M) und Gütern (Kategorie N) benutzt werden,
+4. Die Grenzwerte für Kraftfahrzeuge mit mindestens vier Rädern, die für die Beförderung von Personen (Kategorie M) und Gütern (Kategorie N) benutzt werden,
 sind in Tabelle 1 angegeben.
 Schwere Nutzfahrzeuge
 5. Die Grenzwerte für Motoren von schweren Nutzfahrzeugen sind in den Tabellen 2
@@ -4802,8 +4755,7 @@ Verbindungen:
 – Tertiärer Butylalkohol
 – Isobutylalkohol
 – Ether, die 5 oder mehr
-Kohlenstoffatome je
-Molekül enthalten
+Kohlenstoffatome je Molekül enthalten
 sonstige sauerstoffhaltige
 Komponentene
 Schwefelgehalt
@@ -5371,8 +5323,7 @@ punkt, ab dem diese Massnahmen spätestens angewandt werden müssen, ist der
 7. Innerhalb eines Jahres nach Inkrafttreten dieses Protokolls für eine Vertragspartei
 stellt sie sicher, dass auf zu pflügenden Flächen ausgebrachter Festmist spätestens
 innerhalb von 24 Stunden nach der Ausbringung eingearbeitet wird, soweit sie dies
-unter Berücksichtigung der örtlichen pedologischen und geomorphologischen
-Bedingungen und der landwirtschaftlichen Betriebsstruktur für durchführbar hält.
+unter Berücksichtigung der örtlichen pedologischen und geomorphologischen Bedingungen und der landwirtschaftlichen Betriebsstruktur für durchführbar hält.
 D. Lagerung von Hofdünger
 8. Innerhalb eines Jahres nach Inkrafttreten dieses Protokolls für eine Vertragspartei
 verwendet sie für neue Güllelager in grossen Schweine- und Geflügelhaltungsbetrieben mit 2000 Mastschweinen oder 750 Sauen bzw. 40 000 Stück Geflügel emissionsarme Lagereinrichtungen oder -verfahren, die nachgewiesenermassen zu einer
@@ -5445,19 +5396,22 @@ gestützten Bericht vor.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 17. Februar 200619
+Geltungsbereich am 20. November 200819
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Belgien
 Bulgarien*
 Dänemarka
 Deutschland
 Europäische Gemeinschaft
 Finnland
+Frankreich
+Kroatien*
 Lettland
 Litauen
 Luxemburg
@@ -5471,9 +5425,12 @@ Slowakei
 Slowenien
 Spanien
 Tschechische Republik
+Ungarn
 Vereinigte Staaten*
 Vereinigtes Königreich*
+Zypern
 
+13. September 2007
 5. Juli
 2005
 11. Juni
@@ -5483,6 +5440,10 @@ Vereinigtes Königreich*
 23. Juni
 2003 B
 23. Dezember 2003
+10. April
+2007
+7. Oktober
+2008
 25. Mai
 2004
 2. April
@@ -5507,9 +5468,13 @@ Vereinigtes Königreich*
 2005
 12. August
 2004
+13. November 2006
 22. November 2004
 8. Dezember 2005
+11. April
+2007 B
 
+12. Dezember 2007
 3. Oktober
 2005
 17. Mai
@@ -5520,6 +5485,10 @@ Vereinigtes Königreich*
 2005
 17. Mai
 2005
+9. Juli
+2007
+5. Januar
+2009
 17. Mai
 2005
 17. Mai
@@ -5545,10 +5514,14 @@ Vereinigtes Königreich*
 2005
 17. Mai
 2005
+11. Februar
+2007
 17. Mai
 2005
 8. März
 2005
+10. Juli
+2007
 
 *
 
@@ -5568,4 +5541,4 @@ Das Prot. gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/vertraege).
