@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accordo del 15 aprile 1994 che istituisce l'Organizzazione mondiale del commercio (con allegati)"
 lang: "it"
-version: "2004-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20041111/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20041111-it-pdf-a.pdf"
+version: "2008-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20081120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20081120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 16 dicembre 19942
 Ratificato dalla Svizzera con strumenti depositati il 1° giugno 1995
 Entrato in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 8 marzo 2005)
+(Stato 20 novembre 2008)
 
 Le Parti del presente Accordo
 riconoscendo che le loro relazioni nel campo del commercio e delle attività economiche dovrebbero essere finalizzate ad innalzare il tenore di vita, a garantire la piena
@@ -5935,6 +5935,9 @@ Designazione delle merci
 
 5810.10
 
+5810.99
+5811.00
+
 Ricami chimici o aeriennes, e ricami a fondo tagliato, in pezza, in
 strisce o in motivi
 Ricami di cotone, in pezza, in strisce o in motivi, n.s.a.
@@ -5943,10 +5946,6 @@ n.s.a.
 Ricami di altre materie tessili, in pezza, in strisce o in motivi, n.s.a.
 Prodotti tessili in pezza, impunturati, trapuntati o altrimenti riuniti
 
-5810.91
-5810.92
-5810.99
-5811.00
 Cap. 59
 
 Tessuti impregnati, spalmati, ricoperti o stratificati ecc.
@@ -5990,6 +5989,9 @@ manufatti simili per altri usi tecnici
 Veli e tele da buratti, anche confezionati
 Tessuti e feltri dei tipi utilizzati nelle macchine per cartiere o per
 macchine simili, di peso inferiore a 650 g/m2
+
+5810.91
+5810.92
 
 5902.10
 5902.20
@@ -7022,13 +7024,13 @@ Designazione delle merci
 
 Ovatte, garze, bende e prodotti analoghi
 
-
- Stoffe a maglia tessute o non tessute spalmate, ricoperte o laminate
- con materie plastiche
-
- Bauli, valigie e valigette con superficie esterna prevalentemente di
- materie tessili
-
+⎫
+⎬ Stoffe a maglia tessute o non tessute spalmate, ricoperte o laminate
+⎭ con materie plastiche
+⎫
+⎬ Bauli, valigie e valigette con superficie esterna prevalentemente di
+⎪ materie tessili
+⎭
 Calzature con suole e tomaie di feltro di lana
 Tomaie per calzature aventi il 50% o più della superficie esterna di
 materie tessili
@@ -15458,11 +15460,10 @@ Consiglio per gli scambi di servizi
 307
 
 0.632.20
-
-Tariffe doganali
-
 Articolo XXV
 Articolo XXVI
+
+Tariffe doganali
 
 Assistenza tecnica
 Rapporti con altre organizzazioni internazionali
@@ -17087,6 +17088,7 @@ xvi) servizi finanziari di consulenza, intermediazione e altro, relativamente a
 tutte le attività elencate nei commi da v) a xv), ivi compresi referenze
 bancarie e informazioni commerciali, ricerche e consulenze in merito
 ad investimenti e portafoglio, consulenze su acquisizioni e ristrutturazioni e strategie aziendali.
+
 b)
 
 Per prestatore di servizi finanziari s’intende una persona fisica o giuridica di
@@ -17352,6 +17354,7 @@ di un altro fornitore di servizi; e
 iii) di utilizzare protocolli operativi di loro scelta nel fornire un servizio,
 diversi da quelli necessari per garantire la disponibilità di reti e servizi
 di trasporto di telecomunicazioni al grande pubblico.
+
 c)
 
 Ciascun Membro garantisce altresì che i fornitori di servizi di qualsiasi altro
@@ -17399,7 +17402,6 @@ v)
 limitazioni al collegamento di circuiti privati, in affitto o di proprietà, a
 tali reti o servizi, nonché a circuiti affittati o di proprietà di un altro fornitore di servizi; o
 vi) obblighi di notifica, registrazione e licenza.
-
 g)
 
 In deroga a quanto disposto nei precedenti paragrafi della presente sezione,
@@ -18298,8 +18300,7 @@ b)
 
 l’uso in questione può essere consentito soltanto se precedentemente l’aspirante utilizzatore ha cercato di ottenere l’autorizzazione del titolare secondo
 eque condizioni e modalità commerciali e se le sue iniziative non hanno avuto esito positivo entro un ragionevole periodo di tempo. Un Membro può
-derogare a questo requisito nel caso di un’emergenza nazionale o di altre
-circostanze di estrema urgenza oppure in caso di uso pubblico non commerciale. In situazioni d’emergenza nazionale o in altre circostanze d’estrema
+derogare a questo requisito nel caso di un’emergenza nazionale o di altre circostanze di estrema urgenza oppure in caso di uso pubblico non commerciale. In situazioni d’emergenza nazionale o in altre circostanze d’estrema
 urgenza il titolare viene tuttavia informato quanto prima possibile. Nel caso
 di uso pubblico non commerciale, quando la pubblica amministrazione o
 l’impresa, senza fare una ricerca di brevetto, sanno o hanno evidenti motivi
@@ -19634,8 +19635,7 @@ Procedure dei panel
 2. Le procedure dei panel dovrebbero consentire una flessibilità sufficiente a garantire relazioni di alta qualità da parte dei panel, senza inutilmente ritardare i lavori dei
 panel.
 3. Dopo aver consultato le Parti della controversia, i componenti del panel stabiliscono, il più presto possibile e ogniqualvolta possibile entro una settimana da quando sono stati concordati la composizione e il mandato del panel, il calendario dei
-lavori del panel, tenendo conto, se del caso, delle disposizioni dell’articolo 4,
-paragrafo 9.
+lavori del panel, tenendo conto, se del caso, delle disposizioni dell’articolo 4, paragrafo 9.
 4. Nello stabilire il calendario dei lavori, il panel prevede tempi sufficienti a permettere alle Parti della controversia di preparare le loro comunicazioni.
 5. I panel dovrebbero stabilire scadenze precise entro le quali le Parti devono presentare le loro comunicazioni scritte e le Parti dovrebbero rispettare tali scadenze.
 6. Ciascuna delle Parti della controversia deposita le sue comunicazioni scritte
@@ -20137,8 +20137,7 @@ suddetto periodo ragionevole da parte del Membro interessato.
 
 Qualora le disposizioni di un Acc. contemplato relative a misure prese da amministrazioni
 o da autorità regionali o locali sul territorio di un Membro contengano disposizioni
-diverse dalle disposizioni del presente par., prevalgono le disposizioni dell’Acc.
-contemplato in questione.
+diverse dalle disposizioni del presente par., prevalgono le disposizioni dell’Acc. contemplato in questione.
 
 Acc. che istituisce l’organizzazione mondiale del commercio
 
@@ -20440,8 +20439,6 @@ ricevimento delle prime comunicazioni scritte delle Parti:
 
 2–3 settimane
 
-b)
-
 data, ora e luogo della prima riunione di merito
 con le Parti; sessione con i terzi:
 
@@ -20473,39 +20470,37 @@ sezione descrittiva della relazione:
 
 2 settimana
 
-g)
-
 presentazione della relazione interinale,
 comprensiva di constatazioni e conclusioni, alle Parti:
 
 2–4 settimane
-
-h)
 
 termine entro il quale le Parti possono richiedere
 la revisione di una o più sezioni della relazione:
 
 1 settimane
 
-i)
-
 periodo di revisione da parte del panel,
 comprese eventuali ulteriori riunioni con le Parti:
 
 2 settimane
-
-j)
 
 presentazione della relazione finale alle Parti
 della controversia:
 
 2 settimane
 
-k)
-
 distribuzione ai Membri della relazione finale:
 
 3 settimane
+
+b)
+
+g)
+h)
+i)
+j)
+k)
 
 Il calendario di cui sopra può essere modificato alla luce di sviluppi imprevisti. Se
 necessario si convocano ulteriori riunioni con le Parti.
@@ -20752,16 +20747,17 @@ internazionale sulle carni bovine254
 
 [RU 1995 2597. RU 1998 2699]
 
-0.632.20
-
 Acc. che istituisce l’organizzazione mondiale del commercio
 
-Campo d'applicazione dell’accordo l'11 novembre 2004
-Stati partecipanti
+0.632.20
+
+Campo d'applicazione il 20 novembre 2008255
+Governi
 
 Albania
 Angola
 Antigua e Barbuda
+Arabia Saudita
 Argentina
 Armenia
 Australia
@@ -20782,34 +20778,33 @@ Burundi
 Cambogia
 Camerun
 Canada
+Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
-Cina (Taiwan)a
-Hong Kongb
-Macaoc
+Hong Konga
+Macaob
 Cipro
 Colombia
-Comunità europea
+Comunità europe (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Croazia
-Cuba
 Côte d'Ivoire
-Danimarca
-Dominica
-Ecuador
-Egitto
+
+255
 
 Ratifica
 
 Entrata in vigore
+Statuto di Membro
 
 8 settembre
 1° dicembre
 1° gennaio
+11 dicembre
 1° gennaio
 5 febbraio
 1° gennaio
@@ -20830,10 +20825,11 @@ Entrata in vigore
 13 ottobre
 13 dicembre
 1° gennaio
+23 luglio
+1° gennaio
 19 ottobre
 1° gennaio
 11 dicembre
-1° gennaio
 1° gennaio
 1° gennaio
 30 luglio
@@ -20843,17 +20839,12 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-30 novembre
-20 aprile
 1° gennaio
-1° gennaio
-1° gennaio
-21 gennaio
-30 giugno
 
 2000
 1996
 1995
+2005
 1995
 2003
 1995
@@ -20874,10 +20865,11 @@ Entrata in vigore
 2004
 1995
 1995
+2008
+1995
 1996
 1995
 2001
-2002
 1995
 1995
 1995
@@ -20887,19 +20879,24 @@ Entrata in vigore
 1997
 1995
 1995
-2000
 1995
-1995
-1995
-1995
-1996
-1995
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 421
 
 0.632.20
 
-Stati partecipanti
+Governi
 
+Croazia
+Cuba
+Danimarca
+Dominica
+Dominicana, Repubblica
+Ecuador
+Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
@@ -20938,14 +20935,6 @@ Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
-Madagascar
-Malawi
-Malaysia
-Maldive
-Mali
-Malta
-Marocco
 422
 
 Tariffe doganali
@@ -20953,7 +20942,15 @@ Tariffe doganali
 Ratifica
 
 Entrata in vigore
+Statuto di Membro
 
+30 novembre
+20 aprile
+1° gennaio
+1° gennaio
+9 marzo
+21 gennaio
+30 giugno
 7 maggio
 10 aprile
 13 novembre
@@ -20992,15 +20989,14 @@ Entrata in vigore
 1° settembre
 31 maggio
 1° gennaio
-4 aprile
-17 novembre
-31 maggio
-1° gennaio
-31 maggio
-31 maggio
-1° gennaio
-1° gennaio
 
+2000
+1995
+1995
+1995
+1995
+1996
+1995
 1995
 1996
 1999
@@ -21039,21 +21035,19 @@ Entrata in vigore
 1995
 2001
 1995
-2003
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-
-0.632.20
 
 Acc. che istituisce l’organizzazione mondiale del commercio
 
-Stati partecipanti
+Governi
 
+Macedonia
+Madagascar
+Malawi
+Malaysia
+Maldive
+Mali
+Malta
+Marocco
 Mauritania
 Maurizio
 Messico
@@ -21081,8 +21075,6 @@ Portogallo
 Qatar
 Regno Unito
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Saint Kitts e Nevis
@@ -21093,18 +21085,22 @@ Senegal
 Sierra Leone
 Singapore
 Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Suriname
-Svezia
 
 Ratifica
 
-Entrata in vigore
+0.632.20
 
+Entrata in vigore
+Statuto di Membro
+
+4 aprile
+17 novembre
+31 maggio
+1° gennaio
+31 maggio
+31 maggio
+1° gennaio
+1° gennaio
 31 maggio
 1° gennaio
 1° gennaio
@@ -21133,8 +21129,6 @@ Entrata in vigore
 1° gennaio
 31 maggio
 1° gennaio
-9 marzo
-1° gennaio
 22 maggio
 21 febbraio
 1° gennaio
@@ -21144,14 +21138,15 @@ Entrata in vigore
 23 luglio
 1° gennaio
 1° gennaio
-30 luglio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
 
+2003
+1995
+1995
+1995
+1995
+1995
+1995
+1995
 1995
 1995
 1995
@@ -21180,20 +21175,11 @@ Entrata in vigore
 1995
 1995
 1995
-1995
-1995
 1996
 1996
 1995
 1995
 1996
-1995
-1995
-1995
-1995
-1995
-1995
-1995
 1995
 1995
 1995
@@ -21202,49 +21188,73 @@ Entrata in vigore
 
 0.632.20
 
-Tariffe doganali
+Governi
 
-Stati partecipanti
-
-Ratifica
-
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
+Suriname
+Svezia
 Svizzera
 Swaziland
+Taiwan (Taipei cinese)c
 Tanzania
 Thailandia
 Togo
+Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
+Ucraina
 Uganda
 Ungheria
 Uruguay
 Venezuela
+Vietnam
 Zambia
 Zimbabwe
+a
+
+b
+
+c
+
+Tariffe doganali
+
+Ratifica
 
 1° giugno
 
-*
-
-a
-
 Entrata in vigore
+Statuto di Membro
 
 1995
 
+30 luglio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
 1° luglio
 1° gennaio
 1° gennaio
 1° gennaio
+1° gennaio
 31 maggio
+27 luglio
 1° marzo
 29 marzo
 26 marzo
+16 maggio
 1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
+11 gennaio
 1° gennaio
 3 marzo
 
@@ -21257,29 +21267,35 @@ Entrata in vigore
 1995
 1995
 1995
+2002
 1995
 1995
 1995
+2007
+1995
+1995
+1995
+2008
+1995
+1995
+1995
+1995
+2007
 1995
 1995
 
-Riserve e dichiarazioni
-Le riserve e dichiarazioni, ad eccezione dell’obiezione della Svizzera, non sono pubblicate
-nella RU. Il testo inglese può essere consultato sul sito internet dell’Agenzia internazionale
-dell’energia atomica (AIEA): www.iaea.org oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-Dal 1° gennaio 2002 il Territorio doganale a sé stante Taiwan, Penghu, Kinmen e Matsu è
-Dal 1° gennaio 1995 al 30 giugno 1997, Hong Kong era un membro fondatore
-dell’Organizzazione mondiale del commercio (OMC) come Colonia della Corona del Regno
-Unito. Dal 1° luglio 1997, Hong Kong è diventata una Regione amministrativa speciale
-(RAS) della Repubblica Popolare Cinese e ha ritenuta lo statuto di Territorio doganale a sé
-stante. Hong Kong rimane membro dell'OMC colla denominazione Hong Kong, Cina.membro dell’Organizzazione mondiale del commercio (OMC) colla denominazione Taipei cinese.
-c Dal 1 gennaio 1995 al 19 dicembre 1999, Macao era un membro fondatore
-dell’Organizzazione mondiale del commercio nella sua qualità de colonia del Portogallo.
-Dal 20 dicembre 1999, Macao è diventata una Regione amministrativa speciale (RAS) della
-Repubblica Popolare Cinese. Però Macao rimane membro dell'OMC colla denominazione
-Macao, Cina.
-b
+Dal 1° gen. 1995 al 30 giu. 1997, Hong Kong era un membro fondatore
+dell’Organizzazione mondiale del commercio (OMC) come Colonia della Corona del
+Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa
+speciale (RAS) della Repubblica Popolare Cinese e ha ritenuta lo statuto di Territorio
+doganale a sé stante. Hong Kong rimane membro dell'OMC colla denominazione Hong
+Kong, Cina.
+Dal 1 gen. 1995 al 19 dic. 1999, Macao era un membro fondatore dell’Organizzazione
+mondiale del commercio nella sua qualità de colonia del Portogallo. Dal 20 dic. 1999,
+Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
+Cinese. Però Macao rimane membro dell'OMC colla denominazione Macao, Cina.
+Dal 1° gen. 2002 il Territorio doganale a sé stante Taiwan, Penghu, Kinmen e Matsu è
+membro dell’Organizzazione mondiale del commercio (OMC) colla denominazione Taipei
+cinese.
 
 424
