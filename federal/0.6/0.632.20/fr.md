@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accord du 15 avril 1994 instituant l'Organisation mondiale du commerce (avec annexes)"
 lang: "fr"
-version: "2004-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20041111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20041111-fr-pdf-a.pdf"
+version: "2008-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20081120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20081120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 16 décembre 19941
 Instrument de ratification déposé par la Suisse le 1er juin 1995
 Entré en vigueur pour la Suisse le 1er juillet 1995
 
-(Etat le 8 mars 2005)
+(Etat le 20 novembre 2008)
 
 Les Parties au présent accord,
 Reconnaissant que leurs rapports dans le domaine commercial et économique devraient être orientés vers le relèvement des niveaux de vie, la réalisation du plein
@@ -110,8 +110,7 @@ Accord instituant l’organisation mondiale du commerce
 0.632.20
 
 5. En vue de rendre plus cohérente l’élaboration des politiques économiques au
-niveau mondial, l’OMC coopérera, selon qu’il sera approprié, avec le Fonds monétaire international et avec la Banque internationale pour la reconstruction et le
-développement et ses institutions affiliées.
+niveau mondial, l’OMC coopérera, selon qu’il sera approprié, avec le Fonds monétaire international et avec la Banque internationale pour la reconstruction et le développement et ses institutions affiliées.
 Art. IV
 
 Structure de l’OMC
@@ -1451,8 +1450,7 @@ b)
 
 Dans le cas de la référence à la date du GATT de 1994 que contient le
 par. 6 a) de l’art. II dudit accord, la date applicable en ce qui concerne une
-liste de concessions annexée au présent protocole sera la date du présent
-protocole.
+liste de concessions annexée au présent protocole sera la date du présent protocole.
 
 6. En cas de modification ou de retrait de concessions relatives à des mesures non
 tarifaires figurant dans la Partie III des listes, les dispositions de l’art. XXVIII du
@@ -3959,8 +3957,7 @@ le premier jour du 37e mois après que l’Accord sur l’OMC aura pris effet,
 des produits qui représentaient pas moins de 17 % du volume total des
 importations des produits visés à l’Annexe effectuées par le Membre en
 1990. Les produits devant être intégrés par les Membres devront provenir de
-chacun des quatre groupes ci-après: peignés et filés, tissus, articles
-confectionnés et vêtements;
+chacun des quatre groupes ci-après: peignés et filés, tissus, articles confectionnés et vêtements;
 
 b)
 
@@ -4398,12 +4395,11 @@ concernés.
 être prises à titre provisoire à condition que la demande de consultations et la notification à l’OSpT soient adressées dans un délai de cinq jours ouvrables au plus après
 leur adoption. Si les consultations n’aboutissent pas à un accord, l’OSpT en sera
 informé au moment de leur achèvement et, en tout état de cause, dans un délai de
-60 jours au plus à compter de la date de mise en œuvre des mesures. L’OSpT procédera dans les moindres délais à l’examen de la question et adressera des
-recommandations appropriées aux Membres concernés dans les 30 jours. Si les
-consultations aboutissent à un accord, les Membres en informeront l’OSpT dès leur
-achèvement et, en tout état de cause, dans un délai de 90 jours au plus à compter de
-la date de mise en œuvre des mesures. L’OSpT pourra adresser les recommandations
-qu’il jugera appropriées aux Membres concernés.
+60 jours au plus à compter de la date de mise en œuvre des mesures. L’OSpT procédera dans les moindres délais à l’examen de la question et adressera des recommandations appropriées aux Membres concernés dans les 30 jours. Si les consultations
+aboutissent à un accord, les Membres en informeront l’OSpT dès leur achèvement
+et, en tout état de cause, dans un délai de 90 jours au plus à compter de la date de
+mise en œuvre des mesures. L’OSpT pourra adresser les recommandations qu’il
+jugera appropriées aux Membres concernés.
 12. Un Membre pourra maintenir les mesures auxquelles il aura recouru conformément aux dispositions du présent article: a) pendant un maximum de trois ans sans
 prorogation, ou b) jusqu’à ce que le produit considéré soit intégré dans le cadre du
 GATT de 1994, si cela intervient plus tôt.
@@ -4431,9 +4427,9 @@ Accord instituant l’organisation mondiale du commerce
 tion sera appliquée prorata temporis à toute période pendant laquelle il y aurait
 chevauchement.
 15. Si une mesure de sauvegarde est appliquée au titre du présent article à un produit pour lequel une limitation était déjà en vigueur au titre de l’AMF pendant la
-période de 12 mois précédant l’entrée en vigueur de l’Accord sur l’OMC ou conformément aux dispositions de l’art. 2 ou de l’art. 6, le niveau de la nouvelle limitation
-sera celui qui est défini au paragraphe 8, à moins que la nouvelle limitation n’entre
-en vigueur dans un délai d’un an à compter:
+période de 12 mois précédant l’entrée en vigueur de l’Accord sur l’OMC ou
+conformément aux dispositions de l’art. 2 ou de l’art. 6, le niveau de la nouvelle
+limitation sera celui qui est défini au paragraphe 8, à moins que la nouvelle limitation n’entre en vigueur dans un délai d’un an à compter:
 a)
 
 de la date de notification indiquée au par. 15 de l’art. 2 pour l’élimination de
@@ -5143,6 +5139,8 @@ de papier
 5307.10
 5307.20
 
+5311.00
+
 Fils de lin, simples
 Fils de lin, retors ou câblés
 Fils de jute ou d’autres fibres textiles libériennes, simples
@@ -5163,15 +5161,6 @@ Tissus de jute ou d’autres fibres textiles libériennes, autres
 qu’écrus
 Tissus d’autres fibres textiles végétales; tissus de fils de papier
 
-5308.20
-5308.90
-5309.11
-5309.19
-5309.21
-5309.29
-5310.10
-5310.90
-5311.00
 Ch. 54
 
 Filaments synthétiques ou artificiels
@@ -5200,6 +5189,15 @@ Fils de polyester, partiellement orientés, simples, nda,
 non cond. pour la vente au détail
 Fils de polyester, simples, sans torsion, nda, non conditionnés
 pour la vente au détail
+
+5308.20
+5308.90
+5309.11
+5309.19
+5309.21
+5309.29
+5310.10
+5310.90
 
 5402.20
 5402.31
@@ -5806,6 +5804,8 @@ Désignation des marchandises
 
 5601.29
 
+5609.00
+
 Ouates d’autres matières textiles et articles en ces ouates,
 autres que articles hygiéniques
 Tontisses, nœuds et noppes (boutons) de matières textiles
@@ -5841,6 +5841,20 @@ Filets à mailles nouées, de ficelles/cordes/cordages, nda et
 filets confect. en autres matières text.
 Articles en fils ou lames, ficelles, cordes ou cordages, nda
 
+Ch. 57
+
+Tapis et autres revêtements de sol en matières textiles
+
+5701.10
+5701.90
+5702.10
+
+Tapis de laine ou de poils fins, à points noués ou enroulés
+Tapis d’autres matières textiles, à points noués ou enroulés
+Tapis dits «Kelim», «Schumacks» «Karamanie» et tapis
+similaires tissés à la main
+Revêtements de sol en coco
+
 5601.30
 5602.10
 5602.21
@@ -5863,20 +5877,6 @@ Articles en fils ou lames, ficelles, cordes ou cordages, nda
 5608.11
 5608.19
 5608.90
-5609.00
-Ch. 57
-
-Tapis et autres revêtements de sol en matières textiles
-
-5701.10
-5701.90
-5702.10
-
-Tapis de laine ou de poils fins, à points noués ou enroulés
-Tapis d’autres matières textiles, à points noués ou enroulés
-Tapis dits «Kelim», «Schumacks» «Karamanie» et tapis
-similaires tissés à la main
-Revêtements de sol en coco
 
 5702.20
 
@@ -7214,13 +7214,13 @@ ex 9404.90
 
 Désignation des marchandises
 
-
-
-
-
-
-
-
+⎫
+⎬
+⎭
+⎫
+⎬
+⎪
+⎭
 
 Ouates, gazes, bandes et articles analogues
 Tissus tissés, tissus de bonneterie ou tissus non tissés enduits
@@ -8226,7 +8226,8 @@ Les procédures d’évaluation de la conformité comprennent, entre autres, les
 vérification et d’assurance de la conformité; les procédures d’enregistrement,
 d’accréditation et d’homologation; et leurs combinaisons.
 4. Organisme ou système international
-Organisme ou système ouvert aux organismes compétents d’au moins tous les Membres.
+Organisme ou système ouvert aux organismes compétents d’au moins tous les
+Membres.
 5. Organisme ou système régional
 Organisme ou système qui n’est ouvert aux organismes compétents que de certains
 des Membres.
@@ -10134,7 +10135,8 @@ valeur transactionnelle de marchandises identiques, vendues à un niveau
 commercial différent et/ou en quantité différente, ajustée pour tenir compte
 des différences que le niveau commercial et/ou la quantité auraient pu
 entraîner, à la condition que de tels ajustements, qu’ils conduisent à une
-augmentation ou une diminution de la valeur, puissent se fonder sur des éléments de preuve produits établissant clairement qu’ils sont raisonnables et
+augmentation ou une diminution de la valeur, puissent se fonder sur des
+éléments de preuve produits établissant clairement qu’ils sont raisonnables et
 exacts.
 
 2. Lorsque les coûts et frais visés au par. 2 de l’art. 8 seront compris dans la valeur
@@ -10161,7 +10163,8 @@ valeur transactionnelle de marchandises similaires, vendues à un niveau
 commercial différent et/ou en quantité différente, ajustée pour tenir compte
 des différences que le niveau commercial et/ou la quantité auraient pu
 entraîner, à la condition que de tels ajustements, qu’ils conduisent à une
-augmentation ou une diminution de la valeur, puissent se fonder sur des éléments de preuve produits établissant clairement qu’ils sont raisonnables et
+augmentation ou une diminution de la valeur, puissent se fonder sur des
+éléments de preuve produits établissant clairement qu’ils sont raisonnables et
 exacts.
 
 192
@@ -16433,11 +16436,10 @@ Conseil du commerce des services
 317
 
 0.632.20
-
-Tarifs douaniers
-
 Art. XXV
 Art. XXVI
+
+Tarifs douaniers
 
 Coopération technique
 Rapports avec d’autres organisations internationales
@@ -17110,8 +17112,7 @@ i) à la prévention des pratiques de nature à induire en erreur et frauduleuse
 contrats de services;
 
 L’exception concernant l’ordre public ne peut être invoquée que dans les cas où une
-menace véritable et suffisamment grave pèse sur l’un des intérêts fondamentaux de la
-société.
+menace véritable et suffisamment grave pèse sur l’un des intérêts fondamentaux de la société.
 
 329
 
@@ -17909,9 +17910,11 @@ d’accords bilatéraux ou multilatéraux en vigueur à la date d’entrée en v
 l’Accord sur l’OMC.
 2. L’Accord, y compris les procédures de règlement des différends qui y sont prévues, ne s’appliquera pas aux mesures qui affectent:
 a)
-b)
 
 les droits de trafic, quelle que soit la façon dont ils ont été accordés; ou
+
+b)
+
 les services directement liés à l’exercice des droits de trafic,
 exception faite de ce qui est prévu au par. 3 de la présente annexe.
 
@@ -22026,14 +22029,15 @@ Accord international sur la viande bovine248
 
 Accord instituant l’organisation mondiale du commerce
 
-Champ d’application de l’accord le 11 novembre 2004
-Etats parties
+Champ d'application le 20 novembre 2008249
+Gouvernements
 
 Afrique du Sud
 Albanie
 Allemagne
 Angola
 Antigua-et-Barbuda
+Arabie Saoudite
 Argentine
 Arménie
 Australie
@@ -22052,124 +22056,115 @@ Bulgarie
 Burkina Faso
 Burundi
 Cambodge
-Cameroun*
+Cameroun
 Canada
+Cap-Vert
 Chili
 Chine
-Chine (Taiwan)a
-Hong Kongb
-Macaoc
+Hong Konga
+Macaob
 Chypre
 Colombie
 Communauté européenne
+(CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba
-Danemark
-Djibouti
-Dominique
+
+249
 
 Ratification
 
 Entrée en vigueur
+Statut de Membre
 
 1er janvier
-8 septembre
+1995
+8 septembre 2000
 1er janvier
-1er décembre
+1995
+1er décembre 1996
 1er janvier
+1995
+11 décembre 2005
+1995
 1er janvier
 5 février
+2003
+1er janvier
+1995
+1er janvier
+1995
+1er janvier
+1995
+1995
 1er janvier
 1er janvier
+1995
 1er janvier
-1er janvier
-1er janvier
-1er janvier
+1995
+1995
 1er janvier
 22 février
-13 septembre
+1996
+13 septembre 1995
 31 mai
+1995
 1er janvier
+1995
 1er janvier
-1er décembre
+1995
+1er décembre 1996
 3 juin
+1995
 23 juillet
+1995
 13 octobre
-13 décembre
+2004
+13 décembre 1995
 1er janvier
+1995
+23 juillet
+2008
 1er janvier
-11 décembre
+1995
+11 décembre 2001
 1er janvier
+1995
 1er janvier
-1er janvier
+1995
 30 juillet
+1995
 30 avril
+1995
 1er janvier
 27 mars
 1er janvier
 1er janvier
 1er janvier
-1er janvier
-30 novembre
-20 avril
-1er janvier
-31 mai
-1er janvier
 
 1995
-2000
-1995
-1996
-1995
-1995
-2003
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-2004
-1995
-1995
-1995
-2001
-2002
-1995
-1995
-1995
-1995
-1995
 1997
 1997
 1995
 1995
-1995
-2000
-1995
-1995
-1995
-1995
+
+Une version du champ d’’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 433
 
 0.632.20
 
-Etats parties
+Gouvernements
 
+Côte d'Ivoire
+Croatie
+Cuba
+Danemark
+Djibouti
+Dominique
 Egypte
 El Salvador
 Emirats arabes unis
@@ -22209,13 +22204,6 @@ Lesotho
 Lettonie
 Liechtenstein
 Lituanie
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Malawi
-Maldives
-
 434
 
 Tarifs douaniers
@@ -22223,105 +22211,105 @@ Tarifs douaniers
 Ratification
 
 Entrée en vigueur
+Statut de Membre
 
+1er janvier
+1995
+30 novembre 2000
+20 avril
+1995
+1er janvier
+1995
+31 mai
+1995
+1995
+1er janvier
 30 juin
+1995
 7 mai
+1995
 10 avril
+1996
 21 janvier
+1996
 1er janvier
-13 novembre
+1995
+13 novembre 1999
 1er janvier
+1995
 14 janvier
+1996
+1995
 1er janvier
 1er janvier
+1995
+1995
 1er janvier
 23 octobre
+1996
 14 juin
+2000
 1er janvier
+1995
 1er janvier
+1995
 22 février
+1996
 21 juillet
+1995
 25 octobre
+1995
 31 mai
+1995
 1er janvier
+1995
 30 janvier
+1996
 1er janvier
+1995
 1er janvier
+1995
 1er janvier
+1995
 1er janvier
+1995
 1er janvier
+1995
 1er janvier
+1995
 21 avril
+1995
 1er janvier
+1995
 9 mars
+1995
 1er janvier
+1995
 11 avril
+2000
+1995
 1er janvier
-20 décembre
+20 décembre 1998
 1er janvier
+1995
 31 mai
+1995
 10 février
-1er septembre
-31 mai
-1er janvier
-4 avril
-17 novembre
-1er janvier
-31 mai
-31 mai
-
-1995
-1995
-1996
-1996
-1995
 1999
-1995
-1996
-1995
-1995
-1995
-1996
-2000
-1995
-1995
-1996
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-2000
-1995
-1998
-1995
-1995
-1999
-1995
+1er septembre 1995
+31 mai
 2001
-1995
-2003
-1995
-1995
-1995
-1995
-
-0.632.20
 
 Accord instituant l’organisation mondiale du commerce
 
-Etats parties
+Gouvernements
 
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -22361,17 +22349,20 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Sénégal
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
 
 Ratification
 
-Entrée en vigueur
+0.632.20
 
+Entrée en vigueur
+Statut de Membre
+
+1er janvier
+4 avril
+17 novembre
+1er janvier
+31 mai
+31 mai
 31 mai
 1er janvier
 1er janvier
@@ -22411,13 +22402,13 @@ Entrée en vigueur
 1er janvier
 21 février
 1er janvier
-26 juillet
-1er janvier
-23 juillet
-1er janvier
-1er janvier
-30 juillet
 
+1995
+2003
+1995
+1995
+1995
+1995
 1995
 1995
 1995
@@ -22457,37 +22448,38 @@ Entrée en vigueur
 1995
 1996
 1995
-1996
-1995
-1995
-1995
-1995
-1995
-
 435
 
 0.632.20
 
-Etats parties
+Gouvernements
 
+Salomon, Iles
+Sénégal
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
 Sri Lanka
 Suède
 Suisse
 Suriname
 Swaziland
+Taïwan (Taipei chinois)c
 Tanzanie
 Tchad
 Thaïlande
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turquie
+Ukraine
 Uruguay
 Venezuela
+Vietnam
 Zambie
 Zimbabwe
-*
-
 a
 
 b
@@ -22503,32 +22495,37 @@ Ratification
 1er juin
 
 Entrée en vigueur
+Statut de Membre
 
 1995
 
+26 juillet
+1er janvier
+23 juillet
+1er janvier
+1er janvier
+30 juillet
 1er janvier
 1er janvier
 1er juillet
 1er janvier
 1er janvier
 1er janvier
+1er janvier
 19 octobre
 1er janvier
 31 mai
+27 juillet
 1er mars
 29 mars
 26 mars
+16 mai
 1er janvier
 1er janvier
+11 janvier
 1er janvier
 3 mars
 
-1995
-1995
-1995
-1995
-1995
-1995
 1996
 1995
 1995
@@ -22539,14 +22536,23 @@ Entrée en vigueur
 1995
 1995
 1995
+1995
+2002
+1995
+1996
+1995
+1995
+2007
+1995
+1995
+1995
+2008
+1995
+1995
+2007
+1995
+1995
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Depuis le 1er janv. 2002, le Territoire douanier distinct Taiwan, Penghu, Kinmen et Matsu
-(Taipei chinois) est membre de l’Organisation mondiale du Commerce (OMC) sous le
-nom de Taipei chinois.
 Du 1er janv. 1995 au 30 juin 1997, Hong Kong était membre fondateur de l’Organisation
 mondiale du Commerce (OMC) en tant que Colonie de la Couronne du Royaume-Uni.
 Depuis le 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
@@ -22556,3 +22562,6 @@ Du 1er janv. 1995 au 19 déc. 1999, Macao était membre fondateur de l’OMC en 
 colonie du Portugal. Le 20 déc. 1999, Macao est devenue une Région administrative
 spéciale (RAS) de la République populaire de Chine. Cependant Macao reste membre de
 l’OMC en utilisant le nom, Macao, Chine.
+Depuis le 1er janv. 2002, le Territoire douanier distinct Taiwan, Penghu, Kinmen et Matsu
+(Taipei chinois) est membre de l’Organisation mondiale du Commerce (OMC) sous le
+nom de Taipei chinois.
