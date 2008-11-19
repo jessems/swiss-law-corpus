@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "D 3 13.01"
-title: "Règlement d'application de la loi sur l'imposition des personnes physiques - Impôt sur la fortune"
+title: "Règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune"
 lang: "fr"
-version: "2007-11-15"
-source: "https://www.lexfind.ch/tolv/175854/fr"
+version: "2008-11-20"
+source: "https://www.lexfind.ch/tolv/175855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31459"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur l'imposition
-des personnes physiques - Impôt sur la fortune
+Règlement d’application de la loi sur l’imposition
+des personnes physiques – Impôt sur la fortune
 (RIPP-III)
 
 D 3 13.01
@@ -19,22 +19,22 @@ Tableau historique
 du 19 décembre 2001
 (Entrée en vigueur : 29 décembre 2001)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu les articles 5, 6 et 7, lettre a, de la loi sur l'imposition des personnes physiques - Impôt sur la fortune (LIPP-III ), du 22 septembre 2000 (ci-après : LIPP-III);
-vu l'article 3, alinéa 1, de la loi sur l'imposition dans le temps des personnes physiques (LIPP-II), du 31 août 2000 (ci-après : LIPP-II),
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu les articles 5, 6 et 7, lettre a, de la loi sur l’imposition des personnes physiques – Impôt sur la fortune (LIPP-III ), du 22 septembre 2000 (ci-après : LIPP-III);
+vu l’article 3, alinéa 1, de la loi sur l’imposition dans le temps des personnes physiques (LIPP-II), du 31 août 2000 (ci-après : LIPP-II),
 arrête :
 
 Chapitre I Estimation des titres non cotés
 Art. 1 Estimation des titres non cotés
-Dans la mesure où elles ne dérogent pas à l'article 3, alinéa 1, LIPP-II, et aux articles 4, alinéa 1, et 5, LIPP-III, les « Instructions concernant l'estimation des titres non cotés en vue de
-l'impôt sur la fortune », éditées par la Conférence des fonctionnaires fiscaux d'Etat (actuellement, la Conférence suisse des impôts) et l'administration fédérale des contributions, section
-d'estimation des titres, sont applicables.
+Dans la mesure où elles ne dérogent pas à l’article 3, alinéa 1, LIPP-II, et aux articles 4, alinéa 1, et 5, LIPP-III, les « Instructions concernant l’estimation des titres non cotés en vue de
+l’impôt sur la fortune », éditées par la Conférence des fonctionnaires fiscaux d’Etat (actuellement, la Conférence suisse des impôts) et l’administration fédérale des contributions, section
+d’estimation des titres, sont applicables.
 
 Chapitre II Echelle des rentes viagères
 Art. 2 Rentes viagères : taux de capitalisation
-1 Les rentes viagères visées à l'article 6, LIPP-III, sont capitalisées d'après l'échelle suivante :
+1 Les rentes viagères visées à l’article 6, LIPP-III, sont capitalisées d’après l’échelle suivante :
 Le capital est évalué à :
-22 fois la rente annuelle jusqu'à l'âge de 44 ans
+22 fois la rente annuelle jusqu’à l’âge de 44 ans
 20 fois la rente annuelle de 45 à 49 ans
 18fois la rente annuelle de 50 à 54 ans
 16 fois la rente annuelle de 55 à 59 ans
@@ -57,27 +57,27 @@ de 85 à 89 ans
 
 à partir de 90 ans
 
-2 L'âge pris en considération est celui de la personne sur la tête de laquelle les rentes viagères sont constituées, déterminé au 31 décembre de l'année pour laquelle l'impôt est dû.
-3 Lorsque les rentes viagères découlent d'un contrat souscrit auprès d'une compagnie d'assurance, la rente annuelle au sens du premier alinéa comprend également les participations
-aux excédents payées, durant l'année fiscale en cours, en sus de la rente garantie.
+2 L’âge pris en considération est celui de la personne sur la tête de laquelle les rentes viagères sont constituées, déterminé au 31 décembre de l’année pour laquelle l’impôt est dû.
+3 Lorsque les rentes viagères découlent d’un contrat souscrit auprès d’une compagnie d’assurance, la rente annuelle au sens du premier alinéa comprend également les participations
+aux excédents payées, durant l’année fiscale en cours, en sus de la rente garantie.
 
-Chapitre III Taux de capitalisation servant à l'estimation des immeubles locatifs
+Chapitre III Taux de capitalisation servant à l’estimation des immeubles locatifs
 Art. 3 Principes
-1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l'article 7, lettre a, LIPP-III, sont fixés sur la base des transactions constatées
-sur le marché immobilier entre le 1er janvier de l'année précédant l'année fiscale et le 30 juin de l'année fiscale.
+1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l’article 7, lettre a, LIPP-III, sont fixés sur la base des transactions constatées
+sur le marché immobilier entre le 1er janvier de l’année précédant l’année fiscale et le 30 juin de l’année fiscale.
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
-1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l'année fiscale, par l'office financier du logement.
-Art. 4 (6) Taux de capitalisation
-Pour l'année fiscale 2007, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 5,97% pour les immeubles de logements dont l'âge est inférieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
-b) 6,80% pour les immeubles de logements dont l'âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l'assujettissement;
+1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office financier du logement.
+Art. 4 (7) Taux de capitalisation
+Pour l’année fiscale 2008, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 4,96% pour les immeubles de logements dont l’âge est inférieur à 20 ans au 31 décembre ou à la fin de l’assujettissement;
+b) 6,75% pour les immeubles de logements dont l’âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l’assujettissement;
 c) 7,00% pour les immeubles HBM, HLM, HCM, et HM;
-d) 5,47% pour les immeubles commerciaux et autres immeubles locatifs.
+d) 5,56% pour les immeubles commerciaux et autres immeubles locatifs.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 5 Entrée en vigueur
-1 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-2 Il est applicable pour la première fois à l'année fiscale 2001 (impôts déterminés selon le système postnumerando).
+1 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+2 Il est applicable pour la première fois à l’année fiscale 2001 (impôts déterminés selon le système postnumerando).
 
 RSG
 
@@ -101,6 +101,7 @@ Entrée en vigueur
 23.11.2005
 06.12.2006
 07.11.2007
+12.11.2008
 
 31.12.2002
 04.12.2003
@@ -108,6 +109,7 @@ Entrée en vigueur
 01.12.2005
 14.12.2006
 15.11.2007
+20.11.2008
 
 Modifications :
 1. n.t. : 4
@@ -116,3 +118,4 @@ Modifications :
 4. n.t. : 4
 5. n.t. : 4
 6. n.t. : 4
+7. n.t. : 4
