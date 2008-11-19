@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocollo del 30 novembre 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2006-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20060424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20060424-it-pdf-a.pdf"
+version: "2008-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20081120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20081120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 18 marzo 20052
 Ratificato con strumenti depositati dalla Svizzera il 14 settembre 2005
 Entrato in vigore per la Svizzera il 13 dicembre 2005
 
-(Stato 16 maggio 2006)
+(Stato 20 novembre 2008)
 
 Le Parti,
 determinate a dare effetto alla Convenzione sull’inquinamento transfrontaliero a
@@ -1165,7 +1165,7 @@ riferimento 1990)
 –73 %
 –75 %
 
-Nuovo testo giusta l'adeguamento, entrato in vigore il 24 apr. 2006 (RU 2006 1885).
+Nuovo testo giusta l’adeguamento, entrato in vigore il 24 apr. 2006 (RU 2006 1885).
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico
 
@@ -5471,16 +5471,21 @@ Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposfer
 
 0.814.327
 
-Campo d’applicazione il 17 febbraio 200619
-Stati Parte
+Campo d'applicazione il 20 novembre 200819
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Belgio
 Bulgaria*
-Comunità Europea
+Ceca, Repubblica
+Cipro
+Comunità europea
+Croazia*
 Danimarcaa
 Finlandia
+Francia
 Germania
 Lettonia
 Lituania
@@ -5489,19 +5494,24 @@ Norvegia
 Paesi Bassib
 Portogallo
 Regno Unito*
-Repubblica ceca
-Rumania*
+Romania*
 Slovacchia
 Slovenia
 Spagna
 Stati Uniti*
 Svezia
 Svizzera
+Ungheria
 
+13 settembre
 5 luglio
+12 agosto
+11 aprile
 23 giugno
+7 ottobre
 11 giugno
 23 dicembre
+10 aprile
 21 ottobre
 25 maggio
 2 aprile
@@ -5510,7 +5520,6 @@ Svizzera
 5 febbraio
 16 febbraio
 8 dicembre
-12 agosto
 5 settembre
 28 aprile
 4 maggio
@@ -5518,6 +5527,7 @@ Svizzera
 22 novembre
 28 marzo
 14 settembre
+13 novembre
 
 *
 
@@ -5528,10 +5538,15 @@ b
 
 Entrata in vigore
 
+2007
 2005
+2004
+2007 A
 2003 A
+2008
 2002
 2003
+2007
 2004
 2004
 2004 A
@@ -5540,7 +5555,6 @@ Entrata in vigore
 2004
 2005
 2005
-2004
 2003
 2005
 2004
@@ -5548,11 +5562,17 @@ Entrata in vigore
 2004
 2002
 2005
+2006
 
+12 dicembre
 3 ottobre
 17 maggio
+10 luglio
+17 maggio
+5 gennaio
 17 maggio
 17 maggio
+9 luglio
 17 maggio
 17 maggio
 17 maggio
@@ -5562,14 +5582,23 @@ Entrata in vigore
 17 maggio
 8 marzo
 17 maggio
-17 maggio
 27 luglio
-17 mai
 17 maggio
 17 maggio
-17 mai
+17 maggio
+17 maggio
 13 dicembre
+11 febbraio
 
+2007
+2005
+2005
+2007
+2005
+2009
+2005
+2005
+2007
 2005
 2005
 2005
@@ -5585,22 +5614,18 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
+2007
 
-Dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si possono
-consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non s’applica alle Isole Färöer né alla Groenlandia.
 Per il Regno in Europa.
 
-Una versione d'campo di applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 77
 
