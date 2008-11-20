@@ -4,8 +4,8 @@ sr: "0.431.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/866"
 title: "Accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico (con all. e atto finale)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/866/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-866-20070101-it-pdf-a.pdf"
+version: "2008-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/866/20081121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-866-20081121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso il 26 ottobre 2004
 Approvato dall’Assemblea federale il 17 dicembre 20041
 Entrato in vigore mediante scambio di note il 1° gennaio 2007
 
-(Stato 27 dicembre 2006)
+(Stato 21 novembre 2008)
 
 La Confederazione Svizzera,
 in seguito denominata «Svizzera»
@@ -99,7 +99,7 @@ salva l’ottemperanza alle disposizioni del presente Accordo, di modificare uni
 
 2
 
-Cooperazione nel settore statistico – Acc. con la CE
+Cooperazione nel settore statistico. Acc. con la CE
 
 0.431.026.81
 
@@ -195,7 +195,7 @@ nell’allegato B.
 
 4
 
-Cooperazione nel settore statistico – Acc. con la CE
+Cooperazione nel settore statistico. Acc. con la CE
 
 Art. 9
 
@@ -271,10 +271,10 @@ António Vitorino
 
 6
 
-Cooperazione nel settore statistico – Acc. con la CE
+Cooperazione nel settore statistico. Acc. con la CE
 
 0.431.026.81
-Allegato A
+Allegato A2
 
 Atti giuridici nel settore statistico di cui all’articolo 2
 Adattamento settoriale
@@ -294,186 +294,203 @@ pag. 1), modificato da:
 –
 
 32002 R 2056: regolamento (CE) n. 2056/2002 del Parlamento europeo e del
-Consiglio, del 5 novembre 2002 (GU L 317 del 21.11.2002, pag. 1).
+Consiglio, del 5 novembre 2002 (GU L 317 del 21.11.2002, pag. 1),
+
+–
+
+32002 R 1614: regolamento (CE) n. 1614/2002 della Commissione, del
+6 settembre 2002 (GU L 244 del 12.9.2002, pag. 7).
 
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
+come in appresso:
 a)
 
-I primi anni di riferimento per i quali la Svizzera deve compilare statistiche
-sono i seguenti:
-– per l’allegato 1 sezione 5 (primo anno di riferimento) e sezione 11
-(periodo di transizione), l’anno civile 2002,
-– per l’allegato 2, sezione 5 (primo anno di riferimento) e sezione 10
-(periodo di transizione), l’anno civile 2002 per tutte le statistiche
-annuali, l’anno civile 2003 per le caratteristiche biennali da 20210 a
-20310, l’anno civile 2002 per la caratteristica triennale 23110, l’anno
-civile 2004 per la caratteristica quadriennale 16135, l’anno civile 2003
-per le caratteristiche quadriennali 15420, 15441 e 15442,
-– per l’allegato 3, sezione 5 (primo anno di riferimento) e sezione 10
-(periodo di transizione), l’anno civile 2002 per tutte le statistiche
-annuali, l’anno civile 2002 per le caratteristiche quinquennali relative
-alla divisione 52, l’anno civile 2003 per le caratteristiche quinquennali
-relative alla divisione 51, l’anno civile 2005 per le caratteristiche quinquennali relative alla divisione 50,
-– per l’allegato 4 sezione 5 (primo anno di riferimento) e sezione 10
-(periodo di transizione), l’anno civile 2002 per tutte le statistiche
-annuali, l’anno civile 2003 per le caratteristiche biennali da 20210 a
-20310, l’anno civile 2002 per le caratteristiche quadriennali 16131 e
+La Svizzera non è tenuta alla disaggregazione per regione dei dati richiesta
+da questo regolamento.
+
+b)
+
+La Svizzera è esonerata dal fornire dati disaggregati al livello a 4 cifre della
+NACE REV 1.
+
+c)
+
+La Svizzera è esonerata dal fornire i dati richiesti da questo regolamento per
+le unità di attività economica.
+
+398 R 2700: regolamento (CE) n. 2700/98 della Commissione, del 17 dicembre
+1998, relativo alle definizioni delle caratteristiche per le statistiche strutturali sulle
+imprese (GU L 344 del 18.12.1998, pag. 49), modificato da:
+
+2
+
+–
+
+32002 R 1614: regolamento (CE) n. 1614/2002 della Commissione, del
+6 settembre 2002 (GU L 244 del 12.9.2002, pag. 7),
+
+–
+
+32003 R 1670: regolamento (CE) n. 1670/2003 della Commissione, del
+1° settembre 2003 (GU L 244 del 29.9.2003, pag. 74).
+
+Nuovo testo giusta la Dec. 2/2008 del comitato statistico Comunità/Svizzera, adottata il
+21 nov. 2008, in vigore dal 21 nov. 2008 (RU 2009 1041).
 
 7
 
 0.431.026.81
 
-–
-–
-–
-
 Documentazione
-
-16132, l’anno civile 2003 per le caratteristiche triennali 23110, 23120,
-15420, 15441 e 15442,
-per l’allegato 5 sezione 5 (primo anno di riferimento) e sezione 9
-(periodo di transizione), l’anno civile 2002,
-per l’allegato 6 sezione 5 (primo anno di riferimento) e sezione 10
-(periodo di transizione), l’anno civile 2004,
-per l’allegato 7 sezione 5 (primo anno di riferimento) e sezione 10
-(periodo di transizione), l’anno civile 2003.
-
-b)
-
-Ai fini degli allegati da 1 a 7, il periodo di transizione non eccederà di più di
-4 anni i primi anni di riferimento per la compilazione delle statistiche di cui
-alla sezione 5 di tali allegati, tenendo conto delle modifiche di cui alla lettera a).
-
-c)
-
-Per gli allegati 1, 2, 3, 4 e 5, la Svizzera è esonerata dal fornire dati come da
-modifica di cui alla lettera a) per gli anni 2002, 2003, 2004 e 2005.
-
-d)
-
-Per gli allegati 6 e 7, la Svizzera è esonerata dal fornire dati come da modifica di cui alla lettera a) per gli anni 2003, 2004, 2005 e 2006.
-
-e)
-
-La Svizzera non è vincolata dalla disaggregazione regionale dei dati quale
-prescritta dal presente regolamento.
-
-f)
-
-La Svizzera è esonerata dal fornire dati disaggregati al livello a 4 cifre della
-NACE REV 1.
-
-g)
-
-La Svizzera è esonerata dal fornire i dati richiesti dal presente regolamento
-per le unità di attività economica.
-
-398 R 2700: regolamento (CE) n. 2700/98 della Commissione, del 17 dicembre
-1998, relativo alle definizioni delle caratteristiche per le statistiche strutturali sulle
-imprese (GU L 344 del 18.12.1998, pag. 49), modificato da:
-–
-
-32002 R 2056: regolamento (CE) n. 2056/2002 del Parlamento europeo e del
-Consiglio, del 5 novembre 2002 (GU L 317 del 21.11.2002, pag. 1).
 
 398 R 2701: regolamento (CE) n. 2701/98 della Commissione, del 17 dicembre
 1998, relativo alle serie di dati da elaborare per le statistiche strutturali sulle imprese
 (GU L 344 del 18.12.1998, pag. 81), modificato da:
 –
 
-32002 R 2056: regolamento (CE) n. 2056/2002 del Parlamento europeo e del
-Consiglio, del 5 novembre 2002 (GU L 317 del 21.11.2002, pag. 1).
+32002 R 1614: regolamento (CE) n. 1614/2002 della Commissione, del
+6 settembre 2002 (GU L 244 del 12.9.2002, pag. 7),
+
+–
+
+32003 R 1669: regolamento (CE) n. 1669/2003 della Commissione, del
+1° settembre 2003 (GU L 244 del 29.9.2003, pag. 57).
 
 398 R 2702: regolamento (CE) n. 2702/98 della Commissione, del 17 dicembre
 1998, relativo al formato tecnico per la trasmissione delle statistiche strutturali sulle
 imprese (GU L 344 del 18.12.1998, pag. 102), modificato da:
 –
 
-32002 R 2056: regolamento (CE) n. 2056/2002 del Parlamento europeo e del
-Consiglio, del 5 novembre 2002 (GU L 317 del 21.11.2002, pag. 1).
+32002 R 1614: regolamento (CE) n. 1614/2002 della Commissione, del
+6 settembre 2002 (GU L 244 del 12.9.2002, pag. 7),
+
+–
+
+32003 R 1668: regolamento (CE) n. 1668/2003 della Commissione, del
+1° settembre 2003 (GU L 244 del 29.9.2003, pag. 32),
+
+–
+
+32006 R 1792: regolamento (CE) n. 1792/2006 della Commissione, del
+23 ottobre 2006 (GU L 362 del 20.12.2006, pag. 1).
 
 399 R 1618: regolamento (CE) n. 1618/1999 della Commissione, del 23 luglio 1999,
 relativo ai criteri di valutazione della qualità delle statistiche strutturali sulle imprese
 (GU L 192 del 24.7.1999, pag. 11).
+399 R 1225: regolamento (CE) n. 1225/99 della Commissione, del 27 maggio 1999,
+relativo alle definizioni delle caratteristiche per le statistiche dei servizi di assicurazione (GU L 154 del 19.6.1999, pag. 1).
+399 R 1227: regolamento (CE) n. 1227/99 della Commissione, del 28 maggio 1999,
+relativo al formato tecnico per la trasmissione delle statistiche dei servizi di assicurazione (GU L 154 del 19.6.1999, pag. 75), modificato da:
+–
+
+32006 R 1792: regolamento (CE) n. 1792/2006 della Commissione, del
+23 ottobre 2006 (GU L 362 del 20.12.2006, pag. 1).
+
+399 R 1228: regolamento (CE) n. 1228/99 della Commissione, del 28 maggio 1999,
+relativo alle serie di dati da elaborare per le statistiche dei servizi di assicurazione
+(GU L 154 del 19.6.1999, pag. 91), modificato da:
+–
+
+32006 R 1792: regolamento (CE) n. 1792/2006 della Commissione, del
+23 ottobre 2006 (GU L 362 del 20.12.2006, pag. 1).
+
+32003 R 1668: regolamento (CE) n. 1668/2003 della Commissione, del 1° settembre
+2003, che attua il regolamento (CE, Euratom) n. 58/97 del Consiglio per quanto
+riguarda il formato tecnico da usare per la trasmissione delle statistiche strutturali
+sulle imprese e che modifica il regolamento (CE) n. 2702/98 della Commissione
+relativo al formato tecnico per la trasmissione delle statistiche strutturali sulle imprese (GU L 244 del 29.9.2003, pag. 32), modificato da:
+–
 
 8
 
-Cooperazione nel settore statistico – Acc. con la CE
+32006 R 1792: regolamento (CE) n. 1792/2006 della Commissione, del
+23 ottobre 2006 (GU L 362 del 20.12.2006, pag. 1).
+
+Cooperazione nel settore statistico. Acc. con la CE
 
 0.431.026.81
 
-399 R 1225: regolamento (CE) n. 1225/1999 della Commissione, del 27 maggio
-1999, relativo alle definizioni delle caratteristiche per le statistiche dei servizi di
-assicurazione (GU L 154 del 19.6.1999, pag. 1).
-399 R 1227: regolamento (CE) n. 1227/1999 della Commissione, del 28 maggio
-1999, relativo al formato tecnico per la trasmissione delle statistiche dei servizi di
-assicurazione (GU L 154 del 19.6.1999, pag. 75).
-399 R 1228: regolamento (CE) n. 1228/1999 della Commissione, del 28 maggio
-1999, relativo alle serie di dati da elaborare per le statistiche dei servizi di assicurazione (GU L 154 del 19.6.1999, pag. 91).
+32003 R 1669: regolamento (CE) n. 1669/2003 della Commissione, del 1° settembre
+2003, recante attuazione del regolamento (CE, Euratom) n. 58/97 del Consiglio
+relativamente alle serie di dati da elaborare per le statistiche strutturali sulle imprese
+e che modifica il regolamento (CE) n. 2701/98 relativo alle serie di dati da elaborare
+per le statistiche strutturali sulle imprese (GU L 244 del 29.9.2003, pag. 57).
+32003 R 1670: regolamento (CE) n. 1670/2003 della Commissione, del 1° settembre
+2003, recante attuazione del regolamento (CE, Euratom) n. 58/97 del Consiglio
+relativamente alle definizioni delle caratteristiche per le statistiche strutturali sulle
+imprese e che modifica il regolamento (CE) n. 2700/98 della Commissione relativo
+alle definizioni delle caratteristiche per le statistiche strutturali sulle imprese (GU
+L 244 del, 29.9.2003, pag. 74).
 398 R 1165: regolamento (CE) n. 1165/98 del Consiglio, del 19 maggio 1998,
-relativo alle statistiche congiunturali (GU L 162 del 5.6.1998, pag. 1), attuato da:
+relativo alle statistiche congiunturali (GU L 162 del 5.6.1998, pag. 1), modificato da:
 –
 
-32001 R 0586: regolamento (CE) n. 586/2001 della Commissione, del
-26 marzo 2001, recante attuazione, per quanto riguarda la definizione di raggruppamenti principali di industrie (RPI), del regolamento (CE) n. 1165/98
-del Consiglio relativo alle statistiche congiunturali (GU L 86 del 27.3.2001,
-pag. 11),
+32005 R 1158: regolamento (CE) n. 1158/2005 del Parlamento europeo e del
+Consiglio, del 6 luglio 2005 (GU L 191 del 22.7.2005, pag. 1),
 
 –
 
-32001 R 0588: regolamento (CE) n. 588/2001 della Commissione, del
-26 marzo 2001, recante attuazione, per quanto riguarda la definizione delle
-variabili, del regolamento (CE) n. 1165/98 del Consiglio relativo alle statistiche congiunturali (GU L 86 del 27.3.2001, pag. 18).
+32006 R 1503: regolamento (CE) n. 1503/2006 della Commissione, del
+28 settembre 2006 (GU L 281 del 12.10.2006, pag. 15).
 
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-a)
+come in appresso:
+La Svizzera è esonerata dal fornire dati disaggregati al livello a 4 cifre della NACE
+REV 1.
+32001 R 0586: regolamento (CE) n. 586/2001 della Commissione, del 26 marzo
+2001, recante attuazione, per quanto riguarda la definizione di raggruppamenti
+principali di industrie (RPI), del regolamento (CE) n. 1165/98 del Consiglio relativo
+alle statistiche congiunturali (GU L 86 del 27.3.2001, pag. 11), modificato da:
+–
 
-La Svizzera fornisce dati a decorrere dal primo trimestre del 2007.
+32006 R 1503: regolamento (CE) n. 1503/2006 della Commissione, del
+28 settembre 2006 (GU L 281 del 12.10.2006, pag. 15),
 
-b)
+–
 
-La Svizzera è esonerata dal fornire dati disaggregati al livello a 4 cifre della
-NACE REV 1.
+32007 R 0656: regolamento (CE) n. 656/2007 della Commissione, del
+14 giugno 2007 (GU L 155 del 15.6.2007, pag. 3).
 
 393 R 2186: regolamento (CEE) n. 2186/93 del Consiglio, del 22 luglio 1993, relativo al coordinamento comunitario dello sviluppo dei registri di imprese utilizzati a
 fini statistici (GU L 196 del 5.8.1993, pag. 1).
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-a)
-
-La Svizzera pone in atto le misure necessarie per conformarsi a questo regolamento entro il 1° gennaio 2006.
-
-b)
-
-Alla Svizzera non si applica la voce 1, lettera k) dell’allegato II di questo
-regolamento.
-
-Statistiche dei trasporti del turismo
-398 R 1172: regolamento (CE) n. 1172/1998 del Consiglio, del 25 maggio 1998,
+come in appresso:
+Alla Svizzera non si applica la voce 1 lettera k) dell’allegato II del regolamento.
+Statistiche dei trasporti e del turismo
+398 R 1172: regolamento (CE) n. 1172/98 del Consiglio, del 25 maggio 1998,
 relativo alla rilevazione statistica dei trasporti di merci su strada (GU L 163 del
 6.6.1998, pag. 1), modificato da:
 –
 
-399 R 2691: regolamento (CE) n. 2691/1999 della Commissione, del 17 dicembre 1999 (GU L 326 del 18.12.1999, pag. 39).
-
+399 R 2691: regolamento (CE) n. 2691/99 della Commissione, del
+17 dicembre 1999 (GU L 326 del 18.12.1999, pag. 39),
 9
 
 0.431.026.81
+–
 
 Documentazione
 
-Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso:
-La Svizzera raccoglierà i dati richiesti da questo regolamento al più tardi a decorrere
-dall’inizio del 2006.
+32006 R 1792: regolamento (CE) n. 1792/2006 della Commissione, del
+23 ottobre 2006 (GU L 362 del 20.12.2006, pag. 1).
+
 32001 R 2163: regolamento (CE) n. 2163/2001 della Commissione, del 7 novembre
 2001, relativo alle modalità tecniche di trasmissione dei dati per le statistiche del
 trasporto di merci su strada (GU L 291 dell’8.11.2001, pag. 13).
+32004 R 0642: regolamento (CE) n. 642/2004 della Commissione, del 6 aprile 2004,
+relativo ai requisiti di precisione applicabili ai dati raccolti in virtù del regolamento
+(CE) n. 1172/98 del Consiglio relativo alla rilevazione statistica dei trasporti di
+merci su strada (GU L 102 del 7.4.2004, pag. 26).
+32007 R 0833: regolamento (CE) n. 833/2007 della Commissione, del 16 luglio
+2007, che stabilisce la data di scadenza del periodo transitorio di cui al regolamento
+(CE) n. 1172/98 del Consiglio relativo alla rilevazione statistica dei trasporti di
+merci su strada (GU L 185 del 17.7.2007, pag. 9).
 32003 R 0006: regolamento (CE) n. 6/2003 della Commissione, del 30 dicembre
 2002, relativo alla diffusione di statistiche sui trasporti di merci su strada (GU L 1
 del 4.1.2003, pag. 45).
+393 D 0704: decisione 93/704/CE del Consiglio, del 30 novembre 1993, relativa alla
+creazione di una banca di dati comunitaria sugli incidenti stradali (GU L 329 del
+30.12.1993, pag. 63).
 32003 R 0091: regolamento (CE) n. 91/2003 del Parlamento europeo e del Consiglio, del 16 dicembre 2002, relativo alle statistiche dei trasporti ferroviari (GU L 14
 del 21.1.2003, pag. 1), modificato da:
 –
@@ -481,12 +498,55 @@ del 21.1.2003, pag. 1), modificato da:
 32003 R 1192: regolamento (CE) n. 1192/2003 della Commissione, del
 3 luglio 2003 (GU L 167 del 4.7.2003, pag. 13).
 
-Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-La Svizzera raccoglierà i dati richiesti da questo regolamento al più tardi a decorrere
-dall’inizio del 2006.
+32007 R 0332: regolamento (CE) n. 332/2007 della Commissione, del 27 marzo
+2007, relativo alle disposizioni tecniche per la trasmissione di statistiche dei trasporti
+ferroviari (GU L 88 del 29.3.2007, pag. 16).
+32007 R 1304: regolamento (CE) n. 1304/2007 della Commissione, del 7 novembre
+2007, che modifica la direttiva 95/64/CE del Consiglio, il regolamento (CE)
+n. 1172/98 del Consiglio e i regolamenti del Parlamento europeo e del Consiglio
+(CE) n. 91/2003 e (CE) n. 1365/2006 con riguardo alla determinazione della NST
+2007 come l’unica nomenclatura delle merci trasportate in taluni modi di trasporto
+(GU L 290 dell’8.11.2007, pag.14).
+32003 R 0437: regolamento (CE) n. 437/2003 del Parlamento europeo e del Consiglio, del 27 febbraio 2003, relativo alle statistiche sui trasporti aerei di passeggeri,
+merci e posta (GU L 66 dell’11.3.2003, pag. 1), modificato da:
+–
+
+32003 R 1358: regolamento (CE) n. 1358/2003 della Commissione, del
+31 luglio 2003 (GU L 194 del 1.8.2003, pag. 9),
+
+–
+
+32005 R 0546: regolamento (CE) n. 546/2005 della Commissione,
+dell’8 aprile 2005 (GU L 91 del 9.4.2005, pag. 5).
+
+32003 R 1358: regolamento (CE) n. 1358/2003 della Commissione, del 31 luglio
+2003, recante attuazione del regolamento (CE) n. 437/2003 del Parlamento europeo
+10
+
+Cooperazione nel settore statistico. Acc. con la CE
+
+0.431.026.81
+
+e del Consiglio relativo alle statistiche sui trasporti aerei di passeggeri, merci e posta
+nonché modifica degli allegati I e II dello stesso (GU L 194 dell’1.8.2003, pag. 9),
+modificato da:
+–
+
+32005 R 0546: regolamento (CE) n. 546/2005 della Commissione,
+dell’8 aprile 2005 (GU L 91 del 9.4.2005, pag. 5),
+
+–
+
+32007 R 0158: regolamento (CE) n. 158/2007 della Commissione, del
+16 febbraio 2007 (GU L 49 del 17.2.2007, pag. 9),
+
+–
+
+32006 R 1792: regolamento (CE) n. 1792/2006 della Commissione, del
+23 ottobre 2006 (GU L 362 del 20.12.2006, pag. 1).
+
 380 L 1119: direttiva 80/1119/CEE del Consiglio, del 17 novembre 1980, relativa
-alla rilevazione statistica del trasporto di merci per via navigabile interna (GU L 339
+alla rilevazione statistica dei trasporti di merci per via navigabile interna (GU L 339
 del 15.12.1980, pag. 30).
 395 L 0064: direttiva 95/64/CE del Consiglio, dell’8 dicembre 1995, concernente la
 rilevazione statistica dei trasporti di merci e di passeggeri via mare (GU L 320 del
@@ -498,45 +558,34 @@ rilevazione statistica dei trasporti di merci e di passeggeri via mare (GU L 320
 
 –
 
-32000 D 0363: decisione 2000/363/CE della Commissione, del 28 aprile
-2000, (GU L 132 del 5.6.2000, pag. 1).
+32000 D 0363: decisione 363/2000 della Commissione, del 28 aprile 2000
+(GU L 132 del 5.6.2000, pag. 1).
 
 32001 D 0423: decisione 2001/423/CE della Commissione, del 22 maggio 2001,
 relativa alle modalità di pubblicazione o diffusione dei dati statistici raccolti in virtù
-della direttiva 95/64/CE del Consiglio concernente la rilevazione statistica dei trasporti di merci e di passeggeri via mare (GU L del 7.6.2001, pag. 41).
-32003 R 0437: regolamento (CE) n. 437/2003 del Parlamento europeo e del Consiglio, del 27 febbraio 2003, relativo alle statistiche sui trasporti aerei di passeggeri,
-merci e posta (GU L 66 dell’11.3.2003, pag. 1), modificato da:
-–
-
-32003 R 1358: regolamento (CE) n. 1358/2003 della Commissione, del
-31 luglio 2003 (GU L 194 dell’1.8.2003, pag. 9).
-
-Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-
-10
-
-Cooperazione nel settore statistico – Acc. con la CE
-
-0.431.026.81
-
-La Svizzera raccoglierà i dati richiesti da questo regolamento al più tardi a decorrere
-dall’inizio del 2006.
-393 D 0704: decisione 93/704/CE del Consiglio, del 30 novembre l993, relativa alla
-creazione di una banca di dati comunitaria sugli incidenti stradali (GU L 329 del
-30.12.1993, pag. 63).
+della direttiva 95/64/CE del Consiglio concernente la rilevazione statistica dei trasporti di merci e di passeggeri via mare (GU L 151 del 7.6.2001, pag. 41).
+32005 D 0366: decisione 2005/366/CE della Commissione, del 4 marzo 2005,
+relativa all’applicazione della direttiva 95/64/CE del Consiglio concernente la rilevazione statistica dei trasporti di merci e di passeggeri via mare e alla modifica dei
+relativi allegati (GU L 123 del 17.5.2005, pag. 1).
 395 L 0057: direttiva 95/57/CE del Consiglio, del 23 novembre 1995, relativa alla
 raccolta di dati statistici nel settore del turismo (GU L 291 del 6.12.1995, pag. 32).
-Ai fini del presente Accordo le disposizioni della direttiva si intendono adattate
-come in appresso.
-La Svizzera raccoglierà i dati richiesti da questa direttiva al più tardi a decorrere dal
-2007.
 399 D 0035: decisione 1999/35/CE della Commissione, del 9 dicembre 1998, sulle
 procedure per l’attuazione della direttiva 95/57/CE del Consiglio relativa alla raccolta di dati statistici nel settore del turismo (GU L 9 del 15.1.1999, pag. 23).
+32007 R 0973: regolamento (CE) n. 973/2007 della Commissione, del 20 agosto
+2007, che modifica alcuni regolamenti (CE) relativi a settori statistici specifici ai fini
+dell’applicazione della classificazione statistica delle attività economiche NACE
+Revisione 2 (GU L 216 del 21.8.2007, pag. 10).
 Statistiche del commercio estero
 395 R 1172: regolamento (CE) n. 1172/95 del Consiglio, del 22 maggio 1995,
 relativo alle statistiche degli scambi di beni della Comunità e dei suoi Stati membri
 con i paesi terzi (GU L 118 del 25.5.1995, pag. 10), modificato da:
+
+11
+
+0.431.026.81
+
+Documentazione
+
 –
 
 397 R 0476: regolamento (CE) n. 476/97 del Consiglio, del 13 marzo 1997
@@ -548,7 +597,7 @@ con i paesi terzi (GU L 118 del 25.5.1995, pag. 10), modificato da:
 (GU L 48 del 19.2.1998, pag. 6).
 
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
+come in appresso:
 a)
 
 Per la Svizzera il territorio statistico comprende il territorio doganale.
@@ -565,7 +614,7 @@ prime 6 cifre.
 
 d)
 
-L’articolo 10, paragrafo 1 lettere h) e j) non si applica.
+L’articolo 10 paragrafo 1 lettere h) e j) non si applica.
 
 e)
 
@@ -580,32 +629,30 @@ del Consiglio in relazione alle statistiche del commercio estero (GU L 229 del
 –
 
 32001 R 1669: regolamento (CE) n. 1669/2001 della Commissione, del
-20 agosto 2001 (GU L 224 del 21.8.2001, pag. 3).
+20 agosto 2001 (GU L 224 del 21.8.2001, pag. 3),
 
-11
+–
 
-0.431.026.81
-
-Documentazione
+32005 R 0179: regolamento (CE) n. 179/2005 della Commissione, del
+2 febbraio 2005 (GU L 30 del 3.2.2005, pag. 6).
 
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
+come in appresso:
 a)
 
-Il riferimento al regolamento (CE) n. 2454/96 all’articolo 6, paragrafo 1 non
+Il riferimento al regolamento (CE) n. 2454/96 all’articolo 6 paragrafo 1 non
 si applica.
 
 b)
 
-Il seguente nuovo capoverso è aggiunto all’articolo 7 paragrafo 1 lettera a).
-– «Per la Svizzera per ‹paese d’origine› si intende il paese del quale le
-merci sono originarie ai sensi delle norme nazionali d’origine.».
+All’articolo 7 paragrafo 1 lettera a) è aggiunto il seguente nuovo comma:
+«Per la Svizzera per «paese d’origine» si intende il paese del quale le merci
+sono originarie ai sensi delle norme nazionali d’origine.».
 
 c)
 
 All’articolo 9 paragrafo 2 è aggiunto il seguente nuovo comma:
-– «Per la Svizzera ‹il valore in dogana› è definito conformemente alle
-rispettive norme nazionali».
+«Per la Svizzera il «valore in dogana» è definito conformemente alle rispettive norme nazionali.».
 
 d)
 
@@ -613,34 +660,42 @@ L’articolo 11 paragrafo 2 non si applica.
 
 e)
 
-Il capitolo 2 (articoli da 16 a 19) non si applica.
+Il capitolo 2 (art. da 16 a 19) non si applica.
 
 32002 R 1779: regolamento (CE) n. 1779/2002 della Commissione, del 4 ottobre
 2002, relativo alla nomenclatura dei paesi e territori per le statistiche del commercio
 estero della Comunità e del commercio tra i suoi Stati membri (GU L 269 del
 5.10.2002, pag. 6).
+
+12
+
+Cooperazione nel settore statistico. Acc. con la CE
+
+0.431.026.81
+
+32006 R 1833: regolamento (CE) n. 1833/2006 della Commissione, del 13 dicembre
+2006, relativo alla nomenclatura di paesi e territori per le statistiche del commercio
+estero della Comunità e del commercio tra i suoi Stati membri (GU L 354 del
+14.12.2006, pag. 19).
 Principi e segreto statistici
-390 R 1588: regolamento (Euratom, CEE) n. 1588/1990 del Consiglio,
-dell’11 giugno 1990, relativo alla trasmissione all’Istituto statistico delle Comunità
-europee di dati statistici protetti dal segreto (GU L 151 del 15.6.1990, pag. 1).
+31990 R 1588: regolamento (Euratom, CEE) n. 1588/90 del Consiglio, dell’11 giugno 1990, relativo alla trasmissione all’Istituto statistico delle Comunità europee di
+dati statistici protetti dal segreto (GU L 151 del 15.6.1990, pag. 1).
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
+come in appresso:
 a)
 
 All’articolo 2 è aggiunto il seguente nuovo punto:
-– «11. Personale dell’Ufficio di consulenza statistica dell’AELS (EFTA):
-personale del segretariato dell’AELS (EFTA) distaccato presso
-l’ISCE.».
+«personale dell’Ufficio di consulenza statistica dell’AELS (EFTA): personale del segretariato dell’AELS (EFTA) distaccato presso l’ISCE.».
 
 b)
-
-Nella seconda frase dell’articolo 5, paragrafo 1 il termine «ISCE» è sostituito da «ISCE e dell’Ufficio di consulenza statistica dell’AELS (EFTA)».
-
 c)
 
-All’articolo 5, paragrafo 2 è aggiunto il seguente nuovo comma:
-– «I dati statistici riservati trasmessi all’ISCE tramite l’Ufficio di consulenza statistica dell’AELS (EFTA) sono accessibili anche al personale
-di detto Ufficio.».
+Nella seconda frase dell’articolo 5 paragrafo 1 il termine «ISCE» è sostituito
+da «ISCE e dell’Ufficio di consulenza statistica dell’AELS (EFTA)».
+All’articolo 5 paragrafo 2 è aggiunto il seguente nuovo comma:
+«I dati statistici riservati trasmessi all’ISCE tramite l’Ufficio di consulenza
+statistica dell’AELS (EFTA) sono accessibili anche al personale di detto
+Ufficio.».
 
 d)
 
@@ -650,16 +705,34 @@ l’Ufficio di consulenza statistica dell’AELS (EFTA).
 397 R 0322: regolamento (CE) n. 322/97 del Consiglio, del 17 febbraio 1997, relativo alle statistiche comunitarie (GU L 52 del 22.2.1997, pag. 1).
 32002 R 0831: regolamento (CE) n. 831/2002 della Commissione, del 17 maggio
 2002, recante attuazione del regolamento (CE) n. 322/97 del Consiglio relativo alle
-statistiche comunitarie, per quanto riguarda l’accesso ai dati riservati per fini scientifici (GU L 133 del 18.5.2002, pag. 7).
-12
+statistiche comunitarie, per quanto riguarda l’accesso ai dati riservati per fini scientifici (GU L 133 del 18.5.2002, pag. 7), modificato da:
+–
 
-Cooperazione nel settore statistico – Acc. con la CE
+32006 R 1104: regolamento (CE) n. 1104/2006 della Commissione, del
+18 luglio 2006 (GU L 197 del 19.7.2006, pag. 3).
+
+32008 D 0234: decisione n. 234/2008/CE del Parlamento europeo e del Consiglio,
+dell’11 marzo 2008, che istituisce il comitato consultivo europeo di statistica e che
+abroga la decisione 91/116/CEE (GU L 73 del 15.3.2008, pag. 13).
+32008 D 0235: decisione n. 235/2008/CE del Parlamento europeo e del Consiglio,
+dell’11 marzo 2008, che istituisce il comitato consultivo europeo per la governanza
+statistica (GU L 73 del 15.3.2008, pag. 17).
+Atti di cui le parti contraenti prendono atto
+Le parti contraenti prendono atto del contenuto del seguente atto:
+52005 PC 0217: raccomandazione della Commissione COM(2005) 217 del 25 maggio 2005 relativa all’indipendenza, all’integrità e alla responsabilità delle autorità
+
+13
 
 0.431.026.81
 
+Documentazione
+
+statistiche nazionali e dell’autorità statistica comunitaria (GU C 172 del 12.7.2005,
+pag. 22).
 Statistiche demografiche e sociali
-376 R 0311: regolamento (CEE) n. 311/76 del Consiglio, del 9 febbraio 1976, relativo all’elaborazione di statistiche riguardanti i lavoratori stranieri (GU L 39 del
-14.2.1976, pag. 1).
+2007 R 0862: regolamento (CE) n. 862/2007 del Parlamento europeo e del Consiglio, dell’11 luglio 2007, relativo alle statistiche comunitarie in materia di migrazione e di protezione internazionale e che abroga il regolamento (CEE) n. 311/76 del
+Consiglio relativo all’elaborazione di statistiche riguardanti i lavoratori stranieri (GU
+L 199 del 31.7.2007, pag. 23).
 398 R 0577: regolamento (CE) n. 577/98 del Consiglio, del 9 marzo 1998, relativo
 all’organizzazione di un’indagine per campione sulle forze di lavoro nella Comunità
 (GU L 77 del 14.3.1998, pag. 3), modificato da:
@@ -674,74 +747,74 @@ Consiglio, dell’8 ottobre 2002 (GU L 308 del 9.11.2002, pag. 1),
 28 novembre 2002 (GU L 324 del 29.11.2002, pag. 14).
 
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-a)
-
-A prescindere dalle disposizioni dell’articolo 1, alla Svizzera è consentito
-effettuare un’indagine annuale fino al 2007.
-
-b)
-
-Per la Svizzera, a prescindere dalle disposizioni dell’articolo 2 paragrafo 4,
-l’unità campionaria è un individuo e le informazioni sugli altri membri della
-famiglia possono includere almeno le caratteristiche di cui all’articolo 4
-paragrafo 1.
-
+come in appresso:
+In deroga alle disposizioni dell’articolo 2 paragrafo 4, per la Svizzera l’unità campionaria è un individuo e le informazioni sugli altri membri della famiglia possono
+includere almeno le caratteristiche di cui all’articolo 4 paragrafo 1.
 32000 R 1575: regolamento (CE) n. 1575/2000 della Commissione, del 19 luglio
-2000, che attua il regolamento (CE) n. 577/98 del Consiglio relativo all’organizzazione di un’indagine per campione sulle forze di lavoro nella Comunità, per quanto
-concerne i codici da utilizzare per la trasmissione dei dati a partire dal 2001
-(GU L 181 del 20.7.2000, pag. 16).
-32000 R 1897: regolamento (CE) n. 1897/2000 della Commissione, del 7 settembre
-2000, recante disposizioni d’attuazione del regolamento (CE) n. 577/98 del Consiglio relativo all’organizzazione di un’indagine per campione sulle forze di lavoro
-nella Comunità per quanto riguarda la definizione operativa di disoccupazione
-(GU L 228 dell’8.9.2000, pag. 18).
-32002 R 2104: regolamento (CE) n. 2104/2002 della Commissione, del 28 novembre 2002, che adatta il regolamento (CE) n. 577/98 del Consiglio relativo all’organizzazione di un’indagine per campione sulle forze di lavoro nella Comunità e il
-regolamento (CE) n. 1575/2000 della Commissione che attua il regolamento (CE)
-n. 577/98 del Consiglio per quanto concerne l’elenco delle variabili relative
+2000, che attua il regolamento (CE) n. 577/98 del Consiglio relativo
+all’organizzazione di un’indagine per campione sulle forze di lavoro nella Comunità,
+per quanto concerne i codici da utilizzare per la trasmissione dei dati a partire dal
+2001 (GU L 181 del 20.7.2000, pag. 16).
+32000 R 1897: regolamento (CE) n 1897/2000, del 7 settembre 2000, recante disposizioni d’attuazione del regolamento (CE) n. 577/98 del Consiglio relativo
+all’organizzazione di un’indagine per campione sulle forze di lavoro nella Comunità
+per quanto riguarda la definizione operativa di disoccupazione (GU L 228
+dell’8.9.2000, pag. 18).
+32002 R 2104: regolamento (CE) n. 2104/2002 della Commissione, del
+28 novembre 2002, che adatta il regolamento (CE) n. 577/98 del Consiglio relativo
+all’organizzazione di un’indagine per campione sulle forze di lavoro nella Comunità
+e il regolamento (CE) n. 1575/2000 della Commissione che attua il regolamento
+(CE) n. 577/98 del Consiglio per quanto concerne l’elenco delle variabili relative
 all’istruzione e alla formazione e i codici da utilizzare dal 2003 per la trasmissione
-dei dati (GU L 324 del 29.11.2002, pag. 14).
-32003 R 0246: regolamento (CE) n. 246/2003 della Commissione, del 10 febbraio
-2003, relativo all’adozione di un programma di formulari ad hoc per gli anni dal
-2004 al 2006, destinati all’indagine per campione sulle forze di lavoro di cui al
-regolamento (CE) n. 577/98 del Consiglio (GU L 34 dell’11.2.2003, pag. 3).
-399 R 0530: regolamento (CE) n. 530/1999 del Consiglio, del 9 marzo 1999, relativo alle statistiche sulla struttura delle retribuzioni e del costo del lavoro (GU L 63
-del 12.3.1999, pag. 6).
-13
+dei dati (GU L 324 del 29.11.2002, pag. 14), attuato da:
+–
+
+14
+
+32003 R 0246: regolamento (CE) n. 246/2003 della Commissione, del
+10 febbraio 2003, relativo all’adozione di un programma di formulari ad
+hoc, per gli anni dal 2004 al 2006, destinati all’indagine per campione sulle
+forze di lavoro di cui al regolamento (CE) n. 577/98 del Consiglio (GU L 34
+dell’11.2.2003, pag. 3).
+
+Cooperazione nel settore statistico. Acc. con la CE
 
 0.431.026.81
 
-Documentazione
+399 R 0530: regolamento (CE) n. 530/1999 del Consiglio, del 9 marzo 1999, relativo alle statistiche sulla struttura delle retribuzioni e del costo del lavoro (GU L 63
+del 12.3.1999, pag. 6), modificato da:
+–
 
-Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-a)
+399 R 1726: regolamento (CE) n. 1726/1999 della Commissione, del
+27 luglio 1999 (GU L 203 del 3.8.1999, pag. 28),
 
-La Svizzera raccoglierà i dati richiesti da questo regolamento per la prima
-volta nel 2008 per le statistiche sul livello e la composizione dei costi del
-lavoro e nel 2006 per le statistiche sulla struttura e la distribuzione delle
-retribuzioni.
+–
 
-b)
+32005 R 1737: regolamento (CE) n. 1737/2005 della Commissione, del
+21 ottobre 2005 (GU L 279 del 22.10.2005, pag. 11),
 
-Per gli anni 2006 e 2008 la Svizzera potrà fornire i dati richiesti all’articolo 6 paragrafo 1 lettera a) e paragrafo 2 lettera a) basati sulle imprese.
+–
 
-32000 R 0452: regolamento (CE) n. 452/2000 della Commissione, del 28 febbraio
-2000, relativo all’attuazione del regolamento (CE) n. 530/1999 del Consiglio relativo alle statistiche sulla struttura delle retribuzioni e del costo del lavoro, per quanto
-riguarda la valutazione della qualità delle statistiche sul costo del lavoro (GU L 55
-del 29.2.2000, pag. 53).
-32000 R 1916: regolamento (CE) n. 1916/2000 della Commissione, dell’8 settembre
-2000, recante attuazione del regolamento (CE) n. 530/1999 del Consiglio relativo
-alle statistiche sulla struttura delle retribuzioni e del costo del lavoro per quanto
-riguarda la definizione e la trasmissione delle informazioni sulla struttura delle
-retribuzioni (GU L 229 del 9.9.2000, pag. 3).
-399 R 1726: regolamento (CE) n. 1726/1999 della Commissione, del 27 luglio 1999,
-recante applicazione del regolamento (CE) n. 530/1999 del Consiglio relativo alle
-statistiche sulla struttura delle retribuzioni e del costo del lavoro, per quanto riguarda
-la definizione e la trasmissione delle informazioni sul costo del lavoro (GU L 203
-del 3.8.1999, pag. 28).
-32002 R 0072: regolamento (CE) n. 72/2002 della Commissione, del 16 gennaio
-2002, recante modalità di attuazione del regolamento (CE) n. 530/1999 del Consiglio per quanto riguarda la qualità delle statistiche sulla struttura delle retribuzioni e
-del costo del lavoro (GU L 15 del 17.1.2002, pag. 7.).
+32007 R 0973: regolamento (CE) n. 973/2007 della Commissione, del
+20 agosto 2007 (GU L 216 del 21.8.2007, pag. 10).
+
+32000 R 1916: regolamento (CE) n. 1916/2000, dell’8 settembre 2000, recante
+attuazione del regolamento (CE) n. 530/1999 relativo alle statistiche sulla struttura
+delle retribuzioni e del costo del lavoro per quanto riguarda la definizione e la trasmissione delle informazioni sulla struttura delle retribuzioni (GU L 229 del
+9.9.2000, pag. 3), modificato da:
+–
+
+32005 R 1738: regolamento (CE) n. 1738/2005 della Commissione, del
+21 ottobre 2005 (GU L 279 del 22.10.2005, pag. 32),
+
+–
+
+32007 R 0973: regolamento (CE) n. 973/2007 della Commissione del
+20 agosto 2007 (GU L 216 del 21.8.2007, pag. 10).
+
+32006 R 0698: regolamento (CE) n. 698/2006 della Commissione, del 5 maggio
+2006, che attua il regolamento (CE) n. 530/1999 del Consiglio per quanto riguarda la
+valutazione della qualità delle statistiche sul costo del lavoro e sulla struttura delle
+retribuzioni (GU L 121 del 6.5.2006, pag. 30).
 32003 R 0450: regolamento (CE) n. 450/2003 del Parlamento europeo e del Consiglio, del 27 febbraio 2003, relativo all’indice del costo del lavoro (GU L 69 del
 13.3.2003, pag. 1), attuato da:
 –
@@ -751,38 +824,80 @@ del costo del lavoro (GU L 15 del 17.1.2002, pag. 7.).
 Parlamento europeo e del Consiglio relativo all’indice del costo del lavoro
 (GU L 169 dell’8.7.2003, pag. 37).
 
-Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-La Svizzera compilerà i dati richiesti da questo regolamento per la prima volta
-all’inizio del 2007, e successivamente per ciascun trimestre.
+32007 R 0973: regolamento (CE) n. 973/2007 della Commissione, del 20 agosto
+2007, che modifica alcuni regolamenti (CE) relativi a settori statistici specifici ai fini
+dell’applicazione della classificazione statistica delle attività economiche NACE
+Revisione 2 (GU L 216 del 21.8.2007, pag. 10).
 32003 R 1177: regolamento (CE) n. 1177/2003 del Parlamento europeo e del Consiglio, del 16 giugno 2003, relativo alle statistiche comunitarie sul reddito e sulle
-condizioni di vita (EU-SILC) (GU L 165 del 3.7.2003, pag. 1).
+condizioni di vita (EU-SILC) (GU L 165 del 3.7.2003, pag. 1), modificato da:
+–
 
-14
+32005 R 1553: regolamento (CE) n. 1553/2005 del Parlamento europeo e del
+Consiglio, del 7 settembre 2005 (GU L 255 del 30.9.2005, pag. 6).
 
-Cooperazione nel settore statistico – Acc. con la CE
+32003 R 1980: regolamento (CE) n. 1980/2003 della Commissione, del 21 ottobre
+2003, recante attuazione del regolamento (CE) n. 1177/2003 del Parlamento europeo
+e del Consiglio relativo alle statistiche comunitarie sul reddito e sulle condizioni
+
+15
 
 0.431.026.81
 
-Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-La Svizzera raccoglierà i dati richiesti da questo regolamento al più tardi a decorrere
-dal 2007.
+Documentazione
+
+di vita (EU-SILC) per quanto riguarda le definizioni e le definizioni aggiornate (GU
+L 298 del 17.11.2003, pag. 1), modificato da:
+–
+
+32006 R 0676: regolamento (CE) n. 676/2006 della Commissione, del
+2 maggio 2006 (GU L 118 del 3.5.2006, pag. 3).
+
+32003 R 1981: regolamento (CE) n. 1981/2003 della Commissione, del 21 ottobre
+2003, che attua il regolamento (CE) n. 1177/2003 del Parlamento europeo e del
+Consiglio relativo alle statistiche comunitarie sul reddito e le condizioni di vita
+(EU-SILC) per quanto riguarda gli aspetti della rilevazione sul campo e le procedure
+di imputazione (GU L 298 del 17.11.2003, pag. 23).
+32003 R 1982: regolamento (CE) n. 1982/2003 della Commissione, del 21 ottobre
+2003, che attua il regolamento (CE) n. 1177/2003 del Parlamento europeo e del
+Consiglio relativo alle statistiche comunitarie sul reddito e le condizioni di vita
+(EU-SILC) per quanto riguarda le regole di campionamento e di inseguimento (GU
+L 298 del 17.11.2003, pag. 29).
+32003 R 1983: regolamento (CE) n. 1983/2003 della Commissione, del 21 ottobre
+2003, recante attuazione del regolamento (CE) n. 1177/2003 del Parlamento europeo
+e del Consiglio relativo alle statistiche comunitarie sul reddito e sulle condizioni di
+vita (EU-SILC) per quanto riguarda l’elenco delle variabili target primarie (GU
+L 298 del 17.11.2003, pag. 34), modificato da:
+–
+
+32007 R 0973: regolamento (CE) n. 973/2007 della Commissione, del
+20 agosto 2007 (GU L 216 del 21.8.2007, pag. 10).
+
+32004 R 0028: regolamento (CE) n. 28/2004 della Commissione, del 5 gennaio
+2004, che attua il regolamento (CE) n. 1177/2003 del Parlamento europeo e del
+Consiglio relativo alle statistiche comunitarie sul reddito e sulle condizioni di vita
+(EU-SILC) per quanto riguarda il contenuto dettagliato della relazione intermedia e
+della relazione definitiva sulla qualità (GU L 5 del 9.1.2004, pag. 42).
+32006 R 0315: regolamento (CE) n. 315/2006 della Commissione, del 22 febbraio
+2006, recante applicazione del regolamento (CE) n. 1177/2003 del Parlamento
+europeo e del Consiglio relativo alle statistiche comunitarie sul reddito e sulle condizioni di vita (EU-SILC) per quanto riguarda l’elenco delle variabili target secondarie relative alle condizioni abitative (GU L 52 del 23.2.2006, pag. 16).
 Statistiche economiche
-32003 R 1287: regolamento (CE, Euratom) n. 1287/2003 del Consiglio, del
-15 luglio 2003, relativo all’armonizzazione del reddito nazionale lordo ai prezzi di
-mercato («regolamento RNL») (GU L 181 del 19.7.2003, pag. 1).
 395 R 2494: regolamento (CE) n. 2494/95 del Consiglio, del 23 ottobre 1995, relativo agli indici dei prezzi al consumo armonizzati (GU L 257 del 27.10.1995, pag. 1).
 Per la Svizzera il regolamento si applica all’armonizzazione degli indici dei prezzi al
-consumo per i raffronti internazionali. Esso non è rilevante per quanto riguarda le
-finalità esplicite di calcolare indici dei prezzi al consumo armonizzati nel contesto
-dell’Unione economica e monetaria.
+consumo per i raffronti internazionali.
+Esso non è rilevante per quanto riguarda le finalità esplicite di calcolare indici dei
+prezzi al consumo armonizzati nel contesto dell’Unione economica e monetaria.
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
+come in appresso:
 a)
 
-L’articolo 2 lettera c), nonché i riferimenti all’IPCUM di cui all’articolo 8,
+16
+
+L’articolo 2 lettera c), nonché i riferimenti all’IPCUM di cui all’articolo 8
 paragrafo 1 e all’articolo 11 non si applicano.
+
+Cooperazione nel settore statistico. Acc. con la CE
+
+0.431.026.81
 
 b)
 
@@ -797,15 +912,10 @@ d)
 La consultazione dell’IME quale specificata all’articolo 5 paragrafo 3 non si
 applica.
 
-e)
-
-La Svizzera presenterà i dati richiesti da questo regolamento al più tardi a
-decorrere dall’indice per il gennaio 2007.
-
 396 R 1749: regolamento (CE) n. 1749/96 della Commissione, del 9 settembre 1996,
 sulle misure iniziali dell’avviamento del regolamento (CE) n. 2494/95 del Consiglio
-relativo agli indici dei prezzi al consumo armonizzati (GU L 229 del 10.9.1996,
-pag. 3), modificato da:
+relativo agli indici dei prezzi al consumo armonizzati (GU L 229 del 10.9.1996, pag.
+3), modificato da:
 –
 
 398 R 1687: regolamento (CE) n. 1687/98 del Consiglio, del 20 luglio 1998
@@ -814,7 +924,12 @@ pag. 3), modificato da:
 –
 
 398 R 1688: regolamento (CE) n. 1688/98 del Consiglio, del 20 luglio 1998
-(GU L 214 del 31.7.1998, pag. 23).
+(GU L 214 del 31.7.1998, pag. 23),
+
+–
+
+32007 R 1334: regolamento (CE) n. 1334/2007 della Commissione del
+14 novembre 2007 (GU L 296 del 15.11.2007, pag. 22).
 
 396 R 2214: regolamento (CE) n. 2214/96 della Commissione, del 20 novembre
 1996, relativo agli indici dei prezzi al consumo armonizzati: trasmissione e diffusione dei sottoindici dell’IPCA (GU L 296 del 21.11.1996, pag. 8), modificato da:
@@ -828,16 +943,82 @@ pag. 3), modificato da:
 399 R 1749: regolamento (CE) n. 1749/1999 della Commissione, del
 23 luglio 1999 (GU L 214 del 13.8.1999, pag. 1), rettificato da GU L 267 del
 15.10.1999, pag. 59,
-15
+
+–
+
+32001 R 1920: regolamento (CE) n. 1920/2001 della Commissione, del
+28 settembre 2001 (GU L 261 del 29.9.2001, pag. 46), rettificato da GU
+L 295 del 13.11.2001, pag. 34,
+
+–
+
+32005 R 1708: regolamento (CE) n. 1708/2005 della Commissione, del
+19 ottobre 2005 (GU L 274 del 20.10.2005, pag. 9).
+
+397 R 2454: regolamento (CE) n. 2454/97 della Commissione, del 10 dicembre
+1997, recante norme d’applicazione del regolamento (CE) n. 2494/95 del Consiglio,
+riguardo ai requisiti minimi di qualità per la ponderazione degli IPCA (GU L 340
+dell’11.12.1997, pag. 24).
+398 R 2646: regolamento (CE) n. 2646/98 della Commissione, del 9 dicembre 1998,
+contenente regole dettagliate per l’applicazione del regolamento (CE) n. 2494/95 del
+Consiglio per ciò che riguarda le norme minime per il trattamento delle tariffe negli
+indici dei prezzi al consumo armonizzati (GU L 335 del 10.12.1998, pag. 30).
+399 R 1617: regolamento (CE) n. 1617/1999 della Commissione, del 23 luglio 1999,
+recante norme di applicazione del regolamento (CE) n. 2494/95 del Consiglio per
+quanto riguarda le norme minime per il trattamento delle assicurazioni negli indici
+dei prezzi al consumo armonizzati e recante modifica del regolamento (CE)
+n. 2214/96 (GU L 192 del 24.7.1999, pag. 9).
+
+17
 
 0.431.026.81
-–
 
 Documentazione
 
-32001 R 1920: regolamento (CE) n. 1920/2001 della Commissione, del
-28 settembre 2001 (GU L 261 del 29.9.2001, pag. 46), rettificato da
-GU L 295 del 13.11.2001, pag. 34.
+399 R 2166: regolamento (CE) n. 2166/1999 del Consiglio, dell’8 ottobre 1999, che
+stabilisce le modalità d’applicazione del regolamento (CE) n. 2494/95 per quanto
+riguarda norme minime per il trattamento dei prodotti nei settori della sanità,
+dell’istruzione e della protezione sociale negli indici dei prezzi al consumo armonizzati (GU L 266 del 14.10.1999, pag. 1).
+32000 R 2601: regolamento (CE) n. 2601/2000 della Commissione, del 17 novembre 2000, relativo a disposizioni dettagliate per l’applicazione del regolamento (CE)
+n. 2494/95 del Consiglio riguardo al calendario dell’introduzione dei prezzi
+all’acquisto nell’indice dei prezzi al consumo armonizzato (GU L 300 del
+29.11.2000, pag. 14).
+32000 R 2602: regolamento (CE) n. 2602/2000 della Commissione, del 17 novembre 2000, che stabilisce le modalità di applicazione del regolamento (CE) n. 2494/95
+del Consiglio per quanto riguarda le norme minime per il trattamento delle riduzioni
+di prezzo negli indici dei prezzi al consumo armonizzati (GU L 300 del 29.11.2000,
+pag. 16), modificato da:
+–
+
+32001 R 1921: regolamento (CE) n. 1921/2001, del 28 settembre 2001 (GU
+L 261 del 29.9.2001, pag. 49), rettificato da GU L 295 del 13.11.2001,
+pag. 34.
+
+32001 R 1920: regolamento (CE) n. 1920/2001 della Commissione, del 28 settembre
+2001, recante modalità d’applicazione del regolamento (CE) n. 2494/95 del Consiglio per quanto riguarda le norme minime per il trattamento degli oneri proporzionali al valore dell’operazione negli indici dei prezzi a consumo armonizzati e modifica
+del regolamento (CE) n. 2214/96 (GU L 261 del 29.9.2001, pag. 46), rettificato da
+L 295 del 13.11.2001, pag. 34.
+32001 R 1921: regolamento (CE) n. 1921/2001 della Commissione, del 28 settembre
+2001, che stabilisce le modalità di applicazione del regolamento (CE) n. 2494/95 del
+Consiglio per quanto riguarda le norme minime per le revisioni degli indici dei
+prezzi al consumo armonizzati e recante modifica del regolamento (CE)
+n. 2602/2000 (GU L 261 del 29.9.2001, pag. 49), rettificato da GU L 295 del 13.11.
+2001, pag. 34.
+32005 R 1708: regolamento (CE) n. 1708/2005 della Commissione, del 19 ottobre
+2005, recante modalità di applicazione del regolamento (CE) n. 2494/95 del Consiglio per quanto riguarda il periodo di riferimento comune dell’indice per gli indici
+dei prezzi al consumo armonizzati e recante modifica del regolamento (CE)
+n. 2214/96 (GU L 274 del 20.10.2005, pag. 9).
+32006 R 0701: regolamento (CE) n. 701/2006 del Consiglio, del 25 aprile 2006, che
+stabilisce le modalità di applicazione del regolamento (CE) n. 2494/95 del Consiglio
+per quanto riguarda la copertura temporale della rilevazione dei prezzi nell’indice
+dei prezzi al consumo armonizzato (GU L 122 del 9.5.2006, pag. 3).
+32007 R 1445: regolamento (CE) n. 1445/2007 del Parlamento europeo e del Consiglio, dell’11 dicembre 2007, che fissa norme comuni per la fornitura delle informazioni di base sulle parità di potere d’acquisto, nonché per il loro calcolo e la loro
+diffusione (GU L 336 del 20.12.2007, pag. 1).
+
+18
+
+Cooperazione nel settore statistico. Acc. con la CE
+
+0.431.026.81
 
 396 R 2223: regolamento (CE) n. 2223/96 del Consiglio, del 25 giugno 1996, relativo al Sistema europeo dei conti nazionali e regionali nella Comunità (GU L 310 del
 30.11.1996, pag. 1), modificato da:
@@ -859,7 +1040,7 @@ Consiglio, del 7 novembre 2000 (GU L 290 del 17.11.2000, pag. 1),
 –
 
 32001 R 0995: regolamento (CE) n. 995/2001 della Commissione, del
-22 maggio 2001 (GU L 139 del 23.05.2001, pag. 3),
+22 maggio 2001 (GU L 139 del 23.5.2001, pag. 3),
 
 –
 
@@ -874,7 +1055,7 @@ Consiglio, del 3 dicembre 2001 (GU L 344 del 28.12.2001, pag. 1),
 –
 
 32002 R 1889: regolamento (CE) n. 1889/2002 della Commissione, del
-23 ottobre 2002 (GU L 286 del 24.10.2002, pag. 11),
+23 ottobre 2002 (GU L 286 del 24.10.2002, pag. 1),
 
 –
 
@@ -882,14 +1063,12 @@ Consiglio, del 3 dicembre 2001 (GU L 344 del 28.12.2001, pag. 1),
 Consiglio, del 16 giugno 2003 (GU L 180 del 18.7.2003, pag. 1).
 
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
-
-16
-
+come in appresso:
 a)
 
 Alla Svizzera è consentito compilare dati per unità istituzionali nei casi in
-cui le disposizioni di questo regolamento si riferiscono all’industria.
+cui le disposizioni di questo regolamento si riferiscono alla branca di attività
+economica.
 
 b)
 
@@ -898,22 +1077,13 @@ da questo regolamento.
 
 c)
 
-La Svizzera non è tenuta alla disaggregazione delle esportazioni e importazioni di servizi con l’UE/paesi terzi richiesta da questo regolamento.
+La Svizzera non è tenuta alla disaggregazione delle esportazioni e importazioni di servizi UE/paesi terzi richiesta da questo regolamento.
 
 d)
-
-La Svizzera porrà in atto le misure necessarie per ripartire i SIFIM al più
-tardi a decorrere dal 2006.
-
-e)
 
 Nell’allegato B, Deroghe riguardanti le tavole da introdurre nello schema del
 questionario «SEC 95» per paese, dopo il punto 15 (Islanda) è aggiunto il
 testo seguente:
-
-Cooperazione nel settore statistico – Acc. con la CE
-
-0.431.026.81
 
 «16. Svizzera
 16.1 Deroghe per tavola
@@ -923,170 +1093,163 @@ Tavola
 
 Deroga
 
+Fino al
+
 1
 
-Principali aggregati, annuali
-e trimestrali
+Principali aggregati, annuale e
+trimestrale
 Principali aggregati delle
 amministrazioni pubbliche
 
 Trasmissione per il 1990 e anni
 successivi
 Scadenza: t+8 mesi
-Illimitato
 Periodicità: annuale
+Trasmissione per il 1990 e anni
+successivi
+
 Illimitato
-Trasmissione per il 1990 e anni
-successivi
-Trasmissione per il 1990 e anni
-successivi
-Trasmissione per il 1998 e anni
-successivi
-Trasmissione per il 1990 e anni
-successivi
-Trasmissione per il 1998 e anni
-2006
-successivi
-Trasmissione per il 1998 e anni
-2006
-successivi
-Scadenza: t+18 mesi
 Illimitato
-Trasmissione per il 1990 e anni
-successivi
-Scadenza: t+18 mesi
-Illimitato
-Trasmissione per il 1998 e anni
-successivi
-Nessuna disaggregazione per regione
 
 2
 
+19
+
+0.431.026.81
+
+Documentazione
+
+Tavola n.
+
+Tavola
+
+Deroga
+
 3
-4
-5
-6
-7
-8
 
 Tavole per branca di attività
 economica
+
+Trasmissione per il 1990 e anni
+successivi
+
+4
+
 Esportazioni e importazioni
 UE/paesi terzi
 Spesa per consumi finali delle
 famiglie secondo la funzione
 Conti finanziari per settore
 istituzionale
-Conti patrimoniali per attività
-e passività finanziarie
-Conti non finanziari per
-settori istituzionali
+Conti patrimoniali per attività e
+passività finanziarie
+Conti non finanziari per settore
+istituzionale
+
+5
+6
+7
+8
 
 9
 
-Imposte e contributi sociali
-in dettaglio per settore
-
 10
-
-Tavole per branca di attività
-economica e per regione,
-NUTS II, A17
-Spesa delle amministrazioni
-pubbliche secondo la funzione
-
 11
+
 12
 13
 14–22
 
-Fino al
-
-Trasmissione per il 2005 e anni
-2007
+Trasmissione per il 1998 e anni
+successivi
+Trasmissione per il 1990 e anni
+successivi
+Trasmissione per il 1998 e anni
+successivi
+Trasmissione per il 1998 e anni
+successivi
+Scadenza: t+18 mesi
+Trasmissione per il 1990 e anni
+successivi
+Imposte e contributi sociali in
+Scadenza: t+18 mesi
+dettaglio per settore
+Trasmissione per il 1998 e anni
+successivi
+Tavole per branca di attività
+Nessuna disaggregazione
+economica e per regione, NUTS per regione
+II, A17
+Trasmissione per il 1995 e anni
+Spesa delle amministrazioni
+pubbliche secondo la funzione
 successivi
 Nessuna retrapolazione
-Nessuna disaggregazione per regione
-
 Tavole per branca di attività
-economica e per regione,
-NUTS III, A3
-Conti delle famiglie per
-Nessuna disaggregazione per regione
-regione, NUTS II
+Nessuna disaggregazione
+economica e per regione, NUTS per regione
+III, A3
+Conti delle famiglie per regione, Nessuna disaggregazione
+NUTS II
+per regione
 Conformemente alla deroga a) del presente regolamento, la Svizzera è
-esonerata dal fornire dati per le tabelle da 14 a 22.
+esonerata dal fornire dati per le tavole da 14 a 22.
 
-…»
+Fino al
+
+2006
+2006
+Illimitato
+
+Illimitato
+
+2007
+
+... »
+397 D 0178: decisione 97/178/CE, Euratom della Commissione, del 10 febbraio
+1997, relativa alla definizione di una metodologia per il passaggio tra il Sistema
+europeo dei conti nazionali e regionali nella Comunità (SEC 95) e il Sistema europeo di conti economici integrati (SEC seconda edizione) (GU L 75 del 15.3.1997,
+pag. 44).
 398 D 0715: decisione 98/715/CE della Commissione, del 30 novembre 1998, che
 chiarifica l’allegato A del regolamento (CE) n. 2223/96 del Consiglio relativo al
 Sistema europeo dei conti nazionali e regionali nella Comunità per quanto riguarda i
 principi delle misure di prezzo e di volume (GU L 340 del 16.12.1998, pag. 33).
 Ai fini del presente Accordo le disposizioni della decisione si intendono adattate
-come in appresso.
+come in appresso:
 L’articolo 3 (classificazione dei metodi per prodotto) non si applica alla Svizzera.
-17
+
+20
+
+Cooperazione nel settore statistico. Acc. con la CE
 
 0.431.026.81
 
-Documentazione
-
-397 D 0178: decisione 97/178/CE, Euratom della Commissione, del 10 febbraio
-1997, relativa alla definizione di una metodologia per il passaggio tra il Sistema
-europeo dei conti nazionali e regionali nella Comunità (SEC 95) e il Sistema europeo di conti economici integrati (SEC seconda edizione) (GU L 75 del 15.3.1997,
-pag. 44).
-397 R 2454: regolamento (CE) n. 2454/97 della Commissione, del 10 dicembre
-1997, recante norme d’applicazione del regolamento (CE) n. 2494/95 del Consiglio,
-riguardo ai requisiti minimi di qualità per la ponderazione degli IPCA (GU L 340
-dell’11.12.1997, pag. 24).
-398 R 2646: regolamento (CE) n. 2646/98 della Commissione, del 9 dicembre 1998,
-contenente regole dettagliate per l’applicazione del regolamento (CE) n. 2494/95 del
-Consiglio per ciò che riguarda le norme minime per il trattamento delle tariffe negli
-indici dei prezzi al consumo armonizzati (GU L 335 del 10.12.1998, pag. 30).
-399 R 1617: regolamento (CE) n. 1617/1999 della Commissione, del 23 luglio 1999,
-recante norme di applicazione del regolamento (CE) n. 2494/95 del Consiglio per
-quanto riguarda le norme minime per il trattamento delle assicurazioni negli indici
-dei prezzi al consumo armonizzati e recante modifica del regolamento (CE)
-n. 2214/96 (GU L 192 del 24.7.1999, pag. 9).
-399 R 2166: regolamento (CE) n. 2166/1999 del Consiglio, dell’8 ottobre 1999, che
-stabilisce le modalità d’applicazione del regolamento (CE) n. 2494/95 per quanto
-riguarda norme minime per il trattamento dei prodotti nei settori della sanità,
-dell’istruzione e della protezione sociale negli indici dei prezzi al consumo armonizzati (GU L 266 del 14.10.1999, pag. 1).
-399 D 0622: decisione 1999/622/CE, Euratom della Commissione, dell’8 settembre
+32002 R 1889: regolamento (CE) n. 1889/2002 della Commissione, del 23 ottobre
+2002, recante modalità di applicazione del regolamento (CE) n. 448/98 che completa
+e modifica il regolamento (CE) n. 2223/96 per quanto riguarda la ripartizione dei
+servizi di intermediazione finanziaria indirettamente misurati (SIFIM) nel quadro del
+sistema europeo di conti nazionali e regionali (SEC) (GU L 286 del 24.10.2002,
+pag. 11).
+32003 R 1287: regolamento (CE, Euratom) n. 1287/2003 del Consiglio, del
+15 luglio 2003, relativo all’armonizzazione del reddito nazionale lordo ai prezzi di
+mercato («regolamento RNL») (GU L 181 del 19.7.2003, pag. 1).
+32005 R 0116: regolamento (CE, Euratom) n. 116/2005 della Commissione, del
+26 gennaio 2005, relativo al trattamento dei rimborsi del’IVA a soggetti non imponibili e a soggetti imponibili per le loro attività esenti, ai fini del regolamento (CE,
+Euratom) n. 1287/2003 del Consiglio relativo all’armonizzazione del reddito nazionale lordo ai prezzi di mercato (GU L 24 del 27.1.2005, pag. 6).
+32005 R 1722: regolamento (CE) n. 1722/2005 della Commissione, del 20 ottobre
+2005, relativo ai principi di stima dei servizi di abitazione ai fini del regolamento
+(CE, Euratom) n. 1287/2003 del Consiglio, del 15 luglio 2003, relativo
+all’armonizzazione del reddito nazionale lordo ai prezzi di mercato (GU L 276 del
+21.10.2005, pag. 5).
+399 D 0622: decisione 1999/622/EC, Euratom della Commissione, dell’8 settembre
 1999, relativa al trattamento dei rimborsi dell’IVA ad unità non imponibili e ad unità
 imponibili per le loro attività esenti allo scopo di applicare la direttiva 89/130/CEE,
 Euratom del Consiglio relativa all’armonizzazione della fissazione del prodotto
 nazionale lordo ai prezzi di mercato (GU L 245 del 17.9.1999, pag. 51).
-32000 R 2601: regolamento (CE) n. 2601/2000 della Commissione, del 17 novembre 2000, relativo a disposizioni dettagliate per l’applicazione del regolamento (CE)
-n. 2494/95 del Consiglio riguardo al calendario dell’introduzione dei prezzi
-all’acquisto nell’indice dei prezzi al consumo armonizzati (GU L 300 del
-29.11.2000, pag. 14).
-32000 R 2602: regolamento (CE) n. 2602/2000 della Commissione, del 17 novembre 2000, che stabilisce le modalità di applicazione del regolamento (CE) n. 2494/95
-del Consiglio per quanto riguarda le norme minime per il trattamento delle riduzioni
-di prezzo negli indici dei prezzi al consumo armonizzati (GU L 300 del 29.11.2000,
-pag. 16), modificato da:
-–
-
-32001 R 1921: regolamento (CE) n. 1921/2001 della Commissione, del
-28 settembre 2001 (GU L 261 del 29.9.2001, pag. 49), rettificato da
-GU L 295 del 13.11.2001, pag. 34.
-
-32001 R 1920: regolamento (CE) n. 1920/2001 della Commissione, del 28 settembre
-2001, recante modalità d’applicazione del regolamento (CE) n. 2494/95 del Consiglio per quanto riguarda le norme minime per il trattamento degli oneri proporziona18
-
-Cooperazione nel settore statistico – Acc. con la CE
-
-0.431.026.81
-
-li al valore dell’operazione negli indici dei prezzi al consumo armonizzati e modifica
-del regolamento (CE) n. 2214/96 (GU L 261 del 29.9.2001, pag. 46), rettificato da
-GU L 295 del 13.11.2001, pag. 34.
-32001 R 1921: regolamento (CE) n. 1921/2001 della Commissione, del 28 settembre
-2001, che stabilisce le modalità di applicazione del regolamento (CE) n. 2494/95 del
-Consiglio per quanto riguarda le norme minime per le revisioni degli indici dei
-prezzi al consumo armonizzati e recante modifica del regolamento (CE)
-n. 2602/2000 (GU L 261 del 29.9.2001, pag. 49), rettificato da GU L 295 del
-13.11.2001, pag. 34.
+32006 R 0601: regolamento (CE) n. 601/2006 della Commissione, del 18 aprile
+2006, recante disposizioni d’attuazione del regolamento (CE) n. 184/2005 del Parlamento europeo e del Consiglio per quanto riguarda il formato e la procedura di
+trasmissione dei dati (GU L 106 del 19.4.2006, pag. 7).
 Nomenclature
 390 R 3037: regolamento (CEE) n. 3037/90 del Consiglio, del 9 ottobre 1990, relativo alla classificazione statistica delle attività economiche nelle Comunità europee
 (GU L 293 del 24.10.1990, pag. 1), modificato da:
@@ -1102,8 +1265,15 @@ Nomenclature
 
 393 R 0696: regolamento (CEE) n. 696/93 del Consiglio, del 15 marzo 1993, relativo alle unità statistiche di osservazione e di analisi del sistema produttivo nella
 Comunità (GU L 76 del 30.3.1993, pag. 1).
-393 R 3696: regolamento (CEE) n. 3696/93 del Consiglio, del 29 ottobre l993,
+393 R 3696: regolamento (CEE) n. 3696/93 del Consiglio, del 29 ottobre 1993,
 relativo alla classificazione statistica dei prodotti associata alle attività nella Comunità economica europea (GU L 342 del 31.12.1993, pag. 1), modificato da:
+
+21
+
+0.431.026.81
+
+Documentazione
+
 –
 
 398 R 1232: regolamento (CE) n. 1232/98 della Commissione, del 17 giugno
@@ -1119,26 +1289,24 @@ unità territoriali per la statistica (NUTS) (GU L 154 del 21.6.2003, pag. 1).
 Statistiche dell’agricoltura
 396 L 0016: direttiva 96/16/CE del Consiglio, del 19 marzo 1996, relativa alle
 indagini statistiche da effettuare nel settore del latte e dei prodotti lattiero-caseari
-(GU L 78 del 28.3.1996, pag. 27).
+(GU L 78 del 28.3.1996, pag. 27), modificata da:
+–
+
+32003 L 0107: direttiva 2003/107/CE del Parlamento e del Consiglio, del
+5 dicembre 2003 (GU L 7 del 13.1.2004, pag. 40).
+
 Ai fini del presente Accordo le disposizioni della direttiva si intendono adattate
-come in appresso.
-La Svizzera non è tenuta a fare la disaggregazione regionale dei dati come richiesto
-da questa direttiva.
+come in appresso:
+La Svizzera non è tenuta alla disaggregazione per regione dei dati richiesta da questa
+direttiva.
 397 D 0080: decisione 97/80/CE della Commissione, del 18 dicembre 1996, recante
 norme d’applicazione della direttiva 96/16/CE del Consiglio, relativa alle indagini
-
-19
-
-0.431.026.81
-
-Documentazione
-
 statistiche da effettuare nel settore del latte e dei prodotti lattiero-caseari (GU L 24
 del 25.1.1997, pag. 26), modificata da:
 –
 
-398 D 0582: decisione 98/582/CE del Consiglio, del 6 ottobre 1998
-(GU L 281 del 17.10.1998, pag. 36).
+398 D 0582: decisione 98/582/CE del Consiglio, del 6 ottobre 1998 (GU
+L 281 del 17.10.1998, pag. 36).
 
 388 R 0571: regolamento (CEE) n. 571/88 del Consiglio, del 29 febbraio 1988,
 relativo all’organizzazione di indagini comunitarie sulla struttura delle aziende
@@ -1150,65 +1318,116 @@ agricole (GU L 56 del 2.3.1988, pag. 1), modificato da:
 
 –
 
+398 D 0377: decisione 98/377/CE della Commissione, del 18 maggio 1998
+(GU L 168 del 13.6.1998, pag. 29),
+
+–
+
 32002 R 143: regolamento (CE) n. 143/2002 della Commissione, del
-24 gennaio 2002 (GU L 24 del 26.1.2002, pag. 16).
+24 gennaio 2002 (GU L 24 del 26.1.2002, pag. 16),
+
+–
+
+32004 R 2139: regolamento (CE) n. 2139/2004 della Commissione,
+dell’8 dicembre 2004 (GU L 369 del 16.12.2004, pag. 26),
+
+–
+
+32006 R 0204: regolamento (CE) n. 204/2006 della Commissione, del 6 febbraio 2006 (GU L 34 del 7.2.2006, pag. 3).
 
 Ai fini del presente Accordo le disposizioni del regolamento si intendono adattate
-come in appresso.
+come in appresso:
+
+22
+
+Cooperazione nel settore statistico. Acc. con la CE
+
+0.431.026.81
+
 a)
 
 All’articolo 4, il testo che inizia con «e, nella misura in cui siano localmente
-importanti …» fino a «… gli orientamenti tecnico-economici particolari ai
+importanti … » fino a «… gli orientamenti tecnico-economici particolari ai
 sensi della medesima decisione» non si applica.
 
 b)
 
-All’articolo 6 secondo comma, il testo «reddito lordo standard (RLS) complessivo, ai sensi della decisione 85/377/CEE» è sostituito dal testo seguente:
-– «reddito lordo standard (RLS) complessivo, ai sensi della decisione
-85/377/CEE, o in base al valore della produzione agricola totale».
+All’articolo 6 secondo comma, il testo «reddito lordo standard (RLS)
+complessivo, ai sensi della decisione 85/377/CEE» è sostituito dal testo
+seguente:
+«reddito lordo standard (RLS) complessivo, ai sensi della decisione
+85/377/CEE o in base al valore della produzione agricola totale».
 
 c)
 
-Gli articoli 10, 12, e 13, nonché l’allegato II non si applicano.
+Gli articoli 10, 12 e 13 nonché l’allegato II non si applicano.
 
 d)
 
-La Svizzera non è vincolata alla tipologia di cui agli articoli 6–9 e
-all’allegato I di questo regolamento. Tuttavia, la Svizzera trasmetterà le
-necessarie informazioni addizionali atte a consentire la riclassificazione
-secondo tale tipologia.
+La Svizzera non è vincolata alla tipologia di cui agli articoli 6, 7, 8, 9 e
+all’allegato I di questo regolamento.
+Tuttavia, la Svizzera trasmette le necessarie informazioni supplementari atte
+a consentire la riclassificazione secondo tale tipologia.
 
 e)
 
-A prescindere dalle disposizioni del regolamento, la Svizzera potrà condurre
+In deroga alle disposizioni del regolamento, la Svizzera può condurre
 l’indagine nel mese di maggio e fornire i dati al più tardi 18 mesi dopo.
+
+32000 D 0115: decisione 2000/115/CE della Commissione, del 24 novembre 1999,
+relativa alle definizioni delle caratteristiche, all’elenco dei prodotti agricoli, alle
+eccezioni alle definizioni e alle regioni e circoscrizioni per la realizzazione delle
+indagini comunitarie sulla struttura delle aziende agricole (GU L 38 del 12.2.2000,
+pag. 1), modificata da:
+–
+
+32002 R 1444: regolamento (CE) n. 1444/2002 della Commissione, del
+24 luglio 2002 (GU L 216 del 12.8.2002, pag. 1),
+
+–
+
+32004 R 2139: regolamento (CE) n. 2139/2004 della Commissione,
+dell’8 dicembre 2004 (GU L 369 del 16.12.2004, pag. 26),
+
+–
+
+32006 R 0204: regolamento (CE) n. 204/2006 della Commissione, del
+6 febbraio 2006 (GU L 34 del 7.2.2006, pag. 3).
 
 390 R 0837: regolamento (CEE) n. 837/90 del Consiglio, del 26 marzo 1990, relativo alle informazioni statistiche che gli Stati membri devono fornire in merito alla
 produzione di cereali (GU L 88 del 3.4.1990, pag. 1).
-393 R 0959: regolamento (CE) n. 959/93 del Consiglio, del 5 aprile 1993, relativo
-alle informazioni statistiche che gli Stati membri devono fornire circa i prodotti
-diversi dai cereali (GU L 98 del 24.4.1993, pag. 1), modificato da:
 –
 
-32003 R 0296: regolamento (CE) n. 296/2003 della Commissione, del
-17 febbraio 2003 (GU L 43 del 18.2.2003, pag. 18).
+393 R 0959: regolamento (CEE) n. 959/93 del Consiglio, del 5 aprile 1993,
+relativo alle informazioni statistiche che gli Stati membri devono fornire circa i prodotti diversi dai cereali (GU L 98 del 24.4.1993).
+
+32004 R 0138: regolamento (CE) n. 138/2004 del Parlamento europeo e del Consiglio, del 5 dicembre 2003, relativo ai conti economici dell’agricoltura nella Comunità (GU L 33 del 5.2.2004, pag. 1), modificato da:
+–
+
+32005 R 0306: regolamento (CE) n. 306/2005 della Commissione, del
+24 febbraio 2005 (GU L 52 del 25.2.2005, pag. 9),
+
+–
+
+32006 R 0909: regolamento (CE) n. 909/2006 della Commissione, del
+20 giugno 2006 (GU L 168 del 21.6.2006, pag. 14),
+
+–
+
+32008 R 0212: regolamento (CE) n. 212/2008 della Commissione, del
+7 marzo 2008 (GU L 65 del 8.3.2008, pag. 5).
+23
+
+0.431.026.81
+
+Documentazione
 
 Statistiche della pesca
 391 R 1382: regolamento (CEE) n. 1382/91 del Consiglio, del 21 maggio 1991,
 relativo alla trasmissione di dati sugli sbarchi di prodotti della pesca negli Stati
 membri (GU L 133 del 28.5.1991, pag. 1), modificato da:
-
-20
-
-Cooperazione nel settore statistico – Acc. con la CE
-
-–
-
-0.431.026.81
-
-393 R 2104: regolamento (CEE) n. 2104/93 del Consiglio, del 22 luglio
-1993 (GU L 191 del 31.7.1993, pag. 1).
-
+393 R 2104: regolamento (CEE) n. 2104/93 del Consiglio, del 22 luglio 1993 (GU
+L 191 del 31.7.1993, pag. 1).
 391 R 3880: regolamento (CEE) n. 3880/91 del Consiglio, del 17 dicembre 1991,
 relativo alla trasmissione di statistiche sulle catture nominali da parte degli Stati
 membri con attività di pesca nell’Atlantico nord-orientale (GU L 365 del
@@ -1220,15 +1439,15 @@ membri con attività di pesca nell’Atlantico nord-orientale (GU L 365 del
 
 393 R 2018: regolamento (CEE) n. 2018/93 del Consiglio, del 30 giugno 1993,
 relativo alla trasmissione di statistiche sulle catture e l’attività degli Stati membri
-con attività di pesca nell’Atlantico nord-occidentale (GU L 186 del 28.7.1993,
-pag. 1), modificato da:
+con attività di pesca nell’Atlantico nord-occidentale (GU L 186 del 28.7.1993, pag.
+1), modificato da:
 –
 
 32001 R 1636: regolamento (CE) n. 1636/2001 della Commissione, del
 23 luglio 2001 (GU L 222 del 17.8.2001, pag. 1).
 
 395 R 2597: regolamento (CE) n. 2597/95 del Consiglio, del 23 ottobre 1995, relativo alla trasmissione di statistiche sulle catture nominali da parte degli Stati membri
-con attività di pesca in zone diverse dall’Atlantico settentrionale (GU L 270 del
+con attività di pesca in zone diverse dell’Atlantico settentrionale (GU L 270 del
 13.11.1995, pag. 1), modificato da:
 –
 
@@ -1241,17 +1460,12 @@ membri (GU L 108 dell’1.5.1996, pag. 1).
 Statistiche dell’energia
 390 L 0377: direttiva 90/377/CEE del Consiglio, del 29 giugno 1990, concernente
 una procedura comunitaria sulla trasparenza dei prezzi al consumatore finale industriale di gas e di energia elettrica (GU L 185 del 17.7.1990, pag. 16).
-Ai fini del presente Accordo le disposizioni della direttiva si intendono adattate
-come in appresso.
-La Svizzera porrà in atto le misure necessarie per conformarsi a questa direttiva a
-decorrere dal 1° gennaio 2006.
 
-21
+24
+
+Cooperazione nel settore statistico. Acc. con la CE
 
 0.431.026.81
-
-Documentazione
-
 Allegato B
 
 Regole che disciplinano
@@ -1286,9 +1500,9 @@ Tali elementi sono definiti come segue:
 
 Il costo totale di Eurostat è definito quale ammontare degli stanziamenti
 d’impegno nel settore «Statistiche» (titolo 29) del bilancio dell’Unione
-europea conformemente alla nomenclatura del bilancio per attività. Ciò comprende le voci gestione e supporto per il settore «Statistiche» (spese relative
-a personale in attività, personale esterno e altre spese di gestione, immobili e
-spese connesse e spese di supporto per le attività), nonché interventi finanziari in relazione alla produzione di informazioni statistiche. [costo]
+europea conformemente alla nomenclatura del bilancio per attività. Ciò
+comprende le voci gestione e supporto per il settore «Statistiche» (spese relative a personale in attività, personale esterno e altre spese di gestione, immobili e spese connesse e spese di supporto per le attività), nonché interventi
+finanziari in relazione alla produzione di informazioni statistiche. [costo]
 
 1.4.2
 
@@ -1311,11 +1525,11 @@ dopo l’adozione del progetto preliminare di bilancio dell’Unione europea per
 l’anno in questione. Il calcolo finale è fatto immediatamente dopo l’adozione
 del bilancio per tale anno.
 
-22
-
-Cooperazione nel settore statistico – Acc. con la CE
+25
 
 0.431.026.81
+
+Documentazione
 
 2.
 
@@ -1377,11 +1591,12 @@ di compilazione del conto di gestione, la Commissione procede al conguaglio dei 
 considerazione le variazioni intervenute in corso di esercizio in seguito a trasferimenti, storni, riporti, bilanci rettificativi e suppletivi. Il conguaglio ha
 luogo nel quadro della fissazione del bilancio per l’anno successivo (n+2) e
 se ne deve tener conto nella richiesta di fondi.
-23
+
+26
+
+Cooperazione nel settore statistico. Acc. con la CE
 
 0.431.026.81
-
-Documentazione
 
 4.
 
@@ -1398,11 +1613,11 @@ conto di gestione della Commissione.
 
 La Commissione comunica alla Svizzera tutte le altre informazioni finanziarie generali relative a Eurostat messe a disposizione degli Stati SEE-AELS.
 
-24
-
-Cooperazione nel settore statistico – Acc. con la CE
+27
 
 0.431.026.81
+
+Documentazione
 
 Atto finale
 
@@ -1431,12 +1646,6 @@ Joseph Deiss
 Piet Hein Donner
 António Vitorino
 
-25
-
-0.431.026.81
-
-Documentazione
-
 Dichiarazione comune
 delle parti contraenti sulla revisione degli allegati A e B da parte
 del Comitato misto
@@ -1448,6 +1657,12 @@ di cui all’articolo 5 paragrafo 1 al fine di inserire un riferimento al progra
 tener conto delle sue specificità, fra cui le disposizioni in materia di contributo
 finanziario.
 
+28
+
+Cooperazione nel settore statistico. Acc. con la CE
+
+0.431.026.81
+
 Dichiarazione del Consiglio
 relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera, a decorrere dall’inizio della
@@ -1458,10 +1673,16 @@ europee nella gestione e nello sviluppo di tali programmi ed azioni.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dal
 presente Accordo, per i quali la Svizzera ha ripreso l’acquis comunitario o lo applica
 per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’Accordo SEE2.
+dell’articolo 100 dell’Accordo SEE3.
 
-2
-
-26
+3
 
 FF 1992 VI 53
+
+29
+
+0.431.026.81
+
+30
+
+Documentazione
