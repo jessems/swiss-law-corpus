@@ -4,8 +4,8 @@ sr: "0.425.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372"
 title: "Convenzione del 24 maggio 1983 relativa alla creazione di un'organizzazione europea per l'esercizio di satelliti meteorologici (Eumetsat) (con All.)"
 lang: "it"
-version: "2000-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20001119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20001119-it-pdf-a.pdf"
+version: "2008-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20081121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20081121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,34 +22,45 @@ Approvata dall’Assemblea federale il 22 marzo 19852
 Istrumento di ratificazione depositato dalla Svizzera il 29 giugno 1985
 Entrata in vigore per la Svizzera il 19 giugno 1986
 Emendata dal Protocollo del 5 giugno 19913
-Approvato dall'Assemblea federale il 14 marzo 19954
+Approvato dall’Assemblea federale il 14 marzo 19954
+Entrato in vigore per gli Stati Parte alla Convenzione il 19 novembre 2000
 
-(Stato 2 marzo 2004)
+(Stato 21 novembre 2008)
 
 Gli Stati Parte alla presente Convenzione,
 Considerando che:
-– i satelliti meteorologici, grazie alla loro zona di copertura operativa ed alle loro
-caratteristiche operative, assicurano la fornitura a lungo termine dei dati globali
-indispensabili all’osservazione della Terra e del suo clima che rivestono
-un’importanza particolare per la constatazione dei mutamenti climatici sul pianeta;
-– la sicurezza delle popolazioni e il miglior esercizio di numerose attività umane
-sono condizionati dalle informazioni meteorologiche e richiedono previsioni più
-precise e più rapidamente disponibili;
-– la possibilità di migliorare le previsioni dipende in larga misura dalla disponibilità
-di osservazioni meteorologiche sia locali sia su scala planetaria, comprese quelle
-relative alle regioni isolate e desertiche;
-– i satelliti meteorologici hanno dimostrato la loro idoneità e il loro potenziale,
-unico nel suo genere, per completare i sistemi d’osservazione al suolo, soprattutto
-per quanto concerne la sorveglianza continua del tempo, nonché l’esecuzione e la
-raccolta rapida di osservazioni nelle zone più inaccessibili della superficie terrestre;
+–
+
+i satelliti meteorologici, grazie alla loro zona di copertura operativa ed alle
+loro caratteristiche operative, assicurano la fornitura a lungo termine dei dati
+globali indispensabili all’osservazione della Terra e del suo clima che rivestono un’importanza particolare per la constatazione dei mutamenti climatici
+sul pianeta;
+
+–
+
+la sicurezza delle popolazioni e il miglior esercizio di numerose attività
+umane sono condizionati dalle informazioni meteorologiche e richiedono
+previsioni più precise e più rapidamente disponibili;
+
+–
+
+la possibilità di migliorare le previsioni dipende in larga misura dalla disponibilità di osservazioni meteorologiche sia locali sia su scala planetaria,
+comprese quelle relative alle regioni isolate e desertiche;
+
+–
+
+i satelliti meteorologici hanno dimostrato la loro idoneità e il loro potenziale,
+unico nel suo genere, per completare i sistemi d’osservazione al suolo,
+soprattutto per quanto concerne la sorveglianza continua del tempo, nonché
+l’esecuzione e la raccolta rapida di osservazioni nelle zone più inaccessibili
+della superficie terrestre;
+
 Visto che:
 –
 
 l’Organizzazione meteorologica mondiale ha raccomandato ai suoi membri
 di migliorare la rete di base per il rilevamento di dati meteorologici ed ha
 fermamente appoggiato i programmi per la realizzazione e la gestione di un
-sistema globale d’osservazione mediante satelliti, ai fini di alimentare i suoi
-programmi;
 
 RU 1986 1372; FF 1984 II 1169
 1
@@ -68,6 +79,8 @@ RU 2004 1139; FF 1994 III 1217
 
 Scienza e ricerca
 
+sistema globale d’osservazione mediante satelliti, ai fini di alimentare i suoi
+programmi;
 –
 
 i satelliti Meteosat sono stati sviluppati con pieno successo dall’Agenzia
@@ -79,13 +92,23 @@ il Programma Meteosat operativo (MOP), condotto dall’Eumetsat, ha dimostrato c
 nell’attuazione di un sistema globale di osservazioni mediante satelliti;
 
 Riconosciuto che:
-– nessuna organizzazione nazionale o internazionale offre all’Europa l’insieme
-delle osservazioni mediante satellite meteorologico, necessarie alla copertura delle
-sue zone d’interesse;
-– le risorse umane, tecniche e finanziarie necessarie alle attività attinenti al campo
-spaziale sono di tale entità da andare oltre le possibilità di ogni singolo Paese europeo;
-– è auspicabile fornire agli organismi meteorologici europei un quadro di cooperazione che permetta loro di intraprendere azioni comuni utilizzando le tecnologie
-spaziali applicabili alla ricerca e alla previsione meteorologiche;
+–
+
+nessuna organizzazione nazionale o internazionale offre all’Europa l’insieme
+delle osservazioni mediante satellite meteorologico, necessarie alla copertura
+delle sue zone d’interesse;
+
+–
+
+le risorse umane, tecniche e finanziarie necessarie alle attività attinenti al
+campo spaziale sono di tale entità da andare oltre le possibilità di ogni singolo Paese europeo;
+
+–
+
+è auspicabile fornire agli organismi meteorologici europei un quadro di
+cooperazione che permetta loro di intraprendere azioni comuni utilizzando le
+tecnologie spaziali applicabili alla ricerca e alla previsione meteorologiche;
+
 Hanno convenuto quanto segue:
 Art. 1
 
@@ -112,14 +135,14 @@ misura del possibile, delle raccomandazioni dell’Organizzazione Meteorologica
 Mondiale.
 L’Eumetsat ha inoltre l’obiettivo di contribuire all’osservazione operativa del clima
 e al rilevamento dei mutamenti climatici nel pianeta.
-2. La definizione di sistema iniziale è compresa nell’Allegato I; altri sistemi possono essere realizzati conformemente all’articolo 3.
-3. Per il conseguimento dei suoi obiettivi l’Eumetsat:
 2
 
 Organizzazione europea per l’esercizio di satelliti meteorologici
 
 0.425.43
 
+2. La definizione di sistema iniziale è compresa nell’Allegato I; altri sistemi possono essere realizzati conformemente all’articolo 3.
+3. Per il conseguimento dei suoi obiettivi l’Eumetsat:
 a)
 
 trae profitto, per quanto è possibile, dalle tecnologie sviluppate in Europa
@@ -133,7 +156,8 @@ esistenti che esercitano attività in un campo affine;
 
 c)
 
-contribuisce allo sviluppo delle tecniche della meteorologia spaziale e dei sistemi di osservazione meteorologica che utilizzino satelliti per migliorare
+contribuisce allo sviluppo delle tecniche della meteorologia spaziale e dei
+sistemi di osservazione meteorologica che utilizzino satelliti per migliorare
 servizi a costi convenienti.
 
 4. Per conseguire i suoi obiettivi l’Eumetsat coopera, nella maggior misura possibile, conformemente alla tradizione meteorologica, con i governi e gli organismi
@@ -167,7 +191,13 @@ e adottati in quanto tali dal Consiglio.
 qualsiasi altra attività sollecitata da terzi e approvata dal Consiglio conformemente
 all’articolo 5.2 a) che non sia contraria agli obiettivi dell’Eumetsat. Il costo di queste
 attività sono a carico dei terzi interessati.
+
+3
+
+0.425.43
 Art. 3
+
+Scienza e ricerca
 
 Adozione dei programmi e del bilancio preventivo generale
 
@@ -176,12 +206,6 @@ l’articolo 5.2 (a) mediante l’adozione di una risoluzione di programma da pa
 Consiglio, alla quale è annessa una definizione di programma dettagliata contenente
 tutti i necessari elementi programmatici, tecnici, finanziari, contrattuali, giuridici e
 altri.
-3
-
-0.425.43
-
-Scienza e ricerca
-
 2. I Programmi facoltativi sono decisi giusta l’articolo 5.3 (a) mediante l’adozione
 di una dichiarazione di programma da parte degli Stati membri interessati, alla quale
 è allegata una definizione di programma dettagliata che comprende tutti i necessari
@@ -203,10 +227,12 @@ di cui uno dovrebbe essere un delegato del suo servizio meteorologico nazionale.
 rappresentanti possono essere assistiti da consulenti durante le riunioni del Consiglio.
 2. Il Consiglio elegge tra i suoi membri un Presidente e un Vicepresidente con
 mandato biennale e rieleggibili una volta sola. Il Presidente dirige i lavori del Consiglio e in questa veste non funge da rappresentante di uno Stato membro.
-3. Il Consiglio si riunisce in sessione ordinaria almeno una volta all’anno. Può riunirsi in sessione straordinaria su richiesta sia del Presidente, sia di un terzo degli
+3. Il Consiglio si riunisce in sessione ordinaria almeno una volta all’anno. Può
+riunirsi in sessione straordinaria su richiesta sia del Presidente, sia di un terzo degli
 Stati membri. Le riunioni del Consiglio si tengono presso la sede dell’Eumetsat, a
 meno che il Consiglio non decida altrimenti.
-4. Il Consiglio può istituire gli organi sussidiari e i gruppi di lavoro che ritiene necessari al conseguimento degli obiettivi e dei programmi dell’Eumetsat.
+4. Il Consiglio può istituire gli organi sussidiari e i gruppi di lavoro che ritiene
+necessari al conseguimento degli obiettivi e dei programmi dell’Eumetsat.
 5. Il Consiglio fissa il suo regolamento interno.
 Art. 5
 
@@ -214,19 +240,19 @@ Funzioni del Consiglio
 
 1. Il Consiglio ha facoltà di adottare tutte le misure necessarie all’applicazione della
 presente Convenzione:
-2. In particolare, il Consiglio, deliberando:
-a)
 
 4
-
-all’unanimità di tutti gli Stati membri:
-i) decide sull’adesione degli Stati di cui all’articolo 16 e sulle sue modalità e condizioni;
-ii) decide sull’adozione dei programmi obbligatori e del bilancio preventivo generale di cui all’articolo 3.1;
 
 Organizzazione europea per l’esercizio di satelliti meteorologici
 
 0.425.43
 
+2. In particolare, il Consiglio, deliberando:
+a)
+
+all’unanimità di tutti gli Stati membri:
+i) decide sull’adesione degli Stati di cui all’articolo 16 e sulle sue modalità e condizioni;
+ii) decide sull’adozione dei programmi obbligatori e del bilancio preventivo generale di cui all’articolo 3.1;
 iii) decide il limite massimo dei contributi al bilancio preventivo generale
 per un periodo di cinque anni un anno prima della fine di detto periodo
 o decide di modificare tale limite;
@@ -240,6 +266,7 @@ ix) decide gli emendamenti degli allegati della presente Convenzione;
 x) approva superamenti di costi superiori al 10 per cento dell’importo iniziale globale o dell’importo massimo di un programma obbligatorio (ad
 eccezione del programma Meteosat operativo);
 xi) decide sulle attività da intraprendere per conto di terzi.
+
 b)
 
 a maggioranza dei due terzi degli Stati membri presenti e votanti, che rappresentano almeno due terzi dell’ammontare totale dei contributi in ragione
@@ -261,18 +288,21 @@ satelliti per i programmi obbligatori;
 c)
 
 a maggioranza della metà degli Stati membri presenti e votanti che rappresenta almeno due terzi dell’ammontare totale dei contributi:
-i) adotta il bilancio preventivo generale annuale e i bilanci preventivi
-annuali dei programmi obbligatori (ad eccezione del programma Meteosat operativo) nonché le spese e le entrate previste per i successivi tre
-anni e la previsione dell’organico del personale allegati;
-ii) approva i superamenti di costi superiori al 10 per cento dell’importo
-iniziale globale o dell’importo massimo di un programma obbligatorio
-(ad eccezione del programma Meteosat operativo);
+
 5
 
 0.425.43
 
 Scienza e ricerca
 
+i)
+
+adotta il bilancio preventivo generale annuale e i bilanci preventivi
+annuali dei programmi obbligatori (ad eccezione del programma Meteosat operativo) nonché le spese e le entrate previste per i successivi tre
+anni e la previsione dell’organico del personale allegati;
+ii) approva i superamenti di costi superiori al 10 per cento dell’importo
+iniziale globale o dell’importo massimo di un programma obbligatorio
+(ad eccezione del programma Meteosat operativo);
 iii) approva ogni anno i conti del precedente esercizio, nonché il bilancio
 dell’attivo e del passivo dell’Eumetsat, dopo aver preso visione del rapporto dei revisori dei conti, e solleva il Direttore dalla responsabilità in
 ordine all’esecuzione del bilancio;
@@ -315,19 +345,19 @@ b)
 gli Stati partecipanti a un programma facoltativo decidono tutte le misure
 relative all’esecuzione di un programma facoltativo a maggioranza di un terzo degli Stati membri presenti e votanti, che rappresenta almeno i due terzi
 dell’ammontare totale dei contributi.
+
+Organizzazione europea per l’esercizio di satelliti meteorologici
+
+0.425.43
+
 Il coefficiente di uno Stato partecipante ammonta a al massimo al 30 per
 cento anche quando la quota di contribuzione finanziaria di detto Stato è più
 elevata;
-
 c)
 
 un emendamento alla dichiarazione di programma o una decisione relativa
 alla partecipazione a un programma facoltativo di un nuovo Stato membro
 necessita dell’unanimità di tutti gli Stati partecipanti.
-
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
-0.425.43
 
 4. Ogni Stato membro dispone di un voto nel Consiglio. Tuttavia, uno Stato membro non ha il diritto di voto nel Consiglio se i suoi contributi arretrati superano
 l’ammontare dei suoi contributi fissati per l’esercizio finanziario in corso. In tal
@@ -374,11 +404,18 @@ preparare la stesura delle licitazioni e dei contratti;
 f)
 
 preparare le riunioni del Consiglio e fornire la necessaria assistenza tecnica
-ed amministrativa alle riunioni di eventuali organi sussidiari e gruppi di lavoro;
+ed amministrativa alle riunioni di eventuali organi sussidiari e gruppi di
+lavoro;
 
 g)
 
 sorvegliare e controllare l’esecuzione dei contratti;
+
+7
+
+0.425.43
+
+Scienza e ricerca
 
 h)
 
@@ -391,12 +428,7 @@ i)
 
 assicurare la contabilità;
 
-7
-
-0.425.43
 j)
-
-Scienza e ricerca
 
 eseguire qualsiasi altro incarico affidatogli dal Consiglio.
 
@@ -432,7 +464,14 @@ mondiale.
 conformemente alle disposizioni fissate nell’articolo 5.2 (b) per i programmi facoltativi e 5.3 (b) per i programmi facoltativi. L’Eumetsat, per il tramite del Segretariato,
 e i Servizi meteorologici degli Stati membri sono responsabili dell’attuazione di
 detta politica.
+
+8
+
+Organizzazione europea per l’esercizio di satelliti meteorologici
+
 Art. 9
+
+0.425.43
 
 Responsabilità
 
@@ -440,12 +479,6 @@ Responsabilità
 forniti conformemente alla presente Convenzione.
 2. L’Eumetsat, qualsiasi Stato membro, qualsiasi funzionario o impiegato di uno
 Stato membro che agisce nell’esercizio delle sue funzioni e nei limiti delle sue attribuzioni, nonché qualsiasi rappresentante alle diverse riunioni dell’Eumetsat, non
-8
-
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
-0.425.43
-
 sono responsabili nei confronti di qualsiasi Stato membro o dell’Eumetsat delle perdite o dei danni derivanti da qualsiasi sospensione, ritardo o cattivo funzionamento
 dei servizi da fornire.
 3. Nessuno Stato membro è responsabile singolarmente degli atti e obblighi
@@ -477,12 +510,6 @@ nuova tabella dei contributi nella quale il deficit è distribuito proporzionalm
 quanto essi non convengano altrimenti all’unanimità.
 6. Tutti i contributi sono versati in unità di conto europee (UCE), definita dal regolamento finanziario delle Comunità europee. I contributi al programma Meteosat
 operativo possono anche essere versati in valute convertibili.
-7. Le modalità di versamento dei contributi e il metodo d’aggiornamento delle
-statistiche che servono da base al calcolo del PNL sono fissati nel regolamento
-finanziario.
-8. Il regolamento finanziario stabilisce la procedura da applicare in caso di mancato
-versamento di contributi da parte di uno Stato membro, nonché gli oneri a carico
-dello Stato membro in mora.
 
 9
 
@@ -490,6 +517,12 @@ dello Stato membro in mora.
 
 Scienza e ricerca
 
+7. Le modalità di versamento dei contributi e il metodo d’aggiornamento delle
+statistiche che servono da base al calcolo del PNL sono fissati nel regolamento
+finanziario.
+8. Il regolamento finanziario stabilisce la procedura da applicare in caso di mancato
+versamento di contributi da parte di uno Stato membro, nonché gli oneri a carico
+dello Stato membro in mora.
 9. Il Consiglio può accettare contributi volontari, in contanti o in altra forma, a condizione che siano offerti per scopi compatibili con gli obiettivi, l’attività e i principi
 di gestione dell’Eumetsat.
 Art. 11
@@ -524,21 +557,22 @@ previsti nel progetto di bilancio preventivo.
 tabelle dei contributi convenute per ogni programma, le somme necessarie ad assicurare l’applicazione del paragrafo 6 del presente articolo.
 8. Le disposizioni finanziarie e le procedure contabili figurano in dettaglio nel
 regolamento finanziario approvato dal Consiglio con decisione conforme all’articolo 5.2 (b).
-Art. 12
 
-Revisione dei conti
-
-1. I conti relativi alle entrate e alle uscite dei bilanci preventivi, come pure il bilancio dell’attivo e del passivo dell’Eumetsat sono verificati annualmente, secondo
-le modalità previste dal regolamento finanziario. I revisori dei conti sottopongono
-ogni anno al Consiglio un rapporto contabile.
-2. Il Direttore generale fornisce ai revisori dei conti tutte le informazioni e
-l’assistenza di cui hanno bisogno per lo svolgimento del loro compito.
 10
 
 Organizzazione europea per l’esercizio di satelliti meteorologici
 
+Art. 12
+
 0.425.43
 
+Revisione dei conti
+
+1. I conti relativi alle entrate e alle uscite dei bilanci preventivi, come pure il bilancio dell’attivo e del passivo dell’Eumetsat sono verificati annualmente, secondo le
+modalità previste dal regolamento finanziario. I revisori dei conti sottopongono ogni
+anno al Consiglio un rapporto contabile.
+2. Il Direttore generale fornisce ai revisori dei conti tutte le informazioni e
+l’assistenza di cui hanno bisogno per lo svolgimento del loro compito.
 3. Il Consiglio fissa le modalità supplementari per le revisioni dei conti.
 Art. 13
 
@@ -569,20 +603,24 @@ l’Eumetsat, relativa all’interpretazione o all’applicazione della presente
 di cui al paragrafo 1. I due primi arbitri designano, entro un termine di due mesi
 dalla designazione del secondo arbitro, un terzo arbitro che assume la presidenza del
 tribunale arbitrale e che non può essere un cittadino di una parte alla controversia.
-Qualora uno dei due arbitri non sia stato designato entro il termine previsto, su richiesta di una delle parti, provvede alla designazione il Presidente della Corte internazionale di giustizia o, in caso di disaccordo tra le parti circa il ricorso a
+Qualora uno dei due arbitri non sia stato designato entro il termine previsto, su
+richiesta di una delle parti, provvede alla designazione il Presidente della Corte
+internazionale di giustizia o, in caso di disaccordo tra le parti circa il ricorso a
 quest’ultimo, il Segretario generale della Corte permanente d’arbitrato. La stessa
-procedura si applica se il Presidente del tribunale arbitrale non è stato designato entro il termine previsto.
-3. Il tribunale arbitrale stabilisce la propria sede e fissa esso stesso le regole di procedura.
-4. Ciascuna parte si assume le spese concernenti l’arbitro da lei designato e quelle
-del proprio patrocinio nella procedura davanti al tribunale. Le spese relative al presidente del tribunale arbitrale sono a carico, in uguale misura, delle parti alla controversia.
-5. Il lodo è pronunciato a maggioranza dei membri del tribunale arbitrale che non
-possono astenersi dal voto. Esso è definitivo ed obbligatorio per tutte le parti alla
+procedura si applica se il Presidente del tribunale arbitrale non è stato designato
+entro il termine previsto.
+
 11
 
 0.425.43
 
 Scienza e ricerca
 
+3. Il tribunale arbitrale stabilisce la propria sede e fissa esso stesso le regole di procedura.
+4. Ciascuna parte si assume le spese concernenti l’arbitro da lei designato e quelle
+del proprio patrocinio nella procedura davanti al tribunale. Le spese relative al presidente del tribunale arbitrale sono a carico, in uguale misura, delle parti alla controversia.
+5. Il lodo è pronunciato a maggioranza dei membri del tribunale arbitrale che non
+possono astenersi dal voto. Esso è definitivo ed obbligatorio per tutte le parti alla
 controversia e non si può ricorrere contro di esso. Le parti vi si conformano immediatamente. In caso di contestazioni sulla sua interpretazione e la sua portata, il tribunale arbitrale darà 1a sua interpretazione su richiesta di una delle parti alla controversia.
 Art. 16
 
@@ -592,10 +630,15 @@ Firma, ratifica e adesione
 Conferenza dei Plenipotenziari per l’istituzione di un’Organizzazione europea per
 l’esercizio dei satelliti meteorologici.
 2. I suddetti Stati divengono parte alla presente Convenzione:
-– sia con la firma, senza riserva di ratifica, di accettazione o di approvazione,
-– sia con il deposito di uno strumento di ratifica, di accettazione o di approvazione
-presso il depositario, se la Convenzione è stata firmata con riserva di ratifica, di
-accettazione o di approvazione.
+–
+
+sia con la firma, senza riserva di ratifica, di accettazione o di approvazione,
+
+–
+
+sia con il deposito di uno strumento di ratifica, di accettazione o di approvazione presso il depositario, se la Convenzione è stata firmata con riserva di
+ratifica, di accettazione o di approvazione.
+
 3. A decorrere dalla data dell’entrata in vigore della presente Convenzione, ogni
 Stato che non ha partecipato alla Conferenza dei Plenipotenziari di cui al paragrafo 1
 potrà aderire alla Convenzione in seguito ad una decisione del Consiglio presa
@@ -614,6 +657,12 @@ programmi facoltativi e facoltativi cui detto Stato partecipa. L’ammontare del
 all’articolo 5.3 (c) per i programmi facoltativi.
 6. Qualora uno Stato membro aderisca alla Convenzione, le tabelle dei contributi al
 bilancio preventivo generale a ai programmi facoltativi sono adattate dal Consiglio.
+12
+
+Organizzazione europea per l’esercizio di satelliti meteorologici
+
+0.425.43
+
 Nel quadro dei programmi facoltativi gli Stati partecipanti decidono in merito a
 qualsiasi adattamento alle tabelle dei contributi in seguito all’adesione di detto Stato
 a un programma facoltativo.
@@ -625,16 +674,14 @@ Entrata in vigore
 sono divenuti parti alla Convenzione, in applicazione dell’articolo 16.2, gli Stati i
 cui contributi raggiungono complessivamente almeno l’85 per cento dell’ammontare
 totale dei contributi, secondo la tabella che figura all’Allegato II.
-12
-
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
-0.425.43
-
-2. Se le condizioni previste al paragrafo 1 del presente articolo per l’entrata in vigore della presente Convenzione non sono soddisfatte ventiquattro mesi dopo la data
-di apertura alla firma della medesima, il depositario convoca, al più presto, i Governi
-degli Stati che l’hanno firmata senza riserva di ratifica, di accettazione o di approvazione o che hanno depositato i loro strumenti di ratifica, di accettazione o di approvazione. Questi Governi possono allora decidere che, nonostante le condizioni previste nel paragrafo 1, la Convenzione entrerà in vigore nei loro confronti. Prendendo
-una tale decisione detti Governi convengono la data dell’entrata in vigore e una revisione della tabella dei contributi che figura all’Allegato II.
+2. Se le condizioni previste al paragrafo 1 del presente articolo per l’entrata in
+vigore della presente Convenzione non sono soddisfatte ventiquattro mesi dopo la
+data di apertura alla firma della medesima, il depositario convoca, al più presto, i
+Governi degli Stati che l’hanno firmata senza riserva di ratifica, di accettazione o di
+approvazione o che hanno depositato i loro strumenti di ratifica, di accettazione o di
+approvazione. Questi Governi possono allora decidere che, nonostante le condizioni
+previste nel paragrafo 1, la Convenzione entrerà in vigore nei loro confronti. Prendendo una tale decisione detti Governi convengono la data dell’entrata in vigore e
+una revisione della tabella dei contributi che figura all’Allegato II.
 3. Dopo l’entrata in vigore della Convenzione, conformemente al paragrafo 1 ovvero al paragrafo 2 del presente articolo, e nell’attesa del deposito del proprio strumento di ratifica, di accettazione o di approvazione, uno Stato che l’abbia firmata
 con riserva di ratifica, di accettazione o di approvazione può partecipare alle riunioni
 di Eumetsat senza diritto di voto.
@@ -656,7 +703,12 @@ tutti gli Stati membri.
 Allegati della presente Convenzione a condizione che detti emendamenti non siano
 in contraddizione con la Convenzione, e fissare la data della loro entrata in vigore
 per tutti gli Stati membri.
+13
+
+0.425.43
 Art. 19
+
+Scienza e ricerca
 
 Denunzia
 
@@ -666,13 +718,6 @@ notifica al depositario della Convenzione; la denunzia pone fine alla partecipaz
 di detto Stato al bilancio preventivo generale nonché ai programmi facoltativi e
 facoltativi. Per il bilancio preventivo generale, la denunzia ha effetto alla fine del
 periodo quinquennale per il quale è stato approvato il limite massimo finanziario.
-
-13
-
-0.425.43
-
-Scienza e ricerca
-
 Per i programmi facoltativi o facoltativi, la denunzia ha effetto alla fine dei programmi ai quali lo Stato interessato ha partecipato.
 2. Lo Stato interessato conserva i diritti che ha acquisito alla data in cui la denunzia
 è entrata in vigore, riguardo ai diversi programmi cui ha partecipato.
@@ -693,7 +738,8 @@ denunziato la Convenzione o ne è stato escluso, non partecipa alla relativa vot
 3. Nei casi previsti ai paragrafi 1 e 2, il Consiglio designa un organo di liquidazione.
 4. Al momento dello scioglimento l’attivo viene ripartito tra gli Stati membri
 dell’Eumetsat in proporzione ai contributi da loro effettivamente versati dal momento in cui sono diventati parti alla presente Convenzione. L’eventuale passivo è a
-carico dei medesimi Stati, proporzionalmente ai contributi fissati per l’esercizio finanziario in corso.
+carico dei medesimi Stati, proporzionalmente ai contributi fissati per l’esercizio
+finanziario in corso.
 Art. 21
 
 Notifiche
@@ -711,6 +757,10 @@ b)
 il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di
 adesione;
 
+Organizzazione europea per l’esercizio di satelliti meteorologici
+
+0.425.43
+
 c)
 
 l’entrata in vigore della presente Convenzione, conformemente al paragrafo 1 ovvero al paragrafo 2 dell’articolo 17;
@@ -727,11 +777,7 @@ f)
 
 lo scioglimento dell’Eumetsat.
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
 Art. 22
-
-0.425.43
 
 Registrazione
 
@@ -741,11 +787,11 @@ dell’Organizzazione delle Nazioni Unite, conformemente all’articolo 102 dell
 Statuto delle Nazioni Unite5.
 In fede di che, i sottoscritti Plenipotenziari, debitamente autorizzati a tal fine, hanno
 firmato la presente Convenzione.
-
 Fatto a Ginevra, il ventiquattro maggio millenovecentottantatre, nelle lingue inglese
 e francese, ambo i testi facenti parimente fede, in un solo esemplare originale che
 sarà depositato negli archivi del Governo della Confederazione Svizzera, il quale ne
 invierà copie certificate conformi a tutti gli Stati firmatari o aderenti.
+
 (Seguono le firme)
 
 5
@@ -758,251 +804,60 @@ RS 0.120
 
 Scienza e ricerca
 
-Allegato I6
+Allegati I e II6
 
-Descrizione del sistema
-1. Aspetti generali
-Il sistema europeo di satelliti meteorologici è inizialmente la continuazione del programma Meteosat preoperativo di satelliti geostazionari. La posizione nominale del
-satellite è 0° di longitudine. Il sistema sarà composto di un settore spaziale e di un
-settore terrestre. La concezione del veicolo spaziale è basata su quella di Meteosat. Il
-settore terrestre sfrutta anch’esso l’esperienza acquisita nell’ambito del programma
-Meteosat preoperativo e assicura la localizzazione e il controllo del veicolo spaziale
-e il trattamento centrale dei dati.
-
-2. Descrizione funzionale
-2.1 Settore spaziale
-Il satellite assicura le seguenti funzioni:
-– Presa d’immagini nelle tre regioni spettrali del visibile, della finestra atmosferica
-in infrarosso e della banda del vapor acqueo in infrarosso.
-– Diffusione delle immagini e di altri dati su due canali entrambi capaci di trasmettere dati digitali o analogici alle stazioni di utenza.
-– Raccolta dei dati trasmessi da stazioni di misurazione in situ.
-– Distribuzione di dati meteorologici a stazioni terrestri.
-2.2 Settore terrestre
-Il settore terrestre assicura le seguenti funzioni, la maggior parte delle quali devono
-essere eseguite in tempo quasi reale per soddisfare i bisogni dei meteorologi:
-– Comando, controllo e utilizzazione operativa di un satellite attivo.
-– Possibilità di controllo di un secondo satellite non operativo.
-– Ricezione e pretrattamento dei dati di immagine. Il pretrattamento è l’operazione
-mediante la quale le variazioni radiometriche e geometriche subite dai dati grezzi
-sono misurate e corrette; comprenderà almeno la mutua sovrapponibilità dei diversi canali, la taratura del canale di finestra atmosferica in infrarosso; la localizzazione delle immagini.
-– Diffusione delle immagini pretrattate alle stazioni di utenza primarie (PDUS) e
-secondarie (SDUS).
-– Diffusione, via satellite, di diversi dati, comprendenti messaggi di servizio e
-mappe fornite dai servizi meteorologici.
-– Diffusione di immagini provenienti da altri satelliti meteorologici.
-6
-
-16
-
-Gli Allegati I e II della Conv., compresa la descrizione del sistema e le disposizioni
-finanziarie relative al programma Meteosat operativo (MOP) rimangono in vigore fino allo scadere del programma alla fine del 1995. In futuro non saranno elaborati ulteriori Allegati alla Convenzione.
-
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
-0.425.43
-
-– Acquisizione e trattamento limitato dei messaggi provenienti dalle stazioni di misurazione in situ (piattaforme di raccolta di dati o DCP) e diffusione dei medesimi. Queste informazioni vengono diffuse sulla rete mondiale delle telecomunicazioni meteorologiche (GTS) e contemporaneamente verso le stazioni d’utenza
-tramite il satellite (queste trasmissioni si aggiungono alle altre enumerate nel presente paragrafo).
-– Estrazione di dati meteorologici quantitativi, comprendenti vettori di vento; altri
-dati necessari per la meteorologia operativa come la temperatura della superficie
-del mare, il contenuto di vapore acqueo degli strati superiori della troposfera la
-nebulosità e l’altitudine delle nuvole; e una serie di dati adatti ad applicazioni climatologiche.
-– Archiviazione digitale di tutte le immagini disponibili durante un periodo mobile
-di almeno 5 mesi e, a titolo permanente, di tutte le informazioni meteorologiche
-elaborare che sono state prodotte.
-– Archiviazione su pellicola fotografica di almeno 2 immagini al giorno del disco
-completo.
-– Recupero delle informazioni archiviate.
-– Redazione e diffusione di documentazione, comprendente per esempio un catalogo delle immagini e una guida destinata agli utenti del sistema.
-– Controllo della qualità dei prodotti e delle trasmissioni.
-
-3. Prestazioni tecniche
-3.1 Settore spaziale
-Le specifiche dettagliate delle prestazioni del veicolo spaziale sono decise dal Consiglio, ma non possono essere inferiori a quelle dei satelliti Meteosat preoperativi,
-salvo l’eliminazione del dispositivo per l’interrogazione delle piattaforme di raccolta
-dati.
-Sono previsti i seguenti miglioramenti:
-– Più lunga vita operativa per quanto riguarda potenza elettrica e propellente.
-– Maggiore affidabilità del radiometro e dell’elettronica.
-– Adeguamento del canale del vapor acqueo al livello di concezione e di fabbricazione degli altri due canali; riduzione del rumore (interferenza).
-– Funzionamento simultaneo del canale di finestra infrarossa, del canale del vapore
-acqueo e dei due canali nel visibile.
-– Taratura «in volo» del canale del vapore acqueo.
-– Regolazione termica del corpo nero di taratura.
-– Modifica del ripetitore di bordo per permettere la diffusione di dati digitali alle
-stazioni terrestri, oltre alle funzioni assicurate dai satelliti Meteosat preoperativi.
-3.2 Settore terrestre
-Per ciò che concerne le funzioni enumerate al punto 2.2, le prestazioni tecniche sono
-almeno uguali a quelle del sistema Meteosat preoperativo. Il sistema è tuttavia ammodernato per migliorarne l’affidabilità a ridurre i costi d’esercizio.
-
-17
-
-0.425.43
-
-Scienza e ricerca
-
-4. Attività di transizione
-La gestione del sistema esistente, che comprende Meteosat F1 e F2 e il satellite P2
-(qualora sia lanciato nell’ambito del programma preoperativo), è altresì compresa
-nel programma operativo a decorrere dal 24 novembre 1983.
-
-5. Calendario di lancio
-5.1 Il programma operativo copre la fornitura dei componenti e la fabbricazione
-delle sottounità necessarie per realizzare tre nuovi modelli di volo (MO1, MO2,
-MO3) e una serie di parti di ricambio.
-Verrà utilizzata una sola squadra d’integrazione e i satelliti verranno integrati uno
-dopo l’altro.
-MO1 sarà lanciato appena sarà pronto, in linea di massima durante il primo semestre
-del 1987.
-MO2 sarà lanciato circa un anno e mezzo dopo, in linea di massima durante il secondo semestre del 1988.
-MO3 sarà lanciato in linea di massima durante il secondo semestre del 1990.
-La data di questo lancio potrebbe essere spostata in funzione dello stato d’avanzamento del programma e della disponibilità di vettori al momento della decisione.
-I lanci di MO1 e MO2 saranno coperti da un’assicurazione che deve permettere
-l’integrazione e il lancio di un’unità di volo supplementare in caso di necessità.
-5.2 L’ammontare massimo di cui all’Allegato II presuppone che tutti i lanci vengano eseguiti mediante il vettore ARIANE, nell’ambito di lanci doppi. Il Consiglio
-può decidere all’unanimità il ricorso a lanci singoli, qualora il programma lo richieda.
-
-6. Durata del programma
-L’utilizzazione dei satelliti operativi, secondo il calendario provvisorio, dovrebbe in
-linea di massima essere di 8,5 anni a decorrere dal lancio di MO1 nel 1986–87. Vi
-saranno inoltre attività di transizione che utilizzeranno i satelliti esistenti (F1, F2,
-P2) disponibili, nel corso del periodo tra il 24 novembre 1983 e il lancio di MO1 nel
-1986–87. La durata totale prevista del programma è di 12,5 anni dall’inizio del 1983
-a metà del 1995.
-
-18
-
-0.425.43
-
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
-Allegato II7
-
-I. Quadro finanziario globale
-Il quadro finanziario globale per l’attuazione del sistema iniziale descritto all’Allegato I è valutato in 400 milioni di unità di conto (MUC), per il periodo 1983–1995
-(secondo il livello dei prezzi a metà del 1982, tasso di conversione 1983) distribuiti
-come segue:
-– ammontare massimo delle spese sostenute dall’Agenzia Spaziale
-Europea ..............................................................................................
-– segretariato dell’Eumetsat (10,5 anni) ...............................................
-– margine di contingenza dell’Eumetsat ..............................................
-
-378 MUC
-10 MUC
-12 MUC
-
-II. Tabella dei contributi 8
-Gli Stati membri copriranno le rimanenti spese del programma meteosat, comprese
-quelle di segretariato e eventuali altre spese inerenti al programma, a partire dal
-1° gennaio 1987, secondo la seguente tabella:
-Stati membri
-
-%
-
-Repubblica federale di Germania .................................................................
-Belgio ............................................................................................................
-Danimarca .....................................................................................................
-Spagna ..........................................................................................................
-Finlandia .......................................................................................................
-Francia ..........................................................................................................
-Grecia ............................................................................................................
-Irlanda ...........................................................................................................
-Italia ..............................................................................................................
-Norvegia .......................................................................................................
-Paesi Bassi ....................................................................................................
-Portogallo ......................................................................................................
-Regno Unito ..................................................................................................
-Svezia ............................................................................................................
-Svizzera ........................................................................................................
-Turchia ..........................................................................................................
-Non coperto ..................................................................................................
-
-26.39
-4.4
-0.5
-5.24
-0.35
-25.60
-0.30
-0.11
-12.00
-0.50
-3.00
-0.30
-16.76
-0.93
-3.03
-0.50
-0.09
-
-7
-
-8
-
-Gli Allegati I e II della Conv., compresa la descrizione del sistema e le disposizioni
-finanziarie relative al programma Meteosat operativo (MOP) rimangono in vigore fino allo scadere del programma alla fine del 1995 (vedi RU 2004 1141 art. 23).
-Nuovo testo adottato il 22 ago. 1986, in vigore dal 1° gen. 1987. In futuro non saranno
-elaborati ulteriori Allegati alla Convenzione.
-
-19
-
-0.425.43
-
-Scienza e ricerca
-
-Campo d’applicazione della convenzione il 29 gennaio 2004
+Campo d'applicazione il 21 novembre 20087
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Austria
-29 dicembre
 Belgio
-10 giugno
+Croazia
 Danimarca
-29 giugno
 Finlandia
-22 ottobre
 Francia
-6 gennaio
 Germania
-7 ottobre
 Grecia
-20 ottobre
 Irlanda
-4 dicembre
 Italia
-27 giugno
 Lussemburgo
-9 luglio
 Norvegia
-11 settembre
-Paesi Bassi*
-15 gennaio
+Paesi Bassi*a
 Portogallo
+Regno Unito*
+Territori sotto la sovranità del
+Regno Unito posti nella
+regione dove è applicabile la
+convenzione
+Slovacchia
+Slovenia
+Spagna
+Svezia*
+Svizzera
+Turchia
+Ungheria
+
+29 dicembre
+10 giugno
+8 dicembre
+29 giugno
+22 ottobre
+6 gennaio
+7 ottobre
+20 ottobre
+4 dicembre
+27 giugno
+9 luglio
+11 settembre
+15 gennaio
 7 febbraio
 2 febbraio
-Regno Unito*
-Territori sotto la sovranità
-del Regno Unito posti nella regione dove è applicabile la convenzione
-2 febbraio
-Spagna
-4 maggio
-Svezia*
-15 novembre
-Svizzera
-31 agosto
-Turchia
-5 gennaio
-*
 
-20
-
-Entrata in vigore
-
-1993
+1993 A
 1994
+2006 A
 1992
 1992
 1995
@@ -1016,8 +871,9 @@ Entrata in vigore
 1996
 1993
 
+29 dicembre
 19 novembre
-19 novembre
+8 dicembre
 19 novembre
 19 novembre
 19 novembre
@@ -1031,8 +887,9 @@ Entrata in vigore
 19 novembre
 19 novembre
 
+1993
 2000
-2000
+2006
 2000
 2000
 2000
@@ -1046,25 +903,62 @@ Entrata in vigore
 2000
 2000
 
+2 febbraio
+3 gennaio
+19 febbraio
+4 maggio
+25 gennaio
+31 agosto
+5 gennaio
+9 ottobre
+
 1993
+2006 A
+2008 A
 1993
-1993
+1985
 1995
 1999
+2008 A
 
 19 novembre
+3 gennaio
+20 marzo
+19 novembre
+19 giugno
 19 novembre
 19 novembre
-19 novembre
-19 novembre
+9 ottobre
 
 2000
+2006
+2008
+2000
+1986
 2000
 2000
-2000
-2000
+2008
 
-Riserve e dichiarazioni vedi qui appresso
-I testi delle riserve e delle dichiarazioni possono essere consultati presso la Sezione trattati
-internazionali, Direzione del diritto internazionale pubblico, Dipartimento federale degli
-affari esteri, 3003 Berna, DV-STAATSVERTRAEGE@eda.admin.ch
+*
+
+a
+
+6
+
+7
+
+16
+
+Entrata in vigore
+
+Riserve e dichiarazioni
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Governo Svizzero:
+www.dfae.admin.ch/depositaire oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa.
+
+Questi all. vengono considerati abrogati allo scadere del programma Meteosat
+operativo (MOP) alla fine del 1995, senza dover ricorrere ad una decisione degli Stati
+membri dell’Eumetsat (vedi art. 23 cpv. 2 del Prot. del 5 giu. 1991 – RU 2004 1141).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
