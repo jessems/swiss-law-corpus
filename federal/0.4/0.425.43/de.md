@@ -4,8 +4,8 @@ sr: "0.425.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372"
 title: "Übereinkommen vom 24. Mai 1983 zur Gründung einer europäischen Organisation für die Nutzung von meteorologischen Satelliten (Eumetsat) (mit Anhängen)"
 lang: "de"
-version: "2000-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20001119/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20001119-de-pdf-a.pdf"
+version: "2008-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20081121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20081121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,27 +23,40 @@ Schweizerische Ratifikationsurkunde hinterlegt am 29. Juli 1985
 In Kraft getreten für die Schweiz am 19. Juni 1986
 Geändert durch Protokoll vom 5. Juni 19913
 Von der Bundesversammlung genehmigt am 14. März 19954
-In Kraft getreten für die Schweiz am 19. November 2000
+In Kraft getreten für die Vertragsparteien des Übereinkommens am 19. November 2000
 
-(Stand am 2. März 2004)
+(Stand am 21. November 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass:
-– die Sicherheit der Bevölkerung und die wirksame Ausübung zahlreicher menschlicher Tätigkeiten von meteorologischen Informationen abhängen und genauere
-und schneller verfügbare Vorhersagen erfordern;
-– die Möglichkeit, die Vorhersagen zu verbessern, weitgehend von der Verfügbarkeit sowohl lokaler als auch weltweiter, die abgelegenen Gebiete und Wüstenregionen einschliessender Wetterbeobachtungen abhängt;
-– die meteorologischen Satelliten den Beweis für ihre Eignung und ihre einzigartigen Möglichkeiten als Ergänzung der Bodenbeobachtungssysteme erbracht haben,
-insbesondere was die ständige Wetterüberwachung sowie die Durchführung und
-schnelle Sammlung von Beobachtungen über den unzugänglichsten Gebieten der
-Erdoberfläche betrifft;
-– meteorologische Satelliten dank ihrer Datenabdeckung und ihrer betrieblichen
-Merkmale langfristige weltweite Datensätze bereitstellen, die für die Überwachung der Erde und ihres Klimas unerlässlich und zur Feststellung weltweiter
-Veränderungen besonders wichtig sind;
+–
+
+die Sicherheit der Bevölkerung und die wirksame Ausübung zahlreicher
+menschlicher Tätigkeiten von meteorologischen Informationen abhängen
+und genauere und schneller verfügbare Vorhersagen erfordern;
+
+–
+
+die Möglichkeit, die Vorhersagen zu verbessern, weitgehend von der Verfügbarkeit sowohl lokaler als auch weltweiter, die abgelegenen Gebiete und
+Wüsten-Regionen einschliessender Wetterbeobachtungen abhängt;
+
+–
+
+die meteorologischen Satelliten den Beweis für ihre Eignung und ihre einzigartigen Möglichkeiten als Ergänzung der Bodenbeobachtungssysteme erbracht haben, insbesondere was die ständige Wetterüberwachung sowie die
+Durchführung und schnelle Sammlung von Beobachtungen über den unzugänglichsten Gebieten der Erdoberfläche betrifft;
+
+–
+
+meteorologische Satelliten dank ihrer Datenabdeckung und ihrer betrieblichen Merkmale langfristige weltweite Datensätze bereitstellen, die für die
+Überwachung der Erde und ihres Klimas unerlässlich und zur Feststellung
+weltweiter Veränderungen besonders wichtig sind;
+
 im Hinblick darauf, dass:
-– dass die Weltorganisation für Meteorologie ihren Mitgliedern empfohlen hat, die
-meteorologische Datenbasis zu verbessern, und als Beitrag zu ihren Programmen
-die Pläne zur Entwicklung und Nutzung eines weltumspannenden SatellitenBeobachtungssystems entschieden unterstützt hat;
-– dass die Meteosat-Satelliten von der Europäischen Weltraumorganisation erfolgreich entwickelt wurden;
+–
+
+dass die Weltorganisation für Meteorologie ihren Mitgliedern empfohlen
+hat, die meteorologische Datenbasis zu verbessern, und als Beitrag zu ihren
+Programmen die Pläne zur Entwicklung und Nutzung eines weltumspannenden Satelliten-Beobachtungssystems entschieden unterstützt hat;
 
 AS 1986 1372; BBl 1984 II 1257
 1
@@ -62,20 +75,33 @@ AS 2004 1139; BBl 1994 III 1353
 
 Wissenschaft und Forschung
 
-– dass das von der Eumetsat durchgeführte operationelle Meteosat-Programm
-(MOP) die Fähigkeit Europas bewiesen hat, seinen Teil an der Verantwortung für
-den Betrieb eines weltumspannenden Satelliten-Beobachtungssystems zu übernehmen;
+–
+
+dass die Meteosat-Satelliten von der Europäischen Weltraumorganisation
+erfolgreich entwickelt wurden;
+
+–
+
+dass das von der Eumetsat durchgeführte operationelle Meteosat-Programm
+(MOP) die Fähigkeit Europas bewiesen hat, seinen Teil an der Verantwortung für den Betrieb eines weltumspannenden Satelliten-Beobachtungssystems zu übernehmen;
+
 in der Erkenntnis, dass:
-– dass keine andere nationale oder internationale Organisation Europa mit allen
-meteorologischen Satellitendaten versorgt, die zur Abdeckung der für Europa
-wichtigen Gebiete erforderlich sind;
-– der Bedarf an personellen, technischen und finanziellen Mitteln für Tätigkeiten im
-Weltraum so gross ist, dass er mit den Möglichkeiten eines einzelnen europäischen Landes nicht zu decken ist;
-– es wünschenswert ist, den europäischen meteorologischen Organisationen einen
-Rahmen für die Zusammenarbeit zu bieten, der es ihnen ermöglicht, gemeinsame
-Unternehmungen in Angriff zu nehmen und dabei die für die meteorologische
-Forschung und die Wettervorhersage verwendbaren Weltraumtechnologien zu
-nutzen;
+–
+
+dass keine andere nationale oder internationale Organisation Europa mit allen meteorologischen Satellitendaten versorgt, die zur Abdeckung der für
+Europa wichtigen Gebiete erforderlich sind;
+
+–
+
+der Bedarf an personellen, technischen und finanziellen Mitteln für Tätigkeiten im Weltraum so gross ist, dass er mit den Möglichkeiten eines einzelnen
+europäischen Landes nicht zu decken ist;
+
+–
+
+es wünschenswert ist, den europäischen meteorologischen Organisationen
+einen Rahmen für die Zusammenarbeit zu bieten, der es ihnen ermöglicht,
+gemeinsame Unternehmungen in Angriff zu nehmen und dabei die für die
+meteorologische Forschung und die Wettervorhersage verwendbaren Weltraumtechnologien zu nutzen;
 sind wie folgt übereingekommen:
 Art. 1
 
@@ -98,9 +124,6 @@ Art. 2
 Ziele, Tätigkeiten und Programme
 
 1. Hauptziel der Eumetsat ist die Errichtung, Unterhaltung und Nutzung europäischer operationeller meteorologischer Satellitensysteme unter möglichst weitgehender Berücksichtigung der Empfehlungen der Weltorganisation für Meteorologie.
-Ein weiteres Ziel der Eumetsat ist es, einen Beitrag zur operationellen Klimaüberwachung und zur Erfassung weltweiter Klimaveränderungen zu leisten.
-2. Die Beschreibung des Ausgangssystems ist Gegenstand der Anlage I; weitere
-Systeme werden in Übereinstimmung mit Artikel 3 eingerichtet.
 
 2
 
@@ -108,6 +131,9 @@ Meteorologische Satelliten Eumetsat
 
 0.425.43
 
+Ein weiteres Ziel der Eumetsat ist es, einen Beitrag zur operationellen Klimaüberwachung und zur Erfassung weltweiter Klimaveränderungen zu leisten.
+2. Die Beschreibung des Ausgangssystems ist Gegenstand der Anlage I; weitere
+Systeme werden in Übereinstimmung mit Artikel 3 eingerichtet.
 3. Zur Verwirklichung ihrer Ziele:
 a)
 
@@ -152,19 +178,19 @@ vom Rat als solche beschlossen werden.
 9. Die Eumetsat kann, wenn dies ihren Zielen nicht widerspricht, über die in den
 Absätzen 6, 7 und 8 genannten Programme hinaus Tätigkeiten ausüben, die von
 Dritten erbeten und vom Rat nach Artikel 5 Absatz 2 Buchstabe a genehmigt werden. Die Kosten solcher Tätigkeiten werden von dem betreffenden Dritten getragen.
+
+3
+
+0.425.43
 Art. 3
+
+Wissenschaft und Forschung
 
 Annahme von Programmen und des Allgemeinen Haushalts
 
 1. Pflichtprogramme und der Allgemeine Haushalt werden durch die Annahme
 einer Programmentschliessung durch den Rat nach Artikel 5 Absatz 2 Buchstabe a
 festgelegt, der eine ausführliche Programmbeschreibung mit allen erforderlichen
-3
-
-0.425.43
-
-Wissenschaft und Forschung
-
 programmbezogenen, technischen, finanziellen, vertraglichen, rechtlichen und
 sonstigen Elementen beigefügt wird.
 2. Freiwillige Programme werden durch die Annahme einer Programmerklärung
@@ -203,20 +229,17 @@ Rolle des Rates
 
 1. Der Rat ist befugt, alle zur Durchführung dieses Übereinkommens erforderlichen
 Massnahmen zu treffen.
-2. Insbesondere ist der Rat befugt,
-a)
-
 4
-
-mit den Stimmen aller Mitgliedstaaten
 
 Meteorologische Satelliten Eumetsat
 
 0.425.43
 
-i)
+2. Insbesondere ist der Rat befugt,
+a)
 
-über den Beitritt der in Artikel 16 bezeichneten Staaten sowie die Beitrittsmodalitäten und -bedingungen zu beschliessen;
+mit den Stimmen aller Mitgliedstaaten
+i) über den Beitritt der in Artikel 16 bezeichneten Staaten sowie die Beitrittsmodalitäten und -bedingungen zu beschliessen;
 ii) über die Annahme der in Artikel 3 Absatz 1 genannten Pflichtprogramme und des dort genannten Allgemeinen Haushalts zu beschliessen;
 iii) über die Obergrenze der Beiträge zum Allgemeinen Haushalt für einen
 Zeitraum von fünf Jahren ein Jahr vor Ablauf dieses Zeitraums zu beschliessen oder diese Obergrenze zu revidieren;
@@ -231,6 +254,7 @@ ix) die Anlagen dieses Übereinkommens zu ändern;
 x) Kostenüberschreitungen von mehr als 10 v.H. zu genehmigen und dadurch den ursprünglichen Gesamtfinanzierungsrahmen oder Höchstbetrag eines Pflichtprogramms (mit Ausnahme des MOP) zu erhöhen;
 xi) über Tätigkeiten zu beschliessen, die für Dritte durchgeführt werden
 sollen;
+
 b)
 
 mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitgliedstaaten,
@@ -245,26 +269,26 @@ v) über die Verlegung des Sitzes der Eumetsat zu beschliessen;
 vi) die Personalordnung anzunehmen;
 vii) über die Verteilungspolitik hinsichtlich der Satellitendaten für Pflichtprogramme zu beschliessen;
 
-c)
-
-mit den Stimmen der Hälfte der anwesenden und abstimmenden Mitgliedstaaten, die mindestens zwei Drittel des gesamten Beitragsaufkommens vertreten,
 5
 
 0.425.43
 
+6
+
 Wissenschaft und Forschung
 
-i)
+c)
 
-den Jahresplan für den Allgemeinen Haushalt sowie die Jahreshaushaltspläne für Pflichtprogramme (mit Ausnahme des MOP) sowie die
+mit den Stimmen der Hälfte der anwesenden und abstimmenden Mitgliedstaaten, die mindestens zwei Drittel des gesamten Beitragsaufkommens vertreten,
+i) den Jahresplan für den Allgemeinen Haushalt sowie die Jahreshaushaltspläne für Pflichtprogramme (mit Ausnahme des MOP) sowie die
 Aufstellung der geplanten Ausgaben und Einnahmen für die drei nächsten Jahre und das Personalverzeichnis, die den Haushaltsplänen beigefügt sind, anzunehmen;
 ii) Kostenüberschreitungen von mehr als 10 v.H. zu genehmigen und dadurch den ursprünglichen Finanzierungsrahmen oder Höchstbetrag (mit
 Ausnahme des MOP) zu erhöhen;
 iii) jedes Jahr nach Kenntnisnahme des Berichts der Rechnungsprüfer die
 Rechnungen des abgelaufenen Rechnungsjahrs sowie die Bilanz der
 Aktiva und Passiva der Eumetsat zu genehmigen und dem Generaldirektor für die Durchführung des Haushalts Entlastung zu erteilen;
-iv) über alle sonstigen Massnahmen im Zusammenhang mit Pflichtprogrammen zu beschliessen, die eine finanzielle Auswirkung auf die
-Organisation haben;
+iv) über alle sonstigen Massnahmen im Zusammenhang mit Pflichtprogrammen zu beschliessen, die eine finanzielle Auswirkung auf die Organisation haben;
+
 d)
 
 mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitgliedstaaten
@@ -289,17 +313,15 @@ ii) über die Einsetzung von nachgeordneten Gremien und Arbeitsgruppen
 zu beschliessen und ihre Aufgaben festzulegen;
 iii) über alle sonstigen Massnahmen zu beschliessen, die in diesem Übereinkommen nicht ausdrücklich vorgesehen sind.
 
-3. In bezug auf freiwillige Programme gelten folgende besondere Regeln:
-a)
-
-6
-
-die Programmerklärung wird mit Zweidrittelmehrheit der anwesenden und
-abstimmenden interessierten Mitgliedstaaten angenommen.
-
 Meteorologische Satelliten Eumetsat
 
 0.425.43
+
+3. In bezug auf freiwillige Programme gelten folgende besondere Regeln:
+a)
+
+die Programmerklärung wird mit Zweidrittelmehrheit der anwesenden und
+abstimmenden interessierten Mitgliedstaaten angenommen.
 
 b)
 
@@ -353,16 +375,15 @@ im Rahmen der genehmigten Mittel die vom Rat beschlossenen Verpflichtungen einzu
 d)
 
 die Beschlüsse des Rates über die Finanzierung der Eumetsat durchzuführen;
-
-e)
-
-Ausschreibungen und Verträge zu entwerfen,
-
 7
 
 0.425.43
 
 Wissenschaft und Forschung
+
+e)
+
+Ausschreibungen und Verträge zu entwerfen,
 
 f)
 
@@ -375,8 +396,7 @@ die Erfüllung der Verträge sicherzustellen und zu überwachen,
 h)
 
 die Haushalte der Eumetsat im Einklang mit der Finanzordnung vorzubereiten und abzuwickeln und jährlich die Abrechnungen über die Abwicklung
-der Haushalte und die Bilanz der Aktiven und Passiven, die gemäss der
-Finanzordnung aufgestellt werden, sowie den Tätigkeitsbericht der Eumetsat
+der Haushalte und die Bilanz der Aktiven und Passiven, die gemäss der Finanzordnung aufgestellt werden, sowie den Tätigkeitsbericht der Eumetsat
 dem Rat zur Genehmigung vorzulegen,
 
 i)
@@ -695,23 +715,25 @@ ausgeschlossen wurde, an der Abstimmung über diesen Punkt nicht teilnimmt.
 4. Die Aktiven werden zwischen den Staaten verteilt, die zur Zeit der Auflösung
 Mitglieder der Eumetsat sind, und zwar im Verhältnis der Beiträge, die sie seit dem
 Tag geleistet haben, an dem sie Vertragspartei dieses Übereinkommens wurden. Die
-Passiven werden von diesen Staaten im Verhältnis der Beiträge übemommen, die für
+Passiven werden von diesen Staaten im Verhältnis der Beiträge übernommen, die für
 das laufende Rechnungsjahr festgelegt sind.
+
+14
+
+Meteorologische Satelliten Eumetsat
+
 Art. 21
+
+0.425.43
 
 Notifikation
 
 Der Depositär notifiziert den Unterzeichnerstaaten und beitretenden Staaten
 a)
-14
 
 jede Unterzeichnung dieses Übereinkommens,
 
-Meteorologische Satelliten Eumetsat
-
 b)
-
-0.425.43
 
 jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde,
 
@@ -756,399 +778,157 @@ SR 0.120
 
 Wissenschaft und Forschung
 
-Anhang I6
-
-Beschreibung des Systems
-1. Allgemeines
-Das europäische meteorologische Satellitensystem setzt das voroperationelle Meteosat-Programm geostationärer Satelliten fort. Der Satellit soll auf eine NormalPosition über dem Nullmeridian gebracht werden. Das System besteht aus einem
-Weltraumsegment und einem Bodensegment. Die Auslegung der Raumfahrzeuge
-beruht auf der von Meteosat. Das Bodensegment nutzt ebenfalls die beim voroperationellen Meteosat-Programm gewonnenen Erfahrungen und stellt die Bahnverfolgung und Steuerung der Raumfahrzeuge sowie die zentrale Verarbeitung der Daten
-sicher.
-
-2. Funktionsbeschreibung
-2.1 Weltraumsegment
-Der Satellit stellt folgende Funktionen sicher:
-–
-
-Herstellung von Bildern in den folgenden drei Spektralbereichen: sichtbarer
-Bereich, infrarotes atmosphärisches Fenster und infrarotes WasserdampfBand.
-
-–
-
-Verteilung von Bildern und anderen Daten über zwei Kanäle, die beide für
-die Übertragung digitaler und analoger Daten zu den Nutzerstationen geeignet sind.
-
-–
-
-Sammlung der von In-situ-Messstationen übertragenen Daten.
-
-–
-
-Verteilung meteorologischer Daten an die Bodenstationen.
-
-2.2 Bodensegment
-Das Bodensegment stellt folgende Funktionen sicher, wovon die meisten in QuasiEchtzeit ausgeführt werden müssen, um die meteorologischen Anforderungen zu
-erfüllen:
+Anhänge I–II6
 
 6
 
 16
 
-–
-
-Steuerung, Überwachung und operationelle Nutzung eines aktiven Satelliten.
-
-–
-
-Möglichkeit der Steuerung eines zweiten Satelliten, der nicht in Betrieb ist.
-
-–
-
-Empfang und Vorverarbeitung von Bilddaten. Unter Vorverarbeitung sind
-die Arbeitsschritte zu verstehen, die erforderlich sind, um die radiometrischen und geometrischen Abweichungen in den Rohdaten zu ermitteln und
-zu berichtigen; hierzu gehören mindestens die gegenseitige Zuordnung der
-Mit Ablauf des Meteosat-Programms (MOP) Ende 1995 gilt diese Anlage als ausser
+Mit Ablauf des Meteosat-Programms (MOP) Ende 1995 gelten diese Anhänge als ausser
 Kraft getreten, ohne dass es eines weiteren Beschlusses der Mitgliedstaaten der Eumetsat
-bedarf.
-
-Meteorologische Satelliten Eumetsat
+bedarf (siehe Art. 23 Abs. 2 des Änderungsprotokolls vom 5. Juni 1991 – AS 2004 1141).
 
 0.425.43
 
-verschiedenen Kanäle, die Eichung des Kanals für das infrarote atmosphärische Fenster und die Bestimmung der geographischen Lage der Bilder.
-–
+Meteorologische Satelliten Eumetsat
 
-Verteilung vorverarbeiteter Bilder an Primär-Nutzerstationen (PDUS) und
-Sekundär-Nutzerstationen (SDUS).
+Geltungsbereich am 21. November 20087
+Vertragsstaaten
 
-–
+Ratifikation
+Unterzeichnung ohne
+Ratifikationsvorbehalt (U)
 
-Verteilung verschiedener Daten mit Hilfe des Satelliten, wozu auch betriebliche Mitteilungen und von den Wetterdiensten bereitgestellte Karten gehören.
+Belgien
+4. Oktober
+1985
+Dänemark
+17. Januar
+1984 U
+Deutschland
+25. März
+1986
+Finnland
+13. Dezember 1984
+Frankreich
+12. Februar
+1985
+Griechenland
+28. Juni
+1988
+Irland
+27. Juni
+1985
+Italien
+17. Juni
+1986
+Kroatien
+8. Dezember 2006 B
+Luxemburg
+9. Juli
+2002 B
+Niederlande* a
+23. März
+1984
+Norwegen
+18. April
+1985
+Österreich
+29. Dezember 1993
+Portugal
+3. Mai
+1989
+Schweden*
+25. Januar
+1985
+Schweiz
+29. Juli
+1985
+Slowakei
+3. Januar
+2006 B
+Slowenien
+19. Februar
+2008 B
+Spanien
+4. Februar
+1985
+Türkei
+20. August
+1984
+Ungarn
+9. Oktober
+2008 B
+Vereinigtes Königreich* wie auch 21. Mai
+1985
+für die Gebiete unter der Gebietshoheit des Vereinigten Königreichs, die in der Region liegen,
+in welcher das Übereinkommen
+anwendbar ist
+*
 
-–
+a
 
-Verteilung von Bildern anderer meteorologischer Satelliten.
+7
 
-–
+Inkrafttreten
 
-Empfang und begrenzte Verarbeitung der von In-situ-Messstationen (Datensammelplattformen (DCP) ausgesendeten Informationen und deren Verteilung. Die Verteilung dieser Informationen schliesst sowohl die Eingabe in
-das globale meteorologische Fernmeldenetz (GTS) als auch die Übertragung
-über den Satelliten zu den Nutzerstationen ein. (Diese Übertragungen erfolgen zusätzlich zu den anderen in diesem Abschnitt aufgeführten Übertragungen).
+19. Juni
+1986
+19. Juni
+1986
+19. Juni
+1986
+19. Juni
+1986
+19. Juni
+1986
+28. Juni
+1988
+19. Juni
+1986
+19. Juni
+1986
+8. Dezember 2006
+9. Juli
+2002
+19. Juni
+1986
+19. Juni
+1986
+29. Dezember 1993
+3. Mai
+1989
+19. Juni
+1986
+19. Juni
+1986
+3. Januar
+2006
+20. März
+2008
+19. Juni
+1986
+19. Juni
+1986
+9. Oktober
+2008
+19. Juni
+1986
 
-–
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Schweizerischen Regierung:
+http://www.dfae.admin.ch/depositar eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa
 
-Ableitung quantitativer meteorologischer Daten, einschliesslich der Windvektoren; die Ableitung weiterer für die operationelle Meteorologie benötigter Daten, wie Meeresoberflächentemperatur, Feuchtigkeitsgehalt der oberen
-Troposphäre, Wolkenbedeckung und -höhe, sowie eines für klimatologische
-Zwecke geeigneten Datensatzes.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
-–
-
-Archivierung aller vorhandenen Bilder in digitaler Form während eines gleitenden Zeitraums von mindestens fünf Monaten und ständige Archivierung
-aller aufbereiteten meteorologischen Informationen.
-
-–
-
-Archivierung von mindestens zwei Bildern der vollen Scheibe pro Tag auf
-photographischem Film.
-
-–
-
-Wiederabruf der archivierten Information.
-
-–
-
-Erstellung und Verteilung von Dokumentationen, wozu z. B. ein Bildkatalog
-und ein Leitfaden für die Benutzer des Systems gehören.
-
-–
-
-Qualitätskontrolle der Produkte und Übertragungen.
-
-3. Technische Leistungen
-3.1 Weltraumsegment
-Die genauen Leistungsspezifikationen für die Raumfahrzeuge werden vom Rat
-festgelegt, doch sollen sie mindestens den Spezifikationen für die voroperationellen
-Meteosat-Satelliten entsprechen, mit der Ausnahme, dass die Möglichkeit zur Abfragung der Datensammelplattformen über einen besonderen Datenkanal vom Satelliten aus entfällt.
-Folgende Verbesserungen sind vorgesehen:
-–
-
-Verlängerung der Lebensdauer hinsichtlich Stromversorgung und Treibstoffvorrat.
 17
 
 0.425.43
 
-Wissenschaft und Forschung
-
-–
-
-Erhöhung der Zuverlässigkeit des Radiometers und der Elektronik.
-
-–
-
-Angleichung des Wasserdampf-Kanals an die Konzept- und Fabrikationsnormen der beiden anderen Kanäle; Senkung des Rauschpegels (Interferenz).
-
-–
-
-Gleichzeitiger Betrieb des Kanals für das infrarote Fenster, des Wasserdampf-Kanals und der beiden Kanäle im sichtbaren Bereich.
-
-–
-
-Eichung des Wasserdampf-Kanals «im Flug».
-
-–
-
-Temperaturregelung des für Eichzwecke verwendeten schwarzen Körpers.
-
-–
-
-Änderung des Frequenzumsetzers, um zusätzlich zu den beiden voroperationellen Meteosat-Satelliten vorgesehenen Funktionen die Verteilung von
-Digitaldaten an die Bodenstationen zu ermöglichen.
-
-3.2 Bodensegment
-Die technischen Leistungen für die in Abschnitt 2.2 aufgeführten Funktionen müssen mindestens denen des voroperationellen Systems entsprechen. Das System soll
-jedoch modernisiert werden, um die Zuverlässigkeit zu erhöhen und die Betriebskosten zu senken.
-
-4. Überbrückungsmassnahmen
-Der Betrieb des bestehenden Systems, das Meteosat F1 und F2 und den Satelliten P2
-umfasst (wenn dieser im Rahmen des voroperationellen Programms gestartet wird),
-wird ab 24. November 1983 ebenfalls in das operationelle Programm einbezogen.
-
-5. Starttermine
-5.1 Das operationelle Programm umfasst die Beschaffung der notwendigen Komponenten und den Bau der erforderlichen Untereinheiten für drei neue Flugmodelle
-(MO1, MO2, MO3) und ein Ersatzteillos.
-Es wird nur ein Integrationsteam eingesetzt, und die Satelliten werden nacheinander
-integriert.
-MO1 wird sofort nach Fertigstellung gestartet, nach Plan im ersten Halbjahr 1987.
-MO2 wird etwa eineinhalb Jahre später gestartet, nach Plan im zweiten Halbjahr
-1988.
-MO3 wird, nach Plan, im zweiten Halbjahr 1990 gestartet.
-Dieser Starttermin kann entsprechend dem Stand des Programms und der Verfügbarkeit von Trägerraketen im Zeitpunkt der Entscheidung verschoben werden.
-Die Starts MO1 und MO2 werden so versichert, dass bei Bedarf eine weitere Flugeinheit integriert und gestartet werden kann.
-5.2 Der in Anhang II aufgeführte Höchstbetrag setzt voraus, dass alle Starts mit der
-Ariane-Trägerrakete im Rahmen von Doppelstarts durchgeführt werden. Der Rat
-kann einstimmig Einzelstarts beschliessen, falls das Programm dies erfordert.
 18
-
-Meteorologische Satelliten Eumetsat
-
-0.425.43
-
-6. Dauer des Programms
-Die Nutzung der operationellen Satelliten wird sich nach dem vorläufigen Zeitplan
-voraussichtlich über 8,5 Jahre ab dem Start von MO1 im Jahre 1986/87 erstrecken.
-Ausserdem ist eine Übergangsphase vorgesehen, in der die vorhandenen Satelliten
-(F1, F2, P2) genutzt werden sollen, soweit sie während des Zeitraums vom
-24. November 1983 bis zum Start von MO1 im Jahre 1986/87 verfügbar sind. Die
-voraussichtliche Gesamtdauer des Programms beträgt 12,5 Jahre und reicht von
-Anfang 1983 bis Mitte 1995.
-
-19
-
-0.425.43
-
-Wissenschaft und Forschung
-
-Anhang II7
-
-I. Gesamtfinanzrahmen
-Der Gesamtfinanzrahmen für die Verwirklichung des im Anhang I beschriebenen
-Ausgangssystems wird auf 400 Millionen Rechnungseinheiten (MRE) für den Zeitraum von 1983 bis 1995 veranschlagt (zum Preisstand von Mitte 1982 und zu den
-Umrechnungskursen von 1983); er gliedert sich wie folgt auf:
-– Höchstbetrag der Ausgaben der Europäischen Weltraumorganisation .......................................................................................
-– Eumetsat-Sekretariat (10,5 Jahre) ......................................................
-– Risikorücklage der Eumetsat .............................................................
-
-378 MRE
-10 MRE
-12 MRE
-
-II. Beitragsschlüssel8
-Die Mitgliedstaaten werden die übrigen Ausgaben des operationellen Programms
-Meteosat, einschliesslich der Sekretariatskosten in bezug auf dieses Programm und
-anderer allfälliger mit diesem Programm verbundener Kosten, ab dem 1. Januar
-1987 nach dem folgenden Schlüssel decken:
-Mitgliedstaaten
-
-Beiträge
-in Prozent
-
-Deutschland, Bundesrepublik .................................
-Belgien ....................................................................
-Dänemark ................................................................
-Spanien ....................................................................
-Finnland ..................................................................
-Frankreich ...............................................................
-Griechenland ...........................................................
-Irland .......................................................................
-Italien ......................................................................
-Norwegen ................................................................
-Niederlande .............................................................
-Portugal ...................................................................
-Vereinigtes Königreich ...........................................
-Schweden ................................................................
-Schweiz ...................................................................
-Türkei ......................................................................
-Nicht gedeckt ..........................................................
-
-26.39
-4.4
-0.5
-5.24
-0.35
-25.60
-0.30
-0.11
-12.00
-0.50
-3.00
-0.30
-16.76
-0.93
-3.03
-0.50
-0.09
-
-7
-
-8
-
-20
-
-Mit Ablauf des Meteosat-Programms (MOP) Ende 1995 gilt diese Anlage als ausser
-Kraft getreten, ohne dass es eines weiteren Beschlusses der Mitgliedstaaten der Eumetsat
-bedarf.
-Fassung gemäss Beschluss vom 22. Aug. 1986, in Kraft seit 1. Jan. 1987
-(AS 1987 1624).
-
-0.425.43
-
-Meteorologische Satelliten Eumetsat
-
-Geltungsbereich des Übereinkommens am 29. Januar 2004
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Belgien
-10. Juni
-Dänemark
-29. Juni
-Deutschland
-7. Oktober
-Finnland
-22. Oktober
-Frankreich
-6. Januar
-Griechenland
-20. Oktober
-Irland
-4. Dezember
-Italien
-27. Juni
-Luxemburg
-9. Juli
-Niederlande
-15. Januar
-Norwegen
-11. September
-Österreich
-29. Dezember
-Portugal
-7. Februar
-Schweden*
-15. November
-Schweiz
-31. August
-Spanien
-4. Mai
-Türkei
-5. Januar
-Vereinigtes Königreich*
-2. Februar
-Gebiete unter der Gebietshoheit des Vereinigten
-Königreichs, die in der
-Region liegen, in welcher
-das Uebereinkommen
-anwendbar ist
-2. Februar
-*
-
-In-Kraft-Treten
-
-1994
-1992
-1994
-1992
-1995
-2000
-1996
-2000
-2002 B
-1992
-1998
-1993
-1996
-1993
-1995
-1993
-1999
-1993
-
-19. November
-19. November
-19. November
-19. November
-19. November
-19. November
-19. November
-19. November
-9. Juli
-19. November
-19. November
-19. November
-19. November
-19. November
-19. November
-19. November
-19. November
-19. November
-
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2002
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-
-1993
-
-19. November
-
-2000
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Über die Texte
-dieser Vorbehalte und Erklärungen gibt die Sektion Staatsverträge,
-Direktion für Völkerrecht, Eidgenössisches Departement für auswärtige
-Angelegenheiten, 3003 Bern (DV-STAATSVERTRAEGE@eda.admin.ch), Auskunft.
-
-21
-
-0.425.43
-
-22
 
 Wissenschaft und Forschung

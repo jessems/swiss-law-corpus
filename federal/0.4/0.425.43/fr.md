@@ -4,8 +4,8 @@ sr: "0.425.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372"
 title: "Convention du 24 mai 1983 portant création d'une Organisation européenne pour l'exploitation de satellites météorologiques (Eumetsat) (avec annexes)"
 lang: "fr"
-version: "2000-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20001119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20001119-fr-pdf-a.pdf"
+version: "2008-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20081121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20081121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,8 +23,9 @@ Instrument de ratification déposé par la Suisse le 29 juillet 1985
 Entrée en vigueur pour la Suisse le 19 juin 1986
 Amendée par le Protocole du 5 juin 19912
 Approuvé par l’Assemblée fédérale le 14 mars 19953
+Entré en vigueur pour les Etats parties à la Convention le 19 novembre 2000
 
-(Etat le 2 mars 2004)
+(Etat le 21 novembre 2008)
 
 Les Etats parties à la présente Convention,
 Considérant que:
@@ -47,11 +48,10 @@ collecte rapide d’observations sur les zones les plus inaccessibles de la surf
 
 –
 
-les satellites météorologiques, de par leur zone de couverture et leurs
-caractéristiques opérationnelles, assurent la fourniture à long terme des
-données globales indispensables à l’observation de la Terre et de son climat
-qui revêt une importance particulière pour la détection des changements
-climatiques à l’échelle de la planète;
+les satellites météorologiques, de par leur zone de couverture et leurs caractéristiques opérationnelles, assurent la fourniture à long terme des données
+globales indispensables à l’observation de la Terre et de son climat qui revêt
+une importance particulière pour la détection des changements climatiques à
+l’échelle de la planète;
 
 Notant que:
 –
@@ -59,11 +59,6 @@ Notant que:
 l’Organisation météorologique mondiale a recommandé à ses membres
 d’améliorer les bases de données météorologiques et fermement appuyé les
 plans visant à réaliser et exploiter un système global d’observation par satellites pour alimenter ses programmes;
-
-–
-
-les satellites Météosat ont été développés avec le plus grand succès par
-l’Agence spatiale européenne (ESA),
 
 RO 1986 1372; FF 1984 II 1277
 1
@@ -76,9 +71,15 @@ RO 2004 1139
 1
 
 0.425.43
-–
 
 Science et recherche
+
+–
+
+les satellites Météosat ont été développés avec le plus grand succès par
+l’Agence spatiale européenne (ESA),
+
+–
 
 le Programme Météosat opérationnel (MOP), conduit par Eumetsat, a
 démontré la capacité de l’Europe d’assumer sa part de responsabilité dans la
@@ -108,7 +109,8 @@ Création d’Eumetsat
 1. Il est institué par la présente Convention une organisation européenne pour
 l’exploitation de satellites météorologiques, ci-après dénommée «Eumetsat».
 2. Les membres d’Eumetsat, ci-après dénommés «les Etats membres», sont les Etats
-qui sont parties à la présente Convention en application des dispositions de l’article 16, paragraphes 2 ou 3.
+qui sont parties à la présente Convention en application des dispositions de l’art. 16,
+par. 2 ou 3.
 3. Eumetsat a la personnalité juridique. Elle a notamment la capacité de contracter,
 d’acquérir et de disposer de biens mobiliers et immobiliers ainsi que d’ester en
 justice.
@@ -126,8 +128,6 @@ dans la mesure du possible des recommandations de l’Organisation Météorologi
 Mondiale.
 Eumetsat a également pour objectif de contribuer à l’observation opérationnelle du
 climat et à la détection des changements climatiques à l’échelle de la planète.
-2. La définition du système initial est contenu en Annexe I; d’autres systèmes
-peuvent être établis conformément à l’art. 3.
 
 2
 
@@ -136,6 +136,8 @@ pour l’exploitation de satellites météorologiques
 
 0.425.43
 
+2. La définition du système initial est contenu en Annexe I; d’autres systèmes
+peuvent être établis conformément à l’art. 3.
 3. Pour la réalisation de ses objectifs, Eumetsat:
 a)
 
@@ -184,19 +186,18 @@ des objectifs d’Eumetsat et adoptés en tant que tels par le Conseil.
 Eumetsat peut exécuter toute autre activité demandée par des tiers et approuvée par
 le Conseil conformément à l’art. 5.2 a) si elle ne s’oppose pas aux objectifs
 d’Eumetsat. Le coût de ces activités est porté par les tiers concernés.
+
+3
+
+0.425.43
 Art. 3
+
+Science et recherche
 
 Adoption des programmes et du budget général
 
 1. Les programmes obligatoires et le budget général sont établis par l’adoption par
 le Conseil, conformément à l’art. 5.2 (a), d’une résolution de programme à laquelle
-
-3
-
-0.425.43
-
-Science et recherche
-
 est jointe une définition de programme détaillée contenant tous les éléments programmatiques, techniques, financiers, contractuels, juridiques et autres, nécessaires.
 2. Les programmes facultatifs sont établis par l’adoption par les Etats membres
 souhaitant y participer, conformément à l’art. 5.3 (a), d’une déclaration de programme à laquelle est jointe une définition de programme détaillée contenant tous
@@ -232,25 +233,24 @@ Rôle du Conseil
 
 1. Le Conseil dispose du pouvoir d’adopter toutes les mesures nécessaires à
 l’exécution de la présente Convention.
-2. En particulier, le Conseil, statuant:
-a)
 
 4
-
-à l’unanimité de tous les Etats membres,
-i) décide de l’adhésion des Etats visés à l’art. 16 et des modalités et conditions de celle-ci;
 
 Création d’une Organisation européenne
 pour l’exploitation de satellites météorologiques
 
 0.425.43
 
-ii)
+2. En particulier, le Conseil, statuant:
+a)
 
-décide de l’adoption des programmes obligatoires et du budget général
+à l’unanimité de tous les Etats membres,
+i) décide de l’adhésion des Etats visés à l’art. 16 et des modalités et conditions de celle-ci;
+ii) décide de l’adoption des programmes obligatoires et du budget général
 visés à l’art. 3.1;
-iii) détermine le plafond des contributions au budget général pour une période de cinq ans l’année précédant la fin de la période quinquennale ou
-convient de réviser ce plafond;
+iii) détermine le plafond des contributions au budget général pour une
+période de cinq ans l’année précédant la fin de la période quinquennale
+ou convient de réviser ce plafond;
 iv) prend toutes les mesures nécessaires au financement de programmes,
 telles que des emprunts;
 v) autorise tout transfert du budget d’un programme obligatoire à un autre
@@ -261,9 +261,11 @@ vii) approuve la conclusion d’Accords de coopération avec des Etats nonmembre
 viii) décide de dissoudre ou de ne pas dissoudre Eumetsat en application de
 l’art. 20;
 ix) décide des amendements aux Annexes de la présente Convention;
-x) approuve les dépassements de coûts supérieurs à 10 pour cent du montant de l’enveloppe initiale ou du plafond d’un programme obligatoire
-(à l’exception du programme Météosat opérationnel);
+x) approuve les dépassements de coûts supérieurs à 10 % du montant de
+l’enveloppe initiale ou du plafond d’un programme obligatoire (à
+l’exception du programme Météosat opérationnel);
 xi) décide des activités à entreprendre pour le compte de tiers.
+
 b)
 
 à la majorité des deux tiers des Etats membres présents et votants, représentant au moins deux tiers du montant total des contributions au prorata du
@@ -283,18 +285,20 @@ vi) adopte le Statut du personnel;
 vii) détermine la politique de distribution d’Eumetsat en matière de données
 satellitaires pour les programmes obligatoires.
 
+5
+
+0.425.43
+
+6
+
+Science et recherche
+
 c)
 
 à une majorité représentant au moins deux tiers du montant total des contributions et la moitié des Etats membres présents et votants:
 i) adopte le budget général annuel et les budgets annuels des programmes
 obligatoires (à l’exception du programme Météosat opérationnel), en
 même temps que le plan des dépenses et recettes à prévoir pour les trois
-5
-
-0.425.43
-
-Science et recherche
-
 exercices suivants et le tableau des compléments d’effectifs qui y sont
 joints;
 ii) approuve les dépassements de coûts représentant une augmentation jusqu’à 10 pour cent du montant de l’enveloppe financière initiale ou du
@@ -306,6 +310,7 @@ rapport des Commissaires aux comptes, et donne décharge au Directeur
 général de l’exécution du budget;
 iv) décide de toute autre mesure relative aux programmes obligatoires
 ayant un impact financier sur l’Organisation;
+
 d)
 
 à la majorité des deux tiers des Etats membres présents et votants:
@@ -331,10 +336,12 @@ définit leur mandat;
 iii) décide de toute autre mesure ne faisant pas l’objet de dispositions
 expresses dans la présente Convention.
 
+Création d’une Organisation européenne
+pour l’exploitation de satellites météorologiques
+
+0.425.43
+
 3. Au titre des programmes facultatifs, les règles spécifiques suivantes s’appliquent:
-
-6
-
 a)
 
 La déclaration de programme est adoptée à la majorité des deux tiers des
@@ -344,15 +351,10 @@ b)
 
 Les Etats participant à un programme facultatif disposent du pouvoir de statuer sur toutes les mesures relatives à l’exécution d’un programme facultatif
 à une majorité représentant au moins les deux tiers des contributions et un
-
-Création d’une Organisation européenne
-pour l’exploitation de satellites météorologiques
-
-0.425.43
-
 tiers des Etats participants, présents et votants.
 Le cœfficient d’un Etat participant est limité à 30 pour cent, même si le
 pourcentage de contribution financière dudit Etat est plus élevé.
+
 c)
 
 Les amendements à une déclaration de programme ou toute décision relative
@@ -400,6 +402,11 @@ d)
 
 d’exécuter les décisions adoptées par le Conseil en matière de financement
 d’Eumetsat;
+7
+
+0.425.43
+
+Science et recherche
 
 e)
 
@@ -413,12 +420,6 @@ organes subsidiaires et de groupes de travail l’assistance technique et admini
 g)
 
 d’assurer et de contrôler l’exécution des contrats,
-
-7
-
-0.425.43
-
-Science et recherche
 
 h)
 
@@ -441,15 +442,15 @@ Art. 7
 Le personnel du secrétariat
 
 1. Sous réserve du deuxième paragraphe du présent article, le personnel du secrétariat est régi par le statut du personnel adopté par le Conseil statuant conformément à
-l’article 5.2 (b). Si les conditions d’emploi d’un agent du secrétariat ne relèvent pas
-de ce statut, elles sont soumises au droit applicable dans l’Etat où l’intéressé exerce
-ses activités.
+l’art. 5.2 (b). Si les conditions d’emploi d’un agent du secrétariat ne relèvent pas de
+ce statut, elles sont soumises au droit applicable dans l’Etat où l’intéressé exerce ses
+activités.
 2. Le recrutement du personnel s’effectue sur la base de sa qualification, compte
 tenu du caractère international d’Eumetsat. Aucun emploi ne peut être réservé aux
 ressortissants d’un Etat membre déterminé.
 3. Il peut être fait appel à des agents d’organismes nationaux des Etats membres,
 mis à la disposition d’Eumetsat pour une durée déterminée.
-4. Le Conseil approuve, conformément à l’article 5.2 (e), la nomination et le licenciement des agents de grade supérieur tel que défini par le statut du personnel. Les
+4. Le Conseil approuve, conformément à l’art. 5.2 (e), la nomination et le licenciement des agents de grade supérieur tel que défini par le statut du personnel. Les
 autres membres du personnel sont nommés et licenciés par le Directeur général
 agissant par délégation du Conseil. Le Directeur général a autorité sur l’ensemble du
 personnel.
@@ -463,6 +464,14 @@ Propriété et distribution des données satellitaires
 
 1. Eumetsat a la propriété mondiale exclusive de toutes les données générées par les
 satellites ou instruments d’Eumetsat.
+
+8
+
+Création d’une Organisation européenne
+pour l’exploitation de satellites météorologiques
+
+0.425.43
+
 2. Eumetsat met des séries de données prédéfinies par le Conseil à la disposition des
 services météorologiques nationaux des Etats membres de l’Organisation météorologique mondiale.
 3. La politique de distribution d’Eumetsat en matière de données satellitaires est
@@ -470,14 +479,7 @@ arrêtée conformément aux dispositions fixées aux art. 5.2 (b) pour les progr
 obligatoires et 5.3 (b) pour les programmes facultatifs. Eumetsat, par le biais du
 Secrétariat, et les Services météorologiques des Etats membres sont responsables de
 la mise en œuvre de ladite politique.
-8
-
-Création d’une Organisation européenne
-pour l’exploitation de satellites météorologiques
-
 Art. 9
-
-0.425.43
 
 Responsabilité
 
@@ -510,8 +512,15 @@ Au titre du programme Météosat opérationnel, chaque Etat membre verse une
 contribution annuelle sur la base du barème de contributions contenu dans
 l’Annexe II.
 3. Les Etats membres sont tenus de verser au titre des programmes obligatoires (à
-l’exception de MOP) des contributions représentant 110 pour cent au maximum
-lorsque le Conseil prend une décision dans ce sens conformément à l’art. 5.2 c) ii).
+l’exception de MOP) des contributions représentant 110 % au maximum lorsque le
+Conseil prend une décision dans ce sens conformément à l’art. 5.2 c) ii).
+
+9
+
+0.425.43
+
+Science et recherche
+
 4. Au titre des programmes facultatifs, chaque Etat membre participant verse à
 Eumetsat une contribution annuelle sur la base du barème de contributions fixé pour
 chacun des programmes.
@@ -523,12 +532,6 @@ au prorata, à moins que les participants ne conviennent différemment à l’un
 telles que définies par le règlement financier des Communautés européennes. Les
 contributions au programme Météosat opérationnel peuvent également être versées
 en devises convertibles.
-9
-
-0.425.43
-
-Science et recherche
-
 7. Les modalités de versement des contributions et la méthode d’actualisation des
 statistiques servant de base au calcul du PNB sont fixées par le règlement financier.
 8. Le règlement financier définit la procédure applicable en cas de non versement de
@@ -566,18 +569,6 @@ général peut procéder mensuellement aux engagements et aux dépenses par chap
 l’exercice précédent, et sans que cette mesure puisse avoir pour effet de mettre à sa
 disposition des crédits supérieurs au douzième de ceux prévus dans le projet de
 budget.
-7. Les Etats membres versent chaque mois, à titre provisionnel, conformément aux
-barèmes de contributions convenus pour chacun des programmes, les sommes
-nécessaires en vue d’assurer l’application du par. 6 du présent article.
-8. Le détail des dispositions financières et des procédures comptables figure dans le
-règlement financier adopté par le Conseil statuant conformément à l’article 5.2 (b).
-Art. 12
-
-Vérification des comptes
-
-1. Les comptes de la totalité des recettes et des dépenses des budgets ainsi que le
-bilan de l’actif et du passif d’Eumetsat sont soumis à une vérification annuelle, dans
-
 10
 
 Création d’une Organisation européenne
@@ -585,6 +576,17 @@ pour l’exploitation de satellites météorologiques
 
 0.425.43
 
+7. Les Etats membres versent chaque mois, à titre provisionnel, conformément aux
+barèmes de contributions convenus pour chacun des programmes, les sommes
+nécessaires en vue d’assurer l’application du par. 6 du présent article.
+8. Le détail des dispositions financières et des procédures comptables figure dans le
+règlement financier adopté par le Conseil statuant conformément à l’art. 5.2 (b).
+Art. 12
+
+Vérification des comptes
+
+1. Les comptes de la totalité des recettes et des dépenses des budgets ainsi que le
+bilan de l’actif et du passif d’Eumetsat sont soumis à une vérification annuelle, dans
 les conditions prévues par le règlement financier. Les commissaires aux comptes
 soumettent chaque année au Conseil un rapport sur les comptes.
 2. Le Directeur général fournit aux commissaires aux comptes toutes les informations et l’assistance dont ils ont besoin pour l’exécution de leur mission.
@@ -618,23 +620,22 @@ présente Convention ou de ses Annexes, qui n’aura pu être réglé par l’en
 Conseil, est soumis à un tribunal d’arbitrage sur la demande d’une des parties au
 différend, à moins que les parties ne conviennent d’un autre mode de règlement.
 2. Le tribunal d’arbitrage est composé de trois membres. Chaque partie au différend
-désigne un arbitre dans un délai de deux mois à compter de la réception de la demande visée au paragraphe premier. Les deux premiers arbitres désignent, dans un
-délai de deux mois à compter de la désignation du deuxième arbitre, un troisième
-arbitre qui assume la présidence du tribunal d’arbitrage et qui ne peut être un ressortissant d’une partie au différend. Si l’un des deux arbitres n’a pas été désigné dans le
-délai prévu, il est désigné par le Président de la Cour internationale de justice ou, en
-cas de désaccord entre les parties sur le recours à ce dernier, par le Secrétaire général
-de la Cour permanente d’arbitrage, à la demande de l’une des parties. La même
-procédure s’applique si le Président du tribunal d’arbitrage n’a pas été désigné dans
-le délai prévu.
-3. Le tribunal d’arbitrage détermine le lieu où il siège et fixe lui-même les règles de
-procédure.
-
+désigne un arbitre dans un délai de deux mois à compter de la réception de la demande visée au par. 1. Les deux premiers arbitres désignent, dans un délai de deux
+mois à compter de la désignation du deuxième arbitre, un troisième arbitre qui
 11
 
 0.425.43
 
 Science et recherche
 
+assume la présidence du tribunal d’arbitrage et qui ne peut être un ressortissant
+d’une partie au différend. Si l’un des deux arbitres n’a pas été désigné dans le délai
+prévu, il est désigné par le Président de la Cour internationale de justice ou, en cas
+de désaccord entre les parties sur le recours à ce dernier, par le Secrétaire général de
+la Cour permanente d’arbitrage, à la demande de l’une des parties. La même procédure s’applique si le Président du tribunal d’arbitrage n’a pas été désigné dans le
+délai prévu.
+3. Le tribunal d’arbitrage détermine le lieu où il siège et fixe lui-même les règles de
+procédure.
 4. Chaque partie assume les dépenses concernant l’arbitre qu’il lui appartenait de
 désigner et celles de sa représentation dans la procédure devant le tribunal. Les
 dépenses concernant le président du tribunal d’arbitrage sont prises en charge à parts
@@ -658,20 +659,27 @@ d’approbation,
 
 –
 
-soit par le dépôt d’un instrument de ratification, d’acceptation ou
-d’approbation auprès du dépositaire si la Convention a été signée sous réserve de ratification, d’acceptation ou d’approbation.
+soit par le dépôt d’un instrument de ratification, d’acceptation ou d’approbation auprès du dépositaire si la Convention a été signée sous réserve de
+ratification, d’acceptation ou d’approbation.
 
 3. A partir de la date d’entrée en vigueur de la présente Convention, tout Etat qui
-n’a pas participé à la Conférence des Plénipotentiaires visée au paragraphe 1, peut
-adhérer à la Convention à la suite d’une décision du Conseil prise conformément à
-l’article 5.2 (a). Un Etat désireux d’adhérer à la présente Convention notifie sa
-demande au Directeur général qui en informe les Etats membres au moins trois mois
-avant qu’elle ne soit soumise au Conseil pour décision. Le Conseil fixe les modalités
-et les conditions d’adhésion dudit Etat conformément à l’article 5.2 (a).
+n’a pas participé à la Conférence des Plénipotentiaires visée au par. 1, peut adhérer à
+la Convention à la suite d’une décision du Conseil prise conformément à l’art. 5.2
+(a). Un Etat désireux d’adhérer à la présente Convention notifie sa demande au
+Directeur général qui en informe les Etats membres au moins trois mois avant
+qu’elle ne soit soumise au Conseil pour décision. Le Conseil fixe les modalités et les
+conditions d’adhésion dudit Etat conformément à l’art. 5.2 (a).
 4. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
 déposés auprès du Gouvernement de la Confédération suisse, dénommé «le dépositaire».
 5. L’adhésion à la Convention d’Eumetsat implique une participation minimum au
 budget général et à tous les programmes obligatoires. La participation à un programme facultatif est soumise à une décision des Etats participants au programme
+12
+
+Création d’une Organisation européenne
+pour l’exploitation de satellites météorologiques
+
+0.425.43
+
 concerné conformément à l’art. 5.3 (c). Tout Etat qui devient partie à la Convention
 effectue un versement spécial au titre des investissements déjà réalisés pour les
 programmes obligatoires et facultatifs auxquels ledit Etat participe. Le montant de ce
@@ -680,62 +688,57 @@ et à l’art. 5.3 (c) pour les programmes facultatifs.
 6. Lorsqu’un Etat membre adhère à la Convention, les barèmes de contributions au
 budget général et aux programmes obligatoires sont ajustés par le Conseil. Au titre
 des programmes facultatifs, les Etats participants décident de tout ajustement à
-
-12
-
-Création d’une Organisation européenne
-pour l’exploitation de satellites météorologiques
-
-0.425.43
-
 apporter aux barèmes de contributions à la suite de l’adhésion dudit Etat à un programme facultatif.
 Art. 17
 
 Entrée en vigueur
 
 1. La présente Convention entre en vigueur soixante jours après la date à laquelle
-sont devenus parties à la Convention en application de l’article 16.2 les Etats dont la
-somme des contributions atteint, selon le barème joint en Annexe II, au moins 85
-pour cent du montant total des contributions.
+sont devenus parties à la Convention en application de l’art. 16.2 les Etats dont la
+somme des contributions atteint, selon le barème joint en Annexe II, au moins 85 %
+du montant total des contributions.
 2. Si les conditions prévues pour l’entrée en vigueur de la présente Convention au
-paragraphe 1 du présent article ne sont pas remplies vingtquatre mois après la date
+par. 1 du présent article ne sont pas remplies vingtquatre mois après la date
 d’ouverture à signature de la Convention, le dépositaire convoque, aussitôt que
 possible, les Gouvernements des Etats qui ont signé la Convention sans réserve de
 ratification, d’acceptation ou d’approbation ou déposé leurs instruments de ratification, d’acceptation ou d’approbation. Ces Gouvernements peuvent alors décider que
-nonobstant les conditions prévues au paragraphe 1, la Convention entrera en vigueur
-entre eux. En prenant une telle décision ces Gouvernements conviennent de la date
-de l’entrée en vigueur et d’une révision du barème des contributions figurant en
-Annexe II.
-3. Après l’entrée en vigueur de la Convention conformément soit au paragraphe 1
-soit au paragraphe 2 du présent article et en attendant le dépôt de son instrument de
-ratification, d’acceptation ou d’approbation, un Etat qui a signé la Convention sous
-réserve de ratification, d’acceptation ou d’approbation, peut participer aux réunions
-d’Eumetsat sans droit de vote.
-4. Pour tout Etat qui, après la date de l’entrée en vigueur de la Convention conformément soit au paragraphe 1 soit au paragraphe 2 du présent article, signe celle-ci
-sans réserve de ratification, d’acceptation ou d’approbation ou dépose son instrument de ratification, d’acceptation ou d’approbation ainsi que pour tout Etat qui y
-adhère, la Convention prend effet, selon le cas, à la date de la signature ou à celle du
-dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+nonobstant les conditions prévues au par. 1, la Convention entrera en vigueur entre
+eux. En prenant une telle décision ces Gouvernements conviennent de la date de
+l’entrée en vigueur et d’une révision du barème des contributions figurant en Annexe
+II.
+3. Après l’entrée en vigueur de la Convention conformément soit au par. 1 soit au
+par. 2 du présent article et en attendant le dépôt de son instrument de ratification,
+d’acceptation ou d’approbation, un Etat qui a signé la Convention sous réserve de
+ratification, d’acceptation ou d’approbation, peut participer aux réunions d’Eumetsat
+sans droit de vote.
+4. Pour tout Etat qui, après la date de l’entrée en vigueur de la Convention conformément soit au par. 1 soit au par. 2 du présent article, signe celle-ci sans réserve de
+ratification, d’acceptation ou d’approbation ou dépose son instrument de ratification,
+d’acceptation ou d’approbation ainsi que pour tout Etat qui y adhère, la Convention
+prend effet, selon le cas, à la date de la signature ou à celle du dépôt de l’instrument
+de ratification, d’acceptation, d’approbation ou d’adhésion.
 Art. 18
 
 Amendements
 
 1. Tout Etat membre peut proposer des amendements à la présente Convention. Les
 propositions d’amendements sont adressées au Directeur général qui les communique aux autres Etats membres au moins trois mois avant leur examen par le Conseil.
-Le Conseil examine ces propositions et peut, en statuant conformément à l’article
-5.2 (d) v), recommander aux Etats membres d’accepter les amendements proposés.
-2. Les amendements recommandés par le Conseil entrent en vigueur trente jours
-après réception par le dépositaire de la Convention des déclarations d’acceptation de
-tous les Etats membres.
-3. Le Conseil peut, par décision prise à l'unanimité conformément à l’article 5.2 (a),
-amender les Annexes de la présente Convention à condition que ces amendements
-ne soient pas en contradiction avec la Convention et fixer la date de leur mise en
-vigueur pour tous les Etats membres.
+Le Conseil examine ces propositions et peut, en statuant conformément à
 13
 
 0.425.43
-Art. 19
 
 Science et recherche
+
+l’art. 5.2 (d) v), recommander aux Etats membres d’accepter les amendements
+proposés.
+2. Les amendements recommandés par le Conseil entrent en vigueur trente jours
+après réception par le dépositaire de la Convention des déclarations d’acceptation de
+tous les Etats membres.
+3. Le Conseil peut, par décision prise à l’unanimité conformément à l’art. 5.2 (a),
+amender les Annexes de la présente Convention à condition que ces amendements
+ne soient pas en contradiction avec la Convention et fixer la date de leur mise en
+vigueur pour tous les Etats membres.
+Art. 19
 
 Dénonciation
 
@@ -752,7 +755,7 @@ Art. 20
 Dissolution
 
 1. Eumetsat peut à tout moment être dissoute par le Conseil statuant conformément
-à l’article 5.2 (a).
+à l’art. 5.2 (a).
 2. Sauf décision contraire du Conseil, Eumetsat est dissoute si, à la suite de la
 dénonciation de la présente Convention par un ou plusieurs Etats membres conformément à l’art. 19.1, ou à la suite de l’exclusion d’un Etat membre conformément à
 l’art. 14.1, les contributions de chacun des autres Etats membres au budget général et
@@ -760,19 +763,24 @@ aux programmes obligatoires sont accrues de plus d’un cinquième.
 La décision de dissoudre Eumetsat est prise par le Conseil statuant conformément à
 l’art. 5.2 (a), un Etat membre ayant dénoncé la Convention ou en ayant été exclu ne
 prenant pas part au vote dans ce cas.
-3. Dans les cas visés aux paragraphes 1 et 2, le Conseil désigne un organe de liquidation.
+3. Dans les cas visés aux par. 1 et 2, le Conseil désigne un organe de liquidation.
 4. L’actif est réparti entre les Etats membres d’Eumetsat au moment de la dissolution au prorata des contributions effectivement versées par eux depuis qu’ils sont
 parties à la présente Convention. S’il existe un passif, celui-ci est pris en charge par
 les mêmes Etats, au prorata des contributions fixées pour l’exercice financier en
 cours.
+
+14
+
+Création d’une Organisation européenne
+pour l’exploitation de satellites météorologiques
+
 Art. 21
+
+0.425.43
 
 Notification
 
 Le dépositaire notifie aux Etats signataires et adhérents:
-
-14
-
 a)
 
 toute signature de la présente Convention,
@@ -784,12 +792,8 @@ d’adhésion,
 
 c)
 
-l’entrée en vigueur de la présente Convention, conformément soit au paragraphe 1 soit au paragraphe 2 de l’article 17,
-
-Création d’une Organisation européenne
-pour l’exploitation de satellites météorologiques
-
-0.425.43
+l’entrée en vigueur de la présente Convention, conformément soit au par. 1
+soit au par. 2 de l’art. 17,
 
 d)
 
@@ -811,7 +815,7 @@ Enregistrement
 Dès l’entrée en vigueur de la présente Convention et de tout amendement à la présente Convention, le dépositaire les fait enregistrer auprès du Secrétaire général de
 l’Organisation des Nations Unies, conformément à l’art. 102 de la Charte des
 Nations Unies4.
-En foi de quoi les Plénipotentiaires soussignés, dûment autorisés à cet effet, ont
+En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés à cet effet, ont
 signé la présente Convention.
 Fait à Genève, le vingt-quatre mai mil neuf cent quatre-vingt-trois, dans les langues
 anglaise et française, ces deux textes faisant également foi, en un exemplaire original
@@ -830,355 +834,83 @@ RS 0.120
 
 Science et recherche
 
-Annexe I5
-
-Description du système
-1. Généralités
-Le système initial européen de satellite météorologique européen est la continuation
-du programme Météosat préopérationnel de satellites géostationnaires. La position
-nominale du satellite est 0° de longitude. Le système sera composé d’un secteur
-spatial et d’un secteur terrien. La conception du véhicule spatial est basée sur celle
-de Météosat. Le secteur terrien exploite lui aussi l’expérience acquise dans le cadre
-du programme Météosat préopérationnel et assure la poursuite et le contrôle du
-véhicule spatial et le traitement central des données.
-
-2. Description fonctionnelle
-2.1 Secteur spatial
-Le satellite assure les fonctions suivantes:
-–
-
-Prise d’images dans les trois domaines suivants du spectre: visible, créneau
-de l’infrarouge atmosphérique, bande de l’infrarouge vapeur d’eau.
-
-–
-
-Dissémination des images et autres données sur deux canaux, l’un et l’autre
-capables de transmettre des données numériques ou analogiques aux stations
-d’utilisateurs.
-
-–
-
-Collecte des données transmises par les stations de mesure in situ.
-
-–
-
-Diffusion de données météorologiques aux stations terriennes.
-
-2.2 Secteur terrien
-Le secteur terrien assure les fonctions suivantes dont la plupart doivent être exécutées en temps quasi-réel pour répondre aux besoins des météorologistes:
+Annexes I et II5
 
 5
 
 16
 
-–
-
-Commande, contrôle et utilisation opérationnelle d’un satellite actif.
-
-–
-
-Possibilité de commande d’un second satellite en attente d’exploitation.
-
-–
-
-Réception et prétraitement des données d’images. Le prétraitement est
-l’opération par laquelle les variations radiométriques et géométriques subies
-par les données brutes sont déterminées et corrigées; il comprendra au moins
-la mise en coïncidence réciproque des différents canaux, l’étalonnage du
-créneau de l’infrarouge atmosphérique, la localisation des images.
-
-–
-
-Dissémination des images prétraitées vers les stations primaires (PDUS) et
-secondaires (SDUS) des utilisateurs.
-L’Annexe I reste en vigueur jusqu’à l’expiration du programme fin 1995. A l’expiration
-du programme MOP, l’Annexe sera considérée comme abrogée sans devoir recourir à une
-décision des Etats membres d’Eumetsat.
-
-Création d’une Organisation européenne
-pour l’exploitation de satellites météorologiques
-
-0.425.43
-
-–
-
-Dissémination via le satellite de données diverses, comprenant les messages
-de service et les cartes fournies par les services météorologiques.
-
-–
-
-Dissémination d’images provenant d’autres satellites météorologiques.
-
-–
-
-Acquisition et traitement limité des messages provenant des stations de mesure in situ (plates-formes de collecte de données ou DCP) et dissémination
-de ceux-ci. La diffusion de ces informations s’effectue à la fois sur le réseau
-mondial de télécommunications météorologiques (GTS) et vers les stations
-d’utilisateurs par l’intermédiaire du satellite (ces transmissions viendront en
-sus des autres transmissions énumérées dans la présente section).
-
-–
-
-Extraction de données météorologiques quantitatives, comprenant les vents;
-autres données nécessaires à la météorologie opérationnelle, telles que la
-température de la surface de la mer, la teneur en vapeur d’eau des couches
-supérieures de la troposphère, la nébulosité et l’altitude des nuages, et un jeu
-de données adaptées aux besoins de la climatologie.
-
-–
-
-Archivage sous forme numérique de toutes les images disponibles pendant
-une période mobile d’au moins cinq mois et, à titre permanent, de toutes les
-informations météorologiques élaborées qui ont été produites.
-
-–
-
-Archivage sur film photographique d’au moins 2 images du disque complet
-par jour.
-
-–
-
-Ressaisie des informations archivées.
-
-–
-
-Rédaction et diffusion de documentation, comprenant par exemple un catalogue des images et un guide destiné aux utilisateurs du système.
-
-–
-
-Contrôle de la qualité des produits et des transmissions.
-
-3. Performances techniques
-3.1 Secteur spatial
-Les spécifications de performances détaillées du véhicule spatial sont arrêtées par le
-Conseil, sans pouvoir être inférieures à celles des satellites Météosat préopérationnels, les moyens d’interrogation des platesformes de collecte des données par
-l’intermédiaire d’une liaison descendante spécialisée n’y étant pas inclus.
-Les améliorations suivantes sont prévues:
-–
-
-Durée de vie en ce qui concerne l’alimentation électrique et les ergols.
-
-–
-
-Fiabilité du radiomètre et de l’électronique.
-
-–
-
-Alignement du canal vapeur d’eau sur les normes de conception et de fabrication des deux autres canaux; réduction du bruit (interférence).
-
-–
-
-Fonctionnement simultané du canal infrarouge, du canal vapeur d’eau et des
-deux canaux visibles.
-
-–
-
-Etalonnage «en vol» du canal vapeur d’eau.
-
-17
-
-0.425.43
-
-Science et recherche
-
-–
-
-Régulation thermique du corps noir d’étalonnage.
-
-–
-
-Modification du répéteur de bord en vue de permettre la diffusion de données numériques aux stations terriennes, en sus des fonctions assurées par les
-satellites Météosat préopérationnels.
-
-3.2
-
-Secteur terrien
-
-En ce qui concerne les fonctions énumérées au point 2.2, les performances techniques sont au moins égales à celles du système Météosat préopérationnel. Le système
-est toutefois actualisé dans le sens d’une amélioration de la fiabilité et d’une réduction des coûts d’exploitation.
-
-4. Activités de transition
-L’exploitation du système existant, comprenant Météosat FI et F2 et le satellite P2
-(s’il est lancé dans le cadre du programme préopérationnel) est également comprise
-dans le programme opérationnel à compter du 24 novembre 1983.
-
-5. Calendrier de lancement
-5.1 Le programme opérationnel couvre l’approvisionnement des composants et la
-fabrication des sous-unités nécessaires pour trois modèles de vol nouveaux (MOI,
-MO2, MO3) et un jeu de pièces de rechange.
-Une seule équipe d’intégration est utilisée et les satellites sont intégrés l’un après
-l’autre.
-MO1 est lancé dès qu’il est prêt en principe au premier semestre de 1987.
-MO2 est lancé environ un an et demi plus tard, en principe au second semestre de
-1988.
-MO3 est lancé en principe au second semestre de 1990.
-La date de ce lancement pourrait être déplacée en fonction de l’état d’avancement du
-programme et de la disponibilité de lanceurs lors de la décision.
-Les lancements MO1, MO2 sont couverts par une assurance devant permettre
-l’intégration et le lancement d’une unité de vol additionnelle en cas de besoin.
-5.2 Le montant maximum visé à l’Annexe II suppose que tous les lancements sont
-exécutés au moyen du lanceur Ariane dans le cadre de lancements doubles. Le
-Conseil peut décider à l’unanimité d’avoir recours à des lancements simples si le
-programme le requiert.
-
-18
-
-Création d’une Organisation européenne
-pour l’exploitation de satellites météorologiques
-
-0.425.43
-
-6. Durée du programme
-L’utilisation des satellites opérationnels, d’après le calendrier provisoire, devrait en
-principe être de 8,5 années à compter du lancement de MOI en 1986–87. Il y aura en
-outre des activités de transition utilisant les satellites existants (F1, F2, P2) disponibles, au cours de la période allant du 24 novembre 1983 jusqu’au lancement de MO1
-en 1986–1987. La durée totale escomptée du système est de 12,5 années du début de
-1983 à la mi-1995.
-
-19
-
-0.425.43
-
-Science et recherche
-
-Annexe II6
-
-I. Enveloppe financière globale
-L’enveloppe financière globale pour la réalisation du système initial décrit à
-l’Annexe 1 est estimée à 400 millions d’unités de compte (MUC) pour la période
-1983–1995 (au niveau des prix de la mi-1982, taux de conversion 1983) ventilés
-comme suit:
-– montant maximum des dépenses encourues par l’Agence spatiale
-européenne
-– secrétariat d’Eumetsat (10,5 années) .................................................
-– marge d’aléas Eumetsat .....................................................................
-
-378 MUC
-10 MUC
-12 MUC
-
-II. Barème des contributions7
-Les Etats membres couvriront les dépenses restantes du programme opérationnel
-Météosat, y compris les frais de secrétariat relatifs à ce programme et autres frais
-éventuels liés au programme, à compter du 1er janvier 1987, selon le barème suivant:
-
-6
-
-7
-
-20
-
-Etats membres
-
-Contributions
-en pour-cent
-
-Allemagne, République fédérale ............................
-Belgique ..................................................................
-Danemark ................................................................
-Espagne ...................................................................
-Finlande ..................................................................
-France .....................................................................
-Grèce .......................................................................
-Irlande .....................................................................
-Italie ........................................................................
-Norvège ..................................................................
-Pays-Bas .................................................................
-Portugal ...................................................................
-Royaume-Uni ..........................................................
-Suède ......................................................................
-Suisse ......................................................................
-Turquie ....................................................................
-Non couvert ............................................................
-
-26.39
-4.4
-0.5
-5.24
-0.35
-25.60
-0.30
-0.11
-12.00
-0.50
-3.00
-0.30
-16.76
-0.93
-3.03
-0.50
-0.09
-
-L’Annexe II reste en vigueur jusqu’à l’expiration du programme fin 1995. A l’expiration
-du programme MOP, l’Annexe sera considérée comme abrogée sans devoir recourir à une
-décision des Etats membres d’Eumetsat.
-Nouvelle teneur adoptée le 22 août 1986 et en vigueur depuis le 1er janv. 1987
-(RO 1987 1624).
+Ces annexes restaient en vigueur jusqu’à l’expiration du programme fin 1995.
+A l’expiration du programme MOP, les annexes sont considérées comme abrogées sans
+devoir recourir à une décision des Etats membres d’Eumetsat (voir art. 23 al. 2 du prot. du
+5 juin 1991 – RO 2004 1141).
 
 0.425.43
 
 Création d’une Organisation européenne
 pour l’exploitation de satellites météorologiques
 
-Champ d’application de la Convention le 29 janvier 2004
+Champ d’application le 21 novembre 20086
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Allemagne
-7 octobre
 Autriche
-29 décembre
 Belgique
-10 juin
+Croatie
 Danemark
-29 juin
 Espagne
-4 mai
 Finlande
-22 octobre
 France
-6 janvier
 Grèce
-20 octobre
+Hongrie
 Irlande
-4 décembre
 Italie
-27 juin
 Luxembourg
-9 juillet
 Norvège
-11 septembre
-Pays-Bas*
-15 janvier
+Pays-Bas * a
 Portugal
-7 février
-Royaume-Uni*
-2 février
+Royaume-Uni
 Territoires sous souveraineté
-territoriale du RoyaumeUni situés dans la région
-où la convention est
-2 février
-applicable
+territoriale du Royaume-Uni
+situés dans la région où la
+convention est applicable
+Slovaquie
+Slovénie
 Suède*
-15 novembre
 Suisse
-31 août
 Turquie
-5 janvier
-*
 
-Entrée en vigueur
+7 octobre
+29 décembre
+10 juin
+8 décembre
+29 juin
+4 mai
+22 octobre
+6 janvier
+20 octobre
+9 octobre
+4 décembre
+27 juin
+9 juillet
+11 septembre
+15 janvier
+7 février
+2 février
 
 1994
-1993
+1993 A
 1994
+2006 A
 1992
 1993
 1992
 1995
 2000
+2008 A
 1996
 2000
 2002 A
@@ -1188,13 +920,15 @@ Entrée en vigueur
 1993
 
 19 novembre
+29 décembre
+19 novembre
+8 décembre
 19 novembre
 19 novembre
 19 novembre
 19 novembre
 19 novembre
-19 novembre
-19 novembre
+9 octobre
 19 novembre
 19 novembre
 9 juillet
@@ -1204,13 +938,15 @@ Entrée en vigueur
 19 novembre
 
 2000
+1993
+2000
+2006
 2000
 2000
 2000
 2000
 2000
-2000
-2000
+2008
 2000
 2000
 2002
@@ -1219,30 +955,57 @@ Entrée en vigueur
 2000
 2000
 
+2 février
+3 janvier
+19 février
+25 janvier
+31 août
+5 janvier
+
 1993
-1993
+2006 A
+2008 A
+1985
 1995
 1999
 
 19 novembre
-19 novembre
+3 janvier
+20 mars
+19 juin
 19 novembre
 19 novembre
 
 2000
-2000
+2006
+2008
+1986
 2000
 2000
 
-Les textes de ces réserves et déclarations peuvent être consultés auprès de la Section des
-traités internationaux, Direction du droit international public,
-Département fédéral des affaires étrangères, 3003 Berne
-(DV-STAATSVERTRAEGE@eda.admin.ch.
+*
 
-21
+a
+
+6
+
+Entrée en vigueur
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet du Gouvernement suisse:
+www.dfae.admin.ch/depositaire ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+Pour le Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+17
 
 0.425.43
 
-22
+18
 
 Science et recherche
