@@ -3,80 +3,82 @@ jurisdiction: "BS"
 number: "122.700"
 title: "Verordnung über die Gebühren für die Bewilligung der Beschäftigung ausländischer Arbeitskräfte"
 lang: "de"
-version: "2005-01-30"
-source: "https://www.lexfind.ch/tolv/14573/de"
+version: "2008-11-23"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.700/versions/2799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3485"
-format: "pdf"
+format: "lexwork"
 ---
 
-Beschäftigung ausländischer Arbeitskräfte: GebührenV
-
 122.700
 
-Verordnung über die Gebühren für die Bewilligung
-der Beschäftigung ausländischer Arbeitskräfte
-Vom 25. Januar 2005
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Gesetz
-über die Verwaltungsgebühren vom 9. März 19721), auf die Verordnung
-über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG) vom 20. Mai 19872)
-sowie auf die Verordnung über die Begrenzung der Zahl der Ausländer
-(BVO) vom 6. Oktober 19863), beschliesst:
-Vollzugsbehörde
-§ 1. Das Amt für Wirtschaft und Arbeit (AWA) ist zuständig für die
-Erhebung der Gebühren gemäss der vorliegenden Verordnung.
-Gebühren
-§ 2. Die Gebühren für die arbeitsmarktliche Prüfung und die Stellungnahme des Kantons an die Arbeitsmarktbehörde des Bundes betragen für Gesuche zu Lasten der Kontingente:
-a) bei Jahresaufenthalten . . . . . . . . . . . . . . . . . . . . . . je CHF 120.–
-b) bei Kurzaufenthalten . . . . . . . . . . . . . . . . . . . . . . . je CHF 120.–
-§ 3. Die Gebühren für die arbeitsmarktliche Prüfung
-bei Verlängerungen, Stellen-, Berufs- und Kantonswechseln sowie für erstmalige Stellenantritte von Personen, die eine Aufenthaltsbewilligung besitzen, betragen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . je CHF 95.–
-§ 4. Die Gebühren für die arbeitsmarktliche Prüfung
-betragen bei
-a) kontingentsfreien Arbeitsbewilligungen . . . . . . . je CHF 65.–
-b) Arbeitsbewilligungen für Grenzgängerinnen und
-Grenzgänger . . . . . . . . . . . . . . . . . . . . . . . . . . . . . je CHF 65.–
-c) Arbeitsbewilligungen für Asylbewerberinnen
-und -bewerber oder vorläufig Aufgenommene . je CHF 65.–
-§ 5. Die Gebühren für die arbeitsmarktliche Prüfung
-bei Arbeitsbewilligungen von Doktorandinnen und
-Doktoranden, Postdoktorandinnen und Postdoktoranden, Studierenden sowie Schülerinnen und Schülern betragen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . je CHF 65.–
+Verordnung über die Gebühren für die Bewilligung der Beschäftigung ausländischer Arbeitskräfte
 
-1)
+Vom 18. November 2008 (Stand 23. November 2008)
 
-SG 153.800.
-SR 142.241.
-3)
-SR 823.21.
-2)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 5. 2005 70
+gestützt auf das Gesetz über die Verwaltungsgebühren vom 9. März 1972[^1], auf die Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG) vom 24. Oktober 2007[^2] sowie auf die Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^3],
 
-122.700
+beschliesst:
 
-Aufenthalt und Niederlassung
+# 1. Vollzugsbehörde[^4]
 
-§ 6. Die Gebühr für die Anordnung oder Androhung einer Sanktion gemäss Art. 55 BVO wird nach
-Aufwand berechnet, beträgt jedoch höchstens . . . . . . je CHF 350.–
-§ 7. Bei besonders aufwändigen Fällen (z.B. unverhältnismässig
-grosses oder fremdsprachiges Aktenmaterial, besonders umfangreiche
-Korrespondenz, aussergewöhnlich aufwändige Konsultationen) können die Gebühren gemäss § 2 bis § 5 auf das Doppelte, jedoch höchstens
-auf CHF 230.–, erhöht werden.
-§ 8. Die Gebühren gemäss § 1 bis § 7 sind auch dann zu entrichten,
-wenn das Gesuch ganz oder teilweise abgewiesen wird.
-§ 9. Die Gebühren sind gemäss Art. 2 der Gebührenverordnung
-ANAG von der Gesuch stellenden Arbeitgeberin bzw. vom Gesuch
-stellenden Arbeitgeber zu tragen.
-§ 10. Das Amt für Wirtschaft und Arbeit (AWA) kann in Härtefällen
-die Gebühren herabsetzen oder erlassen.
-Schlussbestimmungen
-§ 11. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.4)
-Auf den gleichen Zeitpunkt hin wird die Verordnung betreffend die
-Gebühren für die Behandlung von Gesuchen um Bewilligung zur Beschäftigung von ausländischen Arbeitskräften vom 17. Dezember 1991
-aufgehoben.
+###### § 1 Vollzugsbehörde
 
-4)
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit (AWA) ist zuständig für die Erhebung der Gebühren gemäss der vorliegenden Verordnung.
 
-2
+# 2. Gebühren
 
-Wirksam seit 30. 1. 2005.
+###### § 2
+
+<sup>1</sup> Die Gebühren für die arbeitsmarktliche Prüfung und die Stellungnahme des Kantons an die Arbeitsmarktbehörde des Bundes betragen für Gesuche zu Lasten der Kontingente je CHF 180.
+
+###### § 3
+
+<sup>1</sup> Die Gebühren für die arbeitsmarktliche Prüfung von kontingentsfreien Arbeitsbewilligungen beträgt je CHF 100.
+
+###### § 4
+
+<sup>1</sup> Bei besonders aufwändigen Fällen (z. B. unverhältnismässig grosses oder fremdsprachiges Aktenmaterial, besonders umfangreiche Korrespondenz, aussergewöhnlich aufwändige Konsultationen) werden die Gebühren nach Aufwand berechnet, betragen jedoch höchstens je CHF 500.
+
+###### § 5
+
+<sup>1</sup> Die Gebühr für die Anordnung oder Androhung einer Sanktion gemäss Art. 115 bis 122 Bundesgesetz über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005 wird nach Aufwand berechnet, beträgt jedoch höchstens je CHF 700.
+
+###### § 6
+
+<sup>1</sup> Die Gebühren gemäss §§ 2 bis 4 sind auch dann zu entrichten, wenn das Gesuch ganz oder teilweise abgewiesen wird.
+
+###### § 7
+
+<sup>1</sup> Die Gebühren sind gemäss Art. 11 GebV-AuG von der Gesuch stellenden Arbeitgeberin bzw. vom Gesuch stellenden Arbeitgeber zu tragen.
+
+###### § 8
+
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit kann in Härtefällen die Gebühren herabsetzen oder ganz erlassen.
+
+# 3. Schlussbestimmung
+
+###### § 9
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^5] Auf den gleichen Zeitpunkt hin wird die Verordnung über die Gebühren für die Bewilligung der Beschäftigung ausländischer Arbeitskräfte vom 25. Januar 2005 aufgehoben.
+
+KB 22.11.2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.11.2008 | 23.11.2008 | Erlass | Erstfassung | KB 22.11.2008 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.11.2008 | 23.11.2008 | Erstfassung | KB 22.11.2008 |
+
+[^1]: SG 153.800.
+[^2]: SR 142.209.
+[^3]: SR 142.201.
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^5]: Wirksam seit 23. 11. 2008.
