@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Übereinkommen vom 8. November 1968 über Strassenverkehrszeichen (mit Anhängen)"
 lang: "de"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20060328-de-pdf-a.pdf"
+version: "2008-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20081124/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20081124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19783
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 28. März 2006)
+(Stand am 24. November 2008)
 
 Die Vertragsparteien,
 in der Erkenntnis, dass die internationale Einheitlichkeit der Strassenverkehrszeichen und Strassenmarkierungen notwendig ist, um den internationalen Strassenverkehr zu erleichtern und die Strassenverkehrssicherheit zu erhöhen,
@@ -4102,7 +4102,7 @@ Zeichnung A 58b
 
 Strassenverkehr
 
-Geltungsbereich des Übereinkommens am 21. Juni 2004
+Geltungsbereich am 24. November 200872
 Vertragsstaaten
 
 Ratifikation
@@ -4122,35 +4122,32 @@ Deutschland*
 Estland*
 Finnland*
 Frankreich*
-Georgien*
+Georgien
 Griechenland*
+Guyana
 Indien*
-Irak
+Irak*
 Iran
 Italien
 Kasachstan
+Kirgisistan
 Kongo (Kinshasa)*
 Kroatien
 Kuba*
 Kuwait
-Lettland*
+Lettland
+Liberia
 Litauen*
 Luxemburg*
 Marokko*
 Mazedonien
-Mongolei*
+Mongolei
+Montenegro
+Niederlande* a
 Norwegen*
 Österreich*
 Pakistan
 Philippinen
-Polen
-Rumänien*
-Russland
-San Marino
-Schweden*
-Schweiz*
-Senegal
-Serbien und Montenegro
 
 6. Februar
 4. Mai
@@ -4167,37 +4164,36 @@ Serbien und Montenegro
 9. Dezember
 15. Mai
 18. Dezember
+25. September
 10. März
 18. Dezember
 21. Mai
 7. Februar
 4. April
+30. August
 25. Juli
 2. November
 30. September
 13. Mai
 19. Oktober
+16. September
 20. November
 25. November
 29. Dezember
 20. Dezember
 19. Dezember
+23. Oktober
+8. November
 1. April
 11. August
 14. Januar
 27. Dezember
-23. August
-9. Dezember
-7. Juni
-20. Juli
-25. Juli
-11. Dezember
-19. April
-12. März
+
+72
 
 102
 
-In-Kraft-Treten
+Inkrafttreten
 
 2004 B
 1973 B
@@ -4214,33 +4210,30 @@ In-Kraft-Treten
 1971
 2001 B
 1986 B
+2008 B
 1980 B
 1988 B
 1976
 1997
 1994 B
+2006 B
 1977 B
 1993 N
 1977 B
 1980 B
 1992 B
+2005 B
 1991 B
 1975
 1982 B
 1999 N
 1997 B
+2006 N
+2007 B
 1985
 1981
 1980 B
 1973
-1984
-1980
-1974
-1970
-1985
-1991
-1972 B
-2001 N
 
 6. Februar
 6. Juni
@@ -4257,33 +4250,30 @@ In-Kraft-Treten
 6. Juni
 15. Mai
 18. Dezember
+25. September
 10. März
 18. Dezember
 6. Juni
 7. Februar
 4. April
+30. August
 25. Juli
 8. Oktober
 30. September
 13. Mai
 19. Oktober
+16. September
 20. November
 6. Juni
 29. Dezember
 17. November
 19. Dezember
+3. Juni
+8. November
 1. April
 11. August
 14. Januar
 6. Juni
-23. August
-9. Dezember
-6. Juni
-6. Juni
-25. Juli
-11. Dezember
-6. Juni
-27. April
 
 2005
 1978
@@ -4300,33 +4290,33 @@ In-Kraft-Treten
 1978
 2002
 1987
+2009
 1981
 1989
 1978
 1998
 1995
+2007
 1978
 1991
 1978
 1981
 1993
+2006
 1992
 1978
 1983
 1991
 1998
+2006
+2008
 1986
 1982
 1981
 1978
-1985
-1981
-1978
-1978
-1986
-1992
-1978
-1992
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.741.20
 
@@ -4338,17 +4328,34 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Polen
+Rumänien*
+Russland*
+San Marino
+Schweden*
+Schweiz*
+Senegal
+Serbien
 Seychellen*
 Slowakei
 Tadschikistan
 Tschechische Republik
 Tunesien*
-Turkmenistan*
+Turkmenistan
 Ukraine*
 Ungarn*
 Usbekistan
+Vereinigte Arabische Emirate
 Zentralafrikanische Republik
 
+23. August
+9. Dezember
+7. Juni
+20. Juli
+25. Juli
+11. Dezember
+19. April
+12. März
 11. April
 28. Mai
 9. März
@@ -4358,10 +4365,23 @@ Zentralafrikanische Republik
 12. Juli
 16. März
 17. Januar
+10. Januar
 3. Februar
 
-In-Kraft-Treten
+*
 
+a
+
+Inkrafttreten
+
+1984
+1980
+1974
+1970
+1985
+1991
+1972 B
+2001 N
 1977 B
 1993 N
 1994 B
@@ -4371,8 +4391,17 @@ In-Kraft-Treten
 1974
 1976
 1995 B
+2007 B
 1988 B
 
+23. August
+9. Dezember
+6. Juni
+6. Juni
+25. Juli
+11. Dezember
+6. Juni
+27. April
 6. Juni
 1. Januar
 9. März
@@ -4382,8 +4411,17 @@ In-Kraft-Treten
 6. Juni
 6. Juni
 17. Januar
+10. Januar
 3. Februar
 
+1985
+1981
+1978
+1978
+1986
+1992
+1978
+1992
 1978
 1993
 1995
@@ -4393,20 +4431,25 @@ In-Kraft-Treten
 1978
 1978
 1996
+2008
 1989
 
-* Vorbehalte und Erklärungen siehe hiernach (mit Ausnahme jener von Georgien, der Mongolei und Tunesien).
-Die Erklärungen aller Vertragsstaaten über die Anwendungsbezeichnungen gemäss Art. 46
-Abs. 2 sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
 
 Bezeichnungen in Anwendung von Artikel 46 Absatz 2
-des Übereinkommens72
+des Übereinkommens73
 Vertragsstaaten
 
 Gefahrenwarnzeichen-Muster
 
 Haltzeichen-Muster
 
+Albanien
 Bahrain
 Belarus
 Bulgarien
@@ -4416,17 +4459,21 @@ Dänemark
 Deutschland
 Estland
 Finnland
-Frankreich
-Griechenland
-Indien
-Iran
-Italien
-Jugoslawien
-Kuba
-Kuwait
-Lettland
-Litauen
-Luxemburg
+
+Aa
+
+B 2a
+B 2b
+B 2a
+B 2a
+B 2a
+B 2a
+B 2b
+B 2a
+B 2a
+B 2a
+
+73
 
 Aa
 Aa
@@ -4437,40 +4484,6 @@ Aa
 Aa
 Aa
 Aa
-(siehe Vorbehalte)
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-
-B 2b
-B 2a
-B 2a
-B 2a
-B 2a
-B 2b
-B 2a
-B 2a
-B 2a
-(siehe Vorbehalte)
-B 2a
-B 2a
-B 2a
-B 2a
-B 2a
-B 2b
-B 2a
-B 2a
-B 2a
-B 2a
-
-72
 
 Stand der Publikation in AS 1997 1321.
 
@@ -4486,7 +4499,20 @@ Gefahrenwarnzeichen-Muster
 
 Haltzeichen-Muster
 
+Frankreich
+Georgien
+Griechenland
+Indien
+Iran
+Italien
+Kongo (Kinshasa)
+Kuba
+Kuwait
+Lettland
+Litauen
+Luxemburg
 Marokko
+Mongolei
 Norwegen
 Österreich
 Pakistan
@@ -4504,9 +4530,23 @@ Tschechische Republik
 Turkmenistan
 Ukraine
 Ungarn
-Zaire
+Usbekistan
+Tunesien
 Zentralafrikanische Republik
 
+(siehe Vorbehalte)
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
 Aa
 Aa
 Aa
@@ -4527,7 +4567,21 @@ Aa
 Aa
 Aa
 Aa
+Aa
 
+(siehe Vorbehalte)
+B 2a
+B 2a
+B 2a
+B 2a
+B 2a
+B 2a
+B 2b
+B 2a
+B 2a
+B 2a
+B 2a
+B 2a
 B 2a
 B 2a
 B 2a
@@ -4548,187 +4602,23 @@ B 2a
 B 2a
 B 2a
 B 2a
+B 2a
 
 Vorbehalte und Erklärungen
-Belarus
-Belarus betrachtet sich durch die Bestimmungen von Artikel 44 des Übereinkommens nicht als gebunden.
-Belgien
-Mit Vorbehalten zu Artikel 10 Absatz 6 sowie zu Artikel 23 Absatz 7 und zu Anhang 5 Abschnitt F Nummer 6 des Übereinkommens.
-Bulgarien
-Die Worte auf den Hinweiszeichen nach Artikel 5 Absatz 1 Buchstabe c Ziffern i bis
-v werden in Bulgarien durch eine Umschrift in lateinischen Buchstaben ergänzt,
-soweit sie auf Ziele der durch Bulgarien führenden internationalen Reisewege und
-auf Plätze hinweisen, die für den internationalen Tourismus von Interesse sind.
-Bulgarien hat nach Artikel 46 Absatz 2 Buchstabe b des Übereinkommens erklärt,
-dass es für die Anwendung dieses Übereinkommens die Motorfahrräder den Krafträdern gleichstellt.
-Côte d’Ivoire
-Gleicher Vorbehalt wie Belarus.
+Schweiz
+– Zu Artikel 13bis Absatz 2 und Anhang 1 Abschnitt E II. Ziffer 7
+Die Schweiz betrachtet sich nicht an Artikel 13bis Absatz 2 und Anhang 1
+Abschnitt E II. Ziffer 7 gebunden.
+
 104
 
 Strassenverkehrszeichen – Übereink.
 
 0.741.20
 
-Dänemark
-Vorbehalt zu Artikel 27 Absatz 3 (wonach «Vorfahrt gewähren» sowohl durch eine
-Quermarkierung als auch durch ein Schild angezeigt wird).
-Das Übereinkommen gilt nicht für die Färöer-lnseln und Grönland.
-Deutschland
-1. Vorbehalte (AS 1993 599)
-1.1 Vorbehalt zu Artikel 10 Absatz 6
-Artikel 10 Absatz 6 findet in der Bundesrepublik Deutschland nach des Absatzes 9 des Anhangs zu dem Europäischen Zusatzübereinkommen vom
-1. Mai 197173 zu diesem Übereinkommen Anwendung.
-1.2 Vorbehalt zu Artikel 23 Absatz 7
-Die Bundesrepublik Deutschland betrachtet sich an Artikel 23 Absatz 7 nicht
-gebunden.
-1.3 Vorbehalt zu Anhang 1, Abschnitt C, Unterabschnitt II, Nr. 1:
-Verkehrsverbote und Verkehrsbeschränkungen.
-Die Bundesrepublik Deutschland betrachtet sich hinsichtlich der Ausgestaltung des Zeichens C, 3g «Einfahrt verboten für Kraftfahrzeuge mit Anhänger» nicht gebunden.
-1.4 Vorbehalt zu Anhang 1, Abschnitt D, Unterabschnitt II, Nr. 10:
-Vorgeschriebene Fahrtrichtung für Fahrzeuge mit gefährlichen Gütern.
-Die Bundesrepublik Deutschland betrachtet sich hinsichtlich der Ausgestaltung der Zeichen D, 10a, D, 10b, D, 10c nicht gebunden.
-1.5 Vorbehalt zu Anhang 1 Abschnitt E Unterabschnitt II, Nr. 13:
-Zeichen, die eine Omnibus- oder Strassenbahnhaltestelle anzeigen.
-Die Bundesrepublik Deutschland betrachtet sich hinsichtlich der Ausgestaltung der Zeichen E 15 «Omnibushaltestelle» und E 16 «Strassenbahnhaltestelle» nicht gebunden.
-1.6 Vorbehalt zu Anhang 1 Abschnitt E, Unterabschnitt II, Nr. 8:
-Zeichen mit Zonengeltung.
-Die Bundesrepublik Deutschland behält sich das Recht vor, Zeichen mit Zonengeltung auf quadratischem Schild darzustellen.
-1.7 Vorbehalt zu Anhang 1, Abschnitt G, Unterabschnitt I, Nr. 1:
-Allgemeine Merkmale und Symbole.
-Die Bundesrepublik Deutschland behält sich das Recht vor, Hinweiszeichen,
-insbesondere solche, die die Anzahl und die Verkehrsrichtung der Fahrstreifen anzeigen, in rechteckiger Form auszuführen.
-1.8 Vorbehalt zu Anhang 1, Abschnitt G, Unterabschnitt V, Nr. 7:
-Zeichen, das eine für Schwerverkehr empfohlene Strecke anzeigt.
-Die Bundesrepublik Deutschland betrachtet sich hinsichtlich der Ausgestal-
-
-73
-
-SR 0.741.201
-
-105
-
-0.741.20
-
-Strassenverkehr
-
-tung des Zeichens G, 18 «Für den Schwerverkehr empfohlene Strecke» nicht
-gebunden.
-1.9 Vorbehalt zu Anhang 1, Abschnitt H, Nr. 7
-Die Bundesrepublik Deutschland behält sich das Recht vor, einen Streckenabschnitt mit rutschiger Fahrbahn auch durch ein Hauptschild anzukündigen
-(Zeichen B, 1 mit Symbol des Zusatzschildes H, 9).
-2. Erklärungen:
-Zu Artikel 9 Absatz 1 und Artikel 10 Absatz 3:
-In Übereinstimmung mit Artikel 9 Absatz 1 und Artikel 10 Absatz 3 des Übereinkommens sowie mit den Absätzen 8 und 9 des Anhangs des Europäischen Zusatzübereinkommens vom 1. Mai 1971 zu dem Übereinkommen
-vom 8. November 1968 über Strassenverkehrszeichen teilt die Bundesrepublik Deutschland mit, dass sie
-a) als Gefahrenwarnzeichen das Muster Aa
-b) als Haltezeichen das Muster B 2a gewählt hat.
-Estland
-Gleicher Vorbehalt wie Belarus.
-Finnland
-1. In Bezug auf Artikel 10 Absatz 6 und Anhang 2 Abschnitt B Nummer 2 Buchstabe a Ziffer iii (Vorankündigungszeichen vor einem obligatorischen Haltegebot)
-behält sich Finnland das Recht vor, als Vorankündigungszeichen für ein obligatorisches Haltegebot das Zeichen «VORFAHRT GEWÄHREN» zu verwenden, das
-durch ein Zusatzschild mit der Aufschrift «STOP» und der Angabe der Entfernung
-zu dem obligatorischen Haltegebot versehen ist.
-2. In Bezug auf Artikel 18 (Ortstafeln) behält sich Finnland das Recht vor, zur
-Bezeichnung eines Ortseingangs nicht die Zeichen E 9a oder E 9b und zur Bezeichnung eines Ortsausgangs nicht die Zeichen E 9c oder E 9d zu verwenden. Anstelle
-dieser Zeichen werden Symbole verwendet. Ein Zeichen, das dem Zeichen E 9b entspricht, wird zur Bezeichnung eines Ortsnamens verwendet, hat aber nicht dieselbe
-Bedeutung wie das Zeichen E 9b.
-3. ...
-4. In Bezug auf Anhang 5 Abschnitt F Nummer 6 (Zeichen, die eine Omnibus- oder
-Strassenbahnhaltestelle anzeigen) behält sich Finnland das Recht vor, für die Bezeichnung einer Omnibus- oder Strassenbahnhaltestelle Zeichen zu verwenden die in
-Form und Farbe von den Zeichen E 19 und E 20 abweichen.
-Frankreich
-Die französische Regierung macht alle Vorbehalte betreffend die Anwendung des
-Artikels 10 Absatz 6 des Übereinkommens auf das französische Hoheitsgebiet und
-die französischen Übersee-Territorien.
-
-106
-
-Strassenverkehrszeichen – Übereink.
-
-0.741.20
-
-Nach den im Rahmen der Wirtschaftskommission für Europa gefassten Beschlüssen
-ist vorgesehen, dass zur Vorankündigung des Zeichens B 2a (Stop) das Zeichen B 1
-verwendet wird, das durch ein rechteckiges Schild mit dem Symbol «STOP» und
-einer Zahl als Hinweis auf die Entfernung des Zeichens B 2a ergänzt wird. Diese
-Vorschrift steht im Widerspruch zu Artikel 10 des Übereinkommens.
-Griechenland
-Griechenland ist dem Übereinkommen mit der Massgabe beigetreten, dass Motorfahrräder den Krafträdern nicht gleichgestellt sind.
-Indien
-Indien betrachtet sich durch die Bestimmungen von Artikel 44 des Übereinkommens
-nicht als gebunden.
-Indien hat nach Artikel 46 Absatz 2 Buchstabe b des Übereinkommens erklärt, dass
-es für die Anwendung dieses Übereinkommens die Motorfahrräder den Krafträdern
-gleichstellt.
-Kongo (Kinshasa)
-Gleicher Vorbehalt wie Griechenland.
-Kuba
-Gleicher Vorbehalt und gleiche Erklärung wie Indien.
-Litauen
-Gleicher Vorbehalt wie Belarus.
-Luxemburg
-Zu Artikel 10 Absatz 6
-Zur Vorankündigung des Zeichens B 2a wird das Zeichen B 1 verwendet, das durch
-ein rechteckiges Schild mit dem Wort «Stop» und einer Zahl als Hinweis auf die
-Entfernung des Zeichens B 2a ergänzt wird.
-Zu Artikel 23 Absatz 7
-Rote oder gelbe Pfeile werden auf rundem schwarzem Grund angebracht.
-Marokko
-Gleicher Vorbehalt und gleiche Erklärung wie Indien.
-Norwegen
-Norwegen hat erklärt, dass das Übereinkommen vorläufig nicht auf die Hoheitsgebiete Svalbard und Jan Mayen anwendbar ist.
-Norwegen ist durch Artikel 10 Absatz 6, Anhang 4 Abschnitt A Absatz 2 Buchstabe
-a Ziffer iii, Anhang 4 Abschnitt A Absatz 2 Buchstabe a Ziffer v und Anhang 5
-Abschnitt F Absätze 4 und 5 nicht gebunden.
-
-107
-
-0.741.20
-
-Strassenverkehr
-
-Österreich
-1. Artikel 10 Absatz 6 des Übereinkommens wird mit der Massgabe angewendet,
-dass die Vorankündigung des Zeichens B 2a mit dem Zeichen B 1 erfolgt, das durch
-eine rechteckige Tafel mit dem Symbol «STOP» und einer Zahl ergänzt wird, die die
-Entfernung vom Zeichen B 2a anzeigt.
-2. Artikel 23 Absatz 1 Buchstabe a Ziffer i, Artikel 23 Absatz 2 und Artikel 23
-Absatz 3 des Übereinkommens werden mit der Massgabe angewendet, dass das
-grüne Licht auch blinken darf; grünes blinkendes Licht bedeutet das unmittelbar
-bevorstehende Ende der Zeitdauer für grünes Licht.
-3. Die Ziffer 6 (Zeichen E 19 und E 20) des Anhanges 5 Abschnitt F des Übereinkommens wird nicht angewendet.
-Die Republik Österreich erklärt, dass die Ziffern 4 und 6 des Unterabschnitts V des
-Abschnitts G des Anhangs 1 des Übereinkommens über die Strassenverkehrszeichen
-nicht zur Anwendung kommen.
-Rumänien
-Gleicher Vorbehalt wie Belarus.
-Russland
-Gleicher Vorbehalt wie Belarus.
-Schweden
-1. Anstelle des Artikels 10 Absatz 6 des Übereinkommens wird Schweden die
-Bestimmungen der Nummer 9 des Anhangs zu dem Europäischen Zusatzübereinkommen74 zum Übereinkommen über Strassenverkehrszeichen anwenden.
-2. In Bezug auf Anhang 5 Abschnitt F Nummer 4 des Übereinkommens haben die
-Zeichen E 15–E 18 einen grünen Grund.
-3. In Bezug auf Artikel 44 des Übereinkommens erhebt Schweden Einspruch dagegen, dass Streitigkeiten, an denen es beteiligt ist, einem Schiedsverfahren unterworfen werden.
-Schweiz
-– Zu Artikel 13bis Absatz 2 und Anhang 1 Abschnitt E II. Ziffer 7
-Die Schweiz betrachtet sich nicht an Artikel 13bis Absatz 2 und Anhang 1
-Abschnitt E II. Ziffer 7 gebunden.
 – Zu Artikel 29 Absatz 2 Satz 2, Artikel 26bis Absatz 1 und Anhang 2 Kapitel II
 Abschnitt G
 Die Schweiz betrachtet sich nicht an Artikel 29 Absatz 2 Satz 2, Artikel 26bis Absatz 1 und Anhang 2 Kapitel II Abschnitt G gebunden.
-
-74
-
-108
-
-SR 0.741.201
-
-Strassenverkehrszeichen – Übereink.
-
-0.741.20
-
 – Zu Anhang 1 Abschnitt C II. Ziffer 4 Buchstabe a)
 Die Schweiz behält sich das Recht vor, durch nationales Recht zu verordnen,
 dass bei den Zeichen C 13aa und C 13ab zusätzlich Motorfahrzeuge überholt
@@ -4736,23 +4626,11 @@ werden dürfen, die nicht schneller als 30 km/h fahren können.
 – Zu Artikel 10 Absatz 6 Satz 2
 Die Schweiz behält sich das Recht vor, durch nationales Recht zur Vorankündigung des Zeichens B 2 das gleiche Zeichen, verbunden mit einem Zusatzschild
 H 1 gemäss Anhang 1 Abschnitt H vorzusehen.
-Seychellen
-Die Regierung der Republik Seschellen hat nach Artikel 46 Absatz 2 des Übereinkommens erklärt, dass sie für die Anwendung dieses Übereinkommens die Motorfahrräder den Krafträdern gleichstellt.
-Ukraine
-Gleicher Vorbehalt wie Belarus.
-Ungarn
-Ungarn betrachtet sich durch Artikel 10 Absatz 6 des Übereinkommens über die
-Schilder zur Vorankündigung des Zeichens B 2 in der Fassung des Europäischen
-Zusatzübereinkommens75 zu jenem Übereinkommen als gebunden.
 
-75
-
-SR 0.741.201
-
-109
+105
 
 0.741.20
 
-110
+106
 
 Strassenverkehr

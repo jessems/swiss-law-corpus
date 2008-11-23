@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Convenzione dell'8 novembre 1968 sulla segnaletica stradale (con All.)"
 lang: "it"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20060328-it-pdf-a.pdf"
+version: "2008-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20081124/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20081124-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19783
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 28 marzo 2006)
+(Stato 24 novembre 2008)
 
 Le Parti contraenti,
 riconoscendo che l’uniformità internazionale dei segnali e dei simboli stradali e della
@@ -128,7 +128,7 @@ Introdotta dalla lett. A degli emendamenti entrati in vigore il 28 mar. 2007
 Introdotta dalla lett. A degli emendamenti entrati in vigore il 28 mar. 2007
 (RU 2007 3705).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -264,7 +264,7 @@ agli utenti della strada, le Parti contraenti, con riserva di proroghe previste 
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 ii)
 
@@ -367,7 +367,7 @@ Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -471,7 +471,7 @@ Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 Nuovo testo giusta la lett. A degli emendamenti entrati in vigore il 28 mar. 2007
 (RU 2007 3705).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -565,7 +565,7 @@ Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 n
 Par. introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -676,7 +676,7 @@ Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -784,7 +784,7 @@ Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -890,7 +890,7 @@ Abrogato (RU 1997 1321).
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -980,7 +980,7 @@ l’autorizzazione a percorrerla. La luce rossa così posta deve avere la forma
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1085,7 +1085,7 @@ Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1176,7 +1176,7 @@ Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 n
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1283,7 +1283,7 @@ acustico.
 
 24
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1393,7 +1393,7 @@ Abrogato (RU 1997 1321).
 Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1497,7 +1497,7 @@ termine di dodici mesi sopraindicato, meno del terzo delle Parti contraenti
 
 RS 0.741.21
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1580,7 +1580,7 @@ dichiarazione.
 
 RS 0.120
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 2. a)
 
@@ -1679,7 +1679,7 @@ Fatta a Vienna l’8 novembre dell’anno millenovecentosessantotto.
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 Allegato 167 68
 
@@ -1780,7 +1780,7 @@ b) Il simbolo può essere invertito.
 
 34
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1858,7 +1858,7 @@ Per segnalare un’intersezione a senso rotatorio è impiegato il simbolo A, 22.
 
 36
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -1940,7 +1940,7 @@ dell’intersezione il tracciato della strada con diritto di precedenza.
 
 38
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2032,7 +2032,7 @@ senza side-car»
 C, 3b «Divieto di transito ai motoveicoli»
 40
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2115,7 +2115,7 @@ Una scritta su un pannello aggiuntivo posto sotto il segnale in conformità del 
 
 42
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2220,7 +2220,7 @@ Tutti i divieti e le restrizioni di sosta si applicano soltanto al lato della ca
 
 44
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2304,7 +2304,7 @@ circolazione nel medesimo senso.
 
 46
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2398,7 +2398,7 @@ Esempio di segnale per la preselezione delle intersezioni sulle strade a più co
 4.
 48
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2494,7 +2494,7 @@ distanza adeguata dal punto dove si applicano le norme speciali; tale segnale
 deve indicare, o nella parte inferiore o su un pannello aggiuntivo H, 1 come
 descritto alla sezione H del presente allegato, la distanza tra il punto in cui è
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2596,7 +2596,7 @@ F, 15
 «Telefono di emergenza»
 «Estintore»
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2679,7 +2679,7 @@ di montagna, soprattutto al transito di un passo, è aperta o chiusa; esso è po
 all’imbocco della strada o delle strade che conducono al passo in questione.
 54
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2772,7 +2772,7 @@ segnali C, 18 o E, 14.
 
 56
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2831,7 +2831,7 @@ sulle strade a doppio senso di circolazione aventi due corsie. Detto segno è no
 Originario all. 8.
 Aggiornato dal n. I dell’emendamento entrato in vigore il 30 nov. 1995 (RU 1997 1321).
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -2921,7 +2921,7 @@ itinerario nella medesima regione, nel timore di creare una certa confusione.
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 della velocità abituale dei veicoli. Il segno può essere completato da una o più frecce
 che indichino ai conducenti la corsia da seguire.
@@ -3011,7 +3011,7 @@ larghezza stessa; la larghezza totale di uno spazio e di una striscia deve esser
 
 62
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
@@ -3063,7 +3063,7 @@ Circolazione stradale
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 Allegato 374 75
 
@@ -3178,7 +3178,7 @@ A 19a
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 A 19b
 
@@ -3258,7 +3258,7 @@ C 3c
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 C 3d
 
@@ -3330,7 +3330,7 @@ C 17c
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 C 17d
 
@@ -3388,7 +3388,7 @@ D 11b
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 E 1a
 
@@ -3440,7 +3440,7 @@ E 8d
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 E 9a
 
@@ -3496,7 +3496,7 @@ E 16
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 F
 
@@ -3567,7 +3567,7 @@ G5
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 G 6a
 
@@ -3649,7 +3649,7 @@ H 3c
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 H 4a
 
@@ -3694,19 +3694,23 @@ Circolazione stradale
 = viola
 
 Diagrammi dell’allegato 2
-Diagramme 1 a
+Diagramma 1 a
 
-Diagramme 1 b
+Diagramma 1 b
 
-Diagramme 2
+Diagramma 2
 
 82
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
 
-Diagramme 3
+Diagramma 3
+
+Diagramma 4
+
+Diagramma 5
 
 83
 
@@ -3714,18 +3718,14 @@ Diagramme 3
 
 Circolazione stradale
 
-Diagramme 4
-
-Diagramme 5
-
-Diagramme 6
+Diagramma 6
 
 84
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagrammes 7a – 8 d
+Diagrammi 7a – 8 d
 
 85
 
@@ -3733,14 +3733,14 @@ Diagrammes 7a – 8 d
 
 Circolazione stradale
 
-Diagrammes 9 – 10 b
+Diagrammi 9 – 10 b
 
 86
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagrammes 11 a – 11 c
+Diagrammi 11 a – 11 c
 
 87
 
@@ -3748,14 +3748,14 @@ Diagrammes 11 a – 11 c
 
 Circolazione stradale
 
-Diagrammes 12 – 15
+Diagrammi 12 – 15
 
 88
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagrammes 16 – 18
+Diagrammi 16 – 18
 
 89
 
@@ -3763,14 +3763,14 @@ Diagrammes 16 – 18
 
 Circolazione stradale
 
-Diagramme 19
+Diagramma 19
 
 90
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagramme 20
+Diagramma 20
 
 91
 
@@ -3778,14 +3778,14 @@ Diagramme 20
 
 Circolazione stradale
 
-Diagramme 21
+Diagramma 21
 
 92
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagramme 22
+Diagramma 22
 
 93
 
@@ -3793,14 +3793,14 @@ Diagramme 22
 
 Circolazione stradale
 
-Diagramme 23
+Diagramma 23
 
 94
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagramme 24
+Diagramma 24
 
 95
 
@@ -3811,12 +3811,12 @@ Circolazione stradale
 Diagramme 25
 96
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagramme 26
+Diagramma 26
 
-Diagramme 27
+Diagramma 27
 
 97
 
@@ -3824,14 +3824,14 @@ Diagramme 27
 
 Circolazione stradale
 
-Diagramme A 58a
+Diagramma A 58a
 
 98
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 0.741.20
-Diagramme A 58b
+Diagramma A 58b
 
 99
 
@@ -3839,7 +3839,7 @@ Diagramme A 58b
 
 Circolazione stradale
 
-Campo d'applicazione della Convenzione il 21 giugno 2004
+Campo d’applicazione il 24 novembre 200876
 Stati partecipanti
 
 Ratifica
@@ -3854,40 +3854,38 @@ Belarus*
 Belgio*
 Bosnia e Erzegovina
 Bulgaria*
+Ceca, Repubblica
 Cile
 Congo (Kinshasa)*
+Côte d’Ivoire*
 Croazia
 Cuba*
-Côte d’Ivoire*
 Danimarca*
+Emirati Arabi Uniti
 Estonia*
-Filippine
+Filippine*
 Finlandia*
 Francia*
-Georgia*
+Georgia
 Germania*
 Grecia*
+Guyana
 India*
 Iran
-Iraq
-Italia
+Iraq*
+Italia*
 Kazakstan
+Kirghizistan
 Kuwait
-Lettonia*
+Lettonia
+Liberia
 Lituania*
 Lussemburgo*
 Macedonia
 Marocco*
-Mongolia*
+Mongolia
+Montenegro
 Norvegia*
-Pakistan
-Polonia
-Repubblica Ceca
-Repubblica Centrafricana
-Romania*
-Russia*
-San Marino
-Seicelle*
 
 6 febbraio
 11 agosto
@@ -3896,12 +3894,14 @@ Seicelle*
 16 novembre
 12 gennaio
 28 dicembre
+2 giugno
 27 dicembre
 25 luglio
+24 luglio
 2 novembre
 30 settembre
-24 luglio
 3 novembre
+10 gennaio
 24 agosto
 27 dicembre
 1° aprile
@@ -3909,27 +3909,25 @@ Seicelle*
 15 maggio
 3 agosto
 18 dicembre
+25 settembre
 10 marzo
 21 maggio
 18 dicembre
 7 febbraio
 4 aprile
+30 agosto
 13 maggio
 19 ottobre
+16 settembre
 20 novembre
 25 novembre
 20 dicembre
 29 dicembre
 19 dicembre
+23 ottobre
 1° aprile
-14 gennaio
-23 agosto
-2 giugno
-3 febbraio
-9 dicembre
-7 giugno
-20 luglio
-11 aprile
+
+76
 
 100
 
@@ -3942,12 +3940,14 @@ Entrata in vigore
 1988
 1994 S
 1978
+1993 S
 1974
 1977 A
+1985 A
 1993 S
 1977 A
-1985 A
 1986
+2007 A
 1992 A
 1973
 1985
@@ -3955,27 +3955,23 @@ Entrata in vigore
 2001 A
 1978
 1986 A
+2008 A
 1980 A
 1976
 1988 A
 1997
 1994 A
+2006 A
 1980 A
 1992 A
+2005 A
 1991 A
 1975
 1999 S
 1982 A
 1997 A
+2006 S
 1985
-1980 A
-1984
-1993 S
-1988 A
-1980
-1974
-1970
-1977 A
 
 6 febbraio
 11 agosto
@@ -3984,12 +3980,14 @@ Entrata in vigore
 16 novembre
 6 marzo
 28 dicembre
+1° gennaio
 6 giugno
 25 luglio
+24 luglio
 8 ottobre
 30 settembre
-24 luglio
 3 novembre
+10 gennaio
 24 agosto
 6 giugno
 1° aprile
@@ -3997,27 +3995,26 @@ Entrata in vigore
 15 maggio
 3 agosto
 18 dicembre
+25 settembre
 10 marzo
 6 giugno
 18 dicembre
 7 febbraio
 4 aprile
+30 agosto
 13 maggio
 19 ottobre
+16 settembre
 20 novembre
 6 giugno
 17 novembre
 29 dicembre
 19 dicembre
+3 giugno
 1° aprile
-14 gennaio
-23 agosto
-1° gennaio
-3 febbraio
-9 dicembre
-6 giugno
-6 giugno
-6 giugno
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2005
 1982
@@ -4026,12 +4023,14 @@ Entrata in vigore
 1989
 1992
 1979
+1993
 1978
-1978
-1991
 1978
 1986
+1991
+1978
 1987
+2008
 1993
 1978
 1986
@@ -4039,31 +4038,27 @@ Entrata in vigore
 2002
 1979
 1987
+2009
 1981
 1978
 1989
 1998
 1995
+2007
 1981
 1993
+2006
 1992
 1978
 1991
 1983
 1998
+2006
 1986
-1981
-1985
-1993
-1989
-1981
-1978
-1978
-1978
 
 0.741.20
 
-Segnaletica stradale – Conv.
+Segnaletica stradale. Conv.
 
 Stati partecipanti
 
@@ -4072,18 +4067,34 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassi* a
+Pakistan*
+Polonia
+Rep. Centrafricana*
+Romania*
+Russia*
+San Marino
+Seicelle*
 Senegal
-Serbia e Montenegro
-Slovacchia
+Serbia
+Slovacchia*
 Svezia*
 Svizzera*
 Tagikistan
 Tunisia*
-Turkmenistan*
+Turkmenistan
 Ucraina*
 Ungheria*
 Uzbekistan
 
+8 novembre
+14 gennaio
+23 agosto
+3 febbraio
+9 dicembre
+7 giugno
+20 luglio
+11 aprile
 19 aprile
 12 marzo
 28 maggio
@@ -4094,12 +4105,22 @@ Uzbekistan
 14 giugno
 12 luglio
 16 marzo
-17.gennaio
+17 gennaio
 
 *
 
+a
+
 Entrata in vigore
 
+2007 A
+1980 A
+1984
+1988 A
+1980
+1974
+1970
+1977 A
 1972 A
 2001 S
 1993 S
@@ -4110,8 +4131,16 @@ Entrata in vigore
 1993 A
 1974
 1976
-1995 A
+1995
 
+8 novembre
+14 gennaio
+23 agosto
+3 febbraio
+9 dicembre
+6 giugno
+6 giugno
+6 giugno
 6 giugno
 27 aprile
 1° gennaio
@@ -4122,8 +4151,16 @@ Entrata in vigore
 14 giugno
 6 giugno
 6 giugno
-17.gennaio
+17 gennaio
 
+2008
+1981
+1985
+1989
+1981
+1978
+1978
+1978
 1978
 1992
 1993
@@ -4136,9 +4173,13 @@ Entrata in vigore
 1978
 1996
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni della Georgia, della Mongolia e della Tunisia non sono pubblicate
-nella RU.
+Riserve e dichiarazioni
+Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+Per il Regno in Europa.
 
 101
 
@@ -4147,18 +4188,20 @@ nella RU.
 Circolazione stradale
 
 Designazioni in applicazione dell’articolo 46 paragrafo 2
-della Convenzione76
+della Convenzione77
 Stati parte
 
 Modello di segnale di pericolo
 
 Modello di segnale di fermata
 
+Albania
 Austria
 Bahrein
-Bielorussia
+Belarus
 Bulgaria
 Cile
+Congo (Kinshasa)
 Costa d’Avorio
 Cuba
 Danimarca
@@ -4166,17 +4209,18 @@ Estonia
 Filippine
 Finlandia
 Francia
+Georgia
 Germania
 Grecia
 India
 Iran
 Italia
-Iugoslavia
 Kuwait
 Lettonia
 Lituania
 Lussemburgo
 Marocco
+Mongolia
 Norvegia
 Pakistan
 Polonia
@@ -4185,16 +4229,15 @@ Repubblica Centrafricana
 Romania
 Russia
 San Marino
-Seychelles
 Senegal
+Seychelles
 Slovacchia
 Svezia
 Svizzera
+Tunisia
 Turkmenistan
-Ucraina
-Ungheria
-Zaire
 
+Aa
 Aa
 Aa
 Aa
@@ -4206,7 +4249,9 @@ Aa
 Aa
 Aa
 Aa
+Aa
 (v. riserva)
+Aa
 Aa
 Aa
 Aa
@@ -4233,11 +4278,11 @@ Aa
 Aa
 Aa
 Aa
-Aa
-Aa
 
 B 2a
+B 2a
 B 2b
+B 2a
 B 2a
 B 2a
 B 2a
@@ -4252,15 +4297,10 @@ B 2a
 B 2a
 B 2a
 B 2a
-B, 2a
-B 2a
 B 2a
 B, 2a
 B 2a
-B 2a
-B 2a
-B 2a
-B 2b
+B, 2a
 B 2a
 B 2a
 B 2a
@@ -4268,198 +4308,48 @@ B 2a
 B 2a
 B 2b
 B 2a
+B 2a
+B 2a
+B 2a
+B 2a
 B 2b
+B 2b
+B 2a
 B, 2
 B 2a
 B 2a
+B 2a
 B, 2a
-B 2a
-B 2a
-B 2a
-
-76
-
-102
-
-Stato della pubblicazione RU 1997 1321.
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
-Riserve e dichiarazioni
-Austria
-1. L’articolo 10 paragrafo 6 della Convenzione si applicherà, sempre che il segnale
-B 2a sia presegnalato dal segnale B 1 completato da un pannello rettangolare con il
-simbolo di «Fermata» e da un numero indicante la distanza dal segnale B 2a .
-2. L’articolo 23 paragrafo 1 lettera a punto i; l’articolo 23 paragrafo 2 e l’articolo 23
-paragrafo 3 della Convenzione si applicheranno, sempre che la luce verde possa
-parimenti lampeggiare; la luce verde lampeggiante annuncia la fine imminente di
-questa stessa fase.
-3. L’allegato 5 sezione F paragrafo 6 (segnali E 19 e E 20) della Convenzione non
-sarà applicato.
-L’Austria dichiara di non applicare i paragrafi 4 e 6 della sottosezione V della sezione G dell’allegato 1 della Convenzione.
-Belarus
-Il Belarus non si considera vincolata dalle disposizioni dell’articolo 44 della Convenzione
-Belgio
-Riserve nei confronti dell’articolo 10 paragrafo 6; dell’articolo 23 paragrafo 7 e
-dell’allegato 5 sezione F paragrafo 6.
-Bulgaria
-Le parole che figurano sui segnali di indicazione enumerati all’articolo 5 paragrafo 1
-lettera c punti i-v, saranno trascritte in Bulgaria anche nell’alfabeto latino unicamente per indicare le destinazioni degli itinerari internazionali che attraversano la Bulgaria e le località importanti per il turismo internazionale.
-In Bulgaria i ciclomotori sono assimilati ai motocicli ai fini dell’applicazione della
-Convenzione (art. 46 par. 2 lett. b).
-Congo (Kinshasa)
-Vale la stessa riserva espressa dalla Grecia.
-Côte d’Ivoire
-Vale la stessa riserva espressa dal Belarus.
-Cuba
-Cuba non si considera vincolata dalle disposizioni dell’articolo 44 della Convenzione.
-Cuba dichiara che assimilerà i ciclomotori ai motocicli conformemente all’articolo
-46, paragrafo 2, lettera b della Convenzione.
-
-103
-
-0.741.20
-
-Circolazione stradale
-
-Danimarca
-Riserva nei confronti dell’articolo 27 paragrafo 3 secondo cui «Dare la precedenza»
-sarà segnalato contemporaneamente da un segno trasversale e da un pannello.
-La Convenzione non si applica alle Isole Faeröer e alla Groenlandia.
-Estonia
-Vale la medesima riserva espressa dal Belarus.
-Finlandia
-1. Articolo 10, paragrafo 6 e allegato 2 sezione B paragrafo 2 lettera a punto iii
-(presegnalazione della fermata obbligatoria). La Finlandia si riserva il diritto di
-utilizzare per la presegnalazione della fermata obbligatoria il segnale «Dare la precedenza» completato da un pannello con la scritta «Stop» ed indicante la distanza
-della fermata obbligatoria.
-2. Articolo 18 (segnali di località) la Finlandia si riserva il diritto di non utilizzare i
-segnali E 9a o E 9b agli accessi dei centri abitati e i segnali E 9c o E 9d alle uscite
-degli stessi. Invece di detti segnali saranno collocati simboli. Un segnale con significato diverso dal segnale E 9b è usato in sostituzione di quest’ultimo per indicare il
-nome.
-3....
-4. Allegato 5 sezione F paragrafo 6 (segnali che indicano una fermata di autobus o
-di tram) la Finlandia si riserva il diritto di utilizzare segnali di forma e colore diversi
-da quelli dei segnali E 19 e E 20.
-Francia
-Il Governo francese esprime le sue riserve sull’applicazione dell’articolo 10, paragrafo 6 della Convenzione in territorio francese e nei territori d’Oltre-Mare.
-Infatti, le decisioni prese nell’ambito della Commissione economica per l’Europa
-prevedono che la presegnalazione del segnale B 2a (Stop) avvenga mediante il
-segnale B 1 completato da un pannello rettangolare con il simbolo «Stop» e con un
-numero indicante la distanza del segnale B 2a . Questa regola contraddice le disposizioni dell’articolo 10 della Convenzione.
-Germania
-1.
-
-Riserve
-
-1.1 Riserva riguardante il paragrafo 6 dell’articolo 10
-Il paragrafo 6 dell’articolo 10 è applicato nella Repubblica federale di Germania con
-riserva delle disposizioni del paragrafo 9 dell’annesso all’Accordo europeo del 1°
-maggio 197177 completante detta Convenzione.
-1.2 Riserva riguardante il paragrafo 7 dell’articolo 23
 
 77
 
-104
+102
 
-RS 0.741.201
-
-Segnaletica stradale – Conv.
+Stato della pubblicazione RU 2009 611.
 
 0.741.20
 
-La Repubblica federale di Germania non si considera vincolata dal paragrafo 7
-dell’articolo 23.
-1.3 Riserva riguardante l’allegato 1 sezione C sottosezione II n. 1: Divieto e restrizione d’accesso
-La Repubblica federale di Germania non si considera vincolata dal concetto del
-segnale C, 3g «Divieto di accesso a tutti i veicoli a motore che trainano un rimorchio».
-1.4 Riserva riguardante l’allegato 1 sezione D sottosezione II n. 10: Direzione
-obbligatoria per i veicoli che trasportano merci pericolose
-La Repubblica federale di Germania non si considera vincolata dal concetto dei
-segnali D, 10a, D, 10b, D, 10c.
-1.5 Riserva riguardante l’allegato 1 sezione E sottosezione II n. 13: Segnali che
-indicano una fermata di autobus o di tram
-La Repubblica federale di Germania non si considera vincolata dal concetto dei
-segnali E 15 «Fermata di autobus» e E, 16 «Fermata di tram».
-1.6 Riserva riguardante l’allegato 1 sezione E sottosezione II n. 8: Segnali di validità per zona
-La Repubblica federale di Germania si riserva il diritto di impiegare un pannello
-quadrato per rappresentare i segnali che hanno validità per zona.
-1.7 Riserva riguardante l’allegato 1 sezione G sottosezione I n. 1: Caratteristiche
-generali e simboli
-La Repubblica federale di Germania si riserva il diritto di impiegare una forma
-rettangolare per i segnali di indicazione, in particolare per i segnali che indicano il
-numero e il senso delle corsie della circolazione.
-1.8 Riserva riguardante l’allegato 1 sezione G sottosezione V n. 7: Segnale che
-indica un itinerario consigliato per i pesi lordi
-La Repubblica federale di Germania non si considera vincolata dal concetto del
-segnale G, 18 «Itinerario consigliato per pesi lordi».
-1.9 Riserva riguardante l’allegato 1 sezione H n. 7:
-La Repubblica federale di Germania si riserva il diritto di indicare un tratto di strada
-dove la carreggiata è scivolosa impiegando anche un pannello generale (segnale B, 1
-con il simbolo del pannello aggiuntivo H, 9).
-2. Dichiarazioni:
-Ad articolo 9 paragrafo 1 e articolo 10 paragrafo 3:
-Conformemente al paragrafo 1 dell’articolo 9 e al paragrafo 3 dell’articolo 10 della
-Convenzione come anche ai paragrafi 8 e 9 dell’annesso dell’Accordo europeo del
-1° maggio 1971 completante la Convenzione sulla segnaletica stradale dell’8 novembre 1968, la Repubblica federale di Germania notifica di aver scelto:
-a)
+Segnaletica stradale. Conv.
 
-Aa come modello dei segnali di pericolo,
+Stati parte
 
-b)
+Modello di segnale di pericolo
 
-B, 2a come modello del segnale «Stop».
-105
+Modello di segnale di fermata
 
-0.741.20
+Ucraina
+Ungheria
+Uzbekistan
 
-Circolazione stradale
+Aa
+Aa
+Aa
 
-Grecia
-Il Governo greco non intende assimilare i ciclomotori ai motocicli.
-India
-Valgono la stessa riserva e la stessa dichiarazione espresse da Cuba.
-Lituania
-Vale la stessa riserva espressa dal Belarus.
-Lussemburgo
-Articolo 10 paragrafo 6
-La presegnalazione del segnale B 2a avrà luogo mediante il segnale B 1 completato
-da un pannello rettangolare con la parola «Stop» e con un numero indicante la distanza del segnale B 2a .
-Articolo 23 paragrafo 7
-Si utilizzeranno frecce rosse o gialle su sfondo circolare nero.
-Marocco
-Valgono la stessa riserva e la stessa dichiarazione espresse da Cuba.
-Norvegia
-La Norvegia ha dichiarato che, per il momento, la Convenzione non si applica ai
-territori di Svalbard e di Jan Mayen.
-La Norvegia non è vincolata dalle disposizioni dell’articolo 10 paragrafo 6;
-dell’allegato 4 sezione A paragrafo 2 lettera a punti iii e v, nonché dell’allegato 5
-sezione F paragrafi 4 e 5.
-Polonia
-Vale la stessa riserva espressa dal Belarus.
-Romania
-Vale la stessa riserva espressa dal Belarus.
-Russia
-Vale la stessa riserva espressa dal Belarus.
-Seychelles
-Conformemente all’articolo 46 paragrafo 2 della presente Convenzione, il Governo
-della Repubblica delle Seychelles dichiara che assimila i ciclomotori ai motocicli.
+B 2a
+B 2a
+B 2a
 
-106
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
-Svezia
-1. Invece dell’articolo 10 paragrafo 6 della Convenzione, la Svezia applicherà le
-disposizioni del paragrafo 9 dell’allegato all’Accordo europeo completante la Convenzione sulla segnaletica stradale78.
-2. Per quanto concerne l’allegato 5 sezione F paragrafo 4 della Convenzione, i
-segnali E 15 -- E 18 presentano lo sfondo verde.
-3. Per quanto concerne l’articolo 44 della Convenzione, la Svezia si oppone
-all’arbitrato per controversie delle quali è parte.
+Riserve e dichiarazioni
 Svizzera
 Ad articolo 13bis paragrafo 2 e allegato 1 sezione E sottosezione II paragrafo 7
 La Svizzera non si considera vincolata né dall’articolo 13bis paragrafo 2 né
@@ -4476,23 +4366,11 @@ km/h.
 Ad articolo 10 paragrafo 6 2° periodo
 La Svizzera si riserva il diritto di prevedere, nell’ambito della legislazione nazionale,
 che il preavviso del segnale B, 2 è fatto con l’ausilio del medesimo segnale completato da un pannello aggiuntivo H, 1 descritto nell’allegato 1 sezione H.
-Ucraina
-Vale la stessa riserva espressa dal Belarus.
-Ungheria
-L’Ungheria non si considera vincolata dalla disposizione dell’articolo 10 paragrafo 6
-della Convenzione relativa ai pannelli di presegnalazione annuncianti il segnale B 2
-secondo il tenore previsto nell’Accordo europeo completante la presente Convenzione79.
 
-78
-79
-
-RS 0.741.201
-RS 0.741.201
-
-107
+103
 
 0.741.20
 
-108
+104
 
 Circolazione stradale

@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Convention du 8 novembre 1968 sur la signalisation routière (avec annexes)"
 lang: "fr"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20060328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20060328-fr-pdf-a.pdf"
+version: "2008-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20081124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20081124-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19782
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entrée en vigueur pour la Suisse le 11 décembre
 
-(Etat le 28 mars 2006)
+(Etat le 24 novembre 2008)
 
 Les Parties contractantes,
 Reconnaissant que l’uniformité internationale des signaux et symboles routiers et
@@ -765,7 +765,6 @@ elles donnent aussi certaines prescriptions pour leur emploi.37
 seront, dans les pays qui n’utilisent pas l’alphabet latin,38 donnés dans la langue
 nationale et dans une translitération en caractères latins qui reproduira autant que
 possible la prononciation dans la langue nationale.
-
 34
 35
 36
@@ -884,7 +883,6 @@ Feux non clignotants:
 i) Le feu vert signifie autorisation de passer; toutefois, un feu vert destiné
 à régler la circulation à une intersection ne donne pas aux conducteurs
 l’autorisation de passer si, dans la direction qu’ils vont emprunter,
-l’encombrement de la circulation est tel que, s’ils s’engageaient dans
 
 Abrogé (RO 1997 1321).
 Nouvelle teneur selon les Amendements entrés en vigueur le 30 nov. 1995
@@ -896,6 +894,7 @@ Signalisation routière – conv.
 
 0.741.20
 
+l’encombrement de la circulation est tel que, s’ils s’engageaient dans
 l’intersection, ils ne pourraient vraisemblablement pas l’avoir dégagée
 lors du changement de phase;
 ii) Le feu rouge signifie interdiction de passer; les véhicules ne doivent pas
@@ -1203,22 +1202,16 @@ ces inscriptions, ces symboles et ces flèches sont vus par les conducteurs.
 comme de nuit.
 Il est recommandé que ces marques, notamment dans les zones où l’éclairage est
 insuffisant, soient rétroréfléchissantes.56
-Art. 29bis 57
-1. Lorsque des marques routières permanentes doivent être modifiées pour une
-période déterminée, notamment en raison de chantiers ou de déviations, il y a lieu
 
 54
 55
 56
-57
 
 Nouvelle teneur selon les Amendements entrés en vigueur le 30 nov. 1995
 (RO 1997 1321).
 Nouvelle teneur selon les Amendements entrés en vigueur le 28 mars 2006
 (RO 2007 3705).
 Nouvelle teneur selon la let. A des Amendements entrés en vigueur le 28 mars 2006
-(RO 2007 3705).
-Introduit par la let. A des Amendements entrés en vigueur le 28 mars 2006
 (RO 2007 3705).
 
 23
@@ -1227,6 +1220,9 @@ Introduit par la let. A des Amendements entrés en vigueur le 28 mars 2006
 
 Circulation routière
 
+Art. 29bis 57
+1. Lorsque des marques routières permanentes doivent être modifiées pour une
+période déterminée, notamment en raison de chantiers ou de déviations, il y a lieu
 d’apposer des marques temporaires de couleur différente de celles utilisées pour les
 marques permanentes.
 2. Les marques temporaires prévalent sur les marques permanentes et les usagers de
@@ -1252,6 +1248,12 @@ pour signaler les limites des chantiers sur la chaussée, des barrières, interm
 ou continues, peintes en bandes alternées blanches et rouges, jaunes et rouges, noires
 et blanches ou noires et jaunes, et, en outre, de nuit si les barrières ne sont pas réflectorisées, des feux et des dispositifs réfléchissants. Les dispositifs réfléchissants et
 les feux fixes seront de couleur rouge ou jaune foncé et les feux clignotants de couleur jaune foncé. Toutefois:
+
+57
+58
+
+24
+
 a)
 
 Pourront être blancs, les feux et les dispositifs qui sont visibles seulement
@@ -1263,23 +1265,21 @@ b)
 Pourront être blancs ou jaune clair, les feux et les dispositifs qui signalent les
 limites d’un chantier séparant les deux sens de la circulation.
 
-Art. 32
-
-Marquage lumineux ou réfléchissant
-
-Toute Partie contractante adoptera pour l’ensemble de son territoire la même couleur
-ou le même système de couleurs pour les feux ou les dispositifs réfléchissants utilisés pour signaler le bord de la chaussée.
-
-58
-
-24
-
+Introduit par la let. A des Amendements entrés en vigueur le 28 mars 2006
+(RO 2007 3705).
 Nouvelle teneur selon les Amendements entrés en vigueur le 30 nov. 1995
 (RO 1997 1321).
 
 Signalisation routière – conv.
 
+Art. 32
+
 0.741.20
+
+Marquage lumineux ou réfléchissant
+
+Toute Partie contractante adoptera pour l’ensemble de son territoire la même couleur
+ou le même système de couleurs pour les feux ou les dispositifs réfléchissants utilisés pour signaler le bord de la chaussée.
 
 Passages à niveau
 Art. 33
@@ -1316,16 +1316,16 @@ en travers de la route signifie qu’aucun usager de la route n’a le droit de 
 l’aplomb de la barrière ou demi-barrière la plus proche; le mouvement des barrières
 pour se placer en travers de la route et le mouvement des demi-barrières ont la même
 signification.
-2. La présentation du ou des feux rouges mentionnés à l’alinéa a du paragraphe 1 de
-l’article 33 de la présente Convention, ou la mise en action du signal sonore mentionné audit paragraphe 1, signifie également qu’aucun usager de la route n’a le droit
-de franchir la ligne d’arrêt ou, s’il n’y a pas de ligne d’arrêt, l’aplomb du signal. La
-présentation du feu jaune du système tricolore mentionné à l’alinéa a, i) du paragraphe 1 de l’article 33 signifie qu’aucun usager de la route n’a le droit de franchir la
 25
 
 0.741.20
 
 Circulation routière
 
+2. La présentation du ou des feux rouges mentionnés à l’alinéa a du paragraphe 1 de
+l’article 33 de la présente Convention, ou la mise en action du signal sonore mentionné audit paragraphe 1, signifie également qu’aucun usager de la route n’a le droit
+de franchir la ligne d’arrêt ou, s’il n’y a pas de ligne d’arrêt, l’aplomb du signal. La
+présentation du feu jaune du système tricolore mentionné à l’alinéa a, i) du paragraphe 1 de l’article 33 signifie qu’aucun usager de la route n’a le droit de franchir la
 ligne d’arrêt ou, s’il n’y a pas de ligne d’arrêt, l’aplomb du signal, sauf pour les
 véhicules qui s’en trouveraient si près lorsque le feu jaune s’allume qu’ils ne pourraient plus s’arrêter dans des conditions de sécurité suffisantes avant l’aplomb de ce
 signal.
@@ -1352,6 +1352,7 @@ très faible ou de chemins pour piétons.
 Art. 36
 1. En raison du danger particulier des passages à niveau, les Parties contractantes
 s’engagent:
+a)
 
 59
 60
@@ -1359,22 +1360,10 @@ s’engagent:
 
 26
 
-a)
-
 A placer avant tout passage à niveau un des signaux d’avertissement de danger portant un des symboles A 25, A, 26 ou A, 27; toutefois, un signal pourra ne pas être placé:61
 i) Dans les cas spéciaux qui peuvent se présenter dans les agglomérations;
 ii) Sur les chemins de terre et les sentiers où la circulation de véhicules à
 moteur est exceptionnelle;
-
-b)
-
-A faire équiper tout passage à niveau de barrières ou de demi-barrières ou
-d’une signalisation de l’approche des trains, sauf si les usagers de la route
-peuvent voir la voie ferrée de part et d’autre dudit passage, de telle sorte que,
-compte tenu notamment de la vitesse maximale des trains, un conducteur de
-véhicule routier approchant de la voie ferrée, d’un côté ou de l’autre, ait le
-temps de s’arrêter avant de s’engager sur le passage à niveau si le train est en
-vue et de telle sorte aussi que les usagers de la route qui se trouveraient déjà
 
 Nouvelle teneur selon les Amendements entrés en vigueur le 30 nov. 1995
 (RO 1997 1321).
@@ -1386,11 +1375,21 @@ Signalisation routière – conv.
 
 0.741.20
 
+b)
+
+A faire équiper tout passage à niveau de barrières ou de demi-barrières ou
+d’une signalisation de l’approche des trains, sauf si les usagers de la route
+peuvent voir la voie ferrée de part et d’autre dudit passage, de telle sorte que,
+compte tenu notamment de la vitesse maximale des trains, un conducteur de
+véhicule routier approchant de la voie ferrée, d’un côté ou de l’autre, ait le
+temps de s’arrêter avant de s’engager sur le passage à niveau si le train est en
+vue et de telle sorte aussi que les usagers de la route qui se trouveraient déjà
 engagés sur le passage au moment où le train apparaît aient le temps
 d’achever la traversée; toutefois, les Parties contractantes pourront déroger
 aux dispositions du présent alinéa aux passages à niveau où la vitesse des
 trains est relativement lente ou bien où la circulation routière de véhicules à
 moteur est faible;
+
 c)
 
 A faire équiper d’une des signalisations de l’approche des trains visées au
@@ -1425,15 +1424,6 @@ Dispositions finales
 Art. 37
 1. La présente Convention sera ouverte au Siège de l’Organisation des Nations
 Unies à New York jusqu’au 31 décembre 1969 à la signature de tous les Etats Membres de l’Organisation des Nations Unies ou membres de l’une de ses institutions
-spécialisées ou de l’Agence internationale de l’énergie atomique ou Parties au Statut
-de la Cour internationale de Justice62, et de tout autre Etat invité par l’Assemblée
-générale de l’Organisation des Nations Unies à devenir Partie à la Convention.
-2. La présente Convention est sujette à ratification. Les instruments de ratification
-seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
-
-62
-
-RS 0.193.501
 
 27
 
@@ -1441,6 +1431,11 @@ RS 0.193.501
 
 Circulation routière
 
+spécialisées ou de l’Agence internationale de l’énergie atomique ou Parties au Statut
+de la Cour internationale de Justice62, et de tout autre Etat invité par l’Assemblée
+générale de l’Organisation des Nations Unies à devenir Partie à la Convention.
+2. La présente Convention est sujette à ratification. Les instruments de ratification
+seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 3. La présente Convention restera ouverte à l’adhésion de tout Etat visé au paragraphe 1 du présent article. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
 Art. 38
 1. Tout Etat pourra, au moment où il signera la présente Convention ou y adhérera,
@@ -1461,6 +1456,17 @@ Art. 39
 quinzième instrument de ratification ou d’adhésion.
 2. Pour chaque Etat qui ratifiera la présente Convention ou y adhérera après le dépôt
 du quinzième instrument de ratification ou d’adhésion, la Convention entrera en vigueur douze mois après la date du dépôt, par cet Etat, de son instrument de ratification ou d’adhésion.
+
+62
+
+28
+
+RS 0.193.501
+
+Signalisation routière – conv.
+
+0.741.20
+
 Art. 40
 A son entrée en vigueur, la présente Convention abrogera et remplacera dans les relations entre les Parties contractantes la Convention sur l’unification de la signalisation routière ouverte à la signature à Genève le 30 mars 193163, ou le Protocole
 relatif à la signalisation routière ouvert à la signature à Genève le 19 septembre
@@ -1468,16 +1474,6 @@ relatif à la signalisation routière ouvert à la signature à Genève le 19 se
 Art. 41
 1. Après une période d’un an à dater de l’entrée en vigueur de la présente Convention, toute Partie contractante pourra proposer un ou plusieurs amendements à la
 Convention. Le texte de toute proposition d’amendement, accompagné d’un exposé
-63
-
-28
-
-RS 0.741.21
-
-Signalisation routière – conv.
-
-0.741.20
-
 des motifs, sera adressé au Secrétaire général qui le communiquera à toutes les Parties contractantes. Les Parties contractantes auront la possibilité de lui faire savoir,
 dans le délai de douze mois suivant la date de cette communication: a) si elles acceptent l’amendement, ou b) si elles le rejettent, ou c) si elles désirent qu’une conférence soit convoquée pour l’examiner. Le Secrétaire général transmettra également
 le texte de l’amendement proposé à tous les autres Etats visés au paragraphe 1 de
@@ -1505,6 +1501,16 @@ L’amendement entrera en vigueur pour les Parties contractantes qui auront
 notifié leur acceptation six mois après que le Secrétaire général aura reçu
 leur notification.
 
+63
+
+RS 0.741.21
+
+29
+
+0.741.20
+
+Circulation routière
+
 3. Si un amendement proposé n’a pas été accepté conformément au paragraphe 2 du
 présent article et si, dans le délai de douze mois spécifié au paragraphe 1 du présent
 article, moins de la moitié du nombre total des Parties contractantes informent le
@@ -1520,13 +1526,6 @@ de l’article 37 de la présente Convention. Il demandera à tous les Etats inv
 conférence de lui présenter, au plus tard six mois avant sa date d’ouverture, toutes
 propositions qu’ils souhaiteraient voir examiner également par ladite conférence en
 plus de l’amendement proposé, et il communiquera ces propositions, trois mois au
-
-29
-
-0.741.20
-
-Circulation routière
-
 moins avant la date d’ouverture de la conférence, à tous les Etats invités à la conférence.
 5. a) Tout amendement à la présente Convention sera réputé accepté s’il a été
 adopté à la majorité des deux tiers des Etats représentés à la conférence, à
@@ -1549,6 +1548,13 @@ Art. 42
 Toute Partie contractante pourra dénoncer la présente Convention par notification
 écrite adressée au Secrétaire général. La dénonciation prendra effet un an après la
 date à laquelle le Secrétaire général en aura reçu notification.
+
+30
+
+Signalisation routière – conv.
+
+0.741.20
+
 Art. 43
 La présente Convention cessera d’être en vigueur si le nombre des Parties contractantes est inférieur à cinq pendant une période quelconque de douze mois consécutifs.
 Art. 44
@@ -1559,13 +1565,6 @@ pour être tranché par elle.
 Art. 45
 Aucune disposition de la présente Convention ne sera interprétée comme interdisant
 à une Partie contractante de prendre les mesures compatibles avec les dispositions de
-
-30
-
-Signalisation routière – conv.
-
-0.741.20
-
 la Charte des Nations Unies64 et limitées aux exigences de la situation qu’elle estime
 nécessaires pour sa sécurité extérieure ou intérieure.
 Art. 46
@@ -1594,6 +1593,16 @@ Convention (article 1 l).
 A tout moment, tout Etat pourra ultérieurement, par notification adressée au
 Secrétaire général, retirer sa déclaration.
 
+64
+
+RS 0.120
+
+31
+
+0.741.20
+
+Circulation routière
+
 3. Les déclarations prévues au paragraphe 2 du présent article prendront effet six
 mois après la date à laquelle le Secrétaire général en aura reçu notification ou à la
 date d’entrée en vigueur de la Convention pour l’Etat qui fait la déclaration, si cette
@@ -1606,17 +1615,6 @@ ratification ou d’adhésion, qu’elles soient confirmées dans ledit instrume
 vertu des paragraphes 1 et 4 du présent article pourra, à tout moment, la retirer par
 notification adressée au Secrétaire général.
 6. Toute réserve faite conformément au paragraphe 4 du présent article
-
-64
-
-RS 0.120
-
-31
-
-0.741.20
-
-Circulation routière
-
 a)
 
 Modifie, pour la Partie contractante qui a formulé ladite réserve, les dispositions de la Convention sur lesquelles porte la réserve dans les limites de
@@ -1661,15 +1659,23 @@ L’original de la présente Convention fait en un seul exemplaire, en langues a
 chinoise, espagnole, française et russe, les cinq textes faisant également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en
 transmettra des copies certifiées conformes à tous les Etats visés au paragraphe 1 de
 l’article 37 de la présente Convention.
-En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
-Fait à Vienne ce huitième jour de novembre mil neuf cent soixante-huit.
-(Suivent les signatures)
 
 32
 
 Signalisation routière – conv.
 
 0.741.20
+
+En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
+Fait à Vienne ce huitième jour de novembre mil neuf cent soixante-huit.
+(Suivent les signatures)
+
+33
+
+0.741.20
+
+Circulation routière
+
 Annexe 165
 
 Signaux routiers
@@ -1719,15 +1725,15 @@ sa base s’étend sur toute la largeur de ce panneau. Dans les symboles A, 2a e
 le chiffre indique la pente en pourcentage; cette indication peut être remplacée par
 65
 
+34
+
 Nouvelle teneur selon les Amendements entrés en vigueur le 30 nov. 1995
 (RO 1997 1321). Cette annexe remplace les annexes 1 à 7. Mise à jour par la
 let. B des Amendements entrés en vigueur le 28 mars 2006 (RO 2007 3705).
 
-33
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 celle d’un rapport (1:10). Toutefois, les Parties contractantes pourront, au lieu du
 symbole A, 2a ou A, 2b, mais en tenant compte, autant qu’il leur sera possible, des
@@ -1768,11 +1774,11 @@ a) Pour annoncer une section de route où les accotements sont particulièrement
 dangereux, c’est le symbole A, 8 qui est utilisé.
 b) Le symbole peut être inversé.
 
-34
-
-Signalisation routière – conv.
+35
 
 0.741.20
+
+Circulation routière
 
 9. Chaussée glissante
 Pour annoncer une section de route où la chaussée risque d’être particulièrement
@@ -1810,11 +1816,11 @@ b) Le symbole peut être inversé.
 Pour annoncer une section de route où des travaux sont en cours, il sera employé le
 symbole A, 16.
 
-35
+36
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 17. Signalisation lumineuse
 a) S’il est jugé indispensable d’annoncer un passage où la circulation est réglée par
@@ -1849,11 +1855,11 @@ c) Toutefois, au lieu d’employer le signal Aa avec ces symboles, il pourra êt
 21. Intersection à sens giratoire
 Pour annoncer une intersection à sens giratoire, il sera employé le symbole A, 22.
 
-36
-
-Signalisation routière – conv.
+37
 
 0.741.20
+
+Circulation routière
 
 22. Intersection où la circulation est réglée par une signalisation lumineuse
 Dans le cas où la circulation est réglée à l’intersection par une signalisation lumineuse, il pourra être placé, en supplément ou en remplacement des signaux décrits
@@ -1887,11 +1893,11 @@ noire; le modèle A, 28c est à fond blanc ou jaune et bordure noire; l’inscri
 modèle A, 28c est en lettres noires. Le modèle A, 28b n’est à employer que si la ligne
 a au moins deux voies ferrées; dans le modèle A, 28c le panneau additionnel n’est
 
-37
+38
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 placé que si la ligne comporte au moins deux voies ferrées et il indique alors le
 nombre de voies.
@@ -1920,11 +1926,11 @@ c) Le signal A, 32 peut être employé notamment pour annoncer les traversées d
 voies ferrées où à la fois la circulation ferroviaire est très lente et la circulation routière est réglée par un convoyeur de véhicules ferroviaires faisant avec le bras les
 signaux nécessaires.
 
-38
-
-Signalisation routière – conv.
+39
 
 0.741.20
+
+Circulation routière
 
 Section B
 Signaux de priorité
@@ -1968,11 +1974,11 @@ Le signal «Fin de priorité» est le signal B, 4. Il est constitué par le sign
 et supérieur droit, ou une série de traits noirs ou gris parallèles formant une bande du
 type sus-indiqué.
 
-39
+40
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 5. Signal indiquant la priorité à la circulation venant en sens inverse
 a) Si, à un passage étroit où le croisement est difficile ou impossible, la circulation
@@ -2009,11 +2015,11 @@ a) Pour notifier l’interdiction d’accès à tout véhicule, il sera employé
 b) Pour notifier que toute circulation de véhicules est interdite dans les deux sens, il
 sera employé le signal C, 2 «Circulation interdite dans les deux sens».
 
-40
-
-Signalisation routière – conv.
+41
 
 0.741.20
+
+Circulation routière
 
 c) Pour notifier l’interdiction d’accès à une certaine catégorie de véhicules ou d’usagers seulement, il sera employé un signal portant comme symbole la silhouette des
 véhicules ou usagers dont la circulation est interdite. Les signaux C, 3a, C, 3b, C, 3c,
@@ -2033,6 +2039,7 @@ C, 3h
 C, 3i
 C, 3j
 C, 3k
+42
 
 «Accès interdit à tous véhicules à moteur, à l’exception des motocycles à
 deux roues sans side-car»
@@ -2061,13 +2068,12 @@ s’applique que pour le transport des marchandises dangereuses déterminées pa
 «Accès interdit aux piétons»
 «Accès interdit aux véhicules à traction animale»
 «Accès interdit aux charrettes à bras»
-41
 
-0.741.20
+Signalisation routière – conv.
 
 C, 3l
 
-Circulation routière
+0.741.20
 
 «Accès interdit aux véhicules agricoles à moteur»
 
@@ -2103,11 +2109,11 @@ a) Pour notifier qu’en supplément des prescriptions générales imposées pou
 autres que les cyclomoteurs à deux roues et les motocycles à deux roues sans sidecar circulant sur route, il sera employé le signal C, 13a «Interdiction de dépasser».
 Il existe deux modèles de ce signal: C, 13aa et C, 13ab.
 
-42
-
-Signalisation routière – conv.
+43
 
 0.741.20
+
+Circulation routière
 
 b) Pour notifier que le dépassement n’est interdit qu’aux véhicules affectés au
 transport de marchandises dont la masse maximale autorisée dépasse 3,5 tonnes, il
@@ -2145,11 +2151,11 @@ b) Ce même signal peut être employé pour indiquer d’autres interdictions de
 sans s’arrêter; en ce cas, le mot «Douane» est remplacé par une autre inscription très
 courte indiquant le motif de l’arrêt.
 
-43
+44
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 8. Fin d’interdiction ou de restriction
 a) Pour indiquer le point où toutes les interdictions notifiées par des signaux d’interdiction pour des véhicules en mouvement cessent d’être valables, il sera employé
@@ -2197,13 +2203,11 @@ route, il est employé, au lieu du signal C, 18, les signaux C, 20a et C, 20b
 ii)
 
 L’interdiction de stationner s’applique du côté du signal C, 20a, les jours impairs et, du côté du signal C, 20b, les jours pairs, l’heure du changement de
-côté étant fixée par la législation nationale, sans nécessairement l’être à mi-
-
-44
-
-Signalisation routière – conv.
+côté étant fixée par la législation nationale, sans nécessairement l’être à mi45
 
 0.741.20
+
+Circulation routière
 
 nuit. La législation nationale peut aussi fixer une périodicité non quotidienne
 de l’alternance du stationnement; les chiffres I et II sont alors remplacés sur
@@ -2249,11 +2253,11 @@ Un panneau additionnel du modèle H, 3.
 vi) Aux emplacements munis de parcomètres, la présence de ceux-ci notifie que
 le stationnement est payant et que sa durée est limitée à celle du fonctionnement de la minuterie.
 
-45
+46
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 Section D
 Signaux d’obligation
@@ -2290,11 +2294,11 @@ piste si celle-ci longe une chaussée, un chemin pour piétons ou un chemin pour
 sont aussi tenus, dans les mêmes conditions, d’utiliser la piste cyclable, si la législation nationale le prévoit ou si cela est imposé par un panneau additionnel comportant
 une inscription ou le symbole du signal C, 3d.
 
-46
-
-Signalisation routière – conv.
+47
 
 0.741.20
+
+Circulation routière
 
 5. Chemin obligatoire pour piétons
 Le signal D, 5 «Chemin obligatoire pour piétons» notifie aux piétons que le chemin
@@ -2331,11 +2335,11 @@ voie à l’entrée de laquelle il est placé.
 b) Lorsque les symboles sont juxtaposés et séparés par un trait médian vertical, chaque symbole comporte, pour l’usager auquel il se rapporte, l’obligation d’emprunter
 le côté de la voie réservée à sa catégorie et pour les autres usagers l’interdiction d’y
 
-47
+48
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 circuler; les deux parties de la voie seront nettement séparées par des moyens matériels ou des marquages.
 c) Lorsque les symboles sont superposés, le signal notifie aux catégories d’usagers
@@ -2377,11 +2381,11 @@ de la voie réservée aux autobus conformément au paragraphe 2 de l’article 2
 3. Signal «Sens unique»
 a) Deux signaux différents «Sens unique» peuvent être placés lorsqu’il est jugé nécessaire d’indiquer qu’une route ou une chaussée est à sens unique:
 
-48
-
-Signalisation routière – conv.
+49
 
 0.741.20
+
+Circulation routière
 
 i)
 
@@ -2424,11 +2428,11 @@ a) Le signal indiquant l’entrée d’une agglomération porte le nom de l’ag
 ou le symbole représentant la silhouette d’une agglomération ou les deux à la fois.
 Les signaux E, 7a, E, 7b, E, 7c et E, 7d sont des exemples de signaux indiquant l’entrée d’une agglomération.
 b) Le signal indiquant la fin d’une agglomération est identique sauf qu’il est traversé par une barre oblique de couleur rouge ou constitué de lignes parallèles de
-49
+50
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 couleur rouge allant du coin supérieur droit au coin inférieur gauche. Les signaux E,
 8a, E, 8b, E, 8c et E, 8d sont des exemples de signaux indiquant la fin d’une agglomération.
@@ -2474,11 +2478,11 @@ Les signaux E, 10a, E, 10b, E, 10c et E, 10d sont des exemples de signaux indiqu
 s’applique à toutes les routes (validité zonale):
 E, 10a – Fin de zone où le stationnement est interdit;
 
-50
-
-Signalisation routière – conv.
+51
 
 0.741.20
+
+Circulation routière
 
 E, 10b – Fin de zone où le stationnement est interdit à certaines périodes;
 E, 10c – Fin de zone de parcage;
@@ -2518,11 +2522,11 @@ b) La direction de l’emplacement du parcage ou les catégories de véhicules a
 ou sur une plaque additionnelle placée sous le signal. De telles inscriptions peuvent
 également limiter la durée du parcage autorisé ou préciser qu’un transport en commun est accessible à partir du parc de stationnement à l’aide d’un signe «+» suivi de
 
-51
+52
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 l’indication du moyen de transport spécifié, soit à l’aide d’une mention littérale, soit
 à l’aide d’un symbole.
@@ -2531,7 +2535,7 @@ stationnement plus particulièrement destiné aux véhicules dont les conducteur
 13. Signaux annonçant un arrêt d’autobus ou de tramway
 E, 15 «Arrêt d’autobus» et E, 16 «Arrêt de tramway»
 14. Signaux annonçant une place d’arrêt en cas d’urgence ou de danger
-Le signal E, 17 «Place d'arret en cas d'urgence» indique un emplacement qui ne doit
+Le signal E, 17 «Place d’arret en cas d’urgence» indique un emplacement qui ne doit
 être utilisé par les conducteurs pour s’arrêter ou stationner qu’en cas d’urgence ou de
 danger. Si cette place d’arrêt est équipée d’un téléphone d’urgence et/ou d’un extincteur, le signal porte les symboles F, 14 et/ou F, 15 soit dans sa partie inférieure soit
 sur un panneau rectangulaire placé en dessous du signal. Ce signal comporte deux
@@ -2562,7 +2566,6 @@ F,
 F,
 F,
 F,
-52
 
 2
 3
@@ -2579,9 +2582,9 @@ F,
 «Restaurant»
 «Débit de boissons ou cafétéria»
 «Emplacement aménagé pour pique-nique»
+53
 
-Signalisation routière – conv.
-
+0.741.20
 F, 9
 F, 10
 F, 11
@@ -2590,14 +2593,14 @@ F, 13
 F, 14
 F, 15
 
-0.741.20
+Circulation routière
 
 «Emplacement aménagé comme point de départ d’excursions à pied»
 «Terrain de camping»
 «Terrain de caravaning»
 «Terrain de camping et caravaning»
 «Auberge de jeunesse»
-«Telephone d'urgence»
+«Telephone d’urgence»
 «Extincteur»
 
 Section G
@@ -2626,11 +2629,11 @@ b) Exemple de signal de présignalisation pour l’itinéraire à suivre pour al
 Note – Il est possible d’ajouter sur les signaux de présignalisation G, 1 la reproduction d’autres signaux informant les usagers de la route des particularités du parcours
 ou du mode de circulation (par exemple signaux A, 2, A, 5, C, 3e, C, 6, E, 5a, F, 2).
 
-53
+54
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 III. Signaux de direction
 1. Exemples de signaux indiquant la direction d’une localité: G, 4a, G, 4b, G, 4c et
@@ -2666,11 +2669,11 @@ du pays, accompagné si possible de l’emblème national, figure au haut du sig
 signal indique les limites de vitesse générales en vigueur dans le pays, dans l’ordre
 suivant: 1) dans les agglomérations; 2) hors des agglomérations; 3) sur les autorou-
 
-54
-
-Signalisation routière – conv.
+55
 
 0.741.20
+
+Circulation routière
 
 tes. Le cas échéant, le symbole du signal E, 6a «Route pour automobiles» peut être
 utilisé pour indiquer la limite de vitesse générale sur les routes pour automobiles.
@@ -2710,11 +2713,11 @@ dans une descente raide. Ce signal, muni d’un panneau précisant la distance �
 de la voie de détresse. Suivant la longueur de la descente, le signal doit être répété au
 besoin, là encore avec un panneau indiquant la distance.
 
-55
+56
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 Le symbole peut varier selon l’emplacement de la voie de détresse par rapport à la
 route en question.
@@ -2760,11 +2763,11 @@ Les panneaux additionnels sont placés sous les signaux. Toutefois, pour les
 signaux d’avertissement de danger du modèle Ab, les indications prévues
 pour les panneaux additionnels peuvent être portées sur la partie basse du signal.
 
-56
-
-Signalisation routière – conv.
+57
 
 0.741.20
+
+Circulation routière
 
 3. Les panneaux additionnels H, 3 et H, 4 relatifs aux interdictions ou aux restrictions de stationnement sont les modèles H, 3a, H, 3b et H, 3c et H, 4a, H, 4b et H, 4c
 respectivement. (Voir le par. 9 c) de la section C de la présente annexe).
@@ -2783,12 +2786,11 @@ des routes sur lesquelles les signaux B, 1 ou B, 2 sont placés.
 de verglas ou de neige, il sera employé le panneau additionnel H, 9.
 Note concernant l’ensemble de l’Annexe 1 – Dans les pays où le sens de la circulation est à gauche, les signaux et/ou les symboles sont inversés.
 
-57
+58
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
-
 Annexe 266
 
 Marques routières
@@ -2824,14 +2826,14 @@ i) En dehors des agglomérations
 
 66
 
-58
-
 Anciennement annexe 8. Mise à jour par les Amendements entrés en vigueur le 30 avril
 1995 (RO 1997 1321).
 
-Signalisation routière – conv.
+59
 
 0.741.20
+
+Circulation routière
 
 8. L’axe de la chaussée devrait être indiqué par une marque longitudinale sur les
 routes à double sens ayant deux voies de circulation. Cette marque est normalement
@@ -2868,16 +2870,16 @@ où la construction automobile le justifie, la hauteur oculaire de 1 m prévue a
 
 67
 
+60
+
 La définition de la distance de visibilité au présent paragraphe est la distance à laquelle un
 objet placé sur la chaussée à 1 m (3 pieds 4 pouces) au-dessus de la surface de la chaussée
 peut être vu par un observateur placé sur la route et dont l’œil est également situé à 1 m
 (3 pieds 4 pouces) au-dessus de la chaussée.
 
-59
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 16. La valeur à adopter pour M varie avec les caractéristiques de la route. Les diagrammes 7a, 7b, 8a, 8b, 8c et 8d montrent, respectivement pour des routes à deux et
 trois voies de circulation, le tracé des lignes à un sommet de côte où la distance de
@@ -2913,8 +2915,6 @@ adoptée.
 
 68
 
-60
-
 Le marquage indiqué dans les diagrammes 7 peut être remplacé entre A et D par une seule
 ligne axiale continue, sans ligne discontinue accolée, et précédée par une ligne axiale discontinue comportant au moins trois traits. Néanmoins, ce tracé simplifié doit être utilisé
 avec précaution et seulement dans des cas exceptionnels puisqu’il empêche sur une certaine distance le conducteur d’effectuer une manœuvre de dépassement alors même qu’il
@@ -2922,9 +2922,11 @@ y a une distance de visibilité adéquate. Il convient d’éviter dans la mesur
 l’emploi des deux méthodes sur le même itinéraire ou sur le même type d’itinéraires dans
 la même région, de crainte d’introduire une certaine confusion.
 
-Signalisation routière – conv.
+61
 
 0.741.20
+
+Circulation routière
 
 23. Lorsqu’il n’est pas nécessaire de marquer les voies de circulation par des lignes
 discontinues sur une section normale de route, la ligne continue devrait être précédée
@@ -2970,14 +2972,14 @@ les intervalles plus réduits entre les traits. En ce qui concerne les voies ré
 principalement aux véhicules des services réguliers de transports en commun, le mot
 69
 
+62
+
 La vitesse d’approche qui intervient dans ce calcul est la vitesse qui n’est pas dépassée par
 85 p. 100 des véhicules ou la vitesse de base si elle est supérieure.
 
-61
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 «Bus» ou la lettre «A» sera peint sur la voie réservée, chaque fois qu’il est nécessaire et notamment au début de la voie et après les intersections. Les diagrammes A,
 58a et A, 58b donnent des exemples de marquage d’une voie réservée aux véhicules
@@ -3010,11 +3012,11 @@ par un triangle dessiné sur la chaussée et dont le diagramme 22 donne un exemp
 La distance entre la base de ce triangle et la marque transversale devrait être comprise entre 2 m (6 pieds 7 pouces) et 25 m (82 pieds 2 pouces). Ce triangle aura une
 base d’au moins 1 m (3 pieds 4 pouces) et une hauteur égale à trois fois sa base.
 
-62
-
-Signalisation routière – conv.
+63
 
 0.741.20
+
+Circulation routière
 
 36. Cette marque transversale peut être complétée par des lignes longitudinales.
 D. Passages pour piétons
@@ -3053,11 +3055,11 @@ circulation, d’avertir ou de guider les usagers de la route. Les mots utilisé
 conducteurs (diagramme 20).
 43. Lorsque les vitesses d’approche sont supérieures à 50 km/h (30 m.p.h.), les lettres devraient avoir une longueur minimale de 2,5 m (8 pieds).
 
-63
+64
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 D. Réglementation de l’arrêt et du stationnement
 44. Les restrictions à l’arrêt et au stationnement peuvent être indiquées par des marques sur la bordure de la chaussée ou au bord de celle-ci. Les limites d’emplacement
@@ -3069,11 +3071,11 @@ i) Marques indiquant les restrictions au stationnement
 ii) Marques sur obstacles
 46. Le diagramme 27 donne un exemple de marque sur un obstacle.
 
-64
+65
 
 0.741.20
 
-Signalisation routière – conv.
+Circulation routière
 
 Annexe 370
 
@@ -3085,6 +3087,8 @@ Aa
 A 1a
 
 70
+
+66
 
 Ab
 
@@ -3122,13 +3126,9 @@ Anciennement annexe 9. Mise à jour par les Amendements entrés en vigueur le 30
 1995 (RO 1997 1321) et par la let. B des Amendements entrés en vigueur le 28 mars 2006
 (RO 2007 3705).
 
-65
-
 0.741.20
 
-66
-
-Circulation routière
+Signalisation routière – conv.
 
 A 7a
 
@@ -3184,11 +3184,15 @@ A 18g
 
 A 19a
 
+67
+
 0.741.20
 
-Signalisation routière – conv.
+Circulation routière
 
 A 19b
+
+68
 
 A 19c
 
@@ -3230,11 +3234,9 @@ A 32
 
 A 29c
 
-67
-
 0.741.20
 
-Circulation routière
+Signalisation routière – conv.
 
 B1
 
@@ -3250,8 +3252,6 @@ B5
 
 B6
 
-68
-
 C 1a
 
 C 1b
@@ -3264,9 +3264,13 @@ C 3b
 
 C 3c
 
+69
+
 0.741.20
 
-Signalisation routière – conv.
+70
+
+Circulation routière
 
 C 3d
 
@@ -3298,13 +3302,9 @@ C7
 
 C8
 
-69
-
 0.741.20
 
-70
-
-Circulation routière
+Signalisation routière – conv.
 
 C9
 
@@ -3336,9 +3336,11 @@ C 17b
 
 C 17c
 
+71
+
 0.741.20
 
-Signalisation routière – conv.
+Circulation routière
 
 C 17d
 
@@ -3356,6 +3358,8 @@ D 1a
 
 D2
 
+72
+
 C 19
 
 D 1a
@@ -3366,11 +3370,9 @@ D3
 
 D4
 
-71
-
 0.741.20
 
-Circulation routière
+Signalisation routière – conv.
 
 D5
 
@@ -3380,25 +3382,25 @@ D8
 
 D 10a
 
+D7
+
 D9
 
 D 10b
 
 D 11a
 
-72
-
-D7
-
 D 10c
 
 D 11b
 
+73
+
 0.741.20
 
-Signalisation routière – conv.
-
 E 1a
+
+Circulation routière
 
 E 1b
 
@@ -3407,6 +3409,8 @@ E 2a
 E3a
 
 E 5a
+
+74
 
 E 1c
 
@@ -3418,13 +3422,13 @@ E4
 
 E 5b
 
-73
-
 0.741.20
 
-Circulation routière
+Signalisation routière – conv.
 
 E 6a
+
+E 6b
 
 E 7a
 
@@ -3440,15 +3444,11 @@ E 8b
 
 E 8c
 
-74
-
-E 6b
-
 E 8d
 
-0.741.20
+75
 
-Signalisation routière – conv.
+0.741.20
 
 E 9a
 
@@ -3468,13 +3468,15 @@ E 10d
 
 E 11a
 
-E 11b
+76
 
-75
+Circulation routière
+
+E 11b
 
 0.741.20
 
-Circulation routière
+Signalisation routière – conv.
 
 E 12a
 
@@ -3492,19 +3494,21 @@ E 14b
 
 E 17a
 
-76
-
 E 14c
 
 E 15
 
+E 16
+
 E 17b
 
-E 16
+77
 
 0.741.20
 
-Signalisation routière – conv.
+78
+
+Circulation routière
 
 F
 
@@ -3538,13 +3542,11 @@ F 12
 
 F 13
 
-77
-
 0.741.20
 
-F 14
+Signalisation routière – conv.
 
-Circulation routière
+F 14
 
 F 15
 
@@ -3565,13 +3567,13 @@ G3
 
 G 4a
 
-78
-
 G 4b
+
+79
 
 0.741.20
 
-Signalisation routière – conv.
+Circulation routière
 
 G 4c
 
@@ -3593,6 +3595,8 @@ G 9b
 
 G 10
 
+80
+
 G 11a
 
 G 11b
@@ -3605,11 +3609,9 @@ G 12b
 
 G 13
 
-79
-
 0.741.20
 
-Circulation routière
+Signalisation routière – conv.
 
 G 14
 
@@ -3631,27 +3633,25 @@ G 23a
 
 G 24a
 
-80
-
 G 22a
-
-G 23b
-
-G 24b
 
 G 22b
 
 G 22c
 
+G 23b
+
+G 24b
+
+81
+
 0.741.20
 
-Signalisation routière – conv.
+Circulation routière
 
 G 24c
 
 H1
-
-H2
 
 H 3a
 
@@ -3677,11 +3677,13 @@ H9
 
 H7
 
-81
+82
+
+H2
+
+Signalisation routière – conv.
 
 0.741.20
-
-Circulation routière
 
 Légende des couleurs
 
@@ -3701,37 +3703,25 @@ Légende des couleurs
 
 = violet
 
-82
-
-Signalisation routière – conv.
-
-0.741.20
-
-Diagrammes de l’annexe 2
-Diagramme 1 a
-
-Diagramme 1 b
-
 83
 
 0.741.20
 
 Circulation routière
 
-Diagramme 2
+Diagrammes de l’annexe 2
+Diagramme 1 a
 
-Diagramme 3
+Diagramme 1 b
 
 84
 
 Signalisation routière – conv.
 
 0.741.20
-Diagramme 4
+Diagramme 2
 
-Diagramme 5
-
-Diagramme 6
+Diagramme 3
 
 85
 
@@ -3739,14 +3729,18 @@ Diagramme 6
 
 Circulation routière
 
-Diagrammes 7a - 8 d
+Diagramme 4
+
+Diagramme 5
+
+Diagramme 6
 
 86
 
 Signalisation routière – conv.
 
 0.741.20
-Diagrammes 9 - 10 b
+Diagrammes 7a - 8 d
 
 87
 
@@ -3754,14 +3748,14 @@ Diagrammes 9 - 10 b
 
 Circulation routière
 
-Diagrammes 11 a - 11 c
+Diagrammes 9 - 10 b
 
 88
 
 Signalisation routière – conv.
 
 0.741.20
-Diagrammes 12 - 15
+Diagrammes 11 a - 11 c
 
 89
 
@@ -3769,14 +3763,14 @@ Diagrammes 12 - 15
 
 Circulation routière
 
-Diagrammes 16 - 18
+Diagrammes 12 - 15
 
 90
 
 Signalisation routière – conv.
 
 0.741.20
-Diagramme 19
+Diagrammes 16 - 18
 
 91
 
@@ -3784,14 +3778,14 @@ Diagramme 19
 
 Circulation routière
 
-Diagramme 20
+Diagramme 19
 
 92
 
 Signalisation routière – conv.
 
 0.741.20
-Diagramme 21
+Diagramme 20
 
 93
 
@@ -3799,14 +3793,14 @@ Diagramme 21
 
 Circulation routière
 
-Diagramme 22
+Diagramme 21
 
 94
 
 Signalisation routière – conv.
 
 0.741.20
-Diagramme 23
+Diagramme 22
 
 95
 
@@ -3814,31 +3808,30 @@ Diagramme 23
 
 Circulation routière
 
-Diagramme 24
+Diagramme 23
 
 96
 
-0.741.20
-
 Signalisation routière – conv.
 
-Diagramme 25
+0.741.20
+Diagramme 24
+
 97
 
 0.741.20
 
 Circulation routière
 
-Diagramme 26
-
-Diagramme 27
-
+Diagramme 25
 98
 
 Signalisation routière – conv.
 
 0.741.20
-Diagramme A 58a
+Diagramme 26
+
+Diagramme 27
 
 99
 
@@ -3846,20 +3839,28 @@ Diagramme A 58a
 
 Circulation routière
 
-Diagramme A 58b
+Diagramme A 58a
 
 100
 
-0.741.20
-
 Signalisation routière – conv.
 
-Champ d’application de la convention le 21 juin 2004
+0.741.20
+Diagramme A 58b
+
+101
+
+0.741.20
+
+Circulation routière
+
+Champ d’application le 24 novembre 200871
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Albanie
 Allemagne*
@@ -3875,33 +3876,30 @@ Côte d’Ivoire*
 Croatie
 Cuba*
 Danemark*
+Emirats arabes unis
 Estonie*
 Finlande*
 France*
-Géorgie*
+Géorgie
 Grèce*
+Guyana
 Hongrie*
 Inde*
 Iran
-Iraq
+Iraq*
 Italie
 Kazakhstan
-Koweït
+Kirghizistan
+Koweït*
 Lettonie*
+Libéria
 Lituanie*
 Luxembourg*
 Macédoine
 Maroc*
-Mongolie*
+Mongolie
+Monténégro
 Norvège*
-Ouzbékistan
-Pakistan
-Philippines
-Pologne*
-République centrafricaine
-République tchèque
-Roumanie*
-Russie*
 
 6 février
 3 août
@@ -3917,33 +3915,34 @@ Russie*
 2 novembre
 30 septembre
 3 novembre
+10 janvier
 24 août
 1er avril
 9 décembre
 15 mai
 18 décembre
+25 septembre
 16 mars
 10 mars
 21 mai
 18 décembre
 7 février
 4 avril
+30 août
 13 mai
 19 octobre
+16 septembre
 20 novembre
 25 novembre
 20 décembre
 29 décembre
 19 décembre
+23 octobre
 1er avril
-17 janvier
-14 janvier
-27 décembre
-23 août
-3 février
-2 juin
-9 décembre
-7 juin
+
+71
+
+102
 
 Entrée en vigueur
 
@@ -3961,33 +3960,30 @@ Entrée en vigueur
 1993 S
 1977 A
 1986
+2007 A
 1992 A
 1985
 1971
 2001 A
 1986 A
+2008 A
 1976
 1980 A
 1976
 1988 A
 1997
 1994 A
+2006 A
 1980 A
 1992 A
+2005 A
 1991 A
 1975
 1999 S
 1982 A
 1997 A
+2006 S
 1985
-1995 A
-1980 A
-1973
-1984
-1988 A
-1993 S
-1980
-1974
 
 6 février
 3 août
@@ -4003,33 +3999,30 @@ Entrée en vigueur
 8 octobre
 30 septembre
 3 novembre
+10 janvier
 24 août
 1er avril
 6 juin
 15 mai
 18 décembre
+25 septembre
 6 juin
 10 mars
 6 juin
 18 décembre
 7 février
 4 avril
+30 août
 13 mai
 19 octobre
+16 septembre
 20 novembre
 6 juin
 17 novembre
 29 décembre
 19 décembre
+3 juin
 1er avril
-17 janvier
-14 janvier
-6 juin
-23 août
-3 février
-1er janvier
-9 décembre
-6 juin
 
 2005
 1979
@@ -4045,48 +4038,57 @@ Entrée en vigueur
 1991
 1978
 1987
+2008
 1993
 1986
 1978
 2002
 1987
+2009
 1978
 1981
 1978
 1989
 1998
 1995
+2007
 1981
 1993
+2006
 1992
 1978
 1991
 1983
 1998
+2006
 1986
-1996
-1981
-1978
-1985
-1989
-1993
-1981
-1978
-101
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.741.20
 
-Circulation routière
+Signalisation routière – conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Ouzbékistan
+Pakistan*
+Pays-Bas* a
+Philippines*
+Pologne
+République centrafricaine
+République tchèque
+Roumanie*
+Russie*
 Saint-Marin
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles*
 Slovaquie
 Suède*
@@ -4096,6 +4098,15 @@ Tunisie*
 Turkménistan*
 Ukraine*
 
+17 janvier
+14 janvier
+8 novembre
+27 décembre
+23 août
+3 février
+2 juin
+9 décembre
+7 juin
 20 juillet
 19 avril
 12 mars
@@ -4110,8 +4121,19 @@ Ukraine*
 
 *
 
+a
+
 Entrée en vigueur
 
+1995 A
+1980 A
+2007 A
+1973
+1984
+1988 A
+1993 S
+1980
+1974
 1970
 1972 A
 2001 S
@@ -4124,6 +4146,15 @@ Entrée en vigueur
 1993 A
 1974
 
+17 janvier
+14 janvier
+8 novembre
+6 juin
+23 août
+3 février
+1er janvier
+9 décembre
+6 juin
 6 juin
 6 juin
 27 avril
@@ -4136,83 +4167,15 @@ Entrée en vigueur
 14 juin
 6 juin
 
-Réserves et déclarations, voir ci-après (à l’exception de celles de la Géorgie,
-de la Mongolie et de la Tunisie, non publiées au RO).
-Les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les
-Etats parties concernant le signe distinctif des véhicules en circulation internationale,
-selon l’art. 45, par. 4.
-
-Désignations en application de l’article 46, paragraphe 2,
-de la convention71
-Etats parties
-
-Modèle de signal
-d’avertissement de danger
-
-Modèle de signal
-d’arrêt
-
-Allemagne
-Autriche
-Bahreïn
-Biélorussie
-Bulgarie
-République centrafricaine
-Chili
-Côte d’Ivoire
-Cuba
-Danemark
-Estonie
-Finlande
-France
-Grèce
-Hongrie
-Inde
-Iran
-Italie
-
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-Ab
-Aa
-Aa
-Aa
-Aa
-Aa
-(voir réserve)
-Aa
-Aa
-Aa
-Aa
-Aa
-
-B, 2a
-B, 2a
-B, 2b
-B, 2a
-B, 2a
-B, 2a
-B, 2a
-B, 2a
-B, 2b
-B, 2b
-B, 2a
-B, 2a
-(voir réserve)
-B, 2a
-B, 2a
-B, 2a
-B, 2a
-B, 2a
-
-71
-
-102
-
+1996
+1981
+2008
+1978
+1985
+1989
+1993
+1981
+1978
 1978
 1978
 1992
@@ -4225,11 +4188,60 @@ B, 2a
 1994
 1978
 
-Etat de la publication dans le RO 1993 498.
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+Désignations en application de l’article 46, paragraphe 2,
+de la convention
+Etats parties
+
+Modèle de signal
+d’avertissement de danger
+
+Modèle de signal
+d’arrêt
+
+Albanie
+Allemagne
+Autriche
+Bahreïn
+Bélarus
+Bulgarie
+République centrafricaine
+Chili
+Congo (Kinshasa)
+Côte d’Ivoire
+
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Ab
+Aa
+Aa
+
+B, 2a
+B, 2a
+B, 2a
+B, 2b
+B, 2a
+B, 2a
+B, 2a
+B, 2a
+B, 2a
+B, 2a
+103
 
 0.741.20
 
-Signalisation routière – conv.
+Circulation routière
 
 Etats parties
 
@@ -4239,12 +4251,25 @@ d’avertissement de danger
 Modèle de signal
 d’arrêt
 
+Cuba
+Danemark
+Estonie
+Finlande
+France
+Géorgie
+Grèce
+Hongrie
+Inde
+Iran
+Italie
 Koweït
 Lettonie
 Lituanie
 Luxembourg
 Maroc
+Mongolie
 Norvège
+Ouzbékistan
 Pakistan
 Philippines
 Pologne
@@ -4257,11 +4282,23 @@ Slovaquie
 Suède
 Suisse
 République tchèque
+Tunisie
 Turkménistan
 Ukraine
-Yougoslavie
-Zaïre
 
+Aa
+Aa
+Aa
+Aa
+(voir réserve)
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
 Aa
 Aa
 Aa
@@ -4283,8 +4320,20 @@ Aa
 Aa
 Aa
 Aa
-Aa
 
+B, 2b
+B, 2b
+B, 2a
+B, 2a
+(voir réserve)
+B, 2a
+B, 2a
+B, 2a
+B, 2a
+B, 2a
+B, 2a
+B, 2a
+B, 2a
 B, 2a
 B, 2a
 B, 2a
@@ -4299,206 +4348,21 @@ B, 2a
 B, 2b
 B, 2b
 B, 2a
-B. 2
+B, 2
 B, 2a
 B, 2a
 B, 2a
 B, 2a
 B, 2a
 B, 2a
-B, 2a
-
-Réserves et déclarations
-Allemagne
-1. Réserves
-1.1 Réserve portant sur le paragraphe 6 de l’article 10
-Le paragraphe 6 de l’article 10 est appliqué en République fédérale d’Allemagne
-sous réserve des dispositions du paragraphe 9 de l’annexe à l’Accord européen du
-1er mai 197172 complétant ladite Convention.
-1.2 Réserve portant sur le paragraphe 7 de l’article 23
-La République fédérale d’Allemagne ne se considère pas liée par le paragraphe 7 de
-l’article 23.
-1.3 Réserve portant sur l’annexe 1, section C, sous-section II, No 1: Interdiction et
-restriction d’accès.
-
-72
-
-RS 0.741.201
-
-103
-
-0.741.20
-
-Circulation routière
-
-La République fédérale d’Allemagne ne se considère pas liée par la conception du
-signal C, 3g «Accès interdit à tout véhicule à moteur attelé d’une remorque».
-1.4 Réserve portant sur l’annexe 1, section D, sous-section II, No 10: Direction obligatoire pour les véhicules transportant des marchandises dangereuses.
-La République fédérale d’Allemagne ne se considère pas liée par la conception des
-signaux D, 10a, D, 10b, D, 10c.
-1.5 Réserve portant sur l’annexe 1, section E, sous-section II, No 13: Signaux annonçant un arrêt d’autobus ou de tramway.
-La République fédérale d’Allemagne ne se considère pas liée par la conception des
-signaux E 15 «Arrêt d’autobus» et E 16 «Arrêt de tramway».
-1.6 Réserve portant sur l’annexe 1, section E, sous-section II, No 8: Signaux à validité zonale.
-La République fédérale d’Allemagne se réserve le droit d’utiliser un panneau carré
-pour représenter les signaux ayant une validité zonale.
-1.7 Réserve portant sur l’annexe 1, section G, sous-section I, No 1: Caractéristiques
-générales et symboles.
-La République fédérale d’Allemagne se réserve le droit d’adopter une forme rectangulaire pour les signaux d’indication, en particulier pour les signaux indiquant le
-nombre et le sens des voies de circulation.
-1.8 Réserve portant sur l’annexe 1, section G, sous-section V, No 7: Signal indiquant un itinéraire conseillé pour poids lourds.
-La République fédérale d’Allemagne ne se considère pas liée par la conception du
-signal G, 18 «Itinéraire conseillé pour poids lourds».
-1.9 Réserve portant sur l’annexe 1, section H, No 7:
-La République fédérale d’Allemagne se réserve le droit d’annoncer une section de
-route où la chaussée est glissante en employant également un panneau général (signal B, 1 avec le symbole du panneau additionnel H, 9).
-2. Déclarations:
-Ad article 9, paragraphe 1, et article 10, paragraphe 3:
-Conformément au paragraphe 1 de l’article 9 et au paragraphe 3 de l’article 10 de la
-Convention, ainsi qu’aux paragraphes 8 et 9 de l’annexe de l’Accord européen du
-1er mai 197173 complétant la Convention sur la signalisation routière du 8 novembre
-1968, la République fédérale d’Allemagne notifie qu’elle a choisi
-a)
-
-Aa comme modèle des signaux d’avertissement de danger,
-
-b)
-
-B, 2a comme modèle du signal «Arrêt».
-
-73
 
 104
 
-RS 0.741.201
-
 Signalisation routière – conv.
 
 0.741.20
 
-Autriche
-1. L’article 10, paragraphe 6, de la convention sera appliqué sous la réserve que le
-signal B 2a sera présignalisé par le signal B 1, complété par un panneau rectangulaire
-montrant le symbole «ARRÊT» et un chiffre indiquant la distance du signal B 2a.
-2. L’article 23, paragraphe 1, alinéa a, sous-alinéa i, l’article 23, paragraphe 2, et
-l’article 23, paragraphe 3, de la convention seront appliqués sous la réserve que le
-feu vert pourra clignoter également; le feu vert clignotant annonce la fin imminente
-de la phase du feu vert.
-L’Autriche déclare que les paragraphes 4 et 6 de la sous-section V de la section G de
-l’annexe 1 de la Convention ne seront pas appliqués.
-Bélarus
-Le Bélarus ne se considère pas lié par les dispositions de l’article 44 de la convention.
-Belgique
-Réserves au paragraphe 6 de l’article 10 et au paragraphe 7 de l’article 23 et à l’annexe 5, partie F 6.
-Bulgarie
-Les mots figurant sur les signaux d’indication énumérés de i à v inclusivement, à
-l’article 5, paragraphe 1 c, seront doublés en Bulgarie d’une translitération en caractères latins uniquement pour indiquer les points finals des itinéraires internationaux
-traversant la Bulgarie et les sites intéressant le tourisme international.
-En Bulgarie, les cyclomoteurs sont assimilés aux motocycles en ce qui concerne
-l’application de la convention (article 46, paragraphe 2 b).
-Congo-Kinshasa
-Le Kinshasa n’a pas l’intention d’assimiler les cyclomoteurs aux motocycles.
-Côte d’Ivoire
-Même réserve que le Bélarus.
-Cuba
-Cuba ne se considère pas lié par les dispositions de l’article 44 de la convention.
-Cuba déclare qu’il assimilera les cyclomoteurs aux motocycles, conformément à
-l’article 46, paragraphe 2 b, de la convention.
-Danemark
-Réserve à l’égard du paragraphe 3 de l’article 27, selon lequel «Cédez le passage»
-sera signalé à la fois par une marque transversale et par un panneau.
-La convention ne s’appliquera pas aux Iles Féroé et au Groenland.
-
-105
-
-0.741.20
-
-Circulation routière
-
-Estonie
-Même réserve que le Bélarus.
-Finlande
-1. Paragraphe 6 de l’article 10 et paragraphe 2 a) iii) de la section B de l’annexe 2
-(présignalisation de l’arrêt obligatoire):
-La Finlande se réserve le droit d’utiliser pour la présignalisation de l’arrêt obligatoire le signal «CÉDEZ LE PASSAGE» complété par un panneau portant
-l’inscription «STOP» et indiquant la distance à laquelle s’effectue l’arrêt obligatoire.
-2. Article 18 (signaux de localisation):
-La Finlande se réserve le droit de ne pas utiliser les signaux E 9a ou E 9b aux accès
-des agglomérations, ni les signaux E 9c ou E 9d aux sorties des agglomérations. Des
-symboles sont utilisés en lieu et place de ces signaux. Un signal est utilisé à la place
-du signal E 9b pour indiquer le nom, mais il n’a pas la même signification que le signal E 9b.
-3....
-4. Paragraphe 6 de la section F de l’annexe 5 (signaux annonçant un arrêt d’autobus
-ou de tramway):
-La Finlande se réserve le droit d’utiliser des signaux différents quant à la forme et à
-la couleur des signaux E 19 et E 20.
-France
-Le Gouvernement français fait toutes réserves sur l’application, en ce qui concerne
-le territoire français et les territoires d’Outre-Mer, de l’article 10, paragraphe 6, de la
-convention.
-En effet, conformément aux décisions adoptées dans le cadre de la Commission économique pour l’Europe, il a été prévu que la présignalisation du signal B 2a (Stop) se
-ferait à l’aide du signal B 1 complété par un panneau rectangulaire qui portera le
-symbole stop et un chiffre indiquant à quelle distance se trouve le signal B 2a. Cette
-règle se trouve en contradiction avec les dispositions de l’article 10 de la convention.
-Grèce
-Même réserve que le Congo-Kinshasa.
-Hongrie
-La Hongrie se considère liée par la disposition de l’article 10, paragraphe 6, de la
-convention, relative aux panneaux de présignalisation annonçant le signal B 2, dans
-la teneur qui lui est donnée par l’Accord européen complétant ladite convention74.
-Inde
-Même réserve et même déclaration que Cuba.
-74
-
-106
-
-RS 0.741.201
-
-Signalisation routière – conv.
-
-0.741.20
-
-Lituanie
-Même réserve que le Bélarus.
-Luxembourg
-A l’égard de l’article 10, paragraphe 6:
-La présignalisation du signal B 2a se fera à l’aide du signal B 1 complété par un panneau rectangulaire portant le mot «Stop» et un chiffre indiquant à quelle distance se
-trouve le signal B 2a.
-A l’égard de l’article 23, paragraphe 7:
-Des flèches rouges ou jaunes seront employées sur fond circulaire noir.
-Maroc
-Même réserve et même déclaration que Cuba.
-Norvège
-La Norvège a déclaré que la convention n’est pas applicable pour le moment aux
-territoires de Svalbard et de Jan Mayen.
-La Norvège ne sera pas liée par les dispositions du paragraphe 6 de l’article 10, du
-paragraphe 2 a) iii) et v) de la section A de l’annexe 4 et des paragraphes 4 et 5 de la
-section F de l’annexe 5.
-Roumanie
-Même réserve que le Bélarus.
-Russie
-Même réserve que le Bélarus.
-Seychelles
-Conformément à l’article 46, paragraphe 2, de la convention, le Gouvernement de la
-République des Seychelles déclare qu’il assimile les cyclomoteurs aux motocycles.
-Suède
-1. Au lieu du paragraphe 6 de l’article 10 de la convention, la Suède appliquera les
-dispositions du paragraphe 9 de l’annexe à l’Accord européen complétant la Convention sur la signalisation routière75.
-2. En ce qui concerne le paragraphe 4 de la section F de l’annexe 5 à la convention,
-les signaux E 15 à E 18 sont à fond vert.
-3. En ce qui concerne l’article 44 de la convention, la Suède s’oppose à ce que les
-différends auxquels elle est partie soient soumis à l’arbitrage.
-
-75
-
-RS 0.741.201
-
-107
-
-0.741.20
-
-Circulation routière
-
+Réserves et déclarations
 Suisse
 Réserves
 Ad article 13bis, paragraphe 2, et annexe 1, section E, sous-section II, paragraphe 7
@@ -4514,7 +4378,11 @@ dépasser, également, des véhicules automobiles dont la vitesse maximale est l
 à 30 km/h.
 Ad article 10, paragraphe 6, deuxième phrase
 La Suisse se réserve le droit de prévoir dans sa législation nationale que la présignalisation du signal B, 2 se fait à l’aide du même signal complété par un panneau additionnel H, 1, décrit à l’annexe 1, section H.
-Ukraine
-Même réserve que le Bélarus.
 
-108
+105
+
+0.741.20
+
+106
+
+Circulation routière
