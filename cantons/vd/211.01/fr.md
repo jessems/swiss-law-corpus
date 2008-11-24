@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.01"
 title: "LOI d'introduction dans le Canton de Vaud du Code civil suisse"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/95435/fr"
+version: "2008-11-25"
+source: "https://www.lexfind.ch/tolv/95455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18874"
 format: "pdf"
 ---
 
-Adopté le 30.11.1910, entrée en vigueur le 01.01.1912 - Etat au 01.09.2008 (en vigueur)
+Adopté le 30.11.1910, entrée en vigueur le 01.01.1912 - Etat au 25.11.2008 (en vigueur)
 
 LOI
 d'introduction dans le Canton de Vaud du Code civil suisse
@@ -114,12 +114,12 @@ art. 559 ;
 succession non soumise au bénéfice d'inventaire, et donner avis de la
 répudiation à qui de droit, art. 570, al. 1, 574, 575, al. 2 ;
 (576 ; CCS)
-17. proroger le délai ou fixer un nouveau délai de répudiation, art. 576 ;
 
 Dispositions complémentaires du Code civil en général
 
 211.01
 
+17. proroger le délai ou fixer un nouveau délai de répudiation, art. 576 ;
 (580 ; CCS)
 18. recevoir la demande de bénéfice d'inventaire et prendre les mesures qu'elle
 comporte, notamment :
@@ -185,15 +185,17 @@ conseil légal (art. 372, 394 et 395), ainsi que sur les demandes de mainlevée 
 
 L. d'intr. du Code civil
 
-Art. 4 1, 2, 12, 19, 20, 22, 26, 30, 32, 33, 39, 43, 44
+Art. 4 1, 2, 12, 19, 20, 22, 26, 30, 32, 33, 39, 43, 44, 50
 1
 
 Sont de la compétence du président du tribunal les décisions et mesures prévues par les articles ci-après du Code civil
-suisse :(35 à 38 ; CCS)
+suisse :
+(35 à 38 ; CCS)
 1. la déclaration d'absence ; art. 35 à 38 ;
 (281 ; CCS)
 1 a. les décisions relatives au droit de réponse ;
 (42 ; CCS)
+1 b. Les mesures à prendre en cas de violence, de menace ou de harcèlement
 2. la modification des actes de l'état civil, art. 42 (voir la loi sur l'état civil
 A
 );
@@ -255,12 +257,12 @@ suspension de la vie commune (art. 297, al. 2) ;
 et 348, al. 1, l'autorisation de participer à l'exploitation, art. 348, al. 2, et le
 partage de l'indivision, art. 346 et 348, al. 3 ;
 (398 ; CCS)
-18. ...
-(410 ; CCS)
-19. la fixation d'un délai pour la ratification des actes du pupille, art. 410,
 
 Dispositions complémentaires du Code civil en général
 
+18. ...
+(410 ; CCS)
+19. la fixation d'un délai pour la ratification des actes du pupille, art. 410,
 al. 2 ;
 20. ...
 21. ...
@@ -308,7 +310,7 @@ l. les rapports, art. 626 à 632, ainsi que les indemnités prévues par
 l'article 633 ;
 (647, al. 2, ch. 1 ; CCS)
 28a. l'ordonnance touchant les actes d'administration indispensables dans la
-copropriété foncière E ;
+copropriété foncière ;
 (650, 651, 654 ; CCS)
 29. le partage d'une chose appartenant à plusieurs en copropriété ou en
 propriété commune, et les opérations y relatives, art. 650, 651 et 654,
@@ -323,15 +325,11 @@ le cas de l'article 662, sous réserve de la compétence du tribunal s'il y a
 opposition ;
 (Art. 684, 686 et 695 ; CCS)
 30a. les contestations du droit de voisinage prévues dans sa compétence à
-l'article 106 du code rural et foncier F ;
+l'article 106 du code rural et foncier ;
 (689, 690 ; CCS)
 31. les décisions relatives aux réclamations formées en application des
 articles 689 (écoulement naturel des eaux) et 690 (drainage) ;
 (691 à 693 ; CCS)
-32. les décisions relatives à l'établissement et au déplacement d'aqueducs et
-autres conduites empruntant le terrain d'autrui, art. 691, 692 et 693 ;
-(694 ; CCS)
-33. les décisions relatives à la cession d'un passage nécessaire, art. 694 ;
 
 211.01
 
@@ -339,6 +337,10 @@ autres conduites empruntant le terrain d'autrui, art. 691, 692 et 693 ;
 
 L. d'intr. du Code civil
 
+32. les décisions relatives à l'établissement et au déplacement d'aqueducs et
+autres conduites empruntant le terrain d'autrui, art. 691, 692 et 693 ;
+(694 ; CCS)
+33. les décisions relatives à la cession d'un passage nécessaire, art. 694 ;
 (708, 710 ; CCS)
 34. les décisions relatives au captage de sources communes, art. 708, et celles
 relatives à une cession d'eau (fontaine nécessaire), art. 710 ;
@@ -348,10 +350,10 @@ relatives à une cession d'eau (fontaine nécessaire), art. 710 ;
 34b. ...
 34c. ...
 34d. la nomination d'un administrateur dans la propriété par étages, art. 712q,
-al. 1 G ;
+al. 1 ;
 (712 r, al.2 et 3 ; CCS)
 34e. la révocation d'un administrateur dans la propriété par étages, art. 712r,
-al. 2 et 3 {h} ;
+al. 2 et 3 ;
 (743, 744 ; CCS)
 35. les radiations partielles de servitudes en cas de division du fonds dominant
 ou du fonds servant, art. 743 et 744 ;
@@ -464,14 +466,14 @@ Art. 10 26, 31, 43
 1
 
 Sont dans la compétence de l'autorité communale, les actes mentionnés aux articles ci-après du Code civil suisse, savoir :
-a.
-
-de la municipalité agissant de son chef :
 
 211.01
 
 L. d'intr. du Code civil
 
+a.
+
+de la municipalité agissant de son chef :
 1. ...
 2. ...
 b. de la municipalité agissant sous réserve d'autorisation du conseil communal ou général :
@@ -565,7 +567,7 @@ Sont dans la compétence du Département de la formation, de la jeunesse et de l
 
 l'autorisation de pratiquer à titre professionnel des placements en vue d'adoption ;
 la surveillance des organismes de placements en vue d'adoption ;
-l'organisation et la surveillance des offices de consultation conjugale ou familiale.
+l'organisation et la surveillance des offices de consultation conjugale ou familiale A.
 
 Art. 13 10, 35, 43…
 Art. 14 43, 49
@@ -628,7 +630,10 @@ Chapitre I
 
 Dispositions générales
 
-Art. 19 20, 32
+Art. 19
+
+20, 32
+
 1
 
 Sous réserve des formalités prescrites par des dispositions spéciales, les mesures et décisions placées par l'article 2
@@ -641,18 +646,27 @@ chiffre 1, ci-dessus dans la compétence du juge de paix.
 Art. 20 1, 2, 8, 12, 13, 19, 20, 26, 30, 32, 43, 44
 1
 
-Dans les matières que l'article 4 ci-dessus place dans la compétence du président du tribunal, il est procédé:
-1. par une requête, dans les cas prévus sous chiffres 5bis, 19, 43;
-2. en la forme des mesures provisionnelles dans les cas prévus sous chiffre 5, 14, 26;
-3. en la forme sommaire dans les cas prévus sous chiffres 4, 6, 7, 8, 10, 11, 12, 13, 15, 16, 16a, 28bis, 34bis,
-34ter, 34quinquies et 453/10;
-4. en la forme accélérée dans les cas pr¿vus sous chiffre 34 sexies, 35 à 40 et 44;
-5. selon les dispositions spéciales sur la matière;
-a. de la loi sur l'état civil Adans les cas prévus sous chiffre 2;
-b. de la procédure civile, dans les cas prévus sous chiffres 1, 9, 27, 28, 31 à 34;
-c. de la présente loi, dans les cas prévus sous chiffres 30, 41;
-6. selon les règles de la procédure civile qui régissent l'action en partage, dans les cas prévus sous chiffres 17, 29;
-7. selon les dispositions de la loi sur la presse du 14 décembre 1937 Bdans le cas du chiffre 1a.
+Dans les matières que l'article 4 ci-dessus place dans la compétence du président du tribunal, il est procédé :
+1.
+2.
+3.
+4.
+5.
+
+6.
+7.
+
+par une requête, dans les cas prévus sous chiffres 5bis, 19, 43 ;
+en la forme des mesures provisionnelles dans les cas prévus sous chiffre 5, 14, 26 ;
+en la forme sommaire dans les cas prévus sous chiffres 4, 6, 7, 8, 10, 11, 12, 13, 15, 16, 16a, 28bis, 34bis,
+34ter, 34quinquies et 453/10 ;
+en la forme accélérée dans les cas prévus sous chiffre 34 sexies, 35 à 40 et 44 ;
+selon les dispositions spéciales sur la matière ;
+a. de la loi sur l'état civil Adans les cas prévus sous chiffre 2 ;
+b. de la procédure civile, dans les cas prévus sous chiffres 1, 9, 27, 28, 31 à 34 ;
+c. de la présente loi, dans les cas prévus sous chiffres 30, 41 ;
+selon les règles de la procédure civile qui régissent l'action en partage, dans les cas prévus sous chiffres 17, 29 ;
+selon les dispositions de la loi sur la presse du 14 décembre 1937 Bdans le cas du chiffre 1a.
 
 Art. 21 43
 1
@@ -727,6 +741,65 @@ L'exercice et la perte des droits civiques demeurent réglés par les dispositio
 
 (Voir article premier, 3e alinéa nouveau, de la loi du 2 mars 1908 sur l'exercice des droits politiques Asoit art. 214, 5 de la
 présente loi).
+Art. 26a 50
+1
+
+La police judiciaire peut ordonner l'expulsion immédiate du logement commun en cas de crise, notamment si l'auteur met
+en danger la vie ou l'intégrité corporelle, psychique ou sexuelle, d'une ou plusieurs autres personnes, ou menace
+sérieusement d'y attenter, en particulier dans les cas de violence conjugale.
+2
+
+L'expulsion ne peut excéder quatorze jours.
+
+3
+
+La police judiciaire entend les parties, les renseigne sur la suite de la procédure et les informe que le président du tribunal
+sera saisi d'office de la cause en application de l'article 26 ter LVCC. Les déclarations des parties sont consignées dans un
+procès-verbal.
+4
+
+La police judiciaire retire à la personne expulsée toutes les clés du logement, qui sont aussitôt remises à la victime. Elle
+requiert de la personne expulsée que celle-ci fournisse immédiatement une adresse de notification en l'informant que, à
+défaut d'adresse précise, les décisions ultérieures seront à retirer au greffe du tribunal.
+5
+
+La police judiciaire remet à la personne expulsée et à la victime un exemplaire du formulaire d'expulsion. Elle établit un
+rapport de son intervention qu'elle transmet dans les 24 heures, avec le formulaire d'expulsion, au président du tribunal.
+6
+
+Les frais d’intervention de la police judiciaire font l’objet d’un tarif fixé par le Conseil d’Etat A. Ils sont en principe mis à
+la charge de la personne expulsée.
+Art. 26b 50
+1
+
+Le premier jour utile dès réception du rapport d’intervention, le président du tribunal rend une ordonnance, dans laquelle
+il confirme, réforme ou annule la mesure policière, en principe sans entendre les parties à ce stade.
+2
+
+Il peut assortir sa décision de la menace de la peine d’amende prévue à l’article 292 du Code pénal Aen cas d’insoumission
+à une décision de l’autorité.
+3
+
+Le président du tribunal fixe une audience de validation qui doit se tenir dans les meilleurs délais, mais au plus tard
+quatorze jours suivant la date de l'ordonnance. A défaut, la mesure policière prend fin à l'échéance du délai fixé par la
+police.
+4
+
+Si l'audience de validation est fixée après l'expiration de la mesure policière, la durée de celle-ci est prolongée d'office
+jusqu'à l'audience. Le président du tribunal en informe les parties.
+5
+
+Le président du tribunal rend la victime attentive au fait que la mesure d'expulsion, le cas échéant, prend fin à la date fixée
+par l'ordonnance et que la victime doit déposer une requête pour en obtenir une éventuelle prolongation.
+Art. 26c 50
+1
+
+A l’audience fixée par l’ordonnance de validation, le président du tribunal entend les parties ensemble, puis séparément. A
+l’issue de l’audience, il constate, le cas échéant, la caducité des mesures prises.
+2
+
+Le président du tribunal renseigne les parties sur les offres de soutien existantes.
+
 Art. 27 40
 
 …
@@ -746,6 +819,11 @@ Une loi spéciale édicte les dispositions nécessaires en vue de l'organisation
 
 Cette loi détermine également les formalités à observer en cas de demande de changement de nom et la procédure en
 modification des actes de l'état civil.
+
+211.01
+
+L. d'intr. du Code civil
+
 (47; CCS)
 3
 
@@ -815,10 +893,6 @@ par l'article 105 du Code civil suisse, sans préjudice du droit d'action de tou
 Les municipalités, l'autorité de surveillance en matière d'état civil et les fonctionnaires publics en général, sont tenus de
 signaler au ministère public les causes absolues d'annulation du mariage qui parviennent à leur connaissance.
 
-211.01
-
-L. d'intr. du Code civil
-
 SECTION II
 
 DU DIVORCE (CCS TITRE IV)
@@ -828,6 +902,11 @@ Art. 39
 1
 L'instruction et le jugement des actions en divorce, en séparation de corps ou en annulation de mariage, suivent les
 dispositions de la procédure civile dans la mesure où le droit fédéral n'y déroge pas.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 2
 
 …
@@ -899,9 +978,6 @@ Art. 53
 1
 En cas de désaccord entre les époux, l'inventaire prévu par l'article 195a du Code civil suisse a lieu sous l'autorité du
 président du tribunal.
-
-Dispositions complémentaires du Code civil en général
-
 Art. 54 32
 
 …
@@ -930,8 +1006,6 @@ Art. 59 32
 SECTION V
 Sous-section I
 
-211.01
-
 Du registre des régimes matrimoniaux
 
 DE LA FILIATION (CCS TITRES VII ET VIII) 26
@@ -952,6 +1026,11 @@ en cas l'organisme chargé d'y procéder.
 
 Il communique sa décision à l'état civil. Les municipalités des communes d'origine et de domicile de l'adoptant et de
 l'adopté en sont avisées.
+
+211.01
+
+L. d'intr. du Code civil
+
 3
 
 Lorsque l'adopté est majeur, son adoption par un Vaudois, quel que soit son domicile, ne lui confère pas le droit de
@@ -959,7 +1038,7 @@ bourgeoisie de celui-ci.
 
 Sous-section III
 
-De l'autorité parentale Aet des biens de l'enfant
+De l'autorité parentale et des biens de l'enfant
 
 Art. 62
 (385 al. 3; CCS) 26
@@ -1010,11 +1089,6 @@ Art. 68
 La justice de paix intervient d'office ou sur dénonciation d'un membre de la famille, du Département de la formation, de la
 jeunesse et de la culture, du préfet du district, du syndic ou d'un municipal du lieu de domicile ou du lieu de séjour de
 l'enfant, lorsqu'il s'agit de l'application des articles 307, 308, 310, 311, 315, al. 2 et 324 du Code civil suisse A.
-
-211.01
-
-L. d'intr. du Code civil
-
 Art. 69
 (313; CCS) 13, 26
 1
@@ -1033,7 +1107,7 @@ Pour le surplus, les mesures prévues aux articles 318, alinéa 3 et 322, aliné
 
 Sous-section IV
 
-Reconnaissance de paternité A 26
+Reconnaissance de paternité 26
 
 Art. 71
 (260; CCS) 15, 26
@@ -1050,6 +1124,8 @@ Art. 72 26
 
 Celui qui veut faire une déclaration de paternité doit se présenter en personne devant l'officier de l'état civil ou le juge.
 
+Dispositions complémentaires du Code civil en général
+
 Art. 73 26
 
 …
@@ -1057,6 +1133,8 @@ Art. 73 26
 Art. 74 26
 
 …
+
+211.01
 
 Art. 75 26
 1
@@ -1086,10 +1164,6 @@ Art. 77
 1
 La collaboration des autorités et services chargés des mesures de droit civil pour la protection de l'enfance, du droit pénal
 des mineurs et d'autres formes d'aide à la jeunesse est régie notamment par la loi sur la protection de la jeunesse A.
-
-Dispositions complémentaires du Code civil en général
-
-211.01
 
 ... 26
 
@@ -1159,6 +1233,11 @@ Art. 89
 Sous réserve des articles 90 et 91 ci-après, la procédure à suivre en matière d'interdiction (CCS art. 373), de dation d'un
 conseil légal (CCS art. 395), et de mainlevée de l'interdiction (CCS art. 434), ou de la curatelle du conseil légal (CCS art.
 434 et 439, al. 3), est réglée par les dispositions de la procédure civile A.
+
+211.01
+
+L. d'intr. du Code civil
+
 Art. 90
 (371; CCS)
 1
@@ -1193,11 +1272,6 @@ dépourvu de tuteur.
 
 Les officiers de l'état civil sont, en particulier, tenus de communiquer au juge de paix du domicile de la mère toute
 naissance illégitime A.
-
-211.01
-
-L. d'intr. du Code civil
-
 Art. 93
 (379 et suiv.; CCS) 44, 47
 1
@@ -1247,13 +1321,17 @@ Lorsqu'il y a lieu de nommer un curateur en application des articles 392 à 394 
 procède à bref délai et après audition des intéressés, sur simple requête même verbale, ou d'office sur un rapport du juge de
 paix.
 2
+3
 
 Le juge de paix s'assure des circonstances qui rendent la nomination nécessaire.
 
-3
-
 Dans les cas d'urgence, il désigne un curateur ad interim jusqu'à décision de la justice de paix, ou prend telle autre mesure
 commandée par les circonstances.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 Art. 99
 1
 
@@ -1285,17 +1363,13 @@ un membre de la justice de paix.
 La justice de paix fixe, dans chaque cas, de la manière qu'elle estime la plus favorable aux intérêts du pupille, la publicité
 à donner aux avis de vente, et, s'il s'agit d'immeubles, elle détermine la mise à prix et arrête les conditions de vente.
 3
-4
 
 En matière immobilière, le procès-verbal des enchères doit être tenu par un notaire.
 
+4
+
 En matière mobilière, le procès-verbal est tenu par le tuteur, sous le contrôle du juge, ou par telle autre personne que le
 juge de paix désigne.
-
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 Art. 103
 (413; CCS)
 1
@@ -1351,6 +1425,10 @@ Le recours à l'autorité tutélaire contre les actes du tuteur s'exerce par act
 
 Ce recours peut être exercé pendant toute la durée de la tutelle.
 
+211.01
+
+L. d'intr. du Code civil
+
 3
 
 Le recours à l'autorité de surveillance contre les décisions de l'autorité tutélaire s'exerce par acte écrit, adressé, dans les dix
@@ -1384,10 +1462,6 @@ est portée devant un tribunal neutre, constitué conformément à la procédure
 3
 
 Le président du tribunal neutre pourvoit à l'instruction préliminaire.
-
-211.01
-
-L. d'intr. du Code civil
 
 Sous-section III
 
@@ -1443,13 +1517,14 @@ les prescriptions réglementaires propres à assurer la coopération des autorit
 des tutelles et curatelles.
 Art. 118bis 7, 45, 48
 1
+2
 
 Le Conseil d'Etat peut instituer un tuteur général et arrêter les dispositions relatives à l'organisation de son bureau A.
 
-2
-
 Le tuteur général est nommé par le Conseil d'Etat. Le tribunal cantonal fixe, par décisions générales, les cas dans lesquels
 les autorités tutélaires lui confient des tutelles, des curatelles et des surveillances d'enfants sous autorité parentale.
+
+Dispositions complémentaires du Code civil en général
 
 Chapitre IV
 
@@ -1462,6 +1537,8 @@ HÉRITIERS LÉGAUX (CCS TITRE XIII)
 Art. 119
 
 32
+
+211.01
 
 …
 
@@ -1491,11 +1568,6 @@ Art. 123
 (499 et suiv.; CCS)
 1
 Le testament public doit être instrumenté par le ministère d'un notaire.
-
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 2
 
 Il est reçu dans les formes déterminées par les articles 499 à 503 du Code civil suisse et par les dispositions de la loi sur
@@ -1552,7 +1624,10 @@ but déterminé à un groupe de personnes qui n'a pas la personnalité civile (C
 du juge de paix qui a procédé à l'ouverture de l'acte, à la connaissance du Département de l'intérieur à l'effet de provoquer,
 s'il y a lieu, l'intervention des autorités de surveillance en matière de fondations.
 
+211.01
 SECTION III
+
+L. d'intr. du Code civil
 
 DÉVOLUTION DES SUCCESSIONS (CCS TITRES XV, XVI ET XVII)
 
@@ -1585,11 +1660,8 @@ Art. 132
 Les formalités du partage, en cas de copropriété ou de propriété commune, sont réglées par les dispositions de la
 procédure civile.
 
-211.01
 SECTION II
 Sous-section I
-
-L. d'intr. du Code civil
 
 PROPRIÉTÉ FONCIÈRE (CCS TITRE XIX)
 Forme des actes translatifs de propriété
@@ -1646,6 +1718,11 @@ deviennent partie intégrante des dits fonds.
 
 Sur les terres nouvelles ainsi acquises ou sur un espace de deux mètres à compter du domaine public là où ces terres ont
 une largeur supérieure, chaque propriétaire est tenu, dès son acquisition, de laisser passer librement le public.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 Art. 136ter 16
 1
 
@@ -1676,11 +1753,7 @@ Si aucune opposition n'intervient dans le délai fixé, le président ordonne l'
 
 En cas d'opposition, les parties sont renvoyées à se pourvoir devant la juridiction et suivant la procédure ordinaires.
 
-Dispositions complémentaires du Code civil en général
-
 Sous-section V
-
-211.01
 
 Immeubles sans maître et biens du domaine public
 
@@ -1955,16 +2028,16 @@ Art. 173
 
 Le Code rural Arègle ce qui concerne l'étendue des droits d'irrigation.
 
+211.01
+
+L. d'intr. du Code civil
+
 Art. 174
 (743, 744; CCS)
 1
 Dans les cas prévus aux articles 743, al. 3 et 744, al.3 du Code civil suisse, si le bénéficiaire de la servitude s'oppose à la
 radiation dans le délai qui lui est fixé par le conservateur du registre foncier, la radiation ne peut avoir lieu qu'en vertu d'un
 jugement l'ordonnant ou d'un acte en tenant lieu.
-
-211.01
-
-L. d'intr. du Code civil
 
 Sous-section II
 Art. 175
@@ -2043,15 +2116,13 @@ L'inscription des cédules hypothécaires ou des lettres de rente au porteur, ou
 peut être requise que par l'intermédiaire d'un notaire.
 
 Sous-section II
-20
+Art. 182 20
 
 …
 
 Art. 183 20
 
 …
-
-Art. 182
 
 Mesures diverses
 
@@ -2061,7 +2132,11 @@ Art. 184
 La nomination du curateur prévue à l'article 823 du Code civil suisse est faite par la justice de paix, sur requête adressée
 au juge de paix, qui s'assure des circonstances rendant la nomination nécessaire.
 
+Dispositions complémentaires du Code civil en général
+
 Sous-section III
+
+211.01
 
 Purge hypothécaire
 
@@ -2069,11 +2144,6 @@ Art. 185
 (828 à 830; CCS)
 1
 Les dispositions des articles 828 à 830 du Code civil suisse sur la purge hypothécaire sont applicables dans le canton.
-
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 2
 
 L'offre de purge est communiquée aux créanciers par l'intermédiaire du conservateur du registre foncier, dont l'avis
@@ -2134,6 +2204,11 @@ conformité des articles 833, al. 1 et 852, al. 2 du Code civil suisse.
 
 Le président, après avoir fait faire les estimations nécessaires et ensuite d'audition des parties et citation des créanciers
 hypothécaires, répartit la garantie et ordonne l'inscription.
+
+211.01
+
+L. d'intr. du Code civil
+
 Art. 188
 (836; CCS) 17, 23, 34, 38, 41
 1
@@ -2162,11 +2237,6 @@ matière de logement et d'encouragement à la construction de logements à loyer
 12. aux frais prévus par l'article 59 de la loi sur les routes I;
 13. au remboursement des subventions allouées en vertu de la loi sur la gestion des déchets J;
 14. aux contributions citées à l'article 19a de la loi du 30 novembre 1964 sur la distribution de l'eau K.
-
-211.01
-
-L. d'intr. du Code civil
-
 Art. 189 17
 1
 
@@ -2208,7 +2278,9 @@ Lorsque le débiteur n'est plus le propriétaire des immeubles grevés, il ne pe
 fédérale sur la poursuite pour dettes et la faillite A.
 
 Sous-section VI
-Art. 191 6
+Art. 191
+
+6
 
 Cédules hypothécaires et lettres de rente
 
@@ -2221,13 +2293,17 @@ Dans les cas de l'article 860, al. 3 du Code civil suisse, le juge de paix prend
 sur avis du conservateur du registre foncier, les mesures nécessaires pour provoquer une entente entre tous les intéressés au
 sujet de la nomination d'un nouveau fondé de pouvoirs.
 2
+3
 
 Au besoin, il fait lui-même la désignation à titre provisoire ou définitif.
 
-3
-
 Dans tous les cas, le juge de paix pourvoit à ce que le nom du nouveau fondé de pouvoirs soit inscrit au registre foncier et
 sur les titres.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 Art. 193
 (861; CCS)
 1
@@ -2270,8 +2346,6 @@ Art. 196
 
 Les dispositions relatives au registre foncier font l'objet d'une loi spéciale A.
 
-Dispositions complémentaires du Code civil en général
-
 TITRE III
 
 DISPOSITIONS FINALES ET TRANSITOIRES (CCS, TITRE FINAL)
@@ -2283,8 +2357,6 @@ Application du droit ancien et du droit nouveau
 SECTION I
 
 PERSONNES MORALES
-
-211.01
 
 Art. 197
 (7 Titre final; CCS)
@@ -2332,6 +2404,11 @@ Art. 199
 1
 Le registre des régimes matrimoniaux ainsi que la liste des déclarations faites en application des articles 9e et 10b de la loi
 fédérale du 5 octobre 1984 Apourront être consultés auprès du préposé au registre du commerce.
+
+211.01
+
+L. d'intr. du Code civil
+
 Art. 200 32
 1
 
@@ -2365,10 +2442,6 @@ Art. 202
 L'époux qui désire obtenir, selon l'article 11 du titre final du Code civil suisse, des délais de paiement à l'occasion d'une
 liquidation matrimoniale devra adresser sa demande au président du tribunal d'arrondissment qui procédera en la forme de
 la procédure sommaire.
-
-211.01
-
-L. d'intr. du Code civil
 
 SECTION III
 
@@ -2425,6 +2498,11 @@ précédent A.
 
 Les articles 48 à 63 de la loi du 28 mai 1941 sur le registre foncier B, concernant la réinscription des droits réels en vue de
 l'introduction du registre foncier fédéral, s'appliquent par analogie à cette épuration.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 Art. 206ter (20; CCS) 19
 1
 Les droits de propriété existant sur des arbres plantés dans le fonds d'autrui et constitués avant le 1er janvier 1912 font
@@ -2458,11 +2536,6 @@ Art. 209
 Les lettres de rente et les obligations hypothécaires créées avant le 1er janvier 1912 demeurent soumises, en ce qui
 concerne les conditions de dénonciation et de remboursement, aux dispositions de la loi du 18 février 1874 concernant
 l'obligation hypothécaire à terme et aux dispositions du Code civil vaudois auxquelles cette loi se réfère.
-
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 Titre final
 2
 
@@ -2588,7 +2661,7 @@ Tableau des modifications ( LVCC )
 211.01
 
 en vigueur
-Etat au 01.09.2008
+Etat au 25.11.2008
 
 Loi d'introduction dans le Canton de Vaud du Code civil
 suisse (LVCC)
@@ -2645,8 +2718,8 @@ Alinéa(s)
 
 (RA/FAO 1910 449)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.07.1916
 
@@ -2680,8 +2753,8 @@ Alinéa(s)
 
 modif. en
 
-historique article
-historique article
+historique
+historique
 
 (RA/FAO 1938 121)
 
@@ -2733,12 +2806,12 @@ modif. en
 
 (RA/FAO 1938 184)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.1939
 
@@ -2768,7 +2841,7 @@ modif. en
 
 (RA/FAO 1940 244)
 
-historique article
+historique
 
 ev le 01.01.1941
 
@@ -2792,7 +2865,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Introduction
-historique article
+historique
 210bis
 
 214
@@ -2807,7 +2880,7 @@ modif. en
 
 (RA/FAO 1942 225)
 
-historique article
+historique
 
 ev le 15.12.1942
 
@@ -2837,7 +2910,7 @@ Alinéa(s)
 
 modif. en
 
-historique article
+historique
 
 (RA/FAO 1944 298)
 
@@ -2900,10 +2973,10 @@ Etat
 Modification
 Introduction
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 21.12.1945
 
@@ -2925,8 +2998,8 @@ EMPL :
 
 (RA/FAO 1947 64)
 
-historique article
-historique article
+historique
+historique
 
 ev le 12.05.1947
 
@@ -2962,9 +3035,9 @@ EMPL :
 
 (RA/FAO 1950 130)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 15.10.1950
 
@@ -3003,8 +3076,8 @@ Art.
 12bis
 12ter
 13
-
-Alinéa(s)
+31
+61
 
 En vigueur le
 
@@ -3013,30 +3086,27 @@ Modification
 Introduction
 Introduction
 Modification
-
-historique article
-historique article
-historique article
-historique article
-
-31
-61
-
-1
-
 Modification
 Modification
 
-historique article
-historique article
-
-historique article
+historique
 
 ev le 16.11.1954
 
 (RA/FAO 1954 186)
 
 bloc le 08.09.1954
+
+Alinéa(s)
+
+1
+
+historique
+historique
+historique
+historique
+historique
+historique
 
 211.01-11
 
@@ -3084,13 +3154,13 @@ modif. en
 
 (RA/FAO 1955 94)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.07.1955
 
@@ -3111,11 +3181,11 @@ En vigueur le
 Etat
 1 ch.16
 Abrogation
-historique article
+historique
 4
 1 ch.4
 Abrogation
-historique article
+historique
 20
 
 211.01-13
@@ -3145,26 +3215,26 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 11
 1 ch.2
 Modification
-historique article
+historique
 20
 Modification
-historique article
+historique
 63
 Modification
-historique article
+historique
 64
 Abrogation
-historique article
+historique
 66
 Modification
-historique article
+historique
 67
 Modification
-historique article
+historique
 69
 
 211.01-14
@@ -3203,7 +3273,7 @@ modif. en
 
 (RA/FAO 1959 25)
 
-historique article
+historique
 
 ev le 01.01.1960
 
@@ -3251,7 +3321,7 @@ Etat
 
 Alinéa(s)
 
-historique article
+historique
 
 ev le 07.04.1961
 
@@ -3265,9 +3335,9 @@ Modification
 136bis
 136ter
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 (RA/FAO 1963 128)
 
@@ -3310,9 +3380,9 @@ Alinéa(s)
 
 modif. en
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 (RA/FAO 1965 17)
 
@@ -3344,7 +3414,7 @@ Alinéa(s)
 
 modif. en
 
-historique article
+historique
 
 (RA/FAO 1965 119)
 
@@ -3392,7 +3462,7 @@ EMPL :
 Etat
 Introduction
 
-historique article
+historique
 
 Modification
 Modification
@@ -3402,13 +3472,13 @@ Modification
 Introduction
 Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 1966 361)
 
@@ -3460,40 +3530,38 @@ Abrogation
 51
 Abrogation
 52
+Abrogation
 55
+4
+Modification
 60
+Abrogation
 87
+4
+Modification
 91
+Abrogation
 175
+Abrogation
 182
 
-4
-4
-
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 Abrogation
 
@@ -3503,7 +3571,7 @@ Abrogation
 
 modif. en
 
-historique article
+historique
 
 (RA/FAO 1972 138)
 
@@ -3540,7 +3608,7 @@ Abrogation
 
 modif. en
 
-historique article
+historique
 
 ev le 30.10.1973
 
@@ -3583,11 +3651,11 @@ modif. en
 
 (RA/FAO 1974 180)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 17.12.1974
 
@@ -3617,7 +3685,7 @@ modif. en
 
 (RA/FAO 1974 241)
 
-historique article
+historique
 
 ev le 01.01.1975
 
@@ -3672,8 +3740,8 @@ Modification
 Modification
 Modification
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.1975
 
@@ -3687,6 +3755,14 @@ Alinéa(s)
 211.01-26
 
 modif. en
+
+(RA/FAO 1977 428)
+
+historique
+historique
+historique
+
+ev le 01.01.1978
 
 (RA/FAO 1977 428)
 
@@ -3713,13 +3789,8 @@ Modification
 
 Alinéa(s)
 
-historique article
-historique article
-historique article
-
-ev le 01.01.1978
-
-(RA/FAO 1977 428)
+historique
+historique
 
 T2, C3, S5,
 Ss5
@@ -3767,50 +3838,6 @@ T2, C3, S6
 83
 84
 
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
 1 ch.3
 1 ch.5-6
 1,2 ch.3
@@ -3829,6 +3856,98 @@ Abrogation
 
 1 a,c,d
 1b
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Introduction
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 1980 344)
 
@@ -3853,47 +3972,6 @@ En vigueur le
 Etat
 Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 ev le 01.01.1981
 
 (RA/FAO 1980 344)
@@ -3909,7 +3987,7 @@ modif. en
 
 (RA/FAO 1983 167)
 
-historique article
+historique
 
 ev le 26.07.1983
 
@@ -3943,7 +4021,7 @@ bloc le 22.05.1984
 
 (RA/FAO 1984 107)
 
-historique article
+historique
 
 ev le 01.01.1985
 
@@ -3968,7 +4046,7 @@ Abrogation
 
 Alinéa(s)
 
-historique article
+historique
 
 (RA/FAO 1985 88)
 
@@ -4036,8 +4114,8 @@ Abrogation
 Modification
 Modification
 
-historique article
-historique article
+historique
+historique
 
 ev le 21.01.1986
 
@@ -4055,10 +4133,10 @@ modif. en
 
 (RA/FAO 1987 311)
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.01.1988
 
@@ -4095,6 +4173,18 @@ T2, C3, S3
 53
 54
 56
+57
+58
+59
+119
+120
+121
+198
+198a
+199
+200
+201
+201a
 
 En vigueur le
 
@@ -4119,27 +4209,6 @@ Modification
 Modification
 Abrogation
 Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 Abrogation
 Abrogation
 Abrogation
@@ -4152,34 +4221,44 @@ Modification
 Modification
 Modification
 Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
 
-57
-58
-59
-119
-120
-121
-198
-198a
-199
-200
-201
-201a
 202
 
 Alinéa(s)
@@ -4258,85 +4337,90 @@ En vigueur le
 Etat
 Modification
 
-Alinéa(s)
+historique
 
 Modification
+
+historique
+
+Introduction
+Introduction
+Modification
+Introduction
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+Alinéa(s)
+
 1 ch.21a
 1 ch.30a
 
 211.01-34
 
-Introduction
-Introduction
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-
 modif. en
 
 (RA/FAO 1989 556)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.04.1990
 
@@ -4369,7 +4453,7 @@ modif. en
 
 (RA/FAO 1989 614)
 
-historique article
+historique
 
 ev le 01.07.1991
 
@@ -4420,7 +4504,7 @@ Etat
 
 Alinéa(s)
 
-historique article
+historique
 
 ev le 11.05.1990
 
@@ -4440,8 +4524,8 @@ modif. en
 
 (RA/FAO 1990 603)
 
-historique article
-historique article
+historique
+historique
 
 ev le 22.03.1991
 
@@ -4474,7 +4558,7 @@ modif. en
 
 (RA/FAO 1991 660)
 
-historique article
+historique
 
 ev le 01.04.1992
 
@@ -4507,7 +4591,7 @@ Modification
 
 modif. en
 
-historique article
+historique
 
 ev le 01.01.1994
 
@@ -4561,15 +4645,15 @@ modif. en
 
 (RA/FAO 1995 475)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 14.11.1995
 
@@ -4623,9 +4707,9 @@ En vigueur le
 Etat
 Introduction
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 23.07.1996
 
@@ -4642,7 +4726,7 @@ modif. en
 
 (RA/FAO 1999 362)
 
-historique article
+historique
 
 ev le 28.01.2000
 
@@ -4668,7 +4752,7 @@ Modification
 
 Alinéa(s)
 
-historique article
+historique
 
 Modification
 
@@ -4680,7 +4764,7 @@ modif. en
 
 (RA/FAO 1999 659)
 
-historique article
+historique
 
 ev le 01.01.2000
 
@@ -4754,8 +4838,8 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
+historique
+historique
 
 Abrogation
 Modification
@@ -4770,18 +4854,18 @@ Modification
 Abrogation
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 Modification
 Modification
@@ -4794,16 +4878,16 @@ Modification
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 2001 766)
 
@@ -4853,54 +4937,51 @@ d,ch.18,ch.20,ch.20a
 1,3
 1,2
 
+Etat
+Modification
+
+historique
+
+Introduction
+Abrogation
+Modification
+Abrogation
+
+historique
+historique
+historique
+historique
+
+Modification
+Abrogation
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+(RA/FAO 2003 806)
+
 211.01-45
 
 modif. en
 
-Etat
-Modification
-
-historique article
-
-Introduction
-Abrogation
-Modification
-Abrogation
-
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Abrogation
-
-historique article
-
-(RA/FAO 2003 806)
-
-bloc le 02.12.2003
 EMPL :
 25.11.2003 am 5119
 
@@ -4915,6 +4996,8 @@ Art.
 En vigueur le
 
 Etat
+
+bloc le 02.12.2003
 
 Alinéa(s)
 
@@ -4947,12 +5030,12 @@ modif. en
 
 (RA/FAO 22.11.2005)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2006
 
@@ -4980,16 +5063,31 @@ Introduction
 
 (RA/FAO 29.12.2006)
 
-historique article
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
 Art.
 93
 94
+
+En vigueur le
+
+Etat
+Modification
+Modification
 
 Alinéa(s)
 3
@@ -4997,18 +5095,12 @@ Alinéa(s)
 
 211.01-48
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
-Modification
 
 (RA/FAO 13.11.2007)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2008
 
@@ -5032,7 +5124,7 @@ Modification
 
 (RA/FAO 15.07.2008)
 
-historique article
+historique
 
 ev le 01.09.2008
 
@@ -5088,20 +5180,24 @@ Modification
 Modification
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 03.10.2008)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 25.11.2008
+
+(RA/FAO 25.11.2008)
 
 bloc le 23.09.2008
 Actes liés
@@ -5115,10 +5211,6 @@ Alinéa(s)
 1 ch.1b
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Introduction
@@ -5126,10 +5218,10 @@ Introduction
 Introduction
 Introduction
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 Tableau des commentaires (LVCC)
 
@@ -5148,17 +5240,9 @@ T1
 Comm. A : La loi du 11.02.1970 sur l'organisation du Conseil d'Etat ( RSV 172.115) a modiﬁé la
 dénomination de certains départements cités dans la présente loi
 
-T2, C3, S5,
-Ss3
-Comm. A :
-
-T2, C3, S5,
-Ss4
-Comm. A :
-
 T3, C1, S3
-Comm. A : Actuellement autorité parentale selon loi fédérale du 25.06.1976 modiﬁant le CCS (ROLF 1977
-I, p. 237)
+Comm. A : Actuellement autorité parentale selon loi fédérale du 25.06.1976 modiﬁant le CCS (ROLF
+1977 I, p. 237)
 
 Art. 1
 
@@ -5180,13 +5264,6 @@ Comm. A : Loi du 25.11.1987 sur l'état civil ( RSV 211.11)
 Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 Comm. C : Voir aussi arrêté du 18.6.1965 relatif à la propriété par étages ( RSV 211.43.1)
 Comm. D : Code rural et foncier du 08.12.1987 ( RSV 211.41)
-Comm. E :
-Comm. E :
-Comm. F :
-Comm. F :
-Comm. G :
-Comm. G :
-Comm. h :
 
 Art. 7
 
@@ -5202,14 +5279,17 @@ lien vers article
 Comm. A : Voir loi du 25.11.1987 sur l'état civil ( RSV 211.11)
 Comm. B : Voir règlement du 23.12.1987 sur l'état civil, ainsi que Tarif du 15.05.1996 ﬁxant les
 émoluments perçus des particuliers par les oﬃciers de l'état civil et règlement du 23.12.1986
-ﬁxant l'indemnité annuelle et les émoluments alloués aux oﬃciers de l'état civil par l'Etat et les
-communes ( RSV 211.11.2)
+ﬁxant l'indemnité annuelle et les émoluments alloués aux oﬃciers de l'état civil par l'Etat et
+les communes ( RSV 211.11.2)
 
 Art. 12
 
 lien vers article
 
 Comm. A : Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
+
+Art. 12quater lien vers article
+Comm. A : Actuellement cette compétence appartient au Département de la santé et de l'action sociale
 
 Art. 14
 
@@ -5247,8 +5327,8 @@ Art. 22
 
 lien vers article
 
-Comm. A : Voir art. 5 ss loi du 13.09.1993 d'application de la loi fédérale du 04.10.1991 sur le droit foncier
-rural ( RSV 211.42)
+Comm. A : Voir art. 5 ss loi du 13.09.1993 d'application de la loi fédérale du 04.10.1991 sur le droit
+foncier rural ( RSV 211.42)
 
 Art. 24
 
@@ -5261,6 +5341,18 @@ Art. 26
 lien vers article
 
 Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
+
+Art. 26a
+
+lien vers article
+
+Comm. A : Le tarif n'a pas encore été adopté par le Conseil d'Etat
+
+Art. 26b
+
+lien vers article
+
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 29
 
@@ -5317,8 +5409,8 @@ Art. 71
 
 lien vers article
 
-Comm. A : Mod. par loi du 17.5.1999 sur l’adaptation terminologique de la législation vaudoise ensuite de
-la réforme de l’organisation judiciaire (R 1999, p. 159)
+Comm. A : Mod. par loi du 17.5.1999 sur l’adaptation terminologique de la législation vaudoise ensuite
+de la réforme de l’organisation judiciaire (R 1999, p. 159)
 
 Art. 77
 
@@ -5363,7 +5455,10 @@ lien vers article
 Comm. A : Voir règlement du 20.10.1982 concernant l'administration des tutelles et curatelles ( RSV
 211.255.1)
 
-Art. 118bis lien vers article
+Art. 118bis
+
+lien vers article
+
 Comm. A : Voir arrêté du 19.10.1983 sur l'Office du tuteur général ( RSV 211.255.5)
 
 Art. 123
@@ -5382,10 +5477,11 @@ Art. 138
 
 lien vers article
 
-Comm. A : Voir notamment Code rural et foncier du 08.12.1987 ( RSV 211.41); loi du 10.12.1991 sur les
-routes ( RSV 725.01); loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du
-domaine public ( RSV 731.01); loi du 03.12.1957 sur la police des eaux dépendant du domaine
-public ( RSV 721.01) et loi du 06.02.1891 sur les mines ( RSV 931.11)
+Comm. A : Voir notamment Code rural et foncier du 08.12.1987 ( RSV 211.41); loi du 10.12.1991 sur
+les routes ( RSV 725.01); loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau
+dépendant du domaine public ( RSV 731.01); loi du 03.12.1957 sur la police des eaux
+dépendant du domaine public ( RSV 721.01) et loi du 06.02.1891 sur les mines ( RSV
+931.11)
 
 Art. 138a
 
@@ -5407,8 +5503,9 @@ Art. 166
 
 lien vers article
 
-Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 813.11) et règlement du 13.11.1988
-d'application ( RSV 813.11.1)
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 813.11) et règlement
+du 28.11.2007 d'application de la loi fédérale du 15.12.2000 sur les produits chimiques (
+RSV 813.11.1)
 
 Art. 167
 
@@ -5428,10 +5525,16 @@ lien vers article
 
 Comm. A : Code rural et foncier du 08.12.1987 ( RSV 211.41)
 
-Art. 169bis lien vers article
+Art. 169bis
+
+lien vers article
+
 Comm. A : Voir aussi arrêté du 18.06.1965 relatif à la propriété par étages ( RSV 211.43.1)
 
-Art. 169ter lien vers article
+Art. 169ter
+
+lien vers article
+
 Comm. A : Voir aussi arrêté du 18.06.1965 relatif à la propriété par étages ( RSV 211.43.1)
 Comm. B : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
 
@@ -5459,11 +5562,12 @@ lien vers article
 
 Comm. A : Loi du 17.09.1974 sur la protection des eaux contre la pollution ( RSV 814.31)
 Comm. B : Loi du 03.12.1957 sur la police des eaux dépendant du domaine public ( RSV 721.01)
-Comm. C : Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public ( RSV
-731.01)
+Comm. C : Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (
+RSV 731.01)
 Comm. D : Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains ( RSV 721.09)
 Comm. E : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
-Comm. F : Actuellement loi du 25.11.1974 sur l'expropriation ( RSV 710.01); voir art.125 à 134 de cette loi
+Comm. F : Actuellement loi du 25.11.1974 sur l'expropriation ( RSV 710.01); voir art.125 à 134 de cette
+loi
 Comm. G : Abr. par loi du 09.09.1975 sur le logement ( RSV 840.11)
 Comm. H : Actuellement art. 132, al. 1er, loi du 04.12.1985 sur l'aménagement du territoire et les
 constructions ( RSV 700.11)
@@ -5496,9 +5600,9 @@ Art. 197
 
 lien vers article
 
-Comm. A : Voir décret du 02.09.1941 (R 1941, p. 289) abrogeant les décrets ayant accordé, avant 1912,
-la personnalité morale à diverses associations, fondations et autres institutions, ainsi que
-l'arrêté du 29.09.1941 sur le même objet (R 1941, p. 311)
+Comm. A : Voir décret du 02.09.1941 (R 1941, p. 289) abrogeant les décrets ayant accordé, avant
+1912, la personnalité morale à diverses associations, fondations et autres institutions, ainsi
+que l'arrêté du 29.09.1941 sur le même objet (R 1941, p. 311)
 
 Art. 198
 
@@ -5511,16 +5615,20 @@ Art. 198a
 lien vers article
 
 Comm. A : Mise à jour par l'art.2 de la loi du 02.12.2003 (2003 806)
+
 Art. 199
 
 lien vers article
 
 Comm. A : ROLF 1986, p. 122
 
-Art. 206bis lien vers article
+Art. 206bis
+
+lien vers article
+
 Comm. A : Voir arrêté du 18.06.1965 relatif à la propriété par étages ( RSV 211.43.1)
-Comm. B : Abr. par loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur
-le territoire ( RSV 211.61); voir art. 26 à 30 de cette loi
+Comm. B : Abr. par loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information
+sur le territoire ( RSV 211.61); voir art. 26 à 30 de cette loi
 
 Art. 207
 
@@ -5536,19 +5644,24 @@ Art. 208
 
 lien vers article
 
-Comm. A : Voir cependant art. 188 à 190 de la présente loi pour les hypothèques de droit public cantonal
+Comm. A : Voir cependant art. 188 à 190 de la présente loi pour les hypothèques de droit public
+cantonal
 
-Art. 210bis lien vers article
-Comm. A : Voir art. 1572 à 1582 Code civil vaudois (RO I, p. 68. En 1819, ce code n'a pas été publié dans
-le Recueil annuel de la législation vaudoise, mais a fait l'objet d'une impression séparée)
+Art. 210bis
+
+lien vers article
+
+Comm. A : Voir art. 1572 à 1582 Code civil vaudois (RO I, p. 68. En 1819, ce code n'a pas été publié
+dans le Recueil annuel de la législation vaudoise, mais a fait l'objet d'une impression
+séparée)
 Comm. B : Voir cependant art. 188 à 190 de la présente loi
 
 Art. 211
 
 lien vers article
 
-Comm. A : Actuellement loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information
-sur le territoire ( RSV 211.61)
+Comm. A : Actuellement loi du 23.05.1972 sur le registre foncier, le cadastre et le système de
+l'information sur le territoire ( RSV 211.61)
 
 Art. 213
 
