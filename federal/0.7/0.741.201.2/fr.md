@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocole du 1<sup>er</sup> mars 1973 sur les marques routières, additionnel à l'Accord européen complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20060328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20060328-fr-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20081125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20081125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ complétant la Convention sur la signalisation routière ouverte
 Conclu à Genève le 1er mars 1973
 Approuvé par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
-Entré en vigueur pour la Suisse le Il décembre 1992
+Entré en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 28 mars 2006)
+(Etat le 25 novembre 2008)
 
 Les Parties contractantes,
 Parties à la Convention sur la signalisation routière ouverte à la signature à Vienne le
@@ -335,7 +335,7 @@ que, sur toute la longueur de cette ligne et du côté de la chaussée où elle 
 8
 
 Mise à jour par les Amendements entrés en vigueur le 27 nov. 1995 (RO 1996 502) et
-l'Amendement entré en vigueur le 28 mars 2006 (RO 2007 3713).
+l’Amendement entré en vigueur le 28 mars 2006 (RO 2007 3713).
 
 Signalisation routière – prot. add.
 
@@ -670,16 +670,16 @@ Signalisation routière – prot. add.
 
 0.741.201.2
 
+Diagramme A-2
+Marquage des chaussées à double sens de circulation et à deux voies
+
 17
 
 0.741.201.2
 
-Circulation routière
-
-Diagramme A-2
-Marquage des chaussées à double sens de circulation et à deux voies
-
 18
+
+Circulation routière
 
 Signalisation routière – prot. add.
 
@@ -1196,19 +1196,21 @@ Circulation routière
 
 Signalisation routière – prot. add.
 
-Champ d’application du Protocole le 15 juin 2004
+Champ d’application le 25 novembre 20087
 Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
+Albanie
 Allemagne*
 Autriche*
 Bélarus*
 Belgique
-Bosnie-Herzégovine
-Bulgarie
+Bosnie et Herzégovine
+Bulgarie*
 Danemark*
 Finlande*
 Géorgie
@@ -1217,15 +1219,18 @@ Hongrie*
 Italie
 Luxembourg
 Macédoine
+Monténégro
+Pays-Bas* a
 Pologne*
 République tchèque*
 Russie*
-Serbie-et-Monténégro
+Serbie
 Slovaquie*
 Suède*
 Suisse*
 Ukraine*
 
+6 juin
 3 août
 11 août
 25 avril
@@ -1240,6 +1245,8 @@ Ukraine*
 7 février
 25 novembre
 20 décembre
+23 octobre
+8 novembre
 23 août
 2 juin
 6 avril
@@ -1249,13 +1256,20 @@ Ukraine*
 11 décembre
 9 mai
 
+*
+
+a
+
+7
+
 Entrée en vigueur
 
+2005 A
 1978
 1981
 1984 A
 1988
-1994S
+1994 S
 1978 A
 1986 A
 1985 A
@@ -1265,6 +1279,8 @@ Entrée en vigueur
 1997 A
 1975
 1999 S
+2006 S
+2007 A
 1984 A
 1993 S
 1984 A
@@ -1274,6 +1290,7 @@ Entrée en vigueur
 1991
 1984 A
 
+6 juin
 25 avril
 25 avril
 25 avril
@@ -1288,6 +1305,8 @@ Entrée en vigueur
 7 février
 25 avril
 17 novembre
+3 juin
+8 novembre
 23 août
 1er janvier
 25 avril
@@ -1297,6 +1316,7 @@ Entrée en vigueur
 11 décembre
 9 mai
 
+2006
 1985
 1985
 1985
@@ -1311,6 +1331,8 @@ Entrée en vigueur
 1998
 1985
 1991
+2006
+2008
 1985
 1993
 1985
@@ -1320,15 +1342,15 @@ Entrée en vigueur
 1992
 1985
 
-* Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
 
-Réserves et déclarations
-Allemagne
-Réserve:
-Annexe, paragraphe 6
-(Paragraphe 2 de l’article 29 de la convention):
-La République fédérale d’Allemagne ne se considère pas liée par l’obligation de
-peindre en jaune les lignes en zigzag indiquant les emplacements où le stationnement est interdit.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 79
 
@@ -1336,47 +1358,7 @@ peindre en jaune les lignes en zigzag indiquant les emplacements où le stationn
 
 Circulation routière
 
-Autriche
-Réserve:
-Le paragraphe 6 de l’Annexe au Protocole sur les marques routières additionnel à
-l’Accord européen complétant la Convention sur la signalisation routière (concernant l’article 29 de la convention) sera appliqué, à l’exception de la disposition qui
-se réfère au paragraphe 2 et stipule que les marques routières doivent être blanches.
-Bélarus
-Le Bélarus ne se considère pas lié par les dispositions de l’article 9 du protocole.
-Danemark
-Les réserves faites par le Danemark à l’égard de la convention et de l’accord sont
-aussi applicables au présent protocole.
-Réserve:
-Au paragraphe 4 de l’annexe, faisant référence au paragraphe 5 de l’article 27, relatif
-aux marques indiquant les pistes cyclables.
-Finlande
-Réserve:
-S’agissant du paragraphe 6 de l’annexe (modification du paragraphe 2 de l’article 29
-de la convention, la Finlande se réserve le droit d’utiliser la couleur jaune pour marquer la ligne continue délimitant les voies correspondant à des sens de circulation
-opposés.
-Hongrie
-Même réserve que le Bélarus.
-Pologne
-La Pologne ne se considère pas liée par les dispositions de l’article 9 du protocole.
-Déclaration:
-Toutes les marques routières prévues au point 6, paragraphe 2, de l’annexe dudit
-protocole seront de couleur blanche.
-République tchèque
-Même réserve que le Bélarus.
-Russie
-Même réserve que le Bélarus.
-Slovaquie
-Même réserve que le Bélarus.
-
-80
-
-Signalisation routière – prot. add.
-
-0.741.201.2
-
-Suède
-Les réserves faites par la Suède à l’égard de la convention et de l’accord sont aussi
-applicables au présent protocole.
+Réserves et déclarations
 Suisse
 Réserves:
 Ad chiffre 4 de l’annexe (article 27, paragraphe 5, de la convention)
@@ -1385,13 +1367,5 @@ forme prévue au chiffre 4 de, l’annexe.
 Ad chiffre 6 de l’annexe (article 29, paragraphe 2, de la convention)
 La Suisse ne se considère pas liée par l’article 29, paragraphe 2, 1re et 2e phrases, de
 la convention, dans la version du chiffre 6 de l’annexe.
-Ukraine
-Même réserve que le Bélarus.
 
-81
-
-0.741.201.2
-
-82
-
-Circulation routière
+80
