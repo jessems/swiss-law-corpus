@@ -3,96 +3,93 @@ jurisdiction: "GL"
 number: "VI C/4/1"
 title: "Gebührentarif für die Einwohnerkontrollen"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36665/de"
+version: "2008-11-25"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/4/1/versions/922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7303"
-format: "pdf"
+format: "lexwork"
 ---
 
 VI C/4/1
-Gebührentarif für die Einwohnerkontrollen
-(Erlassen vom Regierungsrat am 2. März 2004)
+
+Gebührentarif für die Einwohnerkontrollen \*
+
+Vom 02.03.2004 (Stand 25.11.2008)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 b der Kantonsverfassung1) und Artikel 14 des Gesetzes vom 1. Mai 1983 über Niederlassung und Aufenthalt2),
+
+gestützt auf Artikel 99 b der Kantonsverfassung[^1] und Artikel 14 des Gesetzes vom 1. Mai 1983 über Niederlassung und Aufenthalt[^2], \*
+
 verordnet:
 
-I.
-Die Polizeivorsteher sind berechtigt, folgende Gebühren zu erheben:
-1. Anmeldegebühr
-20 Franken
-2. Erneuerung der Wochenaufenthaltsbewilligung
-40 Franken
-3. Heimatausweise
-a. für die Ausstellung eines Heimatausweises
-15 Franken
-b. für die Verlängerung eines Heimatausweises
-10 Franken
-4. Für die nachfolgend aufgeführten Amtshandlungen dürfen
-berechnet werden:
-a. für ein Leumundszeugnis
-15 Franken
-b. für eine Wohnsitzbescheinigung (Grundtaxe)
-15 Franken
-c. für eine Identitätskarte für Erwachsene
-70 Franken
-d. für eine Identitätskarte für Kinder
-35 Franken
-e. für einen Pass für Erwachsene
-125 Franken
-f. für einen Pass für Kinder
-60 Franken
-g. für einen provisorischen Pass
-100 Franken
-h. für einen Pass und Identitätskarte für Erwachsene
-138 Franken
-i. für einen Pass und Identitätskarte für Kinder
-73 Franken
-k. Zustellgebühr für nicht abgeholte Ausweisschriften
-10 Franken
-l. für die Unterschriftenbestätigung
-5 Franken
-m. für ein Gesuch um Erteilung eines Lernfahrausweises
-5 Franken
-n. für Auskünfte über Personalien
-15 Franken
-o. für die Umschreibung einer Niederlassungsbewilligung
-20 Franken
-5. Barauslagen wie Porti, Telefonspesen usw. sind zu den
-obigen Tarifen hinzuzurechnen.
-6. Ausserordentliche Spesen sowie weitere zeitliche
-Aufwendungen (Wohnsitzbestätigungen usw.) werden
-zusätzlich belastet.
+###### Art. 1
 
-1) GS I A/1/1
-2)
+<sup>1</sup> Die Einwohnerkontrollen sind berechtigt, folgende Gebühren zu erheben: \*
 
-GS I C/21/2
+- 1. Anmeldegebühr
+- 2. Erneuerung der Wochenaufenthaltsbewilligung
+- 3. Heimatausweise
+  -  für die Ausstellung eines Heimatausweises
+  -  für die Verlängerung eines Heimatausweises
+- 4. Für die nachfolgend aufgeführten Amtshandlungen dürfen berechnet werden:
+  -  für ein Leumundszeugnis
+  -  für eine Wohnsitzbescheinigung (Grundtaxe)
+  -  für eine Identitätskarte für Erwachsene
+  -  für eine Identitätskarte für Kinder
+  -  für einen Pass für Erwachsene
+  -  für einen Pass für Kinder
+  -  für einen provisorischen Pass
+  -  für einen Pass und Identitätskarte für Erwachsene
+  -  für einen Pass und Identitätskarte für Kinder
+  -  Zustellgebühr für nicht abgeholte Ausweisschriften
+  -  für die Unterschriftenbestätigung
+  -  für ein Gesuch um Erteilung eines Lernfahrausweises
+  -  für Auskünfte über Personalien
+  -  für die Umschreibung einer Niederlassungsbewilligung
+- 5. \* Aufbewahrung und Registrierung erbrechtlicher Urkunden
+- 6. \* Barauslagen wie Porti, Telefonspesen usw. sind zu den obigen Tarifen hinzuzurechnen.
+- 7. \* Ausserordentliche Spesen sowie weitere zeitliche Aufwendungen (Wohnsitzbestätigungen usw.) werden zusätzlich belastet.
 
-7. 5. 2006 – 30/31
+###### Art. 2
 
-1
+<sup>1</sup> Die Einwohnerkontrollen dürfen für ihre Bemühungen folgende Provisionen verrechnen: \*
 
-VI C/4/1
+- 1. \* …
+- 2. für die Ausstellung von (Jugend-) Fischereipatenten, pro Patent
+- 3. für den Einzug der Hundetaxen, pro Hundezeichen
 
-Einwohnerkontrollen – Gebührentarif
+###### Art. 3
 
-II.
-Die Polizeivorsteher dürfen für ihre Bemühungen folgende Provisionen verrechnen:
-1. . . . . . .**
-2. für die Ausstellung von (Jugend-) Fischereipatenten,
-pro Patent
-10 Prozent, höchstens 15 Franken
-3. für den Einzug der Hundetaxen, pro Hundezeichen
-6.50 Franken
+<sup>1</sup> Dieser Tarif tritt auf den 1. Juli 2004 in Kraft und ersetzt den Gebührentarif für die Polizeivorsteher vom 19. November 1991.
 
-III.
-Dieser Tarif tritt auf den 1. Juli 2004 in Kraft und ersetzt den Gebührentarif
-für die Polizeivorsteher vom 19. November 1991.
-Änderung des Gebührentarifs:
-RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
-Titel, Ingress (n), Ziff. II 1. (+) in Kraft ab Landsgemeinde 2006
+SBE IX/2 72
 
-** Aufgehoben RR 21. März 2006 per LG 2006
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 02.03.2004 | 01.07.2004 | Erlass | Erstfassung | SBE IX/2 72 |
+| 21.03.2006 | 07.05.2006 | Erlasstitel | geändert | SBE IX/7 366 |
+| 21.03.2006 | 07.05.2006 | Ingress | geändert | SBE IX/7 366 |
+| 21.03.2006 | 07.05.2006 | Art. 2 Abs. 1, 1. | aufgehoben | SBE IX/7 366 |
+| 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1 | geändert | SBE XI/1 50 |
+| 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1, 5. | geändert | SBE XI/1 50 |
+| 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1, 6. | geändert | SBE XI/1 50 |
+| 25.11.2008 | 25.11.2008 | Art. 1 Abs. 1, 7. | eingefügt | SBE XI/1 50 |
+| 25.11.2008 | 25.11.2008 | Art. 2 Abs. 1 | geändert | SBE XI/1 50 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.03.2004 | 01.07.2004 | Erstfassung | SBE IX/2 72 |
+| Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 366 |
+| Ingress | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 366 |
+| Art. 1 Abs. 1 | 25.11.2008 | 25.11.2008 | geändert | SBE XI/1 50 |
+| Art. 1 Abs. 1, 5. | 25.11.2008 | 25.11.2008 | geändert | SBE XI/1 50 |
+| Art. 1 Abs. 1, 6. | 25.11.2008 | 25.11.2008 | geändert | SBE XI/1 50 |
+| Art. 1 Abs. 1, 7. | 25.11.2008 | 25.11.2008 | eingefügt | SBE XI/1 50 |
+| Art. 2 Abs. 1 | 25.11.2008 | 25.11.2008 | geändert | SBE XI/1 50 |
+| Art. 2 Abs. 1, 1. | 21.03.2006 | 07.05.2006 | aufgehoben | SBE IX/7 366 |
+
+[^1]: GS I A/1/1
+[^2]: GS I C/21/2 (Neu: Art. 20 EG zum Registerharmonisierungsgesetz)
