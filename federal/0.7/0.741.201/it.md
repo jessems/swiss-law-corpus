@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20060328-it-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20081125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20081125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19782
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 28 marzo 2006)
+(Stato 25 novembre 2008)
 
 Le Parti contraenti,
 Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna
@@ -97,7 +97,7 @@ firmato a Ginevra il 13 dicembre 1957.
 
 2
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 0.741.201
 
@@ -205,7 +205,7 @@ articolo.
 
 4
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 0.741.201
 
@@ -306,7 +306,7 @@ f)
 
 l’abrogazione del presente Accordo ai sensi dell’articolo 8.
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 0.741.201
 
@@ -363,7 +363,7 @@ iscrizioni precedenti potranno essere mantenuti accanto a quelli previsti dalla 
 Aggiornato dagli emendamenti entrati in vigore il 27 nov. 1995 (RU 1997 1368) ed il
 28 mar. 2006 (RU 2007 3711).
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 0.741.201
 
@@ -442,7 +442,7 @@ Questo articolo sarà redatto come segue:
 
 10
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 0.741.201
 
@@ -544,7 +544,7 @@ impiegato il simbolo A, 26a o, all’occorrenza, il simbolo A, 27.»
 
 12
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 0.741.201
 
@@ -630,7 +630,7 @@ I segnali E, 7a , E, 7b e E, 7c sono esempi di segnali che indicano l’entrata 
 un centro abitato.
 14
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 b)
 
@@ -711,7 +711,7 @@ sono utilizzati.»
 
 0.741.201
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
 Annesso – Appendice5
 C, 3m
@@ -752,9 +752,9 @@ Legenda dei colori
 
 0.741.201
 
-Segnaletica stradale - Acc. europeo
+Segnaletica stradale. Acc. europeo
 
-Campo d’applicazione dell’Accordo il 15 giugno 2004
+Campo d’applicazione il 25 novembre 20086
 Stati partecipanti
 
 Ratifica
@@ -762,11 +762,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Austria
 Belarus*
 Belgio
 Bosnia e Erzegovina
-Bulgaria*
+Bulgaria
+Ceca, Repubblica*
 Danimarca*
 Estonia*
 Finlandia*
@@ -779,22 +781,25 @@ Lettonia
 Lituania
 Lussemburgo
 Macedonia
+Montenegro
+Paesi Bassi* a
 Polonia*
-Repubblica Ceca*
 Romania*
 Russia*
-Serbia e Montenegro
+Serbia
 Slovacchia*
 Svezia*
 Svizzera*
 Ucraina*
 Ungheria*
 
+6 giugno
 11 agosto
 17 dicembre
 16 novembre
 12 gennaio
 28 dicembre
+2 giugno
 3 novembre
 30 novembre
 1° aprile
@@ -807,8 +812,9 @@ Ungheria*
 31 gennaio
 25 novembre
 20 dicembre
+23 ottobre
+8 novembre
 23 agosto
-2 giugno
 9 dicembre
 27 settembre
 12 marzo
@@ -820,13 +826,19 @@ Ungheria*
 
 *
 
+a
+
+6
+
 Entrata in vigore
 
+2005
 1981
 1974 A
 1988
 1994 S
 1978 A
+1993 S
 1986
 1993 A
 1985
@@ -839,8 +851,9 @@ Entrata in vigore
 1992 A
 1975
 1999 S
+2006 S
+2007 A
 1984 A
-1993 S
 1980
 1974 A
 2001 S
@@ -850,11 +863,13 @@ Entrata in vigore
 1974 A
 1976
 
+6 giugno
 11 agosto
 3 agosto
 16 novembre
 6 marzo
 28 dicembre
+1° gennaio
 3 novembre
 30 novembre
 1° aprile
@@ -867,8 +882,9 @@ Entrata in vigore
 31 gennaio
 3 agosto
 17 novembre
+3 giugno
+8 novembre
 23 agosto
-1° gennaio
 9 dicembre
 3 agosto
 27 aprile
@@ -878,11 +894,13 @@ Entrata in vigore
 3 agosto
 3 agosto
 
+2006
 1982
 1979
 1989
 1992
 1979
+1993
 1987
 1994
 1986
@@ -895,8 +913,9 @@ Entrata in vigore
 1993
 1979
 1991
+2006
+2008
 1985
-1993
 1981
 1979
 1992
@@ -907,11 +926,14 @@ Entrata in vigore
 1979
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 19
 
