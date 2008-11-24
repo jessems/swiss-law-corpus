@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protokoll vom 1. März 1973 über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20060328-de-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20081125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20081125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 28. März 2006)
+(Stand am 25. November 2008)
 
 Die Vertragsparteien
 die auch Vertragsparteien des am 8. November 19683 in Wien zur Unterzeichnung
@@ -84,7 +84,7 @@ sich aus der Anwendung des Artikels 39 des am 8. November 1968 in Wien zur
 Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen ergebenden Tag, so tritt dieses Protokoll zu dem letztgenannten Zeitpunkt nach Absatz 1
 in Kraft.
 Art. 5
-Im Verhältnis unter den Vertragsparteien hebt dieses Protokoll bei seinem Inkrafttreten die Bestimmungen hinsichtlich des Protokolls über Strassenverkehrszeichen der
+Im Verhältnis unter den Vertragsparteien hebt dieses Protokoll bei seinem Inkrafttreten die Bestimmungen hinsichtlich des Protokolls über Strassenverkehrszeichen
 
 2
 
@@ -92,8 +92,7 @@ Prot. über Strassenmarkierungen
 
 0.741.201.2
 
-am 16. September 1950 in Genf unterzeichneten Europäischen Zusatzvereinbarung
-zum Abkommen über den Strassenverkehr und zum Protokoll über Strassenverkehrszeichen des Jahres 1949, das in Genf am 16. Dezember 1955 unterzeichnete
+der am 16. September 1950 in Genf unterzeichneten Europäischen Zusatzvereinbarung zum Abkommen über den Strassenverkehr und zum Protokoll über Strassenverkehrszeichen des Jahres 1949, das in Genf am 16. Dezember 1955 unterzeichnete
 Übereinkommen über die Kennzeichnung der Baustellen und das am 13. Dezember
 1957 unterzeichnete Europäische Übereinkommen über Strassenmarkierungen auf
 und ersetzt sie.
@@ -171,9 +170,8 @@ kann der Anhang dieses Protokolls im Einvernehmen zwischen den zuständigen
 Verwaltungen aller Vertragsparteien abgeändert werden. Wenn die Verwaltung einer
 Vertragspartei erklärt hat, dass sie ihr Einverständnis auf Grund ihrer innerstaatlichen Rechtsvorschriften von der Einwirkung einer Sondergenehmigung oder von der
 Zustimmung eines gesetzgebenden Organs abhängig machen muss, so gilt die Zustimmung der zuständigen Verwaltung der betreffenden Vertragspartei zu der Änderung des Anhangs erst von dem Zeitpunkt ab als gegeben, an dem diese Verwaltung
-dem Generalsekretär erklärt, dass die erforderlichen Genehmigungen oder Zustimmungen erwirkt wurden. Dieses Übereinkommen zwischen den zuständigen Verwaltungen kann eine Bestimmung vorsehen, nach der die früheren Bestimmungen des
-Anhangs während einer Übergangsfrist ganz oder teilweise mit den neuen Bestimmungen in Kraft bleiben. Der Generalsekretär setzt den Zeitpunkt des Inkrafttretens
-der neuen Bestimmungen fest.
+dem Generalsekretär erklärt, dass die erforderlichen Genehmigungen oder Zustimmungen erwirkt wurden. Dieses Übereinkommen zwischen den zuständigen Verwaltungen kann eine Bestimmung vorsehen, nach der die früheren Bestimmungen
+des Anhangs während einer Übergangsfrist ganz oder teilweise mit den neuen Bestimmungen in Kraft bleiben. Der Generalsekretär setzt den Zeitpunkt des Inkrafttretens der neuen Bestimmungen fest.
 8. Jeder Staat notifiziert dem Generalsekretär bei der Unterzeichnung, der Ratifikation oder dem Beitritt die Bezeichnung und Anschrift seiner zuständigen Verwaltung
 für die Abgabe des in Absatz 7 vorgesehenen Einverständnisses.
 
@@ -223,8 +221,7 @@ Strassenverkehr
 Art. 11
 1. Jeder Staat kann bei der Unterzeichnung dieses Protokolls oder bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass er sich durch Artikel
 9 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber einer
-Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 9 nicht
-gebunden.
+Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 9 nicht gebunden.
 2. Andere Vorbehalte zu diesem Protokoll als die nach Absatz 1 sind zulässig, wenn
 sie schriftlich erklärt und, wenn sie vor der Hinterlegung der Ratifikations- oder
 Beitrittsurkunde erklärt wurden, in dieser Urkunde bestätigt werden.
@@ -339,8 +336,8 @@ Parken verboten ist, gelb sein;
 
 –
 
-muss die am Rand des Gehwegs oder der Fahrbahn angebrachte ununterbrochene oder unterbrochene Linie, die anzeigt, dass das Halten oder das
-Parken verboten oder beschränkt sind, gelb sein;»
+muss die am Rand des Gehwegs oder der Fahrbahn angebrachte ununterbrochene oder unterbrochene Linie, die anzeigt, dass das Halten oder das Parken
+verboten oder beschränkt sind, gelb sein;»
 Bereinigt gemäss der am 27. Nov. 1995 in Kraft getretenen Änd. (AS 1996 502) und der
 am 28. März 2006 in Kraft getretenen Änd. (AS 2007 3713).
 
@@ -1152,13 +1149,14 @@ Prot. über Strassenmarkierungen
 
 Strassenverkehr
 
-Geltungsbereich des Protokolls am 15. Juni 2004
+Geltungsbereich des Protokolls am 25. November 20088
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Albanien
 Belarus*
 Belgien
 Bosnien und Herzegowina
@@ -1171,17 +1169,20 @@ Griechenland
 Italien
 Luxemburg
 Mazedonien
+Montenegro
+Niederlande* a
 Österreich*
 Polen*
 Russland *
 Schweden*
 Schweiz*
-Serbien und Montenegro
+Serbien
 Slowakei*
 Tschechische Republik*
 Ukraine*
 Ungarn*
 
+6. Juni
 25. April
 16. November
 12. Januar
@@ -1194,6 +1195,8 @@ Ungarn*
 7. Februar
 25. November
 20. Dezember
+23. Oktober
+8. November
 11. August
 23. August
 6. April
@@ -1207,8 +1210,15 @@ Ungarn*
 
 *
 
-In-Kraft-Treten
+a
 
+8
+
+78
+
+Inkrafttreten
+
+2005 B
 1984 B
 1988
 1994 N
@@ -1221,9 +1231,11 @@ In-Kraft-Treten
 1997 B
 1975
 1999 N
+2006 N
+2007 B
 1981
 1984 B
-1984 B
+1984
 1985 B
 1991
 2001 N
@@ -1232,6 +1244,7 @@ In-Kraft-Treten
 1984 B
 1976
 
+6. Juni
 25. April
 16. November
 6. März
@@ -1244,6 +1257,8 @@ In-Kraft-Treten
 7. Februar
 25. April
 17. November
+3. Juni
+8. November
 25. April
 23. August
 25. April
@@ -1255,6 +1270,7 @@ In-Kraft-Treten
 9. Mai
 25. April
 
+2006
 1985
 1989
 1992
@@ -1267,6 +1283,8 @@ In-Kraft-Treten
 1998
 1985
 1991
+2006
+2008
 1985
 1985
 1985
@@ -1278,72 +1296,33 @@ In-Kraft-Treten
 1985
 1985
 
-Vorbehalte und Erklärungen siehe hiernach.
-
 Vorbehalte und Erklärungen
-Belarus
-Belarus betrachtet sich durch die Bestimmungen von Artikel 9 des Protokolls nicht
-als gebunden.
-Dänemark
-Die Vorbehalte Dänemarks zum Übereinkommen und zum Zusatzübereinkommen
-finden auch auf das Protokoll Anwendung.
-Vorbehalt
-zu Nummer 4 des Anhangs betreffend Artikel 27 Absatz 5 (über die Markierung von
-Radfahrwegen).
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa
 
-78
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 Prot. über Strassenmarkierungen
 
 0.741.201.2
 
-Deutschland
-Vorbehalt
-zu Absatz 6 des Anhangs
-(Art. 29 Abs. 2 des Übereinkommens ):
-Die Bundesrepublik Deutschland betrachtet sich nicht daran gebunden, dass die
-Zickzack-Linien zur Kennzeichnung der Flächen, auf denen das Parken verboten ist,
-gelb sein müssen.
-Finnland
-Vorbehalt
-In bezug auf Nummer 6 des Anhangs (Änderung des Artikels 29 Absatz 2 des Übereinkommens behält sich Finnland das Recht vor, für die ununterbrochene Linie
-zwischen den entgegengesetzten Fahrtrichtungen gelbe Farbe zu verwenden.
-Österreich
-Vorbehalt
-Auf Ziffer 6 des Anhangs zum Protokoll über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen
-(zu Artikel 29 des Übereinkommens) wird jene Bestimmung nach Absatz 2 nicht
-angewendet, derzufolge die Strassenmarkierungen weiss sein müssen.
-Polen
-Polen betrachtet sich durch die Bestimmungen von Artikel 9 des Protokolls nicht als
-gebunden.
-Erklärung
-Alle unter Punkt 6 Absatz 2 des Anhangs des Protokolls vorgesehenen Strassenmarkierungen werden weiss sein.
-Russland
-Gleicher Vorbehalt wie Belarus.
-Schweden
-Die Vorbehalte Schwedens zum Übereinkommen und zum Zusatzübereinkommen
-finden auch auf das Protokoll Anwendung.
+Vorbehalte und Erklärungen
 Schweiz
 Vorbehalte
 Zu Ziffer 4 des Anhangs (Art. 27 Abs. 5 des Übereinkommens )
 Die Schweiz wendet Artikel 27 Absatz 5 des Übereinkommens nicht in der Form
 von Ziffer 4 des Anhangs an.
+Zu Ziffer 6 des Anhangs (Art. 29 Abs. 2 des Übereinkommens)
+Die Schweiz betrachtet sich nicht an Artikel 29 Absatz 2 Sätze 1 und 2 des Übereinkommens in der Fassung von Ziffer 6 des Anhangs gebunden.
 
 79
 
 0.741.201.2
 
-Strassenverkehr
-
-Zu Ziffer 6 des Anhangs (Art. 29 Abs. 2 des Übereinkommens)
-Die Schweiz betrachtet sich nicht an Artikel 29 Absatz 2 Sätze 1 und 2 des Übereinkommens in der Fassung von Ziffer 6 des Anhangs gebunden.
-Slowakei
-Gleicher Vorbehalt wie Belarus.
-Tschechische Republik
-Gleicher Vorbehalt wie Belarus.
-Ukraine
-Gleicher Vorbehalt wie Belarus.
-Ungarn
-Gleicher Vorbehalt wie Belarus.
-
 80
+
+Strassenverkehr
