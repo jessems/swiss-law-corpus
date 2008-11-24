@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2008-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20080115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20080115-fr-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20081125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20081125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 15 janvier 2008)
+(Etat le 25 novembre 2008)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -42,8 +42,7 @@ Accord, des primes de rationalisation accordées par Ebauches S.A. et l’ASUAG 
 de l’abolition simultanée du contingent visé au point B 3 b de l’Accord précité,
 Sont convenus de ce qui suit:
 Art. 1
-Les réductions tarifaires prévues aux articles premier et 5 de l’Accord du 30 juin
-19674 entrent en vigueur en même temps que le présent Accord.
+Les réductions tarifaires prévues aux art. 1er et 5 de l’Accord du 30 juin 19674 entrent en vigueur en même temps que le présent Accord.
 
 RO 1972 3373; FF 1972 II 645
 1
@@ -97,9 +96,8 @@ Chambre Suisse de l’Horlogerie par les organisations horlogères communautaire
 
 c)
 
-Dans le cas où les exigences du contrôle technique légal en Suisse ne
-seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander
-la radiation des calibres d’ébauches concernés figurant sur la liste et notifie
+Dans le cas où les exigences du contrôle technique légal en Suisse ne seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander la
+radiation des calibres d’ébauches concernés figurant sur la liste et notifie
 cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
 peut recourir à la procédure prévue au par. 3 du présent article dans un délai
 de deux mois.
@@ -269,8 +267,8 @@ la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999
 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du
 30 août 2005 (RO 2005 4391) du 4 oct. 2005 (RO 2005 4683), la modification entrée en
 vigueur le 11 oct. 2005 (RO 2005 4701), la modification entrée en vigueur le
-30 août 2007 (RO 2007 4123) et la modification entrée en vigueur le 15 janvier 2008
-(RO 2008 93).
+30 août 2007 (RO 2007 4123), la modification entrée en vigueur le 15 janvier 2008
+(RO 2008 93) et la modification entrée en vigueur le 25 nov. 2008 (RO 2008 5397 6259).
 
 5
 
@@ -510,25 +508,119 @@ Quartz analogique, 3 aiguilles date
 7
 
 0.632.290.131
-
-Tarifs douaniers
-
 J321/103–111/2
 638–63/4 8
 2320/103–101/2
 2321/103–111/2
-267-130 6 ¾ 8
-326-101 6 ¾ 8
-326-130 6 ¾ 8
-326-168 6 ¾ 8
-326-1301 6 ¾ 8
-336-101 6 ¾ 8
-336-130 6 ¾ 8
-336-168 6 ¾ 8
-638-1011 6 ¾ 8
-638-1301 6 ¾ 8
-K62-131 6 ¾ 8
-K62-132 6 ¾ 8
+267-130
+6¾8
+326-101
+6¾8
+326-130
+6¾8
+326-168
+6¾8
+326-1301
+6¾8
+336-101
+6¾8
+336-130
+6¾8
+336-168
+6¾8
+638-1011
+6¾8
+638-1301
+6¾8
+K62-131
+6¾8
+K62-132
+6¾8
+222-130
+222-1332
+228-130
+228-1332
+238-101
+238-103
+338-103
+338-133
+K83-103
+K83-104
+220-130
+220-1332
+230-103
+330-103
+330-133
+2330-103
+331-103
+331-133
+1198-101
+1198-103
+1198-104
+2331-103
+8171-201
+8171-202
+8171-204
+8172-220
+8173
+
+7¾
+7¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+10 ½
+10 ½
+10 ½
+10 ½
+10 ½
+10 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+
+8174-201
+8174-220
+8175
+8270
+8271
+8272
+1198-105
+9001-1300
+9001-7300
+9002-1300
+
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+13
+14
+14
+14
+
+9002-7300
+
+14
+
+8
+
+Tarifs douaniers
 
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles
@@ -588,94 +680,40 @@ Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
 alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
 alarme, LCD
-Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
-
-222-130
-222-1332
-228-130
-228-1332
-238-101
-238-103
-338-103
-338-133
-K83-103
-K83-104
-220-130
-220-1332
-230-103
-330-103
-330-133
-2330-103
-331-103
-331-133
-1198-101
-1198-103
-1198-104
-2331-103
-8171-201
-8171-202
-8171-204
-8172-220
-8173
-
-7¾
-7¾
-8¾
-8¾
-8¾
-8¾
-8¾
-8¾
-8¾
-8¾
-10 ½
-10 ½
-10 ½
-10 ½
-10 ½
-10 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-
-8174-201 11 ½
-8174-220 11 ½
-8175
-11 ½
-8270
-11 ½
-8271
-11 ½
-8272
-11 ½
-1198-105 13
-9001-1300 14
-9001-7300 14
-9002-1300 14
-9002-7300 14
-9003-1300 14
-
-8
 
 Produits horlogers – Ac. complémentaire avec la CEE
 
-9003-7300 14
-9004-1310 14
-9004-7310 14
-9005-1310 14
-9005-7310 14
-9101-7300 14
+9003-1300
+
+14
+
+9003-7300
+
+14
+
+9004-1310
+
+14
+
+9004-7310
+
+14
+
+9005-1310
+
+14
+
+9005-7310
+
+14
+
+9101-7300
+
+14
 
 0.632.290.131
 
+Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
 alarme LCD
 Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
 alarme LCD
@@ -766,23 +804,17 @@ Compteur d’addition capacité, 30/60 min., Echap. ancre
 Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
 Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
 
-PUW
-33/4×6 PUW 211
-51/2×8 PUW 111
-63/4×8 PUW 900
-63/4×8 PUW 910
-
-Quartz analog., ohne Sekunde, Höhe 1,90 mm
-Quartz analog., ohne Sekunde, Höhe 1,20 mm
-Quartz analog., Mittelsekunde, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Höhe 2,50 mm
-
 9
 
 0.632.290.131
 
 Tarifs douaniers
 
+PUW
+33/4×6 PUW 211
+51/2×8 PUW 111
+63/4×8 PUW 900
+63/4×8 PUW 910
 51/2 PUW 500
 51/2 PUW 510
 73/4 PUW 920
@@ -805,6 +837,10 @@ Tarifs douaniers
 63/4×8 PUW 310
 111/2 PUW 255
 
+Quartz analog., ohne Sekunde, Höhe 1,90 mm
+Quartz analog., ohne Sekunde, Höhe 1,20 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Höhe 2,50 mm
 Quartz analog., ohne Sekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Höhe 2,50 mm
@@ -865,10 +901,6 @@ TT 7539–111/2
 TT 7549–111/2
 TT 7591–111/2
 TT 7599–111/2
-TT 7334–13
-TT 7331–13
-TT 73310–13
-TT 7335–13
 
 10
 
@@ -888,26 +920,31 @@ Quartz analogique, seconde au centre, jour, date, mois, phase de lune
 Quartz analogique, seconde au centre, date, marée
 Quartz analogique, seconde au centre, marée, coefficient des marées,
 phase de lune, date
+
+Produits horlogers – Ac. complémentaire avec la CEE
+
+TT 7334–13
+
+0.632.290.131
+
 Quartz analogique, seconde au centre, deuxième fuseau et
 convertisseur
 Quartz analogique, seconde au centre, grande date à 12h
 Quartz analogique, petite seconde, grande date à 12h
 Quartz analogique, seconde au centre, jour, date, grand semainier
-
-Produits horlogers – Ac. complémentaire avec la CEE
-
-TT 73350–13
-TT 731–131/4
-TT 741–131/4
-
-0.632.290.131
-
 à 12h
 Quartz analogique, petite seconde, jour, date, grand semainier à 12h
 Mouvement à ancre mécanique, double barillet, remontage
 automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
+
+TT 7331–13
+TT 73310–13
+TT 7335–13
+TT 73350–13
+TT 731–131/4
+TT 741–131/4
 
 Société FRALSEN
 131/2
@@ -940,6 +977,43 @@ automatique de la déclinaison et 2e fuseau horaire
 Quartz 6 aiguilles, avec affichage des heures, minutes,
 secondes dans 24 villes du monde, date à guichet et
 heure d’été avec réglage des saisons
+
+Société Berthet Horlogerie
+FW98RM
+
+16 1/2
+
+FW98RML
+
+16 1/2
+
+FW97SQ
+
+16 1/2
+
+FW98AUTO 16 1/2
+FW98 RETRO 16 1/2
+FW98 REGUL16 1/2
+FW98WT
+
+16 1/2
+
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+heure/minute centrale, petite seconde à 6 h, indicateur de réserve
+de marche à 11 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+heure/minute centrale, petite seconde à 6h, indicateur de réserve
+de marche à 11 h, phase de lune sous la seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm,
+heure/minute centrale, découpe squelette intégrale du mouvement
+Mouvement mécanique automatique à masse centrale 17 rubis,
+37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
+à6h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.80 mm,
+heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
+compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale, compteur de minute à 12 h, petite seconde à 6 h
 
 11
 
