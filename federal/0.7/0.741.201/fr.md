@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20060328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20060328-fr-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20081125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20081125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entré en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 28 mars 2006)
+(Etat le 25 novembre 2008)
 
 Les Parties contractantes,
 Parties à la Convention sur la signalisation routière ouverte à la signature à Vienne le
@@ -343,7 +343,7 @@ Les dispositions de ce paragraphe, qui sont des recommandations dans la Conventi
 8
 
 Mise à jour selon les Amendements entrés en vigueur le 27 nov. 1995 (RO 1997 1368) et
-l'Amendement entré en vigueur le 28 mars 2006 (RO 2007 3711).
+l’Amendement entré en vigueur le 28 mars 2006 (RO 2007 3711).
 
 Signalisation routière – Accord européen
 
@@ -717,14 +717,15 @@ Légende des couleurs
 
 Signalisation routière – Accord européen
 
-Champ d’application de l’accord le 15 juin 2004
+Champ d’application le 25 novembre 20085
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
-Succession (S) Entrée en vigueur
-
+Albanie
 Allemagne*
 Autriche
 Bélarus*
@@ -743,16 +744,19 @@ Lettonie
 Lituanie
 Luxembourg
 Macédoine
+Monténégro
+Pays-Bas* a
 Pologne*
+République tchèque*
 Roumanie*
 Russie*
-Serbie-et-Monténégro
+Serbie
 Slovaquie*
 Suède*
 Suisse*
-République tchèque*
 Ukraine*
 
+6 juin
 3 août
 11 août
 17 décembre
@@ -771,16 +775,27 @@ Ukraine*
 31 janvier
 25 novembre
 20 décembre
+23 octobre
+8 novembre
 23 août
+2 juin
 9 décembre
 27 septembre
 12 mars
 28 mai
 25 juillet
 11 décembre
-2 juin
 30 décembre
 
+*
+
+a
+
+5
+
+Entrée en vigueur
+
+2005
 1978
 1981
 1974 A
@@ -799,18 +814,19 @@ Ukraine*
 1992 A
 1975
 1999 S
+2006 S
+2007 A
 1984 A
+1993 S
 1980
 1974 A
 2001 S
 1993 S
 1985
 1991
-1993 S
 1974 A
 
-*
-
+6 juin
 3 août
 11 août
 3 août
@@ -829,16 +845,19 @@ Ukraine*
 31 janvier
 3 août
 17 novembre
+3 juin
+8 novembre
 23 août
+1er janvier
 9 décembre
 3 août
 27 avril
 1er janvier
 25 juillet
 11 décembre
-1er janvier
 3 août
 
+2006
 1979
 1982
 1979
@@ -857,21 +876,27 @@ Ukraine*
 1993
 1979
 1991
+2006
+2008
 1985
+1993
 1981
 1979
 1992
 1993
 1986
 1992
-1993
 1979
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 19
 

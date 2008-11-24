@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20060328-de-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20081125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20081125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 28. März 2006)
+(Stand am 25. November 2008)
 
 Die Vertragsparteien,
 die auch Vertragsparteien des am 8. November 19683 in Wien zur Unterzeichnung
@@ -731,13 +731,14 @@ Farblegende
 
 Strassenverkehrszeichen - Europäisches Zusatzübereinkommen
 
-Geltungsbereich des Zusatzübereinkommens am 15. Juni 2004
+Geltungsbereich des Zusatzübereinkommens am 25. November 20086
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Albanien
 Belarus*
 Belgien
 Bosnien und Herzegowina
@@ -754,18 +755,21 @@ Lettland
 Litauen
 Luxemburg
 Mazedonien
+Montenegro
+Niederlande* a
 Österreich
 Polen*
 Rumänien*
+Russland*
 Schweden*
 Schweiz*
-Serbien und Montenegro
+Serbien
 Slowakei*
-Russland*
 Tschechische Republik*
 Ukraine*
 Ungarn*
 
+6. Juni
 17. Dezember
 16. November
 12. Januar
@@ -782,22 +786,29 @@ Ungarn*
 31. Januar
 25. November
 20. Dezember
+23. Oktober
+8. November
 11. August
 23. August
 9. Dezember
+27. September
 25. Juli
 11. Dezember
 12. März
 28. Mai
-27. September
 2. Juni
 30. Dezember
 16. März
 
 *
 
-In-Kraft-Treten
+a
 
+6
+
+Inkrafttreten
+
+2005 B
 1974 B
 1988
 1994 N
@@ -814,18 +825,21 @@ In-Kraft-Treten
 1992 B
 1975
 1999 N
+2006 N
+2007 B
 1981
 1984 B
 1980
+1974
 1985
 1991
 2001 N
 1993 N
-1974 B
 1993 N
 1974 B
 1976
 
+6. Juni
 3. August
 16. November
 6. März
@@ -842,18 +856,21 @@ In-Kraft-Treten
 31. Januar
 3. August
 17. November
+3. Juni
+8. November
 11. August
 23. August
 9. Dezember
+3. August
 25. Juli
 11. Dezember
 27. April
 1. Januar
-3. August
 1. Januar
 3. August
 3. August
 
+2006
 1979
 1989
 1992
@@ -870,23 +887,29 @@ In-Kraft-Treten
 1993
 1979
 1991
+2006
+2008
 1982
 1985
 1981
+1979
 1986
 1992
 1992
 1993
-1979
 1993
 1979
 1979
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Für das Königreich in Europa.
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 19
 
