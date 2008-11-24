@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocollo del 1<sup>o</sup> marzo 1973 sulla segnaletica sul piano stradale aggiuntivo all'Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2006-03-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20060328-it-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20081125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20081125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19782
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 28 marzo 2006)
+(Stato 25 novembre 2008)
 
 Le Parti contraenti,
 Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna
@@ -104,7 +104,7 @@ segnaletica stradale contenute nell’Accordo europeo completante la Convenzione
 
 2
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -217,7 +217,7 @@ data di entrata in vigore delle nuove disposizioni.
 
 4
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -323,7 +323,7 @@ d)
 la data di entrata in vigore degli emendamenti al presente Protocollo in
 conformità con i paragrafi 2, 5 e 7 dell’articolo 6;
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 e)
 
@@ -388,7 +388,7 @@ indicati».
 Aggiornato dagli emendamenti in vigore dal 27 nov. 1995 (RU 1996 502) e dal
 18 mar. 2007 (RU 2007 3713).
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -482,7 +482,7 @@ figura A-8 quello di una carreggiata autostradale».
 
 10
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -580,7 +580,7 @@ figure A-23 ed A-24 mostrano esempi di tali frecce. Quando siano utilizzate più
 
 12
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -665,7 +665,7 @@ Paragrafo 39
 Tale paragrafo è redatto come segue:
 14
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -729,7 +729,7 @@ Strisce longitudinali*
 
 16
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -745,7 +745,7 @@ ed a 2 corsie
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -765,7 +765,7 @@ ed a 4 corsie o più
 
 20
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -785,7 +785,7 @@ F
 
 22
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -802,7 +802,7 @@ Segnalamento di una carreggiata d’autostrada
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -814,7 +814,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -830,7 +830,7 @@ in curve verticali dove la distanza di visibilità e limitata
 
 28
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -850,7 +850,7 @@ dove la distanza di visibilità è limitata
 
 30
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -866,7 +866,7 @@ Figura A-18
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -878,7 +878,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -893,7 +893,7 @@ Freccia di rientro
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -905,7 +905,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -920,7 +920,7 @@ Segnalamento orizzontale (SO) in prossimità di ostacolo sulla carreggiata
 
 40
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -940,7 +940,7 @@ nelle intersezioni
 
 42
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -958,7 +958,7 @@ Striscia di arresto
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -976,7 +976,7 @@ Intersezione a «T» con una strada a precedenza e striscia di arresto
 
 46
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -993,7 +993,7 @@ Intersezione con una strada a precedenza e striscia di precedenza
 
 48
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1008,7 +1008,7 @@ Triangolo orizzontale in prossimità di una strada a precedenza
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1022,7 +1022,7 @@ Intersezione a «T» con pista ciclabile anche essa prioritaria
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1039,7 +1039,7 @@ Frecce di preselezione
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1055,7 +1055,7 @@ molto ravvicinate
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1073,7 +1073,7 @@ Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o m
 
 58
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1091,7 +1091,7 @@ Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o m
 
 60
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1109,7 +1109,7 @@ Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o m
 
 62
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1127,7 +1127,7 @@ Esempio di iscrizione su strade dove la velocità è limitata a 60 km/h o meno
 
 64
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1147,7 +1147,7 @@ Cifre per le iscrizioni sulla carreggiata di strada dove la velocità
 
 66
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1165,7 +1165,7 @@ Esempio di iscrizione con cifre su strada dove la velocità
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1185,7 +1185,7 @@ oltre i 60 km/h o non è limitata
 
 70
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1205,7 +1205,7 @@ o senza limite
 
 72
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1225,7 +1225,7 @@ o senza limite
 
 74
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1243,7 +1243,7 @@ Segni sul piano stradale di divieto di sosta
 
 Circolazione stradale
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
 0.741.201.2
 
@@ -1262,9 +1262,9 @@ Circolazione stradale
 
 0.741.201.2
 
-Segnaletica stradale – Prot. aggiuntivo
+Segnaletica stradale. Prot. aggiuntivo
 
-Campo d’applicazione del Protocollo il 15 giugno 2004
+Campo d’applicazione il 25 novembbre 20088
 Stati partecipanti
 
 Ratifica
@@ -1272,11 +1272,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Austria*
 Belarus*
 Belgio
 Bosnia e Erzegovina
-Bulgaria
+Bulgaria*
+Ceca, Repubblica*
 Danimarca*
 Finlandia*
 Georgia
@@ -1285,21 +1287,24 @@ Grecia
 Italia
 Lussemburgo
 Macedonia
+Montenegro
+Paesi Bassi* a
 Polonia*
-Repubblica Ceca*
 Russia*
-Serbia e Montenegro
+Serbia
 Slovacchia*
 Svezia*
 Svizzera*
 Ucraina*
 Ungheria*
 
+6 giugno
 11 agosto
 25 aprile
 16 novembre
 12 gennaio
 28 dicembre
+2 giugno
 3 novembre
 1° aprile
 15 maggio
@@ -1308,8 +1313,9 @@ Ungheria*
 7 febbraio
 25 novembre
 20 dicembre
+23 ottobre
+8 novembre
 23 agosto
-2 giugno
 6 aprile
 12 marzo
 28 maggio
@@ -1320,13 +1326,19 @@ Ungheria*
 
 *
 
+a
+
+8
+
 Entrata in vigore
 
+2005 A
 1981
 1984 A
 1988
 1994 S
 1978 A
+1993 S
 1986 A
 1985 A
 2001 A
@@ -1335,8 +1347,9 @@ Entrata in vigore
 1997 A
 1975
 1999 S
+2006 S
+2007 A
 1984 A
-1993 S
 1984 A
 2001 S
 1993 S
@@ -1345,11 +1358,13 @@ Entrata in vigore
 1984 A
 1976
 
+6 giugno
 25 aprile
 25 aprile
 16 novembre
 6 marzo
 25 aprile
+1° gennaio
 3 novembre
 1° aprile
 15 maggio
@@ -1358,8 +1373,9 @@ Entrata in vigore
 7 febbraio
 25 aprile
 17 novembre
+3 giugno
+8 novembre
 23 agosto
-1° gennaio
 25 aprile
 27 aprile
 1° gennaio
@@ -1368,11 +1384,13 @@ Entrata in vigore
 9 maggio
 25 aprile
 
+2006
 1985
 1985
 1989
 1992
 1985
+1993
 1987
 1986
 2002
@@ -1381,8 +1399,9 @@ Entrata in vigore
 1998
 1985
 1991
+2006
+2008
 1985
-1993
 1985
 1992
 1993
@@ -1391,17 +1410,15 @@ Entrata in vigore
 1985
 1985
 
-Riserve e dichiarazioni, vedi qui appresso.
-
 Riserve e dichiarazioni
-Austria
-Riserva
-Il punto 6 dell’annesso al Protocollo sulla segnaletica sul piano stradale aggiuntivo
-all’Accordo europeo completante la Convenzione sulla segnaletica stradale (concernente l’articolo 29 della Convenzione) sarà applicato fatta salva la disposizione
-relativa al paragrafo 2, la quale dispone che i segni sulla carreggiata devono essere
-bianchi.
-Belarus
-Il Belarus non si considera vincolata alle disposizioni dell’articolo 9 del protocollo.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. Il
+testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle
+Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 79
 
@@ -1409,44 +1426,7 @@ Il Belarus non si considera vincolata alle disposizioni dell’articolo 9 del pr
 
 Circolazione stradale
 
-Danimarca
-Le riserve espresse dalla Danimarca nei confronti della Convenzione e dell’Accordo
-si applicano ugualmente al presente protocollo.
-Riserva
-Al punto 4 dell’annesso, concernente il paragrafo 5 dell’articolo 27, relativo alla
-segnalazione delle piste ciclabili.
-Finlandia
-Riserva
-Con riferimento al punto 6 dell’annesso (modifica del paragrafo 2 dell’articolo 29
-della Convenzione la Finlandia si riserva il diritto di utilizzare il colore giallo per
-contrassegnare la striscia continua che delimita le carreggiate che scorrono in senso
-opposto.
-Germania
-Riserva
-Annesso, punto 6
-(Paragrafo 2 dell’articolo 29 della Convenzione):
-La Repubblica federale di Germania non si considera vincolata all’obbligo di dipingere in giallo le linee a zig-zag indicanti gli spazi dove la sosta è vietata.
-Polonia
-La Polonia non si considera vincolata alle disposizioni dell’articolo 9 del protocollo.
-Dichiarazione
-Tutte le segnalazioni stradali previste al punto 6 paragrafo 2 dell’annesso al succitato
-protocollo saranno di colore bianco.
-Repubblica ceca
-Riserva identica a quella espressa del Belarus.
-Russia
-Riserva identica a quella dal Belarus.
-Slovacchia
-Riserva identica a quella espressa dal Belarus.
-Svezia
-Le riserve espresse dalla Svezia nei confronti della Convenzione e dell’Accordo si
-applicano ugualmente al presente protocollo.
-
-80
-
-Segnaletica stradale – Prot. aggiuntivo
-
-0.741.201.2
-
+Riserve e dichiarazioni
 Svizzera
 Riserve
 Al punto 4 dell’annesso (articolo 27 paragrafo 5 della Convenzione
@@ -1455,15 +1435,5 @@ forma prevista al punto 4 dell’annesso.
 Al punto 6 dell’annesso (articolo 29 paragrafo 2 della Convenzione)
 la Svizzera non si considera vincolata all’articolo 29 paragrafo 2, 1 a e 2 a frase, della
 Convenzione, nella versione di cui al punto 6 dell’annesso.
-Ucraina
-Riserva identica a quella espressa dal Belarus.
-Ungheria
-Riserva identica a quella della Bielorussia.
 
-81
-
-0.741.201.2
-
-82
-
-Circolazione stradale
+80
