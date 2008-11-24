@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2006-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20061124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20061124-fr-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20081125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20081125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Bélarus
 
 946.231.116.9
 
-du 28 juin 2006 (Etat le 28 novembre 2006)
+du 28 juin 2006 (Etat le 25 novembre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -192,7 +192,7 @@ La présente ordonnance entre en vigueur le 29 juin 2006.
 Генадзь
 Мікалаевіч
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 21 nov. 2006 (RO 2006 4677).
+Nouvelle teneur selon le ch. I de l’O du DFE du 21 nov. 2006 (RO 2006 4677).
 
 15.4.1939
 
@@ -1082,19 +1082,85 @@ FONCTION
 
 946.231.116.9
 
+11
+
+3
+
+NOM
+(transcription
+biélorusse)
+
+NOM
+(transcription russe)
+
+29.1.1953
+
+Présidente de la Commission électorale centrale
+
+Région de
+Grodno
+Région de
+Sakhaline
+(Russie),
+Sloutsk,
+région de Minsk
+
+26.5.1958
+5.8.1946
+
+Chef du groupe spécial
+d’intervention du
+ministère de l’intérieur
+(SOBR)
+Secrétaire d’Etat au
+Conseil de sécurité
+Ancien ministre du
+tourisme et des sports
+
+FONCTION
+
+Vitebsk
+
+NUMERO DE
+PASSEPORT
+
+1966
+
+ADRESSE
+
+Ministre de l’intérieur
+
+LIEU DE
+NAISSANCE
+
 Annexe 23
 (art. 3, al. 1)
 
 946.231.116.9
 
-11
+1956
 
-3
+DATE DE
+NAISSANCE
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 21 nov. 2006 (RO 2006 4677).
+Nouvelle teneur selon le ch. I de l’O du DFE du 18 nov. 2008, en vigueur depuis le 25 nov. 2008 (RO 2008 5275).
 
-L’interdiction d’entrée et de transit frappe toutes les personnes mentionnées dans l’annexe 1 ainsi qu’Yury (Yurij) Leonidovich Sivakov, né le
-5.8.1946 dans la région de Sakhaline (Russie), ancien ministre du tourisme et des sports.
+Yermoshina Lydia
+Mihajlovna
+
+Naumov, Vladimir
+Vladimïrovich
+Pavlichenko
+(Pavliuchenko),
+Dmitri (Dmitry)
+Valeriyevich
+Sheyman (Sheiman),
+Victor Vladimirovich
+Sivakov, Yury (Yurij)
+Leonidovich
+
+NOM
+(transcription anglaise)
 
 Personnes soumises à l’interdiction d’entrée en Suisse et de transit par la Suisse
 

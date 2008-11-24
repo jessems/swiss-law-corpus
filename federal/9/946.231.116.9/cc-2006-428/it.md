@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2006-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20061124/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20061124-it-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20081125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20081125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 28 novembre 2006)
+del 28 giugno 2006 (Stato 25 novembre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -55,7 +55,7 @@ RU 2006 2749
 RS 946.231
 2
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell'art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 1
 
@@ -98,14 +98,12 @@ Art. 4
 
 Controllo ed esecuzione
 
-1 Il SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
 2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
-4 Su indicazione del SECO, le autorità competenti adottano i provvedimenti necessa-
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+beni di lusso.
 
-ri al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario
-di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni
-di lusso.
 Art. 5
 
 Dichiarazioni obbligatorie
@@ -113,7 +111,7 @@ Dichiarazioni obbligatorie
 1 Le persone e le istituzioni che detengono o amministrano averi, oppure sono a
 
 conoscenza di risorse economiche, presumibilmente rientranti nel campo
-d’applicazione del blocco di cui all’articolo 1 capoverso 1, li dichiarano senza indugio al SECO.
+d’applicazione del blocco di cui all’articolo 1 capoverso 1, li dichiarano senza indugio alla SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
@@ -135,7 +133,7 @@ Provvedimenti nei confronti della Bielorussia
 viola l’articolo 5 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
 
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dal
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; quest’ultima può ordinare sequestri e confische.
 
@@ -1002,19 +1000,87 @@ CARICA
 
 946.231.116.9
 
+11
+
+4
+
+COGNOME
+(traslitterazione
+bielorussa)
+
+COGNOME
+(traslitterazione russa)
+
+29.1.1953
+
+5.8.1946
+
+Regione di
+Grodno
+Regione di
+Sachalin (Russia)
+Slutsk, regione
+di Minsk
+
+26.5.1958
+
+Presidente della
+Commissione elettorale
+centrale
+
+Segretario di Stato del
+Consiglio di sicurezza
+Già ministro del turismo e
+dello sport
+
+Capo delle forze speciali
+del Ministero dell’interno
+(SOBR)
+
+CARICA
+
+Vitebsk
+
+NUMERO DI
+PASSAPORTO
+
+1966
+
+INDIRIZZO
+
+Ministro dell’interno
+
+LUOGO DI
+NASCITA
+
 Allegato 24
 (art. 3 cpv. 1)
 
 946.231.116.9
 
-11
+1956
 
-4
+DATA DI
+NASCITA
 
-Nuovo testo giusta il n. I dell’O del DFE del 21 nov. 2006 (RU 2006 4677).
+Nuovo testo giusta il n. I dell’O del DFE del 18 nov. 2008, in vigore dal 25 nov. 2008 (RU 2008 5275).
 
-Il divieto di entrata e di transito si applica a tutte le persone menzionate nell’allegato 1 nonché a Yury (Yurij) Leonidovich Sivakov, nato il
-5 agosto 1946 nella regione di Sachalin (Russia), già ministro del turismo e dello sport.
+Yermoshina Lydia
+Mihajlovna
+
+Naumov, Vladimir
+Vladimïrovich
+Pavlichenko
+(Pavliuchenko),
+Dmitri (Dmitry)
+Valeriyevich
+Sheyman (Sheiman),
+Victor Vladimirovich
+Sivakov, Yury (Yurij)
+Leonidovich
+
+COGNOME
+(traslitterazione inglese)
 
 Persone a cui si applica il divieto di entrata e di transito
 

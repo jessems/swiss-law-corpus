@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2006-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20061124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20061124-de-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20081125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20081125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.116.9
 
-vom 28. Juni 2006 (Stand am 28. November 2006)
+vom 28. Juni 2006 (Stand am 25. November 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -875,8 +875,7 @@ Staatssekretär des Sicherheitsrates
 Vorsitzender des
 zentralen Wahlausschusses des Verwaltungsbezirks Grodno
 Vorsitzender des
-zentralen Wahlausschusses der Stadt
-Minsk
+zentralen Wahlausschusses der Stadt Minsk
 
 FUNKTION
 
@@ -893,7 +892,6 @@ Migun Andrei Arkadevich Мігун Андрэй
 
 Yasinovich Leonid
 Stanislavovic
-
 МИГУН Андрей
 Аркадевич
 
@@ -956,23 +954,24 @@ FUNKTION
 
 5.3.1962
 
-MP1313262
+Minsk
 
-Ul. Goretskovo Maksima
-53-16, Minsk
+Buchany, Verwaltungsbezirk
+Witebsk
+
 Minsk
 
 MP0515811
 
+MP1313262
+
+Ul. Gorovtsa
+4-104, Minsk
+Ul. Goretskovo
+Maksima 5316, Minsk
+
 Ul. Surganovo MP0469554
 80-263,
-Minsk
-
-Buchany, Ver- Ul. Gorovtsa
-waltungsbezirk
-4-104, Minsk
-Witebsk
-
 Minsk
 
 Staatsanwalt
@@ -1018,19 +1017,79 @@ GEBURTSDATUM
 
 946.231.116.9
 
+11
+
+3
+
+NAME
+(Belarussische
+Schreibweise)
+
+NAME
+(Russische Schreibweise)
+
+Region Sachalin
+(Russland)
+Slutsk, Region
+Minsk
+
+5.8.1946
+29.1.1953
+
+Gebiet Grodno
+
+26.5.1958
+
+Staatssekretär des Sicherheitsrates
+ehemaliger Minister für
+Tourismus und Sport
+Vorsitzende der Zentralen
+Wahlkommission
+
+Leiter der Spezialeinsatzkräfte des Innenministeriums (SOBR)
+
+FUNKTION
+
+Witebsk
+
+NUMMER
+DES
+REISEPASSES
+
+1966
+
+ADRESSE
+
+Innenminister
+
+GEBURTSORT
+
 Anhang 23
 (Art. 3 Abs. 1)
 
 946.231.116.9
 
-11
+1956
 
-3
+GEBURTSDATUM
 
-Fassung gemäss Ziff. I der V des EVD vom 21. Nov. 2006 (AS 2006 4677).
+Fassung gemäss Ziff. I der V des EVD vom 18. Nov. 2008, in Kraft seit 25. Nov. 2008 (AS 2008 5275).
 
-Das Ein- und Durchreiseverbot gilt für sämtliche in Anhang 1 aufgeführten Personen, ferner für Yury (Yurij) Leonidovich Sivakov, geboren am
-5.8.1946 in der Region Sachalin (Russland), ehemaliger Minister für Tourismus und Sport.
+Naumov, Vladimir
+Vladimïrovich
+Pavlichenko
+(Pavliuchenko),
+Dmitri (Dmitry)
+Valeriyevich
+Sheyman (Sheiman),
+Victor Vladimirovich
+Sivakov, Yury (Yurij)
+Leonidovich
+Yermoshina Lydia
+Mihajlovna
+
+NAME
+(Englische Schreibweise)
 
 Personen, gegen die sich das Ein- und Durchreiseverbot richtet
 
