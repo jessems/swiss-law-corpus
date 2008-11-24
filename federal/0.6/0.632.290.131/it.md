@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accordo complementare del 20 luglio 1972 all'Accordo concernente i prodotti orologieri fra la Confederazione Svizzera e la Comunità Economica Europea nonché i suoi Stati membri"
 lang: "it"
-version: "2008-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20080115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20080115-it-pdf-a.pdf"
+version: "2008-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20081125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20081125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 27 settembre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 21 dicembre 1972
 Entrato in vigore il 1° gennaio 1973
 
-(Stato 15 gennaio 2008)
+(Stato 25 novembre 2008)
 
 Il Consiglio federale svizzero
 da una parte,
@@ -242,7 +242,6 @@ France Ebauches
 51/2–63/4 FE 6820
 63/4–8 FE 6120
 63/4–8 FE 6130
-63/4–8 FE 6220
 8
 
 Ancre, sans seconde, 21 600 A/h
@@ -273,17 +272,18 @@ Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
-Quartz analogique, sans seconde
 
 Nuovo testo giusta il n. I 1 della Dec. della Commissione mista orologiera del 4 mag. 1994
 (RU 1994 3149). Aggiornato dalle modifiche del 1996 (RU 1996 2866), del 1999 (RU 1999
 1405), del 1° lug. 1999 (RU 2000 82), del 2002 (RU 2002 81 454), dalle modifiche entrate
 in vigore il 30 ago. 2005 (RU 2005 4391), il 4 ott. 2005 (RU 2005 4683), l’11 ott. 2005
-(RU 2005 4701), il 30 ago. 2007 (RU 2007 4123) ed il 15 gen. 2008 (RU 2008 93).
+(RU 2005 4701), il 30 ago. 2007 (RU 2007 4123), il 15 gen. 2008 (RU 2008 93) ed il
+25 nov. 2008 (RU 2008 5397 6259).
 
 5
 
 0.632.290.131
+63/4–8 FE 6220
 63/4–8 FE 6230
 63/4–8 FE 6320 A
 63/4–8 FE 6380
@@ -344,6 +344,7 @@ in vigore il 30 ago. 2005 (RU 2005 4391), il 4 ott. 2005 (RU 2005 4683), l’11 
 
 Tariffa doganale
 
+Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde, mise à l’heure électrique
@@ -672,14 +673,37 @@ K83-104
 
 Prodotti orologieri – Acc. complementare con la CEE
 
-9002-7300 14
-9003-1300 14
-9003-7300 14
-9004-1310 14
-9004-7310 14
-9005-1310 14
-9005-7310 14
-9101-7300 14
+9002-7300
+
+14
+
+9003-1300
+
+14
+
+9003-7300
+
+14
+
+9004-1310
+
+14
+
+9004-7310
+
+14
+
+9005-1310
+
+14
+
+9005-7310
+
+14
+
+9101-7300
+
+14
 
 Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
 alarme, LCD
@@ -919,15 +943,6 @@ Quartz analogique, seconde au centre, jour, date, phase de lune
 Prodotti orologieri – Acc. complementare con la CEE
 
 TT 7549–111/2
-TT 7591–111/2
-TT 7599–111/2
-TT 7334–13
-TT 7331–13
-TT 73310–13
-TT 7335–13
-TT 73350–13
-TT 731–131/4
-TT 741–131/4
 
 0.632.290.131
 
@@ -947,6 +962,16 @@ Mouvement à ancre mécanique, double barillet, remontage
 automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
+
+TT 7591–111/2
+TT 7599–111/2
+TT 7334–13
+TT 7331–13
+TT 73310–13
+TT 7335–13
+TT 73350–13
+TT 731–131/4
+TT 741–131/4
 
 Société FRALSEN
 131/2
@@ -981,6 +1006,44 @@ déclinaison et 2e fuseau horaire
 Quartz 6 aiguilles, avec affichage des heures,
 minutes, secondes dans 24 villes du monde, date
 à guichet et heure d’été avec réglage des saisons
+
+Société Berthet Horlogerie
+FW98RM
+
+16 1/2
+
+FW98RML
+
+16 1/2
+
+FW97SQ
+
+16 1/2
+
+FW98AUTO 16 1/2
+FW98 RETRO 16 1/2
+FW98REGUL 16 1/2
+FW98WT
+
+16 1/2
+
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+heure/minute centrale, petite seconde à 6 h, indicateur de réserve
+de marche à 11 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+heure/minute centrale, petite seconde à 6h, indicateur de réserve
+de marche à 11 h, phase de lune sous la seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm,
+heure/minute centrale, découpe squelette intégrale du mouvement
+Mouvement mécanique automatique à masse centrale 17 rubis,
+37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
+à6h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.80 mm,
+heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
+compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale,
+compteur de minute à 12 h, petite seconde à 6 h
 
 11
 
