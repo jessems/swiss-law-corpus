@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Internationales Übereinkommen von 1989 über Bergung vom 28. April 1989"
 lang: "de"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20071219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20071219-de-pdf-a.pdf"
+version: "2008-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20081126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20081126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 Inkrafttreten für die Schweiz am 14. Juli 1996
 
-(Stand am 19. Dezember 2007)
+(Stand am 26. November 2008)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in der Erkenntnis, dass es wünschenswert ist, durch eine Übereinkunft einheitliche
@@ -631,13 +631,15 @@ SR 0.120
 
 Seeschifffahrt
 
-Geltungsbereich des Übereinkommens am 19. Dezember 20075
+Geltungsbereich des Übereinkommens am 26. November 20085
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Ägypten
+Albanien
+Aserbaidschan
 Australien*
 Belgien
 Bulgarien*
@@ -648,6 +650,7 @@ Deutschland*
 Dominica
 Ecuador*
 Estland*
+Finnland
 Frankreich*
 Georgien
 Griechenland
@@ -661,9 +664,11 @@ Italien
 Jordanien
 Kanada*
 Kenia
+Kiribati
 Kongo (Brazzaville)
 Kroatien*
 Lettland
+Liberia
 Litauen*
 Marshallinseln
 Mauritius
@@ -672,13 +677,10 @@ Neuseeland*
 Tokelau
 Niederlande* b
 Nigeria
-Norwegen*
-Oman
-Polen
-Rumänien
-Russland*
 
 14. März
+14. Juni
+12. Juni
 8. Januar
 30. Juni
 14. März
@@ -689,6 +691,7 @@ Russland*
 31. August
 16. Februar
 31. Juli
+12. Januar
 21. Dezember
 25. August
 3. Juni
@@ -702,9 +705,11 @@ Russland*
 3. Oktober
 14. November
 21. Juli
+5. Februar
 7. September
 10. September
 17. März
+18. September
 15. November
 16. Oktober
 17. Dezember
@@ -713,11 +718,6 @@ Russland*
 16. Oktober
 10. Dezember
 11. Oktober
-3. Dezember
-14. Oktober
-16. Dezember
-18. Mai
-25. Mai
 
 5
 
@@ -726,6 +726,8 @@ Russland*
 Inkrafttreten
 
 1991 B
+2006 B
+2006 B
 1997 B
 2004 B
 2005 B
@@ -736,6 +738,7 @@ Inkrafttreten
 2001 B
 2005 B
 2001 B
+2007
 2001 B
 1995 B
 1996 B
@@ -749,9 +752,11 @@ Inkrafttreten
 1995 B
 1994
 1999 B
+2007 B
 2004 B
 1998 B
 1999 B
+2008 B
 1999 B
 1995 B
 2002 B
@@ -760,13 +765,10 @@ Inkrafttreten
 2002 B
 1997
 1990
-1996
-1991 B
-2005
-2001 B
-1999
 
 14. Juli
+14. Juni
+12. Juni
 8. Januar
 30. Juni
 14. März
@@ -777,6 +779,7 @@ Inkrafttreten
 31. August
 16. Februar
 31. Juli
+12. Januar
 21. Dezember
 25. August
 3. Juni
@@ -790,9 +793,11 @@ Inkrafttreten
 3. Oktober
 14. Juli
 21. Juli
+5. Februar
 7. September
 10. September
 17. März
+18. September
 15. November
 16. Oktober
 17. Dezember
@@ -801,13 +806,10 @@ Inkrafttreten
 16. Oktober
 10. Dezember
 14. Juli
-3. Dezember
-14. Juli
-16. Dezember
-18. Mai
-25. Mai
 
 1996
+2007
+2007
 1998
 2005
 2006
@@ -818,6 +820,7 @@ Inkrafttreten
 2002
 2006
 2002
+2008
 2002
 1996
 1997
@@ -831,9 +834,11 @@ Inkrafttreten
 1996
 1996
 2000
+2008
 2005
 1999
 2000
+2009
 2000
 1996
 2003
@@ -842,14 +847,9 @@ Inkrafttreten
 2003
 1998
 1996
-1997
-1996
-2006
-2002
-2000
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.747.363.4
 
@@ -860,66 +860,71 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Norwegen*
+Oman
+Polen
+Rumänien
+Russland*
 Saudi-Arabien*
-16. Dezember
 Schweden*
-19. Dezember
 Schweiz
-12. März
 Sierra Leone
-26. Juli
 Slowenien
-23. Dezember
 Spanien
-27. Januar
 St. Kitts und Nevis
-7. Oktober
 Syrien*
-19. März
 Tonga
-18. September
 Tunesien*
-5. Mai
 Vanuatu
-18. Februar
-Vereinigte Arabische Emirate 4. Oktober
+Vereinigte Arabische Emirate
 Vereinigte Staaten
-27. März
 Vereinigtes Königreich*
-29. September
 Anguilla*
-22. Juli
-Britische Jungferninseln* 22. Juli
+Britische Jungferninseln*
 Britisches AntarktisTerritorium*
-22. Juli
 Britisches Territorium im
 Indischen Ozean*
-22. Juli
 Falkland-Inseln und
 abhängige Gebiete (Südgeorgien und Südliche
 Sandwich-Inseln)*
-29. September
 Guernsey
-14. September
 Insel Man*
-29. September
 Jersey*
-29. September
 Kaimaninseln*
-22. Juli
 Montserrat*
-29. September
 Pitcairn-Inseln (Ducie,
 Oeno, Henderson und
 Pitcairn)*
+
+3. Dezember
+14. Oktober
+16. Dezember
+18. Mai
+25. Mai
+16. Dezember
+19. Dezember
+12. März
+26. Juli
+23. Dezember
+27. Januar
+7. Oktober
+19. März
+18. September
+5. Mai
+18. Februar
+4. Oktober
+27. März
+29. September
 22. Juli
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)*
 22. Juli
 
-Inkrafttreten
-
+1996
+1991 B
+2005
+2001 B
+1999
 1991 B
 1995
 1993
@@ -937,6 +942,11 @@ Inkrafttreten
 1998
 1998
 
+3. Dezember
+14. Juli
+16. Dezember
+18. Mai
+25. Mai
 14. Juli
 19. Dezember
 14. Juli
@@ -954,6 +964,11 @@ Inkrafttreten
 22. Juli
 22. Juli
 
+1997
+1996
+2006
+2002
+2000
 1996
 1996
 1996
@@ -971,17 +986,28 @@ Inkrafttreten
 1998
 1998
 
+22. Juli
+
 1998
 
 22. Juli
 
 1998
 
+22. Juli
+
 1998
 
 22. Juli
 
 1998
+
+29. September
+14. September
+29. September
+29. September
+22. Juli
+29. September
 
 1994
 2001
@@ -1004,11 +1030,7 @@ Inkrafttreten
 1998
 1996
 
-1998
-
 22. Juli
-
-1998
 
 1998
 
@@ -1022,7 +1044,16 @@ Inkrafttreten
 
 Vertragsstaaten
 
-Turks- und Caicosinseln*
+Seeschifffahrt
+
+Ratifikation
+Beitritt (B)
+
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)*
+22. Juli
+Turks- und Caicosinseln* 22. Juli
 *
 
 a
@@ -1031,25 +1062,21 @@ b
 
 14
 
-Seeschifffahrt
-
-Ratifikation
-Beitritt (B)
-
-22. Juli
-
 Inkrafttreten
 
 1998
+1998
 
+22. Juli
 22. Juli
 
 1998
+1998
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
-Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
+(OMI): http://www.imo.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 29. Mai 1997 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem

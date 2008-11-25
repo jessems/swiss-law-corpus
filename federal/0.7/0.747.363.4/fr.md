@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convention internationale de 1989 sur l'assistance, du 28 avril 1989"
 lang: "fr"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20071219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20071219-fr-pdf-a.pdf"
+version: "2008-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20081126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20081126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 14 juillet 1996
 
-(Etat le 19
-
-décembre 2007)
+(Etat le 26 novembre 2008)
 
 Les Etats Parties à la présente Convention,
 reconnaissant qu’il est souhaitable de fixer par voie de convention des règles internationales uniformes concernant les opérations d’assistance,
@@ -625,15 +623,17 @@ Fait à Londres ce vingt-huit avril mil neuf cent quatre-vingt-neuf.
 
 Navigation
 
-Champ d’application le 19 décembre 20074
+Champ d’application le 26 novembre 20084
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
 Allemagne*
 Arabie Saoudite*
 Australie*
+Azerbaïdjan
 Belgique
 Bulgarie*
 Canada*
@@ -649,6 +649,7 @@ Equateur*
 Espagne
 Estonie*
 Etats-Unis
+Finlande
 France*
 Géorgie
 Grèce
@@ -662,19 +663,18 @@ Islande
 Italie
 Jordanie
 Kenya
+Kiribati
 Lettonie
+Libéria
 Lituanie*
 Maurice
 Mexique*
-Nigéria
-Norvège*
-Nouvelle-Zélande*
-Tokelau
-Oman
 
+14 juin
 8 octobre
 16 décembre
 8 janvier
+12 juin
 30 juin
 14 mars
 14 novembre
@@ -690,6 +690,7 @@ Oman
 27 janvier
 31 juillet
 27 mars
+12 janvier
 21 décembre
 25 août
 3 juin
@@ -703,15 +704,12 @@ Oman
 14 juillet
 3 octobre
 21 juillet
+5 février
 17 mars
+18 septembre
 15 novembre
 17 décembre
 10 octobre
-11 octobre
-3 décembre
-16 octobre
-16 octobre
-14 octobre
 
 4
 
@@ -719,9 +717,11 @@ Oman
 
 Entrée en vigueur
 
+2006 A
 2001
 1991 A
 1997 A
+2006 A
 2004 A
 2005 A
 1994
@@ -737,6 +737,7 @@ Entrée en vigueur
 2005
 2001 A
 1992
+2007
 2001 A
 1995 A
 1996 A
@@ -750,19 +751,18 @@ Entrée en vigueur
 1995
 1995 A
 1999 A
+2007 A
 1999 A
+2008 A
 1999 A
 2002 A
 1991
-1990
-1996
-2002 A
-2002 A
-1991 A
 
+14 juin
 8 octobre
 14 juillet
 8 janvier
+12 juin
 30 juin
 14 mars
 14 juillet
@@ -778,6 +778,7 @@ Entrée en vigueur
 27 janvier
 31 juillet
 14 juillet
+12 janvier
 21 décembre
 25 août
 3 juin
@@ -791,19 +792,18 @@ Entrée en vigueur
 14 juillet
 3 octobre
 21 juillet
+5 février
 17 mars
+18 septembre
 15 novembre
 17 décembre
 14 juillet
-14 juillet
-3 décembre
-16 octobre
-16 octobre
-14 juillet
 
+2007
 2002
 1996
 1998
+2007
 2005
 2006
 1996
@@ -820,6 +820,7 @@ Entrée en vigueur
 
 2002
 1996
+2008
 2002
 1996
 1997
@@ -833,13 +834,10 @@ Entrée en vigueur
 1996
 1996
 2000
+2008
 2000
+2009
 2000
-2003
-1996
-1996
-1997
-2003
 2003
 1996
 
@@ -855,6 +853,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Nigéria
+11 octobre
+Norvège*
+3 décembre
+Nouvelle-Zélande*
+16 octobre
+Tokelau
+16 octobre
+Oman
+14 octobre
 Pays-Bas* b
 10 décembre
 Pologne
@@ -888,8 +896,8 @@ Sainte-Hélène et dépendances (Ascension et Tristan
 da Cunha)*
 22 juillet
 Territoire antarctique
-22 juillet
 britannique*
+22 juillet
 Territoire britannique de
 l’Océan Indien*
 22 juillet
@@ -907,20 +915,14 @@ Suisse
 12 mars
 Syrie*
 19 mars
-Tonga
-18 septembre
-Tunisie*
-5 mai
-Vanuatu
-18 février
-*
-
-a
-
-b
 
 Entrée en vigueur
 
+1990
+1996
+2002 A
+2002 A
+1991 A
 1997
 2005
 2001 A
@@ -930,6 +932,11 @@ Entrée en vigueur
 1994
 1998
 
+14 juillet
+3 décembre
+16 octobre
+16 octobre
+14 juillet
 10 décembre
 16 décembre
 18 mai
@@ -939,6 +946,11 @@ Entrée en vigueur
 14 juillet
 22 juillet
 
+1996
+1997
+2003
+2003
+1996
 1998
 2006
 2002
@@ -992,9 +1004,6 @@ Entrée en vigueur
 1995
 1993
 2002 A
-2003 A
-1999 A
-1999 A
 
 22 juillet
 25 mai
@@ -1004,9 +1013,6 @@ Entrée en vigueur
 19 décembre
 14 juillet
 19 mars
-18 septembre
-5 mai
-18 février
 
 1998
 2000
@@ -1016,27 +1022,56 @@ Entrée en vigueur
 1996
 1996
 2003
+
+13
+
+0.747.363.4
+
+Navigation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tonga
+Tunisie*
+Vanuatu
+
+18 septembre
+5 mai
+18 février
+
+*
+
+a
+
+b
+
+14
+
+Entrée en vigueur
+
+2003 A
+1999 A
+1999 A
+
+18 septembre
+5 mai
+18 février
+
 2004
 2000
 2000
 
 Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais pourront être consultés à l’adresse du site Internet de
-l’Organisation maritime internationale (OMI): http://www.imo.org/ ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
+être consultés à l’adresse du site Internet de l’Organisation maritime internationale
+(OMI): http://www.imo.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 La Convention s’applique au Royaume en Europe.
-
-13
-
-0.747.363.4
-
-14
-
-Navigation

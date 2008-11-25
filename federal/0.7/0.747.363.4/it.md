@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convenzione internazionale del 1989 sull'assistenza, del 28 aprile 1989"
 lang: "it"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20071219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20071219-it-pdf-a.pdf"
+version: "2008-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20081126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20081126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,8 +19,6 @@ Conclusa a Londra il 28 aprile 1989
 Approvata dall’Assemblea federale il 28 settembre 19922
 Istrumento di ratificazione depositato dalla Svizzera il 12 marzo 1993
 Entrata in vigore per la Svizzera il 14 luglio 1996
-
-(Stato 19 dicembre 2007)
 
 Gli Stati Parte della presente Convenzione,
 riconoscendo che è auspicabile stabilire per mezzo di una convenzione regole internazionali unificate concernenti le operazioni di assistenza,
@@ -133,7 +131,7 @@ stabilita dalla legislazione dello Stato in cui risiede tale autorità.
 
 2
 
-Assistenza. Convenzione internazionale
+Assistenza. Conv. internazionale
 
 Art. 6
 
@@ -254,7 +252,7 @@ la nave assistita e la nave che presta assistenza appartengono allo stesso propr
 
 4
 
-Assistenza. Convenzione internazionale
+Assistenza. Conv. internazionale
 
 Art. 13
 
@@ -371,7 +369,7 @@ Servizi resi secondo contratti esistenti
 Nessun pagamento è dovuto conformemente alle disposizioni della presente Convenzione, a meno che i servizi resi vadano oltre quella che può esser ragionevolmente considerata la normale esecuzione di un contratto concluso prima che intervenisse il danno.
 6
 
-Assistenza. Convenzione internazionale
+Assistenza. Conv. internazionale
 
 Art. 18
 
@@ -471,7 +469,7 @@ pubblicazione delle sentenze arbitrali pronunciate in materia di assistenza.
 
 8
 
-Assistenza. Convenzione internazionale
+Assistenza. Conv. internazionale
 
 0.747.363.4
 
@@ -595,7 +593,7 @@ b)
 trasmette copie certificate conformi della presente Convenzione a tutti gli
 Stati che l’hanno firmata o che vi hanno aderito.
 
-Assistenza. Convenzione internazionale
+Assistenza. Conv. internazionale
 
 0.747.363.4
 
@@ -625,14 +623,16 @@ RS 0.120
 
 Navigazione
 
-Campo d'applicazione il 19 dicembre 20075
+Campo d’applicazione il 26 novembre 20085
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Arabia Saudita*
 Australia*
+Azerbaigian
 Belgio
 Bulgaria*
 Canada*
@@ -646,6 +646,7 @@ Ecuador*
 Egitto
 Emirati Arabi Uniti
 Estonia*
+Finlandia
 Francia*
 Georgia
 Germania*
@@ -660,20 +661,14 @@ Islanda
 Isole Marshall
 Italia
 Kenya
+Kiribati
 Lettonia
-Lituania*
-Maurizio
-Messico*
-Nigeria
-Norvegia*
-Nuova Zelanda*
-Tokelau
-Oman
-Paesi Bassi* b
-Polonia
+Liberia
 
+14 giugno
 16 dicembre
 8 gennaio
+12 giugno
 30 giugno
 14 marzo
 14 novembre
@@ -687,6 +682,7 @@ Polonia
 14 marzo
 4 ottobre
 31 luglio
+12 gennaio
 21 dicembre
 25 agosto
 8 ottobre
@@ -701,26 +697,14 @@ Polonia
 16 ottobre
 14 luglio
 21 luglio
+5 febbraio
 17 marzo
-15 novembre
-17 dicembre
-10 ottobre
-11 ottobre
-3 dicembre
-16 ottobre
-16 ottobre
-14 ottobre
-10 dicembre
-16 dicembre
+18 settembre
 
-5
-
-12
-
-Entrata in vigore
-
+2006 A
 1991 A
 1997 A
+2006 A
 2000 A
 2005 A
 1994
@@ -734,6 +718,7 @@ Entrata in vigore
 1991 A
 1993 A
 2001 A
+2007
 2001 A
 1995 A
 2001
@@ -748,20 +733,14 @@ Entrata in vigore
 1995 A
 1995
 1999 A
+2007 A
 1999 A
-1999 A
-2002 A
-1991
-1990
-1996
-2002 A
-2002 A
-1991 A
-1997
-2005
+2008 A
 
+14 giugno
 14 luglio
 8 gennaio
+12 giugno
 30 giugno
 14 marzo
 14 luglio
@@ -775,6 +754,7 @@ Entrata in vigore
 14 luglio
 14 luglio
 31 luglio
+12 gennaio
 21 dicembre
 25 agosto
 8 ottobre
@@ -789,23 +769,14 @@ Entrata in vigore
 16 ottobre
 14 luglio
 21 luglio
+5 febbraio
 17 marzo
-15 novembre
-17 dicembre
-14 luglio
-14 luglio
-3 dicembre
-16 ottobre
-16 ottobre
-14 luglio
-10 dicembre
-16 dicembre
+18 settembre
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
+2007
 1996
 1998
+2007
 2000
 2006
 1996
@@ -819,6 +790,7 @@ DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1996
 1996
 2002
+2008
 2002
 1996
 2002
@@ -833,27 +805,56 @@ DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1996
 1996
 2000
+2008
 2000
+2009
+
+Lituania*
+
+15 novembre
+
+1999 A
+
+15 novembre
+
 2000
-2003
-1996
-1996
-1997
-2003
-2003
-1996
-1998
-2006
+
+5
+
+12
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.747.363.4
 
-Assistenza. Convenzione internazionale
+Assistenza. Conv. internazionale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Maurizio
+17 dicembre
+10 ottobre
+Messico*
+Nigeria
+11 ottobre
+Norvegia*
+3 dicembre
+16 ottobre
+Nuova Zelanda*
+Tokelau
+16 ottobre
+Oman
+14 ottobre
+Paesi Bassi* b
+10 dicembre
+Polonia
+16 dicembre
 Regno Unito*
 29 settembre
 22 luglio
@@ -867,9 +868,8 @@ Guernesey
 Isola di Man*
 Isole Caimane*
 22 luglio
-Isole Falkland e dipendenze
-(Georgia del Sud e Isole
-Sandwich del Sud)*
+Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
+del Sud)*
 29 settembre
 22 luglio
 Isole Turche e Caicos*
@@ -879,17 +879,17 @@ Jersey*
 29 settembre
 29 settembre
 Montserrat*
-Sant'Elena e dipendenze (Ascen22 luglio
+Sant’Elena e dipendenze (Ascen22 luglio
 sion e Tristan da Cunha)*
-22 luglio
 Terra antartica britannica*
-Territorio britannico dell'Oceano
+22 luglio
+Territorio britannico dell’Oceano
 22 luglio
 Indiano*
 Romania
 18 maggio
-25 maggio
 Russia*
+25 maggio
 Saint Kitts e Nevis
 7 ottobre
 Sierra Leone
@@ -908,24 +908,46 @@ Svizzera
 12 marzo
 Tonga
 18 settembre
+
 Tunisia*
+
 5 maggio
-Vanuatu
-18 febbraio
-*
-
-a
-
-b
 
 Entrata in vigore
 
+2002 A
+1991
+1990
+1996
+2002 A
+2002 A
+1991 A
+1997
+2005
 1994
 1998
 
+17 dicembre
+14 luglio
+14 luglio
+3 dicembre
+16 ottobre
+16 ottobre
+14 luglio
+10 dicembre
+16 dicembre
 14 luglio
 22 luglio
 
+2003
+1996
+1996
+1997
+2003
+2003
+1996
+1998
+2006
 1996
 1998
 
@@ -983,8 +1005,6 @@ Entrata in vigore
 1995
 1993
 2003 A
-1999 A
-1999 A
 
 22 luglio
 18 maggio
@@ -998,8 +1018,6 @@ Entrata in vigore
 19 dicembre
 14 luglio
 18 settembre
-5 maggio
-18 febbraio
 
 1998
 2002
@@ -1013,7 +1031,41 @@ Entrata in vigore
 1996
 1996
 2004
+
+1999 A
+
+5 maggio
+
 2000
+13
+
+0.747.363.4
+
+Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Vanuatu
+
+18 febbraio
+
+*
+
+a
+
+b
+
+14
+
+Entrata in vigore
+
+1999 A
+
+18 febbraio
+
 2000
 
 Riserve e dichiarazioni.
@@ -1022,14 +1074,6 @@ consultato sul sito Internet dell’Organizzazione internazionale per la navigaz
 Dal 29 mag. 1997 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese de 5 giugno 1997, la Convenzione è applicabile anche
-alla RAS Hong Kong dal 1° lug. 1997.
+In virtù della dichiarazione cinese de 5 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
 La Conv. vale per il Regno in Europa.
-
-13
-
-0.747.363.4
-
-14
-
-Navigazione
