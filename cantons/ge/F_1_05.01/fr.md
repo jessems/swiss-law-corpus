@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement d'application de la loi sur la police"
 lang: "fr"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/179319/fr"
+version: "2008-11-27"
+source: "https://www.lexfind.ch/tolv/179320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -127,9 +127,10 @@ compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle 
 décence.
 3 Toute propagande politique ou religieuse est interdite.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
-5 Lorsque la sécurité informatique ou le bon fonctionnement du service l'exige, des contrôles individualisés, et le cas échéant un accès au poste de travail informatique ou au compte
-de messagerie, peuvent être ordonnés. Ces mesures respectent la sphère privée des membres du personnel concernés.
-6 Le Conseil d'Etat précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives.
+5 Lorsque les intérêts prépondérants de l'Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l'exigent, des contrôles individualisés, et le cas échéant
+un accès au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département, son secrétaire général ou toute autorité judiciaire. Ces
+mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(1)
+6 Le collège des secrétaires généraux précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives. (1)
 
 Chapitre IX Dispositions finales et transitoires
 Art. 18 Entrée en vigueur
@@ -143,10 +144,17 @@ F 1 05.01
 
 R d’application de la loi sur la police
 
-Modification : néant
-
 Date d'adoption
-25.06.2008
 
 Entrée en vigueur
+
+25.06.2008
+
 01.10.2008
+
+19.11.2008
+
+27.11.2008
+
+Modifications :
+1. n.t. : 17/5, 17/6
