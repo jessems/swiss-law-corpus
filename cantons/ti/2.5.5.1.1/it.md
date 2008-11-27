@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "2.5.5.1.1"
 title: "Regolamento della Cassa pensioni dei dipendenti dello Stato"
 lang: "it"
-version: "2007-12-07"
-source: "https://www.lexfind.ch/tolv/114836/it"
+version: "2008-11-28"
+source: "https://www.lexfind.ch/tolv/114862/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21091"
 format: "pdf"
 ---
@@ -15,104 +15,111 @@ della Cassa pensioni dei dipendenti dello Stato
 (del 29 maggio 1996)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 60 della Legge 14 settembre 1976 sulla Cassa pensioni dei dipendenti dello Stato (denominata in
-seguito Lcpd);
+visto l’art. 60 della Legge 14 settembre 1976 sulla Cassa pensioni dei dipendenti dello Stato
+(denominata in seguito Lcpd);
 sentita la Commissione della Cassa e su proposta del Dipartimento delle finanze e dell’economia
-d e c r e t a :
+decreta:
 Capitolo I
 Il rapporto di assicurazione
 Art. 1
 
-...1)
+1
+
+...
 
 Salariati sottoposti all’assicurazione obbligatoria
 secondo il piano minimo LPP (art. 4 cpv. 4 Lcpd)
-1
-Art. 1a2)
-I seguenti salariati sottostanno all’assicurazione obbligatoria secondo il piano minimo LPP:
-a) i salariati assunti con un mandato, ma assoggettati all’AVS con un rapporto di lavoro da dipendente;
-b) i dipendenti assunti con un programma occupazionale o in qualità di supplenti.
-Il contratto di lavoro per queste categorie di salariati deve avere carattere ininterrotto ed avere una durata
-superiore ai tre mesi. Il salario mensile riportato su base annua deve essere maggiore all’importo
-determinato dal Consiglio Federale in applicazione della LPP.
 2
-Il piano minimo LPP può essere:
+1I seguenti salariati sottostanno all’assicurazione obbligatoria secondo il piano minimo
+Art. 1a
+LPP:
+a) i salariati assunti con un mandato, ma assoggettati all’AVS con un rapporto di lavoro da
+dipendente;
+b) i dipendenti assunti con un programma occupazionale o in qualità di supplenti.
+Il contratto di lavoro per queste categorie di salariati deve avere carattere ininterrotto ed avere una
+durata superiore ai tre mesi. Il salario mensile riportato su base annua deve essere maggiore
+all’importo determinato dal Consiglio Federale in applicazione della LPP.
+2Il piano minimo LPP può essere:
 a) allestito dagli Organi della Cassa pensioni;
 b) demandato all’Istituto collettore tramite convenzione;
-c) demandato ad un assicuratore esterno, riconosciuto in materia di previdenza professionale (LPP/OPP),
-tramite convenzione.
+c) demandato ad un assicuratore esterno, riconosciuto in materia di previdenza professionale
+(LPP/OPP), tramite convenzione.
 Ammissione per convenzione (art. 4 cpv. 2 Lcpd)
-1
+1Il Comitato della Cassa pensioni è competente a stipulare le convenzioni previste
 Art. 2
-Il Comitato della Cassa pensioni è competente a stipulare le convenzioni previste dall’art. 4.
-cpv. 2 Lcpd. La disdetta può essere data da ambedue le parti per la ﬁne di un anno civile con un preavviso
-di almeno 6 mesi.
-2
-L’aﬃliazione del datore di lavoro alla Cassa pensioni implica di regola l’assicurazione di tutti i salariati
-sottoposti obbligatoriamente alla Lcpd, a meno che il datore di lavoro abbia deﬁnito preventivamente le
-categorie degli assicurati assoggettati ad altre Istituzioni di previdenza. Le disposizioni dell’art. 7 OPP2
-sono vincolanti.3)
+dall’art. 4. cpv. 2 Lcpd. La disdetta può essere data da ambedue le parti per la fine di un anno civile
+con un preavviso di almeno 6 mesi.
+2L’affiliazione del datore di lavoro alla Cassa pensioni implica di regola l’assicurazione di tutti i
+salariati sottoposti obbligatoriamente alla Lcpd, a meno che il datore di lavoro abbia definito
+preventivamente le categorie degli assicurati assoggettati ad altre Istituzioni di previdenza. Le
+3
+disposizioni dell’art. 7 OPP2 sono vincolanti.
 Inizio e fine dell’assicurazione (art. 6 Lcpd)
-1
+1L’assicurazione esplica i suoi effetti dal giorno in cui il salariato inizia o avrebbe dovuto
 Art. 3
-L’assicurazione esplica i suoi eﬀetti dal giorno in cui il salariato inizia o avrebbe dovuto iniziare il
-lavoro in base all’assunzione, ma in ogni caso dal momento in cui si avvia per recarsi al lavoro.
-2
-L’assicurazione termina 30 giorni dopo lo scioglimento del rapporto di lavoro. In caso di immediata
+iniziare il lavoro in base all’assunzione, ma in ogni caso dal momento in cui si avvia per recarsi al
+lavoro.
+2L’assicurazione termina 30 giorni dopo lo scioglimento del rapporto di lavoro. In caso di immediata
 assunzione presso un nuovo datore di lavoro è competente la nuova Istituzione di previdenza.
 Riscatto (art. 6 Lcpd)
-1
-Art. 44)
-La somma di riscatto è calcolata sui valori validi alla data dell’assunzione o alla data della
-decisione di riscatto dell’assicurato. In caso di trasferimento della prestazione di libero passaggio dopo 6
-mesi dall’aﬃliazione da parte del precedente Istituto di previdenza, il calcolo è eseguito alla data
-dell’incasso della prestazione di libero passaggio.
-2
-La somma di riscatto può essere:
-la prestazione di libero passaggio trasferita da un altro Fondo di previdenza;
-la partecipazione pattuita al momento del contratto d’assunzione fra l’assicurato ed il datore di lavoro;
-la quota parte della prestazione di libero passaggio trasferita dall’ex coniuge (art. 22 LFLP);
-l’importo versato interamente dall’assicurato, compresi il rimborso dei prelievi eﬀettuati per l’abitazione
-primaria (art. 30d LPP) ed il ricupero delle prestazioni versate in caso di divorzio (art. 22c LFLP).
-3
-Il pagamento della somma di riscatto avviene di regola alla data dell’inizio delle nuove garanzie
-
-d’assicurazione; esso può essere dilazionato ﬁno al compimento dei 60 anni di età. Sono calcolati
-l’interesse annuo del 5% ed il premio di copertura d’invalidità e del decesso corrispondente allo 0.5%, dalla
-data delle nuove garanzie d’assicurazione. Dopo i 60 anni il pagamento della somma di riscatto, più il
-premio rischio e gli interessi, avviene immediatamente.
 4
-Il periodo massimo d’assicurazione complessivo corrisponde a 14’400 giorni.
-5
-Possono riscattare giorni di assicurazione unicamente gli assicurati che a 60 anni o più hanno o avranno
-un periodo complessivo d’assicurazione inferiore a 14’400 giorni eﬀettivi pieni senza rivalutazione. Il riscatto
-è calcolato sulla base dei 14’400 giorni.
-6
-Se l’ammontare della prestazione di libero passaggio è superiore alla somma di riscatto richiesta a 60 anni
-per l’ottenimento del massimo delle prestazioni, dopo 6 mesi ed in mancanza di istruzioni da parte
-dell’assicurato, l’eccedenza è trasferita all’Istituto collettore (art. 4 LFLP).
-7
-Il riscatto personale è ammesso nei limiti fissati dall’art. 79a LPP.
-8
-La somma di riscatto annua (360 giorni) è calcolata sullo stipendio assicurato o, se l’aﬃliato ha 48 anni o
-più, sullo stipendio determinante valido alla data del calcolo. Per i nuovi aﬃliati con più di 48 anni lo
-stipendio determinante equivale allo stipendio assicurato.
-I tassi di conversione e le modalità di calcolo dello stipendio determinante, sono quelli stabiliti dall’art. 5 cpv.
-3 e dall’art. 5a del presente regolamento (cfr. allegato no. 2).
+1La somma di riscatto è calcolata sui valori validi alla data dell’assunzione o alla data
+Art. 4
+della decisione di riscatto dell’assicurato. In caso di trasferimento della prestazione di libero
+passaggio dopo 6 mesi dall’affiliazione da parte del precedente Istituto di previdenza, il calcolo è
+eseguito alla data dell’incasso della prestazione di libero passaggio.
+2La somma di riscatto può essere:
+la prestazione di libero passaggio trasferita da un altro Fondo di previdenza;
+la partecipazione pattuita al momento del contratto d’assunzione fra l’assicurato ed il datore di
+lavoro;
+1
+
+Art. abrogato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325; precedente modifica: BU 2001,
+136.
+2
+Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+3
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+4
+Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+
+1
+
+la quota parte della prestazione di libero passaggio trasferita dall’ex coniuge (art. 22 LFLP);
+l’importo versato interamente dall’assicurato, compresi il rimborso dei prelievi effettuati per
+l’abitazione primaria (art. 30d LPP) ed il ricupero delle prestazioni versate in caso di divorzio
+(art. 22c LFLP).
+3Il pagamento della somma di riscatto avviene di regola alla data dell’inizio delle nuove garanzie
+d’assicurazione; esso può essere dilazionato fino al compimento dei 60 anni di età. Sono calcolati
+l’interesse annuo del 5% ed il premio di copertura d’invalidità e del decesso corrispondente allo
+0.5%, dalla data delle nuove garanzie d’assicurazione. Dopo i 60 anni il pagamento della somma di
+riscatto, più il premio rischio e gli interessi, avviene immediatamente.
+4Il periodo massimo d’assicurazione complessivo corrisponde a 14’400 giorni.
+5Possono riscattare giorni di assicurazione unicamente gli assicurati che a 60 anni o più hanno o
+avranno un periodo complessivo d’assicurazione inferiore a 14’400 giorni effettivi pieni senza
+rivalutazione. Il riscatto è calcolato sulla base dei 14’400 giorni.
+6Se l’ammontare della prestazione di libero passaggio è superiore alla somma di riscatto richiesta
+a 60 anni per l’ottenimento del massimo delle prestazioni, dopo 6 mesi ed in mancanza di istruzioni
+da parte dell’assicurato, l’eccedenza è trasferita all’Istituto collettore (art. 4 LFLP).
+7Il riscatto personale è ammesso nei limiti fissati dall’art. 79a LPP.
+8La somma di riscatto annua (360 giorni) è calcolata sullo stipendio assicurato o, se l’affiliato ha 48
+anni o più, sullo stipendio determinante valido alla data del calcolo. Per i nuovi affiliati con più di 48
+anni lo stipendio determinante equivale allo stipendio assicurato.
+I tassi di conversione e le modalità di calcolo dello stipendio determinante, sono quelli stabiliti
+dall’art. 5 cpv. 3 e dall’art. 5a del presente regolamento (cfr. allegato no. 2).
+-
+
 Conti individuali prestazioni di libero passaggio
 (art. 7 Lcpd)
-1
+1La tenuta dei conti individuali di vecchiaia avviene in conformità agli art. 15 e 16 LPP.
 Art. 5
-La tenuta dei conti individuali di vecchiaia avviene in conformità agli art. 15 e 16 LPP. Sono
-applicabili inoltre le disposizioni previste dalla Sezione 3 dell’Ordinanza sulla previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità (OPP 2).
-2
-Le norme previste dalla Legge federale sul libero passaggio nella previdenza professionale per la
+Sono applicabili inoltre le disposizioni previste dalla Sezione 3 dell’Ordinanza sulla previdenza
+professionale per la vecchiaia, i superstiti e l’invalidità (OPP 2).
+2Le norme previste dalla Legge federale sul libero passaggio nella previdenza professionale per la
 vecchiaia, i superstiti e l’invalidità (LFLP) e delle relative ordinanze sono applicabili per analogia.
-35)
-L’ammontare della prestazione di libero passaggio in caso di uscita dalla Cassa oppure di prelievo
-secondo la LPP o la LFLP è calcolata sulla base della pensione di vecchiaia e della presunta pensione
-vedovile acquisite alla data del calcolo (art. 22 e 37 Lcpd) (cfr. allegato 1).
+35L’ammontare della prestazione di libero passaggio in caso di uscita dalla Cassa oppure di
+prelievo secondo la LPP o la LFLP è calcolata sulla base della pensione di vecchiaia e della
+presunta pensione vedovile acquisite alla data del calcolo (art. 22 e 37 Lcpd) (cfr. allegato 1).
 I tassi di conversione sono i seguenti:
 Età
 Uomini
@@ -208,6 +215,12 @@ Vecchiaia Vedovile
 2.552
 7.813
 0.210
+5
+
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+
+2
+
 49
 7.344
 2.625
@@ -218,17 +231,11 @@ Vecchiaia Vedovile
 2.699
 8.490
 0.205
-
 51
-
 7.986
-
 2.774
-
 8.852
-
 0.201
-
 52
 8.330
 2.850
@@ -299,141 +306,168 @@ Vecchiaia Vedovile
 3.966
 16.170
 0.137
-4
-La prestazione di libero passaggio calcolata secondo il cpv. 3 non può essere inferiore agli importi stabiliti
-dall’art. 17 della Legge federale sul libero passaggio nella previdenza professionale per la vecchiaia, i
-superstiti e l’invalidità (LFLP) e dall’art. 28 della LPP.
-5
-In caso di mancato trasferimento ad una nuova istituzione di previdenza, la prestazione di libero
-passaggio, compresi gli interessi, viene versata su un conto risparmio-previdenza vincolato, su indicazione
-dell’assicurato. È riservato il pagamento in contanti secondo le condizioni previste dall’art. 7 cpv. 6 Lcpd.
-6
-Se l’avente diritto non fornisce istruzioni entro 6 mesi, la prestazione di libero passaggio viene versata
-all’Istituto collettore (art. 4 LFLP).
+4La prestazione di libero passaggio calcolata secondo il cpv. 3 non può essere inferiore agli importi
+stabiliti dall’art. 17 della Legge federale sul libero passaggio nella previdenza professionale per la
+vecchiaia, i superstiti e l’invalidità (LFLP) e dall’art. 28 della LPP.
+5In caso di mancato trasferimento ad una nuova istituzione di previdenza, la prestazione di libero
+passaggio, compresi gli interessi, viene versata su un conto risparmio-previdenza vincolato, su
+indicazione dell’assicurato. È riservato il pagamento in contanti secondo le condizioni previste
+dall’art. 7 cpv. 6 Lcpd.
+6Se l’avente diritto non fornisce istruzioni entro 6 mesi, la prestazione di libero passaggio viene
+versata all’Istituto collettore (art. 4 LFLP).
 Calcolo stipendio determinante (art. 7 cpv. 8 Lcpd)
-1
-Art. 5a6)
-Per gli assicurati al 31 dicembre 1999 con 48 anni o più, il calcolo dello stipendio determinante
-avviene sulla media degli stipendi assicurati acquisiti al veriﬁcarsi dell’evento, più quello acquisito al 31 dicembre
-1999 moltiplicato per il numero di anni conseguiti fra 48 anni e l’età al 31 dicembre 1999, e di quello acquisito al
-veriﬁcarsi dell’evento, moltiplicato per il numero di anni mancanti al limite di 10 anni (cfr. allegato no. 2).
-2
-Per gli assicurati che hanno compiuto 48 anni dopo il 31 dicembre 1999, il calcolo dello stipendio
-determinante avviene sulla media degli stipendi assicurati acquisiti al veriﬁcarsi dell’evento e di quello
-acquisito nell’ultimo anno di aﬃliazione, moltiplicato per il numero degli anni mancanti al limite dei dieci anni
-(cfr. allegato no. 2).
-3
-Per gli assicurati iscritti alla Cassa pensioni dopo il 31 dicembre 1999, con 48 anni o più per i quali non è
-disponibile il periodo completo di 10 anni, il calcolo dello stipendio determinante avviene sulla media degli
-stipendi assicurati acquisiti al veriﬁcarsi dell’evento, e di quello acquisito nell’ultimo anno di aﬃliazione
-moltiplicato per il numero degli anni mancanti al limite dei 10 anni (cfr. allegato no. 2).
+6
+1Per gli assicurati al 31 dicembre 1999 con 48 anni o più, il calcolo dello stipendio determinante
+Art. 5a
+avviene sulla media degli stipendi assicurati acquisiti al verificarsi dell’evento, più quello acquisito al 31
+dicembre 1999 moltiplicato per il numero di anni conseguiti fra 48 anni e l’età al 31 dicembre 1999, e di
+quello acquisito al verificarsi dell’evento, moltiplicato per il numero di anni mancanti al limite di 10 anni (cfr.
+allegato no. 2).
+2Per gli assicurati che hanno compiuto 48 anni dopo il 31 dicembre 1999, il calcolo dello stipendio
+determinante avviene sulla media degli stipendi assicurati acquisiti al verificarsi dell’evento e di
+quello acquisito nell’ultimo anno di affiliazione, moltiplicato per il numero degli anni mancanti al
+limite dei dieci anni (cfr. allegato no. 2).
+3Per gli assicurati iscritti alla Cassa pensioni dopo il 31 dicembre 1999, con 48 anni o più per i quali
+non è disponibile il periodo completo di 10 anni, il calcolo dello stipendio determinante avviene sulla
+media degli stipendi assicurati acquisiti al verificarsi dell’evento, e di quello acquisito nell’ultimo
+anno di affiliazione moltiplicato per il numero degli anni mancanti al limite dei 10 anni (cfr. allegato
+no. 2).
 Costituzione in pegno e prelievi anticipati
 (art. 7a Lcpd)
-1
+1L’assicurato può ovviare alla riduzione delle prestazioni per invalidità/decesso
 Art. 6
-L’assicurato può ovviare alla riduzione delle prestazioni per invalidità/decesso mediante
-un’assicurazione rischio privata di sua scelta. L’Amministrazione della Cassa pensioni assicura
-l’informazione.
-2
-L’assicurato può ridurre o annullare la riduzione delle prestazioni unicamente mediante il rimborso,
-previsto dalla Legge federale sulla promozione della proprietà d’abitazioni mediante i fondi della previdenza
-professionale. La riduzione o l’aumento del periodo possibile d’assicurazione in seguito a prelievi o rimborsi
-(per l’accesso alla proprietà d’abitazioni) non possono essere rivalutati.
+mediante un’assicurazione rischio privata di sua scelta. L’Amministrazione della Cassa pensioni
+assicura l’informazione.
+2L’assicurato può ridurre o annullare la riduzione delle prestazioni unicamente mediante il
+rimborso, previsto dalla Legge federale sulla promozione della proprietà d’abitazioni mediante i
+fondi della previdenza professionale. La riduzione o l’aumento del periodo possibile d’assicurazione
+in seguito a prelievi o rimborsi (per l’accesso alla proprietà d’abitazioni) non possono essere
+rivalutati.
+3Le modalità di calcolo per la modifica del periodo d’assicurazione sono uguali a quelle utilizzate
+per il calcolo della prestazione di libero passaggio previste dagli art. 5 e 5a del presente
+7
+regolamento.
+4In caso di limitata disponibilità di liquidità, la Cassa può differire il versamento del prelievo al
+massimo per 6 mesi, previo avviso all’Autorità di Vigilanza, in conformità all’art. 30c cpv. 7 LPP. La
+8
+decisione è di competenza del Comitato.
+5Per l’esecuzione delle pratiche relative alle procedure di prelievo e costituzione in pegno la Cassa
+9
+preleva una tassa a parziale copertura delle spese amministrative.
+
+6
+
+Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+8
+Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+9
+Cpv. introdotto dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 671.
+7
+
 3
-Le modalità di calcolo per la modiﬁca del periodo d’assicurazione sono uguali a quelle utilizzate per il
-calcolo della prestazione di libero passaggio previste dagli art. 5 e 5a del presente regolamento.7)
-4
-In caso di limitata disponibilità di liquidità, la Cassa può diﬀerire il versamento del prelievo al massimo per
-6 mesi, previo avviso all’Autorità di Vigilanza, in conformità all’art. 30c cpv. 7 LPP. La decisione è di
-competenza del Comitato.8)
+
+6L’ammontare della tassa e le modalità di prelievo sono disciplinate dal Comitato tramite direttiva
+
+interna.
+
+10
+
 Determinazione dello stipendio assicurato
 (art. 10 Lcpd)
-1
+1Lo stipendio annuale ai sensi dell’art. 10, cpv. 2 Lcpd è quello di base previsto dall’art.
 Art. 7
-Lo stipendio annuale ai sensi dell’art. 10, cpv. 2 Lcpd è quello di base previsto dall’art. 3 Lstip,
-più gli eventuali aumenti straordinari concessi sulla base dell’art. 7a cpv. 1 lett. a) e b) Lstip. Negli altri casi
-valgono per analogia gli stessi criteri per la determinazione dei supplementi da aggiungere allo stipendio
-base.9)
-2
-Se un salariato è occupato per un periodo inferiore a un anno, è considerato stipendio assicurato quello
-
-che avrebbe percepito per un anno intero d’occupazione.
-3
-Nei casi di invalidità parziale lo stipendio minimo assicurato è ridotto in misura proporzionale. 10)
+3 Lstip, più gli eventuali aumenti straordinari concessi sulla base dell’art. 7a cpv. 1 lett. a) e b)
+Lstip. Negli altri casi valgono per analogia gli stessi criteri per la determinazione dei supplementi da
+11
+aggiungere allo stipendio base.
+2Se un salariato è occupato per un periodo inferiore a un anno, è considerato stipendio assicurato
+quello che avrebbe percepito per un anno intero d’occupazione.
+3Nei casi di invalidità parziale lo stipendio minimo assicurato è ridotto in misura proporzionale.12
 Assicurati esterni (art. 11 Lcpd)
-1
+1Alla cessazione del rapporto di lavoro l’assicurato può chiedere il mantenimento del
 Art. 8
-Alla cessazione del rapporto di lavoro l’assicurato può chiedere il mantenimento del contratto di
-assicurazione con la Cassa se sono soddisfatti i limiti previsti dall’art. 11 cpv. 1 Lcpd, a meno che ciò non
-comporti una doppia assicurazione previdenziale. Il datore di lavoro dell’assicurato deve comunicare per
-iscritto il suo accordo al pagamento del premio assicurativo a suo carico. La Fondazione di previdenza del
-datore di lavoro deve dichiarare l’esonero.
-2
-Gli assicurati esterni al 31 dicembre 1994 versano i contributi globali per il ﬁnanziamento delle seguenti
-prestazioni:
+contratto di assicurazione con la Cassa se sono soddisfatti i limiti previsti dall’art. 11 cpv. 1 Lcpd, a
+meno che ciò non comporti una doppia assicurazione previdenziale. Il datore di lavoro
+dell’assicurato deve comunicare per iscritto il suo accordo al pagamento del premio assicurativo a
+suo carico. La Fondazione di previdenza del datore di lavoro deve dichiarare l’esonero.
+2Gli assicurati esterni al 31 dicembre 1994 versano i contributi globali per il finanziamento delle
+seguenti prestazioni:
 a) vecchiaia a 65 anni (uomini) e a 62 anni (donne);
 b) invalidità;
 c) decesso.
-Lo stipendio assicurato viene adeguato alla sola evoluzione del rincaro in modo identico a quello degli altri
-assicurati. Per la disdetta valgono le disposizioni dell’art. 2, cpv. 1 del presente regolamento.
+Lo stipendio assicurato viene adeguato alla sola evoluzione del rincaro in modo identico a quello
+degli altri assicurati. Per la disdetta valgono le disposizioni dell’art. 2, cpv. 1 del presente
+regolamento.
 Capitolo II
 I contributi
 Premio assicurativo globale (art. 12a Lcpd)
 Art. 9
-In caso di necessità la Commissione della Cassa esamina e propone al Gran Consiglio, tramite il
-Consiglio di Stato, l’ammontare del premio assicurativo globale, sulla base del bilancio attuariale e di studi
-specialistici particolari di evoluzione della Cassa.
+In caso di necessità la Commissione della Cassa esamina e propone al Gran Consiglio,
+tramite il Consiglio di Stato, l’ammontare del premio assicurativo globale, sulla base del bilancio
+attuariale e di studi specialistici particolari di evoluzione della Cassa.
 Contributi (art. 12a Lcpd)
-1
+1La copertura per i rischi invalidità e decesso prevista dall’art. 12a cpv. 4 Lcpd cessa
 Art. 10
-La copertura per i rischi invalidità e decesso prevista dall’art. 12a cpv. 4 Lcpd cessa alla ﬁne del
-mese di compimento del 20° anno di età.11)
-2
-Sono esonerati dal pagamento del contributo assicurativo gli assicurati che raggiungono 60 anni di età e
-40 anni di assicurazione pieni al 100%, a decorrere dal 1° del mese successivo l’adempimento di queste
-due condizioni.12)
-3
-I contributi degli assicurati sono trattenuti mensilmente sullo stipendio e vengono riversati alla Cassa
-pensioni, unitamente a quelli del datore di lavoro. I Comuni, i Consorzi e tutti gli altri Enti convenzionati con
-la Cassa versano i contributi globali (assicurato e datore di lavoro) entro 30 giorni dalla data di emissione
-del conteggio dei contributi.
-In caso di ritardo nei pagamenti la Cassa addebita un interesse annuo del 5%. 13)
-4
-In linea di principio la Cassa garantisce le prestazioni solo se i contributi globali sono pagati integralmente
-alle scadenze stabilite o coperte da premio rischio.
+13
+alla fine del mese di compimento del 20° anno di età.
+2Sono esonerati dal pagamento del contributo assicurativo gli assicurati che raggiungono 60 anni
+di età e 40 anni di assicurazione pieni al 100%, a decorrere dal 1° del mese successivo
+14
+l’adempimento di queste due condizioni.
+3I contributi degli assicurati sono trattenuti mensilmente sullo stipendio e vengono riversati alla
+Cassa pensioni, unitamente a quelli del datore di lavoro. I Comuni, i Consorzi e tutti gli altri Enti
+convenzionati con la Cassa versano i contributi globali (assicurato e datore di lavoro) entro 30
+giorni dalla data di emissione del conteggio dei contributi.
+15
+In caso di ritardo nei pagamenti la Cassa addebita un interesse annuo del 5%.
+4In linea di principio la Cassa garantisce le prestazioni solo se i contributi globali sono pagati
+integralmente alle scadenze stabilite o coperte da premio rischio.
 Congedi (art. 13 Lcpd)
-1
+1In caso di evento assicurativo (vecchiaia, invalidità, decesso) durante il congedo, la
 Art. 11
-In caso di evento assicurativo (vecchiaia, invalidità, decesso) durante il congedo, la Cassa
-garantisce all’assicurato o ai suoi superstiti le prestazioni integrali (premio rischio obbligatorio), sino
-all’estinzione del diritto.
-2
-In caso di evento assicurativo (vecchiaia, invalidità, decesso) dopo la ripresa dell’attività, con il solo
-pagamento del premio rischio durante il congedo, il periodo di assicurazione sarà proporzionalmente ridotto.
-3
-Anni di assicurazione mancanti parziali o totali dovuti a congedo possono essere ricuperati mediante il
-pagamento del contributo totale (assicurato/datore di lavoro) su richiesta scritta dell’assicurato da inoltrare
-prima della ﬁne del congedo. In caso di pagamento dopo la scadenza del congedo l’assicurato deve pagare
-gli interessi di mora.14)
+Cassa garantisce all’assicurato o ai suoi superstiti le prestazioni integrali (premio rischio
+obbligatorio), sino all’estinzione del diritto.
+2In caso di evento assicurativo (vecchiaia, invalidità, decesso) dopo la ripresa dell’attività, con il
+solo pagamento del premio rischio durante il congedo, il periodo di assicurazione sarà
+proporzionalmente ridotto.
+3Anni di assicurazione mancanti parziali o totali dovuti a congedo possono essere ricuperati
+mediante il pagamento del contributo totale (assicurato/datore di lavoro) su richiesta scritta
+
+10
+
+Cpv. introdotto dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 671.
+Cpv. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+12
+Cpv. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+13
+Cpv. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+14
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+15
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+11
+
 4
-Dopo la ﬁne del congedo la completazione della copertura assicurativa può avvenire solo tramite il
-versamento della somma di riscatto, calcolata secondo l’art. 4 del presente regolamento.15)
-5
-In caso di evento assicurato, il calcolo delle prestazioni (libero passaggio / invalidità / vecchiaia / anticipato
-/ decesso) avviene alla data in cui si verifica l’evento.16)
+
+dell’assicurato da inoltrare prima della fine del congedo. In caso di pagamento dopo la scadenza
+16
+del congedo l’assicurato deve pagare gli interessi di mora.
+4Dopo la fine del congedo la completazione della copertura assicurativa può avvenire solo tramite il
+17
+versamento della somma di riscatto, calcolata secondo l’art. 4 del presente regolamento.
+5In caso di evento assicurato, il calcolo delle prestazioni (libero passaggio / invalidità / vecchiaia /
+18
+anticipato / decesso) avviene alla data in cui si verifica l’evento.
 Finanziamento del supplemento sostitutivo
 della rendita AVS/AI
 a) Modalità di finanziamento per i datori di lavoro
 (art. 14d Lcpd)
-Art. 11a17) Il ﬁnanziamento del supplemento sostitutivo AVS/AI a carico dei datori di lavoro è calcolato
-secondo la seguente tabella.
-
+19
+Art. 11a Il finanziamento del supplemento sostitutivo AVS/AI a carico dei datori di lavoro è
+calcolato secondo la seguente tabella.
 Età di
 pensionamento
-
-Fattore di moltiplicazione per ogni franco di
-supplemento sostitutivo AVS/AI
-
 58
 59
 60
@@ -443,35 +477,40 @@ supplemento sostitutivo AVS/AI
 64
 65
 
+Fattore di moltiplicazione per ogni franco
+di supplemento sostitutivo AVS/AI
 Uomini
+Donne
 5.960
+5.256
 5.216
+4.471
 4.441
+3.655
 3.632
+2.802
 2.788
+1.911
 1.904
+0.978
 0.976
 0.000
-
-Donne
-5.256
-4.471
-3.655
-2.802
-1.911
-0.978
 0.000
 
 b) Modalità di finanziamento per gli assicurati
 (art. 14e Lcpd)
-Art. 11b18) Il ﬁnanziamento del supplemento sostitutivo AVS/AI a carico del beneﬁciario avviene secondo
-la seguente tabella.
+20
+Art. 11b Il finanziamento del supplemento sostitutivo AVS/AI a carico del beneficiario avviene
+secondo la seguente tabella.
 Età di
 Fattore di moltiplicazione per il
 pensionamento
-calcolo della riduzione permanente
-della pensione per ogni franco di
-supplemento sostitutivo AVS/AI
+calcolo
+della
+riduzione
+permanente della pensione per
+ogni franco di supplemento
+sostitutivo AVS/AI
 Uomini
 Donne
 58
@@ -499,48 +538,64 @@ Donne
 0.00000
 c) Modalità di finanziamento per gli assicurati esterni
 (art. 14d e 14e Lcpd)
-Art. 11c19) Gli aﬃliati alla Cassa ai sensi dell’art. 11 Lcpd comunicano per iscritto, al momento dell’inoltro
-della domanda di pensionamento, le modalità di ﬁnanziamento del supplemento sostitutivo AVS/AI nel
-rispetto degli art. 14d e 14e Lcpd.
+21
+Art. 11c Gli affiliati alla Cassa ai sensi dell’art. 11 Lcpd comunicano per iscritto, al momento
+dell’inoltro della domanda di pensionamento, le modalità di finanziamento del supplemento
+sostitutivo AVS/AI nel rispetto degli art. 14d e 14e Lcpd.
 Capitolo III
 Le prestazioni
 Inizio e fine delle prestazioni (art. 16 Lcpd)
-1
+1Se l’assicurato ha esaurito il suo diritto allo stipendio, la Cassa esamina d’ufficio,
 Art. 12
-Se l’assicurato ha esaurito il suo diritto allo stipendio, la Cassa esamina d’uﬃcio, secondo l’art.
-29 e 29a della Lcpd, se ricorrono i limiti per il pensionamento d’invalidità.20)
-2
-Se l’invalidità non è totale o parziale il dipendente è considerato dimissionario, secondo l’art. 7 Lcpd.
+22
+secondo l’art. 29 e 29a della Lcpd, se ricorrono i limiti per il pensionamento d’invalidità.
+2Se l’invalidità non è totale o parziale il dipendente è considerato dimissionario, secondo l’art. 7
+Lcpd.
 Pagamento della pensione
+16
+
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+18
+Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+19
+Art. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+20
+Art. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+21
+Art. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+22
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+17
+
+5
+
 (art. 17 Lcpd)
-1
-Art. 1321)
-Se la prestazione della Cassa è stata calcolata in modo errato deve essere rettiﬁcata. Gli
-importi versati in più o in meno sono rimborsati o versati senza interessi. È riservato l’art. 35a LPP.
-2
-Chi intenzionalmente induce la Cassa a pagare prestazioni cui non ha diritto, oppure incassa siﬀatte
-prestazioni in mala fede, deve rimborsare le somme indebitamente riscosse con un interesse composto del
-5%. Rimane riservata l’azione penale.
-3
-La Cassa paga le pensioni una volta al mese e anticipatamente, tramite conto corrente postale o bancario.
-L’ordine del pagamento deve essere consegnato alla posta in tempo utile, in modo che il pagamento possa
-avvenire al primo di ogni mese o al massimo entro il quinto giorno del mese. Sulle prestazioni della Cassa
-pensioni possono essere praticate le trattenute derivanti da contributi arretrati o da salari versati in
-eccedenza. Le rendite mensili sono arrotondate nel modo seguente: per importi uguali o superiori ai 50
-centesimi, al franco superiore; per quelli inferiori ai 50 centesimi al franco inferiore.
+23
+1Se la prestazione della Cassa è stata calcolata in modo errato deve essere rettificata.
+Art. 13
+Gli importi versati in più o in meno sono rimborsati o versati senza interessi. È riservato l’art. 35a
+LPP.
+2Chi intenzionalmente induce la Cassa a pagare prestazioni cui non ha diritto, oppure incassa
+siffatte prestazioni in mala fede, deve rimborsare le somme indebitamente riscosse con un
+interesse composto del 5%. Rimane riservata l’azione penale.
+3La Cassa paga le pensioni una volta al mese e anticipatamente, tramite conto corrente postale o
+bancario. L’ordine del pagamento deve essere consegnato alla posta in tempo utile, in modo che il
+pagamento possa avvenire al primo di ogni mese o al massimo entro il quinto giorno del mese.
+Sulle prestazioni della Cassa pensioni possono essere praticate le trattenute derivanti da contributi
+arretrati o da salari versati in eccedenza. Le rendite mensili sono arrotondate nel modo seguente:
+per importi uguali o superiori ai 50 centesimi, al franco superiore; per quelli inferiori ai 50 centesimi
+al franco inferiore.
 Capitalizzazione della pensione
 (art. 17 cpv. 4 e 5 Lcpd)
-1
-Art. 13a22) La domanda di capitalizzazione della rendita deve essere inoltrata al più tardi 3 mesi prima
-dell’inizio del versamento della pensione. La capitalizzazione parziale della pensione di vecchiaia è
-
-calcolata sullo stipendio determinante secondo l’art. 22 cpv. 1 e secondo la norma transitoria B, cpv. 1
-Lcpd.
-2
-In caso di capitalizzazione secondo l’art. 17 cpv. 4 e 5 Lcpd, l’importo corrisponde alla riserva matematica
-acquisita alla data del pensionamento.
-3
-I tassi di conversione sono i seguenti:
+24
+Art. 13a 1La domanda di capitalizzazione della rendita deve essere inoltrata al più tardi 3 mesi
+prima dell’inizio del versamento della pensione. La capitalizzazione parziale della pensione di
+vecchiaia è calcolata sullo stipendio determinante secondo l’art. 22 cpv. 1 e secondo la norma
+transitoria B, cpv. 1 Lcpd.
+2In caso di capitalizzazione secondo l’art. 17 cpv. 4 e 5 Lcpd, l’importo corrisponde alla riserva
+matematica acquisita alla data del pensionamento.
+3I tassi di conversione sono i seguenti:
 Età
 Uomini
 Donne
@@ -601,70 +656,74 @@ Vecchiaia Vedovile
 3.736
 11.677
 0.047
-4
-All’assicurato che ne fa richiesta deve essere garantito il versamento di un capitale pari almeno al 25%
-dell’avere di vecchiaia LPP acquisito al momento del pensionamento, in applicazione dell’art. 37 cpv. 2
-LPP.23)
+4All’assicurato che ne fa richiesta deve essere garantito il versamento di un capitale pari almeno al
+25% dell’avere di vecchiaia LPP acquisito al momento del pensionamento, in applicazione dell’art.
+25
+37 cpv. 2 LPP.
 Sovrassicurazione e coordinamento con altre
-assicurazioni sociali (art. 19 Lcpd) 24)
-1
+26
+assicurazioni sociali (art. 19 Lcpd)
+1Di regola le prestazioni secondo la Legge federale sull’assicurazione vecchiaia,
 Art. 14
-Di regola le prestazioni secondo l a Legge federale sull’assicurazione vecchiaia, superstiti e
-invalidità, sull’assicurazione contro gli infortuni o secondo la Legge federale sull’assicurazione militare sono
-preminenti.
-2
-La Cassa può riesaminare in ogni momento le condizioni e l’estensione di una riduzione e adattare le sue
-prestazioni se la situazione si modiﬁca in modo importante (situazione familiare, nascita, modiﬁca o
-soppressione del diritto). L’avente diritto deve fornire alla Cassa le informazioni su tutti i redditi conteggiabili.
-3
-La Cassa diﬀerisce il diritto alla pensione d’invalidità ﬁno all’esaurimento del diritto allo stipendio 100% o
-all’indennità giornaliera per malattia o infortunio.25)
-4
-La Cassa pensioni, qualora anticipa integralmente le prestazioni statutarie, subentra nelle prestazioni
-garantite dall’assicurazione contro gli infortuni o dall’assicurazione militare.
-5
-Le disposizioni particolari previste dall’Ordinanza sulla previdenza professionale per la vecchiaia, i
+superstiti e invalidità, sull’assicurazione contro gli infortuni o secondo la Legge federale
+sull’assicurazione militare sono preminenti.
+2La Cassa può riesaminare in ogni momento le condizioni e l’estensione di una riduzione e
+adattare le sue prestazioni se la situazione si modifica in modo importante (situazione familiare,
+nascita, modifica o soppressione del diritto). L’avente diritto deve fornire alla Cassa le informazioni
+su tutti i redditi conteggiabili.
+3La Cassa differisce il diritto alla pensione d’invalidità fino all’esaurimento del diritto allo stipendio
+27
+100% o all’indennità giornaliera per malattia o infortunio.
+4La Cassa pensioni, qualora anticipa integralmente le prestazioni statutarie, subentra nelle
+prestazioni garantite dall’assicurazione contro gli infortuni o dall’assicurazione militare.
+5Le disposizioni particolari previste dall’Ordinanza sulla previdenza professionale per la vecchiaia, i
 superstiti e l’invalidità (OPP 2) sono applicabili per analogia.
+6Lo stipendio lordo perso corrisponde all’ipotetico salario lordo al 100% che l’assicurato
+percepirebbe alla data dell’inizio del versamento delle prestazioni della Cassa o della loro
+28
+ricalcolazione, in caso di cambiamento della situazione iniziale.
+23
+
+Art. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325; precedente modifica: BU
+2001, 136.
+24
+Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+25
+Cpv. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+26
+Nota marginale modificata dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+27
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+28
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+
 6
-Lo stipendio lordo perso corrisponde all’ipotetico salario lordo al 100% che l’assicurato percepirebbe alla
-data dell’inizio del versamento delle prestazioni della Cassa o della loro ricalcolazione, in caso di
-cambiamento della situazione iniziale.26)
+
 Salvaguardia delle prestazioni (art. 21 Lcpd)
-1
+1Se l’avente diritto non impiega la rendita per il suo sostentamento o quello delle
 Art. 15
-Se l’avente diritto non impiega la rendita per il suo sostentamento o quello delle persone a suo
-carico, o è provato che non è in grado di impiegare la pensione a questo scopo, e a causa di ciò egli e le
-persone a suo carico cadono interamente o in parte a carico dell’assistenza pubblica o privata, la Cassa
-può fare tutto il pagamento o parte di esso nelle mani di una terza persona qualiﬁcata o di un’Autorità che
-ha in confronto dell’avente diritto un obbligo legale o morale di mantenimento o di assistenza o che lo
-assiste continuamente.
-2
-Se l’avente diritto è sottoposto a tutela, la rendita è versata al tutore o a persone da esso designate.
-3
-Le rendite pagate a una terza persona o a un’Autorità non possono essere compensate con crediti verso
-l’avente diritto. Esse devono servire esclusivamente al sostentamento dell’avente diritto o delle persone a
-suo carico.
-4
-A richiesta la terza persona, o l’Autorità che riceve la rendita deve allestire un rapporto alla Cassa pensioni
-sull’impiego delle rendite.
+persone a suo carico, o è provato che non è in grado di impiegare la pensione a questo scopo, e a
+causa di ciò egli e le persone a suo carico cadono interamente o in parte a carico dell’assistenza
+pubblica o privata, la Cassa può fare tutto il pagamento o parte di esso nelle mani di una terza
+persona qualificata o di un’Autorità che ha in confronto dell’avente diritto un obbligo legale o morale
+di mantenimento o di assistenza o che lo assiste continuamente.
+2Se l’avente diritto è sottoposto a tutela, la rendita è versata al tutore o a persone da esso
+designate.
+3Le rendite pagate a una terza persona o a un’Autorità non possono essere compensate con
+crediti verso l’avente diritto. Esse devono servire esclusivamente al sostentamento dell’avente
+diritto o delle persone a suo carico.
+4A richiesta la terza persona, o l’Autorità che riceve la rendita deve allestire un rapporto alla Cassa
+pensioni sull’impiego delle rendite.
 Pensione di vecchiaia. Calcolo (art. 22 Lcpd)
-1
+1La scala delle rendite è la seguente:
 Art. 16
-La scala delle rendite è la seguente:
-19
-28.5%
 Anni di assicurazione
-% dello stipendio assicurato
+% dello stipendio
+assicurato
 1
 1.5%
 2
-
 3%
-
-19
-
-28.5%
-
 3
 4.5%
 4
@@ -697,6 +756,8 @@ Anni di assicurazione
 25.5%
 18
 27%
+19
+28.5%
 20
 30%
 21
@@ -739,54 +800,60 @@ Anni di assicurazione
 58.5%
 40
 60%
-La pensione è stabilita sulla base del periodo di assicurazione calcolato in giorni. Il periodo di assicurazione
-completo è di 14’400 giorni.27)
-2
-Il pensionamento per limite di età avviene d’uﬃcio, sulla scorta della risoluzione governativa di esonero dal
-servizio. L’interessato deve produrre l’atto di famiglia.
-3
-Per gli assicurati il cui grado di occupazione viene modiﬁcato nel corso della loro carriera, la pensione è
-calcolata tenuto conto del periodo contributivo completo e della durata del periodo d’assicurazione
-proporzionale espresso in percentuale. Per gli assicurati al 31 dicembre 1994 il computo viene eseguito
-sull’arco di 30 anni.
-4
-Al raggiungimento dei 60 anni l’assicurato non può rinunciare alla pensione, a meno che lo stesso inizi
-immediatamente una nuova attività dipendente. In questo caso la prestazione di libero passaggio è
-trasferita alla nuova Istituzione di previdenza.
-5
-Il dipendente che intende usufruire del pensionamento per vecchiaia fra i 60 anni di età e i 65 non
-compiuti, è tenuto ad inoltrare richiesta all’Autorità di nomina, con copia all’Amministrazione della Cassa
-pensioni.
-6
-Per gli assicurati iscritti alla Cassa pensioni dopo il 31 dicembre 1999, per i quali non sono disponibili gli
-stipendi assicurati degli ultimi 10 anni, lo stipendio determinante è calcolato sulla media degli stipendi
-assicurati acquisiti alla data del pensionamento, e di quello acquisito al 31 dicembre nel primo anno di
-affiliazione, moltiplicato per il numero di anni mancanti al limite dei 10 anni (cfr. allegato no. 2).28)
-Collocamento a riposo anticipato (art. 23 Lcpd)
-1
-Art. 17
-Per il calcolo dello stipendio determinante valgono le disposizioni dell’art. 16 del presente
-regolamento.29)
-2
-Il dipendente che intende usufruire della possibilità di collocamento a riposo anticipato deve inoltrare, nei
+La pensione è stabilita sulla base del periodo di assicurazione calcolato in giorni. Il periodo di
+29
+assicurazione completo è di 14’400 giorni.
+2Il pensionamento per limite di età avviene d’ufficio, sulla scorta della risoluzione governativa di
+esonero dal servizio. L’interessato deve produrre l’atto di famiglia.
 
-termini previsti dal rapporto di lavoro, la richiesta all’Autorità di nomina con copia all’Amministrazione della
-Cassa pensioni.30)
+29
+
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+
+7
+
+3Per gli assicurati il cui grado di occupazione viene modificato nel corso della loro carriera, la
+
+pensione è calcolata tenuto conto del periodo contributivo completo e della durata del periodo
+d’assicurazione proporzionale espresso in percentuale. Per gli assicurati al 31 dicembre 1994 il
+computo viene eseguito sull’arco di 30 anni.
+4Al raggiungimento dei 60 anni l’assicurato non può rinunciare alla pensione, a meno che lo stesso
+inizi immediatamente una nuova attività dipendente. In questo caso la prestazione di libero
+passaggio è trasferita alla nuova Istituzione di previdenza.
+5Il dipendente che intende usufruire del pensionamento per vecchiaia fra i 60 anni di età e i 65 non
+compiuti, è tenuto ad inoltrare richiesta all’Autorità di nomina, con copia all’Amministrazione della
+Cassa pensioni.
+6Per gli assicurati iscritti alla Cassa pensioni dopo il 31 dicembre 1999, per i quali non sono
+disponibili gli stipendi assicurati degli ultimi 10 anni, lo stipendio determinante è calcolato sulla
+media degli stipendi assicurati acquisiti alla data del pensionamento, e di quello acquisito al 31
+dicembre nel primo anno di affiliazione, moltiplicato per il numero di anni mancanti al limite dei 10
+30
+anni (cfr. allegato no. 2).
+Collocamento a riposo anticipato (art. 23 Lcpd)
+1Per il calcolo dello stipendio determinante valgono le disposizioni dell’art. 16 del
+Art. 17
+31
+presente regolamento.
+2Il dipendente che intende usufruire della possibilità di collocamento a riposo anticipato deve
+inoltrare, nei termini previsti dal rapporto di lavoro, la richiesta all’Autorità di nomina con copia
+32
+all’Amministrazione della Cassa pensioni.
 Pensione di invalidità (art. 25 Lcpd)
-1
-Art. 1831)
-Per stabilire il diritto al supplemento ﬁgli valgono le disposizioni in materia previste dalle norme
-AVS/AI e quelle dell’art. 40 Lcpd.
-2
-Per gli assicurati iscritti alla Cassa pensioni dopo il 31 dicembre 2004, per i quali non sono disponibili gli
-stipendi assicurati degli ultimi 10 anni, lo stipendio determinante è calcolato sulla media degli stipendi
-assicurati acquisiti alla data del pensionamento, e di quello acquisito al 31 dicembre nel primo anno di
-affiliazione moltiplicato per il numero di anni mancanti al limite dei 10 anni.
+33
+1Per stabilire il diritto al supplemento figli valgono le disposizioni in materia previste
+Art. 18
+dalle norme AVS/AI e quelle dell’art. 40 Lcpd.
+2Per gli assicurati iscritti alla Cassa pensioni dopo il 31 dicembre 2004, per i quali non sono
+disponibili gli stipendi assicurati degli ultimi 10 anni, lo stipendio determinante è calcolato sulla
+media degli stipendi assicurati acquisiti alla data del pensionamento, e di quello acquisito al 31
+dicembre nel primo anno di affiliazione moltiplicato per il numero di anni mancanti al limite dei 10
+anni.
 Capitalizzazione supplemento sostitutivo AVS/AI
 (art. 27 cpv. 5 Lcpd)
-Art. 18a32) In caso di capitalizzazione delle rendite di poco conto è capitalizzato anche il supplemento
-sostitutivo AVS/AI e l’importo di diritto corrisponde alla riserva matematica acquisita alla data del
-pensionamento.
+34
+Art. 18a In caso di capitalizzazione delle rendite di poco conto è capitalizzato anche il
+supplemento sostitutivo AVS/AI e l’importo di diritto corrisponde alla riserva matematica acquisita
+alla data del pensionamento.
 I tassi di conversione sono i seguenti:
 Età
 Uomini
@@ -814,218 +881,257 @@ Donne
 0.000
 65
 0.000
-Decisioni autonome della Cassa (art. 29 Lcpd) 33)
-1
-Art. 1934)
-La domanda di pensionamento per invalidità va inoltrata al Comitato. Di regola si attende
-l’esito degli accertamenti medici esperiti ai ﬁni dell’assicurazione federale per l’invalidità. La domanda AI è
-obbligatoria per l’ottenimento delle prestazioni della Cassa pensioni.
-2
-Medici, personale sanitario ausiliario e altri specialisti possono essere incaricati, a spese della Cassa, delle
-necessarie perizie sullo stato di salute e la capacità lavorativa dell’assicurato e sull’opportunità di
-determinate reintegrazioni.
-3
-Una citazione a comparire personalmente deve essere comunicata per iscritto all’assicurato, almeno 5
-giorni prima della seduta del Comitato. Se l’assicurato ingiustiﬁcatamente non ottempera alla citazione, il
-Comitato può pronunciarsi fondandosi sugli atti.
-4
-L’assicurato deve autorizzare per iscritto la Cassa pensioni ad assumere le informazioni necessarie
-all’apprezzamento del caso.
-5
-La decisione deve essere notificata:
+35
+
+Decisioni autonome della Cassa (art. 29 Lcpd)
+36
+1La domanda di pensionamento per invalidità va inoltrata al Comitato. Di regola si
+Art. 19
+attende l’esito degli accertamenti medici esperiti ai fini dell’assicurazione federale per l’invalidità. La
+domanda AI è obbligatoria per l’ottenimento delle prestazioni della Cassa pensioni.
+2Medici, personale sanitario ausiliario e altri specialisti possono essere incaricati, a spese della
+Cassa, delle necessarie perizie sullo stato di salute e la capacità lavorativa dell’assicurato e
+sull’opportunità di determinate reintegrazioni.
+3Una citazione a comparire personalmente deve essere comunicata per iscritto all’assicurato,
+almeno 5 giorni prima della seduta del Comitato. Se l’assicurato ingiustificatamente non ottempera
+alla citazione, il Comitato può pronunciarsi fondandosi sugli atti.
+
+30
+
+Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+32
+Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+33
+Art. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+34
+Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+35
+Nota marginale modificata dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325; precedente
+modifica: BU 2001, 136.
+36
+Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+31
+
+8
+
+4L’assicurato
+
+deve autorizzare per iscritto la Cassa pensioni ad assumere le informazioni
+necessarie all’apprezzamento del caso.
+5La decisione deve essere notificata:
 a) all’assicurato, personalmente o al suo rappresentante legale;
 b) all’Autorità competente;
-c)
-al medico ﬁduciario che ha steso il rapporto medico qualora chieda espressamente comunicazione
-della decisione;
+c) al medico fiduciario che ha steso il rapporto medico qualora chieda espressamente
+comunicazione della decisione;
 d) all’assicuratore LAINF o all’assicurazione militare, se pagano delle prestazioni all’assicurato;
 e) all’Ufficio cantonale dell’assicurazione federale per l’invalidità.
-6
-L’assicurato ha diritto alla pensione calcolata secondo l’art. 25 Lcpd ed al supplemento sostitutivo calcolato
-secondo l’art. 27 Lcpd. La relazione con le disposizioni della Legge sull’assicurazione invalidità (LAI) é
-determinante per stabilire l’ammontare del supplemento sostitutivo.35)
-7
-In caso di concessione della rendita federale d’invalidità parziale o totale, il supplemento sostitutivo è
-compensato in misura proporzionale.
+6L’assicurato ha diritto alla pensione calcolata secondo l’art. 25 Lcpd ed al supplemento sostitutivo
+calcolato secondo l’art. 27 Lcpd. La relazione con le disposizioni della Legge sull’assicurazione
+37
+invalidità (LAI) é determinante per stabilire l’ammontare del supplemento sostitutivo.
+7In caso di concessione della rendita federale d’invalidità parziale o totale, il supplemento
+sostitutivo è compensato in misura proporzionale.
 Anticipo prestazioni d’invalidità (art. 29a Lcpd)
-Art. 19a36) Per la procedura di accertamento dell’invalidità, il calcolo delle prestazioni e la compensazione
-del supplemento sostitutivo AVS/AI versato, valgono le disposizioni dell’art. 19 del presente regolamento.
+38
+Art. 19a Per la procedura di accertamento dell’invalidità, il calcolo delle prestazioni e la
+compensazione del supplemento sostitutivo AVS/AI versato, valgono le disposizioni dell’art. 19 del
+presente regolamento.
 Pensione al coniuge superstite,
 al partner registrato superstite e agli orfani
-(art. 35 Lcpd) 37)
-1
+39
+(art. 35 Lcpd)
+1Il diritto e l’ammontare delle rendite al coniuge superstite, al partner registrato
 Art. 20
-Il diritto e l’ammontare delle rendite al coniuge superstite, al partner registrato superstite e agli
-orfani è stabilito al momento del decesso.38)
-2
-
-2
-
-Tuttavia e quale unica eccezione, il ﬁglio nato dopo la morte del padre ha diritto alla pensione, a contare
-dal giorno della nascita, alla condizione che la vedova era incinta alla morte del marito. Se il ﬁglio nasce
-entro i 300 giorni seguenti la morte del marito, si presume che la vedova era incinta alla morte del marito.
+40
+superstite e agli orfani è stabilito al momento del decesso.
+2Tuttavia e quale unica eccezione, il figlio nato dopo la morte del padre ha diritto alla pensione, a
+contare dal giorno della nascita, alla condizione che la vedova era incinta alla morte del marito. Se
+il figlio nasce entro i 300 giorni seguenti la morte del marito, si presume che la vedova era incinta
+alla morte del marito.
 Pensione vedovile (art. 37 Lcpd)
-1
+1Per i pensionati al 31 dicembre 1994 la pensione vedovile è calcolata nella misura dei
 Art. 21
-Per i pensionati al 31 dicembre 1994 la pensione vedovile è calcolata nella misura dei 2/3 della
-pensione di vecchiaia a 65 anni rispettivamente a 62 anni.
-2
-Per i pensionati prima del 1° novembre 1976 viene considerato il 40% dello stipendio assicurato.
+2/3 della pensione di vecchiaia a 65 anni rispettivamente a 62 anni.
+2Per i pensionati prima del 1° novembre 1976 viene considerato il 40% dello stipendio assicurato.
 Rendita vedovile al coniuge superstite
 e al partner registrato superstite
-(art. 38 Lcpd) 39)
-1
-Art. 2240)
-L’ex coniuge superstite e l’ex partner registrato superstite dell’assicurato(a) o del
-pensionato(a) devono comprovare direttamente alla Cassa il diritto alle prestazioni, producendo la seguente
-documentazione:
+41
+(art. 38 Lcpd)
+42
+1L’ex coniuge superstite e l’ex partner registrato superstite dell’assicurato(a) o del
+Art. 22
+pensionato(a) devono comprovare direttamente alla Cassa il diritto alle prestazioni, producendo la
+seguente documentazione:
 a) l’atto di famiglia o il certificato dell’unione domestica registrata;
 b) la sentenza di divorzio o la sentenza di scioglimento dell’unione domestica registrata;
-c)
-il documento attestante l’obbligo del versamento della pensione alimentare alla data del decesso
-dell’ex coniuge o dell’ex partner registrato;
+c) il documento attestante l’obbligo del versamento della pensione alimentare alla data del
+decesso dell’ex coniuge o dell’ex partner registrato;
 d) le decisioni inerenti il diritto alla rendita AVS/AI;
 e) eventuale altra documentazione necessaria su richiesta della Cassa.
-2
-In caso di riconoscimento in favore dell’ex coniuge superstite o dell’ex partner registrato superstite di una
-rendita AVS/AI, prima del veriﬁcarsi dell’evento, quest’ultime vanno aggiunte alla pensione alimentare
-versata dal defunto per determinare le prestazioni della Cassa.
-3
-In ogni caso le prestazioni in favore dell’ex coniuge superstite o dell’ex partner registrato superstite non
-possono superare i 2/3 della pensione di vecchiaia del beneficiario primario.
+2In caso di riconoscimento in favore dell’ex coniuge superstite o dell’ex partner registrato superstite
+di una rendita AVS/AI, prima del verificarsi dell’evento, quest’ultime vanno aggiunte alla pensione
+alimentare versata dal defunto per determinare le prestazioni della Cassa.
+3In ogni caso le prestazioni in favore dell’ex coniuge superstite o dell’ex partner registrato
+superstite non possono superare i 2/3 della pensione di vecchiaia del beneficiario primario.
 Pensione degli orfani (art. 40 Lcpd)
-1
+1Il diritto alla pensione orfani nasce in caso di decesso del padre o della madre. Per
 Art. 23
-Il diritto alla pensione orfani nasce in caso di decesso del padre o della madre. Per quanto non
-disciplinato dalla Lcpd e dal presente regolamento, per stabilire il diritto alla pensione d’orfano valgono le
-disposizioni in materia di rendita AVS/AI.41)
-2
-Per lo stesso orfano non può essere assegnata una doppia pensione in particolare:
-a) se ambedue i coniugi o ambedue i partner registrati sono deceduti = prestazione art. 40 cpv. 3 Lcpd
-sullo stipendio assicurato o determinante più alto;
-b) se uno dei coniugi o uno dei partner registrati è deceduto e l’altro esplica attività lucrativa = prestazione
-art. 40 cpv. 1 Lcpd sullo stipendio assicurato o determinante più alto del defunto;
-c) se uno dei coniugi o uno dei partner registrati è deceduto e l’altro è al beneﬁcio di una rendita della
-Cassa = prestazione secondo l’art. 40 cpv. 1 Lcpd se superiore a quella dell’art. 22 cpv. 4 Lcpd o
-dell’art. 25 cpv. 5 Lcpd.42)
+quanto non disciplinato dalla Lcpd e dal presente regolamento, per stabilire il diritto alla pensione
+43
+d’orfano valgono le disposizioni in materia di rendita AVS/AI.
+2Per lo stesso orfano non può essere assegnata una doppia pensione in particolare:
+37
+
+Cpv. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
+Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+39
+Nota marginale modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
+40
+Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
+41
+Nota marginale modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
+42
+Art. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699; precedente modifica: BU
+2001, 136.
+43
+Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+38
+
+9
+
+a)
+b)
+c)
+
+se ambedue i coniugi o ambedue i partner registrati sono deceduti = prestazione art. 40 cpv. 3
+Lcpd sullo stipendio assicurato o determinante più alto;
+se uno dei coniugi o uno dei partner registrati è deceduto e l’altro esplica attività lucrativa =
+prestazione art. 40 cpv. 1 Lcpd sullo stipendio assicurato o determinante più alto del defunto;
+se uno dei coniugi o uno dei partner registrati è deceduto e l’altro è al beneficio di una rendita
+della Cassa = prestazione secondo l’art. 40 cpv. 1 Lcpd se superiore a quella dell’art. 22 cpv.
+44
+4 Lcpd o dell’art. 25 cpv. 5 Lcpd.
 Capitolo IV
 Amministrazione della Cassa
+
 Commissione della Cassa (art. 42 Lcpd)
 Art. 24
-Può essere nominato membro o supplente della Commissione della Cassa qualsiasi cittadino
-svizzero o persona assicurata di condotta incensurata.
+Può essere nominato membro o supplente della Commissione della Cassa qualsiasi
+cittadino svizzero o persona assicurata di condotta incensurata.
 Commissione della Cassa (art. 42 Lcpd)
-1
+1I membri e i supplenti della Commissione della Cassa che rappresentano il personale
 Art. 25
-I membri e i supplenti della Commissione della Cassa che rappresentano il personale e i
-pensionati sono eletti secondo il sistema proporzionale.
-2
-Hanno diritto di voto i pensionati beneficiari di rendita e gli assicurati secondo l’art. 4 della Lcpd.
-3
-La proposta dei candidati deve portare una denominazione che la distingua dalle altre e dev’essere ﬁrmata
-da almeno dieci elettori.
-4
-Per il resto sono applicabili per analogia le disposizioni del Decreto esecutivo in vigore concernente la
-Commissione paritetica del personale.
+e i pensionati sono eletti secondo il sistema proporzionale.
+2Hanno diritto di voto i pensionati beneficiari di rendita e gli assicurati secondo l’art. 4 della Lcpd.
+3La proposta dei candidati deve portare una denominazione che la distingua dalle altre e
+dev’essere firmata da almeno dieci elettori.
+4Per il resto sono applicabili per analogia le disposizioni del Decreto esecutivo in vigore
+concernente la Commissione paritetica del personale.
 Commissione della Cassa (art. 42 Lcpd)
-1
+1La Commissione della Cassa si riunisce almeno due volte all’anno su convocazione
 Art. 26
-La Commissione della Cassa si riunisce almeno due volte all’anno su convocazione del/della
-Presidente. Una convocazione straordinaria può essere chiesta dal/dalla Presidente o da almeno sette
-membri.
-2
-Le decisioni della Commissione della Cassa sono valide se sono presenti almeno sei rappresentanti dei
-
-datori di lavoro e sei rappresentanti del personale e dei pensionati.
-3
-In caso di impedimento, il membro è sostituito dal supplente. Il membro deve informare per tempo il
-supplente della sua assenza e ragguagliarlo sulle trattande previste all’ordine del giorno.
-4...43)
+del/della Presidente. Una convocazione straordinaria può essere chiesta dal/dalla Presidente o da
+almeno sette membri.
+2Le decisioni della Commissione della Cassa sono valide se sono presenti almeno sei
+rappresentanti dei datori di lavoro e sei rappresentanti del personale e dei pensionati.
+3In caso di impedimento, il membro è sostituito dal supplente. Il membro deve informare per tempo
+il supplente della sua assenza e ragguagliarlo sulle trattande previste all’ordine del giorno.
+4...45
 Comitato (art. 42a Lcpd)
-1
+1Il Comitato si riunisce tutte le volte che le esigenze lo richiedono, su convocazione
 Art. 27
-Il Comitato si riunisce tutte le volte che le esigenze lo richiedono, su convocazione del/della
-Presidente o su richiesta di almeno tre membri.
-2
-L’Amministratore ha diritto di voto consultivo. Il Capo uﬃcio amministrazione è il segretario amministrativo
-del Comitato.
-3...44)
+del/della Presidente o su richiesta di almeno tre membri.
+2L’Amministratore ha diritto di voto consultivo. Il Capo ufficio amministrazione è il segretario
+amministrativo del Comitato.
+3...46
 Indennità
-Art. 27a45) 1Le indennità dei membri e dei supplenti della Commissione della Cassa e del Comitato, come
-pure quelle degli esperti, sono stabilite dalla Commissione della Cassa con apposito regolamento.
+47
+Art. 27a 1Le indennità dei membri e dei supplenti della Commissione della Cassa e del
+Comitato, come pure quelle degli esperti, sono stabilite dalla Commissione della Cassa con
+apposito regolamento.
 2L’appartenenza dei dipendenti dello Stato alla Commissione della Cassa e al Comitato o la loro
 designazione quali esperti, non soggiace dell’autorizzazione dell’Autorità di nomina.
 Competenze della Commissione della Cassa
 (art. 43 Lcpd)
-1
-Art. 2846)
-La Commissione della Cassa ﬁssa le modalità e le competenze di gestione del patrimonio
-della Cassa, mediante direttive interne separate.
-2
-Per determinare gli impegni nei confronti degli assicurati attivi e dei beneﬁciari di rendita la Cassa utilizza
-le tabelle attuariali EVK/PRASA 2000.
+48
+1La Commissione della Cassa fissa le modalità e le competenze di gestione del
+Art. 28
+patrimonio della Cassa, mediante direttive interne separate.
+2In applicazione dell’art. 65b LPP e dell’art. 48e OPP2, le modalità ed il computo delle riserve per i
+rischi attuariali sono determinati mediante direttiva interna separata della Cassa pensioni.
 Competenze del Comitato (art. 43a Lcpd)
-1
+1Il Comitato investe il patrimonio della Cassa pensioni applicando le disposizioni e i
 Art. 29
-Il Comitato investe il patrimonio della Cassa pensioni applicando le disposizioni e i principi
-previsti dalla LPP e delle relative Ordinanze. L’amministrazione di beni mobili ed immobili può essere
-affidata a terzi che offrano le necessarie garanzie.
-2
-Le eccedenze di liquidità depositate in conto corrente presso lo Stato possono essere prelevate con i
-seguenti preavvisi:
+principi previsti dalla LPP e delle relative Ordinanze. L’amministrazione di beni mobili ed immobili
+può essere affidata a terzi che offrano le necessarie garanzie.
+
+44
+
+Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
+Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
+46
+Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
+47
+Art. introdotto dal R.9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
+48
+Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 671; precedente modifica: BU
+2001, 136.
+45
+
+10
+
+2Le eccedenze di liquidità depositate in conto corrente presso lo Stato possono essere prelevate
+
+con i seguenti preavvisi:
 senza preavviso: per il pagamento delle rendite e per prelevamenti fino a 1 mio di franchi;
 15 giorni:
 per prelevamenti da 1 a 5 mio di franchi;
 30 giorni:
 per prelevamenti oltre i 5 mio di franchi.
 In casi particolari e a dipendenza della situazione di liquidità dello Stato, possono essere concordati
-preavvisi più brevi. Sull’avere in conto corrente lo Stato boniﬁca un interesse annuo del 4% ﬁno a 3 milioni
-di franchi. Oltre i 3 milioni di franchi lo Stato non corrisponde interessi. Il conto corrente deve sempre
-presentare un saldo attivo per la Cassa pensioni.
-3
-L’abbandono di crediti inesigibili viene deciso dal Comitato.
+preavvisi più brevi. Sull’avere in conto corrente lo Stato bonifica un interesse annuo del 4% fino a 3
+milioni di franchi. Oltre i 3 milioni di franchi lo Stato non corrisponde interessi. Il conto corrente
+deve sempre presentare un saldo attivo per la Cassa pensioni.
+3L’abbandono di crediti inesigibili viene deciso dal Comitato.
 Capitolo V
 Disposizioni transitorie e finali
 Obbligo dell’informazione (art. 54 Lcpd)
-1
+1L’assicurato e i suoi congiunti devono fornire gratuitamente informazioni veritiere circa i
 Art. 30
-L’assicurato e i suoi congiunti devono fornire gratuitamente informazioni veritiere circa i fatti e le
-circostanze esclusivi per il diritto e la determinazione delle prestazioni.
-2
-Essi devono in particolare informare la Cassa circa ogni cambiamento rilevante per la determinazione del
-diritto alle prestazioni, ossia ogni cambiamento dello stato di salute, delle capacità al guadagno o al lavoro,
-delle necessità di aiuto e delle condizioni personali.
+fatti e le circostanze esclusivi per il diritto e la determinazione delle prestazioni.
+2Essi devono in particolare informare la Cassa circa ogni cambiamento rilevante per la
+determinazione del diritto alle prestazioni, ossia ogni cambiamento dello stato di salute, delle
+capacità al guadagno o al lavoro, delle necessità di aiuto e delle condizioni personali.
 Segreto d’ufficio (art. 59 Lcpd)
-1
+1Al momento della domanda di pensionamento l’assicurato, per quanto lo concerne,
 Art. 31
-Al momento della domanda di pensionamento l’assicurato, per quanto lo concerne, libera
-esplicitamente, i medici curanti dal loro segreto professionale verso i medici della Cassa e verso il Comitato.
-2
-Per gli atti messi a disposizione da terzi la consultazione è concessa solo previo il loro consenso.
-3
-Nei casi di richieste di informazioni da parte del dipendente interessato o di contestazioni, il Comitato
-autorizza il medico ﬁduciario a comunicare, a suo giudizio, all’interessato o al medico curante, i contenuti
-del certificato o della perizia.
-4
-La Cassa non è tenuta a produrre estratti di certiﬁcati o perizie mediche, riservate le richieste di tribunali o
-autorità competenti a stabilire il diritto e l’ammontare delle prestazioni; in questi casi l’interessato libera
-esplicitamente la Cassa dal segreto d’ufficio.
-
+libera esplicitamente, i medici curanti dal loro segreto professionale verso i medici della Cassa e
+verso il Comitato.
+2Per gli atti messi a disposizione da terzi la consultazione è concessa solo previo il loro consenso.
+3Nei casi di richieste di informazioni da parte del dipendente interessato o di contestazioni, il
+Comitato autorizza il medico fiduciario a comunicare, a suo giudizio, all’interessato o al medico
+curante, i contenuti del certificato o della perizia.
+4La Cassa non è tenuta a produrre estratti di certificati o perizie mediche, riservate le richieste di
+tribunali o autorità competenti a stabilire il diritto e l’ammontare delle prestazioni; in questi casi
+l’interessato libera esplicitamente la Cassa dal segreto d’ufficio.
 Art. 32
 
-...47)
+49
+
+...
 
 Abrogazione, entrata in vigore (art. 64 e 65 Lcpd)
-1
+1È abrogato il regolamento 30 novembre 1977 della Cassa pensioni dei dipendenti dello
 Art. 33
-È abrogato il regolamento 30 novembre 1977 della Cassa pensioni dei dipendenti dello Stato.
-2
-Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi, ed entra in
-vigore il 1° gennaio 1996.
+Stato.
+2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi, ed
+entra in vigore il 1° gennaio 1996.
 
 Pubblicato nel BU 1996, 155.
+50
 
-Allegato48)1 al Regolamento della Cassa pensioni dei dipendenti dello Stato
+Allegato 1 al Regolamento della Cassa pensioni dei dipendenti dello Stato
 Esempi di calcolo della prestazione di libero passaggio
 (art. 5 cpv. 3 Rcpd)
 Assicurato(a) A - con età inferiore a 48 anni al verificarsi dell’evento
@@ -1055,7 +1161,16 @@ Modalità di calcolo prestazione di libero passaggio
 Pensione di vecchiaia acquisita
 22.5% di fr. 65'000.-= fr. 14'625.-Valore prestazione di libero passaggio al 30.06.2005
 Uomo fr. 14'625.-- x tasso di conversione 8.138
-= fr. 119'018.-Donna fr. 14'625.-- x tasso di conversione 7.622
+= fr. 119'018.-49
+50
+
+Art. abrogato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
+Allegato 1 e 2 introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 144.
+
+11
+
+Donna fr. 14'625.-- x tasso di conversione 7.622
+
 = fr. 111'472.--
 
 Allegato 1 al Regolamento della Cassa pensioni dei dipendenti dello Stato
@@ -1106,163 +1221,147 @@ Uomo: fr. 14'018.-x tasso di conversione 7.657
 
 Allegato 2 al Regolamento della Cassa pensioni dei dipendenti dello Stato
 Esempi di calcolo dello stipendio determinante
-
 I. Stipendio determinante per il calcolo della prestazione di libero passaggio
 Art. 5a cpv. 1 Rcpd
-
-Evento assicurato
-Data di nascita
-Iscrizione CPDS
-Anni acquisiti al 30.06.2005
-Anni acquisiti al 31.12.1999
-Anni non acquisiti al 30.06.2005
 
 Assicurato A - Iscritto alla Cassa pensioni prima del
 01.01.2000 con il compimento dei 48 anni prima del
 01.01.2000
+Evento assicurato
 = 30.06.2005
+Data di nascita
 = 10.06.1950
+Iscrizione CPDS
 = 01.07.1990
+Anni acquisiti al 30.06.2005
 = 2000+2001+2002+2003+2004+2005
 = 6 anni
+Anni acquisiti al 31.12.1999
 = 48 + 49 anni
 = 2 anni
+Anni non acquisiti al 30.06.2005
 = 10 anni - 8 anni
 = 2 anni
 Totale
 = 10 anni
-
 Modalità di calcolo dello stipendio determinante al 100%
 - - Stipendi assicurati acquisiti
 al 30.06.2005 (6 anni) = fr. 60'000+61'000+62'000+63'000+64'000+65'000
-- - Stipendi assicurati acquisiti al 31.12.1999 (2 anni)
-= fr. 59'000 x 2 anni
+= fr. 375'000.-- - Stipendi assicurati acquisiti al 31.12.1999 (2 anni) = fr. 59'000 x 2 anni
 - - Stipendi assicurati non acquisiti
-al 30.06.2005 (2 anni)
+= fr. 118'000.-al 30.06.2005 (2 anni)
 = fr. 65'000 x 2 anni
-
-= fr. 375'000.-= fr. 118'000.-= fr. 130'000.-= fr. 623'000.-= fr. 62'300.--
-
-Stipendio determinante al 30.06.2005
-
+= fr. 130'000.-= fr. 623'000.-Stipendio determinante al 30.06.2005
 = fr. 623'000 : 10
-
-Art. 5a cpv. 2 Rcpd
+= fr. 62'300.-Art. 5a cpv. 2 Rcpd
 
 Assicurato B - Iscritto alla Cassa pensioni prima del
 31.12.1999 con il compimento dei 48 anni dopo il
 01.01.2000
+Evento assicurato
 = 30.06.2005
+Data di nascita
 = 10.06.1954
+Iscrizione CPDS
 = 01.07.1990
+Compimento 48 anni
 = 10.06.2002
+Anni acquisiti al 30.06.2005
 = 2002+2003+2004+2005
 = 4 anni
+Anni non acquisiti al 30.06.2005
 = 10 anni - 4 anni
 = 6 anni
 Totale
 = 10 anni
-
-Evento assicurato
-Data di nascita
-Iscrizione CPDS
-Compimento 48 anni
-Anni acquisiti al 30.06.2005
-Anni non acquisiti al 30.06.2005
-
 Modalità di calcolo dello stipendio determinante al 100%
 - Stipendi assicurati acquisiti
 al 30.06.2005 (4 anni)
 = fr. 62'000+63'000+64'000+65'000
-- Stipendi assicurati non acquisiti
+= fr. 254'000.-- Stipendi assicurati non acquisiti
 al 30.06.2005 (6 anni)
 = fr. 65'000 x 6 anni
-Stipendio determinante al 30.06.2005
-
+= fr. 390'000.-= fr. 644'000.-Stipendio determinante al 30.06.2005
 = fr. 644'000 : 10
-
-= fr. 254'000.-= fr. 390'000.-= fr. 644'000.-= fr. 64'400.--
+= fr. 64'400.--
 
 Allegato 2 al Regolamento della Cassa pensioni dei dipendenti dello Stato
+
+12
+
 Art. 5a cpv. 3 Rcpd
 
-Evento assicurato
-Data di nascita
-Iscrizione CPDS
-Anni acquisiti al 30.06.2005
-Anni non acquisiti al 30.06.2005
-
 Assicurato C - Iscritto alla Cassa pensioni dopo il
-31.12.1999 con 48 anni già compiuti alla data di iscrizione
-alla Cassa
+31.12.1999 con 48 anni già compiuti alla data di
+iscrizione alla Cassa
+Evento assicurato
 = 30.06.2005
+Data di nascita
 = 10.06.1948
+Iscrizione CPDS
 = 01.06.2001
+Anni acquisiti al 30.06.2005
 = 2001+2002+2003+2004+2005
 = 5 anni
+Anni non acquisiti al 30.06.2005
 = 10 anni - 5 anni
 = 5 anni
 Totale
 = 10 anni
-
 Modalità di calcolo dello stipendio determinante al 100%
 - Stipendi assicurati acquisiti
 al 30.06.2005 (5 anni)
-= fr. 61'000+62'000+63'000+64'000+65'000
+=
+fr. = fr. 315'000.-61'000+62'000+63'000+64'000+65'000
 - Stipendi assicurati non acquisiti
 al 30.06.2005 (5 anni)
 = fr. 65'000 x 5 anni
-Stipendio determinante al 30.06.2005
-
+= fr. 325'000.-= fr. 640'000.-Stipendio determinante al 30.06.2005
 = fr. 644'000 : 10
-
-= fr. 315'000.-= fr. 325'000.-= fr. 640'000.-= fr. 64'000.--
+= fr. 64'000.--
 
 II. Stipendio determinante per il calcolo della pensione di vecchiaia e anticipata
 Norma transitoria B
 cpv. 1 Lcpd
-Evento assicurato
-Data di nascita
-Iscrizione CPDS
-Compimento 48 anni
-Anni acquisiti al 30.06.2005
-Anni non acquisiti al 31.12.1999
 
 Assicurato D - Iscritto alla Cassa pensioni prima del
-01.01.2000 con il compimento dei 48 anni prima del 01.01.2000
+01.01.2000 con il compimento dei 48 anni prima del
+01.01.2000
+Evento assicurato
 = 30.06.2005
+Data di nascita
 = 10.06.1945
+Iscrizione CPDS
 = 01.07.1970
+Compimento 48 anni
 = 10.06.1993
+Anni acquisiti al 30.06.2005
 = 2000+2001+2002+2003+2004+2005
 = 6 anni
+Anni non acquisiti al 31.12.1999
 = 10 anni - 6 anni
 = 4 anni
 Totale
 = 10 anni
-
 Modalità di calcolo dello stipendio determinante al 100%
 - Stipendi assicurati acquisiti
 al 30.06.2005 (6 anni)
 =
-fr.
-60'000+61'000+62'000+63'000+64'000+65'000
+fr. = fr. 375'000.-60'000+61'000+62'000+63'000+64'000+
+65'000
 - Stipendi assicurati non acquisiti
 al 31.12.1999 (4 anni)
 = fr. 59'000 x 4 anni
-Stipendio determinante al 30.06.2005
-
+= fr. 236'000.-= fr. 611'000.-Stipendio determinante al 30.06.2005
 = fr. 611'000 : 10
-
-= fr. 375'000.--
-
-= fr. 236'000.-= fr. 611'000.-= fr. 61'100.--
+= fr. 61'100.--
 
 Allegato 2 al Regolamento della Cassa pensioni dei dipendenti dello Stato
 Art. 22 cpv. 1 Lcpd
 
-Assicurato E - Iscritto alla Cassa pensioni dopo il 31.12.1999 con 48 anni non ancora
-compiuti alla data di iscrizione alla Cassa
+Assicurato E - Iscritto alla Cassa pensioni dopo il
+31.12.1999 con 48 anni non ancora compiuti alla data
+di iscrizione alla Cassa
 Evento assicurato
 = 01.07.2010
 Data di nascita
@@ -1272,236 +1371,51 @@ Iscrizione CPDS
 Compimento 48 anni
 = 15.06.2000
 Anni acquisiti al 01.07.2010
-= 2001+2002+2003+2004+2005+2006+2007+2008+2009+2010
+=
+2001+2002+2003+2004+2005+2006+20
+07+2008+2009+2010
 (10 anni periodo completo)
 Modalità di calcolo dello stipendio determinante al 100%
 - Stipendi assicurati acquisiti
 al 30.06.2010 (10 anni)
-= fr. 655'000.61'000+62'000+63'000+64'000+65'000+66'000+67'000+68'000+69'000+70'000 Stipendio
-determinante
-al = fr. 655'000 : 10
-= fr. 65'500.-30.06.2010
-Art. 16 Rcpd
-
-Evento assicurato
-Data di nascita
-Iscrizione CPDS
-Compimento 48 anni
-Anni acquisiti al 30.06.2005
-Anni non acquisiti al 31.12.2001
+=
+fr. = fr. 655'000.-61'000+62'000+63'000+64'000+65'000+
+66'000+67'000+68'000+69'000+70'000
+Stipendio determinante al 30.06.2010
+= fr. 655'000 : 10
+= fr. 65'500.-Art. 16 Rcpd
 
 Assicurato F - Iscritto alla Cassa pensioni dopo il
 31.12.1999 con 48 anni o più alla data di iscrizione alla
 Cassa
+Evento assicurato
 = 30.06.2005
+Data di nascita
 = 10.06.1945
+Iscrizione CPDS
 = 01.03.2001
+Compimento 48 anni
 = 10.06.1993
+Anni acquisiti al 30.06.2005
 = 2001+2002+2003+2004+2005
 = 5 anni
+Anni non acquisiti al 31.12.2001
 = 10 anni - 5 anni
 = 5 anni
 Totale
 = 10 anni
-
 Modalità di calcolo dello stipendio determinante al 100%
 - Stipendi assicurati acquisiti
 al 30.06.2005
-= fr. 61'000+62'000+63'000+64'000+65'000
+=
+fr. = fr. 315'000.-61'000+62'000+63'000+64'000+65'000
 - Stipendi assicurati acquisiti
 al 31.12.2001
 = fr. 61'000 x 5 anni
-Stipendio determinante al 30.06.2005
-
+= fr. 305'000.-= fr. 620'000.-Stipendio determinante al 30.06.2005
 = fr. 620 000 : 10
+= fr. 62'000.--
 
-= fr. 315'000.-= fr. 305'000.-= fr. 620'000.-= fr. 62'000.--
+13
 
-Note:
-1)
-Art. abrogato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325; precedente modiﬁca: BU
-2001, 136.
-2)
-
-Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-3)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-4)
-
-Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-5)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-6)
-
-Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-7)
-
-Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-8)
-
-Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-9)
-
-Cpv. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-10)
-
-Cpv. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-11)
-
-Cpv. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-12)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-13)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-14)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-15)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-16)
-
-Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-17)
-
-Art. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-18)
-
-Art. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-19)
-
-Art. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-20)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-21)
-Art. modiﬁcato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325; precedente modiﬁca:
-BU 2001, 136.
-22)
-
-Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-23)
-
-Cpv. introdotto dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-24)
-
-Nota marginale modificata dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-25)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-26)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-27)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-28)
-
-Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-29)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-30)
-
-Cpv. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-31)
-
-Art. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-32)
-
-Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-33)
-Nota marginale modiﬁcata dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325; precedente
-modifica: BU 2001, 136.
-34)
-
-Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-35)
-
-Cpv. modificato dal R 5.10.2005; in vigore dal 7.10.2005 - BU 2005, 325.
-
-36)
-
-Art. introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-37)
-
-Nota marginale modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
-
-38)
-
-Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
-
-39)
-
-Nota marginale modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
-
-40)
-Art. modiﬁcato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699; precedente modiﬁca:
-BU 2001, 136.
-41)
-
-Cpv. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-42)
-
-Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 699.
-
-43)
-
-Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
-
-44)
-
-Cpv. abrogato dal R 9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
-
-45)
-
-Art. introdotto dal R.9.7.1997; in vigore dal 1.3.1997 - BU 1997, 363.
-
-46)
-
-Art. modificato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-47)
-
-Art. abrogato dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 136.
-
-48)
-
-Allegato 1 e 2 introdotto dal R 6.6.2001; in vigore dal 1.7.2001 - BU 2001, 144.
+14
