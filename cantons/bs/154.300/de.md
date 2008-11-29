@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.300"
 title: "Verordnung betreffend Richterentschädigungen"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/14496/de"
+version: "2008-11-30"
+source: "https://www.lexfind.ch/tolv/14497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3467"
 format: "pdf"
 ---
@@ -71,17 +71,22 @@ Fr. 220.–
 
 1)
 
-§ 1: Ziff. 1–3 in der Fassung des RRB vom 26. 6. 2001 (wirksam seit 1. 7. 2001);
-Ziff. 4 in der Fassung des RRB vom 11. 3. 2002 (wirksam seit 1. 7. 2003); Ziff. 5
-beigefügt durch RRB vom 11. 3. 2002 (wirksam seit 1. 4. 2002).
+§ 1: Abs. 1 Ziff. 1–3 in der Fassung des RRB vom 26. 6. 2001 (wirksam seit 1. 7.
+2001); Abs. 1 Ziff. 4 in der Fassung des RRB vom 11. 3. 2002 (wirksam seit 1. 7.
+2003); Abs. 1 Ziff. 5 beigefügt durch RRB vom 11. 3. 2002 (wirksam seit 1. 4.
+2002); Abs. 2 beigefügt durch RRB vom 25. 11. 2008 (wirksam seit 30. 11. 2008).
 
 1
-1. 1. 2004 66
+1. 1. 2009 81
 
 154.300
 
 Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
 
+2
+
+Für ausserordentlich umfangreiche oder komplexe Vorbereitungen
+kann die vorsitzende Präsidentin bzw. der vorsitzende Präsident des jeweiligen Gerichts ausnahmsweise eine zusätzliche einmalige Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend.
 § 2. Für Plenarsitzungen erhalten die zugezogenen Ersatzrichter ein
 Sitzungsgeld in halber Höhe der vorgenannten Ansätze.
 Diese Verordnung ist zu publizieren; sie tritt sofort in Kraft und
