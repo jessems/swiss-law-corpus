@@ -3,16 +3,16 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2007-10-21"
-source: "https://www.lexfind.ch/tolv/92461/fr"
+version: "2008-11-30"
+source: "https://www.lexfind.ch/tolv/92476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "pdf"
 ---
 
-Adopté le 14.04.2003, entrée en vigueur le 14.04.2003 - Etat au 21.10.2007 (en vigueur)
+Adopté le 14.04.2003, entrée en vigueur le 14.04.2003 - Etat au 30.11.2008 (en vigueur)
 
 CONSTITUTION
-du Canton de Vaud A
+du Canton de VaudA
 (Cst-VD)
 
 101.01
@@ -229,7 +229,11 @@ Art. 17
 Libertés d'opinion et d'information
 1
 Les libertés d'opinion et d'information sont garanties.
+
+101.01
 2
+
+Constitution
 
 Elles comprennent :
 a. le droit de former, d'exprimer et de répandre librement son opinion, comme de s'en abstenir;
@@ -237,10 +241,6 @@ b. le droit de recevoir librement des informations, de se les procurer aux sourc
 les diffuser;
 c. le droit de consulter les documents officiels, dans la mesure où aucun intérêt prépondérant, public ou privé, ne
 s'y oppose.
-
-101.01
-
-Constitution
 
 Art. 18
 Liberté de l'art
@@ -332,6 +332,11 @@ Garanties de procédure judiciaire
 1
 Toute personne dont la cause doit être jugée dans une procédure judiciaire a droit à ce que cette cause soit portée devant
 un tribunal établi par la loi, indépendant et impartial.
+
+Constitution
+
+101.01
+
 Art. 29
 Garanties pénales
 1
@@ -344,11 +349,6 @@ comprend, des accusations portées contre elle et des droits qui lui appartienne
 
 Toute personne impliquée dans une procédure pénale a droit à un défenseur si cela est nécessaire à la sauvegarde de ses
 intérêts.
-
-101.01
-
-Constitution
-
 Art. 30
 Garanties en cas de privation de liberté
 1
@@ -434,6 +434,10 @@ Elle doit être proportionnée au but visé.
 
 L'essence des droits fondamentaux est inviolable.
 
+101.01
+
+Constitution
+
 TITRE III
 
 TÂCHES ET RESPONSABILITÉ DE L'ÉTAT ET DES COMMUNES
@@ -453,10 +457,6 @@ leur confient.
 3
 
 Sous leur responsabilité, ils peuvent déléguer certaines tâches.
-
-101.01
-
-Constitution
 
 Art. 40
 Principe de diligence
@@ -541,6 +541,10 @@ Art. 49
 Formation des adultes
 1
 L'Etat encourage la formation permanente et la formation continue.
+
+101.01
+
+Constitution
 2
 
 Il prend des mesures permettant à tout adulte d'acquérir des connaissances et une formation professionnelle initiale.
@@ -558,10 +562,6 @@ accessibles à tous.
 2
 
 Il met en place un système de bourses et d'autres aides à la formation.
-
-101.01
-
-Constitution
 
 Chapitre IV
 
@@ -654,6 +654,10 @@ L'Etat favorise les transports collectifs.
 
 L'Etat facilite l'accès aux moyens et équipements de télécommunications.
 
+101.01
+
+Constitution
+
 Chapitre VI
 
 Economie
@@ -676,10 +680,7 @@ l'environnement; il tient compte de leurs multiples fonctions.
 
 Il soutient notamment la recherche, la formation et la vulgarisation, ainsi que la promotion des produits.
 
-101.01
 Chapitre VII
-
-Constitution
 
 Politique sociale et santé publique
 
@@ -741,6 +742,34 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 L'Etat et les communes portent une attention particulière à toute personne vulnérable, dépendante, handicapée ou en fin de
 vie.
+Art. 65a
+Protection contre la fumée passive 3
+1
+Afin de protéger l'ensemble de la population, il est interdit de fumer dans les lieux publics intérieurs ou fermés.
+2
+
+Sont notamment concernés :
+a.
+b.
+
+tous les bâtiments ou locaux publics dépendant de l'Etat et des communes ainsi que de toutes autres institutions
+de caractère public ;
+tous les bâtiments ou locaux ouverts au public, notamment ceux affectés à des activités médicales,
+hospitalières, para-hospitalières, culturelles, récréatives, sportives ainsi qu'à des activités de formation, de
+
+101.01
+
+Constitution
+
+loisirs, de rencontres, d'exposition ;
+tous les établissements au sens de la législation sur les auberges et débits de boissons sous réserve de
+l'aménagement de fumoirs fermés, sans service et disposant d'un système de ventilation adéquat ;
+d. les transports publics et les autres transports professionnels de personnes ;
+e. les autres lieux ouverts au public tels que définis par la loi.
+3
+La loi fixe les sanctions en cas d'inobservation de l'interdiction de fumer et règle l'exécution du présent article.
+c.
+
 Art. 66
 Protection des consommateurs
 1
@@ -774,10 +803,6 @@ Art. 69
 Naturalisation
 1
 L'Etat et les communes facilitent la naturalisation des étrangers.
-
-101.01
-
-Constitution
 2
 
 La procédure est rapide et gratuite.
@@ -842,6 +867,10 @@ fonctions.
 
 La loi fixe les conditions auxquelles ils répondent des dommages que leurs agents causent de manière licite.
 
+101.01
+
+Constitution
+
 TITRE IV
 
 LE PEUPLE
@@ -881,19 +910,15 @@ Elections
 Art. 77
 1
 
-2
-
 Le corps électoral cantonal élit :
 a. les membres du Grand Conseil;
 b. les membres du Conseil d'Etat;
 c. les membres vaudois du Conseil des Etats.
 
+2
+
 Les membres vaudois du Conseil des Etats sont élus en même temps et pour la même durée que les conseillers nationaux.
 Le mode de scrutin est le même que celui de l'élection du Conseil d'Etat.
-
-101.01
-
-Constitution
 
 Chapitre III
 
@@ -941,6 +966,10 @@ contre-projet est opposé à l'initiative.
 
 Les articles 173 et 174 sur la révision de la Constitution sont réservés.
 
+101.01
+
+Constitution
+
 Art. 82
 Délai de traitement
 1
@@ -975,8 +1004,6 @@ a. les lois et les décrets;
 b. les traités internationaux et les concordats qui dérogent à la loi ou qui la complètent.
 2
 
-3
-
 Ne sont toutefois pas sujets au référendum :
 a. les objets dont le Grand Conseil prend acte;
 b. le budget, les crédits supplémentaires, les emprunts, les dépenses liées et les comptes;
@@ -985,12 +1012,10 @@ d. la grâce;
 e. les naturalisations;
 f. les droits d'initiative et de référendum exercés par le Grand Conseil en vertu du droit fédéral.
 
+3
+
 La demande de référendum aboutit si elle a recueilli 12'000 signatures dans un délai de quarante jours dès la publication
 de l'acte.
-
-101.01
-
-Constitution
 
 Chapitre IV
 
@@ -1042,7 +1067,11 @@ Art. 89
 Séparation des pouvoirs
 1
 Les autorités sont organisées selon le principe de la séparation des pouvoirs.
+
+101.01
 2
+
+Constitution
 
 Elles comprennent :
 a. le pouvoir législatif;
@@ -1101,11 +1130,6 @@ Les membres du Grand Conseil sont élus par le corps électoral selon le systèm
 Les districts constituent les arrondissements électoraux. Les districts à forte population ainsi que ceux qui comprennent
 des régions excentrées à faible population peuvent être subdivisés en plusieurs sous-arrondissements; ces derniers sont
 regroupés pour la répartition des sièges.
-
-101.01
-
-Constitution
-
 3
 
 Les sièges sont répartis entre les arrondissements proportionnellement à leur population résidente. Chaque
@@ -1126,7 +1150,7 @@ Le Grand Conseil élit sa présidente ou son président pour une année. Cette p
 Art. 95
 Séances
 1
-Le Grand Conseil se r¿unit régulièrement en séances ordinaires.
+Le Grand Conseil se réunit régulièrement en séances ordinaires.
 2
 
 Il se réunit en séance extraordinaire à la demande d'un cinquième de ses membres ou du Conseil d'Etat.
@@ -1151,6 +1175,11 @@ Art. 98
 Services du Grand Conseil
 1
 Le Grand Conseil dispose de services qui lui sont propres. Il peut faire appel aux services de l'administration cantonale.
+
+101.01
+
+Constitution
+
 Art. 99
 Indépendance, publication des intérêts
 1
@@ -1198,10 +1227,6 @@ présentation.
 2
 
 Il adopte le plan directeur et les plans sectoriels cantonaux.
-
-101.01
-
-Constitution
 
 Art. 105
 Finances
@@ -1255,6 +1280,10 @@ Le Grand Conseil décide de la participation de l'Etat aux personnes morales.
 
 La loi prévoit des exceptions.
 
+101.01
+
+Constitution
+
 Art. 109
 Autres compétences
 1
@@ -1304,10 +1333,7 @@ Art. 112
 
 Le Conseil d'Etat est l'autorité exécutive supérieure du canton.
 
-101.01
 SECTION II
-
-Constitution
 
 COMPOSITION
 
@@ -1360,6 +1386,10 @@ Le Conseil d'Etat et la députation vaudoise aux Chambres fédérales - ou une d
 modalités fixées par la loi, une commission permanente d'échange d'informations relatives aux affaires fédérales,
 dénommée « Conférence des affaires fédérales ».
 
+101.01
+
+Constitution
+
 SECTION IV
 
 COMPÉTENCES
@@ -1409,10 +1439,6 @@ Le Conseil d'Etat prépare le projet de budget et présente les comptes.
 2
 
 Il décide des dépenses ainsi que des acquisitions et des aliénations du domaine public dans les limites fixées par la loi.
-
-101.01
-
-Constitution
 
 Art. 123
 Compétences administratives
@@ -1464,6 +1490,11 @@ Célérité et qualité de la justice
 1
 Le Grand Conseil accorde aux autorités judiciaires des moyens suffisants pour garantir la célérité et la qualité de la
 justice.
+
+101.01
+
+Constitution
+
 Art. 129
 Double instance
 1
@@ -1481,7 +1512,7 @@ Principe
 1
 Le Tribunal cantonal est l'autorité judiciaire supérieure du canton.
 Art. 131
-Composition, élection des juges 1
+Composition, élection des juges 1, 3
 1
 Les juges et les juges suppléants du Tribunal cantonal sont élus par le Grand Conseil pour une durée de cinq ans à
 compter du 1er janvier de l'année qui suit le renouvellement du Grand Conseil, sur préavis d'une commission de
@@ -1496,8 +1527,8 @@ Le choix des candidats au Tribunal cantonal se fonde essentiellement sur leur fo
 Grand Conseil veille en outre à une représentation équitable des différentes sensibilités politiques.
 4
 
-La loi régit la désignation des juges assesseurs de la Cour de droit administratif et public du Tribunal cantonal.
-
+La loi régit la désignation des juges assesseurs de la Cour de droit administratif et public et de la Cour des assurances
+sociales du Tribunal cantonal.
 Art. 132
 Organisation et autonomie
 1
@@ -1513,11 +1544,7 @@ Compétences
 En qualité d'autorité judiciaire, le Tribunal cantonal juge :
 a. en première instance les causes que la loi place dans ses compétences;
 b. en seconde instance les autres causes, à l'exception de celles que la loi confie expressément à une autre autorité.
-
-101.01
 2
-
-Constitution
 
 En qualité d'autorité administrative, le Tribunal cantonal :
 a. dirige et surveille l'ordre judiciaire;
@@ -1574,6 +1601,10 @@ Art. 137
 Définition et garanties
 1
 Les communes sont des collectivités publiques dotées de la personnalité juridique.
+
+101.01
+
+Constitution
 2
 
 Leur existence et leur territoire sont garantis dans les limites de la Constitution.
@@ -1616,10 +1647,6 @@ exécutive, la municipalité.
 2
 
 La loi Adétermine à quelles conditions elle peut se doter d'un conseil communal ou d'un conseil général.
-
-101.01
-
-Constitution
 
 Art. 142
 Droits politiques
@@ -1669,6 +1696,11 @@ Art. 145
 Composition du conseil général
 1
 Tous les membres du corps électoral peuvent faire partie du conseil général, sauf les membres de la municipalité.
+
+101.01
+
+Constitution
+
 Art. 146
 Compétences
 1
@@ -1729,10 +1761,7 @@ délibérante.
 La syndique ou le syndic préside la municipalité, coordonne l'activité des conseillers municipaux et dispose de
 l'administration communale. La loi détermine ses autres fonctions.
 
-101.01
 SECTION III
-
-Constitution
 
 FUSION DE COMMUNES
 
@@ -1775,6 +1804,10 @@ Art. 155
 Collaborations intercommunales
 1
 L'Etat encourage les collaborations entre communes, en particulier les fédérations.
+
+101.01
+
+Constitution
 2
 
 Les communes peuvent déléguer une ou plusieurs de leurs tâches à des fédérations, à des agglomérations ou à d'autres
@@ -1835,13 +1868,9 @@ Art. 159
 Préfet
 1
 Un préfet est nommé par le Conseil d'Etat à la tête de chaque district.
-
-101.01
-
-Constitution
 2
 
-La loi Adéfinit ses tâches.
+La loi A définit ses tâches.
 
 Art. 160
 Modifications territoriales
@@ -1881,6 +1910,11 @@ La gestion des finances de l'Etat doit être économe et efficace; elle tend à 
 
 Avant de présenter tout projet de loi ou de décret entraînant des charges nouvelles, le Conseil d'Etat s'assure de leur
 financement et propose, le cas échéant, les mesures fiscales ou compensatoires nécessaires.
+
+101.01
+
+Constitution
+
 Art. 164
 Procédure budgétaire
 1
@@ -1949,10 +1983,6 @@ La fraude fiscale est poursuivie.
 
 La loi compense les effets de la progression à froid à chaque période fiscale.
 
-101.01
-
-Constitution
-
 Art. 168
 Impôts communaux et péréquation intercommunale
 1
@@ -1987,6 +2017,10 @@ L'Etat leur assure les moyens nécessaires à l'accomplissement de leur mission 
 3
 
 La loi fixe les prestations de l'Etat et des communes.
+
+101.01
+
+Constitution
 
 Art. 171
 Communautés religieuses d'intérêt public
@@ -2054,10 +2088,6 @@ La Constitution du Canton de Vaud du 1er mars 1885 est abrogée.
 
 De même, les dispositions de l'ancien droit qui sont contraires aux règles directement applicables de la présente
 Constitution sont abrogées.
-
-101.01
-
-Constitution
 3
 
 Pour le reste, l'ancien droit demeure en vigueur tant que la législation d'application requise par la présente Constitution
@@ -2072,7 +2102,7 @@ plus dès l'entrée en vigueur de la Constitution.
 A cette fin, le Conseil d'Etat soumet au Grand Conseil un programme législatif avant le 14 avril 2003.
 
 Art. 178
-Renouvellement des autorités cantonales et communales{1}
+Renouvellement des autorités cantonales et communales 1
 1
 La législation d'application requise pour le renouvellement des autorités devra être adoptée dans les deux ans dès l'entrée
 en vigueur de la présente Constitution. Le renouvellement aura lieu conformément à cette Constitution
@@ -2091,6 +2121,11 @@ sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
 
 Le mandat des juges et des juges suppléants du Tribunal cantonal et du Tribunal administratif est prolongé
 jusqu'au 31 décembre 2007.
+
+101.01
+
+Constitution
+
 Dispositions transitoires particulières 2
 1) ad art. 52, al. 5
 1
@@ -2143,11 +2178,6 @@ de l'Eglise catholique dans les communes d'Echallens, Assens, Bottens, Bioley-Or
 Poliez-Pittet, Saint-Barthélemy, Villars-le-Terroir et Malapalud, de même que les droits et coutumes établis en faveur des
 catholiques dans les communes précitées, continuent d'être garantis, conformément à ce que prévoyaient les articles 13,
 alinéa 5 et 14 de la Constitution du 1er mars 1885, tant qu'ils ne sont pas modifiés par la loi.
-
-101.01
-
-Constitution
-
 9) ad art. 81 Constitution du 1er mars 1885
 9
 
@@ -2163,77 +2193,96 @@ Constitution.
 
 Toute initiative qui demande la révision partielle de la Constitution du 1er mars 1885 et qui aura été annoncée avant
 l'entrée en vigueur de la présente Constitution sera transformée par le Grand Conseil en projet de révision de cette dernière.
+La garentie de la Confédération a été accordée par arrêté fédéral du 24 septembre 2003 (FF 2003 6303)
 
 Tableau des modifications ( Cst-VD )
 
 101.01
 
 en vigueur
-Etat au 21.10.2007
+Etat au 30.11.2008
 
 Constitution du Canton de Vaud (Cst-VD)
+EMPL :
+07.06.1998
+
 du 14.04.2003
 
 (RA/FAO 2003 229)
 
 ev le 14.04.2003
 
+1er débat :
+07.02.1999
+
+2ème débat :
+juin 2001
+
+3ème débat :
+17.05.2002
+
 (RA/FAO 2003 229)
 
-EMPL :
-1er débat :
-2ème débat :
-3ème débat :
-07.06.1998
-07.02.1999
-juin 2001
-17.05.2002
-Le peuple a décidé de la révision le 07.06.1998, l'Assemblée constituante a été élue le 07.02.1999, l'avant-projet a été élaboré en juin 2001 et le projet
-a été adopté le 17.05.2002
+Le peuple a décidé de la révision le 07.06.1998, l'Assemblée constituante a été élue le 07.02.1999, l'avant-projet a été élaboré en juin 2001. Adoptée
+par l'Assemblée constituante le 17.05.2002 et acceptée en votation populaire le 22.09.2002 (FAO 79/02)
 
 101.01-01
 
-ev le 27.11.2005
-
 modif. en
+
+EMPL :
+26.04.2005 am 9335,
+30.08.2005 pm 2852,
+30.06.2005 pm 2831
+
+1er débat :
+03.05.2005 pm 69,
+30.08.2005 pm 2863,
+30.08.2005 pm 2846
+
 bloc le 27.11.2005
 
-Trois modiﬁcations ont étés adoptées le 27.11.2005 et entrent en vigueur le 27.11.2005MODIFICATIONS 1 :-EMPL : 26.04.2005 am 9335-1er
-débat : 03.05.2005 pm-2ème débat : 10.05.2005 am 17.05.2005 am-FAO : Adoption 31.05.2005 / Vigueur 02.12.2005-Le décret
-du 17.05.2005 ordonnant la convocation des assemblées de commune à l'eﬀet de se prononcer sur la modiﬁcation de l'art. 108 de la Constitution du
-Canton de Vaud du 14 avril 2003 (FAO 30.05.2005) a été accepté en votation populaire le 27.11.2005 (FAO 02.12.2005)MODIFICATIONS 2 EMPL : 30.08.2005 pm 2852-1er débat : 30.08.2005 pm 2863-2ème débat : 06.09.2005 am2975-FAO : Adoption 23.09.2005 / Vigueur 02.12.2005-Le
-décret du 06.09.2005 ordonnant la convocation du corps électoral pour se prononcer sur l'initiative populaire constitutionnelle cantonale 'Sauver
-Lavaux'(FAO 20.09.2005) a été accepté en votation populaire le 27.11.2005 (FAO 02.12.2005)MODIFICATIONS 3-EMPL : 30.08.2005 pm 2831-1er
-débat : 30.08.2005 pm 2846-2ème débat : 06.09.2005 am 2975-FAO : Adoption 20.09.2005 / Vigueur 02.12.2005-Le décret du 06.09.2005 ordonnant
-la convocation du corps électoral pour se prononcer sur la modiﬁcation des articles 131 et 178 de la Constitution (FAO 20.09.2005) a été accepté en
-votation populaire le 27.11.2005 (FAO 02.12.2005)
+(RA/FAO 31.05.2005,
+23.09.2005)
+
+ev le 27.11.2005
+
+2ème débat :
+10.05.2005 am 158,
+17.05.2005 am 204,
+06.09.2005 am 2975
+
+Trois modifications ont été adoptées le 27.11.2005 et sont entrées en vigueur le 27.11.2005
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 Introduction
-historique article
 52a
 2
 Introduction
-historique article
 108
 1,4
 Modification
-historique article
 131
 4
 Introduction
-historique article
 178
 
 101.01-02
 
 modif. en
 
-(RA/FAO 26.10.2007)
+(RA/FAO 02.12.2005)
+
+(RA/FAO 29.06.2007)
 
 ev le 21.10.2007
+
+historique
+historique
+historique
+historique
 
 (RA/FAO 26.10.2007)
 
@@ -2245,12 +2294,83 @@ Art.
 Alinéa(s)
 1 ch.3bis
 
+101.01-03
+
 En vigueur le
+
+modif. en
+bloc le 30.11.2008
 
 Etat
 Introduction
 
-historique article
+(RA/FAO 20.05.2008,
+19.09.2008)
+
+historique
+
+ev le 30.11.2008
+
+(RA/FAO 05.12.2008)
+Actes liés
+
+Art.
+65a
+
+Alinéa(s)
+
+131
+
+4
+
+101.01-04
+
+En vigueur le
+
+Etat
+Introduction
+Modification
+
+modif. en
+
+La garantie fédérale est
+réservée
+La garantie fédérale est
+réservée
+
+historique
+historique
+
+(RA/FAO 06.03.2009/16.06.2009/10.07.09)
+
+bloc le 27.09.2009
+Actes liés
+Art.
+63a
+65
+106
+125a
+
+Alinéa(s)
+2 cbis
+1e
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
 
 101.01
 
@@ -2282,10 +2402,10 @@ Art. 81 lien vers article
 Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
 
 Art. 96 lien vers article
-Comm. A : Voir art. 164 de la loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
+Comm. A : Voir art. 164 de la loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
 
 Art. 100 lien vers article
-Comm. A : Voir art. 12 de la loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
+Comm. A : Voir art. 12 de la loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
 
 Art. 116 lien vers article
 Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
@@ -2314,7 +2434,7 @@ Art. 155 lien vers article
 Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
 
 Art. 159 lien vers article
-Comm. A : Loi du 27.03.2007 sur les préfets et les préfectures (RSV 172.165)
+Comm. A : Loi du 27.03.2007 sur les préfets et les préfectures ( RSV 172.165)
 
 Art. 177 lien vers article
 Comm. A : Décret du 02.07.2003 sur la mise en Å“uvre de la nouvelle Constitution cantonale ( RSV 101.051)
