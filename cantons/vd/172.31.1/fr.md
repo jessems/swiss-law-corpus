@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/658e3b51-619c-4bc3-a39d-f4684da34a6b/html"
+version: "2008-12-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba304986-19a5-4d33-a279-cd9e8170d78f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "portal-html"
 ---
@@ -310,17 +310,9 @@ arrête
 
 ## Section II Salaire
 
-###### Art. 40 Salaire[^5] – a) Modalité (Lpers, art. 23)
+###### Art. 40 …[^5]
 
-<sup>1</sup> Le droit au salaire prend naissance le jour où débute le contrat. Il s'éteint le jour où le contrat prend fin.
-
-<sup>2</sup> Le salaire annuel est payé en treize fois ; le 13e salaire est versé en décembre. Le règlement du Conseil d'Etat du 8 novembre 1989 sur le 13e salaire est applicable.
-
-<sup>3</sup> Un décompte est établi lorsque le montant du salaire est modifié.
-
-###### Art. 41[^6] – b) Travail à temps partiel (Lpers, art. 23)
-
-<sup>1</sup> En cas d'activité à temps partiel, le salaire est calculé au prorata.
+###### Art. 41 …[^6]
 
 ###### Art. 42 Modification du cahier des charges avec changement de fonction (Lpers, art. 23)[^7]
 
