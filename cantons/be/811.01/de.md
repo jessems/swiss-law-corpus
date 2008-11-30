@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/105855/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/105868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -758,9 +758,7 @@ Art. 39a [Eingefügt am 6. 2. 2001]
 
 Behandlungsunterlagen zu gewähren und diese zu erläutern. Die Patientinnen und Patienten können die
 Herausgabe der Behandlungsunterlagen verlangen.
-2 Die Einsichtnahme ist unentgeltlich. Die Behandlungsunterlagen werden in der Regel in Kopie
-
-herausgegeben. Für die Anfertigung von Kopien kann eine kostendeckende Gebühr erhoben werden.
+2 Die Einsichtnahme ist unentgeltlich. [Fassung vom 31. 3. 2008]
 3 Das Einsichts- und Herausgaberecht gilt nicht
 
 a
@@ -1065,3 +1063,5 @@ beschränkte Bewilligungsdauer.
 Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 28.11.2006 G
 BAG 07–51, in Kraft am 1. 7. 2007
+31.3.2008 G
+Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
