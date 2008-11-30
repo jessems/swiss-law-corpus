@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
 title: "Ordinanza del 18 aprile 2007 sulla conservazione delle specie (OCS)"
 short: "OCS"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20070701-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,16 @@ sulla conservazione delle specie
 453
 
 (OCS)
-del 18 aprile 2007 (Stato 1° luglio 2007)
+del 18 aprile 2007 (Stato 1° dicembre 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 9 capoverso 2 della legge del 9 marzo 19781 sulla protezione degli
-animali;
-visto l’articolo 9 capoverso 2 della legge del 20 giugno 19862 sulla caccia;
-visto l’articolo 6 capoverso 3 della legge federale del 21 giugno 19913 sulla pesca;
-visto l’articolo 20 capoverso 3 della legge federale del 1° luglio 19664 sulla
+visto l’articolo 14 capoverso 1 della legge del 16 dicembre 20051 sulla protezione
+degli animali;2
+visto l’articolo 9 capoverso 2 della legge del 20 giugno 19863 sulla caccia;
+visto l’articolo 6 capoverso 3 della legge federale del 21 giugno 19914 sulla pesca;
+visto l’articolo 20 capoverso 3 della legge federale del 1° luglio 19665 sulla
 protezione della natura e del paesaggio;
-in applicazione della Convenzione del 3 marzo 19735 sul commercio internazionale
+in applicazione della Convenzione del 3 marzo 19736 sul commercio internazionale
 delle specie di fauna e di flora selvatiche minacciate di estinzione (Convenzione),
 ordina:
 
@@ -65,12 +65,15 @@ RU 2007 2661
 1
 RS 455
 2
-RS 922.0
+Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4619).
 3
-RS 923.0
+RS 922.0
 4
-RS 451
+RS 923.0
 5
+RS 451
+6
 RS 0.453
 
 1
@@ -116,21 +119,21 @@ Art. 3
 
 Definizioni
 
-1 Nella presente ordinanza s'intende per:
+1 Nella presente ordinanza s’intende per:
 
-6
 7
+8
 
 2
 
 a.
 
 servizio fitosanitario: il Servizio fitosanitario federale (art. 43 dell’O del
-28 feb. 20016 sulla protezione dei vegetali);
+28 feb. 20017 sulla protezione dei vegetali);
 
 b.
 
-servizio di controllo CITES: l'organo dell’UFV competente per l’esecuzione
+servizio di controllo CITES: l’organo dell’UFV competente per l’esecuzione
 dei controlli previsti dalla Convenzione;
 
 c.
@@ -145,7 +148,7 @@ sequestro o di confisca.
 e.
 
 persona soggetta all’obbligo di dichiarazione: persona di cui all’articolo 26
-della legge del 18 marzo 20057 sulle dogane;
+della legge del 18 marzo 20058 sulle dogane;
 
 f.
 
@@ -197,7 +200,7 @@ presenta i documenti richiesti;
 
 c.
 
-su richiesta dell'UFV, presenta le partite al servizio di controllo CITES al di
+su richiesta dell’UFV, presenta le partite al servizio di controllo CITES al di
 fuori degli uffici doganali;
 
 d.
@@ -314,7 +317,7 @@ f.
 453
 
 l’importazione di pesci e gamberi, incluse le loro uova, che secondo
-l’articolo 6 dell’ordinanza del 24 novembre 19938 concernente la legge
+l’articolo 6 dell’ordinanza del 24 novembre 19939 concernente la legge
 federale sulla pesca (OLFP) sono considerate specie di altri Paesi o di altre
 regioni, salvo esenzioni dall’obbligo di autorizzazione di cui all’articolo 8
 OLFP.
@@ -377,7 +380,7 @@ Permessi d’importazione
 
 se l’autorità federale competente in materia di pesca attesta che i requisiti di cui
 all’articolo 6 della legge federale del 21 giugno 1991 sulla pesca sono soddisfatti.
-8
+9
 
 RS 923.01
 
@@ -498,16 +501,21 @@ specie dopo aver sentito la commissione scientifica.
 
 capoverso 1 lettera d è necessario un certificato dell’autorità competente in materia
 di caccia e di protezione del paesaggio che attesti la legalità dell’acquisto.
-3 L’importazione di animali vivi la cui detenzione è consentita soltanto con un’auto-
+3 L’importazione
 
-rizzazione secondo l’articolo 6 della legge del 9 marzo 1978 sulla protezione degli
-animali o secondo l’articolo 10 della legge del 20 giugno 1986 sulla caccia è permessa soltanto a chi dispone di una tale autorizzazione.
+di animali vivi la cui detenzione è consentita soltanto con
+un’autorizzazione secondo l’articolo 7 capoverso 3 della legge del 16 dicembre 2005
+sulla protezione degli animali o secondo l’articolo 10 della legge del 20 giugno 1986
+sulla caccia è permessa soltanto a chi dispone di una tale autorizzazione.10
 Art. 19
 
 Importazione di selvaggina per la messa in libertà
 
 L’UFV autorizza l’importazione di animali cacciabili da mettere in libertà se
 l’Ufficio federale dell’ambiente attesta che:
+
+10
+
 a.
 
 vi acconsentono le autorità della caccia e della protezione della natura e del
@@ -523,6 +531,15 @@ c.
 gli animali sono catturati, tenuti, trasportati e preparati alla rimessa in libertà
 in modo da poter sopravvivere in un territorio di caccia aperto;
 
+Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4619).
+
+7
+
+453
+
+Protezione della natura e del paesaggio
+
 d.
 
 le condizioni di vita e le misure di protezione nella zona di rimessa in libertà
@@ -531,12 +548,6 @@ sono tali da consentire lo sviluppo e il mantenimento di un effettivo cacciabile
 e.
 
 non è pregiudicato il mantenimento della diversità della specie.
-
-7
-
-453
-
-Protezione della natura e del paesaggio
 
 Art. 20
 
@@ -592,7 +603,19 @@ capoverso 2.
 
 che non siano protetti in virtù degli allegati I–III della Convenzione.
 
+8
+
+Conservazione delle specie
+
+453
+
 Sezione 3: Organizzazione esecutiva
+Art. 22a11
+
+DFE
+
+Il DFE decide sulle modifiche degli allegati I e II della Convenzione, nonché sul
+deposito, sul ritiro e sulla modifica di riserve agli allegati I e II della Convenzione.
 Art. 23
 
 UFV
@@ -600,13 +623,6 @@ UFV
 1 L’organo di gestione ai sensi dell’articolo IX paragrafo 1 lettera a della Conven-
 
 zione è l’UFV.
-
-8
-
-Conservazione delle specie
-
-453
-
 2 L’UFV:
 
 a.
@@ -648,17 +664,25 @@ Organi di controllo
 
 1 Gli organi di controllo sono:
 
-a.
-
-il servizio veterinario di confine;
-
-b.
-
-il servizio di controllo CITES;
-
+a.12 l’UFV;
+b.13 …
 c.
+11
+12
+13
 
 il servizio fitosanitario;
+
+Introdotto dal n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619).
+Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4619).
+Abrogata dal n. I dell'O del 26 set. 2008, con effetto dal 1° dic. 2008 (RU 2008 4619).
+
+9
+
+453
+
+Protezione della natura e del paesaggio
 
 d.
 
@@ -680,13 +704,6 @@ Organi di polizia
 
 Gli organi cantonali e locali di polizia coadiuvano l’UFV e gli organi di controllo
 nella loro attività ufficiale.
-
-9
-
-453
-
-Protezione della natura e del paesaggio
-
 Art. 26
 
 Commissione scientifica
@@ -722,6 +739,8 @@ in caso di dubbio, il prelievo di campioni per l’identificazione degli esempla
 
 2 L’UFV può:
 
+10
+
 a.
 
 fatturare i costi dell’identificazione all’importatore se la dichiarazione doganale o i documenti contengono indicazioni false, incomplete o ingannevoli; e
@@ -731,7 +750,11 @@ b.
 richiedere alla persona soggetta all’obbligo di dichiarazione il deposito di
 una cauzione per i costi dell’identificazione se si sospetta che il nome scientifico della specie animale o vegetale sia inesatto.
 
+Conservazione delle specie
+
 Art. 28
+
+453
 
 Compiti degli uffici doganali
 
@@ -741,8 +764,6 @@ l’ufficio doganale appone il timbro doganale agli originali e alle copie dei d
 e trasmette gli originali all’ufficio designato dall’UFV. Le copie vanno alla persona
 soggetta all’obbligo di dichiarazione.
 2 L’Ufficio doganale provvede affinché le partite dichiarate:
-
-10
 
 a.
 
@@ -756,11 +777,7 @@ lascino l’area ufficiale soltanto se:
 2. è stato effettuato il controllo disposto all’ufficio doganale e le partite
 sono state rilasciate.
 
-Conservazione delle specie
-
 Art. 29
-
-453
 
 Controllo delle partite d’importazione
 
@@ -790,8 +807,8 @@ dell’area ufficiale devono essere portate allo stesso entro due giorni lavorat
 partite non possono essere modificate prima dell’esecuzione del controllo.
 5 Con i destinatari ammessi secondo l’articolo 101 dell’ordinanza del 1° novembre
 
-20069 sulle dogane e con i depositari che gestiscono un deposito doganale secondo
-l’articolo 52 della legge del 18 marzo 200510 sulle dogane, l’UFV può concordare il
+200614 sulle dogane e con i depositari che gestiscono un deposito doganale secondo
+l’articolo 52 della legge del 18 marzo 200515 sulle dogane, l’UFV può concordare il
 luogo del controllo. Nell’accordo è stabilito come conservare gli esemplari fino al
 controllo e quali annotazioni sono necessarie.
 6 D’intesa
@@ -802,6 +819,18 @@ doganali il controllo dei documenti e delle partite.
 7 La partita che non dà adito a contestazioni viene rilasciata dall’organo di controllo
 
 competente.
+14
+15
+
+RS 631.01
+RS 631.0
+
+11
+
+453
+
+Protezione della natura e del paesaggio
+
 Art. 30
 
 Transito
@@ -821,18 +850,6 @@ previste per l’importazione.
 persona soggetta all’obbligo di dichiarazione deve dichiarare le partite
 all’ufficio doganale al momento dell’immagazzinamento presentando i permessi e i
 certificati necessari.
-
-9
-10
-
-RS 631.01
-RS 631.0
-
-11
-
-453
-
-Protezione della natura e del paesaggio
 
 3 All’uscita di merce dal deposito ai fini dell’esportazione si applica l’articolo 32.
 4 In caso di dubbio, gli organi di controllo possono esaminare a campione le scorte e
@@ -887,7 +904,14 @@ confisca.
 3 I costi della custodia temporanea o dell’immagazzinamento di partite contestate e i
 
 costi di eliminazione sono a carico della persona soggetta all’obbligo di dichiarazione, salvo che la partita sia confiscata o sia presentata una dichiarazione di rinuncia della persona soggetta all’obbligo di dichiarazione o del suo committente.
+
+12
+
+Conservazione delle specie
+
 Art. 34
+
+453
 
 Sequestro
 
@@ -913,13 +937,6 @@ al momento del transito o dell’esportazione mancano i permessi o i certificati
 2 In caso di transito in aeroporti nazionali, gli organi di controllo sequestrano le
 
 partite se sono stati contestati esemplari menzionati nell’allegato I della Convenzione o animali vivi.
-
-12
-
-Conservazione delle specie
-
-453
-
 3 Essi
 
 custodiscono gli esemplari a spese e a rischio della persona soggetta
@@ -950,16 +967,30 @@ permessi né certificati; o
 b.
 
 i documenti mancanti non sono stati presentati entro il termine assegnato
-dagli organi di controllo.
+dagli organi di controllo;
 
+c.16 si tratta di un bene senza padrone.
 2 Gli esemplari confiscati vengono rispediti al Paese esportatore a sue spese, previa
 
 consultazione dello stesso, oppure trasferiti in un centro di protezione o in un altro
 luogo che l’UFV giudica adeguato e conforme ai fini della Convenzione.
 3 Qualora gli esemplari confiscati debbano essere eliminati, si deve tener conto delle
 
-disposizioni dell’ordinanza del 23 giugno 200411 concernente l’eliminazione dei
+disposizioni dell’ordinanza del 23 giugno 200417 concernente l’eliminazione dei
 sottoprodotti di origine animale.
+
+16
+17
+
+Introdotta dal n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619).
+RS 916.441.22
+
+13
+
+453
+
+Protezione della natura e del paesaggio
+
 Art. 37
 
 Alienazione
@@ -983,16 +1014,6 @@ dell’acquisto degli esemplari delle specie menzionate negli allegati I–III d
 
 costi dell’identificazione al proprietario se le indicazioni sono erronee, incomplete o
 fallaci.
-11
-
-RS 916.441.22
-
-13
-
-453
-
-Protezione della natura e del paesaggio
-
 3 Se l’UFV o gli organi di controllo accertano che i prescritti controlli degli effettivi
 
 non sono stati effettuati in modo regolamentare, può essere assegnato, sotto comminatoria di pena, un termine entro il quale eseguire tali controlli.
@@ -1016,9 +1037,20 @@ Sezione 6: Tasse
 Art. 40
 1 Le tasse per le decisioni e le prestazioni di servizio dell’UFV sono disciplinate
 
-nell’ordinanza del 30 ottobre 198512 sulle tasse dell’Ufficio federale di veterinaria.
+nell’ordinanza del 30 ottobre 198518 sulle tasse dell’Ufficio federale di veterinaria.
 2 I costi per le misure disposte in seguito alla contestazione di partite sono a carico
+
 della persona soggetta all’obbligo di dichiarazione.
+18
+
+14
+
+RS 916.472
+
+Conservazione delle specie
+
+453
+
 3 I Cantoni possono riscuotere tasse conformemente al diritto cantonale per le deci-
 
 sioni e le prestazioni rese in esecuzione della presente ordinanza.
@@ -1029,22 +1061,12 @@ Su incarico dell’UFV, l’Amministrazione delle dogane notifica ed esegue i de
 penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da
 parte della stessa.
 
-12
-
-14
-
-RS 916.472
-
-Conservazione delle specie
-
-453
-
 Sezione 8: Disposizioni finali
 Art. 42
 
 Diritto previgente; abrogazione
 
-L’ordinanza del 19 agosto 198113 sulla conservazione delle specie è abrogata.
+L’ordinanza del 19 agosto 198119 sulla conservazione delle specie è abrogata.
 Art. 43
 
 Disposizioni transitorie
@@ -1064,7 +1086,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-13
+19
 
 [RU 1981 1248 2072, 1987 1480, 1988 517 art. 20 n. 1, 1990 867, 1991 1635,
 1998 708 n. II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33,
