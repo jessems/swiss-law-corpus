@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.72"
 title: "Loi cantonale sur les marchés publics"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/61751/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/61752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11666"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ cantonale sur les marchés publics (LCMP)
 
 Etat au
 er
-1 janvier 2004
+1 décembre 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le marché intérieur (LMI), du 6 octobre 19951);
@@ -186,7 +186,7 @@ adjudicateur garantit le traitement confidentiel des informations fournies par l
 candidats ou les soumissionnaires.
 2
 
-Les dispositions de la loi cantonale sur la protection de la personnalité sont
+Les dispositions de la législation sur la protection des données sont
 réservées.
 Conditions locales
 de travail
@@ -231,7 +231,8 @@ alors respecter toutes les règles correspondant à la procédure choisie.
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 9)
-Introduit par L du 4 novembre 2003 (FO 2003 N° 87)
+Introduit par L du 4 novembre 2003 (FO 2003 N° 87) et modifié par L du 30 septembre 2008
+(RSN 150.30; FO 2008 N° 48)
 10)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
 11)
@@ -315,7 +316,6 @@ ff) adjudication
 
 Art. 12a19) Les offres sont jugées d'abord selon les critères d'aptitude, puis
 selon les critères techniques ou autres et enfin selon le prix.
-
 12)
 
 Introduit par L du 4 novembre 2003 (FO 2003 N° 87)
