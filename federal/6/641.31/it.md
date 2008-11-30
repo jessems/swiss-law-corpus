@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Legge federale del 21 marzo 1969 sull'imposizione del tabacco (Legge sull'imposizione del tabacco, LImT)"
 short: "LImT"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20070501-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione del tabacco
 
 641.31
 
-del 21 marzo 1969 (Stato 1° maggio 2007)
+del 21 marzo 1969 (Stato 1° dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 32 e 41bis capoverso 1 lettera c e capoversi 2 e 3 della
@@ -825,6 +825,8 @@ b.
 obbligare i fabbricanti e gli importatori di sigarette a versare
 0,13 centesimi al massimo per sigaretta al fondo creato per
 cofinanziare il tabacco indigeno. Il fondo di finanziamento
+gestito dalla Società cooperativa per l’acquisto del tabacco
+sottostà alla vigilanza della Direzione generale delle dogane;
 
 RS 641.311
 Nuovo testo giusta il n. I 31 della LF del 9 ott. 1992 concernente la riduzione di aiuti
@@ -835,15 +837,10 @@ Imposizione del tabacco - LF
 
 641.31
 
-gestito dalla Società cooperativa per l’acquisto del tabacco
-sottostà alla vigilanza della Direzione generale delle dogane;45
-c.
-
-obbligare i fabbricanti e gli importatori di sigarette a versare una
+c.45 obbligare i fabbricanti e gli importatori di sigarette a versare una
 tassa di pari importi in un fondo di prevenzione del tabagismo.
 Il fondo è gestito da un’organizzazione di prevenzione sotto la
 vigilanza dell’Ufficio federale della sanità pubblica e in collaborazione con l’Ufficio federale dello sport.46
-
 Art. 29
 III. Collaborazione dei Cantoni
 e delle
@@ -882,14 +879,17 @@ I. Reclamo
 1 Le decisioni della Direzione generale delle dogane possono essere
 
 impugnate con reclamo nel termine di trenta giorni dalla notificazione.
+2 Il reclamo deve essere presentato per scritto alla Direzione generale
+
+delle dogane; esso deve contenere delle conclusioni precise e indicare i
 
 45
 46
 
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996
-(RU 1996 585 588; FF 1995 I 65).
 Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
 (RU 2003 2460 2461; FF 2002 2453).
+Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996
+(RU 1996 585 588; FF 1995 I 65).
 
 13
 
@@ -897,9 +897,6 @@ Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° ago. 2003
 
 Imposte
 
-2 Il reclamo deve essere presentato per scritto alla Direzione generale
-
-delle dogane; esso deve contenere delle conclusioni precise e indicare i
 fatti sui quali è fondato. I mezzi di prova devono essere indicati sul
 reclamo e, se possibile, vi saranno allegati.
 3 Se il reclamo è ammissibile, la Direzione generale delle dogane riesa-
@@ -927,11 +924,11 @@ I. Infrazioni
 di fascette
 ufficiali
 
-La fascette ufficiali (art. 20) che servono per il pagamento dell’imposta
+Le fascette ufficiali (art. 20) che servono per il pagamento dell’imposta
 sulla carta da sigarette sono valori di bollo ufficiali giusta gli articoli
-245, 247, 249 e 340 del Codice penale svizzero50. I reati di falsificazione e di contraffazione sono perseguiti e giudicati conformemente a
+245, 247, 249 e 336 del Codice penale svizzero50.51 I reati di falsificazione e di contraffazione sono perseguiti e giudicati conformemente a
 dette disposizioni penali.
-Art. 3551
+Art. 3552
 
 2. Sottrazione
 
@@ -940,6 +937,7 @@ Art. 3551
 49
 50
 51
+52
 
 14
 
@@ -960,7 +958,9 @@ Nuovo testo giusta il n. 8 dell’all. alla L del 18 mar. 2005 sulle dogane, in 
 RS 631.0
 Abrogato dal n. 53 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
-RS 311.0. All’art. 340 corrisponde ora l’art 336.
+RS 311.0
+Nuovo testo giusta l’art. 334 del Codice penale (RS 311.0), nella versione della LF del 13
+dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 Nuovo testo giusta il n. 9 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 
 Imposizione del tabacco - LF
@@ -979,7 +979,7 @@ ottiene a torto un rimborso o una riduzione d’imposta oppure un
 altro profitto fiscale indebito,
 
 è, in quanto non si applichi l’articolo 14 della legge federale del
-22 marzo 197452 sul diritto penale amministrativo, punito a titolo di
+22 marzo 197453 sul diritto penale amministrativo, punito a titolo di
 sottrazione d’imposta con la multa fino a 30 000 franchi o fino al
 quintuplo dell’imposta sottratta o dell’indebito profitto, se tale quintuplo supera 30 000 franchi.
 Art. 36
@@ -1002,7 +1002,7 @@ fornendo dati falsi o tacendo fatti rilevanti in un annuncio, una
 dichiarazione o un rapporto, oppure in una domanda di rimborso o di riduzione d’imposta, o presentando a tale occasione
 documenti inesatti per giustificare fatti rilevanti;
 
-c.53 fornendo indicazioni inesatte come contribuente o terza persona
+c.54 fornendo indicazioni inesatte come contribuente o terza persona
 tenuta a dare informazioni;
 d.
 
@@ -1024,12 +1024,12 @@ cedendo o impiegando, senza autorizzazione della Direzione
 generale delle dogane, materiale greggio a scopi diversi dalla
 fabbricazione di tabacchi manufatti;
 
-h.54 vendendo tabacchi manufatti ad un prezzo superiore a quello
+h.55 vendendo tabacchi manufatti ad un prezzo superiore a quello
 indicato sul pacchetto di vendita al dettaglio,
 
-52
 53
 54
+55
 
 RS 313.0
 Nuovo testo giusta il n. 9 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
@@ -1042,12 +1042,12 @@ Introdotta dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996
 
 Imposte
 
-è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 197455 sul diritto penale
-amministrativo, con la multa fino a 20 000 franchi.56
+è punito, in quanto non si applichi una disposizione penale degli articoli 14 a 16 della legge federale del 22 marzo 197456 sul diritto penale
+amministrativo, con la multa fino a 20 000 franchi.57
 2 È riservata l’azione penale conformemente all’articolo 285 del Codice
 
-penale svizzero57 quando trattisi di un’infrazione nel senso del capoverso 1 lettera e.
-Art. 3758
+penale svizzero58 quando trattisi di un’infrazione nel senso del capoverso 1 lettera e.
+Art. 3759
 4. Ricettazione
 fiscale
 
@@ -1065,27 +1065,27 @@ di contributi
 contributi o indennità fondati sulla legislazione concernente l’imposizione sul tabacco,
 chiunque contravviene alle condizioni o agli obblighi cui sono subordinati contributi o indennità,
 è punito, in quanto non si applichi l’articolo 14 della legge federale del
-22 marzo 197459 sul diritto penale amministrativo, con la multa sino a
+22 marzo 197460 sul diritto penale amministrativo, con la multa sino a
 20 000 franchi o fino al triplo dell’indebito profitto se tale triplo supera
-20 000 franchi.60
+20 000 franchi.61
 2 Se l’autore ha agito per negligenza, è punito con la multa fino a
 
 10 000 franchi o fino al doppio del profitto illecito, se tale doppio
 supera i 10 000 franchi.
-3 ...61
+3 ...62
 
 Art. 39
 6. Inosservanza
 di prescrizioni
 d’ordine
 
-55
 56
 57
 58
 59
 60
 61
+62
 
 16
 
@@ -1114,21 +1114,21 @@ presente articolo,
 è punito con una multa fino a 5000 franchi.
 2 È punibile anche chiunque agisce per negligenza.
 
-Art. 40 e 4162
+Art. 40 e 4163
 Art. 42
-763. Concorso
+764. Concorso
 di reati
 
 Se un atto costituisce contemporaneamente una sottrazione o messa in
 pericolo dell’imposta o una frode fiscale e un reato doganale, la pena
 applicabile è quella prevista per il reato più grave. Il concorso di reati
 costituisce una circostanza aggravante.
-Art. 4364
+Art. 4365
 
 II. Diritto
 applicabile
 
-1 La legge federale del 22 marzo 197465 sul diritto penale amministra-
+1 La legge federale del 22 marzo 197466 sul diritto penale amministra-
 
 tivo è applicabile.
 2 L’autorità amministrativa incaricata del procedimento e del giudizio a
@@ -1154,10 +1154,10 @@ tuzione, la Direzione generale delle dogane può privare l’autore e
 l’azienda da lui rappresentata dei contributi per un periodo massimo di
 cinque anni.
 
-62
 63
 64
 65
+66
 
 Abrogati dal n. 9 dell’all. al DPA (RS 313.0).
 Nuova numerazione giusta il n. 9 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
@@ -1170,19 +1170,19 @@ RS 313.0
 
 Imposte
 
-Art. 44bis 66
+Art. 44bis 67
 IV. Provento
 delle multe
 
 Il provento delle multe è devoluto alla cassa federale.
 
 Capo ottavo: Disposizioni finali e transitorie
-Art. 4567
+Art. 4568
 I. Tariffa dei dazi
 sui tabacchi
 
 Il capitolo 24 della tariffa delle dogane allegata alla legge federale del
-9 ottobre 198668 sulla tariffa delle dogane riceve il testo recato nell’allegato V alla presente legge.
+9 ottobre 198669 sulla tariffa delle dogane riceve il testo recato nell’allegato V alla presente legge.
 Art. 46
 
 II. Abrogazione
@@ -1193,16 +1193,16 @@ A contare dall’entrata in vigore della presente legge sono abrogati:
 a.
 
 il capo quarto della seconda parte e l’allegato «Tariffa dei dazi
-sui tabacchi» della legge federale del 20 dicembre 194669 su
+sui tabacchi» della legge federale del 20 dicembre 194670 su
 l’assicurazione per la vecchiaia e per i superstiti;
 
 b.
 
 il numero IV lettera b della legge federale del 19 dicembre
-196370 che modifica quella su l’assicurazione per la vecchiaia e
+196371 che modifica quella su l’assicurazione per la vecchiaia e
 per i superstiti.
 
-Art. 4771
+Art. 4772
 III ...
 
 Art. 48
@@ -1211,15 +1211,15 @@ in vigore
 ed esecuzione
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge. Esso emana le necessarie disposizioni d’esecuzione.
-Data dell’entrata in vigore: 1° gennaio 197072
+Data dell’entrata in vigore: 1° gennaio 197073
 
-66
 67
 68
 69
 70
 71
 72
+73
 
 18
 
@@ -1532,7 +1532,7 @@ tollerare degli scarti dal peso medio fino al 3% per 1000 pezzi di Toscani o di 
 
 Imposizione del tabacco - LF
 
-Allegato III73
+Allegato III74
 
 Tariffa d’imposta per il tabacco trinciato, in rotoli, da masticare e
 da fiuto, nonché per le spuntature di sigari (cimette)
@@ -1601,7 +1601,7 @@ della categoria di prezzo 4.
 Il Consiglio federale ha facoltà, in caso di penuria di tabacco indigeno, di ridurre
 adeguatamente tali quantitativi minimi.
 
-73
+74
 
 Aggiornato dall’art. 2 dell’O del 2 mar. 1977 [RU 1977 457]. Aggiornato dall’art. 1
 dell’O del 24 set. 2004 che modifica la tariffa d’imposta per le sigarette e la carta da
@@ -1613,15 +1613,15 @@ sigarette (RS 641.310).
 
 Imposte
 
-Allegato IV74
+Allegato IV75
 
 Tariffa d’imposta per le sigarette e la carta da sigarette
 L’imposta ammonta:
 –
 
 per le sigarette
-a 9,923 centesimi il pezzo e al 25 per cento del prezzo al minuto, ma almeno
-17,298 centesimi il pezzo;
+a 10,942 centesimi il pezzo e al 25 per cento del prezzo al minuto, ma almeno
+19,067 centesimi il pezzo;
 
 –
 
@@ -1630,7 +1630,7 @@ a 1,5 centesimi il pezzo.
 
 Osservazioni
 
-74
+75
 
 22
 
@@ -1647,8 +1647,8 @@ Le frazioni di centesimo non contano.
 
 Nuovo testo giusta il n. II della LF del 21 mar. 2003 (RU 2003 2460; FF 2002 2453).
 Aggiornato dall’art. 2 dell’O del 24 set. 2004 che modifica la tariffa d’imposta per le
-sigarette e la carta da sigarette, nel testo del 6 sett. 2006, vedi anche l’art. 3 di detta
-modifica (RS 641.310).
+sigarette e la carta da sigarette, nel testo del 26 nov. 2008, in vigore dal 1° dic. 2008
+(RS 641.310). Vedi anche l’art. 3 di detta modifica.
 
 Imposizione del tabacco - LF
 
@@ -1657,11 +1657,11 @@ Allegato V
 
 Tariffa dei dazi sul tabacco
 24. Tabacco
-...75
+...76
 
-75
+76
 
-Testo inserito nella tariffa delle dogane svizzere (RS 632.10, Allegato).
+Testo inserito nella tariffa delle dogane svizzere (RS 632.10, All.).
 
 23
 
