@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564"
 title: "Verordnung 4 vom 18. August 1993 zum Arbeitsgesetz (ArGV 4) (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung)"
 short: "ArGV 4"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20061101-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zum Arbeitsgesetz
 
 (ArGV 4)
 (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung)1
-vom 18. August 1993 (Stand am 24. Oktober 2006)
+vom 18. August 1993 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 und 40 des Arbeitsgesetzes vom 13. März 19642
@@ -52,10 +52,7 @@ a.
 
 Sägereien;
 
-b.
-
-Betriebe, die Abfallstoffe verwerten;
-
+b.7 Entsorgungs- und Recyclingbetriebe;
 c.
 
 chemisch-technische Produktionsbetriebe;
@@ -63,10 +60,6 @@ chemisch-technische Produktionsbetriebe;
 d.
 
 Steinsägewerke;
-
-e.
-
-Betriebe, die Zementwaren herstellen;
 
 AS 1993 2564
 1
@@ -84,16 +77,22 @@ Aufgehoben durch Ziff. I der V vom 10. Mai 2000 (AS 2000 1636).
 6
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
+7
+Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5183).
 
 1
 
 822.114
+e.
 
-Arbeitnehmerschutz
+Betriebe, die Zementwaren herstellen;
 
 f.
 
 Eisen-, Stahl- und Metallgiessereien;
+
+Arbeitnehmerschutz
 
 g.
 
@@ -103,33 +102,69 @@ h.
 
 Eisenbiegereien;
 
-i.
+i.8
 
-Verzinkereien;
+Betriebe, die Oberflächen behandeln, wie Verzinkereien, Härtereien, Galvanobetriebe und Anodisierwerke;
 
 k.
 
 Betriebe der Holzimprägnierung;
 
-l.
+l.9
 
-Grosslager für Chemikalien sowie für flüssige und gasförmige Brennstoffe;
+Betriebe, die Chemikalien, flüssige oder gasförmige Brennstoffe oder andere
+leicht brennbare Flüssigkeiten oder Gase lagern oder umschlagen, wenn die
+geplanten Einrichtungen ein Überschreiten der Mengenschwellen nach dem
+Anhang 1.1 der Störfallverordnung vom 27. Februar 199110 erlauben;
 
-m.7
-
-Betriebe, die mit Mikroorganismen der Gruppe 3 oder 4 nach Artikel 3
-Absatz 2 der Verordnung vom 25. August 19998 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen
-umgehen.
-
+m.11 Betriebe, die mit Mikroorganismen der Gruppe 3 oder 4 nach Artikel 3
+Absatz 2 der Verordnung vom 25. August 199912 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen
+umgehen;
+n.13 Betriebe mit Lagern oder Räumen, in denen die Luftzusammensetzung in potenziell gesundheitsschädlicher Weise vom natürlichen Zustand abweicht,
+namentlich indem der Sauerstoffgehalt unter 18 Prozent liegt;
+o.14 Betriebe mit Arbeitsmitteln im Sinne von Artikel 49 Absatz 2 Ziffern 1, 2
+oder 6 der Verordnung vom 19. Dezember 198315 über die Verhütung von
+Unfällen und Berufskrankheiten (VUV).
 3 Das Plangenehmigungs- und Betriebsbewilligungsverfahren erstreckt sich auf die-
 
 jenigen Betriebsteile und Anlagen, die industriellen Charakter aufweisen beziehungsweise den in Absatz 2 umschriebenen Betriebsarten zuzuordnen sind, sowie
 auf damit baulich oder sachlich unmittelbar zusammenhängende Betriebsteile und
 Anlagen.
 
+8
+9
+10
+11
+
+12
+13
+14
+15
+
+2
+
+Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5183).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5183).
+SR 814.012
+Eingefügt durch Fassung gemäss Art. 18 der SAMV vom 25. Aug. 1999 (SR 832.321).
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+SR 832.321
+Eingefügt durch Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5183).
+Eingefügt durch Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5183).
+SR 832.30
+
+Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
+
+822.114
+
 2. Kapitel:
-Bau und Einrichtung von Betrieben mit Plangenehmigungspflicht9
-1. Abschnitt: Allgemeine Bestimmungen10
+Bau und Einrichtung von Betrieben mit Plangenehmigungspflicht16
+1. Abschnitt: Allgemeine Bestimmungen17
 Art. 2
 
 Aufträge an Dritte
@@ -144,28 +179,7 @@ Fachtechnisches Gutachten
 Der Arbeitgeber hat auf Verlangen der Behörde ein fachtechnisches Gutachten beizubringen, wenn begründete Zweifel bestehen, ob die geplante Anlage bei bestimmungsgemässer Benutzung den auftretenden Belastungen und Beanspruchungen
 standhalten wird.
 
-7
-
-8
-9
-10
-
-2
-
-Eingefügt durch Fassung gemäss Art. 18 der SAMV vom 25. Aug. 1999 (SR 832.321).
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-SR 832.321
-Ursprünglich vor Art. 4. Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit
-1. Aug. 2000 (AS 2000 1636).
-Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-
-Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
-
-822.114
-
-2. Abschnitt: Arbeitsräume11
+2. Abschnitt: Arbeitsräume18
 Art. 4
 
 Unterirdische sowie fensterlose Arbeitsräume
@@ -201,7 +215,24 @@ der Statik, der Sicherheit, der Gesundheitsvorsorge, des Brandschutzes oder der 
 
 a.
 
+16
+17
+18
+
 der Raum, im rechten Winkel zu den Fassadenfenstern gemessen, eine geringe Tiefe aufweist;
+
+Ursprünglich vor Art. 4. Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit
+1. Aug. 2000 (AS 2000 1636).
+Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+
+3
+
+822.114
+
+Arbeitnehmerschutz
 
 b.
 
@@ -218,27 +249,13 @@ Arbeitsverfahren die Raumluft und das Raumklima nicht oder nur geringfügig bela
 und Arbeitssicherheit erfordern. Sie kann grössere Raumhöhen vorschreiben, wenn
 Ausnahmen nach Artikel 17 Absatz 3 bewilligt werden.
 
-3. Abschnitt: Verkehrswege12
+3. Abschnitt: Verkehrswege19
 Art. 6
 
 Breite
 
 Hauptverkehrswege im Innern von Gebäuden müssen wenigstens 1,20 m breit sein.
-
-11
-12
-
-Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Eingefügt durch gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-
-3
-
-822.114
 Art. 7
-
-Arbeitnehmerschutz
 
 Treppenanlagen und Ausgänge
 
@@ -264,14 +281,29 @@ in Gebäuden mit mehr als acht Vollgeschossen oder mehr als 25 m Höhe bis
 
 anlage und zusätzlich ein sicher benützbarer Notausgang erreichbar sein. Die lichte
 Breite des Notausganges muss mindestens 0,80 m betragen. Mehrere Untergeschosse
-müssen wenigstens zwei Treppenanlagen aufweisen.13
+müssen wenigstens zwei Treppenanlagen aufweisen.20
 4 Sind zwei oder mehr Ausgänge oder Treppenanlagen vorgeschrieben, so dürfen
 
 diese höchstens 15 m von den Gebäudeenden entfernt sein.
 5 In Gebäuden mit mehr als acht Vollgeschossen oder mehr als 25 m Höhe müssen
 
 die erforderlichen Treppenanlagen als Sicherheitstreppenanlagen ausgebildet sein.
-Art. 814
+
+19
+20
+
+4
+
+Eingefügt durch gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 4183).
+
+Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
+
+Art. 821
+
+822.114
 
 Fluchtwege
 
@@ -296,21 +328,6 @@ mitgerechnet.
 
 mehr als 20 m entfernt sein. Sind zwei oder mehr Raumausgänge vorhanden, so
 erhöht sich das zulässige Mass auf 35 m. Sofern die Raumausgänge nicht direkt ins
-
-13
-14
-
-4
-
-Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 4183).
-Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 4183).
-
-Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
-
-822.114
-
 Freie oder in eine Treppenanlage münden, ist als Verbindung ein Korridor notwendig und die gesamte Fluchtweglänge darf 50 m nicht übersteigen.
 6 Mündet eine Treppenanlage oder ein anderer Fluchtweg in einen Innenhof, so muss
 
@@ -323,7 +340,7 @@ Ausführung von Treppenanlagen und Korridoren
 
 sich nach der Ausdehnung und dem Nutzungszweck der Gebäude oder Gebäudeteile,
 der Zahl der Geschosse, der Gefahr des Betriebes und der Zahl der Personen richten.
-Die lichte Breite von Treppen und Korridoren muss wenigstens 1,20 m betragen.15
+Die lichte Breite von Treppen und Korridoren muss wenigstens 1,20 m betragen.22
 2 Die lichte Breite von Treppen und Podesten für das Begehen technischer Einrich-
 
 tungen und Anlagen muss wenigstens 0,80 m betragen.
@@ -334,9 +351,25 @@ der Stufen sind so zu bemessen, dass ein sicheres und bequemes Begehen gewährle
 
 sehen. Umwandete Treppen müssen beidseitig Handläufe aufweisen; für Treppen,
 die weniger als 1,5 m breit sind, genügen Handläufe auf einer Seite.
-5−7 ...16
+5−7 ...23
 
-Art. 1017
+21
+22
+23
+
+Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 4183).
+Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 4183).
+Aufgehoben durch Ziff. I der V vom 29. Sept. 2006, mit Wirkung seit 1. Nov. 2006
+(AS 2006 4183).
+
+5
+
+822.114
+Art. 1024
+
+Arbeitnehmerschutz
 
 Türen und Ausgänge in Fluchtwegen
 
@@ -354,24 +387,7 @@ Breite jedes Flügels mindestens 0,65 m betragen.
 3 Die Breite von Türen, Treppen und Korridoren in Fluchtwegen darf weder durch
 
 Einbauten noch durch sonstige Einrichtungen unter die vorgeschriebenen Mindestmasse verkleinert werden.
-
-15
-16
-17
-
-Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 4183).
-Aufgehoben durch Ziff. I der V vom 29. Sept. 2006, mit Wirkung seit 1. Nov. 2006
-(AS 2006 4183).
-Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 4183).
-
-5
-
-822.114
 Art. 11
-
-Arbeitnehmerschutz
 
 Ortsfeste Leitern
 
@@ -410,7 +426,18 @@ b.
 
 2 Drehscheiben sind mit bodeneben versenkten Feststellvorrichtungen zu versehen.
 
+24
+
+6
+
+Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 4183).
+
+Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
+
 Art. 14
+
+822.114
 
 Laderampen
 
@@ -431,13 +458,7 @@ Rampenauffahrten
 Die Neigung von Rampenauffahrten ist der Art der Fahrzeuge und der Ladungen
 anzupassen. Sie darf höchstens 10 Prozent, bei Benützung von handgezogenen Fahrzeugen höchstens 5 Prozent betragen. Der Belag der Fahrbahn muss griffig sein.
 
-6
-
-Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
-
-822.114
-
-4. Abschnitt: Licht, Raumluft18
+4. Abschnitt: Licht, Raumluft25
 Art. 17
 
 Fenster
@@ -470,7 +491,20 @@ Lüftungsanlagen
 
 1 Lüftungsanlagen müssen aus geeigneten Materialien bestehen. Insbesondere müs-
 
-sen Abluftanlagen für brennbare Gase, Dämpfe, Nebel und feste Stoffe aus nichtbrennbarem, beim Vorliegen besonderer Verhältnisse mindestens aus schwer brennbarem Material bestehen und dürfen nicht zu Funkenbildung Anlass geben.
+sen Abluftanlagen für brennbare Gase, Dämpfe, Nebel und feste Stoffe aus nicht-
+
+25
+
+Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+
+7
+
+822.114
+
+Arbeitnehmerschutz
+
+brennbarem, beim Vorliegen besonderer Verhältnisse mindestens aus schwer brennbarem Material bestehen und dürfen nicht zu Funkenbildung Anlass geben.
 2 Die Ausmündungen sind so anzuordnen, dass keine Entzündung durch äussere
 
 Einwirkung eintreten kann.
@@ -482,22 +516,11 @@ Explosion keine schädlichen Auswirkungen haben.
 
 sowie allenfalls mit Spülwasseranschlüssen und -ableitungen ausgestattet sein.
 
-18
-
-Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-
-7
-
-822.114
-
-Arbeitnehmerschutz
-
-5. Abschnitt: Betriebe mit besonderen Gefahren19
+5. Abschnitt: Betriebe mit besonderen Gefahren26
 Art. 19
 
 Betriebe mit besonderer Brandgefahr
-a. Geltungsbereich20
+a. Geltungsbereich27
 
 1 Die Bestimmungen dieses Abschnitts gelten für Betriebe oder Betriebsteile, in
 
@@ -520,7 +543,7 @@ und andere Oxydationsmittel.
 
 Art. 20
 
-b. Bauweise21
+b. Bauweise28
 
 1 Gebäude oder Räume sind in der Regel in feuerwiderstandsfähiger Bauweise zu
 
@@ -529,6 +552,13 @@ nichtbrennbaren Baustoffen ausgeführt werden, wenn die Sicherheit der Arbeitneh
 2 Die Behörde kann, je nach Art und Menge der besonders brandgefährlichen Stoffe
 
 und der Arbeitsverfahren, zum Schutz der Arbeitnehmer vorschreiben, dass:
+
+26
+27
+28
+
+8
+
 a.
 
 Gebäude oder Räume in Brandabschnitte unterteilt oder freistehende oder
@@ -537,6 +567,17 @@ eingeschossige Gebäude erstellt werden;
 b.
 
 genügende Sicherheitsabstände eingehalten werden;
+
+Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+
+Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
+
+822.114
 
 c.
 
@@ -552,28 +593,10 @@ Gefährdung entsprechende Länge nicht überschreiten.
 3 Herstellung,
 
 Verarbeitung, Handhabung und Lagerung von besonders brandgefährlichen Stoffen in Räumen unter dem Erdboden können ausnahmsweise zugelassen werden, wenn die Sicherheit gewährleistet bleibt.
-
-19
-20
-21
-
-8
-
-Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-
-Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
-
 Art. 21
 
-822.114
-
 c. Höchstzahl der Arbeitnehmer, Betriebseinrichtungen,
-Stoffmengen22
+Stoffmengen29
 
 Die Behörde legt je nach Art und Menge der besonders brandgefährlichen Stoffe und
 der Arbeitsverfahren zum Schutz der Arbeitnehmer für bestimmte Bereiche fest:
@@ -594,11 +617,11 @@ d.
 
 die zu treffenden organisatorischen Massnahmen.
 
-...23
+...30
 Art. 22
 
 Betriebe mit Explosionsgefahr
-a. Geltungsbereich24
+a. Geltungsbereich31
 
 Die Bestimmungen dieses Abschnitts gelten für Betriebe und Betriebsteile, in denen:
 a.
@@ -616,22 +639,14 @@ Explosivstoffe hergestellt, verarbeitet, gehandhabt oder gelagert werden.
 
 Art. 23
 
-b. Bauweise25
+b. Bauweise32
 
 1 Fabrikationsräume sind nötigenfalls mit leichten Bauelementen in der Weise zu
 
-versehen, dass die Gefährdung von Arbeitnehmern in benachbarten Gebäuden, Räumen und auf Verkehrswegen sowie in der Umgebung im Fall einer Explosion soweit
-möglich vermindert wird.
-2 Zwischen Gebäuden und zum Schutz von Verkehrswegen sowie der Umgebung
-
-sind nötigenfalls Schutzwälle oder Schutzmauern zu erstellen oder andere geeignete
-Massnahmen zu treffen.
-3 Bodenbeläge sind so auszuführen, dass sich keine Funken bilden können.
-
-22
-23
-24
-25
+versehen, dass die Gefährdung von Arbeitnehmern in benachbarten Gebäuden, Räu29
+30
+31
+32
 
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
@@ -644,12 +659,21 @@ Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 9
 
 822.114
-Art. 24
 
 Arbeitnehmerschutz
 
+men und auf Verkehrswegen sowie in der Umgebung im Fall einer Explosion soweit
+möglich vermindert wird.
+2 Zwischen Gebäuden und zum Schutz von Verkehrswegen sowie der Umgebung
+
+sind nötigenfalls Schutzwälle oder Schutzmauern zu erstellen oder andere geeignete
+Massnahmen zu treffen.
+3 Bodenbeläge sind so auszuführen, dass sich keine Funken bilden können.
+
+Art. 24
+
 c. Höchstzahl der Arbeitnehmer, Betriebseinrichtungen,
-Stoffmengen26
+Stoffmengen33
 
 Die Behörde legt je nach Art und Menge der explosionsfähigen Stoffe und der
 Arbeitsverfahren zum Schutz der Arbeitnehmer für bestimmte Bereiche fest:
@@ -672,7 +696,7 @@ die zu treffenden organisatorischen Massnahmen.
 
 Art. 25
 
-d. Zusätzliche Vorschriften für Betriebe mit Explosivstoffen27
+d. Zusätzliche Vorschriften für Betriebe mit Explosivstoffen34
 
 1 Betriebe oder Betriebsteile zur Herstellung, Verarbeitung, Handhabung und Lage-
 
@@ -695,28 +719,12 @@ beschaffen sein, dass die Räume beim Betreten nicht verunreinigt werden.
 
 gen ist durch gut sichtbare Anschriften Unbefugten der Zutritt zu verbieten.
 
-6. Abschnitt: Richtlinien und Ausnahmebewilligungen28
-Art. 26
-
-Richtlinien
-
-1 Das Staatssekretariat für Wirtschaft (Bundesamt) kann Richtlinien über die in die-
-
-ser Verordnung umschriebenen Anforderungen an den Bau und die Einrichtung von
-Betrieben im Rahmen der Plangenehmigung aufstellen.29
-
-26
-27
-28
-29
+33
+34
 
 10
 
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
 Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1636).
@@ -725,6 +733,15 @@ Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
 
 822.114
 
+6. Abschnitt: Richtlinien und Ausnahmebewilligungen35
+Art. 26
+
+Richtlinien
+
+1 Das Staatssekretariat für Wirtschaft (Bundesamt) kann Richtlinien über die in die-
+
+ser Verordnung umschriebenen Anforderungen an den Bau und die Einrichtung von
+Betrieben im Rahmen der Plangenehmigung aufstellen.36
 2 Vor Erlass der Richtlinien sind die Eidgenössische Arbeitskommission, die kanto-
 
 nalen Behörden, die Eidgenössische Koordinationskommission für Arbeitssicherheit,
@@ -749,7 +766,7 @@ eine andere, ebenso wirksame Massnahme vorgesehen wird; oder
 b.
 
 die Durchführung der Vorschrift zu einer unverhältnismässigen Härte führen
-würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.30
+würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.37
 
 2 Bevor der Arbeitgeber den Antrag stellt, muss er allenfalls betroffenen Arbeitneh-
 
@@ -758,9 +775,29 @@ der Behörde das Ergebnis dieser Anhörung mitteilen.
 3 Vor der Bewilligung von Ausnahmen holt die kantonale Behörde die Stellung-
 
 nahme des Bundesamtes ein. Dieses holt erforderlichenfalls die Stellungnahme der
-SUVA ein.31
+SUVA ein.38
 
-3. Kapitel:32 Industrielle Betriebe33
+35
+36
+37
+38
+
+Eingefügt durch Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+
+11
+
+822.114
+
+Arbeitnehmerschutz
+
+3. Kapitel:39 Industrielle Betriebe40
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 28
 
@@ -775,26 +812,7 @@ Abwasserreinigung.
 für die Erzeugung, Umwandlung oder Übertragung von Energie sind
 namentlich Gaswerke, Elektrizitätswerke, mit Einschluss der Unterwerke, der
 Umformer- und Transformatorenstationen, Atomanlagen sowie Pump- und Speicherwerke von Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brennund Treibstoffe.
-
-30
-31
-32
-33
-
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Ursprünglich vor Art. 6.
-
-11
-
-822.114
 Art. 29
-
-Arbeitnehmerschutz
 
 Mindestzahl der Arbeitnehmer
 
@@ -835,6 +853,20 @@ Betriebe mit besonderen Gefahren
 
 Betriebe, die mit besonderen Gefahren für Leben oder Gesundheit der Arbeitnehmer
 verbunden sind (Art. 5 Abs. 2 Bst. c des Gesetzes), sind insbesondere:
+
+39
+40
+
+12
+
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Ursprünglich vor Art. 6.
+
+Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
+
+822.114
+
 a.
 
 Betriebe, in denen explosionsgefährliche, besonders brandgefährliche oder
@@ -854,20 +886,8 @@ Antrag auf Unterstellung
 1 Die kantonale Behörde ermittelt jeden Betrieb oder Betriebsteil, der die Vorausset-
 
 zungen eines industriellen Betriebes erfüllt, und beantragt dem Bundesamt schriftlich
-und begründet die Unterstellung unter die Sondervorschriften für industrielle Betriebe.34
+und begründet die Unterstellung unter die Sondervorschriften für industrielle Betriebe.41
 2 Der Antrag auf Unterstellung kann auch von der SUVA gestellt werden.
-
-34
-
-12
-
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
-
-822.114
-
 3 Der Arbeitgeber hat der Behörde in einem Fragebogen Auskunft über die für die
 
 Unterstellung massgebenden Tatsachen zu geben; er kann sich dabei zur Frage der
@@ -876,7 +896,7 @@ Art. 33
 
 Unterstellungsverfügung
 
-1 ...35
+1 ...42
 2 Die Unterstellung bleibt in Kraft, bis sie rechtskräftig aufgehoben ist. Geht ein
 
 industrieller Betrieb auf einen anderen Arbeitgeber über, so dauert die Unterstellung
@@ -900,10 +920,24 @@ Eröffnung der Verfügung
 1 Die Verfügung über die Unterstellung eines Betriebes oder Betriebsteiles unter die
 
 Sondervorschriften für industrielle Betriebe oder über die Aufhebung der Unterstellung wird dem Arbeitgeber vom Bundesamt schriftlich und begründet eröffnet.
+
+41
+42
+
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Aufgehoben durch Ziff. II 1 der V vom 24. April 2002 (AS 2002 1347).
+
+13
+
+822.114
+
+Arbeitnehmerschutz
+
 2 Doppel der Verfügung werden der kantonalen Behörde und der SUVA übermit-
 
-telt.36
-Art. 3637
+telt.43
+Art. 3644
 
 Mitteilungen von Änderungen
 
@@ -915,23 +949,7 @@ kann.
 
 geber und gibt diese der kantonalen Behörde sowie der SUVA bekannt.
 
-35
-36
-37
-
-Aufgehoben durch Ziff. II 1 der V vom 24. April 2002 (AS 2002 1347).
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-13
-
-822.114
-
-Arbeitnehmerschutz
-
-4. Kapitel:38 Plangenehmigung und Betriebsbewilligung39
+4. Kapitel:45 Plangenehmigung und Betriebsbewilligung46
 1. Abschnitt: Plangenehmigungsverfahren
 Art. 37
 
@@ -947,12 +965,20 @@ Bundesverfahren) ist das Gesuch bei der zuständigen Bundesbehörde (Leitbehörd
 einzureichen.
 3 Bei Anlagen und Bauten des Bundes, die nicht im koordinierten Bundesverfahren
 
-genehmigt werden, ist das Gesuch um Plangenehmigung beim Bundesamt einzureichen.40
+genehmigt werden, ist das Gesuch um Plangenehmigung beim Bundesamt einzureichen.47
 Art. 38
 
 Pläne
 
 1 Folgende Pläne sind im Doppel einzureichen:
+
+43
+44
+45
+46
+47
+
+14
 
 a.
 
@@ -967,6 +993,19 @@ Garderoben und Toiletten, sowie die Lage der Ausgänge, Treppen und Notausgänge
 c.
 
 die Fassadenpläne mit Angabe der Fensterkonstruktionen;
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
+(AS 2000 1636).
+Ursprünglich vor Art. 17.
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+
+Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
+
+822.114
 
 d.
 
@@ -983,13 +1022,6 @@ Massstab 1:50, 1:100 oder 1:200 vorzulegen.
 3 Aus den Plänen müssen insbesondere ersichtlich sein die Lage der Arbeitsplätze,
 
 der Maschinen und der nachstehend genannten technischen Einrichtungen:
-
-38
-39
-40
-
-14
-
 a.
 
 Dampfkessel, Dampfgefässe und Druckbehälter;
@@ -1001,17 +1033,8 @@ Heizungs-, Öltank-, Lüftungsanlagen, Feuerungsanlagen für technische Zwecke s
 c.
 
 mechanische Transportanlagen;
-Fassung gemäss Ziff. I der V vom 10. Mai 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1636).
-Ursprünglich vor Art. 17.
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
 
 d.
-
-822.114
 
 Anlagen zur Verarbeitung und Lagerung von besonders brandgefährlichen,
 explosionsgefährlichen und gesundheitsschädlichen Stoffen;
@@ -1076,6 +1099,12 @@ h.
 
 die Verpackungs- und Transportweise besonders brandgefährlicher, explosionsgefährlicher oder gesundheitsschädlicher Stoffe.
 
+15
+
+822.114
+
+Arbeitnehmerschutz
+
 2 Können in der Planbeschreibung die nach Absatz 1 erforderlichen Angaben noch
 
 nicht oder nicht vollständig gemacht werden, so sind sie nachträglich, spätestens vor
@@ -1094,23 +1123,17 @@ während mindestens zehn Jahren aufzubewahren.
 
 kantonale Behörde und die Bundesbehörden bedienen einander mit einem
 Doppel ihrer Plangenehmigungen; ebenso erhält die SUVA ein Doppel der Plangenehmigung.
-
-15
-
-822.114
 Art. 41
-
-Arbeitnehmerschutz
 
 Plangenehmigung im koordinierten Bundesverfahren
 
 1 Das Bundesamt ist die Fachbehörde im koordinierten Bundesverfahren nach den
 
 Artikeln 62a–62c des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 199741 (RVOG) für die Beurteilung, ob eine Plangenehmigung nach Artikel 7 oder 8 des Gesetzes erforderlich ist.42
+21. März 199748 (RVOG) für die Beurteilung, ob eine Plangenehmigung nach Artikel 7 oder 8 des Gesetzes erforderlich ist.49
 2 Die
 
-Leitbehörde hat das Bundesamt in jedem ordentlichen Plangenehmigungsverfahren nach Artikel 62a RVOG zu konsultieren; darüber hinaus ist es zur Mitwirkung beizuziehen, wenn:43
+Leitbehörde hat das Bundesamt in jedem ordentlichen Plangenehmigungsverfahren nach Artikel 62a RVOG zu konsultieren; darüber hinaus ist es zur Mitwirkung beizuziehen, wenn:50
 a.
 
 im koordinierten Bundesverfahren Bauten und Anlagen nach Artikel 7 oder
@@ -1129,10 +1152,28 @@ errichteten Bauten und Anlagen Arbeitnehmer beschäftigt werden.
 3 Das Bundesamt nimmt als Fachbehörde zuhanden der Leitbehörde Stellung zum
 
 eingereichten Plangenehmigungsgesuch und ist für Planbesprechungen beizuziehen,
-soweit es um Fragen des Arbeitnehmerschutzes geht.44
+soweit es um Fragen des Arbeitnehmerschutzes geht.51
 4 Für die Plangenehmigung im koordinierten Bundesverfahren sind die übrigen Vor-
 
 schriften des Gesetzes und dieser Verordnung über die Plangenehmigung anwendbar.
+48
+49
+50
+51
+
+16
+
+SR 172.010
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+
+Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
+
+822.114
 
 2. Abschnitt: Betriebsbewilligungsverfahren
 Art. 42
@@ -1149,26 +1190,6 @@ Betriebsbewilligung
 
 dern ausreichende Gründe eine vorzeitige Aufnahme der betrieblichen Tätigkeit, so
 kann die zuständige Behörde eine provisorische Betriebsbewilligung erteilen, wenn
-
-41
-42
-43
-44
-
-16
-
-SR 172.010
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung
-
-822.114
-
 die notwendigen Massnahmen zum Schutz von Leben und Gesundheit der Arbeitnehmer getroffen worden sind.
 2 Ergibt die Prüfung des Gesuches, dass Mängel im Bau oder in der Einrichtung des
 
@@ -1188,7 +1209,7 @@ Betriebsbewilligung im koordinierten Bundesverfahren
 1 Das Verfahren richtet sich nach Artikel 41, soweit dieser Artikel nichts anderes
 
 vorsieht.
-2 Das Bundesamt ist in jedem Fall durch die Leitbehörde beizuziehen:45
+2 Das Bundesamt ist in jedem Fall durch die Leitbehörde beizuziehen:52
 
 a.
 
@@ -1201,7 +1222,21 @@ bei der Abnahme des Betriebes oder der Anlage.
 3 Ergeben sich Mängel bei der Abnahme, dann verfährt die Leitbehörde nach Arti-
 
 kel 43 Absatz 2. Für die Erteilung der notwendigen Auflagen in der Betriebsbewilligung zum Schutz von Leben und Gesundheit der Arbeitnehmer konsultiert sie das
-Bundesamt.46
+Bundesamt.53
+
+52
+53
+
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
+
+17
+
+822.114
+
+Arbeitnehmerschutz
 
 3. Abschnitt: Besondere Bestimmungen
 Art. 45
@@ -1220,20 +1255,6 @@ Nachträglich festgestellte Missstände
 
 den Vorschriften des Bundes nicht entspricht, so haben die Vollzugs- und Aufsichtsorgane den Arbeitgeber darauf aufmerksam zu machen und ihn aufzufordern,
 innert einer bestimmten Frist den vorschriftsgemässen Zustand herzustellen.
-45
-46
-
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-Fassung gemäss Ziff. II 1 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1347).
-
-17
-
-822.114
-
-Arbeitnehmerschutz
-
 2 Kommt der Arbeitgeber dieser Aufforderung nicht nach, so ist nach den Arti-
 
 keln 51 und 52 des Gesetzes zu verfahren.
@@ -1241,7 +1262,7 @@ keln 51 und 52 des Gesetzes zu verfahren.
 
 von Unfällen und Berufskrankheiten betrifft.
 
-5. Kapitel:47 Schlussbestimmungen48
+5. Kapitel:54 Schlussbestimmungen55
 Art. 47
 
 Übergangsbestimmung
@@ -1265,8 +1286,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
 
-47
-48
+54
+55
 
 18
 
