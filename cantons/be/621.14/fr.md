@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.14"
 title: "Verordnung über die Besondere Rechnung der Universität"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/110986/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/110991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20685"
 format: "pdf"
 ---
@@ -36,26 +36,55 @@ Art. 3
 Droit applicable
 Le compte spécial de l’Université est régi par la législation cantonale sur les finances et les prestations,
 sauf dispositions particulières de la législation sur l’Université.
-Art. 4
-Excédents et pertes
-1 Dans la comptabilité financière, l’excédent ou la perte à reporter sur l’exercice suivant est égal à la
+Art. 4 [Teneur du 3. 9. 2008]
+Bénéfice et perte
+1. Principe [Teneur du 3. 9. 2008]
+1 L’exercice présente un bénéfice lorsque le budget n’est pas épuisé; il présente une perte lorsque le
 
-différence entre le solde du compte de fonctionnement de l’unité administrative comptable «Université» tel
-qu’il apparaît dans le budget approuvé et le solde du compte de fonctionnement tel qu’il apparaît dans le
-compte annuel.
-2 Dans la comptabilité analytique d’exploitation, l’excédent ou la perte à reporter sur l’exercice suivant est
+budget est dépassé. Le bénéfice ou la perte sont reportés sur l’exercice suivant en étant inscrits au bilan
+du compte «Réserves des domaines de l’enveloppe budgétaire».
+2 Dans la comptabilité financière, le bénéfice ou la perte à reporter sur l’exercice suivant correspondent à
 
-égal à la différence entre le solde du niveau de marge contributive IX du groupe de produits «Université»
-tel qu’il apparaît dans le budget approuvé et le solde du niveau de marge contributive IX du groupe de
-produits «Université» tel qu’il apparaît dans le compte annuel.
-3 Les excédents servent à couvrir les pertes.
-4 Les pertes doivent être compensées dans un délai de quatre ans. L’article 12, alinéa 3 est réservé.
+la différence entre le solde du compte de fonctionnement tel qu’il apparaît dans le budget approuvé et le
+solde du compte de fonctionnement tel qu’il apparaît dans les comptes annuels.
+3 Dans la comptabilité analytique d’exploitation, le bénéfice ou la perte à reporter sur l’exercice suivant
 
-[Teneur du 3. 5. 2006]
-5 Les excédents peuvent être reportés pendant quatre ans. Au terme de cette période, ils sont périmés.
-6 Le report de l’excédent ou de la perte est présenté dans le budget et dans le compte annuel sous la
+correspondent à la différence, compte tenu d’éventuelles modifications prévues dans le compte «Réserves
+des domaines de l’enveloppe budgétaire», entre le solde du niveau de marge contributive IX du compte
+spécial de l’Université tel qu’il apparaît dans le budget approuvé et le solde du niveau de marge
+contributive IX du compte spécial de l’Université tel qu’il apparaît dans les comptes annuels.
+4 Les prélèvements sur les bénéfices prévus dans le cadre de la planification financière ne doivent au total
 
-forme d’un tableau distinct ajouté au commentaire du groupe de produits. [Introduit le 3. 5. 2006]
+pas dépasser le montant du compte «Réserves des domaines de l’enveloppe budgétaire» et l’utilisation
+des fonds ne doit pas occasionner des coûts supplémentaires au canton.
+5 Les crédits supplémentaires approuvés suite à un élargissement du mandat de prestations sont ajoutés
+
+au bénéfice ou à la perte inscrits au bilan.
+6 Le report du bénéfice ou de la perte est présenté dans les comptes annuels au niveau de marge
+
+contributive X. Le calcul est établi dans un tableau distinct accompagnant le commentaire relatif au compte
+spécial de l’Université.
+Art. 4a [Introduit le 3. 9. 2008]
+
+2. Calcul définitif
+1 La Direction de l’instruction publique détermine au plus tard avant la fin mai de l’année suivante le
+
+bénéfice ou la perte définitifs à reporter en tenant compte
+a
+
+du taux de réalisation des indicateurs de prestations définis dans le mandat de prestations et
+
+b
+
+des résultats de la vérification des comptes.
+
+2 Si la réalisation des indicateurs définis dans le mandat de prestations est insuffisante dans des
+
+domaines essentiels, le bénéfice ou la perte inscrits au bilan sont corrigés.
+3 Le Conseil-exécutif statue, sur proposition de la Direction de l’instruction publique, sur le montant
+
+définitif du bénéfice ou de la perte à reporter et sur les écritures de correction devant éventuellement être
+passées. Celles-ci sont présentées dans l’exercice suivant dans le cadre du rapport de gestion.
 Art. 5
 Système d’informations financières de l’Université (FIS UNI)
 1 La direction de l’Université élabore et gère son propre système d'informations financières (FIS UNI). Elle
@@ -101,6 +130,7 @@ Elles sont classifiées selon le schéma de calcul joint en annexe.
 
 solde du niveau de marge contributive IX du groupe de produits «Université».
 Art. 10
+
 Compétences en matière d’autorisation de dépenses
 1 La direction de l’Université autorise les dépenses nécessaires à l’exploitation de l’Université comme suit:
 
@@ -133,40 +163,16 @@ Recouvrement, exécution des paiements, gestion du patrimoine et conditions gén
 1 La direction de l’Université règle le recouvrement, l’exécution des paiements et la gestion du patrimoine
 
 des contributions octroyées par des tiers à l’Université.
-
 2 La direction de l’Université édicte des conditions générales régissant les relations commerciales de
 
 l’Université et de ses unités administratives avec des tiers.
-Art. 12 [Teneur du 3. 5. 2006]
-Crédits supplémentaires
-1 Les dispositions de la législation sur le pilotage des finan¬ces et des prestations s’appliquent en principe
-
-aux demandes de crédits supplémentaires et à leur justification.
-2 Les crédits supplémentaires ne sont en principe pas pris en considération dans les montants
-
-d’excédents ou de pertes reportés selon l’article 4, alinéas 4 et 5.
-3 Dans les cas exceptionnels indiqués ci-après, les éventuelles pertes ne doivent pas être compensées
-
-jusqu’à concurrence du montant des crédits supplémentaires autorisés:
-a
-
-non-paiement de subsides octroyés par la Confédération à l’Université pour un montant supérieur
-à cinq pour cent du montant budgété;
-
-b
-
-non-paiement de subsides octroyés par d’autres cantons à l’Université pour un montant supérieur
-à cinq pour cent du montant budgété;
-
-c
-
-prescription de mesures élargissant le mandat de prestations en dehors du cadre prévu par la
-convention de prestations liant le canton et l’Université.
-
-Art. 13
+Art. 12
+... [Abrogé le 3. 9. 2008]
+Art. 13 [Teneur du 3. 9. 2008]
 Présentation des comptes et compte rendu
 La présentation des comptes et le compte rendu de l’Université sont établis conformément aux consignes
-en matière de processus de la Direction des finances.
+en matière de controlling de la Direction de l’instruction publique et aux consignes en matière de
+processus de la Direction des finances.
 Art. 14
 Modification d’un acte législatif
 L’ordonnance du 27 mai 1998 sur l’Université (OUni) [RSB 436.111.1] est modifiée comme suit:
@@ -178,12 +184,28 @@ Berne, le 15 octobre 2003
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
-Annexe
+Annexe [Teneur du 3. 9. 2008]
 
+Dans la MC IX (= enveloppe budgétaire), les contributions de tiers sont neutralisées.
+Subventions cantonales (valeurs-cadre)
+Rentrées financières
+Coûts
+Rentrées fiscales et amendes
+
+JUSTIFICATION STATISTIQUE
+Subventions redistribuées et à redistribuer
+Coûts
+Rentrées financières
+Investissements directement imputables
+Dépenses
+Recettes
+Solde
 Appendice
 15.10.2003 O
 ROB 04–37; en vigueur dès le 1. 1. 2005
-Modification
+Modifications
 3.5.2006 O
-ROB 06–61 (art. 12); Ordonnance sur le compte spécial de la Haute école pédagogique germanophone;
-en vigueur dès le 1. 1. 2006
+ROB 06–61 (art. 12); O sur le compte spécial de la Haute école pédagogique germanophone; en vigueur
+dès le 1. 1. 2006
+3.9.2008 O
+ROB 08–99; en vigueur dès le 1. 12. 2008

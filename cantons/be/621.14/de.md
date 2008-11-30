@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.14"
 title: "Verordnung über die Besondere Rechnung der Universität"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/110986/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/110991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20685"
 format: "pdf"
 ---
@@ -37,28 +37,55 @@ Anwendbares Recht
 Soweit die Gesetzgebung über die Universität keine anderslautenden Bestimmungen enthält, sind für die
 Besondere Rechnung der Universität die Bestimmungen der kantonalen Gesetzgebung über die Finanzen
 und Leistungen anwendbar.
-Art. 4
-Gewinn und Verlust [Fassung vom 3. 5. 2006]
-1 In der Finanzbuchhaltung bestimmt sich der auf das folgende Rechnungsjahr übertragbare Gewinn oder
+Art. 4 [Fassung vom 3. 9. 2008]
+Gewinn und Verlust
+1. Grundsatz
+1 Als Gewinn oder Verlust eines Rechnungsjahres gilt die Unterschreitung beziehungsweise
 
-Verlust durch die Differenz zwischen dem Saldo der Laufenden Rechnung der rechnungsführenden
-Organisationseinheit Universität gemäss dem genehmigten Voranschlag und dem Saldo der Laufenden
-Rechnung gemäss Jahresrechnung.
-2 In der Betriebsbuchhaltung bestimmt sich der auf das folgende Jahr übertragbare Gewinn oder Verlust
+Überschreitung des Voranschlags. Dieser wird auf das folgende Rechnungsjahr übertragen, indem er im
+Konto «Rücklagen Globalbudgetbereiche» bilanziert wird.
+2 In der Finanzbuchhaltung bestimmt sich der auf das folgende Rechnungsjahr übertragbare Gewinn oder
 
-durch die Differenz zwischen dem Saldo der Deckungsbeitragsstufe IX der Produktgruppe Universität
-gemäss dem genehmigten Voranschlag und dem Saldo der Deckungsbeitragsstufe IX der Produktgruppe
-Universität gemäss Jahresrechnung.
-3 Gewinne werden zur Deckung von Verlusten verwendet.
-4 Verluste sind innerhalb von vier Jahren abzutragen. Vorbehalten bleibt Artikel 12 Absatz 3. [Fassung
+Verlust durch die Differenz zwischen dem Saldo der Laufenden Rechnung gemäss dem genehmigten
+Voranschlag und dem Saldo der Laufenden Rechnung gemäss Jahresrechnung.
+3 In der Betriebsbuchhaltung bestimmt sich der auf das folgende Jahr übertragbare Gewinn oder Verlust
 
-vom 3. 5. 2006]
-5 Gewinne können bis zu vier Jahren vorgetragen werden. Anschliessend verfallen sie.
-6 Die Darstellung des Gewinn- bzw. Verlustvortrags erfolgt im Voranschlag bzw. in der Jahresrechnung in
+durch die Differenz zwischen dem Saldo der Deckungsbeitragsstufe IX unter Anrechnung allfälliger
+geplanter Veränderungen im Konto «Rücklagen Globalbudgetbereiche » der Besonderen Rechnung der
+Universität gemäss dem genehmigten Voranschlag und dem Saldo der Deckungsbeitragsstufe IX der
+Besonderen Rechnung der Universität gemäss Jahresrechnung.
+4 Die im Rahmen der Finanzplanung vorgesehenen Gewinnentnahmen dürfen die im Konto «Rücklagen
 
-Form einer separaten Tabelle, die dem Kommentar zur Produktgruppe angefügt wird. [Eingefügt am 3. 5.
-2006]
+Globalbudgetbereiche» vorhandenen Mittel insgesamt nicht übersteigen und die Verwendung der Mittel
+darf nicht zu Folgekosten führen, welche den Kanton zusätzlich belasten.
+5 Die aufgrund einer Erweiterung des Leistungsauftrags bewilligten Nachkredite werden zum bilanzierten
 
+Gewinn oder Verlust addiert.
+6 Die Darstellung des Gewinn- bzw. Verlustvortrags erfolgt in der Jahresrechnung auf der
+
+Deckungsbeitragsstufe X. Die Herleitung wird in Form einer separaten Aufstellung im Kommentar zur
+Besonderen Rechnung der Universität ausgewiesen.
+
+Art. 4a [Eingefügt am 3. 9. 2008]
+2. Definitive Ermittlung
+1 Die Erziehungsdirektion ermittelt bis spätestens Ende Mai des Folgejahres den definitiv zu
+
+übertragenden Gewinn oder Verlust unter Berücksichtigung
+a
+
+des Erfüllungsgrads der im Leistungsauftrag festgelegten Leistungsindikatoren und
+
+b
+
+des Ergebnisses der Rechnungsprüfung.
+
+2 Wird der Leistungsauftrag in wesentlichen Bereichen nicht genügend erfüllt, erfolgt eine Korrektur des
+
+bilanzierten Gewinns oder Verlusts.
+3 Der Regierungsrat entscheidet auf Antrag der Erziehungsdirektion über den definitiv zu übertragenden
+
+Gewinn oder Verlust und die sich allenfalls ergebenden Korrekturbuchungen. Diese werden im
+nachfolgenden Rechnungsjahr im Rahmen des Geschäftsberichts ausgewiesen.
 Art. 5
 Finanzinformationssystem der Universität (FIS UNI)
 1 Die Universitätsleitung erstellt, unterhält und koordiniert ihr Finanzinformationssystem (FIS UNI). Sie
@@ -103,6 +130,7 @@ im Anhang dieser Verordnung zu gliedern.
 gemäss Artikel 55 Absatz 1 Buchstabe b FLG relevant.
 Art. 10
 Ausgabenbefugnisse
+
 1 Die Universitätsleitung bewilligt Ausgaben für den Betrieb der Universität wie folgt: [Absatz 1 Fassung
 
 vom 3. 5. 2006]
@@ -137,34 +165,12 @@ Universität.
 2 Die Universitätsleitung erlässt Allgemeine Geschäftsbedingungen für den Geschäftsverkehr der
 
 Universität und ihrer betrieblichen Einheiten mit Dritten.
-Art. 12 [Fassung vom 3. 5. 2006]
-Nachkredite
-1 Für das Einholen und Ausweisen von Nachkrediten gelten grundsätzlich die Bestimmungen der
-
-kantonalen Gesetzgebung über die Finanzen und Leistungen.
-2 Nachkredite werden grundsätzlich nicht berücksichtigt bei der Gewinn- bzw. Verlustübertragung gemäss
-
-Artikel 4 Absätze 4 und 5.
-3 In den folgenden ausserordentlichen Fällen müssen allfällige Verluste im Umfang der bewilligten
-
-Nachkredite nicht abgetragen werden:
-a
-
-Ausfall der budgetierten Beiträge des Bundes an die Universität von über fünf Prozent.
-
-b
-
-Ausfall der budgetierten Beiträge der anderen Kantone an die Universität von über fünf Prozent.
-
-c
-
-Verordnete Erweiterungen des Leistungsauftrages ausserhalb der Leistungsvereinbarung
-zwischen Kanton und Universität.
-
-Art. 13
+Art. 12
+... [Aufgehoben am 3. 9. 2008]
+Art. 13 [Fassung vom 3. 9. 2008]
 Rechnungslegung und Berichterstattung
-Die Rechnungslegung und Berichterstattung der Universität erfolgt auf Basis der Prozessvorgaben der
-Finanzdirektion.
+Die Rechnungslegung und Berichterstattung der Universität erfolgt nach den Controllingvorgaben der
+Erziehungsdirektion und den Prozessvorgaben der Finanzdirektion.
 Art. 14
 Änderung bestehender Erlasse
 Die Verordnung vom 27. Mai 1998 über die Universität (UniV) [BSG 436.111.1] wird wie folgt geändert:
@@ -176,12 +182,28 @@ Bern, 15. Oktober 2003
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Anhang 1
+Anhang 1 [Fassung vom 3. 9. 2008]
 
+Im DB IX (= Globalbudget) sind die Drittmittel neutralisiert.
+Staatsbeiträge (Rahmenwerte)
+Erlöse
+Kosten
+
+Fiskalische Erlöse und Bussen
+STATISTISCHER NACHWEIS
+Durchlaufende Beiträge
+Kosten
+Erlöse
+Direkt zuteilbare Investitionen
+Ausgaben
+Einnahmen
+Saldo
 Anhang 2
 15.10.2003 V
 BAG 04–37, in Kraft am 1. 1. 2005
-Änderung
+Änderungen
 3.5.2006 V
 über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule; BAG 06–61 (Art. 12),
 in Kraft am 1. 1. 2006
+3.9.2008 V
+BAG 08–99, in Kraft am 1. 12. 2008
