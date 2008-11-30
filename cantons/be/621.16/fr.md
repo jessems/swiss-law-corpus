@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.16"
 title: "Verordnung über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/131939/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/131940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23488"
 format: "pdf"
 ---
@@ -32,24 +32,57 @@ Art. 2
 Objet du compte spécial
 Le compte spécial de la Haute école pédagogique comprend une comptabilité financière, une comptabilité
 des immobilisations, une comptabilité analytique d’exploitation et un calcul des prestations.
-Art. 3
-Excédents et pertes
-1 Dans la comptabilité financière, l’excédent ou la perte à reporter sur l’exercice suivant est égal à la
+Art. 3 [Teneur du 3. 9. 2008]
+Bénéfice et perte
+1. Principe [Teneur du 3. 9. 2008]
+1 L’exercice présente un bénéfice lorsque le budget n’est pas épuisé; il présente une perte lorsque le
 
-différence entre le solde du compte de fonctionnement de l’unité administrative comptable «Haute école
-pédagogique» tel qu’il apparaît dans le budget approuvé et le solde du compte de fonctionnement tel qu’il
-apparaît dans le compte annuel.
-2 Dans la comptabilité analytique d’exploitation, l’excédent ou la perte à reporter sur l’exercice suivant est
+budget est dépassé. Le bénéfice ou la perte sont reportés sur l’exercice suivant en étant inscrits au bilan
+du compte «Réserves des domaines de l’enveloppe budgétaire».
+2 Dans la comptabilité financière, le bénéfice ou la perte à reporter sur l’exercice suivant correspondent à
 
-égal à la différence entre le solde du niveau de marge contributive III du groupe de produits «Formation du
-corps enseignant» tel qu’il apparaît dans le budget approuvé et le solde du niveau de marge contributive III
-du groupe de produits «Formation du corps enseignant» tel qu’il apparaît dans le compte annuel.
-3 Les excédents servent à couvrir les pertes.
-4 Les pertes doivent être compensées dans un délai de quatre ans. L’article 10, alinéa 3 est réservé.
-5 Les excédents peuvent être reportés pendant quatre ans. Au terme de cette période, ils sont périmés.
-6 Le report de l’excédent ou de la perte est présenté dans le budget et dans le compte annuel sous la
+la différence entre le solde du compte de fonctionnement tel qu’il apparaît dans le budget approuvé et le
+solde du compte de fonctionnement tel qu’il apparaît dans les comptes annuels.
+3 Dans la comptabilité analytique d’exploitation, le bénéfice ou la perte à reporter sur l’exercice suivant
 
-forme d’un tableau distinct ajouté au commentaire du groupe de produits.
+correspondent à la différence, compte tenu d’éventuelles modifications prévues dans le compte «Réserves
+des domaines de l’enveloppe budgétaire», entre le solde du niveau de marge contributive III du compte
+spécial de la Haute école pédagogique germanophone tel qu’il apparaît dans le budget approuvé et le
+solde du niveau de marge contributive III du compte spécial de la Haute école pédagogique
+germanophone tel qu’il apparaît dans les comptes annuels.
+4 Les prélèvements sur les bénéfices prévus dans le cadre de la planification financière ne doivent au total
+
+pas dépasser le montant du compte «Réserves des domaines de l’enveloppe budgétaire» et l’affectation
+des fonds ne doit pas occasionner des coûts supplémentaires au canton.
+5 Les crédits supplémentaires approuvés suite à un élargissement du mandat de prestations sont ajoutés
+
+au bénéfice ou à la perte inscrits au bilan.
+6 Le report du bénéfice ou de la perte est présenté dans les comptes annuels au niveau de marge
+
+contributive IV. Le calcul est établi dans un tableau distinct accompagnant le commentaire relatif au
+compte spécial de la Haute école pédagogique germanophone.
+Art. 3a [Introduit le 3. 9. 2008]
+2. Calcul définitif
+1 La Direction de l’instruction publique détermine au plus tard avant la fin mai de l’année suivante le
+
+bénéfice ou la perte définitifs à reporter en tenant compte
+a
+
+du taux de réalisation des indicateurs de prestations définis dans les objectifs et les directives et
+dans la convention de prestations et
+
+b
+
+des résultats de la vérification des comptes.
+
+2 Si la réalisation des indicateurs définis dans les objectifs et les directives et dans la convention de
+
+prestations est insuffisante dans des domaines essentiels, le bénéfice ou la perte inscrits au bilan sont
+corrigés.
+3 Le Conseil-exécutif statue, sur proposition de la Direction de l’instruction publique, sur le montant
+
+définitif du bénéfice ou de la perte à reporter et sur les écritures de correction devant éventuellement être
+passées. Celles-ci sont présentées dans l’exercice suivant dans le cadre du rapport de gestion.
 Art. 4
 Système d’informations financières (FIS)
 La Haute école pédagogique utilise le système d’informations financières (FIS) du canton de Berne.
@@ -58,14 +91,14 @@ Amortissements
 Les investissements financés sur la base de contributions de tiers sont amortis à cent pour cent dans le
 courant de l’année.
 Art. 6
-
 Calcul des marges contributives
 La grandeur de référence déterminante au sens de l’article 55, alinéa 1, lettre b LFP est le solde du
 niveau de marge contributive III du groupe de produits «Formation du corps enseignant».
 Art. 7
 Décompte horaire par prestation
 Le décompte horaire par prestation est établi conformément au manuel sur le calcul des coûts publié par
-l’Office fédéral de la formation professionnelle et de la technologie (OFFT), édition d’avril 2002.
+l’Office fédéral de la formation professionnelle et de la technologie (OFFT), édition de décembre 2006
+[Teneur du 3. 9. 2008] .
 Art. 8
 Compétences en matière d’autorisation de dépenses
 1 Le recteur ou la rectrice autorise les dépenses nécessaires à l’exploitation de la Haute école
@@ -102,36 +135,16 @@ des contributions octroyées par des tiers à la Haute école pédagogique.
 
 Haute école pédagogique et de ses unités administratives avec des tiers.
 Art. 10
-Crédits supplémentaires
-1 Les dispositions de la législation sur le pilotage des finances et des prestations s’appliquent en principe
 
-aux demandes de crédits supplémentaires et à leur justification.
-2 Les crédits supplémentaires ne sont en principe pas pris en considération dans les montants
-
-d’excédents ou de pertes reportés selon l’article 3, alinéas 4 et 5.
-3 Dans les cas exceptionnels indiqués ci-après, les éventuelles pertes ne doivent pas être compensées
-
-jusqu’à concurrence du montant des crédits supplémentaires autorisés:
-a
-
-non-paiement de subsides octroyés par d’autres cantons à la Haute école pédagogique pour un
-montant supérieur à cinq pour cent du montant budgété;
-
-b
-
-prescription de mesures élargissant le mandat de prestations en dehors des objectifs et des
-directives du Conseil-exécutif pour la Haute école pédagogique ou du cadre prévu par la
-convention de prestations liant la Direction de l’instruction publique et la Haute école
-pédagogique.
-
-Art. 11
+... [Abrogé le 3. 9. 2008]
+Art. 11 [Teneur du 3. 9. 2008]
 Présentation des comptes et compte rendu
-La présentation des comptes et le compte rendu de la Haute école pédagogique sont établis
-conformément aux consignes en matière de processus de la Direction des finances.
+La présentation des comptes et le compte rendu de la Haute école pédagogique germanophone sont
+établis conformément aux consignes en matière de controlling de la Direction de l’instruction publique et
+aux consignes en matière de processus de la Direction des finances.
 Art. 12
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
-
 1. Ordonnance du 15 octobre 2003 sur le compte spécial de la Haute école spécialisée bernoise
 [RSB 621.13]:
 2. Ordonnance du 15 octobre 2003 sur le compte spécial de l’Université [RSB 621.14]:
@@ -145,3 +158,6 @@ le chancelier: Nuspliger
 Appendice
 3.5.2006 O
 ROB 06–61; en vigueur dès le 1. 1. 2006
+Modification
+3.9.2008 O
+ROB 08–101; en vigueur dès le 1. 12. 2008
