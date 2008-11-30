@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2008-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20081119/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20081119-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 19. November 2008)
+vom 7. Dezember 1998 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -974,26 +974,23 @@ Ergänzender Text
 
 (Fr.)
 
-[1]
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
 
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
+[1]
 
 Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
-2. Marktordnung Zucht- und Nutztiere und Rindersperma
 50
-
-16
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
 Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
@@ -1012,17 +1009,24 @@ V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007
 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV
 Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der V des EVD vom 22. Sept.
 2008 (AS 2008 4491) und vom 19. Sept. 2008 (AS 2008 4519) und Ziff. I der V des BLW
-vom 23. Okt. 2008, in Kraft seit 1. Nov. 2008 (AS 2008 4891).
+vom 21. Nov. 2008, in Kraft seit 1. Dez. 2008 (AS 2008 5839).
+
+16
 
 916.01
 
 Agrareinfuhrverordnung
 
+2. Marktordnung Zucht- und Nutztiere und Rindersperma
 Tarifnummer
 
 Zollansatz
 je Stück
 [1]
+
+Ergänzender Text
+
+(Fr.)
 
 0102. 1091
 1099
@@ -1033,6 +1037,7 @@ je Stück
 0104. 1010
 2010
 0511. 1090
+[1]
 
 2500.00
 1500.00
@@ -1043,12 +1048,6 @@ je Stück
 5.00
 3.00
 5.00
-
-Ergänzender Text
-
-(Fr.)
-
-[1]
 
 Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
@@ -1105,8 +1104,6 @@ je 100 kg brutto:
 3011
 3019
 3091
-3099
-0202. 1011
 
 94.00
 758.00
@@ -1119,8 +1116,6 @@ je 100 kg brutto:
 109.00
 2212.00
 159.00
-2212.00
-94.00
 
 17
 
@@ -1136,6 +1131,8 @@ brutto
 [1]
 (Fr.)
 
+3099
+0202. 1011
 1019
 1091
 1099
@@ -1187,11 +1184,11 @@ brutto
 1029
 1091
 1099
-2110
-2190
 
 18
 
+2212.00
+94.00
 758.00
 69.00
 758.00
@@ -1243,8 +1240,6 @@ brutto
 919.00
 109.00
 919.00
-110.00
-153.00
 
 Ergänzender Text
 
@@ -1263,6 +1258,8 @@ Ergänzender Text
 
 (Fr.)
 
+2110
+2190
 2210
 2290
 2910
@@ -1314,9 +1311,9 @@ Ergänzender Text
 9941
 9951
 9961
-9971
-9981
 
+110.00
+153.00
 190.00
 919.00
 140.00
@@ -1368,8 +1365,6 @@ Ergänzender Text
 30.00
 30.00
 30.00
-30.00
-30.00
 
 19
 
@@ -1388,6 +1383,8 @@ Ergänzender Text
 
 (Fr.)
 
+9971
+9981
 0504. 0039
 1601. 0011
 0019
@@ -1415,6 +1412,8 @@ Ergänzender Text
 9011
 9019
 
+30.00
+30.00
 0.50
 110.00
 893.00
@@ -2267,17 +2266,17 @@ Tarif-Nr. Zollansatz
 
 12.00
 11.00
+8.00 *
+4.85
+8.00 *
+0.35
+0.70 *
 7.00 *
 4.85
 7.00 *
 0.35
-0.60 *
-6.00 *
-4.85
-6.00 *
-0.35
-0.60 *
-7.00 *
+0.70 *
+8.00 *
 4.85
 5.00
 5.00
@@ -2289,16 +2288,16 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-0.00
+0.50 *
 45.90
 0.00
 0.00
-9.00 *
+9.00
 0.25
 0.95
 28.35
-13.00 *
-19.00 *
+13.00
+19.00
 0.00
 
 Tarif-Nr. Zollansatz
@@ -2341,40 +2340,40 @@ Tarif-Nr. Zollansatz
 1102.9062
 
 11.00
-6.00 *
+7.00 *
+0.80 *
+8.00 *
+4.85
+7.00 *
+1.25
 0.70 *
 7.00 *
 4.85
-6.00 *
-1.25
-0.60 *
-6.00 *
-4.85
-6.00 *
+7.00 *
 0.35
-0.70 *
-8.00 *
+0.80 *
+8.00
 0.00
 0.00
 4.00
 10.00
-13.00 *
-13.00 *
-14.00 *
-8.50 *
-17.00 *
-0.00
+13.00
+13.00
+14.00
+8.50
+17.00
+0.35 *
 43.00
-21.00 *
+21.00
 0.95
 3.35
-0.25 *
+0.25
 0.95
 12.00
-16.00 *
-0.40 *
-17.00 *
-18.00 *
+16.00
+0.40
+17.00
+18.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2416,39 +2415,39 @@ Tarif-Nr. Zollansatz
 1103.1111
 
 0.00
-21.00 *
+21.00
+1.25
+0.80 *
+7.00 *
+4.85
+7.00 *
 1.25
 0.70 *
-6.00 *
+7.00 *
 4.85
-6.00 *
-1.25
-0.60 *
-6.00 *
-4.85
-6.00 *
+7.00 *
 0.35
 0.00
 8.00
 8.00
 10.00
 0.00
-1.30 *
-1.30 *
-1.40 *
-0.50 *
-2.55 *
+1.30
+1.30
+1.40
+0.50
+2.55
 45.90
 0.85
-2.10 *
+2.10
 0.00
 0.00
 0.95
 0.00
 0.35
-1.60 *
-18.00 *
-23.00 *
+1.60
+18.00
+23.00
 4.85
 
 Tarif-Nr. Zollansatz
@@ -2491,18 +2490,18 @@ Tarif-Nr. Zollansatz
 1103.1112
 
 11.00
-21.00 *
-7.00 *
+21.00
+8.00 *
 0.35
-0.60 *
-6.00 *
-4.85
-6.00 *
-1.25
-0.60 *
-6.00 *
+0.70 *
+7.00 *
 4.85
 7.00 *
+1.25
+0.70 *
+7.00 *
+4.85
+8.00 *
 0.00
 0.00
 0.00
@@ -2511,10 +2510,10 @@ Tarif-Nr. Zollansatz
 40.00
 55.00
 51.50
-3.90 *
+3.90
 42.00
-0.00
-5.25 *
+2.00 *
+5.25
 0.95
 3.35
 0.95
@@ -2522,9 +2521,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-15.00 *
-19.00 *
-18.00 *
+15.00
+19.00
+18.00
 
 27
 
@@ -2604,11 +2603,11 @@ Tarif-Nr. Zollansatz
 10.35
 10.35
 10.35
-26.30 *
+26.30
 10.35
-10.00 *
-3.00 *
-5.00 *
+11.00 *
+3.00
+5.00
 0.00
 0.00
 5.00
@@ -2711,19 +2710,19 @@ Tarif-Nr. Zollansatz
 1502.0011
 1504.1091
 
-18.00 *
-20.00 *
+18.00
+20.00
 1.00
-18.00 *
-20.00 *
-18.00 *
-24.00 *
-18.00 *
+18.00
+20.00
+18.00
+24.00
+18.00
 2.00
-23.00 *
-88.55 *
-13.00 *
-11.00 *
+23.00
+88.55
+13.00
+11.00
 0.00
 0.00
 10.35
@@ -2837,12 +2836,12 @@ Tarif-Nr. Zollansatz
 10.35
 37.00
 10.35
-75.30 *
-13.00 *
+75.30
+13.00
 10.00
 16.00
-4.00 *
-6.00 *
+4.00
+6.00
 0.00
 3.00
 5.00
@@ -2945,17 +2944,17 @@ Tarif-Nr. Zollansatz
 1502.0019
 1504.3010
 
-26.00 *
-13.00 *
-20.00 *
-20.00 *
-16.00 *
-25.00 *
-16.00 *
-17.00 *
-25.00 *
-68.70 *
-13.00 *
+26.00
+15.00 *
+20.00
+20.00
+18.00 *
+25.00
+18.00 *
+17.00
+25.00
+68.70
+13.00
 12.00
 0.00
 0.00
@@ -3035,6 +3034,7 @@ Tarif-Nr. Zollansatz
 2309.9041
 3505.1010
 3823.1210
+[1]
 
 0.00
 15.00
@@ -3047,7 +3047,7 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 34.00
-10.00 *
+19.00 *
 15.00
 0.00
 0.00
@@ -3056,7 +3056,7 @@ Tarif-Nr. Zollansatz
 8.00
 0.00
 7.00
-8.00 *
+8.00
 13.00
 12.00
 0.00
@@ -3111,14 +3111,14 @@ Tarif-Nr. Zollansatz
 14.00
 8.00
 8.00
-0.00
+1.00 *
 1.00
-8.00 *
+8.00
 2.00
-7.00 *
-166.60 *
+7.00
+168.65 *
 18.00
-0.00
+2.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -3160,19 +3160,19 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 34.00
-6.00 *
+16.00 *
 0.00
 0.00
 0.00
 23.00
 8.00
 0.00
-0.00
+1.00 *
 0.00
 0.00
 6.00
-0.00
-11.00 *
+3.00 *
+11.05 *
 24.00
 
 Tarif-Nr. Zollansatz
@@ -3207,7 +3207,7 @@ Tarif-Nr. Zollansatz
 0.00
 9.00
 0.00
-4.00 *
+6.00 *
 2.00
 25.00
 15.00
@@ -3221,16 +3221,16 @@ Tarif-Nr. Zollansatz
 0.00
 24.00
 12.00
+2.00 *
 0.00
-0.00
-5.00 *
-7.00 *
+5.00
+9.00 *
 3.00
-11.00 *
-11.00 *
+11.05 *
+11.05 *
 0.00
 
-[1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
+Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
 
 29
 
@@ -5672,7 +5672,8 @@ des BLW vom 14. Juni 2007 (AS 2007 2949), 23. Aug. 2007 (AS 2007 4131), Ziff. II
 der V vom 27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007
 (AS 2007 4971), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V
 vom 14. März 2008 (AS 2008 1797), Ziff. I der V des EVD vom 7. Mai 2008 (AS 2008
-2059) und 14. Nov. 2008, in Kraft seit 19. Nov. 2008 (AS 2008 5267).
+2059), vom 14. Nov. 2008 (AS 2008 5267) und der V vom 12. Nov. 2008, in Kraft seit 1.
+Dez. 2008 (AS 2008 5269).
 
 916.01
 
@@ -6457,21 +6458,34 @@ Zollkontingentes
 09.1
 09.2
 
+Vogeleier in der Schale, davon
 0407. 0010
+Konsumeier
 0407. 0010
-0407. 0010
+Verarbeitungseier für die Nahrungs0407. 0010
+mittelindustrie
+Verarbeitungseier für die Nahrungs0407. 0010
+mittelindustrie für 200868
+Es dürfen ausschliesslich Eier importiert
+werden, die von Haushühnern stammen,
+die nach den Anforderungen gemäss
+Anhang 1 Tabelle 9 der Tierschutzverordnung vom 23. April 200869 gehalten
+werden.
+
+09.2.1
 
 33 735
 16 428
 17 307
+2 000
 
 10
 
-Vogeleier in der Schale, davon
-Konsumeier
-Verarbeitungseier für die
-Nahrungsmittelindustrie
 Eiprodukte getrocknet
+
+0408. 1110
+9110
+3502. 1110
 
 977
 
@@ -6479,9 +6493,6 @@ Eiprodukte getrocknet
 
 Eiprodukte andere
 
-0408. 1110
-9110
-3502. 1110
 0408. 1910
 9910
 3502. 1910
@@ -6518,7 +6529,13 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
+68
+69
+
 56
+
+Gültig ab 1. Dezember 2008
+SR 455.1
 
 916.01
 
@@ -6554,9 +6571,9 @@ Kartoffeln, inklusive Saatkartoffeln
 14.2
 
 Vorübergehende Erhöhung des
-Zollkontingentes für 200868
-Vorübergehende Erhöhung des Zollkontingentes für 200869
-Vorübergehende Erhöhung des Zollkontingentes für 200870
+Zollkontingentes für 200870
+Vorübergehende Erhöhung des Zollkontingentes für 200871
+Vorübergehende Erhöhung des Zollkontingentes für 200872
 Kartoffelprodukte
 
 [1]
@@ -6600,9 +6617,9 @@ Kartoffelprodukte
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
-68
-69
 70
+71
+72
 
 gültig ab 5. Febr. 2008
 gültig ab 7. Mai 2008
@@ -7293,7 +7310,7 @@ Kasein
 
 Agrareinfuhrverordnung
 
-Anhang 4a71
+Anhang 4a73
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7354,7 +7371,7 @@ Warenbezeichnung
 
 9110
 
-71
+73
 
 – – Mehl und Abfälle von Federn oder Federteilen:
 – – – zu Futterzwecken
@@ -9247,7 +9264,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Agrareinfuhrverordnung
 
-Anhang 4b72
+Anhang 4b74
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9277,7 +9294,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 
 1. Januar – 30. Juni 2008
 
-72
+74
 
 Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan. 2008
 (AS 2007 6225).
@@ -9288,7 +9305,7 @@ Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan
 
 Landwirtschaft
 
-Anhang 573
+Anhang 575
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9326,7 +9343,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-73
+75
 
 86
 
@@ -9361,7 +9378,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Agrareinfuhrverordnung
 
-Anhang 674
+Anhang 676
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9393,7 +9410,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-74
+76
 
 Maximalmenge
 
@@ -9420,7 +9437,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 
 Landwirtschaft
 
-Anhang 775
+Anhang 777
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9437,7 +9454,7 @@ f.
 g.
 h.
 
-75
+77
 
 88
 
@@ -9469,7 +9486,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 Agrareinfuhrverordnung
 
 916.01
-Anhang 876
+Anhang 878
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9480,7 +9497,7 @@ Tarifnummer
 0105. 1200
 0105. 9400
 
-76
+78
 
 Warenbezeichnung
 
