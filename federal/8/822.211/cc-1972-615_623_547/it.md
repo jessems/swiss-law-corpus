@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordinanza del 26 gennaio 1972 sul lavoro nelle imprese di trasporti pubblici (Ordinanza concernente la legge sulla durata del lavoro, OLDL)"
 short: "OLDL"
 lang: "it"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20081020/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20081020-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul lavoro nelle imprese di trasporti pubblici
 822.211
 
 (Ordinanza concernente la legge sulla durata del lavoro, OLDL)1
-del 26 gennaio 1972 (Stato 20 ottobre 2008)
+del 26 gennaio 1972 (Stato 1° dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 e 23 della legge federale dell’8 ottobre 19712
@@ -346,7 +346,7 @@ turistiche, di funicolari, teleferiche e sciovie può essere prolungata, nella m
 21
 
 Introdotto dal n. I dell’O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4545).
-Introdotto dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
 (RU 1987 738).
@@ -428,7 +428,7 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 198
 (RU 1987 738).
 Nuovo testo giusta il n. I dell’O del 27 ott. 1993, in vigore dal 1° gen. 1994
 (RU 1993 2918).
-Introdotto dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 
 Durata del lavoro – OLDL
 
@@ -494,8 +494,8 @@ compensazione è determinata secondo l’articolo 5 capoverso 2 della legge.
 26
 27
 
-Introdotto dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
-Introdotto dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 
 7
 
@@ -561,8 +561,8 @@ prescritta, non devono essere contati nel calcolo del turno di servizio medio.
 
 8
 
-Introdotto dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
-Introdotto dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
 (RU 1987 738).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987
@@ -781,9 +781,10 @@ dalla stessa impresa, la durata dei giorni di riposo, prescritti nell’articolo
 39
 40
 
-Nuovo testo giusta il n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
+Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093
+5403).
 Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Introdotto dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
 
 11
@@ -1125,7 +1126,7 @@ RS 832.20
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
 RS 822.11
 RS 822.113
-Introdotta dal n. I dell’O del 20 ott. 2008, in vigore dal 20 ott. 2008 (RU 2008 5093).
+Introdotta dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 RS 822.111
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
 

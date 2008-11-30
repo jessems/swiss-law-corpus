@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Verordnung vom 26. Januar 1972 über die Arbeit in Unternehmen des öffentlichen Verkehrs (Verordnung zum Arbeitszeitgesetz, AZGV)"
 short: "AZGV"
 lang: "de"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20081020/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20081020-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des öffentlichen Verkehrs
 822.211
 
 (Verordnung zum Arbeitszeitgesetz, AZGV)1
-vom 26. Januar 1972 (Stand am 20. Oktober 2008)
+vom 26. Januar 1972 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 und 23 des Bundesgesetzes vom 8. Oktober 19712
@@ -340,8 +340,8 @@ Stunde zusätzlich beansprucht werden.
 Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 Eingefügt durch Ziff. I der V vom 1. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4545).
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
 Fassung gemäss Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
@@ -478,10 +478,10 @@ zum Pikettdienst eingeteilt werden.
 
 Fassung gemäss Ziff. I der V vom 27. Okt. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 2918).
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
 
 7
 
@@ -547,12 +547,12 @@ nigstens 25 Prozent berechnet.
 
 8
 
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juni 1987
 (AS 1987 738).
 
@@ -754,8 +754,8 @@ aber mindestens zwölf Stunden betragen.37
 36
 37
 
-Fassung gemäss Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
+Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
 Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2005 5039).
 
 11
@@ -814,8 +814,8 @@ nicht als Ruhesonntag angerechnet werden.
 
 12
 
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4175).
 
@@ -1135,8 +1135,8 @@ Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4228).
 SR 822.11
 SR 822.113
-Eingefügt durch Ziff. I der V vom 20. Okt. 2008, in Kraft seit 20. Okt. 2008
-(AS 2008 5093).
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5093 5403).
 SR 822.111
 Fassung gemäss Ziff. I der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4228).
