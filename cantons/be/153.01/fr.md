@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/126194/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/126201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ canton mais qui ne se trouvent pas dans des rapports de travail avec le canton.
 7 Les membres de commission sont des prestataires de services à titre accessoire qui ont été élus pour
 
 une période de fonction.
-8 Les personnes nommées à titre accessoires sont des prestataires de services à titre accessoire qui ont
+8 Les personnes nommées à titre accessoire sont des prestataires de services à titre accessoire qui ont
 
 été nommés pour une durée indéterminée.
 1.2 Principes régissant la politique du personnel
@@ -623,8 +623,9 @@ concerne leurs fonctions d’organes judiciaires;
 
 c
 
-le chancelier ou la chancelière d’Etat ainsi que le ou la secrétaire du parlement sont soumis à la
-surveillance de la Commission de haute surveillance du Grand Conseil;
+le chancelier ou la chancelière d’Etat, le ou la secrétaire du parlement ainsi que le délégué ou la
+déléguée à la protection des données sont soumis à la surveillance de la Commission de haute
+surveillance du Grand Conseil; [Teneur du 31. 3. 2008]
 
 d
 
@@ -652,8 +653,8 @@ fonction en lui indiquant les motifs de son intention. Pour que la nonreconducti
 valable, elle doit avoir été annoncée à la personne concernée en respectant le délai de préavis.
 Art. 40
 Démission pendant la période de fonction
-Les membres d’autorité à titre principal et les ecclésiastiques qui désirent démissionner pendant la
 
+Les membres d’autorité à titre principal et les ecclésiastiques qui désirent démissionner pendant la
 période de fonction font parvenir leur démission à l’autorité de surveillance moyennant un préavis d’au
 moins trois mois. Il incombe à l’autorité de surveillance de l’accepter ou de la refuser; elle doit l’accepter à
 moins que des motifs impératifs d’intérêt public ne s’y opposent. La démission ne peut intervenir que pour
@@ -691,7 +692,8 @@ la Commission de recours en matière de privation de liberté à des fins d’as
 b
 
 la Commission de haute surveillance du Grand Conseil pour ce qui concerne le chancelier ou la
-chancelière d’Etat et le ou la secrétaire du parlement;
+chancelière d’Etat, le ou la secrétaire du parlement ainsi que le délégué ou la déléguée à la
+protection des données; [Teneur du 31. 3. 2008]
 
 c
 
@@ -726,7 +728,6 @@ Répartition des charges spéciale pour les ecclésiastiques
 
 canton, en totalité ou en partie, le montant des prestations supplémentaires qu’il a restitué à la CPB en
 vertu de l’article 36.
-
 2 Le Conseil-exécutif fixe le montant que la paroisse doit rembourser au canton.
 
 3. Droits et devoirs des agents et des agentes
@@ -782,7 +783,6 @@ justice et d’avocat, en fonction de leur degré de responsabilité.
 2 Les frais de justice ou d’avocat peuvent être avancés à la personne concernée.
 
 Art. 52
-
 Exercice d’une charge publique
 1 Les agents et les agentes ont le droit d’exercer une charge publique pour autant qu’elle soit compatible
 
@@ -837,10 +837,10 @@ Secret de fonction, déposition en justice
 
 leurs fonctions et qui, de par leur nature même ou en vertu de prescriptions particulières, doivent être
 tenus secrets. Cette obligation demeure après la résiliation des rapports de travail.
+
 2 Les agents et les agentes ne peuvent déposer sur ces faits devant les tribunaux, devant d’autres
 
 autorités de justice indépendantes de l’administration, en première instance en procédure administrative
-
 ou en procédure de recours administratif qu’avec l’autorisation de l’autorité de surveillance compétente.
 Une habilitation générale s’applique aux organes de la police judiciaire.
 3 Cette autorisation ne peut être refusée que si des intérêts publics ou privés prépondérants l’exigent.
@@ -913,10 +913,10 @@ Droit au traitement
 1 Les agents et les agentes ont droit pendant la durée des rapports de travail à un traitement et, le cas
 
 échéant, à des allocations.
+
 2 Le montant des prestations en nature est déduit du traitement. Le Conseil-exécutif fixe ledit montant.
 
 Art. 63
-
 Principe
 Les autorités compétentes fixent le traitement en fonction de critères objectifs. Elles tiennent compte à cet
 égard
@@ -987,11 +987,11 @@ versées au maximum à concurrence du montant versé jusque-là et au plus penda
 Art. 68
 Composantes du traitement
 1 Le traitement se compose du traitement de base et d’une composante déterminée individuellement.
+
 2 Le montant du traitement de base se calcule selon la classe de traitement déterminante pour la fonction.
 3 La composante individuelle du traitement représente au maximum 60 pour cent du traitement de base.
 
 Art. 69
-
 Classes de traitement
 1 Le nombre de classes de traitement et les traitements de base correspondants sont fixés en annexe de
 
@@ -1047,6 +1047,7 @@ renchérissement et de la situation financière du canton.
 
 Art. 75
 Financement de la progression des traitements
+
 1 Le Conseil-exécutif fixe chaque année la part de la masse salariale qui peut être affectée à la
 
 progression générale et la progression individuelle des traitements.
@@ -1114,6 +1115,7 @@ dans la classe de traitement la plus élevée.
 supplément annuel de 4000 francs. Le Conseil-exécutif peut adapter ce montant en fonction du
 renchérissement.
 Art. 82
+
 Chancelier ou chancelière
 1 Le chancelier ou la chancelière est placée dans la classe de traitement la plus élevée.
 2 Il ou elle reçoit une indemnité personnelle de représentation de 5000 francs par an. Le Conseil-exécutif
@@ -1244,10 +1246,10 @@ durée maximale d’un mois civil ou d’une indemnité en espèces équivalente
 des rapports de travail.
 Art. 92
 Autres systèmes d’incitation
+
 Le Conseil-exécutif peut instaurer, par voie d’ordonnance, d’autres systèmes d’incitation dans le but
 d’encourager les performances et de préserver la compétitivité du canton sur le marché de l’emploi.
 4.4 Contributions à la formation
-
 Art. 93
 1 L’employeur peut prendre en charge la totalité ou une partie des frais de formation, de perfectionnement
 
@@ -1303,6 +1305,7 @@ Assurance-accidents
 2 Le Conseil-exécutif peut souscrire des assurances supplémentaires LAA et déterminer les modalités de
 
 la participation du canton au paiement des primes en sa qualité d’employeur.
+
 Art. 99
 Prévoyance professionnelle
 1 Les agents et les agentes ont droit à une assurance convenable contre les risques de la vieillesse, de
@@ -1364,6 +1367,7 @@ comportement dont ont jusque-là fait preuve les personnes responsables ainsi qu
 de celles-ci si elle est difficile.
 Art. 104
 Procédure
+
 1 L’action portant sur des prétentions élevées en vertu de la présente loi contre le canton ou contre des
 
 personnes ou des organisations extérieures à l’administration est exercée conformément aux prescriptions
@@ -1433,7 +1437,6 @@ Direction compétente, à la Chancellerie d’Etat ou à un établissement de dr
 suprême ou au Tribunal administratif, à moins que la Constitution cantonale ou la présente loi ne
 l’excluent.
 Art. 110
-
 Convention collective de travail
 1 Au lieu d’édicter une ordonnance, le Conseil-exécutif peut conclure une convention collective de travail
 
@@ -1494,6 +1497,7 @@ recours obéissent au nouveau droit.
 Art. 115
 Mise en œuvre du résultat de la votation populaire du 28 novembre 2004
 1. Si le «Projet populaire pour un système de salaires équitable» déposé le 16 avril 2004 est adopté en
+
 votation populaire, l’article 72 entre en vigueur avec le libellé suivant:
 1 La progression au sein d’une classe de traitement intervient par le passage à un échelon de traitement
 
@@ -1501,7 +1505,6 @@ supérieur. Le Conseil-exécutif fixe la valeur de l’échelon par voie d’ord
 2 Le passage d’un échelon de traitement à l’autre dépend de l’expérience et des performances
 
 individuelles selon l’article 48. Un perfectionnement professionnel ou une formation continue utile à
-
 l’exercice de la fonction peut être pris en compte pour la progression du traitement.
 3 Une progression de traitement peut exceptionnellement être accordée à un agent, à une agente ou à
 
@@ -1715,7 +1718,9 @@ Traitement de base
 Appendice
 16.9.2004 L
 ROB 05–45; en vigueur dès le 1. 7. 2005
-Modification
+Modifications
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+31.3.2008 L
+ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
