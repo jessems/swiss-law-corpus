@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.1"
 title: "Gesetz über den Datenschutz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18180/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/18181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4251"
 format: "pdf"
 ---
@@ -50,6 +50,7 @@ Datenschutz – G
 
 Es ist auf die anerkannten Kirchen nur dann anwendbar, wenn diese
 keine Bestimmungen über den Datenschutz erlassen haben.
+
 Art. 3
 Begriffe
 Die folgenden Ausdrücke bedeuten:
@@ -120,8 +121,11 @@ Gefahr der Persönlichkeitsverletzung zu begegnen, die das Bearbeiten
 solcher Daten mit sich bringt.
 2. Zusätzliche Bedingungen für bestimmte Formen des Bearbeitens
 Art. 9
+
 Beschaffen der Daten
+
 1 Personendaten sind grundsätzlich bei der betroffenen Person zu erheben.
+
 Sie dürfen nur dann bei einem öffentlichen Organ oder einem Dritten
 eingeholt werden, wenn eine gesetzliche Bestimmung es vorsieht, die
 Natur der Aufgabe es erfordert oder wenn besondere Umstände es
@@ -142,7 +146,7 @@ Empfänger der Daten anzugeben. In den übrigen Fällen werden diese
 Angaben auf Anfrage mitgeteilt.
 Art. 10
 
-Bekanntgabe der Daten
+Ordentliche Datenbekanntgabe
 a) Bedingungen
 1 Personendaten dürfen nur dann bekanntgegeben werden, wenn eine
 gesetzliche Bestimmung es vorsieht, oder wenn im Einzelfall:
@@ -154,8 +158,8 @@ Person an der Geheimhaltung der Daten vorgeht, oder
 c) die betroffene Person der Bekanntgabe zugestimmt hat oder ihre
 Einwilligung nach den Umständen vorausgesetzt werden darf.
 2 Der Zugang zu Personendaten über ein Abrufverfahren, namentlich ein
-On-line-Zugriff, darf einem Empfänger nur gewährt werden, wenn eine
-gesetzliche Bestimmung dies vorsieht.
+On-line-Zugriff, darf einer Empfängerin oder einem Empfänger nur
+gewährt werden, wenn eine gesetzliche Bestimmung dies vorsieht.
 Art. 11
 b) Einschränkungen
 Die Bekanntgabe wird abgelehnt, eingeschränkt oder mit Auflagen
@@ -167,17 +171,51 @@ Art. 12
 c) Vorbehalt
 Die Bekanntgabe der Personendaten, die bei der Einwohnerkontrolle
 eingetragen sind, richtet sich nach dem entsprechenden Gesetz.
-Art. 13
-Vernichten der Daten
-1 Personendaten müssen vernichtet werden, sobald das öffentliche Organ
-sie nicht mehr benötigt.
-2 Die Bestimmungen des Kantons und der Gemeinden über die
-Archivierung der Schriftstücke der Verwaltung bleiben vorbehalten.
+Art. 12a
+
+Bekanntgabe ins Ausland
+
+1 Personendaten dürfen nur in Staaten bekannt gegeben werden, die einen
+
+angemessenen Schutz gewährleisten.
+
 4
 
 Datenschutz – G
 
 17.1
+
+2
+
+In Staaten, die keinen angemessenen Schutz gewährleisten, dürfen
+Personendaten jedoch bekannt gegeben werden, wenn eine der folgenden
+Bedingungen erfüllt ist:
+a) Hinreichende Garantien, insbesondere vertragliche Garantien,
+gewährleisten einen angemessenen Schutz im Ausland.
+b) Die betroffene Person hat im Einzelfall ausdrücklich eingewilligt.
+c) Die Bearbeitung steht in unmittelbarem Zusammenhang mit dem
+Abschluss oder der Abwicklung eines Vertrags und es handelt sich um
+Personendaten des Vertragspartners.
+d) Die Bekanntgabe ist im Einzelfall entweder für die Wahrung eines
+überwiegenden öffentlichen Interesses oder für die Feststellung,
+Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht
+unerlässlich.
+e) Die Bekanntgabe ist im Einzelfall erforderlich, um das Leben oder die
+körperliche Integrität der betroffenen Person zu schützen.
+3 Vor der Bekanntgabe der Daten ins Ausland informiert das öffentliche
+Organ die kantonale Datenschutzbeauftragte oder den kantonalen
+Datenschutzbeauftragten über die Garantien nach Absatz 2 Bst. a.
+Art. 13
+
+Vernichten der Daten
+
+1 Personendaten müssen vernichtet werden, sobald das öffentliche Organ
+
+sie nicht mehr benötigt.
+Die Bestimmungen des Kantons und der Gemeinden über die
+Archivierung der Schriftstücke der Verwaltung bleiben vorbehalten.
+
+2
 
 3. Bearbeiten von Daten für nicht personenbezogene Zwecke
 Art. 14
@@ -188,10 +226,19 @@ Forschung oder der Planung beschafft werden müssen, können sie beim
 öffentlichen Organ, das im Besitz der Daten ist, eingeholt werden.
 Art. 15
 Rechtmässigkeit des Bearbeitens
-1 Jedes öffentliche Organ darf bei der Erfüllung seiner Aufgabe die
+Jedes öffentliche Organ darf bei der Erfüllung seiner Aufgabe die
 Personendaten, die in seinem Besitz sind, für nicht personenbezogene
 Zwecke bearbeiten.
+1
+
+5
+
+Datenschutz – G
+
+17.1
+
 2 Es darf diese Daten einem anderen öffentlichen Organ im Hinblick auf
+
 eine Bearbeitung für nicht personenbezogene Zwecke bekanntgeben,
 wenn:
 a) diese Bearbeitung in den Aufgabenbereich des Organs fällt, das die
@@ -216,28 +263,26 @@ Verantwortlichkeit
 a) Im Allgemeinen
 1 Jedes öffentliche Organ, das Personendaten bearbeitet, ist für den
 Datenschutz verantwortlich.
+2 Bearbeiten mehrere öffentliche Organe zusammen Daten, so ist die
+Verteilung ihrer Pflichten in bezug auf den Datenschutz in der in Artikel
+19 vorgesehenen Anmeldung zu regeln.
+Art. 18
+b) Bearbeiten im Auftrag
+Das öffentliche Organ, das Personendaten durch eine Drittperson
+bearbeiten lässt, bleibt für den Datenschutz verantwortlich. Es hat
+namentlich der beauftragten Drittperson die nötigen Weisungen zu geben
+und dafür zu sorgen, dass sie die Daten nur für die Ausführung des
+Auftrags verwendet oder bekanntgibt.
+2 Ist dieses Gesetz auf die beauftragte Drittperson nicht anwendbar und
+gewährleisten keine anderen gesetzlichen Bestimmungen einen
+1
 
-5
+6
 
 Datenschutz – G
 
 17.1
 
-2
-
-Bearbeiten mehrere öffentliche Organe zusammen Daten, so ist die
-Verteilung ihrer Pflichten in bezug auf den Datenschutz in der in Artikel
-19 vorgesehenen Anmeldung zu regeln.
-
-Art. 18
-b) Bearbeiten im Auftrag
-1 Das öffentliche Organ, das Personendaten durch einen Dritten bearbeiten
-lässt, bleibt für den Datenschutz verantwortlich. Es hat namentlich dem
-beauftragten Dritten die nötigen Weisungen zu geben und dafür zu sorgen,
-dass er die Daten nur für die Ausführung des Auftrags verwendet oder
-bekanntgibt.
-2 Ist dieses Gesetz auf den beauftragten Dritten nicht anwendbar und
-gewährleisten keine anderen gesetzlichen Bestimmungen einen
 genügenden Datenschutz, so hat das öffentliche Organ den Datenschutz
 durch einen Vertrag sicherzustellen.
 Art. 19
@@ -263,16 +308,12 @@ Aufgabe ergibt.
 3 Der Verantwortliche der Datensammlung richtet eine Kopie der
 Anmeldung an die Körperschaften, deren Organe an der Datensammlung
 beteiligt sind.
-
-6
-
-Datenschutz – G
-
-17.1
-
 Art. 20
+
 b) Ausnahmen
+
 1 Folgende Datensammlungen müssen nicht angemeldet werden, sofern sie
+
 keine besonders schützenswerten Personendaten enthalten:
 a) Datensammlungen, die nur öffentlich zugängliche Informationen
 enthalten;
@@ -284,6 +325,12 @@ e) Datensammlungen, die ausschliesslich persönliche Arbeitsmittel sind.
 die die Rechte der betroffenen Personen offensichtlich nicht gefährden,
 Ausnahmen von der Anmeldepflicht vorsehen. Er holt vorgängig die
 Stellungnahme der kantonalen Datenschutzkommission ein.
+7
+
+Datenschutz – G
+
+17.1
+
 Art. 21
 Register der Datensammlungen
 1
@@ -296,14 +343,38 @@ sind, gemacht wurden.
 3 Die Register sind öffentlich und können kostenlos eingesehen werden.
 Art. 22
 Organisatorische und technische Massnahmen
-1 Das öffentliche Organ, das Personendaten bearbeitet, muss die
+Das öffentliche Organ, das Personendaten bearbeitet, muss die
 geeigneten organisatorischen und technischen Massnahmen treffen, um die
 Daten gegen jedes unerlaubte Bearbeiten zu schützen.
 2 Der Staatsrat bestimmt die Mindestanforderungen in diesem Bereich. Er
 holt vorgängig die Stellungnahme der kantonalen Datenschutzkommission
 ein.
+1
 
-7
+Art. 22a Verfahren bei Nichteinhaltung der Vorschriften
+Bei einer Verletzung oder einer möglichen Verletzung der
+Datenschutzvorschriften fordert die Aufsichtsbehörde das betroffene
+öffentliche Organ auf, innert einer bestimmten Frist die nötigen
+Abhilfemassnahmen zu treffen.
+2 Handelt es sich um eine unterstellte Einheit, so ergeht die Aufforderung
+direkt an das hierarchisch übergeordnete Organ.
+3 Der Empfehlungsempfänger erlässt innert der von der Aufsichtsbehörde
+gesetzten Frist eine Verfügung, worin er festhält, ob und gegebenenfalls
+wie er der Empfehlung Folge leisten will. Er informiert die
+Aufsichtsbehörde über den Erlass der Verfügung. Erlässt er keine solche
+Verfügung, so gilt dies als formelle Weigerung, der Empfehlung Folge zu
+leisten.
+4 Weigert sich der Empfänger, der Empfehlung vollständig oder teilweise
+Folge zu leisten, so kann gegen die entsprechende Verfügung Beschwerde
+erhoben werden. Die Bestimmungen des Gesetzes über die
+Verwaltungsrechtspflege sind sinngemäss anwendbar. Zur Beschwerde ist
+indes einzig die Aufsichtsbehörde befugt.
+5 Wird die Verfügung von einem Organ erlassen, für das das Gesetz über
+die Verwaltungsrechtspflege kein Rechtsmittel vorsieht, so wird die
+Beschwerde dem Kantonsgericht unterbreitet.
+1
+
+8
 
 Datenschutz – G
 
@@ -325,18 +396,25 @@ Angaben über die Datensammlung mit.
 bleibt es verpflichtet, über die Daten und die verlangten Angaben Auskunft
 zu geben.
 Art. 24
+
 b) Verfahren
+
 1 Wer das Auskunftsrecht geltend macht, muss seine Identität nachweisen.
 2 Die Auskünfte werden in der Regel schriftlich erteilt. Im Einvernehmen
+
 mit dem Verantwortlichen der Datensammlung kann die betroffene Person
 ihre Daten auch an Ort einsehen.
-3 Daten über die Gesundheit können der betroffenen Person durch einen
-von ihr gewählten Arzt mitgeteilt werden. Die Bestimmungen des
-Gesundheitsgesetzes vom 16. November 1999 bleiben vorbehalten.
+3 Daten über die Gesundheit können der betroffenen Person durch eine von
+ihr gewählte Ärztin oder einen von ihr gewählten Arzt mitgeteilt werden.
+Die Bestimmungen des Gesundheitsgesetzes vom 16. November 1999
+bleiben vorbehalten.
 4 Das Verfahren ist kostenlos. Der Staatsrat kann Ausnahmen vorsehen.
 Art. 25
+
 c) Einschränkungen
+
 1 Der Verantwortliche der Datensammlung kann die Auskunft verweigern,
+
 einschränken oder aufschieben, wenn und soweit:
 a) ein öffentliches Interesse es verlangt, namentlich wenn die Auskunft
 eine laufende Untersuchung beeinträchtigen könnte;
@@ -347,8 +425,7 @@ werden, es sei denn, die betroffene Person mache ein schutzwürdiges
 Interesse geltend.
 3 Der Verantwortliche der Datensammlung muss angeben, aus welchem
 Grund er die Auskunft verweigert, einschränkt oder aufschiebt.
-
-8
+9
 
 Datenschutz – G
 
@@ -373,76 +450,26 @@ betroffene Person kann jedoch verlangen, dass ein entsprechender Vermerk
 angebracht wird.
 Art. 27
 Verfahren und Rechtsmittel
-Für die in Anwendung der Artikel 23–26 getroffenen Entscheide gelten die
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege. Sie können
-gemäss diesem Gesetz mit Beschwerde angefochten werden.
+1 Für die in Anwendung der Artikel 23–26 getroffenen Entscheide gelten
+die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege. Sie
+können gemäss diesem Gesetz mit Beschwerde angefochten werden.
+2 Im Übrigen sind folgende Bestimmungen anwendbar:
+a) Die öffentlichen Organe teilen die oben erwähnten Entscheide
+ebenfalls der Aufsichtsbehörde mit.
+b) Die Aufsichtsbehörde kann gegen diese Entscheide Beschwerde
+erheben.
 Art. 28
+
 Schadenersatz und Genugtuung
+
 1 Die Person, die einen Schaden erleidet, weil die Bestimmungen dieses
+
 Gesetzes verletzt wurden, kann Schadenersatz- und Genugtuungsansprüche
 gemäss dem Gesetz über die Haftung der Gemeinwesen und ihrer
 Amtsträger geltend machen.
-2 Sie kann vom Richter verlangen, dass er sein Urteil vollständig oder
-teilweise veröffentlichen oder an Dritte mitteilen lässt.
-5. KAPITEL
-Aufsicht
-Art. 29
-Im Allgemeinen
-1 Die Aufsicht über den Datenschutz wird von einer kantonalen Behörde
-ausgeübt, die sich aus einer Kommission und einem Beauftragten
-zusammensetzt.
-9
-
-Datenschutz – G
-
-17.1
-
-2
-
-Die Gemeinden können eine eigene Aufsichtsbehörde bestellen. Wo
-keine solche besteht, wird die Aufsicht von der kantonalen Behörde
-ausgeübt.
-Art. 30
-
-Kantonale Behörde
-a) Kommission
-1 Die kantonale Datenschutzkommission setzt sich aus dem Präsidenten
-und vier Mitgliedern zusammen, die vom Grossen Rat auf Vorschlag des
-Staatsrates
-gewählt
-werden.
-Ihr
-Sekretariat
-wird
-vom
-Datenschutzbeauftragten geführt.
-2 Die Kommission übt die allgemeine Aufsicht auf dem Gebiet des
-Datenschutzes aus. Sie hat namentlich folgende Aufgaben:
-a) Sie leitet die Tätigkeit des Datenschutzbeauftragten.
-b) Sie nimmt Stellung zu Entwürfen von Erlassen, die den Datenschutz
-berühren, sowie in den vom Gesetz vorgesehenen Fällen.
-c) Sie fordert die zuständige Behörde auf, die nötigen Massnahmen zu
-ergreifen, wenn gesetzliche Vorschriften verletzt werden oder verletzt
-werden könnten.
-d) Sie übt die Oberaufsicht über die kommunalen Aufsichtsbehörden aus.
-Diese stellen ihr einen Tätigkeitsbericht zu.
-3 Die Kommission erstattet jährlich dem Grossen Rat auf dem Wege über
-den Staatsrat einen Bericht über ihre Tätigkeit und die Tätigkeit des
-Datenschutz beauftragten. Sie kann, soweit das allgemeine Interesse es
-rechtfertigt, die Öffentlichkeit über ihre Feststellungen informieren.
-Art. 31
-b) Datenschutzbeauftragter
-1 Der kantonale Datenschutzbeauftragte wird vom Staatsrat ernannt. Dieser
-holt vorgängig die Stellungnahme der Kommission ein.
-2 Der Datenschutzbeauftragte hat folgende Aufgaben:
-a) Er überwacht die Anwendung der Gesetzgebung über den Datenschutz,
-namentlich durch systematische Überprüfungen bei den betreffenden
-Organen.
-b) Er berät die betreffenden Organe, namentlich bei der Planung von
-Datenbearbeitungsvorhaben.
-c) Er informiert die betroffenen Personen über ihre Rechte.
-d) Er führt die Arbeiten aus, die ihm von der Kommission zugewiesen
-werden.
+2 Sie kann von der Richterin oder vom Richter verlangen, dass er sein
+Urteil vollständig oder teilweise veröffentlichen oder an Dritte mitteilen
+lässt.
 
 10
 
@@ -450,18 +477,113 @@ Datenschutz – G
 
 17.1
 
-e) Er berichtet der Kommission über seine Tätigkeit und teilt ihr seine
-Feststellungen mit.
-3 Der Datenschutzbeauftragte holt die Informationen ein, die er zur
-Erfüllung seiner Aufgaben benötigt. Er kann namentlich Auskünfte
+5. KAPITEL
+Aufsicht
+Art. 29
+Im Allgemeinen
+1 Die Aufsicht über den Datenschutz wird von einer kantonalen Behörde
+ausgeübt, die sich aus einer Kommission und einer oder einem
+Beauftragten zusammensetzt.
+2 Die Gemeinden können eine eigene Aufsichtsbehörde bestellen, die auf
+Gemeindeebene dieselben Aufgaben hat wie die kantonale Behörde.
+3 Die Aufsichtsbehörde der Gemeinde ist in der Ausübung ihrer
+Zuständigkeiten unabhängig und verfügt über die nötigen Mittel zur
+Erfüllung ihrer Aufgaben. Sind diese Bedingungen nicht erfüllt, so wird
+die Aufsicht von der kantonalen Behörde wahrgenommen.
+Art. 30
+
+Kantonale Kommission
+a) Zusammensetzung, Organisation und Arbeitsweise
+1 Die kantonale Datenschutzkommission setzt sich aus der Präsidentin oder
+dem Präsidenten und vier Mitgliedern zusammen, die vom Grossen Rat auf
+Vorschlag des Staatsrates für vier Jahre gewählt werden. Ihr Sekretariat
+wird von der bzw. vom Datenschutzbeauftragten geführt.
+2 Die Präsidentin oder der Präsident und die Mitglieder müssen in ihrer
+Gesamtheit über die Kenntnisse verfügen, die zur Erfüllung der Aufgaben
+der Kommission erforderlich sind; diese umfasst insbesondere eine
+Fachperson aus dem Gesundheitswesen und eine Informatikspezialistin
+oder einen Informatikspezialisten.
+3 Wenn nötig kann die Kommission Sachverständige beiziehen oder
+Drittpersonen zu einer Sitzung oder einem Teil einer Sitzung einladen und
+ihnen gegebenenfalls beratende Stimme geben.
+4 Im Übrigen regelt die Kommission ihre Organisation und ihre
+Arbeitsweise.
+Art. 30a b) Befugnisse
+Die Kommission übt die allgemeine Aufsicht auf dem Gebiet des
+Datenschutzes aus. Sie hat namentlich folgende Aufgaben:
+a) Sie leitet die Tätigkeit der oder des Datenschutzbeauftragten.
+b) Sie nimmt Stellung zu Entwürfen von Erlassen, die den Datenschutz
+berühren, sowie in den vom Gesetz vorgesehenen Fällen.
+
+1
+
+11
+
+Datenschutz – G
+
+17.1
+
+c) Bei einer Verletzung oder einer möglichen Verletzung von
+Datenschutzvorschriften führt sie das Verfahren nach Artikel 22a
+durch.
+d) Sie legt Beschwerde nach Artikel 27 Abs. 2 ein.
+e) Sie übt die Oberaufsicht über die kommunalen Aufsichtsbehörden aus
+und erhält deren Tätigkeitsbericht.
+2 Die Kommission erstattet dem Staatsrat zuhanden des Grossen Rates
+alljährlich einen Bericht über ihre Tätigkeit sowie über die Tätigkeit der
+oder des Datenschutzbeauftragten. Sie kann, sofern dies durch das
+öffentliche Interesse gerechtfertigt ist, die Öffentlichkeit über ihre
+Feststellungen informieren.
+Art. 31
+Die oder der Datenschutzbeauftragte
+Die oder der kantonale Datenschutzbeauftragte wird vom Staatsrat
+ernannt. Dieser holt vorgängig die Stellungnahme der Kommission ein.
+2 Die oder der Datenschutzbeauftragte:
+a) überwacht die Anwendung der Gesetzgebung über den Datenschutz,
+namentlich durch systematische Überprüfungen bei den betreffenden
+Organen;
+b) berät die betreffenden Organe, namentlich bei der Planung von
+Datenbearbeitungsvorhaben;
+c) informiert die betroffenen Personen über ihre Rechte;
+d) führt die Arbeiten aus, die ihr oder ihm von der Kommission
+zugewiesen werden;
+e) berichtet der Kommission über ihre oder seine Tätigkeit und teilt ihr
+ihre oder seine Feststellungen mit;
+f) arbeitet mit der oder dem Eidgenössischen Datenschutz- und
+Öffentlichkeitsbeauftragten
+sowie
+mit
+den
+Datenschutzaufsichtsbehörden der anderen Kantone und des Auslandes
+zusammen;
+g) prüft, ob ein angemessener Schutz im Ausland im Sinne von Artikel
+12a Abs. 3 gewährleistet wird.
+3 Die oder der Datenschutzbeauftragte holt die zur Erfüllung der Aufgaben
+benötigten Informationen ein. Sie oder er kann namentlich Auskünfte
 einholen, Akten herausverlangen, Inspektionen durchführen und sich
 Datenbearbeitungen vorführen lassen. Die angegangenen Stellen können
-sich ihm gegenüber nicht auf das Amtsgeheimnis berufen.
+sich ihr oder ihm gegenüber nicht auf das Amtsgeheimnis berufen.
+1
+
+12
+
+Datenschutz – G
+
+17.1
+
 Art. 32
-c) Gemeinsame Bestimmungen
+Gemeinsame Bestimmungen
 1 Die kantonale Aufsichtsbehörde erfüllt ihre Aufgaben unabhängig.
 2 Sie ist der Direktion, der sie angehört 1), administrativ zugewiesen.
-3 Ihre Mitglieder unterstehen dem Amtsgeheimnis.
+3 Sie verfügt über ein Globalbudget, dessen Betrag alljährlich bei der
+Verabschiedung des Staatsvoranschlags festgelegt wird.
+4 Die Mitglieder der kantonalen Aufsichtsbehörde unterstehen dem
+Amtsgeheimnis und der Schweigepflicht.
+5 Bei ihrem Amtsantritt und bei jeder späteren Änderung teilen sie ihre
+besonderen privaten und öffentlichen Interessenbindungen mit.
+6 Die Artikel 21–25 des Gesetzes über die Verwaltungsrechtspflege sind
+für den Ausstand von Mitgliedern der kantonalen Aufsichtsbehörde
+anwendbar.
 1) Heute: Sicherheits- und Justizdirektion.
 
 6. KAPITEL
@@ -489,13 +611,13 @@ Art. 36
 b) Gesetz über das Dienstverhältnis des Staatspersonals
 Das Gesetz vom 22. Mai 1975 über das Dienstverhältnis des
 Staatspersonals (SGF 122.70.1) wird wie folgt geändert:
-...
-11
+13
 
 Datenschutz – G
 
 17.1
 
+...
 Art. 37
 c) Gesetz über die Gemeinden
 Das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1)
@@ -524,4 +646,4 @@ Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Juli 1995 (StRB 21.3.1995).
 
-12
+14
