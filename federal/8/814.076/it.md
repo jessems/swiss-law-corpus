@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO)"
 short: "ODO"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20081001-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e del paesaggio legittimate a ricorrere
 814.076
 
 (ODO)1
-del 27 giugno 1990 (Stato 1° ottobre 2008)
+del 27 giugno 1990 (Stato 1° dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3 e 55f capoverso 2 della legge 7 ottobre 19832
@@ -42,10 +42,11 @@ Controllo
 
 gnazione, le organizzazioni legittimate a ricorrere devono avvertirne senza indugio il
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento).7
-2 Il Dipartimento verifica se le organizzazioni legittimate a ricorrere adempiono le
+2 Il Dipartimento verifica se le organizzazioni legittimate a ricorrere adempiono
 
-condizioni per il diritto al ricorso.8 Se accerta che tale non è più il caso, propone al
-Consiglio federale le pertinenti modifiche dell’allegato.
+ancora alle condizioni per il diritto di ricorso. Esso può consultare i documenti
+necessari per la valutazione. Se accerta che un’organizzazione non adempie più a tali
+condizioni, chiede al Consiglio federale le pertinenti modifiche dell’allegato.8
 
 RU 1990 1086
 1
@@ -57,15 +58,16 @@ RS 814.91
 4
 RS 451
 5
-Nuovo testo giusta il n. 5 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 5 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 6
-Nuovo testo giusta il n. 5 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 5 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 7
 Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
 8
-Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
+Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4635).
 
 1
 
@@ -86,31 +88,100 @@ delle organizzazioni legittimate a ricorrere (allegato).9
 capoverso 1 LPAmb, dell’articolo 28 capoverso 1 LIG o dell’articolo 12 capoverso 1
 LPN sono iscritte, a richiesta, nell’elenco delle organizzazioni legittimate a ricorrere
 (allegato).10
+3 La richiesta deve contenere:
 
-Art. 411
+a.
+
+i dati relativi al diritto di ricorso di cui l’organizzazione vuole fruire;
+
+b.
+
+la prova che l’organizzazione adempie alle condizioni necessarie a tal fine; e
+
+c.
+
+i documenti necessari per detta prova, in particolare gli statuti e i rapporti
+annuali degli ultimi 10 anni.11
+
+4 Secondo l’articolo 55 capoverso 1 LPAmb e l’articolo 12 capoverso 1 LPN, le
+
+attività economiche delle organizzazioni servono a conseguire scopi idealistici se il
+tipo di attività corrisponde a tali scopi e l’attività in questione non è predominante
+rispetto alle altre attività dell’organizzazione.12
+Art. 413
+
+Rendicontazione
+
+1 Le organizzazioni tengono ogni anno una statistica delle loro attività di ricorso.
+
+Inoltrano tale statistica, insieme al rapporto annuale, all’Ufficio federale dell’ambiente (UFAM) entro la fine di aprile e rendono pubbliche tali informazioni.
+2 L’organizzazione deve mostrare nella sua statistica, indicando l’autorità competen-
+
+te, in quanti casi conclusi nell’anno precedente:
+a.
+
+i suoi ricorsi sono stati accolti, interamente o parzialmente, respinti o sono
+diventati senza oggetto;
+
+b.
+
+ha stipulato accordi con i richiedenti secondo gli articoli 55c capoverso 1
+LPAmb o 12d capoverso 1 LPN e ha ritirato il proprio ricorso in tale ambito;
+
+c.
+
+ha ritirato il proprio ricorso senza stipulare un accordo.
+
+3 L’UFAM determina in quale forma devono essergli forniti i dati di cui al capo-
+
+verso 2. Tiene una statistica globale di tali dati e la pubblica.
+4 Le
+
+organizzazioni informano l’UFAM entro la fine di aprile di ogni anno
+sull’ammontare delle loro entrate dell’anno precedente in relazione all’esercizio del
+diritto di ricorso.
+
+9
+10
+11
+12
+13
+
+2
+
+Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
+Nuovo testo giusta il n. 5 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
+Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° lug. 2010 (RU 2008 4635).
+Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4635).
+
+Organizzazioni di protezione dell'ambiente legittimate a ricorrere
+
 Art. 5
+
+814.076
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1990.
 
-9
-10
-11
+Disposizione transitoria relativa alla modifica del 19 settembre 200814
+Le organizzazioni devono rendere conto dell’esercizio del diritto di ricorso secondo
+l’articolo 4 capoversi 1, 2 e 4, la prima volta nell’aprile 2009 per l’anno 2008.
 
-2
+14
 
-Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
-Nuovo testo giusta il n. 5 all'all. 5 dell'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-Abrogato dal n. IV 29 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+RU 2008 4635
+
+3
 
 814.076
 
-Organizzazioni di protezione dell'ambiente legittimate a ricorrere
+Protezione dell'equilibrio ecologico
 
-Allegato12
+Allegato15
 (art. 1)
 
 Elenco delle organizzazioni legittimate a ricorrere ai sensi della
@@ -192,9 +263,11 @@ x
 26.
 27.
 
-12
+15
 
-13
+16
+
+4
 
 Rheinaubund (Comunità svizzera di lavoro
 per la natura e il paesaggio)
@@ -232,7 +305,7 @@ Pro Campagna, Organizzazione svizzera per la cura
 dell’architettura e della cultura rurali
 Fondazione svizzera della Greina (FSG)
 Federazione delle Associazioni svizzere di caccia
-(FACS)13
+(FACS)16
 Società Svizzera di Speleologia
 
 x
@@ -264,15 +337,13 @@ x
 
 Nuovo testo giusta il n. II dell’O del 15 giu. 1998 (RU 1998 1570). Aggiornato dal n. I
 delle O del 18 ott. 2000 (RU 2000 2671), del 16 apr. 2003 (RU 2003 1142) e dal n. 5
-dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata nell'ambiente, in vigore dal
+dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal
 1° ott. 2008 (RS 814.911).
 Ora: CacciaSvizzera.
 
-3
-
 814.076
 
-Protezione dell'equilibrio ecologico
+Organizzazioni di protezione dell'ambiente legittimate a ricorrere
 
 Associazioni
 
@@ -301,8 +372,6 @@ dell’art. 12 LPN.
 
 b
 
-4
-
 x
 x
 x
@@ -310,3 +379,11 @@ x
 x
 x
 x
+
+5
+
+814.076
+
+6
+
+Protezione dell'equilibrio ecologico
