@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173255/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/173256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -43,37 +43,43 @@ La présente loi ne confère aucun droit automatique à une aide financière, à
 Art. 4 Collaboration
 1 Le Conseil d’Etat coordonne ses activités sur le territoire genevois avec les institutions publiques fédérales, cantonales et communales et collabore avec les institutions privées et
 régionales qui poursuivent les mêmes buts.
-2 Il s’assure de la cohérence des mesures cantonales avec les lois fédérales et prend les dispositions nécessaires pour permettre au canton de bénéficier des mesures fédérales
-entrant dans le cadre défini par la présente loi.
-3 Le Conseil d’Etat a pour mission de coordonner les mesures instituées par la présente loi.
-4 Il appartient au Conseil d’Etat :
+2 Il s'assure de la cohérence des mesures cantonales avec les lois fédérales et prend les dispositions nécessaires, notamment financières, pour permettre au canton de bénéficier des
+mesures fédérales entrant dans le cadre défini par la présente loi, notamment :
+a) dans le cadre de la Nouvelle politique régionale (NPR), en participant aux actions et aux programmes définis par la Conférence des chefs de département de l'économie de
+Suisse occidentale (CDEP-SO);
+b) en contribuant au capital de la Coopérative romande de cautionnement – PME (CRC-PME), en application de la loi fédérale sur les aides financières aux organisations de
+cautionnement en faveur des petites et moyennes entreprises, du 6 octobre 2006;
+c) en accordant une aide financière à des organismes supracantonaux à but non lucratif qui effectuent des actions de promotion au niveau régional et international. (5)
+3 Il appartient au Conseil d’Etat :
 a) d’appliquer et de coordonner les mesures instituées par la présente loi;
 b) de veiller à la collaboration des services de l’administration concernés par les mesures de promotion économique;
 c) de favoriser l’accès aux technologies existantes, ainsi qu’aux moyens de formation;
-d) d’apporter son appui dans la recherche de terrains et d’immeubles.
-5 Le Conseil d’Etat rencontre les partenaires sociaux au minimum deux fois par année pour faire le point sur sa politique économique.
+d) d’apporter son appui dans la recherche de terrains et d’immeubles. (5)
+4 Le Conseil d’Etat rencontre les partenaires sociaux au minimum deux fois par année pour faire le point sur sa politique économique. (5)
 
 Chapitre II Organisation administrative
-Art. 5 (3) Service de la promotion économique (5)
+Art. 5 (5) Missions
 Missions générales
 
-1 Le service de la promotion économique (5) (ci-après : service (5)), rattaché au département de l’économie et de la santé (4), met en œuvre les orientations arrêtées par le Conseil d'Etat
-en vertu de l’article 4 de la présente loi et veille à la cohérence des conditions-cadre appliquées aux entreprises.
-2 Le service (5) promeut l’économie genevoise à l’intérieur et à l’extérieur du canton et développe la diversité de son tissu économique en tenant compte des impératifs liés au
-développement durable, notamment en :
-a) favorisant la création de nouvelles entreprises dans le canton;
-b) facilitant le développement des entreprises qui y sont installées;
-c) incitant les entreprises extérieures à s’y implanter;
-d) prévoyant des coordinations avec les cantons proches et intéressés aux mêmes objectifs.
+1 Le Conseil d’Etat confie au département en charge de l’économie la mise en œuvre de l'ensemble des actions destinées à faire connaître et promouvoir l'économie genevoise à
+l'intérieur et à l'extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l'image de Genève sur le plan économique et touristique, pour
+ce dernier point, en concertation avec la Fondation pour le tourisme. Il tient compte des impératifs liés au développement durable.
+2 Ces missions générales sont notamment :
+de favoriser la création de nouvelles entreprises dans le canton;
+de faciliter le développement des entreprises qui y sont installées;
+d’inciter les entreprises extérieures à s'y implanter.
 Missions particulières
 
-3 Le service (5) a notamment pour missions :
-a) d’assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
+3 Le département en charge de l’économie a notamment pour missions particulières :
+a) d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
 b) de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
-c) d'informer les entreprises sur les aides existantes, de procéder à une première analyse de leur dossier, et de les diriger vers les organismes d'aide compétents;
-d) d’animer une antenne-relais entre les entreprises, l’administration et les divers organismes publics ou privés d’aide aux entreprises;
-e) d’examiner les demandes de permis de travail en faveur des ressortissants extra-communautaires et de les soutenir auprès de la commission tripartite, dans la mesure où ces
-derniers favorisent la création d’emplois.
+c) d'informer les entreprises sur les aides existantes, de procéder à une première analyse de leur dossier, de les diriger vers les organismes d'aide compétents, d’y favoriser le
+suivi des dossiers et de s’assurer d’une bonne coordination desdites aides;
+d) d'animer un guichet, relais entre les entreprises, l'administration et les divers organismes publics ou privés d'aide aux entreprises;
+e) d'examiner les demandes de permis de travail en faveur des ressortissants extracommunautaires et de les soutenir auprès de la commission tripartite, dans la mesure où ils
+favorisent la création d'emplois;
+f) de participer aux actions de promotion économique mises sur pied par l'OSEC Business Network Switzerland et la Conférence des chefs de département de l'économie
+publique de Suisse occidentale.
 Art. 6 Conseil stratégique de la promotion économique
 Missions
 
@@ -90,8 +96,8 @@ de la Communauté genevoise d’action syndicale (CGAS);
 b) 4 représentants issus de l’université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
 3 Le Conseil d’Etat veille à une représentation équitable des deux sexes.
-4 Le directeur du service (5) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres
-personnes en fonction des objets qu’il aborde.
+4 Le directeur du service de la promotion économique (6) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus
+se faire assister d’autres personnes en fonction des objets qu’il aborde.
 Périodicité
 
 5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de l’économie et de la santé (4) ou du suppléant
@@ -99,20 +105,16 @@ qu’il désigne. Cinq membres peuvent en tout temps réclamer la réunion extra
 Art. 7 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
 a) l’évolution globale de l’économie du canton;
+
 b) les résultats de la promotion économique en général et en particulier sur l’emploi;
-c) la mise en œuvre des mesures prévues par la présente loi.
+c) la mise en œuvre de la loi et des mesures qu'elle prévoit. (5)
 2 Ce rapport contient en annexe les rapports d’activité de chaque organisme d’aide aux entreprises subventionné par l’Etat.
 3 Une fois par législature, le Conseil d’Etat confie à l’Université une évaluation générale de la politique de promotion économique. Le mandat de cette évaluation est élaboré en
 concertation avec le conseil.
-
 4 Le Conseil d’Etat prend les mesures propices à assurer les bases statistiques nécessaires à l’évaluation de la promotion économique.
 
-Chapitre III(3) Aides aux entreprises
-Art. 8 (3) Missions du service(5)
-1 Le service(5) répertorie les aides auxquelles les entreprises créant ou maintenant des emplois dans le canton peuvent faire appel, que ces aides soient de nature publique
-ou privée, financière ou non.
-2 Le service (5) effectue une première analyse des dossiers d'entreprise et des projets qui lui sont soumis puis les adresse aux organismes d'aide compétents.
-3 Le service (5) favorise le suivi des dossiers pour lesquels il est intervenu auprès des organismes compétents et s'assure d'une bonne coordination des aides.
+Chapitre III(5)
+Art. 8 (5)
 [Art. 9, 10](3)
 
 Chapitre IV Autres mesures
@@ -142,6 +144,9 @@ Art. 16 Dispositions d’application
 Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la présente loi.
 Art. 17 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+Art. 18(5) Dispositions transitoires
+La participation financière à l'Office genevois de cautionnement mutuel pour commerçants et artisans (OGCM) est remplacée par une participation financière de montant identique, soit
+1 500 000 F, à la Coopérative romande de cautionnement – PME (CRC-PME).
 
 RSG
 
@@ -163,12 +168,16 @@ Entrée en vigueur
 02.12.2004
 01.12.2005
 14.11.2006
-11.11.2008
+19.09.2008
 
 08.05.2003
 01.03.2005
 11.03.2006
 14.11.2006
+01.12.2008
+
+11.11.2008
+
 11.11.2008
 
 Modifications :
@@ -176,5 +185,7 @@ Modifications :
 2. n. : 5/2e
 3. n.t. : 5, chap. III, 8; a. : 9, 10
 4. n.t. : rectification selon 7C/1, B 2 05 (5, 6)
-5. n.t. : rectification selon 7C/1, B 2 05
-(5 (note), 5/1, 5/2, 5/3, 6/4, 8 (note), 8/1, 8/2, 8/3)
+5. n. : 18;
+n.t. : 4/2, 5, 7/1c;
+a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
+6. n.t. : rectification selon 7C/1, B 2 05 (6/4)
