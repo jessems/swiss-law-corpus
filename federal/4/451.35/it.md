@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Ordinanza del 1° maggio 1996 sulla protezione delle zone palustri di particolare bellezza e di importanza nazionale (Ordinanza sulle zone palustri)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20070701-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di particolare bellezza e di importanza nazionale
 451.35
 
 (Ordinanza sulle zone palustri)
-del 1° maggio 1996 (Stato 1° luglio 2007)
+del 1° maggio 1996 (Stato 1° dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 23b capoverso 3 e 23c capoverso 1 della legge federale
@@ -78,12 +78,11 @@ all’art. 18a LPN (RU 2003 249).
 1
 
 451.35
-e.
 
 Protezione della natura e del paesaggio
 
-le organizzazioni che hanno diritto di ricorrere in virtù dell’articolo 12 capoverso 2 LPN.
-
+e.4 le organizzazioni legittimate a ricorrere in virtù dell’articolo 12 capoverso 3
+LPN.
 2 Nel settore delle concezioni e dei piani settoriali della Confederazione che si riferi-
 
 scono a costruzioni e impianti, i Cantoni sentono anche i servizi federali competenti.
@@ -111,7 +110,7 @@ tradizionali costruzioni e strutture dell’insediamento;
 
 c.
 
-si ha particolarmente riguardo delle piante e degli animali delle specie protette in virtù dell’articolo 20 dell’ordinanza del 16 gennaio 19914 sulla protezione della natura e del paesaggio (OPN), nonché delle specie vegetali e
+si ha particolarmente riguardo delle piante e degli animali delle specie protette in virtù dell’articolo 20 dell’ordinanza del 16 gennaio 19915 sulla protezione della natura e del paesaggio (OPN), nonché delle specie vegetali e
 animali minacciate e rare che figurano nelle Liste rosse pubblicate o approvate dall’Ufficio federale;
 
 d.
@@ -132,6 +131,7 @@ menti di protezione e di manutenzione necessari per conseguire gli scopi di prot
 2 Essi provvedono segnatamente affinché:
 
 4
+5
 
 2
 
@@ -149,7 +149,8 @@ trovano all’interno di una zona palustre;
 c.
 
 la configurazione e l’utilizzazione ammissibili secondo l’articolo 23d capoverso 2 LPN non danneggino gli elementi caratteristici delle zone palustri;
-
+Nuovo testo giusta il n. II dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4635).
 RS 451.1
 
 O sulle zone palustri
@@ -168,13 +169,13 @@ e.
 l’utilizzazione turistica e l’utilizzazione a fini ricreativi siano in accordo con
 gli scopi della protezione;
 
-f.5
+f.6
 
 laddove il ripristino dello stato originario giusta l’articolo 25b LPN non è
 possibile o è sproporzionato per il conseguimento degli scopi della protezione, si fornisca una sostituzione o una compensazione adeguate, in particolare creando, ingrandendo e rivitalizzando biotopi, rivalorizzando elementi
 e strutture caratteristiche delle zone palustri, migliorando lo sfruttamento
 sostenibile, tipico delle paludi e delle zone palustri o con provvedimenti di
-compensazione ecologica secondo l’articolo 15 OPN6.
+compensazione ecologica secondo l’articolo 15 OPN7.
 
 Art. 6
 
@@ -186,7 +187,7 @@ presi entro il termine di 3 anni.
 2 Per i Cantoni di media e debole capacità finanziaria, per i quali la protezione delle
 
 zone palustri rappresenta un onere considerevole, questo termine è di sei anni quando si tratta di oggetti la cui conservazione non è minacciata. Il Dipartimento federale
-dell’ambiente, dei trasporti, dell’energia e delle comunicazioni7 designa i Cantoni
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni8 designa i Cantoni
 interessati.
 Art. 7
 
@@ -210,9 +211,9 @@ Obblighi della Confederazione
 
 rispettare gli obiettivi della protezione.
 
-5
 6
 7
+8
 
 Nuovo testo giusta il n. III dell’O del 19 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1869).
@@ -244,25 +245,25 @@ Prestazioni della Confederazione
 previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per i provvedimenti previsti negli articoli 3, 5 e
 
-8 della presente ordinanza sono rette dall’articolo 22 OPN8.
+8 della presente ordinanza sono rette dall’articolo 22 OPN9.
 Art. 12
 
 Modificazione del diritto previgente
 
-L’ordinanza del 24 gennaio 19969 sui contributi a fini ecologici è modificata come
+L’ordinanza del 24 gennaio 199610 sui contributi a fini ecologici è modificata come
 segue:
 Art. 7 cpv. 3
-...
-Art. 1310
+…
+Art. 1311
 Art. 14
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1996.
 
-8
 9
 10
+11
 
 4
 
@@ -274,7 +275,7 @@ Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2
 
 O sulle zone palustri
 
-Allegato 111
+Allegato 112
 (art. 1)
 
 Lista delle zone palustri di particolare bellezza
@@ -309,7 +310,7 @@ ZG, SZ
 27 Les Pontins
 33 Les Gurles
 
-11
+12
 
 Comuni
 
@@ -816,13 +817,13 @@ Revisioni
 O sulle zone palustri
 
 451.35
-Allegato 212
+Allegato 213
 (art. 2 e 4)
 
 Descrizione delle zone palustri di particolare bellezza
 e d’importanza nazionale
 
-12
+13
 
 Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
 (vedi RU 2001 1894, 2004 1833, 2007 2655). Conformemente all’art. 2 cpv. 2, può essere
@@ -835,9 +836,9 @@ Cantoni.
 
 Protezione della natura e del paesaggio
 
-Allegato 313
+Allegato 314
 
-13
+14
 
 10
 

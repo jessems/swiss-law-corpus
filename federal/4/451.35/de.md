@@ -4,8 +4,8 @@ sr: "451.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839"
 title: "Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20070701-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1839_1839_1839/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1839_1839_1839-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über den Schutz der Moorlandschaften
 von besonderer Schönheit und von nationaler Bedeutung
 (Moorlandschaftsverordnung)
-vom 1. Mai 1996 (Stand am 1. Juli 2007)
+vom 1. Mai 1996 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23b Absatz 3 und 23c Absatz 1 des Bundesgesetzes
@@ -75,17 +75,13 @@ Fassung gemäss Ziff. I 5 der V vom 15. Jan. 2003 über die Änderung der Einsic
 1
 
 451.35
+d.
 
 Natur- und Heimatschutz
 
-d.
-
 die Gemeinden;
 
-e.
-
-die nach Artikel 12 Absatz 2 NHG beschwerdeberechtigten Organisationen.
-
+e.4 die nach Artikel 12 Absatz 3 NHG beschwerdeberechtigten Organisationen.
 2 Im Bereich von Konzepten und Sachplänen des Bundes, die sich auf Bauten und
 
 Anlagen beziehen, hören die Kantone auch die zuständigen Bundesstellen an.
@@ -112,7 +108,7 @@ zu erhalten, namentlich geomorphologische Elemente, Biotope, Kulturelemente sowi
 
 c.
 
-ist auf die nach Artikel 20 der Verordnung vom 16. Januar 19914 über den
+ist auf die nach Artikel 20 der Verordnung vom 16. Januar 19915 über den
 Natur- und Heimatschutz (NHV) geschützten Pflanzen- und Tierarten sowie
 die in den vom Bundesamt erlassenen oder genehmigten Roten Listen aufgeführten, gefährdeten und seltenen Pflanzen- und Tierarten besonders
 Rücksicht zu nehmen;
@@ -135,6 +131,7 @@ Erreichen der Schutzziele erforderlichen Schutz- und Unterhaltsmassnahmen.
 2 Die Kantone sorgen insbesondere dafür, dass:
 
 4
+5
 
 2
 
@@ -147,16 +144,18 @@ b.
 
 die Biotope nach Artikel 18 Absatz 1bis NHG, die sich innerhalb einer Moorlandschaft befinden, bezeichnet werden;
 
-c.
-
-die nach Artikel 23d Absatz 2 NHG zulässige Gestaltung und Nutzung der
-Erhaltung der für die Moorlandschaften typischen Eigenheiten nicht widersprechen;
-
+Fassung gemäss Ziff. II der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4635).
 SR 451.1
 
 Moorlandschaftsverordnung
 
 451.35
+
+c.
+
+die nach Artikel 23d Absatz 2 NHG zulässige Gestaltung und Nutzung der
+Erhaltung der für die Moorlandschaften typischen Eigenheiten nicht widersprechen;
 
 d.
 
@@ -174,7 +173,7 @@ f.
 dort, wo eine Wiederherstellung nach Artikel 25a NHG nicht möglich oder
 für die Erreichung der Schutzziele unverhältnismässig ist, angemessener
 Ersatz oder Ausgleich erfolgt, insbesondere durch die Schaffung, Vergrösserung oder Revitalisierung von Biotopen, die Aufwertung von für die Moorlandschaft charakteristischen Elementen und Strukturen, die Verbesserung
-der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV5.
+der nachhaltigen moor- und moorlandschaftstypischen Nutzung oder Massnahmen des ökologischen Ausgleichs nach Artikel 15 NHV6.
 
 Art. 6
 
@@ -187,7 +186,7 @@ getroffen werden.
 
 schaftsschutz stark belastet sind, beträgt die Frist für jene Objekte, die in ihrer
 Erhaltung nicht gefährdet sind, sechs Jahre. Das Eidgenössische Departement für
-Umwelt, Verkehr, Energie und Kommunikation6 bezeichnet die betreffenden Kantone.
+Umwelt, Verkehr, Energie und Kommunikation7 bezeichnet die betreffenden Kantone.
 Art. 7
 
 Vorsorglicher Schutz
@@ -201,7 +200,20 @@ Behebung von Beeinträchtigungen
 
 Die Kantone sorgen dafür, dass bestehende Beeinträchtigungen von Objekten bei
 jeder sich bietenden Gelegenheit soweit als möglich behoben werden.
+
+6
+7
+
+SR 451.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+3
+
+451.35
 Art. 9
+
+Natur- und Heimatschutz
 
 Pflichten des Bundes
 
@@ -211,19 +223,7 @@ sind bei ihrer Tätigkeit zur Einhaltung der Schutzziele verpflichtet.
 2 Sie treffen die Massnahmen nach den Artikeln 5, 7 und 8 in den Bereichen, in
 
 denen sie nach der anwendbaren Spezialgesetzgebung des Bundes zuständig sind.
-5
-6
-
-SR 451.1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-3
-
-451.35
 Art. 10
-
-Natur- und Heimatschutz
 
 Berichterstattung
 
@@ -238,24 +238,24 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach Artikel 22 NHV7.
+dieser Verordnung richten sich nach Artikel 22 NHV8.
 Art. 12
 
 Änderung bisherigen Rechts
 
-Die Öko-Beitragsverordnung vom 24. Januar 19968 wird wie folgt geändert:
+Die Öko-Beitragsverordnung vom 24. Januar 19969 wird wie folgt geändert:
 Art. 7 Abs. 3
-...
-Art. 139
+…
+Art. 1310
 Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
-7
 8
 9
+10
 
 4
 
@@ -268,7 +268,7 @@ Aufgehoben durch Ziff. I der V vom 25. Febr. 2004, mit Wirkung seit 1. Mai 2004
 
 Moorlandschaftsverordnung
 
-Anhang 110
+Anhang 111
 (Art. 1)
 
 Liste der Moorlandschaften von besonderer Schönheit
@@ -303,7 +303,7 @@ ZG, SZ
 27 Les Pontins
 33 Les Gurles
 
-10
+11
 
 Gemeinde(n)
 
@@ -801,13 +801,13 @@ Aufnahme Revisionen
 Moorlandschaftsverordnung
 
 451.35
-Anhang 211
+Anhang 212
 (Art. 2 und 4)
 
 Umschreibung der Moorlandschaften von besonderer Schönheit
 und von nationaler Bedeutung
 
-11
+12
 
 Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
 (siehe AS 2001 1894, 2004 1833, 2007 2655). Nach Art. 2 Abs. 2 kann er jederzeit beim
@@ -819,9 +819,9 @@ Bundesamt für Umwelt und bei den Kantonen eingesehen werden.
 
 Natur- und Heimatschutz
 
-Anhang 312
+Anhang 313
 
-12
+13
 
 10
 
