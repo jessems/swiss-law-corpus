@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20081101-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° novembre 2008)
+del 4 aprile 2007 (Stato 1° dicembre 2008)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -754,9 +754,9 @@ giu. 2007 (RU 2007 2883), 29 giu. 2007 (RU 2007 3413), 30 giu. 2007 (RU 2007 341
 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD dei 27 feb. 2008 (RU
 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF del 30 giu. 2008 (RU 2008 3157),
 della DGD dei 30 giu. 2008 (RU 2008 3219), 28 lug. 2008 (RU 2008 3677), 29 ago. 2008
-(RU 2008 4147), 30 set. 2008 (RU 2008 4693) e del 29 ott. 2008, in vigore dal 1° nov.
-2008 (RU 2008 5161).
-RS 632.10, all.
+(RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008 5161) e 26 nov.
+2008, in vigore dal 1° dic. 2008 (RU 2008 5991).
+RS 632.10 all.
 
 631.012
 
@@ -790,6 +790,8 @@ Siero di latte in polvere, demineralizzato
 0408.
 0511.
 
+0601.
+
 10 19
 00 10
 00 10
@@ -806,6 +808,9 @@ Uova di volatili, in guscio, fresche
 
 Tuorli liquidi
 Merci di questa voce
+
+Cipolle di tulipani, allo stato di riposo
+10 10 vegetativo
 
 Impiego
 
@@ -861,6 +866,9 @@ delle specie equina,
 bovina, suina, ovina e
 caprina nonché i conigli
 e il pollame domestico)
+per la produzione di
+fiori da recidere
+mediante forzatura
 
 50.—
 
@@ -874,25 +882,34 @@ e il pollame domestico)
 1.—
 —.10
 
+––.10
+
 11
 
 631.012
 
-Voce di tariffa
-
-0601.
-0804.
-0805.
-
 Ordinamento generale
+
+Voce di tariffa
 
 Designazione della merce
 
-Cipolle di tulipani, allo stato di riposo
-10 10 vegetativo
-20 20
+Impiego
+
+0804.
 
 Fichi, secchi
+
+per la fabbricazione di
+surrogati del caffè
+per la fabbricazione di
+confettura
+per la fabbricazione di
+liquori
+
+0805.
+
+20 20
 
 Arance amare, non involte,
 10 00 alla rinfusa
@@ -948,23 +965,13 @@ all’impegno circa l’uso.
 
 12
 
-Impiego
-
 Dazio dii
 favore
 Fr. / 100 kg
 peso lordo
 
-per la produzione di
-fiori da recidere
-mediante forzatura
-per la fabbricazione di
-surrogati del caffè
-per la fabbricazione di
-confettura
-per la fabbricazione di
-liquori
-
+2.—
+3.—
 ––.10
 
 per la fabbricazione di
@@ -999,10 +1006,6 @@ boulgour, di couscous o
 di grano duro precotto
 
 11.—
-
-2.—
-3.—
-––.10
 
 3.—
 
@@ -1055,8 +1058,6 @@ Orzo
 
 1008.
 
-1008.
-
 90 29
 00 29
 
@@ -1068,8 +1069,6 @@ Orzo
 
 30 20
 
-90 28
-
 Granoturco
 Sorgo a grani
 
@@ -1080,8 +1079,6 @@ Grano saraceno
 Miglio
 
 Scagliola
-
-Triticale
 
 Impiego
 
@@ -1134,9 +1131,6 @@ per la fabbricazione
 di derrate alimentari,
 con residui per il
 foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
 
 2.—
 1.85
@@ -1151,8 +1145,6 @@ esenti
 
 6. —
 
-8.––
-
 13
 
 631.012
@@ -1163,20 +1155,46 @@ Voce di tariffa
 
 Designazione della merce
 
+Impiego
+
 1008.
 
-Altri cereali
+Triticale
+
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+
+1008.
 
 1102.
 1102.
 1102.
 1103.
 
+90 28
+
 90 59
 
 20 10
 90 51
 90 61
+
+Altri cereali
 
 Farina di granturco
 Farina di riso
@@ -1200,33 +1218,15 @@ o di triticale
 19 39 – – – di riso
 19 39 – – – di riso
 19 99 – – – di altri cereali
-19 99 – – – di altri cereali
-– agglomerati in forma di pellets
-20 19 – – di frumento
 
 14
-
-Impiego
-
-foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 
 Dazio dii
 favore
 Fr. / 100 kg
 peso lordo
+
+8.––
 
 6.50
 
@@ -1264,15 +1264,8 @@ per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per usi tecnici
 
 10.—
-
-10.—
-
-per usi tecnici
-
-40.—
 
 4.50
 40.—
@@ -1294,6 +1287,9 @@ Voce di tariffa
 
 Designazione della merce
 
+19 99 – – – di altri cereali
+– agglomerati in forma di pellets
+20 19 – – di frumento
 20 29 – – di segala, di frumento segalato
 o di triticale
 20 99 – – di altri cereali
@@ -1325,9 +1321,6 @@ contenente ancora circa
 cioè chicchi di granoturco spezzati
 grossolanamente, degerminati
 e mondati
-23 90 – – di granoturco spezzati
-– – di altri cereali
-29 13 – – – spelta, mondata o perlata
 
 Impiego
 
@@ -1338,6 +1331,12 @@ peso lordo
 
 per usi tecnici
 
+10.—
+
+per usi tecnici
+per usi tecnici
+
+40.—
 40.—
 
 per l’alimentazione
@@ -1363,11 +1362,6 @@ per usi tecnici
 
 10.—
 
-10.—
-
-10.—
-10.—
-
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1387,15 +1381,11 @@ corn-flakes
 
 10.—
 
-per usi tecnici
+10.—
+10.—
 
-1.—
-
-per usi tecnici
-
-40.––
-
-7.80
+10.—
+10.80
 
 —.60
 
@@ -1412,6 +1402,9 @@ Ordinamento generale
 
 Designazione della merce
 
+23 90 – – di granoturco spezzati
+– – di altri cereali
+29 13 – – – spelta, mondata o perlata
 29 18 – – – di frumento (grano), di segala,
 di frumento segalato o di triticale, mondati o perlati
 29 22 – – – di miglio
@@ -1435,13 +1428,8 @@ Malto, anche torrefatto
 – torrefatto
 20 12 – – non franto
 20 93 – – altro
-1107.
 
 16
-
-10 12
-
-Malto, non torrefatto
 
 Impiego
 
@@ -1452,6 +1440,12 @@ peso lordo
 
 per usi tecnici
 
+1.—
+
+per usi tecnici
+per usi tecnici
+
+40.––
 40.––
 
 per la fabbricazione di
@@ -1494,10 +1488,6 @@ per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
 
 10.—
 15.––
@@ -1514,7 +1504,6 @@ foraggiamento
 
 1.50
 10.—
-esente
 
 631.012
 
@@ -1528,8 +1517,12 @@ Impiego
 
 1107.
 
-Malto, torrefatto
+Malto, non torrefatto
 
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari,
 con residui per il
@@ -1538,7 +1531,7 @@ per la fabbricazione
 di estratti di malto per
 alimenti
 
-––.70
+esente
 
 per la fabbricazione di
 destrina e glucosio
@@ -1561,12 +1554,18 @@ tariffa 2103.9000
 1.—
 
 1107.
+
+1107.
 1108.
+
+10 12
 
 20 12
 
 10 12
 20 12
+
+Malto, torrefatto
 
 Malto, anche torrefatto
 
@@ -1617,19 +1616,18 @@ Linters di cotone, imbianchiti
 20 90 e sgrassati (idrofili)
 
 1501.
-1501.
 
 00 18
 00 19
-00 19
 
 Strutto, fuso o pressato
-Sugna
 
 Dazio dii
 favore
 Fr. / 100 kg
 peso lordo
+
+––.70
 
 1.85
 
@@ -1663,27 +1661,63 @@ per la fabbricazione di
 grassi commestibili
 
 3.—
-
-come mezzo ausiliario
-nella fabbricazione del
-prosciutto
-
 3.—
 
-20.—
 20.—
 
 17
 
 631.012
 
+Ordinamento generale
+
 Voce di tariffa
+
+Designazione della merce
+
+Impiego
 
 1501.
 
-Ordinamento generale
+Sugna
 
-Designazione della merce
+come mezzo ausiliario
+nella fabbricazione del
+prosciutto
+per usi tecnici
+
+20.—
+
+per la fabbricazione di
+grassi commestibili
+
+15.—
+
+per usi tecnici
+
+1.—
+
+per usi tecnici
+
+1.—
+
+per usi tecnici
+
+1.—
+
+per l’alimentazione di
+animali
+per usi tecnici
+
+1.—
+
+per usi tecnici
+
+1.––
+
+1501.
+
+00 19
 
 Grasso di maiale (incluso lo strutto)
 00 18 e grasso di volatili
@@ -1731,44 +1765,6 @@ chimicamente
 
 18
 
-Impiego
-
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
-per usi tecnici
-
-1.––
-
-per la fabbricazione di
-grassi commestibili
-
-15.—
-
-per usi tecnici
-
-1.—
-
-per usi tecnici
-
-1.—
-
-per usi tecnici
-
-1.—
-
-per l’alimentazione di
-animali
-per usi tecnici
-
-1.—
-
-per usi tecnici
-
-1.––
-
 per raffinazione successiva e poi fabbricazione
 di grassi ed oli
 commestibili
@@ -1778,6 +1774,13 @@ della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
+
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
+1.––
 
 1.––
 
