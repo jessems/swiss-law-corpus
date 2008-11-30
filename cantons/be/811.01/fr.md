@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/105855/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/105868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -746,9 +746,7 @@ Art. 39a [Introduit le 6. 2. 2001]
 
 en fait la demande, de lui assurer l'accès à tous les dossiers concernant son traitement et de lui en
 expliquer le contenu. Le patient ou la patiente est en droit d'en exiger la remise.
-2 La consultation des dossiers est gratuite. Ils sont généralement remis sous forme de copies qui peuvent
-
-être facturées au prix coûtant.
+2 La consultation des dossiers est gratuite. [Teneur du 31. 3. 2008]
 3 Le droit de consulter et de remettre des dossiers n'est pas applicable
 
 a
@@ -866,8 +864,8 @@ privation de liberté à des fins d'assistance et sur d'autres mesures de l'assi
 Art. 41e [Introduit le 6. 2. 2001]
 6. Dispositions d'exécution
 Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution requises pour ordonner,
-
 exécuter et lever les mesures médicales de contrainte.
+
 IV. Aspects financiers [Teneur du 6. 2. 2001]
 Art. 42
 Frais de la police sanitaire et de l'administration
@@ -923,8 +921,8 @@ Art. 48 [Teneur du 14. 12. 2004]
 2.2 Autres infractions
 Celui qui enfreint d’autres dispositions de la présente loi ou des actes législatifs s’y rapportant est puni de
 l’amende. Les infractions graves ou répétées peuvent être punies d’une amende de 50 000 francs au plus.
-
 Art. 49
+
 2.3 Infractions commises dans une entreprise par un mandataire
 1 Lorsqu'une infraction est commise dans la gestion d'une personne morale, d'une société en nom collectif
 
@@ -984,8 +982,8 @@ publique dans l'année qui suit l'entrée en vigueur de la présente loi.
 supplémentaire entraîne la suppression des conditions ayant déterminé l'autorisation de tenir une
 pharmacie privée existante, le médecin a le droit de maintenir cette dernière pendant 10 ans au plus.
 3. Dispositions finales
-
 Art. 53
+
 Entrée en vigueur
 Le Conseil-exécutif fixe la date de l'entrée en vigueur [ACE no 4718 du 19 décembre 1984:
 1. La loi sur la santé publique entre en vigueur le 1er janvier 1985, sous réserve du point 2.
@@ -1055,3 +1053,5 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
 28.11.2006 L
 ROB 07–51; en vigueur dès le 1. 7. 2007
+31.3.2008 L
+ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
