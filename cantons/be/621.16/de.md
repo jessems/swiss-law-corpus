@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.16"
 title: "Verordnung über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/131939/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/131940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23488"
 format: "pdf"
 ---
@@ -33,24 +33,57 @@ Art. 2
 Gegenstand der Besonderen Rechnung
 Die Besondere Rechnung der Pädagogischen Hochschule besteht aus einer Finanzbuchhaltung, einer
 Anlagenbuchhaltung, einer Betriebsbuchhaltung und einer Leistungsrechnung.
-Art. 3
+Art. 3 [Fassung vom 3. 9. 2008]
 Gewinn und Verlust
-1 In der Finanzbuchhaltung bestimmt sich der auf das folgende Rechnungsjahr übertragbare Gewinn oder
+1. Grundsatz
+1 Als Gewinn oder Verlust eines Rechnungsjahres gilt die Unterschreitung beziehungsweise
 
-Verlust durch die Differenz zwischen dem Saldo der Laufenden Rechnung der rechnungsführenden
-Organisationseinheit Pädagogische Hochschule gemäss dem genehmigten Voranschlag und dem Saldo
-der Laufenden Rechnung gemäss Jahresrechnung.
-2 In der Betriebsbuchhaltung bestimmt sich der auf das folgende Rechnungsjahr übertragbare Gewinn
+Überschreitung des Voranschlags. Dieser wird auf das folgende Rechnungsjahr übertragen, indem er im
+Konto «Rücklagen Globalbudgetbereiche» bilanziert wird.
+2 In der Finanzbuchhaltung bestimmt sich der auf das folgende Rechnungsjahr übertragbare Gewinn oder
 
-oder Verlust durch die Differenz zwischen dem Saldo der Deckungsbeitragsstufe III der Produktgruppe
-Lehrerinnen- und Lehrerbildung gemäss dem genehmigten Voranschlag und dem Saldo der
-Deckungsbeitragsstufe III der Produktgruppe Lehrerinnen- und Lehrerbildung gemäss Jahresrechnung.
-3 Gewinne werden zur Deckung von Verlusten verwendet.
-4 Verluste sind innerhalb von vier Jahren abzutragen. Vorbehalten bleibt Artikel 10 Absatz 3.
-5 Gewinne können bis zu vier Jahren vorgetragen werden. Anschliessend verfallen sie.
-6 Die Darstellung des Gewinn- bzw. Verlustvortrags erfolgt im Voranschlag bzw. in der Jahresrechnung in
+Verlust durch die Differenz zwischen dem Saldo der Laufenden Rechnung gemäss dem genehmigten
+Voranschlag und dem Saldo der Laufenden Rechnung gemäss Jahresrechnung.
+3 In der Betriebsbuchhaltung bestimmt sich der auf das folgende Jahr übertragbare Gewinn oder Verlust
 
-Form einer separaten Tabelle, die dem Kommentar zur Produktgruppe angefügt wird.
+durch die Differenz zwischen dem Saldo der Deckungsbeitragsstufe III unter Anrechnung allfälliger
+geplanter Veränderungen im Konto «Rücklagen Globalbudgetbereiche» der Besonderen Rechnung der
+Pädagogischen Hochschule gemäss dem genehmigten Voranschlag und dem Saldo der
+Deckungsbeitragsstufe III der Besonderen Rechnung der Pädagogischen Hochschule gemäss
+Jahresrechnung.
+4 Die im Rahmen der Finanzplanung vorgesehenen Gewinnentnahmen dürfen die im Konto «Rücklagen
+
+Globalbudgetbereiche» vorhandenen Mittel insgesamt nicht übersteigen und die Verwendung der Mittel
+darf nicht zu Folgekosten führen, welche den Kanton zusätzlich belasten.
+5 Die aufgrund einer Erweiterung des Leistungsauftrags bewilligten Nachkredite werden zum bilanzierten
+
+Gewinn oder Verlust addiert.
+6 Die Darstellung des Gewinn- bzw. Verlustvortrags erfolgt in der Jahresrechnung auf der
+
+Deckungsbeitragsstufe IV. Die Herleitung wird in Form einer separaten Aufstellung im Kommentar zur
+Besonderen Rechnung der Pädagogischen Hochschule ausgewiesen.
+Art. 3a [Eingefügt am 3. 9. 2008]
+2. Definitive Ermittlung
+
+1 Die Erziehungsdirektion ermittelt bis spätestens Ende Mai des Folgejahres den definitiv zu
+
+übertragenden Gewinn oder Verlust unter Berücksichtigung
+a
+
+des Erfüllungsgrads der in den Zielen und Vorgaben und in der Leistungsvereinbarung
+festgelegten Leistungsindikatoren und
+
+b
+
+des Ergebnisses der Rechnungsprüfung.
+
+2 Werden die Ziele und Vorgaben und die Leistungsvereinbarung in wesentlichen Bereichen nicht
+
+genügend erfüllt, erfolgt eine Korrektur des bilanzierten Gewinns oder Verlusts.
+3 Der Regierungsrat entscheidet auf Antrag der Erziehungsdirektion über den definitiv zu übertragenden
+
+Gewinn oder Verlust und die sich allenfalls ergebenden Korrekturbuchungen. Diese werden im
+nachfolgenden Rechnungsjahr im Rahmen des Geschäftsberichts ausgewiesen.
 Art. 4
 Finanzinformationssystem (FIS)
 Die Pädagogische Hochschule übernimmt das Finanzinformationssystem des Kantons Bern (FIS).
@@ -58,14 +91,13 @@ Art. 5
 Abschreibungen
 Aus Drittmitteln finanzierte Investitionen werden im laufenden Jahr zu 100 Prozent abgeschrieben.
 Art. 6
-
 Deckungsbeitragsrechnung
 Der Saldo der Deckungsbeitragsstufe III der Produktgruppe Lehrerinnen- und Lehrerbildung ist als
 Steuerungsgrösse gemäss Artikel 55 Absatz 1 Buchstabe b FLG relevant.
 Art. 7
 Arbeitszeit- und Leistungserfassung
 Die Arbeitszeit- und Leistungserfassung erfolgt nach dem Kostenrechnungsmodell des Bundesamtes für
-Berufsbildung und Technologie (BBT) vom April 2002.
+Berufsbildung und Technologie (BBT) vom Dezember 2006. [Fassung vom 3. 9. 2008]
 Art. 8
 Ausgabenbefugnisse
 1 Die Rektorin oder der Rektor bewilligt Ausgaben für den Betrieb der Pädagogischen Hochschule wie
@@ -102,35 +134,15 @@ der Pädagogischen Hochschule.
 
 Pädagogischen Hochschule und deren Organisationseinheiten mit Dritten.
 Art. 10
-Nachkredite
-1 Für das Einholen und Ausweisen von Nachkrediten gelten grundsätzlich die Bestimmungen der
+... [Aufgehoben am 3. 9. 2008]
 
-Gesetzgebung über die Steuerung von Finanzen und Leistungen.
-2 Nachkredite werden grundsätzlich nicht berücksichtigt bei der Gewinn- bzw. Verlustübertragung gemäss
-
-Artikel 3 Absätze 4 und 5.
-3 In den folgenden ausserordentlichen Fällen müssen allfällige Verluste im Umfang der bewilligten
-
-Nachkredite nicht abgetragen werden:
-a
-
-Ausfall von budgetierten Beiträgen anderer Kantone an die Pädagogische Hochschule von über
-fünf Prozent.
-
-b
-
-Verordnete Erweiterungen des Leistungsauftrags ausserhalb der Ziele und Vorgaben des
-Regierungsrates für die Pädagogische Hochschule oder der Leistungsvereinbarung zwischen der
-Erziehungsdirektion und der Pädagogischen Hochschule.
-
-Art. 11
+Art. 11 [Fassung vom 3. 9. 2008]
 Rechnungslegung und Berichterstattung
-Die Rechnungslegung und Berichterstattung der Pädagogischen Hochschule erfolgt auf Basis der
-Prozessvorgaben der Finanzdirektion.
+Die Rechnungslegung und Berichterstattung der Pädagogischen Hochschule erfolgt nach den
+Controllingvorgaben der Erziehungsdirektion und den Prozessvorgaben der Finanzdirektion.
 Art. 12
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Verordnung vom 15. Oktober 2003 über die Besondere Rechnung der Berner Fachhochschule
 [BSG 621.13]:
 2. Verordnung vom 15. Oktober 2003 über die Besondere Rechnung der Universität [BSG 621.14]:
@@ -144,3 +156,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 3.5.2006 V
 BAG 06–61, in Kraft am 1. 1. 2006
+Änderungen
+3.9.2008 V
+BAG 08–101, in Kraft am 1. 12. 2008
