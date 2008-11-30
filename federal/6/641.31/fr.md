@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab)"
 short: "LTab"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20070501-fr-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20081201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’imposition du tabac
 641.31
 
 (LTab)1
-du 21 mars 1969 (Etat le 1er mai 2007)
+du 21 mars 1969 (Etat le 1er décembre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 32 et 41bis, al. 1, let. c, al. 2 et 3, de la constitution2,3
@@ -845,11 +845,11 @@ b.
 astreindre les fabricants et les importateurs de cigarettes à verser au fonds créé pour participer au financement du tabac indigène 0,13 centime au maximum par cigarette. Le fonds de
 financement, géré par la Société coopérative pour l’achat du
 tabac indigène, est placé sous la surveillance de la Direction
-générale des douanes.45
+générale des douanes;
 
-c.46 obliger les producteurs et les importateurs de cigarettes à verser une taxe de même montant dans un fonds de prévention du
+c.45 obliger les producteurs et les importateurs de cigarettes à verser une taxe de même montant dans un fonds de prévention du
 tabagisme; celui-ci est administré par une organisation de prévention sous la surveillance de l’Office fédéral de la santé
-publique et en collaboration avec l’Office fédéral du sport.
+publique et en collaboration avec l’Office fédéral du sport.46
 Art. 29
 III. Collaboration des cantons
 et d’organismes
@@ -876,10 +876,10 @@ vent être restituées lorsqu’elles ont été touchées indûment ou que les
 conditions et obligations imposées n’ont pas été remplies.
 
 RS 641.311
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
 Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er août 2003
 (RO 2003 2460 2461; FF 2002 2553).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er mars 1996 (RO 1996 585 588; FF 1995 I 85).
 
 13
 
@@ -953,10 +953,9 @@ officielles
 
 Les banderoles officielles (art. 20) servant au paiement de l’impôt sur
 le papier à cigarettes sont des timbres officiels au sens des art. 245,
-247, 249 et 340 du code pénal suisse50. Les délits de contrefaçon ou de
-falsification sont poursuivis et punis conformément à ces dispositions
-légales.
-Art. 3551
+247, 249 et 336 du code pénal suisse50.51 Les délits de contrefaçon ou
+de falsification sont poursuivis et punis conformément à ces dispositions légales.
+Art. 3552
 
 2. Soustraction
 d’impôt
@@ -987,7 +986,7 @@ ou un autre avantage illicite en matière fiscale,
 sera puni, pour soustraction d’impôt, de l’amende jusqu’à concurrence
 de 30 000 francs ou, s’il en résulte un montant supérieur, jusqu’au
 quintuple de l’impôt soustrait ou de l’avantage illicite, à moins que
-l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif52 ne soit applicable.
+l’art. 14 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif53 ne soit applicable.
 Art. 36
 3. Mise en péril
 de l’impôt
@@ -996,6 +995,7 @@ de l’impôt
 50
 51
 52
+53
 
 1 Celui qui, intentionnellement ou par négligence, met en péril l’exécu-
 
@@ -1004,6 +1004,8 @@ tion régulière des prescriptions relatives à l’impôt sur les tabacs manufa
 Abrogé par le ch. 53 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 RS 311.0. A l’art. 340 correspond actuellement l’art. 336.
+Nouvelle teneur selon l’art. 334 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 RS 313.0
@@ -1027,7 +1029,7 @@ une demande de remboursement ou de réduction d’impôt, ou
 en présentant des pièces justificatives inexactes à l’appui de faits
 importants;
 
-c.53 en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
+c.54 en donnant des renseignements inexacts en qualité de contribuable ou de tiers astreint à donner des renseignements;
 d.
 
 en contrevenant à l’obligation de tenir régulièrement et de conserver des livres, registres et pièces justificatives;
@@ -1048,19 +1050,19 @@ en cédant ou utilisant des matières brutes à des fins autres que
 la fabrication de tabacs manufacturés, sans autorisation de la
 Direction générale des douanes;
 
-h.54 vend des tabacs manufacturés au-dessus du prix indiqué sur
+h.55 vend des tabacs manufacturés au-dessus du prix indiqué sur
 l’emballage de vente au détail,
 sera, si l’une des dispositions pénales des art. 14 à 16 de la loi fédérale
-du 22 mars 1974 sur le droit pénal administratif55 ne lui est pas applicable, puni de l’amende jusqu’à concurrence de 20 000 francs.56
+du 22 mars 1974 sur le droit pénal administratif56 ne lui est pas applicable, puni de l’amende jusqu’à concurrence de 20 000 francs.57
 2 Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. e, la poursuite
 
-pénale selon l’art. 285 du code pénal suisse57 est réservée.
+pénale selon l’art. 285 du code pénal suisse58 est réservée.
 
-53
 54
 55
 56
 57
+58
 
 16
 
@@ -1077,7 +1079,7 @@ Imposition du tabac – LF
 
 641.31
 
-Art. 3758
+Art. 3759
 4. Recel fiscal
 
 Celui qui acquiert, reçoit en don ou en gage, prend sous sa garde, dissimule, écoule ou aide à écouler des tabacs manufacturés et du papier à
@@ -1094,12 +1096,12 @@ celui qui enfreint les conditions ou obligations auxquelles sont subordonnés un
 sera puni de l’amende jusqu’à concurrence de 20 000 francs ou, s’il en
 résulte un montant supérieur, jusqu’au triple de l’avantage obtenu sans
 droit, à moins que l’art. 14 de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif59 ne soit applicable.60
+droit pénal administratif60 ne soit applicable.61
 
 2 Si l’auteur agit par négligence, il sera puni de l’amende jusqu’à
 
 10 000 francs; l’amende peut toutefois atteindre le double de l’avantage obtenu sans droit.
-3 ...61
+3 ...62
 
 Art. 39
 6. Inobservation
@@ -1119,10 +1121,10 @@ article,
 sera puni de l’amende jusqu’à 5000 francs.
 2 Est aussi punissable celui qui aura agi par négligence.
 
-58
 59
 60
 61
+62
 
 Nouvelle teneur selon le ch. 9 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -1137,20 +1139,20 @@ Abrogé par le ch. 9 de l’annexe au DPA (RS 313.0).
 
 Impôts
 
-Art. 40 et 4162
+Art. 40 et 4163
 Art. 42
 7. Concours
-d’infractions63
+d’infractions64
 
 Si un acte constitue à la fois une soustraction ou une mise en péril de
 l’impôt ou une fraude fiscale et un délit douanier, la peine applicable
 est celle qui est prévue pour le plus grave des délits commis. Le concours d’infractions constitue une circonstance aggravante.
-Art. 4364
+Art. 4365
 
 II. Droit
 applicable
 
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif65 est
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif66 est
 
 applicable.
 2 La Direction générale des douanes est l’autorité administrative com-
@@ -1171,15 +1173,15 @@ registre.
 
 tution éludée, la Direction générale des douanes peut priver de contributions l’auteur et l’entreprise qu’il représente pour une durée de cinq
 ans au maximum.
-Art. 44bis 66
+Art. 44bis 67
 IV. Montant de
 l’amende
 
-62
 63
 64
 65
 66
+67
 
 18
 
@@ -1199,12 +1201,12 @@ Imposition du tabac – LF
 641.31
 
 Chapitre huitième: Dispositions finales et transitoires
-Art. 4567
+Art. 4568
 I. Tarif des droits
 sur le tabac
 
 Le chapitre 24 du tarif des douanes annexé à la loi du 9 octobre 1986
-sur le tarif des douanes68 reçoit la teneur de l’annexe V de la présente
+sur le tarif des douanes69 reçoit la teneur de l’annexe V de la présente
 loi.
 Art. 46
 
@@ -1218,13 +1220,13 @@ a.
 
 le chapitre IV de la deuxième partie et l’annexe «tarif des
 droits sur le tabac» de la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants69;
+l’assurance-vieillesse et survivants70;
 
 b.
 
-le ch. IV, let. b, de la loi fédérale du 19 décembre 1963 modifiant celle sur l’assurance vieillesse et survivants70,
+le ch. IV, let. b, de la loi fédérale du 19 décembre 1963 modifiant celle sur l’assurance vieillesse et survivants71,
 
-Art. 4771
+Art. 4772
 III. ...
 
 Art. 48
@@ -1233,14 +1235,14 @@ vigueur
 et exécution
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur. Il édicte les dispositions d’exécution nécessaires.
-Date de l’entrée en vigueur: 1er janvier 197072
+Date de l’entrée en vigueur: 1er janvier 197073
 
-67
 68
 69
 70
 71
 72
+73
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 1987, en vigueur depuis le 1er janv. 1988
 (RO 1987 2324).
@@ -1549,7 +1551,7 @@ Dans des cas dûment motivés, la Direction générale des douanes peut, lors de
 
 Impôts
 
-Annexe III73
+Annexe III74
 
 Tarif d’impôt pour le tabac coupé, le tabac en rouleaux,
 à mâcher et à priser, ainsi que les rognures de cigares
@@ -1620,7 +1622,7 @@ la catégorie de prix 4.
 Le Conseil fédéral est habilité, en cas de pénurie de tabac indigène, à réduire dans
 une mesure appropriée les quantités minimums ci-dessus.
 
-73
+74
 
 22
 
@@ -1632,14 +1634,14 @@ et le papier à cigarettes (RS 641.310).
 
 Imposition du tabac – LF
 
-Annexe IV74
+Annexe IV75
 
 Tarif d’impôt pour les cigarettes et le papier à cigarettes
 L’impôt est de:
 –
 
 pour les cigarettes
-9,923 centimes par pièce et 25 % du prix de vente au détail, mais au minimum 17,298 centimes par pièce;
+10,942 centimes par pièce et 25 % du prix de vente au détail, mais au minimum 19,067 centimes par pièce;
 
 –
 
@@ -1648,7 +1650,7 @@ pour le papier à cigarettes
 
 Remarques
 
-74
+75
 
 1.
 
@@ -1662,8 +1664,8 @@ de vente de détail, doit être arrondi aux cinq centimes supérieurs. Les fract
 
 Nouvelle teneur selon le ch. II de la LF du 21 mars 2003 (RO 2003 2460; FF 2002 2553).
 Mise à jour selon l’art. 2 de l’O du 24 sept. 2004 modifiant les tarifs d’impôt pour le tabac
-coupé ainsi que pour les cigarettes et le papier à cigarettes, dans la teneur du 6 sept. 2006
-(RS 641.310).
+coupé ainsi que pour les cigarettes et le papier à cigarettes, dans la teneur du 26 nov. 2008,
+en vigueur depuis le 1er déc. 2008 (RS 641.310). Voir aussi l'art. 3 de ladite ordonnance.
 
 23
 
@@ -1675,9 +1677,9 @@ Annexe V
 
 Tarif des droits sur le tabac
 24. Tabac
-...75
+...76
 
-75
+76
 
 24
 
