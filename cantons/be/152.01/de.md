@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/128347/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/128353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -380,13 +380,13 @@ Gesundheits- und Fürsorgedirektion
 Die Gesundheits- und Fürsorgedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der
 Gesundheit und Sozialhilfe, der Heilmittel-, Betäubungsmittel-, Lebensmittel- und Giftgesetzgebung sowie
 in Umweltbereichen.
-Art. 29
+Art. 29 [Fassung vom 31. 3. 2008]
 Justiz-, Gemeinde- und Kirchendirektion
 Die Justiz-, Gemeinde- und Kirchendirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der
 Verfassungsgebung, der Gesetzgebungskoordination, der kirchlichen Angelegenheiten, des
 Gemeindewesens, der Raumplanung, der Baupolizei, der Jugend- und Familienhilfe, der
-Verwaltungsrechtspflege, der beruflichen Vorsorge, der Stiftungsaufsicht, der kantonalen
-Sozialversicherung und des Datenschutzes.
+Verwaltungsrechtspflege, der beruflichen Vorsorge, der Stiftungsaufsicht und der kantonalen
+Sozialversicherung.
 Art. 30
 Polizei- und Militärdirektion
 Die Polizei- und Militärdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der polizeilichen
@@ -1334,3 +1334,5 @@ BAG 06–99, in Kraft am 1. 1. 2007
 BAG 07–88, in Kraft am 1. 1. 2008
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008
+31.3.2008 G
+Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
