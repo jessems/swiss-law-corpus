@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20080101-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,21 +16,24 @@ Verordnung
 814.011
 
 (UVPV)
-vom 19. Oktober 1988 (Stand am 1. Januar 2008)
+vom 19. Oktober 1988 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 9, 39 Absatz 1 und 46 des Umweltschutzgesetzes vom
-7. Oktober 19831 (USG),
+gestützt auf die Artikel 10a Absatz 3, 10c und 39 Absatz 1
+des Umweltschutzgesetzes vom 7. Oktober 19831 (USG)
+sowie in Ausführung des Übereinkommens vom 25. Februar 19912
+über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+(Espoo-Konvention),3
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
 1. Abschnitt: Gegenstand und Inhalt der Prüfung
-Art. 1
+Art. 14
 
 Errichtung neuer Anlagen
 
-Projekte für Anlagen, die im Anhang dieser Verordnung aufgeführt sind, unterliegen
-der Umweltverträglichkeitsprüfung nach Artikel 9 des USG (Prüfung).
+Der Umweltverträglichkeitsprüfung nach Artikel 10a des USG (Prüfung) unterstellt
+sind Anlagen, die im Anhang dieser Verordnung aufgeführt sind.
 Art. 2
 
 Änderungen bestehender Anlagen
@@ -62,6 +65,14 @@ für die Prüfung massgeblich ist (Art. 5).
 AS 1988 1931
 1
 SR 814.01
+2
+SR 0.814.06
+3
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+4
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 
 1
 
@@ -72,9 +83,10 @@ Schutz des ökologischen Gleichgewichts
 
 Inhalt und Zweck der Prüfung
 
-1 Bei der Prüfung wird festgestellt, ob das Projekt den bundesrechtlichen Vorschrif-
+1 Bei der Prüfung wird festgestellt, ob das Projekt den Vorschriften über den Schutz
 
-ten über den Schutz der Umwelt entspricht. Dazu gehören das USG und die Vorschriften, die den Natur- und Heimatschutz, den Landschaftsschutz, den Gewässerschutz, die Walderhaltung, die Jagd und die Fischerei betreffen.
+der Umwelt entspricht. Dazu gehören das USG und die Vorschriften, die den Naturund Heimatschutz, den Landschaftsschutz, den Gewässerschutz, die Walderhaltung,
+die Jagd, die Fischerei und die Gentechnik betreffen.5
 2 Das Ergebnis der Prüfung bildet eine Grundlage für den Entscheid über die Bewil-
 
 ligung, Genehmigung oder Konzessionierung des Vorhabens im massgeblichen Verfahren (Art. 5) sowie für weitere Bewilligungen zum Schutz der Umwelt (Art. 21).
@@ -99,7 +111,7 @@ gungs-, Genehmigungs- oder Konzessionsverfahrens über das Projekt entscheidet
 
 der nachträglichen Genehmigung von Detailplänen ausnahmsweise über wesentliche
 Umweltauswirkungen einer der UVP-Pflicht unterliegenden Anlage entschieden, so
-wird auch bei diesem Verfahrensschritt eine Prüfung durchgeführt.2
+wird auch bei diesem Verfahrensschritt eine Prüfung durchgeführt.6
 3 Soweit das massgebliche Verfahren im Anhang nicht bestimmt ist, wird es durch
 
 das kantonale Recht bezeichnet. Die Kantone wählen dasjenige Verfahren, das eine
@@ -114,10 +126,13 @@ Sieht der Anhang oder das kantonale Recht eine mehrstufige Prüfung in verschied
 durchgeführt, als die Auswirkungen des Projektes auf die Umwelt für den jeweiligen
 Entscheid bekannt sein müssen.
 
-2
+5
+6
 
 2
 
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 Satz eingefügt durch Ziff. II 7 der V vom 2. Febr. 2000 zum Bundesgesetz über die
 Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
@@ -125,44 +140,97 @@ Umweltverträglichkeitsprüfung
 
 814.011
 
-2. Kapitel: Bericht über die Auswirkungen der Anlage auf die Umwelt
-Art. 7
+3. Abschnitt:7 UVP im grenzüberschreitenden Rahmen
+Art. 6a
+1 Steht fest oder ist zu erwarten, dass die Schweiz von erheblichen grenzüberschrei-
 
-Pflicht zur Erstellung des Berichts
+tenden Auswirkungen eines ausländischen Projekts betroffen ist, so sind für die
+Ausübung der Rechte und Pflichten der Schweiz nach der Espoo-Konvention
+zuständig:
+a.
+
+das Bundesamt für Umwelt (BAFU):
+1. für die Entgegennahme der Benachrichtigung durch die Ursprungspartei
+sowie
+2. für die Übermittlung der Stellungnahmen an die Ursprungspartei bei
+Vorhaben, über die in der Schweiz eine kantonale Behörde entscheiden
+würde;
+
+b.
+
+die zuständige Behörde nach Artikel 5 Absatz 1, die in der Schweiz über das
+Vorhaben entscheiden würde, für die Wahrnehmung der übrigen Rechte und
+Pflichten; ist die zuständige Behörde nach Artikel 5 Absatz 1 eine kantonale
+Behörde, so können die Kantone eine andere Zuständigkeit festlegen.
+
+2 Entscheidet die Behörde nach Artikel 5 Absatz 1 über ein Projekt, bei dem feststeht
+
+oder zu erwarten ist, dass es erhebliche grenzüberschreitende Auswirkungen hat, so
+nimmt sie auch die Rechte und Pflichten der Schweiz als Ursprungspartei nach der
+Espoo-Konvention wahr; bei kantonalen Vorhaben können die Kantone eine andere
+Zuständigkeit festlegen. Die Behörde informiert das BAFU über die Benachrichtigung der betroffenen Partei.
+
+2. Kapitel: Bericht über die Auswirkungen der Anlage auf die Umwelt
+Art. 78
+
+Pflicht zur Erstellung des Umweltverträglichkeitsberichts
 
 Wer eine Anlage, die nach dieser Verordnung geprüft werden muss, errichten oder
-ändern will, muss bei der Projektierung einen Bericht über die Auswirkungen der
-Anlage auf die Umwelt erstellen.
-Art. 8
+ändern will, muss bei der Projektierung einen Umweltverträglichkeitsbericht über die
+Auswirkungen der Anlage auf die Umwelt (Bericht) erstellen.
+Art. 89
 
-Voruntersuchung
+Voruntersuchung und Pflichtenheft
 
-1 Der Gesuchsteller klärt zuerst in einer Voruntersuchung nach den Richtlinien der
+1 Der Gesuchsteller erarbeitet:
 
-Umweltschutzfachstelle (Art. 10) ab, welche Auswirkungen seiner Anlage die Umwelt voraussichtlich belasten können.
-2 Sind keine erheblichen Auswirkungen zu erwarten, so muss er im Bericht nur die
+a.
 
-Ergebnisse der Voruntersuchung schriftlich festhalten.
-3 Sind erhebliche Auswirkungen auf die Umwelt zu erwarten, so legt der Gesuchs-
+7
+8
+9
 
-teller der zuständigen Behörde (Art. 14) ein Pflichtenheft für die Erstellung des
-Berichts vor. Diese leitet das Pflichtenheft an die Umweltschutzfachstelle (Art. 12)
-weiter, welche dazu Stellung nimmt und den Gesuchsteller berät.
-4 Das Pflichtenheft bezeichnet die Auswirkungen, die untersucht werden müssen,
+eine Voruntersuchung, die aufzeigt, welche Auswirkungen der Anlage die
+Umwelt voraussichtlich belasten können;
 
-und legt den örtlichen und zeitlichen Rahmen für die Untersuchungen fest.
-5 Für Projekte, die von einer kantonalen Behörde geprüft werden, legt das kantonale
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 
-Recht die Frist fest, innert der die kantonale Umweltschutzfachstelle zum Pflichtenheft Stellung nimmt.3
-6 Bei Projekten, die von einer Bundesbehörde geprüft werden oder zu denen nach
+3
 
-dem Anhang das Bundesamt für Umwelt4 (Bundesamt) anzuhören ist, nimmt dieses
-innert zwei Monaten zum Pflichtenheft Stellung.5
+814.011
+b.
+
+Schutz des ökologischen Gleichgewichts
+
+ein Pflichtenheft, das aufzeigt, welche Umweltauswirkungen der Anlage im
+Bericht untersucht werden müssen, und das die vorgesehenen Untersuchungsmethoden sowie den örtlichen und zeitlichen Rahmen für die
+Untersuchungen nennt.
+
+2 Der Gesuchsteller legt der zuständigen Behörde Voruntersuchung und Pflichtenheft
+
+vor. Diese leitet die Unterlagen an die Umweltschutzfachstelle (Art. 12) weiter,
+welche dazu Stellung nimmt und den Gesuchsteller berät.
+Art. 8a10
+
+Voruntersuchung als Bericht
+
+1 Werden in der Voruntersuchung die Auswirkungen des Vorhabens auf die Umwelt
+
+und die Umweltschutzmassnahmen abschliessend ermittelt und dargestellt, so gilt die
+Voruntersuchung als Bericht.
+2 Für den Inhalt des Berichts gelten die Artikel 9 und 10. Die Behandlungsfristen
+
+richten sich nach Artikel 12b.
 Art. 9
 
 Inhalt des Berichts
 
-1 Der Bericht muss Artikel 9 Absätze 2 und 4 USG6 entsprechen.
+1 Der Bericht muss den Anforderungen nach Artikel 10b Absatz 2 USG entsprechen.11
 2 Er
 
 muss insbesondere alle Angaben enthalten, welche die zuständige Behörde
@@ -172,72 +240,123 @@ benötigt, um das Projekt gemäss Artikel 3 prüfen zu können.
 
 sowohl einzeln als auch gesamthaft und in ihrem Zusammenwirken ermitteln und
 bewerten.
-4 Er muss auch die Abklärungen berücksichtigen, die im Rahmen der Raumplanung
+4 Er muss auch darlegen, wie die Umweltabklärungen berücksichtigt sind, die im
 
-durchgeführt wurden und die den Schutz der Umwelt betreffen.
-
-3
-4
-5
-6
-
-Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-Dieser Art. ist heute aufgehoben.
-
-3
-
-814.011
+Rahmen der Raumplanung durchgeführt worden sind.12
 Art. 10
-
-Schutz des ökologischen Gleichgewichts
 
 Richtlinien der Umweltschutzfachstellen
 
-1 Für den Bericht sind die Richtlinien des Bundesamtes massgebend, wenn:7
+1 Für die Voruntersuchung, das Pflichtenheft und den Bericht sind als Vollzugshilfe
 
+die Richtlinien des BAFU massgebend, wenn:13
 a.
 
 die Prüfung von einer Bundesbehörde durchgeführt wird;
 
-b.
-
-der Bericht eine Anlage betrifft, bei deren Prüfung das Bundesamt anzuhören
-ist (Anhang), oder
-
+b.14 der Bericht eine Anlage betrifft, zu der nach dem Anhang das BAFU anzuhören ist; oder
 c.
+10
+11
+12
+13
+14
+
+4
 
 die kantonale Umweltschutzfachstelle keine eigenen Richtlinien erlassen hat.
 
-2 In den übrigen Fällen gelten für die Erstellung des Berichts die Richtlinien der
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 
-kantonalen Umweltschutzfachstelle.
+Umweltverträglichkeitsprüfung
+
+814.011
+
+2 In den übrigen Fällen sind für die Voruntersuchung, das Pflichtenheft und den
+
+Bericht als Vollzugshilfe die Richtlinien der kantonalen Umweltschutzfachstelle
+massgebend.15
 Art. 11
 
 Einreichung des Berichts
 
 Der Gesuchsteller muss den Bericht zusammen mit den Unterlagen bei der Einleitung des massgeblichen Verfahrens der zuständigen Behörde einreichen.
 
-3. Kapitel:
-Beurteilung des Berichts durch die Umweltschutzfachstellen
-Art. 12
+3. Kapitel: Aufgaben der Umweltschutzfachstellen16
+Art. 1217
 
 Zuständigkeit
 
-1 Die kantonale Umweltschutzfachstelle beurteilt die Berichte zu Projekten, die von
+1 Die kantonale Umweltschutzfachstelle beurteilt die Voruntersuchung, das Pflichten-
 
-einer kantonalen Behörde geprüft werden. Das kantonale Recht legt die Frist für die
-Beurteilung fest.8
-2 Das Bundesamt beurteilt innert fünf Monaten die Berichte zu Projekten, die von
+heft und den Bericht zu Projekten, die von einer kantonalen Behörde geprüft werden.
+2 Das BAFU beurteilt die Voruntersuchung, das Pflichtenheft und den Bericht zu
 
-einer Bundesbehörde geprüft werden. Nach Eingang der kantonalen Stellungnahme
-(Art. 14 Abs. 2) verbleiben dem Bundesamt noch mindestens zwei Monate zur
-Beurteilung. Ist die zuständige Behörde mit der Beurteilung des Bundesamtes nicht
-einverstanden, so gilt für die Bereinigung Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19979.10 11
-3 ...12
+Projekten, die von einer Bundesbehörde geprüft werden. Es berücksichtigt dabei die
+Stellungnahme des Kantons.
+3 Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, nimmt es
 
+gestützt auf die Stellungnahme der kantonalen Umweltschutzfachstelle summarisch
+zu Voruntersuchung, Pflichtenheft und Bericht Stellung.
+Art. 12a18
+
+Behandlungsfristen für Voruntersuchung und Pflichtenheft
+
+1 Bei Projekten, die von einer kantonalen Behörde geprüft werden, legt das kantonale
+
+Recht die Frist fest, innert der die kantonale Umweltschutzfachstelle zu Voruntersuchung und Pflichtenheft Stellung nimmt.
+2 Bei Projekten, die von einer Bundesbehörde geprüft werden, nimmt das BAFU zu
+
+Voruntersuchung und Pflichtenheft innert zwei Monaten Stellung. Nach Eingang der
+kantonalen Stellungnahme ist dem BAFU mindestens ein Monat für seine Stellungnahme einzuräumen.
+3 Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, nimmt es zu
+
+Voruntersuchung und Pflichtenheft innert zwei Monaten Stellung.
+
+15
+16
+17
+18
+
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+
+5
+
+814.011
+Art. 12b19
+
+Schutz des ökologischen Gleichgewichts
+
+Behandlungsfristen für den Bericht
+
+1 Bei Projekten, die von einer kantonalen Behörde geprüft werden, legt das kantonale
+
+Recht die Frist fest, innert der die kantonale Umweltschutzfachstelle zum Bericht
+Stellung nimmt.
+2 Das BAFU beurteilt innert fünf Monaten die Berichte zu Projekten, die von einer
+
+Bundesbehörde geprüft werden. Nach Eingang der kantonalen Stellungnahme sind
+dem BAFU mindestens zwei Monate für seine Stellungnahme einzuräumen.
+3 Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, beurteilt es
+
+innert zwei Monaten, ob die geplante Anlage den Vorschriften zum Schutz der
+Umwelt entspricht.
 Art. 13
 
 Gegenstand der Beurteilung
@@ -248,44 +367,14 @@ fung erforderlichen Angaben im Bericht vollständig und richtig sind.
 2 Stellt sie Mängel fest, so beantragt sie der zuständigen Behörde, vom Gesuchsteller
 
 ergänzende Abklärungen zu verlangen oder Experten beizuziehen.
-
-7
-8
-9
-10
-11
-12
-
-4
-
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-SR 172.010
-Satz eingefügt durch Ziff. II 7 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-Aufgehoben durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-
-Umweltverträglichkeitsprüfung
-
-814.011
-
 3 Sie beurteilt, ob die geplante Anlage den Vorschriften über den Schutz der Umwelt
 
-(Art. 3) entspricht. Sie teilt das Ergebnis ihrer Beurteilung der zuständigen Behörde
-mit; wenn nötig beantragt sie Auflagen und Bedingungen.
-Art. 13a13
+(Art. 3) entspricht. Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören
+ist, nimmt dieses eine summarische Beurteilung vor.20
+4 Die Umweltschutzfachstelle teilt das Ergebnis ihrer Beurteilung der zuständigen
 
-Anhörung des Bundesamtes
-
-1 Bei Projekten, zu denen nach dem Anhang das Bundesamt anzuhören ist, sorgt die
-
-zuständige Behörde dafür, dass das Bundesamt über den Bericht sowie über die
-Beurteilung der kantonalen Umweltschutzfachstelle oder einen bereinigten Entwurf
-der Beurteilung verfügt.
-2 Das Bundesamt beurteilt innert drei Monaten summarisch, ob die geplante Anlage
-
-den Vorschriften zum Schutz der Umwelt (Art. 3) entspricht.
+Behörde mit; wenn nötig beantragt sie Auflagen und Bedingungen.21
+Art. 13a22
 
 4. Kapitel: Aufgaben der zuständigen Behörde
 1. Abschnitt: Vorbereitung der Prüfung
@@ -298,11 +387,33 @@ Koordination
 der Aufgaben von Gesuchsteller und Umweltschutzfachstelle.
 2 Sie sorgt dafür, dass die Umweltschutzfachstelle über den Bericht des Gesuchstel-
 
-lers sowie über die weiteren Grundlagen des massgeblichen Verfahrens verfügt, welche dazu dienen, dass die Auswirkungen des Projektes auf die Umwelt beurteilt werden können. Bei einem Projekt, das von einer Bundesbehörde geprüft wird, gehören
-dazu auch Stellungnahmen, welche die Kantone im massgeblichen Verfahren abgeben.14
+lers sowie über die weiteren Grundlagen des massgeblichen Verfahrens verfügt, welche dazu dienen, dass die Auswirkungen des Projektes auf die Umwelt beurteilt wer19
+20
+21
+22
+
+6
+
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261). Aufgehoben durch
+Ziff. I der V vom 19. Sept. 2008, mit Wirkung seit 1. Dez. 2008 (AS 2008 4621).
+
+Umweltverträglichkeitsprüfung
+
+814.011
+
+den können. Bei einem Projekt, das von einer Bundesbehörde geprüft wird, gehören
+dazu auch Stellungnahmen, welche die Kantone im massgeblichen Verfahren abgeben.23
 3 Die Kantone können die Aufgaben der zuständigen Behörde nach den Absätzen 1
 und 2 einer andern Behörde übertragen.
+4 Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, sorgt die
 
+zuständige Behörde dafür, dass das BAFU über die Voruntersuchung, das Pflichtenheft und den Bericht sowie über die Beurteilung der kantonalen Umweltschutzfachstelle verfügt.24
 Art. 15
 
 Zugänglichkeit des Berichts
@@ -322,19 +433,7 @@ der Bericht eingesehen werden kann.
 
 Bericht kann während 30 Tagen eingesehen werden; vorbehalten bleiben
 abweichende Fristen über die Auflage im massgeblichen Verfahren.
-
-13
-14
-
-Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-
-5
-
-814.011
 Art. 16
-
-Schutz des ökologischen Gleichgewichts
 
 Anordnungen der zuständigen Behörde
 
@@ -353,11 +452,25 @@ die Vornahme ergänzender Abklärungen und den Beizug von Experten;
 
 c.
 
-den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines Berichts.
+den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines
+Berichts.
 
 3 Sie eröffnet dem Gesuchsteller den Entscheid über die Geheimhaltung von Teilen
 
 seines Berichts, bevor der Bericht öffentlich zugänglich gemacht wird.
+
+23
+24
+
+Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+
+7
+
+814.011
+
+Schutz des ökologischen Gleichgewichts
 
 2. Abschnitt:
 Durchführung der Prüfung und Entscheid über die Anlage
@@ -365,12 +478,9 @@ Art. 17
 
 Grundlagen für die Prüfung
 
-Die zuständige Behörde stützt sich bei der Prüfung auf folgende Grundlagen:15
-a.
-
-Bericht des Gesuchstellers;
-
-b.16 Stellungnahmen der Behörden, die für eine Bewilligung nach Artikel 21 oder
+Die zuständige Behörde stützt sich bei der Prüfung auf folgende Grundlagen:25
+a.26 Bericht;
+b.27 Stellungnahmen der Behörden, die für eine Bewilligung nach Artikel 21 oder
 für eine Subventionierung nach Artikel 22 zuständig sind;
 c.
 
@@ -388,6 +498,12 @@ f.
 
 allfällige Stellungnahmen von weiteren Personen, Kommissionen, Organisationen oder Behörden, soweit sie als Grundlage für die Prüfung dienen.
 
+Art. 17a28
+
+Bereinigung im Bundesverfahren
+
+Ist die zuständige Bundesbehörde mit der Beurteilung des BAFU im massgeblichen
+Verfahren nicht einverstanden, so gilt für die Bereinigung Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199729.
 Art. 18
 
 Gegenstand der Prüfung
@@ -403,28 +519,35 @@ Art. 19
 Berücksichtigung der Prüfergebnisse
 
 Die zuständige Behörde berücksichtigt die Ergebnisse der Prüfung bei ihrem Entscheid über das Gesuch im massgeblichen Verfahren.
-
-15
-16
-
-6
-
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
-
-Umweltverträglichkeitsprüfung
-
 Art. 20
-
-814.011
 
 Zugänglichkeit des Entscheides
 
 1 Die zuständige Behörde gibt bekannt, wo der Bericht, die Beurteilung der Umwelt-
 
-schutzfachstelle, die Ergebnisse einer allfälligen Anhörung des Bundesamtes sowie
-der Entscheid, soweit er die Ergebnisse der Prüfung betrifft, eingesehen werden können.17 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten sowie das
-Akteneinsichtsrecht der Beschwerdelegitimierten nach Artikel 55 USG.
+schutzfachstelle, die Ergebnisse einer allfälligen Anhörung des BAFU sowie der
+Entscheid, soweit er die Ergebnisse der Prüfung betrifft, eingesehen werden können.
+25
+26
+27
+28
+29
+
+8
+
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+SR 172.010
+
+Umweltverträglichkeitsprüfung
+
+814.011
+
+Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten sowie das Akteneinsichtsrecht 30
 2 Die Unterlagen nach Absatz 1 können während 30 Tagen eingesehen werden; vor-
 
 behalten bleiben abweichende Fristen über die Auflage im massgeblichen Verfahren.
@@ -441,14 +564,14 @@ Koordination mit anderen Bewilligungen
 folgenden Bewilligungen voraussetzt, so stellt sie der Bewilligungsbehörde alle
 nötigen Unterlagen zu, fordert sie zur Stellungnahme auf und leitet diese an die
 Umweltschutzfachstelle weiter:
-a.18 Rodungsbewilligung nach Waldgesetz vom 4. Oktober 199119,
+a.31 Rodungsbewilligung nach Waldgesetz vom 4. Oktober 199132,
 b.
 
-Bewilligung zur Beseitigung von Ufervegetation nach Natur- und Heimatschutzgesetz vom 1. Juli 196620;
+Bewilligung zur Beseitigung von Ufervegetation nach Natur- und Heimatschutzgesetz vom 1. Juli 196633;
 
-c.21 Bewilligung für technische Eingriffe in Gewässer nach dem Bundesgesetz
-vom 21. Juni 199122 über die Fischerei;
-d.23 Bewilligungen nach Gewässerschutzgesetz vom 24. Januar 199124;
+c.34 Bewilligung für technische Eingriffe in Gewässer nach dem Bundesgesetz
+vom 21. Juni 199135 über die Fischerei;
+d.36 Bewilligungen nach Gewässerschutzgesetz vom 24. Januar 199137;
 e.
 
 Deponiebewilligung nach USG.
@@ -462,16 +585,17 @@ nach Abschluss der Prüfung (Art. 18).
 nahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
 geändert haben.
 
-17
-18
-19
-20
-21
-22
-23
-24
+30
+31
+32
+33
+34
+35
+36
+37
 
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 SR 921.0
 SR 451
@@ -480,10 +604,10 @@ SR 923.0
 Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 SR 814.20
 
-7
+9
 
 814.011
-Art. 2225
+Art. 2238
 
 Schutz des ökologischen Gleichgewichts
 
@@ -493,9 +617,9 @@ Koordination mit Subventionsentscheiden
 
 mit einer Subvention des Bundes verwirklicht werden kann, die einzeln gewährt
 wird, so holt sie vor ihrem Entscheid die Stellungnahme der Subventionsbehörde des
-Bundes ein. Die Subventionsbehörde hört das Bundesamt an und berücksichtigt
-dessen Meinungsäusserung in ihrer Stellungnahme. Das Bundesamt äussert sich
-innert drei Monaten.
+Bundes ein. Die Subventionsbehörde hört das BAFU an und berücksichtigt dessen
+Meinungsäusserung in ihrer Stellungnahme. Das BAFU äussert sich innert drei
+Monaten.
 2 Die Subventionsbehörde des Bundes gewährt bei Projekten, die auf ihre Umwelt-
 
 verträglichkeit geprüft werden müssen, eine Subvention im Einzelfall erst nach
@@ -514,35 +638,40 @@ Art. 23
 
 Änderung bisherigen Rechts
 
-Die Luftfahrtverordnung vom 14. November 197326 wird wie folgt geändert:
+Die Luftfahrtverordnung vom 14. November 197339 wird wie folgt geändert:
 Art. 37 Abs. 2 Bst. c
 Aufgehoben
-Art. 2427
+Art. 2440
+
+Übergangsbestimmung zur Änderung vom 19. September 2008
+
+Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden nach altem
+Recht beurteilt.
 Art. 25
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1989 in Kraft.
 
-25
+38
 
-26
-27
+39
+40
 
-8
+10
 
 Fassung gemäss Ziff. I 12 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
 SR 748.01
-Aufgehoben durch Ziff. IV 28 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 
 814.011
 
 Umweltverträglichkeitsprüfung
 
-Anhang28
-(Art. 1, 2, 5, 10 und 13a)
+Anhang41
+(Art. 1, 2, 5, 6, 10, 12, 12a, 12b, 13, 14)
 
 UVP-Anlagen und massgebliche Verfahren
 1
@@ -553,7 +682,7 @@ Strassenverkehr
 
 Nr.
 
-Anlagetypa
+Anlagetypa)
 
 Massgebliches Verfahren
 
@@ -564,9 +693,9 @@ Nationalstrassen
 Mehrstufige UVP
 1. Stufe:
 Antragstellung durch den Bundesrat
-an die Bundesversammlung betreffend die Genehmigung der allgemeinen Linienführung und die Art
-der zu errichtenden Nationalstrassen (Art. 11 BG vom 8. März
-196029 über die Nationalstrassen)
+an die Bundesversammlung betreffend die Genehmigung der allgemeinen Linienführung und die
+Art der zu errichtenden Nationalstrassen (Art. 11 BG vom 8. März
+196042 über die Nationalstrassen)
 2. Stufe:
 Genehmigung des generellen Projektes durch den Bundesrat
 (Art. 20 BG vom 8. März 1960 über
@@ -577,14 +706,14 @@ Plangenehmigung durch das Departement (Art. 26 Abs. 1 BG vom
 
 11.2
 
-28
+41
 
-29
-30
+42
+43
 
 *) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12
 des Treibstoffzollgesetzes vom
-22. März 198530)
+22. März 198543)
 
 Durch das kantonale Recht zu
 bestimmen
@@ -594,14 +723,16 @@ Bereinigt gemäss Art. 47 Ziff. 3 der Technischen Verordnung über Abfälle vom
 Luftfahrt (SR 748.131.1), Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261), Art. 32 der V
 vom 25. Sept. 1995 über das Bewilligungsverfahren für militärische Bauten und Anlagen
 [AS 1995 4784], Ziff. II 28 der V vom 25. Nov. 1998 (AS 1999 704), Anhang 5 Ziff. 1
-der Freisetzungsverordnung vom 25. Aug. 1999 (SR 814.912), Ziff. II 7 der V vom 2.
-Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703),Anhang 7 Ziff. 2 der Kernenergieverordnung vom
-10. Dez. 2004 (SR 732.11) und Art. 71 Ziff. 2 der Seilbahnverordnung vom
-21. Dez. 2006, in Kraft seit 1. Jan. 2007 (SR 743.011).
+der Freisetzungsverordnung vom 25. Aug. 1999 (SR 814.912), Ziff. II 7 der V vom
+2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von
+Entscheidverfahren (AS 2000 703), Anhang 7 Ziff. 2 der Kernenergieverordnung vom
+10. Dez. 2004 (SR 732.11), Art. 71 Ziff. 2 der Seilbahnverordnung vom 21. Dez. 2006
+(SR 743.011) und Ziff. II der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 SR 725.11
 SR 725.116.2
 
-9
+11
 
 814.011
 
@@ -609,7 +740,7 @@ Schutz des ökologischen Gleichgewichts
 
 Nr.
 
-Anlagetypa
+Anlagetypa)
 
 Massgebliches Verfahren
 
@@ -625,7 +756,7 @@ bestimmen
 11.4
 
 Parkhäuser und -plätze für mehr
-als 300 Motorwagen
+als 500 Motorwagen
 
 Durch das kantonale Recht zu
 bestimmen
@@ -634,7 +765,8 @@ a)
 
 12
 
-Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss im massgeblichen Verfahren auch das Bundesamt für Umwelt angehört werden (Art. 13a).
+Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss
+im massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3).
 
 Schienenverkehr
 
@@ -647,10 +779,10 @@ Massgebliches Verfahren
 12.1
 
 Neue Eisenbahnlinien (Art. 4 BG
-vom 20. März 199831 über die
+vom 20. März 199844 über die
 Schweizerischen Bundesbahnen
 und Art. 5 und 6 BG vom 20. Dez.
-195732 über die Eisenbahnen)
+195745 über die Eisenbahnen)
 
 Mehrstufige UVP
 1. Stufe:
@@ -662,27 +794,24 @@ neuer Eisenbahnstrecken
 (Art. 4 Abs. 3 BG vom 20. März
 1998 über die Schweizerischen
 Bundesbahnen)
-b. Konzessionierte
-Bahnunternehmungen
+b. Konzessionierte Bauunternehmungen
 Beschlussfassung durch den
 Bundesrat betreffend die Erteilung der Konzession (Art. 6 BG
-vom 20. Dez. 195733 über die
+vom 20. Dez. 1957 über die
 Eisenbahnen)
 2. Stufe:
 Plangenehmigung durch die
-Genehmigungsbehörde34 (Art. 18
+Genehmigungsbehörde46 (Art. 18
 Abs. 1 des Eisenbahngesetzes vom
 20. Dez. 1957)
 
-31
-32
-33
-34
+44
+45
+46
 
-10
+12
 
 SR 742.31
-SR 742.101
 SR 742.101
 Die massgeblichen Verfahren für neue Eisenbahnlinien, die dem Alpentransitbeschluss
 vom 4. Okt. 1991 (SR 742.104) unterstehen, richten sich nach diesem Erlass.
@@ -717,18 +846,9 @@ oder
 beschriebenen Anlagetyp entsprechen
 12.3
 
+...
+
 13
-
-Anschlussgleise (Art. 2 BG vom
-5. Okt. 199035 über die Anschlussgleise) im Kostenvoranschlag
-(exkl. Sicherungsanlagen) von
-mehr als 40 Millionen Franken
-
-Nutzungsplan- oder Baubewilligungsverfahren (Art. 5 und 19
-BG vom 5. Okt. 1990 über die
-Anschlussgleise; Art. 5, 8 und 9
-V vom 26. Febr. 199236 über die
-Anschlussgleise)
 
 Schifffahrt
 
@@ -743,9 +863,9 @@ Massgebliches Verfahren
 Hafenanlagen für Schifffahrtsunternehmungen des öffentlichen
 Verkehrs
 
-Plangenehmigung durch das Bundesamt für Verkehr (Art. 8 Abs. 1
-BG vom 3. Okt. 197537 über die
-Binnenschifffahrt)
+Plangenehmigung durch das BAFU
+für Verkehr (Art. 8 Abs. 1 BG vom
+3. Okt. 197547 über die Binnenschifffahrt)
 
 13.2
 
@@ -758,7 +878,9 @@ bestimmen
 13.3
 
 Bootshafen mit mehr als
-100 Bootsplätzen
+100 Bootsplätzen in Seen oder
+mehr als 50 Bootsplätzen in
+Fliessgewässern
 
 Durch das kantonale Recht zu
 bestimmen
@@ -774,15 +896,11 @@ Bundesrat
 2. Stufe:
 Detailprojektierung
 
-35
-36
-37
+47
 
-SR 742.141.5
-SR 742.141.51
 SR 747.201
 
-11
+13
 
 814.011
 
@@ -803,9 +921,9 @@ Massgebliches Verfahren
 Flughäfen
 
 Plangenehmigungsverfahren
-(Art. 37 Abs. 1 des Luftfahrtgesetzes [LFG] vom 21. Dez. 194838)
+(Art. 37 Abs. 1 des Luftfahrtgesetzes, LFG vom 21. Dez. 194848)
 und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
-36d Abs. 1 LFGa)
+36d Abs. 1 LFG)a)
 
 14.2
 
@@ -813,9 +931,9 @@ Flugfelder (ausgenommen Helikopterflugfelder) mit mehr als
 15 000 Flugbewegungenb) pro Jahr
 
 Plangenehmigungsverfahren
-(Art. 37 Abs. 1 LFG) und Genehmigung des Betriebsreglementes
-(Art. 36c Abs. 1 und 36d Abs. 1
-LFGa)
+(Art. 37 Abs. 1 LFG)
+und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
+36d Abs. 1 LFG)a)
 
 14.3
 
@@ -823,16 +941,17 @@ Helikopterflugfelder mit mehr als
 1000 Flugbewegungenb) pro Jahr
 
 Plangenehmigungsverfahren
-(Art. 37 Abs. 1 LFG) und Genehmigung des Betriebsreglementes
-(Art. 36c Abs. 1 und 36d Abs. 1
-LFGa)
+(Art. 37 Abs. 1 LFG)
+und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
+36d Abs. 1 LFG)a)
 
 a)
 
 Erfolgt das Plangenehmigungsverfahren zusammen mit dem Verfahren zur Genehmigung
 des Betriebsreglementes oder wird nur eines der beiden Verfahren durchgeführt, so gilt
 dies auch für die UVP.
-b) Für den Begriff «Flugbewegungen» vergleiche Anhang 5 Ziffer 31 Absatz 3 der Lärmschutzverordnung vom 15. Dezember 1986 (SR 814.41).
+b) Als Flugbewegung zählt jede Landung und jeder Abflug; Durchstartmanöver zählen
+als zwei Flugbewegungen.
 
 2
 21
@@ -842,7 +961,7 @@ Erzeugung von Energie
 
 Nr.
 
-Anlagetyp
+Anlagetypa)
 
 Massgebliches Verfahren
 
@@ -858,16 +977,16 @@ Mehrstufige UVP
 1. Stufe:
 Rahmenbewilligungsverfahren
 (Art. 12 ff. Kernenergiegesetz vom
-21. März 200339)
+21. März 200349)
 2. Stufe:
 Baubewilligungsverfahren
 (Art. 15 ff. Kernenergiegesetz vom
 21. März 2003)
 
-38
-39
+48
+49
 
-12
+14
 
 SR 748.0
 SR 732.1
@@ -878,31 +997,48 @@ Umweltverträglichkeitsprüfung
 
 Nr.
 
-Anlagetyp
+Anlagetypa)
 
 Massgebliches Verfahren
 
 21.2
 
-*) Thermische Anlagen zur Energieerzeugung mit einer Feuerleistung von mehr als 100 MWth
-*) Speicher- und Laufkraftwerke
-sowie Pumpspeicherwerke mit
-mehr als 3 MW
+*) Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer
+pyrolytischen Leistung von
+– mehr als 100 MWth bei fossilen
+Energieträgern
+– mehr als 20 MWth bei erneuerbaren Energieträgern
+– mehr als 20 MWth bei kombinierten Energieträgern (fossil
+und erneuerbar)
+
+Durch das kantonale Recht zu
+bestimmen
+
+21.2a
+
+Vergärungsanlagen mit einer
+Behandlungskapazität von mehr
+als 5000 t Substrat (Frischsubstanz) pro Jahr
 
 Durch das kantonale Recht zu
 bestimmen
 
 21.3
 
+*) Speicher- und Laufkraftwerke
+sowie Pumpspeicherwerke mit
+einer installierten Leistung von
+mehr als 3 MW
+
 Mehrstufige UVP
 1. Stufe:
-Konzessionsverfahren40 (Art. 38
-BG vom 22. Dez. 191641 über die
-Nutzbarmachung der Wasserkräfte
-[WRG] )
+Konzessionsverfahren50 (Art. 38
+BG vom 22. Dez. 191651 über die
+Nutzbarmachung der Wasserkräfte,
+WRG)
 2. Stufe:
 Durch das kantonale Recht zu
-bestimmen42
+bestimmen52
 
 21.4
 
@@ -910,15 +1046,9 @@ Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme
 von Grundwasser) mit mehr als 5
 MWth
 
-Durch das kantonale Recht zu
-bestimmen
-
 21.5
 
-Gaswerke, Kokereien, Kohleverflüssigungsanlagen
-
-Durch das kantonale Recht zu
-bestimmen
+…
 
 21.6
 
@@ -935,6 +1065,54 @@ Erdöl, Erdgas oder Kohle
 Durch das kantonale Recht zu
 bestimmen
 
+21.8
+
+Anlagen zur Nutzung der Windenergie mit einer installierten
+Leistung von mehr als 5 MW
+
+Durch das kantonale Recht zu
+bestimmen
+
+50
+51
+52
+
+Durch das kantonale Recht zu
+bestimmen
+
+Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren
+(Art. 62 Abs. 1 WRG)
+SR 721.80
+Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren
+(Art. 62 Abs. 1 WRG)
+
+15
+
+814.011
+
+Schutz des ökologischen Gleichgewichts
+
+Nr.
+
+Anlagetypa)
+
+Massgebliches Verfahren
+
+21.9
+
+Fotovoltaikanlagen mit einer
+installierten Leistung von mehr als
+5 MW, die nicht an Gebäuden
+angebracht sind
+
+Durch das kantonale Recht zu
+bestimmen
+
+a)
+
+Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss
+im massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3).
+
 22
 
 Übertragung und Lagerung von Energie
@@ -949,34 +1127,10 @@ Massgebliches Verfahren
 
 Rohrleitungen im Sinne von
 Artikel 1 des Rohrleitungsgesetzes
-vom 4. Okt. 196343 (RLG), für die
+vom 4. Okt. 196353, RLG für die
 eine Plangenehmigung erforderlich ist
 
 Plangenehmigung durch die Aufsichtsbehörde (Art. 2 Abs. 1 RLG)
-
-40
-41
-42
-43
-
-Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren
-(Art. 62 Abs. 1 WRG)
-SR 721.80
-Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren
-(Art. 62 Abs. 1 WRG)
-SR 746.1
-
-13
-
-814.011
-
-Schutz des ökologischen Gleichgewichts
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
 
 22.2
 
@@ -988,7 +1142,7 @@ sind
 Plangenehmigung durch die
 Genehmigungsbehörde (Art. 16
 Abs. 1 des Elektrizitätsgesetzes
-vom 24. Juni 190244)
+vom 24. Juni 190254)
 
 22.3
 
@@ -1001,11 +1155,7 @@ bestimmen
 
 22.4
 
-Kohlenlager mit mehr als 50 000
-m3 Lagerkapazität
-
-Durch das kantonale Recht zu
-bestimmen
+…
 
 3
 
@@ -1019,13 +1169,31 @@ Massgebliches Verfahren
 
 30.1
 
-Werke zur Regulierung des Wasserstandes oder des Abflusses von
-natürlichen Seen von mehr als
-0,5 km2 mittlerer Seeoberfläche
-einschliesslich Betriebsvorschriften
+Werke zur Regulierung des
+Wasserstandes oder des Abflusses
+von natürlichen Seen von mehr als
+3 km2 mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
 
 Durch das kantonale Recht zu
 bestimmen
+
+53
+54
+
+16
+
+SR 746.1
+SR 734.0
+
+814.011
+
+Umweltverträglichkeitsprüfung
+
+Nr.
+
+Anlagetyp
+
+Massgebliches Verfahren
 
 30.2
 
@@ -1034,7 +1202,7 @@ Verbauungen, Eindämmungen,
 Korrektionen, Geschiebe- und
 Hochwasserrückhalteanlagen im
 Kostenvoranschlag von mehr als
-15 Millionen Franken
+10 Millionen Franken
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1057,16 +1225,6 @@ Gründen der Hochwassersicherheit)
 
 Durch das kantonale Recht zu
 bestimmen
-
-44
-
-14
-
-SR 734.0
-
-814.011
-
-Umweltverträglichkeitsprüfung
 
 4
 
@@ -1102,10 +1260,7 @@ Baubewilligungsverfahren
 
 40.3
 
-Autoshredder-Anlagen
-
-Durch das kantonale Recht zu
-bestimmen
+…
 
 40.4
 
@@ -1123,27 +1278,39 @@ Reaktordeponien
 Durch das kantonale Recht zu
 bestimmen
 
-40.6
+17
 
-Reststoffdeponien
+814.011
 
-Durch das kantonale Recht zu
-bestimmen
+Schutz des ökologischen Gleichgewichts
+
+Nr.
+
+Anlagetyp
+
+Massgebliches Verfahren
 
 40.7
 
-Anlagen zum Sortieren, Behandeln, Verwerten oder Verbrennen
-von Abfällen mit einer Behandlungskapazität von mehr als
-1000 t pro Jahr
+Abfallanlagen:
+a. Anlagen für die Trennung oder
+mechanische Behandlung von
+mehr als 10 000 t Abfällen pro
+Jahr
+b. Anlagen für die biologische
+Behandlung von mehr als
+5000 t Abfällen pro Jahr
 
 Durch das kantonale Recht zu
 bestimmen
 
+c. Anlagen für die thermische oder
+chemische Behandlung von mehr
+als 1000 t Abfällen pro Jahr
 40.8
 
-Zwischenlager für mehr als 1000 t
-flüssige oder mehr als 5000 t feste
-oder schlammförmige Sonderabfälle
+Zwischenlager für mehr als 5000 t
+Sonderabfälle
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1156,12 +1323,6 @@ eine Kapazität von mehr als
 
 Durch das kantonale Recht zu
 bestimmen
-
-15
-
-814.011
-
-Schutz des ökologischen Gleichgewichts
 
 5
 
@@ -1178,14 +1339,14 @@ der Armee
 Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
-Militärgesetzes45)
+Militärgesetzes vom 3. Feb.
+199555)
 
 50.2
 
-Armeemotorfahrzeugparks (AMP)
+Logistik-Center
 
-Plangenehmigung durch das
-Eidgenössische Departement für
+Plangenehmigung durch das Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
 Militärgesetzes)
@@ -1200,28 +1361,35 @@ Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
 Militärgesetzes)
 
+55
+
+18
+
+SR 510.10
+
+Massgebliches Verfahren
+
+814.011
+
+Umweltverträglichkeitsprüfung
+
 50.4
 
 Anlagen und Objekte der Armee,
-die einem in diesem Anhang beschriebenen Anlagetyp entsprechen
+die einem in diesem Anhang
+beschriebenen Anlagetyp entsprechen
+
+50.5
+
+…
+
+6
 
 Plangenehmigung durch das
 Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
 Militärgesetzes)
-
-50.5
-
-300-m-Schiessanlagen mit mehr als
-15 Scheiben
-
-Durch das kantonale Recht zu
-bestimmen
-
-6
-
-Massgebliches Verfahren
 
 Sport, Tourismus und Freizeit
 
@@ -1233,55 +1401,25 @@ Massgebliches Verfahren
 
 60.1
 
-Seilbahnen:
+Seilbahnen mit Bundeskonzession
 
-a. Seilbahnen mit Bundeskonzession
-Plangenehmigung durch das
-Bundesamt (Art. 3 Abs. 1 Seilbahngesetz vom 23. Juni 200646)
-
-– für die touristische Erschliessung neuer Skigebiete und
-neuer Geländekammern in
-bestehenden Skigebieten
+Plangenehmigung
+(Art. 3 Abs. 1 des Seilbahngesetzes
+vom 23. Juni 200656)
 
 60.2
 
-45
-46
-
-16
-
-– für den Zusammenschluss von
-Skigebieten
-
-b. Seilbahnen mit kantonaler
-Bewilligung
-Durch das kantonale Recht zu
-bestimmen
-
-Pistenanlagen für motorsportliche
-Veranstaltungen
+Skilifte zur Erschliessung neuer
+Geländekammern oder für den
+Zusammenschluss von Schneesportgebieten
 
 Durch das kantonale Recht zu
 bestimmen
-
-SR 510.10
-SR 743.01
-
-814.011
-
-Umweltverträglichkeitsprüfung
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
 
 60.3
 
-Skipisten mit Terrainveränderungen von mehr als 2000 m2, die
-nicht im Verfahren über Luftseilbahnen oder Skilifte beurteilt
-worden sind
+Terrainveränderungen von mehr
+als 5000 m2 für Schneesportanlagen
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1289,8 +1427,8 @@ bestimmen
 60.4
 
 Beschneiungsanlagen, sofern die
-beschneite Fläche über 5 ha
-beträgt
+beschneibare Fläche über
+50 000 m2 beträgt
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1322,19 +1460,37 @@ Löchern
 Durch das kantonale Recht zu
 bestimmen
 
+60.8
+
+Pistenanlagen für motorsportliche
+Veranstaltungen
+
+Durch das kantonale Recht zu
+bestimmen
+
+56
+
+SR 743.01
+
+19
+
+814.011
+
 7
+
+Schutz des ökologischen Gleichgewichts
 
 Industrielle Betriebe
 
 Nr.
 
-Anlagetyp
+Anlagetypa)
 
 Massgebliches Verfahren
 
 70.1
 
-* Aluminiumhütten
+*) Aluminiumhütten
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1364,36 +1520,40 @@ bestimmen
 
 70.5
 
-Anlagen zur Synthese von chemischen Produkten mit mehr als
-5000 m2 Betriebsfläche oder einer
-Produktionskapazität von mehr als
-1000 t pro Jahr
+Anlagen mit mehr als 5000 m2
+Betriebsfläche oder einer Produktionskapazität von mehr als
+1000 t pro Jahr zur Synthese von
+chemischen Produkten
+
+Durch das kantonale Recht zu
+bestimmen
+
+70.5a
+
+Anlagen mit einer Produktionskapazität von mehr als 100 t pro
+Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen
 
 Durch das kantonale Recht zu
 bestimmen
 
 70.6
 
-Anlagen für die Verarbeitung von
-chemischen Produkten mit mehr
-als 5000 m2 Betriebsfläche oder
-einer Produktionskapazität von
-mehr als 10 000 t pro Jahr
+Anlagen mit mehr als 5000 m2
+Betriebsfläche oder einer Produktionskapazität von mehr als
+10 000 t pro Jahr für die Verarbeitung von chemischen Produkten
 
 Durch das kantonale Recht zu
 bestimmen
 
-17
+70.6a
 
-814.011
+Anlagen mit einer Produktionskapazität von mehr als 10 000 t
+pro Jahr für die Verarbeitung von
+chemischen Produkten mit Pflanzenschutzmittel-, Biozid- und
+Arzneimittelwirkstoffen
 
-Schutz des ökologischen Gleichgewichts
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
+Durch das kantonale Recht zu
+bestimmen
 
 70.7
 
@@ -1417,9 +1577,29 @@ Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazitä
 Durch das kantonale Recht zu
 bestimmen
 
+20
+
+814.011
+
+Umweltverträglichkeitsprüfung
+
+Nr.
+
+Anlagetypa)
+
+Massgebliches Verfahren
+
 70.10
 
 Zementfabriken
+
+Durch das kantonale Recht zu
+bestimmen
+
+70.10a
+
+Belagswerke mit einer Produktionskapazität von mehr als
+20 000 t pro Jahr
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1443,58 +1623,42 @@ bestimmen
 
 70.13
 
-Betriebe zur Gewinnung und Verarbeitung von Asbest und asbesthaltigen Materialien
-
-Durch das kantonale Recht zu
-bestimmen
+…
 
 70.14
 
 Spanplattenwerke
 
-Durch das kantonale Recht zu
-bestimmen
-
 70.15
 
-Weitere Anlagen, deren Rohgasmassenstrom (bei Ausfall der
-Rauchgasreinigung) im Volllastbetrieb die Emissionbegrenzungen
-der Luftreinhalte-Verordnung
-a. für Stoffe nach Anhang 1
-Ziffer 5 um mehr als das
-20fache oder
-b. für andere Stoffe nach
-Anhang 1 um mehr als das
-100fache überschreitet
+…
+
+a)
+
+8
+Nr.
 
 Durch das kantonale Recht zu
 bestimmen
 
-18
-
-814.011
-
-Umweltverträglichkeitsprüfung
-
-8
+Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss
+im massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3).
 
 Andere Anlagen
-
-Nr.
-
 Anlagetyp
 
 Massgebliches Verfahren
 
 80.1
 
-Gesamtmeliorationen, das heisst
-Güterzusammenlegungen von
-mehr als 400 ha oder mit kulturtechnischen Massnahmen, wie
-Bewässerungen und Entwässerungen von Kulturland von mehr als
-20 ha oder mit Terrainveränderungen von mehr als 5 ha, sowie
-generelle landwirtschaftliche
-Gesamterschliessungsprojekte von
+Gesamtmeliorationen:
+a. Gesamtmeliorationen von mehr
+als 400 ha
+b. Gesamtmeliorationen mit
+Bewässerungen oder Entwässerungen von Kulturland von
+mehr als 20 ha oder Terrainveränderungen von mehr als
+5 ha
+c. Landwirtschaftliche Gesamterschliessungsprojekte von
 mehr als 400 ha
 
 Durch das kantonale Recht zu
@@ -1502,58 +1666,13 @@ bestimmen
 
 80.2
 
-Generelle Waldzusammenlegungsprojekte und forstliche
-Erschliessungsprojekte von mehr
-als 400 ha (gemäss Perimeter der
-Vorstudie)
+Forstliche Erschliessungsprojekte
+von mehr als 400 ha
 
 Durch das kantonale Recht zu
 bestimmen
 
-80.3
-
-Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit
-einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
-
-Durch das kantonale Recht zu
-bestimmen
-
-80.4
-
-Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr als
-– 125 Plätzen für Grossvieh
-(ausgenommen Alpställe) oder
-– 100 Plätzen für Mastkälber oder
-– 75 Plätzen für Mutterschweine
-oder
-– 500 Plätzen für Mastschweine
-oder
-– 6000 Plätzen für Legehennen
-oder
-– 6000 Plätzen für Mastpoulets
-oder
-– 1500 Masttruten
-
-Durch das kantonale Recht zu
-bestimmen
-
-80.5
-
-Einkaufszentren mit mehr als
-5000 m2 Verkaufsfläche
-
-Durch das kantonale Recht zu
-bestimmen
-
-80.6
-
-Güterumschlagsplätze und Verteilzentren mit mehr als 20 000 m2
-Lagerfläche
-
-Durch das kantonale Recht zu
-bestimmen
-
-19
+21
 
 814.011
 
@@ -1565,31 +1684,72 @@ Anlagetyp
 
 Massgebliches Verfahren
 
+80.3
+
+Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit
+einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
+
+Durch das kantonale Recht zu
+bestimmen
+
+80.4
+
+Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die
+Gesamtkapazität des Betriebs
+125 Grossvieheinheiten (GVE)
+übersteigt. Ausgenommen sind
+Alpställe. Raufutter verzehrende
+Tiere zählen nur mit dem halben
+GVE-Faktor gemäss der Landwirtschaftlichen Begriffsverordnung, LBV vom 7. Dezember
+199857)
+
+Durch das kantonale Recht zu
+bestimmen
+
+80.5
+
+Einkaufszentren und Fachmärkte
+mit einer Verkaufsfläche von
+mehr als 7500 m2
+
+Durch das kantonale Recht zu
+bestimmen
+
+80.6
+
+Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche
+von mehr als 20 000 m2 oder
+einem Lagervolumen von mehr als
+120 000 m3
+
+Durch das kantonale Recht zu
+bestimmen
+
 80.7
 
-Ortsfeste Funkanlagen47 (nur
+Ortsfeste Funkanlagen58 (nur
 Sendeeinrichtungen) mit 500 kW
 oder mehr Senderleistung
 Betriebe, in denen mit gentechnisch
-veränderten oder pathogenen
-Organismen eine Tätigkeit der
-Klasse 3 oder 4 nach der Einschliessungsverordnung vom
-25. August 199948 durchgeführt
-werden soll
+veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3
+oder 4 nach der Einschliessungsverordnung vom 25. August 199959
+durchgeführt werden soll
 
 Durch das kantonale Recht zu
 bestimmen
 
 80.8
 
-47
-48
+57
+58
+59
 
-20
+22
 
 Durch das kantonale Recht zu
 bestimmen
 
+SR 910.91
 Für die Begriffsbestimmung vergleiche Art. 2 der V vom 14. Juni 2002 über
 Fernmeldeanlagen (SR 784.101.2).
 SR 814.912
