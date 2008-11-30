@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/111233/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/111236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1670,8 +1670,14 @@ Besondere Rechnung gemäss Artikel 36.
 
 Weise der Rechnungsführung durch Dekret. Er erlässt dabei namentlich besondere Vorschriften über das
 Nachkreditwesen.
+Art. 85a [Eingefügt am 31. 3. 2008]
+e Kantonale Aufsichtsstelle für Datenschutz
+1 Die kantonale Aufsichtsstelle für Datenschutz führt eine Besondere Rechnung gemäss Artikel 36.
+2 In Abweichung von Artikel 36 Absatz 2 regelt der Grosse Rat die Art und Weise der Rechnungsführung
+
+durch Dekret.
 Art. 86
-e Grosser Rat
+f Grosser Rat [Fassung vom 31. 3. 2008]
 Der Grosse Rat führt ab dem Inkrafttreten dieses Gesetzes für die Staatskanzlei und bis zum Inkrafttreten
 einer definitiven Regelung in der Grossratsgesetzgebung eine Besondere Rechnung.
 Art. 87
@@ -1686,7 +1692,6 @@ Art. 88
 Abweichungen von gesetzlichen und fachlichen Anforderungen in der Einführungsphase
 Der Regierungsrat ist befugt, in den ersten fünf Jahren seit dem ersten teilweisen Inkrafttreten des
 Gesetzes von gesetzlichen und fachlichen Anforderungen an die Haushaltsführung abzuweichen. Er kann
-
 namentlich
 a
 
@@ -1740,6 +1745,7 @@ vom 14. 6. 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatun
 Art. 92
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
+
 1. Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und -bewirtschaftung (BSG
 153.02),
 2. Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG) (BSG
@@ -1747,7 +1753,6 @@ Folgende Erlasse werden aufgehoben:
 Art. 93
 Inkrafttreten
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
 2 Er kann das Gesetz als Ganzes oder in Teilen zeitlich und nach Organisationseinheiten gestaffelt in
 
 Kraft setzen.
@@ -1787,3 +1792,5 @@ BAG 03–115, in Kraft am 1. 1. 2004 (Art. 36 und Art 91 Abs. 3) bzw. 1. 1. 2005
 über den Grossen Rat, BAG 04–48 (II.), in Kraft am 1. 1. 2005
 4.9.2006 G
 BAG 07–36, in Kraft am 1. 4. 2007
+31.3.2008 G
+Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
