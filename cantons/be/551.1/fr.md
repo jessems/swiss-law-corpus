@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/111637/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/111648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -867,9 +867,10 @@ Art. 49
 Principe
 1 Le traitement de données personnelles par les organes de police du canton et des communes [Teneur
 
-du 11. 3. 2007] est régi par les dispositions de la loi sur la protection des données, sauf disposition contraire
+du 11. 3. 2007] est régi par les dispositions de la loi du 19 février 1986 sur la protection des données
+(LCPD) [RSB 152.04] [Teneur du 31. 3. 2008] , sauf disposition contraire du droit fédéral ou d'une loi
 
-du droit fédéral ou d'une loi spéciale, en particulier du Code de procédure pénale.
+spéciale, en particulier du Code de procédure pénale.
 2 Le Code de procédure pénale s'applique par analogie à la procédure et aux voies de recours.
 3 Sauf disposition contraire de la législation et à moins qu'une conservation plus longue ne soit dans
 
@@ -925,6 +926,7 @@ des autres données.
 
 données qu’elle gère pour l’accomplissement des tâches définies à l’article 1, alinéa 1, lettres a à e
 [Teneur du 11. 3. 2007] :
+
 a
 
 les services de la Police cantonale,
@@ -984,6 +986,10 @@ h
 
 les procédures de contrôle.
 
+6 Il tient compte à cet égard du résultat du contrôle préalable, conformément à l'article 17a LCPD.
+
+[Introduit le 31. 3. 2008]
+
 Art. 53
 Systèmes de traitement des données d'une autorité de police de la Confédération
 1 Si la Confédération prévoit le raccordement de services cantonaux à un système de traitement des
@@ -1030,6 +1036,7 @@ Rapport d'informations
 civils et militaires qui le requièrent, si la loi le prévoit ou si l'accomplissement des tâches légales incombant
 à l'autorité requérante l'exige impérativement.
 2 La requête expose le but et la nature des informations demandées et fait état des bases légales.
+
 3 En cas de doute, la Direction de la police et des affaires militaires décide de l'établissement d'un rapport
 
 d'informations.
@@ -1092,10 +1099,10 @@ Art. 58
 1 Les tiers qui prêtent assistance à la police dans l'accomplissement de ses tâches ont un droit à la
 
 réparation des dommages qu'ils ont subi de ce fait.
+
 2 Les prétentions opposables le cas échéant aux auteurs de dommages sont transférées de par la loi au
 
 canton ou à la commune pour le montant des dommages-intérêts.
-
 Art. 59
 3. Responsabilité personnelle
 1 Les organes de police du canton ou des communes ne peuvent pas être poursuivis directement par des
@@ -1156,8 +1163,8 @@ Le décret du 27 janvier 1920 sur la police locale est abrogé.
 Art. 65
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 12 septembre 1985 sur l'établissement et le séjour des Suisses (LES) [RSB 122.11]
 
+1. Loi du 12 septembre 1985 sur l'établissement et le séjour des Suisses (LES) [RSB 122.11]
 2. Loi du 20 mai 1973 sur les communes [Abrogée par L du 16. 3. 1998 sur les communes; RSB
 170.11]
 
@@ -1215,9 +1222,9 @@ aux ressources humaines transférées.
 l’intégration dans une classe de traitement, il est tenu compte autant que faire se peut de la
 rétribution antérieure.
 Des solutions particulières sont réservées pour les cadres des polices communales.
+
 3. Les premières personnes de contact de la Police cantonale pour les communes de Berne,
 Biel/Bienne, Langenthal et Berthoud sont designées d’entente entre le canton et ces communes.
-
 4. Les contrats déjà conclus entre le canton et certaines communes sont résiliés selon les
 conditions fixées dans ces contrats. Au cas où le nouveau calcul rend la même prestation plus
 chère ou moins chère qu’auparavant, le contrat doit être adapté dans les deux ans qui suivent
@@ -1250,3 +1257,5 @@ la commune de Berne, si se produit le cas prévu au chiffre 6.
 par le chiffre 5 ci-dessus uniquement à partir du transfert de la responsabilité des interventions.
 Jusqu’à ce moment-là, les communes accomplissent les tâches prévues par la présente loi selon
 la réglementation actuelle des compétences.
+31.3.2008 L
+ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
