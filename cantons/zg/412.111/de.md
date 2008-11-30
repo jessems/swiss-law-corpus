@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/112093/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/112098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 412.11
 2)
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 2
@@ -150,7 +150,7 @@ Fassung gemäss Änderung vom 23. Nov. 1999 (GS 26, 483); in Kraft am 1. Aug. 20
 2)
 
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 2
@@ -239,7 +239,7 @@ g) die operative Führung der Schule.
 Fassung gemäss Änderung vom 8. Juli 2008 (GS 29, 849); in Kraft am 1. Aug. 2008.
 
 5
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 2
@@ -325,7 +325,7 @@ kantonalen Finanzierungsentscheid, entfällt der Kantonsbeitrag.
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
 
 7
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 § 11ter 1)
@@ -412,7 +412,7 @@ für Bildung und Kultur einen Tätigkeitsbericht.1)
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 
 9
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 B. Schulzahnarzt-Dienst
@@ -495,7 +495,7 @@ Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 20
 Aufgehoben durch Änderung vom 21. Aug. 2007.
 
 11
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 § 21
@@ -582,7 +582,7 @@ Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 20
 BGS 411.2
 
 13
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 2
@@ -666,7 +666,7 @@ BGS 171.1
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 
 15
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 8. Abschnitt
@@ -749,7 +749,7 @@ Fassung gemäss Änderung vom 15. Mai 2007 (GS 29, 199); in Kraft am 26. Mai 200
 BGS 412.117
 
 17
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 3
@@ -770,12 +770,11 @@ Voraussetzung für die Gewährung von Jahresbeiträgen ist, dass die Antrag stel
 a) auf kantonaler Ebene im Bereich der Allgemeinen Weiterbildung tätig ist;
 b) nicht gewinnorientiert ist;
 c) Veranstaltungen anbietet, die öffentlich zugänglich sind;
-d) zur Zusammenarbeit und zur Koordination mit anderen Anbietern bereit
-ist;
+d) zur Zusammenarbeit und zur Koordination mit anderen Anbietern bereit ist;
 e) der Kommission Kostenbudgets und -abrechnungen offenlegt.
 f) eine angemessene Eigenleistung erbringt;
 g) in der Regel privatrechtlich organisiert ist;
-h) Eduqua zertifiziert ist.
+h) EduQua zertifiziert ist, sofern der Jahresbeitrag über Fr. 10 000.– beträgt.3)
 3
 Nicht unterstützt werden Organisationen,
 a) deren Angebote vorwiegend der Erholung, der körperlichen Ertüchtigung,
@@ -788,11 +787,12 @@ Kommission
 1
 Die Kommission Allgemeine Weiterbildung wird von der Direktion für
 Bildung und Kultur für die Dauer von vier Jahren ernannt.
-1)
-2)
-
 Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+3)
+Fassung gemäss Änderung vom 9. Dez. 2008 (GS 29, 1033); in Kraft am 1. Dez. 2008.
+1)
+2)
 
 18
 
@@ -841,7 +841,7 @@ GS 21, 151
 2)
 
 19
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 § 40
@@ -857,7 +857,7 @@ Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 
 412.111
 Anhang I
-A
+4
 Verfahren
 bei der Zuweisung von Kindern und Jugendlichen
 zu einer Sonderschulung
@@ -883,18 +883,18 @@ Schulpsychologischer Dienst
 
 Abklärung: Beurteilung des
 besonderen Bildungsbedarf
-
 Gesamtbeurteilung unter
 Einbezug der Beteiligten
+
 nein
 bei medizinischer
 Indikation
 (z.B. APD-KJ)
-bei sozialfürsorgerische
-Indikation (Sozialamt)
+bei sozialer Indikation
+(Sozialdienst)
 
-in Absprache
-mit
+Antrag auf
+Mitfinanzierung via
 Rektorin/Rektor
 
 Sonderschulung
@@ -902,7 +902,18 @@ ist notwendig?
 
 Mitteilung an Rektorin/Rektor
 
+ja
+
 Stelle für Sonderpädagogik (SfS)
+
+bei jugendstrafrechtlicher
+Indikation (Jugendanwaltschaft)
+nein
+
+Kanton
+finanziert die
+Sonderschulung
+mit?
 
 SPD stellt Antrag zuhanden der
 Stelle für Sonderpädagogik:
@@ -916,22 +927,11 @@ Beginn und Dauer
 Stellungnahme
 Erziehungsberechtigte,
 Rektorin/Rektor
-
-Kanton
-finanziert die
-Sonderschulung
-mit
-
 Finanzierungsentscheid gemäss
 Leistungsvereinbarung
 Mitteilung an Rektorin/Rektor
-Mitteilung an Institution
-
-ja
-
-bei jugendstrafrechtlicher
-Indikation (Jugendanwaltschaft)
-nein
+Kopie an Erziehungsberechtigte,
+SPD und Durchführungsstelle
 
 ja
 Die Rektorin/der Rektor entscheidet über die definitive
@@ -946,8 +946,8 @@ Zuweisung
 in Sonderschule?
 
 Mitteilung an die Erziehungsberechtigten
-Kopie an die SfS, SPD und
-Verbindungsstelle IVSE
+Beschwerdemöglichkeit
+Kopie an SfS, SPD und IVSE
 
 ja
 
@@ -970,7 +970,7 @@ Rektor
 ja
 
 21
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 412.111
 Anhang II
