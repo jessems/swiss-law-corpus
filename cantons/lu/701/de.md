@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61112/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/61115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -602,9 +602,9 @@ IX. Umweltverträglichkeitsprüfung
 
 Zuständige Behörde; massgebliches Verfahren
 
-1 Die Prüfung der Umweltverträglichkeit nach Artikel 9 Absatz 1 des Umweltschutzgesetzes wird von der
+1 Die Prüfung der Umweltverträglichkeit nach Artikel 10a des Umweltschutzgesetzes wird von der Behörde
 
-Behörde durchgeführt, die im Rahmen des massgeblichen Verfahrens über das Projekt entscheidet.
+durchgeführt, die im Rahmen des massgeblichen Verfahrens über das Projekt entscheidet. 25
 
 2 Das für die Prüfung massgebliche Verfahren wird im Anhang dieser Verordnung festgelegt, soweit es nicht
 
@@ -617,20 +617,20 @@ Verfahrensvorschriften
 
 massgeblichen Verfahrens öffentlich aufgelegt werden.
 
-2 Die Umweltschutzfachstelle nimmt zum Pflichtenheft innert einem Monat Stellung.
+2 Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem Monat Stellung. 26
 
 3 Sie beurteilt den Umweltverträglichkeitsbericht nach dem Eingang der Auflageergebnisse in der Regel
 
 innert zwei Monaten und nach dem Eingang der Stellungnahmen des Bundes, der betroffenen kantonalen
-Dienststellen und der betroffenen Gemeinde in der Regel innert einem Monat. 25
+Dienststellen und der betroffenen Gemeinde in der Regel innert einem Monat. 27
 
 X. Bearbeitungszeit
-§ 49 26
+§ 49 28
 1 Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10 Arbeitstagen zu
 
 erledigen. Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30 Arbeitstagen mit Entscheid zu erledigen.
 
-2 Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung 27 genannten Fristen.
+2 Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung 29 genannten Fristen.
 
 3 Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten
 
@@ -645,7 +645,7 @@ XI. Übergangs- und Schlussbestimmungen
 
 Übergangsbestimmung
 
-1 Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989 28 werden von der
+1 Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September 1989 30 werden von der
 
 Dienststelle Umwelt und Energie verwaltet und zur Anschaffung von Ausrüstungen für die Ölwehr
 weiterverwendet.
@@ -657,12 +657,12 @@ aufgeteilt.
 
 Aufhebung eines Erlasses
 
-Die Umweltschutzverordnung vom 29. September 1989 29 wird aufgehoben.
+Die Umweltschutzverordnung vom 29. September 1989 31 wird aufgehoben.
 § 52
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 1999 in Kraft 30 . Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Januar 1999 in Kraft 32 . Sie ist zu veröffentlichen.
 
 Luzern, 15. Dezember 1998
 
@@ -709,17 +709,20 @@ die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepart
 22 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 23 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
 24 Fassung gemäss Änderung vom 17. November 2000, in Kraft seit dem 1. Januar 2001 (G 2000 346).
-25 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-26 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
-27 SRL Nr. 736
-28 K 1989 1865 und G 1990 1 (SRL Nr. 701)
-29 K 1989 1865 und G 1990 1 (SRL Nr. 701)
-30 Vom Bund genehmigt am 24. Februar 1999.
+25 Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008 (G 2008 411).
+26 Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008 (G 2008 411).
+27 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+28 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+29 SRL Nr. 736
+30 K 1989 1865 und G 1990 1 (SRL Nr. 701)
+31 K 1989 1865 und G 1990 1 (SRL Nr. 701)
+32 Vom Bund genehmigt am 24. Februar 1999.
+
+1
 
 Anhang
 
 Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren
-
 1
 
 Verkehr
@@ -730,66 +733,38 @@ Strassenverkehr
 
 Nr.
 
-Anlagetyp
-
-*
+Anlagetyp*
 
 massgebliches Verfahren
 
-11.1 1
-11.2 2
+11.2
 
-3
+**Hauptstrassen, die mit Bundeshilfe
+ausgebaut werden (Art. 12 Treibstoffzollgesetz vom 22. März 19852)
+Andere Hochleistungs- und Hauptverkehrsstrassen (HLS und HVS)
+Parkhäuser und -plätze für mehr als
+500 Motorwagen
+
+Projektbewilligungsverfahren (§§ 69 ff.
+Strassengesetz vom 21. März 19953)
 
 11.3
-
-Andere Hochleistungsund
-Hauptverkehrsstrassen
-(HLS und HVS)
-
 11.4
-
-Parkhäuser und -plätze für Baubewilligungsverfahren (§ 196
-mehr als 300 Motorwagen Planungs- und Baugesetz vom 7.
-März 1989 [PBG] 6 )
 
 13
 
 Schifffahrt
 
-Nr.
-
 13.2
-
-Hauptstrassen, die mit
-Bundeshilfe ausgebaut
-werden (Art. 12
-Treibstoffzollgesetz vom
-22. März 1985 4 )
-
-Anlagetyp
-
-*
-
-Projektbewilligungsverfahren (§§
-69 ff. Strassengesetz vom 21.
-März 1995 5 )
-
-massgebliches Verfahren
-
-Industriehafen mit
-ortsfesten Lade- und
-Entlade-Einrichtungen
-
-Nutzungsplanungsverfahren
-(§§ 61 ff. PBG)
-
 13.3
 
-Bootshafen mit mehr als
-100 Bootsplätzen
+Industriehafen mit ortsfesten Lade- und
+Entlade-Einrichtungen
+Bootshafen mit mehr als 100 Bootsplätzen in Seen oder mehr als 50 Bootsplätzen in Fliessgewässern
 
 2
+
+Energie
 
 21
 
@@ -797,82 +772,87 @@ Erzeugung von Energie
 
 21.2
 
+**Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer pyrolytischen Leistung von
+- mehr als 100 MWth bei fossilen
+Energieträgern
+- mehr als 20 MWth bei erneuerbaren
+Energieträgern
+- mehr als 20 MWth bei kombinierten
+Energieträgern (fossil und erneuerbar)
+Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t
+Substrat (Frischsubstrat) pro Jahr
+
+21.2a
+
+Baubewilligungsverfahren (§ 196 Planungs- und Baugesetz vom 7. März
+1989 [PBG]4)
+
+Nutzungsplanungsverfahren (§§ 61 ff.
+PBG)
+
+Plangenehmigungsverfahren (Art. 7
+BG über die Arbeit in Industrie, Gewerbe und Handel [Arbeitsgesetz] vom
+13. März 19645); falls kein Plangenehmigungsverfahren durchgeführt
+werden muss: Baubewilligungsverfahren (§ 196 PBG)
+
+* Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR
+814.011)
+** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
+1
+Fassung gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Dezember 2008 (G 2008 411).
+2
+SR 725.116.2
 3
+SRL Nr. 755
+4
+SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+5
+SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-Thermische Anlagen zur
-Energieerzeugung mit einer
-Feuerleistung von mehr als
-100 MWth
+Nr.
 
-Plangenehmigungsverfahren
-(Art. 7 BG über die Arbeit in
-Industrie, Gewerbe und Handel
-[Arbeitsgesetz] vom 13. März
-1964 7 );
-falls kein
-Plangenehmigungsverfahren
-durchgeführt werden muss:
-Baubewilligungsverfahren (§
-196 PBG)
+Anlagetyp*
 
-21.3 8
+21.3
 
-3
+**Speicher- und Laufkraftwerke sowie
+Pumpspeicherwerke mit einer installierten Leistung von mehr als 3 MW
 
-Speicher- und
-Laufkraftwerke sowie
-Pumpspeicherwerke mit
-mehr als 3 MW
-
-Mehrstufige UVP:
-1. Stufe:
-in der Verordnung über die
-Umweltverträglichkeitsprüfung
-vom 19. Oktober 1988 9
-geregelt
-2. Stufe:
-Plangenehmigungsverfahren
-(Art. 7 Arbeitsgesetz), falls
-kein
-Plangenehmigungsverfahren
-durchgeführt werden muss:
-Baubewilligungsverfahren (§
-196 PBG)
-
-21.4 10
-
-Anlagen zur Nutzung der
-Erdwärme (einschliesslich
-der Wärme von
-Grundwasser) mit mehr als
-5 MWth
-
-21.5
-
-Gaswerke, Kokereien,
-Plangenehmigungsverfahren
-Kohleverflüssigungsanlagen (Art. 7 Arbeitsgesetz), falls
-3
-kein
-Erdölraffinerien
-Plangenehmigungsverfahren
-durchgeführt werden muss:
-Baubewilligungsverfahren (§
-
+21.4
 21.6
-
-Konzessionsverfahren (§§ 10
-ff. Wassernutzungs- und
-Wasserversorgungsgesetz vom
-20. Januar 2003 11 )
-
-196 PBG)
 
 21.7
 
-Anlagen zur Gewinnung
-von Erdöl, Erdgas oder
-Kohle
+21.8
+21.9
+
+massgebliches Verfahren
+
+Mehrstufige UVP:
+1. Stufe:
+in der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 19886 geregelt
+2. Stufe:
+Plangenehmigungsverfahren (Art. 7
+Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
+(§ 196 PBG)
+Anlagen zur Nutzung der Erdwärme
+Konzessionsverfahren (§§ 10 ff. Was(einschliesslich der Wärme von Grund- sernutzungs- und Wasserversorwasser) mit mehr als 5 MWth
+gungsgesetz vom 20. Januar 20037)
+**Erdölraffinerien
+Plangenehmigungsverfahren (Art. 7
+Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
+(§ 196 PBG)
+Anlagen zur Gewinnung von Erdöl,
+Plangenehmigungsverfahren (Art. 7
+Erdgas oder Kohle
+Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
+(§ 196 PBG)
+Anlagen zur Nutzung der Windenergie
+Nutzungsplanungsverfahren (§§ 61 ff.
+mit einer installierten Leistung von mehr PBG)
+als 5 MW
+Fotovoltaikanlagen mit einer installierten Leistung von mehr als 5 MW, die
+nicht an Gebäuden angebracht sind
 
 22
 
@@ -880,17 +860,20 @@ Kohle
 
 22.3
 
-Lager für Gas-, Brenn- und
-Treibstoff, die bei
-Normalbedingungen mehr
-als 50 000 m3 Gas bzw.
-5000 m3 Flüssigkeit
-enthalten
+Lager für Gas-, Brenn- und Treibstoff,
+die bei Normalbedingungen mehr als
+50000 m3 Gas bzw. 5000 m3 Flüssigkeit enthalten
 
-22.4
+Baubewilligungsverfahren (§ 196
+PBG)
 
-Kohlenlager mit mehr als
-50 000 m3 Lagerkapazität
+* Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR
+814.011)
+** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
+6
+SR 814.011
+7
+SRL Nr. 770
 
 3
 
@@ -898,317 +881,195 @@ Wasserbau
 
 Nr.
 
-Anlagetyp
-
-*
-
-Baubewilligungsverfahren (§
-196 PBG)
+Anlagetyp*
 
 massgebliches Verfahren
 
-30.1 12
+30.1
 
-Werke zur Regulierung des
-Wasserstandes oder des
-Abflusses von natürlichen
-Seen von mehr als 0,5 km2
-mittlerer Seeoberfläche
-einschliesslich
-Betriebsvorschriften
+Werke zur Regulierung des Wasserstandes oder des Abflusses von natürlichen Seen von mehr als 3 km2
+mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
+Wasserbauliche Massnahmen wie:
+Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 10 Mio. Franken
+Schüttungen in Seen von mehr als
+10000 m3
+Ausbeutung von Kies, Sand und anderem Material aus Gewässern von
+mehr als 50000 m3 pro Jahr (ohne
+einmalige Entnahme aus Gründen
+der Hochwassersicherheit)
 
-30.2 14
+Projektbewilligungsverfahren (§§ 22 ff.
+Wasserbaugesetz vom 30. Januar
+19798)
 
-Wasserbauliche
-Massnahmen wie:
-Verbauungen,
-Eindämmungen,
-Korrektionen, Geschiebeund
-Hochwasserrückhalteanlagen
-im Kostenvoranschlag von
-mehr als 15 Mio. Franken
+30.2
 
-30.3 15
-
-Schüttungen in Seen von
-mehr als 10 000 m3
-
-Projektbewilligungsverfahren
-(§§ 22 ff. Wasserbaugesetz
-vom 30. Januar 1979 13 )
-
-Bewilligungsverfahren (§§ 34
-ff. Wasserbaugesetz 13 )
-
-30.4 16
-
-Ausbeutung von Kies, Sand
-und anderem Material aus
-Gewässern von mehr als
-50 000 m3 pro Jahr (ohne
-einmalige Entnahme aus
-Gründen der
-Hochwassersicherheit)
+30.3
+30.4
 
 4
 
 Entsorgung
 
-40.3
-
-Autoschredder-Anlagen
-
 40.4
 
-Inertstoffdeponien mit einem Projektbewilligungsverfahren
-Deponievolumen von mehr
-(§ 25 EGUSG 17 )
-als 500 000 m3
+Inertstoffdeponien mit einem Deponievolumen von mehr als 500000 m3
 
 40.5
-
-Reaktordeponien
-
 40.6
-
-Reststoffdeponien
-
 40.7
 
-Anlagen zum Sortieren,
-Behandeln, Verwerten oder
-Verbrennen von Abfällen
-mit einer
-Behandlungskapazität von
-mehr als 1000 t pro Jahr
+Reaktordeponien
+Reststoffdeponien
+Abfallanlagen:
+a. Anlagen für die Trennung oder
+mechanische Behandlung von
+mehr als 10000 t Abfällen pro Jahr
+b. Anlagen für die biologische Behandlung von mehr als 5000 t Abfällen pro Jahr
+c. Anlagen für die thermische oder
+chemische Behandlung von mehr
+als 1000 t Abfällen pro Jahr
+Zwischenlager für mehr als 5000 t
+Sonderabfälle
+Abwasserreinigungsanlagen für eine
+Kapazität von mehr als 20000 Einwohnergleichwerten
 
 40.8
-
-Zwischenlager für mehr als
-1000 t flüssige oder mehr als
-5000 t feste oder
-schlammförmige
-Sonderabfälle
-
 40.9
 
-Abwasserreinigungsanlagen
-für eine Kapazität von mehr
-als 20 000
-Einwohnergleichwerten
+Bewilligungsverfahren (§§ 34 ff. Wasserbaugesetz)
 
-5
+Projektbewilligungsverfahren (§ 25
+Einführungsgesetz zum Bundesgesetz
+über den Umweltschutz vom 30. März
+1998 [EGUSG]9)
+Projektbewilligungsverfahren (§ 25
+EGUSG)
 
-Militärische Bauten und
-Anlagen
+Projektgenehmigungsverfahren (§ 20
+Einführungsgesetz zum Bundesgesetz
+über den Schutz der Gewässer vom
+27. Januar 199710)
 
-50.5
-
-300-m-Schiessanlagen mit
-mehr als 15 Scheiben
-
-Baubewilligungsverfahren (§
-196 PBG)
-
-Projektgenehmigungsverfahren
-(§ 20 Einführungsgesetz zum
-Bundesgesetz über den Schutz
-der Gewässer vom 27. Januar
-1997 18 )
-
-Baubewilligungsverfahren (§
-196 PBG)
+* Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR
+814.011)
+8
+SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+9
+SRL Nr. 700
+10
+SRL Nr. 702
 
 6
 
-Nr.
-
 Sport, Tourismus und Freizeit
 
-Anlagetyp
-
-*
-
-massgebliches Verfahren
-
+Nr.
 60.2
-
-Pistenanlagen für
-motorsportliche
-Veranstaltungen
-
 60.3
-
-Skipisten mit
-Terrainveränderung von
-mehr als 2000 m2, die
-nicht im Verfahren über
-Luftseilbahnen oder
-Skilifte beurteilt worden
-sind
-
 60.4
-
-Beschneiungsanlagen,
-sofern die beschneite
-Fläche über 5 ha beträgt
-
 60.5
-
-Sportstadien mit
-ortsfesten
-Tribünenanlagen für mehr
-als 20 000 Zuschauer
-
 60.6
 
-Vergnügungsparks mit
-einer Fläche von mehr als
-75 000 m2 oder für eine
-Kapazität von mehr als
-4000 Besuchern pro Tag
-
 60.7
+60.8
 
-Golfplätze mit neun und
-mehr Löchern
+∗
 
-7
-
-Industrielle Betriebe
-
-Nr.
-
-Anlagetyp
-
-*
-
-Baubewilligungsverfahren (§
-196 PBG)
-
-Nutzungsplanungsverfahren
-(§§ 61 ff. PBG)
+Anlagetyp*
+Skilifte zur Erschliessung neuer Geländekammern oder für den Zusammenschluss von Schneesportgebieten
+Terrainveränderungen von mehr als
+5000 m2 für Schneesportanlagen
+Beschneiungsanlagen, sofern die
+beschneibare Fläche über 50000 m2
+beträgt
+Sportstadien mit ortsfesten Tribünenanlagen für mehr als 20000 Zuschauer
+Vergnügungsparks mit einer Fläche von
+mehr als 75000 m2 oder für eine Kapazität von mehr als 4000 Besuchern pro
+Tag
+Golfplätze mit neun und mehr Löchern
+Pistenanlagen für motorsportliche Veranstaltungen
 
 massgebliches Verfahren
+Baubewilligungsverfahren (§ 196
+PBG)
+
+Nutzungsplanungsverfahren (§§ 61 ff.
+PBG)
+
+Baubewilligungsverfahren (§ 196
+PBG)
+
+Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR
+814.011)
+
+7
+Nr.
+
+Industrielle Betriebe
+Anlagetyp*
 
 70.1
 
-3
+** Aluminiumhütten
 
 70.2
-
-Stahlwerke
-
 70.3
-
-Buntmetallwerke
-
 70.4
 
-Anlagen zur Aufbereitung
-und Verhüttung von
-Schrott und Altmetallen
+Stahlwerke
+Buntmetallwerke
+Anlagen zur Aufbereitung und Verhüttung von Schrott und Altmetallen
 
 70.5
 
-Anlagen zur Synthese von
-chemischen Produkten
-mit mehr als 5000 m2
-Betriebsfläche oder einer
-Produktionskapazität von
-mehr als 1000 t pro Jahr
+Anlagen mit mehr als 5000 m2 Betriebsfläche oder einer Produktionskapazität
+von mehr als 1000 t pro Jahr zur Synthese von chemischen Produkten
+Anlagen mit einer Produktionskapazität
+von mehr als 100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen
+Anlagen mit mehr als 5000 m2 Betriebsfläche oder einer Produktionskapazität
+von mehr als 10000 t pro Jahr für die
+Verarbeitung von chemischen Produkten
+Anlagen mit einer Produktionskapazität
+von mehr als 10000 t pro Jahr für die
+Verarbeitung von chemischen Produkten mit Pflanzenschutzmittel-, Biozidund Arzneimittelwirkstoffen
+Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t
+Sprengstoff- und Munitionsfabriken
+Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5000 t im Jahr
+Zementfabriken
+Belagswerke mit einer Produktionskapazität von mehr als 20000 t pro Jahr
+Glashütten mit einer Produktionskapazität von mehr als 30000 t im Jahr
+Zellstoff-(Zellulose-)Fabriken mit einer
+Produktionskapazität von mehr als
+50000 t im Jahr
+Spanplattenwerke
+
+70.5a
 
 70.6
 
-Anlagen für die
-Verarbeitung von
-chemischen Produkten
-mit mehr als 5000 m2
-Betriebsfläche oder einer
-Produktionskapazität von
-mehr als 10 000 t pro Jahr
+70.6a
 
 70.7
-
-Chemikalienlager mit
-einer Lagerkapazität von
-mehr als 1000 t
-
 70.8
-
-Sprengstoff- und
-Munitionsfabriken
-
 70.9
-
-Schlächtereien und
-fleischverarbeitende
-Betriebe mit einer
-Produktionskapazität von
-mehr als 5000 t im Jahr
-
 70.10
-
-Zementfabriken
-
+70.10a
 70.11
-
-Glashütten mit einer
-Produktionskapazität von
-mehr als 30 000 t im Jahr
-
 70.12
-
-Zellstoff-(Zellulose-)
-Fabriken mit einer
-Produktionskapazität von
-mehr als 50 000 t im Jahr
-
-Aluminiumhütten
-
-Plangenehmigungsverfahren
-(Art. 7 Arbeitsgesetz); falls
-kein
-Plangenehmigungsverfahren
-durchgeführt werden muss:
-Baubewilligungsverfahren (§
-196 PBG)
-
-Plangenehmigungsverfahren
-(Art. 7 Arbeitsgesetz); falls
-kein
-Plangenehmigungsverfahren
-durchgeführt werden muss:
-Baubewilligungsverfahren (§
-196 PBG)
-
-70.13
-
-Betriebe zur Gewinnung
-und Verarbeitung von
-Asbest und asbesthaltigen
-Materialien
-
 70.14
 
-Spanplattenwerke
+massgebliches Verfahren
+Plangenehmigungsverfahren (Art. 7
+Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
+(§ 196 PBG)
+Plangenehmigungsverfahren (Art. 7
+Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
+(§ 196 PBG)
 
-70.15
-
-Weitere Anlagen, deren
-Rohgasmassenstrom (bei
-Ausfall der
-Rauchgasreinigung) im
-Volllastbetrieb die
-Emissionsbegrenzungen
-nach LuftreinhalteVerordnung
-a. für Stoffe nach Anhang
-1 Ziffer 5 um mehr als das
-20-fache oder
-b. für andere Stoffe nach
-Anhang 1 um mehr als
-das 100-fache
-überschreitet
+* Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR
+814.011)
+** Gemäss Artikel 12 Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt anzuhören.
 
 8
 
@@ -1216,171 +1077,76 @@ Andere Anlagen
 
 Nr.
 
+Anlagetyp*
+
 80.1
 
-Anlagetyp
-
-*
-
-massgebliches Verfahren
-
-Gesamtmeliorationen, d. h.
-Güterzusammenlegungen von
-mehr als 400 ha oder mit
-kulturtechnischen
-Massnahmen, wie
-Bewässerungen und
-Entwässerungen von
-Kulturland von mehr als 20 ha
-oder mit Terrainveränderungen
-von mehr als 5 ha, sowie
-generelle landwirtschaftliche
-Gesamterschliessungsprojekte
-von mehr als 400 ha
-
-Verfahren der Genehmigung
-des Vorprojekts (§ 75
-Kantonale
-Landwirtschaftsverordnung
-vom 3. November 1998 19 )
-
 80.2
-
-Generelle
-Waldzusammenlegungsprojekte
-und forstliche
-Erschliessungsprojekte von
-mehr als 400 ha (gemäss
-Perimeter der Vorstudie)
-
 80.3
-
-Kies- und Sandgruben,
-Steinbrüche und andere nicht
-der Energiegewinnung
-dienende Materialentnahmen
-aus dem Boden mit einem
-abbaubaren Gesamtvolumen
-von mehr als 300 000 m3
 
 80.4
 
-Anlagen für die Haltung
-Baubewilligungsverfahren (§
-landwirtschaftlicher Nutztiere
-196 PBG)
-mit mehr als
-– 125 Plätzen für Grossvieh
-(ausgenommen Alpställe)
-Oder
-– 100 Plätzen für Mastkälber
-Oder
-– 75 Plätzen für Mutterschweine
-Oder
-– 500 Plätzen für Mastschweine
-Oder
-– 6000 Plätzen für Legehennen
-Oder
-– 6000 Plätzen für Mastpoulets
-oder
-– 1500 Masttruten
-
-80.5 20
-
-Einkaufszentren mit mehr als
-5000 m2 Verkaufsfläche
-
-Bebauungsplanverfahren; falls
-kein Bebauungsplan
-erforderlich:
-Gestaltungsplanverfahren (§§
-170 ff. PBG)
-
+80.5
 80.6
 
-Güterumschlagsplätze und
-Verteilzentren mit mehr als
-20 000 m2 Lagerfläche
-
-Baubewilligungsverfahren (§
-196 PBG)
-
 80.7
+80.8
 
-Ortsfeste Funkanlagen (nur
-Sendereinrichtungen) mit 500
-kW oder mehr Senderleistung
+Gesamtmeliorationen:
+a. Gesamtmeliorationen von mehr als
+400 ha
+b. Gesamtmeliorationen mit Bewässerungen oder Entwässerungen
+von Kulturland von mehr als 20 ha
+oder Terrainveränderungen von
+mehr als 5 ha
+c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr 400
+ha
+Forstliche Erschliessungsprojekte von
+mehr als 400 ha
+Kies- und Sandgruben, Steinbrüche
+und andere nicht der Energiegewinnung dienende Materialentnahmen aus
+dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300000 m3
+Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen
+sind Alpställe. Raufutter verzehrende
+Tiere zählen nur mit dem halben GVEFaktor gemäss der Landwirtschaftlichen
+Begriffsverordnung vom 7. Dezember
+199812
+Einkaufszentren und Fachmärkte mit
+einer Verkaufsfläche von mehr als 7500
+m2
+Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche von mehr als
+20000 m2 oder einem Lagervolumen
+von mehr als 120000 m3
+Ortsfeste Funkanlagen (nur Sendereinrichtungen) mit 500 kW oder mehr
+Senderleistung
+Betriebe, in denen mit gentechnisch
+veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3 oder
+4 nach der Einschliessungsverordnung
+vom 25. August 199913 durchgeführt
+werden soll
 
-Baubewilligungsverfahren (§
-196 PBG)
+massgebliches Verfahren
+Verfahren der Genehmigung des Vorprojekts (§ 75 Kantonale Landwirtschaftsverordnung vom 3. November
+199811)
 
-80.8 21
+Baubewilligungsverfahren (§ 196
+PBG)
 
-*
+Bebauungsplanverfahren (§ 170 PBG)
+Baubewilligungsverfahren (§ 196
+PBG)
 
-Betriebe, in denen mit
-gentechnisch veränderten oder
-pathogenen Organismen eine
-Tätigkeit der Klasse 3 oder 4
-nach der
-Einschliessungsverordnung
-vom 25. August 1999 22
-durchgeführt werden soll
+Plangenehmigungsverfahren (Art. 7
+Arbeitsgesetz); falls kein Plangenehmigungsverfahren durchgeführt werden muss: Baubewilligungsverfahren
+(§ 196 PBG)
 
-Plangenehmigungsverfahren
-(Art. 7 Arbeitsgesetz), falls kein
-Plangenehmigungsverfahren
-durchgeführt werden muss:
-Baubewilligungsverfahren (§
-196 PBG)
-
-Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober
-1988 (SR 814.011) des Bundesrates.
-1
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-2
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-3
-Gemäss Artikel 13a Absatz 3 UVPV (SR 814.011) ist das Bundesamt für Umwelt, Wald und Landschaft
-anzuhören.
-4
-SR 725.116.2
-5
-SRL Nr. 755
-6
-SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-7
-SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-8
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-9
-SR 814.011
-10
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
+* Gemäss Anhang zur Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 1988 (SR
+814.011)
 11
-SRL Nr. 770
-12
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-13
-SRL NR. 760
-14
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-15
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-16
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-17
-SRL Nr. 700
-18
-SRL Nr. 702
-19
 SRL Nr. 903
-20
-Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar
-2002 (G 2001 385).
-21
-Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
-22
+12
+SR 910.91
+13
 SR 814.912
 
 Tabelle der Änderungen der Umweltschutzverordnung vom 15. Dezember 1998 (G 1998 553)
@@ -1452,7 +1218,9 @@ geändert
 6.
 7.
 8.
+9.
 
+Änderung
 Änderung
 Änderung
 Änderung
@@ -1460,7 +1228,9 @@ geändert
 8. 9. 06
 30. 11. 07
 11. 12. 07
+18. 11. 08
 
+—
 —
 —
 —
@@ -1468,6 +1238,7 @@ geändert
 G 2006 242
 G 2007 411
 G 2007 445
+G 2008 411
 
 § 41a
 § 41a
@@ -1476,9 +1247,11 @@ Anhang
 §9
 § 19
 §§ 6, 10
+§§ 47, 48, Anhang
 
 1
 
+geändert
 geändert
 geändert
 geändert
