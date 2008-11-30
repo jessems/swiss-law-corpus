@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20080101-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.111
 
 (OLL 1)
-del 10 maggio 2000 (Stato 1° gennaio 2008)
+del 10 maggio 2000 (Stato 1° dicembre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (legge, LL);
@@ -960,23 +960,26 @@ coincidano con un periodo di riposo o un periodo di riposo compensativo.
 4 In caso di sistemi di organizzazione del tempo di lavoro a tre o più squadre che
 
 prevedono la partecipazione del lavoratore a tutte le squadre, vale quanto segue:
-
-14
-
 a.
 
 la durata di una squadra non può superare 10 ore, pause incluse;
 
-b.
-
-la rotazione delle squadre si effettua dal mattino verso la sera e dalla sera
-verso la notte (rotazione in avanti). Una rotazione in senso inverso è ammessa solo in via eccezionale, se essa consente al lavoratore di disporre regolarmente di periodi di riposo settimanali più lunghi, di tre giorni o più;
-
+b.9 la rotazione delle squadre si effettua dal mattino verso la sera e dalla sera
+verso la notte (rotazione in avanti); una rotazione in senso inverso è
+ammessa solo in via eccezionale, se la maggioranza dei lavoratori interessati
+ne fa richiesta scritta;
 c.
+
+9
+
+14
 
 il lavoro straordinario giusta l’articolo 25 è ammesso solo in giorni feriali
 abitualmente liberi, sempreché non coincidano con un periodo di riposo o di
 riposo compensativo legale.
+
+Nuovo testo giusta il n. I dell'O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5181).
 
 Ordinanza 1 concernente la legge sul lavoro
 
@@ -1383,7 +1386,7 @@ d.
 sostenere i lavoratori che hanno obblighi di educazione o di assistenza conformemente all’articolo 36 della legge, affinché essi possano provvedervi
 direttamente o attraverso terzi.
 
-Capitolo 4:9 ...
+Capitolo 4:10 ...
 Art. 47 a 59
 
 Capitolo 5: Protezione speciale delle donne
@@ -1398,7 +1401,7 @@ e di maternità
 
 oltre la durata ordinaria concordata del lavoro giornaliero; questa durata non supera
 in alcun modo le nove ore.
-9
+10
 
 20
 
@@ -1517,7 +1520,7 @@ Valutazione dei rischi e informazione
 con lavori pericolosi o gravosi per la madre e il bambino giusta
 l’articolo 62 deve, mediante un esperto competente, procedere alla valutazione dei
 rischi secondo i principi dell’articolo 11a segg. dell’ordinanza del 19 dicembre
-198310 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
+198311 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
 2 La valutazione dei rischi è effettuata prima dell’assunzione di donne in un’azienda
 
 o in una parte dell’azienda giusta l’articolo 62 e in occasione di ogni modifica
@@ -1532,7 +1535,7 @@ le prescrizioni giusta l’articolo 62 capoverso 4;
 
 b.
 
-le prescrizioni dell’ordinanza 3 del 18 agosto 199311 concernente la legge; e
+le prescrizioni dell’ordinanza 3 del 18 agosto 199312 concernente la legge; e
 
 c.
 
@@ -1544,8 +1547,8 @@ malattie professionali.
 esauriente e adeguato, le donne che svolgono lavori gravosi e pericolosi sui pericoli
 e i provvedimenti connessi con la gravidanza e la maternità.
 
-10
 11
+12
 
 22
 
@@ -1628,7 +1631,7 @@ o emanato dal datore di lavoro
 
 1 La delegazione dei lavoratori è eletta liberamente se l’elezione è avvenuta secondo
 
-i principi degli articoli 5–7 della legge del 17 dicembre 199312 sulla partecipazione.
+i principi degli articoli 5–7 della legge del 17 dicembre 199313 sulla partecipazione.
 2 Se il regolamento aziendale è emanato dal datore di lavoro, un esemplare è affisso
 
 nell’azienda in luogo ben visibile o è distribuito ai lavoratori. Entro quattro settimane, i lavoratori possono esprimere per scritto il loro parere o devono essere ascoltati personalmente dal datore di lavoro.
@@ -1639,7 +1642,7 @@ Pubblicazione del regolamento aziendale
 
 1 Il regolamento aziendale va affisso nell’azienda in luogo ben visibile o distribuito
 ai lavoratori.
-2 Esso va inviato all’autorità cantonale.13
+2 Esso va inviato all’autorità cantonale.14
 
 Sezione 2: Ulteriori obblighi nei confronti dei lavoratori
 Art. 69
@@ -1659,8 +1662,8 @@ verso 1 lettera b della legge le prescrizioni della legge e della presente ordin
 materia di protezione dei giovani, di maternità e di attribuzione di periodi di riposo
 compensativi per il lavoro notturno.
 
-12
 13
+14
 
 24
 
@@ -1803,10 +1806,10 @@ Ufficio federale
 
 1 L’Ufficio federale è il servizio della Confederazione preposto alla protezione dei
 
-lavoratori. Esso esplica in particolare i seguenti compiti:14
+lavoratori. Esso esplica in particolare i seguenti compiti:15
 a.
 
-14
+15
 
 26
 
@@ -1860,7 +1863,7 @@ nelle amministrazioni pubbliche;
 j.
 
 applica la procedura di approvazione dei piani giusta gli articoli 7 e 8 della
-legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199715 sull’organizzazione
+legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199716 sull’organizzazione
 del Governo e dell’Amministrazione.
 
 2 Sempreché lo esigano i compiti di cui al capoverso 1, l’Ufficio federale ha accesso
@@ -1875,15 +1878,15 @@ assolverli.
 
 federale può prescrivere moduli uniformi per domande, permessi e
 approvazioni.
-Art. 7616
+Art. 7617
 
 Competenze regionali degli Ispettorati federali del lavoro
 
 Il Dipartimento federale dell’economia definisce le competenze regionali degli
 Ispettorati federali del lavoro conformemente all’articolo 42 capoverso 4 della legge.
 
-15
 16
+17
 
 RS 172.010
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
@@ -1913,7 +1916,7 @@ conferma.
 
 misure imposte, l’Ufficio federale adotta le misure che si impongono a spese del
 datore di lavoro e pronuncia le sanzioni penali appropriate.
-4 ...17
+4 ...18
 
 Art. 78
 
@@ -1936,7 +1939,7 @@ Compiti
 
 derazione, essa spetta alle autorità cantonali le quali devono in particolare:
 
-17
+18
 
 28
 
@@ -2026,9 +2029,9 @@ all’alta vigilanza.
 fine dell’anno di riferimento.
 4 L’autorità cantonale trasmette all’Ufficio federale una copia dei permessi concer-
 
-nenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.18
+nenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.19
 
-18
+19
 
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1347).
@@ -2213,7 +2216,7 @@ nale, sempreché ciò sia necessario per l’adempimento dei compiti. Il RA cant
 contiene i dati menzionati nel capoverso 2.
 Art. 86
 
-Sistema automatizzato di informazione e di documentazione19
+Sistema automatizzato di informazione e di documentazione20
 (art. 44b LL, art. 97a LAINF)
 
 1 Per l’elaborazione e la gestione delle attività di vigilanza ed esecuzione, l’Ufficio
@@ -2268,7 +2271,7 @@ Scambio di dati e sicurezza dei dati
 
 ciò sia necessario per l’adempimento del compito legale.
 
-19
+20
 
 32
 
@@ -2320,9 +2323,9 @@ informazione è disciplinata dalla legge del 19 giugno 1992 sulla protezione dei
 Capitolo 9: Disposizioni finali
 Sezione 1: Diritto previgente: abrogazione
 Art. 91
-L’ordinanza 1 del 14 gennaio 196620 concernente la legge sul lavoro è abrogata.
+L’ordinanza 1 del 14 gennaio 196621 concernente la legge sul lavoro è abrogata.
 
-20
+21
 
 [RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707,
 1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
@@ -2342,7 +2345,7 @@ del diritto anteriore
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore
 rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo
 2003.
-Art. 9321
+Art. 9322
 
 Sezione 3: Entrata in vigore
 Art. 94
@@ -2351,10 +2354,10 @@ Art. 94
 
 (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo
 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di
-dati personali22.
+dati personali23.
 
-21
 22
+23
 
 34
 
