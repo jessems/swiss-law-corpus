@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564"
 title: "Ordinanza 4 del 18 agosto 1993 concernente la legge sul lavoro (OLL 4) (Aziende industriali, approvazione dei piani e permesso d'esercizio)"
 short: "OLL 4"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20061101-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente la legge sul lavoro
 
 (OLL 4)
 (Aziende industriali, approvazione dei piani e permesso d’esercizio)1
-del 18 agosto 1993 (Stato 24 ottobre 2006)
+del 18 agosto 1993 (Stato 1° dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 e 40 della legge federale del 13 marzo 19642 sul lavoro
@@ -55,13 +55,9 @@ a.
 
 segherie;
 
-b.
+b.7
 
-aziende per il ricupero e riciclaggio di rifiuti;
-
-c.
-
-aziende di produzione chimico-tecnica;
+aziende di smaltimento e riciclaggio di rifiuti;
 
 RU 1993 2564
 1
@@ -79,16 +75,22 @@ Tit. abrogato dal n. I dell’O del 10 mag. 2000 (RU 2000 1636).
 6
 Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1636).
+7
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5183).
 
 1
 
 822.114
+c.
 
-Tutela dei lavoratori
+aziende di produzione chimico-tecnica;
 
 d.
 
 aziende per il taglio di pietre;
+
+Tutela dei lavoratori
 
 e.
 
@@ -106,33 +108,67 @@ h.
 
 aziende per la lavorazione del ferro;
 
-i.
+i.8
 
-zincherie;
+aziende per il trattamento di superfici, quali zincherie, officine per la tempra,
+aziende di galvanizzazione e officine di anodizzazione;
 
 k.
 
 imprese d’impregnazione del legno;
 
-l.
+l.9
 
-grandi depositi di prodotti chimici e di carburanti liquidi e gassosi.
+aziende che hanno in deposito o che travasano prodotti chimici, combustibili
+liquidi o gassosi o altri liquidi o gas facilmente infiammabili, se gli impianti
+progettati consentono di superare i quantitativi soglia fissati nell’allegato 1.1
+dell’ordinanza del 27 febbraio 199110 sulla protezione contro gli incidenti
+rilevanti;
 
-m.7
-
-aziende che utilizzano microrganismi dei gruppi 3 o 4 secondo l’articolo 3
-capoverso 2 dell’ordinanza del 25 agosto 19998 sulla protezione dei lavoratori dal pericolo derivante da microrganismi.
-
+m.11 aziende che utilizzano microrganismi dei gruppi 3 o 4 secondo l’articolo 3
+capoverso 2 dell’ordinanza del 25 agosto 199912 sulla protezione dei lavoratori dal pericolo derivante da microrganismi;
+n.13 aziende dotate di depositi o locali nei quali la composizione dell’aria differisce dallo stato naturale in modo potenzialmente nocivo, in particolare a
+causa di un tenore di ossigeno inferiore al 18 per cento;
+o.14 aziende che utilizzano attrezzature di lavoro ai sensi dell’articolo 49 capoverso 2 numeri 1, 2 o 6 dell’ordinanza del 19 dicembre 198315 sulla prevenzione degli infortuni e delle malattie professionali.
 3 La procedura d’approvazione dei piani e di permesso d’esercizio si estende alle
 
 parti di aziende e agli impianti a carattere industriale o alle aziende che rientrano
 nelle categorie menzionate al capoverso 2, come anche alle parti d’aziende e agli
 impianti direttamente connessi sul piano della costruzione o su quello materiale.
 
+8
+9
+10
+11
+
+12
+13
+14
+15
+
+2
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5183).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5183).
+RS 814.012
+Introdotta dall’art. 18 dell’O 25 ago. 1999 sulla protezione dei lavoratori dal pericolo
+derivante da microrganismi, in vigore dal 1° nov. 1999 (RS 832.321). Nuovo testo giusta
+il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+RS 832.321
+Introdotta dal n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5183).
+Introdotta dal n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5183).
+RS 832.30
+
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
+822.114
+
 Capitolo 2:
 Costruzione e trasformazione di aziende con obbligo di approvazione
-dei piani9
-Sezione 1: Disposizioni generali10
+dei piani16
+Sezione 1: Disposizioni generali17
 Art. 2
 
 Mandati a terzi
@@ -146,27 +182,7 @@ Su richiesta dell’autorità, il datore di lavoro deve presentare una perizia t
 qualora sussistano seri dubbi circa la resistenza dell’impianto progettato ai carichi e
 alle sollecitazioni che si producono durante un’utilizzazione conforme alle prescrizioni.
 
-7
-
-8
-9
-10
-
-2
-
-Introdotta dall’art. 18 dell’O 25 ago. 1999 sulla protezione dei lavoratori dal pericolo
-derivante da microrganismi, in vigore dal 1° nov. 1999 (RS 832.321). Nuovo testo giusta
-il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-RS 832.321
-Primitivo avanti art. 4. Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal
-1° ago. 2000 (RU 2000 1636).
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
-822.114
-
-Sezione 2: Locali di lavoro11
+Sezione 2: Locali di lavoro18
 Art. 4
 
 Locali sotterranei o privi di finestre
@@ -202,7 +218,22 @@ produzione.
 
 a.
 
+16
+17
+18
+
 la profondità del locale, misurata perpendicolarmente alle finestre della facciata, è relativamente esigua;
+
+Primitivo avanti art. 4. Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal
+1° ago. 2000 (RU 2000 1636).
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+
+3
+
+822.114
+
+Tutela dei lavoratori
 
 b.
 
@@ -217,7 +248,7 @@ procedimento di lavoro non pregiudica affatto, o soltanto in modo insignificante
 
 lavoro lo richiedono; essa può esigere altezze maggiori ove siano autorizzate deroghe in virtù dell’articolo 17 capoverso 3.
 
-Sezione 3: Passaggi12
+Sezione 3: Passaggi19
 Art. 6
 
 Larghezza
@@ -231,18 +262,6 @@ Rampe di scale e uscite
 1 Le rampe di scale devono essere dotate di uscite che danno direttamente sull’e-
 
 sterno.
-11
-12
-
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-
-3
-
-822.114
-
-Tutela dei lavoratori
-
 2 Devono essere predisposte le vie d’evacuazione seguenti:
 
 a.
@@ -267,13 +286,27 @@ scale.
 
 una rampa di scale e, inoltre, a un’uscita di soccorso praticabile in piena sicurezza.
 La larghezza utile dell’uscita di soccorso deve essere di almeno 0,80 metri. Se vi
-sono diversi piani interrati, l’edificio deve avere almeno due rampe di scale.13
+sono diversi piani interrati, l’edificio deve avere almeno due rampe di scale.20
 4 Se sono prescritte due o più uscite o rampe di scale, queste non devono trovarsi a
 oltre 15 metri dalle estremità dell’edificio.
 5 Negli edifici con oltre 8 piani completi o che superano i 25 metri di altezza, le
 
 necessarie rampe di scale devono essere concepite come rampe di scale di sicurezza.
-Art. 814
+
+19
+20
+
+4
+
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
+(RU 2006 4183).
+
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
+Art. 821
+
+822.114
 
 Vie d’evacuazione
 
@@ -298,21 +331,6 @@ tragitto nei corridoi. Non è misurato il tratto fra le rampe di scale e l’est
 uscite. Se le uscite dal locale non danno direttamente sull’esterno o su una rampa di
 scale, deve esserci un corridoio di collegamento. In questo caso, la lunghezza totale
 della via d’evacuazione è al massimo di 50 metri.
-
-13
-14
-
-4
-
-Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
-(RU 2006 4183).
-Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
-(RU 2006 4183).
-
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
-822.114
-
 6 I cortili interni in cui sbocca una rampa di scale o un’altra via d’evacuazione devo-
 
 no avere almeno un’uscita praticabile in piena sicurezza.
@@ -324,7 +342,7 @@ Costruzione delle rampe di scale e dei corridoi
 
 essere adeguati all’estensione e all’uso previsto dell’edificio o di parti del medesimo,
 al numero dei piani, ai pericoli che presenta l’azienda e al numero delle persone. La
-larghezza utile delle scale e dei corridoi dev’essere di almeno 1,20 metri.15
+larghezza utile delle scale e dei corridoi dev’essere di almeno 1,20 metri.22
 2 La larghezza utile di scale e passerelle di servizio che danno accesso agli impianti
 
 tecnici dev’essere di almeno 0,80 metri.
@@ -335,16 +353,32 @@ scalini devono consentire un passaggio agevole e sicuro. Per piani molto distanz
 4 Scale, passerelle e pianerottoli che non toccano la parete devono essere provvisti di
 
 ringhiera sui due lati. Le scale che toccano le pareti devono essere provviste di corrimano sui due lati. Se la scala è di larghezza inferiore a 1,5 metri basta un solo corrimano.
-5 a 7 ...16
+5 a 7 ...23
 
-Art. 1017
+21
+22
+23
+
+Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
+(RU 2006 4183).
+Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
+(RU 2006 4183).
+Abrogato dal n. I dell’O del 29 set. 2006, con effetto dal 1° nov. 2006
+(RU 2006 4183).
+
+5
+
+822.114
+Art. 1024
+
+Tutela dei lavoratori
 
 Porte e uscite con accesso a vie d’evacuazione
 
-1 Le porte d’accesso a vie d’evacuazione devono sempre essere segnalate come tali;
+1 Le porte sulle vie d’evacuazione devono sempre poter essere riconosciute come
 
-devono poter essere aperte rapidamente, nella direzione d’uscita, senza ricorrere a
-strumenti ausiliari e in modo sicuro.
+tali, essere aperte rapidamente nella direzione d’uscita senza ricorrere a strumenti
+ausiliari ed essere utilizzate in modo sicuro.25
 2 Numero,
 
 larghezza, forma e disposizione delle uscite devono essere adeguati
@@ -358,24 +392,7 @@ una larghezza utile di almeno 0,65 metri.
 3 La larghezza di porte, scale e corridoi con accesso a vie d’evacuazione non può
 
 essere ridotta al di sotto della dimensione minima prescritta né da costruzioni successive né da qualsiasi altra infrastruttura.
-
-15
-16
-17
-
-Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
-(RU 2006 4183).
-Abrogato dal n. I dell’O del 29 set. 2006, con effetto dal 1° nov. 2006
-(RU 2006 4183).
-Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
-(RU 2006 4183).
-
-5
-
-822.114
 Art. 11
-
-Tutela dei lavoratori
 
 Scale a pioli fisse
 
@@ -413,7 +430,21 @@ b.
 
 2 Le piattaforme girevoli devono essere provviste di dispositivi d’arresto infossati.
 
+24
+25
+
+6
+
+Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° nov. 2006
+(RU 2006 4183).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° dic. 2008
+(RU 2008 5183).
+
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
 Art. 14
+
+822.114
 
 Marciapiede di carico
 
@@ -433,13 +464,7 @@ Rampe
 La pendenza delle rampe va adeguata alla natura dei veicoli e dei carichi. Essa non
 deve superare il 10 per cento e, ove si tratti di veicoli a mano, il 5 per cento. Il rivestimento delle rampe dev’essere in materiale antisdrucciolevole.
 
-6
-
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
-822.114
-
-Sezione 4: Illuminazione e aerazione dei locali18
+Sezione 4: Illuminazione e aerazione dei locali26
 Art. 17
 
 Finestre
@@ -472,6 +497,16 @@ Impianti di ventilazione
 ticolare, gli impianti di evacuazione di gas, vapori, nebbie e materie solide combustibili devono essere realizzati con materiali incombustibili oppure, in determinate
 circostanze, almeno con materiali difficilmente combustibili e non devono provocare
 la formazione di scintille.
+26
+
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+
+7
+
+822.114
+
+Tutela dei lavoratori
+
 2 Gli orifizi d’evacuazione devono essere disposti in modo da escludere qualsiasi
 
 rischio d’infiammazione dovuto ad influssi esterni.
@@ -484,21 +519,11 @@ l’onda d’urto a seguito di un’eventuale esplosione non abbia ripercussioni
 facilmente accessibili e, all’occorrenza, di raccordi per l’immissione e l’evacuazione
 dell’acqua di risciacquo.
 
-18
-
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-
-7
-
-822.114
-
-Tutela dei lavoratori
-
-Sezione 5: Aziende esposte a pericoli particolari19
+Sezione 5: Aziende esposte a pericoli particolari27
 Art. 19
 
 Aziende esposte a pericoli d’incendio particolari
-a. Campo d’applicazione20
+a. Campo d’applicazione28
 
 1 Le disposizioni della presente sezione si applicano alle aziende o parti d’azienda in
 cui sono prodotte, lavorate, manipolate o depositate sostanze aggravanti l’incendio,
@@ -520,16 +545,22 @@ decomponibili e altri ossidanti.
 
 Art. 20
 
-b. Costruzione21
+b. Costruzione29
 
 1 Di norma, gli edifici o i locali devono essere costruiti con materiali resistenti al
-
 fuoco. Se la sicurezza dei lavoratori e del vicinato è garantita, gli edifici isolati a un
 solo piano possono essere edificati in costruzioni leggere con materiali incombustibili.
 2 Per garantire la protezione dei lavoratori, l’autorità può prescrivere, in funzione
 
 della natura e della quantità delle sostanze aggravanti l’incendio e dei procedimenti
 di lavoro impiegati:
+
+27
+28
+29
+
+8
+
 a.
 
 la suddivisione di edifici o locali in sezioni tagliafuoco oppure la costruzione
@@ -538,6 +569,16 @@ di edifici isolati o a un piano solo;
 b.
 
 l’osservanza di sufficienti distanze di sicurezza;
+
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
+822.114
 
 c.
 
@@ -554,27 +595,10 @@ di lavoro alle uscite, tenendo conto del grado di pericolosità.
 
 zati la produzione, la lavorazione, la manipolazione nonché il deposito in locali
 interrati di sostanze aggravanti l’incendio.
-
-19
-20
-21
-
-8
-
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
 Art. 21
 
-822.114
-
 c. Effettivo massimo dei lavoratori, installazioni d’esercizio e
-quantità di materie22
+quantità di materie30
 
 Per garantire la protezione dei lavoratori, l’autorità determina per particolari settori,
 in funzione della natura e della quantità delle sostanze aggravanti l’incendio e dei
@@ -595,14 +619,19 @@ d.
 
 i necessari provvedimenti organizzativi.
 
-...23
+...31
 Art. 22
 
 Aziende esposte a pericoli d’esplosione
-a. Campo d’applicazione24
+a. Campo d’applicazione32
 
 Le disposizioni della presente sezione si applicano alle aziende o parti d’azienda in
 cui:
+
+30
+31
+32
+
 a.
 
 durante la produzione, la lavorazione, la manipolazione e il deposito di materie combustibili possono formarsi miscele esplosive a contatto con l’aria;
@@ -616,9 +645,20 @@ c.
 
 sono prodotte, lavorate, manipolate o depositate materie esplosive.
 
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+Tit. abrogato dal n. I dell’O del 10 mag. 2000 (RU 2000 1636).
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+
+9
+
+822.114
 Art. 23
 
-b. Costruzione25
+Tutela dei lavoratori
+
+b. Costruzione33
 
 1 I locali di produzione devono, se necessario, essere provvisti di elementi di costru-
 
@@ -629,28 +669,10 @@ vicinato dell’azienda in caso di deflagrazione.
 rio, bastioni o muri di protezione oppure adottate altre misure adeguate.
 3 Il rivestimento dei pavimenti dev’esser tale da impedire la formazione di scintille.
 
-22
-23
-24
-25
-
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-Tit. abrogato dal n. I dell’O del 10 mag. 2000 (RU 2000 1636).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-
-9
-
-822.114
 Art. 24
 
-Tutela dei lavoratori
-
 c. Effettivo massimo dei lavoratori, installazioni d’esercizio e
-quantità di materie26
+quantità di materie34
 
 Per garantire la protezione dei lavoratori, l’autorità stabilisce per determinati settori,
 in funzione della natura e della quantità delle materie esplodibili nonché dei procedimenti di lavoro:
@@ -673,7 +695,7 @@ i necessari provvedimenti organizzativi.
 Art. 25
 
 d. Disposizioni supplementari per le aziende che trattano materiali
-esplosivi27
+esplosivi35
 
 1 Le aziende o parti d’azienda che producono, lavorano, manipolano o depositano
 
@@ -691,19 +713,9 @@ passanti non abbiano a lordare il pavimento.
 5 L’accesso all’area dell’azienda dev’essere impedito ai non addetti. Alle entrate,
 scritte ben visibili devono vietare l’accesso ai non addetti ai lavori.
 
-Sezione 6: Direttive e autorizzazioni di deroga alle prescrizioni28
-Art. 26
-
-Direttive
-
-1 Il Segretariato di Stato dell’economia (Ufficio federale) può elaborare direttive
-
-concernenti le esigenze menzionate nella presente ordinanza e relative alla costruzione e alla trasformazione di aziende nell’ambito dell’approvazione dei piani.29
-
-26
-27
-28
-29
+33
+34
+35
 
 10
 
@@ -711,7 +723,6 @@ Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 200
 (RU 2000 1636).
 Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1636).
-Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
 Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1636).
 
@@ -719,6 +730,14 @@ Aziende industriali, approvazione dei piani e permesso d’esercizio
 
 822.114
 
+Sezione 6: Direttive e autorizzazioni di deroga alle prescrizioni36
+Art. 26
+
+Direttive
+
+1 Il Segretariato di Stato dell’economia (Ufficio federale) può elaborare direttive
+
+concernenti le esigenze menzionate nella presente ordinanza e relative alla costruzione e alla trasformazione di aziende nell’ambito dell’approvazione dei piani.37
 2 Prima di emanare le direttive dev’essere consultata la Commissione federale del
 
 lavoro, le autorità cantonali, l’Istituto nazionale svizzero d’assicurazione contro gli
@@ -742,15 +761,15 @@ a.
 b.
 
 l’applicazione della prescrizione provocherebbe rigori eccessivi e la deroga
-non compromette la protezione dei lavoratori.30
+non compromette la protezione dei lavoratori.38
 
 2 Prima di presentare la domanda, il datore di lavoro deve consentire ai lavoratori
 interessati o a una delegazione dei medesimi in seno all’impresa di esprimere il loro
 parere. Egli deve trasmettere all’autorità il risultato di questa consultazione.
 3 Prima di concedere deroghe, l’autorità cantonale consulta l’Ufficio federale. Se
-necessario, quest’ultimo sente il parere dell’INSAI.31
+necessario, quest’ultimo sente il parere dell’INSAI.39
 
-Capitolo 3:32 Aziende industriali33
+Capitolo 3:40 Aziende industriali41
 Sezione 1: Disposizioni generali
 Art. 28
 
@@ -759,19 +778,16 @@ Definizioni
 1 Fra le aziende che producono, trasformano o trattano beni, nel senso dell’articolo 5
 
 capoverso 2 della legge, rientrano anche le aziende di incinerazione o trasformazione
-delle immondizie e quelle di approvvigionamento con acqua e di depurazione delle
-acque.
-2 Sono aziende che generano, trasformano o trasportano energia, in particolare le
+36
+37
+38
+39
+40
+41
 
-aziende del gas, le aziende elettriche, comprese le centrali sotterranee e le stazioni di
-convertitori e di trasformatori, gli impianti nucleari e le officine di pompaggio e di
-immagazzinamento negli impianti per il trasporto in condotta di combustibili e carburanti liquidi o gassosi.
-
-30
-31
-32
-33
-
+Introdotto dal n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000 (RU 2000 1636).
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
 Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1636).
 Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
@@ -783,9 +799,17 @@ Primitivo avanti art. 6.
 11
 
 822.114
-Art. 29
 
 Tutela dei lavoratori
+
+delle immondizie e quelle di approvvigionamento con acqua e di depurazione delle
+acque.
+2 Sono aziende che generano, trasformano o trasportano energia, in particolare le
+
+aziende del gas, le aziende elettriche, comprese le centrali sotterranee e le stazioni di
+convertitori e di trasformatori, gli impianti nucleari e le officine di pompaggio e di
+immagazzinamento negli impianti per il trasporto in condotta di combustibili e carburanti liquidi o gassosi.
+Art. 29
 
 Effettivo minimo di lavoratori
 
@@ -822,6 +846,9 @@ Aziende particolarmente pericolose
 
 Sono aziende che espongono a pericoli particolari la vita o la salute dei lavoratori
 (art. 5 cpv. 2 lett. c della legge) in particolare:
+
+12
+
 a.
 
 le aziende, nelle quali materie esplosive, particolarmente infiammabili o particolarmente nocive sono trasformate o immagazzinate;
@@ -831,6 +858,10 @@ b.
 le altre aziende, nelle quali il pericolo di infortuni, malattie e spossamento
 per i lavoratori è, secondo l’esperienza, particolarmente grande.
 
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
+822.114
+
 Sezione 2: Procedura di assoggettamento
 Art. 32
 
@@ -839,28 +870,17 @@ Proposta di assoggettamento
 1 L’autorità cantonale accerta ogni azienda o parte di azienda che soddisfa le condi-
 
 zioni di un’azienda industriale e ne propone all’Ufficio federale, per scritto e con
-motivazione, l’assoggettamento alle prescrizioni speciali sulle aziende industriali.34
+motivazione, l’assoggettamento alle prescrizioni speciali sulle aziende industriali.42
 2 La proposta di assoggettamento può essere fatta anche dall’INSAI.
 3 Il datore di lavoro, rispondendo a un apposito questionario, deve fornire all’autorità
 
 le informazioni sui fatti determinanti per l’assoggettamento; in tale occasione, egli
 può esprimersi sull’assoggettamento medesimo. Il questionario è allegato alla proposta.
-34
-
-12
-
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
 Art. 33
-
-822.114
 
 Decisione di assoggettamento
 
-1 ...35
+1 ...43
 2 L’assoggettamento rimane in vigore fino a quando è abrogato. Se l’azienda indu-
 
 striale è trasferita a un altro datore di lavoro, l’assoggettamento continua e la decisione è modificata di conseguenza.
@@ -886,8 +906,24 @@ speciali sulle aziende industriali o di abrogazione dell’assoggettamento è no
 al datore di lavoro dall’Ufficio federale, per scritto e con motivazione.
 2 Una copia della decisione d’assoggettamento è trasmessa all’autorità cantonale e
 
-all’INSAI.36
-Art. 3637
+all’INSAI.44
+
+42
+43
+44
+
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+Abrogato dal n. II 1 dell’O del 24 apr. 2002 (RU 2002 1347).
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+13
+
+822.114
+Art. 3645
+
+Tutela dei lavoratori
 
 Notificazione di modifiche
 
@@ -898,7 +934,7 @@ possa comportare una modifica della decisione di assoggettamento.
 
 di lavoro e la comunica all’autorità cantonale e all’INSAI.
 
-Capitolo 4:38 Approvazione dei piani e permesso d’esercizio39
+Capitolo 4:46 Approvazione dei piani e permesso d’esercizio47
 Sezione 1: Procedura di approvazione dei piani
 Art. 37
 
@@ -907,34 +943,13 @@ Domanda di approvazione dei piani
 1 La domanda di approvazione dei piani secondo l’articolo 7 capoverso 1 della legge
 
 è presentata all’autorità cantonale per scritto con i piani e la loro descrizione.
-35
-36
-37
-38
-39
-
-Abrogato dal n. II 1 dell’O del 24 apr. 2002 (RU 2002 1347).
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1636).
-Primitivo avanti art. 17.
-
-13
-
-822.114
-
-Tutela dei lavoratori
-
 2 Nel caso di una procedura secondo l’articolo 7 capoverso 4 della legge (procedura
 
 federale coordinata) la domanda è presentata all’autorità federale competente (autorità direttiva).
 3 Per gli impianti e gli edifici della Confederazione non approvati nella procedura
 
 federale coordinata la domanda di approvazione dei piani è presentata all’Ufficio
-federale.40
+federale.48
 Art. 38
 
 Piani
@@ -968,14 +983,28 @@ se si tratta di trasformazioni, i piani della costruzione anteriore, qualora que
 2 I piani secondo il capoverso 1 lettere b–d sono presentati nella scala di 1:50, 1:100
 
 o 1:200, con le misure iscritte.
-3 I piani devono indicare in particolare l’ubicazione dei posti di lavoro, delle mac-
-
-chine e dei seguenti impianti tecnici:
-
-40
+45
+46
+47
+48
 
 14
 
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+Nuovo testo giusta il n. I dell’O del 10 mag. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1636).
+Primitivo avanti art. 17.
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
+822.114
+
+3 I piani devono indicare in particolare l’ubicazione dei posti di lavoro, delle mac-
+
+chine e dei seguenti impianti tecnici:
 a.
 
 generatori di vapore, recipienti di vapore e recipienti a pressione;
@@ -1010,14 +1039,7 @@ h.
 
 gli estintori e avvertitori d’incendio.
 
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
 Art. 39
-
-822.114
 
 Descrizione dei piani
 
@@ -1064,7 +1086,13 @@ il modo di imballaggio e di trasporto di materie particolarmente infiammabili, e
 
 zione dei piani o non sono complete, sono fornite successivamente, ma al più tardi
 prima della sistemazione degli impianti cui si riferiscono.
+
+15
+
+822.114
 Art. 40
+
+Tutela dei lavoratori
 
 Approvazione dei piani
 
@@ -1083,27 +1111,13 @@ Approvazione dei piani nella procedura federale coordinata
 
 1 L’Ufficio federale è l’autorità specializzata ai sensi della procedura federale coor-
 
-dinata secondo gli articoli 62a-62c della legge del 21 marzo 199741 sull’organizzazione del Governo e dell’Amministrazione (LOGA) per valutare se è necessaria
-un’approvazione dei piani secondo gli articoli 7 o 8 della legge.42
-
-41
-42
-
-RS 172.010
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-15
-
-822.114
-
-Tutela dei lavoratori
-
+dinata secondo gli articoli 62a-62c della legge del 21 marzo 199749 sull’organizzazione del Governo e dell’Amministrazione (LOGA) per valutare se è necessaria
+un’approvazione dei piani secondo gli articoli 7 o 8 della legge.50
 2 L’autorità
 
 direttiva consulta l’Ufficio federale in ogni procedura ordinaria di
 approvazione dei piani secondo l’articolo 62a LOGA; inoltre, lo invita a collaborare
-se:43
+se:51
 a.
 
 costruzioni e impianti secondo gli articoli 7 o 8 della legge sono costruiti o
@@ -1123,11 +1137,30 @@ occupati all’interno oppure su queste costruzioni o questi impianti.
 3 Quale autorità specializzata, l’Ufficio federale esprime, all’indirizzo dell’autorità
 
 direttiva, un parere in merito alla domanda di approvazione dei piani ed è consultato
-per le discussioni relative ai piani, sempreché si tratti di questioni legate alla protezione dei lavoratori.44
+per le discussioni relative ai piani, sempreché si tratti di questioni legate alla protezione dei lavoratori.52
 4 Le altre prescrizioni sull’approvazione dei piani della legge e della presente ordi-
 
 nanza si applicano all’approvazione dei piani nell’ambito della procedura federale
 coordinata.
+
+49
+50
+51
+52
+
+16
+
+RS 172.010
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+Aziende industriali, approvazione dei piani e permesso d’esercizio
+
+822.114
 
 Sezione 2: Procedura per il permesso d’esercizio
 Art. 42
@@ -1154,20 +1187,6 @@ competente, sentito il datore di lavoro, può rilasciare il permesso subordinand
 condizioni suppletive qualora le lacune accertate espongano a pericolo la vita o la
 salute dei lavoratori.
 
-43
-44
-
-16
-
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-Aziende industriali, approvazione dei piani e permesso d’esercizio
-
-822.114
-
 3 L’autorità cantonale e le autorità federali si forniscono reciprocamente una copia
 
 dei loro permessi d’esercizio; anche l’INSAI riceve una copia del permesso d’esercizio.
@@ -1178,7 +1197,7 @@ Permesso d’esercizio nella procedura federale coordinata
 1 La procedura si svolge conformemente all’articolo 41, sempreché tale articolo non
 
 disponga diversamente.
-2 L’autorità direttiva consulta in ogni caso l’Ufficio federale:45
+2 L’autorità direttiva consulta in ogni caso l’Ufficio federale:53
 
 a.
 
@@ -1189,8 +1208,9 @@ b.
 al momento del collaudo dell’azienda o dell’impianto.
 
 3 Se il collaudo rivela lacune, l’autorità direttiva applica l’articolo 43 capoverso 2.
+
 Essa consulta l’Ufficio federale per stabilire le condizioni necessarie nel permesso
-d’esercizio per proteggere la vita e la salute dei lavoratori.46
+d’esercizio per proteggere la vita e la salute dei lavoratori.54
 
 Sezione 3: Disposizioni particolari
 Art. 45
@@ -1198,6 +1218,20 @@ Art. 45
 Trasformazione degli impianti interni
 
 È necessario chiedere l’approvazione dei piani e il permesso d’esercizio conformemente agli articoli 7 o 8 della legge anche per la trasformazione di impianti interni
+53
+54
+
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+17
+
+822.114
+
+Tutela dei lavoratori
+
 dell’azienda, in particolare tecnici, la riassegnazione di locali o la trasformazione di
 posti di lavoro, se ne deriva una modifica sostanziale o sono prevedibili accresciuti
 pericoli per la vita o la salute dei lavoratori.
@@ -1216,21 +1250,7 @@ prevista negli articoli 51 e 52 della legge.
 
 nali, una copia è trasmessa all’INSAI.
 
-45
-46
-
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-Nuovo testo giusta il n. II 1 dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-17
-
-822.114
-
-Tutela dei lavoratori
-
-Capitolo 5:47 Disposizioni finali48
+Capitolo 5:55 Disposizioni finali56
 Art. 47
 
 Disposizione transitoria
@@ -1254,8 +1274,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1993.
 
-47
-48
+55
+56
 
 18
 
