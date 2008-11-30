@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20081101-fr-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20081201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er novembre 2008)
+du 4 avril 2007 (Etat le 1er décembre 2008)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -783,8 +783,8 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 (RO 2008 3), de la DGD du 27 fév. 2008 (RO 2008 687), de la DGD du 29 mai 2008
 (RO 2008 2625), du DFF du 30 juin 2008 (RO 2008 3157), de la DGD du 30 juin 2008,
 (RO 2008 3219), du 28 juillet 2008 (RO 2008 3677), du 29 août 2008 (RO 2008 4147),
-du 30 sept. 2008 (RO 2008 4693) et du 29 oct. 2008, en vigueur depuis le 1er nov. 2008
-(RO 2008 5161).
+du 30 sept. 2008 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161) et du 26 nov. 2008, en
+vigueur depuis le 1er déc. 2008 (RO 2008 5991).
 RS 632.10 annexe
 
 11
@@ -1416,21 +1416,20 @@ corn flakes
 
 10.—
 
-—.60
-
 pour usages techniques
 
-1.—
-
 10.—
 
 10.—
 10.—
 
-7.80
+10.80
+
+—.60
 
 10.—
 4.50
+1.—
 
 631.012
 
@@ -3094,8 +3093,8 @@ de cartons d’emballages
 ou de présentoirs
 
 ––.10
-
 ––.10
+
 ––.10
 
 631.012
