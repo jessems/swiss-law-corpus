@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/111233/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/111236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -1680,13 +1680,22 @@ compte spécial conformément à l'article 36.
 
 des comptes par voie de décret. Il édicte notamment des prescriptions spéciales concernant les crédits
 supplémentaires.
+Art. 85a [Introduit le 31. 3. 2008]
+e Autorité cantonale de surveillance en matière de protection des données
+1 L’autorité cantonale de surveillance en matière de protection des données tient un compte spécial
+
+conformément à l’article 36.
+2 En dérogation à l’article 36, alinéa 2, le Grand Conseil règle les structures comptables ainsi que la tenue
+
+des comptes par voie de décret.
 Art. 86
-e Grand Conseil
+f Grand Conseil [Teneur du 31. 3. 2008]
 A compter de l'entrée en vigueur de la présente loi pour la Chancellerie d'Etat et jusqu'à l'entrée en
 vigueur d'une réglementation définitive dans la législation régissant le Grand Conseil, le Grand Conseil
 tient un compte spécial.
 Art. 87
 Suivi des bonus et malus accumulés
+
 1 Les bonus et malus inscrits au bilan des exploitations-pilotes NOG lors de l'entrée en vigueur de la
 
 présente loi continuent d'être inscrits au bilan et doivent être compensés d'ici le 31 décembre 2008 au plus
@@ -1696,7 +1705,6 @@ tard.
 chef ou à la cheffe d'office.
 Art. 88
 Dérogations aux exigences légales et techniques pendant la phase de généralisation
-
 Le Conseil-exécutif est autorisé, pendant les cinq années qui suivent la première entrée en vigueur
 partielle de la présente loi, à déroger aux prescriptions légales et techniques en matière de gestion
 financière. Il peut à cet égard notamment
@@ -1751,13 +1759,13 @@ RSB 435.11]:
 
 5. Loi du 12 mars 1997 sur le développement de l'économie (LDE) [RSB 901.1]:
 Art. 92
+
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 7 février 1990 sur la création, le plafonnement et la gestion des postes de l'administration
 (RSB 153.02),
 2. loi du 10 novembre 1987 sur les finances (LF) (RSB 620.0).
 Art. 93
-
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 2 Il peut prévoir une entrée en vigueur de toute la loi ou de certaines parties, échelonnée dans le temps et
@@ -1800,3 +1808,5 @@ Modifications
 ROB 04–48 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 1. 2005
 4.9.2006 L
 ROB 07–36 ; en vigueur dès le 1. 4. 2007
+31.3.2008 L
+ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
