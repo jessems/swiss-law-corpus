@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/126194/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/126201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -611,7 +611,8 @@ Rechtspflege betrifft,
 c
 
 die Oberaufsichtskommission des Grossen Rates für die Staatsschreiberin oder den
-Staatsschreiber und für die Ratssekretärin oder den Ratssekretär,
+Staatsschreiber, für die Ratssekretärin oder den Ratssekretär und für die Beauftragte oder den
+Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
 
 d
 
@@ -652,7 +653,6 @@ Abberufungsgerichts auf Antrag der zuständigen Behörde.
 2 Als Abberufungsgericht amtet für die Mitglieder und Ersatzmitglieder des Verwaltungsgerichts, die
 
 Mitglieder des Schiedsgerichts in Sozialversicherungsstreitigkeiten, die Mitglieder der erstinstanzlichen
-
 Gerichte, die Untersuchungsbehörden sowie die Mitglieder der Staatsanwaltschaft das Obergericht. In
 allen anderen Fällen ist das Verwaltungsgericht zuständig.
 3 Die Behörde nach Absatz 4 beantragt die Abberufung, wenn Unfähigkeit, dauerhaft ungenügende
@@ -679,7 +679,8 @@ Freiheitsentziehungen,
 b
 
 die Oberaufsichtskommission des Grossen Rates für die Staatsschreiberin oder den
-Staatsschreiber und für die Ratssekretärin oder den Ratssekretär,
+Staatsschreiber, für die Ratssekretärin oder den Ratssekretär und für die Beauftragte oder den
+Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
 
 c
 
@@ -721,6 +722,7 @@ Niederlassungsfreiheit
 2 Der Regierungsrat kann durch Verordnung für bestimmte Berufsgruppen eine grundsätzliche
 
 Wohnsitzpflicht festlegen, wenn überwiegende öffentliche Interessen es verlangen.
+
 3 Wo die Funktion dies verlangt, können die Mitarbeiterinnen und Mitarbeiter durch die
 
 Ernennungsbehörde verpflichtet werden, an einem bestimmten Ort oder in einem bestimmten Gebiet zu
@@ -1690,6 +1692,8 @@ Grundgehalt
 Anhang II
 16.9.2004 G
 BAG 05–45, in Kraft am 1. 7. 2005
-Änderung
+Änderungen
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+31.3.2008 G
+Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
