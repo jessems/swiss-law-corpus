@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/111637/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/111648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -883,9 +883,10 @@ Art. 49
 Grundsatz
 1 Das Bearbeiten von Personendaten durch die Polizeiorgane des Kantons und der Gemeinden [Fassung
 
-vom 11. 3. 2007] richtet sich nach den Bestimmungen des Datenschutzgesetzes, soweit das Bundesrecht
+vom 11. 3. 2007] richtet sich nach den Bestimmungen des Datenschutzgesetzes vom 19. Februar 1986
+(KDSG [BSG 152.04]) [Fassung vom 31. 3. 2008] , soweit das Bundesrecht oder ein Spezialgesetz,
 
-oder ein Spezialgesetz, insbesondere das Gesetz über das Strafverfahren, nichts anderes bestimmen.
+insbesondere das Gesetz über das Strafverfahren, nichts anderes bestimmen.
 2 Für das Verfahren und den Rechtsschutz gilt sinngemäss das Gesetz über das Strafverfahren.
 3 Sofern die Gesetzgebung nicht etwas anderes bestimmt und eine längere Aufbewahrungsdauer nicht im
 
@@ -1002,6 +1003,10 @@ h
 
 die Kontrollverfahren.
 
+6 Er berücksichtigt dabei das Ergebnis der Vorabkontrolle nach Artikel 17a KDSG. [Eingefügt am 31. 3.
+
+2008]
+
 Art. 53
 Datenbearbeitungssysteme einer Polizeibehörde des Bundes
 1 Sieht der Bund den Anschluss kantonaler Stellen an ein Datenbearbeitungssystem einer Polizeibehörde
@@ -1013,6 +1018,7 @@ Dienststellen.
 7.2 Polizeiliche Berichte zur Person
 Art. 54
 Handlungsfähigkeitszeugnis
+
 1 Auf Gesuch hin erstellen die Gemeinden Handlungsfähigkeitszeugnisse [Einleitungssatz Fassung vom 11.
 
 3. 2007]
@@ -1089,6 +1095,7 @@ unverzüglich schriftlich zu bestätigen.
 5 Hat das Gesuch um Vollzugshilfe eine Freiheitsentziehung zum Inhalt, ist auch die Entscheidung der
 
 zuständigen Behörde über die Zulässigkeit der Freiheitsentziehung vorzulegen oder im Gesuch zu
+
 bezeichnen.
 6 Vorbehalten bleiben besondere Bestimmungen über die Amts- und Rechtshilfe.
 
@@ -1147,6 +1154,7 @@ Art. 62
 1 Privatdetektive und Private, die gewerbsmässig Personen schützen oder Grundstücke, Gebäude,
 
 gefährliche Güter und Werttransporte bewachen, sind verpflichtet,
+
 a
 
 der Kantonspolizei [Fassung vom 11. 3. 2007] Auskunft über getroffene und geplante
@@ -1207,12 +1215,12 @@ Anhang
 8.6.1997 G
 BAG 97–135, in Kraft am 1. 1. 1998
 Änderungen
+
 11.6.2001 G
 über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
 25.3.2002 G
 Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
 14.9.2004 G
-
 BAG 05–47, in Kraft am 3. 6. 2005 [RRB Nr. 1849 vom 1. Juni 2005]
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
@@ -1278,3 +1286,5 @@ der Stadt Bern auf den Kanton gemäss Ziffer 6 verschoben werden muss.
 gemäss Ziffer 5 erst ab dem jeweiligen Zeitpunkt des Übergangs der Einsatzverantwortung. Bis
 dahin erfüllen diese Gemeinden die Aufgaben nach diesem Gesetz gemäss bestehender
 Kompetenzordnung.
+31.3.2008 G
+Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
