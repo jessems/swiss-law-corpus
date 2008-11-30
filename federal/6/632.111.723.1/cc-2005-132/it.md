@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081001-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° ottobre 2008)
+del 27 gennaio 2005 (Stato 1° dicembre 2008)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -173,13 +173,13 @@ BUT
 225.95
 603.20
 
-214.25
-272.20
-705.85
+260.60
+391.25
+761.70
 
-214.25
-242.20
-645.85
+260.60
+361.25
+701.70
 
 3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 
@@ -191,7 +191,7 @@ BUT
 2
 
 Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 31 lug. 2008
-(RU 2008 4149) e del 30 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4695).
+(RU 2008 4149) e del 13 gen. 2009, in vigore dal 1° dic. 2008 (RU 2009 377).
 RS 632.10, all.
 N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
 e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
@@ -266,11 +266,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-449.00
+779.80
 
 =
 
-621.90
+754.00
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso.
 Esportazioni verso gli Stati membri dell’UE
@@ -331,20 +331,20 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-858.40
+921.50
 
 =
 
-196.10
+606.60
 
+5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
+interni.
 3
 
 632.111.723.1
 
 Tariffa doganale svizzera
 
-5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
-interni.
 6. In deroga alle cifre 3–5 di cui sopra, per le seguenti materie prime del latte sono
 valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
 tenore, in peso, di acqua eccedente 60 % e venga esportato in uno Stato membro
@@ -408,6 +408,9 @@ ex
 4029
 6010
 6021
+6028
+9019
+9022
 ex
 
 4
@@ -445,17 +448,20 @@ verso altri Paesi
 0
 0
 0
+0
+0
+0
 
 215.15
 82.95a
 156.73
 43.23
-52.80
-52.80
-52.80
-52.80
-52.80
-52.80
+57.90
+57.90
+57.90
+57.90
+57.90
+57.90
 28.80
 17.17c
 17.09c
@@ -472,6 +478,9 @@ verso altri Paesi
 23.21c
 18.89c
 53.55c
+11.00c
+17.17c
+3.33c
 
 632.111.723.1
 
@@ -483,9 +492,6 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
-6028
-9019
-9022
 9023
 9028
 9031
@@ -509,16 +515,10 @@ gli Stati membri dell’UE
 0
 0
 0
-0
-0
-0
 
 Per le esportazioni
 verso altri Paesi
 
-11.00c
-17.17c
-3.33c
 10.20c
 18.89c
 53.55c
