@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordonnance du 26 janvier 1972 sur le travail dans les entreprises de transports publics (Ordonnance relative à la loi sur la durée du travail, OLDT)"
 short: "OLDT"
 lang: "fr"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20081020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20081020-fr-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20081201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de transports publics
 822.211
 
 (Ordonnance relative à la loi sur la durée du travail, OLDT)1
-du 26 janvier 1972 (Etat le 20 octobre 2008)
+du 26 janvier 1972 (Etat le 1er décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 21 et 23 de la loi fédérale du 8 octobre 1971
@@ -326,18 +326,21 @@ quotidien peut être de sept heures en moyenne annuelle.19
 4 La durée moyenne du travail des aides privés occupés par les buralistes postaux,
 
 par les titulaires d’agences postales, ainsi que par les porteurs d’exprès et de télégrammes peut être portée à huit heures par jour au cours d’une période de vingt-huit
-
+jours, à condition qu’elle ne dépasse pas sept heures, calculée sur toute l’année.20 En
 16
 17
 18
 19
+20
 
 Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
 Introduit par le ch. I de l’O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4545).
-Introduit par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+(RO 1987 738).
 
 5
 
@@ -345,7 +348,6 @@ Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
 
 Protection des travailleurs
 
-jours, à condition qu’elle ne dépasse pas sept heures, calculée sur toute l’année.20 En
 cas de circonstances spéciales, la disposition sur la prolongation d’une heure de la
 durée du travail, prévue à l’al. 2, peut être invoquée.
 5 La durée moyenne du travail des conducteurs de véhicules à moteur occupés dans
@@ -378,7 +380,6 @@ peut être prolongée au total de quarante minutes au plus.23
 4 La prolongation de la durée du travail conformément à l’art. 4, al. 2, de la loi est
 autorisée dans les services suivants:
 
-20
 21
 22
 23
@@ -403,8 +404,12 @@ c.
 
 pour les téléphériques
 dans tous les services;
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
-(RO 1987 738).
+
+d.
+
+pour les entreprises d’automobiles
+service du roulement;
+
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
@@ -413,12 +418,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1
 
 Durée du travail dans les entreprises de transports publics – O
 
-d.
-
 822.211
-
-pour les entreprises d’automobiles
-service du roulement;
 
 e.24 pour les entreprises accessoires
 service des wagons-restaurants,
@@ -471,28 +471,27 @@ le lundi.
 
 de la répartition pour les services de piquet ne peuvent être opérées qu’avec leur
 accord.
+6 Pendant un jour de repos, ainsi que pendant le tour de repos visé par l’art. 10, al. 4,
+
+de la loi, un employé ne peut pas être attribué au service de piquet; il en va de même
+le jour où il a un service de nuit.
 24
 25
 26
 
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 2918).
-Introduit par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
-Introduit par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
 
 7
 
 822.211
+Art. 8c27
 
 Protection des travailleurs
-
-6 Pendant un jour de repos, ainsi que pendant le tour de repos visé par l’art. 10, al. 4,
-
-de la loi, un employé ne peut pas être attribué au service de piquet; il en va de même
-le jour où il a un service de nuit.
-Art. 8c27
 
 Durée du travail en cas de service de piquet
 
@@ -536,6 +535,9 @@ Travail supplémentaire
 six jours par des congés de même durée. L’entreprise et le travailleur conviennent de
 la date de la compensation, avec, le cas échéant, une prolongation du. délai prescrit.
 Si la compensation ne peut s’opérer dans ce délai, l’indemnisation se fera en espèces.30
+2 Le temps de travail supplémentaire accompli dans une période de vingt-huit jours
+
+doit être additionné et compensé conformément à l’al. 1. En cas de faible dépassement du temps de travail prévu au tableau de service, une autre forme de compensation peut être convenue entre l’entreprise et les travailleurs ou leurs représentants.
 
 27
 28
@@ -544,12 +546,12 @@ Si la compensation ne peut s’opérer dans ce délai, l’indemnisation se fera
 
 8
 
-Introduit par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
-Introduit par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
-Introduit par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 
@@ -557,9 +559,6 @@ Durée du travail dans les entreprises de transports publics – O
 
 822.211
 
-2 Le temps de travail supplémentaire accompli dans une période de vingt-huit jours
-
-doit être additionné et compensé conformément à l’al. 1. En cas de faible dépassement du temps de travail prévu au tableau de service, une autre forme de compensation peut être convenue entre l’entreprise et les travailleurs ou leurs représentants.
 3 L’indemnité en espèces est calculée sur la base du salaire horaire avec un supplé-
 
 ment d’au moins 25 %.
@@ -607,15 +606,21 @@ au 31 octobre, moyennant une convention écrite entre l’entreprise et les repr
 3 Dans les cas suivants, le tour de service ne doit pas dépasser treize heures en
 
 moyenne pour vingt-huit jours, ni excéder quatorze heures à des jours isolés:
-a.
 
 31
 32
 33
 34
 
+a.
+
 sur certaines lignes exploitées par des entreprises dont la durée
 d’exploitation quotidienne est de plus de douze, mais au maximum de quatorze heures;
+
+b.
+
+dans les entreprises de transports en commun locaux ou suburbains, pour assurer, avec le même personnel, le trafic de pointe du matin et du soir;
+
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
 (RO 1987 738).
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
@@ -627,10 +632,6 @@ Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
 822.211
 
 Protection des travailleurs
-
-b.
-
-dans les entreprises de transports en commun locaux ou suburbains, pour assurer, avec le même personnel, le trafic de pointe du matin et du soir;
 
 c.
 
@@ -692,6 +693,9 @@ a.
 la structure des horaires l’exige dans le service du roulement des chemins de
 fer à crémaillère à vocation essentiellement touristique, des funiculaires, des
 téléphériques, des téléskis, des entreprises de navigation et des entreprises
+d’automobiles assurant un service public de lignes (sans les transports en
+commun locaux et suburbains);
+
 Introduit par le ch. I de l’O du 1er nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4545).
 
@@ -699,8 +703,6 @@ Durée du travail dans les entreprises de transports publics – O
 
 822.211
 
-d’automobiles assurant un service public de lignes (sans les transports en
-commun locaux et suburbains);
 b.
 
 des durées d’occupation étendues et conditionnées par l’horaire l’exigent
@@ -759,8 +761,8 @@ d.
 
 pour faire face à des tâches extraordinaires et de nature temporaire. 36
 
-Nouvelle teneur selon le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
 
 11
 
@@ -775,7 +777,7 @@ cinq jours de travail consécutifs.37
 2ter Dans le service de la construction, le tour de repos en dehors des passages visés à
 
 l’al. 2, let. a, peut, une fois par semaine, être réduit jusqu’à dix heures moyennant
-l’accord des employés ou de leurs représentants.38
+l’accord des employés ou de leurs représentants. 38
 3 Lorsque le tour de service est prolongé conformément à l’art. 10, al. 3, le tour de
 repos peut être de onze heures en moyenne dans une période de vingt-huit jours; à
 certains jours isolés, il peut être réduit à dix heures.
@@ -821,8 +823,8 @@ accord avec les travailleurs ou leurs représentants.
 12
 
 Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
-Introduit par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
 Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
 (RO 2004 4175).
 
@@ -1118,8 +1120,8 @@ Hygiène, prévention des accidents et des maladies professionnelles
 
 l’al. 2:49
 a.50 à la loi fédérale du 20 mars 1981 sur l’assurance-accidents51, en particulier à
-ses art. 81 à 87, ainsi qu'aux ordonnances concernant la prévention des accidents et maladies professionnels qui ont été édictées sur la base de cette loi;
-b.52 par analogie, à l’art. 6 de la loi du 13 mars 1964 sur le travail53, ainsi qu'à
+ses art. 81 à 87, ainsi qu’aux ordonnances concernant la prévention des accidents et maladies professionnels qui ont été édictées sur la base de cette loi;
+b.52 par analogie, à l’art. 6 de la loi du 13 mars 1964 sur le travail53, ainsi qu’à
 l’ordonnance 3 du 18 août 1993 relative à la loi sur le travail54;
 
 47
@@ -1135,8 +1137,8 @@ Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur 
 (RS 824.01).
 Nouvelle teneur selon le ch. 6 de l’appendice 3 à l’O du 11 sept. 1996 sur le service civil
 (RS 824.01).
-Nouvelle teneur selon le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
 Nouvelle teneur selon l’art. 106 al. 2 de l’O du 19 déc. 1983 sur la prévention des
 accidents (RS 832.30).
 RS 832.20
@@ -1182,6 +1184,29 @@ et de la communication59 et peut édicter, en collaboration avec la Caisse natio
 suisse d’assurance en cas d’accidents et en accord avec le Département fédéral de
 l’intérieur et celui de l’économie60, des dispositions d’exécution de cet article.
 
+55
+56
+57
+58
+59
+60
+
+18
+
+Introduite par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5093 5403).
+RS 822.111
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4228).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4228).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+Durée du travail dans les entreprises de transports publics – O
+
+822.211
+
 V. Protection spéciale61
 Art. 25
 
@@ -1190,32 +1215,6 @@ Protection spéciale des jeunes gens
 1 Les jeunes gens n’ayant pas atteint l’âge de 17 ans révolus ne peuvent pas être
 
 occupés entre 23 heures et 5 heures, si ce n’est à des fins de formation.
-55
-56
-57
-58
-59
-60
-61
-
-18
-
-Introduite par le ch. I de l'O du 20 oct. 2008, en vigueur depuis le 20 oct. 2008
-(RO 2008 5093).
-RS 822.111
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4228).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4228).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
-(RO 1987 738).
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
-
 2 Les jeunes gens ne peuvent être affectés de façon indépendante au service d’expé-
 
 dition des trains qu’après l’âge de 17 ans révolus.
@@ -1246,6 +1245,22 @@ Dérogations aux prescriptions légales
 
 Les entreprises sont tenues de porter à la connaissance des travailleurs les dérogations aux prescriptions légales qui sont autorisées par l’autorité de surveillance.
 
+61
+62
+63
+
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+(RO 1987 738).
+Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4175).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4228).
+
+19
+
+822.211
+
+Protection des travailleurs
+
 VII. Dispositions d’exception
 Art. 2964
 Art. 30
@@ -1255,22 +1270,6 @@ Funiculaires et téléphériques
 Pour les travailleurs des funiculaires et des téléphériques, il est admissible, en raison
 de circonstances extraordinaires, de faire des exceptions aux prescriptions de la loi
 relatives à la durée moyenne maximum du travail dans une période de sept jours ouvrables consécutifs (art. 4, al. 3), ainsi qu’aux dispositions de la présente ordonnance
-
-62
-63
-64
-
-Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4175).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4228).
-Abrogé par le ch. I de l’O du 6 nov. 2002 (RO 2002 4228).
-
-19
-
-822.211
-
-Protection des travailleurs
-
 qui concernent la fixation de dimanches de repos (art. 15, al. 1 et 5). Ces exceptions
 doivent recevoir l’assentiment des travailleurs en cause ou de leurs représentants;
 elles doivent être approuvées au préalable par l’autorité de surveillance.
@@ -1307,7 +1306,20 @@ ou de compensation.
 
 l’al. 4 dans certains cas exceptionnels (maladie, accidents, trafic touristique intense,
 etc.).
+
+64
+65
+
+20
+
+Abrogé par le ch. I de l’O du 6 nov. 2002 (RO 2002 4228).
+Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
+
+Durée du travail dans les entreprises de transports publics – O
+
 Art. 33
+
+822.211
 
 Entreprises de wagons-restaurants et service de buffet ambulant
 dans les trains
@@ -1321,18 +1333,6 @@ respectée.66
 
 condition que la durée moyenne de douze heures, calculée sur toute l’année, soit
 respectée. L’art. 10, al. 1, est applicable.
-65
-66
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005 (RO 2005 5039).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
-(RO 1987 738).
-
-Durée du travail dans les entreprises de transports publics – O
-
-822.211
 
 VIII. Commission de la loi sur la durée du travail
 Art. 3467
@@ -1357,6 +1357,28 @@ autorités fédérales demandent l’étude d’une affaire.69
 
 activité.70
 
+66
+67
+68
+69
+70
+
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juin 1987
+(RO 1987 738).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4228).
+RS 172.31
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4175).
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4175).
+
+21
+
+822.211
+
+Protection des travailleurs
+
 IX. Dispositions transitoires et finales
 Art. 3571
 Art. 36
@@ -1372,45 +1394,27 @@ l’emploi de jeunes gens dans les entreprises de transport74.
 
 décembre 1917 sur l’assurance-accidents75 cesse d’être applicable aux entreprises
 soumises à la loi.
-67
-68
-69
-70
-71
-72
-73
-74
-75
-
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4228).
-RS 172.31
-Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
-Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
-(RO 2004 4175).
-Abrogé par le ch. I de l’O du 27 oct. 1993 (RO 1993 2918).
-[RS 8 161; RO 1951 1049, 1956 1339, 1957 176]
-[RS 8 182; RO 1951 1051, 1956 1341]
-[RS 8 214]
-[RS 8 368; RO 1974 273, 1975 1456. RO 1983 38 art. 141 let. b]
-
-21
-
-822.211
 Art. 37
-
-Protection des travailleurs
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 28 mai 1972.
 2 et 3 ...76
 
+71
+72
+73
+74
+75
 76
 
 22
 
+Abrogé par le ch. I de l’O du 27 oct. 1993 (RO 1993 2918).
+[RS 8 161; RO 1951 1049, 1956 1339, 1957 176]
+[RS 8 182; RO 1951 1051, 1956 1341]
+[RS 8 214]
+[RS 8 368; RO 1974 273, 1975 1456. RO 1983 38 art. 141 let. b]
 Abrogés par le ch. I de l’O du 12 août 1981 (RO 1981 1122).
 
 23
@@ -1445,8 +1449,8 @@ Durée du travail dans les entreprises de transports publics – O
 
 822.211
 
+822.211
+
 28
 
 Protection des travailleurs
-
-822.211
