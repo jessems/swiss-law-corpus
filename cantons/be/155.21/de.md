@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124172/de"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/124174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -362,12 +362,14 @@ oder private Interessen deren Geheimhaltung erfordern.
 Partei nur abgestellt werden, wenn ihr die Behörde von seinem für die Sache wesentlichen Inhalt mündlich
 oder schriftlich Kenntnis und ihr ausserdem Gelegenheit gegeben hat, sich zu äussern und
 Gegenbeweismittel zu bezeichnen.
-3 Auf abgeschlossene Verfahren ist das Datenschutzgesetz [BSG 152.04]anwendbar.
+3 Auf Verwaltungsverfahren ist überdies das Datenschutzgesetz vom 19. Februar 1986 (KDSG [BSG
+
+152.04]) anwendbar. [Fassung vom 31. 3. 2008]
 
 Art. 24
 Recht zur Stellungnahme
-Die Parteien sind berechtigt, zum Ergebnis eines Beweisverfahrens Stellung zu nehmen.
 
+Die Parteien sind berechtigt, zum Ergebnis eines Beweisverfahrens Stellung zu nehmen.
 5. Neue Vorbringen
 Art. 25
 Neue Tatsachen und Beweismittel
@@ -430,6 +432,7 @@ Massnahme zu einer angemessenen Sicherheitsleistung angehalten werden; diese dar
 zurückgegeben werden, wenn feststeht, dass eine Schadenersatzklage nicht angehoben wird. Die
 Behörde ist befugt, zur Klageanhebung eine Frist anzusetzen; nach deren unbenütztem Ablauf wird die
 Sicherheitsleistung zurückgegeben.
+
 3 Die Schadenersatzklage wird vom Verwaltungsgericht beurteilt; sie muss innert Jahresfrist seit dem
 
 Wegfall der Massnahme eingereicht werden.
@@ -488,8 +491,8 @@ Instruktionsverhandlungen
 Zu den Instruktionsverhandlungen haben Dritte nur mit Zustimmung der instruierenden Behörde und der
 am Verfahren Beteiligten Zutritt.
 Art. 37
-Urteilsverhandlung
 
+Urteilsverhandlung
 1 Das Verwaltungsgericht berät und fällt das Urteil öffentlich, ausser
 
 a
@@ -557,8 +560,8 @@ schweizerischen diplomatischen oder konsularischen Vertretung übergeben werden.
 3 Fristen sind auch gewahrt, wenn die Eingabe rechtzeitig bei einer unzuständigen bernischen oder
 
 eidgenössischen Verwaltungs- oder Gerichtsbehörde eingereicht worden ist.
-Art. 43
 
+Art. 43
 Erstreckung und Wiederherstellung
 1 Behördlich angesetzte Fristen können erstreckt werden, wenn vor Ablauf der Frist darum nachgesucht
 
@@ -616,8 +619,8 @@ Art. 49
 1 Die zuständige Behörde regelt öffentlichrechtliche Rechtsverhältnisse von Amtes wegen oder auf
 
 Gesuch hin mit einer Verfügung, es sei denn, das Gesetz sehe ausdrücklich etwas anderes vor oder
-verweise zur Streiterledigung auf den Klageweg.
 
+verweise zur Streiterledigung auf den Klageweg.
 2 Als Verfügung gilt auch das Verweigern oder Verzögern einer Verfügung.
 
 2. Verfahren auf Erlass einer Verfügung
@@ -2130,3 +2133,5 @@ BAG 06–39, in Kraft am 1. 1. 2007
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+31.3.2008 G
+Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124172/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/124174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -363,7 +363,9 @@ privés prépondérants n'exigent que le secret soit gardé.
 
 l'autorité lui en a communiqué, oralement ou par écrit, le contenu essentiel se rapportant à l'affaire et lui a
 donné en outre l'occasion de s'exprimer et de fournir des contre-preuves.
-3 La loi sur la protection des données [RSB 152.04] s'applique aux procédures closes.
+3 La loi du 19 février 1986 sur la protection des données (LCPD) [RSB 152.04] s’applique en sus aux
+
+procédures administratives. [Teneur du 31. 3. 2008]
 
 Art. 24
 Droit de se prononcer
@@ -2121,3 +2123,5 @@ personnes du même sexe; en vigueur dès le 1. 1. 2007
 
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+31.3.2008 L
+ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
