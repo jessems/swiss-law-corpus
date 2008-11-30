@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.70"
 title: "Loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/62998/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/62999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11980"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la prostitution et la pornographie (LProst)
 
 Etat au
 er
-1 septembre 2007
+1 décembre 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 7, 10, 26 et 55 de la Constitution de la République et Canton de
@@ -60,12 +60,6 @@ Art. 3 La prostitution est l'activité d'une personne qui se livre habituellemen
 des actes sexuels ou d'ordre sexuel, avec un nombre déterminé ou
 indéterminé de clients, moyennant rémunération.
 
-Obligation
-d'informer
-
-Art. 4 1Toute personne s'adonnant à la prostitution, désireuse de s'y adonner,
-ou qui cesse toute activité liée à celle-ci, est tenue d'informer l'autorité
-compétente.
 FO 2005 No 50
 1)
 RSN 101
@@ -73,13 +67,19 @@ RSN 101
 1
 
 941.70
+Obligation
+d'informer
+
+Art. 42) 1Toute personne s'adonnant à la prostitution, désireuse de s'y
+adonner, ou qui cesse toute activité liée à celle-ci, est tenue d'informer
+l'autorité compétente.
 2
 
 Le Conseil d'Etat fixe les modalités de cette procédure qui est gratuite.
 
 3
 
-La législation en matière de protection de la personnalité est applicable.
+La législation en matière de protection des données est applicable.
 
 4
 
@@ -140,13 +140,17 @@ personnelles
 
 Art. 9 La personne responsable doit remplir les conditions personnelles
 suivantes:
-a) être de nationalité suisse ou titulaire de l'autorisation nécessaire pour
-exercer une activité indépendante en Suisse;
-b) avoir l'exercice des droits civils;
+
+2)
 
 2
 
+Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
+
 941.70
+a) être de nationalité suisse ou titulaire de l'autorisation nécessaire pour
+exercer une activité indépendante en Suisse;
+b) avoir l'exercice des droits civils;
 c) ne pas avoir été condamnée pénalement pour une infraction liée,
 directement ou indirectement, au commerce, ou, en cas de condamnation
 pénale, que son inscription au casier judiciaire ait été radiée;
@@ -200,14 +204,14 @@ a) n'a pas rempli son obligation d'annoncer en vertu de l'article 8;
 b) ne remplit pas ou plus les conditions personnelles de l'article 9;
 c) n'a pas procédé aux communications qui lui incombent en vertu de l'article
 10;
+3
+
+941.70
 d) n'a pas respecté les obligations que lui impose l'article 11.
 2
 
 Sauf cas grave, la décision de fermeture est précédée d'un avertissement.
 
-3
-
-941.70
 CHAPITRE 5
 Pornographie
 Définition
@@ -276,20 +280,19 @@ Mesures
 administratives
 a) visite des lieux
 
-Art. 192) 1Dans la mesure nécessaire à l'exécution de la présente loi, les
+Art. 193) 1Dans la mesure nécessaire à l'exécution de la présente loi, les
 représentants de l'autorité compétente ont accès aux lieux et locaux où
 s'exerce la prostitution ou le commerce d'objets pornographiques et sont
 autorisés:
-a) à inspecter les locaux, ainsi que, pour ceux où s'exerce la prostitution, les
-objets, registres, livres comptables et pièces justificatives qui s'y trouvent;
-
-2)
+3)
 
 4
 
 Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
 
 941.70
+a) à inspecter les locaux, ainsi que, pour ceux où s'exerce la prostitution, les
+objets, registres, livres comptables et pièces justificatives qui s'y trouvent;
 b) à saisir et à emporter le matériel pouvant servir de pièce à conviction.
 2
 
@@ -313,13 +316,14 @@ Art. 21 Les objets et valeurs séquestrés sont remis à l'autorité judiciaire
 compétente, qui statue sur leur sort conformément aux dispositions du code
 pénal suisse et du code de procédure pénale neuchâtelois.
 
-Procédure et voies Art. 22
+Procédure et voies Art. 22 La procédure et les voies de droit sont régies par la
 de droit
+procédure et la juridiction administratives (LPJA), du 27 juin 19794)
 
-La procédure et les voies de droit sont régies par la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19793), et la loi sur
+loi sur la
+, et la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-19834).
+19835).
 
 CHAPITRE 7
 Dispositions pénales
@@ -354,9 +358,8 @@ conformité
 
 Art. 25 Les personnes concernées par la présente loi ont un délai de trois
 mois, dès son entrée en vigueur, pour s'y conformer.
-
-3)
 4)
+5)
 
 RSN 152.130
 RSN 152.100
