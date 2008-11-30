@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.0"
 title: "Loi sur le contrôle des habitants"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/53987/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/53989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10153"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le contrôle des habitants (LCdH)
 
 Etat au
 er
-1 septembre 2007
+1 décembre 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 45, alinéa 1, de la Constitution fédérale1);
@@ -40,8 +40,6 @@ d'application
 
 Art. 2
 
-Domicile
-
 1
 
 La loi s'applique aux Suisses et aux étrangers.
@@ -50,6 +48,8 @@ La loi s'applique aux Suisses et aux étrangers.
 
 Les dispositions spéciales concernant le séjour et l'établissement des
 étrangers demeurent réservées.
+Domicile
+
 Art. 3
 
 1
@@ -82,6 +82,7 @@ des habitants.
 
 Il arrête les dispositions d'exécution nécessaires à l'application de la présente
 loi.
+
 FO 1998 No 12
 1)
 RS 101
@@ -233,6 +234,7 @@ La déclaration du conjoint, du partenaire enregistré au sens de la loi fédér
 sur le partenariat et du titulaire de l'autorité parentale vaut pour l'autre conjoint
 ou partenaire enregistré, pour les enfants mineurs et pour toute autre
 personne, aussi longtemps que ces personnes font ménage commun avec lui.
+
 3)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
@@ -429,9 +431,9 @@ nécessaires à la tenue de leurs contrôles.
 
 c) à des tiers
 
-Art. 31 1La communication à des tiers de données relatives à une personne
-déterminée est régie par la législation cantonale en matière de protection de la
-personnalité.
+Art. 315) 1La communication à des tiers de données relatives à une personne
+déterminée est régie par la législation cantonale en matière de protection des
+données.
 2
 
 Les renseignements sont fournis d'après les registres, sans garantie, et leur
@@ -470,14 +472,18 @@ Art. 34 Sauf autorisation du Conseil d'Etat pour des cas exceptionnels, la
 communication de données à des fins commerciales ou publicitaires est
 interdite.
 
-Droit réservé
-
-Art. 35 Pour le surplus, la législation sur la protection de la personnalité est
-applicable.
+5)
 
 6
 
+Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
+
 132.0
+Droit réservé
+
+Art. 356) Pour le surplus, la législation sur la protection des données est
+applicable.
+
 CHAPITRE 6
 Emoluments, recours et pénalités
 Emoluments
@@ -491,11 +497,11 @@ Recours
 Art. 37 Les décisions des préposés et des services compétents sont
 susceptibles d'un recours au département compétent, celles du département
 au Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 19797).
 
 Contraventions
 
-Art. 386) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 388) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende.
 2
 
@@ -547,22 +553,24 @@ Art. 41 Celui qui a accompli les obligations que lui imposait la loi sur la poli
 des habitants, du 17 mai 1933, est réputé avoir satisfait aux obligations de la
 présente loi jusqu'à ce que se produise un fait qui, aux termes de cette
 dernière, l'oblige à une nouvelle annonce.
-Art. 41a Le remplacement du terme "police des habitants" par "contrôle des
-habitants" est effectué par les communes dans un délai de dix ans.
 
-5)
 6)
+7)
+8)
 
+Teneur selon L du 30 septembre 2008 (RSN 150.30; FO 2008 N° 48)
 RSN 152.130
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 7
 
 132.0
+Art. 41a Le remplacement du terme "police des habitants" par "contrôle des
+habitants" est effectué par les communes dans un délai de dix ans.
 Abrogation du droit Art. 42
 antérieur
 
-La loi sur la police des habitants, du 17 mai 19337), est abrogée.
+La loi sur la police des habitants, du 17 mai 19339), est abrogée.
 
 Promulgation
 
@@ -583,7 +591,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 décembre 1998.
 L'entrée en vigueur est fixée pour le 1er janvier 1999.
 
-7)
+9)
 
 8
 
@@ -632,6 +640,7 @@ CHAPITRE 3
 22
 23
 24
+
 25
 26
 27
