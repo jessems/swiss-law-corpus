@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
 title: "Artenschutzverordnung vom 18. April 2007 (ASchV)"
 short: "ASchV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20070701-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,16 @@ Artenschutzverordnung
 453
 
 (ASchV)
-vom 18. April 2007 (Stand am 1. Juli 2007)
+vom 18. April 2007 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 9 Absatz 2 des Tierschutzgesetzes vom 9. März 19781,
-auf Artikel 9 Absatz 2 des Jagdgesetzes vom 20. Juni 19862,
-auf Artikel 6 Absatz 3 des Bundesgesetzes vom 21. Juni 19913 über die Fischerei,
-auf Artikel 20 Absatz 3 des Bundesgesetzes vom 1. Juli 19664 über den Natur- und
+gestützt auf Artikel 14 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 20051,2
+auf Artikel 9 Absatz 2 des Jagdgesetzes vom 20. Juni 19863,
+auf Artikel 6 Absatz 3 des Bundesgesetzes vom 21. Juni 19914 über die Fischerei,
+auf Artikel 20 Absatz 3 des Bundesgesetzes vom 1. Juli 19665 über den Natur- und
 Heimatschutz
-sowie in Ausführung des Übereinkommens vom 3. März 19735 über den
-internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen
+sowie in Ausführung des Übereinkommens vom 3. März 19736 über den
+internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen
 (Übereinkommen),
 verordnet:
 
@@ -56,21 +56,19 @@ Tieren, Pflanzen und Erzeugnissen, für die das Jagdgesetz vom 20. Juni
 1986, das Bundesgesetz vom 21. Juni 1991 über die Fischerei und das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz besondere
 Massnahmen für den Artenschutz verlangen;
 
-e.
-
-Tieren, Pflanzen und Erzeugnissen, die in einem Mass eingeführt werden,
-das eine nachhaltige Nutzung der natürlichen Bestände zweifelhaft erscheinen lässt;
-
 AS 2007 2661
 1
 SR 455
 2
-SR 922.0
+Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4619).
 3
-SR 923.0
+SR 922.0
 4
-SR 451
+SR 923.0
 5
+SR 451
+6
 SR 0.453
 
 1
@@ -78,6 +76,11 @@ SR 0.453
 453
 
 Natur- und Heimatschutz
+
+e.
+
+Tieren, Pflanzen und Erzeugnissen, die in einem Mass eingeführt werden,
+das eine nachhaltige Nutzung der natürlichen Bestände zweifelhaft erscheinen lässt;
 
 f.
 
@@ -120,15 +123,15 @@ Begriffe
 
 1 In dieser Verordnung bedeuten:
 
-6
 7
+8
 
 2
 
 a.
 
 Pflanzenschutzdienst: Eidgenössischer Pflanzenschutzdienst (Art. 43 der
-Pflanzenschutzverordnung vom 28. Febr. 20016);
+Pflanzenschutzverordnung vom 28. Febr. 20017);
 
 b.
 
@@ -148,13 +151,7 @@ oder eingezogene lebende Tiere oder Pflanzen vorübergehend oder unbefristet unt
 e.
 
 anmeldepflichtige Person: Person nach Artikel 26 des Zollgesetzes vom
-18. März 20057;
-
-f.
-
-Einfuhr: das Verbringen von Exemplaren in das schweizerische Staatsgebiet,
-einschliesslich der Zollausschlussgebiete (Samnaun und Sampuoir) und der
-Zollanschlussgebiete (Fürstentum Liechtenstein, Büsingen und Campione);
+18. März 20058;
 
 SR 916.20
 SR 631.0
@@ -162,6 +159,12 @@ SR 631.0
 Artenschutzverordnung
 
 453
+
+f.
+
+Einfuhr: das Verbringen von Exemplaren in das schweizerische Staatsgebiet,
+einschliesslich der Zollausschlussgebiete (Samnaun und Sampuoir) und der
+Zollanschlussgebiete (Fürstentum Liechtenstein, Büsingen und Campione);
 
 g.
 
@@ -210,8 +213,7 @@ kontrollierten Sendungen;
 
 e.
 
-stellt auf Verlangen der Kontrollorgane die zur Kontrolle notwendigen
-Hilfskräfte oder technischen Hilfsmittel, insbesondere zum Untersuchen
+stellt auf Verlangen der Kontrollorgane die zur Kontrolle notwendigen Hilfskräfte oder technischen Hilfsmittel, insbesondere zum Untersuchen
 gefährlicher Tiere, unentgeltlich zur Verfügung; und
 
 f.
@@ -233,16 +235,16 @@ Handelsbetriebe
 den Anhängen I–III des Übereinkommens genannten Arten treibt, muss eine Bestandeskontrolle führen. Diese hat sämtliche Angaben zu enthalten, die erforderlich sind,
 um nachzuweisen, dass die gehandelten Exemplare in Übereinstimmung mit dem
 Übereinkommen eingeführt oder erworben worden sind.
-2 Über lebendes Pflanzenmaterial, das nach den Bestimmungen des Übereinkom-
-
-mens künstlich vermehrt worden ist, einschliesslich Samen, ruhender Zwiebeln und
-Knollen, muss keine Bestandeskontrolle geführt werden.
 3
 
 453
 
 Natur- und Heimatschutz
 
+2 Über lebendes Pflanzenmaterial, das nach den Bestimmungen des Übereinkom-
+
+mens künstlich vermehrt worden ist, einschliesslich Samen, ruhender Zwiebeln und
+Knollen, muss keine Bestandeskontrolle geführt werden.
 3 Das
 
 BVET kann gewerbsmässige Handelsbetriebe nach Absatz 1, die häufig
@@ -306,18 +308,18 @@ d.
 
 die Ein-, Durch- und Ausfuhr von Exemplaren der Vogel- und Säugetierarten, die nach dem Jagdgesetz vom 20. Juni 1986 geschützt sind;
 
+Artenschutzverordnung
+
+453
+
 e.
 
 die Einfuhr von lebenden Tieren der nicht domestizierten Arten von Säugetieren, Vögeln, Reptilien und Amphibien nach Artikel 1 Absatz 1 Buchstabe f; und
 
-Artenschutzverordnung
-
 f.
 
-453
-
 die Einfuhr von Fischen und Krebsen einschliesslich ihrer Eier, die nach
-Artikel 6 der Verordnung vom 24. November 19938 zum Bundesgesetz über
+Artikel 6 der Verordnung vom 24. November 19939 zum Bundesgesetz über
 die Fischerei (VBGF) als landes- oder standortfremd gelten, soweit Artikel 8
 VBGF keine Befreiung von der Bewilligungspflicht vorsieht.
 
@@ -356,9 +358,9 @@ bei Arten nach Anhang II des Übereinkommens, dass sie nicht in einem
 Land erworben worden sind, welches ein mögliches Ursprungsland dieser
 Art ist.
 
-2 Das EVD kann auf Empfehlung der Konferenz der Vertragsparteien nach Artikel
+2 Das EVD kann auf Empfehlung der Konferenz der Vertragsparteien nach Arti-
 
-XI des Übereinkommens festlegen, dass für bestimmte nicht lebende Exemplare
+kel XI des Übereinkommens festlegen, dass für bestimmte nicht lebende Exemplare
 keine Dokumente nach Artikel 7, keine Bewilligungen nach Artikel 8 oder keine
 Anmeldungen nach Artikel 22 erforderlich sind, wenn sie im Reiseverkehr zum
 privaten Gebrauch eingeführt werden. Es legt Höchstmengen fest.
@@ -373,8 +375,7 @@ Allgemeine Bewilligungsvoraussetzungen
 
 Bewilligungen nach Artikel 8 Absätze 1 Buchstaben a–d und 2 Buchstabe a werden
 erteilt, sofern die in den Artikeln III–VI des Übereinkommens genannten Voraussetzungen und die Bestimmungen der Artikel 18 und 19 erfüllt sind.
-
-8
+9
 
 SR 923.01
 
@@ -501,13 +502,27 @@ stabe d ist eine Bescheinigung der zuständigen Jagd- und Naturschutzbehörde de
 Ursprungslandes erforderlich, die den legalen Erwerb nachweist.
 3 Die Einfuhr lebender Tiere, deren Haltung nur mit einer Bewilligung nach Arti-
 
-kel 6 des Tierschutzgesetzes vom 9. März 1978 oder nach Artikel 10 des Jagdgesetzes vom 20. Juni 1986 zulässig ist, wird nur bewilligt, wenn eine solche Haltebewilligung vorliegt.
+kel 7 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 2005 oder nach Artikel 10
+des Jagdgesetzes vom 20. Juni 1986 zulässig ist, wird nur bewilligt, wenn eine
+solche Haltebewilligung vorliegt.10
 Art. 19
 
 Einfuhr von Wild zum Aussetzen
 
 Das BVET bewilligt die Einfuhr jagdbarer Tiere, die zum Aussetzen bestimmt sind,
 wenn das Bundesamt für Umwelt bestätigt, dass:
+
+10
+
+Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4619).
+
+7
+
+453
+
+Natur- und Heimatschutz
+
 a.
 
 die Zustimmung der im Bestimmungskanton für die Jagd und den Naturund Heimatschutz zuständigen Behörden vorliegt;
@@ -520,11 +535,6 @@ heimischen Vertretern der Art identisch sind;
 c.
 
 die Tiere so gefangen, gehalten, transportiert und auf das Aussetzen vorbereitet werden, dass sie in freier Wildbahn überleben können;
-7
-
-453
-
-Natur- und Heimatschutz
 
 d.
 
@@ -590,7 +600,6 @@ kehr.
 4 Von der Anmeldepflicht ausgenommen sind Fische und Krebse sowie ihre Eier,
 
 soweit sie nicht nach den Anhängen I–III des Übereinkommens geschützt sind.
-
 8
 
 Artenschutzverordnung
@@ -598,6 +607,13 @@ Artenschutzverordnung
 453
 
 3. Abschnitt: Vollzugsorganisation
+Art. 22a11
+
+EVD
+
+Das EVD entscheidet über Änderungen der Anhänge I und II des Übereinkommens
+sowie über die Einreichung, den Rückzug und die Änderung von Vorbehalten zu den
+Anhängen I und II des Übereinkommens.
 Art. 23
 
 BVET
@@ -639,20 +655,26 @@ physischen Kontrolle,
 3 Weisungen an den Pflanzenschutzdienst erteilt das BVET im Einvernehmen mit
 
 dem Bundesamt für Landwirtschaft.
+
+11
+
+Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4619).
+
+9
+
+453
+
+Natur- und Heimatschutz
+
 Art. 24
 
 Kontrollorgane
 
 1 Kontrollorgane sind:
 
-a.
-
-der grenztierärztliche Dienst;
-
-b.
-
-der CITES-Kontrolldienst;
-
+a.12 das BVET;
+b.13 …
 c.
 
 der Pflanzenschutzdienst;
@@ -670,13 +692,7 @@ vom BVET im Einzelfall mit Vollzugsaufgaben betraut sind.
 
 Zollverwaltung kann für den Vollzug die anderen Kontrollorgane nach
 Absatz 1 beiziehen.
-
-9
-
-453
 Art. 25
-
-Natur- und Heimatschutz
 
 Polizeiorgane
 
@@ -700,6 +716,11 @@ Kontrollen
 
 1 Die Kontrollen können umfassen:
 
+12
+13
+
+10
+
 a.
 
 eine Dokumentenkontrolle zur Überprüfung der vorgeschriebenen Dokumente, die eine Sendung begleiten, auf ihre formelle Gültigkeit;
@@ -713,6 +734,14 @@ Exemplaren, aus denen eine Sendung zusammengesetzt ist; und
 c.
 
 im Zweifelsfall Probenahmen zur Identifikation von Exemplaren.
+Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4619).
+Aufgehoben durch Ziff. I der V vom 26. Sept. 2008, mit Wirkung seit 1. Dez. 2008
+(AS 2008 4619).
+
+Artenschutzverordnung
+
+453
 
 2 Das BVET kann für die Kosten der Identifikation:
 
@@ -740,16 +769,10 @@ der vom BVET bezeichneten Stelle zukommen. Die Kopien gehen an die anmeldepflich
 
 a.
 
-10
-
 den vom BVET bezeichneten Kontrollorganen zugeführt werden, soweit
 dies nach Artikel 29 Absatz 1 vorgeschrieben ist; und
 
-Artenschutzverordnung
-
 b.
-
-453
 
 den Amtsplatz erst verlassen, wenn:
 1. die Gebühren nach Artikel 40 bezahlt sind oder ihre Bezahlung sichergestellt ist, und
@@ -782,10 +805,17 @@ Kontrollen wie häufig durchzuführen sind.
 
 werden müssen, sind ihm innert zwei Arbeitstagen zuzuführen. Die Sendungen
 dürfen vor der Durchführung der Kontrolle nicht verändert werden.
+
+11
+
+453
+
+Natur- und Heimatschutz
+
 5 Das BVET kann mit zugelassenen Empfängerinnen und Empfängern nach Artikel
 
-101 der Zollverordnung vom 1. November 20069 und mit Lagerhalterinnen und
-Lagerhaltern, die nach Artikel 52 des Zollgesetzes vom 18. März 200510 ein Zolllager betreiben, den Ort der Kontrolle vereinbaren. In der Vereinbarung ist festzulegen, wie die Exemplare bis zur Kontrolle gelagert werden und welche Aufzeichnungen erforderlich sind.
+101 der Zollverordnung vom 1. November 200614 und mit Lagerhalterinnen und
+Lagerhaltern, die nach Artikel 52 des Zollgesetzes vom 18. März 200515 ein Zolllager betreiben, den Ort der Kontrolle vereinbaren. In der Vereinbarung ist festzulegen, wie die Exemplare bis zur Kontrolle gelagert werden und welche Aufzeichnungen erforderlich sind.
 6 Das BVET kann die Kontrolle von Dokumenten und Sendungen im Einvernehmen
 
 mit der Zollverwaltung den Zollorganen übertragen.
@@ -797,19 +827,6 @@ Art. 30
 Durchfuhr
 
 Die Kontrollorgane können Durchfuhrsendungen im Verdachtsfall und stichprobenweise kontrollieren.
-
-9
-10
-
-SR 631.01
-SR 631.0
-
-11
-
-453
-
-Natur- und Heimatschutz
-
 Art. 31
 
 Zollfreilager
@@ -843,6 +860,11 @@ Beanstandung von Sendungen
 
 1 Die Kontrollorgane beanstanden Sendungen:
 
+14
+15
+
+12
+
 a.
 
 die den Vorschriften nicht entsprechen;
@@ -856,6 +878,12 @@ c.
 
 bei denen sich nachträglich herausstellt, dass sie nicht angemeldet worden
 sind.
+SR 631.01
+SR 631.0
+
+Artenschutzverordnung
+
+453
 
 2 Sie verfügen eine der folgenden, den Verhältnissen angemessenen Massnahmen:
 
@@ -875,17 +903,14 @@ d.
 
 Einziehung.
 
-3 Die Kosten für die vorübergehende Unterbringung oder Lagerung von beanstande-
+3 Die Kosten für die vorübergehende Unterbringung oder Lagerung von beanstan-
 
-ten Sendungen sowie die Kosten für die Entsorgung gehen zu Lasten der anmeldepflichtigen Person, solange die Sendung nicht eingezogen ist oder eine Verzichterklärung der anmeldepflichtigen Person oder ihrer Auftraggeberin oder ihres
-Auftraggebers vorliegt.
+deten Sendungen sowie die Kosten für die Entsorgung gehen zu Lasten der anmeldepflichtigen Person, solange die Sendung nicht eingezogen ist oder eine Verzichterklärung der anmeldepflichtigen Person oder ihrer Auftraggeberin oder ihres Auftraggebers vorliegt.
 Art. 34
 
 Beschlagnahme
 
 1 Die Kontrollorgane beschlagnahmen Sendungen, wenn:
-
-12
 
 a.
 
@@ -894,10 +919,6 @@ eine Rücksendung an die Absenderin oder den Absender nicht möglich ist;
 b.
 
 eine Rücksendung aus Gründen des Tierschutzes nicht vertretbar ist;
-
-Artenschutzverordnung
-
-453
 
 c.
 
@@ -937,11 +958,18 @@ a.
 nach den Bestimmungen des Übereinkommens dafür keine Bewilligungen
 und Bescheinigungen ausgestellt werden dürfen; oder
 
+13
+
+453
+
+Natur- und Heimatschutz
+
 b.
 
 fehlende Dokumente nicht innerhalb der von den Kontrollorganen gesetzten
-Frist vorgelegt werden.
+Frist vorgelegt werden;
 
+c.16 es sich um herrenloses Gut handelt.
 2 Eingezogene
 
 Exemplare werden nach Anhören des Ausfuhrstaates auf dessen
@@ -951,7 +979,7 @@ vereinbar beurteilt wird.
 
 3 Soweit eingezogene Exemplare entsorgt werden müssen, sind die Bestimmungen
 
-der Verordnung vom 23. Juni 200411 über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
+der Verordnung vom 23. Juni 200417 über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
 Art. 37
 
 Veräusserung
@@ -959,16 +987,6 @@ Veräusserung
 Das BVET kann eingezogene Exemplare veräussern, soweit es das Übereinkommen
 zulässt und falls der Erlös zur Unterstützung von Forschungs- und Umsetzungsprojekten für die Erreichung der Ziele des Übereinkommens, wenn möglich in den
 Ursprungsländern der betroffenen Exemplare, eingesetzt wird.
-
-11
-
-SR 916.441.22
-
-13
-
-453
-
-Natur- und Heimatschutz
 
 5. Abschnitt: Kontrollen und Massnahmen im Inland
 Art. 38
@@ -999,6 +1017,19 @@ Massnahmen nach Kontrollen
 
 mente vorliegen oder der Nachweis des legalen Erwerbs fehlt, werden von den
 Kontrollorganen beschlagnahmt.
+16
+17
+
+14
+
+Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4619).
+SR 916.441.22
+
+Artenschutzverordnung
+
+453
+
 2 Der Eigentümerin oder dem Eigentümer der beschlagnahmten Exemplare kann
 
 eine Frist von einem Monat gewährt werden, um die fehlenden Dokumente vorzulegen oder den Nachweis des legalen Erwerbs zu erbringen.
@@ -1012,7 +1043,7 @@ werden.
 Art. 40
 1 Die Gebühren für Verfügungen und Dienstleistungen des BVET richten sich nach
 
-der Verordnung vom 30. Oktober 198512 über die Gebühren des Bundesamtes für
+der Verordnung vom 30. Oktober 198518 über die Gebühren des Bundesamtes für
 Veterinärwesen.
 2 Die
 
@@ -1022,26 +1053,18 @@ Lasten der anmeldepflichtigen Person.
 3 Die Kantone können für Verfügungen und Dienstleistungen zum Vollzug dieser
 
 Verordnung Gebühren nach kantonalem Recht erheben.
-12
-
-14
-
-SR 916.472
-
-Artenschutzverordnung
-
-453
 
 7. Abschnitt: Strafverfahren
 Art. 41
-Die Zollverwaltung eröffnet und vollstreckt im Auftrag des BVET die Strafbescheide und -verfügungen wegen Widerhandlungen, die von der Zollverwaltung untersucht wurden.
+Die Zollverwaltung eröffnet und vollstreckt im Auftrag des BVET die Strafbescheide und -verfügungen wegen Widerhandlungen, die von der Zollverwaltung
+untersucht wurden.
 
 8. Abschnitt: Schlussbestimmungen
 Art. 42
 
 Aufhebung bisherigen Rechts
 
-Die Artenschutzverordnung vom 19. August 198113 wird aufgehoben.
+Die Artenschutzverordnung vom 19. August 198119 wird aufgehoben.
 Art. 43
 
 Übergangsbestimmungen
@@ -1050,6 +1073,20 @@ Art. 43
 
 oder Zollfreilagern befinden, können bis zum 31. Dezember 2007 ohne Bewilligung
 ausgeführt werden.
+18
+19
+
+SR 916.472
+[AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
+1998 708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51 Ziff. 1,
+2006 4705 Ziff. II 33, 2007 1469 Anhang 4 Ziff. 8]
+
+15
+
+453
+
+Natur- und Heimatschutz
+
 2 Für
 
 Exemplare nach Artikel 8 Absatz 1 Buchstaben a–d, die sich nach dem
@@ -1062,16 +1099,4 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-13
-
-[AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
-1998 708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51 Ziff. 1,
-2006 4705 Ziff. II 33, 2007 1469 Anhang 4 Ziff. 8]
-
-15
-
-453
-
 16
-
-Natur- und Heimatschutz

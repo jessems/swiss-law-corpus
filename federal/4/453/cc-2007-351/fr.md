@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
 title: "Ordonnance du 18 avril 2007 sur la conservation des espèces (OCE)"
 short: "OCE"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20070701-fr-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20081201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,17 @@ sur la conservation des espèces
 453
 
 (OCE)
-du 18 avril 2007 (Etat le 1er juillet 2007)
+du 18 avril 2007 (Etat le 1er décembre 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 9, al. 2, de la loi fédérale du 9 mars 1978 sur la protection des animaux
-(LPA)1,
-vu l’art. 9, al. 2, de la loi du 20 juin 1986 sur la chasse2,
-vu l’art. 6, al. 3, de la loi fédérale du 21 juin 1991 sur la pêche3,
+vu l’art. 14, al. 1, de la loi fédérale du 16 décembre 2005 sur la protection
+des animaux1,2
+vu l’art. 9, al. 2, de la loi du 20 juin 1986 sur la chasse3,
+vu l’art. 6, al. 3, de la loi fédérale du 21 juin 1991 sur la pêche4,
 vu l’art. 20, al. 3, de la loi du 1er juillet 1966 sur la protection de la nature et
-du paysage4,
+du paysage5,
 en application de la convention du 3 mars 1973 sur le commerce international
-des espèces de faune et de flore sauvages menacées d’extinction (convention)5,
+des espèces de faune et de flore sauvages menacées d’extinction (convention)6,
 arrête:
 
 Section 1
@@ -63,21 +63,19 @@ conservation des espèces sont exigées par la loi du 20 juin 1986 sur la
 chasse, la loi du 21 juin 1991 sur la pêche et la loi du 1er juillet 1966 sur la
 protection de la nature et du paysage;
 
-e.
-
-d’animaux, de plantes et de produits qui sont importés en des quantités telles
-qu’une exploitation durable des populations naturelles semble compromise;
-
 RO 2007 2661
 1
 RS 455
 2
-RS 922.0
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4619).
 3
-RS 923.0
+RS 922.0
 4
-RS 451
+RS 923.0
 5
+RS 451
+6
 RS 0.453
 
 1
@@ -85,6 +83,11 @@ RS 0.453
 453
 
 Protection de la nature et du paysage
+
+e.
+
+d’animaux, de plantes et de produits qui sont importés en des quantités telles
+qu’une exploitation durable des populations naturelles semble compromise;
 
 f.
 
@@ -126,15 +129,15 @@ Définitions
 
 1 Au sens de la présente ordonnance, on entend par:
 
-6
 7
+8
 
 2
 
 a.
 
 Service phytosanitaire: le Service phytosanitaire fédéral (art. 43 de l’O du
-28 fév. 2001 sur la protection des végétaux6);
+28 fév. 2001 sur la protection des végétaux7);
 
 b.
 
@@ -155,23 +158,22 @@ ou durablement;
 e.
 
 Personne assujettie à l’obligation de déclarer: toute personne qui a l’obligation de déclarer au sens de l’art. 26 de la loi du 18 mars 2005 sur les
-douanes7;
+douanes8;
 
 f.
 
 Importation: le transport de spécimens dans le territoire suisse, y compris les
 enclaves douanières suisses (Samnaun et Sampuoir) et les enclaves douanières étrangères (Principauté de Liechtenstein, Büsingen et Campione);
-
-g.
-
-Transit: le transport de spécimens à travers le territoire douanier suisse;
-
 RS 916.20
 RS 631.0
 
 Conservation des espèces
 
 453
+
+g.
+
+Transit: le transport de spécimens à travers le territoire douanier suisse;
 
 h.
 
@@ -330,7 +332,7 @@ f.
 importer des poissons et des écrevisses, y compris leurs oeufs, considérés
 comme étrangers au pays ou étrangers à la région au sens de l’art. 6 de
 l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche
-(OLFP)8, à moins que l’art. 8 OLFP ne prévoie une exemption d’autorisation.
+(OLFP)9, à moins que l’art. 8 OLFP ne prévoie une exemption d’autorisation.
 
 2 Le DFE peut:
 
@@ -384,7 +386,7 @@ Conditions générales d’obtention d’un permis
 Les permis requis en vertu de l’art. 8, al. 1, let. a à d, et 2, let. a, sont délivrés si les
 conditions fixées aux art. III à VI de la convention sont remplies et si les dispositions des art. 18 et 19 sont respectées.
 
-8
+9
 
 RS 923.01
 
@@ -512,17 +514,19 @@ une ordonnance de l’office en prenant l’avis de la commission technique.
 
 requièrent un certificat de l’autorité de la chasse ou de la protection de la nature du
 pays d’origine attestant leur acquisition légale.
-3 L’importation des animaux vivants, dont la détention est soumise à autorisation au
+3 L’importation d’animaux vivants qui ne peuvent être détenus que moyennant une
 
-sens de l’art. 6 de la loi du 9 mars 1978 sur la protection des animaux ou au sens de
-l’art. 10 de la loi du 20 juin 1986 sur la chasse, n’est admise que sur présentation
-d’une telle autorisation de détention.
+autorisation selon l’art. 7, al. 3, de la loi fédérale du 16 décembre 2005 sur la protection des animaux ou l’art. 10 de la loi du 20 juin 1986 sur la chasse, n’est autorisée
+que si ladite autorisation de détention est présentée.10
 Art. 19
 
 Importation de gibier en vue de son lâcher
 
 L’OVF autorise l’importation, en vue de leur lâcher, d’animaux pouvant être chassés
 si l’Office fédéral de l’environnement confirme:
+
+10
+
 a.
 
 l’accord des autorités compétentes pour la chasse et la protection de la
@@ -533,16 +537,19 @@ b.
 l’identité, garantie à l’appui, entre la sous-espèce et l’écotype des animaux à
 importer et les représentants indigènes de l’espèce;
 
-c.
-
-le fait que les animaux sont capturés, détenus, transportés et préparés au
-lâcher de manière à pouvoir survivre sur un territoire de chasse non clôturé;
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4619).
 
 7
 
 453
 
 Protection de la nature et du paysage
+
+c.
+
+le fait que les animaux sont capturés, détenus, transportés et préparés au
+lâcher de manière à pouvoir survivre sur un territoire de chasse non clôturé;
 
 d.
 
@@ -621,11 +628,18 @@ Section 3
 
 Organisation de l’exécution
 
+Art. 22a11
+
+DFE
+
+453
+
+Le DFE décide des modifications des annexes I et II de la Convention ainsi que du
+dépôt, du retrait ou de la modification de réserves au sujet d’espèces inscrites aux
+annexes I et II de la Convention.
 Art. 23
 
 OVF
-
-453
 
 1 L’organe de gestion au sens de l’art. IX, par. 1, let. a, de la convention est l’OVF.
 2 L’OVF:
@@ -670,17 +684,30 @@ Organes de contrôle
 
 1 Les organes de contrôle sont:
 
-a.
+a.12 l'OVF;
 
-le Service vétérinaire de frontière;
+11
+12
+13
 
 b.
 
-le Service des contrôles CITES;
+…13
 
 c.
 
 le Service phytosanitaire;
+Introduit par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4619).
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4619).
+Abrogée par le ch. I de l’O du 26 sept. 2008, avec effet au 1er déc. 2008 (RO 2008 4619).
+
+9
+
+453
+
+Protection de la nature et du paysage
 
 d.
 
@@ -695,13 +722,6 @@ missions d’exécution au cas par cas.
 2 L’Administration des douanes peut demander aux autres organes de contrôle cités
 
 à l’al. 1 de la seconder dans l’exécution de ses tâches.
-
-9
-
-453
-
-Protection de la nature et du paysage
-
 Art. 25
 
 Organes de police
@@ -747,6 +767,8 @@ spécimens.
 
 2 Si l’identification entraîne des frais, l’OVF:
 
+10
+
 a.
 
 peut facturer ceux-ci à l’importateur lorsque les indications données lors de
@@ -759,7 +781,11 @@ peut exiger de la personne assujettie à l’obligation de déclarer le dépôt 
 caution en cas de soupçon de désignation incorrecte de l’espèce animale ou
 végétale.
 
+Conservation des espèces
+
 Art. 28
+
+453
 
 Tâches des bureaux de douane
 
@@ -772,16 +798,10 @@ personne assujettie à l’obligation de déclarer.
 
 a.
 
-10
-
 soient acheminés vers les organes de contrôle désignés par l’OVF dans la
 mesure où l’art. 29, al. 1, le prévoit, et
 
-Conservation des espèces
-
 b.
-
-453
 
 ne quittent l’emplacement officiel, que:
 1. si les émoluments visés à l’art. 40 sont payés ou si leur paiement est
@@ -821,24 +841,14 @@ contrôles.
 de l’emplacement officiel, ils sont acheminés dans les deux jours ouvrables vers ce
 service. Les lots ne doivent pas être modifiés avant le contrôle.
 5 L’OVF peut convenir d’un lieu de contrôle dans un accord avec les destinataires
-agréés au sens de l’art. 101 de l’ordonnance du 1er novembre 2006 sur les douanes9
-et avec un entreposeur au sens de l’art. 52 de la loi du 18 mars 2005 sur les douanes10. L’accord doit préciser les modalités du stockage des spécimens jusqu’au
+agréés au sens de l’art. 101 de l’ordonnance du 1er novembre 2006 sur les douanes14
+et avec un entreposeur au sens de l’art. 52 de la loi du 18 mars 2005 sur les douanes15. L’accord doit préciser les modalités du stockage des spécimens jusqu’au
 contrôle et spécifier les inscriptions requises.
 6 D’entente avec l’Administration des douanes, l’OVF peut déléguer le contrôle des
 
 documents et des lots aux organes des douanes.
-7 Si le lot ne donne pas lieu à contestation, il est libéré par les organes de contrôle
-
-compétents.
-Art. 30
-
-Transit
-
-En cas de suspicion, les organes de contrôle peuvent contrôler les lots en transit par
-sondage.
-
-9
-10
+14
+15
 
 RS 631.01
 RS 631.0
@@ -849,6 +859,15 @@ RS 631.0
 
 Protection de la nature et du paysage
 
+7 Si le lot ne donne pas lieu à contestation, il est libéré par les organes de contrôle
+compétents.
+
+Art. 30
+
+Transit
+
+En cas de suspicion, les organes de contrôle peuvent contrôler les lots en transit par
+sondage.
 Art. 31
 
 Dépôt franc sous douane
@@ -916,15 +935,14 @@ la confiscation.
 3 Tant que le lot n’est pas confisqué ou tant qu’une déclaration de renonciation de la
 
 personne assujettie à l’obligation de déclarer ou de son mandant n’a pas été présentée, les coûts afférents à l’hébergement des animaux ou à l’entreposage des lots
-contestés de même que les coûts d’élimination sont à la charge de la personne assujettie à l’obligation de déclarer.
-
 12
 
 Conservation des espèces
 
-Art. 34
-
 453
+
+contestés de même que les coûts d’élimination sont à la charge de la personne assujettie à l’obligation de déclarer.
+Art. 34
 
 Séquestre
 
@@ -979,28 +997,31 @@ si l’émission de permis et de certificats n’est pas possible au regard des 
 b.
 
 si les documents manquants ne sont pas présentés dans le délai imparti par
-les organes de contrôle.
+les organes de contrôle;
 
+c.16 s’il s’agit d’un bien sans maître.
 2 Les spécimens confisqués sont renvoyés au pays exportateur après l’avoir consulté
 
 et aux frais de celui-ci ou transportés dans un centre de protection ou dans un autre
 endroit que l’OVF juge approprié et conforme aux buts visés par la convention.
-3 Lorsque
 
-l’élimination de spécimens confisqués s’impose, les dispositions de
-l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux11
-sont applicables.
+16
 
-11
-
-RS 916.441.22
+Introduite par le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 4619).
 
 13
 
 453
-Art. 37
 
 Protection de la nature et du paysage
+
+3 Lorsque
+
+l’élimination de spécimens confisqués s’impose, les dispositions de
+l’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux17
+sont applicables.
+Art. 37
 
 Mise en vente
 
@@ -1051,7 +1072,11 @@ acquisition.
 légale n’a pas été apportée dans ce délai, l’OVF confisque les spécimens. Dans des
 cas motivés, le délai peut être prolongé sur demande écrite du propriétaire.
 
+17
+
 14
+
+RS 916.441.22
 
 Conservation des espèces
 
@@ -1065,7 +1090,7 @@ Art. 40
 1 Les émoluments perçus pour les décisions et prestations de l’OVF sont fixés par
 
 l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office
-vétérinaire fédéral12.
+vétérinaire fédéral18.
 2 Les coûts afférents aux mesures prises suite à des contestations doivent être sup-
 
 portés par la personne assujettie à l’obligation de déclarer.
@@ -1090,7 +1115,7 @@ Art. 42
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 août 1981 sur la conservation des espèces est abrogée13.
+L’ordonnance du 19 août 1981 sur la conservation des espèces est abrogée19.
 Art. 43
 
 Dispositions transitoires
@@ -1109,13 +1134,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-12
-13
+18
+19
 
 RS 916.472
-[RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635, 1998 708
-ch. II 1822 art. 27, 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33, 2007 1469
-annexe 4 ch. 8]
+[RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635,
+1998 708 ch. II 1822 art. 27, 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33,
+2007 1469 annexe 4 ch. 8]
 
 15
 
