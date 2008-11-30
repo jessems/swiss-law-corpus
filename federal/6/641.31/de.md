@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)"
 short: "TStG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20070501-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.31
 
 (Tabaksteuergesetz, TStG)1
-vom 21. März 1969 (Stand am 1. Mai 2007)
+vom 21. März 1969 (Stand am 1. Dezember 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 32 und 41bis Absatz 1 Buchstabe c und Absätze 2 und 3
@@ -98,7 +98,7 @@ c.8 Ersatzprodukte.
 
 a.
 
-...9
+…9
 
 b.10 Zigarettenpapier, das nicht zur Herstellung von tabakhaltigen
 Erzeugnissen oder von Ersatzprodukten verwendet wird.
@@ -142,7 +142,7 @@ Von der Steuer sind befreit:
 a.13 zollfreie Waren nach Artikel 8 ZG14;
 b.
 
-...15
+…15
 
 c.
 
@@ -176,8 +176,7 @@ steuerlichen Pflichten und Rechte eines andern ein.
 
 a.
 
-die Erben beim Tode eines Steuerpflichtigen oder eines Steuernachfolgers. Der Erbe wird von der Zahlungspflicht soweit
-befreit, als er nachweist, dass die zu entrichtende Steuer seinen
+die Erben beim Tode eines Steuerpflichtigen oder eines Steuernachfolgers. Der Erbe wird von der Zahlungspflicht soweit befreit, als er nachweist, dass die zu entrichtende Steuer seinen
 Anteil am Nachlass mit Einschluss seiner Vorempfänge übersteigt;
 
 b.
@@ -220,14 +219,12 @@ für die Steuer
 
 a.
 
-für die Steuer einer aufgelösten juristischen Person oder Handelsgesellschaft ohne juristische Persönlichkeit: die mit der
-Liquidation betrauten Personen, auch im Konkurs oder Nachlassverfahren, bis zum Betrage des Liquidationsergebnisses;
+für die Steuer einer aufgelösten juristischen Person oder Handelsgesellschaft ohne juristische Persönlichkeit: die mit der Liquidation betrauten Personen, auch im Konkurs oder Nachlassverfahren, bis zum Betrage des Liquidationsergebnisses;
 
 b.
 
-für die Steuer einer juristischen Person, die ihren Sitz ohne
-Liquidation ins Ausland verlegt: die Organe bis zum Betrag
-des reinen Vermögens der juristischen Person.
+für die Steuer einer juristischen Person, die ihren Sitz ohne Liquidation ins Ausland verlegt: die Organe bis zum Betrag des
+reinen Vermögens der juristischen Person.
 
 2 Die Haftung der in Absatz 1 bezeichneten Personen entfällt, soweit
 
@@ -340,8 +337,7 @@ Steuern
 
 c.
 
-die Steuer auf Zigarettenpapier bis auf 2,5 Rappen je Stück
-erhöhen.25
+die Steuer auf Zigarettenpapier bis auf 2,5 Rappen je Stück erhöhen.25
 
 3 Bei Steuererhöhungen kann der Bundesrat Massnahmen treffen, um
 
@@ -390,10 +386,8 @@ oder im Inland gewerbsmässig Handel mit inländischem oder eingeführtem Rohmat
 
 a.
 
-für die Hersteller und Importeure von Tabakfabrikaten und
-Zigarettenpapier den Wohnsitz im Inland oder eine im Inland
-eingetragene Hauptniederlassung, die Hinterlegung eines
-Reverses gemäss Artikel 14 und die Leistung einer Sicherheit
+für die Hersteller und Importeure von Tabakfabrikaten und Zigarettenpapier den Wohnsitz im Inland oder eine im Inland
+eingetragene Hauptniederlassung, die Hinterlegung eines Reverses gemäss Artikel 14 und die Leistung einer Sicherheit
 gemäss Artikel 21;
 
 b.
@@ -450,8 +444,7 @@ der Hersteller von Tabakfabrikaten und Zigarettenpapier, der
 Importeur von Tabakfabrikaten und Zigarettenpapier zum
 Weiterverkauf sowie der Importeur und Händler von Rohmaterial:
 die durch dieses Gesetz und die Tabaksteuerverordnung vom
-15. Dezember 196929 aufgestellten Handelsvorschriften zu
-befolgen.
+15. Dezember 196929 aufgestellten Handelsvorschriften zu befolgen.
 
 2 Den durch Revers Verpflichteten werden Kontrollnummern zugeteilt.
 
@@ -559,10 +552,8 @@ und Zigaretten
 
 1 Für die im Inland hergestellten Zigarren- und Zigarettensorten setzt
 
-die Oberzolldirektion den anwendbaren Steuersatz gestützt auf
-Anmeldungen, die vom Hersteller gemäss den Bestimmungen der
-Tabaksteuerverordnung vom 15. Dezember 196932 einzureichen sind,
-zum voraus fest.
+die Oberzolldirektion den anwendbaren Steuersatz gestützt auf Anmeldungen, die vom Hersteller gemäss den Bestimmungen der Tabaksteuerverordnung vom 15. Dezember 196932 einzureichen sind, zum
+voraus fest.
 2 Für Zigarren- und Zigarettensorten, die von einem Importeur regel-
 
 mässig eingeführt werden, wird der Steuersatz auf Antrag ebenfalls
@@ -681,8 +672,7 @@ solange nicht die Verjährung gemäss Artikel 23 eingetreten ist.
 2 Wird bei der amtlichen Nachprüfung der Steuerveranlagung oder bei
 
 Betriebskontrollen festgestellt, dass eine Steuer zu Unrecht erhoben
-worden ist, so wird der zu viel bezahlte Betrag von Amts wegen
-zurückerstattet.
+worden ist, so wird der zu viel bezahlte Betrag von Amts wegen zurückerstattet.
 Art. 23
 V. Verjährung
 
@@ -729,11 +719,9 @@ Steuern
 b.
 
 für Tabakfabrikate und Zigarettenpapiere, die sich noch beim
-Hersteller befinden oder die dieser vom Tabakwarenhandel
-zurücknimmt, sofern sie innert zwei Jahren nach der Entrichtung der Steuer der Oberzolldirektion in unveränderter Kleinhandelspackung vorgewiesen und unter deren Kontrolle
-unbrauchbar gemacht oder für die Wiederverwendung in der
-Fabrikation hergerichtet werden. Anstelle der Unbrauchbarmachung kann die unentgeltliche Abgabe an Institutionen, die
-sich ausschliesslich mit der sozialen Fürsorge für Arme, Kranke, Invalide und alte Leute befassen, bewilligt werden;
+Hersteller befinden oder die dieser vom Tabakwarenhandel zurücknimmt, sofern sie innert zwei Jahren nach der Entrichtung
+der Steuer der Oberzolldirektion in unveränderter Kleinhandelspackung vorgewiesen und unter deren Kontrolle unbrauchbar gemacht oder für die Wiederverwendung in der Fabrikation hergerichtet werden. Anstelle der Unbrauchbarmachung
+kann die unentgeltliche Abgabe an Institutionen, die sich ausschliesslich mit der sozialen Fürsorge für Arme, Kranke, Invalide und alte Leute befassen, bewilligt werden;
 
 c.
 
@@ -806,10 +794,8 @@ Abgabe von höchstens 0,13 Rappen je Zigaretten in den für die
 Mitfinanzierung des Inlandtabaks geschaffenen Finanzierungsfonds abzuliefern. Der von der Einkaufsgenossenschaft verwaltete Finanzierungsfonds steht unter der Aufsicht der Oberzolldirektion;
 
 c.46 die Hersteller und Importeure von Zigaretten verpflichten, eine
-Abgabe in derselben Höhe in einen Tabakpräventionsfonds
-abzuliefern. Der Fonds wird von einer Präventionsorganisation
-unter Aufsicht des Bundesamtes für Gesundheit und in
-Zusammenarbeit mit dem Bundesamt für Sport verwaltet.47
+Abgabe in derselben Höhe in einen Tabakpräventionsfonds abzuliefern. Der Fonds wird von einer Präventionsorganisation
+unter Aufsicht des Bundesamtes für Gesundheit und in Zusammenarbeit mit dem Bundesamt für Sport verwaltet.47
 Art. 29
 III. Heranziehung der
 Kantone und von
@@ -827,8 +813,7 @@ der Rückerstattung
 Bedingungen oder Auflagen nicht erfüllt wurden.
 2 Der Rückforderungsanspruch kann von der Oberzolldirektion binnen
 
-einer Frist von fünf Jahren, vom Zeitpunkt an gerechnet, da die
-45
+einer Frist von fünf Jahren, vom Zeitpunkt an gerechnet, da die zu45
 46
 47
 
@@ -844,10 +829,8 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. März 1996
 
 Steuern
 
-zuständigen Organe des Bundes vom Rechtsgrund des Anspruchs
-Kenntnis erlangt haben, spätestens jedoch innert zehn Jahren seit dem
-Entstehen des Anspruchs, erhoben werden. Wird jedoch der Anspruch
-aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine
+ständigen Organe des Bundes vom Rechtsgrund des Anspruchs Kenntnis erlangt haben, spätestens jedoch innert zehn Jahren seit dem Entstehen des Anspruchs, erhoben werden. Wird jedoch der Anspruch aus
+einer strafbaren Handlung hergeleitet, für die das Strafrecht eine
 längere Verjährungsfrist vorsieht, so gilt diese als Rückforderungsfrist.
 3 Die
 
@@ -864,9 +847,8 @@ I. Einsprache
 Eröffnung mit Einsprache angefochten werden.
 2 Die Einsprache ist schriftlich bei der Oberzolldirektion einzureichen;
 
-sie hat einen bestimmten Antrag zu enthalten und die zu seiner
-Begründung dienenden Tatsachen anzugeben. Die Beweismittel sollen
-in der Einsprache bezeichnet und ihr, soweit möglich, beigelegt werden.
+sie hat einen bestimmten Antrag zu enthalten und die zu seiner Begründung dienenden Tatsachen anzugeben. Die Beweismittel sollen in
+der Einsprache bezeichnet und ihr, soweit möglich, beigelegt werden.
 3 Ist gültige Einsprache erhoben worden, so hat die Oberzolldirektion
 
 ihre Verfügung ohne Bindung an die gestellten Anträge zu überprüfen.
@@ -909,7 +891,7 @@ amtlicher
 Banderolen
 
 Die für die Entrichtung der Steuer auf Zigarettenpapier zu verwendenden amtlichen Banderolen (Art. 20) sind amtliche Wertzeichen im
-Sinne der Artikel 245, 247, 249 und 340 des Strafgesetzbuches51. Fälschungsdelikte werden nach diesen Bestimmungen verfolgt und beurteilt.
+Sinne der Artikel 245, 247, 249 und 336 des Strafgesetzbuches.51 Fälschungsdelikte werden nach diesen Bestimmungen verfolgt und beurteilt.
 Art. 3552
 
 2. Hinterziehung
@@ -934,8 +916,7 @@ vorgeschriebene Banderolen anzubringen unterlässt,
 d.
 
 eine ungerechtfertigte Rückerstattung oder Ermässigung von
-Steuern oder einen andern unrechtmässigen Steuervorteil
-erwirkt,
+Steuern oder einen andern unrechtmässigen Steuervorteil erwirkt,
 
 wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 197453 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen
 höheren Betrag ergibt, bis zum Fünffachen der hinterzogenen Steuer
@@ -958,7 +939,8 @@ Händler, zur Einreichung von Deklarationen, zu Meldungen,
 zur Erteilung von Auskünften und zur Vorlage der Kontrollen,
 Geschäftsbücher und Belege nicht nachkommt,
 
-SR 311.0. Dem Art. 340 entspricht heute Art. 336.
+Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 Fassung gemäss Ziff. 9 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 SR 313.0
 
@@ -971,11 +953,10 @@ Steuern
 b.
 
 in einer Anmeldung, Deklaration oder Meldung oder in einem
-Antrag auf Ermässigung oder Rückerstattung von Steuern
-unwahre Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt,
+Antrag auf Ermässigung oder Rückerstattung von Steuern unwahre Angaben macht oder erhebliche Tatsachen verschweigt
+oder dabei unwahre Belege über erhebliche Tatsachen vorlegt,
 
-c.54 als Steuerpflichtiger oder als auskunftspflichtiger Dritter
-unrichtige Auskünfte erteilt,
+c.54 als Steuerpflichtiger oder als auskunftspflichtiger Dritter unrichtige Auskünfte erteilt,
 d.
 
 der Pflicht zur ordnungsgemässen Führung und Aufbewahrung
@@ -984,8 +965,7 @@ von Geschäftsbüchern, Kontrollen und Belegen zuwiderhandelt,
 e.
 
 die ordnungsgemässe Durchführung einer Buchprüfung, einer
-amtlichen Kontrolle oder eines Augenscheins erschwert,
-behindert oder verunmöglicht,
+amtlichen Kontrolle oder eines Augenscheins erschwert, behindert oder verunmöglicht,
 
 f.
 
@@ -994,9 +974,8 @@ Firmen abgibt,
 
 g.
 
-Rohmaterial zu anderen Zwecken als zur Herstellung von
-Tabakfabrikaten ohne Bewilligung der Oberzolldirektion
-abgibt oder verwendet,
+Rohmaterial zu anderen Zwecken als zur Herstellung von Tabakfabrikaten ohne Bewilligung der Oberzolldirektion abgibt
+oder verwendet,
 
 h.55 Tabakfabrikate über dem auf der Kleinhandelspackung angegebenen Preis verkauft;
 wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des
@@ -1053,7 +1032,7 @@ zum Dreifachen des unrechtmässigen Vorteils bestraft.61
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 10 000
 
 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Zweifachen des unrechtmässigen Vorteils.
-3 ...62
+3 …62
 
 Art. 39
 6. Ordnungswidrigkeiten
@@ -1100,8 +1079,7 @@ Art. 4365
 II. Anwendbares
 Recht
 
-1 Das Verwaltungsstrafrechtsgesetz vom 22. März 197466 findet
-Anwendung.
+1 Das Verwaltungsstrafrechtsgesetz vom 22. März 197466 findet Anwendung.
 2 Verfolgende
 
 und urteilende Verwaltungsbehörde im Sinne jenes
@@ -1172,11 +1150,10 @@ der Tabakzölle» des Bundesgesetzes über die Alters- und Hinterlassenenversich
 b.
 
 Ziffer IV Buchstabe b des Bundesgesetzes vom 19. Dezember
-196372 betreffend Änderung des Bundesgesetzes über die
-Alters- und Hinterlassenenversicherung.
+196372 betreffend Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
 
 Art. 4773
-III. ...
+III. …
 
 Art. 48
 IV. Inkrafttreten
@@ -1607,8 +1584,8 @@ Die Steuer beträgt:
 –
 
 für Zigaretten
-9,923 Rappen je Stück und 25 Prozent des Kleinhandelspreises, mindestens
-aber 17,298 Rappen je Stück;
+10,942 Rappen je Stück und 25 Prozent des Kleinhandelspreises, mindestens
+aber 19,067 Rappen je Stück;
 
 –
 
@@ -1621,10 +1598,9 @@ Anmerkungen
 
 1.
 
-Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe b zustehende
-Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die
-nach der Stückzahl bemessene Steuer sowie auf die Mindeststeuer je Stück,
-nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
+Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe b zustehende Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die nach
+der Stückzahl bemessene Steuer sowie auf die Mindeststeuer je Stück, nicht
+aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
 
 2.
 
@@ -1634,8 +1610,8 @@ die nächsten 5 Rappen aufzurunden. Bruchteile von Rappen zählen nicht.
 
 Fassung gemäss Ziff. II des BG vom 21. März 2003 (AS 2003 2460; BBl 2002 2723).
 Bereinigt gemäss Art. 2 der V vom 24. Sept. 2004 über die Änderung der Steuertarife für
-Schnitttabak sowie für Zigaretten und Zigarettenpapier, in der Fassung vom 6. Sept. 2006
-(SR 641.310). Siehe auch Art. 3 der genannnten V.
+Schnitttabak sowie für Zigaretten und Zigarettenpapier, in der Fassung vom 26. Nov.
+2008, in Kraft seit 1. Dez. 2008 (SR 641.310). Siehe auch Art. 3 der genannnten V.
 
 23
 
@@ -1647,7 +1623,7 @@ Anhang V
 
 Tarif der Tabakzölle
 24. Tabak
-...77
+…77
 
 77
 
