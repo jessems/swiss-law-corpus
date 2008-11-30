@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20080701-it-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20081201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° luglio 2008)
+del 4 aprile 2007 (Stato 1° dicembre 2008)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -681,8 +681,8 @@ Ortaggi, freschi o congelati:
 esenti
 3.70 il kg
 
-Aggiornato dal n. III dell’O del DFF del 3 mar. 2008, in vigore dal 1° lug. 2008
-(RU 2008 693).
+Aggiornato dal n. III dell’O del DFF del 3 mar. 2008 (RU 2008 693) e n. I dell’O del DFF
+del 26 nov. 2008, in vigore dal 1° dic. 2008 (RU 2008 5731).
 
 631.011
 
@@ -797,7 +797,7 @@ Manufatti di tabacco:
 – tabacco trinciato
 
 15.— il kg
-136.— il kg
+148.90 il kg
 11.— il kg
 11
 
