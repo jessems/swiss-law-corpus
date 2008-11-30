@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20080101-de-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20081201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.111
 
 (ArGV 1)
-vom 10. Mai 2000 (Stand am 1. Januar 2008)
+vom 10. Mai 2000 (Stand am 1. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964 (Gesetz, ArG)1,
@@ -563,10 +563,9 @@ Verkürzung der wöchentlichen Höchstarbeitszeit
 1 In Wochen, in denen ein oder mehrere den Sonntagen gleichgestellte gesetzliche
 
 Feiertage auf einen Werktag fallen, an dem der Arbeitnehmer oder die Arbeitnehmerin üblicherweise zu arbeiten hat, wird die wöchentliche Höchstarbeitszeit anteilsmässig verkürzt.
-2 Arbeitnehmern und Arbeitnehmerinnen, die an einem den Sonntagen gleichgestell-
+2 Arbeitnehmern und Arbeitnehmerinnen, die an einem den Sonntagen gleichge-
 
-ten gesetzlichen Feiertag arbeiten, ist die anteilsmässige Verkürzung der wöchentlichen Höchstarbeitszeit in der Woche anzurechnen, in welcher der Ersatzruhetag für
-den Feiertag gewährt wird.
+stellten gesetzlichen Feiertag arbeiten, ist die anteilsmässige Verkürzung der wöchentlichen Höchstarbeitszeit in der Woche anzurechnen, in welcher der Ersatzruhetag für den Feiertag gewährt wird.
 Art. 24
 
 Ausgleich ausfallender Arbeitszeit
@@ -924,8 +923,7 @@ die speziell den Nachtarbeit leistenden Arbeitnehmern für die dafür geleistete
 
 b.
 
-die in ihrem Umfang insgesamt mit dem Zeitzuschlag von 10 Prozent
-gleichwertig ist.
+die in ihrem Umfang insgesamt mit dem Zeitzuschlag von 10 Prozent gleichwertig ist.
 
 Art. 33
 
@@ -977,11 +975,8 @@ die einzelne Schichtdauer darf 10 Stunden, Pausen inbegriffen, nicht überschrei
 
 Arbeitnehmerschutz
 
-b.
-
-der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen. Eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn dadurch der Arbeitnehmer oder die Arbeitnehmerin regelmässig längere wöchentliche Ruhezeiten von drei und mehr
-Tagen erhält;
-
+b.9 der Schichtwechsel hat von der Früh- zur Spät- und von dieser zur Nachtschicht (Vorwärtsrotation) zu erfolgen; eine Rückwärtsrotation ist ausnahmsweise zulässig, wenn die Mehrheit der betroffenen Arbeitnehmer oder
+Arbeitnehmerinnen schriftlich darum ersucht;
 c.
 
 die Leistung von Überzeitarbeit nach Artikel 25 ist nur an sonst arbeitsfreien
@@ -1037,10 +1032,15 @@ tag 23 Uhr umfasst, kann die Zahl der auf einen Sonntag fallenden Ruhetage wie
 folgt herabgesetzt werden:
 a.
 
+9
+
 16
 
 auf 17, wenn die tägliche Arbeitszeit des einzelnen Arbeitnehmers oder der
 einzelnen Arbeitnehmerin 8 Stunden nicht übersteigt;
+
+Fassung gemäss Ziff. I der V vom 29. Okt. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 5181).
 
 Verordnung 1 zum Arbeitsgesetz
 
@@ -1172,8 +1172,7 @@ Das Gesuch um eine Arbeitszeitbewilligung ist schriftlich einzureichen und hat f
 
 a.
 
-die Bezeichnung des Betriebes oder der Betriebsteile, für welche um die
-Bewilligung nachgesucht wird;
+die Bezeichnung des Betriebes oder der Betriebsteile, für welche um die Bewilligung nachgesucht wird;
 
 b.
 
@@ -1187,7 +1186,9 @@ Verordnung 1 zum Arbeitsgesetz
 c.
 
 den vorgesehenen Stundenplan, mit Einschluss der Ruhezeit und Pausen
-sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbrochenen Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen verwiesen werden;
+sowie den Schichtwechsel oder allfällige Abweichungen; für die Nachtarbeit, für die drei- und mehrschichtige Arbeit sowie für den ununterbrochenen
+Betrieb kann auf grafische Darstellungen von Stunden- und Schichtenplänen
+verwiesen werden;
 
 d.
 
@@ -1403,12 +1404,9 @@ Arbeitnehmer und Arbeitnehmerinnen mit Erziehungs- oder Betreuungspflichten nach
 
 822.111
 
-4. 9 Kapitel
-
 Arbeitnehmerschutz
 
-...
-
+4. Kapitel:10 ...
 Art. 47-59
 
 5. Kapitel: Sonderschutz von Frauen
@@ -1464,7 +1462,7 @@ und Mutterschaft
 1 Der Arbeitgeber darf schwangere Frauen und stillende Mütter zu gefährlichen und
 
 beschwerlichen Arbeiten nur beschäftigen, wenn auf Grund einer Risikobeurteilung
-9
+10
 
 22
 
@@ -1533,13 +1531,13 @@ Risikobeurteilung und Unterrichtung
 1 Ein Betrieb mit gefährlichen und beschwerlichen Arbeiten für Mutter und Kind
 
 nach Artikel 62 hat die Risikobeurteilung durch eine fachlich kompetente Person
-nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 198310
+nach den Grundsätzen der Artikel 11a ff. der Verordnung vom 19. Dezember 198311
 über die Verhütung von Unfällen und Berufskrankheiten und den spezifischen Vorschriften über den Beizug von fachlich kompetenten Personen bei Mutterschaft vorzunehmen.
 2 Die Risikobeurteilung erfolgt erstmals vor Beginn der Beschäftigung von Frauen
 
 in einem Betrieb oder Betriebsteil nach Artikel 62 und bei jeder bedeutenden Änderung der Arbeitsbedingungen.
 
-10
+11
 
 SR 832.30
 
@@ -1559,7 +1557,7 @@ die Vorschriften nach Artikel 62 Absatz 4;
 
 b.
 
-die Vorschriften der Verordnung 3 vom 18. August 199311 zum Arbeitsgesetz; und
+die Vorschriften der Verordnung 3 vom 18. August 199312 zum Arbeitsgesetz; und
 
 c.
 
@@ -1605,7 +1603,7 @@ Verbotene Arbeiten während der Mutterschaft
 Ist eine Versetzung nach Artikel 64 Absatz 2 nicht möglich, darf die betroffene Frau
 im von der Gefahr betroffenen Betrieb oder Betriebsteil nicht mehr beschäftigt werden.
 
-11
+12
 
 24
 
@@ -1648,7 +1646,7 @@ Vereinbarte oder erlassene Betriebsordnung
 
 1 Als frei gewählt gilt die Arbeitnehmervertretung, wenn die Wahl nach den Grund-
 
-sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199312 erfolgt
+sätzen der Artikel 5–7 des Mitwirkungsgesetzes vom 17. Dezember 199313 erfolgt
 ist.
 2 Wird die Betriebsordnung vom Arbeitgeber erlassen, so ist der Entwurf
 
@@ -1663,10 +1661,10 @@ Bekanntmachung der Betriebsordnung
 1 Die Betriebsordnung ist im Betrieb gut sichtbar anzuschlagen oder den Arbeitneh-
 
 mern oder Arbeitnehmerinnen auszuhändigen.
-2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.13
+2 Die Betriebsordnung ist der kantonalen Behörde zuzustellen.14
 
-12
 13
+14
 
 SR 822.14
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
@@ -1831,9 +1829,9 @@ Bundesamt
 
 1 Das Bundesamt ist die Fachstelle des Bundes für den Arbeitnehmerschutz. Es hat
 
-namentlich folgende Aufgaben:14
+namentlich folgende Aufgaben:15
 
-14
+15
 
 28
 
@@ -1879,20 +1877,20 @@ i.
 
 Es vollzieht das Gesetz und seine Verordnungen in den Betrieben und Verwaltungen des Bundes.
 
+j.
+
+Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
+Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
+
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
 
 Verordnung 1 zum Arbeitsgesetz
 
-j.
-
 822.111
 
-Es führt das Plangenehmigungsverfahren nach den Artikeln 7 und 8 des
-Gesetzes im koordinierten Bundesverfahren nach Artikel 62a–62c des
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199715
+Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199716
 durch.
-
 2 Soweit es die Aufgaben nach Absatz 1 erfordern, hat das Bundesamt Zutritt zu
 
 allen Betrieben.
@@ -1903,7 +1901,7 @@ oder sachlicher Mittel seine Aufgaben nicht erfüllen kann.
 4 Für Gesuche, Bewilligungen und Genehmigungen kann das Bundesamt einheit-
 
 liche Formulare vorschreiben.
-Art. 7616
+Art. 7617
 
 Gebietszuständigkeit der Eidgenössischen Arbeitsinspektion
 
@@ -1930,11 +1928,20 @@ darüber Bericht zu erstatten hat.
 
 angeordneten Massnahmen nach, so ergreift das Bundesamt die zur Durchsetzung
 notwendigen Massnahmen unter Kosten- und Straffolge für den Arbeitgeber.
-4 ...17
+4 ...18
 
-15
+Art. 78
+
+Massnahmen der Oberaufsicht
+(Art. 42 ArG)
+
+Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder
+widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen
+zur Herbeiführung des gesetzmässigen Zustandes.
+
 16
 17
+18
 
 SR 172.010
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
@@ -1945,16 +1952,8 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 29
 
 822.111
-Art. 78
 
 Arbeitnehmerschutz
-
-Massnahmen der Oberaufsicht
-(Art. 42 ArG)
-
-Unterlässt die kantonale Vollzugsbehörde eine notwendige Amtshandlung oder
-widersprechen Verfügungen ganz oder teilweise dem Gesetz, so erteilt das Bundesamt die nötigen Weisungen. Ist Gefahr im Verzug oder liegen erhebliche Rechtsgüterverletzungen vor, trifft das Bundesamt von sich aus die nötigen Massnahmen
-zur Herbeiführung des gesetzmässigen Zustandes.
 
 2. Abschnitt: Kantone
 Art. 79
@@ -2005,19 +2004,14 @@ gewährleistet.
 dards und der Anzahl der zu beschäftigenden Aufsichtspersonen pro Kanton in
 Abhängigkeit der Anzahl Betriebe und der zu erfüllenden gesetzlichen Aufgaben
 sowie ihrer Komplexität.
-
-30
-
-Verordnung 1 zum Arbeitsgesetz
-
 Art. 80
-
-822.111
 
 Mitteilungen und Berichterstattung
 (Art. 41 ArG)
 
 1 Die Kantone haben dem Bundesamt mitzuteilen:
+
+30
 
 a.
 
@@ -2038,6 +2032,10 @@ d.
 
 Entscheide über Verwaltungsmassnahmen, Strafurteile und Einstellungsbeschlüsse in vollständiger und begründeter Ausfertigung.
 
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 2 Die Kantone liefern dem Bundesamt jährlich die für die Berichterstattung an das
 
 internationale Arbeitsamt sowie die zur Wahrnehmung der Oberaufsicht nötigen
@@ -2049,7 +2047,7 @@ Ablauf des Berichtsjahres einzureichen.
 
 kantonale Behörde hat dem Bundesamt eine Ausfertigung der erteilten
 Arbeitszeitbewilligungen zuzustellen und ihm Kenntnis zu geben von ihren Verfügungen und Massnahmen, die sie nach den Artikeln 51 Absätze 2 und 3 sowie 52
-und 53 des Gesetzes getroffen hat.18
+und 53 des Gesetzes getroffen hat.19
 
 3. Abschnitt: Eidgenössische Arbeitskommission
 Art. 81
@@ -2079,8 +2077,14 @@ für Wirtschaft oder der Stellvertreter oder die Stellvertreterin.
 3 Die Mitglieder werden für die jeweilige Dauer der für die Bundesbehörden gelten-
 
 den Amtsperiode gewählt.
+4 Die Kommission kann für die Behandlung bestimmter Fragen Ausschüsse bestel-
 
-18
+len und Sachverständige beiziehen.
+5 Das Geschäftsreglement der Kommission wird in ihrem Einvernehmen vom Eid-
+
+genössischen Volkswirtschaftsdepartement erlassen.
+
+19
 
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1347).
@@ -2090,13 +2094,6 @@ Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 822.111
 
 Arbeitnehmerschutz
-
-4 Die Kommission kann für die Behandlung bestimmter Fragen Ausschüsse bestel-
-
-len und Sachverständige beiziehen.
-5 Das Geschäftsreglement der Kommission wird in ihrem Einvernehmen vom Eid-
-
-genössischen Volkswirtschaftsdepartement erlassen.
 
 8. Kapitel: Datenschutz und Datenverwaltung
 1. Abschnitt: Schweigepflicht, Datenbekanntgabe und Auskunftsrecht
@@ -2134,13 +2131,7 @@ nur in anonymisierter Form möglich ist.
 wird vorausgesetzt, wenn die Datenbekanntgabe von grosser Dringlichkeit für den
 Adressaten ist, diese im Interesse der betroffenen Person erfolgt und eine Stellungnahme der betroffenen Person nicht innert nützlicher Frist erfolgen kann.
 
-32
-
-Verordnung 1 zum Arbeitsgesetz
-
 Art. 84
-
-822.111
 
 Bekanntgabe bei nicht besonders schützenswerten Personendaten
 (Art. 44a ArG)
@@ -2152,6 +2143,12 @@ erfolgt an die Vollzugs- und Aufsichtsbehörden des Arbeits- und Unfallversicher
 
 schützenswerte Personendaten bekannt gegeben werden, wenn ein öffentliches oder
 ein erhebliches privates Interesse geltend gemacht werden kann.
+
+32
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
 
 2. Abschnitt: Informations- und Dokumentationssysteme
 Art. 85
@@ -2222,13 +2219,7 @@ den Grund des Eintrages.
 
 soweit es zur Aufgabenerfüllung notwendig ist. Das kantonale BR enthält die in
 Absatz 2 genannten Daten.
-
-33
-
-822.111
 Art. 86
-
-Arbeitnehmerschutz
 
 Automatisiertes Informations- und Dokumentationssystem
 (Art. 44b ArG, Art. 97a UVG)
@@ -2256,8 +2247,12 @@ Arbeits- und Ruhezeitbewilligungen;
 e.
 
 die arbeitsrechtliche Datenbank (Auskünfte und Kartothek);
+33
 
+822.111
 f.
+
+Arbeitnehmerschutz
 
 die Vollzugsdatenbank der Eidgenössischen Koordinationskommission für
 Arbeitssicherheit;
@@ -2304,14 +2299,7 @@ erfolgt die Verwaltung durch die zuständige Behörde.
 
 nichten, sofern sie nicht dem Bundesarchiv übergeben werden müssen. Für anonymisierte Daten, die zu Zwecken der Planung, Forschung oder Statistik erarbeitet
 worden sind, gilt diese Frist nicht.
-
-34
-
-Verordnung 1 zum Arbeitsgesetz
-
 Art. 89
-
-822.111
 
 Datenschutz
 (Art. 16 Abs. 2 DSG, Art. 44–46 ArG)
@@ -2327,10 +2315,16 @@ Strafbestimmung
 Die Strafverfolgung für Verletzungen des Datenschutzes und der Auskunftspflicht
 richtet sich nach dem Bundesgesetz vom 19. Juni 1992 über den Datenschutz.
 
+34
+
+Verordnung 1 zum Arbeitsgesetz
+
+822.111
+
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufhebung bisherigen Rechts
 Art. 91
-Die Verordnung 1 vom 14. Januar 196619 zum Arbeitsgesetz wird aufgehoben.
+Die Verordnung 1 vom 14. Januar 196620 zum Arbeitsgesetz wird aufgehoben.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 92
@@ -2339,20 +2333,20 @@ Unter altem Recht erlassene Arbeitszeitbewilligungen
 
 Arbeitszeitbewilligungen, die gestützt auf das bisherige Gesetz erlassen worden
 sind, bleiben bis zu ihrem Ablauf in Kraft, jedoch längstens bis am 31. März 2003.
-Art. 9320
+Art. 9321
 
 3. Abschnitt: Inkrafttreten
 Art. 94
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2000 in Kraft.
 2 Die Bestimmungen des 8. Kapitels über den Datenschutz und die Datenverwaltung
 
-(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200021 über
+(Art. 83–91) treten gleichzeitig mit dem Bundesgesetz vom 24. März 200022 über
 die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
 Personendaten in Kraft.
 
-19
 20
 21
+22
 
 [AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367,
 1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
@@ -2420,8 +2414,7 @@ Nacht- und Sonntagsarbeit für Brenn- und Trockenverfahren.
 Nachtarbeit für
 –
 
-die Bedienung von Elektroschmelzöfen, Vorwärmeöfen sowie der damit
-unmittelbar im Zusammenhang stehenden Anlagen;
+die Bedienung von Elektroschmelzöfen, Vorwärmeöfen sowie der damit unmittelbar im Zusammenhang stehenden Anlagen;
 
 –
 
