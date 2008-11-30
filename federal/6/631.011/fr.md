@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20080701-fr-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20081201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er juillet 2008)
+du 4 avril 2007 (Etat le 1er décembre 2008)
 
 Le Département fédéral des finances (DFF),
 vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi
@@ -696,8 +696,8 @@ Légumes, frais ou congelés:
 en franchise
 3.70 par kg
 
-Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 693).
+Mise à jour selon le ch. III de l’O du DFF du 3 mars 2008 (RO 2008 693) et le ch. I de l'O
+du DFF du 26 nov. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 5731).
 
 631.011
 
@@ -810,7 +810,7 @@ Tabacs manufacturés:
 – tabac coupé
 
 15.— par kg
-136.— par kg
+148.90 par kg
 11.— par kg
 11
 
