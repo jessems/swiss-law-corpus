@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081001-fr-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er octobre 2008)
+du 27 janvier 2005 (Etat le 1er décembre 2008)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -158,20 +158,19 @@ BUT
 195,95
 543,20
 
-214,25
-242,20
-645,85
+260,60
+361,25
+701,70
 
 0,00
 30,00
 60,00
 
-214,25
-272,20
-705,85
+260,60
+391,25
+761,70
 
 4
-
 5
 6
 
@@ -187,11 +186,10 @@ BUT
 
 (e monde = c monde + d )
 
-Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255),
-du 31 juillet 2008 (RO 2008 4149) et du 30 sept. 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4695).
+Mise à jour selon le ch. I des O du DFF du 31 juillet 2008 (RO 2008 4149) et
+du 13 janv. 2009, en vigueur depuis le 1er déc. 2008 (RO 2009 377).
 RS 632.10 annexe
-Ch. 1 de l’annexe de l’O du DFE du 7 déc. 1998 concernant le montant des aides pour les
+Ch. 1 de l’annexe à l’O du DFE du 7 déc. 1998 concernant le montant des aides pour les
 produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
 (RS 916.350.21).
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
@@ -268,11 +266,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-449,00
+779,80
 
 =
 
-621,90
+754,00
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -334,11 +332,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-858,40
+921,50
 
 =
 
-196,10
+606,60
 
 3
 
@@ -450,12 +448,12 @@ ex
 82.95a
 156.73
 43.23
-52.80
-52.80
-52.80
-52.80
-52.80
-52.80
+57.90
+57.90
+57.90
+57.90
+57.90
+57.90
 28.80
 17.17c
 17.09c
