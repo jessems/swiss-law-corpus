@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20080101-fr-pdf-a.pdf"
+version: "2008-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20081201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 1er janvier 2008)
+du 10 mai 2000 (Etat le 1er décembre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -221,8 +221,7 @@ par le droit public de l’Etat d’envoi;
 b.
 
 le personnel des missions permanentes auprès des organisations internationales avec lesquelles la Suisse a conclu un accord de siège, dans la mesure
-où il accomplit des tâches relevant de la puissance publique ou dans la
-mesure où ses relations de travail sont réglées par le droit public de l’Etat
+où il accomplit des tâches relevant de la puissance publique ou dans la mesure où ses relations de travail sont réglées par le droit public de l’Etat
 d’envoi;
 
 c.
@@ -232,8 +231,7 @@ conclu un accord de siège;
 
 d.
 
-le personnel de l’administration publique d’un Etat étranger et des entreprises étrangères concessionnaires de transports ferroviaires, maritimes et
-aériens, sous réserve des dérogations résultant d’accords internationaux.
+le personnel de l’administration publique d’un Etat étranger et des entreprises étrangères concessionnaires de transports ferroviaires, maritimes et aériens, sous réserve des dérogations résultant d’accords internationaux.
 
 2 Le Secrétariat d’Etat à l’économie (office fédéral) dresse, en accord avec la Direction du droit international public du Département fédéral des affaires étrangères, la
 liste des organisations qui remplissent les conditions fixées à l’al. 1, let. b et c.
@@ -650,8 +648,7 @@ l’entreprise, directement provoquées par un cas de force majeure;
 
 e.
 
-nécessité de parer ou de remédier à des perturbations dans l’approvisionnement en énergie ou en eau ainsi que dans la circulation des transports
-publics ou privés;
+nécessité de parer ou de remédier à des perturbations dans l’approvisionnement en énergie ou en eau ainsi que dans la circulation des transports publics ou privés;
 
 f.
 
@@ -727,8 +724,7 @@ Indispensabilité du travail de nuit et du dimanche
 peuvent être interrompus ou reportés, notamment en raison:
 a.
 
-des inconvénients majeurs et inacceptables que leur interruption ou leur
-report comporterait pour la production et le produit du travail ou les installations de l’entreprise;
+des inconvénients majeurs et inacceptables que leur interruption ou leur report comporterait pour la production et le produit du travail ou les installations de l’entreprise;
 
 b.
 
@@ -921,8 +917,7 @@ supplémentaire
 1 Le temps de repos supplémentaire selon l’art. 17b, al. 3, let. a et b, de la loi n’est
 
 pas dû lorsque la durée maximale du travail hebdomadaire fixée par le système
-d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un
-emploi à temps complet:
+d’organisation du temps de travail propre à l’entreprise n’excède pas, pour un emploi à temps complet:
 a.
 
 35 heures, pauses comprises, en cas de durée de poste réduite à 7 heures en
@@ -986,9 +981,9 @@ Travail en équipes
 Travail en équipes et rotation des équipes
 (art. 25, 6, al. 2, et 26, LTr)
 
-1 Il y a travail en équipes lorsque deux ou plusieurs groupes de travailleurs se
+1 Il y a travail en équipes lorsque deux ou plusieurs groupes de travailleurs se re-
 
-relayent dans un ordre échelonné et alternant à un même poste de travail d’après un
+layent dans un ordre échelonné et alternant à un même poste de travail d’après un
 horaire déterminé.
 2 L’aménagement du travail en équipes prend en considération les connaissances
 
@@ -1000,22 +995,26 @@ travail de jour en deux équipes n’empiétant pas sur la nuit n’excède pas
 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne
 coïncident pas avec une période de repos ou de repos compensatoire légale.
 
-4 Les systèmes d’exploitation comportant trois ou plusieurs équipes à la totalité des-
+4 Les systèmes d’exploitation comportant trois équipes ou plus à la totalité desquel-
 
-quelles le travailleur participe successivement sont soumis aux exigences suivantes:
+les le travailleur participe successivement sont soumis aux exigences suivantes:9
 a.
 
 la durée d’un poste n’excède pas 10 heures, pauses incluses;
 
-b.
-
-la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit
-(rotation vers l’avant); la rotation en sens inverse n’est admise qu’à titre
-exceptionnel, pour autant que le travailleur dispose régulièrement de périodes de repos hebdomadaire plus longues, de trois jours ou plus;
-
+b. 10 la rotation des équipes s’effectue du matin vers le soir, et du soir vers la nuit
+(rotation vers l’avant); la rotation en sens inverse est admise à titre exceptionnel si la majorité des travailleurs concernés en font la demande par écrit;
 c.
 
+9
+10
+
 le travail supplémentaire au sens de l’art. 25 n’est admis que les jours ouvrables ordinairement chômés, pour autant qu’ils ne coïncident pas avec une période de repos ou de repos compensatoire légale.
+
+Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5181).
+Nouvelle teneur selon le ch. I de l'O du 29 oct. 2008, en vigueur depuis le 1er déc. 2008
+(RO 2008 5181).
 
 15
 
@@ -1239,8 +1238,7 @@ la confirmation du consentement du travailleur;
 
 f.
 
-le résultat de l’examen médical concernant l’aptitude du travailleur, pour
-autant qu’il soit prévu par la loi ou par l’ordonnance;
+le résultat de l’examen médical concernant l’aptitude du travailleur, pour autant qu’il soit prévu par la loi ou par l’ordonnance;
 
 g.
 
@@ -1440,10 +1438,10 @@ le soutien de l’employeur aux travailleurs assumant des tâches d’éducation
 ou de prise en charge au sens de l’art. 36 de la loi, pour leur permettre
 d’assumer eux-mêmes ces charges ou de les confier à des tiers.
 
-Chapitre 49 ...
+Chapitre 411 ...
 Art. 47 à 59
 
-9
+11
 
 Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec
 effet au 1er janv. 2008 (RS 822.115).
@@ -1581,7 +1579,7 @@ Analyse de risques; information
 
 pour l’enfant au sens de l’art. 62 est, en cas de maternité d’une travailleuse, tenue de
 confier l’analyse de risques qui s’impose à un spécialiste au sens des art. 11a ss de
-l’ordonnance du 19 décembre 1983 sur la prévention des accidents10 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
+l’ordonnance du 19 décembre 1983 sur la prévention des accidents12 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
 2 L’analyse de risques précède l’entrée en service de femmes dans une entreprise ou
 
 partie d’entreprise au sens de l’art. 62, et est répétée lors de toute modification
@@ -1591,8 +1589,8 @@ importante des conditions de travail.
 sées par le spécialiste de la sécurité au travail, sont consignés par écrit. L’analyse de
 risques s’effectue en considération:
 
-10
-11
+12
+13
 
 a.
 
@@ -1601,7 +1599,7 @@ des prescriptions énoncées à l’art. 62, al. 4;
 b.
 
 des prescriptions de l’ordonnance 3 du 18 août 1993 relative à la loi sur le
-travail11;
+travail13;
 
 c.
 
@@ -1697,7 +1695,7 @@ Règlement établi par convention ou par l’employeur
 
 1 La délégation des travailleurs est réputée librement élue lorsque son élection a lieu
 
-conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation12.
+conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation14.
 2 Lorsque l’employeur établit lui-même le règlement d’entreprise, il en affiche le
 
 projet dans l’entreprise, à un endroit bien en vue, ou le distribue aux travailleurs. Il
@@ -1711,7 +1709,7 @@ Communication du règlement
 1 L’employeur affiche le règlement d’entreprise à un endroit bien en vue ou le distri-
 
 bue aux travailleurs.
-2 Le règlement d’entreprise est remis à l’autorité cantonale.13
+2 Le règlement d’entreprise est remis à l’autorité cantonale.15
 
 Section 2
 
@@ -1733,8 +1731,8 @@ suffisamment tôt, en règle générale deux semaines au plus tard avant une int
 
 loi les prescriptions de la loi et de la présente ordonnance sur la protection des jeunes gens et sur celle de la maternité, ainsi que la fixation de périodes de repos compensatoire pour le travail de nuit.
 
-12
-13
+14
+15
 
 RS 822.14
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
@@ -1890,7 +1888,7 @@ Office fédéral
 
 1 L’office fédéral représente le service de la Confédération auquel ressortit la pro-
 
-tection des travailleurs. Il est notamment chargé:14
+tection des travailleurs. Il est notamment chargé:16
 a.
 
 de contrôler et de coordonner l’application de la loi par les cantons et de
@@ -1898,8 +1896,7 @@ veiller à l’uniformité de l’application du droit;
 
 b.
 
-d’assurer la formation continue et le perfectionnement professionnel des
-autorités d’exécution;
+d’assurer la formation continue et le perfectionnement professionnel des autorités d’exécution;
 
 c.
 
@@ -1941,7 +1938,7 @@ j.
 d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi
 dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62a à 62c de
 la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration15.
+l’administration17.
 
 2 Les entreprises donnent à l’office fédéral accès à leurs locaux, pour autant que
 
@@ -1952,8 +1949,8 @@ intégralement ou partiellement certaines tâches incombant à un canton qui se 
 faute de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y faire
 face.
 
-14
-15
+16
+17
 
 28
 
@@ -1968,7 +1965,7 @@ O 1 relative à la loi sur le travail
 4 L’office fédéral peut prescrire l’emploi de formulaires uniformes pour les deman-
 
 des, permis et approbations.
-Art. 7616
+Art. 7618
 
 Compétences territoriales des inspections fédérales
 
@@ -1993,7 +1990,7 @@ appliquer la loi et donner confirmation des mesures prises.
 
 tion du délai imparti, l’office fédéral ordonne l’exécution aux frais de l’employeur et
 sous réserve de sanctions pénales.
-4 ...17
+4 ...19
 
 Art. 78
 
@@ -2018,8 +2015,8 @@ Attributions
 Confédération, elle incombe aux autorités cantonales, qui sont notamment chargées:
 a
 
-16
-17
+18
+19
 
 d’effectuer dans les entreprises les contrôles nécessaires pour s’assurer de
 l’observation des prescriptions de la loi et des ordonnances;
@@ -2037,8 +2034,8 @@ Protection des travailleurs
 
 b.
 
-de conseiller, en matière d’application de la loi et des ordonnances, les
-employeurs, travailleurs, maîtres d’ouvrage, planificateurs et autres personnes chargées de tâches prévues par la loi;
+de conseiller, en matière d’application de la loi et des ordonnances, les employeurs, travailleurs, maîtres d’ouvrage, planificateurs et autres personnes
+chargées de tâches prévues par la loi;
 
 c.
 
@@ -2082,8 +2079,7 @@ Communication et présentation de rapports
 
 a.
 
-la composition des autorités d’exécution et les autorités de recours qu’ils
-désignent, conformément à l’art. 41, al. 1, de la loi;
+la composition des autorités d’exécution et les autorités de recours qu’ils désignent, conformément à l’art. 41, al. 1, de la loi;
 
 b.
 
@@ -2096,15 +2092,12 @@ les ordonnances cantonales d’exécution ainsi que toutes leurs modifications;
 
 d.
 
-les décisions concernant les mesures d’ordre administratif, les décisions
-pénales et les ordonnances de non-lieu en version intégrale et motivée.
+les décisions concernant les mesures d’ordre administratif, les décisions pénales et les ordonnances de non-lieu en version intégrale et motivée.
 
-2 Les
+2 Les cantons communiquent annuellement à l’office fédéral les données que re-
 
-cantons communiquent annuellement à l’office fédéral les données que
-requiert l’établissement du rapport à l’intention de l’Organisation internationale du
+quiert l’établissement du rapport à l’intention de l’Organisation internationale du
 travail et celles qui sont nécessaires à l’exercice de la haute surveillance.
-
 3 Les données que requiert l’office fédéral sont communiquées dans les trois mois
 
 qui suivent l’année de référence.
@@ -2118,7 +2111,7 @@ O 1 relative à la loi sur le travail
 4 L’autorité cantonale envoie à l’office fédéral un exemplaire des permis concernant
 
 la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
-vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.18
+vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.20
 
 Section 3
 
@@ -2173,7 +2166,7 @@ de la Commission fédérale du travail ainsi qu’aux experts consultés et aux 
 2 Les experts ou inspecteurs spécialisés auxquels il est fait appel sont informés par
 
 écrit de leur obligation de garder le secret à l’égard de tiers.
-18
+20
 
 Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1347).
@@ -2398,24 +2391,20 @@ Disposition pénale
 La poursuite pénale pour violation de la protection des données ou infraction à
 l’obligation de renseigner est régie par la loi fédérale du 19 juin 1992 sur la protection des données.
 
+34
+
+O 1 relative à la loi sur le travail
+
 Chapitre 9
 Section 1
+
+822.111
 
 Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail19 est abrogée.
-19
-
-34
-
-[RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
-1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
-
-O 1 relative à la loi sur le travail
-
-822.111
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail21 est abrogée.
 
 Section 2
 
@@ -2428,7 +2417,7 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 9320
+Art. 9322
 
 Section 3
 
@@ -2440,11 +2429,14 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles21.
+de données personnelles23.
 
-20
 21
+22
+23
 
+[RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
+1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
 Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 2000 1891 1914. Cette loi est entrée en vigueur le 1er sept. 2000.
@@ -2547,8 +2539,7 @@ Protection des travailleurs
 Travail de nuit et du dimanche pour le creusement et les tâches imposées par la
 sécurité.
 15. Industrie horlogère
-Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie
-mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des
+Travail une partie du dimanche pour le contrôle des mouvements d’horlogerie mécaniques ou automatiques, leur réglage ultérieur, ainsi que pour la vérification des
 chronomètres.
 16. Industrie électronique
 Travail de nuit et du dimanche pour la production de circuits intégrés (microélectronique).
