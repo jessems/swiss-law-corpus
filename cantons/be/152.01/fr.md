@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/128347/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/128353/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -386,13 +386,13 @@ Direction de la santé publique et de la prévoyance sociale
 La Direction de la santé publique et de la prévoyance sociale accomplit les tâches qui lui sont attribuées
 dans les domaines de la santé et de l’aide sociale, des médicaments, des stupéfiants, des denrées
 alimentaires, des toxiques et de la protection de l’environnement.
-Art. 29
+Art. 29 [Teneur du 31. 3. 2008]
 Direction de la justice, des affaires communales et des affaires ecclésiastiques
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques accomplit les tâches
 qui lui sont attribuées dans les domaines de la Constitution, de la coordination législative, des affaires
-ecclésiastiques, des affaires communales, de l'aménagement du territoire, de la police des constructions,
-de l'aide à la jeunesse et à la famille, de la justice administrative, de la prévoyance professionnelle, de la
-surveillance des fondations, des assurances sociales et de la protection des données.
+ecclésiastiques, des affaires communales, de l’aménagement du territoire, de la police des constructions,
+de l’aide à la jeunesse et à la famille, de la justice administrative, de la prévoyance professionnelle, de la
+surveillance des fondations et des assurances sociales.
 Art. 30 [Teneur du 14. 4. 2003]
 Direction de la police et des affaires militaires
 La Direction de la police et des affaires militaires accomplit les tâches qui lui sont attribuées dans les
@@ -1362,3 +1362,6 @@ ROB 07–88; en vigueur dès le 1. 1. 2008
 ROB 07–139 (ch. 2); AGC concernant la fusion des communes municipales d'Oberönz et de
 Herzogenbuchsee en une commune municipale du nom de Herzogenbuchsee; en vigueur dès le 1. 1.
 2008
+
+31.3.2008 L
+ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
