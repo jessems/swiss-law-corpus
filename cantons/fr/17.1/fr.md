@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.1"
 title: "Gesetz über den Datenschutz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18180/fr"
+version: "2008-12-01"
+source: "https://www.lexfind.ch/tolv/18181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4251"
 format: "pdf"
 ---
@@ -51,6 +51,7 @@ Protection des données – L
 3 Elle ne s’applique aux Eglises reconnues que si celles-ci n’ont pas adopté
 
 des dispositions en la matière.
+
 Art. 3
 Définitions
 On entend par :
@@ -117,8 +118,11 @@ comporte le traitement de telles données.
 2. Conditions supplémentaires applicables à certaines formes de
 traitement
 Art. 9
+
 Collecte
+
 1 Les données personnelles doivent être recueillies en principe auprès de la
+
 personne concernée. Elles ne peuvent l’être auprès d’un organe public ou
 
 3
@@ -137,7 +141,7 @@ traitement ainsi que les destinataires des données doivent être indiqués.
 Dans les autres cas, ces indications sont fournies sur demande.
 Art. 10
 
-Communication
+Communication ordinaire
 a) Conditions
 1 Des données personnelles ne peuvent être communiquées que si une
 disposition légale le prévoit ou si, dans un cas d’espèce,
@@ -149,8 +153,8 @@ données ne soient pas communiquées, ou que
 c) la personne concernée a consenti à la communication, ou les
 circonstances permettent de présumer un tel consentement.
 2 L’accès à des données personnelles au moyen d’une procédure d’appel,
-notamment un accès en ligne, ne peut être accordé à un destinataire que si
-une disposition légale le prévoit.
+notamment un accès en ligne, ne peut être accordé à un ou une destinataire
+que si une disposition légale le prévoit.
 Art. 11
 b) Restrictions
 La communication est refusée, restreinte ou assortie de charges :
@@ -161,10 +165,13 @@ Art. 12
 c) Réserve
 La communication des données personnelles qui sont inscrites au contrôle
 des habitants est régie par la loi y relative.
-Art. 13
-Destruction
-1 Les données personnelles doivent être détruites dès que l’organe public
-n’en a plus besoin.
+Art. 12a
+
+Communication transfrontière
+
+1 Des données personnelles ne peuvent être communiquées à l’étranger que
+
+dans les Etats qui garantissent un niveau de protection adéquat.
 
 4
 
@@ -172,9 +179,37 @@ Protection des données – L
 
 17.1
 
+2 Des données personnelles peuvent toutefois être communiquées dans les
+
+Etats n’offrant pas une telle garantie, lorsque l’une des conditions
+suivantes est réalisée :
+a) des garanties suffisantes, notamment contractuelles, permettent
+d’assurer un niveau de protection adéquat à l’étranger ;
+b) la personne concernée a, en l’espèce, donné son consentement
+explicite ;
+c) le traitement est en relation directe avec la conclusion ou l’exécution
+d’un contrat, et les données traitées concernent le cocontractant ou la
+cocontractante ;
+d) la communication est, en l’espèce, indispensable soit à la sauvegarde
+d’un intérêt public prépondérant, soit à la constatation, l’exercice ou la
+défense d’un droit en justice ;
+e) la communication est, en l’espèce, nécessaire à la protection de la vie
+ou de l’intégrité corporelle de la personne concernée.
+3 L’organe public informe le ou la préposé-e cantonal-e à la protection des
+données des garanties prises en vertu de l’alinéa 2 let. a avant la
+communication des données à l’étranger.
+Art. 13
+
+Destruction
+
+1 Les données personnelles doivent être détruites dès que l’organe public
+
+n’en a plus besoin.
+
 2 Sont réservées les dispositions cantonales et communales sur l’archivage
 
 des documents administratifs.
+
 3. Traitement de données à des fins ne se rapportant pas à des personnes
 Art. 14
 Collecte auprès d’un organe public
@@ -183,11 +218,22 @@ traitement à des fins ne se rapportant pas à des personnes, notamment d’un
 traitement à des fins de statistique, de recherche ou de planification, elles
 peuvent être obtenues auprès de l’organe public qui les détient.
 Art. 15
+
 Licéité du traitement
+
 1 Tout organe public est en droit, dans l’accomplissement de sa tâche, de
+
 traiter à des fins ne se rapportant pas à des personnes les données
 personnelles qu’il détient.
+
+5
+
+Protection des données – L
+
+17.1
+
 2 Il est en droit de communiquer ces données à un autre organe public en
+
 vue d’un traitement à des fins ne se rapportant pas à des personnes si :
 a) ce traitement entre dans les attributions de l’organe qui demande les
 données, et que
@@ -195,8 +241,11 @@ b) ces fins ne sont pas manifestement incompatibles avec les fins pour
 lesquelles les données ont été initialement recueillies.
 Sont réservées les restrictions à la communication prévues à l’article 11.
 Art. 16
+
 Conditions particulières
+
 1 Dès que le but du traitement le permet, les données personnelles traitées à
+
 des fins ne se rapportant pas à des personnes doivent être rendues
 anonymes, ou à tout le moins être utilisées sans référence directe aux
 personnes concernées.
@@ -210,25 +259,27 @@ Responsabilité
 a) En général
 1 Tout organe public qui traite des données personnelles est responsable de
 la protection des données.
-5
+2 Lorsque plusieurs organes publics traitent conjointement des données, la
+répartition de leurs obligations relatives à la protection des données est
+réglée dans la déclaration prévue à l’article 19.
+Art. 18
+b) Traitement sur mandat
+L’organe public qui fait traiter des données personnelles par un tiers
+demeure responsable de la protection des données. Il doit notamment
+donner au ou à la mandataire les instructions nécessaires et veiller à ce que
+celui-ci ou celle-ci n’utilise les données ou ne les communique que pour
+l’exécution du mandat.
+2 Lorsque le ou la mandataire n’est pas soumis-e à la présente loi, l’organe
+public assure la protection des données par un contrat, à moins que
+d’autres dispositions légales n’offrent une protection suffisante.
+1
+
+6
 
 Protection des données – L
 
 17.1
 
-2 Lorsque plusieurs organes publics traitent conjointement des données, la
-
-répartition de leurs obligations relatives à la protection des données est
-réglée dans la déclaration prévue à l’article 19.
-Art. 18
-b) Traitement sur mandat
-1 L’organe public qui fait traiter des données personnelles par un tiers
-demeure responsable de la protection des données. Il doit notamment
-donner au mandataire les instructions nécessaires et veiller à ce que celuici n’utilise les données ou ne les communique que pour l’exécution du
-mandat.
-2 Lorsque le mandataire n’est pas soumis à la présente loi, l’organe public
-assure la protection des données par un contrat, à moins que d’autres
-dispositions légales n’offrent une protection suffisante.
 Art. 19
 
 Déclaration des fichiers
@@ -248,18 +299,15 @@ celle-ci ne résulte manifestement de la tâche à accomplir.
 3 Le responsable du fichier adresse une copie de la déclaration aux
 collectivités dont des organes participent au fichier.
 Art. 20
+
 b) Exceptions
+
 1 N’ont pas à être déclarés, s’ils ne contiennent pas de données sensibles :
+
 a) les fichiers renfermant uniquement des informations accessibles au
 public ;
 b) les fichiers d’enregistrement de la correspondance ;
 c) les fichiers d’adresses ;
-6
-
-Protection des données – L
-
-17.1
-
 d) les fichiers de fournisseurs et de clients ;
 e) les fichiers qui sont exclusivement des instruments de travail
 personnels.
@@ -269,22 +317,66 @@ l’obligation de déclarer pour d’autres catégories de fichiers qui ne
 présentent manifestement pas de risques pour les droits des personnes
 concernées.
 Art. 21
+
 Registre des fichiers
+
 1 L’autorité de surveillance tient un registre qui contient l’ensemble des
+
 déclarations de fichier.
-2 Les communes qui n’ont pas leur propre autorité de surveillance
+
+7
+
+Protection des données – L
+
+17.1
+
+2
+
+Les communes qui n’ont pas leur propre autorité de surveillance
 conservent, également sous la forme d’un registre, une copie des
 déclarations effectuées au sujet de leurs fichiers et des fichiers auxquels
 elles participent.
 3 Les registres sont publics et peuvent être consultés gratuitement.
 Art. 22
 Mesures organisationnelles et techniques
-1 L’organe public qui traite des données personnelles doit prendre les
+L’organe public qui traite des données personnelles doit prendre les
 mesures d’organisation et les mesures techniques appropriées contre tout
 traitement non autorisé des données.
 2 Le Conseil d’Etat détermine, après avoir pris l’avis de la Commission
 cantonale de la protection des données, les exigences minimales en la
 matière.
+1
+
+Art. 22a
+
+Procédure en cas de non-respect des prescriptions
+
+1 En cas de violation ou de risque de violation des prescriptions sur la
+
+protection des données, l’autorité de surveillance invite l’organe public
+concerné à prendre, dans un délai déterminé, les mesures nécessaires pour
+remédier à la situation.
+2 Toutefois, lorsque l’organe concerné est une unité subordonnée,
+l’invitation est directement adressée à l’organe hiérarchiquement supérieur.
+3 Le destinataire de la recommandation adopte, dans le délai imparti par
+l’autorité de surveillance, une décision sur la suite qu’il entend donner à la
+recommandation. La décision est communiquée à l’autorité de
+surveillance. L’absence de décision est considérée comme une décision de
+rejet.
+4 La décision de rejet, total ou partiel, de la recommandation est sujette à
+recours. Les dispositions du code de procédure et de juridiction
+administrative sont applicables par analogie. Toutefois, seule l’autorité de
+surveillance a qualité pour recourir.
+5 Lorsque la décision émane d’un organe pour lequel le code de procédure
+et de juridiction administrative ne prévoit pas de voie de droit, le recours
+est adressé au Tribunal cantonal.
+
+8
+
+Protection des données – L
+
+17.1
+
 CHAPITRE 4
 Droits des personnes concernées
 Art. 23
@@ -293,33 +385,28 @@ Droit d’accès
 a) Principes
 1 Toute personne peut demander au responsable d’un fichier si des données
 la concernant y sont traitées.
-2 Le responsable du fichier communique au requérant toutes les données le
-concernant qui sont contenues dans le fichier. Sur demande, il lui
-communique en outre les informations sur le fichier énumérées à l’article
-19 al. 2.
-
-7
-
-Protection des données – L
-
-17.1
-
+2 Le responsable du fichier communique au requérant ou à la requérante
+toutes les données le ou la concernant qui sont contenues dans le fichier.
+Sur demande, il lui communique en outre les informations sur le fichier
+énumérées à l’article 19 al. 2.
 3 L’organe public qui fait traiter des données par un tiers demeure tenu de
-
 communiquer les données et de fournir les informations demandées.
 Art. 24
+
 b) Modalités
+
 1 La personne qui fait valoir son droit d’accès doit justifier de son identité.
 2 Les renseignements sont, en règle générale, fournis par écrit. En accord
+
 avec le responsable du fichier, la personne concernée peut également
 consulter ses données sur place.
 3 Lorsqu’il s’agit de données sur la santé, la communication peut être faite
-par un médecin désigné par la personne concernée. Les dispositions de la
-loi du 16 novembre 1999 sur la santé sont réservées.
+par un ou une médecin désigné-e par la personne concernée. Les
+dispositions de la loi du 16 novembre 1999 sur la santé sont réservées.
 4 La procédure est gratuite. Le Conseil d’Etat peut prévoir des exceptions.
 Art. 25
 c) Restrictions
-1 Le responsable du fichier peut refuser, restreindre ou différer la
+Le responsable du fichier peut refuser, restreindre ou différer la
 communication des renseignements si et dans la mesure où :
 a) un intérêt public le commande, notamment si la communication des
 renseignements risque de compromettre une procédure d’enquête en
@@ -330,6 +417,14 @@ documents déposés aux archives cantonales ou communales, à moins que
 la personne concernée ne fasse valoir un intérêt digne de protection.
 3 Le responsable du fichier doit indiquer pour quel motif il refuse, restreint
 ou diffère la communication des renseignements.
+1
+
+9
+
+Protection des données – L
+
+17.1
+
 Art. 26
 Droits en cas d’atteinte
 1 La personne qui y a un intérêt légitime peut exiger de l’organe public
@@ -342,72 +437,102 @@ a) rectifie les données la concernant, les détruise ou s’abstienne de les
 communiquer à des tiers ;
 b) fasse figurer une mention appropriée en regard des données dont ni
 l’exactitude ni l’inexactitude ne peuvent être prouvées ;
-8
-
-Protection des données – L
-
-17.1
-
 c) publie sa décision ou la communique à des tiers.
 3 Les documents déposés aux archives cantonales ou communales ne
 peuvent être ni rectifiés ni détruits. La personne concernée peut cependant
 demander l’inscription d’une mention appropriée.
 Art. 27
+
 Procédure et voies de droit
-Les décisions prises en application des articles 23 à 26 le sont selon les
+
+1 Les décisions prises en application des articles 23 à 26 le sont selon les
+
 prescriptions du code de procédure et de juridiction administrative. Elles
 sont sujettes à recours conformément à ce code.
+2 En outre, les dispositions suivantes sont applicables :
+a) les organes publics communiquent également les décisions précitées à
+l’autorité de surveillance ;
+b) l’autorité de surveillance a qualité pour recourir contre ces décisions.
 Art. 28
 Réparation du dommage et du tort moral
-1 La personne qui subit un préjudice en raison d’une violation des
+La personne qui subit un préjudice en raison d’une violation des
 dispositions de la présente loi peut faire valoir des prétentions en
 dommages-intérêts et en réparation du tort moral conformément à la loi sur
 la responsabilité civile des collectivités publiques et de leurs agents.
-2 Elle peut demander que le juge ordonne la publication ou la
+2 Elle peut demander que le ou la juge ordonne la publication ou la
 communication à des tiers de tout ou partie de son jugement.
-CHAPITRE 5
-Surveillance
-Art. 29
+1
 
-En général
-
-1 La surveillance de la protection des données est assurée par une autorité
-
-cantonale, formée d’une commission et d’un préposé.
-2 Les communes peuvent instituer leur propre autorité de surveillance. A
-défaut, la surveillance est exercée par l’autorité cantonale.
-Art. 30
-
-Autorité cantonale
-a) Commission
-1 La Commission cantonale de la protection des données est formée d’un
-président et de quatre membres, élus par le Grand Conseil suite à une
-proposition du Conseil d’Etat. Son secrétariat est assuré par le préposé.
-2 La Commission exerce une surveillance générale dans le domaine de la
-protection des données. Elle a notamment pour tâches :
-a) de diriger l’activité du préposé ;
-b) de donner son avis sur les projets d’actes législatifs touchant à la
-protection des données, ainsi que dans les cas prévus par la loi ;
-
-9
+10
 
 Protection des données – L
 
 17.1
 
-c) d’inviter l’autorité compétente à prendre, en cas de violation ou de
-risque de violation de prescriptions légales, les mesures nécessaires ;
-d) d’exercer la haute surveillance sur les autorités communales de
+CHAPITRE 5
+Surveillance
+Art. 29
+En général
+1 La surveillance de la protection des données est assurée par une autorité
+cantonale, formée d’une commission et d’un ou d’une préposé-e.
+2 Les communes peuvent instituer leur propre autorité de surveillance qui
+assume, sur le plan communal, les mêmes tâches que l’autorité cantonale.
+3 L’autorité communale est indépendante dans l’exercice de ses
+attributions et dispose des moyens nécessaires à l’accomplissement de ses
+tâches. A défaut, la surveillance est exercée par l’autorité cantonale.
+Art. 30
+
+Commission cantonale
+a) Composition, organisation et fonctionnement
+1 La Commission cantonale de la protection des données est formée d’un
+président ou d’une présidente et de quatre membres, élus pour une durée
+de quatre ans par le Grand Conseil à la suite d'une proposition du Conseil
+d’Etat. Son secrétariat est assuré par le ou la préposé-e.
+2 Le président ou la présidente et les membres doivent posséder, dans leur
+ensemble, les connaissances nécessaires à l’accomplissement des tâches de
+la Commission ; celle-ci comprend en particulier un ou une
+professionnel-le de la santé et un ou une spécialiste en informatique.
+3 En cas de besoin, la Commission peut consulter des experts ou des
+expertes et inviter des tierces personnes à assister à tout ou partie de ses
+séances et, le cas échéant, à s’y exprimer avec voix consultative.
+4 Pour le surplus, la Commission règle son organisation et son
+fonctionnement.
+Art. 30a
+
+b) Attributions
+
+1 La Commission exerce une surveillance générale dans le domaine de la
+
+protection des données. Elle a notamment pour tâches :
+a) de diriger l’activité du ou de la préposé-e ;
+b) de donner son avis sur les projets d’actes législatifs touchant à la
+protection des données ainsi que dans les cas prévus par la loi ;
+c) de mettre en œuvre la procédure prévue à l’article 22a en cas de
+violation ou de risque de violation des prescriptions sur la protection
+des données ;
+d) d’interjeter les recours prévus à l’article 27 al. 2 ;
+11
+
+Protection des données – L
+
+17.1
+
+e) d’exercer la haute surveillance sur les autorités communales de
 surveillance, dont elle reçoit le rapport d’activité.
-3 La Commission adresse chaque année au Grand Conseil, par
-l’intermédiaire du Conseil d’Etat, un rapport sur son activité et celle du
-préposé. Elle peut, dans la mesure où l’intérêt général le justifie, informer
-le public de ses constatations.
+2 La Commission adresse chaque année au Grand Conseil, par
+l’intermédiaire du Conseil d’Etat, un rapport sur son activité et celle du ou
+de la préposé-e. Elle peut, dans la mesure où l’intérêt général le justifie,
+informer le public de ses constatations.
 Art. 31
-b) Préposé
-1 Le préposé cantonal à la protection des données est nommé par le Conseil
-d’Etat, sur préavis de la Commission.
-2 Il a pour tâches :
+
+Préposé-e
+
+1 Le ou la préposé-e cantonal-e à la protection des données est nommé-e
+
+par le Conseil d’Etat, sur le préavis de la Commission.
+
+2 Il ou elle a pour tâches :
+
 a) de contrôler l’application de la législation relative à la protection des
 données, notamment en procédant systématiquement à des vérifications
 auprès des organes concernés ;
@@ -415,24 +540,48 @@ b) de conseiller les organes concernés, notamment lors de l’étude de
 projets de traitement ;
 c) de renseigner les personnes concernées sur leurs droits ;
 d) d’exécuter les travaux qui lui sont confiés par la Commission ;
-e) de faire rapport à la Commission sur son activité et ses constatations.
-3 Le préposé recueille les informations nécessaires à l’accomplissement de
-ses tâches. Il peut notamment demander des renseignements, exiger la
-production de documents, procéder à des inspections et se faire présenter
-des traitements. Le secret de fonction ne peut lui être opposé.
+e) de faire rapport à la Commission sur son activité et ses constatations ;
+f) de collaborer avec le préposé fédéral à la protection des données et à la
+transparence ainsi qu’avec les autorités de surveillance de la protection
+des données des autres cantons et avec celles de l’étranger ;
+g) d’examiner l’adéquation du niveau de protection assuré à l’étranger, au
+sens de l’article 12a al. 3.
+3 Le ou la préposé-e recueille les informations nécessaires à
+l’accomplissement de ses tâches. Il ou elle peut notamment demander des
+renseignements, exiger la production de documents, procéder à des
+inspections et se faire présenter des traitements de données. Le secret de
+fonction ne peut lui être opposé.
 Art. 32
-c) Dispositions communes
-1 L’autorité cantonale de surveillance est indépendante dans l’exercice de
-ses attributions.
-2 Elle est rattachée administrativement à la Direction dont elle relève 1).
-3 Ses membres sont soumis au secret de fonction.
-1) Actuellement : Direction de la sécurité et de la justice.
 
-10
+Dispositions communes
+
+1 L’autorité cantonale de surveillance est indépendante dans l’exercice de
+
+ses attributions.
+
+2 Elle est rattachée administrativement à la Direction dont elle relève 1).
+3 Elle
+
+dispose d’une enveloppe budgétaire dont le montant est déterminé
+chaque année à l’occasion de l’adoption du budget de l’Etat.
+
+12
 
 Protection des données – L
 
 17.1
+
+4
+
+Les membres de l’autorité cantonale de surveillance sont soumis au
+secret de fonction et à l’obligation de discrétion.
+5 Ils signalent, au moment de leur entrée en fonction et lors de chaque
+modification, les liens particuliers qui les rattachent à des intérêts privés ou
+publics.
+6 Les articles 21 à 25 du code de procédure et de juridiction administrative
+sont applicables à la récusation des membres de l’autorité cantonale de
+surveillance.
+1) Actuellement : Direction de la sécurité et de la justice.
 
 CHAPITRE 6
 Dispositions transitoires et finales
@@ -464,6 +613,12 @@ Art. 37
 c) Loi sur les communes
 La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
 comme il suit :
+13
+
+Protection des données – L
+
+17.1
+
 ...
 Art. 38
 d) Loi concernant les rapports entre les Eglises et l’Etat
@@ -474,12 +629,6 @@ Art. 39
 e) Loi sur la police cantonale
 La loi du 15 novembre 1990 sur la police cantonale (RSF 551.1) est
 modifiée comme il suit :
-11
-
-Protection des données – L
-
-17.1
-
 ...
 Art. 40
 f) Loi sur les impôts communaux et paroissiaux
@@ -492,4 +641,4 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi, dont il f
 la date de l’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er juillet 1995 (ACE 21.3.1995).
 
-12
+14
