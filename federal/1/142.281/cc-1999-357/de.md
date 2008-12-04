@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20080101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von ausländischen Personen
 142.281
 
 (VVWA)
-vom 11. August 1999 (Stand am 1. Januar 2008)
+vom 11. August 1999 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 124 des Bundesgesetzes vom 16. Dezember 20051
@@ -30,19 +30,17 @@ verordnet:
 Art. 16
 
 Allgemeine Bestimmung
-
 (Art. 71 AuG)7
 
 Das Bundesamt für Migration (BFM)8 leistet den Kantonen Vollzugsunterstützung.
 Art. 29
 
 Umfang der Vollzugsunterstützung
-
 (Art 71 Bst. a AuG)10
 
-1 Das BFM beschafft auf Gesuch der zuständigen kantonalen Fremdenpolizeibehör-
+1 Das
 
-de hin Reisepapiere für weg- oder ausgewiesene ausländische Personen.
+BFM beschafft auf Gesuch der zuständigen kantonalen Fremdenpolizeibehörde hin Reisepapiere für weg- oder ausgewiesene ausländische Personen.
 
 AS 1999 2254
 1
@@ -132,8 +130,9 @@ Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 927).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
-Fassung gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Fassung gemäss Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im
+Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG
+sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 Eingefügt durch Ziff. I der V vom 1. März 2006 (AS 2006 927). Fassung gemäss Ziff. I
 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
 
@@ -177,7 +176,7 @@ die Sicherheit der amtlichen Begleitpersonen.
 
 2 Es kann das EDA direkt um Interventionen bei den Heimat- oder Herkunftsstaaten
 
-von weg- oder ausgewiesenen ausländischen Personen oder den diplomatischkonsularischen Vertretungen ersuchen.
+von weg- oder ausgewiesenen ausländischen Personen oder den diplomatisch-konsularischen Vertretungen ersuchen.
 Art. 719
 
 Vollzugsdokumentation und Weiterbildung
@@ -356,7 +355,8 @@ Art. 13
 
 Kostenrückerstattung durch die Kantone
 
-Die vom BFM geleisteten Vollzugs- und Ausreisekosten für weg- oder ausgewiesene ausländische Personen, für welche die Kantone aufkommen müssen, werden einzeln abgerechnet.
+Die vom BFM geleisteten Vollzugs- und Ausreisekosten für weg- oder ausgewiesene ausländische Personen, für welche die Kantone aufkommen müssen, werden
+einzeln abgerechnet.
 Art. 14
 
 Kostenabgeltung
@@ -488,9 +488,10 @@ Schweiz Asyl gewährt hat.
 
 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5567).
-Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV (AS 2006 4739). Aufgehoben durch Ziff. I der V vom
-24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567, 2008 421).
+Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im
+Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG
+sowie des KVG und des BG über die AHV (AS 2006 4739). Aufgehoben durch Ziff. I der
+V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567, 2008 421).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -515,7 +516,8 @@ Reisedokumente sowie die allenfalls in ihrem Besitz befindlichen ausländischen
 Ausweispapiere beim BFM hinterlegen.
 1bis Hinterlegen vorläufig aufgenommene Personen ihre Reisedokumente nicht,
 können diese vom BFM eingezogen werden. Nicht hinterlegte Reisedokumente
-gelten als verloren und werden im Fahndungssystem RIPOL ausgeschrieben.
+gelten als verloren und werden im automatisierten Polizeifahndungssystem (RIPOL)
+ausgeschrieben.37
 2 Die kantonalen Behörden stellen der ausländischen Person entsprechend der vom
 
 BFM getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen und
@@ -539,11 +541,13 @@ Art. 21
 
 Verteilung auf die Kantone
 
-Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der AsylV 137.
+Die Verteilung auf die Kantone und der Kantonswechsel von vorläufig aufgenommenen Personen richten sich nach den Artikeln 21 und 22 der AsylV 138.
 
 35
 36
 37
+
+38
 
 8
 
@@ -551,22 +555,25 @@ Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5567).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
+Fassung gemäss Ziff. I 4 der V vom 15. Okt. 2008 über die Anpassung an das BG
+über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 SR 142.311
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 142.281
 
-Art. 22 und 2338
-Art. 2439
+Art. 22 und 2339
+Art. 2440
 
 Familienvereinigung
 (Art. 85 Abs. 7 AuG)
 
 Das Verfahren über die Vereinigung von Familienangehörigen von vorläufig aufgenommenen Personen in der Schweiz richtet sich nach Artikel 74 der Verordnung
-vom 24. Oktober 200740 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE).
-Art. 2541
-Art. 2642
+vom 24. Oktober 200741 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE).
+Art. 2542
+Art. 2643
 
 Aufhebung der vorläufigen Aufnahme
 
@@ -583,7 +590,7 @@ die vorläufige Aufnahme beantragt hat, so hört es diese vorher an.
 3 Das BFM setzt eine angemessene Ausreisefrist an, sofern nicht der sofortige Voll-
 
 zug der Weg- oder Ausweisung angeordnet wird.
-Art. 26a43
+Art. 26a44
 
 Erlöschen der vorläufigen Aufnahme
 
@@ -591,13 +598,13 @@ Die vorläufige Aufnahme erlischt nach Artikel 84 Absatz 4 AuG mit der definitiv
 Ausreise aus der Schweiz. Als definitiv gilt eine Ausreise insbesondere, wenn die
 vorläufig aufgenommene Person:
 
-38
 39
 40
 41
 42
 43
 44
+45
 
 a.
 
@@ -609,11 +616,12 @@ in einem anderen Staat eine Aufenthaltsregelung erhält;
 
 c.
 
-sich ohne ein Rückreisevisum nach Artikel 5 der Verordnung vom 27. Oktober 200444 (RDV) über die Ausstellung von Reisedokumenten für ausländische Personen länger als 30 Tage im Ausland aufhält;
+sich ohne ein Rückreisevisum nach Artikel 5 der Verordnung vom 27. Oktober 200445 (RDV) über die Ausstellung von Reisedokumenten für ausländische Personen länger als 30 Tage im Ausland aufhält;
 
 d.
 
-ohne ein Rückreisevisum nach Artikel 5 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
+ohne ein Rückreisevisum nach Artikel 5 RDV in ihren Heimat- oder
+Herkunftsstaat zurückgekehrt ist;
 
 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5567).
@@ -648,7 +656,7 @@ Art. 27
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. November 198745 über die vorläufige Aufnahme von
+Die Verordnung vom 25. November 198746 über die vorläufige Aufnahme von
 Ausländern wird aufgehoben.
 Art. 28
 
@@ -657,7 +665,7 @@ Art. 28
 Für jugoslawische Staatsangehörige mit letztem Wohnsitz im Kosovo, deren gruppenweise vorläufige Aufnahme bei Inkrafttreten dieser Verordnung aufgehoben
 worden ist, und die zu diesem Zeitpunkt von der zuständigen kantonalen Behörde
 noch keine Ausreisefrist angesetzt erhalten haben, setzt nach Artikel 26 dieser Verordnung das BFM die Ausreisefrist fest.
-Art. 28a46
+Art. 28a47
 
 Übergangsbestimmung zur Änderung vom 16. Dezember 2005
 
@@ -670,43 +678,44 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-45
 46
+47
 
 10
 
 [AS 1987 1669, 1990 1579, 1991 1165, 1995 5041].
-Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im
+Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG
+sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen
 
 142.281
 
-Schlussbestimmungen zur Änderung vom 24. März 200447
+Schlussbestimmungen zur Änderung vom 24. März 200448
 1 Die Nothilfeentschädigung (Art. 15b) und die Vollzugsentschädigung (Art. 15c)
 werden erstmals für das Jahr 2005 angepasst.
 2 Der Bund richtet den Kantonen für Personen, deren Nichteintretensentscheid nach
 
 den Artikeln 32–34 und deren Wegweisungsentscheid nach dem Artikel 44 des
-Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15c dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung wird
-ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzugsunterstützung nach Artikel 22a ANAG48 die Abgeltung der Sozialhilfekosten nach
-Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
+Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15c dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung
+wird ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der
+Vollzugsunterstützung nach Artikel 22a ANAG49 die Abgeltung der Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
 
-Schlussbestimmungen zur Änderung vom 1. März 200649
+Schlussbestimmungen zur Änderung vom 1. März 200650
 1 Das BFM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz
 
-zwischen der Nothilfeentschädigung nach Artikel 15b Absatz 5 und der Nothilfeentschädigung nach Artikel 15b Absatz 5 in der Fassung vom 24. März 200450.
-Die Auszahlung erfolgt im 2. Quartal 2006.
+zwischen der Nothilfeentschädigung nach Artikel 15b Absatz 5 und der Nothilfeentschädigung nach Artikel 15b Absatz 5 in der Fassung vom 24. März 200451. Die
+Auszahlung erfolgt im 2. Quartal 2006.
 2 Die Nothilfeentschädigung nach Artikel 15b Absatz 5 wird erstmals für das Jahr
 
 2007 an die Teuerung angepasst.
 
-47
 48
-
 49
+
 50
+51
 
 AS 2004 1649
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
