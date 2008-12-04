@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20070701-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,21 +15,21 @@ Aufgaben im Bundesamt für Polizei
 
 360.1
 
-vom 30. November 2001 (Stand am 1. Juli 2007)
+vom 30. November 2001 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 1, 2, 4 Absatz 1, 6 Absatz 2, 11 Absatz 1, 13 Absatz 1 des
-Bundesgesetzes vom 7. Oktober 19941 über kriminalpolizeiliche Zentralstellen des
-Bundes (ZentG)
-und die Artikel 17, 27 und 100–124 des Bundesgesetzes vom 15. Juni 19342 über
-die Bundesstrafrechtspflege
-sowie die Artikel 264, 322ter–322octies, 340, 340bis, 351ter–351sexies des Strafgesetzbuches3 (StGB),
+gestützt auf die Artikel 4 Absatz 1, 6 Absatz 2 und 13 Absatz 1 des Bundesgesetzes
+vom 7. Oktober 19941 über kriminalpolizeiliche Zentralstellen des Bundes (ZentG),
+Artikel 10, 11 und 13 des Bundesgesetzes vom 13. Juni 20082 über die polizeilichen
+Informationssysteme des Bundes
+und die Artikel 100–124 des Bundesgesetzes vom 15. Juni 19343
+über die Bundesstrafrechtspflege,4
 verordnet:
 Art. 1
 
 Bundeskriminalpolizei im Bundesamt für Polizei
 
-Die Bundeskriminalpolizei im Bundesamt für Polizei erfüllt Aufgaben:
+Die Bundeskriminalpolizei im Bundesamt für Polizei (fedpol) erfüllt Aufgaben:5
 a.
 
 als gerichtliche Polizei des Bundes;
@@ -41,48 +41,53 @@ als Zentralstelle zur Bekämpfung des organisierten Verbrechens nach Artikel 7 Z
 c.
 
 als Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs nach Artikel 9 ZentG und Artikel 29 des Betäubungsmittelgesetzes
-vom 3. Oktober 19514;
+vom 3. Oktober 19516;
 
 d.
 
 als Zentralstelle für die Bekämpfung der Falschmünzerei nach Artikel 12 des
-Internationalen Abkommens vom 20. April 19295 zur Bekämpfung der
+Internationalen Abkommens vom 20. April 19297 zur Bekämpfung der
 Falschmünzerei;
 
 e.
 
 als Zentralstelle für die Bekämpfung des Mädchenhandels nach Artikel 1 des
-Internationalen Übereinkommens vom 18. Mai 19046 zur Gewährleistung
+Internationalen Übereinkommens vom 18. Mai 19048 zur Gewährleistung
 eines wirksamen Schutzes gegen das unter dem Namen «Mädchenhandel»
 bekannte verbrecherische Treiben;
-
-f.
-
-als Zentralstelle für die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen nach Artikel 1 des Internationalen Übereinkommens vom 4. Mai
-19107 zur Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen.
 
 AS 2002 163
 1
 SR 360
 2
-SR 312.0
+SR 361
 3
-SR 311.0. Den Art. 340, 340bis und 351ter−351sexies entsprechen heute die Art. 336, 337
-und 350-353.
+SR 312.0
 4
-SR 812.121
+Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
 5
-SR 0.311.51
+Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
 6
-SR 0.311.31
+SR 812.121
 7
-SR 0.311.41
+SR 0.311.51
+8
+SR 0.311.31
 
 1
 
 360.1
 
 Polizeikoordination und Dienstleistungen
+
+f.
+
+als Zentralstelle für die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen nach Artikel 1 des Internationalen Übereinkommens vom 4. Mai
+19109 zur Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen.
 
 Art. 2
 
@@ -101,7 +106,7 @@ operative Analysen durch, die der laufenden Begleitung und Unterstützung der
 Bearbeitung komplexer Fälle dienen.
 3 Die Weitergabe von Daten aus gerichtspolizeilichen Ermittlungsverfahren richtet
 
-sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 19818.
+sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 198110.
 Art. 3
 
 Aufgaben als kriminalpolizeiliche Zentralstelle
@@ -130,17 +135,23 @@ die Betreuung der ausländischen Polizeiverbindungsleute in der Schweiz.
 
 3 Die strategische Analysetätigkeit im Sinne von Artikel 2 Buchstabe c ZentG wird
 
-vom Dienst für Analyse und Prävention im Bundesamt für Polizei ausgeführt. Zu
-dieser Aufgabe gehört die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft, Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten und Verbrechensbegehungsmethoden, ferner Lageberichte, welche
-zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form auch weiteren Behörden und Organisationen zugänglich gemacht
-werden, soweit es für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der
-betroffenen Personen und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde informiert ist. Die Weitergabe von Personendaten nach den
-Artikeln 5–7 bleibt vorbehalten.
+vom Dienst für Analyse und Prävention im fedpol ausgeführt. Zu dieser Aufgabe
+gehört die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft, Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten
+und Verbrechensbegehungsmethoden, ferner Lageberichte, welche zuhanden des
+Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden
+des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form
+auch weiteren Behörden und Organisationen zugänglich gemacht werden, soweit es
+für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der betroffenen Personen
+und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde
+informiert ist. Die Weitergabe von Personendaten nach den Artikeln 5–7 bleibt
+vorbehalten.
 
-8
+9
+10
 
 2
 
+SR 0.311.41
 SR 351.1
 
 Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
@@ -162,18 +173,15 @@ b.
 
 Polizeistellen; insbesondere Organe der Sicherheits- und Verwaltungspolizei
 des Bundes und der Kantone sowie die mit dem Vollzug des Bundesgesetzes
-vom 21. März 19979 über Massnahmen zur Wahrung der inneren Sicherheit
+vom 21. März 199711 über Massnahmen zur Wahrung der inneren Sicherheit
 (BWIS) betrauten Behörden des Bundes;
 
 c.
 
 Grenzwacht- und Zollorgane;
 
-d.
-
-Behörden des Bundes und der Kantone, die fremdenpolizeiliche Aufgaben
+d.12 Behörden des Bundes und der Kantone, die ausländerrechtliche Aufgaben
 wahrnehmen, für die Einreise und den Aufenthalt von Ausländern und Ausländerinnen, für die Gewährung von Asyl oder für die Anordnung der vorläufigen Aufnahme zuständig sind;
-
 e.
 
 Einwohnerkontrollen und öffentliche Register; insbesondere Handelsregister, Zivilstandsregister, Steuerregister, Strassenverkehrsregister, das Grundbuch und das Zivilluftfahrtsregister;
@@ -209,9 +217,13 @@ der Zentralstellen.
 summarische mündliche Begründung für das Amtshilfegesuch. Sie kann eine
 Begründung ablehnen, wenn es sich um wenig umfangreiche Auskünfte handelt oder
 wenn die Persönlichkeitsrechte der betroffenen Person durch die Begründung des
-Amtshilfegesuches gefährdet werden könnten. In Fällen von umfangreichen Auskünften kann die ersuchte Stelle eine schriftliche Begründung des Amtshilfe9
+11
+12
 
 SR 120
+Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
 
 3
 
@@ -219,7 +231,7 @@ SR 120
 
 Polizeikoordination und Dienstleistungen
 
-gesuches verlangen. Bei Gefahr im Verzug kann die schriftliche Begründung nachgereicht werden.
+Amtshilfegesuches gefährdet werden könnten. In Fällen von umfangreichen Auskünften kann die ersuchte Stelle eine schriftliche Begründung des Amtshilfegesuches verlangen. Bei Gefahr im Verzug kann die schriftliche Begründung nachgereicht werden.
 5 Die
 
 Bundeskriminalpolizei kann Informationsschwerpunkte bestimmen und die
@@ -243,7 +255,7 @@ gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
 b.
 
 Behörden nach Artikel 4 Absatz 1 Buchstaben b und c für deren gerichtspolizeiliche Ermittlungsverfahren sowie für die Aufgabenerfüllung im Sinne
-vom BWIS10;
+vom BWIS13;
 
 c.
 
@@ -259,13 +271,13 @@ Weitergabe von Personendaten an weitere Empfänger
 Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, Personendaten
 folgenden weiteren Empfängern weitergeben:
 
-10
+13
 
 4
 
 a.
 
-den anderen Stellen des Bundesamtes für Polizei;
+den anderen Stellen des fedpol;
 
 b.
 
@@ -289,6 +301,9 @@ den Finanzbehörden des Bundes und der Kantone;
 f.
 
 der Eidgenössischen Finanzverwaltung;
+SR 120
+
+Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
 
 g.
 
@@ -297,10 +312,6 @@ der Eidgenössischen Bankenkommission;
 h.
 
 der Eidgenössischen Spielbankenkommission;
-
-SR 120
-
-Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
 
 360.1
 
@@ -314,7 +325,7 @@ dem Staatssekretariat für Wirtschaft;
 
 k.
 
-Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS11
+Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS14
 betraut sind;
 
 l.
@@ -337,12 +348,12 @@ Aufsichtsbehörden des Bundes und der Kantone.
 
 den zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert weitergeben:
 
-11
-12
+14
+15
 
 a.
 
-den anderen Stellen des Bundesamtes für Polizei;
+den anderen Stellen des fedpol;
 
 b.
 
@@ -374,7 +385,7 @@ der Eidgenössischen Spielbankenkommission zur Unterstützung ihrer Aufsichtstä
 
 h.
 
-der Kontrollstelle für Geldwäscherei zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober 199712, soweit
+der Kontrollstelle für Geldwäscherei zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober 199715, soweit
 es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt
 werden oder ein solches in Gang setzen können;
 
@@ -394,10 +405,10 @@ Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS betrauten Bundesbehörden f
 
 3 Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes
 
-und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten13 auf Verlangen alle Personendaten bekannt gegeben.
+und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten16 auf Verlangen alle Personendaten bekannt gegeben.
 4 Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unter-
 
-lagen werden gemäss Bundesgesetz vom 26. Juni 199814 über die Archivierung dem
+lagen werden gemäss Bundesgesetz vom 26. Juni 199817 über die Archivierung dem
 Bundesarchiv zur Übernahme angeboten.
 Art. 7
 
@@ -429,8 +440,8 @@ Bundeskriminalpolizei geführt.
 
 a.
 
-13
-14
+16
+17
 
 6
 
@@ -524,7 +535,7 @@ Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
 nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden
 sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von
-Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195115 befasst
+Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195118 befasst
 sind.
 2 Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das
 
@@ -537,33 +548,22 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 199716 über kriminalpolizeiliche Zentralstellen
+Die Verordnung vom 19. November 199719 über kriminalpolizeiliche Zentralstellen
 im Bundesamt für Polizeiwesen wird aufgehoben.
-Art. 12
+Art. 1220
 
 Inkrafttreten
 
-1
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-Diese Verordnung tritt am 1. Januar 2002 in Kraft und gilt längstens bis zum
-30. Juni 2005.
-2
-
-Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2007 verlängert.17
-
-3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2008 verlän-
-
-gert.18
-
-15
-16
-17
 18
+19
+20
 
 8
 
 SR 812.121
 [AS 1998 34, 2000 766 Art. 125 Ziff. 1]
-Eingefügt durch Ziff. I der V vom 22. Juni 2005 (AS 2005 2503).
-Eingefügt durch Ziff. I der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2549).
+Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
