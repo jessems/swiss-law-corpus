@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine (avec annexe)"
 lang: "fr"
-version: "2006-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20061213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20061213-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19802
 Adhésion de la Suisse notifiée le 29 mai 1980
 Entrée en vigueur pour la Suisse le 29 mai 1980
 
-(Etat le 13 décembre 2006)
+(Etat le 5 décembre 2008)
 
 Les Gouvernements dont les représentants dûment autorisés ont signé la présente
 Convention,
@@ -354,7 +354,7 @@ Réglementation de la chasse à la baleine – Conv. internat.
 
 0.922.74
 
-Champ d'application le 13 décembre 20066
+Champ d’application le 5 décembre 20086
 Etats parties
 
 Ratification
@@ -368,38 +368,40 @@ Antigua-et-Barbuda
 Argentine**
 Australie**
 Autriche
+Belgique
+Belize
 Bénin
 Brésil**
+Cambodge
+Cameroun
 Chili**
 Chine
 Hong Kong*
+Chypre
+Congo (Brazzaville)
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
+Croatie
 Danemark
 Dominique
+Equateur
 Espagne**
 Etats-Unis**
 Finlande
 France**
 Gabon
+Gambie
+Grèce
 Grenade
+Guatemala
 Guinée
+Guinée-Bissau
+Hongrie
+Iles Marshall
 Inde
 Irlande
 Islande*
-Italie**
-Japon
-Kenya
-Maroc
-Mauritanie
-Mexique**
-Monaco**
-Mongolie
-Norvège**
-Nouvelle-Zélande**
-Oman
-Palaos
-Panama
 
 5 mai
 1948
@@ -412,22 +414,40 @@ Panama
 1er décembre 1947
 20 mai
 1994 A
+14 juillet
+2004 A
+17 juin
+2003 A
 26 avril
 2002 A
 4 janvier
 1974 A
+1er juin
+2006 A
+14 juin
+2005 A
 6 juillet
 1979
 24 septembre 1980
 3 juin
 1997
+26 février
+2007 A
+29 mai
+2008 A
 29 décembre 1978 A
 24 juillet
 1981 A
+8 juillet
+2004 A
+10 janvier
+2007 A
 23 mai
 1950
 18 juin
 1992 A
+10 mai
+2007
 6 juillet
 1979 A
 18 juillet
@@ -437,40 +457,28 @@ Panama
 3 décembre 1948
 8 mai
 2002
+17 mai
+2005 A
+16 mai
+2007 A
 7 avril
 1993 A
+16 mai
+2006 A
 21 juin
 2000 A
+29 mai
+2007 A
+1er juin
+2004 A
+1er juin
+2006 A
 9 mars
 1981 A
 2 janvier
 1985 A
 10 octobre
 2002 A
-12 février
-1998
-21 avril
-1951 A
-2 décembre 1981 A
-12 février
-2001 A
-23 décembre 2003 A
-30 juin
-1949 A
-15 mars
-1982 A
-16 mai
-2002
-3 mars
-1948
-15 juin
-1976 A
-15 juillet
-1980 A
-8 mai
-2002
-12 juin
-2001
 
 10 novembre
 2 juillet
@@ -478,38 +486,40 @@ Panama
 18 mai
 10 novembre
 20 mai
+14 juillet
+17 juin
 26 avril
 4 janvier
+1er juin
+14 juin
 6 juillet
 24 septembre
 1er juillet
+26 février
+29 mai
 29 décembre
 24 juillet
+8 juillet
+10 janvier
 23 mai
 18 juin
+10 mai
 6 juillet
 10 novembre
 23 février
 3 décembre
 8 mai
+17 mai
+16 mai
 7 avril
+16 mai
 21 juin
+29 mai
+1er juin
+1er juin
 9 mars
 2 janvier
 10 octobre
-12 février
-21 avril
-2 décembre
-12 février
-23 décembre
-30 juin
-15 mars
-16 mai
-10 novembre
-15 juin
-15 juillet
-8 mai
-12 juin
 
 6
 
@@ -519,41 +529,43 @@ Panama
 1960
 1948
 1994
+2004
+2003
 2002
 1974
+2006
+2005
 1979
 1980
 1997
+2007
+2008
 1978
 1981
+2004
+2007
 1950
 1992
+2007
 1979
 1948
 1983
 1948
 2002
+2005
+2007
 1993
+2006
 2000
+2007
+2004
+2006
 1981
 1985
 2002
-1998
-1951
-1981
-2001
-2003
-1949
-1982
-2002
-1948
-1976
-1980
-2002
-2001
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv/index_t.html.)
+(http://www.dfae.admin.ch/traites).)
 
 9
 
@@ -566,11 +578,33 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Israël
+Italie**
+Japon
+Kenya
+Kiribati
+Laos
+Lituanie
+Luxembourg
+Mali
+Maroc
+Mauritanie
+Mexique**
+Monaco**
+Mongolie
+Nauru
+Nicaragua
+Norvège**
+Nouvelle-Zélande**
+Oman
+Palaos
+Panama
 Pays-Bas**
 Antilles néerlandaises
 Aruba
 Pérou* **
 Portugal
+Roumanie
 Royaume-Uni* **
 Russie
 Saint-Kitts-et-Nevis
@@ -579,14 +613,40 @@ Saint-Marin**
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Sénégal
+Slovaquie
+Slovénie
 Suède**
 Suisse
+Suriname
+Tanzanie
 
+7 juin
+12 février
+21 avril
+2 décembre
+28 décembre
+22 mai
+25 novembre
+10 juin
+17 août
+12 février
+23 décembre
+30 juin
+15 mars
+16 mai
+15 juin
+5 juin
+3 mars
+15 juin
+15 juillet
+8 mai
+12 juin
 14 juin
 14 juin
 9 janvier
 18 juin
 14 mai
+9 avril
 17 juin
 11 septembre
 24 juin
@@ -595,21 +655,44 @@ Suisse
 22 juillet
 10 mai
 15 juillet
+22 mars
+20 septembre
 15 juin
 29 mai
-
-*
-**
+14 juillet
+23 juin
 
 10
 
 Entrée en vigueur
 
+2006 A
+1998
+1951 A
+1981 A
+2004 A
+2007 A
+2008 A
+2005 A
+2004 A
+2001 A
+2003 A
+1949 A
+1982 A
+2002
+2005 A
+2003 A
+1948
+1976 A
+1980 A
+2002
+2001
 1977 A
 1977 A
 1986
 1979
 2002
+2008 A
 1947
 1948
 1992 A
@@ -618,14 +701,40 @@ Entrée en vigueur
 1981 A
 1993 A
 1982 A
+2005 A
+2006 A
 1979 A
 1980 A
+2004 A
+2008 A
 
+7 juin
+12 février
+21 avril
+2 décembre
+28 décembre
+22 mai
+25 novembre
+10 juin
+17 août
+12 février
+23 décembre
+30 juin
+15 mars
+16 mai
+15 juin
+5 juin
+10 novembre
+15 juin
+15 juillet
+8 mai
+12 juin
 14 juin
 14 juin
 1er janvier
 18 juin
 14 mai
+9 avril
 10 novembre
 10 novembre
 24 juin
@@ -634,14 +743,40 @@ Entrée en vigueur
 22 juillet
 10 mai
 15 juillet
+22 mars
+20 septembre
 15 juin
 29 mai
+14 juillet
+23 juin
 
+2006
+1998
+1951
+1981
+2004
+2007
+2008
+2005
+2004
+2001
+2003
+1949
+1982
+2002
+2005
+2003
+1948
+1976
+1980
+2002
+2001
 1977
 1977
 1986
 1979
 2002
+2008
 1948
 1948
 1992
@@ -650,11 +785,53 @@ Entrée en vigueur
 1981
 1993
 1982
+2005
+2006
 1979
 1980
+2004
+2008
+
+Réglementation de la chasse à la baleine – Conv. internat.
+
+0.922.74
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Togo
+Tuvalu
+Uruguay
+
+15 juin
+2005 A
+30 juin
+2004 A
+27 septembre 2007 A
+
+15 juin
+2005
+30 juin
+2004
+27 septembre 2007
+
+*
+**
 
 Réserves et déclarations.
-Objections
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
-pourront être obtenus à la Direction du droit international public (DDIP), Section des
-traités internationaux, 3003 Berne.
+pourront être obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+
+11
+
+0.922.74
+
+12
+
+Chasse
