@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20080101-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’espulsione di stranieri
 142.281
 
 (OEAE)
-dell’11 agosto 1999 (Stato 1° gennaio 2008)
+dell’11 agosto 1999 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 124 della legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -26,12 +26,10 @@ visto l’articolo 48a capoverso 1 della legge federale del 21 marzo 19973
 sull’organizzazione del Governo e dell’Amministrazione (LOGA),4
 ordina:
 
-Sezione 1:
+Sezione 1: Aiuto all’esecuzione5
 Art. 16
 
-Aiuto all’esecuzione5
 Disposizioni generali
-
 (art. 71 LStr)7
 
 L’Ufficio federale della migrazione (UFM)8 fornisce ai Cantoni un aiuto
@@ -39,11 +37,9 @@ all’esecuzione.
 Art. 29
 
 Portata dell’aiuto all’esecuzione
-
 (art. 71 lett. a LStr)10
 
 1 L’UFM procura su domanda della competente autorità di polizia cantonale degli
-
 stranieri i documenti di viaggio per stranieri allontanati o espulsi.
 
 RU 1999 2254
@@ -460,10 +456,7 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri
 Art. 15b a 15d30
 Art. 15e31
 
-Sezione 2:
-
-Ammissione provvisoria
-
+Sezione 2: Ammissione provvisoria
 Art. 1632
 
 Competenza
@@ -523,7 +516,7 @@ Documenti di legittimazione
 1 Gli stranieri ai quali è stata concessa l’ammissione provvisoria devono depositare
 
 presso l’UFM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
-1bis Se le persone ammesse provvisoriamente non li depositano, l’UFM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca automatizzato RIPOL.
+1bis Se le persone ammesse provvisoriamente non li depositano, l’UFM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).37
 2 Conformemente
 
 alla decisione dell’UFM, le autorità cantonali rilasciano allo
@@ -547,11 +540,13 @@ Art. 21
 Ripartizione sui Cantoni
 
 La ripartizione sui Cantoni e il cambiamento di Cantone di persone ammesse provvisoriamente sono retti dagli articoli 21 e 22 dell’ordinanza 1 sull’asilo dell’11 agosto
-199937.
+199938.
 
 35
 36
 37
+
+38
 
 8
 
@@ -559,23 +554,26 @@ Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008
 (RU 2007 5567).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
+Nuovo testo giusta il n. I 4 dell'O del 15 ott. 2008 sugli adeguamenti alla legge federale
+sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
 RS 142.311
 
 Esecuzione dell’allontanamento e dell’espulsione di stranieri
 
 142.281
 
-Art. 22 e 2338
-Art. 2439
+Art. 22 e 2339
+Art. 2440
 
 Ricongiungimento familiare
 (art. 85 cpv. 7 LStr)
 
 La procedura concernente il ricongiungimento familiare delle persone ammesse
 provvisoriamente in Svizzera è retta dall’articolo 74 dell’ordinanza del 24 ottobre
-200740 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
-Art. 2541
-Art. 2642
+200741 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
+Art. 2542
+Art. 2643
 
 Revoca dell’ammissione provvisoria
 
@@ -592,20 +590,20 @@ l’ammissione provvisoria, se la sua decisione non si fonda su una richiesta di
 3 L’UFM impartisce un termine di partenza adeguato sempreché non si disponga
 
 l’esecuzione immediata dell’allontanamento o dell’espulsione.
-Art. 26a43
+Art. 26a44
 
 Estinzione dell’ammissione provvisoria
 
 L’ammissione provvisoria si estingue giusta l’articolo 84 capoverso 4 LStr, al
 momento della partenza definitiva dalla Svizzera. La partenza è considerata definitiva segnatamente qualora lo straniero ammesso provvisoriamente:
 
-38
 39
 40
 41
 42
 43
 44
+45
 
 a.
 
@@ -618,7 +616,7 @@ ottenga uno statuto che gli permette di soggiornare in un altro Stato;
 c.
 
 soggiorni durante oltre 30 giorni all’estero senza essere in possesso di un
-visto di ritorno giusta l’articolo 5 dell’ordinanza del 27 ottobre 200444 concernente il rilascio di documenti di viaggio per stranieri (ODV);
+visto di ritorno giusta l’articolo 5 dell’ordinanza del 27 ottobre 200445 concernente il rilascio di documenti di viaggio per stranieri (ODV);
 
 Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008
 (RU 2007 5567).
@@ -652,15 +650,12 @@ f.
 
 notifichi la propria partenza e lascia il Paese.
 
-Sezione 3:
-
-Disposizioni finali
-
+Sezione 3: Disposizioni finali
 Art. 27
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 novembre 198745 concernente l’ammissione provvisoria degli
+L’ordinanza del 25 novembre 198746 concernente l’ammissione provvisoria degli
 stranieri è abrogata.
 Art. 28
 
@@ -668,7 +663,7 @@ Disposizione transitoria
 
 L’UFM stabilisce secondo l’articolo 26 della presente ordinanza il termine di partenza per i cittadini jugoslavi con ultimo domicilio nel Kosovo la cui ammissione
 provvisoria per gruppi è stata revocata con l’entrata in vigore della presente ordinanza e cui le autorità cantonali non hanno sinora impartito alcun termine di partenza.
-Art. 28a46
+Art. 28a47
 
 Disposizioni transitorie della modifica del 16 dicembre 2005
 
@@ -681,8 +676,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-45
 46
+47
 
 10
 
@@ -696,7 +691,7 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri
 
 142.281
 
-Disposizioni finali della modifica del 24 marzo 200447
+Disposizioni finali della modifica del 24 marzo 200448
 1 L’indennità
 
 per l’aiuto immediato (art. 15b) e l’indennità per l’esecuzione
@@ -712,23 +707,23 @@ dall’entrata in vigore della presente ordinanza. Non è versata l’indennità
 l’esecuzione dell’allontanamento alle persone per le quali la Confederazione ha
 garantito ai Cantoni il rimborso delle spese d’aiuto sociale secondo l’articolo 88
 capoverso 1 lettera a LAsi nell’ambito del sostegno all’esecuzione conformemente
-all’articolo 22a LDDS48.
+all’articolo 22a LDDS49.
 
-Disposizioni finali della modifica del 1° marzo 200649
+Disposizioni finali della modifica del 1° marzo 200650
 1 L’UFM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra
 
 l’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 e l’indennità per
 l’aiuto immediato di cui all’articolo 15b capoverso 5 nella versione del 24 marzo
-200450. Il versamento ha luogo nel secondo trimestre del 2006.
+200451. Il versamento ha luogo nel secondo trimestre del 2006.
 2 L’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 è adeguata
 
 per la prima volta al rincaro per il 2007.
 
-47
 48
-
 49
+
 50
+51
 
 RU 2004 1549
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11

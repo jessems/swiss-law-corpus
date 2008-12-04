@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20080101-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’exécution du renvoi et de l’expulsion d’étrangers
 (OERE)
-du 11 août 1999 (Etat le 1er janvier 2008)
+du 11 août 1999 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 124 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -28,7 +28,6 @@ Art. 16
 
 Aide à l’exécution des renvois5
 Dispositions générales
-
 (art. 71 LEtr)7
 
 L’Office fédéral des migrations (ODM)8 assiste les cantons dans le domaine de
@@ -36,7 +35,6 @@ l’exécution.
 Art. 29
 
 Etendue de l’assistance en matière d’exécution
-
 (art. 71, let. a, LEtr)10
 
 1 A la demande de la police cantonale des étrangers compétente, l’ODM se charge
@@ -249,7 +247,8 @@ ou des expulsions
 temps que:
 a.
 
-des raisons d’ordre technique empêchent l’exécution des renvois ou des expulsions;
+des raisons d’ordre technique empêchent l’exécution des renvois ou des
+expulsions;
 
 b.
 
@@ -358,8 +357,7 @@ j.
 
 k.
 
-à l’état d’avancement des préparatifs à l’exécution du renvoi et de
-l’expulsion;
+à l’état d’avancement des préparatifs à l’exécution du renvoi et de l’expulsion;
 
 l.
 
@@ -516,10 +514,11 @@ documents de voyage auprès de l’ODM, de même que les pièces d’identité �
 36
 
 Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Introduit par le ch. I 2 de l'O du 8 nov. 2006 sur la modification d'ordonnances liée à
-l'entrée en vigueur des modifications du 16 déc. 2005 de la loi sur l'asile, de la LF sur l'assurance-maladie et de la LF sur l'assurance-vieillesse et survivants, en vigueur depuis le
-1er janv. 2007 (RO 2006 4739). Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au
-1er janv. 2008 (RO 2007 5567, 2008 421).
+Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
+l’entrée en vigueur des modifications du 16 déc. 2005 de la loi sur l’asile, de la LF sur
+l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis
+le 1er janv. 2007 (RO 2006 4739). Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet
+au 1er janv. 2008 (RO 2007 5567, 2008 421).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -538,8 +537,7 @@ Droit de cité. Etablissement. Séjour
 
 1bis Si une personne admise à titre provisoire ne dépose pas ses documents de
 voyage, l’ODM peut les confisquer. Les documents de voyage qui n’ont pas été
-déposés sont considérés comme étant perdus et inscrits au système de recherches
-informatisées RIPOL.
+déposés sont considérés comme étant perdus et inscrits au RIPOL.37
 2 Les autorités cantonales délivrent à l’intéressé, conformément à la décision prise
 
 par l’ODM, un livret pour étrangers F, d’une validité limitée à un an au maximum et
@@ -566,24 +564,29 @@ Répartition entre les cantons
 Sont applicables, pour la répartition entre les cantons des personnes admises à titre
 provisoire et pour les changements de canton de cette catégorie de personnes, les
 dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur
-l’asile37.
-Art. 22 et 2338
-Art. 2439
+l’asile38.
+Art. 22 et 2339
+Art. 2440
 
 Regroupement familial
 (art. 85, al. 7, LEtr)
 
 La procédure à suivre pour regrouper les membres d’une famille de personnes admises à titre provisoire en Suisse est régie par l’art. 74 de l’ordonnance du 24 octobre
 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative
-(OASA)40.
+(OASA)41.
 
 37
+
 38
 39
 40
+41
 
 8
 
+Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 RS 142.311
 Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -594,8 +597,8 @@ Exécution du renvoi et de l'expulsion des étrangers
 
 142.281
 
-Art. 2541
-Art. 2642
+Art. 2542
+Art. 2643
 
 Levée de l’admission provisoire
 
@@ -610,7 +613,7 @@ demandé l’admission provisoire, il consulte préalablement cette autorité.
 3 L’ODM fixe un délai de départ approprié, pour autant que l’exécution immédiate
 
 du renvoi ou de l’expulsion ne soit pas ordonnée.
-Art. 26a43
+Art. 26a44
 
 Fin de l’admission provisoire
 
@@ -628,7 +631,7 @@ c.
 
 séjourne plus de 30 jours à l’étranger sans être munie d’un visa de retour aux
 termes de l’art. 5 de l’ordonnance du 27 octobre 2004 sur l’établissement de
-documents de voyage pour étrangers (ODV)44;
+documents de voyage pour étrangers (ODV)45;
 
 d.
 
@@ -652,14 +655,14 @@ Art. 27
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers45 est
+L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers46 est
 abrogée.
 
-41
 42
 43
 44
 45
+46
 
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -683,7 +686,7 @@ des ressortissants yougoslaves domiciliés en dernier lieu au Kosovo, dont
 l’admission collective provisoire est déjà levée au moment de l’entrée en vigueur de
 la présente ordonnance et auxquels les autorités cantonales compétentes n’ont pas
 encore imparti de délai de départ.
-Art. 28a46
+Art. 28a47
 
 Disposition transitoire liée à la modification du 16 décembre 2005
 
@@ -697,7 +700,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-Dispositions finales de la modification du 24 mars 200447
+Dispositions finales de la modification du 24 mars 200448
 1 L’indemnité au titre de l’aide d’urgence (art. 15b) et l’indemnité au titre de l’exé-
 
 cution du renvoi (art. 15c) feront l’objet d’une première adaptation en 2005.
@@ -708,15 +711,12 @@ verse aux cantons l’indemnité forfaitaire visée à l’art. 15c de la prése
 Celle-ci n’est allouée que si le renvoi a été exécuté dans les neuf mois suivant
 l’entrée en vigueur de la présente ordonnance. Aucune indemnité n’est versée pour
 l’exécution du renvoi de personnes pour lesquelles la Confédération s’est engagée,
-dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a LSEE48, à rembourser aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a,
-LAsi.
-
-Dispositions finales de la modification du 1er mars 200649
-46
+dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers49, à rembourser
+aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a, LAsi.
 
 47
-48
 
+48
 49
 
 10
@@ -732,17 +732,17 @@ ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. 
 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
 ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
-RO 2006 927
 
 Exécution du renvoi et de l'expulsion des étrangers
 
 142.281
 
+Dispositions finales de la modification du 1er mars 200650
 1 L’ODM
 
 verse aux cantons, rétroactivement pour 2005, la différence entre
 l’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, et l’indemnité au
-sens de l’art. 15b, al. 5, dans sa version du 24 mars 200450. Le versement aura lieu
+sens de l’art. 15b, al. 5, dans sa version du 24 mars 200451. Le versement aura lieu
 au cours du 2e trimestre 2006.
 
 2 L’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, sera adaptée au
@@ -750,7 +750,9 @@ au cours du 2e trimestre 2006.
 renchérissement pour la première fois en 2007.
 
 50
+51
 
+RO 2006 927
 RO 2004 1649
 
 11
