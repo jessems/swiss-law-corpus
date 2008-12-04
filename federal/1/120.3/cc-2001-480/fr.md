@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/480"
 title: "Ordonnance du 30 novembre 2001 sur le système de traitement des données relatives à la protection de l'Etat (Ordonnance ISIS)"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/480/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-480-20060401-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/480/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-480-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le système de traitement des données relatives
 120.3
 
 (Ordonnance ISIS)
-du 30 novembre 2001 (Etat le 28 mars 2006)
+du 30 novembre 2001 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3 et 5, et 30 de la loi fédérale du 21 mars 1997 instituant
@@ -320,9 +320,6 @@ leurs tâches légales.
 
 consulter les données classifiées issues des contacts directs avec les autorités de
 sécurité étrangères.
-4 Les droits d’accès sont réglés par le département. Le chef du SAP, ou l’un de ses
-
-suppléants, statue sur les demandes individuelles.
 
 9
 10
@@ -341,6 +338,9 @@ Système de traitement des données relatives à la protection de l’Etat
 
 120.3
 
+4 Les droits d’accès sont réglés par le département. Le chef du SAP, ou l’un de ses
+
+suppléants, statue sur les demandes individuelles.
 5 La Section Assurance qualité du SAP est responsable de l’application des droits
 
 d’accès.
@@ -370,9 +370,15 @@ mine la catégorie de communications.14
 2bis Les personnes suivantes peuvent également introduire des données et déterminer
 les catégories de communications:
 
+12
+13
+14
+15
+
 a.
 
-les collaborateurs de la Section Service des étrangers du SAP: données issues du contrôle des photos d’identité;
+les collaborateurs de la Section Service des étrangers du SAP: données
+issues du contrôle des photos d’identité;
 
 b.
 
@@ -398,15 +404,6 @@ f.
 les collaborateurs des organes cantonaux chargés du maintien de la sécurité
 intérieure: données issues de la banque de données NU.15
 
-3 Les données destinées aux banques ST et VP sont, dans un premier temps, saisies
-
-provisoirement (code «p»). Leur fiabilité est appréciée en fonction de la provenance,
-
-12
-13
-14
-15
-
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
 Abrogé par le ch. I de l’O du 30 juin 2004, avec effet au 1er sept. 2004 (RO 2004 3495).
@@ -421,6 +418,9 @@ Introduit par le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 
 
 Sécurité de la Confédération
 
+3 Les données destinées aux banques ST et VP sont, dans un premier temps, saisies
+
+provisoirement (code «p»). Leur fiabilité est appréciée en fonction de la provenance,
 du mode de transmission, du contenu et des informations déjà disponibles (code «g»
 pour les communications fiables et code «u» pour celles qui ne le sont pas).16
 4 La Section Assurance qualité du SAP vérifie les saisies provisoires, notamment
@@ -505,44 +505,45 @@ b.
 
 au Département fédéral des affaires étrangères (DFAE), pour l’appréciation
 des demandes d’accréditation et du droit de séjourner en Suisse de ressortissants d’Etats étrangers ou de membres d’organisations internationales, en
-vue du respect des engagements de protection découlant du droit international public ainsi que dans le cadre du droit de coopérer du DFAE dans le domaine de la législation régissant les échanges extérieurs;
+vue du respect des engagements de protection découlant du droit international public ainsi que dans le cadre du droit de coopérer du DFAE dans le
+domaine de la législation régissant les échanges extérieurs;
 
 c.22 aux autres unités administratives de l’Office fédéral de la police (fedpol):
 1. pour soutenir les enquêtes de police judiciaire, ainsi que dans le cadre
-de recherches préliminaires utiles à l’établissement de faits dans le domaine de la lutte contre le crime organisé et le trafic illicite des stupéfiants;
+de recherches préliminaires utiles à l’établissement de faits dans le
+domaine de la lutte contre le crime organisé et le trafic illicite des stupéfiants;
 2. dans le cadre de l’entraide administrative internationale liée à des affaires pénales (INTERPOL);
-3. pour saisir des informations dans le système de recherches informatisées de police RIPOL;
+3.23 pour saisir des informations dans le RIPOL;
 4. pour apprécier les risques sur le plan sécuritaire lors de la mise en œuvre de mesures de protection en faveur de personnes ou de bâtiments;
 d.
 
 à l’Office fédéral de la justice, pour compléter ou exécuter une requête
 d’entraide judiciaire en matière pénale;
 
-e.23 à l’Office fédéral des migrations pour l’application de mesures contre des
+e.24 à l’Office fédéral des migrations pour l’application de mesures contre des
 étrangers, notamment en vue de leur éloignement, ainsi que pour traiter des
 demandes de naturalisation et pour apprécier des demandes d’asile;
 
 22
 23
+
 24
+25
 
 f.
 
-...24
+…25
 
 g.
 
 au Département fédéral de la défense, de la protection de la population et des
 sports, pour l’exercice de son droit de coopérer dans le domaine de la législation régissant les échanges extérieurs;
 
-h.
-
-au Service de sécurité militaire pour:
-1. apprécier la situation militaire en matière de sécurité,
-2. protéger des informations et des ouvrages militaires,
-
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4813).
 Abrogée par le ch. 2 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005
@@ -554,9 +555,12 @@ Abrogée par le ch. 2 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er j
 
 Sécurité de la Confédération
 
-3.
+h.
 
-exécuter, dans le domaine de l’armée, des tâches en matière de police
+au Service de sécurité militaire pour:
+1. apprécier la situation militaire en matière de sécurité,
+2. protéger des informations et des ouvrages militaires,
+3. exécuter, dans le domaine de l’armée, des tâches en matière de police
 criminelle et de police de sécurité,
 et, lorsque les membres du service sont mis sur pied pour un service actif,
 pour:
@@ -565,6 +569,7 @@ sabotage et d’autres activités illicites,
 5. rechercher des renseignements,
 6. veiller à la protection de personnes occupant des postes de représentants
 de l’Etat;
+
 i.
 
 au Service de renseignements du Département fédéral de la défense, de la
@@ -573,7 +578,8 @@ importantes pour la politique de sécurité;
 
 j.
 
-à la justice militaire, pour l’exécution de tâches de police judiciaire et de police de sécurité;
+à la justice militaire, pour l’exécution de tâches de police judiciaire et de
+police de sécurité;
 
 k.
 
@@ -582,7 +588,7 @@ aux organes des gardes-frontière et de la douane, pour localiser des personnes,
 l.
 
 au Secrétariat d’Etat à l’économie, pour l’application de la loi fédérale du
-13 décembre 1996 sur le matériel de guerre25, et pour l’exécution de mesures
+13 décembre 1996 sur le matériel de guerre26, et pour l’exécution de mesures
 dans le domaine de la législation régissant les échanges extérieurs;
 
 m. à l’Office fédéral de la formation professionnelle et de la technologie, pour
@@ -595,36 +601,27 @@ des mesures en matière de police de sécurité;
 o.
 
 à l’Office fédéral de l’énergie, pour l’application de la loi du 23 décembre
-1959 sur l’énergie atomique26 et pour l’exercice de son droit de coopérer
+1959 sur l’énergie atomique27 et pour l’exercice de son droit de coopérer
 dans le domaine de la législation régissant les échanges extérieurs;
 
-p.27 aux services de la Confédération et des cantons compétents pour initier des
+p.28 aux services de la Confédération et des cantons compétents pour initier des
 contrôles de sécurité relatifs aux personnes (services requérants), au service
 fédéral chargé de la mise en œuvre de ces contrôles (intégré à la DPIO) ou
 aux services spécialisés des cantons;
-
-25
+q.
 26
-
 27
+
+28
 
 8
 
-q.
-
 aux organes administratifs concernés, pour assurer leur sécurité;
 
-r.
-
-à des organes administratifs et à des particuliers, pour leur permettre de motiver une demande de renseignements;
-
-s.
-
-à des particuliers, pour écarter un danger considérable;
 RS 514.51
 [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933
 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719
-annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l'énergie nucléaire
+annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie nucléaire
 (RS 732.1).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
@@ -633,13 +630,22 @@ Système de traitement des données relatives à la protection de l’Etat
 
 120.3
 
-t.28 à des autorités de sécurité étrangères, dans le cadre des demandes de clearing
+r.
+
+à des organes administratifs et à des particuliers, pour leur permettre de
+motiver une demande de renseignements;
+
+s.
+
+à des particuliers, pour écarter un danger considérable;
+
+t.29 à des autorités de sécurité étrangères, dans le cadre des demandes de clearing
 (demandes de conformité); les données qui ne sont pas dans l’intérêt de la
 personne concernée ne peuvent être transmises qu’avec l’accord exprès de
 celle-ci;
-u.29 à l’Office européen de police (Europol), aux fins de la coopération prévue
+u.30 à l’Office européen de police (Europol), aux fins de la coopération prévue
 par l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office
-européen de police30.
+européen de police31.
 2 Pour la communication à l’étranger, sont applicables les art. 17, al. 3 à 5, et 7
 
 LMSI.
@@ -657,7 +663,7 @@ enregistrés.
 6 La communication des données issues des banques DEWA et DEBBWA est régie
 
 par l’art. 43 de l’ordonnance du 21 septembre 1998 sur les armes, les accessoires
-d’armes et les munitions (OArm)31.
+d’armes et les munitions (OArm)32.
 Art. 14
 
 Copie de données
@@ -670,16 +676,7 @@ d’installations de communication ni au moyen de supports de données. L’arch
 
 données de travail aux fins de travaux d’exploitation particuliers. Ceux-ci terminés,
 les données doivent être effacées.
-Art. 15
 
-Droit d’être renseigné
-
-1 Le droit d’être renseigné est régi par l’art. 18 LMSI.
-2 Le droit d’être renseigné sur les banques de données DEWA et DEBBWA est régi
-
-par les art. 8 et 9 de la loi fédérale du 19 juin 1992 sur la protection des données32.
-
-28
 29
 30
 31
@@ -687,37 +684,44 @@ par les art. 8 et 9 de la loi fédérale du 19 juin 1992 sur la protection des d
 
 Introduite par le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
-Introduite par le ch. I de l'O du 10 mars 2006 (RO 2006 921).
+Introduite par le ch. I de l’O du 10 mars 2006 (RO 2006 921).
 RS 0.360.268.2
 RS 514.541
-RS 235.1
 
 9
 
 120.3
-Art. 16
+Art. 15
 
 Sécurité de la Confédération
+
+Droit d’être renseigné
+
+1 Le droit d’être renseigné est régi par l’art. 18 LMSI.
+2 Le droit d’être renseigné sur les banques de données DEWA et DEBBWA est régi
+
+par les art. 8 et 9 de la loi fédérale du 19 juin 1992 sur la protection des données33.
+Art. 16
 
 Appréciation générale périodique des données de la banque ST
 
 1 La Section Assurance qualité du SAP procède à une appréciation générale de cha-
 
-que bloc de données au plus tard cinq ans après la saisie de la première communication et trois ans après la dernière appréciation générale.33
+que bloc de données au plus tard cinq ans après la saisie de la première communication et trois ans après la dernière appréciation générale.34
 2 Elle vérifie, à la lumière des dangers et des risques qui menacent la sécurité du
 
 pays, si les communications et les objets saisis dans un bloc présentent un degré de
 vraisemblance élevé s’agissant du risque pour la sécurité intérieure, en vue d’une
 appréciation administrative, et si les données sont nécessaires pour d’autres tâches
-de protection de l’Etat.34
+de protection de l’Etat.35
 3 Les communications et les relations qui figurent dans la banque de données depuis
 
 plus de trois ans, avec l’appréciation «peu fiables», ne peuvent continuer d’être traitées comme telles (code «u») jusqu’à la prochaine appréciation générale que si elles
 sont nécessaires à l’accomplissement de tâches légales et si le chef du SAP ou l’un
-de ses suppléants en a autorisé le traitement.35
+de ses suppléants en a autorisé le traitement.36
 4 Les objets identifiés depuis plus de trois ans comme des données relatives à des
 
-tiers sont effacés lors de l’appréciation générale.36
+tiers sont effacés lors de l’appréciation générale.37
 5 L’Assurance qualité efface les données devenues inutiles. En cas de traitement
 
 ultérieur de données encore nécessaires, la date de la dernière appréciation générale
@@ -735,6 +739,7 @@ durée maximum de quinze ans.
 34
 35
 36
+37
 
 10
 
@@ -748,15 +753,7 @@ b.
 dix ans au plus pour les données relatives à des interdictions d’entrée, à
 compter de leur expiration;
 
-c.
-
-cinq ans pour les données recueillies dans le cadre de procédures de contrôles de sécurité relatifs aux personnes;
-
-d.
-
-30 et 10 ans respectivement pour les données relevant de la correspondance
-avec des organes administratifs et des particuliers.
-
+RS 235.1
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
@@ -770,12 +767,21 @@ Système de traitement des données relatives à la protection de l’Etat
 
 120.3
 
+c.
+
+cinq ans pour les données recueillies dans le cadre de procédures de contrôles de sécurité relatifs aux personnes;
+
+d.
+
+30 et 10 ans respectivement pour les données relevant de la correspondance
+avec des organes administratifs et des particuliers.
+
 3 Les données des banques DO, BARBARA, IPOS, NEWS, IPIS, Infopress et ISIS-
 
-Info peuvent être conservées pendant une durée illimitée.37
+Info peuvent être conservées pendant une durée illimitée.38
 4 La conservation des données dans les banques DEWA et DEBBWA est régie par
 
-l’art. 45 OArm38.
+l’art. 45 OArm39.
 Art. 18
 
 Effacement des données
@@ -784,17 +790,17 @@ Effacement des données
 
 délai de trois mois, à moins que le chef du SAP ou l’un de ses suppléants ne décide,
 à la lumière des dangers et des risques existants, qu’elles sont indispensables à
-l’accomplissement de tâches légales.39
+l’accomplissement de tâches légales.40
 2 Dans les cas visés à l’al. 1, la durée de conservation ultérieure des données s’élève
 à trois ans. Elle ne peut être prolongée qu’une fois.
 3 Tout le bloc de données ainsi que toute factsheet éventuelle sont supprimés avec
 
 l’effacement de la dernière communication (y compris les relations, données
-d’image et mandats correspondants).40
+d’image et mandats correspondants).41
 4 Les données destinées à être supprimées, à l’exception des informations définies à
 
-l’art. 20, al. 2, sont transférées dans le module d’archivage.41
-Art. 1942
+l’art. 20, al. 2, sont transférées dans le module d’archivage.42
+Art. 1943
 
 Données et dossiers des organes cantonaux chargés
 de la protection de l’Etat
@@ -808,15 +814,7 @@ dans le cadre des tâches de protection de l’Etat qu’ils effectuent pour la 
 2 A l’expiration de leur durée de conservation, les données doivent être effacées et
 
 les dossiers détruits.
-Art. 20
 
-Obligation de proposer les documents aux Archives fédérales
-
-1 Les données et les dossiers devenus inutiles ou destinés à être effacés ou détruits
-
-sont proposés aux Archives fédérales aux fins d’archivage.43
-
-37
 38
 39
 40
@@ -835,22 +833,26 @@ Introduit par le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 
 (RO 2004 3495).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 3495).
 
 11
 
 120.3
+Art. 20
 
 Sécurité de la Confédération
 
+Obligation de proposer les documents aux Archives fédérales
+
+1 Les données et les dossiers devenus inutiles ou destinés à être effacés ou détruits
+
+sont proposés aux Archives fédérales aux fins d’archivage.44
 2 Les documents classifiés (données et dossiers) émanant des relations avec les auto-
 
 rités de sécurité étrangères et de la recherche opérative ne sont pas proposés aux fins
-d’archivage, mais conservés en interne d’entente avec les Archives fédérales.44
+d’archivage, mais conservés en interne d’entente avec les Archives fédérales.45
 3 Les données que les Archives fédérales jugent sans valeur archivistique sont effa-
 
-cées du module d’archivage. Les autres dispositions légales en matière de destruction de données sont réservées.45
+cées du module d’archivage. Les autres dispositions légales en matière de destruction de données sont réservées.46
 4 Avant la remise des documents d’un dossier personnel aux Archives fédérales, le
 
 SAP introduit dans la banque de données VE la date de livraison, le numéro
@@ -866,27 +868,16 @@ Sécurité des données et journalisation
 
 1 Pour assurer la sécurité des données, sont applicables l’art. 20 de l’ordonnance du
 
-14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)46,
+14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)47,
 l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans
-l’administration fédérale47 ainsi que les conditions fixées par le département selon
-l’art. 8 de la présente ordonnance pour le raccordement des organes cantonaux chargés du maintien de la sécurité intérieure.48
+l’administration fédérale48 ainsi que les conditions fixées par le département selon
+l’art. 8 de la présente ordonnance pour le raccordement des organes cantonaux chargés du maintien de la sécurité intérieure.49
 2 Le SAP précise dans un règlement ISIS les mesures organisationnelles et techni-
 
 ques contre le traitement non autorisé des données et les modalités de la journalisation automatique des données.
 3 Les données ISIS ne peuvent être transmises que sous forme chiffrée durant toute
 
 l’opération de transmission.
-Art. 22
-
-Responsabilités et compétences
-
-1 Le SAP assume la responsabilité d’ISIS. Il en édicte le règlement.
-2 La Section Assurance qualité du SAP est chargée de la formation et de l’assistance
-
-aux utilisateurs et elle veille à la mise en œuvre du règlement ISIS. 49
-3 Le Centre de service informatique du département veille à l’exploitation et à la
-
-sécurité d’ISIS.
 
 44
 45
@@ -901,17 +892,28 @@ Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1e
 (RO 2004 3495).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
-RS 235.11
-RS 172.010.58
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
+RS 235.11
+RS 172.010.58
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 3495).
 
 Système de traitement des données relatives à la protection de l’Etat
 
+Art. 22
+
 120.3
 
+Responsabilités et compétences
+
+1 Le SAP assume la responsabilité d’ISIS. Il en édicte le règlement.
+2 La Section Assurance qualité du SAP est chargée de la formation et de l’assistance
+
+aux utilisateurs et elle veille à la mise en œuvre du règlement ISIS.50
+3 Le Centre de service informatique du département veille à l’exploitation et à la
+
+sécurité d’ISIS.
 4 Le conseiller à la protection des données de la fedpol peut vérifier au cas par cas
 
 que le traitement de données dans ISIS se fait bien conformément aux dispositions
@@ -950,8 +952,8 @@ Art. 25
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1999 sur le système de traitement des données relatives à la protection de l’Etat50 est abrogée.
-Art. 2651
+L’ordonnance du 1er décembre 1999 sur le système de traitement des données relatives à la protection de l’Etat51 est abrogée.
+Art. 2652
 Art. 27
 
 Entrée en vigueur
@@ -960,7 +962,10 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 50
 51
+52
 
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 3495).
 [RO 1999 3461, 2000 1227 annexe ch. II 1 2027]
 Abrogé par le ch. I de l’O du 30 juin 2004, avec effet au 1er sept. 2004 (RO 2004 3495).
 
