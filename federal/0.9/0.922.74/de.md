@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Internationales Übereinkommen vom 2. Dezember 1946 zur Regelung des Walfangs (mit Anhang)"
 lang: "de"
-version: "2006-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20061213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20061213-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. März 19802
 Beitritt der Schweiz notifiziert am 29. Mai 1980
 In Kraft getreten für die Schweiz am 29. Mai 1980
 
-(Stand am 13. Dezember 2006)
+(Stand am 5. Dezember 2008)
 
 Die Regierungen, deren ordnungsgemäss bevollmächtigte Vertreter dieses Übereinkommen unterzeichnet haben,
 in Anerkennung des Interesses, das die Nationen der Welt daran haben, den kommenden Generationen den grossen natürlichen Reichtum zu erhalten, den die Walbestände darstellen;
@@ -134,7 +134,7 @@ studieren, bewerten und verbreiten.
 
 2. Die Kommission trifft Vorkehren zur Publikation von Tätigkeitsberichten und
 kann selbständig oder in Zusammenarbeit mit dem Internationalen Büro für Walfangstatistik in Sandefjord, Norwegen, und andern Organisationen und Organen
-sachdienliche Berichte wie auch statistische, wissenschaftliche und andere einschlägige Publikationen in bezug auf den Wal und den Walfang veröffentlichen.
+sachdienliche Berichte wie auch statistische, wissenschaftliche und andere einschlägige Publikationen in Bezug auf den Wal und den Walfang veröffentlichen.
 Art. V
 1.4 Die Kommission kann von Zeit zu Zeit die Bestimmungen des Anhangs durch
 die Aufnahme von Vorschriften zur Erhaltung und Nutzung der Walbestände ändern, indem sie die folgenden Einzelheiten festsetzt:
@@ -345,7 +345,7 @@ Originaltext ist beim Bundesamt für Veterinärwesen, 3000 Bern 6, erhältlich (
 
 Regelung des Walfangs – Internat. Übereink.
 
-Geltungsbereich des Übereinkommens am 13. Dezember 20066
+Geltungsbereich am 5. Dezember 20086
 Vertragsstaaten
 
 Ratifikation
@@ -354,214 +354,214 @@ Beitritt (B)
 Antigua und Barbuda
 Argentinien**
 Australien**
+Belgien
+Belize
 Benin
 Brasilien**
 Chile* **
 China*
 Hongkong
 Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland**
 Dominica
+Ecuador
 Finnland
 Frankreich**
 Gabun
+Gambia
 Grenada
+Griechenland
+Guatemala
 Guinea
+Guinea-Bissau
 Indien
 Irland
 Island*
+Israel
 Italien**
 Japan
+Kambodscha
+Kamerun
 Kenia
+Kiribati
+Kongo (Brazzaville)
 Korea (Süd-)
-Marokko
-Mauretanien
-Mexiko**
-Monaco**
-Mongolei
-Neuseeland**
-Niederlande**
-Aruba
-Niederländische Antillen
-Norwegen**
-Oman
-Österreich
-Palau
-Panama
-Peru* **
-Portugal
+Kroatien
+Laos
+Litauen
 
 21. Juli
 18. Mai
 1. Dezember
+14. Juli
+17. Juni
 26. April
 4. Januar
 6. Juli
 24. September
 3. Juni
 24. Juli
+8. Juli
 23. Mai
 2. Juli
 18. Juni
+10. Mai
 23. Februar
 3. Dezember
 8. Mai
+17. Mai
 7. April
+16. Mai
+16. Mai
 21. Juni
+29. Mai
 9. März
 2. Januar
 10. Oktober
+7. Juni
 12. Februar
 21. April
+1. Juni
+14. Juni
 2. Dezember
+28. Dezember
+29. Mai
 29. Dezember
-12. Februar
-23. Dezember
-30. Juni
-15. März
-16. Mai
-15. Juni
-14. Juni
-9. Januar
-14. Juni
-3. März
-15. Juli
-20. Mai
-8. Mai
-12. Juni
-18. Juni
-14. Mai
+10. Januar
+22. Mai
+25. November
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
 1982 B
 1960
 1947
+2004 B
+2003 B
 2002 B
 1974 B
 1979
 1980 B
 1997
 1981 B
+2004 B
 1950
 1982 B
 1992 B
+2007
 1983 B
 1948
 2002
+2005 B
 1993 B
+2007 B
+2006 B
 2000 B
+2007 B
 1981 B
 1985 B
 2002 B
+2006 B
 1998 B
 1951 B
+2006 B
+2005 B
 1981 B
+2004 B
+2008 B
 1978 B
-2001 B
-2003 B
-1949 B
-1982 B
-2002
-1976 B
-1977 B
-1986
-1977 B
-1948
-1980 B
-1994 B
-2002
-2001
-1979
-2002
+2007 B
+2007 B
+2008 B
 
 21. Juli
 18. Mai
 10. November
+14. Juli
+17. Juni
 26. April
 4. Januar
 6. Juli
 24. September
 1. Juli
 24. Juli
+8. Juli
 23. Mai
 2. Juli
 18. Juni
+10. Mai
 23. Februar
 3. Dezember
 8. Mai
+17. Mai
 7. April
+16. Mai
+16. Mai
 21. Juni
+29. Mai
 9. März
 2. Januar
 10. Oktober
+7. Juni
 12. Februar
 21. April
+1. Juni
+14. Juni
 2. Dezember
+28. Dezember
+29. Mai
 29. Dezember
-12. Februar
-23. Dezember
-30. Juni
-15. März
-16. Mai
-15. Juni
-14. Juni
-1. Januar
-14. Juni
-10. November
-15. Juli
-20. Mai
-8. Mai
-12. Juni
-18. Juni
-14. Mai
+10. Januar
+22. Mai
+25. November
 
 1982
 1960
 1948
+2004
+2003
 2002
 1974
 1979
 1980
 1997
 1981
+2004
 1950
 1982
 1992
+2007
 1983
 1948
 2002
+2005
 1993
+2007
+2006
 2000
+2007
 1981
 1985
 2002
+2006
 2002
 1951
+2006
+2005
 1981
+2004
+2008
 1978
-2001
-2003
-1949
-1982
-2002
-1976
-1977
-1986
-1977
-1948
-1980
-1994
-2002
-2001
-1979
-2002
+2007
+2007
+2008
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv/index_t.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 9
 
@@ -574,18 +574,66 @@ Jagd
 Ratifikation
 Beitritt (B)
 
+Luxemburg
+10. Juni
+Mali
+17. August
+Marokko
+12. Februar
+Marshallinseln
+1. Juni
+Mauretanien
+23. Dezember
+Mexiko**
+30. Juni
+Monaco**
+15. März
+Mongolei
+16. Mai
+Nauru
+15. Juni
+Neuseeland**
+15. Juni
+Nicaragua
+5. Juni
+14. Juni
+Niederlande**
+Aruba
+9. Januar
+Niederländische Antillen
+14. Juni
+Norwegen**
+3. März
+Oman
+15. Juli
+Österreich
+20. Mai
+Palau
+8. Mai
+Panama
+12. Juni
+Peru* **
+18. Juni
+Portugal
+14. Mai
+Rumänien
+9. April
 Russland
 11. September
 Salomoninseln
 10. Mai
-16. April
 San Marino**
+16. April
 Schweden**
 15. Juni
 Schweiz
 29. Mai
 Senegal
 15. Juli
+Slowakei
+22. März
+Slowenien
+20. September
 Spanien**
 6. Juli
 St. Kitts und Nevis
@@ -595,59 +643,191 @@ St. Lucia
 St. Vincent und die Grenadinen 22. Juli
 Südafrika
 5. Mai
+Suriname
+14. Juli
+Tansania
+23. Juni
+Togo
+15. Juni
+Tuvalu
+30. Juni
+Ungarn
+1. Juni
+Uruguay
+27. September
 Vereinigtes Königreich* **
 17. Juni
 Vereinigte Staaten**
 18. Juli
-* Vorbehalte und Erklärungen siehe hiernach.
-** Einwendungen siehe hiernach.
 
-In-Kraft-Treten
+10
 
+Inkrafttreten
+
+2005 B
+2004 B
+2001 B
+2006 B
+2003 B
+1949 B
+1982 B
+2002
+2005 B
+1976 B
+2003 B
+1977 B
+1986
+1977 B
+1948
+1980 B
+1994 B
+2002
+2001
+1979
+2002
+2008 B
 1948
 1993 B
 2002 B
 1979 B
 1980 B
 1982 B
+2005 B
+2006 B
 1979 B
 1992 B
 1981 B
 1981 B
 1948
+2004 B
+2008 B
+2005 B
+2004 B
+2004 B
+2007 B
 1947
 1947
 
+10. Juni
+17. August
+12. Februar
+1. Juni
+23. Dezember
+30. Juni
+15. März
+16. Mai
+15. Juni
+15. Juni
+5. Juni
+14. Juni
+1. Januar
+14. Juni
+10. November
+15. Juli
+20. Mai
+8. Mai
+12. Juni
+18. Juni
+14. Mai
+9. April
 10. November
 10. Mai
 16. April
 15. Juni
 29. Mai
 15. Juli
+22. März
+20. September
 6. Juli
 24. Juni
 29. Juni
 22. Juli
 10. November
+14. Juli
+23. Juni
+15. Juni
+30. Juni
+1. Juni
+27. September
 10. November
 10. November
 
+2005
+2004
+2001
+2006
+2003
+1949
+1982
+2002
+2005
+1976
+2003
+1977
+1986
+1977
+1948
+1980
+1994
+2002
+2001
+1979
+2002
+2008
 1948
 1993
 2002
 1979
 1980
 1982
+2005
+2006
 1979
 1992
 1981
 1981
 1948
+2004
+2008
+2005
+2004
+2004
+2007
 1948
 1948
+
+0.922.74
+
+Regelung des Walfangs – Internat. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern
+
+26. Februar
+
+Inkrafttreten
+
+2007 B
+
+26. Februar
+
+2007
+
+* Vorbehalte und Erklärungen siehe hiernach.
+** Einwendungen siehe hiernach.
 
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
 englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
 3003 Bern, bezogen werden.
 
-10
+11
+
+0.922.74
+
+12
+
+Jagd

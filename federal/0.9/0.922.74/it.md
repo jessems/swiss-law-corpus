@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2006-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20061213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20061213-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19802
 Adesione svizzera notificata il 29 maggio 1980
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 13 dicembre 2006)
+(Stato 5 dicembre 2008)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente
 Convenzione,
@@ -108,7 +108,7 @@ balena.
 Modificato dal Prot. del 19 nov. 1956 alla Conv. internazionale che regola la caccia alla
 balena.
 
-Regolamentazione della caccia alla balena – Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
@@ -251,7 +251,7 @@ obiezioni o revoche d’obiezioni.
 4. Nessuna modificazione entrerà in vigore innanzi il 1° luglio 1949.
 4
 
-Regolamentazione della caccia alla balena – Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
@@ -337,7 +337,7 @@ La presente Convenzione recherà la data nella quale essa è aperta alla firma, 
 
 6
 
-Regolamentazione della caccia alla balena – Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
@@ -361,15 +361,15 @@ Allegato6
 
 8
 
-La versione riveduta dell’All. della convenzione, modificata nell’estate 1981 ed il
+La versione riveduta dell’All. della Conv., modificata nell’estate 1981 ed il
 14 ott. 2002, non è pubblicata nella RS. Il testo originale inglese può essere ottenuto
 all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168, 2003 3831).
 
 0.922.74
 
-Regolamentazione della caccia alla balena – Conv. internaz.
+Regolamentazione della caccia alla balena. Conv. internaz.
 
-Campo d'applicazione il 13 dicembre 20067
+Campo d’applicazione il 5 dicembre 20087
 Stati partecipanti
 
 Ratifica
@@ -379,79 +379,81 @@ Antigua e Barbuda
 Argentina**
 Australia**
 Austria
+Belgio
+Belize
 Benin
 Brasile**
+Cambogia
+Camerun
 Cile* **
 Cina*
 Hong Kong
+Cipro
+Congo (Brazzaville)
 Corea (Sud)
 Costa Rica
+Côte d’Ivoire
+Croazia
 Danimarca
 Dominica
+Ecuador
 Finlandia
 Francia**
 Gabon
+Gambia
 Germania**
 Giappone
+Grecia
 Grenada
+Guatemala
 Guinea
+Guinea-Bissau
 India
 Irlanda
 Islanda*
+Isole Marshall
+Israele
 Italia**
-Kenya
-Marocco
-Mauritania
-Messico**
-Monaco**
-Mongolia
-Norvegia**
-Nuova Zelanda**
-Oman
-Paesi Bassi**
-Antille olandesi
-Aruba
-Palau
-Panama
 
 21 luglio
 18 maggio
 1° dicembre
 20 maggio
+14 luglio
+17 giugno
 26 aprile
 4 gennaio
+1° giugno
+14 giugno
 6 luglio
 24 settembre
 3 giugno
+26 febbraio
+29 maggio
 29 dicembre
 24 luglio
+8 luglio
+10 gennaio
 23 maggio
 18 giugno
+10 maggio
 23 febbraio
 3 dicembre
 8 maggio
+17 maggio
 2 luglio
 21 aprile
+16 maggio
 7 aprile
+16 maggio
 21 giugno
+29 maggio
 9 marzo
 2 gennaio
 10 ottobre
+1° giugno
+7 giugno
 12 febbraio
-2 dicembre
-12 febbraio
-23 dicembre
-30 giugno
-15 marzo
-16 maggio
-3 marzo
-15 giugno
-15 luglio
-14 giugno
-14 giugno
-9 gennaio
-8 maggio
-12 giugno
 
 7
 
@@ -461,121 +463,124 @@ Entrata in vigore
 1960
 1947
 1994 A
+2004 A
+2003 A
 2002 A
 1974 A
+2006 A
+2005 A
 1979
 1980 A
 1997
+2007 A
+2008 A
 1978 A
 1981 A
+2004 A
+2007 A
 1950
 1992 A
+2007 A
 1983 A
 1948
 2002
+2005 A
 1982 A
 1951 A
+2007 A
 1993 A
+2006 A
 2000 A
+2007 A
 1981 A
 1985 A
 2002 A
+2006 A
+2006 A
 1998 A
-1981 A
-2001 A
-2003 A
-1949 A
-1982 A
-2002
-1948
-1976 A
-1980 A
-1977 A
-1977 A
-1986
-2002
-2001
 
 21 luglio
 18 maggio
 10 novembre
 20 maggio
+14 luglio
+17 giugno
 26 aprile
 4 gennaio
+1° giugno
+14 giugno
 6 luglio
 24 settembre
 1° luglio
+26 febbraio
+29 maggio
 29 dicembre
 24 luglio
+8 luglio
+10 gennaio
 23 maggio
 18 giugno
+10 maggio
 23 febbraio
 3 dicembre
 8 maggio
+17 maggio
 2 luglio
 21 aprile
+16 maggio
 7 aprile
+16 maggio
 21 giugno
+29 maggio
 9 marzo
 2 gennaio
 10 ottobre
+1° giugno
+7 giugno
 12 febbraio
-2 dicembre
-12 febbraio
-23 dicembre
-30 giugno
-15 marzo
-16 maggio
-10 novembre
-15 giugno
-15 luglio
-14 giugno
-14 giugno
-1° gennaio
-8 maggio
-12 giugno
 
 1982
 1960
 1948
 1994
+2004
+2003
 2002
 1974
+2006
+2005
 1979
 1980
 1997
+2007
+2008
 1978
 1981
+2004
+2007
 1950
 1992
+2007
 1983
 1948
 2002
+2005
 1982
 1951
+2007
 1993
+2006
 2000
+2007
 1981
 1985
 2002
+2006
+2006
 1998
-1981
-2001
-2003
-1949
-1982
-2002
-1948
-1976
-1980
-1977
-1977
-1986
-2002
-2001
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv/index_t.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 9
 
@@ -588,9 +593,31 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kenya
+Kiribati
+Laos
+Lituania
+Lussemburgo
+Mali
+Marocco
+Mauritania
+Messico**
+Monaco**
+Mongolia
+Nauru
+Nicaragua
+Norvegia**
+Nuova Zelanda**
+Oman
+Paesi Bassi**
+Antille olandesi
+Aruba
+Palau
+Panama
 Perù* **
 Portogallo
 Regno Unito* **
+Romania
 Russia
 Saint Kitts e Nevis
 Saint Lucia
@@ -598,15 +625,43 @@ Saint Vincent e Grenadine
 Salomone, Isole
 San Marino**
 Senegal
+Slovacchia
+Slovenia
 Spagna**
-Stati Uniti**
+Stati Uniti
 Sudafrica
+Suriname
 Svezia**
 Svizzera
+Tanzania
+Togo
+Tuvalu
 
+2 dicembre
+28 dicembre
+22 maggio
+25 novembre
+10 giugno
+17 agosto
+12 febbraio
+23 dicembre
+30 giugno
+15 marzo
+16 maggio
+15 giugno
+5 giugno
+3 marzo
+15 giugno
+15 luglio
+14 giugno
+14 giugno
+9 gennaio
+8 maggio
+12 giugno
 18 giugno
 14 maggio
 17 giugno
+9 aprile
 11 settembre
 24 giugno
 29 giugno
@@ -614,22 +669,47 @@ Svizzera
 10 maggio
 16 aprile
 15 luglio
+22 marzo
+20 settembre
 6 luglio
 18 luglio
 5 maggio
+14 luglio
 15 giugno
 29 maggio
-
-*
-**
+23 giugno
+15 giugno
+30 giugno
 
 10
 
 Entrata in vigore
 
+1981 A
+2004 A
+2007 A
+2008 A
+2005 A
+2004 A
+2001 A
+2003 A
+1949 A
+1982 A
+2002
+2005 A
+2003 A
+1948
+1976 A
+1980 A
+1977 A
+1977 A
+1986
+2002
+2001
 1979
 2002
 1947
+2008 A
 1948
 1992 A
 1981 A
@@ -637,15 +717,43 @@ Entrata in vigore
 1993 A
 2002 A
 1982 A
+2005 A
+2006 A
 1979 A
 1947
 1948
+2004 A
 1979 A
 1980 A
+2008 A
+2005 A
+2004 A
 
+2 dicembre
+28 dicembre
+22 maggio
+25 novembre
+10 giugno
+17 agosto
+12 febbraio
+23 dicembre
+30 giugno
+15 marzo
+16 maggio
+15 giugno
+5 giugno
+10 novembre
+15 giugno
+15 luglio
+14 giugno
+14 giugno
+1° gennaio
+8 maggio
+12 giugno
 18 giugno
 14 maggio
 10 novembre
+9 aprile
 10 novembre
 24 giugno
 29 giugno
@@ -653,15 +761,43 @@ Entrata in vigore
 10 maggio
 16 aprile
 15 luglio
+22 marzo
+20 settembre
 6 luglio
 10 novembre
 10 novembre
+14 luglio
 15 giugno
 29 maggio
+23 giugno
+15 giugno
+30 giugno
 
+1981
+2004
+2007
+2008
+2005
+2004
+2001
+2003
+1949
+1982
+2002
+2005
+2003
+1948
+1976
+1980
+1977
+1977
+1986
+2002
+2001
 1979
 2002
 1948
+2008
 1948
 1992
 1981
@@ -669,14 +805,57 @@ Entrata in vigore
 1993
 2002
 1982
+2005
+2006
 1979
 1948
 1948
+2004
 1979
 1980
+2008
+2005
+2004
+
+0.922.74
+
+Regolamentazione della caccia alla balena. Conv. internaz.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+Uruguay
+
+1° giugno
+27 settembre
+
+*
+**
+
+Entrata in vigore
+
+2004 A
+2007 A
+
+1° giugno
+27 settembre
+
+2004
+2007
 
 Riserve ed obiezioni.
 Dichiarazione.
-Le riserve, dichiarazione ed obiezione, non sono pubblicate nella RU. I testi si possono
-ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono
+consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati
 internazionali, 3003 Berna.
+
+11
+
+0.922.74
+
+12
+
+Caccia
