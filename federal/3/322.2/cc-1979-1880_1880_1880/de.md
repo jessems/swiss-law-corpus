@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Verordnung vom 24. Oktober 1979 über die Militärstrafrechtspflege (MStV)"
 short: "MStV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20080101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 322.2
 
 (MStV)
-vom 24. Oktober 1979 (Stand am 1. Januar 2008)
+vom 24. Oktober 1979 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 81 Absatz 5, 195 Absatz 5, 199 und 214 des Militärstrafgesetzes
@@ -50,10 +50,12 @@ SR 322.1
 3
 SR 510.10
 4
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
-7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
-Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411
-Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang
+Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816,
+1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891
+Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang
+Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005
+(SR 631.0).
 5
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4541).
@@ -439,7 +441,8 @@ vom Präsidenten des Militärgerichts:
 2. der Urteilsspruch (Dispositiv),
 3.33 am Ende jedes Monats eine Zusammenstellung über die beim Gericht
 hängigen Geschäfte,
-4.34 jährlich auf einen vom Oberauditor festzulegenden Zeitpunkt der Bericht über die Tätigkeit des Gerichtes;
+4.34 jährlich auf einen vom Oberauditor festzulegenden Zeitpunkt der
+Bericht über die Tätigkeit des Gerichtes;
 
 b.
 
@@ -451,7 +454,7 @@ c.
 vom Auditor:
 1. die Anklageerhebung in wichtigen Fällen (z. B. Spionage, Tötungsdelikte) sowie in Verfahren gegen Offiziere und höhere Unteroffiziere,
 unter gleichzeitiger Zustellung einer Kopie der Anklageschrift,
-2. ...35;
+2. …35;
 
 d.36 vom Untersuchungsrichter:
 die Eröffnung und der Abschluss der vorläufigen Beweisaufnahmen und
@@ -578,20 +581,19 @@ Art. 29
 
 Ausschreibung
 
-1 Ausschreibungen im Schweizerischen Fahndungsregister39 können die Präsidenten
+1 Ausschreibungen im automatisierten Polizeifahndungssystem (RIPOL) können die
 
-der Militärappellationsgerichte und der Militärgerichte sowie die Untersuchungsrichter anordnen.
-2 Die zuständige Gerichtskanzlei führt den Verkehr mit dem Schweizerischen Fahn-
-
-dungsregister.40
+Präsidenten der Militärappellationsgerichte und der Militärgerichte sowie die Untersuchungsrichter anordnen.39
+2 Die zuständige Gerichtskanzlei führt den Verkehr mit dem RIPOL.40
 
 39
+
 40
 
-Ausdruck gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4541). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4541).
+Fassung gemäss Ziff. I 10 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+Fassung gemäss Ziff. I 10 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 
 9
 
@@ -607,9 +609,12 @@ Art. 30
 
 Widerruf der Ausschreibung
 
-1 Die Ausschreibung im Schweizerischen Fahndungsregister ist zu widerrufen, wenn
+1 Die
 
-die Gründe der Ausschreibung dahingefallen sind (Verhaftung, Einstellung des Verfahrens, Freispruch usw.).
+Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) ist zu
+widerrufen, wenn die Gründe der Ausschreibung dahingefallen sind (Verhaftung,
+Einstellung des Verfahrens, Freispruch usw.).42
+
 2 Der Widerruf einer Ausschreibung wird angeordnet:
 
 a.
@@ -627,7 +632,7 @@ vom Gerichtspräsidenten, bei dem die Sache hängig ist, im weiteren Verlauf
 des Strafverfahrens.
 
 3. Abschnitt: Freiheitsentzug
-Art. 3142
+Art. 3143
 
 Haftkontrolle
 
@@ -638,29 +643,26 @@ unverzüglich der Gerichtskanzlei.
 2 Wird die gesetzlich zulässige oder bewilligte Dauer des Freiheitsentzugs (Art. 55a
 und Art. 59 Abs. 2 MStP) überschritten, so meldet die Gerichtskanzlei dies unverzüglich dem Oberauditor.
 
-Art. 3243
+Art. 3244
 
 Erste Einvernahme bei Haft
 
 Der Justizoffizier, der die Ausschreibung zur Verhaftung angeordnet hat, sorgt dafür,
 dass er bei Verhaftung der ausgeschriebenen Person sofort erreichbar ist. Ist er nicht
 erreichbar, so nimmt der Untersuchungsrichter gemäss Pikettliste die erste Einvernahme vor.
-Art. 33
 
-Untersuchungs- und Sicherheitshaft
-
-1 Der Verhaftete untersteht den Gefängnisvorschriften.
-2 Die Gerichtskasse vergütet den Kantonen die gleiche Entschädigung wie für Straf-
-
-gefangene.
 41
 42
+
 43
+44
 
 10
 
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4541).
+Fassung gemäss Ziff. I 10 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4541).
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
@@ -669,6 +671,15 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 322.2
 
 MStV
+
+Art. 33
+
+Untersuchungs- und Sicherheitshaft
+
+1 Der Verhaftete untersteht den Gefängnisvorschriften.
+2 Die Gerichtskasse vergütet den Kantonen die gleiche Entschädigung wie für Straf-
+
+gefangene.
 
 4. Abschnitt: Durchsuchung
 Art. 34
@@ -681,7 +692,7 @@ chung Einspruch, so werden sie versiegelt und verwahrt (Art. 67 Abs. 3 MStP). De
 Untersuchungsrichter erstattet dem Präsidenten des Militärgerichts Bericht und stellt
 Antrag. Der Präsident holt die schriftliche Stellungnahme des Betroffenen ein. Er
 eröffnet seinen Entscheid dem Untersuchungsrichter und dem Betroffenen mit kurzer
-schriftlicher Begründung.44
+schriftlicher Begründung.45
 2 Hat über die Zulässigkeit der Durchsuchung das Gericht zu entscheiden, so ist der
 
 Betroffene mündlich zu Protokoll anzuhören oder ihm Gelegenheit zu schriftlicher
@@ -694,7 +705,7 @@ Besondere Untersuchungsmassnahmen
 
 Über besondere Massnahmen während der Untersuchung, insbesondere über das
 Aussetzen einer Belohnung für die Ermittlung oder Ergreifung des Täters, entscheidet der Oberauditor auf Antrag des Untersuchungsrichters.
-Art. 35a45
+Art. 35a46
 
 Pikettdienst
 
@@ -703,8 +714,8 @@ Pikettdienst
 Pikettdienst. Der Oberauditor kann Anordnungen treffen.
 2 Die Pikettliste ist namentlich folgenden Stellen zuzustellen:
 
-44
 45
+46
 
 a.
 
@@ -726,14 +737,6 @@ e.
 
 dem Generalsekretariat VBS;
 
-f.
-
-den Kommandos der Teilstreitkräfte;
-
-g.
-
-dem Stab des Chefs der Armee.
-
 Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3298).
 Eingefügt durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298). Fassung gemäss Ziff. I
@@ -745,7 +748,15 @@ der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4541).
 
 Militärstrafrechtspflege
 
-Art. 35b46
+f.
+
+den Kommandos der Teilstreitkräfte;
+
+g.
+
+dem Stab des Chefs der Armee.
+
+Art. 35b47
 
 Akten
 
@@ -782,8 +793,8 @@ Orientierung der Öffentlichkeit
 
 des Oberauditorats die Öffentlichkeit über ein laufendes Strafverfahren, wenn dies
 angesichts der objektiven Schwere des Falles oder eines Informationsbedürfnisses
-der Öffentlichkeit angezeigt ist.47
-1bis Der Oberauditor ist so rasch wie möglich zu informieren.48
+der Öffentlichkeit angezeigt ist.48
+1bis Der Oberauditor ist so rasch wie möglich zu informieren.49
 2 Die Orientierung darf weder den Untersuchungszweck gefährden noch dem Ergeb-
 
 nis der Hauptverhandlung vorgreifen.
@@ -799,9 +810,9 @@ Absatz 1 und Artikel 90 Absatz 1 MStP sind dem Betroffenen schriftlich oder mün
 oder des Rekurses nach den Artikeln 195ff. des Militärstrafprozesses aufmerksam zu
 machen.
 
-46
 47
 48
+49
 
 12
 
@@ -827,8 +838,8 @@ Untersuchungsbefehl, Zuständigkeit während des Dienstes
 zur Voruntersuchung persönlich zu erteilen. Ist er verhindert, so ist der Untersuchungsbefehl durch seinen Stellvertreter zu unterzeichnen. Die Unterschriftsberechtigung kann nicht auf andere Personen übertragen werden.
 2 Untersuchungsbefehle gegen Schul-, Lehrgangs- und Kurskommandanten erteilt
 
-der vorgesetzte höhere Stabsoffizier.49
-Art. 3950
+der vorgesetzte höhere Stabsoffizier.50
+Art. 3951
 
 Untersuchungsbefehl, Zuständigkeit ausserhalb des Dienstes
 
@@ -863,8 +874,8 @@ sachliche und örtliche Zuständigkeit seines Gerichts. Er hält das Ergebnis in
 Eröffnungsverfügung fest.
 2 Die Eröffnungsverfügung enthält ferner:
 
-49
 50
+51
 
 a.
 
@@ -890,14 +901,14 @@ Mitteilungspflicht
 
 Die Stelle, die eine vorläufige Beweisaufnahme angeordnet hat, orientiert die unmittelbar interessierten Personen über den Ausgang der Sache, wenn dem Verfahren
 keine weitere Folge gegeben wird.
-Art. 42a51
+Art. 42a52
 
 Rechte des Opfers
 
-Dem Opfer im Sinne von Artikel 2 OHG52 ist vor dem Abschluss der vorläufigen
+Dem Opfer im Sinne von Artikel 2 OHG53 ist vor dem Abschluss der vorläufigen
 Beweisaufnahme Gelegenheit zu geben, die gerichtliche Beurteilung zu verlangen.
 Verlangt das Opfer die gerichtliche Beurteilung, so beantragt der Untersuchungsrichter die Anordnung der Voruntersuchung. Wird sein Antrag abgelehnt, so unterbreitet er die Akten dem Oberauditor zum Entscheid (Art. 101 Abs. 2 MStP).
-Art. 4353
+Art. 4354
 
 Verteidigung in der vorläufigen Beweisaufnahme
 
@@ -917,7 +928,7 @@ Verteidigung in der Voruntersuchung
 1 Der Untersuchungsrichter übergibt dem Beschuldigten spätestens bei der Schluss-
 
 einvernahme die Liste der amtlichen Verteidiger des Gerichts und weist ihn darauf
-hin, dass ihm unter Vorbehalt wichtiger Gründe (Art. 127 Abs. 3 MStP) ein Wahlrecht zusteht. Die Übergabe der Liste ist im Protokoll festzuhalten.54
+hin, dass ihm unter Vorbehalt wichtiger Gründe (Art. 127 Abs. 3 MStP) ein Wahlrecht zusteht. Die Übergabe der Liste ist im Protokoll festzuhalten.55
 2 Wird der Beschuldigte voraussichtlich für länger als fünf Tage in Untersuchungs-
 
 haft versetzt, so ist ihm in der Regel ein amtlicher Verteidiger beizugeben, falls er
@@ -926,15 +937,17 @@ Art. 45
 
 Ausdehnung der Voruntersuchung
 
-1 Der Untersuchungsrichter dehnt die Voruntersuchung auf alle seit Erlass des Be-
+1 Der
 
-fehls zur Voruntersuchung neu bekanntgewordenen oder begangenen strafbaren
+Untersuchungsrichter dehnt die Voruntersuchung auf alle seit Erlass des
+Befehls zur Voruntersuchung neu bekanntgewordenen oder begangenen strafbaren
 Handlungen des Beschuldigten aus, wenn dieser dafür der Militärgerichtsbarkeit
 untersteht. Er dehnt die Voruntersuchung ferner auf Personen aus, die an der Straftat
-51
+
 52
 53
 54
+55
 
 14
 
@@ -950,7 +963,7 @@ Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
 
 MStV
 
-des Beschuldigten als Mittäter, Anstifter oder Gehilfen beteiligt waren und der Militärgerichtsbarkeit unterstehen.55
+des Beschuldigten als Mittäter, Anstifter oder Gehilfen beteiligt waren und der Militärgerichtsbarkeit unterstehen.56
 2 Die Ausdehnungsverfügung (Art. 111 MStP) hat die betroffene Person und den
 
 Sachverhalt genau zu bezeichnen.
@@ -977,7 +990,7 @@ unterstehende Widerhandlung einer andern Person festgestellt, so erstattet der U
 bei einer vorläufigen Beweisaufnahme oder einer Voruntersuchung festgestellt, dass kein der militärgerichtlichen Beurteilung unterliegender Sachverhalt
 gegeben ist, aber eine von Amtes wegen zu verfolgende strafbare Handlung vorliegt,
 die der zivilen Gerichtsbarkeit untersteht, so erstattet der Untersuchungsrichter der
-zuständigen zivilen Behörde Anzeige.56
+zuständigen zivilen Behörde Anzeige.57
 
 Art. 47
 
@@ -990,8 +1003,8 @@ setzt er dem Beschuldigten eine Frist zur Anmeldung von Entschädigungsansprüch
 
 begründen.
 
-55
 56
+57
 
 Fassung gemäss Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3298).
@@ -1004,7 +1017,7 @@ Eingefügt durch Ziff. I der V vom 29. Nov. 1993, in Kraft seit 1. Jan. 1994
 
 Militärstrafrechtspflege
 
-Art. 4857
+Art. 4858
 Art. 49
 
 Kosten
@@ -1012,7 +1025,7 @@ Kosten
 Sind dem Beschuldigten bei der Einstellung des Verfahrens Kosten auferlegt worden, so gilt Artikel 214 MStP sinngemäss. Das Oberauditorat veranlasst den Kostenbezug.
 
 2. Abschnitt: Hauptverhandlung
-Art. 5058
+Art. 5059
 
 Zustellung der Anklageschrift
 
@@ -1037,7 +1050,7 @@ Teilnahme an der Hauptverhandlung
 
 Art. 53
 
-Zeitmass der Freiheitsstrafe und der Arbeitsleistung59
+Zeitmass der Freiheitsstrafe und der Arbeitsleistung60
 
 1 Das Mass einer Freiheitsstrafe ist anzugeben:
 
@@ -1056,11 +1069,11 @@ in Jahren bei allen Strafen von einem Jahr oder mehreren ganzen Jahren.
 
 2 Die Dauer der Verpflichtung zu einer Arbeitsleistung im öffentlichen Interesse ist
 
-in Tagen anzugeben.60
-57
+in Tagen anzugeben.61
 58
 59
 60
+61
 
 16
 
@@ -1111,20 +1124,20 @@ Art. 57
 Überweisung von Akten
 
 Sollen Akten nach Abschluss des Militärstrafverfahrens einer Dienst- oder Kommandostelle oder einer Administrativbehörde zugestellt werden (z. B. zwecks disziplinarischer Bestrafung, sanitarischer Abklärung), so ist die entsprechende Verfügung im Dispositiv unmittelbar nach dem Urteilsspruch aufzuführen.
-Art. 5861
+Art. 5862
 
 Klassifizierte Informationen
 
 1 Enthalten Akten als GEHEIM oder VERTRAULICH klassifizierte Informationen,
 
 so sind das ganze Aktenheft und das Urteil GEHEIM bzw. VERTRAULICH zu klassifizieren. Ausnahmsweise können die klassifizierten Dokumente aus dem Hauptdossier entfernt und in einem besonderen Dossier angelegt werden. Die Akten des
-Hauptdossiers dürfen keine Hinweise auf den Inhalt klassifizierter Akten des besonderen Dossiers enthalten.62
+Hauptdossiers dürfen keine Hinweise auf den Inhalt klassifizierter Akten des besonderen Dossiers enthalten.63
 2 Über die Aufhebung der Klassifizierung entscheidet im Einverständnis mit dem
 
 Geheimnisherrn:
 
-61
 62
+63
 
 a.
 
@@ -1156,7 +1169,7 @@ Rechtskraftvermerk und Vollzugsbefehl
 
 Der Präsident verurkundet in den Akten und in der Urteilsausfertigung den Eintritt
 der Rechtskraft des Urteils und den Vollzugsbefehl.
-Art. 6063
+Art. 6064
 
 Zustellung des Urteilsdispositivs
 
@@ -1176,7 +1189,7 @@ unverzüglich nach Eintritt der Rechtskraft:
 1. dem Bundesamt für Justiz (Schweizerisches Strafregister),
 2. dem Vollzugskanton zum Vollzug von Bussen und Kosten.
 
-Art. 60a64
+Art. 60a65
 
 Zustellung von Urteilsausfertigungen
 
@@ -1185,14 +1198,15 @@ Zustellung von Urteilsausfertigungen
 
 stellt:
 
-63
 64
+65
 
 18
 
 a.
 
-dem Verteidiger (zwei Exemplare, wovon eines für die beurteilte Person; allenfalls ein zusätzliches Exemplar für deren gesetzliche Vertretung);
+dem Verteidiger (zwei Exemplare, wovon eines für die beurteilte Person;
+allenfalls ein zusätzliches Exemplar für deren gesetzliche Vertretung);
 
 b.
 
@@ -1243,7 +1257,7 @@ k.
 
 bei Delikten im Bereich der Feldpost: dem Feldpostdienst;
 
-l.65 in Fällen, bei denen eine der Militärversicherung unterstellte Person verletzt
+l.66 in Fällen, bei denen eine der Militärversicherung unterstellte Person verletzt
 oder getötet worden ist: der Militärversicherung;
 m. bei Unfällen oder Zwischenfällen im Flugdienst- oder Fallschirmsprungdienst: dem Chef Militärjustiz der Luftwaffe;
 n.
@@ -1257,7 +1271,7 @@ Urteilszustellung ein Bericht erstattet werden.
 4 Für die Zustellung von Urteilen, die geheim zu haltende Tatsachen enthalten, sind
 
 Artikel 154 Absatz 2 MStP und Artikel 58 dieser Verordnung zu beachten.
-Art. 6166
+Art. 6167
 
 Rückgabe von Gegenständen, Vermögenswerten und Gerichtsakten
 
@@ -1274,16 +1288,16 @@ Zustellung von Urteilen ins Ausland
 Ins Ausland zuzustellende Urteile sind dem Oberauditorat zu übermitteln, der für die
 Weiterleitung besorgt ist.
 
-3. Abschnitt:67...
+3. Abschnitt:68…
 Art. 63
 
 4. Abschnitt: Zivilrechtliche Ansprüche
-Art. 64 und 6568
+Art. 64 und 6569
 
-65
 66
 67
 68
+69
 
 Fassung gemäss Anhang Ziff. 4 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
@@ -1305,7 +1319,7 @@ Mitteilung
 
 Der Gerichtsschreiber des Gerichts, das den Entscheid gefällt hat, meldet das Einreichen oder den Rückzug eines Rechtsmittels (Appellation, Kassationsbeschwerde,
 Rekurs) ohne Verzug der Gegenpartei.
-Art. 6769
+Art. 6770
 
 Revision; Abklärungen
 
@@ -1315,7 +1329,7 @@ Oberauditor bestimmt.
 Viertes Kapitel: Vollzug von Strafen und Massnahmen
 Art. 68
 
-Vollzug70
+Vollzug71
 
 1 Als Vollzugskanton ist der Wohnsitzkanton zu bezeichnen, wenn der Verurteilte
 
@@ -1329,8 +1343,8 @@ nahme an einen andern als den Wohnsitzkanton (Art. 212 MStP) ist der Oberauditor
 zuständig.
 4 Vollzugsinstanz bei Verpflichtung zu einer Arbeitsleistung im öffentlichen Interes-
 
-se ist die Vollzugsstelle für den Zivildienst.71
-Art. 6972
+se ist die Vollzugsstelle für den Zivildienst.72
+Art. 6973
 
 Einzug von Kosten und Bussen
 
@@ -1338,10 +1352,10 @@ Die dem Beurteilten auferlegten Kosten und Bussen ziehen die Kantone ein. Die
 Erträge aus auferlegten Kosten sind dem Bund abzuliefern. Die Bussen verfallen
 dem einziehenden Kanton.
 
-69
 70
 71
 72
+73
 
 20
 
@@ -1382,7 +1396,7 @@ Art. 72
 Ausschreibung zum Vollzug des Urteils
 
 1 Die Ausschreibung zum Vollzug des Urteils ist Sache des Vollzugskantons.
-2 ...73
+2 …74
 
 Art. 73
 
@@ -1397,17 +1411,17 @@ Aufhebung des Urteils, so veranlasst der Untersuchungsrichter den Vollzugskanton
 zum Widerruf der Ausschreibung. Nimmt der Verurteilte das Urteil an, so widerruft
 der Vollzugskanton die Ausschreibung von sich aus.
 
-Art. 7474
+Art. 7475
 
 Überwachung des Vollzugs
 
 Erfolgt die Ausschreibung zum Vollzug eines Abwesenheitsurteils nicht innert dreier
 Monate seit der Verurteilung, so meldet die Gerichtskanzlei dies dem Oberauditor.
-Art. 7575
+Art. 7576
 
-73
 74
 75
+76
 
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298)
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
@@ -1423,7 +1437,7 @@ Militärstrafrechtspflege
 Dritter Titel: Militärstrafgesetz
 Erstes Kapitel: Allgemeine Bestimmungen
 1. Abschnitt: Eidgenössisches Grenzwachtkorps
-Art. 7676
+Art. 7677
 
 Untersuchungsbefehl
 
@@ -1439,12 +1453,12 @@ strafbarer Handlungen der Gerichtsbarkeit des örtlich zuständigen Militärgeri
 (Gerichtsstand des Ortes der Begehung).
 2 Es gelten die Artikel 221 und 222 MStG und Artikel 46 dieser Verordnung.
 
-2. Abschnitt: ...77
-Art. 78–8578
+2. Abschnitt: …78
+Art. 78–8579
 
 3. Abschnitt:
 Strafvollzug an Dienstverweigerern aus Gewissensgründen
-Art. 86–9079
+Art. 86–9080
 
 Zweites Kapitel: Verfahren bei Ehrverletzungen
 Art. 91
@@ -1455,14 +1469,11 @@ Besonderes Antragsrecht
 
 MStP), im Sinne der Artikel 145, 146 und 148 MStG einen Strafantrag zu stellen
 oder ihn zurückzuziehen, ist vom Antragsrecht des Verletzten unabhängig.
-2 Stellt die zuständige Stelle allein Strafantrag, so hat sie vor der Anordnung einer
 
-Voruntersuchung abzuklären, ob die Sache gütlich beigelegt oder disziplinarisch
-erledigt werden kann.
-76
 77
 78
 79
+80
 
 22
 
@@ -1478,6 +1489,10 @@ Aufgehoben durch Ziff. I der V vom 29. Nov. 1993 (AS 1993 3298)
 
 MStV
 
+2 Stellt die zuständige Stelle allein Strafantrag, so hat sie vor der Anordnung einer
+
+Voruntersuchung abzuklären, ob die Sache gütlich beigelegt oder disziplinarisch
+erledigt werden kann.
 3 Die Antragsfrist (Art. 148a MStG) gilt auch für die antragsberechtigte Stelle.
 
 Art. 92
@@ -1496,7 +1511,7 @@ suchung zu erteilen. Es ist dabei anzugeben, ob die den Befehl erteilende Stelle
 3 Der Untersuchungsrichter informiert den Verletzten bei der ersten Einvernahme
 
 über die Formvorschriften des Strafantrages und gibt ihm Gelegenheit, ihn allenfalls
-zu ergänzen oder zu präzisieren.80
+zu ergänzen oder zu präzisieren.81
 Art. 93
 
 Rückzug des Strafantrags
@@ -1509,19 +1524,20 @@ erfolgt die Einstellung des Verfahrens durch das Gericht.
 die Instanz ausgefertigt, die das Verfahren eingestellt hat.
 
 Drittes Kapitel: Disziplinarstrafordnung
-Art. 9481
+Art. 9482
 
 Delegationsverbot
 
 1 Kommandanten und Militärbehörden dürfen weder ihre Disziplinarstrafgewalt noch
 
 ihre Disziplinarstrafbefugnisse auf untergeordnete Stellen übertragen. Vorbehalten
-bleibt die Befugnis des Chefs VBS, seine Disziplinarstrafgewalt dem Chef der Armee und seinem Stellvertreter, den Direktunterstellten des Chefs der Armee und dem
-Führungsstab der Armee (Personelles) zu übertragen.
+bleibt die Befugnis des Chefs VBS, seine Disziplinarstrafgewalt dem Chef der
+Armee und seinem Stellvertreter, den Direktunterstellten des Chefs der Armee und
+dem Führungsstab der Armee (Personelles) zu übertragen.
 2 Die übertragene Disziplinarstrafgewalt darf nicht weiter übertragen werden.
 
-80
 81
+82
 
 Eingefügt durch Ziff. I der V vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3259).
@@ -1534,7 +1550,7 @@ Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 
 Militärstrafrechtspflege
 
-Art. 9582
+Art. 9583
 
 Disziplinarstrafgewalt
 
@@ -1578,7 +1594,7 @@ Art. 96
 Strafbefugnisse und Zuständigkeiten
 
 Die Strafbefugnisse und Zuständigkeiten bestimmt Anhang 2.
-Art. 9783
+Art. 9784
 
 Übertragung der Disziplinarstrafgewalt
 
@@ -1591,15 +1607,15 @@ jeden Fall in der Schweiz vollzogen werden.
 
 ziplinarstrafgewalt gegenüber Zivilpersonen zu:
 
-82
 83
 84
+85
 
 24
 
 a.
 
-bei Verstössen gegen das Bundesgesetz vom 23. Juni 195084 über den Schutz
+bei Verstössen gegen das Bundesgesetz vom 23. Juni 195085 über den Schutz
 militärischer Anlagen oder gegen sich darauf stützende Erlasse oder Massnahmen;
 
 b.
@@ -1642,7 +1658,7 @@ Arrestlokale
 Auf Waffenplätzen müssen genügend Arrestlokale vorhanden sein. An anderen
 Standorten hat die Truppe rechtzeitig dafür zu sorgen, dass geeignete Arrestlokale
 zur Verfügung stehen.
-Art. 99a85
+Art. 99a86
 Art. 100
 
 Disziplinargerichtsverfahren
@@ -1656,16 +1672,16 @@ dem Vollzugskanton zuzustellen.
 den Bezug.
 
 Viertes Kapitel: Gerichtsbarkeit
-Art. 10186
+Art. 10187
 
 Gerichtsbarkeit bei Strassenverkehrsdelikten
 
 Für Strassenverkehrsdelikte, begangen während Fahrten zwischen Wohnort und
 Arbeits- oder Einsatzort unterstehen die Berufs- und Zeitmilitärs sowie die Angehörigen des Grenzwachtkorps der Militärgerichtsbarkeit nur, wenn Verkehrsvorschriften im Zusammenhang mit einer anderen nach Militärstrafgesetz strafbaren Handlung verletzt werden. Dies gilt auch, wenn diese Personen ein Dienstfahrzeug
 benutzen oder die Uniform tragen.
-85
-
 86
+
+87
 
 Eingefügt durch Ziff. I der V vom 20. Nov. 1996 (AS 1996 3259). Aufgehoben durch
 Ziff. I der V vom 29. Okt. 2003, mit Wirkung seit 1. März 2004 (AS 2003 4541,
@@ -1679,17 +1695,17 @@ Eingefügt durch Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
 
 Militärstrafrechtspflege
 
-Art. 101a87
+Art. 101a88
 
 Ermächtigung zur Strafverfolgung
 
 1 Die Ermächtigung zur Durchführung des zivilen Verfahrens nach den Artikeln 219
 
-Absatz 2 und 222 Absatz 1 MStG erteilt das Oberauditorat.88
+Absatz 2 und 222 Absatz 1 MStG erteilt das Oberauditorat.89
 2 Die Befugnisse des Oberbefehlshabers der Armee bleiben vorbehalten.
 3 Die Ermächtigung nach Artikel 222 MStG muss nicht eingeholt werden, wenn
 
-durch ein zuständiges Organ das Bundesgesetz vom 24. Juni 197089 über Ordnungsbussen im Strassenverkehr oder ein kantonales Ordnungsbussenverfahren angewendet wird.
+durch ein zuständiges Organ das Bundesgesetz vom 24. Juni 197090 über Ordnungsbussen im Strassenverkehr oder ein kantonales Ordnungsbussenverfahren angewendet wird.
 
 Vierter Titel: Schlussbestimmungen
 Art. 102
@@ -1698,7 +1714,6 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-87
 88
 89
 90
@@ -1710,47 +1725,49 @@ Es werden aufgehoben:
 96
 97
 98
+99
 
 26
 
 1.
 
-Verordnung vom 27. Dezember 192790 betreffend die Aufsicht über die mit
+Verordnung vom 27. Dezember 192791 betreffend die Aufsicht über die mit
 bedingtem Strafvollzug verurteilten Dienstpflichtigen während des Dienstes;
 
 2.
 
-Bundesratsbeschluss vom 18. September 193391 über Ausführungsbestimmungen zu Artikel 3 Ziffer 3 des Militärstrafgesetzes;
+Bundesratsbeschluss vom 18. September 193392 über Ausführungsbestimmungen zu Artikel 3 Ziffer 3 des Militärstrafgesetzes;
 
 3.
 
-Bundesratsbeschluss vom 29. September 194792 über die Strafrechtspflege
+Bundesratsbeschluss vom 29. September 194793 über die Strafrechtspflege
 für das eidgenössische Grenzwachtkorps;
 
 4.
 
-Bundesratsbeschluss vom 15. Mai 195193 über Ausführungsbestimmungen
+Bundesratsbeschluss vom 15. Mai 195194 über Ausführungsbestimmungen
 zum Militärstrafgesetz und zur Militärstrafgerichtsordnung;
 
 5.
 
-Verordnung vom 29. Mai 195194 über das Rechnungswesen der Militärjustiz;
+Verordnung vom 29. Mai 195195 über das Rechnungswesen der Militärjustiz;
 
 6.
 
-Verordnung vom 29. Januar 195495 über die Militärstrafrechtspflege;
+Verordnung vom 29. Januar 195496 über die Militärstrafrechtspflege;
 
 7.
 
-Bundesratsbeschluss vom 14. Februar 196896 über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
+Bundesratsbeschluss vom 14. Februar 196897 über den Vollzug der Haftstrafe an Dienstverweigerern aus Gewissensgründen;
 
 8.
 
-Verordnung vom 15. Mai 196897 über den Vollzug der Disziplinarstrafordnung;
+Verordnung vom 15. Mai 196898 über den Vollzug der Disziplinarstrafordnung;
 
 9.
 
-Verordnung vom 24. Februar 197198 über den militärischen Vollzug der Gefängnisstrafe;
+Verordnung vom 24. Februar 197199 über den militärischen Vollzug der
+Gefängnisstrafe;
 
 Ursprünglich Art. 101.
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Jan. 2004
@@ -1770,11 +1787,11 @@ SR 741.03. Heute: Ordnungsbussengesetz.
 
 MStV
 
-10. Bundesratsbeschluss vom 3. November 197199 über die Divisions- und Territorialgerichte;
-11. Verfügung des Eidgenössischen Militärdepartements vom 4. August 1965100
+10. Bundesratsbeschluss vom 3. November 1971100 über die Divisions- und Territorialgerichte;
+11. Verfügung des Eidgenössischen Militärdepartements vom 4. August 1965101
 betreffend Übertragung der Disziplinarstrafgewalt gegenüber ins Ausland
 abkommandierten Instruktionsoffizieren;
-12. Verfügung des Eidgenössischen Militärdepartements vom 20. Januar 1966101
+12. Verfügung des Eidgenössischen Militärdepartements vom 20. Januar 1966102
 betreffend die Übertragung der Disziplinarstrafgewalt an den Generalstabschef.
 Art. 103
 
@@ -1782,21 +1799,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1980 in Kraft.
 
-Schlussbestimmung der Änderung vom 19. September 1988102
+Schlussbestimmung der Änderung vom 19. September 1988103
 1 Stellungspflichtige und Angehörige der Armee, die sich bei Inkrafttreten dieser
 Änderung im militärischen Vollzug der Gefängnisstrafe befinden, verbüssen ihre
 Strafe bis zum 31. Dezember 1988 weiterhin nach den bisherigen Bestimmungen.
-Reststrafen werden nach diesem Zeitpunkt nach den Bestimmungen des Strafgesetzbuches103 vollzogen.
+Reststrafen werden nach diesem Zeitpunkt nach den Bestimmungen des Strafgesetzbuches104 vollzogen.
 2 Hat der Richter den militärischen Vollzug der Gefängnisstrafe angeordnet und ist
 
 die Strafe vor Inkrafttreten dieser Änderung noch nicht angetreten worden, wird sie
 nach den Bestimmungen des Strafgesetzbuches vollzogen.
 
-99
 100
 101
 102
 103
+104
 
 [AS 1972 681]
 In der AS nicht veröffentlicht.
@@ -1810,7 +1827,7 @@ SR 311.0
 
 Militärstrafrechtspflege
 
-Anhang 1104
+Anhang 1105
 (Art. 14)
 
 Zuständigkeit der Militärgerichte
@@ -1867,7 +1884,7 @@ deutschsprachige Angehörige der Armee des LVb G/Rttg 5
 deutschsprachige Angehörige der Armee des LVb Fl 31
 deutschsprachige Angehörige der Armee des LVb Flab 33
 
-104
+105
 
 28
 
@@ -2018,7 +2035,7 @@ Bezirk Moësa
 
 MStV
 
-Anhang 2105
+Anhang 2106
 (Art. 96)
 
 Zuständigkeit und Strafbefugnisse im Disziplinarstrafrecht
@@ -2084,7 +2101,7 @@ das Kommando Grenadiere;
 m. Bataillons- und Abteilungskommandanten;
 n.
 
-105
+106
 
 Flugplatzkommandanten;
 
@@ -2117,10 +2134,10 @@ Fassung gemäss Ziff. II der V vom 29. Okt. 2003, in Kraft seit 1. März 2004
 
 Militärstrafrechtspflege
 
-Anhang 3106
+Anhang 3107
 (Art. 11)
 
-106
+107
 
 32
 
