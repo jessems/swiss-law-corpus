@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS)"
 short: "VWIS"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20070101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Massnahmen zur Wahrung der inneren Sicherheit
 (VWIS)
-vom 27. Juni 2001 (Stand am 19. September 2006)
+vom 27. Juni 2001 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2, 11 Absatz 1, 17 Absatz 1, 24a Absätze 7
@@ -754,13 +754,6 @@ geschah, ist die zuständige Behörde des Wohnsitzkantons der betroffenen Person
 umgehend zu informieren.
 3 Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Artikel 21b.
 
-Art. 21d
-
-Rayons
-
-1 Die Kantone melden dem DAP die Rayons auf ihrem Gebiet unter Beilage der
-
-entsprechenden Pläne. Der DAP bestimmt den Massstab.
 14
 15
 
@@ -773,6 +766,13 @@ Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
 
 Sicherheit der Eidgenossenschaft
 
+Art. 21d
+
+Rayons
+
+1 Die Kantone melden dem DAP die Rayons auf ihrem Gebiet unter Beilage der
+
+entsprechenden Pläne. Der DAP bestimmt den Massstab.
 2 Der DAP erstellt eine Übersicht aller Rayons und aktualisiert diese auf Grund der
 
 Meldungen der Kantone.
@@ -823,17 +823,10 @@ In- oder Ausland beteiligt war, und als gesichert erscheint, dass sie oder die
 Gruppierung beabsichtigt, an einen bestimmten Sportanlass im Ausland zu
 reisen.
 
-6 Zusätzlich zur Ausschreibung in RIPOL (Art. 351bis StGB17) wird die verfügte
+6 Zusätzlich zur Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL)
 
-Ausreisebeschränkung den Grenzbehörden sowie den zuständigen Zoll- und Polizeibehörden im Ausland mitgeteilt.
-Art. 21f18
-
-Meldeauflage
-
-1 Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von
-
-Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 24d
-Abs. 1 Bst. b des Gesetzes), ist namentlich anzunehmen, wenn:
+(Art. 349 StGB17) wird die verfügte Ausreisebeschränkung den Grenzbehörden
+sowie den zuständigen Zoll- und Polizeibehörden im Ausland mitgeteilt.18
 16
 17
 18
@@ -841,13 +834,22 @@ Abs. 1 Bst. b des Gesetzes), ist namentlich anzunehmen, wenn:
 12
 
 Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
-SR 311.0. Heute Art. 349.
-Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
+SR 311.0
+Fassung gemäss Ziff. I 1 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 
 Massnahmen zur Wahrung der inneren Sicherheit – V
 
+Art. 21f19
+
 120.2
 
+Meldeauflage
+
+1 Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von
+
+Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 24d
+Abs. 1 Bst. b des Gesetzes), ist namentlich anzunehmen, wenn:
 a.
 
 aufgrund von aktuellen Aussagen oder Handlungen der betreffenden Person
@@ -876,7 +878,7 @@ zes sind Veranstaltungen, die von den nationalen Sportverbänden oder den nation
 2 Schwerwiegende Gewalttätigkeiten im Sinne von Artikel 24e Absatz 1 Buchsta-
 
 be a des Gesetzes sind namentlich strafbare Handlungen nach den Artikeln 111–113,
-122, 123 Ziffer 2, 129, 144 Absatz 3, 221, 223 oder nach Artikel 224 StGB19.
+122, 123 Ziffer 2, 129, 144 Absatz 3, 221, 223 oder nach Artikel 224 StGB20.
 3 Die
 
 zuständige Behörde am Wohnort der betreffenden Person bezeichnet die
@@ -897,7 +899,9 @@ verfügende Behörde über die Durchführung des Gewahrsams. Bei Fernbleiben der
 betroffenen Person erfolgt die Benachrichtigung umgehend.
 
 19
+20
 
+Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
 SR 311.0
 
 13
@@ -906,7 +910,7 @@ SR 311.0
 
 Sicherheit der Eidgenossenschaft
 
-Abschnitt 5b:20
+Abschnitt 5b:21
 Das elektronische Informationssystem HOOGAN
 Art. 21h
 
@@ -964,7 +968,7 @@ zu unterrichten.
 
 toren von Sportveranstaltungen und deren Sicherheitsverantwortlichen im Bearbeitungsreglement.
 
-20
+21
 
 14
 
@@ -998,7 +1002,7 @@ Art. 21n
 
 Organisatorische Bestimmungen
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 21–24 der Verordnung vom 30. November 200121 über das Staatsschutz-Informations-System sinngemäss.
+Für die Gewährleistung der Datensicherheit gelten die Artikel 21–24 der Verordnung vom 30. November 200122 über das Staatsschutz-Informations-System sinngemäss.
 
 6. Abschnitt: Kontrolle
 Art. 22
@@ -1021,14 +1025,14 @@ bearbeitet werden. Es kann den DAP zur Erfüllung seiner Aufgabe beiziehen.
 
 Einsicht kann namentlich verweigert werden, wenn der Quellenschutz es erfordert.
 
-21
+22
 
 SR 120.3
 
 15
 
 120.2
-Art. 23a22
+Art. 23a23
 
 Sicherheit der Eidgenossenschaft
 
@@ -1048,7 +1052,7 @@ Rayons fest und teilt diese unter Beilage eines Plans dem DAP mit.
 Art. 24
 Diese Verordnung tritt am 1. August 2001 in Kraft.
 
-22
+23
 
 16
 
@@ -1058,7 +1062,7 @@ Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 Massnahmen zur Wahrung der inneren Sicherheit – V
 
 120.2
-Anhang 123
+Anhang 124
 (Art. 8 Abs. 2 Bst. c)
 
 Liste der Vorgänge und Feststellungen, welche eidgenössische
@@ -1083,35 +1087,35 @@ in der Schweiz,
 – Gesuche von Angehörigen ausländischer Staaten oder internationaler
 Organisationen um Akkreditierung oder Erteilung von Anwesenheitsrechten,
 – Gesuche, die nach Artikel 25 Absatz 2 Buchstabe a der Verordnung von
-14. Januar 199824 über Einreise und Anmeldung von Ausländerinnen
+14. Januar 199825 über Einreise und Anmeldung von Ausländerinnen
 und Ausländern dem DAP zur Stellungnahme zu unterbreiten sind;
 
 3.
 
 Eidgenössisches Departement des Innern
 Bundesamt für Gesundheit
-– Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199125
+– Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März 199126
 mit nationalem Gefährdungspotential;
 
 4.
 
-23
 24
 25
+
 26
 
 Eidgenössisches Justiz- und Polizeidepartement
 a. Bundesamt für Justiz
 – internationale Ausschreibungen, Verhaftungen und Auslieferungen
 von mutmasslichen Tätern mit sicherheitsrelevantem Bezug,
-b. Bundesamt für Migration:
-– Einbürgerungsgesuche zur Stellungnahme nach Artikel 14 Buchstabe d des Bürgerrechtsgesetzes vom 29. September 195226,
 
 Bereinigt gemäss Anhang Ziff. 1 der V vom 3. Nov. 2004 (AS 2004 4813) und Ziff. II der
 V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3711).
-SR 142.211
+[AS 1998 194 2613, 1999 467, 2000 187 Art. 22 Abs. 3 1293 1835, 2001 2325,
+2002 2045, 2004 1569 Ziff. II 2 2575 4813 Anhang Ziff. 3, 2006 923 Ziff. II 2.
+AS 2007 5337 Art. 39]. Siehe heute: die V vom 24. Okt. 2007 über das Einreise- und
+Visumverfahren (SR 142.204).
 SR 814.50
-SR 141.0
 
 17
 
@@ -1119,7 +1123,7 @@ SR 141.0
 
 Sicherheit der Eidgenossenschaft
 
-–
+b.
 
 c.
 
@@ -1130,25 +1134,28 @@ d.
 28
 29
 30
+31
 
 18
 
-Gesuche, die nach Artikel 25 Absatz 2 Buchstabe b der Verordnung vom 14. Januar 199827 über Einreise und Anmeldung von
+Bundesamt für Migration:
+– Einbürgerungsgesuche zur Stellungnahme nach Artikel 14 Buchstabe d des Bürgerrechtsgesetzes vom 29. September 195227,
+– Gesuche, die nach Artikel 25 Absatz 2 Buchstabe b der Verordnung vom 14. Januar 199828 über Einreise und Anmeldung von
 Ausländerinnen und Ausländern dem Bundesamt für Polizei zur
 Stellungnahme zu unterbreiten sind,
 – Berichte über Migration und Schlepperwesen,
 – Erkenntnisse über Entwicklungen, welche für die innere und äussere Sicherheit der Schweiz bedeutsam sein können,
 – Länder- und Lageberichte sowie Länderbeurteilungen, und
 – Asylgesuche zur Stellungnahme nach den Artikeln 53 und 73 des
-Asylgesetzes vom 26. Juni 199828; beschränkt auf vom DAP zu
+Asylgesetzes vom 26. Juni 199829; beschränkt auf vom DAP zu
 bezeichnende Herkunftsländer;
 Bundesanwaltschaft
-– Mitteilung von Urteilen und Einstellungsbeschlüssen über Strafsachen, deren Verfolgung und Beurteilung der Bundesgerichtsbarkeit unterstehen oder die ihr in Anwendung der Mitteilungsverordnung vom 1. Dezember 199929 mitgeteilt werden müssen, sofern
+– Mitteilung von Urteilen und Einstellungsbeschlüssen über Strafsachen, deren Verfolgung und Beurteilung der Bundesgerichtsbarkeit unterstehen oder die ihr in Anwendung der Mitteilungsverordnung vom 1. Dezember 199930 mitgeteilt werden müssen, sofern
 sie den Aufgabenbereich des Gesetzes betreffen,
 – Illegale Ein- und Ausfuhr sowie Transit von Gütern, die der
 Kriegsmaterial-, Atom- oder Güterkontrollgesetzgebung unterstellt
 sind;
-...
+…
 
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und
 Sport
@@ -1158,15 +1165,15 @@ innere und äussere Sicherheit der Schweiz bedeutsam sein können,
 – Erkenntnisse und Berichte über die Bedrohungslage,
 – getroffene Massnahmen im Bereiche der AC-Sicherheit,
 – Erkenntnisse, die im Rahmen des Vollzugs der Verordnung vom
-20. Januar 199930 über die Personensicherheitsprüfungen gewonnen werden und für die innere und äussere Sicherheit der Schweiz
+20. Januar 199931 über die Personensicherheitsprüfungen gewonnen werden und für die innere und äussere Sicherheit der Schweiz
 bedeutsam sein können,
 b. Strategischer Nachrichtendienst
 – die in gemeinsamen Weisungen des Departements und des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz
 und Sport festzulegenden Informationen,
-c. Nationale Alarmzentrale
-– Ereignisse mit möglichen Auswirkungen auf die innere und äussere Sicherheit der Schweiz;
 
-SR 142.211
+SR 141.0
+Siehe heute: die V vom 24. Okt. 2007 über das Einreise- und Visumverfahren
+(SR 142.204).
 SR 142.31
 [AS 2000 2, 2103 Anhang Ziff. II 1, 2001 3294 Ziff. II 2. AS 2004 4865].
 Heute: die V vom 10. Nov. 2004 (SR 312.3).
@@ -1174,9 +1181,12 @@ Heute: die V vom 10. Nov. 2004 (SR 312.3).
 
 Massnahmen zur Wahrung der inneren Sicherheit – V
 
-31
+c.
 
 120.2
+
+Nationale Alarmzentrale
+– Ereignisse mit möglichen Auswirkungen auf die innere und äussere Sicherheit der Schweiz;
 
 6.
 
@@ -1219,11 +1229,6 @@ b. Bundesamt für Energie
 – in- und ausländische Erkenntnisse und Analysen, welche für die
 innere und äussere Sicherheit der Schweiz bedeutsam sein können,
 – Erkenntnisse und Berichte über die Bedrohungslage,
-– Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März
-199131 im Bereich von Kernanlagen,
-– Massnahmen im Bereiche der nuklearen Sicherheit,
-
-SR 814.50
 
 19
 
@@ -1231,17 +1236,23 @@ SR 814.50
 
 Sicherheit der Eidgenossenschaft
 
+–
+
 c.
 
 9.
 
 32
 33
+34
 
 20
 
-Bundesamt für Umwelt32
-– Störfälle gemäss Störfallverordnung vom 27. Februar 199133 mit
+Widerhandlungen gegen das Strahlenschutzgesetz vom 22. März
+199132 im Bereich von Kernanlagen,
+– Massnahmen im Bereiche der nuklearen Sicherheit,
+Bundesamt für Umwelt33
+– Störfälle gemäss Störfallverordnung vom 27. Februar 199134 mit
 nationalem Gefährdungspotential;
 
 Kantonale Polizeibehörden
@@ -1255,6 +1266,7 @@ oder Personengruppen aus bestimmten Herkunftsländern,
 – Sicherstellungen von Material, das zu Propagandazwecken dienen kann
 und dessen Inhalt konkret und ernsthaft zur Gewalttätigkeit gegen Menschen oder Sachen aufruft.
 
+SR 814.50
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 SR 814.012
@@ -1263,14 +1275,14 @@ SR 814.012
 
 Massnahmen zur Wahrung der inneren Sicherheit – V
 
-Anhang 234
+Anhang 235
 (Art. 18 Abs. 1)
 
 Liste der Behörden und Amtsstellen, an welche Personendaten
 weitergegeben werden können
 Zu den entsprechenden Zwecken und unter den entsprechenden Bedingungen können Personendaten an folgende Behörden und Amtsstellen weitergegeben werden:
 
-34
+35
 
 1.
 
@@ -1319,11 +1331,11 @@ Strafsachen;
 
 das Bundesamt für Migration
 – zur Behandlung von Einbürgerungsgesuchen,
-– für Massnahmen gegenüber Ausländern, insbesondere zu deren Fernhaltung, und
-– zur Beurteilung von Asylgesuchen;
 
-Bereinigt durch Anhang Ziff. 1 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
+Bereinigt durch Anhang Ziff. 1 der V vom 3. Nov. 2004 (AS 2004 4813) und
+Ziff. I 1 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die
+polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 
 21
 
@@ -1331,7 +1343,13 @@ Bereinigt durch Anhang Ziff. 1 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 200
 
 Sicherheit der Eidgenossenschaft
 
-10. ...
+–
+–
+
+für Massnahmen gegenüber Ausländern, insbesondere zu deren Fernhaltung, und
+zur Beurteilung von Asylgesuchen;
+
+10. …
 11. die Organe für militärische Sicherheit
 – zur Beurteilung der militärischen Sicherheitslage,
 – zum Schutz militärischer Informationen und Objekte,
@@ -1342,7 +1360,7 @@ zudem zur präventiven Sicherung der Armee vor Spionage, Sabotage
 und anderen rechtswidrigen Handlungen, zur Beschaffung von Nachrichten sowie zum Schutz der Mitglieder des Bundesrates, des Bundeskanzlers und weiterer Personen;
 12. den Strategischen Nachrichtendienst des Eidgenössischen Departementes für
 Verteidigung, Bevölkerungsschutz und Sport im Zusammenhang mit sicherheitspolitisch bedeutsamen Informationen über das Ausland und ausländische Quellen;
-13. die Nationale Alarmzentrale im Hinblick auf Beschaffung, Analyse und Verbreitung von Informationen nach der Verordnung vom 3. Dezember 199035
+13. die Nationale Alarmzentrale im Hinblick auf Beschaffung, Analyse und Verbreitung von Informationen nach der Verordnung vom 3. Dezember 199036
 über die Nationale Alarmzentrale;
 14. die Abteilung Informations- und Objektsicherheit des Eidgenössischen
 Departementes für Verteidigung, Bevölkerungsschutz und Sport für die
@@ -1354,20 +1372,19 @@ eines gerichtspolizeilichen Ermittlungsverfahrens;
 – zur Durchführung grenzpolizeilicher und zolldienstlicher Kontrollen
 sowie Verwaltungsstrafverfahren;
 17. das Staatssekretariat für Wirtschaft (SECO)
-– zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 199636
-und des Güterkontrollgesetzes vom 13. Dezember 199637,
+– zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 199637
+und des Güterkontrollgesetzes vom 13. Dezember 199638,
 – zur Ergreifung von Massnahmen auf dem Gebiet des Aussenwirtschaftsrechts,
 – zur Vorbereitung oder Durchführung eines gerichtspolizeilichen Ermittlungsverfahrens;
-18. das Bundesamt für Berufsbildung und Technologie für die Erteilung von
-Sprengausweisen;
 
-35
 36
 37
+38
 
 22
 
-SR 732.34
+[1991 735, 1996 3027 Art. 18 Ziff. 1, 1999 4 Art. 28 Abs. 2. AS 2007 4953 Art. 8].
+Siehe heute: die V vom 17. Okt. 2007 (SR 520.18).
 SR 514.51
 SR 946.202
 
@@ -1375,6 +1392,8 @@ Massnahmen zur Wahrung der inneren Sicherheit – V
 
 120.2
 
+18. das Bundesamt für Berufsbildung und Technologie für die Erteilung von
+Sprengausweisen;
 19. die Bundesämter für Landwirtschaft und für Veterinärwesen im Zusammenhang mit dem Vollzug der Strahlenschutz- und der Umweltschutzgesetzgebung;
 20. das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation, beziehungsweise direkt das Bundesamt für Zivilluftfahrt, das
 Bundesamt für Kommunikation und die Schweizerischen Bundesbahnen für
@@ -1387,16 +1406,16 @@ sicherheitspolizeiliche Massnahmen;
 24. amtsinterne Stellen
 – zur Vorbereitung oder Durchführung gerichtspolizeilicher Verfahren,
 – zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 7. Oktober
-199438 über kriminalpolizeiliche Zentralstellen des Bundes,
+199439 über kriminalpolizeiliche Zentralstellen des Bundes,
 – im Rahmen einer internationalen Strafsache (INTERPOL),
 – für die Behandlung polizeilicher Rechtshilfeersuchen,
-– zur Aufnahme ins automatisierte Fahndungsregister RIPOL,
+– zur Aufnahme ins RIPOL,
 – für die Sicherheit von Magistraten und gefährdeten Personen des Bundes,
 – für die Wahrung völkerrechtlicher Schutzpflichten,
 – zum Schutz schweizerischer Vertretungen im Ausland,
 – zur Durchführung von Objekt-, Informations- und Wertschutzmassnahmen im In- und Ausland.
 
-38
+39
 
 SR 360
 
