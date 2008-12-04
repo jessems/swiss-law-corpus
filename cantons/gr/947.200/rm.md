@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "947.200"
 title: "Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen"
 lang: "rm"
-version: "2004-09-09"
-source: "https://www.lexfind.ch/tolv/39404/rm"
+version: "2008-12-05"
+source: "https://www.lexfind.ch/tolv/39409/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7717"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Territori facil
 Sco territori facil en il senn da l'artitgel 4 da la lescha 3 valan spezialmain:
 a)
 
-la stad, las sendas da viandar marcadas cun cotschen-alv-cotschen u sumegliants territoris ordaifer questas vias;
+4 la stad, las sendas da viandar marcadas cun alv-cotschen-alv u sumegliants territoris ordaifer questas sendas;
 
 b)
 
@@ -94,10 +94,10 @@ muntogna u ina scolaziun equivalenta per questas activitads;
 
 c)
 
-turas da muntogna d'enviern e las descensiuns cun urdains per sport da naiv ordaifer las pistas marcadas (cun
-excepziun da las rutas dadas libras tenor la litera f) basegnan ina scolaziun da guid da muntogna u ina scolaziun
-equivalenta per questas activitads;
+5 turas da muntogna d'enviern e las descensiuns cun urdains per sport da naiv ordaifer las pistas marcadas (cun
 
+excepziun da las rutas dadas libras tenor la litera f e dal territori en la vischinanza da pistas e da loipas tenor litera
+g) basegnan ina scolaziun da guid da muntogna u ina scolaziun equivalenta per questa activitad;
 d)
 
 raiver per la grippa, ir per sendas da raiver, raiver en cascadas da glatsch e sin glatsch taiss sco er raiver en curtins
@@ -118,8 +118,29 @@ cun ina scolaziun da lavinas u ina scolaziun equivalenta per questas activitads;
 
 g)
 
-instruir ed accumpagnar cun urdains per sport da naiv en il territori da pistas e da loipas segirà basegna ina
-scolaziun da guid da muntogna, da magister per sport da naiv u ina scolaziun equivalenta per questas activitads.
+6 instruir ed accumpagnar cun urdains per sport da naiv en il territori da pistas e da loipas segirà u en il territori en
+
+la vischinanza da pistas e da loipas basegna ina scolaziun da guid da muntogna, da magister per sport da naiv u
+ina scolaziun equivalenta per questa activitad. En il territori en la vischinanza da pistas e da loipas èsi permess a
+magistras ed a magisters per sport da naiv cun ina scolaziun equivalenta per questa activitad d'instruir e
+
+d'accumpagnar mo sut las suandantas premissas:
+–
+
+la distanza cun la pista respectivamain cun la loipa è maximalmain 60 meters;
+
+–
+
+tenor il bulletin da lavinas è il privel da lavinas pitschen (grad 1) u moderà (grad 2);
+
+–
+
+il territori ha la medema pendenza e topografia sco il territori da pista e da loipa, u sa chatta tranter duas
+pistas;
+
+–
+
+il territori è visibel davent dal territori da pista u da loipa è n'è betg serrà.
 
 2 Il departament fixescha il champ d'activitad per persunas:
 
@@ -163,7 +184,7 @@ Art.
 
 Permissiun
 
-1 Per regla vegn la permissiun tenor l'artitgel 6 da la lescha 4 pir dada, cur che las suandantas premissas èn ademplidas:
+1 Per regla vegn la permissiun tenor l'artitgel 6 da la lescha 7 pir dada, cur che las suandantas premissas èn ademplidas:
 
 a)
 
@@ -204,15 +225,15 @@ Art.
 
 Contribuziuns
 
-1 Il departament fixescha las contribuziuns tenor l'artitgel 9 da la lescha 5 en il rom dals credits permess, e quai sco
+1 Il departament fixescha las contribuziuns tenor l'artitgel 9 da la lescha 8 en il rom dals credits permess, e quai sco
 
 suonda:
 a)
 
 las instituziuns che realiseschan curs da scolaziun renconuschids en il chantun Grischun e che adempleschan las
 pretensiuns formuladas dal departament, survegnan ina contribuziun pauschala tut tenor il dumber da
-participantas e da participants e tut tenor la durada dals curs;
 
+participantas e da participants e tut tenor la durada dals curs;
 b)
 
 per projects che servan a promover la qualitad e l'innovaziun dal sport da muntogna e da naiv, pon vegnir pajadas
@@ -261,7 +282,7 @@ dal departament, la quala u il qual surpiglia il presidi;
 
 b)
 
-da la scolaziun da magistras e magisters da skis;
+9 da la scolaziun da magistras e da magisters per sport da naiv;
 
 c)
 
@@ -303,8 +324,8 @@ Art.
 
 Entrada en vigur
 
-Questas disposiziuns executivas entran en vigur 6 cun la publicaziun e remplazzan las disposiziuns executivas dals 27
-da november 2000 7 .
+Questas disposiziuns executivas entran en vigur 10 cun la publicaziun e remplazzan las disposiziuns executivas dals 27
+da november 2000 11 .
 annotaziun finala
 1
 
@@ -320,16 +341,32 @@ DG 947.100
 
 4
 
-DG 947.100
+versiun tenor CR dals 2 december 2008; entrada en vigur ils 5 da december 2008
 
 5
 
-DG 947.100
+versiun tenor CR dals 2 da december 2008; entrada en vigur ils 5 da december 2008
 
 6
 
-publicaziun en il FUC dals 9 da settember 2004
+versiun tenor CR dals 2 da december 2008; entrada en vigur ils 5 da december 2008
 
 7
+
+DG 947.100
+
+8
+
+DG 947.100
+
+9
+
+versiun tenor CR dals 2 da december 2008; entrada en vigur ils 5 da december 2008
+
+10
+
+publicaziun en il FUC dals 9 da settember 2004
+
+11
 
 CUL 2000, 4885

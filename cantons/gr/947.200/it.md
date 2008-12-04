@@ -3,14 +3,14 @@ jurisdiction: "GR"
 number: "947.200"
 title: "Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen"
 lang: "it"
-version: "2004-09-09"
-source: "https://www.lexfind.ch/tolv/39404/it"
+version: "2008-12-05"
+source: "https://www.lexfind.ch/tolv/39409/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7717"
 format: "pdf"
 ---
 
 947.200 Disposizioni esecutive della legge sulle guide di montagna e sullo sci
-emanate dal Governo il 7 settembre 2004
+emanata dal Governo il 7 settembre 2004
 visto l'art. 15 della legge sulle guide di montagna e sullo sci1
 Art.
 
@@ -67,7 +67,7 @@ Terreno non difficile
 Sono considerati terreno non difficile ai sensi dell'articolo 4 della legge 3 in particolare:
 a)
 
-sentieri escursionistici estivi marcati rosso-bianco-rosso o terreno paragonabile al di fuori di questi sentieri;
+4 sentieri escursionistici estivi marcati bianco-rosso-bianco o terreno paragonabile al di fuori di questi sentieri;
 
 b)
 
@@ -94,10 +94,10 @@ una formazione equivalente per questa attività;
 
 c)
 
-escursioni alpine invernali e discese con attrezzature per sport da neve fuori dalle piste marcate (ad eccezione dei
-percorsi aperti di cui alla lettera f) richiedono una formazione da guida di montagna o una formazione equivalente
-per questa attività;
+5 escursioni alpine invernali e discese con attrezzature per sport da neve fuori dalle piste marcate (ad eccezione dei
 
+percorsi aperti di cui alla lettera f e aree prossime alle piste di sci e di fondo di cui alla lettera g) richiedono una
+formazione da guida di montagna o una formazione equivalente per questa attività;
 d)
 
 arrampicata su roccia, lungo vie ferrate, su cascate di ghiaccio e su pareti ghiacciate verticali, nonché in parchi
@@ -118,9 +118,29 @@ valanghe o una formazione equivalente per questa attività;
 
 g)
 
-insegnamento e accompagnamento con attrezzature da sport sulla neve su piste marcate e piste di fondo
-richiedono una formazione da guida di montagna, una formazione da maestro di sport sulla neve o una
-formazione equivalente per questa attività.
+6 insegnamento e accompagnamento con attrezzature da sport sulla neve su piste marcate e piste di fondo o in
+
+aree prossime alle piste di sci e di fondo richiedono una formazione di guida di montagna, una formazione di
+maestro di sport sulla neve o una formazione equivalente per questa attività. Per maestri di sport sulla neve e
+persone con una formazione equivalente per questa attività l'insegnamento e l'accompagnamento in aree
+
+prossime alle piste di sci e di fondo sono autorizzati soltanto alle seguenti condizioni:
+–
+
+la distanza dalla pista di sci, rispettivamente di fondo è di 60 metri al massimo;
+
+–
+
+il pericolo di valanghe secondo il bollettino delle valanghe è debole (grado 1) o moderato (grado 2);
+
+–
+
+il terreno presenta la medesima pendenza e topografia delle piste di sci o di fondo, oppure si trova tra due
+piste;
+
+–
+
+il terreno è visibile dalle piste di sci o di fondo e non è sbarrato.
 
 2 Il Dipartimento fissa l'ambito di attività per persone
 
@@ -163,7 +183,7 @@ Art.
 
 Autorizzazione
 
-1 Generalmente l'autorizzazione ai sensi dell'articolo 6 della legge 4 viene rilasciata solo allorché sono soddisfatte le
+1 Generalmente l'autorizzazione ai sensi dell'articolo 6 della legge 7 viene rilasciata solo allorché sono soddisfatte le
 
 seguenti condizioni:
 a)
@@ -208,13 +228,13 @@ Art.
 
 Sussidi
 
-1 Il Dipartimento fissa, nel limite dei crediti autorizzati, i sussidi ai sensi dell'articolo 9 della legge5 come segue:
+1 Il Dipartimento fissa, nel limite dei crediti autorizzati, i sussidi ai sensi dell'articolo 9 della legge8 come segue:
 
 a)
 
 le istituzioni che offrono corsi di formazione riconosciuti nel Cantone dei Grigioni e soddisfano i requisiti formulati
-dal Dipartimento, ricevono un sussidio forfettario a seconda del numero dei partecipanti e della durata dei corsi;
 
+dal Dipartimento, ricevono un sussidio forfettario a seconda del numero dei partecipanti e della durata dei corsi;
 b)
 
 per progetti finalizzati alla promozione della qualità e dell'innovazione nell'alpinismo e negli sport sulla neve
@@ -263,7 +283,7 @@ del Dipartimento che presiede la Commissione;
 
 b)
 
-della formazione dei maestri di sci;
+9 dei formatori di maestri di sport sulla neve;
 
 c)
 
@@ -303,8 +323,8 @@ Art.
 
 Entrata in vigore
 
-Le presenti disposizioni esecutive entrano in vigore con la pubblicazione 6 e sostituiscono le disposizioni esecutive del 27
-novembre 2000 7 .
+Le presenti disposizioni esecutive entrano in vigore con la pubblicazione 10 e sostituiscono le disposizioni esecutive del
+27 novembre 2000 11 .
 Note finali
 1
 
@@ -320,16 +340,32 @@ CSC 947.100
 
 4
 
-CSC 947.100
+Testo giusta DG del 2 dicembre 2008; entrato in vigore il 5 dicembre 2008
 
 5
 
-CSC 947.100
+Testo giusta DG del 2 dicembre 2008; entrato in vigore il 5 dicembre 2008
 
 6
 
-Pubblicazione nel FUC del 9 set. 2004
+Testo giusta DG del 2 dicembre 2008; entrato in vigore il 5 dicembre 2008
 
 7
+
+CSC 947.100
+
+8
+
+CSC 947.100
+
+9
+
+Testo giusta DG del 2 dicembre 2008; entrato in vigore il 5 dicembre 2008
+
+10
+
+Pubblicazione nel FUC del 9 set. 2004
+
+11
 
 AGS 2000, 4885
