@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordonnance du 30 juin 2004 sur le système d'information du service civil"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20080101-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le système d’information du service civil
 
 824.095
 
-du 30 juin 2004 (Etat le 1er janvier 2008)
+du 30 juin 2004 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 80, al. 4, et 80a, al. 4, de la loi fédérale du 6 octobre 1995 sur le service
@@ -293,15 +293,15 @@ k.
 à la justice pénale, en vue de l’appréciation des cas d’espèce en matière
 d’infraction à la LSC;
 
-l.
+l.6
 
 à l’Office fédéral de la police (fedpol), en vue de l’inscription de recherches
-d’adresses dans le système de recherches RIPOL concernant des personnes
-astreintes au service civil ou au travail dont le domicile est inconnu et en vue
-de l’annulation du signalement lorsque l’adresse est communiquée;
+d’adresses dans le RIPOL concernant des personnes astreintes au service civil ou au travail dont le domicile est inconnu et en vue de l’annulation du signalement lorsque l’adresse est communiquée;
 
 m. au Département fédéral des finances, à La Poste Suisse, aux CFF et au
 Conseil des EPF, en vue du traitement des cas de responsabilité civile;
+
+6
 
 4
 
@@ -329,13 +329,16 @@ procédure d’admission, dans la mesure où ils n’ont pas d’accès direct a
 r.
 
 aux offices de protection civile des communes de domicile, en vue de la synchronisation de l’envoi des convocations de personnes astreintes au travail et
-en vue de l’incorporation des personnes qui ont été libérées de l’astreinte au
-travail;
+Nouvelle teneur selon le ch. I 19 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 
 Système d'information du service civil
 
 824.095
 
+en vue de l’incorporation des personnes qui ont été libérées de l’astreinte au
+travail;
 s.
 
 aux autorités cantonales chargées de la taxe d’exemption, en vue de la fixation et du remboursement de cette taxe;
@@ -347,8 +350,7 @@ aux personnes astreintes au service civil ou au travail;
 
 u.
 
-aux offices des poursuites et faillites, en vue de la constatation des féries
-judiciaires et de l’insaisissabilité des biens;
+aux offices des poursuites et faillites, en vue de la constatation des féries judiciaires et de l’insaisissabilité des biens;
 
 v.
 
@@ -365,11 +367,11 @@ x.
 
 aux employeurs des personnes en service, en vue de constater l’impossibilité
 de résilier le contrat de travail pendant les délais d’attente prévus à
-l’art. 336c, al. 1, let. a, du code des obligations6;
+l’art. 336c, al. 1, let. a, du code des obligations7;
 
 y.
 
-...7
+...8.
 
 Art. 8
 
@@ -382,8 +384,7 @@ l’assurance militaire, en vue du traitement des cas d’assurance;
 
 b.
 
-les chargés d’exécution dans les limites des contrats prévus dans l’ordonnance du 22 mai 1996 sur la délégation de tâches d’exécution du service
-civil à des tiers8;
+les chargés d’exécution dans les limites des contrats prévus dans l’ordonnance du 22 mai 1996 sur la délégation de tâches d’exécution du service civil à des tiers9;
 
 c.
 
@@ -394,7 +395,7 @@ d.
 
 les membres de la commission d’admission, en vue de l’accomplissement
 des tâches qui leur sont déléguées en vertu de l’ordonnance du 5 décembre
-2003 sur les commissions du service civil9.
+2003 sur les commissions du service civil10.
 
 Art. 9
 
@@ -404,11 +405,11 @@ L’organe d’exécution ne communique aux autres organes que les données dont
 ont absolument besoin pour accomplir leurs tâches légales; il ne communique ces
 données qu’au cas par cas et sur présentation d’une demande.
 
-6
 7
-
 8
+
 9
+10
 
 RS 220
 Abrogée par le ch. II 9 de l’O du 12 sept. 2007 concernant l’abrogation et l’adaptation
@@ -420,6 +421,7 @@ RS 824.013
 5
 
 824.095
+
 Art. 10
 
 Travail d'intérêt général
@@ -471,9 +473,9 @@ Sécurité des données
 
 1 La sécurité des données est régie par les art. 8 à 12 de l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection des données10, par les art. 8 et 9 de
+1993 relative à la loi fédérale sur la protection des données11, par les art. 8 et 9 de
 l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans
-l’administration fédérale (OIAF)11 et par les recommandations de l’Unité de stratégie informatique de la Confédération.
+l’administration fédérale (OIAF)12 et par les recommandations de l’Unité de stratégie informatique de la Confédération.
 2 Les autorités, les personnes et les institutions privées autorisées prennent les mesu-
 
 res organisationnelles et techniques requises par les dispositions du droit de la protection des données, afin que leurs données personnelles soient protégées contre
@@ -482,9 +484,8 @@ toute perte, tout traitement ou communication non autorisés et tout vol.
 
 comporte la réglementation requise sur les mesures d’organisation et de sécurité,
 ainsi que les dispositions nécessaires sur le contrôle du traitement des données.
-
-10
 11
+12
 
 6
 
@@ -505,8 +506,8 @@ Droit à l’information et à la rectification des données
 
 Les intéressés peuvent faire valoir leurs droits auprès de l’organe d’exécution, en
 particulier celui d’obtenir des renseignements, de faire rectifier des données et de les
-faire effacer en vertu des art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)12, et de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative13.
+faire effacer en vertu des art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)13, et de la loi fédérale du 20 décembre 1968 sur la procédure
+administrative14.
 
 Section 4
 
@@ -536,14 +537,13 @@ suit le dernier cours d’introduction ou de formation;
 
 d.
 
-les données relatives aux membres des commissions d’admission et de
-reconnaissance, à compter du jour où leur mandat prend fin.
+les données relatives aux membres des commissions d’admission et de reconnaissance, à compter du jour où leur mandat prend fin.
 
 2A
 
 l’échéance de la durée de conservation, l’organe d’exécution transmet aux
 Archives fédérales, rend anonymes ou détruit toutes les données conformément à
-l’art. 21 LPD14.
+l’art. 21 LPD15.
 
 3 Les données transmises aux Archives fédérales sont détruites dans le système
 
@@ -555,9 +555,9 @@ Statistiques
 L’organe d’exécution communique à l’Office fédéral de la statistique les données
 dont il a besoin pour accomplir ses tâches.
 
-12
 13
 14
+15
 
 RS 235.1
 RS 172.021
@@ -591,11 +591,11 @@ Section 6
 Dispositions finales
 
 Art. 17
-1 L’ordonnance du 14 août 199615 sur le système d’information du service civil est
+1 L’ordonnance du 14 août 199616 sur le système d’information du service civil est
 abrogée.
 2 La présente ordonnance entre en vigueur le 1er septembre 2004.
 
-15
+16
 
 8
 
@@ -603,7 +603,7 @@ abrogée.
 
 9
 
-16
+17
 
 1 = Collaborateurs/collaboratrices des admissions
 2 = Collaborateurs/collaboratrices des affectations
@@ -624,7 +624,7 @@ abrogée.
 15 = Autorité cantonale chargée de la taxe d’exemption/
 Administration fédérale des contributions
 
-Annexe16
+Annexe17
 (art. 6, al. 2)
 
 824.095
@@ -1926,6 +1926,14 @@ B
 B
 B
 B
+B
+B
+
+53 Questionnaire
+
+54 Assujettissement à la contribution
+
+55 Décision de reconnaissance
 
 56 Données pour la demande d’aide financière
 
@@ -1960,15 +1968,6 @@ B
 5.1 Procédure de recours en matière d’admission
 
 5. Procédure de recours
-
-B
-B
-
-55 Décision de reconnaissance
-
-53 Questionnaire
-
-54 Assujetissement à la contribution
 
 B
 B
