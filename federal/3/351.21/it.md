@@ -4,8 +4,8 @@ sr: "351.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318"
 title: "Ordinanza del 1<sup>o</sup> dicembre 1986 sull'Ufficio centrale nazionale Interpol Berna (Ordinanza Interpol)"
 lang: "it"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20050401-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ sull’Ufficio centrale nazionale Interpol Berna
 
 351.21
 
-del 1° dicembre 1986 (Stato 22 marzo 2005)
+del 1° dicembre 1986 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero
-visti gli articoli 351ter, 351quater, 351quinquies e 351sexies del Codice penale2 (CP),3
+visti gli articoli 350–353 del Codice penale (CP)2,3
 ordina:
 
 Sezione 1: Organizzazione e compiti
@@ -26,10 +26,10 @@ Art. 1
 
 Organizzazione
 
-1 L’Ufficio federale di polizia4 funge da Ufficio centrale nazionale (UCN) a tenore
+1 L’Ufficio federale di polizia (fedpol) funge da Ufficio centrale nazionale (UCN) a
 
-dell’articolo 32 dello Statuto dell’Organizzazione internazionale di polizia criminale
-(allegato 1) e cura, in tal ambito, il collegamento con:
+tenore dell’articolo 32 dello Statuto dell’Organizzazione internazionale di polizia
+criminale (allegato 1) e cura, in tal ambito, il collegamento con:4
 a.
 
 le diverse autorità del Paese;
@@ -42,7 +42,7 @@ c.
 
 il Segretariato generale dell’Organizzazione.
 
-2 ...5
+2 …5
 
 Art. 2
 
@@ -56,22 +56,19 @@ coadiuva alla prevenzione e alla repressione di reati curando lo scambio di
 informazioni di polizia giudiziaria tra le UCN degli altri Stati e il Segretariato generale dell’Interpol6 da un lato e le autorità inquirenti svizzere
 dall’altro;
 
-b.
-
-coordina lo scambio di informazioni e di dati segnaletici (segnatamente le
-impronte digitali, i profili del DNA e le fotografie) tra le UCN degli altri Sta-
-
-RO 1986 2318
+RU 1986 2318
 1
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 2
 RS 311.0
 3
-Introdotto dall’art. 36 n. 7 dell’O del 14 giu. 1993 relativa alla legge federale sulla protezione dei dati (RS 235.11).
+Introdotto dall’art. 36 n. 7 dell’O del 14 giu. 1993 relativa alla legge federale sulla
+protezione dei dati (RS 235.11). Nuovo testo giusta il n. I 11 dell’O del 15 ott. 2008 sugli
+adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore
+dal 5 dic. 2008 (RU 2008 4943).
 4
-Nuovo termine giusta il n. 5 dell’all. dell’O del 19 ago. 1992 sull’incorporazione
-dell’Ufficio centrale di polizia nell’Ufficio federale di polizia [RU 1992 1618]. Di detta
-modificazione è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I 11 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 5
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2001 3316).
 6
@@ -84,8 +81,12 @@ stato tenuto conto in tutto il presente testo.
 
 Assistenza giudiziaria
 
-ti e il Segretariato generale dell’Interpol da una parte e le autorità inquirenti
+b.
+
+coordina lo scambio di informazioni e di dati segnaletici (segnatamente le
+impronte digitali, i profili del DNA e le fotografie) tra le UCN degli altri Stati e il Segretariato generale dell’Interpol da una parte e le autorità inquirenti
 svizzere dall’altra;
+
 c.
 
 assicura la diffusione delle informazioni su persone e beni ricercati a livello
@@ -94,9 +95,8 @@ nazionale e internazionale nonché sui titolari di documenti d’identità;
 d.
 
 assicura un servizio di permanenza su 24 ore per ricevere tutte le domande
-Interpol e trasmetterle ai servizi competenti dell’Ufficio federale di polizia
-da una parte e per trattare e coordinare gli affari urgenti di polizia giudiziaria
-dall’altra;
+Interpol e trasmetterle ai servizi competenti del fedpol7 da una parte e per
+trattare e coordinare gli affari urgenti di polizia giudiziaria dall’altra;
 
 e.
 
@@ -111,19 +111,17 @@ esecuzione a livello nazionale;
 g.
 
 delega uno o più funzionari di collegamento presso il Segretariato generale
-dell’Interpol.7
+dell’Interpol.8
 
 2 Salvo disposizioni contrarie della presente ordinanza, allo scambio di informazioni
 
 di polizia tra l’UCN da un lato e il Segretariato generale dell’Interpol e le UCN degli
 altri Stati dall’altro si applica il Regolamento del 1° ottobre 2003 relativo al trattamento delle informazioni per la cooperazione internazionale di polizia (allegato 2
-della presente ordinanza).8
-Nella sua attività l’UCN è responsabile dell’osservanza del diritto nazionale e
-adotta, se necessario, i relativi provvedimenti.9
+della presente ordinanza).9
+3 Nella sua attività l’UCN è responsabile dell’osservanza del diritto nazionale e
 
-3
-
-Art. 2a10
+adotta, se necessario, i relativi provvedimenti.10
+Art. 2a11
 
 Scambio di informazioni tramite il sistema d’informazione di polizia
 dell’Interpol
@@ -137,30 +135,37 @@ polizia dell’Interpol e all’uopo può anche scaricare dati dalla banca dati 
 una procedura di richiamo. I dati personali degni di particolare protezione e i profili
 della personalità possono essere resi accessibili soltanto se vi è una base legale
 sufficiente.
-3 L’UCN può registrare direttamente dati concernenti gli oggetti e le persone in una
 
-banca dati autonoma del Segretariato generale dell’Interpol. I dati personali degni di
-particolare protezione e i profili della personalità possono essere registrati soltanto se
-vi è una base legale sufficiente.
 7
+
 8
 9
-
 10
+
+11
 
 2
 
+Nuova espr. giusta il n. I 11 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Di detta modifica é stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3316).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
-Abrogato dal n. 5 dell’all. dell’O del 19 ago. 1992 sull’incorporazione dell’Ufficio centrale di polizia nell’Ufficio federale di polizia [RU 1992 1618]. Nuovo testo giusta il n. I
-dell’O dell’11 mar. 2005 (RU 2005 1351).
+Abrogato dal n. 5 dell’all. dell’O del 19 ago. 1992 sull’incorporazione dell’Ufficio
+centrale di polizia nell’Ufficio federale di polizia [RU 1992 1618]. Nuovo testo giusta il
+n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 
 Ordinanza Interpol
 
 351.21
 
+3 L’UCN può registrare direttamente dati concernenti gli oggetti e le persone in una
+
+banca dati autonoma del Segretariato generale dell’Interpol. I dati personali degni di
+particolare protezione e i profili della personalità possono essere registrati soltanto se
+vi è una base legale sufficiente.
 4 L’UCN può accordare alle autorità inquirenti della Confederazione e dei Cantoni
 l’accesso al sistema d’informazione di polizia dell’Interpol. I particolari sono disciplinati in un regolamento d’uso.
 
@@ -181,24 +186,29 @@ Scambio d’informazioni con le autorità inquirenti dei Cantoni
 1 L’autorità inquirente cantonale che, per la prevenzione o il perseguimento di reati o
 
 per l’esecuzione di pene o misure, abbisogni d’organizzazioni da un’autorità penale
-estera può chiedere all’UCN di trasmettere la sua domanda all’Ufficio centrale nazionale di altri Paesi o al Segretariato generale dell’Interpol.
+estera può chiedere all’UCN di trasmettere la sua domanda all’Ufficio centrale
+nazionale di altri Paesi o al Segretariato generale dell’Interpol.
 2 Rimane salva la facoltà delle autorità cantonali di polizia di corrispondere diretta-
 
-mente con le autorità estere di polizia nei limiti dell’articolo 35 capoverso 2 dell’ordinanza del 24 febbraio 198211 sull’assistenza internazionale in materia penale.
+mente con le autorità estere di polizia nei limiti dell’articolo 35 capoverso 2 dell’ordinanza del 24 febbraio 198212 sull’assistenza internazionale in materia penale.
 Art. 5
 
 Collaborazione con le autorità federali
 
-Per procedimenti penali giusta la legge federale sulla procedura penale12 nonché per
-la prevenzione di reati sottoposti alla giurisdizione federale, il Ministero pubblico
-della Confederazione può chiedere informazioni ad altri Paesi per il tramite
-dell’UCN.
+Per procedimenti penali giusta la legge federale del 15 giugno 193413 sulla procedura
+penale nonché per la prevenzione di reati sottoposti alla giurisdizione federale, il
+Ministero pubblico della Confederazione può chiedere informazioni ad altri Paesi per
+il tramite dell’UCN.
 Art. 6
 
 Collaborazione con i privati
 
 L’UCN può, per la prevenzione e il chiarimento di reati, ragguagliare persone fisiche
 e giuridiche e chieder loro informazioni se:
+
+12
+13
+
 a.
 
 si tratta di parare a un pericolo imminente;
@@ -208,22 +218,8 @@ b.
 la comunicazione è nell’interesse delle persone in causa e queste vi hanno
 acconsentito o, secondo le circostanze, il loro consenso può essere presunto.
 
-Art. 7
-
-Sistema informatizzato di gestione e indice informatizzato
-delle persone e dei fascicoli dell’Ufficio federale di polizia (IPAS)
-
-L’UCN è collegato al sistema informatizzato di gestione e indice informatizzato
-delle persone e dei fascicoli dell’Ufficio federale di polizia (IPAS), in cui sono registrati gli scambi d’informazione relativi alle pratiche trattate nell’ambito
-dell’Interpol.13
-11
-12
-13
-
 RS 351.11
 RS 312.0
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3316).
 
 3
 
@@ -231,29 +227,34 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 200
 
 Assistenza giudiziaria
 
-Art. 8
+Art. 714
 
-Casellario giudiziale informatizzato14
+Sistema informatizzato di gestione e indice informatizzato
+delle persone e dei fascicoli (IPAS)
 
-1 I servizi dell’UCN incaricati della corrispondenza Interpol sono allacciati al casel-
+L’UCN è collegato al sistema d’informazione IPAS di fedpol, in cui sono registrati
+gli scambi d'informazione relativi alle pratiche trattate nell'ambito dell'Interpol.
+Art. 815
 
-lario giudiziale informatizzato dell’Ufficio federale di giustizia.15
-2 ...16
-3 L’UCN
+Sistema d’informazione VOSTRA sul casellario giudiziale
 
-dà informazioni tratte dal casellario giudiziale nei limiti delle norme
-concernenti il casellario giudiziale e l’assistenza giudiziaria internazionale in materia
-penale.
+1 I servizi dell’UCN incaricati della corrispondenza Interpol sono allacciati al siste-
+
+ma d’informazione VOSTRA sul casellario giudiziale dell’Ufficio federale di giustizia.
+2 L’UCN dà informazioni tratte dal sistema d’informazione sul casellario giudiziale
+
+nei limiti delle norme concernenti il casellario giudiziale e l’assistenza giudiziaria
+internazionale in materia penale.
 Art. 9
 
 Sistema d’informazione sui veicoli a motore (MOFIS)
 
 1 L’UCN è allacciato al sistema informatico «Sistema d’informazione sui veicoli a
 
-motore» (MOFIS) del gruppo Logistica dello Stato maggiore del Dipartimento federale della difesa, della protezione e dello sport, per la ricerca internazionale dei veicoli a motore rubati.17
+motore» (MOFIS) del gruppo Logistica dello Stato maggiore del Dipartimento federale della difesa, della protezione e dello sport, per la ricerca internazionale dei veicoli a motore rubati.16
 2 Per procedere a confronti con gli avvisi di ricerca, l’UCN può chiedere a MOFIS i
-dati seguenti:
 
+dati seguenti:
 a.
 
 marca, numero di telaio e pertinente contrassegno;
@@ -271,7 +272,7 @@ ultimo detentore noto, con cognome, nomi, data di nascita e indirizzo.
 comunica alle autorità penali estere che hanno annunciato la ricerca.
 
 Sezione 2: Trattamento delle informazioni di polizia
-Art. 1018
+Art. 1017
 
 Modalità dello scambio di informazioni
 
@@ -282,25 +283,17 @@ dell’articolo 1 lettera b del Regolamento del 1° ottobre 2003 relativo al tra
 delle informazioni per la cooperazione internazionale di polizia (allegato 2 della
 presente ordinanza).
 
-2 Il destinatario delle informazioni può trattare le stesse soltanto ai fini per i quali gli
-
-sono state comunicate. A ogni comunicazione di dati, egli deve essere avvertito in
-merito a questa restrizione del trattamento e al fatto che l’UCN si riserva il diritto di
-esigere informazioni sul trattamento di questi dati.
-
 14
 15
 16
 17
-18
 
 4
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3316).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3316).
-Abrogato dal n. I dell’O del 2 dic. 1996 (RU 1996 3097).
+Nuovo testo giusta il n. I 11 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Nuovo testo giusta il n. I 11 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3316).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
@@ -309,6 +302,11 @@ Ordinanza Interpol
 
 351.21
 
+2 Il destinatario delle informazioni può trattare le stesse soltanto ai fini per i quali gli
+
+sono state comunicate. A ogni comunicazione di dati, egli deve essere avvertito in
+merito a questa restrizione del trattamento e al fatto che l’UCN si riserva il diritto di
+esigere informazioni sul trattamento di questi dati.
 3 Inoltre, a ogni comunicazione di dati o per determinate categorie di dati, l’UCN
 
 informa preventivamente il Segretariato generale dell’Interpol e le UCN degli altri
@@ -331,7 +329,7 @@ nazionale. È competente il capo dell’UCN.
 
 rifugiati, le persone bisognose di protezione o le persone ammesse provvisoriamente
 soltanto previa consultazione dell’Ufficio federale della migrazione.
-Art. 10a19
+Art. 10a18
 
 Richieste del Segretariato generale dell’Interpol
 
@@ -367,41 +365,38 @@ dell’autorizzazione del capo dell’UCN.
 
 telecaricamento è permesso a un ufficio, solo se anche la trasmissione dei dati ad
 esso sarebbe ammessa.
-Art. 11
 
-Esattezza delle informazioni di polizia
-
-1 L’UCN
-
-segnala l’esattezza e l’attualità delle informazioni di polizia da esso
-trasmesse.20
-2 Se un’informazione di polizia si rivela non pertinente o superata, l’UCN provvede a
-
-rettificarla dandone comunicazione al Segretariato generale dell’Interpol e agli uffici
-centrali nazionali cui l’informazione era stata trasmessa. L’UCN segnala al Segreta19
-20
+18
 
 Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 
 5
 
 351.21
+Art. 11
 
 Assistenza giudiziaria
 
-riato generale dell’Interpol che i dati da distruggere devono essere eliminati integralmente e che un’ulteriore conservazione di parte dei dati in una banca dati separata non è ammessa.21
+Esattezza delle informazioni di polizia
+
+1 L’UCN segnala l’esattezza e l’attualità delle informazioni di polizia da esso tra-
+
+smesse.19
+2 Se un’informazione di polizia si rivela non pertinente o superata, l’UCN provvede a
+
+rettificarla dandone comunicazione al Segretariato generale dell’Interpol e agli uffici
+centrali nazionali cui l’informazione era stata trasmessa. L’UCN segnala al Segretariato generale dell’Interpol che i dati da distruggere devono essere eliminati integralmente e che un’ulteriore conservazione di parte dei dati in una banca dati separata non è ammessa.20
 3 L’UCN
 
 comunica all’autorità svizzera competente le rettificazioni operate dal
 Segretariato generale dell’Interpol.
-Art. 1222
+Art. 1221
 
 Archiviazione dei fascicoli dell’UCN
 
 Tutti i fascicoli di cui l’UCN non ha più in permanenza bisogno sono proposti
 all’Archivio federale per l’archiviazione, conformemente alla legge federale del
-26 giugno 199823 sull’archiviazione.
+26 giugno 199822 sull’archiviazione.
 
 Sezione 3: Diritti delle persone in causa
 Art. 13
@@ -410,110 +405,103 @@ Diritto d’esame ragguagliati
 
 1 Ognuno può esigere che l’UCN lo ragguagli sulle informazioni di polizia che lo
 
-concernono. A tal fine, deve presentare all’Ufficio federale di polizia24 una richiesta
-scritta corredata di un documento di legittimazione ufficiale (passaporto, carta
-d’identità, licenza di condurre).
+concernono. A tal fine, deve presentare a fedpol una richiesta scritta corredata di un
+documento di legittimazione ufficiale (passaporto, carta d’identità, licenza di condurre).
 2 I ragguagli sono dati giusta il diritto dell’ente pubblico (Stato estero, Confederazio-
 
-ne, Cantone) le cui autorità stanno istruendo o hanno istruito la causa penale. L’Ufficio federale di polizia inoltra la richiesta per decisione all’autorità competente.
-3 Se il procedimento è stato condotto dall’Ufficio federale di polizia senza delega a
-un Cantone, sulla richiesta decide il detto ufficio federale.25
+ne, Cantone) le cui autorità stanno istruendo o hanno istruito la causa penale. Il
+fedpol inoltra la richiesta per decisione all’autorità competente.
+3 Se il procedimento è stato condotto da fedpol senza delega a un Cantone, sulla
+
+richiesta decide il detto ufficio federale.23
 4 La richiesta può essere rifiutata per quanto lo richiedano gli interessi del procedi-
 
 mento penale, dell’esecuzione della pena o la prevenzione della criminalità da parte
 della polizia.
-5 I ragguagli circa i dati segnaletici sono dati giusta le disposizioni dell’ordinanza del
-16 dicembre 198526 sul sistema informativo per le indagini di polizia (RIPOL).
 
-6 I ragguagli circa i dati archiviati presso il Segretariato generale dell’Interpol sono
-dati giusta le disposizioni del Regolamento del 7 ottobre 2004 relativo al controllo
-delle informazioni e all’accesso agli schedari di Interpol (allegato 3 della presente
-ordinanza).27
-
+19
+20
 21
 22
 23
-24
-25
-26
-27
 
 6
 
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 Per. introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3316).
 RS 152.1
-Nuova denominazione giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3097). Di detta
-modificazione é stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 5 dell’all. dell’O del 19 ago. 1992 sull’incorporazione dell’Ufficio
 centrale di polizia nell’Ufficio federale di polizia [RU 1992 1618].
-[RU 1986 7. RU 1990 1070 art. 15 cpv. 1.). Ora: dell’O del 19 giu. 1995 (RS 172.213.61).
-Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 
 Ordinanza Interpol
 
-Art. 14
-
 351.21
+
+5 I ragguagli circa i dati segnaletici sono dati giusta le disposizioni dell’ordinanza
+RIPOL del 15 ottobre 200824.25
+6 I ragguagli circa i dati archiviati presso il Segretariato generale dell’Interpol sono
+dati giusta le disposizioni del Regolamento del 7 ottobre 2004 relativo al controllo
+delle informazioni e all’accesso agli schedari di Interpol (allegato 3 della presente
+ordinanza).26
+
+Art. 14
 
 Diritto alla rettificazione e alla distruzione
 
 1 Ogni persona in causa può esigere che l’UCN rettifichi o distrugga le informazioni
 
 di polizia che la concernono, sempreché renda verosimile ch’esse sono inesatte o
-sono state inserite a torto nei fascicoli di polizia.28
-2 A tal fine deve presentare all’Ufficio federale di polizia una richiesta scritta corre-
-
-data di un documento di legittimazione ufficiale (passaporto, carta d’identità, licenza
-di condurre).
+sono state inserite a torto nei fascicoli di polizia.27
+2 A tal fine deve presentare a fedpol una richiesta scritta corredata di un documento
+di legittimazione ufficiale (passaporto, carta d’identità, licenza di condurre).
 3 La richiesta è trattata giusta il diritto dell’ente pubblico (Stato estero, Confedera-
 
-zione, Cantone) le cui autorità stanno istruendo o hanno istruito la causa penale.
-L’Ufficio federale di polizia inoltra la richiesta per decisione all’autorità competente.
-4 Se il procedimento è stato condotto dall’Ufficio federale di polizia senza delega a
-un Cantone, sulla richiesta decide il detto ufficio federale.29
+zione, Cantone) le cui autorità stanno istruendo o hanno istruito la causa penale. Il
+fedpol inoltra la richiesta per decisione all’autorità competente.
+4 Se il procedimento è stato condotto da fedpol senza delega a un Cantone, sulla
+
+richiesta decide il detto ufficio federale.28
 5 La rettificazione e la distruzione dei dati segnaletici sono rette dalle disposizioni
 
-dell’ordinanza del 16 dicembre 198530 sul sistema informativo per le indagini di
-polizia (RIPOL).
+dell’ordinanza RIPOL del 15 ottobre 200829.30
 Art. 15
 
 Procedura
 
-1 L’Ufficio federale di polizia, il Ministero pubblico della Confederazione e le auto-
+1 Il fedpol, il Ministero pubblico della Confederazione e le autorità cantonali compe-
 
-rità cantonali competenti comunicano per scritto le loro decisioni alle persone che
-chiedono ragguagli ovvero la rettificazione o distruzione di informazioni. Se respingono una richiesta, ne indicano succintamente i motivi e i rimedi giuridici.31
-2 Le autorità cantonali comunicano all’Ufficio federale di polizia le loro decisioni
-
-passate in giudicato.
+tenti comunicano per scritto le loro decisioni alle persone che chiedono ragguagli
+ovvero la rettificazione o distruzione di informazioni. Se respingono una richiesta, ne
+indicano succintamente i motivi e i rimedi giuridici.31
+2 Le autorità cantonali comunicano a fedpol le loro decisioni passate in giudicato.
 3 Le disposizioni generali della procedura federale si applicano ai ricorsi contro le
 
 decisioni delle autorità federali e contro le decisioni cantonali di ultima istanza.
 
-Sezione 4: Vigilanza e sicurezza dei dati
-Art. 16
-1 Il consulente per la protezione dei dati presso l’Ufficio federale di polizia vigila sul
-
-trattamento dei dati personali nell’UCN.32
-
+24
+25
+26
+27
 28
 29
 30
 31
-32
 
+RS 361.0
+Nuovo testo giusta il n. I 11 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1351).
 Nuovo testo giusta l’art. 36 n. 7 dell’O del 14 giu. 1993 relativa alla legge federale sulla
 protezione dei dati (RS 235.11).
 Nuovo testo giusta il n. 5 dell’all. dell’O del 19 ago. 1992 sull’incorporazione dell’Ufficio
 centrale di polizia nell’Ufficio federale di polizia [RU 1992 1618].
+RS 361.0
+Nuovo testo giusta il n. I 11 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 Nuovo testo giusta il n. 5 dell’all. dell’O del 19 ago. 1992 sull’incorporazione dell’Ufficio
 centrale di polizia nell’Ufficio federale di polizia [RU 1992 1618].
-Nuovo testo giusta il n. 5 dell’all. dell’O del 19 ago. 1992 sull’incorporazione dell’Ufficio
-centrale di polizia nell’Ufficio federale di polizia [RU 1992 1618].
-Nuovo testo giusta l’art. 36 n. 7 dell’O del 14 giu. 1993 relativa alla legge federale sulla
-protezione dei dati (RS 235.11).
 
 7
 
@@ -521,9 +509,14 @@ protezione dei dati (RS 235.11).
 
 Assistenza giudiziaria
 
-2 L’Ufficio federale di polizia disciplina il diritto di disporre e di accedere ai dati e
+Sezione 4: Vigilanza e sicurezza dei dati
+Art. 16
+1 Il consulente per la protezione dei dati presso fedpol vigila sul trattamento dei dati
 
-provvedere affinché i locali di lavoro siano inaccessibili alle persone non autorizzate.
+personali nell’UCN.32
+2 Il fedpol disciplina il diritto di disporre e di accedere ai dati e provvedere affinché i
+
+locali di lavoro siano inaccessibili alle persone non autorizzate.
 
 Sezione 5: Disposizioni finali
 Art. 17
@@ -531,23 +524,26 @@ Art. 17
 
 pubblico della Confederazione i compiti di un «Ufficio centrale nazionale» OIPC
 (Interpol) è abrogato.
-2 La presente ordinanza entra in vigore il 1° gennaio 1997....34 35
+2 La presente ordinanza entra in vigore il 1° gennaio 1997. …34 35
 
+32
 33
 34
 35
 
 8
 
+Nuovo testo giusta l’art. 36 n. 7 dell’O del 14 giu. 1993 relativa alla legge federale sulla
+protezione dei dati (RS 235.11).
 Non pubblicato nella RU.
 Seconda parte del per. abrogato dal n. I dell’O del 15 giu. 1998 (RU 1998 1561).
 Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3097).
 
+351.21
+
 Ordinanza Interpol
 
-351.21
 Allegato 1
-
 Traduzione36
 
 Statuto
@@ -583,7 +579,8 @@ governativa competente. L’adesione diventa definitiva solo dopo essere stata a
 
 36
 
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 
 9
 
@@ -680,7 +677,8 @@ esamina e approva gli accordi con altre Organizzazioni.
 351.21
 
 Art. 9
-I Membri devono adoperarsi, compatibilmente con le loro proprie necessità, per attuare le decisioni dell’Assemblea generale.
+I Membri devono adoperarsi, compatibilmente con le loro proprie necessità, per
+attuare le decisioni dell’Assemblea generale.
 Art. 10
 L’Assemblea generale dell’Organizzazione si riunisce annualmente in sessione
 ordinaria. Può riunirsi in sessione straordinaria, a domanda del Comitato esecutivo o
@@ -744,11 +742,11 @@ Art. 19
 I nove Delegati presso il Comitato esecutivo sono eletti dall’Assemblea generale per
 un triennio. Non sono immediatamente rieleggibili.
 Art. 20
-Il Comitato esecutivo si riunisce almeno una volta all’anno su convocazione del
-Presidente dell’Organizzazione.
+Il Comitato esecutivo si riunisce almeno una volta all’anno su convocazione del Presidente dell’Organizzazione.
 Art. 21
 Nell’esercizio delle loro funzioni, tutte le persone facenti parte del Comitato esecutivo agiscono come rappresentanti dell’Organizzazione e non come rappresentanti
 dei loro Paesi.
+
 12
 
 Ordinanza Interpol
@@ -799,7 +797,8 @@ dà applicazione alle decisioni dell’Assemblea generale e del Comitato esecuti
 
 b)
 
-funge da centro internazionale nella lotta contro la criminalità di diritto comune;
+funge da centro internazionale nella lotta contro la criminalità di diritto
+comune;
 
 c)
 
@@ -845,8 +844,8 @@ Il Segretariato generale consta del Segretario generale e del personale tecnico 
 amministrativo incaricato di svolgere i lavori dell’Organizzazione.
 Art. 28
 Il Segretario generale è nominato dall’Assemblea generale per un quinquennio, su
-proposta del Comitato esecutivo. Può essere riconfermato in carica, ma non oltre i 65
-anni d’età. Può tuttavia portare a termine il mandato se compie i 65 anni nel corso
+proposta del Comitato esecutivo. Può essere riconfermato in carica, ma non oltre i
+65 anni d’età. Può tuttavia portare a termine il mandato se compie i 65 anni nel corso
 del medesimo.
 Deve essere scelto fra persone altamente competenti in questioni di polizia.
 In circostanze eccezionali, il Comitato esecutivo può proporre all’Assemblea generale la cessazione del mandato del Segretario generale.
@@ -878,7 +877,8 @@ Segretario generale e il personale nell’esercizio delle loro funzioni.
 Uffici centrali nazionali
 Art. 31
 Per conseguire i suoi scopi, l’Organizzazione abbisogna della cooperazione costante
-ed attiva dei suoi Membri, i quali dovranno adoperarsi, compatibilmente con la legislazione del loro Paese, per partecipare con diligenza alle sue attività.
+ed attiva dei suoi Membri, i quali dovranno adoperarsi, compatibilmente con la
+legislazione del loro Paese, per partecipare con diligenza alle sue attività.
 Art. 32
 Per assicurare questa cooperazione, ogni Paese designa un ente che fungerà, al suo
 interno da Ufficio centrale nazionale. Quest’ultimo assicurerà i collegamenti:
@@ -895,9 +895,7 @@ c)
 con il Segretariato generale dell’Organizzazione.
 
 Art. 33
-Per i Paesi in cui le disposizioni dell’articolo 32 si avverassero inapplicabili o inidonee per permettere una cooperazione efficace e centralizzata, il Segretariato
-generale determinerà, d’intesa con il Paese interessato, le vie di cooperazione più
-appropriate.
+Per i Paesi in cui le disposizioni dell’articolo 32 si avverassero inapplicabili o inidonee per permettere una cooperazione efficace e centralizzata, il Segretariato generale determinerà, d’intesa con il Paese interessato, le vie di cooperazione più appropriate.
 
 Consulenti
 Art. 34
@@ -946,8 +944,7 @@ internazionali, intergovernative o non governative.
 Qualsiasi testo che preveda relazioni permanenti con organizzazioni internazionali,
 intergovernative o non governative, obbliga l’Organizzazione soltanto se è stato approvato dall’Assemblea generale.
 L’Organizzazione può, in qualsiasi questione di sua competenza, chiedere il parere di
-organizzazioni internazionali non governative o di organizzazioni nazionali
-governative o non governative.
+organizzazioni internazionali non governative o di organizzazioni nazionali governative o non governative.
 Ferma restando l’approvazione da parte dell’Assemblea generale, il Comitato esecutivo o, in caso d’urgenza, il Segretario generale può accettare missioni o funzioni
 nell’ambito delle sue attività e della sua competenza, sia da altre istituzioni o da altri
 enti internazionali, sia in applicazione di convenzioni internazionali.
@@ -1022,8 +1019,7 @@ Assemblea o Assemblea generale, l’Assemblea generale dell’Organizzazione;
 
 –
 
-Membro (al singolare) o Membri (al plurale), un Membro o Membri
-dell’Organizzazione internazionale di polizia criminale, come definiti all’articolo 4;
+Membro (al singolare) o Membri (al plurale), un Membro o Membri dell’Organizzazione internazionale di polizia criminale, come definiti all’articolo 4;
 
 –
 
@@ -1032,7 +1028,8 @@ delle delegazioni previste all’articolo 7;
 
 –
 
-Delegato (al singolare) o Delegati (al plurale), la o le persone elette nel Comitato esecutivo alle condizioni previste nell’articolo 19.
+Delegato (al singolare) o Delegati (al plurale), la o le persone elette nel
+Comitato esecutivo alle condizioni previste nell’articolo 19.
 
 Art. 50
 Il presente Statuto entra in vigore il 13 giugno 1956.
@@ -1283,10 +1280,10 @@ relative indagini, la prevenzione, il perseguimento e la repressione di tali rea
 
 c)
 
-Informazione a carattere personale: un’informazione concernente una
-persona fisica identificata o identificabile; una persona identificabile è una
-persona che è possibile identificare, direttamente o indirettamente, in particolare grazie a un numero d’identificazione, a uno o più elementi caratteristici
-della sua identità oppure alle sue caratteristiche fisiche, psichiche, economiche e sociali.
+Informazione a carattere personale: un’informazione concernente una persona fisica identificata o identificabile; una persona identificabile è una persona che è possibile identificare, direttamente o indirettamente, in particolare
+grazie a un numero d’identificazione, a uno o più elementi caratteristici della
+sua identità oppure alle sue caratteristiche fisiche, psichiche, economiche e
+sociali.
 
 d)
 
@@ -1301,10 +1298,9 @@ dell’Organizzazione.
 f)
 
 Servizio nazionale autorizzato: i servizi nazionali o gli enti che adempiono
-un servizio pubblico e intervengono nell’applicazione del diritto penale o sono in grado di contribuire in modo effettivo alla cooperazione internazionale
-di polizia, sono autorizzati dall’Ufficio centrale nazionale (articolo 1 e)) del
-loro Paese a trattare direttamente le informazioni tramite l’Organizzazione,
-con la quale essi hanno concluso un accordo a questo scopo.
+un servizio pubblico e intervengono nell’applicazione del diritto penale o
+sono in grado di contribuire in modo effettivo alla cooperazione internazionale di polizia, sono autorizzati dall’Ufficio centrale nazionale (articolo 1 e))
+del loro Paese a trattare direttamente le informazioni tramite l’Organizzazione, con la quale essi hanno concluso un accordo a questo scopo.
 
 Nuovo testo giusta il n. II cpv. 2 dell’O dell’11 mar. 2005 (RU 2005 1351).
 Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione franc. della
@@ -1428,8 +1424,7 @@ una procedura di ricorso, conformemente all’articolo 10.4.
 
 b)
 
-Questo trattamento è oggetto di un regolamento d’applicazione ai sensi
-dell’articolo 22 b) 3, che precisa in particolare le condizioni e i termini per la
+Questo trattamento è oggetto di un regolamento d’applicazione ai sensi dell’articolo 22 b) 3, che precisa in particolare le condizioni e i termini per la
 conservazione delle informazioni trattate.
 
 23
@@ -1469,7 +1464,8 @@ cooperazione sullo scambio di informazioni (articolo 4.3).
 Richiesta di informazioni
 Conformemente alle disposizioni dell’articolo 4.1 b) e fatte salve le disposizioni dell’articolo 4.3, il Segretariato generale può richiedere informazioni in
 particolare nei casi seguenti:
-a) ha motivo di ritenere che la richiesta è necessaria per raggiungere gli obiettivi dell’Organizzazione e proporzionata agli scopi perseguiti;
+a) ha motivo di ritenere che la richiesta è necessaria per raggiungere gli
+obiettivi dell’Organizzazione e proporzionata agli scopi perseguiti;
 b) la richiesta si riferisce a un caso o a un progetto determinato;
 c) la richiesta ha lo scopo di garantire che il trattamento di un’informazione sia conforme al presente regolamento nonché di assicurare la qualità dell’informazione;
 d) presso un servizio nazionale che svolge compiti di polizia o di giustizia
@@ -1493,8 +1489,8 @@ la richiesta di informazioni a un ente allogeno non pregiudica l’indipendenza 
 
 Conclusione di accordi di cooperazione
 a) In caso di scambio regolare di informazioni con un ente allogeno o
-semplicemente di richiesta regolare di informazioni presso un ente
-allogeno, il Segretariato generale conclude con l’ente interessato un accordo di cooperazione a tal fine, alle condizioni elencate qui di seguito.
+semplicemente di richiesta regolare di informazioni presso un ente allogeno, il Segretariato generale conclude con l’ente interessato un accordo
+di cooperazione a tal fine, alle condizioni elencate qui di seguito.
 b) Le disposizioni di un accordo di cooperazione relativo al trattamento di
 informazioni devono essere conformi a quelle del presente regolamento
 e dei testi ai quali esso rinvia.
@@ -1508,10 +1504,8 @@ opporsi a tale cooperazione se essa non è ancora stata attuata. Questo
 vale in particolare per i casi di cui agli articoli 20.3 b) e 21 a) 6.
 e) Per la cooperazione regolare con un’organizzazione internazionale ai
 sensi dell’articolo 41 dello Statuto, il Segretariato generale necessita
-dell’autorizzazione da parte dell’Assemblea generale e rispetta le
-disposizioni del Regolamento concernente l’accesso da parte di
-un’organizzazione intergovernativa alla rete di telecomunicazione e alle
-banche dati di Interpol.
+dell’autorizzazione da parte dell’Assemblea generale e rispetta le disposizioni del Regolamento concernente l’accesso da parte di un’organizzazione intergovernativa alla rete di telecomunicazione e alle banche
+dati di Interpol.
 f) Ogni anno il Segretariato generale compila una lista degli enti con i quali sono stati conclusi accordi di cooperazione che prevedono il trattamento di informazioni e la comunica a titolo informativo all’Assemblea
 generale e alla Commissione di controllo degli schedari.
 
@@ -1548,10 +1542,10 @@ Ruolo degli enti fonte di un’informazione
 
 a)
 
-Gli Uffici centrali nazionali, i servizi nazionali autorizzati, gli enti internazionali autorizzati e gli enti privati autorizzati permangono responsabili delle
-informazioni che comunicano mediante il sistema d’informazione di polizia e
-che possono essere registrate negli schedari dell’Organizzazione. A tale
-titolo sono tenuti a:
+Gli Uffici centrali nazionali, i servizi nazionali autorizzati, gli enti internazionali autorizzati e gli enti privati autorizzati permangono responsabili
+delle informazioni che comunicano mediante il sistema d’informazione di
+polizia e che possono essere registrate negli schedari dell’Organizzazione. A
+tale titolo sono tenuti a:
 1. adottare tutti i provvedimenti necessari per assicurarsi che le informazioni soddisfino sempre le condizioni richieste dal presente Regolamento e dai testi a cui esso rinvia, per poter essere trattate dall’Organizzazione;
 2. adottare tutte le misure atte a garantire l’esattezza e la pertinenza delle
 informazioni e informare il Segretariato generale di tutte le modifiche e
@@ -1560,12 +1554,12 @@ le distruzioni richieste di tali informazioni o di procedere a tali modifiche o 
 b)
 
 Gli Uffici centrali nazionali, i servizi nazionali autorizzati, gli enti internazionali autorizzati e gli enti privati autorizzati mantengono il controllo delle informazioni che comunicano mediante il sistema d’informazione di polizia e che possono essere registrate negli schedari dell’Organizzazione. A tale
-titolo, controllano i diritti d’accesso alle informazioni, fatte salve le
-restrizioni supplementari che possono essere imposte dal Segretariato generale conformemente all’articolo 8 b) del presente Regolamento.
-1. A partire dalla notifica da parte del Segretariato generale, la fonte
-dell’informazione può opporsi entro 45 giorni:
+titolo, controllano i diritti d’accesso alle informazioni, fatte salve le restrizioni supplementari che possono essere imposte dal Segretariato generale
+conformemente all’articolo 8 b) del presente Regolamento.
+1. A partire dalla notifica da parte del Segretariato generale, la fonte dell’informazione può opporsi entro 45 giorni:
 i) all’accesso da parte di un nuovo ente (Ufficio centrale nazionale,
-servizio nazionale autorizzato, ente internazionale autorizzato o ente privato autorizzato) ad un’informazione da essa comunicata;
+servizio nazionale autorizzato, ente internazionale autorizzato o
+ente privato autorizzato) ad un’informazione da essa comunicata;
 ii) al telecaricamento di un’informazione da una banca dati di Interpol
 a una banca dati nazionale.
 2. La fonte dell’informazione conserva la possibilità di opporsi in qualsiasi
@@ -1574,7 +1568,8 @@ momento a una delle operazioni menzionate al punto 1.
 c)
 
 Prima di utilizzare un’informazione ottenuta mediante il sistema d’informazione di polizia, gli Uffici centrali nazionali, i servizi nazionali autorizzati,
-gli enti internazionali autorizzati e gli enti privati autorizzati che hanno ottenuto un’informazione tramite Interpol si assicurano presso il Segretariato generale e presso la fonte che l’informazione sia ancora esatta e pertinente.
+gli enti internazionali autorizzati e gli enti privati autorizzati che hanno ottenuto un’informazione tramite Interpol si assicurano presso il Segretariato
+generale e presso la fonte che l’informazione sia ancora esatta e pertinente.
 
 Ordonnance Interpol
 
@@ -1603,7 +1598,8 @@ sono state in seguito ricopiate nelle suddette banche dati.
 c) Gli schedari di analisi: si tratta di schedari di lavoro creati per procedere
 a un’analisi criminale ai sensi dell’articolo 1 o).
 d) Il sistema d’indice: si tratta di un’applicazione automatizzata che permette di collegare tra di loro le informazioni e le banche dati del sistema
-d’informazione di polizia, al fine di facilitare la gestione e la ricerca delle informazioni o di informare l’utente circa il luogo ove può essere registrata un’informazione, in particolare per la coordinazione dei lavori
+d’informazione di polizia, al fine di facilitare la gestione e la ricerca delle informazioni o di informare l’utente circa il luogo ove può essere
+registrata un’informazione, in particolare per la coordinazione dei lavori
 di analisi di cui l’informazione è oggetto, nel rispetto delle restrizioni
 d’accesso all’informazione imposta dalla fonte in virtù dell’articolo 5 b).
 
@@ -1616,7 +1612,8 @@ Segretariato generale informa:
 suo parere, e
 2. il Comitato esecutivo, al quale il Segretariato generale trasmette, se
 del caso, il parere della Commissione di controllo degli schedari e
-al quale permane la possibilità di chiedere la soppressione o la modifica delle banche dati.
+al quale permane la possibilità di chiedere la soppressione o la
+modifica delle banche dati.
 b) Ogni anno il Segretariato generale trasmette all’Assemblea generale e
 alla Commissione di controllo degli schedari la lista di tutte le nuove
 banche dati sviluppate, indicando in particolare il loro ruolo nell’intero
@@ -1663,7 +1660,8 @@ La creazione di banche dati specializzate ai sensi dell’articolo 6.1 b) è
 riservata ai casi in cui:
 1. essa si rivela necessaria e pertinente per motivi tecnici, giuridici o
 di sicurezza nonché per facilitare il trattamento di un’informazione,
-per rendere più sicura la gestione dei diritti d’accesso a siffatta informazione o per esaminare la stessa nel quadro di un progetto
+per rendere più sicura la gestione dei diritti d’accesso a siffatta
+informazione o per esaminare la stessa nel quadro di un progetto
 concernente gli accertamenti o l’analisi criminale;
 2. essa non pregiudica l’integrità, la sicurezza, l’attualità o la pertinenza delle informazioni trattate in queste banche dati.
 Una tale banca dati può essere installata segnatamente per il trattamento
@@ -1706,8 +1704,8 @@ e)
 
 Il Segretariato generale può stabilire, ogni volta che si rivela necessario e in
 coordinazione con gli enti coinvolti, tabelle di equivalenza tra i livelli di
-classificazione da esso applicati e quelli applicati dagli Uffici centrali
-nazionali, dai servizi nazionali autorizzati, dagli enti internazionali autorizzati e dagli enti privati autorizzati.
+classificazione da esso applicati e quelli applicati dagli Uffici centrali nazionali, dai servizi nazionali autorizzati, dagli enti internazionali autorizzati e
+dagli enti privati autorizzati.
 
 f)
 
@@ -1735,8 +1733,7 @@ Il Segretariato generale adotta tutti i provvedimenti atti a:
 finalità del trattamento dell’informazione o della banca dati interessata;
 2. proteggere l’informazione che tratta da qualsiasi forma di trattamento
 non autorizzato o accidentale, quali la sua trasformazione (modifica,
-distruzione, perdita) o l’accesso e l’utilizzazione non autorizzati
-dell’informazione;
+distruzione, perdita) o l’accesso e l’utilizzazione non autorizzati dell’informazione;
 3. verificare e stabilire che solo le persone autorizzate abbiano effettivamente avuto accesso all’informazione;
 4. essere in grado di ripristinare il più presto possibile le sue banche dati in
 caso di guasto nel sistema d’informazione di polizia.
@@ -1782,17 +1779,14 @@ livello internazionale;
 5. l’informazione è stata trattata dalla fonte conformemente alle leggi
 vigenti nel suo Paese, alle convenzioni internazionali di cui siffatto
 Paese è membro e allo Statuto dell’O.I.P.C.-Interpol.
-b) Se è comunicata da un Ufficio centrale nazionale, da un servizio nazionale autorizzato, da un ente internazionale autorizzato o da un ente
-privato autorizzato, l’informazione è considerata esatta e pertinente.
-c) In caso di dubbi relativi al rispetto dei criteri sopra elencati, che
-permettono il trattamento di un’informazione, il Segretariato generale
-consulta la fonte dell’informazione oppure, conformemente all’articolo
-12 a), l’Ufficio centrale nazionale interessato dall’informazione, se esso
-non ne è la fonte, e prende tutte le misure atte ad accertare che i criteri
-siano effettivamente soddisfatti. In tal caso l’informazione può essere
-registrata allo scopo di ottenere informazioni complementari che permettano di autorizzarne la registrazione nel sistema d’informazione di
-polizia. Questo può verificarsi in particolare quando l’informazione
-proviene da un ente allogeno.
+b) Se è comunicata da un Ufficio centrale nazionale, da un servizio nazionale autorizzato, da un ente internazionale autorizzato o da un ente privato autorizzato, l’informazione è considerata esatta e pertinente.
+c) In caso di dubbi relativi al rispetto dei criteri sopra elencati, che permettono il trattamento di un’informazione, il Segretariato generale consulta
+la fonte dell’informazione oppure, conformemente all’articolo 12 a),
+l’Ufficio centrale nazionale interessato dall’informazione, se esso non
+ne è la fonte, e prende tutte le misure atte ad accertare che i criteri siano
+effettivamente soddisfatti. In tal caso l’informazione può essere registrata allo scopo di ottenere informazioni complementari che permettano di
+autorizzarne la registrazione nel sistema d’informazione di polizia. Questo può verificarsi in particolare quando l’informazione proviene da un
+ente allogeno.
 d) Il Segretariato generale attua tutti i provvedimenti conservativi atti a
 prevenire ogni eventuale danno diretto o indiretto che l’informazione
 potrebbe causare ai Paesi membri, all’Organizzazione o al suo personale, sempre nel rispetto dei diritti fondamentali delle persone oggetto
@@ -1830,10 +1824,7 @@ Il Segretariato generale può copiare un’informazione in un estratto (come
 definito all’articolo 6.1 b) 2) soltanto se sono soddisfatte le seguenti condizioni cumulative:
 a) l’Ufficio centrale nazionale, il servizio nazionale autorizzato, l’ente
 internazionale autorizzato o l’ente privato autorizzato fonte dell’informazione, non si è opposto alla copia dell’informazione nell’estratto;
-b) la copia dell’informazione in un estratto non può pregiudicare gli obiettivi, l’immagine, gli interessi dell’Organizzazione né l’integrità, la
-sicurezza, l’attualità o la pertinenza dell’informazione copiata, ed è
-effettuata nel rispetto dei diritti fondamentali delle persone oggetto
-dell’informazione, conformemente all’articolo 2 dello Statuto dell’Organizzazione e alla Dichiarazione universale dei diritti dell’uomo;
+b) la copia dell’informazione in un estratto non può pregiudicare gli obiettivi, l’immagine, gli interessi dell’Organizzazione né l’integrità, la sicurezza, l’attualità o la pertinenza dell’informazione copiata, ed è effettuata nel rispetto dei diritti fondamentali delle persone oggetto dell’informazione, conformemente all’articolo 2 dello Statuto dell’Organizzazione e alla Dichiarazione universale dei diritti dell’uomo;
 c) la copia dell’informazione è identica all’originale.
 
 10.4
@@ -1844,8 +1835,7 @@ a) Un’informazione può essere conservata dal Segretariato generale per
 qualsiasi altro scopo legittimo previsto dall’articolo 3.2, solo se è trattata in una banca dati autonoma, al di fuori del sistema d’informazione di
 polizia. L’informazione non può in seguito essere utilizzata ai fini della
 cooperazione di polizia.
-b) Le regole d’applicazione precisano le condizioni e le modalità del trattamento di un’informazione per qualsiasi altro scopo legittimo,
-conformemente all’articolo 22.
+b) Le regole d’applicazione precisano le condizioni e le modalità del trattamento di un’informazione per qualsiasi altro scopo legittimo, conformemente all’articolo 22.
 
 10.5
 
@@ -1868,7 +1858,8 @@ Prima di diramare un comunicato e di diffonderlo, in particolare a enti
 diversi dagli Uffici centrali nazionali, il Segretariato generale valuta la
 necessità e l’opportunità di procedervi in base agli articoli 2 e 3 e alle
 misure relative alla sicurezza che s’impongono, tenendo conto dei rischi
-che la diffusione del comunicato può comportare per la cooperazione internazionale di polizia, per l’Organizzazione e il suo personale e per i
+che la diffusione del comunicato può comportare per la cooperazione
+internazionale di polizia, per l’Organizzazione e il suo personale e per i
 Paesi membri.
 Modalità generali del trattamento di un’informazione
 
@@ -1893,7 +1884,8 @@ b)
 Se il Segretariato generale tratta una o più informazioni che riguardano una o
 più persone coinvolte o che potrebbero essere coinvolte in uno stesso caso o
 in più casi criminali collegati tra di loro e a loro volta trattati dal Segretariato
-generale, egli collega le informazioni, sempreché la loro fonte non vi si opponga espressamente.
+generale, egli collega le informazioni, sempreché la loro fonte non vi si
+opponga espressamente.
 
 Art. 12
 
@@ -1986,7 +1978,9 @@ Assistenza giudiziaria
 
 generale ritiene che essa sia ancora pertinente e di interesse concreto per
 la polizia a livello internazionale;
-conformemente all’articolo 15.2 c) 2 e fatte salve le disposizioni dell’articolo 15.2 c) 3, è raggiunta la finalità primaria per cui l’informazione concernente una persona ricercata o oggetto di una richiesta di accertamenti era stata registrata, ma il Segretariato generale ritiene, in circostanze eccezionali, che l’informazione sia ancora pertinente e di
+conformemente all’articolo 15.2 c) 2 e fatte salve le disposizioni dell’articolo 15.2 c) 3, è raggiunta la finalità primaria per cui l’informazione concernente una persona ricercata o oggetto di una richiesta di
+accertamenti era stata registrata, ma il Segretariato generale ritiene, in
+circostanze eccezionali, che l’informazione sia ancora pertinente e di
 interesse concreto per la polizia a livello internazionale.
 
 c)
@@ -2028,12 +2022,12 @@ Su iniziativa di un ente diverso dalla fonte dell’informazione
 a) Se la richiesta di modifica, blocco o distruzione dell’informazione proviene da un ente che non sia la fonte dell’informazione, il Segretariato
 generale verifica dapprima se le condizioni per il trattamento dell’informazione sono soddisfatte. In seguito consulta la fonte dell’informazione, o l’Ufficio centrale nazionale eventualmente coinvolto, e prende
 tutti i provvedimenti atti a verificare la possibilità e la necessità di procedere all’operazione richiesta.
-b) Dopo aver consultato la fonte dell’informazione o l’Ufficio centrale
-nazionale coinvolto, conformemente agli articoli 10.1 c) e 12 a), il
 
 34
 
 Ordonnance Interpol
+
+b)
 
 c)
 
@@ -2041,6 +2035,8 @@ c)
 
 351.21
 
+Dopo aver consultato la fonte dell’informazione o l’Ufficio centrale
+nazionale coinvolto, conformemente agli articoli 10.1 c) e 12 a), il
 Segretariato generale modifica, blocca o distrugge un’informazione di
 sua iniziativa, se dispone di elementi pertinenti e concreti che permettono di ritenere che la conservazione dell’informazione o dei suoi diritti
 d’accesso rischierebbe di contravvenire a uno dei criteri per il trattamento di un’informazione previsti dal presente Regolamento e dai testi a cui
@@ -2048,7 +2044,8 @@ rinvia oppure d’arrecare danno alla cooperazione internazionale di polizia, al
 persona oggetto dell’informazione, conformemente all’articolo 2 dello
 Statuto dell’Organizzazione.
 Inoltre, fatte salve le disposizioni dell’articolo 16.2, il Segretariato
-generale distrugge un’informazione, in tutte le sue forme, nei casi seguenti:
+generale distrugge un’informazione, in tutte le sue forme, nei casi
+seguenti:
 1. la finalità per cui l’informazione è stata trattata è raggiunta, fatte
 salve le disposizioni dell’articolo 14 b) 4 e del seguente punto 2;
 2. al massimo cinque anni dopo il differimento del termine per
@@ -2091,8 +2088,9 @@ delle informazioni
 16.1
 
 Operazioni effettuate dal Segretariato generale
-a) Se, in virtù dell’articolo 15.2 b), il Segretariato generale modifica, blocca o distrugge un’informazione comunicata da un Ufficio centrale nazionale, da un servizio nazionale autorizzato, da un ente internazionale
-autorizzato o da un ente privato autorizzato, la quale concerne una persona ricercata o oggetto di una richiesta di accertamenti:
+a) Se, in virtù dell’articolo 15.2 b), il Segretariato generale modifica, blocca o distrugge un’informazione comunicata da un Ufficio centrale
+nazionale, da un servizio nazionale autorizzato, da un ente internazionale autorizzato o da un ente privato autorizzato, la quale concerne una
+persona ricercata o oggetto di una richiesta di accertamenti:
 1. esso ne informa la fonte dell’informazione, spiegando le ragioni
 dell’operazione, salvo nei casi in cui:
 i) la modifica, il blocco o la distruzione dell’informazione sono
@@ -2140,7 +2138,8 @@ Art. 17
 Condizioni e casi di comunicazione di un’informazione
 Disposizioni generali
 a) Nel rispetto delle disposizioni del presente regolamento e dei testi a cui
-esso rinvia, il Segretariato generale può comunicare un’informazione alle condizioni cumulative seguenti:
+esso rinvia, il Segretariato generale può comunicare un’informazione
+alle condizioni cumulative seguenti:
 1. per adempiere le finalità della cooperazione internazionale di polizia di cui all’articolo 3 e nei limiti previsti dall’articolo 2;
 2. su richiesta motivata o di propria iniziativa, a un Ufficio centrale
 nazionale, a un servizio nazionale autorizzato, a un ente internazionale autorizzato o a un ente privato autorizzato, alle seguenti condizioni:
@@ -2188,8 +2187,7 @@ servizi che contribuiscono all’applicazione del diritto penale dello Stato
 devono rendere conto delle loro azioni in virtù della legge.
 Se non può comunicare un’informazione a un ente richiedente a causa
 delle limitazioni imposte dalla fonte, in virtù dell’articolo 17.1 a) 4, il
-Segretariato generale può trasmettere la richiesta alla fonte
-dell’informazione che può rispondervi.
+Segretariato generale può trasmettere la richiesta alla fonte dell’informazione che può rispondervi.
 Gli Uffici centrali nazionali si comunicano reciprocamente le informazioni di polizia in base alle leggi in vigore nei loro Paesi e conformemente alle convenzioni internazionali alle quali questi ultimi hanno
 aderito e allo Statuto dell’O.I.P.C.-Interpol (v. articolo 10.1 a) 5.
 
@@ -2247,8 +2245,7 @@ nel sistema d’informazione di polizia, fino alla data di distruzione dell’in
 
 b)
 
-al di fuori del sistema d’informazione di polizia, per salvaguardare gli interessi dell’Organizzazione, dei suoi Paesi membri o del suo personale,
-conformemente all’articolo 3.2.
+al di fuori del sistema d’informazione di polizia, per salvaguardare gli interessi dell’Organizzazione, dei suoi Paesi membri o del suo personale, conformemente all’articolo 3.2.
 
 Art. 20
 20.1
@@ -2275,9 +2272,7 @@ d’informazione di polizia e di trattamento delle informazioni,
 previste dal presente regolamento e dai testi a cui esso rinvia;
 ii) permettere esclusivamente alle persone espressamente autorizzate di beneficiare della possibilità dell’accesso diretto, del
 telecaricamento e della connessione;
-iii) procedere alla modifica, al blocco o alla distruzione di
-un’informazione, se l’Organizzazione lo richiede in base alle
-disposizioni del presente regolamento;
+iii) procedere alla modifica, al blocco o alla distruzione di un’informazione, se l’Organizzazione lo richiede in base alle disposizioni del presente regolamento;
 39
 
 351.21
@@ -2299,8 +2294,7 @@ Il Segretariato generale informa i beneficiari sui nuovi enti che possono
 accedere direttamente, telecaricare informazioni comunicate dai beneficiari o partecipare alla connessione delle reti e delle banche dati
 dell’Organizzazione, per permettere loro di esercitare i diritti di limitazione in virtù dell’articolo 5 b). Aggiorna la lista completa di tali enti e
 la comunica almeno una volta all’anno a tutti i beneficiari.
-Il Segretariato generale tiene un registro sulle consultazioni delle banche dati ad accesso diretto, sulle operazioni di telecaricamento e di connessione, la cui gestione è disciplinata dalle regole d’applicazione,
-conformemente all’articolo 22.
+Il Segretariato generale tiene un registro sulle consultazioni delle banche dati ad accesso diretto, sulle operazioni di telecaricamento e di connessione, la cui gestione è disciplinata dalle regole d’applicazione, conformemente all’articolo 22.
 
 Disposizioni speciali per l’accesso diretto
 L’accesso diretto al sistema d’informazione di polizia da parte di un’organizzazione intergovernativa che ha concluso un accordo di cooperazione con
@@ -2316,8 +2310,7 @@ a)
 Disposizioni speciali per il telecaricamento e per la connessione
 a) Il Segretariato generale informa e richiede il parere della Commissione
 di controllo degli schedari in merito alle cooperazioni concernenti il
-telecaricamento o la connessione relativi a informazioni a carattere
-personale.
+telecaricamento o la connessione relativi a informazioni a carattere personale.
 b) Il Segretariato generale comunica il parere della Commissione di controllo degli schedari al Comitato esecutivo, conformemente all’articolo 4.3 d) e per gli scopi da esso previsti.
 c) Ogni anno il Segretariato generale comunica all’Assemblea generale e
 alla Commissione di controllo degli schedari la lista aggiornata di tutte
@@ -2344,8 +2337,7 @@ Ordonnance Interpol
 351.21
 
 l’operazione è conforme alle disposizioni del presente regolamento e in
-particolare è pertinente e di interesse concreto per gli obiettivi
-dell’Organizzazione e le finalità del trattamento, nei limiti previsti dagli
+particolare è pertinente e di interesse concreto per gli obiettivi dell’Organizzazione e le finalità del trattamento, nei limiti previsti dagli
 articoli 2 e 3;
 l’Organizzazione ha emanato le relative regole d’applicazione (conformemente all’articolo 22 b) 6);
 al momento dell’accesso a un’informazione risulta evidente che
@@ -2568,7 +2560,8 @@ d)
 
 Se un membro della Commissione non è più in grado di esercitare la sua funzione o ha dato le dimissioni durante il mandato, si procede alla nomina di un
 nuovo membro per la restante durata del mandato. Se il membro in questione
-era stato nominato dall’Assemblea generale, il Comitato esecutivo può nominare un sostituto temporaneo in attesa della prossima Assemblea generale.
+era stato nominato dall’Assemblea generale, il Comitato esecutivo può
+nominare un sostituto temporaneo in attesa della prossima Assemblea generale.
 
 Ordonnance Interpol
 
@@ -2690,21 +2683,22 @@ di Interpol delle informazioni a carattere personale in questione sia conforme a
 dotata l’Organizzazione; e
 2. sottopone alla successiva seduta della Commissione un rapporto ove espone e motiva le sue scelte.
 
-c)
-
-In caso di disaccordo con il Segretariato generale in merito a un’operazione o
-a un progetto di trattamento dei dati a carattere personale, la Commissione
-
 Ordonnance Interpol
 
 351.21
 
+c)
+
+In caso di disaccordo con il Segretariato generale in merito a un’operazione o
+a un progetto di trattamento dei dati a carattere personale, la Commissione
 può informare il Comitato esecutivo affinché esso possa adottare, se necessario, le misure appropriate.
+
 d)
 
 La Commissione redige un rapporto annuale della sua attività per informare
 il Comitato esecutivo e affinché questi lo sottoponga all’Assemblea generale,
-accompagnato da eventuali suoi commenti. Previa autorizzazione del Comitato esecutivo, la Commissione può presentare il rapporto all’Assemblea generale.
+accompagnato da eventuali suoi commenti. Previa autorizzazione del Comitato esecutivo, la Commissione può presentare il rapporto all’Assemblea
+generale.
 
 e)
 
@@ -2768,7 +2762,8 @@ La Commissione accusa la ricezione di tutte le richieste e le tratta il più pre
 c)
 
 Le richieste d’accesso alle informazioni a carattere personale sono ricevibili
-solo se provenienti dalle persone che presumibilmente sono oggetto di tali informazioni, dai loro mandatari debitamente autorizzati o dai loro rappresentanti legali.
+solo se provenienti dalle persone che presumibilmente sono oggetto di tali
+informazioni, dai loro mandatari debitamente autorizzati o dai loro rappresentanti legali.
 
 d)
 

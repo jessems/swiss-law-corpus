@@ -4,8 +4,8 @@ sr: "351.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318"
 title: "Verordnung vom 1. Dezember 1986 über das Nationale Zentralbüro Interpol Bern (Interpol-Verordnung)"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20050401-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,10 @@ Interpol Bern
 351.21
 
 (Interpol-Verordnung)1
-vom 1. Dezember 1986 (Stand am 22. März 2005)
+vom 1. Dezember 1986 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 351ter, 351quater, 351quinquies und 351sexies des
-Strafgesetzbuches (StGB)2,3
+gestützt auf die Artikel 350–353 des Strafgesetzbuches (StGB)2,3
 verordnet:
 
 1. Abschnitt: Organisation und Aufgaben
@@ -28,9 +27,9 @@ Art. 1
 
 Organisation
 
-1 Das Bundesamt für Polizei4 ist mit den Aufgaben eines Nationalen Zentralbüros
+1 Das Bundesamt für Polizei (fedpol) ist mit den Aufgaben eines Nationalen Zentral-
 
-(NZB) im Sinne von Artikel 32 der Statuten der Internationalen Kriminalpolizeilichen Organisation (Anhang 1) betraut, das für die Verbindung sorgt:
+büros (NZB) im Sinne von Artikel 32 der Statuten der Internationalen Kriminalpolizeilichen Organisation (Anhang 1) betraut, das für die Verbindung sorgt:4
 a.
 
 zu den verschiedenen Behörden des Landes;
@@ -43,7 +42,7 @@ c.
 
 zum Generalsekretariat der Organisation.
 
-2 ...5
+2 …5
 
 Art. 2
 
@@ -62,15 +61,18 @@ Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1351).
 SR 311.0
 3
 Eingefügt durch Art. 36 Ziff. 7 der V vom 14. Juni 1993 zum BG über den Datenschutz
-(SR 235.11).
+(SR 235.11). Fassung gemäss Ziff. I 11 der V vom 15. Okt. 2008 über die Anpassungen
+an das BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
 4
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I 11 der V vom 15. Okt. 2008 über die Anpassungen an das
+BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 5
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2001 3316).
 6
-Neue Bezeichnung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1351).
-Diese Änd. ist im ganzen Erlass berücksichtigt.
+Neue Bezeichnung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1351). Diese Änd.
+ist im ganzen Erlass berücksichtigt.
 
 1
 
@@ -85,14 +87,15 @@ Daten (insbesondere Fingerabdrücke, DNA-Profile und Fotografien) zwischen den N
 
 c.
 
-Es stellt sowohl die Verbreitung der Informationen bezüglich gesuchter Personen und Güter auf nationaler und internationaler Ebene sicher als auch bezüglich der Inhaber der Ausweise.
+Es stellt sowohl die Verbreitung der Informationen bezüglich gesuchter Personen und Güter auf nationaler und internationaler Ebene sicher als auch
+bezüglich der Inhaber der Ausweise.
 
 d.
 
 Es stellt einen 24-Stunden-Bereitschaftsdienst sicher für den Empfang und
 die Verteilung aller Interpol-Anfragen an die betroffenen Dienststellen des
-Bundesamtes für Polizei einerseits und für die Behandlung und Koordination
-in dringenden kriminalpolizeilichen Fällen andererseits.
+fedpol7 einerseits und für die Behandlung und Koordination in dringenden
+kriminalpolizeilichen Fällen andererseits.
 
 e.
 
@@ -106,19 +109,19 @@ auf nationaler Ebene teil.
 
 g.
 
-Es delegiert einen oder mehrere Verbindungsbeamte an das Generalsekretariat Interpol.7
+Es delegiert einen oder mehrere Verbindungsbeamte an das Generalsekretariat Interpol.8
 
 2 Auf
 
 den Austausch polizeilicher Informationen zwischen dem NZB und dem
 Generalsekretariat Interpol sowie den Nationalen Zentralbüros anderer Staaten ist
 das Reglement vom 1. Oktober 2003 über die Bearbeitung von Informationen für die
-internationale polizeiliche Zusammenarbeit (Anhang 2 dieser Verordnung) anwendbar, soweit diese Verordnung nichts anderes vorsieht.8
+internationale polizeiliche Zusammenarbeit (Anhang 2 dieser Verordnung) anwendbar, soweit diese Verordnung nichts anderes vorsieht.9
 
 3 Das NZB ist bei seiner Tätigkeit für die Einhaltung des innerstaatlichen Rechts
 
-verantwortlich und trifft nötigenfalls die entsprechenden Massnahmen.9
-Art. 2a10
+verantwortlich und trifft nötigenfalls die entsprechenden Massnahmen.10
+Art. 2a11
 
 Informationsaustausch über das polizeiliche
 Informationssystem von Interpol
@@ -126,21 +129,20 @@ Informationssystem von Interpol
 1 Das NZB kann den Informationsaustausch mit dem Generalsekretariat Interpol und
 
 den Nationalen Zentralbüros anderer Staaten über das polizeiliche Informationssystem von Interpol vornehmen und dazu auch Daten aus den Datenbanken des Generalsekretariats herunterladen.
-2 Das
-
-NZB darf Sach- und Personendaten durch ein Abrufverfahren zugänglich
-machen. Besonders schützenswerte Personendaten sowie Persönlichkeitsprofile
-dürfen nur zugänglich gemacht werden, wenn dafür eine genügende gesetzliche
-Grundlage besteht.
 
 7
+
 8
 9
-
 10
+
+11
 
 2
 
+Ausdruck gemäss Ziff. I 11 der V vom 15. Okt. 2008 über die Anpassungen an das BG
+über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3316).
 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1351).
@@ -152,6 +154,13 @@ Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1351).
 Interpol-Verordnung
 
 351.21
+
+2 Das
+
+NZB darf Sach- und Personendaten durch ein Abrufverfahren zugänglich
+machen. Besonders schützenswerte Personendaten sowie Persönlichkeitsprofile
+dürfen nur zugänglich gemacht werden, wenn dafür eine genügende gesetzliche
+Grundlage besteht.
 
 3 Das NZB darf Sach- und Personendaten direkt in einer autonomen Datenbank des
 
@@ -183,31 +192,21 @@ Kantone
 von Straftaten oder für die Vollstreckung von Strafen oder Massnahmen Informationen von einer ausländischen Strafverfolgungsbehörde, so kann sie das NZB ersuchen, ihre Anfrage an Nationale Zentralbüros anderer Länder und an das Generalsekretariat Interpol zu übermitteln.
 2 Die Befugnis der kantonalen Polizeibehörden, im Rahmen von Artikel 35 Absatz 2
 
-der Rechtshilfeverordnung vom 24. Februar 198211 mit ausländischen Polizeibehörden direkt zu verkehren, bleibt gewahrt.
+der Rechtshilfeverordnung vom 24. Februar 198212 mit ausländischen Polizeibehörden direkt zu verkehren, bleibt gewahrt.
 Art. 5
 
 Zusammenarbeit mit Bundesbehörden
 
-In Strafverfahren nach dem Bundesgesetz über die Bundesstrafrechtspflege12 sowie
-zur Verhütung von Straftaten, die der Bundesgerichtsbarkeit unterstehen, kann die
-Bundesanwaltschaft über das NZB Informationen von anderen Ländern einholen.
+In Strafverfahren nach dem Bundesgesetz vom 15. Juni 193413 über die Bundesstrafrechtspflege sowie zur Verhütung von Straftaten, die der Bundesgerichtsbarkeit
+unterstehen, kann die Bundesanwaltschaft über das NZB Informationen von anderen
+Ländern einholen.
 Art. 6
 
 Zusammenarbeit mit Privaten
 
 Das NZB kann zur Verhinderung und Aufklärung von Straftaten natürliche und juristische Personen orientieren und von ihnen Informationen einholen:
-
-11
 12
-
-a.
-
-zur Abwendung einer drohenden Gefahr;
-
-b.
-
-wenn die Mitteilung im Interesse der betroffenen Personen erfolgt und ihre
-Zustimmung vorliegt oder nach den Umständen vorausgesetzt werden kann.
+13
 
 SR 351.11
 SR 312.0
@@ -218,25 +217,35 @@ SR 312.0
 
 Rechtshilfe
 
-Art. 713
+a.
+
+zur Abwendung einer drohenden Gefahr;
+
+b.
+
+wenn die Mitteilung im Interesse der betroffenen Personen erfolgt und ihre
+Zustimmung vorliegt oder nach den Umständen vorausgesetzt werden kann.
+
+Art. 714
 
 Informatisiertes Personennachweis-, Aktennachweis- und
 Verwaltungssystem (IPAS)
 
-Das NZB ist am informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) des Bundesamtes für Polizei angeschlossen; im IPAS wird der
-Austausch von Informationen über die im Rahmen von Interpol behandelten Fälle
-gespeichert.
-Art. 8
+Das NZB ist am Informationssystem IPAS von fedpol angeschlossen;15 im IPAS
+wird der Austausch von Informationen über die im Rahmen von Interpol behandelten
+Fälle gespeichert.
+Art. 816
 
-Automatisiertes Strafregister14
+Strafregister-Informationssystem VOSTRA
 
-1 Die für den Interpol-Schriftverkehr zuständigen Dienste des NZB sind an das auto-
+1 Die
 
-matisierte Strafregister des Bundesamtes für Justiz angeschlossen.15
-2 ...16
-3 Das NZB erteilt im Rahmen der Vorschriften über das Strafregister und die inter-
+für den Interpol-Schriftverkehr zuständigen Dienste des NZB sind an das
+Strafregister-Informationssystem VOSTRA des Bundesamtes für Justiz angeschlossen.
 
-nationale Rechtshilfe in Strafsachen Auskünfte aus dem Strafregister.
+2 Das NZB erteilt im Rahmen der Vorschriften über das Strafregister und die inter-
+
+nationale Rechtshilfe in Strafsachen Auskünfte aus dem Strafregister-Informationssystem.
 Art. 9
 
 Motorfahrzeug-Informationssystem (MOFIS)
@@ -260,26 +269,28 @@ c.
 
 letztbekannter Halter mit Namen, Vornamen, Geburtsdatum und Adresse.
 
-3 Stellt das NZB fest, dass ein im Ausland gestohlenes Fahrzeug in der Schweiz im-
+3 Stellt das NZB fest, dass ein im Ausland gestohlenes Fahrzeug in der Schweiz
 
-matrikuliert ist, so teilt es dies den ausländischen Strafverfolgungsbehörden mit, die
-die Fahndung gemeldet haben.
+immatrikuliert ist, so teilt es dies den ausländischen Strafverfolgungsbehörden mit,
+die die Fahndung gemeldet haben.
 
-13
 14
 15
+
 16
+
 17
 
 4
 
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3316).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3316).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3316).
-Aufgehoben durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3097).
+Fassung gemäss Ziff. I 11 der V vom 15. Okt. 2008 über die Anpassungen an das
+BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+Fassung gemäss Ziff. I 11 der V vom 15. Okt. 2008 über die Anpassungen an das
+BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3316).
 
@@ -373,9 +384,9 @@ Art. 11
 
 Richtigkeit polizeilicher Informationen
 
-1 Das NZB stellt die Richtigkeit und Aktualität der von ihm weitergegebenen polizei-
+1 Das NZB stellt die Richtigkeit und Aktualität der von ihm weitergegebenen poli-
 
-lichen Informationen sicher.20
+zeilichen Informationen sicher.20
 2 Erweist sich eine polizeiliche Information als unzutreffend oder überholt, so teilt
 das NZB dem Generalsekretariat Interpol und den Nationalen Zentralbüros anderer
 Länder, denen es die Information weitergegeben hat, die Berichtigung mit. Das NZB
@@ -399,12 +410,14 @@ Recht auf Auskunft
 
 1 Jedermann kann vom NZB Auskunft über die ihn betreffenden polizeilichen Infor-
 
-mationen verlangen. Er muss ein schriftliches Gesuch zusammen mit einem amtlichen Ausweis (Pass, Identitätskarte, Führerausweis) an das Bundesamt für Polizei24
-richten.
+mationen verlangen. Er muss ein schriftliches Gesuch zusammen mit einem amtlichen Ausweis (Pass, Identitätskarte, Führerausweis) an das fedpol richten.
 2 Die Auskunftserteilung richtet sich nach dem Recht des Gemeinwesens (anderer
 
 Staat, Bund, Kanton), dessen Behörde die Strafuntersuchung führt oder geführt hat.
-Das Bundesamt für Polizei leitet das Gesuch zum Entscheid an die zuständige Behörde weiter.
+Das fedpol leitet das Gesuch zum Entscheid an die zuständige Behörde weiter.
+3 Hat das fedpol das Verfahren geführt und wurde es nicht an einen Kanton delegiert,
+
+so entscheidet es über das Gesuch.24
 
 20
 21
@@ -416,25 +429,22 @@ Das Bundesamt für Polizei leitet das Gesuch zum Entscheid an die zuständige Be
 
 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1351).
 Satz eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1351).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3316).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3316).
 SR 152.1
-Ausdruck gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3097). Diese Änd. ist im
-ganzen Erlass berücksichtigt.
+Fassung gemäss Anhang Ziff. 5 der V vom 19. Aug. 1992 über die Eingliederung des
+Zentralpolizeibüros in das Bundesamt für Polizeiwesen [AS 1992 1618].
 
 Interpol-Verordnung
 
 351.21
 
-3 Hat das Bundesamt für Polizei das Verfahren geführt und wurde es nicht an einen
-
-Kanton delegiert, so entscheidet es über das Gesuch.25
 4 Die Auskunft kann verweigert werden, soweit die Interessen der Strafverfolgung,
 
 Strafvollstreckung oder polizeilichen Verbrechensverhütung es erfordern.
 5 Die Auskunftserteilung über Fahndungsdaten richtet sich nach den Bestimmungen
 
-der Verordnung vom 16. Dezember 198526 über das automatisierte Fahndungsregister (RIPOL).
+der RIPOL-Verordnung vom 15. Oktober 200825.26
 6 Die Auskunftserteilung über Daten, die beim Generalsekretariat Interpol abgelegt
 
 sind, richtet sich nach dem Reglement vom 7. Oktober 2004 über die Kontrolle von
@@ -449,44 +459,58 @@ betreffenden polizeilichen Informationen verlangen, wenn sie glaubhaft macht, da
 sie unrichtig sind oder zu Unrecht in polizeiliche Akten aufgenommen wurden.28
 2 Sie muss ein schriftliches Gesuch mit einem amtlichen Ausweis (Pass, Identitäts-
 
-karte, Führerausweis) an das Bundesamt für Polizei richten.
+karte, Führerausweis) an das fedpol richten.
 3 Die
 
 Behandlung des Gesuchs richtet sich nach dem Recht des Gemeinwesens
-(anderer Staat, Bund, Kanton), dessen Behörde die Strafuntersuchung führt oder geführt hat. Das Bundesamt für Polizei leitet das Gesuch zum Entscheid an die zuständige Behörde weiter.
+(anderer Staat, Bund, Kanton), dessen Behörde die Strafuntersuchung führt oder
+geführt hat. Das fedpol leitet das Gesuch zum Entscheid an die zuständige Behörde
+weiter.
 
-4 Hat das Bundesamt für Polizei das Verfahren geführt und wurde es nicht an einen
+4 Hat das fedpol das Verfahren geführt und wurde es nicht an einen Kanton delegiert,
 
-Kanton delegiert, so entscheidet es über das Gesuch.29
-5 Die Berichtigung und Vernichtung von Fahndungsdaten richtet sich nach den Vor-
+so entscheidet es über das Gesuch.29
+5 Die
 
-schriften der Verordnung vom 16. Dezember 198530 über das automatisierte Fahndungssystem (RIPOL).
+Berichtigung und Vernichtung von Fahndungsdaten richtet sich nach den
+Vorschriften der RIPOL-Verordnung vom 15. Oktober 200830.31
+
 Art. 15
 
 Verfahren
 
-1 Das Bundesamt für Polizei, die Bundesanwaltschaft oder die zuständige kantonale
+1 Das fedpol, die Bundesanwaltschaft oder die zuständige kantonale Behörde teilen
 
-Behörde teilen ihre Verfügungen den Personen, die um Auskunft, Berichtigung oder
+ihre Verfügungen den Personen, die um Auskunft, Berichtigung oder Vernichtung
+von Informationen ersuchen, schriftlich mit. Lehnen sie ein Gesuch ab, so geben sie
+eine kurze Begründung mit Rechtsmittelbelehrung.32
 
 25
 26
+
 27
 28
 29
 30
+31
 
-Fassung gemäss Anhang Ziff. 5 der V vom 19. Aug. 1992 über die Eingliederung des
-Zentralpolizeibüros in das Bundesamt für Polizeiwesen [AS 1992 1618].
-[AS 1986 7. AS 1990 1070 Art. 15 Abs. 1]. Heute: nach der V vom 19. Juni 1995 (SR
-172.213.61).
+32
+
+SR 361.0
+Fassung gemäss Ziff. I 11 der V vom 15. Okt. 2008 über die Anpassungen an das
+BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1351).
 Fassung gemäss Art. 36 Ziff. 7 der V vom 14. Juni 1993 zum BG über den Datenschutz
 (SR 235.11).
 Fassung gemäss Anhang Ziff. 5 der V vom 19. Aug. 1992 über die Eingliederung des
 Zentralpolizeibüros in das Bundesamt für Polizeiwesen [AS 1992 1618].
-[AS 1986 7. AS 1990 1070 Art. 15 Abs. 1]. Heute: nach der V vom 19. Juni 1995 (SR
-172.213.61).
+SR 361.0
+Fassung gemäss Ziff. I 11 der V vom 15. Okt. 2008 über die Anpassungen an das
+BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+Fassung gemäss Anhang Ziff. 5 der V vom 19. Aug. 1992 über die Eingliederung des
+Zentralpolizeibüros in das Bundesamt für Polizeiwesen [AS 1992 1618].
 
 7
 
@@ -494,11 +518,9 @@ Zentralpolizeibüros in das Bundesamt für Polizeiwesen [AS 1992 1618].
 
 Rechtshilfe
 
-Vernichtung von Informationen ersuchen, schriftlich mit. Lehnen sie ein Gesuch ab,
-so geben sie eine kurze Begründung mit Rechtsmittelbelehrung.31
-2 Die kantonalen Behörden unterrichten das Bundesamt für Polizei über ihre rechts-
+2 Die kantonalen Behörden unterrichten das fedpol über ihre rechtskräftigen Verfü-
 
-kräftigen Verfügungen.
+gungen.
 3 Die allgemeinen Bestimmungen über die Bundesrechtspflege sind auf Beschwer-
 
 den gegen Verfügungen von Bundesbehörden und gegen letztinstanzliche kantonale
@@ -506,28 +528,26 @@ Entscheide anwendbar.
 
 4. Abschnitt: Aufsicht und Datensicherung
 Art. 16
-1 Der Berater für den Datenschutz des Bundesamtes für Polizei beaufsichtigt die
+1 Der Berater für den Datenschutz des fedpols beaufsichtigt die Bearbeitung von
 
-Bearbeitung von Personendaten im NZB.32
-2 Das Bundesamt für Polizei regelt die Zugriffs- und Zugangsberechtigung und
-sichert die Arbeitsräume gegen den Zutritt unbefugter Personen.
+Personendaten im NZB.33
+2 Das fedpol regelt die Zugriffs- und Zugangsberechtigung und sichert die Arbeits-
+
+räume gegen den Zutritt unbefugter Personen.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 17
-1 Der Bundesratsbeschluss vom 26. Januar 196233 betreffend die Übernahme der
+1 Der Bundesratsbeschluss vom 26. Januar 196234 betreffend die Übernahme der
 Aufgaben eines «Nationalen Zentralbüros» IKPO (Interpol) durch die Bundesanwaltschaft wird aufgehoben.
-2 Diese Verordnung tritt am 1. Januar 1987 in Kraft; ...34.35
+2 Diese Verordnung tritt am 1. Januar 1987 in Kraft; …35.36
 
-31
-32
 33
 34
 35
+36
 
 8
 
-Fassung gemäss Anhang Ziff. 5 der V vom 19. Aug. 1992 über die Eingliederung des
-Zentralpolizeibüros in das Bundesamt für Polizeiwesen [AS 1992 1618].
 Fassung gemäss Art. 36 Ziff. 7 der V vom 14. Juni 1993 zum BG über den Datenschutz
 (SR 235.11).
 In der AS nicht veröffentlicht.
@@ -537,9 +557,9 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3097).
 Interpol-Verordnung
 
 351.21
-Anhang 1
 
-Übersetzung36
+Anhang 1
+Übersetzung37
 
 Statuten
 der Internationalen Kriminalpolizeilichen Organisation
@@ -549,7 +569,8 @@ In Kraft getreten am 13. Juni 1956
 Allgemeine Bestimmungen
 Art. 1
 Die Organisation, die bis jetzt die Bezeichnung «Internationale Kriminalpolizeiliche
-Kommission» trug, nennt sich von nun an «Internationale Kriminalpolizeiliche Organisation (Interpol). Ihr Sitz ist Frankreich.
+Kommission» trug, nennt sich von nun an «Internationale Kriminalpolizeiliche
+Organisation (Interpol). Ihr Sitz ist Frankreich.
 Art. 2
 Ihre Ziele sind:
 a)
@@ -562,12 +583,13 @@ b)
 alle Einrichtungen, die zur Verhütung und Bekämpfung der gemeinen Straftaten wirksam beitragen können, zu schaffen und auszubauen.
 
 Art. 3
-Jede Betätigung oder Mitwirkung in Fragen oder Angelegenheiten politischen, militärischen, religiösen oder rassischen Charakters ist der Organisation strengstens untersagt.
+Jede Betätigung oder Mitwirkung in Fragen oder Angelegenheiten politischen, militärischen, religiösen oder rassischen Charakters ist der Organisation strengstens
+untersagt.
 Art. 4
 Jedes Land kann als Mitglied der Organisation eine beliebige Polizeibehörde benennen, deren Aufgaben in den Rahmen der Tätigkeit der Organisation fallen.
 Das Aufnahmeersuchen ist von der zuständigen Regierungsstelle an den Generalsekretär zu richten. Der Beitritt gilt erst nach Zustimmung der Generalversammlung
 mit Zweidrittelmehrheit als vollzogen.
-36
+37
 
 Der Orginaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
@@ -616,7 +638,8 @@ leitende Beamte solcher Stellen, denen polizeiliche Aufgaben obliegen;
 
 b)
 
-Beamte, deren Tätigkeit auf nationaler Ebene mit dem Wirkungskreis der Organisation verknüpft ist;
+Beamte, deren Tätigkeit auf nationaler Ebene mit dem Wirkungskreis der
+Organisation verknüpft ist;
 
 c)
 
@@ -654,7 +677,8 @@ Interpol-Verordnung
 
 f)
 
-die Beschlüsse zu fassen und den Mitgliedern Empfehlungen über Fragen zuzuleiten, die in die Zuständigkeit der Organisation fallen;
+die Beschlüsse zu fassen und den Mitgliedern Empfehlungen über Fragen
+zuzuleiten, die in die Zuständigkeit der Organisation fallen;
 
 g)
 
@@ -667,7 +691,8 @@ die Vereinbarungen mit anderen Organisationen zu prüfen und zu billigen.
 Art. 9
 Die Mitglieder haben alle mit ihren eigenen Belangen zu vereinbarenden Anstrengungen zu unternehmen, um die Beschlüsse der Generalversammlung durchzuführen.
 Art. 10
-Die Generalversammlung der Organisation tritt jedes Jahr zu einer ordentlichen Tagung zusammen. Auf Ersuchen des Exekutivkomitees oder der Mehrheit der Mitglieder kann sie zu ausserordentlichen Tagungen zusammentreten.
+Die Generalversammlung der Organisation tritt jedes Jahr zu einer ordentlichen
+Tagung zusammen. Auf Ersuchen des Exekutivkomitees oder der Mehrheit der Mitglieder kann sie zu ausserordentlichen Tagungen zusammentreten.
 Art. 11
 Im Verlauf ihrer Tagung kann die Generalversammlung Kommissionen einsetzen,
 die sich mit dem Studium bestimmter Fragen besonders befassen.
@@ -683,7 +708,8 @@ die Statuten Zweidrittelmehrheit vorschreiben.
 
 Das Exekutivkomitee
 Art. 15
-Das Exekutivkomitee setzt sich aus dem Präsidenten der Organisation, den drei Vizepräsidenten und neun Delegierten zusammen.
+Das Exekutivkomitee setzt sich aus dem Präsidenten der Organisation, den drei
+Vizepräsidenten und neun Delegierten zusammen.
 Die 13 Mitglieder des Exekutivkomitees müssen verschiedenen Ländern angehören;
 die geographische Verteilung ist zu berücksichtigen.
 11
@@ -722,12 +748,14 @@ unterhält eine möglichst direkte und ständige Verbindung zum Generalsekretär
 
 Art. 19
 Die neun Delegierten im Exekutivkomitee werden von der Generalversammlung für
-eine Dauer von drei Jahren gewählt. Sie können in ihrer eigenen Funktion nicht sofort wiedergewählt werden.
+eine Dauer von drei Jahren gewählt. Sie können in ihrer eigenen Funktion nicht
+sofort wiedergewählt werden.
 Art. 20
 Das Exekutivkomitee tritt mindestens einmal jährlich auf Einberufung durch den
 Präsidenten der Organisation zusammen.
 Art. 21
-In Ausübung ihrer Funktionen werden alle Mitglieder des Exekutivkomitees als Repräsentanten der Organisation und nicht als Vertreter ihrer Länder tätig.
+In Ausübung ihrer Funktionen werden alle Mitglieder des Exekutivkomitees als
+Repräsentanten der Organisation und nicht als Vertreter ihrer Länder tätig.
 12
 
 Interpol-Verordnung
@@ -759,7 +787,8 @@ werden.
 
 Art. 23
 Im Todesfalle oder bei Rücktritt eines Mitgliedes des Exekutivkomitees wählt die
-Generalversammlung einen Vertreter, dessen Mandat zum gleichen Zeitpunkt erlischt wie das seines Vorgängers. Ein Mandat erlischt rechtswirksam, wenn die in
+Generalversammlung einen Vertreter, dessen Mandat zum gleichen Zeitpunkt
+erlischt wie das seines Vorgängers. Ein Mandat erlischt rechtswirksam, wenn die in
 das Exekutivkomitee gewählte Person nicht mehr Delegierter bei der Organisation
 ist.
 Art. 24
@@ -826,7 +855,8 @@ Art. 27
 Das Generalsekretariat besteht aus dem Generalsekretär und dem mit der Durchführung der Arbeiten der Organisation beauftragten Fach- und Verwaltungspersonal.
 Art. 28
 Der Generalsekretär wird auf Vorschlag des Exekutivkomitees von der Generalversammlung für einen Zeitraum von fünf Jahren ernannt. Sein Mandat kann erneuert
-werden, wird jedoch über ein Lebensalter von 65 Jahren hinaus nicht aufrechterhalten. Gleichwohl kann der Generalsekretär sein Mandat vollenden, wenn er die Altersgrenze von 65 Jahren während der Dauer seines Mandats erreicht.
+werden, wird jedoch über ein Lebensalter von 65 Jahren hinaus nicht aufrechterhalten. Gleichwohl kann der Generalsekretär sein Mandat vollenden, wenn er die
+Altersgrenze von 65 Jahren während der Dauer seines Mandats erreicht.
 Er ist aus dem Kreis der Personen zu wählen, die grosse Fachkenntnis in polizeilichen Fragen besitzen.
 Unter aussergewöhnlichen Umständen kann das Exekutivkomitee der Generalversammlung die Beendigung des Mandats des Generalsekretärs vorschlagen.
 Art. 29
@@ -836,9 +866,8 @@ Er legt dem Exekutivkomitee und der Generalversammlung die Vorschläge und Entw�
 Er ist dem Exekutivkomitee und der Generalversammlung verantwortlich.
 Er nimmt mit vollen Rechten an den Verhandlungen der Generalversammlung, des
 Exekutivkomitees und aller von ihnen abhängigen Organe teil.
-In Ausübung seiner Funktionen repräsentiert er die Organisation und nicht ein bestimmtes Land.
-Art. 30
-In Ausübung ihrer Funktionen werden der Generalsekretär und das Personal Weisungen von Regierungen oder von ausserhalb der Organisation stehenden Stellen
+In Ausübung seiner Funktionen repräsentiert er die Organisation und nicht ein
+bestimmtes Land.
 
 14
 
@@ -846,10 +875,15 @@ Interpol-Verordnung
 
 351.21
 
+Art. 30
+In Ausübung ihrer Funktionen werden der Generalsekretär und das Personal Weisungen von Regierungen oder von ausserhalb der Organisation stehenden Stellen
 weder erbitten noch befolgen. Sie werden sich jeder Handlung enthalten, die ihrer
 internationalen Aufgabe abträglich sein könnte.
-Jedes Mitglied der Organisation verpflichtet sich seinerseits, den ausschliesslich internationalen Charakter der Aufgabe des Generalsekretärs und des Personals zu achten und die Ausübung ihres Dienstes nicht zu beeinflussen.
-Jedes Mitglied der Organisation wird ausserdem sein möglichstes tun, um den Generalsekretär und das Personal bei der Erledigung ihrer Aufgaben in jeder Weise zu unterstützen.
+Jedes Mitglied der Organisation verpflichtet sich seinerseits, den ausschliesslich
+internationalen Charakter der Aufgabe des Generalsekretärs und des Personals zu
+achten und die Ausübung ihres Dienstes nicht zu beeinflussen.
+Jedes Mitglied der Organisation wird ausserdem sein möglichstes tun, um den Generalsekretär und das Personal bei der Erledigung ihrer Aufgaben in jeder Weise zu
+unterstützen.
 
 Die Nationalen Zentralbüros
 Art. 31
@@ -880,18 +914,20 @@ Die Berater
 Art. 34
 Zur Erörterung wissenschaftlicher Fragen kann sich die Organisation an «Berater»
 wenden.
-Art. 35
-Die Berater haben eine ausschliesslich beratende Aufgabe.
 15
 
 351.21
 
 Rechtshilfe
 
+Art. 35
+Die Berater haben eine ausschliesslich beratende Aufgabe.
 Art. 36
 Die Berater werden vom Exekutivkomitee auf drei Jahre ernannt. Ihre Ernennung
 gilt erst nach Kenntnisnahme durch die Generalversammlung als vollzogen.
-Die Berater werden aus den Personen ausgewählt, die sich durch ihre Arbeit auf einem die Organisation interessierenden Gebiet internationalen Ruf und Einfluss erworben haben.
+Die Berater werden aus den Personen ausgewählt, die sich durch ihre Arbeit auf
+einem die Organisation interessierenden Gebiet internationalen Ruf und Einfluss
+erworben haben.
 Art. 37
 Einem Berater kann diese Eigenschaft durch Beschluss der Generalversammlung
 entzogen werden.
@@ -905,29 +941,32 @@ den finanziellen Beiträgen der Mitglieder;
 
 b)
 
-Schenkungen, Stiftungen, Unterstützungen und anderen Quellen, deren Annahme das Exekutivkomitee gutheissen muss.
+Schenkungen, Stiftungen, Unterstützungen und anderen Quellen, deren
+Annahme das Exekutivkomitee gutheissen muss.
 
 Art. 39
 Die Generalversammlung bestimmt die Grundsätze der finanziellen Beteiligung der
-Mitglieder und das Maximum der Ausgaben auf Grund des vom Generalsekretär erstellten Voranschlags.
+Mitglieder und das Maximum der Ausgaben auf Grund des vom Generalsekretär
+erstellten Voranschlags.
 Art. 40
 Der Entwurf des Haushaltsplanes der Organisation wird vom Generalsekretär vorbereitet und vom Exekutivkomitee gebilligt. Er tritt nach Annahme durch die Generalversammlung in Kraft.
 Sollte die Generalversammlung den Haushaltsplan nicht verabschieden können, so
 hat das Exekutivkomitee alle erforderlichen Verfügungen im Rahmen des vorangegangenen Haushaltsplanes zu treffen.
 
-Beziehungen zu anderen Organisationen
-Art. 41
-Unter Beachtung der in den Statuten festgelegten Zwecke und Ziele wird die Organisation in allen ihr geeignet scheinenden Fällen zu anderen internationalen zwischenstaatlichen oder nicht-staatlichen Organisationen Beziehungen aufnehmen und mit
-diesen Organisationen zusammenarbeiten.
 16
 
 Interpol-Verordnung
 
 351.21
 
+Beziehungen zu anderen Organisationen
+Art. 41
+Unter Beachtung der in den Statuten festgelegten Zwecke und Ziele wird die Organisation in allen ihr geeignet scheinenden Fällen zu anderen internationalen zwischenstaatlichen oder nicht-staatlichen Organisationen Beziehungen aufnehmen und mit
+diesen Organisationen zusammenarbeiten.
 Ein Abkommen, das ständige Beziehungen zu anderen internationalen zwischenstaatlichen oder nicht-staatlichen Organisationen vorsieht, verpflichtet die Organisation erst nach Billigung durch die Generalversammlung.
 Im Rahmen ihrer Zuständigkeit kann die Organisation die Ansicht internationaler
-nicht-staatlicher Organisationen oder nationaler staatlicher oder nicht-staatlicher Organisationen einholen.
+nicht-staatlicher Organisationen oder nationaler staatlicher oder nicht-staatlicher
+Organisationen einholen.
 Vorbehältlich der Zustimmung durch die Generalversammlung kann das Exekutivkomitee, in dringenden Fällen auch der Generalsekretär, im Rahmen seiner Tätigkeit
 und Zuständigkeit Aufträge oder Aufgaben übernehmen, die von anderen internationalen Einrichtungen oder Stellen ausgehen oder die sich aus der Anwendung internationaler Abkommen ergeben.
 
@@ -936,7 +975,8 @@ Art. 42
 Diese Statuten können auf Vorschlag eines Mitgliedes oder des Exekutivkomitees
 abgeändert werden.
 Abänderungsvorschläge zu diesen Statuten werden den Mitgliedern der Organisation
-mindestens drei Monate vor ihrer Prüfung durch die Generalversammlung vom Generalsekretär zugeleitet.
+mindestens drei Monate vor ihrer Prüfung durch die Generalversammlung vom
+Generalsekretär zugeleitet.
 Abänderungen dieser Statuten müssen von der Generalversammlung mit Zweidrittelmehrheit der Mitglieder der Organisation beschlossen werden.
 Art. 43
 Der französische, englische und spanische Wortlaut dieser Statuten wird als rechtsgültig angesehen.
@@ -944,21 +984,16 @@ Art. 44
 Die Anwendung dieser Statuten ist von der Generalversammlung in einer Geschäftsordnung und deren Anlagen festgelegt, die mit Zweidrittelmehrheit angenommen
 werden.
 
-Übergangsbestimmungen
-Art. 45
-Alle Dienststellen, die die im Anhang37 genannten Länder vertreten haben, werden
-als Mitglieder der Organisation angesehen, wenn sie nicht innerhalb von sechs
-
-37
-
-AS 1987 279
-
 17
 
 351.21
 
 Rechtshilfe
 
+Übergangsbestimmungen
+Art. 45
+Alle Dienststellen, die die im Anhang38 genannten Länder vertreten haben, werden
+als Mitglieder der Organisation angesehen, wenn sie nicht innerhalb von sechs
 Monaten nach Inkrafttreten dieser Statuten durch die zuständige Regierungsstelle
 erklären, dass sie die Statuten nicht annehmen können.
 Art. 46
@@ -974,6 +1009,11 @@ Das gesamte der Internationalen Kriminalpolizeilichen Kommission gehörende
 Vermögen wird auf die Organisation übertragen.
 Art. 49
 In diesen Statuten bedeutet
+
+38
+
+18
+
 –
 
 Organisation: «Internationale Kriminalpolizeiliche Organisation»;
@@ -1001,6 +1041,12 @@ Mitglied (Einzahl) oder Mitglieder (Mehrzahl): ein Mitglied oder mehrere
 Mitglieder der Internationalen Kriminalpolizeilichen Organisation, wie in
 Artikel 14 definiert;
 
+AS 1987 279
+
+Interpol-Verordnung
+
+351.21
+
 –
 
 Delegierter (Einzahl) oder Delegierte (Mehrzahl): die Person oder die Personen, die den Delegationen angehören, wie sie in Artikel 7 vorgesehen sind;
@@ -1008,17 +1054,19 @@ Delegierter (Einzahl) oder Delegierte (Mehrzahl): die Person oder die Personen, 
 –
 
 Delegierter (Einzahl) oder Delegierte im Exekutivkomitee (Mehrzahl): die
-Person oder die Personen, die gemäss Artikel 19 in das Exekutivkomitee gewählt werden.
+Person oder die Personen, die gemäss Artikel 19 in das Exekutivkomitee
+gewählt werden.
 
 Art. 50
 Diese Statuten treten am 13. Juni 1956 in Kraft.
-18
+
+19
 
 351.21
 
-Interpol-Verordnung
+Rechtshilfe
 
-Anhang 1, Beilage38
+Anhang 1, Beilage39
 
 Liste der Länder, auf die die Bestimmungen des Artikels 45
 der Statuten Anwendung finden
@@ -1060,7 +1108,9 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
-38
+39
+
+20
 
 Dominikanische Republik
 Dschibuti
@@ -1140,9 +1190,8 @@ Mongolei
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 11. März 2005 (AS 2005 1351).
 
-19
+Interpol-Verordnung
 
-351.21
 Mosambik
 Myanmar
 Namibia
@@ -1169,9 +1218,7 @@ Ruanda
 Rumänien
 Russland
 
-20
-
-Rechtshilfe
+351.21
 
 Sambia
 São Tomé und Principe
@@ -1225,12 +1272,14 @@ Zentralafrikanische
 Republik
 Zypern
 
-Interpol-Verordnung
+21
 
 351.21
-Anhang 239
 
-Übersetzung40
+Rechtshilfe
+
+Anhang 240
+Übersetzung41
 
 Reglement über die Bearbeitung von Informationen
 für die internationale polizeiliche Zusammenarbeit
@@ -1239,8 +1288,10 @@ In Kraft getreten am 1. Januar 2004
 
 Art. 1
 
-39
 40
+41
+
+22
 
 Begriffsbestimmungen
 
@@ -1287,11 +1338,9 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 11. März 2005 (AS 2005 1351).
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 
-21
+Interpol-Verordnung
 
 351.21
-
-Rechtshilfe
 
 polizeilicher Daten direkt auf dem Interpolweg erhalten und zu diesem
 Zweck mit der Organisation eine Vereinbarung getroffen haben;
@@ -1330,7 +1379,8 @@ Datenbearbeitung: Gesamtheit der automatisierten oder manuellen Arbeitsgänge, d
 vom Zeitpunkt des Eingangs bis zum Zeitpunkt der Löschung, einschliesslich aller dazwischen liegenden Übermittlungsvorgänge, unterzogen werden;
 
 m) konkretes internationales polizeiliches Interesse: alle Daten im Sinne von
-Buchstabe b, die wegen ihres direkten Bezugs zu den in Artikel 3.1 Buchstabe a definierten Aufträgen der Organisation für die Polizei oder für die Strafverfolgungsbehörden von Interesse sein können;
+Buchstabe b, die wegen ihres direkten Bezugs zu den in Artikel 3.1 Buchstabe a definierten Aufträgen der Organisation für die Polizei oder für die
+Strafverfolgungsbehörden von Interesse sein können;
 n)
 
 Meldung: internationale Interpol-Mitteilung, bestehend aus Informationen,
@@ -1347,16 +1397,14 @@ strafrechtlichen Verfolgung und zum Gebrauch in der Gerichts- und Polizeipraxis.
 Art. 2
 a)
 
-22
-
 Verwendungszweck und Geltungsbereich
 In diesem Reglement sind die Bedingungen und die grundsätzlichen Verfahren festgelegt, nach denen Daten durch Interpol oder auf dem Interpolweg
 zum Zweck der internationalen polizeilichen Zusammenarbeit (Art. 3.1) oder
-zu jedem anderen rechtmässigen Verwendungszweck (Art. 3.2) unter Achtung der Grundrechte von Personen nach Artikel 2 der Statuten dieser Orga-
-
-Interpol-Verordnung
+zu jedem anderen rechtmässigen Verwendungszweck (Art. 3.2) unter Achtung der Grundrechte von Personen nach Artikel 2 der Statuten dieser Orga23
 
 351.21
+
+Rechtshilfe
 
 nisation und nach der Allgemeinen Erklärung der Menschenrechte bearbeitet
 werden.
@@ -1372,9 +1420,11 @@ dieses System übermittelten Daten nutzen, sind gehalten, die Bestimmungen
 dieses Reglements sowie der Texte, auf die es verweist, einzuhalten.
 
 Art. 3
-3.1
 
 Zweck der Datenbearbeitung
+
+3.1
+
 Datenbearbeitung zum Zweck der internationalen polizeilichen Zusammenarbeit
 a) Daten werden durch Interpol oder auf dem Interpolweg zwecks Verhütung, Untersuchung und strafrechtlicher Verfolgung von Straftaten des
 gemeinen Rechts nach Artikel 1 Buchstabe a sowie aus den folgenden
@@ -1394,30 +1444,36 @@ Straftaten, die von Unbekannten begangen worden sind, von
 Merkmalen von Verfälschungen und Fälschungen sowie Sicherstellung von Gegenständen, die mit illegalen Geschäften zusammenhängen.
 b) Die Datenbearbeitung nach Buchstabe a kann auch zur Feststellung von
 Bedrohungslagen und zur Identifizierung krimineller Netzwerke vorgenommen werden.
-c) Der Zweck, zu dem Daten bearbeitet werden, ist für jede Datenbank genau zu bezeichnen.
+c) Der Zweck, zu dem Daten bearbeitet werden, ist für jede Datenbank
+genau zu bezeichnen.
 
-23
-
-351.21
 3.2
-
-Art. 4
-4.1
-
-24
-
-Rechtshilfe
 
 Datenbearbeitung zu anderen rechtmässigen Zwecken
 a) Nach Artikel 10.4 kann das Generalsekretariat auch ausserhalb des
 polizeilichen Informationssystems Daten zu anderen rechtmässigen
 Zwecken bearbeiten, etwa aus administrativen Gründen, zur wissenschaftlichen Forschung und für Veröffentlichungen (historischer, statistischer oder journalistischer Art) oder zur Wahrung der Interessen der
-Organisation, von deren Mitgliedern oder deren Personal im Zusammenhang mit einem Strafprozess, einer Schlichtung, im Zuge des einer
+Organisation, von deren Mitgliedern oder deren Personal im Zusam-
+
+24
+
+Interpol-Verordnung
+
+b)
+
+Art. 4
+
+351.21
+
+menhang mit einem Strafprozess, einer Schlichtung, im Zuge des einer
 Rechtsstreitigkeit vorausgehenden Verfahrens, nach einem Gerichtsentscheid oder im Rahmen eines Beschwerdeverfahrens.
-b) Die Bearbeitung von Daten zu diesem Zweck ist Gegenstand einer Ausführungsregelung im Sinne von Artikel 22 Buchstabe b Ziffer 3; darin
+Die Bearbeitung von Daten zu diesem Zweck ist Gegenstand einer Ausführungsregelung im Sinne von Artikel 22 Buchstabe b Ziffer 3; darin
 werden namentlich die für das Speichern der Daten erforderlichen Voraussetzungen und die Aufbewahrungsfrist für die zu den genannten
 Zwecken bearbeiteten Daten festgelegt.
 Rolle des Generalsekretariats
+
+4.1
+
 Allgemeine Bestimmungen
 a) Nach Artikel 26 Buchstabe b der Statuten ist das Generalsekretariat die
 internationale Zentrale zur Bekämpfung der gemeinen Verbrechen und
@@ -1439,33 +1495,43 @@ Generalsekretariats.
 b) Das Generalsekretariat ist auch berechtigt, im Rahmen der ihm übertragenen Aufgaben und der Bestimmungen dieses Reglements alle geeigneten Massnahmen zu ergreifen, die wirksam zur Bekämpfung der
 internationalen Straftaten des gemeinen Rechts beitragen. Zu diesem
 Zweck kann es namentlich um Auskünfte ersuchen (Art. 4.2) oder
-
-Interpol-Verordnung
-
-351.21
-
 Kooperationsvereinbarungen über den Austausch von Daten abschliessen (Art. 4.3).
+
 4.2
 
 Auskunftsersuchen
 In Übereinstimmung mit Artikel 4.1 Buchstabe b und unter Vorbehalt von
 Artikel 4.3 kann das Generalsekretariat namentlich in folgenden Fällen um
 Auskünfte ersuchen:
-a) Es kann davon ausgegangen werden, dass das Ersuchen zur Erreichung
+25
+
+351.21
+
+Rechtshilfe
+
+a)
+b)
+c)
+d)
+
+e)
+4.3
+
+26
+
+Es kann davon ausgegangen werden, dass das Ersuchen zur Erreichung
 der Ziele der Organisation erforderlich und verhältnismässig ist.
-b) Das Ersuchen steht im Zusammenhang mit einem konkreten Verfahren
+Das Ersuchen steht im Zusammenhang mit einem konkreten Verfahren
 oder Projekt.
-c) Anhand des Ersuchens soll sichergestellt werden, dass Daten in Übereinstimmung mit diesem Reglement bearbeitet werden, oder es soll die
+Anhand des Ersuchens soll sichergestellt werden, dass Daten in Übereinstimmung mit diesem Reglement bearbeitet werden, oder es soll die
 Qualität der Daten überprüft werden.
-d) Das Ersuchen richtet sich an eine nationale Stelle mit polizeilichen oder
+Das Ersuchen richtet sich an eine nationale Stelle mit polizeilichen oder
 justiziellen Aufgaben im Bereich der Strafverfolgung, sofern das Nationale Zentralbüro des Landes, zu dem die betreffende Institution gehört,
 sich nicht innerhalb von 45 Tagen nach Erhalt einer entsprechenden
 Nachricht vom Generalsekretariat dagegen ausspricht, dass die betreffende Institution direkt angefragt werden darf; dem zuständigen Nationalen Zentralbüro bleibt das Recht vorbehalten, sich jederzeit dagegen
 auszusprechen, dass eine Auskunft erteilt wird.
-e) Das Ersuchen um Auskunft von einer externen Stelle beeinträchtigt die
+Das Ersuchen um Auskunft von einer externen Stelle beeinträchtigt die
 Unabhängigkeit der Organisation nicht.
-
-4.3
 
 Abschluss von Kooperationsvereinbarungen
 a) Bei regelmässigem Datenaustausch mit einer externen Stelle oder bei
@@ -1478,28 +1544,24 @@ Infomationen die Meinung der Kontrollkommission bezüglich der weiteren Einholun
 Kooperationsvereinbarung über die Bearbeitung personenbezogener Daten ein. Dies gilt namentlich für die in den Artikeln 20.3 Buchstabe a
 und 21 Buchstabe a Ziffer 5 beschriebenen Fälle.
 d) Das Generalsekretariat unterrichtet das Exekutivkomitee über die
-Meinung der Kontrollkommission; das Exekutivkomitee kann der Ausweitung der im Zusammenhang mit einem bestimmten Projekt eingeleiteten Zusammenarbeit zustimmen oder sich gegen eine solche Zusammenarbeit aussprechen, sofern diese nicht bereits angelaufen ist. Dies
+Meinung der Kontrollkommission; das Exekutivkomitee kann der Ausweitung der im Zusammenhang mit einem bestimmten Projekt eingeleiteten Zusammenarbeit zustimmen oder sich gegen eine solche
+Zusammenarbeit aussprechen, sofern diese nicht bereits angelaufen ist.
+Dies gilt namentlich für die in den Artikeln 20.3 Buchstabe b und 21
+Buchstabe a Ziffer 6 beschriebenen Fälle.
+e) Für eine regelmässige Zusammenarbeit mit einer internationalen Organisation nach Artikel 41 der Statuten holt das Generalsekretariat die
+Genehmigung der Generalversammlung ein; es hält sich an das Reglement über den Zugriff einer zwischenstaatlichen Organisation auf das
+Telekommunikationsnetz und die Datenbanken von Interpol.
 
-25
-
-351.21
-
-Rechtshilfe
-
-e)
+Interpol-Verordnung
 
 f)
 
 4.4
 
 Art. 5
-a)
 
-26
+351.21
 
-gilt namentlich für die in den Artikeln 20.3 Buchstabe b und 21 Buchstabe a Ziffer 6 beschriebenen Fälle.
-Für eine regelmässige Zusammenarbeit mit einer internationalen Organisation nach Artikel 41 der Statuten holt das Generalsekretariat die Genehmigung der Generalversammlung ein; es hält sich an das Reglement
-über den Zugriff einer zwischenstaatlichen Organisation auf das Telekommunikationsnetz und die Datenbanken von Interpol.
 Das Generalsekretariat erstellt jährlich eine Liste der Stellen, mit denen
 Kooperationsvereinbarungen über die Bearbeitung von Daten geschlossen worden sind, und leitet diese der Generalversammlung und der Kontrollkommission zwecks Kenntnisnahme zu.
 
@@ -1522,6 +1584,9 @@ Daten, namentlich im Hinblick auf die Richtigkeit dieser Daten und ihre
 Relevanz im Zusammenhang mit dem Zweck, zu dem sie übermittelt
 worden sind.
 Rolle der Stellen, die Daten übermitteln
+
+a)
+
 Die Nationalen Zentralbüros, die berechtigten nationalen Institutionen, die
 berechtigten internationalen Stellen und die berechtigten privaten Stellen
 sind weiterhin für die Daten verantwortlich, die von ihnen über das polizeiliche Informationssystem übermittelt werden und in den Dateien der Organisation gespeichert werden können. In diesem Zusammenhang sind sie gehalten, alle erforderlichen Massnahmen zu ergreifen, um:
@@ -1529,20 +1594,23 @@ sind weiterhin für die Daten verantwortlich, die von ihnen über das polizeilic
 Organisation bearbeitet werden zu können;
 2. die Richtigkeit und Relevanz der Daten zu gewährleisten und das Generalsekretariat über alle bezüglich der Daten erforderlichen Änderungen
 oder Vernichtungen zu benachrichtigen oder solche Änderungen oder
-
-Interpol-Verordnung
-
-351.21
-
 Vernichtungen vorzunehmen, wenn sie selbst die Daten in eine der
 Interpol-Datenbanken eingeben haben.
+
 b)
 
 Die Nationalen Zentralbüros, die berechtigten nationalen Institutionen, die
-berechtigten internationalen Stellen und die berechtigten privaten Stellen behalten die Kontrolle über die Daten, die von ihnen über das polizeiliche Informationssystem übermittelt werden und die in den Dateien der Organisation gespeichert werden können. Zu diesem Zweck behalten sie die Kontrolle
+berechtigten internationalen Stellen und die berechtigten privaten Stellen
+behalten die Kontrolle über die Daten, die von ihnen über das polizeiliche
+Informationssystem übermittelt werden und die in den Dateien der Organisation gespeichert werden können. Zu diesem Zweck behalten sie die Kontrolle
 über die Zugriffsrechte bezüglich dieser Daten, vorbehaltlich zusätzlicher
-Beschränkungen, die ihnen das Generalsekretariat nach Artikel 8 Buchstabe
-b auferlegen könnte.
+27
+
+351.21
+
+Rechtshilfe
+
+Beschränkungen, die ihnen das Generalsekretariat nach Artikel 8 Buchstabe b auferlegen könnte.
 1. Eine Datenquelle kann innerhalb von 45 Tagen ab der Benachrichtigung
 durch das Generalsekretariat Widerspruch einlegen:
 i) gegen den Zugriff einer neuen Stelle (Nationales Zentralbüro,
@@ -1552,16 +1620,15 @@ ii) gegen das Herunterladen von Daten aus einer Interpol-Datenbank
 in eine nationale Datenbank.
 2. Die Datenquelle behält die Möglichkeit, gegen einen oder beide der in
 Ziffer 1 genannten Vorgänge Widerspruch einzulegen.
-
 c)
-
-Vor der Nutzung von über das polizeiliche Informationssystem erlangten Daten müssen die Nationalen Zentralbüros, die berechtigten nationalen Institutionen, die berechtigten internationalen Stellen und die berechtigten privaten
-Stellen, die Informationen auf dem Interpolweg erlangt haben, sich beim Generalsekretariat und bei der Datenquelle versichern, dass die betreffenden
-Daten noch korrekt und relevant sind.
 
 Art. 6
 6.1
 
+Vor der Nutzung von über das polizeiliche Informationssystem erlangten
+Daten müssen die Nationalen Zentralbüros, die berechtigten nationalen Institutionen, die berechtigten internationalen Stellen und die berechtigten privaten Stellen, die Informationen auf dem Interpolweg erlangt haben, sich beim
+Generalsekretariat und bei der Datenquelle versichern, dass die betreffenden
+Daten noch korrekt und relevant sind.
 Die Datenbanken der Organisation
 Unterschiedliche Kategorien von Datenbanken
 Das polizeiliche Informationssystem besteht aus den folgenden Datenbanken, in denen die über das Netzwerk der Organisation übermittelten und eingegangenen Daten gespeichert werden können:
@@ -1576,25 +1643,23 @@ Daten enthalten, die auf Grund ihres besonderen Charakters nicht
 direkt in der zentralen Datenbank gespeichert werden können.
 2. Auszüge: Hier handelt es sich um Datenbanken, die mit dem Indexierungssystem gemäss Artikel 6.1 Buchstabe d verbunden sein
 können und Daten enthalten, die in einer anderen Datenbank der
-27
-
-351.21
-
-Rechtshilfe
-
-c)
-d)
-
-6.2
-
-28
-
 Organisation bearbeitet und dann in diese Datenbank hineinkopiert
 wurden.
 3. Die autonomen Datenbanken: Diese sind aus Sicherheitsgründen
 nicht über das Indexierungssystem mit der zentralen Datenbank
 verbunden.
-Analysedateien: Arbeitsdateien, die zum Zweck der kriminalpolizeilichen Analyse im Sinne von Artikel 1 Buchstabe o angelegt wurden.
+c) Analysedateien: Arbeitsdateien, die zum Zweck der kriminalpolizeilichen Analyse im Sinne von Artikel 1 Buchstabe o angelegt wurden.
+
+28
+
+Interpol-Verordnung
+
+d)
+
+6.2
+
+351.21
+
 Indexierungssystem: ein automatisiertes System, mit dem die im polizeilichen Informationssystem enthaltenen Daten und Datenbanken miteinander verknüpft werden können, um die Verwaltung der Daten und
 die Datensuche zu erleichtern oder um die Benutzerinnen und Benutzer
 zu informieren, wo Daten gespeichert werden können, namentlich zur
@@ -1627,18 +1692,16 @@ Daten beeinträchtigt werden.
 d) Eine solche Datenbank könnte namentlich eingerichtet werden, um
 besonders schützenswerte Daten zu bearbeiten, oder auf Grund der
 besonderen Vertraulichkeit des behandelten Gegenstands.
+e) Die zusätzlichen Bedingungen, unter denen Datenbanken eingerichtet
+oder gelöscht werden können, werden in einer Ausführungsregelung
+nach Artikel 22 festgelegt.
 
-Interpol-Verordnung
-
-e)
-
-Art. 7
+29
 
 351.21
 
-Die zusätzlichen Bedingungen, unter denen Datenbanken eingerichtet
-oder gelöscht werden können, werden in einer Ausführungsregelung
-nach Artikel 22 festgelegt.
+Art. 7
+
 Das Recht, Daten zu bearbeiten
 
 a)
@@ -1659,6 +1722,10 @@ personenbezogenen Daten und den Zugriff auf solche Daten an die Kontrollkommissi
 
 Art. 8
 
+30
+
+Rechtshilfe
+
 Vertraulichkeit von Daten
 
 a)
@@ -1670,15 +1737,18 @@ klassifiziert die Information.
 
 b)
 
-Das Generalsekretariat kann der Information eine höhere Vertraulichkeitsstufe als von der Datenquelle angegeben zuteilen; dies im Hinblick auf das Risiko, das sich aus der Bearbeitung und insbesondere aus der Weitergabe der
-Daten für die internationale polizeiliche Zusammenarbeit oder für die Organisation, deren Personal und deren Mitgliedstaaten ergibt.
+Das Generalsekretariat kann der Information eine höhere Vertraulichkeitsstufe als von der Datenquelle angegeben zuteilen; dies im Hinblick auf das
+Risiko, das sich aus der Bearbeitung und insbesondere aus der Weitergabe
+der Daten für die internationale polizeiliche Zusammenarbeit oder für die
+Organisation, deren Personal und deren Mitgliedstaaten ergibt.
 
 c)
 
 Das Generalsekretariat bestimmt in gleicher Weise die Vertraulichkeitsstufe
 für den Mehrwert, den es für eine Information erbringt, insbesondere wenn
 es Analysearbeiten durchführt oder eine Ausschreibung herausgibt; es muss
-jedenfalls die Beschränkungen für die Weiterleitung von Informationen, welche die in der Analyse genannte Datenquelle bezüglich der betreffenden Information gewählt hat, respektieren.
+jedenfalls die Beschränkungen für die Weiterleitung von Informationen, welche die in der Analyse genannte Datenquelle bezüglich der betreffenden
+Information gewählt hat, respektieren.
 
 d)
 
@@ -1691,18 +1761,17 @@ Das Generalsekretariat kann, wann immer dies notwendig erscheint, in
 Absprache mit den betroffenen Stellen Äquivalenztabellen für die von ihm
 und von den Nationalen Zentralbüros, den berechtigten nationalen Institutionen, den berechtigten internationalen Stellen oder den berechtigten privaten
 Stellen angewandten Klassifizierungen erstellen.
-29
 
-351.21
 f)
+
+In den Ausführungsbestimmungen werden die unterschiedlichen Vertraulichkeitsstufen von Daten festgelegt und die zu den jeweiligen Vertraulichkeitsstufen gehörenden Bedingungen angegeben.
+
+Interpol-Verordnung
 
 Art. 9
 
-30
+351.21
 
-Rechtshilfe
-
-In den Ausführungsbestimmungen werden die unterschiedlichen Vertraulichkeitsstufen von Daten festgelegt und die zu den jeweiligen Vertraulichkeitsstufen gehörenden Bedingungen angegeben.
 Datenbearbeitungssicherheit
 
 a)
@@ -1742,12 +1811,8 @@ Das Personal von Interpol ist verpflichtet, die Vertraulichkeit und Sicherheit
 der von der Organisation bearbeiteten Daten zu wahren. Das Generalsekretariat erlässt Ausführungsbestimmungen, welche die Pflichten des InterpolPersonals in Bezug auf den Schutz und die Kontrolle der Vertraulichkeit und
 Sicherheit ihrer Datenbestände in Übereinstimmung mit Artikel 22 Buchstabe b Ziffer 1 regeln.
 
-Interpol-Verordnung
-
 Art. 10
 10.1
-
-351.21
 
 Allgemeine Bedingungen für die Bearbeitung von Daten
 Allgemeine Bestimmungen
@@ -1758,16 +1823,37 @@ entsprechenden Reglementen der Organisation.
 2. Die Bearbeitung steht mit einem der in Artikel 3 genannten
 Zwecke und mit den Anforderungen nach Artikel 2 in Einklang.
 3. Die Bearbeitung ist relevant und steht in Zusammenhang mit Fällen von konkretem internationalem polizeilichem Interesse.
-4. Die Bearbeitung beeinträchtigt weder die Ziele noch das Ansehen
-oder die Interessen der Organisation, noch die Vertraulichkeit (gemäss Art. 8) oder die Sicherheit (gemäss Art. 9) der Daten.
+31
+
+351.21
+
+Rechtshilfe
+
+4.
+
+b)
+
+c)
+
+d)
+
+e)
+
+10.2
+
+32
+
+Die Bearbeitung beeinträchtigt weder die Ziele noch das Ansehen
+oder die Interessen der Organisation, noch die Vertraulichkeit
+(gemäss Art. 8) oder die Sicherheit (gemäss Art. 9) der Daten.
 5. Die betreffende Datenquelle hat die Daten gemäss den in ihrem
 Land geltenden gesetzlichen Bestimmungen, in Übereinstimmung
 mit den internationalen Abkommen, die dieses Land unterzeichnet
 hat, und gemäss den Interpol-Statuten bearbeitet.
-b) Die betreffenden Daten gelten a priori als korrekt und relevant, wenn sie
+Die betreffenden Daten gelten a priori als korrekt und relevant, wenn sie
 von einem Nationalen Zentralbüro, einer berechtigten nationalen
 Institution, einer berechtigten internationalen Stelle oder einer berechtigten privaten Stelle übermittelt werden.
-c) Falls Zweifel daran bestehen, dass die oben genannten Kriterien für die
+Falls Zweifel daran bestehen, dass die oben genannten Kriterien für die
 Bearbeitung von Daten erfüllt sind, hält das Generalsekretariat mit der
 entsprechenden Datenquelle oder auch – gemäss Artikel 12 Buchstabe a
 – mit dem von der Information betroffenen Nationalen Zentralbüro
@@ -1778,22 +1864,15 @@ zwecks Erlangung ergänzender Informationen, die das Verbleiben im
 polizeilichen Informationssystem erlauben, gespeichert werden. Dies
 kann insbesondere dann der Fall sein, wenn es sich bei der Datenquelle
 um eine externe Stelle handelt.
-d) Das Generalsekretariat trifft − unter Beachtung der Grundrechte der
+Das Generalsekretariat trifft − unter Beachtung der Grundrechte der
 Personen, auf die sich die Daten beziehen, in Übereinstimmung mit
 Artikel 2 der Interpol-Statuten und der Allgemeinen Erklärung der
 Menschenrechte − jede geeignete vorsorgliche Massnahme zur Vermeidung direkter oder indirekter Schädigung, welche die Information bei
 den Mitgliedstaaten, der Organisation oder deren Personal verursachen
 könnte.
-e) Die Bearbeitung von Daten in der zentralen Datenbank und in den spezialisierten Datenbanken, insbesondere in denjenigen für Dateien kriminalpolizeilicher Analyse, ist Gegenstand von Ausführungsbestimmungen, die gemäss Artikel 22 Buchstabe b Ziffer 2 den Zweck der
+Die Bearbeitung von Daten in der zentralen Datenbank und in den spezialisierten Datenbanken, insbesondere in denjenigen für Dateien kriminalpolizeilicher Analyse, ist Gegenstand von Ausführungsbestimmungen, die gemäss Artikel 22 Buchstabe b Ziffer 2 den Zweck der
 betreffenden Datenbank, die Art der darin allenfalls zu speichernden
 Daten und der darin anzuwendenden Datenbearbeitungsmethoden festlegen sollen.
-31
-
-351.21
-
-Rechtshilfe
-
-10.2
 
 Bestimmungen über besonders schützenswerte Daten
 a) Besonders schützenswerte Daten gleich welcher Art und ungeachtet des
@@ -1802,10 +1881,18 @@ Datenträgers, auf dem sie gespeichert sind, dürfen nur bearbeitet werden, wenn
 sind für das Erreichen der Ziele der Organisation und der Zwecke
 der Datenbearbeitung nach Artikel 3 Buchstabe a;
 2. sie mit einer oder mehreren von Interpol bearbeiteten Informationen in Zusammenhang stehen;
-3. sie objektiv dargestellt sind und keine Wertungen oder diskriminierenden Bemerkungen enthalten.
-b) Die Bearbeitung solcher Daten ist Gegenstand von Ausführungsbestimmungen nach Artikel 22 Buchstabe b Ziffer 4.
 
+Interpol-Verordnung
+
+351.21
+
+3.
+
+b)
 10.3
+
+sie objektiv dargestellt sind und keine Wertungen oder diskriminierenden Bemerkungen enthalten.
+Die Bearbeitung solcher Daten ist Gegenstand von Ausführungsbestimmungen nach Artikel 22 Buchstabe b Ziffer 4.
 
 Bestimmungen über kopierte Daten
 Das Generalsekretariat darf Daten nur dann in einen Auszug (wie in Art. 6.1
@@ -1824,8 +1911,6 @@ c) Die Daten müssen genau kopiert werden.
 
 10.4
 
-32
-
 Bestimmungen über die Bearbeitung von Daten zu anderen rechtmässigen
 Zwecken (siehe Art. 3.2)
 a) Das Generalsekretariat darf Daten zu anderen rechtmässigen Zwecken
@@ -1835,10 +1920,6 @@ werden. Daten, die in einer solchen Datenbank bearbeitet werden, dürfen nicht f
 b) Die Bedingungen und Methoden für die Bearbeitung von Daten zu
 anderen rechtmässigen Zwecken werden in Ausführungsbestimmungen
 nach Artikel 22 festgelegt.
-
-Interpol-Verordnung
-
-351.21
 
 10.5
 
@@ -1850,9 +1931,16 @@ Buchstabe b Ziffer 5 genannten Ausführungsbestimmungen herausgegeben.
 b) Vor der Herausgabe und der Verbreitung einer Ausschreibung, insbesondere an andere Stellen als die Nationalen Zentralbüros, beurteilt das
 Generalsekretariat, ob dies im Lichte der Artikel 2 und 3 und der im
 Hinblick auf mögliche Gefährdungen der internationalen polizeilichen
-Zusammenarbeit, der Organisation, ihres Personals und ihrer Mitgliedstaaten erforderlichen Sicherheitsmassnahmen notwendig und ratsam
-ist.
+Zusammenarbeit, der Organisation, ihres Personals und ihrer Mitglied-
 
+33
+
+351.21
+
+Rechtshilfe
+
+staaten erforderlichen Sicherheitsmassnahmen notwendig und ratsam
+ist.
 Art. 11
 
 Allgemeine Verfahrensweisen für die Bearbeitung von Daten
@@ -1882,18 +1970,16 @@ mehrere Personen, die in einen oder mehrere von Interpol bearbeitete kriminalpol
 oder sein könnten, so verknüpft es diese Daten miteinander, sofern sich die
 Datenquelle nicht ausdrücklich gegen eine solche Verknüpfung ausspricht.
 
-33
-
-351.21
 Art. 12
-
-Rechtshilfe
 
 Fälle, in denen das Generalsekretariat mit der Datenquelle
 Rücksprache nehmen muss
 
 Das Generalsekretariat muss in folgenden Fällen mit der Datenquelle Rücksprache
 nehmen:
+
+34
+
 a)
 
 wenn das Generalsekretariat Gründe zur Annahme hat, dass die in diesem
@@ -1914,7 +2000,15 @@ Daten zu einer Person, die Gegenstand einer Ausschreibung ist oder gesucht
 wird, weiter aufbewahrt werden müssen, noch nicht auf die Rückfrage des
 Generalsekretariates geantwortet hat, wiederholt dieses seine Anfrage.
 
+Interpol-Verordnung
+
 Art. 13
+
+351.21
+
+Berechnung der Frist für die Prüfung der Notwendigkeit
+der Aufbewahrung von Daten
+
 a)
 
 Die Frist für die Prüfung der Notwendigkeit einer weiteren Aufbewahrung
@@ -1932,24 +2026,17 @@ von Daten, gleich welcher Art und auf welchem Datenträger, betreffend eine
 Person, die gesucht wird oder Gegenstand eines internationalen Auskunftsersuchens ist, wird während der Zeit, in der der betreffenden Person im Rahmen eines gerichtlichen Strafverfahrens die Freiheit entzogen wird, ausgesetzt.
 
 Art. 14
-a)
-
-34
-
-Berechnung der Frist für die Prüfung der Notwendigkeit
-der Aufbewahrung von Daten
 
 Verlängerung der Frist für die Prüfung der Notwendigkeit
 der Aufbewahrung von Daten
-Wenn Daten mit einem anderen Datensatz betreffend die gleiche oder mehrere gleiche Personen verknüpft sind, die an einem oder mehreren miteinander
-in Verbindung stehenden Fällen beteiligt oder vermutlich beteiligt sind oder
-sein könnten, kann das Generalsekretariat die Frist für die Prüfung der Notwendigkeit einer weiteren Aufbewahrung dieser Daten bis zum Ablauf der
-Frist für die Prüfung der Notwendigkeit der weiteren Aufbewahrung jenes
-anderen Datensatzes verlängern.
 
-Interpol-Verordnung
+a)
 
-351.21
+Wenn Daten mit einem anderen Datensatz betreffend die gleiche oder mehrere gleiche Personen verknüpft sind, die an einem oder mehreren miteinander in Verbindung stehenden Fällen beteiligt oder vermutlich beteiligt sind
+oder sein könnten, kann das Generalsekretariat die Frist für die Prüfung der
+Notwendigkeit einer weiteren Aufbewahrung dieser Daten bis zum Ablauf
+der Frist für die Prüfung der Notwendigkeit der weiteren Aufbewahrung
+jenes anderen Datensatzes verlängern.
 
 b)
 
@@ -1960,7 +2047,8 @@ der Frist davon in Kenntnis gesetzt hat, dass es notwendig ist, die betreffenden
 2. wenn die Datenquelle nicht um Verlängerung der Frist für die Prüfung
 der Notwendigkeit der Aufbewahrung der Daten ersucht hat, diese aber
 nach Ansicht des Generalsekretariates weiterhin relevant und von
-konkretem internationalem polizeilichem Interesse sind; hat sich die Datenquelle jedoch grundsätzlich dagegen ausgesprochen, dass im Falle
+konkretem internationalem polizeilichem Interesse sind; hat sich die
+Datenquelle jedoch grundsätzlich dagegen ausgesprochen, dass im Falle
 eines Schweigens der Datenquelle das Generalsekretariat die Frist für
 die Prüfung der Notwendigkeit der Aufbewahrung der betreffenden
 Daten verlängern darf, so ist die Fristverlängerung nicht möglich;
@@ -1969,11 +2057,20 @@ Grund technischer, mechanischer oder anderer Bedingungen, die die
 Übermittlung von Informationen verhindern, wahrscheinlich nicht mehr
 aktualisieren wird und das Generalsekretariat der Ansicht ist, dass die
 Daten weiterhin relevant und von konkretem internationalem polizeilichem Interesse sind;
-4. wenn der ursprüngliche Zweck der Speicherung der betreffenden Daten
+35
+
+351.21
+
+Rechtshilfe
+
+4.
+
+wenn der ursprüngliche Zweck der Speicherung der betreffenden Daten
 über eine Person, die gesucht wird oder Gegenstand eines Auskunftsersuchens ist, nach Artikel 15.2 Buchstabe c Ziffer 2 und vorbehaltlich
 der Bestimmungen von Artikel 15 Buchstabe c Ziffer 3 erfüllt ist, das
 Generalsekretariat aber ausnahmsweise der Ansicht ist, dass die Daten
-weiterhin relevant und von konkretem internationalem polizeilichem Interesse sind.
+weiterhin relevant und von konkretem internationalem polizeilichem
+Interesse sind.
 
 c)
 
@@ -1994,28 +2091,18 @@ Bei Ablauf einer Frist für die Prüfung der Notwendigkeit der Aufbewahrung
 von Daten wendet das Generalsekretariat Artikel 14 Buchstaben a–d an.
 
 Art. 15
-15.1
 
 Veränderung, Sperrung und Vernichtung von Daten
+
+15.1
+
 Auf Initiative der Datenquelle
 a) Auf Ersuchen der Datenquelle ändert, sperrt oder vernichtet das Generalsekretariat den Zugriff auf Daten in Übereinstimmung mit diesem
 Reglement und in dessen Rahmen; die übrigen Bestimmungen dieses
 Artikels 15 bleiben vorbehalten.
-35
-
-351.21
-
-Rechtshilfe
-
-b)
-
-15.2
-
-36
-
-Sind mehrere Stellen die Quelle derselben Daten und ersucht nur eine
+b) Sind mehrere Stellen die Quelle derselben Daten und ersucht nur eine
 von ihnen um Änderung, Sperrung oder Vernichtung der Daten, so fragt
-das Generalsekretariat bei den anderen in Artikel 1 Buchstaben e-h
+das Generalsekretariat bei den anderen in Artikel 1 Buchstaben e–h
 genannten Stellen an, ob sie dies ebenfalls wünschen:
 1. Wenn ja, werden die Daten wunschgemäss geändert, gesperrt oder
 vernichtet;
@@ -2025,6 +2112,8 @@ Ersuchen um Vernichtung von Daten vor, so ist der Name der
 Datenquelle, die diesen Wunsch geäussert hat, aus der Liste der
 Quellen der betreffenden Daten zu entfernen.
 
+15.2
+
 Auf Initiative einer anderen Stelle als der Datenquelle
 a) Wird ein Ersuchen um Änderung, Sperrung oder Vernichtung von
 Daten von einer anderen Stelle als einer der Datenquellen übermittelt,
@@ -2033,42 +2122,44 @@ Bearbeitung der betreffenden Daten erfüllt sind. Es nimmt dann mit der
 Datenquelle oder jedem allenfalls betroffenen Nationalen Zentralbüro
 Rücksprache und ergreift alle sonstigen geeigneten Massnahmen, um
 festzustellen, ob es möglich und notwendig ist, wunschgemäss vorzugehen.
-b) Nach Rücksprache mit der Datenquelle oder mit dem betroffenen Nationalen Zentralbüro nach den Artikeln 10.1 Buchstabe c und 12 Buchstabe a ändert, sperrt oder vernichtet das Generalsekretariat in Übereinstimmung mit Artikel 2 der Statuten der Organisation Daten auf eigene
+
+36
+
+Interpol-Verordnung
+
+b)
+
+c)
+
+15.3
+
+351.21
+
+Nach Rücksprache mit der Datenquelle oder mit dem betroffenen Nationalen Zentralbüro nach den Artikeln 10.1 Buchstabe c und 12 Buchstabe a ändert, sperrt oder vernichtet das Generalsekretariat in Übereinstimmung mit Artikel 2 der Statuten der Organisation Daten auf eigene
 Initiative, wenn relevante und konkrete Gründe für die Annahme vorliegen, dass die Aufbewahrung der Daten oder die Aufrechterhaltung des
-Rechts auf Zugriff auf die Daten gegen eines der Kriterien für die Datenbearbeitung, die in diesem Reglement und in den Texten, auf die es
-verweist, enthalten sind, verstossen könnte oder dass die internationale
-polizeiliche Zusammenarbeit, die Organisation, deren Personal oder die
-Grundrechte der Person, auf die sich die Daten beziehen, beeinträchtigt
-werden könnten.
-c) Ausserdem vernichtet das Generalsekretariat, vorbehaltlich der Bestimmungen von Artikel 16.2, in folgenden Fällen Daten in jeglicher Form:
+Rechts auf Zugriff auf die Daten gegen eines der Kriterien für die
+Datenbearbeitung, die in diesem Reglement und in den Texten, auf die
+es verweist, enthalten sind, verstossen könnte oder dass die internationale polizeiliche Zusammenarbeit, die Organisation, deren Personal oder die Grundrechte der Person, auf die sich die Daten beziehen,
+beeinträchtigt werden könnten.
+Ausserdem vernichtet das Generalsekretariat, vorbehaltlich der Bestimmungen von Artikel 16.2, in folgenden Fällen Daten in jeglicher Form:
 1. Der Zweck, zu dem die Daten bearbeitet wurden, wurde vorbehaltlich der Bestimmungen von Artikel 14 Buchstabe b Ziffer 4 und
 der nachstehenden Ziffer 2 erfüllt.
-2. Spätestens fünf Jahre nach in Anwendung von Artikel 14 Buchstabe b Ziffer 4 erfolgtem Aufschub der Frist für die Prüfung der Notwendigkeit der Aufbewahrung der betreffenden Daten.
+2. Spätestens fünf Jahre nach in Anwendung von Artikel 14 Buchstabe b Ziffer 4 erfolgtem Aufschub der Frist für die Prüfung der
+Notwendigkeit der Aufbewahrung der betreffenden Daten.
 3. Das Generalsekretariat hat konkrete Gründe für die Annahme, dass
 die Person, die gesucht wird oder Gegenstand eines internationalen
 Auskunftsersuchens ist, vom Tatverdacht befreit wurde, der zur
 Speicherung der Daten geführt hatte, oder gestorben ist oder lebend
-oder tot aufgefunden wurde im Falle der Suche nach einer verschwundenen Person aus familiärem Interesse; es wird davon
-
-Interpol-Verordnung
-
-4.
-5.
-
-351.21
-
-ausgegangen, dass das Generalsekretariat in einem solchen Fall in
+oder tot aufgefunden wurde im Falle der Suche nach einer verschwundenen Person aus familiärem Interesse; es wird davon ausgegangen, dass das Generalsekretariat in einem solchen Fall in
 Übereinstimmung mit Artikel 15.2 Buchstabe a vorgängig alle
 sonstigen geeigneten Massnahmen getroffen hat, um von der
 Datenquelle die betreffenden Elemente bestätigt zu erhalten.
-Die Datenquelle oder das Land, zu dem diese gehört, kann vorbehaltlich der Bestimmungen von Artikel 14 Buchstabe b Ziffer 3 die
-Daten nicht mehr aktualisieren.
-Die Frist für die Prüfung der Notwendigkeit der Aufbewahrung
+4. Die Datenquelle oder das Land, zu dem diese gehört, kann vorbehaltlich der Bestimmungen von Artikel 14 Buchstabe b Ziffer 3
+die Daten nicht mehr aktualisieren.
+5. Die Frist für die Prüfung der Notwendigkeit der Aufbewahrung
 von Daten ist abgelaufen, und die Stelle, die zuvor um Verbreitung
 der betreffenden Daten ersuchte, hat jetzt nicht um weitere Aufbewahrung ersucht, und das Generalsekretariat hat die Anwendung
 von Artikel 14 Buchstabe b Ziffer 3 nicht für notwendig oder möglich befunden.
-
-15.3
 
 Sonderbestimmungen zu Fahndungsausschreibungen
 a) Wenn die Daten, auf die sich eine Fahndungsausschreibung stützt,
@@ -2076,7 +2167,15 @@ geändert werden, beurteilt das Generalsekretariat die Notwendigkeit der
 Aufbewahrung dieser Ausschreibung. Gegebenenfalls wird sie geändert.
 b) Wenn die Daten, auf die sich eine Fahndungsausschreibung stützt, vernichtet werden, muss das Generalsekretariat auch die Ausschreibung
 vernichten.
-c) Wenn das Generalsekretariat eine Ausschreibung annulliert, kann es die
+37
+
+351.21
+
+Rechtshilfe
+
+c)
+
+Wenn das Generalsekretariat eine Ausschreibung annulliert, kann es die
 Daten, auf die sich diese Ausschreibung oder Personenbeschreibung
 stützt gemäss Artikel 14 Buchstabe a Ziffer 5 während höchstens fünf
 Jahren aufbewahren; ausgenommen sind Fälle nach Artikel 15.2 Buchstabe c Ziffer 3.
@@ -2103,29 +2202,17 @@ der Daten an;
 3. ändert, sperrt oder vernichtet es in derselben Weise alle Kopien der
 betreffenden Daten in anderen Datenbanken des polizeilichen
 Informationssystems der Organisation;
-37
-
-351.21
-
-Rechtshilfe
-
-4.
-
-16.2
-
-Art. 17
-17.1
-
-38
-
-beurteilt es die Folgen dieser Massnahme für alle Vorgänge der
+4. beurteilt es die Folgen dieser Massnahme für alle Vorgänge der
 Bearbeitung der betroffenen und mit ihnen verbundenen Daten.
 Nötigenfalls trifft es alle erforderlichen Massnahmen.
 
+16.2
+
 Aufbewahrung einzelner Datenelemente
 a) Vernichtet das Generalsekretariat Daten, so kann es dennoch:
-1. die Angaben, die für die Identifizierung der betroffenen Person unbedingt erforderlich sind, den Namen der Datenquelle und die nähere Bezeichnung der Straftat in einer speziellen Datenbank weiter
-aufbewahren, um eine anfragende Stelle an die Datenquelle zu
+1. die Angaben, die für die Identifizierung der betroffenen Person
+unbedingt erforderlich sind, den Namen der Datenquelle und die
+nähere Bezeichnung der Straftat in einer speziellen Datenbank weiter aufbewahren, um eine anfragende Stelle an die Datenquelle zu
 verweisen, sofern sich diese nicht ausdrücklich der Aufbewahrung
 solcher Datenelemente widersetzt hat;
 2. die Datenelemente weiter aufbewahren, die es ermöglichen, die
@@ -2133,12 +2220,25 @@ unerlaubte oder irrtümliche Bearbeitung der betreffenden Daten zu
 verhindern;
 3. die zur Verfolgung eines jeden rechtmässigen Zwecks gemäss
 Artikel 3.2 benötigten Informationen weiter aufbewahren.
-b) Ist die Vernichtung von Datenelementen auf Grund der damit verbundenen Kosten und des damit verbundenen Arbeitsaufwands nicht möglich, so ergreift das Generalsekretariat alle geeigneten Massnahmen, um
-die betreffenden Daten unlesbar zu machen, um den Zugriff auf die
-Daten und deren Verwendung für kriminalpolizeiliche Ermittlungen zu
-verhindern oder um deutlich darauf hinzuweisen, dass die Daten als
-nicht existent zu gelten haben.
-c) Kopien von Benachrichtigungen des Generalsekretariats darüber, dass
+b) Ist die Vernichtung von Datenelementen auf Grund der damit verbundenen Kosten und des damit verbundenen Arbeitsaufwands nicht möglich,
+so ergreift das Generalsekretariat alle geeigneten Massnahmen, um die
+betreffenden Daten unlesbar zu machen, um den Zugriff auf die Daten
+und deren Verwendung für kriminalpolizeiliche Ermittlungen zu ver-
+
+38
+
+Interpol-Verordnung
+
+c)
+
+Art. 17
+17.1
+
+351.21
+
+hindern oder um deutlich darauf hinzuweisen, dass die Daten als nicht
+existent zu gelten haben.
+Kopien von Benachrichtigungen des Generalsekretariats darüber, dass
 Daten vernichtet wurden, oder von Dokumenten, wonach bestimmte
 Daten innerhalb der nächsten drei Monate aus der Interpol-Datenbank
 vernichtet werden, werden in einer Datenbank mit administrativen
@@ -2146,6 +2246,7 @@ Informationen aufbewahrt, um in Übereinstimmung mit den Bestimmungen von Artike
 diese Kopien von Benachrichtigungen nicht für kriminalpolizeiliche
 Ermittlungen verwenden.
 Voraussetzungen und Fälle der Datenübermittlung
+
 Allgemeine Bemerkungen
 a) Vorbehaltlich der Bestimmungen dieses Reglements und der Texte, auf
 die es verweist, darf das Generalsekretariat Daten übermitteln, wenn
@@ -2154,27 +2255,15 @@ alle folgenden Voraussetzungen erfüllt sind:
 polizeilichen Zusammenarbeit nach Artikel 3 und erfolgt innerhalb
 der Grenzen von Artikel 2.
 2. Die Datenübermittlung erfolgt auf begründetes Ersuchen oder auf
-eigene Initiative an ein Nationales Zentralbüro, eine berechtigte nationale Institution, eine berechtigte internationale Stelle oder eine
-berechtigte private Stelle, wobei davon ausgegangen wird, dass:
-
-Interpol-Verordnung
-
-351.21
-
-i)
-
-b)
-c)
-
-d)
-
-e)
-
-f)
-
-das Generalsekretariat auch im Falle eines begründeten Ersuchens die ersuchende Stelle dennoch auffordern kann, eine zusammenfassende Darstellung der das Ersuchen rechtfertigenden Gründe zu übermitteln;
+eigene Initiative an ein Nationales Zentralbüro, eine berechtigte
+nationale Institution, eine berechtigte internationale Stelle oder
+eine berechtigte private Stelle, wobei davon ausgegangen wird,
+dass:
+i) das Generalsekretariat auch im Falle eines begründeten Ersuchens die ersuchende Stelle dennoch auffordern kann, eine
+zusammenfassende Darstellung der das Ersuchen rechtfertigenden Gründe zu übermitteln;
 ii) bei direktem Zugriff Gründe als gegeben gelten;
-iii) das Generalsekretariat, um den oben genannten Stellen auf eigene Initiative Daten zu übermitteln, deren Intervention im
+iii) das Generalsekretariat, um den oben genannten Stellen auf
+eigene Initiative Daten zu übermitteln, deren Intervention im
 Hinblick auf die Ziele der Organisation als notwendig erachten muss; in diesem Fall spezifiziert das Generalsekretariat die
 Gründe, weshalb es Daten übermittelt.
 3. Die Daten werden unter dem Vorbehalt übermittelt, dass die ersuchenden Stellen sich vorgängig verpflichtet haben, die in diesem
@@ -2184,8 +2273,28 @@ Grundsätze für die Datenbearbeitung zu beachten.
 auf Artikel 5 Buchstabe c allenfalls auferlegten Beschränkungen
 übermittelt.
 5. Vor jeder Übermittlung an eine externe Stelle wird die ausdrückliche Zustimmung der Datenquelle eingeholt.
-Das Generalsekretariat entscheidet allein darüber, ob es notwendig ist,
+b) Das Generalsekretariat entscheidet allein darüber, ob es notwendig ist,
 von einer externen Stelle gelieferte Daten zu übermitteln.
+39
+
+351.21
+
+Rechtshilfe
+
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+
+17.2
+
+40
+
 Das Generalsekretariat darf vorbehaltlich der von der Datenquelle
 gemäss Artikel 17.1 Buchstabe a auferlegten Beschränkungen besonders
 schützenswerte Daten nur dann übermitteln, wenn diese für die Verfolgung der Ziele der Organisation und für die mit ihrer Bearbeitung verfolgten Zwecke nach Artikel 3.1 Buchstabe a relevant oder von
@@ -2203,22 +2312,10 @@ Behörden desselben Landes zu übermitteln, denen gegenüber die
 Dienststellen des betreffenden Staates, die an der Durchsetzung des
 Strafrechts beteiligt sind, kraft Gesetz Rechenschaft abzulegen haben.
 Ist das Generalsekretariat auf Grund einer durch die Datenquelle gemäss
-Artikel 17.1 Buchstabe a Ziffer 4 auferlegten Beschränkung nicht ermächtigt, eine Information an eine ersuchende Stelle zu übermitteln, so
-39
-
-351.21
-
-Rechtshilfe
-
-g)
-
-17.2
-
-Art. 18
-
-40
-
-kann es das Ersuchen an die Datenquelle weiterleiten, die dieses möglicherweise beantworten kann.
+Artikel 17.1 Buchstabe a Ziffer 4 auferlegten Beschränkung nicht
+ermächtigt, eine Information an eine ersuchende Stelle zu übermitteln,
+so kann es das Ersuchen an die Datenquelle weiterleiten, die dieses
+möglicherweise beantworten kann.
 Die Nationalen Zentralbüros übermitteln einander polizeiliche Informationen nach den in ihren jeweiligen Ländern geltenden Gesetzen und in
 Übereinstimmung mit den internationalen Abkommen, die diese Länder
 unterzeichnet haben, und den Interpol-Statuten (siehe Art. 10.1 Bst. a
@@ -2233,10 +2330,20 @@ nach Benachrichtigung der Datenquelle und vorausgesetzt, dass diese
 innerhalb der vom Generalsekretariat angesichts der Bedrohungslage
 festgesetzten Frist sich der Übermittlung nicht ausdrücklich widersetzt
 hat, alle Daten zur gegebenen Bedrohungslage an alle Nationalen Zentralbüros zu übermitteln.
-c) Ferner verständigt das Generalsekretariat das Exekutivkomitee und die
+
+Interpol-Verordnung
+
+c)
+d)
+
+Art. 18
+
+351.21
+
+Ferner verständigt das Generalsekretariat das Exekutivkomitee und die
 Kommission zur Kontrolle von Interpol-Dateien schnellstmöglich von
 der Anwendung des Dringlichkeitsverfahrens.
-d) Das Vorgehen bei der Anwendung des Dringlichkeitsverfahrens kann in
+Das Vorgehen bei der Anwendung des Dringlichkeitsverfahrens kann in
 Ausführungsbestimmungen geregelt werden.
 Übermittlungsarten
 
@@ -2257,11 +2364,7 @@ Daten;
 6. die wichtigsten Änderungen und Aktualisierungen der Daten; und
 7. im Falle von personenbezogenen Daten den Status der betroffenen Person.
 
-Interpol-Verordnung
-
 Art. 19
-
-351.21
 
 Aufbewahrung von Auskunftsersuchen und der entsprechenden
 Antworten
@@ -2289,9 +2392,22 @@ Landes, dem die Institution angehört), eine berechtigte internationale
 Stelle oder eine berechtigte private Stelle, im Folgenden «Begünstigte»
 genannt, zum direkten Zugriff auf das polizeiliche Informationssystem,
 zum Herunterladen von Daten aus einer Datenbank der Organisation in
+41
+
+351.21
+
+Rechtshilfe
+
+b)
+
+c)
+
+20.2
+
 eine nationale Datenbank oder zur Herstellung von Verknüpfungen zwischen dem Netzwerk und den Datenbanken der Organisation
 ermächtigen, sofern alle folgenden Voraussetzungen erfüllt sind:
-1. Die Organisation hat in Übereinstimmung mit Artikel 22 Buchstabe b Ziffer 6 Ausführungsbestimmungen erlassen, die solche Vorgänge regeln und die dafür erforderlichen Bedingungen und
+1. Die Organisation hat in Übereinstimmung mit Artikel 22 Buchstabe b Ziffer 6 Ausführungsbestimmungen erlassen, die solche
+Vorgänge regeln und die dafür erforderlichen Bedingungen und
 Methoden spezifizieren.
 2. Ein solcher Vorgang entspricht den Bestimmungen dieses Reglements und der Texte, auf die es verweist, und ist insbesondere für
 das Erreichen der Ziele der Organisation und der nach den Artikeln
@@ -2308,21 +2424,7 @@ und des Herstellens von Verknüpfungen zu profitieren;
 iii) Daten zu ändern, zu sperren oder zu vernichten, wenn die
 Organisation dies auf der Grundlage der Bestimmungen dieses
 Reglements verlangt.
-41
-
-351.21
-
-Rechtshilfe
-
-5.
-
-b)
-
-c)
-
-20.2
-
-Die Bestimmungen über den Abschluss von Kooperationsvereinbarungen (Art. 4.3) und die nachfolgenden Bestimmungen über den
+5. Die Bestimmungen über den Abschluss von Kooperationsvereinbarungen (Art. 4.3) und die nachfolgenden Bestimmungen über den
 direkten Zugriff, das Herunterladen und die Herstellung von Verknüpfungen (Art. 20.2 und 20.3) bleiben vorbehalten.
 Das Generalsekretariat benachrichtigt die Begünstigten stets, wenn eine
 neue Stelle auf von ihnen übermittelte Daten direkt zugreifen oder diese
@@ -2339,12 +2441,16 @@ Bestimmungen über den direkten Zugriff
 Der direkte Zugriff einer zwischenstaatlichen Organisation, die mit der
 Interpol-Organisation eine Kooperationsvereinbarung geschlossen hat, auf
 das polizeiliche Informationssystem muss Gegenstand einer Vereinbarung
-oder besonderer Bestimmungen in Übereinstimmung mit dem Reglement
-über den Zugriff zwischenstaatlicher Organisationen auf das Telekommunikationsnetzwerk und die Datenbanken von Interpol sein.
-
-20.3
 
 42
+
+Interpol-Verordnung
+
+351.21
+
+oder besonderer Bestimmungen in Übereinstimmung mit dem Reglement
+über den Zugriff zwischenstaatlicher Organisationen auf das Telekommunikationsnetzwerk und die Datenbanken von Interpol sein.
+20.3
 
 Bestimmungen über das Herunterladen und die Herstellung von Verknüpfungen
 a) Das Generalsekretariat unterrichtet die Kommission zur Kontrolle von
@@ -2360,10 +2466,6 @@ Datenbanken, und zwar unter Angabe der Verwendungszwecke, der Art
 der Daten, die darin gespeichert werden können, und der jeweiligen
 Zugriffsrechte.
 
-Interpol-Verordnung
-
-351.21
-
 Art. 21
 
 Direkte Speicherung von Daten in einer autonomen Datenbank
@@ -2373,8 +2475,7 @@ a)
 
 Das Generalsekretariat kann unter folgenden Bedingungen eine autonome
 Datenbank nach Artikel 6.1 Buchstabe b Ziffer 3 erstellen und bei sich führen:
-1. Die betreffende Datenbank wird direkt von einem Nationalen Zentralbüro, einer berechtigten nationalen Institution (auf Antrag des Nationalen
-Zentralbüros des Landes, dem die Institution angehört), einer
+1. Die betreffende Datenbank wird direkt von einem Nationalen Zentralbüro, einer berechtigten nationalen Institution (auf Antrag des Nationalen Zentralbüros des Landes, dem die Institution angehört), einer
 berechtigten internationalen Stelle oder einer berechtigten privaten Stelle, im Folgenden «Begünstigte» genannt, gespeist.
 2. Ein solcher Vorgang entspricht den Bestimmungen dieses Reglements
 und ist insbesondere in Bezug auf die Ziele der Organisation und der
@@ -2388,10 +2489,14 @@ Begünstigten und nicht vom Generalsekretariat gespeichert wurden.
 Interpol-Dateien (Art. 24) über jegliche Zusammenarbeit zur direkten
 Bearbeitung personenbezogener Daten durch einen Begünstigten und
 holt die Stellungnahme der Kommission ein.
-6. Das Generalsekretariat leitet die Stellungnahme der Kommission zur
-Kontrolle von Interpol-Dateien in Übereinstimmung mit Artikel 4.3
-Buchstabe d und für die dort genannten Zwecke an das Exekutivkomitee
-weiter.
+
+43
+
+351.21
+
+Rechtshilfe
+
+6.
 
 b)
 
@@ -2409,12 +2514,6 @@ betreffenden Daten in der Datenbank rechtfertigen;
 ändern, zu sperren oder zu vernichten oder es der Organisation auf
 deren Verlangen zu erlauben, die Daten zu ändern, zu sperren oder zu
 vernichten.
-
-43
-
-351.21
-
-Rechtshilfe
 
 c)
 
@@ -2434,19 +2533,30 @@ Das Generalsekretariat übermittelt der Generalversammlung und der Kommission zu
 aller Datenbanken, in denen von Begünstigten direkt Daten gespeichert werden können, und zwar unter Angabe der Verwendungszwecke der Datenbanken, der Art der Daten, die darin gespeichert werden können, und der entsprechenden Zugriffsrechte.
 
 Art. 22
+a)
+
+44
+
+Das Generalsekretariat leitet die Stellungnahme der Kommission zur
+Kontrolle von Interpol-Dateien in Übereinstimmung mit Artikel 4.3
+Buchstabe d und für die dort genannten Zwecke an das Exekutivkomitee
+weiter.
 
 Umsetzung der in diesem Reglement dargelegten
 allgemeinen Grundsätze
-
-a)
-
 Die Umsetzung der in diesem Reglement dargelegten Grundsätze der polizeilichen Zusammenarbeit und des Datenschutzes sowie die Verabschiedung
 besonderer Methoden oder Verfahrensweisen für die Bearbeitung von Daten,
 insbesondere für auf bestimmten Medien gespeicherte Daten oder für Daten
 in bestimmter Form, werden in Ausführungsbestimmungen festgelegt, die
-der Kommission zur Kontrolle von Interpol-Dateien (Art. 24) zur Stellungnahme unterbreitet werden.
 
+Interpol-Verordnung
+
+351.21
+
+der Kommission zur Kontrolle von Interpol-Dateien (Art. 24) zur Stellungnahme unterbreitet werden.
 b)
+
+Art. 23
 
 Die Ausführungsbestimmungen zu folgenden Gegenständen bedürfen der
 Genehmigung durch die Generalversammlung:
@@ -2461,19 +2571,11 @@ Art. 10.2 Bst. b);
 6. direkter Zugriff, Herunterladen, Herstellen von Verknüpfungen und
 direkte Bearbeitung von Daten durch Begünstigte (siehe Art. 20.1 Bst. a
 Ziff. 1).
-
-Art. 23
-
 Beilegung von Streitigkeiten
 
-Streitigkeiten, die zwischen Nationalen Zentralbüros, berechtigten nationalen Institutionen, berechtigten internationalen Stellen, berechtigten privaten Stellen oder zwischen einer dieser Stellen und dem Generalsekretariat in Zusammenhang mit der
+Streitigkeiten, die zwischen Nationalen Zentralbüros, berechtigten nationalen Institutionen, berechtigten internationalen Stellen, berechtigten privaten Stellen oder
+zwischen einer dieser Stellen und dem Generalsekretariat in Zusammenhang mit der
 Anwendung dieses Reglements und der Ausführungsbestimmungen, auf die es
-44
-
-Interpol-Verordnung
-
-351.21
-
 verweist, entstehen, werden grundsätzlich einvernehmlich beigelegt. Scheitert der
 Beilegungsversuch, so kann gemäss der dafür festzulegenden Verfahrensweise das
 Exekutivkomitee und, falls erforderlich, die Generalversammlung angerufen werden.
@@ -2496,8 +2598,8 @@ Dieses Reglement tritt am 1. Januar 2004 in Kraft.
 
 Rechtshilfe
 
-Anhang 341
-Übersetzung42
+Anhang 342
+Übersetzung43
 
 Reglement
 über die Kontrolle von Informationen und den Zugang
@@ -2514,8 +2616,8 @@ Person Zugang zu den Dateien der Organisation haben kann.
 Kapitel 1: Die Kontrollkommission für Interpol-Dateien
 Art. 1
 
-41
 42
+43
 
 46
 
@@ -2573,7 +2675,8 @@ Die Kommissionsmitglieder werden wie folgt ernannt:
 von der Generalversammlung ernannt; diese wählt die Fachpersonen aus
 einer von den Mitgliedstaaten eingereichten und vom Exekutivkomitee
 vorselektionierten Auswahl aus.
-– Das Mitglied des Exekutivkomitees wird vom Exekutivkomitee gewählt.
+– Das Mitglied des Exekutivkomitees wird vom Exekutivkomitee
+gewählt.
 – Die oder der Vorsitzende wird von den übrigen vier Kommissionsmitgliedern gewählt.
 
 c)
@@ -2609,17 +2712,18 @@ Ausser in Fällen höherer Gewalt werden die Mandate der Kommissionsmitgliedern 
 47
 
 351.21
-d)
 
-Art. 4
+Rechtshilfe
+
+d)
 
 Kann ein Kommissionsmitglied seine Aufgaben nicht länger erfüllen oder
 tritt es vor Ende einer Amtszeit zurück, so wird für die restliche Amtszeit ein
 neues Mitglied gewählt. Handelt es sich bei dem scheidenden Kommissionsmitglied um eine von der Generalversammlung ernannte Person, so kann
 das Exekutivkomitee für die Zeit, bis die Generalversammlung erneut tagt,
 ein Ersatzmitglied benennen.
-Anrufung der Kommission
 
+Art. 4
 a)
 
 Die Kommission kann nach den Bedingungen über die Zulässigkeit von
@@ -2648,7 +2752,7 @@ Art. 5
 
 48
 
-Rechtshilfe
+Anrufung der Kommission
 
 Arbeitsweise der Kommission
 
@@ -2676,7 +2780,7 @@ e)
 
 Die Kommission trifft jede geeignete Massnahme, um ihren Auftrag gut zu
 erfüllen und ihre Unabhängigkeit zu gewährleisten. Dazu gelten die nachstehenden Bestimmungen:
-1. Bei der Wahrnehmung ihrer Aufgaben ersuchen die Kommissionsmitglieder weder jemanden um Weisungen noch befolgen sie solche Weisungen; sie sind an das Amtsgeheimnis gebunden.
+1. Bei der Wahrnehmung ihrer Aufgaben ersuchen die Komissionsmitglieder weder jemanden um Weisungen noch befolgen sie solche Weisungen; sie sind an das Amtsgeheimnis gebunden.
 
 Interpol-Verordnung
 
@@ -2726,18 +2830,18 @@ Kommission.
 Ergebnisse der Arbeiten der Kommission
 Die Kommission, gegebenenfalls über ihr Sekretariat:
 1. unterrichtet das Generalsekretariat über ihre Untersuchungen und richtet
-ihre Stellungnahmen und Empfehlungen an das Generalsekretariat, damit diese den betroffenen Stellen und Personen mitgeteilt und die
+ihre Stellungnahmen und Empfehlungen an das Generalsekretariat,
+damit diese den betroffenen Stellen und Personen mitgeteilt und die
 Beschlüsse umgesetzt werden können;
-2. teilt, soweit sie es als ratsam erachtet, dem Generalsekretariat bestimmte
-aus Anfragen stammende Informationen mit oder übergibt ihm gewisse
+
 49
 
 351.21
 
 Rechtshilfe
 
-Unterlagen, die das Sekretariat der Kommission im Auftrag des Generalsekretariates erarbeitet hat, um die Bearbeitung personenbezogener
-Daten durch die Organisation zu erfassen und zu kontrollieren.
+2.
+
 b)
 
 Sieht sich das Generalsekretariat ausser Stande, einer Empfehlung der
@@ -2774,13 +2878,19 @@ Art. 7
 
 50
 
+teilt, soweit sie es als ratsam erachtet, dem Generalsekretariat bestimmte
+aus Anfragen stammende Informationen mit oder übergibt ihm gewisse
+Unterlagen, die das Sekretariat der Kommission im Auftrag des Generalsekretariates erarbeitet hat, um die Bearbeitung personenbezogener
+Daten durch die Organisation zu erfassen und zu kontrollieren.
+
 Sekretariat der Kommission
 
 a)
 
 Das Generalsekretariat besorgt das Sekretariat der Kommission. Es ernennt
 eine Sekretärin oder einen Sekretär, die oder der die zugewiesenen Aufgaben
-in völliger Unabhängigkeit vom Generalsekretariat wahrnimmt; ist diese Person vorübergehend nicht in der Lage, ihre Aufgaben wahrzunehmen, so ernennt das Generalsekretariat eine Stellvertreterin oder einen Stellvertreter.
+in völliger Unabhängigkeit vom Generalsekretariat wahrnimmt; ist diese Person vorübergehend nicht in der Lage, ihre Aufgaben wahrzunehmen, so
+ernennt das Generalsekretariat eine Stellvertreterin oder einen Stellvertreter.
 
 b)
 
@@ -2860,15 +2970,18 @@ Mit Zustimmung der Datenquelle kann die Kommission der gesuchstellenden Person A
 51
 
 351.21
+
+Rechtshilfe
+
 b)
+
+Unter Vorbehalt von Artikel 9 Buchstabe d und ungeachtet des Ausgangs
+ihrer Arbeiten teilt die Kommission der Gesuchstellerin oder dem Gesuchsteller mit, dass sie die gewünschten Kontrollen vorgenommen hat.
 
 Art. 12
 
 52
 
-Rechtshilfe
-
-Unter Vorbehalt von Artikel 9 Buchstabe d und ungeachtet des Ausgangs ihrer Arbeiten teilt die Kommission der Gesuchstellerin oder dem Gesuchsteller mit, dass sie die gewünschten Kontrollen vorgenommen hat.
 Schluss- und Übergangsbestimmungen
 
 a)
