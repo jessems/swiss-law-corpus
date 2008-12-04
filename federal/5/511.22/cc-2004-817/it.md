@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/817"
 title: "Ordinanza del 10 dicembre 2004 sui controlli militari (OCoM)"
 short: "OCoM"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20080101-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli militari
 511.22
 
 (OCoM)
-del 10 dicembre 2004 (Stato 1° gennaio 2008)
+del 10 dicembre 2004 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 5, 27 capoverso 2, 146 capoverso 4, 147 capoverso 4,
@@ -157,8 +157,8 @@ a.
 
 tiene il controllo di corpo;
 
-Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
+Nuovo testo giusta il n. 2 dell’appendice 2 all’O del 21 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 6751).
 
 511.22
 
@@ -364,8 +364,12 @@ luogo di dimora delle persone soggette all’obbligo di notificazione di cui non
 l’attuale domicilio o l’attuale indirizzo di residenza.
 2 Se il luogo di dimora non può essere accertato entro due mesi, le persone soggette
 
-all’obbligo di notificazione sono segnalate nel sistema informatizzato di ricerca di
-polizia allo scopo di ricercarne la dimora.
+all’obbligo di notificazione sono segnalate nel sistema di ricerca informatizzato di
+polizia (RIPOL) allo scopo di ricercarne la dimora.7
+7
+
+Nuovo testo giusta il n. I 15 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 
 5
 
@@ -375,8 +379,7 @@ Obbligo militare
 
 3 Se sussiste il forte sospetto che, illecitamente, il mancato utilizzo di un congedo per
 l’estero non è stato notificato, è consentito rinunciare ad attendere la scadenza del
-termine di due mesi per la segnalazione nel sistema informatizzato di ricerca di
-polizia.
+termine di due mesi per la segnalazione nel RIPOL.8
 4 La segnalazione è revocata soltanto quando le persone soggette all’obbligo di
 
 notificazione sono di nuovo annunciate militarmente nella dovuta forma.
@@ -421,17 +424,22 @@ prestato detto servizio.
 zione:
 a.
 
+8
+
 6
 
 contro le quali è ordinata un’inchiesta penale militare in rapporto con il
 mancato adempimento dell’obbligo di prestare servizio militare o che non
-hanno ancora espiato una pena senza la sospensione condizionale pronunciata
-in virtù del Codice penale militare;
+
+Nuovo testo giusta il n. I 15 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 
 511.22
 
 Controlli militari
 
+hanno ancora espiato una pena senza la sospensione condizionale pronunciata
+in virtù del Codice penale militare;
 b.
 
 Art. 19
@@ -483,19 +491,18 @@ dai controlli degli abitanti dei Comuni.
 delle persone soggette all’obbligo di prestare servizio militare.
 4 Il rilevamento dei dati e le notifiche secondo la presente ordinanza sono gratuiti.
 
+7
+
+511.22
 Art. 23
+
+Obbligo militare
 
 Diritto all’informazione
 
 Se è richiesta un’informazione su tutti i dati di una persona contenuti nei controlli
 militari, la competenza d’informare spetta allo Stato maggiore di condotta dell’esercito.
-
-7
-
-511.22
 Art. 24
-
-Obbligo militare
 
 Comunicazione di dati ad associazioni militari, a società di tiro e ai
 mezzi di comunicazione di massa
@@ -546,21 +553,22 @@ Durata della tenuta dei dati concernenti pene e misure
 1 Fatto salvo l’articolo 25 capoverso 1, i dati concernenti le pene detentive, le pene
 
 pecuniarie, i lavori di pubblica utilità o le misure privative della libertà sono conservati come segue:
-a.
 
 8
-
-se la pena è stata pronunciata con la sospensione condizionale o la sospensione condizionale parziale, fino alla scadenza del periodo di prova;
 
 511.22
 
 Controlli militari
 
+a.
+
+se la pena è stata pronunciata con la sospensione condizionale o la sospensione condizionale parziale, fino alla scadenza del periodo di prova;
+
 b.
 
 se la sospensione condizionale o la sospensione condizionale parziale è stata
 revocata nonché in tutti gli altri casi, fino alla scadenza dei termini di cui
-all’articolo 369 del Codice penale svizzero (CP)7.8
+all’articolo 369 del Codice penale svizzero (CP)9.10
 
 2 I dati concernenti le pene disciplinari pronunciate dalle autorità militari o dalle
 
@@ -584,6 +592,10 @@ Controlli degli abitanti
 
 all’obbligo di notificazione secondo l’articolo 12, i controlli degli abitanti notificano
 al comandante di circondario competente:
+
+9
+10
+
 a.
 
 alla fine dell’anno civile, i cittadini svizzeri uomini che durante l’anno in
@@ -618,23 +630,20 @@ h.
 
 i sottufficiali, gli ufficiali e gli ufficiali specialisti posti sotto tutela.
 
-2 Il comandante di circondario trasmette allo Stato maggiore di condotta dell’esercito
-
-le notificazioni di cui al capoverso 1 lettera h.
-
-7
-8
-
 RS 311.0
-Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
+Nuovo testo giusta il n. 2 dell’appendice 2 all’O del 21 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 6751).
 
 9
 
 511.22
-Art. 29
 
 Obbligo militare
+
+2 Il comandante di circondario trasmette allo Stato maggiore di condotta dell’esercito
+
+le notificazioni di cui al capoverso 1 lettera h.
+Art. 29
 
 Rappresentanze svizzere
 
@@ -701,21 +710,16 @@ le pene disciplinari inflitte dalla giustizia militare.
 
 soggette all’obbligo di prestare servizio militare, l’Ufficio federale di giustizia
 notifica senza indugio allo Stato maggiore di condotta dell’esercito:
-a.9 le pene detentive, le pene pecuniarie e i lavori di pubblica utilità passati in
-giudicato per un crimine o un delitto e le misure privative della libertà;
-
-9
 
 10
-
-Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
 
 511.22
 
 Controlli militari
 
-b.10 la revoca della sospensione condizionale o della sospensione condizionale
+a.11 le pene detentive, le pene pecuniarie e i lavori di pubblica utilità passati in
+giudicato per un crimine o un delitto e le misure privative della libertà;
+b.12 la revoca della sospensione condizionale o della sospensione condizionale
 parziale di una pena
 c.
 
@@ -767,20 +771,23 @@ servizio militare, alla loro istruzione militare e ai servizi da esse prestati p
 essere messi a disposizione delle unità amministrative dell’Istruzione superiore dei
 quadri e dei comandanti delle formazioni d’addestramento per i simulatori e i sistemi
 tecnici d’istruzione da essi gestiti.
-2 I consulenti per la protezione dei dati del sistema PISA hanno per detti sistemi gli
+11
+12
 
-stessi diritti di controllo che hanno per il PISA.
-
-10
-
-Nuovo testo giusta il n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
+Nuovo testo giusta il n. 2 dell’appendice 2 all’O del 21 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 6751).
+Nuovo testo giusta il n. 2 dell’appendice 2 all’O del 21 nov. 2007, in vigore dal 1° gen.
+2008 (RU 2007 6751).
 
 11
 
 511.22
 
 Obbligo militare
+
+2 I consulenti per la protezione dei dati del sistema PISA hanno per detti sistemi gli
+
+stessi diritti di controllo che hanno per il PISA.
 
 Sezione 4:
 Pianificazione e gestione dell’effettivo del personale dell’esercito
@@ -821,6 +828,8 @@ dell’esercito (ZDA); lo Stato maggiore di condotta dell’esercito è il deten
 collezione di dati ZDA.
 2 Nella ZDA sono tenuti e trattati i dati di base anonimi seguenti:
 
+12
+
 a.
 
 dati concernenti le Armi e i servizi ausiliari;
@@ -844,16 +853,13 @@ d.
 altri dati concernenti organi incaricati dell’amministrazione, organi di
 comando, installazioni e materiale.
 
-3 I dati di base anonimi della ZDA costituiscono la base della tenuta dei controlli nel
-
-PISA.
-
-12
-
 511.22
 
 Controlli militari
 
+3 I dati di base anonimi della ZDA costituiscono la base della tenuta dei controlli nel
+
+PISA.
 Art. 36
 
 Competenze
@@ -870,7 +876,7 @@ Art. 37
 
 Rapporto con il Codice penale militare (CPM) e il Codice penale (CP)
 
-Se un reato contro la presente ordinanza o contro le sue disposizioni esecutive costituisce contemporaneamente un reato ai sensi del CPM o del CP11, la persona colpevole è punita esclusivamente secondo queste leggi.
+Se un reato contro la presente ordinanza o contro le sue disposizioni esecutive costituisce contemporaneamente un reato ai sensi del CPM o del CP13, la persona colpevole è punita esclusivamente secondo queste leggi.
 Art. 38
 
 Reati
@@ -890,6 +896,9 @@ Art. 39
 Competenza
 
 Il potere disciplinare per i reati di cui all’articolo 38 spetta:
+
+13
+
 a.
 
 alle unità amministrative delle autorità militari cantonali designate dai
@@ -909,23 +918,20 @@ d.
 
 alla Direzione della posta da campo per i militari della posta da campo.
 
-Art. 40
-
-Tasse e spese
-
-Le decisioni penali, le decisioni che commutano una multa disciplinare in arresti e le
-decisioni su ricorso sono esenti da tasse e da spese. Sono fatte salve le disposizioni
-della procedura penale militare del 23 marzo 197912 concernenti i ricorsi disciplinari.
-11
-
 RS 311.0
 
 13
 
 511.22
+Art. 40
 
 Obbligo militare
 
+Tasse e spese
+
+Le decisioni penali, le decisioni che commutano una multa disciplinare in arresti e le
+decisioni su ricorso sono esenti da tasse e da spese. Sono fatte salve le disposizioni
+della procedura penale militare del 23 marzo 197914 concernenti i ricorsi disciplinari.
 Art. 41
 
 Esecuzione di arresti
@@ -956,12 +962,12 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199813 sui controlli militari è abrogata.
+L’ordinanza del 7 dicembre 199815 sui controlli militari è abrogata.
 Art. 44
 
 Modifica del diritto vigente
 
-L’ordinanza del 10 aprile 200214 sul reclutamento (OREC) è modificata
+L’ordinanza del 10 aprile 200216 sul reclutamento (OREC) è modificata
 come segue:
 Art. 6 cpv. 2 frase introduttiva
 Concerne soltanto il testo francese.
@@ -969,15 +975,10 @@ Art. 9 cpv. 1bis e 3
 ...
 Art. 10 cpv. 4 e 5
 ...
-Art. 16 cpv. 4
-...
-Art. 22 cpv. 2 e 4
-2 Concerne soltanto i testi tedesco e francese.
 
-...
-12
-13
 14
+15
+16
 
 14
 
@@ -989,6 +990,12 @@ RS 511.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Controlli militari
 
+Art. 16 cpv. 4
+...
+Art. 22 cpv. 2 e 4
+2 Concerne soltanto i testi tedesco e francese.
+
+...
 Art. 45
 
 Entrata in vigore
@@ -1001,7 +1008,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 Obbligo militare
 
-Allegato15
+Allegato17
 (art. 22 cpv. 1)
 
 Dati dei controlli militari
@@ -1054,18 +1061,18 @@ competente
 15. Congedo per l’estero
 16. Circondario consolare in caso di concessione del congedo per l’estero
 17. Ricerca del luogo di dimora all’estero
-18. Segnalazione nel sistema informatizzato di ricerca di polizia in caso di ignota
-dimora
+18. Segnalazione nel RIPOL in caso di ignota dimora
 Dati del reclutamento
 19. Dati per la stesura dell’ordine di marcia per la giornata informativa e per il
 reclutamento
 20. Data del reclutamento e centro di reclutamento
-15
+17
 
 16
 
-Aggiornato dal n. 2 dell'appendice 2 all'O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6751).
+Aggiornato dal n. 2 dell’appendice 2 all’O del 21 nov. 2007 (RU 2007 6751) e dal n. I 15
+dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia
+della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 
 Controlli militari
 
@@ -1082,7 +1089,7 @@ di quadro
 28. Idoneità al servizio di protezione civile, con data e indicazione della funzione
 di base nella protezione civile
 29. Ammissione al servizio civile conformemente all’articolo 10 della legge del
-6 ottobre 199516 sul servizio civile (LSC), con data
+6 ottobre 199518 sul servizio civile (LSC), con data
 Incorporazione, grado, funzione e istruzione
 30. Appartenenza a un’Arma, a un servizio o a un servizio ausiliario nonché allo
 stato maggiore generale, con la data
@@ -1105,7 +1112,7 @@ funzione di quadro
 dell’esame/del controllo
 42. Dati destinati all’allestimento della licenza di condurre militare nonché
 esclusione dall’ottenimento o dal possesso di una licenza di condurre militare
-16
+18
 
 RS 824.0
 
