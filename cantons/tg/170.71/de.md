@@ -3,122 +3,160 @@ jurisdiction: "TG"
 number: "170.71"
 title: "Verordnung des Regierungsrates über den Datenschutz"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/88439/de"
+version: "2008-12-05"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.71/versions/617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17907"
-format: "pdf"
+format: "lexwork"
 ---
 
 170.71
 
-Verordnung des Regierungsrates über den
-Datenschutz
-vom 6. Dezember 1988
+Verordnung des Regierungsrates über den Datenschutz
 
-I. Datensicherung
-§ 1
-1 Berechtigte Personen sind Personen, die für ihre amtliche oder dienstliche Tätigkeit oder für die Erfüllung eines Vertrages Zugang zu Personendatensammlungen haben müssen.
-2 Datenträger ist jedes Medium, auf dem Personendaten in irgendeiner
-Form aufgezeichnet und festgehalten werden können.
-3 Unter EDV-Geräten sind namentlich Eingabe-, Verarbeitungs-, Speicherungs- und Ausgabenkomponenten der elektronischen Datenverarbeitung sowie Datenübertragungs-Einrichtungen und -Leitungen zu verstehen.
-§ 2
-Es dürfen nur berechtigte Personen freien Zutritt zu Räumlichkeiten
-haben, in denen sich Datenträger oder EDV-Geräte befinden.
-§ 3
-1 EDV-Geräte und Datenträger müssen angemessen gegen Beschädigung,
-Zerstörung und Diebstahl gesichert sein.
-2 Die Funktionsfähigkeit der EDV-Geräte ist zu gewährleisten. Unter
-anderem sind bei Bedarf Klimaanlagen und unterbruchsfreie Stromversorgungsanlagen vorzusehen.
-§ 4
-Es dürfen nur berechtigte Personen Zugriff auf das EDV-System und die
-damit verarbeiteten Daten haben. Es ist zu verhindern, dass unberechtigte Personen durch Beobachten, Lauschen oder aus der elektromagnetischen Störstrahlung Einblick in Daten erhalten können.
+(Datenschutzverordnung)
 
-2/1998
+vom 04.11.2008 (Stand 05.12.2008)
 
-Begriffe
+# 1. Allgemeine Bestimmungen
 
-Zutritt zu Räumen
+## 1.1. Begriffsdefinitionen
 
-Sicherung der
-Hardware
+###### § 1 Betroffene Personen
 
-Zugriff auf das
-EDV-System
+<sup>1</sup> Betroffene Personen sind natürliche oder juristische Personen, über die Daten bearbeitet werden.
 
-1
+###### § 2 Besondere Risiken
 
-170.71
+<sup>1</sup> Besondere Risiken, die eine Vorabkontrolle bei der Datenbearbeitung erfordern, liegen insbesondere dann vor, wenn:
 
-Datenschutz – RRV
+- 1. besonders schützenswerte Personendaten manuell oder mittels Informatiksystemen bearbeitet werden;
+- 2. die Handlungs- oder Entfaltungsmöglichkeiten der betroffenen Person eingeschränkt werden können;
+- 3. ein erhöhtes Risiko technikbedingter Fehler oder Missbräuche besteht.
 
-Funktionstrennung
+###### § 3 Angemessener Datenschutz
 
-§ 5
-Die Arbeit (Vorbereitung/Durchführung, Programmierung/Operating
-usw.) ist in der Regel so aufzuteilen, dass nicht eine Person allein die
-wichtigen Funktionen als ganzes bearbeiten kann.
+<sup>1</sup> Ein angemessener Datenschutz im grenzüberschreitenden Datenverkehr ist dann gegeben, wenn im Empfängerstaat ein adäquates Datenschutzniveau sichergestellt ist.
 
-Ausweich- und
-Ersatzlösungen
+<sup>2</sup> Ein solches liegt unter Berücksichtigung aller Umstände insbesondere dann vor, wenn:
 
-§ 6
-Es sind ausreichende Ausweich- und Ersatzlösungen vorzusehen, damit
-wichtige Funktionen bei Ausfall des EDV-Systems innert nützlicher Frist
-weiter erfüllt werden können.
+- 1. die Grund- und Menschenrechte eingehalten werden;
+- 2. das Datenschutzniveau europäischem Standard entspricht.
 
-Sicherungen
-von Daten und
-Programmen
+###### § 4 Unverhältnismässiger Verwaltungsaufwand
 
-Pflicht zur
-Geheimhaltung
+<sup>1</sup> Ein unverhältnismässiger Verwaltungsaufwand im Sinne von § 20a Absatz 2 des Gesetzes liegt insbesondere dann vor, wenn:
 
-§ 7
-EDV-Programme und die damit verarbeiteten Daten sind so zu speichern
-und zu sichern, dass sie nötigenfalls rekonstruiert werden können.
-§ 8
-1 Alle Personen, die in irgendeiner Form mit Daten zu tun haben, insbesondere mit deren Erfassung, Speicherung, Transport und Auswertung,
-sind verpflichtet, erworbene Kenntnisse, Unterlagen oder Ergebnisse
-gegenüber unbefugten Dritten geheim zu halten.
-2 Die Geheimhaltungspflicht besteht nach Auflösung des Dienstverhältnisses weiter.
+- 1. eine Person wiederholt in derselben Angelegenheit ein Gesuch stellt;
+- 2. die gesuchstellende Person trotz Aufforderung des verantwortlichen Organs ihrer Mitwirkungspflicht nicht nachkommt;
+- 3. mit der Gesuchsbearbeitung ein besonders hoher materieller oder zeitlicher Aufwand verbunden ist.
 
-II. Kantonaler Beauftragter für den Datenschutz
+## 1.2. Organisation
 
-Stellung
+###### § 5 Datenschutzbeauftragte oder Datenschutzbeauftragter
 
-§ 9
-Der Beauftragte für den Datenschutz (Beauftragter) erfüllt seine Aufgaben selbständig. Er ist der Finanzkontrolle zugeordnet.
+<sup>1</sup> Die oder der Beauftragte für den Datenschutz (Datenschutzbeauftragte oder Datenschutzbeauftragter) wird auf eine Amtsdauer von vier Jahren gewählt.
 
-Registerführung
+<sup>2</sup> Sie oder er ist administrativ der Finanzkontrolle zugeordnet.
 
-§ 10
-Der Beauftragte führt das zentrale Register der Datensammlungen des
-Kantons. Die Errichtung und die Aufgabe von Datensammlungen sind
-ihm zu melden.
+###### § 6 Aufsichtsstelle der Gemeinden
 
-Aufsicht
+<sup>1</sup> Die Gemeinden können eigene Aufsichtsstellen einrichten, die Aufsicht an Private übertragen oder zwecks Führung einer gemeinsamen Aufsichtsstelle mit anderen Gemeinden zusammenarbeiten.
 
-2
+<sup>2</sup> Die Gemeinden sorgen für die Unabhängigkeit ihrer Aufsichtsstellen.
 
-§ 11
-1 Ergeben Abklärungen, dass Datenschutzvorschriften verletzt werden,
-empfiehlt der Beauftragte, das Bearbeiten zu ändern oder zu unterlassen.
-2 Wird eine Empfehlung des Beauftragten nicht befolgt oder abgelehnt,
-ist die Angelegenheit der zuständigen Aufsichtsbehörde zu unterbreiten.
+<sup>3</sup> Die Aufsichtsstellen der Gemeinden sind spätestens ein Jahr nach Inkrafttreten des Gesetzes zu errichten und der oder dem Datenschutzbeauftragten zu melden. Mutationen bei der Aufsichtsstelle sind jeweils umgehend bekanntzugeben.
 
-2/1998
+###### § 7 Rechenschaftsbericht
 
-Datenschutz – RRV
+<sup>1</sup> Der jährliche Rechenschaftsbericht der oder des Datenschutzbeauftragten erfolgt im Rahmen des Geschäftsberichtes des Regierungsrates.
 
-170.71
+## 1.3. Datensammlungen, Register, Adressbücher und Nachschlagewerke
 
-III. Schlussbestimmung
-§ 12
-Das Gesetz über den Datenschutz vom 9. November 1987 und diese
-Verordnung treten am 1. Januar 1989 in Kraft.
+###### § 8 Datensammlungen
 
-2/1998
+<sup>1</sup> Die Datensammlungen sind so zu gestalten, dass die betroffenen Personen ihre Rechte wahrnehmen können.
 
-Inkrafttreten
+###### § 9 Register
 
-3
+<sup>1</sup> Das verantwortliche Organ führt das Register der von ihm angelegten Datensammlungen in einer für die Übernahme in das zentrale Register geeigneten Form. Die Aufsichtsstelle kann dazu Weisungen erlassen.
+
+<sup>2</sup> Kurzfristig verwendete Datensammlungen im Sinne von § 14 Absatz 3 Ziffer 1 des Gesetzes sind solche, die nur vorübergehend, insbesondere während der Dauer eines Verwaltungsverfahrens, geführt werden.
+
+<sup>3</sup> Ausschliesslich persönliche Arbeitsmittel im Sinne von § 14 Absatz 3 Ziffer 4 des Gesetzes sind Datensammlungen, die der Arbeitserleichterung dienen und auf die nur die verantwortliche Person oder deren Stellvertretung Zugriff hat.
+
+<sup>4</sup> Das zentrale Register enthält für jedes verantwortliche Organ innerhalb des Zuständigkeitsbereiches die Angaben über die von ihm angelegten Datensammlungen.
+
+###### § 10 Meldepflicht
+
+<sup>1</sup> Das verantwortliche Organ meldet Errichtung und Aufgabe von registrierungspflichtigen Datensammlungen mit den Angaben gemäss § 14 Absatz 2 des Gesetzes der Aufsichtsstelle.
+
+###### § 11 Adressbücher und Nachschlagewerke
+
+<sup>1</sup> Für Veröffentlichungen von allgemeinem Interesse dürfen folgende Personendaten bekanntgegeben werden:
+
+- 1. für Adressbücher und ähnliche Nachschlagewerke: Name, Vorname, Firma, Adresse, Telefonnummer, Beruf und Titel von natürlichen und juristischen Personen;
+- 2. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke: Name, Vorname, Titel, Beruf, Jahrgang, Adresse, Telefon sowie Funktion von Personen, die im öffentlichen Dienst stehen oder gestanden haben;
+- 3. für Fahrzeugverzeichnisse: Name, Vorname, Firma und Adresse von Halterinnen oder Haltern.
+
+<sup>2</sup> Auf die Bekanntgabe besteht kein Rechtsanspruch.
+
+# 2. Datensicherheit
+
+###### § 12 Massnahmen
+
+<sup>1</sup> Das verantwortliche Organ hat eine angemessene Datensicherheit zu gewährleisten und trifft Massnahmen zur Sicherstellung von Vertraulichkeit, Integrität, Verfügbarkeit, Datenexistenz und Nachvollziehbarkeit.
+
+<sup>2</sup> Personendaten sind vor folgenden Gefahren zu schützen:
+
+- 1. unbefugte Vernichtung;
+- 2. zufälliger Verlust;
+- 3. technische Fehler;
+- 4. Fälschung, Diebstahl oder widerrechtliche Verwendung;
+- 5. unbefugtes Ändern, Kopieren, Zugreifen oder andere unbefugte Bearbeitungen.
+
+<sup>3</sup> Die technischen und organisatorischen Massnahmen müssen angemessen sein. Insbesondere haben sie folgenden Kriterien Rechnung zu tragen:
+
+- 1. Zweck der Datenbearbeitung;
+- 2. Art und Umfang der Datenbearbeitung;
+- 3. Einschätzung der möglichen Risiken für die betroffenen Personen;
+- 4. aktueller Stand der Technik.
+
+<sup>4</sup> Die Massnahmen sind von der Aufsichtsstelle periodisch zu überprüfen.
+
+###### § 13 Protokollierung
+
+<sup>1</sup> Bei der Bearbeitung von besonders schützenswerten Personendaten mittels EDV hat das verantwortliche Organ für die Protokollierung zu sorgen.
+
+<sup>2</sup> Die Protokolle sind entsprechend der Sensibilität mit angemessenen Massnahmen zu schützen und ein Jahr aufzubewahren.
+
+# 3. Geltendmachung von Rechten
+
+###### § 14 Gesuch um Einsichtnahme
+
+<sup>1</sup> Gesuche um Einsichtnahme in Datenregister und Datensammlungen sind beim verantwortlichen Organ schriftlich einzureichen.
+
+<sup>2</sup> Das Gesuch ist so zu formulieren, dass daraus klar hervorgeht, in welche Datensammlungen oder Daten Einsicht begehrt wird. Die gesuchstellende Person hat sich über ihre Identität auszuweisen.
+
+<sup>3</sup> Generelle oder pauschale Einsichtsgesuche sind unzulässig.
+
+###### § 15 Geltendmachung weitergehender Rechte
+
+<sup>1</sup> Gesuche um Geltendmachung weitergehender Rechte im Sinne der §§ 22, 23 und 23a des Gesetzes sind schriftlich und begründet beim verantwortlichen Organ einzureichen. Die gesuchstellende Person hat sich über ihre Identität auszuweisen.
+
+# 4. Schlussbestimmungen
+
+###### § 16 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates über den Datenschutz vom 6. Dezember 1988 wird aufgehoben.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Das Gesetz vom 19. Dezember 2007 betreffend die Änderung des Gesetzes über den Datenschutz vom 9. November 1987 und diese Verordnung treten am 5. Dezember 2008 in Kraft.
+
+ABl. 45/2008
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 04.11.2008 | 05.12.2008 | Erstfassung | ABl. 45/2008 |
