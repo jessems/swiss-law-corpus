@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20070101-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di riciclaggio di denaro
 955.23
 
 (OURD)
-del 25 agosto 2004 (Stato 21 novembre 2006)
+del 25 agosto 2004 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 vista la legge del 10 ottobre 19971 sul riciclaggio di denaro (LRD);
@@ -204,53 +204,7 @@ nicazione o di una denuncia e stabilisce il periodo durante il quale rimane in v
 blocco dei beni secondo l’articolo 10 capoverso 2 LRD.
 
 Sezione 2: Analisi e accertamenti
-Art. 5
-
-Accesso ai sistemi d’informazione
-
-1 Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può verificare
-
-mediante una procedura di richiamo (on line) se il nome della persona oggetto della
-comunicazione o della denuncia è registrato in una delle seguenti banche dati:5
-a.
-
-sistema di ricerca informatizzato di persone e oggetti RIPOL;
-
-b.6 sistema d’informazione centrale sulla migrazione SIMIC;
-bbis.7sistema automatizzato di registrazione delle persone AUPER;
-
-5
-6
-7
-
-c.
-
-sistema informatizzato di gestione e indice informatizzato delle persone e dei
-fascicoli dell’Ufficio federale di polizia IPAS;
-
-d.
-
-sistema d’informazione della Polizia giudiziaria federale JANUS;
-
-e.
-
-casellario giudiziale informatizzato VOSTRA.
-
-Nuovo testo giusta il n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4641).
-Nuovo testo giusta il n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4641).
-Introdotta n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4641).
-
-3
-
-955.23
-
-Riciclaggio di denaro
-
-2 Il titolare della collezione di dati può autorizzare l’Ufficio di comunicazione ad
-
-accedere ad altri dati.
+Art. 55
 Art. 6
 
 Ricerca di informazioni
@@ -266,6 +220,9 @@ Collaborazione con le autorità e gli uffici
 di comunicazione può ottenere dalle autorità e dagli uffici di cui
 all’articolo 4 capoverso 1 LUC e all’articolo 29 capoverso 1 LRD tutte le informazioni necessarie all’adempimento dei suoi compiti legali. L’Ufficio di comunicazione
 può verificare, segnatamente, se:
+
+5
+
 a.
 
 la persona o la società interessata è o è stata oggetto di perseguimenti giudiziari o amministrativi;
@@ -273,6 +230,16 @@ la persona o la società interessata è o è stata oggetto di perseguimenti giud
 b.
 
 la persona o la società è nota alle autorità di polizia;
+
+Abrogato dal n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008
+(RU 2008 4943).
+
+3
+
+955.23
+
+Riciclaggio di denaro
 
 c.
 
@@ -309,14 +276,7 @@ intrapresi a condizione che circostanze particolari non vi si oppongano.
 2 Se l’affare è stato trasmesso a un’autorità di perseguimento penale, non può essere
 
 fornita alcuna informazione all’intermediario finanziario senza una previa autorizzazione da parte dell’autorità in questione.
-
-4
-
-Ufficio di comunicazione
-
 Art. 10
-
-955.23
 
 Informazione delle autorità di vigilanza
 
@@ -330,6 +290,9 @@ autorità.
 diligenza o i suoi obblighi in caso di sospetto di riciclaggio di denaro, l’Ufficio di
 comunicazione può, conformemente all’articolo 29 capoverso 1 LRD, trasmettere
 spontaneamente all’autorità di vigilanza competente le seguenti informazioni:
+
+4
+
 a.
 
 il nome dell’intermediario finanziario che ha effettuato la comunicazione;
@@ -349,6 +312,10 @@ la natura e il genere di violazione degli obblighi;
 e.
 
 l’autorità di perseguimento penale adita.
+
+Ufficio di comunicazione
+
+955.23
 
 3 L’Ufficio di comunicazione può informare la competente autorità di perseguimento
 
@@ -390,11 +357,6 @@ autorità federali e cantonali di perseguimento penale;
 b.
 
 autorità federali e cantonali di polizia;
-5
-
-955.23
-
-Riciclaggio di denaro
 
 c.
 
@@ -422,8 +384,12 @@ a.
 
 autorità straniere che assolvono compiti analoghi a quelli dell’Ufficio di
 comunicazione, a condizione che siano adempite le disposizioni di cui all’articolo 32 capoverso 2 LRD;
+5
 
+955.23
 b.
+
+Riciclaggio di denaro
 
 autorità straniere che assolvono compiti di perseguimento penale e di polizia,
 a condizione che siano adempite le disposizioni di cui all’articolo 13 capoverso 2 LUC.
@@ -477,10 +443,6 @@ b.
 domande di assistenza amministrativa e giudiziaria secondo gli articoli 12 e
 13;
 
-955.23
-
-Ufficio di comunicazione
-
 c.
 
 comunicazioni delle autorità di polizia concernenti le inchieste condotte
@@ -509,6 +471,10 @@ elenchi di persone e società sospettate dalle autorità svizzere di riciclare d
 h.
 
 accertamenti effettuati dall’Ufficio di comunicazione stesso.
+
+955.23
+
+Ufficio di comunicazione
 
 Art. 16
 
@@ -543,7 +509,7 @@ b.
 
 le persone e le società, nei riguardi delle quali esiste il sospetto fondato di
 appartenenza a un’organizzazione criminale ai sensi dell’articolo 260ter
-oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP8;
+oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP6;
 
 c.
 
@@ -561,17 +527,7 @@ gli scopi di cui all’articolo 14.
 Codificazione
 
 La trasmissione dei dati del GEWA è codificata dall’inizio alla fine.
-
-8
-
-RS 311.0
-
-7
-
-955.23
 Art. 18
-
-Riciclaggio di denaro
 
 Struttura
 
@@ -615,27 +571,31 @@ la gestione degli utenti.
 
 2 Il catalogo dei dati che possono essere trattati nel GEWA è oggetto dell’allegato 1.
 
+6
+
+RS 311.0
+
+7
+
+955.23
 Art. 19
+
+Riciclaggio di denaro
 
 Sicurezza dei dati e aggiornamento
 
-1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 19939 relativa alla legge
+1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 19937 relativa alla legge
 
-federale sulla protezione dei dati e dall’ordinanza del 26 settembre 200310 sull’informatica nell’Amministrazione federale.
-2 L’Ufficio federale di polizia stabilisce in un regolamento di trattamento dei dati le
+federale sulla protezione dei dati e dall’ordinanza del 26 settembre 20038 sull’informatica nell’Amministrazione federale.
+2 L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei
 
-misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei
-dati e a garantire l’aggiornamento automatico del trattamento dei dati.
+dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato
+dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.9
 Art. 20
 
 Accesso al GEWA
 
 1 Hanno accesso al GEWA mediante una procedura di richiamo on line:
-
-9
-10
-
-8
 
 a.
 
@@ -643,23 +603,13 @@ le autorità federali e cantonali di polizia e di perseguimento penale, i cui
 compiti legali consistono nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo nel quadro delle loro
 inchieste preliminari e delle loro inchieste giudiziarie;
 
-b.
-
-il Servizio di analisi e prevenzione dell’Ufficio federale di polizia, per elaborare analisi relative al riciclaggio di denaro, alla criminalità organizzata e al
-finanziamento del terrorismo;
-
+b.10 il Servizio di analisi e prevenzione di fedpol, per elaborare analisi relative al
+riciclaggio di denaro, alla criminalità organizzata e al finanziamento del terrorismo;
 c.
 
 l’autorità di controllo per la lotta contro il riciclaggio di denaro, per controllare il rispetto degli obblighi di diligenza e degli obblighi in caso di sospetto di
 riciclaggio di denaro da parte degli intermediari finanziari secondo l’articolo
 2 capoverso 3 LRD;
-
-RS 235.11
-RS 172.010.58
-
-Ufficio di comunicazione
-
-955.23
 
 d.
 
@@ -682,12 +632,30 @@ obblighi di diligenza e degli obblighi in caso di sospetto di riciclaggio di
 denaro da parte degli intermediari finanziari secondo l’articolo 2 capoverso 2
 lettera c LRD;
 
-g.
+g. 11 il consulente per la protezione dei dati di fedpol, per adempiere le sue funzioni
+di controllo;
+7
+8
+9
+10
+11
 
-l’Incaricato della protezione dei dati dell’Ufficio federale di polizia, per
-adempiere le sue funzioni di controllo;
+8
+
+RS 235.11
+RS 172.010.58
+Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+
+Ufficio di comunicazione
 
 h.
+
+955.23
 
 il responsabile del progetto e le persone addette alla gestione del sistema, per
 le modifiche e gli adeguamenti del sistema.
@@ -732,12 +700,8 @@ b.
 
 delle domande di informazioni provenienti da autorità straniere analoghe, che
 indichi il numero e la data di ricevimento delle domande, il Paese di provenienza e il numero di persone che sono oggetto della domanda;
-9
 
-955.23
 c.
-
-Riciclaggio di denaro
 
 della procedura successiva alle comunicazioni e denunce, che indichi il
 numero delle denunce deferite all’autorità di perseguimento penale e l’esito
@@ -747,13 +711,19 @@ della procedura.
 
 dalla Svizzera nella lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
 
+9
+
+955.23
+
+Riciclaggio di denaro
+
 Capitolo 6: Protezione e archiviazione dei dati
 Art. 24
 
 Controllo
 
 I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di
-vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza11 per
+vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza12 per
 l’esercizio delle loro funzioni di controllo.
 Art. 25
 
@@ -779,35 +749,44 @@ Restrizioni concernenti la comunicazione di dati
 1 All’atto della comunicazione di dati provenienti dal GEWA vanno osservati i divieti
 
 di utilizzazione. L’Ufficio di comunicazione può trasmettere ad autorità straniere dati
-concernenti richiedenti l’asilo, rifugiati riconosciuti e persone ammesse provvisoriamente soltanto previa consultazione dell’Ufficio federale dei rifugiati.
+concernenti richiedenti l’asilo, rifugiati riconosciuti e persone ammesse provvisoriamente soltanto previa consultazione dell’Ufficio federale della migrazione13.
 2 L’Ufficio di comunicazione nega la comunicazione di dati del GEWA qualora
 
 interessi preponderanti pubblici o privati vi si oppongano.
-Art. 27
+Art. 2714
 
 Informazione delle persone interessate
 
 Il trattamento delle domande d’informazione concernenti i dati del GEWA è retto
-dall’articolo 14 LUC.
-
-11
-
-10
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-Ufficio di comunicazione
-
+dall’articolo 8 della legge federale del 13 giugno 200815 sui sistemi d’informazione di
+polizia della Confederazione.
 Art. 28
-
-955.23
 
 Durata della conservazione e cancellazione dei dati
 
 1 L’Ufficio di comunicazione conserva i dati memorizzati nel GEWA per dieci anni al
 
 massimo a partire dalla loro registrazione. Le registrazioni sono cancellate singolarmente.
+
+12
+13
+14
+15
+
+10
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+RS 361
+
+Ufficio di comunicazione
+
+955.23
+
 2 Se una persona figura in diverse registrazioni, l’Ufficio di comunicazione cancella
 
 soltanto i dati il cui termine di conservazione è scaduto. I dati relativi alla persona
@@ -817,37 +796,32 @@ Art. 29
 Consegna di dati e documenti all’Archivio federale
 
 La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale
-è disciplinata dalla legge federale del 26 giugno 199812 sull’archiviazione e dalle
-relative ordinanze d’esecuzione13.
+è disciplinata dalla legge federale del 26 giugno 199816 sull’archiviazione e dalle
+relative ordinanze d’esecuzione17.
 
 Capitolo 7: Disposizioni finali
 Art. 30
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 16 marzo 199814 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
-Art. 31
+L’ordinanza del 16 marzo 199818 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
+Art. 3119
 
-Entrata in vigore e durata di validità15
+Entrata in vigore
 
-1 La presente ordinanza entra in vigore il 1° ottobre 2004 con effetto sino al 31
+La presente ordinanza entra in vigore il 1° ottobre 2004.
 
-dicembre 2006.
-2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2008.16
-
-12
-13
-14
-15
 16
+17
+18
+19
 
 RS 152.1
-RS 152.11/.22
+RS 152.11/.21
 [RU 1998 905, 2000 1369 art. 30 n. 2, 2002 96 art. 30 111 art. 19 n. 2 4362,
 2003 3687 all. n. II 6]
-Nuovo testo giusta il n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4641).
-Introdotto dal n. I dell'O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4641).
+Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 
 11
 
