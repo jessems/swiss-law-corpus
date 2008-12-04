@@ -4,8 +4,8 @@ sr: "741.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/472"
 title: "Verordnung vom 3. September 2003 über das automatisierte Fahrzeug- und Fahrzeughalterregister (MOFIS-Register-Verordnung)"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20070201-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Fahrzeughalterregister
 741.56
 
 (MOFIS-Register-Verordnung)
-vom 3. September 2003 (Stand am 16. Januar 2007)
+vom 3. September 2003 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 104a Absätze 6 und 7 und 106 Absatz 1
@@ -164,11 +164,10 @@ zu übermitteln.
 2 Die Polizeien der Schweiz und des Fürstentums Liechtenstein sowie die mit ver-
 
 kehrspolizeilichen Aufgaben betrauten Zollorgane melden die Sperrung und Entsperrung von zur Fahndung ausgeschriebenen Fahrzeugen und Kontrollschildern
-über das automatisierte Fahndungssystem nach der RIPOL-Verordnung vom
-19. Juni 19957.
+über das automatisierte Polizeifahndungssystem (RIPOL) nach der RIPOL-Verordnung vom 15. Oktober 20087.8
 3 Die EZV trägt die für die Kontrollführung über die Verzollung und Versteuerung
 
-nach dem AstG8 erforderlichen Daten ein. Sie kann auch die für die Erteilung und
+nach dem AstG9 erforderlichen Daten ein. Sie kann auch die für die Erteilung und
 den Entzug der Fahrzeugausweise zuständigen Behörden damit beauftragen.
 4 Die zuständige Behörde im VBS trägt die für die Belegung und Einmietung der
 
@@ -197,7 +196,7 @@ jede Ausserverkehrsetzung und jede Wiederinverkehrsetzung des Fahrzeugs;
 e.
 
 jede technische Änderung des Fahrzeugs, die der Halter oder die Halterin
-der Behörde nach Artikel 34 Absatz 2 VTS9 melden muss;
+der Behörde nach Artikel 34 Absatz 2 VTS10 melden muss;
 
 f.
 
@@ -206,19 +205,23 @@ jede endgültige Ausserverkehrsetzung des Fahrzeugs.
 6 Die für die Erteilung und den Entzug der Fahrzeugausweise zuständigen Behörden
 
 der Kantone und des Fürstentums Liechtenstein tragen die für die Erhebung der
-Abgabe nach dem SVAG10 erforderlichen Daten ein.
+Abgabe nach dem SVAG11 erforderlichen Daten ein.
 7 Das Bundesamt erfasst die Meldungen des Landratsamtes Singen betreffend Fahr-
 
 zeuge des Zollanschlussgebietes D-Büsingen, die ihm von der EZV mittels Prüfungsbericht nach Artikel 75 Absatz 1 der Verkehrszulassungsverordnung vom
-27. Oktober 197611 (VZV) übermittelt werden.
-
+27. Oktober 197612 (VZV) übermittelt werden.
 7
 8
+
 9
 10
 11
+12
 
-SR 172.213.61
+SR 361.0
+Fassung gemäss Ziff. I 18 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
 SR 641.51
 SR 741.41
 SR 641.81
@@ -237,7 +240,7 @@ Fahrzeughersteller
 
 1 Bei serienmässigem Import oder serienmässiger Herstellung in der Schweiz müs-
 
-sen die Fahrzeugimporteure und Fahrzeughersteller die Fahrzeugdaten des Prüfungsberichts nach Artikel 75 Absatz 1 VZV12 melden. Artikel 74 Absatz 1 Buchstabe a VZV bleibt vorbehalten.
+sen die Fahrzeugimporteure und Fahrzeughersteller die Fahrzeugdaten des Prüfungsberichts nach Artikel 75 Absatz 1 VZV13 melden. Artikel 74 Absatz 1 Buchstabe a VZV bleibt vorbehalten.
 2 Das Bundesamt legt das Meldeverfahren fest.
 
 Art. 6
@@ -249,11 +252,11 @@ bearbeiten, die erforderlich sind für:
 a.
 
 die Kontrollführung über die Verzollung und Versteuerung nach dem
-AstG13;
+AstG14;
 
 b.
 
-die Erhebung der Abgabe nach dem SVAG14.
+die Erhebung der Abgabe nach dem SVAG15.
 
 Art. 7
 
@@ -262,7 +265,7 @@ Art. 7
 Die Polizeien der Schweiz und des Fürstentums Liechtenstein sowie die mit verkehrspolizeilichen Aufgaben betrauten Zollorgane dürfen Daten aus dem MOFIS in
 eigene andere Datensysteme übernehmen, wenn sie den Schutz und die Sicherheit
 der Daten gewährleisten und die Daten ausschliesslich für die Erstellung von Rapporten oder Berichten im Rahmen einer Fahndung oder einer Strafverfolgung verwenden.
-Art. 7bis15
+Art. 7bis16
 
 Datenaustausch mit den Versicherern
 
@@ -270,8 +273,7 @@ Datenaustausch mit den Versicherern
 
 a.
 
-die Daten nach Anhang 1 der Verkehrsversicherungsverordnung vom
-20. November 195916;
+die Daten nach Anhang 1 der Verkehrsversicherungsverordnung vom 20. November 195917;
 
 b.
 
@@ -285,11 +287,11 @@ Ausserverkehrsetzung des von diesem versicherten Fahrzeuges.
 übernehmen, wenn er den Schutz und die Sicherheit der Daten gewährleistet und die
 Daten ausschliesslich für eigene Versicherungszwecke verwendet.
 
-12
 13
 14
 15
 16
+17
 
 4
 
@@ -321,8 +323,8 @@ System eingetragen hat, oder es nimmt nach Rücksprache mit dieser Stelle die
 erforderlichen Anpassungen selbst vor.
 4 Bei unvollständigen oder fehlerhaften Einträgen, welche die Kontrollführung über
 
-die Verzollung und Versteuerung nach dem AstG17 oder die Erhebung der Abgabe
-nach dem SVAG18 betreffen, veranlasst die EZV die Berichtigung, Ergänzung oder
+die Verzollung und Versteuerung nach dem AstG18 oder die Erhebung der Abgabe
+nach dem SVAG19 betreffen, veranlasst die EZV die Berichtigung, Ergänzung oder
 Löschung durch die Stelle, welche die Daten in das System eingetragen hat, oder sie
 nimmt nach Rücksprache mit dieser Stelle die erforderlichen Anpassungen selbst
 vor.
@@ -357,8 +359,8 @@ müssen das Gesuch schriftlich bei der zuständigen Behörde einreichen.
 
 land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im MOFIS vorgenommen hat.
 
-17
 18
+19
 
 SR 641.51
 SR 641.81
@@ -383,7 +385,7 @@ Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung und die Datensicherheit haben die zugriffsberechtigten
 
-Behörden die Verordnung vom 14. Juni 199319 zum Bundesgesetz über den Datenschutz (VDSG) und das Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200020 zu beachten.
+Behörden die Verordnung vom 14. Juni 199320 zum Bundesgesetz über den Datenschutz (VDSG) und das Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200021 zu beachten.
 2 Im Rahmen der Datenbearbeitung wird vom System selber protokolliert, welcher
 
 Benutzer oder welche Benutzerin wann den aktuellen Datenstand herbeigeführt hat.
@@ -413,14 +415,14 @@ Art. 16
 
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
-Die Bekanntgabe von im MOFIS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der VDSG21 sowie nach
-dem Bundesstatistikgesetz vom 9. Oktober 199222 und der Verordnung vom 30. Juni
-199323 über die Durchführung von statistischen Erhebungen des Bundes.
-19
+Die Bekanntgabe von im MOFIS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der VDSG22 sowie nach
+dem Bundesstatistikgesetz vom 9. Oktober 199223 und der Verordnung vom 30. Juni
+199324 über die Durchführung von statistischen Erhebungen des Bundes.
 20
 21
 22
 23
+24
 
 6
 
@@ -439,7 +441,7 @@ Art. 17
 
 Bekanntgabe von Daten an Private
 
-Im MOFIS erfasste Daten dürfen vorbehältlich Artikel 126 Absätze 1 und 2 VZV24
+Im MOFIS erfasste Daten dürfen vorbehältlich Artikel 126 Absätze 1 und 2 VZV25
 anderen Personen als dem Halter oder der Halterin nur bekannt gegeben werden,
 wenn:
 a.
@@ -468,14 +470,14 @@ Systeme on-line an das MOFIS angeschlossen werden.
 
 angeschlossen sind, übernehmen bis zum Anschluss die zur Erfüllung ihrer Aufgaben notwendigen Daten dem vom Halter oder von der Halterin vorgelegten Prüfungsbericht. Sie melden dem Bundesamt mindestens wöchentlich:
 
-24
 25
 26
+27
 
 a.
 
 die erstmaligen Zulassungen mittels Prüfungsbericht nach Artikel 75 Absatz
-1 VZV25 und einer Kopie des Versicherungsnachweises;
+1 VZV26 und einer Kopie des Versicherungsnachweises;
 
 b.
 
@@ -495,7 +497,7 @@ neuen Versicherungsnachweises;
 e.
 
 jede technische Änderung des Fahrzeuges, die der Halter oder die Halterin
-der Behörde nach Artikel 34 Absatz 2 VTS26 zu melden hat, mittels Prüfungsbericht nach Artikel 75 Absatz 3 VZV.
+der Behörde nach Artikel 34 Absatz 2 VTS27 zu melden hat, mittels Prüfungsbericht nach Artikel 75 Absatz 3 VZV.
 
 SR 741.51
 SR 741.51
@@ -522,7 +524,7 @@ desamt festgelegten elektronischen Meldeverfahrens erfolgen.
 der Kantone und des Fürstentums Liechtenstein, deren Systeme noch nicht on-line
 an das MOFIS angeschlossen sind, melden der EZV bis zum Anschluss täglich die
 Daten, die für die Kontrollführung über die Verzollung und Versteuerung nach dem
-AstG27 und die Erhebung der Abgabe nach dem SVAG28 erforderlich sind.
+AstG28 und die Erhebung der Abgabe nach dem SVAG29 erforderlich sind.
 6 Die Direktion für Informatik des VBS ist bis am 31. Dezember 2004 für den Be-
 
 trieb der bisherigen MOFIS-Datenbank zuständig.
@@ -532,8 +534,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
 
-27
 28
+29
 
 8
 
