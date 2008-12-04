@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/701"
 title: "Ordinanza del 27 ottobre 2004 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20080101-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per stranieri
 143.5
 
 (ODV)
-del 27 ottobre 2004 (Stato 1° gennaio 2008)
+del 27 ottobre 2004 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 59 capoverso 1 e 111 capoverso 6 della legge federale del
@@ -147,8 +147,6 @@ per gite scolastiche transfrontaliere.
 
 sorelle, il coniuge e i figli. Sono equiparati al coniuge il partner registrato e la persona
 che vive in unione duratura simile a quella coniugale.8
-4 A una persona ammessa provvisoriamente che possiede un documento di viaggio
-del suo Stato d’origine o di provenienza è rilasciato, per i motivi menzionati
 
 7
 8
@@ -157,15 +155,18 @@ del suo Stato d’origine o di provenienza è rilasciato, per i motivi menzionat
 
 RS 0.142.305
 Nuovo testo giusta il n. I 5 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della
-migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 200(
+migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 200
 (RU 2006 4869).
 
 Rilascio di documenti di viaggio per stranieri
 
 143.5
 
+4 A una persona ammessa provvisoriamente che possiede un documento di viaggio
+del suo Stato d’origine o di provenienza è rilasciato, per i motivi menzionati
 nel capoverso 2, un visto di ritorno. Non è applicabile l’articolo 15 dell’ordinanza del
 24 ottobre 20079 sulla procedura d’entrata e di rilascio del visto.10
+
 Art. 6
 
 Documento di viaggio sostitutivo
@@ -223,9 +224,6 @@ dello straniero.
 2 Chi possiede un titolo di viaggio per rifugiati o un passaporto per stranieri è auto-
 
 rizzato a ritornare in Svizzera durante il periodo di validità del documento di viaggio.
-3 Il titolo di viaggio per rifugiati non autorizza viaggi nello Stato d’origine o di
-
-provenienza.
 9
 10
 
@@ -239,6 +237,9 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 
 Cittadinanza. Domicilio. Dimora
 
+3 Il titolo di viaggio per rifugiati non autorizza viaggi nello Stato d’origine o di
+
+provenienza.
 4 Il certificato d’identità per persone bisognose di protezione, ammesse provviso-
 
 riamente o per richiedenti l’asilo autorizza il ritorno in Svizzera soltanto se contiene
@@ -304,15 +305,14 @@ Archiviazione e distruzione di documenti
 
 essere recapitati o non sono stati ritirati così come quelli restituiti, sono proposti
 all’Archivio federale per archiviazione. I documenti che l’Archivio federale ritiene
-privi d’interesse ai fini dell’archiviazione, sono distrutti dall’UFM, con riserva del
-capoverso 2.
-
 4
 
 Rilascio di documenti di viaggio per stranieri
 
 143.5
 
+privi d’interesse ai fini dell’archiviazione, sono distrutti dall’UFM, con riserva del
+capoverso 2.
 2 I documenti di viaggio restituiti possono, su richiesta, essere resi inservibili e lasciati
 
 al titolare oppure ai congiunti, se questi è deceduto.
@@ -345,11 +345,8 @@ la competente autorità federale o cantonale lo chiede perché lo straniero è
 stato condannato da un giudice svizzero con sentenza passata in giudicato e la
 pena o la misura non è né prescritta né scontata;
 
-e.
-
-lo straniero è segnalato per arresto nel sistema informatizzato di ricerca
-RIPOL per un crimine o un delitto.
-
+e.11 lo straniero è segnalato per arresto nel sistema di ricerca informatizzato di
+polizia (RIPOL) per un crimine o un delitto.
 2 Se da una perizia o da una sentenza del giudice risulta che lo straniero ha contraf-
 
 fatto, alterato o lasciato per uso a terzi non autorizzati il suo vecchio documento di
@@ -370,6 +367,19 @@ consolare svizzera. Quest’ultima trasmette l’annuncio della perdita all’UF
 3 Lo straniero deve restituire spontaneamente il documento di viaggio di cui ha
 annunciato la perdita non appena ne rientra in possesso.
 4 Il documento di viaggio perde la sua validità con l’annuncio della perdita.
+
+11
+
+Nuovo testo giusta il n. I 8 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+
+5
+
+143.5
+
+Cittadinanza. Domicilio. Dimora
+
 5 La perdita del documento di viaggio è registrata nel RIPOL:
 
 a.
@@ -379,13 +389,7 @@ se la perdita è avvenuta in Svizzera: dal competente posto di polizia locale;
 b.
 
 se la perdita è avvenuta all’estero: dall’Ufficio federale di polizia (fedpol), in
-base all’annuncio di perdita dell’UFM.
-
-5
-
-143.5
-
-Cittadinanza. Domicilio. Dimora
+base all’annuncio di perdita dell’UFM.12
 
 Art. 15
 
@@ -431,7 +435,7 @@ viaggio.
 2 I documenti di viaggio ritirati vanno restituiti all’UFM entro 30 giorni. Dopo tale
 
 termine, i documenti di viaggio ritirati, ma non restituiti, sono considerati persi.
-L’UFM li annuncia a fedpol per la registrazione nel RIPOL.
+L’UFM li annuncia a fedpol per la registrazione nel RIPOL.13
 Art. 17
 
 Emolumenti
@@ -441,15 +445,34 @@ Emolumenti
 mento. Fa eccezione all’obbligo dell’emolumento il rilascio di un documento di
 viaggio per la preparazione della partenza o per la partenza definitiva verso uno Stato
 terzo.
+
+12
+
+13
+
+6
+
+Nuovo testo giusta il n. I 8 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+Nuovo testo giusta il n. I 8 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+
+143.5
+
+Rilascio di documenti di viaggio per stranieri
+
 2 Gli emolumenti ammontano a:
 
 a.
 
-b.
-
 per il rilascio di un documento di viaggio
 1. per adulto
 2. per bambino
+
+b.
+
 per l’iscrizione di un visto di ritorno
 1. per adulto
 2. per bambino
@@ -464,42 +487,56 @@ franchi
 3 L’UFM riscuote un emolumento forfetario di 100 franchi per documento, se il
 
 documento di viaggio è stato perso o se è divenuto inservibile.
-
-6
-
-Rilascio di documenti di viaggio per stranieri
-
-143.5
-
 4 Per accertamenti approfonditi all’estero, l’UFM calcola l’emolumento in base al
 
-dispendio. Allo scopo applica la tariffa dell’ordinanza del 28 gennaio 200411 sulle
+dispendio. Allo scopo applica la tariffa dell’ordinanza del 28 gennaio 200414 sulle
 tasse delle rappresentanze diplomatiche e consolari svizzere.
 5 Le autorità cantonali di polizia degli stranieri possono riscuotere un emolumento di
 
 20 franchi al massimo per coprire le loro spese.
-6 ...12
+6 …15
 
-Art. 1813
+Art. 1816
 Art. 19
 
 Riscossione
 
 Gli emolumenti e le spese sono riscossi insieme al momento dell’accettazione della
 domanda.
-Art. 19a14
+Art. 19a17
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni
-dell’ordinanza generale dell’8 settembre 200415 sugli emolumenti.
+dell’ordinanza generale dell’8 settembre 200418 sugli emolumenti.
 Art. 20
 
 Produzione dei documenti di viaggio
 
 L’UFM può affidare in tutto o in parte la produzione dei documenti di viaggio
 all’Ufficio federale delle costruzioni e della logistica (UFCL).
-Art. 2116
+
+14
+
+15
+16
+17
+18
+
+[RU 1985 294, 1988 1910, 1989 220, 1996 2976, 1999 3480 art. 17 cpv. 2, 2000 1480,
+2001 1370, 2002 3151 art. 60 n. 4. RU 2004 815 art. 16]. Vedi ora l’O del 28 gen. 2004
+(RS 191.11).
+Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3369).
+Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3369).
+Introdotto dal n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3369).
+RS 172.041.1
+
+7
+
+143.5
+Art. 2119
+
+Cittadinanza. Domicilio. Dimora
 
 Sistema d’informazione per i documenti di viaggio
 
@@ -518,37 +555,12 @@ Protezione dei dati
 1 Ogni straniero può domandare per scritto all’UFM se nel sistema d’informazione
 
 ISR sono elaborati dati che lo riguardano.
-
-11
-
-12
-13
-14
-15
-16
-
-[RU 1985 294, 1988 1910, 1989 220, 1996 2976, 1999 3480 art. 17 cpv. 2, 2000 1480, 2001
-1370, 2002 3151 art. 60 n. 4. RU 2004 815 art. 16]. Vedi ora l’O del 28 gen. 2004
-(RS 191.11).
-Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3369).
-Abrogato dal n. I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3369).
-Introdotto dal n. I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3369).
-RS 172.041.1
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5619).
-
-7
-
-143.5
-
-Cittadinanza. Domicilio. Dimora
-
 2 L’informazione è data per scritto ed è gratuita. Comprende tutti i dati sul richiedente
 
 memorizzati nel sistema d’informazione ISR.
 3 Per rifiutare, limitare o differire l’informazione richiesta è applicabile l’articolo 9
 
-della legge federale del 19 giugno 199217 sulla protezione dei dati (LPD).
+della legge federale del 19 giugno 199220 sulla protezione dei dati (LPD).
 4 Ogni persona interessata può richiedere la rettifica di dati personali inesatti.
 5 Le altre pretese degli interessati sono disciplinate dall’articolo 25 LPD.
 
@@ -578,9 +590,24 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’11 agosto 199918 concernente il rilascio di documenti di viaggio a
+L’ordinanza dell’11 agosto 199921 concernente il rilascio di documenti di viaggio a
 stranieri è abrogata.
+19
+20
+21
+
+8
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5619).
+RS 235.1
+[RU 1999 2368]
+
+Rilascio di documenti di viaggio per stranieri
+
 Art. 25
+
+143.5
 
 Disposizioni transitorie
 
@@ -592,19 +619,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° dicembre 2004.
 
-17
-18
-
-8
-
-RS 235.1
-[RU 1999 2368]
+9
 
 143.5
 
-Rilascio di documenti di viaggio per stranieri
+Cittadinanza. Domicilio. Dimora
 
-Allegato19
+Allegato22
 (art. 21 cpv. 1)
 
 Autorizzazione per la consultazione e il trattamento
@@ -800,38 +821,6 @@ C
 
 C
 
-Record doc. di viaggio + banca dati
-I. Dati del documento di viaggio
-
-19
-
-Nuovo testo giusta il n. II dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5619).
-
-9
-
-Posti di polizia cant.
-
-Cgcf
-
-Ct.
-
-UFCL
-
-UFM lettori
-
-Confederazione
-
-UFM Admin
-
-Nome del campo dei dati
-
-Cittadinanza. Domicilio. Dimora
-
-UFM User
-
-143.5
-
 Numero del documento di viaggio (art. 111 cpv. 2 lett. c LStr) T
 
 T
@@ -843,6 +832,38 @@ C
 C
 
 C
+
+Record doc. di viaggio + banca dati
+I. Dati del documento di viaggio
+
+22
+
+10
+
+Nuovo testo giusta il n. II dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5619).
+
+143.5
+
+Rilascio di documenti di viaggio per stranieri
+
+UFM lettori
+
+UFCL
+
+Cgcf
+
+Posti di polizia cant.
+
+Ct.
+
+UFM User
+
+Confederazione
+
+UFM Admin
+
+Nome del campo dei dati
 
 Autorità di rilascio (art. 111 cpv. 2 lett. c LStr)
 
@@ -1093,11 +1114,11 @@ C
 
 II. Dati supplementari nella banca dati
 
-10
-
-Rilascio di documenti di viaggio per stranieri
+11
 
 143.5
+
+Cittadinanza. Domicilio. Dimora
 
 Abbreviazioni:
 UFM Admin
@@ -1108,7 +1129,10 @@ Cgcf
 Posti di polizia
 dei Cantoni
 
-Ufficio federale della migrazione, Direzione della Sezione Svizzera tedesca 2 della Divisione dimora e ritorno (art. 1 ODV)
+12
+
+Ufficio federale della migrazione, Direzione della Sezione
+Svizzera tedesca 2 della Divisione dimora e ritorno (art. 1 ODV)
 Ufficio federale della migrazione, collaboratori della Sezione
 Svizzera tedesca 2 della Divisione dimora e ritorno (art. 1 ODV e
 art. 111 cpv. 4 LStr)
@@ -1121,11 +1145,3 @@ polizia dei Cantoni (art. 111 cpv. 5 lett. b LStr)
 Posti di polizia designati dai Cantoni per la ricezione di annunci
 concernenti documenti di viaggio persi (art. 14 cpv. 5 lett. a ODV e
 art. 111 cpv. 5 lett. c LStr)
-
-11
-
-143.5
-
-12
-
-Cittadinanza. Domicilio. Dimora

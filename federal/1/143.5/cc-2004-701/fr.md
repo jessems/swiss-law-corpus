@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/701"
 title: "Ordonnance du 27 octobre 2004 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20080101-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ pour étrangers
 143.5
 
 (ODV)
-du 27 octobre 2004 (Etat le 12 décembre 2006)
+du 27 octobre 2004 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
-vu l’art. 59, al. 1 et 111, al. 6, de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
+vu l’art. 59, al. 1 et 111, al. 6, de la loi fédérale du 16 décembre 2005
+sur les étrangers (LEtr)1,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile2,
 vu l’art. 28 de la Convention du 28 juillet 1951 relative au statut des réfugiés3,
 vu l’art. 28 de la Convention du 28 septembre 1954 relative au statut des
@@ -56,7 +57,7 @@ documents de voyage supplétifs pour l’exécution du renvoi ou de l’expulsio
 
 RO 2004 4577
 1
-RS 142.20; RO 2007 5437
+RS 142.20
 2
 RS 142.31
 3
@@ -141,9 +142,7 @@ pour les excursions scolaires transfrontalières.
 les frères et sœurs, les époux et leurs enfants. Les partenaires enregistrés et les
 personnes vivant en concubinage de manière durable jouissent du même statut que
 les époux.8
-4 Un visa de retour est délivré à une personne admise à titre provisoire pour les
 
-raisons évoquées à l’al. 2 si elle possède un document de voyage émis par son Etat
 7
 8
 
@@ -158,6 +157,9 @@ Etablissement de documents de voyage pour étrangers
 
 143.5
 
+4 Un visa de retour est délivré à une personne admise à titre provisoire pour les
+
+raisons évoquées à l’al. 2 si elle possède un document de voyage émis par son Etat
 d’origine ou de provenance. L’art. 15 de l’ordonnance du 24 octobre 2007 sur la
 procédure d’entrée et de visas9 n’est pas applicable.10
 Art. 6
@@ -213,14 +215,11 @@ police des étrangers. Ils ne prouvent ni l’identité ni la nationalité du ti
 2 Le titulaire d’un titre de voyage pour réfugiés ou d’un passeport pour étrangers est
 
 autorisé à revenir en Suisse pendant la durée de validité du document.
-3 Le titre de voyage pour réfugiés n’habilite pas son titulaire à se rendre dans son
-
-Etat d’origine ou de provenance.
 
 9
 10
 
-RS 142.204; RO 2007 5537
+RS 142.204
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5619)
 
@@ -230,6 +229,8 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 
 Droit de cité. Etablissement. Séjour
 
+3 Le titre de voyage pour réfugiés n’habilite pas son titulaire à se rendre dans son
+Etat d’origine ou de provenance.
 4 Le certificat d’identité pour personnes à protéger, personnes admises à titre provi-
 
 soire ou requérants d’asile ne permet à son titulaire de revenir en Suisse que s’il possède un visa de retour valable.
@@ -288,7 +289,14 @@ son avis.
 4 L’ODM établit les documents de voyage. Il peut, dans des cas particuliers, autori-
 
 ser les représentations suisses à l’étranger à délivrer un document de voyage supplétif permettant à son titulaire d’entrer ou de revenir en Suisse.
+
+4
+
+Etablissement de documents de voyage pour étrangers
+
 Art. 12
+
+143.5
 
 Archivage et destruction des documents
 
@@ -296,13 +304,6 @@ Archivage et destruction des documents
 
 peuvent pas être remis à l’étranger concerné ou qui n’ont pas été retirés, ainsi que
 ceux qui ont été restitués, sont proposés aux Archives fédérales pour archivage. Sous
-
-4
-
-Etablissement de documents de voyage pour étrangers
-
-143.5
-
 réserve de l’al. 2, l’ODM détruit les documents déclarés sans valeur archivistique
 par les Archives fédérales.
 2 Le titulaire du document ou les parents d’une personne décédée peuvent, sur
@@ -364,17 +365,16 @@ la déclaration de perte à l’ODM.
 3 L’étranger doit spontanément restituer le document de voyage déclaré perdu dès
 
 qu’il entre à nouveau en sa possession.
-4 Les documents de voyage déclarés perdus cessent d’être valables.
-
 5
 
 143.5
 
 Droit de cité. Etablissement. Séjour
 
-5 La perte d’un document de voyage fait l’objet d’une mention dans le système
+4 Les documents de voyage déclarés perdus cessent d’être valables.
+5 La perte d’un document de voyage fait l’objet d’une mention dans le RIPOL; la
 
-RIPOL; la mention est effectuée par:
+mention est effectuée par:
 a.
 
 le poste de police local compétent, si la perte survient en Suisse;
@@ -382,7 +382,7 @@ le poste de police local compétent, si la perte survient en Suisse;
 b.
 
 l’Office fédéral de la police (fedpol) à la suite de la déclaration de perte
-transmise par l’ODM, si la perte survient à l’étranger.
+transmise par l’ODM, si la perte survient à l’étranger.11
 
 Art. 15
 
@@ -430,7 +430,26 @@ servir.
 
 2 Les documents de voyage retirés doivent être restitués à l’ODM dans les 30 jours.
 
-Passé ce délai, les documents retirés mais non restitués sont considérés comme perdus. L’ODM annonce leur perte à fedpol pour qu’il procède à leur saisie dans le système RIPOL.
+Passé ce délai, les documents retirés mais non restitués sont considérés comme perdus. L’ODM annonce leur perte à fedpol pour qu’il procède à leur saisie dans le
+RIPOL. 12
+
+11
+
+12
+
+6
+
+Nouvelle teneur selon le ch. I 8 de l’O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. I 8 de l’O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+
+143.5
+
+Etablissement de documents de voyage pour étrangers
+
 Art. 17
 
 Emoluments
@@ -439,13 +458,6 @@ Emoluments
 
 émoluments. S’il vise à préparer un départ ou une émigration définitive dans un Etat
 tiers, l’établissement d’un document de voyage est exempt d’émoluments.
-
-6
-
-143.5
-
-Etablissement de documents de voyage pour étrangers
-
 2 Les émoluments s’élèvent à:
 
 a.
@@ -473,37 +485,31 @@ perte ou si le document de voyage est devenu inutilisable.
 4 S’il doit mener des investigations approfondies à l’étranger, l’ODM facture les
 
 frais effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance
-du 28 janvier 2004 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses11.
+du 28 janvier 2004 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses13.
 5 Les autorités cantonales de police des étrangers peuvent percevoir un émolument
 
 de 20 francs au maximum pour couvrir leurs dépenses.
-6 ...12
+6 …14
 
-Art. 1813
+Art. 1815
 Art. 19
 
 Encaissement des émoluments et des débours
 
 Les émoluments sont perçus en même temps que les débours, dès que la demande
 est approuvée.
-Art. 19a14
+Art. 19a16
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments15 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments17 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
 réglementation particulière.
-Art. 20
 
-Production des documents de voyage
-
-L’ODM peut déléguer, partiellement ou intégralement, la production des documents
-de voyage à l’Office fédéral des constructions et de la logistique (OFCL).
-
-11
-12
 13
 14
 15
+16
+17
 
 [RO 2004 815. RO 2006 5321 art. 13]. Voir actuellement l’O du 29 nov. 2006
 (RS 191.11).
@@ -516,9 +522,15 @@ RS 172.041.1
 7
 
 143.5
-Art. 2116
+Art. 20
 
 Droit de cité. Etablissement. Séjour
+
+Production des documents de voyage
+
+L’ODM peut déléguer, partiellement ou intégralement, la production des documents
+de voyage à l’Office fédéral des constructions et de la logistique (OFCL).
+Art. 2118
 
 Système d’information sur les documents de voyage
 
@@ -542,7 +554,7 @@ traitées dans le système d’information ISR.
 les données sur l’étranger qui sont enregistrées dans le système d’information.
 3 Le refus, la restriction et le report de la communication des renseignements sont
 
-régis par l’art. 9 de la loi du 19 juin 1992 sur la protection des données (LPD)17.
+régis par l’art. 9 de la loi du 19 juin 1992 sur la protection des données (LPD)19.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
 5 Les autres droits des intéressés sont régis par l’art. 25 LPD.
 
@@ -567,27 +579,26 @@ un document de voyage.
 5 Les dispositions concernant le refus, la perte, le remplacement et le retrait de
 
 documents de voyage s’appliquent par analogie au document de secours.
-Art. 24
 
-Abrogation du droit en vigueur
-
-L’ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers18 est abrogée.
-16
-17
 18
+19
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5619)
 RS 235.1
-[RO 1999 2368]
 
 Etablissement de documents de voyage pour étrangers
 
-Art. 25
+Art. 24
 
 143.5
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 11 août 1999 sur la remise de documents de voyage à des étrangers20 est abrogée.
+Art. 25
 
 Dispositions transitoires
 
@@ -599,13 +610,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2004.
 
+20
+
+[RO 1999 2368]
+
 9
 
 143.5
 
 Droit de cité. Etablissement. Séjour
 
-Annexe19
+Annexe21
 (Art. 21, al. 1)
 
 Autorisation de consulter ou de traiter des données enregistrées
@@ -788,25 +803,11 @@ C
 
 C
 
-Code du pays (art. 111, al. 2, let. c, LEtr)
-
-T
-
-T
-
-C
-
-C
-
-C
-
-C
-
 Enregistrement documents de voyage + banque de
 données
 I. Données figurant sur les documents de voyage
 
-19
+21
 
 10
 
@@ -835,18 +836,25 @@ ODM Admin
 
 Nom du champ de données
 
+Code du pays (art. 111, al. 2, let. c, LEtr)
 Numéro du document de voyage (art. 111, al. 2, let. c, LEtr)
 
 T
+T
 
+T
 T
 
 C
-
 C
 
 C
+C
 
+C
+C
+
+C
 C
 
 Autorité d’établissement (art. 111, al. 2, let. c, LEtr)
