@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordonnance du 19 décembre 2001 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20070101-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 19 décembre 2001 (Etat le 5 décembre 2006)
+du 19 décembre 2001 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 19, 21 et 30 de la loi fédérale du 21 mars 1997 instituant des mesures
@@ -369,7 +369,7 @@ Sécurité de la Confédération
 
 c.
 
-...8
+…8
 
 d.
 
@@ -469,11 +469,7 @@ c.
 le système de traitement des données relatives à la protection de l’Etat
 (ISIS)11;
 
-d.
-
-le système informatisé de gestion et d’indexation de dossiers et de personnes
-(IPAS)12.
-
+d.12 le système informatisé IPAS13.
 2 S’il a besoin de données supplémentaires pour lesquelles il ne dispose pas d’un
 
 accès en ligne, le service spécialisé peut les obtenir par l’entremise des organes fédéraux chargés de la sécurité ou des autorités cantonales compétentes.
@@ -494,17 +490,20 @@ concerné.
 des représentations suisses à l’étranger à accéder au système SIBAD pour y consulter les données de base relatives aux personnes soumises au contrôle, y saisir ou y
 enregistrer des données pour le contrôle de sécurité, ou pour prendre connaissance
 des décisions du service spécialisé. Les autorités requérantes ont accès exclusivement aux données de base des personnes soumises au contrôle, dans leur domaine de
-compétence. Le droit de regard sur les appréciations négatives ou les appréciations
-assorties de réserves est réservé exclusivement au service spécialisé.
 
 9
 10
 11
 12
 
+13
+
 voir RS 331
-voir RS 172.213.61
+voir RS 361.0
 voir RS 120.3
+Nouvelle teneur selon le ch. I 3 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 voir RS 361.2
 
 7
@@ -513,6 +512,8 @@ voir RS 361.2
 
 Sécurité de la Confédération
 
+compétence. Le droit de regard sur les appréciations négatives ou les appréciations
+assorties de réserves est réservé exclusivement au service spécialisé.
 4 Le service spécialisé peut, selon l’al. 3, transmettre ses décisions aux autorités
 
 requérantes par voie électronique.
@@ -570,21 +571,19 @@ sion négative ou assortie de réserves, il donne le droit à la personne concer
 entendue en lui offrant la possibilité de se prononcer par écrit sur le résultat du contrôle.
 2 La personne concernée peut en tout temps prendre connaissance des pièces du dos-
 
-sier; l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)13
+sier; l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)14
 ainsi que les art. 27 et 28 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative (PA)14 demeurent réservés. La décision relativement au risque doit
-13
 14
 
 8
 
 RS 235.1
-RS 172.021
 
 Contrôles de sécurité relatifs aux personnes
 
 120.4
 
+administrative (PA)15 demeurent réservés. La décision relativement au risque doit
 porter uniquement sur des données qui ont été portées à la connaissance de la personne concernée.
 3 La personne concernée peut demander au service spécialisé qu’il fasse:
 
@@ -636,22 +635,23 @@ selon l’art. 23, et aux éventuels tiers habilités à recourir.
 3 Le service spécialisé communique en outre à l’employeur ou aux éventuelles per-
 
 sonnes habilitées à recourir les décisions relatives à des tiers, selon l’al. 1, let. b à d.
-Art. 2215
+Art. 2216
 Art. 23
 
 Autorités de décision
 
 Les autorités responsables de l’engagement, de l’attribution de la nouvelle fonction
-ou des nouvelles tâches (autorités de décision) sont les suivantes:16
+ou des nouvelles tâches (autorités de décision) sont les suivantes:17
 a.
 
 15
-
 16
+
+17
 
 pour les employés de l’administration fédérale: le service responsable de
 l’engagement ou de l’attribution des tâches;
-
+RS 172.021
 Abrogé par le ch. II 1 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil
 fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
@@ -669,7 +669,7 @@ pour les militaires à qui le service spécialisé a délivré une décision pos
 relativement au risque: le service administratif ou l’office teneur du contrôle
 de corps;
 
-c.17 pour les militaires à qui le service spécialisé a délivré une décision négative
+c.18 pour les militaires à qui le service spécialisé a délivré une décision négative
 relativement au risque, une décision sur le risque assortie de réserves ou une
 constatation établie par manque de données disponibles:
 1. pour les militaires des états-majors du Conseil fédéral et du Quartier
@@ -719,7 +719,7 @@ gestion du personnel de l’armée (PISA).
 après avoir obtenu l’accord écrit de la personne concernée, prendre connaissance des
 pièces du contrôle. Elles peuvent avoir avec la personne concernée un entretien destiné à clarifier les questions en suspens et y associer le service spécialisé.
 
-17
+18
 
 10
 
@@ -781,7 +781,7 @@ Art. 28
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes18 est abrogée.
+L’ordonnance du 20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes19 est abrogée.
 Art. 29
 
 Dispositions transitoires
@@ -789,7 +789,7 @@ Dispositions transitoires
 1 Les déclarations de sécurité déjà délivrées gardent leur validité aussi longtemps
 
 qu’un nouveau contrôle n’aura pas été effectué selon la procédure définie par la présente ordonnance.
-18
+19
 
 [RO 1999 655]
 
@@ -824,11 +824,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 Contrôles de sécurité relatifs aux personnes
 
-Annexe 119
+Annexe 120
 (art. 2, al. 1)
 
 Liste des fonctions de l’administration fédérale
-devant subir un contrôle de sécurité relatif aux personnes20
+devant subir un contrôle de sécurité relatif aux personnes21
 (Etat: avril 2005)
 
 1. Fonctions générales intégrées dans les départements
@@ -847,8 +847,8 @@ Huissiers du Conseil fédéral et chauffeurs du Conseil fédéral
 Membres d’états-majors pour des situations extraordinaires
 Directeurs de groupements et d’offices et leurs suppléants avec les exceptions suivantes:
 
-19
 20
+21
 
 –
 
@@ -906,7 +906,7 @@ eaux
 
 –
 
-Office fédéral de métrologie21
+Office fédéral de métrologie22
 
 –
 
@@ -920,9 +920,9 @@ Office fédéral du personnel
 
 Caisse fédérale de pensions PUBLICA
 
-21
 22
 23
+24
 
 14
 
@@ -952,7 +952,7 @@ Office fédéral des transports
 
 –
 
-...22
+…23
 
 –
 
@@ -964,7 +964,7 @@ Office fédéral de la communication
 
 –
 
-Office fédéral de l’environnement23
+Office fédéral de l’environnement24
 
 –
 
@@ -2089,7 +2089,7 @@ exemple lorsque la personne concernée doit pouvoir avoir accès à des informat
 
 Sécurité de la Confédération
 
-Annexe 224
+Annexe 225
 (art. 2, al. 2)
 
 Liste des fonctions de l’armée devant subir un contrôle
@@ -2146,7 +2146,7 @@ Gr art fort
 
 Toutes
 
-24
+25
 
 30
 
