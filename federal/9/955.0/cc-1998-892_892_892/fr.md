@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Loi fédérale du 10 octobre 1997 concernant la lutte contre le blanchiment d'argent et le financement du terrorisme (Loi sur le blanchiment d'argent, LBA)"
 short: "LBA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20070101-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le secteur financier
 955.0
 
 (Loi sur le blanchiment d’argent, LBA)
-du 10 octobre 1997 (Etat le 19 décembre 2006)
+du 10 octobre 1997 (Etat le 5 décembre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 31quater, 34, al. 2, et 64bis de la constitution1,
@@ -33,7 +33,7 @@ Art. 1
 Objet
 
 La présente loi régit la lutte contre le blanchiment d’argent au sens de l’art. 305bis du
-code pénal3 (CP) et la vigilance requise en matière d’opérations financières.
+code pénal (CP)3 et la vigilance requise en matière d’opérations financières.
 Art. 2
 
 Champ d’application
@@ -60,7 +60,7 @@ RS 311.0
 4
 RS 952.0
 5
-Nouvelle teneur selon le ch. II 9 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 1
@@ -77,8 +77,8 @@ placements collectifs;
 c.8 les institutions d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances9 si elles exercent une activité en matière d’assurance directe sur la vie ou si elles proposent ou distribuent des parts de placements collectifs;
 d.
 
-les négociants en valeurs mobilières au sens de la loi du 24 mars 199510 sur
-les bourses;
+les négociants en valeurs mobilières au sens de la loi du 24 mars 1995 sur les
+bourses10;
 
 e.11 les maisons de jeu au sens de la loi du 18 décembre 1998 sur les maisons de
 jeu12.
@@ -132,10 +132,10 @@ g.
 
 conservent ou gèrent des valeurs mobilières.
 
-Introduite par le ch. II 9 de l'annexe à la loi du 23 juin 2006 sur les placements collectifs,
+Introduite par le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements collectifs,
 en vigueur depuis le 1er janv. 2007 (RS 951.31).
 RS 951.31
-Nouvelle teneur selon le ch. II 9 de l'annexe à la loi du 23 juin 2006 sur les placements
+Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 RS 961.01
 RS 954.1
@@ -594,8 +594,7 @@ Art. 23
 blanchiment d’argent.
 2 Le bureau de communication vérifie les informations qui lui sont communiquées et
 
-prend les mesures prévues dans la loi fédérale du 7 octobre 199422 sur les Offices
-centraux de police criminelle de la Confédération.
+prend les mesures prévues dans la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération22.
 3 Il gère son propre système de traitement des données relatives au blanchiment
 
 d’argent.
@@ -670,6 +669,13 @@ sont affiliés les obligations de diligence définies au chap. 2 et règlent les
 d’application.
 3 Ils définissent en outre dans ce règlement:
 
+24
+25
+
+26
+
+10
+
 a.
 
 les conditions relatives à l’affiliation et à l’exclusion d’intermédiaires financiers;
@@ -682,20 +688,6 @@ c.
 
 des sanctions appropriées.
 
-Art. 26
-
-Listes
-
-1 Les organismes d’autorégulation tiennent la liste des intermédiaires financiers affi-
-
-liés et celle des personnes auxquelles ils refusent l’affiliation.
-24
-25
-
-26
-
-10
-
 Actuellement «La Poste suisse».
 [RO 1961 17, 1970 706 1623, 1977 2117, 1979 114 art. 68 679, 1987 600 art. 17 ch. 4,
 1992 288 annexe ch. 31 581 appendice ch. 3, 1993 901 annexe ch. 16, 1995 3680 ch. II 4
@@ -707,8 +699,15 @@ Voir actuellement la loi du 20 mars 1998 sur les chemins de fer fédéraux (RS 7
 
 Loi sur le blanchiment d’argent
 
+Art. 26
+
 955.0
 
+Listes
+
+1 Les organismes d’autorégulation tiennent la liste des intermédiaires financiers affi-
+
+liés et celle des personnes auxquelles ils refusent l’affiliation.
 2 Ils communiquent à l’autorité de contrôle ces listes et toutes les modifications qui y
 
 sont apportées.
@@ -748,6 +747,16 @@ les deux mois.
 
 s’affilier dans les deux mois à un autre organisme d’autorégulation lorsque la reconnaissance est retirée à celui dont ils font partie.
 
+27
+
+RS 311.0
+
+11
+
+955.0
+
+Blanchiment d’argent
+
 Chapitre 4
 Section 1
 
@@ -759,17 +768,6 @@ Art. 29
 
 et le bureau de communication peuvent échanger toutes les informations et tous les
 documents nécessaires à l’application de la présente loi.
-
-27
-
-RS 311.0
-
-11
-
-955.0
-
-Blanchiment d’argent
-
 2 Les autorités cantonales de poursuite pénale annoncent au bureau de communica-
 
 tion toutes les procédures pendantes en rapport avec les art. 260ter, ch. 1, 305bis et
@@ -800,6 +798,11 @@ l’accomplissement de sa tâche.
 2 Elle ne peut transmettre aux autorités étrangères de surveillance des marchés finan-
 
 ciers des informations et des documents non accessibles au public que si ces autorités:
+
+28
+
+12
+
 a.
 
 utilisent ces informations exclusivement à des fins de surveillance directe
@@ -817,6 +820,12 @@ générale contenue dans un traité international. Lorsque l’entraide internat
 transmise à des autorités pénales. L’autorité de contrôle décide en accord
 avec l’Office fédéral de la police.
 
+RS 311.0
+
+Loi sur le blanchiment d’argent
+
+955.0
+
 3 La loi fédérale du 20 décembre 1968 sur la procédure administrative29 est applica-
 
 ble lorsque les informations à transmettre par l’autorité de contrôle concernent des
@@ -827,22 +836,8 @@ Bureau de communication
 
 1 La collaboration du bureau de communication avec les autorités étrangères de
 
-poursuite pénale est régie par l’art. 13, al. 2, de la loi fédérale du 7 octobre 199430
-sur les Offices centraux de police criminelle de la Confédération.
-28
-29
-30
-
-12
-
-RS 311.0
-RS 172.021
-RS 360
-
-Loi sur le blanchiment d’argent
-
-955.0
-
+poursuite pénale est régie par l’art. 13, al. 2, de la loi fédérale du 7 octobre 1994 sur
+les Offices centraux de police criminelle de la Confédération30.
 2 Le bureau de communication peut en outre transmettre des données personnelles à
 
 des autorités étrangères analogues lorsqu’une loi ou un traité international le prévoit
@@ -869,8 +864,8 @@ Art. 33
 
 Principe
 
-Le traitement des données personnelles est régi par la loi fédérale du 19 juin 199231
-sur la protection des données.
+Le traitement des données personnelles est régi par la loi fédérale du 19 juin 1992
+sur la protection des données31.
 Art. 34
 
 Fichiers en rapport avec l’obligation de communiquer
@@ -884,36 +879,73 @@ lance, aux organismes d’autorégulation, au bureau de communication et aux aut
 3 Tant que dure le blocage des avoirs prévu à l’art. 10, al. 1 et 2, les personnes
 
 concernées n’ont pas de droit d’accès au sens de l’art. 8 de la loi fédérale du 19 juin
-199232 sur la protection des données.
+1992 sur la protection des données32.
 4 Les données doivent être détruites cinq ans après avoir été communiquées aux
 
 autorités compétentes.
-Art. 35
 
-Traitement des données par le bureau de communication
-
-1 Le traitement des données personnelles par le bureau de communication est régi
-
-par la loi fédérale du 7 octobre 199433 sur les Offices centraux de police criminelle
-de la Confédération.
-2 Le bureau de communication, les autorités de surveillance instituées par des lois
-
-spéciales, l’autorité de contrôle et les autorités de poursuite pénale peuvent échanger
-des informations au moyen d’une procédure d’appel informatique (en ligne).
-
+29
+30
 31
 32
-33
 
-RS 235.1
-RS 235.1
+RS 172.021
 RS 360
+RS 235.1
+RS 235.1
 
 13
 
 955.0
 
 Blanchiment d’argent
+
+Art. 35
+
+Traitement des données par le bureau de communication
+
+1 Le traitement des données personnelles par le bureau de communication est régi
+
+par la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de
+la Confédération33. Le droit des particuliers d’obtenir des renseignements est régi
+par l’art. 8 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de
+police de la Confédération34.35
+2 Le bureau de communication, les autorités de surveillance instituées par des lois
+
+spéciales, l’autorité de contrôle et les autorités de poursuite pénale peuvent échanger
+des informations au moyen d’une procédure d’appel informatique (en ligne).
+Art. 35a36
+
+Vérification
+
+1 Pour accomplir ses tâches, le bureau de communication peut vérifier en ligne si la
+
+personne qui lui a été signalée ou dénoncée est enregistrée dans un des systèmes
+d’information suivants:
+a.
+
+index national de police;
+
+b.
+
+système d’information central sur la migration;
+
+c.
+
+casier judiciaire informatisé;
+
+d.
+
+système de traitement des données relatives à la protection de l’Etat;
+
+e.
+
+système de gestion de personnes, de dossiers et d’affaires dans le cadre de
+l’entraide judiciaire internationale en matière pénale.
+
+2 L’accès à des informations plus étendues est régi par les dispositions applicables à
+
+chaque système d’information.
 
 Chapitre 6
 
@@ -929,7 +961,25 @@ sans avoir d’autorisation (art. 14) ou sans être affilié à un organisme d�
 l’amende s’élève au minimum à 50 000 francs.
 2 La négligence est également punissable.
 
+33
+34
+35
+36
+
+14
+
+RS 360
+RS 361
+Nouvelle teneur selon le ch. 9 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes
+d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+Introduit par le ch. 9 de l'annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information
+de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RS 361).
+
+Loi sur le blanchiment d’argent
+
 Art. 37
+
+955.0
 
 Violation de l’obligation de communiquer
 
@@ -946,9 +996,11 @@ Art. 39
 
 Poursuite pénale et prescription
 
-1 La loi fédérale sur le droit pénal administratif34 est applicable aux infractions men-
+1 La loi fédérale du 22 mars 1974
 
-tionnées aux art. 36 à 38. Le Département fédéral des finances est chargé de la poursuite et du jugement.
+sur le droit pénal administratif37 est applicable
+aux infractions mentionnées aux art. 36 à 38. Le Département fédéral des finances
+est chargé de la poursuite et du jugement.
 2 En matière de contraventions, l’action pénale se prescrit par cinq ans. En cas
 
 d’interruption de la prescription, cette dernière est acquise au plus tard lorsque le
@@ -962,14 +1014,6 @@ Voies de droit
 définie par les lois spéciales concernées.
 2 Au demeurant, les dispositions générales sur la procédure fédérale sont applicables.
 
-34
-
-14
-
-RS 313.0
-
-Loi sur le blanchiment d’argent
-
 Chapitre 7
 
 Dispositions finales
@@ -977,8 +1021,6 @@ Dispositions finales
 Art. 41
 
 Exécution
-
-955.0
 
 Les autorités de surveillance instituées par des lois spéciales et l’autorité de contrôle
 édictent, dans les limites de leurs attributions, les dispositions nécessaires à l’application de la présente loi, dans la mesure où celles-ci ne sont pas déjà mises en œuvre
@@ -995,6 +1037,16 @@ moment à tous les intermédiaires financiers.
 
 demande de reconnaissance et soumettre leur règlement à l’autorité de contrôle pour
 approbation.
+37
+
+RS 313.0
+
+15
+
+955.0
+
+Blanchiment d’argent
+
 3 Deux ans après l’entrée en vigueur de la présente loi, les intermédiaires financiers
 
 visés à l’art. 2, al. 3, seront, s’ils ne sont pas affiliés à un organisme d’autorégulation
@@ -1008,7 +1060,7 @@ Art. 43
 
 Modification du droit en vigueur
 
-Le code pénal35 est modifié comme suit:
+Le code pénal38 est modifié comme suit:
 Art. 305bis, titre marginal
 ...
 Art. 44
@@ -1018,18 +1070,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 199836
+Date de l’entrée en vigueur: 1er avril 199839
 
-35
-36
-
-RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
-ACF du 16 mars 1998 (RO 1998 904)
-
-15
-
-955.0
+38
+39
 
 16
 
-Blanchiment d’argent
+RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
+ACF du 16 mars 1998 (RO 1998 904)

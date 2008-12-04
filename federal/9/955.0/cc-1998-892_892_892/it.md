@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20070101-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore finanziario
 955.0
 
 (Legge sul riciclaggio di denaro, LRD)
-del 10 ottobre 1997 (Stato 19 dicembre 2006)
+del 10 ottobre 1997 (Stato 5 dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31quater, 34 capoverso 2 e 64bis
@@ -849,13 +849,67 @@ Art. 35
 
 Trattamento dei dati da parte dell’Ufficio di comunicazione
 
-1 Il trattamento dei dati personali da parte dell’Ufficio di comunicazione è discipli-
+1 Il trattamento di dati personali da parte dell’Ufficio di comunicazione è discipli-
 
-nato dalla legge federale del 7 ottobre 199433 sugli uffici centrali di polizia giudiziaria della Confederazione.
+nato dalla legge federale del 7 ottobre 199433 sugli Uffici centrali di polizia giudiziaria della Confederazione. Il diritto d’accesso dei privati è disciplinato dall’articolo 8
+della legge federale del 13 giugno 200834 sui sistemi d’informazione di polizia della
+Confederazione.35
 2 Lo scambio di informazioni tra l’Ufficio di comunicazione e le autorità di vigilanza
 designate da leggi specifiche, l’autorità di controllo e le autorità di perseguimento
 penale può essere effettuato mediante una procedura di richiamo (collegamento
 online).
+
+Art. 35a36
+
+Verifica
+
+1 Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, mediante
+
+una procedura di richiamo, se la persona oggetto di una comunicazione o di una
+denuncia è registrata in uno dei sistemi d’informazione seguenti:
+a.
+
+registro nazionale di polizia;
+
+b.
+
+sistema d’informazione centrale sulla migrazione;
+
+c.
+
+casellario giudiziale informatizzato;
+
+d.
+
+sistema per il trattamento dei dati relativi alla protezione dello Stato;
+
+e.
+
+sistema di gestione delle persone, degli atti e delle pratiche nel settore
+dell’assistenza giudiziaria internazionale in materia penale.
+
+2 L’accesso a ulteriori informazioni è disciplinato dalle disposizioni applicabili a
+
+ciascun sistema d’informazione.
+32
+33
+34
+35
+36
+
+RS 235.1
+RS 360
+RS 361
+Nuovo testo giusta il n. 9 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
+polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
+Introdotto dal n. 9 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia
+della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
+
+13
+
+955.0
+
+Riciclaggio di denaro
 
 Capitolo 6: Disposizioni penali e rimedi giuridici
 Art. 36
@@ -881,26 +935,14 @@ Disobbedienza a decisioni
 
 Chiunque non ottempera a una decisione intimatagli dalle autorità di vigilanza designate da leggi specifiche o dall’autorità di controllo, sotto comminatoria della pena
 prevista nel presente articolo, è punito con la multa sino a 50 000 franchi.
-
-32
-33
-
-RS 235.1
-RS 360
-
-13
-
-955.0
 Art. 39
-
-Riciclaggio di denaro
 
 Perseguimento penale e prescrizione
 
 1 Alle
 
 infrazioni ai sensi degli articoli 36–38 si applica la legge federale del
-22 marzo 197434 sul diritto penale amministrativo. Il Dipartimento federale delle
+22 marzo 197437 sul diritto penale amministrativo. Il Dipartimento federale delle
 finanze è autorità di perseguimento e di giudizio.
 2 L’azione penale per le contravvenzioni si prescrive in cinque anni. In caso di inter-
 
@@ -922,7 +964,17 @@ Esecuzione
 
 Le autorità di vigilanza designate dalle leggi specifiche e l’autorità di controllo emanano, nel loro ambito di competenza, le disposizioni necessarie all’esecuzione della
 presente legge, sempreché queste non siano contenute in modo adeguato nel regolamento di autodisciplina.
+37
+
+14
+
+RS 313.0
+
+Legge sul riciclaggio di denaro
+
 Art. 42
+
+955.0
 
 Disposizioni transitorie
 
@@ -943,17 +995,7 @@ l’articolo 14.
 esercitano l’attività di intermediari finanziari devono affiliarsi a un organismo di
 autodisciplina.
 
-34
-
-14
-
-RS 313.0
-
-Legge sul riciclaggio di denaro
-
 Art. 43
-
-955.0
 
 Modifica del diritto vigente
 
@@ -965,9 +1007,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 199835
+Data dell’entrata in vigore: 1° aprile 199838
 
-35
+38
 
 DCF del 16 mar. 1998 (RU 1998 904).
 
