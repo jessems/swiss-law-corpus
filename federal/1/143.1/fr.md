@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants suisses (Loi sur les documents d'identité, LDI)"
 short: "LDI"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20021001-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -34,11 +34,11 @@ Documents d’identité
 1 Tout ressortissant suisse a droit à un document d’identité de chaque type.
 2 Les documents d’identité au sens de la présente loi attestent la nationalité suisse et
 l’identité de leur titulaire.
-3 Le Conseil fédéral règle les types de documents ainsi que les particularités des do-
+3 Le Conseil fédéral règle les types de documents ainsi que les particularités des
 
-cuments d’identité des personnes qui jouissent de privilèges et d’immunités en vertu
-de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques3 et de
-la Convention de Vienne du 24 avril 1963 sur les relations consulaires4.
+documents d’identité des personnes qui jouissent de privilèges et d’immunités en
+vertu de la Convention de Vienne du 18 avril 1961 sur les relations diplomatiques3
+et de la Convention de Vienne du 24 avril 1963 sur les relations consulaires4.
 Art. 2
 
 Contenu du document d’identité
@@ -111,6 +111,7 @@ date d’expiration;
 
 m. numéro et type du document.
 2 Les mentions visées aux let. a à d, f et k à m figurent également sur le document
+
 sous une forme qui permet une lecture automatisée.
 3 La validité du document peut être restreinte.
 4 Sur demande du requérant, le document d’identité peut en outre comporter le nom
@@ -118,8 +119,8 @@ sous une forme qui permet une lecture automatisée.
 d’alliance, le nom reçu dans un ordre religieux ou le nom d’artiste, et la mention de
 signes particuliers tels que handicaps, prothèses ou implants.
 5 Les documents d’identité des mineurs peuvent, sur demande, comporter le nom de
-leurs représentants légaux.
 
+leurs représentants légaux.
 Art. 3
 
 Durée de validité
@@ -166,7 +167,8 @@ Documents d'identité des ressortissants suisses - LF
 143.1
 
 2 L’autorité d’établissement statue sur la demande. Si elle accepte l’établissement du
-document d’identité, elle charge le centre désigné à cet effet de confectionner le document d’identité. Elle lui transmet les données nécessaires.
+document d’identité, elle charge le centre désigné à cet effet de confectionner le
+document d’identité. Elle lui transmet les données nécessaires.
 3 L’établissement d’un document d’identité est refusé:
 
 a.
@@ -179,13 +181,17 @@ b.
 si le requérant a déposé ses documents d’identité auprès d’une autorité de
 poursuite ou d’exécution pénale.
 
-4 L’établissement d’un document d’identité est refusé en accord avec l’autorité compétente lorsque le requérant fait l’objet d’un mandat d’arrêt pour un crime ou un délit signalé dans le système de recherches informatisées de police (RIPOL).
-5 L’établissement d’un document d’identité est refusé lorsque le requérant dépose sa
-demande dans un Etat étranger où il est poursuivi ou a été condamné pour une infraction qui constitue un crime ou un délit selon le droit suisse et qu’il y a lieu de
-craindre qu’il entende se soustraire à la poursuite pénale ou à l’exécution de la
-peine. L’établissement du document n’est pas refusé lorsque les conséquences de la
-peine prévue sont incompatibles avec l’ordre public suisse.
+4 L’établissement d’un document d’identité est refusé en accord avec l’autorité com-
 
+pétente lorsque le requérant fait l’objet d’un mandat d’arrêt pour un crime ou un
+délit signalé dans le système de recherches informatisées de police (RIPOL).
+5 L’établissement d’un document d’identité est refusé lorsque le requérant dépose sa
+
+demande dans un Etat étranger où il est poursuivi ou a été condamné pour une
+infraction qui constitue un crime ou un délit selon le droit suisse et qu’il y a lieu de
+craindre qu’il entende se soustraire à la poursuite pénale ou à l’exécution de la peine.
+L’établissement du document n’est pas refusé lorsque les conséquences de la peine
+prévue sont incompatibles avec l’ordre public suisse.
 Art. 7
 
 Retrait
@@ -207,9 +213,9 @@ lorsqu’il contient des inscriptions inexactes ou non officielles ou qu’il a 
 modifié d’une autre façon.
 
 2 Le service compétent de la Confédération5 peut, après avoir consulté l’autorité de
-
 poursuite ou d’exécution pénale compétente, retirer ou invalider un document
 d’identité lorsque son titulaire est à l’étranger et:
+
 a.
 
 fait l’objet d’une procédure pénale en Suisse pour un crime ou un délit;
@@ -286,7 +292,8 @@ ou la perte du document d’identité;
 
 g.
 
-les inscriptions concernant les mesures de protection des mineurs ou des interdits relatives à l’établissement de documents d’identité;
+les inscriptions concernant les mesures de protection des mineurs ou des
+interdits relatives à l’établissement de documents d’identité;
 
 h.
 
@@ -305,8 +312,8 @@ privilèges et d’immunités en vertu de la Convention de Vienne du 18 avril
 24 avril 1963 sur les relations consulaires9.
 
 2 Le traitement des données vise à éviter l’établissement non autorisé de plusieurs
-documents d’identité à la même personne et tout usage abusif.
 
+documents d’identité à la même personne et tout usage abusif.
 Art. 12
 
 Traitement et communication des données
@@ -315,23 +322,24 @@ Traitement et communication des données
 
 suivants sont habilités à introduire directement des données dans le système
 d’information:
-a.
+
 6
 7
 8
 9
-10
 
 4
 
-le service compétent de la Confédération10;
 RS 235.1
 Office fédéral de la police
 RS 0.191.01
 RS 0.191.02
-Office fédéral de la police
 
 Documents d'identité des ressortissants suisses - LF
+
+a.
+
+le service compétent de la Confédération10;
 
 b.
 
@@ -367,8 +375,9 @@ e.
 
 le service de police compétent de la Confédération désigné pour le traitement des demandes de vérification d’identité émanant de l’étranger, uniquement pour les vérifications d’identité.
 
-3 Les dispositions relatives à l’entraide administrative s’appliquent aux renseignements donnés à d’autres autorités.
+3 Les dispositions relatives à l’entraide administrative s’appliquent aux renseigne-
 
+ments donnés à d’autres autorités.
 Art. 13
 
 Obligation d’annoncer
@@ -392,8 +401,11 @@ d.
 
 la perte de la nationalité, par le seul effet de la loi ou par décision de l’autorité.
 
-2 L’autorité d’établissement du canton introduit ces données dans le système
+2 L’autorité
+
+d’établissement du canton introduit ces données dans le système
 d’information de la Confédération.
+
 3 Si les autorités fédérales sont compétentes, elles transmettent directement les don-
 
 nées au service de la Confédération chargé d’exploiter le système d’information12.
@@ -404,9 +416,11 @@ Interdiction de tenir des fichiers parallèles
 La tenue de fichiers parallèles est interdite à l’exception de la conservation, par
 l’autorité d’établissement, des formules de demande, pendant une durée déterminée.
 
+10
 11
 12
 
+Office fédéral de la police
 Office fédéral de la police
 Office fédéral de la police
 
@@ -453,10 +467,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er octobre 200213
+Date de l’entrée en vigueur: 1er octobre 200213
 
 13
 
 6
 
-Al. 1 de l'O du 20 sept. 2002 (RS 143.10).
+Al. 1 de l’O du 20 sept. 2002 [RO 2002 3067]
