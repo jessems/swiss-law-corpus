@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Bundesgesetz vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG)"
 short: "AwG"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20021001-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 143.1
 
 (Ausweisgesetz, AwG)
-vom 22. Juni 2001 (Stand am 1. Oktober 2002)
+vom 22. Juni 2001 (Stand am 5. Dezember 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 38 Absatz 1 der Bundesverfassung1,
@@ -112,9 +112,12 @@ Datum des Ablaufs der Gültigkeit;
 
 m. Ausweisnummer und Ausweisart.
 2 Die Daten nach den Buchstaben a–d, f, k–m sind auch in maschinenlesbarer Form
+
 auf dem Ausweis enthalten.
 3 Der Ausweis kann Einschränkungen des Geltungsbereichs enthalten.
-4 Auf Verlangen der antragstellenden Person kann der Ausweis Allianz-, Ordensoder Künstlernamen sowie Angaben über besondere Kennzeichen wie Behinderungen, Prothesen oder Implantate enthalten.
+4 Auf Verlangen der antragstellenden Person kann der Ausweis Allianz-, Ordens-
+
+oder Künstlernamen sowie Angaben über besondere Kennzeichen wie Behinderungen, Prothesen oder Implantate enthalten.
 5 Auf Verlangen kann der Ausweis für unmündige Personen die Namen der gesetz-
 
 lichen Vertretung enthalten.
@@ -133,7 +136,9 @@ Ausstellende Behörde
 
 werden im Inland von den Stellen ausgestellt, welche die Kantone
 bezeichnen. Der Bundesrat kann weitere Stellen bezeichnen.
+
 2 Ausweise werden im Ausland von den Stellen ausgestellt, welche der Bundesrat
+
 bezeichnet.
 3 Der Bundesrat regelt die örtlichen und sachlichen Zuständigkeiten.
 
@@ -148,6 +153,7 @@ Antrag auf Ausstellung eines Ausweises einreichen. Die Kantone können neben der
 Wohnsitzgemeinde zusätzliche Stellen bezeichnen, welche Anträge entgegennehmen. Unmündige und entmündigte Personen benötigen die schriftliche Einwilligung
 ihrer gesetzlichen Vertretung.
 2 Der Bundesrat regelt das Antragsverfahren. Er kann Ausnahmen von der Pflicht,
+
 persönlich zu erscheinen, vorsehen.
 
 2
@@ -182,7 +188,9 @@ die antragstellende Person bei einer Schweizer Strafverfolgungs- oder Strafvollz
 
 Ausstellung eines Ausweises wird im Einvernehmen mit der zuständigen
 Behörde verweigert, wenn die antragstellende Person wegen eines Verbrechens oder
-Vergehens im automatisierten Fahndungssystem RIPOL zur Verhaftung ausgeschrieben ist.
+Vergehens im automatisierten Polizeifahndungssystem RIPOL zur Verhaftung
+ausgeschrieben ist.5
+
 5 Die Ausstellung eines Ausweises wird verweigert, wenn die antragstellende Person
 
 im ausländischen Staat, in dem sie das Gesuch stellt, wegen einer Straftat verfolgt
@@ -210,13 +218,14 @@ c.
 
 er falsche oder nicht amtliche Eintragungen enthält oder anderweitig abgeändert worden ist.
 
-2 Ein Ausweis kann von der zuständigen Stelle des Bundes5 nach Rücksprache mit
+2 Ein Ausweis kann von der zuständigen Stelle des Bundes6 nach Rücksprache mit
 
 der zuständigen Strafverfolgungs- oder Strafvollzugsbehörde entzogen oder für
 ungültig erklärt werden, wenn seine Inhaberin oder sein Inhaber sich im Ausland
 befindet und:
 
 5
+6
 
 a.
 
@@ -227,20 +236,22 @@ b.
 von einem schweizerischen Gericht rechtskräftig verurteilt worden und die
 Strafe oder Massnahme weder verjährt noch verbüsst ist.
 
+Fassung gemäss Anhang 1 Ziff. 3 des BG vom 13. Juni 2008 über die polizeilichen
+Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
 Zurzeit Bundesamt für Polizei
 
 3
 
 143.1
-
-Art. 8
+Art. 87
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
 Verlust
 
 Jeder Verlust eines Ausweises ist der Polizei anzuzeigen. Diese gibt den Verlust in
-das automatisierte Fahndungssystem RIPOL ein. RIPOL übermittelt die Verlustanzeige automatisch an das Informationssystem nach Artikel 11.
+das automatisierte Polizeifahndungssystem RIPOL ein. RIPOL übermittelt die
+Verlustanzeige automatisch an das Informationssystem nach Artikel 11.
 Art. 9
 
 Gebühr
@@ -252,16 +263,15 @@ Art. 10
 
 Grundsatz
 
-Die Datenbearbeitung im Rahmen dieses Gesetzes richtet sich nach dem Bundesgesetz vom 19. Juni 19926 über den Datenschutz.
+Die Datenbearbeitung im Rahmen dieses Gesetzes richtet sich nach dem Bundesgesetz vom 19. Juni 19928 über den Datenschutz.
 Art. 11
 
 Informationssystem
 
-1 Die zuständige Stelle des Bundes7 führt ein Informationssystem. Dieses enthält die
+1 Die zuständige Stelle des Bundes9 führt ein Informationssystem. Dieses enthält die
 
 im Ausweis aufgeführten Daten einer Person und zusätzlich folgende Daten:
 
-6
 7
 8
 9
@@ -307,18 +317,20 @@ i.
 Einträge über den Verlust des Bürgerrechts von Gesetzes wegen oder durch
 behördlichen Beschluss;
 
-j.
-
-Besonderheiten von Ausweisen, deren Inhaberinnen und Inhaber nach dem
-Wiener Übereinkommen vom 18. April 19618 über diplomatische Beziehungen oder nach dem Wiener Übereinkommen vom 24. April 19639 über konsularische Beziehungen Vorrechte und Immunitäten besitzen.
+Fassung gemäss Anhang 1 Ziff. 3 des BG vom 13. Juni 2008 über die polizeilichen
+Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
 SR 235.1
 Zurzeit Bundesamt für Polizei
-SR 0.191.01
-SR 0.191.02
 
 143.1
 
 Ausweisgesetz
+
+j.
+
+Besonderheiten von Ausweisen, deren Inhaberinnen und Inhaber nach dem
+Wiener Übereinkommen vom 18. April 196110 über diplomatische Beziehungen oder nach dem Wiener Übereinkommen vom 24. April 196311 über
+konsularische Beziehungen Vorrechte und Immunitäten besitzen.
 
 2 Die Datenbearbeitung dient der Verhinderung von unberechtigten Mehrfachaus-
 
@@ -332,7 +344,7 @@ Datenbearbeitung und Datenbekanntgabe
 Daten direkt ins Informationssystem eingeben:
 a.
 
-die zuständige Stelle des Bundes10;
+die zuständige Stelle des Bundes12;
 
 b.
 
@@ -347,7 +359,7 @@ die mit der Ausweisausfertigung beauftragte Stelle.
 Daten im Abrufverfahren abfragen:
 a.
 
-die zuständige Stelle des Bundes11;
+die zuständige Stelle des Bundes13;
 
 b.
 
@@ -374,6 +386,11 @@ Meldepflicht
 
 1 Die verfügende Behörde meldet der ausstellenden Behörde des Kantons:
 
+10
+11
+12
+13
+
 a.
 
 die Verfügung einer Schriftensperre sowie deren Aufhebung;
@@ -391,18 +408,8 @@ d.
 
 den Verlust des Bürgerrechts von Gesetzes wegen oder durch behördlichen Beschluss.
 
-2 Die ausstellende Behörde des Kantons gibt die Daten ins Informationssystem des
-
-Bundes ein.
-3 Sind die Bundesbehörden zuständig, so melden sie die Daten direkt der für die
-
-Führung des Informationssystems zuständigen Stelle des Bundes12.
-
-10
-11
-12
-
-Zurzeit Bundesamt für Polizei
+SR 0.191.01
+SR 0.191.02
 Zurzeit Bundesamt für Polizei
 Zurzeit Bundesamt für Polizei
 
@@ -410,9 +417,15 @@ Zurzeit Bundesamt für Polizei
 
 143.1
 
-Art. 14
-
 Bürgerrecht. Niederlassung und Aufenthalt
+
+2 Die ausstellende Behörde des Kantons gibt die Daten ins Informationssystem des
+
+Bundes ein.
+3 Sind die Bundesbehörden zuständig, so melden sie die Daten direkt der für die
+
+Führung des Informationssystems zuständigen Stelle des Bundes14.
+Art. 14
 
 Verbot von Paralleldatensammlungen
 
@@ -452,10 +465,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 200213
+Datum des Inkrafttretens: 1. Oktober 200215
 
-13
+14
+15
 
 6
 
-Abs. 1 der V vom 20. Sept. 2002 (SR 143.10)
+Zurzeit Bundesamt für Polizei
+Abs. 1 der V vom 20. Sept. 2002 [AS 2002 3067]

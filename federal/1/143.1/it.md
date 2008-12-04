@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Legge federale del 22 giugno 2001 sui documenti d'identità dei cittadini svizzeri (Legge sui documenti d'identità, LDI)"
 short: "LDI"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20021001-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui documenti d’identità dei cittadini svizzeri
 143.1
 
 (Legge sui documenti d’identità, LDI)
-del 22 giugno 2001 (Stato 1° ottobre 2002)
+del 22 giugno 2001 (Stato 5 dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 38 capoverso 1 della Costituzione federale1;
@@ -31,10 +31,12 @@ Documenti d’identità
 1 Ogni cittadino svizzero ha il diritto di ottenere un documento d’identità per ogni
 
 tipo di documento.
-2 I documenti d’identità ai sensi della presente legge servono a comprovare la cittadinanza svizzera e l’identità del titolare.
-3 Il Consiglio federale determina i tipi di documenti e disciplina le particolarità dei
-documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 19613 sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 19634 sulle relazioni consolari.
+2 I documenti d’identità ai sensi della presente legge servono a comprovare la citta-
 
+dinanza svizzera e l’identità del titolare.
+3 Il Consiglio federale determina i tipi di documenti e disciplina le particolarità dei
+
+documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 19613 sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 19634 sulle relazioni consolari.
 Art. 2
 
 Contenuto del documento d’identità
@@ -106,20 +108,24 @@ l.
 data di scadenza della validità;
 
 m. numero e tipo di documento.
-2 I dati secondo le lettere a-d, f, k-m, figurano sul documento d’identità anche in
+2 I dati secondo le lettere a–d, f, k–m, figurano sul documento d’identità anche in
 
 forma elettronicamente leggibile.
 3 Il documento d’identità può contenere limitazioni della validità.
 4 Su domanda del richiedente, il documento d’identità può riportare un cognome
-d’affinità, un nome ricevuto in seno a un ordine religioso, un nome d’arte nonché
-indicazioni riguardanti caratteristiche particolari quali menomazioni, protesi o impianti.
-5 Su domanda, il documento d’identità per minorenni può contenere i nomi dei rappresentanti legali.
 
+d’affinità, un nome ricevuto in seno a un ordine religioso, un nome d’arte nonché
+indicazioni riguardanti caratteristiche particolari quali menomazioni, protesi o
+impianti.
+5 Su domanda, il documento d’identità per minorenni può contenere i nomi dei
+
+rappresentanti legali.
 Art. 3
 
 Durata di validità
 
-La validità dei documenti d’identità è limitata nel tempo. Il Consiglio federale disciplina la durata della validità.
+La validità dei documenti d’identità è limitata nel tempo. Il Consiglio federale
+disciplina la durata della validità.
 
 Sezione 2: Rilascio, ritiro e perdita del documento
 Art. 4
@@ -130,6 +136,7 @@ Autorità di rilascio
 
 Il Consiglio federale può designare anche altri servizi.
 2 All’estero i documenti d’identità sono rilasciati dai servizi designati dal Consiglio
+
 federale.
 3 Il Consiglio federale disciplina le competenze territoriali e per materia.
 
@@ -139,7 +146,8 @@ Domanda di rilascio
 
 1 Chi vuole ottenere un documento d’identità deve presentarsi personalmente in
 
-Svizzera presso i servizi del comune di domicilio o all’estero presso la rappresentanza svizzera e depositare la domanda di rilascio del documento d’identità. I Cantoni possono designare, oltre al Comune di domicilio, altri servizi che accettano le
+Svizzera presso i servizi del comune di domicilio o all’estero presso la rappresentanza svizzera e depositare la domanda di rilascio del documento d’identità. I Cantoni
+possono designare, oltre al Comune di domicilio, altri servizi che accettano le
 domande. Per minorenni e persone interdette è necessario il consenso scritto del
 rappresentante legale.
 2 Il Consiglio federale disciplina la procedura per la domanda di rilascio. Può preve-
@@ -175,12 +183,15 @@ b.
 il richiedente ha depositato i suoi documenti d’identità nell’ambito di un
 procedimento penale o presso un’autorità di esecuzione delle pene.
 
-4 Il rilascio di un documento d’identità è rifiutato, d’intesa con l’autorità competente, se la persona è segnalata nel sistema informatizzato di ricerca RIPOL per un crimine o un delitto.
-5 Il rilascio di un documento d’identità è rifiutato se nello Stato estero in cui presenta la domanda il richiedente è perseguito o è stato condannato per un reato che in
-base al diritto svizzero costituisce un crimine o un delitto e se vi sono motivi per
-presumere che egli intenda sottrarsi a un procedimento penale o all’esecuzione della
-pena. Il rilascio non è rifiutato se la sanzione comminata avrebbe conseguenze incompatibili con l’ordine pubblico svizzero.
+4 Il rilascio di un documento d’identità è rifiutato, d’intesa con l’autorità competente,
 
+se la persona è segnalata nel sistema informatizzato di ricerca di polizia RIPOL per
+un crimine o un delitto.5
+5 Il rilascio di un documento d’identità è rifiutato se nello Stato estero in cui presenta
+
+la domanda il richiedente è perseguito o è stato condannato per un reato che in base
+al diritto svizzero costituisce un crimine o un delitto e se vi sono motivi per presumere che egli intenda sottrarsi a un procedimento penale o all’esecuzione della pena.
+Il rilascio non è rifiutato se la sanzione comminata avrebbe conseguenze incompatibili con l’ordine pubblico svizzero.
 Art. 7
 
 Ritiro
@@ -199,38 +210,40 @@ c.
 
 contiene iscrizioni false o non ufficiali o è stato altrimenti modificato.
 
-2 Il servizio federale5 competente può, dopo aver consultato le autorità incaricate del
+2 Il servizio federale6 competente può, dopo aver consultato le autorità incaricate del
 
 procedimento penale o dell’esecuzione delle pene, ritirare o annullare un documento
 d’identità se il suo titolare si trova all’estero e:
+
+5
+6
+
 a.
 
 è penalmente perseguito in Svizzera per un crimine o un delitto;
 
 b.
 
-è stato condannato da un tribunale svizzero con sentenza passata in giudicato e la pena o misura non è né prescritta né scontata.
+è stato condannato da un tribunale svizzero con sentenza passata in giudicato
+e la pena o misura non è né prescritta né scontata.
 
-Art. 8
-
-Perdita
-
-La perdita di un documento d’identità deve sempre essere notificata alla polizia.
-Quest’ultima inserisce la notifica della perdita nel sistema informatizzato di ricerca
-RIPOL. RIPOL trasmette automaticamente la notifica al sistema d’informazione di
-cui all’articolo 11.
-
-5
-
+Nuovo testo giusta il n. 3 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
+polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
 Attualmente l’Ufficio federale di polizia.
 
 3
 
 143.1
-
-Art. 9
+Art. 87
 
 Cittadinanza. Domicilio. Dimora
+
+Perdita
+
+La perdita di un documento d’identità deve sempre essere notificata alla polizia.
+Quest’ultima inserisce la notifica della perdita nel sistema informatizzato di ricerca
+di polizia RIPOL. RIPOL trasmette automaticamente la notifica al sistema d’informazione di cui all’articolo 11.
+Art. 9
 
 Emolumento
 
@@ -243,15 +256,21 @@ Art. 10
 Principio
 
 Il trattamento di dati nell’ambito della presente legge è retto dalla legge federale del
-19 giugno 19926 sulla protezione dei dati.
+19 giugno 19928 sulla protezione dei dati.
 Art. 11
 
 Sistema d’informazione
 
-1 Il servizio federale7 competente gestisce un sistema d’informazione. Tale sistema
+1 Il servizio federale9 competente gestisce un sistema d’informazione. Tale sistema
 
 contiene i dati personali figuranti nel documento d’identità nonché i dati seguenti:
 a.
+
+7
+8
+9
+
+4
 
 autorità richiedente;
 
@@ -289,31 +308,25 @@ i.
 
 iscrizioni inerenti alla perdita e all’annullamento della cittadinanza;
 
-j.
-
-particolarità dei documenti d’identità i cui titolari godono di privilegi e immunità in base alla Convenzione di Vienna del 18 aprile 19618 sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 19639 sulle relazioni consolari.
-
-2 Il trattamento dei dati è volto a impedire il rilascio non autorizzato di più docu-
-
-menti d’identità alla stessa persona e il loro impiego abusivo.
-
-6
-7
-8
-9
-
-4
-
+Nuovo testo giusta il n. 3 dell'all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
+polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
 RS 235.1
 Attualmente l’Ufficio federale di polizia.
-RS 0.191.01
-RS 0.191.02
 
 Documenti d’identità dei cittadini svizzeri. LF
 
-Art. 12
+j.
 
 143.1
+
+particolarità dei documenti d’identità i cui titolari godono di privilegi e
+immunità in base alla Convenzione di Vienna del 18 aprile 196110 sulle relazioni diplomatiche o alla Convenzione di Vienna del 24 aprile 196311 sulle
+relazioni consolari.
+
+2 Il trattamento dei dati è volto a impedire il rilascio non autorizzato di più documen-
+
+ti d’identità alla stessa persona e il loro impiego abusivo.
+Art. 12
 
 Trattamento e comunicazione di dati
 
@@ -322,7 +335,7 @@ Trattamento e comunicazione di dati
 possono inserire direttamente dati nel sistema d’informazione:
 a.
 
-il servizio federale10 competente;
+il servizio federale12 competente;
 
 b.
 
@@ -337,7 +350,7 @@ i servizi preposti alla stesura del documento.
 possono richiamare dati:
 a.
 
-il servizio federale11 competente;
+il servizio federale13 competente;
 
 b.
 
@@ -354,17 +367,23 @@ dei documenti;
 
 e.
 
-il servizio di polizia della Confederazione designato competente per le richieste di verifica dell’identità provenienti dall’estero, esclusivamente per la
-verifica dell’identità.
+il servizio di polizia della Confederazione designato competente per le
+richieste di verifica dell’identità provenienti dall’estero, esclusivamente per
+la verifica dell’identità.
 
 3 La trasmissione di informazioni ad altre autorità è retta dai principi dell’assistenza
-amministrativa.
 
+amministrativa.
 Art. 13
 
 Obbligo di notifica
 
 1 L’autorità di decisione notifica all’autorità di rilascio del Cantone i dati seguenti:
+
+10
+11
+12
+13
 
 a.
 
@@ -383,22 +402,8 @@ d.
 
 la perdita o la revoca della cittadinanza.
 
-2 L’autorità di rilascio del Cantone inserisce i dati nel sistema d’informazione della
-
-Confederazione.
-3 Se la competenza spetta alle autorità federali, queste ultime comunicano i dati direttamente al servizio federale12 competente per la gestione del sistema d’informazione.
-
-Art. 14
-
-Divieto di gestire banche dati parallele
-
-È vietata la gestione di banche dati parallele, tranne la conservazione limitata nel
-tempo da parte dell’autorità di rilascio dei moduli della domanda.
-10
-11
-12
-
-Attualmente l’Ufficio federale di polizia.
+RS 0.191.01
+RS 0.191.02
 Attualmente l’Ufficio federale di polizia.
 Attualmente l’Ufficio federale di polizia.
 
@@ -406,9 +411,21 @@ Attualmente l’Ufficio federale di polizia.
 
 143.1
 
-Art. 15
-
 Cittadinanza. Domicilio. Dimora
+
+2 L’autorità di rilascio del Cantone inserisce i dati nel sistema d’informazione della
+
+Confederazione.
+3 Se la competenza spetta alle autorità federali, queste ultime comunicano i dati
+
+direttamente al servizio federale14 competente per la gestione del sistema d’informazione.
+Art. 14
+
+Divieto di gestire banche dati parallele
+
+È vietata la gestione di banche dati parallele, tranne la conservazione limitata nel
+tempo da parte dell’autorità di rilascio dei moduli della domanda.
+Art. 15
 
 Disposizioni esecutive
 
@@ -442,10 +459,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1o ottobre 200213
+Data dell’entrata in vigore: 1o ottobre 200215
 
-13
+14
+15
 
 6
 
-Cpv. 1 dell’O del 20 set. 2002 (RS 143.10).
+Attualmente l’Ufficio federale di polizia.
+Cpv. 1 dell’O del 20 set. 2002 [RU 2002 3067].
