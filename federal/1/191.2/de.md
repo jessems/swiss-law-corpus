@@ -4,8 +4,8 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Verordnung vom 3. Juli 2002 über die finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehörige"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070901-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Ausland weilende Schweizer Staatsangehörige
 
 191.2
 
-vom 3. Juli 2002 (Stand am 1. September 2007)
+vom 3. Juli 2002 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -51,32 +51,34 @@ c.
 
 für die Übernahme von Spital- und Arztkosten.
 
-2 Die Überbrückungshilfe für Personen, die im automatisierten Fahndungssystem
+2 Die Überbrückungshilfe für Personen, die im automatisierten Polizeifahndungs-
 
-RIPOL zur Verhaftung ausgeschrieben sind, ist auf das bis zur nächstmöglichen
-Heimreise notwendige Zehrgeld beschränkt.
+system (RIPOL) zur Verhaftung ausgeschrieben sind, ist auf das bis zur nächstmöglichen Heimreise notwendige Zehrgeld beschränkt.2
 3 Keinen Vorschuss erhalten Personen, die ihre Notlage aus eigenen Kräften und mit
 
 eigenen Mitteln, mit Beiträgen von privater oder öffentlicher Seite, mit Versicherungsleistungen oder mit Hilfeleistungen des Aufenthaltsstaates rechtzeitig beheben
 können.
+
+AS 2002 2537
+1
+SR 101
+2
+Fassung gemäss Ziff. I 9 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+
+1
+
+191.2
 Art. 4
+
+Diplomatische und konsularische Beziehungen
 
 Einreichung des Gesuchs
 
 Das Gesuch um einen Vorschuss ist bei der schweizerischen diplomatischen oder
 konsularischen Vertretung einzureichen, in deren Konsularkreis die gesuchstellende
 Person sich aufhält.
-
-AS 2002 2537
-1
-SR 101
-
-1
-
-191.2
 Art. 5
-
-Diplomatische und konsularische Beziehungen
 
 Entscheid
 
@@ -85,8 +87,8 @@ Entscheid
 a.
 
 der Vorschuss inklusive Spesen und Gebühren pro Person:
-1. für die Heimreise oder die Überbrückungshilfe den Gegenwert von 600
-Franken nicht überschreitet,
+1. für die Heimreise oder die Überbrückungshilfe den Gegenwert von
+600 Franken nicht überschreitet,
 2. für die Spital- oder Arztkosten den Gegenwert von 1200 Franken nicht
 überschreitet;
 
@@ -122,6 +124,9 @@ Ablehnung des Gesuchs
 
 Das Gesuch um Ausrichtung eines Vorschusses kann abgelehnt werden, wenn die
 gesuchstellende Person:
+
+2
+
 a.
 
 früher gewährte Vorschüsse nicht zurückbezahlt hat;
@@ -131,27 +136,19 @@ b.
 schweizerische öffentliche Interessen in schwerwiegender Weise geschädigt
 hat.
 
-Art. 92
+Finanzielle Hilfe an vorübergehend im Ausland
+weilende Schweizer Staatsangehörige
+
+Art. 93
+
+191.2
 
 Beschwerde
 
 Verfügungen schweizerischer Vertretungen unterliegen der Beschwerde an das
 Bundesamt für Justiz. Im Übrigen gelten die allgemeinen Bestimmungen über die
 Bundesrechtspflege.
-
-2
-
-2
-
-Fassung gemäss Ziff. II 16 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-
-Finanzielle Hilfe an vorübergehend im Ausland
-weilende Schweizer Staatsangehörige
-
 Art. 10
-
-191.2
 
 Inkasso
 
@@ -170,7 +167,7 @@ Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. November 19733 über die Hilfe an vorübergehend im
+Die Verordnung vom 26. November 19734 über die Hilfe an vorübergehend im
 Ausland weilende Schweizer Bürger wird aufgehoben.
 Art. 13
 
@@ -181,11 +178,15 @@ Inkrafttreten und Geltungsdauer
 2007.
 2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
 
-gert.4
+gert.5
 
 3
-4
 
+4
+5
+
+Fassung gemäss Ziff. II 16 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 In der AS nicht publiziert.
 Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
 (AS 2007 3631).

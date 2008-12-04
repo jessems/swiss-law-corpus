@@ -4,8 +4,8 @@ sr: "191.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/342"
 title: "Ordinanza del 3 luglio 2002 sull'aiuto finanziario agli Svizzeri in soggiorno temporaneo all'estero"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20070901-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/342/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-342-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ temporaneo all’estero
 
 191.2
 
-del 3 luglio 2002 (Stato 1° settembre 2007)
+del 3 luglio 2002 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -52,8 +52,8 @@ per il pagamento delle spese ospedaliere e mediche.
 
 2 L’aiuto transitorio destinato a persone segnalate per arresto nel sistema di ricerca
 
-informatizzato di polizia RIPOL è limitato al viatico necessario sino al prossimo
-rimpatrio possibile.
+informatizzato di polizia (RIPOL) è limitato al viatico necessario sino al prossimo
+rimpatrio possibile.2
 3 Non è concesso alcun anticipo a chi può superare tempestivamente una situazione
 
 di bisogno con mezzi e risorse propri, contributi privati o pubblici, prestazioni
@@ -68,6 +68,10 @@ diplomatica o consolare svizzera nel cui circondario consolare soggiorna il rich
 RU 2002 2537
 1
 RS 101
+2
+Nuovo testo giusta il n. I 9 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
 
 1
 
@@ -127,7 +131,7 @@ b.
 
 ha leso gravemente interessi pubblici svizzeri.
 
-Art. 92
+Art. 93
 
 Rimedi di diritto
 
@@ -145,7 +149,7 @@ essere convenuti anche versamenti rateali mensili.
 
 centrale d’incasso della Confederazione.
 
-2
+3
 
 2
 
@@ -168,7 +172,7 @@ Art. 12
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 novembre 19733 sull’aiuto ai cittadini svizzeri residenti temporaneamente all’estero è abrogata.
+L’ordinanza del 26 novembre 19734 sull’aiuto ai cittadini svizzeri residenti temporaneamente all’estero è abrogata.
 Art. 13
 
 Entrata in vigore e validità
@@ -176,10 +180,10 @@ Entrata in vigore e validità
 1 La presente ordinanza entra in vigore il 1° settembre 2002 con effetto sino al
 
 31 agosto 2007.
-2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2011.4
+2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2011.5
 
-3
 4
+5
 
 Non pubblicata nella RU.
 Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3631).
