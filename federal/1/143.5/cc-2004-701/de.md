@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/701"
 title: "Verordnung vom 27. Oktober 2004 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20080101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/701/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-701-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für ausländische Personen
 143.5
 
 (RDV)
-vom 27. Oktober 2004 (Stand am 1. Januar 2008)
+vom 27. Oktober 2004 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 59 Absatz 1 und 111 Absatz 6 des Bundesgesetzes vom
@@ -342,10 +342,7 @@ die zuständige Behörde des Bundes oder des Kantons dies beantragt, weil
 die ausländische Person von einem schweizerischen Gericht rechtskräftig
 verurteilt worden und die Strafe oder Massnahme weder verjährt noch verbüsst ist;
 
-e.
-
-die ausländische Person wegen eines Verbrechens oder Vergehens im automatisierten Fahndungssystem RIPOL zur Verhaftung ausgeschrieben ist.
-
+e.11 die ausländische Person wegen eines Verbrechens oder Vergehens im automatisierten Polizeifahndungssystem (RIPOL) zur Verhaftung ausgeschrieben ist.
 2 Geht aus einem Gutachten oder aus einem Gerichtsurteil hervor, dass die ausländi-
 
 sche Person ihr altes Reisedokument gefälscht, verfälscht oder Unberechtigten zum
@@ -357,17 +354,23 @@ Verlust
 1 Als Verlust gilt jegliches Abhandenkommen eines Reisedokuments, auch jenes
 
 durch Diebstahl oder vollständige Zerstörung.
-2 Die Inhaberin oder der Inhaber des Reisedokuments hat den Verlust des Reise-
 
-dokuments sofort nach Feststellung der örtlichen Polizeistelle anzuzeigen. Ist der
-Verlust im Ausland erfolgt, so ist er zusätzlich noch der zuständigen schweizerischen diplomatischen oder konsularischen Vertretung zu melden. Diese leitet die
-Verlustmeldung an das BFM weiter.
+11
+
+Fassung gemäss Ziff. I 8 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+
 5
 
 143.5
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+2 Die Inhaberin oder der Inhaber des Reisedokuments hat den Verlust des Reise-
+
+dokuments sofort nach Feststellung der örtlichen Polizeistelle anzuzeigen. Ist der
+Verlust im Ausland erfolgt, so ist er zusätzlich noch der zuständigen schweizerischen diplomatischen oder konsularischen Vertretung zu melden. Diese leitet die
+Verlustmeldung an das BFM weiter.
 3 Die ausländische Person hat das Reisedokument, dessen Verlust sie gemeldet hat,
 
 unaufgefordert zurückzugeben, sobald sie wieder in dessen Besitz gelangt ist.
@@ -381,7 +384,7 @@ wenn der Verlust im Inland erfolgt ist: durch die zuständige örtliche Polizeis
 b.
 
 wenn der Verlust im Ausland erfolgt ist: durch das Bundesamt für Polizei
-(fedpol) aufgrund der Verlustmeldung des BFM.
+(fedpol) aufgrund der Verlustmeldung des BFM.12
 
 Art. 15
 
@@ -400,6 +403,10 @@ Art. 16
 Entzug
 
 1 Das BFM entzieht ein schweizerisches Reisedokument, wenn:
+
+12
+
+6
 
 a.
 
@@ -427,18 +434,16 @@ rechtskräftig verurteilt worden und die Strafe oder Massnahme weder verjährt n
 e.
 
 aus einem Gutachten oder aus einem Gerichtsurteil hervorgeht, dass die ausländische Person das Reisedokument gefälscht, verfälscht, oder Unberechtigten zum Gebrauch überlassen hat.
-
-2 Entzogene Reisedokumente sind dem BFM innert 30 Tagen zurückzugeben. Nach
-
-Ablauf dieser Frist gelten die entzogenen, aber nicht zurückgegebenen Reisedokumente als verloren. Das BFM meldet sie fedpol zur Ausschreibung in das
-RIPOL.
-
-6
+Fassung gemäss Ziff. I 8 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 
 143.5
 
 Ausstellung von Reisedokumenten für ausländische Personen
 
+2 Entzogene Reisedokumente sind dem BFM innert 30 Tagen zurückzugeben. Nach
+
+Ablauf dieser Frist gelten die entzogenen, aber nicht zurückgegebenen Reisedokumente als verloren. Das BFM meldet sie fedpol zur Ausschreibung in das automatisierte Polizeifahndungssystem (RIPOL).13
 Art. 17
 
 Gebühren
@@ -474,55 +479,54 @@ BFM eine Pauschalgebühr von 100 Franken pro Dokument.
 4 Umfangreiche
 
 Abklärungen im Ausland werden vom BFM nach Aufwand in
-Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 28. Januar 200411
+Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 28. Januar 200414
 über die Gebühren der diplomatischen und konsularischen Vertretungen der
 Schweiz.
 
 5 Die kantonalen Ausländerbehörden können für ihre Aufwendungen eine Gebühr
 
 von höchstens 20 Franken verlangen.
-6 ...12
+6 …15
 
-Art. 1813
+Art. 1816
 Art. 19
 
 Inkasso
 
 Gebühren und Auslagen werden zusammen bei Gutheissung des Antrags erhoben.
-Art. 19a14
 
-Anwendbarkeit der Allgemeinen Gebührenverordnung
-
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200415.
-
-11
-12
 13
+
 14
 15
+16
 
+Fassung gemäss Ziff. I 8 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 [AS 2004 815. AS 2006 5321 Art. 13]. Siehe heute die V vom 29. Nov. 2006
 (SR 191.11).
 Aufgehoben durch Ziff. I der V vom 5. Juli 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 3369).
 Aufgehoben durch Ziff. I der V vom 5. Juli 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 3369).
-Eingefügt durch Ziff. I der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3369).
-SR 172.041.1
 
 7
 
 143.5
-Art. 20
+Art. 19a17
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+Anwendbarkeit der Allgemeinen Gebührenverordnung
+
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200418.
+Art. 20
 
 Herstellung der Reisedokumente
 
 Das BFM kann die Herstellung von Reisedokumenten ganz oder teilweise dem
 Bundesamt für Bauten und Logistik (BBL) übertragen.
-Art. 2116
+Art. 2119
 
 Informationssystem für Reisepapiere
 
@@ -547,7 +551,7 @@ Daten über sie im Informationssystem ISR bearbeitet werden.
 mationssystem ISR gespeicherten Daten über die Auskunft verlangende Person.
 3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
 
-Artikel 9 des Bundesgesetzes vom 19. Juni 199217 über den Datenschutz (DSG).
+Artikel 9 des Bundesgesetzes vom 19. Juni 199220 über den Datenschutz (DSG).
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 5 Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 DSG.
 
@@ -564,31 +568,35 @@ geeignetes Reisedokument kostenlos ausstellen (Notdokument).
 
 wird, berechtigt die Inhaberin oder den Inhaber nicht zur Reise in den Heimat- oder
 Herkunftsstaat.
-4 Sobald die Produktion der Reisedokumente wieder aufgenommen wird, orientiert
-das BFM die Inhaberinnen und Inhaber der Notdokumente darüber und stellt ihnen
-gegen Rückgabe des Notdokuments ein Reisedokument aus.
-5 Die Bestimmungen über Verweigerung, Verlust, Ersatz sowie Entzug von Reise-
-
-dokumenten gelten sinngemäss auch für das Notdokument.
-
-16
 17
+18
+19
+20
 
 8
 
+Eingefügt durch Ziff. I der V vom 5. Juli 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3369).
+SR 172.041.1
 Fassung gemäss Ziff I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5619).
 SR 235.1
 
 Ausstellung von Reisedokumenten für ausländische Personen
 
-Art. 24
-
 143.5
+
+4 Sobald die Produktion der Reisedokumente wieder aufgenommen wird, orientiert
+das BFM die Inhaberinnen und Inhaber der Notdokumente darüber und stellt ihnen
+gegen Rückgabe des Notdokuments ein Reisedokument aus.
+5 Die Bestimmungen über Verweigerung, Verlust, Ersatz sowie Entzug von Reise-
+
+dokumenten gelten sinngemäss auch für das Notdokument.
+Art. 24
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 11. August 199918 über die Abgabe von Reisepapieren an
+Die Verordnung vom 11. August 199921 über die Abgabe von Reisepapieren an
 ausländische Personen wird aufgehoben.
 Art. 25
 
@@ -602,7 +610,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2004 in Kraft.
 
-18
+21
 
 [AS 1999 2368]
 
@@ -612,7 +620,7 @@ Diese Verordnung tritt am 1. Dezember 2004 in Kraft.
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhang19
+Anhang22
 (Art. 21 Abs. 1)
 
 Berechtigung zur Abfrage und Bearbeitung
@@ -811,7 +819,7 @@ A
 Datensatz Reisedokumente + Datenbank
 I. Reisedokumentdaten
 
-19
+22
 
 10
 
