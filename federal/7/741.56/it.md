@@ -4,8 +4,8 @@ sr: "741.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/472"
 title: "Ordinanza del 3 settembre 2003 concernente il registro automatizzato dei veicoli e dei detentori (Ordinanza sul registro MOFIS)"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20070201-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dei veicoli e dei detentori
 741.56
 
 (Ordinanza sul registro MOFIS)
-del 3 settembre 2003 (Stato 16 gennaio 2007)
+del 3 settembre 2003 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 104a capoversi 6 e 7 e 106 capoverso 1 della legge del
@@ -167,13 +167,17 @@ competenti per il rilascio e la revoca delle licenze di circolazione immettono e
 mutano tutti i dati di cui all’articolo 3 direttamente nel MOFIS o nei loro propri
 sistemi di dati. I dati elaborati in un proprio sistema di dati vanno trasmessi al
 MOFIS.
-2 Le polizie della Svizzera e del Principato del Liechtenstein, nonché i servizi doga-
+2 Le
 
-nali incaricati di compiti di polizia stradale notificano il blocco e lo sblocco di
-veicoli e targhe di controllo segnalate per la ricerca mediante il sistema informatizzato di ricerca conformemente all’ordinanza RIPOL del 19 giugno 19957.
+polizie della Svizzera e del Principato del Liechtenstein, nonché i servizi
+doganali incaricati di compiti di polizia stradale notificano il blocco e lo sblocco di
+veicoli e targhe di controllo segnalate per la ricerca mediante il sistema di ricerca
+informatizzato di polizia (RIPOL) conformemente all’ordinanza RIPOL del
+15 ottobre 20087.8
+
 3 L’AFD immette i dati necessari per la tenuta dei controlli sullo sdoganamento e
 
-sull’imposizione secondo la LIAut8. Essa può anche affidare tale compito alle autorità competenti per il rilascio e la revoca delle licenze di circolazione.
+sull’imposizione secondo la LIAut9. Essa può anche affidare tale compito alle autorità competenti per il rilascio e la revoca delle licenze di circolazione.
 4 L’autorità competente in seno al DDPS immette i dati necessari per l’occupazione
 
 e il noleggio dei veicoli destinati all’esercito, alla protezione civile e all’approvvigionamento economico del Paese.
@@ -201,7 +205,7 @@ ogni messa fuori circolazione e rimessa in circolazione del veicolo;
 e.
 
 ogni modifica tecnica del veicolo, che il detentore deve notificare all’autorità
-secondo l’articolo 34 capoverso 2 OETV9;
+secondo l’articolo 34 capoverso 2 OETV10;
 
 f.
 
@@ -210,27 +214,32 @@ ogni messa fuori circolazione definitiva del veicolo.
 6 Le autorità dei Cantoni e del Principato del Liechtenstein competenti per il rilascio
 
 e la revoca delle licenze di circolazione immettono i dati necessari per la riscossione
-della tassa conformemente alla LTTP10.
-7 L’Ufficio federale registra le comunicazioni della prefettura di Singen relative ai
-veicoli del territorio doganale D-Büsingen, che gli sono trasmesse dall’AFD mediante il rapporto di perizia di cui all’articolo 75 capoverso 1 dell’ordinanza del
-27 ottobre 197611 sull’ammissione alla circolazione (OAC).
+della tassa conformemente alla LTTP11.
+
 7
 8
+
 9
 10
 11
 
-RS 172.213.61
+RS 361.0
+Nuovo testo giusta il n. I 18 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
 RS 641.51
 RS 741.41
 RS 641.81
-RS 741.51
 
 3
 
 741.56
 
 Circolazione stradale
+
+7 L’Ufficio federale registra le comunicazioni della prefettura di Singen relative ai
+veicoli del territorio doganale D-Büsingen, che gli sono trasmesse dall’AFD mediante il rapporto di perizia di cui all’articolo 75 capoverso 1 dell’ordinanza del
+27 ottobre 197612 sull’ammissione alla circolazione (OAC).
 
 Art. 5
 
@@ -240,7 +249,7 @@ di veicoli
 1 Gli importatori e i fabbricanti di veicoli che importano o fabbricano in serie in
 
 Svizzera devono notificare i dati relativi al veicolo contenuti nel rapporto di perizia
-di cui all’articolo 75 capoverso 1 OAC12. È fatto salvo l’articolo 74 capoverso 1
+di cui all’articolo 75 capoverso 1 OAC13. È fatto salvo l’articolo 74 capoverso 1
 lettera a OAC.
 2 L’Ufficio federale stabilisce la procedura di notificazione.
 
@@ -252,11 +261,11 @@ Oltre alle autorità di cui all’articolo 104a capoverso 4 LCStr, l’AFD può 
 dati necessari per:
 a)
 
-la tenuta dei controlli sullo sdoganamento e sull’imposizione conformemente alla LIAut13;
+la tenuta dei controlli sullo sdoganamento e sull’imposizione conformemente alla LIAut14;
 
 b)
 
-la riscossione della tassa conformemente alla LTTP14.
+la riscossione della tassa conformemente alla LTTP15.
 
 Art. 7
 
@@ -267,7 +276,7 @@ doganali incaricati di compiti di polizia stradale, possono immettere dati del M
 in altri sistemi di dati propri, se ne garantiscono la protezione e la sicurezza e li
 utilizzano esclusivamente per l’allestimento di rapporti nell’ambito di una ricerca o
 di un perseguimento penale.
-Art. 7bis15
+Art. 7bis16
 
 Scambio di dati con gli assicuratori
 
@@ -275,7 +284,7 @@ Scambio di dati con gli assicuratori
 
 a.
 
-i dati di cui all’allegato 1 dell’ordinanza del 20 novembre 195916 sull’assicurazione dei veicoli;
+i dati di cui all’allegato 1 dell’ordinanza del 20 novembre 195917 sull’assicurazione dei veicoli;
 
 b.
 
@@ -286,18 +295,16 @@ la sospensione o la cessazione dell’assicurazione.
 autorità d’immatricolazione comunicano all’assicuratore, per il tramite di
 MOFIS, la messa in circolazione o la messa fuori circolazione del veicolo assicurato.
 
-3 L’assicuratore può riprendere i dati di MOFIS nel proprio sistema di dati se ne
-
-garantisce la protezione e la sicurezza e li utilizza unicamente per suoi scopi assicurativi.
-
 12
 13
 14
 15
 16
+17
 
 4
 
+RS 741.51
 RS 741.51
 RS 641.51
 RS 641.81
@@ -308,6 +315,9 @@ RS 741.31
 
 Registro MOFIS
 
+3 L’assicuratore può riprendere i dati di MOFIS nel proprio sistema di dati se ne
+
+garantisce la protezione e la sicurezza e li utilizza unicamente per suoi scopi assicurativi.
 Art. 8
 
 Rettifica dei dati
@@ -327,8 +337,8 @@ ha immesso i dati nel sistema oppure, d’intesa con tale servizio, esegue esso 
 necessari adeguamenti.
 4 In caso di registrazioni incomplete o errate, che riguardano la tenuta dei controlli
 
-sullo sdoganamento e sull’imposizione conformemente alla LIAut17 o la riscossione
-della tassa conformemente alla LTTP18, l’AFD predispone la rettifica, il completamento o la cancellazione per il tramite del servizio che ha immesso i dati nel sistema
+sullo sdoganamento e sull’imposizione conformemente alla LIAut18 o la riscossione
+della tassa conformemente alla LTTP19, l’AFD predispone la rettifica, il completamento o la cancellazione per il tramite del servizio che ha immesso i dati nel sistema
 oppure, d’intesa con tale servizio, esegue esso stesso i necessari adeguamenti.
 Art. 9
 
@@ -357,14 +367,9 @@ d’informazioni.
 4 I detentori possono esigere che i dati inesatti che li riguardano o che riguardano il
 veicolo siano rettificati, completati o eliminati dal MOFIS. Essi devono inoltrare tale
 richiesta per scritto all’autorità competente.
-5 Le
 
-richieste d’informazioni e di rettifica di privati domiciliati all’estero sono
-trasmesse dall’Ufficio federale all’autorità che ha eseguito l’ultima mutazione nel
-MOFIS.
-
-17
 18
+19
 
 RS 641.51
 RS 641.81
@@ -372,9 +377,15 @@ RS 641.81
 5
 
 741.56
-Art. 11
 
 Circolazione stradale
+
+5 Le
+
+richieste d’informazioni e di rettifica di privati domiciliati all’estero sono
+trasmesse dall’Ufficio federale all’autorità che ha eseguito l’ultima mutazione nel
+MOFIS.
+Art. 11
 
 Cambiamento di luogo di stanza
 
@@ -387,8 +398,8 @@ Sicurezza dei dati e registrazione degli utenti
 
 1 Al fine di garantire la sicurezza dei dati, le autorità aventi diritto d’accesso devono
 
-osservare l’ordinanza del 14 giugno 199319 sulla protezione dei dati (OLPD) e il
-capitolo sulla sicurezza informatica nell’ordinanza del 23 febbraio 200020
+osservare l’ordinanza del 14 giugno 199320 sulla protezione dei dati (OLPD) e il
+capitolo sulla sicurezza informatica nell’ordinanza del 23 febbraio 200021
 sull’informatica nell’Amministrazione federale.
 2 Nell’ambito del trattamento dei dati, il sistema registra automaticamente gli utenti
 
@@ -417,38 +428,33 @@ Comunicazione di dati ad autorità estere
 
 I dati possono essere comunicati ad autorità estere, a condizione che ciò sia previsto
 da un trattato internazionale e lo Stato estero accordi la reciprocità.
-Art. 16
 
-Comunicazione di dati a fini statistici o di ricerca
-
-La comunicazione di dati registrati nel MOFIS a fini statistici o di ricerca è retta
-dalle disposizioni della LPD e dall’OLPD21, nonché dalla legge del 9 ottobre 199222
-sulla statistica federale e dall’ordinanza del 30 giugno 199323 sull’esecuzione di
-rilevazioni statistiche federali.
-19
 20
 21
-22
-23
 
 6
 
 RS 235.11
 [RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 sett. 2003 sull’informatica
 nell’Amministrazione federale (RS 172.010.58).
-RS 235.11
-RS 431.01
-RS 431.012.1
 
 741.56
 
 Registro MOFIS
 
+Art. 16
+
+Comunicazione di dati a fini statistici o di ricerca
+
+La comunicazione di dati registrati nel MOFIS a fini statistici o di ricerca è retta
+dalle disposizioni della LPD e dall’OLPD22, nonché dalla legge del 9 ottobre 199223
+sulla statistica federale e dall’ordinanza del 30 giugno 199324 sull’esecuzione di
+rilevazioni statistiche federali.
 Art. 17
 
 Comunicazione di dati a privati
 
-Fatto salvo l’articolo 126 capoversi 1 e 2 OAC24, i dati registrati nel MOFIS possono essere comunicati a persone diverse dal detentore solo se:
+Fatto salvo l’articolo 126 capoversi 1 e 2 OAC25, i dati registrati nel MOFIS possono essere comunicati a persone diverse dal detentore solo se:
 a.
 
 è fatto valere un interesse sufficiente nell’ambito di un procedimento; e
@@ -475,10 +481,17 @@ saranno collegati online al MOFIS.
 
 MOFIS, riprendono nel frattempo i dati necessari all’adempimento dei loro compiti
 dal rapporto di perizia presentato dal detentore. Esse notificano almeno settimanalmente all’Ufficio federale:
+
+22
+23
+24
+25
+26
+
 a.
 
 le prime immatricolazioni mediante il rapporto di perizia secondo l’articolo
-75 capoverso 1 OAC25 e una copia dell’attestato d’assicurazione;
+75 capoverso 1 OAC26 e una copia dell’attestato d’assicurazione;
 
 b.
 
@@ -496,10 +509,21 @@ ogni sospensione temporanea del veicolo dalla circolazione mediante una
 copia del vecchio attestato d’assicurazione o ogni rimessa in circolazione del
 veicolo mediante una copia del nuovo attestato d’assicurazione;
 
+RS 235.11
+RS 431.01
+RS 431.012.1
+RS 741.51
+RS 741.51
+
+7
+
+741.56
 e.
 
+Circolazione stradale
+
 ogni modifica tecnica del veicolo, che il detentore deve notificare all’autorità
-secondo l’articolo 34 capoverso 2 OETV26, mediante il rapporto di perizia
+secondo l’articolo 34 capoverso 2 OETV27, mediante il rapporto di perizia
 secondo l’articolo 75 capoverso 3 OAC.
 
 3 Nel caso di rimorchi, le prime ammissioni alla circolazione e le modifiche tecniche
@@ -507,21 +531,6 @@ secondo l’articolo 75 capoverso 3 OAC.
 devono essere comunicate alle autorità di cui al capoverso 1, i cui sistemi non sono
 ancora collegati online al MOFIS, mediante il rapporto di perizia secondo l’articolo 75 capoverso 1 o 3 OAC, le mutazioni o i ritiri dalla circolazione mediante una
 copia della licenza di circolazione.
-
-24
-25
-26
-
-RS 741.51
-RS 741.51
-RS 741.41
-
-7
-
-741.56
-
-Circolazione stradale
-
 4 Le comunicazioni di cui ai capoversi 2 e 3 possono essere trasmesse anche median-
 
 te una procedura elettronica di notifica stabilita dall’Ufficio federale.
@@ -529,8 +538,8 @@ te una procedura elettronica di notifica stabilita dall’Ufficio federale.
 
 e la revoca delle licenze di circolazione, i cui sistemi non sono ancora collegati
 online al MOFIS, comunicano nel frattempo all’AFD giornalmente i dati necessari
-per la tenuta dei controlli sullo sdoganamento e sull’imposizione secondo la LIAut27
-e la riscossione della tassa secondo la LTTP28.
+per la tenuta dei controlli sullo sdoganamento e sull’imposizione secondo la LIAut28
+e la riscossione della tassa secondo la LTTP29.
 6
 
 La Direzione dell’informatica del DDPS è responsabile sino al 31 dicembre 2004
@@ -543,8 +552,10 @@ La presente ordinanza entra in vigore il 1° ottobre 2003.
 
 27
 28
+29
 
 8
 
+RS 741.41
 RS 641.51
 RS 641.81
