@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Ordonnance du 27 octobre 1976 réglant l'admission des personnes et des véhicules à la circulation routière (Ordonnance réglant l'admission à la circulation routière, OAC)"
 short: "OAC"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20080401-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des véhicules à la circulation routière
 741.51
 
 (Ordonnance réglant l’admission à la circulation routière,1 OAC)
-du 27 octobre 1976 (Etat le 1er avril 2008)
+du 27 octobre 1976 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 12 à 15, 15a, 22, al. 1, 25, 55, al. 7, let. b, 57 et 103 à 106 de la loi
@@ -2985,9 +2985,7 @@ prescrite.
 
 sont plus réunies ou que l’organe de formation ne forme plus d’animateurs depuis
 deux ans.
-3 Les organes de formation doivent veiller à ce que leurs enseignants transmettent
 
-aux animateurs les connaissances et les capacités nécessaires. Ils sont tenus
 139
 
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
@@ -2999,6 +2997,9 @@ Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1
 
 Circulation routière
 
+3 Les organes de formation doivent veiller à ce que leurs enseignants transmettent
+
+aux animateurs les connaissances et les capacités nécessaires. Ils sont tenus
 d’inscrire les candidats à l’examen en vue de l’obtention du certificat de compétence.
 
 16
@@ -3054,7 +3055,14 @@ des contrôles des véhicules.
 avoir exercé la profession de moniteur pendant une année au moins sans avoir fait
 l’objet de plaintes et être âgés de 24 ans révolus. Ils doivent compléter leur formation et passer les examens dans les matières qui ne figuraient pas au programme de
 l’examen de moniteur.
+
+42
+
+Admission des personnes et des véhicules
+
 Art. 66
+
+741.51
 
 Formation
 
@@ -3062,13 +3070,6 @@ Formation
 
 des contrôles de véhicules portera sur les branches énumérées à l’annexe 7. L’expert
 de la circulation chargé des examens de conduite ou des contrôles de véhicules qui
-
-42
-
-Admission des personnes et des véhicules
-
-741.51
-
 désire cumuler ces deux fonctions doit compléter sa formation dans les groupes de
 branches pour lesquels il n’a pas reçu de formation.
 2 En ce qui concerne les connaissances théoriques, la matière à enseigner doit être
@@ -3111,18 +3112,6 @@ mois au moins.
 
 obtenu avait été insuffisant, le troisième examen sur toutes les matières ayant fait
 l’objet du deuxième.
-Art. 69140
-
-Tâches des autorités
-
-1 Les cantons et l’autorité compétente de la Confédération édictent un règlement de
-
-formation et d’examen.
-
-140
-
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 23 fév. 2005 concernant les
-véhicules automobiles de la Confédération et leurs conducteurs (RS 514.31).
 
 43
 
@@ -3130,6 +3119,13 @@ véhicules automobiles de la Confédération et leurs conducteurs (RS 514.31).
 
 Circulation routière
 
+Art. 69140
+
+Tâches des autorités
+
+1 Les cantons et l’autorité compétente de la Confédération édictent un règlement de
+
+formation et d’examen.
 2 Les cantons sont responsables de la formation de leurs experts de la circulation.
 
 Les commissions cantonales ou intercantonales, dans lesquelles sont délégués des
@@ -3178,16 +3174,15 @@ véhicule en est exonéré;
 
 d.143 si le véhicule fabriqué à l’étranger a été taxé ou exempté du placement sous
 régime douanier;
-e.144 si, le cas échéant, la totalité de la redevance ou des sûretés dues pour le véhicule au sens de la loi fédérale du 19 décembre 1997 relative à une redevance
-
-141
+140
 
 Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 23 fév. 2005 concernant les
+véhicules automobiles de la Confédération et leurs conducteurs (RS 514.31).
+141 Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 23 fév. 2005 concernant les
 véhicules automobiles de la Confédération et leurs conducteurs (RS 514.31).
 142 RS 641.51
 143 Nouvelle teneur selon le ch. 35 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01).
-144 Introduite par le ch. II de l’O du 7 mars 2008 (RO 2008 769).
 
 44
 
@@ -3195,6 +3190,7 @@ Admission des personnes et des véhicules
 
 741.51
 
+e.144 si, le cas échéant, la totalité de la redevance ou des sûretés dues pour le véhicule au sens de la loi fédérale du 19 décembre 1997 relative à une redevance
 sur le trafic des poids lourds145 ont été payées et si le véhicule est équipé de
 l’appareil de saisie prescrit qui permet la perception de la redevance.146
 2 Une autorisation de l’administration des douanes n’est pas nécessaire pour délivrer
@@ -3244,9 +3240,11 @@ f.
 
 les chariots de dépannage;
 
+144
 145
 146
 
+Introduite par le ch. II de l’O du 7 mars 2008 (RO 2008 769).
 RS 641.81
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
 véhicules automobiles, en vigueur depuis le 1er janv. 1997 (RS 641.511).
@@ -3987,7 +3985,7 @@ Délivrance des plaques
 les plaques sont déposées ou retirées depuis plus d’un an, l’attribution d’autres numéros est autorisée; en outre, elle se fait également d’après l’art. 81.
 2 Lorsqu’il perd les plaques, le détenteur doit en informer immédiatement l’autorité,
 
-qui lui délivre alors des plaques ayant un autre numéro; elle peut annoncer le numéro des plaques perdues dans le système de recherches informatisées RIPOL.206
+qui lui délivre alors des plaques ayant un autre numéro; elle peut annoncer le numéro des plaques perdues dans le RIPOL.206
 3 Les fabricants n’ont pas le droit de délivrer des plaques directement aux détenteurs.
 4 Les plaques munies du sigle «CD», «CC» et «AT» sont délivrées en accord avec le
 
@@ -3995,7 +3993,6 @@ Département fédéral des affaires étrangères.
 5 A l’exception des plaques destinées à l’immatriculation provisoire, les plaques
 
 restent la propriété de l’autorité.
-
 203
 
 Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte
@@ -4003,8 +4000,9 @@ Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 7 déc. 2007 sur l’E
 204 RS 192.12
 205 Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte
 (RS 192.121).
-206 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1387).
+206 Nouvelle teneur selon le ch. I 17 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 
 55
 
@@ -4791,14 +4789,12 @@ les permis, pour constater les faits ou pour juger dans une procédure pénale o
 administrative.
 3 Chacun a le droit, lorsqu’il justifie de son identité, de demander, sur sa personne ou
 son véhicule, des renseignements tirés des registres ou des contrôles.
-4 Les dispositions du code pénal suisse263 et de l’ordonnance du 21 décembre
-1973264 sur le casier judiciaire sont applicables lorsqu’il s’agit de donner des rensei258
+
+258
 259
 260
 261
 262
-263
-264
 
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2536).
@@ -4809,9 +4805,6 @@ Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 2183).
 Abrogé par le ch. I de l’O du 13 nov. 1991 (RO 1991 2536).
-RS 311.0
-[RO 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. RO 1999 3509 art. 33].
-Voir actuellement l’O du 1er déc. 1999 sur le casier judiciaire informatisé (RS 331).
 
 67
 
@@ -4819,8 +4812,10 @@ Voir actuellement l’O du 1er déc. 1999 sur le casier judiciaire informatisé 
 
 Circulation routière
 
-gnements tirés des registres des peines tenus par les autorités compétentes en
+4 Les dispositions du code pénal suisse263 et de l’ordonnance du 21 décembre 1973
+sur le casier judiciaire264 sont applicables lorsqu’il s’agit de donner des renseignements tirés des registres des peines tenus par les autorités compétentes en
 matière de circulation routière ou des casiers judiciaires.
+
 Art. 126
 
 Renseignements relatifs aux immatriculations des véhicules
@@ -4853,6 +4848,10 @@ Statistique des véhicules
 2 La statistique des véhicules comprend:
 
 a.267 l’effectif, au 30 septembre, des véhicules automobiles immatriculés;
+
+263
+264
+
 b.
 
 le nombre mensuel des véhicules automobiles prévus sous let. a, qui ont été
@@ -4866,17 +4865,10 @@ d.
 
 l’effectif des cyclomoteurs et des cycles à la fin de l’année;
 
-e.
-
-le nombre des cyclomoteurs et des véhicules automobiles prévus sous let. a,
-importés chaque mois.
-
-3 Suivant les instructions de l’Office fédéral de la statistique, les documents pour la
-
-statistique des véhicules automobiles prévue à l’al. 2, let. a et b, lui seront fournis
-par le Contrôle fédéral des véhicules, pour la statistique des remorques, des cyclo265
-
-Introduit par le ch. II 1 de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
+RS 311.0
+[RO 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. RO 1999 3509 art. 33].
+Voir actuellement l’O du 29 sept. 2006 sur le casier judiciaire (RS 331).
+265 Introduit par le ch. II 1 de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5465).
 266 Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et
@@ -4890,9 +4882,17 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 
 Admission des personnes et des véhicules
 
+e.
+
 741.51
 
-moteurs et des cycles (al. 2, let. c et d) par les cantons et pour la statistique des
+le nombre des cyclomoteurs et des véhicules automobiles prévus sous let. a,
+importés chaque mois.
+
+3 Suivant les instructions de l’Office fédéral de la statistique, les documents pour la
+
+statistique des véhicules automobiles prévue à l’al. 2, let. a et b, lui seront fournis
+par le Contrôle fédéral des véhicules, pour la statistique des remorques, des cyclomoteurs et des cycles (al. 2, let. c et d) par les cantons et pour la statistique des
 importations (al. 2, let. e) par la Direction générale de douanes.268
 4 Les formules nécessaires aux relevés statistiques sont délivrées par l’Office fédéral
 de la statistique. A sa demande, l’OFROU peut régler différemment la procédure à
@@ -4922,17 +4922,6 @@ Art. 129271
 33272 ...
 Art. 130 à 142c
 
-4
-
-Dispositions pénales
-
-Art. 143
-
-Conducteurs de véhicules automobiles; plaques de contrôle
-
-1. Celui qui aura conduit, avant d’avoir atteint l’âge minimal requis, un véhicule automobile pour lequel un permis de conduire n’est pas nécessaire sera puni de
-l’amende.
-
 268
 269
 270
@@ -4954,6 +4943,16 @@ Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 
 
 Circulation routière
 
+4
+
+Dispositions pénales
+
+Art. 143
+
+Conducteurs de véhicules automobiles; plaques de contrôle
+
+1. Celui qui aura conduit, avant d’avoir atteint l’âge minimal requis, un véhicule automobile pour lequel un permis de conduire n’est pas nécessaire sera puni de
+l’amende.
 2. Celui qui aura conduit, malgré l’interdiction d’en faire usage, un véhicule automobile pour lequel un permis de conduire n’est pas nécessaire sera puni de
 l’amende273.
 3. Quiconque, en tant que titulaire d’un permis d’élève conducteur, d’un permis de
@@ -4982,12 +4981,6 @@ Art. 145
 Conducteurs de cyclomoteurs
 
 1. et 2. ...277
-3. Celui aura conduit un cyclomoteur sans le permis de circulation ou la plaque
-nécessaires,
-celui qui aura permis à un tiers d’utiliser un cyclomoteur sans plaque ou sans permis
-de circulation,
-celui qui aura fait usage d’un cyclomoteur muni illégalement d’un permis de circulation,
-sera puni de l’amende.
 
 273
 274
@@ -5013,6 +5006,12 @@ Admission des personnes et des véhicules
 
 741.51
 
+3. Celui aura conduit un cyclomoteur sans le permis de circulation ou la plaque
+nécessaires,
+celui qui aura permis à un tiers d’utiliser un cyclomoteur sans plaque ou sans permis
+de circulation,
+celui qui aura fait usage d’un cyclomoteur muni illégalement d’un permis de circulation,
+sera puni de l’amende.
 4. Celui qui aura conduit un cyclomoteur non couvert par l’assurance-responsabilité
 civile prescrite,
 celui qui permet à un tiers de faire usage d’un cyclomoteur non couvert par
@@ -5042,27 +5041,16 @@ celui qui aura conduit un véhicule étranger non muni du signe distinctif du pa
 d’immatriculation
 sera puni de l’amende280.
 2. ...281
-Art. 148282
-Art. 149
 
-Loueurs de véhicules automobiles
-
-Celui qui, à titre professionnel, aura loué des véhicules automobiles à des personnes
-les conduisant elles-mêmes et qui n’aura pas tenu la liste obligatoire des preneurs ou
 278
-279
-280
-281
-282
 
 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
-Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+279 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
-Nouvelle teneur du dernier membre de phrase selon le ch. I de l’O du 7 mars 1994
+280 Nouvelle teneur du dernier membre de phrase selon le ch. I de l’O du 7 mars 1994
 (RO 1994 726).
-Abrogé par le ch. II de l’O du 7 avril 1982 (RO 1982 535).
-Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5013).
+281 Abrogé par le ch. II de l’O du 7 avril 1982 (RO 1982 535).
 
 71
 
@@ -5070,6 +5058,13 @@ Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO
 
 Circulation routière
 
+Art. 148282
+Art. 149
+
+Loueurs de véhicules automobiles
+
+Celui qui, à titre professionnel, aura loué des véhicules automobiles à des personnes
+les conduisant elles-mêmes et qui n’aura pas tenu la liste obligatoire des preneurs ou
 qui aura refusé aux organes chargés du contrôle la possibilité d’en prendre connaissance sera puni de l’amende.
 
 5
@@ -5114,22 +5109,17 @@ titulaire, doivent être munies du sceau et de la signature de l’autorité com
 
 sera délivré que si la perte de l’original a été confirmée par écrit. Le titulaire est tenu
 de rendre le duplicata dans les quatorze jours après que l’original a été retrouvé.288
-5 L’OFROU peut:289
 
-a.
-
+282
 283
 284
 285
 286
 287
-288
-289
 
 72
 
-modifier les exigences médicales après avoir consulté la Fédération des
-médecins suisses;
+Abrogé par le ch. I de l’O du 28 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 5013).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 2183).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
@@ -5139,16 +5129,19 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5013).
 Nouvelle teneur selon le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
 
 Admission des personnes et des véhicules
 
-b.
-
 741.51
+
+5 L’OFROU peut:289
+
+a.
+
+modifier les exigences médicales après avoir consulté la Fédération des
+médecins suisses;
+
+b.
 
 publier pour les médecins-conseils des instructions, destinées à l’usage officiel, sur la manière de procéder à l’examen médical;
 
@@ -5183,17 +5176,8 @@ l’art. 115, al. 1, let. d, autoriser des transports intérieurs au moyen de v�
 immatriculés à l’étranger pour autant que la perception des redevances dues soit
 garantie.294
 
-Art. 151
-
-Dispositions transitoires
-
-1 Les permis d’élève conducteur et les permis de conduire conformes à l’annexe 10
-
-peuvent être délivrés dès l’entrée en vigueur de la présente ordonnance; ils doivent
-l’être à partir du 1er juillet 1977. Les permis établis selon les anciennes prescriptions
-donnent le droit de conduire des véhicules dans les mêmes limites qu’actuellement;
-ils devront être échangés contre des permis conformes à l’annexe 10 lorsque l’autorité en donne l’ordre aux détenteurs; les cantons veilleront à ce que tous les permis
-
+288
+289
 290
 291
 292
@@ -5201,6 +5185,10 @@ ils devront être échangés contre des permis conformes à l’annexe 10 lorsqu
 
 294
 
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
@@ -5217,6 +5205,16 @@ des poids lourds, en vigueur depuis le 1er janv. 2001 (RS 641.811).
 
 Circulation routière
 
+Art. 151
+
+Dispositions transitoires
+
+1 Les permis d’élève conducteur et les permis de conduire conformes à l’annexe 10
+
+peuvent être délivrés dès l’entrée en vigueur de la présente ordonnance; ils doivent
+l’être à partir du 1er juillet 1977. Les permis établis selon les anciennes prescriptions
+donnent le droit de conduire des véhicules dans les mêmes limites qu’actuellement;
+ils devront être échangés contre des permis conformes à l’annexe 10 lorsque l’autorité en donne l’ordre aux détenteurs; les cantons veilleront à ce que tous les permis
 établis selon les anciennes prescriptions soient échangés jusqu’au 31 décembre 1995
 au plus tard.295 En délivrant de nouveaux permis aux anciens conducteurs, on observera les règles suivantes:
 a.
@@ -5258,16 +5256,6 @@ posséder un permis de conduire pour cyclomoteurs. Ceux qui ont 14 ans révolus
 avant le 1er juillet 1977 et qui ne sont titulaires d’aucun permis de conduire d’une
 catégorie quelconque doivent se procurer, jusqu’au 1er janvier 1980, un permis de
 conduire pour cyclomoteurs qui leur sera délivré sans examen jusqu’à la date précitée; passé ce délai, le permis de conduire pour cyclomoteurs leur sera délivré conformément aux dispositions de la présente ordonnance.
-3 Restent valables les autorisations délivrées selon l’ancien droit à des moniteurs
-
-d’écoles de conduite ou à des moniteurs de la Confédération, pour leur permettre
-d’exercer leur activité sans avoir un permis de moniteur de conduite.
-4 Les plaques munies d’un signe spécial, prévues à l’art. 82, al. 2, let. b et c, seront
-
-délivrées dès le 1er juillet 1977. Les plaques actuelles pour voitures de location, les
-plaques professionnelles et d’essai devront être échangées contre des plaques munies
-d’un signe spécial dans un délai de trois ans dès l’entrée en vigueur de la présente
-ordonnance.
 
 295
 
@@ -5280,6 +5268,16 @@ Admission des personnes et des véhicules
 
 741.51
 
+3 Restent valables les autorisations délivrées selon l’ancien droit à des moniteurs
+
+d’écoles de conduite ou à des moniteurs de la Confédération, pour leur permettre
+d’exercer leur activité sans avoir un permis de moniteur de conduite.
+4 Les plaques munies d’un signe spécial, prévues à l’art. 82, al. 2, let. b et c, seront
+
+délivrées dès le 1er juillet 1977. Les plaques actuelles pour voitures de location, les
+plaques professionnelles et d’essai devront être échangées contre des plaques munies
+d’un signe spécial dans un délai de trois ans dès l’entrée en vigueur de la présente
+ordonnance.
 5 Les plaques de formats anciens doivent être remplacées lorsque l’autorité compé-
 
 tente en donne l’ordre aux détenteurs.296
@@ -5312,6 +5310,24 @@ droits instaurés par la présente modification, même sans inscription dans leu
 
 peuvent demander à l’autorité d’y porter une inscription les autorisant à conduire des
 véhicules dont la vitesse maximale ne dépasse pas 45 km/h.
+296
+297
+
+Nouvelle teneur selon le ch. III al. 3 de l’O du 15 avril 1987 (RO 1987 628).
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 1979, en vigueur depuis le 1er janv. 1980
+(RO 1979 1753).
+298 Dernière phrase introduite par le ch. I de l’O du 17 oct. 1979, en vigueur depuis le
+1er janv. 1980 (RO 1979 1753).
+299 Introduit par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
+techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
+(RS 741.41).
+
+75
+
+741.51
+
+Circulation routière
+
 3 Les
 
 prescriptions actuelles peuvent continuer d’être appliquées aux véhicules
@@ -5324,26 +5340,6 @@ Dispositions transitoires de la modification du 11 avril 2001
 1 Les titulaires du permis de conduire de la catégorie B, qui est limité aux petits
 
 véhicules, peuvent demander l’annulation du code 05 pour les courses en circulation
-296
-297
-
-Nouvelle teneur selon le ch. III al. 3 de l’O du 15 avril 1987 (RO 1987 628).
-Nouvelle teneur selon le ch. I de l’O du 17 oct. 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1753).
-298 Dernière phrase introduite par le ch. I de l’O du 17 oct. 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1753).
-299 Introduit par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
-(RS 741.41).
-300 Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1387).
-
-75
-
-741.51
-
-Circulation routière
-
 internationale. En trafic interne, la restriction devient caduque même sans annulation.
 2 Les plaques de contrôle munies de la lettre «V» doivent être remplacées par des
 
@@ -5387,18 +5383,11 @@ le droit actuel.
 3 Lorsque l’autorisation de conduire des véhicules automobiles d’une catégorie ou
 
 d’une sous-catégorie selon le nouveau droit est retirée au titulaire d’un permis
-d’élève conducteur ou d’un permis de conduire établi selon le droit actuel, sans que
-la conduite des véhicules automobiles des catégories spéciales ne soit interdite par la
-même occasion, l’autorisation de conduire des véhicules de la catégorie spéciale F
-n’est maintenue que pour les véhicules mentionnés à l’art. 3, al. 3.
-4 La procédure prévue par le droit actuel s’applique à la délivrance du permis de
+300
 
-conduire aux titulaires du permis d’élève conducteur selon le droit actuel. Les titulaires d’un permis d’élève conducteur de la catégorie A1 actuelle doivent suivre la
-formation pratique de base prévue à l’art. 19.
-
-301
-
-Introduit par le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
+Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1387).
+301 Introduit par le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
 (RO 2001 1821).
 302 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
@@ -5411,6 +5400,14 @@ Admission des personnes et des véhicules
 
 741.51
 
+d’élève conducteur ou d’un permis de conduire établi selon le droit actuel, sans que
+la conduite des véhicules automobiles des catégories spéciales ne soit interdite par la
+même occasion, l’autorisation de conduire des véhicules de la catégorie spéciale F
+n’est maintenue que pour les véhicules mentionnés à l’art. 3, al. 3.
+4 La procédure prévue par le droit actuel s’applique à la délivrance du permis de
+
+conduire aux titulaires du permis d’élève conducteur selon le droit actuel. Les titulaires d’un permis d’élève conducteur de la catégorie A1 actuelle doivent suivre la
+formation pratique de base prévue à l’art. 19.
 5 Moyennant une autorisation de l’autorité d’admission, les titulaires d’un permis
 
 d’élève conducteur de la catégorie A1 actuelle peuvent:
@@ -5449,16 +5446,7 @@ poids total de 3500 kg au maximum et de plus de 16 places assises outre le sièg
 conducteur est mentionnée à titre d’indication supplémentaire dans le permis de
 conduire et n’est valable qu’en trafic interne.304
 10 Après l’établissement du nouveau permis de conduire, la catégorie D2 actuelle
-donnera l’autorisation de conduire des véhicules automobiles des nouvelles souscatégories D1 et D1E, limitée à la conduite des minibus jusqu’à 3500 kg affectés au
-transport non professionnel de personnes. La restriction aux minibus n’excédant pas
-3500 kg ne s’applique pas aux titulaires d’un permis de conduire de la catégorie C1
-actuelle. Elle sera levée lors de l’obtention de la nouvelle sous-catégorie C1.
-L’obligation de se soumettre à un contrôle médical selon l’art. 27, al. 1, let. a, ch. 1,
-n’est instaurée que pour les titulaires d’un permis de conduire de la sous-catégorie
-D1 illimitée. L’autorisation délivrée pour la conduite de véhicules d’un poids total
-de 3500 kg au maximum et de plus de 16 places assises outre le siège du conducteur
-
-304
+donnera l’autorisation de conduire des véhicules automobiles des nouvelles sous304
 
 Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
@@ -5469,6 +5457,14 @@ Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1
 
 Circulation routière
 
+catégories D1 et D1E, limitée à la conduite des minibus jusqu’à 3500 kg affectés au
+transport non professionnel de personnes. La restriction aux minibus n’excédant pas
+3500 kg ne s’applique pas aux titulaires d’un permis de conduire de la catégorie C1
+actuelle. Elle sera levée lors de l’obtention de la nouvelle sous-catégorie C1.
+L’obligation de se soumettre à un contrôle médical selon l’art. 27, al. 1, let. a, ch. 1,
+n’est instaurée que pour les titulaires d’un permis de conduire de la sous-catégorie
+D1 illimitée. L’autorisation délivrée pour la conduite de véhicules d’un poids total
+de 3500 kg au maximum et de plus de 16 places assises outre le siège du conducteur
 est mentionnée à titre d’indication supplémentaire dans le permis de conduire et
 n’est valable qu’en trafic interne.305
 11 Après l’établissement d’un nouveau permis de conduire, la catégorie F actuelle
@@ -5496,7 +5492,24 @@ la sous-catégorie D1 dans des véhicules d’un poids total de 3500 kg au maxim
 avant le 1er avril 2003 ne sont habilités à dispenser la formation pratique de base au
 sens de l’art. 19 qu’après avoir suivi le cours de perfectionnement prescrit par
 l’OFROU.
+
+305
+
+Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+306 Abrogé par le ch. I de l’O du 26 sept. 2003, avec effet au 1er nov. 2003 (RO 2003 3719).
+307 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+308 Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+78
+
+Admission des personnes et des véhicules
+
 Art. 151f309
+
+741.51
 
 Dispositions transitoires de la modification du 27 octobre 2004
 
@@ -5508,29 +5521,7 @@ demande de permis d’élève conducteur de la catégorie A ou B avant le 1er d�
 
 formation complémentaire une autorisation provisoire si elles exercent déjà une
 activité dans le domaine de la formation ou du perfectionnement des conducteurs de
-véhicules automobiles et qu’elles peuvent montrer de façon plausible qu’elles rem305
-306
-307
-308
-309
-
-78
-
-Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Abrogé par le ch. I de l’O du 26 sept. 2003, avec effet au 1er nov. 2003 (RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
-(RO 2004 5057).
-
-Admission des personnes et des véhicules
-
-741.51
-
-plissent les conditions énoncées à l’art. 27e. L’autorisation provisoire est valable
+véhicules automobiles et qu’elles peuvent montrer de façon plausible qu’elles remplissent les conditions énoncées à l’art. 27e. L’autorisation provisoire est valable
 jusqu’à l’admission ordinaire en qualité d’organisateur de cours, mais pour une
 durée de deux ans au maximum. Plus aucune autorisation provisoire ne sera délivrée
 après le 1er décembre 2007.
@@ -5563,22 +5554,16 @@ Modification du droit en vigueur
 matière de circulation routière312 est modifiée comme il suit:
 Art. 10, al. 4
 ...
-Art. 13, al. 2
-...
-Art. 16, al. 1
-...
-Art. 22, al. 1, phrase introductive, al. 2 et 3313
-...
+309
 
-310
-
-Introduit par le ch. II 4 de l’annexe à l’O du 23 fév. 2005 concernant les véhicules
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
+(RO 2004 5057).
+310 Introduit par le ch. II 4 de l’annexe à l’O du 23 fév. 2005 concernant les véhicules
 automobiles de la Confédération et leurs conducteurs (RS 514.31; RO 2005 1587).
 311 Introduit par le ch. I de l’O du 28 mars 2007 (RO 2007 2183). Nouvelle teneur selon
 le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5013).
 312 RS 741.31. Actuellement «O sur l’assurance des véhicules». Les modifications
 mentionnées ci-dessous sont insérées dans ladite ordonnance.
-313 Cette disposition a actuellement une nouvelle teneur.
 
 79
 
@@ -5586,6 +5571,12 @@ mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
 Circulation routière
 
+Art. 13, al. 2
+...
+Art. 16, al. 1
+...
+Art. 22, al. 1, phrase introductive, al. 2 et 3313
+...
 Art. 23, al. 1 et 2, phrases introductives314
 ...
 Art. 24 et 25315
@@ -5607,7 +5598,9 @@ Abrogation du droit antérieur
 
 Toutes les dispositions contraires à la présente ordonnance sont abrogées à la date de
 son entrée en vigueur, notamment:
+a.
 
+313
 314
 315
 316
@@ -5615,15 +5608,23 @@ son entrée en vigueur, notamment:
 318
 319
 320
-321
-322
-323
 
 80
 
-a.
-
 arrêté du Conseil fédéral du 10 mai 1957320 concernant la circulation automobile internationale;
+
+Cette disposition a actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+Ces dispositions ont actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+La 1re phrase de l’al. 3 a actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance
+[RO 1957 416]
+
+Admission des personnes et des véhicules
+
+741.51
 
 b.
 
@@ -5639,21 +5640,6 @@ d.
 
 arrêté du Conseil fédéral du 28 janvier 1966323 concernant les véhicules à
 moteur et les conducteurs en provenance de l’étranger;
-
-Cette disposition a actuellement une nouvelle teneur.
-Ces dispositions ont actuellement une nouvelle teneur.
-Cette disposition a actuellement une nouvelle teneur.
-La 1re phrase de l’al. 3 a actuellement une nouvelle teneur.
-Cette disposition a actuellement une nouvelle teneur.
-RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance
-[RO 1957 416]
-[RO 1960 1237]
-[RO 1965 1053]
-[RO 1966 352]
-
-Admission des personnes et des véhicules
-
-741.51
 
 e.
 
@@ -5689,7 +5675,7 @@ l.
 
 arrêté du Conseil fédéral du 28 avril 1971330 concernant les exigences médicales requises des conducteurs de véhicules et l’examen médical;
 
-m. l’art. 20 de l’ordonnance du 6 juillet 1951331 sur les trolleybus.
+m. l’art. 20 de l’ordonnance du 6 juillet 1951 sur les trolleybus331.
 Art. 154
 
 Entrée en vigueur
@@ -5699,11 +5685,9 @@ Entrée en vigueur
 conduite avant le 1er mars 1977.
 2 La présente ordonnance entre en vigueur le 1er janvier 1977.
 
-Disposition finale de la modification du 15 avril 1987332
-La présente modification entre en vigueur le 1er mai 1985. Les véhicules, parties
-intégrantes ou appareils régulièrement inscrits pour l’homologation avant cette date
-sont soumis à la réglementation applicable jusqu’ici.
-
+321
+322
+323
 324
 325
 326
@@ -5711,6 +5695,9 @@ sont soumis à la réglementation applicable jusqu’ici.
 328
 329
 
+[RO 1960 1237]
+[RO 1965 1053]
+[RO 1966 352]
 [RO 1967 46 76, 1973 948 ch. II]
 [RO 1967 1717]
 [RO 1968 261]
@@ -5720,13 +5707,17 @@ sont soumis à la réglementation applicable jusqu’ici.
 ch. II, 1974 57 art. 25]
 330 [RO 1971 479]
 331 RS 744.211
-332 RO 1985 460
 
 81
 
 741.51
 
 Circulation routière
+
+Disposition finale de la modification du 15 avril 1987332
+La présente modification entre en vigueur le 1er mai 1985. Les véhicules, parties
+intégrantes ou appareils régulièrement inscrits pour l’homologation avant cette date
+sont soumis à la réglementation applicable jusqu’ici.
 
 Dispositions finales de la modification du 15 avril 1987333
 1 Les cantons mettront les plaques recouvertes d’un enduit réfléchissant à disposition
@@ -5764,26 +5755,25 @@ même sans demander l’échange de leur permis.
 
 dant aux exigences du droit antérieur peuvent être encore utilisés jusqu’au 31 décembre 1995; le poids effectif de l’ensemble de véhicules utilisés pour l’examen de
 conduite de la catégorie C + E ne doit toutefois pas être inférieur à 15 t.
-
-Dispositions finales de la modification du 13 novembre 1991335
-1 Seront inscrits dans ADMAS, tenu par l’OFROU, les avertissements prononcés à
-
-partir du 1er janvier 1993. Les autorités judiciaires menant une procédure pénale sur
-une infraction en matière de circulation routière et les autorités administratives fédé333
+332
+333
 334
-335
 
 82
 
+RO 1985 460
 RO 1987 628
 RO 1991 982
-RO 1991 2536
 
 Admission des personnes et des véhicules
 
 741.51
 
-rales et cantonales responsables de l’octroi et du retrait des permis de conduire peuvent, dans des cas d’espèce, demander à l’autorité compétente en matière de circulation routière du domicile actuel ou précédent du conducteur de leur communiquer
+Dispositions finales de la modification du 13 novembre 1991335
+1 Seront inscrits dans ADMAS, tenu par l’OFROU, les avertissements prononcés à
+
+partir du 1er janvier 1993. Les autorités judiciaires menant une procédure pénale sur
+une infraction en matière de circulation routière et les autorités administratives fédérales et cantonales responsables de l’octroi et du retrait des permis de conduire peuvent, dans des cas d’espèce, demander à l’autorité compétente en matière de circulation routière du domicile actuel ou précédent du conducteur de leur communiquer
 des avertissements prononcés antérieurement, en vue de pouvoir juger de ses antécédents.
 2 Les inscriptions effectuées selon le droit actuel dans les registres cantonaux et
 
@@ -5797,8 +5787,10 @@ Disposition finale de la modification du 7 mars 1994336
 Pour les autorisations spéciales, les cantons sont habilités à utiliser encore pendant
 deux ans les formules établies selon le droit actuel.
 
+335
 336
 
+RO 1991 2536
 RO 1994 726
 
 83
@@ -6420,31 +6412,15 @@ Domicile précédent:
 jusqu’à:
 
 Photo passeport récente
-Signature:
-
 (35×45 mm)
 
+Signature:
 Champ réservé à
 la saisie électronique de la signature
-
-Demande de délivrance d’un permis d’élève conducteur ou d’un permis de conduire
-de la (des) catégorie(s): A
 
 340
 
 92
-
-B
-
-C
-
-D
-
-BE
-
-CE
-
-DE
 
 Nouvelle teneur selon le ch. II de l’O du 3 juillet 2002 (RO 2002 3259). Mise à jour
 selon le ch. II de l’O du 26 sept. 2003 (RO 2003 3719) et ch. II al. 2 de l’O du
@@ -6453,6 +6429,17 @@ selon le ch. II de l’O du 26 sept. 2003 (RO 2003 3719) et ch. II al. 2 de l’
 741.51
 
 Admission des personnes et des véhicules
+
+Demande de délivrance d’un permis d’élève conducteur ou d’un permis de conduire
+de la (des) catégorie(s): A
+
+B
+
+C
+
+D
+
+BE
 
 de la (des)
 sous-catégorie(s):
@@ -6463,6 +6450,8 @@ B1
 
 C1
 
+D1
+
 de la (des) catégorie(s)
 spéciale(s):
 
@@ -6472,7 +6461,9 @@ G
 
 M
 
-D1
+CE
+
+DE
 
 C1E
 
@@ -6553,17 +6544,17 @@ ans
 
 mois
 
-Trolleybus
-
-ans
-
-mois
-
 93
 
 741.51
 
 Circulation routière
+
+Trolleybus
+
+ans
+
+mois
 
 4
 
@@ -6633,14 +6624,15 @@ Avez-vous déjà été hospitalisé dans un établissement en raison de troubles
 mentaux ou de dépression?
 ...........................................................................................................................
 
-5.7
 94
-
-Êtes-vous bénéficiaire d’une rente de maladie ou d’accident? .........................
 
 741.51
 
 Admission des personnes et des véhicules
+
+5.7
+
+Êtes-vous bénéficiaire d’une rente de maladie ou d’accident? .........................
 
 5.8
 
@@ -6720,15 +6712,15 @@ avec lunettes ou verres de contact
 seulement avec une autorisation médicale
 Remarques.........................................................................................................
 ...........................................................................................................................
-Date: .................................................... Signature et sceau: ..............................
 
 95
 
 741.51
 
-6
-
 Circulation routière
+
+Date: .................................................... Signature et sceau:...............................
+6
 
 Personnes sous tutelle
 Êtes-vous mineur ou sous tutelle?

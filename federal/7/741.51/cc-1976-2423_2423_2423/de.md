@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)"
 short: "VZV"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20080401-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zum Strassenverkehr
 741.51
 
 (Verkehrszulassungsverordnung,1 VZV)
-vom 27. Oktober 1976 (Stand am 1. April 2008)
+vom 27. Oktober 1976 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12–15, 15a, 22 Absatz 1, 25, 55 Absatz 7 Buchstabe b,
@@ -1887,7 +1887,7 @@ Art. 27e
 
 Kursveranstalter
 
-Zur Veranstaltung von Weiterbausbildungskursen ist eine Bewilligung erforderlich.
+Zur Veranstaltung von Weiterausbildungskursen ist eine Bewilligung erforderlich.
 Diese wird von der zuständigen Behörde des Sitzkantons erteilt, wenn sie feststellt,
 dass der Gesuchsteller:
 a.
@@ -3851,8 +3851,7 @@ entzogen worden sind; sie erfolgt überdies nach Artikel 81.
 2 Der Verlust von Kontrollschildern ist vom Halter unverzüglich der Behörde zu
 
 melden, welche Kontrollschilder mit anderer Nummer zuteilt und die vermissten
-Schilder im automatisierten Fahndungssystem RIPOL ausschreiben kann.201
-
+Schilder im automatisierten Polizeifahndungssystem (RIPOL) ausschreiben kann.201
 197
 
 198
@@ -3870,8 +3869,9 @@ Fassung gemäss Anhang Ziff. 11 der Gaststaatverordnung vom 7. Dez. 2007
 Fassung gemäss Anhang Ziff. 11 der Gaststaatverordnung vom 7. Dez. 2007
 (SR 192.121).
 SR 192.12
-Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1387).
+Fassung gemäss Ziff. I 17 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
 
 Zulassung von Personen und Fahrzeugen
 
@@ -4715,7 +4715,7 @@ den Bestand der Motorfahrräder und Fahrräder am Jahresende;
 
 SR 311.0
 [AS 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. AS 1999 3509 Art. 33].
-Siehe heute die V vom 1. Dez. 1999 über das automatisierte Strafregister (SR 331).
+Siehe heute die V vom 29. Sept. 2006 über das Strafregister (SR 331).
 258 Eingefügt durch Ziff. II 1 der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 5465).
 259 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
