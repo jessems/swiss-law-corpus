@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordonnance du 30 novembre 2001 concernant l'exécution de tâches de police judiciaire au sein de l'Office fédéral de la police"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20070701-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,21 +15,21 @@ au sein de l’Office fédéral de la police
 
 360.1
 
-du 30 novembre 2001 (Etat le 1er juillet 2007)
+du 30 novembre 2001 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
-vu les art. 1, 2, 4, al. 1, 6, al. 2, 11, al. 1, 13, al. 1, de la loi fédérale du 7 octobre
-1994 sur les Offices centraux de police criminelle de la Confédération (LOC)1,
-vu les art. 17, 27, 100 à 124 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale (PPF)2,
-vu les art. 264, 322ter à 322octies, 340, 340bis, 351ter à 351sexies du code pénal (CP)3,
+vu les art. 4, al. 1, 6, al. 2, et 13, al. 1, de la loi fédérale du 7 octobre 1994 sur les
+Offices centraux de police criminelle de la Confédération (LOC)1,
+vu les art. 10, 11 et 13, de la loi fédérale du 13 juin 2008 sur les systèmes
+d’information de police de la Confédération2,
+vu les art. 100 à 124, de la loi fédérale du 15 juin 1934 sur la procédure pénale3,4
 arrête:
 Art. 1
 
 Police judiciaire fédérale au sein de l’Office fédéral de la police
 
-La Police judiciaire fédérale au sein de l’Office fédéral de la police exécute des
-tâches:
+La Police judiciaire fédérale au sein de l’Office fédéral de la police (fedpol) exécute
+des tâches: 5
 a.
 
 en tant que police judiciaire de la Confédération;
@@ -41,47 +41,52 @@ en tant qu’office central de lutte contre le crime organisé selon l’art. 7 
 c.
 
 en tant qu’office central de lutte contre le trafic illicite de stupéfiants selon
-l’art. 9 LOC et l’art. 29 de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (LStup)4;
+l’art. 9 LOC et l’art. 29 de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (LStup)6;
 
 d.
 
 en tant qu’office central de lutte contre la fausse monnaie selon l’art. 12 de
 la Convention internationale du 20 avril 1929 pour la répression du faux
-monnayage5;
+monnayage7;
 
 e.
 
 en tant qu’office central de lutte contre la traite des blanches selon l’art. 1 de
 l’Arrangement international du 18 mai 1904 en vue d’assurer une protection
-efficace contre le trafic criminel connu sous le nom de traite des blanches6;
-
-f.
-
-en tant qu’office central de lutte contre la circulation des publications
-obscènes selon l’art. 1 de l’Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes7.
+efficace contre le trafic criminel connu sous le nom de traite des blanches8;
 
 RO 2002 163
 1
 RS 360
 2
-RS 312.0
+RS 361
 3
-RS 311.0. Aux art. 340, 340bis, 351ter à 351sexies correspondent actuellement les art. 336,
-337, 350 à 353.
+RS 312.0
 4
-RS 812.121
+Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 5
-RS 0.311.51
+Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 6
-RS 0.311.31
+RS 812.121
 7
-RS 0.311.41
+RS 0.311.51
+8
+RS 0.311.31
 
 1
 
 360.1
 
 Coordination et prestation de service de la police
+
+f.
+
+en tant qu’office central de lutte contre la circulation des publications
+obscènes selon l’art. 1 de l’Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes9.
 
 Art. 2
 
@@ -100,7 +105,7 @@ d’apporter un soutien dans le traitement de cas complexes.
 3 La communication de données issues de procédures d’enquêtes de police judiciaire
 
 est réglée conformément aux dispositions de la PPF et de la loi fédérale du 20 mars
-1981 sur l’entraide internationale en matière pénale8.
+1981 sur l’entraide internationale en matière pénale10.
 Art. 3
 
 Tâches en tant qu’office central
@@ -130,25 +135,32 @@ l’assistance aux agents de liaison étrangers stationnés en Suisse.
 
 3 Les tâches d’analyse stratégique décrites à l’art. 2, let. c, LOC sont exécutées par le
 
-Service d’analyse et de prévention de l’Office fédéral de la police. Elles consistent
-d’une part en l’analyse de données portant sur des groupes de malfaiteurs, notamment leur origine, leur composition, leur type de délinquance, leurs caractéristiques,
-les types de délits et les méthodes d’action criminelle. Le Service d’analyse et de
-prévention établit d’autre part des rapports de situation à l’intention du Département
-fédéral de justice et police, ainsi que des autorités de poursuite pénale de la Confédération et des cantons. L’accès à ces rapports, rendus anonymes, peut être également accordé à d’autres autorités et organisations, dans la mesure où cela est nécessaire à l’accomplissement de leurs tâches. La dépersonnalisation n’est toutefois pas
-requise si le public a déjà été informé par une autorité de poursuite pénale de
-l’identité des personnes concernées, ainsi que des faits les concernant. La communication des données personnelles selon les art. 5 à 7 demeure réservée.
+Service d’analyse et de prévention de fedpol. Elles consistent d’une part en l’analyse
+de données portant sur des groupes de malfaiteurs, notamment leur origine, leur
+composition, leur type de délinquance, leurs caractéristiques, les types de délits et
+les méthodes d’action criminelle. Le Service d’analyse et de prévention établit
+d’autre part des rapports de situation à l’intention du Département fédéral de justice
+et police, ainsi que des autorités de poursuite pénale de la Confédération et des
+cantons. L’accès à ces rapports, rendus anonymes, peut être également accordé à
+d’autres autorités et organisations, dans la mesure où cela est nécessaire à
+l’accomplissement de leurs tâches. La dépersonnalisation n’est toutefois pas requise
+si le public a déjà été informé par une autorité de poursuite pénale de l’identité des
 
-8
+9
+10
 
 2
 
+RS 0.311.41
 RS 351.1
 
 Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police
 
-Art. 4
-
 360.1
+
+personnes concernées, ainsi que des faits les concernant. La communication des
+données personnelles selon les art. 5 à 7 demeure réservée.
+Art. 4
 
 Collaboration avec les autorités
 
@@ -164,16 +176,16 @@ b.
 
 les services de police, notamment les organes de la police de sûreté et de la
 police administrative de la Confédération et des cantons, ainsi que les autorités fédérales chargées de l’application de la loi fédérale du 21 mars 1997
-instituant des mesures visant au maintien de la sûreté intérieure (LMSI)9;
+instituant des mesures visant au maintien de la sûreté intérieure (LMSI)11;
 
 c.
 
 les organes de surveillance des frontières et les services douaniers;
 
-d.
+d.12
 
-les autorités de la Confédération et des cantons assumant des tâches de
-police des étrangers, compétentes en matière d’entrée et de séjour
+les autorités de la Confédération et des cantons assumant des tâches relevant
+du droit des étrangers, compétentes en matière d’entrée et de séjour
 d’étrangers ou d’octroi du droit d’asile ou chargées de rendre les décisions
 d’admission provisoire;
 
@@ -198,6 +210,10 @@ nécessaires pour accomplir ses tâches légales et elles lui fournissent un app
 3
 
 Les renseignements selon l’al. 2 comportent notamment:
+
+11
+12
+
 a.
 
 la communication de renseignements techniques et statistiques, d’informations sur les délits, les pays et les peuples, et d’indications concernant les
@@ -209,14 +225,10 @@ la participation à des groupes de travail et d’enquête des offices centraux,
 après concertation mutuelle et dans le cadre des possibilités financières et
 personnelles des autorités concernées.
 
-4 La Police judiciaire fédérale doit en règle générale motiver brièvement par oral la
-
-demande d’entraide administrative auprès des services auxquels celle-ci est adressée. Elle peut refuser de le faire s’il s’agit de peu de renseignements ou si les droits
-de la personnalité de la personne concernée peuvent s’en trouver menacés. Lorsque
-beaucoup de renseignements sont demandés, le service sollicité peut exiger une
-9
-
 RS 120
+Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 
 3
 
@@ -224,6 +236,11 @@ RS 120
 
 Coordination et prestation de service de la police
 
+4 La Police judiciaire fédérale doit en règle générale motiver brièvement par oral la
+
+demande d’entraide administrative auprès des services auxquels celle-ci est adressée. Elle peut refuser de le faire s’il s’agit de peu de renseignements ou si les droits
+de la personnalité de la personne concernée peuvent s’en trouver menacés. Lorsque
+beaucoup de renseignements sont demandés, le service sollicité peut exiger une
 motivation écrite. S’il y a péril en la demeure, la motivation écrite peut être fournie
 ultérieurement.
 5 La Police judiciaire fédérale peut fixer un ordre d’importance des informations et
@@ -251,7 +268,7 @@ b.
 
 les autorités mentionnées à l’art. 4, al. 1, let. b et c, dans le cadre d’enquêtes
 de police judiciaire, ainsi que pour l’accomplissement des tâches au sens de
-la LMSI10;
+la LMSI13;
 
 c.
 
@@ -269,13 +286,13 @@ Communication de données à d’autres destinataires
 motiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut
 communiquer des données personnelles à d’autres destinataires, à savoir:
 
-10
+13
 
 4
 
 a.
 
-les autres services de l’Office fédéral de la police;
+les autres services de fedpol;
 
 b.
 
@@ -286,6 +303,12 @@ c.
 les autorités d’autres Etats exerçant des fonctions de poursuite pénale et de
 police, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC
 sont remplies;
+
+RS 120
+
+Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police
+
+360.1
 
 d.
 
@@ -300,9 +323,6 @@ les autorités financières de la Confédération et des cantons;
 f.
 
 l’Administration fédérale des finances;
-RS 120
-
-Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police
 
 g.
 
@@ -311,8 +331,6 @@ la Commission fédérale des banques;
 h.
 
 la Commission fédérale des maisons de jeu;
-
-360.1
 
 i.
 
@@ -325,7 +343,7 @@ le Secrétariat d’Etat à l’économie;
 k.
 
 les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 4, let. c et d,
-LMSI11;
+LMSI14;
 
 l.
 
@@ -347,12 +365,11 @@ les autorités de surveillance de la Confédération et des cantons.
 ciaire fédérale peut en outre communiquer spontanément des données personnelles
 aux autorités suivantes:
 
-11
-12
+14
 
 a.
 
-les autres services de l’Office fédéral de la police;
+les autres services de fedpol;
 
 b.
 
@@ -381,6 +398,13 @@ f.
 la Commission fédérale des banques, pour l’assister dans son activité de surveillance découlant de la législation sur les banques, les bourses et les fonds
 de placement, s’il s’agit d’informations fiables qui sont nécessaires à une
 procédure ou susceptibles d’entraîner l’ouverture d’une procédure;
+RS 120
+
+5
+
+360.1
+
+Coordination et prestation de service de la police
 
 g.
 
@@ -391,19 +415,9 @@ h.
 
 l’autorité de contrôle en matière de lutte contre le blanchiment d’argent,
 pour l’assister dans son activité de surveillance découlant de la loi du
-10 octobre 1997 sur le blanchiment d’argent12, s’il s’agit d’informations fia-
-
-RS 120
-RS 955.0
-
-5
-
-360.1
-
-Coordination et prestation de service de la police
-
-bles qui sont nécessaires à une procédure ou susceptibles d’entraîner
+10 octobre 1997 sur le blanchiment d’argent15, s’il s’agit d’informations fiables qui sont nécessaires à une procédure ou susceptibles d’entraîner
 l’ouverture d’une procédure;
+
 i.
 
 les autorités fédérales chargées des contrôles de sécurité relatifs à des personnes et des mesures de protection au sens de l’art. 2, al. 4, let. c et d,
@@ -412,12 +426,12 @@ LMSI, pour leurs investigations, s’il s’agit d’informations fiables.
 3 Toutes les données personnelles sont communiquées sur requête aux autorités de
 
 surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la
-protection des données et à la transparence13, pour l’exercice de leurs fonctions de
+protection des données et à la transparence16, pour l’exercice de leurs fonctions de
 contrôle.
 4 Tous les dossiers dont la Police judiciaire fédérale n’a plus besoin en permanence
 
 sont proposés aux Archives fédérales en vue d’archivage, conformément à la loi
-fédérale du 26 juin 1998 sur l’archivage14.
+fédérale du 26 juin 1998 sur l’archivage17.
 Art. 7
 
 Restrictions de communication de données
@@ -442,7 +456,22 @@ lui ont été communiquées. Il doit être prévenu des restrictions d’emploi 
 que la Police judiciaire fédérale se réserve le droit d’exiger des informations sur
 l’utilisation qui aura été faite de ces données.
 
+15
+16
+17
+
+6
+
+RS 955.0
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+RS 152.1
+
+Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police
+
 Art. 8
+
+360.1
 
 Agents de liaison
 
@@ -456,22 +485,10 @@ la direction de la Police judiciaire fédérale.
 
 a.
 
-13
-14
-
-6
-
 défendre tous les intérêts des autorités de poursuite pénale suisses dans l’Etat
-d’accueil, dans les domaines de la criminalité organisée, dans d’autres affaiLa désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-RS 152.1
-
-Exécution de tâches de police judiciaire au sein de l'Office fédéral de la police
-
-360.1
-
-res importantes de police judiciaire susceptibles de donner lieu à une
+d’accueil, dans les domaines de la criminalité organisée, dans d’autres affaires importantes de police judiciaire susceptibles de donner lieu à une
 entraide judiciaire et, de manière subsidiaire, dans le domaine de la criminalité économique;
+
 b.
 
 assister les autorités de poursuite pénale de l’Etat d’accueil dans des affaires
@@ -523,6 +540,12 @@ a.
 
 des organisations que l’on peut raisonnablement soupçonner d’être des organisations criminelles au sens de l’art. 260ter CP;
 
+7
+
+360.1
+
+Coordination et prestation de service de la police
+
 b.
 
 des personnes que l’on peut raisonnablement soupçonner de préparer, de
@@ -538,12 +561,6 @@ d.
 des personnes que l’on peut raisonnablement soupçonner de préparer, de
 commettre ou de soutenir des infractions au sens de l’art. 340bis CP.
 
-7
-
-360.1
-
-Coordination et prestation de service de la police
-
 3 La Police judiciaire fédérale peut fournir régulièrement des informations sur des
 
 indices qui permettent de conclure à l’existence d’organisations au sens de
@@ -557,7 +574,7 @@ de stupéfiants
 
 de poursuite pénale, notamment les ministères publics, les juges d’instruction, les
 autorités d’entraide judiciaire et les organes de la police judiciaire des cantons, qui
-sont chargées de réprimer les infractions à la LStup15.
+sont chargées de réprimer les infractions à la LStup18.
 2 Ces autorités doivent signaler conformément à l’art. 10 LOC toutes les enquêtes
 
 ouvertes sur une infraction à la LStup, ainsi que les mesures techniques de surveillance en rapport avec ces enquêtes. Si l’infraction concerne exclusivement la
@@ -569,30 +586,21 @@ Art. 11
 Abrogation du droit en vigueur
 
 L’ordonnance du 19 novembre 1997 sur les Offices centraux de police criminelle
-près l’Office fédéral de la police16 est abrogée.
-Art. 12
+près l’Office fédéral de la police19 est abrogée.
+Art. 1220
 
 Entrée en vigueur
 
-1 La présente ordonnance entre en vigueur le 1er janvier 2002 et a effet jusqu’au
+La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-30 juin 2005.
-2 La durée de validité de la présente ordonnance est prorogée jusqu’au 30 juin
-
-2007.17
-3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
-
-2008.18
-
-15
-16
-17
 18
+19
+20
 
 8
 
 RS 812.121
 [RO 1998 34, 2000 766 art. 125 ch. 1]
-Introduit par le ch. I de l’O du 22 juin 2005 (RO 2005 2503).
-Introduit par le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juillet 2007
-(RO 2007 2549).
+Nouvelle teneur selon le ch. I 12 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
