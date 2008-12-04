@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20080101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1
 142.311
 
 (Asylverordnung 1, AsylV 1)
-vom 11. August 1999 (Stand am 1. Januar 2008)
+vom 11. August 1999 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (Gesetz),
@@ -45,7 +45,9 @@ e.4 Familie: Ehegatten und deren minderjährige Kinder. Den Ehegatten gleichgest
 eheähnlicher Gemeinschaft zusammenlebenden Personen.
 
 AS 1999 2302
+1
 SR 142.31
+2
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
 3
@@ -54,8 +56,6 @@ SR 210
 Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
 Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
 1. Jan. 2007 (AS 2006 4869).
-1
-2
 
 1
 
@@ -234,8 +234,8 @@ mungen der Allgemeinen Gebührenverordnung vom 8. September 200416.
 4
 
 Eingefügt durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom 24.
-Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
+KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom
+24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
 SR 142.311.23
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
@@ -302,7 +302,6 @@ ergänzenden Bericht, der ihre Beurteilung des Asylgesuchs enthält.
 Art. 11
 
 Asylgesuch und Einreisebewilligung an der Grenze
-
 (Art. 21 AsylG)17
 
 1 Unter dem Land, aus dem die asylsuchende Person direkt in die Schweiz gelangt,
@@ -473,7 +472,6 @@ Art. 2030
 Art. 21
 
 Verteilung auf die Kantone
-
 (Art. 22 Abs. 6, 23 Abs. 2 und 27 AsylG)31
 
 1 In Empfangsstellen oder in schweizerischen Flughäfen registrierte Asylsuchende
@@ -595,8 +593,8 @@ müssen sich dort innerhalb von 24 Stunden melden.
 34
 35
 
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 64). Siehe dazu die SchlB am
-Ende des Textes.
+Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 64). Siehe dazu
+die SchlB am Ende des Textes.
 Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1653).
 Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -699,7 +697,8 @@ BFM beim Kanton eine Stellungnahme einholen.37
 3 Alle Personen, die vom Kanton mit der Vorbereitung von Asylentscheiden betraut
 
 werden, unterliegen der gleichen Sorgfalts- und Verschwiegenheitspflicht wie das
-Bundespersonal. In fachlicher Hinsicht sind sie an die Anordnungen des BFM gebunden.
+Bundespersonal. In fachlicher Hinsicht sind sie an die Anordnungen des BFM
+gebunden.
 Art. 2838
 
 Stellungnahme des Hochkommissariates der Vereinten Nationen
@@ -721,8 +720,7 @@ eines Wegweisungsvollzugshindernisses gelten:
 
 a.
 
-Massnahmen des BFM zur Feststellung der Identität der asylsuchenden
-Person, namentlich linguistische Analysen, Länderwissenstests, Knochenaltersanalysen, Echtheitsprüfungen von Dokumenten oder daktyloskopische
+Massnahmen des BFM zur Feststellung der Identität der asylsuchenden Person, namentlich linguistische Analysen, Länderwissenstests, Knochenaltersanalysen, Echtheitsprüfungen von Dokumenten oder daktyloskopische
 Abklärungen;
 
 b.
@@ -833,7 +831,8 @@ gung betroffen sind, die Ausreisefrist unbenutzt verstreichen, so kann die Wegwe
 trollierte Ausreise, das Feststellen des Untertauchens oder die Regelung des Anwesenheitsverhältnisses innerhalb von 14 Tagen.
 Art. 35
 
-Ausschreibung im automatisierten Fahndungssystem RIPOL
+Ausschreibung im automatisierten Polizeifahndungssystem
+(RIPOL)47
 (Art. 47)
 
 Die Kantone richten ihre Gesuche um polizeiliche Ausschreibung direkt an das
@@ -845,6 +844,8 @@ Bundesamt für Polizeiwesen.
 45
 46
 
+47
+
 Aufgehoben durch Ziff . I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
 Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
@@ -854,6 +855,8 @@ Aufgehoben durch Ziff . I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 Eingefügt durch Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
 Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
 1. Jan. 2007 (AS 2006 4869).
+Fassung gemäss Ziff. I 5 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 
 13
 
@@ -877,7 +880,7 @@ gelten.
 Jahren insgesamt nicht länger als sechs Monate im Ausland weilten. Bei längerer
 Abwesenheit gilt der Aufenthalt nur dann als ununterbrochen, wenn zwingende
 Gründe für die Abwesenheit vorliegen.
-Art. 3747
+Art. 3748
 
 Einbezug in die Flüchtlingseigenschaft
 (Art. 17 Abs. 2 und Art. 51)
@@ -894,14 +897,14 @@ Familienasyl
 Andere nahe Angehörige sind insbesondere dann zu berücksichtigen, wenn sie
 behindert sind oder aus einem anderen Grund auf die Hilfe einer Person, die in der
 Schweiz lebt, angewiesen sind.
-Art. 3948
-Art. 4049
-
-47
+Art. 3949
+Art. 4050
 
 48
 
 49
+
+50
 
 14
 
@@ -928,7 +931,7 @@ Regelung der Anwesenheit
 Kanton geregelt, dem sie als asylsuchende Person nach ihrer Einreise zugewiesen
 wurde. Wurde sie während des Asylverfahrens vom BFM nach Artikel 22 Absatz 2
 einem anderen Kanton zugewiesen, so ist dieser Kanton zuständig.
-2 ...50
+2 …51
 
 Art. 42
 
@@ -936,8 +939,8 @@ Zulassung zu den eidgenössischen Medizinalprüfungen
 (Art. 62)
 
 Für die Zulassung von Flüchtlingen zu den eidgenössischen Medizinalprüfungen
-gelten die Allgemeine Medizinalprüfungsverordnung vom 19. November 198051
-sowie die Verordnung vom 21. Februar 197952 über die Zulassung von Flüchtlingen
+gelten die Allgemeine Medizinalprüfungsverordnung vom 19. November 198052
+sowie die Verordnung vom 21. Februar 197953 über die Zulassung von Flüchtlingen
 zu den eidgenössischen Medizinalprüfungen.
 
 3. Abschnitt: Beendigung des Asyls
@@ -957,9 +960,9 @@ Neu eingereiste Personen, denen nach Artikel 68 Absatz 1 oder Artikel 69 Absatz 
 des Gesetzes vorübergehender Schutz gewährt wurde, werden gemäss Verteilschlüssel nach Artikel 21 Absatz 1 auf die Kantone verteilt. Die Verteilung erfolgt getrennt
 von jener der Asylsuchenden. Die Verteilung und ein allfälliger Kantonswechsel
 richten sich sinngemäss nach Artikel 22.
-50
 51
 52
+53
 
 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
@@ -997,8 +1000,8 @@ Aufenthaltsbewilligung
 
 1 Schutzbedürftige mit einer Aufenthaltsbewilligung nach Artikel 33 des Bundes-
 
-gesetzes vom 16. Dezember 200553 über die Ausländerinnen und Ausländer erhalten
-einen auf höchstens ein Jahr befristeten Ausweis B. Der Aufenthaltskanton verlängert ihn unter Vorbehalt von Absatz 2 in der Regel um jeweils höchstens ein Jahr.54
+gesetzes vom 16. Dezember 200554 über die Ausländerinnen und Ausländer erhalten
+einen auf höchstens ein Jahr befristeten Ausweis B. Der Aufenthaltskanton verlängert ihn unter Vorbehalt von Absatz 2 in der Regel um jeweils höchstens ein Jahr.55
 2 Die Aufenthaltsbewilligung ist nur so lange gültig, wie der vorübergehende Schutz
 
 besteht. Sie erlischt in dem Zeitpunkt, den der Bundesrat für die Aufhebung des
@@ -1023,8 +1026,8 @@ des vorübergehenden Schutzes
 
 Die Gewährung des rechtlichen Gehörs erfolgt in der Regel schriftlich.
 
-53
 54
+55
 
 16
 
@@ -1067,7 +1070,7 @@ Wurde die ausländische Person bereits vor der Gewährung des vorübergehenden
 Schutzes nach den Artikeln 29 und 30 des Gesetzes angehört, so wird ihr an Stelle
 einer weiteren Anhörung das rechtliche Gehör gewährt. Die Gewährung des rechtlichen Gehörs erfolgt in der Regel schriftlich.
 
-5. Kapitel:55 Beschwerdefrist
+5. Kapitel:56 Beschwerdefrist
 Art. 53
 
 Berechnung der Beschwerdefrist
@@ -1081,10 +1084,10 @@ Art. 53a
 Beginn der Beschwerdefrist bei Verfügungen an unbegleitete
 minderjährige Asylsuchende
 
-Verfügt die unbegleitete minderjährige asylsuchende Person nicht über einen Vormund, eine Beistandschaft oder Rechtsvertretung, so ist die erstinstanzliche Verfügung der minderjährigen Person sowie der Vertrauensperson zu eröffnen. Die Beschwerdefrist beginnt an dem auf die spätere Eröffnung dieser Verfügung folgenden
-Tag zu laufen.
+Verfügt die unbegleitete minderjährige asylsuchende Person nicht über einen Vormund, eine Beistandschaft oder Rechtsvertretung, so ist die erstinstanzliche Verfügung der minderjährigen Person sowie der Vertrauensperson zu eröffnen. Die
+Beschwerdefrist beginnt an dem auf die spätere Eröffnung dieser Verfügung folgenden Tag zu laufen.
 
-55
+56
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
@@ -1100,7 +1103,7 @@ Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 1 vom 22. Mai 199156 wird aufgehoben.
+Die Asylverordnung 1 vom 22. Mai 199157 wird aufgehoben.
 Art. 55
 
 Übergangsbestimmung
@@ -1114,13 +1117,13 @@ Inkrafttreten
 1 Diese Verordnung tritt mit Ausnahme von Artikel 21 am 1. Oktober 1999 in Kraft.
 2 Artikel 21 tritt am 1. Januar 2000 in Kraft.
 
-Schlussbestimmung zur Änderung vom 13. Dezember 199957
+Schlussbestimmung zur Änderung vom 13. Dezember 199958
 Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt
 8,6 Prozent der in Empfangsstellen oder in schweizerischen Flughäfen registrierten
 Asylsuchenden zugeteilt.
 
-56
 57
+58
 
 18
 
