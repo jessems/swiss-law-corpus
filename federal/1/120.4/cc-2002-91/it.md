@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordinanza del 19 dicembre 2001 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20070101-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 19 dicembre 2001 (Stato 5 dicembre 2006)
+del 19 dicembre 2001 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19, 21 e 30 della legge federale del 21 marzo 19971 sulle misure per
@@ -108,8 +108,7 @@ funzione nel caso di attribuzioni di posti senza candidatura, l’autorità comp
 sensi dell’articolo 2 dell’ordinanza del 3 luglio 20014 sul personale federale (OPers)
 per costituire o modificare il pertinente rapporto di lavoro rende attenta la persona
 interessata al fatto che, in caso di risposta affermativa per quanto concerne il posto,
-essa è soggetta al controllo di sicurezza ed eventualmente, conformemente
-all’articolo 2, a controlli di sicurezza periodici.
+essa è soggetta al controllo di sicurezza ed eventualmente, conformemente all’articolo 2, a controlli di sicurezza periodici.
 Art. 55
 
 Militari e persone assegnate all’esercito
@@ -348,7 +347,7 @@ maggiori di comando, corpi di truppa, centri di competenza, settori «Istruzione
 e degli stati maggiori del Consiglio federale per il tramite dello SMCOEs.
 c.
 
-...8
+…8
 
 d.
 
@@ -438,20 +437,13 @@ a.
 
 al casellario giudiziale informatizzato (VOSTRA)9;
 
-b.
-
-al sistema informatizzato di ricerca (RIPOL)10;
-
+b.10 al sistema di ricerca informatizzato di polizia (RIPOL)11;
 c.
 
 al sistema per il trattamento dei dati relativi alla protezione dello Stato
-(ISIS)11;
+(ISIS)12;
 
-d.
-
-al sistema informatizzato di gestione e indice informatizzato delle persone e
-dei fascicoli (IPAS)12.
-
+d.13 al sistema d’informazione IPAS14.
 2 Per rilevare ulteriori dati ai quali non ha il diritto di accedere direttamente, il servizio specializzato può farne richiesta per il tramite degli organi di sicurezza della
 Confederazione oppure alle pertinenti autorità cantonali.
 
@@ -464,19 +456,25 @@ Sistema elettronico di gestione e consultazione dei dati
 all’articolo 17, il servizio specializzato impiega un sistema informatizzato per i controlli di sicurezza relativi alle persone (SIBAD).
 2 Sempreché ciò sia previsto da un norma cantonale, il servizio specializzato può
 eseguire anche la consultazione automatizzata dei pertinenti registri e delle pertinenti banche dati cantonali.
-3 Il servizio specializzato può autorizzare autorità richiedenti in Svizzera e rappre-
 
-sentanze svizzere all’estero ad accedere a SIBAD per consultare i dati di base delle
-persone controllate, per registrare e inizializzare elettronicamente dati destinati al
-controllo di sicurezza nonché per ricevere le decisioni del servizio specializzato. Le
 9
 10
+
 11
 12
+13
+
+14
 
 Cfr. RS 331
-Cfr. RS 172.213.61
+Nuovo testo giusta il n. I 3 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+Cfr. RS 361.0
 Cfr. RS 120.3
+Nuovo testo giusta il n. I 3 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
 Cfr. RS 361.2
 
 7
@@ -485,6 +483,11 @@ Cfr. RS 361.2
 
 Sicurezza della Confederazione
 
+3 Il servizio specializzato può autorizzare autorità richiedenti in Svizzera e rappre-
+
+sentanze svizzere all’estero ad accedere a SIBAD per consultare i dati di base delle
+persone controllate, per registrare e inizializzare elettronicamente dati destinati al
+controllo di sicurezza nonché per ricevere le decisioni del servizio specializzato. Le
 autorità richiedenti hanno accesso unicamente ai dati di base delle persone controllate del proprio settore. La consultazione di valutazioni negative o di valutazioni
 vincolate è riservata esclusivamente al servizio specializzato.
 4 Il servizio specializzato può trasmettere le sue decisioni alle autorità di cui al
@@ -536,18 +539,17 @@ Diritto di essere sentiti
 sione sui rischi vincolata, il servizio specializzato accorda alla persona interessata il
 diritto d’essere sentita offrendole l’opportunità di pronunciarsi per scritto sull’esito
 degli accertamenti.
-2 La persona interessata può visionare in ogni momento il fascicolo relativo al con-
-
-trollo presso il servizio specializzato; sono fatti salvi l’articolo 9 della legge federale
-
 8
 
 Controlli di sicurezza relativi alle persone
 
 120.4
 
-del 19 giugno 199213 sulla protezione dei dati (LPD) nonché gli articoli 27 e 28 della
-legge federale del 20 dicembre 196814 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla
+2 La persona interessata può visionare in ogni momento il fascicolo relativo al con-
+
+trollo presso il servizio specializzato; sono fatti salvi l’articolo 9 della legge federale
+del 19 giugno 199215 sulla protezione dei dati (LPD) nonché gli articoli 27 e 28 della
+legge federale del 20 dicembre 196816 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla
 persona interessata.
 3 La persona interessata può chiedere al servizio specializzato di procedere:
 
@@ -599,20 +601,17 @@ e, all’occorrenza, a terzi legittimati a ricorrere.
 3 Il servizio specializzato notifica le decisioni relative a terzi di cui al capoverso 1
 
 lettere b-d anche al datore di lavoro o a eventuali altri legittimati a ricorrere.
-Art. 2215
+Art. 2217
 Art. 23
 
 Istanze decisionali
 
 Sono competenti per l’assunzione o per l’attribuzione della funzione o dei nuovi
 compiti le autorità seguenti (istanze decisionali):
-a.
-
-13
-14
 15
+16
+17
 
-per gli impiegati dell’Amministrazione federale: l’autorità incaricata dell’assunzione o dell’attribuzione dei compiti;
 RS 235.1
 RS 172.021
 Abrogato dal n. II 1 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
@@ -625,13 +624,17 @@ effetto dal 1° gen. 2007 (RU 2006 4705).
 
 Sicurezza della Confederazione
 
+a.
+
+per gli impiegati dell’Amministrazione federale: l’autorità incaricata dell’assunzione o dell’attribuzione dei compiti;
+
 b.
 
 per i militari nei confronti dei quali il servizio specializzato ha emesso una
 decisione sui rischi positiva: l’organo incaricato dell’amministrazione o del
 controllo di corpo;
 
-c.16 per i militari nei confronti dei quali il servizio specializzato ha emesso una
+c.18 per i militari nei confronti dei quali il servizio specializzato ha emesso una
 decisione sui rischi negativa, una decisione sui rischi vincolata o una decisione d’accertamento:
 1. per i membri degli stati maggiori del Consiglio federale e del quartiere
 generale dell’esercito: il capo dell’esercito,
@@ -679,7 +682,7 @@ decisionale e, nel caso di terzi, anche l’impresa o l’organizzazione
 possono, con il consenso scritto della persona interessata, consultarne il fascicolo.
 Possono avere un colloquio con lei per chiarire le questioni in sospeso e farsi assistere dal servizio specializzato.
 
-16
+18
 
 10
 
@@ -733,9 +736,19 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 gennaio 199917 sui controlli di sicurezza relativi alle persone è
+L’ordinanza del 20 gennaio 199919 sui controlli di sicurezza relativi alle persone è
 abrogata.
+
+19
+
+[RU 1999 655]
+
+11
+
+120.4
 Art. 29
+
+Sicurezza della Confederazione
 
 Disposizioni transitorie
 
@@ -743,16 +756,6 @@ Disposizioni transitorie
 
 stato effettuato un nuovo controllo di sicurezza conformemente alle procedure della
 presente ordinanza.
-17
-
-[RU 1999 655]
-
-11
-
-120.4
-
-Sicurezza della Confederazione
-
 2 Le persone che, in seno all’Amministrazione federale o all’esercito, esercitano una
 
 funzione che secondo il diritto anteriore non era soggetta al controllo di sicurezza,
@@ -776,11 +779,11 @@ La presente ordinanza entra in vigore il 1º gennaio 2002.
 
 Controlli di sicurezza relativi alle persone
 
-Allegato 118
+Allegato 120
 (art. 2 cpv. 1)
 
 Funzioni dell’Amministrazione federale per le quali è necessario
-il controllo di sicurezza relativo alle persone19
+il controllo di sicurezza relativo alle persone21
 (Stato: aprile 2005)
 
 1. Funzioni generali integrate nei Dipartimenti
@@ -801,8 +804,8 @@ Membri di stati maggiori per le situazioni straordinarie
 Direttori degli aggruppamenti e degli Uffici nonché loro supplenti, con le eccezioni
 seguenti:
 
-18
-19
+20
+21
 
 –
 
@@ -841,9 +844,9 @@ periodicità con la quale dette funzioni sono sottoposte al controllo.
 
 120.4
 
-20
-21
 22
+23
+24
 
 14
 
@@ -865,7 +868,7 @@ gli istituti e le aziende indipendenti seguenti:
 
 –
 
-Ufficio federale di metrologia20
+Ufficio federale di metrologia22
 
 –
 
@@ -905,7 +908,7 @@ Ufficio federale dei trasporti
 
 –
 
-...21
+…23
 
 –
 
@@ -917,7 +920,7 @@ Ufficio federale delle comunicazioni
 
 –
 
-Ufficio federale dell’ambiente22
+Ufficio federale dell’ambiente24
 
 –
 
@@ -2025,7 +2028,7 @@ informazioni classificate o a zone militari vietate.
 
 Sicurezza della Confederazione
 
-Allegato 223
+Allegato 225
 (art. 2 cpv. 2)
 
 Funzioni dell’esercito per le quali è necessario il controllo
@@ -2081,7 +2084,7 @@ Gr art fort
 
 Tutte
 
-23
+25
 
 30
 
