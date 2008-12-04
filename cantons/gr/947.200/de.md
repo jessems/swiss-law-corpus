@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "947.200"
 title: "Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen"
 lang: "de"
-version: "2004-09-09"
-source: "https://www.lexfind.ch/tolv/39404/de"
+version: "2008-12-05"
+source: "https://www.lexfind.ch/tolv/39409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7717"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Nicht schwieriges Gelände
 Als nicht schwieriges Gelände gemäss Artikel 4 des Gesetzes 3 gelten insbesondere
 a)
 
-im Sommer rot-weiss-rot markierte Wanderwege oder vergleichbares Gelände abseits dieser Wege;
+4 im Sommer weiss-rot-weiss markierte Wanderwege oder vergleichbares Gelände abseits dieser Wege;
 
 b)
 
@@ -93,10 +93,10 @@ diese Tätigkeit gleichwertige Ausbildung;
 
 c)
 
-Wintergebirgstouren und Abfahrten mit Schneesportgeräten abseits markierter Pisten (ausgenommen freigegebene
-Routen gemäss litera f) erfordern eine Bergführerausbildung oder eine für diese Tätigkeit gleichwertige
-Ausbildung;
+5 Wintergebirgstouren und Abfahrten mit Schneesportgeräten abseits markierter Pisten (ausgenommen
 
+freigegebene Routen gemäss litera f und pisten- und loipennahes Gebiet gemäss litera g) erfordern eine
+Bergführerausbildung oder eine für diese Tätigkeit gleichwertige Ausbildung;
 d)
 
 Felsklettern, Begehen von Klettersteigen, Eisfall- und Steileisklettern sowie das Klettern in Klettergärten
@@ -117,8 +117,29 @@ Lawinenausbildung oder eine für diese Tätigkeit gleichwertige Ausbildung;
 
 g)
 
-Unterrichten und Begleiten mit Schneesportgeräten im gesicherten Pisten- und Loipengebiet erfordern eine
-Bergführer-, Schneesportlehrer- oder eine für diese Tätigkeit gleichwertige Ausbildung.
+6 Unterrichten und Begleiten mit Schneesportgeräten im gesicherten Pisten- und Loipengebiet oder im pisten- und
+
+loipennahen Gebiet erfordern eine Bergführerausbildung, Schneesportlehrerausbildung oder eine für diese
+Tätigkeit gleichwertige Ausbildung. Für Schneesportlehrer und Personen mit einer für diese Tätigkeit
+gleichwertigen Ausbildung ist Unterrichten und Begleiten im pisten- und loipennahen Gebiet nur unter folgenden
+Voraussetzungen erlaubt:
+
+–
+
+Die Entfernung zur Piste beziehungsweise Loipe beträgt maximal 60 Meter;
+
+–
+
+Die Lawinengefahr gemäss Lawinenbulletin ist gering (Stufe 1) oder mässig (Stufe 2);
+
+–
+
+Das Gelände ist von gleicher Neigung und Topographie wie das Pisten- oder Loipengebiet, oder es liegt
+zwischen zwei Pisten;
+
+–
+
+Das Gelände ist vom Pisten- oder Loipengebiet her einsehbar und nicht abgesperrt.
 
 2 Das Departement legt den Tätigkeitsbereich fest für Personen:
 
@@ -127,9 +148,11 @@ a)
 mit einem anerkannten Teilabschluss;
 
 b)
-Art.
 
 ohne anerkannte Ausbildung.
+
+Art.
+
 4
 
 Fähigkeitsausweis
@@ -159,7 +182,7 @@ Art.
 
 Bewilligung
 
-1 In der Regel wird die Bewilligung gemäss Artikel 6 des Gesetzes 4 erst erteilt, wenn folgende Voraussetzungen erfüllt
+1 In der Regel wird die Bewilligung gemäss Artikel 6 des Gesetzes 7 erst erteilt, wenn folgende Voraussetzungen erfüllt
 
 sind:
 a)
@@ -201,7 +224,7 @@ Art.
 
 Beiträge
 
-1 Das Departement legt die Beiträge gemäss Artikel 9 des Gesetzes 5 im Rahmen der bewilligten Kredite wie folgt fest:
+1 Das Departement legt die Beiträge gemäss Artikel 9 des Gesetzes 8 im Rahmen der bewilligten Kredite wie folgt fest:
 
 a)
 
@@ -212,8 +235,8 @@ Dauer der Kurse;
 b)
 
 für Projekte, die der Förderung von Qualität und Innovation im Berg- und Schneesportwesen dienen, können im
-Einzelfall Beiträge ausgerichtet werden.
 
+Einzelfall Beiträge ausgerichtet werden.
 2 Wird eine Beitragsleistung innerhalb der vom Departement festgelegten Frist nicht ordnungsgemäss beantragt, verfällt
 
 der Anspruch auf den entsprechenden Beitrag.
@@ -257,7 +280,7 @@ des Departements, welche den Vorsitz übernimmt;
 
 b)
 
-der Skilehrerausbildung;
+9 der Schneesportlehrerausbildung;
 
 c)
 
@@ -299,8 +322,8 @@ Art.
 
 In-Kraft-Treten
 
-Diese Ausführungsbestimmungen treten mit der Publikation in Kraft 6 und ersetzen die Ausführungsbestimmungen vom
-27. November 2000 7 .
+Diese Ausführungsbestimmungen treten mit der Publikation in Kraft 10 und ersetzen die Ausführungsbestimmungen vom
+27. November 2000 11 .
 Endnoten
 1
 
@@ -316,16 +339,32 @@ BR 947.100
 
 4
 
-BR 947.100
+Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
 
 5
 
-BR 947.100
+Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
 
 6
 
-Publikation im KA vom 9. September 2004
+Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
 
 7
+
+BR 947.100
+
+8
+
+BR 947.100
+
+9
+
+Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
+
+10
+
+Publikation im KA vom 9. September 2004
+
+11
 
 AGS 2000, 4885
