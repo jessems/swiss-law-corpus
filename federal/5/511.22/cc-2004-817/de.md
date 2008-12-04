@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/817"
 title: "Verordnung vom 10. Dezember 2004 über das militärische Kontrollwesen (VmK)"
 short: "VmK"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20080101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/817/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-817-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 511.22
 
 (VmK)
-vom 10. Dezember 2004 (Stand am 1. Januar 2008)
+vom 10. Dezember 2004 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 5, 27 Absatz 2, 146 Absatz 4, 147 Absatz 4, 148h
@@ -350,16 +350,33 @@ enthalt von Meldepflichtigen, deren aktueller Wohnsitz und Wohnadresse unbekannt
 sind.
 2 Kann der Aufenthaltsort nicht innert zweier Monate ermittelt werden, werden die
 
-Meldepflichtigen im automatisierten Fahndungsregister zur Aufenthaltsnachforschung ausgeschrieben.
+Meldepflichtigen im automatisierten Polizeifahndungssystem (RIPOL) zur Aufenthaltsnachforschung ausgeschrieben.8
 3 Besteht
 
 der dringende Verdacht, dass der Nichtantritt eines Auslandurlaubes
 rechtswidrig nicht gemeldet wurde, so darf die Frist von zwei Monaten für die
-Ausschreibung im automatisierten Fahndungsregister unterschritten werden.
+Ausschreibung im RIPOL unterschritten werden.9
 
 4 Die Ausschreibung wird erst widerrufen, wenn die Meldepflichtigen wieder ord-
 
 nungsgemäss militärisch angemeldet sind.
+
+8
+
+9
+
+Fassung gemäss Ziff. I 15 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
+Fassung gemäss Ziff. I 15 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
+
+5
+
+511.22
+
+Wehrpflicht
 
 5. Kapitel: Auslandurlaub
 Art. 16
@@ -368,13 +385,6 @@ Bewilligungspflicht
 
 Meldepflichtige, die sich für länger als zwölf Monate ununterbrochen ins Ausland
 begeben wollen und sich auch zivilrechtlich bei der Gemeinde ins Ausland abmelden, müssen sich einen Auslandurlaub bewilligen lassen. Von der Bewilligungspflicht ausgenommen ist ins Ausland abkommandiertes militärisches Personal.
-
-5
-
-511.22
-
-Wehrpflicht
-
 Art. 17
 
 Gesuch
@@ -410,9 +420,7 @@ noch nicht verbüsst haben;
 
 b.
 
-die als Grenzgänger den gewöhnlichen Aufenthalt im Ausland und den
-Arbeitsort in der Schweiz haben; sie melden sich bei der für den Arbeitsort
-zuständigen kantonalen Militärbehörde an.
+die als Grenzgänger den gewöhnlichen Aufenthalt im Ausland und den Arbeitsort in der Schweiz haben; sie melden sich bei der für den Arbeitsort zuständigen kantonalen Militärbehörde an.
 
 Art. 19
 
@@ -427,6 +435,12 @@ Wirkung
 1 Die Bewilligung für einen Auslandurlaub ist rechtswirksam vom Datum der Aus-
 
 reise aus der Schweiz an für die Zeit des Aufenthaltes im Ausland.
+6
+
+Militärisches Kontrollwesen
+
+511.22
+
 2 Erfolgt
 
 die Ausreise und die zivilrechtliche Abmeldung nicht innerhalb eines
@@ -438,11 +452,6 @@ Meldepflicht bei Aufenthalt in der Schweiz
 Wer sich rechtmässig mehr als zwölf Monate im Ausland aufhielt und für weniger
 als drei Monate in der Schweiz aufhalten will, muss diesen Aufenthalt nicht beim
 Kreiskommandanten melden.
-6
-
-Militärisches Kontrollwesen
-
-511.22
 
 6. Kapitel: Datenbearbeitung
 1. Abschnitt: Grundsätze
@@ -491,6 +500,13 @@ ten Daten neu beförderter Offiziere und Unteroffiziere bekannt gegeben werden; 
 Kommandanten von Truppenkörpern und höheren Stabsoffizieren zusätzlich die in
 den Ziffern 31 und 35 genannten Daten. Das VBS bezeichnet die zur Bekanntgabe
 befugten Stellen.
+
+7
+
+511.22
+
+Wehrpflicht
+
 4 Wer mit der Bekanntgabe seiner Daten nicht einverstanden ist, kann jederzeit
 
 schriftlich beim Führungsstab der Armee eine Sperrung verlangen. Kommandanten
@@ -507,12 +523,6 @@ Militärdienstpflicht oder aus dem Rotkreuzdienst geführt.
 2 Daten aus der Schiesspflicht ausser Dienst werden von der Eintragung an während
 
 fünf Jahren geführt.
-7
-
-511.22
-
-Wehrpflicht
-
 3 Daten über die Entlassung aus dem Schweizer Bürgerrecht und über den Tod
 
 werden bis zu dem Jahr geführt, in dem die Betroffenen ohne das entsprechende
@@ -537,13 +547,25 @@ bei bedingt oder teilbedingt vollziehbaren Strafen bis zum Ablauf der Probezeit;
 
 b.
 
-bei Widerruf des bedingten oder teilbedingten Strafvollzugs und in allen
-anderen Fällen bis zum Ablauf der Fristen nach Artikel 369 des Strafgesetzbuches (StGB)8.9
+bei Widerruf des bedingten oder teilbedingten Strafvollzugs und in allen anderen Fällen bis zum Ablauf der Fristen nach Artikel 369 des Strafgesetzbuches (StGB)10.11
 
 2 Die Daten über Disziplinarstrafen nach Militärstrafrecht oder nach dieser Verord-
 
 nung, die von einer Militärbehörde oder einer zivilen Behörde mit militärischen
 Aufgaben ausgesprochen werden, werden im PISA während fünf Jahren ab Rechtskraft der Strafverfügung geführt.
+
+10
+11
+
+8
+
+SR 311.0
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+
+Militärisches Kontrollwesen
+
+511.22
 
 2. Abschnitt: Meldepflichtige Behörden
 Art. 27
@@ -560,12 +582,6 @@ Einwohnerkontrollen
 1 Die Einwohnerkontrollen melden dem zuständigen Kreiskommandanten bezüglich
 
 Stellungspflichtigen oder Meldepflichtigen nach Artikel 12:
-
-8
-9
-
-8
-
 a.
 
 am Ende eines Jahres die männlichen Schweizer Bürger, die während des
@@ -578,15 +594,8 @@ die Hinterlegung oder die Herauslösung der Ausweisschriften;
 c.
 
 die Änderung der Wohnadresse innerhalb der Gemeinde;
-SR 311.0
-Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-
-Militärisches Kontrollwesen
 
 d.
-
-511.22
 
 die Aufnahme von Männern im wehrpflichtigen Alter in das Schweizer Bürgerrecht;
 
@@ -614,8 +623,7 @@ Art. 29
 
 Schweizerische Vertretungen
 
-Die Schweizerischen Vertretungen im Ausland melden dem Führungsstab der
-Armee:
+Die Schweizerischen Vertretungen im Ausland melden dem Führungsstab der Armee:
 a.
 
 die Stellungspflichtigen im Ausland;
@@ -635,7 +643,13 @@ unverzüglich Unteroffiziere, Offiziere und Fachoffiziere, die leichtsinnig oder
 
 hängige Betreibungs- und Konkursverfahren, die gegen Militärdienstpflichtige
 eröffnet wurden.
+
+9
+
+511.22
 Art. 31
+
+Wehrpflicht
 
 Behörden mit strafrechtlichen Aufgaben
 
@@ -667,20 +681,13 @@ e.
 
 von der Militärjustiz verhängte Disziplinarstrafen.
 
-9
-
-511.22
-
-Wehrpflicht
-
 3 Das Bundesamt für Justiz meldet dem Führungsstab der Armee über männliche
 
 Schweizer Bürger vom 18.–50. Altersjahr und über weibliche Militärdienstpflichtige
 unverzüglich:
-a.10 die rechtskräftigen Verurteilungen zu Freiheitsstrafen, Geldstrafen und
-gemeinnütziger Arbeit wegen eines Verbrechens oder Vergehens sowie die
+a.12 die rechtskräftigen Verurteilungen zu Freiheitsstrafen, Geldstrafen und gemeinnütziger Arbeit wegen eines Verbrechens oder Vergehens sowie die
 freiheitsentziehenden Massnahmen;
-b.11 den Widerruf eines bedingten oder teilbedingten Strafvollzuges;
+b.13 den Widerruf eines bedingten oder teilbedingten Strafvollzuges;
 c.
 
 die Aufhebung einer freiheitsentziehenden Massnahme, deren Ersatz durch
@@ -704,11 +711,23 @@ Benützern mittels Abrufverfahren zur Verfügung gestellt.
 2 Inhaber der Datensammlung PISA ist der Führungsstab der Armee.
 3 Der Führungsstab der Armee erlässt ein Bearbeitungsreglement.
 4 Der Bund trägt die Kosten:
+12
+13
+
+10
+
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+
+Militärisches Kontrollwesen
+
+511.22
 
 a.
 
-für den Betrieb und die Wartung des Informationssystems PISA und der
-beteiligten Organe des Bundes;
+für den Betrieb und die Wartung des Informationssystems PISA und der beteiligten Organe des Bundes;
 
 b.
 
@@ -729,20 +748,6 @@ nalien, die militärische Ausbildung und die geleisteten Dienste der Militärdie
 Kommandanten der Lehrverbände für die von Ihnen betriebenen Simulatoren und
 technischen Ausbildungssystemen mit einem Abrufverfahren zur Verfügung gestellt
 werden.
-10
-11
-
-10
-
-Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-
-Militärisches Kontrollwesen
-
-511.22
-
 2 Die Datenschutzberater für das PISA haben für diese Systeme dieselben Kontroll-
 
 rechte wie für PISA.
@@ -781,6 +786,13 @@ Zentrale Datenbank für die Armeeführung
 
 sonalbestandes der Armee die Zentrale Datenbank für die Armeeführung (ZDA); er
 ist Inhaber der Datensammlung ZDA.
+
+11
+
+511.22
+
+Wehrpflicht
+
 2 In der ZDA werden die folgenden anonymen Grunddaten geführt und bearbeitet:
 
 a.
@@ -802,18 +814,12 @@ Verbindungen zwischen den Truppengattungs-, Dienstzweig-, Formationstypen- und E
 
 d.
 
-weitere Daten über Verwaltungs- und Kommandostellen, Einrichtungen
-sowie Material.
+weitere Daten über Verwaltungs- und Kommandostellen, Einrichtungen sowie Material.
 
 3 Die anonymen Grunddaten der ZDA bilden die Grundlage für die Kontrollführung
 
 im PISA.
-11
-
-511.22
 Art. 36
-
-Wehrpflicht
 
 Zuständigkeiten
 
@@ -829,7 +835,7 @@ Art. 37
 
 Verhältnis zum Militärstrafgesetz und zum Strafgesetzbuch
 
-Erfüllt eine strafbare Handlung gegen diese Verordnung oder ihre Ausführungsbestimmungen zugleich einen Straftatbestand nach dem MStG oder dem StGB12, so
+Erfüllt eine strafbare Handlung gegen diese Verordnung oder ihre Ausführungsbestimmungen zugleich einen Straftatbestand nach dem MStG oder dem StGB14, so
 wird der Fehlbare ausschliesslich nach diesen Gesetzen bestraft.
 Art. 38
 
@@ -842,6 +848,17 @@ schen Kontrollwesen missachten, sind wegen Nichtbefolgung von Dienstvorschriften
 
 führung dieser Verordnung oder ihrer Ausführungsbestimmungen unter Hinweis auf
 die Strafdrohung dieses Artikels ergangenen ist, unentschuldigt nicht Folge leistet
+
+14
+
+12
+
+SR 311.0
+
+Militärisches Kontrollwesen
+
+511.22
+
 oder sich gegenüber diesen Stellen ungebührlich benimmt, wird mit einer Disziplinarbusse oder mit Arrest bis zu zehn Tagen bestraft.
 Art. 39
 
@@ -858,31 +875,16 @@ b.
 den Verwaltungseinheiten des VBS, die mit dem Vollzug dieser Verordnung
 und ihrer Ausführungsbestimmungen betraut sind;
 
-c.13 der Geschäftsstelle Rotkreuzdienst für Angehörige des Rotkreuzdienstes;
+c.15 der Geschäftsstelle Rotkreuzdienst für Angehörige des Rotkreuzdienstes;
 d.
-
-12
-13
-
-12
-
-der Feldpostdirektion für Angehörige der Feldpost.
-
-SR 311.0
-Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-
-Militärisches Kontrollwesen
-
 Art. 40
 
-511.22
-
+der Feldpostdirektion für Angehörige der Feldpost.
 Gebühren und Kosten
 
 Strafverfügungen, Verfügungen über die Umwandlung von Disziplinarbussen in
 Arrest und Beschwerdeentscheide sind gebühren- und kostenfrei. Vorbehalten
-bleiben die Bestimmungen des Militärstrafprozesses vom 23. März 197914 bei der
+bleiben die Bestimmungen des Militärstrafprozesses vom 23. März 197916 bei der
 Disziplinargerichtsbeschwerde.
 Art. 41
 
@@ -907,17 +909,30 @@ Art. 42
 Vollzug
 
 Das VBS vollzieht diese Verordnung.
+
+15
+16
+
+Fassung gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+SR 322.1
+
+13
+
+511.22
 Art. 43
+
+Wehrpflicht
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199815 über das militärische Kontrollwesen wird
+Die Verordnung vom 7. Dezember 199817 über das militärische Kontrollwesen wird
 aufgehoben.
 Art. 44
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 10. April 200216 über die Rekrutierung (VREK)
+Die Verordnung vom 10. April 200218 über die Rekrutierung (VREK)
 wird wie folgt geändert:
 Art. 6 Abs. 2 Einleitungssatz
 Betrifft nur den französischen Text.
@@ -925,20 +940,6 @@ Art. 9 Abs. 1bis und 3
 ...
 Art. 10 Abs. 4 und 5
 ...
-14
-15
-16
-
-SR 322.1
-[AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 Ziff. I Art. 121 Ziff. 1]
-SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-13
-
-511.22
-
-Wehrpflicht
-
 Art. 16 Abs. 4
 ...
 Art. 22 Abs. 2 und 4
@@ -949,12 +950,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
+17
+18
+
 14
+
+[AS 1999 941 2903 Art. 121 Ziff. 1, 2001 190 Ziff. I Art. 121 Ziff. 1]
+SR 511.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+511.22
 
 Militärisches Kontrollwesen
 
-511.22
-Anhang17
+Anhang19
 (Art. 22 Abs. 1)
 
 Daten des militärischen Kontrollwesen
@@ -1005,13 +1013,14 @@ Kontrolldaten
 15. Auslandurlaub
 16. Konsularbezirk bei Erteilung des Auslandurlaubes
 17. Nachforschung Aufenthalt im Ausland
-18. Ausschreibung im automatisierten Fahndungsregister bei unbekanntem
-Aufenthalt
+18. Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) bei unbekanntem Aufenthalt
 
-17
+19
 
-Bereinigt gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
+Bereinigt gemäss Beilage 2 Ziff. 2 der V vom 21. Nov. 2007 (AS 2007 6751) und
+Ziff. I 15 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz
+über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 
 15
 
@@ -1033,7 +1042,7 @@ Rekrutierung
 28. Tauglichkeit für den Zivilschutz, mit Datum und Angabe der Grundfunktion
 im Zivilschutz
 29. Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom
-6. Oktober 199518, mit Datum
+6. Oktober 199520, mit Datum
 Einteilung, Grad, Funktion und Ausbildung
 30. Zugehörigkeit zu einer Truppengattung, einem Dienst oder einem Dienstzweig sowie zum Generalstab, mit Datum
 31. Einteilungsformation mit Datum der Einteilung und zuständigem Kanton
@@ -1051,7 +1060,7 @@ Erneuerung
 42. Daten zur Ausstellung des militärischen Führerausweises sowie Ausschluss
 vom Erwerb oder Besitz eines militärischen Führerausweises
 
-18
+20
 
 16
 
@@ -1113,7 +1122,7 @@ MG
 Angabe des Datums der Anordnung, der Nummer des Antragstellers und der
 unentbehrlichen Tätigkeit
 73. Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom
-6. Oktober 199519
+6. Oktober 199521
 74. Aufhebung einer Zuweisung zu den nicht eingeteilten Doppelbürgern oder
 einer Befreiung von der Militärdienstpflicht
 75. Wiederzulassung zur Militärdienstpflicht
@@ -1126,7 +1135,7 @@ Strafen, Nebenstrafen und strafrechtliche Massnahmen
 80. Rechtskräftige Verurteilungen zu Freiheitsstrafen, Geldstrafen und gemeinnütziger Arbeit wegen Verbrechen oder Vergehen sowie freiheitsentziehende Massnahmen, mit verletztem Gesetz, Art der Strafe, Strafmass, Art des
 Vollzuges und Vollzugskanton
 
-19
+21
 
 18
 
