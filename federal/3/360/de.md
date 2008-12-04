@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20070101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundes
 360
 
 (ZentG)1
-vom 7. Oktober 1994 (Stand am 27. Dezember 2006)
+vom 7. Oktober 1994 (Stand am 5. Dezember 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64bis und 85 Ziffer 7 der Bundesverfassung2,3
@@ -81,7 +81,8 @@ setzen die Polizeiverbindungsleute im Ausland ein;
 
 f.
 
-führen gerichtspolizeiliche Ermittlungen durch, wenn der Bund dafür zuständig ist.
+führen gerichtspolizeiliche Ermittlungen durch, wenn der Bund dafür
+zuständig ist.
 
 Art. 3
 
@@ -146,7 +147,9 @@ andere Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bes
 2 Über
 
 Anstände innerhalb der Bundesverwaltung entscheidet die übergeordnete
-Behörde, über Anstände zwischen Organen des Bundes und der Kantone die Beschwerdekammer des Bundesstrafgerichts.5
+Behörde, über Anstände zwischen Organen des Bundes und der Kantone die
+Beschwerdekammer des Bundesstrafgerichts.5
+
 Art. 5
 
 Polizeiverbindungsleute
@@ -199,21 +202,23 @@ Aufgaben
 dere die Aufgabe, kriminelle Organisationen im Sinne von Artikel 260ter des Strafgesetzbuches6 zu erkennen und die von solchen Organisationen begangenen Straftaten zu bekämpfen.
 2 Sie hat zudem die Aufgabe, Wirtschaftsstraftaten, für welche der Bundesanwalt
 
-oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann (Art. 340bis des
-Strafgesetzbuches), zu erkennen und zu bekämpfen.7
+oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann (Art. 340bis 7 des
+Strafgesetzbuches), zu erkennen und zu bekämpfen.8
 3 Sie
 
 kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut
 werden, die sie nach den Bestimmungen des Bundesstrafrechtspflegegesetzes vom
-15. Juni 19348 durchführt.9
+15. Juni 19349 durchführt.10
 
 6
 7
-
 8
+
 9
+10
 
 SR 311.0
+Heute: Art. 337
 Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529).
 SR 312.0
 Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529).
@@ -231,12 +236,12 @@ Informationspflichten
 1 Die Strafverfolgungsbehörden von Bund und Kantonen erstatten der Zentralstelle
 
 die Meldungen, die schliessen lassen auf das Vorliegen einer Organisation im Sinne
-von Artikel 260ter Ziffer 1 Absatz 1 des Strafgesetzbuches10 oder einer in Artikel 340bis des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann. Sie melden
+von Artikel 260ter Ziffer 1 Absatz 1 des Strafgesetzbuches11 oder einer in Artikel 340bis des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann. Sie melden
 insbesondere konkrete Verdachtsgründe sowie die Eröffnung und Einstellung von
 Ermittlungsverfahren, bei denen ein Verdacht besteht auf Mitwirkung krimineller
 Organisationen oder auf das Vorliegen einer in Artikel 340bis des Strafgesetzbuches
 umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein
-Ermittlungsverfahren eröffnen kann.11
+Ermittlungsverfahren eröffnen kann.12
 2 Die Zentralstelle informiert die Strafverfolgungsbehörden von Bund und Kantonen
 
 über alle Vorgänge, welche die gemeldeten Verfahren betreffen.
@@ -255,23 +260,23 @@ Verhinderung und Bekämpfung des unerlaubten Betäubungsmittelverkehrs.
 2 Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut wer-
 
 den, die sie nach den Bestimmungen des Bundesstrafrechtspflegegesetzes vom
-15. Juni 193412 durchführt.
-3 ...13
+15. Juni 193413 durchführt.
+3 …14
 
 Art. 10
 
 Informationspflichten
 
 Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das
-Bundesgesetz vom 3. Oktober 195114 über die Betäubungsmittel eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen.
+Bundesgesetz vom 3. Oktober 195115 über die Betäubungsmittel eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen.
 
-10
 11
-
 12
-13
 
+13
 14
+
+15
 
 4
 
@@ -286,35 +291,7 @@ Kriminalpolizeiliche Zentralstellen des Bundes
 360
 
 4. Abschnitt: Bearbeitung von Personendaten
-Art. 11
-
-Datenbearbeitungssysteme
-
-1 Die kriminalpolizeilichen Zentralstellen des Bundes betreiben zur Erfüllung ihrer
-
-Aufgaben ein gemeinsames Informationssystem. Im System werden kriminologische
-Kategorien ausgeschieden. Bei der Ausgestaltung der Zugriffsrechte auf die einzelnen Kategorien ist dem Bedürfnis einer Zusammenarbeit zwischen den verschiedenen Zentralstellen nach diesem Gesetz Rechnung zu tragen.15
-2 In diesem System können besonders schützenswerte Daten und Persönlichkeits-
-
-profile im Sinne des Bundesgesetzes vom 19. Juni 199216 über den Datenschutz
-(DSG) bearbeitet werden, wenn und solange es zur Erfüllung der Aufgaben notwendig ist.
-3 Die Daten, die vor Einleitung eines gerichtspolizeilichen Ermittlungsverfahrens
-
-beschafft werden, und die Daten der gerichtlichen Polizei des Bundes und der Kantone werden im Informationssystem getrennt bearbeitet. Dieses Informationssystem
-muss von anderen Informationssystemen der Polizei und der Verwaltung getrennt
-geführt werden.
-4 Für Personendaten aus hängigen Strafverfahren richtet sich die Bearbeitung in der
-
-Zentralstelle nach dem Datenschutzrecht des Bundes.
-Art. 12
-
-Beteiligung der Kantone
-
-1 Dienststellen der Kantone, die im Rahmen ihrer Zuständigkeit mit der Zentralstelle
-
-zusammenarbeiten, können durch ein Abrufverfahren auf das Datenverarbeitungssystem direkt zugreifen, sofern die notwendigen Schutz- und Sicherheitsmassnahmen getroffen sind.
-2 Der Bundesrat kann vorsehen, dass auch die Dienststellen der Kantone Daten eingeben.
-
+Art. 11 und 1216
 Art. 13
 
 Weitergabe von Personendaten
@@ -326,10 +303,6 @@ Verfahren weitergeben kann.
 2 Die Zentralstelle kann Personendaten an ausländische Strafverfolgungsbehörden
 
 weitergeben, wenn ein Gesetz oder ein Staatsvertrag es vorsieht oder wenn:
-
-15
-16
-
 a.
 
 die Information benötigt wird, um eine strafbare Handlung im Aufgabenbereich der Zentralstelle zu verhindern oder aufzuklären;
@@ -338,50 +311,12 @@ b.
 
 ein schweizerisches Ersuchen um Information begründet werden muss;
 
-Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000
-(AS 2000 1367 1368; BBl 1997 IV 1293).
-SR 235.1
-
-5
-
-360
-
-Polizeikoordination und Dienstleistungen
-
 c.
 
 es im Interesse der betroffenen Person liegt und diese zugestimmt hat oder
 deren Zustimmung nach den Umständen angenommen werden kann.
 
-Art. 14
-
-Information der Betroffenen und Auskünfte
-
-1 Die Beschaffung von Personendaten braucht für die betroffene Person nicht er-
-
-kennbar zu sein, sofern der Zweck der Strafverfolgung es erfordert. Ist die Beschaffung der Daten für die betroffene Person nicht erkennbar, so muss diese nachträglich
-darüber informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen
-Aufwand verbunden wäre.
-2 Jede Person kann vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauf-
-
-tragten17 verlangen, dass er prüfe, ob bei einer Zentralstelle rechtmässig Daten über
-sie bearbeitet werden. Der Datenschutz- und Öffentlichkeitsbeauftragte teilt der
-gesuchstellenden Person in einer stets gleichlautenden Antwort mit, dass in Bezug
-auf sie entweder keine Daten unrechtmässig bearbeitet würden oder dass er bei
-Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu deren
-Behebung an die Zentralstelle gerichtet habe.18
-3 Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person
-
-kann jedoch verlangen, dass der Präsident oder die Präsidentin der auf dem Gebiet
-des Datenschutzes zuständigen Abteilung des Bundesverwaltungsgerichts die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den
-Vollzug der von ihm abgegebenen Empfehlung überprüft. Der Präsident oder die
-Präsidentin teilt der Person in einer stets gleich lautenden Antwort mit, dass die
-Prüfung im begehrten Sinne durchgeführt wurde.19
-4 Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahin-
-
-fallen der Interessen der Strafverfolgung an der Geheimhaltung, spätestens bei
-Ablauf der Aufbewahrungsdauer, nach Massgabe des Datenschutzgesetzes Auskunft
-erteilt, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
+Art. 1417
 
 5. Abschnitt: Schlussbestimmungen
 Art. 15
@@ -391,25 +326,8 @@ Ausführungsbestimmungen
 Der Bundesrat regelt durch Verordnung:
 a.
 
-17
-
-18
-19
-
-6
-
-die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die Koordination der Systeme;
-«Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26 ff. des
-BG vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche
-Gleichbehandlung der Geschlechter verzichtet wird.
-Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
-in Kraft seit 1. Juli 2006 (SR 152.3).
-Fassung gemäss Ziff. I 7 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-
-Kriminalpolizeiliche Zentralstellen des Bundes
-
-360
+die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die
+Koordination der Systeme;
 
 b.
 
@@ -427,16 +345,21 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. März 199520
+Datum des Inkrafttretens: 15. März 199518
+16
+17
+18
 
-20
-
+Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen
+Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (SR 361).
+Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen
+Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (SR 361).
 BRB vom 22. Febr. 1995 (AS 1995 880)
 
-7
+5
 
 360
 
-8
+6
 
 Polizeikoordination und Dienstleistungen
