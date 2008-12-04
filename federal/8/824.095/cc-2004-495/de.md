@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Verordnung vom 30. Juni 2004 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20080101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 824.095
 
-vom 30. Juni 2004 (Stand am 1. Januar 2008)
+vom 30. Juni 2004 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 80 Absatz 4 und 80a Absatz 4 des Zivildienstgesetzes
@@ -272,23 +272,24 @@ ausgeschlossen worden sind;
 
 j.
 
-den Rekrutierungszentren der Armee und den zuständigen kantonalen Aufgebotsstellen zur Koordination von Rekrutierung und Behandlung des
-Zulassungsgesuchs zum Zivildienst und zur Zuteilung von Stellungspflichtigen, deren Gesuch um Zulassung zum Zivildienst abgewiesen wurde, in eine
-militärische Funktion;
+den Rekrutierungszentren der Armee und den zuständigen kantonalen Aufgebotsstellen zur Koordination von Rekrutierung und Behandlung des Zulassungsgesuchs zum Zivildienst und zur Zuteilung von Stellungspflichtigen,
+deren Gesuch um Zulassung zum Zivildienst abgewiesen wurde, in eine militärische Funktion;
 
 k.
 
 den Strafjustizbehörden im Einzelfall zur Beurteilung von Widerhandlungen
 gegen das ZDG;
 
-l.
+l.6
 
-dem Bundesamt für Polizei (fedpol) zur Aufnahme ins Fahndungssystem
-RIPOL zwecks Adressermittlung von zivildienst- und arbeitspflichtigen Personen unbekannten Aufenthalts und zur Revokation der Ausschreibung nach
-erfolgter Adressermittlung;
+dem Bundesamt für Polizei (fedpol) zur Aufnahme ins automatisierte Polizeifahndungssystem (RIPOL) zwecks Adressermittlung von zivildienst- und
+arbeitspflichtigen Personen unbekannten Aufenthalts und zur Revokation der
+Ausschreibung nach erfolgter Adressermittlung;
 
 m. dem Eidgenössischen Finanzdepartement, der Schweizerischen Post, der
 SBB und dem ETH-Rat zur Behandlung von Schadenersatzbegehren;
+
+6
 
 4
 
@@ -320,14 +321,17 @@ s.
 
 den kantonalen Behörden für die Wehrpflichtersatzabgabe zur Veranlagung
 und zur Rückerstattung der Wehrpflichtersatzabgabe;
-
-t.
-
-den zuständigen kantonalen oder kommunalen Fürsorgebehörden zur Unterstützung von zivildienst- und arbeitspflichtigen Personen;
+Fassung gemäss Ziff. I 19 der V vom 15. Okt. 2008 über die Anpassungen an das
+Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
+5. Dez. 2008 (AS 2008 4943).
 
 Informationssystem des Zivildienstes
 
 824.095
+
+t.
+
+den zuständigen kantonalen oder kommunalen Fürsorgebehörden zur Unterstützung von zivildienst- und arbeitspflichtigen Personen;
 
 u.
 
@@ -346,11 +350,11 @@ Einsatzmöglichkeiten mit Hilfe des Einsatzinformationssystems;
 x.
 
 den Arbeitgebern von zivildienstleistenden Personen zur Feststellung der
-Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336c Absatz 1 Buchstabe a des Obligationenrechts6;
+Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336c Absatz 1 Buchstabe a des Obligationenrechts7;
 
 y.
 
-...7
+…8
 
 Art. 8
 
@@ -364,7 +368,7 @@ die Militärversicherung zur Bearbeitung von Versicherungsfällen;
 b.
 
 Vollzugsbeauftragte nach Massgabe der in der Verordnung vom 22. Mai
-19968 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes
+19969 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes
 auf Dritte vorgesehenen Verträge;
 
 c.
@@ -375,7 +379,7 @@ Prüfung der Ausübung seines Beschwerderechts;
 d.
 
 die Mitglieder der Zulassungskommission zur Erfüllung ihrer Aufgaben
-nach Massgabe der Verordnung vom 5. Dezember 20039 über die Kommissionen des Zivildienstes.
+nach Massgabe der Verordnung vom 5. Dezember 200310 über die Kommissionen des Zivildienstes.
 
 Art. 9
 
@@ -389,16 +393,15 @@ Aufsicht und Koordination
 
 1 Die Vollzugsstelle übt die Aufsicht aus über:
 
-6
 7
-
 8
+
 9
+10
 
 a.
 
-die Bearbeitung der Personendaten im Sinne dieser Verordnung und des
-Betriebsreglements;
+die Bearbeitung der Personendaten im Sinne dieser Verordnung und des Betriebsreglements;
 
 b.
 
@@ -444,8 +447,8 @@ Datensicherheit
 
 1 Die Datensicherheit richtet sich nach den Artikeln 8–12 der Verordnung vom
 
-14. Juni 199310 zum Bundesgesetz über den Datenschutz, nach den Artikeln 8 und 9
-der Verordnung vom 26. September 200311 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
+14. Juni 199311 zum Bundesgesetz über den Datenschutz, nach den Artikeln 8 und 9
+der Verordnung vom 26. September 200312 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
 2 Die berechtigten Behörden und privaten Personen und Institutionen treffen die
 
 nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen
@@ -463,14 +466,13 @@ Art. 13
 
 Auskunfts- und Berichtigungsrechte
 
-Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
-Löschungsrecht, sind bei der Vollzugsstelle geltend zu machen und richten sich nach
-den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 199212 über den Datenschutz
-(DSG) und nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196813.
-10
+Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, sind bei der Vollzugsstelle geltend zu machen und richten sich nach
+den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 199213 über den Datenschutz
+(DSG) und nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196814.
 11
 12
 13
+14
 
 6
 
@@ -511,7 +513,7 @@ Kommission.
 2 Nach
 
 Ablauf der Aufbewahrungsdauer werden alle Daten gemäss Artikel 21
-DSG14 von der Vollzugsstelle dem Bundesarchiv abgeliefert, anonymisiert oder
+DSG15 von der Vollzugsstelle dem Bundesarchiv abgeliefert, anonymisiert oder
 vernichtet.
 3 Die dem Bundesarchiv abgelieferten Daten werden in ZIVI+ vernichtet.
 
@@ -537,7 +539,7 @@ für die Anschaffung und den Betrieb ihrer Geräte und für die benötigte Softw
 Die Vollzugsstelle legt die Bedingungen fest, welche diese Geräte und die Software
 erfüllen müssen.
 
-14
+15
 
 SR 235.1
 
@@ -549,10 +551,10 @@ Arbeitsleistung im öffentlichen Interesse
 
 6. Abschnitt: Schlussbestimmungen
 Art. 17
-1 Die Verordnung vom 14. August 199615.über das Informationssystem des Zivildienstes wird aufgehoben.
+1 Die Verordnung vom 14. August 199616.über das Informationssystem des Zivildienstes wird aufgehoben.
 2 Diese Verordnung tritt am 1. September 2004 in Kraft.
 
-15
+16
 
 8
 
@@ -560,7 +562,7 @@ Art. 17
 
 9
 
-16
+17
 
 1 = Mitarbeiter/-in Zulassungen
 2 = Mitarbeiter/-in Einsätze
@@ -582,7 +584,7 @@ Art. 17
 15 = Kantonale Behörden für Wehrpflichtersatzabgabe/Eidg. Steuerverwaltung
 16 = Militärversicherung
 
-Anhang16
+Anhang17
 (Art. 6 Abs. 2)
 
 Bereinigt gemäss Ziff. II 90 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege

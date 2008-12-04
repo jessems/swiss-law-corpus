@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/495"
 title: "Ordinanza del 30 giugno 2004 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20080101-it-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/495/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-495-20081205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul sistema d’informazione del servizio civile
 
 824.095
 
-del 30 giugno 2004 (Stato 1° gennaio 2008)
+del 30 giugno 2004 (Stato 5 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 80 capoverso 4 e 80a capoverso 4 della legge del 6 ottobre 19951
@@ -294,15 +294,16 @@ k.
 
 alla giustizia penale, per la trattazione di singoli casi d’infrazione alla LSC;
 
-l.
+l.6
 
 all’Ufficio federale di polizia (fedpol), per l’iscrizione nel sistema di ricerca
-RIPOL allo scopo di cercare l’indirizzo di persone soggette all’obbligo di
-prestare servizio civile e astrette al lavoro di cui non si conosce la dimora e
-per la revoca della segnalazione una volta accertato l’indirizzo;
+informatizzato di polizia (RIPOL) allo scopo di cercare l’indirizzo di persone soggette all’obbligo di prestare servizio civile e astrette al lavoro di cui
+non si conosce la dimora e per la revoca della segnalazione una volta accertato l’indirizzo;
 
 m. al Dipartimento federale delle finanze, alla Posta Svizzera, alle FFS e al
 Consiglio dei PF, per la trattazione di domande di risarcimento dei danni;
+
+6
 
 4
 
@@ -331,6 +332,14 @@ r.
 agli uffici della protezione civile dei Comuni di domicilio, per il coordinamento cronologico delle convocazioni di persone astrette al lavoro e per
 l’incorporazione delle persone prosciolte dall’obbligo di prestare lavoro;
 
+Nuovo testo giusta il n. I 19 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+
+Sistema d’informazione del servizio civile
+
+824.095
+
 s.
 
 alle autorità cantonali della tassa d’esenzione dall’obbligo militare, per la
@@ -340,10 +349,6 @@ t.
 
 alle autorità cantonali e comunali competenti, per l’assistenza alle persone
 soggette all’obbligo di prestare servizio civile e astrette al lavoro;
-
-Sistema d’informazione del servizio civile
-
-824.095
 
 u.
 
@@ -365,11 +370,11 @@ x.
 
 ai datori di lavoro delle persone che prestano servizio civile, per constatare
 l’impossibilità di disdire il contratto di lavoro durante i periodi di cui
-all’articolo 336c capoverso 1 lettera a del Codice delle obbligazioni6;
+all’articolo 336c capoverso 1 lettera a del Codice delle obbligazioni7;
 
 y.
 
-...7
+...8
 
 Art. 8
 
@@ -383,7 +388,7 @@ l’assicurazione militare, per il trattamento di casi assicurativi;
 b.
 
 gli incaricati d’esecuzione, in conformità ai contratti previsti dall’ordinanza
-del 22 maggio 19968 sulla delega a terzi di compiti esecutivi del servizio
+del 22 maggio 19969 sulla delega a terzi di compiti esecutivi del servizio
 civile;
 
 c.
@@ -394,7 +399,7 @@ del suo diritto di ricorso;
 d.
 
 i membri della commissione d’ammissione, per l’adempimento dei loro
-compiti conformemente all’ordinanza 5 dicembre 20039 sulle commissioni
+compiti conformemente all’ordinanza 5 dicembre 200310 sulle commissioni
 del servizio civile.
 
 Art. 9
@@ -403,21 +408,12 @@ Comunicazione di dati personali in casi particolari
 
 In casi particolari e su richiesta, l’organo d’esecuzione comunica ad altri organi soltanto i dati di cui questi ultimi necessitano assolutamente per adempiere i propri
 compiti legali.
-Art. 10
 
-Sorveglianza e coordinamento
-
-1 L’organo d’esecuzione esercita la sorveglianza su:
-
-a.
-
-6
 7
-
 8
-9
 
-il trattamento dei dati personali in virtù della presente ordinanza e del regolamento d’esercizio;
+9
+10
 
 RS 220
 Abrogata dal n. II 9 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
@@ -429,9 +425,19 @@ RS 824.013
 5
 
 824.095
-b.
+Art. 10
 
 Prestazione di lavoro di pubblico interesse
+
+Sorveglianza e coordinamento
+
+1 L’organo d’esecuzione esercita la sorveglianza su:
+
+a.
+
+il trattamento dei dati personali in virtù della presente ordinanza e del regolamento d’esercizio;
+
+b.
 
 il rispetto delle disposizioni in materia di protezione e di sicurezza dei dati
 da parte dei privati e delle istituzioni che partecipano al sistema ZIVI+.
@@ -461,8 +467,8 @@ Sicurezza dei dati
 
 1 La sicurezza dei dati si fonda sugli articoli 8–12 dell’ordinanza del 14 giugno
 
-199310 sulla protezione dei dati, sugli articoli 8 e 9 dell’ordinanza del 26 settembre
-200311 concernente l’informatica e la telecomunicazione nell’Amministrazione federale (OIAF) e sulle raccomandazioni dell’Organo strategia informatica della Confederazione.
+199311 sulla protezione dei dati, sugli articoli 8 e 9 dell’ordinanza del 26 settembre
+200312 concernente l’informatica e la telecomunicazione nell’Amministrazione federale (OIAF) e sulle raccomandazioni dell’Organo strategia informatica della Confederazione.
 2 Le autorità, i privati e le istituzioni autorizzati adottano i provvedimenti organizza-
 
 tivi e tecnici necessari secondo le disposizioni in materia di protezione dei dati affinché i loro dati personali siano protetti dalla perdita e da qualsiasi trattamento, consultazione o sottrazione non autorizzato.
@@ -476,8 +482,8 @@ del trattamento dei dati, l’organo d’esecuzione provvede affinché
 siano automaticamente aggiornati i nomi degli utenti, le operazioni da essi compiute
 e la data in cui sono state effettuate.
 
-10
 11
+12
 
 6
 
@@ -494,8 +500,8 @@ Diritto d’informazione e diritto di rettifica
 
 Le persone interessate devono far valere i propri diritti, in particolare i diritti
 d’informazione, di rettifica e di cancellazione, presso l’organo d’esecuzione in virtù
-degli articoli 5 e 8 della legge federale del 19 giugno 199212 sulla protezione dei dati
-(LPD) e della legge federale del 20 dicembre 196813 sulla procedura amministrativa.
+degli articoli 5 e 8 della legge federale del 19 giugno 199213 sulla protezione dei dati
+(LPD) e della legge federale del 20 dicembre 196814 sulla procedura amministrativa.
 
 Sezione 4: Conservazione, archiviazione e statistica
 Art. 14
@@ -524,7 +530,7 @@ del loro ultimo mandato.
 
 2 Scaduto il temine di conservazione, l’organo d’esecuzione trasmette all’Archivio
 
-federale, rende anonimi o distrugge tutti i dati conformemente all’articolo 21 LPD14.
+federale, rende anonimi o distrugge tutti i dati conformemente all’articolo 21 LPD15.
 3 I dati trasmessi all’Archivio federale sono distrutti nel sistema ZIVI+.
 
 Art. 15
@@ -544,9 +550,9 @@ l’allacciamento e la gestione delle linee di dati accessibili ai membri della 
 
 acquisto e di gestione dei loro apparecchi e dei software necessari. L’organo
 d’esecuzione fissa le condizioni che tali apparecchi e i software devono adempiere.
-12
 13
 14
+15
 
 RS 235.1
 RS 172.021
@@ -560,11 +566,11 @@ Prestazione di lavoro di pubblico interesse
 
 Sezione 6: Disposizioni finali
 Art. 17
-1 L’ordinanza del 14 agosto 199615 sul sistema d’informazione del servizio civile è
+1 L’ordinanza del 14 agosto 199616 sul sistema d’informazione del servizio civile è
 abrogata.
 2 La presente ordinanza entra in vigore il 1° settembre 2004.
 
-15
+16
 
 8
 
@@ -598,7 +604,7 @@ Organi interessati
 
 9
 
-16
+17
 
 1
 
@@ -653,7 +659,7 @@ delle commissioni extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
 Numero di sistema del richiedente/della persona soggetta
 all’obbligo di prestare servizio civile
 
-Allegato16
+Allegato17
 (art. 6 cpv. 2)
 
 824.095
