@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Verordnung vom 19. Dezember 2001 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20070101-de-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20081205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 19. Dezember 2001 (Stand am 5. Dezember 2006)
+vom 19. Dezember 2001 (Stand am 5. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19, 21 sowie 30 des Bundesgesetzes vom 21. März 19971
@@ -337,7 +337,7 @@ der Gruppe Verteidigung des VBS oder die Kommandanten grosser Verbände, Kommand
 Bundesrat über den FST A;
 c.
 
-...8
+…8
 
 d.
 
@@ -387,6 +387,7 @@ Sicherheitsprüfung verwendet werden.
 2 Die Ermächtigung für die Befragung von Drittpersonen nach Artikel 20 Absatz 2
 
 Buchstabe e BWIS muss bei den betroffenen Personen für jede zu befragende Person einzeln eingeholt werden.
+
 7
 8
 
@@ -430,18 +431,12 @@ a.
 
 auf das automatisierte Strafregister (VOSTRA)9;
 
-b.
-
-auf das automatisierte Fahndungssystem (RIPOL)10;
+b.10 auf das automatisierte Polizeifahndungssystem (RIPOL)11;
+auf das informatisierte Staatsschutz-Informations-System (ISIS)12;
 
 c.
 
-auf das informatisierte Staatsschutz-Informations-System (ISIS)11;
-
-d.
-
-auf das informatisierte Personennachweis- Aktennachweis- und Verwaltungssystem (IPAS)12.
-
+d.13 auf das Informationssystem IPAS14.
 2 Für die Erhebung weiterer Daten, für die sie kein direktes Zugriffsrecht hat, kann
 
 die Fachstelle diese über die Sicherheitsorgane des Bundes oder von den entsprechenden kantonalen Behörden anfordern.
@@ -455,18 +450,22 @@ den Registern gemäss Artikel 17 ein informatisiertes Personensicherheitsprüfun
 2 Die Fachstelle kann, sofern eine kantonale Norm dies vorsieht, die automatisierte
 
 Abfrage auch in den entsprechenden kantonalen Registern und Datenbanken durchführen.
-3 Von der Fachstelle autorisierte ersuchende Stellen in der Schweiz sowie Schweizer
-
-Vertretungen im Ausland können auf SIBAD zugreifen, um die Grunddaten von
-geprüften Personen einzusehen, Daten für die Sicherheitsprüfung zu erfassen und
 9
 10
+
 11
 12
+13
+
+14
 
 Vgl. SR 331
-Vgl. SR 172.213.61
+Fassung gemäss Ziff. I 3 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+Vgl. SR 361.0
 Vgl. SR 120.3
+Fassung gemäss Ziff. I 3 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 Vgl. SR 361.2
 
 7
@@ -475,6 +474,10 @@ Vgl. SR 361.2
 
 Sicherheit der Eidgenossenschaft
 
+3 Von der Fachstelle autorisierte ersuchende Stellen in der Schweiz sowie Schweizer
+
+Vertretungen im Ausland können auf SIBAD zugreifen, um die Grunddaten von
+geprüften Personen einzusehen, Daten für die Sicherheitsprüfung zu erfassen und
 elektronisch einzuleiten sowie Verfügungen der Fachstelle entgegenzunehmen. Die
 ersuchenden Stellen haben lediglich Zugriff auf die Grunddaten der geprüften Personen ihrer Bereiche. Die Einsichtnahme in negative Beurteilungen oder in Beurteilungen mit Auflagen ist ausschliesslich der Fachstelle vorbehalten.
 4 Die Fachstelle kann ihre Verfügungen den Stellen nach Absatz 3 elektronisch
@@ -490,13 +493,8 @@ a.
 
 bei Personen nach Artikel 11 Absatz 1 Buchstaben a–e;
 
-b.
-
-bei Personen nach Artikel 12 Absatz 1 Buchstaben a und b.
-
-2 Die Bundeskanzlei sowie die einzelnen Departemente bezeichnen in ihrer detail-
-
-lierten Funktionenliste die Einzel-Funktionen, für die eine Sicherheitsprüfung periodisch zu wiederholen ist, sowie die betreffenden Zeitabstände für die Prüfung der
+b. bei Personen nach Artikel 12 Absatz 1 Buchstaben a und b.
+2 Die Bundeskanzlei sowie die einzelnen Departemente bezeichnen in ihrer detaillierten Funktionenliste die Einzel-Funktionen, für die eine Sicherheitsprüfung periodisch zu wiederholen ist, sowie die betreffenden Zeitabstände für die Prüfung der
 einzelnen Funktionen.
 3 Hat die ersuchende Stelle Grund anzunehmen, dass seit der letzten Prüfung neue
 
@@ -520,6 +518,12 @@ Verfahren für die Wiederholung der Sicherheitsprüfung entspricht in der
 Regel demjenigen der Erstprüfung. Weichen die Prüfkriterien jedoch von denjenigen
 der Erstprüfung ab, erfolgt die Prüfung nach dem für die entsprechende Stufe geltenden Verfahren.
 
+8
+
+Personensicherheitsprüfungen
+
+120.4
+
 3. Kapitel: Abschluss der Sicherheitsprüfung
 Art. 20
 
@@ -530,17 +534,11 @@ Anhörung der betroffenen Person
 gung mit Auflagen zu erlassen, so gewährt sie der betroffenen Person das rechtliche
 Gehör, indem sie ihr Gelegenheit gibt, zum Ergebnis der Abklärungen schriftlich
 Stellung zu nehmen.
-8
-
-Personensicherheitsprüfungen
-
-120.4
-
 2 Die betroffene Person kann bei der Fachstelle jederzeit Einsicht in die Prüfungs-
 
 unterlagen nehmen; vorbehalten bleibt Artikel 9 des Bundesgesetzes vom 19. Juni
-199213 über den Datenschutz (DSG) sowie Artikel 27 und 28 des Bundesgesetzes
-vom 20. Dezember 196814 über das Verwaltungsverfahren (VwVG). In der Risikoverfügung darf nur auf solche Daten abgestellt werden, die der betroffenen Person
+199215 über den Datenschutz (DSG) sowie Artikel 27 und 28 des Bundesgesetzes
+vom 20. Dezember 196816 über das Verwaltungsverfahren (VwVG). In der Risikoverfügung darf nur auf solche Daten abgestellt werden, die der betroffenen Person
 bekannt gegeben worden sind.
 3 Die betroffene Person kann von der Fachstelle verlangen, dass:
 
@@ -579,20 +577,12 @@ Beschwerde berechtigten Drittpersonen eröffnet.
 3 Die Fachstelle eröffnet Verfügungen nach Absatz 1 Buchstabe b–d von Dritten
 
 zusätzlich dem Arbeitgeber oder allfälligen anderen Beschwerdeberechtigten.
-Art. 2215
-Art. 23
-Entscheidende Instanzen
-Zuständig für die Anstellung, die Übertragung der Funktion oder der neuen Aufgabe
-sind die folgenden Stellen (entscheidende Instanzen):
-13
-14
+
 15
+16
 
 SR 235.1
 SR 172.021
-Aufgehoben durch Ziff. II 1 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
 
 9
 
@@ -600,15 +590,15 @@ Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung 
 
 Sicherheit der Eidgenossenschaft
 
-a.
-
-bei Angestellten der Bundesverwaltung: die mit der Anstellung betraute oder
+Art. 2217
+Art. 23
+Entscheidende Instanzen
+Zuständig für die Anstellung, die Übertragung der Funktion oder der neuen Aufgabe
+sind die folgenden Stellen (entscheidende Instanzen):
+a. bei Angestellten der Bundesverwaltung: die mit der Anstellung betraute oder
 die für die Aufgabenübertragung zuständige Stelle;
-bei Angehörigen der Armee, welchen die Fachstelle eine positive Risikoverfügung erteilt hat: die verwaltende oder die korpskontrollführende Stelle;
-
-b.
-
-c.16 bei Angehörigen der Armee, welchen die Fachstelle eine negative Risikoverfügung, eine Risikoverfügung mit Auflagen oder eine Feststellungsverfügung erteilt hat:
+b. bei Angehörigen der Armee, welchen die Fachstelle eine positive Risikoverfügung erteilt hat: die verwaltende oder die korpskontrollführende Stelle;
+c.18 bei Angehörigen der Armee, welchen die Fachstelle eine negative Risikoverfügung, eine Risikoverfügung mit Auflagen oder eine Feststellungsverfügung erteilt hat:
 1. bei Angehörigen der Stäbe Bundesrat und des Hauptquartiers der
 Armee: der Chef der Armee;
 2. bei Angehörigen anderer Stäbe oder Einheiten sowie der Gefässe Ausbildung und Support: der FST A, bei Bedarf nach Rücksprache mit den
@@ -642,22 +632,28 @@ dass der Entscheid im Sinne ihrer Verfügung ergangen ist.
 
 Instanz der positiven Risikoverfügung der Fachstelle an, wird der Entscheid dem
 Armeeangehörigen nicht mehr separat zugestellt. Die zuständigen militärischen
+
+17
+
+18
+
+10
+
+Aufgehoben durch Ziff. II 1 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4571).
+
+Personensicherheitsprüfungen
+
+120.4
+
 Behörden stellen sicher, dass ihr Entscheid im Personal-Informations-System der
 Armee (PISA) eingetragen wird.
 5 Die entscheidende Instanz oder bei Dritten ebenso die Firma oder Organisation,
 
 kann mit dem schriftlichen Einverständnis der betroffenen Person die Prüfungsunterlagen einsehen. Sie kann mit der betroffenen Person ein Gespräch zur Klärung
 offener Fragen führen und dazu die Fachstelle beiziehen.
-
-16
-
-10
-
-Fassung gemäss Ziff. I der V vom 7. Sept. 2005 (AS 2005 4571).
-
-Personensicherheitsprüfungen
-
-120.4
 
 4. Kapitel: Behandlung, Verwendung und Aufbewahrung der Daten
 Art. 25
@@ -700,12 +696,18 @@ dem Bundesarchiv zur Übernahme an.
 
 vernichtet.
 
+11
+
+120.4
+
+Sicherheit der Eidgenossenschaft
+
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Januar 199917 über die Personensicherheitsprüfungen wird
+Die Verordnung vom 20. Januar 199919 über die Personensicherheitsprüfungen wird
 aufgehoben.
 Art. 29
 
@@ -714,16 +716,6 @@ Art. 29
 1 Bereits
 
 erteilte Sicherheitserklärungen bleiben gültig, bis eine neue Sicherheitsprüfung nach den Verfahren dieser Verordnung abgeschlossen wurde.
-
-17
-
-[AS 1999 655]
-
-11
-
-120.4
-
-Sicherheit der Eidgenossenschaft
 
 2 Personen, die eine Funktion in der Bundesverwaltung oder in der Armee inne-
 
@@ -740,17 +732,21 @@ Art. 30
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+19
+
 12
+
+[AS 1999 655]
 
 120.4
 
 Personensicherheitsprüfungen
 
-Anhang 118
+Anhang 120
 (Art. 2 Abs. 1)
 
 Funktionen in der Bundesverwaltung, für die eine
-Personensicherheitsprüfung durchgeführt werden muss19
+Personensicherheitsprüfung durchgeführt werden muss21
 (Stand: April 2005)
 
 1. Generell einbezogene Funktionen in den Departementen
@@ -770,8 +766,8 @@ Bundesratsweibelinnen/-weibel und Bundesratschauffeusen/-chauffeure
 Mitglieder Stäbe für ausserordentliche Lagen
 Direktorinnen/Direktoren von Gruppen und Ämtern sowie deren Stellvertreterinnen/-vertreter mit Ausnahme von:
 
-18
-19
+20
+21
 
 –
 
@@ -803,10 +799,10 @@ und mit welcher Periodizität die betreffende Funktion zu prüfen ist.
 
 120.4
 
-20
-21
 22
 23
+24
+25
 
 14
 
@@ -814,7 +810,7 @@ Sicherheit der Eidgenossenschaft
 
 –
 
-Bundesamt für Sozialversicherungen20
+Bundesamt für Sozialversicherungen22
 
 –
 
@@ -836,7 +832,7 @@ nachfolgende selbstständige Anstalten und Betriebe:
 
 –
 
-Bundesamt für Metrologie21
+Bundesamt für Metrologie23
 
 –
 
@@ -876,7 +872,7 @@ Bundesamt für Verkehr
 
 –
 
-...22
+…24
 
 –
 
@@ -888,7 +884,7 @@ Bundesamt für Kommunikation
 
 –
 
-Bundesamt für Umwelt23
+Bundesamt für Umwelt25
 
 –
 
@@ -1975,7 +1971,7 @@ Sperrzonen erhalten soll.
 
 Sicherheit der Eidgenossenschaft
 
-Anhang 224
+Anhang 226
 (Art. 2 Abs. 2)
 
 Funktionen in der Armee, für die eine
@@ -2030,7 +2026,7 @@ Fest Art Abt
 
 Sämtliche
 
-24
+26
 
 30
 
