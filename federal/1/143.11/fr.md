@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20080101-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les documents d’identité des ressortissants suisses
 143.11
 
 (Ordonnance sur les documents d’identité, OLDI)
-du 20 septembre 2002 (Etat le 1er janvier 2008)
+du 20 septembre 2002 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 3, 4, al. 3, 5, al. 2, 9 et 15 de la loi du 22 juin 2001
@@ -212,8 +212,8 @@ demande (art. 6). Si cela est impossible, faute de temps, le passeport provisoir
 
 document dont la durée de validité échoit avant la fin du voyage peuvent, en cas
 d’urgence, demander un passeport provisoire à l’autorité compétente de leur lieu de
-séjour actuel. ...6
-3 ...7
+séjour actuel. …6
+3 …7
 
 Art. 7a8
 
@@ -436,6 +436,11 @@ Autres vérifications et décision d’établissement
 
 1 L’autorité d’établissement vérifie:
 
+13
+14
+
+6
+
 a.
 
 si, le cas échéant, l’autorisation du représentant légal est jointe à la demande;
@@ -453,15 +458,6 @@ d.
 
 s’il existe un autre motif de refus selon l’art. 6 LDI.
 
-2 Elle se fonde sur ISA et le système de recherches informatisées RIPOL pour véri-
-
-fier les données selon l’al. 1, let. b à d.
-
-13
-14
-
-6
-
 Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
 Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
@@ -471,10 +467,13 @@ Documents d'identité - O
 
 143.11
 
+2 Elle se fonde sur ISA et le RIPOL pour vérifier les données selon l’al. 1, let. b
+
+à d.15
 3 Le cas échéant, elle notifie au requérant une décision de refus indiquant les voies
 
 de recours. Elle informe l’autorité chargée de transmettre la demande du refus.
-Art. 17a15
+Art. 17a16
 
 Procédure complémentaire pour les passeports biométriques
 
@@ -508,10 +507,29 @@ Conservation de la formule de demande
 Passé ce délai, elle la détruit.
 1bis Les formules de demande pour un passeport biométrique sont conservées six
 
-mois.16
+mois.17
 2 Si la décision concernant une demande dépend de l’issue d’un procès, la formule
 
 correspondante est conservée jusqu’à ce que ce procès ait fait l’objet d’une décision.
+
+15
+
+16
+17
+
+Nouvelle teneur selon le ch. I 7 de l’O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+
+7
+
+143.11
+
+Droit de cité. Etablissement. Séjour
 
 Section 4
 
@@ -525,20 +543,6 @@ Conditions
 
 celui-ci rend un voyage difficile ou impossible.
 2 La demande de passeport remis en échange doit être motivée par écrit.
-
-15
-16
-
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-7
-
-143.11
-
-Droit de cité. Etablissement. Séjour
 
 Art. 21
 
@@ -586,18 +590,14 @@ b.
 
 de l’autorité de police étrangère compétente: à l’étranger.
 
-Art. 2417
+Art. 2418
 
 Documents d’identité perdus et documents d’identité retrouvés
 
 1 La perte d’un document d’identité au sens de l’art. 22 entraîne son invalidité. Le
 
 document d’identité cesse d’être utilisable.
-2 Les documents d’identité retrouvés ne sont pas rendus à leur titulaire et sont remis
-
-à une autorité d’établissement. Celle-ci les rend inutilisables.
-
-17
+18
 
 8
 
@@ -606,6 +606,12 @@ Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 
 
 Documents d'identité - O
 
+143.11
+
+2 Les documents d’identité retrouvés ne sont pas rendus à leur titulaire et sont remis
+
+à une autorité d’établissement. Celle-ci les rend inutilisables.
+
 Section 6
 
 Restitution et annulation
@@ -613,8 +619,6 @@ Restitution et annulation
 Art. 25
 
 Principe
-
-143.11
 
 1 L’ancien document d’identité est remis à l’autorité auprès de laquelle le nouveau
 
@@ -629,7 +633,7 @@ civil ou un tribunal.
 parents d’une personne décédée si aucun abus n’est à craindre.
 4 L’office peut exiger que d’anciens documents d’identité lui soient remis intacts
 
-pour contrôle et évaluation.18
+pour contrôle et évaluation.19
 Art. 26
 
 Restitution des passeports provisoires
@@ -643,14 +647,13 @@ l’expiration de sa durée de validité.
 
 Section 7
 
-Remise, contrôle et manipulation19
+Remise, contrôle et manipulation20
 
 Art. 27
 
-Remise20
+Remise21
 
 1 Le centre chargé de confectionner les documents envoie directement le document
-
 d’identité à l’adresse indiquée sur la formule de demande.
 2 Le Département fédéral des affaires étrangères (DFAE) peut édicter des disposi-
 
@@ -659,10 +662,6 @@ tions dérogatoires pour la remise de documents d’identité à l’étranger.
 
 pris livraison sont remis à l’autorité d’établissement. Celle-ci les conserve pendant
 12 mois à compter de la date d’établissement puis les détruit.
-4 Le centre chargé de confectionner les documents vérifie le bon fonctionnement du
-
-passeport biométrique avant de l’envoyer à son titulaire.21
-18
 19
 20
 21
@@ -673,8 +672,6 @@ Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 
 (RO 2006 2611).
 Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
 
 9
 
@@ -682,7 +679,10 @@ Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 
 
 Droit de cité. Etablissement. Séjour
 
-Art. 27a22
+4 Le centre chargé de confectionner les documents vérifie le bon fonctionnement du
+
+passeport biométrique avant de l’envoyer à son titulaire.22
+Art. 27a23
 
 Contrôle
 
@@ -707,7 +707,7 @@ c.
 
 de la possibilité qu’il a de contrôler le bon fonctionnement du passeport biométrique selon l’al. 2.
 
-Art. 27b23
+Art. 27b24
 
 Manipulation
 
@@ -724,12 +724,13 @@ Art. 28
 But
 
 ISA permet notamment:
-a.24 de vérifier l’identité annoncée sur la base du document d’identité présenté ou
+a.25 de vérifier l’identité annoncée sur la base du document d’identité présenté ou
 des données biométriques;
 
 22
 23
 24
+25
 
 10
 
@@ -750,6 +751,18 @@ e.
 
 de traiter des demandes d’entraide judiciaire en relation avec l’usage abusif
 de documents d’identité;
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+
+Documents d'identité - O
+
+143.11
 
 f.
 
@@ -764,18 +777,7 @@ h.
 
 de gérer les documents vierges et les spécimens.
 
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-Documents d'identité - O
-
 Art. 29
-
-143.11
 
 Contenu
 
@@ -826,20 +828,14 @@ l’annexe 1.
 sivement au moyen du numéro du document d’identité à contrôler. Lorsqu’une personne ne peut pas présenter un document d’identité mais qu’elle consent à une telle
 consultation, le Corps des gardes-frontière et les services de police désignés par les
 cantons peuvent consulter les données d’ISA au moyen du nom et des données biométriques. La consultation pour la vérification de l’identité sur la seule base du nom
-ou sur la seule base des données biométriques est interdite.25
+ou sur la seule base des données biométriques est interdite.26
 Art. 31
 
 Communication de données à des fins administratives
 
 Des données d’ISA sont transmises périodiquement par voie électronique aux autorités d’établissement à des fins comptables, administratives et statistiques.
-Art. 32
 
-Communication de données pour l’enregistrement d’annonces
-de perte
-
-1 Les services cantonaux saisissent les pertes de documents d’identité dans le système de recherches informatisées RIPOL.
-
-25
+26
 
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
@@ -847,8 +843,17 @@ Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 
 11
 
 143.11
+Art. 32
 
 Droit de cité. Etablissement. Séjour
+
+Communication de données pour l’enregistrement d’annonces
+de perte
+
+1 Les
+
+services cantonaux saisissent les pertes de documents d’identité dans le
+RIPOL.27
 
 2 ISA met une interface à la disposition des services cantonaux afin qu’ils puissent
 
@@ -894,7 +899,19 @@ nelles soient traitées conformément aux prescriptions.
 
 duit dans le système ou qu’elle fournit à l’autorité compétente sont complètes,
 exactes et à jour.
+
+27
+
+12
+
+Nouvelle teneur selon le ch. I 7 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+
+Documents d'identité - O
+
 Art. 37
+
+143.11
 
 Archivage et destruction des données
 
@@ -906,13 +923,7 @@ données personnelles.
 
 le jour même de la réception de la décision de levée de la mesure.
 
-12
-
-Documents d'identité - O
-
-143.11
-
-Section 2a26
+Section 2a28
 Système d’information relatif aux points de contrôle biométrique
 Art. 37a
 1 L’office exploite un système d’information relatif aux points de contrôle biométri-
@@ -966,7 +977,17 @@ Exigences concernant les terminaux
 aux exigences techniques de la Confédération.
 2 L’office règle les détails.
 
+28
+
+Introduite par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+
+13
+
+143.11
 Art. 39
+
+Droit de cité. Etablissement. Séjour
 
 Chiffrement
 
@@ -979,17 +1000,7 @@ Journalisation
 2 Les procès-verbaux sont conservés pendant une année et sous une forme répondant
 
 aux exigences de la révision.
-26
-
-Introduite par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-13
-
-143.11
 Art. 41
-
-Droit de cité. Etablissement. Séjour
 
 Surveillance de la Confédération
 
@@ -1013,7 +1024,7 @@ traitées.
 2 Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes
 
 les données sur le requérant qui sont enregistrées dans le système d’information.
-3 L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données27 s’appli-
+3 L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données29 s’appli-
 
 que au refus, à la restriction et au report de la communication des renseignements.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
@@ -1022,7 +1033,7 @@ Art. 43
 
 Autres droits des intéressés
 
-L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données28 s’applique
+L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données30 s’applique
 aux autres droits des intéressés.
 
 Section 5
@@ -1033,6 +1044,18 @@ Art. 44
 1 La Confédération finance le raccordement et l’exploitation des circuits de trans-
 
 mission du centre serveur jusqu’au dispositif central de connexion (distributeur principal) du chef-lieu du canton.
+29
+30
+
+14
+
+RS 235.1
+RS 235.1
+
+Documents d'identité - O
+
+143.11
+
 2 Les cantons prennent en charge les frais d’installation et d’exploitation du réseau
 
 de distribution sur leur territoire.
@@ -1042,36 +1065,21 @@ d’acquisition et d’exploitation de leurs appareils si ceux-ci ne font pas pa
 équipements financés par la Confédération.
 4 L’acquisition des appareils de saisie et de contrôle des données biométriques dans
 
-son ensemble relève de la Confédération. Elle est soumise au droit fédéral des marchés publics.29
-27
-28
-29
-
-14
-
-RS 235.1
-RS 235.1
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-Documents d'identité - O
-
-143.11
-
+son ensemble relève de la Confédération. Elle est soumise au droit fédéral des marchés publics.31
 5 Les autorités cantonales ou fédérales responsables des centres de saisie biométri-
 
 que et des points de contrôle biométrique se fournissent exclusivement auprès de la
-Confédération pour les appareils visés à l’al. 4.30
+Confédération pour les appareils visés à l’al. 4.32
 6 Les
 
 autorités qui exploitent les centres de saisie biométrique et les points de
-contrôle biométrique prennent en charge les coûts d’exploitation et les coûts de remplacement des appareils.31
+contrôle biométrique prennent en charge les coûts d’exploitation et les coûts de remplacement des appareils.33
 
 Chapitre 4
 
 Emoluments
 
-Art. 4532
+Art. 4534
 
 Emoluments pour les documents d’identité
 
@@ -1098,9 +1106,33 @@ l’établissement d’un passeport provisoire dans un aéroport.
 
 2 Un émolument peut être perçu pour les prestations suivantes:
 
-a.33 les investigations supplémentaires liées à l’établissement d’un document
+a.35 les investigations supplémentaires liées à l’établissement d’un document
 d’identité ordinaire, d’un passeport biométrique ou d’un passeport provisoire
 en vertu de l’art. 6, al. 4, de l’art. 7, al. 2, ou de l’art. 17a, al. 2 ou 3;
+
+31
+32
+33
+34
+35
+
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+
+15
+
+143.11
+
+Droit de cité. Etablissement. Séjour
+
 b.
 
 le retrait d’un document d’identité;
@@ -1118,27 +1150,6 @@ Art. 47
 Montant des émoluments
 
 Le montant des émoluments figure à l’annexe 2.
-
-30
-31
-32
-33
-
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-15
-
-143.11
-
-Droit de cité. Etablissement. Séjour
-
 Art. 48
 
 Adaptation des émoluments
@@ -1188,7 +1199,7 @@ Encaissement
 
 1 Les émoluments sont versés au service compétent lors du dépôt de la demande.
 1bis Pour les passeports biométriques, le requérant verse directement au centre de
-saisie biométrique la part d’émolument qui lui revient.34
+saisie biométrique la part d’émolument qui lui revient.36
 2 Pour
 
 les passeports provisoires, le service compétent ne perçoit que sa part
@@ -1197,6 +1208,18 @@ d’émolument, le reste étant perçu par l’autorité d’établissement.
 3 Les émoluments pour d’autres prestations et les débours sont perçus par l’autorité
 
 qui fournit les prestations.
+
+36
+
+16
+
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+
+Documents d'identité - O
+
+143.11
+
 4 A l’étranger, les émoluments et les débours sont payés en monnaie locale. Le
 
 DFAE peut prévoir des dispositions dérogatoires. Les représentations déterminent le
@@ -1207,19 +1230,7 @@ Remboursement en cas de refus de documents d’identité
 
 Si le document d’identité demandé ne peut être établi, l’autorité chargée de transmettre la demande rembourse la part des frais relative à la confection selon l’annexe
 3, si celle-ci n’a pas encore eu lieu.
-
-34
-
-16
-
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-Documents d'identité - O
-
-Art. 5235
-
-143.11
+Art. 5237
 
 Prise en charge des frais en cas de défauts et de retards de livraison
 
@@ -1265,14 +1276,8 @@ confection gratuite du document d’identité.
 6 L’office tranche en cas de divergences entre l’autorité d’établissement, le centre de
 
 saisie biométrique et le centre chargé de confectionner les documents.
-Art. 53
 
-Décompte et répartition des émoluments
-
-1 La Confédération et les cantons se répartissent les émoluments.
-2 La répartition est réglée à l’annexe 3.
-
-35
+37
 
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
@@ -1283,6 +1288,13 @@ Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 
 
 Droit de cité. Etablissement. Séjour
 
+Art. 53
+
+Décompte et répartition des émoluments
+
+1 La Confédération et les cantons se répartissent les émoluments.
+2 La répartition est réglée à l’annexe 3.
+
 Chapitre 5
 
 Voies de droit
@@ -1290,7 +1302,7 @@ Voies de droit
 Art. 54
 1 Les décisions de l’autorité cantonale compétente sont susceptibles de recours
 conformément au droit cantonal applicable. Les décisions cantonales de dernière
-instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.36
+instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.38
 2 L’office
 
 est l’autorité de décision pour les documents d’identité demandés à
@@ -1342,13 +1354,9 @@ pour les présidents du Conseil national et du Conseil des Etats et pour les
 personnes exerçant une fonction aux Chambres fédérales qui voyagent à
 l’étranger dans le cadre d’une commission parlementaire.
 
-2 Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.37
-3 Le passeport diplomatique biométrique et le passeport de service biométrique sont
-
-toutefois établis:
-
-36
-37
+2 Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.39
+38
+39
 
 18
 
@@ -1361,6 +1369,9 @@ Documents d'identité - O
 
 143.11
 
+3 Le passeport diplomatique biométrique et le passeport de service biométrique sont
+
+toutefois établis:
 a.
 
 pour une durée maximale de cinq ans;
@@ -1368,11 +1379,11 @@ pour une durée maximale de cinq ans;
 b.
 
 pour une durée maximale de trois ans pour les personnes âgées de moins de
-trois ans au moment de la demande.38
+trois ans au moment de la demande.40
 
-4 Le DFAE règle les détails.39
+4 Le DFAE règle les détails.41
 
-Art. 5640
+Art. 5642
 
 Particularités
 
@@ -1394,7 +1405,7 @@ Chapitre 7
 
 Dispositions finales
 
-Art. 5841
+Art. 5843
 
 Exécution
 
@@ -1410,16 +1421,10 @@ et linguistiques de la Suisse. Il détermine le nombre et l’emplacement des ce
 saisie biométrique et, le cas échéant, des points de contrôle biométrique à l’étranger
 après avoir consulté le DFAE.
 
-4 Les cantons exploitent les centres de saisie biométrique et les points de contrôle
-
-biométrique situés sur leur territoire. La Confédération exploite les centres de saisie
-biométrique et les points de contrôle biométrique situés à l’étranger, ainsi que le
-centre de saisie et le point de contrôle visés à l’art. 56.
-
-38
-39
 40
 41
+42
+43
 
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
@@ -1436,7 +1441,12 @@ Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 
 
 Droit de cité. Etablissement. Séjour
 
-Art. 58a42
+4 Les cantons exploitent les centres de saisie biométrique et les points de contrôle
+
+biométrique situés sur leur territoire. La Confédération exploite les centres de saisie
+biométrique et les points de contrôle biométrique situés à l’étranger, ainsi que le
+centre de saisie et le point de contrôle visés à l’art. 56.
+Art. 58a44
 
 Projet pilote et rapport d’évaluation
 
@@ -1468,27 +1478,24 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-Ordonnance du 17 juillet 1959 relative aux passeports43;
+Ordonnance du 17 juillet 1959 relative aux passeports45;
 
 2.
 
-Ordonnance du 18 mai 1994 relative à la carte d’identité suisse44.
+Ordonnance du 18 mai 1994 relative à la carte d’identité suisse46.
 
 Art. 60
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil45
+1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil47
 Annexe 1, ch. 2.1
-...
-Annexe 4, ch. 3.1 à 3.1.2
-Abrogés
-
-42
-43
+…
 44
 45
+46
+47
 
 20
 
@@ -1503,15 +1510,17 @@ Documents d'identité - O
 
 143.11
 
+Annexe 4, ch. 3.1 à 3.1.2
+Abrogés
 2. Ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de
-justice et police46
+justice et police48
 Art. 11, al. 4
-...
-3. Ordonnance RIPOL du 19 juin 199547
+…
+3. Ordonnance RIPOL du 19 juin 199549
 Art. 3, al. 3, let. i
-...
+…
 4. Ordonnance du 30 janvier 1985 sur les émoluments à percevoir
-par les représentations diplomatiques et consulaires suisses48
+par les représentations diplomatiques et consulaires suisses50
 Art. 14
 Abrogé
 Art. 61
@@ -1526,7 +1535,7 @@ crite dans ISA.
 rités d’établissement sont tenues de consulter la banque de données fédérale sur la
 carte d’identité 95 et leurs registres cantonaux aussi longtemps qu’y figurent des
 enregistrements de documents d’identité valables. A cet effet, elles peuvent comparer les données d’ISA avec celles de leurs registres.
-Art. 61bis49
+Art. 61bis51
 
 Nouveau document d’identité avec nom d’alliance
 
@@ -1536,7 +1545,24 @@ nom d’alliance peut demander un nouveau document d’identité sur lequel celu
 figure, et ce à un prix réduit du fait de la déduction de la participation de la Confédération (part production et part fédérale au sens étroit; annexe 3). La présente disposition ne s’applique pas aux passeports provisoires.
 2 La présente réglementation est en vigueur jusqu’au 31 juillet 2004.
 
+48
+49
+50
+51
+
+RS 172.213.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1995 3641, 1996 2685 appendice 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3,
+2004 4813 annexe ch. 8, 2006 937. RO 2008 5013 art. 24]
+[RO 1985 294, 1988 1910, 1989 220 ch. II, 1996 2976, 1999 3480 art. 17 ch. 2,
+2000 1480, 2001 1370. RO 2004 815 art. 16]
+Introduit par le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
+
+21
+
+143.11
 Art. 62
+
+Droit de cité. Etablissement. Séjour
 
 Entrée en vigueur
 
@@ -1545,24 +1571,13 @@ Entrée en vigueur
 l’al. 2.
 2 Les art. 59 et 60 entrent en vigueur le 1er janvier 2003.
 
-46
-47
-48
-49
-
-RS 172.213.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.213.61. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1985 294, 1988 1910, 1989 220 ch. II, 1996 2976, 1999 3480 art. 17 ch. 2,
-2000 1480, 2001 1370. RO 2004 815 art. 16]
-Introduit par le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
-
-21
+22
 
 143.11
 
-Droit de cité. Etablissement. Séjour
+Documents d'identité - O
 
-Annexe 150
+Annexe 152
 (art. 30, al. 1)
 
 Autorisation de traiter ou de consulter des données enregistrées
@@ -1848,9 +1863,7 @@ d’identité + banque de données
 I. Données relatives aux documents
 d’identité
 
-50
-
-22
+52
 
 E
 
@@ -1859,9 +1872,9 @@ E
 Nouvelle teneur selon le ch. II de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
 
-143.11
+23
 
-Documents d'identité - O
+143.11
 
 DFAE Int A. ét.
 
@@ -1890,6 +1903,8 @@ Confédération
 Fedpol Doc. id
 
 Nom du champ de données
+
+Droit de cité. Etablissement. Séjour
 
 Numéro du document, let. m
 
@@ -2221,7 +2236,7 @@ E
 II. Données supplémentaires
 de la banque de données
 
-A
+24
 
 A
 
@@ -2231,14 +2246,16 @@ A
 
 A
 
-A
-
-E
 A
 
 A
 
 E
+A
+
+A
+
+E
 E
 
 A
@@ -2252,9 +2269,7 @@ A
 
 A
 
-23
-
-143.11
+DFAE Int A. ét.
 
 Cgfr
 
@@ -2265,6 +2280,20 @@ APP
 A. pol. Vérif. id.
 
 A. pol. Perte doc.
+
+Tiers
+
+DFAE Ext A. ét.
+
+Cantons
+
+Fedpol Pol
+
+Confédération
+
+Fedpol Doc. id
+
+Nom du champ de données
 
 Nom, nom avant le mariage et
 prénom(s) des parents, let. d
@@ -2449,56 +2478,42 @@ Statut du document d’identité
 
 E
 
-24
-
 A
 
 A
-
-A
-
-E
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-E
 
 A
 
 C. co.
 
-DFAE Int A. ét.
-
-Tiers
-
-DFAE Ext A. ét.
-
-Cantons
-
-Fedpol Pol
-
-Confédération
-
-Fedpol Doc. id
-
-Nom du champ de données
-
-Droit de cité. Etablissement. Séjour
+143.11
 
 Documents d'identité - O
 
+E
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+E
+
+A
+
+25
+
 143.11
+
+Droit de cité. Etablissement. Séjour
 
 Abréviations:
 Fedpol Doc. id.:
@@ -2554,13 +2569,13 @@ C. co.:
 Centre chargé de confectionner les documents d’identité
 ordinaires (art. 12, al. 1, let. c, LDI) et les passeports biométriques
 
-25
+26
 
 143.11
 
-Droit de cité. Etablissement. Séjour
+Documents d'identité - O
 
-Annexe 251
+Annexe 253
 (art. 47)
 
 Emoluments pour les documents d’identité (art. 45)
@@ -2637,9 +2652,7 @@ c.
 
 Suppléments facultatifs (al. 2)
 
-51
-
-26
+53
 
 a.
 
@@ -2675,11 +2688,13 @@ effectifs
 Nouvelle teneur selon le ch. II de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
 
+27
+
 143.11
 
-Documents d'identité - O
+Droit de cité. Etablissement. Séjour
 
-Annexe 352
+Annexe 354
 (art. 53, al. 2)
 
 Répartition des émoluments entre la Confédération et les cantons
@@ -2760,7 +2775,9 @@ Autres personnes
 34.40
 75.—
 
-52
+54
+
+28
 
 Centres de saisie
 biométrique
@@ -2772,11 +2789,3 @@ Fr.
 
 Nouvelle teneur selon le ch. II de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
-
-27
-
-143.11
-
-28
-
-Droit de cité. Etablissement. Séjour
