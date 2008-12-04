@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/325"
 title: "Ordonnance du 7 mai 2008 sur la partie nationale du Système d'information Schengen (N-SIS) et sur le bureau SIRENE (Ordonnance N-SIS)"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/325/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-325-20080601-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/325/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-325-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Ordonnance
 sur la partie nationale du Système d’information Schengen
 (N-SIS) et sur le bureau SIRENE
 (Ordonnance N-SIS)
-du 7 mai 2008 (Etat le 1er juin 2008)
+du 7 mai 2008 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
-vu les art. 355d et 355e du code pénal (CP)1,
+vu la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la
+Confédération (LSIP)1,2
 arrête:
 
 Chapitre 1
@@ -34,7 +35,7 @@ a.
 
 la responsabilité de la partie nationale du Système d’information Schengen
 (N-SIS), de l’architecture du système et du système de gestion des affaires et
-des dossiers du bureau SIRENE2;
+des dossiers du bureau SIRENE3;
 
 b.
 
@@ -73,8 +74,12 @@ sent pas autrement.
 
 RO 2008 2229
 1
-RS 311.0
+RS 361
 2
+Nouvelle teneur selon le ch. I 21 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+3
 Supplementary Information REquest at the National Entry (informations supplémentaires
 requises à l’entrée nationale).
 
@@ -144,23 +149,24 @@ copie des blocs de données figurant dans le système central de l’UE.
 2 Il communique avec le système central géré par l’UE par un réseau crypté.
 3 La copie nationale sert notamment à la consultation en procédure automatisée.
 4 Les données du SIS sont traités dans le N-SIS.
-5 L’accès aux données du N-SIS s’opère:
-
-a.
 
 2
-
-par le biais du système de recherches informatisées de police (RIPOL) au
-sens de l’art. 349 CP;
 
 Ordonnance N-SIS
 
 362.0
 
+5 L’accès aux données du N-SIS s’opère:
+
+a.
+
+par le biais du système de recherches informatisées de police (RIPOL) au
+sens de l’art. 349 du code pénal (CP)4;
+
 b.
 
 par le biais du système d’information central sur la migration (SYMIC) au
-sens de l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile3;
+sens de l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile5;
 
 c.
 
@@ -207,11 +213,23 @@ Art. 6
 
 Autorités habilitées à transmettre des communications
 
-1 Afin d’accomplir leurs tâches selon l’art. 355d, al. 2, CP, les autorités suivantes
+1 Afin d’accomplir leurs tâches selon l’art. 355d, al. 2, CP6, les autorités suivantes
 
 sont habilitées à annoncer des signalements en vue de leur diffusion dans le SIS:
 
+4
+5
+6
+
+RS 311.0
+RS 142.51
+RS 311.0
+
 3
+
+362.0
+
+Coordination et prestation de service de la police
 
 a.
 
@@ -223,25 +241,17 @@ les autorités judiciaires cantonales, les autorités chargées des successions 
 les autorités tutélaires, pour autant qu’elles accomplissent des tâches qui leur
 incombent en vertu de l’art. 355d, al. 2, let. c et d, CP.
 
-RS 142.51
-
-3
-
-362.0
-
-Coordination et prestation de service de la police
-
 Art. 7
 
 Services disposant d’un droit d’accès
 
-1 Afin d’accomplir les tâches définies à l’art. 355d, al. 2, CP, les services suivants
+1 Afin d’accomplir les tâches définies à l’art. 355d, al. 2, CP7, les services suivants
 
 peuvent accéder en ligne aux données du SIS:
 
-4
-5
-6
+7
+8
+9
 
 4
 
@@ -250,11 +260,11 @@ a.
 auprès de fedpol:
 1. le Service d’analyse et de prévention (SAP):
 – pour vérifier les mesures d’éloignement prises en vue de sauvegarder la sécurité intérieure et extérieure de la Suisse conformément à l’art. 67, al. 2, de la loi fédérale du 16 décembre 2005 sur
-les étrangers (LEtr)4
+les étrangers (LEtr)8
 – pour établir le lieu de séjour de personnes et la localisation de
 véhicules, conformément aux tâches qui lui incombent en vertu de
 la loi fédérale du 21 mars 1997 instituant des mesures visant au
-maintien de la sûreté intérieure5,
+maintien de la sûreté intérieure9,
 2. le service responsable du système de recherches RIPOL (Section
 Recherches RIPOL): exclusivement pour contrôler et émettre des signalements de personnes et d’objets dans le SIS,
 3. les services chargés de l’échange de la correspondance avec Interpol, la
@@ -276,27 +286,24 @@ le Ministère public de la Confédération: exclusivement dans le cadre de ses
 compétences en matière de lutte contre les crimes et les délits internationaux
 et pour poursuivre des délits soumis à la juridiction fédérale;
 
+RS 311.0
+RS 142.20
+RS 120
+
+Ordonnance N-SIS
+
+362.0
+
 c.
 
 auprès de l’Office fédéral de la justice (OFJ):
 1. le domaine de direction Entraide judiciaire internationale: exclusivement dans le cadre de procédures d’entraide judiciaire internationale en
 vertu de la loi fédérale du 20 mars 1981 sur l’entraide internationale en
-matière pénale6,
-
-RS 142.20
-RS 120
-RS 351.1
-
-Ordonnance N-SIS
-
-2.
-
-362.0
-
-l’autorité centrale en matière d’enlèvement international d’enfants:
+matière pénale10,
+2. l’autorité centrale en matière d’enlèvement international d’enfants:
 exclusivement dans le cadre de ses tâches en vertu de la Convention du
 25 octobre 1980 sur les aspects civils de l’enlèvement international
-d’enfants7;
+d’enfants11;
 
 d.
 
@@ -343,6 +350,18 @@ des preuves dans le cadre de procédures pénales.
 
 du SIS sont réglés de manière exhaustive à l’annexe 2.
 
+10
+11
+
+RS 351.1
+RS 0.211.230.02
+
+5
+
+362.0
+
+Coordination et prestation de service de la police
+
 Chapitre 4
 
 Bureau SIRENE
@@ -353,20 +372,8 @@ Organisation
 
 1 Fedpol gère le bureau SIRENE de la Suisse conformément aux dispositions du
 
-manuel SIRENE8. Il peut édicter d’autres directives d’ordre organisationnel et
+manuel SIRENE12. Il peut édicter d’autres directives d’ordre organisationnel et
 technique qui précisent les tâches du bureau SIRENE.
-7
-8
-
-RS 0.211.230.02
-JO L 317 du 16.11.2006, p. 43
-
-5
-
-362.0
-
-Coordination et prestation de service de la police
-
 2 Le bureau SIRENE est le point de contact:
 
 a.
@@ -385,6 +392,8 @@ Art. 9
 Tâches
 
 Le bureau SIRENE accomplit les tâches suivantes:
+
+12
 
 6
 
@@ -437,6 +446,12 @@ j.
 
 il réceptionne, échange et conserve les informations supplémentaires;
 
+JO L 317 du 16.11.2006, p. 43
+
+Ordonnance N-SIS
+
+362.0
+
 k.
 
 il conseille et soutient les autorités fédérales et cantonales pour les questions
@@ -445,10 +460,6 @@ liées au SIS;
 l.
 
 il met en relation des signalements selon l’art. 14.
-
-Ordonnance N-SIS
-
-362.0
 
 Chapitre 5
 Partie nationale du Système d’information Schengen (N-SIS)
@@ -514,6 +525,12 @@ c.
 
 des intérêts nationaux prépondérants.
 
+7
+
+362.0
+
+Coordination et prestation de service de la police
+
 2 Il demande que le signalement d’une personne en vue de l’arrestation aux fins
 
 d’extradition soit marqué lorsqu’un motif de refus de l’extradition peut être invoqué
@@ -522,13 +539,6 @@ l’extradition.
 3 Le signalement entrant d’une personne ou d’un objet émis aux fins de contrôle
 
 ciblé doit être marqué dans tous les cas.
-
-7
-
-362.0
-
-Coordination et prestation de service de la police
-
 4 L’indicateur signifie que la mesure demandée dans le signalement ne sera pas
 
 exécutée en Suisse.
@@ -591,6 +601,10 @@ questions relatives à l’application du droit à l’information.
 d’informations supplémentaires a lieu exclusivement dans des cas
 d’espèce. L’art. 26 est réservé.
 
+8
+
+Ordonnance N-SIS
+
 Section 2
 
 Procédure
@@ -599,6 +613,8 @@ Art. 16
 
 Signalements de personnes
 
+362.0
+
 1 Les autorités habilitées à fournir des communications transmettent une demande
 
 écrite de signalement, accompagnée de tous les documents pertinents, à la Section
@@ -606,12 +622,6 @@ Recherches RIPOL.
 2 La Section Recherches RIPOL transmet au bureau SIRENE les indications néces-
 
 saires à l’émission du signalement dans le SIS.
-8
-
-Ordonnance N-SIS
-
-362.0
-
 3 Dans les cas urgents en dehors des heures de bureau, l’autorité au sens de l’al. 1
 
 peut directement adresser au bureau SIRENE sa demande de signalement accompagnée des documents nécessaires.
@@ -637,22 +647,36 @@ ches RIPOL émet les données dans le SIS.
 
 qui ont été saisis dans le RIPOL par le biais de l’un des systèmes d’information
 suivants:
+
+13
+14
+15
+
 a.
 
 le registre automatisé des véhicules et des détenteurs de véhicules (MOFIS)
-au sens de l’art. 104a de la loi fédérale du 19 décembre 1958 sur la circulation routière9;
+au sens de l’art. 104a de la loi fédérale du 19 décembre 1958 sur la circulation routière13;
 
 b.
 
 le système d’information relatif aux documents d’identité (ISA) ou le système d’information relatif à la carte d’identité (CI 95) au sens de l’art. 11 de
-la loi fédérale du 22 juin 2001 sur les documents d’identité10;
+la loi fédérale du 22 juin 2001 sur les documents d’identité14;
 
 c.
 
 le système d’information sur les documents de voyage (ISR) au sens de
-l’art. 111 LEtr11.
+l’art. 111 LEtr15.
 
+RS 741.01
+RS 143.1
+RS 142.20
+
+9
+
+362.0
 Art. 18
+
+Coordination et prestation de service de la police
 
 Procédure en cas de réponse positive en Suisse
 
@@ -661,11 +685,6 @@ Procédure en cas de réponse positive en Suisse
 réponse positive, l’autorité qui interroge le système contacte immédiatement le
 bureau SIRENE. Elle lui transmet par écrit toutes les informations nécessaires liées
 au signalement, notamment:
-
-9
-10
-11
-
 a.
 
 les données personnelles ou les éléments permettant l’identification des
@@ -678,16 +697,6 @@ le moment et les circonstances de l’interrogation du système;
 c.
 
 les mesures prises.
-
-RS 741.01
-RS 143.1
-RS 142.20
-
-9
-
-362.0
-
-Coordination et prestation de service de la police
 
 2 Sur demande de l’autorité qui a procédé à l’interrogation, le bureau SIRENE
 
@@ -720,32 +729,28 @@ Condition
 Les ressortissants d’Etats tiers ne peuvent être signalés aux fins de non-admission
 que si une interdiction d’entrée a été prononcée par une autorité administrative ou
 judiciaire.
+
+10
+
+Ordonnance N-SIS
+
 Art. 21
+
+362.0
 
 Procédure de signalement
 
 1 L’ODM enregistre dans le SIS les signalements aux fins de non-admission à l’en-
 
 contre de ressortissants d’Etats tiers lorsqu’il prononce une interdiction d’entrée au
-sens de l’art. 67, al. 1, LEtr12.
+sens de l’art. 67, al. 1, LEtr16.
 2 La procédure de signalement prévue à l’art. 16 s’applique pour les interdictions
 
 d’entrée prononcées par le SAP selon l’art. 67, al. 2, LEtr.
 3 L’ODM et le SAP veillent à ce que le bureau SIRENE reçoive en temps utile les
 
 documents nécessaires liés aux interdictions d’entrée aux fins de l’échange d’informations supplémentaires au sens de l’art. 15.
-
-12
-
-10
-
-RS 142.20
-
-Ordonnance N-SIS
-
 Art. 22
-
-362.0
 
 Mesures
 
@@ -754,14 +759,14 @@ Mesures
 toire est refusée, dans la mesure où la procédure prévue à l’al. 3 ne s’applique pas.
 2 En cas de réponse positive à une interrogation en Suisse, l’ODM et les services
 
-cantonaux chargés de l’exécution de la LEtr13 déterminent la mesure à prendre dans
+cantonaux chargés de l’exécution de la LEtr17 déterminent la mesure à prendre dans
 le cas d’espèce en vertu des dispositions applicables, dans la mesure où la procédure
 prévue à l’al. 3 ne s’applique pas.
 3 Lorsque des ressortissants d’Etats tiers qui jouissent de la libre circulation des
 personnes en vertu de l’accord du 21 juin 1999 entre la Confédération suisse d’une
 part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre
-circulation des personnes14 ou de la Convention du 4 janvier 1960 instituant
-l’Association européenne de libre-échange15 font l’objet d’un signalement, le bureau
+circulation des personnes18 ou de la Convention du 4 janvier 1960 instituant
+l’Association européenne de libre-échange19 font l’objet d’un signalement, le bureau
 SIRENE s’accorde avec le bureau SIRENE de l’Etat Schengen qui a émis le signalement sur les mesures à mettre en œuvre.
 
 Section 2
@@ -773,6 +778,12 @@ Conditions
 
 Le signalement de personnes en vue de l’arrestation aux fins d’extradition ne peut
 avoir lieu que:
+
+16
+17
+18
+19
+
 a.
 
 sur demande de l’OFJ;
@@ -782,7 +793,17 @@ b.
 si un mandat d’arrêt, un acte ayant la même force ou un jugement exécutoire
 existe.
 
+RS 142.20
+RS 142.20
+RS 0.142.112.681
+RS 0.632.31
+
+11
+
+362.0
 Art. 24
+
+Coordination et prestation de service de la police
 
 Procédure de signalement
 
@@ -798,21 +819,7 @@ plets ou lacunaires, il en informe immédiatement l’OFJ.
 4 L’OFJ veille à ce que le bureau SIRENE puisse en tout temps consulter les docu-
 
 ments originaux aux fins de l’échange d’informations supplémentaires.
-
-13
-14
-15
-
-RS 142.20
-RS 0.142.112.681
-RS 0.632.31
-
-11
-
-362.0
 Art. 25
-
-Coordination et prestation de service de la police
 
 Procédure d’urgence
 
@@ -863,17 +870,20 @@ compris le moment, le lieu et le degré de participation.
 3 Il peut aussi transmettre les autres éléments mentionnés à l’annexe 3 à tous les
 
 Etats Schengen, en même temps que le signalement.
+
+12
+
+Ordonnance N-SIS
+
 Art. 27
+
+362.0
 
 Conversion des signalements marqués
 
 Si un Etat Schengen demande qu’un indicateur soit apposé à un signalement sortant,
 le bureau SIRENE transforme, en accord avec l’OFJ, le signalement de cet Etat en
 un signalement aux fins de recherche du lieu de séjour d’une personne.
-
-12
-
-Ordonnance N-SIS
 
 Section 3
 
@@ -882,8 +892,6 @@ Signalement de personnes disparues
 Art. 28
 
 Personnes disparues
-
-362.0
 
 Une personne peut être signalée dans le SIS en tant que:
 a.
@@ -1013,7 +1021,7 @@ Ordonnance N-SIS
 
 4 Sont des infractions graves au sens des al. 2 et 3 les infractions visées à l’art. 4,
 
-al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète16.
+al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète20.
 Art. 34
 
 Mesures
@@ -1065,7 +1073,7 @@ Conditions
 Les objets suivants peuvent être signalés en vue de leur saisie ou de la sauvegarde de
 preuves dans des procédures pénales:
 
-16
+20
 
 a.
 
@@ -1152,7 +1160,7 @@ prévention d’une infraction grave.
 
 3 Sont des infractions graves au sens de l’al. 2, let. c, les infractions visées à l’art. 4,
 
-al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète17.
+al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète21.
 Art. 39
 
 Qualité des données
@@ -1167,7 +1175,7 @@ données incorrectes ou qui ne sont pas traitées conformément au droit, il pre
 immédiatement les mesures nécessaires en vue de les adapter. Pour les signalements
 entrants, il transmet l’information à l’Etat Schengen qui a émis le signalement dans
 les dix jours.
-17
+21
 
 16
 
@@ -1203,7 +1211,7 @@ Signalements multiples
 1 Une personne ne peut faire l’objet que d’un signalement sortant dans le SIS.
 2 S’il apparaît, lors du signalement d’une personne, que celle-ci fait déjà l’objet d’un
 
-signalement sortant dans le SIS, le bureau SIRENE recherche le signalement prioritaire selon le manuel SIRENE18 et d’entente avec les autorités responsables des
+signalement sortant dans le SIS, le bureau SIRENE recherche le signalement prioritaire selon le manuel SIRENE22 et d’entente avec les autorités responsables des
 signalements.
 3 S’il apparaît, lors du signalement d’une personne, que celle-ci fait déjà l’objet d’un
 
@@ -1225,7 +1233,7 @@ Données complémentaires pour traiter les cas d’usurpation d’identité
 dans la mesure où elle a donné son accord exprès.
 2 Les données complémentaires ne peuvent être utilisées qu’aux fins suivantes:
 
-18
+22
 
 a.
 
@@ -1446,7 +1454,7 @@ Droit d’être informé lors d’une décision de non-admission
 1 Les ressortissants d’Etats tiers qui font l’objet d’un signalement aux fins de non-
 
 admission reçoivent les informations mentionnées à l’art. 8 de la loi fédérale du
-19 juin 1992 sur la protection des données (LPD)19.
+19 juin 1992 sur la protection des données (LPD)23.
 2 Le SAP ou l’ODM transmettent ces informations d’office et par écrit lors de la
 
 notification de la décision de non-admission selon l’art. 20.
@@ -1454,7 +1462,7 @@ notification de la décision de non-admission selon l’art. 20.
 
 suivants:
 
-19
+23
 
 20
 
@@ -1483,7 +1491,7 @@ Art. 51
 Dommages-intérêts
 
 La responsabilité en cas de dommages liés à l’exploitation du SIS se fonde sur les
-art. 19a à 19c de la loi du 14 mars 1958 sur la responsabilité20.
+art. 19a à 19c de la loi du 14 mars 1958 sur la responsabilité24.
 
 Section 3
 Sécurité des données, conseillers à la protection des données et
@@ -1497,11 +1505,11 @@ Sécurité des données
 a.
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données21;
+données25;
 
 b.
 
-la section relative à la sécurité informatique de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale22;
+la section relative à la sécurité informatique de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale26;
 
 c.
 
@@ -1523,9 +1531,9 @@ données en coordonnant l’exécution des tâches des conseillers à la protect
 données des offices du département concernés.
 2 Les conseillers à la protection des données des offices concernés veillent:
 
-20
-21
-22
+24
+25
+26
 
 a.
 
@@ -1601,23 +1609,23 @@ Annexe 1
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-23
-24
-25
-26
 27
+28
+29
+30
+31
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS) 23;
+Schengen (AAS) 27;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs24;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs28;
 
 c.
 
@@ -1625,13 +1633,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège25;
+d’asile introduite en Suisse, en Islande ou en Norvège29;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne26;
+instituant la Communauté européenne30;
 
 e.
 
@@ -1639,7 +1647,7 @@ Protocole du 28 février 2008 entre l’Union européenne, la Communauté
 européenne, la Suisse et la Principauté de Liechtenstein sur l’adhésion de la
 Principauté de Liechtenstein à l’accord entre la Confédération suisse,
 l’Union européenne et la Communauté européenne sur l’association de la
-Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen27.
+Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen31.
 
 RS 0.360.268.1
 RS 0.360.268.10
