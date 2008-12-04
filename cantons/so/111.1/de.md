@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/76261/de"
+version: "2008-12-05"
+source: "https://www.lexfind.ch/tolv/76264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "pdf"
 ---
 
 111.1
 Verfassung des Kantons Solothurn
-Vom 8. Juni 1986 (Stand 1. November 2005)
+Vom 8. Juni 1986 (Stand 5. Dezember 2008)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -1084,8 +1084,9 @@ Art. 80.
 Finanzbefugnisse
 1
 Der Regierungsrat kann neue einmalige Ausgaben bis zum Betrag von
-50’000 Franken und jährlich wiederkehrende Ausgaben bis zum Betrag von
-10’000 Franken beschliessen.
+250'000 Franken und jährlich wiederkehrende Ausgaben bis zum Betrag
+3
+von 50'000 Franken beschliessen. )
 2
 Er kann Anleihen aufnehmen und erneuern.
 3
@@ -1095,7 +1096,7 @@ Art. 81.
 Leitung der Verwaltung
 1
 Der Regierungsrat bestimmt im Rahmen von Verfassung und Gesetz die
-zweckmässige Organisation der Verwaltung. Er sorgt für einen rechtmä3
+zweckmässige Organisation der Verwaltung. Er sorgt für einen rechtmä4
 ssigen und wirkungsorientierten Dienst an der Öffentlichkeit. )
 2
 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden. Art. 88 Absatz 3 gilt sinngemäss.
@@ -1111,7 +1112,8 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
@@ -1119,6 +1121,7 @@ ________________
 
 § 78 Absatz 2 erster Satz Fassung vom 16. Mai 2004.
 Artikel 79 Absatz 3 Fassung vom 29. Juni 2003.
+Artikel 80 Absatz 1 Fassung vom 30. November 2008.
 Artikel 81 Absatz 1 Fassung vom 16. Mai 2004.
 
 111.1
@@ -1703,20 +1706,9 @@ II. Übergangsbestimmungen
 Art. 140. Inkrafttreten
 1
 Die Verfassung tritt am 1. Januar 1988 in Kraft ).
-Art. 141. Aufhebung bisherigen Rechts
-1
-2
-Die Verfassung des Kantons Solothurn vom 23. Oktober 1887 ) ist aufgehoben. Davon ausgenommen sind die Art. 24, 26, 27 und 28, die längstens
-bis zur Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
-2
-Bestimmungen im bisherigen Recht, die der vorliegenden Verfassung
-widersprechen, sind aufgehoben.
+
 ________________
 1
-
-)
-
-2
 
 )
 
@@ -1737,12 +1729,20 @@ Jugendanwaltschaft am 1. Januar 2006);
 - 29. Juni 2003 am 3. Mai 2005;
 - 16. Mai 2004 am 1. August 2005;
 - 28. November 2004 am 1. August 2005;
-- 25. September 2005 am 1. November 2005.
-GS 60,47.
+- 25. September 2005 am 1. November 2005;
+- 30. November 2008 am 5. Dezember 2008.
 
 29
 
 111.1
+Art. 141. Aufhebung bisherigen Rechts
+1
+1
+Die Verfassung des Kantons Solothurn vom 23. Oktober 1887 ) ist aufgehoben. Davon ausgenommen sind die Art. 24, 26, 27 und 28, die längstens
+bis zur Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
+2
+Bestimmungen im bisherigen Recht, die der vorliegenden Verfassung
+widersprechen, sind aufgehoben.
 Art. 142. Beschränkte Weitergeltung bisherigen Rechts
 1
 Erlasse, die von einer nicht mehr zuständigen Behörde oder in einem
@@ -1777,16 +1777,23 @@ die Organisation und das Verfahren.
 3
 Strafverfahren, die am 1. Januar 1988 beim Schwurgericht hängig sind,
 richten sich nach altem Recht.
+
+________________
+1
+
+)
+
+30
+
+GS 60,47.
+
+111.1
 Art. 148. Unvereinbarkeit für Richter
 Bis zur Anpassung des Gesetzes über die Gerichtsorganisation dürfen dem
 gleichen Gericht nicht angehören:
 a) Personen, die in gerader Linie oder bis und mit dem dritten Grad der
 Seitenlinie blutsverwandt oder verschwägert sind;
 b) Ehegatten sowie Ehegatten von Geschwistern.
-
-30
-
-111.1
 1
 
 Art. 149. ) Privatisierung der Kantonalbank
@@ -1824,6 +1831,7 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 - 29. Juni 2003 am 3. März 2004 (SR), 10. März 2004 (NR);
 - 16. Mai 2004 am 8. März 2005 (SR), 14. März 2005 (NR);
 - 28. November 2004 am 5. Oktober 2005 (SR), 6. Oktober 2004 (NR);
-- 25. September 2005 am 9. Juni 2006 (SR), 12. Juni 2006 (NR).
+- 25. September 2005 am 9. Juni 2006 (SR), 12. Juni 2006 (NR);
+- 30. November 2008 am ... (noch ausstehend).
 
 31
