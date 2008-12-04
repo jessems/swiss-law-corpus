@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880"
 title: "Ordonnance du 24 octobre 1979 concernant la justice pénale militaire (OJPM)"
 short: "OJPM"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20080101-fr-pdf-a.pdf"
+version: "2008-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1880_1880_1880/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1880_1880_1880-20081205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant la justice pénale militaire
 322.2
 
 (OJPM)
-du 24 octobre 1979 (Etat le 1er janvier 2008)
+du 24 octobre 1979 (Etat le 5 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 81, al. 5, 195, al. 5, 199 et 214 du code pénal militaire du 13 juin 1927 (CPM)1,
@@ -55,8 +55,8 @@ RS 510.10
 [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
 1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2,
 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41,
-2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir
-actuellement la loi du 18 mars 2005 (RS 631.0)
+2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
+Voir actuellement la loi du 18 mars 2005 (RS 631.0)
 5
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
@@ -481,7 +481,7 @@ Par l’auditeur:
 1. le renvoi du prévenu devant le tribunal militaire dans les cas graves
 (p. ex., d’espionnage, d’homicide) ainsi que dans les procédures dirigées contre des officiers et des sous-officiers supérieurs, avec remise
 simultanée d’une copie de l’acte d’accusation;
-2. ...35;
+2. …35;
 
 le dépôt et le retrait des recours en appel et en cassation;
 
@@ -624,29 +624,28 @@ Recherches
 1 Les organes de la police civile peuvent être engagés pour participer aux recherches;
 
 les relations s’établissent directement.
-2 L’ordre de recherches publiques communiqué par la presse, la radio ou la télévi-
+2 L’ordre de recherches publiques communiqué par la presse, la radio ou la télé-
 
-sion ne peut être donné qu’avec l’assentiment de l’auditeur en chef.
+vision ne peut être donné qu’avec l’assentiment de l’auditeur en chef.
 Art. 29
 
 Signalements
 
 1 Les présidents des tribunaux militaires d’appel et des tribunaux militaires ainsi que
 
-les juges d’instruction peuvent ordonner des signalements au Répertoire suisse des
-signalements39.
-2 La chancellerie du tribunal compétent se charge des relations avec le Répertoire
+les juges d’instruction peuvent ordonner des signalements au RIPOL.39
+2 La chancellerie du tribunal compétent se charge des relations avec le RIPOL. 40
 
-suisse des signalements.40
 39
 
 40
 
-Nouvelle expression selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4541). Il a été tenu compte de cette modification dans tout le
-présent texte
-Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4541).
+Nouvelle teneur selon le ch. I 10 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. I 10 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 
 9
 
@@ -662,9 +661,9 @@ Art. 30
 
 Révocation des signalements
 
-1 Les signalements au Répertoire suisse des signalements42 doivent être révoqués
+1 Les signalements au RIPOL doivent être révoqués lorsqu’ils n’ont plus leur raison
 
-lorsqu’ils n’ont plus leur raison d’être (arrestation, non-lieu, acquittement, etc.).
+d’être (arrestation, non-lieu, acquittement, etc.). 42
 2 La révocation d’un signalement est ordonnée:
 
 a.
@@ -703,14 +702,10 @@ Premier interrogatoire en cas de détention
 L’officier de la justice militaire qui a ordonné le signalement sous mandat d’arrêt
 fait en sorte qu’on puisse l’atteindre immédiatement en cas d’arrestation de la personne signalée. Si cet officier est inatteignable, le juge d’instruction de permanence
 est compétent pour procéder au premier interrogatoire.
-Art. 33
 
-Détention préventive
-
-1 Le détenu est soumis au règlement de la prison.
-2 La caisse du tribunal verse aux cantons la même indemnité que pour les détenus.
 41
 42
+
 43
 44
 
@@ -718,8 +713,9 @@ Détention préventive
 
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
-Nouveau terme selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4541).
+Nouvelle teneur selon le ch. I 10 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4541).
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1er janv. 2004
@@ -728,6 +724,13 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2003, en vigueur depuis le 1e
 322.2
 
 Ordonnance
+
+Art. 33
+
+Détention préventive
+
+1 Le détenu est soumis au règlement de la prison.
+2 La caisse du tribunal verse aux cantons la même indemnité que pour les détenus.
 
 Section 4
 
@@ -1358,10 +1361,10 @@ Communication de jugements à l’étranger
 Les jugements à notifier à l’étranger doivent être remis à l’Office de l’auditeur en
 chef qui se charge de les transmettre.
 
-Section 369 ...
+Section 369 …
 Art. 63
 
-Section 470 ...
+Section 470 …
 Art. 64 et 65
 
 68
@@ -1473,9 +1476,7 @@ Signalement en vue de l’exécution du jugement75
 1 Le signalement en vue de l’exécution du jugement incombe au canton chargé de
 
 l’exécution.
-2
-
-...76
+2 …76
 
 Art. 73
 
@@ -1540,10 +1541,10 @@ militaire compétent en raison du lieu (for du lieu de commission) pour la pours
 le jugement d’actes délictueux.
 2 Les art. 221 et 222 CPM et l’art. 46 de la présente ordonnance sont applicables.
 
-Section 280 ...
+Section 280 …
 Art. 78 à 85
 
-Section 381 ...
+Section 381 …
 Art. 86 à 90
 
 Chapitre 2
