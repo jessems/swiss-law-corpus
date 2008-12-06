@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006"
 title: "Protocole du 1<sup>er</sup> décembre 1986 relatif aux privilèges et immunités de l'Organisation européenne pour l'exploitation de satellites météorologiques (EUMETSAT)"
 short: "EUMETSAT"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20040101-fr-pdf-a.pdf"
+version: "2008-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20081207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20081207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu à Darmstadt le 1er décembre 1986
 Instrument de ratification déposé par la Suisse le 23 mars 1992
 Entré en vigueur pour la Suisse le 22 avril 1992
 
-(Etat le 18 janvier 2005)
+(Etat le 7 décembre 2008)
 
 Les Etats Parties à la Convention
 Les Etats parties à la Convention portant création d’une Organisation européenne
@@ -44,8 +44,10 @@ L’expression «Etat membre» désigne tout Etat partie à la Convention;
 
 b)
 
-Le terme «archives» désigne l’ensemble des dossiers, y compris la correspondance, les documents, les manuscrits, les photographies, les films, les enregistrements optiques et magnétiques, les enregistrements de données et les
-programmes informatiques appartenant à EUMETSAT ou détenus par elle;
+Le terme «archives» désigne l’ensemble des dossiers, y compris la correspondance, les documents, les manuscrits, les photographies, les films, les
+enregistrements optiques et magnétiques, les enregistrements de données et
+les programmes informatiques appartenant à EUMETSAT ou détenus par
+elle;
 
 c)
 
@@ -57,11 +59,6 @@ d)
 Le terme «biens» désigne tout ce sur quoi un droit de propriété peut
 s’exercer, y compris les droits contractuels;
 
-e)
-
-Le terme «représentants» des Etats membres désigne les représentants et
-leurs conseillers;
-
 RO 1992 1006
 1
 RS 0.425.43
@@ -72,8 +69,12 @@ Nouvelle teneur selon la D du 26 juin 2001, en vigueur depuis le 1er janv. 2004
 1
 
 0.192.110.942.6
+e)
 
 Organisations internationales
+
+Le terme «représentants» des Etats membres désigne les représentants et
+leurs conseillers;
 
 f)3 L’expression «membres du personnel» désigne le Directeur général et toutes
 les personnes employées par EUMETSAT à titre permanent, qui sont soumises à son Statut du personnel;
@@ -133,7 +134,6 @@ intentée par EUMETSAT;
 f)
 
 en cas d’activité commerciale qu’EUMETSAT pourrait entreprendre.
-
 Nouvelle teneur selon la D du 26 juin 2001, en vigueur depuis le 1er janv. 2004
 (RO 2005 107).
 Nouvelle teneur selon la D du 26 juin 2001, en vigueur depuis le 1er janv. 2004
@@ -175,9 +175,10 @@ Art. 6
 
 Fonds, devises et numéraires
 
-EUMETSAT peut recevoir et détenir tous fonds, devises, numéraires et valeurs mobilières. Elle peut en disposer librement pour toutes ses activités officielles et avoir
-des comptes en n’importe quelle monnaie dans la mesure nécessaire pour faire face à
-ses engagements.
+EUMETSAT peut recevoir et détenir tous fonds, devises, numéraires et valeurs
+mobilières. Elle peut en disposer librement pour toutes ses activités officielles et
+avoir des comptes en n’importe quelle monnaie dans la mesure nécessaire pour faire
+face à ses engagements.
 Art. 7
 
 Communications
@@ -368,7 +369,8 @@ immunité de juridiction, même après la fin de leur mission, pour les actes, y
 compris leurs paroles et écrits, accomplis par eux dans l’exercice de leurs
 fonctions; cette immunité ne joue cependant pas dans le cas d’infraction à la
 réglementation de la circulation des véhicules commise par un expert ou de
-dommage causé par un véhicule ou par un autre moyen de transport lui appartenant ou conduit par lui;
+dommage causé par un véhicule ou par un autre moyen de transport lui
+appartenant ou conduit par lui;
 
 b)
 
@@ -529,7 +531,8 @@ pour l’exploitation de satellites météorologiques (EUMETSAT)
 
 0.192.110.942.6
 
-Le Gouvernement suisse notifie à tous les Etats qui ont signé ou adhéré à la Convention et au Directeur général d’EUMETSAT les signatures, le dépôt de chaque instrument de ratification, d’acceptation, d’approbation ou d’adhésion, l’entrée en vigueur du présent Protocole, toute dénonciation du présent Protocole ainsi que son
+Le Gouvernement suisse notifie à tous les Etats qui ont signé ou adhéré à la Convention et au Directeur général d’EUMETSAT les signatures, le dépôt de chaque instrument de ratification, d’acceptation, d’approbation ou d’adhésion, l’entrée en
+vigueur du présent Protocole, toute dénonciation du présent Protocole ainsi que son
 expiration. Dès l’entrée en vigueur du présent Protocole, le dépositaire le fait enregistrer auprès du Secrétaire général de l’Organisation des Nations Unies, conformément à l’Art. 102 de la Charte des Nations Unies11.12
 (3) Le présent Protocole entre en vigueur trente jours après que six Etats l’ont signé
 sans réserve de ratification, d’acceptation ou d’approbation ou ont déposé leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -541,7 +544,8 @@ d’adhésion, trente jours après la date de la signature ou du dépôt de ces 
 (6)13 Toute dénonciation de la Convention par un Etat membre, conformément à
 l’Art. 19 de la Convention, entraîne automatiquement dénonciation par cet Etat du
 présent Protocole.
-En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
+En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés à cet effet, ont
+signé le présent Protocole.
 Fait à Darmstadt le 1er décembre 1986 dans les langues anglaise et française, ces
 deux textes faisant également foi, en un exemplaire original unique qui sera déposé
 dans les archives du Gouvernement de la Confédération suisse, lequel en délivrera
@@ -564,13 +568,16 @@ Nouvelle teneur selon la D du 26 juin 2001, en vigueur depuis le 1er janv. 2004
 
 Organisations internationales
 
-Champ d’application du protocole le 9 mars 2004
+Champ d'application le 7 décembre 200814
 Etats parties
 
 Ratification
 Adhésion (A)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
 
 Allemagne*
 Autriche
@@ -580,57 +587,52 @@ Espagne*
 Finlande
 France
 Grèce
+Hongrie
 Irlande
 Italie*
 Luxembourg
 Norvège
-Pays-Bas*
+Pays-Bas
 Portugal*
-Royaume-Uni*
+Royaume-Uni* a
+Slovaquie
+Slovénie
 Suède
 Suisse*
 Turquie*
 
-9 novembre
-29 décembre
+9 novembre 1989
+29 décembre 1993 A
 21 janvier
+1992
 14 mars
-27 novembre
+1988 Si
+27 novembre 1991
 6 octobre
-27 novembre
-17 septembre
+1988
+27 novembre 1989
+17 septembre 2002 A
+7 novembre 2008 A
 18 août
+1993
 30 mars
+1993
 9 juillet
-1er décembre
-6 décembre
+2002 A
+1er décembre 1986 Si
+6 décembre 1988 Si
 7 février
-17 octobre
-1er septembre
-23 mars
-3 juillet
-
-*
-
-Entrée en vigueur
-
-1989
-1993 A
-1992
-1988 Si
-1991
-1988
-1989
-2002 A
-1993
-1993
-2002 A
-1986 Si
-1988 Si
 1996 A
+17 octobre
 1988
-1987
+24 janvier
+2006 A
+19 février
+2008 A
+1er septembre 1987
+23 mars
 1992
+3 juillet
 2000
 
 9 décembre
@@ -641,6 +643,7 @@ Entrée en vigueur
 5 janvier
 27 décembre
 17 octobre
+7 décembre
 17 septembre
 29 avril
 8 août
@@ -648,9 +651,15 @@ Entrée en vigueur
 5 janvier
 8 mars
 5 janvier
+23 février
+20 mars
 5 janvier
 22 avril
 2 août
+
+*
+
+a
 
 1989
 1994
@@ -660,6 +669,7 @@ Entrée en vigueur
 1989
 1989
 2002
+2008
 1993
 1993
 2002
@@ -667,15 +677,17 @@ Entrée en vigueur
 1989
 1996
 1989
+2006
+2008
 1989
 1992
 2000
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
-Les textes peuvent être consultés auprès de la Section des traités internationaux, Direction
-du droit international public, Département fédéral des affaires étrangères, 3003 Berne
-(DV-STAATSVERTRAEGE@eda.admin.ch
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes peuvent être obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Applicable seulement au Royaume-Uni de Grande-Bretagne et d'Irlande du Nord.
 
 Réserves et déclarations
 Suisse
@@ -683,4 +695,9 @@ La Suisse considère que l’impôt sur le chiffre d’affaires identifiable, au
 l’art. 5, est celui qui frappe la livraison à EUMETSAT de marchandises d’une valeur
 supérieure à 500 francs suisses.
 
+14
+
 10
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
