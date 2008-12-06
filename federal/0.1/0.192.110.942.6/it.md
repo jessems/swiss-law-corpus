@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006"
 title: "Protocollo del 1<sup>o</sup> dicembre 1986 relativo ai privilegi e alle immunità dell'Organizzazione europea per l'esercizio di satelliti meteorologici (EUMETSAT)"
 short: "EUMETSAT"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20040101-it-pdf-a.pdf"
+version: "2008-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20081207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20081207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Darmstadt il 1° dicembre 1986
 Istrumento di ratificazione depositato dalla Svizzera il 23 marzo 1992
 Entrato in vigore per la Svizzera il 22 aprile 1992
 
-(Stato 18 gennaio 2005)
+(Stato 7 dicembre 2008)
 
 Gli Stati parte alla Convenzione
 relativa alla creazione di un’organizzazione europea per l’esercizio di satelliti meteorologici (Eumetsat), aperto alla firma a Ginevra il 24 maggio 19832, nella versione
@@ -88,7 +88,8 @@ designata per adempiere un compito specifico in nome e a spese dell’Eumetsat.
 Personalità giuridica
 
 L’Eumetsat ha personalità giuridica ai sensi dell’Articolo 1 della Convenzione. Essa
-ha segnatamente la capacità di stipulare contratti, di acquistare beni mobili ed immobili e di disporne, così come di costituirsi parte in giudizio.
+ha segnatamente la capacità di stipulare contratti, di acquistare beni mobili ed
+immobili e di disporne, così come di costituirsi parte in giudizio.
 Art. 3
 
 Inviolabilità degli archivi
@@ -115,8 +116,7 @@ di quest’ultima oppure in caso di infrazione alle norme sulla circolazione
 stradale ove fosse coinvolto tale mezzo di trasporto;
 
 c)5 in caso di esecuzione di una sentenza arbitrale resa in applicazione degli
-articoli 21, 22 o 23 del presente Protocollo o dell’articolo 15 della
-Convenzione;
+articoli 21, 22 o 23 del presente Protocollo o dell’articolo 15 della Convenzione;
 
 4
 5
@@ -158,8 +158,7 @@ Art. 5
 
 Disposizioni fiscali e doganali
 
-(1) I beni e i redditi dell’Eumetsat, nel quadro delle sue attività ufficiali, sono
-esonerati dalle imposte dirette.
+(1) I beni e i redditi dell’Eumetsat, nel quadro delle sue attività ufficiali, sono esonerati dalle imposte dirette.
 (2) Qualora acquisti o servizi di un ammontare ragguardevole, necessari alle attività
 ufficiali dell’Eumetsat, siano effettuati o utilizzati da quest’ultima e il loro prezzo
 includa tasse o dazi, lo Stato membro che ha proceduto alla riscossione adotta adeguate disposizioni affinché dette tasse o dazi, ove possano essere identificati, fruiscano d’esenzione o vengano rimborsati.
@@ -263,9 +262,10 @@ a)
 
 immunità di giurisdizione anche dopo cessazione della loro attività presso
 l’Eumetsat, per gli atti, comprese le parole e gli scritti, da essi compiuti
-nell’esercizio delle loro funzioni; detta immunità non é valida in caso di infrazione alla normativa sulla circolazione stradale da parte di un membro del
-personale o in caso di danno provocato da un autoveicolo o da altro mezzo di
-trasporto di proprietà di quest’ultimo o da lui guidato;
+nell’esercizio delle loro funzioni; detta immunità non é valida in caso di
+infrazione alla normativa sulla circolazione stradale da parte di un membro
+del personale o in caso di danno provocato da un autoveicolo o da altro mezzo
+di trasporto di proprietà di quest’ultimo o da lui guidato;
 
 Privilegi e immunità dell’EUMETSAT
 
@@ -273,8 +273,7 @@ b)
 
 0.192.110.942.6
 
-esonero da qualsiasi obbligo relativo al servizio nazionale, compreso il
-servizio militare;
+esonero da qualsiasi obbligo relativo al servizio nazionale, compreso il servizio militare;
 
 c)
 
@@ -329,8 +328,8 @@ dell’immunità d’arresto e da detenzione, salvo in caso di flagrante delitto
 
 b)
 
-dell’immunità di giurisdizione e d’esecuzione civili e amministrative
-concesse agli agenti diplomatici, salvo in caso di danni causati con un autoveicolo di sua proprietà o da lui guidato;
+dell’immunità di giurisdizione e d’esecuzione civili e amministrative concesse agli agenti diplomatici, salvo in caso di danni causati con un autoveicolo
+di sua proprietà o da lui guidato;
 
 c)
 
@@ -440,8 +439,7 @@ Collaborazione con gli Stati membri
 L’Eumetsat collabora in ogni momento con le autorità competenti degli Stati membri
 allo scopo di agevolare una corretta amministrazione della giustizia, garantire il
 rispetto delle leggi e dei regolamenti degli Stati membri interessati e allo scopo di
-impedire qualsiasi abuso di privilegi, immunità e agevolazioni menzionati nel
-presente Protocollo.
+impedire qualsiasi abuso di privilegi, immunità e agevolazioni menzionati nel presente Protocollo.
 Art. 19
 
 Accordi complementari
@@ -472,11 +470,8 @@ non contrattuale e ai membri del personale o agli esperti
 
 Ogni Stato membro può sottoporre ad arbitrato, ai sensi della procedura di cui
 all’articolo 15 della Convenzione, qualsiasi controversia:10
-a)
 
 10
-
-relativa a un danno causato dall’Eumetsat;
 
 Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
@@ -485,6 +480,10 @@ Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 1
 0.192.110.942.6
 
 Organizzazioni internazionali
+
+a)
+
+relativa a un danno causato dall’Eumetsat;
 
 b)
 
@@ -540,7 +539,6 @@ depositato i loro strumenti di ratifica, di accettazione, di approvazione o di a
 Stati che lo hanno firmato senza riserva di ratifica, di accettazione o di approvazione o
 hanno depositato i loro strumenti di ratifica, di accettazione, di approvazione o di
 adesione, trenta giorni dopo la data della firma o del deposito di detti strumenti.
-(5) Il presente Protocollo rimane in vigore contemporaneamente alla Convenzione.
 11
 12
 13
@@ -555,8 +553,9 @@ Privilegi e immunità dell’EUMETSAT
 
 0.192.110.942.6
 
-(6) Qualsiasi denuncia della Convenzione da parte di uno Stato membro, conformemente all’articolo 19 della Convenzione, comporta automaticamente la denuncia,
-da parte di questo Stato, del presente Protocollo.14
+(5) Il presente Protocollo rimane in vigore contemporaneamente alla Convenzione.
+(6) Qualsiasi denuncia della Convenzione da parte di uno Stato membro, conformemente all’articolo 19 della Convenzione, comporta automaticamente la denuncia, da
+parte di questo Stato, del presente Protocollo.14
 In fede di che i sottoscritti plenipotenziari, debitamente autorizzati a tal fine, hanno
 firmato il presente Protocollo.
 Fatto a Darmstadt il I’ dicembre 1986 nelle lingue inglese e francese, i due testi facenti
@@ -575,13 +574,13 @@ Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 1
 
 Organizzazioni internazionali
 
-Campo d'applicazione del protocollo il 9 marzo 2004
+Campo d’applicazione il 7 dicembre 200815
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Austria
 Belgio
@@ -594,13 +593,16 @@ Irlanda
 Italia*
 Lussemburgo
 Norvegia
-Paesi Bassi*
+Paesi Bassi
 Portogallo*
-Regno Unito*
+Regno Unito* a
+Slovacchia
+Slovenia
 Spagna*
 Svezia
 Svizzera*
 Turchia*
+Ungheria
 
 29 dicembre
 21 gennaio
@@ -616,12 +618,17 @@ Turchia*
 6 dicembre
 7 febbraio
 17 ottobre
+24 gennaio
+19 febbraio
 27 novembre
 1° settembre
 23 marzo
 3 luglio
+7 novembre
 
 *
+
+a
 
 Entrata in vigore
 
@@ -639,10 +646,13 @@ Entrata in vigore
 1988 F
 1996 A
 1988
+2006 A
+2008 A
 1991
 1987
 1992
 2000
+2008 A
 
 28 gennaio
 20 febbraio
@@ -658,10 +668,13 @@ Entrata in vigore
 5 gennaio
 8 marzo
 5 gennaio
+23 febbraio
+20 marzo
 27 dicembre
 5 gennaio
 22 aprile
 2 agosto
+7 dicembre
 
 1994
 1992
@@ -677,21 +690,28 @@ Entrata in vigore
 1989
 1996
 1989
+2006
+2008
 1991
 1989
 1992
 2000
+2008
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
 RU. Possono essere consultate presso la Sezione trattati internazionali, Direzione del diritto
-internazionale pubblico, Dipartimento federale degli affari esteri, 3003 Berna
-(DV-STAATSVERTRAEGE@eda.admin.ch).
+internazionale pubblico, Dipartimento federale degli affari esteri, 3003 Berna.
+Applicabile solamente al Regno Unito di Gran Bretagna ed all’Irlanda del nord.
 
 Riserve e dichiarazioni
 Svizzera
-La Svizzera ritiene che l’imposta sulla cifra d’affari identificabile, ai sensi
-dell’articolo 5, concerne la fornitura di merci ad Eumetsat, di un valore superiore a
+La Svizzera ritiene che l’imposta sulla cifra d’affari identificabile, ai sensi dell’articolo 5, concerne la fornitura di merci ad Eumetsat, di un valore superiore a
 500 franchi svizzeri.
 
+15
+
 10
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).

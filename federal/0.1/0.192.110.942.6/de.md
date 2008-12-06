@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006"
 title: "Protokoll vom 1. Dezember 1986 über die Vorrechte und Immunitäten der Europäischen Organisation für die Nutzung von meteorologischen Satelliten (EUMETSAT)"
 short: "EUMETSAT"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20040101-de-pdf-a.pdf"
+version: "2008-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20081207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20081207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen in Darmstadt am 1. Dezember 1986
 Schweizerische Ratifikationsurkunde hinterlegt am 23. März 1992
 In Kraft getreten für die Schweiz am 22. April 1992
 
-(Stand am 18. Januar 2005)
+(Stand am 7. Dezember 2008)
 
 Die Vertragsstaaten
 des am 24. Mai 19832 in Genf zur Unterzeichnung aufgelegten und am 19. November 2000 in Kraft getretenen Übereinkommens zur Gründung einer europäischen
@@ -301,12 +301,12 @@ anderen Quellen zu erhebenden Steuerbetrags zu berücksichtigen;
 
 h)
 
-das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände einschliesslich eines Kraftfahrzeugs bei Antritt ihres Dienstes im
-Hoheitsgebiet eines Mitgliedstaats frei von Zöllen und anderen Einfuhrabgaben einzuführen und bei Beendigung ihres Dienstes abgabenfrei auszuführen, vorbehaltlich der in den Gesetzen und sonstigen Vorschriften des betreffenden Mitgliedstaats festgelegten Bedingungen. Die eingeführten und nach
-diesem Buchstaben befreiten Waren dürfen jedoch nur in Übereinstimmung
-mit den von den Mitgliedstaaten, welche die Befreiungen gewährt haben,
-festgelegten Bedingungen verkauft, vermietet, verliehen oder gegen Entgelt
-oder unentgeltlich weitergegeben werden.
+das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände einschliesslich eines Kraftfahrzeugs bei Antritt ihres Dienstes
+im Hoheitsgebiet eines Mitgliedstaats frei von Zöllen und anderen Einfuhrabgaben einzuführen und bei Beendigung ihres Dienstes abgabenfrei auszuführen, vorbehaltlich der in den Gesetzen und sonstigen Vorschriften des
+betreffenden Mitgliedstaats festgelegten Bedingungen. Die eingeführten und
+nach diesem Buchstaben befreiten Waren dürfen jedoch nur in Übereinstimmung mit den von den Mitgliedstaaten, welche die Befreiungen gewährt
+haben, festgelegten Bedingungen verkauft, vermietet, verliehen oder gegen
+Entgelt oder unentgeltlich weitergegeben werden.
 
 5
 
@@ -570,14 +570,21 @@ im Archiv der Regierung der Schweizerischen Eidgenossenschaft hinterlegt wird;
 diese übermittelt allen Unterzeichnerstaaten und allen beitretenden Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Protokolls am 9. März 2004
+10
+
+0.192.110.942.6
+
+Vorrechte und Immunitäten der EUMETSAT
+
+Geltungsbereich des Protokolls am 7. Dezember 200814
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Belgien
 Dänemark
@@ -588,113 +595,111 @@ Griechenland
 Irland
 Italien*
 Luxemburg
-Niederlande*
+Niederlande
 Norwegen
 Österreich
 Portugal*
 Schweden
 Schweiz*
+Slowakei
+Slowenien
 Spanien*
 Türkei*
-Vereinigtes Königreich*
+Ungarn
+Vereinigtes Königreicha
 
 21. Januar
+1992
 14. März
-9. November
+1988 U
+9. November 1989
 6. Oktober
-27. November
-17. September
-18. August
-30. März
-9. Juli
-6. Dezember
-1. Dezember
-29. Dezember
-7. Februar
-1. September
-23. März
-27. November
-3. Juli
-17. Oktober
-
-*
-
-10
-
-In-Kraft-Treten
-
-1992
-1988 U
-1989
 1988
-1989
-2002 B
+27. November 1989
+17. September 2002 B
+18. August
 1993
+30. März
 1993
+9. Juli
 2002 B
-1988 U
-1986 U
-1993 B
+6. Dezember 1988 U
+1. Dezember 1986 U
+29. Dezember 1993 B
+7. Februar
 1996 B
-1987
+1. September 1987
+23. März
 1992
-1991
+24. Januar
+2006 B
+19. Februar
+2008 B
+27. November 1991
+3. Juli
 2000
+7. November 2008 B
+17. Oktober
 1988
 
 20. Februar
+1992
 5. Januar
-9. Dezember
+1989
+9. Dezember 1989
 5. Januar
-27. Dezember
+1989
+27. Dezember 1989
 17 Oktober
-17. September
+2002
+17. September 1993
 29. April
+1993
 8. August
+2002
 5. Januar
+1989
 5. Januar
+1989
 28. Januar
-8 März
-5. Januar
-22. April
-27. Dezember
-2. August
-5. Januar
-
-1992
-1989
-1989
-1989
-1989
-2002
-1993
-1993
-2002
-1989
-1989
 1994
+8 März
 1996
+5. Januar
 1989
+22. April
 1992
-1991
+23. Februar
+2006
+20. März
+2008
+27. Dezember 1991
+2. August
 2000
+7. Dezember 2008
+5. Januar
 1989
 
-Vorbehalte und Erklärungen siehe hiernach.
+*
+
+a
+
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen Texte können bei der Direktion für Völkerrecht,
-Eidgenössisches Departement für auswärtige Angelegenheiten, 3003 Bern
-(DV-STAATSVERTRAEGE@eda.admin.ch), 3003 Bern, bezogen werden.
-
-Vorrechte und Immunitäten der EUMETSAT
-
-0.192.110.942.6
+jener der Schweiz. Die französischen Texte können beim Eidgenössischen Departement
+für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern, bezogen werden.
+Gilt nur für das Vereinigte Königreich von Grossbritannien und Nordirland.
 
 Vorbehalte und Erklärungen
 Schweiz
 Die Schweiz betrachtet als feststellbare Warenumsatzsteuer im Sinne von Artikel 5
 des Protokolls die Steuer, die auf der Lieferung von Waren im Werte von mehr als
 500 Schweizerfranken an die EUMETSAT erhoben wird.
+
+14
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 11
 
