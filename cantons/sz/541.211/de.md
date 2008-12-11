@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "541.211"
 title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/84530/de"
+version: "2008-12-12"
+source: "https://www.lexfind.ch/tolv/84531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17119"
 format: "pdf-layout"
 ---
@@ -21,20 +21,25 @@ beschliesst:
 
 # I. Allgemeines
 
-###### § 1 Zweck und Gegenstand
+###### § 1[^2] Zweck und Gegenstand
 
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997[^2] sowie der Verordnung des Bundesrates über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) vom 21. September 1998.[^3]
+Diese Verordnung regelt den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997[^3] sowie der Verordnung über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) vom 2. Juli 2008.[^4]
 
-###### § 2 Zuständigkeit
+###### § 2[^5] Zuständigkeit
 
-<sup>1</sup> Die Kantonspolizei vollzieht die Vorschriften der Waffengesetzgebung.
+<sup>1</sup> Die Kantonspolizei vollzieht die Vorschriften der Waffengesetzgebung, soweit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig erklären.
 
-<sup>2</sup> Sie ist insbesondere zuständig für
+<sup>2</sup> Sie ist insbesondere zuständig für:
 
-- a) die Erteilung, die Verlängerung und den Entzug der Bewilligungen;
-- b) die Organisation der Prüfungen und die Erteilung des Ausweises über deren Bestehen;
-- c) die Führung des Registers über die ausgestellten Waffenerwerbsscheine sowie die erteilten Bewilligungen;
-- d) die Führung der kantonalen Meldestelle im Sinne von Artikel 13 WG.
+- a) die Erteilung, die Verlängerung und den Entzug der Bewilligungen und Waffenerwerbsscheine;
+- b) die Kontrolle der mit den Bewilligungen verknüpften Bedingungen und Auflagen (Art. 29 WG);
+- c) die Ausstellung des Europäischen Feuerwaffenpasses (Art. 25b WG);
+- d) die Organisation von Prüfungen (Art. 17 und 27 WG);
+- e) die Führung der kantonalen Meldestelle (Art. 31b WG);
+- f) die Führung der Register über die Bewilligungen und Waffenerwerbsscheine;
+- g) die Registrierung des bestehenden Besitzes einer Feuerwaffe oder eines wesentlichen Waffenbestandteiles (Art. 42a WG);
+- h) die Entgegennahme von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition oder Munitionsbestandteilen (Art. 31a WG);
+- i) die Beschlagnahme und Einziehung von polizeilich sichergestellten Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition oder Munitionsbestandteilen oder gefährlichen Gegenständen ausserhalb von Strafverfahren und unter Vorbehalt der Militärgesetzgebung (Art. 31 WG).
 
 ###### § 3 Interkantonale Zusammenarbeit
 
@@ -42,25 +47,29 @@ Die Prüfungen für die Waffentrag- und die Waffenhandelsbewilligung können gem
 
 # II. Bewilligungsverfahren und Prüfung
 
-###### § 4 Bewilligungsgesuch
+###### § 4[^6] Gesuche und Meldungen
 
-Das Gesuch um die Erteilung des Waffenerwerbsscheins, der Waffentragbewilligung, der Waffenhandelsbewilligung, der Bewilligung zur nichtgewerbsmässigen Ein-, Aus- und Durchfuhr von Waffen sowie der Ausnahmebewilligungen ist auf dem amtlichen Formular mit den erforderlichen Beilagen gemäss Waffenverordnung der Kantonspolizei einzureichen.
+Die Bewilligungsgesuche und Meldungen über den Besitz und das Übertragen von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition oder Munitionsbestandteilen sind auf den amtlichen Formularen und mit den erforderlichen Beilagen bei der Kantonspolizei einzureichen.
 
-###### § 5 Prüfung
+###### § 5[^7] Prüfung
 
-<sup>1</sup> Für die Waffentragbewilligung prüft die Kantonspolizei die Kenntnisse der rechtlichen Voraussetzungen des Waffengebrauchs und die Handhabung von Waffen gemäss den Bestimmungen des Reglementes des Eidgenössischen Justiz- und Polizeidepartementes über die Prüfung für die Waffentragbewilligung.[^4]
+<sup>1</sup> Für die Waffentragbewilligung prüft die Kantonspolizei die Kenntnisse der rechtlichen Voraussetzungen des Waffengebrauchs und die Handhabung von Waffen gemäss den Bestimmungen des Reglementes des Eidgenössischen Justiz- und Polizeidepartementes über die Prüfung für die Waffentragbewilligung.[^8]
 
-<sup>2</sup> Für die Waffenhandelsbewilligung prüft die Kantonspolizei die Kenntnisse der Waffen- und Munitionsarten sowie der gesetzlichen Bestimmungen gemäss den Bestimmungen des Reglementes des Eidgenössischen Justiz- und Polizeidepartementes über die Prüfung für die Waffenhandelsbewilligung.[^5]
+<sup>2</sup> Für die Waffenhandelsbewilligung prüft die Kantonspolizei die Kenntnisse der Waffen- und Munitionsarten sowie der gesetzlichen Bestimmungen gemäss den Bestimmungen des Reglementes des Eidgenössischen Justiz- und Polizeidepartementes über die Prüfung für die Waffenhandelsbewilligung.[^9]
 
-<sup>3</sup> Für die Durchführung der praktischen Teilprüfung kann das Militär- und Polizeidepartement Sachverständige ernennen.
+<sup>3</sup> Für die Durchführung der praktischen Teilprüfung kann die Kantonspolizei Sachverständige ernennen.
 
 <sup>4</sup> Die bestandene Prüfung wird mit einem Ausweis bestätigt. Ausweise anderer Kantone über eine bestandene gleichwertige Prüfung werden anerkannt.
 
 # III. Massnahmen und Rechtspflege
 
-###### § 6 Beschlagnahme
+###### § 6[^10] Beschlagnahme und Einziehung
 
-Die Beschlagnahme von Waffen, wesentlichen Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen richtet sich nach den Bestimmungen der Strafprozessordnung.[^6]
+<sup>1</sup> Die Kantonspolizei ist zuständig für die polizeiliche Sicherstellung sowie die Beschlagnahme und definitive Einziehung von Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition oder Munitionsbestandteilen oder anderen gefährlichen Gegenständen im Sinne von Art. 4 WG ausserhalb eines Strafverfahrens und unter Vorbehalt der Militärgesetzgebung.
+
+<sup>2</sup> Sie verfügt über die beschlagnahmten Gegenstände, wenn keine Einziehung erfolgt oder die Rückgabe nicht möglich ist und führt das Entschädigungsverfahren durch (Art. 54 WV).
+
+<sup>3</sup> Sieht die zuständige Strafbehörde in einem Strafverfahren von der Beschlagnahme oder Einziehung von sichergestellten Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen oder anderen gefährlichen Gegenständen ab, erstattet sie der Kantonspolizei darüber Meldung.
 
 ###### § 7 Beschwerde
 
@@ -72,14 +81,19 @@ Verfügungen und Entscheide, die auf Grund dieser Verordnung ergehen, können na
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt auf den 1. Januar 1999 in Kraft.
+<sup>2</sup> Sie tritt auf den 1. Januar 1999 in Kraft.[^11]
 
-<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss betreffend den Vollzug des Konkordates über den Handel mit Waffen und Munition vom 9. November 1970[^7] aufgehoben.
+<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss betreffend den Vollzug des Konkordates über den Handel mit Waffen und Munition vom 9. November 1970[^12] aufgehoben.
 
-[^1]: Abl 1999 273.
-[^2]: SR 514.54.
-[^3]: SR 514.541.
-[^4]: SR 514.546.1.
-[^5]: SR 514.544.1.
-[^6]: SRSZ 233.110.
-[^7]: GS 15-820.
+[^1]: GS 19-357 mit Änderung vom 25. November 2008 (GS 22-45).
+[^2]: Fassung vom 25. November 2008.
+[^3]: SR 514.54.
+[^4]: SR 514.541.
+[^5]: Abs. 1 und 2 in der Fassung vom 25. November 2008.
+[^6]: Fassung vom 25. November 2008.
+[^7]: Abs. 3 in der Fassung vom 25. November 2008.
+[^8]: SR 514.546.1.
+[^9]: SR 514.544.1.
+[^10]: Fassung vom 25. November 2008 (Abs. 2 und 3 neu).
+[^11]: Änderung vom 25. November 2008 ist am 12. Dezember 2008 (Abl 2008 2520) in Kraft getreten.
+[^12]: GS 15-820.
