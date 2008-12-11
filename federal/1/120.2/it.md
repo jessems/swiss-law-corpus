@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI)"
 short: "OMSI"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081205-it-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulle misure per la salvaguardia della sicurezza interna
 (OMSI)
-del 27 giugno 2001 (Stato 5 dicembre 2008)
+del 27 giugno 2001 (Stato 12 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2, 11 capoverso 1, 17 capoverso 1, 24a capoversi 7 e 8,
@@ -924,7 +924,8 @@ violenza in occasione di manifestazioni sportive (HOOGAN) sono registrati i dati
 delle persone:
 a.
 
-contro cui è stato pronunciato un divieto di accedere a stadi e che hanno fatto ricorso alla violenza in occasione di manifestazioni sportive; oppure
+contro cui è stato pronunciato un divieto di accedere a stadi e che hanno
+fatto ricorso alla violenza in occasione di manifestazioni sportive; oppure
 
 b.
 
@@ -1098,6 +1099,7 @@ un potenziale di messa in pericolo a livello nazionale.
 4.
 
 25
+
 26
 
 27
@@ -1107,12 +1109,12 @@ a. Ufficio federale di giustizia
 – segnalazioni internazionali, arresti, estradizioni di presunti autori
 di crimini in stretto rapporto con la sicurezza.
 
-Aggiornato dai n. 1 dell’all. all’O del 3 nov. 2004 (RU 2004 4813) e II dell’O del
-30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3711).
+Aggiornato dal n. 1 dell’all. all’O del 3 nov. 2004 (RU 2004 4813), dal n. II dell’O del
+30 ago. 2006 (RU 2006 3711) e dall'art. 56 dell'O del 22 ott. 2008 concernente l’entrata e
+il rilascio del visto, in vigore dal 12 dic. 2008 (RS 142.204).
 [RU 1998 194 2613, 1999 465, 2000 187 art. 22 cpv. 3 1293 1835, 2001 2325,
 2002 2045, 2004 1569 II 2 2575 4813 all. n. 3, 2006 923 II 2. RU 2007 5537 art. 39].
-Vedi ora l’O del 24 ott. 2007 concernente la procedura d’entrata e di rilascio del visto
-(RS 142.204).
+Vedi ora l’O del 22 ott. 2008 concernente l’entrata e il rilascio del visto (RS 142.204).
 RS 814.50
 
 17
@@ -1139,9 +1141,8 @@ d.
 Ufficio federale della migrazione:
 – domande di naturalizzazione per parere conformemente all’articolo 14 lettera d della legge del 29 settembre 195228 sulla cittadinanza,
 – richieste da sottoporre per parere all’Ufficio federale di polizia
-conformemente all’articolo 25 capoverso 2 lettera b dell’ordinanza
-del 14 gennaio 199829 concernente l’entrata e la notificazione degli
-stranieri,
+conformemente all’articolo 32 capoverso 1 dell’ordinanza del
+22 ottobre 200829 concernente l’entrata e il rilascio del visto,
 – rapporti concernenti la migrazione e il fenomeno dei passatori,
 – informazioni su sviluppi che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 – rapporti concernenti Paesi e situazioni nonché valutazioni della
@@ -1169,10 +1170,12 @@ essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 del 20 gennaio 199932 sui controlli di sicurezza relativi alle persone
 e che possono essere rilevanti per la sicurezza interna ed esterna
 della Svizzera.
+b. Servizio informazioni strategico
+– informazioni stabilite nelle istruzioni comuni del Dipartimento e del
+Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 
 RS 141.0
-Vedi ora: l’O del 24 ott. 2007 concernente la procedura d’entrata e di rilascio del visto
-(RS 142.204).
+RS 142.204
 RS 142.31
 [RU 2000 2 2103 all. n. II 1, 2001 3294 n. II 2. RU 2004 4865]. Vedi ora l’O del
 10 nov. 2004 (RS 312.3).
@@ -1180,15 +1183,10 @@ RS 142.31
 
 Misure per la salvaguardia della sicurezza interna – O
 
-b.
-
 c.
 
 120.2
 
-Servizio informazioni strategico
-– informazioni stabilite nelle istruzioni comuni del Dipartimento e del
-Dipartimento federale della difesa, della protezione della popolazione e dello sport.
 Centrale nazionale d’allarme
 – avvenimenti con possibili ripercussioni sulla sicurezza interna ed
 esterna della Svizzera.
@@ -1233,14 +1231,18 @@ possono essere rilevanti per la sicurezza interna ed esterna della
 Svizzera,
 – informazioni e rapporti sulla situazione di minaccia,
 – misure prese nell’ambito della sicurezza aerea.
+b. Ufficio federale dell’energia
+– informazioni e analisi concernenti il nostro Paese e l’estero, che
+possono essere rilevanti per la sicurezza interna ed esterna della
+Svizzera,
 19
 
 120.2
 
 Sicurezza della Confederazione
 
-b.
-
+–
+–
 c.
 
 9.
@@ -1251,12 +1253,8 @@ c.
 
 20
 
-Ufficio federale dell’energia
-– informazioni e analisi concernenti il nostro Paese e l’estero, che
-possono essere rilevanti per la sicurezza interna ed esterna della
-Svizzera,
-– informazioni e rapporti sulla situazione di minaccia,
-– violazioni della legge del 22 marzo 199133 sulla radioprotezione
+informazioni e rapporti sulla situazione di minaccia,
+violazioni della legge del 22 marzo 199133 sulla radioprotezione
 nell’ambito degli impianti nucleari,
 – misure prese nell’ambito della sicurezza nucleare.
 Ufficio federale dell’ambiente34
