@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (Loi sur la chasse, LChP)"
 short: "LChP"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20080801-fr-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20081212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.0
 
 (Loi sur la chasse, LChP)
-du 20 juin 1986 (Etat le 1er août 2008)
+du 20 juin 1986 (Etat le 12 décembre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24sexies, al. 4, 24septies, 25 et 25bis de la constitution1,2
@@ -532,9 +532,9 @@ Art. 17
 
 Délits
 
-1 Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire
+1 Sera puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire
 
-quiconque intentionnellement et sans autorisation:
+quiconque intentionnellement et sans autorisation: 13
 a.
 
 chasse ou tue du gibier et des animaux d’espèces protégées, ou capture, ou
@@ -572,11 +572,7 @@ h.
 
 enfume, gaze, noie ou empale des renards, des blaireaux et des marmottes;
 
-i.
-
-fabrique, importe, fait transiter, exporte, utilise, achète ou met en vente des
-moyens et engins de chasse prohibés.13
-
+i. 14 aura utilisé des moyens et engins de chasse prohibés.15
 2 Si le délinquant a agi par négligence, il sera puni de l’amende.
 
 Art. 18
@@ -586,29 +582,33 @@ Contraventions
 1 Est puni de l’amende jusqu’à 20 000 francs quiconque, intentionnellement et sans
 
 raison valable:
+a.
 
 12
 13
+14
+15
 
 8
 
-a.
-
 capture, tient en captivité ou s’approprie des espèces pouvant être chassées,
 ou les importe dans le but de les lâcher;
-
-b.
-
-pénètre sans motif suffisant sur le territoire de chasse, muni d’une arme de
-tir;
-
 RS 221.229.1
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
+12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d).
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 
 922.0
 
 Loi fédérale
+
+b.
+
+pénètre sans motif suffisant sur le territoire de chasse, muni d’une arme de
+tir;
 
 c.
 
@@ -633,7 +633,7 @@ brûle sur de grandes surfaces des talus, des lisières de champs ou des pâtura
 
 h.
 
-entrave l’exercice de la chasse.14
+entrave l’exercice de la chasse.16
 
 2 La tentative et la complicité sont punissables.
 3 Si le délinquant a agi par négligence dans les cas visés à l’al. 1, let. a à g, il sera
@@ -650,7 +650,7 @@ Art. 19
 
 Application aux personnes morales et aux sociétés commerciales
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif15 est applicable.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif17 est applicable.
 Art. 20
 
 Retrait et refus de l’autorisation de chasser
@@ -673,8 +673,8 @@ qu’il en soit l’auteur, l’instigateur ou le complice.
 refus de celle-ci. Les dispositions administratives édictées à ce sujet ne sont valables
 que pour le canton concerné.
 
-14
-15
+16
+17
 
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
@@ -698,15 +698,15 @@ Poursuite pénale
 2 L’Office vétérinaire fédéral poursuit et juge les infractions en rapport avec l’im-
 
 portation, le transit ou l’exportation. S’il y a simultanément infraction à la loi du
-18 mars 2005 sur les douanes16, l’enquête est menée par l’Administration fédérale
-des douanes, qui décerne aussi le mandat de répression.17
+18 mars 2005 sur les douanes18, l’enquête est menée par l’Administration fédérale
+des douanes, qui décerne aussi le mandat de répression.19
 3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi
 
-fédérale du 9 mars 1978 sur la protection des animaux18, à la loi fédérale du 1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des
-denrées alimentaires et de divers objets usuels19 ou à la loi fédérale du 1er juillet
-1966 sur les épizooties20, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
+fédérale du 9 mars 1978 sur la protection des animaux20, à la loi fédérale du 1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des
+denrées alimentaires et de divers objets usuels21 ou à la loi fédérale du 1er juillet
+1966 sur les épizooties22, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
 cette peine peut être augmentée de façon appropriée.
-Art. 2221
+Art. 2223
 
 Communication obligatoire
 
@@ -728,23 +728,25 @@ Dommages-intérêts
 Le locataire de la chasse, dans les régions où la chasse est affermée, le canton ou la
 commune, dans les autres régions, ont le droit d’exiger la réparation du dommage
 causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions
-du code des obligations22 sur les actes illicites sont applicables.
-
-16
-17
+du code des obligations24 sur les actes illicites sont applicables.
 18
 19
 20
-21
 
+21
 22
+23
+
+24
 
 10
 
 RS 631.0
 Nouvelle teneur de la phrase selon le ch. 18 de l’annexe à la loi du 18 mars 2005 sur les
 douanes, en vigueur depuis le 1er mai 2007 (RS 631.0).
-RS 455
+[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du 16 déc. 2005
+(RS 455).
 [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404. RO 1995 1469 art. 58
 let. a]. Voir actuellement la loi du 9 oct. 1992 sur les denrées alimentaires (RS 817.0).
 RS 916.40
@@ -759,16 +761,16 @@ Loi fédérale
 
 Chapitre 9
 
-Exécution et procédure23
+Exécution et procédure25
 
 Art. 24
 
-Exécution par la Confédération24
+Exécution par la Confédération26
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 Art. 25
 
-Exécution par les cantons25
+Exécution par les cantons27
 
 1 Les cantons exécutent la présente loi, sous la surveillance de la Confédération. Ils
 
@@ -778,11 +780,11 @@ de la loi.
 
 protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la
 protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été
-approuvées par la Confédération26.
+approuvées par la Confédération28.
 3 Toutes les prescriptions légales des cantons relatives à la chasse seront communi-
 
 quées à l’Office fédéral avant leur entrée en vigueur.
-Art. 25a27
+Art. 25a29
 Art. 26
 
 Droit de perquisition et confiscation
@@ -792,12 +794,12 @@ confisquer les véhicules et objets, afin d’assurer l’exécution de la prés
 confèrent aux personnes chargées de l’exécution la qualité de fonctionnaires de la
 police judiciaire.
 
-23
-24
 25
 26
-
 27
+28
+
+29
 
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 21 mars 2003 sur le génie
 génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
@@ -823,16 +825,16 @@ Art. 27
 
 Abrogation et modification de lois fédérales
 
-1. La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux28
+1. La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux30
 est abrogée.
-2. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage29
+2. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage31
 est modifiée comme il suit:
 Art. 23
 ...
-3. Le code des obligations30 est modifié comme il suit:
+3. Le code des obligations32 est modifié comme il suit:
 Art. 56, al. 3
 Abrogé
-Art. 2831
+Art. 2833
 Art. 29
 
 Référendum et entrée en vigueur
@@ -840,13 +842,13 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 198832
+Date de l’entrée en vigueur: 1er avril 198834
 
-28
-29
 30
 31
 32
+33
+34
 
 12
 
