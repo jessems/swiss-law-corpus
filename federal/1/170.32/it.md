@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Legge federale del 14 marzo 1958 su la responsabilità della Confederazione, dei membri delle autorità federali e dei funzionari federali (Legge sulla responsabilità, LResp)"
 short: "LResp"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20070101-it-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20081212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge federale
 su la responsabilità della Confederazione, dei membri
 delle autorità federali e dei funzionari federali
 (Legge sulla responsabilità)
-del 14 marzo 1958 (Stato 13 giugno 2006)
+del 14 marzo 1958 (Stato 12 dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 117 della Costituzione federale1;2
@@ -27,7 +27,7 @@ Art. 1
 1 La presente legge è applicabile a tutte le persone cui è conferita una carica pubblica
 
 della Confederazione, quali:3
-a.4 ...
+a.4 …
 b.
 
 i membri del Consiglio federale e il Cancelliere della Confederazione;
@@ -71,7 +71,7 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 170.32
 
-Autorità federali
+Responsabilità
 
 Art. 2
 1 Le disposizioni concernenti i funzionari sono applicabili a tutte le persone menzionate nell’articolo 1, salvo che la presente legge non disponga altrimenti.
@@ -177,7 +177,7 @@ RS 220
 
 170.32
 
-Autorità federali
+Responsabilità
 
 Art. 1013
 1 L’autorità competente giudica le pretese litigiose che siano avanzate dalla Confede-
@@ -245,7 +245,7 @@ reati attenenti all’attività o alla condizione ufficiale dei medesimi.19
 2 In un caso siffatto, ciascuno dei due Consigli designa una commissione incaricata
 
 di esaminare la faccenda. La commissione dà l’opportunità all’incolpato di pronunciarsi, indi propone di concedere o di negare il permesso.
-3 ... 20
+3 …20
 4 Le due Camere, ove deliberino di concedere il permesso, dispongono anche circa la
 
 sospensione provvisoria dell’incolpato.21
@@ -268,9 +268,7 @@ in virtù del mandato ufficiale.
 Consigli decide circa la concessione o il diniego del permesso. Quest’ultimo è negato
 se non è approvato da almeno tre membri della commissione.
 3 Le deliberazioni e le decisioni della commissione sono segrete.
-4 Le disposizioni che precedono sono parimente applicabili se, per un primo chia-
 
-rimento dei fatti o per assicurare le prove, si rendono necessari altri provvedimenti
 19
 20
 21
@@ -302,8 +300,11 @@ Nuovo testo giusta il n. 2 dell’all. della LF del 30 apr. 1997 sulle poste, in
 
 170.32
 
-Autorità federali
+Responsabilità
 
+4 Le disposizioni che precedono sono parimente applicabili se, per un primo chia-
+
+rimento dei fatti o per assicurare le prove, si rendono necessari altri provvedimenti
 d’inchiesta o d’istruzione penale contro una persona menzionata nell’articolo 14.
 Appena eseguiti i provvedimenti autorizzati dalla commissione dev’essere chiesto,
 per il procedimento penale, il permesso dei due Consigli, salvo che la procedura
@@ -337,15 +338,13 @@ le circostanze, l’inflizione di una misura disciplinare29 possa sembrare baste
 
 e polizia o della Delegazione amministrativa dell’Assemblea federale è ammesso il
 ricorso al Tribunale amministrativo federale. Le decisioni dei Tribunali della Confederazione circa l’autorizzazione sono definitive.30
-5bis L’accusatore pubblico del Cantone in cui il fatto è stato commesso è legittimato
-al ricorso.31
+
 27
 
 28
 
 29
 30
-31
 
 6
 
@@ -359,15 +358,13 @@ Nuova espressione giusta l’appendice n. 1 della LF del 19 dic. 1986, in vigore
 10 lug. 1987 (RU 1987 932 939; FF 1986 II 189).
 Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. 2 dell’all. della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
-Abrogato dal n. 4 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
-(RS 173.71). Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Legge sulla responsabilità
 
 170.32
 
+5bis L’accusatore pubblico del Cantone in cui il fatto è stato commesso è legittimato
+al ricorso.31
 6 Sono fatti salvi l’articolo 105 della legge federale del 15 giugno 193432 sulla procedura penale e l’articolo 65 della legge del 23 marzo 196233 sui rapporti fra i Consigli.34
 
 Art. 16
@@ -391,6 +388,7 @@ responsabilità penale.
 
 un procedimento penale, la decisione sulla sanzione disciplinare dev’essere differita
 fin tanto che non sia espletato il procedimento penale.
+31
 
 32
 33
@@ -399,6 +397,10 @@ fin tanto che non sia espletato il procedimento penale.
 35
 36
 
+Introdotto dal n. 2 dell’all. della LF dell’8 ott. 1999 (RU 2000 273; FF 1999 4178 4961).
+Abrogato dal n. 4 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale
+(RS 173.71). Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 312.0
 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
@@ -417,7 +419,7 @@ Nuova espressione giusta l’appendice n. 1 della LF del 19 dic. 1986, in vigore
 
 170.32
 
-Autorità federali
+Responsabilità
 
 Capo V.
 Responsabilità delle organizzazioni speciali incaricate di compiti
@@ -447,17 +449,16 @@ terzi o dalla Confederazione contro di essa, come anche sulle proprie pretese co
 gli organi o gli impiegati colpevoli. La procedura di ricorso è retta dalle disposizioni
 generali sull’amministrazione della giustizia federale.37
 
-Capo VI. Prescrizione e perenzione
-Art. 20
-1 La responsabilità della Confederazione (art. 3 e segg.) si estingue, se il danneggiato
+Capo Va:38 Responsabilità per danni derivanti dall’utilizzazione
+del Sistema d’informazione Schengen
+Art. 19a
+1 La Confederazione risponde del danno causato illecitamente a terzi da una persona
+al servizio della Confederazione o di un Cantone in seguito all’utilizzazione del
+Sistema d’informazione Schengen.
+2 La Confederazione, ove abbia risarcito il danno, ha diritto di regresso contro il
 
-non domanda il risarcimento, o l’indennità pecuniaria a titolo di riparazione, nel termine di un anno dal giorno in cui conobbe il danno e, in ogni caso, nel termine di
-dieci anni dal giorno in cui il funzionario commise l’atto che l’ha cagionato.
-2 La domanda di risarcimento deve essere presentata al Dipartimento federale delle
-finanze38.
-3 Se, nei casi di cui all’articolo 10 capoverso 2, la Confederazione contesta la pretesa
+Cantone al cui servizio si trova la persona che ha causato il danno.
 
-oppure non si pronuncia su di essa nel termine di tre mesi, la persona lesa deve proporre un’azione entro un nuovo termine di sei mesi, a pena di perenzione.39
 37
 
 38
@@ -467,15 +468,71 @@ oppure non si pronuncia su di essa nel termine di tre mesi, la persona lesa deve
 Introdotto dal n. 1 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Nuovo
 testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale
 n vigore dal 1° gen. 2007 (RS 173.32).
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato).
+Introdotto dall'art. 3 n. 3 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RS 362; RU 2008 5405 art. 1 lett. b).
 
 Legge sulla responsabilità
 
 170.32
 
-Art. 2140
+Art. 19b
+La Confederazione risponde del danno causato a terzi senza che sia necessario provare l’illiceità, se:
+a.
+
+l’autorità di un altro Stato vincolato da un accordo di associazione alla normativa di Schengen39, nell’utilizzare il Sistema d’informazione Schengen, ha
+inserito dati errati o memorizzato dati indebitamente; e
+
+b.
+
+sulla base di tale segnalazione, una persona al servizio della Confederazione
+o di un Cantone ha causato il danno nell’esercizio delle sue funzioni.
+
+Art. 19c
+L’autorità federale competente pronuncia con decisione formale sulle pretese litigiose avanzate da terzi contro la Confederazione e su quelle della Confederazione
+nei confronti di un Cantone. L’articolo 10 capoverso 1 è applicabile per analogia.
+
+Capo VI. Prescrizione e perenzione
+Art. 20
+1 La responsabilità della Confederazione (art. 3 e segg.) si estingue, se il danneggiato
+
+non domanda il risarcimento, o l’indennità pecuniaria a titolo di riparazione, nel termine di un anno dal giorno in cui conobbe il danno e, in ogni caso, nel termine di
+dieci anni dal giorno in cui il funzionario commise l’atto che l’ha cagionato.
+2 La domanda di risarcimento deve essere presentata al Dipartimento federale delle
+finanze40.
+3 Se, nei casi di cui all’articolo 10 capoverso 2, la Confederazione contesta la pretesa
+
+oppure non si pronuncia su di essa nel termine di tre mesi, la persona lesa deve proporre un’azione entro un nuovo termine di sei mesi, a pena di perenzione.41
+
+39
+
+40
+
+41
+
+Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità
+europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo
+sviluppo dell’acquis di Schengen (RS 0.360.268.1);
+Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante
+la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen
+(RS 0.360.314.1);
+Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno
+di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché
+sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una
+domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.360.598.1).
+Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
+delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
+(non pubblicato).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288 337 art. 2 cpv. 1; FF 1991 II 413).
+
+9
+
+170.32
+
+Responsabilità
+
+Art. 2142
 Il diritto di regresso della Confederazione contro un funzionario si prescrive in un
 anno dal riconoscimento o dall’accertamento giudiziario della responsabilità della
 Confederazione e, in ogni caso, nel termine di dieci anni dal giorno dell’atto del funzionario che ha causato il danno.
@@ -507,20 +564,17 @@ Art. 24
 statuire definitivamente circa il riconoscimento o la contestazione delle pretese litigiose avanzate contro la Confederazione, come pure a far valere il diritto al risarcimento e il regresso contro il funzionario e a condurre le liti necessarie (art. 3, 10
 cpv. 2, e 11; art. 7, 8, 19 e 20).
 
-39
-40
+42
 
-Nuovo testo giusta il n. 1 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288 337 art. 2 cpv. 1; FF 1991 II 413).
+10
+
 Nuovo testo giusta il n. 1 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
 possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
 in vigore dal 1° gen. 1994 (RS 173.51).
 
-9
+Legge sulla responsabilità
 
 170.32
-
-Autorità federali
 
 Art. 25
 Il Consiglio federale stabilisce la data in cui la presente legge entra in vigore.
@@ -547,27 +601,33 @@ Art. 27
 A contare dall’entrata in vigore della presente legge, sono abrogate tutte le disposizioni a essa contrarie, in particolare:
 a.
 
-la legge federale del 9 dicembre 185041 sulla responsabilità delle autorità e
+la legge federale del 9 dicembre 185043 sulla responsabilità delle autorità e
 dei funzionari federali;
 
 b.
 
-l’articolo 91 della legge federale del 5 aprile 191042 sulle poste svizzere;
+l’articolo 91 della legge federale del 5 aprile 191044 sulle poste svizzere;
 
 c.
 
-gli articoli 29, 35 e 36 della legge federale del 30 giugno 192743 sull’ordinamento dei funzionari federali.
+gli articoli 29, 35 e 36 della legge federale del 30 giugno 192745 sull’ordinamento dei funzionari federali.
 
-Data dell’entrata in vigore: 1° gennaio 195944
+Data dell’entrata in vigore: 1° gennaio 195946
 
-41
-42
 43
 44
-
-10
+45
+46
 
 [CS 1 431]
 [CS 7 689, 8 273 art. 128 n. 3, RU 1997 2452 art. 69 n. 1. RU 1961 17 art. 19 lett. b]
-RS 172.221.10. L’art. 36 ha ora un nuovo testo.
+[CS 1 453; RU 1958 1489, 1997 2465, 2000 411 1853, 2001 894 2197 3292].
 DCF del 18 lug. 1958 (RU 1958 1497).
+
+11
+
+170.32
+
+12
+
+Responsabilità

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Loi fédérale du 14 mars 1958 sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires (Loi sur la responsabilité, LRCF)"
 short: "LRCF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20070101-fr-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20081212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des membres de ses autorités et de ses fonctionnaires
 170.32
 
 (Loi sur la responsabilité)
-du 14 mars 1958 (Etat le 13 juin 2006)
+du 14 mars 1958 (Etat le 12 décembre 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 117 de la constitution1,2
@@ -34,7 +34,7 @@ Art. 1
 d’une fonction publique de la Confédération, à savoir:
 a.
 
-...4
+…4
 
 b.
 
@@ -76,7 +76,7 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 170.32
 
-Serment et responsabilité
+Responsabilité
 
 Art. 2
 1 Les dispositions concernant les fonctionnaires sont applicables à toutes les person-
@@ -127,9 +127,9 @@ Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les au
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
 
-Loi sur la responsabilité
-
 170.32
+
+Loi
 
 2 En cas de lésions corporelles, la partie qui en est victime a droit au remboursement
 
@@ -174,9 +174,9 @@ en vigueur depuis le 1er janv. 1994 (RS 173.51).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
-Dans le texte allemand «... und diese nicht anders wiedergutgemacht worden ist» et dans
-le texte italien «... e questa non sia stata riparata in altro modo...» (... et que le préjudice
-subi n’ait pas été réparé autrement...).
+Dans le texte allemand «… und diese nicht anders wiedergutgemacht worden ist» et dans
+le texte italien «… e questa non sia stata riparata in altro modo ….» (… et que le
+préjudice subi n’ait pas été réparé autrement …).
 Nouvelle teneur selon le ch. II 2 de la LF du 16 déc. 1983, en vigueur depuis le
 1er juillet 1985 (RO 1984 778 782; FF 1982 II 661).
 RS 220
@@ -185,7 +185,7 @@ RS 220
 
 170.32
 
-Serment et responsabilité
+Responsabilité
 
 2 Lorsque plusieurs fonctionnaires ont causé ensemble un dommage, ils ne répon-
 
@@ -233,9 +233,9 @@ RS 173.110
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Loi sur la responsabilité
-
 170.32
+
+Loi
 
 2 Les dispositions du code pénal militaire18 et la loi fédérale du 28 juin 188919 sur
 l’organisation judiciaire et la procédure pénale pour l’armée fédérale sont applicables aux fonctionnaires soumis à la juridiction militaire.
@@ -247,7 +247,7 @@ pénale contre des membres d’autorités ou des magistrats élus par l’Assemb
 2 En pareil cas, chacun des deux conseils désigne une commission chargée d’exa-
 
 miner l’affaire. Après avoir donné au prévenu l’occasion de se prononcer, la commission propose d’accorder ou de refuser l’autorisation.
-3 ...21
+3 …21
 4 Si les deux conseils décident d’accorder l’autorisation, ils statuent également sur la
 
 suspension provisoire du prévenu.22
@@ -301,7 +301,7 @@ en vigueur depuis le 1er janv. 1998 (RS 783.0).
 
 170.32
 
-Serment et responsabilité
+Responsabilité
 
 sont prises à l’égard d’une de ces personnes aux fins de surveiller un tiers avec
 lequel elle est en relation à raison de ses fonctions officielles.
@@ -356,9 +356,9 @@ Phrase introduite par le ch. 2 de l’annexe à la LF du 8 oct. 1999 (RO 2000 27
 FF 1999 4471). Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le
 Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Loi sur la responsabilité
-
 170.32
+
+Loi
 
 3 Lorsqu’une infraction et les conditions légales de la poursuite pénale paraissent
 
@@ -423,7 +423,7 @@ RS 311.0
 
 170.32
 
-Serment et responsabilité
+Responsabilité
 
 Chapitre IV La responsabilité disciplinaire
 Art. 17
@@ -475,9 +475,60 @@ Introduit par le ch. 1 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 19
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Loi sur la responsabilité
+170.32
+
+Loi
+
+Chapitre Va39
+Responsabilité des dommages découlant de l’exploitation du Système
+d’information Schengen
+Art. 19a
+1 La Confédération répond du dommage causé sans droit à un tiers lors de l’exploi-
+
+tation du Système d’information Schengen par une personne au service de la Confédération ou d’un canton.
+2 Lorsque la Confédération répare le dommage, elle peut engager une action récursoire
+
+contre le canton au service duquel travaille la personne qui a causé le dommage.
+Art. 19b
+La Confédération répond du dommage causé à un tiers lésé sans qu’une action
+illicite soit prouvée, aux conditions suivantes:
+a.
+
+les autorités d’un autre Etat lié par un des accords d’association à Schengen40 ont, lors de l’utilisation du Système d’information Schengen, saisi des
+données inexactes ou enregistré sans droit un signalement;
+
+b.
+
+le dommage causé par une personne dans l’exercice de ses fonctions au service de la Confédération ou d’un canton résulte d’un tel signalement.
+
+Art. 19c
+L’autorité fédérale compétente statue sur les droits contestés que des tiers font valoir
+contre la Confédération ou que la Confédération fait valoir contre un canton.
+L’art. 10, al. 1, est applicable par analogie.
+
+39
+
+40
+
+Introduit par l’art. 3 ch. 3 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre
+des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
+depuis le 12 déc. 2008 (RS 362; RO 2008 5405 art. 1 let. b).
+Ac. du 26 oct. 2004 entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application
+et au développement de l’acquis de Schengen (RS 0.360.268.1); Ac. du
+28 avril 2005 entre la Confédération suisse et le Royaume du Danemark portant sur la
+création de droits et d’obligations entre ces Etats dans le domaine de la coopération
+Schengen (RS 0.360.314.1); Ac. du 17 déc. 2004 entre la Confédération suisse, la
+République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
+développement de l’acquis de Schengen et sur les critères et les mécanismes permettant
+de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse,
+en Islande ou en Norvège (RS 0.360.598.1).
+
+9
 
 170.32
+
+Responsabilité
 
 Chapitre VI Prescription et péremption
 Art. 20
@@ -486,12 +537,12 @@ Art. 20
 demande de dommages-intérêts ou d’indemnité à titre de réparation morale dans
 l’année à compter du jour où il a eu connaissance du dommage, et en tout cas dans
 les dix ans à compter de l’acte dommageable du fonctionnaire.
-2 La demande doit être adressée au Département fédéral des finances39.
+2 La demande doit être adressée au Département fédéral des finances41.
 3 Si, dans les cas visés à l’art. 10, al. 2, la Confédération conteste la demande ou si
 
 elle ne prend pas position dans les trois mois, le lésé doit introduire action dans un
-nouveau délai de six mois sous peine de péremption.40
-Art. 2141
+nouveau délai de six mois sous peine de péremption.42
+Art. 2143
 Le droit de recours de la Confédération contre le fonctionnaire se prescrit par un an à
 compter de la reconnaissance ou de la constatation exécutoire de la responsabilité de
 la Confédération et en tout cas par dix ans à compter de l’acte dommageable du
@@ -514,10 +565,12 @@ causé par une violation des devoirs de service (art. 8 et 19) se prescrit par u
 eu connaissance du dommage et dans tous les cas par cinq ans à compter de l’acte
 dommageable du fonctionnaire.
 
-39
-
-40
 41
+
+42
+43
+
+10
 
 Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
@@ -528,11 +581,9 @@ Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les au
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RS 173.51).
 
-9
+Loi
 
 170.32
-
-Serment et responsabilité
 
 2 Toutefois, si le droit à des dommages-intérêts dérive d’un acte punissable soumis
 
@@ -570,11 +621,11 @@ est réglée selon l’ancien droit.
 
 naires et à l’action récursoire de la Confédération contre les fautifs.
 
-10
-
-Loi sur la responsabilité
+11
 
 170.32
+
+Responsabilité
 
 Art. 27
 Toutes les dispositions contraires à la présente loi sont abrogées au moment de son
@@ -582,32 +633,27 @@ entrée en vigueur, notamment:
 a.
 
 la loi fédérale du 9 décembre 1850 sur la responsabilité des autorités et des
-fonctionnaires de la Confédération42;
+fonctionnaires de la Confédération44;
 
 b.
 
-l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses43;
+l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses45;
 
 c.
 
-les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires44.
+les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires46.
 
-Date de l’entrée en vigueur: 1er janvier 195945
+Date de l’entrée en vigueur: 1er janvier 195947
 
-42
-43
 44
 45
-
-[RS 1 434]
-[RS 7 743, 8 283 art. 128 ch. 3; RO 1997 2452 art. 69 ch. 1. RO 1961 17 art. 19 let. b]
-RS 172.221.10. L’art. 36 a reçu depuis lors une nouvelle teneur.
-ACF du 18 juillet 1958 (RO 1958 1491)
-
-11
-
-170.32
+46
+47
 
 12
 
-Serment et responsabilité
+[RS 1 434]
+[RS 7 743, 8 283 art. 128 ch. 3; RO 1997 2452 art. 69 ch. 1. RO 1961 17 art. 19 let. b]
+[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
+2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1].
+ACF du 18 juillet 1958 (RO 1958 1491)
