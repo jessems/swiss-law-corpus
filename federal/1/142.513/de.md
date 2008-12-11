@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20081205-de-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20081212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 142.513
 
 (ZEMIS-Verordnung)
-vom 12. April 2006 (Stand am 5. Dezember 2008)
+vom 12. April 2006 (Stand am 12. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. Juni 20031 über das Informationssystem
@@ -80,21 +80,25 @@ SR 141.0
 3.
 
 4.
+5.7
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
 Abkommen vom 21. Juni 19995 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
 ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen EU),
-Abkommen vom 21. Juni 20016 zur Änderung des EFTA-Übereinkommens (Freizügigkeitsabkommen EFTA);
+Abkommen vom 21. Juni 20016 zur Änderung des EFTA-Übereinkommens (Freizügigkeitsabkommen EFTA),
+die Schengen- und Dublin-Assoziierungsabkommen; diese Abkommen
+sind in Anhang 4 aufgeführt;
 
 b.
 
 Daten des Asylbereichs: Personendaten, die im Rahmen der Aufgaben nach
 den folgenden Erlassen bearbeitet werden:
-1. Asylgesetz vom 26. Juni 19987 (AsylG),
-2. Abkommen vom 28. Juli 19518 über die Rechtsstellung der Flüchtlinge,
-3. Übereinkommen vom 28. September 19549 über die Rechtsstellung der
-Staatenlosen;
+1. Asylgesetz vom 26. Juni 19988 (AsylG),
+2. Abkommen vom 28. Juli 19519 über die Rechtsstellung der Flüchtlinge,
+3. Übereinkommen vom 28. September 195410 über die Rechtsstellung
+der Staatenlosen,
+4.11 die Dublin-Assoziierungsabkommen;
 
 c.
 
@@ -129,24 +133,26 @@ ein automatisiertes Personendossier- und Dokumentationssystem (eDossier).
 
 2 Eine Suche in ZEMIS führt zu einer Online-Abfrage innerhalb des automatisierten
 
-Polizeifahndungssystems (RIPOL).10
-
+Polizeifahndungssystems (RIPOL).12
 5
 6
 7
 8
 9
 10
+11
 
 2
 
 SR 0.142.112.681
 SR 0.632.31
+Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
 SR 142.31
 SR 0.142.30
 SR 0.142.40
-Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
-(AS 2008 4943).
+Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
 
 ZEMIS-Verordnung
 
@@ -166,8 +172,8 @@ zugänglichen Teil mit den Stammdaten;
 
 b.
 
-einen besonderen Teil, auf dessen Daten die Behörden oder beauftragte Dritte entsprechend ihren gesetzlichen Aufgaben (Benutzerprofile) Zugriff
-haben.
+einen besonderen Teil, auf dessen Daten die Behörden oder beauftragte Dritte
+entsprechend ihren gesetzlichen Aufgaben (Benutzerprofile) Zugriff haben.
 
 2 Der allgemeine Teil mit den Stammdaten setzt sich aus Personendaten der folgenden Kategorien zusammen:
 
@@ -180,14 +186,12 @@ b.
 
 Personennummer;
 
-c.11
-
-Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 194612 über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer).
+c.13 Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 194614 über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer).
 3 Im Anhang 1 werden die in ZEMIS enthaltenen Daten abschliessend aufgeführt
 und der Umfang des Zugriffs sowie die Berechtigung zur Datenbearbeitung festgelegt.
 4 Die Daten werden nach dem westeuropäischen Standardzeichensatz der Internatio-
 
-nalen Organisation für Normung erfasst (ISO-Norm 8859-1).13
+nalen Organisation für Normung erfasst (ISO-Norm 8859-1).15
 
 3. Abschnitt: Meldepflichten
 Art. 5
@@ -197,9 +201,11 @@ Meldungen der kantonalen und kommunalen Behörden
 
 1 Die kantonalen und kommunalen Ausländerbehörden melden unverzüglich:
 
-11
 12
+
 13
+14
+15
 
 a.
 
@@ -217,14 +223,8 @@ d.
 
 die Austrittsmeldungen der Arbeitgeberinnen und Arbeitgeber;
 
-e.
-
-den Zu-, Um- und Wegzug von Ausländerinnen und Ausländern;
-
-f.
-
-die neu erteilten Niederlassungsbewilligungen;
-
+Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
 Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
 SR 831.10
@@ -236,6 +236,14 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 142.513
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+e.
+
+den Zu-, Um- und Wegzug von Ausländerinnen und Ausländern;
+
+f.
+
+die neu erteilten Niederlassungsbewilligungen;
 
 g.
 
@@ -260,10 +268,10 @@ die Änderungen und die Berichtigungen der Personalien;
 
 l.
 
-die Zusicherungen der Aufenthaltsbewilligung;
+…16
 
 m. die entsandten Arbeitnehmerinnen und Arbeitnehmer nach Artikel 1 des
-Bundesgesetzes vom 8. Oktober 199914 über die in die Schweiz entsandten
+Bundesgesetzes vom 8. Oktober 199917 über die in die Schweiz entsandten
 Arbeitnehmerinnen und Arbeitnehmer sowie die übrigen Arbeitnehmerinnen
 und Arbeitnehmer und die selbständig Erwerbstätigen, die keine Kurzaufenthalts- oder Aufenthaltsbewilligung benötigen;
 n.
@@ -290,38 +298,36 @@ und Arbeitnehmer und die selbständig Erwerbstätigen, die keine Kurzaufenthalts
 
 3 Die kantonalen und kommunalen Sozialhilfebehörden melden laufend das Verschwinden sowie das Wiederauftauchen von Personen im Asylbereich.
 
-Art. 6
-
-Meldungen weiterer Stellen
-(Art. 7 Abs. 1 BGIAA)
-
-1 Folgende Stellen melden folgende Daten:
-
-a.15 das Staatssekretariat des Eidgenössischen Departements für auswärtige
-Angelegenheiten (EDA), die schweizerischen Auslandvertretungen sowie
-die Missionen: die Personendaten nach den Weisungen des Bundesamtes für
-Migration (BFM) im Zusammenhang mit der Erteilung von Visa, soweit diese Personendaten für die Erfüllung der Aufgaben nach dem AuG16 benötigt
-werden;
-
-14
-15
 16
+17
 
 4
 
+Aufgehoben durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin),
+mit Wirkung seit 12. Dez. 2008 (AS 2008 5421).
 SR 823.20
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5615).
-SR 142.20
 
 ZEMIS-Verordnung
 
+Art. 6
+
 142.513
 
+Meldungen weiterer Behörden18
+(Art. 7 Abs. 1 und 2 BGIAA)19
+
+1 Folgende Behörden melden folgende Daten:20
+
+a.21 das Staatssekretariat des Eidgenössischen Departements für auswärtige
+Angelegenheiten (EDA), die schweizerischen Auslandvertretungen sowie
+die Missionen: die Personendaten nach den Weisungen des Bundesamtes für
+Migration (BFM) im Zusammenhang mit der Erteilung von Visa, soweit
+diese Personendaten für die Erfüllung der Aufgaben nach dem AuG22 und
+nach den Schengen-Assoziierungsabkommen23 benötigt werden;
 b.
 
 die Grenzposten: die Personendaten über Rückweisungen und die Erteilung
-von Ausnahmevisa. Das BFM erlässt hierüber Weisungen;
+von Ausnahmevisa. Das BFM24 erlässt hierüber Weisungen;
 
 c.
 
@@ -333,12 +339,28 @@ Einreise- oder Aufenthaltsgesuchen erforderlich ist.
 aus der Schweiz ausgereist sind oder deren Aufenthaltsort nicht bekannt ist und die
 ihren öffentlich-rechtlichen Pflichten oder ihren Alimentenverpflichtungen nicht
 nachkommen.
+Art. 6a25
+
+Meldungen der Luftverkehrsunternehmen
+
+Luftverkehrsunternehmen melden die Personendaten nach Artikel 104 Absätze 1
+und 2 AuG26.
 Art. 7
 
 Meldeverfahren und Erfassung der Daten
 (Art. 7 Abs. 1 BGIAA)
 
 1 Die Personendaten können gemeldet werden:
+
+18
+19
+20
+21
+22
+23
+24
+25
+26
 
 a.
 
@@ -352,13 +374,33 @@ c.
 
 in Papierform auf Meldeformularen.
 
-2 Das BFM legt fest, unter welchen Voraussetzungen die Personendaten automa-
+Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+SR 142.20
+Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
+Fussnotentext
+Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+SR 142.20
 
-tisiert gemeldet werden können und wie sie bei einer Online-Meldung vor der
-Übermittlung zu überprüfen sind (Plausibilitätstests).
+5
+
+142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+2 Das BFM legt fest, unter welchen Voraussetzungen die Personendaten automati-
+
+siert gemeldet werden können und wie sie bei einer Online-Meldung vor der Übermittlung zu überprüfen sind (Plausibilitätstests).
 3 Es erfasst die gemeldeten Daten in ZEMIS.
 
-Art. 817
+Art. 827
 
 Daten über Beschwerden
 (Art. 8 BGIAA)
@@ -373,81 +415,76 @@ Daten des Ausländerbereichs
 (Art. 9 Abs. 1 BGIAA)
 
 Daten des Ausländerbereichs kann das BFM folgenden Behörden durch ein Abrufverfahren zugänglich machen:
-a.
 
-17
+27
+
+28
+29
+
+30
+
+6
+
+a.
 
 den kantonalen und kommunalen Ausländerbehörden, den kantonalen und
 kommunalen Polizei-, Arbeitsmarkt- und Bürgerrechtsbehörden: für ihre
 Aufgaben im Ausländerbereich sowie den kantonalen und kommunalen
 Polizeibehörden zur Personenidentifikation;
 
-Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-
-5
-
-142.513
-
-18
-19
-
-20
-21
-22
-23
-24
-
-6
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 b.
 
 folgenden Stellen im Bundesamt für Polizei (fedpol):
 1. dem Dienst für Analyse und Prävention (DAP): ausschliesslich zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren
-Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 199718
+Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 199728
 über Massnahmen zur Wahrung der inneren Sicherheit,
-2.19 der für das automatisierte Polizeifahndungssystem (RIPOL) zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOLVerordnung vom 15. Oktober 200820,
-3. den Dienststellen, welche für den Interpol-Schriftverkehr zuständig
-sind, sowie der Einsatzzentrale: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
-namentlich im Rahmen der Zusammenarbeit mit dem europäischen
-Polizeiamt (Europol),
-4. den zuständigen Dienststellen der Bundeskriminalpolizei: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Amtshilfe,
-bei sicherheits- und gerichtspolizeilichen Ermittlungen sowie im
-Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
-5. dem Dienst Ausweisschriften und Nachforschungen nach vermissten
-Personen: ausschliesslich für Nachforschungen im Zusammenhang mit
-dem Aufenthalt von Personen,
-6.21 der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich
-zur Personenidentifikation nach Artikel 102 Absatz 1 AuG22;
-7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres
-Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der
-Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen
-und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199723;
+2.29 der für das automatisierte Polizeifahndungssystem (RIPOL) zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOL-Erfassungen nach der RIPOLVerordnung vom 15. Oktober 200830,
+3. den Dienststellen, welche für den Interpol-Schriftverkehr zuständig sind,
+sowie der Einsatzzentrale: ausschliesslich zur Personenidentifikation im
+Zusammenhang mit Aufgaben im Bereich des interkantonalen und
+internationalen polizeilichen Nachrichtenaustausches, namentlich im
+Rahmen der Zusammenarbeit mit dem europäischen Polizeiamt (Europol),
 
-c.
-
-der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im
-Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem
-Bundesgesetz vom 20. März 198124 über internationale Rechtshilfe in Strafsachen;
-
+Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 SR 120
 Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
 (AS 2008 4943).
 SR 361.0
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5615).
-SR 142.20
-SR 955.0
-SR 351.1
 
 ZEMIS-Verordnung
 
 142.513
 
-d.25 dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach
+4.
+
+den zuständigen Dienststellen der Bundeskriminalpolizei: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Amtshilfe,
+bei sicherheits- und gerichtspolizeilichen Ermittlungen sowie im
+Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
+5. dem Dienst Ausweisschriften und Nachforschungen nach vermissten
+Personen: ausschliesslich für Nachforschungen im Zusammenhang mit
+dem Aufenthalt von Personen,
+6.31 der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich
+zur Personenidentifikation nach Artikel 102 Absatz 1 AuG32;
+7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres
+Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der
+Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen
+und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199733;
+c.
+
+der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im
+Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem
+Bundesgesetz vom 20. März 198134 über internationale Rechtshilfe in Strafsachen;
+
+d.35 dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach
 dem AuG;
+
+31
+32
+33
+34
+35
+
 e.
 
 den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle und zur Erteilung von Ausnahmevisa;
@@ -473,66 +510,53 @@ i.
 den kantonalen Steuerbehörden: für ihre Aufgaben bei der Erhebung der
 Quellensteuer;
 
-j.
-
-den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober
-199926 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für
-deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 200327 über
-die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
-
-k.28 den kantonalen und kommunalen Zivilstandsbehörden: ausschliesslich zur
-Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für
-die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft
-sowie zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a Absatz 1 des Zivilgesetzbuches29 und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 200430;
-l.
-
-den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich
-zur Gewährleistung der Sozialhilfe nach dem AsylG31;
-
-m.32 den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 200633 zuständigen Stellen: zur Harmonisierung der
-Register und zur Nachführung der AHV-Versichertennummer.
-
-25
-26
-27
-28
-29
-30
-31
-32
-33
-
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5615).
-SR 823.20
-SR 823.201
+SR 142.20
+SR 955.0
+SR 351.1
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5615).
-SR 210
-SR 211.231
-SR 142.31
-Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
-SR 431.02
 
 7
 
 142.513
-Art. 10
+j.
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober
+199936 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für
+deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 200337 über
+die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
+
+k.38 den kantonalen und kommunalen Zivilstandsbehörden: ausschliesslich zur
+Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für
+die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft
+sowie zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a Absatz 1 des Zivilgesetzbuches39 und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 200440;
+l.
+
+den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich
+zur Gewährleistung der Sozialhilfe nach dem AsylG41;
+
+m.42 den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 200643 zuständigen Stellen: zur Harmonisierung der
+Register und zur Nachführung der AHV-Versichertennummer.
+Art. 10
 
 Daten des Asylbereichs
 (Art. 9 Abs. 2 BGIAA)
 
 Daten des Asylbereichs kann das BFM folgenden Behörden durch ein Abrufverfahren zugänglich machen:
 
-34
-35
-
 36
 37
 38
+39
+40
+41
+42
+43
+44
 
 8
 
@@ -548,9 +572,26 @@ b.
 folgenden Stellen des fedpol:
 1. dem DAP: ausschliesslich zur Prüfung von Fernhaltemassnahmen zur
 Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem
-Bundesgesetz vom 21. März 199734 über Massnahmen zur Wahrung
+Bundesgesetz vom 21. März 199744 über Massnahmen zur Wahrung
 der inneren Sicherheit,
-2.35 der für das RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOLErfassungen nach der RIPOL-Verordnung vom 15. Oktober 200836,
+
+SR 823.20
+SR 823.201
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5615).
+SR 210
+SR 211.231
+SR 142.31
+Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 431.02
+SR 120
+
+ZEMIS-Verordnung
+
+142.513
+
+2.45 der für das RIPOL zuständigen Dienststelle: ausschliesslich zur Personenidentifikation im Zusammenhang mit der Kontrolle der RIPOLErfassungen nach der RIPOL-Verordnung vom 15. Oktober 200846,
 3. den Dienststellen, welche für den Interpol Schriftverkehr zuständig
 sind, sowie der Einsatzzentrale: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen
 und internationalen polizeilichen Nachrichtenaustausches, namentlich
@@ -563,31 +604,28 @@ Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustaus
 Personen: ausschliesslich für Nachforschungen im Zusammenhang mit
 dem Aufenthalt von Personen,
 6. der für die Führung des AFIS zuständigen Dienststelle: ausschliesslich
-zur Personenidentifikation nach Artikel 99 AsylG37,
+zur Personenidentifikation nach Artikel 99 AsylG47,
 7. dem zuständigen Dienst bei der Meldestelle Geldwäscherei: ausschliesslich zur Identifikation von Personen und zur Feststellung ihres
 Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der
 Meldestelle im Kampf gegen Geldwäscherei, organisiertes Verbrechen
-und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199738;
-
-SR 120
-Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
-(AS 2008 4943).
-SR 361.0
-SR 142.31
-SR 955.0
-
-ZEMIS-Verordnung
-
+und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199748;
 c.
-
-142.513
 
 der Abteilung Internationale Rechtshilfe des Bundesamtes für Justiz: im
 Zusammenhang mit Verfahren der Internationalen Rechtshilfe nach dem
-Bundesgesetz vom 20. März 198139 über internationale Rechtshilfe in Strafsachen;
+Bundesgesetz vom 20. März 198149 über internationale Rechtshilfe in Strafsachen;
 
-d.40 dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach
+d.50 dem Bundesverwaltungsgericht: für die Instruktion der Beschwerden nach
 dem AsylG;
+
+45
+
+46
+47
+48
+49
+50
+
 e.
 
 den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Durchführung der Personenkontrolle und zur Erteilung von Ausnahmevisa;
@@ -595,6 +633,21 @@ den Grenzposten der kantonalen Polizeibehörden und dem Grenzwachtkorps: zur Dur
 f.
 
 der Eidgenössischen Finanzkontrolle: zur Wahrung der Finanzaufsicht;
+
+Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+SR 361.0
+SR 142.31
+SR 955.0
+SR 351.1
+Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+
+9
+
+142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 g.
 
@@ -606,11 +659,11 @@ h.
 den kantonalen Steuerbehörden: für ihre Aufgaben bei der Erhebung der
 Quellensteuer;
 
-i.41 den kantonalen und kommunalen Zivilstandsbehörden: ausschliesslich zur
+i.51 den kantonalen und kommunalen Zivilstandsbehörden: ausschliesslich zur
 Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für
 die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft
-sowie zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a Absatz 1 des Zivilgesetzbuches42 und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 200443;
-j.44 den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 200645 zuständigen Stellen: zur Harmonisierung der
+sowie zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a Absatz 1 des Zivilgesetzbuches52 und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 200453;
+j.54 den für die Register nach Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes vom 23. Juni 200655 zuständigen Stellen: zur Harmonisierung der
 Register und zur Nachführung der AHV-Versichertennummer.
 Art. 11
 
@@ -623,33 +676,6 @@ baren Datenschutz- und die Informatiksicherheitsbestimmungen einhalten.
 2 Die Prüfung erfolgt beim Verfahren zur Erteilung der Zugriffsrechte und mittels
 
 der Protokollierung der Abrufe. Die erzeugten Protokolldaten können stichprobenweise oder bei Verdachtsfällen ausgewertet werden. Das BFM kann von den beauftragten Dritten Auskünfte über ergriffene Sicherheitsmassnahmen verlangen.
-
-39
-40
-
-41
-42
-43
-44
-45
-
-SR 351.1
-Fassung gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5615).
-SR 210
-SR 211.231
-Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
-SR 431.02
-
-9
-
-142.513
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 3 Das BFM legt namentlich fest:
 
 a.
@@ -678,6 +704,26 @@ Gewährung des Zugriffs
 
 Das EJPD regelt das Verfahren zur Erteilung der Zugriffsrechte auf ZEMIS.
 
+51
+52
+53
+54
+55
+
+10
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5615).
+SR 210
+SR 211.231
+Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+SR 431.02
+
+ZEMIS-Verordnung
+
+142.513
+
 5. Abschnitt: Bekanntgabe von Daten durch das BFM
 Art. 13
 
@@ -700,7 +746,7 @@ den beauftragten Dritten nach Artikel 11 BGIAA;
 c.
 
 der Schweizerischen Flüchtlingshilfe zur Koordination der den zugelassenen
-Hilfswerken nach dem AsylG46 übertragenen Aufgaben;
+Hilfswerken nach dem AsylG56 übertragenen Aufgaben;
 
 d.
 
@@ -710,29 +756,11 @@ für ihre Aufgaben im Bereich der Finanzierung und allfälligen Rückvergütung 
 2 Den Behörden und Stellen nach Absatz 1 Buchstaben c und d dürfen nur die Per-
 
 sonendaten in Anhang 2 bekannt gegeben werden.
-3 Die Datenlieferungen im Rahmen der Verordnung vom 30. Juni 199347 über die
+3 Die Datenlieferungen im Rahmen der Verordnung vom 30. Juni 199357 über die
 
-Durchführung von statistischen Erhebungen des Bundes und der Registerharmonisierungsverordnung vom 21. November 200748 erfolgen über Sedex oder mittels
-elektronischen Datenträgers.49
-
-46
-47
-48
-49
-
-10
-
-SR 142.31
-SR 431.012.1
-SR 431.021
-Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
-
-ZEMIS-Verordnung
-
+Durchführung von statistischen Erhebungen des Bundes und der Registerharmonisierungsverordnung vom 21. November 200758 erfolgen über Sedex oder mittels
+elektronischen Datenträgers.59
 Art. 14
-
-142.513
 
 Für planerische, wissenschaftliche und statistische Zwecke
 
@@ -755,6 +783,12 @@ privaten Organisationen für planerische und wissenschaftliche Zwecke.
 
 bekannt gegeben werden, wenn das BFM Auflagen zum Schutz der Persönlichkeit
 macht und namentlich festlegt:
+
+56
+57
+58
+59
+
 a.
 
 wie die Personendaten verwendet werden dürfen;
@@ -762,6 +796,18 @@ wie die Personendaten verwendet werden dürfen;
 b.
 
 wer Einsicht in die Personendaten nehmen darf;
+
+SR 142.31
+SR 431.012.1
+SR 431.021
+Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+
+11
+
+142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 c.
 
@@ -805,25 +851,33 @@ Datenschutz- und Informatiksicherheitsberatung
 
 technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt die
 automatische Protokollierung der Datenbearbeitung und der Dateneinsicht.
-11
-
-142.513
 Art. 17
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Informatiksicherheit
 (Art. 5 Abs. 1 BGIAA)
 
 1 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
 
-14. Juni 199350 zum Bundesgesetz über den Datenschutz und den Abschnitt über die
-Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 200351
+14. Juni 199360 zum Bundesgesetz über den Datenschutz und den Abschnitt über die
+Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 200361
 sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
+
+60
+61
+
+12
+
+SR 235.11
+SR 172.010.58
+
+ZEMIS-Verordnung
+
+142.513
+
 2 Das BFM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik,
 
 die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach
-dem AsylG52 beauftragten Dritten, die Schweizerische Ausgleichskasse und die
+dem AsylG62 beauftragten Dritten, die Schweizerische Ausgleichskasse und die
 kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 Art. 18
 
@@ -843,13 +897,6 @@ sind 50 Jahre nach der Einbürgerung oder der letzten Gesuchsstellung um Einbür
 4 Das BFM löscht die nicht archivwürdigen Personendaten in ZEMIS nach folgen-
 
 den Regeln:
-
-50
-51
-52
-
-12
-
 a.
 
 Bei einer Adoption werden die Namen der Pflegeeltern durch die Namen des
@@ -871,34 +918,42 @@ d.
 Im Falle der Beendigung der Anwesenheit in der Schweiz werden die Daten
 15 Jahre nach der Beendigung gelöscht.
 
-SR 235.11
-SR 172.010.58
-SR 142.31
-
-ZEMIS-Verordnung
-
-142.513
-
-e.53 Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34
-der Verordnung vom 24. Oktober 200754 über Zulassung, Aufenthalt und
+e.63 Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34
+der Verordnung vom 24. Oktober 200764 über Zulassung, Aufenthalt und
 Erwerbstätigkeit werden nach zehn Jahren gelöscht.
-f.55 Verpflichtungserklärungen werden nach fünf Jahren gelöscht.
+f.65 Verpflichtungserklärungen werden nach fünf Jahren gelöscht.
 5 Bestand in einem Fall nach Absatz 4 Buchstabe d eine Entfernungs- oder Fernhal-
 
 temassnahme, so werden die Personendaten frühestens fünf Jahre nach Ablauf dieser
 Massnahme gelöscht.
+
+62
+63
+64
+65
+
+SR 142.31
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5615).
+SR 142.201
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5615).
+
+13
+
+142.513
 Art. 19
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Rechte der Betroffenen
 (Art. 6 BGIAA)
 
-1 Die
+1 Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und
 
-Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
-Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199256 über den Datenschutz (DSG) und des Bundesgesetzes vom
-20. Dezember 196857 über das Verwaltungsverfahren.
-
+das Löschungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des
+Bundesgesetzes vom 19. Juni 199266 über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 196867 über das Verwaltungsverfahren sowie nach den
+Artikeln 111e–111g AuG68.69
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim BFM einzureichen.
 3 Unrichtige Daten sind von Amtes wegen zu berichtigen.
 
@@ -913,51 +968,52 @@ lich ist, in Zusammenarbeit mit dem Bundesamt für Statistik periodisch Statisti
 aufgrund der in ZEMIS erfassten Daten. Diese Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
 2 Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken
 
-ab, die sie für die Erfüllung ihrer Aufgaben nach dem AuG58, dem AsylG59, dem
-BüG60, dem Freizügigkeitsabkommen EU61 und dem Freizügigkeitsabkommen
-EFTA62 benötigen.63
+ab, die sie für die Erfüllung ihrer Aufgaben nach dem AuG70, AsylG71, BüG72,
+Freizügigkeitsabkommen73 und EFTA-Übereinkommen74 sowie nach den SchengenAssoziierungsabkommen75 und den Dublin-Assoziierungsabkommen76 benötigen.77
 3 Es veröffentlicht die wichtigsten Statistiken.
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
+4 Es kann Behörden sowie privaten Personen und Organisationen auf Anfrage für
 
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5615).
-SR 142.201
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5615).
+ihre Bedürfnisse ergänzende Statistiken zur Verfügung stellen. Es kann für sie
+besondere statistische Auswertungen vornehmen.
+
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+
+14
+
 SR 235.1
 SR 172.021
+SR 142.20
+Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
 SR 142.20
 SR 142.31
 SR 141.0
 SR 0.142.112.681
 SR 0.632.31
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5615).
+Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
+Diese Abk. sind in Anhang 4 Ziff. 2 aufgeführt.
+Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
 
-13
+ZEMIS-Verordnung
 
 142.513
 
-Bürgerrecht. Niederlassung. Aufenthalt
-
-4 Es kann Behörden sowie privaten Personen und Organisationen auf Anfrage für
-
-ihre Bedürfnisse ergänzende Statistiken zur Verfügung stellen. Es kann für sie
-besondere statistische Auswertungen vornehmen.
 5 Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei
 
 der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Verordnung vom
-30. Juni 199364 über die Durchführung von statistischen Erhebungen des Bundes
+30. Juni 199378 über die Durchführung von statistischen Erhebungen des Bundes
 regelmässig Einzeldaten über Bestand und Bewegungen der in ZEMIS aufgeführten
 Ausländerinnen und Ausländer.
 6 Es kann den auf ZEMIS zugriffsberechtigten Stellen bewilligen, aufgrund ihrer
@@ -997,28 +1053,29 @@ vornimmt und dies mit erheblichen Kosten oder besonders grossem Arbeitsaufwand v
 können ihr die Kosten für die Berichtigung in Rechnung gestellt werden.
 4 Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AuG
 
-vom 24. Oktober 200765 anwendbar.66
-64
-65
-66
+vom 24. Oktober 200779 anwendbar.80
 
-14
+78
+79
+80
 
 SR 431.012.1
 SR 142.209
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5615).
 
-ZEMIS-Verordnung
+15
 
 142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 9. Abschnitt: Schlussbestimmungen
 Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. November 199467 über das Zentrale Ausländerregister
+Die Verordnung vom 23. November 199481 über das Zentrale Ausländerregister
 wird aufgehoben.
 Art. 24
 
@@ -1038,43 +1095,45 @@ Zentrales Ausländerregister (ZAR) und Automatisiertes Personenregistratursystem
 bisher geltenden Fassung anwendbar:
 a.
 
-Verordnung vom 23. November 199468 über das Zentrale Ausländerregister;
+Verordnung vom 23. November 199482 über das Zentrale Ausländerregister;
 
 b.
 
-Asylverordnung 3 vom 11. August 199969 über die Bearbeitung von Personendaten;
+Asylverordnung 3 vom 11. August 199983 über die Bearbeitung von Personendaten;
 
 c.
 
-Verordnung vom 18. November 199270 über das automatisierte Personenregistratursystem AUPER.
+Verordnung vom 18. November 199284 über das automatisierte Personenregistratursystem AUPER.
 
 2 Die Informationssysteme ZAR und AUPER sind spätestens sechs Monate nach der
 
-Inbetriebnahme von ZEMIS ausser Betrieb zu setzen. Sämtliche Daten dieser Systeme sind zu löschen oder dem Bundesarchiv abzuliefern (Art. 21 DSG71).72
-Art. 25a73
+Inbetriebnahme von ZEMIS ausser Betrieb zu setzen. Sämtliche Daten dieser Systeme sind zu löschen oder dem Bundesarchiv abzuliefern (Art. 21 DSG85).86
+Art. 25a87
 
 Übergangsbestimmungen zur Änderung vom 21. November 2007
 
 1 Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buch-
 
-stabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 200674 in Kraft.
+stabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 200688 in Kraft.
 
-67
-68
-69
-70
-71
-72
-73
-74
+81
+82
+83
+84
+85
+86
+87
+88
+
+16
 
 [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
 [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
 AS 1999 2351, 2001 1752, 2004 4813 Anhang Ziff. 5
-AS 1992 2425, 1994 2880, 1999 2351 Anhang 3, 2000 1227 Anhang Ziff. II 2 2937,
-2003 4333, 2004 4813 Anhang Ziff. 6
+[AS 1992 2425, 1994 2880, 1999 2351 Anhang 3, 2000 1227 Anhang Ziff. II 2 2937,
+2003 4333, 2004 4813 Anhang Ziff. 6]
 SR 235.1
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5615).
@@ -1082,11 +1141,9 @@ Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
 SR 431.02
 
-15
+ZEMIS-Verordnung
 
 142.513
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 2 Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekannt-
 
@@ -1104,7 +1161,7 @@ der Schweiz noch nicht abgeschlossen ist.
 3 Das
 
 Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Versichertennummer an ZEMIS richtet sich nach den Artikeln 133bis und 134quater der
-Verordnung vom 31. Oktober 194775 über die Alters- und Hinterlassenenversicherung.
+Verordnung vom 31. Oktober 194789 über die Alters- und Hinterlassenenversicherung.
 Art. 26
 
 Inkrafttreten
@@ -1112,9 +1169,7 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 29. Mai 2006 in Kraft.
 2 Folgende Datenfelder von Anhang 1 treten am 1. Januar 2007 in Kraft:
 
-75
-
-16
+89
 
 –
 
@@ -1138,10 +1193,13 @@ Inkrafttreten
 
 SR 831.101
 
-ZEMIS-Verordnung
+17
 
 142.513
-Anhang 176
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Anhang 190
 (Art. 4 Abs. 3)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
@@ -1207,14 +1265,15 @@ kantonale und kommunale Polizeibehörden
 KIGA:
 kantonale und kommunale Arbeitsämter
 
-76
+90
+
+18
 
 Bereinigt gemäss Ziff. II 7 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege (AS 2006 4705), Ziff. II der
 V vom 24. Okt. 2007 (AS 2007 5615) und Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
 
-17
+ZEMIS-Verordnung
 
-142.513
 KOM:
 KSt:
 EWK:
@@ -1222,9 +1281,7 @@ SAB:
 ZstB:
 ZAS:
 
-18
-
-Bürgerrecht. Niederlassung. Aufenthalt
+142.513
 
 tripartite Kommissionen (das Sekretariat der tripartiten Kommission
 des Bundes mit eingeschlossen)
@@ -1234,62 +1291,41 @@ Sachbearbeiter/in
 kantonale und kommunale Zivilstandsbehörden
 Zentrale Ausgleichsstelle
 
-I
-
-II
-
-BFM*
-
 19
+
+20
 
 I. Stammdaten
 1. Personalien
 Aliasnamen
-B B
 Namen*
-B B
 Vornamen*
-B B
 Geburtsdatum*
-B B
-Staatsangehörigkeit* B B
+Staatsangehörigkeit*
 Geschlecht*
-B B
 Zivilstand*
-B B
 2. Personennummer
-Personen-ID ZEMIS B A
+Personen-ID ZEMIS
 (eDossier-Nr.)*
-Pers. Nr. Ausländerbe- B A
-reich*
-Pers. Nr. Asylbereich B A
-AHVB A
-Versichertennummer
+Pers. Nr. Ausländerbereich*
+Pers. Nr. Asylbereich
+AHVVersichertennummer
 
 ZEMIS-Datenfelder
 
-Datenkatalog ZEMIS
+II
 
-ZEMIS-Verordnung
-
-B
-B
-B
-B
-B
-B
-B
 A
 A
 A
 A
 
-B A A
+B A B A A
 
-B A A
+B A B A A
 
-B A A
-B A A
+B A B A A
+B A B A A
 
 B
 B
@@ -1320,6 +1356,30 @@ III IV
 FREPO* KIGA
 
 BFM-Partner
+
+B
+B
+B
+B
+B
+B
+B
+
+B B
+B B
+B B
+B B
+B B
+B B
+B B
+
+I
+
+BFM*
+
+Datenkatalog ZEMIS
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 A
 A
@@ -1606,7 +1666,7 @@ II
 
 BFM*
 
-20
+21
 
 III. Papierdossier
 1. Dossierstandort
@@ -1770,7 +1830,7 @@ B B
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 KOM
 
@@ -1799,7 +1859,7 @@ B B B
 Dossier (StandB B B
 ort/Datum/Zeit von-)
 
-21
+22
 
 A
 A
@@ -1887,7 +1947,7 @@ A
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 A
 A
@@ -1973,7 +2033,7 @@ KSt
 
 I
 
-22
+23
 
 A
 A
@@ -2065,7 +2125,7 @@ ner/in Schweizer/in*
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 A
 
@@ -2276,7 +2336,7 @@ KSt EWK
 
 I
 
-23
+24
 
 A
 
@@ -2394,7 +2454,7 @@ Arbeitnehmer/innen
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 ZstB
 II
@@ -2540,7 +2600,7 @@ KSt EWK
 
 I
 
-24
+25
 
 B
 B
@@ -2685,7 +2745,7 @@ ja/nein*
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 ZstB
 II
@@ -2844,7 +2904,7 @@ KSt
 
 142.513
 
-25
+26
 
 Garant/in (Namen,
 Adresse)*
@@ -2875,8 +2935,6 @@ Gültigkeitsdauer
 des Visums*
 
 ZEMIS-Datenfelder
-
-ZEMIS-Verordnung
 
 II
 
@@ -3013,6 +3071,9 @@ B B A A B
 I
 
 BFM*
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 ZstB
 
 A
@@ -3157,7 +3218,7 @@ I
 
 II III IV
 
-26
+27
 
 Tatsächliches
 Einreisedatum*
@@ -3266,7 +3327,7 @@ Annulierungsgrund*
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 II
 
@@ -3450,7 +3511,7 @@ B
 
 II III IV
 
-27
+28
 
 A
 
@@ -3618,10 +3679,9 @@ A
 Artikel (nachgeB B B
 A
 sucht/bewilligt)
-Anzahl Monate
-B B B
+Anzahl Monate (min- B B B
 A
-(mindestens/maximal)
+destens/maximal)
 Bearbeitungsstatus
 B B B
 A
@@ -3637,7 +3697,7 @@ Art der Zulassung
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 BÜG
 
@@ -3665,7 +3725,7 @@ KSt EWK
 
 I
 
-28
+29
 
 B
 B
@@ -3778,7 +3838,7 @@ B
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 A
 A
@@ -3932,7 +3992,7 @@ KSt
 
 I
 
-29
+30
 
 A
 
@@ -4073,13 +4133,12 @@ der Eltern
 Schweiz. StaatsB
 angehörigkeit
 Ehegatte Schweizer/in B
-Eingetragene/r
-B
-Partner/in Schweizer/in
+Eingetragene/r PartB
+ner/in Schweizer/in
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 AV
 *
@@ -4148,7 +4207,7 @@ III IV
 FREPO
 *
 
-30
+31
 
 A
 
@@ -4204,7 +4263,7 @@ B B A A B
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 B
 B
@@ -4320,7 +4379,7 @@ KSt
 
 I
 
-31
+32
 
 III IV
 
@@ -4454,7 +4513,7 @@ B
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 ZstB
 II
@@ -4565,7 +4624,7 @@ II
 
 BFM*
 
-32
+33
 
 Datum/Zeit der
 B A
@@ -4583,8 +4642,8 @@ B B
 Mutationsdatum
 B B
 m. Aufenthaltsnachforschung
-B
 Gesuchsteller/in
+B
 (Namen/Adresse nur für
 Gebührenabrechnung)
 n. Gebühren
@@ -4610,8 +4669,7 @@ A A
 
 ZEMIS-Datenfelder
 
-FREPO
-*
+ZEMIS-Verordnung
 
 A
 A
@@ -4661,18 +4719,19 @@ A
 A
 A
 
-B A B
-B A B
-
 KIGA
 
-BFM-Partner
+B A B
+B A B
 
 A A A
 
 III IV
 
-Bürgerrecht. Niederlassung. Aufenthalt
+FREPO
+*
+
+BFM-Partner
 
 A
 A
@@ -4791,7 +4850,7 @@ II
 
 BFM*
 
-33
+34
 
 3. Asylbereich
 a. Personalien
@@ -5048,7 +5107,7 @@ A A A A A
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 EFK
 
@@ -5089,7 +5148,7 @@ BÜG
 
 I
 
-34
+35
 
 A
 A
@@ -5256,7 +5315,7 @@ Fingerabdruckabnahme
 
 ZEMIS-Datenfelder
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
 ZstB
 II
@@ -5481,7 +5540,7 @@ KIGA
 
 BFM-Partner
 
-35
+36
 
 A
 A
@@ -5667,7 +5726,7 @@ B A B A A
 
 ZEMIS-Datenfelder
 
-ZEMIS-Verordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
 KOM
 
@@ -5710,9 +5769,9 @@ KSt
 
 142.513
 
-Bürgerrecht. Niederlassung. Aufenthalt
+ZEMIS-Verordnung
 
-Anhang 277
+Anhang 291
 (Art. 13 Abs. 2)
 
 Daten, die nach Artikel 13 an Behörden und Organisationen
@@ -5779,9 +5838,7 @@ Stand des Verfahrens
 Zugewiesener Kanton
 Datum Geschäftseröffnung
 
-77
-
-36
+91
 
 Bk
 Bk
@@ -5791,51 +5848,8 @@ Bk
 Bk
 Bk
 
-Fassung gemäss Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
-
-ZEMIS-Verordnung
-
-142.513
-Anhang 3
-(Art. 24)
-
-Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Verordnung vom 20. April 198378 über das Zustimmungsverfahren
-im Ausländerrecht
-Art. 2
-…
-
-2. Verordnung vom 22. Mai 200279 über die Einführung
-des freien Personenverkehrs
-Art. 9 Abs. 2
-…
-
-3. Gebührenverordnung ANAG vom 20. Mai 198780
-Art. 13 Abs. 2 Einleitung, erster Satz und Bst. b
-…
-
-4. Asylverordnung 2 vom 11. August 199981 über Finanzierungsfragen
-Art. 18 Abs. 2
-…
-Art. 29 Abs. 1
-…
-
-78
-79
-80
-
-81
-
-[AS 1983 535, 1986 1482, 1996 2243 Ziff. 1 32, 1998 846, 2002 1769 Ziff. III 2,
-2006 1945 Anhang 3 Ziff. 1. AS 2007 5497 Art. 91 Ziff. 2]
-SR 142.203. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-[AS 1987 784, 1995 5266, 1998 194 Art. 30 847, 2002 3985, 2003 1380 Art. 18 Ziff. 2
-4331, 2004 1569 Ziff. II 4, 2006 1945 Anhang 3 Ziff. 3 3363 4869 Ziff. I 1. AS 2007
-5561 Art. 14]
-SR 142.312. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Fassung gemäss Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov.
+2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
 
 37
 
@@ -5843,18 +5857,64 @@ SR 142.312. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+Anhang 3
+(Art. 24)
+
+Änderung bisherigen Rechts
+Die nachstehenden Verordnungen werden wie folgt geändert:
+
+1. Verordnung vom 20. April 198392 über das Zustimmungsverfahren
+im Ausländerrecht
+Art. 2
+…
+
+2. Verordnung vom 22. Mai 200293 über die Einführung
+des freien Personenverkehrs
+Art. 9 Abs. 2
+…
+
+3. Gebührenverordnung ANAG vom 20. Mai 198794
+Art. 13 Abs. 2 Einleitung, erster Satz und Bst. b
+…
+
+4. Asylverordnung 2 vom 11. August 199995 über Finanzierungsfragen
+Art. 18 Abs. 2
+…
+Art. 29 Abs. 1
+…
+
+92
+93
+94
+
+95
+
+38
+
+[AS 1983 535, 1986 1482, 1996 2243 Ziff. 1 32, 1998 846, 2002 1769 Ziff. III 2,
+2006 1945 Anhang 3 Ziff. 1. AS 2007 5497 Art. 91 Ziff. 2]
+SR 142.203. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1987 784, 1995 5266, 1998 194 Art. 30 847, 2002 3985, 2003 1380 Art. 18 Ziff. 2
+4331, 2004 1569 Ziff. II 4, 2006 1945 Anhang 3 Ziff. 3 3363 4869 Ziff. I 1.
+AS 2007 5561 Art. 14]
+SR 142.312. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+ZEMIS-Verordnung
+
+142.513
+
 Art. 30 Abs. 2
 …
 Art. 31 Abs. 1
 …
 
-5. Asylverordnung 3 vom 11. August 199982 über die Bearbeitung
+5. Asylverordnung 3 vom 11. August 199996 über die Bearbeitung
 von Personendaten
 Art. 1 Abs. 1 Bst. a und b; 6–8; 11 und 12 Abs. 2, 4 und 5; 14 Abs. 1
 sowie die Anhänge 1 und 2
 Aufgehoben
 
-6. AUPER-Verordnung vom 18. November 199283
+6. AUPER-Verordnung vom 18. November 199297
 Ingress
 …
 Art. 2 Abs. 2
@@ -5868,18 +5928,18 @@ Aufgehoben
 Art. 7 Bst. c und f
 Aufgehoben
 
-82
-83
+96
+97
 
-38
-
+SR 142.314. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [AS 1992 2425, 1994 2880, 1999 2351 Anhang 3, 2000 1227 Anhang Ziff. II 2 2937,
 2003 4333, 2004 4813 Anhang Ziff. 6, 2006 1945 Anhang 3 Ziff. 6]
-SR 142.315. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-ZEMIS-Verordnung
+39
 
 142.513
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Art. 8 Abs. 3, 4 und 5
 Aufgehoben
@@ -5888,7 +5948,7 @@ Art. 18 Abs. 4
 Anhang 1
 …
 
-7. Verordnung vom 21. November 200184 über die Bearbeitung
+7. Verordnung vom 21. November 200198 über die Bearbeitung
 erkennungsdienstlicher Daten
 Art. 12
 …
@@ -5896,59 +5956,55 @@ Art. 13 Abs. 1 Bst. b und c
 b. …
 c. Aufgehoben
 
-8. Verordnung vom 30. Juni 199385 über die Durchführung
+8. Verordnung vom 30. Juni 199399 über die Durchführung
 von statistischen Erhebungen des Bundes
 Anhang
 …
 
-9. Verordnung vom 13. Januar 199986 über die eidgenössische
+9. Verordnung vom 13. Januar 1999100 über die eidgenössische
 Volkszählung 2000
 Art. 26 Abs. 1 erster Satz und Abs. 2 Einleitungssatz und Bst. c
 …
 
-84
-85
-86
+98
+99
+100
+
+40
 
 SR 361.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 431.012.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 431.112.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-39
+ZEMIS-Verordnung
 
 142.513
 
-Bürgerrecht. Niederlassung. Aufenthalt
-
-10. Verordnung vom 30. Juni 199387 über das Betriebs- und
+10. Verordnung vom 30. Juni 1993101 über das Betriebs- und
 Unternehmensregister
 Anhang
 …
 
-11. Verordnung vom 21. Mai 200388 über die in die Schweiz entsandten
+11. Verordnung vom 21. Mai 2003102 über die in die Schweiz entsandten
 Arbeitnehmerinnen und Arbeitnehmer
 Art. 6 Abs. 8
 …
 Anhang
 Aufgehoben
 
-12. Verordnung vom 6. Oktober 198689 über die Begrenzung der
+12. Verordnung vom 6. Oktober 1986103 über die Begrenzung der
 Zahl der Ausländer
 Art. 47 Abs. 1 und 3
 …
 
-13. Verordnung vom 12. April 199590 über die Beiträge des Bundes
+13. Verordnung vom 12. April 1995104 über die Beiträge des Bundes
 zur Prämienverbilligung in der Krankenversicherung
 Art. 10a Bst. a
 …
 
-87
-88
-89
-
-90
-
-40
+101
+102
+103
 
 SR 431.903. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 823.201. Die hiernach aufgeführten Änd. ist eingefügt im genannten Erlass.
@@ -5956,26 +6012,125 @@ SR 823.201. Die hiernach aufgeführten Änd. ist eingefügt im genannten Erlass.
 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571
 4167, 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3 Ziff. 12 4705 Ziff. II 87 4739
 Ziff. I 4 4869 Ziff. I 6, 2007 4967. AS 2007 5497 Art. 91 Ziff. 5]
-[AS 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 Anhang 3
+104 [AS 1995 1377, 1996 1978, 2001 141 2314, 2002 927 3913, 2006 1945 Anhang 3
 Ziff. 13. AS 2007 6071 Art. 9 Abs. 1]
-
-ZEMIS-Verordnung
-
-142.513
-
-14. Verordnung vom 25. August 200491 über die Meldestelle
-für Geldwäscherei
-Art. 5 Abs. 1 Bst. b
-…
-
-91
-
-SR 955.23. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 41
 
 142.513
 
+Bürgerrecht. Niederlassung. Aufenthalt
+
+14. Verordnung vom 25. August 2004105 über die Meldestelle
+für Geldwäscherei
+Art. 5 Abs. 1 Bst. b
+…
+
+105
+
 42
 
+SR 955.23. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+ZEMIS-Verordnung
+
+142.513
+Anhang 4106
+(Art. 2 Bst. a Ziff. 5)
+
+Schengen- und Dublin-Assoziierungsabkommen
+1. Schengen-Assoziierungsabkommen
+Die Schengen-Assoziierungsabkommen umfassen:
+
+106
+107
+108
+109
+110
+111
+
+a.
+
+Abkommen vom 26. Oktober 2004107 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+und Entwicklung des Schengen-Besitzstands (SAA);
+
+b.
+
+Abkommen vom 26. Oktober 2004108 in Form eines Briefwechsels zwischen
+dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+
+c.
+
+Übereinkommen vom 17. Dezember 2004109 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+
+d.
+
+Abkommen vom 28. April 2005110 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
+Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Gemeinschaft basieren;
+
+e.
+
+Protokoll vom 28. Februar 2008111 zwischen der Europäischen Union, der
+Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
+Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+Eingefügt durch Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+SR 0.360.268.1
+SR 0.360.268.10
+SR 0.360.598.1
+SR 0.360.314.1
+SR 0.360.514.1; noch nicht publiziert.
+
+43
+
+142.513
+
 Bürgerrecht. Niederlassung. Aufenthalt
+
+2. Dublin-Assoziierungsabkommen
+Die Dublin-Assoziierungsabkommen umfassen:
+
+112
+113
+114
+115
+
+44
+
+a.
+
+Abkommen vom 26. Oktober 2004112 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+
+b.
+
+Übereinkommen vom 17. Dezember 2004113 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+
+c.
+
+Protokoll vom 28. Februar 2008114 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
+Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+
+d.
+
+Protokoll vom 28. Februar 2008115 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
+Schweiz gestellten Asylantrags.
+
+SR 0.142.392.68
+SR 0.360.598.1
+SR 0.142.393.141
+SR 0.142.395.141; noch nicht publiziert.
