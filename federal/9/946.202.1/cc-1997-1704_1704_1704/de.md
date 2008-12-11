@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20080301-de-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20081212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Aus-, Ein- und Durchfuhr zivil und militärisch
 verwendbarer Güter sowie besonderer militärischer Güter
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. März 2008)
+vom 25. Juni 1997 (Stand am 12. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -118,8 +118,7 @@ land eine Ausfuhrbewilligung des Staatssekretariats für Wirtschaft (SECO).7
 2 Ebenfalls eine Ausfuhrbewilligung ist für ein Gut erforderlich, das nicht in den
 Anhängen 2 und 3 aufgeführt ist, jedoch darin aufgeführte Bestandteile enthält, die
 zu den Hauptelementen des Gutes gehören oder die insgesamt mehr als 25 Prozent
-des Güterwertes ausmachen. Anlagen gelten nicht als Güter im Sinne dieser
-Bestimmung.
+des Güterwertes ausmachen. Anlagen gelten nicht als Güter im Sinne dieser Bestimmung.
 
 6
 7
@@ -209,9 +208,10 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 
 Aussenhandel
 
-f.11 für die Ausfuhr von Hand- und Faustfeuerwaffen, deren Zubehör und
-Bestandteilen sowie von Munition und Munitionsbestandteilen: eine Einfuhrbewilligung des Bestimmungslandes, sofern der Empfänger nicht eine
-ausländische Regierung beziehungsweise eine für eine solche tätige Unternehmung ist; an Stelle der Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine Einfuhrbewilligung nicht erforderlich ist.
+f.11 für die Ausfuhr von Feuerwaffen12, deren Zubehör und Bestandteilen sowie
+von Munition und Munitionsbestandteilen: eine Einfuhrbewilligung des Bestimmungslandes, sofern der Empfänger nicht eine ausländische Regierung
+beziehungsweise eine für eine solche tätige Unternehmung ist; an Stelle der
+Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine Einfuhrbewilligung nicht erforderlich ist.
 Art. 6
 
 Verweigerung der Einzelbewilligung
@@ -235,7 +235,7 @@ zur konventionellen Aufrüstung eines Staates beitragen, der durch sein Verhalte
 
 2 Im Übrigen gelten die Verweigerungsgründe nach Artikel 6 des Güterkontroll-
 
-gesetzes.12
+gesetzes.13
 3 Die Wiederausfuhr eines eingeführten Gutes kann auch verweigert werden, wenn
 
 das Ursprungsland dem SECO mitteilt, dass es für die Wiederausfuhr sein Einverständnis verlangt und dieses nicht vorliegt.
@@ -250,27 +250,30 @@ werden.
 
 11
 12
+13
 
 4
 
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
+Ausdruck gemäss Anhang 4 Ziff. II 3 der Waffenverordnung vom 2. Juli 2008, in Kraft
+seit 12. Dez. 2008 (SR 514.541). Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 
-946.202.1
-
 Güterkontrollverordnung
 
+946.202.1
+
 2. Abschnitt: Generalausfuhrbewilligungen
-Art. 813
+Art. 814
 
 Ordentliche Generalausfuhrbewilligung
 
 Für die Ausfuhr nach Staaten, die sich an allen von der Schweiz unterstützten völkerrechtlich nicht verbindlichen internationalen Kontrollmassnahmen beteiligen
 (Staatenliste des Anhangs 4), kann das SECO für Güter des Anhangs 2 Teil 2 sowie
 der Anhänge 3 und 5 eine ordentliche Generalausfuhrbewilligung (OGB) erteilen.
-Art. 914
+Art. 915
 
 Ausserordentliche Generalausfuhrbewilligung
 
@@ -288,31 +291,23 @@ in einem schweizerischen oder liechtensteinischen Handelsregister eingetragen si
 
 b.
 
-eine ordnungsgemässe
-gewährleisten;
+eine ordnungsgemässe Abwicklung grenzüberschreitender Geschäfte gewährleisten;
 
-Abwicklung
-
-grenzüberschreitender
-
-Geschäfte
-
-c.15 sich verpflichten, Hand- und Faustfeuerwaffen, Bestandteile, Zubehör sowie
-Munition und Munitionsbestandteile erst nach Erhalt einer Einfuhrbewilligung des Bestimmungslandes beziehungsweise des Nachweises, dass keine
-Einfuhrbewilligung erforderlich ist, auszuführen.
-1bis Die Einfuhrbewilligung beziehungsweise der Nachweis, dass keine Einfuhrbewilligung erforderlich ist, ist dem SECO jederzeit auf dessen Verlangen vorzulegen. Die Vorlagepflicht erlischt fünf Jahre nach der Zollveranlagung.16
+c.16 sich verpflichten, Feuerwaffen, Bestandteile, Zubehör sowie Munition und
+Munitionsbestandteile erst nach Erhalt einer Einfuhrbewilligung des Bestimmungslandes beziehungsweise des Nachweises, dass keine Einfuhrbewilligung erforderlich ist, auszuführen.
+1bis Die Einfuhrbewilligung beziehungsweise der Nachweis, dass keine Einfuhrbewilligung erforderlich ist, ist dem SECO jederzeit auf dessen Verlangen vorzulegen. Die Vorlagepflicht erlischt fünf Jahre nach der Zollveranlagung.17
 2 Für die AGB muss die natürliche oder juristische Person zusätzlich eine zuverläs-
 
-sige firmeninterne Kontrolle bei der Ausfuhr von kontrollpflichtigen Gütern gewährleisten.17
+sige firmeninterne Kontrolle bei der Ausfuhr von kontrollpflichtigen Gütern gewährleisten.18
 3 Das SECO kann Auskunft über den Endverbleib der Güter verlangen, die mit einer
 OGB oder einer AGB ausgeführt werden.
 
-13
 14
 15
 16
-
 17
+
+18
 
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
@@ -335,7 +330,7 @@ Aussenhandel
 
 Verweigerung der Generalausfuhrbewilligung
 
-1 Die OGB und die AGB werden verweigert, wenn:18
+1 Die OGB und die AGB werden verweigert, wenn:19
 
 a.
 
@@ -344,18 +339,17 @@ ein Verweigerungsgrund nach Artikel 6 vorliegt; oder
 b.
 
 die natürliche oder juristische Person oder deren Organe in den zwei Jahren
-vor der Einreichung des Gesuches rechtskräftig verurteilt worden sind
-wegen Widerhandlungen gegen:
+vor der Einreichung des Gesuches rechtskräftig verurteilt worden sind wegen Widerhandlungen gegen:
 1. das Güterkontrollgesetz vom 13. Dezember 1996;
-2.19 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes
-vom 13. Dezember 199620, des Bundesgesetzes vom 25. Juni 198221
+2.20 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes
+vom 13. Dezember 199621, des Bundesgesetzes vom 25. Juni 198222
 über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes
-vom 21. März 200322; oder
-3. ...23
+vom 21. März 200323; oder
+3. …24
 
 2 Die OGB oder die AGB wird gegebenenfalls für eine Dauer von einem Jahr ver-
 
-weigert. Diese Frist kann in begründeten Fällen auf sechs Monate verkürzt werden.24
+weigert. Diese Frist kann in begründeten Fällen auf sechs Monate verkürzt werden.25
 Art. 12
 
 Verbot der Übertragung und Gültigkeitsdauer
@@ -364,13 +358,12 @@ Verbot der Übertragung und Gültigkeitsdauer
 2 Sie sind zwei Jahre gültig.
 
 3. Abschnitt: Besondere Bestimmungen
-Art. 1325
+Art. 1326
 
 Ausnahmen von der Ausfuhrbewilligungspflicht
 
 1 Keine Ausfuhrbewilligung ist erforderlich für:
 
-18
 19
 20
 21
@@ -378,6 +371,7 @@ Ausnahmen von der Ausfuhrbewilligungspflicht
 23
 24
 25
+26
 
 6
 
@@ -415,14 +409,12 @@ Güterkontrollverordnung
 
 d.
 
-Hand- und Faustfeuerwaffen mit dazugehöriger Munition, die von ausländischen Staaten beauftragte Sicherheitsbegleiter nach offiziellen, angemeldeten Besuchen wieder ausführen;
+Feuerwaffen mit dazugehöriger Munition, die von ausländischen Staaten beauftragte Sicherheitsbegleiter nach offiziellen, angemeldeten Besuchen wieder ausführen;
 
 e.
 
-Hand- und Faustfeuerwaffen mit dazugehöriger Munition, die von der
-Schweiz beauftragte Sicherheitsbegleiter für offizielle, angemeldete Besuche
-im Ausland ausführen, falls sie dieselben Waffen anschliessend wieder in
-die Schweiz einführen werden;
+Feuerwaffen mit dazugehöriger Munition, die von der Schweiz beauftragte
+Sicherheitsbegleiter für offizielle, angemeldete Besuche im Ausland ausführen, falls sie dieselben Waffen anschliessend wieder in die Schweiz einführen werden;
 
 f.
 
@@ -442,46 +434,55 @@ falls dieselben Waffen anschliessend wieder in die Schweiz eingeführt werden;
 i.
 
 Jagd- und Sportwaffen mit dazugehöriger Munition von Personen, die diese
-glaubhaft für die Jagd, den Schiess- oder Kampfsport im Inland benötigt
-haben, wenn dieselben Waffen anschliessend wieder ausgeführt werden;
+glaubhaft für die Jagd, den Schiess- oder Kampfsport im Inland benötigt haben, wenn dieselben Waffen anschliessend wieder ausgeführt werden;
 
 j.
 
-Güter der Anhänge 2, 3 und 5, die an den ursprünglichen Lieferanten
-zurückgeschickt werden, sofern sie keine technologische Aufwertung erfahren haben.
+Güter der Anhänge 2, 3 und 5, die an den ursprünglichen Lieferanten zurückgeschickt werden, sofern sie keine technologische Aufwertung erfahren
+haben;
 
+k.27 Feuerwaffen, deren Bestandteile und Zubehör sowie deren Munition und
+Munitionsbestandteile, die von Anhang 3 oder 5 erfasst werden und in einen
+Staat, der durch eines der Schengen-Assoziierungsabkommen gebunden ist,
+ausgeführt werden.
 2 Ausfuhren nach Absatz 1 Buchstabe b und c dürfen zur Umgehung der Bewilli-
 
 gungspflicht nicht aufgeteilt werden.
-Art. 13a26
+3 Die Schengen-Assoziierungsabkommen sind in Anhang 6 aufgeführt.28
+
+Art. 13a29
 
 Vereinfachtes Verfahren für Sicherheitsbegleiter
 von Werttransporten und Personen
 
-Sicherheitsbegleiter von Werttransporten oder von Personen benötigen für die Ausund Wiedereinfuhr von Hand- und Faustfeuerwaffen mit dazugehöriger Munition im
-Rahmen ihrer Tätigkeit als Sicherheitsbegleiter pro Waffe und dazugehörige Munition nur eine Bewilligung. Diese Bewilligung ist ein Jahr gültig und berechtigt zum
-mehrmaligen Grenzübertritt.
-Art. 1427
+Sicherheitsbegleiter von Werttransporten oder von Personen benötigen für die Ausund Wiedereinfuhr von Feuerwaffen mit dazugehöriger Munition im Rahmen ihrer
+Tätigkeit als Sicherheitsbegleiter pro Waffe und dazugehörige Munition nur eine
+Bewilligung. Diese Bewilligung ist ein Jahr gültig und berechtigt zum mehrmaligen
+Grenzübertritt.
+
+27
+28
+29
+
+Eingefügt durch Anhang 4 Ziff. II 3 der Waffenverordnung vom 2. Juli 2008, in Kraft seit
+12. Dez. 2008 (SR 514.541).
+Eingefügt durch Anhang 4 Ziff. II 3 der Waffenverordnung vom 2. Juli 2008, in Kraft seit
+12. Dez. 2008 (SR 514.541).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+
+7
+
+946.202.1
+Art. 1430
+
+Aussenhandel
 
 Lieferungen an diplomatische oder konsularische Vertretungen
 
 Als Ausfuhr gilt auch die Lieferung an ausländische diplomatische oder konsularische Vertretungen sowie an internationale Organisationen in der Schweiz und im
 Fürstentum Liechtenstein.
-
-26
-27
-
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
-(AS 1999 2471).
-
-7
-
-946.202.1
-Art. 1528
-
-Aussenhandel
+Art. 1531
 
 Lieferungen an offene Zolllager oder Zollfreilager
 
@@ -497,8 +498,8 @@ Gesuche von grundsätzlicher Tragweite
 
 Gesuche um ausserordentliche Generalausfuhrbewilligungen entscheidet das SECO
 im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements
-für auswärtige Angelegenheiten, des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport29 und des Eidgenössischen Departements für
-Umwelt, Verkehr, Energie und Kommunikation30 sowie nach Anhörung des Eidgenössischen Justiz- und Polizeidepartements.
+für auswärtige Angelegenheiten, des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport32 und des Eidgenössischen Departements für
+Umwelt, Verkehr, Energie und Kommunikation33 sowie nach Anhörung des Eidgenössischen Justiz- und Polizeidepartements.
 2 Kommt
 
 keine Einigung zustande, entscheidet auf Antrag des Eidgenössischen
@@ -510,28 +511,22 @@ Zuzug von Experten zur technischen Beratung
 1 Das SECO kann zur technischen Beratung andere Bundesbehörden, die Schweizer
 
 Maschinen-, Elektro- und Metall-Industrie (Swissmem), die Schweizerische Gesellschaft für chemische Industrie (SGCI) oder andere fachkundige Organisationen
-sowie Experten beiziehen.31
+sowie Experten beiziehen.34
 2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
 
-des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches32 verpflichtet.
+des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches35 verpflichtet.
 
-5. Abschnitt: Pflichten des Exporteurs
-Art. 18
-
-Hinweis auf internationale Exportkontrollen
-
-Wer Güter aufgrund einer OGB oder einer AGB ausführt oder wer Güter ausführt,
-für die nach Artikel 13 Absatz 1 keine Bewilligung erforderlich ist, muss Geschäftspapiere wie Auftragsbestätigungen und Fakturen, die sich auf die Ausfuhr beziehen,
-mit dem folgenden oder einem inhaltlich gleichwertigen Hinweis versehen: «Diese
-Güter unterliegen internationalen Exportkontrollen.»
-28
-29
 30
 31
 32
+33
+34
+35
 
 8
 
+Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
+(AS 1999 2471).
 Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
@@ -542,9 +537,18 @@ SR 311.0
 
 Güterkontrollverordnung
 
-Art. 1933
-
 946.202.1
+
+5. Abschnitt: Pflichten des Exporteurs
+Art. 18
+
+Hinweis auf internationale Exportkontrollen
+
+Wer Güter aufgrund einer OGB oder einer AGB ausführt oder wer Güter ausführt,
+für die nach Artikel 13 Absatz 1 keine Bewilligung erforderlich ist, muss Geschäftspapiere wie Auftragsbestätigungen und Fakturen, die sich auf die Ausfuhr beziehen,
+mit dem folgenden oder einem inhaltlich gleichwertigen Hinweis versehen: «Diese
+Güter unterliegen internationalen Exportkontrollen.»
+Art. 1936
 
 Angabe der Bewilligungsnummer bei der Ausfuhr
 
@@ -552,11 +556,11 @@ Wer Güter mit einer Bewilligung ausführt, hat auf der Zollanmeldung die Bewill
 zusammen mit der Zollanmeldung der Zollstelle zur Löschung beziehungsweise der
 Kontrollzollstelle zur Begutachtung vorzulegen. Handelt es sich um eine Generalausfuhrbewilligung, so muss auf der Zollanmeldung die Nummer der Bewilligung
 (OGB Nr. bzw. AGB Nr.) angebracht werden.
-Art. 2034
+Art. 2037
 
 Nachweis der bewilligungsfreien Ausfuhr
 
-1 Wer Güter ausführt, die unter die Zolltarifkapitel35 28–29, 30 (nur die Tarifnum-
+1 Wer Güter ausführt, die unter die Zolltarifkapitel38 28–29, 30 (nur die Tarifnum-
 
 mern 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer
 6506.1000), 68–76, 79, 81–90 und 93 fallen, jedoch nicht der Ausfuhrbewilligungspflicht nach Artikel 3 unterliegen oder nach Artikel 13 von der Ausfuhrbewilligungspflicht ausgenommen sind, muss auf der Ausfuhrzollanmeldung den Vermerk
@@ -564,12 +568,31 @@ mern 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer
 2 Auf Verlangen des SECO muss mit entsprechenden Unterlagen jederzeit nachge-
 
 wiesen werden, dass der Export zu Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der Zollveranlagung.
-Art. 2136
+Art. 2139
 
 Aufbewahrung der Unterlagen
 
 Alle für die Ausfuhr wesentlichen Unterlagen sind während fünf Jahren vom Datum
 der Zollveranlagung an aufzubewahren und den zuständigen Behörden auf Verlangen auszuhändigen.
+
+36
+37
+38
+39
+
+Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+SR 632.10 Anhang
+Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+
+9
+
+946.202.1
+
+Aussenhandel
 
 3. Kapitel: Einfuhr und Durchfuhr
 1. Abschnitt: Einfuhr
@@ -579,34 +602,12 @@ Einfuhrzertifikat
 
 1 Das SECO stellt für die Einfuhr von Gütern auf schriftliches Gesuch des Impor-
 
-teurs hin ein amtliches Einfuhrzertifikat aus, wenn:37
+teurs hin ein amtliches Einfuhrzertifikat aus, wenn:40
 a.
-
-33
-34
-35
-36
-37
 
 dies vom Lieferstaat der Güter ausdrücklich verlangt wird; und
 
-Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-SR 632.10 Anhang
-Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
-(AS 1999 2471).
-
-9
-
-946.202.1
-
-Aussenhandel
-
-b.38 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
+b.41 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
 niedergelassen ist.
 2 Es kann die Ausstellung von Einfuhrzertifikaten von der Vorlage von Nachweisen
 
@@ -627,7 +628,7 @@ Frist kann auf ein schriftlich begründetes Gesuch verlängert werden.
 
 fügungen und den entsprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend nach dem Ausstellen der Zollveranlagungsverfügungen zu
 erbringen. Das Zollverfahren der vorübergehenden Verwendung oder temporäre
-Einfuhren mit Carnet ATA stellen keine Einfuhrveranlagung dar.39
+Einfuhren mit Carnet ATA stellen keine Einfuhrveranlagung dar.42
 Art. 24
 
 Nicht oder nur teilweise beanspruchte Einfuhrzertifikate
@@ -640,41 +641,36 @@ Schweiz eingeführt, ist das Einfuhrzertifikat dem SECO zurückzugeben.
 wird nur ein Teil der gemeldeten Güter eingeführt, so muss dies der Importeur vor
 dem Ablauf der Frist zur Einfuhr der Güter dem SECO schriftlich melden.
 
-2. Abschnitt: Durchfuhr
-Art. 25
-
-...40
-
-1 Die Zollorgane können Güter der Anhänge 2, 3 und 5 anlässlich der Durchfuhr für
-
-Abklärungen anhalten.41
-2 Soweit
-
-das Ursprungsland die Ausfuhr von Gütern der Anhänge 2, 3 und 5
-beschränkt, ist deren Durchfuhr verboten. Sie ist nicht verboten, wenn die verfügungsberechtigte Person nachweisen kann, dass die Güter nach den Vorschriften des
-Ursprungslandes rechtmässig nach dem neuen Bestimmungsland versandt worden
-
-38
-39
 40
 41
+42
 
 10
 
+Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
+(AS 1999 2471).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
-Aufgehoben durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
 
 Güterkontrollverordnung
 
 946.202.1
 
-sind. Der Nachweis ist nicht zu erbringen, wenn die Güter für ein in Anhang 4 aufgeführtes Land bestimmt sind.42
+2. Abschnitt: Durchfuhr
+Art. 25
+
+…43
+
+1 Die Zollorgane können Güter der Anhänge 2, 3 und 5 anlässlich der Durchfuhr für
+
+Abklärungen anhalten.44
+2 Soweit das Ursprungsland die Ausfuhr von Gütern der Anhänge 2, 3 und 5 be-
+
+schränkt, ist deren Durchfuhr verboten. Sie ist nicht verboten, wenn die verfügungsberechtigte Person nachweisen kann, dass die Güter nach den Vorschriften des
+Ursprungslandes rechtmässig nach dem neuen Bestimmungsland versandt worden
+sind. Der Nachweis ist nicht zu erbringen, wenn die Güter für ein in Anhang 4 aufgeführtes Land bestimmt sind.45
 3 Der Nachweis über den rechtmässigen Versand nach dem neuen Bestimmungsland
 
 ist beim Eintritt der Güter in das schweizerische Zollgebiet zu erbringen. In begründeten Fällen kann eine Nachfrist gewährt werden.
@@ -684,46 +680,31 @@ ten internationalen Kontrollmassnahmen widerspricht, so verbietet das SECO die
 Durchfuhr.
 5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem offenen Zolllager,
 
-einem Lager für Massengüter oder einem Zollfreilager.43
+einem Lager für Massengüter oder einem Zollfreilager.46
 6 Die Absätze 1–3 finden keine Anwendung auf Flugreisende, die in der Schweiz
 
-zwischenlanden und die für den persönlichen Gebrauch im Reisegepäck Hand- und
-Faustfeuerwaffen, Bestandteile und Zubehör sowie Munition und Munitionsbestandteile dazu mitführen, sofern die mitgeführten Güter den Transitbereich des
-Flughafens nicht verlassen. Dies gilt sinngemäss auch für voraus- oder nachgesandtes Reisegepäck.44
+zwischenlanden und die für den persönlichen Gebrauch im Reisegepäck Feuerwaffen, Bestandteile und Zubehör sowie Munition und Munitionsbestandteile dazu
+mitführen, sofern die mitgeführten Güter den Transitbereich des Flughafens nicht
+verlassen. Dies gilt sinngemäss auch für voraus- oder nachgesandtes Reisegepäck.47
 7 Die Absätze 1–3 finden keine Anwendung auf staatlich beauftragte Sicherheits-
 
-begleiter bei offiziellen, angemeldeten Durchreisen, wenn sie ihre Waffen mit dazugehöriger Munition durchführen.45
+begleiter bei offiziellen, angemeldeten Durchreisen, wenn sie ihre Waffen mit dazugehöriger Munition durchführen.48
 
-4. Kapitel: Kontrolle und Verwaltungsmassnahmen
-Art. 26
-
-Kontrolle
-
-1 Das SECO führt die Kontrollen durch.
-2 Die Kontrolle an der Grenze ist Sache der Zollorgane.
-3 Das Bundesamt für Polizei (BAP) führt den Informationsdienst.46
-
-Art. 27
-
-Verwaltungsmassnahmen
-
-1 Bewilligungen werden widerrufen, wenn sich nach ihrer Erteilung die Verhältnisse
-
-so geändert haben, dass die Voraussetzung für die Verweigerung nach Artikel 6 oder
-11 erfüllt sind.
-
-42
 43
 44
 45
 46
+47
+48
 
+Aufgehoben durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
@@ -735,6 +716,23 @@ Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 
 Aussenhandel
 
+4. Kapitel: Kontrolle und Verwaltungsmassnahmen
+Art. 26
+
+Kontrolle
+
+1 Das SECO führt die Kontrollen durch.
+2 Die Kontrolle an der Grenze ist Sache der Zollorgane.
+3 Das Bundesamt für Polizei führt den Informationsdienst.49
+
+Art. 27
+
+Verwaltungsmassnahmen
+
+1 Bewilligungen werden widerrufen, wenn sich nach ihrer Erteilung die Verhältnisse
+
+so geändert haben, dass die Voraussetzung für die Verweigerung nach Artikel 6 oder
+11 erfüllt sind.
 2 Wer die an die Bewilligungen und Einfuhrzertifikate geknüpften Bedingungen und
 
 Auflagen oder die gestützt auf das Güterkontrollgesetz vom 13. Dezember 1996 erlassenen Vorschriften oder Verfügungen nicht einhält, dem kann das SECO die
@@ -747,70 +745,75 @@ Art. 28
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
 
-die Verordnung vom 12. Februar 199247 über die Aus- und Durchfuhr von
-Waren und Technologien im Bereich der ABC-Waffen und Raketen;
-
-b.
-
-die Verordnung vom 7. März 198348 über den Warenverkehr mit dem Ausland;
-
-c.
-
-die Verordnung vom 7. März 198349 über die Überwachung der Einfuhr;
-
-d.
-
-die Verordnung des EMD vom 20. November 199150 über die Bezeichnung
-bewilligungspflichtiger chemischer Substanzen; und
-
-e.
-
-die Verordnung des EMD vom 28. Juni 199351 über die bewilligungspflichtigen biologischen Agenzien.
-
-Art. 2952
-
-Änderung bisherigen Rechts
-
-Die Atomverordnung vom 18. Januar 198453 wird wie folgt geändert:
-Art. 12 und 15 Abs. 1 Bst. b
-Aufgehoben
-
-47
-48
 49
 50
 51
 52
 53
+54
 
 12
 
+a.
+
+die Verordnung vom 12. Februar 199250 über die Aus- und Durchfuhr von
+Waren und Technologien im Bereich der ABC-Waffen und Raketen;
+
+b.
+
+die Verordnung vom 7. März 198351 über den Warenverkehr mit dem Ausland;
+
+c.
+
+die Verordnung vom 7. März 198352 über die Überwachung der Einfuhr;
+
+d.
+
+die Verordnung des EMD vom 20. November 199153 über die Bezeichnung
+bewilligungspflichtiger chemischer Substanzen; und
+
+e.
+
+die Verordnung des EMD vom 28. Juni 199354 über die bewilligungspflichtigen biologischen Agenzien.
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
 [AS 1992 409, 1994 1328 Art. 13 Ziff. 2, 1995 5654, 1997 506]
 [AS 1983 358, 1991 32]
 [AS 1983 361, 1994 1328 Art. 13 Ziff. 1, 1995 5650]
 [AS 1992 213, 1997 17 Art. 38 Ziff. 1]
 [AS 1993 2268]
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-[AS 1984 209, 1987 546 1484, 1991 1450, 1993 901 Anhang Ziff. 10, 1994 140,
-1995 4959, 1996 2243 Ziff. I 65, 1997 2128, 2002 349 Ziff. I Art. 29.
-AS 2005 601 Art. 80 Ziff. 3].
 
 Güterkontrollverordnung
 
+Art. 2955
+
 946.202.1
 
+Änderung bisherigen Rechts
+
+Die Atomverordnung vom 18. Januar 198456 wird wie folgt geändert:
+Art. 12 und 15 Abs. 1 Bst. b
+Aufgehoben
 Art. 16 Abs. 1 Bst. c
-...
+…
 Anhang
-...
+…
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1997 in Kraft.
+
+55
+56
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+[AS 1984 209, 1987 546 1484, 1991 1450, 1993 901 Anhang Ziff. 10, 1994 140,
+1995 4959, 1996 2243 Ziff. I 65, 1997 2128, 2002 349 Ziff. I Art. 29.
+AS 2005 601 Art. 80 Ziff. 3].
 
 13
 
@@ -818,10 +821,10 @@ Diese Verordnung tritt am 1. Oktober 1997 in Kraft.
 
 Aussenhandel
 
-Anhänge 1–354
+Anhänge 1–357
 (Art. 3 Abs. 1)
 
-54
+57
 
 14
 
@@ -833,7 +836,7 @@ Industrieprodukte erhältlich. Verbindlich ist die Fassung im Internet. Siehe AS
 Güterkontrollverordnung
 
 946.202.1
-Anhang 455
+Anhang 458
 (Art. 8 und 13)
 
 Liste der Länder nach den Artikeln 8 und 13
@@ -867,7 +870,7 @@ Ukraine
 Ungarn
 Vereinigte Staaten von Amerika
 
-55
+58
 
 Fassung gemäss Ziff. I der V des EVD vom 1. Juli 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3537).
@@ -878,15 +881,15 @@ Fassung gemäss Ziff. I der V des EVD vom 1. Juli 2005, in Kraft seit 1. Aug. 20
 
 Aussenhandel
 
-Anhang 556
+Anhang 559
 (Art. 3 Abs. 1)
 
 Güter, die nicht international abgestimmten Ausfuhrkontrollen
 unterliegen
 
-56
-57
-58
+59
+60
+61
 
 16
 
@@ -897,21 +900,80 @@ Munitionsbestandteile nach dem Waffengesetz vom 20. Juni 1997, die nicht
 der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst
 werden. Ausgenommen sind im nichtgewerbsmässigen Verkehr Dolche und
 Messer nach Artikel 7 Absatz 2 der Waffenverordnung vom 21. September
-199857.
+199860.
 
 2.
 
 Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März
-197758, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
+197761, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
 den Anhängen 2 und 3 erfasst werden.
 
 3.
 
 Luftfahrzeuge, besonders konstruiert oder abgeändert für die militärische
-Ausbildung, die über höchstens zwei Aufhängepunkte verfügen, sowie
-besonders konstruierte Bestandteile hierfür.
+Ausbildung, die über höchstens zwei Aufhängepunkte verfügen, sowie besonders konstruierte Bestandteile hierfür.
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 SR 514.541
 SR 941.41
+
+Güterkontrollverordnung
+
+946.202.1
+Anhang 662
+(Art. 13 Abs. 4)
+
+Schengen-Assoziierungsabkommen
+Die Schengen-Assoziierungsabkommen umfassen:
+
+62
+63
+64
+65
+66
+67
+
+a.
+
+Abkommen vom 26. Oktober 200463 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+und Entwicklung des Schengen-Besitzstands (SAA);
+
+b.
+
+Abkommen vom 26. Oktober 200464 in Form eines Briefwechsels zwischen
+dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+
+c.
+
+Übereinkommen vom 17. Dezember 200465 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+
+d.
+
+Abkommen vom 28. April 200566 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+
+e.
+
+Protokoll vom 28. Februar 200867 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+Eingefügt durch Anhang 4 Ziff. II 3 der Waffenverordnung vom 2. Juli 2008, in Kraft seit
+12. Dez. 2008 (SR 514.541).
+SR 0.360.268.1
+SR 0.360.268.10
+SR 0.360.598.1
+SR 0.360.314.1
+SR 0.360.514.1; noch nicht publiziert.
+
+17
+
+946.202.1
+
+18
+
+Aussenhandel
