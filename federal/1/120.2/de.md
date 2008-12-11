@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS)"
 short: "VWIS"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081205-de-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Massnahmen zur Wahrung der inneren Sicherheit
 (VWIS)
-vom 27. Juni 2001 (Stand am 5. Dezember 2008)
+vom 27. Juni 2001 (Stand am 12. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2, 11 Absatz 1, 17 Absatz 1, 24a Absätze 7
@@ -1100,6 +1100,7 @@ mit nationalem Gefährdungspotential;
 4.
 
 24
+
 25
 
 26
@@ -1109,11 +1110,12 @@ a. Bundesamt für Justiz
 – internationale Ausschreibungen, Verhaftungen und Auslieferungen
 von mutmasslichen Tätern mit sicherheitsrelevantem Bezug,
 
-Bereinigt gemäss Anhang Ziff. 1 der V vom 3. Nov. 2004 (AS 2004 4813) und Ziff. II der
-V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3711).
+Bereinigt gemäss Anhang Ziff. 1 der V vom 3. Nov. 2004 (AS 2004 4813), Ziff. II der V
+vom 30. Aug. 2006 (AS 2006 3711) und Art. 56 der V vom 22. Okt. 2008 über die
+Einreise und die Visumerteilung, in Kraft seit 12. Dez. 2008 (SR 142.204).
 [AS 1998 194 2613, 1999 467, 2000 187 Art. 22 Abs. 3 1293 1835, 2001 2325,
 2002 2045, 2004 1569 Ziff. II 2 2575 4813 Anhang Ziff. 3, 2006 923 Ziff. II 2.
-AS 2007 5337 Art. 39]. Siehe heute: die V vom 24. Okt. 2007 über das Einreise- und
+AS 2007 5337 Art. 39]. Siehe heute: die V vom 22. Okt. 2008 über das Einreise- und
 Visumverfahren (SR 142.204).
 SR 814.50
 
@@ -1140,9 +1142,9 @@ d.
 
 Bundesamt für Migration:
 – Einbürgerungsgesuche zur Stellungnahme nach Artikel 14 Buchstabe d des Bürgerrechtsgesetzes vom 29. September 195227,
-– Gesuche, die nach Artikel 25 Absatz 2 Buchstabe b der Verordnung vom 14. Januar 199828 über Einreise und Anmeldung von
-Ausländerinnen und Ausländern dem Bundesamt für Polizei zur
-Stellungnahme zu unterbreiten sind,
+– die Gesuche sind dem Bundesamt für Polizei zur Stellungnahme
+zu unterbreiten gemäss Artikel 32 Absatz 1 der Verordnung vom
+22. Oktober 200828 über die Einreise und die Visumerteilung,
 – Berichte über Migration und Schlepperwesen,
 – Erkenntnisse über Entwicklungen, welche für die innere und äussere Sicherheit der Schweiz bedeutsam sein können,
 – Länder- und Lageberichte sowie Länderbeurteilungen, und
@@ -1172,8 +1174,7 @@ b. Strategischer Nachrichtendienst
 und Sport festzulegenden Informationen,
 
 SR 141.0
-Siehe heute: die V vom 24. Okt. 2007 über das Einreise- und Visumverfahren
-(SR 142.204).
+SR 142.204
 SR 142.31
 [AS 2000 2, 2103 Anhang Ziff. II 1, 2001 3294 Ziff. II 2. AS 2004 4865].
 Heute: die V vom 10. Nov. 2004 (SR 312.3).

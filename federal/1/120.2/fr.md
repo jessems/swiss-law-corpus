@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté intérieure (OMSI)"
 short: "OMSI"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081205-fr-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les mesures visant au maintien de la sûreté intérieure
 (OMSI)
-du 27 juin 2001 (Etat le 5 décembre 2008)
+du 27 juin 2001 (Etat le 12 décembre 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, 11, al. 1, 17, al. 1, 24a, al. 7 et 8, 26, al. 3, et 30 de la
@@ -1130,6 +1130,7 @@ représentent potentiellement une menace à l’échelon national;
 4.
 
 24
+
 25
 
 26
@@ -1143,11 +1144,12 @@ b. Office fédéral des migrations:
 – les demandes de naturalisation pour consultation au sens de
 l’art. 14, let. d, de la loi du 29 septembre 1952 sur la nationalité27,
 
-Mise à jour selon le ch. 1 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813) et le ch. II de
-l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3711).
+Mise à jour selon le ch. 1 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813), le ch. II de
+l’O du 30 août 2006 (RO 2006 3711) et l'art. 56 de l'O du 22 oct. 2008 sur l'entrée et
+l'octroi de visas, en vigueur depuis le 12 déc. 2008 (RS 142.204).
 [RO 1998 194 2613, 1999 467, 2000 187 1293 1835, 2001 2325, 2002 2045,
-2004 1569 2575 4813, 2006 923. RO 2007 5537 art. 39]. Voir actuellement l’O du
-24 oct. 2007 sur la procédure d'entrée et de visas (RS 142.204).
+2004 1569 2575 4813, 2006 923. RO 2007 5537 art. 39]. Voir actuellement l’O
+du 22 oct. 2008 sur l’entrée et l'octroi de visas (RS 142.204).
 RS 814.50
 RS 141.0
 
@@ -1172,8 +1174,8 @@ d.
 18
 
 les demandes devant être transmises à l’Office fédéral de la police
-pour consultation conformément à l’art. 25, al. 2, let. b, de l’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration
-d’arrivée des étrangers28,
+pour consultation conformément à l’art. 32, al. 1 de l’ordonnance
+du 22 octobre 2008 sur l’entrée et l'octroi de visas28,
 – les rapports concernant la migration et l’immigration clandestine,
 – les renseignements sur les développements pouvant avoir une
 importance pour la sûreté intérieure et extérieure de la Suisse,
@@ -1191,7 +1193,7 @@ autant qu’elles relèvent du champ d’application de la loi,
 – l’importation, l’exportation et le transit illégaux de biens soumis à
 la législation sur le matériel de guerre, l’énergie atomique et le
 contrôle des biens,
-…
+...
 
 Département fédéral de la défense, de la protection de la population et des
 sports:
@@ -1210,7 +1212,7 @@ c. Centrale nationale d’alarme:
 – les événements comportant des conséquences potentielles sur la
 sûreté intérieure et extérieure de la Suisse;
 
-Voir actuellement l'O du 24 oct. 2007 sur la procédure d'entrée et de visas (RS 142.204).
+RS 142.204
 RS 142.31
 [RO 2000 2 2103 ch. II 1, 2001 3294 ch. II 2]. Voir actuellement l’O du 10 nov. 2004
 (RS 312.3).
@@ -1369,7 +1371,7 @@ l’Office fédéral de la justice, afin de traiter les demandes d’entraide ju
 
 Mise à jour selon le ch. 1 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813) et le ch. I 1
 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes
-d'information de police de la Confédération, en vigueur depuis le 5 déc. 2008
+d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008
 (RO 2008 4943).
 
 21
@@ -1419,8 +1421,8 @@ de guerre37 et de la loi du 13 décembre 1996 sur le contrôle des biens38,
 
 22
 
-[RO 1991 735, 1996 3027 art. 18 ch. 1, 1999 4 art. 28 al. 2. RO 2007 4953 art. 8].
-Voir actuellement l'O du 17 oct. 2007 (RS 520.18).
+[RO 1991 735, 1996 3027 art. 18 ch. 1, 1999 4 art. 28 al. 2. RO 2007 4953 art. 8]. Voir
+actuellement l’O du 17 oct. 2007 (RS 520.18).
 RS 514.51
 RS 946.202
 
