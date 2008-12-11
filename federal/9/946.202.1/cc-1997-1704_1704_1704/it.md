@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20080301-it-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20081212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° marzo 2008)
+del 25 giugno 1997 (Stato 12 dicembre 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -222,12 +222,11 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 
 Commercio
 
-f.11 per l’esportazione di armi corte da fuoco e armi da fuoco portatili, relativi
-accessori e parti, nonché munizioni o elementi di munizioni: un permesso
-d’importazione dello Stato di destinazione, sempreché il destinatario non sia
-un Governo estero o un’azienda che agisce per conto di quest’ultimo; al posto
-di un permesso d’importazione può essere fornita una prova che un permesso
-d’importazione non è necessario.
+f.11 per l’esportazione di armi da fuoco12, relativi accessori e parti, nonché munizioni o elementi di munizioni: un permesso d’importazione dello Stato di
+destinazione, sempreché il destinatario non sia un Governo estero o
+un’azienda che agisce per conto di quest’ultimo; al posto di un permesso
+d’importazione può essere fornita una prova che un permesso d’importazione
+non è necessario.
 Art. 6
 
 Rifiuto del permesso individuale
@@ -250,7 +249,7 @@ c.
 
 contribuiscono all’armamento convenzionale di uno Stato il cui comportamento minaccia la sicurezza regionale o globale.
 
-2 Per il resto si applicano i motivi di rifiuto di cui all’articolo 6 della legge sul controllo dei beni a duplice impiego.12
+2 Per il resto si applicano i motivi di rifiuto di cui all’articolo 6 della legge sul controllo dei beni a duplice impiego.13
 3 La riesportazione di un bene importato può pure essere rifiutata se lo Stato d’origine
 informa la SECO che, per la riesportazione, esige il suo consenso e questo manca.
 
@@ -262,7 +261,7 @@ Trasferibilità e validità
 2 Sono validi dodici mesi e possono essere prorogati di sei mesi al massimo.
 
 Sezione 2: Permessi generali d’esportazione
-Art. 813
+Art. 814
 
 Permesso generale d’esportazione ordinario
 
@@ -270,15 +269,19 @@ La SECO può rilasciare un permesso generale d’esportazione ordinario (PGO) pe
 l’esportazione di beni dell’allegato 2 parte 2 e degli allegati 3 e 5 verso gli Stati che
 partecipano a tutte le misure di controllo internazionali non obbligatorie dal profilo
 del diritto internazionale sostenute dalla Svizzera (elenco di Stati dell’allegato 4).
-
 11
 12
+
 13
+14
 
 4
 
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
+Nuova espr. giusta il n. II 3 dell’all. 4 all'O del 2 lug. 2008 sulle armi, gli accessori di armi
+e le munizioni, in vigore dal 12 dic. 2008 (RS 514.541). Di detta modifica è tenuto conto in
+tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -286,7 +289,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 
 O sul controllo dei beni a duplice impiego
 
-Art. 914
+Art. 915
 
 946.202.1
 
@@ -309,16 +312,16 @@ b.
 
 garantiscono un’esecuzione regolamentare degli affari transfrontalieri;
 
-c.15 si impegnano a esportare armi corte da fuoco e armi da fuoco portatili, relativi
-accessori e parti, nonché munizioni o elementi di munizioni soltanto dopo
-aver ricevuto un permesso d’importazione dello Stato di destinazione o la
-prova che un tale permesso non è necessario.
+c.16 si impegnano a esportare armi da fuoco, relativi accessori e parti, nonché
+munizioni o elementi di munizioni soltanto dopo aver ricevuto un permesso
+d’importazione dello Stato di destinazione o la prova che un tale permesso
+non è necessario.
 1bis Il permesso d’importazione o la prova che un tale permesso non è necessario
 devono poter essere presentati in qualsiasi momento su richiesta della SECO.
-L’obbligo di presentazione si estingue cinque anni dopo l’imposizione doganale.16
+L’obbligo di presentazione si estingue cinque anni dopo l’imposizione doganale.17
 2 Per il PGS, la persona fisica o giuridica deve inoltre garantire un controllo atten-
 
-dibile all’interno dell’azienda all’atto dell’esportazione dei beni soggetti a controllo.17
+dibile all’interno dell’azienda all’atto dell’esportazione dei beni soggetti a controllo.18
 3 La SECO può esigere informazioni sulla destinazione finale dei beni esportati con
 
 un PGO o un PGS.
@@ -328,11 +331,11 @@ Rifiuto del permesso generale d’esportazione
 
 1 Il PGO e il PGS sono rifiutati se:
 
-14
 15
 16
 17
 18
+19
 
 a.
 
@@ -343,7 +346,7 @@ b.
 la persona fisica o giuridica o i suoi organi sono stati condannati con sentenza
 passata in giudicato, nei due anni precedenti la presentazione della domanda,
 per infrazioni:
-1. alla legge federale del 13 dicembre 1996 18 sul controllo dei beni a
+1. alla legge federale del 13 dicembre 1996 19 sul controllo dei beni a
 duplice impiego;
 
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -362,14 +365,14 @@ RS 946.202
 
 Commercio
 
-2.19 alle disposizioni relative all’esportazione, all’importazione e al transito
-della legge federale del 13 dicembre 199620 sul materiale bellico, della
-legge federale del 25 giugno 198221 sulle misure economiche esterne o
-della legge federale del 21 marzo 200322 sull’energia nucleare; o
-3. ...23
+2.20 alle disposizioni relative all’esportazione, all’importazione e al transito
+della legge federale del 13 dicembre 199621 sul materiale bellico, della
+legge federale del 25 giugno 198222 sulle misure economiche esterne o
+della legge federale del 21 marzo 200323 sull’energia nucleare; o
+3. ...24
 2 Se del caso, il PGO o il PGS è rifiutato per un anno. In casi motivati tale durata può
 
-essere ridotta a sei mesi.24
+essere ridotta a sei mesi.25
 Art. 12
 
 Trasferibilità e validità
@@ -378,19 +381,19 @@ Trasferibilità e validità
 2 Sono validi due anni.
 
 Sezione 3: Disposizioni speciali
-Art. 1325
+Art. 1326
 
 Deroghe all’obbligo del permesso d’esportazione
 
 1 Non è necessario alcun permesso d’esportazione per:
 
-19
 20
 21
 22
 23
 24
 25
+26
 
 6
 
@@ -413,13 +416,14 @@ corrisponde al codice 101-399, se il valore dei beni inviati non supera
 
 d.
 
-le armi da fuoco portatili, le armi corte da fuoco e le loro munizioni, riesportate da agenti di scorta di Stati esteri dopo visite ufficiali annunciate;
+le armi da fuoco e le loro munizioni, riesportate da agenti di scorta di Stati
+esteri dopo visite ufficiali annunciate;
 
 e.
 
-le armi da fuoco portatili, le armi corte da fuoco e le loro munizioni, esportate
-da agenti di scorta incaricati dalla Svizzera di accompagnare all’estero visite
-ufficiali annunciate se in seguito sono reimportate in Svizzera;
+le armi da fuoco e le loro munizioni, esportate da agenti di scorta incaricati
+dalla Svizzera di accompagnare all’estero visite ufficiali annunciate se in
+seguito sono reimportate in Svizzera;
 
 f.
 
@@ -460,50 +464,58 @@ che le hanno utilizzate verosimilmente in Svizzera per la caccia, il tiro sporti
 j.
 
 i beni di cui agli allegati 2, 3 e 5 rispediti al fornitore iniziale senza plusvalore
-tecnologico.
+tecnologico;
 
+k.27 le armi da fuoco, relative parti e accessori, nonché munizioni ed elementi di
+munizioni che figurano negli allegati 3 o 5 e che sono esportati in uno Stato
+vincolato da un accordo di associazione alla normativa di Schengen.
 2 Le esportazioni ai sensi del capoverso 1 lettere b e c non possono essere frazionate al
 
 fine di eludere l’obbligo del permesso.
-Art. 13a26
+3 Gli accordi di associazione alla normativa di Schengen figurano nell’allegato 6.28
+
+Art. 13a29
 
 Procedura semplificata nell’ambito dell’attività di scorta a trasporti di
 valori e a persone
 
 Chiunque, nell’ambito dell’attività di scorta a trasporti di valori o a persone, esporta o
-reimporta armi da fuoco portatili e armi corte da fuoco nonché le relative munizioni,
-necessita soltanto di un’autorizzazione per ogni arma e la relativa munizione. Detta
-autorizzazione è valida un anno e consente di passare ripetutamente la frontiera.
-Art. 1427
+reimporta armi da fuoco nonché le relative munizioni, necessita soltanto di
+un’autorizzazione per ogni arma e la relativa munizione. Detta autorizzazione è valida
+un anno e consente di passare ripetutamente la frontiera.
+Art. 1430
 
 Forniture a rappresentanze diplomatiche o consolari
 
 È considerata esportazione anche la fornitura di beni a rappresentanze diplomatiche o
 consolari, nonché a organizzazioni internazionali in Svizzera o nel Principato del
 Liechtenstein.
-Art. 1528
+
+27
+28
+29
+30
+
+Introdotta dal n. II 3 dell’all. 4 all'O del 2 lug. 2008 sulle armi, gli accessori di armi e le
+munizioni, in vigore dal 12 dic. 2008 (RS 514.541).
+Introdotto dal n. II 3 dell’all. 4 all'O del 2 lug. 2008 sulle armi, gli accessori di armi e le
+munizioni, in vigore dal 12 dic. 2008 (RS 514.541).
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 349).
+Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
+(RU 1999 2471).
+
+7
+
+946.202.1
+Art. 1531
+
+Commercio
 
 Forniture a depositi doganali aperti o a depositi franchi doganali
 
 La fornitura di beni degli allegati 2, 3 e 5 a depositi doganali aperti o a depositi franchi
 doganali necessita di un permesso individuale.
-
-26
-27
-28
-
-Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 349).
-Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
-(RU 1999 2471).
-Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-
-7
-
-946.202.1
-
-Commercio
 
 Sezione 4: Procedura
 Art. 16
@@ -515,11 +527,11 @@ Domande di importanza fondamentale
 filo politico, e sulle domande di permessi generali di esportazione straordinari decide
 la SECO d’intesa con i servizi competenti del Dipartimento federale degli affari esteri,
 del Dipartimento federale della difesa, della protezione della popolazione e dello
-sport29 e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni30 e dopo aver sentito il Dipartimento federale di giustizia e polizia.
+sport32 e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
+comunicazioni33 e dopo aver sentito il Dipartimento federale di giustizia e polizia.
 2 Se non è possibile giungere a un accordo, decide il Consiglio federale su proposta
 
-del Dipartimento federale dell’economia31.
+del Dipartimento federale dell’economia34.
 Art. 17
 
 Consulenza tecnica di periti
@@ -528,10 +540,10 @@ Consulenza tecnica di periti
 
 all’Associazione padronale svizzera dell’industria metalmeccanica (Swissmem), alla
 Società svizzera delle industrie chimiche (SSIC) o ad altre organizzazioni competenti
-nonché a periti.32
+nonché a periti.35
 2 Il personale delle organizzazioni competenti e i periti sono tenuti al segreto d’ufficio
 
-in virtù dell’articolo 320 del Codice penale33.
+in virtù dell’articolo 320 del Codice penale36.
 
 Sezione 5: Obblighi dell’esportatore
 Art. 18
@@ -544,14 +556,17 @@ tenuto a menzionare sui documenti commerciali, quali conferme di ordini e fattur
 relativi all’esportazione, il riferimento seguente «Questi beni soggiacciono a controlli
 internazionali delle esportazioni», o un riferimento di contenuto equivalente.
 
-29
-30
 31
 32
 33
+34
+35
+36
 
 8
 
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
@@ -561,7 +576,7 @@ RS 311.0
 
 O sul controllo dei beni a duplice impiego
 
-Art. 1934
+Art. 1937
 
 946.202.1
 
@@ -572,11 +587,11 @@ dichiarazione doganale. Se si tratta di un permesso individuale, esso deve esser
 presentato all’ufficio doganale con la dichiarazione doganale per lo scarico o
 all’ufficio doganale di controllo per l’esame. Se si tratta di un permesso generale di
 esportazione, il numero del permesso (n. PGO o n. PGS) deve figurare sulla dichiarazione doganale.
-Art. 2035
+Art. 2038
 
 Prova dell’esportazione esente da permesso
 
-1 Chiunque esporta beni che sono enumerati nei capitoli della tariffa doganale36 28,
+1 Chiunque esporta beni che sono enumerati nei capitoli della tariffa doganale39 28,
 
 29, 30 (solo le voci 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (solo la voce
 6506.1000), 68–76, 79, 81–90 e 93, ma che non soggiacciono all’obbligo del permesso di esportazione conformemente all’articolo 3 o ne sono esentati conformemente all’articolo 13, deve menzionare nella dichiarazione doganale di esportazione
@@ -585,7 +600,7 @@ l’indicazione «esente da permesso».
 
 documenti, che l’esportazione esente da permesso ha avuto luogo conformemente al
 diritto. L’onere della prova si estingue cinque anni dopo l’imposizione doganale.
-Art. 2137
+Art. 2140
 
 Conservazione dei documenti
 
@@ -601,18 +616,18 @@ Certificato di importazione
 
 1 La SECO rilascia per l’importazione di beni, su richiesta scritta dell’importatore, un
 
-certificato ufficiale di importazione, se:38
+certificato ufficiale di importazione, se:41
 a.
 
 lo Stato che fornisce i beni lo richiede espressamente, e
 
-b.39 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
-34
-35
-36
+b.42 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 37
 38
 39
+40
+41
+42
 
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
@@ -651,7 +666,7 @@ importazione entro sei mesi dal rilascio del certificato. Tale termine può esse
 posizione originali e le relative fatture del fornitore. La prova deve essere esibita
 immediatamente dopo l’allestimento delle decisioni d’imposizione doganale. Il
 regime doganale dell’ammissione temporanea o le importazioni temporanee con
-carnet ATA o con carta di passo non costituiscono un’imposizione all’importazione.40
+carnet ATA o con carta di passo non costituiscono un’imposizione all’importazione.43
 Art. 24
 
 Certificati di importazione non reclamati o
@@ -668,20 +683,20 @@ per scritto alla SECO prima della scadenza del termine per l’importazione dei 
 Sezione 2: Transito
 Art. 25
 
-...41
+...44
 
 1 Gli agenti doganali possono fermare i beni in transito degli allegati 2, 3 e 5 per
 
-accertamenti.42
+accertamenti.45
 2 Per quanto il Paese d’origine limiti l’esportazione di beni degli allegati 2, 3 e 5, il
 transito di tali beni è vietato se la persona autorizzata a disporne non è in grado di
 provare che la fornitura di beni verso il nuovo Paese destinatario avviene conformemente alle prescrizioni del Paese d’origine. La prova non deve essere esibita se i
-beni sono destinati a un Paese menzionato nell’allegato 4.43
+beni sono destinati a un Paese menzionato nell’allegato 4.46
 
-40
-41
-42
 43
+44
+45
+46
 
 10
 
@@ -703,17 +718,14 @@ deve essere addotta al momento dell’entrata dei beni nel territorio doganale s
 In casi fondati, può essere concessa una proroga del termine.
 4 La SECO vieta il transito se vi è motivo di supporre che esso contravviene alle misure di controllo internazionali sostenute dalla Svizzera.
 5 L’uscita da un deposito doganale aperto, da un deposito di merci di gran consumo o
-da un deposito franco doganale è parificata al transito.44
+da un deposito franco doganale è parificata al transito.47
 6 I capoversi 1–3 non si applicano alle persone che viaggiano in aereo e fanno scalo
 intermedio in Svizzera e che, nei bagagli, portano con sé per uso personale armi da
-fuoco portatili e armi corte da fuoco, relative parti e accessori, nonché munizioni o
-elementi di munizioni, sempreché queste merci non lascino la zona di transito
-dell’aeroporto. Questo disciplinamento si applica per analogia anche ai bagagli spediti
-in precedenza o in seguito.45
+fuoco, relative parti e accessori, nonché munizioni o elementi di munizioni, sempreché queste merci non lascino la zona di transito dell’aeroporto. Questo disciplinamento si applica per analogia anche ai bagagli spediti in precedenza o in seguito.48
 7 I capoversi 1–3 non si applicano agli agenti di scorta incaricati da uno Stato, in
 
 transito in occasione di visite ufficiali annunciate e in possesso di armi e delle relative
-munizioni.46
+munizioni.49
 
 Capitolo 4: Controllo e misure amministrative
 Art. 26
@@ -722,7 +734,7 @@ Controllo
 
 1 La SECO effettua i controlli.
 2 Il controllo al confine compete agli agenti doganali.
-3 L’Ufficio federale di polizia (UFP) assicura il servizio d’informazione.47
+3 L’Ufficio federale di polizia assicura il servizio d’informazione.50
 
 Art. 27
 
@@ -739,10 +751,10 @@ rispetti le condizioni e gli oneri connessi con i permessi e i certificati di im
 o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre 1996
 sul controllo dei beni a duplice impiego.
 
-44
-45
-46
 47
+48
+49
+50
 
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
@@ -767,32 +779,32 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 12 febbraio 199248 sull’esportazione e il transito di merci e
+l’ordinanza del 12 febbraio 199251 sull’esportazione e il transito di merci e
 tecnologie concernenti le armi ABC e i missili;
 
 b.
 
-l’ordinanza del 7 marzo 198349 sul traffico delle merci con l’estero;
+l’ordinanza del 7 marzo 198352 sul traffico delle merci con l’estero;
 
 c.
 
-l’ordinanza del 7 marzo 198350 concernente la sorveglianza sulle importazioni;
+l’ordinanza del 7 marzo 198353 concernente la sorveglianza sulle importazioni;
 
 d.
 
-l’ordinanza del DMF del 20 novembre 199151 concernente la designazione
+l’ordinanza del DMF del 20 novembre 199154 concernente la designazione
 delle sostanze chimiche sottoposte ad autorizzazione;
 
 e.
 
-l’ordinanza del DMF del 28 giugno 199352 concernente gli agenti biologici
+l’ordinanza del DMF del 28 giugno 199355 concernente gli agenti biologici
 sottoposti ad autorizzazione.
 
-Art. 2953
+Art. 2956
 
 Modifica del diritto vigente
 
-L’ordinanza del 18 gennaio 198454 sull’energia nucleare è modificata come segue:
+L’ordinanza del 18 gennaio 198457 sull’energia nucleare è modificata come segue:
 Art. 12 e 15 cpv. 1 lett. b
 Abrogati
 Art. 16 cpv. 1 lett. c
@@ -805,13 +817,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1997.
 
-48
-49
-50
 51
 52
 53
 54
+55
+56
+57
 
 12
 
@@ -828,10 +840,10 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 O sul controllo dei beni a duplice impiego
 
 946.202.1
-Allegati 1–355
+Allegati 1–358
 (art. 3 cpv. 1)
 
-55
+58
 
 I testi di questi allegati 1–3 non sono pubblicati nella RU (vedi RU 2008 569).
 Gli allegati sono disponibili su Internet al seguente indirizzo: www.seco.admin.ch
@@ -845,7 +857,7 @@ all’esportazione/beni a duplice impiego. Fa fede il testo su Internet.
 
 Commercio
 
-Allegato 456
+Allegato 459
 (art. 8 e 13)
 
 Elenco degli Stati di cui agli articoli 8 e 13
@@ -879,7 +891,7 @@ Turchia
 Ucraina
 Ungheria
 
-56
+59
 
 14
 
@@ -890,15 +902,15 @@ Nuovo testo giusta il n. I dell’O del DFE del 1° lug. 2005, in vigore dal 1°
 
 O sul controllo dei beni a duplice impiego
 
-Allegato 557
+Allegato 560
 (art. 3 cpv. 1)
 
 Beni non soggetti ai controlli delle esportazioni concordati
 a livello internazionale
 
-57
-58
-59
+60
+61
+62
 
 1.
 
@@ -907,11 +919,11 @@ munizioni conformemente alla legge del 20 giugno 1997 sulle armi che non
 sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3
 della presente ordinanza. Fanno eccezione, nel commercio non professionale,
 pugnali e coltelli conformemente all’articolo 7 capoverso 2 dell’ordinanza del
-21 settembre 199858 sulle armi.
+21 settembre 199861 sulle armi.
 
 2.
 
-Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197759
+Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197762
 sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e
 agli allegati 2 e 3 della presente ordinanza.
 
@@ -928,6 +940,63 @@ RS 941.41
 
 946.202.1
 
+Commercio
+
+Allegato 663
+(art. 13 cpv. 4)
+
+Accordi di associazione alla normativa di Schengen
+Gli accordi di associazione alla normativa di Schengen comprendono:
+
+63
+64
+65
+66
+67
+68
+
 16
 
-Commercio
+a.
+
+l’Accordo del 26 ottobre 200464 tra la Confederazione Svizzera, l’Unione
+europea e la Comunità europea riguardante l’associazione della Svizzera
+all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
+(AAS);
+
+b.
+
+l’Accordo del 26 ottobre 2004 65 sotto forma di scambio di lettere tra il
+Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
+comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+esecutivi;
+
+c.
+
+l’Accordo del 17 dicembre 200466 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+
+d.
+
+l’Accordo del 28 aprile 200567 tra la Confederazione Svizzera e il Regno di
+Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis
+di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la
+Comunità europea;
+
+e.
+
+il Protocollo del 28 febbraio 200868 tra la Confederazione Svizzera, l’Unione
+europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
+del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
+l’Unione europea e la Comunità europea riguardante l’associazione della
+Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
+dell’acquis di Schengen.
+
+Introdotto dal n. II 3 dell’all. 4 all'O del 2 lug. 2008 sulle armi, gli accessori di armi e le
+munizioni, in vigore dal 12 dic. 2008 (RS 514.541).
+RS 0.360.268.1
+RS 0.360.268.10
+RS 0.360.598.1
+RS 0.360.314.1
+RS 0.360.514.1
