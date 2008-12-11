@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)"
 short: "LCP"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20080801-it-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20081212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.0
 
 (Legge sulla caccia, LCP)
-del 20 giugno 1986 (Stato 1° agosto 2008)
+del 20 giugno 1986 (Stato 12 dicembre 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24sexies capoverso 4, 24septies, 25 e 25bis della Costituzione federale1;2
@@ -542,11 +542,7 @@ h.
 
 affumica, gasa, affoga o impala volpi, tassi o marmotte;
 
-i.
-
-fabbrica, importa, fa transitare, esporta, usa o fa commercio di mezzi ausiliari
-proibiti per l’esercizio della caccia.
-
+i.13 usa mezzi ausiliari proibiti per l’esercizio della caccia.
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
 Art. 18
@@ -555,10 +551,11 @@ Contravvenzioni
 
 1 È punito con una multa sino a 20 000 franchi chiunque, intenzionalmente e senza
 
-autorizzazione:13
+autorizzazione:14
 
 12
 13
+14
 
 8
 
@@ -587,9 +584,10 @@ non osserva i provvedimenti per proteggere gli animali dai disturbi;
 f.
 
 toglie dai nidi uova o piccoli di uccelli delle specie cacciabili;
-
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+(RU 2008 5499 5405 art. 2 lett. d).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+(RU 2008 5499 5405 art. 2 lett. d).
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
 
@@ -618,7 +616,7 @@ Art. 19
 
 Applicazione alle persone giuridiche e alle società commerciali
 
-È applicabile l’articolo 6 della legge federale del 22 marzo 197414 sul diritto penale
+È applicabile l’articolo 6 della legge federale del 22 marzo 197415 sul diritto penale
 amministrativo.
 Art. 20
 
@@ -652,12 +650,12 @@ Perseguimento
 2 L’Ufficio federale di veterinaria persegue e giudica le infrazioni in rapporto con
 
 l’importazione, il transito o l’esportazione. Se vi è simultaneamente violazione della
-legge del 18 marzo 200515 sulle dogane, l’inchiesta è condotta dall’Amministrazione
-federale delle dogane che emana anche il decreto penale.16
+legge del 18 marzo 200516 sulle dogane, l’inchiesta è condotta dall’Amministrazione
+federale delle dogane che emana anche il decreto penale.17
 
-14
 15
 16
+17
 
 RS 313.0
 RS 631.0
@@ -672,12 +670,12 @@ Caccia
 
 3 Se un atto costituisce contemporaneamente un’infrazione giusta il capoverso 2 e
 
-un’infrazione alla legge federale del 9 marzo 197817 sulla protezione degli animali,
-alla legge federale sulle dogane alla legge federale dell’8 dicembre 190518 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o alla legge federale
-del 1° luglio 196619 sulle epizoozie, che devono essere perseguite dalle medesime
+un’infrazione alla legge federale del 9 marzo 197818 sulla protezione degli animali,
+alla legge federale sulle dogane alla legge federale dell’8 dicembre 190519 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo o alla legge federale
+del 1° luglio 196620 sulle epizoozie, che devono essere perseguite dalle medesime
 autorità amministrative federali, la pena inflitta sarà quella prevista per l’infrazione
 più grave; tale pena può essere aumentata adeguatamente.
-Art. 2220
+Art. 2221
 
 Obbligo di comunicazione
 
@@ -698,27 +696,28 @@ Risarcimento di danni
 L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre
 zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia
 o da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice
-delle obbligazioni21.
+delle obbligazioni22.
 
-Capitolo 9: Esecuzione e procedura22
+Capitolo 9: Esecuzione e procedura23
 Art. 24
 
-Esecuzione da parte della Confederazione23
+Esecuzione da parte della Confederazione24
 
 Il Consiglio federale emana le disposizioni esecutive.
 
-17
 18
 19
 20
-
 21
+
 22
 23
+24
 
 10
 
-RS 455
+[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3,
+2006 2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
 [CS 4 475; RU 1979 1758, 1985 1992 n. I 1, 1991 362 n. II 404. RU 1995 1469
 art. 58 lett. a]. Vedi ora la LF del 9 ott. 1992 (RS 817.0).
 RS 916.40
@@ -737,7 +736,7 @@ LF
 
 Art. 25
 
-Esecuzione da parte dei Cantoni24
+Esecuzione da parte dei Cantoni25
 
 1 L’esecuzione della presente legge incombe ai Cantoni sotto la sorveglianza della
 
@@ -747,11 +746,11 @@ Confederazione: Essi rilasciano tutte le autorizzazioni che non competono a un�
 tezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione
 degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali, delle
 loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa
-(art. 12 cpv. 3) devono essere approvate dalla Confederazione25.
+(art. 12 cpv. 3) devono essere approvate dalla Confederazione26.
 3 Tutti gli atti normativi cantonali concernenti la caccia devono essere comunicati
 all’Ufficio federale prima della loro entrata in vigore.
 
-Art. 25a26
+Art. 25a27
 Art. 26
 
 Diritto di perquisizione e di sequestro
@@ -765,20 +764,20 @@ Art. 27
 
 Abrogazione e modificazione di leggi federali
 
-1. La legge federale del 10 giugno 192527 sulla caccia e la protezione degli uccelli è
+1. La legge federale del 10 giugno 192528 sulla caccia e la protezione degli uccelli è
 abrogata.
-2. La legge federale del 1° luglio 196628 sulla protezione della natura e
+2. La legge federale del 1° luglio 196629 sulla protezione della natura e
 del paesaggio è modificata come segue:
 Art. 23
 ...
 
-24
 25
-
 26
 
 27
+
 28
+29
 
 Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RS 814.91).
@@ -798,10 +797,10 @@ RS 451. La modifica qui appresso é inserita nella L menzionata.
 
 Caccia
 
-3. Il Codice delle obbligazioni29 è modificato come segue:
+3. Il Codice delle obbligazioni30 è modificato come segue:
 Art. 56 cpv. 3
 Abrogato
-Art. 2830
+Art. 2831
 Art. 29
 
 Referendum e entrata in vigore
@@ -809,11 +808,11 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore 1° aprile 198831
+Data dell’entrata in vigore 1° aprile 198832
 
-29
 30
 31
+32
 
 12
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)"
 short: "JSG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20080801-de-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20081212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.0
 
 (Jagdgesetz, JSG)
-vom 20. Juni 1986 (Stand am 1. August 2008)
+vom 20. Juni 1986 (Stand am 12. Dezember 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24sexies Absatz 4, 24septies, 25 und 25bis
@@ -389,12 +389,11 @@ Art. 13
 
 Entschädigung von Wildschaden
 
-1 Der
+1 Der Schaden, den jagdbare Tiere an Wald, landwirtschaftlichen Kulturen und Nutz-
 
-Schaden, den jagdbare Tiere an Wald, landwirtschaftlichen Kulturen und
-Nutztieren anrichten, wird angemessen entschädigt. Ausgenommen sind Schäden
-durch Tiere, gegen welche nach Artikel 12 Absatz 3 Selbsthilfemassnahmen ergriffen werden dürfen.
-
+tieren anrichten, wird angemessen entschädigt. Ausgenommen sind Schäden durch
+Tiere, gegen welche nach Artikel 12 Absatz 3 Selbsthilfemassnahmen ergriffen
+werden dürfen.
 2 Die Kantone regeln die Entschädigungspflicht. Entschädigungen sind nur insoweit
 
 zu leisten, als es sich nicht um Bagatellschäden handelt und die zumutbaren Massnahmen zur Verhütung von Wildschaden getroffen worden sind. Aufwendungen für
@@ -538,10 +537,7 @@ h.
 Füchse, Dachse und Murmeltiere ausräuchert, begast, ausschwemmt oder
 anbohrt;
 
-i.
-
-für die Jagd verbotene Hilfsmittel herstellt, ein-, durch- oder ausführt, verwendet oder damit Handel treibt.
-
+i.14 für die Jagd verbotene Hilfsmittel verwendet.
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
 Art. 18
@@ -550,17 +546,19 @@ Art. 18
 
 1 Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich und ohne Berechti-
 
-gung:14
-
+gung:15
 12
 13
 14
+15
 
 8
 
 SR 221.229.1
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst.d).
+Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5499 5405 Art. 2 Bst.d).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
@@ -615,7 +613,7 @@ Art. 19
 
 Anwendung auf juristische Personen und Handelsgesellschaften
 
-Artikel 6 des Bundesgesetzes vom 22. März 197415 über das Verwaltungsstrafrecht
+Artikel 6 des Bundesgesetzes vom 22. März 197416 über das Verwaltungsstrafrecht
 ist anwendbar.
 Art. 20
 
@@ -638,7 +636,7 @@ eine Widerhandlung nach Artikel 17 als Täter, Anstifter oder Gehilfe vorsätzli
 Die gestützt darauf erlassenen administrativen Verfügungen gelten nur für den
 betreffenden Kanton.
 
-15
+16
 
 SR 313.0
 
@@ -657,14 +655,14 @@ Strafverfolgung
 2 Widerhandlungen bei der Ein-, Durch- und Ausfuhr verfolgt und beurteilt das
 
 Bundesamt für Veterinärwesen. Liegt gleichzeitig eine Widerhandlung gegen das
-Zollgesetz vom 18. März 200516 vor, so führt die Zollverwaltung die Untersuchung
-durch und erlässt den Strafbescheid.17
+Zollgesetz vom 18. März 200517 vor, so führt die Zollverwaltung die Untersuchung
+durch und erlässt den Strafbescheid.18
 3 Stellt eine Handlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche
 
-Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 9. März 197818, das Zollgesetz, das Lebensmittelgesetz vom
-8. Dezember 190519 oder das Tierseuchengesetz vom 1. Juli 196620 dar, so wird die
+Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 9. März 197819, das Zollgesetz, das Lebensmittelgesetz vom
+8. Dezember 190520 oder das Tierseuchengesetz vom 1. Juli 196621 dar, so wird die
 für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
-Art. 2221
+Art. 2222
 
 Mitteilungspflicht
 
@@ -684,25 +682,27 @@ Art. 23
 
 Schadenersatz
 
-In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts22.
-
-16
+In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts23.
 17
 18
 19
+
 20
 21
-
 22
+
+23
 
 10
 
 SR 631.0
 Fassung des zweiten Satzes gemäss Anhang Ziff. 18 des BG vom 18. März 2005, in Kraft
 seit 1. Mai 2007 (SR 631.0).
-[...] Siehe heute .... (SR 455).
+[AS 1981 562, 1991 2345, 1992 288 Anhang Ziff. 19, 1995 1469 Art. 59 Ziff. 1, 2003
+4181 4803 Anhang Ziff. 3, 2006 1425 2197 Anhang Ziff. 45. AS 2008 2965 Art. 44].
+Siehe heute: das Tierschutzgesetz vom 16. Dez. 2005 (SR 455).
 [BS 4 475; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
-Art. 58 Bst. a]. Siehe heute das Lebensmittelgesetz vom 9. Okt. 1992 (SR 817.0).
+Art. 58 Bst. a]. Siehe heute: das Lebensmittelgesetz vom 9. Okt. 1992 (SR 817.0).
 SR 916.40
 Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
@@ -713,15 +713,15 @@ SR 220
 
 Bundesgesetz
 
-9. Abschnitt: Vollzug und Verfahren23
+9. Abschnitt: Vollzug und Verfahren24
 Art. 24
 
-Vollzug durch den Bund24
+Vollzug durch den Bund25
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 Art. 25
 
-Vollzug durch die Kantone25
+Vollzug durch die Kantone26
 
 1 Die Kantone vollziehen dieses Gesetz unter der Aufsicht des Bundes. Sie erteilen
 
@@ -732,11 +732,11 @@ ist.
 Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere
 vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel
 (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur
-Gültigkeit der Genehmigung des Bundes.26
+Gültigkeit der Genehmigung des Bundes.27
 3 Alle kantonalen Erlasse über die Jagd sind vor ihrem Inkrafttreten dem Bundesamt
 
 mitzuteilen.
-Art. 25a27
+Art. 25a28
 Art. 26
 
 Durchsuchungsrecht und Beschlagnahme
@@ -750,16 +750,15 @@ Art. 27
 
 Aufhebung und Änderung von Bundesgesetzen
 
-1. Das Bundesgesetz vom 10. Juni 192528 über Jagd und Vogelschutz
+1. Das Bundesgesetz vom 10. Juni 192529 über Jagd und Vogelschutz
 wird aufgehoben.
-
-23
 24
 25
 26
 27
-
 28
+
+29
 
 Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003,
 in Kraft seit 1. Jan. 2004 (SR 814.91).
@@ -781,14 +780,14 @@ Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003
 
 Jagd
 
-2. Das Bundesgesetz vom 1. Juli 196629 über den Natur- und Heimatschutz
+2. Das Bundesgesetz vom 1. Juli 196630 über den Natur- und Heimatschutz
 wird wie folgt geändert:
 Art. 23
-...
-3. Das Obligationenrecht30 wird wie folgt geändert:
+…
+3. Das Obligationenrecht31 wird wie folgt geändert:
 Art. 56 Abs. 3
 Aufgehoben
-Art. 2831
+Art. 2832
 Art. 29
 
 Referendum und Inkrafttreten
@@ -796,12 +795,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 198832
+Datum des Inkrafttretens: 1. April 198833
 
-29
 30
 31
 32
+33
 
 12
 
