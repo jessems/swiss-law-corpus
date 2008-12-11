@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Bundesgesetz vom 14. März 1958 über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz, VG)"
 short: "VG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20070101-de-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20081212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sowie seiner Behördemitglieder und Beamten
 170.32
 
 (Verantwortlichkeitsgesetz)
-vom 14. März 1958 (Stand am 13. Juni 2006)
+vom 14. März 1958 (Stand am 12. Dezember 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 117 der Bundesverfassung1;2
@@ -31,7 +31,7 @@ Art. 1
 übung eines öffentlichen Amtes des Bundes übertragen ist, nämlich:
 a.
 
-...4
+…4
 
 b.
 
@@ -76,7 +76,7 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 170.32
 
-Amtseid und Verantwortlichkeit
+Verantwortlichkeit
 
 Art. 2
 1 Soweit dieses Gesetz nicht besondere Vorschriften enthält, gelten die Bestimmun-
@@ -187,7 +187,7 @@ SR 220
 
 170.32
 
-Amtseid und Verantwortlichkeit
+Verantwortlichkeit
 
 Art. 1013
 1 Über streitige Ansprüche des Bundes oder gegen den Bund erlässt die zuständige
@@ -310,7 +310,7 @@ Fassung gemäss Anhang Ziff. 2 des Postgesetzes vom 30. April 1997, in Kraft sei
 
 170.32
 
-Amtseid und Verantwortlichkeit
+Verantwortlichkeit
 
 3 Die Verhandlungen und Beschlüsse der Kommission sind geheim.
 4 Die vorstehenden Bestimmungen sind ebenfalls anwendbar, wenn für eine erste
@@ -385,7 +385,8 @@ Art. 16
 schweizerischen Gesetz auch dann unterworfen, wenn die Tat im Ausland begangen
 wird.
 2 Begeht ein Beamter im Ausland eine andere strafbare Handlung die sich auf seine
-amtliche Tätigkeit oder Stellung bezieht, so ist er, wenn die Tat auch am Begehungsorte strafbar ist, dem schweizerischen Gesetz unterworfen; in diesem Falle findet jedoch Artikel 6 Ziffer 2 des Strafgesetzbuches35 entsprechende Anwendung.
+amtliche Tätigkeit oder Stellung bezieht, so ist er, wenn die Tat auch am Begehungsorte strafbar ist, dem schweizerischen Gesetz unterworfen; in diesem Falle findet
+jedoch Artikel 6 Ziffer 2 des Strafgesetzbuches35 entsprechende Anwendung.
 3 Artikel 4 des Strafgesetzbuches bleibt vorbehalten.
 
 IV. Abschnitt: Die disziplinarische Verantwortlichkeit
@@ -427,7 +428,7 @@ SR 311.0
 
 170.32
 
-Amtseid und Verantwortlichkeit
+Verantwortlichkeit
 
 2 Wird neben der Disziplinaruntersuchung wegen der nämlichen Tatsache ein Straf-
 
@@ -466,14 +467,6 @@ Anwendung.
 sowie der Organisation gegen fehlbare Organe oder Angestellte erlässt die Organisation eine Verfügung. Das Beschwerdeverfahren richtet sich nach den allgemeinen
 Bestimmungen über die Bundesrechtspflege.36
 
-VI. Abschnitt: Verjährung und Verwirkung
-Art. 20
-1 Die Haftung des Bundes (Art. 3 ff.) erlischt, wenn der Geschädigte sein Begehren
-
-auf Schadenersatz oder Genugtuung nicht innert eines Jahres seit Kenntnis des
-Schadens einreicht, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
-Handlung des Beamten.
-
 36
 
 8
@@ -486,12 +479,72 @@ Verantwortlichkeitsgesetz
 
 170.32
 
-2 Das Begehren ist dem Eidgenössischen Finanzdepartement37 einzureichen.
+Va. Abschnitt:37
+Haftung für Schäden im Zusammenhang mit dem Betrieb
+des Schengener Informationssystems
+Art. 19a
+1 Für den Schaden, den eine Person, die im Dienste des Bundes oder eines Kantons
+
+steht, beim Betrieb des Schengener Informationssystems einer Drittperson widerrechtlich zufügt, haftet der Bund.
+2 Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf den Kanton zu, in
+
+dessen Dienst die Person steht, die den Schaden verursacht hat.
+Art. 19b
+Der Bund haftet gegenüber geschädigten Drittpersonen ohne Nachweis einer Widerrechtlichkeit, wenn:
+a.
+
+die Behörde eines anderen Staates, der durch eines der Schengen-Assoziierungsabkommen38 gebunden ist, beim Betrieb des Schengener Informationssystems Daten unrichtig eingegeben oder unrechtmässig gespeichert hat;
+und
+
+b.
+
+auf Grund dieser Ausschreibung eine Person im Dienste des Bundes oder
+eines Kantons in Ausübung ihrer amtlichen Tätigkeit den Schaden verursacht
+hat.
+
+Art. 19c
+Über streitige Ansprüche von Drittpersonen gegenüber dem Bund oder des Bundes
+gegenüber einem Kanton erlässt die zuständige Behörde des Bundes eine Verfügung.
+Artikel 10 Absatz 1 ist sinngemäss anwendbar.
+
+37
+
+38
+
+Eingefügt durch Art. 3 Ziff. 3 des BB vom 17. Dez. 2004 über die Genehmigung und die
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und Dublin, in Kraft seit 12. Dez. 2008 (SR 362;
+AS 2008 5405 Art. 1 Bst. b).
+Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
+Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+(SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten
+zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit
+(SR 0.360.314.1); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
+Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
+Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
+
+9
+
+170.32
+
+Verantwortlichkeit
+
+VI. Abschnitt: Verjährung und Verwirkung
+Art. 20
+1 Die Haftung des Bundes (Art. 3 ff.) erlischt, wenn der Geschädigte sein Begehren
+
+auf Schadenersatz oder Genugtuung nicht innert eines Jahres seit Kenntnis des
+Schadens einreicht, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
+Handlung des Beamten.
+2 Das Begehren ist dem Eidgenössischen Finanzdepartement39 einzureichen.
 3 Bestreitet in den Fällen nach Artikel 10 Absatz 2 der Bund den Anspruch oder
 
 erhält der Geschädigte innert dreier Monate keine Stellungnahme, so hat dieser
-innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.38
-Art. 2139
+innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.40
+Art. 2141
 Der Rückgriffsanspruch des Bundes gegen einen Beamten verjährt innert eines Jahres seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Bundes, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
 Art. 22
@@ -512,14 +565,12 @@ Schadenersatzanspruch des Bundes gegenüber einem Beamten aus Amtspflichtverletz
 Kenntnis erhalten hat, jedenfalls in fünf Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
 
-2 Wird jedoch der Schadenersatzanspruch aus einer strafbaren Handlung hergeleitet,
-
-für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für ihn.
-
-37
-
-38
 39
+
+40
+41
+
+10
 
 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
 Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
@@ -530,11 +581,13 @@ Fassung gemäss Anhang Ziff. 1 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
 (SR 173.51).
 
-9
+Verantwortlichkeitsgesetz
 
 170.32
 
-Amtseid und Verantwortlichkeit
+2 Wird jedoch der Schadenersatzanspruch aus einer strafbaren Handlung hergeleitet,
+
+für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für ihn.
 
 VII. Abschnitt: Schluss- und Übergangsbestimmungen
 Art. 24
@@ -563,49 +616,42 @@ nach altem Recht zu erledigen.
 5 Im übrigen gilt für die Verantwortlichkeit der Beamten und für den Rückgriff des
 
 Bundes auf Fehlbare ausschliesslich das neue Gesetz.
-Art. 27
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle widersprechenden
-Bestimmungen aufgehoben, so insbesondere:
-
-40
-41
-
-10
-
-a.
-
-das Bundesgesetz vom 9. Dezember 185040 über die Verantwortlichkeit der
-eidgenössischen Behörden und Beamten;
-
-b.
-
-Artikel 91 des Bundesgesetzes vom 5. April 191041 betreffend das schweizerische Postwesen;
-
-[BS 1 462]
-[BS 7 745, 8 281 Art. 128 Ziff. 3; AS 1997 2452 Art. 69 Ziff. 1. AS 1961 17 Art. 19
-Bst. b]
-
-Verantwortlichkeitsgesetz
-
-c.
-
-170.32
-
-die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192742 über das
-Dienstverhältnis der Bundesbeamten.
-
-Datum des Inkrafttretens: 1. Januar 195943
-
-42
-43
-
-SR 172.221.10. Art. 36 erhielt seither eine neue Fassung.
-BRB vom 18. Juli 1958 (AS 1958 1420)
 
 11
 
 170.32
 
+Verantwortlichkeit
+
+Art. 27
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle widersprechenden
+Bestimmungen aufgehoben, so insbesondere:
+a.
+
+das Bundesgesetz vom 9. Dezember 185042 über die Verantwortlichkeit der
+eidgenössischen Behörden und Beamten;
+
+b.
+
+Artikel 91 des Bundesgesetzes vom 5. April 191043 betreffend das schweizerische Postwesen;
+
+c.
+
+die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192744 über das
+Dienstverhältnis der Bundesbeamten.
+
+Datum des Inkrafttretens: 1. Januar 195945
+
+42
+43
+44
+45
+
 12
 
-Amtseid und Verantwortlichkeit
+[BS 1 462]
+[BS 7 745, 8 281 Art. 128 Ziff. 3; AS 1997 2452 Art. 69 Ziff. 1. AS 1961 17 Art. 19
+Bst. b]
+[BS 1 489; AS 1958 1413 Art. 27 Bst. c, 1997 2465 Anhang Ziff. 4, 2000 411 Ziff. II
+1853, 2001 894 Art. 39 Abs. 1 2197 Art. 2 3292 Art. 2. AS 2008 3437 Ziff. I 1].
+BRB vom 18. Juli 1958 (AS 1958 1420)
