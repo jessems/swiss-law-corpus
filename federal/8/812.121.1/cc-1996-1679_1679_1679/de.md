@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1679_1679_1679"
 title: "Verordnung vom 29. Mai 1996 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelverordnung, BetmV)"
 short: "BetmV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1679_1679_1679/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1679_1679_1679-20070501-de-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1679_1679_1679/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1679_1679_1679-20081212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die psychotropen Stoffe
 812.121.1
 
 (Betäubungsmittelverordnung, BetmV)
-vom 29. Mai 1996 (Stand am 1. Mai 2007)
+vom 29. Mai 1996 (Stand am 12. Dezember 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 und 31 des Betäubungsmittelgesetzes
@@ -104,9 +104,7 @@ g.
 der öffentlichen Apotheken (und ihrer für Betäubungsmittel verantwortlichen Personen), welche Betäubungsmittel beziehen, lagern, verwenden und
 abgeben dürfen (Art. 9 Abs. 1 und 2a BetmG) mit EAN-L-Identifikationsnummern;
 
-h.6 der Ärzte, Zahnärzte und Tierärzte, welche Betäubungsmittel beziehen,
-lagern, verwenden und abgeben dürfen (Art. 9 Abs. 1 und 2a BetmG) oder
-denen diese Berechtigung entzogen wurde, mit EAN-L-Identifikationsnummern;
+h.6 der Ärzte, Zahnärzte und Tierärzte, welche Betäubungsmittel beziehen, lagern, verwenden und abgeben dürfen (Art. 9 Abs. 1 und 2a BetmG) oder denen diese Berechtigung entzogen wurde, mit EAN-L-Identifikationsnummern;
 
 5
 6
@@ -119,12 +117,7 @@ der Ärzte und Tierärzte, welche nach kantonalen Bestimmungen zur Selbstdispens
 
 j.
 
-der Krankenanstalten (und ihrer für Betäubungsmittel verantwortlichen Personen), welche die kantonale Bewilligung besitzen, Betäubungsmittel zu
-beziehen, zu lagern und zu verwenden (Art. 14 Abs. 1 BetmG) mit EAN-LIdentifikationsnummern;
-
-k.
-
-der wissenschaftlichen Institute (und ihrer für Betäubungsmittel verantwortlichen Personen), welche die kantonale Bewilligung besitzen, für den Eigenbedarf Pflanzen oder Pilze zur Gewinnung von Betäubungsmitteln anzu-
+der Krankenanstalten (und ihrer für Betäubungsmittel verantwortlichen Personen), welche die kantonale Bewilligung besitzen, Betäubungsmittel zu beziehen, zu lagern und zu verwenden (Art. 14 Abs. 1 BetmG) mit EAN-LIdentifikationsnummern;
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -134,8 +127,11 @@ Fassung gemäss Ziff. I 1 der V vom 18. Aug. 2004 (AS 2004 4037).
 
 Betäubungsmittelverordnung
 
-bauen und Betäubungsmittel zu beziehen, zu lagern und zu verwenden
+k.
+
+der wissenschaftlichen Institute (und ihrer für Betäubungsmittel verantwortlichen Personen), welche die kantonale Bewilligung besitzen, für den Eigenbedarf Pflanzen oder Pilze zur Gewinnung von Betäubungsmitteln anzubauen und Betäubungsmittel zu beziehen, zu lagern und zu verwenden
 (Art. 14 Abs. 2 BetmG) mit EAN-L-Identifikationsnummern;
+
 l.
 
 der nationalen oder internationalen Organisationen (und ihrer für Betäubungsmittel verantwortlichen Personen) mit der Bewilligung des Institutes,
@@ -146,29 +142,33 @@ Art. 47
 
 Ausnahmen
 
-1 Betäubungsmittel,
+1 Betäubungsmittel, die teilweise von der Kontrolle ausgenommen sind (Art. 3 Bst. b)
 
-die teilweise von der Kontrolle ausgenommen sind (Art. 3
-Bst. b) sowie Betäubungsmittel, die in kleinen Mengen ohne ärztliche Verschreibung
-erhältlich sind (Art. 3 Bst. c), unterliegen den für andere Betäubungsmittel vorgesehenen Beschränkungen in den folgenden Artikeln nicht:
-a.
+sowie Betäubungsmittel, die in kleinen Mengen ohne ärztliche Verschreibung erhältlich sind (Art. 3 Bst. c), unterliegen den für andere Betäubungsmittel vorgesehenen
+Beschränkungen in den folgenden Artikeln nicht:
 
-Artikel 40 Absätze 1 und 2
+7
+8
+9
 
-(kranke Reisende);
+a.8
+Artikel 40 Absatz 1
+abis.9 Artikel 40a Absatz 1
+
+(Einfuhr durch kranke Reisende)
 
 b.
-
-Artikel 41 Absatz 1
 
 (Erwerb von Betäubungsmitteln durch
 Ärzte, Zahnärzte und Tierärzte);
 
+Artikel 41 Absatz 1
+
+(Ausfuhr durch kranke Reisende)
+
 c.
 
-Artikel 43 Absätze 2, 4, 5 und 7
-
-(Verschreibung);
+Artikel 43 Absätze 2, 4, 5 und 7 (Verschreibung);
 
 d.
 
@@ -226,9 +226,24 @@ Artikel 64
 (Ausweispflicht wissenschaftlicher
 Institute);
 
-m. Artikel 65
+m.
+
+Artikel 65
 
 (Ausweispflicht nationaler oder internationaler Organisationen);
+
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+Fassung gemäss Ziff. I der V vom 31. Jan. 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5577).
+Eingefügt durch Ziff. I der V vom 31. Jan. 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5577).
+
+3
+
+812.121.1
+
+Heilmittel
 
 n.
 
@@ -247,24 +262,13 @@ Betäubungsmitteln aus Widerhandlung).
 2 Homöopathische Präparate, die Betäubungsmittel enthalten und deren Verdünnung
 
 mehr als D8/4CH beträgt, sind von der Kontrolle ausgenommen.
-7
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-
-3
-
-812.121.1
-
-Heilmittel
-
 3 Präparate von Betäubungsmitteln zu analytischen Zwecken sind von den in dieser
 
 Verordnung festgelegten Kontrollmassnahmen ausgenommen, soweit sie nicht missbräuchlich verwendet werden können. Im Zweifelsfall entscheidet das Institut.
 
 2. Kapitel: Bewilligungen für die Herstellung und den Handel
 1. Abschnitt: Fabrikations- und Handelsfirmen
-Art. 58
+Art. 510
 
 Gesuche
 
@@ -278,6 +282,10 @@ a.
 1.
 
 2.
+
+10
+
+4
 
 Gesellschaften ohne und mit juristischer Persönlichkeit:
 – Firmenbezeichnung,
@@ -318,23 +326,17 @@ Strafregisterauszug der verantwortlichen Person;
 i.
 
 Beschreibung der Anbaufläche, Lokalitäten und Einrichtungen.
-
-2 Vermittler (Makler, Broker, Agenten) von Betäubungsmitteln haben ihr Gesuch
-
-um Bewilligung mit den Angaben nach Absatz 1 Buchstaben a–e, g und h beim Institut einzureichen.
-
-8
-
-4
-
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 
 Betäubungsmittelverordnung
 
-Art. 6
-
 812.121.1
+
+2 Vermittler (Makler, Broker, Agenten) von Betäubungsmitteln haben ihr Gesuch
+
+um Bewilligung mit den Angaben nach Absatz 1 Buchstaben a–e, g und h beim Institut einzureichen.
+Art. 6
 
 Herstellung
 
@@ -353,13 +355,13 @@ im Betrieb tätiger Inhaber oder Mitinhaber sein, oder mit der Firma in vertragl
 
 3 Als wissenschaftlicher Ausweis im Sinne dieses Artikels gelten das eidgenössische
 
-Arzt-, Tierarzt- und Apothekerdiplom sowie das Diplom als Chemiker einer schweizerischen Hochschule. Das Institut kann andere an schweizerischen oder ausländischen Hochschulen erworbene Diplome der genannten Berufe als genügend anerkennen, wenn die nötigen Fachkenntnisse mit einem geeigneten Mittel nachgewiesen werden.9
+Arzt-, Tierarzt- und Apothekerdiplom sowie das Diplom als Chemiker einer schweizerischen Hochschule. Das Institut kann andere an schweizerischen oder ausländischen Hochschulen erworbene Diplome der genannten Berufe als genügend anerkennen, wenn die nötigen Fachkenntnisse mit einem geeigneten Mittel nachgewiesen werden.11
 4 Die Bewilligung zum Anbau von Pflanzen oder Pilzen zur Gewinnung von Betäu-
 
 bungsmitteln kann nur Inhabern einer Bewilligung zur Herstellung und zur Verarbeitung von Betäubungsmitteln, wissenschaftlichen Instituten oder Personen, die von
 ihnen durch schriftlichen Vertrag mit dem Anbau beauftragt sind, erteilt werden. In
 diesem Vertrag müssen genaue Angaben über die Art der anzubauenden Pflanzen
-oder Pilze und die Grösse der Anbaufläche sowie die Verpflichtung des Auftraggebers enthalten sein, die ganze Ernte des Beauftragten zu übernehmen. Ein von beiden Parteien unterzeichnetes Vertragsexemplar ist dem Institut mit dem Bewilligungsgesuch einzureichen.10
+oder Pilze und die Grösse der Anbaufläche sowie die Verpflichtung des Auftraggebers enthalten sein, die ganze Ernte des Beauftragten zu übernehmen. Ein von beiden Parteien unterzeichnetes Vertragsexemplar ist dem Institut mit dem Bewilligungsgesuch einzureichen.12
 5 Die Bewilligung zur Herstellung und zur Verarbeitung von Betäubungsmitteln
 berechtigt auch zum Handel mit solchen, sofern die für den technischen Betrieb verantwortliche Person die Verantwortung auch für den Handel übernimmt. Ist dies
 nicht der Fall, so muss für den Handel zusätzlich eine verantwortliche Person nach
@@ -373,16 +375,10 @@ Handel
 
 erteilt, die im Hauptregister (Firmenbuch) des Handelsregisters eingetragen sind und
 vorwiegend Handel mit Arzneimitteln oder chemischen Stoffen betreiben.
-2 Die für den Handel verantwortliche Person muss einen der in Artikel 6 Absatz 3
 
-erwähnten Ausweise besitzen.11
-
-9
-10
 11
+12
 
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
@@ -391,9 +387,13 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 5
 
 812.121.1
-Art. 812
 
 Heilmittel
+
+2 Die für den Handel verantwortliche Person muss einen der in Artikel 6 Absatz 3
+
+erwähnten Ausweise besitzen.13
+Art. 814
 
 Vermittlung
 
@@ -405,7 +405,7 @@ Abgabe
 
 1 Die zum Handel mit Betäubungsmitteln berechtigten Firmen und Personen dürfen
 
-diese auf schriftliche Bestellung oder auf Bestellung in einer anderen vom Institut13
+diese auf schriftliche Bestellung oder auf Bestellung in einer anderen vom Institut15
 genehmigten Form abgeben:
 a.
 
@@ -417,8 +417,7 @@ an die Apotheker, die verantwortliche Leiter einer öffentlichen oder Spitalapot
 
 c.
 
-an die zur Berufsausübung zugelassenen Ärzte, Zahnärzte und Tierärzte,
-sofern deren Befugnis, Betäubungsmittel zu beziehen, nicht durch kantonale
+an die zur Berufsausübung zugelassenen Ärzte, Zahnärzte und Tierärzte, sofern deren Befugnis, Betäubungsmittel zu beziehen, nicht durch kantonale
 Bestimmungen eingeschränkt wird;
 
 d.
@@ -446,15 +445,14 @@ Versuche durchgeführt wird. Unter den gleichen Bedingungen können die in Artik
 4 Musterpackungen und für Versuche bestimmte Betäubungsmittel müssen auf den
 
 Meldeformularen (Art. 57) als solche bezeichnet sein.
-5 Vor der Abgabe von Betäubungsmitteln haben sich die zum Handel Berechtigten
-
-zu vergewissern, dass die Besteller für den Erwerb berechtigt sind.
-
-12
 13
+14
+15
 
 6
 
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 Ausdruck gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
@@ -463,6 +461,10 @@ Ausdruck gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 Betäubungsmittelverordnung
 
 812.121.1
+
+5 Vor der Abgabe von Betäubungsmitteln haben sich die zum Handel Berechtigten
+
+zu vergewissern, dass die Besteller für den Erwerb berechtigt sind.
 
 2. Abschnitt: Andere Institutionen und Organisationen
 Art. 10
@@ -480,7 +482,7 @@ Wissenschaftliche Institute haben das von der verantwortlichen Person (Art. 14
 Abs. 2 BetmG) unterzeichnete Gesuch um Erteilung der Bewilligung, nach Massgabe des Eigenbedarfs alkaloidhaltiger Pflanzen oder Pilze zur Gewinnung von
 Betäubungsmitteln anzubauen und Betäubungsmittel zu beziehen, zu lagern und zu
 verwenden, bei der zuständigen kantonalen Behörde einzureichen.
-Art. 1214
+Art. 1216
 
 Nationale oder internationale Organisationen
 
@@ -496,16 +498,15 @@ Firmen und Personen
 1 Das Institut stellt die Bewilligung, Pflanzen oder Pilze zur Gewinnung von Betäu-
 
 bungsmitteln anzubauen, Betäubungsmittel herzustellen, zu verarbeiten (Art. 6),
-damit zu handeln (Art. 7) oder sie zu vermitteln (Art. 8), auf den Namen der gesuchstellenden Firma oder Person aus.15
+damit zu handeln (Art. 7) oder sie zu vermitteln (Art. 8), auf den Namen der gesuchstellenden Firma oder Person aus.17
 2 Die
 
 Bewilligung bezeichnet die für den landwirtschaftlichen oder technischen
 Betrieb oder für den Handel mit Betäubungsmitteln verantwortliche Person. Falls die
-Bewilligung nicht für alle Betäubungsmittel gilt, sind die zugelassenen Betäubungsmittel oder Betäubungsmittelgruppen (Substanz- oder Markennamen) zu
-benennen.
+Bewilligung nicht für alle Betäubungsmittel gilt, sind die zugelassenen Betäubungsmittel oder Betäubungsmittelgruppen (Substanz- oder Markennamen) zu benennen.
 
-14
-15
+16
+17
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -556,7 +557,7 @@ Erteilung der EAN-L-Identifikationsnummer
 1 Falls für die gesuchstellenden Firmen, Personen, Krankenanstalten und wissen-
 
 schaftlichen Institute nach den Artikeln 13–15 keine EAN-L-Identifikationsnummer
-vorhanden ist, wird diese vom Institut erteilt.16
+vorhanden ist, wird diese vom Institut erteilt.18
 2 Falls für die gesuchstellenden nationalen oder internationalen Organisationen nach
 
 Artikel 16 keine EAN-L-Identifikationsnummer vorhanden ist, wird diese vom
@@ -570,10 +571,10 @@ Gültigkeit
 
 1 Eine Bewilligung ist höchstens fünf Jahre gültig.
 2 Sie kann für fünf Jahre erneuert werden, wenn die Voraussetzungen erfüllt sind.
-3 ...17
+3 …19
 
-16
-17
+18
+19
 
 8
 
@@ -614,12 +615,12 @@ Vorgehen bei Erlöschen, Aufhebung oder Entzug
 Erlöschen (Art. 18), Aufhebung oder Entzug (Art. 20) einer Bewilligung
 überwacht die zuständige Behörde die zur Gewinnung von Betäubungsmitteln mit
 Pflanzen oder Pilzen angebaute Fläche, die Aufnahme des Inventars der Betäubungsmittel, deren Weitergabe an Berechtigte oder deren Liquidierung. Die zuständige Behörde kann die Betäubungsmittel auch einziehen oder deren Vernichtung
-anordnen.18
+anordnen.20
 
 2 Vorbehalten bleibt die gerichtliche Verfügung über die Einziehung der Betäu-
 
 bungsmittel.
-Art. 2219
+Art. 2221
 
 Informationsaustausch zwischen Institut und Kantonen
 
@@ -636,8 +637,8 @@ rung der Liste nach Absatz 2.
 
 ständige Liste aller Apotheker, Ärzte, Tierärzte, Zahnärzte, Krankenanstalten und
 wissenschaftlichen Institute, die zu Bezug, Lagerung, Verschreibung, Verwendung
-18
-19
+20
+21
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -655,7 +656,7 @@ oder Abgabe von Betäubungsmitteln berechtigt sind. Zur Selbstdispensation befug
 5 Die zuständige kantonale Behörde meldet dem Institut unverzüglich jede Änderung
 
 der Liste nach Absatz 4.
-Art. 22a20
+Art. 22a22
 
 Informationsaustausch zwischen Bundesamt für Gesundheit
 und Institut
@@ -667,8 +668,7 @@ trollaufgaben (Art. 8 Abs. 5 und 6 BetmG) zusammen. Dazu muss ein kontinuierlich
 
 ständige Liste aller Firmen und Personen, die nach Artikel 8 Absatz 5 BetmG zum
 Anbau von Pflanzen und Pilzen zur Gewinnung von Betäubungsmitteln oder zu
-Herstellung, Verarbeitung, Handel oder Verwendung von Betäubungsmitteln
-berechtigt sind.
+Herstellung, Verarbeitung, Handel oder Verwendung von Betäubungsmitteln berechtigt sind.
 3 Das Bundesamt für Gesundheit meldet dem Institut unverzüglich jede Änderung
 
 der Liste nach Absatz 2.
@@ -700,7 +700,7 @@ titative Zusammensetzung und das Indikationsgebiet anzugeben.
 
 Packungsgrösse über keine EAN-A-Identifikationsnummer verfügt (Art. 3 Bst. a),
 wird diese vom Institut erteilt und veröffentlicht.
-20
+22
 
 10
 
@@ -764,7 +764,7 @@ von Betäubungsmitteln durch geeignete Massnahmen verhindert wird.
 Heilmittel
 
 2. Abschnitt: Einfuhr
-Art. 2821
+Art. 2823
 
 Gültigkeit der Einfuhrbewilligung
 
@@ -774,7 +774,7 @@ tragbar.
 2 Die generelle Einfuhrbewilligung ist bis Ende des laufenden Kalenderjahres gültig
 und nicht übertragbar. Der Bewilligungsinhaber verpflichtet sich, am Ende des Jahres die eingeführte Menge dem Institut zu melden.
 
-Art. 2922
+Art. 2924
 
 Zustellung der Einfuhrbewilligung
 
@@ -784,28 +784,33 @@ Zollstelle und den zuständigen Behörden des Ausfuhrlandes belegen kann. Das
 Institut informiert die zuständige Behörde des Ausfuhrlandes mit einem Exemplar
 der Bewilligung. Das Institut erstellt Richtlinien, in denen die Einfuhrbestimmungen
 festgelegt sind.
-Art. 3023
+Art. 3025
 
-Zollveranlagung24
+Zollveranlagung26
 
-1 Die Zollstelle teilt die Einfuhr dem Institut mit.25
-2 Bei
+1 Die Zollstelle teilt die Einfuhr dem Institut mit.27
+2 Bei der Einfuhr auf Grund einer einmaligen Einfuhrbewilligung bestätigt die Zoll-
 
-der Einfuhr auf Grund einer einmaligen Einfuhrbewilligung bestätigt die
-Zollstelle die Einfuhr auf dem Exemplar, welches die Sendung begleitet, und leitet
-dieses mit der Sendung an den Empfänger weiter.26
-
+stelle die Einfuhr auf dem Exemplar, welches die Sendung begleitet, und leitet dieses mit der Sendung an den Empfänger weiter.28
 3 Nach der Einfuhr auf Grund einer einmaligen Einfuhrbewilligung teilt der Emp-
 
 fänger dem Institut schriftlich innert einer Frist von höchstens 30 Tagen den Eingang
 der Ware unter Angabe der erhaltenen Menge und der entsprechenden Einfuhrbewilligungsnummer des Instituts mit.
+Art. 31
 
-21
-22
+Entnahme von Mustern
+
+1 Aus jeder eingeführten Sendung Rohopium entnimmt der Empfänger im Beisein
+
+einer vom Institut bestimmten Amtsperson je zwei Durchschnittsmuster. Das eine
+dient der Bestimmung des Gehaltes an Morphin durch ein vom Institut anerkanntes
+
 23
 24
 25
 26
+27
+28
 
 12
 
@@ -824,16 +829,8 @@ Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 
 Betäubungsmittelverordnung
 
-Art. 31
-
 812.121.1
 
-Entnahme von Mustern
-
-1 Aus jeder eingeführten Sendung Rohopium entnimmt der Empfänger im Beisein
-
-einer vom Institut bestimmten Amtsperson je zwei Durchschnittsmuster. Das eine
-dient der Bestimmung des Gehaltes an Morphin durch ein vom Institut anerkanntes
 Laboratorium, das andere ist dem Institut zuzustellen. Das Ergebnis der Analyse ist
 dem Institut mitzuteilen.
 2 Die Entnahme von Mustern kann analog auf Sendungen von Kokablättern, Roh-
@@ -856,13 +853,13 @@ von den Bestimmungen in Absatz 1 ausnehmen.
 3 Die einmalige Ausfuhrbewilligung ist längstens drei Monate gültig und nicht über-
 
 tragbar. Die Gültigkeitsdauer der Ausfuhrbewilligung darf die Gültigkeitsdauer der
-Einfuhrbewilligung des Bestimmungslandes nicht überschreiten.27
+Einfuhrbewilligung des Bestimmungslandes nicht überschreiten.29
 4 Die generelle Ausfuhrbewilligung ist bis Ende des laufenden Kalenderjahres gültig
 
 und nicht übertragbar. Die Gültigkeitsdauer der Ausfuhrbewilligung darf die Gültigkeitsdauer der Einfuhrbewilligung des Bestimmungslandes nicht überschreiten. Der
 Bewilligungsinhaber verpflichtet sich, am Ende des Jahres die ausgeführte Menge
-dem Institut zu melden.28
-Art. 3329
+dem Institut zu melden.30
+Art. 3331
 
 Zustellung der Ausfuhrbewilligung
 
@@ -870,10 +867,16 @@ Das Institut übermittelt dem Gesuchsteller so viele Exemplare der einmaligen od
 generellen Ausfuhrbewilligung wie nötig, so dass dieser sein Ausfuhrrecht bei der
 Zollstelle belegen kann. Das Institut informiert die zuständige Behörde des Einfuhrlandes mit einem Exemplar der Bewilligung. Das Institut erstellt Richtlinien, in
 denen die Ausfuhrbestimmungen festgelegt sind.
+Art. 3432
 
-27
-28
+Zollveranlagung
+
+Die Zollstelle teilt die Ausfuhr dem Institut mit.
+
 29
+30
+31
+32
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -881,20 +884,17 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
 
 13
 
 812.121.1
-Art. 3430
 
 Heilmittel
 
-Zollveranlagung
-
-Die Zollstelle teilt die Ausfuhr dem Institut mit.
-
 4. Abschnitt: Allgemeine Bestimmungen
-Art. 3531
+Art. 3533
 
 Nicht benützte Bewilligungen
 
@@ -907,13 +907,13 @@ Ein- und Ausfuhr ohne Bewilligung
 1 Betäubungsmittelsendungen, für die keine Ein- oder Ausfuhrbewilligung vorliegt,
 
 behalten die Zollstellen zurück und melden sie dem Institut, das die Warenführer
-über das Zurückbehalten informiert.32
+über das Zurückbehalten informiert.34
 2 Kann
 
 eine übernommene Sendung nicht freigegeben werden, entscheidet das
 Institut über ihre Beschlagnahmung sowie über ihre Verwertung oder Entsorgung
 (Art. 71) und informiert die zuständige kantonale Behörde.
-Art. 36a33
+Art. 36a35
 
 Elektronischer Dokumentenverkehr
 
@@ -935,17 +935,20 @@ Durchfuhr
 1 Die Durchfuhr von Betäubungsmitteln ist zulässig, wenn der Verfügungsberech-
 
 tigte einen nach den Vorschriften des Ursprungslandes rechtmässigen Versand nach
-dem neuen Bestimmungsland nachweisen kann.34
-30
-31
-32
+dem neuen Bestimmungsland nachweisen kann.36
+2 Der Nachweis über den rechtmässigen Versand nach dem neuen Bestimmungsland
+
+ist beim Eintritt der Ware in das schweizerische Zollgebiet zu erbringen. In begründeten Fällen kann eine Nachfrist gewährt werden.
+3 Kann der Nachweis nicht erbracht werden, wird die Ware nach Artikel 36 angehal-
+
+ten.
 33
 34
+35
+36
 
 14
 
-Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
@@ -957,45 +960,97 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 
 Betäubungsmittelverordnung
 
+Art. 3937
+
 812.121.1
-
-2 Der Nachweis über den rechtmässigen Versand nach dem neuen Bestimmungsland
-
-ist beim Eintritt der Ware in das schweizerische Zollgebiet zu erbringen. In begründeten Fällen kann eine Nachfrist gewährt werden.
-3 Kann der Nachweis nicht erbracht werden, wird die Ware nach Artikel 36 angehal-
-
-ten.
-Art. 3935
 
 Ort der Ein-, Aus- und Durchfuhr
 
 Die Ein-, Aus- und Durchfuhr von Betäubungsmitteln hat über bestimmte, von der
 Zollverwaltung bezeichnete Zollstellen zu erfolgen.
-Art. 40
+Art. 4038
 
-Kranke Reisende
+Einfuhr durch kranke Reisende
 
-1 Kranke
+1 Kranke Reisende dürfen Betäubungsmittel, die sie für ihre Behandlung während
 
-Reisende dürfen die für eine Höchstdauer von einem Monat zu ihrer
-Behandlung benötigten Betäubungsmittel ohne Einfuhrbewilligung in die Schweiz
-einführen. Dauert ihr Aufenthalt in der Schweiz länger als einen Monat, haben sie
-sich an einen zur Berufsausübung zugelassenen Arzt zu wenden, um ein Rezept für
-die zur Behandlung notwendigen Betäubungsmittel zu erhalten.
+höchstens eines Monats benötigen, ohne Einfuhrbewilligung in die Schweiz einführen. Dauert ihr Aufenthalt länger als einen Monat, so haben sie sich an einen in der
+Schweiz zur Berufsausübung zugelassenen Arzt zu wenden und sich von ihm die für
+die Behandlung notwendigen Betäubungsmittel verschreiben zu lassen.
+2 Die Einfuhrerleichterung nach Absatz 1 gilt nicht für Betäubungsmittel nach Artikel 8 Absatz 1 BetmG.
 
-2 Sie dürfen die während einer Höchstdauer von einem Monat zu ihrer Behandlung
+Art. 40a39
 
-benötigten Betäubungsmittel ohne Ausfuhrbewilligung ausführen, wenn dies das
-Bestimmungsland erlaubt. Das Institut kann unverbindlich Auskünfte über entsprechende Vorschriften in den Bestimmungsländern erteilen.
-3 Betäubungsmittel nach Artikel 8 Absatz 1 BetmG sind von den Erleichterungen
+Ausfuhr durch kranke Reisende
 
-nach den Absätzen 1 und 2 ausgenommen.
-Art. 40a36
+1 Kranke Reisende dürfen Betäubungsmittel, die sie für ihre Behandlung während
+
+höchstens eines Monats benötigen, ohne Ausfuhrbewilligung ausführen, wenn dies
+das Bestimmungsland erlaubt.
+2 Führt
+
+die Reise in einen Staat, der durch eines der Schengen-Assoziierungsabkommen gebunden ist, so haben kranke Reisende Anspruch auf eine Bescheinigung ihres behandelnden Arztes, welche die notwendigen Informationen zum
+Nachweis der Behandlung enthält. Die Schengen-Assoziierungsabkommen sind in
+Anhang 1 aufgeführt.40
+
+3 Die Bescheinigung ist vom Apotheker, der die Betäubungsmittel gestützt auf das
+
+ärztliche Rezept abgibt, zu beglaubigen. Der Apotheker stellt der zuständigen Behörde des Kantons, in dem die ärztliche Behandlung stattgefunden hat, umgehend
+eine Kopie der beglaubigten Bescheinigung zu.
+4 Ist der behandelnde Arzt nach kantonalem Recht zur Selbstdispensation befugt und
+
+gibt er die verschriebenen Betäubungsmittel selber ab, füllt er die Bescheinigung
+vollständig aus und übermittelt davon der zuständigen kantonalen Behörde umgehend eine Kopie.
+5 Die Bescheinigung gilt höchstens 30 Tage. Für jedes verschriebene Betäubungs-
+
+mittel ist eine gesonderte Bescheinigung erforderlich. Keine Bescheinigung ist
+erforderlich für Betäubungsmittel, die in kleinen Mengen ohne ärztliche Verschreibung erhältlich und von der Kontrolle teilweise ausgenommen sind (Art. 3 Bst. c).
+
+37
+38
+39
+40
+
+Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 31. Jan. 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5577).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2001 (AS 2001 3133). Fassung gemäss Ziff. I
+der V vom 31. Jan. 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5577).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 12. Dez. 2008
+(AS 2008 5583).
+
+15
+
+812.121.1
+
+Heilmittel
+
+6 Das Institut stellt das offizielle Formular nach dem Muster im Anhang in elektronischer Form zur Verfügung.
+7 Die Absätze 1–6 gelten nicht für Betäubungsmittel nach Artikel 8 Absatz 1 BetmG.
+
+Art. 40b41
+
+Auskunftserteilung
+
+1 Das Institut amtiert als internationale Auskunftsstelle zur Klärung von Fragen im
+
+Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln im Reiseverkehr.
+Es kann unverbindlich Auskünfte über entsprechende Vorschriften in den Bestimmungsländern erteilen.
+2 Es kann im Einzelfall soweit erforderlich Anfragen ausländischer Behörden im
+
+Zusammenhang mit Bescheinigungen nach Artikel 40a Absatz 2 an die zuständige
+kantonale Behörde zur weiteren Abklärung weiterleiten. Diese erteilt die erforderlichen Auskünfte diesfalls direkt an die anfragende ausländische Stelle.
+3 Die zuständige kantonale Stelle informiert am Anfang des Jahres das Institut über
+
+die Anzahl der während dem vergangenen Jahr ausgestellten Bescheinigungen.
+Art. 40c42
 
 Notfallausrüstung
 
 Für Notfälle dürfen Ärzte und Tierärzte ohne Bewilligung eine kleine Menge an
-Betäubungsmitteln zu medizinischen Zwecken einführen, oder, wenn die zuständigen Behörden der betroffenen Länder dies erlauben, ausführen.
+Betäubungsmitteln zu medizinischen Zwecken einführen oder, wenn die zuständigen
+Behörden der betroffenen Länder dies erlauben, ausführen.
 
 5. Kapitel:
 Bezug und Verwendung von Betäubungsmitteln durch
@@ -1006,28 +1061,28 @@ Art. 41
 
 Erwerb von Betäubungsmitteln
 
-1 Die
+1 Die zur Berufsausübung zugelassenen Ärzte, Zahnärzte und Tierärzte (Art. 9 BetmG)
 
-zur Berufsausübung zugelassenen Ärzte, Zahnärzte und Tierärzte (Art. 9
-BetmG) können in der Schweiz aus einer öffentlichen Apotheke oder von zum Han-
+können in der Schweiz aus einer öffentlichen Apotheke oder von zum Handel mit
+Betäubungsmitteln berechtigten Firmen und Personen die von ihnen benötigten
+Betäubungsmittel gegen schriftliche, von ihnen selbst unterzeichnete Bestellung
+oder in einer anderen vom Institut genehmigten Form beziehen, soweit diese Befugnis nicht durch kantonale Bestimmungen eingeschränkt wird. Die erste Bestellung
+bei einem Lieferanten muss mit der EAN-L-Identifikationsnummer und dem Stempel des Arztes, Zahnarztes oder Tierarztes versehen sein.
 
-35
-36
+41
+42
 
-Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
+16
 
-15
+Eingefügt durch Ziff. I der V vom 31. Jan. 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5577).
+Eingefügt durch Ziff. I der V vom 31. Jan. 2007, in Kraft seit 12. Dez. 2008
+(AS 2008 5577).
+
+Betäubungsmittelverordnung
 
 812.121.1
 
-Heilmittel
-
-del mit Betäubungsmitteln berechtigten Firmen und Personen die von ihnen benötigten Betäubungsmittel gegen schriftliche, von ihnen selbst unterzeichnete Bestellung oder in einer anderen vom Institut genehmigten Form beziehen, soweit diese
-Befugnis nicht durch kantonale Bestimmungen eingeschränkt wird. Die erste Bestellung bei einem Lieferanten muss mit der EAN-L-Identifikationsnummer und dem
-Stempel des Arztes, Zahnarztes oder Tierarztes versehen sein.
 2 Nachdem ein Präparat eines Betäubungsmittels auf den Markt gebracht wurde,
 
 dürfen Ärzte, Zahnärzte und Tierärzte während zwei Jahren einmal jährlich die
@@ -1057,7 +1112,7 @@ Bezeichnung des Betäubungsmittels, seine Dosierung und Arzneiform;
 
 e.
 
-Menge. 37
+Menge. 43
 
 4 Der Vorrat nach Absatz 3 darf nur auf schriftliche und unterzeichnete Verschrei-
 
@@ -1066,39 +1121,29 @@ Art. 42
 
 Beschränkungen
 
-1 Ärzte
+1 Ärzte und Tierärzte, die den Beruf nicht selbständig ausüben (Art. 9 Abs. 3 BetmG),
 
-und Tierärzte, die den Beruf nicht selbständig ausüben (Art. 9 Abs. 3
-BetmG), können Betäubungsmittel nur im Rahmen der Befugnisse ihrer Anstellung
-und unter Aufsicht eines zur Berufsausübung zugelassenen Berufskollegen (Art. 9
-Abs. 1 und 2a BetmG) beziehen, verwenden und verordnen.
-
+können Betäubungsmittel nur im Rahmen der Befugnisse ihrer Anstellung und unter
+Aufsicht eines zur Berufsausübung zugelassenen Berufskollegen (Art. 9 Abs. 1 und
+2a BetmG) beziehen, verwenden und verordnen.
 2 Zahnärzte, die den Beruf nicht selbständig ausüben (Art. 9 Abs. 3 BetmG), können
 
 Betäubungsmittel nur im Rahmen der Befugnisse ihrer Anstellung und unter Aufsicht eines zur Berufsausübung zugelassenen Berufskollegen (Art. 9 Abs. 1 und
 2a BetmG) beziehen und verwenden.
-
-37
-
-16
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-
-Betäubungsmittelverordnung
-
 Art. 43
-
-812.121.1
 
 Verschreibung
 
 1 Ärzte und Tierärzte dürfen Betäubungsmittel nur für Patienten beziehungsweise
 
-Tiere verschreiben, die sie selber untersucht haben. 38
+Tiere verschreiben, die sie selber untersucht haben.44
 2 An ambulant behandelte Patienten dürfen Betäubungsmittel nur auf amtlichem
 
 Rezeptformular verschrieben werden. Das Betäubungsmittelrezept muss enthalten:
+
+43
+44
+
 a.
 
 Name, Adresse, eigenhändige Unterschrift und Stempel des verschreibenden
@@ -1107,6 +1152,17 @@ Arztes;
 b.
 
 Name, Vorname, Geburtsdatum und Adresse des Patienten;
+
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+
+17
+
+812.121.1
+
+Heilmittel
 
 c.
 
@@ -1126,7 +1182,7 @@ Gebrauchsanweisung.
 
 3 Die Verschreibung von Betäubungsmitteln ist vom verordnenden Arzt oder Tier-
 
-arzt eigenhändig zu visieren und der entsprechende Beleg ist in der Krankengeschichte des Patienten oder des Tieres aufzubewahren.39
+arzt eigenhändig zu visieren und der entsprechende Beleg ist in der Krankengeschichte des Patienten oder des Tieres aufzubewahren.45
 4 Von Tierärzten ausgestellte amtliche Rezepte für Betäubungsmittel müssen enthal-
 
 ten:
@@ -1169,33 +1225,36 @@ genaue Dauer der laufenden Behandlung auf dem Rezept anzugeben.
 
 tungs- und Hilfsdiensten, die keiner Krankenanstalt angeschlossen sind, und in Tierkliniken kann qualifiziertem Personal die Kompetenz übertragen, in Notfällen in
 eigener Verantwortung Betäubungsmittel anzuwenden. Dieses informiert darüber so
-bald als möglich den verantwortlichen Arzt oder Tierarzt. Die entsprechenden
-38
-39
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-
-17
-
-812.121.1
-
-Heilmittel
-
-Modalitäten müssen von der verantwortlichen Person schriftlich festgelegt werden.
-Das betroffene Personal ist darüber in geeigneter Weise in Kenntnis zu setzen.40
+bald als möglich den verantwortlichen Arzt oder Tierarzt. Die entsprechenden Modalitäten müssen von der verantwortlichen Person schriftlich festgelegt werden. Das
+betroffene Personal ist darüber in geeigneter Weise in Kenntnis zu setzen.46
 7 Das Institut stellt den Kantonen die Rezeptformulare zum offiziellen Preis zur
 
-Weitergabe an die verschreibungsbefugten Ärzte und Tierärzte zu.41
+Weitergabe an die verschreibungsbefugten Ärzte und Tierärzte zu.47
+
+45
+46
+47
+
+18
+
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+
+Betäubungsmittelverordnung
+
 Art. 44
+
+812.121.1
 
 Vereinfachte Verschreibung
 
 1 Betäubungsmittel im Sinne der Verzeichnisse nach Artikel 3 Buchstaben b und c
 
-sind auf einfachen Rezeptformularen zu verschreiben.42
+sind auf einfachen Rezeptformularen zu verschreiben.48
 2 Die verschriebene Menge darf nicht über den Bedarf für die Behandlung während
 
 eines Monats hinausgehen. Wenn es die Umstände rechtfertigen und unter Einhaltung der Bestimmungen von Artikel 11 BetmG kann die Dauer für die Behandlung
@@ -1214,12 +1273,6 @@ schriftliche Bestellung oder in einer anderen vom Institut genehmigten Form zu
 beziehen.
 
 2 Die Offizinapotheker können Betäubungsmittel abgeben:
-
-40
-41
-42
-
-18
 
 a.
 
@@ -1243,32 +1296,30 @@ auf Rezept eines zur Grenzpraxis berechtigten ausländischen Arztes oder
 Tierarztes, sofern die Apotheke im betreffenden Grenzgebiet liegt (Art. 10
 Abs. 2 BetmG).
 
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-
-Betäubungsmittelverordnung
-
-812.121.1
-
 3 Soweit der Arzt nichts anderes vermerkt, ist die Wiederholung des Bezugs auf ein
 
 Rezept für Betäubungsmittel nicht gestattet. Unter den nachfolgenden Bedingungen
 ausgenommen ist:
 a.
 
+48
+
 der wiederholte Bezug eines Betäubungsmittels nach Artikel 3 Buchstabe b
 höchstens innerhalb eines Monats seit dem Ausstellungsdatum des Rezepts.
 Der Patient hat das Rezept, sofern es nicht bereits im Besitz des Apothekers
 ist, vorzulegen. Die abgegebene Menge darf den Bedarf für die Behandlung
-während eines Monats nicht überschreiten. Die Abgabe muss mit dem
-Datum der Wiederholung und der abgegebenen Menge unauslöschlich auf
-dem Rezept vermerkt werden;
+während eines Monats nicht überschreiten. Die Abgabe muss mit dem Datum der Wiederholung und der abgegebenen Menge unauslöschlich auf dem
+Rezept vermerkt werden;
 
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+
+19
+
+812.121.1
 b.
+
+Heilmittel
 
 der wiederholte Bezug eines Betäubungsmittels nach Artikel 3 Buchstabe c,
 sofern die abgegebene Menge den Bedarf für die Behandlung während eines
@@ -1283,7 +1334,7 @@ Beschränkung der Dauer hinausgehen, wenn die pharmazeutische Form einen Missbra
 brauchs, so trifft der Apotheker gegebenenfalls zusammen mit dem verschreibenden
 Arzt oder Tierarzt oder mit der zuständigen kantonalen Behörde die notwendigen
 Abklärungen. In einem solchen Fall dürfen die Betäubungsmittel nur ausgeliefert
-werden, wenn die Abklärung den Verdacht als unbegründet erscheinen lässt.43
+werden, wenn die Abklärung den Verdacht als unbegründet erscheinen lässt.49
 Art. 46
 
 Gültigkeit medizinischer Rezepte
@@ -1308,24 +1359,24 @@ darf der Apotheker ausnahmsweise die kleinste im Handel erhältliche Packung ein
 Betäubungsmittels ohne Rezept abgeben. Die Abgabe von Betäubungsmitteln mit
 amphetaminähnlicher Wirkung, die das zentrale Nervensystem reizen, gilt nicht als
 Notfall und ist nicht gestattet.
-43
-
-Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-
-19
-
-812.121.1
-
-Heilmittel
-
 2 Bei Abgabe eines Betäubungsmittels ohne Verschreibung hat der Apotheker ein
 
 Protokoll über den Namen und die Adresse des Empfängers sowie den Grund der
 Abgabe aufzunehmen. Das Protokoll ist innert fünf Tagen der zuständigen kantonalen Behörde zuzustellen. Der behandelnde Arzt ist gleichzeitig zu informieren.
 3 Die Abgabe an betäubungsmittelabhängige Personen ist verboten.
 
+49
+
+20
+
+Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+
+Betäubungsmittelverordnung
+
 Art. 49
+
+812.121.1
 
 Andere Lieferungen von Apothekern
 
@@ -1367,12 +1418,6 @@ Betäubungsmittel von einer Fabrikations- oder Handelsfirma oder einer Apotheke
 auf schriftliche und unterzeichnete Bestellung der verantwortlichen Person oder in
 einer anderen vom Institut genehmigten Form beziehen.
 
-20
-
-Betäubungsmittelverordnung
-
-812.121.1
-
 6. Kapitel: Aufbewahrung und Bezeichnung der Betäubungsmittel
 Art. 53
 
@@ -1383,17 +1428,24 @@ Lagerung
 schluss in Räumen gelagert werden, die für diesen Zweck amtlich zugelassen wurden. Für geringe Mengen von Betäubungsmitteln können die Kantone eine erleichterte Regelung vorsehen. Wenn bedeutende Mengen gelagert werden oder im Falle
 wiederholten Diebstahls, können die Kantone zusätzliche Sicherungsmassnahmen
 vorschreiben.
+
+21
+
+812.121.1
+
+Heilmittel
+
 2 Betäubungsmittel, die in den Verzeichnissen nach Artikel 3 Buchstaben b und c
 
 aufgeführt sind, fallen nicht unter die Bestimmungen von Absatz 1. Sie sind so zu
 lagern, dass Unbefugte keinen Zugang haben.
 Art. 54
 
-Zolllager und Zollfreilager44
+Zolllager und Zollfreilager50
 
 1 Für die Einlagerung von Betäubungsmitteln in einem offenen Zolllager oder in
 
-einem Zollfreilager braucht es eine Bewilligung des Instituts.45
+einem Zollfreilager braucht es eine Bewilligung des Instituts.51
 2 Für die Ausfuhr eingelagerter Betäubungsmittel braucht es eine Bewilligung des
 
 Instituts.
@@ -1425,25 +1477,28 @@ Werbung und Information
 an das Publikum gerichtete Anpreisung von Betäubungsmitteln (Medien,
 Schaufensterauslagen, Verkaufsstellen) ist verboten.
 
-44
-45
-
-Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-
-21
-
-812.121.1
-
-Heilmittel
-
 2 Die an Medizinalpersonen gerichtete Arzneimittelinformation und Werbung für
 
 Betäubungsmittel darf keine unwahren oder irreführenden Angaben enthalten. Das
 angepriesene Präparat ist ausdrücklich und gut sichtbar als ein der Kontrolle nach
-BetmG unterliegendes Heilmittel zu bezeichnen.46
+BetmG unterliegendes Heilmittel zu bezeichnen.52
+
+50
+51
+52
+
+22
+
+Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (SR 631.01).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+
+Betäubungsmittelverordnung
+
+812.121.1
 
 7. Kapitel: Kontrolle
 1. Abschnitt: Allgemeines
@@ -1456,7 +1511,7 @@ Meldungen
 genannten Firmen und Personen sowie Lieferungen von Apothekern an Krankenanstalten, Ärzte, Zahnärzte und Tierärzte sind dem Institut mit amtlichem Meldeformular zu melden. Diese Bestimmung gilt auch für Musterpackungen von Betäubungsmitteln sowie für Rücksendungen dieser Produkte an ihren Lieferanten oder an
 die zuständige kantonale Behörde. Diese kann für Rücksendungen von Betäubungsmitteln, die zu vernichten sind, andere als die amtlichen Meldeformulare
 annehmen.
-2 Die Meldung hat innert dreissig Tagen nach Lieferung zu erfolgen.47
+2 Die Meldung hat innert dreissig Tagen nach Lieferung zu erfolgen.53
 3 Die Meldung muss enthalten:
 
 a.
@@ -1480,7 +1535,7 @@ Bezeichnung der gelieferten Ware und deren EAN-A-Identifikationsnummer
 
 e.
 
-die genaue Menge in Gewicht oder Einheiten.48
+die genaue Menge in Gewicht oder Einheiten.54
 
 4 Für jede Arzneiform, Dosierung und Packungsgrösse von Betäubungsmitteln ist
 
@@ -1488,49 +1543,45 @@ eine gesonderte Meldung zu erstellen.
 5 Das Institut kann nach Anhören der Kantone und der interessierten Kreise anstelle
 
 des amtlichen Meldeformulars andere Formen der Meldung von Lieferungen zulassen, wenn sie die geforderten Angaben enthalten und eine gleiche Kontrolle gewährleisten.
-
-46
-47
-48
-
-22
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3133).
-
-Betäubungsmittelverordnung
-
 Art. 58
-
-812.121.1
 
 Lieferscheine
 
 Der Lieferant von Betäubungsmitteln hat die Ware mit einem Lieferschein zu versenden.
+
+53
+54
+
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3133).
+
+23
+
+812.121.1
 Art. 59
 
-Buchführung und Berichterstattung49
+Heilmittel
+
+Buchführung und Berichterstattung55
 
 1 Für
 
 jedes Betäubungsmittel beziehungsweise für jedes betäubungsmittelhaltige
-Präparat sind unter Berücksichtigung der unterschiedlichen Dosierung oder pharmazeutischen Form folgende Angaben nach Artikel 17 BetmG zur Buchführung vorgeschrieben:50
+Präparat sind unter Berücksichtigung der unterschiedlichen Dosierung oder pharmazeutischen Form folgende Angaben nach Artikel 17 BetmG zur Buchführung vorgeschrieben:56
 
-49
-50
+55
+56
+
+24
 
 a.
 
-Anbau von alkaloidhaltigen Pflanzen oder Pilzen zur Gewinnung von
-Betäubungsmitteln:
+Anbau von alkaloidhaltigen Pflanzen oder Pilzen zur Gewinnung von Betäubungsmitteln:
 1. Art der angebauten alkaloidhaltigen Pflanzen oder Pilze,
 2. Umfang der Anbaufläche,
-3. Art und Menge der gewonnenen Betäubungsmittel nach Artikel 1
-Absatz 2 Buchstabe a BetmG;
+3. Art und Menge der gewonnenen Betäubungsmittel nach Artikel 1 Absatz 2 Buchstabe a BetmG;
 
 b.
 
@@ -1559,18 +1610,20 @@ Verarbeitung:
 3. Kauf im Inland,
 4. Ausfuhr,
 5. Verkauf im Inland,
+
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 
-23
-
-812.121.1
-
-Heilmittel
+Betäubungsmittelverordnung
 
 6.
+
+7.
+8.
+
+812.121.1
 
 Fabrikation von:
 – kontrollpflichtigen Stoffen (Bezeichnung, Angabe der Base oder
@@ -1582,8 +1635,6 @@ Salzes),
 Versuche, Verluste, Entsorgung,
 Lager am Jahresende;
 
-7.
-8.
 d.
 
 Handel (mit Vermittlung):
@@ -1612,7 +1663,7 @@ Absatz 1 zu erteilen.
 
 überein, ist in der Buchführung ausschliesslich das auf dem Lieferschein aufgeführte
 Datum zu übernehmen.
-Art. 6051
+Art. 6057
 
 Abschluss der Kontrolle
 
@@ -1621,21 +1672,21 @@ Abschluss der Kontrolle
 zen zur Gewinnung von Betäubungsmitteln besitzen, haben die Anbaukontrolle auf
 Ende Jahr abzuschliessen und deren Ergebnis dem Institut in vorgeschriebener Form
 bekanntzugeben.
+2 Firmen und Personen, welche die Bewilligung zur Herstellung und Verarbeitung
 
-51
+von Betäubungsmitteln besitzen, haben die Fabrikationskontrolle auf Ende Jahr
 
-24
+57
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 
-Betäubungsmittelverordnung
+25
 
 812.121.1
 
-2 Firmen und Personen, welche die Bewilligung zur Herstellung und Verarbeitung
+Heilmittel
 
-von Betäubungsmitteln besitzen, haben die Fabrikationskontrolle auf Ende Jahr
 abzuschliessen und deren Ergebnis dem Institut in vorgeschriebener Form bekanntzugeben.
 3 Firmen und Personen, welche die Bewilligung zum Handel oder zur Vermittlung
 
@@ -1671,7 +1722,9 @@ jedes Betäubungsmittel beziehungsweise für jedes betäubungsmittelhaltige
 Präparat sind unter Berücksichtigung der unterschiedlichen Dosierung oder pharmazeutischen Form zur Buchführung vorgeschrieben:
 a.
 
-52
+58
+
+26
 
 Lager am Jahresanfang;
 
@@ -1697,17 +1750,16 @@ Verluste, Entsorgung;
 
 g.
 
-Lager am Jahresende.52
+Lager am Jahresende.58
 
 Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 
-25
+Betäubungsmittelverordnung
 
-812.121.1
 Art. 62
 
-Heilmittel
+812.121.1
 
 Ärzte, Zahnärzte und Tierärzte
 
@@ -1717,10 +1769,10 @@ von Betäubungsmitteln ausweisen können.
 2 Ärzte und Tierärzte sind verpflichtet, die Verwendung der von ihnen als Vorrat für
 
 Notfälle in Krankenstationen und für Rettungs- und Hilfsdienste und in Tierkliniken
-bestellten Betäubungsmittel (Art. 41 Abs. 3) schriftlich zu belegen.53
+bestellten Betäubungsmittel (Art. 41 Abs. 3) schriftlich zu belegen.59
 3 Für Ärzte und Tierärzte, welche nach den kantonalen Bestimmungen zur Selbst-
 
-dispensation von Betäubungsmitteln befugt sind, gelten sinngemäss die Bestimmungen von Artikel 61.54
+dispensation von Betäubungsmitteln befugt sind, gelten sinngemäss die Bestimmungen von Artikel 61.60
 Art. 63
 
 Krankenanstalten
@@ -1771,7 +1823,7 @@ Verluste, Entsorgung;
 
 g.
 
-Lager am Jahresende.55
+Lager am Jahresende.61
 
 Art. 64
 
@@ -1782,11 +1834,9 @@ Wissenschaftliche Institute
 verantwortlichen Personen von wissenschaftlichen Instituten müssen sich
 jederzeit über Bezug und Verwendung von Betäubungsmitteln ausweisen können.
 
-53
-54
-55
-
-26
+59
+60
+61
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -1795,9 +1845,11 @@ Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 
-Betäubungsmittelverordnung
+27
 
 812.121.1
+
+Heilmittel
 
 2 Für
 
@@ -1829,7 +1881,7 @@ Verluste, Entsorgung;
 
 g.
 
-Lager am Jahresende.56
+Lager am Jahresende.62
 
 Art. 65
 
@@ -1847,7 +1899,7 @@ Hanfkulturen alle notwendigen Angaben über die Art des angebauten Hanfs sowie
 
 3. Abschnitt:
 Aufbewahrung der Dokumente, Kontrolle durch die Kantone
-Art. 6757
+Art. 6763
 
 Aufbewahrung der Dokumente und Datenträger
 
@@ -1857,7 +1909,7 @@ mitteln sind zehn Jahre lang aufzubewahren.
 2 Absatz 1 gilt nicht für die Verschreibung und den Detailhandel mit Betäubungsmit-
 
 teln gemäss Artikel 3 Buchstaben b und c.
-Art. 6858
+Art. 6864
 
 Kontrolle durch das Institut
 
@@ -1865,9 +1917,11 @@ Kontrolle durch das Institut
 
 kontrolle zuständigen Behörden. Es sorgt dafür, dass Informationen ausgetauscht
 werden und die zu erfüllenden Kontrollaufgaben wahrgenommen werden.
-56
-57
-58
+62
+63
+64
+
+28
 
 Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -1876,11 +1930,9 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 
-27
+Betäubungsmittelverordnung
 
 812.121.1
-
-Heilmittel
 
 2 Das Institut erlässt Richtlinien zur Gewährleistung einer einheitlichen Inspektions-
 
@@ -1904,9 +1956,9 @@ beiziehen.
 7 Das
 
 Institut ist jederzeit befugt, die unter Zollüberwachung stehenden Betäubungsmittel, insbesondere die in offenen Zolllagern, Lagern für Massengütern oder
-Zollfreilagern aufbewahrten Betäubungsmittel zu kontrollieren und bei Unstimmigkeiten Massnahmen zu verfügen. Es kann damit die zuständigen kantonalen Behörden beauftragen.59
+Zollfreilagern aufbewahrten Betäubungsmittel zu kontrollieren und bei Unstimmigkeiten Massnahmen zu verfügen. Es kann damit die zuständigen kantonalen Behörden beauftragen.65
 
-Art. 68a60
+Art. 68a66
 
 Kontrolle durch die kantonalen Behörden
 
@@ -1927,13 +1979,11 @@ eine Tätigkeit als verantwortliche Person im Sinne von Artikel 9 BetmG ausübt.
 5 Die
 
 Bestimmungen der Arzneimittel-Bewilligungsverordnung vom 17. Oktober
-200161 bleiben vorbehalten.
+200167 bleiben vorbehalten.
 
-59
-60
-61
-
-28
+65
+66
+67
 
 Fassung gemäss Anhang 4 Ziff. 38 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
@@ -1941,12 +1991,14 @@ Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 SR 812.212.1
 
-Betäubungsmittelverordnung
+29
 
 812.121.1
 
+Heilmittel
+
 8. Kapitel: Gebühren
-Art. 6962
+Art. 6968
 Das Institut legt die Gebühren für die Erteilung von Bewilligungen nach dieser Verordnung fest.
 
 9. Kapitel: Mitteilungen, Sanktionen und Schlussbestimmungen
@@ -1959,7 +2011,7 @@ werden.
 2 Es veröffentlicht die in Ausführung der durch die Schweiz ratifizierten internatio-
 
 nalen Abkommen verlangten Meldungen und Informationen.
-3 Es erteilt dem Bundesamt für Polizei63 die zur Erfüllung der Aufgaben als Zentral-
+3 Es erteilt dem Bundesamt für Polizei69 die zur Erfüllung der Aufgaben als Zentral-
 
 stelle für die Bekämpfung des illegalen Betäubungsmittelverkehrs nötigen Auskünfte.
 4 Das Bundesamt für Polizei informiert das Institut über Feststellungen und Beob-
@@ -1979,8 +2031,10 @@ Ansonsten sind sie fachgerecht zu entsorgen. Die Kosten gehen zu Lasten des Eige
 zurückerstattet werden.
 1bis Veränderte, verfallene oder nicht mehr verwendete Betäubungsmittel nach Artikel 8 Absatz 1 BetmG, die auf Grund einer Bewilligung nach Artikel 8 Absätze 5
 
-62
-63
+68
+69
+
+30
 
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -1988,22 +2042,20 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
-29
+Betäubungsmittelverordnung
 
 812.121.1
 
-Heilmittel
-
 oder 6 BetmG eingesetzt werden, dürfen vom Institut auf geeignete Weise entsorgt
-werden. Es kann damit die zuständigen kantonalen Behörden beauftragen.64
+werden. Es kann damit die zuständigen kantonalen Behörden beauftragen.70
 2 Die übrigen veränderten, verfallenen, nicht mehr verwendeten oder von der Polizei
 
 beschlagnahmten Betäubungsmittel werden von der zuständigen kantonalen Behörde
-auf geeignete Weise entsorgt.65
+auf geeignete Weise entsorgt.71
 3 Die Entsorgung hat unter Aufsicht von zwei vom Institut oder der zuständigen
 
 kantonalen Behörde bestimmten Personen stattzufinden. Über die Entsorgung wird
-Protokoll geführt.66
+Protokoll geführt.72
 Art. 72
 
 Widerhandlungen
@@ -2014,7 +2066,7 @@ des BetmG bestraft.
 2 Bei laufenden Untersuchungen gegen einen Gesuchsteller wegen Widerhandlungen
 
 gegen Bestimmungen dieser Verordnung kann das Institut oder die zuständige kantonale Behörde die weitere Erteilung von Bewilligungen bis zur abschliessenden
-Beurteilung sistieren.67
+Beurteilung sistieren.73
 Art. 73
 
 Verwertung und Entsorgung von Betäubungsmitteln aus
@@ -2023,20 +2075,26 @@ Widerhandlungen
 1 Bei
 
 der Strafverfolgung von Widerhandlungen eingezogene Betäubungsmittel
-(Art. 58 StGB68) können nach den Bestimmungen von Artikel 71 einer rechtmässigen Verwendung zugeführt oder entsorgt werden.
+(Art. 58 StGB74) können nach den Bestimmungen von Artikel 71 einer rechtmässigen Verwendung zugeführt oder entsorgt werden.
 2 Der Erlös aus allfälligem Verkauf von eingezogenen Betäubungsmitteln fällt an die
 
 für die Kontrolle zuständige Behörde, es sei denn, dass er auf Grund des Entscheides
-des Richters dem früheren Eigentümer zukommt.69
+des Richters dem früheren Eigentümer zukommt.75
 
-64
-65
-66
-67
-68
-69
+3. Abschnitt: Schlussbestimmungen
+Art. 74
 
-30
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 4. März 195276 über die Betäubungsmittel wird aufgehoben.
+
+70
+71
+72
+73
+74
+75
+76
 
 Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
@@ -2049,23 +2107,17 @@ Eingefügt durch Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 SR 311.0. Heute: Art. 69.
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
+[AS 1952 252, 1953 483, 1970 14, 1984 159, 1992 1168 1618 Anhang Ziff. 9]
 
-Betäubungsmittelverordnung
+31
 
 812.121.1
 
-3. Abschnitt: Schlussbestimmungen
-Art. 74
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 4. März 195270 über die Betäubungsmittel wird aufgehoben.
-Art. 7571
+Heilmittel
 
 Übergangsbestimmungen
-
-1 Gestützt auf Artikel 95 Absatz 5 des Heilmittelgesetzes vom 15. Dezember 200072
-
+Art. 7577
+1 Gestützt auf Artikel 95 Absatz 5 des Heilmittelgesetzes vom 15. Dezember 200078
 sind die vor dem 1. Januar 2002 erteilten Bewilligungen der Kantone weiterhin gültig.
 2 Für Änderungen der in Absatz 1 erteilten Bewilligungen ist ab 1. Januar 2002 das
 Institut zuständig.
@@ -2081,19 +2133,93 @@ Inkrafttreten
 
 Bestimmungen des 4. Kapitels am 1. Januar 1997 in Kraft.
 
-70
-71
-72
+77
+78
 
-[AS 1952 252, 1953 483, 1970 14, 1984 159, 1992 1168 1618 Anhang Ziff. 9]
+32
+
 Fassung gemäss Ziff. I der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3133).
 SR 812.21
 
-31
+Betäubungsmittelverordnung
+
+812.121.1
+Anhang 179
+(Art. 40a Abs. 2)
+
+Schengen-Assoziierungsabkommen
+Die Schengen-Assoziierungsabkommen umfassen:
+
+79
+80
+81
+82
+83
+84
+
+a.
+
+das Abkommen vom 26. Oktober 200480 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+und Entwicklung des Schengen-Besitzstands;
+
+b.
+
+das Abkommen vom 26. Oktober 200481 in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der
+Ausübung ihrer Durchführungsbefugnisse unterstützen;
+
+c.
+
+das Übereinkommen vom 17. Dezember 200482 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
+Norwegen gestellten Asylantrags;
+
+d.
+
+das Abkommen vom 28. April 200583 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
+Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Gemeinschaft basieren;
+
+e.
+
+das Protokoll vom 28. Februar 200884 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
+Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+Eingefügt durch Ziff. II Abs. 1 der V vom 26. Nov. 2008, in Kraft seit 12. Dez. 2008
+(AS 2008 5583).
+SR 0.360.268.1
+SR 0.360.268.10
+SR 0.360.598.1
+SR 0.360.314.1
+SR 0.360.514.1; noch nicht publiziert.
+
+33
 
 812.121.1
 
-32
+Heilmittel
+
+Anhang 285
+(Art. 40a Abs. 6)
+
+85
+
+34
+
+Ursprünglich Anhang 1. Eingefügt durch Ziff. II der V vom 31. Jan. 2007
+(AS 2008 5577). Fassung gemäss Ziff. II Abs. 2 der V vom 26. Nov. 2008, in Kraft seit
+12. Dez. 2008 (AS 2008 5583).
+
+Betäubungsmittelverordnung
+
+812.121.1
+
+Rückseite der Bescheinigung
+
+35
+
+812.121.1
+
+36
 
 Heilmittel
