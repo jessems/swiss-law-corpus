@@ -4,26 +4,25 @@ sr: "0.362.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/113"
 title: "Accord du 26 octobre 2004 entre la Confédération suisse, l'Union européenne et la Communauté européenne sur l'association de la Confédération suisse à la mise en uvre, à l'application et au développement de l'acquis de Schengen (avec annexes et acte final)"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/113/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-113-20080301-fr-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/113/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-113-20081212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-0.360.268.1
+0.362.31
 
 Accord
-entre la Confédération suisse, l’Union européenne et
-la Communauté européenne sur l’association
-de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen
+entre la Confédération suisse, l’Union européenne et la Communauté
+européenne sur l’association de la Confédération suisse à la mise en
+œuvre, à l’application et au développement de l’acquis de Schengen
 Conclu le 26 octobre 2004
 Approuvé par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification suisse déposé le 20 mars 2006
 Entré en vigueur le 1er mars 2008
 
-(Etat le 1er mars 2008)
+(Etat le 12 décembre 2008)
 
 La Confédération suisse
 et
@@ -50,7 +49,7 @@ considérant que, par l’accord conclu le 18 mai 1999 par le Conseil de l’Uni
 été associés à la mise en œuvre, à l’application et au développement de l’acquis de
 Schengen;
 
-RO 2008 481 5391; FF 2004 5593
+RO 2008 481; FF 2004 5593
 1
 Art. 1 al. 1 let. a de l’AF du 17 déc. 2004 (RO 2008 447)
 2
@@ -58,9 +57,9 @@ JO L 176 du 10.7.1999, p. 36.
 
 1
 
-0.360.268.1
+0.362.31
 
-Coopération entre les autorités de police
+Coopération avec l’UE
 
 considérant qu’il est souhaitable que la Confédération suisse soit associée sur un
 pied d’égalité avec l’Islande et la Norvège à la mise en œuvre, à l’application et au
@@ -106,9 +105,10 @@ eu égard à l’Accord concernant l’association de la Confédération suisse 
 RS 0.101
 JO L 131 du 1.6.2000, p. 43 et JO L 64 du 7.3.2002, p. 20.
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
+0.362.31
 
 l’établissement des critères et mécanismes de détermination de l’Etat responsable de
 l’examen d’une demande d’asile présentée dans l’un des Etats membres et portant
@@ -120,6 +120,7 @@ mécanismes de détermination de l’Etat responsable de l’examen d’une dema
 d’asile présentée dans l’un des Etats membres et portant sur la création du système
 «Eurodac»;
 sont convenues des dispositions qui suivent:
+
 Art. 1
 1. La Confédération suisse, ci-après dénommée «Suisse», est associée aux activités
 de la Communauté européenne et de l’Union européenne dans les domaines couverts
@@ -149,14 +150,13 @@ RS 0.142.392.68
 
 3
 
-0.360.268.1
+0.362.31
 
-Coopération entre les autorités de police
+Coopération avec l’UE
 
 Art. 3
 1. Il est institué un comité mixte, composé des représentants du gouvernement
-suisse, des membres du Conseil de l’Union européenne, ci-après dénommé
-«Conseil», et de la Commission des Communautés européennes, ci-après dénommée
+suisse, des membres du Conseil de l’Union européenne, ci-après dénommé «Conseil», et de la Commission des Communautés européennes, ci-après dénommée
 «Commission».
 2. Le comité mixte arrête son règlement intérieur par consensus.
 3. Le comité mixte se réunit à l’initiative de son président/sa présidente ou à la
@@ -171,7 +171,8 @@ au niveau des experts: par le représentant de l’Union européenne;
 –
 
 au niveau des hauts fonctionnaires et des ministres: à tour de rôle, pendant
-une période de six mois, par le représentant de l’Union européenne et le représentant du gouvernement suisse.
+une période de six mois, par le représentant de l’Union européenne et le
+représentant du gouvernement suisse.
 
 Art. 4
 1. Conformément au présent Accord, le comité mixte est saisi de toutes les questions visées à l’art. 2 et veille à ce que toute préoccupation exprimée par la Suisse
@@ -201,9 +202,10 @@ Accord.
 
 4
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
+0.362.31
 
 Art. 6
 Lors de l’élaboration de nouvelles dispositions législatives dans un domaine couvert
@@ -231,27 +233,29 @@ b)
 
 Si le contenu des actes ou des mesures susvisés ne peut lier la Suisse
 qu’après l’accomplissement de ses exigences constitutionnelles, la Suisse en
-informe le Conseil et la Commission lors de sa notification. La Suisse informe sans délai et par écrit le Conseil et la Commission de l’accomplissement de toutes les exigences constitutionnelles. Au cas où un référendum
-n’est pas demandé, la notification a lieu immédiatement à l’échéance du délai référendaire. Si un référendum est demandé, la Suisse dispose, pour faire
-la notification, d’un délai de deux ans au maximum à compter de la notification du Conseil. A partir de la date fixée pour l’entrée en vigueur de l’acte
-ou de la mesure en ce qui concerne la Suisse et jusqu’à ce qu’elle notifie
-l’accomplissement des exigences constitutionnelles, la Suisse applique provisoirement, là où c’est possible, le contenu de l’acte ou de la mesure en
+informe le Conseil et la Commission lors de sa notification. La Suisse
+informe sans délai et par écrit le Conseil et la Commission de l’accomplissement de toutes les exigences constitutionnelles. Au cas où un référendum
+n’est pas demandé, la notification a lieu immédiatement à l’échéance du
+délai référendaire. Si un référendum est demandé, la Suisse dispose, pour
+faire la notification, d’un délai de deux ans au maximum à compter de la
+notification du Conseil. A partir de la date fixée pour l’entrée en vigueur de
+l’acte ou de la mesure en ce qui concerne la Suisse et jusqu’à ce qu’elle notifie l’accomplissement des exigences constitutionnelles, la Suisse applique
+provisoirement, là où c’est possible, le contenu de l’acte ou de la mesure en
 cause.
 
-Si la Suisse ne peut pas appliquer provisoirement le contenu de l’acte ou de la mesure en cause et que cet état de fait crée des difficultés perturbant le fonctionnement
-de la coopération Schengen, la situation sera examinée par le comité mixte. L’Union
-européenne et la Communauté européenne peuvent prendre, à l’égard de la Suisse,
-les mesures proportionnées et nécessaires pour assurer le bon fonctionnement de la
-coopération Schengen.
+Si la Suisse ne peut pas appliquer provisoirement le contenu de l’acte ou de la
+mesure en cause et que cet état de fait crée des difficultés perturbant le fonctionnement de la coopération Schengen, la situation sera examinée par le comité mixte.
+L’Union européenne et la Communauté européenne peuvent prendre, à l’égard de la
+Suisse, les mesures proportionnées et nécessaires pour assurer le bon fonctionnement de la coopération Schengen.
 3. L’acceptation par la Suisse du contenu des actes et mesures visés au par. 2 crée
 des droits et obligations entre la Suisse, d’une part, et, selon le cas, l’Union européenne, la Communauté européenne et les Etats membres, dans la mesure où ceux-ci
 sont liés par ces actes et mesures, d’autre part.
 
 5
 
-0.360.268.1
+0.362.31
 
-Coopération entre les autorités de police
+Coopération avec l’UE
 
 4. Au cas où:
 a)
@@ -278,13 +282,15 @@ l’expiration de la période de 90 jours.
 
 Si des dispositions d’un nouvel acte ou d’une nouvelle mesure ont pour effet
 de ne plus autoriser les Etats membres à soumettre aux conditions posées à
-l’art. 51 de la Convention d’application de Schengen l’exécution d’une demande d’entraide judiciaire en matière pénale ou la reconnaissance d’un
+l’art. 51 de la Convention d’application de Schengen l’exécution d’une
+demande d’entraide judiciaire en matière pénale ou la reconnaissance d’un
 mandat de perquisition et/ou de saisie de moyens de preuve émanant d’un
 autre Etat membre, la Suisse peut notifier au Conseil et à la Commission,
 dans le délai de trente jours mentionné au par. 2, point a), qu’elle
 n’acceptera pas, ni ne transposera le contenu de ces dispositions dans son
-ordre juridique interne, dans la mesure où celles-ci s’appliquent à des demandes ou des mandats de perquisition et de saisie relatifs à des enquêtes ou
-des poursuites d’infractions en matière de fiscalité directe qui, si elles
+ordre juridique interne, dans la mesure où celles-ci s’appliquent à des
+demandes ou des mandats de perquisition et de saisie relatifs à des enquêtes
+ou des poursuites d’infractions en matière de fiscalité directe qui, si elles
 avaient été commises en Suisse, ne seraient pas punissables, selon le droit
 suisse, d’une peine privative de liberté. Dans ce cas, le présent Accord ne
 cesse pas d’être applicable, contrairement aux dispositions du par. 4.
@@ -303,14 +309,14 @@ Art. 8
 1. Aux fins de la réalisation de l’objectif des parties contractantes de parvenir à une
 application et à une interprétation aussi uniformes que possible des dispositions
 visées à l’art. 2, le comité mixte observe en permanence l’évolution de la jurisprudence de la Cour de justice des Communautés européennes, ci-après dénommée
-
+«Cour de justice», ainsi que l’évolution de la jurisprudence des juridictions suisses
 6
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
+0.362.31
 
-«Cour de justice», ainsi que l’évolution de la jurisprudence des juridictions suisses
 compétentes relative à ces dispositions. Un mécanisme destiné à garantir la transmission mutuelle régulière de cette jurisprudence est institué à cette fin.
 2. La Suisse a la faculté de présenter des mémoires ou des observations écrites à la
 Cour de justice lorsqu’une juridiction d’un Etat membre saisit la Cour de justice
@@ -341,15 +347,14 @@ annuelle s’élevant à 7,286 % d’un montant de 8 100 000 EUR, sous réserve 
 ajustement annuel en fonction du taux d’inflation à l’intérieur de l’Union européenne.
 2. En ce qui concerne les frais de développement du Système d’Information Schengen II, la Suisse apporte au budget général des Communautés européennes, conformément à son produit intérieur brut par rapport au produit intérieur brut de
 l’ensemble des pays participants, une contribution annuelle pour les exercices budgétaires y relatifs, et ceci à partir de l’exercice budgétaire 2002.
-
-7
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
 La contribution couvrant les exercices budgétaires qui précèdent l’entrée en vigueur
 du présent Accord est due au moment de l’entrée en vigueur de celui-ci.
+7
+
+0.362.31
+
+Coopération avec l’UE
+
 3. Lorsque les frais de fonctionnement liés à l’application du présent Accord ne sont
 pas imputables au budget général des Communautés européennes mais sont directement à la charge des Etats membres participants, la Suisse contribue à ces frais au
 prorata du pourcentage de son produit intérieur brut par rapport au produit intérieur
@@ -378,21 +383,24 @@ Art. 13
 création de droits et obligations entre le Danemark et la Suisse concernant les dispositions visées à l’art. 2 qui relèvent du titre IV du traité instituant la Communauté
 européenne6 et auxquelles, dès lors, s’applique le protocole sur la position du Danemark annexé par le traité d’Amsterdam au traité sur l’Union européenne et au traité
 instituant la Communauté européenne.
-
-6
-
-8
-
-RS 0.360.314.1
-
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
-
-0.360.268.1
-
 2. La Suisse conclura un Accord avec la République d’Islande et le Royaume de
 Norvège portant sur la création de droits et obligations réciproques en vertu de leurs
 associations respectives à la mise en œuvre, à l’application et au développement de
 l’acquis de Schengen7.
+
+6
+7
+
+8
+
+RS 0.362.33
+RS 0.362.32
+
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
+
 Art. 14
 1. Le présent Accord entre en vigueur un mois après la date à laquelle le Secrétaire
 général du Conseil, en sa qualité de dépositaire, a constaté que toutes les conditions
@@ -404,8 +412,7 @@ Accord mais avant son entrée en vigueur, la période de trente jours visée à 
 par. 2, point a), dernière phrase, commence à courir le jour de l’entrée en vigueur du
 présent Accord.
 Art. 15
-1. Les dispositions visées aux annexes A et B, ainsi que celles déjà adoptées
-conformément à l’art. 2, par. 3, sont mises en application par la Suisse à une date qui
+1. Les dispositions visées aux annexes A et B, ainsi que celles déjà adoptées conformément à l’art. 2, par. 3, sont mises en application par la Suisse à une date qui
 sera fixée par le Conseil statuant à l’unanimité de ses membres représentant les
 gouvernements des Etats membres qui appliquent toutes les dispositions visées aux
 annexes A et B, après consultation au sein du comité mixte et après s’être assuré que
@@ -422,21 +429,17 @@ aux annexes A et B est applicable, participent à la prise de cette décision da
 mesure où elle a trait aux dispositions de l’acquis de Schengen qui sont déjà applicables à leur égard.
 2. La mise en application des dispositions visées au par. 1 crée des droits et obligations entre la Suisse, d’une part, et, selon le cas, l’Union européenne, la Communauté européenne et les Etats membres, dans la mesure où ceux-ci sont liés par ces
 dispositions, d’autre part.
-
-7
-
-RS 0.360.598.1
-
-9
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
 3. Le présent Accord n’est appliqué que si les accords visés à l’art. 13 sont également mis en application.
 4. En outre, le présent Accord n’est appliqué que si l’accord entre la Communauté
 européenne et la Suisse relatif aux critères et mécanismes permettant la détermination de l’Etat responsable de l’examen d’une demande d’asile introduite dans un Etat
 membre ou en Suisse est également mis en application.
+
+9
+
+0.362.31
+
+Coopération avec l’UE
+
 Art. 16
 1. Le Liechtenstein peut adhérer au présent Accord.
 2. L’adhésion du Liechtenstein fera l’objet d’un protocole au présent Accord, établissant toutes les conséquences d’une telle adhésion, y compris la création de droits
@@ -451,18 +454,12 @@ et prend effet six mois après la notification.
 2. Le présent Accord est considéré comme dénoncé si la Suisse dénonce l’un des
 accords visés à l’art. 13 ou l’accord visé à l’art. 15, par. 4.
 Art. 18
-1. Le présent Accord est rédigé en double exemplaire en langues allemande, anglaise, danoise, espagnole, estonienne, finnoise, française, grecque, hongroise,
+1. Le présent Accord est rédigé en double exemplaire en langues allemande,
+anglaise, danoise, espagnole, estonienne, finnoise, française, grecque, hongroise,
 italienne, lettone, lituanienne, néerlandaise, polonaise, portugaise, slovaque, slovène,
 suédoise et tchèque, chacun de ces textes faisant également foi.
 2. La version maltaise du présent Accord sera authentifiée par les parties contractantes sur la base d’un échange de lettres. Elle fera également foi, au même titre que
 les langues visées au par. 1.
-
-10
-
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
-
-0.360.268.1
-
 En foi de quoi, les plénipotentiaires soussignés ont apposé leur signature au bas du
 présent Accord.
 Fait à Luxembourg, le 26 octobre 2004.
@@ -478,17 +475,16 @@ Micheline Calmy-Rey
 Piet Hein Donner
 
 Joseph Deiss
-
 Pour la
 Communauté européenne:
 Piet Hein Donner
 António Vitorino
+10
 
-11
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
-
-Coopération entre les autorités de police
+0.362.31
 
 Annexe A
 (art. 2, par. 1)
@@ -524,12 +520,11 @@ Acte final: déclarations 4, 5 et 6
 Procès-verbal
 Déclaration commune
 Déclaration des Ministres et Secrétaires d’Etat
+11
 
-12
+0.362.31
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
-
-0.360.268.1
+Coopération avec l’UE
 
 Partie 2
 Les dispositions des instruments d’adhésion à l’Accord et à la Convention de
@@ -537,6 +532,9 @@ Schengen signés avec la République italienne (à Paris le 27 novembre 1990), l
 Royaume d’Espagne et la République portugaise (à Bonn le 25 juin 1991), la République hellénique (à Madrid le 6 novembre 1992), la République d’Autriche (à
 Bruxelles le 28 avril 1995), ainsi que le Royaume du Danemark, la République de
 Finlande et le Royaume de Suède (à Luxembourg le 19 décembre 1996), à l’exception des dispositions suivantes:
+
+12
+
 1.
 
 Le protocole, signé à Paris le 27 novembre 1990, relatif à l’adhésion du
@@ -551,7 +549,8 @@ relatif à l’adhésion de la République italienne à la Convention d’applic
 de l’Accord de Schengen du 14 juin 1985 entre les Gouvernements des Etats
 de l’Union économique Bénélux, de la République fédérale d’Allemagne et
 de la République française relatif à la suppression graduelle des contrôles
-aux frontières communes, signée à Schengen le 19 juin 1990, de son acte final et des déclarations y afférentes:
+aux frontières communes, signée à Schengen le 19 juin 1990, de son acte
+final et des déclarations y afférentes:
 Art. 1
 Art. 5 et 6
 Acte final, partie I
@@ -564,7 +563,8 @@ Le Protocole, signé à Bonn le 25 juin 1991, relatif à l’adhésion du Gouver
 Etats de l’Union économique Bénélux, de la République fédérale d’Allemagne et de la République française relatif à la suppression graduelle des
 contrôles aux frontières communes signé à Schengen le 14 juin 1985, tel
 qu’amendé par le Protocole d’adhésion du Gouvernement de la République
-italienne signé à Paris le 27 novembre 1990, ainsi que les déclarations jointes à ce Protocole.
+italienne signé à Paris le 27 novembre 1990, ainsi que les déclarations
+jointes à ce Protocole.
 
 4.
 
@@ -576,29 +576,26 @@ la République française relatif à la suppression graduelle des contrôles aux
 frontières communes, signée à Schengen le 19 juin 1990, à laquelle a adhéré
 la République italienne par l’Accord signé à Paris le 27 novembre 1990, de
 son acte final et des déclarations y afférentes:
-
-13
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
 Art. 1
 Art. 5 et 6
 Acte final, partie I
+
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
+
 Acte final, partie II, déclarations 2 et 3
 Acte final, partie III, déclarations 3 et 4
 Déclaration des Ministres et Secrétaires d’Etat
-
-14
-
 5.
 
 Le Protocole, signé à Bonn le 25 juin 1991, relatif à l’adhésion du Gouvernement de la République portugaise à l’Accord entre les Gouvernements des
 Etats de l’Union économique Bénélux, de la République fédérale d’Allemagne et de la République française relatif à la suppression graduelle des
 contrôles aux frontières communes signé à Schengen le 14 juin 1985, tel
 qu’amendé par le Protocole d’adhésion du Gouvernement de la République
-italienne signé à Paris le 27 novembre 1990, ainsi que les déclarations jointes à ce Protocole.
+italienne signé à Paris le 27 novembre 1990, ainsi que les déclarations
+jointes à ce Protocole.
 
 6.
 
@@ -633,13 +630,15 @@ Les dispositions suivantes de l’Accord, signé à Madrid le 6 novembre 1992,
 relatif à l’adhésion de la République hellénique à la Convention d’application de l’Accord de Schengen du 14 juin 1985 entre les Gouvernements des
 Etats de l’Union économique Bénélux, de la République fédérale d’Allemagne et de la République française relatif à la suppression graduelle des
 contrôles aux frontières communes, signée à Schengen le 19 juin 1990, à
-
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
-
-0.360.268.1
-
 laquelle ont adhéré la République italienne par l’Accord signé à Paris le
 27 novembre 1990 et le Royaume d’Espagne et la République portugaise par
+
+13
+
+0.362.31
+
+Coopération avec l’UE
+
 les Accords signés à Bonn le 25 juin 1991, de son acte final et des déclarations y afférentes:
 Art. 1
 Art. 6 et 7
@@ -653,12 +652,14 @@ Le Protocole, signé à Bruxelles le 28 avril 1995, relatif à l’adhésion du 
 des Etats de l’Union économique Bénélux, de la République fédérale
 d’Allemagne et de la République française relatif à la suppression graduelle
 des contrôles aux frontières communes signé à Schengen le 14 juin 1985, tel
-qu’amendé par les Protocoles d’adhésion du Gouvernement de la République italienne, des Gouvernements du Royaume d’Espagne et de la République portugaise et du Gouvernement de la République hellénique, signés respectivement le 27 novembre 1990, le 25 juin 1991 et le 6 novembre 1992.
+qu’amendé par les Protocoles d’adhésion du Gouvernement de la République italienne, des Gouvernements du Royaume d’Espagne et de la République portugaise et du Gouvernement de la République hellénique, signés
+respectivement le 27 novembre 1990, le 25 juin 1991 et le 6 novembre 1992.
 
 10. Les dispositions suivantes de l’Accord, signé à Bruxelles le 28 avril 1995,
 relatif à l’adhésion de la République d’Autriche à la Convention d’application de l’Accord de Schengen du 14 juin 1985 entre les Gouvernements des
 Etats de l’Union économique Bénélux, de la République fédérale d’Allemagne et de la République française relatif à la suppression graduelle des
-contrôles aux frontières communes signée à Schengen le 19 juin 1990, à laquelle ont adhéré la République italienne, le Royaume d’Espagne et la République portugaise, et la République hellénique par les Accords signés respectivement le 27 novembre 1990, le 25 juin 1991, et le 6 novembre 1992, et
+contrôles aux frontières communes signée à Schengen le 19 juin 1990, à
+laquelle ont adhéré la République italienne, le Royaume d’Espagne et la République portugaise, et la République hellénique par les Accords signés respectivement le 27 novembre 1990, le 25 juin 1991, et le 6 novembre 1992, et
 de son acte final:
 Art. 1
 Art. 5 et 6
@@ -672,14 +673,15 @@ du Gouvernement du Royaume du Danemark à l’Accord relatif à la suppression g
 1996, relatif à l’adhésion du Royaume du Danemark à la Convention
 d’application de l’Accord de Schengen du 14 juin 1985 relatif à la suppression graduelle des contrôles aux frontières communes, signée à Schengen le
 19 juin 1990, et de son acte final ainsi que des déclarations y afférentes:
-15
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
 Art. 1
 Art. 7 et 8
+14
+
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
+
 Acte final, partie I
 Acte final, partie II, déclaration 2
 Acte final, partie III
@@ -712,11 +714,11 @@ Acte final, partie II, déclaration 2
 Acte final, partie III
 Déclaration des Ministres et Secrétaires d’Etat
 
-16
+15
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+0.362.31
 
-0.360.268.1
+Coopération avec l’UE
 
 Partie 3
 A. Les décisions suivantes du Comité exécutif:
@@ -730,9 +732,8 @@ Secrétaires d’Etat, en date des 19 juin 1992 et
 SCH/Com-ex (93) 14
 14.12.1993
 
-Amélioration dans la pratique de la
-coopération judiciaire en matière de lutte
-contre le trafic de stupéfiants
+Amélioration dans la pratique de la coopération judiciaire en matière de lutte contre le
+trafic de stupéfiants
 
 SCH/Com-ex (93) 21
 14.12.1993
@@ -768,16 +769,14 @@ Acquisition de timbres communs d’entrée et
 de sortie
 
 SCH/Com-ex (94) 17 rév. 4
-22.12.1994
+2.12.1994
 
-Introduction et application du régime
-Schengen dans les aéroports et les aérodromes
+Introduction et application du régime Schengen dans les aéroports et les aérodromes
 
 SCH/Com-ex (94) 25
 22.12.1994
 
-Echanges d’informations statistiques
-concernant la délivrance de visas uniformes
+Echanges d’informations statistiques concernant la délivrance de visas uniformes
 
 SCH/Com-ex (94) 28 rév.
 22.12.1994
@@ -811,11 +810,13 @@ Echange rapide entre les Etats Schengen de
 données statistiques et concrètes sur
 d’éventuels dysfonctionnements aux frontières
 extérieures
-17
 
-0.360.268.1
+16
 
-Coopération entre les autorités de police
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
 
 SCH/Com-ex (96) 13 rév.
 27.6.1996
@@ -881,8 +882,7 @@ technique de Schengen
 SCH/Com-ex (98) 35 rév. 2
 16.9.1998
 
-Transmission du Manuel commun aux
-candidats à l’adhésion à l’UE
+Transmission du Manuel commun aux candidats à l’adhésion à l’UE
 
 SCH/Com-ex (98) 37 def 2
 27.10.1998
@@ -908,19 +908,18 @@ SCH/Com-ex (98) 56
 Manuel des documents pouvant être revêtus
 d’un visa
 
-18
+17
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+0.362.31
 
-0.360.268.1
+Coopération avec l’UE
 
 SCH/Com-ex (98) 57
 16.12.1998
 
 Introduction d’un formulaire harmonisé pour
-les déclarations d’invitation, les
-déclarations/engagements de prise en charge
-ou les attestations d’accueil
+les déclarations d’invitation, les déclarations/engagements de prise en charge ou les
+attestations d’accueil
 
 SCH/Com-ex (98) 59 rév.
 16.12.1998
@@ -931,8 +930,7 @@ matière de documents
 SCH/Com-ex (99) 1 rév. 2
 28.4.1999
 
-Normes Schengen dans le domaine des
-stupéfiants
+Normes Schengen dans le domaine des stupéfiants
 
 SCH/Com-ex (99) 5
 28.4.1999
@@ -998,11 +996,12 @@ SCH/Com-ex (97) décl. 13 rév. 2
 
 Enlèvement de mineurs
 
-19
+18
 
-0.360.268.1
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-Coopération entre les autorités de police
+0.362.31
 
 C. Les décisions suivantes du Groupe central:
 Décision
@@ -1021,21 +1020,22 @@ SCH/C (99) 25
 Principes généraux pour la rémunération des
 informateurs et des indicateurs
 
-20
+19
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+0.362.31
 
-0.360.268.1
+Coopération avec l’UE
 
 Annexe B
 (art. 2, par. 2)
 La Suisse appliquera le contenu des actes suivants à partir de la date fixée par le
 Conseil conformément à l’art. 15.
 Si à cette date une Convention ou un Protocole visé par un acte marqué ci-dessous
-par un astérisque n’est pas encore entré en vigueur pour l’ensemble des Etats membres de l’Union européenne au moment de l’adoption de l’acte concerné, la Suisse
-n’appliquera le contenu des dispositions pertinentes de ces instruments qu’à partir de
-la date à laquelle la Convention ou le Protocole en question est en vigueur pour
-l’ensemble desdits Etats membres.
+par un astérisque n’est pas encore entré en vigueur pour l’ensemble des Etats
+membres de l’Union européenne au moment de l’adoption de l’acte concerné, la
+Suisse n’appliquera le contenu des dispositions pertinentes de ces instruments qu’à
+partir de la date à laquelle la Convention ou le Protocole en question est en vigueur
+pour l’ensemble desdits Etats membres.
 Directive 91/477/CEE du Conseil du 18 juin 1991 relative au contrôle de
 l’acquisition et de la détention d’armes (JO L 256 du 13.9.1991, p. 51) et recommandation 93/216/CEE de la Commission du 25 février 1993 relative à la carte
 européenne d’armes à feu (JO L 93 du 17.4.1993, p. 39), modifiée par la recommandation 96/129/CE de la Commission du 12 janvier 1996 (JO L 30 du 8.2.1996, p. 47)
@@ -1061,16 +1061,17 @@ de Schengen (JO L 272 du 25.10.2000, p. 24)
 Règlement (CE) no 539/2001 du Conseil du 15 mars 2001 fixant la liste des pays
 tiers dont les ressortissants sont soumis à l’obligation de visa pour franchir les
 frontières extérieures des Etats membres et la liste de ceux dont les ressortissants
-sont exemptés de cette obligation (JO L 81 du 21.3.2001, p. 1), modifié par le règlement (CE) no 2414/2001 du Conseil du 7 décembre 2001 (JO L 327 du
-
-21
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
+sont exemptés de cette obligation (JO L 81 du 21.3.2001, p. 1), modifié par le
+règlement (CE) no 2414/2001 du Conseil du 7 décembre 2001 (JO L 327 du
 12.12.2001, p. 1) et par le règlement (CE) no 453/2003 du Conseil du 6 mars 2003
 (JO L 69 du 13.3.2003, p. 10)
+20
+
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
+
 Décision 2001/329/CE du Conseil du 24 avril 2001 relative à la mise à jour de la
 partie VI et des annexes 3, 6 et 13 des instructions consulaires communes ainsi que
 des annexes 5a), 6a) et 8 du manuel commun (JO L 116 du 26.4.2001, p. 32)
@@ -1078,7 +1079,8 @@ Règlement (CE) n° 1091/2001 du Conseil du 28 mai 2001 relatif à la libre circ
 Décision 2001/420/CE du Conseil du 28 mai 2001 relative à l’adaptation des parties V et VI et de l’annexe 13 des Instructions consulaires communes ainsi que de
 l’annexe 6a) du Manuel commun pour les cas des visas de long séjour ayant valeur
 concomitante de visa de court séjour (JO L 150 du 6.6.2001, p. 47)
-Directive 2001/40/CE du Conseil du 28 mai 2001 relative à la reconnaissance mutuelle des décisions d’éloignement des ressortissants de pays tiers (JO L 149 du
+Directive 2001/40/CE du Conseil du 28 mai 2001 relative à la reconnaissance
+mutuelle des décisions d’éloignement des ressortissants de pays tiers (JO L 149 du
 2.6.2001, p. 34) et décision 2004/191/CE du Conseil du 23 février 2004 définissant
 les critères et modalités pratiques de la compensation des déséquilibres financiers
 résultant de l’application de la directive 2001/40/CE relative à la reconnaissance
@@ -1096,7 +1098,8 @@ Décision 2001/886/JAI du Conseil du 6 décembre 2001 relative au développement
 du système d’information de Schengen de deuxième génération (SIS II) (JO L 328
 du 13.12.2001, p. 1)
 Décision 2002/44/CE du Conseil du 20 décembre 2001 modifiant la partie VII et
-l’annexe 12 des instructions consulaires communes ainsi que l’annexe 14a du manuel commun (JO L 20 du 23.1.2002, p. 5)
+l’annexe 12 des instructions consulaires communes ainsi que l’annexe 14a du
+manuel commun (JO L 20 du 23.1.2002, p. 5)
 Règlement (CE) no 333/2002 du Conseil du 18 février 2002 établissant un modèle
 uniforme de feuillet pour l’apposition d’un visa délivré par les Etats membres aux
 titulaires d’un document de voyage non reconnu par l’Etat membre qui établit le
@@ -1105,14 +1108,15 @@ fixant les spécifications techniques complémentaires pour le modèle uniforme 
 feuillet pour l’apposition d’un visa délivré par les Etats membres aux titulaires d’un
 document de voyage non reconnu par l’Etat membre qui établit le feuillet (non
 publiée)
+Décision 2002/352/CE du Conseil du 25 avril 2002 concernant la révision du
+Manuel commun (JO L 123 du 9.5.2002, p. 47)
 
-22
+21
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+0.362.31
 
-0.360.268.1
+Coopération avec l’UE
 
-Décision 2002/352/CE du Conseil du 25 avril 2002 concernant la révision du Manuel commun (JO L 123 du 9.5.2002, p. 47)
 Décision 2002/354/CE du Conseil du 25 avril 2002 relative à l’adaptation de la
 partie III et à la création d’une annexe 16 des instructions consulaires communes (JO
 L 123 du 9.5.2002, p. 50)
@@ -1145,26 +1149,29 @@ entre les Etats membres de l’Union européenne, qui constituent un développem
 de l’acquis de Schengen conformément à l’accord concernant l’association de la
 République d’Islande et du Royaume de Norvège à l’application, la mise en œuvre
 et le développement de l’acquis de Schengen (JO L 67 du 12.3.2003, p. 25)*
-Décision 2003/170/JAI du Conseil du 27 février 2003 relative à l’utilisation commune des officiers de liaison détachés par les autorités répressives des Etats membres [sauf art. 8] (JO L 67 du 12.3.2003, p. 27)
+Décision 2003/170/JAI du Conseil du 27 février 2003 relative à l’utilisation commune des officiers de liaison détachés par les autorités répressives des Etats
+membres [sauf art. 8] (JO L 67 du 12.3.2003, p. 27)
 Règlement (CE) n° 693/2003 du Conseil du 14 avril 2003 portant création d’un
 document facilitant le transit (DFT) et d’un document facilitant le transit ferroviaire
 (DFTF) et modifiant les instructions consulaires communes et le manuel commun
 (JO L 99 du 17.4.2003, p. 8)
-23
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
 Règlement (CE) n° 694/2003 du Conseil du 14 avril 2003 établissant des modèles
 uniformes pour le document facilitant le transit (DFT) et le document facilitant le
+
+22
+
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
+
 transit ferroviaire (DFTF) prévus par le règlement (CE) n° 693/2003 (JO L 99 du
 17.4.2003, p. 15)
 Décision 2003/454/CE du Conseil du 13 juin 2003 modifiant l’annexe 12 des instructions consulaires communes ainsi que l’annexe 14 a du manuel commun en ce
 qui concerne les droits à percevoir pour les visas (JO L 152 du 20.6.2003, p. 82)
 Règlement (CE) n° 1295/2003 du Conseil du 15 juillet 2003 relatif à des mesures
-visant à faciliter les procédures de demande et de délivrance de visa pour les membres de la famille olympique participant aux Jeux olympiques et/ou paralympiques
-de 2004 à Athènes (JO L 183 du 22.7.2003, p. 1)
+visant à faciliter les procédures de demande et de délivrance de visa pour les
+membres de la famille olympique participant aux Jeux olympiques et/ou paralympiques de 2004 à Athènes (JO L 183 du 22.7.2003, p. 1)
 Décision 2003/585/CE du Conseil du 28 juillet 2003 relative à la modification de
 l’annexe 2, inventaire A, des instructions consulaires communes ainsi que de
 l’annexe 5, inventaire A, du manuel commun en ce qui concerne l’obligation de visa
@@ -1195,11 +1202,11 @@ Décision 2004/466/CE du Conseil du 29 avril 2004 modifiant le manuel commun
 afin d’y ajouter une disposition concernant les contrôles aux frontières ciblés sur les
 mineurs accompagnés (JO L 157 du 30.4.2004, p. 136)
 
-24
+23
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+0.362.31
 
-0.360.268.1
+Coopération avec l’UE
 
 Rectificatif à la décision 2004/466/CE du Conseil du 29 avril 2004 modifiant le
 manuel commun afin d’y ajouter une disposition concernant les contrôles aux frontières ciblés sur les mineurs accompagnés (JO L 195 du 2.6.2004, p. 44)
@@ -1219,12 +1226,6 @@ Décision 2004/581/CE du Conseil du 29 avril 2004 fixant les indications minimal
 Décision 2004/512/CE du Conseil du 8 juin 2004 portant création du système
 d’information sur les visas (VIS) (JO L 213 du 15.6.2004, p. 5)
 
-25
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
 Acte final
 
 Les plénipotentiaires ont adopté les déclarations communes mentionnées ci-après et
@@ -1235,7 +1236,8 @@ Déclaration commune des parties contractantes sur la consultation parlementaire
 
 2.
 
-Déclaration commune des parties contractantes concernant les relations externes;
+Déclaration commune des parties contractantes concernant les relations
+externes;
 
 3.
 
@@ -1245,6 +1247,9 @@ entre les Etats membres de l’Union européenne.
 
 Les plénipotentiaires ont également pris acte des déclarations mentionnées ci-après
 et jointes au présent acte final:
+
+24
+
 1.
 
 Déclaration de la Suisse sur l’entraide judiciaire en matière pénale;
@@ -1253,6 +1258,11 @@ Déclaration de la Suisse sur l’entraide judiciaire en matière pénale;
 
 Déclaration de la Suisse relative à l’art. 7, par. 2, point b), sur le délai
 d’acceptation des nouveaux développements de l’acquis de Schengen;
+
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
 
 3.
 
@@ -1268,6 +1278,12 @@ Déclaration de la Commission européenne sur la transmission des propositions;
 
 Déclaration de la Commission européenne sur les comités qui assistent la
 Commission européenne dans l’exercice de ses pouvoirs exécutifs.
+
+25
+
+0.362.31
+
+Coopération avec l’UE
 
 Fait à Luxembourg, le 26 octobre 2004.
 
@@ -1286,29 +1302,32 @@ Pour la
 Communauté européenne:
 Piet Hein Donner
 António Vitorino
+
 26
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
+0.362.31
 
 Déclarations communes des parties contractantes
-Déclaration commune des parties contractantes sur
-la consultation parlementaire
+Déclaration commune
+des parties contractantes sur la consultation parlementaire
 Les parties contractantes jugent opportun que les questions relevant du présent
 Accord soient discutées lors des réunions interparlementaires Parlement européenSuisse.
 
-Déclaration commune des parties contractantes concernant
-les relations externes
+Déclaration commune
+des parties contractantes concernant les relations externes
 Les parties contractantes conviennent que la Communauté européenne s’engage à
 inciter les Etats tiers ou les organisations internationales avec lesquels elle conclut
 des accords dans un domaine lié à la coopération Schengen à conclure des accords
 similaires avec la Confédération suisse, sans préjudice de la compétence de celle-ci
 de conclure de tels accords.
 
-Déclaration commune des parties contractantes sur l’art. 23, par. 7,
-de la Convention du 29 mai 2000 relative à l’entraide judiciaire
-en matière pénale entre les Etats membres de l’Union européenne
+Déclaration commune
+des parties contractantes sur l’art. 23, par. 7, de la Convention du 29
+mai 2000 relative à l’entraide judiciaire en matière pénale entre les
+Etats membres de l’Union européenne
 Les parties contractantes conviennent que la Suisse peut, sous réserve des dispositions de l’art. 23, par. 1, point c) de la Convention relative à l’entraide judiciaire en
 matière pénale entre les Etats membres de l’Union européenne, selon le cas
 d’espèce, exiger que, sauf si l’Etat membre concerné a obtenu le consentement de la
@@ -1324,17 +1343,21 @@ motiver sa décision par écrit.
 
 27
 
-0.360.268.1
+0.362.31
 
-Coopération entre les autorités de police
+Coopération avec l’UE
 
 Autres déclarations
-Déclaration de la Suisse sur l’entraide judiciaire en matière pénale
-La Suisse déclare que les infractions fiscales dans le domaine de l’imposition directe, poursuivies par des autorités suisses, ne peuvent pas donner lieu, au moment
-de l’entrée en vigueur du présent Accord, à un recours devant une juridiction compétente notamment en matière pénale.
+Déclaration de la Suisse
+sur l’entraide judiciaire en matière pénale
+La Suisse déclare que les infractions fiscales dans le domaine de l’imposition
+directe, poursuivies par des autorités suisses, ne peuvent pas donner lieu, au moment
+de l’entrée en vigueur du présent Accord, à un recours devant une juridiction
+compétente notamment en matière pénale.
 
-Déclaration de la Suisse relative à l’art. 7, par. 2, point b, sur le délai
-d’acceptation des nouveaux développements de l’acquis de Schengen
+Déclaration de la Suisse
+relative à l’art. 7, par. 2, point b, sur le délai d’acceptation
+des nouveaux développements de l’acquis de Schengen
 Le délai maximal de deux ans figurant à l’art. 7, par. 2, point b), couvre tant
 l’approbation que la mise en œuvre de l’acte ou de la mesure. Il comprend les phases
 suivantes:
@@ -1359,9 +1382,10 @@ Le Conseil fédéral informe sans délai le Conseil et la Commission de l’acco
 Le Conseil fédéral s’engage à mettre en œuvre tous les moyens à sa disposition pour
 faire en sorte que les différentes phases susmentionnées se déroulent aussi rapidement que possible.
 
-Déclaration de la Suisse relative à l’application
-de la Convention européenne d’entraide judiciaire en matière pénale
-et de la Convention européenne d’extradition
+Déclaration de la Suisse
+relative à l’application de la Convention européenne d’entraide
+judiciaire en matière pénale et de la Convention européenne
+d’extradition
 La Suisse s’engage à renoncer à faire usage de ses réserves et déclarations accompagnant la ratification de la Convention européenne d’extradition8 du 13 décembre
 1957 et de la Convention européenne d’entraide judiciaire9 du 20 avril 1959 en tant
 qu’incompatibles avec le présent Accord.
@@ -1374,18 +1398,20 @@ qu’incompatibles avec le présent Accord.
 RS 0.353.1
 RS 0.351.1
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
+0.362.31
 
-Déclaration de la Commission européenne sur la transmission
-des propositions
+Déclaration de la Commission européenne
+sur la transmission des propositions
 Lorsqu’elle transmet au Conseil de l’Union européenne et au Parlement européen
 des propositions se rapportant au présent Accord, la Commission transmet des
 copies de celles-ci à la Suisse.
 
-Déclaration de la Commission européenne sur les Comités qui assistent
-la Commission européenne dans l’exercice de ses pouvoirs exécutifs
+Déclaration de la Commission européenne
+sur les Comités qui assistent la Commission européenne
+dans l’exercice de ses pouvoirs exécutifs
 A l’heure actuelle, outre le comité établi par l’art. 31 de la directive 95/46/CE du
 Parlement européen et du Conseil du 24 octobre 1995 relative à la protection des
 personnes physiques à l’égard du traitement des données à caractère personnel, les
@@ -1405,11 +1431,17 @@ du 6 décembre 2001, les deux instruments se référant au développement du
 système d’information Schengen de deuxième génération (SIS II) («Comité
 SIS II»).
 
-Procès-verbal agréé des négociations sur l’accord entre
-la Confédération suisse, l’Union européenne et
-la Communauté européenne sur l’association de la Confédération suisse
-à la mise en œuvre, à l’application et au développement de l’acquis
-de Schengen
+29
+
+0.362.31
+
+Coopération avec l’UE
+
+Procès-verbal agréé
+des négociations sur l’accord entre la Confédération suisse, l’Union
+européenne et la Communauté européenne sur l’association de la
+Confédération suisse à la mise en œuvre, à l’application et au
+développement de l’acquis de Schengen
 Les délégations participant aux négociations de l’accord
 –
 
@@ -1417,26 +1449,23 @@ déclarent concernant l’art. 7, par. 2, point b que
 des contacts réguliers et directs entre le Secrétariat général du Conseil et la
 Mission suisse auprès des Communautés européennes seront établis en vue
 de tenir la Suisse au courant de l’état des procédures relatives à l’adoption
-des actes et mesures pertinents de l’Union européenne, ceci afin de permettre à la Suisse d’entamer le plus rapidement possible sa procédure de reprise
-des développements de l’acquis;
+des actes et mesures pertinents de l’Union européenne, ceci afin de permettre à la Suisse d’entamer le plus rapidement possible sa procédure de reprise des développements de l’acquis;
 
 –
 
 constatent concernant l’annexe B, directive 91/477/CEE du Conseil, du
 18 juin 1991, relative au contrôle de l’acquisition et de la détention d’armes
 que
-
-29
-
-0.360.268.1
-
-Coopération entre les autorités de police
-
 la directive susmentionnée ne s’applique pas à l’acquisition et à la détention,
-conformément à la législation nationale, d’armes et de munitions par les forces armées. Le système suisse actuel de prêt d’armes militaires dans le cadre
-des cours volontaires des jeunes tireurs, de prêt d’armes militaires pendant
-l’obligation de servir ainsi que de cession de l’arme d’ordonnance (arme de
-service), une fois transformée en arme à feu semi-automatique, aux militaires qui quittent l’armée, rentre dans le cadre de cette exception et, par conséquent, n’est pas affecté par l’acquis de Schengen, mais est réglé par la législation suisse pertinente;
+conformément à la législation nationale, d’armes et de munitions par les
+forces armées. Le système suisse actuel de prêt d’armes militaires dans le
+cadre des cours volontaires des jeunes tireurs, de prêt d’armes militaires
+pendant l’obligation de servir ainsi que de cession de l’arme d’ordonnance
+(arme de service), une fois transformée en arme à feu semi-automatique, aux
+militaires qui quittent l’armée, rentre dans le cadre de cette exception et, par
+conséquent, n’est pas affecté par l’acquis de Schengen, mais est réglé par la
+législation suisse pertinente;
+
 –
 
 30
@@ -1444,14 +1473,16 @@ service), une fois transformée en arme à feu semi-automatique, aux militaires 
 prennent note concernant Eurojust et le Réseau judiciaire européen de l’intérêt à développer la possibilité d’une coopération de la Suisse aux travaux
 d’Eurojust et, si possible, du Réseau judiciaire européen.
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
+0.362.31
 
-Déclarations et communications de la Suisse relatives à l’accord
-entre la Confédération suisse et l’Union européenne, la Communauté
-européenne sur l’association de la Confédération suisse à la mise en
-oeuvre, à l’application et au développement de l’acquis de Schengen10
+Déclarations et communications de la Suisse
+relatives à l’accord entre la Confédération suisse et l’Union
+européenne, la Communauté européenne sur l’association de la
+Confédération suisse à la mise en oeuvre, à l’application et au
+développement de l’acquis de Schengen10
 
 10
 
@@ -1468,7 +1499,9 @@ fournir les informations sur les jugements exécutoires);
 –
 
 Déclaration concernant l’art. 3, par. 1 et l’art. 6, par. 6 en liaison avec
-l’art. 24, par. 1, let. a et d de la Convention d’entraide judiciaire de l’UE (autorités administratives compétentes pour poursuivre les infractions aux règlements);
+l’art. 24, par. 1, let. a et d de la Convention d’entraide judiciaire de l’UE
+(autorités administratives compétentes pour poursuivre les infractions aux
+règlements);
 
 –
 
@@ -1514,15 +1547,21 @@ Déclaration concernant l’art. 15 de la Convention d’extradition simplifiée
 l’UE (autorité compétente pour la mise en détention d’une personne qui a
 fait l’objet d’une demande d’extradition ainsi que pour l’exécution du transit).
 
-Complément de l'acte fin. entré en vigueur le 1er mars 2008 (RO 2008 5391).
+Compléments de l’acte fin. entrés en vigueur le 1er mars 2008 (RO 2008 5391) et
+le 12 déc. 2008 (RO 2008 5627).
 
 31
 
-0.360.268.1
+0.362.31
+–
 
-Coopération entre les autorités de police
+Coopération avec l’UE
 
-Déclaration concernant l’art. 55, par. 1 et 2, CAAS
+Déclaration de la Suisse relative à l’art. 41, par. 9, de la Convention
+d’application de l’accord de Schengen (CAAS)
+
+Déclaration
+concernant l’art. 55, par. 1 et 2, CAAS
 Conformément à l’art. 55, par. 1 et 2, CAAS, la Confédération suisse déclare qu’elle
 n’est pas liée par l’art. 54 CAAS, dans les cas suivants:
 –
@@ -1555,37 +1594,41 @@ les infractions contre la défense nationale et contre la puissance défensive d
 pays (art. 86 à 107 du Code pénal militaire suisse du 13 juin 1927;
 RS 321.0).
 
-Communication relative à l’art. 57, par. 3, CAAS
+Communication
+relative à l’art. 57, par. 3, CAAS
 Conformément à l’art. 57, par. 3, CAAS, la Confédération suisse déclare que
 l’Office fédéral de la justice du Département fédéral de justice et police de même
 que les autorités de la justice pénale de la Confédération et des cantons sont compétents pour fournir les renseignements au sens de l’art. 57, par. 1, CAAS et demander
 les informations prévues audit article.
 
-Déclaration concernant l’art. 3, par. 1 et l’art. 6, par. 6 en liaison avec
-l’art. 24, par. 1, let. a et d de la Convention d’entraide judiciaire de
-l’UE
+Déclaration
+concernant l’art. 3, par. 1 et l’art. 6, par. 6 en liaison avec l’art. 24,
+par. 1, let. a et d de la Convention d’entraide judiciaire de l’UE
 Conformément à l’art. 24 de la Convention d’entraide judiciaire de l’UE, la Confédération suisse déclare que sont considérées comme autorités administratives suisses
 au sens de l’art. 3, par. 1 et de l’art. 6, par. 6 de la Convention d’entraide judiciaire
 de l’UE, les services administratifs de la Confédération et des cantons qui, en vertu
 du droit fédéral ou cantonal, peuvent poursuivre des infractions et qui sont habilités,
+32
+
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
+
+0.362.31
+
 lorsque l’enquête est terminée, à demander l’ouverture d’une procédure judiciaire
 pouvant déboucher sur une condamnation pénale.
 
-32
-
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
-
-0.360.268.1
-
-Déclaration concernant l’art. 6 et l’art. 6, par. 8 en liaison avec l’art.
-24, par. 1, let b de la Convention d’entraide judiciaire de l’UE
+Déclaration
+concernant l’art. 6 et l’art. 6, par. 8 en liaison avec l’art. 24, par. 1,
+let b de la Convention d’entraide judiciaire de l’UE
 Conformément à l’art. 24 de la Convention d’entraide judiciaire de l’UE, la Confédération suisse déclare que l’Office fédéral de la justice du Département fédéral de
 justice et police est l’autorité centrale pour l’application de l’art. 6 de la Convention
 d’entraide judiciaire de l’UE ainsi que l’autorité compétente pour le traitement des
 demandes au sens de l’art. 6, par. 8 de la Convention d’entraide judiciaire de l’UE.
 
-Déclaration concernant l’art. 6, par. 5 en liaison avec l’art. 24, par. 1,
-let. c de la Convention d’entraide judiciaire de l’UE
+Déclaration
+concernant l’art. 6, par. 5 en liaison avec l’art. 24, par. 1, let. c de la
+Convention d’entraide judiciaire de l’UE
 Conformément à l’art. 24 en liaison avec l’art. 6, par. 5 de la Convention d’entraide
 judiciaire de l’UE, la Confédération suisse déclare que les autorités suivantes sont
 compétentes pour l’exécution des demandes au titre de l’art. 12 de la Convention
@@ -1598,59 +1641,117 @@ les autorités de poursuite pénale de la Confédération;
 
 les autorités de poursuite pénale du canton sur le territoire duquel le transport commence.
 
-Déclaration concernant l’art. 6, par. 3 de la Convention d’extradition
-de l’UE
+Déclaration
+concernant l’art. 6, par. 3 de la Convention d’extradition de l’UE
 Conformément à l’art. 6, par. 3 de la Convention d’extradition de l’UE, la Confédération suisse déclare qu’elle n’accordera l’extradition au titre d’une infraction fiscale
 que pour des faits susceptibles de constituer une infraction en matière d’accises, de
 taxe à la valeur ajoutée ou de douane.
 
-Communication relative à l’art. 13, par. 2 de la Convention
-d’extradition de l’UE
+Communication
+relative à l’art. 13, par. 2 de la Convention d’extradition de l’UE
 Conformément à l’art. 13, par. 1 et 2 de la Convention d’extradition de l’UE, la
 Confédération suisse déclare que l’Office fédéral de la justice du Département
 fédéral de justice et police est l’autorité centrale compétente en matière d’extradition.
 
 33
 
-0.360.268.1
+0.362.31
 
-Coopération entre les autorités de police
+Coopération avec l’UE
 
-Déclaration concernant l’art. 7, par. 4 de la Convention d’extradition
-simplifiée de l’UE
+Déclaration
+concernant l’art. 7, par. 4 de la
+Convention d’extradition simplifiée de l’UE
 Conformément à l’art. 7, par. 4 de la Convention d’extradition simplifiée de l’UE, la
 Confédération suisse déclare que la personne concernée peut révoquer son consentement à l’extradition selon la procédure simplifiée et sa renonciation au bénéfice de
-la règle de la spécialité, en conformité avec les dispositions du droit suisse en vigueur, aussi longtemps que l’Office fédéral de la justice du Département fédéral de
+la règle de la spécialité, en conformité avec les dispositions du droit suisse en
+vigueur, aussi longtemps que l’Office fédéral de la justice du Département fédéral de
 justice et police n’a pas autorisé la remise de cette personne.
 
-Déclaration concernant l’art. 9 en liaison avec l’art. 13 de la
+Déclaration
+concernant l’art. 9 en liaison avec l’art. 13 de la
 Convention d’extradition simplifiée de l’UE
 Conformément à l’art. 9 en liaison avec l’art. 13 de la Convention d’extradition
-simplifiée de l’UE, la Confédération suisse déclare que les art. 14 et 15 de la
-Convention européenne d’extradition ne sont pas applicables lorsque la personne
-concernée, conformément à l’art. 7 de la Convention d’extradition simplifiée de
-l’UE, consent à l’extradition simplifiée et renonce expressément au bénéfice de la
-règle de la spécialité.
+simplifiée de l’UE, la Confédération suisse déclare que les art. 14 et 15 de la Convention européenne d’extradition ne sont pas applicables lorsque la personne concernée, conformément à l’art. 7 de la Convention d’extradition simplifiée de l’UE,
+consent à l’extradition simplifiée et renonce expressément au bénéfice de la règle de
+la spécialité.
 
-Déclaration concernant l’art. 12, par. 3 de la Convention d’extradition
-simplifiée de l’UE
+Déclaration
+concernant l’art. 12, par. 3 de la Convention
+d’extradition simplifiée de l’UE
 Conformément à l’art. 12, par. 3 de la Convention d’extradition simplifiée de l’UE,
 la Confédération suisse déclare qu’elle pourra appliquer la procédure d’extradition
 simplifiée même lorsque la personne concernée aura donné son consentement après
 l’expiration du délai fixé à cet effet ou après réception d’une demande d’extradition
 en bonne et due forme.
 
-Déclaration concernant l’art. 15 de la Convention d’extradition
-simplifiée de l’UE
+Déclaration
+concernant l’art. 15 de la Convention d’extradition simplifiée de l’UE
 Conformément à l’art. 15 de la Convention d’extradition simplifiée de l’UE, la
 Confédération suisse déclare que l’Office fédéral de la justice du Département
 fédéral de justice et police est l’autorité compétente pour ce qui touche à l’extradition et au transit.
 
 34
 
-Mise en oeuvre, application et développement de l'acquis de Schengen Ac. avec l'UE et la CE
+Mise en oeuvre, application et développement de l'acquis de Schengen.
+Ac. avec l’UE et la CE
 
-0.360.268.1
+0.362.31
+
+Déclaration
+de la Suisse relative à l’art. 41, par. 9, de la Convention d’application
+de l’accord de Schengen (CAAS)
+Conformément à l’art. 41, par. 9, de la Convention d’application de l’accord de
+Schengen du 19 juin 1990 (CAAS), la Confédération suisse déclare que les modalités d’exercice de la poursuite sur son territoire, pour les Etats participent à Schengen
+avec lesquels elle a une frontière commune, sont les suivantes:
+–
+
+pour l’Allemagne:
+Les agents poursuivants allemands disposent du droit d’interpellation en vertu de l’art. 41, par. 2, let. b, CAAS. La poursuite est autorisée dans le cas
+d’une infraction pouvant donner lieu à une extradition au sens de l’art. 41,
+par. 4, let. b, CAAS. La poursuite n’est assujettie à aucune limitation dans
+l’espace ou dans le temps, au sens de l’art. 41, par. 3, let. b CAAS.
+L’exercice de ces droits se fonde sur les dispositions de l’acquis de Schengen, ainsi que sur l’Accord du 27 avril 1999 entre la Confédération suisse et
+la République fédérale d’Allemagne relatif à la coopération transfrontalière
+en matière policière et judiciaire (Accord entre la Suisse et l’Allemagne en
+matière de police; RS 0.360.136.1).
+
+–
+
+pour la France:
+Conformément à l’art. 41, par. 2, let. a, CAAS, les agents poursuivants français ne disposent pas du droit d’interpellation. La poursuite est autorisée
+dans le cas d’une infraction figurant dans la liste visée à l’art. 41, par. 4,
+let. a, CAAS. La poursuite n’est assujettie à aucune limitation dans l’espace
+ou dans le temps, au sens de l’art. 41, par. 3, let. b CAAS.
+
+–
+
+pour l’Italie:
+Les agents poursuivants italiens disposent du droit d’interpellation en vertu
+de l’art. 41, par. 2, let. b, CAAS. La poursuite est autorisée dans le cas d’une
+infraction pouvant donner lieu à une extradition au sens de l’art. 41, par. 4,
+let. b, CAAS. La poursuite n'est assujettie à aucune limitation dans le temps,
+mais n’est autorisée que dans une bande de territoire de 30 km à partir de la
+frontière suisse entre la Suisse et l’Italie.
+
+–
+
+pour l’Autriche:
+Les agents poursuivants autrichiens disposent du droit d’interpellation en
+vertu de l’art. 41, par. 2, let. b, CAAS. La poursuite est autorisée dans le cas
+d’une infraction pouvant donner lieu à une extradition au sens de l’art. 41,
+par. 4, let. b, CAAS. La poursuite n’est assujettie à aucune limitation dans
+l’espace ou dans le temps, au sens de l’art. 41, par. 3, let. b CAAS.
+L’exercice de ces droits se fonde sur les dispositions de l’acquis de Schengen, ainsi que sur l’Accord du 27 avril 1999 entre la Confédération suisse, la
+République d’Autriche et la Principauté de Liechtenstein concernant la
+coopération transfrontalière des autorités compétentes en matière de sécurité
+et de douane (RS 0.360.163.1).
+
+35
+
+0.362.31
+
+Coopération avec l’UE
 
 Déclaration commune
 sur les réunions conjointes des comités mixtes
@@ -1675,10 +1776,4 @@ leur présidence et de l’exercer tour à tour dans l’ordre alphabétique de 
 compter de l’entrée en vigueur de l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur l’association de la Confédération suisse
 à la mise en œuvre, à l’application et au développement de l’acquis de Schengen.
 
-35
-
-0.360.268.1
-
 36
-
-Coopération entre les autorités de police

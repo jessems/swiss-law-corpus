@@ -4,14 +4,14 @@ sr: "0.362.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/113"
 title: "Abkommen vom 26. Oktober 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/113/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-113-20080301-de-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/113/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-113-20081212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Originaltext
 
-0.360.268.1
+0.362.31
 
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft, der
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20041
 Schweizerische Ratifikationsurkunde hinterlegt am 20. März 2006
 In Kraft getreten am 1. März 2008
 
-(Stand am 1. März 2008)
+(Stand am 12. Dezember 2008)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -57,7 +57,7 @@ ABl. L 176 vom 10.7.1999, S. 35.
 
 1
 
-0.360.268.1
+0.362.31
 
 Zusammenarbeit der Polizeibehörden
 
@@ -99,9 +99,9 @@ SR 0.101
 ABl. L 131 vom 1.6.2000, S. 43 und ABl. L 64 vom 7.3.2002, S. 20.
 
 Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
+des Schengen-Besitzstands. Abk. mit der EU und EG
 
-0.360.268.1
+0.362.31
 
 in der Erwägung, dass das ordnungsgemässe Funktionieren des Schengen-Besitzstands verlangt, dass dieses Abkommen und die Übereinkünfte zwischen den verschiedenen bei der Umsetzung und Entwicklung des Schengen-Besitzstands assoziierten beziehungsweise an der Umsetzung und Entwicklung dieses Besitzstands
 teilnehmenden Parteien, in denen die Beziehungen dieser Parteien untereinander
@@ -116,30 +116,32 @@ der gemeinschaftliche Besitzstand betreffend die Festlegung der Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem
 Mitgliedstaat gestellten Asylantrags sowie betreffend die Einrichtung von «Eurodac» gleichzeitig in Kraft gesetzt werden müssen,
 sind wie folgt übereingekommen:
+
 Art. 1
 1. Die Schweizerische Eidgenossenschaft (nachstehend «Schweiz» genannt) wird
 bei der Tätigkeit der Europäischen Gemeinschaft und der Europäischen Union in
-den Bereichen, die Gegenstand der in den Anhängen A und B genannten Bestimmungen sind sowie bei der Weiterentwicklung dieser Bestimmungen assoziiert.
+den Bereichen, die Gegenstand der in den Anhängen A und B genannten Bestimmungen sind, sowie bei der Weiterentwicklung dieser Bestimmungen assoziiert.
 2. Dieses Abkommen begründet gegenseitige Rechte und Pflichten gemäss den in
 ihm vorgesehenen Verfahren.
 Art. 2
 1. Die in Anhang A aufgeführten Bestimmungen des Schengen-Besitzstands, die für
 die Mitgliedstaaten der Europäischen Union (nachstehend «Mitgliedstaaten» genannt) gelten, werden von der Schweiz umgesetzt und angewendet.
 2. Die in Anhang B aufgeführten Bestimmungen der Rechtsakte der Europäischen
-Union und der Europäischen Gemeinschaft werden, soweit sie entsprechende Bestimmungen des am 19. Juni 1990 in Schengen unterzeichneten Übereinkommens
-zur Durchführung des Übereinkommens betreffend den schrittweisen Abbau der
-Kontrollen an den gemeinsamen Grenzen (nachstehend «Schengener Durchführungsübereinkommen» genannt) ersetzen und/oder weiterentwickeln oder aufgrund
-des genannten Übereinkommens angenommen worden sind, von der Schweiz umgesetzt und angewendet.
+Union und der Europäischen Gemeinschaft werden, soweit sie entsprechende Bestimmungen des am 19. Juni 1990 in Schengen unterzeichneten Übereinkommens zur
+Durchführung des Übereinkommens betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen (nachstehend «Schengener Durchführungsübereinkommen» genannt) ersetzen und/oder weiterentwickeln oder aufgrund des
+
 5
 
 SR 0.142.392.68
 
 3
 
-0.360.268.1
+0.362.31
 
 Zusammenarbeit der Polizeibehörden
 
+genannten Übereinkommens angenommen worden sind, von der Schweiz umgesetzt
+und angewendet.
 3. Die Rechtsakte und Massnahmen, die von der Europäischen Union und der Europäischen Gemeinschaft zur Änderung oder Ergänzung der in den Anhängen A und B
 genannten Bestimmungen angenommen werden, auf die die in diesem Abkommen
 vorgesehenen Verfahren Anwendung fanden, werden von der Schweiz, unbeschadet
@@ -180,16 +182,15 @@ deren Umsetzung Stellung zu nehmen.
 
 3. Die auf Ministerebene stattfindenden Tagungen des Gemischten Ausschusses
 werden vom Gemischten Ausschuss auf Ebene der hochrangigen Beamten vorbereitet.
-
-4
+4. Der Vertreter der Schweizer Regierung ist berechtigt, zu Fragen, die Gegenstand
+des Artikels 1 sind, im Gemischten Ausschuss Anregungen vorzutragen. Im An4
 
 Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
+des Schengen-Besitzstands. Abk. mit der EU und EG
 
-0.360.268.1
+0.362.31
 
-4. Der Vertreter der Schweizer Regierung ist berechtigt, zu Fragen, die Gegenstand
-des Artikels 1 sind, im Gemischten Ausschuss Anregungen vorzutragen. Im Anschluss an eine Aussprache kann die Kommission oder ein Mitgliedstaat derartige
+schluss an eine Aussprache kann die Kommission oder ein Mitgliedstaat derartige
 Anregungen prüfen, um gegebenenfalls im Hinblick auf die Annahme eines Rechtsakts oder einer Massnahme der Europäischen Gemeinschaft oder der Europäischen
 Union gemäss den für die Europäische Union geltenden Bestimmungen einen Vorschlag zu unterbreiten oder eine Initiative zu ergreifen.
 Art. 5
@@ -210,26 +211,28 @@ Zeitraum gebührend berücksichtigt, den sie für die Erfüllung ihrer verfassun
 2. a)
 
 Der Rat notifiziert der Schweiz unverzüglich die Annahme der Rechtsakte
-oder Massnahmen nach Absatz 1, auf die die in diesem Abkommen vorgesehenen Verfahren angewendet wurden. Die Schweiz entscheidet, ob sie deren Inhalt akzeptiert und in ihre innerstaatliche Rechtsordnung umsetzt. Der
-diesbezügliche Beschluss wird dem Rat und der Kommission innerhalb von
-30 Tagen nach Annahme der betreffenden Rechtsakte oder Massnahmen notifiziert.
+oder Massnahmen nach Absatz 1, auf die die in diesem Abkommen vorgesehenen Verfahren angewendet wurden. Die Schweiz entscheidet, ob sie
+deren Inhalt akzeptiert und in ihre innerstaatliche Rechtsordnung umsetzt.
+Der diesbezügliche Beschluss wird dem Rat und der Kommission innerhalb
+von 30 Tagen nach Annahme der betreffenden Rechtsakte oder Massnahmen
+notifiziert.
 
-5
-
-0.360.268.1
 b)
-
-Zusammenarbeit der Polizeibehörden
 
 Kann der Inhalt eines solchen Rechtsakts oder einer solchen Massnahme für
 die Schweiz erst nach Erfüllung ihrer verfassungsrechtlichen Voraussetzungen rechtsverbindlich werden, so unterrichtet sie den Rat und die Kommission davon zum Zeitpunkt ihrer Notifizierung. Die Schweiz unterrichtet den
 Rat und die Kommission unverzüglich in schriftlicher Form über die Erfüllung aller verfassungsrechtlichen Voraussetzungen. Wird kein Referendum
 ergriffen, so erfolgt die Notifizierung unverzüglich nach Ablauf der Referendumsfrist. Wird ein Referendum ergriffen, so verfügt die Schweiz für die
 Notifizierung über eine Frist von höchstens zwei Jahren ab der Notifizierung
+5
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 durch den Rat. Von dem Zeitpunkt an, der für das Inkrafttreten des betreffenden Rechtsakts oder der betreffenden Massnahme für die Schweiz vorgesehen ist, bis zur Mitteilung über die Erfüllung der verfassungsrechtlichen
 Voraussetzungen wendet die Schweiz den Inhalt des Rechtsakts oder der
 Massnahme, wenn möglich, vorläufig an.
-
 Kann die Schweiz den Inhalt des betreffenden Rechtsakts oder der betreffenden
 Massnahme nicht vorläufig anwenden und führt diese Tatsache zu Schwierigkeiten,
 die das Funktionieren der Schengener Zusammenarbeit beeinträchtigen, so wird die
@@ -247,8 +250,7 @@ die Schweiz ihren Beschluss notifiziert, den Inhalt eines Rechtsakts oder einer 
 b)
 
 die Schweiz die Notifizierung nicht innerhalb der in Absatz 2 Buchstabe a)
-oder Absatz 5 Buchstabe a) vorgesehenen Frist von 30 Tagen vornimmt;
-oder
+oder Absatz 5 Buchstabe a) vorgesehenen Frist von 30 Tagen vornimmt; oder
 
 c)
 
@@ -259,15 +261,9 @@ Buchstabe b) sorgt;
 
 wird dieses Abkommen als beendet angesehen, es sei denn, der Gemischte Ausschuss beschliesst innerhalb von 90 Tagen nach sorgfältiger Prüfung der Möglichkeiten zur Fortsetzung des Abkommens etwas anderes. Die Beendigung dieses
 Abkommens wird drei Monate nach Ablauf der Frist von 90 Tagen rechtswirksam.
+5. a)
 
 6
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
-5. a)
 
 Bewirken Bestimmungen eines neuen Rechtsakts oder einer neuen Massnahme, dass die Mitgliedstaaten die Erledigung von Rechtshilfeersuchen in
 Strafsachen oder die Anerkennung von Anordnungen zur Durchsuchung
@@ -276,11 +272,16 @@ nicht mehr den Bedingungen des Artikels 51 des Schengener Durchführungsüberein
 der Kommission innerhalb der in Absatz 2 Buchstabe a) festgelegten Frist
 von 30 Tagen notifizieren, dass sie den Inhalt dieser Bestimmungen nicht
 akzeptiert und diese nicht in ihre innerstaatliche Rechtsordnung umsetzt,
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
+
 soweit diese Bestimmungen auf Ersuchen um oder Anordnungen zur Durchsuchung und Beschlagnahme in Bezug auf Ermittlungen oder Verfolgungen
 von strafbaren Handlungen im Bereich der direkten Steuern Anwendung
 finden, die, falls in der Schweiz begangen, nach schweizerischem Recht
 nicht mit einer Freiheitsstrafe bedroht wären. In diesem Fall wird dieses Abkommen entgegen Absatz 4 nicht als beendet angesehen.
-
 b)
 
 Auf Antrag eines seiner Mitglieder tritt der Gemischte Ausschuss spätestens
@@ -306,19 +307,19 @@ Art. 9
 1. Die Schweiz legt dem Gemischten Ausschuss jährlich einen Bericht darüber vor,
 wie ihre Verwaltungsbehörden und Gerichte die in Artikel 2 genannten Bestimmungen – gegebenenfalls im Sinne der Auslegung des Gerichtshofs – angewendet und
 ausgelegt haben.
-
-7
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 2. Ist der Gemischte Ausschuss innerhalb von zwei Monaten, nachdem ihm eine
 wesentliche Abweichung zwischen der Rechtsprechung des Gerichthofs und derjenigen der schweizerischen Gerichte oder eine wesentliche Abweichung zwischen
 den Behörden der betroffenen Mitgliedstaaten und den schweizerischen Behörden in
 Bezug auf die Anwendung der in Artikel 2 genannten Bestimmungen zur Kenntnis
 gebracht worden ist, nicht in der Lage, eine einheitliche Anwendung und Auslegung
 sicherzustellen, so wird das Verfahren nach Artikel 10 angewendet.
+
+7
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 Art. 10
 1. Kommt es zu einem Streit über die Anwendung dieses Abkommens oder zu einer
 Situation nach Artikel 9 Absatz 2, so wird die Angelegenheit offiziell als Streitigkeit
@@ -346,20 +347,20 @@ nicht zulasten des Gesamthaushalts der Europäischen Gemeinschaften, sondern
 unmittelbar zulasten der teilnehmenden Mitgliedstaaten gehen, trägt die Schweiz zu
 diesen Kosten im Verhältnis des Prozentsatzes ihres Bruttoinlandsprodukts zum
 Bruttoinlandsprodukt aller teilnehmenden Staaten bei.
-
-8
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
 In Fällen, in denen die operativen Kosten zulasten des Gesamthaushalts der Europäischen Gemeinschaften gehen, beteiligt sich die Schweiz an diesen Kosten, indem sie
 im Verhältnis des Prozentsatzes ihres Bruttoinlandsprodukts zum Bruttoinlandsprodukt aller teilnehmenden Staaten einen Jahresbeitrag zum genannten Haushalt
 leistet.
 4. Die Schweiz ist berechtigt, die von der Kommission oder im Rat ausgearbeiteten
 Dokumente betreffend dieses Abkommen zu erhalten und auf den Tagungen des
 Gemischten Ausschusses eine Verdolmetschung in eine von ihr gewählte Amtssprache der Organe der Europäischen Gemeinschaften zu verlangen.
+
+8
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
+
 Art. 12
 1. Dieses Abkommen berührt in keiner Weise die Abkommen zwischen der Europäischen Gemeinschaft und der Schweiz sowie die Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweiz andererseits.
 2. Dieses Abkommen berührt nicht die Übereinkünfte zwischen der Schweiz einerseits und einem Mitgliedstaat oder mehreren Mitgliedstaaten andererseits, soweit
@@ -379,19 +380,6 @@ Gemeinschaft beigefügt wurde.
 Königreich Norwegen über die Begründung gegenseitiger Rechte und Pflichten
 aufgrund ihrer jeweiligen Assoziierungen bei der Umsetzung, Anwendung und
 Entwicklung des Schengen-Besitzstands7.
-
-6
-7
-
-SR 0.360.314.1
-SR 0.360.598.1
-
-9
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 Art. 14
 1. Dieses Abkommen tritt einen Monat nach dem Tag in Kraft, an dem der Generalsekretär des Rates als Verwahrer dieses Abkommens feststellt, dass alle förmlichen
 Erfordernisse in Bezug auf die Zustimmung durch die Vertragsparteien oder im
@@ -401,6 +389,18 @@ gelten vorläufig vom Zeitpunkt der Unterzeichnung dieses Abkommens an.
 3. Für Rechtsakte oder Massnahmen, die nach der Unterzeichnung dieses Abkommens, aber vor dessen Inkrafttreten angenommen werden, beginnt die in Artikel 7
 Absatz 2 Buchstabe a) letzter Satz genannte Frist von 30 Tagen mit dem Tag des
 Inkrafttretens dieses Abkommens.
+6
+7
+
+SR 0.362.33
+SR 0.362.32
+
+9
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 Art. 15
 1. Die in den Anhängen A und B genannten Bestimmungen sowie die nach Artikel 2 Absatz 3 bereits angenommenen Bestimmungen werden für die Schweiz zu
 dem Zeitpunkt in Kraft gesetzt, der vom Rat durch einstimmigen Beschluss seiner
@@ -426,20 +426,20 @@ durch diese Bestimmungen gebunden sind, andererseits.
 4. Dieses Abkommen wird ferner nur angewendet, wenn das Abkommen zwischen
 der Europäischen Gemeinschaft und der Schweiz über die Kriterien und Verfahren
 zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder der Schweiz gestellten Asylantrags angewendet wird.
-
-10
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
 Art. 16
 1. Liechtenstein kann diesem Abkommen beitreten.
 2. Der Beitritt Liechtensteins wird in einem Protokoll zu diesem Abkommen geregelt; darin werden alle Folgen eines solchen Beitritts aufgeführt, einschliesslich die
 Rechte und Pflichten, die zwischen Liechtenstein und der Schweiz sowie zwischen
 Liechtenstein einerseits und der Europäischen Union, der Europäischen Gemeinschaft und denjenigen ihrer Mitgliedstaaten, die durch den Schengen-Besitzstand
 gebunden sind, andererseits begründet werden.
+
+10
+
+0.362.31
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
 Art. 17
 1. Dieses Abkommen kann von der Schweiz oder durch einstimmigen Beschluss der
 Mitglieder des Rates gekündigt werden. Eine derartige Kündigung ist dem Verwahrer zu notifizieren. Sie wird sechs Monate nach der Notifizierung rechtswirksam.
@@ -453,13 +453,6 @@ slowenischer, spanischer, tschechischer und ungarischer Sprache abgefasst, wobei
 jeder Wortlaut gleichermassen verbindlich ist.
 2. Die maltesische Sprachfassung des vorliegenden Abkommens wird auf der
 Grundlage eines Briefwechsels der Vertragsparteien beglaubigt. Sie ist gleichermassen verbindlich wie die in Absatz 1 genannten Sprachfassungen.
-
-11
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 Zu Urkund dessen haben die unterzeichneten Bevollmächtigten ihre Unterschriften
 unter dieses Abkommen gesetzt.
 Geschehen zu Luxemburg am 26. Oktober 2004.
@@ -471,22 +464,20 @@ Für die
 Europäische Union:
 
 Micheline Calmy-Rey
+Joseph Deiss
 
 Piet Hein Donner
-
-Joseph Deiss
 
 Für die
 Europäische Gemeinschaft:
 Piet Hein Donner
 António Vitorino
 
-12
+11
 
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
+0.362.31
 
-0.360.268.1
+Zusammenarbeit der Polizeibehörden
 
 Anhang A
 (Art. 2 Abs. 1)
@@ -517,18 +508,17 @@ Artikel 120 – 125 über den Warenverkehr
 Artikel 131 – 133
 Artikel 134
 Artikel 139 – 142
-
-13
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 Schlussakte: Erklärung 2
 Schlussakte: Erklärungen 4, 5 und 6
 Protokoll
 Gemeinsame Erklärung
 Erklärung der Minister und Staatssekretäre
+12
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
 
 Teil 2
 Die Bestimmungen der Übereinkommen und Protokolle über den Beitritt zum Übereinkommen von Schengen und zum Schengener Durchführungsübereinkommen mit
@@ -538,9 +528,6 @@ Königreich Spanien und der Portugiesischen Republik (unterzeichnet am 25. Juni
 Madrid), der Republik Österreich (unterzeichnet am 28. April 1995 in Brüssel) und
 dem Königreich Dänemark, der Republik Finnland und dem Königreich Schweden
 (unterzeichnet am 19. Dezember 1996 in Luxemburg), ausgenommen:
-
-14
-
 1.
 
 Das am 27. November 1990 in Paris unterzeichnete Protokoll über den Beitritt der Regierung der Italienischen Republik zu dem Übereinkommen von
@@ -567,11 +554,6 @@ Regierung des Königreichs Spanien zu dem Übereinkommen von Schengen
 vom 14. Juni 1985 zwischen den Regierungen der Staaten der BeneluxWirtschaftsunion, der Bundesrepublik Deutschland und der Französischen
 Republik betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, in der Fassung des am 27. November 1990 in Paris unterzeichneten Protokolls über den Beitritt der Regierung der Italienischen Republik sowie die dazugehörigen Erklärungen.
 
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
 4.
 
 Die folgenden Bestimmungen des am 25. Juni 1991 in Bonn unterzeichneten
@@ -580,6 +562,12 @@ Die folgenden Bestimmungen des am 25. Juni 1991 in Bonn unterzeichneten
 Regierungen der Staaten der Benelux-Wirtschaftsunion, der Bundesrepublik
 Deutschland und der Französischen Republik betreffend den schrittweisen
 Abbau der Kontrollen an den gemeinsamen Grenzen, dem die Italienische
+13
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 Republik mit dem am 27. November 1990 in Paris unterzeichneten Übereinkommen beigetreten ist, dessen Schlussakte und die dazugehörigen Erklärungen:
 Artikel 1
 Artikel 5 und 6
@@ -587,6 +575,8 @@ Schlussakte, Teil I
 Schlussakte, Teil II, Erklärungen 2 und 3
 Schlussakte, Teil III, Erklärungen 3 und 4
 Erklärung der Minister und Staatssekretäre
+
+14
 
 5.
 
@@ -612,12 +602,6 @@ Schlussakte, Teil II, Erklärungen 2 und 3
 Schlussakte, Teil III, Erklärungen 2, 3, 4 und 5
 Erklärung der Minister und Staatssekretäre
 
-15
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 7.
 
 Das am 6. November 1992 in Madrid unterzeichnete Protokoll über den Beitritt der Regierung der Griechischen Republik zu dem Übereinkommen von
@@ -625,6 +609,11 @@ Schengen vom 14. Juni 1985 zwischen den Regierungen der Staaten der Benelux-Wirt
 den gemeinsamen Grenzen, in der Fassung des am 27. November 1990 in
 Paris unterzeichneten Protokolls über den Beitritt der Regierung der Italienischen Republik sowie der am 25. Juni 1991 in Bonn unterzeichneten Protokolle über den Beitritt der Regierungen der Portugiesischen Republik und
 des Königreichs Spanien, sowie die dazugehörigen Erklärungen.
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
 
 8.
 
@@ -655,29 +644,27 @@ Regierungen der Staaten der Benelux-Wirtschaftsunion, der Bundesrepublik
 Deutschland und der Französischen Republik betreffend den schrittweisen
 Abbau der Kontrollen an den gemeinsamen Grenzen, dem die Italienische
 Republik, das Königreich Spanien und die Portugiesische Republik sowie
-die Griechische Republik jeweils mit den Übereinkommen vom 27. Novem16
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
-ber 1990, vom 25. Juni 1991 und vom 6. November 1992 beigetreten sind,
+die Griechische Republik jeweils mit den Übereinkommen vom 27. November 1990, vom 25. Juni 1991 und vom 6. November 1992 beigetreten sind,
 sowie dessen Schlussakte:
 Artikel 1
 Artikel 5 und 6
 Schlussakte, Teil I
 Schlussakte, Teil II, Erklärung 2
 Schlussakte, Teil III
+
+15
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 11. Das am 19. Dezember 1996 in Luxemburg unterzeichnete Protokoll über den
 Beitritt der Regierung des Königreichs Dänemark zu dem Übereinkommen
 von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der
 Kontrollen an den gemeinsamen Grenzen sowie die dazugehörige Erklärung.
 12. Die folgenden Bestimmungen des am 19. Dezember 1996 in Luxemburg unterzeichneten Übereinkommens über den Beitritt des Königreichs Dänemark
 zu dem am 19. Juni 1990 in Schengen unterzeichneten Übereinkommen zur
-Durchführung des Übereinkommens von Schengen vom 14. Juni 1985
-betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen
-Grenzen, dessen Schlussakte sowie die dazugehörigen Erklärungen:
+Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, dessen Schlussakte sowie die dazugehörigen Erklärungen:
 Artikel 1
 Artikel 7 und 8
 Schlussakte, Teil I
@@ -689,32 +676,28 @@ Beitritt der Regierung der Republik Finnland zu dem Übereinkommen von
 Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen sowie die dazugehörige Erklärung.
 14. Die folgenden Bestimmungen des am 19. Dezember 1996 in Luxemburg unterzeichneten Übereinkommens über den Beitritt der Republik Finnland zu
 dem am 19. Juni 1990 in Schengen unterzeichneten Übereinkommen zur
-Durchführung des Übereinkommens von Schengen vom 14. Juni 1985
-betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen
-Grenzen, dessen Schlussakte sowie die dazugehörige Erklärung:
+Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, dessen Schlussakte sowie die dazugehörige Erklärung:
 Artikel 1
 Artikel 6 und 7
 Schlussakte, Teil I
 Schlussakte, Teil II, Erklärung 2
 Schlussakte, Teil III, mit Ausnahme der Erklärung über die Ålandinseln
 Erklärung der Minister und Staatssekretäre
-
-17
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 15. Das am 19. Dezember 1996 in Luxemburg unterzeichnete Protokoll über den
 Beitritt der Regierung des Königreichs Schweden zu dem Übereinkommen
 von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der
 Kontrollen an den gemeinsamen Grenzen und die dazugehörige Erklärung.
 16. Die folgenden Bestimmungen des am 19. Dezember 1996 in Luxemburg unterzeichneten Übereinkommens über den Beitritt des Königreichs Schweden
 zu dem am 19. Juni 1990 in Schengen unterzeichneten Übereinkommen zur
-Durchführung des Übereinkommens von Schengen vom 14. Juni 1985
-betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen
-Grenzen, dessen Schlussakte sowie die dazugehörige Erklärung:
+Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, dessen Schlussakte sowie die dazugehörige Erklärung:
 Artikel 1
+16
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
+
 Artikel 6 und 7
 Schlussakte, Teil I
 Schlussakte, Teil II, Erklärung 2
@@ -769,13 +752,6 @@ SCH/Com-ex (94) 16 rev.
 
 Beschaffung der gemeinsamen Ein- und Ausreisestempel
 
-18
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
 SCH/Com-ex (94) 17, 4. rev.
 22.12.1994
 
@@ -798,6 +774,11 @@ SCH/Com-ex (94) 29, 2. rev.
 22.12.1994
 
 Inkraftsetzen des Schengener Durchführungsübereinkommens vom 19. Juni 1990
+17
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
 
 SCH/Com-ex (95) PV 1, 1. rev.
 (Punkt 8)
@@ -863,12 +844,6 @@ Abstempelung der Pässe der Visumantragsteller
 
 Visa – Aussengrenzen – SIS
 
-19
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 Visa
 SCH/Com-ex (98) 26 Def.
 16.9.1998
@@ -895,9 +870,19 @@ Aktionsplan zur Bekämpfung der illegalen
 Einwanderung
 
 SCH/Com-ex (98) 51, 3. rev.
+
+Grenzüberschreitende polizeiliche Zusammen-
+
+18
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
+
 16.12.1998
 
-Grenzüberschreitende polizeiliche Zusammenarbeit bei der Verhütung und Aufklärung von
+arbeit bei der Verhütung und Aufklärung von
 Straftaten auf Ersuchen
 
 SCH/Com-ex (98) 52
@@ -960,13 +945,6 @@ Aufhebung von Altfassungen des Gemeinsamen Handbuchs und der Gemeinsamen
 Konsularischen Instruktion und Annahme der
 Neufassungen
 
-20
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
 SCH/Com-ex (99) 14
 28.4.1999
 
@@ -984,10 +962,15 @@ Erklärung
 Gegenstand
 
 SCH/Com-ex (96) decl. 5
-18.4.1996
 
 Bestimmung des Begriffs «Drittausländer»
+19
 
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
+18.4.1996
 SCH/Com-ex (96) decl. 6, 2. rev.
 26.6.1996
 
@@ -1015,11 +998,12 @@ SCH/C (99) 25
 Allgemeine Grundsätze zur Entlohnung von
 Informanten und V-Personen
 
-21
+20
 
-0.360.268.1
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
 
-Zusammenarbeit der Polizeibehörden
+0.362.31
 
 Anhang B
 (Art. 2 Abs. 2)
@@ -1050,18 +1034,16 @@ Absatz 2 des Übereinkommens zur Durchführung des Übereinkommens von Schengen 
 gemeinsamen Grenzen (ABl. L 248 vom 3.10.2000, S. 1)
 Beschluss 2000/645/EG des Rates vom 17. Oktober 2000 zur Berichtigung des im
 Beschluss des Schengener Exekutivausschusses SCH/Com-ex (94) 15 Rev. enthaltenen Schengen-Besitzstands (ABl. L 272 vom 25.10.2000, S. 24)
-
-22
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
 Verordnung (EG) Nr. 539/2001 des Rates vom 15. März 2001 zur Aufstellung der
 Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen
 im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind (ABl. L 81 vom 21.3.2001, S. 1),
 geändert durch die Verordnung (EG) Nr. 2414/2001 des Rates vom 7. Dezember
+21
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 2001 (ABl. L 327 vom 12.12.2001, S. 1) und die Verordnung (EG) Nr. 453/2003 des
 Rates vom 6. März 2003 (ABl. L 69 vom 13.3.2003, S. 10)
 Entscheidung 2001/329/EG des Rates vom 24. April 2001 zur Aktualisierung des
@@ -1095,15 +1077,16 @@ Schengener Informationssystems der zweiten Generation (SIS II) (ABl. L 328 vom
 Entscheidung 2002/44/EG des Rates vom 20. Dezember 2001 zur Änderung von
 Teil VII und Anhang 12 der Gemeinsamen Konsularischen Instruktion sowie der
 Anlage 14a des Gemeinsamen Handbuchs (ABl L 20 vom 23.1.2002, S. 5)
-23
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 Verordnung (EG) Nr. 333/2002 des Rates vom 18. Februar 2002 über die einheitliche Gestaltung des Formblatts für die Anbringung eines Visums, das die Mitgliedstaaten den Inhabern eines von dem betreffenden Mitgliedstaat nicht anerkannten
 Reisedokuments erteilen (ABl. L 53 vom 23.2.2002, S. 4) und Entscheidung der
 Kommission vom 12. August 2002 zur Festsetzung der ergänzenden technischen
+22
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
+
 Spezifikationen für die einheitliche Gestaltung des Formblatts für die Anbringung
 eines Visums, das die Mitgliedstaaten den Inhabern eines von dem betreffenden
 Mitgliedstaat nicht anerkannten Reisedokuments erteilen (nicht veröffentlicht)
@@ -1138,17 +1121,16 @@ zwischen den Mitgliedstaaten der Europäischen Union (ABl. C 313 vom
 vom 27. Februar 2003 zur Festlegung der Bestimmungen im Übereinkommen von
 1995 über das vereinfachte Auslieferungsverfahren zwischen den Mitgliedstaaten
 der Europäischen Union und der Bestimmungen im Übereinkommen von 1996 über
-24
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
-0.360.268.1
-
 die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union, die eine
 Weiterentwicklung des Schengen-Besitzstands im Sinne des Übereinkommens über
 die Assoziierung der Republik Island und des Königreichs Norwegen bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands darstellen (ABl.
 L 67 vom 12.3.2003, S. 25)*
+23
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 Beschluss 2003/170/JI des Rates vom 27. Februar 2003 über die gemeinsame Inanspruchnahme von Verbindungsbeamten, die von den Strafverfolgungsbehörden der
 Mitgliedstaaten entsandt sind [ausgenommen Artikel 8] (ABl. L 67 vom 12.3.2003,
 S. 27)
@@ -1179,16 +1161,17 @@ Luftweg (ABl. L 321 vom 6.12.2003, S. 26)
 Entscheidung 2004/14/EG des Rates vom 22. Dezember 2003 zur Änderung des
 Teils V Nummer 3 der Gemeinsamen Konsularischen Instruktion (ABl. L 5 vom
 9.1.2004, S. 74)
-25
-
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
-
 Entscheidung 2004/15/EG des Rates vom 22. Dezember 2003 zur Änderung des
 Teils II Nummer 1.2 der Gemeinsamen Konsularischen Instruktion und zur Aufnahme einer neuen Anlage in diese Instruktionen (ABl. L 5 vom 9.1.2004, S. 76)
 Entscheidung 2004/17/EG des Rates vom 22. Dezember 2003 zur Änderung des
 Teils V Nummer 1.4 der Gemeinsamen Konsularischen Instruktion und des Teils I
+24
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
+
 Nummer 4.1.2 des Gemeinsamen Handbuchs zur Aufnahme des Nachweises einer
 Reisekrankenversicherung in die Liste der für die Erteilung eines einheitlichen
 Einreisevisums erforderlichen Belege (ABl. L 5 vom 9.1.2004, S. 79)
@@ -1215,12 +1198,11 @@ Entscheidung 2004/581/EG des Rates vom 29. April 2004 zur Festlegung der Mindest
 S. 119)
 Entscheidung 2004/512/EG des Rates vom 8. Juni 2004 zur Einrichtung des VisaInformationssystems (VIS) (ABl. L 213 vom 15.6.2004, S. 5)
 
-26
+25
 
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
+0.362.31
 
-0.360.268.1
+Zusammenarbeit der Polizeibehörden
 
 Schlussakte
 
@@ -1272,20 +1254,21 @@ Für die
 Europäische Union:
 
 Micheline Calmy-Rey
+Joseph Deiss
 
 Piet Hein Donner
-
-Joseph Deiss
 
 Für die
 Europäische Gemeinschaft:
 Piet Hein Donner
 António Vitorino
-27
 
-0.360.268.1
+26
 
-Zusammenarbeit der Polizeibehörden
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
 
 Gemeinsame Erklärungen der Vertragsparteien
 Gemeinsame Erklärung der Vertragsparteien zur Anhörung
@@ -1314,12 +1297,11 @@ oder einschränken können.
 Verweigert die Schweiz in einem besonderen Fall ihre Zustimmung zu einem Ersuchen eines Mitgliedstaats gemäss den vorgenannten Bestimmungen, so hat sie ihre
 Entscheidung schriftlich zu begründen.
 
-28
+27
 
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
+0.362.31
 
-0.360.268.1
+Zusammenarbeit der Polizeibehörden
 
 Andere Erklärungen
 Erklärung der Schweiz
@@ -1365,17 +1347,19 @@ Die Schweiz verpflichtet sich, ihre anlässlich der Ratifizierung des Europäisc
 Auslieferungsübereinkommens vom 13. Dezember 19578 und des Europäischen
 Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 19599 angebrachten Vorbehalte und Erklärungen nicht geltend zu machen, soweit sie mit dem
 vorliegenden Abkommen unvereinbar sind.
+
 8
 9
+
+28
 
 SR 0.353.1
 SR 0.351.1
 
-29
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
 
-0.360.268.1
-
-Zusammenarbeit der Polizeibehörden
+0.362.31
 
 Erklärung der Europäischen Kommission
 zur Übermittlung von Vorschlägen
@@ -1402,6 +1386,12 @@ dem Ausschuss nach Artikel 5 des Beschlusses 2001/886/JI des Rates vom
 des Rates vom 6. Dezember 2001; beide Rechtsakte betreffen die Entwicklung des Schengener Informationssystems der zweiten Generation (SIS II)
 («SIS-II-Ausschuss»).
 
+29
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
+
 Vereinbarte Niederschrift
 zu den Verhandlungen über das Abkommen zwischen
 der Schweizerischen Eidgenossenschaft, der Europäischen Union
@@ -1418,14 +1408,7 @@ den Europäischen Gemeinschaften eingerichtet werden, um die Schweiz
 über den Stand der Verfahren betreffend die Annahme einschlägiger Rechtsakte und Massnahmen der Europäischen Union zu unterrichten, damit die
 Schweiz das Verfahren zur Übernahme der Weiterentwicklungen des Besitzstands so rasch wie möglich einleiten kann,
 
-30
-
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
-
 –
-
-0.360.268.1
 
 stellen in Bezug auf Anhang B, Richtlinie 91/477/EWG des Rates vom
 18. Juni 1991 über die Kontrolle des Erwerbs und des Besitzes von Waffen
@@ -1445,11 +1428,12 @@ das Interesse an der Entwicklung von Möglichkeiten zur Beteiligung der
 Schweiz an den Arbeiten von Eurojust und, falls möglich, des Europäischen
 Justiziellen Netzes.
 
-31
+30
 
-0.360.268.1
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
 
-Zusammenarbeit der Polizeibehörden
+0.362.31
 
 Erklärungen und Mitteilungen der Schweiz zum Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und der
@@ -1458,8 +1442,6 @@ Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands10
 
 10
-
-32
 
 –
 
@@ -1514,20 +1496,27 @@ Umständen);
 
 –
 
-Erklärung zu Artikel 15 EU-ÜvAusl (zuständige Behörde für die Inhaftnahme bei Auslieferungsersuchen und für die Durchlieferung).
+Erklärung zu Artikel 15 EU-ÜvAusl (zuständige Behörde für die Inhaftnahme bei Auslieferungsersuchen und für die Durchlieferung);
 
-Ergänzung der Schlussakte, in Kraft seit 1. März 2008 (AS 2008 5391).
+–
 
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
+Erklärung der Schweiz zu Artikel 41 Absatz 9 des Schengener Durchführungsübereinkommens (SDÜ)
 
-0.360.268.1
+Ergänzungen der Schlussakte, in Kraft seit 1. März 2008 (AS 2008 5391) und in Kraft seit
+12. Dez. 2008 (AS 2008 5627).
+
+31
+
+0.362.31
+
+Zusammenarbeit der Polizeibehörden
 
 Erklärung zu Artikel 55 Absatz 1 und 2 SDÜ
 Gemäss Artikel 55 Absatz 1 und 2 SDÜ erklärt die Schweizerische Eidgenossenschaft, in folgenden Fällen nicht an Artikel 54 SDÜ gebunden zu sein:
 –
 
-wenn die Tat, die dem ausländischen Urteil zugrunde lag, ganz oder teilweise in ihrem Hoheitsgebiet begangen wurde; im letzteren Fall gilt diese Ausnahme jedoch nicht, wenn diese Tat teilweise im Hoheitsgebiet der Vertragspartei begangen wurde, in dem das Urteil ergangen ist;
+wenn die Tat, die dem ausländischen Urteil zugrunde lag, ganz oder teilweise in ihrem Hoheitsgebiet begangen wurde; im letzteren Fall gilt diese
+Ausnahme jedoch nicht, wenn diese Tat teilweise im Hoheitsgebiet der Vertragspartei begangen wurde, in dem das Urteil ergangen ist;
 
 –
 
@@ -1566,14 +1555,15 @@ kantonalem oder eidgenössischem Recht strafbare Handlungen verfolgen und nach
 Abschluss der Untersuchung die Eröffnung eines Gerichtsverfahrens beantragen
 können, das zu einer strafrechtlichen Verurteilung führen kann.
 
-33
+32
 
-0.360.268.1
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
 
-Zusammenarbeit der Polizeibehörden
+0.362.31
 
-Erklärung zu Artikel 6 und Artikel 6 Absatz 8 i.V.m. Artikel 24 Absatz
-1 Buchstabe b EU-RhÜ
+Erklärung zu Artikel 6 und Artikel 6 Absatz 8 i.V.m. Artikel 24
+Absatz 1 Buchstabe b EU-RhÜ
 Gemäss Artikel 24 EU-RhÜ erklärt die Schweizerische Eidgenossenschaft, dass das
 Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements die
 zentrale Behörde für die Zwecke der Anwendung des Artikels 6 EU-RhÜ sowie die
@@ -1596,8 +1586,7 @@ beginnt.
 
 Erklärung zu Artikel 6 Absatz 3 EU-AuslÜ
 Gemäss Artikel 6 Absatz 3 EU-AuslÜ erklärt die Schweizerische Eidgenossenschaft, dass sie die Auslieferung wegen fiskalischer strafbarer Handlungen nur
-wegen Handlungen bewilligt, die strafbare Handlungen auf dem Gebiet der
-Verbrauchsteuern, der Mehrwertsteuer oder des Zolls darstellen können.
+wegen Handlungen bewilligt, die strafbare Handlungen auf dem Gebiet der Verbrauchsteuern, der Mehrwertsteuer oder des Zolls darstellen können.
 
 Mitteilung zu Artikel 13 Absatz 2 EU-AuslÜ
 Gemäss Artikel 13 Absätze 1 und 2 EU-AuslÜ erklärt die Schweizerische Eidgenossenschaft, dass das Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements die für die Zwecke der Auslieferung zuständige zentrale Behörde ist.
@@ -1609,12 +1598,11 @@ mit dem geltenden schweizerischen Recht widerrufen werden können, solange das
 Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements die
 Übergabe dieser Person nicht bewilligt hat.
 
-34
+33
 
-Assoziierung bei der Umsetzung, Anwendung und Entwicklung
-des Schengen-Besitzstands - Abk. mit der EU und EG
+0.362.31
 
-0.360.268.1
+Zusammenarbeit der Polizeibehörden
 
 Erklärung zu Artikel 9 i.V.m. Artikel 13 EU-ÜvAusl
 Gemäss Artikel 9 in Verbindung mit Artikel 13 EU-ÜvAusl erklärt die Schweizerische Eidgenossenschaft, dass die Bestimmungen der Artikel 14 und 15 EU-AuslÜ
@@ -1631,16 +1619,64 @@ Gemäss Artikel 15 EU-ÜvAusl erklärt die Schweizerische Eidgenossenschaft, das
 das Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements die
 für die Belange der Aus- und der Durchlieferung zuständige Behörde ist.
 
+Erklärung der Schweiz zu Artikel 41 Absatz 9 des Schengener
+Durchführungsübereinkommens (SDÜ)
+Gemäss Artikel 41 Absatz 9 des Schengener Durchführungsübereinkommens vom
+19. Juni 1990 (SDÜ) erklärt die Schweizerische Eidgenossenschaft, dass die Modalitäten der Ausübung des Nacheilerechts in ihrem Hoheitsgebiet bezüglich derjenigen
+Schengen-Staaten, mit denen sie eine gemeinsame Grenze hat, wie folgt festgelegt
+wurden:
+–
+
+bezüglich Deutschland:
+Die nacheilenden Beamten Deutschlands verfügen gemäss Artikel 41 Absatz 2 Buchstabe b SDÜ über ein Festhalterecht. Die Nacheile ist zulässig
+bei Vorliegen einer auslieferungsfähigen Straftat gemäss Artikel 41 Absatz 4
+Buchstabe b SDÜ. Die Nacheile kann ohne räumliche oder zeitliche Begrenzung im Sinne von Artikel 41 Absatz 3 Buchstabe b SDÜ ausgeübt werden.
+Die Ausübung dieser Rechte erfolgt nach Massgabe der Bestimmungen des
+Schengen-Besitzstands sowie des Vertrages vom 27. April 1999 zwischen
+der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die grenzüberschreitende polizeiliche und justizielle Zusammenarbeit (Schweizerisch – deutscher Polizeivertrag; SR 0.360.136.1).
+
+–
+
+bezüglich Frankreich:
+Die nacheilenden Beamten Frankreichs verfügen gemäss Artikel 41 Absatz 2
+Buchstabe a SDÜ über kein Festhalterecht. Die Nacheile ist zulässig bei
+Vorliegen einer Katalogstraftat gemäss Artikel 41 Absatz 4 Buchstabe a
+
+34
+
+Assoziierung bei der Umsetzung, Anwendung und Entwicklung
+des Schengen-Besitzstands. Abk. mit der EU und EG
+
+0.362.31
+
+SDÜ. Die Nacheile kann ohne räumliche oder zeitliche Begrenzung im Sinne von Artikel 41 Absatz 3 Buchstabe b SDÜ ausgeübt werden.
+–
+
+bezüglich Italien:
+Die nacheilenden Beamten Italiens verfügen gemäss Artikel 41 Absatz 2
+Buchstabe b SDÜ über ein Festhalterecht. Die Nacheile ist zulässig bei Vorliegen einer auslieferungsfähigen Straftat gemäss Artikel 41 Absatz 4 Buchstabe b SDÜ. Die Nacheile kann ohne zeitliche Beschränkung innerhalb eines Geländestreifens von 30 km ab der schweizerisch-italienischen Grenze
+ausgeübt werden.
+
+–
+
+bezüglich Österreich:
+Die nacheilenden Beamten Österreichs verfügen gemäss Artikel 41 Absatz 2
+Buchstabe b SDÜ über ein Festhalterecht. Die Nacheile ist zulässig bei Vorliegen einer auslieferungsfähigen Straftat gemäss Artikel 41 Absatz 4 Buchstabe b SDÜ. Die Nacheile kann ohne räumliche oder zeitliche Begrenzung
+im Sinne von Artikel 41 Absatz 3 Buchstabe b SDÜ ausgeübt werden. Die
+Ausübung dieser Rechte erfolgt nach Massgabe der Bestimmungen des
+Schengen-Besitzstands sowie des Vertrages vom 27. April 1999 zwischen
+der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem
+Fürstentum Liechtenstein über die grenzüberschreitende Zusammenarbeit
+der Sicherheits- und Zollbehörden (SR 0.360.163.1).
+
 35
 
-0.360.268.1
-Gemeinsame
-zu gemeinsamen Tagungen
+0.362.31
 
 Zusammenarbeit der Polizeibehörden
 
-Erklärung
-
+Gemeinsame Erklärung
+zu gemeinsamen Tagungen
 Die Delegationen, die die Regierungen der Mitgliedstaaten der Europäischen Union
 vertreten,
 die Delegation der Europäischen Kommission,
