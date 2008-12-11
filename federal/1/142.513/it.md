@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC)"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20081205-it-pdf-a.pdf"
+version: "2008-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20081212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla migrazione
 142.513
 
 (Ordinanza SIMIC)
-del 12 aprile 2006 (Stato 5 dicembre 2008)
+del 12 aprile 2006 (Stato 12 dicembre 2008)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 20 giugno 20031 sul sistema d’informazione per il settore
@@ -80,19 +80,24 @@ RS 141.0
 142.513
 3.
 4.
-b.
+5.7
 
 Cittadinanza. Domicilio. Dimora
 
 l’accordo del 21 giugno 19995 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
 libera circolazione delle persone,
-l’accordo del 21 giugno 20016 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio (AELS);
+l’accordo del 21 giugno 20016 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio (AELS),
+gli Accordi di associazione alla normativa di Schengen e di Dublino;
+tali accordi sono menzionati nell’allegato 4;
+
+b.
 
 dati del settore dell’asilo: i dati personali trattati nell’ambito dei compiti previsti dagli atti normativi seguenti:
-1. la legge del 26 giugno 19987 sull’asilo (LAsi),
-2. la convenzione del 28 luglio 19518 sullo statuto dei rifugiati,
-3. la convenzione del 28 settembre 19549 sullo statuto degli apolidi;
+1. la legge del 26 giugno 19988 sull’asilo (LAsi),
+2. la convenzione del 28 luglio 19519 sullo statuto dei rifugiati,
+3. la convenzione del 28 settembre 195410 sullo statuto degli apolidi,
+4.11 gli Accordi di associazione alla normativa di Dublino;
 
 c.
 
@@ -128,23 +133,28 @@ un sistema automatizzato degli incarti personali e della documentazione
 
 2 Una ricerca nel SIMIC conduce a una consultazione on line all’interno del sistema
 
-di ricerca informatizzato di polizia (RIPOL).10
-
+di ricerca informatizzato di polizia (RIPOL).12
 5
 6
 7
 8
 9
 10
+11
+12
 
 2
 
 RS 0.142.112.681
 RS 0.632.31
+Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 RS 142.31
 RS 0.142.30
 RS 0.142.40
-Nuovo testo giusta il n. I 6 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
 sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
 
@@ -180,15 +190,15 @@ b.
 
 numero personale;
 
-c.11 numero d’assicurato di cui all’articolo 50c della legge federale del
-20 dicembre 194612 sull’assicurazione per la vecchiaia e per i superstiti
+c.13 numero d’assicurato di cui all’articolo 50c della legge federale del
+20 dicembre 194614 sull’assicurazione per la vecchiaia e per i superstiti
 (numero d’assicurato AVS).
 3 L’allegato 1 elenca in modo esaustivo i dati contenuti nel SIMIC e determina la
 
 portata dell’accesso e il diritto a trattare i dati.
 4 I dati sono registrati secondo il set di caratteri standard dell’Europa occidentale
 
-dell’Organizzazione internazionale di normazione (ISO 8859-1).13
+dell’Organizzazione internazionale di normazione (ISO 8859-1).15
 
 Sezione 3: Obblighi di notificazione
 Art. 5
@@ -201,9 +211,9 @@ Notificazioni delle autorità cantonali e comunali
 autorità cantonali e comunali competenti in materia di stranieri notificano
 immediatamente:
 
-11
-12
 13
+14
+15
 
 a.
 
@@ -265,9 +275,9 @@ i cambiamenti e le rettifiche d’identità;
 
 l.
 
-le garanzie relative al permesso di dimora;
+…16
 
-m. i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge dell’8 ottobre 199914 sui lavoratori distaccati in Svizzera nonché gli altri lavoratori
+m. i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge dell’8 ottobre 199917 sui lavoratori distaccati in Svizzera nonché gli altri lavoratori
 dipendenti o indipendenti che non necessitano di un permesso per dimoranti
 temporanei o di un permesso di dimora;
 n.
@@ -295,38 +305,44 @@ temporanei o di un permesso di dimora.
 zione e la ricomparsa di persone del settore dell’asilo.
 Art. 6
 
-Notificazioni di altri servizi
-(art. 7 cpv. 1 LSISA)
+Notificazioni di altre autorità
+(art. 7 cpv. 1 e 2 LSISA)18
 
-1 I servizi menzionati qui sotto notificano i dati seguenti:
+1 Le autorità menzionate qui sotto notificano i dati seguenti:19
 
-a.15 la Segreteria di Stato del Dipartimento federale degli affari esteri (DFAE), le
-rappresentanze e le missioni svizzere all’estero: conformemente alle istruzioni dell’Ufficio federale della migrazione (UFM16) i dati personali relativi
-al rilascio di visti, nella misura in cui tali dati siano necessari per l’adempimento dei compiti secondo la LStr17.
-b.
+a.20 la Segreteria di Stato del Dipartimento federale degli affari esteri (DFAE), le
+rappresentanze e le missioni svizzere all’estero: conformemente alle istruzioni dell’Ufficio federale della migrazione (UFM), i dati personali relativi
+al rilascio di visti, nella misura in cui tali dati siano necessari per l’adempi-
 
-14
-15
 16
 17
+18
+19
+20
 
 4
 
-i posti di confine: i dati personali concernenti il respingimento e il rilascio di
-visti in via eccezionale. L’UFM emana le pertinenti istruzioni;
-
+Abrogata dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), con effetto dal
+12 dic. 2008 (RU 2008 5421).
 RS 823.20
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-Nuovo termine giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615). Di detta modifica é stato tenuto conto in tutto il presente testo.
-RS 142.20
+Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 
 Ordinanza SIMIC
 
-c.
-
 142.513
+
+mento dei compiti secondo la LStr21 e gli Accordi di associazione alla normativa di Schengen22;
+b.
+
+i posti di confine: i dati personali concernenti il respingimento e il rilascio di
+visti in via eccezionale. L’UFM23 emana le pertinenti istruzioni;
+
+c.
 
 le autorità federali e cantonali competenti: gli elenchi di stranieri per i quali
 è necessario un esame approfondito dell’eventuale domanda d’entrata o di
@@ -337,6 +353,11 @@ dimora.
 può ricevere notificazioni concernenti stranieri che hanno lasciato la
 Svizzera o la cui dimora è ignota e che non adempiono i loro obblighi di diritto
 pubblico o alimentari.
+Art. 6a24
+
+Notificazioni delle imprese di trasporto aereo
+
+Le imprese di trasporto aereo notificano i dati personali conformemente all’articolo 104 capoversi 1 e 2 LStr25.
 Art. 7
 
 Procedura di notificazione e registrazione dei dati
@@ -362,13 +383,37 @@ via informatica e indica i controlli da eseguire prima della loro notificazione 
 (prova di plausibilità).
 3 Esso registra i dati notificati nel SIMIC.
 
-Art. 818
+Art. 826
 
 Dati relativi a ricorsi
 (Art. 8 LSISA)
 
 Il Tribunale amministrativo federale annuncia periodicamente in forma elettronica
 all’UFM i dati concernenti il deposito e l’evasione dei ricorsi.
+
+21
+22
+23
+24
+25
+26
+
+RS 142.20
+Tali Acc. sono menzionati nell’all. 4 n. 1.
+Nuovo termine giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5615). Di detta modifica é stato tenuto conto in tutto il presente testo.
+Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+RS 142.20
+Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+
+5
+
+142.513
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 4: Accesso al SIMIC
 Art. 9
@@ -378,9 +423,17 @@ Dati del settore degli stranieri
 
 L’UFM può permettere alle autorità seguenti di accedere con procedura di richiamo
 ai dati del settore degli stranieri:
-a.
 
-18
+27
+28
+
+29
+30
+31
+
+6
+
+a.
 
 le autorità cantonali e comunali competenti in materia di stranieri, le autorità
 cantonali e comunali di polizia e quelle cantonali e comunali preposte al
@@ -388,36 +441,15 @@ mercato del lavoro e alla cittadinanza per l’adempimento dei loro compiti in
 materia di stranieri, nonché le autorità cantonali e comunali di polizia per
 l’identificazione delle persone;
 
-Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-
-5
-
-142.513
-
-19
-20
-
-21
-22
-23
-24
-25
-
-6
-
-Cittadinanza. Domicilio. Dimora
-
 b.
 
 i seguenti servizi dell’Ufficio federale di polizia (fedpol):
 1. il Servizio di analisi e prevenzione (SAP): esclusivamente per l’esame
 delle misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del
-21 marzo 199719 sulle misure per la salvaguardia della sicurezza
+21 marzo 199727 sulle misure per la salvaguardia della sicurezza
 interna,
-2.20 il servizio incaricato della gestione del RIPOL: esclusivamente per
-l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 200821,
+2.28 il servizio incaricato della gestione del RIPOL: esclusivamente per
+l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 200829,
 3. i servizi competenti in materia di corrispondenza Interpol e la centrale
 d’intervento: esclusivamente per l’identificazione delle persone in relazione con i compiti nel settore dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della
 cooperazione con l’Ufficio europeo di polizia (Europol),
@@ -428,37 +460,38 @@ internazionale delle informazioni di polizia,
 5. il servizio competente in materia di documenti e di ricerche di persone
 scomparse: esclusivamente per le ricerche concernenti la dimora delle
 persone,
-6.22 il servizio incaricato della gestione dell’AFIS: esclusivamente per
+6.30 il servizio incaricato della gestione dell’AFIS: esclusivamente per
 l’identificazione di persone ai sensi dell’articolo 102 capoverso 1
-LStr23,
-7. il servizio competente presso l’UFM di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e
-l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi
-compiti legali nella lotta contro il riciclaggio di denaro, la criminalità
-organizzata e il finanziamento del terrorismo di cui all’articolo 23 della
-legge federale del 10 ottobre 199724 sul riciclaggio di denaro;
-
-c.
-
-la Divisione Assistenza giudiziaria internazionale dell’Ufficio federale di
-giustizia: in relazione con procedure di assistenza giudiziaria internazionale
-ai sensi della legge federale del 20 marzo 198125 sull’assistenza internazionale in materia penale;
+LStr31,
 
 RS 120
-Nuovo testo giusta il n. I 6 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
 sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
 RS 361.0
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5615).
 RS 142.20
-RS 955.0
-RS 351.1
 
 Ordinanza SIMIC
 
+7.
+
+c.
+
 142.513
 
-d.26 il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStr;
+il servizio competente presso l’UFM di comunicazione in materia di
+riciclaggio di denaro: esclusivamente per l’identificazione delle persone
+e l’accertamento del loro statuto di dimora effettuati nell’ambito dei
+suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23
+della legge federale del 10 ottobre 199732 sul riciclaggio di denaro;
+
+la Divisione Assistenza giudiziaria internazionale dell’Ufficio federale di
+giustizia: in relazione con procedure di assistenza giudiziaria internazionale
+ai sensi della legge federale del 20 marzo 198133 sull’assistenza internazionale in materia penale;
+
+d.34 il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStr;
 e.
 
 i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie
@@ -487,31 +520,24 @@ riscossione dell’imposta alla fonte;
 j.
 
 le Commissioni tripartite previste quali organi di controllo nell’articolo 7
-capoverso 1 lettera b della legge dell’8 ottobre 199927 sui lavoratori distaccati in Svizzera: per lo svolgimento dei loro compiti giusta l’articolo 11
-dell’ordinanza del 21 maggio 200328 sui lavoratori distaccati in Svizzera;
+capoverso 1 lettera b della legge dell’8 ottobre 199935 sui lavoratori distaccati in Svizzera: per lo svolgimento dei loro compiti giusta l’articolo 11
+dell’ordinanza del 21 maggio 200336 sui lavoratori distaccati in Svizzera;
 
-k.29 le autorità cantonali e comunali dello stato civile: esclusivamente per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione
+k.37 le autorità cantonali e comunali dello stato civile: esclusivamente per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione
 domestica, nonché per evitare l’elusione del diritto in materia di stranieri
-giusta gli articoli 97a capoverso 1 del Codice civile30 e 6 capoverso 2 della
-legge federale del 18 giugno 200431 sull’unione domestica registrata;
-l.
-
-gli uffici cantonali di coordinamento nel settore dell’asilo e dei rifugiati:
-esclusivamente per garantire l’aiuto sociale giusta la LAsi32;
-
-m.33 i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge
-del 23 giugno 200634 sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS.
-
-26
-27
-28
-29
-30
-31
+giusta gli articoli 97a capoverso 1 del Codice civile38 e 6 capoverso 2 della
+legge federale del 18 giugno 200439 sull’unione domestica registrata;
 32
 33
 34
+35
+36
+37
+38
+39
 
+RS 955.0
+RS 351.1
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5615).
 RS 823.20
@@ -520,17 +546,20 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5615).
 RS 210
 RS 211.231
-RS 142.31
-Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
-RS 431.02
 
 7
 
 142.513
-Art. 10
+l.
 
 Cittadinanza. Domicilio. Dimora
+
+gli uffici cantonali di coordinamento nel settore dell’asilo e dei rifugiati:
+esclusivamente per garantire l’aiuto sociale giusta la LAsi40;
+
+m.41 i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge
+del 23 giugno 200642 sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS.
+Art. 10
 
 Dati del settore dell’asilo
 (art. 9 cpv. 2 LSISA)
@@ -538,11 +567,13 @@ Dati del settore dell’asilo
 L’UFM può permettere alle autorità seguenti di accedere con procedura di richiamo
 ai dati del settore dell’asilo:
 
-35
-36
+40
+41
+42
+43
+44
 
-37
-38
+45
 
 8
 
@@ -558,10 +589,10 @@ b.
 
 i seguenti servizi della fedpol:
 1. il SAP: esclusivamente per l’esame delle misure di respingimento per la
-salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 199735 sulle misure per la
+salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 199743 sulle misure per la
 salvaguardia della sicurezza interna,
-2.36 il servizio incaricato della gestione del RIPOL: esclusivamente per
-l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 200837,
+2.44 il servizio incaricato della gestione del RIPOL: esclusivamente per
+l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 200845,
 3. i servizi competenti in materia di corrispondenza Interpol nonché la
 centrale d’intervento: esclusivamente per l’identificazione delle persone
 in relazione con compiti nel settore dello scambio intercantonale e
@@ -571,35 +602,42 @@ della cooperazione con l’Ufficio europeo di polizia (Europol),
 per l’identificazione delle persone in relazione con l’assistenza amministrativa e in occasione di inchieste della polizia di sicurezza e della
 polizia giudiziaria nonché nell’ambito dello scambio intercantonale e
 internazionale delle informazioni di polizia,
-5. il servizio competente in materia di documenti e di ricerche di persone
-scomparse: esclusivamente per le ricerche concernenti la dimora delle
-persone,
-6. il servizio incaricato della gestione dell’AFIS: esclusivamente per
-l’identificazione di persone ai sensi dell’articolo 99 LAsi38,
-7. il servizio competente presso l’Ufficio di comunicazione in materia di
-riciclaggio di denaro: esclusivamente per l’identificazione delle persone
-e l’accertamento del loro statuto di dimora effettuati nell’ambito dei
-suoi compiti legali nella lotta contro il riciclaggio di denaro, la crimi-
 
+RS 142.31
+Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RS 431.021).
+RS 431.02
 RS 120
-Nuovo testo giusta il n. I 6 dell'O del 15 ott. 2008 sugli adeguamenti alla LF sui
+Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
 sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
 (RU 2008 4943).
 RS 361.0
-RS 142.31
 
 Ordinanza SIMIC
 
-142.513
+5.
+6.
+7.
 
-nalità organizzata e il finanziamento del terrorismo di cui all’articolo 23
-della legge federale del 10 ottobre 199739 sul riciclaggio di denaro;
 c.
 
-la Divisione Assistenza giudiziaria internazionale dell’Ufficio federale di
-giustizia: in relazione con procedure dell’assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 198140 sull’assistenza internazionale in materia penale;
+142.513
 
-d.41 il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LAsi;
+il servizio competente in materia di documenti e di ricerche di persone
+scomparse: esclusivamente per le ricerche concernenti la dimora delle
+persone,
+il servizio incaricato della gestione dell’AFIS: esclusivamente per
+l’identificazione di persone ai sensi dell’articolo 99 LAsi46,
+il servizio competente presso l’Ufficio di comunicazione in materia di
+riciclaggio di denaro: esclusivamente per l’identificazione delle persone
+e l’accertamento del loro statuto di dimora effettuati nell’ambito dei
+suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23
+della legge federale del 10 ottobre 199747 sul riciclaggio di denaro;
+
+la Divisione Assistenza giudiziaria internazionale dell’Ufficio federale di
+giustizia: in relazione con procedure dell’assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 198148 sull’assistenza internazionale in materia penale;
+
+d.49 il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LAsi;
 e.
 
 i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie
@@ -619,31 +657,21 @@ h.
 le autorità fiscali cantonali: per i loro compiti in materia di riscossione
 dell’imposta alla fonte;
 
-i.42 le autorità cantonali e comunali dello stato civile: esclusivamente per l’identificazione delle persone in relazione con eventi di stato civile e per la preparazione della celebrazione del matrimonio o della registrazione dell’unione
+i.50 le autorità cantonali e comunali dello stato civile: esclusivamente per l’identificazione delle persone in relazione con eventi di stato civile e per la preparazione della celebrazione del matrimonio o della registrazione dell’unione
 domestica, nonché per evitare l’elusione del diritto in materia di stranieri
-giusta gli articoli 97a capoverso 1 del Codice civile43 e 6 capoverso 2 della
-legge federale del 18 giugno 200444 sull’unione domestica registrata;
-j.45 i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge
-del 23 giugno 200646 sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS.
-Art. 11
+giusta gli articoli 97a capoverso 1 del Codice civile51 e 6 capoverso 2 della
+legge federale del 18 giugno 200452 sull’unione domestica registrata;
 
-Concessione dell’accesso a terzi incaricati
-(art. 11 LSISA)
-
-1 L’UFM esamina se i terzi incaricati di cui all’articolo 11 LSISA rispettano le
-
-prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.
-
-39
-40
-41
-
-42
-43
-44
-45
 46
+47
+48
+49
 
+50
+51
+52
+
+RS 142.31
 RS 955.0
 RS 351.1
 Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di
@@ -653,9 +681,6 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5615).
 RS 210
 RS 211.231
-Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
-RS 431.02
 
 9
 
@@ -663,6 +688,16 @@ RS 431.02
 
 Cittadinanza. Domicilio. Dimora
 
+j.53 i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge
+del 23 giugno 200654 sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS.
+Art. 11
+
+Concessione dell’accesso a terzi incaricati
+(art. 11 LSISA)
+
+1 L’UFM esamina se i terzi incaricati di cui all’articolo 11 LSISA rispettano le
+
+prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.
 2 L’esame
 
 è effettuato nell’ambito della procedura di conferimento dei diritti
@@ -708,6 +743,13 @@ Ad autorità od organizzazioni per l’adempimento dei compiti legali
 1 L’UFM può, in un caso specifico o periodicamente, comunicare alle seguenti
 
 autorità od organizzazioni, per l’adempimento dei loro compiti legali, i dati personali trattati nel SIMIC, sotto forma di serie di dati o elenchi elettronici:
+
+53
+54
+55
+
+10
+
 a.
 
 le autorità di cui agli articoli 9 e 10;
@@ -718,9 +760,17 @@ i terzi incaricati giusta l’articolo 11 LSISA;
 
 c.
 
-l’Organizzazione svizzera d’aiuto ai rifugiati, per la coordinazione dei compiti affidati dalla LAsi47 alle istituzioni di soccorso autorizzate;
+l’Organizzazione svizzera d’aiuto ai rifugiati, per la coordinazione dei compiti affidati dalla LAsi55 alle istituzioni di soccorso autorizzate;
+Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RS 431.021).
+RS 431.02
+RS 142.31
+
+Ordinanza SIMIC
 
 d.
+
+142.513
 
 la Cassa di compensazione svizzera e le casse di compensazione cantonali,
 per l’adempimento dei loro compiti in materia di finanziamento e l’eventuale rimborso dei contributi minimi dell’AVS per richiedenti l’asilo senza
@@ -729,21 +779,10 @@ attività lucrativa.
 2 Alle autorità e ai servizi di cui al capoverso 1 lettere c e d possono essere comu-
 
 nicati soltanto i dati personali di cui all’allegato 2.
+3 Gli invii dei dati nell’ambito dell’ordinanza del 30 giugno 199356 sull’esecuzione
 
-47
-
-10
-
-RS 142.31
-
-Ordinanza SIMIC
-
-142.513
-
-3 Gli invii dei dati nell’ambito dell’ordinanza del 30 giugno 199348 sull’esecuzione
-
-di rilevazioni statistiche federali e dell’ordinanza del 21 novembre 200749 sull’armonizzazione dei registri avvengono attraverso Sedex o mediante un supporto
-elettronico di dati.50
+di rilevazioni statistiche federali e dell’ordinanza del 21 novembre 200757 sull’armonizzazione dei registri avvengono attraverso Sedex o mediante un supporto
+elettronico di dati.58
 Art. 14
 
 Per scopi di pianificazione, scientifici e statistici
@@ -801,12 +840,10 @@ privata esclusivamente l’indirizzo e inoltre, per quanto concerne le persone d
 settore degli stranieri, il tipo di autorizzazione di soggiorno dell’interessato, se
 l’autorità, la persona o l’organizzazione richiedente rende verosimile che la persona
 interessata rifiuta di fornire l’informazione allo scopo di impedire l’esecuzione di
-pretese legali o la tutela di altri interessi degni di protezione. Se possibile e ragionevolmente esigibile, l’UFM offre previamente alla persona interessata l’opportunità
-di pronunciarsi.
 
-48
-49
-50
+56
+57
+58
 
 RS 431.012.1
 RS 431.021
@@ -818,6 +855,9 @@ in vigore dal 1° gen. 2008 (RS 431.021).
 142.513
 
 Cittadinanza. Domicilio. Dimora
+
+pretese legali o la tutela di altri interessi degni di protezione. Se possibile e ragionevolmente esigibile, l’UFM offre previamente alla persona interessata l’opportunità
+di pronunciarsi.
 
 Sezione 6: Protezione dei dati e sicurezza informatica
 Art. 16
@@ -840,15 +880,15 @@ Art. 17
 Sicurezza informatica
 (art. 5 cpv. 1 LSISA)
 
-1 La sicurezza dei dati è retta dalle disposizioni dell’ordinanza del 14 giugno 199351
+1 La sicurezza dei dati è retta dalle disposizioni dell’ordinanza del 14 giugno 199359
 
 relativa alla legge federale sulla protezione dei dati, dalla sezione sulla sicurezza
-informatica dell’ordinanza del 26 settembre 200352 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo strategia informatica della
+informatica dell’ordinanza del 26 settembre 200360 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo strategia informatica della
 Confederazione.
 2 L’UFM, le autorità di cui agli articoli 9 e 10, l’Ufficio federale di statistica,
 
 l’Organizzazione svizzera d’aiuto ai rifugiati, i terzi incaricati della tenuta dei conti
-di garanzia secondo la LAsi53, la Cassa di compensazione svizzera e le casse di
+di garanzia secondo la LAsi61, la Cassa di compensazione svizzera e le casse di
 compensazione cantonali adottano, ciascuno nel proprio ambito specifico, le misure
 d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati personali.
 Art. 18
@@ -864,14 +904,9 @@ che l’Archivio federale giudica non degni di archiviazione sono cancellati.
 
 sua naturalizzazione esclusivamente ai collaboratori competenti dell’UFM (Ambito
 Cittadinanza). Tutti i dati dell’Ambito Cittadinanza sono proposti per archiviazione
-all’Archivio federale 50 anni dopo la naturalizzazione o l’ultima domanda di naturalizzazione.
-4 L’UFM cancella i dati personali non degni di archiviazione contenuti nel SIMIC in
-
-base alle regole seguenti:
-
-51
-52
-53
+59
+60
+61
 
 12
 
@@ -883,6 +918,10 @@ Ordinanza SIMIC
 
 142.513
 
+all’Archivio federale 50 anni dopo la naturalizzazione o l’ultima domanda di naturalizzazione.
+4 L’UFM cancella i dati personali non degni di archiviazione contenuti nel SIMIC in
+
+base alle regole seguenti:
 a.
 
 in caso di adozione, il nome dei genitori affilianti è sostituito dal nome del
@@ -905,10 +944,10 @@ d.
 in caso di fine del soggiorno in Svizzera, i dati sono cancellati 15 anni dopo
 la fine del soggiorno;
 
-e.54 i dati concernenti l’impiego ai sensi degli articoli 19 capoverso 4 lettera b
-e 34 dell’ordinanza del 24 ottobre 200755 sull’ammissione, sul soggiorno e
+e.62 i dati concernenti l’impiego ai sensi degli articoli 19 capoverso 4 lettera b e
+34 dell’ordinanza del 24 ottobre 200763 sull’ammissione, sul soggiorno e
 sull’attività lucrativa sono cancellati dopo dieci anni;
-f.56 le dichiarazioni di garanzia sono cancellate dopo cinque anni.
+f.64 le dichiarazioni di garanzia sono cancellate dopo cinque anni.
 5 Se in uno dei casi di cui al capoverso 4 lettera d è stata emessa una misura di
 
 allontanamento o di respingimento, i dati personali sono cancellati al più presto
@@ -918,14 +957,40 @@ Art. 19
 Diritti degli interessati
 (art. 6 LSISA)
 
-1 I diritti degli interessati, segnatamente il diritto all’informazione, alla rettifica e alla
-cancellazione sono retti dalle disposizioni della legge federale del 19 giugno 199257
-sulla protezione dei dati (LPD) e dalla legge federale del 20 dicembre 196858 sulla
-procedura amministrativa.
+1 I diritti degli interessati, segnatamente il diritto d’accesso, il diritto di essere infor-
+
+mati in merito alla raccolta dei dati personali e il diritto alla rettifica e alla cancellazione dei dati, sono retti dalle disposizioni della legge federale del 19 giugno 199265
+sulla protezione dei dati (LPD) e della legge federale del 20 dicembre 196866 sulla
+procedura amministrativa, nonché dagli articoli 111e–111g LStr67.68
 2 L’interessato che intende far valere i propri diritti deve comprovare la propria
 
 identità e presentare all’UFM una domanda scritta.
 3 I dati inesatti sono rettificati d’ufficio.
+
+62
+63
+64
+65
+66
+67
+68
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5615).
+RS 142.201
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5615).
+RS 235.1
+RS 172.021
+RS 142.20
+Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+
+13
+
+142.513
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 7: Statistiche e controlli
 Art. 20
@@ -936,31 +1001,11 @@ Statistica
 
 nella misura in cui sia necessario per adempiere i suoi compiti legali e in collaborazione con l’Ufficio federale di statistica. Tali statistiche non devono consentire di
 risalire alle persone interessate.
-54
-55
-56
-57
-58
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-RS 142.201
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-RS 235.1
-RS 172.021
-
-13
-
-142.513
-
-Cittadinanza. Domicilio. Dimora
-
 2 L’UFM trasmette alle autorità della Confederazione, dei Cantoni e dei Comuni le
 
-statistiche necessarie per l’adempimento dei loro compiti secondo la LStr59, la
-LAsi60, la LCit61, l’Accordo sulla libera circolazione delle persone UE62 e l’Accordo
-sulla libera circolazione delle persone AELS63.64
+statistiche necessarie per l’adempimento dei loro compiti secondo la LStr69, la
+LAsi70, la LCit71, l’Accordo sulla libera circolazione delle persone72 e la Convenzione AELS73, nonché gli Accordi di associazione alla normativa di Schengen74 e di
+Dublino75.76
 3 Pubblica le statistiche più importanti.
 4 Su richiesta, può mettere a disposizione di autorità nonché di persone od organiz-
 
@@ -971,7 +1016,7 @@ rilevazioni statistiche speciali in loro favore.
 di quelle sulla migrazione e sull’attività lucrativa. L’UFM fornisce regolarmente dati
 singoli su effettivi e movimento degli stranieri registrati nel SIMIC all’Ufficio
 federale di statistica per l’adempimento dei suoi compiti conformemente
-all’ordinanza del 30 giugno 199365 sull’esecuzione di rilevazioni statistiche federali.
+all’ordinanza del 30 giugno 199377 sull’esecuzione di rilevazioni statistiche federali.
 6 Può autorizzare i servizi con diritto d’accesso al SIMIC ad allestire statistiche in
 
 base ai loro propri dati.
@@ -988,6 +1033,33 @@ dai Comuni collaborano ai lavori di controllo. A questo scopo, l’UFM comunica
 loro gli elenchi degli effettivi degli stranieri e gli elenchi delle date di scadenza dei
 loro permessi.
 
+69
+70
+71
+72
+73
+74
+75
+76
+77
+
+14
+
+RS 142.20
+RS 142.31
+RS 141.0
+RS 0.142.112.681
+RS 0.632.31
+Tali Acc. sono menzionati nell’all. 4 n. 1.
+Tali Acc. sono menzionati nell’all. 4 n. 2.
+Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+RS 431.012.1
+
+Ordinanza SIMIC
+
+142.513
+
 Sezione 8: Emolumenti
 Art. 22
 1 Per le domande d’informazione di cui all’articolo 15 capoverso 2 le persone e le
@@ -997,32 +1069,9 @@ organizzazioni private devono all’UFM un emolumento di 20 franchi.
 
 a.
 
-59
-60
-61
-62
-63
-64
-65
-
-14
-
 la persona o l’organizzazione privata, se l’UFM fornisce dati statistici complementari o procede a rilevazioni statistiche speciali (art. 20 cpv. 4);
 
-RS 142.20
-RS 142.31
-RS 141.0
-RS 0.142.112.681
-RS 0.632.31
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-RS 431.012.1
-
-Ordinanza SIMIC
-
 b.
-
-142.513
 
 l’autorità, la persona o l’organizzazione privata, se l’UFM procede a rilevazioni statistiche speciali secondo gli articoli 14 e 20 capoverso 4 da cui
 derivano spese importanti o un onere lavorativo considerevole.
@@ -1034,14 +1083,14 @@ per la rettifica.
 4 Per
 
 il rimanente sono applicabili le disposizioni generali dell’ordinanza del
-24 ottobre 200766 sugli emolumenti LStr.67
+24 ottobre 200778 sugli emolumenti LStr.79
 
 Sezione 9: Disposizioni finali
 Art. 23
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 novembre 199468 sul Registro centrale degli stranieri è abrogata.
+L’ordinanza del 23 novembre 199480 sul Registro centrale degli stranieri è abrogata.
 Art. 24
 
 Modifica del diritto vigente
@@ -1057,47 +1106,41 @@ introduttiva
 d’ordine tecnico od organizzativo per cui è necessaria la rimessa in funzione del
 Registro centrale degli stranieri (RCS) o del Sistema automatizzato di registrazione
 delle persone (AUPER), restano applicabili le seguenti ordinanze nel tenore previgente:
-a.
 
-l’ordinanza del 23 novembre 199469 sul Registro centrale degli stranieri;
-
-b.
-
-l’ordinanza 3 dell’11 agosto 199970 sull’asilo relativa al trattamento di dati
-personali;
-
-c.
-
-l’ordinanza del 18 novembre 199271 concernente il sistema AUPER automatizzato di registrazione delle persone.
-
-2 I sistemi d’informazione RCS e AUPER devono essere messi fuori servizio entro
-
-sei mesi dalla messa in funzione del SIMIC. Tutti i dati di questi sistemi devono
-essere distrutti o consegnati all’Archivio federale (art. 21 LPD72).73
-66
-67
-68
-69
-70
-71
+78
+79
+80
 
 RS 142.209
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5615).
 [RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
 art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
-[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
-art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
-RU 1999 2351, 2001 1752, 2004 4813 all. n. 5
-RU 1992 2425, 1994 2880, 1995 5047, 1999 2351 all. 3, 2000 1227 all. n. II 2 2937,
-2003 4333, 2004 4813 all. n. 6
 
 15
 
 142.513
-Art. 25a74
 
 Cittadinanza. Domicilio. Dimora
+
+a.
+
+l’ordinanza del 23 novembre 199481 sul Registro centrale degli stranieri;
+
+b.
+
+l’ordinanza 3 dell’11 agosto 199982 sull’asilo relativa al trattamento di dati
+personali;
+
+c.
+
+l’ordinanza del 18 novembre 199283 concernente il sistema AUPER automatizzato di registrazione delle persone.
+
+2 I sistemi d’informazione RCS e AUPER devono essere messi fuori servizio entro
+
+sei mesi dalla messa in funzione del SIMIC. Tutti i dati di questi sistemi devono
+essere distrutti o consegnati all’Archivio federale (art. 21 LPD84).85
+Art. 25a86
 
 Disposizioni transitorie concernenti la modifica
 del 21 novembre 2007
@@ -1106,7 +1149,7 @@ del 21 novembre 2007
 
 modifica del 21 novembre 2007 entra in vigore contemporaneamente agli
 articoli 6 lettera a e 13 capoverso 1, nonché ai numeri 1–3 dell’allegato della legge
-del 23 giugno 200675 sull’armonizzazione dei registri.
+del 23 giugno 200687 sull’armonizzazione dei registri.
 
 2 Il numero d’assicurato AVS delle persone già iscritte in SIMIC al momento della
 
@@ -1125,7 +1168,7 @@ ancora completata.
 3 La procedura della prima comunicazione completa del numero d’assicurato AVS a
 
 SIMIC è disciplinata dagli articoli 133bis e 134quater dell’ordinanza del 31 ottobre
-194776 sull’assicurazione per la vecchiaia e per i superstiti.
+194788 sull’assicurazione per la vecchiaia e per i superstiti.
 Art. 26
 
 Entrata in vigore
@@ -1133,11 +1176,14 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 29 maggio 2006.
 2 I seguenti campi di dati dell’allegato 1 entrano in vigore il 1° gennaio 2007:
 
-72
-73
-74
-75
-76
+81
+82
+83
+84
+85
+86
+87
+88
 
 16
 
@@ -1152,6 +1198,20 @@ Entrata in vigore
 –
 
 «Categoria di stranieri del partner registrato» (n. IV., 2., d);
+[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
+art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
+RU 1999 2351, 2001 1752, 2004 4813 all. n. 5
+[RU 1992 2425, 1994 2880, 1995 5047, 1999 2351 all. 3, 2000 1227 all. n. II 2 2937,
+2003 4333, 2004 4813 all. n. 6]
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5615).
+Introdotto dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RS 431.021).
+RS 431.02
+RS 831.101
+
+Ordinanza SIMIC
 
 –
 
@@ -1161,19 +1221,15 @@ Entrata in vigore
 
 «Il partner registrato è svizzero» (n. IV., 2., i);
 
-RS 235.1
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-Introdotto dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.021).
-RS 431.02
-RS 831.101
+142.513
+
+17
 
 142.513
 
-Ordinanza SIMIC
+Cittadinanza. Domicilio. Dimora
 
-Allegato 177
+Allegato 189
 (art. 4 cpv. 3)
 
 Livelli d’accesso e autorizzazioni per il trattamento dei dati
@@ -1213,8 +1269,9 @@ RSE:
 SCAR:
 TAF:
 – I:
-– II:
-77
+89
+
+18
 
 Autorità fiscali cantonali
 Autorità cantonali e comunali dello stato civile
@@ -1226,7 +1283,8 @@ Commissioni tripartite (compreso il Segretariato federale delle
 commissioni tripartite)
 Comandi cantonali e comunali di polizia
 Collaboratore specialista
-Dipartimento federale degli affari esteri, Segreteria di Stato e Mansioni consolari
+Dipartimento federale degli affari esteri, Segreteria di Stato e
+Mansioni consolari
 Ufficio federale di polizia
 Servizio di analisi e prevenzione (SAP)
 Polizia giudiziaria federale (PGF)
@@ -1240,7 +1298,6 @@ autorità di polizia degli stranieri del Principato del Liechtenstein
 Rappresentanze e missioni svizzere all’estero
 Servizi di coordinamento asilo e rifugiati
 Terza corte del Tribunale amministrativo federale
-Quarta e quinta corte del Tribunale amministrativo federale
 
 Aggiornato dal n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
 del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale
@@ -1248,9 +1305,9 @@ del Consiglio federale alla revisione totale dell’organizzazione giudiziaria f
 n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal
 1° gen. 2008 (RS 431.021).
 
-17
+Ordinanza SIMIC
 
-142.513
+– II:
 UCL:
 UFG:
 UFM:
@@ -1259,10 +1316,9 @@ UFM:
 – III:
 – IV:
 
-18
+142.513
 
-Cittadinanza. Domicilio. Dimora
-
+Quarta e quinta corte del Tribunale amministrativo federale
 Uffici cantonali e comunali del lavoro
 Ufficio federale di giustizia, Divisione assistenza giudiziaria internazionale
 Ufficio federale della migrazione
@@ -1272,6 +1328,8 @@ Servizio dei fascicoli
 Collaboratore specialista in materia di asilo
 
 19
+
+20
 
 I. Dati di base
 1. Identità
@@ -1386,7 +1444,7 @@ UFM*
 
 Catalogo dei dati SIMIC
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 A
 
@@ -1692,7 +1750,7 @@ UFM*
 
 III IV
 
-20
+21
 
 A
 A
@@ -1823,7 +1881,7 @@ B B B B
 
 Campi di dati SIMIC
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 
@@ -1840,7 +1898,7 @@ SCAR AFC
 
 142.513
 
-21
+22
 
 A
 A
@@ -2008,7 +2066,7 @@ Paese d’origine)
 
 Campi di dati SIMIC
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 A
 A
@@ -2036,7 +2094,7 @@ SCAR AFC
 
 I
 
-22
+23
 
 A
 A
@@ -2144,7 +2202,7 @@ B
 
 Campi di dati SIMIC
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 
@@ -2364,7 +2422,7 @@ AFC CdA
 
 I
 
-23
+24
 
 B
 B
@@ -2469,7 +2527,7 @@ del lavoratore distaccato
 
 Campi di dati SIMIC
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 A
 A
@@ -2600,7 +2658,7 @@ AFC CdA
 
 142.513
 
-24
+25
 
 c. Documenti di viaggio
 Tipo del documento di
@@ -2723,7 +2781,7 @@ I
 
 UFM*
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 
@@ -2895,7 +2953,7 @@ SCAR AFC
 
 142.513
 
-25
+26
 
 Garante (cognomi,
 indirizzo)*
@@ -3049,7 +3107,7 @@ I
 
 UFM*
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 A
 
@@ -3209,7 +3267,7 @@ I
 
 I
 
-26
+27
 
 A
 B
@@ -3342,7 +3400,7 @@ mento*
 
 Campi di dati SIMIC
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 
@@ -3563,7 +3621,7 @@ CP
 
 CP
 
-27
+28
 
 f. Decisioni preliminari in funzione del mercato del lavoro (AVOR)
 Riferimento all’ufficio B B A
@@ -3636,7 +3694,7 @@ Tipo dell’ammissione B B A A B
 
 Campi di dati SIMIC
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 I
 
@@ -3728,7 +3786,7 @@ AFC CdA
 
 142.513
 
-28
+29
 
 g. Attività lucrativa
 Attività esercitata
@@ -3853,7 +3911,7 @@ I
 
 UFM*
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 A
@@ -4009,7 +4067,7 @@ SCAR AFC
 
 I
 
-29
+30
 
 B
 B
@@ -4151,7 +4209,7 @@ B
 
 Campi di dati SIMIC
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 A
 A
@@ -4221,7 +4279,7 @@ UFM*
 
 III IV
 
-30
+31
 
 A
 
@@ -4277,7 +4335,7 @@ B B A A B
 
 Campi di dati SIMIC
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 B
 B
@@ -4398,7 +4456,7 @@ UFM*
 
 III IV
 
-31
+32
 
 Proroga del termine di B B A A
 partenza fino
@@ -4442,6 +4500,8 @@ polizia (sì/no)
 
 Campi di dati SIMIC
 
+Cittadinanza. Domicilio. Dimora
+
 B
 B
 B
@@ -4476,6 +4536,11 @@ A
 A
 
 B
+B
+B
+B
+
+A
 
 OCF
 *
@@ -4484,22 +4549,14 @@ B
 B
 B
 
-A
+B
 
 UCL
 
-B
-B
-B
-
-B
+Partner dell’UFM
 
 PS
 *
-
-Partner dell’UFM
-
-Sistema d’informazione centrale sulla migrazione
 
 A
 
@@ -4621,7 +4678,7 @@ II
 
 UFM*
 
-32
+33
 
 A
 A
@@ -4722,7 +4779,7 @@ A A A
 
 Campi di dati SIMIC
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 
@@ -4809,7 +4866,7 @@ SCAR AFC
 
 142.513
 
-33
+34
 
 3. Settore dell’asilo
 a. Identità
@@ -4967,7 +5024,7 @@ I
 
 UFM*
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 A
 
@@ -5142,7 +5199,7 @@ CDF
 
 142.513
 
-34
+35
 
 OCF
 *
@@ -5423,7 +5480,7 @@ Categorie d’identità
 
 Campi di dati SIMIC
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 A
@@ -5499,7 +5556,7 @@ UFM*
 
 III IV
 
-35
+36
 
 A
 A
@@ -5569,7 +5626,7 @@ processo (NCP)*
 Luogo e data del
 B A B A A
 rilevamento
-Attribuzione/Ripartizione
+Attribuzione / Ripartizione
 Data di disbrigo della
 B A B A A
 decisione d’attribuzione
@@ -5599,7 +5656,7 @@ del datore di lavoro
 
 Campi di dati SIMIC
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
 ASC
 II
@@ -5633,7 +5690,6 @@ A
 A
 A
 A
-
 A
 A
 A
@@ -5762,7 +5818,7 @@ UFM*
 
 III IV
 
-36
+37
 
 UCL
 
@@ -5791,7 +5847,7 @@ specialista
 
 Campi di dati SIMIC
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 A
 
@@ -5862,9 +5918,9 @@ SCAR AFC
 
 142.513
 
-Sistema d’informazione centrale sulla migrazione
+Cittadinanza. Domicilio. Dimora
 
-Allegato 278
+Allegato 290
 (art. 13 cpv. 2)
 
 Dati che possono essere comunicati ad autorità e organizzazioni
@@ -5932,7 +5988,9 @@ Stato della procedura
 Cantone di attribuzione
 Data di apertura della pratica
 
-78
+90
+
+38
 
 CD
 CD
@@ -5945,11 +6003,9 @@ CD
 Nuovo testo giusta il n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
 in vigore dal 1° gen. 2008 (RS 431.021).
 
-37
-
 142.513
 
-Cittadinanza. Domicilio. Dimora
+Sistema d’informazione centrale sulla migrazione
 
 Allegato 3
 (art. 24)
@@ -5957,43 +6013,43 @@ Allegato 3
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 20 aprile 198379 concernente la procedura di
+1. Ordinanza del 20 aprile 198391 concernente la procedura di
 approvazione nel diritto in materia di stranieri
 Art. 2
 …
 
-2. Ordinanza del 22 maggio 200280 sull’introduzione della libera
+2. Ordinanza del 22 maggio 200292 sull’introduzione della libera
 circolazione delle persone
 Art. 9 cpv. 2
 …
 
-3. Ordinanza del 20 maggio 198781 sulle tasse da riscuotere in
+3. Ordinanza del 20 maggio 198793 sulle tasse da riscuotere in
 applicazione della LDDS
 Art. 13 cpv. 2 frase introduttiva, primo periodo e lett. b
 …
 
-4. Ordinanza 2 dell’11 agosto 199982 sull’asilo relativa alle questioni
+4. Ordinanza 2 dell’11 agosto 199994 sull’asilo relativa alle questioni
 finanziarie
 Art. 18 cpv. 2
 …
 
-79
-80
-81
-82
-
-38
+91
+92
+93
+94
 
 [RU 1983 535, 1986 1482, 1996 2243 I 32, 1998 846, 2002 1769 III 2. RU 2007 5497
 art. 91 n. 2]
-RS 142.203. La modifica qui appresso è stata inserita nell’O menzionata.
+RS 142.203. La modifica qui appresso è inserita nell’O menzionata.
 [RU 1987 784, 1995 5266, 1998 194 art. 30 847, 2002 3985, 2003 1380 art. 18 n. 2 4331,
 2004 1569 II 4, 2006 3363 4869 I 1. RU 2007 5561 art. 14]
-RS 142.312. Le modifiche qui appresso sono state inserite nell’O menzionata.
+RS 142.312. Le modifiche qui appresso sono inserite nell’O menzionata.
 
-Sistema d’informazione centrale sulla migrazione
+39
 
 142.513
+
+Cittadinanza. Domicilio. Dimora
 
 Art. 29 cpv. 1
 …
@@ -6002,12 +6058,12 @@ Art. 30 cpv. 2
 Art. 31 cpv. 1
 …
 
-5. Ordinanza 3 dell’11 agosto 199983 sull’asilo relativa al trattamento
+5. Ordinanza 3 dell’11 agosto 199995 sull’asilo relativa al trattamento
 di dati personali
 Art. 1 cpv. 1 lett. a e b; 6–8; 11 e 12 cpv. 2, 4 e 5; 14 cpv. 1 nonché gli allegati 1 e 2
 Abrogati
 
-6. Ordinanza del 18 novembre 199284 concernente il sistema AUPER
+6. Ordinanza del 18 novembre 199296 concernente il sistema AUPER
 automatizzato di registrazione delle persone
 Ingresso
 …
@@ -6020,18 +6076,18 @@ Art. 4
 Art. 6 cpv. 1 lett. k, l, n, o, p, q, r, s e t
 Abrogate
 
-83
-84
+95
+96
+
+40
 
 RS 142.314
-[RU 1992 2425, 1994 2880, 1999 2351 all. 3, 2000 1227 all. n. I 2 2937, 2003 4333,
-2006 1945 all. 3 n. 6 ]
+[RU 1992 2425, 1994 2880, 1999 2351 allegato 3, 2000 1227 allegato n. II 2 2937,
+2003 4333, 2004 4813 allegato n. 6]
 
-39
+Sistema d’informazione centrale sulla migrazione
 
 142.513
-
-Cittadinanza. Domicilio. Dimora
 
 Art. 7 lett. c e f
 Abrogate
@@ -6042,82 +6098,197 @@ Art. 18 cpv. 4
 Allegato 1
 …
 
-7. Ordinanza del 21 novembre 200185 sul trattamento dei
+7. Ordinanza del 21 novembre 200197 sul trattamento dei
 dati segnaletici
 Art. 12
 …
 Art. 13 cpv. 1 lett. b e c
-b. …
+b. ...
 c. abrogata
 
-8. Ordinanza del 30 giugno 199386 sull’esecuzione di rilevazioni
+8. Ordinanza del 30 giugno 199398 sull’esecuzione di rilevazioni
 statistiche federali
 Allegato
 …
 
-9. Ordinanza del 13 gennaio 199987 sul censimento federale della
+9. Ordinanza del 13 gennaio 199999 sul censimento federale della
 popolazione del 2000
 Art. 26 cpv. 1 primo periodo, cpv. 2 periodo introduttivo e lett. c
 …
 
-85
-86
-87
+97
+98
+99
 
-40
-
-RS 361.3. Le modifiche qui appresso sono state inserite nell’O menzionata.
-RS 431.012.1. La modifica qui appresso è stata inserita nell’O menzionata.
-RS 431.112.1. La modifica qui appresso è stata inserita nell’O menzionata.
-
-Sistema d’informazione centrale sulla migrazione
-
-142.513
-
-10. Ordinanza del 30 giugno 199388 sul Registro delle imprese e
-degli stabilimenti
-Allegato
-…
-
-11. Ordinanza del 21 maggio 200389 sui lavoratori distaccati in Svizzera
-Art. 6 cpv. 8
-…
-Allegato
-abrogato
-
-12. Ordinanza del 6 ottobre 198690 che limita l’effettivo degli stranieri
-Art. 47 cpv. 1 e 3
-…
-
-13. Ordinanza del 12 aprile 199591 concernente i sussidi della
-Confederazione per la riduzione dei premi nell’assicurazione malattie
-Art. 10a lett. a
-…
-
-14. L’ordinanza del 25 agosto 200492 sull’Ufficio di comunicazione
-in materia di riciclaggio di denaro
-Art. 5 cpv. 1 lett. b
-…
-88
-89
-90
-
-91
-92
-
-RS 431.903. La modifica qui appresso è stata inserita nell’O menzionata.
-RS 823.201. La modifica qui appresso è stata inserita nell’O menzionata.
-[RU 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040, 1993 1460
-2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571
-4167, 2004 4389 5397, 2005 4841, 2006 4705 II 87 4739 I 4 4869 I 6, 2007 4967.
-RU 2007 5497 art. 91 n. 2]
-[RU 1995 1377, 1996 1978, 2001 141 214 927 3913. RU 2007 6071 art. 9 cpv. 1]
-RS 955.23. La modifica qui appresso è stata inserita nell’O menzionata.
+RS 361.3. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 431.012.1. La modifica qui appresso è inserita nell’O menzionata.
+RS 431.112.1. La modifica qui appresso è inserita nell’O menzionata.
 
 41
 
 142.513
 
+Cittadinanza. Domicilio. Dimora
+
+10. Ordinanza del 30 giugno 1993100 sul Registro delle imprese e
+degli stabilimenti
+Allegato
+…
+
+11. Ordinanza del 21 maggio 2003101 sui lavoratori distaccati in
+Svizzera
+Art. 6 cpv. 8
+…
+Allegato
+abrogato
+
+12. Ordinanza del 6 ottobre 1986102 che limita l’effettivo degli stranieri
+Art. 47 cpv. 1 e 3
+…
+
+13. Ordinanza del 12 aprile 1995103 concernente i sussidi della
+Confederazione per la riduzione dei premi nell’assicurazione malattie
+Art. 10a lett. a
+…
+
+100
+101
+102
+
+RS 431.903. La modifica qui appresso è inserita nell’O menzionata.
+RS 823.201. La modifica qui appresso è inserita nell’O menzionata.
+[RU 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040, 1993 1460
+2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726, 2002 1769 1778 3571
+4167, 2004 4389 5397, 2005 4841, 2006 4705 II 87 4739 I 4 4869 I 6, 2007 4967.
+RU 2007 5497 art. 91 n. 2]
+103 [RU 1995 1377, 1996 1978, 2001 141 214 927 3913. RU 2007 6071 art. 9 cpv. 1]
+
 42
+
+Sistema d’informazione centrale sulla migrazione
+
+142.513
+
+14. L’ordinanza del 25 agosto 2004104 sull’Ufficio di comunicazione
+in materia di riciclaggio di denaro
+Art. 5 cpv. 1 lett. b
+…
+
+104
+
+RS 955.23. La modifica qui appresso è inserita nell’O menzionata.
+
+43
+
+142.513
+
+Cittadinanza. Domicilio. Dimora
+
+Allegato 4105
+(art. 2 lett. a n. 5)
+
+Accordi di associazione alla normativa di Schengen e di Dublino
+1. Accordi di associazione alla normativa di Schengen
+Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
+seguenti:
+
+105
+106
+107
+108
+109
+110
+
+44
+
+a.
+
+Accordo del 26 ottobre 2004106 tra la Confederazione Svizzera, l’Unione
+europea e la Comunità europea, riguardante l’associazione della Svizzera
+all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
+(AAS);
+
+b.
+
+Accordo del 26 ottobre 2004107 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+
+c.
+
+Accordo del 17 dicembre 2004108 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+
+d.
+
+Accordo del 28 aprile 2005109 tra la Confederazione Svizzera e il Regno di
+Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
+dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
+che istituisce la Comunità europea;
+
+e.
+
+Protocollo del 28 febbraio 2008110 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
+sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante
+l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
+e allo sviluppo dell’acquis di Schengen.
+
+Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+RS 0.360.268.1
+RS 0.360.268.10
+RS 0.360.598.1
+RS 0.360.314.1
+RS 0.360.514.1. Non ancora pubblicato.
+
+Sistema d’informazione centrale sulla migrazione
+
+142.513
+
+2. Accordi di associazione alla normativa di Dublino
+Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
+seguenti:
+
+111
+112
+113
+114
+
+a.
+
+Accordo del 26 ottobre 2004111 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
+lo Stato competente per l’esame di una domanda di asilo introdotta in uno
+degli Stati membri o in Svizzera (AAD);
+
+b.
+
+Accordo del 17 dicembre 2004112 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+
+c.
+
+Protocollo del 28 febbraio 2008113 tra la Confederazione Svizzera, Comunità
+europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
+Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
+asilo introdotta in uno degli stati membri o in Svizzera;
+
+d.
+
+Protocollo del 28 febbraio 2008114 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
+europea relativo ai criteri e ai meccanismi che permettono di determinare lo
+stato competente per l’esame di una domanda di asilo introdotta in uno degli
+stati membri o in Svizzera.
+
+RS 0.142.392.68
+RS 0.360.598.1
+RS 0.142.393.141
+RS 0.142.395.141. Non ancora pubblicato.
+
+45
+
+142.513
+
+46
 
 Cittadinanza. Domicilio. Dimora
