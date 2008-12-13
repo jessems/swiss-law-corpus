@@ -3,17 +3,20 @@ jurisdiction: "ZH"
 number: "740.13"
 title: "Verbundtarif des Zürcher Verkehrsverbunds (Auszug)"
 lang: "de"
-version: "2006-12-10"
-source: "https://www.lexfind.ch/tolv/120172/de"
+version: "2008-12-14"
+source: "https://www.lexfind.ch/tolv/120175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21755"
 format: "pdf"
 ---
 
+Verbundtarif des Zürcher Verkehrsverbunds
+
 740.13
+
 Verbundtarif
 des Zürcher Verkehrsverbunds
 (Auszug)
-(vom 27. April 2006)1, 2
+(vom 31. Januar 2008)1, 2
 Der Verkehrsrat beschliesst:
 
 4.8
@@ -25,7 +28,7 @@ Gebühren
 Selbstbehalt bei Erstattungen
 Abzug vom Bruttoerstattungsbetrag
 Abzug bei Erstattung von Fahrausweisen, die
-an Stelle eines vergessenen oder verlorenen
+anstelle eines vergessenen oder verlorenen
 persönlichen Monats-, Jahres-, General- oder
 Halbtax-Abonnements gelöst wurden
 
@@ -72,7 +75,7 @@ Mahnung/Verfügung
 Erstellen eines Strafantrags/einer Strafanzeige
 Rückzug eines Strafantrags auf Antrag des Richters
 
-1. 4. 07 - 56
+1. 1. 09 - 63
 
 Fr. 16.–
 
@@ -123,15 +126,14 @@ vorbehalten.
 5 Bei Vorfällen gemäss Ziff. 4.831 wird eine strafrechtliche Verfolgung
 eingeleitet. Gefälschte Fahrausweise werden eingezogen.
 
-Der vollständige Verbundtarif des Zürcher Verkehrsverbunds ist
-publiziert im Amtsblatt 2006, Seite 1525. Er kann eingesehen und
-bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse
-370, 8090 Zürich, oder unter www.zvv.ch.
+Der vollständige Verbundtarif des Zürcher Verkehrsverbunds ist publiziert im Amtsblatt 2008, 1973. Er kann eingesehen und bezogen werden
+beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370, 8090 Zürich,
+oder unter www.zvv.ch.
 
 1
 2
 
 2
 
-OS 62, 36. Inkrafttreten: 10. Dezember 2006.
-Vom Regierungsrat genehmigt am 17. Mai 2006.
+OS 63, 612. Inkrafttreten: 14. Dezember 2008.
+Vom Regierungsrat genehmigt am 25. Juni 2008.
