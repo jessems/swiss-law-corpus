@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2006-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20061027/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20061027-de-pdf-a.pdf"
+version: "2008-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20081215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20081215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 20. Februar 2007)
+(Stand am 15. Dezember 2008)
 
 Die Vertragsstaaten dieses Paktes
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -117,8 +117,7 @@ a)
 
 ein Arbeitsentgelt, das allen Arbeitnehmern mindestens sichert
 i) angemessenen Lohn und gleiches Entgelt für gleichwertige Arbeit ohne
-Unterschied; insbesondere wird gewährleistet, dass Frauen keine
-ungünstigeren Arbeitsbedingungen als Männer haben und dass sie für
+Unterschied; insbesondere wird gewährleistet, dass Frauen keine ungünstigeren Arbeitsbedingungen als Männer haben und dass sie für
 gleiche Arbeit gleiches Entgelt erhalten,
 ii) einen angemessenen Lebensunterhalt für sie und ihre Familien in Übereinstimmung mit diesem Pakt;
 
@@ -132,8 +131,7 @@ gleiche Möglichkeiten für jedermann, in seiner beruflichen Tätigkeit entsprec
 
 d)
 
-Arbeitspausen, Freizeit, eine angemessene Begrenzung der Arbeitszeit,
-regelmässiger bezahlter Urlaub sowie Vergütung gesetzlicher Feiertage.
+Arbeitspausen, Freizeit, eine angemessene Begrenzung der Arbeitszeit, regelmässiger bezahlter Urlaub sowie Vergütung gesetzlicher Feiertage.
 
 3
 
@@ -200,14 +198,9 @@ Sozialen Sicherheit erhalten;
 
 3.
 
-dass Sondermassnahmen zum Schutz und Beistand für alle Kinder und
-Jugendlichen ohne Diskriminierung aufgrund der Abstammung oder aus
-sonstigen Gründen getroffen werden sollen. Kinder und Jugendliche sollen
-vor wirtschaftlicher und sozialer Ausbeutung geschützt werden. Ihre
-Beschäftigung mit Arbeiten, die ihrer Moral oder Gesundheit schaden, ihr
-Leben gefährden oder voraussichtlich ihre normale Entwicklung behindern,
-soll gesetzlich strafbar sein. Die Staaten sollen ferner Altersgrenzen festsetzen, unterhalb derer die entgeltliche Beschäftigung von Kindern gesetzlich
-verboten und strafbar ist.
+dass Sondermassnahmen zum Schutz und Beistand für alle Kinder und Jugendlichen ohne Diskriminierung aufgrund der Abstammung oder aus sonstigen Gründen getroffen werden sollen. Kinder und Jugendliche sollen vor
+wirtschaftlicher und sozialer Ausbeutung geschützt werden. Ihre Beschäftigung mit Arbeiten, die ihrer Moral oder Gesundheit schaden, ihr Leben gefährden oder voraussichtlich ihre normale Entwicklung behindern, soll gesetzlich strafbar sein. Die Staaten sollen ferner Altersgrenzen festsetzen,
+unterhalb derer die entgeltliche Beschäftigung von Kindern gesetzlich verboten und strafbar ist.
 
 Art. 11
 (l) Die Vertragsstaaten erkennen das Recht eines jeden auf einen angemessenen
@@ -222,8 +215,7 @@ durchführen
 a)
 
 zur Verbesserung der Methoden der Erzeugung, Haltbarmachung und Verteilung von Nahrungsmitteln durch volle Nutzung der technischen und wissenschaftlichen Erkenntnisse, durch Verbreitung der ernährungswissenschaftlichen Grundsätze sowie durch die Entwicklung oder Reform
-landwirtschaftlicher Systeme mit dem Ziel einer möglichst wirksamen
-Erschliessung und Nutzung der natürlichen Hilfsquellen;
+landwirtschaftlicher Systeme mit dem Ziel einer möglichst wirksamen Erschliessung und Nutzung der natürlichen Hilfsquellen;
 
 b)
 
@@ -271,13 +263,13 @@ Tätigkeit der Vereinten Nationen zur Erhaltung des Friedens unterstützen muss.
 dieses Rechts
 a)
 
-der Grundschulunterricht für jedermann Pflicht und allen unentgeltlich
-zugänglich sein muss;
+der Grundschulunterricht für jedermann Pflicht und allen unentgeltlich zugänglich sein muss;
 
 b)
 
-die verschiedenen Formen des höheren Schulwesens einschliesslich des
-höheren Fach- und Berufsschulwesens auf jede geeignete Weise, insbesondere durch allmähliche Einführung der Unentgeltlichkeit, allgemein verfügbar und jedermann zugänglich gemacht werden müssen;
+die verschiedenen Formen des höheren Schulwesens einschliesslich des höheren Fach- und Berufsschulwesens auf jede geeignete Weise, insbesondere
+durch allmähliche Einführung der Unentgeltlichkeit, allgemein verfügbar
+und jedermann zugänglich gemacht werden müssen;
 
 c)
 
@@ -292,8 +284,7 @@ ist;
 e)
 
 die Entwicklung eines Schulsystems auf allen Stufen aktiv voranzutreiben,
-ein angemessenes Stipendiensystem einzurichten und die wirtschaftliche
-Lage der Lehrerschaft fortlaufend zu verbessern ist.
+ein angemessenes Stipendiensystem einzurichten und die wirtschaftliche Lage der Lehrerschaft fortlaufend zu verbessern ist.
 
 (3) Die Vertragsstaaten verpflichten sich, die Freiheit der Eltern und gegebenenfalls
 des Vormunds oder Pflegers zu achten, für ihre Kinder andere als öffentliche Schulen zu wählen, die den vom Staat gegebenenfalls festgesetzten oder gebilligten
@@ -325,8 +316,7 @@ am kulturellen Leben teilzunehmen;
 
 b)
 
-an den Errungenschaften des wissenschaftlichen Fortschritts und seiner
-Anwendung teilzuhaben;
+an den Errungenschaften des wissenschaftlichen Fortschritts und seiner Anwendung teilzuhaben;
 
 c)
 
@@ -362,8 +352,8 @@ Menschenrechte und Grundfreiheiten
 die nach den Satzungen dieser Organisationen in deren Aufgabenbereich fallen.
 Art. 17
 (l) Die Vertragsstaaten legen ihre Berichte abschnittsweise nach Massgabe eines
-Programms vor, das vom Wirtschafts- und Sozialrat binnen eines Jahres nach
-Inkrafttreten dieses Paktes nach Konsultation der Vertragsstaaten und der betroffenen Sonderorganisationen aufzustellen ist.
+Programms vor, das vom Wirtschafts- und Sozialrat binnen eines Jahres nach Inkrafttreten dieses Paktes nach Konsultation der Vertragsstaaten und der betroffenen
+Sonderorganisationen aufzustellen ist.
 (2) Die Berichte können Hinweise auf Umstände und Schwierigkeiten enthalten, die
 das Ausmass der Erfüllung der Verpflichtungen aus diesem Pakt beeinflussen.
 (3) Hat ein Vertragsstaat den Vereinten Nationen oder einer Sonderorganisation
@@ -408,8 +398,9 @@ Abschluss von Übereinkommen, die Annahme von Empfehlungen, die Gewährung
 technischer Hilfe sowie die Abhaltung von regionalen und Fachtagungen zu Konsultations- und Studienzwecken in Verbindung mit den betroffenen Regierungen.
 Art. 24
 Keine Bestimmung dieses Paktes ist so auszulegen, dass sie die Bestimmungen der
-Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen
-beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten Fragen geregelt sind.
+Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten
+Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten
+Fragen geregelt sind.
 Art. 25
 Keine Bestimmung dieses Paktes ist so auszulegen, dass sie das allen Völkern innewohnende Recht auf den Genuss und die volle und freie Nutzung ihrer natürlichen
 Reichtümer und Mittel beeinträchtigt.
@@ -489,7 +480,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 27. Oktober 20066
+Geltungsbereich am 15. Dezember 20086
 Vertragsstaaten
 
 Ratifikation
@@ -510,6 +501,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahrain*
 Bangladesch*
 Barbados*
 Belarus
@@ -526,7 +518,7 @@ China*
 Hongkong
 Macau
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark* **
 Deutschland**
 Dominica
@@ -556,6 +548,7 @@ Finnland**
 11. Juni
 1993 B
 10. Dezember 1975
+27. September 2007 B
 5. Oktober
 1998 B
 5. Januar
@@ -619,6 +612,7 @@ Finnland**
 11. September 1993
 10. März
 1976
+27. Dezember 2007
 5. Januar
 1999
 3. Januar
@@ -676,7 +670,7 @@ Finnland**
 12
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.103.1
 
@@ -729,11 +723,11 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuwait*
+Laos
 Lesotho
 Lettland**
 Libanon
 Liberia
-Libyen*
 
 4. November 1980 B
 21. Januar
@@ -803,13 +797,13 @@ Libyen*
 1992 N
 21. Mai
 1996 B
+13. Februar
+2007
 9. September 1992 B
 14. April
 1992 B
 3. November 1972 B
 22. September 2004
-15. Mai
-1970 B
 
 4. Februar
 1981
@@ -879,14 +873,14 @@ Libyen*
 1991
 21. August
 1996
+13. Mai
+2007
 9. Dezember 1992
 14. Juli
 1992
 3. Januar
 1976
 22. Dezember 2004
-3. Januar
-1976
 
 13
 
@@ -903,6 +897,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Libyen*
 Liechtenstein
 Litauen
 Luxemburg
@@ -931,22 +926,23 @@ Niger
 Nigeria
 Norwegen* **
 Österreich**
+Pakistan* **
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
 Polen
 Portugal**
-Ruanda*
+Ruanda
 Rumänien*
 Russland
 Salomoninseln
 Sambia*
 San Marino
-Schweden* **
-Schweiz
-Senegal
 
+15. Mai
+1970 B
 10. Dezember 1998 B
 20. November 1991 B
 18. August
@@ -987,8 +983,12 @@ Senegal
 1993 B
 13. September 1972
 10. September 1978
+17. April
+2008
 8. März
 1977
+21. Juli
+2008 B
 10. Juni
 1992 B
 28. April
@@ -1010,12 +1010,9 @@ Senegal
 1984 B
 18. Oktober
 1985 B
-6. Dezember 1971
-18. Juni
-1992 B
-13. Februar
-1978
 
+3. Januar
+1976
 10. März
 1999
 20. Februar
@@ -1035,7 +1032,7 @@ Senegal
 2005
 3. Januar
 1976
-17. September 1991
+17. November 1991
 23. Juni
 1981
 26. April
@@ -1066,8 +1063,12 @@ Senegal
 3. Januar
 1976
 10. Dezember 1978
+17. Juli
+2008
 8. Juni
 1977
+21. Oktober
+2008
 10. September 1992
 28. Juli
 1978
@@ -1089,11 +1090,6 @@ Senegal
 1984
 18. Januar
 1986
-3. Januar
-1976
-18. September 1992
-13. Mai
-1978
 
 14
 
@@ -1110,6 +1106,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Schweden* **
+Schweiz
+Senegal
 Serbien
 Seychellen
 Sierra Leone
@@ -1148,12 +1147,14 @@ Falklandinseln
 Gibraltar
 Guernsey
 Insel Man
-Jersey*
+Jersey
 Kaimaninseln
-Montserrat
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
 
+6. Dezember 1971
+18. Juni
+1992 B
+13. Februar
+1978
 12. März
 2001 N
 5. Mai
@@ -1227,9 +1228,12 @@ Henderson und Pitcairn)
 1976
 20. Mai
 1976
-20. Mai
-1976
 
+3. Januar
+1976
+18. September 1992
+13. Mai
+1978
 27. April
 1992
 5. August
@@ -1303,47 +1307,63 @@ Henderson und Pitcairn)
 1976
 20. August
 1976
-20. August
-1976
-
-20. Mai
-
-20. August
-
-1976
-
-1976
 
 15
 
 0.103.1
 
-Vertragsstaaten
-
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-St. Helena und Nebengebiete (Ascension und Tristan da Cunha) 20. Mai
-1976
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
 Turks- und Caicosinseln
-20. Mai
-1976
 Vietnam*
-24. September 1982 B
 Zentralafrikanische Republik
-8. Mai
-1981 B
 Zypern**
-2. April
-1969
-* Vorbehalte und Erklärungen.
-** Einwendungen.
+
+20. Mai
+
+1976
+
+20. August
+
+1976
+
+20. Mai
+
+1976
+
+20. August
+
+1976
+
+*
+**
+
+16
 
 Inkrafttreten
+
+20. Mai
+1976
+20. Mai
+1976
+24. September 1982 B
+8. Mai
+1981 B
+2. April
+1969
 
 20. August
 1976
@@ -1355,8 +1375,9 @@ Inkrafttreten
 3. Januar
 1976
 
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
-eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-16
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
