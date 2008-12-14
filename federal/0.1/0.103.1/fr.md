@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels"
 lang: "fr"
-version: "2006-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20061027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20061027-fr-pdf-a.pdf"
+version: "2008-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20081215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20081215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 20 février 2007)
+(Etat le 15 décembre 2008)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -133,7 +133,8 @@ La sécurité et l’hygiène du travail;
 c)
 
 La même possibilité pour tous d’être promus, dans leur travail, à la catégorie
-supérieure appropriée, sans autre considération que la durée des services accomplis et les aptitudes;
+supérieure appropriée, sans autre considération que la durée des services
+accomplis et les aptitudes;
 
 d)
 
@@ -190,9 +191,11 @@ Les Etats parties au présent Pacte reconnaissent que:
 
 4
 
-Une protection et une assistance aussi larges que possible doivent être accordées à la famille, qui est l’élément naturel et fondamental de la société, en
-particulier pour sa formation et aussi longtemps qu’elle a la responsabilité de
-l’entretien et de l’éducation d’enfants à charge. Le mariage doit être librement consenti par les futurs époux.
+Une protection et une assistance aussi larges que possible doivent être
+accordées à la famille, qui est l’élément naturel et fondamental de la société,
+en particulier pour sa formation et aussi longtemps qu’elle a la responsabilité
+de l’entretien et de l’éducation d’enfants à charge. Le mariage doit être
+librement consenti par les futurs époux.
 
 RS 0.822.719.7
 
@@ -229,7 +232,9 @@ concrets:
 a)
 
 Pour améliorer les méthodes de production, de conservation et de distribution des denrées alimentaires par la pleine utilisation des connaissances
-techniques et scientifiques, par la diffusion de principes d’éducation nutritionnelle et par le développement ou la réforme des régimes agraires, de manière à assurer au mieux la mise en valeur et l’utilisation des ressources naturelles;
+techniques et scientifiques, par la diffusion de principes d’éducation nutritionnelle et par le développement ou la réforme des régimes agraires, de
+manière à assurer au mieux la mise en valeur et l’utilisation des ressources
+naturelles;
 
 b)
 
@@ -244,7 +249,8 @@ jouir du meilleur état de santé physique et mentale qu’elle soit capable d�
 plein exercice de ce droit devront comprendre les mesures nécessaires pour assurer:
 a)
 
-La diminution de la mortinatalité et de la mortalité infantile, ainsi que le développement sain de l’enfant;
+La diminution de la mortinatalité et de la mortalité infantile, ainsi que le
+développement sain de l’enfant;
 
 5
 
@@ -254,7 +260,8 @@ Droits de l’homme et libertés fondamentales
 
 b)
 
-L’amélioration de tous les aspects de l’hygiène du milieu et de l’hygiène industrielle;
+L’amélioration de tous les aspects de l’hygiène du milieu et de l’hygiène
+industrielle;
 
 c)
 
@@ -289,7 +296,8 @@ l’instauration progressive de la gratuité;
 c)
 
 L’enseignement supérieur doit être rendu accessible à tous en pleine égalité,
-en fonction des capacités de chacun, par tous les moyens appropriés et notamment par l’instauration progressive de la gratuité;
+en fonction des capacités de chacun, par tous les moyens appropriés et
+notamment par l’instauration progressive de la gratuité;
 
 d)
 
@@ -483,9 +491,9 @@ la conférence sous les auspices de l’Organisation des Nations Unies. Tout ame
 
 RS 0.193.501
 
-0.103.1
-
 Droits économiques, sociaux et culturels
+
+0.103.1
 
 ment adopté par la majorité des Etats présents et votants à la conférence est soumis
 pour approbation à l’Assemblée générale des Nations Unies.
@@ -517,13 +525,21 @@ Art. 31
 certifiée conforme du présent Pacte à tous les Etats visés à l’art. 26.
 (Suivent les signatures)
 
-Champ d’application le 27 octobre 20065
+11
+
+0.103.1
+
+Droits de l’homme et libertés fondamentales
+
+Champ d’application le 15 décembre 20085
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
+
+Entrée en vigueur
 
 Afghanistan*
 Albanie
@@ -532,62 +548,10 @@ Allemagne**
 Angola
 Argentine
 Arménie
-
-24 janvier
-4 octobre
-12 septembre
-17 décembre
-10 janvier
-8 août
-13 septembre
-
-5
-
-Entrée en vigueur
-
-1983 A
-1991 A
-1989
-1973
-1992 A
-1986
-1993 A
-
-24 avril
-4 janvier
-12 décembre
-3 janvier
-10 avril
-8 novembre
-13 décembre
-
-1983
-1992
-1989
-1976
-1992
-1986
-1993
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-11
-
-0.103.1
-
-Droits de l’homme et libertés fondamentales
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
 Australie
 Autriche**
 Azerbaïdjan
+Bahreïn*
 Bangladesh*
 Barbade*
 Bélarus
@@ -616,71 +580,81 @@ Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 
-10 décembre
-10 septembre
-13 août
-5 octobre
-5 janvier
-12 novembre
-21 avril
-12 mars
-12 août
-1er septembre
 24 janvier
-21 septembre
-4 janvier
-9 mai
-26 mai
-27 juin
-19 mai
-6 août
-10 février
-27 mars
-20 juin
-3 décembre
-2 avril
-29 octobre
-5 octobre
-1er novembre
-14 septembre
-10 avril
-29 novembre
-26 mars
-
-1975
-1978
-1992 A
-1998 A
-1973 A
-1973
-1983
-1992 A
-1982 A
-1993 S
-1992 A
-1970
-1999 A
-1990 A
-1992 A
-1984 A
-1976 A
-1993 A
-1972
-2001
-1997
-1999
-1969
-1969
 1983 A
-1976 A
-1981 A
+4 octobre
+1991 A
+12 septembre 1989
+17 décembre 1973
+10 janvier
+1992 A
+8 août
+1986
+13 septembre 1993 A
+10 décembre 1975
+10 septembre 1978
+13 août
+1992 A
+27 septembre 2007 A
+5 octobre
+1998 A
+5 janvier
+1973 A
+12 novembre 1973
+21 avril
+1983
+12 mars
+1992 A
+12 août
+1982 A
+1er septembre 1993 S
+24 janvier
+1992 A
+21 septembre 1970
+4 janvier
+1999 A
+9 mai
 1990 A
-1968
+26 mai
+1992 A
+27 juin
+1984 A
+19 mai
+1976 A
+6 août
+1993 A
+10 février
+1972
+27 mars
+2001
+20 juin
+1997
+3 décembre 1999
+2 avril
+1969
+29 octobre
+1969
+5 octobre
+1983 A
+1er novembre 1976 A
+14 septembre 1981 A
+10 avril
+1990 A
+29 novembre 1968
+26 mars
 1992 A
 
+24 avril
+4 janvier
+12 décembre
+3 janvier
+10 avril
+8 novembre
+13 décembre
 10 mars
 10 décembre
 13 novembre
+27 décembre
 5 janvier
 3 janvier
 3 janvier
@@ -709,9 +683,21 @@ Côte d’Ivoire
 3 janvier
 26 juin
 
+5
+
+12
+
+1983
+1992
+1989
+1976
+1992
+1986
+1993
 1976
 1978
 1992
+2007
 1999
 1976
 1976
@@ -740,74 +726,8 @@ Côte d’Ivoire
 1976
 1992
 
-Croatie
-Danemark* **
-Djibouti
-Dominique
-Egypte*
-El Salvador
-Equateur
-Erythrée
-Espagne
-Estonie
-Ethiopie
-Finlande*
-
-12 octobre
-6 janvier
-5 novembre
-17 juin
-14 janvier
-30 novembre
-6 mars
-17 avril
-27 avril
-21 octobre
-11 juin
-19 août
-
-1992 S
-1972
-2002 A
-1993 A
-1982
-1979
-1969
-2001 A
-1977
-1991 A
-1993 A
-1975
-
-8 octobre
-3 janvier
-5 février
-17 septembre
-14 avril
-29 février
-3 janvier
-17 juillet
-27 juillet
-21 janvier
-11 septembre
-3 janvier
-
-1991
-1976
-2003
-1993
-1982
-1980
-1976
-2001
-1977
-1992
-1993
-1976
-
-12
-
-Entrée en vigueur
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.103.1
 
@@ -820,8 +740,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Croatie
+Danemark* **
+Djibouti
+Dominique
+Egypte*
+El Salvador
+Equateur
+Erythrée
+Espagne
+Estonie
+Ethiopie
+Finlande*
 France* **
 Gabon
 Gambie
@@ -851,8 +781,21 @@ Kazakhstan
 Kenya*
 Kirghizistan
 Koweït*
+Laos
 Lesotho
 
+12 octobre
+6 janvier
+5 novembre
+17 juin
+14 janvier
+30 novembre
+6 mars
+17 avril
+27 avril
+21 octobre
+11 juin
+19 août
 4 novembre
 21 janvier
 29 décembre
@@ -882,8 +825,23 @@ Lesotho
 1er mai
 7 octobre
 21 mai
+13 février
 9 septembre
 
+Entrée en vigueur
+
+1992 S
+1972
+2002 A
+1993 A
+1982
+1979
+1969
+2001 A
+1977
+1991 A
+1993 A
+1975
 1980 A
 1983 A
 1978 A
@@ -913,8 +871,21 @@ Lesotho
 1972 A
 1994 A
 1996 A
+2007
 1992 A
 
+8 octobre
+3 janvier
+5 février
+17 septembre
+14 avril
+29 février
+3 janvier
+17 juillet
+27 juillet
+21 janvier
+11 septembre
+3 janvier
 4 février
 21 avril
 29 mars
@@ -944,8 +915,21 @@ Lesotho
 3 janvier
 7 janvier
 21 août
+13 mai
 9 décembre
 
+1991
+1976
+2003
+1993
+1982
+1980
+1976
+2001
+1977
+1992
+1993
+1976
 1981
 1983
 1979
@@ -975,72 +959,9 @@ Lesotho
 1976
 1995
 1996
+2007
 1992
 
-Lettonie**
-Liban
-Libéria
-Libye*
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Madagascar*
-Malawi
-Maldives
-Mali
-
-14 avril
-3 novembre
-22 septembre
-15 mai
-10 décembre
-20 novembre
-18 août
-18 janvier
-22 septembre
-22 décembre
-19 septembre
-16 juillet
-
-1992 A
-1972 A
-2004
-1970 A
-1998 A
-1991 A
-1983
-1994 S
-1971
-1993 A
-2006 A
-1974 A
-
-14 juillet
-3 janvier
-22 décembre
-3 janvier
-10 mars
-20 février
-18 novembre
-17 septembre
-3 janvier
-22 mars
-19 décembre
-3 janvier
-
-1992
-1976
-2004
-1976
-1999
-1992
-1983
-1991
-1976
-1994
-2006
-1976
 13
 
 0.103.1
@@ -1054,6 +975,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lettonie**
+Liban
+Libéria
+Libye*
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar*
+Malawi
+Maldives
+Mali
 Malte*
 Maroc
 Maurice
@@ -1072,7 +1005,9 @@ Norvège* **
 Nouvelle-Zélande*
 Ouganda
 Ouzbékistan
+Pakistan* **
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
 Antilles néerlandaises
@@ -1084,8 +1019,19 @@ Portugal* **
 République centrafricaine
 République dominicaine
 République tchèque
-Roumanie*
 
+14 avril
+3 novembre
+22 septembre
+15 mai
+10 décembre
+20 novembre
+18 août
+18 janvier
+22 septembre
+22 décembre
+19 septembre
+16 juillet
 13 septembre
 3 mai
 12 décembre
@@ -1104,7 +1050,9 @@ Roumanie*
 28 décembre
 21 janvier
 28 septembre
+17 avril
 8 mars
+21 juillet
 10 juin
 11 décembre
 11 décembre
@@ -1116,8 +1064,23 @@ Roumanie*
 8 mai
 4 janvier
 22 février
-9 décembre
 
+14
+
+Entrée en vigueur
+
+1992 A
+1972 A
+2004
+1970 A
+1998 A
+1991 A
+1983
+1994 S
+1971
+1993 A
+2006 A
+1974 A
 1990
 1979
 1973 A
@@ -1136,7 +1099,9 @@ Roumanie*
 1978
 1987 A
 1995 A
+2008
 1977
+2008 A
 1992 A
 1978
 1978
@@ -1148,8 +1113,19 @@ Roumanie*
 1981 A
 1978 A
 1993 S
-1974
 
+14 juillet
+3 janvier
+22 décembre
+3 janvier
+10 mars
+20 février
+18 novembre
+17 novembre
+3 janvier
+22 mars
+19 décembre
+3 janvier
 13 décembre
 3 août
 3 janvier
@@ -1168,7 +1144,9 @@ Roumanie*
 28 mars
 21 avril
 28 décembre
+17 juillet
 8 juin
+21 octobre
 10 septembre
 11 mars
 11 mars
@@ -1180,8 +1158,19 @@ Roumanie*
 8 août
 4 avril
 1er janvier
-3 janvier
 
+1992
+1976
+2004
+1976
+1999
+1992
+1983
+1991
+1976
+1994
+2006
+1976
 1990
 1979
 1976
@@ -1200,7 +1189,9 @@ Roumanie*
 1979
 1987
 1995
+2008
 1977
+2008
 1992
 1979
 1979
@@ -1212,76 +1203,6 @@ Roumanie*
 1981
 1978
 1993
-1976
-
-Royaume-Uni* **
-Bermudes
-Gibraltar
-Guernesey
-Ile de Man
-Iles Cayman
-Iles Falkland
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
-Iles Turques et Caïques
-Iles Vierges britanniques*
-Jersey
-
-20 mai
-20 mai
-20 mai
-20 mai
-20 mai
-20 mai
-20 mai
-
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-20 août
-20 août
-20 août
-20 août
-20 août
-20 août
-20 août
-
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-20 mai
-20 mai
-20 mai
-20 mai
-
-1976
-1976
-1976
-1976
-
-20 août
-20 août
-20 août
-20 août
-
-1976
-1976
-1976
-1976
-
-14
-
-Entrée en vigueur
 
 0.103.1
 
@@ -1296,69 +1217,137 @@ succession (S)
 
 Entrée en vigueur
 
+Roumanie*
+Royaume-Uni* **
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques*
+Jersey
 Montserrat
-20 mai
 Sainte-Hélène et
 dépendances (Ascension et
 Tristan da Cunha)
-20 mai
 Russie
-16 octobre
 Rwanda*
-16 avril
 Saint-Marin
-18 octobre
-Saint-Vincent-et-les Grenadines 9 novembre
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-17 mars
 Sénégal
-13 février
 Serbie
-12 mars
 Seychelles
-5 mai
 Sierra Leone
-23 août
 Slovaquie
-28 mai
 Slovénie
-6 juillet
 Somalie
-24 janvier
 Soudan
-18 mars
 Sri Lanka
-11 juin
 Suède**
-6 décembre
 Suisse
-18 juin
 Suriname
-28 décembre
 Swaziland
-26 mars
 Syrie*
-21 avril
 Tadjikistan
-4 janvier
 Tanzanie
-11 juin
 Tchad
-9 juin
 Thaïlande*
-5 septembre
 Timor-Leste
-16 avril
 Togo
-24 mai
 Trinité-et-Tobago*
-8 décembre
 
+9 décembre
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+
+1974
+1976
+1976
+1976
+1976
+1976
+1976
 1976
 
+3 janvier
+20 août
+20 août
+20 août
+20 août
+20 août
+20 août
 20 août
 
 1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+
+1976
+1976
+1976
+1976
+1976
+
+20 août
+20 août
+20 août
+20 août
+20 août
+
+1976
+1976
+1976
+1976
+1976
+
+20 mai
+16 octobre
+16 avril
+18 octobre
+9 novembre
+17 mars
+13 février
+12 mars
+5 mai
+23 août
+28 mai
+6 juillet
+24 janvier
+18 mars
+11 juin
+6 décembre
+18 juin
+28 décembre
+26 mars
+21 avril
+4 janvier
+11 juin
+9 juin
+5 septembre
+16 avril
+24 mai
+8 décembre
 
 1976
 1973
@@ -1444,6 +1433,19 @@ Trinité-et-Tobago*
 1984
 1979
 
+15
+
+0.103.1
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Tunisie
 Turkménistan
 Turquie*
@@ -1454,6 +1456,24 @@ Vietnam*
 Yémen*
 Zambie*
 Zimbabwe
+
+18 mars
+1er mai
+23 septembre
+12 novembre
+1er avril
+10 mai
+24 septembre
+9 février
+10 avril
+13 mai
+
+*
+**
+
+16
+
+Entrée en vigueur
 
 1969
 1997 A
@@ -1488,40 +1508,7 @@ Zimbabwe
 1984
 1991
 
-*
-
-18 mars
-1er mai
-23 septembre
-12 novembre
-1er avril
-10 mai
-24 septembre
-9 février
-10 avril
-13 mai
-
 Réserves et déclarations.
-
-15
-
-0.103.1
-
-Etats parties
-
-**
-
-16
-
-Droits de l’homme et libertés fondamentales
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
