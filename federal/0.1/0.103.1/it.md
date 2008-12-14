@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2006-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20061027/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20061027-it-pdf-a.pdf"
+version: "2008-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20081215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20081215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 20 febbraio 2007)
+(Stato 15 dicembre 2008)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni Unite3,
@@ -527,7 +527,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 27 ottobre 20066
+Campo d’applicazione il 15 dicembre 20086
 Stati partecipanti
 
 Ratifica
@@ -537,7 +537,7 @@ successione (S)
 
 Entrata in vigore
 
-Afghanistan*
+Afghanistan
 Albania
 Algeria*
 Angola
@@ -546,6 +546,7 @@ Armenia
 Australia
 Austria**
 Azerbaigian
+Bahrein*
 Bangladesh*
 Barbados*
 Belarus
@@ -572,6 +573,9 @@ Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
 
 24 gennaio
 1983 A
@@ -587,6 +591,7 @@ Corea (Nord)
 10 settembre 1978
 13 agosto
 1992 A
+27 settembre 2007 A
 5 ottobre
 1998 A
 5 gennaio
@@ -633,6 +638,11 @@ Corea (Nord)
 1983 A
 1° novembre 1976 A
 14 settembre 1981 A
+10 aprile
+1990 A
+29 novembre 1968
+26 marzo
+1992 A
 
 24 aprile
 4 gennaio
@@ -643,6 +653,7 @@ Corea (Nord)
 10 marzo
 10 dicembre
 13 novembre
+27 dicembre
 5 gennaio
 3 gennaio
 3 gennaio
@@ -669,6 +680,9 @@ Corea (Nord)
 5 gennaio
 1° febbraio
 14 dicembre
+10 luglio
+3 gennaio
+26 giugno
 
 6
 
@@ -683,6 +697,7 @@ Corea (Nord)
 1976
 1978
 1992
+2007
 1999
 1976
 1976
@@ -709,9 +724,12 @@ Corea (Nord)
 1984
 1977
 1981
+1990
+1976
+1992
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.103.1
 
@@ -724,15 +742,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Corea (Sud)
-Costa Rica
-Côte d’Ivoire
 Croazia
 Danimarca* **
 Dominica
 Dominicana, Repubblica
 Ecuador
-Egitto*
+Egitto
 El Salvador
 Eritrea
 Estonia
@@ -765,10 +780,13 @@ Irlanda*
 Islanda
 Israele
 Italia**
+Kazakstan
+Kenya*
+Kirghizistan
+Kuwait*
+Laos
+Lesotho
 
-10 aprile
-29 novembre
-26 marzo
 12 ottobre
 6 gennaio
 17 giugno
@@ -807,12 +825,15 @@ Italia**
 22 agosto
 3 ottobre
 15 settembre
+24 gennaio
+1° maggio
+7 ottobre
+21 maggio
+13 febbraio
+9 settembre
 
 Entrata in vigore
 
-1990 A
-1968
-1992 A
 1992 S
 1972
 1993 A
@@ -851,10 +872,13 @@ Entrata in vigore
 1979
 1991
 1978
+2006
+1972 A
+1994 A
+1996 A
+2007
+1992 A
 
-10 luglio
-3 gennaio
-26 giugno
 8 ottobre
 3 gennaio
 17 settembre
@@ -893,10 +917,13 @@ Entrata in vigore
 22 novembre
 3 gennaio
 15 dicembre
+24 aprile
+3 gennaio
+7 gennaio
+21 agosto
+13 maggio
+9 dicembre
 
-1990
-1976
-1992
 1991
 1976
 1993
@@ -935,7 +962,12 @@ Entrata in vigore
 1979
 1992
 1978
-
+2006
+1976
+1995
+1996
+2007
+1992
 13
 
 0.103.1
@@ -949,11 +981,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Kazakistan
-Kenya*
-Kirghizistan
-Kuwait*
-Lesotho
 Lettonia**
 Libano
 Liberia
@@ -985,17 +1012,20 @@ Nuova Zelanda*
 Paesi Bassi* **
 Antille olandesi
 Aruba
+Pakistan* **
 Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
 Portogallo**
+Regno Unito* **
+Bermuda
+Gibilterra
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
+Guernesey
 
-24 gennaio
-1° maggio
-7 ottobre
-21 maggio
-9 settembre
 14 aprile
 3 novembre
 22 settembre
@@ -1027,21 +1057,17 @@ Portogallo**
 11 dicembre
 11 dicembre
 30 dicembre
+17 aprile
 8 marzo
+21 luglio
 10 giugno
 28 aprile
 18 marzo
 31 luglio
+20 maggio
+20 maggio
+20 maggio
 
-14
-
-Entrata in vigore
-
-2006
-1972 A
-1994 A
-1996 A
-1992 A
 1992 A
 1972 A
 2004
@@ -1073,17 +1099,17 @@ Entrata in vigore
 1978
 1978
 1985
+2008
 1977
+2008 A
 1992 A
 1978
 1977
 1978
+1976
+1976
+1976
 
-24 aprile
-3 gennaio
-7 gennaio
-21 agosto
-9 dicembre
 14 luglio
 3 gennaio
 22 dicembre
@@ -1091,7 +1117,7 @@ Entrata in vigore
 10 marzo
 20 febbraio
 18 novembre
-17 settembre
+17 novembre
 3 gennaio
 22 marzo
 19 dicembre
@@ -1115,17 +1141,17 @@ Entrata in vigore
 11 marzo
 11 marzo
 1° gennaio
+17 luglio
 8 giugno
+21 ottobre
 10 settembre
 28 luglio
 18 giugno
 31 ottobre
+20 agosto
+20 agosto
+20 agosto
 
-2006
-1976
-1995
-1996
-1992
 1992
 1976
 2004
@@ -1157,11 +1183,32 @@ Entrata in vigore
 1979
 1979
 1986
+2008
 1977
+2008
 1992
 1978
 1977
 1978
+1976
+1976
+1976
+
+20 maggio
+20 maggio
+
+1976
+1976
+
+20 agosto
+20 agosto
+
+1976
+1976
+
+14
+
+Entrata in vigore
 
 0.103.1
 
@@ -1174,17 +1221,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Regno Unito* **
-20 maggio
-Bermuda
-20 maggio
-Gibilterra
-20 maggio
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-20 maggio
-Guernesey
-20 maggio
 Isola di Man
 20 maggio
 Isole Caimane
@@ -1193,7 +1229,7 @@ Isole Falkland
 20 maggio
 Isole Turche e Caicos
 20 maggio
-Isole Vergini britanniche*
+Isole Vergini britanniche
 20 maggio
 Jersey
 20 maggio
@@ -1205,7 +1241,7 @@ Rep. Centrafricana
 8 maggio
 Romania*
 9 dicembre
-Ruanda*
+Ruanda
 16 aprile
 Russia
 16 ottobre
@@ -1253,26 +1289,30 @@ Thailandia*
 5 settembre
 Timor-Leste
 16 aprile
+Togo
+24 maggio
+Trinidad e Tobago*
+8 dicembre
+Tunisia
+18 marzo
+Turchia*
+23 settembre
+Turkmenistan
+1° maggio
+Ucraina*
+12 novembre
+Uganda
+21 gennaio
+Ungheria*
+17 gennaio
+Uruguay
+1° aprile
 
 Entrata in vigore
 
 1976
 1976
 1976
-
-20 agosto
-20 agosto
-20 agosto
-
-1976
-1976
-1976
-
-1976
-1976
-1976
-1976
-1976
 1976
 1976
 1976
@@ -1285,11 +1325,7 @@ Entrata in vigore
 20 agosto
 20 agosto
 20 agosto
-20 agosto
-20 agosto
 
-1976
-1976
 1976
 1976
 1976
@@ -1302,7 +1338,7 @@ Entrata in vigore
 1981 A
 1974
 1975 A
-1973
+1981 A
 1981 A
 1982 S
 1985 A
@@ -1325,6 +1361,15 @@ Entrata in vigore
 1976 A
 1999 A
 2003 A
+1984 A
+1978 A
+1969
+2003
+1997 A
+1973
+1987 A
+1974
+1970
 
 20 agosto
 8 agosto
@@ -1353,6 +1398,15 @@ Entrata in vigore
 11 settembre
 5 dicembre
 16 luglio
+24 agosto
+8 marzo
+3 gennaio
+23 dicembre
+1° agosto
+3 gennaio
+21 aprile
+3 gennaio
+3 gennaio
 
 1976
 1981
@@ -1381,7 +1435,15 @@ Entrata in vigore
 1976
 1999
 2003
-
+1984
+1979
+1976
+2003
+1997
+1976
+1987
+1976
+1976
 15
 
 0.103.1
@@ -1395,31 +1457,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Togo
-Trinidad e Tobago*
-Tunisia
-Turchia*
-Turkmenistan
-Ucraina*
-Uganda
-Ungheria*
-Uruguay
 Uzbekistan
 Venezuela
 Vietnam*
 Yemen*
-Zambia*
+Zambia**
 Zimbabwe
 
-24 maggio
-8 dicembre
-18 marzo
-23 settembre
-1° maggio
-12 novembre
-21 gennaio
-17 gennaio
-1° aprile
 28 settembre
 10 maggio
 24 settembre
@@ -1434,15 +1478,6 @@ Zimbabwe
 
 Entrata in vigore
 
-1984 A
-1978 A
-1969
-2003
-1997 A
-1973
-1987 A
-1974
-1970
 1995 A
 1978
 1982 A
@@ -1450,15 +1485,6 @@ Entrata in vigore
 1984 A
 1991 A
 
-24 agosto
-8 marzo
-3 gennaio
-23 dicembre
-1° agosto
-3 gennaio
-21 aprile
-3 gennaio
-3 gennaio
 28 dicembre
 10 agosto
 24 dicembre
@@ -1466,15 +1492,6 @@ Entrata in vigore
 10 luglio
 13 agosto
 
-1984
-1979
-1976
-2003
-1997
-1976
-1987
-1976
-1976
 1995
 1978
 1982
@@ -1483,8 +1500,7 @@ Entrata in vigore
 1991
 
 Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francese e
-inglese si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Obiezioni
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese
+e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
