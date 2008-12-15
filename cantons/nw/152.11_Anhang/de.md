@@ -3,24 +3,26 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/68034/de"
+version: "2008-12-16"
+source: "https://www.lexfind.ch/tolv/68036/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
 
-152.11_Anhang Aufgaben und Gliederung der Direktionen 1
+152.11_Anhang Aufgaben und gliederung der Direktionen 1
 I.
 
 Staatskanzlei
 
-1 Der Staatskanzlei (STK) sind folgende Aufgabenbereiche zugeteilt:
+1 Die Staatskanzlei (STK) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
 b.
 
 c.
+
+d.
 
 Kanzlei
 1.
@@ -71,35 +73,27 @@ Gesetzessammlung
 Staatsarchiv
 1.
 
-Archivierung der Unterlagen, archivische Information und Dokumentation
+Aufgaben gemäss Archivierungsgesetzgebung
 
 2.
 
-Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften
-
-3.
-
-Beratung von Gemeinden und Korporationen in der Schriftgutverwaltung und Übernahme von Deposita
-öffentlich-rechtlicher Körperschaften und Privater
-
-4.
-
 Archäologie
 
-5.
-
-Kulturgüterschutz
-
-2 Der Staatskanzlei ist zugewiesen:
+Information und Kommunikation
+2 Der Staatskanzlei sind zugewiesen:
 
 a.
 
 Landratssekretariat
 
+b.
+
+Datenschutz
+
 II.
 
 Finanzdirektion
-1 Der Finanzdirektion (FD) sind folgende Aufgabenbereiche zugeteilt:
+3 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -139,11 +133,11 @@ Finanz- und Rechnungswesen
 
 Voranschlag, Staatsrechnung, Finanzplanung
 
-c.
-
 3.
 
 Verwaltung des Finanzvermögens und der Fonds
+
+c.
 
 4.
 
@@ -218,22 +212,11 @@ Auszubildende
 
 Verwaltungsorganisation mit Führungsstruktur und -instrumenten sowie Organisationsentwicklung
 
-2 Der Finanzdirektion sind zugewiesen:
+4 Der Finanzdirektion sind zugewiesen:
 
 a.
 
 Finanzkontrolle
-1.
-
-Finanzaufsicht über die kantonale Verwaltung und Verwaltung der Rechtspflege
-
-2.
-
-... 2
-
-3.
-
-... 2
 
 b.
 
@@ -249,19 +232,25 @@ Informatik-Leistungszentrum Obwalden/Nidwalden (ILZ)
 
 e.
 
-Luzern-Stans-Engelberg-Bahn (LSE)
+Zentralbahn (zb)
 
 f.
 
 Schifffahrtsgesellschaft des Vierwaldstättersees (SGV)
 
-g. 2
-III.
+g.
 
 Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
+
+h.
+
+Swisslos
+
+III.
+
 Baudirektion
 
-1 Der Baudirektion (BD) sind folgende Aufgabenbereiche zugeteilt:
+1 Die Baudirektion (BD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -274,8 +263,6 @@ Planung und Organisation
 
 Vorbereitung von Geschäften
 
-b.
-
 3.
 
 Koordination
@@ -287,6 +274,8 @@ Kommunikation und Öffentlichkeitsarbeit
 5.
 
 Controlling
+
+b.
 
 6.
 
@@ -302,29 +291,25 @@ c.
 
 1.
 
-Nationalstrassen
+Kantonsstrassen und Radwege
 
 2.
 
-Kantonsstrassen und Radwege
+Wasserbau Aa-Wasser
 
 3.
 
-Strassenlärmsanierungsprogramme
+Gewässerunterhalt des Aa-Wassers und des Vierwaldstättersees
 
 4.
 
-Wasserbau und Gewässerunterhalt des Aa-Wassers
+Aufsicht über den Wasserbau und Gewässerunterhalt der Gemeinden und Privater
 
 5.
 
-Aufsicht über den Wasserbau und Gewässerunterhalt der Gemeinden und Privater
-
-6.
-
 Regulierung Vierwaldstättersee und Überwachung von Stauanlagen
 
-7.
+6.
 
 Naturgefahren (Wasser)
 
@@ -383,7 +368,7 @@ IV.
 
 Justiz- und Sicherheitsdirektion
 
-1 Der Justiz- und Sicherheitsdirektion (JSD) sind folgende Aufgabenbereiche zugeteilt:
+1 Die Justiz- und Sicherheitsdirektion (JSD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -412,12 +397,6 @@ Controlling
 
 Aussenbeziehungen
 
-b.
-
-c.
-
-d.
-
 7.
 
 Aufsicht über Gemeinden und Gemeindeverbände (ohne Rechnungswesen)
@@ -433,6 +412,14 @@ Rechtshilfe
 10.
 
 Gleichstellung von Frau und Mann
+
+b.
+
+c.
+
+d.
+
+e.
 
 11.
 
@@ -481,7 +468,7 @@ Migration
 
 7.
 
-Zuständigkeit gemäss EG zum ZGB
+Zuständigkeit im Bereich des EG zum ZGB
 
 8.
 
@@ -493,35 +480,31 @@ Grundstückerwerb durch Personen im Ausland
 
 10.
 
-Datenschutz
+Hilfe an Opfer von Straftaten
 
 11.
 
-Hilfe an Opfer von Straftaten
+Vollzug von Strafen und Massnahmen
 
 12.
 
-Vollzug von Strafen und Massnahmen
+Untersuchungs- und Strafgefängnis
 
 13.
 
-Untersuchungs- und Strafgefängnis
+Landesverweisung und Auslieferung
 
 14.
 
-Landesverweisung und Auslieferung
+Jagd
 
 15.
 
-Jagd
+Fischerei
 
 16.
 
-Fischerei
-
-17.
-
-Hundekontrolle, Hundesteuer
+Hundeverzeichnis, Hundesteuer
 
 Grundbuchamt und Notariat
 1.
@@ -554,13 +537,10 @@ Sprengstoffe
 Waffen
 
 5.
-e. 3
-
-f. 3
 
 Strafregister
-Amt für Militär und Bevölkerungsschutz
 
+Amt für Militär und Bevölkerungsschutz
 1.
 
 Militärverwaltung
@@ -587,9 +567,7 @@ Notorganisation, Führungsstab
 
 7.
 
-Gesamtverteidigung
-
-...
+Nationale Sicherheitskooperation
 
 2 Der Justiz- und Sicherheitsdirektion sind zugewiesen:
 
@@ -644,11 +622,13 @@ V.
 
 Bildungsdirektion
 
-1 Der Bildungsdirektion (BiD) sind folgende Aufgabenbereiche zugeteilt:
+1 Die Bildungsdirektion (BiD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
 b.
+
+c.
 
 Direktionssekretariat
 1.
@@ -688,8 +668,6 @@ Amt für Volksschulen und Sport
 
 Volksschulen
 
-c.
-
 2.
 
 Heilpädagogische Schule
@@ -710,46 +688,47 @@ Weiterbildung von Lehrpersonen
 
 Sport
 
-7.
-
-Sport-Toto-Beiträge
-
-Berufs- und Weiterbildungszentrum
+Amt für Berufsbildung und Mittelschule
 
 d.
 
 1.
 
-Berufliche Grundbildung
+Mittelschule
 
 2.
 
-Höhere Berufsbildung
+Berufsfachschule
 
 3.
 
-Berufsorientierte Weiterbildung
+Berufliche Grundbildung
 
 4.
 
-Qualifikationsverfahren, Ausweise, Titel
+Höhere Berufsbildung
 
 5.
 
-Berufs-, Studien- und Laufbahnberatung
+Berufsorientierte Weiterbildung
 
 6.
 
-Bildungsinformation
+Qualifikationsverfahren, Ausweise, Titel
 
 7.
+
+Berufs-, Studien- und Laufbahnberatung
+
+8.
+
+Bildungsinformation
+
+9.
 
 Erwachsenenbildung
 
 Amt für Kultur
-
-e.
-
 1.
 
 Kulturpflege und Kulturförderung
@@ -766,7 +745,10 @@ Kantonsbibliothek
 
 Denkmalpflege
 
-Mittelschule (unselbstständige Anstalt)
+5.
+
+Kulturgüterschutz (ohne Archivbereich)
+
 2 Der Bildungsdirektion sind zugewiesen:
 
 a.
@@ -783,13 +765,13 @@ Schweizerische Hochschule für Landwirtschaft (SHL)
 
 d.
 
-Schule für praktische Krankenpflege Baar
+Interkantonale Försterschule Maienfeld (IFM)
 
 VI.
 
 Landwirtschafts- und Umweltdirektion
 
-1 Der Landwirtschafts- und Umweltdirektion (LUD) sind folgende Aufgabenbereiche zugeteilt:
+1 Die Landwirtschafts- und Umweltdirektion (LUD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -825,10 +807,6 @@ Amt für Landwirtschaft
 
 Förderung der Landwirtschaft
 
-c.
-
-d.
-
 2.
 
 Direktzahlungen und Sömmerungsbeiträge
@@ -843,33 +821,30 @@ Bäuerliches Bodenrecht und Pachtrecht
 
 5.
 
-Viehhandel, Viehversicherung
+Viehversicherung
 
 6.
 
-Tierschutz in der Landwirtschaft
+baulicher und stofflicher Gewässerschutz in der Landwirtschaft
+
+c.
 
 7.
 
-baulicher und stofflicher Gewässerschutz in der Landwirtschaft
+Wohnbausanierung
 
 8.
 
-Wohnbausanierung in Berggebieten
+Soziale Begleitmassnahmen
 
 9.
 
-Soziale Begleitmassnahmen
-
-10.
-
 Beratung und Weiterbildung
 
-11.
-
-Berufsbildung
-
 Amt für Wald und Energie
+
+d.
+
 1.
 
 Waldwirtschaft
@@ -961,11 +936,19 @@ Trinkwasserversorgung in Notlagen
 
 13.
 
-Gewässernutzung (ohne Wasserbau, Gewässerunterhalt, Sicherheit von Stauanlagen sowie Wasserkraft)
+Heizölbewirtschaftung in Notlagen
 
 14.
 
+Gewässernutzung (ohne Wasserbau, Gewässerunterhalt, Sicherheit von Stauanlagen sowie Wasserkraft)
+
+15.
+
 Bergregal, Nutzung des Untergrundes
+
+16.
+
+Kantonsgeologie
 
 2 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
 
@@ -973,17 +956,15 @@ a.
 
 Kantonales Elektrizitätswerk Nidwalden (EWN)
 
-b.
-
-Interkantonale Försterschule Maienfeld (IFM)
-
 VII.
 
 Gesundheits- und Sozialdirektion
 
-1 Der Gesundheits- und Sozialdirektion (GSD) sind folgende Aufgabenbereiche zugeteilt:
+1 Die Gesundheits- und Sozialdirektion (GSD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
+
+Direktionssekretariat
 
 b.
 
@@ -991,7 +972,6 @@ c.
 
 d.
 
-Direktionssekretariat
 1.
 
 Planung und Organisation
@@ -1019,44 +999,70 @@ Koordinierter Sanitätsdienst
 Gesundheitsamt
 1.
 
-Gesundheitsdienst (Gesundheitsvorsorge, Krankheitsbekämpfung, Schulgesundheitsdienst, Schulzahnpflege)
+Gesundheitsvorsorge und Organisation des Gesundheitswesens
 
 2.
 
-Spitalversorgung (inner- und ausserkantonale)
+Berufe im Gesundheitswesen
 
 3.
 
-Medizinalberufe und Berufe der Gesundheitspflege
+Institutionen im Gesundheitswesen
 
 4.
 
-Spitalexterne Krankenpflege, Hauspflege sowie Haushilfe
+Patientenrechte und –pflichten
 
 5.
 
-Pflegeheime und Pflegeabteilungen
+Krankheitsbekämpfung
 
 6.
 
-Krankenversicherung
+Kontrolle und Inverkehrbringen der Heilmittel
 
 7.
 
-Heilmittel und Betäubungsmittel
+Schulgesundheit und Schulzahnpflege
 
 8.
+
+Spitalversorgung (inner- und ausserkantonale)
+
+9.
+
+Krankenversicherung (KVG)
+
+10.
+
+Spitalexterne Krankenpflege, Hauspflege sowie Haushilfe (Koordinationsaufgaben)
+
+11.
+
+Heime, Pflegeheime, Pflegeabteilungen, Altersheime und Einrichtungen für Betreutes Wohnen im Alter sowie
+Heilpädagogische Werkstätten
+
+12.
+
+IVSE-Verbindungsstelle
+
+13.
+
+Betäubungsmittel
+
+14.
 
 Bestattungen
 
 Sozialamt
 1.
 
-Sozialplanung (Familienfragen, Jugendfragen, Altersfragen)
+Sozialplanung (Gesellschaftsfragen, namentlich in den Bereichen Familien, Jugend, Integration, Alter,
+Behinderte sowie Gesundheitsförderung und Prävention)
 
 2.
 
-Sozialhilfe (ohne Asyl und Flüchtlinge)
+Sozialhilfe (ohne Bereich Amt für Asyl und Flüchtlinge)
 
 3.
 
@@ -1084,17 +1090,20 @@ Suchtberatung
 
 9.
 
-Gesundheitsförderung und Prävention
+Kleinsteinrichtungen und Wohngemeinschaften für Kinder und Jugendliche, erwachsene Behinderte und
+Suchtmittelabhängige
 
 10.
 
-Heime und heilpädagogische Werkstätten
+Koordination der Zusammenarbeit der mit Gewalt, Drohung und Nachstellung befassten Instanzen und
+Beratungsstellen
 
 Amt für Asyl und Flüchtlinge
 1.
 
-Sozialhilfe für Asylbewerberinnen und Asylbewerber sowie für anerkannte Flüchtlinge
+Sozialhilfe für Asylbewerberinnen und Asylbewerber, Personen mit einem Nichteintretensentscheid, vorläufig
 
+aufgenommene Personen sowie für anerkannte Flüchtlinge
 2.
 
 Rückkehrberatung
@@ -1117,7 +1126,7 @@ Sozialversicherungen (AHV, IV, EO, Ergänzungsleistungen, Familienzulagen usw.)
 
 2.
 
-Versicherungsobligatorium und Prämienverbilligung für die Krankenversicherung
+Versicherungsobligatorium, Prämienverbilligung und Regressdienst für die Krankenversicherung
 
 Laboratorium der Urkantone
 
@@ -1125,15 +1134,16 @@ VIII.
 
 1.
 
-Lebensmittelinspektorat, Gebrauchsgegenstände, Gifte
+Lebensmittelinspektorat, Gebrauchsgegenstände, Chemikalien
 
 2.
 
-Veterinärdienst, Tiergesundheit, Tierschutz (ohne Tierschutz in der Landwirtschaft), Lebensmittelsicherheit
+Veterinärdienst, Tiergesundheit, Tierarzneimittel, Tierschutz, Lebensmittelsicherheit, Viehhandel, Hunde
+(ohne Hundeverzeichnis und Hundesteuer), Berufe im Bereich der Tiergesundheit
 
 Volkswirtschaftsdirektion
 
-1 Der Volkswirtschaftsdirektion (VD) sind folgende Aufgabenbereiche zugewiesen:
+1 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -1160,65 +1170,40 @@ Kommunikation und Öffentlichkeitsarbeit
 
 Controlling
 
-Amt für Wirtschaft und öffentlichen Verkehr
+Amt für Wirtschaft und Standortentwicklung
 1.
-
-Wohnbauförderung
 
 2.
 
-Regionale Entwicklung und Investitionshilfe für Berggebiete
-
-3.
-
-Statistik
-
-4.
-
-Öffentlicher Verkehr
-
-5.
-
-Tourismus
-
-6.
-
-Wirtschaftliche Landesversorgung
-
-7.
-
-Konsumkredit
-
-c.
-
-Wirtschaftsförderung
-
-d.
-
-Amt für Arbeit
-1.
-
-Arbeitsmarkt
-
-2.
+Industrie, Gewerbe und Arbeit
+–
 
 Arbeitsvermittlung
 
-3.
+–
 
-Arbeitslosenversicherung
+KAST (Kantonale Amtsstelle AVIG)
 
-4.
+–
+
+LAM (Logistik arbeitsmarktliche Massnahmen)
+
+–
 
 Arbeitsrecht
 
-5.
+–
 
 Arbeitsinspektorat, Arbeitssicherheit
 
-6.
+–
 
-Gewerbe, Handel, Dienstleistungen mit:
+Sonntagsruhe
+
+–
+
+Eich- und Messwesen
+
 –
 
 Preisbekanntgabe
@@ -1239,29 +1224,51 @@ Heimarbeit
 
 Spielbanken, Spiellokale, Spielautomaten
 
-e.
-
-f.
-
 –
 
 Lotterien, Wetten
 
 –
 
-öffentliche Sammlungen
+transnationale Ehe- und Partnerschaftsvermittlung
 
 –
 
-transnationale Ehe- und Partnerschaftsvermittlung
+Konsumkredit
 
-7.
+Standortentwicklung
 
-Sonntagsruhe
+c.
 
-8.
+d.
 
-Eich- und Messwesen
+–
+
+Wirtschaftsförderung
+
+–
+
+Regionale Entwicklung
+
+–
+
+Tourismus
+
+3.
+
+Öffentlicher Verkehr
+
+4.
+
+Wohnbauförderung
+
+5.
+
+Statistik
+
+6.
+
+Wirtschaftliche Landesversorgung
 
 Betreibungs- und Konkursamt
 1.
@@ -1290,12 +1297,4 @@ Arbeitslosenkasse Obwalden/Nidwalden
 Endnoten
 1
 
-Fassung gemäss Regierungsratsbeschluss vom 18. Mai 2004, A 2004, 919; in Kraft seit 1. Juni 2004
-
-2
-
-Fassung gemäss Regierungsratsbeschluss vom 21. September 2004, A 2004, 2032; in Kraft seit 1. Januar 2006
-
-3
-
-Fassung gemäss Regierungsratsbeschluss vom 11. März 2008, A 2008, 695; in Kraft seit 1. September 2008
+Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2563
