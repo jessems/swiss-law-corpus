@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/176272/fr"
+version: "2008-12-16"
+source: "https://www.lexfind.ch/tolv/176275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -656,8 +656,7 @@ Art. 33 Ouverture de chantier
 1 Aucun chantier ne peut être ouvert avant d’avoir été annoncé au département (inspection des chantiers) sur
 une formule ad hoc.
 2 Avant l’ouverture d’un chantier ayant pour objet la construction d’un ouvrage comportant un abri de
-
-protection civile, les documents suivants doivent être adressés au service cantonal de la protection civile en un
+protection civile, les documents suivants doivent être adressés au service de la protection civile en un
 exemplaire :
 a) demande de subvention;
 b) plan de situation à l’échelle 1:1000 au minimum;
@@ -679,7 +678,7 @@ cas de suspension du chantier excédant une année, le département peut soit or
 l’ouvrage, soit exiger la démolition des parties inachevées et la remise en état des lieux.
 
 Art. 34 Implantation
-1 Le gros oeuvre d’une construction en bordure de voie publique ou privée ne peut être entrepris avant que le
+1 Le gros œuvre d’une construction en bordure de voie publique ou privée ne peut être entrepris avant que le
 département en ait vérifié l’implantation. Le constructeur est tenu de demander cette vérification en temps
 
 voulu.
@@ -913,19 +912,25 @@ Dérogations
 4 Des dérogations peuvent être accordées pour les immeubles à propos desquels ces exigences sont
 notamment disproportionnées ou heurtent des objectifs de protection du patrimoine.
 
+Art. 56B(100) Construction de bâtiments publics
+Par bâtiments publics au sens de l'article 113, alinéa 2, de la loi, on entend les bâtiments comprenant des
+locaux administratifs ou des logements construits par des collectivités publiques, des établissements ou
+corporations de droit public ou par des fondations immobilières de droit public.
+
 Section 3 Antennes
 Art. 57 Types des nouvelles antennes
 Les nouveaux collecteurs d’ondes (antennes extérieures) doivent être conformes à l’un des types agréés par
 le département, du point de vue de la sécurité publique et de l’esthétique. Ils doivent grouper sur un seul
 support la réception des ondes radio, UKW et télévision.
+
 Art. 58 Antennes existantes
 1 Les antennes existantes qui ne sont pas conformes à l’un des types agréés doivent être modifiées ou
 
 supprimées sur demande du département. Les antennes qui n’ont pas été modifiées ou supprimées sont,
 après accord avec l’administration des PTT, enlevées d’office aux frais de leur propriétaire.
 2 Les propriétaires d’immeubles sont responsables, à titre subsidiaire, de cet enlèvement au cas où le
-
 propriétaire de l’installation ne peut être atteint.
+
 Art. 59 Antenne unique
 Les immeubles neufs ou complètement transformés ne peuvent être équipés que d’un collecteur unique,
 faisant partie d’une installation radioélectrique réceptrice de radiodiffusion sonore et visuelle, avec distribution
@@ -999,7 +1004,6 @@ Art. 72 Dépôts de combustible
 1 Dans les constructions qui ne sont pas pourvues d’installations de chauffage central, un local doit être
 aménagé spécialement en vue du stockage du combustible liquide en fûts.
 2 Ce local doit former un compartiment coupe-feu et être convenablement ventilé.(74)
-
 [Art. 73, 74, 75, 76](74)
 Art. 77 Fonctionnement
 1 Les installations de chauffage doivent répondre aux progrès de la technique et offrir toutes garanties de
@@ -1061,11 +1065,11 @@ Art. 94(9) Inspections
 1 Le département peut faire procéder par les Services industriels de Genève à des inspections des installations
 d’électricité, notamment lorsque celles-ci ne sont pas régulièrement contrôlées par un organe compétent.
 2 Il prescrit les mesures jugées nécessaires pour l’entretien et le bon fonctionnement de ces installations ainsi
+
 que pour la sécurité des personnes.
 
 Section 10 Ascenseurs
 Art. 95(85) Renvoi
-
 Les installations d’ascenseurs ou de monte-charges sont régies par le règlement concernant les ascenseurs et
 monte-charges, du 30 avril 2003.
 Art. 95A(85)
@@ -1132,15 +1136,16 @@ frais.
 industriels de Genève aux frais du propriétaire.
 3 L’entaille supérieure doit être munie d’un cylindre privé dont les caractéristiques sont laissées au choix du
 propriétaire qui est responsable de sa mise en place.
-
 Art. 105D(24) Changement des cylindres
+
 1 Les Services industriels de Genève, après consultation du département, du service d'incendie et de secours
+
 de la Ville de Genève et de l'Association professionnelle des gérants d'immeubles, décident de l'échange
 général ou partiel des cylindres de service lorsque les garanties de sécurité ne sont plus réunies; cette décision
 est publiée dans la Feuille d'avis officielle.(84)
 2 Les Services industriels effectuent l’échange des cylindres et notifient au propriétaire un bordereau de frais
-
 correspondant.
+
 Art. 105E(84) « Clés de service »
 1 Les clés des cylindres de service, dénommées « clés de service », sont détenues par les Services industriels
 de Genève, le service d’incendie et de secours de la Ville de Genève, le service d’intervention
@@ -1212,11 +1217,11 @@ cave et être pourvus à cet effet d’un obstacle incombustible approprié.
 
 Art. 119 Cours
 La ventilation des cours doit être assurée par des ouvertures suffisantes.
+
 Art. 120(11) W.-C.
 Les W.-C. des appartements doivent comporter au minimum une cuvette à siège.
 Art. 121 Distribution
 L’eau doit être distribuée dans tous les W.-C., salles d’eau, cuisines et buanderies.
-
 Art. 122 Courettes
 Toutes les cours et courettes doivent être maintenues dans un état constant de propreté dans toutes leurs
 parties. Elles doivent être pourvues à cet effet d’un moyen d’accès facile fermé par une porte.
@@ -1287,7 +1292,7 @@ temps.
 
 a) les voies d'évacuation telles que couloirs, escaliers et cages d'escaliers des établissements hébergeant
 des personnes, des grands magasins ainsi que des bâtiments et locaux destinés à recevoir un grand
-nombre de personnes ;
+nombre de personnes;
 b) les parkings collectifs.
 
 3 Les installations d'éclairage visant à satisfaire aux alinéas 1 et 2 ci-dessus doivent être aussi économes en
@@ -1313,7 +1318,7 @@ Art. 134(7)
 Section 2 Dispositions particulières à certaines catégories
 d’établissements publics(74)
 Art. 142(74) Classification
-Les établissements publics au sens de la présente section sont ceux visés par l’article 4, alinéa 3, lettres b et c
+Les établissements publics au sens de la présente section sont ceux visés par l’article 4, alinéa 3, lettres b et c,
 de la norme de l’Association.
 Art. 143 Pièces à fournir
 1 En plus des renseignements exigés par l’article 9, les plans doivent indiquer le nombre de places ainsi que la
@@ -1362,7 +1367,6 @@ Les établissements actuellement en possession d’une autorisation d’exploite
 partie aux dispositions de la présente section ainsi qu’à celles des prescriptions de l’Association s’ils changent
 de propriétaire, de locataire ou d’exploitant, s’ils subissent des transformations importantes ou, enfin, si le
 département le juge nécessaire.
-
 [Art. 159, 160, 161, 162, 163, 164, 165, 166, 167](74)
 Art. 168 Eclairage
 1 L’éclairage général d’une salle de spectacle doit pouvoir être commandé de 2 points différents, dont l’un au
@@ -1422,6 +1426,7 @@ Les garages particuliers sont les garages-boxes de 50 m2 de surface au maximum. 
 directement à l’air libre.
 Art. 192 Sortie
 La sortie de tout box directement sur une voie publique est interdite :
+
 a) lorsqu’il s’agit d’une artère de grande communication;
 b) lorsque, pour une artère d’importance secondaire, la distance entre la porte du box et la chaussée est
 inférieure à 5 m et que la visibilité est insuffisante.
@@ -1494,9 +1499,10 @@ autoroute, d’une semi-autoroute cantonales ou d’une route qui leur est assim
 
 Art. 215 Routes principales
 1 La construction d’une station est interdite le long d’une route principale ou d’une route qui lui est assimilée.
-2 Le département peut déroger à la présente disposition s’il s’agit d’une station située le long d’une contreroute à la route principale ou à la route qui lui est assimilée, pour autant que la contre-route réponde aux
-caractéristiques suivantes (voir plan illustrant la présente disposition) :
+2 Le département peut déroger à la présente disposition s’il s’agit d’une station située le long d’une contre-
 
+route à la route principale ou à la route qui lui est assimilée, pour autant que la contre-route réponde aux
+caractéristiques suivantes (voir plan illustrant la présente disposition) :
 a) la contre-route doit être ouverte à la circulation publique, assurer la desserte des fonds riverains et
 permettre la suppression des débouchés de chemins sur la route principale;
 b) l’accès à la contre-route depuis la route principale doit comporter une voie de décélération ou de
@@ -1513,7 +1519,6 @@ f) la distance comprise entre les points de jonction de la route principale à l
 les points de jonction reliant les voies desservant la station à la contre-route, d’autre part, doit être de
 50 m au moins; cette distance est calculée sur la base de la trajectoire théorique des véhicules quittant
 ou rejoignant la route principale, entrant ou sortant de la station.
-
 3 La transformation d’une station située le long d’une route principale ou d’une route qui lui est assimilée est
 
 soumise aux conditions suivantes :
@@ -1636,8 +1641,10 @@ condition :
 a) qu’elles ne privent pas ces jours d’air et de lumière;
 b) qu’elles soient implantées à 4 m au moins de la façade, à moins que leur hauteur, toiture comprise, ne
 dépasse pas celle de la base de ces jours;
+
 c) qu’elles soient inscrites dans un gabarit limité par une ligne faisant un angle de 30° sur l’horizontale
 partant de la base inférieure des jours (croquis n° V).
+
 2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa
 précédent.
 
@@ -1710,12 +1717,13 @@ Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabari
 Art. 239(39) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l’article 33, alinéa
 1, de la loi, est mesurée selon les indications du croquis n° VI.
+
 Art. 240 Constructions en limite de propriété
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances
+
 entre bâtiments que :
 a) des murs en attente dans les conditions particulières fixées par la loi;
 b) des constructions de peu d’importance;
-
 c) des constructions en sous-sol;
 d) des constructions basses, même au-delà des limites fixées par les articles 28, alinéa 1, et 33, alinéa
 1, de la loi, lorsqu’un plan localisé de quartier le prévoit;(39)
@@ -1785,12 +1793,12 @@ d’inconvénients graves pour le voisinage. Elle est interdite dans les village
 2006.(91)
 
 Art. 249(28)
+
 Art. 249A(25) Cabane à outils
 1 En zone agricole, le département peut, sur requête, tolérer à bien plaire la pose de cabanes amovibles sans
 fenêtres, de dimensions très modestes, soit de l’ordre de 5 m2 au sol et 2 m en hauteur, destinées
 
 exclusivement au rangement d’outils aratoires nécessaires à la culture d’un terrain d’au moins 1000 m2.(39)
-
 2 Par leur implantation et leur aspect, ces cabanes ne doivent pas nuire à l’exploitation agricole, ni porter
 atteinte au site.
 3 Le département peut ordonner l’enlèvement des cabanes à outils dont l’utilité n’est plus établie. Cette
@@ -1802,6 +1810,7 @@ Art. 250 Clapiers et poulaillers
 parcelle, sauf en quatrième zone rurale et en zone agricole.(39)
 2 Dans toutes les zones, les précautions nécessaires doivent être prises pour éviter les bruits et les odeurs de
 nature à incommoder le voisinage.
+
 Art. 251 Ventilation et eaux usées
 1 Les écuries, étables et porcheries doivent être pourvues de moyens de ventilation suffisants et d’une rigole
 
@@ -1869,8 +1878,8 @@ construction, la surface prise en compte est celle des locaux transformés, rén
 déterminée, l’émolument est fixe.
 4 La contenance des réservoirs prise en compte pour le calcul de l’émolument est égale au volume intérieur
 réel de ceux-ci.
-Art. 259 Tarif
 
+Art. 259 Tarif
 Le tarif des émoluments est le suivant :
 1 Emoluments d’enregistrement de dossier :
 Demande
@@ -2045,6 +2054,7 @@ Fixe
 – surtaxe en zone de développement
 4. Constructions basses, garages, entrepôts, constructions agricoles
 – surtaxe en zone de développement
+5. Constructions de peu d’importance
 
 5,50 F
 
@@ -2058,13 +2068,15 @@ Fixe
 
 —
 
-5. Constructions de peu d’importance
-
 —
 
 — 110 F
 
 6. Clôtures, murs de clôture, portails
+7. Parc de stationnement à ciel ouvert
+8. Piscines
+9. Aménagements extérieurs et remblayages
+10. Collecteurs d’eaux usées et pluviales
 
 —
 
@@ -2077,12 +2089,6 @@ Fixe
 110 F
 
 —
-
-7. Parc de stationnement à ciel ouvert
-
-8. Piscines
-9. Aménagements extérieurs et remblayages
-10. Collecteurs d’eaux usées et pluviales
 
 11 F
 
@@ -2376,12 +2382,12 @@ Art. 266 Pénalités
 Les peines prévues par la loi sont applicables aux personnes qui, de quelque manière que ce soit, entravent ou
 tentent d’entraver le contrôle exercé par les fonctionnaires chargés de l’application du présent règlement,
 notamment aux propriétaires et autres intéressés qui refusent de leur donner les renseignements dont ils
+
 peuvent avoir besoin pour l’exercice de leur mandat ou qui leur donnent des renseignements de nature à les
 induire en erreur.
 
 Chapitre XI Mentions au registre foncier
 Art. 267 Mention
-
 1 Peuvent être mentionnées au registre foncier les restrictions du droit de propriété résultant de l’application
 de la loi, notamment les mesures administratives et les règlements spéciaux.
 Réquisition
@@ -2407,7 +2413,7 @@ connaissance dans l’exercice de leur fonction, à moins qu’ils n’y aient �
 Art. 271 Indemnités aux membres de la commission
 Le Conseil d’Etat fixe, par arrêté, les indemnités des membres de la commission.
 
-Chapitre XIII Dispositions finales
+Chapitre XIII Dispositions finales et transitoires
 Art. 272 Clause abrogatoire
 Le règlement d’application de la loi sur les constructions et les installations diverses, du 9 mai 1961, est
 abrogé.
@@ -3083,3 +3089,9 @@ a. : 7/2d, 9/2d, 10/2d, 10B/2d, 28/3
 11.11.2008
 
 11.11.2008
+
+100. n. : 56B
+
+08.12.2008
+
+16.12.2008
