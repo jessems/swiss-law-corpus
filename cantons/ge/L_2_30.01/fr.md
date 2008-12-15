@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178023/fr"
+version: "2008-12-16"
+source: "https://www.lexfind.ch/tolv/178024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -394,6 +394,15 @@ En collaboration avec les services des administrations cantonale et communales, 
 établissements d’enseignement, ainsi qu’avec les entreprises du secteur privé, le département organise périodiquement des cours de formation ou de perfectionnement ouverts à toute
 personne intéressée par les techniques de production, de distribution et de gestion de l’énergie.
 
+Section 5(14) Standards de haute performance énergétique
+Art. 26A(14) Définition des standards de haute performance énergétique
+Sont considérés comme des standards de haute performance énergétique :
+a) les bâtiments répondant aux critères d'octroi du label Minergie®;
+b) les bâtiments répondant aux critères d'octroi du label Minergie-P®;
+c) les bâtiments dont la part d'énergies non renouvelables ne dépasse pas 60% des besoins admissibles de chaleur tels que définis par la norme SIA 380/1 pour le chauffage et
+l'eau chaude sanitaire et dont la demande en électricité ne dépasse pas les valeurs-cibles de la norme SIA 380/4 pour les parties bâties qui ne sont pas destinées à l'habitat
+collectif ou individuel au sens de la norme SIA 380/1.
+
 Chapitre V(10) Producteurs indépendants
 Art. 27(10) Principe
 1 Lorsque les conditions techniques ou de gestion du réseau le permettent, les Services industriels de Genève ont l’obligation de reprendre l’énergie de réseau produite par les
@@ -523,10 +532,12 @@ Entrée en vigueur
 28.02.2006
 23.07.2008
 11.11.2008
+08.12.2008
 
 28.02.2006
 31.07.2008
 11.11.2008
+16.12.2008
 
 Modifications :
 1. n. : 13A-13C; n.t. : 13
@@ -541,8 +552,9 @@ n.t. : 10/1, 10/3, 14, 23/3
 8. n.t. : 16A, 20/2
 9. n.t. : 14A/3, 29 phr. 1
 10. n. : 13D-13H, 14B-14F, section 4 du chap. IV, sous-sections 1-3, 14G, 28A-28B, 29A-29B;
-n.t. : 1, 10/3 phr. 2, 11 phr. 1, 12/1, sections 1-3 du chap. IV, 13, 13A-13C, 14, 14A, chap.V, 27-28, 29;
+n.t. : 1, 10/3 phr. 2, 11 phr. 1, 12/1, sections 1-3 du chap. IV, 13, 13A-13C, 14, 14A, chap. V, 27-28, 29;
 a. : 8
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. n. : 13A/1d, 13A/1e; n.t. : 13A/1 phr. 1
 13. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+14. n. : section 5 du chap. IV, 26A
