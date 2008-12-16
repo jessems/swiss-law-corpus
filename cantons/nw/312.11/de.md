@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/181168/de"
+version: "2008-12-17"
+source: "https://www.lexfind.ch/tolv/181172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
@@ -142,7 +142,7 @@ Bestimmungen zum Unterricht auf allen Stufen
 Klassengrösse, Abweichungen
 
 1 Die Klassengrösse richtet sich nach Art. 28 des Volksschulgesetzes 2 . Zusätzlich gilt für die Fächer Technisches
-Gestalten und Hauswirtschaft eine Klassengrösse von 7 - 12 Schülerinnen oder Schülern.
+Gestalten und Hauswirtschaft eine Klassengrösse von 7–12 Schülerinnen oder Schülern.
 2 Die Höchstzahl der im Volksschulgesetz 2 festgelegten Klassengrösse kann um bis zu zwei Schülerinnen oder
 
 Schüler überschritten werden, wenn diese Überschreitung voraussichtlich höchstens drei Jahre dauern wird;
@@ -192,25 +192,29 @@ Wöchentliche Unterrichtszeit
 1.
 
 Kindergarten
-1. Jahr
+1.
 
-15 – 20 Lektionen
+Jahr
 
-2. Jahr
+15–20 Lektionen
 
-19 – 24 Lektionen
+2.
+
+Jahr
+
+19–24 Lektionen
 
 2.
 
 Primarschule und Kleinklassen
 
-22 – 30 Lektionen
+22–30 Lektionen
 
 3.
 
 Orientierungsschule
 
-29 – 33 Lektionen
+29–33 Lektionen
 
 2 Für eine Schülerin oder einen Schüler der Orientierungsschule darf die Unterrichtszeit bei der Belegung von Wahlund Freifächern die Zahl von 33 Lektionen übersteigen.
 3 Für Religionsunterricht und Schulgottesdienst werden den öffentlichrechtlich anerkannten Kirchen zusätzlich folgende
@@ -323,24 +327,24 @@ Bürgerort, Konfession, Beruf und Wohnadresse der Eltern zu enthalten.
 
 § 26
 
-Eintritt in den Kindergarten
+Eintritt in den Kindergarten 22
 
-Die Schulbehörde kann das Aufschieben des Eintritts in den Kindergarten im Sinne von Art. 33 Abs. 3 des
+1 Die Schulbehörde kann das Aufschieben des Eintritts in den Kindergarten im Sinne von Art. 33 Abs. 3 des
+
 Volksschulgesetzes 2 bewilligen:
 1.
 
-bei Vorliegen medizinischer oder psychologischer Fachgutachten;
+auf begründetes, schriftliches Gesuch der Eltern und nach erfolgtem Gespräch zwischen Eltern und Schulbehörde;
 
 2.
 
-auf Antrag des Schulpsychologischen Dienstes.
+bei Vorliegen medizinischer oder psychologischer Fachgutachten.
+2 Die Eltern sowie die Schulbehörden können einen Bericht des Schulpsychologischen Dienstes einholen.
 
 C.
-
-Primarstufe
-
 § 27
 
+Primarstufe
 Stundentafel, Unterrichtsfächer
 
 1 Die wöchentliche Unterrichtszeit der Primarschule wird gemäss der folgenden Stundentafel gegliedert: 20
@@ -361,41 +365,39 @@ Fach / Klasse
 
 1.
 
-1
-
-1
-
-1
-
-1
-
-1
-
-1
-
 Ethik und Religion
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
 
 2.
 
 Mensch und Umwelt
 
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
 3.
 
 Sprachen:
-- Deutsch
-
-4
-
-4
-
-4
-
-4
-
-4
-
-4
-
 5
 
 5
@@ -420,32 +422,41 @@ Sprachen:
 
 2
 
-- Englisch
-- Französisch
+–
+
+Deutsch
+
+–
+
+Englisch
+
+–
+
+Französisch
+
 4.
 
 Mathematik
 
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
 5.
 
 Gestalten / Musik / Bewegung
-}6
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
 
 }6
 
-2
+}6
 
 2
 
@@ -453,7 +464,15 @@ Gestalten / Musik / Bewegung
 
 2
 
-- Musik
+2
+
+–
+
+Bildnerisches Gestalten
+
+–
+
+Musik
 
 2
 
@@ -463,7 +482,9 @@ Gestalten / Musik / Bewegung
 
 1
 
-- Technisches Gestalten
+–
+
+Technisches Gestalten
 
 2
 
@@ -473,9 +494,9 @@ Gestalten / Musik / Bewegung
 
 3
 
-- Bildnerisches Gestalten
+–
 
-- Sport
+Sport
 
 3
 
@@ -514,10 +535,8 @@ zusätzliche individuelle Förderung gemäss §
 
 2
 
-zusätzliche konfessioneller
-Religionsunterricht gemäss § 10 maximal
-
-1
+zusätzliche konfessioneller Religionsunterricht 1
+gemäss § 10 maximal
 
 2
 
@@ -554,8 +573,8 @@ beziehungsweise individueller Förderung in den einzelnen Abteilungen.
 4 Die Lehrperson legt fest, welche Schülerinnen und Schüler jeweils am Individuellen Unterricht teilnehmen und
 informiert die betreffenden Kinder spätestens am Vortag.
 5 Wird der Fremdsprachenunterricht in Doppelklassen erteilt oder beträgt die Abteilungsgrösse mehr als 16 Kinder,
-
 kann vom Schulträger für jede Fremdsprache der Besuch einer alternierenden Lektion ermöglicht werden. 20
+
 D.
 
 Orientierungsschule
@@ -572,6 +591,7 @@ Stammklassen
 Niveaufächer
 
 1 Die Kooperative Orientierungsschule führt die Fächer Mathematik, Englisch und Französisch in zwei Niveaus. Die
+
 Integrierte Orientierungsschule führt zusätzlich das Fach Deutsch in zwei Niveaus.
 2 Die Zuweisung zu den Niveaufächern erfolgt gemäss § 83.
 
@@ -600,29 +620,29 @@ Pflichtfach
 3. Klasse
 Wahlfach
 
-Pflichtfach Wahlfach
+Pflichtfach
+
+Wahlfach
 
 Mensch und Umwelt
 
 2.
 
--
+–
 
-Lebenskunde, Beruf
-und Wirtschaft,
-Klassenstunde
-
-2
+Lebenskunde, Beruf und
+Wirtschaft, Klassenstunde
 
 2
 
 2
 
--
+2
 
-Geographie,
-Geschichte und
-Naturlehre
+–
+
+Geographie, Geschichte
+und Naturlehre
 
 6
 
@@ -630,22 +650,21 @@ Naturlehre
 
 6
 
--
+–
 
 Hauswirtschaft
 
--
+–
 
 Tastaturschreiben
 
--
+–
 
 Informatik
 
 4
 
 2
-
 4
 
 1
@@ -657,7 +676,7 @@ Sprachen:
 
 3.
 
--
+–
 
 Deutsch
 
@@ -665,7 +684,9 @@ Deutsch
 
 4
 
--
+4
+
+–
 
 Französisch
 
@@ -679,7 +700,7 @@ A: 3
 
 B: 3*
 
--
+–
 
 Englisch
 
@@ -693,11 +714,9 @@ A: 3
 
 B: 3*
 
--
+–
 
 Italienisch
-
-4
 
 3
 
@@ -705,7 +724,7 @@ Gestalten, Musik und Sport
 
 4.
 
--
+–
 
 Musik
 
@@ -715,10 +734,9 @@ Musik
 
 2
 
--
+–
 
-Bildnerisches
-Gestalten
+Bildnerisches Gestalten
 
 2
 
@@ -726,7 +744,7 @@ Gestalten
 
 2
 
--
+–
 
 Technisches Gestalten
 
@@ -734,7 +752,7 @@ Technisches Gestalten
 
 2
 
--
+–
 
 Sport
 
@@ -753,11 +771,11 @@ Sport
 3
 
 Mathematik
--
+–
 
 Mathematik
 
--
+–
 
 Technisches Zeichnen
 
@@ -784,29 +802,33 @@ B: 20
 
 B: 9
 
-konfessioneller Religionsunterricht 2
+konfessioneller Religionsunterricht
 gemäss § 10, zusätzlich bis zu
-*
-1
 
-Wahlpflicht gemäss § 34 Abs. ***
+2
+
+2
+
+*
+
+Wahlpflicht gemäss § 34 Abs. 1
+
+***
 
 **
 
 Wahlpflicht gemäss § 34 Abs. 2
 
+A / B: Unterricht in Stammklasse oder Niveaugruppe A
+beziehungsweise B
+
 § 33
 
-2
+Förder- und Stützangebote
 
 2
 
 Anrechnung zusätzlicher Sportangebote gemäss § 36
-
-A / B: Unterricht in Stammklasse oder Niveaugruppe A
-beziehungsweise B
-
-Förder- und Stützangebote
 
 1 In den Fächern Deutsch, Französisch, Englisch und Mathematik werden bei Bedarf Förder- und Stützangebote
 geschaffen.
@@ -1300,7 +1322,7 @@ berücksichtigen.
 Privatschulen
 
 Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule besucht haben, richtet sich das Verfahren
-sinngemäss nach § 63 - § 82.
+sinngemäss nach § 63–§ 82.
 2.
 
 Übertrittsverfahren
@@ -1464,7 +1486,7 @@ Grundsatz
 
 1 In der Kooperativen Orientierungsschule erfolgt der Wechsel der Stammklasse gemäss § 90.
 2 In der Kooperativen und in der Integrierten Orientierungsschule erfolgt in einzelnen Fächern der Wechsel des
-Niveaus gemäss § 86 – § 89.
+Niveaus gemäss § 86–89.
 
 § 86
 
@@ -1532,7 +1554,7 @@ IV.
 
 LEHRPERSONEN
 
-§ 93 -113
+§ 93 –113
 
 ... 21
 
@@ -1971,19 +1993,19 @@ Die Gemeinden führen die Blockzeit gemäss § 17 bis spätestens auf den Beginn
 Promotion
 
 Promotionsentscheide mit Wirkung für das Schuljahr 2004/05 richten sich nach den neuen Bestimmungen gemäss den
-Paragraphen 53-62.
+Paragraphen 53–62.
 § 143
 
 Übertritt in die Orientierungsschule
 
 Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das Schuljahr 2005 / 2006 richten sich nach den
-Bestimmungen gemäss den Paragraphen 70-84.
+Bestimmungen gemäss den Paragraphen 70–84.
 § 144
 
 Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
 
 Entscheide über den Wechsel der Stammklasse und des Niveaus in der Orientierungsschule mit Wirkung für das
-Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den Paragraphen 85-92.
+Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den Paragraphen 85–92.
 § 144a
 
 Stundentafel 20
@@ -1993,7 +2015,7 @@ Stundentafel 20
 
 Ärztliche Untersuchung im 1. Schuljahr 18
 
-Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122 - § 122c wird erst wirksam ab dem Schuljahr 2006/07.
+Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122–122c wird erst wirksam ab dem Schuljahr 2006/07.
 § 145
 
 Aufhebung bisherigen Rechts
@@ -2118,3 +2140,7 @@ Fassung gemäss Regierungsratsbeschluss vom 27. März 2007, A 2007, 501; in Kraf
 21
 
 Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraft seit: 1. August 2008
+
+22
+
+Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2008, A 2008, 2484; in Kraft seit 17. Dezember 2008
