@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Constitution du canton de Berne, du 6 juin 1993 (ConstC)"
 short: "ConstC"
 lang: "fr"
-version: "2008-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20080612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20080612-fr-pdf-a.pdf"
+version: "2008-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20081218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20081218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du canton de Berne
 
 131.212
 
-du 6 juin 1993 (Etat le 12 juin 2008)
+du 6 juin 1993 (Etat le 18 décembre 2008)
 
 Dans l’intention de protéger la liberté et le droit et d’aménager une collectivité dans
 laquelle tous vivent solidairement et sont conscients de leur responsabilité envers la
@@ -51,9 +51,9 @@ cantonal
 comme un lien entre la Suisse romande et la Suisse alémanique.
 Art. 3
 Confédération.
-2 Il est divisé en régions administratives, en arrondissements admi-
+2 Il est divisé en régions administratives, en arrondissements adminis-
 
-nistratifs, en districts et en communes.1
+tratifs, en districts et en communes.1
 3 Des organisations régionales peuvent être créées pour accomplir des
 
 tâches particulières.
@@ -99,25 +99,25 @@ canton de Berne.
 
 a.
 
-le français dans la région administrative du Jura bernois,
+le français dans la région administrative du Jura bernois;
 
 b.
 
 le français et l’allemand dans la région administrative du Seeland ainsi que dans l’arrondissement administratif de
-Biel/Bienne,
+Biel/Bienne;
 
 c.
 
 l’allemand dans les autres régions administratives ainsi que
 dans l’arrondissement administratif du Seeland.3
 
-3 Les
+3 Les langues officielles des communes des arrondissements adminis-
 
-langues officielles des communes des arrondissements administratifs de la région administrative du Seeland sont
+tratifs de la région administrative du Seeland sont
 a.
 
 le français et l’allemand dans les communes de Biel/Bienne et
-d’Evilard,
+d’Evilard;
 
 b.
 
@@ -385,9 +385,8 @@ tribunal dans une procédure simple et rapide.
 
 publique doit à la personne qui en a été victime la pleine réparation du
 préjudice subi et éventuellement du tort moral.
-6 Toute restriction aux garanties des alinéas 1 à 3 est absolument inter-
+6 Toute restriction aux garanties des al. 1 à 3 est absolument interdite.
 
-dite.
 Art. 26
 Protection
 juridique
@@ -795,16 +794,16 @@ Régales
 
 a.
 
-la régale du sel,
+la régale du sel;
 
 b.
 
-la régale des eaux,
+la régale des eaux;
 
 c.
 
 la régale des mines, y compris le droit d’exploiter l’énergie
-géothermique,
+géothermique;
 
 d.
 
@@ -853,15 +852,15 @@ Elections
 
 a.
 
-le Grand Conseil,
+le Grand Conseil;
 
 b.
 
-le Conseil-exécutif,
+le Conseil-exécutif;
 
 c.
 
-les membres bernois du Conseil national,
+les membres bernois du Conseil national;
 
 d.
 
@@ -1040,7 +1039,9 @@ Berne
 f.8
 
 d’autres arrêtés du Grand Conseil qui ne portent pas sur une
-question de procédure, si la loi le prescrit ou si le Grand Conseil ou 70 de ses membres le décident. Les élections, les affaires judiciaires, le compte d’Etat et le budget sont exclus.
+question de procédure, si la loi le prescrit ou si le Grand
+Conseil ou 70 de ses membres le décident. Les élections, les
+affaires judiciaires, le rapport de gestion et le budget sont exclus.
 
 2 La demande de vote populaire doit être signée par 10 000 citoyens et
 
@@ -1090,8 +1091,8 @@ ment de cette tâche.
 
 8
 
-Acceptée en votation populaire du 22 sept. 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 1 2999).
+Acceptée en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
 
 17
 
@@ -1135,14 +1136,14 @@ récusation
 
 a.
 
-les membres du Conseil-exécutif,
+les membres du Conseil-exécutif;
 
 b.
 
-les membres des autorités judiciaires cantonales,
+les membres des autorités judiciaires cantonales;
 
 c.9 le personnel de l’administration centrale et de l’administration
-décentralisée du canton,
+décentralisée du canton;
 d.
 
 les personnes assumant d’autres fonctions déclarées incompatibles par la loi.
@@ -1279,7 +1280,7 @@ positions qui seront précisées par un décret.
 
 a.
 
-les traités internationaux et
+les traités internationaux, et
 
 b.
 
@@ -1298,11 +1299,12 @@ Accepté en votation populaire du 22 sept. 2002. Garanti par l’Ass. féd. le 2
 
 Berne
 
-Art. 75
+Art. 7514
 Planification
 
 Le Grand Conseil traite le programme gouvernemental de législature,
-le plan financier et d’autres plans fondamentaux concernant des domaines particuliers.
+le plan intégré «mission-financement» et d’autres plans fondamentaux
+concernant des domaines particuliers.
 Art. 76
 
 Compétences
@@ -1311,19 +1313,19 @@ financières
 Le Grand Conseil arrête
 a.
 
-le budget,
+le budget;
 
-b.
+b.15
 
-le compte d’Etat,
+le rapport de gestion;
 
 c.
 
-la quotité de l’impôt,
+la quotité de l’impôt;
 
 d.
 
-le cadre d’un nouvel endettement,
+le cadre d’un nouvel endettement;
 
 e.
 
@@ -1366,15 +1368,29 @@ le procureur général ou la procureure générale.
 Art. 78
 Surveillance
 
+14
+15
+
 Le Grand Conseil exerce la surveillance sur le Conseil-exécutif et sur
 la gestion des tribunaux suprêmes ainsi que la haute surveillance sur
 l’administration et sur les autres organisations chargées de tâches publiques.
 
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
+Acceptée en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
+
+21
+
+131.212
+
+Constitutions cantonales
+
+Art. 79
 Autres compétences
 
 1 Le Grand Conseil
 
-Art. 79
 a.
 
 débat et arrête tout objet soumis à la votation obligatoire ou facultative;
@@ -1383,11 +1399,6 @@ b.
 
 exerce les droits de participation que la Constitution fédérale
 confère aux cantons;
-21
-
-131.212
-
-Constitutions cantonales
 
 c.
 
@@ -1404,7 +1415,7 @@ accorde l’amnistie et la grâce;
 
 f.
 
-...14
+...16
 
 g.
 
@@ -1442,6 +1453,17 @@ attribue un droit particulier d’obtenir des renseignements, de consulter
 des documents et de mener des enquêtes.
 4 Les membres du Grand Conseil peuvent constituer des groupes.
 
+16
+
+22
+
+Abrogée en votation populaire du 25 sept. 2005. Garantie par l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 1 581).
+
+131.212
+
+Berne
+
 Art. 82
 Statut des membres du Grand
 Conseil
@@ -1455,18 +1477,6 @@ que dans les cas prévus par la loi.
 3 Ils peuvent déposer une initiative et faire les interventions spécifiées
 
 dans la loi.
-
-14
-
-22
-
-Abrogée en votation populaire du 25 sept. 2005. Garantie par l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 1 581).
-
-131.212
-
-Berne
-
 4 Ils disposent, vis-à-vis de l’administration et dans le cadre fixé par la
 
 loi, d’un droit particulier d’obtenir des renseignements et de consulter
@@ -1516,6 +1526,11 @@ b.
 
 au scrutin de ballottage, les candidats et les candidates qui ont
 obtenu le plus grand nombre de suffrages.
+23
+
+131.212
+
+Constitutions cantonales
 
 4 Les suffrages recueillis par les candidats et les candidates du Jura
 
@@ -1524,13 +1539,6 @@ Jura bernois. Le siège garanti au Jura bernois est attribué au candidat
 ou à la candidate qui obtient la moyenne géométrique la plus élevée.
 L’élection au premier tour exige également la majorité absolue des
 suffrages dans le canton.
-
-23
-
-131.212
-
-Constitutions cantonales
-
 Art. 86
 Planification et
 coordination
@@ -1538,13 +1546,13 @@ coordination
 Le Conseil-exécutif fixe les buts de l’activité étatique sous réserve des
 compétences du Grand Conseil. Il planifie et coordonne les activités
 du canton.
-Art. 87
 
 Direction de
 l’administration
 
 1 Le Conseil-exécutif dirige l’administration. Il partage les Directions
 
+Art. 87
 entre ses membres. Chaque membre du gouvernement est à la tête
 d’une ou de plusieurs Directions.
 2 Il organise l’administration de manière appropriée dans le cadre de la
@@ -1573,29 +1581,31 @@ tions qui sont nécessaires à l’introduction du droit supérieur. Ces disposi
 
 serve du droit d’approbation du Grand Conseil. Les traités intercantonaux dénonçables à court terme ressortissent exclusivement au Conseil-exécutif s’ils sont d’une importance mineure ou s’ils se situent
 dans le cadre de ses compétences législatives.
-Art. 89
-Compétences
-financières
-
-1 Le Conseil-exécutif élabore le plan financier et arrête le budget et le
-
-compte d’Etat à l’intention du Grand Conseil.
-2 Il arrête
 
 24
-
-a.
-
-les dépenses nouvelles uniques jusqu’à concurrence d’un million de francs,
-
-b.
-
-les dépenses nouvelles périodiques jusqu’à concurrence de
-200 000 francs,
 
 131.212
 
 Berne
+
+Art. 89
+Compétences
+financières
+
+1 Le Conseil-exécutif élabore le plan intégré ‹mission-financement› et
+
+arrête le budget et le rapport de gestion à l’intention du Grand
+Conseil.17
+2 Il arrête
+
+a.
+
+les dépenses nouvelles uniques jusqu’à concurrence d’un million de francs;
+
+b.
+
+les dépenses nouvelles périodiques jusqu’à concurrence de
+200 000 francs;
 
 c.
 
@@ -1648,11 +1658,22 @@ Art. 91
 Situations
 extraordinaires
 
+17
+
 Le Conseil-exécutif peut, sans base légale, prendre des mesures afin de
 parer à des troubles actuels ou imminents menaçant la sécurité et
 l’ordre public ainsi qu’à des situations de crise sociale. Les ordonnances édictées dans ces circonstances sont immédiatement soumises à
 l’approbation du Grand Conseil; elles sont caduques au plus tard un an
 après leur entrée en vigueur.
+
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
+
+25
+
+131.212
+
+Constitutions cantonales
 
 5.4 Administration cantonale
 Art. 92
@@ -1665,13 +1686,7 @@ centrale
 seil-exécutif et assure les rapports entre ces deux autorités.
 3 Une proportion équitable du personnel doit être de langue française.
 
-25
-
-131.212
-
-Constitutions cantonales
-
-Art. 9315
+Art. 9318
 1 Les régions administratives et les arrondissements administratifs sont
 
 les unités administratives décentralisées ordinaires du canton. Ils sont
@@ -1693,14 +1708,18 @@ cantonales
 
 Des tâches cantonales déterminées peuvent être assumées à un niveau
 régional si la loi le prévoit.
-Art. 95
 
-Autres organisa- 1 Le canton peut
-tions chargées de
+Autres organisations chargées de
 tâches publiques
-a. créer des établissements ou d’autres institutions de droit public
 
+1 Le canton peut
+
+Art. 95
+a.
+
+créer des établissements ou d’autres institutions de droit public
 ou privé;
+
 b.
 
 faire partie d’institutions de droit public ou privé;
@@ -1712,6 +1731,10 @@ institutions extérieures à l’administration.
 
 2 La loi règle notamment
 
+18
+
+26
+
 a.
 
 les grandes lignes de l’organisation et des tâches des établissements et institutions qui sont créés par le canton;
@@ -1719,6 +1742,13 @@ les grandes lignes de l’organisation et des tâches des établissements et ins
 b.
 
 la nature et le cadre de la délégation de compétences législatives;
+
+Accepté en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 1 1265).
+
+131.212
+
+Berne
 
 c.
 
@@ -1733,18 +1763,6 @@ de droits fondamentaux ou la perception de contributions publiques.
 3 Ces organisations chargées de tâches publiques sont soumises à la
 
 surveillance du Conseil-exécutif. La loi prévoit une participation appropriée du Grand Conseil.
-
-15
-
-26
-
-Accepté en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 12 juin 2008
-(FF 2008 5263 art. 1 ch. 1 1265).
-
-131.212
-
-Berne
-
 Art. 96
 Service de
 médiation
@@ -1759,7 +1777,7 @@ Généralités
 2 Les débats devant les tribunaux sont publics. Les jugements des tri-
 
 bunaux sont motivés par écrit. La loi règle les exceptions.
-3 La loi règle la compétence des tribunaux.16
+3 La loi règle la compétence des tribunaux.19
 
 Art. 98
 Juridiction civile
@@ -1768,7 +1786,7 @@ Juridiction civile
 
 a.
 
-les présidents et présidentes des tribunaux,
+les présidents et présidentes des tribunaux;
 
 b.
 
@@ -1781,35 +1799,22 @@ Art. 99
 Juridiction
 pénale
 
+19
+20
+
 1 La juridiction pénale est exercée par
 
 a.
 
-les présidents et présidentes des tribunaux,
+les présidents et présidentes des tribunaux;
 
-b.17
+b.20
 
-les tribunaux d’arrondissement ou les tribunaux collégiaux régionaux,
+les tribunaux d’arrondissement ou les tribunaux collégiaux régionaux;
 
 c.
 
-les tribunaux des mineurs,
-
-d.
-
-le Tribunal pénal économique,
-
-e.
-
-la Cour suprême.
-
-2 La loi peut attribuer des compétences en matière de droit pénal ad-
-
-ministratif aux autorités administratives du canton et des communes.
-Le contrôle judiciaire est réservé.
-
-16
-17
+les tribunaux des mineurs;
 
 Accepté en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 12 juin 2008
 (FF 2008 5263 art. 1 ch. 1 1265).
@@ -1822,6 +1827,18 @@ Acceptée en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 
 
 Constitutions cantonales
 
+d.
+
+le Tribunal pénal économique;
+
+e.
+
+la Cour suprême.
+
+2 La loi peut attribuer des compétences en matière de droit pénal ad-
+
+ministratif aux autorités administratives du canton et des communes.
+Le contrôle judiciaire est réservé.
 Art. 100
 Juridiction administrative
 
@@ -1850,61 +1867,125 @@ la financer.
 4 Chaque tâche sera périodiquement contrôlée afin de vérifier si elle
 
 est encore nécessaire et utile et si la charge financière qu’elle occasionne reste supportable.
-Art. 101a18
-Frein au déficit
+Art. 101a21
+Frein à
+l’endettement
+appliqué au
+compte de
+fonctionnement22
 
 1 Le budget ne peut présenter d’excédent de charges.
-2 L’excédent de charges du compte d’Etat est reporté au budget du
+2 L’excédent de charges du rapport de gestion est reporté au budget du
 
-deuxième exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.
+deuxième exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre. 23
 3 Lors de l’adoption du budget, le Grand Conseil peut déroger à l’al. 1,
 
 si trois cinquièmes au moins de ses membres le décident. Lors de
-l’approbation du compte d’Etat, l’al. 2 n’est pas applicable au montant
-de l’excédent de charges fixé dans le budget. Le découvert doit être
-amorti dans les quatre ans.
-4 Lors de l’approbation du compte d’Etat, le Grand Conseil peut déro-
-
-ger à l’al. 2, dans une mesure à déterminer, si trois cinquièmes au
-moins de ses membres le décident. Le découvert doit être amorti dans
-les quatre ans.
-
-18
+l’approbation du rapport de gestion, l’al. 2 n’est pas applicable au
+21
+22
+23
 
 28
 
 Accepté en votation populaire du 3 mars 2002. Garanti par l’Ass. féd. le 12 mars 2003
 (FF 2003 2572 art. 1 ch. 1, 2002 6213).
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
 
 131.212
 
 Berne
 
-Art. 101b19
+montant de l’excédent de charges fixé dans le budget. Le découvert
+doit être amorti dans les quatre ans. 24
+4 Lors de l’approbation du rapport de gestion, le Grand Conseil peut
+
+déroger à l’al. 2, dans une mesure à déterminer, si trois cinquièmes au
+moins de ses membres le décident. Le découvert doit être amorti dans
+les quatre ans. 25
+5 Les gains comptables et les amortissements réalisés sur les place-
+
+ments du patrimoine financier ne sont pas pris en compte dans
+l’application des al. 1 et 2. 26
+Art. 101b27
+Frein à
+l’endettement
+appliqué au
+compte des
+investissements
+
+1 Le degré d’autofinancement de l’investissement net doit être de 100
+
+pour cent au moins à moyen terme.
+2 Si le degré d’autofinancement de l’investissement net inscrit dans le
+
+budget est inférieur à 100 pour cent, il doit être compensé dans le plan
+intégré «mission-financement».
+3 Un découvert figurant dans le rapport de gestion doit être compensé
+dans le budget de la deuxième année qui suit ainsi que les trois années
+suivantes.
+4 Le Grand Conseil peut décider à la majorité de trois cinquièmes de
+
+ses membres de prolonger à huit ans le délai de la compensation du
+découvert ou de renoncer entièrement à la compensation.
+5 Les
+
+al. 1 à 4 s’appliquent uniquement lorsque la quote-part de
+l’endettement brut, qui se définit comme le rapport entre l’endettement
+brut et le revenu cantonal, excède un taux de 12 pour cent. La valeur
+déterminante est la quote-part à la fin de l’année civile qui précède.
+Art. 101c28
+
 Frein à
 l’augmentation
 des impôts
 
+24
+25
+26
+27
+28
+
 Toute augmentation de la quotité d’impôt par le Grand Conseil qui
 induit globalement un accroissement des recettes fiscales du canton
 nécessite l’approbation de la majorité des membres du Grand Conseil.
-Art. 102
 
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
+Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 18 déc. 2008
+(FF 2009 465 art. 1 ch. 1, 2008 5497).
+Accepté en votation populaire du 3 mars 2002. Garanti par l’Ass. féd. le 18 mars 2003
+(FF 2003 2572 art. 1 ch. 1, 2002 6213).
+Accepté en votation populaire du 3 mars 2002. Garanti par l’Ass. féd. le 18 mars 2003
+(FF 2003 2572 art. 1 ch. 1, 2002 6213).
+
+29
+
+131.212
+
+Constitutions cantonales
+
+Art. 102
 Ressources
 financières
 
 Le canton tire ses ressources notamment
 a.
 
-de la perception d’impôts et d’autres contributions publiques,
+de la perception d’impôts et d’autres contributions publiques;
 
 b.
 
-du rendement de sa fortune,
+du rendement de sa fortune;
 
 c.
 
-des prestations de la Confédération et de tiers,
+des prestations de la Confédération et de tiers;
 
 d.
 
@@ -1917,11 +1998,11 @@ Impôts
 
 a.
 
-un impôt sur le revenu et la fortune des personnes physiques,
+un impôt sur le revenu et la fortune des personnes physiques;
 
 b.
 
-un impôt sur le bénéfice et le capital des personnes morales,
+un impôt sur le bénéfice et le capital des personnes morales;
 
 c.
 
@@ -1950,25 +2031,19 @@ sociales qu’elles versent et les efforts qu’elles entreprennent pour garanti
 4 La soustraction d’impôt et l’escroquerie fiscale seront réprimées avec
 
 efficacité.
-
-19
-
-Accepté en votation populaire du 3 mars 2002. Garanti par l’Ass. féd. le 12 mars 2003
-(FF 2003 2572 art. 1 ch. 1, 2002 6213).
-
-29
-
-131.212
-
-Constitutions cantonales
-
 Art. 105
 Dépenses
 
+30
+
 Toute dépense présuppose une base juridique, un crédit budgétaire et
 une décision de l’organe financièrement compétent.
-Art. 106
 
+131.212
+
+Berne
+
+Art. 106
 Surveillance
 financière
 
@@ -1991,15 +2066,15 @@ nalité juridique.
 
 a.
 
-les communes municipales,
+les communes municipales;
 
 b.
 
-les communes bourgeoises,
+les communes bourgeoises;
 
 c.
 
-les communes mixtes,
+les communes mixtes;
 
 d.
 
@@ -2024,12 +2099,6 @@ mer ou en modifier le territoire. Les communes concernées doivent
 être entendues.
 3 La suppression d’une commune nécessite son accord.
 
-30
-
-131.212
-
-Berne
-
 Art. 109
 Autonomie
 
@@ -2039,6 +2108,13 @@ par le droit cantonal et le droit fédéral.
 2 Le droit cantonal accorde aux communes la plus grande liberté de
 
 décision possible.
+
+31
+
+131.212
+
+Constitutions cantonales
+
 Art. 110
 Coopération
 intercommunale
@@ -2054,7 +2130,7 @@ intercommunales.
 4 Les droits de participation du corps électoral et des autorités des
 
 communes qui sont membres d’une organisation intercommunale seront sauvegardés.
-Art. 110a20
+Art. 110a29
 Coopération
 régionale
 
@@ -2081,17 +2157,6 @@ règle le régime financier des communes et la surveillance cantonale.
 
 pour autant que la loi n’en dispose pas autrement.
 
-20
-
-Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
-(FF 2008 5263 art. 1 ch. 1 1265).
-
-31
-
-131.212
-
-Constitutions cantonales
-
 7.2 Dispositions spéciales
 7.2.1 Communes municipales
 Art. 112
@@ -2100,6 +2165,18 @@ Tâches
 1 Les communes municipales remplissent les tâches que la Confédé-
 
 ration et le canton leur attribuent.
+
+29
+
+32
+
+Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 1 1265).
+
+131.212
+
+Berne
+
 2 Elles peuvent assumer d’autres tâches, dans la mesure où celles-ci ne
 
 ressortissent pas exclusivement à la Confédération, au canton ou à
@@ -2141,13 +2218,6 @@ Votations
 
 pulaire. La loi détermine les objets qui sont nécessairement réglés dans
 le règlement d’organisation.
-
-32
-
-131.212
-
-Berne
-
 2 La loi peut énoncer d’autres objets qui, en raison de leur importance
 ou de leur caractère fondamental, sont soumis à la votation obligatoire.
 Les communes dotées d’un parlement peuvent soumettre ces objets à
@@ -2161,6 +2231,13 @@ Initiatives
 
 l’adoption, la modification ou l’abrogation d’un règlement ou d’une
 décision qui ressortit au corps électoral ou au parlement communal.
+
+33
+
+131.212
+
+Constitutions cantonales
+
 2 Le règlement d’organisation peut soumettre d’autres objets au droit
 
 d’initiative et réduire le nombre de signatures nécessaires.
@@ -2201,12 +2278,6 @@ avec une ou plusieurs communes bourgeoises existant sur son territoire.
 pale dont elle accomplit les tâches.
 3 Elle administre les biens bourgeois conformément à leur destination.
 
-33
-
-131.212
-
-Constitutions cantonales
-
 8 Eglises nationales et autres communautés religieuses
 8.1 Eglises nationales
 Art. 121
@@ -2221,6 +2292,13 @@ le canton.
 2 Elles sont des collectivités publiques dotées de la personnalité juri-
 
 dique.
+
+34
+
+131.212
+
+Berne
+
 Art. 122
 Autonomie, droit 1 Les
 de proposition
@@ -2261,12 +2339,6 @@ toire qui sont membres de l’Eglise nationale à laquelle elle se rattache.
 2 Chaque paroisse élit ses ecclésiastiques.
 3 Les paroisses ont le droit de percevoir un impôt paroissial.
 
-34
-
-131.212
-
-Berne
-
 8.2 Communautés israélites et autres communautés
 religieuses
 Art. 126
@@ -2276,6 +2348,12 @@ règle les effets de cette reconnaissance.
 2 D’autres communautés religieuses peuvent être reconnues de droit
 
 public. La loi fixe les conditions, la procédure et les effets de cette reconnaissance.
+
+35
+
+131.212
+
+Constitutions cantonales
 
 9 Révisions constitutionnelles
 Art. 127
@@ -2307,40 +2385,43 @@ constituante ou par le Grand Conseil.
 semblée constituante, celle-ci est élue sans délai. Les dispositions sur
 l’élection des membres du Grand Conseil sont applicables, à l’exception de celles sur les incompatibilités et la durée de fonction.
 L’assemblée constituante adopte son propre règlement.
-3 Au lieu d’un projet alternatif au sens de l’article 63, le projet de
-constitution peut comporter des variantes sur lesquelles le corps électoral se prononcera séparément, soit préalablement, soit simultanément.
+3 Au lieu d’un projet alternatif au sens de l’art. 63, le projet de consti-
+
+tution peut comporter des variantes sur lesquelles le corps électoral se
+prononcera séparément, soit préalablement, soit simultanément.
 4 Si le corps électoral rejette le projet, l’organe chargé de la révision
 
 totale élabore un second projet. Si celui-ci est également rejeté par le
 corps électoral, l’arrêté ordonnant la révision est caduc.
-35
-
-131.212
-
-Constitutions cantonales
 
 10 Dispositions transitoires et finales
 Art. 130
 Entrée en
 vigueur
 
+36
+
 1 La présente Constitution entre en vigueur le 1er janvier 1995.
 2 Les
 
 nouvelles compétences financières du Conseil-exécutif selon
-l’article 89, 2e alinéa s’appliquent dès l’acceptation de la présente
-Constitution. Les affaires que le Conseil-exécutif a déjà transmises au
+l’art. 89, al. 2 s’appliquent dès l’acceptation de la présente Constitution. Les affaires que le Conseil-exécutif a déjà transmises au
 Grand Conseil sont traitées conformément à l’ancien droit.
+
+131.212
+
+Berne
+
 3 Le renouvellement général du Conseil-exécutif se déroulera en 1994
 
 selon les dispositions de la présente Constitution.
-4 L’article 68, 2e alinéa ne s’appliquera aux préfets et préfètes qui sont
+4 L’art. 68, al. 2 ne s’appliquera aux préfets et préfètes qui sont en
 
-en même temps présidents ou présidentes de tribunal qu’à partir de
+même temps présidents ou présidentes de tribunal qu’à partir de
 l’entrée en vigueur des nouvelles dispositions légales sur
 l’organisation judiciaire, mais au plus tard à l’échéance de la durée
 ordinaire de fonction le 31 décembre 1998.
-5 L’article 117 sur le droit d’initiative en matière communale sera ap-
+5 L’art. 117 sur le droit d’initiative en matière communale sera ap-
 
 plicable dès l’adaptation des règlements communaux y relatifs, mais
 au plus tard dès le 1er janvier 1997.
@@ -2363,21 +2444,15 @@ ou selon une procédure qui n’est plus autorisée restent provisoirement
 en vigueur. Ils ne pourront être modifiés que conformément à la présente Constitution.
 2 L’élection et la durée de fonction du président ou de la présidente du
 
-Conseil-exécutif sont régies par l’article 35 de l’ancienne Constitution
+Conseil-exécutif sont régies par l’art. 35 de l’ancienne Constitution
 jusqu’à l’entrée en vigueur des dispositions légales.
-3 Les articles 49 à 62 de l’ancienne Constitution sur les autorités judi-
+3 Les art. 49 à 62 de l’ancienne Constitution sur les autorités judi-
 
 ciaires demeurent applicables jusqu’à l’entrée en vigueur d’une nouvelle réglementation légale, mais au plus tard jusqu’au 31 décembre
 1998.
-4 Le serment et la promesse solennelle restent régis par l’article 113 de
+4 Le serment et la promesse solennelle restent régis par l’art. 113 de
 
 l’ancienne Constitution jusqu’à l’édiction d’une réglementation légale.
-36
-
-131.212
-
-Berne
-
 Art. 133
 Ediction du
 nouveau droit
@@ -2386,6 +2461,12 @@ nouveau droit
 
 retard.
 2 Le Grand Conseil arrête un programme législatif.
+
+37
+
+131.212
+
+Constitutions cantonales
 
 Art. 134
 Droits politiques
@@ -2403,18 +2484,18 @@ Art. 135
 District de
 Laufon
 
-1 Les articles 105 à 108 de l’ancienne Constitution s’appliquent à la
+1 Les art. 105 à 108 de l’ancienne Constitution s’appliquent à la sépa-
 
-séparation du district de Laufon du canton de Berne.
+ration du district de Laufon du canton de Berne.
 2 Cette disposition entre en vigueur aussitôt que la séparation aura été
 
 approuvée par la Confédération lors d’un vote populaire.
 
-37
+38
 
 131.212
 
-Constitutions cantonales
+Berne
 
 Index des matières
 Les chiffres renvoient aux articles de la Constitution.
@@ -2466,8 +2547,6 @@ Arrondissements
 – administratifs 3, 6, 93
 – judiciaires 99
 
-38
-
 Art liberté 22
 Assemblée constituante 129
 Assistance
@@ -2516,8 +2595,9 @@ Autorités de justice
 – préfets 90
 – tribunaux 97–100
 
-Berne
+39
 
+131.212
 – contrôle concret des normes 66
 Autorités de justice administrative
 – Conseil-exécutif 90
@@ -2542,7 +2622,10 @@ Bonne foi protection 11
 Bourses cf. subsides à la formation
 Budget
 – arrêté du Grand Conseil 76
-– frein au déficit 101a
+– frein à l’endettement appliqué au compte
+de fonctionnement 101a
+– frein à l’endettement appliqué au compte
+des investissements 101b
 – nécessité d’un crédit budgétaire 105
 – proposition par le Conseil-exécutif 89
 Carence délai 114
@@ -2566,10 +2649,13 @@ Collusion danger 25
 Commerce
 – commerce de détail 50
 – liberté du commerce et de l’industrie 23
+
+40
+
+Constitutions cantonales
+
 – cf. aussi litiges de droit commercial
 Commissions parlementaires 81
-
-131.212
 Communautés religieuses reconnaissance
 de droit public 126
 – cf. aussi religion
@@ -2602,9 +2688,6 @@ Compétences en matière de dépenses
 – du Grand Conseil 76
 – délégation 69
 Compétitivité calcul des impôts 104
-Compte d’Etat
-– adoption 89
-– décision 76
 Concessions
 – compétences du Grand Conseil 79
 – votation facultative 62
@@ -2623,11 +2706,10 @@ Conseil des Etats
 – élection populaire 56
 – éligibilité 67
 – incompatibilités 68
-
-39
-
-131.212
 Conseil-exécutif 84–91
+
+Berne
+
 – décision sur l’aboutissement d’une initiative 59
 – délégation 69
 – élection populaire 56
@@ -2676,13 +2758,9 @@ Culture 48
 – minorités culturelles 4, 5
 Danger de collusion 25
 Déchets 36
-
-40
-
-Constitutions cantonales
-
 Décrets 74
-Déficit, frein au 101a
+
+131.212
 Délai de carence communes 114
 Délassement 49
 – aménagement du territoire,
@@ -2732,11 +2810,12 @@ Droit de consulter
 consultations 64
 Droit d’être entendu 25, 26
 Droit au mariage 13
-
-Berne
-
 Droit de mener des enquêtes commissions
 parlementaires 81
+
+41
+
+131.212
 Droit de nécessité 91
 Droit de pétition 20
 Droit de préavis cf. droits de participation
@@ -2788,12 +2867,15 @@ Ecoles privées 43
 Economie 50
 – agriculture et sylviculture 51
 – aide et coopération internationales 54
-
-131.212
 – aménagement du territoire, réglementation
 sur les constructions 33
 – Banque cantonale 53
 – liberté économique 23
+
+42
+
+Constitutions cantonales
+
 Effet horizontal 27
 Egalité des chances
 – dans la formation 30, 45
@@ -2841,14 +2923,13 @@ Environnement protection 31
 – eaux 36
 – énergie 35
 – formation 42
-
-41
-
-131.212
 – transports 34
 Essence des droits fondamentaux 28
 – droit de pétition 20
 – garanties en cas de privation de liberté 25
+
+Berne
+
 – garantie de la propriété 24
 – garanties en matière de protection juridique 26
 – interdiction de la censure préalable 17
@@ -2891,16 +2972,19 @@ Formation 42–45
 – liberté de l’enseignement et liberté de la
 science 21
 Fortune cf. impôts sur le revenu et la fortune
-
-42
-
-Constitutions cantonales
-
 Français
 – langue nationale et officielle 6
 – membres du Conseil-exécutif de langue
 française 84
 – personnel de langue française 92
+
+131.212
+Frein
+– à l’endettement appliqué au compte de
+fonctionnement 101a
+– à l’endettement appliqué au compte des
+investissements 101b
+– à l’augmentation des impôts 101c
 Frontières rectification 90
 Garantie
 – existence, territoire, biens communaux
@@ -2936,7 +3020,7 @@ Haute surveillance 78
 – cf. aussi surveillance
 Immunité parlementaire 82
 Impôts
-– frein à l’augmentation des - 101b
+– frein à l’augmentation des - 101c
 – impôts cantonaux 103
 – impôts communaux 113
 – impôt paroissial 125
@@ -2947,10 +3031,11 @@ Impôts sur le revenu et la fortune
 – communes municipales 12
 Impôt sur les successions et les
 donations 103
+
+43
+
+131.212
 Impôts sur les véhicules automobiles 103
-
-Berne
-
 Incapacité de discernement exclusion du
 droit de vote 55
 Incompatibilités 68
@@ -3000,9 +3085,12 @@ Juridiction
 – administrative 100
 – civile 98
 – constitutionnelle 66
-– pénale 99
 
-131.212
+44
+
+Constitutions cantonales
+
+– pénale 99
 – cf. aussi autorités de justice
 Langues 6
 – interdiction des discriminations 10
@@ -3052,11 +3140,10 @@ Médias 46
 Médiation service 96
 Mineurs exercice des droits
 fondamentaux 27
+
+Berne
+
 Minimum vital garantie 29
-
-43
-
-131.212
 Minorités
 – Jura bernois 5
 – protection générale 4
@@ -3105,18 +3192,17 @@ anticipé 57
 Personnel de l’administration cantonale
 – éligibilité 67
 – incompatibilités 68
+
+131.212
 – récusation 68
-
-44
-
-Constitutions cantonales
-
 – nomination par le Conseil-exécutif 87
 – personnel de langue française 92
 Personnes âgées 30
 Personnes interdites exercice des droits
 fondamentaux 27
 Pétition droit 20
+Plan intégré «mission-financement» 75, 89,
+101b
 Planification
 – Conseil-exécutif 86, 89
 – Grand Conseil 75
@@ -3156,12 +3242,13 @@ Privilège de l’irresponsabilité parlement 82
 Procédure électorale
 – Conseil des Etats 56
 – Conseil-exécutif 85
+
+45
+
+131.212
 – Grand Conseil 73
 Procédure législative
 – Grand Conseil 74
-
-Berne
-
 – Conseil-exécutif 88
 – autres organisations chargées de tâches
 publiques 95
@@ -3207,13 +3294,17 @@ Quotité des impôts
 – canton 76
 – communes 113
 Race interdiction des discriminations 10
+Rapport de gestion 62, 76, 89, 101a, 101b
 Rapports de service 67
+
+46
+
+Constitutions cantonales
+
 Recherche liberté
 – université 44
 Reconnaissance de droit public
 – communautés israélites 126
-
-131.212
 – autres communautés religieuses 126
 Recours
 – cf. indication des voies de recours; autorités de justice administrative
@@ -3260,14 +3351,13 @@ tâches publiques 71
 Ressources financières 102
 Rétroactivité principe de nonrétroactivité 26
 Réunion liberté 19
+
+Berne
+
 Revenu cf. impôts sur le revenu et la fortune
 Révision partielle de la Constitution
 – initiative 58
 – procédure 127, 128, 134
-
-45
-
-131.212
 – votation obligatoire 61
 Révision totale de la Constitution
 – initiative 58
@@ -3316,14 +3406,11 @@ Sol utilisation 33
 Solidarité 8
 Sortie d’une Eglise nationale 124
 Souveraineté du peuple 1
+
+131.212
 Sphère privée respect 12
 Sport 49
 Subsides à la formation 45
-
-46
-
-Constitutions cantonales
-
 Successions cf. impôt sur les successions et
 les donations
 Suisses et Suissesses de l’étranger droit de
@@ -3373,11 +3460,12 @@ Traités intercantonaux et internationaux
 – votation obligatoire 61
 Transactions immobilières
 – compétence du Conseil-exécutif 89
+
+47
+
+131.212
 Transitoire cf. dispositions transitoires et
 finales
-
-Berne
-
 Transports 34
 – impôt sur les véhicules automobiles 103
 Travail 30, 39
@@ -3391,9 +3479,12 @@ Tribunal administratif 100
 – élection du président 77
 Tribunal pénal économique 99
 Tribunaux d’arrondissement 99
-Tribunaux collégiaux régionaux 99
 
-131.212
+48
+
+Constitutions cantonales
+
+Tribunaux collégiaux régionaux 99
 Tribunaux des mineurs 99
 Unité de la forme et de la matière initiatives 58
 Université 44
@@ -3406,11 +3497,3 @@ Vie en commun libre choix de la forme 13
 Vie privée 12
 – cf. interdiction des discriminations
 Votations cf. droits politiques
-
-47
-
-131.212
-
-48
-
-Constitutions cantonales
