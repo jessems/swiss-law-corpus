@@ -4,8 +4,8 @@ sr: "131.223"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1135_fga"
 title: "Verfassung des Kantons Schaffhausen, vom 17. Juni 2002"
 lang: "de"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20080306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20080306-de-pdf-a.pdf"
+version: "2008-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20081218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20081218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Schaffhausen
 
 131.223
 
-vom 17. Juni 20021 (Stand am 6. März 2008)
+vom 17. Juni 20021 (Stand am 18. Dezember 2008)
 
 In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons
 Schaffhausen folgende Verfassung:
@@ -385,9 +385,9 @@ Art. 25
 Wahlverfahren
 
 1 Der Kantonsrat wird nach dem Verhältniswahlverfahren gewählt.
-2 Für das Verfahren gelten sinngemäss die Vorschriften des Bundes-
+2 Die Zuteilung der Sitze an die politischen Gruppierungen erfolgt ent-
 
-rechts über die Wahl des Nationalrates. Der Regierungsrat erlässt Ausführungsbestimmungen.
+sprechend deren Wählerstärke im Kanton.2
 3 Die Einteilung der Wahlkreise wird durch den Kantonsrat vorge-
 
 nommen. Die Sitze werden nach Massgabe der Wohnbevölkerung auf
@@ -409,7 +409,12 @@ wird eine Erneuerungswahl durchgeführt.
 
 Behörde.
 
+2
+
 6
+
+Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
+vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 3, 2008 6053).
 
 131.223
 
@@ -722,7 +727,7 @@ können auch nicht im Kantonsrat Einsitz nehmen.
 3 Das Gesetz kann für einzelne Behörden weitere Unvereinbarkeiten
 
 festlegen.
-Art. 432
+Art. 433
 Persönliche
 Unvereinbarkeit
 
@@ -759,11 +764,8 @@ Dienstverhältnis
 1 Das Gesetz regelt das Dienstverhältnis der Behördenmitglieder und
 
 der Arbeitnehmerinnen und Arbeitnehmer des Kantons.
-2 Mitglieder des Regierungsrates und der vom Kantonsrat gewählten
 
-Behörden können bei offenkundiger Amtsunfähigkeit von zwei Drit-
-
-2
+3
 
 Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
 vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 5, 2007 7663).
@@ -774,7 +776,9 @@ vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 5, 2007 7663).
 
 Kantonsverfassungen
 
-teln der anwesenden Mitglieder des Kantonsrates ihres Amtes enthoben werden.
+2 Mitglieder des Regierungsrates und der vom Kantonsrat gewählten
+
+Behörden können bei offenkundiger Amtsunfähigkeit von zwei Dritteln der anwesenden Mitglieder des Kantonsrates ihres Amtes enthoben werden.
 Art. 47
 Öffentlichkeit,
 Information
@@ -829,7 +833,6 @@ der Behörden der Veränderung des Geldwertes anpassen.
 4 Rechtsprechungsbefugnisse können durch das Gesetz einer Verwal-
 
 tungsbehörde übertragen werden.
-
 12
 
 131.223
@@ -887,7 +890,7 @@ Zusammensetzung
 
 1 Der aus 60 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt
 
-der Volksrechte die oberste Gewalt aus.3
+der Volksrechte die oberste Gewalt aus.4
 2 Er ist die gesetzgebende Behörde und übt die Oberaufsicht über die
 
 staatlichen Organe des Kantons aus.
@@ -901,7 +904,7 @@ Rechtsetzung
 
 kantonalen Gesetze.
 
-3
+4
 
 Angenommen in der Volksabstimmung vom 29. Aug. 2004. Gewährleistungsbeschluss
 vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
@@ -1360,12 +1363,12 @@ Massgabe von Verfassung und Gesetzgebung sowie Zuständigkeitskonflikte zwischen
 
 ist Aufsichtsbehörde über alle Gerichte des Kantons und die
 weiteren Rechtspflegebehörden, welche das Gesetz seiner Aufsicht
-unterstellt.4
+unterstellt.5
 
 4 Soweit gesetzliche Vorschriften fehlen oder eine gesetzliche Ermäch-
 
 tigung besteht, erlässt das Obergericht die notwendigen Verordnungen
-zur Ausübung der richterlichen Tätigkeit.5
+zur Ausübung der richterlichen Tätigkeit.6
 
 5 Öffentliche Aufgaben
 5.1 Allgemeines
@@ -1377,8 +1380,8 @@ Grundsätze
 Bedürfnissen und am Wohlergehen aller.
 2 Der Kanton erfüllt eine Aufgabe nur
 
-4
 5
+6
 
 20
 
@@ -2051,7 +2054,7 @@ Bildung 88-90
 Budget s. Voranschlag
 Bund
 – Aufgabenübertragung 32
-– Bundesrecht 171, 252
+– Bundesrecht 171
 – Willensbildung 31
 – Leistungen von 98c
 – Stellungnahmen zuhanden 32f, g
@@ -2250,13 +2253,13 @@ Referendum
 – obligatorisches 32
 – fakultatives 33
 – Finanzreferendum 32e, 331d
-Regierungsrat
-– Abberufung 261
 
 32
 
 Kantonsverfassungen
 
+Regierungsrat
+– Abberufung 261
 – Allgemeines 60-68
 – Amtsdauer 41
 – Amtsenthebung 462
@@ -2297,6 +2300,7 @@ Schule
 Schweizer Bürgerrecht als Voraussetzung für
 – Stimm- und Wahlrecht 231
 – Wählbarkeit 401
+Sitzzuteilung im Kantonsrat 252
 Souveränität 1
 Sozialziele 22
 Staat
@@ -2308,14 +2312,15 @@ Staat
 – Staatliche Organe 391, 522
 – Staatliche Regelungen 511
 – Staatliche Tätigkeiten 812
+
+Schaffhausen
+
 – Staatliches Handeln
 – Nachhaltigkeit 9
 – Ziele 631
 – Staatskanzlei 692
 – Staatsrechtliche Streitigkeiten 782
-
-Schaffhausen
-
+Sitzzuteilung im Kantonsrat 252
 Ständerat
 – Wahl 24c, 254
 – Wählbarkeit 401
@@ -2364,6 +2369,8 @@ Verfassung
 – Bindung an 381
 – Gemeindeverfassung 103
 – Volksabstimmung 32a
+
+131.223
 – Verfassungsrat
 – Persönliche Unvereinbarkeit 43
 – Allgemeines 116
@@ -2372,8 +2379,6 @@ Verfassung
 – Verpflichtung auf 44
 – Volksinitiative 271a
 Verhältniswahl des Kantonsrates 251
-
-131.223
 Vernehmlassungen 36
 Versammlungsfreiheit 121h
 Verwaltung
@@ -2421,16 +2426,16 @@ Wahlen
 – Kantonsrat 24a
 – National- und Ständerat 24c
 – Regierungsrat 24b
+
+33
+
+131.223
 – Verfassungsrat 116
 – Friedensrichter 71
 – Wahlkreise 253
 – Wahlrecht 23
 Wirtschaftsfreiheit 121j
 Zivilstreitigkeiten 752, 771, 781
-
-33
-
-131.223
 
 34
 
