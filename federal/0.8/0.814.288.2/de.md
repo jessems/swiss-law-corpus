@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2007-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20070531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20070531-de-pdf-a.pdf"
+version: "2008-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20081224/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20081224-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 27. Juli 2007)
+(Stand am 24. Dezember 2008)
 
 Die Vertragsparteien dieses Protokolls,
 in Erkenntnis des wichtigen Beitrags, den das Internationale Übereinkommen von
@@ -77,7 +77,7 @@ des Protokolls an oder während eines von einer Zweidrittelmehrheit der Vertrags
 als «Ausschuss» bezeichnet) der Zwischenstaatlichen Beratenden SeeschiffahrtsOrganisation4 (im folgenden als «Organisation» bezeichnet) beschlossenen längeren
 Zeitabschnitts nicht durch Anlage II des Übereinkommens gebunden sind.
 2. Während des in Absatz 1 festgesetzten Zeitabschnitts gehen die Vertragsparteien
-dieses Protokolls keine Verpflichtung ein und haben sie keinen Anspruch auf Vorrechte aus dem Übereinkommen in bezug auf mit Anlage II des Übereinkommens
+dieses Protokolls keine Verpflichtung ein und haben sie keinen Anspruch auf Vorrechte aus dem Übereinkommen in Bezug auf mit Anlage II des Übereinkommens
 zusammenhängende Angelegenheiten; Bezugnahmen auf die Vertragsparteien in
 dem Übereinkommen schliessen nicht die Vertragsparteien des Protokolls ein,
 soweit Angelegenheiten im Zusammenhang mit jener Anlage betroffen sind.
@@ -213,8 +213,8 @@ Internationales Übereinkommen von 1973
 zur Verhütung der Meeresverschmutzung durch Schiffe
 
 Die Vertragsparteien des Übereinkommens,
-im Bewusstsein der Notwendigkeit, die menschliche Umwelt im allgemeinen und
-die Meeresumwelt im besonderen zu schützen,
+im Bewusstsein der Notwendigkeit, die menschliche Umwelt im Allgemeinen und
+die Meeresumwelt im Besonderen zu schützen,
 in der Erkenntnis, dass das vorsätzliche, fahrlässige oder unfallbedingte Freisetzen
 von Öl und sonstigen Schadstoffen aus Schiffen eine ernsthafte Verschmutzungsursache darstellt,
 sowie in Erkenntnis der Bedeutung des Internationalen Übereinkommens von 19546
@@ -281,7 +281,7 @@ b)
 
 6
 
-Der Ausdruck «Einleiten» in bezug auf Schadstoffe oder solche Stoffe
+Der Ausdruck «Einleiten» in Bezug auf Schadstoffe oder solche Stoffe
 enthaltende Ausflüsse bezeichnet jedes von einem Schiff aus erfolgende
 Freisetzen unabhängig von seiner Ursache; er umfasst jedes Entweichen, Beseitigen, Auslaufen, Lecken, Pumpen, Auswerfen oder Entleeren.
 Der Ausdruck «Einleiten» umfasst nicht
@@ -302,7 +302,7 @@ Plattformen.
 
 Der Ausdruck «Verwaltung» bezeichnet die Regierung des Staates, unter
 dessen Hoheitsgewalt das Schiff betrieben wird. Bei einem Schiff, das berechtigt ist, die Flagge eines Staates zu führen, ist die Verwaltung die Regierung dieses Staates. Bei festen oder schwimmenden Plattformen, die zur Erforschung und Ausbeutung des an die Küste angrenzenden Meeresbodens
-und Meeresuntergrunds eingesetzt sind, über die der Küstenstaat Hoheitsrechte in bezug auf die Erforschung und Ausbeutung ihrer Naturschätze ausübt, ist die Verwaltung die Regierung des betreffenden Küstenstaats.
+und Meeresuntergrunds eingesetzt sind, über die der Küstenstaat Hoheitsrechte in Bezug auf die Erforschung und Ausbeutung ihrer Naturschätze ausübt, ist die Verwaltung die Regierung des betreffenden Küstenstaats.
 
 6.
 
@@ -607,9 +607,9 @@ diese Anlagen nicht annimmt. Vorbehaltlich dieser Bestimmung werden die Vertrags
 2. Ein Staat, der erklärt hat, dass er durch eine fakultative Anlage nicht gebunden
 ist, kann diese Anlage jederzeit durch Hinterlegung einer Urkunde der in Artikel 13
 Absatz 2 bezeichneten Art bei der Organisation annehmen.
-3. Ein Staat, der in bezug auf eine fakultative Anlage eine Erklärung nach Absatz 1
+3. Ein Staat, der in Bezug auf eine fakultative Anlage eine Erklärung nach Absatz 1
 abgibt und diese Anlage nicht später nach Absatz 2 annimmt, geht keine Verpflichtung ein und hat keinen Anspruch auf Vorrechte aus diesem Übereinkommen in
-bezug auf mit dieser Anlage zusammenhängende Angelegenheiten; Bezugnahmen
+Bezug auf mit dieser Anlage zusammenhängende Angelegenheiten; Bezugnahmen
 auf Vertragsparteien in diesem Übereinkommen umfassen den betreffenden Staat
 nicht, soweit Angelegenheiten im Zusammenhang mit dieser Anlage betroffen sind.
 4. Die Organisation unterrichtet die Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, von jeder Erklärung aufgrund dieses Artikels
@@ -1062,28 +1062,31 @@ ursprüngliche Gericht für diesen Zweck errichteten Gericht zur Entscheidung vo
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Protokolls von 1978 und des durch das Protokoll geänderten Übereinkommens am 27. Juli 200714
+Geltungsbereich des Protokolls von 1978 und des durch das Protokoll geänderten Übereinkommens am 24. Dezember 200814
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Ägyptena
+Albaniena
 Algerien* a
 Angolaa
 Antigua und Barbudaa
 Äquatorialguineaa
 Argentinien* a
 Aserbaidschana
-Australiena
-Bahamasb c
-Bahrainm
+Australien* a
+Bahamas* b c
+Bahraind
 Bangladescha
-Barbadosa
+Barbados* a
 Belarusa
 Belgien* a
 Belizea
@@ -1093,10 +1096,11 @@ Brasilien* a
 Brunei* e
 Bulgarien* a
 Chile* f
-China* b c
+China b c
 Hongkongg h
 Macaui j
-Côte d'Ivoirea
+Cook-Inseln
+Côte d’Ivoirea
 Dänemark* a
 Färöerk
 Grönlandl
@@ -1105,91 +1109,77 @@ Dominicab
 Dominikanische Republika
 Dschibuti* e
 Ecuadora
-Estlanda
-Finnlanda
-Frankreich* a
 
 7. August
-31. Januar
-4. Oktober
-29. Januar
-24. April
-31. August
-16. Juli
-14. Oktober
-7. Juni
-27. April
-18. Dezember
-6. Mai
-7. Januar
-6. März
-26. Mai
-11. Februar
-4. Juni
-29. Januar
-23. Oktober
-12. Dezember
-10. Oktober
-1. Juli
-20. Juni
-10. Dezember
-5. Oktober
-27. November
-22. April
-1. Januar
-21. Januar
-21. Juni
-24. Juni
-1. März
-18. Mai
-16. Dezember
-20. September
-25. September
-
-14
-
-22
-
-Inkrafttreten
-
 1986 B
-1989 B
-2001 B
-1988 B
-1996 B
-1993 B
-2000 B
-1987
-1983 B
+9. Januar
 2007 B
-2002 B
+31. Januar
+1989 B
+4. Oktober
+2001 B
+29. Januar
+1988 B
+24. April
+1996 B
+31. August
+1993 B
+16. Juli
+2000 B
+14. Oktober
+1987
+7. Juni
+1983 B
+27. April
+2007 B
+18. Dezember 2002 B
+6. Mai
 1994 B
+7. Januar
 1994 B
+6. März
 1984 B
+26. Mai
 1995 B
+11. Februar
 2000 B
+4. Juni
 1999 B
+29. Januar
 1988
+23. Oktober
 1986 B
-1984 B
+12. Dezember 1984 B
+10. Oktober
 1994 B
+1. Juli
 1983 B
+20. Juni
 1997
-1999
+10. Dezember 1999
+12. März
+2007 B
+5. Oktober
 1987 B
-1980 B
+27. November 1980 B
+22. April
 1985
+1. Januar
 1997
+21. Januar
 1982
+21. Juni
 2000 B
+24. Juni
 1999 B
+1. März
 1990 B
+18. Mai
 1990 B
-1991 B
-1983 B
-1981
 
 7. November 1986
+9. April
+2007
 1. Mai
 1989
 4. Januar
@@ -1233,6 +1223,8 @@ Inkrafttreten
 1. Juli
 1997
 20. Dezember 1999
+12. Juni
+2007
 5. Januar
 1988
 2. Oktober
@@ -1249,15 +1241,13 @@ Inkrafttreten
 1990
 18. August
 1990
-16. März
-1992
-2. Oktober
-1983
-2. Oktober
-1983
+
+14
+
+22
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.814.288.2
 
@@ -1267,11 +1257,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+El Salvadora
+Estland* a
+Finnlanda
+Frankreich* a
 Gabuna
 Gambiaa
 Georgiena
@@ -1284,125 +1280,109 @@ Hondurasm d
 Indien* a
 Indonesien* e
 Iranm d
-Irland* b
-Islandb c
-Israeln
-Italien**a
+Irlanda
+Island* b c
+Israel* n
+Italiena
 Jamaikaa
 Japan* a
+Jordanienb
 Kambodschaa
 Kanada* n
 Kap Verdea
 Kasachstana
+Katara
 Keniaa
+Kiribatia
 Kolumbiena
 Komorena
 Kongo (Kinshasa)a
 Korea (Nord-)a
-Korea (Süd-)a
+Korea (Süd-)* a
 Kroatiena
 Kubam
+Kuwaita
 Lettlanda
 Libanona
-Liberiab c
+Liberia* b c
 Libyena
-Litauena
-Luxemburga
-Madagaskara
-Malawia
-Malaysiam d
-Maledivenm
-Maltab c
-Marokkoa
 
+24. September 2008 B
+16. Dezember 1991 B
+20. September 1983 B
+25. September 1981
 26. April
-1. November
-8. November
+1983 B
+1. November 1991 B
+8. November 1994 B
 3. Juni
-23. September
-3. November
+1991 B
+23. September 1982 B
+3. November 1997 B
 2. Oktober
-10. Dezember
+2002 B
+10. Dezember 1997 B
 21. August
-24. September
+2001 B
+24. September 1986 B
 21. Oktober
+1986 B
 25. Oktober
+2002 B
 6. Januar
-25. Juni
-31. August
-1. Oktober
-13. März
-9. Juni
-28. November
-16. November
-4. Juli
-7. März
-15. Dezember
-27. Juli
-22. November
-7. September
-1. Mai
-23. Juli
-27. Juli
-21. Dezember
-20. Mai
-18. Juli
-28. Oktober
-28. April
-4. Dezember
-14. Februar
-30. August
-17. Dezember
-31. Januar
-20. Mai
-21. Juni
-12. Oktober
-
-Inkrafttreten
-
-1983 B
-1991 B
-1994 B
-1991 B
-1982 B
-1997 B
-2002 B
-1997 B
-2001 B
-1986 B
-1986 B
-2002 B
 1995 B
+25. Juni
 1985 B
+31. August
 1983 B
+1. Oktober
 1982 B
+13. März
 1991 B
+9. Juni
 1983 B
-1994 B
-1992 B
-2003 B
-1994 B
-1992 B
-1981 B
+2. Juni
 2000 B
-2004 B
+28. November 1994 B
+16. November 1992 B
+4. Juli
+2003 B
+7. März
+1994 B
+8. März
+2006 B
+15. Dezember 1992 B
+5. Februar
+2007 B
+27. Juli
+1981 B
+22. November 2000 B
+7. September 2004 B
+1. Mai
 1985 B
+23. Juli
 1984 B
+27. Juli
 1992 N
+21. Dezember 1992 B
+7. August
+2007 B
+20. Mai
 1992 B
-1992 B
+18. Juli
 1983 B
+28. Oktober
 1980
+28. April
 2005 B
-1991 B
-1991 B
-2005
-2001 B
-1997 B
-2005 B
-1991 B
-1993 B
 
+24. Dezember 2008
+16. März
+1992
+2. Oktober
+1983
+2. Oktober
+1983
 2. Oktober
 1983
 1. Februar
@@ -1435,6 +1415,7 @@ Inkrafttreten
 1991
 2. Oktober
 1983
+2. September 2006
 28. Februar
 1995
 16. Februar
@@ -1443,8 +1424,12 @@ Inkrafttreten
 2003
 7. Juni
 1994
+8. Juni
+2006
 15. März
 1993
+5. Mai
+2007
 2. Oktober
 1983
 22. Februar
@@ -1458,6 +1443,7 @@ Inkrafttreten
 1991
 21. März
 1993
+7. November 2007
 20. August
 1992
 2. Oktober
@@ -1466,6 +1452,143 @@ Inkrafttreten
 1983
 28. Juli
 2005
+23
+
+0.814.288.2
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Litauena
+Luxemburga
+Madagaskara
+Malawia
+Malaysia* m d
+Maledivend
+Maltab c
+Marokkoa
+Marshallinselna
+Mauretaniena
+Mauritiusa
+Mexiko* m d
+Moldaua
+Monacoa
+Mongoleia
+Montenegroa
+Mosambika
+Myanmar* e
+Namibiab c
+Neuseeland* b o
+Nicaraguaa
+Niederlande* ** a b c
+Arubap
+Niederländische Antillenq
+Nigeriaa
+Norwegen* a c
+Oman* a
+Österreicha
+Pakistana
+Panamaa
+Papua-Neuguineaa
+Perua
+Philippinena
+Polena
+Portugal* a
+Rumänienr s
+Russland* a
+Salomoninselna
+Samoaa
+São Tomé und Príncipea
+Saudi-Arabiena
+Schwedena
+
+4. Dezember 1991 B
+14. Februar
+1991 B
+30. August
+2005
+17. Dezember 2001 B
+31. Januar
+1997 B
+20. Mai
+2005 B
+21. Juni
+1991 B
+12. Oktober
+1993 B
+26. April
+1988 B
+24. November 1997 B
+6. April
+1995 B
+23. April
+1992
+11. Oktober
+2005
+20. August
+1992 B
+15. Oktober
+2003 B
+3. Juni
+2006 N
+9. November 2005
+4. Mai
+1988 B
+18. Dezember 2002 B
+25. September 1998 B
+1. Februar
+2001 B
+30. Juni
+1983
+1. Januar
+1986
+30. Juni
+1983
+24. Mai
+2002 B
+15. Juli
+1980 B
+13. März
+1984 B
+27. Mai
+1988 B
+22. November 1994 B
+20. Februar
+1985 B
+25. Oktober
+1993 B
+25. April
+1980 B
+15. Juni
+2001 B
+1. April
+1986
+22. Oktober
+1987
+15. April
+1993 B
+3. November 1983 B
+30. Juni
+2004 B
+7. Februar
+2002 B
+29. Oktober
+1998 B
+23. Mai
+2005 B
+9. Juni
+1980
+
 4. März
 1992
 14. Mai
@@ -1480,154 +1603,6 @@ Inkrafttreten
 21. September 1991
 12. Januar
 1994
-23
-
-0.814.288.2
-
-Schutz des ökologischen Gleichgewichts
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Marshallinselna
-Mauretaniena
-Mauritiusa
-Mexikom d
-Moldaua
-Monacoa
-Mongoleia
-Mosambika
-Myanmare
-Namibiab c
-Neuseelandb o
-Nicaraguaa
-Niederlande* ** a
-Arubap
-Niederländische Antillenp
-Nigeriaa
-Norwegen**a c
-Oman* a
-Österreicha
-Pakistana
-Panamaa
-Papua-Neuguineaa
-Perua
-Philippinena
-Polena
-Portugala
-Rumänienm d
-Russlanda
-Salomoninselna
-Samoaa
-São Tomé und Príncipea
-Saudi-Arabiena
-Schweden**a
-Schweiza q
-Senegala
-Serbiena r
-Seychellene
-Sierra Leonea
-Singapura
-Slowakeia
-Sloweniena
-Spaniena
-
-26. April
-24. November
-6. April
-23. April
-11. Oktober
-20. August
-15. Oktober
-9. November
-4. Mai
-18. Dezember
-25. September
-1. Februar
-30. Juni
-1. Januar
-30. Juni
-24. Mai
-15. Juli
-13. März
-27. Mai
-22. November
-20. Februar
-25. Oktober
-25. April
-15. Juni
-1. April
-22. Oktober
-15. April
-3. November
-30. Juni
-7. Februar
-29. Oktober
-23. Mai
-9. Juni
-15. Dezember
-16. Januar
-27. April
-28. November
-26. Juli
-1. November
-30. Januar
-12. November
-6. Juli
-
-24
-
-Inkrafttreten
-
-1988 B
-1997 B
-1995 B
-1992
-2005
-1992 B
-2003 B
-2005
-1988 B
-2002 B
-1998 B
-2001 B
-1983
-1986
-1983
-2002 B
-1980 B
-1984 B
-1988 B
-1994 B
-1985 B
-1993 B
-1980 B
-2001 B
-1986
-1987
-1993 B
-1983 B
-2004 B
-2002 B
-1998 B
-2005 B
-1980
-1987 B
-1997 B
-1992 N
-1990 B
-2001 B
-1990 B
-1995 N
-1992 N
-1984
-
 26. Juli
 1988
 24. Februar
@@ -1641,6 +1616,8 @@ Inkrafttreten
 20. November 1992
 15. Januar
 2004
+3. Juni
+2006
 9. Februar
 2006
 4. August
@@ -1690,6 +1667,132 @@ Inkrafttreten
 2005
 2. Oktober
 1983
+
+24
+
+0.814.288.2
+
+Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Schweiza t
+Senegala
+Serbiena u
+Seychellene
+Sierra Leonea
+Singapura b c
+Slowakei* a
+Sloweniena
+Spanien* a
+Sri Lankaa
+St. Kitts und Nevis* a
+St. Luciaa
+St. Vincent und die Grenadinena
+Südafrika* b c
+Surinamea
+Syrien* a
+Tansaniaa
+Thailande
+Togoa
+Tongaa
+Trinidad und Tobagoa
+Tschechische Republika
+Tunesiena
+Türkei* m d
+Tuvalua
+Ukrainea
+Ungarnb
+Uruguaya
+Vanuatua
+Venezuela* a
+Vereinigte Arabische Emiratea
+Vereinigte Staaten* b c
+Vereinigtes Königreich* a
+Bermudasv
+Falklandinselnv
+Gibraltarv
+Insel Manw
+Kaimaninselnv
+Vietname
+
+15. Dezember 1987 B
+16. Januar
+1997 B
+27. April
+1992 N
+28. November 1990 B
+26. Juli
+2001 B
+1. November 1990 B
+30. Januar
+1995 N
+12. November 1992 N
+6. Juli
+1984
+24. Juni
+1997 B
+24. Dezember 1997 B
+12. Juli
+2000 B
+28. Oktober
+1983 B
+28. November 1984 B
+4. November 1988 B
+9. November 1988 B
+23. Juli
+2008 B
+2. November 2007 B
+9. Februar
+1990 B
+1. Februar
+1996 B
+6. März
+2000 B
+19. Oktober
+1993 N
+10. Oktober
+1980 B
+10. Oktober
+1990 B
+22. August
+1985 B
+25. Oktober
+1993 B
+14. Januar
+1985 B
+30. April
+1979 U
+13. April
+1989 B
+29. Juli
+1994 B
+15. Januar
+2007 B
+12. August
+1980
+22. Mai
+1980
+8. Juni
+1988
+14. November 1995
+1. November 1988
+2. April
+1986
+9. Mai
+1988
+29. Mai
+1991 B
+
 15. März
 1988
 16. April
@@ -1708,104 +1811,6 @@ Inkrafttreten
 1991
 6. Oktober
 1984
-
-0.814.288.2
-
-Verhütung der Meeresverschmutzung durch Schiffe – Prot. von 1978
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Sri Lankaa
-24. Juni
-St. Kitts und Nevis*a
-24. Dezember
-12. Juli
-St. Luciaa
-St. Vincent und die Grenadinena 28. Oktober
-Südafrikab c
-28. November
-4. November
-Surinamea
-Syrien*e
-9. November
-Togoa
-9. Februar
-1. Februar
-Tongaa
-Trinidad und Tobagoa
-6. März
-Tschechische Republika
-19. Oktober
-10. Oktober
-Tunesiena
-Türkeim d
-10. Oktober
-Tuvalua
-22. August
-25. Oktober
-Ukrainea
-Ungarnb
-14. Januar
-Uruguaya
-30. April
-13. April
-Vanuatua
-Venezuelaa
-29. Juli
-Vereinigte Staaten* b c
-12. August
-22. Mai
-Vereinigtes Königreich* a
-Bermudass
-8. Juni
-Falklandinselns
-14. November
-Gibraltars
-1. November
-Insel Mant
-2. April
-Kaimaninselns
-9. Mai
-Vietname
-29. Mai
-
-Inkrafttreten
-
-1997 B
-1997 B
-2000 B
-1983 B
-1984 B
-1988 B
-1988 B
-1990 B
-1996 B
-2000 B
-1993 N
-1980 B
-1990 B
-1985 B
-1993 B
-1985 B
-1979 U
-1989 B
-1994 B
-1980
-1980
-1988
-1995
-1988
-1986
-1988
-1991 B
-
 24. September 1997
 24. März
 1998
@@ -1819,6 +1824,9 @@ Inkrafttreten
 1989
 9. Februar
 1989
+23. Oktober
+2008
+2. November 2008
 9. Mai
 1990
 1. Mai
@@ -1842,6 +1850,8 @@ Inkrafttreten
 1989
 29. Oktober
 1994
+15. April
+2007
 2. Oktober
 1983
 2. Oktober
@@ -1867,39 +1877,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
-Zypernc d
+Zyperna
 
 22. Juni
 
-a
-b
-c
-d
-e
-f
-g
-
-h
-i
-
-j
-k
-l
-m
-n
-o
-p
-q
-r
-s
-t
-
-26
+*
 
 Inkrafttreten
 
@@ -1907,30 +1894,44 @@ Inkrafttreten
 
 22. September 1989
 
-Dieser Staat hat die Anlagen III, IV und V des Übereink. angenommen.
-Dieser Staat hat die Anlagen III und V des Übereink. angenommen.
-Dieser Staat hat die Anlage IV des Übereink. nicht angenommen.
-Dieser Staat hat die Anlagen III, IV und V des Übereink. nicht angenommen.
-Dieser Staat hat die Anlagen III und IV des Übereink. angenommen.
-Die Anlagen III und V gelten für Hong Kong.
-Vom 11. April 1985 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Die Anlagen III und V gelten für Macau.
-Vom 24. August 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
-20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Dezember 1999 ist das
-Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-Die Anlagen III, IV und V gelten auch für die Färöer.
-Die Anlagen III und V gelten auch für Grönland.
-Dieser Staat hat die Anlagen III und IV des Übereink. nicht angenommen.
-Dieser Staat hat die Anlage V des Übereinkommens angenommen.
-Dieser Staat hat die Anlagen IV und V des Übereink. nicht angenommen.
-Dieser Staat hat die Anlage IV nicht angenommen, davon ausgenommen ist die Antarktis.
-Die Anlagen III und V gelten auch für die Niederländischen Antillen und Aruba
-Die Anlage IV ist am 27. September 2003 für die Schweiz in Kraft getreten
-(AS 2003 3229).
-31.10.1980: Beitritt Sozialistische Föderative Republik Jugoslawien. 04.02.2003:
-Die Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.
-Die Ratifikation gilt nur für die Anlagen I, II, III und V des Übereinkommens.
-Die Anlagen I, II, III und V des Übereink. gelten auch für die Insel Man.
+Vorbehalte und Erklärungen siehe hiernach.
+
+** Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
+
+der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der
+DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Dieser Staat hat die Anlagen III, IV und V des Übereink. angenommen.
+b Dieser Staat hat die Anlagen III und V des Übereink. angenommen.
+c Dieser Staat hat die Anlage IV des Übereink. nicht angenommen.
+d Dieser Staat hat die Anlage V des Übereinkommens angenommen.
+e Dieser Staat hat die Anlagen III, IV und V des Übereink. nicht angenommen.
+f Dieser Staat hat die Anlagen III und IV des Übereink. angenommen.
+g Die Anlagen III, IV und V gelten für Hong Kong.
+h Vom 11. April 1985 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
+Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Übereinkommen
+seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+i Die Anlagen III, IV und V gelten für Macau.
+j Vom 24. August 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
+einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 10. Dezember 1999 ist das Übereinkommen seit
+dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+k Die Anlagen III, IV und V gelten auch für die Färöer.
+l Die Anlagen III und V gelten auch für Grönland.
+m Dieser Staat hat die Anlagen III und IV des Übereink. nicht angenommen.
+n Dieser Staat hat die Anlagen IV und V des Übereink. nicht angenommen.
+o Dieser Staat hat die Anlage IV nicht angenommen, davon ausgenommen ist die Antarktis.
+p Die Anlage IV gilt auch für Aruba.
+q Die Anlagen III und V gelten auch für die Niederländischen Antillen.
+r Dieser Staat hat die Anlagen IV und V des Übereink. angenommen.
+s Dieser Staat hat die Anlage III des Übereink. nicht angenommen.
+t Die Anlage IV ist am 27. September 2003 für die Schweiz in Kraft getreten (AS 2003
+3229).
+u 31.10.1980: Beitritt Sozialistische Föderative Republik Jugoslawien. 04.02.2003: Die
+Bundesrepublik Jugoslawien wird zu Serbien und Montenegro.
+v Die Ratifikation gilt nur für die Anlagen I, II, III und V des Übereinkommens.
+w Die Anlagen I, II, III und V des Übereink. gelten auch für die Insel Man.
+
+26
