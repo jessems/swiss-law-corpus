@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2007-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20070531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20070531-fr-pdf-a.pdf"
+version: "2008-12-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20081224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20081224-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 9 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 27 juillet 2007)
+(Etat le 24 décembre 2008)
 
 Les Parties au présent Protocole,
 reconnaissant que la Convention internationale de 1973 pour la prévention de la pollution par les navires peut contribuer de manière appréciable à la protection du
@@ -1107,7 +1107,7 @@ constitué à cet effet de la même manière que le premier.
 Protection de l’équilibre écologique
 
 Champ d’application du protocole de 1978 et de la convention de 1973
-le 27 juillet 200711
+le 24 décembre 200811
 Etats parties
 
 Ratification
@@ -1121,42 +1121,43 @@ réserve de ratification
 Entrée en vigueur
 
 Afrique du Sud a b
-Algérie c
+Albanie c
+Algérie* c
 Allemagne** c
-Angolac
-Antigua-et-Barbudac
-Arabie Saouditec
+Angola c
+Antigua-et-Barbuda c
+Arabie Saoudite c
 Argentine* c
 Australie c
-Autrichec
-Azerbaïdjanc
+Autriche c
+Azerbaïdjan c
 Bahamas a b
-Bahreïnd
-Bangladeshc
+Bahreïn d
+Bangladesh c
 Barbade c
-Bélarusc
+Bélarus c
 Belgique* c
-Belizec
-Béninc
-Boliviec
+Belize c
+Bénin c
+Bolivie c
 Brésil* c
 Brunéi e
 Bulgarie* c
-Cambodgec
+Cambodge c
 Canada* f
-Cap-Vertc
+Cap-Vert c
 Chili g
 Chine a b
-Hong Kongh i
-Macaoj k
-Chypre b d
+Hong Kong h i
+Macao j k
+Chypre c
 Colombie c
 Comores c
-Congo (Kinshasa)c
-Corée (Nord)c
-Corée (Sud)* c
+Congo (Kinshasa) c
+Corée (Nord) c
 
 28 novembre
+9 janvier
 31 janvier
 21 janvier
 4 octobre
@@ -1190,10 +1191,11 @@ Corée (Sud)* c
 22 novembre
 7 septembre
 1er mai
-23 juillet
 
 28 février
 1985
+9 avril
+2007
 1er mai
 1989
 2 octobre
@@ -1255,14 +1257,13 @@ Corée (Sud)* c
 7 décembre 2004
 1er août
 1985
-23 octobre
-1984
 
 11
 
 22
 
 1984 A
+2007 A
 1989 A
 1982
 2001 A
@@ -1296,10 +1297,9 @@ Corée (Sud)* c
 2000 A
 2004 A
 1985 A
-1984 A
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Prévention de la pollution par les navires – prot. de 1978
 
@@ -1317,45 +1317,51 @@ réserve de ratification
 
 Entrée en vigueur
 
-Côte d'Ivoire c
+Corée (Sud)* c
+Côte d’Ivoire c
 Croatie c
 Cuba l
 Danemark* c
-Groenlandm
-Iles Féroén
+Groenland m
+Iles Féroé n
 Djibouti e
-Dominiquea
-Egyptec
-Equateurc
+Dominique a
+Egypte c
+El Salvador c
+Emirats arabes unis c
+Equateur c
 Espagne c
 Estonie c
 Etats-Unis* a b
 Finlande c
 France* c
-Gabonc
-Gambiec
-Géorgiec
-Ghanae
-Grècec
-Guatemalac
-Guinéec
-Guinée équatorialec
-Guyanac
+Gabon c
+Gambie c
+Géorgie c
+Ghana e
+Grèce c
+Guatemala c
+Guinée c
+Guinée équatoriale c
+Guyana c
 Honduras d l
-Hongriea
-Iles Marshallc
+Hongrie a
+Iles Cook
+Iles Marshall c
 Inde c
 Indonésie* e
 Iran d l
-Irlande a
+Irlande c
 Islande a b
 Israël f
 Italie ** c
-Jamaïquec
+Jamaïque c
 Japon* c
-Kazakhstanc
-Kenyac
+Jordanie a
+Kazakhstan c
 
+23 juillet
+1984 A
 5 octobre
 1987 A
 27 juillet
@@ -1372,6 +1378,9 @@ Kenyac
 2000 A
 7 août
 1986 A
+24 septembre 2008 A
+15 janvier
+2007 A
 18 mai
 1990 A
 6 juillet
@@ -1398,6 +1407,8 @@ Kenyac
 2001 A
 14 janvier
 1985 A
+12 mars
+2007 A
 26 avril
 1988 A
 24 septembre 1986 A
@@ -1416,10 +1427,12 @@ Kenyac
 1991 A
 9 juin
 1983 A
+2 juin
+2000 A
 7 mars
 1994 A
-15 décembre 1992 A
 
+23 octobre
 5 janvier
 8 octobre
 21 mars
@@ -1429,6 +1442,8 @@ Kenyac
 1er juin
 21 septembre
 7 novembre
+24 décembre
+15 avril
 18 août
 6 octobre
 16 mars
@@ -1446,6 +1461,7 @@ Kenyac
 10 mars
 21 novembre
 14 avril
+12 juin
 26 juillet
 24 décembre
 21 janvier
@@ -1456,9 +1472,10 @@ Kenyac
 2 octobre
 13 juin
 2 octobre
+2 septembre
 7 juin
-15 mars
 
+1984
 1988
 1991
 1993
@@ -1468,6 +1485,8 @@ Kenyac
 1990
 2000
 1986
+2008
+2007
 1990
 1984
 1992
@@ -1485,6 +1504,7 @@ Kenyac
 1998
 2001
 1985
+2007
 1988
 1986
 1987
@@ -1495,9 +1515,8 @@ Kenyac
 1983
 1991
 1983
+2006
 1994
-1993
-
 23
 
 0.814.288.2
@@ -1516,45 +1535,52 @@ réserve de ratification
 
 Entrée en vigueur
 
-Lettoniec
-Libanc
+Kenya c
+Kiribati c
+Koweït c
+Lettonie c
+Liban c
 Libéria a b
-Libyec
-Lituaniec
-Luxembourgc
-Madagascarc
+Libye c
+Lituanie c
+Luxembourg c
+Madagascar c
 Malaisie d l
-Malawic
-Maldivesd
-Maltea b
-Marocc
-Mauricec
-Mauritaniec
+Malawi c
+Maldives d
+Malte a b
+Maroc c
+Maurice c
+Mauritanie c
 Mexique d l
-Moldovac
-Monacoc
-Mongoliec
-Mozambiquec
+Moldova c
+Monaco c
+Mongolie c
+Monténégro c
+Mozambique c
 Myanmar e
-Namibiea b
-Nicaraguac
-Nigériac
-Norvège**c b
+Namibie a b
+Nicaragua c
+Nigéria c
+Norvège** c b
 Nouvelle-Zélande a o
 Oman* c
-Pakistanc
-Panamac
-Papouasie-Nouvelle-Guinéec
+Pakistan c
+Panama c
+Papouasie-Nouvelle-Guinée c
 Pays-Bas* ** c
 Antilles néerlandaises p
-Aruba p
-Pérouc
-Philippinesc
-Polognec
+Aruba q
+Pérou c
+Philippines c
+Pologne c
 Portugal c
-République dominicainec
-République tchèquec
+Qatar c
+République dominicaine c
 
+15 décembre
+5 février
+7 août
 20 mai
 18 juillet
 28 octobre
@@ -1573,6 +1599,7 @@ République tchèquec
 11 octobre
 20 août
 15 octobre
+3 juin
 9 novembre
 4 mai
 18 décembre
@@ -1591,9 +1618,12 @@ République tchèquec
 15 juin
 1er avril
 22 octobre
+8 mars
 24 juin
-19 octobre
 
+15 mars
+5 mai
+7 novembre
 20 août
 2 octobre
 2 octobre
@@ -1612,6 +1642,7 @@ République tchèquec
 11 janvier
 20 novembre
 15 janvier
+3 juin
 9 février
 4 août
 18 mars
@@ -1630,11 +1661,14 @@ République tchèquec
 15 septembre
 1er juillet
 22 janvier
+8 juin
 24 septembre
-1er janvier
 
 24
 
+1992 A
+2007 A
+2007 A
 1992 A
 1983 A
 1980
@@ -1653,6 +1687,7 @@ République tchèquec
 2005
 1992 A
 2003 A
+2006 S
 2005
 1988 A
 2002 A
@@ -1671,9 +1706,12 @@ République tchèquec
 2001 A
 1986
 1987
+2006 A
 1999 A
-1993 S
 
+1993
+2007
+2007
 1992
 1983
 1983
@@ -1693,6 +1731,7 @@ République tchèquec
 1992
 2004
 2006
+2006
 1988
 2003
 2001
@@ -1710,8 +1749,8 @@ République tchèquec
 2001
 1986
 1988
+2006
 1999
-1993
 
 Prévention de la pollution par les navires – prot. de 1978
 
@@ -1729,41 +1768,46 @@ réserve de ratification
 
 Entrée en vigueur
 
-Roumanie d l
+République tchèque c
+Roumanie r s
 Royaume-Uni* c
-Bermudes q
-Gibraltar q
-Ile de Man r
-Iles Cayman q
-Iles Falkland q
+Bermudes t
+Gibraltar t
+Ile de Man u
+Iles Cayman t
+Iles Falkland t
 Russie c
-Sainte-Luciec
+Sainte-Lucie c
 Saint-Kitts-et-Nevis* c
-Saint-Vincent-et-les Grenadinesc
-Salomon, Ilesc
-Samoac
-Sao Tomé-et-Principec
-Sénégalc
-Serbiec s
-Seychellese
-Sierra Leonec
+Saint-Vincent-et-les Grenadines c
+Salomon, Iles c
+Samoa c
+Sao Tomé-et-Principe c
+Sénégal c
+Serbie c v
+Seychelles e
+Sierra Leone c
 Singapour c
 Slovaquie c
-Slovéniec
-Sri Lankac
+Slovénie c
+Sri Lanka c
 Suède** c
-Suissec t
-Surinamec
-Syrie* e
-Togoc
-Tongac
-Trinité-et-Tobagoc
-Tunisiec
+Suisse c w
+Suriname c
+Syrie* c
+Tanzanie c
+Thaïlande c
+Togo c
+Tonga c
+Trinité-et-Tobago c
+Tunisie c
 Turquie d l
-Tuvaluc
-Ukrainec
-Uruguayc
+Tuvalu c
+Ukraine c
+Uruguay c
 
+19 octobre
+1993 S
 15 avril
 1993 A
 22 mai
@@ -1806,6 +1850,9 @@ Uruguayc
 15 décembre 1987 A
 4 novembre 1988 A
 9 novembre 1988 A
+23 juillet
+2008 A
+2 novembre 2007 A
 9 février
 1990 A
 1er février
@@ -1823,6 +1870,8 @@ Uruguayc
 30 avril
 1979 Si
 
+1er janvier
+1993
 15 juillet
 1993
 2 octobre
@@ -1871,6 +1920,9 @@ Uruguayc
 1989
 9 février
 1989
+23 octobre
+2008
+2 novembre 2008
 9 mai
 1990
 1er mai
@@ -1903,9 +1955,9 @@ Signature sans
 réserve de ratification
 (Si)
 
-Vanuatuc
+Vanuatu c
 Venezuela c
-Vietname
+Vietnam e
 
 13 avril
 29 juillet
@@ -1936,6 +1988,9 @@ q
 r
 s
 t
+u
+v
+w
 
 26
 
@@ -1955,9 +2010,9 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l'exception de celles
-de la Suisse. Les textes originaux peuvent être consultés sous: www.untreaty.un.org/ ou
-obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes originaux
+peuvent être consultés sous: www.untreaty.un.org/ ou obtenus à la DDIP/DFAE,
+Section des traités internationaux, 3003 Berne.
 Cet Etat a accepté les annexes III et V de la convention.
 Cet Etat n’a pas accepté l’annexe IV de la convention.
 Cet Etat a accepté les annexes III, IV et V de la convention.
@@ -1965,15 +2020,15 @@ Cet Etat a accepté l’annexe V de la convention.
 Cet Etat n’a pas accepté les annexes III, IV et V de la convention.
 Cet Etat n’a pas accepté les annexes IV et V de la convention.
 Cet Etat a accepté les annexes III et IV de la convention.
-Les annexes III et V s’appliquent à Hong Kong.
+Les annexes III, IV et V s’appliquent à Hong Kong.
 Du 11 avril 1985 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 20 juin 1997, la convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Les annexes III et V s’appliquent à Macao.
-Du 24 août 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
+Les annexes III, IV et V s’appliquent à Macao.
+Du 24 août 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
 est devenue une Région administrative spéciale (RAS) de la République populaire de
 Chine. En vertu de la déclaration chinoise du 10 déc. 1999, la convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
@@ -1981,7 +2036,10 @@ Cet Etat n’a pas accepté les annexes III et IV de la convention.
 Les annexes III et V s’appliquent également au Groenland.
 Les annexes III, IV et V s’appliquent également aux Iles Féroé.
 Cet Etat n’a pas accepté l’annexe IV de la convention, sauf pour l’Antarctique.
-Les annexes III et V s’appliquent également aux Antilles néerlandaises et Aruba.
+Les annexes III et V s’appliquent également aux Antilles néerlandaises.
+L’Annexe IV s’applique également à Aruba.
+Cet Etat n’a pas accepté l’annexe III de la convention
+Cet Etat a accepté les annexes IV et V de la convention.
 La ratification ne vaut que pour les annexes I, II, III et V de la convention.
 Les annexes I, II, III et V de la convention sont applicables également à l’Ile de Man.
 31.10.1980: Adhésion par la République fédérative socialiste de Yougoslavie.
