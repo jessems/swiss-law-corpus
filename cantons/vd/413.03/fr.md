@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "413.03"
 title: "LOI sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2cc00138-ad9c-43b7-b71f-444a72f5ac28/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/413.03?id=aec6188b-95c1-4e7b-9beb-2fab7d04c355"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21273"
 format: "portal-html"
 ---
@@ -21,9 +21,9 @@ LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu le projet de loi présenté par le Conseil d'Etat
 
-vu la loi fédérale du 19 avril 1978 sur la formation professionnelle
+vu la loi fédérale du 19 avril 1978 sur la formation professionnelle[^1]
 
-vu la loi du 19 septembre 1990 sur la formation professionnelle[^1]
+vu la loi du 19 septembre 1990 sur la formation professionnelle[^2]
 
 décrète
 
@@ -33,11 +33,11 @@ décrète
 
 <sup>1</sup> Sous le nom de "Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie (MEM)" (ci-après : la Fondation), il est créé une fondation de droit public, dont les buts sont d'utilité publique, dotée de la personnalité morale et placée sous la surveillance de l'Etat.
 
-<sup>2</sup> Le fonctionnement de la Fondation est fixé par le Conseil d'Etat par voie de règlement[^2] . Sa fortune est indépendante de celle de l'Etat.
+<sup>2</sup> Le fonctionnement de la Fondation est fixé par le Conseil d'Etat par voie de règlement[^3] . Sa fortune est indépendante de celle de l'Etat.
 
 ###### Art. 2 Buts de la Fondation
 
-<sup>1</sup> La Fondation fournit une aide financière aux entreprises pour leurs initiatives ne bénéficiant pas du soutien financier de l'Etat conformément aux articles 81 et suivants de la loi sur la formation professionnelle[^1] . Elle a notamment pour buts de :
+<sup>1</sup> La Fondation fournit une aide financière aux entreprises pour leurs initiatives ne bénéficiant pas du soutien financier de l'Etat conformément aux articles 81 et suivants de la loi sur la formation professionnelle[^2] . Elle a notamment pour buts de :
 
 - a. valoriser et développer la formation et le perfectionnement professionnels de façon à assurer l'expansion de la place industrielle vaudoise;
 - b. fournir un soutien financier aux centres interprofessionnels et interentreprises de formation professionnelle et de formation continue;
@@ -82,7 +82,7 @@ décrète
 
 <sup>1</sup> Sur demande des entreprises dont l'activité principale s'exerce hors des secteurs cités à l'article 5, le Conseil de fondation peut soumettre tout ou partie de leur masse salariale à la contribution prévue à l'article 4, alinéa 2, si elles emploient du personnel formé dans les métiers MEM et moyennant l'accord préalable des employés concernés ou des commissions du personnel. La demande peut être refusée par le Conseil de fondation lorsque les contributions réciproques des parties ne sont pas jugées équilibrées.
 
-<sup>2</sup> Le montant de la contribution est supporté en partie par les employeurs et en partie par les employés, conformément aux modalités fixées par le Conseil d'Etat par voie de règlement[^2] .
+<sup>2</sup> Le montant de la contribution est supporté en partie par les employeurs et en partie par les employés, conformément aux modalités fixées par le Conseil d'Etat par voie de règlement[^3] .
 
 ###### Art. 7 Montant de la contribution
 
@@ -94,19 +94,19 @@ décrète
 
 ###### Art. 9 Organe de perception
 
-<sup>1</sup> La contribution est perçue par l'administrateur de la Fondation, qui peut solliciter les caisses de compensation pour les allocations familiales, au sens de la loi sur les allocations familiales, pour obtenir tout renseignement permettant de déterminer la masse salariale des entreprises. Les caisses ont l'obligation de renseigner.
+<sup>1</sup> La contribution est perçue par l'administrateur de la Fondation, qui peut solliciter les caisses de compensation pour les allocations familiales, au sens de la loi sur les allocations familiales[^4], pour obtenir tout renseignement permettant de déterminer la masse salariale des entreprises. Les caisses ont l'obligation de renseigner.
 
 <sup>2</sup> A défaut de caisse compétente dans le canton, l'employeur est tenu de donner une procuration à sa caisse AVS en vue de l'autoriser à renseigner la Fondation.
 
-<sup>3</sup> Les modalités de la perception et du transfert des montants prélevés sur le capital de la Fondation sont fixées dans le règlement[^2] .
+<sup>3</sup> Les modalités de la perception et du transfert des montants prélevés sur le capital de la Fondation sont fixées dans le règlement[^3] .
 
 ###### Art. 10 Exemption et restitution
 
-<sup>1</sup> Les conditions d'exemption et de restitution sont fixées par le Conseil d'Etat par voie de règlement[^2] .
+<sup>1</sup> Les conditions d'exemption et de restitution sont fixées par le Conseil d'Etat par voie de règlement[^3] .
 
 ###### Art. 11 Couverture des frais de perception
 
-<sup>1</sup> Les frais administratifs liés à la perception de la taxe sont inclus dans la contribution. Le règlement fixe les modalités[^2] .
+<sup>1</sup> Les frais administratifs liés à la perception de la taxe sont inclus dans la contribution. Le règlement fixe les modalités[^3] .
 
 # Chapitre III Organisation
 
@@ -144,7 +144,7 @@ décrète
 - h. statuer sur les demandes d'exemption et de restitution conformément à l'article 10;
 - i. décider, le cas échéant, du versement et du montant de l'allocation forfaitaire à l'engagement d'un apprenti;
 - j. rendre les décisions de taxation d'office lorsqu'un employeur tenu de payer la contribution néglige, après sommation, de fournir les indications nécessaires à son calcul;
-- k. ouvrir action à l'encontre d'une entreprise ne respectant pas la présente loi ou son règlement d'exécution.
+- k. ouvrir action à l'encontre d'une entreprise ne respectant pas la présente loi ou son règlement d'exécution[^3].
 
 ###### Art. 17 b) administrateur
 
@@ -155,15 +155,15 @@ décrète
 - c. adresser les sommations aux employeurs qui ne remplissent pas les obligations prescrites;
 - d. procéder au recouvrement des créances.
 
-###### Art. 18 Voie de droit et force exécutoire[^3]
+###### Art. 18 Voie de droit et force exécutoire[^5]
 
-<sup>1</sup> Les décisions du Conseil de fondation rendues en application de l'article 16, lettres a, b, h, i et j peuvent faire l'objet d'un recours dans les 20 jours dès leur communication par écrit et motivé auprès du Département de la formation et de la jeunesse.
+<sup>1</sup> Les décisions du Conseil de fondation rendues en application de l'article 16, lettres a), b), h), i) et j) peuvent faire l'objet d'un recours au département en charge de la formation[^6].
 
-<sup>2</sup> Le règlement fixant la procédure de recours devant les autorités administratives inférieures est applicable.
+<sup>2</sup> La loi sur la procédure administrative[^7] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
-<sup>3</sup> Les décisions du Conseil de fondation sont assimilées à un jugement exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite pour dettes et faillite.
+<sup>3</sup> …
 
-<sup>4</sup> Les décisions rendues en première instance par le Chef du département peuvent faire l'objet d'un recours auprès de la Cour de droit administratif et public, conformément aux dispositions de la loi sur la juridiction et la procédure administrative (LJPA).
+<sup>4</sup> …
 
 # Chapitre IV Soutien financier
 
@@ -179,13 +179,13 @@ décrète
 
 ###### Art. 21 Conditions d'octroi du soutien financier
 
-<sup>1</sup> Les conditions d'octroi du soutien financier sont fixées par le Conseil d'Etat par voie de règlement[^2] .
+<sup>1</sup> Les conditions d'octroi du soutien financier sont fixées par le Conseil d'Etat par voie de règlement[^3] .
 
 # Chapitre V Dispositions finales
 
 ###### Art. 22 Disposition pénale
 
-<sup>1</sup> L'entreprise qui contrevient à la présente loi ou à ses dispositions d'exécution[^2] , soit notamment :
+<sup>1</sup> L'entreprise qui contrevient à la présente loi ou à ses dispositions d'exécution[^3] , soit notamment :
 
 celle qui élude ou tente d'éluder le paiement de ses contributions;
 
@@ -203,11 +203,11 @@ est passible d'amende, jusqu'à concurrence du double du montant de la contribut
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
-[^2]: Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie (BLV 413.03.1)
-[^3]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 4; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009; Abrogation Al. 3-4; entrée en vigueur au 01.01.2009)
-[^4]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[^5]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[^6]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^7]: Voir l'organigramme de l'Etat de Vaud
-[^8]: Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[^1]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^2]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^3]: Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie (BLV 413.03.1)
+[^4]: Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[^5]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 4; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009; Abrogation Al. 3-4; entrée en vigueur au 01.01.2009)
+[^6]: Voir l'organigramme de l'Etat de Vaud
+[^7]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^8]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
