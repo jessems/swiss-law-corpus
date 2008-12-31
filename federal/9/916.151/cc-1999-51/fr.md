@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Ordonnance du 7 décembre 1998 sur la production et la mise en circulation du matériel végétal de multiplication (Ordonnance sur le matériel de multiplication)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20081001-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du matériel végétal de multiplication
 916.151
 
 (Ordonnance sur les semences)
-du 7 décembre 1998 (Etat le 1er octobre 2008)
+du 7 décembre 1998 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 148a, al. 3, 159a, 160, al. 1 à 5, 161, 162, 164 et 177 de la loi du
@@ -397,7 +397,7 @@ alimentaire ou aliment pour animaux a été autorisée par les autorités compé
 
 5 Si les conditions définies à l’art. 148a LAgr sont remplies, l’office peut refuser
 d’octroyer une autorisation, assortir cette autorisation de charges ou de conditions,
-ou retirer l’autorisation d’une variété génétiquement modifiée déjà dans le commerce. 16
+ou retirer l’autorisation d’une variété génétiquement modifiée déjà dans le commerce.16
 
 Section 3
 Certification, production, mise en circulation et interdiction
@@ -583,7 +583,7 @@ génétiquement modifiée non autorisée et dont la compatibilité avec l’envi
 a été constatée selon l’ODE19 ou par une procédure étrangère équivalente effectuée
 dans des conditions comparables peut être mis en circulation sans autorisation,
 conformément à l’art. 9a, si:20
-a.21 les organismes génétiquement modifiés sont autorisés en vertu de l’art. 22 de
+a. 21 les organismes génétiquement modifiés sont autorisés en vertu de l’art. 22 de
 l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
 usuels22 lorsque la variété en question est destinée à la fabrication de denrées
 
@@ -747,65 +747,10 @@ graves.
 
 Section 4
 
-Aides financières pour la production de semences30
+…
 
-Art. 18
-
-Aides financières pour le maïs et les plantes fourragères31
-
-1 Afin de garantir une production indigène adéquate de semences de maïs et de
-
-plantes fourragères, l’office accorde des aides financières à des organisations aptes à
-promouvoir cet objectif.32
-2 Il décide sur requête de la répartition des aides financières entre les organisations
-intéressées et conclut avec celles-ci un contrat portant sur les prestations, les conditions et les charges liées à l’aide financière.
-3 Le plafond annuel des aides financières s’élève à:
-
-a.
-
-1 million de francs pour le maïs;
-
-b.
-
-300 000 francs pour les plantes fourragères.33
-
-Art. 18a34
-
-Aide financière pour les semences de soja
-
-1 En vue de garantir une production de semences de soja appropriée dans le pays,
-
-des aides financières peuvent être octroyées à des organisations qualifiées.
-2 L’office décide sur requête de la répartition des aides financières entre les organi-
-
-sations intéressées et conclut avec celles-ci un contrat portant sur les prestations, les
-conditions et les charges liées à l’aide financière.
-
-29
-30
-31
-32
-33
-34
-
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4921).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 333).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4921).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 333).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 333).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4921).
-
-11
-
-916.151
-
-Agriculture
+Art. 1830
+Art. 18a31
 
 Section 5
 
@@ -838,7 +783,22 @@ tient compte des prescriptions et des normes correspondantes des organisations
 internationales.
 2 Il peut confier aux autorités policières cantonales certaines tâches de contrôle.
 
+29
+30
+31
+
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4921).
+Abrogé par le ch. II de l’O du 25 juin 2008, avec effet au 1er janv. 2009 (RO 2008 3809).
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 4921). Abrogé par le ch. II de l’O
+du 25 juin 2008, avec effet au 1er janv. 2009 (RO 2008 3809).
+
+11
+
+916.151
 Art. 22
+
+Agriculture
 
 Compétences de l’office
 
@@ -859,23 +819,18 @@ circulation du matériel.
 
 taines tâches qui lui incombent. Les organisations de contrôle peuvent percevoir des
 émoluments équitables pour couvrir leurs frais.
-
-12
-
-916.151
-
-Semences
-
-Art. 2335
-Art. 23a36
+Art. 2332
+Art. 23a33
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-35
-36
+32
+33
+
+12
 
 Abrogé par le ch. IV 68 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
@@ -883,11 +838,3 @@ Introduit par le ch. I 5 de l’O du 19 nov. 2003 sur les modifications d’ordo
 à la loi sur le génie génétique (RO 2003 4793). Abrogé par le ch. IV 68 de l’O du
 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
-
-13
-
-916.151
-
-14
-
-Agriculture
