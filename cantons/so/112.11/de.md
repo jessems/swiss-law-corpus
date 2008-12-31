@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.11"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/78865/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/78866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15849"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über das Kantons- und
 Gemeindebürgerrecht
 (Bürgerrechtsgesetz)
-Vom 6. Juni 1993 (Stand 1. Januar 2006)
+Vom 6. Juni 1993 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 1
@@ -195,8 +195,41 @@ d) genügende Sprachkenntnisse zur Verständigung mit Behörden, Mitbürgerinnen
 e) die mit dem Bürgerrecht verbundenen Rechte und Pflichten kennen
 und verstehen;
 f) mit den örtlichen Lebensgewohnheiten vertraut sind.
-§ 16. Zuständigkeit
+bis 2
+
+§ 15 . ) Staatsbürgerliche Kurse
 1
+Ausländische Staatsangehörige, die sich um das Bürgerrecht bewerben,
+müssen als Voraussetzung für die Aufnahme ins Bürgerrecht einen Neubürgerkurs im Umfang von mindestens zwölf Stunden besuchen, welcher
+mit einer erfolgreich bestandenen Lernkontrolle abgeschlossen werden
+kann.
+2
+Vermittelt werden die in der Schweiz geltenden Grundwerte und Grundrechte, die demokratisch-rechtsstaatliche Ordnung sowie wirtschaftliche,
+kulturelle und politische Grundzüge der Schweiz, des Kantons und der
+Gemeinden.
+3
+Das Departement kann vom Besuch des Neubürgerkurses befreien, wenn
+die vorausgesetzten Kenntnisse auf andere Art nachgewiesen werden.
+4
+Der Kanton kann Neubürgerkurse und andere staatsbürgerliche Kurse
+mit Beiträgen unterstützen.
+
+________________
+1
+
+)
+)
+
+2
+
+4
+
+§ 14 Absatz 3 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
+bis
+§ 15 Fassung vom 3. September 2008 GBB.
+
+112.11
+§ 16. Zuständigkeit
 Das Kantonsbürgerrecht an ausländische Staatsangehörige wird vom
 Regierungsrat verliehen.
 2
@@ -204,22 +237,14 @@ Der Regierungsrat entscheidet auf Antrag der Fachkommission Bürgerrecht.
 3
 Die Fachkommission Bürgerrecht besteht aus sieben Mitgliedern, die
 nicht Beamte oder Beamtinnen bzw. Angestellte der kantonalen Verwaltung sind. Sie wird vom Regierungsrat gewählt und konstituiert sich selbst.
+1
+
 3. Verfahrenskosten
 § 17. Gebühr
 Wer das Kantonsbürgerrecht erhält, hat eine Gebühr zu bezahlen, welche
 die Verfahrenskosten deckt. Die Höhe der Gebühr legt der Kantonsrat im
 Gebührentarif fest.
 
-________________
-1
-
-)
-
-4
-
-§ 14 Absatz 3 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
-
-112.11
 C. Gemeindebürgerrecht
 § 18. Wohnsitzerfordernis
 Wer zwei Jahre in der Gemeinde Wohnsitz hat, kann ein Gesuch um Einbürgerung stellen, sofern die eidgenössischen und kantonalen Einbürgerungsvoraussetzungen erfüllt sind.
@@ -238,23 +263,16 @@ sowie ausländische Staatsangehörige zuständig ist.
 § 21. Gebühr
 Für die Erteilung oder Zusicherung des Gemeindebürgerrechts kann die
 Bürgergemeinde in einem rechtsetzenden Reglement eine Gebühr erheben, welche die Verfahrenskosten deckt.
+
+5
+
+112.11
 § 22. Wirkung
 Ausserkantonale schweizerische sowie ausländische Staatsangehörige
 erwerben das Gemeindebürgerrecht erst, wenn sie in das Kantonsbürgerrecht aufgenommen worden sind.
 1
 
 § 23. ... )
-
-________________
-1
-
-)
-
-§ 23 aufgehoben am 26. September 2006.
-
-5
-
-112.11
 Vierter Abschnitt
 
 Bürgerrechtsentlassung
@@ -272,13 +290,13 @@ entlassen, wenn sie das Bürgerrecht einer anderen Gemeinde besitzen.
 2
 Aus öffentlichen Mitteln unterstützte Personen, die mehrere Bürgerrechte besitzen, dürfen aus dem Bürgerrecht der Gemeinde nur entlassen
 werden, wenn die anderen Bürgergemeinden zustimmen.
-1
+2
 
 § 26. ) Ehegatten sowie durch eingetragene Partnerschaft verbundene
 Personen, Kinder und Jugendliche
 Für Ehegatten sowie eingetragene Partner und Partnerinnen, Kinder und
 Jugendliche gilt § 7 dieses Gesetzes sinngemäss.
-§ 27 Unentgeltlichkeit
+§ 27. Unentgeltlichkeit
 Die Entlassung aus dem Kantons- und dem Gemeindebürgerrecht ist kostenlos.
 
 Fünfter Abschnitt
@@ -286,14 +304,17 @@ Fünfter Abschnitt
 Feststellungsverfahren
 § 28. Zuständigkeit
 Wenn fraglich ist, ob eine Person das Kantons- oder ein Gemeindebürgerrecht besitzt, entscheidet der Regierungsrat.
-
 ________________
 1
 
 )
+)
+
+2
 
 6
 
+§ 23 aufgehoben am 26. September 2006.
 § 26 Fassung vom 28. Juni 2006 Eingetragene Partnerschaft.
 
 112.11
@@ -407,4 +428,5 @@ GS 87, 195 (BGS 125.12).
 GS 88, 186 (BGS 615.11).
 Inkrafttreten der Änderungen vom:
 - 24. September 2006 am 1. Januar 2006;
-- 28. Juni 2006 am 1. Januar 2006.
+- 28. Juni 2006 am 1. Januar 2006;
+- 3. September 2008 am 1. Januar 2009.
