@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.110"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2006-03-30"
-source: "https://www.lexfind.ch/tolv/15795/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/15798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3695"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ d) Überwachung der Revisionspflicht . . . . . . . . . . . . . . . . . . . . . .
 15
 
 1
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -303,15 +303,15 @@ Anhang 5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 leer
 
 3
-1. 5. 2006 73
+1. 1. 2009 81
 
 Energiegesetz: V
 
 772.110
 
-Verordnung zum Energiegesetz
+Verordnung zum Energiegesetz1)
 Vom 11. Mai 1999
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Energiegesetz (EnG) vom 9. September 19981), beschliesst:
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Energiegesetz (EnG) vom 9. September 19981a), beschliesst:
 
 A. Sparmassnahmen
 i. allgemeine bestimmungen
@@ -333,21 +333,22 @@ nach dem Stand der Technik zu planen und auszuführen.
 Soweit Gesetz und Verordnung nichts anderes bestimmen, gelten als
 Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen.
 3
-Das Baudepartement kann Richtlinien erlassen, soweit dies für den
-Vollzug dieser Verordnung notwendig ist.
-
+Das Departement für Wirtschaft, Soziales und Umwelt kann Richtlinien erlassen, soweit dies für den Vollzug dieser Verordnung notwendig ist.
 1)
 
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 82 (wirksam seit 1. 1. 2009, publiziert am
+18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 2 Abs. 3; 5 Abs. 1 und 5; 11 Abs. 1
+Einleitungssatz; 50 Abs. 1).
+1a)
 SG 772.100.
-§§ 1, 2, 3, 4, 6, 7, 8, 9, 13, 17, 19 samt Titel, 20 samt Titel, 21, 25b samt Titel, 26, 51,
-55 sowie die Anhänge 1–5 in der Fassung des RRB vom 21. 3. 2006 (wirksam
-seit 30. 3. 2006).
+2)
+§§ 1, 2, 3, 4, 6, 7, 8, 9, 13, 17, 19 samt Titel, 20 samt Titel, 21, 25b samt Titel, 26,
+51, 55 sowie die Anhänge 1–5 in der Fassung des RRB vom 21. 3. 2006 (wirksam seit 30. 3. 2006).
 3)
 § 2: Siehe Fussnote 2.
-2)
 
 5
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -362,8 +363,8 @@ zuführen will, kann vom Amt für Umwelt und Energie verpflichtet werden, den vo
 § 4.5) Werden für Erleichterungen und Ausnahmen im Wärmeschutz
 und in haustechnischen Anlagen wirtschaftliche Gründe geltend gemacht, so sind diese gemäss Norm SIA 480 «Wirtschaftlichkeitsberechnung für Investitionen im Hochbau» zu belegen. Dabei kommt die «erweiterte Wirtschaftlichkeitsrechnung» unter Berücksichtigung der externen Kosten zur Anwendung.
 5. Vereinbarung von Verbrauchszielen
-§ 5. Das Baudepartement kann mit Verbrauchern gemäss § 9 EnG
-mittel- und langfristige Energieverbrauchsziele festlegen.
+§ 5. Das Departement für Wirtschaft, Soziales und Umwelt kann mit
+Verbrauchern gemäss § 9 EnG mittel- und langfristige Energieverbrauchsziele festlegen.
 2
 Bei der Festlegung der Ziele werden die Effizienz der Energienutzung zum Zeitpunkt der Zielfestlegung, die zu erwartende Entwicklung der Technik und die zu erwartende wirtschaftliche Entwicklung
 des Verbrauchers berücksichtigt.
@@ -375,7 +376,8 @@ Für die Dauer der Vereinbarung ist der Verbraucher, mit Ausnahme
 der Einbaupflicht von Wärmerückgewinnungsanlagen, von der Einhaltung der §§ 6–19 der Verordnung enthoben.
 5
 Wenn die Energieverbrauchsziele in drei aufeinanderfolgenden Deklarationsperioden nicht eingehalten werden, kann die Vereinbarung
-vom Baudepartement aufgehoben werden.
+vom Departement für Wirtschaft, Soziales und Umwelt aufgehoben
+werden.
 
 4)
 5)
@@ -437,7 +439,7 @@ Norm SIA 380/1 «Thermische Energie im Hochbau».
 § 7: Siehe Fussnote 2.
 
 7
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -481,22 +483,22 @@ es müssen Rahmenprofile mit Gummiabdeckungen auf der Kaltseite
 verwendet werden.
 
 8)
-9)
-10)
-
-8
 
 § 8: Siehe Fussnote 2.
 § 9: Siehe Fussnote 2.
+10)
 § 10 Abs. 1 in der Fassung des RRB vom 21. 3. 2006 (wirksam seit 30. 3. 2006).
+9)
+
+8
 
 Energiegesetz: V
 
 772.110
 
 6. Erleichterungen
-§ 11. Das Baudepartement kann auf Gesuch hin Erleichterungen von
-den Anforderungen an den Wärmeschutz gewähren für:
+§ 11. Das Departement für Wirtschaft, Soziales und Umwelt kann auf
+Gesuch hin Erleichterungen von den Anforderungen an den Wärmeschutz gewähren für:
 a) Gebäude, die auf weniger als 10° C beheizt werden;
 b) Gebäude, die höchstens während drei Jahren beheizt werden (provisorische Nutzungen oder Bauten);
 c) denkmalpflegerisch schützenswerte Gebäude, falls das Erscheinungsbild beeinträchtigt würde;
@@ -523,7 +525,7 @@ Jahreswirkungsgrad nicht vermindert wird.
 Beim Ersatz von haustechnischen Anlagen müssen ausser den bisherigen Betriebsdaten auch allfällige energetische Verbesserungen berücksichtigt werden.
 
 9
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -591,7 +593,8 @@ Das Amt für Umwelt und Energie erteilt die Bewilligung wenn:
 a) die Sicherheit von Personen und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Heizung im Freien erfordert;
 b) bauliche Massnahmen (z. B. Überdachungen) und betriebliche
 Massnahmen (z. B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind; und
-c)14) die Heizung im Freien mit einer temperatur- und feuchtigkeitsabhängigen Regelung ausgerüstet ist.
+14)
+c) die Heizung im Freien mit einer temperatur- und feuchtigkeitsabhängigen Regelung ausgerüstet ist.
 3
 Von der Bewilligungspflicht ausgenommen sind Heizungen im
 Freien:
@@ -628,7 +631,7 @@ Abs. 4 beigefügt durch denselben RRB.
 15)
 
 11
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -679,13 +682,12 @@ von höchstens 30 °C arbeiten.
 
 17)
 
-18)
-
-12
-
 § 18: Abs. 1 und 3 in der Fassung des RRB vom 21. 3. 2006 (wirksam seit 30. 3.
 2006).
+18)
 § 19 samt Titel: Siehe Fussnote 2.
+
+12
 
 Energiegesetz: V
 
@@ -748,7 +750,7 @@ bis
 § 20 samt Titel: Siehe Fussnote 2.
 
 13
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -838,7 +840,7 @@ die Haustechnik-Bewilligung vollstreckbar ist.
 2000 (wirksam seit 1. 1. 2001, SG 730.110).
 
 15
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -939,7 +941,7 @@ wenn sie ihre Aufgaben trotz Mahnung mangelhaft erfüllen.
 § 29 Abs. 2 in der Fassung des RRB vom 21. 3. 2006 (wirksam seit 30. 3. 2006).
 
 17
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -1039,7 +1041,7 @@ Kosten.
 33)
 
 19
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -1124,7 +1126,7 @@ b) Bestimmung der Referenzpreise
 Werkkommission der Industriellen Werke Basel festgelegt. Der Referenzpreis entspricht der durchschnittlichen Vergütung für eine Stromlieferung, die mit saisonal und tageszeitlich konstanter Leistung erfolgt.
 
 21
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -1177,7 +1179,8 @@ Die Tarifzeiten, die Referenzpreise und die nach Tarifzeiten differenzierten Ver
 
 C. Fachkommission
 § 50. Der Regierungsrat wählt gemäss § 30 EnG auf Vorschlag des
-Baudepartementes eine beratende Fachkommission.
+Departements für Wirtschaft, Soziales und Umwelt eine beratende
+Fachkommission.
 2
 Die Fachkommission wird vom AUE geleitet und bei Bedarf von diesem einberufen.
 
@@ -1200,7 +1203,7 @@ verwenden (z. B. Raumvolumen oder -fläche).
 § 51: Siehe Fussnote 2.
 
 23
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -1287,7 +1290,7 @@ kann entlastete Bauten einer erneuten Überprüfung unterziehen;
 (z. B. Fussboden-, Decken- oder Warmluftheizungen).
 
 25
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -1416,7 +1419,7 @@ Tore (Türen grösser 4 m2)
 Anhang 1: Siehe Fussnote 2.
 
 27
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -1549,7 +1552,7 @@ Maximal zulässige UR-Werte von erdverlegten Leitungen in Abhängigkeit der Nenn
 DN
 
 20
-/ 4″
+/4″
 
 3
 
@@ -1557,7 +1560,7 @@ DN
 1″
 
 32
-/ 4″
+/4″
 
 5
 
@@ -1600,7 +1603,7 @@ UR-Wert = Wärmeverlust in Watt pro m Rohrlänge und pro K Temperaturdifferenz
 Anhang 3: Siehe Fussnote 2.
 
 29
-1. 5. 2006 73
+1. 1. 2009 81
 
 772.110
 
@@ -1701,4 +1704,4 @@ Das Amt für Umwelt und Energie stellt die Heizgradtage und Formulare zur Entlas
 Anhang 5: Siehe Fussnote 2.
 
 31
-1. 5. 2006 73
+1. 1. 2009 81
