@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.4"
 title: "Gesetz über die Ausübung des Anwaltsberufes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/69428/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/69430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13583"
 format: "pdf"
 ---
@@ -188,7 +188,7 @@ Anwälten entscheidet das Präsidium des Gerichts, das in der Sache geurteilt
 hat, im schriftlichen Verfahren über die Angemessenheit der Honorare.
 2
 
-Der Entscheid ist endgültig.
+...4
 
 V. Anwaltsregister und öffentliche Liste
 Art. 11
@@ -283,7 +283,7 @@ Verfahren
 1
 
 Das Verfahren richtet sich nach Art. 14 ff. BGFA. Im Übrigen gelten
-sinngemäss die Bestimmungen der Verwaltungsverfahrensverordnung4.
+sinngemäss die Bestimmungen der Verwaltungsverfahrensverordnung5.
 2
 Die Anwaltskommission ermittelt den Sachverhalt und erhebt die
 erforderlichen Beweise von Amtes wegen. Sie kann insbesondere Zeugen
@@ -326,13 +326,13 @@ Unerlaubte Titelverwendung
 Wer ohne Anwaltspatent in irgendeiner Weise den Titel einer Anwältin oder
 eines Anwalts oder eine entsprechende Berufsbezeichnung verwendet, die
 bestimmt oder geeignet ist, einen täuschenden Eindruck zu erwecken, wird
-mit Busse bis Fr. 10 000.– bestraft.5
+mit Busse bis Fr. 10 000.– bestraft.6
 2
 
 Vorbehalten ist die Bezeichnung als Patentanwältin oder Patentanwalt.
 
 Gesetz über die Ausübung des Anwaltsberufes
-Art. 236
+Art. 237
 
 134.4
 
@@ -391,7 +391,7 @@ Art. 26
 
 Änderung bisherigen Rechts
 
-Die Gebührenordnung für die Rechtspflege vom 28. September 19737 wird
+Die Gebührenordnung für die Rechtspflege vom 28. September 19738 wird
 wie folgt geändert:
 a. Art. 25a:
 Im Verfahren vor Obergericht als Aufsichtsbehörde über die Rechtspflege und über die Urkundspersonen beträgt die Gerichtsgebühr
@@ -415,14 +415,14 @@ Art. 27
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a. das Gesetz über die Ausübung des Anwaltsberufes vom 26. März 19998,
+a. das Gesetz über die Ausübung des Anwaltsberufes vom 26. März 19999,
 b. Art. 23 des Gesetzes über die Gerichtsorganisation vom 22. September
-19969.
+199610.
 Art. 28
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.10 Es unterliegt
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.11 Es unterliegt
 dem fakultativen Referendum.
 
 1
@@ -436,12 +436,23 @@ dem fakultativen Referendum.
 8
 9
 10
+11
 
 ABl 2002, 655 und 869; geändert durch das Einführungsgesetz zur Änderung des
 Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
+14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), und
+die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege
+(Übergangsrechtliche
+Anpassung
+von
+Erlassen)
+vom
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
 SR 935.61
 GDB 101
+Aufgehoben durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 4.)
 GDB 133.21
 Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 2. a.)
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 2. b.)
