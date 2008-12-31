@@ -4,8 +4,8 @@ sr: "173.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/686"
 title: "Reglement vom 26. September 2006 über die Entschädigungen in Verfahren vor dem Bundesstrafgericht"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/686/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-686-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/686/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-686-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ vor dem Bundesstrafgericht
 
 173.711.31
 
-vom 26. September 2006 (Stand am 21. November 2006)
+vom 26. September 2006 (Stand am 1. Januar 2009)
 
 Das Bundesstrafgericht,
 gestützt auf Artikel 15 Absatz 1 Buchstabe b des Strafgerichtsgesetzes
@@ -95,9 +95,18 @@ c.
 
 für Mittag- und Nachtessen: je 25 Franken;
 
-d.
+d.2
 
-für Übernachtungen einschliesslich Frühstück: 150 Franken pro Nacht.
+für Übernachtungen einschliesslich Frühstück: 170 Franken pro Nacht.
+
+3 Anstelle der Bahnkosten kann ausnahmsweise, insbesondere bei erheblicher Zeit-
+
+ersparnis, für die Benutzung des privaten Motorfahrzeuges eine Entschädigung
+ausgerichtet werden; der Kilometeransatz richtet sich nach Artikel 46 der Verordnung des EFD vom 6. Dezember 20013 zur Bundespersonalverordnung.4
+4 Wenn
+
+besondere Verhältnisse es rechtfertigen, kann anstelle der tatsächlichen
+Kosten nach Absatz 2 ein angemessener Pauschalbetrag vergütet werden.5
 
 Art. 5
 
@@ -115,6 +124,25 @@ und Anwältinnen der Bundeskasse Ersatz zu leisten haben.
 
 werden, deren Höhe die Verfahrensleitung festlegt.
 
+2
+3
+4
+5
+
+2
+
+Fassung gemäss Ziff. I des Beschlusses des BStrGer vom 18. Nov. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5959).
+SR 172.220.111.31
+Eingefügt durch Ziff. I des Beschlusses des BStrGer vom 18. Nov. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5959).
+Eingefügt durch Ziff. I des Beschlusses des BStrGer vom 18. Nov. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5959).
+
+Entschädigungen in Verfahren vor dem Bundesstrafgericht
+
+173.711.31
+
 2. Abschnitt:
 Entschädigungen an Zeugen und Zeuginnen sowie Auskunftspersonen
 Art. 6
@@ -127,13 +155,6 @@ Zeuginnen Anspruch auf ein Zeugengeld und auf Ersatz der notwendigen Auslagen.
 2 Zeugen und Zeuginnen aus einem anderen Kanton oder aus dem Ausland kann ein
 
 angemessener Vorschuss für die ihnen entstehenden Auslagen zugesprochen werden.
-
-2
-
-Entschädigungen in Verfahren vor dem Bundesstrafgericht
-
-173.711.31
-
 3 Zeugen und Zeuginnen, die sich durch ihre Aussagen einer strafbaren Handlung
 
 verdächtig machen, kann die Entschädigung einstweilen vorenthalten werden; werden sie einer strafbaren Handlung überführt, so verwirken sie den Anspruch auf
@@ -171,6 +192,9 @@ Auslagen
 1 Die Spesen werden auf Grund der tatsächlichen Kosten ausbezahlt. Dabei werden
 
 im Maximum vergütet:
+
+6
+
 a.
 
 für Reisen: die Kosten eines Bahnbilletts zweiter Klasse;
@@ -183,30 +207,38 @@ c.
 
 für Mittag- und Nachtessen: je 25 Franken;
 
-d.
+d.6
 
-für Übernachtungen einschliesslich Frühstück: 130 Franken pro Nacht.
+für Übernachtungen einschliesslich Frühstück: 170 Franken pro Nacht.
 
-2 Hat der Zeuge oder die Zeugin wegen Krankheit, Gebrechens, Alters oder aus
-
-anderen Gründen ein besonderes Transportmittel in Anspruch nehmen müssen, so
-sind die dafür erforderlichen Auslagen zu ersetzen. Bedürfen Zeugen oder Zeuginnen wegen besonderen Umständen einer Begleitung, so hat die Begleitung Anspruch
-auf die gleiche Entschädigung wie ein Zeuge oder eine Zeugin.
-3 Wo besondere Verhältnisse es rechtfertigen, können anstelle der Pauschalbeträge
-
-die effektiven Kosten vergütet werden.
-Art. 9
-
-Entschädigung an Auskunftspersonen
-
-Auskunftspersonen oder andere Dritte, die von Beweismassnahmen betroffen sind,
-werden wie Zeugen und Zeuginnen entschädigt.
+Fassung gemäss Ziff. I des Beschlusses des BStrGer vom 18. Nov. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5959).
 
 3
 
 173.711.31
 
 Eidgenössische richterliche Behörden
+
+1bis Anstelle der Bahnkosten kann ausnahmsweise, insbesondere bei erheblicher
+Zeitersparnis, für die Benutzung des privaten Motorfahrzeuges eine Entschädigung
+ausgerichtet werden; der Kilometeransatz richtet sich nach Artikel 46 der Verordnung des EFD vom 6. Dezember 20017 zur Bundespersonalverordnung.8
+2 Hat der Zeuge oder die Zeugin wegen Krankheit, Gebrechens, Alters oder aus
+
+anderen Gründen ein besonderes Transportmittel in Anspruch nehmen müssen, so
+sind die dafür erforderlichen Auslagen zu ersetzen. Bedürfen Zeugen oder Zeuginnen wegen besonderen Umständen einer Begleitung, so hat die Begleitung Anspruch
+auf die gleiche Entschädigung wie ein Zeuge oder eine Zeugin.
+3 Wenn
+
+besondere Verhältnisse es rechtfertigen, kann anstelle der tatsächlichen
+Kosten nach Absatz 1 ein angemessener Pauschalbetrag vergütet werden.9
+
+Art. 9
+
+Entschädigung an Auskunftspersonen
+
+Auskunftspersonen oder andere Dritte, die von Beweismassnahmen betroffen sind,
+werden wie Zeugen und Zeuginnen entschädigt.
 
 3. Abschnitt:
 Entschädigung an Sachverständige, Übersetzer und Dolmetscher
@@ -229,7 +261,24 @@ werden.
 4 Für Reise- und Verpflegungsentschädigung und für weitere Auslagen der Sachver-
 
 ständigen gelten, soweit nichts anderes vereinbart, die Ansätze gemäss Artikel 4.
+
+7
+8
+9
+
+4
+
+SR 172.220.111.31
+Eingefügt durch Ziff. I der V des BStrGer vom 18. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5959).
+Fassung gemäss Ziff. I der V des BStrGer vom 18. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5959).
+
+Entschädigungen in Verfahren vor dem Bundesstrafgericht
+
 Art. 11
+
+173.711.31
 
 Entschädigung an Dolmetscher und Übersetzer
 
@@ -251,12 +300,18 @@ soweit nichts anderes vereinbart, die Ansätze gemäss Artikel 8.
 
 4. Abschnitt: Schlussbestimmung
 Art. 12
-1 Das Reglement vom 11. Februar 20042 über die Entschädigungen in Verfahren vor
-dem Bundesstrafgericht wird aufgehoben.
+1 Das Reglement vom 11. Februar 200410 über die Entschädigungen in Verfahren
+vor dem Bundesstrafgericht wird aufgehoben.
 2 Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
-2
-
-4
+10
 
 [AS 2004 1581]
+
+5
+
+173.711.31
+
+6
+
+Eidgenössische richterliche Behörden
