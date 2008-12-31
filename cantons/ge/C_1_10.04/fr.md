@@ -3,15 +3,15 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174367/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/174369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
 
 Règlement d’application de l’article 16 de la loi
 sur l’instruction publique
-(RLIP-16)
+(RIP-16)
 
 C 1 10.04
 
@@ -32,11 +32,10 @@ Art. 3 Activités propres du département
 Le département développe dans les 3 ordres d’enseignement des activités d’éveil et d’éducation dans les domaines concernés.
 Art. 4 Buts
 1 L’enseignement de base de la musique, de la danse, de la rythmique et de l’art dramatique vise à former des amateurs de qualité.
-2 Dans les filières professionnelles, la formation vise à préparer les élèves à l’exercice d’un métier.
-3 Les activités développées par le département visent à initier les élèves à la musique et à développer leur sensibilité artistique.
+2 Les activités développées par le département visent à initier les élèves à la musique et à développer leur sensibilité artistique. (2)
 Art. 5 Coordination – commission générale pour l’enseignement de la musique
 1 Le département veille à la cohérence entre toutes les tâches déléguées ou subventionnées et ses propres activités. A cet effet. une commission générale pour l’enseignement de la
-musique (ci-après : commission) est consultée. La commission dépend du secrétariat général du département.
+musique (ci-après : la commission) est consultée. La commission dépend du secrétariat général du département.
 2 La commission se compose de représentants des 3 ordres d’enseignement et des représentants des organismes visés aux articles 1 et 2 du présent règlement.
 3 La commission édicte son règlement d’organisation.
 
@@ -75,7 +74,7 @@ populaire de musique et de l’Institut Jaques-Dalcroze (ci-après : les trois �
 2 Il est chargé de coordonner, rationaliser et orienter l’enseignement non professionnel des 3 écoles dans les domaines de la musique, de la danse, de la rythmique et de l’art
 dramatique.
 3 Chaque école est représentée par 4 personnes au conseil mixte, soit un membre de son conseil de fondation, son directeur, son administrateur et un représentant du corps
-professoral. Chaque délégué dispose d’une voix. Le département délègue 2 représentants, dont un est rattaché au service cantonal de la culture(2). Ceux-ci assistent aux séances sans
+professoral. Chaque délégué dispose d’une voix. Le département délègue 2 représentants, dont un est rattaché au service cantonal de la culture(3). Ceux-ci assistent aux séances sans
 disposer du droit de vote.
 4 Les décisions du conseil mixte sont prises conformément à son règlement d’organisation. Toutefois, pour la conclusion et la modification du mandat de prestations selon l’article 12,
 alinéa 2, du présent règlement, la répartition des subventions entre les 3 écoles et la modification du règlement d’organisation du conseil mixte, chaque école dispose d’une seule voix
@@ -95,17 +94,12 @@ h) la formation continue commune.
 2 Le conseil mixte conclut avec le département un mandat de prestations. Dans ce cadre, il a pour tâche de répartir entre les 3 écoles la subvention accordée par le département.
 3 Le conseil mixte est l’interlocuteur de la commission générale pour l’enseignement de la musique.
 
-Chapitre V Enseignement professionnel
-Art. 13 Principes
-1 L’enseignement professionnel est sanctionné par un diplôme donnant accès à la pratique et à l’enseignement professionnels.
-2 L’accord intercantonal sur la reconnaissance des diplômes de fin d’études du 18 février 1993 s’applique aux formations dans les domaines de la musique et des autres arts.
-3 Toute ouverture ou modification de filière de formation ou de programme est préalablement approuvée par le département.
-Art. 14 Coopération
-Dans le cadre de l’enseignement professionnel, le département et les organismes privés coopèrent avec les autres entités au niveau romand, suisse et transfrontalier.
+Chapitre V(2)
+[Art. 13, 14] (2)
 
 Chapitre VI Surveillance
 Art. 15(1) Secrétariat général du département
-Le secrétariat général du département, par délégation au service cantonal de la culture (2), veille à l'application du présent règlement.
+Le secrétariat général du département, par délégation au service cantonal de la culture (3), veille à l'application du présent règlement.
 
 RSG
 
@@ -124,11 +118,14 @@ Entrée en vigueur
 11.06.1998
 
 04.10.2004
+27.08.2008
 11.11.2008
 
 01.10.2004
+01.01.2009
 11.11.2008
 
 Modifications :
 1. n.t. : 15
-2. n.t. : rectification selon 7C/1, B 2 05 (11/3, 15)
+2. a. : 4/2 (d.: 4/3 >> 4/2), chap. V, 13, 14
+3. n.t. : rectification selon 7C/1, B 2 05 (11/3, 15)
