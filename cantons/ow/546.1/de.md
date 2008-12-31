@@ -1,505 +1,414 @@
 ---
 jurisdiction: "OW"
 number: "546.1"
-title: "Gesetz über den Schutz gegen Feuer und andere Naturgewalten"
+title: "Gesetz über den vorbeugenden Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67791/de"
+version: "2009-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.1/versions/1721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13213"
-format: "pdf"
+format: "lexwork"
 ---
 
 546.1
-Gesetz
-über den Schutz gegen Feuer und andere
-Naturgewalten (Feuerschutzgesetz)
-vom 30. November 19801
 
-Das Volk des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 24 und 44 der Kantonsverfassung vom 19. Mai 19682,
-als Gesetz:
+Gesetz<br>über den vorbeugenden Brandschutz und die Feuerwehr
 
-I. Allgemeine Bestimmungen
-Art. 1
+(Feuerwehrgesetz, FeWG)
 
-Zweck
+vom 23.10.2008 (Stand 01.01.2009)
 
-Das Feuerschutzgesetz bezweckt die Sicherstellung der Massnahmen zur
-Verhütung und Bekämpfung von Bränden und Explosionen sowie Schäden
-durch Naturgewalten und regelt die Organisation der Feuerwehren.3
-Art. 2
-1
+Der Kantonsrat des Kantons Obwalden,
 
-Zuständigkeit
+gestützt auf Artikel 24, 44 und 60 der Kantonsverfassung vom 19. Mai 1968[^1],
 
-Die Feuerpolizei ist Aufgabe der Einwohnergemeinden.
+beschliesst:
 
-2
+# 1. Allgemeine Bestimmungen
 
-Aufgabe des Kantons ist die Überwachung und Koordination der
-feuerpolizeilichen Massnahmen sowie der Organisation der Feuerwehren in
-den Gemeinden.
-3
+###### Art. 1 Zweck
 
-Der Kantonsrat bestimmt durch Verordnung die feuerpolizeilichen Organe
-und ihre Zuständigkeit.
-Art. 3
-1
+<sup>1</sup> Dieses Gesetz bezweckt Personen, Tiere, Sachen und die Umwelt vor Feuer, Rauch und Explosionen zu schützen.
 
-Zusammenarbeit der Gemeinden
+<sup>2</sup> Es stellt den Einsatz der Feuerwehr bei Bränden, Explosionen, Elementarereignissen, Unfällen mit Verkehrsmitteln und bei der Freisetzung schädlicher und gefährlicher Stoffe sicher.
 
-Die Gemeinden können feuerpolizeiliche Aufgaben gemeinsam erfüllen.
+# 2. Vorbeugender Brandschutz
 
-2
+###### Art. 2 Begriff
 
-Der Regierungsrat kann Gemeinden zur Zusammenarbeit verhalten, wenn
-nur dadurch eine zweckmässige Erfüllung feuerpolizeilicher Aufgaben
-gewährleistet werden kann.
-Art. 4
+<sup>1</sup> Vorbeugender Brandschutz umfasst alle präventiven Massnahmen zum Schutz von Personen, Tieren und Sachen vor den Gefahren und Auswirkungen von Bränden und Explosionen.
 
-Beiträge der Feuerversicherungsgesellschaften
+###### Art. 3 Brandschutzvorschriften
 
-1
+<sup>1</sup> Die Brandschutzvorschriften legen die beim Bau und Betrieb von Bauten und Anlagen zu beachtenden Sicherheitsstandards fest.
 
-Die Feuerversicherungsgesellschaften haben jährlich einen nach
-Massgabe der Versicherungssummen berechneten Beitrag an den Kanton
-zu entrichten.
-2
+<sup>2</sup> Als kantonale Brandschutzvorschriften gelten die Brandschutzvorschriften der Vereinigung kantonaler Feuerversicherungen (VKF)[^2].
 
-Den Beitragssatz und die Mindestleistung legt der Kantonsrat durch
-Verordnung fest.
-3
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen; er kann andere Vorschriften von Fachinstanzen für verbindlich erklären oder eigene erlassen.
 
-Der Regierungsrat regelt die Einzelheiten mit den Gesellschaften in einem
-Vertrag.
-4
-Die Beiträge der Feuerversicherungsgesellschaften werden für
-Massnahmen verwendet, die dem Zweck dieses Gesetzes entsprechen.
+###### Art. 4 Baulicher Brandschutz a. Bewilligungspflicht
 
-Feuerschutzgesetz
+<sup>1</sup> Im Rahmen des Baubewilligungsverfahrens unterstehen der feuerpolizeilichen Bewilligungspflicht:
 
-546.1
+- a. Neubauten;
+- b. wesentliche bauliche oder betriebliche Änderungen an bestehenden Bauten und Anlagen.
 
-II. Brandverhütung
-Art. 5
+###### Art. 5 b. Zuständigkeit
 
-Bewilligungspflicht
+<sup>1</sup> Die Einwohnergemeinde erteilt die feuerpolizeiliche Bewilligung für Bauten und Anlagen mit normalem Brandrisiko und/oder geringer Personengefährdung.
 
-1
+<sup>2</sup> Der Kanton erteilt die feuerpolizeiliche Bewilligung für alle Bauten und Anlagen mit erhöhtem Brandrisiko und/oder grosser Personengefährdung sowie für alle gewerblichen oder industriellen Bauten und Anlagen. Er kann von der Bauherrschaft die Erarbeitung eines Brandschutzkonzeptes verlangen.
 
-Bauten und Feuerungsanlagen sind nach den Regeln der Baukunde so zu
-erstellen und feuergefährliche Tätigkeiten so durchzuführen, dass eine
-Brand- oder Explosionsgefahr vermieden wird.
-2
+<sup>3</sup> Der Regierungsrat bezeichnet in Ausführungsbestimmungen die Bauten und Anlagen mit normalem bzw. erhöhtem Brandrisiko und geringer bzw. grosser Personengefährdung.
 
-Der Kantonsrat regelt durch Verordnung, welche Bauten und Anlagen
-sowie Tätigkeiten der feuerpolizeilichen Bewilligungspflicht unterstellt sind
-sowie das Bewilligungsverfahren.
-Art. 6
+###### Art. 6 c. Periodische Kontrollen
 
-Brandschutzkontrolle
+<sup>1</sup> Die Einwohnergemeinde kann die Bauten und Anlagen gemäss Art. 5 Abs. 1 dieses Gesetzes kontrollieren.
 
-1
+<sup>2</sup> Der Kanton kontrolliert alle übrigen Bauten und Anlagen. Er kann von der Eigentümer- oder Nutzerschaft die Erstellung fachtechnischer Gutachten verlangen.
 
-Die
-Gemeinden
-sind
-zu
-Brandschutzkontrolle verpflichtet.
+###### Art. 7 Unterhaltspflicht
 
-regelmässiger
+<sup>1</sup> Die Eigentümer- oder die Nutzerschaft von Bauten und Anlagen muss die Feuerungsanlagen sowie die Einrichtungen des technischen Brandschutzes (insbesondere Brandmelde- und Löscheinrichtungen) sachgerecht unterhalten und dies belegen können.
 
-und
+###### Art. 8 Kaminfegerdienst a. Kontroll- und Reinigungspflicht
 
-sachgerechter
+<sup>1</sup> Die Gebäudeeigentümerin oder der Gebäudeeigentümer ist verpflichtet, Feuerungsanlagen periodisch von einer Kaminfegerin oder einem Kaminfeger, die bzw. der im Kanton zugelassen ist, kontrollieren und soweit notwendig reinigen zu lassen.
 
-2
+<sup>2</sup> Die Gebäudeeigentümerin oder der Gebäudeeigentümer muss die Kontrolle und Reinigung belegen können.
 
-Der
-Kantonsrat
-regelt
-die
-Mindestanforderungen
-Brandschutzkontrolle durch Verordnung.
+<sup>3</sup> Im Unterlassungsfall ordnet der Kanton Kontrolle und Reinigung an.
 
-an
+<sup>4</sup> Die Gebäudeeigentümerin oder der Gebäudeeigentümer trägt die Kosten.
 
-die
+###### Art. 9 b. Zulassung
 
-3
-Die kantonalen Feuerpolizeiorgane sind berechtigt, den Gemeinden
-Weisungen zu erteilen.
+<sup>1</sup> Kaminfegerinnen und Kaminfeger bedürfen zur selbstständigen Berufsausübung einer kantonalen Zulassung (Bewilligung). Die Zulassung kann mit Auflagen verbunden werden.
 
-Art. 7
+<sup>2</sup> Die Zulassung wird erteilt, wenn:
 
-Kaminfegerdienst
+- a. die gesuchstellende Person über das Meisterdiplom des Schweizerischen Kaminfegerverbandes verfügt oder den Nachweis einer gleichwertigen Ausbildung erbringt;
+- b. bei ausserkantonalen Gesuchstellenden der betreffende Kanton Gegenrecht hält.
 
-1
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, das Zulassungsverfahren sowie die Pflichten und Rechte der Kaminfegerinnen und Kaminfeger, insbesondere Tarifvorschriften, die Reinigungspflicht im ganzen Kantonsgebiet und das Vorgehen bei Mängeln, in Ausführungsbestimmungen.
 
-Die Gemeinden sorgen für einen zweckmässigen Kaminfegerdienst.
+###### Art. 10 Gefährliche Stoffe und Waren
 
-2
+<sup>1</sup> Der Kanton kontrolliert die gewerblichen und industriellen Betriebe, welche feuergefährliche Stoffe und Waren herstellen, verarbeiten, lagern oder mit ihnen handeln.
 
-Der Kantonsrat regelt den Kaminfegerdienst durch Verordnung.
+<sup>2</sup> Er kann Massnahmen anordnen, wenn die Gefährdung dies erfordert.
 
-Art. 8
+###### Art. 11 Mitwirkungspflicht
 
-Weitere Vorschriften
+<sup>1</sup> Die Eigentümerin oder der Eigentümer bzw. die Nutzerin oder der Nutzer sind verpflichtet, den Kontrollorganen Zutritt zu gewähren.
 
-Der Kantonsrat erlässt durch Verordnung weitere Vorschriften über die
-Brandverhütung.
+###### Art. 12 Mängel
 
-III. Brandbekämpfung
-Art. 9
+<sup>1</sup> Werden Mängel festgestellt, so ordnet die zuständige Stelle unter Ansetzung einer Frist deren Behebung an.
 
-Grundsätze
+<sup>2</sup> Werden die Mängel innert der angesetzten Frist nicht behoben, so kann die zuständige Behörde die Ersatzvornahme anordnen oder die Benützung der Bauten und Anlagen bis zur Mängelbehebung untersagen.
 
-Der Kantonsrat legt durch Verordnung die Grundsätze des Alarmierens,
-Rettens und Löschens fest.
-Art. 10
+<sup>3</sup> Bei unmittelbarer Brand- oder Explosionsgefahr ordnet die zuständige Stelle Sofortmassnahmen an.
 
-Feuerwehr
+<sup>4</sup> Die Kosten sind von der Person zu tragen, welche für die Mängel verantwortlich ist.
 
-1
+###### Art. 13 Erhöhte Brandgefahr
 
-Jede Einwohnergemeinde hat eine
-unterhalten, auszubilden und auszurüsten.
+<sup>1</sup> Besteht bei Trockenheit oder Wasserknappheit bzw. bei Veranstaltungen oder Anlässen eine erhöhte Brandgefahr oder ist eine solche zu befürchten, so hat die Einwohnergemeinde Massnahmen anzuordnen.
 
-zweckmässig
+<sup>2</sup> Betrifft die Brandgefahr mehrere Gemeinden, so ordnet der Kanton Massnahmen an.
 
-zu
+# 3. Feuerwehr
 
-Organisation, Ausrüstung und Ausbildung haben sich nach
-Empfehlungen des Schweizerischen Feuerwehrverbandes und
-Weisungen der kantonalen Feuerpolizeiorgane zu richten.
+###### Art. 14 Begriff
 
-den
-den
+<sup>1</sup> Die Feuerwehr umfasst:
 
-2
+- a. die Gemeindefeuerwehr;
+- b. die Gemeindefeuerwehr mit Stützpunktaufgaben;
+- c. die Betriebsfeuerwehr;
+- d. die Löschgruppe.
 
-Feuerwehr
+###### Art. 15 Aufgaben des Kantons a. im Allgemeinen
 
-3
+<sup>1</sup> Der Kanton:
 
-Der Kanton fördert die Ausbildung der Feuerwehren. Er führt die Grundund Wiederholungskurse für die Feuerwehrkader und die Spezialisten durch.
-Art. 10a4
+- a. koordiniert, regelt und überwacht die Organisation, die Ausrüstung, die Ausbildung und den Einsatz der Gemeindefeuerwehr;
+- b. ist für die Erfüllung der Stützpunktaufgaben verantwortlich.
 
-Stützpunktaufgaben
+###### Art. 16 b. Stützpunktaufgaben
 
-1
-Der Regierungsrat bezeichnet die für Stützpunktaufgaben geeigneten
-Gemeindefeuerwehren und legt deren Aufgaben sowie Einsatzmittel fest.
-2
-Stützpunktaufgaben beinhalten die Bekämpfung von speziellen Schadenereignissen wie Öl-, Chemie- und Strahlenunfälle sowie Unfälle auf
+<sup>1</sup> Stützpunktaufgaben umfassen insbesondere:
 
-Feuerschutzgesetz
+- a. die Hilfeleistung bei Unfällen mit Verkehrsmitteln;
+- b. die Unterstützung der Gemeindefeuerwehr:
+  -  bei Verschmutzung durch Mineralölprodukte,
+  -  mit schweren Rettungs- und Spezialgeräten.
 
-546.1
+<sup>2</sup> Der Regierungsrat:
 
-Strassen, Bahnanlagen und in Tunnels. Der Einsatz von schweren
-Rettungs- und Löschgeräten kann ebenfalls als Stützpunktaufgabe
-bezeichnet werden.
-3
+- a. überträgt Stützpunktaufgaben an eine oder mehrere Gemeindefeuerwehren in Absprache mit dem zuständigen Einwohnergemeinderat. Er regelt Einsatz, Organisation, Aufgaben und Ausrüstung sowie die Kostenbeteiligung des Kantons;
+- b. kann die Erfüllung von Stützpunktaufgaben mit interkantonalen Vereinbarungen sicherstellen.
 
-An die Anschaffungskosten von Einsatzmitteln, die für Stützpunktaufgaben
-Verwendung finden, leistet der Kanton einen Kostenanteil, welcher vom
-Regierungsrat festgelegt wird. Der Kostenanteil richtet sich primär nach dem
-Verwendungszweck.
-Art. 11
+###### Art. 17 Aufgaben der Einwohnergemeinden a. im Allgemeinen
 
-Löschmittel
+<sup>1</sup> Jede Einwohnergemeinde bildet und unterhält eine Gemeindefeuerwehr.
 
-1
-Die Einwohnergemeinden haben für genügend Löschwasser und für
-andere Löschmittel zu sorgen.
-2
-Eigentümer
-von
-Löscheinrichtungen,
-Löschwasser
-oder
-Speziallöschmitteln sind verpflichtet, diese im Brandfall zur Verfügung zu
-stellen. Die Abgabe von Speziallöschmitteln erfolgt gegen gleichwertigen
-Ersatz oder volle Entschädigung.
-3
+<sup>2</sup> Sie trägt deren Kosten, soweit diese nicht durch Dritte finanziert werden.
 
-Für Bauten und Anlagen, welche die Bereitstellung besonders kostspieliger
-Spezialgeräte und Löschmittel durch die Gemeinde erfordern, können vom
-Eigentümer angemessene Beiträge erhoben werden.
-Art. 12
+###### Art. 18 b. Gemeindefeuerwehr
 
-Aufgaben und Rechte
+<sup>1</sup> Der Leistungsauftrag der Gemeindefeuerwehr umfasst folgende Elemente:
 
-1
+- a. Kernauftrag:
+  -  sie rettet bei Bränden, Explosionen sowie bei Ereignissen, welche durch schädliche Stoffe verursacht werden, Personen und Tiere und schützt bedrohte Personen, Tiere, Sachen und die Umwelt,
+  -  sie rettet bei Elementarereignissen (Naturkatastrophen) Personen und Tiere und trägt zur Schadenminderung in der Akutphase bei;
+- b. Hilfeleistungen:
+  -  sie trifft Sofortmassnahmen bei Verschmutzung durch Mineralölprodukte und bei Wasseraustritt,
+  -  sie kann für technische Hilfeleistungen beigezogen werden;
+- c. Dienstleistungen: Sie kann durch die Einwohnergemeinde bei Dienstleistungen eingesetzt werden, sofern ein Einsatz gemäss Buchstabe a oder b nicht beeinträchtigt wird;
+- d. Hilfe in Notlagen: Sie kann durch die Einwohnergemeinde in Notlagen, die nicht unter Buchstabe a fallen, eingesetzt werden;
+- e. Nachbarhilfe: Sie hat auf Verlangen Nachbarhilfe bei Einsätzen nach Buchstabe a und b zu leisten.
 
-Die Feuerwehr leistet unverzüglich Hilfe bei Feuergefahr und in
-Brandfällen.
-2
+<sup>2</sup> Bei Hilfeleistung einer Nachbargemeinde hat die unterstützte Gemeinde zu vergüten:
 
-Sie kann auch zur Hilfeleistung bei anderen Schaden- und Unglücksfällen,
-insbesondere für die Wasser- und Ölwehr, sowie für die Verkehrsregelung
-aufgeboten werden.
-3
+- a. die Kosten für Verbrauchs- und beschädigtes Material;
+- b. die zusätzlichen Kosten, verursacht durch länger dauernde Einsätze;
+- c. den Sold für Angehörige der Stützpunktdetachemente gemäss dem Ansatz der hilfeleistenden Feuerwehr.
 
-Sie hat auf Verlangen in Nachbargemeinden Hilfe zu leisten.
+###### Art. 19 Betriebsfeuerwehr, Löschgruppe
 
-4
-Sie ist berechtigt, bei Einsätzen öffentliche und private Grundstücke zu
-benützen, geeignete Lokale zur Unterbringung geretteter Personen und
-Sachen in Anspruch zu nehmen und von Motorfahrzeugbesitzern zu
-verlangen, dass diese ihr Fahrzeug zur Verfügung stellen.
+<sup>1</sup> Wenn die Brandgefahr, die Personenbelegung oder der Standort dies erfordern, können:
 
-Art. 135
+- a. industrielle und gewerbliche Betriebe durch die Einwohnergemeinde verpflichtet werden, eine Löschgruppe zu bilden;
+- b. grössere Betriebe durch den Kanton verpflichtet werden, eine Betriebsfeuerwehr aufzustellen und zu unterhalten.
 
-Kostenersatz
+<sup>2</sup> Der Betrieb trägt die Kosten. Der Kanton kann sich daran beteiligen.
 
-1
+<sup>3</sup> Der Kanton regelt die Zusammenarbeit der Betriebsfeuerwehr mit der Gemeindefeuerwehr.
 
-Die Hilfeleistung der Feuerwehr ist in der Regel unentgeltlich. Die
-Gemeinde kann die Kosten von Einsätzen besonders kostspieliger und
-spezieller Geräte sowie die Kosten eines länger dauernden Einsatzes ganz
-oder teilweise auf die am Einsatz Interessierten abwälzen.
+###### Art. 20 Löschmittel, Löscheinrichtungen
 
-2
-Bei Hilfeleistung einer Nachbargemeinde hat die Gemeinde dieser zu
-vergüten:
-a. die Kosten von Einsätzen besonders kostspieliger und spezieller Geräte,
-b. die Kosten eines länger dauernden Einsatzes,
-c. das Verbrauchsmaterial,
-d. das beim Einsatz beschädigte Material.
-3
+<sup>1</sup> Die Einwohnergemeinden haben für genügend Löschwasser, Löscheinrichtungen und andere Löschmittel zu sorgen.
 
-Bei Hilfeleistung durch eine Gemeindefeuerwehr mit Stützpunktaufgaben
-hat die Gemeinde dieser zusätzlich die Soldentschädigung gemäss Ansatz
-der hilfeleistenden Gemeindefeuerwehr mit Stützpunktaufgaben zu
-vergüten.
-4
+<sup>2</sup> Erfordern Bauten und Anlagen die Bereitstellung besonders kostspieliger Spezialgeräte und Löschmittel, so kann die Einwohnergemeinde von der Eigentümerin oder vom Eigentümer angemessene Beiträge erheben.
 
-Auf Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche oder
-grobfahrlässige rechtswidrige Handlung oder Unterlassung nötig gemacht
-oder veranlasst haben, kann für alle Auslagen aus dem Einsatz Rückgriff
-genommen werden.
+###### Art. 21 Ausbildung
 
-Feuerschutzgesetz
+<sup>1</sup> Der Kanton:
 
-Art. 14
-1
+- a. führt die Grund- und Wiederholungskurse für die Feuerwehrkader und die Spezialistinnen oder Spezialisten durch;
+- b. ernennt Instruktorinnen und Instruktoren;
+- c. trägt die aus der Erfüllung der Aufgaben nach Buchstabe a und b entstehenden Kosten.
 
-546.1
+###### Art. 22 Alarmierung
 
-Feuerwehrpflicht
+<sup>1</sup> Die Alarmierung der Feuerwehr erfolgt über eine zentrale Anlage.
 
-Die Feuerwehrpflicht wird durch Dienstleistung oder Ersatzabgabe erfüllt.
+<sup>2</sup> Der Regierungsrat legt die von der Feuerwehr zu bezahlenden Beiträge an die Kosten der Anlage fest.
 
-2
+###### Art. 23 Pflichten und Rechte Dritter
 
-Feuerwehrpflichtig sind Frauen und Männer in ihrer Wohnsitzgemeinde
-vom erfüllten 20. bis zum erfüllten 48. Altersjahr.6
-3
+<sup>1</sup> Bauten und Anlagen müssen für den raschen und zweckmässigen Einsatz der Feuerwehr zugänglich sein.
 
-...7
+<sup>2</sup> Die Feuerwehr kann im Ernstfall oder bei Übungen vorübergehend Liegenschaften, Gebäude, Lokale, Fahrzeuge und andere Sachen Dritter beanspruchen.
 
-4
+<sup>3</sup> Die Betroffenen sind zu informieren. Bei Übungen hat dies rechtzeitig vorgängig zu geschehen.
 
-Alle Dienstpflichtigen haben den Dienst persönlich zu leisten und die
-notwendigen Ausbildungsdienste zu bestehen. Sie können zum Besuch von
-Kader- und Spezialistenkursen sowie zur Übernahme der entsprechenden
-Funktion verpflichtet werden.8
-Art. 15
+<sup>4</sup> Die Eigentümerin oder der Eigentümer hat Anspruch auf Schaden- oder Realersatz.
 
-Befreiung von der Feuerwehrpflicht
+<sup>5</sup> Über eine Entschädigung und deren Höhe entscheidet die zuständige Behörde.
 
-1
+###### Art. 24 Feuerwehrpflicht
 
-Von der Feuerwehrpflicht befreit sind chronisch Kranke oder behinderte
-Personen, die zum Feuerwehrdienst nicht befähigt sind. Die Befreiung
-erfolgt auf Antrag beim Feuerwehrrat unter Vorlage eines Arztzeugnisses.9
-2
+<sup>1</sup> Die Feuerwehrpflicht wird durch Dienstleistung oder Ersatzabgabe erfüllt.
 
-Wer in einer Betriebsfeuerwehr eingeteilt und ausgebildet ist, wird von der
-Feuerwehrpflicht befreit, sofern die betreffende Betriebsfeuerwehr ein der
-Ortsfeuerwehr ebenbürtiges Ausbildungsprogramm verwirklicht und im
-Bedarfsfall dem Kommandanten der Ortsfeuerwehr unentgeltlich zur
-Verfügung steht. Über die Befreiung dieser Betriebsfeuerwehrleute
-entscheidet der Feuerwehrrat.
-Art. 1610
+<sup>2</sup> Feuerwehrpflichtig sind Frauen und Männer vom 1. Januar in dem sie das 20. Altersjahr erreichen bis zum 31. Dezember des Jahres, in dem sie 48-jährig werden.
 
-Art. 17
+<sup>3</sup> Menschen mit Behinderungen, welche eine Invalidenrente beziehen, werden auf Antrag hin von der Feuerwehrpflicht befreit.
 
-Ersatzabgabe
+<sup>4</sup> Der Feuerwehrdienst ist grundsätzlich in der Wohnsitzgemeinde zu leisten. Diese kann Ausnahmen bewilligen.
 
-1
+###### Art. 25 Feuerwehrdienst
 
-Die Höhe der Ersatzabgabe wird vom Kantonsrat durch Verordnung
-festgesetzt; dabei sind die Einkommens- und Vermögensverhältnisse sowie
-geleisteter Feuerwehrdienst einerseits und die Aufwendungen der
-Gemeinden für die Feuerwehr andererseits angemessen zu berücksichtigen.
-2
+<sup>1</sup> Eine kommunale Kommission bestimmt, wer von den Feuerwehrpflichtigen Dienst zu leisten hat.
 
-Der Ertrag der Ersatzabgabe fällt der Einwohnergemeinde zu und ist
-ausschliesslich für die Feuerwehr zu verwenden.11
-3
+<sup>2</sup> Sie befindet über die Aufnahme von Freiwilligen und entscheidet über die Einteilung, Versetzung und Entlassung von Dienstleistenden.
 
-Gegen die Veranlagung der Ersatzabgabe kann innert 30 Tagen beim
-Einwohnergemeinderat schriftlich Einsprache erhoben werden.12
-Art. 18
+<sup>3</sup> Alle Dienstpflichtigen haben den Dienst persönlich zu leisten und die notwendigen Ausbildungsdienste zu bestehen. Sie können zum Besuch von Kader- und Spezialistenkursen sowie zur Übernahme der entsprechenden Funktion verpflichtet werden.
 
-Versicherung
+###### Art. 26 Ersatzabgabe
 
-Die Gemeinden haben die Angehörigen der Feuerwehr, die übrigen
-Brandschutzorgane und ihnen helfende Privatpersonen gegen Unfall,
-Krankheit und Haftpflicht, die als Folge ihres Einsatzes auftreten,
-ausreichend zu versichern. In den Versicherungsschutz sind auch
-Privatfahrzeuge einzubeziehen, deren Benützung verfügt worden ist.
-Art. 19
+<sup>1</sup> Die jährliche Ersatzabgabe beträgt 1,4 Prozent des ordentlichen Staats- und Gemeindesteuerbetrags, sie wird zusammen mit den Staats- und Gemeindesteuern durch die hierfür zuständigen Behörden veranlagt und in Rechnung gestellt. Für Steuerpflichtige, die gemeinsam veranlagt werden, wird die Ersatzabgabe je auf dem hälftigen Steuerbetrag berechnet.
 
-Gemeindereglemente
+<sup>2</sup> Die jährliche Ersatzabgabe beträgt je Abgabepflichtige oder je Abgabepflichtigen mindestens Fr. 25.– und höchstens Fr. 350.–.
 
-1
-Die Gemeindereglemente über die Feuerwehr
-Bestimmungen zu enthalten, insbesondere über:
-a. Feuerwehrrat,
-b. Organisation und Einsatz der Feuerwehr,
-c. Dienstpflicht,
-d. Mittel der Feuerwehr,
-e. Ausrüstung und Ausbildung,
-f. Kontrollführung,
-g. Alarmierung,
+<sup>3</sup> Der Ertrag der Ersatzabgabe fällt der Einwohnergemeinde zu und ist ausschliesslich für die Feuerwehr zu verwenden.
 
-haben
+# 4. Beiträge, Kostenersatz, Gebühren
 
-nähere
+###### Art. 27 Beiträge der privaten Versicherungsgesellschaften
 
-Feuerschutzgesetz
+<sup>1</sup> Die privaten Versicherungsgesellschaften leisten einen jährlichen Beitrag an den Kanton nach Massgabe der Versicherungssumme. Die Versicherungssumme ergibt sich aus den im Kanton auf Ende des vorhergehenden Jahres abgeschlossenen Versicherungen von Gebäuden und Fahrhabe gegen Feuer- und Elementarschäden.
 
-546.1
+<sup>2</sup> Die Versicherungsgesellschaften haben:
 
-h. Übungsdienst und aktiven Einsatz,
-i. Besoldung und Versicherung,
-k. Disziplinarstrafen,
-l. Rechtsmittel.
-2
+- a. die Gesamthöhe der Versicherungssumme unentgeltlich und unaufgefordert dem Kanton zu melden;
+- b. ihre Beiträge bis Ende des ersten Quartals dem Kanton zu überweisen.
 
-Die Gemeindereglemente unterliegen der Rechtmässigkeitskontrolle durch
-den Regierungsrat.
-Art. 20
+<sup>3</sup> Der Regierungsrat legt den Beitragssatz und die Mindestleistung fest.
 
-Löschgruppen und Betriebsfeuerwehren
+<sup>4</sup> Die Beiträge werden als Spezialfinanzierung[^3] für die Feuerwehr und den vorbeugenden Brandschutz verwaltet und verwendet.
 
-1
+###### Art. 28 Beiträge des Kantons aus der Spezialfinanzierung a. jährlicher Pauschalbeitrag
 
-Industrielle und gewerbliche Betriebe sind verpflichtet, eine den
-betrieblichen Gegebenheiten angepasste Löschgruppe zu organisieren, die
-im Brandfall während der Betriebszeit fähig ist, Löschgeräte einzusetzen.
-2
-Grössere Betriebe können vom Regierungsrat verpflichtet werden, auf ihre
-Kosten eine Betriebsfeuerwehr aufzustellen und zu unterhalten.
-3
+<sup>1</sup> Jeder Einwohnergemeinde wird jährlich ein Pauschalbeitrag ausgerichtet.
 
-Die Kommando-Ordnung ist durch das Gemeindereglement festzulegen.
+<sup>2</sup> Der Regierungsrat legt die Höhe des Gesamtbetrags fest und verteilt diesen auf die Gemeinden nach folgendem Schlüssel:
 
-IV. Schlussbestimmungen
-Art. 21
+- a. 25 Prozent nach der Anzahl der aktiven Angehörigen der Feuerwehr;
+- b. 50 Prozent nach der Einwohnerzahl;
+- c. 25 Prozent nach der Gemeindefläche.
 
-Rechtsschutz
+###### Art. 29 b. ausserordentliche Beiträge
 
-1
+<sup>1</sup> Den Einwohnergemeinden bzw. den Wasserversorgungsgenossenschaften werden Beiträge ausgerichtet an:
 
-Gegen Verfügungen und Entscheide des Gemeinderates oder der
-kantonalen Feuerpolizeiorgane kann innert 20 Tagen an den Regierungsrat
-Beschwerde geführt werden.
-2
+- a. Neu- und Erweiterungsbauten sowie Renovationen von Feuerwehrlokalen;
+- b. die Anschaffung von Schlauchwasch- und Trocknungsanlagen;
+- c. die Anschaffung von Feuerwehrmotorfahrzeugen und von Lösch- und Rettungsgerätschaften, sofern die Nettokosten im Einzelfall Fr. 50 000.– übersteigen;
+- d. die Erstellung von Löschwasserreservoirs und Wasserbezugsstellen für Motorspritzen.
 
-Beschwerdeberechtigt gegen Verfügungen und Entscheide der kantonalen
-Feuerpolizeiorgane ist auch der Einwohnergemeinderat.
-Art. 2213
+<sup>2</sup> Privaten Betrieben sowie Gebäudeeigentümerinnen oder Gebäudeeigentümern können Beiträge ausgerichtet werden an:
 
-Strafen
+- a. die Neuerstellung und den Ersatz von Hydranten, ohne Schieber und Zuleitungen;
+- b. die Erstellung von Brandmelde- und automatischen Löschanlagen; beitragsberechtigt sind jedoch nur die Apparate und die Grundausrüstung;
+- c. die Erstellung von ständigen Löscheinrichtungen, wie Sprinkler- und Berieselungsanlagen; beitragsberechtigt sind jedoch nur die Apparate, ohne Hauptleitungen des Wassers;
+- d. die Anschaffung von persönlichen Ausrüstungen für Betriebsfeuerwehren und Löschgruppen.
 
-Wer vorsätzlich diesem Gesetz oder gestützt darauf erlassenen Vorschriften
-und Weisungen zuwiderhandelt, wird mit Busse bestraft. Dienstpflichtverletzungen werden disziplinarisch bestraft.
-Art. 23
+<sup>3</sup> Der Einwohnergemeinde können Beiträge gewährt werden, wenn ihr bei einem Elementarereignis ausserordentlich hohe Kosten aus dem Einsatz der Feuerwehr erwachsen.
 
-Anpassung und Ersatzvornahme
+<sup>4</sup> Massgebend für die Beitragsleistung sind die Kosten nach Abzug allfälliger Beiträge Dritter.
 
-1
+<sup>5</sup> Der Regierungsrat legt die Beitragsbedingungen und den Kostenanteil fest, bezeichnet die zur Beitragsbewilligung zuständigen Instanzen und regelt das Verfahren.
 
-Bauten und Anlagen müssen neuen Bestimmungen nicht angepasst
-werden, wenn sie den bisherigen Vorschriften entsprechen und keine
-überdurchschnittliche Brandgefahr bilden.
-2
-Werden bestehende Bauten und Anlagen erweitert, geändert oder einem
-neuen Zweck zugeführt, so sind sie in zumutbarem Mass den neuen
-Bestimmungen anzupassen.
-3
+###### Art. 30 Kostenersatz für Feuerwehreinsätze
 
-Bauten und Anlagen mit besonderer Brandgefahr kann der Gemeinderat
-auf Kosten des Pflichtigen entfernen lassen, wenn dieser innert der ihm vom
-Gemeinderat gesetzten Frist den vorschriftswidrigen Zustand nicht selber
-behebt.
-Art. 24
+<sup>1</sup> Einsätze für Kernaufgaben nach Art. 18 Abs. 1 Bst. a dieses Gesetzes erfolgen unentgeltlich, soweit das Ereignis nicht vorsätzlich oder grobfahrlässig herbeigeführt worden ist.
 
-Technische Weisungen
+<sup>2</sup> Kosten für Hilfeleistungen nach Art. 18 Abs. 1 Bst. b dieses Gesetzes werden der Verursacherin oder dem Verursacher überbunden.
 
-Der Regierungsrat kann Richtlinien anerkannter Fachinstanzen über den
-Feuerschutz als allgemeinverbindlich erklären.
-Art. 25
+<sup>3</sup> Kosten für Dienstleistungen nach Art. 18 Abs. 1 Bst. c dieses Gesetzes werden der Auftraggeberin oder dem Auftraggeber in Rechnung gestellt.
 
-Aufhebung bisherigen Rechts
+<sup>4</sup> Die übrigen Kosten der Feuerwehr werden überbunden:
 
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
-Vorschriften aufgehoben, insbesondere das Gesetz betreffend das
-Feuerlöschwesen und die Feuerpolizei vom 11. Mai 195214.
+- a. bei einem Fehlalarm der Eigentümerin oder dem Eigentümer der Anlage;
+- b. bei einem Einsatz bei Unfällen mit Verkehrsmitteln der Verursacherin oder dem Verursacher. Ein Verschulden ist nicht nachzuweisen;
+- c. bei einem Einsatz wegen eines Fahrzeugbrandes der Leistungsempfängerin oder dem Leistungsempfänger.
 
-Feuerschutzgesetz
+<sup>5</sup> Die zuständige Behörde verfügt den Kostenersatz. In begründeten Fällen kann sie die Kosten ganz oder teilweise erlassen.
 
-Art. 26
+###### Art. 31 Gebühren
 
-Inkrafttreten und Vollzug
+<sup>1</sup> Die Kontrollen sind gebührenfrei.
 
-1
+<sup>2</sup> Kanton und Einwohnergemeinden erheben für Nachkontrollen Gebühren bis Fr. 2 000.–. Bei einem ausserordentlichen Aufwand kann die Gebühr angemessen erhöht werden, jedoch höchstens bis zum Doppelten des Höchstansatzes.
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.15
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in Ausführungsbestimmungen.
 
-2
+# 5. Haftung und Versicherung
 
-Er wird mit dem Vollzug beauftragt.
+###### Art. 32 Haftung
 
-1
+<sup>1</sup> Die Einwohnergemeinde haftet bei Einsätzen der Gemeindefeuerwehr und der Kanton bei Stützpunkteinsätzen für Schäden, welche:
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
+- a. Feuerwehrpflichtige in Ausübung ihrer Dienstpflicht und Zivilpersonen, die zur Hilfeleistung beigezogen wurden, erleiden;
+- b. die Feuerwehr Dritten gegenüber verursacht.
 
-546.1
+<sup>2</sup> Die Haftung entfällt, wenn von anderer Seite Ersatz geleistet wird oder die Geschädigte bzw. der Geschädigte das Ereignis vorsätzlich verursacht hat. Hat die geschädigte Person das Ereignis fahrlässig herbeigeführt, wird die Haftung dem Grad des Verschuldens entsprechend vermindert.
 
-LB XVII, 331; geändert durch Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar
-2004 (ABl 2003, 1518), und das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober
-2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
-GDB 101
-Geändert durch Nachtrag vom 18. Dezember 2003
-Eingefügt durch Nachtrag vom 18. Dezember 2003
-Fassung gemäss Nachtrag vom 18. Dezember 2003
-Geändert durch Nachtrag vom 18. Dezember 2003
-Aufgehoben durch Nachtrag vom 18. Dezember 2003
-Geändert durch Nachtrag vom 18. Dezember 2003
-Geändert durch Nachtrag vom 18. Dezember 2003
-Aufgehoben durch Nachtrag vom 18. Dezember 2003
-Geändert durch Nachtrag vom 18. Dezember 2003
-Eingefügt durch Nachtrag vom 18. Dezember 2003
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 6.)
-LB IX, 68
-Vom Regierungsrat auf 1. Januar 1981 in Kraft gesetzt
+###### Art. 33 Rückgriff
+
+<sup>1</sup> Auf Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche oder fahrlässige rechtswidrige Handlung oder Unterlassung nötig gemacht oder veranlasst haben, kann für alle Einsatzkosten ganz oder teilweise Rückgriff genommen werden.
+
+###### Art. 34 Versicherung
+
+<sup>1</sup> Die Einwohnergemeinden haben die Angehörigen der Feuerwehr, die übrigen Brandschutzorgane und ihnen helfende Privatpersonen gegen Unfall und Haftpflicht, die als Folge von Ausbildung und Einsatz auftreten, ausreichend zu versichern. In den Versicherungsschutz sind auch Privatfahrzeuge einzubeziehen, deren Benützung angeordnet worden ist.
+
+# 6. Rechtspflege
+
+###### Art. 35 Rechtsschutz
+
+<sup>1</sup> Gegen Verfügungen der kommunalen Kommission für Dienstpflichtentscheide kann innert 20 Tagen beim Einwohnergemeinderat schriftlich Beschwerde geführt werden.
+
+<sup>2</sup> Beschwerden gegen Anordnungen bei erhöhter Brandgefahr (Art. 13 dieses Gesetzes) haben keine aufschiebende Wirkung.
+
+###### Art. 36 Straf- und Disziplinarbestimmungen
+
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich oder grobfahrlässig Bestimmungen dieses Gesetzes oder gestützt darauf erlassene Vorschriften, Anordnungen oder Weisungen verletzt, insbesondere:
+
+- a. die Brandschutzvorschriften missachtet;
+- b. die Kontroll- bzw. Reinigungspflicht missachtet;
+- c. Mängel nicht bzw. nicht fristgerecht behebt;
+- d. die Feuerwehrpflicht verletzt;
+- e. Anordnungen bei erhöhter Brandgefahr missachtet.
+
+<sup>2</sup> Dienstpflichtverletzungen können durch die Kommandantin oder den Kommandanten disziplinarisch oder mit einer Busse bis zu Fr. 300.– bestraft werden.
+
+# 7. Übergangs- und Schlussbestimmungen
+
+###### Art. 37 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat regelt in Ausführungsbestimmungen die Zuständigkeiten sowie die übrigen zum Vollzug nötigen Einzelheiten.
+
+###### Art. 38 Übergangsrecht
+
+<sup>1</sup> Behörden, die nach neuem Recht nicht mehr zuständig sind, erledigen die bei ihnen hängigen Verfahren oder Geschäfte.
+
+<sup>2</sup> Die nach bisherigem Recht im Kanton tätigen Kreiskaminfeger erhalten ohne Gesuch eine Zulassung. Rechte und Pflichten richten sich nach diesem Gesetz.
+
+<sup>3</sup> Der Regierungsrat kann in Ausführungsbestimmungen vorsehen, dass Gesuchstellenden aus dem Kanton Nidwalden die Zulassung zur Berufsausübung gemäss Art. 9 dieses Gesetzes in der Gemeinde Engelberg gewährt wird, auch wenn der Kanton Nidwalden nicht Gegenrecht hält.
+
+###### Art. 39 Änderung bisherigen Rechts
+
+<sup>1</sup> ...[^4]
+
+###### Art. 40 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. das Gesetz über den Schutz gegen Feuer und andere Naturgewalten (Feuerschutzgesetz) vom 30. November 1980[^5];
+- b. die Verordnung über die Feuerwehr vom 19. Dezember 1980[^6];
+- c. die Feuerpolizei-Verordnung vom 30. Oktober 1970[^7];
+- d. die Verordnung betreffend die Beitragspflicht der Feuerversicherungsgesellschaften vom 25. Februar 1915[^8].
+
+###### Art. 41 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^9] Es unterliegt dem fakultativen Referendum.
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2008, 80 und 102
+
+OGS 2008, 80
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.10.2008 | 01.01.2009 | Erlass | Erstfassung | OGS 2008, 80 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.10.2008 | 01.01.2009 | Erstfassung | OGS 2008, 80 |
+
+[^1]: GDB 101.0
+[^2]: www.vkf.ch
+[^3]: Art. 19 Finanzhaushaltsverordnung (GDB 610.11)
+[^4]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2008, 80 konsultiert werden
+[^5]: OGS 1980, 63, OGS 2003, 59, OGS 2005, 61
+[^6]: OGS 1980, 64, OGS 2003, 60
+[^7]: OGS 1971, 92, OGS 1976, 46, OGS 1980, 5, OGS 1993, 92, OGS 2003, 61, OGS 2006, 23
+[^8]: OGS 1922, 46, OGS 1932, 80, OGS 1943, 22
+[^9]: Vom Regierungsrat auf 1. Januar 2009 in Kraft gesetzt
