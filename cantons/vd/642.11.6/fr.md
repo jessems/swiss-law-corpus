@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130050/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2008 (en vigueur)
+Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -38,7 +38,8 @@ Art. 2 3
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
-perception des impôts des personnes physiques Aet des personnes morales B(art. 223, al. 2 LI C), est calculé au taux de :
+perception échelonnée des impôts des personnes physiques Aet des personnes morales B(art. 223, al. 2 LI C), est calculé au
+taux de :
 – 1 ½ % l'an dès le 1er janvier 2001 ;
 – 2 % l'an dès le 1er mars 2001 ;
 – 1 ½ % l'an dès le 1er mars 2002 ;
@@ -55,7 +56,7 @@ al. 2 et 223 LI), est calculé au taux de :
 3
 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou de la collectivité
 créancière est calculé aux taux prévus à l'alinéa 1.
-Art. 3 3
+Art. 3 3, 4
 1
 
 L'intérêt compensatoire (art. 217a, al. 3 LI A) en faveur du contribuable (personne physique) ou de la collectivité
@@ -67,10 +68,9 @@ Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 c
 la loi annuelle d'impôt.
 3
 
-Les montants de l'intérêt compensatoire en faveur de la collectivité créancière égaux ou inférieurs à 20 francs par période
-fiscale ne sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité
-créancière.
-Art. 4 3
+Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs par période fiscale ne
+sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité créancière.
+Art. 4 3, 4
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
@@ -78,14 +78,13 @@ immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance 
 – 1 % l'an dès le 1er janvier 2004 ;
 – 1 ½ % l'an dès le 1er janvier 2008.
 2
-Les montants de l'intérêt compensatoire en faveur de la collectivité créancière égaux ou inférieurs à 20 francs ne sont pas
-perçus.
+Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
 
 642.11.6
 
 R. perception des contributions
 
-Art. 5 3
+Art. 5 3, 4
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 120ème jour suivant la date du décès ou
@@ -93,8 +92,7 @@ de la déclaration d'absence (art. 58b LMSD A) au taux de :
 – 1 % l'an dès le 1er janvier 2005 ;
 – 1 ½ % l'an dès le 1er janvier 2008.
 2
-Les montants de l'intérêt compensatoire en faveur de la collectivité créancière égaux ou inférieurs à 20 francs ne sont pas
-perçus.
+Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
 Art. 6
 1
 
@@ -120,7 +118,7 @@ Art. 9
 
 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI A) est égal à la moitié de l'intérêt rémunératoire versé sur
 les avances remboursées. Il est au minimum de 20 francs.
-Art. 10 1, 2, 3
+Art. 10 1, 2, 3, 4
 1
 
 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8 % pour l'impôt sur le
@@ -145,6 +143,10 @@ et de 2 % pour l'impôt sur la fortune des personnes physiques.
 
 Pour le calcul des tranches 2008, l'indexation se rapportant à la période fiscale 2008 est de 3 % pour l'impôt sur le revenu
 et de 2 % pour l'impôt sur la fortune des personnes physiques.
+7
+
+Pour le calcul des tranches 2009, l'indexation se rapportant à la période fiscale 2009 est de 3% pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 Art. 11 1
 
 …
@@ -156,13 +158,17 @@ Il n'est pas effectué de remboursement inférieur à 20 francs.
 
 Art. 13
 1
+2
 
 La procédure de remise est gratuite.
 
-2
-
 En cas de demandes manifestement infondées (art. 231, al. 4 LI A), un émolument d'arrêté et d'écritures de 50 à 1'000
 francs peut être mis à la charge du requérant.
+
+Impôts cantonaux sur le revenu et la fortune
+
+642.11.6
+
 Art. 14
 1
 
@@ -171,10 +177,6 @@ a. par versement auprès d'un notaire vaudois qui détiendra la somme pour le co
 à première réquisition de l'autorité fiscale, la somme consignée lui sera versée;
 b. soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la portera au
 crédit du contribuable.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11.6
 
 2
 
@@ -221,7 +223,7 @@ Tableau des modifications ( RPerc )
 642.11.6
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Règlement concernant la perception des contributions (RPerc)
 
@@ -262,8 +264,8 @@ Abrogation
 
 (RA/FAO 08.12.2006)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2007
 
@@ -290,14 +292,15 @@ Introduction
 
 (RA/FAO 07.12.2007)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2008
 
 (RA/FAO 07.12.2007)
 
 bloc le 28.11.2007
+Actes liés
 Art.
 2
 3
@@ -312,7 +315,11 @@ Alinéa(s)
 1
 6
 
+642.11.6-04
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
@@ -321,11 +328,44 @@ Modification
 Modification
 Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 06.03.2009)
+
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 06.03.2009)
+
+bloc le 25.02.2009
+Actes liés
+Art.
+3
+4
+5
+10
+
+Alinéa(s)
+3
+2
+2
+7
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Introduction
+
+historique
+historique
+historique
+historique
 
 642.11.6
 
