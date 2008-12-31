@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "631.48"
-title: "Verordnung über die abziehbaren Prämien der Kranken- und Unfallversicherung für die Steuerperiode 2008"
+title: "Verordnung über die abziehbaren Prämien der Kranken- und Unfallversicherung für die Steuerperiode 2009"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24636/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5511"
 format: "pdf"
 ---
 
 631.48
 Verordnung
-vom 23. Oktober 2007
+vom 14. Oktober 2008
 
 über die abziehbaren Prämien der Kranken- und
-Unfallversicherung für die Steuerperiode 2008
+Unfallversicherung für die Steuerperiode 2009
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 34 Abs. 1 Bst. g des Gesetzes vom 6. Juni 2000
@@ -26,15 +26,12 @@ das vom Bundesamt für Gesundheit (BAG) veröffentlichte Zahlenmaterial
 stützt.
 Die Pauschalbeträge entsprechen den kantonalen Durchschnittsprämien der
 Krankenpflege-Grundversicherung (mit Unfall), aufgerundet auf die
-nächsten zehn Franken. Für Kinder hat der Staatsrat jedoch beschlossen,
-den für die letzte Steuerperiode gewährten Abzug beizubehalten, weil
-sonst der vorerwähnte Grundsatz eine Senkung der abziehbaren Beträge
-für die Steuerperiode 2008 zur Folge hätte.
+nächsten zehn Franken.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
-Für die Steuerperiode 2008 werden die abziehbaren Prämien an die
+Für die Steuerperiode 2009 werden die abziehbaren Prämien an die
 Kranken- und Unfallversicherung für jede Versicherungsgruppe pauschal
 wie folgt festgesetzt:
 Fr. pro Jahr
@@ -43,23 +40,21 @@ a) für die Erwachsenen
 b) für die jungen Erwachsenen in Ausbildung
 (ab vollendetem 18. Altersjahr bis 25. Altersjahr),
 die unterhalten werden
-
-3 470.–
-
-2 850.–
-1
-
-631.48
 c) für die Kinder (bis zum vollendeten 18. Altersjahr),
 die unterhalten werden
 
-850.–
+3 590.–
 
+2 950.–
+860.–
+1
+
+631.48
 Art. 2
 Der Anspruch auf den Abzug wird für jede Versichertenkategorie aufgrund
-des Alters am 31. Dezember 2008 oder am Ende der Steuerpflicht
+des Alters am 31. Dezember 2009 oder am Ende der Steuerpflicht
 festgelegt.
 Art. 3
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 2
