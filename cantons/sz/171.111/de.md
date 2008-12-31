@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82062/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/82064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16652"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Schwyz folgenden Organen übertragen:
 3. dem kantonalen Finanzdepartement und seinem EDV-Dienst;
 4. den Bezirken und Gemeinden;
 5. dem kantonalen Verwaltungsgericht.
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -80,7 +80,8 @@ Vorbescheiden;
 6.
 die Durchführung der Repartitionen (Art. 111 Abs. 2 und 197 DBG);
 7.
-die Antragstellung im Steuererlassverfahren (Art. 167 Abs. 2 DBG);
+der Entscheid über Steuererlassgesuche, soweit sie in der Kompetenz des
+Kantons liegen;
 8.
 die Bezeichnung des kantonalen Vertreters in der Eidgenössischen Erlasskommission (Art. 102 Abs. 4 DBG);
 9.
@@ -110,12 +111,12 @@ c) kantonale Finanzverwaltung
 Der kantonalen Finanzverwaltung obliegen insbesondere:
 1. der Bezug der direkten Bundessteuer mit Ausnahme der Quellensteuern (Art.
 160 ff. DBG);
-2. die Bekanntgabe der allgemeinen Fälligkeits- und Zahlungstermine sowie der
-kantonalen Einzahlungsstellen auf den Zeitpunkt der Fälligkeit der direkten
-Bundessteuer (Art. 163 Abs. 3 DBG);
 2
 
 171.111
+2. die Bekanntgabe der allgemeinen Fälligkeits- und Zahlungstermine sowie der
+kantonalen Einzahlungsstellen auf den Zeitpunkt der Fälligkeit der direkten
+Bundessteuer (Art. 163 Abs. 3 DBG);
 3. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und Art. 173
 DBG);
 4. die Abrechnung über die direkte Bundessteuer mit Ausnahme der Quellensteuern;
@@ -125,13 +126,8 @@ der direkten Bundessteuer.
 
 d) kantonales Finanzdepartement
 
-1
-Der Vorsteher des kantonalen Finanzdepartements entscheidet über Steuererlassgesuche, soweit sie in der Kompetenz des Kantons liegen (Art. 167 Abs. 3
-DBG).
-2
 Der EDV-Dienst des kantonalen Finanzdepartements bereitet die statistischen
 Angaben zuhanden der Eidgenössischen Steuerverwaltung auf.
-
 §9
 
 e) Bezirke und Gemeinden
@@ -172,7 +168,7 @@ Die Grundbuchämter geben der kantonalen Steuerverwaltung von jeder angemeldeten
 ausschliesslich aufgrund von Grundbesitz (Art. 4 Abs. 1 lit. c und Art. 51 Abs. 1
 lit. c DBG) steuerpflichtig sind (Art. 172 Abs. 1 DBG).
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -182,7 +178,7 @@ Grundbuchamtes ihre Zustimmung oder Ablehnung zum Eintrag (Art. 172 Abs.
 2 DBG).
 2
 
-§ 12 a 11
+§ 12a 11
 
 3. Zeitliche Bemessung bei natürlichen Personen
 
@@ -203,7 +199,7 @@ a) zur Totalrevision 1994
 Die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbeschluss über die Erhebung einer direkten Bundessteuer14 bleibt anwendbar,
 soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung einer
 direkten Bundessteuer vom 9. Dezember 1940 anwendbar bleiben.
-§ 14 a 15
+§ 14a 15
 
 b)
 Personen
@@ -223,8 +219,8 @@ Bemessung bei natürlichen Personen (Übergangsverordnung) vom 19. Dezember 2000
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.17 Sie wird im Amtsblatt
 veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
-GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51) und vom 18. Dezember 2007
-(GS 21-170).
+GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS
+21-170) und vom 23. Dezember 2008 (GS 22-55).
 2
 Ingress in der Fassung vom 16. Januar 2001.
 
@@ -238,7 +234,8 @@ SRSZ 172.200.
 5
 Ziffer 3 in der Fassung vom 16. Januar 2001.
 6
-Ziffer 1 und 7 in der Fassung vom 16. Januar 2001 und Ziffer 13 neu eingefügt am 18. Dezember 2007.
+Ziffer 1 in der Fassung vom 16. Januar 2001, Ziffer 7 in der Fassung vom 23. Dezember 2008
+und Ziffer 13 neu eingefügt am 18. Dezember 2007.
 7
 SR 822.41.
 8
@@ -246,7 +243,7 @@ Fassung vom 18. Dezember 2007.
 9
 Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001.
 10
-Fassung vom 16. Januar 2001.
+Fassung vom 16. Januar 2001; Abs. 1 aufgehoben am 23. Dezember 2008.
 11
 Neu eingefügt am 16. Januar 2001.
 12
@@ -261,10 +258,10 @@ Neu eingefügt am 16. Januar 2001.
 SRSZ 172.219.
 17
 In Kraft getreten am 1. Januar 1995. Änderungen vom 16. Januar 2001 sind am 16. Januar
-2001 (Abl 2001 293) und vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8) in Kraft
-getreten.
+2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8) und vom 23.
+Dezember 2008 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
 4
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
