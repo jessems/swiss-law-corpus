@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Ausbildung an Fachmittelschulen"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/30327/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/30330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ du 10 juin 2008
 concernant les études en écoles de culture générale (RECG)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur
-(LESS) ;
+Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS) ;
 Vu l'article 14 du règlement du 27 juin 1995 sur l'enseignement secondaire
 supérieur (RESS) ;
 Vu le règlement du 12 juin 2003 de la Conférence suisse des Directeurs
@@ -57,9 +56,9 @@ d'orientation aux écoles secondaires du deuxième degré.
 2 Les élèves provenant d'écoles publiques d'autres cantons peuvent être
 admis s'ils ou si elles remplissent les conditions de passage dans les classes
 analogues de leur canton, sous réserve de rattrapages éventuels.
-3 L'admission d'élèves provenant d'écoles privées est soumise à la
-condition de la réussite d'un examen d'admission, sous réserve de
-convention particulière.
+3 L'admission d'élèves provenant d'écoles privées est soumise à la condition
+de la réussite d'un examen d'admission, sous réserve de convention
+particulière.
 4 L'admission d'élèves dont les parents ne sont pas domiciliés dans le
 canton peut être prononcée si elle ne provoque pas l'ouverture d'une classe.
 Les conventions particulières sont réservées.
@@ -93,6 +92,8 @@ Les élèves admis sont répartis de la manière suivante entre les
 établissements scolaires de type ECG :
 a) les élèves de la partie sud du canton fréquentent en principe la section
 ECG du Collège du Sud où l'enseignement est donné en français ;
+b) les autres élèves fréquentent l'ECGF où l'enseignement est donné dans
+les deux langues officielles du canton.
 
 1
 
@@ -102,9 +103,9 @@ Etudes en écoles de culture générale – R
 
 412.4.21
 
-b) les autres élèves fréquentent l'ECGF où l'enseignement est donné dans
-les deux langues officielles du canton.
-2 Les élèves domiciliés dans l'aire de recrutement du Gymnase
+2
+
+Les élèves domiciliés dans l'aire de recrutement du Gymnase
 intercantonal de la Broye (GYB) fréquentent l'Ecole de commerce et de
 culture générale de cet établissement. Le présent règlement ne leur est pas
 applicable.
@@ -138,6 +139,8 @@ b) les sciences expérimentales, soit
 4 Le groupe des sciences humaines comprend les disciplines suivantes :
 a) les sciences humaines 1, soit
 – histoire
+– géographie
+– économie et droit ;
 2
 
 3
@@ -146,8 +149,6 @@ Etudes en écoles de culture générale – R
 
 412.4.21
 
-– géographie
-– économie et droit ;
 b) les sciences humaines 2, soit
 – philosophie et éthique
 – psychologie
@@ -159,7 +160,11 @@ a) la musique ;
 b) les arts visuels ;
 c) l'éducation physique.
 Art. 7
+
 Disciplines spécifiques
+
+1
+
 Le choix du domaine d'études implique obligatoirement
 l'approfondissement de disciplines spécifiques.
 2 Dans le domaine santé, les disciplines spécifiques sont :
@@ -168,17 +173,17 @@ b) l'anatomie et physiologie humaine.
 3 Dans le domaine socio-éducatif, les disciplines spécifiques sont :
 a) la psychologie ;
 b) la pédagogie.
+Art. 8
+
+Travail personnel
+
 1
 
-Art. 8
-Travail personnel
 Au cours des deux années qui précèdent l'examen, chaque personne
 candidate doit effectuer, seule ou à deux, un travail autonome d'une
 certaine importance.
 2 Les conditions relatives à l'évaluation de ce travail personnel sont fixées
 dans la réglementation concernant les examens.
-1
-
 Art. 9
 
 Discipline complémentaire
@@ -186,20 +191,22 @@ Discipline complémentaire
 1 Chaque personne candidate suit également une discipline complémentaire
 
 en fonction des disciplines proposées par les écoles.
+Le plan d'études comprend également l'enseignement de disciplines
+facultatives, notamment le renforcement de la langue 1, de la langue 2, des
+mathématiques et de l'anglais.
+
+2
 
 4
 
 Etudes en écoles de culture générale – R
 
+Art. 10
+
 412.4.21
 
-2
-
-Le plan d'études comprend également l'enseignement de disciplines
-facultatives, notamment le renforcement de la langue 1, de la langue 2, des
-mathématiques et de l'anglais.
-Art. 10
 Artistes et sportifs de haut niveau
+
 Pour les artistes de talent ainsi que les sportifs et sportives d'élite, des
 mesures permettant de mieux concilier la pratique d'activités artistiques et
 sportives de haut niveau avec les études sont prises par le directeur ou la
@@ -231,6 +238,8 @@ h) les sciences humaines 2, soit
 – psychologie
 – sociologie ;
 i) les disciplines spécifiques du domaine choisi ;
+j) la musique ;
+k) les arts visuels.
 
 5
 
@@ -238,9 +247,8 @@ Etudes en écoles de culture générale – R
 
 412.4.21
 
-j) la musique ;
-k) les arts visuels.
 2 Le nombre de disciplines et de disciplines intégrées est fixé en fonction
+
 du degré d'études. Elles sont déterminées dans une grille horaire
 hebdomadaire fixée par la Direction.
 3 L'éducation physique fait l'objet d'une note figurant dans le bulletin mais
@@ -253,9 +261,9 @@ Art. 12
 
 Evaluation
 
-1 Les performances et le travail de l'élève sont évalués de façon continue
+1 Les performances et le travail de l'élève sont évalués de façon continue au
 
-au moyen de notes, qui peuvent être fractionnées en dixièmes. La meilleure
+moyen de notes, qui peuvent être fractionnées en dixièmes. La meilleure
 note est 6 (très bien), la plus mauvaise 1 (très faible).
 2 Les notes égales ou supérieures à 4,0 sont suffisantes ; les notes
 inférieures à 4,0 sont insuffisantes.
@@ -272,8 +280,8 @@ son aptitude à suivre l'enseignement de la classe supérieure et du travail
 accompli en classe au cours de l'année.
 3 Pour la promotion annuelle, une note est attribuée à chaque discipline
 enseignée.
-4 Chaque établissement scolaire délivre un bulletin de notes semestriel et
-un bulletin de notes annuel.
+4 Chaque établissement scolaire délivre un bulletin de notes semestriel et un
+bulletin de notes annuel.
 1
 
 Art. 14
@@ -284,6 +292,8 @@ Conditions de promotion
 
 est obtenue si :
 a) la moyenne générale est de 4,00 au minimum ;
+b) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne
+générale, plus de trois notes inférieures à 4,0 ;
 
 6
 
@@ -291,8 +301,6 @@ Etudes en écoles de culture générale – R
 
 412.4.21
 
-b) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne
-générale, plus de trois notes inférieures à 4,0 ;
 c) la somme des écarts vers le bas par rapport à la note 4,0 n'est pas
 supérieure à trois points ;
 d) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne
@@ -301,18 +309,26 @@ générale, une note inférieure à 2,0.
 disciplines du programme annuel ; cependant, les notes de la langue 1 et
 des mathématiques comptent double.
 Art. 15
+
 Pouvoir de décision
+
 En fin d'année scolaire, après délibérations des maîtres et maîtresses de la
 classe, le directeur ou la directrice ou le recteur ou la rectrice décide de la
 promotion ou de la non-promotion de l'élève.
 Art. 16
+
 Circonstances exceptionnelles
+
 Le directeur ou la directrice ou le recteur ou la rectrice peut accorder la
 promotion lorsque, pour cause de maladie ou d'accident ou en raison de
 circonstances indépendantes de la volonté de l'élève, les résultats ne
 répondraient pas aux conditions prévues à l'article 14.
 Art. 17
+
 Redoublement d'une classe
+
+1
+
 L'élève ne peut redoubler un degré d'études qu'une fois. Il ne peut
 redoubler deux degrés successifs. Toutefois, lorsque l'élève a échoué aux
 examens finals, le redoublement du dernier degré est possible, même si
@@ -321,17 +337,17 @@ l'avant-dernier degré a déjà été répété.
 générale annuelle est inférieure à 3,50.
 3 Le directeur ou la directrice ou le recteur ou la rectrice statue sur les cas
 de force majeure causés, notamment, par la maladie ou un accident.
-1
-
 Art. 18
+
 Changement du domaine d'étude
-Sauf circonstances exceptionnelles, l'élève qui désire changer de
-domaine, soit passer du domaine santé au domaine socio-éducatif et
-inversement, ne peut le faire qu'au terme d'une année scolaire.
+
+1 Sauf circonstances exceptionnelles, l'élève qui désire changer de domaine,
+
+soit passer du domaine santé au domaine socio-éducatif et inversement, ne
+peut le faire qu'au terme d'une année scolaire.
 2 En année terminale, l'élève qui désire s'inscrire dans une haute école
 spécialisée déterminée de la santé ou du social doit se trouver dans le
 domaine correspondant.
-1
 
 7
 
@@ -349,11 +365,13 @@ leur capacité de travailler en groupe.
 2 Dans cet esprit, chaque élève prend une part active à la vie de l'école,
 favorise le maintien d'un climat propice à l'étude et assume ses
 responsabilités en travaillant avec sérieux et régularité.
-3 Chaque élève s'engage à adopter un comportement conforme au respect
-de sa personne, au respect d'autrui et au respect de l'environnement.
+3 Chaque élève s'engage à adopter un comportement conforme au respect de
+sa personne, au respect d'autrui et au respect de l'environnement.
 4 L'indiscipline, l'absentéisme injustifié et la tricherie sont sanctionnés.
 Art. 20
+
 Règlement interne
+
 Chaque établissement scolaire édicte, sous réserve de l'approbation de la
 Direction, un règlement interne.
 6. Stages
@@ -372,11 +390,12 @@ Autorisations
 des élèves, par des personnes enseignant dans l'établissement scolaire ou
 par des tiers, sont soumises à une autorisation préalable du directeur ou de
 la directrice ou du recteur ou de la rectrice.
-2 Toute publication, distribuée ou affichée, doit être nommément signée
-par son ou ses auteur-e-s. Elle ne doit présenter aucun caractère injurieux,
+2 Toute publication, distribuée ou affichée, doit être nommément signée par
+son ou ses auteur-e-s. Elle ne doit présenter aucun caractère injurieux,
 calomnieux ou diffamatoire.
 3 La propagande idéologique et la publicité commerciale sont interdites sur
 le territoire de l'école.
+
 8
 
 Etudes en écoles de culture générale – R
@@ -387,39 +406,43 @@ Etudes en écoles de culture générale – R
 Art. 23
 Décision concernant l'admission
 1 La décision de non-admission d'un ou d'une élève peut, dans les dix jours
-dès sa notification, faire l'objet d'une réclamation adressée au directeur ou
-à la directrice ou au recteur ou à la rectrice de l'établissement scolaire
+dès sa notification, faire l'objet d'une réclamation adressée au directeur ou à
+la directrice ou au recteur ou à la rectrice de l'établissement scolaire
 concerné.
-2 La nouvelle décision du directeur ou de la directrice ou du recteur ou de
-la rectrice peut, dans les dix jours dès sa notification, faire l'objet d'un
-recours à la Direction, laquelle statue sous réserve de recours au Tribunal
-cantonal.
+2 La nouvelle décision du directeur ou de la directrice ou du recteur ou de la
+rectrice peut, dans les dix jours dès sa notification, faire l'objet d'un recours
+à la Direction, laquelle statue sous réserve de recours au Tribunal cantonal.
 Art. 24
 
 Décision refusant la promotion
 
-1 La décision refusant la promotion à la fin de l'année scolaire peut, dans
+1 La décision refusant la promotion à la fin de l'année scolaire peut, dans les
 
-les dix jours dès sa communication, faire l'objet d'une réclamation auprès
-du directeur ou de la directrice ou du recteur ou de la rectrice.
-2 La nouvelle décision du directeur ou de la directrice ou du recteur ou de
-la rectrice peut, dans les dix jours dès sa communication, faire l'objet d'un
+dix jours dès sa communication, faire l'objet d'une réclamation auprès du
+directeur ou de la directrice ou du recteur ou de la rectrice.
+2 La nouvelle décision du directeur ou de la directrice ou du recteur ou de la
+rectrice peut, dans les dix jours dès sa communication, faire l'objet d'un
 recours à la Direction, laquelle statue sous réserve de recours au Tribunal
 cantonal.
-3 En cas de recours, l'évaluation du travail ou du comportement de l'élève
-ne peut toutefois être revue que sous l'angle de l'arbitraire.
+3…
 9. Dispositions finales
 Art. 25
+
 Modifications
+
 Le règlement du 27 juin 1995 sur l'enseignement secondaire supérieur
 (RESS) (RSF 412.0.11) est modifié comme il suit :
 …
 Art. 26
+
 Abrogation
+
 Le règlement du 17 janvier 1989 concernant les élèves de l'Ecole cantonale
 de degré diplôme (RSF 412.4.23) est abrogé.
 Art. 27
+
 Entrée en vigueur
+
 Le présent règlement entre en vigueur avec effet rétroactif au 1er mars
 2008.
 
