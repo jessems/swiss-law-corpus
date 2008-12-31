@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.111"
 title: "Allgemeine Verordnung zum Baugesetz"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1141/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/389"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Vom 23. Februar 1994
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 2 der Kantonsverfassung, §§ 17 Abs. 4, 18 Abs. 3,
 51, 52 Abs. 3, 53 Abs. 2, 56 Abs. 2, 66 und 100 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar
-1993 1) und § 51 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
-vom 9. Juli 1968 2),
+1993 1) und § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2), 3)
 beschliesst:
 
 A. Nutzungsplanung der Gemeinden
@@ -37,12 +37,13 @@ Die Baulinie darf um höchstens 1,50 m überschritten werden durch
 Gebäudeteile
 a) untergeordnete Gebäudeteile (Dachvorsprünge, Vordächer, Treppen, (§ 18 BauG)
 Erker, Balkone usw.) sowie
-b) Wintergärten und Windfänge. 3)
-1) SAR 713.100
-2) SAR 271.100
-3) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
-(AGS 2000 S. 140).
+1) SAR 713.100
+2) SAR 271.200
+3) Fassung gemäss Ziff. 37. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 468).
 
 1
 
@@ -50,9 +51,10 @@ b) Wintergärten und Windfänge. 3)
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+b) Wintergärten und Windfänge. 1)
 2
 Mit Ausnahme von Dachvorsprüngen und Vordächern dürfen diese
-Bauteile zudem einen Drittel der Fassadenlänge nicht überschreiten. 1)
+Bauteile zudem einen Drittel der Fassadenlänge nicht überschreiten. 2)
 3
 Dieselben Gebäudeteile dürfen den Grenzabstand, den Wald-, Gewässerund Strassenabstand um das gleiche Mass unterschreiten.
 
@@ -78,28 +80,23 @@ Denkmalschutz usw.) es erfordern;
 c) der Anzahl der Abstellplätze (§ 55 Abs. 3 und 4 BauG);
 d) der Lärmempfindlichkeitsstufe, soweit lärmvorbelastete Flächen (Art.
 43 Abs. 2 der Lärmschutz-Verordnung (LSV) vom 15. Dezember
-1986 2)) bezeichnet werden.
+1986 3)) bezeichnet werden.
 
 II. Verfahren
 
 Funktionsund Personenbezeichnungen
 
-Öffentliche
-Auflage
-(§ 24 BauG)
-
-§ 3a 3)
+§ 3a 4)
 Die in dieser Verordnung verwendeten Funktions- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
-§ 4
-Der Gemeinderat publiziert die öffentliche Auflage von Entwürfen zu
-Nutzungsplänen und -vorschriften vorgängig im amtlichen Publikationsorgan der Gemeinde sowie im kantonalen Amtsblatt.
-1
 
 1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-2) SR 814.331
-3) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+2) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+
+(AGS 2000 S. 140).
+3) SR 814.331
+4) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
 
@@ -109,10 +106,15 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
+§ 4
+1
+Der Gemeinderat publiziert die öffentliche Auflage von Entwürfen zu Öffentliche
+Nutzungsplänen und -vorschriften vorgängig im amtlichen Publikations- Auflage
+(§ 24 BauG)
+organ der Gemeinde sowie im kantonalen Amtsblatt.
 2
 Gleichzeitig macht er die Eigentümer von Grundstücken im Planungsgebiet sowie Personen mit Sitz oder Wohnsitz im Planungsgebiet schriftlich auf die Auflage aufmerksam. Für jeden Haushalt ist eine Anzeige
 erforderlich.
-
 § 5
 1
 Der Gemeinderat publiziert den Eintritt der Rechtsgültigkeit des Publikation,
@@ -143,25 +145,24 @@ Genehmigungsentscheides waren, beim Verwaltungsgericht angefochten
 werden.
 3
 Dieselbe Regelung gilt sinngemäss für die Verwaltungsgerichtsbeschwerde gegen kantonale Nutzungspläne.
-§ 7 1)
-Das Departement Bau, Verkehr und Umwelt erlässt Richtlinien für die Technische
-technische Ausgestaltung der Nutzungspläne und Nutzungsvorschriften Ausgestaltung
-der
-(Massstab, Darstellung, Mustererlasse, notwendige Beilagen, Anzahl Nutzungspläne
-(§ 23 BauG)
-Exemplare für die Vorprüfung und die Genehmigung usw.).
-
-1) Fassung
-
-gemäss Ziff. 80 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 425).
 
 3
 
 713.111
 
+Technische
+Ausgestaltung
+der
+Nutzungspläne
+(§ 23 BauG)
+
 Allgemeine Verordnung zum Baugesetz (ABauV)
+
+§ 7 1)
+Das Departement Bau, Verkehr und Umwelt erlässt Richtlinien für die
+technische Ausgestaltung der Nutzungspläne und Nutzungsvorschriften
+(Massstab, Darstellung, Mustererlasse, notwendige Beilagen, Anzahl
+Exemplare für die Vorprüfung und die Genehmigung usw.).
 
 B. Begriffe und Messweise bei Bau- und
 Nutzungsvorschriften
@@ -195,15 +196,13 @@ Nicht angerechnet werden:
 a) Alle nicht dem Wohnen und dem Gewerbe dienenden oder hierfür
 nicht verwendbaren Flächen wie zum Beispiel:
 – zu Wohnungen gehörende Keller-, Estrich-, Wasch- und Trockenräume;
-– technische Räume für Heizung, Wasser, Elektroversorgung,
-Maschinenräume für Aufzüge, Ventilations-, Klima- und Energiegewinnungsanlagen;
-– angemessene Einstellräume für Motorfahrzeuge, Velos, Kinderwagen und dergleichen;
-– Korridore, Treppen und Aufzüge, die überwiegend nicht anrechenbare Räume erschliessen;
-– mindestens einseitig offene Erdgeschosshallen, Dachterrassen,
-Sitzplätze und Balkone;
-– Dachgeschossflächen unter 1,50 m lichter Raumhöhe;
-b) Gemeinschaftsräume in Mehrfamilienhäusern und Wohnsiedlungen;
 2
+
+1) Fassung
+
+gemäss Ziff. 80 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 425).
 
 4
 
@@ -211,9 +210,17 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
-c)
+–
 
-gewerbliche Lagerräume in den Untergeschossen ohne ständige
+technische Räume für Heizung, Wasser, Elektroversorgung,
+Maschinenräume für Aufzüge, Ventilations-, Klima- und Energiegewinnungsanlagen;
+– angemessene Einstellräume für Motorfahrzeuge, Velos, Kinderwagen und dergleichen;
+– Korridore, Treppen und Aufzüge, die überwiegend nicht anrechenbare Räume erschliessen;
+– mindestens einseitig offene Erdgeschosshallen, Dachterrassen,
+Sitzplätze und Balkone;
+– Dachgeschossflächen unter 1,50 m lichter Raumhöhe;
+b) Gemeinschaftsräume in Mehrfamilienhäusern und Wohnsiedlungen;
+c) gewerbliche Lagerräume in den Untergeschossen ohne ständige
 Arbeitsplätze und ohne Publikums-, Kunden- und Besucherverkehr.
 3
 Die Gemeinden können die Anrechenbarkeit von Räumen in Dach-,
@@ -246,8 +253,15 @@ anrechenbare Grundstücksfläche (NBF)
 
 Das oberirdische Bauvolumen umfasst das über dem gewachsenen Terrain
 liegende, von der Gebäudehülle umschlossene Volumen.
-2
+5
+
+713.111
+
+Allgemeine Verordnung zum Baugesetz (ABauV)
+
 Die Grünflächenziffer (GZ) ist die Verhältniszahl zwischen der anrechenbaren Grünfläche und der anrechenbaren Grundstücksfläche:
+
+2
 
 GZ =
 
@@ -256,13 +270,6 @@ anrechenbare Grundstücksfläche (NBF)
 
 Als anrechenbare Grünfläche gelten alle bepflanzten und nicht versiegelten Flächen sowie ökologisch wertvolle Freiflächen. Parkplätze mit
 Rasengittersteinen und begrünte Flächen auf Tiefbauten werden zur
-
-5
-
-713.111
-
-Allgemeine Verordnung zum Baugesetz (ABauV)
-
 Hälfte angerechnet. Die Gemeinden können weitere Elemente (Bäume
 usw.) und Flächen als anrechenbare Grünfläche bezeichnen. 1)
 
@@ -294,27 +301,6 @@ gemessen. Bei gestaffelten und terrassierten Bauten werden sie für jeden
 Gebäudeteil einzeln gemessen. 2)
 § 12a 3)
 Als Hang gilt eine Neigung des gewachsenen Terrains von mehr als 10 %.
-§ 13
-Das gewachsene Terrain ist der bei Einreichung des Baugesuches
-bestehende Verlauf des Bodens. Kleine Geländeunebenheiten innerhalb
-des Gebäudegrundrisses werden vernachlässigt.
-2
-Auf frühere Verhältnisse ist zurückzugreifen, wenn das Terrain im
-Hinblick auf das Bauvorhaben verändert worden ist.
-
-Gewachsenes
-Terrain
-(§ 49 BauG)
-
-1
-
-Vollgeschoss
-(§ 49 BauG)
-
-1
-
-§ 14
-Untergeschoss, Dach- und Attikageschoss gelten nicht als Vollgeschoss.
 
 1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
@@ -332,12 +318,24 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
+§ 13
+1
+Das gewachsene Terrain ist der bei Einreichung des Baugesuches Gewachsenes
+bestehende Verlauf des Bodens. Kleine Geländeunebenheiten innerhalb Terrain
+(§ 49 BauG)
+des Gebäudegrundrisses werden vernachlässigt.
+2
+Auf frühere Verhältnisse ist zurückzugreifen, wenn das Terrain im
+Hinblick auf das Bauvorhaben verändert worden ist.
+§ 14
+1
+Untergeschoss, Dach- und Attikageschoss gelten nicht als Vollgeschoss. Vollgeschoss
+(§ 49 BauG)
 2
 Die Geschosshöhe wird von Oberkant zu Oberkant der fertigen Konstruktion gemessen.
 3
 Soweit die Gemeinden nichts anderes festlegen, beträgt die Höhe der
 Vollgeschosse im Durchschnitt höchstens 3 m.
-
 § 15
 1
 Als Untergeschoss gelten Geschosse, die das gewachsene Terrain um Untergeschoss
@@ -357,12 +355,7 @@ platziert sind, beeinflussen die Beurteilung der Geschossigkeit nicht. 3)
 Als zulässige Schrägdächer gelten, soweit die Gemeinden nichts anderes festlegen, Dächer mit einer Dachneigung bis 45° und einer Kniestockhöhe bis 1,20 m. 4)
 2
 Als Dachdurchbrüche gelten Dachaufbauten, Dacheinschnitte, Dachflächenfenster sowie spezielle Giebelkonstruktionen. Bei dreieckigen
-Dachaufbauten wird die Breite auf einem Drittel der Höhe gemessen. 5)
-3
-Die Kniestockhöhe wird ab Oberkant des fertigen Dachgeschossbodens
-bis zum Schnittpunkt der Fassade mit der Dachoberfläche gemessen.
-4
-... 6)
+Dachaufbauten wird die Breite auf einem Drittel der Höhe gemessen. 1)
 1
 
 1) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
@@ -377,24 +370,23 @@ bis zum Schnittpunkt der Fassade mit der Dachoberfläche gemessen.
 4) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-5) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
-
-(AGS 2000 S. 140).
-6) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
-
-(AGS 2000 S. 140).
 
 7
 
 713.111
 
+Allgemeine Verordnung zum Baugesetz (ABauV)
+
+Die Kniestockhöhe wird ab Oberkant des fertigen Dachgeschossbodens
+bis zum Schnittpunkt der Fassade mit der Dachoberfläche gemessen.
+4
+... 2)
+3
+
 Attikageschoss
 (§ 49 BauG)
 
-Allgemeine Verordnung zum Baugesetz (ABauV)
-
-§ 16a 1)
-1
+§ 16a 3)
 Das Attikageschoss ist ein auf Flachdachbauten aufgesetztes, verkleinertes Geschoss und wird wie ein Dachgeschoss behandelt.
 2
 Es gilt als Attikageschoss, wenn die Grundfläche höchstens einem
@@ -405,6 +397,7 @@ liegen.
 Soweit die Nachbargrundstücke nicht übermässig beeinträchtigt werden,
 ist die Anordnung der Grundfläche frei und beeinflusst die Berechnung
 der Gebäudehöhe nicht.
+1
 
 IV. Abstände
 
@@ -431,16 +424,15 @@ einseitig offene Sitzplätze usw.) mit höchstens 40 m2 Grundfläche und
 3 m Gebäudehöhe. Wintergärten gelten nicht als Klein- und Anbauten.
 2
 Soweit die Gemeinden nichts anderes festlegen, gilt für Klein- und
-Anbauten ein Grenzabstand von 2 m, welcher mit schriftlicher Zustimmung der betroffenen Nachbarn reduziert oder aufgehoben werden kann.
-Gegenüber Hauptgebäuden und für Klein- und Anbauten untereinander
-gilt kein Gebäudeabstand, wenn die architektonischen, gesundheits- und
-feuerpolizeilichen Anforderungen gewahrt bleiben.
-3
-Soweit die Gemeinden nichts anderes festlegen, müssen Tiefbauten
-einen Grenzabstand von 50 cm aufweisen. Er kann mit schriftlicher
-1
+Anbauten ein Grenzabstand von 2 m, welcher mit schriftlicher Zustim1
 
-1) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+
+(AGS 2000 S. 140).
+2) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+
+(AGS 2000 S. 140).
+3) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
 
@@ -450,6 +442,13 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
+mung der betroffenen Nachbarn reduziert oder aufgehoben werden kann.
+Gegenüber Hauptgebäuden und für Klein- und Anbauten untereinander
+gilt kein Gebäudeabstand, wenn die architektonischen, gesundheits- und
+feuerpolizeilichen Anforderungen gewahrt bleiben.
+3
+Soweit die Gemeinden nichts anderes festlegen, müssen Tiefbauten
+einen Grenzabstand von 50 cm aufweisen. Er kann mit schriftlicher
 Zustimmung der betroffenen Nachbarn reduziert oder aufgehoben
 werden. 1)
 § 19
@@ -485,14 +484,6 @@ Abstände gegenüber Mehrfamilienhäusern.
 4
 Als Mehrfamilienhäuser gelten Gebäude mit vier und mehr Wohneinheiten. Einfamilienhausüberbauungen wie Reihenhäuser, Terrassenhäuser und dergleichen gelten nicht als Mehrfamilienhäuser.
 
-V. Arealüberbauungen
-§ 21
-1
-Soweit die Gemeinden nichts anderes festlegen, sind Arealüberbauungen Arealin allen Bauzonen zulässig. Die Gemeinden können Minimalwerte für überbauungen
-(§§ 46, 50 BauG)
-benötigte Landflächen festlegen.
-2
-Bewilligungsvoraussetzungen für Arealüberbauungen sind 1):
 1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
@@ -503,15 +494,22 @@ Bewilligungsvoraussetzungen für Arealüberbauungen sind 1):
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
-a)
-b)
-c)
-d)
+V. Arealüberbauungen
 
-haushälterische Nutzung des Bodens;
-gute architektonische Gestaltung der Bauten und der Freiräume;
-gute Einordnung in das Orts-, Quartier- und Landschaftsbild;
-sorgfältige und rationelle Erschliessung und gemeinsame Autoabstellanlagen;
+Arealüberbauungen
+(§§ 46, 50 BauG)
+
+§ 21
+1
+Soweit die Gemeinden nichts anderes festlegen, sind Arealüberbauungen
+in allen Bauzonen zulässig. Die Gemeinden können Minimalwerte für
+benötigte Landflächen festlegen.
+2
+Bewilligungsvoraussetzungen für Arealüberbauungen sind 1):
+a) haushälterische Nutzung des Bodens;
+b) gute architektonische Gestaltung der Bauten und der Freiräume;
+c) gute Einordnung in das Orts-, Quartier- und Landschaftsbild;
+d) sorgfältige und rationelle Erschliessung und gemeinsame Autoabstellanlagen;
 e) 2) energieeffiziente Bauten, welche
 – den MINERGIE®-Standard erreichen oder
 – den zulässigen Wärmebedarf gemäss § 7 Abs. 1 der Verordnung
@@ -529,15 +527,6 @@ a) Bauweise, Gebäudelänge, Gestaltung der Bauten (Gebäude- und
 Dachform);
 b) Grenz- und Gebäudeabstand, wobei gegenüber Nachbarparzellen der
 zonengemässe Grenzabstand einzuhalten ist;
-c) die Ausnützungsziffer um 15 %.
-5
-Die Gemeinden können ein zusätzliches Geschoss zulassen.
-
-Fachbericht
-
-§ 21a 6)
-Der Gemeinderat beauftragt nach Anhörung der Bauherrschaft auf deren
-Kosten eine unabhängige Fachperson mit der Ausarbeitung einer Stellungnahme darüber, ob die Arealüberbauung eine gesamthaft bessere
 1) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
 (AGS 2005 S. 184).
@@ -551,9 +540,6 @@ Kosten eine unabhängige Fachperson mit der Ausarbeitung einer Stellungnahme dar
 5) Eingefügt durch Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
 (AGS 2005 S. 184).
-6) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
-
-(AGS 2000 S. 140).
 
 10
 
@@ -561,37 +547,35 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
+c) die Ausnützungsziffer um 15 %.
+5
+Die Gemeinden können ein zusätzliches Geschoss zulassen.
+§ 21a 1)
+Der Gemeinderat beauftragt nach Anhörung der Bauherrschaft auf deren Fachbericht
+Kosten eine unabhängige Fachperson mit der Ausarbeitung einer Stellungnahme darüber, ob die Arealüberbauung eine gesamthaft bessere
 Lösung ermöglicht. Die Stellungnahme ist mit dem Baugesuch aufzulegen.
 
 C. Behindertengerechtes Bauen
-§ 22 1)
+§ 22 2)
 § 23
 1
 Öffentlich zugängliche Bauten, Bauten mit mehr als 50 Arbeitsplätzen Anforderungen
 und Mehrfamilienhäuser sind behindertengerecht zu erstellen. Es gelten (§ 53 BauG)
-folgende Anforderungen 2):
-a) 3) Aussenanlagen, Strassen und Wege mit Fussgängerverkehr sollen für
+folgende Anforderungen 3):
+a) 4) Aussenanlagen, Strassen und Wege mit Fussgängerverkehr sollen für
 behinderte Personen sicher benutzbar sein. Eingangsgeschosse und
 Aufzüge müssen für Rollstuhlfahrende von der Strasse und von Parkierungseinrichtungen her stufenlos erreichbar sein;
-b) 4) pro Anlage ist mindestens ein 3.50 m breiter, mit dem Rollstuhlsignet
+b) 5) pro Anlage ist mindestens ein 3.50 m breiter, mit dem Rollstuhlsignet
 bezeichneter Parkplatz in der Nähe des behindertengerechten Eingangs anzulegen. Bei grösseren Anlagen ist pro 50 Parkplätze ein
 Behindertenparkplatz anzulegen. Für Mehrfamilienhäuser legt § 23a
 die Zahl der Behindertenparkplätze fest;
-c) 5) Verbindungswege und Korridore müssen mindestens 1.20 m, Türen
+c) 6) Verbindungswege und Korridore müssen mindestens 1.20 m, Türen
 und Durchgänge mindestens 80 cm (Lichtmass) breit sein;
-d) Bedienungseinrichtungen (Schalter, Taster, Briefkasten usw.) müssen
-vom Rollstuhl aus erreichbar sein;
-e) Aufzüge müssen hinsichtlich Abmessungen und Ausführung der
-Kabine und der Türen sowie der Stockwerks- und Kabinentableaux
-behindertengerecht sein.
-2
-In öffentlich zugänglichen Bauten mit WC und in Bauten mit mehr als
-50 Arbeitsplätzen ist überdies mindestens ein rollstuhlgängiges WC zu
-erstellen. 6)
-1) Aufgehoben durch Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
-(AGS 2005 S. 184).
-2) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
+1) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+
+(AGS 2000 S. 140).
+2) Aufgehoben durch Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
 (AGS 2005 S. 184).
 3) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
@@ -613,12 +597,22 @@ erstellen. 6)
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+d)
+
+Bedienungseinrichtungen (Schalter, Taster, Briefkasten usw.) müssen
+vom Rollstuhl aus erreichbar sein;
+e) Aufzüge müssen hinsichtlich Abmessungen und Ausführung der
+Kabine und der Türen sowie der Stockwerks- und Kabinentableaux
+behindertengerecht sein.
+2
+In öffentlich zugänglichen Bauten mit WC und in Bauten mit mehr als
+50 Arbeitsplätzen ist überdies mindestens ein rollstuhlgängiges WC zu
+erstellen. 1)
+3
 Für die Ausführung im Einzelnen gilt als Richtlinie die Norm SN 521
 500 «Behindertengerechtes Bauen», Ausgabe 1988 mit Leitfaden
-Ausgabe 1993 des Procap, Schweizerischer Invaliden-Verband 1). 2)
-3
-
-§ 23a 3)
+Ausgabe 1993 des Procap, Schweizerischer Invaliden-Verband 2). 3)
+§ 23a 4)
 1
 Zusätzliche
 Alle Wohnungen von Mehrfamilienhäusern (Innen-, Neben- und
@@ -639,24 +633,15 @@ Bei weniger Wohneinheiten müssen alle Wohnungen mindestens eines
 Vollgeschosses behindertengerecht zugänglich sein. Die spätere Realisierung eines Behindertenparkplatzes und der nachträgliche Einbau eines
 Behindertenlifts müssen im Bedarfsfall möglich sein.
 
-D. Abstellplätze für Fahrzeuge
+1) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
-Gesamtkonzept
-(§ 55 BauG)
-
-§ 24
-Das Gesamtkonzept enthält die allgemeinen Ziele der Parkraumplanung
-und bildet die Grundlage zur Umsetzung. Es kann die anzustrebende
-Entwicklung in den einzelnen Gebieten aufzeigen und den kantonalen
-Massnahmenplan Luftreinhaltung für den Bereich der Parkierung konkretisieren.
-
-1) Zu
-
+(AGS 2005 S. 184).
 beziehen beim Procap, Schweizerischer Invaliden-Verband, Froburgstrasse 4, Postfach, 4601 Olten.
-2) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
+3) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 (AGS 2005 S. 184).
-3) Eingefügt durch Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
+4) Eingefügt durch Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 (AGS 2005 S. 184).
+2) Zu
 
 12
 
@@ -664,6 +649,12 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
+D. Abstellplätze für Fahrzeuge
+§ 24
+Das Gesamtkonzept enthält die allgemeinen Ziele der Parkraumplanung Gesamtkonzept
+und bildet die Grundlage zur Umsetzung. Es kann die anzustrebende (§ 55 BauG)
+Entwicklung in den einzelnen Gebieten aufzeigen und den kantonalen
+Massnahmenplan Luftreinhaltung für den Bereich der Parkierung konkretisieren.
 § 25
 1
 Für die Umschreibung der Begriffe und die Bemessung der Anzahl Begriffe und
@@ -686,19 +677,6 @@ gelten als Richtlinien die VSS-Normen SN 640 291 «Parkieren; Geome- Gestaltung
 trie» vom April 1982 und SN 640 292 «Parkieren; Anordnung» vom
 Februar 1996.
 
-E. Baubewilligungsverfahren
-I. Einleitung und Zusammenarbeit
-§ 27
-Dieser Abschnitt (§§ 27–41) regelt das Baubewilligungsverfahren und die Geltungsbereich
-Koordination von Verfahren für Vorhaben, auf die das Baugesetz und (§ 66 BauG)
-weitere Erlasse im Bereich der Raumplanung, des Umweltschutzes und
-des Bauwesens anwendbar sind.
-§ 28
-1
-Die am Verfahren beteiligten Privaten und Behörden arbeiten zusam- Beratung und
-Zusammenarbeit
-men.
-(§ 60 BauG)
 1) Zu
 
 beziehen beim Schweizerischen Verband der Strassen- und Verkehrsfachleute (VSS).
@@ -715,6 +693,30 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+E. Baubewilligungsverfahren
+I. Einleitung und Zusammenarbeit
+
+Geltungsbereich
+(§ 66 BauG)
+
+Beratung und
+Zusammenarbeit
+(§ 60 BauG)
+
+Projektdelegierte
+oder Projektdelegierter
+
+14
+
+§ 27
+Dieser Abschnitt (§§ 27–41) regelt das Baubewilligungsverfahren und die
+Koordination von Verfahren für Vorhaben, auf die das Baugesetz und
+weitere Erlasse im Bereich der Raumplanung, des Umweltschutzes und
+des Bauwesens anwendbar sind.
+§ 28
+1
+Die am Verfahren beteiligten Privaten und Behörden arbeiten zusammen.
+2
 Im Interesse einer zügigen Verfahrensabwicklung und der Koordination
 können der Gemeinderat, sowie für kantonale und eidgenössische
 Bewilligungen und Zustimmungen die kantonale Koordinationsstelle, vor
@@ -728,11 +730,6 @@ Ausarbeitung eines Ablaufprogramms verlangen.
 4
 Die Einreichung eines Gesuches verpflichtet zur Zusammenarbeit mit
 den Bewilligungsbehörden, insbesondere dazu, die erforderlichen Angaben und Unterlagen einzureichen und an einer beförderlichen und koordinierten Behandlung des Gesuches mitzuwirken. Dies hilft mit, Verzögerungen zu vermeiden.
-2
-
-Projektdelegierte
-oder Projektdelegierter
-
 § 29
 Eine fachkundige und zeitlich verfügbare natürliche Person kann auf
 Antrag oder mit Zustimmung der Gesuchsteller und auf deren Kosten als
@@ -744,34 +741,29 @@ Die Projektdelegierten sind Hilfsorgane der Verwaltung und nur an
 Gesetz und Recht sowie an die Weisungen der Behörde gebunden, die sie
 eingesetzt hat. Sie beraten die Behörde und bereiten deren Entscheide vor.
 Diese kann sie beauftragen, im Beisein einer Behördenvertretung
-Augenscheine und andere Beweise abzunehmen und gemeinsame
-Entscheidanträge auszuhandeln.
-3
-Verfügungen und Entscheide aller Art trifft die Behörde.
 1
-
-II. Befreiung von der Baubewilligungspflicht
-
-Bewilligungsfreie
-Bauten und
-Anlagen
-(§ 59 BauG)
-
-14
-
-§ 30
-1
-Keiner Baubewilligung bedürfen, unter Vorbehalt abweichender Nutzungsvorschriften für bestimmte Schutzzonen, im ganzen Gemeindegebiet:
-a) Weidezäune bis zu 1,50 m Höhe;
-b) Tiergehege von höchstens 25 m2 Fläche und Zaunhöhe bis zu 1,50 m;
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
-c)
+Augenscheine und andere Beweise abzunehmen und gemeinsame
+Entscheidanträge auszuhandeln.
+3
+Verfügungen und Entscheide aller Art trifft die Behörde.
 
-Anlagen, die weniger als 6 Monate am gleichen Standort aufgestellt
+II. Befreiung von der Baubewilligungspflicht
+§ 30
+1
+Keiner Baubewilligung bedürfen, unter Vorbehalt abweichender Nut- Bewilligungsfreie
+und
+zungsvorschriften für bestimmte Schutzzonen, im ganzen Gemeinde- Bauten
+Anlagen
+gebiet:
+(§ 59 BauG)
+a) Weidezäune bis zu 1,50 m Höhe;
+b) Tiergehege von höchstens 25 m2 Fläche und Zaunhöhe bis zu 1,50 m;
+c) Anlagen, die weniger als 6 Monate am gleichen Standort aufgestellt
 bleiben: begehbare Plastiktunnels und ähnliche Einrichtungen der
 Landwirtschaft und des Gartenbaus, sowie Schwimmbäder;
 d) Terrainveränderungen bis zu 80 cm Höhe oder Tiefe und bis zu
@@ -793,18 +785,9 @@ von 2 Monaten;
 d) auf bestehenden, rechtmässigen Abstellflächen, ausserhalb der
 Pflichtparkplätze, das Aufstellen einzelner Mobilheime, Wohnwagen
 und Boote während der Nichtbetriebszeit sowie das Abstellen von
-Fahrzeugen und Wohnwagen nichtsesshafter ethnischer Minderheiten
-bis zu einer Dauer von 2 Monaten an den vom Gemeinderat mit
-Zustimmung der Grundeigentümer erlaubten Standorten.
-3
-Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von der Einhaltung aller übrigen Vorschriften. Ist eine Ausnahmebewilligung erforderlich, ist ein Baubewilligungsverfahren durchzuführen. 2)
-
 1) Eingefügt durch Verordnung vom 5. Juni 1996, in Kraft seit 1. August 1996
 
 (AGS 1996 S. 121).
-2) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
-
-(AGS 2000 S. 140).
 
 15
 
@@ -812,14 +795,17 @@ Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von 
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+Fahrzeugen und Wohnwagen nichtsesshafter ethnischer Minderheiten
+bis zu einer Dauer von 2 Monaten an den vom Gemeinderat mit
+Zustimmung der Grundeigentümer erlaubten Standorten.
+3
+Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von der Einhaltung aller übrigen Vorschriften. Ist eine Ausnahmebewilligung erforderlich, ist ein Baubewilligungsverfahren durchzuführen. 1)
+
 III. Gesuchseingabe
 
 Inhalt des
 Gesuches
 (§ 60 BauG)
-
-Projektänderungen
-(§§ 60, 61 BauG)
 
 § 31
 1
@@ -832,31 +818,26 @@ Wo es die Beurteilung eines Gesuches erfordert, können Gemeinderat
 und kantonale Koordinationsstelle weitere Unterlagen wie Detailpläne,
 Lärmnachweis, Fotomontagen, Modelle, Berechnungen und Schattendiagramme verlangen. Die kantonale Koordinationsstelle kann zusätzliche
 Angaben für Ablagerungen, Gewerbe- und Industriebauten sowie
-Stallbauten verlangen 1). Dasselbe gilt bei Gesuchen um Ausnahmebewilligungen.
+Stallbauten verlangen 2). Dasselbe gilt bei Gesuchen um Ausnahmebewilligungen.
 2bis
 Ein Gesuch für Materialabbau muss die Pläne für den Abbau, die
 Rekultivierung oder Renaturierung sowie für die Etappierung enthalten.
 Das Gesuchsformular für den Materialabbau bezeichnet die weiteren für
 die Beurteilung nach der Umwelt- und Gewässerschutzgesetzgebung
-erforderlichen Angaben und Nachweise, insbesondere: 2)
+erforderlichen Angaben und Nachweise, insbesondere: 3)
 a) Materialnachweis;
 b) Hydrogeologischer Bericht;
 c) Angaben über das Auffüllmaterial.
 3
 Gemeinderat und kantonale Koordinationsstelle können bei geringfügigen Vorhaben eine vereinfachte Eingabe gestatten.
-§ 32
-Geringfügige Abweichungen von den bewilligten Plänen können vom
-Gemeinderat, gegebenenfalls mit Zustimmung der kantonalen Koordinationsstelle, formlos bewilligt werden. Die Abweichungen sind in den
-Plänen zu vermerken.
-2
-Für grössere Änderungen gilt das vereinfachte oder das ordentliche
-Verfahren.
-1
 
-1) Fassung gemäss Verordnung vom 29. November 2000, in Kraft seit 1. Januar
+1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+
+(AGS 2000 S. 140).
+2) Fassung gemäss Verordnung vom 29. November 2000, in Kraft seit 1. Januar
 
 2001 (AGS 2000 S. 348).
-2) Eingefügt durch Verordnung vom 29. November 2000, in Kraft seit 1. Januar
+3) Eingefügt durch Verordnung vom 29. November 2000, in Kraft seit 1. Januar
 
 2001 (AGS 2000 S. 348).
 
@@ -866,6 +847,15 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
+§ 32
+1
+Geringfügige Abweichungen von den bewilligten Plänen können vom ProjektGemeinderat, gegebenenfalls mit Zustimmung der kantonalen Koordina- änderungen
+(§§ 60, 61 BauG)
+tionsstelle, formlos bewilligt werden. Die Abweichungen sind in den
+Plänen zu vermerken.
+2
+Für grössere Änderungen gilt das vereinfachte oder das ordentliche
+Verfahren.
 § 33 1)
 
 IV. Bauprofile und Veröffentlichung
@@ -896,12 +886,6 @@ oder Sitz haben, die öffentliche Auflage vorgängig schriftlich mit, sofern
 dies ohne Verzögerung oder Erschwerung des Verfahrens möglich ist.
 3
 Die Publikation und die schriftliche Mitteilung haben zu enthalten:
-a) Name und Adresse der Gesuchsteller;
-b) Lage des Baugrundstückes;
-c) Umschreibung des Vorhabens;
-d) Gesuche für weitere Bewilligungen und Zustimmungen kantonaler
-oder eidgenössischer Behörden;
-e) Ort und Zeit der öffentlichen Auflage, Einsprachemöglichkeit, Einsprachestelle, Einsprachefrist und formelle Anforderungen an Einsprachen.
 
 1) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
@@ -913,12 +897,22 @@ e) Ort und Zeit der öffentlichen Auflage, Einsprachemöglichkeit, Einspracheste
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+a)
+b)
+c)
+d)
+
+Name und Adresse der Gesuchsteller;
+Lage des Baugrundstückes;
+Umschreibung des Vorhabens;
+Gesuche für weitere Bewilligungen und Zustimmungen kantonaler
+oder eidgenössischer Behörden;
+e) Ort und Zeit der öffentlichen Auflage, Einsprachemöglichkeit, Einsprachestelle, Einsprachefrist und formelle Anforderungen an Einsprachen.
+4
 Der Gemeinderat kann Bauvorhaben, die von vornherein nicht bewilligt
 werden können, ohne vorgängige Profilierung und Publikation abweisen.
 Verlangt der Gesuchsteller innert zwanzig Tagen seit Zustellung des Entscheides das ordentliche Verfahren, so lässt der Gemeinderat das Gesuch
 nachträglich profilieren und publizieren und entscheidet neu. 1)
-
-4
 
 V. Koordinationsentscheid
 
@@ -1023,9 +1017,10 @@ Rechtsmittel
 
 § 41 1)
 1
-Gegen Verfügungen und Entscheide des Gemeinderates in Anwendung
-der Baugesetzgebung kann innert 20 Tagen seit Zustellung beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden, soweit
-keine andere Behörde als zuständig erklärt wird.
+Gegen Verfügungen und Entscheide des Gemeinderats in Anwendung
+der Baugesetzgebung kann innert 30 Tagen seit Zustellung beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden, soweit
+keine andere Behörde als zuständig erklärt wird. Dessen Entscheid ist an
+das Verwaltungsgericht weiterziehbar. 2)
 2
 Beruht die Verfügung oder der Entscheid auf einer verbindlichen Weisung oder Verfügung des Departements Bau, Verkehr und Umwelt,
 entscheidet der Regierungsrat über die Beschwerde.
@@ -1036,7 +1031,7 @@ I. Unterhalt von Kantonsstrassen
 Winterdienst
 (§§ 98, 99 BauG)
 
-Der Winterdienst auf den Kantonsstrassen 2) obliegt
+Der Winterdienst auf den Kantonsstrassen 3) obliegt
 a) auf den Ausserortsstrecken für Personenunter- und -überführungen
 sowie Radwege den Gemeinden, im Übrigen dem Kanton;
 b) auf den Innerortsstrecken bezüglich der Schneeräumung und der
@@ -1053,7 +1048,10 @@ Der Kanton kann den ihm obliegenden Winterdienst gegen Entschädigung den Gemein
 gemäss Ziff. 80 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 425).
-2) Zur Festsetzung der Innerortsstrecken an Kantonsstrassen vgl. die Verordnung
+2) Fassung gemäss Ziff. 37. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 468).
+3) Zur Festsetzung der Innerortsstrecken an Kantonsstrassen vgl. die Verordnung
 über die Innerortsstrecken an Kantonsstrassen vom 10. März 1999 (SAR
 751.125).
 
