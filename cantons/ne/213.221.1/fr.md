@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/62504/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/62506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des contributions d'entretien (ARACE)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
@@ -108,25 +108,25 @@ avances
 lorsque:
 
 a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
-(colonne revenu) de la déclaration fiscale courante, ne dépasse pas s’il est
-seul 30.800 francs, ce montant étant augmenté de 7500 francs par enfant à
+(colonne revenu) de la déclaration fiscale courante, ne dépasse pas, s’il est
+seul, 32.300 francs, ce montant étant augmenté de 8000 francs par enfant à
 charge;
 b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.13 (colonne revenu) de
 la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
-il fait ménage commun, ne dépasse pas 45.700 francs, ce montant étant
-augmenté de 7500 francs par enfant à charge.
+il fait ménage commun, ne dépasse pas 48.000 francs, ce montant étant
+augmenté de 8000 francs par enfant à charge.
 2
 
 Le montant des avances correspond à la somme fixée par la décision
 judiciaire, mais au maximum à 200 francs par mois et par contribution, lorsque:
 a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
 (colonne revenu) de la déclaration fiscale courante, ne dépasse pas s’il est
-seul 35.800 francs, ce montant étant augmenté de 7500 francs par enfant à
+seul 37.300 francs, ce montant étant augmenté de 8000 francs par enfant à
 charge;
 b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.13 (colonne revenu) de
 la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
-il fait ménage commun, ne dépasse pas 50.700 francs, ce montant étant
-augmenté de 7500 francs par enfant à charge.
+il fait ménage commun, ne dépasse pas 53.000 francs, ce montant étant
+augmenté de 8000 francs par enfant à charge.
 3
 
 Le revenu effectif comprend, dans leur intégralité, toutes les rentes issues des
@@ -158,20 +158,20 @@ Art. 74) Des avances ne sont accordées que lorsque:
 2
 
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-Teneur selon A du 12 août 1998 (FO 1998 N° 62), A du 28 novembre 2007 (FO 2007 N° 91)
-et A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 13 décembre 2006 (FO 2006 N° 96), A du 28 novembre 2007 (FO 2007
-N° 91) et A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91), A du 19 décembre 2007 (FO 2007
+N° 97) et A du 8 décembre 2008 (FO 2008 N° 56)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91), A du 19 décembre 2007 (FO 2007
+N° 97) et A du 8 décembre 2008 (FO 2008 N° 56)
 
 213.221.1
 a) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
-fortune) de la déclaration fiscale courante, ne dépasse pas 52.300 francs.
+fortune) de la déclaration fiscale courante, ne dépasse pas 55.000 francs.
 Ce montant est doublé lorsque la fortune est représentée en tout ou partie
 par des biens immobiliers habités par le requérant ou des biens
 commerciaux exploités par lui et constituant une source de ses revenus;
 b) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
 fortune) de la déclaration fiscale courante, cumulée à celle de la personne
-avec laquelle il fait ménage commun, ne dépasse pas 83.700 francs. Ce
+avec laquelle il fait ménage commun, ne dépasse pas 88.000 francs. Ce
 montant est doublé lorsque la fortune est représentée en tout ou partie par
 des biens immobiliers habités par le requérant et la personne avec laquelle
 il fait ménage commun ou des biens commerciaux exploités par lui ou la
