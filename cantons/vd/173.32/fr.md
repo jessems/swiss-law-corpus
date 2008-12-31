@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.32"
 title: "LOI sur la juridiction constitutionnelle"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/107650/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20361"
 format: "pdf"
 ---
 
-Adopté le 05.10.2004, entrée en vigueur le 01.01.2005 - Etat au 01.07.2005 (en vigueur)
+Adopté le 05.10.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la juridiction constitutionnelle
@@ -91,15 +91,15 @@ Art. 6
 1
 Si l'acte attaqué est soumis au référendum obligatoire ou fait l'objet d'une demande de référendum, le vote populaire ne
 peut avoir lieu avant que la Cour ait rendu son arrêt.
-c) Effet suspensif
-Art. 7
-1
-La requête suspend l'entrée en vigueur de l'acte attaqué sauf décision contraire de la Cour.
 
 173.32
 
 L. juridiction constitutionnelle
 
+c) Effet suspensif
+Art. 7
+1
+La requête suspend l'entrée en vigueur de l'acte attaqué sauf décision contraire de la Cour.
 d) Motifs à l'appui de la requête
 Art. 8
 1
@@ -129,12 +129,13 @@ protection à ce que l'acte attaqué soit annulé.
 2
 
 Ont également qualité pour former une requête :
-a. la municipalité;
-b. un dixième des membres du conseil communal, un cinquième des membres du conseil général, ou un groupe
+a.
+b.
+
+la municipalité ;
+un dixième des membres du conseil communal, un cinquième des membres du conseil général, ou un groupe
 politique.
-
 3
-
 Seules la municipalité ou une fraction de l'autorité législative, telle que définie sous lettre b ci-dessus peuvent recourir
 contre le refus d'approbation cantonal d'un règlement communal.
 
@@ -147,15 +148,15 @@ Ouverture de la procédure
 1
 Le dépôt de la requête fait l'objet d'une publication officielle à bref délai.
 Art. 12
-Instruction
+Instruction 3
 1
 La Cour invite l'autorité ayant édicté l'acte attaqué à produire les travaux préparatoires et à se déterminer sur la requête; le
 Conseil d'Etat et, s'agissant d'actes communaux, la municipalité prennent également position.
 2
 
-Le juge rapporteur désigné dirige l'instruction; au surplus les articles 28, 31, alinéas 2 à 4, 32, 33, 35, 35a, 38, alinéas 1 et
-3, 39 à 41, 43, 44, 48, 49, 52, alinéa 1 et 55 de la loi sur la juridiction et la procédure administratives Asont applicables par
-analogie.
+Le juge rapporteur désigné dirige l'instruction ; au surplus les articles 7, alinéa 1, 9 à 12, 16, alinéa 3, 18 à 21, 26, 27,
+alinéa 3, 29, 30, 34, 45, 47, alinéas 2 et 3, 49, alinéa 1, 50, 51, 55, 56, alinéa 2, 57, 78, 79, alinéa 1, 81, alinéas 1 à 3,
+82 et 91 de la loi sur la procédure administrative Asont applicables par analogie.
 Art. 13
 Pouvoir d'examen
 1
@@ -189,17 +190,18 @@ Art. 17
 1
 Lorsque la Cour déclare l'acte attaqué contraire au droit supérieur, il est annulé. Il en est de même lorsque seules certaines
 dispositions sont déclarées contraires, si la Cour les juge inséparables de l'ensemble de la loi.
+
+Tribunal cantonal, Tribunal administratif, Cour constitutionnelle
+
+173.32
+
 c) Actes partiellement contraires
 Art. 18
 1
 Lorsque certaines dispositions sont déclarées contraires au droit supérieur, elles seules sont annulées, si la Cour les juge
 séparables de l'acte attaqué. Pour le reste, la procédure suit son cours conformément à l'article 16.
 
-Tribunal cantonal, Tribunal administratif, Cour constitutionnelle
-
 TITRE III
-
-173.32
 
 CONTENTIEUX DE L'EXERCICE DES DROITS POLITIQUES
 
@@ -270,7 +272,7 @@ Tableau des modifications ( LJC )
 173.32
 
 en vigueur
-Etat au 01.07.2005
+Etat au 01.01.2009
 
 Loi sur la juridiction constitutionnelle (LJC)
 du 05.10.2004
@@ -327,17 +329,18 @@ Alinéa(s)
 
 173.32-02
 
-(RA/FAO 29.06.2007)
-
 modif. en
 
-historique article
+(RA/FAO 29.06.2007)
+
+historique
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
 
 bloc le 12.06.2007
+Actes liés
 Art.
 
 Alinéa(s)
@@ -351,59 +354,105 @@ Alinéa(s)
 En vigueur le
 
 Etat
-historique article
-historique article
+historique
+historique
 
 Modification
 
+modif. en
+
 (RA/FAO 11.11.2008)
 
-modif. en
-bloc le 28.10.2008
+ev le 01.01.2009
 
+(RA/FAO 30.12.2008)
+
+bloc le 28.10.2008
 Actes liés
 Art.
+12
 
 Alinéa(s)
+2
+
+173.32-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 04.12.2012)
+
+historique
+
+ev le 01.07.2013
+
+(RA/FAO 05.03.2013)
+
+bloc le 20.11.2012
+Actes liés
+Art.
+10
+
+Alinéa(s)
+1-3
 
 En vigueur le
 
 Etat
+Modification
+
+historique
 
 Tableau des commentaires (LJC)
 
 173.32
-
-en vigueur
-
 lien vers acte en vigueur
 
 Loi sur la juridiction constitutionnelle (LJC)
 du 05.10.2004
 Préambule
-Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. A :
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
+Comm. A :
 
 Art. 12
 
-lien vers article
-
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
-
-Art. 19
+Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 lien vers article
 
-Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
+Comm. A :
 
 Art. 23
 
+Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
+
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. A :
+
+Art. 19
+
+Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+
+Loi du 16.05.1989 sur l'exercice des droits politiques (RSV 160.01)
+
+lien vers article
+
+Comm. A :
+
+Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
+
+Comm. B :
+
+Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+
+en vigueur
