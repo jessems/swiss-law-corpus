@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Ordinanza del 29 novembre 1995 concernente l'amministrazione dell'esercito (OAE)"
 short: "OAE"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301
 
 (OAE)
-del 29 novembre 1995 (Stato 7 novembre 2006)
+del 29 novembre 1995 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 167 capoverso 3 del decreto federale del 30 marzo 19491
@@ -148,7 +148,7 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4269).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -265,7 +265,7 @@ Introdotto dal n. I dell’O del 22 nov. 2000 (RU 2000 2976). Nuovo testo giusta
 dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004 (RU 2003 4007).
 Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 878).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -374,7 +374,7 @@ Abrogati dal n. I dell’O del 20 nov. 2002 (RU 2002 4201).
 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
 Abrogati dal n. I dell’O del 20 nov. 2002 (RU 2002 4201).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -488,7 +488,7 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2001, in vigore dal 1° gen. 200
 
 510.301
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 a.
 
@@ -642,7 +642,7 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 200
 (RU 2004 3197).
 Abrogato dal n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -790,7 +790,7 @@ Abrogato dal n. I dell’O del 20 nov. 2002 (RU 2002 4201).
 Abrogato dal il n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (RU 2003 4007).
 Nuovo testo giusta il n. IV dell’O del 10 dic. 2004 (RU 2004 5319).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -924,7 +924,7 @@ Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -1064,17 +1064,17 @@ Nuovo testo giusta il n. I dell’O del 29 set. 2006, in vigore dal 1° gen. 200
 (RU 2006 4269).
 Abrogata dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2006 4269).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
 Capitolo 2: Sussistenza in pensione
-Sezione 1: ...52
+Sezione 1: …52
 Art. 74
 1 Quando la sussistenza in natura non è possibile, nei casi stabiliti dalla Base logi-
 
 stica dell’esercito può essere ordinata la sussistenza in pensione.53
-2 ...54
+2 …54
 3 La Base logistica dell’esercito stabilisce le indennità per la sussistenza in pensione.
 
 Esse sono di 50 franchi al massimo per persona e giorno. Devono essere pagati soltanto i pasti effettivamente serviti.55
@@ -1099,7 +1099,7 @@ c.
 per la cena, se la partenza dal domicilio avviene prima delle 19.00 o l’arrivo
 al domicilio avviene dopo le 19.30.
 
-Sezione 2: ...
+Sezione 2: …
 Art. 7556
 Art. 76 a 7857
 
@@ -1125,7 +1125,7 @@ Abrogati dal il n. I dell’O del 22 ott. 2003, con effetto dal 1° gen. 2004 (R
 
 Organizzazione e amministrazione
 
-Sezione 3: ...
+Sezione 3: …
 Art. 79 a 8158
 
 Capitolo 3: Approvvigionamento con sussistenza
@@ -1184,7 +1184,7 @@ Introdotta dal il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004 (R
 Nuovo testo giusta il n. I dell’O del 30 set. 1996, in vigore dal 1° gen. 1997
 (RU 1996 2752).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -1226,7 +1226,7 @@ prescrizioni della Base logistica dell’esercito.
 
 queste ultime.
 
-Sezione 4: ...
+Sezione 4: …
 Art. 8964
 
 62
@@ -1286,7 +1286,7 @@ per la via di servizio alla Base logistica dell’esercito, allegandovi un preve
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 Art. 94
 
@@ -1390,7 +1390,7 @@ Aliquote
 
 1 L’indennità di pernottamento corrisponde al prezzo usuale locale di una camera,
 
-ma è di franchi 46 al massimo per persona e notte. In casi speciali la Base logistica
+ma è di franchi 70 al massimo per persona e notte. In casi speciali la Base logistica
 dell’esercito può aumentare l’indennità di pernottamento fino a 100 franchi al massimo per persona e notte.69
 2 L’indennità è aumentata del 25 per cento quando la camera è occupata per non più
 
@@ -1409,10 +1409,10 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 (RU 2003 4007).
 Nuovo testo giusta il n. I dell’O del 30 set. 1996, in vigore dal 1° gen. 1997
 (RU 1996 2752).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2706).
+Nuovo testo giusta il n. I dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4871).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -1528,7 +1528,7 @@ militari.
 Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 878).
 Nuovo testo giusta il n. I dell’O del 7 dic. 1998 (RU 1999 878).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 Art. 111
 
@@ -1543,7 +1543,7 @@ autorità militari, il pagamento dei costi è differito.
 
 blico, le legittimazioni necessarie per il conteggio dei prezzi di trasporto (prezzi per
 biglietti, bagagli, veicoli, animali, materiale e merci destinati all’esercito).
-3 ...74
+3 …74
 
 Sezione 2: Viaggi
 Art. 11275
@@ -1664,7 +1664,7 @@ Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4201).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -1673,7 +1673,7 @@ Amministrazione dell’esercito − O
 fatture sono trasmesse alla Base logistica dell’esercito per il pagamento.
 L’autorizzazione dev’essere allegata alla fattura.82
 
-Capitolo 3:...
+Capitolo 3:…
 Art. 12083
 
 Titolo 6: Servizio sanitario
@@ -1711,11 +1711,6 @@ Prestazioni alla popolazione civile
 In principio i medici di truppa possono prestare aiuto alla popolazione civile solo in
 caso d’emergenza, quando nessun medico civile è raggiungibile. Questo aiuto è
 gratuito.
-Art. 124
-
-Convocazione di ufficiali sanitari
-
-Gli ufficiali sanitari che trascurano o non adempiono i loro obblighi quanto alla stesura di rapporti medici possono essere convocati dallo Stato maggiore di condotta
 
 82
 83
@@ -1733,9 +1728,13 @@ Nuovo testo giusta il n. I dell’O del 20 nov. 2002, in vigore dal 1° gen. 200
 27
 
 510.301
+Art. 124
 
 Organizzazione e amministrazione
 
+Convocazione di ufficiali sanitari
+
+Gli ufficiali sanitari che trascurano o non adempiono i loro obblighi quanto alla stesura di rapporti medici possono essere convocati dallo Stato maggiore di condotta
 dell’esercito, dal medico in capo dell’esercito, per compilare o completare questi
 rapporti, dare le spiegazioni desiderate o eseguire altri lavori completivi. In tal caso,
 essi non hanno diritto al soldo, né a qualsiasi altra indennità.
@@ -1778,7 +1777,7 @@ sussistenza e l’alloggio. Alla fine del servizio, l’eventuale saldo attivo d
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -1885,7 +1884,7 @@ difesa, della protezione della popolazione e dello sport.
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 Art. 138a89
 
@@ -2011,7 +2010,7 @@ adatti.
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -2120,7 +2119,7 @@ Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4007).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -2234,7 +2233,7 @@ Nuovo testo giusta il n. II 26 dell’O del 1° dic. 1997, in vigore dal 1° gen
 
 36
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 Art. 164
 
@@ -2259,7 +2258,7 @@ Acquisto
 Per fabbisogni straordinari o supplementari, gli stati maggiori e le unità acquistano il
 loro materiale d’ufficio nel commercio, a carico del credito del comandante.
 
-Titolo 12: ...
+Titolo 12: …
 Art. 167107
 
 Titolo 13: Danni e risarcimenti108
@@ -2312,7 +2311,7 @@ le Forze terrestri nei casi che concernono:
 truppa fuori del servizio e le indennità delle associazioni mantello,
 2. le pretese dei Cantoni o di enti privati concernenti l’istruzione tecnica
 premilitare nonché i sussidi della Confederazione a organizzazioni private e le domande di rimborso avanzate dalla Confederazione,
-3. ...109
+3. …109
 4. le pretese riguardanti il noleggio di cavalli e cani militari,
 5. le pretese riguardanti la consegna di cavalli federali del treno ai militari,
 6. le pretese riguardanti la vendita di cavalli da sella di proprietà della
@@ -2326,7 +2325,7 @@ c.
 
 le Forze aeree nei casi che concernono:
 1. le domande di risarcimento per danni cagionati da militari agli aeromobili;
-2. ...110
+2. …110
 3. i premi, le indennità e i supplementi ai militari nel servizio di volo militare;
 
 d.
@@ -2349,7 +2348,7 @@ del rimanente equipaggiamento dell’esercito, sempre che non sia competente un 
 Abrogato dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2006 4269).
 Abrogato dal n. I dell’O del 29 set. 2006, con effetto dal 1° gen. 2007 (RU 2006 4269).
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -2495,7 +2494,7 @@ Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5097).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 5097).
 RS 235.11
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 510.301
 
@@ -2578,7 +2577,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1996.
 
 510.301
 
-Amministrazione dell’esercito − O
+Amministrazione dell’esercito. O
 
 Appendice 1124
 (art. 96)
@@ -2602,7 +2601,6 @@ Accantonamenti
 1.2.3.
 
 1.2.4.
-1.2.5.
 
 124
 
@@ -2636,10 +2634,6 @@ gabinetti, carta igienica, lavabi, acqua,
 materiale di pulizia, depurazione delle
 acque)
 Stoviglie
-Cucina
-(compresi apparecchi di cottura, batteria
-da cucina e altre attrezzature, elettricità
-per l’illuminazione e per piccoli apparecchi, acqua, depurazione delle acque)
 
 Fr.
 
@@ -2678,16 +2672,11 @@ Fr.
 
 ×
 
-1.20
-
-–.90
-
 ×
 
-×
-
-Originaria appendice. Aggiornata dai n. II delle O del 30 set. 1996 (RU 1996 2752) e
-20 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4201).
+Originaria appendice. Aggiornata dai n. II delle O del 30 set. 1996 (RU 1996 2752), del
+20 nov. 2002 (RU 2002 4201) e del 15 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4871).
 
 43
 
@@ -2707,6 +2696,13 @@ della protezione
 civile
 Fr.
 
+1.2.5. Cucina
+(compresi apparecchi di cottura, batteria
+da cucina e altre attrezzature, elettricità
+per l’illuminazione e per piccoli apparecchi, acqua, depurazione delle acque)
+×
+1.20
+–.90
 1.3.
 Prestazioni speciali
 1.3.1. Accantonamento di fortuna
@@ -2768,84 +2764,89 @@ Eliminazione dei rifiuti
 contenitore, sul sacco, a peso, ecc.), le spese effettive per l’eliminazione dei rifiuti
 possono essere pagate secondo la tariffa locale in uso e addebitate alla cassa di
 servizio.
+
+44
+
+510.301
+
+Amministrazione dell’esercito. O
+
+Per persona
+e giorno
+
+Locali in
+Accantonamenti
+Fr.
+
+Impianti e locali
+della protezione
+civile
+Fr.
+
 1.8.2. Se le spese effettive per l’eliminazione dei rifiuti non possono essere determinate,
 possono essere pagate le seguenti indennità, per persona e giorno, a spese della cassa
 di servizio:
 a. 10 centesimi per i rifiuti domestici;
 b. 10 centesimi per i rifiuti di cucina.
 
-44
-
-510.301
-
-Amministrazione dell’esercito − O
-
 Per
 persona
 e notte
 
-Camere in
-
-Alberghi e
-locande
-Fr.
-
 2.
 
-2.1.
+2.1
 
-2.2.
-
-1)
-2)
+2.2
 
 Camere
-Cura delle camere e dell’equipaggiamento personale da
-parte della truppa (vedi art. 107 a 109)
-Ufficiali, sottufficiali superiori e singoli militari
-donne, che devono essere alloggiati in camere
-a. Camera con uso della doccia o del bagno sul
-piano
-×
-b. Camera con doccia/bagno
-×
-Sergenti, caporali, appuntati e soldati, se le condi×
-zioni di servizio permettono l’uso di camere2)
+Cura delle camere e dell’equipaggiamento
+personale da parte della truppa
+(vedi art. 107–109)
+Ufficiali, sottufficiali superiori e singoli
+militari donne che devono essere alloggiati in
+camere:
+a. camera singola
+b. camera a più letti
+Sottufficiali e militari di truppa, se le
+condizioni di servizio permettono l’uso di
+camere.2
+
+Prezzi delle camere (riscaldamento
+compreso) secondo le tariffe locali in
+uso, ma al massimo fr.:
+
+70.–1
+60.–1
+30.–1
+Le indennità suindicate sono aumentate del 25 % quando la camera è
+occupata sino a 4 notti
+
+1
+2
+
+Compresa l’imposta sul valore aggiunto all’aliquota normale.
+Pagamento diretto ai militari che pagano essi stessi il loro alloggiatore.
+
+45
+
+510.301
+
+Organizzazione e amministrazione
+
+Per
+
+3.
 
 3.1.
 3.2.
 
 3.3.
 
-Prezzi delle camere
-secondo le tariffe locali
-in uso, ma al massimo
+4.
 
-42.—1)
-46.—1)
-
-25.—
-27.—
-
-15.—1)
-15.—
-Le indennità suindicate
-sono aumentate del
-25 % quando la camera
-è occupata sino a
-4 notti
-
-Compresa l’imposta sul valore aggiunto all’aliquota normale.
-Pagamento diretto ai militari, i quali pagano essi stessi il loro alloggiatore.
-
-Per
-
-3.
-
-Edifici
-pubblici
-e privati
-Fr.
+4.1.
+4.2.
 
 Uffici, locali postali, locali per
 visita ammalati e per
@@ -2862,6 +2863,23 @@ l’infermeria:
 a. letti con materassi e biancheria
 b. letti con materassi senza
 biancheria
+c. materassi con biancheria
+La biancheria è lavata a spese
+della cassa di servizio
+Locali per rapporti
+(uso saltuario)
+compresa l’illuminazione
+Locale fino a 30 m2
+Supplemento per locali più
+grandi
+
+Magazzini
+compresa l’illuminazione
+5.1.
+Magazzini in genere
+5.1.1. Locale fino a 30 m2
+5.1.2. Supplemento per locali più
+grandi
 
 Locali in
 Alberghi e
@@ -2904,58 +2922,12 @@ giorno
 2.50
 
 giorno
-
-1.50
-
-1.50
-
-45
-
-510.301
-
-Organizzazione e amministrazione
-
-Per
-
-c. materassi con biancheria
-La biancheria è lavata a spese
-della cassa di servizio
-4.
-
-4.1.
-4.2.
-
-Locali per rapporti
-(uso saltuario)
-compresa l’illuminazione
-Locale fino a 30 m2
-Supplemento per locali più
-grandi
-
-Magazzini
-compresa l’illuminazione
-5.1.
-Magazzini in genere
-5.1.1. Locale fino a 30 m2
-5.1.2. Supplemento per locali più
-grandi
-
 giorno
 
-Locali in
-Alberghi e
-locande
-
-Edifici
-pubblici
-e privati
-
-Fr.
-
-Fr.
-
+1.50
 1.50
 
+1.50
 1.50
 
 giorno
@@ -2980,13 +2952,7 @@ d’uso
 
 5.
 
-Magazzini provvisti di binari di
-raccordo alla rete ferroviaria,
-rampe di carico, montacarichi e
-altri impianti
-5.2.1. Locale fino a 30 m2
-5.2.2. Supplemento per locali più
-grandi
+46
 
 giorno
 3.—
@@ -3000,12 +2966,43 @@ giorno
 
 1.—
 
+510.301
+
+Amministrazione dell’esercito. O
+
+Per
+
+Magazzini provvisti di binari di
+raccordo alla rete ferroviaria,
+rampe di carico, montacarichi e
+altri impianti
+5.2.1. Locale fino a 30 m2
+5.2.2. Supplemento per locali più
+grandi
+
+Locali in
+Alberghi e
+locande
+
+Edifici
+pubblici
+e privati
+
+Fr.
+
+Fr.
+
+Riscaldamento
+soltanto per i
+giorni
+effettivi di
+riscaldamento
+Fr.
+
 5.2.
 
 6.
 6.1.
-
-46
 
 Stalle
 Indennità globale
@@ -3015,35 +3012,6 @@ secondo il numero 6.2. Qualora
 non siano fornite interamente le
 prestazioni, l’indennità va
 proporzionalmente ridotta
-
-giorno
-5.—
-ogni 10 m2
-o
-frazione in
-più/giorno 1.—
-
-cavallo o
-mulo
-e giorno
-3.—
-
-Riscaldamento
-soltanto per i
-giorni
-effettivi di
-riscaldamento
-Fr.
-
-5.—
-
-1.—
-
-510.301
-
-Amministrazione dell’esercito − O
-
-Per
 
 6.2.
 Prestazioni singole
@@ -3064,21 +3032,21 @@ utilizzate dagli artigiani militari
 Uso di macchine e attrezzi
 Consumo di energia elettrica
 
-Veicoli a motore
-(se l’alloggiamento è
-necessario)
-Rimesse (compresi illuminazione, riscaldamento e
-consumo d’acqua)
-– durante le prime 10 notti
-– dall’11a notte
+giorno
+5.—
+ogni 10 m2
+o
+frazione in
+più/giorno 1.—
 
-Edifici
-pubblici
-e privati
+5.—
 
-Fr.
+1.—
 
-Fr.
+cavallo o
+mulo
+e giorno
+3.—
 
 cavallo o
 mulo
@@ -3089,13 +3057,6 @@ e giorno
 cavallo o
 mulo
 e giorno
-
-Riscaldamento
-soltanto per i
-giorni
-effettivi di
-riscaldamento
-Fr.
 
 2.10
 –.30
@@ -3106,17 +3067,29 @@ e giorno effettivo d’uso
 Secondo le tariffe locali
 Secondo le tariffe locali
 
+12 franchi
+
+47
+
+510.301
+
+Organizzazione e amministrazione
+
 Per
 veicolo/
 notte
 
 8.
 
-Locali in
-Alberghi e
-locande
+48
 
-12 franchi
+Veicoli a motore
+(se l’alloggiamento è
+necessario)
+Rimesse (compresi illuminazione, riscaldamento e
+consumo d’acqua)
+– durante le prime 10 notti
+– dall’11a notte
 
 Motociclette,
 rimorchi
@@ -3145,11 +3118,9 @@ Fr.
 7.50
 3.75
 
-47
-
 510.301
 
-Organizzazione e amministrazione
+Amministrazione dell’esercito. O
 
 Appendice 2125
 (art. 168b cpv. 3)
@@ -3224,13 +3195,13 @@ e nome, via, NPA, località, numeri telefonici (professionale, privato e mobile)
 
 125
 
-48
-
 Introdotta dal n. II cpv. 2 dell’O del 5 dic. 2003 (RU 2003 5097).
+
+49
 
 510.301
 
-Amministrazione dell’esercito − O
+Organizzazione e amministrazione
 
 Settore
 
@@ -3297,13 +3268,13 @@ Passeggeri
 Grado, cognome e nome, ferite e danni
 alla proprietà
 
-49
+50
 
 510.301
 
-Settore
+Amministrazione dell’esercito. O
 
-Organizzazione e amministrazione
+Settore
 
 Contenuti
 
@@ -3354,15 +3325,15 @@ del pagamento
 IV. Registrazione di una nuova fattura
 Creditore/beneficiario
 
-50
-
 Cognome e nome, indirizzo, NPA,
 località, conto bancario/postale e motivo
 del pagamento
 
+51
+
 510.301
 
-Amministrazione dell’esercito − O
+Organizzazione e amministrazione
 
 Appendice 3126
 (art. 168b cpv. 3)
@@ -3417,6 +3388,8 @@ Perizie speciali
 
 126
 
+52
+
 Essi possono inoltre registrare
 nuovi incartamenti e nuovi casi
 di danno, assegnare compiti e
@@ -3442,11 +3415,3 @@ attività sono loro consegnati in
 forma cartacea.
 
 Introdotta dal n. II cpv. 1 dell’O del 5 dic. 2003 (RU 2003 5097).
-
-51
-
-510.301
-
-52
-
-Organizzazione e amministrazione
