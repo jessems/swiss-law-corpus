@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "931.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105806/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20178"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 3
@@ -107,20 +107,24 @@ Bauten und Anlagen im Wald
 1
 Forstliche Bauten und Anlagen werden von der Direktion des Innern
 bewilligt, wenn sie für die Waldbewirtschaftung oder zum Schutz vor Naturereignissen notwendig und zweckmässig sind und ihrer Errichtung keine
-überwiegenden öffentlichen Interessen entgegenstehen.
+überwiegenden öffentlichen Interessen entgegenstehen. Davon ausgenommen ist der forstliche Wasserbau.2)
 2
 Nichtforstlichen Kleinbauten und -anlagen wird nur zugestimmt, wenn
 ein öffentliches Interesse daran besteht und sie sowohl bei der Errichtung als
 auch bei der Benützung mit dem Wald als naturnahe Lebensgemeinschaft vereinbar sind.
 3
 Im Übrigen gelten die Vorschriften des Planungs- und Baugesetzes1).
-
+4
+Für den forstlichen Wasserbau ist die Zustimmung der Direktion des
+Innern notwendig.2)
 1)
+2)
 
 BGS 721.11
+Fassung gemäss § 97a Ziff. 2 Änd. GewG vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 2009.
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 3. Abschnitt
@@ -196,7 +200,7 @@ Keine Melde- und Bewilligungspflicht besteht für Wanderungen auf Waldstrassen u
 2
 Bewilligungspflichtig sind ebenso alle Veranstaltungen, deren Auswirkungen geeignet sind, den Wald als naturnahe Lebensgemeinschaft ernsthaft
 5
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 zu gefährden. Darunter fallen insbesondere Rad-, Ski- oder Reitsportveranstaltungen sowie Veranstaltungen, an denen akustische Verstärkeranlagen,
@@ -276,7 +280,7 @@ Die Erstellung der Waldwirtschaftspläne erfolgt in der Form von Vereinbarungen 
 Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
 
 7
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 § 15
@@ -364,7 +368,7 @@ der Kanton angemessen an den Kosten beteiligen.
 BGS 432.1
 
 9
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 § 21
@@ -409,13 +413,13 @@ Kantonsbeiträge für Massnahmen
 von besonderem öffentlichem Interesse
 1
 Der Kanton leistet Beiträge bis zu 70 Prozent an die beitragsberechtigten Kosten für forstliche Massnahmen, die von den Forstbehörden als von besonderem öffentlichem Interesse anerkannt oder angeordnet werden:
-a) zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen;
+a) zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, davon ausgenommen ist der forstliche Wasserbau;1)
 b) zur minimalen Pflege von Wäldern mit Schutzfunktion;
 c) zur Anlage und Wiederherstellung von Wäldern mit Schutzfunktion;
 d) zur Gewährleistung der Verkehrssicherheit entlang öffentlicher Strassen;
 e) zur Verhütung und Behebung von Waldschäden;
 f) zur Verwirklichung des Natur- und Landschaftsschutzes;
-g) zur Gewährleistung der Erholungsfunktion.1)
+g) zur Gewährleistung der Erholungsfunktion.2)
 2
 Sind keine Bundesbeiträge erhältlich oder sind die Kosten einer Massnahme nach Abs.1 aus anderen Gründen nicht voll gedeckt, kann der Kantonsbeitrag auf über 70 Prozent der beitragsberechtigten Kosten angehoben werden.
 3
@@ -437,11 +441,13 @@ der beitragsberechtigten Kosten angehoben werden.
 3
 Das Kantonsforstamt erstellt eine Prioritätenordnung für die Verwendung der gemäss Staatsvoranschlag zur Verfügung stehenden Mittel.
 1)
+2)
 
+Fassung gemäss § 97a Ziff. 2 Änd. GewG vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 2009.
 Fassung gemäss Änderung vom 27. Sept. 2007 (GS 29, 635); in Kraft am 1. Jan. 2008.
 
 11
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 § 26
@@ -493,7 +499,7 @@ e) sichert Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder 
 Kantonsbeitrag den Betrag von Fr. 200 000.– nicht übersteigt, sichert die
 Direktion des Innern diesen zu;2)
 f) sichert Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen zu; sofern der Kantonsbeitrag den Betrag von
-Fr. 200000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;2)
+Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;2)
 g) sichert Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und
 der Holzwirtschaft zu; sofern der Kantonsbeitrag den Betrag von
 Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen zu;2)
@@ -519,7 +525,7 @@ Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 336); in Kraft am 1. Jan. 200
 2)
 
 13
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 f) beschränkt dauerhaft den Zugang zum Wald und die Ausübung störender
@@ -601,7 +607,7 @@ BGS 721.11
 BGS 311.1; Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
 15
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 931.1
 8. Abschnitt
