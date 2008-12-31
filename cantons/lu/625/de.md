@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "625"
 title: "Mietwertverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/51703/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/51708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9789"
 format: "pdf"
 ---
@@ -42,6 +42,10 @@ PDF (90KB)
 
 Anhang 1 (46KB)
 Anhang 2 (39KB)
+
+Hinweise
+
+Erlass ändert per 1. Januar 2010
 
 Tabelle der Änderungen der Mietwertverordnung vom 31. Oktober 2000 (G 2000 335)
 Nr. der
