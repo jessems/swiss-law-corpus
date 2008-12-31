@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.210"
 title: "Verordnung über die Landumlegung und die Grenzbereinigung"
 lang: "de"
-version: "1990-03-01"
-source: "https://www.lexfind.ch/tolv/84899/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17207"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Verordnung über die Landumlegung und die Grenzbereinigung
 
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf § 90 Buchstabe d des Planungs- und Baugesetzes vom 14. Mai
-2
-1987, nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer
+1987,2 nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer
 Spezialkommission,
 
 beschliesst:
@@ -29,8 +28,6 @@ A. Allgemeine Bestimmungen
 §1
 
 Begriff und Zwecke
-
-1
 
 Die Landumlegung besteht in der Zusammenlegung von Grundstücken, der
 Neuzuteilung des Eigentums und in der Neuordnung anderer dinglicher Rechte.
@@ -43,29 +40,30 @@ b) die Berücksichtigung der Nutzungsinteressen der Grundeigentümer und ihre
 Gleichbehandlung beim Erlass oder bei der Änderung von Zonen-, Erschliessungs- oder Gestaltungsplänen zu erleichtern.
 3
 Die Landumlegung muss auf einem Zonen-, Erschliessungs- oder Gestaltungsplan beruhen, der rechtskräftig ist oder gleichzeitig aufgelegt wird.
+1
+
 §2
 
 Geltungsbereich
-
-1
 
 Diese Verordnung regelt die Landumlegung innerhalb der Bauzonen (Baulandumlegung) und die Umlegung von Bau- und Nichtbauland (Gesamt-umlegung).
 2
 Die Vorschriften über die landwirtschaftliche Güterzusammenlegung und über
 die Landumlegung für öffentliche Werke bleiben vorbehalten.
+1
+
 §3
 
 Umlegungsgebiet
 
 1
-
 In die Umlegung sind alle unüberbauten und überbauten Grundstücke, Grundstücksteile, dinglichen und vorgemerkten persönlichen Rechte einzubeziehen,
 ohne die eine Landumlegung nicht zweckmässig durchgeführt werden kann.
 2
 Grundstücke, die nicht verändert werden sollen oder deren Einbezug die Umlegung wesentlich erschweren würden, können ganz oder teilweise ausgenommen
 werden.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2009
 
 1
 
@@ -77,7 +75,6 @@ B. Durchführung der Landumlegung
 Durchführung durch die Grundeigentümer
 
 1
-
 Eine Landumlegung kann mittels privatrechtlicher Vereinbarung durchgeführt
 werden, wenn alle Grundeigentümer und dinglich Berechtigten des Umlegungsgebietes zustimmen.
 2
@@ -87,24 +84,24 @@ einer Landumlegung durch Gründung einer Genossenschaft im Sinne von § 68
 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch beschliessen.
 3
 Auf das Gründungsverfahren und nachträgliche Änderungen finden die Bestimmungen der Verordnung über die Flurgenossenschaften Anwendung. Im
-übrigen gelten für die Landumlegungsgenossenschaft die Vorschriften der vorliegenden Verordnung.
+Übrigen gelten für die Landumlegungsgenossenschaft die Vorschriften der vorliegenden Verordnung.
+
 §5
 
 Amtliche Landumlegung
 a) Einleitung
 
 1
-
 Der Gemeinderat kann das Verfahren der Landumlegung durch Einberufung
 einer Gründungsversammlung von sich aus einleiten. Er hat die Grundeigentümer vorgängig über die Grundzüge der geplanten Landumlegung zu orientieren.
 2
 Auf das Gründungsverfahren und nachträgliche Änderungen finden die Vorschriften der Verordnung über die Flurgenossenschaften Anwendung.
+
 §6
 
 b) Gründung von Amtes wegen
 
 1
-
 Kommt die Gründung einer Genossenschaft durch Beschluss der Grundeigentümer nicht zustande, kann der Gemeinderat eine Landumlegungsgenossenschaft gründen. Er erlässt diesfalls die Statuten, bestellt die nötigen Organe und
 bezeichnet das Umlegungsgebiet.
 2
@@ -115,22 +112,22 @@ den örtlichen Publikationsorganen auf der Gemeindekanzlei öffentlich aufzulege
 Während der Auflagefrist kann gegen den Gründungsbeschluss, die Statuten
 und den Plan des Umlegungsgebietes nach Massgabe der Verordnung über die
 Verwaltungsrechtspflege Beschwerde erhoben werden. Auf die Beschwerdemöglichkeit ist in der Publikation und in der schriftlichen Anzeige hinzuweisen.
+
 §7
-1
 
 Genehmigung des Regierungsrates
 
 Die Gründung, die Statuten und der Plan des Umlegungsgebietes bedürfen der
 Genehmigung des Regierungsrates. Die Genehmigung wird erteilt, wenn die
 Landumlegung im öffentlichen Interesse liegt und die Organisation der Landumlegungsgenossenschaft den nachfolgenden Bestimmungen entspricht.
-2
-Mit der Genehmigung des Regierungsrates wird die Landumlegungsgenossenschaft zur juristischen Person des kantonalen öffentlichen Rechts; sie steht
-unter der Aufsicht des Regierungsrates.
+1
+
 2
 
 400.210
+Mit der Genehmigung des Regierungsrates wird die Landumlegungsgenossenschaft zur juristischen Person des kantonalen öffentlichen Rechts; sie steht
+unter der Aufsicht des Regierungsrates.
 3
-
 Die Genehmigung bewirkt:
 a) dass bis zum Abschluss des Verfahrens tatsächliche und rechtliche Änderungen, ausgenommen die Handänderungen ganzer Parzellen sowie die Begründung und Löschung von Pfandrechten, nur mit Bewilligung des Vorstandes der Genossenschaft vorgenommen werden dürfen. Die Bewilligung muss
 erteilt werden, wenn durch die Änderung das Projekt weder verunmöglicht
@@ -138,6 +135,7 @@ noch wesentlich erschwert wird;
 b) dass bei der Handänderung eines im Umlegungsgebiet gelegenen Grundstücks der Rechtsnachfolger von Gesetzes wegen an die Stelle des früheren
 Eigentümers tritt;
 c) dass der Vorstand verpflichtet ist, die Mitgliedschaft im Grundbuch anmerken zu lassen.
+2
 
 C. Organisation der Landumlegungsgenossenschaft
 §8
@@ -167,11 +165,15 @@ Generalversammlung
 a) Allgemeines
 
 1
-
 Mitglied der Genossenschaft ist jeder Grundeigentümer im Umlegungsgebiet.
 Die Mitglieder bilden die Generalversammlung. Der Gemeinderat jener Gemeinde, in deren Gebiet die Umlegung vorgenommen wird, ist zur Teilnahme an der
 Generalversammlung mit beratender Stimme einzuladen.
-2
+
+SRSZ 1.2.2009
+
+3
+
+400.210
 Jedes Mitglied hat in der Generalversammlung eine Stimme. Miteigentümer
 stimmen nach Anteilen; Gesamteigentümer, die ihr Stimmrecht ausüben wollen,
 haben einen Vertreter zu bestimmen.
@@ -179,17 +181,13 @@ haben einen Vertreter zu bestimmen.
 Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen mit
 der absoluten Mehrheit der abgegebenen Stimmen. Vorbehalten bleiben die
 Bestimmungen über die Gründung der Genossenschaft.
-SRSZ 31.1.2000
+2
 
-3
-
-400.210
 § 11
 
 b) Aufgaben
 
 1
-
 Die Generalversammlung wird vom Vorstand jährlich mindestens einmal einberufen.
 2
 Sie wählt die übrigen Organe der Genossenschaft, genehmigt Budget und
@@ -199,23 +197,22 @@ Ist die Landumlegungsgenossenschaft vom Gemeinderat von Amtes wegen
 gemäss § 6 gegründet worden, stehen ihm die Aufgaben und Kompetenzen der
 Generalversammlung zu. Er hat die Mitglieder periodisch, mindestens einmal
 jährlich über den Stand der Arbeiten zu informieren.
+
 § 12
 
 Vorstand
 a) Allgemeines
 
 1
-
 Der Vorstand besteht aus drei bis sieben Mitgliedern, die nicht Mitglieder der
 Genossenschaft zu sein brauchen.
 2
 Präsident oder Vizepräsident führen kollektiv mit einem andern Mitglied des
 Vorstandes die rechtsverbindliche Unterschrift für die Genossenschaft.
+
 § 13
 
 b) Aufgaben
-
-1
 
 Der Vorstand ist für die Erfüllung aller Aufgaben der Genossenschaft zuständig,
 soweit dafür in dieser Verordnung oder in den Statuten kein anderes Organ
@@ -227,34 +224,35 @@ b) Geschäfte der Generalversammlung vorzubereiten und ihre Beschlüsse zu
 vollziehen;
 c) Forderungen gegen Dritte geltend zu machen;
 d) die Beiträge der Grundeigentümer einzuziehen.
+1
+
 § 14
 
 Schätzungskommission
-
-1
 
 Soweit sich die betroffenen Genossenschafter nicht einigen können, ist eine
 Schätzungskommission zu bestellen.
 2
 Sie besteht aus mindestens drei Fachleuten, die nicht Mitglieder der Genossenschaft sein dürfen. Sie kann zur Erfüllung ihrer Aufgaben Dritte mit beratender Stimme beiziehen und im Einverständnis mit dem Vorstand Gutachten einholen.
-3
+1
+
+4
+
+400.210
 Der Schätzungskommission obliegt die Vornahme aller mit der Landumlegung
 zusammenhängenden Bewertungen.
+3
+
 § 15
-1
 
 Rechnungsprüfer
 
 Die Generalversammlung wählt mindestens zwei Rechnungsprüfer, die nicht
 Mitglieder der Genossenschaft zu sein brauchen.
-
-4
-
-400.210
 2
-
 Die Rechnungsprüfer prüfen die Rechnung der Genossenschaft und erstatten
 der Generalversammlung Bericht.
+1
 
 D. Verfahren
 § 16
@@ -263,14 +261,14 @@ D. Verfahren
 Grundlagen
 
 1
-
 Nach Rechtskraft von Gründung, Statuten und Umlegungsgebiet hat der Vorstand:
 a) die in die Umlegung einbezogenen Grundstücke und Grundstücksteile, ihre
 Eigentümer und Flächen in ein Verzeichnis aufzunehmen oder, wenn ein
 solches bereits besteht, dieses zu bereinigen;
 b) ein Verzeichnis über die im Grundbuch eingetragenen Dienstbarkeiten,
 Grundlasten, Vormerkungen und Anmerkungen des Umlegungsgebietes anzulegen;
-c) allenfalls die Schätzung des massgebenden Wertes der einbezogenen Grundstücke und Grundstücksteile durch die Schätzungskommission zu veranlassen;
+c) allenfalls die Schätzung des massgebenden Wertes der einbezogenen
+Grundstücke und Grundstücksteile durch die Schätzungskommission zu veranlassen;
 d) ein Projekt für Anlagen ausarbeiten zu lassen, die gemeinsamen Bedürfnissen des Umlegungsgebietes dienen (Erschliessungseinrichtungen, gemeinsame Abstell- und Spielplätze, Freiflächen usw.);
 e) die für Gemeinschaftsanlagen und für öffentliche Erschliessungsanlagen, die
 nicht nur dem Umlegungsperimeter dienen, benötigten Flächen zu ermitteln.
@@ -281,19 +279,23 @@ während 20 Tagen auf der Gemeindekanzlei zur Einsicht auf.
 Während der Auflagefrist kann gegen die Grundlagen nach Massgabe der Verordnung über die Verwaltungsrechtspflege Einsprache an den Vorstand erhoben
 werden.
 4
-Der Vorstand entscheidet über die Einsprachen; für die Behandlung von
-Einsprachen gegen die Schätzung des massgebenden Wertes der einbezogenen
+Der Vorstand entscheidet über die Einsprachen; für die Behandlung von Einsprachen gegen die Schätzung des massgebenden Wertes der einbezogenen
 Grundstücke zieht er die Schätzungskommission bei.
+
 § 17
 
 2. Umlegungsgrundsätze
-Im allgemeinen
+Im Allgemeinen
 
 1
-
 Die nach Abzug der Flächen gemäss § 16 Abs. 1 Buchst. d und e verbleibende
 Restfläche des Umlegungsgebietes ist unter die Grundeigentümer neu aufzuteilen.
-2
+
+SRSZ 1.2.2009
+
+5
+
+400.210
 Die Neuzuteilung erfolgt entweder nach dem Verhältnis der eingebrachten
 Flächen oder nach dem Verhältnis der Werte der einbezogenen Grundstücke.
 3
@@ -302,22 +304,17 @@ ihnen zugeteilt, der sich darum bewirbt oder, wenn sich mehrere darum bewerben, 
 4
 Ist die Zusammenfassung zu kleiner Anteile oder ihre Zuteilung nicht möglich,
 so werden sie nach den Grundsätzen einer für die Erschliessung und Überbauung zweckmässigen Parzellenbildung auf die übrigen Grundeigentümer verteilt.
-SRSZ 31.1.2000
-
 5
-
-400.210
-5
-
 Die Zuteilung von Bauland kann mit der Auflage verbunden werden, dass die
 Grundstücke innert fünf Jahren seit rechtskräftigem Abschluss der Landumlegung oder innert zwei Jahren nach Fertigstellung der Groberschliessung überbaut oder für die Überbauung zur Verfügung gestellt werden (Bauverpflichtung).
 Diese Fristen können aus wichtigen Gründen erstreckt werden.
+2
+
 § 18
 
 Bei der Baulandumlegung
 
 1
-
 Bei der Baulandumlegung ist die Neuzuteilung nach dem Verhältnis der Werte
 vorzunehmen, in dem die Grundstücke vor der Umlegung zueinander gestanden
 haben, wenn die Grundstücke in verschiedenen Bauzonen liegen oder ihr Wert
@@ -329,36 +326,40 @@ zweckmässige Überbauung ermöglichen.
 3
 Bestehende Gebäude, die nicht zum Abbruch bestimmt sind, müssen dem
 bisherigen Eigentümer zugeteilt werden.
+
 § 19
 
 Bei der Gesamtumlegung
-
-1
 
 Bei der Gesamtumlegung erfolgt die Neuzuteilung nach dem Wertverhältnis der
 Grundstücke.
 2
 Wird die Landumlegung gleichzeitig mit dem Erlass oder einer Änderung des
 Nutzungsplans durchgeführt:
-a) ist bei der Neuzuteilung darauf zu achten, dass Nichtbauland zweckmässig
-mit bestehenden oder zu neuen Landwirtschaftsbetrieben vereinigt und dass
-in günstiger Beziehung zu bestehenden Bauzonen Bauland geschaffen wird;
+a) ist bei der Neuzuteilung darauf zu achten, dass Nichtbauland zweckmässig mit bestehenden oder zu neuen Landwirtschaftsbetrieben vereinigt und
+dass in günstiger Beziehung zu bestehenden Bauzonen Bauland geschaffen
+wird;
 b) kann bei der Neuzuteilung das Wertverhältnis der beteiligten Grundstücke
 nach durchgeführter Umlegung angemessen berücksichtigt werden.
+1
+
 § 20
 
 Geldausgleich und Entschädigung
 
 1
-
 Mehr- oder Minderwerte, die bei der Neuzuteilung nicht durch Land ausgeglichen werden können, werden durch Geld ausgeglichen.
 2
 Die Grundeigentümer zu kleiner Anteile, denen kein Land zugeteilt wird, werden entschädigt.
+
+6
+
+400.210
 § 21
-1
 
 Öffentliche Erschliessungsanlagen
 
+1
 Das für öffentliche Erschliessungsanlagen bestimmte Land wird Eigentum des
 Gemeinwesens. Es hat dafür eine Entschädigung nach den Grundsätzen über die
 Enteignung zu entrichten, sofern es kein oder zuwenig Land in die Umlegung
@@ -370,15 +371,12 @@ den Ausbau von Groberschliessungsstrassen übertragen. Die Gemeinde hat sich
 diesfalls nach Massgabe von § 44 Abs. 2 des Planungs- und Baugesetzes an den
 Kosten zu beteiligen. Die Verteilung der Restkosten auf die interessierten
 Grundeigentümer erfolgt im Rahmen der Landumlegung.
-6
 
-400.210
 § 22
 
 Bereinigung der dinglichen Rechte
 
 1
-
 Die dinglichen Rechte, die eine zonengemässe Nutzung der Grundstücke erschweren oder an denen infolge der Landumlegung das Interesse dahin fällt,
 sind abzulösen.
 2
@@ -386,13 +384,13 @@ Die für die Bedürfnisse der einbezogenen Grundstücke erforderlichen Dienstbar
 3
 Mehr- oder Minderwerte, die infolge Ablösung oder Neubegründung von dinglichen Rechten entstehen, sind bei der Landzuteilung zu berücksichtigen oder
 durch Geld auszugleichen.
+
 § 23
 
 3. Kostentragung
 Aufwendungen für die Landumlegung
 
 1
-
 Zulasten der Landumlegungsgenossenschaft gehen:
 a) die Kosten der Projekte;
 b) die Erstellungskosten der Gemeinschaftsanlagen;
@@ -410,15 +408,21 @@ Die Gemeinde kann sich, sofern sie ein besonderes Interesse an der Durchführung
 4
 Der Vorstand kann die von den Beteiligten zu leistenden Kostenvorschüsse
 festsetzen.
+
 § 24
 
 4. Vollzug der Landumlegung
 Umlegungsplan
 
-1
-
 Der Vorstand arbeitet einen Umlegungsplan aus und hält darin fest:
 a) die sich aus der Neuzuteilung ergebenden Grundeigentumsverhältnisse;
+1
+
+SRSZ 1.2.2009
+
+7
+
+400.210
 b) das Ergebnis der Bereinigung der dinglichen Rechte;
 c) die von der Schätzungskommission festgelegten Geldausgleiche und Entschädigungen der Grundeigentümer (§§ 20, 22);
 d) den von der Schätzungskommission aufgestellten Schlüssel über die Verteilung der Aufwendungen auf die Grundeigentümer.
@@ -429,32 +433,24 @@ während 20 Tagen auf der Gemeindekanzlei zur Einsicht auf.
 Während der Auflagefrist kann gegen den Umlegungsplan nach Massgabe der
 Verordnung über die Verwaltungsrechtspflege Einsprache an den Vorstand erhoben werden.
 4
-Der Vorstand entscheidet über die Einsprachen; für die Behandlung von
-Einsprachen gegen Geldausgleiche und Entschädigungen sowie gegen den Kostenverteilschlüssel zieht er die Schätzungskommission bei.
-SRSZ 31.1.2000
-
-7
-
-400.210
-§ 25
+Der Vorstand entscheidet über die Einsprachen; für die Behandlung von Einsprachen gegen Geldausgleiche und Entschädigungen sowie gegen den Kostenverteilschlüssel zieht er die Schätzungskommission bei.
+§ 25 3
 
 Vorzeitige Besitzeseinweisung
-
-1
 
 Der Vorstand kann die Beteiligten ermächtigen, von einzelnen oder allen
 Grundstücken vorzeitig Besitz zu ergreifen oder andere Rechte auszuüben.
 2
-Seine Verfügung kann mit Beschwerde beim Regierungsrat angefochten werden; dieser entscheidet endgültig.
+Seine Verfügung kann mit Beschwerde beim Regierungsrat angefochten werden.
 3
 Die Besitzeseinweisung darf nur erfolgen, wenn alle Einsprachen gegen die
 Neuzuteilung rechtskräftig entschieden sind und der Nachweis des früheren
 Zustandes gesichert ist.
+1
+
 § 26
 
 Genehmigung des Umlegungsplans
-
-1
 
 Nach Erledigung der Einsprachen unterbreitet der Vorstand den Umlegungsplan dem Regierungsrat zur Genehmigung. Der zuständige Gemeinderat ist
 vorher anzuhören.
@@ -462,12 +458,13 @@ vorher anzuhören.
 Die Genehmigung wird erteilt, wenn der Umlegungsplan mit den gesetzlichen
 Bestimmungen in Einklang steht und den Anforderungen für die Anmeldung der
 Rechtsänderungen im Grundbuch entspricht.
+1
+
 § 27
 
 Wirkung des genehmigten Umlegungsplans
 
 1
-
 Mit der Genehmigung des Regierungsrates wird der frühere durch den neuen
 Rechtszustand ersetzt (ausserbuchlicher Rechtserwerb).
 2
@@ -476,30 +473,33 @@ Auf die Regelung der Grundpfandrechte finden die Art. 802 ff. des Schweizerische
 Der Vorstand der Landumlegungsgenossenschaft veranlasst die Anmerkung der
 durch den rechtskräftigen Umlegungsplan ausgewiesenen Forderungen im
 Grundbuch.
+
 § 28
 
 Vermessung und Grundbucheintragung
 
 1
-
 Der Vorstand veranlasst auf Kosten der Landumlegungsgenossenschaft die
 Vermessung des umgelegten Gebietes.
-2
+
+8
+
+400.210
 Er meldet die Rechtsänderungen zur Eintragung im Grundbuch an. Der genehmigte Umlegungsplan und die Vermessungsakten dienen als Ausweis für die
 Anmeldung.
+2
+
 § 29
-1
 
 Auflösung der Landumlegungsgenossenschaft
 
+1
 Sobald das Umlegungsverfahren abgeschlossen und alle Verbindlichkeiten
 erfüllt sind, ist die Landumlegungsgenossenschaft aufzulösen. Der Auflösungsbeschluss bedarf der Genehmigung des Regierungsrates.
 2
 Die Generalversammlung entscheidet über die Verwendung eines allfälligen
 Vermögens.
-8
 
-400.210
 II. Grenzbereinigung
 § 30
 
@@ -511,8 +511,6 @@ für die beteiligten Grundeigentümer mit sich bringt.
 
 Durchführung
 
-1
-
 Die Grenzbereinigung erfolgt grundsätzlich durch Flächenaustausch. Kleine
 Flächenunterschiede sind zulässig, wenn sich anders der Zweck nicht erreichen
 lässt.
@@ -520,11 +518,11 @@ lässt.
 Flächen- und Wertunterschiede sind in Geld auszugleichen.
 3
 Die Umlegungsgrundsätze (§§ 17-22) sind sinngemäss anwendbar.
+1
+
 § 32
 
 Verfahren
-
-1
 
 Der Gemeinderat ordnet auf Antrag eines Grundeigentümers oder von Amtes
 wegen durch Verfügung die Grenzbereinigung an, bestimmt die auszutauschenden Flächen und nimmt nötigenfalls die Bereinigung der dinglichen Rechte vor.
@@ -537,6 +535,13 @@ Die Verfügung des Gemeinderates unterliegt der Beschwerde nach Massgabe
 der Verordnung über die Verwaltungsrechtspflege. Der Schätzungsentscheid der
 Schätzungskommission kann innert 20 Tagen nach seiner Zustellung durch
 Klage beim Verwaltungsgericht angefochten werden.
+1
+
+SRSZ 1.2.2009
+
+9
+
+400.210
 § 33
 
 Vermessung und Grundbucheintragung
@@ -544,54 +549,47 @@ Vermessung und Grundbucheintragung
 Der Gemeinderat veranlasst auf Kosten der Grundeigentümer die Vermessung
 der ausgetauschten Flächen und meldet die Rechtsänderungen zur Eintragung
 im Grundbuch an.
+
 III. Schlussbestimmungen
 § 34
 
 Änderung von Erlassen
 
-Die Verordnung über die Flurgenossenschaften vom 28. Juni 1979
+Die Verordnung über die Flurgenossenschaften vom 28. Juni 1979 4 wird wie
 folgt geändert:
 
-3
-
-wird wie
-
 § 1 Abs. 2
-2
 Vorbehalten bleiben die abweichenden Bestimmungen über die Landumlegungsgenossenschaften, die land- und forstwirtschaftlichen Flurgenossenschaften sowie über die Wuhrgenossenschaften.
-SRSZ 31.1.2000
-
-9
-
-400.210
-
 § 11 Abs. 4 (neu)
 4
 Der Vorstand meldet die mit dem Werk verbundenen Rechtsänderungen zur
 Eintragung im Grundbuch an.
+2
+
 § 35
 
 Inkraftsetzung, Vollzug
 
 1
-
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 3
-4
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. Er ist mit dem
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 5 Er ist mit dem
 Vollzug beauftragt.
 
 1
 
-GS 17-861.
+GS 17-861 mit Änderung vom 24. Oktober 2007 (VRP, GS 21-148e).
 SRSZ 400.100.
 3
-SRSZ 213.110.
+Abs. 2 in der Fassung vom 24. Oktober 2007.
 4
-Am 1. März 1990 in Kraft getreten (Abl 1990 145).
+SRSZ 213.110.
+5
+Am 1. März 1990 in Kraft getreten (Abl 1990 145); Änderung vom 24. Oktober 2007 am 1.
+Januar 2009 (Abl 2008 2697).
 2
 
 10
