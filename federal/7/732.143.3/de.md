@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/379"
 title: "Verordnung vom 9. Juni 2006 über die Personensicherheitsprüfungen im Bereich Kernanlagen (PSPVK)"
 short: "PSPVK"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-379-20060701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-379-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Bereich Kernanlagen
 732.143.3
 
 (PSPVK)
-vom 9. Juni 2006 (Stand am 27. Juni 2006)
+vom 9. Juni 2006 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 Absatz 4 des Kernenergiegesetzes vom 21. März 20031,
@@ -93,57 +93,66 @@ heitsprüfung nach Artikel 10 PSPV3 durchgeführt.
 2 Für Personen nach Artikel 1 Absatz 1 Buchstabe b wird die erweiterte Sicherheits-
 
 prüfung nach Artikel 11 PSPV durchgeführt.
-Art. 4
+Art. 44
 
 Entscheid über die Personensicherheit
 
-1 Das Bundesamt für Energie (Bundesamt) entscheidet über die Personensicherheit;
+1 Das
 
-es ist hierbei nicht an die Verfügung der Fachstelle nach Artikel 21 Absatz 1 PSPV4
-gebunden. Es legt fest, ob und gegebenenfalls mit welchen Auflagen die Funktion
-übertragen werden darf.
-2 Es kann bei Verfügungen der Fachstelle gemäss Artikel 21 Absatz 1 Buchstabe a–c
+Eidgenössische Nuklearsicherheitsinspektorat (ENSI) entscheidet über die
+Personensicherheit; es ist hierbei nicht an die Verfügung der Fachstelle nach Artikel 21 Absatz 1 PSPV5 gebunden. Es legt fest, ob und gegebenenfalls mit welchen
+Auflagen die Funktion übertragen werden darf.
+2 Es kann bei Verfügungen gemäss Artikel 21 Absatz 1 Buchstaben a–c PSPV auf
 
-PSPV auf eine eigene Verfügung verzichten, wenn es mit dem Ergebnis der Verfügung der Fachstelle einverstanden ist; es teilt dies der geprüften Person und dem
-Bewilligungsinhaber formlos mit. In diesen Fällen darf der geprüften Person bei
-einer negativen Risikoverfügung die Funktion nicht, bei einer Risikoverfügung mit
-Auflagen nur unter den dort genannten Auflagen übertragen werden.
-3 Das Bundesamt informiert die Fachstelle innert 30 Tagen nach Eingang der Verfügung der Fachstelle schriftlich, wenn es einen von der Verfügung der Fachstelle
-abweichenden Entscheid getroffen hat. Andernfalls vermerkt die Fachstelle im
-informatisierten Personensicherheitsprüfungssystem (SIBAD) nach Artikel 18
-PSPV, dass kein abweichender Entscheid des Bundesamtes getroffen wurde.
-4 Das Bundesamt und der Bewilligungsinhaber können mit dem schriftlichen Ein-
+eine eigene Verfügung verzichten, wenn es mit dem Ergebnis der Verfügung der
+Fachstelle einverstanden ist; es teilt dies der geprüften Person und dem Bewilligungsinhaber formlos mit. In diesen Fällen darf der geprüften Person bei einer
+negativen Risikoverfügung die Funktion nicht, bei einer Risikoverfügung mit Auflagen nur unter den dort genannten Auflagen übertragen werden.
+3 Das ENSI informiert die Fachstelle innert 30 Tagen nach Eingang von deren
 
-verständnis der geprüften Person die Prüfungsunterlagen einsehen. Es kann mit der
+Verfügung schriftlich, wenn es einen von der Verfügung der Fachstelle abweichenden Entscheid getroffen hat. Andernfalls vermerkt die Fachstelle im informatisierten
+Personensicherheitsprüfungssystem (SIBAD) nach Artikel 18 PSPV, dass das ENSI
+keinen abweichenden Entscheid getroffen hat.
+4 Das ENSI und der Bewilligungsinhaber können mit dem schriftlichen Einverständ-
+
+nis der geprüften Person die Prüfungsunterlagen einsehen. Das ENSI kann mit der
 geprüften Person ein Gespräch zur Klärung offener Fragen führen und dazu die
 Fachstelle beiziehen.
 Art. 5
 
 Personensicherheitsprüfung in besonderen Fällen
 
-1 Das Bundesamt entscheidet über die Personensicherheit von Personen nach Arti-
+1 Das ENSI entscheidet über die Personensicherheit von Personen nach Artikel 1
 
-kel 1 Absatz 1 Buchstabe d, ohne dass hierzu eine Personensicherheitsprüfung
-gemäss PSPV5 durchgeführt wird.
-2 Es kann sich stattdessen auf Auskünfte zur Personensicherheit insbesondere fol-
+Absatz 1 Buchstabe d, ohne dass hierzu eine Personensicherheitsprüfung gemäss
+PSPV6 durchgeführt wird.7
 
-gender Stellen stützen:
-a.
 3
 4
 5
+6
+7
 
 2
 
-eines in- oder ausländischen Unternehmens, für das die zu prüfende Person
-tätig war oder ist;
+SR 120.4
+Fassung gemäss Anhang Ziff. 16 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 SR 120.4
 SR 120.4
-SR 120.4
+Fassung gemäss Anhang Ziff. 16 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 
 Personensicherheitsprüfungen im Bereich Kernanlagen
 
 732.143.3
+
+2 Es kann sich stattdessen auf Auskünfte zur Personensicherheit insbesondere fol-
+
+gender Stellen stützen:
+a.
+
+eines in- oder ausländischen Unternehmens, für das die zu prüfende Person
+tätig war oder ist;
 
 b.
 
@@ -155,8 +164,8 @@ einer ausländischen Behörde aus dem Herkunftsland der zu prüfenden Person.
 
 3 Sind die Ergebnisse der Auskünfte nach Absatz 2 nicht ausreichend, so kann das
 
-Bundesamt bei Personen, die in der Schweiz wohnhaft sind, dennoch eine Personensicherheitsprüfung gemäss Artikel 2–4 durchführen. Auf die Durchführung einer
-solchen Prüfung besteht kein Anspruch.
+ENSI bei Personen, die in der Schweiz wohnhaft sind, dennoch eine Personensicherheitsprüfung gemäss den Artikeln 2–4 durchführen. Auf die Durchführung
+einer solchen Prüfung besteht kein Anspruch.8
 Art. 6
 
 Übergangsbestimmung
@@ -164,9 +173,14 @@ Art. 6
 Bereits erteilte Sicherheitserklärungen bleiben gültig, bis eine neue Sicherheitsprüfung nach den Vorschriften dieser Verordnung abgeschlossen wurde.
 Art. 7
 
-Inkraftreten
+Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
+
+8
+
+Fassung gemäss Anhang Ziff. 16 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 
 3
 
