@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "641.421"
-title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2006 und 2007"
+title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2008 und 2009"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65113/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12594"
 format: "pdf"
 ---
 
 641.421
 Ausführungsbestimmungen
-über die Steuerveranlagung für die Perioden 2006
-und 2007
-vom 5. Dezember 20061
+über die Steuerveranlagung für die Perioden 2008
+und 2009
+vom 18. November 20081
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober
@@ -21,8 +21,8 @@ gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober
 zum StG) vom 18. November 19943,
 beschliesst:
 
-I. Steuerperiode 2006
-A. Steuererklärung 2006
+I. Steuerperiode 2008
+A. Steuererklärung 2008
 Art. 1
 
 Formulare
@@ -31,15 +31,15 @@ Formulare
 
 Das Steuererklärungsformular ist so ausgestaltet, dass die Veranlagungsbehörden die Angaben für die Veranlagung der Staats- und Gemeindesteuern und der direkten Bundessteuer daraus entnehmen können.
 2
-Für die Steuerperiode 2006, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2006 einverlangt.
+Für die Steuerperiode 2008, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2008 einverlangt.
 
 Art. 2
 
 Zustellung
 
 Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Februar 2007 die Formulare für die Steuererklärung
-2006 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die
+Personen bis Ende Februar 2009 die Formulare für die Steuererklärung
+2008 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die
 Unterlagen für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu
 verlangen.
 Art. 3
@@ -48,7 +48,7 @@ Einreichung
 
 1
 
-Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2006
+Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2008
 innert 60 Tagen nach deren Empfang vollständig und wahrheitsgetreu
 ausgefüllt, unterzeichnet und mit den erforderlichen Beilagen versehen der
 kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung
@@ -65,12 +65,15 @@ Wegleitung und Auskünfte
 
 1
 
-Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung 2006.
+Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem
+Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung
+2008.
 2
 
 Auskünfte erteilt die kantonale Steuerverwaltung.
 
-AB über die Steuerveranlagung für die Perioden 2006 und 2007
+Ausführungsbestimmungen über die Steuerveranlagung
+für die Perioden 2008 und 2009
 
 641.421
 
@@ -104,9 +107,9 @@ Mastpoulets
 2 000.–
 1 800.–
 1 300.–
-1 900.–
-1 600.–
-1 000.–
+2 000.–
+1 800.–
+1 200.–
 600.–
 360.–
 200.–
@@ -119,15 +122,15 @@ Mastpoulets
 10.–
 2.50
 
-II. Steuerperiode 2007
+II. Steuerperiode 2009
 A. Hauptveranlagung
 Art. 6
 
 Steuerperiode
 
-Im Jahr 2007 erfolgt für die steuerpflichtigen natürlichen und juristischen
-Personen eine Neuveranlagung für die Staats- und Gemeindesteuer 2007
-und für die direkte Bundessteuer 2007.
+Im Jahr 2009 erfolgt für die steuerpflichtigen natürlichen und juristischen
+Personen eine Neuveranlagung für die Staats- und Gemeindesteuer 2009
+und für die direkte Bundessteuer 2009.
 B. Berechnungsgrundlagen
 Art. 7
 
@@ -135,8 +138,8 @@ Einkommen
 a. Allgemeines
 
 Für die Berechnung des steuerbaren Einkommens der natürlichen Personen
-sind die Einkünfte des Jahres 2007 massgebend. Zum steuerbaren
-Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte)
+sind die Einkünfte des Jahres 2009 massgebend. Zum steuerbaren
+Einkommen gehören sämtliche in Geld oder Geldwerten (Naturaleinkünfte)
 bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen.
 Art. 8
 
@@ -149,9 +152,10 @@ Art. 9
 
 Vermögen
 
-Für das Vermögen ist der Stand am 31. Dezember 2007 massgebend.
+Für das Vermögen ist der Stand am 31. Dezember 2009 massgebend.
 
-AB über die Steuerveranlagung für die Perioden 2006 und 2007
+Ausführungsbestimmungen über die Steuerveranlagung
+für die Perioden 2008 und 2009
 
 641.421
 
@@ -175,7 +179,7 @@ Verzugszins
 
 Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
 Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist im
-Kalenderjahr 2007 ein Verzugszins von fünf Prozent in Rechnung gestellt.
+Kalenderjahr 2009 ein Verzugszins von fünf Prozent in Rechnung gestellt.
 Art. 12
 
 Ausgleichszins
@@ -186,31 +190,31 @@ Art. 13
 
 Natürliche Personen
 
-Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer
-mit den Formularen, die ihnen durch die kantonale Steuerverwaltung
+Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit den Formularen, die ihnen durch die kantonale Steuerverwaltung
 zugestellt werden. Wer kein Formular erhält, kann dies bei der kantonalen
 Steuerverwaltung beziehen. Der Antrag ist, sofern Verrechnung mit den
-Staats- und Gemeindesteuern 2007 begehrt wird, zusammen mit der
-Steuererklärung 2006 der kantonalen Steuerverwaltung abzugeben.
+Staats- und Gemeindesteuern 2009 begehrt wird, zusammen mit der
+Steuererklärung 2008 der kantonalen Steuerverwaltung abzugeben.
 Art. 14
 
 Juristische Personen
 
 Juristische Personen sowie Kollektiv- und Kommanditgesellschaften
-beantragen die Rückerstattung der Verrechnungssteuer bei der eidgenössischen Steuerverwaltung in Bern, bei welcher Amtsstelle besondere
-Formulare erhältlich sind.
+beantragen die Rückerstattung der Verrechnungssteuer bei der
+eidgenössischen Steuerverwaltung in Bern, bei welcher Amtsstelle
+besondere Formulare erhältlich sind.
 
 III. Schlussbestimmung
 Art. 15
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2007 in Kraft.
+Diese Ausführungsbestimmungen treten am 1. Januar 2009 in Kraft.
 
 1
 2
 3
 
-ABl 2006, 1808
+ABl 2008, 1933
 GDB 641.4
 GDB 641.41
