@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.101"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58761/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11108"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les eaux
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -963,11 +963,6 @@ Art. 7040) La commune qui a le service public de l'eau potable doit la
 distribuer en tous lieux du territoire où le besoin s'en fait sentir et où les
 ouvrages et les conduites se posent sans frais excessifs.
 
-Distribution en
-service concédé
-
-Art. 7141) 1Dans la commune qui n'a pas le service public de l'eau potable ou
-qui, l'ayant, ne peut, cependant, l'étendre à tous les lieux de son territoire, le
 35)
 
 Numérotation modifiée par L du 24 mars 1958 et teneur selon L du 25 janvier 2005 (FO 2005
@@ -987,6 +982,11 @@ Numérotation modifiée par L du 24 mars 1958
 12
 
 731.101
+Distribution en
+service concédé
+
+Art. 7141) 1Dans la commune qui n'a pas le service public de l'eau potable ou
+qui, l'ayant, ne peut, cependant, l'étendre à tous les lieux de son territoire, le
 Conseil communal a la faculté de concéder la distribution à une autre
 commune, à des particuliers, des sociétés ou des syndicats.
 2
@@ -1056,7 +1056,6 @@ de contribuer aux frais.
 
 Il en est de même des propriétaires qui utilisent des conduites secondaires
 reliant à la conduite principale leurs constructions et autres ouvrages.
-
 41)
 
 Numérotation modifiée par L du 24 mars 1958
@@ -1152,7 +1151,9 @@ raison de la
 matière et du lieu
 
 Art. 8254) 1Les contestations indiquées sous les lettres a, b et c de l'article
-précédent sont du seul ressort de la cour civile du Tribunal cantonal.
+précédent sont des affaires à régler par l'action de droit administratif devant le
+Tribunal administratif, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197955).
 2
 
 Les autres mentionnées sous les lettres d et e du même article, ressortissent
@@ -1164,10 +1165,10 @@ distribution
 publique ou
 concédée d'eau
 
-Art. 82a55) Les décisions communales relatives à une vente ou à une
+Art. 82a56) Les décisions communales relatives à une vente ou à une
 distribution publique ou concédée d'eau peuvent faire l'objet d'un recours au
 Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives, du 27 juin 197956).
+administratives, du 27 juin 1979.
 
 Contestations sur
 les indemnités de
@@ -1224,10 +1225,10 @@ ont été gravement enfreintes.
 
 54)
 
-Teneur selon L du 23 juin 1987 (RLN XIII 38)
-Introduit par L du 23 juin 1987 (RLN XIII 38)
-56)
+Teneur selon L du 23 juin 1987 (RLN XIII 38) et L du 5 novembre 2008 (FO 2008 N° 52)
 RSN 152.130
+56)
+Introduit par L du 23 juin 1987 (RLN XIII 38)
 57)
 Teneur selon L du 26 janvier 1987 (RLN XII 312)
 58)
@@ -1283,11 +1284,17 @@ formalités du référendum, à la promulgation et à l'exécution de la présen
 
 Loi promulguée par le Conseil d'Etat le 12 mai 1953.
 
+Disposition transitoire à la modification du 5 novembre 200862)
+Les contestations pendantes au moment de l'entrée en vigueur de la présente
+modification continuent d'être traitées par l'autorité saisie.
+
 61)
+62)
 
 16
 
 Numérotation modifiée par L du 24 mars 1958
+FO 2008 N° 52
 
 731.101
 TABLE DES MATIERES
