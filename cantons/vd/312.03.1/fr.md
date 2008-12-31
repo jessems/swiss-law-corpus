@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "312.03.1"
 title: "TARIF des frais judiciaires pénaux"
 lang: "fr"
-version: "2008-04-15"
-source: "https://www.lexfind.ch/tolv/93781/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/93785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18631"
 format: "pdf"
 ---
 
-Adopté le 07.10.2003, entrée en vigueur le 01.11.2003 - Etat au 15.04.2008 (en vigueur)
+Adopté le 07.10.2003, entrée en vigueur le 01.11.2003 - Etat au 01.01.2009 (en vigueur)
 
 TARIF
 des frais judiciaires pénaux
@@ -350,25 +350,20 @@ Pour les décisions prises sans audience, l'émolument est de 200 à 500 francs.
 Pour les décisions prises en audience, l'émolument est de 300 à 600 francs.
 
 SECTION VI
-
-TRIBUNAUX D'ARRONDISSEMENT
-
 Art. 22
 1
 
+TRIBUNAUX D'ARRONDISSEMENT
+
+3
+
 L'émolument est fondé sur la demi-journée d'audience à raison de :
-–
-–
-–
-–
 
-700 francs pour le tribunal de police ;
-1'200 francs pour le tribunal correctionnel à deux juges ;
-1'800 francs pour le tribunal correctionnel à quatre juges ;
-2'500 francs pour le tribunal criminel.
-
+– 700 francs pour le tribunal de police ;
+– 1'500 francs pour le tribunal correctionnel à deux juges ;
+– 1'800 francs pour le tribunal correctionnel à quatre juges ;
+– 2'500 francs pour le tribunal criminel.
 2
-
 L'audience consacrée à la délibération et à la lecture du jugement n'est pas comptée; l'application de l'article 4, alinéa 1er,
 chiffre 3 du tarif est réservée.
 3
@@ -400,12 +395,13 @@ Tribunal des mineurs ou du Tribunal des mineurs, de 90 francs;
 – pour un recours contre un jugement du tribunal de police, du tribunal correctionnel ou du tribunal criminel, de
 130 francs.
 
-Procédure pénale en général
 4
 
-312.03.1
-
 Pour les arrêts du président de la Cour de cassation pénale, l'émolument est de 300 à 600 francs.
+
+Procédure pénale en général
+
+312.03.1
 
 5
 
@@ -610,7 +606,7 @@ Tableau des modifications ( TFJP )
 312.03.1
 
 en vigueur
-Etat au 15.04.2008
+Etat au 01.01.2009
 
 Tarif des frais judiciaires pénaux (TFJP)
 
@@ -675,15 +671,16 @@ Introduction
 
 (RA/FAO 06.06.2008)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 15.04.2008
 
@@ -709,14 +706,15 @@ Abrogation
 
 (RA/FAO 16.12.2008)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2009
 
 (RA/FAO 16.12.2008)
 
 bloc le 04.11.2008
+Actes liés
 Art.
 22
 
@@ -728,7 +726,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 Tableau des commentaires (TFJP)
 
