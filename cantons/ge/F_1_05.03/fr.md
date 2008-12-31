@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.03"
 title: "Règlement concernant le traitement des fonctionnaires de police"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/178204/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/178205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31682"
 format: "pdf"
 ---
@@ -27,37 +27,37 @@ arrête :
 Art. 1 Principe
 Les fonctionnaires de police sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers,
 sous réserve des dispositions spéciales de la loi sur la police et du présent règlement.
-Art. 2 (1) Traitements
+Art. 2 (2) Traitements
 Les traitements sont fixés comme suit :
 a) Officier de police
 
-classe 24 (pos. 7 à 12)
+classe 24 (pos. 7 à 22)
 
 b) Personnel de la police judiciaire :
 Inspecteur – Inspecteur principal adjoint
 
 classe 13 (pos. 0 à 2)
-classe 15 (pos. 1 à 12)
+classe 15 (pos. 1 à 22)
 
 Inspecteur principal
 
-classe 16 (pos. 6 à 10)
-classe 17 (pos. 10 à 12)
+classe 16 (pos. 6 à 22)
+classe 17 (pos. 10 à 22)
 
 Chef de groupe
 
-classe 17 (pos. 8 à 12)
-classe 18 (pos. 7 à 12)
+classe 17 (pos. 8 à 22)
+classe 18 (pos. 7 à 22)
 
 Chef de brigade
 
-classe 19 (pos. 9 à 12)
+classe 19 (pos. 9 à 22)
 
 Chef de section
 
-classe 25 (pos. 4 à 12)
+classe 25 (pos. 4 à 22)
 
-Chef de la police judiciaire remplaçant classe 27 (pos. 4 à 12)
+Chef de la police judiciaire remplaçant classe 27 (pos. 4 à 22)
 c) Personnel de la gendarmerie :
 Gendarme
 
@@ -65,38 +65,38 @@ classe 12 (pos. 0 à 2)
 
 Sous-brigadier
 
-classe 14 (pos. 1 à 12)
-classe 15 (pos. 6 à 10)
-classe 16 (pos. 10 à 12)
+classe 14 (pos. 1 à 22)
+classe 15 (pos. 6 à 22)
+classe 16 (pos. 10 à 22)
 
 Brigadier
 
-classe 16 (pos. 8 à 12)
-classe 17 (pos. 8 à 12)
+classe 16 (pos. 8 à 22)
+classe 17 (pos. 8 à 22)
 
 Maréchal
 
-classe 18 (pos. 9 à 12)
+classe 18 (pos. 9 à 22)
 
 Adjudant
 
-classe 20 (pos. 6 à 9)
+classe 20 (pos. 6 à 22)
 
 Lieutenant
 
-classe 20 (pos. 6 à 9)
+classe 20 (pos. 6 à 22)
 
 Premier lieutenant
 
-classe 22 (pos. 6 à 12)
+classe 22 (pos. 6 à 22)
 
 Capitaine
 
-classe 25 (pos. 4 à 12)
+classe 25 (pos. 4 à 22)
 
 Commandant remplaçant
 
-classe 27 (pos. 4 à 12)
+classe 27 (pos. 4 à 22)
 
 Art. 3 Traitement initial et augmentations périodiques
 1 Les articles 11 et 12 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers ne sont pas
@@ -123,8 +123,11 @@ Entrée en vigueur
 01.02.2005
 
 02.04.2008
+18.12.2008
 
 01.04.2008
+01.01.2009
 
-Modification :
+Modifications :
 1. n.t. : 2
+2. n.t. : 2
