@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.11"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/86051/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/86053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17505"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Entwicklung
 
 1) In Kraft gesetzt auf den 1. Januar 2008.
 
-1/2008
+1/2009
 
 1
 
@@ -110,7 +110,7 @@ Kindergarten
 Der Kindergarten umfasst zwei Jahre. Er bereitet auf die Primarschule
 vor.
 
-1/2008
+1/2009
 
 Volksschule - G
 
@@ -150,7 +150,7 @@ Institutionen übertragen.
 Bei Bedarf können Schulen mit besonderer Unterrichtszeit, mit Betreuung
 und gemeinschaftlicher Verpflegung eingerichtet werden.
 
-1/2008
+1/2009
 
 411.11
 
@@ -238,7 +238,7 @@ Sie nehmen obligatorisch erklärte Schulbesuche wahr und informieren
 über Kind und Familie, soweit dies der schulische Erziehungs- und
 Bildungsauftrag erfordert.
 
-1/2008
+1/2009
 
 Volksschule - G
 
@@ -305,7 +305,7 @@ Private Schulen
 
 1
 
-1/2008
+1/2009
 
 5
 
@@ -368,7 +368,7 @@ Der Regierungsrat regelt die Minimal- und Maximalgrössen für eine Abteilung.
 Die Schulgemeinden stellen die Lehrmittel und in der Regel auch das
 Verbrauchsmaterial unentgeltlich zur Verfügung
 
-1/2008
+1/2009
 
 Volksschule - G
 
@@ -417,7 +417,7 @@ Wenn triftige Gründe vorliegen, kann das Departement die vorzeitige
 Entlassung aus der Schulpflicht bewilligen.
 1
 
-1/2008
+1/2009
 
 Beurteilung
 
@@ -448,7 +448,6 @@ Für obligatorische Klassenverlegungen, Exkursionen und Lager sowie
 andere Pflichtveranstaltungen können im Umfang der zu Hause anfallenden durchschnittlichen Einsparungen Beiträge erhoben werden.
 
 IV. Schüler und Schülerinnen
-
 Persönliche
 Verhältnisse
 
@@ -492,27 +491,22 @@ Kinder mit Behinderungen können besonders unterrichtet werden.
 Die besondere Schulung obliegt dem Kanton, soweit nicht mit Sonderklassen und anderen schulischen Massnahmen eine angemessene Förderung erreicht werden kann.
 3
 Der Kanton fördert die besondere Schulung von Kindern mit Behinderungen durch Beiträge im Rahmen einer regierungsrätlichen Verordnung.
-
-1/2008
-
-Volksschule - G
-
-411.11
-
+4
 Das Departement kann Kinder mit Behinderungen von der Schulpflicht
 befreien.
 
-4
+1/2009
+
+Volksschule - G
 
 § 44
+1
 Kinder mit besonderen Begabungen können eine Klasse überspringen.
 Für den Entscheid ist ein Gutachten des zuständigen kantonalen Dienstes
 einzuholen.
 2
 Der Regierungsrat kann weitere Massnahmen für besonders begabte
 Kinder vorsehen.
-1
-
 § 45
 1
 Die Schulbehörde kann Schüler und Schülerinnen, deren Verhalten den
@@ -535,6 +529,22 @@ Traueranlässen.
 Entschuldigte und unentschuldigte Absenzen werden im Zeugnis aufgeführt.
 3
 Zur weiteren Regelung des Absenzenwesens erlassen die Schulgemeinden ein Reglement.
+§ 47
+Schülern und Schülerinnen ist der Konsum von Tabak und Alkohol in
+Schulgebäuden, auf Schularealen und bei schulischen Anlässen oder
+Unternehmungen untersagt.
+§ 48
+Die Lehrperson kann:
+1. verbotene, gefährliche oder den Unterricht störende Gegenstände zu
+Handen der Erziehungsberechtigten einziehen;
+2. Schüler und Schülerinnen disziplinarisch bestrafen, insbesondere bei
+Verstössen gegen die Rechtsordnung oder bei ungebührlichem
+Verhalten.
+1
+
+1/2009
+
+411.11
 
 Kinder mit
 besonderen
@@ -546,25 +556,11 @@ der Klasse
 
 Schulabsenzen
 
-§ 47
-Schülern und Schülerinnen ist der Konsum von Tabak und Alkohol in
-Schulgebäuden, auf Schularealen und bei schulischen Anlässen oder
-Unternehmungen untersagt.
-
 Tabak- und
 Alkoholverbot
 
-§ 48
-Die Lehrperson kann:
-1. verbotene, gefährliche oder den Unterricht störende Gegenstände zu
-Handen der Erziehungsberechtigten einziehen;
-
 Einziehung und
 Disziplinarmassnahmen
-
-1
-
-1/2008
 
 9
 
@@ -572,16 +568,14 @@ Disziplinarmassnahmen
 
 Volksschule - G
 
-2.
-
-Schüler und Schülerinnen disziplinarisch bestrafen, insbesondere bei
-Verstössen gegen die Rechtsordnung oder bei ungebührlichem
-Verhalten.
 2
 Bei schwerwiegenden Disziplinarverstössen von Schülern und
 Schülerinnen kann die Schulbehörde oder bei einer Kompetenzübertragung die Schulleitung Arbeiten von einem bis zu sechs Halbtagen
 zuweisen oder die vorübergehende Wegweisung von der Volksschule
 anordnen.
+1)3 Disziplinarmassnahmen können miteinander verbunden werden.
+1)4 Über Disziplinarmassnahmen befindet die Schulbehörde endgültig, mit
+Ausnahme der vorübergehenden Wegweisung.
 
 V. Lehrpersonen, Therapeuten und Therapeutinnen
 Lehrerschaft
@@ -590,8 +584,6 @@ Bildungssemester
 
 Unterrichtsbefugnis und
 Lehrberechtigung
-
-10
 
 § 49
 1
@@ -617,21 +609,26 @@ werden.
 1
 Das Departement kann Lehrpersonen aus wichtigen Gründen die Unterrichtsbefugnis für den Kanton Thurgau absprechen und ein thurgauisches
 Patent entziehen.
-2
-Als wichtige Gründe gelten Umstände, die mit der Ausübung des Lehrberufs nicht vereinbar sind, insbesondere Übergriffe auf Schüler oder
-Schülerinnen oder eine Verurteilung wegen Sexualdelikten.
 
-1/2008
+1) Fassung gemäss G vom 10. September 2008 betreffend die Änderung des G
+
+über die Verwaltungsrechtspflege, in Kraft gesetzt auf den 1. Januar 2009.
+
+10
+
+1/2009
 
 Volksschule - G
 
 411.11
 
+Als wichtige Gründe gelten Umstände, die mit der Ausübung des Lehrberufs nicht vereinbar sind, insbesondere Übergriffe auf Schüler oder
+Schülerinnen oder eine Verurteilung wegen Sexualdelikten.
+3
 Das Departement informiert Anstellungsorgane oder Stellen, die für eine
 sichere Information dieser Organe bürgen, über einen Entzug von
 Befugnis oder Patent.
-
-3
+2
 
 § 52
 Der Regierungsrat regelt die Arbeits- und Anstellungsbedingungen sowie
@@ -661,14 +658,9 @@ Der Regierungsrat kann die Aufgaben näher regeln.
 § 56
 Im Rahmen des den Schulgemeinden zustehenden Gestaltungsspielraums und unter Vorbehalt von abschliessend vorgenommenen
 Zuweisungen im kantonalen Recht können der Schulleitung weitere Kompetenzen und Aufgaben übertragen werden.
-2
-Nicht übertragbar sind:
-1. Festlegung des Stellenplanes;
-2. Festlegung der Grundsätze der Personalführung, der Schulorganisation und des pädagogischen Profils;
-3. Anordnung eines Schulausschlusses;
 1
 
-1/2008
+1/2009
 
 Einsetzung von
 Schulleitungen
@@ -686,28 +678,32 @@ Kompetenzen
 
 Volksschule - G
 
-4.
-5.
+2
+Nicht übertragbar sind:
+1. Festlegung des Stellenplanes;
+2. Festlegung der Grundsätze der Personalführung, der Schulorganisation und des pädagogischen Profils;
+3. Anordnung eines Schulausschlusses;
+4. Anstellung und Entlassung von Schulleitungen und Lehrpersonen;
+5. finanzielle Führung der Schulgemeinde.
 
 Teilnahme an
 Behördensitzungen
 
-Anstellung und Entlassung von Schulleitungen und Lehrpersonen;
-finanzielle Führung der Schulgemeinde.
-
 § 57
+1
 Die Schulleitung nimmt an den Sitzungen der Schulbehörde mit
 beratender Stimme teil. Bei mehreren Schulleitungen legt die Schulbehörde die Grösse der Vertretung fest.
 2
 Der Regierungsrat regelt das Nähere, namentlich Ausstands- und
 Ausschlussgründe. Er kann die Vertretung der Lehrerschaft in Gemeinden
 ohne eingesetzte Schulleitungen regeln.
-1
 
 VII. Schulgemeinden
 Aufgaben
 
 Gesundheit
+
+12
 
 § 58
 1
@@ -726,24 +722,15 @@ Die Schulgemeinde gewährleistet die schulärztliche und schulzahnärztliche Bet
 Vorbeugung zu legen.
 2
 Die Schule unterstützt im Rahmen ihrer Möglichkeiten die Gesundheitsförderung und zieht bei Bedarf Fachdienste bei.
-§ 60
 
-Organisation und
-Verfahren
-
-Das Gesetz über die Gemeinden 1) und das Gesetz über das Stimm- und
-Wahlrecht 2) finden für Schulgemeinden Anwendung, soweit dieses Gesetz
-nichts anderes bestimmt.
-
-1) 131.1
-2) 161.1
-
-12
-
-1/2008
+1/2009
 
 Volksschule - G
 
+§ 60
+Das Gesetz über die Gemeinden 1) und das Gesetz über das Stimm- und
+Wahlrecht 2) finden für Schulgemeinden Anwendung, soweit dieses Gesetz
+nichts anderes bestimmt.
 § 61
 Schulgemeinden können ihre Gebietseinteilung ändern, wenn es die
 Schulzwecke erfordern, insbesondere wenn schulisch bessere oder auf
@@ -781,18 +768,11 @@ trifft die Entscheide gemäss Schulgesetzgebung, soweit dafür nicht ausdrückli
 Sie kann einzelne Befugnisse ihrem Präsidenten oder ihrer Präsidentin,
 der mit Rechnungsführung und Schulverwaltung betrauten Person, einem
 Ausschuss oder einer Kommission übertragen.
-3
-Sie wird in pädagogischen Belangen durch die Schulaufsicht unterstützt.
-4
-Sie beschliesst über die Errichtung oder Aufhebung von Lehrstellen.
-§ 64
-Die Schulbehörde besteht aus mindestens fünf Mitgliedern.
-
-1
-
-1/2008
 
 411.11
+
+Organisation und
+Verfahren
 
 Änderung der
 Gebietseinteilung
@@ -806,7 +786,10 @@ Gemeinde
 
 Schulbehörde
 
-Zusammensetzung
+1) 131.1
+2) 161.1
+
+1/2009
 
 13
 
@@ -814,6 +797,17 @@ Zusammensetzung
 
 Volksschule - G
 
+3
+4
+
+Zusammensetzung
+
+Sie wird in pädagogischen Belangen durch die Schulaufsicht unterstützt.
+Sie beschliesst über die Errichtung oder Aufhebung von Lehrstellen.
+
+§ 64
+1
+Die Schulbehörde besteht aus mindestens fünf Mitgliedern.
 2
 Die Schulbehörde der Sekundarschulgemeinde setzt sich aus mindestens
 drei frei gewählten Mitgliedern und je einem Mitglied der Schulbehörden
@@ -823,29 +817,50 @@ Personen mit einem Anstellungsgrad bei der Schulgemeinde von über
 15 Prozent sind in die betreffende Schulbehörde nicht wählbar.
 
 VIII. Schlussbestimmungen
-Rekurs
+Rechtsmittel
 
-Übergangsbestimmung
+Aufschiebende
+Wirkung
 
-§ 65
+§ 65 1)
 1
-Entscheide der Schulleitungen können mit Rekurs bei der Schulbehörde
-angefochten werden.
+Entscheide der Schulleitung können mit Rekurs bei der Schulbehörde
+angefochten werden. Das Verfahren ist unentgeltlich.
 2
-Unter Vorbehalt der Zuständigkeit der Personalrekurskommission nach
-§ 42 des Gesetzes über die Verwaltungsrechtspflege 1) kann gegen Entscheide der Schulaufsicht, der Schulbehörde und deren Präsidenten oder
-Präsidentin beim Departement Rekurs erhoben werden.
+Unter Vorbehalt der Zuständigkeit der Personalrekurskommission und
+der endgültigen Zuständigkeit der Schulbehörde in Disziplinarsachen
+kann gegen Entscheide der Schulaufsicht, der Schulbehörde und deren
+Präsidenten oder Präsidentin beim Departement Rekurs erhoben werden.
 3
-Die Rekursfrist beträgt 20 Tage. In folgenden Fällen beträgt sie fünf
-Tage:
-1. Entscheide über Aufnahmen, Beförderungen, Repetitionen,
-Arbeitseinsätze und Versetzungen in andere Schultypen, Leistungszüge, Sonderschulen sowie Einschulungs- oder Sonderklassen;
-2. Entscheide über Disziplinarstrafen und Entlassungen von Schülern
-und Schülerinnen;
-3. Entscheide der Schulaufsicht.
+Rekursentscheide des Departementes über Aufnahmen, Beförderungen,
+Repetitionen, Wechsel an die Sekundarschule und innerhalb dieser sind
+endgültig.
 4
-Rekursentscheide des Departementes nach Absatz 3, ausser solche nach
-Ziffer 2, sind endgültig.
+Schulorganisatorische Anordnungen, wie die Zuteilung in ein bestimmtes
+Schulhaus oder zu einer bestimmten Lehrperson, sind keine Entscheide im
+Sinne dieses Gesetzes.
+§ 65a 1)
+1
+Bei Entscheiden über Aufnahmen, Beförderungen, Repetitionen, Versetzungen, Arbeitseinsätze und vorübergehende Wegweisungen kommt
+einem Rekurs oder einer Beschwerde keine aufschiebende Wirkung zu.
+2
+Die Rechtsmittelinstanz räumt auf Antrag die aufschiebende Wirkung
+ein, wenn keine Dringlichkeit besteht oder der Vollzug zu einem nicht
+wieder gutzumachenden Nachteil führen kann.
+
+1) Fassung gemäss G vom 10. September 2008 betreffend die Änderung des G
+
+über die Verwaltungsrechtspflege, in Kraft gesetzt auf den 1. Januar 2009.
+
+14
+
+1/2009
+
+Volksschule - G
+
+§ 65b 1)
+Die kantonalen Gerichtsorgane teilen dem Departement Entscheide über
+personalrechtliche Angelegenheiten von Volksschullehrpersonen mit.
 § 66
 1
 Der Stichtag für den Eintritt in den Kindergarten oder in die Schule im
@@ -853,15 +868,6 @@ Jahr 2008 ist der 31. Mai, im Jahr 2009 der 30. Juni. Die Schulbehörde
 kann den Stichtag 31. Juli festlegen.
 2
 Der Regierungsrat kann weitere Regelungen zum Übergang erlassen.
-
-1) 170.1
-
-14
-
-1/2008
-
-Volksschule - G
-
 § 67
 Die Umstellung zur durchlässigen Sekundarschule erfolgt auf den
 Beginn eines Schuljahres, spätestens bis zum 1. August 2009. In
@@ -888,13 +894,13 @@ Der Regierungsrat kann weitere Regelungen zum Übergang erlassen.
 § 69
 Das Gesetz über die Volksschule und den Kindergarten vom 23. Mai 1995
 wird aufgehoben.
-§ 70
-Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
-Zeitpunkt in Kraft.
-
-1/2008
 
 411.11
+
+Mitteilung von
+Entscheiden
+
+Übergangsbestimmung
 
 Übergangsbestimmung
 durchlässige
@@ -907,6 +913,24 @@ Aufhebung
 bisherigen
 Rechtes
 
-Inkrafttreten
+1) Fassung gemäss G vom 10. September 2008 betreffend die Änderung des G
+
+über die Verwaltungsrechtspflege, in Kraft gesetzt auf den 1. Januar 2009.
+
+1/2009
 
 15
+
+411.11
+
+Volksschule - G
+
+Inkrafttreten
+
+§ 70
+Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
+Zeitpunkt in Kraft.
+
+16
+
+1/2009
