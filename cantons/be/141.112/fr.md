@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128877/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -515,11 +515,10 @@ au Conseil-exécutif un rapport sur les résultats de la votation ou de l'élect
 6. Validation et publication des résultats
 Art. 45
 Validation
-1 Après écoulement du délai de recours, le Conseil-exécutif constate officiellement (valide) les résultats
+1 Le Conseil-exécutif constate officiellement (valide) les résultats des votations et élections cantonales. La
 
-définitifs et incontestés des votations et élections cantonales. La validation des résultats de l’élection du
-Conseil du Jura bernois incombe à la Chancellerie d’Etat (art. 41a, al. 3 LDP [RSB 141.1]). [Teneur du 2.
-11. 2005]
+validation des résultats de l’élection du Conseil du Jura bernois incombe à la Chancellerie d’Etat. [Teneur
+du 29. 10. 2008]
 
 2 Le Conseil-exécutif communique:
 
@@ -719,3 +718,6 @@ ROB 05–108; en vigueur dès le 1. 1. 2006
 2.11.2005 O
 ROB 05–130 (art. 23); O sur le statut particulier du Jura bernois et sur la minorité francophone du district
 bilingue de Bienne (O sur le statut particulier, OStP); en vigueur dès le 1. 1. 2006
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
