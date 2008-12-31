@@ -4,8 +4,8 @@ sr: "173.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/686"
 title: "Regolamento del 26 settembre 2006 sulle ripetibili nei procedimenti davanti al Tribunale penale federale"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/686/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-686-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/686/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-686-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ al Tribunale penale federale
 
 173.711.31
 
-del 26 settembre 2006 (Stato 21 novembre 2006)
+del 26 settembre 2006 (Stato 1° gennaio 2009)
 
 Il Tribunale penale federale,
 visto l’articolo 15 capoverso 1 lettera b della legge del 4 ottobre 20021 sul Tribunale
@@ -94,10 +94,15 @@ c.
 
 25 franchi sia per il pranzo sia per la cena;
 
-d.
+d.2 170 franchi per pernottamento, colazione compresa.
+3 Invece del prezzo del biglietto ferroviario può essere accordata a titolo eccezionale,
 
-150 franchi per pernottamento, colazione compresa.
+in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del
+veicolo privato; tale indennità è fissata in funzione dei chilometri percorsi, conformemente all'articolo 46 dell’ordinanza del DFF del 6 dicembre 20013 concernente
+l’ordinanza sul personale federale.4
+4
 
+Se circostanze particolari lo giustificano, invece dei costi effettivi di cui al capoverso 2 può essere versato un adeguato importo forfettario.5
 Art. 5
 
 Pagamento e rimborso
@@ -117,6 +122,25 @@ d’ufficio.
 
 acconti il cui importo è determinato da chi dirige il procedimento.
 
+2
+3
+4
+5
+
+2
+
+Nuovo testo giusta il n. I del D del TPF del 18 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5959).
+RS 172.220.111.31
+Introdotto dal n. I del D del TPF del 18 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5959).
+Introdotto dal n. I del D del TPF del 18 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5959).
+
+Ripetibili nei procedimenti davanti al Tribunale penale federale
+
+173.711.31
+
 Sezione 2: Indennità ai testimoni e alle persone informate sui fatti
 Art. 6
 
@@ -134,13 +158,7 @@ privati provvisoriamente dell’indennità; se riconosciuti colpevoli di un reat
 perdono il diritto all’indennità.
 4 I testimoni possono essere tenuti a presentare giustificativi.
 
-2
-
-Ripetibili nei procedimenti davanti al Tribunale penale federale
-
 Art. 7
-
-173.711.31
 
 Indennità ai testimoni
 
@@ -181,15 +199,26 @@ c.
 
 25 franchi sia per il pranzo sia per la cena;
 
-d.
+d.6 170 franchi per pernottamento, colazione compresa.
 
-130 franchi per pernottamento, colazione compresa.
+6
 
+Nuovo testo giusta il n. I del D del TPF del 18 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5959).
+
+3
+
+173.711.31
+
+Autorità giudiziarie federali
+
+1bis Invece del prezzo del biglietto ferroviario può essere accordata a titolo eccezionale, in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del veicolo privato; tale indennità è fissata in funzione dei chilometri percorsi,
+conformemente all'articolo 46 dell’ordinanza del DFF del 6 dicembre 20017 concernente l’ordinanza sul personale federale.8
 2 Se per motivi di malattia, infermità, età o per altri motivi, il testimone ha dovuto
 ricorrere a un mezzo di trasporto speciale, gli vengono rimborsate tutte le spese
 necessarie. Se per motivi particolari, i testimoni necessitano di una persona
 d’accompagnamento, quest’ultima ha diritto alla stessa indennità di un testimone.
-3 Se circostanze particolari lo giustificano, invece di versare importi forfettari possono essere rimborsati i costi effettivi.
+3 Se circostanze particolari lo giustificano, invece dei costi effettivi di cui al capoverso 1 può essere versato un adeguato importo forfettario.9
 
 Art. 9
 
@@ -208,12 +237,6 @@ Indennità a periti
 La tariffa è calcolata in base alle necessarie conoscenze professionali e alla difficoltà
 d’esecuzione; nel caso di periti liberi professionisti, l’indennità è calcolata, di regola,
 secondo le tariffe in uso nella rispettiva associazione professionale o secondo convenzione. Di regola, l’indennità è fissata in base all’onorario presentato dal perito.
-3
-
-173.711.31
-
-Autorità giudiziarie federali
-
 2 Prima di incaricare il perito, il Tribunale penale federale può chiedere un preven-
 
 tivo.
@@ -232,6 +255,22 @@ Indennità a interpreti e traduttori
 l’ora. La tariffa è calcolata in funzione delle necessarie conoscenze linguistiche e
 professionali (segnatamente diploma professionale, laurea in lingue, formazione
 equivalente o esperienza professionale comparabile).
+7
+8
+9
+
+4
+
+RS 172.220.111.31
+Introdotto dal n. I del D del TPF del 18 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5959).
+Nuovo testo giusta il n. I del D del TPF del 18 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5959).
+
+Ripetibili nei procedimenti davanti al Tribunale penale federale
+
+173.711.31
+
 2 Se la fattura risulta eccessiva, segnatamente se il mandato non è stato eseguito
 
 correttamente o entro i termini prefissati, l’indennità può essere ridotta.
@@ -242,13 +281,19 @@ convenzione contraria, le tariffe dell’articolo 8.
 
 Sezione 4: Disposizione finale
 Art. 12
-1 Il regolamento dell’11 febbraio 20042 sulle spese ripetibili nelle procedure davanti
+1 Il regolamento dell’11 febbraio 200410 sulle spese ripetibili nelle procedure davanti
 
 al Tribunale penale federale è abrogato.
 2 Il presente regolamento entra in vigore il 1° gennaio 2007.
 
-2
-
-4
+10
 
 [RU 2004 1581]
+
+5
+
+173.711.31
+
+6
+
+Autorità giudiziarie federali
