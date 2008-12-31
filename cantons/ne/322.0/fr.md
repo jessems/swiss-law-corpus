@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Code de procédure pénale neuchâtelois"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58371/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de procédure pénale neuchâtelois (CPPN)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -4884,8 +4884,7 @@ départements
 Art. 277182) Le Conseil d'Etat arrête les compétences et désigne les
 départements qui sont chargés:
 a) d'appliquer et d'exécuter les sanctions pénales, sous réserve des
-compétences attribuées au juge et à la commission d'application des
-mesures;
+compétences attribuées au juge;
 b) d'assurer l'entraide intercantonale et internationale relative à l'exécution des
 sanctions pénales;
 c) de solliciter les approbations et les autorisations exigées par le code pénal
@@ -4900,65 +4899,35 @@ mesures
 a) nomination et
 composition
 
-Art. 278183) 1La commission d'application des mesures se compose de trois
-ou cinq membres, avec un suppléant chacun, nommés par le Conseil d'Etat au
-début de chaque législature.
-2
-
-Elle comprend au moins un ou une juge, qui la préside, le ou la médecin
-cantonal et une ou un avocat inscrit au rôle officiel du barreau neuchâtelois.
-3
-
-Son secrétariat est assuré par le département désigné par le Conseil d'Etat.
+Art. 278183)
 
 b) compétences
 
-Art. 279184) 1La commission d'application des mesures est compétente pour
-toutes décisions d'application et d'exécution relatives aux traitements
+Art. 279184)
+
+c) fonctionnement
+
+Art. 279a185)
+
 180)
 
 RSN 152.130
 Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994, L du 31
 octobre 2006 (FO 2006 N° 85) et L du 3 octobre 2007 (RSN 351.0)
 182)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
-octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 5 novembre 2008 (FO 2008 N° 52)
 183)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
-octobre 2006 (FO 2006 N° 85)
+Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
 184)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994, L du 19
-juin 2002 (FO 2002 N° 47) et L du 31 octobre 2006 (FO 2006 N° 85)
+Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
+185)
+Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
 181)
 
 58
 
 322.0
-thérapeutiques institutionnels et ambulatoires des personnes souffrant d'un
-grave trouble mental (59 CP) ou de graves troubles de développement de la
-personnalité (61 CP), qui ne sont pas réservées au juge.
-2
-
-Elle est également compétente pour toutes décisions d'application et
-d'exécution relatives à toutes les mesures prononcées par la Chambre
-d'accusation.
-c) fonctionnement
-
-Art. 279a185) 1La commission d'application des mesures délibère valablement
-en présence de son président et de deux autres membres.
-2
-
-Dans les cas simples, ou s'il y a urgence, le président peut proposer de
-statuer par voie de circulation. Si l'un des membres ne souscrit pas à la
-proposition, la commission se réunit.
-3
-
-Le président ordonne les mesures d'instruction nécessaires. Il peut charger un
-autre membre de l'instruction.
-4
-
-Il prend les mesures d'urgence commandées par les circonstances.
-
 Commission de
 dangerosité
 a) composition
@@ -5009,25 +4978,7 @@ incombent au juge.
 
 Il est notamment compétent pour prendre toutes les décisions relatives aux
 traitements institutionnels et ambulatoires (60 et 63 CP) qui n'ont pas été
-attribuées à la commission d'application des mesures.
-
-185)
-
-Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et modifié
-par L du 31 octobre 2006 (FO 2006 N° 85)
-186)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-187)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-188)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-189)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et L du 31
-octobre 2006 (FO 2006 N° 85)
-
-59
-
-322.0
+attribuées au département désigné par le Conseil d’Etat.
 Effacement de
 profils d'ADN
 
@@ -5056,6 +5007,28 @@ ou de l'autorité administrative, le juge ordonne la révocation du sursis.
 
 Tout magistrat ou fonctionnaire qui aura eu connaissance d'une cause de
 révocation du sursis est tenu d'en informer immédiatement le ministère public.
+
+186)
+
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+188)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+189)
+Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994, L du 31
+octobre 2006 (FO 2006 N° 85) et L du 5 novembre 2008 (FO 2008 N° 52)
+190)
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
+191)
+Teneur selon L du 31 octobre 2006 (FO 2006 N1 85)
+192)
+Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et modifié
+par L du 31 octobre 2006 (FO 2006 N1 85)
+187)
+
+59
+
+322.0
 Exécution
 immédiate du
 jugement
@@ -5104,41 +5077,12 @@ Art. 286196)
 Art. 288201) Sous réserve de dispositions contraires d’un concordat, le
 paiement des frais d’internement, de traitement ou d’hospitalisation des
 irresponsables ou des délinquants à responsabilité restreinte, d’exécution de
-190)
-
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
-Teneur selon L du 31 octobre 2006 (FO 2006 N1 85)
-192)
-Introduit par L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994 et modifié
-par L du 31 octobre 2006 (FO 2006 N1 85)
-193)
-Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
-194)
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-195)
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-196)
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-197)
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-198)
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-199)
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-200)
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-201)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-191)
-
-60
-
-322.0
 mesures de sûreté, des mesures curatives ou éducatives prononcées contre
 les enfants et des adolescents, incombe à la commune chargée de
 l’assistance, lorsque ni eux-mêmes, ni le conjoint ou le partenaire enregistré au
 sens de la loi fédérale sur le partenariat, ni les autres personnes débitrices de
 la dette alimentaire, ne sont en mesure de les supporter, en tout ou en partie.
+
 Participation du
 Art. 288a202)
 condamné aux
@@ -5159,6 +5103,36 @@ corps
 
 Art. 290204)
 
+193)
+
+Teneur selon L du 15 novembre 1993 (FO 1993 N° 92) avec effet au 1er mai 1994
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+195)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+196)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+197)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+198)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+199)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+200)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+201)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+202)
+Abrogé par L du 3 octobre 2007 (RSN 351.0)
+203)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
+octobre 2006 (FO 2006 N° 85)
+204)
+Abrogé par L du 31 octobre 2006 (FO 2006 N° 85)
+194)
+
+60
+
+322.0
 Frais et
 confiscation
 
@@ -5204,29 +5178,6 @@ jugement
 
 Art. 296 1Si la publication du jugement est ordonnée, le greffier y pourvoit
 conformément aux instructions du président.
-
-202)
-
-Abrogé par L du 3 octobre 2007 (RSN 351.0)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-204)
-Abrogé par L du 31 octobre 2006 (FO 2006 N° 85)
-205)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-206)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-207)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-208)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
-octobre 2006 (FO 2006 N° 85)
-203)
-
-61
-
-322.0
 2
 
 Quiconque refuse de publier un jugement sera mis en demeure de s'exécuter,
@@ -5253,6 +5204,23 @@ l'accomplissement de ses tâches.
 
 Au surplus, le Conseil d'Etat règle la procédure.
 
+205)
+
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
+octobre 2006 (FO 2006 N° 85)
+207)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+208)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 31
+octobre 2006 (FO 2006 N° 85)
+209)
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006
+206)
+
+61
+
+322.0
 LIVRE SIXIEME: DE L'ENTRAIDE EN MATIERE D'ADMINISTRATION
 DE LA JUSTICE PENALE
 A. En matière
@@ -5295,30 +5263,6 @@ transmises par l'Office fédéral de la police.
 Il est également compétent pour présenter des requêtes d'extradition à
 l'adresse d'Etats étrangers. Il a qualité pour recourir au Tribunal fédéral contre
 une décision de refus de l'Office fédéral de la police.
-209)
-
-er
-
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 janvier 2006
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-211)
-Teneur selon L du 1er février 1994 (RLN 354.4)
-212)
-er
-Teneur selon L du 1 février 1994 (RLN 354.4), L du 25 janvier 2005 (FO 2005 N° 10) avec
-effet au 31 mai 2005 et L du 31 octobre 2006 (FO 2006 N° 85)
-213)
-RSN 354.5
-214)
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-215)
-Teneur selon L du 13 décembre 1982 (RLN IX 171), L du 25 janvier 2005 (FO 2005 N° 10)
-avec effet au 31 mai 2005 et L du 31 octobre 2006 (FO 2006 N° 85)
-210)
-
-62
-
-322.0
 Actes d'entraide
 
 Art. 303216) 1Le juge d'instruction connaît des demandes d'entraide qui lui
@@ -5340,6 +5284,30 @@ poursuite pénale qui lui sont transmises par l'Office fédéral de la police.
 Il est également compétent pour présenter des requêtes relatives à la
 poursuite pénale à l'adresse d'Etats étrangers. Il a qualité pour recourir au
 Tribunal fédéral contre une décision de refus de l'Office fédéral de la police.
+
+210)
+
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+Teneur selon L du 1er février 1994 (RLN 354.4)
+212)
+Teneur selon L du 1er février 1994 (RLN 354.4), L du 25 janvier 2005 (FO 2005 N° 10) avec
+effet au 31 mai 2005 et L du 31 octobre 2006 (FO 2006 N° 85)
+213)
+RSN 354.5
+214)
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+215)
+Teneur selon L du 13 décembre 1982 (RLN IX 171), L du 25 janvier 2005 (FO 2005 N° 10)
+avec effet au 31 mai 2005 et L du 31 octobre 2006 (FO 2006 N° 85)
+216)
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+217)
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+211)
+
+62
+
+322.0
 3
 
 Il statue sur la suspension de l'action pénale au sens de l'article 20 de la loi
@@ -5388,22 +5356,6 @@ A défaut d'une disposition légale applicable, l'autorité prononce selon les
 règles qu'elle établirait si elle avait à faire œuvre de législateur, en s'inspirant
 des solutions consacrées par la doctrine, la jurisprudence et les usages
 judiciaires.
-216)
-
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-218)
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-219)
-Teneur selon L du 13 décembre 1982 (RLN IX 171) et L du 25 janvier 2005 (FO 2005 N° 10)
-avec effet au 31 mai 2005
-220)
-Teneur selon L du 13 décembre 1982 (RLN IX 171)
-217)
-
-63
-
-322.0
 Entrée en vigueur
 de la loi
 
@@ -5424,6 +5376,18 @@ formes et délais du pourvoi en cassation.
 
 Les mandats de répression décernés avant l'entrée en vigueur de ce code,
 dont le délai d'opposition n'est pas expiré à cette date ou dont le jugement
+218)
+
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+Teneur selon L du 13 décembre 1982 (RLN IX 171) et L du 25 janvier 2005 (FO 2005 N° 10)
+avec effet au 31 mai 2005
+220)
+Teneur selon L du 13 décembre 1982 (RLN IX 171)
+219)
+
+63
+
+322.0
 n'est pas encore intervenu, demeurent soumis aux prescriptions de la loi
 concernant l'introduction du code pénal suisse, du 20 novembre 1940.
 Art. 310221)
@@ -5454,13 +5418,6 @@ pénale neuchâtelois,
 François CLERC
 Professeur à l'Université de Neuchâtel.
 
-221)
-
-64
-
-Abrogé par L du 17 décembre 1974 (RLN V 864)
-
-322.0
 Code promulgué par le Conseil d'Etat le 5 octobre 1945 et entré en vigueur le
 1er janvier 1946.
 
@@ -5477,13 +5434,15 @@ plus tard jusqu'aux prochaines élections précédant la période judiciaire.
 
 Jusque-là, il est remplacé selon la procédure de l'ancien droit.
 
-222)
+221)
+
+Abrogé par L du 17 décembre 1974 (RLN V 864)
+FO 2007 N° 11
 223)
-
 FO 2007 N° 11
-FO 2007 N° 11
+222)
 
-65
+64
 
 322.0
 
@@ -5537,11 +5496,9 @@ administratif
 Autorité compétente pour ordonner la
 suspension
 Effets de la suspension
-Autorité de la chose jugée sur les questions
-préjudicielles
+Autorité de la chose jugée sur les
+questions préjudicielles
 F. Extinction de l'action pénale
-
-66
 
 Article
 1
@@ -5582,6 +5539,8 @@ Article
 22
 23
 
+65
+
 322.0
 CHAPITRE 2
 
@@ -5596,8 +5555,8 @@ C. Extinction de l'action civile:
 2. Désistement et réforme
 3. Désistement d'instance
 4. Acquittement
-Effets de l'extinction de l'action devant le juge
-pénal
+Effets de l'extinction de l'action devant le
+juge pénal
 
 TITRE II
 
@@ -5615,7 +5574,6 @@ D. Ressort et siège des tribunaux
 
 CHAPITRE 2
 
-27
 28
 29
 30
@@ -5627,24 +5585,6 @@ CHAPITRE 2
 35
 36
 37
-
-De la compétence
-A. Compétence à raison du lieu
-Règlement des juges
-Compétence provisoire du juge saisi
-B. Compétence à raison de la matière
-1. Cour d'assises
-1a)Tribunal pénal économique
-2. Tribunal correctionnel
-3. Tribunal de police
-Jonction et disjonction des causes
-
-TITRE III
-
-24
-25
-26
-
 38
 39
 40
@@ -5681,6 +5621,27 @@ De la forme des actes de procédure
 A. Usage de la langue française
 Interprète
 
+66
+
+27
+
+De la compétence
+A. Compétence à raison du lieu
+Règlement des juges
+Compétence provisoire du juge saisi
+B. Compétence à raison de la matière
+1. Cour d'assises
+1a)Tribunal pénal économique
+2. Tribunal correctionnel
+3. Tribunal de police
+Jonction et disjonction des causes
+
+TITRE III
+
+24
+25
+26
+
 46
 47
 48
@@ -5697,8 +5658,6 @@ Interprète
 
 59
 60
-
-67
 
 322.0
 Traducteur
@@ -5801,7 +5760,6 @@ c) officiers de police judiciaire
 d) constatations médico-légales
 Levée de corps
 Profils d'ADN
-68
 
 92
 93
@@ -5813,6 +5771,7 @@ Profils d'ADN
 98
 98a
 98b
+67
 
 322.0
 Délégation
@@ -5829,26 +5788,6 @@ Mesures officielles de surveillance
 
 TITRE II
 
-100a
-100b
-100c
-100d
-100e
-101
-
-Des juridictions chargées de l'instruction
-A. Juges d'instruction
-1. Conduite de l'instruction
-2. Nombre de juges
-3. Récusation
-4. Organisation
-5. Compétences du président du Collège
-a) en matière d'instruction
-b) en matière administrative
-Ressort
-B. Chambre d'accusation
-Attribution
-
 TITRE III
 
 Des opérations de l'instruction
@@ -5864,11 +5803,10 @@ Règlement des juges
 Extension de l'instruction
 Absence du prévenu
 
-CHAPITRE 2
-
-99
-99a
-100
+100c
+100d
+100e
+101
 
 102
 102a
@@ -5908,6 +5846,30 @@ Libération de la caution et des sûretés
 Echéance des sûretés
 Décisions de libération ou d'échéance des
 
+68
+
+100a
+100b
+
+Des juridictions chargées de l'instruction
+A. Juges d'instruction
+1. Conduite de l'instruction
+2. Nombre de juges
+3. Récusation
+4. Organisation
+5. Compétences du président du Collège
+a) en matière d'instruction
+b) en matière administrative
+Ressort
+B. Chambre d'accusation
+Attribution
+
+CHAPITRE 2
+
+99
+99a
+100
+
 112
 113
 114
@@ -5923,8 +5885,6 @@ Décisions de libération ou d'échéance des
 123
 124
 125
-
-69
 
 322.0
 sûretés
@@ -5949,6 +5909,12 @@ Objet
 Moyens
 Fardeau de la preuve
 
+130
+130a
+131
+132
+133
+
 134
 135
 136
@@ -5959,35 +5925,6 @@ Fardeau de la preuve
 141
 142
 143
-144
-145
-146
-147
-148
-149
-150
-151
-152
-153
-153a
-
-De l'expertise
-Objet
-Nomination de l'expert
-Avis aux parties
-Avis à l'expert
-Mission de l'expert
-Expertise médicale
-Présence des parties à l'expertise
-Rapport
-
-70
-
-130
-130a
-131
-132
-133
 
 De l'audition des témoins
 Obligation de comparaître
@@ -6027,7 +5964,8 @@ Droit de requérir des actes d'information
 Droit du prévenu de communiquer avec son
 défenseur
 Droit de la victime
-Présence des parties aux opérations de l'enquête
+Présence des parties aux opérations de
+l'enquête
 Consultation du dossier
 Complément d'information
 
@@ -6037,6 +5975,27 @@ Section 2
 127
 128
 
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+153a
+
+De l'expertise
+Objet
+Nomination de l'expert
+Avis aux parties
+Avis à l'expert
+Mission de l'expert
+Expertise médicale
+Présence des parties à l'expertise
+
 154
 155
 156
@@ -6044,9 +6003,10 @@ Section 2
 158
 159
 160
-161
+69
 
 322.0
+Rapport
 Communication du rapport aux parties
 Rapport complémentaire
 Indemnité
@@ -6054,8 +6014,8 @@ Section 5
 
 Des autres moyens de preuve
 A. Inspection locale
-Personnes qui peuvent participer à l'inspection
-locale
+Personnes qui peuvent participer à
+l'inspection locale
 B. Visite domiciliaire
 Sommation
 C. Perquisition
@@ -6076,6 +6036,7 @@ J. Profils d'ADN
 
 TITRE IV
 
+161
 162
 163
 164
@@ -6100,7 +6061,8 @@ TITRE IV
 
 De la clôture de l'instruction
 Ordonnance de clôture
-Proposition du juge sur la suite à donner à l'affaire
+Proposition du juge sur la suite à donner à
+l'affaire
 Non-lieu
 Renvoi devant une juridiction de jugement
 Transmission du dossier à la Chambre
@@ -6136,7 +6098,7 @@ Administration de preuves avant les débats
 Fixation des débats
 Pouvoirs du président
 
-CHAPITRE 2
+70
 
 184
 185
@@ -6147,14 +6109,12 @@ CHAPITRE 2
 190
 191
 
+322.0
+CHAPITRE 2
+
 Règles spéciales au Tribunal de police
 Procédure préliminaire
 
-192
-
-71
-
-322.0
 CHAPITRE 3
 
 Règles spéciales aux tribunaux siégeant avec
@@ -6197,29 +6157,11 @@ Clôture des débats
 
 CHAPITRE 2
 
-208
-209
-210
-211
-212
-213
-214
-215
-216
-217
-
-Dispositions propres aux tribunaux siégeant
-avec le concours de jurés et au Tribunal pénal
-économique
-Appel des juges et des jurés en Chambre du
-Conseil
-Assermentation des jurés
-Abrogé
-Abrogé
-Incidents
-Abrogé
-
-72
+193
+194
+195
+196
+196a
 
 197
 198
@@ -6232,6 +6174,12 @@ Abrogé
 205
 206
 207
+208
+209
+210
+211
+212
+213
 
 Dispense et défaut de comparution
 1. Dispense
@@ -6242,11 +6190,23 @@ Relief
 
 CHAPITRE 3
 
-193
-194
-195
-196
-196a
+192
+
+214
+215
+216
+217
+
+Dispositions propres aux tribunaux siégeant
+avec le concours de jurés et au Tribunal
+pénal économique
+Appel des juges et des jurés en Chambre du
+Conseil
+Assermentation des jurés
+Abrogé
+Abrogé
+Incidents
+Abrogé
 
 218
 219
@@ -6254,6 +6214,8 @@ CHAPITRE 3
 221
 222
 223
+
+71
 
 322.0
 TITRE III
@@ -6293,8 +6255,8 @@ CHAPITRE 3
 230b
 
 Dispositions propres aux tribunaux siégeant
-avec le concours de jurés et au Tribunal pénal
-économique
+avec le concours de jurés et au Tribunal
+pénal économique
 Délibérations
 Jugement
 
@@ -6316,15 +6278,6 @@ Frais et dépens
 
 TITRE II
 
-233
-234
-235
-236
-237
-238
-239
-240
-
 Du pourvoi en cassation
 A. Conditions:
 Décisions susceptibles d'un pourvoi en
@@ -6332,7 +6285,8 @@ cassation
 Motifs du pourvoi
 Qualité pour recourir
 Forme du pourvoi
-B. Transmission des pièces à la Cour de cassation
+B. Transmission des pièces à la Cour de
+cassation
 C. Effet du pourvoi
 D. Instruction du pourvoi
 E. Pourvoi joint
@@ -6344,6 +6298,17 @@ I. Cassation du jugement:
 2. Pouvoirs de la cour
 3. Effets
 J. Frais et dépens
+
+72
+
+233
+234
+235
+236
+237
+238
+239
+240
 
 241
 242
@@ -6360,8 +6325,6 @@ J. Frais et dépens
 252
 253
 254
-
-73
 
 322.0
 K. Communication de l'arrêt
@@ -6426,72 +6389,70 @@ Indemnité
 
 LIVRE CINQUIEME: DE L'EXECUTION DES JUGEMENTS
 Procédure
-274
 Recours
-275
 Compétences du Conseil d'Etat
-276
 Désignation et compétences des départements
-277
 Commission d’application des peines
-a) nomination et composition
-278
-b) compétences
-279
-c) fonctionnement
-279a
+Abrogés
 Commission de dangerosité
 a) composition
-279b
 b) organisation et fonctionnement
-279c
 c) compétences
-279d
 Compétences des autorités judiciaires
-280
 Effacement de profils d'ADN
-280a
-Transmission des jugements, des décisions et des
-dossiers pénaux
-281
+Transmission des jugements, des décisions et
+des dossiers pénaux
 Révocation du sursis
-282
 Exécution immédiate du jugement
-283
 Abrogés
-284 à 287c
 Frais
-288
 Abrogé
-288a
 Recouvrement des peines pécuniaires et des
 amendes
-289
 Abrogé
-290
 Frais et confiscation
-291
 Réparations civiles
-292
 Exécution des autres mesures
+Cautionnement préventif
+
+274
+275
+276
+277
+278-279a
+279b
+279c
+279d
+280
+280a
+281
+282
+283
+284 à
+287c
+288
+288a
+289
+290
+291
+292
 293
-74
+294
+73
 
 322.0
-Cautionnement préventif
 Confiscation et biens dévolus à l'Etat
 Publication du jugement
 Casier judiciaire
 Effacement d'office de profils d'ADN
 
-294
 295
 296
 297
 297a
 
-LIVRE SIXIEME: DE L'ENTRAIDE EN MATIERE
-D'ADMINISTRATION DE LA JUSTICE PENALE
+LIVRE SIXIEME: DE L'ENTRAIDE EN MATIERE D'ADMINISTRATION
+DE LA JUSTICE PENALE
 A. En matière intracantonale
 B. En matière intercantonale
 Compétences
@@ -6516,21 +6477,17 @@ par les tribunaux étrangers
 306
 307
 
-LIVRE SEPTIEME: DISPOSITIONS TRANSITOIRES ET
-FINALES
+LIVRE SEPTIEME: DISPOSITIONS TRANSITOIRES ET FINALES
 Application de la présente loi
 Entrée en vigueur de la loi
 Abrogé
 Abrogation des lois
 Promulgation
 
+74
+
 308
 309
 310
 311
 312
-
-Disposition transitoire de la modification du 30
-janvier 2007
-
-75
