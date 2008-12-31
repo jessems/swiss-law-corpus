@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordinanza del DFF del 10 febbraio 1993 sulla deduzione delle spese professionali delle persone esercitanti un'attività lucrativa dipendente ai fini dell'imposta federale diretta (Ordinanza sulle spese professionali)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla deduzione delle spese professionali delle persone
 esercitanti un’attività lucrativa dipendente ai fini
 dell’imposta federale diretta
 (Ordinanza sulle spese professionali)1
-del 10 febbraio 1993 (Stato 12 dicembre 2006)
+del 10 febbraio 1993 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 26 della legge federale del 14 dicembre 19902 sull’imposta federale
@@ -66,7 +66,6 @@ Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° g
 1
 
 642.118.1
-
 Art. 4
 
 Imposte
@@ -123,6 +122,7 @@ prezzo inferiore a dette aliquote.
 4 Il lavoro a turni è equiparato al lavoro a orario irregolare se i due pasti principali
 
 non possono essere presi a domicilio all’ora consueta.
+
 5
 6
 
@@ -228,18 +228,18 @@ O sulle spese professionali
 
 Appendice11
 (art. 3)
-A partire dall’anno fiscale 2007, le deduzioni forfetarie secondo l’art. 3
+A partire dall’anno fiscale 2009, le deduzioni forfetarie secondo l’articolo 3
 ammontano a:
 Spese di trasporto del veicolo privato
 (art. 5 cpv. 3)
 – bicicletta,
-ciclomotore,
-l’anno
-motoleggera12
-– motocicletta13
-il km14
+ciclomotore e motocicletta
+con targa di controllo su l’anno
+fondo giallo
+– motocicletta con targa di il km12
+controllo su fondo bianco
 – automobile
-il km7
+il km12
 Spese supplementari per pasti
 a. Per i pasti presi fuori casa, rispettivamente in caso
 di lavoro a turni o notturno
@@ -256,24 +256,32 @@ b. Per soggiorno fuori domicilio
 (art. 9 cpv. 2)
 – deduzione intera
 al giorno
-–
+l’anno
+13
+al giorno
+– deduzione parziale
+l’anno
+Altre spese professionali
+(art. 7 cpv. 1)
 
-deduzione parziale15
+Professione accessoria
+(art. 10)
+
+11
+12
+
+13
 
 Fr.
 
 700.—
 –.40
-–.65
+–.70
 
 15.—
 3200.—
 7.50
 1600.—
-
-al giorno
-l’anno
-
 30.—
 6400.—
 22.50
@@ -283,8 +291,8 @@ l’anno
 minimo l’anno
 massimo l’anno
 
-1900.—
-3800.—
+2000.—
+4000.—
 
 20 % del reddito netto,
 minimo l’anno
@@ -293,26 +301,11 @@ massimo l’anno
 800.—
 2400.—
 
-Altre spese professionali
-(art 7 cpv. 1)
-
-Professione accessoria
-(art. 10)
-
-11
-12
-13
-14
-
-15
-
 Introdotta dal n. I dell’O del DFF del 29 giu. 1994 (RU 1994 1673). Nuovo testo giusta il
-n. I dell’O del DFF del 19 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 3247).
-Cilindrata fino a 50 cm3, targa di controllo su fondo giallo.
-Cilindrata oltre 50 cm3, targa di controllo su fondo bianco.
+n. I dell’O del DFF del 21 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 4077).
 È salvo l’art. 5 cpv. 4 (tariffa graduale delle deduzioni forfetarie in rapporto ai chilometri
-percorsi, deduzione per il viaggio di andata e ritorno a mezzogiorno limitata alla
-deduzione massima accordata per pasti presi fuori casa).
+percorsi, deduzione per il viaggio di andata e ritorno a mezzogiorno limitata
+alla deduzione massima accordata per pasti presi fuori casa).
 La deduzione parziale dev’essere applicata se, conformemente all’art. 6 cpv. 2, per uno
 dei pasti principali è concessa soltanto la mezza deduzione.
 
