@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20080701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2
 142.312
 
 (Asylverordnung 2, AsylV 2)
-vom 11. August 1999 (Stand am 1. Juli 2008)
+vom 11. August 1999 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -27,7 +27,7 @@ Art. 1
 Diese Verordnung regelt die Festsetzung, Ausrichtung, Abrechnung und Rückerstattung von Leistungen des Bundes, der Kantone und Dritter im Asylbereich.
 
 2. Titel: Sozialhilfe und Nothilfe2
-1. Kapitel: Ausrichtung der Sozialhilfeleistungen und der Nothilfe 3
+1. Kapitel: Ausrichtung der Sozialhilfeleistungen und der Nothilfe3
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 24
 
@@ -943,7 +943,8 @@ aufgenommen werden;
 b.
 
 einer Flüchtlingsgruppe angehören, deren Aufnahme der Bundesrat oder das
-EJPD beschlossen hat und die bei ihrer Einreise bereits behindert, krank oder betagt sind und dauernder Unterstützung bedürfen. Betagt ist, wer das
+EJPD beschlossen hat und die bei ihrer Einreise bereits behindert, krank
+oder betagt sind und dauernder Unterstützung bedürfen. Betagt ist, wer das
 60. Altersjahr überschritten hat;
 
 c.
@@ -2437,8 +2438,8 @@ Pauschalbeitrag fest.
 2 Für
 
 jede Anhörung werden die Hilfswerke mit einem Pauschalbeitrag von
-232.55 Franken entschädigt. Diese Pauschale wird mit dem gleichen Index wie beim
-Bundespersonal der Teuerung angepasst.
+305 Franken entschädigt. Diese Pauschale wird mit dem gleichen Index wie beim
+Bundespersonal der Teuerung angepasst.83
 
 3 Die Pauschalbeiträge nach Absatz 2 werden von der SFH dem BFM quartalsweise
 
@@ -2451,12 +2452,15 @@ Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 2 vom 22. Mai 199183 wird aufgehoben.
+Die Asylverordnung 2 vom 22. Mai 199184 wird aufgehoben.
 
 82
 83
+84
 
 SR 142.311
+Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
+(AS 2009 1563).
 [AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
 
 35
@@ -2534,28 +2538,29 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 41–43 treten am 1. Januar 2001 in Kraft.
 
-Schlussbestimmungen zur Änderung vom 24. März 200484
+Schlussbestimmungen zur Änderung vom 24. März 200485
 Für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren
 Wegweisungsentscheid nach Artikel 44 des Gesetzes vor Inkrafttreten dieser Verordnungsänderung rechtskräftig wurde, richtet der Bund den Kantonen die Pauschalen für Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Gesetzes bis
 längstens zum Ablauf der Ausreisefrist aus. Hat der Bund den Kantonen im Rahmen
 der Vollzugsunterstützung nach Artikel 22a des Bundesgesetzes vom 26. März
-193185 über Aufenthalt und Niederlassung der Ausländer die weitere Abgeltung der
+193186 über Aufenthalt und Niederlassung der Ausländer die weitere Abgeltung der
 Sozialhilfekosten zugesichert, so richtet er ihnen die Pauschalen nach Artikel 88
 Absatz 1 Buchstabe a des Gesetzes bis längstens neun Monate nach Inkrafttreten
 dieser Verordnungsänderung aus. Voraussetzung dazu ist, dass die Kantone das
 Gesuch um Vollzugsunterstützung inklusive Kostenübernahme bis spätestens Ende
 des Monats, in dem diese Verordnung in Kraft tritt, eingereicht haben.
 
-84
 85
+86
 
 AS 2004 1657
-[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362 Ziff.
-II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
+[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
+Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
 2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004
-1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art.
-18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005 über
-die Ausländerinnen und Ausländer (SR 142.20).
+1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
+Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
+Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005
+über die Ausländerinnen und Ausländer (SR 142.20).
 
 37
 
@@ -2563,11 +2568,11 @@ die Ausländerinnen und Ausländer (SR 142.20).
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Schlussbestimmung zur Änderung vom 3. Dezember 200486
+Schlussbestimmung zur Änderung vom 3. Dezember 200487
 Die Pauschale nach Artikel 30 Absatz 3 wird für das Jahr 2005 der Teuerung nach
 dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2004 angepasst.
 
-Übergangsbestimmung zur Änderung vom 24. Oktober 200787
+Übergangsbestimmung zur Änderung vom 24. Oktober 200788
 1 Der Bund richtet den Kantonen für jede Person, deren Asyl- und Wegweisungsent-
 
 scheid vor dem 1. Januar 2008 rechtskräftig geworden ist oder deren vorläufige
@@ -2599,15 +2604,15 @@ Rechtskraft der Verfügung über eine erste Vermögenswertabnahme an die Dauer d
 Sonderabgabepflicht angerechnet.
 7 Rückerstattungen, welche gestützt auf eine Zwischenabrechnung nach Artikel 16
 
-AsylV 2 in der Fassung vom 11. August 199988 geleistet wurden, werden den von
+AsylV 2 in der Fassung vom 11. August 199989 geleistet wurden, werden den von
 dieser Zwischenabrechnung betroffenen, sonderabgabepflichtigen Personen vollumfänglich an die Sonderabgabepflicht angerechnet.
 8 Sicherheitsleistungen nach den Artikeln 86 Asylgesetz in der Fassung vom 26. Juni
 
-199889 und 14c Absatz 6 ANAG90 werden unter Anrechung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000 Fran86
-87
+199890 und 14c Absatz 6 ANAG91 werden unter Anrechnung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000 Fran87
 88
 89
 90
+91
 
 38
 
@@ -2624,11 +2629,11 @@ Asylverordnung 2
 ken vom Bund vereinnahmt und vollumfänglich an die Sonderabgabepflicht angerechnet. Die über den Betrag von 15 000 Franken hinausgehenden Sicherheitsleistungen werden den Kontoinhaberinnen und -inhabern ausbezahlt oder an die
 Sonderabgabepflicht des Ehegatten angerechnet.
 
-Übergangsbestimmung zur Änderung vom 12. Dezember 200891
+Übergangsbestimmung zur Änderung vom 12. Dezember 200892
 Die Pauschalen nach den Artikeln 22 und 23a werden rückwirkend ab dem 1. Juli
 2008 dem Stand der Teuerung per 31. Oktober 2007 angepasst.
 
-91
+92
 
 AS 2009 235
 
