@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "8.5.1.4"
 title: "Legge cantonale sulla pesca e sulla protezione dei pesci e gamberi indigeni"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103498/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103506/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19948"
 format: "pdf"
 ---
@@ -151,38 +151,33 @@ Art. 163)
 Sono stabiliti i seguenti tipi di patenti, le seguenti categorie e tasse:
 a) Patenti di tipo P, annuale per la pesca con reti nei laghi Verbano o Ceresio:
 - Categoria P1, professionale
-fr. 1000.-- Categoria P2, semiprofessionale
-fr. 1000.-Le patenti di tipo P valgono anche per la pesca con lenza per tutte le acque pubbliche del Cantone,
-eccettuata la pesca del temolo.4)
-b) Patente di tipo D, annuale per la pesca dilettantistica:
-Categoria D1, per tutte le acque pubbliche del Cantone anche dalla barca
-sui laghi Verbano e Ceresio, eccettuata la pesca del temolo:
-per i domiciliati e i dimoranti nel Cantone
-fr. 160.-per i domiciliati e i dimoranti in altri
-fr. 320.-Cantoni e per gli svizzeri all’estero
-per gli stranieri non domiciliati e non
-fr. 500.-dimoranti in Svizzera
-Categoria D2, per la pesca dalla riva dei laghi Verbano e Ceresio:
-per i domiciliati e i dimoranti nel Cantone
-fr. 60.-nonché per i frontalieri in possesso di un
-permesso valido di lavoro in Ticino
-per i non domiciliati e i non dimoranti nel
-fr. 80.-Cantone
-Categoria D3, per la pesca del temolo:
-per i domiciliati e i dimoranti nel Cantone
-fr. 80.-per i domiciliati e i dimoranti in altri
-fr. 160.-Cantoni e per gli svizzeri all’estero
-per gli stranieri non domiciliati e non
-fr. 300.-dimoranti in Svizzera
-c) Patente di tipo T, turistica per la pesca dilettantistica:
-Categoria T1, per tutte le acque pubbliche del Cantone, eccettuata la pesca
-del temolo:
+fr. 1200.-- Categoria P2, semiprofessionale
+fr. 1000.-b) Patente di tipo D, annuale per la pesca dilettantistica:
+Categoria D1, per tutte le acque pubbliche del Cantone anche dalla barca sui laghi Verbano e
+Ceresio, eccettuata la pesca del temolo:
+- per i domiciliati e i dimoranti nel Cantone
+fr. 170.-- per i domiciliati e i dimoranti in altri Cantoni e per gli svizzeri all’estero
+fr. 350.-- per gli stranieri non domiciliati e non dimoranti in Svizzera
+fr. 600.-- Categoria D2, per la pesca dalla riva dei laghi Verbano e Ceresio:
+- per i domiciliati e i dimoranti nel Cantone nonché per i frontalieri in possesso di un permesso valido
+di lavoro in Ticino
+fr. 80.-- per i non domiciliati e i non dimoranti nel Cantone
+fr. 100.-- Categoria D3, per la pesca del temolo:
+- per i domiciliati e i dimoranti nel Cantone
+fr. 100.-- per i domiciliati e i dimoranti in altri Cantoni e per gli svizzeri all’estero
+fr. 180.-- per gli stranieri non domiciliati e non dimoranti in Svizzera
+fr. 350.-c) Patente di tipo T, turistica per la pesca dilettantistica:
+- Categoria T1, per tutte le acque pubbliche del Cantone, eccettuata la pesca del temolo:
 valevole per la durata di 2 giorni
 fr. 60.-valevole per la durata di 7 giorni
-fr. 120.-Categoria T2, per la pesca dalla riva dei laghi Verbano e Ceresio:
+fr. 120.-- Categoria T2, per la pesca dalla riva dei laghi Verbano e Ceresio:
 valevole per la durata di 2 giorni
 fr. 30.-valevole per la durata di 7 giorni
-fr. 50.-2
+fr. 50.-d) L’Uﬃcio può rilasciare permessi di breve durata (1/2 giornata): al prezzo di fr. 20.-- sui ﬁumi e laghi
+alpini, nonché Verbano e Ceresio dalla barca, per manifestazioni sportive, didattiche, promozionali.
+e) L’Uﬃcio può rilasciare permessi di breve durata (1/2 giornata): al prezzo di fr. 10.-- sui laghi Verbano e
+Ceresio, dalla riva, per manifestazioni sportive, didattiche, promozionali.
+2
 Per i richiedenti con meno di 19 anni sono stabilite le seguenti tasse:
 - Categoria D1: indistintamente
 fr. 50.-- Categoria D2
@@ -203,17 +198,15 @@ e la pesca riconosciute. Questo versamento da diritto a essere aﬃliato a una d
 riconosciute, secondo le modalità fissate dai loro statuti e regolamenti.
 Per i pescatori con meno di 19 anni la sovrattassa ammonta a fr. 25.--.
 In alternativa al versamento alle federazioni o alle associazioni per l’acquicoltura e la pesca riconosciute, la
-sovrattassa va devoluta al Fondo per la fauna ittica e la pesca.5)
+sovrattassa va devoluta al Fondo per la fauna ittica e la pesca.4)
 5
-
-5
-
 I pescatori motulesi su sedie a rotelle di qualsiasi domicilio e nazionalità possono ottenere gratuitamente la
 patente D1, facendone richiesta a una cancelleria comunale.
 6
 I ragazzi di età inferiore ai 10 anni possono esercitare gratuitamente la pesca dilettantistica nei corsi
 d’acqua, bacini di accumulazione e laghetti alpini, a condizione che siano accompagnati da una persona
 avente un’età minima di 18 anni e in possesso di una regolare patente. La battuta di pesca, nella quale i
+
 ragazzi potranno utilizzare una propria canna da pesca, dovrà rispettare nel numero di catture il massimo
 concesso per una sola patente.
 7
@@ -225,12 +218,12 @@ richiesta, agli organi di sorveglianza unitamente ad un documento di legittimazi
 2La patente è personale e non trasferibile.
 Ripartizione degli introiti
 1
-Art. 186)
+Art. 185)
 Sul ricavo complessivo delle patenti annuali per la pesca con reti (tipo P) e dilettantistica (tipo
 D) viene assegnato:
-a) l’8% ai Comuni, in base all’importo delle patenti da loro rilasciate;
-b) il 60% al Fondo per la fauna ittica e la pesca;
-c) il 32% al Cantone per le spese di amministrazione e di polizia della pesca.
+a) il 7% ai Comuni, in base all’importo delle patenti da loro rilasciate;
+b) il 55% al Fondo per la fauna ittica e la pesca;
+c) il 38% al Cantone per le spese di amministrazione e di polizia della pesca. 6)
 2
 Il 10% del ricavo complessivo sulle patenti turistiche (tipo T) viene versato annualmente alla FTAP ed è a
 carico della quota assegnata al Cantone prevista alla lett. c) del presente articolo.
@@ -274,14 +267,16 @@ stabilisce misure minime per la cattura delle specie indigene in modo da garanti
 riproduzione naturale;
 b) regola le modalità di rimessa in acqua di pesci e gamberi ancora vitali, la cui cattura non è consentita;
 c) istituisce zone di protezione ittica, definendone finalità e modalità di gestione.
-
 Studi di base
 Art. 22
 Il Consiglio di Stato promuove gli studi di base necessari ad una corretta tutela e gestione delle
 specie ittiche e dei loro biotopi.
 Ripopolamento
+
 Art. 23
+
 Ogni azione di ripopolamento necessita di un'autorizzazione.
+
 Valorizzazione biotopi
 Art. 24
 Il Consiglio di Stato e i comuni valorizzano la conservazione dei biotopi acquatici allo stato
@@ -337,13 +332,12 @@ Il Consiglio di Stato può imporre coattivamente l'esecuzione di un provvediment
 sensi della presente legge entro un congruo termine, con la comminatoria delle sanzioni penali di cui all'Art.
 292 CPS e dall'adempimento sostitutivo a spese dell'obbligato.
 Contravvenzioni
-
 1Chiunque intenzionalmente o per negligenza contravviene alla presente legge e alle relative
 Art. 32
 norme di applicazione è punibile con una multa sino a fr. 5000.--.
 2Il tentativo e la complicità sono punibili.
-
 Divieto di esercitare la pesca
+
 Art. 33
 Oltre ai casi previsti dalla legge federale sulla pesca, quando esiste grave o reiterata
 trasgressione agli art. 5-8 e 17 cpv. 2, o in altri casi di grave violazione della presente legge, l'autorità
@@ -404,8 +398,8 @@ dell'8 febbraio 1977 sono abrogati.
 Pubblicazione ed entrata in vigore
 1Trascorsi i termini per l'esercizio del diritto di referendum ed ottenuta l'approvazione dell'autorità
 Art. 45
-federale14)in conformità con l'Art. 26 cpv. 1 della legge federale sulla pesca, la presente legge è pubblicata
-
+14)
+federale in conformità con l'Art. 26 cpv. 1 della legge federale sulla pesca, la presente legge è pubblicata
 nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
 2Il Consiglio di Stato ne fissa la data di entrata in vigore. 15)
 
@@ -421,20 +415,19 @@ Cpv. modificato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
 Art. modificato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
 
 3)
-
-Art. modificato dalla L 4.12.2000; in vigore dal 1.1.2001 - BU 2001, 63.
-
+Art. modiﬁcato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 81, precedenti modiﬁche:
+BU 2001, 63; BU 2002, 249; BU 2004, 42.
 4)
-
-Lett. modificata dalla L 3.6.2002; in vigore dal 23.8.2002 - BU 2002, 249.
-
-5)
 
 Cpv. modificato dalal L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42.
 
-6)
+5)
 Art. modiﬁcato dalla L 24.11.2003; in vigore dal 1.1.2004 - BU 2004, 42; precedente modiﬁca:
 BU 2001, 63.
+6)
+
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 81.
+
 7)
 
 Lett. modificata dalla L 4.12.2000; in vigore dal 1.1.2001 - BU 2001, 63.
