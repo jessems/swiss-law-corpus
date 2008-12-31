@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordinanza del 17 agosto 2005 sul trasporto aereo (OTrA)"
 short: "OTrA"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20080701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto aereo
 748.411
 
 (OTrA)
-del 17 agosto 2005 (Stato 1° luglio 2008)
+del 17 agosto 2005 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a e 75 della legge federale del 21 dicembre 19481 sulla
@@ -518,16 +518,16 @@ gratuito.
 trasporti nel singolo caso e, se del caso, per una durata determinata. Per voli internazionali spetta alla richiedente procurarsi l’approvazione degli Stati da sorvolare.
 4 L’approvazione dei modelli d’imballaggio e degli invii di materiali radioattivi ai
 
-sensi delle disposizioni menzionate al capoverso 1 è di competenza della Divisione
-principale per la sicurezza degli impianti nucleari.
-Art. 16a7
+sensi delle disposizioni menzionate al capoverso 1 è di competenza dell’Ispettorato
+federale della sicurezza nucleare.7
+Art. 16a8
 
 Formazione in materia di trasporto di merci pericolose
 
 1 I compiti in relazione al trasporto aereo di merci pericolose che rientrano in una delle
 
 12 categorie di cui al capitolo 1–4 delle prescrizioni tecniche dell’allegato 18 alla
-Convenzione del 7 dicembre 19448 relativa all’aviazione civile internazionale possono essere eseguiti soltanto da personale che ha seguito:
+Convenzione del 7 dicembre 19449 relativa all’aviazione civile internazionale possono essere eseguiti soltanto da personale che ha seguito:
 a.
 
 una formazione corrispondente alle proprie responsabilità; e
@@ -542,14 +542,13 @@ titolari di un certificato della categoria 6.
 3 Tutte le persone che formano personale della categoria 6 devono disporre, oltre che
 
 di un certificato valido della categoria 6, di un’autorizzazione di formazione. L’autorizzazione è rilasciata dall’Ufficio se il richiedente supera un esame di idoneità e
-dimostra esperienza nel trasporto aereo di merci pericolose. L’autorizzazione è valida
-quattro anni.
 
 5
 6
 
 7
 8
+9
 
 8
 
@@ -558,6 +557,8 @@ consultato presso l’Ufficio.
 Le norme e le prescrizioni tecniche non vengono pubblicate nella RU né nella RS. Possono
 essere consultate in lingua francese o inglese presso l’Ufficio e i servizi d’informazione
 degli aeroporti nazionali; esse non sono tradotte né in tedesco né in italiano.
+Nuovo testo giusta il n. 21 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 Introdotto dal n. I dell’O del 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2301).
 RS 0.748.0
 
@@ -565,6 +566,8 @@ RS 0.748.0
 
 Trasporto aereo
 
+dimostra esperienza nel trasporto aereo di merci pericolose. L’autorizzazione è valida
+quattro anni.
 4 La durata dei corsi di formazione della categoria 6 è di almeno cinque giorni per il
 
 corso di base e di almeno tre giorni per il corso di ripetizione.
@@ -590,7 +593,7 @@ Trasporto di cadaveri
 
 Per il trasporto di cadaveri tra uno Stato estero e la Svizzera o in transito attraverso la
 Svizzera, sono riservate le disposizioni della Convenzione internazionale del
-10 febbraio 19379 concernente il trasporto dei cadaveri.
+10 febbraio 193710 concernente il trasporto dei cadaveri.
 Art. 19
 
 Trasporto intermodale
@@ -617,8 +620,7 @@ o in parte il trasporto per conto di un vettore contrattuale.
 4 Sono riservate le disposizioni della Convenzione di Montreal relative al trasporto
 
 aereo effettuato da una persona diversa dal vettore contrattuale.
-
-9
+10
 
 RS 0.818.61. Vedi anche l’Acc. del 26 ott. 1973 sulla traslazione delle salme
 (RS 0.818.62).
@@ -641,11 +643,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 settembre 2005.
 
-Disposizione transitoria della modifica del 14 maggio 200810
+Disposizione transitoria della modifica del 14 maggio 200811
 Le autorizzazioni di formazione della categoria 6 rilasciate dall’Ufficio in virtù del
 diritto vigente prima dell’entrata in vigore della modifica del 14 maggio 2008 mantengono la loro validità al più tardi fino al 30 settembre 2008.
 
-10
+11
 
 10
 
@@ -659,9 +661,9 @@ Allegato
 
 Abrogazione e modifica del diritto previgente
 I
-Il regolamento di trasporto aereo del 3 ottobre 195211 (RTrA) è abrogato.
+Il regolamento di trasporto aereo del 3 ottobre 195212 (RTrA) è abrogato.
 II
-L’ordinanza del 14 novembre 197312 sulla navigazione aerea (ONA) è modificata
+L’ordinanza del 14 novembre 197313 sulla navigazione aerea (ONA) è modificata
 come segue:
 Art. 106 cpv. 1
 …
@@ -671,18 +673,19 @@ Art. 125 cpv. 1 e 2
 …
 Art. 130
 Abrogato
-71a
+Titolo avanti l'art. 132a
+
 …
 Art. 132a
 …
 Art. 137 cpv. 1
 …
 
-11
 12
+13
 
 [RU 1952 1090, 1953 25, 1963 699, 1994 3028 n. II 2, 1997 2779 n. II 54]
-RS 748.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 748.01. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 11
 
