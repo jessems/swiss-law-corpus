@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/107133/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20303"
 format: "pdf"
 ---
@@ -527,11 +527,12 @@ constructions par des peines d'amendes pouvant aller jusqu'à 1000 francs. Sont 
 dispositions concernant le pouvoir répressif des communes.
 Art. 32
 4. Voies de recours
-1 Les décisions de l'autorité communale de surveillance sont susceptibles de recours administratif devant
+1 Les décisions de l'autorité communale de surveillance sont susceptibles de recours [Teneur du 29. 10.
 
-la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] . Les décisions sur
-recours rendues par cette dernière peuvent être attaquées conformément aux dispositions de la loi sur la
-procédure et la juridiction administratives. [Teneur du 17. 9. 1992]
+2008] devant la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] . Les
+
+décisions sur recours rendues par cette dernière peuvent être attaquées conformément aux dispositions
+de la loi sur la procédure et la juridiction administratives. [Teneur du 17. 9. 1992]
 2 Les recours dirigés contre des décisions prises en vertu de l'article 30, 3e alinéa, doivent se conformer
 
 aux dispositions de la loi sur les constructions [RSB 721.0].
@@ -575,6 +576,7 @@ Art. 35
 Modification de loi
 Dans la loi sur l'extraction de matières premières minérales du 4 novembre 1962 (loi sur les mines
 [Abrogée par L du 18. 6. 2003 sur la régale des mines (LRéMi); RSB 931.1] ), les termes Direction des forêts du
+
 canton de Berne ou Direction des forêts sont remplacés par ceux de Direction des travaux publics, des
 transports et de l'énergie [Teneur du 24. 3. 1993] .
 Art. 36
@@ -586,6 +588,8 @@ Au nom du Grand Conseil,
 le président: Stoffer
 le chancelier: Josi
 Appendice
+14.5.1981 L
+BL 1981/114; en vigueur dès le 1. 4. 1982
 Modifications
 4.11.1986 L
 BL 1987/7; en vigueur dès le 1. 7. 1987
@@ -601,3 +605,6 @@ ROB 97–100; en vigueur dès le 1. 1. 1998
 ROB 97–139 (art. 48); L sur l'utilisation des eaux; en vigueur dès le 1. 1. 1998
 6.6.2000 L
 ROB 00–127; en vigueur dès le 1. 1. 2001
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
