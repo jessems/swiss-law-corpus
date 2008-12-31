@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/24296/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -2252,8 +2252,6 @@ Fusionsverfahren unterbrochen.
 3 Die Fusionsvereinbarung muss von allen betroffenen Gemeinden
 gutgeheissen werden. Die Beschlüsse der Gemeindeversammlungen und
 Generalräte müssen in sämtlichen Gemeinden gleichzeitig gefasst werden.
-Die Gemeindeversammlung entscheidet endgültig. Für Gemeinden mit
-einem Generalrat bleibt Absatz 4 vorbehalten.
 4 In Gemeinden mit einem Generalrat wird der Entscheid über die
 Fusionsvereinbarung innert neunzig Tagen der Volksabstimmung
 unterbreitet. Handelt es sich um zwei oder mehr Gemeinden, so findet der
@@ -2282,17 +2280,20 @@ eintreten. Es werden nur in jenen Gemeinden Wahlen durchgeführt, in
 denen die Zahl der Gemeinderatsmitglieder, die in den Gemeinderat der
 neuen Gemeinde eintreten wollen, nicht mit der Anzahl der zu besetzenden
 Sitze übereinstimmt.
+Art. 136
 
+b) Generalrat
+
+1 Sieht die Vereinbarung die Einführung des Generalrates vor oder besteht
+
+dieser Rat bereits in einer der beteiligten Gemeinden, so findet vor dem
+Inkrafttreten des Fusionsbeschlusses die Wahl des Generalrates der
 47
 
 Gemeinden – G
 
 140.1
 
-Art. 136 b) Generalrat
-1 Sieht die Vereinbarung die Einführung des Generalrates vor oder besteht
-dieser Rat bereits in einer der beteiligten Gemeinden, so findet vor dem
-Inkrafttreten des Fusionsbeschlusses die Wahl des Generalrates der
 zukünftigen Gemeinde statt. Der Absatz 3 bleibt vorbehalten. Die
 Fusionsvereinbarung setzt die Zahl der Generalräte fest; andernfalls sind
 die ordentlichen Bestimmungen auf die neue Gemeinde anwendbar.
@@ -2325,6 +2326,9 @@ Stellungnahme abgibt.
 Art. 139 b) Bürger
 Die Bürger der bisherigen Gemeinden verlieren deren Bürgerrecht und
 werden Bürger der neuen Gemeinde.
+Art. 140 c) Vermögen
+Die Aktiven und Passiven der sich zusammenschliessenden Gemeinden
+gehen auf die neue Gemeinde über.
 
 48
 
@@ -2332,9 +2336,6 @@ Gemeinden – G
 
 140.1
 
-Art. 140 c) Vermögen
-Die Aktiven und Passiven der sich zusammenschliessenden Gemeinden
-gehen auf die neue Gemeinde über.
 Art. 141 d) Gemeindereglemente
 1
 Die neue Gemeinde vereinheitlicht die Reglemente der
@@ -2365,17 +2366,16 @@ in Gemeindeangelegenheiten.
 Art. 145 b) Direktion und Amt
 1 Die für die Gemeinden zuständige Direktion 1) erfüllt alle Aufgaben, die
 das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
+2 Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der
+Direktion übertragenen Aufgaben. Es beaufsichtigt insbesondere die
+Finanzverwaltung der Gemeinden und der Gemeindeverbände, indem es
+prüft, ob die Formerfordernisse ihrer Voranschläge und ihrer
 49
 
 Gemeinden – G
 
 140.1
 
-2 Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der
-
-Direktion übertragenen Aufgaben. Es beaufsichtigt insbesondere die
-Finanzverwaltung der Gemeinden und der Gemeindeverbände, indem es
-prüft, ob die Formerfordernisse ihrer Voranschläge und ihrer
 Jahresrechnungen erfüllt sind und ob ihr Finanzhaushalt im Gleichgewicht
 ist.
 1) Heute : Direktion der Institutionen, der Land- und Forstwirtschaft.
@@ -2415,16 +2415,17 @@ b) Gegenstand
 
 1 Folgende Geschäfte müssen vom Amt für Gemeinden genehmigt werden:
 
+a) eine Ausgabe, die nicht in einem einzelnen Rechnungsjahr gedeckt
+werden kann, oder ein diesbezüglicher Zusatzkredit sowie die Deckung
+dieser Ausgabe, sofern dafür ein Darlehen notwendig ist, das eine
+Erhöhung der Kreditlimite bewirkt;
+
 50
 
 Gemeinden – G
 
 140.1
 
-a) eine Ausgabe, die nicht in einem einzelnen Rechnungsjahr gedeckt
-werden kann, oder ein diesbezüglicher Zusatzkredit sowie die Deckung
-dieser Ausgabe, sofern dafür ein Darlehen notwendig ist, das eine
-Erhöhung der Kreditlimite bewirkt;
 b) eine Bürgschaftsverpflichtung oder ähnliche Sicherheitsleistungen, mit
 Ausnahme von Gutsprachen zu Fürsorgezwecken;
 c) die Änderung der Zweckbestimmung von Spezialfonds.
@@ -2464,19 +2465,22 @@ Kommission betreffen;
 b) der Präsident des Generalrats, wenn die Unregelmässigkeiten die
 Arbeitsweise des Generalrats oder einer seiner Kommissionen
 betreffen;
+c) der Präsident des Vorstands, wenn die Unregelmässigkeiten einen
+Gemeindeverband betreffen.
+
 51
 
 Gemeinden – G
 
 140.1
 
-c) der Präsident des Vorstands, wenn die Unregelmässigkeiten einen
-Gemeindeverband betreffen.
 3 Ist der Ammann, der Präsident des Generalrats oder der Präsident des
+
 Vorstands direkt von den Unregelmässigkeiten betroffen, so werden die
 ihm übertragenen Befugnisse durch den Gemeinderat, bzw. den Generalrat
 oder den Vorstand wahrgenommen.
 Art. 150a b) Massnahmen
+
 1 Der Ammann kann in seinem Zuständigkeitsbereich namentlich:
 
 a) eine Administrativuntersuchung anordnen;
@@ -2508,6 +2512,7 @@ abzuhelfen.
 2 Kommt die Gemeinde der Aufforderung nicht nach, so kann der
 Oberamtmann nach Anhören des Gemeinderates an Stelle der Gemeinde
 handeln und in schwerwiegenden Fällen Gemeindebeschlüsse aufheben.
+
 52
 
 Gemeinden – G

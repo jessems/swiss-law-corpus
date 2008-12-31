@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/24296/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -2149,9 +2149,7 @@ fusion est interrompu.
 3 La convention de fusion doit être approuvée par chacune des communes
 concernées. Les décisions des assemblées communales et conseils
 généraux des communes concernées doivent être prises simultanément
-dans toutes les communes. L’assemblée communale décide définitivement.
-Pour les communes dotées d’un conseil général, l’alinéa 4 demeure
-réservé.
+dans toutes les communes.
 4 Dans les communes qui ont un conseil général, la décision sur la
 convention de fusion est soumise au corps électoral dans les nonante jours.
 Si elles sont deux ou plusieurs, le vote aux urnes y a lieu simultanément.
