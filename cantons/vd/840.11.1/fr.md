@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.1"
 title: "RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975"
 lang: "fr"
-version: "2007-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d3d6ff89-b9b6-40a1-bee1-188b5c7f7b09/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d144d7ab-2245-4535-bb8a-967bafc7c66a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19647"
 format: "portal-html"
 ---
@@ -164,7 +164,7 @@ arrête
 
 <sup>1</sup> Le service contrôle l'exécution des travaux au cours et au terme de la réalisation.
 
-<sup>2</sup> Le décompte final de l'opération immobilière, la copie du permis d'habiter et de toutes les pièces comptables doivent lui être soumis au plus tard 8 mois après la date du permis d'habiter.
+<sup>2</sup> Le décompte final de l'opération immobilière, conformeà la directive du service, la copie du permis d'habiter et de toutes les pièces comptables doivent lui être soumis au plus tard 16 mois après l'entrée des premiers locataires.
 
 <sup>3</sup> Il peut en tout temps contrôler l'entretien des immeubles construits ou rénovés avec l'aide des pouvoirs publics et ordonner les réfections jugées nécessaires.
 
@@ -176,19 +176,19 @@ arrête
 
 <sup>1</sup> L'aide à la pierre est linéaire pour les immeubles qui bénéficient de l'aide financière des pouvoirs publics en vertu d'une décision de l'autorité compétente dès le 1er janvier 2007.
 
-<sup>2</sup> Le revenu locatif initial des immeubles de l'alinéa 1 est fixé, en principe annuellement, par le service et ne peut être supérieur aux éléments ci-après :
+<sup>2</sup> Le revenu locatif initial des immeubles de l'alinéa 1 est fixé par le service et ne peut être supérieur aux éléments ci-après :
 
-- a. l'intérêt des fonds propres est fixé par le service en fonction de son appréciation du marché ; il ne peut toutefois excéder de plus de 1% celui du taux hypothécaire de référence de la Banque cantonale vaudoise (ci-après : BCV) ;
-- b. l'intérêt du capital emprunté calculé sur la base du taux hypothécaire de référence de la BCV ;
+- a. l'intérêt des fonds propres est fixé par le service en fonction de son appréciation du marché il ne peut toutefois excéder le taux hypothécaire de référence majoré de 1% ;
+- b. l'intérêt du capital emprunté calculé sur la base du taux hypothécaire de référence ;
 - c. un amortissement d'au moins 1% sur le capital emprunté ;
 - d. 1,7% du décompte final au sens de l'article 18 du règlement, représentant notamment les frais d'entretien et d'administration.
 
 ###### Art. 20 Variation du revenu locatif[^9]
 
-<sup>1</sup> Le revenu locatif calculé par le service en application de l'article 19 du règlement peut varier en fonction des critères suivants :
+<sup>1</sup> Le revenu locatif est calculé en principe annuellement par le service en application de l'article 19 du règlement. Il peut varier en fonction des critères suivants :
 
 - a. indexation du 1,7% du décompte prévu à l'article 19, lettre d) lorsque l'indice suisse des prix à la consommation varie de 2 points ;
-- b. la variation du taux hypothécaire de référence de la BCV pour les intérêts des fonds propres et du capital emprunté prévus à l'article 19, lettres a) et b).
+- b. la variation du taux hypothécaire de référence.
 
 <sup>2</sup> Les communes peuvent prévoir des mesures d'accompagnement consécutives à la fin des aides des pouvoirs publics pour les immeubles qui bénéficient d'une aide à la pierre linéaire. Ces mesures doivent être approuvées par le chef du département en charge du logement (ci-après : le département).
 
@@ -198,10 +198,10 @@ arrête
 
 <sup>1</sup> L'aide à la pierre est dégressive pour les immeubles qui bénéficient de l'aide financière des pouvoirs publics en vertu d'une décision du Conseil d'Etat jusqu'au 31 décembre 2007.
 
-<sup>2</sup> Le revenu locatif des immeubles de l'alinéa 1 est fixé, en principe annuellement, par le service et ne peut être supérieur au total des éléments ci-après :
+<sup>2</sup> Le revenu locatif des immeubles de l'alinéa 1 est fixé par le service et ne peut être supérieur au total des élémnents ci-après :
 
-- a. intérêt servi aux fonds propres ; le taux est fixé par le service en fonction de son appréciation du marché ; il ne peut toutefois excéder de plus de 1% celui des prêts hypothécaires en premier rang de la BCV ;
-- b. l'intérêt du capital emprunté calculé sur la base du taux hypothécaire de référence de la BCV ;
+- a. l'intérêt servi aux fonds propres le taux est fixé par le service en fonction de son appréciation du marché il ne peut toutefois excéder le taux hypothécaire de référence majoré de 1% ;
+- b. l'intérêt du capital emprunté applicable à l'immeuble ;
 - c. un amortissement de ½% du décompte prévu à l'article 18 du règlement ;
 - d. un quota de 1,7% du décompte final au sens de l'article 18 du règlement, représentant les frais d'entretien et d'administration, les impôts, les assurances, l'eau, l'électricité, etc. Le coût de l'immeuble sur lequel est calculé le quota peut être indexé en fonction de l'indice suisse des prix à la consommation.
 
@@ -221,7 +221,7 @@ arrête
 
 ###### Art. 23 Variation du revenu locatif[^12]
 
-<sup>1</sup> Le revenu locatif calculé par le service en application des articles 21 et 22 du règlement ne peut être modifié qu'en cas de variation des éléments composant le revenu locatif.
+<sup>1</sup> Le revenu locatif est calculé en principe annuellement par le service en application des articles 21 et 22 du règlement. Il ne peut être modifié qu'en cas de variation des éléments composant le revenu locatif.
 
 <sup>2</sup> La décision du service en matière d'application de la dégressivité des aides financières des pouvoirs publics est réservée.
 
