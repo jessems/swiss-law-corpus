@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/49881/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/49885/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -167,15 +167,28 @@ Raggiungimento del limite d'età
 
 raggiungono il limite d'età. Se a tale data non hanno ancora raggiunto il limite d'età, su domanda il rapporto di lavoro può
 essere prolungato fino al 31 gennaio dell'anno seguente.
-3 Il Governo approva il pensionamento e in casi motivati può autorizzare eccezioni a queste norme.
+3
 
+3 L'autorità di assunzione approva il pensionamento e in casi motivati può autorizzare eccezioni a queste norme.
+
+4
+
+4 L'autorità di assunzione può disporre il pensionamento anticipato secondo l'articolo 15 capoverso 2 LCPers 5 .
+
+5
+
+6 L'autorità di assunzione decide in merito al pensionamento anticipato per motivi di salute secondo l'articolo 16
+
+LCPers dopo aver preso atto della decisione dell'Ufficio AI cantonale.
 Art.
+1
 
 8
 
 Soppressione di un posto
 
-1 Il Governo decide sulla soppressione di posti.
+7 Il Dipartimento decide sulla soppressione di posti.
+
 2 Nel singolo caso le spese per la riqualificazione dei collaboratori interessati non possono di regola superare sei
 
 mensilità.
@@ -185,7 +198,7 @@ Art.
 
 Ammontare della liquidazione
 
-1 In caso di pensionamento nell'interesse del Cantone secondo l'articolo 15 capoverso 2 LCPers 3 o in caso di
+1 In caso di pensionamento nell'interesse del Cantone secondo l'articolo 15 capoverso 2 LCPers 8 o in caso di
 
 scioglimento del rapporto di lavoro secondo l'articolo 17 LCPers, di regola la liquidazione viene stabilita cumulativamente
 come segue:
@@ -205,9 +218,9 @@ nel 57° anno di età 5 mensilità;
 nel 58° anno di età 6 mensilità;
 nel 59° anno di età 7 mensilità;
 nel 60° anno di età 8 mensilità;
+
 nel 61° anno di età 6 mensilità;
 nel 62° anno di età 4 mensilità;
-
 nel 63° anno di età 2 mensilità;
 c)
 
@@ -274,7 +287,7 @@ Art.
 
 Valutazione del posto di lavoro
 
-Per la valutazione del posto ai sensi dell'articolo 21 capoverso 2 LCPers 4 rientrano:
+Per la valutazione del posto ai sensi dell'articolo 21 capoverso 2 LCPers 9 rientrano:
 a)
 
 tra i requisiti di base le conoscenze in base alla formazione e le nozioni complementari, nonché l'esperienza
@@ -310,11 +323,11 @@ Attribuzioni a classi di stipendio superiori e inferiori, garanzia dello stipend
 1 Le domande di verifica dell'attribuzione di posti ad altre classi di stipendio devono di regola essere presentate per via
 
 gerarchica all'UPO entro la fine di aprile, indicandone i motivi e allegando il nuovo mansionario.
-2 Dopo aver sentito l'UPO, l'autorità di assunzione ai sensi dell'articolo 63 LCPers 5 decide in merito ad attribuzioni a
+
+2 Dopo aver sentito l'UPO, l'autorità di assunzione ai sensi dell'articolo 63 LCPers 10 decide in merito ad attribuzioni a
 
 classi di stipendio superiori e inferiori.
 3 La nuova attribuzione vale di regola a partire dall'inizio dell'anno civile successivo.
-
 4 Se un posto viene attribuito a due o più classi di stipendio inferiori senza influenza da parte del collaboratore, l'importo
 
 dello stipendio precedente è di regola garantito per almeno cinque anni. Se la nuova attribuzione è meno di due classi
@@ -361,7 +374,7 @@ nell'organizzazione. Il confronto interno, la pratica nel settore e le condizion
 supplementari.
 2
 
-6 La durata di attività precedenti dopo la formazione necessaria per il posto viene di regola computata:
+11 La durata di attività precedenti dopo la formazione necessaria per il posto viene di regola computata:
 
 a)
 
@@ -393,9 +406,11 @@ Tredicesima mensilità
 1 Se il rapporto di lavoro non dura tutto l'anno, la tredicesima mensilità viene versata pro rata. In caso di decesso la
 
 tredicesima mensilità viene calcolata fino al mese incluso in cui è avvenuto il decesso.
-2 I servizi devono proporre all'UPO, per via gerarchica ed entro la fine del mese di agosto, le riduzioni, revoche o
+2
 
-sospensioni della tredicesima mensilità ai sensi dell'articolo 25 capoverso 3 LCPers 7 .
+12 Dopo aver sentito l'UPO i servizi possono decurtare, revocare o sospendere il pagamento della 13a mensilità. Le
+
+domande per la preparazione delle decisioni devono essere presentate all'UPO entro fine settembre.
 3 Agli apprendisti e ai praticanti la tredicesima viene versata alle stesse condizioni valide per gli altri collaboratori.
 
 Art.
@@ -404,19 +419,20 @@ Art.
 
 Indennità di funzione
 
-1 L'indennità di funzione ai sensi dell'articolo 26 capoverso 1 LCPers 8 viene di regola versata soltanto per il periodo di
+1 L'indennità di funzione ai sensi dell'articolo 26 capoverso 1 LCPers 13 viene di regola versata soltanto per il periodo di
 
 estensione dei compiti che supera i tre mesi.
 2 Se i compiti vengono costantemente estesi in modo tale da equivalere a una funzione superiore, si dovrà esaminare
 
 l'attribuzione a una classe di stipendio superiore.
+
 Art.
 
 20
 
 Prestazioni in caso di decesso
 
-Le prestazioni in caso di decesso secondo l'articolo 27 capoverso 2 LCPers 9 vengono versate:
+Le prestazioni in caso di decesso secondo l'articolo 27 capoverso 2 LCPers 14 vengono versate:
 a)
 
 al coniuge;
@@ -515,8 +531,8 @@ Art.
 25
 
 Spese
-1. Principi
 
+1. Principi
 1 In linea di massima vengono rimborsate soltanto le spese effettivamente sostenute nell'adempimento di compiti di
 
 servizio come:
@@ -619,6 +635,7 @@ motocicletta o il ciclomotore a 30 centesimi.
 
 più elevate, se le trasferte di servizio cagionano un'usura eccezionale del veicolo a causa di circostanze particolari.
 3 Per l'utilizzo regolare di ciclomotori per motivi di servizio viene versata una forfettaria annuale di 150 franchi.
+
 4 Le spese di parcheggio vengono indennizzate secondo la spesa effettiva.
 
 Art.
@@ -629,7 +646,6 @@ Art.
 
 1 I servizi possono autorizzare l'utilizzo di automobili noleggiate e aerei se ciò è opportuno o economico.
 2 Le spese per automobili noleggiate e aerei devono essere comprovate con pezze giustificative.
-
 3 Le spese per il taxi vengono rimborsate qualora circostanze particolari richiedano l'utilizzo di questo mezzo di trasporto.
 
 Art.
@@ -720,8 +736,8 @@ se coniugati o aventi obblighi di mantenimento in base a norme legali o decision
 b)
 
 gli altri collaboratori il 60 percento
-dello stipendio intero compresi tutti gli assegni e le indennità.
 
+dello stipendio intero compresi tutti gli assegni e le indennità.
 2 Dopo aver sentito l'UPO il servizio può autorizzare servizi militari volontari se non vi si oppongono motivi aziendali.
 3 Al momento di lasciare il servizio del Cantone deve essere rimborsato lo stipendio percepito durante gli ultimi due anni
 
@@ -811,6 +827,7 @@ Art.
 Versamento dello stipendio durante l'infortunio a collaboratori con volume d'impiego variabile
 
 Il versamento dello stipendio durante l'infortunio a collaboratori con un volume d'impiego variabile è calcolato sulla base
+
 dello stipendio medio percepito nei dodici mesi precedenti l'inabilità al lavoro.
 Art.
 
@@ -821,8 +838,7 @@ Premi, prestazioni assicurative e inabilità al lavoro imputabile al collaborato
 1 I premi per l'assicurazione contro gli infortuni professionali sono a carico del Cantone. I premi per l'assicurazione contro
 
 gli infortuni non professionali sono a carico dei collaboratori. Per gli assicurati SUVA il Cantone si assume la quota del
-premio che supera il premio delle persone con assicurazione LAINF privata 10 .
-
+premio che supera il premio delle persone con assicurazione LAINF privata 15 .
 2 Se ai collaboratori risulta un vantaggio finanziario dal versamento dello stipendio in seguito a malattia o infortunio e da
 
 eventuali prestazioni assicurative, lo stipendio deve essere ridotto in proporzione.
@@ -837,7 +853,7 @@ Congedo durante la gravidanza e dopo il parto
 
 1 La collaboratrice deve comunicare tempestivamente al servizio, all'attenzione dell'UPO, il congedo di gravidanza e
 
-maternità pagato di cui intende far uso giusta l'articolo 38 LCPers 11 , presentando un certificato medico attestante la
+maternità pagato di cui intende far uso giusta l'articolo 38 LCPers 16 , presentando un certificato medico attestante la
 presumibile data del parto.
 2 Se il parto non coincide con la data prevista, in caso di parto anticipato il congedo di gravidanza di cui non si è fatto uso
 
@@ -859,16 +875,14 @@ Art.
 Cassa pensione, ripartizione dei contributi
 
 I contributi alla Cassa pensioni vengono ripartiti tra i collaboratori e il Cantone come segue:
-Età LPP
-Contributo
-(uomo/donna) totale
+Età LPP (uomo/donna)
+
+Contributo totale
 percento
 
-Collaboratore
-percento
+Collaboratore percento
 
-Cantone
-percento
+Cantone percento
 
 18–24
 
@@ -940,7 +954,7 @@ Art.
 
 Indennità di partenza
 
-1 L'indennità di partenza secondo l'articolo 40 LCPers 12 viene versata se il collaboratore:
+1 L'indennità di partenza secondo l'articolo 40 LCPers 17 viene versata se il collaboratore:
 
 a)
 
@@ -959,8 +973,7 @@ non dispone di un'assicurazione pensioni o non è assicurato in modo sufficiente
 Anni di
 servizio
 
-Età
-50
+Età 50
 
 51
 
@@ -977,12 +990,6 @@ Età
 57
 
 58
-
-59
-
-60
-
-61
 
 20
 
@@ -1004,12 +1011,6 @@ Età
 
 6,0
 
-6,5
-
-7,0
-
-7,5
-
 21
 
 2,5
@@ -1029,12 +1030,6 @@ Età
 6,0
 
 6,5
-
-7,0
-
-7,5
-
-8,0
 
 22
 
@@ -1056,12 +1051,6 @@ Età
 
 7,0
 
-7,5
-
-8,0
-
-8,0
-
 23
 
 3,5
@@ -1082,12 +1071,6 @@ Età
 
 7,5
 
-8,0
-
-8,0
-
-8,0
-
 24
 
 4,0
@@ -1105,12 +1088,6 @@ Età
 7,0
 
 7,5
-
-8,0
-
-8,9
-
-8,0
 
 8,0
 
@@ -1134,12 +1111,6 @@ Età
 
 8,0
 
-8,0
-
-8,0
-
-8,0
-
 26
 
 5,0
@@ -1153,12 +1124,6 @@ Età
 7,0
 
 7,5
-
-8,0
-
-8,0
-
-8,0
 
 8,0
 
@@ -1186,12 +1151,6 @@ Età
 
 8,0
 
-8,0
-
-8,0
-
-8,0
-
 28
 
 6,0
@@ -1201,12 +1160,6 @@ Età
 7,0
 
 7,5
-
-8,0
-
-8,0
-
-8,0
 
 8,0
 
@@ -1238,23 +1191,11 @@ Età
 
 8,0
 
-8,0
-
-8,0
-
-8,0
-
 30
 
 7,0
 
 7,5
-
-8,0
-
-8,0
-
-8,0
 
 8,0
 
@@ -1290,19 +1231,7 @@ Età
 
 8,0
 
-8,0
-
-8,0
-
-8,0
-
 32
-
-8,0
-
-8,0
-
-8,0
 
 8,0
 
@@ -1363,7 +1292,7 @@ c)
 
 3 Sono considerati stipendio lordo tutti gli stipendi percepiti ad eccezione della tredicesima mensilità e dell'indennità per
 
-anzianità di servizio ai sensi dell'articolo 42 capoverso 2 LCPers 13 .
+anzianità di servizio ai sensi dell'articolo 42 capoverso 2 LCPers 18 .
 Art.
 
 47
@@ -1374,6 +1303,7 @@ Compensazione di giorni di malattia o infortunio durante le vacanze
 
 impediscono lo scopo di riposo delle vacanze.
 2 Il diritto deve essere fatto valere con un certificato medico attestante l'inabilità al lavoro dal primo giorno.
+
 3 Se le vacanze vengono prese durante un'inabilità al lavoro parziale dovuta a malattia o infortunio, esse sono
 
 considerate prese per intero. Fanno eccezione i casi in cui vengono presi singoli giorni di vacanza.
@@ -1390,7 +1320,6 @@ Riduzione delle vacanze in seguito ad assenza dal lavoro
 servizio civile complessivamente per più di otto settimane in un anno civile, le vacanze vengono ridotte di mezza giornata
 per ogni settimana di assenza che supera questo limite. Non rientrano in questa disposizione i congedi pagati durante la
 gravidanza e dopo il parto, nonché i congedi per convalescenza ai sensi dell'articolo 40.
-
 2 In caso di congedo non pagato, le vacanze devono essere ridotte secondo le stesse modalità di cui al capoverso 1 a
 
 partire dalla terza settimana di assenza dal lavoro. Se il Cantone ha interesse a concedere un congedo non pagato, la
@@ -1452,7 +1381,7 @@ Art.
 
 Conversione in indennità del congedo per anzianità di servizio
 
-1 Per il calcolo dell'indennità ai sensi dell'articolo 42 capoverso 2 LCPers 14 è di regola determinante lo stipendio del
+1 Per il calcolo dell'indennità ai sensi dell'articolo 42 capoverso 2 LCPers 19 è di regola determinante lo stipendio del
 
 mese in cui viene effettuato il versamento.
 2 L'indennità per i collaboratori con volume d'impiego variabile si basa di regola sullo stipendio mensile medio percepito
@@ -1475,6 +1404,7 @@ Regalo di commiato
 1 I servizi possono consegnare un regalo di commiato ai collaboratori che lasciano il servizio dopo cinque anni di
 
 servizio.
+
 2 Il valore del regalo può ammontare dopo 5 anni di servizio al massimo a 100 franchi, dopo 10 anni di servizio al
 
 massimo a 200 franchi e dopo 15 anni di servizio al massimo a 400 franchi.
@@ -1490,14 +1420,13 @@ Congedi non pagati
 
 giorni concessi deve essere notificato una volta all'anno all'UPO per la riduzione dello stipendio. Congedi non pagati più
 lunghi devono essere comunicati tempestivamente all'UPO prima di essere presi.
-
 2 In caso di congedi non pagati fino a dieci giorni lavorativi i contributi alla Cassa pensione vengono assunti dai
 
 collaboratori e dal Cantone. In caso di congedo che supera i dieci giorni lavorativi il beneficiario del congedo si assume
 sia i contributi del collaboratore che quelli del datore di lavoro.
 3 I congedi non pagati che superano i sei mesi non vengono calcolati per la determinazione del congedo per anzianità di
 
-servizio ai sensi dell'articolo 42 LCPers 15 .
+servizio ai sensi dell'articolo 42 LCPers 20 .
 Art.
 
 56
@@ -1545,7 +1474,7 @@ tre giorni al massimo per cambiamento di domicilio ordinato per motivi di serviz
 
 d)
 
-due giorni al massimo per affari pubblici, fatti salvi l'articolo 57 LCPers 16 e l'articolo 61. II diritto a un congedo
+due giorni al massimo per affari pubblici, fatti salvi l'articolo 57 LCPers 21 e l'articolo 61. II diritto a un congedo
 pagato per visite alle autorità e citazioni delle stesse sussiste solo se sono nel pubblico interesse;
 
 e)
@@ -1604,6 +1533,13 @@ reintegrazione delle persone malate o infortunate.
 3 Su incarico dell'autorità competente l'UPO può disporre misure volte alla salvaguardia della salute e visite da parte del
 
 medico di fiducia.
+57a 22
+
+Art.
+
+Assunzione delle spese per l'assistenza giudiziaria
+
+Il Dipartimento decide sull'assunzione delle spese per un'assistenza giudiziaria secondo l'articolo 47 LCPers 23 .
 IV.
 
 Obblighi dei collaboratori
@@ -1657,7 +1593,7 @@ Altre cariche pubbliche e attività accessorie
 
 gerarchica al Dipartimento prima dell'assunzione della funzione. In caso di nomine, deve per quanto possibile essere
 richiesta in precedenza un'autorizzazione provvisoria.
-2 Sono soggetti ad autorizzazione ai sensi dell'articolo 57 capoverso 2 lettera a LCPers 17 segnatamente:
+2 Sono soggetti ad autorizzazione ai sensi dell'articolo 57 capoverso 2 lettera a LCPers 24 segnatamente:
 
 a)
 
@@ -1708,7 +1644,7 @@ Promozione e sviluppo del personale
 2 I collaboratori si impegnano personalmente a perfezionarsi a livello professionale. Essi possono essere obbligati al
 
 perfezionamento professionale.
-3 Per ogni giorno di congedo pagato secondo l'articolo 42 capoverso 1 LCPers 18 , che viene impiegato per la formazione
+3 Per ogni giorno di congedo pagato secondo l'articolo 42 capoverso 1 LCPers 25 , che viene impiegato per la formazione
 
 e il perfezionamento professionale che sono nell'interesse del Cantone, viene accordato un giorno di formazione o
 perfezionamento supplementare pagato, nella misura in cui ciò è possibile dal punto di vista aziendale. Questi giorni di
@@ -1745,23 +1681,22 @@ a)
 
 Grado d'interesse 1:
 
-formazione e perfezionamento professionale
-prevalentemente nell'interesse del Cantone;
+formazione e perfezionamento professionale prevalentemente
+nell'interesse del Cantone;
 
 b)
 
 Grado d'interesse 2:
 
-formazione e perfezionamento professionale
-nell'interesse sia del Cantone che del collaboratore;
+formazione e perfezionamento professionale nell'interesse sia
+del Cantone che del collaboratore;
 
 c)
 
 Grado d'interesse 3:
 
-formazione e perfezionamento professionale
-prevalentemente o esclusivamente nell'interesse del
-collaboratore.
+formazione e perfezionamento professionale prevalentemente
+o esclusivamente nell'interesse del collaboratore.
 
 4 L'assunzione delle spese viene di regola calcolata secondo lo schema seguente:
 
@@ -1808,6 +1743,7 @@ Art.
 
 speciali, tredicesima mensilità e contributi a istituzioni sociali) per unità di formazione o di perfezionamento professionale
 superano gli 8 000 franchi, il collaboratore è tenuto a rimborsare, alle condizioni sottostanti, la parte che supera questo
+
 importo.
 2 L'obbligo di rimborso insorge se il collaboratore lascia il servizio entro due anni dalla conclusione della formazione o del
 
@@ -1821,7 +1757,6 @@ professionale che hanno provocato costi elevati oppure ridotto in casi ecceziona
 plausibili non inizia la formazione o il perfezionamento professionale o lo interrompe o non si presenta all'esame. Lo
 stesso vale nel caso in cui il collaboratore non riesce a concludere una formazione o un perfezionamento professionale
 con un diploma formale, perché non sono stati intrapresi gli sforzi pretendibili.
-
 5 Se sussistono motivi plausibili e dopo aver sentito l'UPO il Dipartimento può rinunciare al rimborso.
 
 Art.
@@ -1873,7 +1808,7 @@ Art.
 
 Abrogazione del diritto previgente, entrata in vigore
 
-La presente ordinanza entra in vigore 19 contemporaneamente alla legge sul personale e sostituisce le disposizioni
+La presente ordinanza entra in vigore 26 contemporaneamente alla legge sul personale e sostituisce le disposizioni
 esecutive dell'ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni del 23 ottobre 2001. È fatto
 salvo il capoverso 2.
 2 L'articolo 16 capoversi 2 e 3 e l'articolo 42 capoverso 1 terza frase entrano in vigore il 1° gennaio 2008.
@@ -1889,11 +1824,13 @@ CSC 170.400
 
 3
 
-CSC 170.400
+Testo giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340,
+entrato in vigore il 1° gennaio 2009
 
 4
 
-CSC 170.400
+Introduzione giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340; entrata in vigore il 1° gennaio 2009
 
 5
 
@@ -1901,11 +1838,13 @@ CSC 170.400
 
 6
 
-L'art. 16 cpv. 2 entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
+Introduzione giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340; entrata in vigore il 1° gennaio 2009
 
 7
 
-CSC 170.400
+Testo giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340;
+entrato in vigore il 1° gennaio 2009
 
 8
 
@@ -1913,19 +1852,20 @@ CSC 170.400
 
 9
 
-CSC 180.400
+CSC 170.400
 
 10
 
-L'art. 42 cpv. 1 terza frase entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
+CSC 170.400
 
 11
 
-CSC 170.400
+L'art. 16 cpv. 2 entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
 
 12
 
-CSC 170.400
+Testo giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340,
+entrato in vigore il 1° gennaio 2009
 
 13
 
@@ -1933,11 +1873,11 @@ CSC 170.400
 
 14
 
-CSC 170.400
+CSC 180.400
 
 15
 
-CSC 170.400
+L'art. 42 cpv. 1 terza frase entra in vigore il 1° gennaio 2008; vedi art. 70 cpv. 2
 
 16
 
@@ -1952,5 +1892,34 @@ CSC 170.400
 CSC 170.400
 
 19
+
+CSC 170.400
+
+20
+
+CSC 170.400
+
+21
+
+CSC 170.400
+
+22
+
+Introduzione giusta art. 1 n. 1 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrata in vigore il 1° gennaio 2009
+
+23
+
+CSC 170.400
+
+24
+
+CSC 170.400
+
+25
+
+CSC 170.400
+
+26
 
 Posta in vigore per il 1° gen. 2007 con DG del 12 dic. 2006

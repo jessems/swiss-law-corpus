@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/49881/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/49885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -165,16 +165,29 @@ Erreichen der Altersgrenze
 
 den Ruhestand, in dem sie die Altersgrenze erreichen. Wenn sie die Altersgrenze bis zu diesem Zeitpunkt noch nicht
 erreicht haben, kann das Arbeitsverhältnis auf Gesuch hin bis 31. Januar des folgenden Jahres verlängert werden.
-3 Die Regierung genehmigt die Versetzung in den Ruhestand und kann in begründeten Fällen Ausnahmen von diesen
+3
 
-Regelungen bewilligen.
+3 Die Anstellungsinstanz genehmigt die Versetzung in den Ruhestand und kann in begründeten Fällen Ausnahmen von
+
+diesen Regelungen bewilligen.
+4
+
+4 Die Anstellungsinstanz kann die vorverschobene Pensionierung gemäss Artikel 15 Absatz 2 PG 5 anordnen.
+
+5
+
+6 Über die vorzeitige Versetzung in den Ruhestand aus gesundheitlichen Gründen gemäss Artikel 16 PG entscheidet
+
+die Anstellungsinstanz nach Kenntnisnahme vom Entscheid der kantonalen IV-Stelle.
 Art.
+1
 
 8
 
 Aufhebung einer Stelle
 
-1 Über die Aufhebung von Stellen entscheidet die Regierung.
+7 Über die Aufhebung von Stellen entscheidet das Departement.
+
 2 Die Kosten für die Umschulung der betroffenen Mitarbeitenden dürfen im Einzelfall in der Regel höchstens sechs
 
 Monatslöhne betragen.
@@ -184,7 +197,7 @@ Art.
 
 Höhe der Abfindung
 
-1 Bei einer Pensionierung im Interesse des Kantons gemäss Artikel 15 Absatz 2 PG 3 oder bei einer Auflösung des
+1 Bei einer Pensionierung im Interesse des Kantons gemäss Artikel 15 Absatz 2 PG 8 oder bei einer Auflösung des
 
 Arbeitsverhältnisses gemäss Artikel 17 PG wird die Abfindung kumulativ in der Regel wie folgt festgelegt:
 a)
@@ -201,10 +214,10 @@ im 53. und 54. Altersjahr 3 Monatslöhne;
 im 55. und 56. Altersjahr 4 Monatslöhne;
 im 57. Altersjahr 5 Monatslöhne;
 im 58. Altersjahr 6 Monatslöhne;
+
 im 59. Altersjahr 7 Monatslöhne;
 im 60. Altersjahr 8 Monatslöhne;
 im 61. Altersjahr 6 Monatslöhne;
-
 im 62. Altersjahr 4 Monatslöhne;
 im 63. Altersjahr 2 Monatslöhne;
 c)
@@ -272,7 +285,7 @@ Art.
 
 Arbeitsplatzbewertung
 
-Für die Arbeitsplatzbewertung gemäss Artikel 21 Absatz 2 PG 4 zählen
+Für die Arbeitsplatzbewertung gemäss Artikel 21 Absatz 2 PG 9 zählen
 a)
 
 zu den Grundanforderungen die Ausbildungs- und Zusatzkenntnisse sowie die allgemeine Erfahrung;
@@ -307,11 +320,10 @@ Höher- und Tiefereinreihungen, Besitzstand
 1 Gesuche um Überprüfung von Stelleneinreihungen in andere Gehaltsklassen sind in der Regel bis Ende April unter
 
 Angabe der Gründe und mit der neuen Stellenbeschreibung dem POA auf dem Dienstweg einzureichen.
-2 Über Höher- und Tiefereinreihungen entscheidet die Anstellungsinstanz gemäss Artikel 63 PG 5 nach Anhören des
+2 Über Höher- und Tiefereinreihungen entscheidet die Anstellungsinstanz gemäss Artikel 63 PG 10 nach Anhören des
 
 POA.
 3 Die neue Einreihung gilt in der Regel ab Beginn des folgenden Kalenderjahres.
-
 4 Wird eine Stelle ohne Einfluss der Mitarbeiterin oder des Mitarbeiters um zwei oder mehr Gehaltsklassen tiefer
 
 eingereiht, wird der betragsmässige Besitzstand in der Regel während längstens fünf Jahren gewährleistet. Beträgt die
@@ -356,7 +368,7 @@ sowie besondere Kenntnisse und Fertigkeiten in Erziehung, Betreuung und Organisa
 Quervergleich, die Branchenüblichkeit und die Bedingungen auf dem Arbeitsmarkt sind weitere Kriterien.
 2
 
-6 Die Dauer früherer Tätigkeiten nach der für die Stelle erforderlichen Ausbildung wird in der Regel angerechnet
+11 Die Dauer früherer Tätigkeiten nach der für die Stelle erforderlichen Ausbildung wird in der Regel angerechnet
 
 a)
 
@@ -389,9 +401,11 @@ Art.
 1 Dauert das Arbeitsverhältnis nicht das ganze Jahr, wird der 13. Monatslohn pro rata ausgerichtet. Im Todesfall wird der
 
 13. Monatslohn bis und mit dem Sterbemonat berechnet.
-2 Die Dienststellen haben Kürzungen, Streichungen oder Sistierungen des 13. Monatslohnes gemäss Artikel 25 Absatz 3
+2
 
-PG 7 bis Ende August auf dem Dienstweg dem POA zu beantragen.
+12 Die Dienststellen können nach Anhören des POA den 13. Monatslohn kürzen, streichen oder sistieren. Die Aufträge
+
+für die Vorbereitung der Entscheide sind bis Ende September dem POA einzureichen.
 3 Dem Lernpersonal sowie den Praktikantinnen und Praktikanten wird der 13. Monatslohn unter den gleichen
 
 Bedingungen wie den übrigen Mitarbeitenden ausbezahlt.
@@ -401,9 +415,9 @@ Art.
 
 Funktionszulage
 
-1 Die Funktionszulage gemäss Artikel 26 Absatz 1 PG 8 wird in der Regel nur für die drei Monate übersteigende Zeit der
+1 Die Funktionszulage gemäss Artikel 26 Absatz 1 PG 13 wird in der Regel nur für die drei Monate übersteigende Zeit
 
-Aufgabenerweiterung ausgerichtet.
+der Aufgabenerweiterung ausgerichtet.
 2 Werden die Aufgaben dauernd so stark erweitert, dass sie einer höherwertigen Funktion gleichkommen, ist die
 
 Einreihung in eine höhere Gehaltsklasse zu prüfen.
@@ -413,7 +427,7 @@ Art.
 
 Leistungen im Todesfall
 
-Die Leistungen im Todesfall gemäss Artikel 27 Absatz 2 PG 9 erhalten
+Die Leistungen im Todesfall gemäss Artikel 27 Absatz 2 PG 14 erhalten
 a)
 
 die Ehegattin oder der Ehegatte;
@@ -518,7 +532,6 @@ Spesen,
 1 Grundsätzlich werden nur Spesen vergütet, die bei der Erfüllung dienstlicher Aufgaben tatsächlich als Mehrkosten
 
 anfallen, wie
-
 a)
 
 Verpflegung und Unterkunft während des Aussendienstes;
@@ -709,15 +722,14 @@ entfallende Mietzinsanteil samt Nebenkosten vergütet.
 2 Die Vergütung für Diensträume im Eigentum der Mitarbeiterin oder des Mitarbeiters richtet sich nach den örtlichen
 
 Marktverhältnissen.
+
 3 Das POA legt auf Antrag der Dienststelle die Vergütung fest.
 4 Diese Bestimmungen gelten nicht für Lehrpersonen an kantonalen Schulen.
 
 4.
-
-ENTLÖHNUNG WÄHREND DER VERHINDERUNG AN DER ARBEITSLEISTUNG, BERUFLICHE VORSORGE
-
 Art.
 
+ENTLÖHNUNG WÄHREND DER VERHINDERUNG AN DER ARBEITSLEISTUNG, BERUFLICHE VORSORGE
 36
 
 Lohnzahlung während Militär-, Zivil- und Zivilschutzdienst
@@ -817,7 +829,6 @@ bis zwei Wochen gewähren.
 2 Für ärztlich verordnete Erholungsurlaube gelten die gleichen Bestimmungen wie für die Lohnzahlung während der
 
 Krankheit.
-
 Art.
 
 41
@@ -835,7 +846,7 @@ Prämien, Versicherungsleistungen und selbstverschuldete Arbeitsunfähigkeit
 1 Die Prämien für die Berufsunfallversicherung übernimmt der Kanton. Die Prämien für die Nichtberufs-
 
 Unfallversicherung gehen zu Lasten der Mitarbeitenden. Für die SUVA-Versicherten übernimmt der Kanton den
-Prämienanteil, der die Prämie der privaten UVG-Versicherten übersteigt 10 .
+Prämienanteil, der die Prämie der privaten UVG-Versicherten übersteigt 15 .
 2 Erwächst aus der Lohnzahlung während der Krankheit oder des Unfalls und aus allfälligen Versicherungsleistungen ein
 
 finanzieller Vorteil, ist der Lohn entsprechend zu kürzen.
@@ -848,7 +859,7 @@ Art.
 
 Urlaub während der Schwangerschaft und nach der Niederkunft
 
-1 Die Mitarbeiterin hat den Bezug des bezahlten Schwangerschafts- und Mutterschaftsurlaubs gemäss Artikel 38 PG 11
+1 Die Mitarbeiterin hat den Bezug des bezahlten Schwangerschafts- und Mutterschaftsurlaubs gemäss Artikel 38 PG 16
 
 rechtzeitig mit einer ärztlichen Bestätigung über den voraussichtlichen Geburtstermin der Dienststelle zuhanden des
 POA zu melden.
@@ -956,7 +967,13 @@ Art.
 
 Abgangsentschädigung
 
-1 Die Abgangsentschädigung gemäss Artikel 40 PG 12 wird ausgerichtet, wenn eine Mitarbeiterin oder ein Mitarbeiter
+Art.
+
+45
+
+Abgangsentschädigung
+
+1 Die Abgangsentschädigung gemäss Artikel 40 PG 17 wird ausgerichtet, wenn eine Mitarbeiterin oder ein Mitarbeiter
 
 a)
 
@@ -972,7 +989,8 @@ nicht oder gemäss Absatz 4 nicht genügend pensionsversichert ist.
 
 2 Die Abgangsentschädigung wird wie folgt festgesetzt:
 
-Dienstjahre Alter
+Dienst- Alter
+jahre
 50
 
 51
@@ -996,8 +1014,6 @@ Dienstjahre Alter
 60
 
 61
-
-62
 
 20
 
@@ -1025,8 +1041,6 @@ Dienstjahre Alter
 
 7,5
 
-8,0
-
 21
 
 2,5
@@ -1050,8 +1064,6 @@ Dienstjahre Alter
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1081,8 +1093,6 @@ Dienstjahre Alter
 
 8,0
 
-8,0
-
 23
 
 3,5
@@ -1102,8 +1112,6 @@ Dienstjahre Alter
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1137,8 +1145,6 @@ Dienstjahre Alter
 
 8,0
 
-8,0
-
 25
 
 4,5
@@ -1165,8 +1171,6 @@ Dienstjahre Alter
 
 8,0
 
-8,0
-
 26
 
 5,0
@@ -1180,8 +1184,6 @@ Dienstjahre Alter
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1221,8 +1223,6 @@ Dienstjahre Alter
 
 8,0
 
-8,0
-
 28
 
 6,0
@@ -1232,8 +1232,6 @@ Dienstjahre Alter
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1277,15 +1275,11 @@ Dienstjahre Alter
 
 8,0
 
-8,0
-
 30
 
 7,0
 
 7,5
-
-8,0
 
 8,0
 
@@ -1333,11 +1327,7 @@ Dienstjahre Alter
 
 8,0
 
-8,0
-
 32
-
-8,0
 
 8,0
 
@@ -1402,7 +1392,7 @@ c)
 
 3 Als Bruttolohn gelten alle Lohnbezüge mit Ausnahme des 13. Monatslohnes und der Dienstalterszulage gemäss Artikel
 
-42 Absatz 2 PG 13 .
+42 Absatz 2 PG 18 .
 Art.
 
 47
@@ -1413,7 +1403,6 @@ Ausgleich von Krankheits- oder Unfalltagen während der Ferien
 
 Erholungszweck der Ferien dadurch vereitelt wird.
 2 Der Ausgleich ist mit einem Arztzeugnis, das die Arbeitsunfähigkeit vom ersten Tag an bescheinigt, geltend zu machen.
-
 3 Werden die Ferien während teilweiser krankheits- oder unfallbedingter Arbeitsunfähigkeit bezogen, zählen sie voll.
 
 Davon ausgenommen ist der Bezug einzelner Ferientage.
@@ -1490,7 +1479,7 @@ Art.
 
 Umwandlung des Dienstaltersurlaubs in eine Zulage
 
-1 Für die Berechnung der Zulage gemäss Artikel 42 Absatz 2 PG 14 ist in der Regel der Lohn des Auszahlungsmonats
+1 Für die Berechnung der Zulage gemäss Artikel 42 Absatz 2 PG 19 ist in der Regel der Lohn des Auszahlungsmonats
 
 massgebend.
 2 Die Zulage an Mitarbeitende mit schwankendem Arbeitsumfang richtet sich in der Regel nach dem durchschnittlichen
@@ -1513,7 +1502,6 @@ Abschiedsgeschenk
 1 Die Dienststellen können austretenden Mitarbeitenden nach fünf erfüllten Dienstjahren ein Abschiedsgeschenk
 
 überreichen.
-
 2 Der Wert des Geschenkes darf nach 5 Dienstjahren höchstens 100 Franken, nach 10 Dienstjahren höchstens 200
 
 Franken und nach 15 Dienstjahren höchstens 400 Franken betragen.
@@ -1534,7 +1522,7 @@ sind rechtzeitig vor dem Bezug dem POA mitzuteilen.
 Pensionskasse. Bei einem Urlaub von mehr als zehn Arbeitstagen übernimmt die beurlaubte Person die Arbeitgeberund Arbeitnehmerbeiträge.
 3 Unbezahlte Urlaube von mehr als sechs Monaten werden für die Festlegung des Dienstaltersurlaubs gemäss Artikel 42
 
-PG 15 nicht mitgerechnet.
+PG 20 nicht mitgerechnet.
 Art.
 
 56
@@ -1584,7 +1572,7 @@ höchstens drei Tage für dienstlich befohlene Wohnortswechsel;
 
 d)
 
-höchstens zwei Tage in öffentlichen Angelegenheiten unter Vorbehalt von Artikel 57 PG 16 und Artikel 61.
+höchstens zwei Tage in öffentlichen Angelegenheiten unter Vorbehalt von Artikel 57 PG 21 und Artikel 61.
 Anspruch auf bezahlten Urlaub für Behördenbesuche und -vorladungen besteht nur, wenn diese im öffentlichen
 Interesse liegen;
 
@@ -1622,7 +1610,6 @@ Partnerschaft und für Mitarbeitende in faktischer Lebensgemeinschaft.
 4 Die Urlaube gemäss Absatz 2 dürfen in der Regel nur in direktem Zusammenhang mit dem betreffenden Ereignis
 
 bezogen werden. Über begründete Ausnahmen entscheidet die Dienststelle nach Anhören des POA.
-
 5 Hat die Mitarbeiterin oder der Mitarbeiter in Todesfällen die Trauerfeierlichkeiten vorzubereiten oder wird für die Reise
 
 zu den Trauerfeierlichkeiten eine längere Zeit benötigt, beträgt die Urlaubsdauer höchstens drei Tage.
@@ -1645,6 +1632,13 @@ Wiedereingliederung der erkrankten oder verunfallten Person angestrebt.
 3 Das POA kann im Auftrag der zuständigen Instanz Massnahmen zur Erhaltung der Gesundheit und vertrauensärztliche
 
 Untersuchungen anordnen.
+57a 22
+
+Art.
+
+Kostenübernahme Rechtsbeistand
+
+Das Departement entscheidet über die Kostenübernahme für einen Rechtsbeistand gemäss Artikel 47 PG 23 .
 IV.
 
 Pflichten der Mitarbeitenden
@@ -1698,7 +1692,7 @@ Verschiedene Bestimmungen
 
 den Dienstweg dem Departement einzureichen. Finden Nominationen statt, ist eine provisorische Bewilligung nach
 Möglichkeit vorher einzuholen.
-2 Bewilligungspflichtig im Sinne von Artikel 57 Absatz 2 Litera a PG 17 sind insbesondere:
+2 Bewilligungspflichtig im Sinne von Artikel 57 Absatz 2 Litera a PG 24 sind insbesondere:
 
 a)
 
@@ -1731,8 +1725,8 @@ nebenamtliche Lehrtätigkeiten mit mehr als vier Lektionen pro Woche;
 h)
 
 bezahlte Nebenbeschäftigungen mit einem ausserdienstlichen wöchentlichen Zeitaufwand von mehr als zehn
-
 Stunden.
+
 3 Werden mehrere einzeln nicht bewilligungspflichtige öffentliche Nebenämter oder Nebenbeschäftigungen ausgeübt
 
 oder bestehen Zweifel über die Bewilligungspflicht, hat das POA diese zu prüfen.
@@ -1750,7 +1744,7 @@ Personalförderung und -entwicklung,
 2 Die Mitarbeitenden bemühen sich persönlich um berufliche Weiterbildung. Sie können zur Weiterbildung verpflichtet
 
 werden.
-3 Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG 18 , der für die im Interesse des Kantons liegende Aus-
+3 Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG 25 , der für die im Interesse des Kantons liegende Aus-
 
 oder Weiterbildung eingesetzt wird, wird ein zusätzlicher bezahlter Aus- oder Weiterbildungstag gewährt, sofern dies
 betrieblich möglich ist. Diese vom Kanton zusätzlich zur Verfügung gestellten Aus- oder Weiterbildungstage dürfen
@@ -1811,11 +1805,11 @@ Interessengrad
 
 1
 
-Kosten
-
 2
 
 3
+
+Kosten
 
 bis zu
 
@@ -1827,7 +1821,7 @@ Kurskosten und Spesen
 
 50 Prozent
 
---
+–
 
 Lohnkosten
 
@@ -1835,7 +1829,7 @@ Lohnkosten
 
 100 Prozent
 
---
+–
 
 5 Über die Höhe der Kostenbeteiligung entscheidet die Dienststelle im Einvernehmen mit dem POA.
 
@@ -1909,7 +1903,7 @@ Art.
 
 Aufhebung bisherigen Rechts, Inkrafttreten
 
-1 Diese Verordnung tritt gleichzeitig mit dem Personalgesetz in Kraft 19 und ersetzt die Ausführungsbestimmungen zur
+1 Diese Verordnung tritt gleichzeitig mit dem Personalgesetz in Kraft 26 und ersetzt die Ausführungsbestimmungen zur
 
 Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden vom 23. Oktober 2001. Vorbehalten
 bleibt Absatz 2.
@@ -1926,11 +1920,13 @@ BR 170.400
 
 3
 
-BR 170.400
+Fassung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 4
 
-BR 170.400
+Einfügung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 5
 
@@ -1938,11 +1934,13 @@ BR 170.400
 
 6
 
-Artikel 16 Absatz 2 tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2
+Einfügung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 7
 
-BR 170.400
+Fassung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 8
 
@@ -1954,15 +1952,16 @@ BR 170.400
 
 10
 
-Artikel 42 Absatz 1 dritter Satz tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2.
+BR 170.400
 
 11
 
-BR 170.400
+Artikel 16 Absatz 2 tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2
 
 12
 
-BR 170.400
+Fassung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 13
 
@@ -1974,7 +1973,7 @@ BR 170.400
 
 15
 
-BR 170.400
+Artikel 42 Absatz 1 dritter Satz tritt am 1. Januar 2008 in Kraft – siehe Art. 70 Abs. 2.
 
 16
 
@@ -1989,5 +1988,34 @@ BR 170.400
 BR 170.400
 
 19
+
+BR 170.400
+
+20
+
+BR 170.400
+
+21
+
+BR 170.400
+
+22
+
+Einfügung gemäss Art. 1 Ziff. 1 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
+
+23
+
+BR 170.400
+
+24
+
+BR 170.400
+
+25
+
+BR 170.400
+
+26
 
 Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt

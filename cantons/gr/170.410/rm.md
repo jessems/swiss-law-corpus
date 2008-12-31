@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/49881/rm"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/49885/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -172,15 +172,29 @@ vegliadetgna.
 ch'ellas e ch'els cuntanschan la limita da vegliadetgna. Sch'ellas e sch'els n'han betg anc cuntanschì la limita da
 vegliadetgna fin quest termin, po la relaziun da lavur vegnir prolungada – sin dumonda – fin ils 31 da schaner da l'onn
 suandant.
-3 La regenza approvescha il pensiunament e po permetter excepziuns da questas regulaziuns en cas motivads.
+3
 
+3 L'instanza d'engaschament approvescha il pensiunament e po permetter excepziuns da questas regulaziuns en cas
+
+motivads.
+4
+
+4 L'instanza d'engaschament po ordinar il pensiunament anticipà tenor l'artitgel 15 alinea 2 LP 5 .
+
+5
+
+6 Davart il pensiunament anticipà per motivs da sanadad tenor l'artitgel 16 LP decida l'instanza d'engaschament
+
+suenter avair prendì enconuschientscha da la decisiun da l'uffizi chantunal da la AI.
 Art.
+1
 
 8
 
 Aboliziun d'ina plazza
 
-1 Davart l'aboliziun da plazzas decida la regenza.
+7 Davart l'aboliziun da plazzas decida il departament.
+
 2 Ils custs per la rescolaziun da las collavuraturas e dals collavuraturs pertutgads dastgan per regla importar en il cas
 
 singul maximalmain sis salaris mensils.
@@ -190,7 +204,7 @@ Art.
 
 Autezza da l'indemnisaziun
 
-1 Tar in pensiunament en l'interess dal chantun tenor l'artitgel 15 alinea 2 LP 3 u tar ina schliaziun da la relaziun da lavur
+1 Tar in pensiunament en l'interess dal chantun tenor l'artitgel 15 alinea 2 LP 8 u tar ina schliaziun da la relaziun da lavur
 
 tenor l'artitgel 17 LP vegn per regla fixada l'indemnisaziun en moda cumulativa sco suonda:
 a)
@@ -205,10 +219,10 @@ il 41avel fin il 50avel onn da vegliadetgna 1 salari mensil;
 il 51avel ed il 52avel onn da vegliadetgna 2 salaris mensils;
 il 53avel ed il 54avel onn da vegliadetgna 3 salaris mensils;
 il 55avel ed il 56avel onn da vegliadetgna 4 salaris mensils;
+
 il 57avel onn da vegliadetgna 5 salaris mensils;
 il 58avel onn da vegliadetgna 6 salaris mensils;
 il 59avel onn da vegliadetgna 7 salaris mensils;
-
 il 60avel onn da vegliadetgna 8 salaris mensils;
 il 61avel onn da vegliadetgna 6 salaris mensils;
 il 62avel onn da vegliadetgna 4 salaris mensils;
@@ -276,7 +290,7 @@ Art.
 
 Valitaziun da la plazza da lavur
 
-Per valitar la plazza da lavur tenor l'artitgel 21 alinea 2 LP 4 tutgan:
+Per valitar la plazza da lavur tenor l'artitgel 21 alinea 2 LP 9 tutgan:
 a)
 
 tar las pretensiuns fundamentalas las enconuschientschas da scolaziun e las enconuschientschas supplementaras
@@ -312,10 +326,9 @@ Classificaziuns pli autas e pli bassas, import actual dal salari
 1 Dumondas per examinar, sche plazzas duain vegnir classifitgadas en autras classas da salari, ston per regla vegnir
 
 inoltradas fin la fin d'avrigl sin la via uffiziala al UPO, e quai cun inditgar ils motivs e la nova classificaziun da las plazzas.
+2 Davart classificaziuns pli autas e pli bassas decida l'instanza d'engaschament tenor l'artitgel 63 LP 10 suenter avair
 
-2 Davart classificaziuns pli autas e pli bassas decida l'instanza d'engaschament tenor l'artitgel 63 LP 5 suenter avair tadlà
-
-il UPO.
+tadlà il UPO.
 3 La nova classificaziun vala per regla a partir dal cumenzament da l'onn chalendar suandant.
 4 Sch'ina plazza vegn classifitgada per duas classas da salari u dapli pli bass, e quai senza influenza da la collavuratura
 
@@ -364,7 +377,7 @@ en l'assistenza ed en l'organisaziun. Ulteriurs criteris èn la cumparegliaziun 
 cundiziuns sin il martgà da lavur.
 2
 
-6 La durada d'activitads precedentas suenter la scolaziun ch'è necessaria per la plazza vegn per regla messa a quint:
+11 La durada d'activitads precedentas suenter la scolaziun ch'è necessaria per la plazza vegn per regla messa a quint:
 
 a)
 
@@ -397,22 +410,24 @@ Art.
 1 Sche la relaziun da lavur na dura betg l'entir onn, vegn pajà il 13avel salari mensil proporziunalmain. En cas da mort
 
 vegn quintà il 13avel salari mensil fin e cun il mais da la mort.
-2 Ils posts da servetsch ston pretender dal UPO reducziuns, annullaziuns u sistidas dal 13avel salari mensil tenor
+2
 
-l'artitgel 25 alinea 3 LP 7 fin la fin d'avust sin la via uffiziala.
+12 Ils posts da servetsch pon reducir, stritgar u sistir il 13avel salari mensil suenter avair tadlà il UPO. Las incaricas per
+
+preparar las decisiuns ston vegnir inoltradas al UPO fin la fin da settember.
 3 A las emprendistas ed als emprendists sco er a las praticantas ed als praticants vegn pajà il 13avel salari mensil sut las
 
 medemas cundiziuns sco a las ulteriuras collavuraturas ed als ulteriurs collavuraturs.
+
 Art.
 
 19
 
 Supplement da funcziun
 
-1 Il supplement da funcziun tenor l'artitgel 26 alinea 1 LP 8 vegn per regla pajà sulettamain per il temp da l'extensiun da
+1 Il supplement da funcziun tenor l'artitgel 26 alinea 1 LP 13 vegn per regla pajà sulettamain per il temp da l'extensiun da
 
 las incumbensas che surpassa trais mais.
-
 2 Sche las incumbensas vegnan extendidas permanentamain uschè fitg ch'ellas correspundan ad ina funcziun d'ina valur
 
 pli gronda, sto vegnir examinada ina classificaziun en ina classa da salari pli auta.
@@ -422,7 +437,7 @@ Art.
 
 Prestaziuns en cas da mort
 
-Las prestaziuns en cas da mort tenor l'artitgel 27 alinea 2 LP 9 vegnan pajadas:
+Las prestaziuns en cas da mort tenor l'artitgel 27 alinea 2 LP 14 vegnan pajadas:
 a)
 
 a la conjugala u al conjugal;
@@ -509,6 +524,7 @@ Fond d'assistenza per il persunal
 
 il departament da finanzas e vischnancas sur 5 000 francs.
 2 Il departament da finanzas e vischnancas fixescha las cundiziuns da tschains.
+
 3 Emprests da daners senza tschains vegnan concedids mo en cas da direzza cumprovads.
 4 Excepziunalmain pon vegnir concedidas contribuziuns à fonds perdu. Fin 2 000 francs decida il UPO, sur 2 000 francs
 
@@ -616,6 +632,7 @@ servetsch.
 per la regulaziun dals donns en cas d'accidents da vehichels a motor, e quai sur il fond per ristgas betg assicuradas dals
 manaschis d'administraziun e da scola dal chantun. Dumondas ston vegnir fatgas sin la via uffiziala al departament da
 finanzas e vischnancas.
+
 Art.
 
 30
@@ -625,7 +642,6 @@ Art.
 1 L'indemnisaziun per kilometer per viadis da servetsch cun l'auto importa 70 raps, per viadis da servetsch cun la moto u
 
 cun il velo a motor 30 raps.
-
 2 Sin dumonda dal post da servetsch e suenter avair tadlà il UPO po il departament permetter en cas excepziunals
 
 tariffas pli autas, sch'ils viadis da servetsch isan extraordinariamain fitg il vehichel tras circumstanzas spezialas.
@@ -711,11 +727,11 @@ Indemnisaziun da localitads da lavur privatas
 1 Sche localitads privatas vegnan messas a disposiziun per ademplir incumbensas uffizialas, vegn indemnisada la part
 
 dal tschains da locaziun che tutga a la localitad inclusiv ils custs accessorics.
+
 2 L'indemnisaziun da localitads da lavur che appartegnan a la collavuratura u al collavuratur sa drizza tenor las relaziuns
 
 localas dal martgà.
 3 Il UPO fixescha l'indemnisaziun sin dumonda dal post da servetsch.
-
 4 Questas disposiziuns na valan betg per persunas d'instrucziun da scolas chantunalas.
 
 4.
@@ -807,11 +823,11 @@ lavur è finida, maximalmain dentant durant 24 mais.
 2 Sch'ina relaziun da lavur vegn schliada pervia d'in cumportament culpaivel d'ina collavuratura u d'in collavuratur, vegn
 
 reducì il dretg sin il pajament tenor l'alinea 1 a 12 mais.
+
 3 Il dretg da las collavuraturas e dals collavuraturs sin il pajament dal salari sa drizza tenor las absenzas durant ils 365
 
 dis precedents e sto vegnir giuditgà mintga mais. Tar collavuraturas e tar collavuraturs cun in grad d'occupaziun
 variabel è decisiv il salari ch'è vegnì retratg ils dudesch mais avant l'impediment da lavurar.
-
 4 Las prestaziuns da l'assicuranza da diaria per persunas malsaunas vegnan pajadas al chantun, uscheditg ch'el paja il
 
 salari.
@@ -846,7 +862,7 @@ Premias, prestaziuns d'assicuranza ed incapacitad da lavurar per atgna culpa
 
 l'assicuranza cunter accidents ordaifer la professiun van a quint da las collavuraturas e dals collavuraturs. Per las
 persunas ch'èn assicuradas tar la SUVA surpiglia il chantun la part da las premias che surpassa la premia da las
-persunas ch'èn assicuradas en moda privata tenor la lescha federala davart l'assicuranza d'accidents 10 .
+persunas ch'èn assicuradas en moda privata tenor la lescha federala davart l'assicuranza d'accidents 15 .
 2 Sch'i resulta in avantatg finanzial tras il pajament dal salari durant la malsogna u durant l'accident e tras eventualas
 
 prestaziuns d'assicuranza, sto il salari vegnir reducì correspundentamain.
@@ -861,7 +877,7 @@ Congedis durant la gravidanza e suenter la naschientscha
 
 1 La collavuratura sto annunziar a temp la retratga dal congedi da gravidanza e da maternitad pajà tenor l'artitgel 38
 
-LP 11 al post da servetsch per mauns dal UPO, e quai cun ina conferma da la media u dal medi davart il termin da
+LP 16 al post da servetsch per mauns dal UPO, e quai cun ina conferma da la media u dal medi davart il termin da
 naschientscha probabel.
 2 Sche la naschientscha na n'ha betg lieu il termin prognostitgà, na po il congedi da gravidanza che na vegn betg
 
@@ -887,7 +903,8 @@ Cassa da pensiun, repartiziun da las contribuziuns
 Las contribuziuns a la cassa da pensiun vegnan repartidas sco suonda tranter las collavuraturas ed ils collavuraturs e
 tranter il chantun:
 vegliadetgna tenor la
-LPP (um/dunna)
+LPP
+(um/dunna)
 
 contribuziun totala
 pertschient
@@ -966,7 +983,7 @@ Art.
 
 Indemnisaziun da partenza
 
-1 L'indemnisaziun da partenza tenor l'artitgel 40 LP 12 vegn pajada, sch'ina collavuratura u sch'in collavuratur:
+1 L'indemnisaziun da partenza tenor l'artitgel 40 LP 17 vegn pajada, sch'ina collavuratura u sch'in collavuratur:
 
 a)
 
@@ -982,7 +999,8 @@ n'ha betg in'assicuranza da pensiun u ha in'assicuranza da pensiun insuffizienta
 
 2 L'indemnisaziun da partenza vegn fixada sco suonda:
 
-onns da lavur
+onns da
+lavur
 
 vegliadetgna
 50
@@ -1415,7 +1433,7 @@ c)
 
 3 Sco salari brut valan tut las retratgas da salari cun excepziun dal 13avel salari mensil e dal supplement per onns da
 
-lavur tenor l'artitgel 42 alinea 2 LP 13 .
+lavur tenor l'artitgel 42 alinea 2 LP 18 .
 Art.
 
 47
@@ -1507,7 +1525,7 @@ Art.
 
 Transfurmaziun dal congedi per onns da lavur en in supplement
 
-1 Per calcular il supplement tenor l'artitgel 42 alinea 2 LP 14 è per regla decisiv il salari dal mais da pajament.
+1 Per calcular il supplement tenor l'artitgel 42 alinea 2 LP 19 è per regla decisiv il salari dal mais da pajament.
 2 Il supplement a collavuraturas ed a collavuraturs cun in grad d'occupaziun variabel sa drizza per regla tenor la media
 
 dal salari ch'è vegnì retratg per mais durant ils dus onns avant il mais da pajament.
@@ -1550,7 +1568,7 @@ contribuziuns a la cassa da pensiun. Tar in congedi da passa diesch dis da lavur
 congedi las contribuziuns da las patrunas e dals patruns sco er las contribuziuns da las lavurantas e dals lavurants.
 3 Congedis betg pajads da passa sis mais na vegnan betg quintads per fixar il congedi per onns da lavur tenor l'artitgel
 
-42 LP 15 .
+42 LP 20 .
 Art.
 
 56
@@ -1600,7 +1618,7 @@ maximalmain trais dis per midadas da domicil ch'èn vegnidas ordinadas uffizialm
 
 d)
 
-maximalmain dus dis en chaussas publicas cun resalva da l'artitgel 57 LP 16 e da l'artitgel 61. Il dretg dal congedi
+maximalmain dus dis en chaussas publicas cun resalva da l'artitgel 57 LP 21 e da l'artitgel 61. Il dretg dal congedi
 pajà per visitas e per citaziuns davant autoritads exista mo, sche questas visitas e sche questas citaziuns èn en
 l'interess public;
 
@@ -1662,6 +1680,13 @@ malsaunas u da las persunas che han gì in accident sco er da reintegrar questas
 3 Per incumbensa da l'instanza cumpetenta po il UPO ordinar mesiras per mantegnair la sanadad sco er controllas tras
 
 ina media u tras in medi da confidenza.
+Art.
+
+57a 22
+
+Surpigliada dals custs per in'assistenza giuridica
+
+Il departament decida davart la surpigliada dals custs per in'assistenza giuridica tenor l'artitgel 47 LP 23 .
 IV.
 Art.
 
@@ -1713,7 +1738,7 @@ Uffizis accessorics publics ed occupaziuns accessoricas publicas
 
 departament sin la via uffiziala, e quai avant l'entrada en uffizi. Sch'igl han lieu nominaziuns, sto – sche pussaivel –
 vegnir dumandada l'emprim ina permissiun provisorica.
-2 A l'obligaziun da dumandar ina permissiun en il senn da l'artitgel 57 alinea 2 litera a LP 17 èn suttamess cunzunt:
+2 A l'obligaziun da dumandar ina permissiun en il senn da l'artitgel 57 alinea 2 litera a LP 24 èn suttamess cunzunt:
 
 a)
 
@@ -1766,7 +1791,7 @@ er da las emprendistas e dals emprendists.
 2 Las collavuraturas ed ils collavuraturs sa stentan persunalmain per la furmaziun supplementara professiunala. Ellas ed
 
 els pon vegnir obligads a la furmaziun supplementara.
-3 Per mintga di da congedi pajà tenor l'artitgel 42 alinea 1 LP 18 , che vegn impundì per la scolaziun e per la furmaziun
+3 Per mintga di da congedi pajà tenor l'artitgel 42 alinea 1 LP 25 , che vegn impundì per la scolaziun e per la furmaziun
 
 supplementara en l'interess dal chantun, vegn concedì in ulteriur di da scolaziun e da furmaziun supplementara, sche
 quai è pussaivel per motivs dal manaschi. Quests ulteriurs dis da scolaziun e da furmaziun supplementara che vegnan
@@ -1789,6 +1814,7 @@ collavuraturas e da lur collavuraturs.
 sch'ils custs dal chantun tenor l'artitgel 65 alinea 1 importan passa 8 000 francs, decida il post da servetsch suenter avair
 tadlà il UPO. En quests cas sto la regulaziun davart la scolaziun e davart la furmaziun supplementara vegnir fixada en
 scrit cun la collavuratura u cun il collavuratur.
+
 Art.
 
 64
@@ -1915,23 +1941,24 @@ Propostas davart il manaschi
 Propostas da las collavuraturas e dals collavuraturs per meglierar la rentabilitad, l'organisaziun, la segirezza u la
 collavuraziun pon vegnir remuneradas.
 VI.
-Art.
 
 Disposiziuns finalas
+
+Art.
+
 69
 
 Disposiziuns transitoricas
 
 Per fixar la salarisaziun individuala per l'onn 2007 valan las disposiziuns da las disposiziuns executivas tar l'ordinaziun
 dal persunal ch'èn vegnidas abolidas tras questa ordinaziun, cunzunt ils artitgels 12 e 17.
-
 Art.
 
 70
 
 Aboliziun dal dretg vertent, entrada en vigur
 
-1 Questa ordinaziun entra en vigur 19 il medem mument sco la lescha dal persunal e remplazza las disposiziuns
+1 Questa ordinaziun entra en vigur 26 il medem mument sco la lescha dal persunal e remplazza las disposiziuns
 
 executivas tar l'ordinaziun davart la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun dals
 23 d'october 2001. Resalvà resta l'alinea 2.
@@ -1948,11 +1975,13 @@ BR 170.400
 
 3
 
-DG 170.400
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als
+posts da servetsch, DG 170.340; entrà en vigur il 1. da schaner 2009
 
 4
 
-DG 170.400
+integrà tenor l'art. 1 cifra 1 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als
+posts da servetsch, DG 170.340; entrà en vigur il 1. da schaner 2009
 
 5
 
@@ -1960,11 +1989,13 @@ DG 170.400
 
 6
 
-l'art. 16 al. 2 entra en vigur il 1. da schaner 2008 – vesair l'art. 70 al. 2
+integrà tenor l'art. 1 cifra 1 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als
+posts da servetsch, DG 170.340; entrà en vigur il 1. da schaner 2009
 
 7
 
-DG 170.400
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als
+posts da servetsch, DG 170.340; entrà en vigur il 1. da schaner 2009
 
 8
 
@@ -1976,15 +2007,16 @@ DG 170.400
 
 10
 
-la terza frasa da l'art. 42 al. 1 entra en vigur il 1. da schaner 2008 – vesair l'art. 70 al. 2
+DG 170.400
 
 11
 
-DG 170.400
+l'art. 16 al. 2 entra en vigur il 1. da schaner 2008 – vesair l'art. 70 al. 2
 
 12
 
-DG 170.400
+versiun tenor l'art. 1 cifra 1 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als
+posts da servetsch, DG 170.340; entrà en vigur il 1. da schaner 2009
 
 13
 
@@ -1996,7 +2028,7 @@ DG 170.400
 
 15
 
-BR 170.400
+la terza frasa da l'art. 42 al. 1 entra en vigur il 1. da schaner 2008 – vesair l'art. 70 al. 2
 
 16
 
@@ -2011,5 +2043,34 @@ DG 170.400
 DG 170.400
 
 19
+
+DG 170.400
+
+20
+
+BR 170.400
+
+21
+
+DG 170.400
+
+22
+
+integrà tenor l'art. 1 cifra 1 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als
+posts da servetsch, DG 170.340; entrà en vigur il 1. da schaner 2009
+
+23
+
+DG 170.400
+
+24
+
+DG 170.400
+
+25
+
+DG 170.400
+
+26
 
 messa en vigur cun CR dals 12 da december 2006 per il 1. da schaner 2007
