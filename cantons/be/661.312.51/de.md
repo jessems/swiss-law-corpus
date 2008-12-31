@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.51"
 title: "Verordnung über die Unterhalts-, Betriebs- und Verwaltungskosten von Grundstücken"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109635/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20570"
 format: "pdf"
 ---
@@ -83,15 +83,11 @@ Notariatsgebühren, Kosten für die Errichtung von Grundpfandschulden, Vermittlu
 sowie weitere Kosten, die mit dem Erwerb oder der Veräusserung von Grundstücken verbunden
 sind.
 
-3 In den ersten fünf Jahren nach dem Erwerb einer im Unterhalt vernachlässigten Liegenschaft sind die
-
-Kosten gemäss Artikel 1 Buchstabe a bis f nur zur Hälfte abziehbar. Beim unentgeltlichem Erwerb gemäss
-Artikel 131 StG [BSG 661.11] und beim Erwerb vom Ehegatten gemäss Artikel 134 Buchstabe b StG ist
-der volle Abzug zulässig, sofern dieser auch der Rechtsvorgängerin bzw. dem Rechtsvorgänger
-zugestanden hätte. [Eingefügt am 18. 10. 2000]
+3 ... [Aufgehoben am 28. 1. 2009]
 
 Art. 2
 Betrieb
+
 1 Zu den Kosten des Betriebs gehören, soweit nicht bei Fremdnutzung den Mietern dafür gesondert
 
 Rechnung gestellt wird: [Fassung vom 19. 10. 1994]
@@ -177,11 +173,11 @@ Allgemein
 1 Abziehbar sind die Unterhalts-, Betriebs- und Verwaltungskosten, für die in der Bemessungsperiode
 
 Rechnung gestellt worden ist und die von Grundeigentümer, Nutzniesser oder Wohnrechtsberechtigten
-
 auch tatsächlich getragen werden.
 2 Die Unterhalts-, Betriebs- und Verwaltungskosten der von der steuerpflichtigen Person selber
 
 landwirtschaftlich genutzten Grundstücke werden grundsätzlich in den Netto-Rohertragsansätzen
+
 berücksichtigt, wenn das landwirtschaftliche Einkommen nicht durch Buchhaltung ausgewiesen ist; ein
 zusätzlicher Abzug ist nur möglich, wenn die Kosten die in den Ansätzen enthaltene Pauschale in der
 Bemessungsperiode übersteigen.
@@ -213,11 +209,8 @@ Veranlagungsperiode über zehn Jahre alt war.
 für die Unterhalts-, Betriebs- und Verwaltungskosten kein Pauschalabzug mehr zu. [Entspricht dem
 bisherigen Absatz 3]
 
-Art. 5a [Eingefügt am 19. 10. 1994]
-Energiemassnahmen
-Die Abzugsquote für Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer
-Energien (Art. 1 Abs. 1 Buchst. f) beträgt in den ersten fünf Jahren nach Anschaffung der Liegenschaft 50
-Prozent, nachher 100 Prozent.
+Art. 5a
+... [Aufgehoben am 28. 1. 2009]
 Art. 6 [Fassung vom 17. 10. 2007]
 Brutto-Gebäudeertrag
 Als Brutto-Gebäudeertrag gilt der Mietwert oder der Mietzins unter Ausschluss der Heizungs-,
@@ -237,16 +230,18 @@ Art. 9
 Aufhebung eines Erlasses
 Die Verordnung vom 28. September 1956 betreffend den Abzug der Kosten des Unterhalts, der
 Sachversicherung und der Verwaltung von Grundstücken sowie der Liegenschaftssteuer bei der
-
 Veranlagung der direkten Staats- und Gemeindesteuern wird aufgehoben.
 Art. 10
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1981 in Kraft.
 Bern, 12. November 1980
+
 Im Namen des Regierungsrates
 Der Präsident: Favre
 Die Vizestaatsschreiberin: Etter
 Anhang
+12.11.1980 V
+GS 1980/270, in Kraft am 1. 1. 1981
 Änderungen
 24.11.1982 V
 GS 1982/334, in Kraft am 1. 1. 1983
@@ -270,3 +265,5 @@ BAG 94–110, in Kraft am 1. 1. 1995
 BAG 00–95, in Kraft am 1. 1. 2001
 17.10.2007 V
 BAG 07–110, in Kraft am 1. 1. 2008
+28.1.2009 V
+BAG 09–20, in Kraft am 1. 1. 2009
