@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/43564/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/43571/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -574,8 +574,8 @@ Trasferimenti di crediti per costruzione di strade
 Ai sensi dell'articolo 23 capoverso 2 lettera i della legge della legge sulla gestione e sulla vigilanza finanziaria 45 i
 trasferimenti all'interno dei crediti d'investimento per lo sviluppo di strade nazionali, cantonali e strade di collegamento
 (gruppo di conto 501) possono venire autorizzati, senza comprova di una particolare necessità o urgenza, dall'Ufficio
-tecnico per un importo fino a 100 000 franchi per caso, dal Dipartimento per un importo fino a 400 000 franchi per caso e
-dal Governo per un importo superiore a 400 000 franchi.
+tecnico per un importo fino a 100 000 franchi per caso, dal Dipartimento per un importo fino a 600 000 franchi per caso e
+dal Governo per un importo superiore a 600 000 franchi.
 Art.
 
 31
@@ -675,9 +675,12 @@ adeguato accantonamento a carico del credito d'impegno. Eventuali differenze fra
 l'accantonamento devono essere compensate tramite il conto amministrativo. Gli accantonamenti scadono al più tardi
 cinque anni dopo la loro costituzione.
 3 Per il corretto allestimento del conteggio è responsabile il servizio che ha sviluppato il progetto.
-4 Il Governo approva i conteggi. Fanno eccezione i conteggi che sono stati approvati dalla Confederazione. Questi
 
-devono essere approvati dal Dipartimento.
+50 Il Dipartimento competente approva i conteggi d'intesa con il Dipartimento delle finanze e dei comuni. Fanno
+eccezione i conteggi che sono stati approvati dalla Confederazione. Questi devono essere approvati dal Dipartimento
+delle finanze e dei comuni.
+4
+
 Art.
 
 37
@@ -687,19 +690,20 @@ Consuntivo
 1 Il rapporto sul consuntivo si compone del conto amministrativo, del conto delle giacenze, del conto di finanziamento e
 
 del conto del flusso di fondi.
-50 Esso deve essere completato da un allegato che fornisca informazioni più dettagliate sulla situazione patrimoniale,
-finanziaria e di reddito del Cantone. Dal punto di vista contenutistico esso si basa sulle norme generalmente riconosciute
-sulla stesura del rendiconto delle gestioni finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
 2
 
+51 Esso deve essere completato da un allegato che fornisca informazioni più dettagliate sulla situazione patrimoniale,
+
+finanziaria e di reddito del Cantone. Dal punto di vista contenutistico esso si basa sulle norme generalmente riconosciute
+sulla stesura del rendiconto delle gestioni finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
 a)
 
-51 un rapporto esplicativo con le proposte di decisione del Governo rispettivamente del Tribunale cantonale e del
+52 un rapporto esplicativo con le proposte di decisione del Governo rispettivamente del Tribunale cantonale e del
 
 Tribunale amministrativo a destinazione del Gran Consiglio;
 b)
 
-52 il confronto con il preventivo e il conto dell'anno precedente, nonché la motivazione per divergenze sostanziali
+53 il confronto con il preventivo e il conto dell'anno precedente, nonché la motivazione per divergenze sostanziali
 
 rispetto al preventivo;
 c)
@@ -724,7 +728,7 @@ lo stato dell'utilizzo dei crediti d'impegno;
 
 h)
 
-53 una panoramica degli impegni contributivi in sospeso conformemente all'articolo 43;
+54 una panoramica degli impegni contributivi in sospeso conformemente all'articolo 43;
 
 i)
 
@@ -753,7 +757,7 @@ Principi per il calcolo delle tasse
 
 a)
 
-54 ai costi complessivi;
+55 ai costi complessivi;
 
 b)
 
@@ -765,12 +769,11 @@ all'importanza dell'affare per le persone soggette alla tassa e al loro interess
 regolarmente adeguati allo sviluppo dei costi.
 Art.
 
-39 55
+39 56
 
 Esenzione dalle tasse
 
 Per operazioni di scarso dispendio non vengono riscosse tasse.
-
 V.
 
 Sussidi
@@ -794,15 +797,15 @@ Verifica dell'adempimento dei compiti
 
 Per la concessione dei sussidi l'autorità competente controlla che i beneficiari ottemperino allo scopo del sussidio, agli
 obiettivi, nonché agli oneri e alle condizioni imposte.
-42 56
+42 57
 
 Art.
 
 Verifica periodica
 
 I Dipartimenti verificano periodicamente i sussidi cantonali sulla base di un ordine delle priorità stabilito dal Governo
-secondo i principi della legge sulla gestione e sulla vigilanza finanziaria 57 .
-43 58
+secondo i principi della legge sulla gestione e sulla vigilanza finanziaria 58 .
+43 59
 
 Art.
 
@@ -827,12 +830,14 @@ Art.
 
 Competenze per la garanzia
 
-59 In linea di principio la competenza per la concessione di sussidi si conforma alla legislazione speciale.
+60 In linea di principio la competenza per la concessione di sussidi si conforma alla legislazione speciale.
 
-2 In assenza di disposizioni legislative sulle competenze di garanzia o se sulla base della legislazione speciale per la
+61 In assenza di disposizioni legislative sulle competenze per la concessione di sussidi o se sulla base della
+legislazione speciale per la concessione dei sussidi è competente il Cantone, le competenze si conformano all'articolo
+51 (Delega di competenze di spesa). Se sulla base della legislazione speciale è il Governo ad essere espressamente
+competente per la concessione di sussidi, questa competenza viene conferita ai dipartimenti e ai servizi come segue:
+2
 
-concessione dei sussidi è competente il Cantone rispettivamente il Governo, questa competenza viene conferita ai
-Dipartimenti e ai servizi come segue:
 a)
 
 per sussidi una tantum fino a 5 000 franchi per caso i servizi e fino a 50 000 franchi per caso i Dipartimenti;
@@ -842,15 +847,15 @@ b)
 per sussidi annuali fino a 20 000 franchi per caso i Dipartimenti.
 
 Art.
+1
 
 46
 
 Competenze per il versamento
 
-60 Per il versamento di sussidi garantiti, di sussidi da riversare e di sussidi certi quanto a scopo, ammontare, anno in
-cui vengono versati e beneficiario sono competenti i servizi.
-1
+62 Per il versamento di sussidi garantiti, di sussidi da riversare e di sussidi certi quanto a scopo, ammontare, anno in
 
+cui vengono versati e beneficiario sono competenti i servizi.
 2 Negli altri casi le competenze per il versamento di sussidi si conformano all'articolo 51 (delega di competenze di
 
 spesa).
@@ -861,9 +866,9 @@ Art.
 Competenze
 47
 
-Dipartimento delle finanze e dei comuni 61
+Dipartimento delle finanze e dei comuni 63
 
-62 Il Dipartimento delle finanze e dei comuni deve in particolare:
+64 Il Dipartimento delle finanze e dei comuni deve in particolare:
 
 a)
 
@@ -882,12 +887,19 @@ prendere posizione in merito a questioni di diritto finanziario.
 sinistro dell'Amministrazione cantonale e degli istituti cantonali dipendenti. Fanno eccezione i casi di sinistro che devono
 essere evasi dall'Assicurazione fabbricati, nonché quelli di cui è responsabile il Cantone quale proprietario delle strade.
 Questi vengono evasi dal Dipartimento costruzioni, trasporti e foreste.
-3 63 Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le
+
+3
+
+65 Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le
 
 tasse d'ingiunzione e di incasso, nonché gli importi determinanti per i rimborsi. Gli interessi di mora ammontano al
 massimo al 6 percento, le tasse per richiami al massimo a 30 franchi, per domande d'esecuzione al massimo a 50
 franchi e per domande di rigetto dell'opposizione al massimo a 200 franchi.
-Art. 48 64
+4
+
+66 Esso è competente per il conferimento di procure ad avvocati per rappresentare il Cantone in cause di credito.
+
+Art. 48 67
 
 Procedura di corapporto
 
@@ -900,7 +912,7 @@ Fanno eccezione affari nell'ambito dell'esecuzione ordinaria del preventivo.
 settimane, in combinazione con messaggi quattro settimane.
 Art.
 
-48a 65
+48a 68
 
 Tribunali cantonali
 
@@ -911,22 +923,23 @@ Tribunale cantonale e per il Tribunale amministrativo.
 
 Art.
 
-49 66
+49 69
 
 Dipartimenti, Cancelleria dello Stato
 
 1 I Dipartimenti possono emanare decisioni e istruzioni per il loro settore finanziario. Queste devono essere comunicate
 
 al Dipartimento delle finanze e dei comuni, all'Amministrazione delle finanze e al Controllo delle finanze.
-2 67 Per quanto riguarda i crediti, la Cancelleria di Stato e il Controllo delle finanze sono equiparati ai Dipartimenti.
+2
 
-68 La Commissione di vigilanza sugli avvocati e la Commissione notarile rientrano, per quanto riguarda i crediti, nella
-sfera di competenze del Dipartimento di giustizia, polizia e sanità.
+70 Per quanto riguarda i crediti, la Cancelleria di Stato e il Controllo delle finanze sono equiparati ai Dipartimenti.
+
 3
 
-4
+71 La Commissione di vigilanza sugli avvocati e la Commissione notarile rientrano, per quanto riguarda i crediti, nella
 
-...
+sfera di competenze del Dipartimento di giustizia, polizia e sanità.
+4 ...
 
 Art.
 
@@ -963,7 +976,7 @@ fanno valere i diritti finanziari nei confronti di terzi;
 
 g)
 
-... 69
+... 72
 
 VII.
 
@@ -980,13 +993,14 @@ Delega di competenze di spesa
 misura in cui non venga delegata.
 2
 
-70 I Dipartimenti decidono spese una tantum (impegni o pagamenti) fino a 200 000 franchi per unità. Essi possono
+73 I Dipartimenti decidono spese uniche (impegni o pagamenti) fino a 300 000 franchi per unità. Essi possono contrarre
 
-contrarre impegni ricorrenti fino a 50 000 franchi per unità e anno. I Dipartimenti possono decidere spese per tutela da
-danni senza limiti di importo.
+impegni ricorrenti fino a 100 000 franchi per unità e anno. I Dipartimenti possono decidere spese per tutela da danni
+senza limiti di importo.
 3 I servizi possono decidere spese una tantum fino a 50 000 franchi per unità e spese ricorrenti fino a 25 000 franchi per
 
 unità e anno.
+
 4 Per la costruzione e la manutenzione delle strade questi importi si raddoppiano.
 5 Se la spesa originariamente approvata viene superata di al massimo il 10 percento, la competenza per l'autorizzazione
 
@@ -1010,19 +1024,22 @@ l'acquisto di beni e merci, nonché il ricorso a prestazioni di terzi;
 
 c)
 
-71 la stipulazione di contratti di locazione, d'affitto, di leasing e di assicurazione;
+74 la stipulazione di contratti di locazione, d'affitto, di leasing e di contratti di assicurazione con effetti sui costi per il
 
+Cantone;
 d)
 
 la conduzione di processi e la conclusione di transazioni;
 
 e)
 
-la concessione e la revoca di prestiti dei beni amministrativi.
+la concessione e la revoca di prestiti dei beni amministrativi;
 
-2 L'acquisto e l'alienazione di partecipazioni nei beni amministrativi e l'assunzione di impegni eventuali rientrano nella
+f)
 
-competenza generale del Governo.
+75 l'acquisto di partecipazioni nei beni amministrativi e l'assunzione di impegni individuali.
+
+2 … 76
 3 In tutti gli altri casi i servizi dispongono illimitatamente dei crediti di preventivo approvati.
 
 Art.
@@ -1043,9 +1060,9 @@ Art.
 
 Rinunce ad entrate
 
-72 La rinuncia ad entrate viene considerata in linea di principio come uscita ai sensi dell'articolo 9 capoverso 1 della
+77 La rinuncia ad entrate viene considerata in linea di principio come uscita ai sensi dell'articolo 9 capoverso 1 della
 
-legge sulla gestione e sulla vigilanza finanziaria 73 .
+legge sulla gestione e sulla vigilanza finanziaria 78 .
 2 Si può rinunciare totalmente o parzialmente alla riscossione di crediti se:
 
 a)
@@ -1069,7 +1086,7 @@ Art.
 
 Ammortamento di crediti
 
-74 Se, sulla base della documentazione disponibile, la riscossione di un debito sembra impossibile già in precedenza,
+79 Se, sulla base della documentazione disponibile, la riscossione di un debito sembra impossibile già in precedenza,
 
 l'importo scoperto può venire ammortizzato dal punto di vista amministrativo.
 2 Per quanto possibile si deve ottenere un attestato di carenza di beni.
@@ -1082,7 +1099,7 @@ fino a 5 000 il servizio incaricato dell'incasso;
 
 b)
 
-75 negli altri casi il Dipartimento delle finanze e dei comuni.
+80 negli altri casi il Dipartimento delle finanze e dei comuni.
 
 Art.
 1
@@ -1091,10 +1108,11 @@ Art.
 
 Persone aventi diritto di autorizzare spese
 
-76 I Dipartimenti possono in primo luogo accordare il diritto di autorizzare spese ai capiservizio e ai loro vice per la loro
+81 I Dipartimenti possono in primo luogo accordare il diritto di autorizzare spese ai capiservizio e ai loro vice per la loro
 
 sezione specifica. Nei servizi più grandi questa competenza può essere concessa, previa approvazione del Dipartimento
 delle finanze e dei comuni, anche ad altri collaboratori.
+
 2 Nel caso in cui la competenza di spesa sia stata delegata da un'istanza superiore in una forma particolare (decreto
 
 governativo, decisione dipartimentale), le persone del servizio competente aventi diritto di autorizzare spese possono
@@ -1125,12 +1143,11 @@ autorità competenti aventi diritto di autorizzare spese.
 2 Ogni documento giustificativo di una spesa, oltre ad attestare la sua correttezza materiale ed aritmetica, deve essere
 
 provvisto della firma di una persona avente diritto di autorizzare spese.
-3
-
-77 I documenti giustificativi di entrate necessitano della firma di una persona avente diritto di autorizzare spese. In casi
-
+82 I documenti giustificativi di entrate necessitano della firma di una persona avente diritto di autorizzare spese. In casi
 particolari il caposervizio può delegare per iscritto questo diritto di firma. I relativi campioni delle firme devono essere
 trasmessi al Controllo delle finanze.
+3
+
 Art.
 
 58
@@ -1160,10 +1177,10 @@ Art.
 Abrogazione di atti normativi
 
 Con l'entrata in vigore della presente ordinanza vengono abrogate le disposizioni di attuazione della legge sulla gestione
-finanziaria dell'8 dicembre 1998 78 .
+finanziaria dell'8 dicembre 1998 83 .
 Art.
 
-60a 79
+60a 84
 
 Disposizioni transitorie
 
@@ -1355,7 +1372,8 @@ Introduzione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
 
 44
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrato in vigore il 1° gennaio 2009
 
 45
 
@@ -1372,8 +1390,8 @@ Introduzione giusta DG del 18 apr. 2006; posta in vigore retroattivamente al 31 
 48
 
 Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
-sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 
+sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 49
 
 Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
@@ -1381,41 +1399,42 @@ sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrato in vig
 
 50
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrato in vigore il 1° gennaio 2009
 
 51
+
+Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+
+52
 
 Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
 sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 
-52
-
-Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
-
 53
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
 
 54
 
-Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
+Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
 
 55
+
+Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
+
+56
 
 Testo giusta art. 18 n. 5 dell'ordinanza sulle spese nelle procedure amministrative del 12 dic. 2006; entrato in vigore il
 1° gen. 2007
 
-56
-
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
-
 57
 
-CSC 710.100
+Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
 
 58
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+CSC 710.100
 
 59
 
@@ -1427,15 +1446,16 @@ Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2
 
 61
 
-Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrato in vigore il 1° gennaio 2009
 
 62
 
-Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
 
 63
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 64
 
@@ -1443,26 +1463,27 @@ Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 65
 
+Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+
+66
+
+Introduzione giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrata in vigore il 1° gennaio 2009
+
+67
+
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+
+68
+
 Introduzione giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
 sull'organizzazione giudiziaria art. 1, n. 9; AGS 2007, FUC 1054; entrata in vigore il 1° apr. 2007
 
-66
+69
 
 Testo e nuova numerazione dei capoversi 2 e 3, nonché abrogazione del capoverso 4 giusta ordinanza governativa
 sull'adeguamento e sull'abrogazione di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
 AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
-
-67
-
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
-
-68
-
-Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
-
-69
-
-Abrogazione giusta DG del 22 gen. 2008; posta in vigore retroattivamente al 1° gen. 2008
 
 70
 
@@ -1470,27 +1491,31 @@ Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2
 
 71
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 72
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+Abrogazione giusta DG del 22 gen. 2008; posta in vigore retroattivamente al 1° gen. 2008
 
 73
 
-CSC 710.100
+Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrato in vigore il 1° gennaio 2009
 
 74
 
-Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrato in vigore il 1° gennaio 2009
 
 75
 
-Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+Introduzione giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrata in vigore il 1° gennaio 2009
 
 76
 
-Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+Abrogazione giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi,
+CSC 170.340, entrata in vigore il 1° gennaio 2009
 
 77
 
@@ -1498,8 +1523,28 @@ Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2
 
 78
 
-AGS 1998, 4409 e modifiche secondo indice AGS
+CSC 710.100
 
 79
+
+Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+
+80
+
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+
+81
+
+Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+
+82
+
+Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen. 2008
+
+83
+
+AGS 1998, 4409 e modifiche secondo indice AGS
+
+84
 
 Introduzione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
