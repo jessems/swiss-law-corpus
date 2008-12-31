@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23671/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -43,6 +43,7 @@ représentant légal, son conjoint ou son partenaire enregistré, ses parents en
 ligne directe ascendante ou descendante, ses frères et sœurs ainsi qu’un
 tiers ou une autorité qui l’assistent régulièrement ou s’occupent de ses
 affaires en permanence.
+
 1
 
 Prestations complémentaires à l'AVS/AI – A
@@ -80,13 +81,31 @@ cas échéant, de l’établissement hospitalier ou du lieu de séjour.
 1
 
 Art. 3
+
 Décision de la Caisse AVS
-La Caisse AVS examine la requête et rend une décision. Elle la notifie par
-écrit en indiquant les moyens de droit :
+
+1 La Caisse AVS examine la requête et rend une décision. Elle la notifie
+
+par écrit en indiquant les moyens de droit :
 a) au requérant ou à son représentant légal ;
 b) à la personne ou à l’autorité qui a présenté la requête ou à qui la
 prestation est versée ;
-c) au conseil communal ou à l’organe qui a attesté la requête.
+c) au conseil communal ou à l’organe qui a attesté la requête ;
+d) à la direction de l’établissement dans lequel séjourne l’ayant droit, sans
+la feuille de calcul.
+2 L’établissement mentionné à l’alinéa 1 let. d prend les dispositions
+nécessaires pour que les décisions soient utilisées uniquement à des fins
+2
+
+Prestations complémentaires à l'AVS/AI – A
+
+841.3.11
+
+internes par un cercle restreint de collaborateurs soumis au secret de
+fonction. Il informe les résidants, lors de leur admission, de la transmission
+des décisions par la Caisse de compensation.
+3 Sur demande justifiée, écrite et motivée, l’établissement peut consulter la
+feuille de calcul.
 Art. 4
 
 Paiement
@@ -94,13 +113,6 @@ Paiement
 1 En règle générale, la prestation complémentaire est payée à l’ayant droit
 
 ou à son représentant légal mensuellement par la poste.
-
-2
-
-Prestations complémentaires à l'AVS/AI – A
-
-841.3.11
-
 2 Lorsque la rente AVS ou AI d’un requérant est versée par la Caisse AVS,
 
 la prestation complémentaire est payée, en principe, conjointement avec
@@ -109,20 +121,34 @@ cette rente, au moyen d’une assignation unique.
 sur le paiement et la garantie d’une utilisation rationnelle de la rente sont
 applicables par analogie aux prestations complémentaires.
 Art. 5
-Frais de maladie
+Frais de maladie et d’invalidité
 Pour la prise en considération des frais de maladie, de médecin, de
 dentiste, de pharmacie, d’hospitalisation et de moyens auxiliaires est, en
 principe, déterminante, la date de la facturation. Restent réservés les cas où
 le droit à la prestation complémentaire naît, respectivement prend fin, en
 cours d’année et les cas de changement de domicile d’un canton à l’autre,
 avec critères différents.
-2 La Caisse AVS règle les modalités de paiement.
+2 Les articles 3 à 18 de l’ordonnance fédérale du 29 décembre 1997
+relative au remboursement des frais de maladie et des frais résultant de
+l’invalidité en matière de prestations complémentaires (OMPC), dans sa
+version en vigueur le 31 décembre 2007, sont applicables.
+3 Les frais de transport dûment établis liés à la fréquentation d’un foyer de
+jour reconnu, selon la liste des établissements médico-sociaux du canton
+de Fribourg, sont remboursés. Pour les modalités de calcul et les autres
+conditions du droit, l’OMPC est applicable par analogie.
+4 La Caisse AVS règle les modalités de paiement.
 1
 
 Art. 5bis
 ...
 
 Déduction pour loyer
+
+3
+
+Prestations complémentaires à l'AVS/AI – A
+
+841.3.11
 
 Art. 5ter Dépenses personnelles
 Pour le calcul de la prestation complémentaire selon l’article 2 let. b de la
@@ -140,25 +166,17 @@ b) Institutions spécialisées pour personnes
 handicapées ou inadaptées
 140.–
 c) Autres établissements
-106.–
+108.–
 2 Dans les limites maximales fixées à l’alinéa 1 ci-dessus, les critères
 suivants sont également applicables :
 a) pour les EMS reconnus au sens de l’article 5 LEMS, les frais de
 pension sont admis jusqu’à concurrence d’une taxe journalière de
 référence s’élevant à :
-3
-
-Prestations complémentaires à l'AVS/AI – A
-
-841.3.11
-
-–
-
-95 francs pour les personnes indépendantes et celles qui requièrent
+– 97 francs pour les personnes indépendantes et celles qui requièrent
 un niveau de soins A ;
-– 96 francs pour les personnes requérant un niveau de soins B ;
-– 97 francs pour les personnes requérant un niveau de soins C ;
-– 98 francs pour les personnes requérant un niveau de soins D.
+– 98 francs pour les personnes requérant un niveau de soins B ;
+– 99 francs pour les personnes requérant un niveau de soins C ;
+– 100 francs pour les personnes requérant un niveau de soins D.
 Les frais d’accompagnement sont pris en considération jusqu’à
 concurrence du montant fixé selon les critères définis à l’article 22
 LEMS ;
@@ -171,6 +189,13 @@ soins facturés pour les pensionnaires bénéficiant d’une allocation pour
 impotent de l’AVS, de l’AI ou de l’AA peuvent être pris en compte, en
 plus de la limite fixée, jusqu’à concurrence du montant de ladite
 allocation.
+
+4
+
+Prestations complémentaires à l'AVS/AI – A
+
+841.3.11
+
 Art. 5quinquies Part de fortune prise en compte
 Pour les bénéficiaires de rentes de vieillesse séjournant dans un home ou
 un établissement hospitalier, la fortune nette dépassant le montant non
@@ -192,14 +217,7 @@ Art. 8
 Comptabilité, révision et rapport de gestion
 1 La Caisse AVS a l’obligation de tenir une comptabilité des prestations
 complémentaires, conformément aux dispositions fédérales.
-4
-
-Prestations complémentaires à l'AVS/AI – A
-
-841.3.11
-
 2 L’organe de révision de la Caisse AVS fonctionne également pour le
-
 contrôle des prestations complémentaires, qui a lieu une fois par année,
 conformément aux dispositions fédérales.
 3 La Caisse AVS présente chaque année un rapport de gestion au Conseil
@@ -219,7 +237,15 @@ représentant le quart de leur participation de l’année précédente, à titr
 d’avance.
 3 Le solde est payable dans les trois mois suivant la présentation du
 décompte annuel.
+
+5
+
+Prestations complémentaires à l'AVS/AI – A
+
+841.3.11
+
 4 La Caisse AVS présente mensuellement à l’Administration des finances
+
 ses demandes d’avance.
 Art. 10
 Dispositions transitoires
@@ -237,12 +263,6 @@ Le présent arrêté entre en vigueur le 1er janvier 1971. Il abroge celui du 21
 janvier 1966, modifié par les arrêtés des 15 juillet 1966, 30 septembre
 1966, 3 novembre 1967 et 7 février 1969. Il sera publié dans la Feuille
 officielle, inséré au Bulletin des lois et imprimé en livrets.
-
-5
-
-Prestations complémentaires à l'AVS/AI – A
-
-841.3.11
 
 Approbation
 Cet arrêté a été approuvé par le Conseil fédéral le 16.4.1971.
