@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/113000/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 297); in Krfat am 1. Jan. 20
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 751.21
 Der Zuger Polizei obliegen insbesondere folgende Aufgaben:
@@ -136,7 +136,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 297); in Kraft am 1. Jan. 2002.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 751.21
 §9
@@ -218,7 +218,7 @@ Fassung gemäss Änderung vom 22. Dez.1998 (GS 26, 191).
 Fassung gemäss Änderung vom 11. Dez. 2001 (GS 27, 291); in Kraft am 1. Jan. 2002.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 751.21
 § 15
@@ -311,71 +311,63 @@ BGS 222.1
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 751.21
 VII. Beschwerderecht
-§ 22
-Kantonale Rechtsmittel
-1
-Gegen Entscheide der Sicherheitsdirektion1), der Gemeinderäte, des Polizeikommandos und des Strassenverkehrsamtes2) kann innert 20 Tagen seit
-der Mitteilung oder der öffentlichen Bekanntmachung mit schriftlicher Begründung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
-2
-Gegen Entscheide der Sicherheitsdirektion1) kann, soweit ein ordentliches Rechtsmittel an eine Bundesbehörde gegeben ist, innert 30 Tagen seit
-der Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde
-erhoben werden.
-3
-Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz3).
-§ 23
-Direktes Bundesrechtsmittel
-Beschwerden gegen die Einreihung eines Fahrzeuges in eine Fahrzeugkategorie und gegen Beanstandungen von Bau und Ausrüstung eines Motorfahrzeuges sind gemäss Art. 24 Abs. 3 SVG unmittelbar an das Eidgenössische Justiz- und Polizeidepartement zu richten.
+§ 221)
+Rechtspflege
+Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
+Verwaltungssachen (Verwaltungsrechtspflegegesetz)2).
+§ 23 …3)
 § 24
 Einsprachen gegen die Strassensignalisation
 1
 Wenn Signale oder Markierungen den Vorschriften nicht entsprechen
-oder wenn sie fehlen, wo sie notwendig wären, kann von den örtlichen Verkehrsverbänden oder anderen Interessenten bei der Sicherheitsdirektion1) gemäss Art. 106 SSV Einsprache erhoben werden. Auf die Überprüfung von Ermessensfragen besteht kein Anspruch.4)
+oder wenn sie fehlen, wo sie notwendig wären, kann von den örtlichen Verkehrsverbänden oder anderen Interessenten bei der Sicherheitsdirektion gemäss Art. 106 SSV Einsprache erhoben werden. Auf die Überprüfung von Ermessensfragen besteht kein Anspruch.4)
 2
 Entscheide über Einsprachen können innert 30 Tagen seit der Mitteilung
 an das Verwaltungsgericht weitergezogen werden.
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
-3)
+VIII. Strafbestimmungen
+§ 25
+Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von
+Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet,
+wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss § 8 des Polizeistrafgesetzes5) bestraft.
+
+Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 947); in Kraft am 1. Jan. 2009.
 BGS 162.1
+3)
+Aufgehoben durch Änderung vom 3. Juni 2008 (GS 29, 947).
 4)
 Fassung gemäss Änderung vom 29. April 1980 (GS 21, 407).
+5)
+BGS 311.1
 1)
 2)
 
 8
 
 751.21
-VIII. Strafbestimmungen
-§ 25
-Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von
-Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet,
-wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss § 8 des Polizeistrafgesetzes1) bestraft.
-
 IX. Schlussbestimmungen
 § 26
 Diese Verordnung tritt sofort in Kraft.
 2
 Mit dem Inkrafttreten dieser Verordnung werden die Verordnungen über
 den Motorfahrzeug- und Fahrradverkehr und die Strassensignalisation vom
-20. August 19542) sowie der Regierungsratsbeschluss betreffend Verkehr mit
+20. August 19541) sowie der Regierungsratsbeschluss betreffend Verkehr mit
 Lastwagen, Anhängern und Traktoren an Sonn- und allgemeinen Feiertagen
-vom 24. Dezember 19363) aufgehoben.
+vom 24. Dezember 19362) aufgehoben.
 3
 Die Verordnung ist in die Gesetzessammlung aufzunehmen und im
 Amtsblatt zu publizieren.
 1
 
-BGS 311.1
-GS 17, 139
-3)
-GS 13, 451
 1)
 2)
 
+GS 17, 139
+GS 13, 451
+
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
