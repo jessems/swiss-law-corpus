@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.422"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81580/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/81581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16551"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Es gelten folgende Schonzeiten:
 - Äsche
 - Felchen (alle Rassen)
 - Hecht
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 1. 10.
 1. 10.
@@ -126,14 +126,14 @@ Köderfische dürfen nur für den Eigenbedarf gefangen werden.
 1
 
 C. Angelfischerei
-§ 10
+§ 10 3
 
 Freiangelfischerei
 
 Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem
-einzigen Köder mit einfachem Haken gefischt werden. Erlaubt sind natürliche
-Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische.
-Fliegen dürfen maximal Hakengrösse 8 aufweisen.
+einzigen Köder mit einfachem Haken ohne Widerhaken gefischt werden. Erlaubt
+sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen
+sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
 2
 
 772.422
@@ -182,7 +182,7 @@ im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur
 Schiffswerft Wollishofen nur vom 1. November bis 31. März erlaubt. Die
 Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in
 der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt.
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 3
 
@@ -264,7 +264,6 @@ Die Berufsfischer führen gemäss Weisung der Kantone eine tägliche Fangstatist
 
 Gehilfen, Stellvertretung
 
-1
 Die Kantone können Gehilfen des Berufsfischers die Berechtigung zur Mithilfe
 bei der Fischerei erteilen. Der Gehilfe darf die Fischerei nur in Begleitung des
 Berufsfischers ausüben. Für Auszubildende können die Kantone Ausnahmen von
@@ -274,6 +273,7 @@ Der zuständige Fischereiaufseher kann auf Gesuch hin nach Rücksprache mit
 dem Sekretariat der Fischereikommission in begründeten Fällen eine zeitlich
 befristete Stellvertretung bewilligen oder bei unhervorgesehener Abwesenheit
 des Berufsfischers, dessen Gehilfen oder einem anderen Berufsfischer das Einholen der Geräte gestatten.
+1
 
 § 24
 
@@ -304,7 +304,7 @@ d) Zuggarn, unter von der Fischereikommission festzulegenden Bedingungen.
 
 1
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 5
 
@@ -340,13 +340,13 @@ E. Schlussbestimmungen
 Inkraftsetzung
 
 Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-UVEK 3 auf den 1. Januar 2008 in Kraft.
+UVEK 4 auf den 1. Januar 2008 in Kraft.
 § 30
 
 Aufhebung
 
 Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November
-1994 aufgehoben. 4
+1994 aufgehoben. 5
 § 31
 
 Veröffentlichung
@@ -360,7 +360,7 @@ Anhang I
 
 Kantonsgrenzen, Sonderrechte und Schongebiete im Zürichsee und Obersee
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 7
 
@@ -378,6 +378,8 @@ Anhang III
 
 Zeitliche Zulassung von Tiefseeschleike, Downrigger, Unterwasserseehund und
 Schlüchli
+
+*
 
 1.1.
 bis
@@ -447,11 +449,9 @@ erlaubt
 
 erlaubt
 
-*
-
 Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG UetikonHafenanlage Rietliau und der Linie Seewasserpumpwerk TiefenbrunnenStadtgrenze Zürich/Kilchberg.
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 9
 
@@ -492,12 +492,14 @@ Netzen: ein mindestens
 GS 21-167.
 SRSZ 772.421.1.
 3
+Fassung vom 13. November 2008; in Kraft getreten am 1. Januar 2009.
+4
 Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 18. Oktober
 2007 genehmigt.
-4
+5
 GS 19-12.
 2
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 11
