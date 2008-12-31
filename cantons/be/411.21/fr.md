@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/118528/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -461,30 +461,17 @@ sépare les communes municipales de Bienne et de Perles.
 
 e
 
-Paroisse de Bienne-Pasquart [Teneur du 16. 4. 2003]
-Cette paroisse comprend, sur le territoire de la commune municipale de Bienne, la partie nordouest, qui est délimitée de la façon suivante: du bord du lac à la limite communale de Nidau (y
-compris Vigneules): en outre: la rue de Morat, le quai du Haut jusqu'à l'usine Omega, la rue de
-Gurzelen, la route de Reuchenette jusqu'à la rue du Pilate, puis le territoire sis au nord de la
-route de Reuchenette et la commune municipale d'Evilard (y compris Macolin).
+Paroisse française de Bienne [Teneur du 14. 10. 2008]
+Cette paroisse comprend les fidèles de langue française domiciliés dans les communes
+municipales de Biel/Bienne et Evilard.
 
 f
 
-Paroisse française de Bienne-Madretsch
-Cette paroisse comprend, sur le territoire de la commune municipale de Bienne, la partie sud, qui
-est délimitée de la façon suivante: la rue de Morat (non comprise), le quai du Haut (non compris),
-puis en direction nord-est, la gare des marchandises jusqu'au chemin Seiler (inclus), le chemin
-Marie-Louise-Bloesch, le chemin de la Ciblerie jusqu'à la limite communale de Bienne/Brügg et
-cette limite jusqu'à la limite communale de Bienne/Nidau.
+... [Abrogée le 14. 10. 2008]
 
 g
 
-Paroisse française de Bienne-Mâche-Boujean
-Cette paroisse comprend, sur le territoire de la commune municipale de Bienne, la partie est, qui
-est délimitée de la façon suivante: à l'ouest, par le quai du Haut à partir de l'usine Omega, par la
-rue de la Gurzelen (non comprise); au nord, par la route de Reuchenette à partir de la rue du
-Pilate; à l'est, par la limite communale; au sud, par la limite communale, puis la limite de la
-paroisse française Bienne-Madretsch en direction du chemin Marie-Louise-Bloesch (non inclus),
-le chemin Seiler et la gare des marchandises jusqu'au quai du Haut (non inclus).
+... [Abrogée le 14. 10. 2008]
 
 Paroisses:
 
@@ -867,7 +854,6 @@ Worb
 Worb
 
 13. District de Laupen
-
 Bernisch und freiburgisch Ferenbalm
 
 Ferenbalm (en outre les communes
@@ -973,6 +959,7 @@ Nods
 Nods
 
 16. District de Nidau
+
 Bürglen
 
 Aegerten
@@ -1087,6 +1074,7 @@ Zweisimmen
 Zweisimmen
 
 20. District de Gessenay
+
 Gsteig bei Gstaad
 
 Gsteig bei Gstaad
@@ -1116,7 +1104,7 @@ Wahlern
 
 Wahlern
 
-22. District de Seftigen
+22. District de Seftigen [Teneur du 5. 8. 2008]
 Belp, Belpberg und Toffen
 
 Belp
@@ -1149,7 +1137,6 @@ Uttigen
 Riggisberg-Rüti
 
 Riggisberg
-Rüti bei Riggisberg
 
 Rüeggisberg
 
@@ -1295,7 +1282,6 @@ Uetendorf
 
 Ville de Thoune et commune de Schwendibach: paroisse générale de Thoune, englobant les paroisses
 suivantes:
-
 a
 
 Kirchgemeinde Thun-Stadt
@@ -1391,7 +1377,7 @@ Wyssachen
 
 Wyssachen
 
-26. District de Wangen [Teneur du 16. 10. 2007]
+26. District de Wangen [Teneur du 29. 4. 2008]
 
 Herzogenbuchsee
 
@@ -1405,9 +1391,7 @@ Herzogenbuchsee
 Inkwil
 Niederönz
 Ochlenberg
-Röthenbach bei Herzogenbuchsee
 Thörigen
-Wanzwil
 
 Niederbipp
 
@@ -1505,3 +1489,14 @@ allemande de Corgémont Unteres St. Immertal, Saint-Imier, Moutier et Tavannes; 
 ROB 07–139 (ch. 3); AGC concernant la fusion des communes municipales d'Oberönz et de
 Herzogenbuchsee en une commune municipale du nom de Herzogenbuchsee; en vigueur dès le 1. 1.
 2008
+29.4.2008 AGC
+ROB 08–59 (ch. 3); AGC concernant la fusion des communes municipales de Heimenhausen et de
+Wanzwil ainsi que de la commune mixte de Röthenbach bei Herzogenbuchsee en une commune
+municipale du nom de Heimenhausen; en vigueur dès le 1. 1. 2009
+5.8.2008 AGC
+ROB 08–105 (ch. 3); AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
+Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1. 1. 2009
+14.10.2008 AGC
+ROB 08–112 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques françaises de
+Bienne-Mâche-Boujean, Bienne-Madretsch et Bienne-Pasquart en une paroisse du nom de Paroisse
+réformée évangélique française de Bienne; en vigueur dès le 1. 1. 2009

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/118528/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -398,24 +398,12 @@ bis zur Schüss, von da längs der Grenze des Burgerwaldes Biel Grundbuchblätte
 Einwohnergemeinden Biel und Vauffelin. Im Norden: Von diesem Punkt aus in östlicher Richtung längs der
 Amtsgrenze Biel/Courtelary, bzw. Einwohnergemeindegrenzen Biel/Vauffelin bis zum Aufstoss auf die
 Gemeindegrenzen Biel/Pieterlen.
-e Paroisse de Bienne-Pasquart [Fassung vom 16. 4. 2003]
-Diese umfasst den nordwestlichen Teil der Einwohnergemeinde Biel, der wie folgt umgrenzt ist: Seeufer
-bis zur Gemeindegrenze Nidau (Vingelz inbegriffen), zudem: die Murtenstrasse, der Obere Quai bis zur
+e Paroisse française de Bienne [Fassung vom 14. 10. 2008]
+Diese umfasst die französischsprachigen Konfessionsangehörigen der Einwohnergemeinden Biel/Bienne
+und Evilard.
 
-Fabrik Omega, die Gurzelenstrasse, die Reuchenettestrasse bis zur Pilatusstrasse, ferner das nordwärts
-der Reuchenettestrasse gelegene Gebiet und die Einwohnergemeinde Evilard (Magglingen inbegriffen).
-f Paroisse française de Bienne-Madretsch
-Diese umfasst den südlichen Teil der Einwohnergemeinde Biel, der wie folgt umgrenzt ist: durch die
-Murtenstrasse (nicht inbegriffen), den Oberen Quai (nicht inbegriffen), dann in nordöstlicher Richtung
-durch den Güterbahnhof bis zum Seilerweg (inbegriffen), den Marie-Louise-Bloesch-Weg, dann entlang
-dem Scheibenweg bis zur Gemeindegrenze von Biel/Brügg und dieser folgend bis zur Gemeindegrenze
-von Biel/Nidau.
-g Paroisse française de Bienne-Mâche-Boujean
-Diese umfasst den östlichen Teil der Einwohnergemeinde Biel, der wie folgt umgrenzt ist: im Westen durch
-den Oberen Quai von der Fabrik Omega hinweg, durch die Gurzelenstrasse (nicht inbegriffen), im Norden
-durch die Reuchenettestrasse von der Pilatusstrasse hinweg, im Osten durch die Gemeindegrenze, im
-Süden der Gemeindegrenze folgend, dann der Grenze der französischen Kirchgemeinde BienneMadretsch entlang in Richtung Marie-Louise-Bloesch-Weg (nicht inbegriffen)–Seilerweg–Güterbahnhof bis
-zum Oberen Quai (nicht inbegriffen).
+f ... [Aufgehoben am 14. 10. 2008]
+g... [Aufgehoben am 14. 10. 2008]
 Kirchgemeinden
 
 Einwohnergemeinden
@@ -613,7 +601,6 @@ Bätterkinden
 
 Grafenried-Fraubrunnen [Fassung vom 16. 4. 2003] Fraubrunnen
 Grafenried
-
 Jegenstorf-Urtenen
 
 Ballmoos
@@ -769,7 +756,7 @@ Rubigen
 Tägertschi
 Trimstein
 
-Oberdiessbach [Fassung vom 26. 11. 2003]
+Oberdiessbach [Fassung vom 26. 11. 2003]]
 
 Aeschlen b. Oberdiessbach
 Bleiken bei Oberdiessbach
@@ -840,6 +827,7 @@ Neuenegg
 Neuenegg
 
 14. Amtsbezirk Moutier [Fassung vom 16. 10. 2007]
+
 Bévilard
 
 Bévilard
@@ -905,7 +893,6 @@ Nods
 Nods
 
 16. Amtsbezirk Nidau
-
 Bürglen
 
 Aegerten
@@ -1025,7 +1012,6 @@ Zweisimmen
 Zweisimmen
 
 20. Amtsbezirk Saanen
-
 Gsteig bei Gstaad
 
 Gsteig bei Gstaad
@@ -1085,10 +1071,9 @@ Mühledorf BE
 Noflen
 Uttigen
 
-Riggisberg-Rüti
+Riggisberg-Rüti [Fassung vom 5. 8. 2008]
 
 Riggisberg
-Rüti bei Riggisberg
 
 Rüeggisberg
 
@@ -1158,6 +1143,9 @@ Trubschachen
 Trubschachen
 Die Kirchgemeinde Trubschachen umfasst ferner
 von der Einwohnergemeinde Trub:
+
+24. Amtsbezirk Thun
+
 –
 
 das Gebiet links der Ilfis
@@ -1168,7 +1156,6 @@ rechts der Ilfis das Gebiet HämelbachRisisegg, entsprechend der von den
 Kirchgemeinden Trub und Trubschachen
 im Jahre 1929 festgelegten Grenze.
 
-24. Amtsbezirk Thun
 Amsoldingen
 
 Amsoldingen
@@ -1239,7 +1226,6 @@ Lauenen, Blümlimatt, Hofstetten und Ried, angrenzend an die Kirchgemeinden Thun
 b Kirchgemeinde Thun-Strättligen [Fassung vom 16. 4. 2003]
 Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie
 Kanderkiesareal-Schadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und
-
 Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast, Thalacker, Neufeld, Allmendingen, Buchholz,
 Schoren und Gwatt, angrenzend an den Thunersee, die Kirchgemeinden Thun-Stadt und ThunLerchenfeld sowie an die Einwohnergemeinden Spiez, Zwieselberg, Amsoldingen und Thierachern.
 c Kirchgemeinde Lerchenfeld
@@ -1253,6 +1239,7 @@ Steffisburg, Homberg und Heiligenschwendi.
 e Paroisse française de Thoune [Fassung vom 16. 4. 2003]
 Diese umfasst alle Konfessionsangehörigen französischer Sprache der Amtsbezirke Thun, Burgdorf,
 Frutigen, Interlaken, Oberhasli, Nieder- und Obersimmental, Saanen, Signau und Trachselwald.
+
 Kirchgemeinde
 
 Einwohnergemeinde
@@ -1312,7 +1299,7 @@ Wyssachen
 Wyssachen
 
 26. Amtsbezirk Wangen
-Herzogenbuchsee [Fassung vom 16. 10. 2007]
+Herzogenbuchsee [Fassung vom 29. 4. 2008]
 
 Berken
 Bettenhausen
@@ -1324,9 +1311,7 @@ Herzogenbuchsee
 Inkwil
 Niederönz
 Ochlenberg
-Röthenbach bei Herzogenbuchsee
 Thörigen
-Wanzwil
 
 Niederbipp
 
@@ -1354,6 +1339,7 @@ Wangenried
 
 Art. 2
 Gesamtkirchgemeinden
+
 Im Sinne von Artikel 12 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]
 bestehen in Bern, Biel und Thun evangelisch-reformierte Gesamtkirchgemeinden, die in Artikel 1 näher
 umschrieben werden.
@@ -1400,7 +1386,6 @@ Art. 5
 Inkrafttreten
 Dieser Beschluss tritt am 1. Januar 2000 in Kraft.
 Bern, 2. Dezember 1999
-
 Im Namen des Grossen Rates
 Die Vizepräsidentin: Keller-Beutler
 Der Staatsschreiber: Nuspliger
@@ -1412,9 +1397,16 @@ BAG 00–3, in Kraft am 1. 1. 2000
 BAG 03–91, in Kraft am 1. 1. 2004
 26.11.2003 GRB
 BAG 03–116, in Kraft am 1. 1. 2004
+
 8.8.2006 GRB
 BAG 06–98, in Kraft am 1. 1. 2007
 16.10.2007 GRB
 BAG 07–138, in Kraft am 1. 1. 2008
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008
+29.4.2008 GRB
+BAG 08–59, in Kraft am 1. 1. 2009
+5.8.2008 GRB
+BAG 08–105, in Kraft am 1. 1. 2009
+14.10.2008 GRB
+BAG 08–112, in Kraft am 1. 1. 2009
