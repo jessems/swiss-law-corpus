@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/111999/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/112009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -154,8 +154,7 @@ n'interviennent que lorsque la commune concernée ou le district n'en sont plus 
 de l'aide.
 Art. 8
 Compétence cantonale
-1 Lorsque les prescriptions fédérales n'en disposent pas autrement, le canton assure la coordination
-
+Lorsque les prescriptions fédérales n'en disposent pas autrement, le canton assure la coordination
 générale notamment dans les cas suivants:
 a
 
@@ -179,8 +178,8 @@ risques particuliers.
 
 Art. 9
 Capacité d'agir des autorités
-
 Les autorités s'efforcent de garantir leur capacité d'agir dans le cadre des structures ordinaires. Elles
+
 veillent à assurer un état de préparation approprié.
 Art. 10
 Aide supralocale
@@ -689,9 +688,11 @@ commune de domicile est affiliée.
 2 L'organisation de protection civile décide selon ses besoins de l'incorporation en son sein ou, sur
 
 demande, dans une organisation voisine, ou directement dans la réserve.
-3 La décision de l'organisation de protection civile peut être contestée auprès de l'organe communal
+3 La décision de l’organisation de protection civile peut faire l’objet d’un recours devant l’organe communal
 
-compétent, qui statue définitivement.
+compétent; la décision sur recours rendue par ce dernier est susceptible de recours devant la Direction de
+la police et des affaires militaires, qui statue en qualité de dernière instance cantonale. [Teneur du 10. 4.
+2008]
 4 Le canton décide de l'incorporation dans les formations cantonales.
 5 Le canton et les communes tiennent le contrôle des personnes astreintes qui leur sont attribuées.
 
@@ -748,8 +749,8 @@ c
 pour des interventions dans l'intérêt de la communauté.
 
 Art. 55
-Durée
 
+Durée
 1 La durée des services au sens de l'article 54, lettre a n'est pas limitée.
 2 La durée des services au sens de l'article 54, lettre b est limitée à deux semaines par événement. Pour
 
@@ -816,8 +817,8 @@ remboursées.
 d'organisation (art. 42, al. 2 LPPCi), les subventions cantonales ne doivent pas être remboursées, à
 l'exception de celles qui ont servi à financer l'acquisition du terrain, pour autant que l'aliénation de celui-ci
 rapporte un bénéfice.
-3.5 Matériel
 
+3.5 Matériel
 Art. 62
 Matériel cantonal
 1 Le canton acquiert le matériel supplémentaire nécessaire pour ses formations.
@@ -877,6 +878,7 @@ En cas de désaffectation d'abris publics en vertu de l'article 49 LPPCi, les su
 être remboursées.
 3.7 Constructions
 Art. 69
+
 Installations des organisations de protection civile
 1 La réalisation, l'équipement, l'entretien et la modernisation des installations cantonales incombent à la
 
@@ -930,15 +932,16 @@ des compétences de décision dans le cadre du but de la fondation.
 2 Les communes sont tenues de participer aux frais.
 3 Le Conseil-exécutif institue une instance de recours pour les affaires relatives à l'assurance des frais
 
-d'intervention, sous la forme d'une commission de trois membres, qui statue définitivement. La loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA [RSB 155.21]) s'applique à la procédure.
+d'intervention, sous la forme d'une commission de trois membres, qui statue en qualité de dernière
+instance cantonale [Teneur du 10. 4. 2008] . La loi du 23 mai 1989 sur la procédure et la juridiction
+administratives (LPJA [RSB 155.21]) s'applique à la procédure.
 4 Le canton supporte ses frais d'intervention et peut participer aux frais de déblaiement et de remise en
 
 état.
 Art. 74
+
 Droit au remboursement
 Le canton et les communes peuvent demander que le ou la responsable rembourse les frais occasionnés
-
 par l'intervention, le déblaiement et la remise en état lorsque les conditions fondant sa responsabilité sont
 remplies.
 Art. 75
@@ -973,7 +976,7 @@ Procédure
 loi. Les dispositions de la législation spéciale sont réservées.
 2 Les recours touchant à l'approvisionnement économique doivent être formés dans les dix jours. La
 
-première instance de recours statue définitivement.
+première instance de recours statue en qualité de dernière instance cantonale [Teneur du 10. 4. 2008] .
 Art. 80
 Dommages-intérêts et action récursoire
 1 Le service cantonal ou communal compétent statue sur les demandes en dommages-intérêts et les
@@ -991,9 +994,9 @@ protection civile.
 Art. 81
 Adaptations
 Les communes adaptent leur organisation dans les deux années qui suivent l'entrée en vigueur de la
+
 présente loi.
 Art. 82
-
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés
 1. Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (Loi
@@ -1028,6 +1031,8 @@ Les articles 30, 63 et 65 LExtra sont abrogés le 1er janvier 2006.
 Appendice
 24.6.2004 L
 ROB 04–100; en vigueur dès le 1. 1. 2005
-Modification
+Modifications
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
