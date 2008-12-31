@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.611"
 title: "DÉCRET sur l'incitation financière aux fusions de communes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/134278/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/134286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24032"
 format: "pdf"
 ---
 
-Adopté le 25.01.2005, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 25.01.2005, entrée en vigueur le 01.01.2007 - Etat au 01.01.2009 (en vigueur)
 
 DÉCRET
 sur l'incitation financière aux fusions de communes
@@ -45,8 +45,8 @@ Art. 4
 1
 
 Un second coefficient multiplicateur est appliqué à titre de prime à la fusion conformément à l'article 28 de la loi sur les
-fusions de communes.
-Art. 5
+fusions de communes A.
+Art. 5 1
 
 …
 
@@ -60,31 +60,34 @@ Art. 7
 
 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a), de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.01.2007, à l¿exception de l¿art.5 dont l¿entrée en vigueur sera fixée ultérieurement
+Entrée en vigueur : 01.01.2007.
 
 Tableau des modifications ( DIFFusCom )
 
 175.611
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Décret sur l'incitation financière aux fusions de
 communes (DIFFusCom)
+EMPL :
+18.01.2005 pm
+
 du 25.01.2005
 
 (RA/FAO 15.02.2005)
+
+1er débat :
+18.01.2005 pm
+
+2ème débat :
+25.01.2005 am
 
 ev le 01.01.2007
 
 (RA/FAO 01.12.2006)
 
-EMPL :
-1er débat :
-2ème débat :
-18.01.2005 pm
-18.01.2005 pm
-25.01.2005 am
 En application de l'art. 6, la durée de validité de ce décret est de cinq ans.
 
 175.611-00
@@ -108,24 +111,32 @@ modif. en
 
 (RA/FAO 31.10.2008)
 
-L'entrée en vigueur de cet
-article n'a jamais été fixée
+Cet article n'est jamais entré historique
+en vigueur. Il avait la teneur
+suivante : "Un fonds
+d'incitation aux fusions de
+communes est constitué et
+alimenté annuellement par
+l'équivalent de 0,5 point
+d'impôt".
 
-historique article
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 07.10.2008
+Actes liés
 Art.
 5
 
 Alinéa(s)
 
 En vigueur le
-Inconnue
 
 Etat
 Abrogation
 
-historique article
+historique
 
 Tableau des commentaires (DIFFusCom)
 
@@ -159,7 +170,7 @@ lien vers article
 
 Comm. A :
 
-Art. 5
+Art. 4
 
 Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
 
@@ -169,4 +180,4 @@ lien vers article
 
 Comm. A :
 
-Le Conseil d'Etat fixera ultérieurement l'entrée en vigueur de cet article
+Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
