@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.141"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Berufs- und Mittelschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89387/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/89390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ das Thurgauer Bildungszentrum für Gesundheitsberufe, in Kraft gesetzt auf den
 2006.
 3) 177.112
 
-1/2008
+1/2009
 
 1
 
@@ -109,7 +109,7 @@ die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft (Berufsbildun
 
 2
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -159,7 +159,7 @@ Schuljahres
 
 2006.
 
-1/2008
+1/2009
 
 3
 
@@ -218,7 +218,7 @@ Rechtsstellungs- und Besoldungsverordnung gilt das Obligationenrecht.
 
 4
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -270,7 +270,7 @@ für Berufsschullehrkräfte
 
 1) 412.211
 
-1/2008
+1/2009
 
 5
 
@@ -321,7 +321,7 @@ dies im Interesse der Schule liegt, wobei es zu befristen ist;
 
 6
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -380,7 +380,7 @@ Kündigungsfristen und -termine
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-1/2008
+1/2009
 
 7
 
@@ -435,7 +435,7 @@ Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
 
 8
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -486,7 +486,7 @@ Unzeit
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-1/2008
+1/2009
 
 9
 
@@ -544,7 +544,7 @@ Bezahlter Urlaub wird gewährt für Urlaub aus persönlichen oder familiären Gr
 Für J+S-Aus- und -Weiterbildungskurse, für die ein Anspruch auf Entschädigung aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub
 bis zu fünf Tagen pro Kalenderjahr gewährt.
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -591,7 +591,7 @@ Bildungsurlaub
 
 2006.
 
-1/2008
+1/2009
 
 11
 
@@ -669,7 +669,7 @@ zwei Tagen bezahlter Urlaub. Auf Verlangen ist ein ärztliches Zeugnis
 
 12
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -723,7 +723,7 @@ Besoldungsverordnung, in Kraft gesetzt auf den 1. Juli 2005.
 2) 177.22
 3) 177.223
 
-1/2008
+1/2009
 
 13
 
@@ -779,7 +779,7 @@ Kanton sie zur Mitwirkung bei.
 
 14
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -818,7 +818,7 @@ die Stelle auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die
 Stelle auf Ende des Frühlingssemesters verlässt.
 1
 
-1/2008
+1/2009
 
 Einreihung
 
@@ -852,11 +852,9 @@ Lehrbeauftragten
 § 43
 Stellvertreter und Stellvertreterinnen ohne anrechenbaren Abschluss
 werden im Berufsschulbereich wie Lehrbeauftragte 1 und im Mittelschulbereich als Studierende entschädigt, andere in der Regel wie Lehrbeauftragte.
-2
-Ist die Anstellung für weniger als einen Monat eingegangen worden,
-erfolgt die Entschädigung unter Einbezug der Sozialzulagen pro gehaltene
-Lektion, ansonsten im Wochenlohn. Der Wochenlohn richtet sich nach
-dem Lektionenlohn.
+2)2 Ist die Anstellung für weniger als einen Monat eingegangen worden,
+erfolgt die Entschädigung unter Einbezug der Familienzulage pro gehaltene Lektion, ansonsten im Wochenlohn. Der Wochenlohn richtet sich
+nach dem Lektionenlohn.
 3
 Wer als Stellvertreter oder Stellvertreterin unverschuldeterweise an der
 Arbeitsleistung verhindert ist, erhält den Lohn für höchstens das dreifache
@@ -876,17 +874,21 @@ hinsichtlich der Besoldung unter besonderen Umständen den Hauptlehrkräften gle
 Lehrbeauftragten kann in besonderen Fällen, namentlich bei Rekrutierungsproblemen, eine Fahrtentschädigung ausgerichtet werden. Das Departement kann Richtlinien erlassen.
 3
 Im Übrigen gelten die Bestimmungen dieses Titels und die Verordnung
-des Grossen Rates über die Besoldung der Lehrkräfte 2).
+des Grossen Rates über die Besoldung der Lehrkräfte 3).
 
 1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
 
 2006.
 
-2) 177.22
+2) Fassung gemäss Verordnung vom 18. November 2008 betreffend die Änderung
+
+der RRV zur Besoldungsverordnung, in Kraft gesetzt auf den 1. Januar 2009.
+
+3) 177.22
 
 16
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -940,10 +942,10 @@ Beiträge
 
 1) Fassung gemäss Verordnung vom 27. November 2007 betreffend die Änderung
 
-der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1.
-Januar 2008.
+der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den
+1. Januar 2008.
 
-1/2008
+1/2009
 
 17
 
@@ -999,7 +1001,7 @@ Mitarbeitergespräche geführt.
 
 18
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1040,7 +1042,7 @@ Er erlässt eine schriftliche Empfehlung zu Handen des Rektors oder der
 Rektorin, die auch der Lehrkraft mitgeteilt wird.
 1
 
-1/2008
+1/2009
 
 413.141
 
@@ -1103,7 +1105,7 @@ die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
 
 20
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1161,7 +1163,7 @@ anderen Schulen
 
 die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
 
-1/2008
+1/2009
 
 21
 
@@ -1222,7 +1224,7 @@ einer Entlastung Entschädigungen vorsehen.
 1
 Die Lehrkraft ist verpflichtet, sich entsprechend den wechselnden Anforderungen im Beruf und den Vorgaben im Berufsauftrag weiterzubilden.
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1269,7 +1271,7 @@ Verordnung
 
 2006.
 
-1/2008
+1/2009
 
 23
 
@@ -1326,7 +1328,7 @@ bis 17 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals 
 
 24
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1376,7 +1378,7 @@ gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
 9
 Für Lehrkräfte am Bildungszentrum für Gesundheit gilt:
 
-1/2008
+1/2009
 
 Aufhebung
 bisherigen
@@ -1443,7 +1445,7 @@ mit einer Kündigungsfrist von einem Monat aussprechen.
 
 26
 
-1/2008
+1/2009
 
 Rechtsstellung der Lehrkräfte an Berufs- und Mittelschulen - RRV
 
@@ -1468,7 +1470,7 @@ Inkraftsetzung
 
 1200 ff.
 
-1/2008
+1/2009
 
 27
 
@@ -1535,7 +1537,7 @@ die Berufsbildung, in Kraft gesetzt auf den 1. August 2007.
 
 28
 
-1/2008
+1/2009
 
 413.141
 
@@ -1572,7 +1574,7 @@ ohne SIBP-Diplom
 Ohne anrechenbaren
 Abschluss
 
-1/2008
+1/2009
 
 Hauptlehrkräfte
 
@@ -1661,7 +1663,7 @@ Ohne anrechenbaren Abschluss
 
 1–3
 
-1/2008
+1/2009
 
 413.141
 
@@ -1687,7 +1689,7 @@ Sportlehrerdiplom I
 Ohne anrechenbaren
 Abschluss
 
-1/2008
+1/2009
 
 3
 
@@ -1769,7 +1771,7 @@ Studenten
 
 32
 
-1/2008
+1/2009
 
 413.141
 
@@ -1796,7 +1798,7 @@ Lehrpatent für Textilarbeit/
 Werken und Hauswirtschaft
 Fähigkeitsausweis für Berufe
 
-1/2008
+1/2009
 
 Hauptlehrkräfte
 
@@ -1884,4 +1886,4 @@ Sonderzone
 
 34
 
-1/2008
+1/2009
