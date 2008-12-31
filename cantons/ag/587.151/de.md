@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "587.151"
 title: "Kantonaler Höchsttarif für Kaminfegerarbeiten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/643/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/147"
 format: "pdf"
 ---
@@ -227,17 +227,19 @@ Vollzug
 Rechtspflege
 
 Die zuständige Behörde 1) kann für die Anwendung dieses Tarifes Weisungen erteilen.
-Art. 17
-Beschwerden bezüglich Anwendung dieses Tarifes sind innert 20 Tagen
-seit erfolgter Rechnungsstellung der zuständigen Behörde 2) unter Beilage
-der Rechnung einzureichen.
-Die Zuständigkeit des Zivilrichters bleibt vorbehalten.
+Art. 17 2)
+Beschwerden bezüglich Anwendung dieses Tarifs sind innert 30 Tagen
+seit erfolgter Rechnungsstellung des Gemeinderats unter Beilage der
+Rechnung einzureichen. Die Zuständigkeit des Zivilrichters bleibt vorbehalten.
 Art. 18
 Diese Änderung ist in der Gesetzessammlung zu publizieren und tritt am
 1. Januar 1996 in Kraft.
 
 1) Gemeinderat
-2) Gemeinderat
+2) Fassung gemäss Ziff. 31. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 466).
 
 6
 
