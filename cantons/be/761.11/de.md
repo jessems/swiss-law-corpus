@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.11"
 title: "Kantonales Strassenverkehrsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106551/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20256"
 format: "pdf"
 ---
@@ -47,11 +47,10 @@ Förderung der Verkehrssicherheit mit Dritten abschliessen.
 2. Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern
 Art. 3
 Zuständigkeit und Wahlvoraussetzungen
-1 Eine verwaltungsunabhängige Rekurskommission entscheidet über Beschwerden gegen
+1 Eine verwaltungsunabhängige Rekurskommission entscheidet über Beschwerden betreffend
 
-Administrativmassnahmen, die gegenüber Fahrzeugführerinnen und Fahrzeugführern gestützt auf das
-Strassenverkehrsrecht des Bundes verfügt werden, soweit in der Bundesgesetzgebung eine
-verwaltungsunabhängige Rekursinstanz vorgesehen ist.
+Administrativmassnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern sowie betreffend das
+Ergebnis von Führerprüfungen und Kontrollfahrten. [Fassung vom 10. 4. 2008]
 2 Die Rekurskommission setzt sich aus fünf Mitgliedern und fünf bis sieben Ersatzmitgliedern zusammen.
 
 Sie müssen in kantonalen Angelegenheiten stimmberechtigt sein.
@@ -255,3 +254,6 @@ Inkraftsetzung auf den 1. Januar 2007
 Anhang
 27.3.2006 G
 BAG 06–96, in Kraft am 1. 1. 2007
+Änderungen
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.11"
 title: "Kantonales Strassenverkehrsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106551/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20256"
 format: "pdf"
 ---
@@ -51,9 +51,8 @@ Art. 3
 Compétence et éligibilité
 1 Une commission de recours indépendante de l’administration statue sur les recours formés contre les
 
-mesures administratives prononcées à l’égard des conducteurs et conductrices de véhicules sur la base
-du droit fédéral de la circulation routière, dans la mesure où la législation fédérale prévoit une instance de
-recours indépendante.
+mesures administratives prononcées à l’égard des conducteurs et conductrices de véhicules ainsi que
+contre le résultat d’examens de conduite et de courses de contrôle. [Teneur du 10. 4. 2008]
 2 La commission de recours se compose de cinq membres et de cinq à sept membres suppléants. Ces
 
 personnes doivent avoir le droit de vote en matière cantonale.
@@ -129,8 +128,8 @@ contrôle seront soumises à une taxe supplémentaire, mise à la charge de cett
 3 L’autorité compétente procède à l’attribution moyennant un émolument et une taxe forfaitaires. La taxe
 
 supplémentaire pour attribution particulière ne peut dépasser 100 000 francs par numéro. Le
-
 Conseilexécutif fixe les émoluments et les taxes par voie d’ordonnance.
+
 4 L’autorité compétente peut procéder à l’attribution au plus offrant, au moyen d’une vente aux enchères
 
 ou d’un système similaire, sans limite maximale pour la taxe.
@@ -249,3 +248,6 @@ entrée en vigueur le 1er janvier 2007
 Appendice
 27.3.2006 L
 ROB 06–96; en vigueur dès le 1. 1. 2007
+Modification
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
