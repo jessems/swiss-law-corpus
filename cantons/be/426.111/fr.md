@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/117300/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -201,9 +201,9 @@ c
 
 3 Des objections et des suggestions peuvent être faites dans le cadre de la participation. Elles doivent être
 
-portées à la connaissance du Conseil-exécutif sous la forme d'un procès-verbal des entretiens, d'un
-procès-verbal de l'assemblée ou d'un rapport de participation. Les procès-verbaux des entretiens ne sont
-pas publics.
+portées à la connaissance de la Direction de l'économie publique [Teneur du 29. 10. 2008] sous la forme
+d'un procès-verbal des entretiens, d'un procès-verbal de l'assemblée ou d'un rapport de participation. Les
+procès-verbaux des entretiens ne sont pas publics.
 4 Les tractations concernant l'approbation de la mise sous protection ou la conclusion d'un contrat, ainsi
 
 que les éventuels dédommagements et indemnités, sont réservés.
@@ -287,9 +287,9 @@ sa répartition géographique par les législations fédérale et cantonale sur 
 2.4 Entretien des zones ou des objets protégés
 Art. 15 [Teneur du 24. 1. 1996]
 Plan d'entretien
-Pour atteindre les objectifs de protection conformes aux décisions de mise sous protection ou aux contrats
-sur la protection d'une zone ou d'un objet, les mesures d'entretien et d'aménagement nécessaires sont
-fixées dans un plan d'entretien.
+Pour atteindre les objectifs de protection conformes aux décisions de mise sous protection ou aux
+contrats sur la protection d'une zone ou d'un objet, les mesures d'entretien et d'aménagement nécessaires
+sont fixées dans un plan d'entretien.
 Art. 16
 Entretien des haies et des bosquets
 1 Un entretien et une utilisation des haies et des bosquets en rapport avec le but de la protection, en
@@ -301,9 +301,10 @@ ans, mais il ne peut être entrepris une nouvelle fois qu'au plus tôt cinq ans 
 grande taille doivent être conservés le plus longtemps possible.
 Art. 17
 Entretien de la végétation des rives
-Les prescriptions régissant l'entretien des haies et des bosquets sont applicables par analogie à l'entretien
-des bosquets le long des berges. Le reste de la végétation des rives, y compris les zones alluviales, sera
-entretenu de sorte qu'il soit maintenu en tant que biotope et qu'il conserve sa richesse variétale.
+Les prescriptions régissant l'entretien des haies et des bosquets sont applicables par analogie à
+l'entretien des bosquets le long des berges. Le reste de la végétation des rives, y compris les zones
+alluviales, sera entretenu de sorte qu'il soit maintenu en tant que biotope et qu'il conserve sa richesse
+variétale.
 Art. 18
 Incendie du couvert végétal
 Il est interdit de mettre le feu aux talus, aux lisières des champs et aux pâturages.
@@ -326,8 +327,8 @@ d'emporter, d'expédier, de mettre en vente, de vendre ou de s'approprier
 
 ces plantes ou des parties de celles-ci.
 Art. 20
-Plantes phanérogames partiellement protégées
 
+Plantes phanérogames partiellement protégées
 1 Il est interdit de déraciner, d'arracher ou d'endommager les plantes des espèces mentionnées dans
 
 l'appendice 1.2.
@@ -379,11 +380,12 @@ est possible sans autorisation spéciale.
 3.3 Protection de la faune indigène
 Art. 25
 Espèces animales protégées
-Outre les mammifères et les oiseaux mentionnés dans la législation sur la chasse, les espèces citées dans
-l'appendice 2 sont considérées comme protégées.
+Outre les mammifères et les oiseaux mentionnés dans la législation sur la chasse, les espèces citées
+dans l'appendice 2 sont considérées comme protégées.
 Art. 26
 Dispositions de protection
 Il est interdit
+
 a
 
 de capturer, de blesser ou de tuer intentionnellement des animaux protégés;
@@ -542,8 +544,8 @@ Commission de la protection de la nature
 
 protection de la nature de onze membres au maximum, et en désigne le président ou la présidente. La
 commission se compose de spécialistes qui s'occupent de questions de la protection de la nature.
-
 L'Université de Berne et les organisations de protection couvrant l'ensemble du canton doivent être
+
 représentées équitablement.
 2 La Commission de la protection de la nature prend position du point de vue scientifique sur des
 
@@ -601,6 +603,8 @@ le vice-président: Annoni
 le chancelier: Nuspliger
 Appendice 1
 Plantes phanérogames et cryptogames protégées
+Les espèces marquées d'un * sont protégées par le droit fédéral dans toute la Suisse (ordonnance du 16.
+1. 1991 sur la protection de la nature et du paysage [RS 451.1], art. 20, 1er al.)
 1.1 Espèces totalement protégées dans tout le canton (art. 19, 1er al.)
 Appendice
 
@@ -680,13 +684,20 @@ cotyledon)
 
 9
 
-Rossolis, toutes les espèces Drosera, toutes les espèces
+Rossolis, toutes les
+espèces
+
+Drosera, toutes les
+espèces
 
 1.1
 
 10
 
-Sorbier domestique, cormier Sorbus domestica *
+Sorbier domestique,
+cormier
+
+Sorbus domestica *
 
 1.1
 
@@ -769,7 +780,8 @@ Hottonia palustris
 
 illet de Grenoble
 
-Dianthus gratianopolitanus *
+Dianthus gratianopolitanus
+*
 
 1.1
 
@@ -799,9 +811,7 @@ Centaurium erythraea
 
 24
 
-Petite centaurée élégante
-
-Centaurium pulchellum
+Petite centaurée élégante Centaurium pulchellum
 
 1.1
 
@@ -841,7 +851,8 @@ Eritrichium nanum *
 
 Tête-de-dragon
 
-Dracocephalum ruyschiana *
+Dracocephalum
+ruyschiana *
 
 1.1
 
@@ -903,7 +914,10 @@ Scorsonera austriaca
 
 37
 
-Sagittaire à feuilles en flèche Sagittaria sagittifolia
+Sagittaire à feuilles en
+flèche
+
+Sagittaria sagittifolia
 
 1.1
 
@@ -1132,22 +1146,22 @@ Swertia perennis
 64
 
 Gentiane, toutes les
-espèces sauf la gentiane
-jaune, et pour autant qu'elle
-ne soit pas totalement
-protégée [Teneur du 24. 1.
-
 Gentiana, toutes les
-espèces sauf gentiana lutea,
-et pour autant qu'elle ne soit
-pas totalement protégée
-[Teneur du 24. 1. 1996]
-
-1996]
+espèces sauf la gentiane espèces sauf gentiana
+jaune, et pour autant
+lutea, et pour autant
+qu'elle ne soit pas
+qu'elle ne soit pas
+totalement protégée
+totalement protégée
 
 1.2
 
 65
+
+[Teneur du 24. 1. 1996]
+
+[Teneur du 24. 1. 1996]
 
 Gentiane, toutes les
 espèces
@@ -1159,9 +1173,7 @@ espèces
 
 66
 
-Digitale à grandes fleurs
-
-Digitalis grandiflora
+Digitale à grandes fleurs Digitalis grandiflora
 
 1.2
 
@@ -1191,9 +1203,7 @@ Carlina acaulis
 
 70
 
-Anthéricum à fleurs de lis
-
-Anthericum liliago
+Anthéricum à fleurs de lis Anthericum liliago
 
 1.2
 
@@ -1207,9 +1217,13 @@ Anthericum ramosum
 
 72
 
-Muscari, toutes les espèces Muscari, toutes les espèces
-sauf muscari à houppe
-sauf Muscari comosum
+Muscari, toutes les
+espèces sauf muscari à
+houppe
+
+Muscari, toutes les
+espèces sauf Muscari
+comosum
 
 1.2
 
@@ -1269,13 +1283,14 @@ Massette, toutes les
 espèces sauf petite
 massette
 
-Typha, toutes les espèces
-sauf Typha minima
+Typha, toutes les
+espèces sauf Typha
+minima
 
-Les espèces marquées d'un * sont protégées par le droit fédéral dans toute la Suisse (ordonnance du 16.
-1. 1991 sur la protection de la nature et du paysage [RS 451.1], art. 20, 1er al.)
 Appendice 2
 Espèces animales protégées (art. 25)
+Les espèces marquées d'un * sont protégées par le droit fédéral dans toute la Suisse (ordonnance du 16.
+1. 1991 sur la protection de la nature et du paysage, art. 20, 2e al.)
 A Vertébrés
 1
 
@@ -1303,7 +1318,8 @@ B Invertébrés
 1 Insectes
 Fourmis rousses * (le groupe)
 
-– Formica (rufa, aquilonia, lugubris, polyctena, pratensis, truncorum)
+– Formica (rufa, aquilonia, lugubris, polyctena,
+pratensis, truncorum)
 
 Lucane cerf-volant *
 
@@ -1325,8 +1341,7 @@ Ascalaphes *
 
 – Ascalaphus sp.
 
-Les papillons diurnes, les
-espèces suivantes:
+Les papillons diurnes, les espèces suivantes:
 
 – Lepidoptera, les espèces suivantes:
 
@@ -1338,7 +1353,10 @@ semi-apollon *
 
 – Parnassius mnemosyne
 
-grand porte-queue, machaon * – Papilio machaon
+grand porte-queue, machaon *
+
+– Papilio machaon
+
 flambé *
 
 – Iphiclides podalirius
@@ -1428,12 +1446,13 @@ cuivré des marais *
 – Lycaena dispar
 
 2 Mollusques
-Escargot des vignes (escargot – Helix pomatia
-de Bourgogne)
-Les espèces marquées d'un * sont protégées par le droit fédéral dans toute la Suisse (ordonnance du 16.
-1. 1991 sur la protection de la nature et du paysage, art. 20, 2e al.)
+Escargot des vignes (escargot de Bourgogne)
+
+– Helix pomatia
+
 Appendice 3
 Explications des notions et des termes
+utilisés dans la législation cantonale sur la protection de la nature
 Association biologique:
 L'ensemble de tous les êtres vivants d'un biotope. Une corrélation étroite et multiple unit cet ensemble.
 Association forestière rare:
@@ -1443,12 +1462,12 @@ Bas-marais:
 Marais en contact avec de l'eau souterraine (voir haut-marais).
 Biotope:
 Espace vital pour des espèces animales et végétales indigènes, naturel ou proche de l'état naturel,
+
 important et digne d'être protégé (art. 20, 1er al. de la loi).
 Bosquets:
 Peuplement ras avec des arbrisseaux indigènes, éventuellement avec bordure herbeuse et des arbres
 (art. 28, 2e al. de la loi).
 Compensation réelle:
-
 Voir sous remplacement écologique.
 Entretien des biotopes:
 Mesures prises pour la conservation de biotopes qui doivent leur existence et leur richesse variétale aux
@@ -1487,13 +1506,13 @@ plantes protégés, elles contiennent aussi des espèces ne pouvant être reconn
 spécialistes, mais pouvant être autant ou plus menacées encore que les espèces protégées.
 Marais:
 Couches de tourbe recouvertes de végétation qui n'ont pas pu se décomposer intégralement à cause du
+
 haut niveau des eaux et du manque d'oxygène. On distingue les bas-marais, les marais de transition et les
 hauts-marais selon le type d'influence de l'eau (eaux souterraines, eaux de pluie).
 Massif le long des rives:
 Fait partie de la végétation des rives et peut être aussi considéré comme haie.
 Objet botanique:
 Arbre ou buisson isolé, groupe d'arbres ou allée significatif ou de valeur (art. 30, 2e al. de la loi).
-
 Objet géologique:
 Bloc erratique, poli glaciaire, moulin glaciaire, affleurement géologique, endroit riche en minéraux ou
 fossiles, caverne, source (art. 30, 1er al. de la loi). Les dolines, les différents phénomènes karstiques et
@@ -1531,13 +1550,13 @@ Réserve naturelle:
 Zone protégée par la législation ou par une décision de mise sous protection (art. 6, 2e al. de la loi).
 Surface de compensation écologique:
 Surface exploitée peu intensivement ou proche de l'état naturel. De telles surfaces complètent les biotopes
+
 et ont pour but de les relier écologiquement entre eux sous la forme d'îles ou de bandes (art. 21, 2e al. de
 la loi).
 Surfaces proches de l'état naturel:
 Partie du paysage créée en grande partie par l'homme mais contribuant grandement à la diversité (et à la
 stabilité) des espèces grâce à un entretien approprié et modéré.
 Terrain maigre:
-
 Surfaces pauvres sur sol sec à mouillé, la plupart du temps pauvre en humus.
 Terrain sec:
 Pré ou pâturage exploité extensivement avec des espèces végétales particulièrement dignes d'être
@@ -1550,7 +1569,6 @@ Zone verte exploitée extensivement avec des espèces végétales particulièrem
 sur des sols humides à mouillés (art. 23, 2e al. de la loi).
 Zone riveraine:
 Zone au bord d'un cours ou d'un plan d'eau et qui est marquée par le régime de celui-ci.
-utilisés dans la législation cantonale sur la protection de la nature
 Appendice
 10.11.1993 O
 BL 1993/684; en vigueur dès le 1. 1. 1994
@@ -1568,3 +1586,6 @@ ROB 03–29 (art. 38); O sur la chasse (OCh); en vigueur dès le 1. 5. 2003
 ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
