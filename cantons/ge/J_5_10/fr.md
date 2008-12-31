@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/170637/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/170639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -24,27 +24,65 @@ décrète ce qui suit :
 Titre I Champ d’application
 Art. 1 Principe
 La présente loi régit l’octroi de prestations, sous forme d’allocations familiales, pour tout enfant à la charge d’une personne assujettie à la loi.
-Art. 2 Assujettissement
-1 Sont assujetties à la loi :
-a) les personnes salariées au service d’un employeur tenu de s’affilier à une caisse d’allocations familiales ou d’un employeur de personnel de maison domicilié dans le canton;
-b) les personnes, domiciliées dans le canton, qui exercent une activité indépendante ou qui paient des cotisations à l’assurance-vieillesse et survivants en tant que salariés d’un
-employeur non tenu de cotiser;(a)
-c) les personnes sans activité lucrative, domiciliées dans le canton et assujetties à la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946.
-2 Sauf disposition contraire du règlement d’exécution, la notion de personne salariée, indépendante ou sans activité lucrative est celle prévue par la législation fédérale sur l’assurancevieillesse et survivants.
+Art. 2 (13) Assujettissement
+Sont soumis à la présente loi :
+a) les employeurs tenus de payer des cotisations au titre de l'article 12 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et qui doivent s'affilier à
+une caisse d'allocations familiales en application de l'article 23, alinéa 1, de la présente loi;
+b) les salariés au service d'un employeur tenu de s'affilier à une caisse d'allocations familiales en application de l'article 23, alinéa 1, de la présente loi;
+c) les salariés domiciliés dans le canton dont l'employeur n'est pas tenu de payer des cotisations selon l'article 6 de la loi fédérale sur l'assurance-vieillesse et survivants, du
+20 décembre 1946;
+d) les personnes, domiciliées dans le canton, qui exercent une activité indépendante;
+e) les personnes sans activité lucrative, domiciliées dans le canton et assujetties à la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946.
+Art. 2A (13) Définitions
+1 Est considérée comme personne active au sens de la présente loi la personne qui exerce une activité lucrative à titre de salarié ou d'indépendant et qui réalise à ce titre un revenu
+annuel soumis à cotisation selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, correspondant au minimum à la moitié du montant annuel de la rente de
+vieillesse complète minimale de l'AVS.
+2 Est considérée comme personne sans activité lucrative au sens de la présente loi :
+a) la personne qui n'exerce pas d'activité lucrative à titre de salarié ou d'indépendant;
+b) la personne qui exerce une activité lucrative à titre de salarié ou d'indépendant et qui réalise à ce titre un revenu annuel soumis à cotisation selon la loi fédérale sur l'assurancevieillesse et survivants, du 20 décembre 1946, inférieur à la moitié du montant annuel de la rente de vieillesse complète minimale de l'AVS.
+Art. 2B (13) Droit applicable
+Les prestations prévues par la présente loi sont régies par :
+a) la loi fédérale sur les allocations familiales, du 24 mars 2006 (ci-après : loi fédérale) et ses dispositions d'exécution;
+b) la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et ses dispositions d'exécution, dans la mesure où la loi fédérale ou la présente loi y
+renvoie;
+c) la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et ses dispositions d'exécution, dans la mesure où la loi fédérale ou la présente loi y renvoie;
+d) la présente loi et ses dispositions d'exécution.
 
 Titre II Bénéficiaires
-Art. 3 Bénéficiaires
-1 Une personne assujettie à la loi peut bénéficier des prestations si elle a la garde d’un ou de plusieurs enfants ou si elle exerce l’autorité parentale ou encore si elle en assume
-l’entretien de manière prépondérante et durable.
-Concours de droits
-
-2 Si deux personnes assujetties à la loi remplissent, à l’égard du même enfant, les conditions de l’alinéa premier, le droit aux prestations appartient, par ordre de priorité :
-a) à la personne qui a la garde de l’enfant;
-b) à la personne qui exerce l’autorité parentale;
-c) à la personne qui assume son entretien de manière prépondérante et durable.
-3 Lorsque l’enfant est sous la garde conjointe de ses parents et qu’ils sont tous deux assujettis à la loi, les prestations sont accordées, par ordre de priorité :
-a) à celui des deux parents qui exerce une activité lucrative;
-b) à celui des deux parents qu’ils désignent conjointement, si tous deux exercent une activité lucrative.
+Art. 3 (13) Bénéficiaires
+1 Une personne assujettie à la présente loi peut bénéficier des prestations pour :
+a) les enfants avec lesquels elle a un lien de filiation en vertu du code civil;
+b) les enfants du conjoint ou du partenaire enregistré;
+c) les enfants recueillis;
+d) ses frères, sœurs et petits-enfants si elle en assume l'entretien de manière prépondérante.
+2 Pour l'enfant majeur en formation, les prestations sont dues à la personne qui bénéficiait en dernier lieu des prestations prévues par la présente loi, ou qui aurait pu en bénéficier,
+alors que l'enfant était mineur.
+3 Les conditions d'octroi des allocations familiales pour les enfants à l'étranger sont fixées par la loi fédérale et ses dispositions d'exécution.
+4 Les personnes sans activité lucrative peuvent bénéficier des prestations aux conditions énumérées aux alinéas précités, pour autant que l'enfant soit domicilié en Suisse.
+Art. 3A (13) Interdiction du cumul
+1 Le même enfant ne donne pas droit à plus d'une allocation du même genre.
+2 Les allocations prévues par la présente loi ne sont pas dues si le même enfant ouvre droit à des prestations familiales en vertu d'une autre législation ou de rapports de service régis
+par le droit public interne ou international, sous réserve des articles 3B, alinéa 2, et 3C, alinéa 3.
+3 Le Conseil d'Etat peut prévoir par règlement que les allocations de naissance ou d'accueil sont versées par la caisse d'allocations familiales pour personnes sans activité, instituée par
+l'article 18, alinéa 3 :
+a) aux personnes visées par la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin 1952;
+b) aux personnes au chômage qui remplissent les conditions de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982.
+Art. 3B (13) Concours de droits
+1 Lorsque plusieurs personnes peuvent faire valoir un droit aux allocations familiales pour le même enfant en vertu d'une législation fédérale ou cantonale, le droit aux prestations est
+reconnu selon l'ordre de priorité suivant :
+a) à la personne qui exerce une activité lucrative;
+b) à la personne qui détient l'autorité parentale ou qui la détenait jusqu'à la majorité de l'enfant;
+c) à la personne chez qui l'enfant vit la plupart du temps ou vivait jusqu'à sa majorité;
+d) à la personne à laquelle est applicable le régime d'allocations familiales du canton de domicile de l'enfant;
+e) à la personne dont le revenu soumis à l'AVS est le plus élevé.
+2 Dans le cas où les allocations familiales du premier et du second ayant droit sont régies par les dispositions de deux cantons différents, le second a droit au versement de la
+différence lorsque le taux minimal est plus élevé dans son propre canton que dans l'autre.
+Art. 3C (13) Concours international – Accord sur la libre circulation des personnes
+1 L'Etat dans lequel est exercée l'activité lucrative est compétent pour verser les allocations familiales.
+2 Lorsque les deux parents exercent une activité lucrative dans différents Etats, dont l'un constitue également le domicile des enfants, ce dernier est seul compétent.
+3 Est réservé le versement d'un complément différentiel lorsque les prestations prévues par la présente loi sont plus élevées que celles versées par l'Etat de domicile des enfants pour
+autant que l'Accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin 1999,
+ou la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange soit applicable.
 
 Titre III Allocations
 Art. 4 Nature, but et genre des allocations
@@ -55,46 +93,56 @@ partiellement à la charge financière représentée par un ou plusieurs enfants
 4 Les allocations familiales comprennent :
 a) l’allocation de naissance;
 b) l’allocation d’accueil;
-c) l’allocation pour enfant.
-Art. 5 L’allocation de naissance
-L’allocation de naissance est une prestation unique accordée pour l’enfant né d’une mère domiciliée en Suisse.
-Art. 6 L’allocation d’accueil
-L’allocation d’accueil est une prestation unique accordée pour l’enfant mineur placé en vue d’adoption dans une famille domiciliée en Suisse.
-Art. 7 L’allocation pour enfant
-1 L’allocation pour enfant est une prestation mensuelle accordée dès le mois qui suit celui de la naissance de l’enfant ou de son placement en vue d’adoption jusqu’à la fin du mois au
-cours duquel il atteint l’âge de 18 ans s’il est domicilié en Suisse ou de 15 ans s’il ne l’est pas.
-2 Si les conditions d’octroi pour l’allocation de naissance ou d’accueil ne sont pas réalisées, l’allocation pour enfant est accordée dès et y compris le mois de la naissance ou du
-placement de l’enfant.
-Art. 8 Montants des allocations
-1 L’allocation de naissance ou d’accueil est de 1 000 F.
-2 L’allocation pour enfant est de :
-a) 200 F/mois pour l’enfant jusqu’à 15 ans; (5)
-b) 220 F/mois pour l’enfant de plus de 15 ans.
-3 Après avoir consulté les milieux intéressés, le Conseil d’Etat propose au Grand Conseil, tous les deux ans, l’adaptation des montants prévus aux alinéas 1 et 2. L’indice d’adaptation
-est fixé sur la base de l’évolution des prix et des salaires.(6)
-Art. 9 Cumul de prestations
-1 Le même enfant ne donne pas droit à plus d’une allocation du même genre.
-2 Sous réserve des dispositions particulières du règlement d’exécution ou des conventions et accords visés à l’article 45, alinéa 2, les allocations prévues par la présente loi ne sont
-pas dues si le même enfant ouvre droit à des prestations familiales en vertu d’une autre législation ou de rapports de service régis par le droit public interne ou international.
-3 Toutefois, outre les allocations mentionnées à l’article 4, alinéa 4, les salariés dans l’agriculture peuvent prétendre celles prévues par la loi fédérale, du 20 juin 1952, sur les
-allocations familiales dans l’agriculture dans tous les cas où cette loi leur est plus favorable.
-Art. 10 Début et fin du droit
-1 Les allocations sont versées dès le premier jour du mois au cours duquel le droit a pris naissance et jusqu’à la fin du mois dans lequel le droit s’éteint.
-2 Toutefois, en cas de décès du bénéficiaire, le droit subsiste encore pendant trois mois.
+c) l’allocation pour enfant;
+d) l'allocation de formation professionnelle. (13)
+
+Art. 5 (13) L’allocation de naissance
+L'allocation de naissance est une prestation unique accordée selon les conditions prévues par la loi fédérale et ses dispositions d'exécution.
+Art. 6 (13) L’allocation d’accueil
+L'allocation d'accueil est une prestation unique accordée pour l'enfant mineur placé en vue d'adoption dans une famille domiciliée en Suisse et qui y réside habituellement. Elle est
+accordée selon les conditions prévues par la loi fédérale et ses dispositions d'exécution.
+Art. 7 (13) L’allocation pour enfant
+1 L'allocation pour enfant est une prestation mensuelle; elle est octroyée dès et y compris le mois de la naissance de l'enfant, jusqu'à la fin du mois au cours duquel il atteint l'âge de 16
+ans.
+2 Si l'enfant est incapable d'exercer une activité lucrative au sens de l'article 7 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, l'allocation
+pour enfant est versée jusqu'à l'âge de 20 ans.
+Art. 7A (13) L'allocation de formation professionnelle
+L'allocation de formation professionnelle est une prestation mensuelle; elle est octroyée à partir du mois qui suit celui au cours duquel l'enfant atteint l'âge de 16 ans jusqu'à la fin de sa
+formation, mais au plus tard jusqu'à la fin du mois au cours duquel il atteint l'âge de 25 ans.
+Art. 8 (13) Montants des allocations
+1 L'allocation de naissance ou d'accueil est de 1 000 F.
+2 L'allocation pour enfant est de :
+a) 200 F par mois pour l'enfant jusqu'à 16 ans;
+b) 250 F par mois pour l'enfant de 16 à 20 ans.
+3 L'allocation de formation professionnelle est de 250 F par mois.
+4 Pour le troisième enfant donnant droit aux allocations et chacun des enfants suivants :
+a) le montant figurant à l'alinéa 1 est augmenté de 1 000 F;
+b) les montants figurant aux alinéas 2 et 3 sont augmentés de 100 F.
+5 Le Conseil d'Etat précise par règlement la prise en considération des enfants donnant droit aux augmentations prévues à l'alinéa 4.
+6 En application de l'article 5, alinéa 3, de la loi fédérale, le Conseil d'Etat indexe par règlement les montants des alinéas 2 et 3 au même terme que le Conseil fédéral adapte les rentes
+de l'assurance-vieillesse et survivants (AVS), à condition que l'indice suisse des prix à la consommation ait augmenté d'au moins 5 points depuis la date à laquelle les montants ont été
+fixés pour la dernière fois.
+Art. 9 (13)
+Art. 10(13) Début et fin du droit
+1 Les allocations sont versées dès le premier jour du mois au cours duquel le droit a pris naissance et jusqu'à la fin du mois dans lequel le droit s'éteint.
+2 En cas de décès du bénéficiaire, le droit subsiste encore pendant le mois en cours et les 3 mois suivants.
+3 La durée du droit aux allocations en cas d'incapacité de travail et d'empêchement de travailler est régie par la loi fédérale et ses dispositions d'exécution. Le Conseil d'Etat peut fixer
+par règlement la durée pendant laquelle, à l'échéance de ce droit, les allocations continuent à être versées par la caisse d'allocations familiales pour personnes sans activité instituée
+par l'article 18, alinéa 3.
 Art. 11 Paiement des allocations
 1 Les allocations familiales sont payées, en général, au bénéficiaire.
 2 Les allocations peuvent être payées, sur demande motivée, à un tiers ou à une autorité si le bénéficiaire ne les utilise pas ou risque de ne pas les utiliser pour l’entretien de l’enfant.
-Art. 12 Paiement d’allocations arriérées et restitution d’allocations perçues sans droit
-1 Le droit aux allocations familiales arriérées se prescrit par 2 ans à compter du moment où le bénéficiaire a eu connaissance de son droit à percevoir des allocations familiales, mais au
-plus tard 5 ans après la fin du mois pour lequel elles étaient dues.(3)
-2 Les allocations perçues sans droit doivent être restituées. La restitution n’est pas demandée, lorsque celui auquel elles ont été payées était de bonne foi et que ses ressources
-financières sont modestes.
-3 Le droit de demander la restitution se prescrit par 2 ans à compter du moment où la caisse d’allocations familiales a eu connaissance des faits, mais au plus tard 5 ans après le
-paiement indu. Si ce droit naît d’un acte punissable pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est alors déterminant.(3)
-
-Art. 12A(6) Allocations pour cas spéciaux
-Le fonds de compensation des allocations familiales défini à l’article 31 verse des prestations aux personnes dans le besoin, qui ont des enfants à leur charge et qui n’ont aucun droit à
-des allocations familiales ou des prestations similaires.
+3 L'allocation de formation professionnelle peut, sur demande motivée, être versée directement à l'enfant âgé de plus de 18 ans. (13)
+Art. 12(13) Prescription et restitution d'allocations perçues sans droit
+1 Le droit aux allocations familiales arriérées s'éteint 5 ans après la fin du mois pour lequel elles étaient dues.
+2 Les allocations perçues sans droit doivent être restituées. La restitution ne peut être exigée lorsque l'intéressé était de bonne foi et qu'elle le mettrait dans une situation difficile.
+3 Le droit de demander la restitution s'éteint 1 an après le moment où la caisse d'allocations familiales a eu connaissance du fait, mais au plus tard 5 ans après le versement de la
+prestation. Si la créance naît d'un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
+Art. 12A(13) Allocations pour cas spéciaux
+1 La caisse d'allocations familiales pour personnes sans activité, prévue par l'article 18, alinéa 3, verse des prestations aux personnes dans le besoin, qui ont des enfants à leur charge
+et qui n'ont aucun droit à des allocations familiales ou des prestations similaires.
+2 Elle verse également des allocations familiales pour les enfants et les jeunes en formation, domiciliés dans le canton, pour lesquels n'existe aucun bénéficiaire au sens de l'article 3
+touchant ces allocations. Ces situations ne sont pas soumises à la condition de revenu prévue par l'article 12B, alinéa 2.
 Art. 12B(6) Conditions d’octroi
 1 Toute personne, domiciliée dans le canton, dont les revenus ne dépassent pas les limites prévues à l’alinéa 2 et qui a un ou plusieurs enfants à charge, également domiciliés dans le
 canton, peut prétendre aux prestations conformément aux dispositions ci-après si cet enfant ne donne aucun droit à des allocations familiales ou à des prestations similaires.
@@ -109,6 +157,7 @@ a) la mère;
 b) le père;
 c) la personne qui assume l’entretien de l’enfant de manière prépondérante et durable.
 En cas de divorce ou de séparation judiciaire, le droit appartient à la personne qui a la garde de l’enfant.
+5 Dans les situations visées par l'article 12A, alinéa 2, il appartient au représentant légal, ou à l'enfant lorsqu'il est majeur, de faire valoir le droit aux prestations. (13)
 Art. 12C(6) Genre et montant de prestation
 Les prestations sont identiques aux prestations définies aux articles 4 et suivants.
 Art. 12D(6) Exercice du droit aux prestations
@@ -125,8 +174,9 @@ Art. 13(6) Organes d’application
 La loi sur les allocations familiales est appliquée par les différentes caisses d’allocations familiales et par le fonds cantonal de compensation des allocations familiales.
 
 Chapitre II Caisses d’allocations familiales privées
+
 Art. 14 Caisses professionnelles et interprofessionnelles
-Une caisse d’allocations familiales professionnelle ou interprofessionnelle est autorisée à appliquer la présente loi :
+1 Une caisse d’allocations familiales professionnelle ou interprofessionnelle est autorisée à appliquer la présente loi :
 a) si elle est créée par une ou plusieurs associations professionnelles ou interprofessionnelles organisées corporativement selon les règles du code civil ou du code des
 obligations suisses;
 b) si elle groupe au moins soit :
@@ -135,15 +185,18 @@ b) si elle groupe au moins soit :
 3° 100 personnes exerçant une activité indépendante;
 c) si elle offre la garantie d’une saine gestion, assurée par un conseil qui, dans les caisses groupant des employeurs, doit comprendre un nombre égal de représentants
 d’employeurs et de salariés.
+2 Sont également autorisées à appliquer la présente loi les caisses privées qui sont gérées par une caisse de compensation AVS et qui se sont préalablement annoncées au fonds
+cantonal de compensation des allocations familiales prévu par l'article 31. (13)
 Art. 15 Procédure d’autorisation
 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d’allocations familiales doivent présenter une demande écrite au Conseil d’Etat et joindre les statuts de
 la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l’article 14 sont réalisées.
-Art. 16 Dissolution d’une caisse
-1 Toute décision de dissolution doit être prise par l’organe compétent de la caisse et porté sans délai à la connaissance du Conseil d’Etat qui fixe la date de la dissolution.
-2 Lorsque l’une des conditions énumérées à l’article 14 n’est plus remplie de façon permanente ou que les organes d’une caisse se sont rendus coupables de manquements graves et
-réitérés à leurs devoirs, celle-ci est dissoute par le Conseil d’Etat.
-3 Le solde de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d’une reprise de ce solde par une autre caisse lorsqu’il y a fusion ou
-absorption.(6)
+Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation
+1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du Conseil d'Etat qui fixe la date de la fusion ou
+de la dissolution.
+2 Lorsque l'une des conditions énumérées à l'article 14 n'est plus remplie de façon permanente ou que les organes d'une caisse se sont rendus coupables de manquements graves et
+réitérés à leurs devoirs, le Conseil d'Etat retire l'autorisation de pratiquer ou dissout la caisse.
+3 L'excédent de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d'une reprise de cet excédent par une autre caisse ou par les
+associations fondatrices, pour les allocations familiales de leurs membres, lorsqu'il y a fusion ou dissolution.
 Art. 17 Contrôle et révision
 1 Les caisses doivent être contrôlées chaque année par un organe de révision neutre.
 2 La révision doit s’étendre à la comptabilité, à la gestion ainsi qu’à l’application conforme des dispositions légales.
@@ -152,17 +205,19 @@ familiales pour le canton de Genève, établis sur le modèle du plan comptable 
 4 Les caisses doivent en outre indiquer le pourcentage affecté à la couverture des frais de gestion ainsi que le nombre et le genre des allocations versées. (6)
 
 Chapitre III Caisses d’allocations familiales publiques
-Art. 18 Création – Service cantonal d’allocations familiales
-1 Est créé un service cantonal d’allocations familiales, qui est un établissement autonome de droit public rattaché administrativement à la caisse cantonale genevoise de compensation
-instituée par la loi d’application, du 13 décembre 1947, de la loi fédérale sur l’assurance-vieillesse et survivants.
-Caisse d’allocations familiales des administrations et institutions cantonales
+Art. 18(13) Création
+Service cantonal d’allocations familiales (SCAF)
 
-2 Est créée une caisse d’allocations familiales des administrations et institutions cantonales, qui est un établissement autonome de droit public rattaché administrativement au service
-cantonal d’allocations familiales, qui reçoit une indemnité pour couvrir les frais de gestion, fixée par le Conseil d’Etat.
-Caisse d’allocations familiales pour personnes sans activité
+1 Est créé un service cantonal d’allocations familiales, qui est un établissement autonome de droit public rattaché administrativement à l'office cantonal des assurances sociales, institué
+par la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002.
+Caisse d'allocations familiales des administrations et institutions cantonales (CAFAC)
 
-3 Est créée une caisse d’allocations familiales pour personnes sans activité, qui est un établissement autonome de droit public rattaché administrativement au service cantonal
-d’allocations familiales, qui reçoit une indemnité pour couvrir les frais de gestion, fixée par le Conseil d’Etat.
+2 Est créée une caisse d'allocations familiales des administrations et institutions cantonales, qui est un établissement autonome de droit public rattaché administrativement au service
+cantonal d'allocations familiales.
+Caisse d'allocations familiales pour personnes sans activité (CAFNA)
+
+3 Est créée une caisse d'allocations familiales pour personnes sans activité, qui est un établissement autonome de droit public rattaché administrativement au service cantonal
+d'allocations familiales, qui reçoit une indemnité pour couvrir les frais de gestion, fixée par le Conseil d'Etat.
 Art. 19(6)
 Art. 20 Surveillance, contrôle et révision
 1 Le conseil d'administration de l'Office cantonal des assurances sociales, institué par la loi relative à l'Office cantonal des assurances sociales, du 20 septembre 2002, exerce la
@@ -170,32 +225,31 @@ surveillance sur les caisses publiques. Il peut en confier l'exécution à la ca
 2 L’article 17 est applicable par analogie.
 
 Chapitre IV Tâches des caisses d’allocations familiales
-Art. 21(6) En général
-Les caisses calculent et perçoivent les contributions dues par leurs affiliés, déterminent et paient les allocations familiales conformément aux dispositions de la présente loi. Elles
-contrôlent que quiconque est soumis à la loi se conforme aux prescriptions.
+Art. 21(13) En général
+Il incombe aux caisses d'allocations familiales, en particulier :
+a) de fixer et verser les allocations familiales;
+b) de fixer et prélever les cotisations;
+c) de rendre et de notifier les décisions et les décisions sur opposition.
 Art. 22 Dispositions particulières
-1 Les caisses professionnelles ou interprofessionnelles appliquent la présente loi aux employeurs, aux salariés et aux personnes exerçant une activité indépendante.
-
+1 Les caisses professionnelles, interprofessionnelles ou les caisses privées qui sont gérées par une caisse de compensation AVS appliquent la présente loi aux employeurs, aux
+salariés et aux personnes exerçant une activité indépendante.(13)
 2 La caisse d’allocations familiales des administrations et institutions cantonales applique la loi aux employeurs et aux salariés.
-3 La caisse d’allocations familiales pour personnes sans activité applique la loi aux personnes sans activité lucrative ainsi qu’au personnel de maison.
+3 La caisse d'allocations familiales pour personnes sans activité applique la loi aux personnes sans activité lucrative et aux personnes dans le besoin au sens de l'article 12A. (13)
 4 Le service cantonal d’allocations familiales applique la loi aux employeurs, aux salariés et aux personnes exerçant une activité indépendante. Il veille en outre au respect de
 l’obligation de s’affilier à une caisse d’allocations familiales et tient un fichier central de tous les affiliés.
-Art. 23 Affiliation à une caisse d’allocations familiales – Employeurs
-1 Doit obligatoirement être affilié à une caisse quiconque a qualité d’employeur au sens de l’article 12 de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946,
-s’il possède un établissement stable dans le canton. L’alinéa 2 ainsi que les accords visés à l’article 45, alinéa 2, sont réservés.
-2 L’alinéa 1 n’est pas applicable aux :
-a) administrations et institutions fédérales;
-b) institutions d’intérêt public énumérées par le règlement d’exécution;
-c) employeurs étrangers et organisations internationales et intergouvernementales exempts de l’obligation de payer des cotisations en vertu de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946;
-d) employeurs de personnel de maison.
-Personnes de condition indépendante et salariés d’un employeur exempté de l’AVS
+Art. 23(13) Affiliation à une caisse d'allocations familiales
+Employeurs
 
-3 Doivent obligatoirement être affiliées à une caisse les personnes domiciliées dans le canton qui exercent une activité indépendante ou qui paient des cotisations à l’assurancevieillesse et survivants en tant que salariés d’un employeur non tenu de cotiser.
+1 Doit obligatoirement être affilié à une caisse quiconque a qualité d'employeur au sens de l'article 12 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946,
+s'il possède un établissement stable dans le canton ou, à défaut d'un tel établissement, s'il y est domicilié.
+Personnes de condition indépendante et salariés d'un employeur exempté de l'AVS
+
+2 Doivent obligatoirement être affiliées à une caisse les personnes domiciliées dans le canton qui exercent une activité indépendante ou qui paient des cotisations à l'assurancevieillesse et survivants en tant que salariés d'un employeur non tenu de cotiser.
 Art. 24 Caisse compétente
-1 Sont affiliés aux caisses d’allocations familiales professionnelles ou interprofessionnelles les employeurs visés à l’article 23, alinéa 1, qui sont membres d’une association fondatrice,
-sauf ceux mentionnés à l’alinéa 3.
-2 Sont affiliées aux caisses d’allocations familiales professionnelles ou interprofessionnelles les personnes exerçant une activité indépendante qui sont membres d’une association
-fondatrice.
+1 Sont affiliés aux caisses d'allocations familiales professionnelles, interprofessionnelles ou aux caisses privées qui sont gérées par une caisse de compensation AVS, les employeurs
+visés à l'article 23, alinéa 1, qui sont membres d'une association fondatrice, sauf ceux mentionnés à l'alinéa 3.(13)
+2 Sont affiliées aux caisses d'allocations familiales professionnelles, interprofessionnelles ou aux caisses privées qui sont gérées par une caisse de compensation AVS les personnes
+exerçant une activité indépendante qui sont membres d'une association fondatrice.(13)
 3 Sont affiliés à la caisse d’allocations familiales des administrations et institutions cantonales les administrations de l’Etat, du pouvoir judiciaire et des communes, les établissements
 d’instruction publique qui sont en tout ou en partie à la charge de l’Etat, les institutions publiques d’assistance, les établissements et fondations de droit public, ainsi que les
 établissements et entreprises de droit privé dans lesquels l’Etat a des intérêts prépondérants.
@@ -207,43 +261,41 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 survivants, applicable par analogie.
 
 Titre V Couverture financière
-Art. 26(6) Principe
-Les allocations familiales sont financées par :
+Art. 26(13) Principe
+
+1 A l'exclusion des prestations versées par la caisse d'allocations familiales pour personnes sans activité, les allocations familiales sont financées par :
 a) les contributions des employeurs;
-b) les contributions des personnes physiques tenues de s’affilier à une caisse d’allocations familiales.
+b) les contributions des personnes physiques tenues de s'affilier à une caisse d'allocations familiales.
+2 Les allocations familiales versées par la caisse d'allocations familiales pour personnes sans activité sont prises en charge par le budget de l'Etat.
 Art. 27(6) Contributions
 1 Les employeurs visés à l’article 23, alinéa 1, paient la contribution fixée en pour-cent des salaires soumis à cotisations dans l’assurance-vieillesse et survivants fédérale, versés aux
 personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton.
 2 Les personnes de condition indépendante et les salariés d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants paient la contribution fixée en pour-cent des revenus
 soumis à cotisations dans l’assurance-vieillesse et survivants jusqu’à un montant maximum de 243 000 F par année.
-3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d’un employeur exempt de l’AVS, qu’ils soient affiliés auprès d’une caisse d’allocation
-familiale privée ou publique. Ce taux est fixé chaque année, en juillet, par le Conseil d’Etat de manière à couvrir, l’année suivante, les frais découlant de l’application de la présente loi.
-4 Les contributions versées aux caisses d’allocations familiales sont affectées exclusivement :
-a) au paiement des allocations familiales;
-b) au financement des allocations d’encouragement à la formation prévues par l’article 120A de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du
-21 juin 1985, et par l’article 36A de la loi sur l’encouragement aux études, du 4 octobre 1989;
-c) à la compensation des charges effectuée par le fonds cantonal de compensation des allocations familiales;
-d) à la couverture des frais de gestion dont le taux maximal est fixé par le Conseil d’Etat;
-e) à l’approvisionnement du fonds de réserve.
+3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d'un employeur exempt de l'AVS, qu'ils soient affiliés auprès d'une caisse d'allocations
+familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d'Etat, de manièreà couvrir, l'année suivante, les frais découlant de l'application de la
+présente loi. Il correspond au moins à 1,3% et au plus à 2,5% des revenus soumis à cotisation.(13)
+4 Les contributions versées aux caisses d'allocations familiales sont affectées exclusivement :
+a) au paiement des allocations familiales, à l'exception des prestations versées aux personnes sans activité lucrative et aux personnes dans le besoin;
+b) à la compensation des charges effectuée par le fonds cantonal de compensation des allocations familiales;
+c) à la couverture des frais de gestion dont le taux est fixé par le Conseil d'Etat. (13)
 [Art. 28, 29] (6)
 Art. 30 Procédure de fixation et de perception des contributions
 1 Sous réserve des exceptions prévues par la présente loi et ses dispositions d'exécution, la loi fédérale sur l'assurance-vieillesse et survivants du 20 décembre 1946, ainsi que la loi
 fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, s'appliquent par analogie à la procédure de fixation et de perception des contributions, à leur
 réduction, ainsi qu'à la péremption du droit de réclamer des contributions arriérées dues par les employeurs et les personnes visées à l'article 27, alinéa 2.(9)
 2 (6)
-Dommage causé par l’employeur
+Dommage causé par l'employeur
 
-3 L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des prescriptions et cause ainsi un dommage à la caisse d’allocations familiales est tenu de le réparer.
-L’article 52 de la loi fédérale sur l’assurance-vieillesse et survivants s’applique par analogie.
+3 L'employeur qui, intentionnellement ou par négligence grave, n'observe pas des prescriptions et cause ainsi un dommage au fonds cantonal de compensation des allocations
+familiales ou à la caisse d'allocations familiales est tenu de le réparer. L'article 52 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, s'applique par
+analogie.(13)
 Art. 31(6) Fonds cantonal de compensation des allocations familiales
-1 Est créé, sous la dénomination de Fonds cantonal de compensation des allocations familiales, un fonds indépendant, doté de la personnalité juridique, qui est crédité ou débité de
-toutes les ressources et prestations prévues par la présente loi.
-2 Le fonds couvre prioritairement les prestations suivantes :
-a) les allocations familiales versées aux personnes sans activité lucrative;
-b) les allocations familiales versées au personnel de maison;
-c) les allocations familiales pour cas spéciaux;
-d) le financement des allocations d’encouragement à la formation;
-e) les frais de gestion.
+1 Est créé, sous la dénomination de fonds cantonal de compensation des allocations familiales, un fonds indépendant et doté de la personnalité juridique. Il est crédité ou débité de
+toutes les ressources et prestations prévues par la présente loi, à l'exception de celles concernant les personnes sans activité lucrative et les personnes dans le besoin. (13)
+2 Le fonds couvre les prestations suivantes :
+a) les allocations pour personnes actives;
+b) les frais de gestion. (13)
 3 Le fonds est géré par un conseil d’administration selon des principes semblables à ceux prévus par la législation fédérale en matière de fonds de compensation de l’AVS.
 4 Le conseil d’administration est nommé par le Conseil d’Etat. Il se compose de :
 a) 1 président désigné par le Conseil d’Etat;
@@ -252,22 +304,21 @@ des associations patronales genevoises et 2 pour la Communauté genevoise d’ac
 c) 1 représentant du département de la solidarité et de l’emploi. (10)
 5 Le fonds est exonéré des impôts cantonaux et communaux.
 6 Le contrôle périodique du fonds est assuré par l’Inspection cantonale des finances.
-7 Le Conseil d’Etat fixe par règlement les compétences et le fonctionnement du fonds de compensation et de son conseil d’administration.
-Art. 32(2) Fonds de réserve
-Les caisses d’allocations familiales mentionnées aux articles 14 et 18, alinéas 1 et 2, créent un fonds de réserve, destiné exclusivement à parer aux insuffisances temporaires de
-recettes, dont le montant correspond à trois mois au moins et six mois au plus d’allocations, calculé sur la base de celles payées au cours des deux dernières années.
+Art. 32(13) Compétences et fonctionnement du conseil d'administration du fonds cantonal de compensation
+1 Le conseil d'administration veille à l'équilibre financier du fonds de compensation en constituant une réserve adéquate de couverture des risques de fluctuation.
+2 Il est chargé de collecter les données à l'intention des autorités fédérales.
+3 Le Conseil d'Etat fixe par règlement les compétences et le fonctionnement du fonds de compensation et de son conseil d'administration.
 [Art. 33, 34] (6)
 
 Titre VI Procédure et contentieux
 Chapitre I Procédure
-
 Art. 35 Exercice du droit à l’allocation
-1 Le droit de demander les allocations familiales appartient au bénéficiaire au sens de l’article 3 ou à son représentant légal, à son conjoint ou à son partenaire enregistré, à ses parents
-ou grands-parents ainsi qu’à la personne ou à l’autorité pouvant exiger, conformément à l’article 11, que les allocations familiales lui soient versées. (12)
+1 Le droit de demander les allocations familiales appartient au bénéficiaire au sens de l'article 3 ou à son représentant légal, à son conjoint ou à son partenaire enregistré, à ses parents
+ou grands-parents ainsi qu'à la personne ou à l'autorité pouvant exiger, conformément à l'article 11, que les allocations familiales lui soient versées. (13)
 2 La demande doit être faite par écrit, sur une formule officielle, auprès de la caisse compétente pour le bénéficiaire, soit :
-a) s’il est salarié, la caisse à laquelle est affilié son employeur;
-b) s’il est de condition indépendante ou salarié d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants, la caisse à laquelle il est affilié;
-c) s’il est sans activité lucrative ou employé de maison, la caisse d’allocations familiales pour personnes sans activité.
+a) s'il est salarié, la caisse à laquelle est affilié son employeur;
+b) s'il est de condition indépendante ou salarié d'un employeur non tenu de cotiser à l'assurance-vieillesse et survivants, la caisse à laquelle il est affilié;
+c) s'il est sans activité lucrative, la caisse d'allocations familiales pour personnes sans activité. (13)
 3 Le requérant doit fournir toutes les preuves utiles.
 4 Les caisses peuvent refuser l’octroi des allocations lorsque le requérant produit, à l’appui de ses prétentions, des documents dont la valeur probante paraît insuffisante, ou s’il ne
 fournit pas, dans les délais impartis, toutes les pièces requises.
@@ -292,6 +343,7 @@ Art. 38A(9) Recours et action
 sociales, dans un délai de 30 jours à partir de leur notification.
 2 Le Tribunal cantonal des assurances sociales, saisi par la voie d'action directe, statue sur les différends entre caisses d'allocations familiales relatifs à l'application de la présente loi.
 Art. 38B(9) Révision et reconsidération
+
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou les caisses, respectivement le fonds cantonal de
 compensation des allocations familiales, découvrent subséquemment des faits nouveaux importants ou trouvent des nouveaux moyens de preuve qui ne pouvaient être produits avant.
 2 Les caisses ou le fonds cantonal de compensation des allocations familiales peuvent revenir sur les décisions ou les décisions sur opposition formellement passées en force
@@ -302,7 +354,7 @@ Art. 38C(9) Suspension des délais
 Les délais en jours ou en mois fixés par la loi, les caisses ou le fonds cantonal de compensation des allocations familiales ne courent pas :
 a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
-c) du 18 décembre au 1 er janvier inclusivement.
+c) du 18 décembre au 2 janvier inclusivement. (13)
 Art. 38D(9) Assistance juridique gratuite
 1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant les caisses.
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
@@ -318,53 +370,32 @@ Art. 40 Force de chose jugée et exécution
 sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 41(8)
 
-Titre VII Dispositions pénales
-Art. 42 Sommations et amendes
-1 Quiconque ne se conforme pas, dans les délais impartis, aux obligations découlant de la présente loi, reçoit une sommation qui le rend attentif aux conséquences de son
-inobservation et met à sa charge une taxe de 20 F à 50 F immédiatement exigible.
-2 Quiconque n’a pas donné suite à la sommation dans les quinze jours depuis sa notification reçoit une amende d’ordre de 75 F ou, en cas de récidive, de 150 F.
-3 Les sommations et prononcés d’amende doivent revêtir la forme prescrite à l’article 37 et peuvent, dans les 30 jours à partir de leur notification, être portés devant la commission de
-recours prévue à l’article 41.
-Art. 43(11) Contraventions
-1 A moins d'encourir une peine plus sévère en vertu du code pénal suisse, sera puni de l'amende celui qui :
-a) en violation de son obligation, ne s’affilie pas à une caisse d’allocations familiales;
-b) élude ou tente d’éluder le paiement des contributions;
-c) s’oppose aux contrôles prescrits pour assurer l’application de la présente loi ou les empêche;
-d) étant astreint à donner des renseignements, en fournit sciemment de faux ou d’incomplets, ou refuse d’en fournir;
-e) par des renseignements faux ou incomplets ou de toute autre manière aura obtenu, pour lui-même ou pour autrui, sur la base de la présente loi, une prestation indue.
-2 Le département de la solidarité et de l’emploi prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+Titre VII Disposition pénale(13)
+Art. 42(13)
+Art. 43(13) Disposition pénale
+L'article 23 de la loi fédérale s'applique en cas d'infraction à la présente loi.
 
-Titre VIII Dispositions transitoires et finales
+Titre VIII Dispositions finales et transitoires
 Art. 44 Droit transitoire
 1 Les caisses d’allocations familiales reconnues au sens de la législation en vigueur au 31 décembre 1996 sont considérées comme étant des caisses autorisées au sens de l’article
 15.
 2 Elles disposent d’un délai de 5 ans pour adapter leurs structure et organisation aux exigences de la présente loi, notamment de son article 14.
 3 Les dispenses de l’obligation de s’affilier accordées en vertu de l’article 11, alinéas 2 et 3, de la loi sur les allocations familiales aux salariés, du 24 juin 1961, restent valables même
 après l’entrée en vigueur de la présente loi.
-
 4 Les caisses d’allocations familiales dont les frais de gestion ne respectent pas les normes de la présente loi et de ses dispositions d’exécution disposent d’un délai de cinq ans, dès
 son entrée en vigueur, pour régulariser leur situation.
-5 Les caisses d’allocations familiales visées à l’article 32 disposent d’un délai de deux ans, dès l’entrée en vigueur de la présente loi, pour créer le fonds de réserve.
-Art. 45 Droit supplétif et dérogatoire
-1 Pour tout ce qui n'est pas expressément réglé par la présente loi, il est fait renvoi, par analogie, à la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20 décembre 1946,
-ainsi qu'à la loi fédérale sur la partie générale des assurances sociales (LPGA), du 6 octobre 2000. (9)
-Renvoi à la LAVS – Conflits de loi et de compétence
+Modification du 19 septembre 2008
 
-2 A l’effet de coordonner la législation genevoise sur les allocations familiales avec celle des autres cantons, de la Confédération, des organisations internationales établies à Genève
-ou encore avec celle de pays étrangers et de régler des conflits de compétence, le Conseil d’Etat reçoit tous pouvoirs pour conclure des accords pouvant déroger aux règles de la
-présente loi ou pour proposer aux autorités fédérales compétentes la conclusion de conventions internationales ou leur modification.
-Statut des frontaliers
-
-3 En dérogation à l’article 7, alinéa 1, l’enfant d’un travailleur frontalier a droit à l’allocation pour enfant jusqu’à la fin du mois au cours duquel il atteint l’âge de 18 ans.
-Statut des requérants d’asile
-
-4 Les requérants d’asile au bénéfice de subsides de l’assistance publique fédérale n’ont pas droit aux allocations familiales prévues par la présente loi. Pour les requérants d’asile qui ne
-perçoivent pas ou plus de subsides de l’assistance publique fédérale, le droit aux allocations familiales pour leurs enfants vivant à l’étranger est régi par l’article 84 de la loi fédérale sur
-l’asile, du 26 juin 1998, et de ses dispositions d’exécution. (9)
+5 Les réserves constituées par les caisses depuis le 1 er janvier 2002, date d'entrée en vigueur du fonds cantonal de compensation des allocations familiales, en vertu de l'article 32 de
+la loi sur les allocations familiales, du 1er mars 1996, doivent être transmises au fonds cantonal de compensation dans les 6 mois suivant l'entrée en vigueur de la présente
+modification, à l'exception d'un fonds de roulement équivalant à 1 mois de prestations.(13)
+Art. 45(13) Statut des requérants d'asile
+1 Les requérants d'asile au bénéfice de subsides de l'assistance publique fédérale n'ont pas droit aux allocations familiales prévues par la présente loi.
+2 Pour les requérants d'asile qui ne perçoivent pas ou plus de subsides de l'assistance publique fédérale, le droit aux allocations familiales pour leurs enfants vivant à l'étranger est régi
+par l'article 84 de la loi fédérale sur l'asile, du 26 juin 1998, et de ses dispositions d'exécution.
 Art. 46 Obligation de collaborer
 Les autorités administratives et judiciaires du canton et des communes, les caisses d’allocations familiales, tout comme les personnes soumises à la loi doivent collaborer gratuitement
-à sa mise en oeuvre.
+à sa mise en œuvre.
 Art. 47 Compensation
 Les créances de contributions personnelles et les créances en restitution d’allocations perçues sans droit découlant de la présente loi peuvent être compensées avec des prestations
 échues.
@@ -375,7 +406,8 @@ Sont abrogés :
 a) la loi sur les allocations familiales en faveur des salariés, du 24 juin 1961;
 b) la loi sur les allocations familiales en faveur des salariés mis à la retraite anticipée pour des raisons économiques, du 12 février 1981;
 c) la loi instituant une compensation partielle des charges entre caisses d’allocations familiales, du 17 janvier 1980;
-d) les articles 5 à 8 de la loi sur le fonds d’aide à la famille et la caisse d’allocations familiales des administrations et institutions cantonales, du 2 juillet 1955.
+d) les articles 5 à 8 de la loi sur le fonds d’aide à la famille et la caisse d’allocations familiales des administrations et institutions cantonales, du 2 juillet 1955;
+e) la loi concernant les allocations familiales aux salariés de l'agriculture et aux petits agriculteurs indépendants, du 16 novembre 1962. (13)
 Art. 50(3) Entrée en vigueur
 1 La présente loi entre en vigueur le 1 er janvier 1997, sauf les articles 2, alinéa 1, lettre b, et 28, qui entrent en vigueur le 1 er janvier 2000. Les conjoints sans activité lucrative des
 personnes qui exercent une activité indépendante ou des personnes qui paient des cotisations à l’assurance-vieillesse et survivants en tant que salariés d’un employeur exempté des
@@ -387,13 +419,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 J 5 10
 
 L sur les allocations familiales
-
-Date d'adoption
-
-Entrée en vigueur
 
 01.03.1996
 
@@ -421,6 +451,7 @@ Entrée en vigueur
 14.11.2006
 17.11.2006
 24.01.2008
+19.09.2008
 
 01.08.2003
 01.08.2003
@@ -428,6 +459,7 @@ Entrée en vigueur
 14.11.2006
 27.01.2007
 01.07.2008
+01.01.2009
 
 Modifications et commentaires :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
@@ -445,3 +477,6 @@ a. : 19, 23/4, 24/4, 28-29, 30/2, 33-34
 10. n.t. : rectification selon 7C/1, B 2 05 (31)
 11. n.t. : 43
 12. n.t. : 35/1
+13. n. : 2A, 2B, 3A, 3B, 3C, 4/4d, 7A, 11/3, 12B/5, 14/2, 49/e;
+n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26, 27/3, 27/4, 30/3, 31/1, 31/2, 32, 35/1, 35/2, 38C/c, titre VII, 43, 44/5, 45;
+a. : 9, 31/7, 42
