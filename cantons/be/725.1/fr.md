@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107674/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -234,8 +234,7 @@ m les installations agricoles mobiles telles que tunnels de plastique et install
 semblables, jusqu'à une durée de six mois;
 n
 
-les travaux effectués sur des routes, conformément à l'article 33, 4e alinéa, lettres b et c
-de la loi sur la construction et l'entretien des routes [RSB 732.11];
+... [Abrogée le 4. 6. 2008]
 
 o
 
@@ -268,6 +267,7 @@ protection ou sis dans des zones protégées.
 3 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 29. 10. 1997] et le service compétent de la Direction des travaux publics, des
+
 transports et de l'énergie [Teneur du 29. 10. 1997] publient des recommandations sur la manière de
 disposer les capteurs sans porter atteinte aux sites et au paysage. Les organisations spécialisées doivent
 être entendues.
@@ -354,14 +354,14 @@ la décision sur la conformité à l'affectation de la zone de constructions hor
 
 k
 
-la dérogation au sens des articles 26 ou 28 de la loi sur les constructions [RSB 721.0] ou de
-l'article 66 de la loi sur la construction et l'entretien des routes [RSB 732.11]. [Ancienne lettre i]
+la dérogation au sens des articles 26 ou 28 de la loi sur les constructions ou de l’article 81 de la
+loi du 4 juin 2008 sur les routes (LR) [RSB 732.11]. [Temeur du 4. 6. 2008]
 
 2 La compétence d'octroyer le permis de construire passe de la petite commune au préfet ou à la préfète
 
 lorsqu'un projet requiert une étude d'impact sur l'environnement ou que sa réalisation revient à plus d'un
-
 million de francs. La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut
+
 adapter ce montant à l'indice des coûts de la construction.
 3 Si elle n'est pas manifestement compétente, la petite commune remet au préfet ou à la préfète une
 
@@ -1383,3 +1383,5 @@ du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 fév
 concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
 concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
 2007
+4.6.2008 D
+ROB 08–132; en vigueur dès le 1. 1. 2009

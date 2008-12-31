@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107674/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -222,8 +222,7 @@ m mobile Einrichtungen der Landwirtschaft wie Plastiktunnel und ähnliche Einric
 einer Dauer von sechs Monaten,
 n
 
-Arbeiten an Strassen nach Artikel 33 Absatz 4 Buchstaben b und c des Strassenbaugesetzes
-[BSG 732.11],
+... [Aufgehoben am 4. 6. 2008]
 
 o
 
@@ -249,8 +248,8 @@ Energiekollektoren
 
 an Gebäuden angebracht oder als kleine Nebenanlagen zu Gebäuden installiert werden. Absatz 2 bleibt
 vorbehalten.
-
 2 In Schutzgebieten und an Schutzobjekten sind Energiekollektoren immer baubewilligungspflichtig.
+
 3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] und die
 
 zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 1997] geben gemeinsam
@@ -339,12 +338,13 @@ vom 25. 11. 2004]
 
 k
 
-die Ausnahme nach Artikel 26 oder 28 des Baugesetzes [BSG 721.0] oder nach Artikel 66 des
-Strassenbaugesetzes [BSG 732.11]. [Entspricht dem bisherigen Buchstaben i]
+die Ausnahme nach Artikel 26 oder 28 des Baugesetzes [BSG 721.0] oder nach Artikel 81 des
+Strassengesetzes vom 4. Juni 2008 (SG [BSG 732.11]). [Fassung vom 4. 6. 2008]
 
 2 Die Baubewilligungskompetenz der kleinen Gemeinden entfällt und die Regierungsstatthalterin oder der
 
 Regierungsstatthalter ist zuständig, wenn das Vorhaben eine Umweltverträglichkeitsprüfung erfordert oder
+
 die Baukosten eine Million Franken übersteigen. Die Justiz-, Gemeinde- und Kirchendirektion kann diesen
 Betrag dem Baukostenindex anpassen.
 3 Ist sie nicht offensichtlich selbst zuständig, stellt die kleine Gemeinde der Regierungsstatthalterin oder
@@ -1347,3 +1347,5 @@ November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen
 November 1876 betreffend das Begräbniswesen, des Dekretes vom 10. Februar 1970 über das
 Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren
 (Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.
+4.6.2008 D
+BAG 08–132, in Kraft am 1. 1. 2009
