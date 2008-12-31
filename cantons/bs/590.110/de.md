@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.110"
 title: "Verordnung betreffend die Feuerwehr des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-12-25"
-source: "https://www.lexfind.ch/tolv/10090/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2770"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ SG 590.100.
 am 30. 10. 2004).
 
 1
-1. 1. 2006 72
+1. 1. 2009 81
 
 590.110
 
@@ -69,19 +69,12 @@ Einvernehmen mit dem Gemeinderat ernannt. Sie sollen womöglich in
 der betreffenden Gemeinde wohnen.
 Besoldung
 § 6.2) Die Angehörigen der Bezirksfeuerwehr werden für ihre Dienstleistungen gemäss nachstehenden Ansätzen besoldet:
-a) bei Übungen, pro Stunde . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 20.–
-b) bei Ernstfalleinsätzen, pro Stunde . . . . . . . . . . . . . . . . . Fr. 35.–
-c) bei Sicherheitswachen, pro Vorstellung/Abend . . . . . . Fr. 50.–
-d) bei Instruktionsdiensten
-– Kursleiter und Klassenlehrer, pro Tag . . . . . . . . . . . . Fr. 250.–
-– Teilnehmer, pro Tag . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 100.–
+a) bei Übungen und bei geplanten Einsätzen, pro Stunde CHF 20
+b) bei Ernstfalleinsätzen, pro Stunde . . . . . . . . . . . . . . . . CHF 35
+c) als Kursteilnehmerin oder Kursteilnehmer an kantonalen Kursen, pro Tag . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 200
 2
-Die jährlichen Wiederholungskurse gelten als Übungen. Als Instruktionskurse gelten insbesondere die Teilnahme an Einführungskursen
-und Fachkursen sowie die Absolvierung der Unteroffiziers- und Offiziersschule.
-3
-Im Ernstfall wird pro Einsatz mindestens ein Sold von zwei Stunden
-ausbezahlt; angebrochene Stunden sind aufzurunden. Bei Instruktionsdiensten, die weniger als einen Tag lang dauern, ist die Tagespauschale
-anteilsmässig zu kürzen.
+Im Ernstfall wird pro Einsatz mindestens ein Sold von einer Stunde
+ausbezahlt; angebrochene Stunden sind auf eine ganze Stunde aufzurunden.
 Funktionsvergütungen
 § 7.3) Pro Jahr werden folgende Funktionsvergütungen ausbezahlt:
 Kommandant Bezirksfeuerwehr . . . . . . . . . . . . . . . . . . . CHF 3000.–
@@ -96,11 +89,11 @@ Zugführer Stellvertreter . . . . . . . . . . . . . . . . . . . . . . . . . . CH
 Feldweibel und Fourier . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 700.–
 Gruppenführer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 400.–
 Gruppenführer Stellvertreter . . . . . . . . . . . . . . . . . . . . . . CHF 300.–
+
 2)
 
-§ 6: Abs. 1 Einleitungssatz, sowie lit. c, Abs. 2 und 3 in der Fassung des RRB
-vom 20. 9. 1988 (wirksam seit 1. 1. 1989); Abs. 1 lit. a, lit. b und lit. d in der Fassung des RRB vom 26. 10. 2004 (wirksam seit 1. 1. 2004, publiziert am 30. 10.
-2004).
+§ 6 in der Fassung des RRB vom 21. 4. 2009 (wirksam seit 1. 1. 2009, publiziert
+am 25. 4. 2009).
 3)
 § 7 in der Fassung des RRB vom 26. 10. 2004 (wirksam seit 1. 1. 2004, publiziert
 am 30. 10. 2004).
@@ -148,7 +141,7 @@ Einführungskurs
 mindestens vier Tage dauernden kantonalen Einführungskurses.
 
 3
-1. 1. 2006 72
+1. 1. 2009 81
 
 590.110
 
@@ -226,4 +219,4 @@ Diese Verordnung ist zu publizieren; sie tritt rückwirkend auf den
 § 21 in der Fassung des RRB vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
 
 5
-1. 1. 2006 72
+1. 1. 2009 81
