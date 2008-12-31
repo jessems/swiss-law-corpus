@@ -5,599 +5,323 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/378"
 title: "Verordnung vom 9. Juni 2006 über die Betriebswachen von Kernanlagen (VBWK)"
 short: "VBWK"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-378-20060701-de-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2006-378-20090101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Betriebswachen von Kernanlagen
-
 732.143.2
+
+Verordnung<br>über die Betriebswachen von Kernanlagen
 
 (VBWK)
-vom 9. Juni 2006 (Stand am 27. Juni 2006)
+
+vom 9. Juni 2006 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 22 Absatz 2 Buchstabe b und 23 Absatz 2
-des Kernenergiegesetzes vom 21. März 20031,
+
+gestützt auf die Artikel 22 Absatz 2 Buchstabe b und 23 Absatz 2<br>des Kernenergiegesetzes vom 21. März 2003[^1],
+
 verordnet:
 
-1. Abschnitt: Gegenstand
-Art. 1
-Diese Verordnung regelt die Aufgaben und Befugnisse der Betriebswachen von
-Kernanlagen (Betriebswachen), deren Ausrüstung und Bewaffnung, die Organisation der Betriebswachen und Fremdwachen und die Anforderungen an die Qualifikation und Eignung der Angehörigen der Betriebswachen.
+# 1. Abschnitt: Gegenstand
 
-2. Abschnitt: Aufgaben und Befugnisse der Betriebswachen
-Art. 2
+###### Art. 1
 
-Aufgaben
+Diese Verordnung regelt die Aufgaben und Befugnisse der Betriebswachen von Kernanlagen (Betriebswachen), deren Ausrüstung und Bewaffnung, die Organisation der Betriebswachen und Fremdwachen und die Anforderungen an die Qualifikation und Eignung der Angehörigen der Betriebswachen.
 
-1 Die Betriebswachen haben insbesondere folgende Aufgaben:
+# 2. Abschnitt: Aufgaben und Befugnisse der Betriebswachen
 
-a.
+###### Art. 2 Aufgaben
 
-Sie sichern die Kernanlagen vor unbefugten Einwirkungen und verhindern,
-dass Unbefugte auf das Sicherungsareal eindringen.
+<sup>1</sup>
 
-b.
+Die Betriebswachen haben insbesondere folgende Aufgaben:
 
-Sie bedienen technische Sicherungseinrichtungen und überprüfen deren
-Funktionsfähigkeit.
+- a. Sie sichern die Kernanlagen vor unbefugten Einwirkungen und verhindern, dass Unbefugte auf das Sicherungsareal eindringen.
+- b. Sie bedienen technische Sicherungseinrichtungen und überprüfen deren Funktionsfähigkeit.
+- c. Sie überprüfen, bewerten und bearbeiten Meldungen und Alarme.
+- d. Sie alarmieren die Polizei und die Rettungskräfte.
+- e. Sie weisen die Polizei und die Rettungsdienste in die Kernanlagen ein.
 
-c.
+<sup>2</sup> Sie bewachen und überwachen die Kernanlagen im 24-Stunden Betrieb.
 
-Sie überprüfen, bewerten und bearbeiten Meldungen und Alarme.
+###### Art. 3 Befugnisse
 
-d.
+<sup>1</sup>
 
-Sie alarmieren die Polizei und die Rettungskräfte.
+Die Betriebswachen sind befugt, auf dem Sicherungsareal:
 
-e.
+- a. die Identität von Personen festzustellen;
+- b. Personen und Fahrzeuge zu durchsuchen;
+- c. Gegenstände sicherzustellen;
+- d. Personen bis zum Eintreffen der Polizei festzuhalten;
+- e. körperlichen Zwang anzuwenden;
+- f. die persönlichen Waffen einzusetzen;
+- g. Ordnungsdienstmittel einzusetzen;
+- h. Überwachungskameras einzusetzen.
 
-Sie weisen die Polizei und die Rettungsdienste in die Kernanlagen ein.
+<sup>2</sup>
 
-2 Sie bewachen und überwachen die Kernanlagen im 24-Stunden Betrieb.
+Die Massnahmen nach Absatz 1 dürfen nur angeordnet und vollzogen werden, wenn:
 
-AS 2006 2471
-1
-SR 732.1
+- a. sie zur Erfüllung der Aufgabe notwendig und geeignet sind;
+- b. sie nicht zu einem Nachteil führen, der zum angestrebten Erfolg in einem erkennbaren Missverhältnis steht; und
+- c. keine milderen Massnahmen zur Verfügung stehen.
 
-1
+###### Art. 4 Feststellung der Identität von Personen
 
-732.143.2
-Art. 3
+Kann die Identität einer Person nur mit erheblichen Schwierigkeiten festgestellt werden oder bestehen erhebliche Zweifel an der Richtigkeit der Angaben oder an der Echtheit der Ausweispapiere, so ist die Person den zuständigen Polizeiorganen zu übergeben.
 
-Energie
+###### Art. 5 Durchsuchungen
 
-Befugnisse
+<sup>1</sup> Personen können durchsucht werden, wenn sie Waffen oder andere gefährliche Gegenstände auf sich tragen oder verdächtigt werden, solche zu tragen. Die Personendurchsuchung umfasst die Durchsuchung der Kleider, beschränkt sich jedoch auf die Abtastung der Oberfläche des Körpers.
 
-1 Die Betriebswachen sind befugt, auf dem Sicherungsareal:
+<sup>2</sup> Grundsätzlich dürfen Durchsuchungen von Personen nur von Personen des gleichen Geschlechts vorgenommen werden. Bei unmittelbar drohender Gefahr oder bei Zustimmung der betroffenen Person kann die Durchsuchung ausnahmsweise auch von einer Person des anderen Geschlechts vorgenommen werden.
 
-a.
+<sup>3</sup> Sachen, insbesondere Fahrzeuge, können durchsucht werden, wenn der Verdacht besteht, dass sie oder deren Inhalt die Sicherheit von Personen oder Kernanlagen gefährden.
 
-die Identität von Personen festzustellen;
+###### Art. 6 Sicherstellung von Gegenständen
 
-b.
+<sup>1</sup>
 
-Personen und Fahrzeuge zu durchsuchen;
+Gegenstände können sichergestellt werden, wenn:
 
-c.
+- a. von ihnen eine Gefahr für Personen oder Kernanlagen ausgeht;
+- b. mit ihnen eine strafbare Handlung gegen Personen oder Kernanlagen begangen wurde;
+- c. sie zur Begehung einer strafbaren Handlung bestimmt sind oder waren.
 
-Gegenstände sicherzustellen;
+<sup>2</sup> Über die sichergestellten Gegenstände ist ein Verzeichnis anzulegen. Dieses enthält mindestens die Bezeichnung der sichergestellten Gegenstände, die Zuordnung zum Besitzer sowie Grund, Ort und Zeit der Massnahme.
 
-d.
+<sup>3</sup> Die sichergestellten Gegenstände sind der Polizei zu übergeben.
 
-Personen bis zum Eintreffen der Polizei festzuhalten;
+###### Art. 7 Vorläufiges Festhalten, Anwendung von körperlichem Zwang
 
-e.
+<sup>1</sup>
 
-körperlichen Zwang anzuwenden;
+Personen können festgehalten werden, wenn sie:
 
-f.
+- a. die Sicherheit von Personen oder Kernanlagen gefährden; oder
+- b. bei der Begehung eines Vergehens oder Verbrechens gegen Personen oder Kernanlagen ertappt werden oder unmittelbar danach flüchten.
 
-die persönlichen Waffen einzusetzen;
+<sup>2</sup> Festgehaltene Personen dürfen gefesselt werden, wenn sie Widerstand leisten oder wenn Gefahr besteht, dass sie fliehen, andere Personen angreifen oder sich selber verletzen. Zulässig sind Handschellen und Fesselungsbänder. Untersagt sind Mittel, die die Atemwege beeinträchtigen.
 
-g.
+<sup>3</sup> Bei der Anwendung von körperlichem Zwang muss der körperlichen Verfassung und dem Alter der betroffenen Person Rechnung getragen werden. Körperverletzungen und Atmungseinschränkungen sind nach Möglichkeit zu vermeiden.
 
-Ordnungsdienstmittel einzusetzen;
+<sup>4</sup> Werden Personen bei der Anwendung von körperlichem Zwang verletzt, muss Hilfe geleistet und nötigenfalls für ärztlichen Beistand gesorgt werden.
 
-h.
+<sup>5</sup> Festgehaltene Personen sind unverzüglich der Polizei zu übergeben.
 
-Überwachungskameras einzusetzen.
+###### Art. 8 Einsatz der Waffen
 
-2 Die Massnahmen nach Absatz 1 dürfen nur angeordnet und vollzogen werden,
+<sup>1</sup> Jeder Angehörige der Betriebswache ist für den Einsatz seiner Waffe persönlich verantwortlich.
 
-wenn:
-a.
+<sup>2</sup>
 
-sie zur Erfüllung der Aufgabe notwendig und geeignet sind;
+Schusswaffen dürfen nur eingesetzt werden, wenn:
 
-b.
+- a. die Betriebswache oder andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden; oder
+- b. Einrichtungen gefährdet werden, welche bei deren Beschädigung oder Ausfall die Sicherheit der Kernanlage ernsthaft beeinträchtigen.
 
-sie nicht zu einem Nachteil führen, der zum angestrebten Erfolg in einem
-erkennbaren Missverhältnis steht; und
+<sup>3</sup> Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es zulassen.
 
-c.
+<sup>4</sup> Mit einem gezielten Schuss darf nur die Angriffsunfähigkeit angestrebt werden.
 
-keine milderen Massnahmen zur Verfügung stehen.
+<sup>5</sup> Bei unverhältnismässiger Gefährdung unbeteiligter Dritter ist auf den Schusswaffengebrauch zu verzichten.
 
-Art. 4
+<sup>6</sup> Dem durch Waffengebrauch Verletzten ist der nötige Beistand zu leisten.
 
-Feststellung der Identität von Personen
+<sup>7</sup> Jeder Fall von Waffengebrauch ist den Polizeibehörden und dem Eidgenössischem Nuklearsicherheitsinspektorat (ENSI) unverzüglich zu melden.[^2]
 
-Kann die Identität einer Person nur mit erheblichen Schwierigkeiten festgestellt
-werden oder bestehen erhebliche Zweifel an der Richtigkeit der Angaben oder an
-der Echtheit der Ausweispapiere, so ist die Person den zuständigen Polizeiorganen
-zu übergeben.
-Art. 5
+<sup>8</sup> Die eingesetzten Waffen sind für die Untersuchung sicherzustellen. Dem Spurenschutz ist die nötige Beachtung zu schenken.
 
-Durchsuchungen
+###### Art. 9 Sicherungsrelevantes Vorgelände
 
-1 Personen können durchsucht werden, wenn sie Waffen oder andere gefährliche
+<sup>1</sup> Die Betriebswachen können in Absprache mit der Polizei des Standortkantons auf dem sicherungsrelevanten Vorgelände Massnahmen nach Artikel 3 Absatz 1 Buchstaben a–f und h ergreifen.
 
-Gegenstände auf sich tragen oder verdächtigt werden, solche zu tragen. Die Personendurchsuchung umfasst die Durchsuchung der Kleider, beschränkt sich jedoch auf
-die Abtastung der Oberfläche des Körpers.
-2 Grundsätzlich dürfen Durchsuchungen von Personen nur von Personen des gleichen Geschlechts vorgenommen werden. Bei unmittelbar drohender Gefahr oder bei
-Zustimmung der betroffenen Person kann die Durchsuchung ausnahmsweise auch
-von einer Person des anderen Geschlechts vorgenommen werden.
-3 Sachen, insbesondere Fahrzeuge, können durchsucht werden, wenn der Verdacht
+<sup>2</sup> Das ENSI bezeichnet nach Anhörung der Polizei und des Inhabers der Bau- oder der Betriebsbewilligung für die Kernanlage (Bewilligungsinhaber) das sicherungsrelevante Vorgelände.[^3]
 
-besteht, dass sie oder deren Inhalt die Sicherheit von Personen oder Kernanlagen
-gefährden.
+# 3. Abschnitt: Ausrüstung und Bewaffnung der Betriebswachen
 
-2
+###### Art. 10 Ausrüstung und Bewaffnung
 
-Betriebswachen von Kernanlagen
+<sup>1</sup> Die Betriebswachen verrichten ihren Dienst uniformiert. Sie müssen als Wachen klar erkennbar sein.
 
-Art. 6
+<sup>2</sup> Die zulässige Ausrüstung und Bewaffnung der Betriebswachen ist im Anhang Ziffer 1 und 2 geregelt.
 
-732.143.2
+<sup>3</sup> Die Beschaffung von neuen Waffentypen ist vorgängig dem ENSI zu melden.[^4]
 
-Sicherstellung von Gegenständen
+###### Art. 11 Ordnungsdienstmittel
 
-1 Gegenstände können sichergestellt werden, wenn:
+<sup>1</sup> Die zulässigen Ordnungsdienstmittel für den Interventionsfall auf dem Sicherungsareal sind im Anhang Ziffer 3 geregelt.
 
-a.
+<sup>2</sup> Die Wachgruppenchefs oder -chefinnen oder deren Stellvertreter oder Stellvertreterinnen entscheiden über den Einsatz von Ordnungsdienstmittel; ausgenommen bleiben Notwehr bzw. Notwehrhilfe.
 
-von ihnen eine Gefahr für Personen oder Kernanlagen ausgeht;
+<sup>3</sup> Die Beschaffung von neuen Typen von Ordnungsdienstmitteln ist vorgängig dem ENSI zu melden.[^5]
 
-b.
+###### Art. 12 Diensthunde
 
-mit ihnen eine strafbare Handlung gegen Personen oder Kernanlagen begangen wurde;
+<sup>1</sup> Die Betriebswachen können Diensthunde einsetzen.
 
-c.
+<sup>2</sup> Die Diensthunde dürfen nur eingesetzt werden, wenn die Hundeführer und Hundeführerinnen und die Diensthunde die geforderten Prüfungen der schweizerischen kynologischen Gesellschaft, des schweizerischen Polizeihundeführervereins oder des Militärhundeführervereins erfüllen.
 
-sie zur Begehung einer strafbaren Handlung bestimmt sind oder waren.
+# 4. Abschnitt: Organisation der Betriebswachen, Fremdwachen
 
-2 Über die sichergestellten Gegenstände ist ein Verzeichnis anzulegen. Dieses ent-
+###### Art. 13 Organisation
 
-hält mindestens die Bezeichnung der sichergestellten Gegenstände, die Zuordnung
-zum Besitzer sowie Grund, Ort und Zeit der Massnahme.
-3 Die sichergestellten Gegenstände sind der Polizei zu übergeben.
+<sup>1</sup> Die Betriebswachen bestehen aus dem Chef oder der Chefin der Betriebswache, den Wachgruppenchefs oder -chefinnen und den Wächtern oder Wächterinnen.
 
-Art. 7
+<sup>2</sup> Der Chef oder die Chefin der Betriebswache organisiert die Betriebswache und leitet deren Einsatz.
 
-Vorläufiges Festhalten, Anwendung von körperlichem Zwang
+<sup>3</sup> Der Wachgruppenchef oder die Wachgruppenchefin führt die Wachgruppe im Schichtdienst nach Auftrag des Chefs oder der Chefin der Betriebswache.
 
-1 Personen können festgehalten werden, wenn sie:
+<sup>4</sup> Das ENSI legt für jede Kernanlage den minimalen Wachbestand der Betriebswachen pro Schicht fest.[^6]
 
-a.
+###### Art. 14 Fremdwachen
 
-die Sicherheit von Personen oder Kernanlagen gefährden; oder
+<sup>1</sup> Die Betriebswachen können mit externem Wachpersonal (Fremdwachen) verstärkt werden, insbesondere bei Revision und Stillstand der Kernanlagen.
 
-b.
+<sup>2</sup> Die Fremdwachen verrichten ihren Dienst unbewaffnet.
 
-bei der Begehung eines Vergehens oder Verbrechens gegen Personen oder
-Kernanlagen ertappt werden oder unmittelbar danach flüchten.
+<sup>3</sup> Das ENSI wird beauftragt, den Einsatz von Fremdwachen in einer Richtlinie zu regeln.[^7]
 
-2 Festgehaltene Personen dürfen gefesselt werden, wenn sie Widerstand leisten oder
+# 5. Abschnitt: Qualifikation und Eignung der Angehörigen der Betriebswachen
 
-wenn Gefahr besteht, dass sie fliehen, andere Personen angreifen oder sich selber
-verletzen. Zulässig sind Handschellen und Fesselungsbänder. Untersagt sind Mittel,
-die die Atemwege beeinträchtigen.
-3 Bei der Anwendung von körperlichem Zwang muss der körperlichen Verfassung
+###### Art. 15 Anforderungen an die Angehörigen der Betriebswachen
 
-und dem Alter der betroffenen Person Rechnung getragen werden. Körperverletzungen und Atmungseinschränkungen sind nach Möglichkeit zu vermeiden.
-4 Werden Personen bei der Anwendung von körperlichem Zwang verletzt, muss
+<sup>1</sup>
 
-Hilfe geleistet und nötigenfalls für ärztlichen Beistand gesorgt werden.
-5 Festgehaltene Personen sind unverzüglich der Polizei zu übergeben.
+Der Chef oder die Chefin der Betriebswache muss über folgende Qualifikation verfügen:
 
-Art. 8
+- a. eine abgeschlossene Berufsausbildung mit eidgenössischem Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 2002[^8] oder einen gleichwertigen ausländischen Ausbildungsabschluss;
+- b. vertiefte Kenntnisse im Sicherungsbereich;
+- c. persönliche und gesundheitliche Eignung für diese Funktion.
 
-Einsatz der Waffen
+<sup>2</sup>
 
-1 Jeder Angehörige der Betriebswache ist für den Einsatz seiner Waffe persönlich
+Der Wachgruppenchef oder die Wachgruppenchefin muss über folgende Qualifikation verfügen:
 
-verantwortlich.
-2 Schusswaffen dürfen nur eingesetzt werden, wenn:
+- a. eine abgeschlossene Berufsausbildung mit eidgenössischem Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 2002 oder einen gleichwertigen ausländischen Ausbildungsabschluss;
+- b. Kenntnisse im Sicherungsbereich;
+- c. persönliche und gesundheitliche Eignung für diese Funktion.
 
-a.
+<sup>3</sup>
 
-die Betriebswache oder andere Personen mit einem gefährlichen Angriff
-unmittelbar bedroht oder gefährlich angegriffen werden; oder
+Der Betriebswächter oder die Betriebswächterin muss über folgende Qualifikation verfügen:
 
-b.
+- a. eine abgeschlossene Berufsausbildung mit eidgenössischem Berufsattest gemäss Berufsbildungsgesetz vom 13. Dezember 2002 oder einen gleichwertigen ausländischen Ausbildungsabschluss;
+- b. persönliche und gesundheitliche Eignung für diese Funktion.
 
-Einrichtungen gefährdet werden, welche bei deren Beschädigung oder Ausfall die Sicherheit der Kernanlage ernsthaft beeinträchtigen.
+<sup>4</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^9]
 
-3 Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der
+###### Art. 16 Persönliche Eignung
 
-Zweck und die Umstände es zulassen.
-4 Mit einem gezielten Schuss darf nur die Angriffsunfähigkeit angestrebt werden.
+<sup>1</sup> Die Überprüfung der persönlichen Eignung dient dem Nachweis, dass die für die Wächtertätigkeit nötigen Anforderungen an die Persönlichkeit erfüllt sind, wie hinterfragende selbstkritische Grundhaltung, Sorgfalt, Teamfähigkeit und Führungskompetenz.
 
-3
+<sup>2</sup> Eine vom Bewilligungsinhaber bezeichnete Stelle beurteilt die persönliche Eignung. Sie leitet die Beurteilung an den Bewilligungsinhaber weiter. Dieser nimmt die Beurteilung in seine Dokumentation nach Artikel 37 der Verordnung vom 9. Juni 2006[^10] über die Anforderungen an das Personal von Kernanlagen (VAPK) auf.
 
-732.143.2
+<sup>3</sup> Der Bewilligungsinhaber entscheidet aufgrund der Beurteilung über die persönliche Eignung und hält das Ergebnis in der Dokumentation fest.
 
-Energie
+<sup>4</sup> Er beurteilt periodisch die persönliche Eignung und hält das Ergebnis in der Dokumentation fest.
 
-5 Bei unverhältnismässiger Gefährdung unbeteiligter Dritter ist auf den Schusswaf-
+<sup>5</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^11]
 
-fengebrauch zu verzichten.
-6 Dem durch Waffengebrauch Verletzten ist der nötige Beistand zu leisten.
-7 In jedem Fall von Waffengebrauch ist den Polizeibehörden und dem Bundesamt
+###### Art. 17 Gesundheitliche Eignung
 
-für Energie (Bundesamt) unverzüglich Meldung zu erstatten.
-8 Die eingesetzten Waffen sind für die Untersuchung sicherzustellen. Dem Spuren-
+<sup>1</sup> Die Überprüfung der gesundheitlichen Eignung dient dem Nachweis, dass die für die Wächtertätigkeit nötigen gesundheitlichen Voraussetzungen erfüllt sind, wie ausreichendes Wahrnehmungsvermögen, Schichtdiensttauglichkeit und keine Abhängigkeit von psychotropen Substanzen.
 
-schutz ist die nötige Beachtung zu schenken.
-Art. 9
+<sup>2</sup> Ein Vertrauensarzt oder eine Vertrauensärztin der Suva untersucht jährlich im Rahmen der arbeitsmedizinischen Vorsorgeuntersuchungen die gesundheitliche Eignung der Angehörigen der Betriebswachen. Er oder sie leitet das Ergebnis der Untersuchungen an die Suva weiter.
 
-Sicherungsrelevantes Vorgelände
+<sup>3</sup> Die Suva entscheidet über die gesundheitliche Eignung und teilt das Ergebnis ihres Entscheides dem Bewilligungsinhaber schriftlich mit. Dieser nimmt die Mitteilung in seine Dokumentation nach Artikel 37 VAPK[^12] auf.
 
-1 Die Betriebswachen können in Absprache mit der Polizei des Standortkantons auf
+<sup>4</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^13]
 
-dem sicherungsrelevanten Vorgelände Massnahmen nach Artikel 3 Absatz 1 Buchstaben a–f und h ergreifen.
-2 Das Bundesamt bezeichnet nach Anhörung der Polizei und des Inhabers der Bau-
+# 6. Abschnitt: Datenschutz
 
-oder Betriebsbewilligung für die Kernanlage (Bewilligungsinhaber) das sicherungsrelevante Vorgelände.
+###### Art. 18
 
-3. Abschnitt: Ausrüstung und Bewaffnung der Betriebswachen
-Art. 10
+<sup>1</sup> Das ENSI kann Personendaten, insbesondere auch besonders schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992[^14] über den Datenschutz, von Angehörigen der Betriebswachen bearbeiten, soweit es diese zur Erfüllung seiner Aufgaben nach dieser Verordnung benötigt, um zu prüfen, ob die Anforderungen an die Angehörigen der Betriebswachen erfüllt sind.[^15]
 
-Ausrüstung und Bewaffnung
+<sup>2</sup>
 
-1 Die Betriebswachen verrichten ihren Dienst uniformiert. Sie müssen als Wachen
+Es bearbeitet folgende Personendaten:
 
-klar erkennbar sein.
-2 Die zulässige Ausrüstung und Bewaffnung der Betriebswachen ist im Anhang
+- a. die Staatsangehörigkeit;
+- b. das Geburtsdatum;
+- c. die Wohnadresse;
+- d. Aus- und Weiterbildungen;
+- e. Berufserfahrung;
+- f. Beurteilung der persönlichen Eignung;
+- g. die Feststellung der gesundheitlichen Eignung.
 
-Ziffer 1 und 2 geregelt.
-3 Die Beschaffung von neuen Waffentypen ist vorgängig dem Bundesamt zu mel-
+<sup>3</sup> Es wird beauftragt, die Massnahmen zum Schutz der elektronischen Daten gegen den Zugriff Dritter in einer Richtlinie zu regeln.
 
-den.
-Art. 11
+<sup>4</sup> Die Personendaten werden nach dem Zeitpunkt, zu dem die betroffene Person die Stelle verlässt, die Funktion aufgibt oder den Auftrag abschliesst, noch zehn Jahre sicher aufbewahrt. Nach Ablauf dieser Frist werden sie vernichtet, soweit sie nicht vom Bundesarchiv übernommen werden.
 
-Ordnungsdienstmittel
+# 7. Abschnitt: Zusammenarbeit mit den Kantonen
 
-1 Die zulässigen Ordnungsdienstmittel für den Interventionsfall auf dem Sicherungs-
+###### Art. 19
 
-areal sind im Anhang Ziffer 3 geregelt.
-2 Die Wachgruppenchefs oder -chefinnen oder deren Stellvertreter oder Stellvertre-
+<sup>1</sup> Die Bewilligungsinhaber treffen mit den kantonalen Polizeibehörden die erforderlichen organisatorischen Absprachen, insbesondere über die Kommunikationsmittel, Anmarschwege, Infrastruktur und Handlungen der Betriebswachen bis zum Eintreffen eines polizeilichen Einsatzleiters.
 
-terinnen entscheiden über den Einsatz von Ordnungsdienstmittel; ausgenommen
-bleiben Notwehr bzw. Notwehrhilfe.
-3 Die Beschaffung von neuen Typen von Ordnungsdienstmitteln ist vorgängig dem
+<sup>2</sup> Sie haben die Polizei mit den Anlagen sowie Änderungen der Sicherungsmassnahmen vertraut zu machen.
 
-Bundesamt zu melden.
+<sup>3</sup> Die Polizei ist periodisch in Übungen der Betriebswachen oder in Sicherungsnotfallübungen miteinzubeziehen.
 
-4
+<sup>4</sup> Im Interventionsfall liegt die Einsatzleitung in Belangen der Sicherung bei der Polizei. Der Einsatzleiter spricht die vorgesehenen Massnahmen mit dem Notfallstab des Kernkraftwerkes ab.
 
-Betriebswachen von Kernanlagen
+# 8. Abschnitt: Schlussbestimmungen
 
-Art. 12
+###### Art. 20 Übergangsbestimmung
 
-732.143.2
+Auf Mitarbeiterinnen und Mitarbeitern der Betriebswachen, die bei Inkrafttreten dieser Verordnung in einer Kernanlage tätig waren, ist Artikel 15 Absatz 1 Buchstabe a, 2 Buchstabe a und 3 Buchstabe a nicht anwendbar.
 
-Diensthunde
-
-1 Die Betriebswachen können Diensthunde einsetzen.
-2 Die Diensthunde dürfen nur eingesetzt werden, wenn die Hundeführer und Hunde-
-
-führerinnen und die Diensthunde die geforderten Prüfungen der schweizerischen
-kynologischen Gesellschaft, des schweizerischen Polizeihundeführervereins oder
-des Militärhundeführervereins erfüllen.
-
-4. Abschnitt: Organisation der Betriebswachen, Fremdwachen
-Art. 13
-
-Organisation
-
-1 Die Betriebswachen bestehen aus dem Chef oder der Chefin der Betriebswache,
-
-den Wachgruppenchefs oder -chefinnen und den Wächtern oder Wächterinnen.
-2 Der Chef oder die Chefin der Betriebswache organisiert die Betriebswache und
-
-leitet deren Einsatz.
-3 Der
-
-Wachgruppenchef oder die Wachgruppenchefin führt die Wachgruppe im
-Schichtdienst nach Auftrag des Chefs oder der Chefin der Betriebswache.
-
-4 Das
-
-Bundesamt legt für jede Kernanlage den minimalen Wachbestand der
-Betriebswachen pro Schicht fest.
-Art. 14
-
-Fremdwachen
-
-1 Die Betriebswachen können mit externem Wachpersonal (Fremdwachen) verstärkt
-
-werden, insbesondere bei Revision und Stillstand der Kernanlagen.
-2 Die Fremdwachen verrichten ihren Dienst unbewaffnet.
-3 Das Bundesamt wird beauftragt, den Einsatz von Fremdwachen in einer Richtlinie
-
-zu regeln.
-
-5. Abschnitt:
-Qualifikation und Eignung der Angehörigen der Betriebswachen
-Art. 15
-
-Anforderungen an die Angehörigen der Betriebswachen
-
-1 Der Chef oder die Chefin der Betriebswache muss über folgende Qualifikation
-
-verfügen:
-
-2
-
-a.
-
-eine abgeschlossene Berufsausbildung mit eidgenössischem Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 20022 oder einen
-gleichwertigen ausländischen Ausbildungsabschluss;
-
-b.
-
-vertiefte Kenntnisse im Sicherungsbereich;
-
-c.
-
-persönliche und gesundheitliche Eignung für diese Funktion.
-SR 412.10
-
-5
-
-732.143.2
-
-Energie
-
-2 Der Wachgruppenchef oder die Wachgruppenchefin muss über folgende Qualifika-
-
-tion verfügen:
-a.
-
-eine abgeschlossene Berufsausbildung mit eidgenössischem Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 2002 oder einen gleichwertigen ausländischen Ausbildungsabschluss;
-
-b.
-
-Kenntnisse im Sicherungsbereich;
-
-c.
-
-persönliche und gesundheitliche Eignung für diese Funktion.
-
-3 Der Betriebswächter oder die Betriebswächterin muss über folgende Qualifikation
-
-verfügen:
-a.
-
-eine abgeschlossene Berufsausbildung mit eidgenössischem Berufsattest
-gemäss Berufsbildungsgesetz vom 13. Dezember 2002 oder einen gleichwertigen ausländischen Ausbildungsabschluss;
-
-b.
-
-persönliche und gesundheitliche Eignung für diese Funktion.
-
-4 Das Bundesamt entscheidet im Einzelfall über die Gleichwertigkeit ausländischer
-
-Ausbildungsabschlüsse.
-Art. 16
-
-Persönliche Eignung
-
-1 Die Überprüfung der persönlichen Eignung dient dem Nachweis, dass die für die
-
-Wächtertätigkeit nötigen Anforderungen an die Persönlichkeit erfüllt sind, wie
-hinterfragende selbstkritische Grundhaltung, Sorgfalt, Teamfähigkeit und Führungskompetenz.
-2 Eine vom Bewilligungsinhaber bezeichnete Stelle beurteilt die persönliche Eig-
-
-nung. Sie leitet die Beurteilung an den Bewilligungsinhaber weiter. Dieser nimmt
-die Beurteilung in seine Dokumentation nach Artikel 37 der Verordnung vom 9. Juni
-20063 über die Anforderungen an das Personal von Kernanlagen (VAPK) auf.
-3 Der Bewilligungsinhaber entscheidet aufgrund der Beurteilung über die persön-
-
-liche Eignung und hält das Ergebnis in der Dokumentation fest.
-4 Er
-
-beurteilt periodisch die persönliche Eignung und hält das Ergebnis in der
-Dokumentation fest.
-
-5 Das Bundesamt kann in die Dokumentation Einsicht nehmen.
-
-Art. 17
-
-Gesundheitliche Eignung
-
-1 Die Überprüfung der gesundheitlichen Eignung dient dem Nachweis, dass die für
-
-die Wächtertätigkeit nötigen gesundheitlichen Voraussetzungen erfüllt sind, wie
-ausreichendes Wahrnehmungsvermögen, Schichtdiensttauglichkeit und keine
-Abhängigkeit von psychotropen Substanzen.
-
-3
-
-6
-
-SR 732.143.1
-
-Betriebswachen von Kernanlagen
-
-732.143.2
-
-2 Ein Vertrauensarzt oder eine Vertrauensärztin der Suva untersucht jährlich im
-
-Rahmen der arbeitsmedizinischen Vorsorgeuntersuchungen die gesundheitliche
-Eignung der Angehörigen der Betriebswachen. Er oder sie leitet das Ergebnis der
-Untersuchungen an die Suva weiter.
-3 Die Suva entscheidet über die gesundheitliche Eignung und teilt das Ergebnis ihres
-
-Entscheides dem Bewilligungsinhaber schriftlich mit. Dieser nimmt die Mitteilung
-in seine Dokumentation nach Artikel 37 VAPK4 auf.
-4 Das Bundesamt kann in die Dokumentation Einsicht nehmen.
-
-6. Abschnitt: Datenschutz
-Art. 18
-1 Das Bundesamt kann Personendaten, insbesondere auch besonders schützenswerte
-
-Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 19925 über den Datenschutz von Angehörigen der Betriebswachen bearbeiten, soweit es diese zur Erfüllung seiner Aufgaben nach dieser Verordnung benötigt, um zu prüfen, ob die Anforderungen an die Angehörigen der
-Betriebswachen erfüllt sind.
-2 Es bearbeitet folgende Personendaten:
-
-a.
-
-die Staatsangehörigkeit;
-
-b.
-
-das Geburtsdatum;
-
-c.
-
-die Wohnadresse;
-
-d.
-
-Aus- und Weiterbildungen;
-
-e.
-
-Berufserfahrung;
-
-f.
-
-Beurteilung der persönlichen Eignung;
-
-g.
-
-die Feststellung der gesundheitlichen Eignung.
-
-3 Es wird beauftragt, die Massnahmen zum Schutz der elektronischen Daten gegen
-
-den Zugriff Dritter in einer Richtlinie zu regeln.
-4 Die Personendaten werden nach dem Zeitpunkt, zu dem die betroffene Person die
-
-Stelle verlässt, die Funktion aufgibt oder den Auftrag abschliesst, noch zehn Jahre
-sicher aufbewahrt. Nach Ablauf dieser Frist werden sie vernichtet, soweit sie nicht
-vom Bundesarchiv übernommen werden.
-
-4
-5
-
-SR 732.143.1
-SR 235.1
-
-7
-
-732.143.2
-
-Energie
-
-7. Abschnitt: Zusammenarbeit mit den Kantonen
-Art. 19
-1 Die Bewilligungsinhaber treffen mit den kantonalen Polizeibehörden die erforder-
-
-lichen organisatorischen Absprachen, insbesondere über die Kommunikationsmittel,
-Anmarschwege, Infrastruktur und Handlungen der Betriebswachen bis zum Eintreffen eines polizeilichen Einsatzleiters.
-2 Sie haben die Polizei mit den Anlagen sowie Änderungen der Sicherungsmass-
-
-nahmen vertraut zu machen.
-3 Die Polizei ist periodisch in Übungen der Betriebswachen oder in Sicherungs-
-
-notfallübungen miteinzubeziehen.
-4 Im Interventionsfall liegt die Einsatzleitung in Belangen der Sicherung bei der
-
-Polizei. Der Einsatzleiter spricht die vorgesehenen Massnahmen mit dem Notfallstab
-des Kernkraftwerkes ab.
-
-8. Abschnitt: Schlussbestimmungen
-Art. 20
-
-Übergangsbestimmung
-
-Auf Mitarbeiterinnen und Mitarbeitern der Betriebswachen, die bei Inkrafttreten
-dieser Verordnung in einer Kernanlage tätig waren, ist Artikel 15 Absatz 1 Buchstabe a, 2 Buchstabe a und 3 Buchstabe a nicht anwendbar.
-Art. 21
-
-Inkrafttreten
+###### Art. 21 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
-8
-
-732.143.2
-
-Betriebswachen von Kernanlagen
-
 Anhang
+
 (Art. 10 Abs. 2 und 11 Abs. 1)
 
-1. Bewaffnung
+# 1. Bewaffnung
+
 Die Betriebswachen können über folgende Bewaffnung verfügen:
-–
 
-persönliche Schusswaffen;
+- – persönliche Schusswaffen;
+- – Polizeimehrzweckstock oder Einsatzstock;
+- – Reizstoffspray;
+- – andere nichtletale Waffen.
 
-–
+# 2. Ausrüstung
 
-Polizeimehrzweckstock oder Einsatzstock;
-
-–
-
-Reizstoffspray;
-
-–
-
-andere nichtletale Waffen.
-
-2. Ausrüstung
 Die Betriebswachen können insbesondere über folgende Ausrüstung verfügen:
-–
 
-Handschellen und Fesselungsbänder;
+- – Handschellen und Fesselungsbänder;
+- – Schutzwesten;
+- – Funkgeräte;
+- – gepanzerte Fahrzeuge.
 
-–
+# 3. Ordnungsdienstmittel
 
-Schutzwesten;
-
-–
-
-Funkgeräte;
-
-–
-
-gepanzerte Fahrzeuge.
-
-3. Ordnungsdienstmittel
 Die Betriebswachen können mit folgenden Ordnungsdienstmittel ausgerüstet werden:
-–
 
-Ordnungsdienstausrüstung;
+- – Ordnungsdienstausrüstung;
+- – Mehrzweckwerfer mit Gummischrot;
+- – Reizstoffsprays in Grosspackungen.
 
-–
-
-Mehrzweckwerfer mit Gummischrot;
-
-–
-
-Reizstoffsprays in Grosspackungen.
-
-9
-
-732.143.2
-
-10
-
-Energie
+[^1]: SR 732.1
+[^2]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^3]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^4]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^5]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^6]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^7]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^8]: SR 412.10
+[^9]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^10]: SR 732.143.1
+[^11]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^12]: SR 732.143.1
+[^13]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^14]: SR 235.1
+[^15]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
