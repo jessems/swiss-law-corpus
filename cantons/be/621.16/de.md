@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.16"
 title: "Verordnung über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/131940/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23488"
 format: "pdf"
 ---
@@ -84,6 +84,15 @@ genügend erfüllt, erfolgt eine Korrektur des bilanzierten Gewinns oder Verlust
 
 Gewinn oder Verlust und die sich allenfalls ergebenden Korrekturbuchungen. Diese werden im
 nachfolgenden Rechnungsjahr im Rahmen des Geschäftsberichts ausgewiesen.
+Art. 3b [Eingefügt am 3. 9. 2008]
+3. Limitierung des Übertrags
+1 Der definitiv zu übertragende Gewinn oder Verlust darf jährlich zehn Prozent des Saldos des
+
+genehmigten Voranschlags der Finanz- und Betriebsbuchhaltung nicht übersteigen.
+2 Die Bilanzpositionen der Einlagen im Konto «Rücklagen Globalbudgetbereiche » dürfen insgesamt
+
+zwanzig Prozent des Saldos des genehmigten Voranschlags der Finanz- und Betriebsbuchhaltung nicht
+übersteigen.
 Art. 4
 Finanzinformationssystem (FIS)
 Die Pädagogische Hochschule übernimmt das Finanzinformationssystem des Kantons Bern (FIS).
@@ -127,6 +136,7 @@ Organisationseinheiten der Pädagogischen Hochschule übertragen.
 Gesetzgebung über die Steuerung von Finanzen und Leistungen.
 Art. 9
 Inkasso, Zahlungsverkehr, Vermögensverwaltung und Allgemeine Geschäftsbedingungen
+
 1 Die Rektorin oder der Rektor regelt Inkasso, Zahlungsverkehr und Vermögensverwaltung der Drittmittel
 
 der Pädagogischen Hochschule.
@@ -135,7 +145,6 @@ der Pädagogischen Hochschule.
 Pädagogischen Hochschule und deren Organisationseinheiten mit Dritten.
 Art. 10
 ... [Aufgehoben am 3. 9. 2008]
-
 Art. 11 [Fassung vom 3. 9. 2008]
 Rechnungslegung und Berichterstattung
 Die Rechnungslegung und Berichterstattung der Pädagogischen Hochschule erfolgt nach den
@@ -145,7 +154,8 @@ Art. 12
 Folgende Erlasse werden geändert:
 1. Verordnung vom 15. Oktober 2003 über die Besondere Rechnung der Berner Fachhochschule
 [BSG 621.13]:
-2. Verordnung vom 15. Oktober 2003 über die Besondere Rechnung der Universität [BSG 621.14]:
+2. Verordnung vom 15. Oktober 2003 über die Besondere Rechnung der Universität [Aufgehoben
+durch V vom 12. 9. 2012 über die Universität, BSG 436.111.1] :
 Art. 13
 Inkrafttreten
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft.
@@ -158,4 +168,4 @@ Anhang
 BAG 06–61, in Kraft am 1. 1. 2006
 Änderungen
 3.9.2008 V
-BAG 08–101, in Kraft am 1. 12. 2008
+BAG 08–101, in Kraft am 1. 12. 2008 bzw. 1. 1. 2009 (Art. 3b)

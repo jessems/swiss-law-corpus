@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.16"
 title: "Verordnung über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/131940/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23488"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ format: "pdf"
 Ordonnance
 sur le compte spécial de la Haute école pédagogique germanophone
 Le Conseil-exécutif du canton de Berne,
-vu l’article 36, alinéa 2 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP [RSB
+vu l'article 36, alinéa 2 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP [RSB
 620.0]) et les articles 48, 49, 50 et 61, alinéa 2 de la loi du 8 septembre 2004 sur la Haute école
 pédagogique germanophone (LHEP [RSB 436.91]),
-sur proposition de la Direction de l’instruction publique,
+sur proposition de la Direction de l'instruction publique,
 arrête:
 
-Article premier
+Art. 1
 Objet et droit applicable
 1 La présente ordonnance régit le compte spécial de la Haute école pédagogique.
 2 Le compte spécial de la Haute école pédagogique est soumis à la législation cantonale sur les finances
@@ -83,6 +83,16 @@ corrigés.
 
 définitif du bénéfice ou de la perte à reporter et sur les écritures de correction devant éventuellement être
 passées. Celles-ci sont présentées dans l’exercice suivant dans le cadre du rapport de gestion.
+Art. 3b [Introduit le 3. 9. 2008]
+3. Limitation du report
+1 Le montant définitif du bénéfice ou de la perte à reporter ne peut dépasser chaque année plus de dix
+
+pour cent du solde du budget approuvé au titre de la comptabilité financière et de la comptabilité
+analytique d’exploitation.
+2 Les postes du bilan concernant les attributions au compte «Réserves des domaines de l’enveloppe
+
+budgétaire» ne peuvent dépasser au total 20 pour cent du solde du budget approuvé au titre de la
+comptabilité financière et de la comptabilité analytique d’exploitation.
 Art. 4
 Système d’informations financières (FIS)
 La Haute école pédagogique utilise le système d’informations financières (FIS) du canton de Berne.
@@ -126,6 +136,7 @@ aux unités d’organisation de la Haute école pédagogique par voie de règlem
 3 Les compétences ordinaires en matière d’autorisation de dépenses au sens de la Constitution cantonale
 
 et de la législation sur le pilotage des finances et des prestations s’appliquent aux investissements.
+
 Art. 9
 Recouvrement, exécution des paiements, gestion du patrimoine et conditions générales
 1 Le recteur ou la rectrice règle le recouvrement, l’exécution des paiements et la gestion du patrimoine
@@ -135,7 +146,6 @@ des contributions octroyées par des tiers à la Haute école pédagogique.
 
 Haute école pédagogique et de ses unités administratives avec des tiers.
 Art. 10
-
 ... [Abrogé le 3. 9. 2008]
 Art. 11 [Teneur du 3. 9. 2008]
 Présentation des comptes et compte rendu
@@ -143,11 +153,12 @@ La présentation des comptes et le compte rendu de la Haute école pédagogique 
 établis conformément aux consignes en matière de controlling de la Direction de l’instruction publique et
 aux consignes en matière de processus de la Direction des finances.
 Art. 12
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 15 octobre 2003 sur le compte spécial de la Haute école spécialisée bernoise
 [RSB 621.13]:
-2. Ordonnance du 15 octobre 2003 sur le compte spécial de l’Université [RSB 621.14]:
+2. Ordonnance du 15 octobre 2003 sur le compte spécial de l'Université [Abrogée par O du 12. 9.
+2012 sur l'Université (OUni); RSB 436.111.1]:
 Art. 13
 Entrée en vigueur
 La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 2006.
@@ -160,4 +171,4 @@ Appendice
 ROB 06–61; en vigueur dès le 1. 1. 2006
 Modification
 3.9.2008 O
-ROB 08–101; en vigueur dès le 1. 12. 2008
+ROB 08–101; en vigueur dès le 1. 12. 2008 et le 1. 1. 2009 (art. 3b)
