@@ -3,404 +3,213 @@ jurisdiction: "LU"
 number: "541d"
 title: "Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern"
 lang: "de"
-version: "2005-03-15"
-source: "https://www.lexfind.ch/tolv/52556/de"
+version: "2009-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/541d/versions/2151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9881"
-format: "pdf"
+format: "lexwork"
 ---
 
-Promotionsordnung
-der Fakultät I für Römisch-katholische Theologie der Universität Luzern
-vom 23. Januar 2002*
+541d
+
+Promotionsordnung<br>der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+
+vom 23.01.2002 (Stand 01.01.2009)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 200 0 1 ,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Grundsatz
+###### § 1 Grundsatz
 
-Die Fakultät I für Römisch-katholische Theologie der Universität Luzern (nachfolgend Fakultät) verleiht
-den akademischen Grad einer Doktorin oder eines Doktors der Theologie (Dr. theol.) aufgrund von
-Promotionsleistungen oder ehrenhalber.
-1
+<sup>1</sup> Die Fakultät I für Römisch-katholische Theologie der Universität Luzern (nachfolgend Fakultät) verleiht den akademischen Grad einer Doktorin oder eines Doktors der Theologie (Dr. theol.) aufgrund von Promotionsleistungen oder ehrenhalber.
 
-Die zu erbringenden Promotionsleistungen setzen sich zusammen aus dem Promotionsstudium, der
-Dissertation, dem Doktorexamen und der Publikation.
-2
+<sup>2</sup> Die zu erbringenden Promotionsleistungen setzen sich zusammen aus dem Promotionsstudium, der Dissertation, dem Doktorexamen und der Publikation.
 
-§2
-1
+###### § 2 Zulassungsbedingungen
 
-Zulassungsbedingungen
+<sup>1</sup> Zum Promotionsverfahren wird zugelassen, wer die folgenden Voraussetzungen erfüllt:
 
-Zum Promotionsverfahren wird zugelassen, wer die folgenden Voraussetzungen erfüllt:
+- a. mindestens mit dem Gesamtprädikat «magna cum laude» bestandener Masterabschluss in römisch-katholischer Theologie oder anderer gleichwertiger Abschluss,
+- b. Absolvierung eines theologischen Promotionsstudiums von mindestens vier Semestern,
+- c. Einreichung einer Dissertation in dreifacher Ausfertigung,
+- d. \* Immatrikulation in der Regel während der Dauer des gesamten Promotionsstudiums,
+- e . \* …
 
-a. mindestens mit dem Gesamtprädikat «magna cum laude» bestandener Masterabschluss in römischkatholischer Theologie oder anderer gleichwertiger Abschluss,
-b. Absolvierung eines theologischen Promotionsstudiums von mindestens vier Semestern,
-c.
+<sup>2</sup> Kandidatinnen oder Kandidaten können zu zusätzlichen Sprachstudien verpflichtet werden.
 
-Einreichung einer Dissertation in dreifacher Ausfertigung,
+<sup>3</sup> In begründeten Ausnahmefällen kann die Fakultätsversammlung Kandidatinnen und Kandidaten zum Promotionsverfahren zulassen, die nicht alle Zulassungsvoraussetzungen erfüllen. Die Fakultätsversammlung kann ihnen Ergänzungs- oder Ersatzleistungen auferlegen.
 
-d. Immatrikulation in der Regel während der Dauer des gesamten Promotionsstudiums, 2
-Unterabsatz e 2
+###### § 3 Fakultätsversammlung
 
-2
+<sup>1</sup> Die Fakultätsversammlung beschliesst im Zusammenhang mit Promotionsverfahren mit den Stimmen ihrer promovierten Mitglieder.
 
-Kandidatinnen oder Kandidaten können zu zusätzlichen Sprachstudien verpflichtet werden.
+<sup>2</sup> Sie erlässt Weisungen zum Promotionsstudium und -verfahren.
 
-In begründeten Ausnahmefällen kann die Fakultätsversammlung Kandidatinnen und Kandidaten zum
-Promotionsverfahren zulassen, die nicht alle Zulassungsvoraussetzungen erfüllen. Die Fakultätsversammlung
-kann ihnen Ergänzungs- oder Ersatzleistungen auferlegen.
-3
+###### § 4 Bewertungen
 
-§3
+<sup>1</sup> Prüfungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen, halben oder Viertel-Noten bewertet.
 
-Fakultätsversammlung
+<sup>2</sup> Den einzelnen Noten entsprechen die folgenden Wertungen:
 
-Die Fakultätsversammlung beschliesst im Zusammenhang mit Promotionsverfahren mit den Stimmen ihrer
-promovierten Mitglieder.
-1
+| Note | Wertung |
+|---|---|
+| 6 | sehr gut |
+| 5 | gut |
+| 4 | genügend |
+| 3 | ungenügend |
+| 2 | schwach |
+| 1 | sehr schwach |
 
-2
+###### § 5 Bestehen, Nichtbestehen und Wiederholen
 
-Sie erlässt Weisungen zum Promotionsstudium und -verfahren.
+<sup>1</sup> Zum Bestehen einer Prüfung oder zur Wertung einer schriftlichen Arbeit muss mindestens die Note 4 erzielt werden.
 
-§4
+<sup>2</sup> Bei Nichtbestehen kann jede einzelne Prüfung einmal wiederholt werden.
 
-Bewertungen
+<sup>3</sup> Eine als ungenügend beurteilte Dissertation kann innert einer von der Fakultätsversammlung festgelegten Frist überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt.
 
-Prüfungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen, halben oder Viertel-Noten
-bewertet.
-1
+<sup>4</sup> Promovierende haben das Recht, in die Prüfungsakten Einsicht zu nehmen.
 
-2
+###### § 6 Unkorrektheiten
 
-Den einzelnen Noten entsprechen die folgenden Wertungen:
+<sup>1</sup> Wird die Dissertation nicht in allen Teilen selbständig von der oder dem Studierenden verfasst, wird sie endgültig abgelehnt. Wird die Täuschung erst nach Beendigung der Studien entdeckt, kann der verliehene Titel entzogen werden.
 
-6
+# 2 Promotionsleistungen und Promotion
 
-sehr gut
+###### § 7 Promotionsstudium
 
-5
+<sup>1</sup> Im Rahmen des Promotionsstudiums hat die oder der Studierende aktiv und regelmässig an Seminarien und Forschungskolloquien aus dem Bereich der theologischen Fächer teilzunehmen.
 
-gut
+<sup>2</sup> Es sind zu besuchen:
 
-4
+- a. drei Lehrveranstaltungen nach dem Abschluss des Masterstudiums als Vollstudium,
+- b. vier Lehrveranstaltungen nach dem Abschluss des Masterstudiums als Hauptfach-Nebenfach-Studium mit Nebenfach Ergänzungstheologie im Bachelor- oder im Masterstudium,
+- c. fünf Lehrveranstaltungen nach dem Abschluss des Masterstudiums als Hauptfach-Nebenfach-Studium mit anderen Nebenfächern als Ergänzungstheologie im Bachelor- und im Masterstudium.
 
-genügend
+<sup>3</sup> Die aktive und regelmässige Teilnahme ist durch Testate zu belegen.
 
-3
+###### § 8 Dissertation
 
-ungenügend
+<sup>1</sup> Die Dissertation ist eine selbständig verfasste Forschungsarbeit im Bereich der Theologie, die wissenschaftlichen Ansprüchen genügt. Sie darf weder veröffentlicht noch in einem anderen Promotionsverfahren ganz oder in wesentlichen Teilen vorgelegt worden sein.
 
-2
+<sup>2</sup> Die Dissertation ist in der Regel in deutscher Sprache abzufassen. Die Dekanin oder der Dekan kann die Abfassung in einer anderen Sprache gestatten.
 
-schwach
+<sup>3</sup> Die Dekanin oder der Dekan beauftragt nach Beschlussfassung der Fakultätsversammlung zwei Mitglieder der Fakultät mit Erst- und Zweitgutachten. Mit dem Zweitgutachten kann auch ein Mitglied einer anderen Fakultät betraut werden. Die Fakultätsversammlung entscheidet auf Antrag der beiden Gutachterinnen oder Gutachter, gegebenenfalls unter Berücksichtigung weiterer Gutachten und Stellungnahmen, über Annahme und Benotung der Dissertation.
 
-1
+###### § 9 Doktorexamen
 
-sehr schwach
+<sup>1</sup> Nach Annahme der Dissertation durch die Fakultätsversammlung wird die Doktorandin oder der Doktorand in folgenden Fächern geprüft:
 
-§5
+- a. im Promotionsfach,
+- b. in zwei Wahlfächern in je verschiedenen Bereichen.
 
-Bestehen, Nichtbestehen und Wiederholen
+<sup>2</sup> Zur Wahl gemäss Absatz 1b stehen folgende Fächer:
 
-Zum Bestehen einer Prüfung oder zur Wertung einer schriftlichen Arbeit muss mindestens die Note 4 erzielt
-werden.
-1
+- a. biblischer Bereich: Exegese des Alten Testaments, Exegese des Neuen Testaments, Judaistik,
+- b. historischer Bereich: Kirchengeschichte des Altertums und Patristik, Kirchengeschichte des Mittelalters und der Neuzeit,
+- c. systematischer Bereich: Fundamentaltheologie, Dogmatik, Theologische Ethik,
+- d. praktischer Bereich: Kirchenrecht/Staatskirchenrecht, Pastoraltheologie, Religionspädagogik/Katechetik, Liturgiewissenschaft,
+- e. philosophischer Bereich: Systematische (Theoretische) Philosophie und Geschichte der Philosophie, Praktische Philosophie.
 
-2
+<sup>3</sup> Die gewählten Fächer gemäss Absatz 1b müssen sich vom Promotionsfach unterscheiden.
 
-Bei Nichtbestehen kann jede einzelne Prüfung einmal wiederholt werden.
+###### § 10 Abnahme des Examens
 
-Eine als ungenügend beurteilte Dissertation kann innert einer von der Fakultätsversammlung festgelegten
-Frist überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend
-bewertet, ist die Arbeit endgültig abgelehnt.
-3
+<sup>1</sup> Das Doktorexamen wird durch Professorinnen und Professoren bzw. Privatdozentinnen und Privatdozenten abgenommen. Die Fakultätsversammlung bestimmt die Prüfungskommission, deren Vorsitz die Dekanin oder der Dekan führt. Im Verhinderungsfall kann diese oder dieser sich durch eine Professorin oder einen Professor der Fakultät vertreten lassen.
 
-4
+<sup>2</sup> Die Dauer und die Durchführung des Doktorexamens werden in einer Wegleitung umschrieben.
 
-Promovierende haben das Recht, in die Prüfungsakten Einsicht zu nehmen.
+<sup>3</sup> Wird vor der Prüfung nichts anderes bekannt gegeben, ist die Prüfungssprache Deutsch. Auf Antrag der Kandidatin oder des Kandidaten kann die Examinatorin oder der Examinator eine andere Prüfungssprache bewilligen. Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
 
-§6
+<sup>4</sup> Der Verlauf der Prüfungen wird in einem Protokoll festgehalten.
 
-Unkorrektheiten
+<sup>5</sup> Auf Antrag der Kandidatin oder des Kandidaten wird das Doktorexamen öffentlich durchgeführt.
 
-Wird die Dissertation nicht in allen Teilen selbständig von der oder dem Studierenden verfasst, wird sie
-endgültig abgelehnt. Wird die Täuschung erst nach Beendigung der Studien entdeckt, kann der verliehene
-Titel entzogen werden.
+###### § 11 Publikation
 
-II. Promotionsleistungen und Promotion
-§7
+<sup>1</sup> Die Dissertation ist innerhalb von zwei Jahren nach erfolgreichem Abschluss des Promotionsverfahrens zu veröffentlichen. Abweichungen der publizierten Fassung gegenüber dem eingereichten Manuskript sind von der Dekanin oder vom Dekan zu genehmigen. Die Anzahl der bei der Fakultät abzugebenden Pflichtexemplare wird durch die Fakultätsversammlung festgelegt.
 
-Promotionsstudium
+###### § 12 Abschluss
 
-Im Rahmen des Promotionsstudiums hat die oder der Studierende aktiv und regelmässig an Seminarien und
-Forschungskolloquien aus dem Bereich der theologischen Fächer teilzunehmen.
-1
+<sup>1</sup> Nach Ablieferung der Pflichtexemplare erfolgt die Promotion zur Doktorin oder zum Doktor der Theologie.
 
-2
+<sup>2</sup> Das Gesamtprädikat der Promotion berechnet sich als Durchschnitt aus der zweifach gewichteten Note der Prüfung im Promotionsfach, den einfach gewichteten Noten der Prüfungen in den beiden Wahlfächern und der sechsfach gewichteten Note der Dissertation.
 
-Es sind zu besuchen:
+<sup>3</sup> Über die erbrachten Promotionsleistungen wird ein Zeugnis ausgestellt. Es wird von der Dekanin oder vom Dekan unterzeichnet.
 
-a.
+<sup>4</sup> Nach dem erfolgreichen Abschluss des Promotionsverfahrens darf bis zum Abschluss der Promotion der Titel einer Doktorin designata oder eines Doktor designatus (Dr. des.) geführt werden.
 
-drei Lehrveranstaltungen nach dem Abschluss des Masterstudiums als Vollstudium,
+<sup>5</sup> Über die Promotion erteilt die Fakultät eine mit der Unterschrift der Dekanin oder des Dekans versehene Doktor-Urkunde.
 
-b. vier Lehrveranstaltungen nach dem Abschluss des Masterstudiums als Hauptfach-Nebenfach-Studium
-mit Nebenfach Ergänzungstheologie im Bachelor- oder im Masterstudium,
-c. fünf Lehrveranstaltungen nach dem Abschluss des Masterstudiums als Hauptfach-Nebenfach-Studium
-mit anderen Nebenfächern als Ergänzungstheologie im Bachelor- und im Masterstudium.
+###### § 13 Gesamtprädikat
 
-3
+<sup>1</sup> Als Gesamtprädikat wird verliehen bei einem Notendurchschnitt von
 
-Die aktive und regelmässige Teilnahme ist durch Testate zu belegen.
+- a. 4,00–4,49: rite (genügend),
+- b. 4,50–4,99: cum laude (mit Erfolg),
+- c. 5,00–5,49: magna cum laude (mit grossem Erfolg),
+- d. 5,50–6,00: summa cum laude (ausgezeichnet).
 
-§8
+# 3 Ehrendoktortitel
 
-Dissertation
+###### § 14
 
-Die Dissertation ist eine selbständig verfasste Forschungsarbeit im Bereich der Theologie, die
-wissenschaftlichen Ansprüchen genügt. Sie darf weder veröffentlicht noch in einem anderen
-Promotionsverfahren ganz oder in wesentlichen Teilen vorgelegt worden sein.
-1
+<sup>1</sup> Die Fakultät kann Personen, die sich durch besondere wissenschaftliche Leistungen auf dem Gebiet der Theologie oder durch besondere Verdienste um die theologische Wissenschaft oder in gesellschaftlich-kirchlichen Bereichen ausgezeichnet haben, zur Doktorin oder zum Doktor der Theologie ehrenhalber ernennen.
 
-Die Dissertation ist in der Regel in deutscher Sprache abzufassen. Die Dekanin oder der Dekan kann die
-Abfassung in einer anderen Sprache gestatten.
-2
+<sup>2</sup> Die Verleihung wird von der Dekanin oder vom Dekan auf Vorschlag einer Professorin oder eines Professors der Fakultät beantragt. Die gesamte Fakultätsversammlung beschliesst, ob auf den Antrag eingetreten wird. Die Verleihung erfolgt durch Beschluss der promovierten Mitglieder der Fakultätsversammlung. Beide Beschlüsse erfordern eine Mehrheit von zwei Dritteln der anwesenden stimmberechtigten Mitglieder.
 
-Die Dekanin oder der Dekan beauftragt nach Beschlussfassung der Fakultätsversammlung zwei Mitglieder
-der Fakultät mit Erst- und Zweitgutachten. Mit dem Zweitgutachten kann auch ein Mitglied einer anderen
-Fakultät betraut werden. Die Fakultätsversammlung entscheidet auf Antrag der beiden Gutachterinnen oder
-Gutachter, gegebenenfalls unter Berücksichtigung weiterer Gutachten und Stellungnahmen, über Annahme
-und Benotung der Dissertation.
-3
+# 4 Schlussbestimmungen
 
-§9
+###### § 15 Gebühren
 
-Doktorexamen
+<sup>1</sup> Die Prüfungsgebühren sowie die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen (Schulgeldverordnung)[^2].
 
-Nach Annahme der Dissertation durch die Fakultätsversammlung wird die Doktorandin oder der Doktorand
-in folgenden Fächern geprüft:
-1
+###### § 16 Rechtsmittel
 
-a.
+<sup>1</sup> Gegen Entscheide der Prüfungskommission, der Dekanin oder des Dekans, der Fakultätsversammlung und weiterer Universitätsorgane kann nach den Bestimmungen des Universitätsgesetzes[^3] und des Gesetzes über die Verwaltungsrechtspflege[^4] beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
-im Promotionsfach,
+<sup>2</sup> Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 30 Tage. \*
 
-b. in zwei Wahlfächern in je verschiedenen Bereichen.
+###### § 17 Aufhebung bisherigen Rechts
 
-2
+<sup>1</sup> Die Akademische Studien- und Prüfungsordnung der Theologischen Fakultät Luzern zur Erlangung des Grades eines Lizentiaten und eines Doktors der Theologie vom 24. Januar 1984[^5] wird aufgehoben.
 
-Zur Wahl gemäss Absatz 1b stehen folgende Fächer:
+###### § 18 Übergangsbestimmung
 
-a.
+<sup>1</sup> Wer das Promotionsstudium der Theologie vor Inkrafttreten dieser Promotionsordnung begonnen hat, kann das Studium wahlweise nach der neuen oder der bisherigen Ordnung abschliessen.
 
-biblischer Bereich: Exegese des Alten Testaments, Exegese des Neuen Testaments, Judaistik,
+###### § 19 Inkrafttreten
 
-b. historischer Bereich: Kirchengeschichte des Altertums und Patristik, Kirchengeschichte des Mittelalters
-und der Neuzeit,
-c.
+<sup>1</sup> Die Promotionsordnung tritt am 1. März 2002 in Kraft. Sie ist zu veröffentlichen.
 
-systematischer Bereich: Fundamentaltheologie, Dogmatik, Theologische Ethik,
+G 2002 84
 
-d. praktischer Bereich: Kirchenrecht/Staatskirchenrecht, Pastoraltheologie, Religionspädagogik/Katechetik,
-Liturgiewissenschaft,
-e. philosophischer Bereich: Systematische (Theoretische) Philosophie und Geschichte der Philosophie,
-Praktische Philosophie.
+# Änderungstabelle - nach Paragraf
 
-3
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 23.01.2002 | 01.03.2002 | Erstfassung | G 2002 84 |
+| § 2 Abs. 1, d. | 19.01.2005 | 15.03.2005 | geändert | G 2005 19 |
+| § 2 Abs. 1, e . | 19.01.2005 | 15.03.2005 | aufgehoben | G 2005 19 |
+| § 16 Abs. 2 | 29.04.2009 | 01.01.2009 | geändert | G 2009 154 |
 
-Die gewählten Fächer gemäss Absatz 1b müssen sich vom Promotionsfach unterscheiden.
+# Änderungstabelle - nach Beschlussdatum
 
-§ 10
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 23.01.2002 | 01.03.2002 | Erlass | Erstfassung | G 2002 84 |
+| 19.01.2005 | 15.03.2005 | § 2 Abs. 1, d. | geändert | G 2005 19 |
+| 19.01.2005 | 15.03.2005 | § 2 Abs. 1, e . | aufgehoben | G 2005 19 |
+| 29.04.2009 | 01.01.2009 | § 16 Abs. 2 | geändert | G 2009 154 |
 
-Abnahme des Examens
-
-Das Doktorexamen wird durch Professorinnen und Professoren bzw. Privatdozentinnen und Privatdozenten
-abgenommen. Die Fakultätsversammlung bestimmt die Prüfungskommission, deren Vorsitz die Dekanin
-oder der Dekan führt. Im Verhinderungsfall kann diese oder dieser sich durch eine Professorin oder einen
-Professor der Fakultät vertreten lassen.
-1
-
-2
-
-Die Dauer und die Durchführung des Doktorexamens werden in einer Wegleitung umschrieben.
-
-Wird vor der Prüfung nichts anderes bekannt gegeben, ist die Prüfungssprache Deutsch. Auf Antrag der
-Kandidatin oder des Kandidaten kann die Examinatorin oder der Examinator eine andere Prüfungssprache
-bewilligen. Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
-3
-
-4
-
-Der Verlauf der Prüfungen wird in einem Protokoll festgehalten.
-
-5
-
-Auf Antrag der Kandidatin oder des Kandidaten wird das Doktorexamen öffentlich durchgeführt.
-
-§ 11
-
-Publikation
-
-Die Dissertation ist innerhalb von zwei Jahren nach erfolgreichem Abschluss des Promotionsverfahrens zu
-veröffentlichen. Abweichungen der publizierten Fassung gegenüber dem eingereichten Manuskript sind von
-der Dekanin oder vom Dekan zu genehmigen. Die Anzahl der bei der Fakultät abzugebenden
-Pflichtexemplare wird durch die Fakultätsversammlung festgelegt.
-§ 12
-1
-
-Abschluss
-
-Nach Ablieferung der Pflichtexemplare erfolgt die Promotion zur Doktorin oder zum Doktor der Theologie.
-
-Das Gesamtprädikat der Promotion berechnet sich als Durchschnitt aus der zweifach gewichteten Note der
-Prüfung im Promotionsfach, den einfach gewichteten Noten der Prüfungen in den beiden Wahlfächern und
-der sechsfach gewichteten Note der Dissertation.
-2
-
-Über die erbrachten Promotionsleistungen wird ein Zeugnis ausgestellt. Es wird von der Dekanin oder vom
-Dekan unterzeichnet.
-3
-
-Nach dem erfolgreichen Abschluss des Promotionsverfahrens darf bis zum Abschluss der Promotion der
-Titel einer Doktorin designata oder eines Doktor designatus (Dr. des.) geführt werden.
-4
-
-Über die Promotion erteilt die Fakultät eine mit der Unterschrift der Dekanin oder des Dekans versehene
-Doktor-Urkunde.
-5
-
-§ 13
-
-Gesamtprädikat
-
-Als Gesamtprädikat wird verliehen bei einem Notendurchschnitt von
-4,00–4,49
-
-rite (genügend),
-
-4,50–4,99
-
-cum laude (mit Erfolg),
-
-5,00–5,49
-
-magna cum laude (mit grossem Erfolg),
-
-5,50–6,00
-
-summa cum laude (ausgezeichnet).
-
-III. Ehrendoktortitel
-§ 14
-Die Fakultät kann Personen, die sich durch besondere wissenschaftliche Leistungen auf dem Gebiet der
-Theologie oder durch besondere Verdienste um die theologische Wissenschaft oder in gesellschaftlichkirchlichen Bereichen ausgezeichnet haben, zur Doktorin oder zum Doktor der Theologie ehrenhalber
-ernennen.
-1
-
-Die Verleihung wird von der Dekanin oder vom Dekan auf Vorschlag einer Professorin oder eines
-Professors der Fakultät beantragt. Die gesamte Fakultätsversammlung beschliesst, ob auf den Antrag
-eingetreten wird. Die Verleihung erfolgt durch Beschluss der promovierten Mitglieder der
-Fakultätsversammlung. Beide Beschlüsse erfordern eine Mehrheit von zwei Dritteln der anwesenden
-stimmberechtigten Mitglieder.
-2
-
-IV. Schlussbestimmungen
-§ 15
-
-Gebühren
-
-Die Prüfungsgebühren sowie die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der
-Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und
-Berufsschulen (Schulgeldverordnung) 3 .
-§ 16
-
-Rechtsmittel
-
-Gegen Entscheide der Prüfungskommission, der Dekanin oder des Dekans, der Fakultätsversammlung und
-weiterer Universitätsorgane kann nach den Bestimmungen des Universitätsgesetzes 4 und des Gesetzes über
-die Verwaltungsrechtspflege 5 beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
-1
-
-2
-
-Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung
-
-enthalten. Die Beschwerdefrist beträgt 20 Tage.
-§ 17
-
-Aufhebung bisherigen Rechts
-
-Die Akademische Studien- und Prüfungsordnung der Theologischen Fakultät Luzern zur Erlangung des
-Grades eines Lizentiaten und eines Doktors der Theologie vom 24. Januar 1984 6 wird aufgehoben.
-§ 18
-
-Übergangsbestimmung
-
-Wer das Promotionsstudium der Theologie vor Inkrafttreten dieser Promotionsordnung begonnen hat, kann
-das Studium wahlweise nach der neuen oder der bisherigen Ordnung abschliessen.
-§ 19
-
-Inkrafttreten
-
-Die Promotionsordnung tritt am 1. März 2002 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 23. Januar 2002
-
-Im Namen des Universitätsrates
-Der Präsident: Dr. Ulrich Fässler
-Der Rektor: Prof. Dr. Markus Ries
-
-* G 2002 84
-1 SRL Nr. 539
-2 Gemäss Änderung vom 19. Januar 2005, in Kraft seit dem 15. März 2005 (G 2005 19), wurde der Unterabsatz d neu gefasst und der
-Unterabsatz e wurde aufgehoben.
-3 SRL Nr. 544
-4 SRL Nr. 539
-5 SRL Nr. 40
-6 Dieser Erlass wurde weder im Luzerner Kantonsblatt noch in der Gesetzessammlung des Kantons Luzern publiziert.
-
-Tabelle der Änderungen der Promotionsordnung der Fakultät I für Römisch-katholische Theologie
-der Universität Luzern vom 23. Januar 2002 (G 2002 84)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-19. 1. 05
-
-—
-
-G 2005 19
-
-§2
-
-geändert
-
-1
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 544
+[^3]: SRL Nr. 539
+[^4]: SRL Nr. 40
+[^5]: Dieser Erlass wurde weder im Luzerner Kantonsblatt noch in der Gesetzessammlung des Kantons Luzern publiziert.
