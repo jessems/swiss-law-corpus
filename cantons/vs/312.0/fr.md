@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Strafprozessordnung des Kantons Wallis"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/93622/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/93624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -29,23 +29,12 @@ selon les formes légales de la procédure.
 2. Le présent code règle les formes à suivre pour constater l'infraction, en
 rechercher l'auteur, le connaître et appliquer les peines, mesures de sûreté
 et autres mesures prévues par la loi.
-Art.1a8 Victime au sens de la loi fédérale sur l'aide aux victimes
+Art.1a8,14 Victime au sens de la loi fédérale sur l'aide aux victimes
 d'infractions
 1. La protection et les droits de la victime dans la procédure pénale, ainsi que
-la protection de la personnalité des enfants victimes, sont régis par les sections 3 et 3a de la loi fédérale sur l'aide aux victimes d'infractions.
-2. Par victime ou enfant victime, le présent code désigne la victime de l'infraction au sens des articles 2 et 10a de la loi fédérale sur l'aide aux victimes d'infractions.
-3. A chaque stade de la procédure, le juge et la police judiciaire veilleront à
-ce que l'enfant victime d'une infraction ne subisse pas un traumatisme psychique du fait de la procédure engagée. A cet effet, ils prendront toutes
-mesures utiles.
-4. Exceptionnellement, l'autorité chargée de l'administration de la justice pénale peut classer la procédure pénale:
-a) si l'intérêt de l'enfant victime l'exige impérativement et qu'il l'emporte
-manifestement sur l'intérêt de l'Etat à la poursuite pénale, et
-b) si l'enfant victime ou, en cas d'incapacité de discernement, son représentant légal, donne son accord.
-5. Dans les cas visés au chiffre 4, les autorités compétentes veillent à ce que
-des mesures de protection de l'enfant soient, si nécessaire, ordonnées.
-
-312.0
--26. Toute décision statuant sur le classement au sens du chiffre 4 est susceptible de plainte.
+la protection de la personnalité des enfants victimes, sont régis par le chaptre 6 de la loi fédérale sur l'aide aux victimes d'infractions.
+2. Par victime ou enfant victime, le présent code désigne la victime de l'infraction au sens des articles 1 et 41 de la loi fédérale sur l'aide aux victimes
+d'infractions.
 Art. 2
 Droits fondamentaux
 1. Nul ne peut être arrêté, aucune visite domiciliaire ne peut avoir lieu, si ce
@@ -59,7 +48,11 @@ Lacunes de la loi
 des dispositions du présent code, le juge recourt aux principes généraux du
 droit.
 2. Il s'inspire des solutions consacrées par la doctrine et par la jurisprudence.
-Art. 44
+
+312.0
+-24
+
+Art. 4
 Langue
 1. Pour les actes de procédure comme pour les débats, on peut se servir de
 l'une ou de l'autre des deux langues officielles.
@@ -87,9 +80,7 @@ de la loi d'organisation judiciaire, le for de l'instruction est au siège de l'
 2. Les autorités judiciaires examinent d'office leur compétence. Les parties
 doivent communiquer immédiatement à l'autorité saisie d'éventuels motifs
 d'incompétence à raison du lieu. Demeure réservé l'article 128 chiffre 2.
-
-312.0
--33. En cas de contestation par une partie ou de conflit de compétence entre les
+3. En cas de contestation par une partie ou de conflit de compétence entre les
 tribunaux pénaux du canton, l’autorité de plainte décide.
 4. Tout juge d'instruction peut accomplir, dans son ressort, les actes d'instruction urgents, lorsque le for n'est pas déterminé.
 5. Les actes accomplis par le juge d'instruction incompétent à raison du lieu
@@ -100,6 +91,9 @@ Jonction et disjonction
 jugement.
 2. Cependant, le juge peut, pour des raisons d'opportunité, prononcer, jusqu'à
 la clôture des débats, la disjonction des causes.
+
+312.0
+-3-
 
 Chapitre 3: Compétence matérielle
 Art. 9
@@ -129,9 +123,7 @@ c) de rendre les ordonnances de renvoi (art. 112 ch. 1 litt. a CPP);
 d) de rendre les ordonnances et arrêts de non-lieu (art. 112 ch. 1 litt. b et
 113 ch. 2 CPP);
 e) de rendre les ordonnances pénales (art. 143ss CPP).
-
-312.0
--42. Pour le surplus, le juge d'instruction cantonal exerce les attributions qui lui
+2. Pour le surplus, le juge d'instruction cantonal exerce les attributions qui lui
 sont conférées par la loi d'orga nisation judiciaire et celles conférées par le
 présent code aux juges d'instruction.
 Art. 127,11 Juge de district
@@ -142,10 +134,12 @@ autorité administrative.
 et qui ne sont pas du ressort d'une autre autorité en vertu de dispositions
 particulières, pour autant que la peine privative de liberté envisageable ne
 dépasse pas 24 mois.
-Il peut p rononcer également une peine pécuniaire, une amende, une mesure
+Il peut prononcer également une peine pécuniaire, une amende, une mesure
 au sens des articles 66 à 73 CPS, le placement dans un établissement pour
 jeunes adultes, sous réserve des compétences attribuées à d'autres autorités.
-3. Lorsqu'il estime que la peine applicable excède sa compétence, le juge de
+
+312.0
+-43. Lorsqu'il estime que la peine applicable excède sa compétence, le juge de
 district doit, dans les 30 jours dès la réception du dossier, transmettre celuici au tribunal d'arrondissement. Ce dernier juge la cause même s'il résulte
 des débats qu'elle aurait pu ressortir au juge de district.
 4. Il juge, comme autorité d'appel, les jugements rendus par les tribunaux de
@@ -174,9 +168,7 @@ juridiction des mineurs.
 du mineur, il fait appel à la collaboration de l'office compétent en matière
 de protection infanto-juvénile prévu par la loi en faveur de la jeunesse et à
 tous les services publics ou privés à même de lui fournir les renseignements utiles.
-
-312.0
--5Exceptionnellement et sur mandat du juge des mineurs, un juge assesseur
+Exceptionnellement et sur mandat du juge des mineurs, un juge assesseur
 peut être appelé à mener l'instruction.
 3. Le juge des mineurs ordonne, à titre provisionnel, les mesures de protection des articles 12 à 15 DPMin; il est également compétent pour ordonner
 l'observation ambulatoire ou institutionnelle et des expertises (art. 9
@@ -188,7 +180,9 @@ a) le placement (art. 15 DPMin);
 b) la prestation personnelle qualifiée lorsqu'elle dépasse un mois et qu'elle
 impose une obligation de résidence (art. 23 al. 3 DPMin);
 c) l'amende lorsqu'elle dépasse 1000 francs (art. 24 DPMin);
-d) la privation de liberté lorsqu'elle dépasse 30 jours (art. 25 DPMin).
+
+312.0
+-5d) la privation de liberté lorsqu'elle dépasse 30 jours (art. 25 DPMin).
 6. Le tribunal siège à trois juges, soit un juge des mineurs fonctionnant
 comme président et deux assesseurs. Le président fixe la composition du
 tribunal pour chaque affaire.
@@ -219,9 +213,7 @@ Notification
 1. En règle générale, le mandat de comparution est notifié par la poste, sous
 pli recommandé.
 2. Il peut l'être aussi par ministère d'huissier ou d'agent de police, en particulier lorsque la personne citée ne peut pas être atteinte par la poste. Si la
-
-312.0
--6personne citée est absente, le mandat est notifié, sous pli fermé, à une personne adulte de son ménage.
+personne citée est absente, le mandat est notifié, sous pli fermé, à une personne adulte de son ménage.
 3. Lorsque la personne citée n'a pas de domicile connu, la notification du
 mandat se fait par la voie du Bulletin officiel et, si le juge l'estime utile, par
 le moyen d'autres journaux.
@@ -233,7 +225,9 @@ Art. 20
 Empêchement
 Celui qui est empêché, notamment par la maladie, de répondre à l'assignation
 doit en aviser immédiatement le juge.
-Art. 21
+
+312.0
+-6Art. 21
 Défaut
 1. Celui qui, sans motif reconnu légitime, ne donne pas suite au mandat de
 comparution est passible des frais occasionnés par son défaut.
@@ -267,9 +261,7 @@ Refus d'assistance
 Art. 26
 Interrogatoire
 Si la personne assignée par mandat d'amener ne peut être entendue immédiatement, elle doit l'être dans les 24 heures au plus tard.
-
-312.0
--7Art. 277
+Art. 277
 C. Procès-verbaux en général
 1. Toutes les opérations judiciaires sont consignées au procès-verbal.
 2. Toute mesure restrictive de la liberté personnelle doit être consignée dans
@@ -282,7 +274,9 @@ légales accomplies.
 Art. 284,7 Décision à motiver
 Les décisions susceptibles de recours ainsi que toute décision écartant une
 requête doivent être motivées avec indication des voies de recours prévues par
-le présent code.
+
+312.0
+-7le présent code.
 Art. 29
 Interrogatoire
 1. Les procès-verbaux d'interrogatoire, ainsi que les rapports oraux d'experts
@@ -306,17 +300,15 @@ son adresse à un bureau de poste suisse le dernier jour du délai au plus tard.
 manque des exemplaires, le greffe du tribunal compétent impartit à l'intéressé un délai pour les produire ou pour avancer les frais de copie, faute de
 quoi l'écrit ne sera pas pris en considération.
 Art. 31
+
 Prolongation
+
 1. Les délais fixés par la loi ne peuvent être ni abrégés, ni prolongés.
 2. Quant aux délais impartis par le juge, la prolongation peut en être accordée
 pour des motifs suffisants et dûment justifiés, si la demande en est faite
 avant leur expiration. Le juge décide librement.
 3. En procédure pénale, il n'y a pas de féries.
-
-312.0
--84
-
-Art. 32
+Art. 324
 Restitution
 1. La restitution pour inobservation d'un délai ne peut être accordée que si le
 requérant ou son mandataire a été empêché, sans sa faute, d'agir dans le délai fixé.
@@ -324,6 +316,9 @@ requérant ou son mandataire a été empêché, sans sa faute, d'agir dans le d�
 L'autorité saisie statue sans débats après administration des preuves pertinentes.
 3. L'acte omis doit être exécuté dans le même délai.
 4. La décision refusant la restitution est susceptible de plainte.
+
+312.0
+-8-
 
 Chapitre 6: Récusation
 Art. 33
@@ -356,17 +351,17 @@ dix jours dès que le cas de récusation s'est produit ou qu'elle en a eu
 connaissance, adresser sa demande par écrit au juge ou au fonctionnaire visé en indiquant les motifs ou en rendant plausibles les faits allégués.
 2. Celui qui présente tardivement une demande de récusation facultative peut
 être condamné au paiement des frais ainsi occasionnés.
-
-312.0
--93. Le juge ou le fonctionnaire visé doit se prononcer sur la demande de récusation. En cas de contestation, il transmet la demande à l'autorité compétente au sens du chiffre 4.
+3. Le juge ou le fonctionnaire visé doit se prononcer sur la demande de récusation. En cas de contestation, il transmet la demande à l'autorité compétente au sens du chiffre 4.
 4. Lorsque le cas de récusation est contesté, la décision est prise souverainement:
 a) s'il s'agit d'un membre du tribunal, par le tribunal saisi, en l'absence du
 juge visé;
 b) s'il s'agit d'un magistrat agissant comme juge unique, du juge d'instruction, du représentant du ministère public ou du tribunal d'arrondissement, par le président du tribunal cantonal;
 c) s'il s'agit d'un greffier, par l'autorité auprès de laquelle il fonctionne.
-5. L'autorité compétente pour trancher la contestation invite les autres parties
+5. L'autorité compétente pour trancher la contestation invite les aut res parties
 à se déterminer puis statue à bref délai après avoir recueilli les renseignements utiles.
-Art. 36
+
+312.0
+-9Art. 36
 Effets
 1. Tous les actes auxquels a participé un magistrat ou un fonctionnaire judiciaire qui avait l'obligation de se récuser sont annulables et peuvent être attaqués par chacune des parties: s'il s'agit de jugements dans les 30 jours dès
 la notification du jugement et selon la procédure de révision des jugements; dans les autres cas, dans les 30 jours dès la découverte du cas de récusation, par la voie du recours à l'autorité compétente pour statuer sur la
@@ -392,10 +387,7 @@ c) le tribunal cantonal;
 d) le département compétent.
 Art. 36c7 Demandes
 1. L'autorité qui requiert l'entraide d'un Etat étranger transmet sa demande à
-l'Office fédéral de la police, par l'intermédiaire du juge d'instruction cantonal, à moins qu'un traité international ou l'article 29 alinéa 2 EIMP ne l'au-
-
-312.0
-- 10 torise à communiquer directement avec lui. L'article 36f, chiffre 2, lettre a
+l'Office fédéral de la police, par l'intermédiaire du juge d'instruction cantonal, à moins qu'un traité international ou l'article 29 alinéa 2 EIMP ne l'autorise à communiquer directement avec lui. L'article 36f, chiffre 2, lettre a
 CPP demeure réservé.
 2. A l'inverse, l'Office fédéral de la police communiquera au juge d'instruction cantonal les demandes d'entraide étrangères qui ne sont pas manifestement irrecevables ou inadmissibles. L'article 36f, chiffre 2, lettre b CPP
 demeure réservé.
@@ -403,7 +395,9 @@ demeure réservé.
 a) au Tribunal fédéral, par la voie du recours de droit administratif, contre
 la décision de l'Office fédéral de la police de ne pas présenter une demande;
 b) au Conseil fédéral, par la voie du recours administratif, contre les décisions du Département fédéral de justice et police ayant pour objet l'application de l'EIMP compte tenu de la souveraineté de la sûreté, de l'ordre public ou d'autres intérêts essentiels de la Suisse;
-c) au Département fédéral de justice et police, par la voie du recours administratif, contre les décisions de l'Office fédéral de la police prises en
+
+312.0
+- 10 c) au Département fédéral de justice et police, par la voie du recours administratif, contre les décisions de l'Office fédéral de la police prises en
 application de l'article 17, alinéas 2 et 3 EIMP.
 Art. 36d4,7 Extradition
 1. Le juge d'instruction cantonal est compétent pour statuer en matière d'extradition.
@@ -427,9 +421,6 @@ pénal suisse par un Etat étranger;
 b) se prononce sur l'utilisation d'établissements pénitentiaires valaisans
 pour l'exécution de jugements pénaux étrangers délégués à la Suisse.
 
-312.0
-- 11 -
-
 Deuxième partie: l'instruction
 Chapitre 1: Mission et interventions de la police judiciaire
 Art. 374
@@ -443,7 +434,9 @@ Art. 38
 Subordination
 Dans l'accomplissement des opérations réglées par le présent code, les agents
 de la police judiciaire sont subordonnés au juge.
-Art. 394,7 Mesures d'enquête avant l'instruction
+
+312.0
+- 11 Art. 394,7 Mesures d'enquête avant l'instruction
 1. Les agents de la police judiciaire exécutent les mesures ordonnées par le
 juge dans le cadre de l'enquête préliminaire.
 2. S'il y a péril en la demeure, les agents de la police judiciaire ont le droit
@@ -472,9 +465,7 @@ procéder à la fouille.
 dissimulation est suspectée, seul un médecin peut y procéder dans un local
 offrant les conditions de discrétion nécessaires; le cas échéant, un agent du
 même sexe peut veiller à la sécurité du médecin.
-
-312.0
-- 12 5. La police judiciaire peut fouiller les véhicules, les biens mobiliers, les effets personnels et tout contenant, s'il y a lieu de présumer que la fouille
+5. La police judiciaire peut fouiller les véhicules, les biens mobiliers, les effets personnels et tout contenant, s'il y a lieu de présumer que la fouille
 permettra de trouver des traces de l'acte punissable ou des objets susceptibles d'être saisis.
 Art. 414,7,10
 Autres interventions
@@ -486,7 +477,10 @@ pas obligé de répondre.
 les mesures d'identification, sont réglées par la législation spéciale.
 3. La police judiciaire peut soumettre à des mesures d'identification:
 a) un prévenu, si l'administration des preuves l'exige;
-b) d'autres personnes, en cas de crime ou délit grave, aux fins de déterminer l'origine de traces.
+b) d'autres personnes, en cas de crime ou délit grave, aux fins de détermi-
+
+312.0
+- 12 ner l'origine de traces.
 4. Les mesures d'identification au moyen d'un profil ADN sont réglées par la
 loi fédérale sur l'utilisation de profils d'ADN dans les procédures pénales et
 sur l'identification de personnes inconnues ou disparues (loi sur les profils
@@ -502,7 +496,7 @@ prescrit.
 - le président du tribunal ayant statué en dernière instance, pour se prononcer sur le risque de récidive.
 c) La police judiciaire au sens du présent code est seule habilitée à ordonner un prélèvement non invasif d'échantillons sur des personnes pour
 l'établissement d'un profil ADN (art. 7 de la loi sur les profils d'ADN).
-d) Il peut êt re porté plainte contre les décisions des autorités judiciaires
+d) Il peut être porté plainte contre les décisions des autorités judiciaires
 rendues en application de la loi sur les profils d'ADN.
 Art. 41bis4,7 Mesures d'enquête après ouverture d'instruction
 1. Après l'ouverture d'instruction et sur délégation spéciale du juge, les agents
@@ -515,9 +509,7 @@ Art. 41ter4,7,8 Formalités
 police judiciaire observent les formalités prescrites par le présent code.
 Pour l'audition de témoins toutefois, ils se conforment aux dispositions des
 articles 84 à 91 du présent code; les chiffres 3 et 4 de l'article 94 sont également applicables.
-
-312.0
-- 13 Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victimes d'infractions protégeant la personnalité des enfants victimes d'une infraction pénale.
+Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victimes d'infractions protégeant la personnalité des enfants victimes d'une infraction pénale.
 2. La police judiciaire dresse un rapport écrit des opérations auxquelles elle a
 procédé et l'adresse sans retard au juge; le rapport est accompagné du procès-verbal de l'audition des personnes qu'elle a entendues, du procès-verbal
 des opérations et de l'inventaire détaillé des objets saisis.
@@ -528,7 +520,9 @@ Chapitre 2: Introduction de l'action publique
 Art. 424
 Généralités
 1. Le juge d'instruction ouvre une instruction lorsqu'une infraction poursuivie
-d'office parvient à sa connaissance par une dénonciation ou de toute autre
+
+312.0
+- 13 d'office parvient à sa connaissance par une dénonciation ou de toute autre
 manière, notamment dans le cas où une personne en état d'arrestation lui
 est amenée.
 2. Il ouvre aussi une instruction lorsqu'une infraction qui ne se poursuit pas
@@ -557,9 +551,7 @@ d'instruction un mémoire contenant:
 a) la relation des faits, avec indication du temps et du lieu de l'infraction;
 b) l'indication des preuves;
 c) la déclaration qu'il porte plainte.
-
-312.0
-- 14 2. En cas d'urgence, la plainte peut être déclarée oralement; elle est portée au
+2. En cas d'urgence, la plainte peut être déclarée oralement; elle est portée au
 procès-verbal et signée par son auteur.
 3. Avant d'ouvrir l'enquête, le juge d'instruction peut exiger des sûretés pour
 les dépens ou une avance de frais; il en fixe le montant. Si les sûretés ou
@@ -573,7 +565,9 @@ l'état, l'article 52 étant réservé.
 Sont réservées les dispositions concernant l'assistance judiciaire.
 4. Il ne peut être exigé de sûretés ni d'avance de frais lorsque la loi subordonne la poursuite d'un crime ou d'un délit, en principe réprimé d'office, à
 une plainte des proches ou familiers.
-Art. 45
+
+312.0
+- 14 Art. 45
 Plainte en cas de délits contre l'honneur
 1. En cas de délit contre l'honneur, le plaignant doit tenter la conciliation. Les
 formes de la procédure de conciliation sont réglées par le code de procédure civile. L'acte de non-conciliation est valable 60 jours.
@@ -602,9 +596,7 @@ celle-ci a lieu d'office ou sur plainte.
 3. Lorsque le juge refuse de donner suite à une dénonciation ou à une plainte,
 il en avise l'auteur et la personne concernée par la dénonciation ou la
 plainte, en indiquant les motifs de son refus. Il se prononce sur les frais.
-
-312.0
-- 15 4. Le ministère public et le lésé peuvent porter plainte contre la décision par
+4. Le ministère public et le lésé peuvent porter plainte contre la décision par
 laquelle le juge d'instruction refuse de donner suite à la dénonciation ou à
 la plainte qu'ils ont déposée.
 Art. 46bis7 Renonciation à l'action publique
@@ -615,7 +607,9 @@ b) il peut être fait abstraction d'une peine complémentaire conformément à
 l'article 68, chiffre 2 CPS;
 c) la faute et ses conséquences sont minimes;
 d) une autorité étrangère poursuit l'acte punissable ou s'est déclarée disposée à le faire;
-e) le droit fédéral le prévoit.
+
+312.0
+- 15 e) le droit fédéral le prévoit.
 2. Le juge d'instruction notifie sa décision succinctement motivée aux parties
 et se prononce sur les frais.
 3. Les parties peuvent porter plainte.
@@ -644,9 +638,7 @@ Le plaignant est de plein droit partie civile.
 Peuvent également se porter partie civile les institutions de droit public et
 l'assureur au bénéfice d'une subroga tion légale ou conventionnelle. La victime d'une atteinte à ses intérêts personnels conserve sa qualité de partie
 malgré une subrogation.
-
-312.0
-- 16 Lorsque, à raison d'une infraction poursuivie d'office, la collectivité publique ou un tiers encourt une responsabilité primaire exclusive, celui qui se
+Lorsque, à raison d'une infraction poursuivie d'office, la collectivité publique ou un tiers encourt une responsabilité primaire exclusive, celui qui se
 prétend lésé par une telle infraction peut se porter partie civile dans le procès pénal. Il prend alors la position d'un intervenant accessoire. Il ne peut
 conclure qu'à la réserve de ses droits civils.
 2. La partie civile peut, soit prendre des conclusions en réparation du dommage, soit demander acte de ses réserves.
@@ -657,7 +649,9 @@ Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victi
 3. Le lésé qui entend obtenir par le jugement pénal la réparation du dommage
 doit, s'il n'a pas précisé ses prétentions en se constituant partie civile ou en
 les consignant au procès-verbal, déposer, au plus tard cinq jours avant les
-débats de première instance, un mémoire en deux exemplaires motivant ses
+
+312.0
+- 16 débats de première instance, un mémoire en deux exemplaires motivant ses
 conclusions; un exemplaire du mémoire est immédiatement communiqué
 au prévenu.
 Si ces formalités ne sont pas observées, le juge peut refuser l'entrée en matière sur les conclusions de la partie civile.
@@ -682,9 +676,7 @@ Le juge doit l'en informer dès le premier interrogatoire. Exceptionnellement, l
 d'un crime ou d'un délit grave, ou lorsqu'il ne peut se défendre lui-même à
 cause de son jeune âge, de son inexpérience ou pour d'autres causes, le
 juge lui désigne un défenseur, en tenant compte de ses vœux dans la mesure du possible, à moins que le prévenu n'en ait choisi un lui-même.
-
-312.0
-- 17 4. Sont admis comme défenseurs les avocats inscrits au registre cantonal des
+4. Sont admis comme défenseurs les avocats inscrits au registre cantonal des
 avocats qui pratiquent la représentation en justice ainsi que les avocats stagiaires d'une étude du canton.
 5. Le défenseur prend toutes les mesures qui lui paraissent propres à sauvegarder les intérêts du prévenu. Il peut exercer tous les droits que la loi accorde au prévenu pour sa défense.
 6. La caisse de l'Etat supporte les frais et honoraires du défenseur d'office qui
@@ -696,7 +688,9 @@ Dispositions communes aux conseils des parties
 du juge par consignation au procès-verbal ou par dépôt d'une procuration.
 2. Les avocats régulièrement constitués ont qualité pour recevoir notification
 de tous les actes de la procédure, à l'exception des mandats prescrivant la
-comparution personnelle dont copie doit toutefois être adressée au mandataire constitué. Ils sont informés de la date des audiences.
+
+312.0
+- 17 comparution personnelle dont copie doit toutefois être adressée au mandataire constitué. Ils sont informés de la date des audiences.
 3. Par déclaration spéciale de volonté, le prévenu peut cependant faire élection de domicile à l'étude de son avocat; en ce cas, les notifications personnelles lui seront adressées par l'intermédiaire de son mandataire.
 
 Chapitre 4: Procédure de l'instruction
@@ -718,9 +712,7 @@ Art. 534,7,8 Instruction préparatoire a) Droits généraux des parties
 1. Lors de l'instruction préparatoire, les parties ont le droit d'assister aux actes
 d'instruction accomplis par le juge et reçoivent copie des procès-verbaux
 des audiences auxquelles elles ont participé; elles peuvent poser des questions par l'intermédiaire du juge.
-
-312.0
-- 18 Lorsque la police procède à un acte d'instruction sur délégation du juge, les
+Lorsque la police procède à un acte d'instruction sur délégation du juge, les
 parties peuvent y assister et être accompagnées ou représentées par un défenseur si, selon toute vraisemblance, l'acte d'instruction ne pourra pas être
 répété.
 Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victimes d'infractions protégeant la personnalité des enfants victimes d'une infraction pénale.
@@ -730,7 +722,9 @@ Dans la mesure de leur droit de consulter le dossier, les parties et leurs
 conseils peuvent exiger délivrance de copies, contre émolument, pour autant qu'il n'en résulte pas de charges excessives.
 3. Demeurent en outre réservées les dispositions du présent code traitant des
 droits des parties à l'égard d'un acte d'instruction déterminé, notamment les
-articles 71, 76 chiffre 1, 95 chiffre 3, 103 lettre i et 109.
+
+312.0
+- 18 articles 71, 76 chiffre 1, 95 chiffre 3, 103 lettre i et 109.
 4. Si les besoins de l'instruction préparatoire l'exigent, notamment lorsque
 l'enquête porte sur un crime ou un délit grave, lorsqu'il s'agit de prévenir un
 risque de collusion ou d'entrave à la manifestation de la vérité ou encore
@@ -758,9 +752,7 @@ a) Droit d'assister à un acte d'instruction
 2. L'acte d'instruction exécuté en violation de cette disposition ne peut être
 utilisé au détriment du prévenu.
 3. Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victimes d'infractions protégeant la personnalité des enfants victimes d'une infraction pénale.
-
-312.0
-- 19 Art. 574
+Art. 574
 b) Droit de consulter les pièces déterminantes du dossier
 1. Une pièce dont la consultation a été refusée ne peut être utilisée au détriment du prévenu que si le juge a communiqué à ce dernier ou à son défenseur, oralement ou par écrit, le contenu essentiel se rapportant à la cause et
 leur a, en outre, donné l'occasion de s'exprimer et de fournir des contrepreuves.
@@ -771,7 +763,9 @@ Complément d'instruction
 1. Lorsque le juge d'instruction estime l'enquête suffisante, il rend une ordonnance d'inculpation d'office ou sur requête et assigne aux parties un délai
 dans lequel elles peuvent requérir un complément d'instruction.
 2. L'ordonnance d'inculpation désigne sommairement les faits constitutifs
-d'une infraction sur lesquels porte l'instruction et précise leur qualification
+
+312.0
+- 19 d'une infraction sur lesquels porte l'instruction et précise leur qualification
 juridique.
 Elle ne lie pas le ministère public.
 3. Le juge statue sur les réquisitions en complément d'instruction.
@@ -798,12 +792,9 @@ Art. 60ter7 Bordereau des opérations
 Le juge d'instruction tient un bordereau mentionnant toute opération et tout
 fait importants pour la procédure.
 
-312.0
-- 20 -
-
 2. Interrogatoire du prévenu
 Art. 614,7 Premier interrogatoire et inculpation
-1. Dès le premier interrogatoire, le uj ge d'instruction établit tout ce qui
+1. Dès le premier interrogatoire, le juge d'instruction établit tout ce qui
 concerne l'identité et la situation personnelle du prévenu: nom, prénom, filiation, date et lieu de naissance, profession, origine, domicile, état civil,
 conditions de famille, et de personnalité, incorporation militaire. Au besoin, il prescrit les recherches ou les mesures nécessaires, telles que: photographies, empreintes digitales, prises de sang, examen médical, expertise.
 2. Ensuite, le juge d'instruction informe le prévenu des faits qui lui sont reprochés. Il l'invite à s'expliquer et à indiquer les faits et les moyens de
@@ -811,7 +802,11 @@ preuve pouvant servir à sa défense. Il pose toutes les questions propres à
 compléter et rectifier les dires du prévenu ou à faire la lumière sur les
 points douteux et les contradictions.
 3. Le prévenu peut refuser de répondre.
-Art. 624
+
+312.0
+- 20 4
+
+Art. 62
 Moyens prohibés
 Ni le juge d'instruction ni ses organes d'enquête ne doivent se permettre à
 l'égard du prévenu des contraintes, menaces, promesses et indications contraires à la vérité ou user envers lui de moyens artificiels pour le déterminer à des
@@ -842,9 +837,7 @@ infraction punie d'une peine privative de liberté de plus d'un an, s'il n'est
 pas en mesure d'établir son identité ou s'il n'a pas de domicile en Suisse;
 b) s'il est à craindre qu'il n'entrave l'instruction, notamment en détruisant les
 traces de l'infraction ou en se concertant avec des témoins ou des coaccusés;
-
-312.0
-- 21 c) s'il est à craindre qu'il ne commette de nouvelles infractions.
+c) s'il est à craindre qu'il ne commette de nouvelles infractions.
 Art. 664
 Autorité compétente
 1. Sont compétents pour décerner le mandat d'arrêt:
@@ -855,7 +848,9 @@ mains de l'autorité de recours. Cependant, la juridiction qui a prononcé défi
 le jugement est communiqué au département compétent.
 3. Le président du tribunal saisi est compétent hors des débats, le tribunal
 pendant les débats.
-Art. 677
+
+312.0
+- 21 Art. 677
 A. Arrestation. Mandat d'arrêt
 1. En règle générale, le mandat d'arrêt est décerné par écrit.
 2. Il porte:
@@ -882,9 +877,7 @@ ou à la police.
 commettre.
 Est assimilé au flagrant délit le cas de l'individu qui, après avoir commis
 une infraction, prend la fuite ou cherche de toute autre manière à se soustraire à la justice ou enfin détient encore des objets provenant de l'infraction ou ayant servi à la perpétrer.
-
-312.0
-- 22 Art. 69
+Art. 69
 Exécution du mandat d'arrêt
 On n'usera lors de l'arrestation d'aucune rigueur inutile.
 Art. 70
@@ -899,7 +892,9 @@ b) a le droit, sauf décision contraire du juge, de faire informer immédiatemen
 c) sera informé de son droit de refuser de répondre (art. 61 ch. 3);
 d) peut, à sa demande, être examiné par le médecin de l'établissement de
 détention, ou exceptionnellement, par un autre médecin désigné par le
-juge d'instruction.
+
+312.0
+- 22 juge d'instruction.
 L'avis des droits du prévenu figurera au procès-verbal.
 2. Le juge d'instruction ou la police peuvent en tout temps soumettre le prévenu arrêté à l'examen médical prévu à l'alinéa 1 lettre d; si l'intéressé s'y
 oppose, mention en est faite au dossier ou dans le rapport de police.
@@ -927,9 +922,7 @@ Si le juge d'instruction estime une prolongation nécessaire, il doit en donner 
 5. Le prévenu mis au secret ne peut communiquer avec personne.
 Le juge peut apporter au régime du secret les assouplissements opportuns,
 notamment en ce qui concerne le défenseur.
-
-312.0
-- 23 Art. 74
+Art. 74
 Exécution
 1. Le prévenu mis en détention préventive est séparé des condamnés.
 2. Il ne doit pas être entravé dans sa liberté plus que ne l'exige le but de la
@@ -942,7 +935,9 @@ Si le juge d'instruction estime nécessaire de la prolonger, il doit en donner
 une décision motivée au prévenu et à son défenseur.
 3. Il peut être porté plainte contre cette décision.
 4. Abrogé.
-Art. 76
+
+312.0
+- 23 Art. 76
 Demande de mise en liberté
 1. Le prévenu peut demander en tout temps d'être mis en liberté.
 2. Le prévenu qui a été arrêté ou qui doit être arrêté pour présomption de fuite
@@ -970,9 +965,7 @@ qu'il se présente pour subir sa peine.
 Art. 8111 Echéance des sûretés
 1. En cas de fuite, les sûretés sont échues.
 2. Les sûretés échues servent d'abord à payer les frais, puis à réparer le dommage, enfin à acquitter la peine pécuniaire et l'amende.
-
-312.0
-- 24 3. Le surplus est acquis à l'Etat, mais il est restitué immédiatement si le
+3. Le surplus est acquis à l'Etat, mais il est restitué immédiatement si le
 condamné se présente avant l'expiration du délai de prescription pour subir
 sa peine.
 Art. 82
@@ -988,7 +981,9 @@ a) la saisie des papiers d'identité;
 b) l'obligation de se présenter périodiquement à une autorité;
 c) l'assignation à résidence;
 d) l'obligation de suivre un traitement médical.
-2. Il peut être porté plainte contre la décision ordonnant un contrôle judiciaire.
+
+312.0
+- 24 2. Il peut être porté plainte contre la décision ordonnant un contrôle judiciaire.
 3. Si l'inculpé n'observe pas la mesure de substitution décidée, le juge peut
 ordonner la détention préventive (art. 72ss).
 Art. 83
@@ -1014,9 +1009,7 @@ Obligation de témoigner
 1. En règle générale, chacun est tenu de témoigner.
 2. Toute personne régulièrement citée comme témoin est tenue de comparaître, même si elle a le droit de refuser son témoignage.
 3. Le témoin qui est dans l'impossibilité de comparaître pour cause de maladie ou d'infirmité, est entendu dans sa demeure.
-
-312.0
-- 25 4. Les témoins domiciliés hors du canton sont, en règle générale, entendus
+4. Les témoins domiciliés hors du canton sont, en règle générale, entendus
 par une commission rogatoire.
 Art. 85
 Droit de refuser le témoignage
@@ -1030,7 +1023,9 @@ Dispense de témoigner
 Le témoin peut refuser de donner des réponses qui l'exposeraient personnellement ou exposeraient l'un de ses proches mentionnés à l'article précédent à
 des poursuites pénales ou à un grave déshonneur. Le juge ne doit pas poser de
 telles questions.
-Art. 877
+
+312.0
+- 25 Art. 877
 Secret de fonction
 1. Un fonctionnaire ne peut, sans le consentement de l'autorité dont il relève
 directement, être astreint à révéler un secret qu'il détient en vertu de sa
@@ -1060,9 +1055,7 @@ révoquer cette déclaration au cours de son audition; cependant, les dépositio
 Art. 90a7,10
 Témoignage sous couverture d'anonymat
 1. Lorsque le témoin rend vraisemblable que sa déposition risquerait de mettre sérieusement en péril sa vie ou son intégrité physique ou celle de ses
-
-312.0
-- 26 proches, il ne dévoile son identité qu'au juge, qui procède à une enquête sur
+proches, il ne dévoile son identité qu'au juge, qui procède à une enquête sur
 son passé et sa crédibilité et établit un rapport. Les mesures d'identification
 du témoin sont consignées séparément au dossier.
 2. Le tribunal peut prendre les mesures suivantes:
@@ -1077,7 +1070,11 @@ Avertissement aux témoins
 déposer selon sa conscience sans rien dissimuler de ce qu'il sait.
 2. Il lui expose les conséquences pénales d'un faux témoignage ou d'un faux
 serment. Cet avertissement est consigné au procès-verbal.
-Art. 924
+
+312.0
+- 26 4
+
+Art. 92
 Assermentation
 1. Tout témoin doit prêter serment ou promettre solennellement de dire la
 vérité.
@@ -1107,22 +1104,22 @@ sans motif, légal, refuse de déposer. Les arrêts prennent fin dès que le but
 est atteint.
 2. Si, ensuite d'une nouvelle invitation à témoigner, le témoin persiste dans
 son refus, le juge le punit d'une amende disciplinaire de 300 francs au plus,
-
-312.0
-- 27 ou d'arrêts jusqu'à dix jours.
+ou d'arrêts jusqu'à dix jours.
 3. Le témoin qui, par son attitude, a ralenti ou entravé le cours de la procédure, est tenu de payer les frais qui en découlent.
 4. Le témoin qui fait une déposition fausse est puni, dans un procès ordinaire,
 conformément aux articles 307 et 308 CPS.
 
 4bis. Audition des mineurs 7
-Art. 94bis7,8
+Art. 94bis7,8,14
 1. Les mineurs âgés de moins de 15 ans ne doivent pas être entendus comme
 témoins lorsque l'audition risque de leur nuire gravement et qu'elle n'est
 pas indispensable à la manifestation de la vérité.
 2. Il peut être fait appel à une personne particulièrement qualifiée pour les
 interroger.
 3. Les mineurs âgés de moins de 12 ans au moment de leur audition sont entendus à titre de renseignement.
-4. L'audition des enfants victimes est régie par l'article 10c de la loi fédérale
+
+312.0
+- 27 4. L'audition des enfants victimes est régie par l'article 43 de la loi fédérale
 sur l'aide aux victimes d'infractions.
 
 5. Inspection locale
@@ -1151,9 +1148,7 @@ d'un parent ou d'un habitant de la maison.
 ouvert. Si cette sommation demeure sans effet, il ordonne l'ouverture forcée.
 On procède de même à l'intérieur du bâtiment si des locaux ou des meubles
 sont fermés.
-
-312.0
-- 28 6. En procédant à une visite domiciliaire, le juge observe envers les personnes
+6. En procédant à une visite domiciliaire, le juge observe envers les personnes
 de la maison les ménagements qui leur sont dus. Il veille à ce que ces personnes et leur propriété soient respectées.
 
 7. Séquestre
@@ -1166,7 +1161,11 @@ peut être ordonnée et mentionnée au registre foncier.
 3. Il peut être porté plainte contre le séquestre.
 4. Le tiers qui allègue un droit sur un bien séquestré a qualité de partie pour
 cet acte de procédure.
-Art. 987
+
+312.0
+- 28 7
+
+Art. 98
 Sommation
 1. Si le but de la mesure ne s'y oppose pas, le détenteur d'un objet ou d'une
 valeur susceptible d'être séquestré est préalablement sommé de le remettre
@@ -1194,10 +1193,7 @@ voie de l'appel est ouverte. La requête doit être présentée en deux exemplai
 saisie de l'affaire.
 Art. 1007 Sort des biens séquestrés
 1. Il sera statué sur le sort des objets séquestrés au plus tard dans l'ordonnance
-de classement, dans la décision de renonciation à l'action pénale, dans l'or-
-
-312.0
-- 29 donnance ou l'arrêt de non-lieu, ou dans le jugement au fond.
+de classement, dans la décision de renonciation à l'action pénale, dans l'ordonnance ou l'arrêt de non-lieu, ou dans le jugement au fond.
 2. Le séquestre doit être levé dès que les raisons qui l'ont fait ordonner n'existent plus.
 3. Après la levée du séquestre et pour autant qu'il n'y ait pas de confiscation,
 les objets sont restitués à l'ayant droit. Si celui-ci n'est pas connu, les dispositions du code civil suisse relatives aux choses trouvées s'appliquent par
@@ -1205,7 +1201,10 @@ analogie.
 4. Si plusieurs personnes allèguent un droit sur des objets à restituer, le juge
 devant lequel l'affaire est pendante ou a été pendante en dernier lieu désigne la personne à qui il entend remettre ces objets. Simultanément, il impartit un délai aux autres personnes pour ouvrir action devant l'autorité ordinairement compétente pour connaître des litiges relatifs aux droits allégués. Si ce délai expire sans avoir été utilisé, les objets sont remis à la personne désignée, sans préjudice de la titularité effective des droits.
 5. Des pièces à conviction essentielles peuvent être conservées en original au
-dossier, même après la clôture de la procédure. Les ayants droit sont dédommagés dans la mesure où l'équité l'exige.
+dossier, même après la clôture de la procédure. Les ayants droit sont dé-
+
+312.0
+- 29 dommagés dans la mesure où l'équité l'exige.
 6. Les dispositions réglant la confiscation et la dévolution à l'Etat sont réservées.
 Art. 1017 Envois et avoirs postaux
 1. Toute personne a droit au respect de sa correspondance.
@@ -1233,9 +1232,7 @@ sauvegardé.
 3. Avant la perquisition, le détenteur des objets ou son représentant ou, à leur
 défaut, une personne de la famille du détenteur sont invités, si possible, à
 en indiquer le contenu et à assister à l'examen.
-
-312.0
-- 30 4. Si le détenteur ou son représentant s'oppose à la perquisition, les objets et
+4. Si le détenteur ou son représentant s'oppose à la perquisition, les objets et
 autres supports d'information sont mis sous scellés et déposés en lieu sûr.
 Le juge d'instruction rend une décision motivée sur l'admissibilité de la
 perquisition; il peut être porté plainte contre cette décision.
@@ -1246,7 +1243,9 @@ En cas de plainte, il est sursis à l'utilisation des objets mis sous scellés j
 Art. 103a4 Surveillance officielle de l'inculpé ou du suspect
 A l'égard d'un inculpé ou d'un suspect, le juge d'instruction peut ordonner la
 surveillance de la correspondance postale, téléphonique ou télégraphique, et
-celle de la transmission de messages par ordinateur, par télécopieur ou par un
+
+312.0
+- 30 celle de la transmission de messages par ordinateur, par télécopieur ou par un
 autre procédé analogue, ou encore prescrire l'utilisation d'appareils techniques
 de surveillance, si
 a) la poursuite pénale a pour objet un crime ou un délit dont la gravité ou la
@@ -1272,9 +1271,7 @@ Art. 103c4 Décision de surveillance
 soumettre, accompagnée du dossier et d'un bref exposé des motifs, à l'approbation du président de l’autorité de plainte.
 Art. 103d4 Approbation de la surveillance officielle
 1. Le président de l’autorité de plainte statue dans les trois jours. Il communique sans délai son ordonnance d'approbation ou de désapprobation au juge
-
-312.0
-- 31 d'instruction; son jugement est définitif.
+d'instruction; son jugement est définitif.
 2. Il examine la décision au vu de l'exposé des motifs et du dossier. S'il constate qu'il y a eu une violation du droit, y compris un excès ou un abus du
 pouvoir d'appréciation, il annule la décision.
 3. Il peut autoriser la surveillance à titre provisoire. Dans ce cas, il impartit au
@@ -1284,7 +1281,10 @@ Art. 103e4 Durée de la surveillance
 que le président de l’autorité de plainte n'ait fixé une période plus brève.
 2. Elle peut être prolongée aux mêmes conditions et selon la même procédure. Toutefois, la décision de prorogation, accompagnée du dossier et d'un
 bref exposé des motifs doit être soumise, dix jours avant l'expiration du délai, à l'approbation du président de l’autorité de plainte.
-3. Le juge d'instruction doit mettre immédiatement fin à la surveillance lorsque son approbation ou sa prolongation est refusée, ou que les conditions
+3. Le juge d'instruction doit mettre immédiatement fin à la surveillance lors-
+
+312.0
+- 31 que son approbation ou sa prolongation est refusée, ou que les conditions
 de sa mise en œuvre ne sont plus réalisées.
 Art. 103f4,7 Utilisation des renseignements tirés de la surveillance
 1. Le juge d'instruction verse au dossier judiciaire les enregistrements et les
@@ -1309,9 +1309,7 @@ sont conservés séparément, sous clé, dans la mesure où la séparation est
 possible sans frais démesurés, et détruits à l'issue de la procédure par la
 dernière autorité saisie
 3. Il est dressé procès-verbal de la destruction.
-
-312.0
-- 32 Art. 103h Contrôle subséquent
+Art. 103h Contrôle subséquent
 1. Le président de l’autorité de plainte veille à ce que les mesures de surveillance qui doivent cesser pour une raison ou une autre, soient effectivement
 rapportées.
 2. Il doit aussi s'assurer que les renseignements concernant des personnes
@@ -1324,7 +1322,10 @@ qui suivent la clôture de la procédure, les motifs, le mode et la durée de la
 surveillance effectuée.
 3. Il ne peut renoncer à cette communication que si des intérêts publics importants exigent le maintien du secret. Il requiert à cet effet l'approbation
 du président de l’autorité de plainte.
-4. Lorsque, suite à une requête, le juge d'instruction refuse d'indiquer au requérant s'il a été mis sous surveillance ou non, celui-ci peut porter plainte
+4. Lorsque, suite à une requête, le juge d'instruction refuse d'indiquer au re-
+
+312.0
+- 32 quérant s'il a été mis sous surveillance ou non, celui-ci peut porter plainte
 dans les dix jours.
 5. La mesure officielle de surveillance, communiquée à la personne touchée,
 peut faire l'objet d'une plainte; dans sa communication, le juge d'instruction
@@ -1354,9 +1355,7 @@ commandant de la police cantonale et de son état-major;
 e) l'autorité compétente pour demander à la Confédération les montants
 nécessaires à la conclusion d'un marché fictif (art. 20 al. 2 LFIS) est le
 commandement de la police cantonale.
-
-312.0
-- 33 3. Le Conseil d'Etat est compétent pour édicter les dispositions de service
+3. Le Conseil d'Etat est compétent pour édicter les dispositions de service
 spécifiques à l'investigation secrète (art. 9 al. 3 LFIS).
 
 11. Expertise
@@ -1364,7 +1363,9 @@ Art. 104 Objet
 1. Il est procédé à une expertise lorsque des connaissances spéciales sont
 nécessaires pour constater ou apprécier des faits importants pour le jugement de la cause.
 2. Une expertise doit être ordonnée lorsqu'il existe des doutes sur la responsabilité du prévenu. Celui-ci peut, sur l'avis du médecin, être mis en observation dans une maison de santé. Cet internement ne dépassera pas, en règle générale, la durée de six semaines.
-Art. 1057 Désignation
+
+312.0
+- 33 Art. 1057 Désignation
 1. Le juge désigne un ou plusieurs experts dont il communique les noms aux
 parties. Les dispositions sur la récusation s'appliquent à l'expert.
 2. Personne ne peut, sans raison légitime, refuser de remplir la mission d'expert que lui confère le juge.
@@ -1383,15 +1384,13 @@ Art. 107 Mission des experts
 Art. 108 Rapport
 En règle générale, le rapport d'expertise est fait par écrit, dans le délai fixé par
 le juge.
-Art. 1097 Complément d'expertise
+Art. 1097 Complément d'exp ertise
 1. Le juge et les parties ont le droit de demander des éclaircissements aux
 experts.
 2. Le juge peut, notamment lorsque les experts ne sont pas d'accord dans
 leurs constatations ou leurs conclusions ou que leurs rapports sont incomplets, ordonner de son chef ou sur réquisition d'une ou des parties un nouvel examen par les mêmes experts soit par d'autres.
 3. Il peut être porté plainte contre le refus d'un complément d'expertise.
-
-312.0
-- 34 Art. 110 Sanctions
+Art. 110 Sanctions
 1. L'expert qui se soustrait à ses obligations est puni comme un témoin récalcitrant.
 2. L'expert qui fait un faux rapport est puni, dans un procès ordinaire, en
 conformité des dispositions des articles 307 et 308 CPS.
@@ -1401,7 +1400,11 @@ Art. 1114
 Décision de clôture
 1. Sitôt l'instruction terminée, le juge d'instruction en prononce la clôture.
 2. Le prévenu reste sous l'autorité du juge d'instruction jusqu'à ce que l'autorité de jugement ou son président ait reçu le dossier de la cause.
-Art. 1127 Ordonnances de renvoi et de non-lieu
+
+312.0
+- 34 7
+
+Art. 112 Ordonnances de renvoi et de non-lieu
 1. Lorsqu'il s'agit d'un délit poursuivi sur plainte ou d'une contravention de la
 compétence du juge de district, le juge d'instruction procède comme il suit:
 a) S'il estime que l'instruction fournit des preuves suffisantes pour constater l'existence de l'infraction et pour renseigner sur son auteur, il rend
@@ -1430,9 +1433,7 @@ pénale paraît justifiée, il est procédé comme il suit :
 a) Le juge d'instruction communique au ministère public le dossier accompagné de sa décision de clôture.
 b) Le ministère public examine le dossier qui lui a été communiqué par le
 juge d'instruction. Il peut requérir un complément d'enquête dans les 60
-
-312.0
-- 35 jours à compter de la réception du dossier, à peine d'être privé de cette
+jours à compter de la réception du dossier, à peine d'être privé de cette
 faculté à ce stade de la procédure.
 c) S'il existe des présomptions suffisantes de culpabilité, le ministère public rédige l'arrêt de renvoi.
 L'arrêt de renvoi désigne le prévenu, les faits retenus contre lui et leur
@@ -1442,7 +1443,9 @@ la qualification juridique. Le ministère public indiquera en sus, au pied
 de l'arrêt de renvoi, les preuves qu'il entend faire administrer aux débats, le cas échéant.
 Le ministère public détermine la juridiction saisie, notamment d'après la
 peine qui lui paraît devoir être infligée au prévenu au regard de l'ensemble des circonstances.
-Sur requête d'une partie adressée au juge d'instruction dans les dix jours
+
+312.0
+- 35 Sur requête d'une partie adressée au juge d'instruction dans les dix jours
 dès notification de l'arrêt de renvoi, il y a lieu à instruction complémentaire (art. 58) sur les faits et les qualifications retenus dans l'arrêt
 de renvoi qui ne l'ont pas été dans l'ordonnance d'inculpation. Il peut
 être porté plainte contre la décision refusant un complément d'instruction.
@@ -1472,9 +1475,7 @@ une perquisition a été opérée n'a pas été inculpé, il a droit à une inde
 s'il a, sans sa faute, subi un préjudice matériel.
 2. L’autorité de plainte décide en procédure de plainte.
 La requête doit être présentée en deux exemplaires dans les 60 jours, dès
-
-312.0
-- 36 l'entrée en force de la décision de non-lieu à peine d'irrecevabilité.
+l'entrée en force de la décision de non-lieu à peine d'irrecevabilité.
 3. Le magistrat qui a pris la décision de non-lieu est invité à présenter ses
 observations, de même que le ministère public en tant que représentant de
 l'Etat.
@@ -1485,6 +1486,9 @@ leurs agents est réservée.
 Art. 115 Réouverture du procès
 Lorsqu'une décision de non-lieu a été rendue, la procédure ne peut être rouverte à raison du même fait que si de nouveaux moyens de conviction ont été
 découverts.
+
+312.0
+- 36 -
 
 Troisième partie: Débats et jugement
 Chapitre 1: Préparation des débats
@@ -1514,9 +1518,7 @@ l'heure d'ouverture. Il en avise les parties et leurs conseils.
 3. En règle générale, ceux-ci sont notifiés au plus tard dix jours avant les débats.
 4. Le juge de district ou le président notifie aux parties son ordonnance de
 preuves.
-
-312.0
-- 37 5. Le mandat de comparution indique la composition du tribunal.
+5. Le mandat de comparution indique la composition du tribunal.
 Art. 119 Dossiers
 Dès le jour de la citation, le dossier est déposé au greffe, à la disposition des
 parties.
@@ -1525,6 +1527,9 @@ Aussi longtemps qu'une juridiction est saisie d'une cause, son président dirige
 le procès. Il prend toutes les dispositions qui ne sont pas réservées au tribunal.
 Art. 1214
 Abrogé.
+
+312.0
+- 37 -
 
 Chapitre 2: Des débats
 Art. 122 Composition du tribunal
@@ -1555,9 +1560,7 @@ le président de comparaître aux débats. Dans ce cas, il n'y a pas contumace.
 3. En cas de non-comparution de l'accusé, il est procédé selon les règles applicables aux accusés absents.
 4. L'accusé empêché, sans sa faute, de comparaître peut, dans les dix jours
 depuis la cessation de l'empêchement, présenter une demande de relief au
-
-312.0
-- 38 tribunal qui a rendu le jugement. Les dispositions concernant la restitution
+tribunal qui a rendu le jugement. Les dispositions concernant la restitution
 d'un délai sont applicables.
 Art. 1254 Présence du ministère public et du défenseur
 1. Si le ministère public ou le défenseur ne se présentent pas alors que leur
@@ -1569,7 +1572,9 @@ cas, s'il ne comparaît pas, il est considéré comme un témoin défaillant.
 2. Le plaignant doit assister aux débats ou s'y faire représenter à moins qu'il
 n'en ait été dispensé par le juge. Un second défaut équivaut au retrait de la
 plainte.
-3. Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victimes d'infractions protégeant la personnalité des enfants victimes d'une infraction pénale.
+
+312.0
+- 38 3. Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victimes d'infractions protégeant la personnalité des enfants victimes d'une infraction pénale.
 Art. 1274,7 Ouverture des débats
 1. Le président prononce l'ouverture des débats.
 2. Après l'appel de la cause, il constate si les personnes qui doivent assister
@@ -1591,11 +1596,9 @@ cumulativement avec le jugement au fond.
 Art. 1298 Interrogatoire des parties
 1. Les questions préliminaires vidées, le président interroge le plaignant ou le
 dénonciateur.
-
-312.0
-- 39 2. Puis il invite l'accusé à s'expliquer sur l'objet de l'accusation.
+2. Puis il invite l'accusé à s'expliquer sur l'objet de l'accusation.
 3. Demeurent réservées les dispositions de la loi fédérale sur l'aide aux victimes d'infractions protégeant la personnalité des enfants victimes d'une infraction pénale.
-Art. 1308 Audition des témoins et des experts
+Art. 1308,14 Audition des témoins et des experts
 1. Les témoins sont entendus dans l'ordre fixé par le président. En règle générale, les témoins cités à la requête de l'accusé sont entendus les derniers.
 2. Les experts donnent leur avis oralement. Ils peuvent consulter leurs rapports.
 S'il est à craindre qu'en donnant en présence de l'accusé un avis sur son état
@@ -1603,15 +1606,18 @@ physique ou mental, l'expert porte préjudice à sa santé, le tribunal peut
 éloigner l'accusé de la salle d'audience.
 3. Si un témoin ne se rappelle pas exactement les faits au sujet desquels il a
 déposé précédemment, ou s'il se met en contradiction avec sa déposition
-antérieure, les passages du procès-verbal qui se rapportent à cette disposition peuvent lui être lus.
+antérieure, les passages du procès-verbal qui se rapportent à cette disposi-
+
+312.0
+- 39 tion peuvent lui être lus.
 4. Lorsqu'il existe des contradictions importantes entre les déclarations ou
 dépositions, il peut être procédé à de nouveaux interrogatoires et à des
 confrontations.
 5. Aucun témoin ne peut se retirer avant d'y avoir été autorisé par le tribunal.
 Après leur audition, les témoins peuvent assister aux débats.
 6. Les experts peuvent assister aux débats. Ils sont, en règle générale, entendus après l'audition des témoins et de la même manière que ces derniers.
-7. L'audition des enfants victimes est régie par l'article 10c de la loi fédérale
-sur l'aide aux victimes d'infractions.
+7. L'audition des enfants victimes est régie par l'article 43 de la loi fédérale sur
+l'aide aux victimes d'infractions.
 Art. 130a7,10
 Abrogé
 Art. 131 Questions des juges et des parties
@@ -1627,9 +1633,7 @@ débats, pour une raison majeure, il peut être donné lecture de ses déclarati
 3. La déposition faite par témoin au cours de l'instruction peut aussi être lue
 aux débats lorsque le président et les parties, avant ou pendant les débats,
 ont renoncé à une nouvelle audition du témoin.
-
-312.0
-- 40 Art. 133 Procès-verbal des débats
+Art. 133 Procès-verbal des débats
 1. Le greffier relève en résumé les déclarations des parties et les dépositions.
 Si elles ne sont qu'une répétition de déclarations ou de dépositions déjà
 consignées, il suffit d'un renvoi au procès-verbal de l'instruction.
@@ -1639,7 +1643,10 @@ procès-verbal est alors signé par l'auteur de la déclaration ou de la déposi
 3. A la demande d'une partie, il est donné lecture du procès-verbal d'une déclaration ou d'une déposition.
 4. Le procès-verbal doit contenir les conclusions prises par les parties.
 Art. 1344 Complément d'instruction
-1. Le tribunal peut, d'office ou à la requête des parties, prononcer l'interruption ou l'ajournement des débats s'il apparaît qu'un complément d'instruction est nécessaire. Dans ce cas, il peut renvoyer la cause au juge d'instruction lorsqu'il n'est pas en mesure d'y procéder.
+1. Le tribunal peut, d'office ou à la requête des parties, prononcer l'interruption ou l'ajournement des débats s'il apparaît qu'un complément d'instruc-
+
+312.0
+- 40 tion est nécessaire. Dans ce cas, il peut renvoyer la cause au juge d'instruction lorsqu'il n'est pas en mesure d'y procéder.
 2. Il statue sur la procédure à suivre.
 3. En tout cas, les parties ont le droit d'assister à l'administration des preuves.
 Art. 1354,7 Modification de l'accusation
@@ -1664,9 +1671,7 @@ l'autre des deux langues officielles.
 2. Puis le lésé a la parole.
 3. La défense est ensuite entendue.
 4. Chacune des parties a le droit de répliquer.
-
-312.0
-- 41 S'il y a plusieurs défenseurs pour différents accusés, le président peut leur
+S'il y a plusieurs défenseurs pour différents accusés, le président peut leur
 donner la parole une seconde fois, même si le ministère public et le lésé
 renoncent à la réplique.
 5. L'accusé a toujours la parole en dernier lieu.
@@ -1677,6 +1682,9 @@ quelque chose à ajouter pour sa défense.
 Art. 138 Clôture
 Puis le président prononce la clôture des débats. Il est ensuite procédé aux
 délibérations et au jugement, à huis clos.
+
+312.0
+- 41 -
 
 Chapitre 3: Du jugement
 Art. 1397 Principes à observer
@@ -1708,9 +1716,7 @@ l'auteur;
 3. en cas de renonciation à l'action publique: la constatation qu'une des
 circonstances retenues à l'article 46bis chiffre 1 est réalisée;
 f) éventuellement, les motifs de la décision concernant les conclusions
-
-312.0
-- 42 civiles;
+civiles;
 g) les motifs de la décision concernant les frais;
 h) le dispositif.
 2. En cas d'infraction contre le patrimoine, la restitution des objets ou des
@@ -1722,7 +1728,9 @@ une indemnité à l'accusé qui la demande.
 Si l'équité l'exige, une indemnité sera également allouée à celui qui n'a été
 condamné qu'à une peine pécuniaire, à une amende ou à une peine inférieure à la détention préventive subie.
 2. Les règles énoncées au sujet de l'indemnité à accorder en cas de non-lieu
-sont applicables.
+
+312.0
+- 42 sont applicables.
 Art. 1424,7 Communication du dispositif et notification du jugement
 1. Le président prononce le dispositif en audience publique. Lorsque les délibérations du tribunal doivent être étendues ou, en raison du rôle, ne peuvent pas avoir lieu immédiatement, elles peuvent être reportées jusqu'à
 cinq jours au plus après la clôture des débats. Le président en informe les
@@ -1750,9 +1758,7 @@ La peine pécuniaire ou l'amende peut être cumulée avec une peine privative de
 Le juge d'instruction peut prononcer également une mesure au sens des
 articles 66 à 73 CPS.
 2. Le juge d'instruction ne se saisit de l'action civile que si la cause est simple
-
-312.0
-- 43 et si la valeur litigieuse n'atteint pas 10 000 francs.
+et si la valeur litigieuse n'atteint pas 10 000 francs.
 3. D'entente avec le ministère public et la partie civile, le juge d'instruction
 peut également rendre une ordonnance pénale lorsqu'il s'agit d'infractions
 de la compétence du juge de district.
@@ -1767,7 +1773,9 @@ e) la peine prononcée, les peines accessoires et les mesures;
 f) éventuellement la réparation civile accordée;
 g) le sort et le montant des frais;
 h) l'avis que le ministère public, le prévenu, le plaignant et la partie civile ont
-le droit de faire opposition à l'ordonnance pénale;
+
+312.0
+- 43 le droit de faire opposition à l'ordonnance pénale;
 i) la date et la signature du juge.
 Art. 1457 Communication
 1. L'ordonnance pénale est notifiée aux parties ayant qualité pour faire opposition dans les formes prévues à l'article 18.
@@ -1792,9 +1800,6 @@ Art. 147 Exécution
 A défaut d'opposition régulièrement formée, l'ordonnance pénale est exécutée
 comme un jugement.
 
-312.0
-- 44 -
-
 Chapitre 2: Procédure applicable aux mineurs
 Art. 148 Dérogation aux règles du CPP
 En dérogation aux dispositions du CPP, lorsque l'infraction a été commise par
@@ -1809,7 +1814,9 @@ l'infraction et de déterminer les conditions personnelles de l'enfant ou de
 l'adolescent, telles que son état de santé, son développement physique et
 mental, ses antécédents, son éducation et le milieu dans lequel il a vécu.
 3. Pour déterminer les conditions personnelles du prévenu, le juge peut faire
-appel au concours des autorités administratives, notamment des chambres
+
+312.0
+- 44 appel au concours des autorités administratives, notamment des chambres
 pupillaires et des autorités scolaires ainsi que des services spécialisés du
 canton.
 4. Pour le surplus, la cause est instruite en conformité des articles 83 et 90
@@ -1832,11 +1839,9 @@ par des agents en civil.
 Art. 15312 Détention avant jugement
 1. La détention avant jugement n'est pas ordonnée si le but poursuivi peut être
 atteint par un autre moyen, notamment par une mesure de protection prononcée à titre provisionnel ou par le dépôt de sûretés, la confiscation temporaire de documents, l'assignation à résidence, l'interdiction de communication et la saisie des appareils de communication ou l'obligation de se présenter périodiquement à une autorité.
-
-312.0
-- 45 2. La décision motivée est prise par écrit.
+2. La décision motivée est prise par écrit.
 3. Le mineur prévenu est entendu par le juge des mineurs, dans les 48 heures qui
-suivent son interpellat ion par la police.
+suivent son interpellation par la police.
 4. Pendant la détention, les mineurs sont séparés des adultes et une prise en
 charge appropriée leur est assurée.
 5. Dans la mesure du possible et selon la durée de son séjour, le détenu mineur
@@ -1848,7 +1853,9 @@ Art. 153bis12 Défense
 1. Pendant les procédures d'instruction et de jugement, le mineur ou ses représentants légaux ont en tout temps le droit de se pourvoir d'un défenseur.
 2. Le prévenu mineur doit être pourvu d'un défenseur d'office dans les cas
 prévus aux articles 49 du présent code et 40 DPMin.
-3. Le défenseur d'office peut être choisi par le mineur et ses représentants
+
+312.0
+- 45 3. Le défenseur d'office peut être choisi par le mineur et ses représentants
 légaux; à défaut, il est désigné par le juge des mineurs.
 Art. 154 Disjonctions des causes
 En règle générale, les causes dans lesquelles des enfants ou des adolescents
@@ -1860,7 +1867,7 @@ Art. 15612 Débats
 1. En principe, il est procédé aux débats devant le juge, respectivement le
 tribunal des mineurs. Le mineur est tenu d'y comparaître personnellement,
 sauf si, sur requête expresse, il en a été dispensé. L'autorité de juge ment
-peut ordonner à tout moment que le mineur ou ses représentants légaux se
+peut ordonner à tout moment que le mineur ou ses représent ants légaux se
 retirent pour tout ou partie des débats.
 Si les preuves recueillies durant l'instruction sont suffisantes et que l'affaire
 ne revêt pas une gravité particulière, le juge des mineurs peut prononcer
@@ -1874,10 +1881,7 @@ Outre les cas ordinaires de récusation, le mineur ou ses représentants légaux
 peuvent demander, au plus tard dix jours avant l'ouverture des débats et sans
 avoir à fournir de motifs, la récusation du juge des mineurs siégeant comme
 juge unique ou au sein du tribunal des mineurs, lorsque:
-a) il a prononcé la détention préventive, la mise en observation ou le pla-
-
-312.0
-- 46 cement ordonné à titre provisionnel du mineur, ou
+a) il a prononcé la détention préventive, la mise en observation ou le placement ordonné à titre provisionnel du mineur, ou
 b) l'une de ses décisions de procédure a fait l'objet d'une plainte.
 Art. 1571
 Gratuité de la procédure
@@ -1891,7 +1895,9 @@ enfant ou un adolescent.
 Chapitre 3: Procédure contre les absents
 Art. 159 Instruction
 1. Lorsque le prévenu n'a pas de domicile ou de lieu de séjour connu, ou est
-en fuite, le mandat de comparution lui est notifié par la voie éditale.
+
+312.0
+- 46 en fuite, le mandat de comparution lui est notifié par la voie éditale.
 2. Le prévenu est sommé de se présenter devant le juge dans un délai déterminé. Le mandat mentionne l'objet de la prévention. Le prévenu est informé qu'il sera procédé nonobstant son absence.
 3. Toutefois l'instruction est faite, en l'absence du prévenu, d'une manière
 aussi complète que possible.
@@ -1917,9 +1923,7 @@ Art. 163 Recours
 1. Le recours, contre le jugement contumacial, des parties qui ont pris part
 aux débats est intenté par les voies ordinaires.
 2. La procédure de recours est soumise aux règles du présent chapitre applicable en première instance.
-
-312.0
-- 47 Art. 1644,7 Relief
+Art. 1644,7 Relief
 1. Lorsque celui qui a été condamné par contumace à une peine, à des frais ou
 à une indemnité est appréhendé ou se présente, le jugement contumacial lui
 est notifié.
@@ -1933,7 +1937,9 @@ conditions du relief.
 5. Par la suite, il est procédé à une nouvelle instruction et à un nouveau jugement, suivant les formes de la procédure ordinaire.
 Les actes de l'instruction restent acquis au procès. Cependant, l'inculpé
 peut demander que soient à nouveau administrées, si cela est possible, les
-preuves qui l'ont été en son absence ou celle de son mandataire.
+
+312.0
+- 47 preuves qui l'ont été en son absence ou celle de son mandataire.
 6. Le nouveau jugement statue sur les frais de la procédure contumaciale.
 7. La décision du tribunal refusant le relief peut faire l'objet d'une plainte.
 8. Si le condamné ne demande pas le relief dans le délai légal, le jugement
@@ -1960,11 +1966,7 @@ recours par un juge unique, sauf en matière de détention préventive, cause
 de la compétence de la Chambre pénale.
 2. Les membres de l'autorité de recours ne peuvent siéger en appel dans la
 même cause.
-
-312.0
-- 48 4
-
-Art. 168
+Art. 1684
 Qualité pour agir
 Ont qualité pour porter plainte les parties ainsi que toute personne à qui une
 mesure ou une décision porte un préjudice injustifié ou qui a sujet de se plaindre d'un retard injustifié ou d'un déni de justice.
@@ -1977,7 +1979,11 @@ Elle doit être motivée.
 dans les dix jours à l'administration de la prison. Celle-ci note la date de la
 remise et transmet immédiatement la plainte au greffe du tribunal cantonal.
 3. En cas de retard injustifié ou de déni de justice formel, la plainte est recevable aussi longtemps que le plaignant y a un légitime intérêt.
-Art. 17013 Effets
+
+312.0
+- 48 13
+
+Art. 170 Effets
 1. La plainte ne suspend pas l'exécution de la décision ou de la mesure, à
 moins que la loi ou une décision de l'autorité de recours ne dispose expressément le contraire.
 2. Cette dernière peut ordonner toute mesure provisionnelle qu'elle estime
@@ -1998,9 +2004,7 @@ lorsqu'un autre acte d'instruction entraîne une atteinte à un droit de caract�
 2. Si la plainte est fondée, l'autorité de recours ordonne les mesures nécessaires.
 3. Le juge qui prononce sur le fond n'est pas lié par la décision de la chambre
 pénale.
-
-312.0
-- 49 Art. 1734,7,8,13 Notification
+Art. 1734,7,8,13 Notification
 1. La décision est communiquée au recourant, à l'autorité inférieure, au ministère public et aux parties sollicitées pour détermination; avis est donné aux
 autres parties.
 2. Elle est définitive.
@@ -2013,6 +2017,9 @@ Sanctions
 Si la plainte est jugée téméraire ou entachée de mauvaise foi, le recourant ou
 son avocat peut être réprimandé ou condamné à une amende jusqu'à 1000
 francs.
+
+312.0
+- 49 -
 
 Chapitre 2: Appel
 1. Appel contre les prononcés des tribunaux pénaux
@@ -2040,11 +2047,8 @@ Qualité pour recourir
 Ont qualité pour appeler le ministère public et les autres parties si elles sont
 intervenues dans la procédure de première instance, sous les réserves énoncées dans les dispositions suivantes.
 Art. 1794
-
 Appel de la partie civile
-
-312.0
-- 50 1. Dans les infractions poursuivies d'office, la partie civile ne peut faire appel
+1. Dans les infractions poursuivies d'office, la partie civile ne peut faire appel
 au pénal qu'en cas d'acquittement et de libération d'un chef d'accusation
 pour lequel elle s'est constituée partie civile, sauf en se joignant à l'appel
 du ministère public.
@@ -2059,7 +2063,9 @@ devant les tribunaux civils et selon les règles du code de procédure civile.
 2. Lorsque la valeur litigieuse ne permet pas l'application de la procédure
 d'appel, il est suivi à la cause en la forme et dans le délai prévus pour le
 pourvoi en nullité à l'article 286 du code de procédure civile.
-Art. 1824 Appel pour les frais
+
+312.0
+- 50 Art. 1824 Appel pour les frais
 Si l'appel ne porte que sur la condamnation aux frais ou sur les dépens, l'autorité d'appel au pénal statue selon les règles applicables en matière de plainte.
 Art. 1834 Appel concernant l'indemnité réclamée par l'accusé
 1. L'accusé peut appeler du jugement rendu par un tribunal inférieur en ce qui
@@ -2083,9 +2089,7 @@ parties.
 2. Chaque partie peut, dans les dix jours, se joindre à l'appel en déposant au
 tribunal ses conclusions.
 3. Les dispositions concernant la forme et le contenu de la déclaration d'appel
-
-312.0
-- 51 sont applicables à l'appel joint.
+sont applicables à l'appel joint.
 4. Les conclusions de l'appel joint sont portées sans délai à la connaissance
 des autres parties.
 5. L'appel joint devient caduc si l'appel principal est retiré ou déclaré irrecevable.
@@ -2098,7 +2102,9 @@ Art. 1894,7 Effets de l'appel
 1. L'appel est suspensif dans la mesure des conclusions prises, sauf en ce qui
 concerne le maintien en détention.
 2. En principe, seuls les points de la décision attaquée par la déclaration d'appel (ou d'appel joint) sont soumis à réexamen.
-Art. 1904
+
+312.0
+- 51 Art. 1904
 Complément d'instruction
 1. Un complément d'instruction n'est possible en appel que dans les cas suivants:
 a) lorsque les parties justifient la découverte, depuis les débats, de nouveaux faits et moyens essentiels et déterminants quant au fond;
@@ -2126,12 +2132,7 @@ de l'article 193 chiffre 2.
 4. Un appel manifestement irrecevable peut être écarté sans échanges d'écritures ni débats, par une décision qui est communiquée aux parties par écrit.
 5. Il peut être statué sans débats lorsqu'une condition de l'action pénale fait
 défaut, notamment en cas de prescription.
-
-312.0
-- 52 4,7
-
-Art. 192
-Présence des parties
+Art. 1924,7 Présence des parties
 1. L'accusé, le plaignant ou la partie civile qui a formé un appel peut être
 représenté par son avocat.
 2. Si la partie appelante ne comparaît pas et n'est pas représentée par son avocat, l'appel est réputé retiré.
@@ -2147,7 +2148,9 @@ Art. 1934 Jugement
 instance.
 2. Il ne peut toutefois modifier le jugement, soit au pénal, soit au civil, au
 préjudice du prévenu qui a appelé, à moins que le ministère public ou la
-partie civile n'ait déposé un appel principal ou un appel par voie de jonction.
+
+312.0
+- 52 partie civile n'ait déposé un appel principal ou un appel par voie de jonction.
 3. Saisi d'un appel fondé sur un vice de procédure affectant l'instruction ou
 les débats, ou lorsqu'il constate un tel vice, le tribunal peut annuler le jugement et renvoyer la cause à l'autorité de première instance pour qu'elle
 remédie au vice constaté et porte un nouveau jugement.
@@ -2171,9 +2174,7 @@ en lui impartissant un délai pour produire le dossier de la cause et ses
 observations qui seront portées à la connaissance du recourant avec un
 délai pour se déterminer;
 d) il complète l'instruction lorsqu'il l'estime utile;
-
-312.0
-- 53 e) il peut statuer sans débats avec l'accord de l'appelant;
+e) il peut statuer sans débats avec l'accord de l'appelant;
 f) il peut confirmer ou atténuer le prononcé.
 
 3. Appel contre les prononcés disciplinaires
@@ -2187,7 +2188,9 @@ tribunal saisi.
 Chapitre 3: Révision
 Art. 1954,7 Motifs de la révision
 1. La révision de tout jugement exécutoire rendu par un tribunal pénal et de
-toute ordonnance pénale exécutoire, sauf en matière de contravention de
+
+312.0
+- 53 toute ordonnance pénale exécutoire, sauf en matière de contravention de
 police, peut être demandée:
 a) lorsque deux jugements inconciliables ont été rendus sur les mêmes
 faits;
@@ -2210,9 +2213,7 @@ Le tribunal cantonal statue sur le pourvoi en révision.
 Art. 198 Forme du pourvoi
 1. Le pourvoi en révision doit être déposé par écrit, en trois exemplaires, auprès du greffe du tribunal cantonal.
 2. Il indique les motifs et les preuves à l'appui.
-
-312.0
-- 54 Art. 199 Délai
+Art. 199 Délai
 Le pourvoi en révision peut être formé:
 a) par le condamné, en tout temps;
 b) par le ministère public, aussi longtemps que l'infraction n'est pas prescrite;
@@ -2227,7 +2228,9 @@ délai pour présenter leurs observations écrites.
 2. S'il paraît de prime abord irrecevable ou mal fondé, le président du tribunal
 cantonal le renvoie à son auteur en lui indiquant brièvement les motifs de
 sa décision et en l'informant que s'il ne s'y soumet pas, il doit, dans les dix
-jours, renvoyer son pourvoi au tribunal cantonal en demandant qu'il soit
+
+312.0
+- 54 jours, renvoyer son pourvoi au tribunal cantonal en demandant qu'il soit
 jugé dans les formes ordinaires.
 Art. 2024
 Complément d'instruction
@@ -2255,9 +2258,7 @@ peine légère, il est, autant que possible réintégré dans les droits découl
 du jugement de révision.
 2. Sur requête présentée aux débats ou dans les 30 jours dès la notification du
 jugement, le juge qui a rendu le jugement de révision alloue, s'il y a lieu,
-
-312.0
-- 55 une indemnité convenable au condamné et peut ordonner la publication du
+une indemnité convenable au condamné et peut ordonner la publication du
 jugement dans le Bulletin officiel ainsi que, si le juge l'estime indiqué, dans
 d'autres journaux.
 3. Si le condamné est décédé, une indemnité convenable est allouée, sur requête des intéressés, aux personnes qu'il était tenu d'assister ou qui ont subi
@@ -2265,14 +2266,16 @@ un tort particulier du fait de sa condamnation.
 4. Pour le surplus, les règles énoncées au sujet de l'indemnité à accorder en
 cas de non-lieu sont applicables.
 Art. 2064
-Recours et force exécutoire
+Recours et force exé cutoire
 Les voies ordinaires de recours contre le jugement après révision sont réservées.
 
 Sixième partie: Frais et exécution des jugements
 Chapitre 1: Frais pénaux
 Art. 2072,4,7,11 De la charge des frais pénaux et des dépens
 1. La condamnation à une peine entraîne, en principe, la condamnation aux
-frais pénaux ainsi qu'aux dépens des parties.
+
+312.0
+- 55 frais pénaux ainsi qu'aux dépens des parties.
 Lorsque la condamnation ne porte que sur une partie des infractions pour
 laquelle l'instruction pénale a été ouverte, les frais correspondant aux autres chefs d'accusation ne peuvent être mis à la charge du condamné. S'il y
 a des frais communs, ceux-ci sont répartis proportionnellement. Les chiffres 2 et 3 de la présente disposition sont réservés.
@@ -2298,11 +2301,7 @@ même fait; en règle générale, celles-ci sont déclarées solidairement respo
 en cas de non-lieu ou d'acquittement.
 6. Lorsque le juge ou le tribunal d'appel modifie le jugement, il peut répartir
 autrement les frais de première instance.
-
-312.0
-- 56 7
-
-Art. 208
+Art. 2087
 Abrogé.
 
 Etat des frais judiciaires
@@ -2323,7 +2322,9 @@ d'une autorité communale, met les frais à la charge du fisc.
 loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives s'appliquant pour le surplus.
 Art. 210bis7,11 Séquestre à fin de garantie
 1. Pour garantir le paiement des frais, de la peine pécuniaire et de l'amende, le
-juge peut ordonner le séquestre des biens du prévenu à concurrence de leur
+
+312.0
+- 56 juge peut ordonner le séquestre des biens du prévenu à concurrence de leur
 montant présumé lorsque:
 a) il est sérieusement à craindre que le prévenu ne s'enfuie ou ne fasse
 disparaître ses biens;
@@ -2346,9 +2347,7 @@ Les jugements pénaux et les ordonnances pénales exécutoires, à l'exception
 des prononcés et des jugements des tribunaux de police, doivent être communiqués, avec diligence, au département compétent, qui en donne l'exécution.
 Art. 21311 Amende
 Abrogé.
-
-312.0
-- 57 Art. 2144,7,11
+Art. 2144,7,11
 Abrogé.
 
 Révocation du sursis
@@ -2365,7 +2364,9 @@ Art. 216 Procès-verbaux
 poursuivent d'office. Ils en indiquent la nature, les circonstances, le temps
 et le lieu. Ils mentionnent les preuves et indices recueillis ainsi que les
 prescriptions légales qui paraissent applicables.
-2. Le procès-verbal est daté et signé, puis transmis à l'autorité compétente, en
+
+312.0
+- 57 2. Le procès-verbal est daté et signé, puis transmis à l'autorité compétente, en
 deux exemplaires, le plus tôt possible, en tout cas dans les huit jours dès la
 découverte de la contravention.
 Art. 217 Valeur probante du procès-verbal
@@ -2391,9 +2392,7 @@ plus tard à l'audience du jugement.
 Art. 2204
 Arrestation par la police
 1. En cas d'urgence, les agents de police assermentés peuvent appréhender
-
-312.0
-- 58 une personne prise en flagrant délit.
+une personne prise en flagrant délit.
 2. Le prévenu doit être remis à l'autorité compétente.
 Art. 2214,7 Détention provisoire
 1. Le président du tribunal de police peut prononcer l'arrestation du prévenu.
@@ -2408,7 +2407,9 @@ ils les remettent, avec le procès-verbal, à l'autorité compétente.
 Art. 2234 Mandats
 1. Sont applicables aux mandats les dispositions réglant la procédure ordinaire.
 2. Abrogé.
-Art. 224 Féries
+
+312.0
+- 58 Art. 224 Féries
 1. Il n'y a pas de féries pour la répression des contraventions de police.
 2. Seuls des actes conservatoires urgents peuvent être accomplis les dimanches et jours fériés.
 
@@ -2429,9 +2430,7 @@ forme de procès, sur la réclamation civile, d'après les constatations faites
 par des experts ou de toute autre manière.
 Si le dommage n'est pas clairement établi, la réclamation civile est envoyée
 au for civil.
-
-312.0
-- 59 Art. 2274 Cas avec instruction
+Art. 2274 Cas avec instruction
 1. Lorsque le prévenu conteste les faits mis à sa charge, le tribunal de police
 procède à l'instruction.
 2. Il se fait assister d'un greffier-juriste.
@@ -2449,7 +2448,9 @@ Art. 228 Jugement
 3. Il indique:
 a) l'autorité qui a rendu la sentence et le greffier qui l'a assistée;
 b) les nom, prénom, profession et domicile du contrevenant, avec mention
-de la comparution ou de la non-comparution;
+
+312.0
+- 59 de la comparution ou de la non-comparution;
 c) la relation sommaire des faits retenus contre lui;
 d) l'indication des dispositions légales appliquées;
 e) la peine prononcée ou la décision acquittant le prévenu;
@@ -2473,10 +2474,7 @@ du dénonciateur ou de la partie civile, en cas de faute. Les frais qui ne peuve
 3. Il n'est accordé d'indemnité de présence ni au dénonciateur, sauf s'il s'agit
 d'un agent assermenté, ni à la partie civile, ni au prévenu.
 4. Le greffier, les témoins et les experts sont indemnisés conformément aux
-dispositions de la loi fixant le tarif des frais et dépens concernant la procé-
-
-312.0
-- 60 dure devant le juge de commune.
+dispositions de la loi fixant le tarif des frais et dépens concernant la procédure devant le juge de commune.
 Art. 2324 Déni de justice
 1. Toute plainte ou dénonciation en cas de contravention de police doit être
 soumise au tribunal de police et être inscrite dans le registre de cette autorité.
@@ -2490,6 +2488,9 @@ membres responsables une amende jusqu'à 100 francs.
 Chapitre 3: Pourvoi en cassation
 Articles 233 à 2394
 Abrogés.
+
+312.0
+- 60 -
 
 Chapitre 4: Dispositions diverses
 Art. 240 Principes généraux
@@ -2513,9 +2514,7 @@ et les jugements des tribunaux de police.
 Art. 2454
 Abrogation et modification de dispositions légales
 1. Toutes les dispositions contraires au présent code sont abrogées, notamment:
-
-312.0
-- 61 1. caduc;
+1. caduc;
 2. caduc;
 3. l'article 27 de l'arrêté du 8 janvier 1969 concernant les installations
 d'alimentation en eau potable;
@@ -2530,7 +2529,9 @@ pollution;
 fédérale sur le commerce des toxiques du 21 mars 1969;
 10. toutes les dispositions des lois, décrets, règlements, ordonnances et
 arrêtés ouvrant la voie du recours au Conseil d'Etat contre les prononcés pénaux administratifs.
-2. L'article 31 chiffre 6 de l'ordonnance cantonale d'exécution du 11 juin 1969
+
+312.0
+- 61 2. L'article 31 chiffre 6 de l'ordonnance cantonale d'exécution du 11 juin 1969
 de la loi fédérale du 1er juillet 1966 sur les épizooties et son ordonnance
 d'exécution du 15 décembre 1967 reçoit la nouvelle teneur suivante:
 «En cas de faute grave ainsi que de récidive, le Département de l'économie
@@ -2567,7 +2568,7 @@ Modification du 13 mai 1992: a.: art. 121, 188,
 183, 186, 187, 189-193, 195, 202, 203, 205-207,
 210, 214, 220-223, 225, 227, 232, 241, 243, 245
 5
-L abrogeant la loi sur les contraventions de police
+L abrogeant la lo i sur les contraventions de police
 du 13 novembre 1995: a.: art. 11, ch. 1
 6
 L fixant le tarif des frais et dépens du 14 mai 1998:
@@ -2591,6 +2592,9 @@ modification du 14 septembre 2006: n.: art.
 13
 modification du 9 novembre 2006: n.t.: art. 167,
 170-174, 176
+14
+modification du 10 avril 2008: n.t.: art. 1a, 94bis,
+130
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -2646,3 +2650,7 @@ BO No 38/2006
 BO No 48/2006
 
 1.7.2007
+
+BO No 26/2008
+
+1.1.2009
