@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.4"
 title: "Arrêté réglant l'organisation et les compétences des autorités administratives chargées de l'application et l'exécution des sanctions pénales des personnes adultes"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/188651/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/188652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32650"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ décembre
 
 Arrêté
 réglant l'organisation et les compétences
-des autorités administratives chargées
-de l'application et l'exécution des sanctions pénales
-des personnes adultes
+des autorités administratives chargées de l'application
+et l'exécution des sanctions pénales des personnes
+adultes
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 274 et suivants du code de procédure pénale neuchâtelois
@@ -37,15 +37,14 @@ arrête:
 Autorités
 compétentes
 
-Article premier Les autorités compétentes en matière d'exécution des
+Article premier2) Les autorités compétentes en matière d'exécution des
 sanctions pénales sont, outre le juge dans les cas prévus par la loi, les
 suivantes:
 a) le Département de la justice, de la sécurité et des finances;
-b) la commission d'application des mesures;
-c) la commission de dangerosité;
-d) le service pénitentiaire;
-e) le service de la probation;
-f) le service financier.
+b) la commission de dangerosité;
+c) le service pénitentiaire;
+d) le service de la probation;
+e) le service financier.
 
 Département de la
 justice, de la
@@ -74,6 +73,8 @@ autorité.
 FO 2007 No 1
 1)
 RSN 322.0
+2)
+Teneur selon A du 1er décembre 2008 (FO 2008 N° 55)
 
 1
 
@@ -83,41 +84,11 @@ d'application des
 mesures
 1. Compétences
 
-Art. 3 1Les compétences de la commission d'application des mesures
-découlant de l'article 279 CPPN sont notamment les suivantes:
-a) désigner l'établissement approprié (art. 59, al. 2, 61 CP);
-b) proposer au juge la prolongation du traitement institutionnel (art. 59 CP);
-c) statuer sur toutes les mesures applicables aux jeunes adultes (art. 61 CP);
-d) proposer au juge la réintégration dans la mesure (art. 62a, al. 3, CP);
-e) requérir du juge qu’un internement soit ordonné (art. 62c, al. 4, CP);
-f) statuer sur la libération conditionnelle des mesures (art. 62d CP);
-g) ordonner un traitement institutionnel initial temporaire (art. 63, al. 3, CP);
-h) proposer au juge la poursuite du traitement ambulatoire (art. 63, al. 4, CP);
-i) procéder à l’examen annuel de la situation de la personne soumise à un
-traitement ambulatoire (art. 63a, al. 1, CP);
-j) ordonner l'arrêt du traitement ambulatoire (art. 63a, al. 2, CP);
-k) ordonner un placement allégé ou l’exécution du solde de la mesure sous la
-forme de travail externe, ou sous la forme de travail et de logement
-externes (art. 90, al. 2bis, CP);
-l) prendre des décisions concernant le travail, la
-perfectionnement et la rémunération (art. 90, al. 3, CP);
+Art. 33)
 
-formation
-
-et
-
-le
-
-m) prendre des décisions concernant les relations avec le monde extérieur (art.
-90, al. 4, CP);
-n) interrompre l’exécution de la mesure (art. 92 CP);
-o) prolonger le délai d’épreuve, lever l’assistance de probation ou en ordonner
-une nouvelle, modifier les règles de conduite, les révoquer ou en imposer
-de nouvelles (art. 95, al. 4, CP).
 2. Organisation
 
-Art. 4 Le secrétariat de la commission d'application des mesures est assuré
-par le Département de la santé et des affaires sociales.
+Art. 44)
 
 La commission de
 dangerosité
@@ -150,12 +121,8 @@ a. Peines
 assorties du
 sursis partiel
 
-2
-
 Art. 7 1Lorsqu’une peine prononcée à l’encontre d’un condamné a été
 partiellement suspendue, le service pénitentiaire est chargé notamment de:
-
-351.4
 a) s'assurer de l'exécution de la partie de la peine non suspendue selon les
 dispositions de l'article 9 du présent arrêté;
 b) s'assurer du contrôle du sursis par l'autorité de probation, lorsque des
@@ -182,10 +149,19 @@ c) informer l'autorité judiciaire qui a statué dans la cause, qu'en dépit d�
 avertissement formel, le condamné ne respecte pas les modalités fixées en
 vue de l’exécution du travail d’intérêt général (art. 39 CP).
 
+3)
+4)
+
+2
+
+Abrogé par A du 1er décembre 2008 (FO 2008 N° 55)
+Abrogé par A du 1er décembre 2008 (FO 2008 N° 55)
+
+351.4
 c. Peine en milieu
 stationnaire
 
-Art. 92)
+Art. 95)
 
 1
 
@@ -208,14 +184,6 @@ i) autoriser le condamné à exécuter sa peine sous le régime de la semidéten
 Les modalités d'exécution sont réglées par arrêté;
 j) ordonner le transfert de la personne détenue dans un autre établissement
 ou un autre régime;
-
-2)
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-
-3
-
-351.4
 k) autoriser la personne détenue à exécuter le solde de sa peine sous la forme
 de travail externe, ou sous la forme de travail et de logement externes (art.
 77a CP);
@@ -241,10 +209,54 @@ b) proposer d’ordonner la réintégration du condamné dans l’exécution de 
 peine (art. 95, al. 5, CP).
 c) proposer le changement de sanction au juge compétent lorsque les
 conditions d'une mesure (art. 59 à 61 CP) paraissent réunies (art. 65 CP).
-d. Internement
+
+5)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+3
+
+351.4
+3. Application des
+mesures
+a. Traitements
+thérapeutiques
+et ambulatoires
+
+Art. 9a6) Le service pénitentiaire est compétent pour:
+a) désigner l'établissement approprié (art. 59, al. 2, 61 CP);
+b) proposer au juge la prolongation du traitement institutionnel (art. 59 CP);
+c) statuer sur toutes les mesures applicables aux jeunes adultes (art. 61 CP);
+d) proposer au juge la réintégration dans la mesure (art. 62a, al. 3, CP);
+e) requérir du juge qu’un internement soit ordonné (art. 62c, al. 4, CP);
+f) statuer sur la libération conditionnelle des mesures (art. 62d CP);
+g) ordonner un traitement institutionnel initial temporaire (art. 63, al. 3, CP);
+h) proposer au juge la poursuite du traitement ambulatoire (art. 63, al. 4, CP);
+i) procéder à l’examen annuel de la situation de la personne soumise à un
+traitement ambulatoire (art. 63a, al. 1, CP);
+j) ordonner l'arrêt du traitement ambulatoire (art. 63a, al. 2, CP);
+k) ordonner un placement allégé ou l’exécution du solde de la mesure sous la
+forme de travail externe, ou sous la forme de travail et de logement
+externes (art. 90, al. 2bis, CP);
+l) prendre des décisions concernant le travail, la
+perfectionnement et la rémunération (art. 90, al. 3, CP);
+
+formation
+
+et
+
+le
+
+m) prendre des décisions concernant les relations avec le monde extérieur
+(art. 90, al. 4, CP);
+n) interrompre l’exécution de la mesure (art. 92 CP);
+o) prolonger le délai d’épreuve, lever l’assistance de probation ou en ordonner
+une nouvelle, modifier les règles de conduite, les révoquer ou en imposer
+de nouvelles (art. 95, al. 4, CP).
+b. Internement
 1. Compétences
 
-Art. 103) Le service pénitentiaire est compétent notamment pour:
+Art. 107) Le service pénitentiaire est compétent notamment pour:
 a) désigner l’établissement dans lequel le condamné sera placé (art. 64, al. 4,
 CP);
 b) établir la planification de l'exécution de la mesure (art. 90, al. 2, CP) et
@@ -260,17 +272,20 @@ alinéa 3, CP (art. 64a, al. 4, CP);
 f) prononcer la libération définitive de la mesure (art. 64a, al. 5, CP);
 g) proposer au juge qui a prononcé la mesure la révocation de la libération
 conditionnelle et la réintégration dans l'exécution de la mesure dans les cas
+6)
+7)
+
+4
+
+Introduit par A du 1er décembre 2008 (FO 2008 N° 55)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 1er décembre 2008 (FO 2008
+N° 55)
+
+351.4
 prévus aux articles 64a, alinéa 3, et 95, alinéa 3, CP (art. 64a, al. 3 et 4,
 CP);
 h) saisir le président de l'autorité judiciaire qui a statué dans la cause lorsque
 les conditions d'une mesure (59 à 61 CP) paraissent réunies (65 CP).
-3)
-
-4
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-
-351.4
 i) saisir le juge compétent lorsqu'il estime qu'une libération conditionnelle est
 envisageable (art. 64, al. 3, CP).
 2. Examen initial
@@ -287,7 +302,7 @@ Art. 12 Le service pénitentiaire examine au moins une fois par année et pour
 la première fois après une période de deux ans, si l'auteur peut être libéré
 conditionnellement de l'internement et, dans l'affirmative, quand il peut l'être.
 
-e. Autres mesures Art. 13
+4. Autres mesures Art. 138)
 
 Dans le cas où le condamné fait l’objet d’une interdiction d’exercer
 une profession, le service pénitentiaire est compétent pour la levée de
@@ -336,26 +351,32 @@ Indemnités
 Art. 17 Le Conseil d'Etat détermine l'indemnisation des membres des
 commissions.
 
+8)
+
+Teneur selon A du 1er décembre 2008 (FO 2008 N° 55)
+
+5
+
+351.4
 Entrée en vigueur
 
 Art. 18
+2
 
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2007.
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5
+6
 
 351.4
 Annexe
 à l'arrêté réglant l'organisation et les compétences
 des autorités administratives chargées de l'application et
-l'exécution des sanctions pénales des personnes adultes4)
+l'exécution des sanctions pénales des personnes adultes9)
 Organe
 compétent
 
@@ -364,31 +385,30 @@ Décision
 Voies de
 recours
 
-Fixe la peine de substitution (art. 36, al.
-2, CP)
+Fixe la peine de substitution (art. 36, al. 2,
+CP)
 
 Cour de
 cassation
 
 1.2
 
-Se prononce sur la suspension de la
-peine privative de liberté et ses modalités
-(art. 36, al. 3, CP)
+Se prononce sur la suspension de la peine
+privative de liberté et ses modalités (art.
+36, al. 3, CP)
 
 Cour de
 cassation
 
 1.3
 
-Convertit le travail d’intérêt général en
-une peine pécuniaire ou en une peine
-privative de liberté dans la mesure où,
-malgré un avertissement, le condamné
-ne l’exécute pas conformément au
-jugement ou aux conditions et charges
-fixées par l’autorité compétente (art. 39
-CP)
+Convertit le travail d’intérêt général en une
+peine pécuniaire ou en une peine privative
+de liberté dans la mesure où, malgré un
+avertissement, le condamné ne l’exécute
+pas conformément au jugement ou aux
+conditions et charges fixées par l’autorité
+compétente (art. 39 CP)
 
 Cour de
 cassation
@@ -412,8 +432,8 @@ cassation
 
 1.6
 
-Prolonge le traitement ambulatoire (art.
-63, al. 4, CP)
+Prolonge le traitement ambulatoire (art. 63,
+al. 4, CP)
 
 Cour de
 cassation
@@ -431,8 +451,8 @@ cassation
 1.8
 
 Se prononce sur l'exécution de la peine
-privative de liberté suspendue (art. 63b,
-al. 2 et 4, CP) et sur son remplacement
+privative de liberté suspendue (art. 63b, al.
+2 et 4, CP) et sur son remplacement
 éventuel par une mesure thérapeutique
 institutionnelle (art. 63b, al. 5, CP)
 
@@ -458,29 +478,13 @@ cassation
 
 1.11
 
-Statue sur le changement de
-l'internement en un traitement
-thérapeutique institutionnel (art. 64b, 65
-CP)
+Statue sur le changement de l'internement
+en un traitement thérapeutique
+institutionnel (art. 64b, 65 CP)
 
 Cour de
 cassation
 
-1.1
-
-4)
-
-6
-
-Le président de
-l'autorité
-judiciaire qui a
-statué dans la
-cause
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-
-351.4
 1.12
 
 Prolonge l'assistance de probation ou les
@@ -489,13 +493,29 @@ règles de conduite (art. 87, al. 3, CP)
 Cour de
 cassation
 
+1.1
+
+9)
+
+Le président de
+l'autorité
+judiciaire qui a
+statué dans la
+cause
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 1er décembre 2008 (FO 2008
+N° 55)
+
+7
+
+351.4
 1.13
 
-Exerce les compétences prévues à
-l'article 95, alinéas 4 et 5, CP, si les
-règles de conduite ou l'assistance de
-probation ont été ordonnées par un juge
-(art. 62a, 63 ou 89 CP)
+Exerce les compétences prévues à l'article
+95, alinéas 4 et 5, CP, si les règles de
+conduite ou l'assistance de probation ont
+été ordonnées par un juge (art. 62a, 63 ou
+89 CP)
 
 Cour de
 cassation
@@ -503,19 +523,19 @@ cassation
 1.14
 
 Exerce les compétences de l'article 95,
-alinéas 4 et 5, CP, si la réintégration
-dans l'exécution de peine (art. 89, al. 3,
-CP) ou une révocation de sursis (art. 46,
-al. 4, CP) doit être envisagée, en
-l'absence de nouveau crime ou délit
+alinéas 4 et 5, CP, si la réintégration dans
+l'exécution de peine (art. 89, al. 3, CP) ou
+une révocation de sursis (art. 46, al. 4, CP)
+doit être envisagée, en l'absence de
+nouveau crime ou délit
 
 Cour de
 cassation
 
 1.15
 
-Ordonne l'exécution de l'amende (art.
-107, al. 3, CP)
+Ordonne l'exécution de l'amende (art. 107,
+al. 3, CP)
 
 Cour de
 cassation
@@ -527,8 +547,8 @@ nouvelle
 infraction
 
 Exerce les compétences prévues par le
-code pénal (art. 62a, al. 1, 63a, al. 3, et
-89, al. 1, CP)
+code pénal (art. 62a, al. 1, 63a, al. 3, et 89,
+al. 1, CP)
 
 Cour de
 cassation
@@ -573,10 +593,10 @@ administratif
 5.2
 
 Rend les décisions relatives aux
-approbations et aux autorisations
-exigées par le code pénal suisse, du 21
-décembre 1937, ou les lois annexes (art.
-277, let. c, CPPN)
+approbations et aux autorisations exigées
+par le code pénal suisse, du 21 décembre
+1937, ou les lois annexes (art. 277, let. c,
+CPPN)
 
 Tribunal
 administratif
@@ -584,8 +604,8 @@ administratif
 5.3
 
 Rend toutes décisions en matière de
-transfèrement des personnes
-condamnées (art. 277, let. d, CPPN)
+transfèrement des personnes condamnées
+(art. 277, let. d, CPPN)
 
 Tribunal
 administratif
@@ -595,132 +615,11 @@ administratif
 Exerce la compétence résiduelle pour
 toutes les autres questions qui peuvent
 surgir à propos de l'exécution des
-jugements qui ne sont pas du ressort
-d'une autre autorité (art. 277, let. d,
-CPPN)
+jugements qui ne sont pas du ressort d'une
+autre autorité (art. 277, let. d, CPPN)
 
 Tribunal
 administratif
-
-Rend toutes les décisions en matière de
-mesures applicables aux jeunes adultes
-et exerce toutes les compétences
-prévues par le code pénal et qui ne sont
-pas réservées au juge (art. 61et ss CP)
-
-Cour de
-cassation
-
-Statue sur la libération conditionnelle des
-mesures (art. 62d CP), et l'assortit de
-directives (art. 62, al. 3, CP)
-
-Cour de
-cassation
-
-6.1
-
-6.2
-
-Commission
-d'application des
-mesures (CAM)
-
-7
-
-351.4
-6.3
-
-Examine d'office ou sur demande, si
-l'auteur peut être libéré
-conditionnellement de l'exécution de la
-mesure ou si la mesure peut être levée
-et, dans l'affirmative, quand elle peut
-l'être (art. 62d, al. 1, CP)
-
-Cour de
-cassation
-
-6.4
-
-Ordonne un traitement institutionnel initial
-(art. 63, al. 3, CP)
-
-Cour de
-cassation
-
-6.5
-
-Procède à l’examen annuel de la
-situation de la personne soumise à un
-traitement ambulatoire (art. 63a, al. 1,
-CP)
-
-Cour de
-cassation
-
-6.6
-
-Ordonne l'arrêt du traitement ambulatoire
-(art. 63a, al. 2, CP)
-
-Cour de
-cassation
-
-6.7
-
-Ordonne un placement allégé ou
-l’exécution du solde de la mesure sous la
-forme de travail externe, ou sous la
-forme de travail et de logement externes
-(art. 77a CP)
-
-Cour de
-cassation
-
-6.8
-
-Accorde des allégements, notamment
-des congés (art. 90, al. 4, CP)
-
-Cour de
-cassation
-
-6.9
-
-Interrompt l’exécution de la mesure (art.
-92 CP)
-
-Cour de
-cassation
-
-6.10
-
-Prolonge le délai d’épreuve, lève
-l’assistance de probation ou en ordonne
-une nouvelle, modifie les règles de
-conduite imposées, les révoque ou en
-impose de nouvelles (art. 95, al. 4, CP)
-
-Cour de
-cassation
-
-6.11
-
-Ordonne la réintégration dans l’exécution
-de la peine (art. 95, al. 5, CP)
-
-Cour de
-cassation
-
-6.12
-
-Désigne l’autorité médicale ou
-thérapeutique en charge du traitement
-ambulatoire (art. 279 CPPN)
-
-Cour de
-cassation
 
 Fixe et modifie les modalités d’exécution
 du travail d’intérêt général (art. 38 CP)
@@ -729,24 +628,36 @@ Département →
 Tribunal
 administratif
 
-7.2
-
 Prononce un avertissement formel à
-l’endroit du condamné qui ne respecte
-pas les modalités fixées en vue de
-l’exécution du travail d’intérêt général
-(art. 39 CP)
+l’endroit du condamné qui ne respecte pas
+les modalités fixées en vue de l’exécution
+du travail d’intérêt général (art. 39 CP)
 
 Département →
 Tribunal
 administratif
 
+6.1 à 6.1210)
+7.1
+
+7.2
+
+10)
+
+8
+
+Service
+pénitentiaire
+
+Abrogés par A du 19 décembre 2007 (FO 2007 N° 97)
+
+351.4
 7.3
 
 Impose les traitements ambulatoires qui
 doivent être suivis simultanément à
-l'exécution d'une peine privative de
-liberté (art. 63, al. 2, CP a contrario)
+l'exécution d'une peine privative de liberté
+(art. 63, al. 2, CP a contrario)
 
 Département →
 Tribunal
@@ -770,21 +681,13 @@ Département →
 Tribunal
 administratif
 
-7.1
-
-8
-
-Service
-pénitentiaire
-
-351.4
 7.6
 
-Se prononce sur la libération
-conditionnelle de l'internement (art. 64b,
-al. 1, CP) et assortit sa décision d'une
-assistance de probation et des règles de
-conduite nécessaires (64a, al. 5, CP)
+Se prononce sur la libération conditionnelle
+de l'internement (art. 64b, al. 1, CP) et
+assortit sa décision d'une assistance de
+probation et des règles de conduite
+nécessaires (64a, al. 5, CP)
 
 Département →
 Tribunal
@@ -793,8 +696,8 @@ administratif
 7.7
 
 Examine au moins une fois par année et
-pour la première fois après une période
-de deux ans, si l'auteur peut être libéré
+pour la première fois après une période de
+deux ans, si l'auteur peut être libéré
 conditionnellement de l'internement et,
 dans l'affirmative, quand il peut l'être (art.
 64b, al. 1, let. a, CP)
@@ -817,8 +720,8 @@ administratif
 7.9
 
 Lève l’interdiction d’exercer une
-profession, ou la limitation de sa durée
-ou son contenu (art. 67a, al. 3 à 5, CP)
+profession, ou la limitation de sa durée ou
+son contenu (art. 67a, al. 3 à 5, CP)
 
 Département →
 Tribunal
@@ -826,8 +729,8 @@ administratif
 
 7.10
 
-Autorise l'exécution anticipée (art. 75, al.
-2, CP)
+Autorise l'exécution anticipée (art. 75, al. 2,
+CP)
 
 Département →
 Tribunal
@@ -844,11 +747,10 @@ administratif
 
 7.12
 
-Autorise la personne détenue à exécuter
-le solde de sa peine sous la forme de
-travail externe, ou sous la forme de
-travail et de logement externes (art. 77a
-CP)
+Autorise la personne détenue à exécuter le
+solde de sa peine sous la forme de travail
+externe, ou sous la forme de travail et de
+logement externes (art. 77a CP)
 
 Département →
 Tribunal
@@ -856,9 +758,10 @@ administratif
 
 7.13
 
-Autorise le condamné à exécuter sa
-peine sous le régime de la semidétention (art. 77b CP), ou sous la forme
-de journées séparées (art. 79 CP)
+Autorise le condamné à exécuter sa peine
+sous le régime de la semi-détention (art.
+77b CP), ou sous la forme de journées
+séparées (art. 79 CP)
 
 Département →
 Tribunal
@@ -866,9 +769,9 @@ administratif
 
 7.14
 
-Accorde des allégements dont
-notamment des congés (art. 84, al. 6,
-CP), et l'assortit de directives
+Accorde des allégements dont notamment
+des congés (art. 84, al. 6, CP), et l'assortit
+de directives
 
 Département →
 Tribunal
@@ -897,31 +800,9 @@ administratif
 
 7.17
 
-Accorde des allégements, notamment
-des congés (art. 90, al. 4, 75a CP) et
-impose les règles de conduite
-nécessaires
-
-Département →
-Tribunal
-administratif
-
-7.18
-
-Décide de l'interruption de l’exécution de
-la peine et impose les règles de conduite
-nécessaires (art. 92 CP)
-
-Département →
-Tribunal
-administratif
-
-7.19
-
-Arrête les règles de conduite dans le
-cadre de la libération conditionnelle et
-assure le contrôle du respect de celles-ci
-par l’autorité de probation (art. 93 CP)
+Accorde des allégements, notamment des
+congés (art. 90, al. 4, 75a CP) et impose
+les règles de conduite nécessaires
 
 Département →
 Tribunal
@@ -930,11 +811,34 @@ administratif
 9
 
 351.4
+
+10
+
+7.18
+
+Décide de l'interruption de l’exécution de la
+peine et impose les règles de conduite
+nécessaires (art. 92 CP)
+
+Département →
+Tribunal
+administratif
+
+7.19
+
+Arrête les règles de conduite dans le cadre
+de la libération conditionnelle et assure le
+contrôle du respect de celles-ci par
+l’autorité de probation (art. 93 CP)
+
+Département →
+Tribunal
+administratif
+
 7.20
 
-Décide l'ajournement des peines
-assorties d'un sursis partiel (art. 285
-CPPN)
+Décide l'ajournement des peines assorties
+d'un sursis partiel (art. 285 CPPN)
 
 Département →
 Tribunal
@@ -970,22 +874,145 @@ Département →
 Tribunal
 administratif
 
+7.24
+
+Rend toutes les décisions en matière de
+mesures applicables aux jeunes adultes et
+exerce toutes les compétences prévues
+par le code pénal et qui ne sont pas
+réservées au juge (art. 61et ss CP)
+
+Département →
+Tribunal
+administratif
+
+7.25
+
+Statue sur la libération conditionnelle des
+mesures (art. 62d CP), et l'assortit de
+directives (art. 62, al. 3, CP)
+
+Département →
+Tribunal
+administratif
+
+7.26
+
+Examine d'office ou sur demande, si
+l'auteur peut être libéré conditionnellement
+de l'exécution de la mesure ou si la
+mesure peut être levée et, dans
+l'affirmative, quand elle peut l'être (art. 62d,
+al. 1, CP)
+
+Département →
+Tribunal
+administratif
+
+7.27
+
+Ordonne un traitement institutionnel initial
+(art. 63, al. 3, CP)
+
+Département →
+Tribunal
+administratif
+
+7.28
+
+Procède à l’examen annuel de la situation
+de la personne soumise à un traitement
+ambulatoire (art. 63a, al. 1, CP)
+
+Département →
+Tribunal
+administratif
+
+7.29
+
+Ordonne l'arrêt du traitement ambulatoire
+(art. 63a, al. 2, CP)
+
+Département →
+Tribunal
+administratif
+
+7.30
+
+Ordonne un placement allégé ou
+l’exécution du solde de la mesure sous la
+forme de travail externe, ou sous la forme
+de travail et de logement externes (art. 77a
+CP)
+
+Département →
+Tribunal
+administratif
+
+7.31
+
+Accorde des allégements, notamment des
+congés (art. 90, al. 4, CP)
+
+Département →
+Tribunal
+administratif
+
+7.32
+
+Interrompt l’exécution de la mesure (art. 92
+CP)
+
+Département →
+Tribunal
+administratif
+
+351.4
+7.33
+
+Prolonge le délai d’épreuve, lève
+l’assistance de probation ou en ordonne
+une nouvelle, modifie les règles de
+conduite imposées, les révoque ou en
+impose de nouvelles (art. 95, al. 4, CP)
+
+Département →
+Tribunal
+administratif
+
+7.34
+
+Ordonne la réintégration dans l’exécution
+de la peine (art. 95, al. 5, CP)
+
+Département →
+Tribunal
+administratif
+
+7.35
+
+Désigne l’autorité médicale ou
+thérapeutique en charge du traitement
+ambulatoire (art. 279 CPPN)
+
+Département →
+Tribunal
+administratif
+
 8.1
 
-10
+Service
+financier
 
-Service financier
-
-Fixe au condamné un délai de paiement
-et autorise le paiement par acomptes
-(art. 35 CP)
+Fixe au condamné un délai de paiement et
+autorise le paiement par acomptes (art. 35
+CP)
 
 8.2
 
-Intente contre le condamné une
-poursuite pour dettes, pour autant qu'un
-résultat puisse en être attendu (art. 35,
-al. 3, CP)
+Intente contre le condamné une poursuite
+pour dettes, pour autant qu'un résultat
+puisse en être attendu (art. 35, al. 3, CP)
 
 8.3
 
@@ -993,17 +1020,19 @@ Lorsque les peines pécuniaires ou les
 amendes ne sont pas payées et sont
 inexécutables par la voie de la poursuite
 pour dettes, le service saisit, lorsque le
-droit fédéral le prévoit (art. 36, al. 1, CP),
-le président de l'autorité judiciaire qui a
-statué dans la cause afin qu’il statue sur
-la peine privative de liberté de
-substitution (art. 35, 36 et 107 CP)
+droit fédéral le prévoit (art. 36, al. 1, CP), le
+président de l'autorité judiciaire qui a
+statué dans la cause afin qu’il statue sur la
+peine privative de liberté de substitution
+(art. 35, 36 et 107 CP)
 
 8.4
 
-Transmet à l'office d'application des
-peines (art. 36 CP), en vue de l'exécution
-de la peine privative de liberté de
-substitution, l'acte de défaut de biens ou
-une attestation de non-paiement (art. 35,
-al. 3, 36, al. 1, CP)
+Transmet à l'office d'application des peines
+(art. 36 CP), en vue de l'exécution de la
+peine privative de liberté de substitution,
+l'acte de défaut de biens ou une attestation
+de non-paiement (art. 35, al. 3, 36, al. 1,
+CP)
+
+11
