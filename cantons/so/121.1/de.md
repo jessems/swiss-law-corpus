@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75578/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/75580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "pdf"
 ---
 
 121.1
 Kantonsratsgesetz
-Vom 24. September 1989 (Stand 1. Januar 2008)
+Vom 24. September 1989 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 69 der Kantonsverfassung vom 8. Juni 1986 nach
@@ -620,6 +620,11 @@ eingefügt am 3. September 2003 (WoV-Gesetz).
 § 40. 2. Sachvorlagen, Gesetzesentwürfe )
 Der Kantonsrat kann beschliessen, einen Gesetzesentwurf zweimal zu
 beraten.
+bis 2
+
+§ 40 . ) Beschlüsse über nicht gebundene Ausgaben
+Beschlüssen über nicht gebundene Ausgaben (Verpflichtungs- und Voranschlagskredite) muss die Mehrheit der Mitglieder des Kantonsrates zustimmen. Wird beim Ausgabenbeschluss das nötige Quorum nicht erreicht,
+gilt das Geschäft ohne formelle Schlussabstimmung als abgelehnt.
 § 41. Volksinitiativen
 Ist eine Volksinitiative in Form der ausgearbeiteten Vorlage zustandegekommen, unterbreitet der Regierungsrat dem Kantonsrat Botschaft und
 Entwurf
@@ -648,44 +653,38 @@ e) die Gründe für Rechtsetzungs- oder Finanzdelegationen;
 f) die personellen und finanziellen Auswirkungen einer Vorlage und die
 geplanten Massnahmen für ihren Vollzug;
 g) die Folgekosten für die Gemeinden.
+
+________________
+1
+
+)
+)
+
 2
+
+10
+
+§ 40 Marginalie Fassung vom 3. September 2003 (WoV-Gesetz).
+bis
+§ 40 eingefügt am 29. Oktober 2008.
+
+121.1
+1
 
 § 43. ) 3. Volksauftrag
 1
-3
+2
 Ist ein Volksauftrag zustande gekommen, prüft die Ratsleitung ), ob er
-4
+3
 einen zulässigen Inhalt hat. Erachtet die Ratsleitung ) den Volksauftrag
 nicht als offensichtlich unzulässig, überweist sie ihn in der Regel dem Regierungsrat zur Stellungnahme. Offensichtlich unzulässige Volksaufträge
-5
+4
 unterbreitet die Ratsleitung ) direkt dem Kantonsrat mit dem Antrag, sie
 ungültig zu erklären.
 2
 Jeder Volksauftrag wird den Ratsmitgliedern samt der Begründung und
 gegebenenfalls der Stellungnahme des Regierungsrates schriftlich unterbreitet. Eine mündliche Begründung des Volksauftrages findet nicht statt.
 Die Stellungnahme des Regierungsrates wird auch dem Erstunterzeichner
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-10
-
-§ 40 Marginalie Fassung vom 3. September 2003 (WoV-Gesetz).
-§ 43 Fassung vom 3. September 2003 (WoV-Gesetz).
-Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
-Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
-Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
-
-121.1
 schriftlich mitgeteilt.
 3
 In der Regel wird über einen Volksauftrag in einer der vier auf die Einreichung folgenden Sessionen beraten.
@@ -706,13 +705,14 @@ Verordnung oder Verordnungsänderung schriftlich Einspruch erheben. Der
 Einspruch ist nach Möglichkeit kurz zu begründen.
 3
 Erheben mindestens 17 Ratsmitglieder Einspruch, entscheidet der Rat
-1
+5
 über die Bestätigung des Einspruchs in der Regel in der nächsten Session. )
 4
 Die Absätze 1-3 gelten sinngemäss auch für Verordnungen und Geschäftsreglemente der Gerichte.
 § 45. 5. Beschwerden
 1
-Beschwerden, die an den Kantonsrat gerichtet sind, weist die Ratslei2
+Beschwerden,
+die an den Kantonsrat gerichtet sind, weist die Ratslei6
 tung ) zur Vorbehandlung und Antragstellung einer Kommission zu.
 2
 Das Geschäftsreglement regelt das Verfahren. Der Kantonsrat prüft den
@@ -724,7 +724,33 @@ Heisst der Kantonsrat die Beschwerde gut, weist er die Sache zur Neubeurteilung 
 5
 Weist der Kantonsrat die Beschwerde ab, begründet die Kommission den
 Entscheid aufgrund der Verhandlungen und eröffnet ihn den Parteien.
-bis 3
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+§ 43 Fassung vom 3. September 2003 (WoV-Gesetz).
+Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
+Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
+Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
+§ 44 Absatz 3 Fassung vom 19. Juni 2002 Parlamentsreform.
+Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
+
+11
+
+121.1
+bis 1
 
 § 45 . ) 6. Weitere Verhandlungsgegenstände
 Für die Befugnisse des Kantonsrates bezogen auf:
@@ -736,24 +762,6 @@ Für die Befugnisse des Kantonsrates bezogen auf:
 - Geschäftsbericht
 gelten die Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung.
 
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-§ 44 Absatz 3 Fassung vom 19. Juni 2002 Parlamentsreform.
-Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
-bis
-§ 45 eingefügt am 3. September 2003 (WoV-Gesetz).
-
-11
-
-121.1
 VII. Oberaufsicht
 § 46. 1. Geschäftsprüfungskommission
 1
@@ -770,7 +778,7 @@ Die Finanzkommission überwacht den gesamten Finanzhaushalt, einschliesslich der
 und Stiftungen des kantonalen Rechts. Sie berät insbesondere den Voranschlag, die Nachtragskredite, die Staatsrechnung und die Finanzplanung.
 Über ihre Feststellungen kann sie dem Kantonsrat jederzeit Bericht erstatten und Antrag stellen.
 2
-1
+2
 Beschliesst die Ratsleitung ) nichts anderes, überprüft und begutachtet
 die Finanzkommission alle Vorlagen und Geschäfte auf ihre finanzielle
 Tragweite, ihre Wirtschaftlichkeit und Einordnung in die Finanzplanung
@@ -778,14 +786,34 @@ und in den gesamten Finanzhaushalt. Sie stellt dem Kantonsrat Antrag.
 3
 Der Kantonsrat kann der Finanzkommission durch Verordnung weitere
 Aufgaben übertragen.
-bis 2
+bis 3
 
 § 47 . ) Aussenstehende Revisionsorgane
 1
 Die Finanzkommission kann aussenstehende Revisionsorgane beiziehen.
 2
 Die Berichte der Revisionsorgane sind dem Regierungsrat und der Finanzkontrolle zuzustellen.
+
+________________
+1
+
+)
+)
 3
+)
+2
+
+12
+
+bis
+
+§ 45 eingefügt am 3. September 2003 (WoV-Gesetz).
+Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
+bis
+§ 47 eingefügt am 3. September 2003 (WoV-Gesetz).
+
+121.1
+1
 
 § 48. ) Finanzkontrolle
 Die Stellung und Aufgaben der Finanzkontrolle richten sich nach der Gesetzgebung über die wirkungsorientierte Verwaltungsführung.
@@ -799,26 +827,7 @@ Sie kann dem Kantonsrat über ihre Feststellungen jederzeit Bericht erstatten un
 § 50. 4. Gemeinsame Bestimmungen, Inspektionen
 1
 Die Aufsichtskommissionen können zur Erfüllung ihrer Aufgaben Inspektionen durchführen. Eine Inspektion ist dem zuständigen Departementsvorsteher in der Regel anzukündigen.
-________________
-1
-
-)
-)
-)
-
 2
-3
-
-12
-
-Bezeichnung gemäss Beschluss vom 19. Juni 2002 Parlamentsreform.
-bis
-§ 47 eingefügt am 3. September 2003 (WoV-Gesetz).
-§ 48 Fassung vom 3. September 2003 (WoV-Gesetz).
-
-121.1
-2
-
 Stellt eine Aufsichtskommission Mängel in der Geschäftsführung fest
 oder will sie Empfehlungen abgeben, bietet sie vor Abschluss ihrer Beratungen dem Departementsvorsteher Gelegenheit zur Stellungnahme.
 3
@@ -826,8 +835,9 @@ Durch Nachkontrollen prüft sie, ob die festgestellten Mängel behoben
 und ihre Empfehlungen verwirklicht worden sind.
 4
 Die Aufsichtskommission kann Teile einer Inspektion an Sachverständige
-übertragen. Soweit zur Erfüllung des Auftrags erforderlich, kann die Aufsichtskommission den Sachverständigen jene Informationsrechte gewähren, die der Kommission selber zustehen. Die Berichte der Sachverständigen sind dem Regierungsrat und, soweit deren Aufgabenkreis betroffen
-1
+übertragen. Soweit zur Erfüllung des Auftrags erforderlich, kann die Aufsichtskommission den Sachverständigen jene Informationsrechte gewähren, die der Kommission selber zustehen. Die Berichte der Sachverständigen sind dem Regierungsrat und, soweit
+deren Aufgabenkreis betroffen
+2
 ist, der Finanzkontrolle zuzustellen. )
 § 51. Gegenseitige Orientierung
 Die Aufsichtskommissionen unterrichten einander über Feststellungen, die
@@ -844,24 +854,11 @@ die übrigen Teilnehmer der Kommissionssitzungen nicht befugt, über die
 Verhandlungen oder die vorläufigen Erkenntnisse Aussagen zu machen.
 4
 Die parlamentarische Untersuchungskommission kann Auskunftspersonen befragen und Zeugen einvernehmen sowie die Herausgabe von Akten
-verlangen. Sie kann von Behörden und Dienststellen sowie von Behördemitgliedern, Staatsbediensteten
-und Privatpersonen schriftliche und
-2
+verlangen. Sie kann von Behörden und Dienststellen sowie von Behördemitgliedern, Staatsbediensteten und Privatpersonen schriftliche und
+3
 mündliche Auskünfte einholen. )
 5
-Soweit keine besonderen Vorschriften über die Beweiserhebung bestehen, gelten sinngemäss die Bestimmungen des Gesetzes über den Rechts3
-schutz in Verwaltungssachen. )
-6
-Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von
-Akten verweigert oder die Schweigepflicht gemäss Absatz 3 verletzt, wird
-4
-nach Artikel 292 des schweizerischen Strafgesetzbuches bestraft. )
-1
-
-bis 5
-
-§ 52 . ) Unmittelbar Betroffene
-Die Untersuchungskommission stellt fest, welche Personen durch die Untersuchung in ihren Interessen unmittelbar betroffen sind. Sobald feststeht, dass sie unmittelbar betroffen sind, werden sie darüber informiert.
+Soweit keine besonderen Vorschriften über die Beweiserhebung beste1
 
 ________________
 1
@@ -869,27 +866,32 @@ ________________
 )
 )
 )
-4
-)
-5
-)
+
 2
 3
 
+§ 48 Fassung vom 3. September 2003 (WoV-Gesetz).
 § 50 Absatz 4 angefügt am 3. September 2003 (WoV-Gesetz).
 § 52 Absatz 4 Fassung vom 20. Februar 2001.
-§ 52 Absatz 5 eingefügt am 20. Februar 2001.
-§ 52 Absatz 6 eingefügt am 20. Februar 2001.
-bis
-§ 52 eingefügt am 20. Februar 2001.
 
 13
 
 121.1
-1
+hen, gelten sinngemäss die Bestimmungen
+des Gesetzes über den Rechts1
+schutz in Verwaltungssachen. )
+6
+Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von
+Akten verweigert oder die Schweigepflicht gemäss Absatz 3 verletzt, wird
+2
+nach Artikel 292 des schweizerischen Strafgesetzbuches bestraft. )
+bis 3
+
+§ 52 . ) Unmittelbar Betroffene
+Die Untersuchungskommission stellt fest, welche Personen durch die Untersuchung in ihren Interessen unmittelbar betroffen sind. Sobald feststeht, dass sie unmittelbar betroffen sind, werden sie darüber informiert.
+4
 
 § 53. ) Rechte der unmittelbar Betroffenen
-1
 Durch die Untersuchung in ihren Interessen unmittelbar betroffene Personen haben das Recht
 a) den Befragungen von Auskunftspersonen und Zeugen beizuwohnen;
 b) Ergänzungsfragen zu stellen;
@@ -901,7 +903,9 @@ Die Untersuchungskommission kann ihnen die Anwesenheit bei Befragungen und die A
 laufenden Untersuchung oder zum Schutz anderer Personen unerlässlich
 ist. Auf die betreffenden Beweismittel darf nur dann abgestellt werden,
 wenn ihr wesentlicher Inhalt den betroffenen Personen eröffnet und ihnen Gelegenheit geboten worden ist, sich dazu zu äussern.
-bis 2
+1
+
+bis 5
 
 § 53 . ) Auskunftspersonen und Zeugen
 1
@@ -916,7 +920,32 @@ Zeugnisverweigerung gelten sinngemäss die Bestimmungen des Gesetzes
 als Auskunftsperson befragt werden.
 4
 Auskunftspersonen und Zeugen sind auf die gesetzlichen Aussageverweigerungsgründe aufmerksam zu machen.
-ter 3
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+14
+
+§ 52 Absatz 5 eingefügt am 20. Februar 2001.
+§ 52 Absatz 6 eingefügt am 20. Februar 2001.
+bis
+§ 52 eingefügt am 20. Februar 2001.
+§ 53 Fassung vom 20. Februar 2001.
+bis
+§ 53 eingefügt am 20. Februar 2001.
+
+121.1
+ter 1
 
 § 53 . ) Beizug von Beratern
 1
@@ -924,7 +953,7 @@ Wer von der Untersuchung unmittelbar betroffen ist, kann für das gesamte Verfah
 2
 Der Berater kann seinen Mandanten zu Sitzungen begleiten, Ergänzungsfragen und Beweisanträge stellen sowie zusammen mit dem Mandanten in die Akten der Kommission Einsicht nehmen. Weitere Rechte hat
 er nicht.
-4
+2
 
 § 54. ) Abschluss der Untersuchung
 1
@@ -934,31 +963,9 @@ gewähren.
 2
 Sie erhalten Gelegenheit, sich dazu innert angemessener Frist mündlich
 oder schriftlich vor der Untersuchungskommission zu äussern.
-________________
-1
-
-)
-)
-)
-4
-)
-2
 3
-
-14
-
-§ 53 Fassung vom 20. Februar 2001.
-bis
-§ 53 eingefügt am 20. Februar 2001.
-ter
-§ 53 eingefügt am 20. Februar 2001.
-§ 54 Fassung vom 20. Februar 2001.
-
-121.1
-3
-
 Der wesentliche Inhalt der Stellungnahmen muss im Bericht wiedergegeben werden.
-bis 1
+bis 3
 
 § 54 . ) Stellung des Regierungsrates
 1
@@ -974,11 +981,11 @@ Er bezeichnet ein Mitglied aus seiner Mitte als Vertreter gegenüber der
 Untersuchungskommission. Dieses kann seinerseits für die Teilnahme an
 Befragungen und für die Akteneinsicht eine geeignete Verbindungsperson
 beauftragen.
-ter 2
+ter 4
 
 § 54 . ) 6. Disziplinaruntersuchungen
 1
-3
+5
 Der Kantonsrat kann auf Antrag seiner Ratsleitung ) beschliessen, ein
 Disziplinarverfahren zu eröffnen.
 2
@@ -996,10 +1003,17 @@ ________________
 )
 3
 )
+4
+)
+5
+)
 2
 
-bis
+ter
 
+§ 53 eingefügt am 20. Februar 2001.
+§ 54 Fassung vom 20. Februar 2001.
+bis
 § 54 eingefügt am 20. Februar 2001.
 ter
 § 54 eingefügt am 20. Februar 2001.
@@ -1224,6 +1238,7 @@ Inkrafttreten der Änderungen vom:
 - 23. Juni 2004 am 1. August 2005;
 - 2. Februar 2005 am 1. Mai 2005;
 - 7. November 2006 am 2. März 2007;
-- 4. Dezember 2007 am 1. Januar 2008.
+- 4. Dezember 2007 am 1. Januar 2008;
+- 29. Oktober 2008 am 1. Januar 2009.
 
 19
