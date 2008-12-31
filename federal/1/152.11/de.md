@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Verordnung vom 8. September 1999 zum Bundesgesetz über die Archivierung (Archivierungsverordnung, VBGA)"
 short: "VBGA"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20080801-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Archivierung
 152.11
 
 (Archivierungsverordnung, VBGA)
-vom 8. September 1999 (Stand am 1. August 2008)
+vom 8. September 1999 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Archivierungsgesetzes vom 26. Juni 19981
@@ -166,7 +166,8 @@ weiteren Personen des öffentlichen oder privaten Rechts nach Artikel 1
 Absatz 1 Buchstabe h des Gesetzes und nach Artikel 2 Absatz 3 der Verordnung,
 soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen, das Bundesstrafgericht, das Bundesverwaltungsgericht sowie die Eidgenössischen Rekurs- und
 Schiedskommissionen nach Artikel 1 Absatz 1 Buchstabe d des Gesetzes
-(Anhang 1) teilen dem Bundesarchiv mit, ob sie ihre Unterlagen selbstständig archivieren wollen.3
+(Anhang 1) teilen dem Bundesarchiv mit, ob sie ihre Unterlagen selbstständig
+archivieren wollen.3
 
 3 Das Bundesarchiv stimmt der selbstständigen Archivierung im Sinne von Absatz 2
 
@@ -552,8 +553,7 @@ gut durch eine Bewilligung übertragen. Grundlage der Bewilligung ist ein schrif
 
 a.
 
-eine Vereinbarung über Nutzungsumfang und Höhe der Entschädigung
-zustande gekommen ist;
+eine Vereinbarung über Nutzungsumfang und Höhe der Entschädigung zustande gekommen ist;
 
 b.
 
@@ -687,7 +687,7 @@ Eidgenössische Finanzkontrolle
 
 –
 
-Eidgenössische Bankenkommission
+Eidgenössische Finanzmarktaufsicht15
 
 Eidgenössisches Volkswirtschaftsdepartement
 –
@@ -700,6 +700,7 @@ Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
 
 13
 14
+15
 
 –
 
@@ -720,11 +721,12 @@ Eidgenössische Flugunfallkommission
 –
 
 Eidgenössische Kommunikationskommission
-
 Fassung gemäss Ziff. I der V des EDI vom 31. Okt. 2003 (AS 2003 4525). Bereinigt
 durch Ziff. IV 2 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
 in Kraft seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 SR 172.010.1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
@@ -773,7 +775,7 @@ Unabhängige Beschwerdeinstanz für Radio und Fernsehen (UBI)
 
 Archivierungsverordnung
 
-Anhang 215
+Anhang 216
 (Art. 2 Abs. 2)
 
 Liste der autonomen Anstalten und ähnlichen
@@ -803,7 +805,7 @@ Eidgenössische Technische Hochschulen (Lausanne und Zürich)
 
 –
 
-Paul Scherrer Institut
+Paul-Scherrer-Institut
 
 –
 
@@ -821,9 +823,13 @@ Schweizerische Unfallversicherungsanstalt (SUVA)
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
+–
+
+Eidgenössisches Nuklearsicherheitsinspektorat
+
 b. Anbietepflichtige Stellen:
 
-15
+16
 
 –
 
@@ -833,8 +839,8 @@ Eidgenössisches Institut für Geistiges Eigentum
 
 Pensionskasse des Bundes PUBLICA
 
-Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2003 2).
+Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2002 (AS 2003 2). Bereinigt gemäss
+Anhang Ziff. 3 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 
 13
 
@@ -842,15 +848,15 @@ Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2002, in Kraft seit 1. Jan. 2
 
 Grundrechte
 
-Anhang 316
+Anhang 317
 (Art. 14 Abs. 5)
 
 Liste von Archivgut mit verlängerter Schutzfrist
 (Art. 12 Abs. 1 BGA)
 –
 
-Archivgut, das einer 50-jährigen Schutzfrist nach Artikel 12 Absatz 1 BGA und
-Artikel 14 Absatz 5 VBGA unterliegt.
+Archivgut, das einer verlängerten Schutzfrist von in der Regel 50 Jahren nach
+Artikel 12 Absatz 1 BGA und Artikel 14 Absatz 5 VBGA unterliegt.
 
 –
 
@@ -859,75 +865,72 @@ ergänzt werden. Die jeweils aktuelle Liste wird beim Bundesarchiv aufbewahrt
 und ist öffentlich zugänglich. Der nachgeführte Anhang wird jährlich in der
 Amtlichen Sammlung veröffentlicht.
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 1002 (–)
+E1002
 
 Bundesrat:
-Notizhefte der Protokollführer ab 1848
+Notizhefte der Protokollführer
+(1919–2005)
 Bundesrat:
-Verhandlungsprotokolle ab 1848
+Verhandlungsprotokolle und
+Beschlussprotokolle II (1946–1992)
 Bundesrat:
-Geheimprotokolle ab 1848
+Verhandlungsprotokolle und
+Beschlussprotokolle II (1993–)
+Bundesrat:
+Geschäfte und Beschlüsse (1997–)
+Bundesrat:
+Geheimprotokolle (1914–1985)
 Bundeskanzlei:
-Zentrale Ablage 1971–1986
+Zentrale Ablage (1971–1986)
+
+50 Jahre
+
+E1003
+E1003-01
+E1004-03
+E1005
+E1010B
+E1010C
+
 Bundeskanzlei:
-Zentrale Ablage ab 1987
-Geschäftsprüfungskommissionen
-der eidg. Räte:
-Zentrale Ablage 1969–1994
-Geschäftsprüfungskommissionen
-der eidg. Räte: Zentrale Ablage
-1969–1994
+Zentrale Ablage (1987–)
 
-Unbegrenzte Schutzfrist; gilt
-nur für Unterschriftenbögen17.
-Unbegrenzte Schutzfrist; gilt
-nur für Unterschriftenbögen18.
+E1050.3B
 
-E 1003 (–)
-E 1005 (–)
-E 1010 (B)
-1995/534
-E 1010 (C)
-2001/126
-E 1050.7
-1987/184
-E 1050.7 (A)
-1999/272,
-Bände 60 und 61
+Bundesversammlung:
+Finanzkommissionen und Finanzdelegation (1993–2000)
+Bundesversammlung:
+Finanzkommissionen und Finanzdelegation (2001–)
 
-E 1050.7 (B)
-Geschäftsprüfungskommissionen
-Hauptgruppe 6
-der eidg. Räte: Zentrale Ablage
-(Delegation)
-ab 1995
-Hauptgruppe 7
-(Aufsichtseingaben)
+E1050.3C
 
-16
 17
 18
+19
 
 14
 
-50 Jahre; Kohärenz zu den
-Zugangsbestimmungen zu den
-Unterlagen der PUK EJPD
-wird gewahrt.
-50 Jahre; die Oberaufsicht über
-die Tätigkeit des Staatsschutzes
-und der Nachrichtendienste
-generiert hochvertrauliche
-Unterlagen.
+50 Jahre
+50 Jahre
+50 Jahre
+50 Jahre
+Unbegrenzte Schutzfrist; gilt
+nur für Ablieferung 1995/534,
+Unterschriftenbögen18
+Unbegrenzte Schutzfrist; gilt
+nur für Ablieferung 2001/126,
+Unterschriftenbögen19
+50 Jahre; gilt nur für Ablieferung 2002/114
+50 Jahre; gilt nur für Ablieferung 2006/34
 
-Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6989).
+Fassung gemäss Ziff. I der V des EDI vom 25. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5913).
 Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1).
 Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1).
 
@@ -935,88 +938,96 @@ Art. 64 und 72 des BG vom 17. Dez. 1976 über die politischen Rechte (SR 161.1).
 
 Archivierungsverordnung
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 1050.8 (–)
+E1050.7A
 
-Militärkommissionen der eidg. Räte19:
-Zentrale Ablage 1946–1991
+Bundesversammlung:
+Geschäftsprüfungskommissionen
+(1969–1994)
 
+E1050.7B
+
+Bundesversammlung:
+Geschäftsprüfungskommissionen
+(1995–)
+
+E1050.8
+
+Bundesversammlung:
+Militärkommissionen (1946–1991)20
+
+E1050.31-01A
+
+Nationalrat:
+Sicherheitspolitische Kommission
+(1996–)
+Ständerat:
+Sicherheitspolitische Kommission
+(1996–)
+Parlamentarische Untersuchungskommission des eidgenössischen
+Justiz- und Polizeidepartements:
+Zentrale Ablage (1989–1990)
+Parlamentarische Untersuchungskommission des eidgenössischen
+Justiz- und Polizeidepartements:
+Tonaufnahmen und Schlussbericht
+(1989–1990)
+Parlamentarische Untersuchungskommission des eidgenössischen
+Militärdepartements:
+Zentrale Ablage (1990–1991)
+Bundesversammlung:
+Sicherheitspolitische Kommissionen
+(1991–)
+
+50 Jahre; gilt nur für Ablieferung 1987/184 und Bände 60
+und 61 der Ablieferung
+1999/272; Kohärenz zu den
+Zugangsbestimmungen zu den
+Unterlagen der PUK EJPD wird
+gewahrt
+50 Jahre; gilt nur für die Hauptgruppen 6 (Delegation) und 7
+(Aufsichtseingaben); die
+Oberaufsicht über die Tätigkeit
+des Staatsschutzes und der
+Nachrichtendienste generiert
+hochvertrauliche Unterlagen
 50 Jahre; gilt nur, soweit die
 entsprechenden Unterlagen in
 den Beständen des VBS der
-verlängerten Schutzfrist unterstehen.
+verlängerten Schutzfrist unterstehen
+50 Jahre
 
-E 1060.1
-1993/119
+E1050.32-01A
+E1060.1
 
-Parlamentarische Untersuchungskommission für das EJPD:
-Zentrale Ablage 1989–1990
-Parlamentarische Untersuchungs50 Jahre; Kohärenz zu den
-kommission für das Eidg. Militärdepar- Zugangsbestimmungen zu den
-tement: Zentrale Ablage 1990–1991
-Unterlagen der PUK EJPD
-wird gewahrt.
-Bundesversammlung: Sicherheits50 Jahre
-politische Kommissionen 1991–
-Abteilung für politische
-50 Jahre; gilt nur für UnterAngelegenheiten und politische
-lagen aus Mandaten zur VertreDirektion:
-tung Fremder Interessen (Az.
-Zentrale Ablage 1946–1979
-B.24), mit Ausnahme jener
-Mandate, die vor 1966 abgeschlossen worden sind; vorbehältlich der Vereinbarung mit
-Japan betr. Bestände aus dem
-Zweiten Weltkrieg.
-Abteilung für politische AngelegenAz. B.31.22.1.1 in 1978/84
-heiten: Zentrale Ablage
-Bis zur Aufhebung des
-Bundesratsbeschlusses vom
-16.4.2003
-Abteilung für politische AngelegenAz. B.51.14.21.20 in 1972/33;
-heiten: Zentrale Ablage
-1976/17; 1978/84; 1980/83;
-1982/58; 1987/78; 1988/16
-Bis zur Aufhebung des
-Bundesratsbeschlusses vom
-16.4.2003
-Abteilung für politische AngelegenAz. B.51.14.21.20Uch in
-heiten: Zentrale Ablage
-1978/84; 1987/78
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Abteilung für politische AngelegenAz. B.51.14.21.20.05a in
-heiten: Zentrale Ablage
-1978/84; 1980/83; 1982/58
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
+E1060.1-01
 
-E 1060.2 (–)
+E1060.2
 
-E 1070-03
-E 2001 (E)–01
+E1070-03
 
-E 2001 (E)–01
+20
 
-E 2001 (E)–01
+50 Jahre
+50 Jahre
 
-E 2001 (E)–01
+50 Jahre
 
-E 2001 (E)–01
-
-19
+50 Jahre; Kohärenz zu den
+Zugangsbestimmungen zu den
+Unterlagen der PUK EJPD wird
+gewahrt
+50 Jahre
 
 Vorbehältlich Art. 7 Abs. 1 der Parlamentsverwaltungsverordnung vom 3. Okt. 2003
-(SR 171.115), d.h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse nach
-der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder der
-Volksabstimmung, für wissenschaftliche Zwecke und für die Rechtsanwendung
-zur Verfügung stehen.
+(SR 171.115), d.h. dass die Protokolle der Verhandlungen über rechtsetzende Erlasse
+nach der Schlussabstimmung, gegebenenfalls nach Ablauf der Referendumsfrist oder
+der Volksabstimmung, für wissenschaftliche Zwecke und für die Rechtsanwendung zur
+Verfügung stehen.
 
 15
 
@@ -1024,54 +1035,195 @@ zur Verfügung stehen.
 
 Grundrechte
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001 (E)–01
+E2001E
 
-Abteilung für politische Angelegenheiten: Zentrale Ablage
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
 
-E 2001–02 (–)
+50 Jahre; gilt nur für Unterlagen
+aus Mandaten zur Vertretung
+Fremder Interessen (Az. B.24),
+mit Ausnahme jener Mandate,
+die vor 1966 abgeschlossen
+worden sind; vorbehältlich der
+Vereinbarung mit Japan betr.
+Bestände aus dem Zweiten
+Weltkrieg
+Az. B.31.22.1.1 in 1978/84
+Bis zur Aufhebung des
+Bundesratsbeschlusses vom
+16.4.2003
+Az. B.51.14.21.20 in 1972/33;
+1976/17; 1978/84; 1980/83
+Bis zur Aufhebung des
+Bundesratsbeschlusses vom
+16.4.2003
+Az. B.51.14.21.20Uch in
+1978/84
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. B.51.14.21.20.05a in
+1978/84; 1980/83
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. B.51.14.21.20.21 in
+1980/83
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. B.51.14.21.20.26 in
+1980/83
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. C.41.124.1 in 1980/83
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. C.41.152.0 in 1978/84;
+1980/83; 1987/78; 1988/16
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 
-Liquidationsstelle, Abteilung und
-Sektion für Fremde Interessen:
-Zentrale Ablage 1939–1954
+16
 
+152.11
+
+Archivierungsverordnung
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E2001E
+
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
+
+E2001E
+
+Abteilung für politische Angelegenheiten:
+Zentrale Ablage (1950–1973)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+Az. C.41.157.0 in 1972/33;
+1978/84; 1980/83; 1988/16
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. C.41.157.01 in 1980/83
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+50 Jahre; gilt nur für Unterlagen
+aus Mandaten zur Vertretung
+Fremder Interessen (Az. B.24),
+mit Ausnahme jener Mandate,
+die vor 1966 abgeschlossen
+worden sind; vorbehältlich der
+Vereinbarung mit Japan betr.
+Bestände aus dem Zweiten
+Weltkrieg
+Az. B.51.14.21.20 in 1982/58;
+1987/78; 1988/16
+Bis zur Aufhebung des
+Bundesratsbeschlusses vom
+16.4.2003
+Az. B.51.14.21.20Uch in
+1987/78
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. B.51.14.21.20.05a in
+1982/58
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 Az. B.51.14.21.20.08 in
 1982/58
 Bis zur Aufhebung des
@@ -1082,12 +1234,77 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 Az. B.51.14.21.20.21 in
-1980/83; 1982/58
+1982/58
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+
+17
+
+152.11
+
+Grundrechte
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001E-01
+
+Politische Direktion:
+Zentrale Ablage (1973–1981)
+
+E2001-02
+
+Abteilung für fremde Interessen:
+Zentrale Ablage (1939–1946)
+
+E2003-01A
+
+Abteilung für internationale Organisationen:
+Fremde Interessen (1950–1972)
+
+E2010A
+
+Politische Direktion:
+Zentrale Ablage (1982–2000)
+
+E2023-01A
+
+Politische Direktion:
+Fremde Interessen (1985–)
+Schweizerische Vertretung, [Ort]:
+Zentrale Ablage
+
 Az. B.51.14.21.20.26 in
-1980/83; 1982/58
+1982/58
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
@@ -1096,76 +1313,14 @@ Az. B.51.14.21.20.27 in
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-Az. C.41.124.1 in 1980/83
+Az. C.41.152.0 in 1982/58
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-Az. C.41.152.0 in 1978/84;
-1980/83; 1982/58; 1987/78;
-1988/16
+Az. C.41.157.0 in 1982/58
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-Az. C.41.157.0 in 1972/33;
-1978/84; 1980/83; 1982/58;
-1988/16
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Az. C.41.157.01 in 1980/83
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-50 Jahre; vorbehältlich der
-Vereinbarung mit Japan betr.
-Bestände aus dem Zweiten
-Weltkrieg.
-
-16
-
-152.11
-
-Archivierungsverordnung
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 2003–01 (A)
-
-Abteilung und Direktion für
-internationale Organisationen:
-Fremde Interessen 1955–1984
-
-50 Jahre; mit Ausnahme der
-Unterlagen aus Mandaten, die
-vor 1966 abgeschlossen worden sind.
-
-E 2010 (A)
-
-Politische Direktion:
-Zentrale Ablage 1982–2000
-
-50 Jahre, gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (Az
-B24)
-
-E 2010 (A)
-
-Politische Direktion: Zentrale Ablage
-
-E 2010 (A)
-
-Politische Direktion: Zentrale Ablage
-
-E 2023–01 (A)
-
-Dienst für Fremde Interessen:
-Zentrale Ablage 1985–1994
-Konsularische und diplomatische
-Vertretungen der Schweiz ab 1848
-
 Az. B.31.01 in 1991/17
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -1174,38 +1329,103 @@ Az. B.51.14.21.20 in 1991/17
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+50 Jahre; vorbehältlich der
+Vereinbarung mit Japan betr.
+Bestände aus dem Zweiten
+Weltkrieg
+50 Jahre; mit Ausnahme der
+Unterlagen aus Mandaten, die
+vor 1966 abgeschlossen worden
+sind
+50 Jahre, gilt nur für Unterlagen
+aus Mandaten zur Vertretung
+Fremder Interessen (Az. B24)
 50 Jahre
 
-E 2200
-[Beständeserie]
+E2200.[…]
 
-E 2200.13 (–)
+18
 
-Schweizer Vertretung, Kapstadt:
-Zentrale Ablage
+50 Jahre; gilt nur für Unterlagen
+aus Mandaten zur Vertretung
+Fremder Interessen (seit 1966
+unter Az. 82 und weiteren Az.),
+mit Ausnahme jener Mandate,
+die vor 1966 abgeschlossen
+worden sind; vorbehältlich der
+Vereinbarungen mit Japan betr.
+Bestände aus dem Zweiten
+Weltkrieg
 
-E 2200.13 (–)
+152.11
 
-Schweizer Vertretung, Kapstadt:
-Zentrale Ablage
+Archivierungsverordnung
 
-E 2200.35 (–)
+Signatur
 
-Schweizer Vertretung, Johannesburg:
-Zentrale Ablage
+Titel
 
-E 2200.35 (–)
+Bemerkungen
 
-Schweizer Vertretung, Johannesburg:
-Zentrale Ablage
+E2200.13
 
-50 Jahre; gilt nur für Unterlagen aus Mandaten zur Vertretung Fremder Interessen (seit
-1966 unter Az 82 und weiteren
-Aktenzeichen), mit Ausnahme
-jener Mandate, die vor 1966
-abgeschlossen worden sind;
-vorbehältlich der Vereinbarungen mit Japan betr. Bestände
-aus dem Zweiten Weltkrieg.
+Schweizerische Vertretung, Kapstadt:
+Zentrale Ablage (1916–)
+
+E2200.13
+
+Schweizerische Vertretung, Kapstadt:
+Zentrale Ablage (1916–)
+
+E2200.35
+
+Schweizerische Vertretung,
+Johannesburg:
+Zentrale Ablage (1895–)
+
+E2200.35
+
+Schweizerische Vertretung,
+Johannesburg:
+Zentrale Ablage (1895–)
+
+E2200.35
+
+Schweizerische Vertretung,
+Johannesburg:
+Zentrale Ablage (1895–)
+
+E2200.35
+
+Schweizerische Vertretung,
+Johannesburg:
+Zentrale Ablage (1895–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
 Az. 521.7 in 1993/242
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -1222,74 +1442,6 @@ Az. 512.0 in 1989/74, 1990/245
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-
-17
-
-152.11
-
-Grundrechte
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 2200.35 (–)
-
-Schweizer Vertretung, Johannesburg:
-Zentrale Ablage
-
-E 2200.35 (–)
-
-Schweizer Vertretung, Johannesburg:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
 Az. 512.1 in 1990/245, 1993/6
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -1319,6 +1471,75 @@ Az. 512.10 in 1984/167,
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+
+19
+
+152.11
+
+Grundrechte
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E2200.178
+
+Schweizerische Vertretung, Pretoria:
+Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung,
+Pretoria: Zentrale Ablage (1887–)
+
+E2200.178
+
+Schweizerische Vertretung, Pretoria:
+Zentrale Ablage (1887–)
+
+E2210.7-05
+
+Ständige Mission der Schweiz bei den
+internationalen Organisationen, Genf:
+Zentrale Ablage (1977–1992)
+
+E3240A
+
+Direktion der eidgenössischen Bauten:
+Zentrale Ablage (1848–1995)
+
 Az. 512.11 in 1984/167,
 1991/276, 1993/7
 Bis zur Aufhebung des
@@ -1339,78 +1560,6 @@ Az. 521.61 in 1985/134;
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-
-18
-
-152.11
-
-Archivierungsverordnung
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 2200.178 (–)
-
-Schweizer Vertretung, Pretoria:
-Zentrale Ablage
-
-E 3240 (A)
-
-Direktion der Eidg. Bauten:
-Zentrale Ablage 1848–1995
-
-E 3240 (B)
-
-Amt für Bundesbauten:
-Zentrale Ablage 1996–1998
-
-E 3241 (–)
-
-Direktion der Eidg. Bauten: Liegenschaftsverträge 1848–1998
-
-E 3242 (–)
-
-Direktion der Eidg. Bauten:
-Ingenieurbau (Tiefbau) 1848–1998
-
-E 4001 (D)
-
-Departementssekretariat des EJPD:
-Zentrale Ablage 1952–1971
-
-E 4001 (D)
-
-Departementssekretariat des EJPD:
-Zentrale Ablage
-
-E 4001 (E)
-
-Departementssekretariat des EJPD:
-Zentrale Ablage 1972–1982
-
 Az. 521.70 in 1985/134;
 1991/276; 1993/7
 Bis zur Aufhebung des
@@ -1434,203 +1583,282 @@ Az. R.5.1 in 1976/181;
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+50 Jahre; gilt nur für Unterlagen
+der Hauptgruppe 1 (Organisations Internationales, Missions
+Permanentes)
 50 Jahre; gilt für Unterlagen,
 die noch in Betrieb stehende
-Gebäude und Anlagen
-betreffen.
-50 Jahre; gilt für Unterlagen,
-die noch in Betrieb stehende
-Gebäude und Anlagen
-betreffen.
-50 Jahre; gilt für Unterlagen,
-die noch in Betrieb stehende
-Gebäude und Anlagen betreffen.
-50 Jahre; gilt für Unterlagen,
-die noch in Betrieb stehende
-Gebäude und Anlagen
-betreffen.
-50 Jahre; gilt nur für Unterlagen unter der Planposition 006
-(Bundesanwaltschaft).
-Az. 014.04 in 1973/126
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-50 Jahre; gilt nur für Unterlagen unter der Planposition
-0006 (Bundesanwaltschaft).
-
-19
-
-152.11
-
-Grundrechte
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 4005 (–)
-
-Sonderbeauftragter für Staatsschutzakten: Zentrale Ablage 1991–1996
-
-E 4010 (A)
-
-Generalsekretariat des Eidg. Justiz- und
-Polizeidepartements:
-Zentrale Ablage 1983–1995
-Zentralstelle für
-zivile Kriegsvorbereitung:
-Zentrale Ablage 1963–1983
-Eidgenössisches Amt für das Zivilstandswesen: Zentrale Ablage 1964
-
-50 Jahre; gilt für die Akzessionen 1995/41, 1995/44,
-1995/304, 1995/305
-50 Jahre; gilt nur für Unterlagen unter der Planposition
-405 (Bundesanwaltschaft).
-
-E 4113 (A)
-1982/54
-E 4160 (D)
-
-E 4161 (–)
-
-Eidgenössisches Amt für das Zivilstandswesen: Parallelakten 1908–1995
-
-E 4320 (B)
-
-Polizeidienst der Bundesanwaltschaft:
-Zentrale Ablage 1931–1959
-Polizeidienst der Bundesanwaltschaft:
-Zentrale Ablage 1960–1992
-Polizeidienst der Bundesanwaltschaft:
-Fichen, Karteien und Sammlungen
-1960–1992
-Polizeidienst der Bundesanwaltschaft:
-Jura-Konflikt 1960–1992
-Polizeidienst der Bundesanwaltschaft:
-Divine Light Zentrum DLZ 1960–1992
-Polizeidienst der Bundesanwaltschaft:
-Gegenoperationen 1960–1992
-Polizeidienst der Bundesanwaltschaft:
-Internationales 1960–1992
-Polizeidienst der Bundesanwaltschaft:
-Ungarn 1960–1992
-Polizeidienst der Bundesanwaltschaft:
-Verbindungsbüro 1960–1992
-Rechtsdienst der Bundesanwaltschaft:
-Zentrale Ablage 1931–2001
-Schweizerisches Zentralpolizeibüro:
-Datensammlungen und
-Dokumentationen bis 1992
-Schweizerisches Zentralpolizeibüro:
-Falschgeld bis 1992
-Schweizerisches Zentralpolizeibüro:
-Betäubungsmittel bis 1992
-Schweizerisches Zentralpolizeibüro:
-Interpol-Dienst bis 1992
-
-E 4320 (C)
-E 4320–01 (C)
-E 4320–02 (C)
-E 4320–03 (C)
-E 4320–04 (C)
-E 4320–05 (C)
-E 4320–06 (C)
-E 4320–07 (C)
-E 4321 (A)
-E 4322 (–)
-E 4323 (A)
-E 4324 (A)
-E 4326 (A)
+Gebäude und Anlagen betreffen
 
 20
-
-50 Jahre; gilt für die Akzession
-2002/56
-120 Jahre; gilt für die Akzession 1994/263 und für Unterlagen in der Aktzession
-2002/56 unter der Planposition
-D 12 (Adoptionsunterlagen).
-120 Jahre; gilt für Akzession
-1994/184 (Kartei zu Adoptionsmitteilungen).
-
-50 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
-50 Jahre
 
 152.11
 
 Archivierungsverordnung
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
+
+E3240B
+
+Amt für Bundesbauten:
+Zentrale Ablage (1996–1998)
+
+E3241
+E3242
+E4001D
+E4001D
+
+E4001E
+E4002-01
+E4002-02
+E4005
+
+E4005-01
+E4010A
+E4113A
+E4160D
+
+E4161
+E4268-02
 
 Bemerkungen
 
-E 4327 (–)
+50 Jahre; gilt für Unterlagen,
+die noch in Betrieb stehende
+Gebäude und Anlagen betreffen
+Direktion der eidgenössischen Bauten: 50 Jahre; gilt für Unterlagen,
+Liegenschaftsverträge (1848–1998)
+die noch in Betrieb stehende
+Gebäude und Anlagen betreffen
+Direktion der eidgenössischen Bauten: 50 Jahre; gilt für Unterlagen,
+Ingenieurbau (Tiefbau) (1848–1998)
+die noch in Betrieb stehende
+Gebäude und Anlagen betreffen
+Departementssekretariat des eidgenössi- 50 Jahre; gilt nur für Unterlagen
+schen Justiz- und Polizeidepartements: unter der Planposition 006
+Zentrale Ablage (1952–1979)
+(Bundesanwaltschaft)
+Departementssekretariat des eidgenössi- Az. 014.04 in 1973/126
+schen Justiz- und Polizeidepartements: Bis zur Aufhebung des
+Zentrale Ablage (1952–1979)
+Bundesratsbeschlusses
+vom 16.4.2003
+Generalsekretariat des eidgenössischen 50 Jahre; gilt nur für Unterlagen
+Justiz- und Polizeidepartements:
+unter der Planposition 0006
+Zentrale Ablage (1979–1984)
+(Bundesanwaltschaft)
+Stab Bundesrat Abteilung Presse und
+50 Jahre; gilt nur für AbliefeFunkspruch:
+rungen 2005/385 und 2006/59
+Zentrale Ablage (1997–2004)
+Stab Bundesrat Abteilung Presse und
+50 Jahre; gilt nur für AbliefeFunkspruch:
+rung 2005/80
+Info Regiment 1 (1997–2004)
+Sonderbeauftragter für Staatsschutz50 Jahre; gilt nur für Abliefeakten: Zentrale Ablage (1991–1996)
+rungen 1994/79, 1995/1,
+1995/41, 1995/44, 1995/304,
+1995/305
+Sonderbeauftragter für Staatsschutz50 Jahre
+akten: Datenbank zur Geschäftskontrolle
+(SOBE) (1991–1996)
+Generalsekretariat des eidgenössischen 50 Jahre; gilt nur für Unterlagen
+Justiz- und Polizeidepartements:
+unter der Planposition 405
+Zentrale Ablage (1983–1996)
+(Bundesanwaltschaft)
+Dienst für kriegsnotrechtliche Sonder- 50 Jahre
+fragen:
+Zentrale Ablage (1963–1983)
+Eidgenössisches Amt für das
+50 Jahre; gilt für Ablieferung
+Zivilstandswesen:
+2002/56
+Zentrale Ablage (1964–)
+120 Jahre; gilt für Ablieferung
+1994/263 und für Unterlagen
+unter der Planposition D 12
+(Adoptionsunterlagen) der
+Ablieferung 2002/56
+Eidgenössisches Amt für das
+120 Jahre; gilt für Ablieferung
+Zivilstandswesen:
+1994/184 (Kartei zu AdoptiParallelakten (1923–)
+onsmitteilungen)
+Bundesamt für Polizei:
+50 Jahre
+Informatisiertes StaatsschutzInformations-System (ISIS) (1994–)
 
-Polizeidienst der Bundesanwaltschaft:
-Diverse Unterlagen 1935–1992
+21
+
+152.11
+
+Grundrechte
+
+Signatur
+
+Titel
+
+E4268-05
+
+Bundesamt für Polizei:
+50 Jahre
+Dienst für Analyse und Prävention
+(2000–)
+Bundesanwaltschaft:
+50 Jahre
+Polizeidienst (1931–1959)
+Bundesanwaltschaft:
+50 Jahre
+Polizeidienst (1960–1999)
+Bundesanwaltschaft:
+50 Jahre
+Fichen, Karteien und Sammlungen
+des Polizeidienstes (1960–1992)
+Bundesanwaltschaft:
+50 Jahre
+Jura-Konflikt (1960–1992)
+Bundesanwaltschaft:
+50 Jahre
+Divine Light Zentrum (1960–1992)
+Bundesanwaltschaft:
+50 Jahre
+Ablage Gegenoperationen des
+Polizeidienstes (1960–1992)
+Bundesanwaltschaft:
+50 Jahre
+Ablage Internationales des Polizeidienstes (1960–1992)
+Bundesanwaltschaft:
+50 Jahre
+Ablage Ungarn des Polizeidienstes
+(1960–1992)
+Bundesanwaltschaft:
+50 Jahre
+Verbindungsbüro des Polizeidienstes
+(1960–1992)
+Bundesanwaltschaft:
+50 Jahre
+Rechtsdienst (1931–2003)
+Bundesanwaltschaft:
+50 Jahre
+Aktenverwaltungs- und Geschäftskontrollsystem des Rechtsdienstes
+(REGIRED) (1989–2002)
+Schweizerisches Zentralpolizeibüro:
+50 Jahre
+Datensammlungen und Dokumentationen (1848–1992)
+Schweizerisches Zentralpolizeibüro:
+50 Jahre
+Falschgeld (1848–1992)
+Schweizerisches Zentralpolizeibüro:
+50 Jahre
+Betäubungsmittel (1848–1992)
+Schweizerisches Zentralpolizeibüro:
+50 Jahre
+Interpol-Dienst (1848–1992)
+Bundesanwaltschaft:
+50 Jahre; gilt nur für StaatsRegistraturfindmittel und diverse Unter- schutzakten
+lagen des Polizeidienstes (1935–1992)
+Eidgenössisches Amt für geistiges
+50 Jahre; gilt nur für Unterlagen
+Eigentum:
+unter der Planposition 162
+Zentrale Ablage (1888–1979)
+
+E4320B
+E4320C
+E4320-01C
+E4320-02C
+E4320-03C
+E4320-04C
+E4320-05C
+E4320-06C
+E4320-07C
+E4321A
+E4321-01
+
+E4322
+E4323A
+E4324A
+E4326A
+E4327
+E4380A
+
+22
+
+Bemerkungen
+
+152.11
+
+Archivierungsverordnung
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E4380B
+
 Bundesamt für geistiges Eigentum:
-Zentrale Ablage 1984–1995
+Zentrale Ablage (1979–1995)
 
-50 Jahre; gilt nur für Staatsschutzakten.
-50 Jahre; gilt nur für Unterlagen unter der Planposition
-226.1 (Wiedereinsetzung –
-einzelne Fälle)
+E4800.3
+
+Bundesanwaltschaft:
+Handakten Rudolf Gerber, Bundesanwalt (1974–1989)
+Bundesanwaltschaft:
+Handakten Adrian Florian, Adjunkt
+(1931–2000)
+Bundesanwaltschaft:
+Handakten Carla del Ponte, Bundesanwältin (1994–1998)
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
+
+50 Jahre; gilt nur für Unterlagen
+unter der Planposition 226.1
+(Wiedereinsetzung – einzelne
+Fälle)
 50 Jahre
 
-E 4380 (B)
+E4800.7
+E4800-01
+E5001G
 
-E 4800.3 (–)
-E 4800.7 (–)
-E 5001 (G)
+E5001G
 
-Bundesanwaltschaft: Handakten
-Bundesanwalt Rudolf Gerber
-Bundesanwaltschaft: Handakten
-Adrian Florian
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
-
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
-
-E 5001 (G)
-
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
-
+50 Jahre
 50 Jahre
 Az. 013.3 in 1986/106;
 1992/71; 1992/72; 1993/173
@@ -1666,79 +1894,89 @@ Az. 793.03 in 1972/48;
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-Az. 793.04 in 1979/56;
-1992/71
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
 
-21
+23
 
 152.11
 
 Grundrechte
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
+Az. 793.04 in 1979/56; 1992/71
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 Az. 793.06 in 1977/71;
 1985/218; 1992/71
 Bis zur Aufhebung des
@@ -1782,64 +2020,54 @@ Az. 793.23 in 1979/56
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-Az. 793.25 in 1986/107
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
 
-22
+24
 
 152.11
 
 Archivierungsverordnung
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5001 (G)
+E5001G
 
-Direktion der Eidgenössischen
-Militärverwaltung: Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5150 (A)
+E5001G
 
-Gruppe für Rüstungsdienste:
-Zentrale Ablage
+Direktion der eidgenössischen
+Militärverwaltung:
+Zentrale Ablage (1959–1991)
 
-E 5150 (C)
+E5003-01
 
-Gruppe für Rüstungsdienste:
-Zentrale Ablage
+Eidgenössische Militärbibliothek:
+Dokumentation zu Fragen der Atombewaffnung (1945–1996)
+Kriegstechnische Abteilung:
+Zentrale Ablage (1908–1967)
 
-E 5460 (A)
-
-Abteilung für Flugwesen und
-Fliegerabwehr:
-Zentrale Ablage 1950–1975
-
-E 5460 (B)
-
-Bundesamt für Militärflugwesen und
-Fliegerabwehr:
-Zentrale Ablage 1976–1995
-Bundesamt für Militärflugwesen und
-Fliegerabwehr:
-Elektronische Kriegsführung
-1976–1995
-
+Az. 793.25 in 1986/107
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 Az. 793.29 in 1992/72
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -1852,271 +2080,67 @@ Az. 793.47 in 1985/220
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+85 Jahre
+
+E5150A
+E5150C
+
+Gruppe für Rüstungsdienste:
+Zentrale Ablage (1968–1986)
+
+E5307-02
+
+Militärakademie an der ETH Zürich:
+Handakten A. Stahel, Dozent an der
+militärischen Führungsschule
+(2002–2005)
+Abteilung für Flugwesen und
+Fliegerabwehr:
+Zentrale Ablage (1950–1975)
+
+E5460A
+
+E5460B
+E5460-01
+
+E5461A
+
+21
+
+Bundesamt für Militärflugwesen und
+Fliegerabwehr:
+Zentrale Ablage (1976–1995)
+Bundesamt für Militärflugwesen und
+Fliegerabwehr:
+Elektronische Kriegsführung
+(1979–1995)
+Kommando der Flieger- und Fliegerabwehrtruppen:
+Führung und Einsatz (1968–1976)
+
 80 Jahre; gilt nur für Bände 16,
 17, 18, 19, 24, 26 der Ablieferung 1968/9
 Az. 000 in 1981/207
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 199020 Art. 15 Abs. 2.
-50 Jahre; nur Position 446.12.
-
-E 5460–01
-1998/162
-
-E 5461 (A)
-1992/292
-
-Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz 1968–1976
-
-E 5461 (B)
-1992/293
-
-Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz 1977–1995
-
-E 5462 (A)
-1995/94
-
-Flieger- und Fliegerabwehrnachrichtendienst: Zentrale Ablage
-
-20
-
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-
-SR 510.411
-
-23
-
-152.11
-
-Grundrechte
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 5465 (B)
-
-Direktion für Militärflugplätze:
-Zentrale Ablage 1953–1963
-
-E 5465 (C)
-
-Direktion für Militärflugplätze:
-Zentrale Ablage 1964–1968
-
-E 5465 (D)
-
-Abteilung für Militärflugplätze:
-Zentrale Ablage ab 1969
-
-E 5471-02 (–)
-
-Luftwaffe: Zentrale Ablage 1969–2000
-
-E 5480 (A)
-
-Abteilung und Waffenchef für Genie:
-Zentrale Ablage 1910–1950
-
-E 5480 (B)
-
-Abteilung für Genie und Festungswesen: Zentrale Ablage 1951–1978
-
-E 5480 (C)
-
-Bundesamt für Genie und Festungen:
-Zentrale Ablage ab 1979
-
-E 5481 (–)
-E 5485 (A)
-
-Büro und Abteilung für Befestigungsbauten: Zentrale Ablage 1886–1950
-Festungsbüro Sargans: Zentrale Ablage
-
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom 1. Mai
-1990 Art. 15 Abs. 2.
-50 Jahre; gilt nur für speziell
-bezeichnete klassifizierte
-Unterlagen gem. Informationsschutzverordnung vom
-1. Mai 1990 Art. 15 Abs. 2.
-50 Jahre; gilt für die Akzession
-2004/582.
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-70 Jahre
-
-E 5486 (A)
-
-Baubüro Sargans: Zentrale Ablage
-
-E 5522-01 (–)
-
-Untergruppe Führungsunterstützung
-des Generalstabs: Registraturfindmittel
-1996–2003
-Generalstabsabteilung: Zentrale Ablage 80 Jahre; nur Position 6
-1946–1964, 1944–1966
-(Festungswesen).
-Stab der Gruppe für Generalstabsdienste: 80 Jahre
-Zentrale Ablage 1964–1995,
-1872–1996
-Stab der Gruppe für Generalstabsdienste Az. 137.1 in 1996/188;
-1998/166
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-
-E 5560 (C)
-E 5560 (D)
-E 5560 (D)
-
-24
-
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
-50 Jahre; je nach Gebrauchsdauer der Anlage wird eine
-über 50 Jahre hinaus verlängerte Schutzfrist verfügt.
 50 Jahre
 
-152.11
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 199021 Art. 15 Abs. 2
+50 Jahre; gilt nur für Unterlagen
+unter Planposition 446.12
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2
 
-Archivierungsverordnung
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 5560-01 (–)
-
-Generalstab: Rechtsdienst 1996–2003
-
-50 Jahre; gilt für die Akzession
-2005/258.
-
-E 5562 (–)
-
-Militärische Sicherheitsdienste:
-Zentrale Ablage
-Stab der Gruppe für Generalstabsdienste: Projekt 26 1969–1995
-Untergruppe Nachrichtendienst und
-Abwehr: Verschiedene Unterlagen
-Eidgenössische Finanzverwaltung:
-Zentrale Ablage
-
-E 5563 (–)
-E 5564 (–)
-E 6001 (B)
-
-E 6501 (–)
-E 7001 (C)
-
-E 7001 (C)
-
-E 7001 (C)
-
-E 7001 (C)
-
-E 7001 (C)
-
-E 7001 (C)
-
-E 7001 (C)
-
-E 7001 (C)
-
-Az. 2240.2 in 1972/96
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Bundesamt für Organisation:
-50 Jahre; gilt für Akzession
-Betrieblich-organisatorische Bauplanung 1988/160.
-der Bundesverwaltung 1954–1999
-Generalsekretariat des EVD:
-Az. 151.7 in 1975/52
-Zentrale Ablage
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Generalsekretariat des EVD:
-Az. 1611.10 in 1982/118
-Zentrale Ablage
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Generalsekretariat des EVD:
-Az. 1611.13 in 1984/201;
-Zentrale Ablage
-1985/232
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Generalsekretariat des EVD:
-Az. 1611.14 in 1987/101
-Zentrale Ablage
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Generalsekretariat des EVD:
-Az. 1611.15 in 1984/201
-Zentrale Ablage
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Generalsekretariat des EVD:
-Az. 1611.16 in 1978/58
-Zentrale Ablage
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Generalsekretariat des EVD:
-Az. 1611.19 in 1984/201;
-Zentrale Ablage
-1985/231
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
-Generalsekretariat des EVD:
-Az. 1611. 2 in 1984/200
-Zentrale Ablage
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
+SR 510.411
 
 25
 
@@ -2124,72 +2148,790 @@ vom 16.4.2003
 
 Grundrechte
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
+
+E5461B
+
+Kommando der Flieger- und Fliegerabwehrtruppen:
+Führung und Einsatz (1977–1995)
+
+E5462A
+
+E5465B-01
+
+E5465C
+
+E5465D
+
+E5471-02
+E5480A
+
+E5480B
+
+E5480C
+
+E5481
+E5485A
+
+E5486A
+
+E5522-01
+
+26
 
 Bemerkungen
 
-E 7001 (C)
+50 Jahre; gilt nur für speziell
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2
+Kommando der Flieger- und Flieger50 Jahre; gilt nur für speziell
+abwehrtruppen:
+bezeichnete klassifizierte
+Flieger- und Fliegerabwehrnachrichten- Unterlagen gem. Informationsdienst (1968–1989)
+schutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2
+Direktion der Militärflugplätze:
+50 Jahre; gilt nur für speziell
+Zentrale Ablage (1936–1968)
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2
+Abteilung für Militärflugplätze:
+50 Jahre; gilt nur für speziell
+Zentrale Ablage (1972–1979)
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom 1. Mai
+1990 Art. 15 Abs. 2
+Bundesamt für Militärflugplätze:
+50 Jahre; gilt nur für speziell
+Zentrale Ablage (1979–1995)
+bezeichnete klassifizierte
+Unterlagen gem. Informationsschutzverordnung vom
+1. Mai 1990 Art. 15 Abs. 2
+Luftwaffe:
+50 Jahre; gilt nur für AbliefeZentrale Ablage (1996–)
+rung 2004/582
+Abteilung und Waffenchef für Genie:
+50 Jahre; je nach GebrauchsZentrale Ablage (1910–1950)
+dauer der Anlage wird eine über
+50 Jahre hinaus verlängerte
+Schutzfrist verfügt
+Abteilung für Genie und Festungen:
+50 Jahre; je nach GebrauchsZentrale Ablage (1968–1979)
+dauer der Anlage wird eine über
+50 Jahre hinaus verlängerte
+Schutzfrist verfügt
+Bundesamt für Genie und Festungen:
+50 Jahre; je nach GebrauchsZentrale Ablage (1979–1995)
+dauer der Anlage wird eine über
+50 Jahre hinaus verlängerte
+Schutzfrist verfügt
+Büro und Abteilung für Befestigungs70 Jahre
+bauten:
+Zentrale Ablage (1886–1950)
+Festungsbüro Sargans:
+50 Jahre; je nach GebrauchsZentrale Ablage (1938–1964)
+dauer der Anlage wird eine über
+50 Jahre hinaus verlängerte
+Schutzfrist verfügt
+Baubüro Sargans:
+50 Jahre; je nach GebrauchsZentrale Ablage (1939–1947)
+dauer der Anlage wird eine über
+50 Jahre hinaus verlängerte
+Schutzfrist verfügt
+Untergruppe Führungsunterstützung:
+50 Jahre
+Registraturfindmittel (1996–2003)
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+152.11
 
-E 7001 (C)
+Archivierungsverordnung
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Signatur
 
-E 7001 (C)
+Titel
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Bemerkungen
 
-E 7001 (C)
+E5522-02
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Untergruppe Führungsunterstützung:
+Zentrale Ablage (1996)
+Untergruppe Führungsunterstützung:
+Zentrale Ablage (1996–2003)
+Bundesamt für Unterstützungstruppen
+(1996–2003):
+Zentrale Ablage des Lehrverbandes
+Genie / Rettung 5
+Generalstabsabteilung:
+Zentrale Ablage (1946–1968)
+Stab der Gruppe für Generalstabsdienste: Zentrale Ablage (1964–1995)
+Stab der Gruppe für Generalstabsdienste: Zentrale Ablage (1964–1995)
 
-E 7001 (C)
+50 Jahre, gilt nur für
+Ablieferung 2004/445
+50 Jahre, gilt nur für Ablieferungen 2004/383 und 2004/447
+50 Jahre, gilt nur für
+Ablieferung 2005/261
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+E5522-03
+E5523-01
 
-E 7001 (C)
+E5560C
+E5560D
+E5560D
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+E5560-01
+E5562
+E5563
+E5564
+E5715-01
+E5716-01
+E5717-01
+E5718-01
+E5719-03
+E5725
+E5725-02
+E5726-05
+E5727-05
+E5728-01
+E5729-01
 
-E 7001 (C)
+Generalstab:
+Rechtsdienst (1996–2003)
+Militärische Sicherheitsdienste:
+Zentrale Ablage (1972–1991)
+Stab der Gruppe für Generalstabsdienste: Projekt 26 (1968–1995)
+Untergruppe Nachrichtendienst und
+Abwehr:
+Verschiedene Unterlagen (1969–1991)
+Grenzbrigade 1:
+Zentrale Ablage (1938–1995)
+Grenzbrigade 3:
+Zentrale Ablage (1938–1995)
+Grenzbrigade 4:
+Zentrale Ablage (1938–1995)
+Grenzbrigade 5:
+Zentrale Ablage (1938–1995)
+Grenzbrigade 6:
+Zentrale Ablage 1938–1995
+Flugwaffenbrigade 31:
+Zentrale Ablage (1968–1995)
+Flugwaffenbrigade 31:
+Büro und Kommando (1968–1995)
+Flugplatzbrigade 32:
+Büro (1995–2003)
+Fliegerabwehrbrigade 33:
+Büro (1995–2003)
+Grenzbrigade 2:
+Zentrale Ablage (1938–1995)
+Territorialzone 1:
+Zentrale Ablage (1970–1995)
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+80 Jahre; gilt nur für Planposition 6 (Festungswesen)
+80 Jahre
+Az. 137.1 in 1996/188;
+1998/166
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+50 Jahre; gilt nur für
+Ablieferung 2005/258
+50 Jahre
+50 Jahre
+50 Jahre
+50 Jahre
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2003/158
+50 Jahre; gilt nur für
+Ablieferung 2003/148
+50 Jahre; gilt nur für
+Ablieferung 2003/162
+50 Jahre
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/189
+50 Jahre; gilt nur für
+Ablieferung 2004/192
+50 Jahre
+50 Jahre
 
-E 7001 (C)
+27
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+152.11
 
-E 7001 (C)
+Grundrechte
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Signatur
 
-E 7001 (C)
+Titel
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Bemerkungen
 
-E 7001 (C)
+E5730-04
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Felddivision 8:
+Büro (1995–2003)
+Territorialzone 2:
+Zentrale Ablage (1970–1995)
+Gebirgsdivision 10:
+Zentrale Ablage (1961–1995)
+Gebirgsdivision 10:
+Büro (1995–2003)
+Gebirgsdivision 12:
+Zentrale Ablage (1961–1995)
+Gebirgsdivision 12:
+Büro und Stab (1995–2003)
+Territorialzone 4:
+Zentrale Ablage (1970–1995)
+Informatikbrigade 34:
+Zentrale Ablage (1995–2003)
+Informatikbrigade 34:
+Büro (1995–2003)
+Festungsbrigade 13:
+Zentrale Ablage (1951–1994)
+Festungsbrigade 13:
+Zentrale Ablage (1951–1997)
+Festungsbrigade 13:
+Büro (1995–2003)
+Festungsbrigade 23:
+Zentrale Ablage (1951–1995)
+Festungsbrigade 23:
+Zentrale Ablage (1995–2003)
+Festungsbrigade 23:
+Kommando (1951–1995)
+Festungsbrigade 23:
+Büro und Stab (1995–2003)
+Reduitbrigade 21:
+Zentrale Ablage (1948–1995)
+Reduitbrigade 22:
+Zentrale Ablage (1948–1995)
+Reduitbrigade 24:
+Zentrale Ablage (1948–1995)
+Territorialzone 10:
+Zentrale Ablage (1970–1995)
+Territorialzone 12:
+Zentrale Ablage (1970–1995)
+Grenzbrigade 11:
+Zentrale Ablage (1951–1995)
+Grenzbrigade 12:
+Zentrale Ablage (1951–1995)
+Panzerbrigade 1:
+Büro (1995–2003)
 
+50 Jahre; gilt nur für
+Ablieferung 2003/464
+50 Jahre
+
+E5731
+E5732
+E5732-03
+E5733
+E5733-04
+E5735-01
+E5736
+E5736-01
+E5737
+E5737-02
+E5737-04
+E5738
+E5738-01
+E5738-02
+E5738-03
+E5739
+E5741
+E5742
+E5743
+E5744
+E5747
+E5748
+E5750-01
+
+28
+
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/285
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/280
+50 Jahre; gilt nur für
+Ablieferung 2003/174
+50 Jahre; gilt nur für
+Ablieferung 2004/199
+50 Jahre; gilt nur für
+Ablieferung 2004/197
+50 Jahre
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/310
+50 Jahre; gilt nur für
+Ablieferung 1999/384
+50 Jahre; gilt nur für Ablieferungen 2004/8 und 2004/308
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/306
+50 Jahre; gilt nur für
+Ablieferung 1999/377
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 1999/386
+50 Jahre
+50 Jahre
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 1999/385
+50 Jahre; gilt nur für
+Ablieferung 2004/322
+
+152.11
+
+Archivierungsverordnung
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E5751-01
+
+Panzerbrigade 2:
+Büro (1996–2003)
+Telecombrigade 40:
+Zentrale Ablage (1996–2003)
+
+50 Jahre; gilt nur für
+Ablieferung 2004/352
+50 Jahre; gilt nur für: Az. 01
+(Befehle Kommando Feldtelegrafen- und Telefondienst,
+Befehlssammlung Telecombrigade 40, Unbrauchbarmachung)
+50 Jahre; gilt nur für Az. 03-01
+(Truppeninformationsdienst),
+Az. 04-01 (Vorbereitung und
+Durchführung von Ausbildungsdiensten), Az. 04-06
+(Übungen), Az. 05-01 (Vorbereitung und Durchführung von
+Ausbildungsdiensten, Teil 1
+und 2) in Ablieferung 2004/25
+50 Jahre; gilt nur für Az.
+01-03-03-01 (Vorbereitung und
+Durchführung von Ausbildungsdiensten, Teil 1 und 2) in
+Ablieferung 2004/24 und für
+Ablieferung 2004/183
+50 Jahre; gilt nur für
+Ablieferung 2004/20
+
+E5755
+
+E5756
+
+Übermittlungsbrigade 41:
+Zentrale Ablage (1996–2003)
+
+E5757-05
+
+Armeetruppen:
+Zentrale Ablage (1995–2003)
+
+E5757-06
+
+Armeetruppen:
+Militärischer Sicherheitsdienst
+(1995–2003)
+Armeetruppen:
+Büro Flughafenregiment 4 (1995–2003)
+Festungsbrigade 10:
+Zentrale Ablage (1951–1997)
+Festungsbrigade 10:
+Büro (1995–2003)
+Mechanisierte Division 1:
+Zentrale Ablage (1961–1995)
+Mechanisierte Division 4:
+Büro (1961–1995)
+Territorialdivision 1:
+Büro (1995–2003)
+Territorialdivision 4:
+Büro (1995–2003)
+Territorialdivision 4:
+Zentrale Ablage (1995–2003)
+Territorialdivision 9:
+Büro und Stab (1995–1999)
+Territorialbrigade 12:
+Büro (1995–2003)
+Territorialbrigade 10:
+Büro (1995–2003)
+Territorialdivision 2:
+Büro (1995–1999)
+
+E5757-07
+E5758-02
+E5758-04
+E5759-01
+E5760-02
+E5761-04
+E5762-02
+E5762-03
+E5763-02
+E5764-02
+E5765-03
+E5766-02
+
+50 Jahre; gilt nur für
+Ablieferung 2004/180
+50 Jahre; gilt nur für
+Ablieferung 2003/171
+50 Jahre; gilt nur für
+Ablieferung 2003/476
+50 Jahre; gilt nur für Ablieferungen 2003/163 und 2004/339
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/325
+50 Jahre; gilt nur für
+Ablieferung 2004/110
+50 Jahre; gilt nur für
+Ablieferung 2004/112
+50 Jahre; gilt nur für
+Ablieferung 2004/302
+50 Jahre; gilt nur für
+Ablieferung 2004/297
+50 Jahre, betrifft nur
+Ablieferung 2004/300
+50 Jahre; gilt nur für
+Ablieferung 2004/172
+
+29
+
+152.11
+
+Grundrechte
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E5766-03
+
+Territorialdivision 2:
+Zentrale Ablage (1995–2003)
+Feldarmeekorps 1:
+Zentrale Ablage (1961–1994)
+Feldarmeekorps 1:
+Zentrale Ablage (1995–2003)
+Feldarmeekorps 1:
+Büro (1995–2003)
+Feldarmeekorps 2:
+Zentrale Ablage (1995–2003)
+Feldarmeekorps 2:
+Büro (1995–2003)
+Gebirgsarmeekorps 3:
+Zentrale Ablage (1995–2003)
+Gebirgsarmeekorps 3:
+Zentrale Ablage (1961–1995)
+Gebirgsarmeekorps 3:
+Büro (1995–2003)
+Felddivision 3:
+Kommando (1961–1995)
+Felddivision 3:
+Büro und Stab (1995–2003)
+Felddivision 5:
+Büro (1995–2003)
+Felddivision 6:
+Büro (1961–2003)
+Felddivision 6:
+Zentrale Ablage (1961–2003)
+Felddivision 7:
+Zentrale Ablage (1961–1995)
+Felddivision 7:
+Zentrale Ablage (1981–2003)
+Felddivision 7:
+Büro (1995–2003)
+Gebirgsdivision 9:
+Büro und Stab (1995–2003)
+Fliegerbrigade 31:
+Zentrale Ablage (1995–2003)
+Flieger und Fliegerabwehrpark 35:
+Zentrale Ablage (1980–1995)
+Feldarmeekorps 4:
+Zentrale Ablage (1995–2003)
+Feldarmeekorps 4:
+Zentrale Ablage (1961–1998)
+Feldarmeekorps 4: Büro (1995–2003)
+
+50 Jahre; gilt nur für
+Ablieferung 2004/260
+50 Jahre
+
+E5767-01
+E5767-04
+E5767-05
+E5768-02
+E5768-03
+E5769-02
+E5769-03
+E5769-04
+E5772-01
+E5772-05
+E5773-05
+E5774-01
+E5774-06
+E5775-01
+E5775-03
+E5775-04
+E5776-03
+E5778
+E5779-01
+E5782-05
+E5782-06
+E5782-07
+
+30
+
+50 Jahre; gilt nur für
+Ablieferung 2004/258
+50 Jahre; gilt nur für
+Ablieferung 2004/255
+50 Jahre; gilt nur für
+Ablieferung 2003/485
+50 Jahre; gilt nur für
+Ablieferung 2004/147
+50 Jahre; gilt nur für
+Ablieferung 2004/293
+50 Jahre; gilt nur für
+Ablieferung 1999/381
+50 Jahre; gilt nur für
+Ablieferung 2004/295
+50 Jahre; gilt nur für
+Ablieferung 2003/157
+50 Jahre; gilt nur für
+Ablieferung 2004/246
+50 Jahre; gilt nur für
+Ablieferung 2003/313
+50 Jahre; gilt nur für
+Ablieferung 2004/123
+50 Jahre; gilt nur für
+Ablieferung 2004/125
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/118
+50 Jahre; gilt nur für
+Ablieferung 2004/115
+50 Jahre; gilt nur für
+Ablieferung 2004/290
+50 Jahre; gilt nur für
+Ablieferung 2004/187
+50 Jahre; gilt nur für
+Ablieferung 2004/417
+50 Jahre, betrifft nur
+Ablieferung 2004/130
+50 Jahre
+50 Jahre; gilt nur für
+Ablieferung 2004/132
+
+152.11
+
+Archivierungsverordnung
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E6100B
+
+Eidgenössische Finanzverwaltung:
+Zentrale Ablage (1950–1989)
+
+E6501
+
+Bundesamt für Organisation:
+Betrieblich-organisatorische
+Bauplanung (1979–1990)
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+Az. 2240.2 in 1972/96
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+50 Jahre; gilt nur für
+Ablieferung 1988/160
+
+E7001C
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+Az. 151.7 in 1975/52
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. 1611.10 in 1982/118
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. 1611.13 in 1984/201;
+1985/232
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. 1611.14 in 1987/101
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. 1611.15 in 1984/201
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. 1611.16 in 1978/58
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. 1611.19 in 1984/201;
+1985/231
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
+Az. 1611. 2 in 1984/200
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 Az. 1611.21 in 1982/118;
 1984/201
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+
+31
+
+152.11
+
+Grundrechte
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
+E7001C
+
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
+
 Az. 1611.24 in 1985/231
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -2231,83 +2973,95 @@ Az. 1611.47 in 1985/231
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+Az. 1611.54 in 1987/101
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 
-26
+32
 
 152.11
 
 Archivierungsverordnung
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-Az. 1611.54 in 1987/101
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
 Az. 1611.59 in 1984/201
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -2333,8 +3087,7 @@ Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
 Az. 1611.78 in 1987/101
-Bis zur Aufhebung des Bundesratsbeschlusses vom
-16.4.2003
+Bis zur Aufhebung des Bundesratsbeschlusses vom 16.4.2003
 Az. 1611.79 in 1987/101
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -2351,78 +3104,89 @@ Az. 1611.85 in 1987/101
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+Az. 1611.87 in 1985/232
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 
-27
+33
 
 152.11
 
 Grundrechte
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-Az. 1611.87 in 1985/232
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
 Az. 1611.88 in 1984/201
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -2464,78 +3228,89 @@ Az. 1612.11 in 1975/63
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+Az. 1612.14 in 1982/117
+Bis zur Aufhebung des
+Bundesratsbeschlusses
+vom 16.4.2003
 
-28
+34
 
 152.11
 
 Archivierungsverordnung
 
-Bestandessignatur
+Signatur
 
-Bestandesbezeichnung
+Titel
 
 Bemerkungen
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-E 7001 (C)
+E7001C
 
-Generalsekretariat des EVD:
-Zentrale Ablage
+Generalsekretariat des eidgenössischen
+Volkswirtschaftsdepartements:
+Zentrale Ablage (1956–1994)
 
-Az. 1612.14 in 1982/117
-Bis zur Aufhebung des
-Bundesratsbeschlusses
-vom 16.4.2003
 Az. 1612.15 in 1984/201
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -2576,53 +3351,59 @@ Az. 1612.63 in 1982/118
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-
-29
-
-152.11
-
-Grundrechte
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 7001 (C)
-
-Generalsekretariat des EVD:
-Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
 Az. 2310.1 in 1982/115;
 1987/102
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+
+35
+
+152.11
+
+Grundrechte
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
 Az. 241/241.0 in 1970/304,
 1972/32, 1973/41, 1977/9,
 1979/14, 1981/41, 1982/108,
@@ -2666,55 +3447,6 @@ Az. 842.0-9 in 1972/32
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-
-30
-
-152.11
-
-Archivierungsverordnung
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
 Az. 861.0 in 1973/41, 1974/31,
 1977/9, 1978/50, 1979/14,
 1980/63, 1982/108, 1983/13,
@@ -2722,6 +3454,69 @@ Az. 861.0 in 1973/41, 1974/31,
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
+
+36
+
+152.11
+
+Archivierungsverordnung
+
+Signatur
+
+Titel
+
+Bemerkungen
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7110
+
+Handelsabteilung:
+Zentrale Ablage (1916–1979)
+
+E7310B
+
+Delegierter für wirtschaftliche Kriegsvorsorge:
+Zentrale Ablage (1969–1979)
+
 Az. 861.1 in 1981/41, 1985/97
 Bis zur Aufhebung des
 Bundesratsbeschlusses
@@ -2764,62 +3559,48 @@ Az. 892.0 in 1973/41, 1975/31
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-
-31
-
-152.11
-
-Grundrechte
-
-Bestandessignatur
-
-Bestandesbezeichnung
-
-Bemerkungen
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
-
-E 7310 (B)
-
-Delegierter für wirtschaftliche Kriegsvorsorge: Zentrale Ablage 1938–1992
-
-E 8170 (D)
-
-Eidg. Amt für Wasserwirtschaft:
-Zentrale Ablage 1938–1999
-
-E 8171 (–)
-
-Eidgenössisches Amt für Wasserwirtschaft: Flussbau und Talsperren
-1930–1999
-Kommission für militärische Landesverteidigung 1955–1995
-Aktenkommission «Kinder der
-Landstrasse»: Zentrale Ablage
-
 Az. 892.1 in 1972/32, 1978/50,
 1979/14, 1981/41, 1986/24
 Bis zur Aufhebung des
 Bundesratsbeschlusses
 vom 16.4.2003
-50 Jahre; gilt nur für Unterlagen unter der Planposition
-159.2
-50 Jahre; gilt nur für Az 33
-Staumauern, kriegswirtschaftliche Massnahmen.
-80 Jahre
+50 Jahre; gilt nur für Unterlagen
+unter der Planposition 159.2
+(Sitzverlegungen)
 
-E 9500.52 (–)
-E 9500.222
-E 9500.235 (–)
+37
 
-32
+152.11
 
-Arbeitsausschuss für Atomfragen:
-Zentrale Ablage ab 1969, 1945–1996
+Grundrechte
 
-80 Jahre
-100 Jahre; ausser für die
-allgemeinen Akten der Akzession 1993/116, Band 1–6.
-85 Jahre; gilt für Akzession
-2000/172.
+Signatur
+
+Titel
+
+E8170D
+
+Eidgenössisches Amt für Wasserwirt50 Jahre; gilt nur für Az. 33
+schaft:
+(Staumauern, kriegswirtZentrale Ablage (1938–1979)
+schaftliche Massnahmen)
+Eidgenössisches Amt für Wasserwirt80 Jahre
+schaft:
+Teilregistratur Flussbau und Talsperren
+(1930–1979)
+Kommission für militärische Landesver- 80 Jahre
+teidigung:
+Zentrale Ablage (1968–1995)
+Aktenkommission Kinder der Land100 Jahre; ausser für die allstrasse:
+gemeinen Akten in den Bänden
+Zentrale Ablage (1928–1993)
+1–6 der Ablieferung 1993/116
+
+E8171
+
+E9500.52
+E9500.222
+
+38
+
+Bemerkungen
