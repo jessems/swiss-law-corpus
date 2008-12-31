@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20081015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20081015-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Entré en vigueur pour la Suisse le 20 juillet 1972
 Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le
 30 décembre 1971
 
-(Etat le 15 octobre 2008)
+(Etat le 1er janvier 2009)
 
 Les Parties contractantes,
 désireuses d’accroître la sécurité des transports internationaux par route,
@@ -104,7 +104,7 @@ Les transports auxquels s’applique le présent Accord restent soumis aux presc
 
 2
 
-Transport international de marchandises dangereuses - Ac. européen
+Transport international de marchandises dangereuses – Ac. européen
 
 0.741.621
 
@@ -187,7 +187,7 @@ autres Parties contractantes ne seront pas liées par l’art. 11 envers toute P
 
 4
 
-Transport international de marchandises dangereuses - Ac. européen
+Transport international de marchandises dangereuses – Ac. européen
 
 0.741.621
 
@@ -220,11 +220,8 @@ le tiers au moins des Parties contractantes, ou cinq d’entre elles si le tiers
 l’amendement proposé. Si l’amendement est réputé accepté, il entrera en vigueur
 pour toutes les Parties contractantes à l’expiration d’un nouveau délai qui sera de
 trois mois, sauf dans les cas ci-après:
-a)
 
 3
-
-Au cas où des amendements analogues ont été apportés ou seront vraisemblablement apportés aux autres accords internationaux visés au par. 1 du pré-
 
 Nouvelle teneur selon le prot. en vigueur depuis le 19 avril 1985 (RO 1985 816).
 
@@ -234,11 +231,14 @@ Nouvelle teneur selon le prot. en vigueur depuis le 19 avril 1985 (RO 1985 816).
 
 Circulation routière
 
-sent article, l’amendement entrera en vigueur à l’expiration d’un délai qui
+a)
+
+Au cas où des amendements analogues ont été apportés ou seront vraisemblablement apportés aux autres accords internationaux visés au par. 1 du présent article, l’amendement entrera en vigueur à l’expiration d’un délai qui
 sera fixé par le Secrétaire général de façon à permettre dans toute la mesure
 du possible l’entrée en vigueur simultanée dudit amendement et de ceux qui
 ont été ou seront vraisemblablement apportés à ces autres accords; le délai
 ne pourra, toutefois, être inférieur à un mois;
+
 b)
 
 La Partie contractante qui soumet le projet d’amendement pourra spécifier
@@ -294,16 +294,16 @@ e)
 
 Les notifications et dénonciations reçues conformément à l’art. 10;
 
+Transport international de marchandises dangereuses – Ac. européen
+
+0.741.621
+
 f)
 
 Les déclarations et notifications reçues conformément aux par. 1 et 2 de
 l’art. 12;
 
-Transport international de marchandises dangereuses - Ac. européen
-
 g)
-
-0.741.621
 
 L’acceptation et la date d’entrée en vigueur des amendements conformément
 aux par. 3 et 6 de l’art. 14.
@@ -366,20 +366,33 @@ l’art. 14 de l’Accord.
 
 8
 
-Transport international de marchandises dangereuses - Ac. européen
+Transport international de marchandises dangereuses – Ac. européen
 
 0.741.621
 Annexes A et B4
 
-Champ d'application le 15 octobre 20085
+4
+
+Les annexes A et B et leurs modifications ne sont plus publiées au RO, ni dans le présent
+recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications
+fédérales, 3003 Berne (voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
+1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
+1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201,
+2007 69, 2008 5123).
+
+9
+
+0.741.621
+
+Circulation routière
+
+Champ d’application le 15 octobre 20085
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Albanie
 Allemagne*
@@ -412,60 +425,100 @@ Moldova
 Monténégro
 Norvège
 Pays-Bas* a
+Pologne
+Portugal
+République tchèque*
+Roumanie
+Royaume-Uni
+Russie
+Serbie
+Slovaquie*
 
 26 janvier
-2005 A
-1er décembre 1969
-20 septembre 1973
-28 septembre 2000 A
+1er décembre
+20 septembre
+28 septembre
 5 avril
-1993 A
 25 août
-1960
-1er septembre 1993 S
+1er septembre
 12 mai
-1995 A
 19 avril
-2004 A
-23 novembre 1992 S
+23 novembre
 1er juillet
-1981 A
-22 novembre 1972 A
+22 novembre
 25 juin
-1996 A
 28 février
-1979 A
 2 février
-1960
 27 mai
-1988 A
 19 juillet
-1979 A
 12 octobre
-2006 A
 3 juin
-1963
 26 juillet
-2001 A
 11 avril
-1996 A
-12 décembre 1994 A
-7 décembre 1995 A
+12 décembre
+7 décembre
 21 juillet
-1970
 18 avril
-1997 S
 8 mai
-2007 A
 11 mai
-2001 A
 14 juillet
-1998 A
 23 octobre
-2006 S
 5 février
+1er novembre
+6 mai
+29 décembre
+2 juin
+8 juin
+29 juin
+28 avril
+12 mars
+28 mai
+
+5
+
+10
+
+Entrée en vigueur
+
+2005 A
+1969
+1973
+2000 A
+1993 A
+1960
+1993 S
+1995 A
+2004 A
+1992 S
+1981 A
+1972 A
+1996 A
+1979 A
+1960
+1988 A
+1979 A
+2006 A
+1963
+2001 A
+1996 A
+1994 A
+1995 A
+1970
+1997 S
+2007 A
+2001 A
+1998 A
+2006 S
 1976 A
-1er novembre 1963
+1963
+1975 A
+1967 A
+1993 S
+1994 A
+1968
+1994 A
+2001 S
+1993 S
 
 26 février
 1er janvier
@@ -498,10 +551,14 @@ Pays-Bas* a
 3 juin
 5 mars
 29 janvier
-
-4
-
-5
+6 juin
+29 janvier
+1er janvier
+8 juillet
+29 juillet
+28 mai
+27 avril
+1er janvier
 
 2005
 1970
@@ -534,21 +591,21 @@ Pays-Bas* a
 2006
 1976
 1968
+1975
+1968
+1993
+1994
+1968
+1994
+1992
+1993
 
-Les annexes A et B et leurs modifications ne sont plus publiées au RO, ni dans le présent
-recueil. Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications
-fédérales, 3003 Berne (voir RO 1972 1093 1382, 1973 1339, 1974 843 1395,
-1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
-1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201,
-2007 69).
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-9
-
 0.741.621
 
-Circulation routière
+Transport international de marchandises dangereuses – Ac. européen
 
 Etats parties
 
@@ -557,28 +614,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Pologne
-Portugal
-République tchèque*
-Roumanie
-Royaume-Uni
-Russie
-Serbie
-Slovaquie*
 Slovénie
 Suède
 Suisse
 Tunisie
 Ukraine
 
-6 mai
-29 décembre
-2 juin
-8 juin
-29 juin
-28 avril
-12 mars
-28 mai
 6 juillet
 1er mars
 20 juin
@@ -589,46 +630,20 @@ Ukraine
 
 a
 
-10
-
 Entrée en vigueur
 
-1975 A
-1967 A
-1993 S
-1994 A
-1968
-1994 A
-2001 S
-1993 S
 1992 S
 1974 A
 1972
 2008 A
 2000 A
 
-6 juin
-29 janvier
-1er janvier
-8 juillet
-29 juillet
-28 mai
-27 avril
-1er janvier
 25 juin
 1er avril
 20 juillet
 3 octobre
 1er juin
 
-1975
-1968
-1993
-1994
-1968
-1994
-1992
-1993
 1991
 1974
 1972
@@ -641,3 +656,11 @@ anglais pourront être consultés à l’adresse du site Internet des Nations Un
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe
+
+11
+
+0.741.621
+
+12
+
+Circulation routière
