@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "502.11"
 title: "LOI sur les armes, les accessoires d'armes, les munitions et les substances explosibles"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ee079ae5-7a2b-4782-885f-0fd2ae694dfa/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/502.11?id=8f8d2242-d45f-4861-bb8f-2d0b95cb0515"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18770"
 format: "portal-html"
 ---
@@ -25,17 +25,17 @@ vu l'ordonnance sur le matériel de guerre du 25 février 1998 (OMG)[^2]
 
 vu la loi fédérale sur les armes, les accessoires d'armes et les munitions du 20 juin 1997 (LArm)[^3]
 
-vu l'ordonnance sur les armes, les accessoires d'armes et les munitions du 21 septembre 1998 (OArm)
+vu l'ordonnance sur les armes, les accessoires d'armes et les munitions du 21 septembre 1998 (OArm)[^4]
 
-vu le règlement d'examen pour la patente de commerce d'armes du 21 septembre 1998[^4]
+vu le règlement d'examen pour la patente de commerce d'armes du 21 septembre 1998[^5]
 
-vu l'ordonnance sur les exigences minimales relatives aux locaux servant au commerce d'armes du 21 septembre 1998[^5]
+vu l'ordonnance sur les exigences minimales relatives aux locaux servant au commerce d'armes du 21 septembre 1998[^6]
 
-vu le règlement d'examen pour le permis de port d'armes du 21 septembre 1998[^6]
+vu le règlement d'examen pour le permis de port d'armes du 21 septembre 1998[^7]
 
-vu la loi fédérale sur les substances explosibles du 25 mars 1977 (loi sur les explosifs)[^7]
+vu la loi fédérale sur les substances explosibles du 25 mars 1977 (loi sur les explosifs)[^8]
 
-vu l'ordonnance sur les substances explosibles du 26 mars 1980 (ordonnance sur les explosifs)[^8]
+vu l'ordonnance sur les substances explosibles du 26 mars 1980 (ordonnance sur les explosifs)[^9]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -45,7 +45,7 @@ décrète
 
 ###### Art. 1 Champ d'application, but et objet
 
-<sup>1</sup> La présente loi régit l'application dans le canton de Vaud de la législation fédérale sur les armes[^3] , ainsi que celle sur le matériel de guerre[^1] et les substances explosibles[^7] .
+<sup>1</sup> La présente loi régit l'application dans le canton de Vaud de la législation fédérale sur les armes[^3] , ainsi que celle sur le matériel de guerre[^1] et les substances explosibles[^8] .
 
 <sup>2</sup> Elle vise à prévenir et à lutter contre l'utilisation abusive d'armes, d'accessoires d'armes, de munitions et de substances explosibles.
 
@@ -61,7 +61,7 @@ décrète
 
 ###### Art. 3 Département
 
-<sup>1</sup> Le Département de la sécurité et de l'environnement, (ci-après le département) est chargé de l'application du droit fédéral en matière d'armes, d'accessoires d'armes, de munitions et de substances explosibles.
+<sup>1</sup> Le Département de la sécurité et de l'environnement, (ci-après le département)[^10] est chargé de l'application du droit fédéral en matière d'armes, d'accessoires d'armes, de munitions et de substances explosibles.
 
 <sup>2</sup> Il exerce ses tâches par l'intermédiaire de la police cantonale.
 
@@ -79,7 +79,7 @@ décrète
 - f. statuer sur la révocation provisoire ou définitive des autorisations (art. 30 LArm);
 - g. ordonner la mise sous séquestre et statuer sur la procédure à suivre après mise sous séquestre (art. 31 LArm);
 - h. assurer la conservation puis la destruction des formulaires, ainsi que des documents et des résultats des examens pour la patente de commerce d'armes et ceux des examens pour le permis de port d'armes (art. 40 LArm);
-- i. statuer sur les demandes de permis et d'autorisations en matière de commerce de substances explosibles au sens de la législation fédérale sur les substances explosibles et définir les exigences en matière de formation[^9] .
+- i. statuer sur les demandes de permis et d'autorisations en matière de commerce de substances explosibles au sens de la législation fédérale sur les substances explosibles[^8] et définir les exigences en matière de formation .
 
 ###### Art. 5 Délégation de compétences
 
@@ -105,7 +105,7 @@ décrète
 
 ###### Art. 9 Bourses aux armes – a) Généralités
 
-<sup>1</sup> Des bourses aux armes peuvent être organisées dans le canton conformément aux dispositions de la législation sur la police du commerce[^10] et à celle sur le commerce d'occasions[^10] .
+<sup>1</sup> Des bourses aux armes peuvent être organisées dans le canton conformément aux dispositions de la législation sur la police du commerce[^11] et à celle sur le commerce d'occasions .
 
 ###### Art. 10 b) Directives
 
@@ -143,7 +143,7 @@ décrète
 
 ###### Art. 16 Autorisation de vente
 
-<sup>1</sup> Seules les personnes disposant de l'autorisation prescrite par la législation fédérale[^8] peuvent faire le commerce des substances explosibles.
+<sup>1</sup> Seules les personnes disposant de l'autorisation prescrite par la législation fédérale[^9] peuvent faire le commerce des substances explosibles.
 
 <sup>2</sup> Il est interdit de faire le commerce des substances explosibles, notamment des engins pyrotechniques, par correspondance.
 
@@ -195,25 +195,25 @@ décrète
 
 ###### Art. 24 Répliques d'armes et armes non visées par la législation fédérale
 
-<sup>1</sup> La vente de répliques d'armes et d'armes auxquelles la loi fédérale sur les armes ne s'applique pas (art. 2, al 2 LArm)[^3] est interdite aux mineurs au sens du Code pénal suisse .
+<sup>1</sup> La vente de répliques d'armes et d'armes auxquelles la loi fédérale sur les armes ne s'applique pas (art. 2, al 2 LArm)[^3] est interdite aux mineurs au sens du Code pénal suisse[^12] .
 
 ###### Art. 25 Contrat écrit
 
 <sup>1</sup> Lors d'une acquisition d'armes de particulier à particulier, une copie du contrat écrit doit être communiquée par les parties à la police cantonale.
 
-###### Art. 26 Dispositions pénales[^11]
+###### Art. 26 Dispositions pénales[^13]
 
 <sup>1</sup> Les contraventions à la présente législation sont punies de l'amende.
 
-<sup>2</sup> La loi sur les contraventions[^12] est applicable.
+<sup>2</sup> La loi sur les contraventions[^14] est applicable.
 
 <sup>3</sup> La complicité et la négligence sont punissables.
 
-###### Art. 27 Recours[^13]
+###### Art. 27 Procédure[^15]
 
-<sup>1</sup> Les décisions prises en application de la présente législation, sous réserve de celles prévues par l'article 26, peuvent faire l'objet d'un recours conformément à la loi sur la juridiction et la procédure administratives.
+<sup>1</sup> Au surplus, la loi sur la procédure administrative[^16] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
-<sup>2</sup> Les autorités compétentes en vertu du chapitre II de la présente loi ont qualité pour recourir au sens de l'article. 37, alinéa 2, lettre a) de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives.
+<sup>2</sup> Le département et la police cantonale ont qualité pour recourir contre les décisions incidentes.
 
 # Chapitre VIII Dispositions abrogatoires et finales
 
@@ -223,24 +223,24 @@ décrète
 
 ###### Art. 29 Exécution et entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale[^17] et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Loi fédérale du 13.12.1996 sur le matériel de guerre (RS 514.51)
 [^2]: Ordonnance du 25.02.1998 sur le matériel de guerre (RS 514.511)
 [^3]: Loi fédérale du 20.06.1997 sur les armes, les accessoires d'armes et les munitions (RS 514.54)
-[^4]: Règlement du 21.09.1998 d'examen pour la patente de commerce d'armes (RS 514.544.1)
-[^5]: Ordonnance du 21.09.1998 sur les exigences minimales relatives aux locaux commerciaux servant au commerce d'armes (RS 514.544.2)
-[^6]: Règlement du 21.09.1998 d'examen pour le permis de port d'armes (RS 514.546.1)
-[^7]: Loi fédérale du 25.03.1977 sur les substances explosibles (RS 941.41)
-[^8]: Ordonnance du 27.11.2000 sur les substances explosibles (RS 941.411)
-[^9]: Voir directives du 18.04.2006 sur les engins pyrotechniques de divertissement, publié dans la FAO du 25.04.2006 et disponible sur le site www.police.vd.ch
-[^10]: Loi abrogée le 01.01.2006 par la loi du 31.05.2005 sur l'exercice des activités economiques (BLV 930.01)
-[^11]: Historique: Modif. 1 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^12]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^13]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 27; entrée en vigueur au 01.01.2009)
-[^14]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^15]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
-[^16]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^17]: Ordonnance du 02.07.2008 sur les armes, les accessoires d'armes et les munitions (RS 514.541)
-[^18]: Code pénal suisse du 21.12.1937, RS 311.0
-[^19]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Ordonnance du 02.07.2008 sur les armes, les accessoires d'armes et les munitions (RS 514.541)
+[^5]: Règlement du 21.09.1998 d'examen pour la patente de commerce d'armes (RS 514.544.1)
+[^6]: Ordonnance du 21.09.1998 sur les exigences minimales relatives aux locaux commerciaux servant au commerce d'armes (RS 514.544.2)
+[^7]: Règlement du 21.09.1998 d'examen pour le permis de port d'armes (RS 514.546.1)
+[^8]: Loi fédérale du 25.03.1977 sur les substances explosibles (RS 941.41)
+[^9]: Ordonnance du 27.11.2000 sur les substances explosibles (RS 941.411)
+[^10]: Voir l'organigramme de l'Etat de Vaud
+[^11]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[^12]: Code pénal suisse du 21.12.1937, RS 311.0
+[^13]: Historique: Modif. 1 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^14]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^15]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 27; entrée en vigueur au 01.01.2009)
+[^16]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^17]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^18]: Loi abrogée le 01.01.2006 par la loi du 31.05.2005 sur l'exercice des activités economiques (BLV 930.01)
+[^19]: Voir directives du 18.04.2006 sur les engins pyrotechniques de divertissement, publié dans la FAO du 25.04.2006 et disponible sur le site www.police.vd.ch
