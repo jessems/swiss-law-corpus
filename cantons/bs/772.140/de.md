@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.140"
 title: "Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14274/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3432"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus
 Vom 11. Mai 1999
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Energiegesetz (EnG) vom 9. September 19981), beschliesst:
 Organisation
-§ 1. Die Gesamtverantwortung für die Erhebung der Lenkungsabgaben und die Auszahlung des Strompreis-Bonus liegt beim StromsparFonds Basel (SFB). Der SFB ist dem Baudepartement unterstellt.
+§ 1. Die Gesamtverantwortung für die Erhebung der Lenkungsabgaben und die Auszahlung des Strompreis-Bonus liegt beim StromsparFonds Basel (SFB). Der SFB ist dem Departement für Wirtschaft, Soziales und Umwelt unterstellt.2)
 2
 Zu den Aufgaben des SFB gehört die angemessene Information der
 Bevölkerung und der Wirtschaft über die Funktionsweise der Lenkungsabgaben und des Strompreis-Bonus.
@@ -27,7 +27,7 @@ SFB berichtet.
 Abgabenhöhe
 § 2. Die Höhe der kantonalen Lenkungsabgabe ist im Anhang 1 festgelegt.
 2
-Die Bezeichnung Gewerbetarife umfasst alle Tarifkategorien ausser den Haushalttarifen gemäss Verordnung betreffend Elektrizitätstarife2) (E-4.99).
+Die Bezeichnung Gewerbetarife umfasst alle Tarifkategorien ausser den Haushalttarifen gemäss Verordnung betreffend Elektrizitätstarife3) (E-4.99).
 3
 Für Bezüge mit Einfachtarif ergibt sich die Lenkungsabgabe aus dem
 gewichteten Mittel aus Hochtarif- und Niedertarifbezügen der jeweiligen Tarifgruppe.
@@ -42,13 +42,16 @@ Basel-Stadt verwaltet und verzinst.
 Der Zinssatz wird von der Finanzverwaltung festgelegt. Der Aufwand für die Fondsverwaltung ist zu Lasten der Zinserträge kostengerecht zu entschädigen.
 
 1)
-2)
 
 SG 772.100.
-§ 2: Diese V ist aufgehoben. Massgebend ist jetzt die V betr. Tarife der elektrischen Energie vom 5. 12. 2006 (SG 772.430).
+§ 1 Abs. 1 geändert durch § 3 Ziff. 84 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+3)
+§ 2: Diese V ist aufgehoben. Massgebend ist jetzt der Gebührentarif der Industriellen Werke Basel für die elektrische Energie vom 28. 6. 2010 (SG 772.430).
+2)
 
 1
-1. 1. 2007 75
+1. 1. 2011 86
 
 772.140
 
@@ -121,14 +124,6 @@ unterstützt.
 § 7. Wird bereits mit kantonalen Lenkungsabgaben belasteter Strom
 innerhalb des Kantons weiterverkauft, wird die Lenkungsabgabe nicht
 ein zweites Mal geschuldet.
-
-3
-1. 1. 2007 75
-
-772.140
-
-Energie- und Wasserversorgung
-
 Rückerstattung der Lenkungsabgabe an besonders energieintensive
 Betriebe
 § 8. Besonders energieintensive Betriebe gemäss § 20 EnG können
@@ -144,7 +139,16 @@ ist der Nachweis, dass:
 ist, der mindestens dem Branchendurchschnitt entspricht.
 3
 Die Definition der Begriffe und die Erläuterung der Berechnungsgänge werden im Anhang 2 dargestellt.
+
+3
+1. 1. 2011 86
+
+772.140
+
+Energie- und Wasserversorgung
+
 4
+
 Die Höhe der Rückerstattung wird aufgrund des Berechnungsganges
 in Anhang 3 festgelegt. Dabei wird der Standortnachteil maximal bis
 zur Höhe der Nettomehrbelastung ausgeglichen.
@@ -158,8 +162,8 @@ Bei dem Entscheid, ob ein Betrieb eine Rückerstattung erhält, wird
 der SFB von der Fachkommission gemäss § 30 EnG beratend unterstützt.
 8
 Der Entscheid erfolgt in Form einer rekursfähigen Verfügung.
-Gegen diese kann beim Baudepartement rekurriert werden. Es gelten
-die Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976.
+Gegen diese kann beim Departement für Wirtschaft, Soziales und Umwelt rekurriert werden. Es gelten die Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des
+Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976.4)
 Rückerstattung der Lenkungsabgabe an Haushalte bei Vorliegen
 spezieller Umstände
 § 9. Lenkungsabgaben von Haushalten können gemäss § 25 Abs. 3
@@ -172,8 +176,16 @@ Gesuche um Rückerstattung sind bis spätestens Ende April des der
 Abgabepflicht folgenden Jahres beim SFB einzureichen.
 3
 Der Entscheid erfolgt in Form einer rekursfähigen Verfügung.
-Gegen diese kann beim Baudepartement rekurriert werden. Es gelten
-die Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976.
+Gegen diese kann beim Departement für Wirtschaft, Soziales und Umwelt rekurriert werden. Es gelten die Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des
+Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976.5)
+
+4)
+
+§ 8 Abs. 8 geändert durch § 3 Ziff. 84 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+5)
+§ 9 Abs. 3 geändert durch § 3 Ziff. 84 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 4
 
@@ -190,7 +202,7 @@ Voraussetzung für den Anspruch auf einen Strompreis-Bonus ist der
 Wohnsitz im Kanton Basel-Stadt, jeweils an einem Stichtag in der Mitte
 des Monats Dezember. Massgebend ist die ordentliche Registrierung
 bei den Einwohnerdiensten des Kantons Basel-Stadt. Jede am Stichtag
-im Kanton Basel-Stadt angemeldete Person erhält eine Bonus-Einheit.3)
+im Kanton Basel-Stadt angemeldete Person erhält eine Bonus-Einheit.6)
 3
 Die Auszahlung des Strompreis-Bonus erfolgt im Laufe des 2. Quartals des Folgejahres auf das von den Bonus-Berechtigten bezeichnete
 Post- oder Bankkonto. Die Auszahlungen zugunsten von Familienmitgliedern an derselben Meldeadresse werden zu einer Zahlung zusammengefasst. Auf besonderen Wunsch kann der Strompreis-Bonus auch
@@ -213,21 +225,21 @@ Kalenderjahr.
 Zudem gelten als betriebliche Einheit natürliche Personen mit einem
 von der Steuerverwaltung gemäss Art. 9 Abs. 3 des Bundesgesetzes
 über die Alters- und Hinterlassenenversicherung ermittelten Einkommen aus selbständiger Erwerbstätigkeit von Fr. 10 000.– oder mehr pro
-Jahr (inkl. Einkommen aus selbständigem Nebenerwerb).4)
+Jahr (inkl. Einkommen aus selbständigem Nebenerwerb).7)
 5
 Die für die jährliche Auszahlung des Strompreis-Bonus an Betriebe
 massgebliche Gesamtsumme ergibt sich aus den auf Gewerbetarifen im
 Vorjahr verrechneten Lenkungsabgaben, zuzüglich dem entsprechenden Nettozinsertrag und dem Vorjahres-Saldo. Diese Gesamtsumme
 wird nach Massgabe der anrechenbaren Lohnsummen auf die bonusberechtigten Betriebe verteilt.
 
-3)
-4)
+6)
+7)
 
 § 10 Abs. 2 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
 § 11 Abs. 4 in der Fassung des RRB vom 28. 8. 2001 (wirksam seit 6. 9. 2001).
 
 5
-1. 1. 2007 75
+1. 1. 2011 86
 
 772.140
 
@@ -294,20 +306,20 @@ durch das Amt für Umwelt und Energie bestimmt.
 2
 Von der Lenkungsabgabe befreit sind ebenfalls die Schweizerischen
 Bundesbahnen.
-Diese Verordnung ist zu publizieren; sie wird am 1. April 1999 wirksam.5)
+Diese Verordnung ist zu publizieren; sie wird am 1. April 1999 wirksam.8)
 
-5)
+8)
 
 Publiziert am 22. 5. 1999.
 
 7
-1. 1. 2007 75
+1. 1. 2011 86
 
 772.140
 
 Energie- und Wasserversorgung
 
-Anhang 1:6) Abgabenhöhe
+Anhang 1:9) Abgabenhöhe
 Die kantonale Lenkungsabgabe beträgt:
 Für die Netzebene 7 ohne Leistungsmessung
 Einfachtarif bis und mit 7'500 kWh . . . . . . . . . . . . . . . . . 4,9 Rp./kWh
@@ -336,7 +348,7 @@ Wie wird der Einsatz energetisch effizienter Produktionsmethoden beurteilt?
 Der Einsatz energetisch effizienter Produktionsmethoden ist mittels
 einer Energieanalyse zu belegen. Diese ist zu Lasten des Gesuchstellers durch ein anerkanntes Fachinstitut zu erstellen.
 
-6)
+9)
 
 8
 
@@ -359,7 +371,7 @@ MWSt-Abrechnung, zuzüglich der direkten Energiekosten.
 Direkte Energiekosten
 Die direkten Energiekosten berechnen sich aus der Summe der
 Energiebezugskosten aller Energieträger, zuzüglich Lenkungsabgabe
-und Förderabgabe.7)
+und Förderabgabe.10)
 Nettomehrbelastung
 Die Nettomehrbelastung entspricht den bezahlten Lenkungsabgaben, abzüglich des erhaltenen Strompreis-Bonus.
 Standortnachteil
@@ -374,10 +386,10 @@ Anhang 3: Berechnungsgang zur Festlegung der Rückerstattung
 Höhe der Rückerstattung
 Die Höhe der Rückerstattung berechnet sich aus der Höhe des anrechenbaren Standortnachteils abzüglich 0,5% der energiekostenbereinigten Bruttowertschöpfung.
 Der Standortnachteil ist bis zur Höhe der Nettomehrbelastung anrechenbar.
-7)
+10)
 
 Anhang 2, Abschn. mit Untertitel «Direkte Energiekosten» geändert durch
 RRB vom 21. 10. 2003 (wirksam seit 22. 2. 2004, publiziert am 25. 2. 2004).
 
 9
-1. 1. 2007 75
+1. 1. 2011 86
