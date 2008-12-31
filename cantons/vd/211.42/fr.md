@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.42"
 title: "LOI d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f283c063-9a38-4f1c-869f-8a22eb772a8c/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/aab4e76f-6e9c-4559-a197-16c79cc1c747/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24195"
 format: "portal-html"
 ---
@@ -86,7 +86,7 @@ décrète
 
 ###### Art. 9 Autorités de recours[^8]
 
-<sup>1</sup> Les décisions de la commission peuvent faire l'objet d'un recours à la Cour de droit administratif et public ; le recours contre les décisions prises par le conservateur du registre foncier est régi par la loi cantonale du 23 mai 1972 sur le registre foncier .
+<sup>1</sup> Le recours contre les décisions prises par le conservateur du registre foncier est régi par la loi cantonale du 23 mai 1972 sur le registre foncier , le cadastre et le système d'information sur le territoire.
 
 ###### Art. 10 Registre foncier
 
@@ -110,17 +110,17 @@ décrète
 
 <sup>5</sup> Les titulaires du droits d'emption, du droit de préemption et du droit à l'attribution qui sont domiciliés à l'étranger et ne se sont pas annoncés auprès du conservateur du registre foncier ne reçoivent aucune notification.
 
-###### Art. 13 Recours[^11]
+###### Art. 13 Notification de la décision sur recours[^11]
 
-<sup>1</sup> Le recours contre une décision de la commission doit être interjeté par acte écrit dans les trente jours suivant la notification de la décision.
+<sup>1</sup> …
 
-<sup>2</sup> L'acte de recours contient un exposé des faits et les motifs de recours; il indique les conclusions du recourant et les mesures complémentaires d'instruction requises.
+<sup>2</sup> …
 
 <sup>3</sup> L'autorité de recours notifie sa décision aux parties contractantes, au fermier et aux titulaires du droit d'emption, du droit de préemption et du droit à l'attribution, pour les cas visés à l'article 83 LDFR . Elle la communique d'office au conservateur du registre foncier, à l'autorité inférieure, à l'autorité de surveillance et au Département fédéral de justice et police. L'article 12, alinéa 5, de la présente loi est applicable.
 
-<sup>4</sup> La procédure de recours est régie pour le surplus par la loi cantonale du 18 décembre 1989 sur la juridiction et la procédure administratives.
+<sup>4</sup> La loi sur la procédure administrative[^12] est applicable.
 
-###### Art. 14 Devant l'autorité judiciaire[^12]
+###### Art. 14 Devant l'autorité judiciaire[^13]
 
 <sup>1</sup> Le président du tribunal d'arrondissement instruit en la forme de la procédure accélérée prévue aux articles 336 ss. CPC. Il a la faculté, par une décision prise à l'audience préliminaire, de s'adjoindre des experts faisant office d'arbitres.
 
@@ -161,8 +161,8 @@ décrète
 [^9]: Règlement du 10.12.1993 concernant l'exécution de la loi du 13.09.1993 d'application de la loi fédérale du 04.10.1991 sur le droit foncier rural ( BLV 211.42.1)
 [^10]: Modifié par loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise ensuite de la réforme de l'organisation judiciaire (R 1999, p.159)
 [^11]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009; Abrogation Al. 1-2; entrée en vigueur au 01.01.2009)
-[^12]: Historique: Modif. 1 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 4 du 16.12.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011)
-[^13]: Voir l'organigramme de l'Etat de Vaud
-[^14]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^13]: Historique: Modif. 1 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 4 du 16.12.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011)
+[^14]: Voir l'organigramme de l'Etat de Vaud
 [^15]: Code civil suisse du 10 décembre 1907, RS 210
 [^16]: Loi du 09.10.2012 sur le registre foncier ( BLV 211.61)
