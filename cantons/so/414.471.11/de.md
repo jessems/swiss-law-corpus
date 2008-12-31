@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.471.11"
 title: "Verordnung über die Erteilung der Maturität an den Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/77364/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/77366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die Erteilung der
 Maturität an den Maturitätsschulen des
 Kantons Solothurn
 (Maturitätsverordnung)
-RRB Nr. 2004/1015 vom 10. Mai 2004 (Stand 1. August 2008)
+RRB Nr. 2004/1015 vom 10. Mai 2004 (Stand 1. Januar 2009)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn
@@ -47,10 +47,7 @@ turaarbeit verfasst haben. )
 3
 Wer zweimal eine Maturitätsprüfung nicht bestanden hat, wird zu keiner
 weiteren Maturitätsprüfung zugelassen.
-§ 4.
-Verhinderung
-Kandidaten und Kandidatinnen, die wegen Krankheit oder Unfall eine
-Prüfung nicht ablegen können, haben ein Arztzeugnis vorzulegen und
+
 ________________
 1
 
@@ -68,6 +65,10 @@ BGS 414.411.
 1
 
 414.471.11
+§ 4.
+Verhinderung
+Kandidaten und Kandidatinnen, die wegen Krankheit oder Unfall eine
+Prüfung nicht ablegen können, haben ein Arztzeugnis vorzulegen und
 werden zu einer Nachprüfung aufgeboten. Nachträgliche Meldungen
 werden nicht berücksichtigt. Die Kandidaten und Kandidatinnen sind vor
 Beginn der Prüfung über diese Bestimmung schriftlich in Kenntnis zu setzen.
@@ -114,8 +115,6 @@ Schwerpunktfächer sind:
 Ergänzungsfächer, die für das Bestehen der Maturität mitzählen, sind:
 - Physik
 - Chemie
-- Biologie
-- Anwendungen der Mathematik
 ________________
 1
 
@@ -130,6 +129,8 @@ ________________
 § 6 Absatz 1 Fassung vom 6. Mai 2008.
 
 414.471.11
+- Biologie
+- Anwendungen der Mathematik
 - Geschichte
 - Geografie
 - Philosophie
@@ -380,7 +381,8 @@ SR 413.11.
 § 23. Rechtsmittel
 Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn
 Tagen beim Departement für Bildung und Kultur Beschwerde geführt
-werden. Der Entscheid des Departements für Bildung und Kultur ist endgültig.
+1
+werden. ... )
 
 II. Wiederholung der Maturitätsprüfung
 § 24. Zulassung
@@ -392,7 +394,7 @@ Repetition des letzten Schuljahres, Berechnung der
 Erfahrungsnoten und der Maturitätsnoten
 1
 Der Kandidat oder die Kandidatin kann die Maturitätsprüfung nur nach
-Repetition des ganzen letzten Jahres wiederholen. Eine weitere Maturaar1
+Repetition des ganzen letzten Jahres wiederholen. Eine weitere Maturaar2
 beit kann verfasst werden, sofern die erste ungenügend war. )
 2
 Wird gegen die Nichterteilung des Maturitätszeugnisses Beschwerde
@@ -403,19 +405,19 @@ Italienisch oder Latein und Mathematik sowie die Erfahrungsnoten im
 Schwerpunktfach und im für die Maturität zählenden Ergänzungsfach
 stützen sich ausschliesslich auf das Repetitionsjahr.
 4
-2
+3
 ... )
 5
 Ist die Maturitätsnote im geprüften Fach Geschichte oder Geografie
 ungenügend, kann der Kandidat oder die Kandidatin eine Nachprüfung in
-diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note die3
+diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note die4
 ser Nachprüfung und der Erfahrungsnote. )
 6
 Ist die Maturitätsnote im geprüften naturwissenschaftlichen Fach ungenügend, kann der Kandidat oder die Kandidatin eine Nachprüfung in
-diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note die4
+diesem Fach absolvieren. Die Maturitätsnote ergibt sich aus der Note die5
 ser Nachprüfung und der Erfahrungsnote. )
 7
-5
+6
 Die Schulleitung regelt die Prüfungsmodalitäten der Nachprüfungen. )
 
 ________________
@@ -428,9 +430,12 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
+§ 23 zweiter Satz aufgehoben am 13. Januar 2009.
 § 25 Absatz 1 Fassung vom 6. Mai 2008.
 § 25 Absatz 4 aufgehoben am 6. Mai 2008.
 § 25 Absatz 5 Fassung vom 6. Mai 2008.
@@ -484,6 +489,7 @@ ________________
 
 Inkrafttreten der Änderungen vom:
 - 25. April 2006 am 1. August 2006;
-- 6. Mai 2008 am 1. August 2008.
+- 6. Mai 2008 am 1. August 2008;
+- 13. Januar 2009 am 1. Januar 2009.
 GS 94, 430 (BGS 414.471.11).
 § 28 angefügt am 25. April 2006.
