@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "650.510"
 title: "Verordnung zum Gesetz über die Besteuerung der Motorfahrzeuge vom 17. November 1966"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17820/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/17821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4144"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ SG 650.500.
 3)
 
 1
-1. 10. 2006 74
+1. 1. 2009 81
 
 650.510
 
@@ -70,7 +70,9 @@ Spezielle Steuern und Abgaben
 § 3.5) Teilsteuerbeträge unter Fr. 5.– werden lediglich belastet oder
 gutgeschrieben, jedoch nicht separat per Post in Rechnung gestellt oder
 ausbezahlt.
-§ 4.6) Die Verordnung vom 19. November 1937 betreffend Erhebung
+§ 3a.6) Für die Gewährung der Steuerbefreiung gemäss § 4 Abs. 2 des
+Gesetzes und die Erhebung der Strafsteuer gemäss § 7 Abs. 2 des Gesetzes ist das Justiz- und Sicherheitsdepartement zuständig.
+§ 4.7) Die Verordnung vom 19. November 1937 betreffend Erhebung
 der Motorfahrzeugsteuer wird aufgehoben.
 Diese Verordnung ist zu publizieren; sie tritt rückwirkend auf den
 1. Januar 1967 in Wirksamkeit.
@@ -79,7 +81,10 @@ Diese Verordnung ist zu publizieren; sie tritt rückwirkend auf den
 
 § 3 eingefügt durch RRB vom 18. 12. 1984 (wirksam seit 1. 1. 1985); dadurch
 wurde der bisherige § 3 zu § 4.
-6)
+§ 3a eingefügt durch § 3 Ziff. 68 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+7)
 § 4: Siehe Fussnote 5.
+6)
 
 2
