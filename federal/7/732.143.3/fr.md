@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/379"
 title: "Ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires (OCSPN)"
 short: "OCSPN"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-379-20060701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-379-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des installations nucléaires
 732.143.3
 
 (OCSPN)
-du 9 juin 2006 (Etat le 27 juin 2006)
+du 9 juin 2006 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 24, al. 4, de la loi du 21 mars 2003 sur l’énergie nucléaire1,
@@ -57,14 +57,6 @@ employée par le titulaire d’une autorisation de construire ou d’exploiter u
 3 Le titulaire de l’autorisation tient une liste des fonctions qui exigent un contrôle de
 
 sécurité relatif aux personnes.
-Art. 2
-
-Droit applicable
-
-1 Le déroulement et la clôture de la procédure de contrôle à l’égard des personnes
-
-désignées à l’art. 1, al. 1, let. a à c et e, ainsi que le traitement, l’utilisation et la
-conservation des données recueillies dans le cadre de ces contrôles, sont régis par les
 
 RO 2006 2481
 1
@@ -73,9 +65,16 @@ RS 732.1
 1
 
 732.143.3
+Art. 2
 
 Energie
 
+Droit applicable
+
+1 Le déroulement et la clôture de la procédure de contrôle à l’égard des personnes
+
+désignées à l’art. 1, al. 1, let. a à c et e, ainsi que le traitement, l’utilisation et la
+conservation des données recueillies dans le cadre de ces contrôles, sont régis par les
 art. 8 à 22 et 25 à 27 de l’ordonnance du 19 décembre 2001 sur les contrôles de
 sécurité relatifs aux personnes (OCSP)2.
 2 Le titulaire de l’autorisation est l’autorité requérante au sens de l’art. 13 OCSP.
@@ -92,42 +91,46 @@ sécurité de base prévu à l’art. 10 OCSP3.
 2 Les personnes désignées à l’art. 1, al. 1, let. b, sont soumises au contrôle de sécu-
 
 rité élargi prévu à l’art. 11 OCSP.
-Art. 4
+Art. 44
 
 Décision en matière de sécurité relative aux personnes
 
-1 La décision en matière de sécurité relative aux personnes revient à l’Office fédéral
+1 La décision en matière de sécurité relative aux personnes revient à l’Inspection
 
-de l’énergie (office); l’office n’est pas lié par la décision rendue par le service spécialisé conformément à l’art. 21, al. 1, OCSP4. L’office détermine si la fonction peut
-être attribuée et, le cas échéant, avec quelles réserves.
-2 L’office peut renoncer à émettre sa propre décision s’il approuve la décision ren-
+fédérale de la sécurité nucléaire (IFSN); l’IFSN n’est pas liée par la décision rendue
+par le service spécialisé conformément à l’art. 21, al. 1, OCSP5. L’IFSN détermine si
+la fonction peut être attribuée et, le cas échéant, avec quelles réserves.
+2 L’IFSN peut renoncer à émettre sa propre décision s’il approuve la décision rendue
 
-due par le service spécialisé conformément à l’art. 21, al. 1, let. a à c, OCSP; il le
-fait savoir de manière informelle à la personne contrôlée et au titulaire de
-l’autorisation. Dans ce cas, si la décision relative au risque est négative, la fonction
-ne peut pas être attribuée à la personne contrôlée, et si la décision relative au risque
-est assortie de réserves, la fonction ne peut être attribuée qu’avec les réserves indiquées.
-3 Si la décision prise par l’office diffère de celle du service spécialisé, l’office en
+par le service spécialisé conformément à l’art. 21, al. 1, let. a à c, OCSP; elle le fait
+savoir de manière informelle à la personne contrôlée et au titulaire de l’autorisation.
+Dans ce cas, si la décision relative au risque est négative, la fonction ne peut pas être
+attribuée à la personne contrôlée, et si la décision relative au risque est assortie de
+réserves, la fonction ne peut être attribuée qu’avec les réserves indiquées.
+3 Si la décision prise par l’IFSN diffère de celle du service spécialisé, l’IFSN en
 
-informe le service spécialisé par écrit dans les trente jours suivant la réception de la
+informe le service spécialisé par écrit dans les 30 jours suivant la réception de la
 décision de ce dernier. Dans le cas contraire, le service spécialisé inscrit dans le
 système électronique pour les contrôles de sécurité relatifs aux personnes (SIBAD)
-prévu à l’art. 18 OCSP une mention confirmant que la décision de l’office est
+prévu à l’art. 18 OCSP une mention confirmant que la décision de l’IFSN est
 conforme à la sienne.
-4 L’office et le titulaire de l’autorisation peuvent, après avoir obtenu l’accord écrit de
+4 IFSN et le titulaire de l’autorisation peuvent, après avoir obtenu l’accord écrit de la
 
-la personne contrôlée, prendre connaissance des pièces du contrôle. L’office peut
-avoir avec la personne contrôlée un entretien destiné à clarifier les questions en
-suspens et y associer le service spécialisé.
+personne contrôlée, prendre connaissance des pièces du contrôle. L’IFSN peut avoir
+avec la personne contrôlée un entretien destiné à clarifier les questions en suspens et
+y associer le service spécialisé.
 
 2
 3
 4
+5
 
 2
 
 RS 120.4
 RS 120.4
+Nouvelle teneur selon le ch. 16 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
 RS 120.4
 
 Contrôles de sécurité relatifs aux personnes dans le domaine
@@ -139,10 +142,10 @@ Art. 5
 
 Contrôles de sécurité relatifs aux personnes dans des cas particuliers
 
-1 La décision en matière de sécurité relative aux personnes visées à l’art. 1, al. 1, let.
+1 La décision en matière de sécurité relative aux personnes visées à l’art. 1, al. 1,
 
-d, revient à l’office, sans qu’un contrôle de sécurité relatif aux personnes au sens de
-l’OCSP5 soit effectué.
+let. d, revient à l’IFSN, sans qu’un contrôle de sécurité relatif aux personnes au sens
+de l’OCSP6 soit effectué.7
 2 L’office peut se référer à des renseignements concernant la sécurité relative aux
 personnes fournis notamment par les instances suivantes:
 
@@ -160,9 +163,9 @@ une autorité du pays étranger dont la personne concernée est originaire.
 
 3 Si les résultats des renseignements recueillis selon l’al. 2 ne sont pas suffisants,
 
-l’office peut, pour des personnes domiciliées en Suisse, procéder tout de même à un
+l’IFSN peut, pour des personnes domiciliées en Suisse, procéder tout de même à un
 contrôle de sécurité au sens des art. 2 à 4. Nul ne peut exiger d’être soumis à un tel
-contrôle.
+contrôle.8
 Art. 6
 
 Disposition transitoire
@@ -176,9 +179,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2006
 
-5
+6
+7
+8
 
 RS 120.4
+Nouvelle teneur selon le ch. 16 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+Nouvelle teneur selon le ch. 16 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
 
 3
 
