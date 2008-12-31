@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/108219/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -16,22 +16,16 @@ Ordonnance
 sur les constructions (OC)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 144 de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0], l'article 54 du décret du 22
-mars 1994 concernant la procédure d'octroi du permis de construire (DPC) [RSB 725.1], l'article 24d de la
-loi du 2 février 1964 sur la construction et l'entretien des routes (LCER) [RSB 732.11], l'article 5 de la loi du
-6 octobre 1940 sur l'introduction du Code pénal suisse (LiCPS) [RSB 311.1], l'article 33 de la loi du 14 mai
-1981 sur l'énergie (LEn) [RSB 741.1] et l'article 30 de la loi du 8 septembre 1999 sur la protection du
-patrimoine (LPat) [RSB 426.41], [Teneur du 25. 10. 2000]
+mars 1994 concernant la procédure d'octroi du permis de construire (DPC) [RSB 725.1], l'article 5 de la loi
+du 6 octobre 1940 sur l'introduction du Code pénal suisse (LiCPS) [RSB 311.1], l'article 33 de la loi du 14
+mai 1981 sur l'énergie (LEn) [RSB 741.1] et l'article 30 de la loi du 8 septembre 1999 sur la protection du
+patrimoine (LPat) [RSB 426.41], [Teneur du 29. 10. 2008]
 arrête:
 I. Dispositions générales
-Article premier
+Art. 1 [Teneur du 29. 10. 2008]
 1. But
-1 La présente ordonnance renferme les dispositions nécessaires à l'application de la loi sur les
-
-constructions [RSB 721.0], à moins que des décrets ou des ordonnances particuliers n'aient été édictés à
-cet effet.
-2 Elle précise les dispositions de la loi sur la construction et l'entretien des routes [RSB 732.11] relatives
-
-aux mesures en faveur des handicapés.
+La présente ordonnance renferme les dispositions nécessaires à l’application de la loi sur les
+constructions, à moins que des décrets ou des ordonnances particuliers n’aient été édictés à cet effet.
 Art. 2
 2. Autonomie communale
 1 Les communes peuvent édicter des dispositions complémentaires à la présente ordonnance, dans la
@@ -52,8 +46,7 @@ LC) et être garanties en droit.
 lois citées ci-après et les textes d'application sont réservés:
 a
 
-la loi sur la construction et l'entretien des routes (notamment les art. 24 à 24 e et 71 LCER [RSB
-732.11]) pour l'accès;
+pour l’accès: la loi sur les routes, [Teneur du 29. 10. 2008]
 
 b
 
@@ -72,7 +65,6 @@ la législation sur la protection des eaux pour l'évacuation des eaux usées.
 Art. 4
 1.2 Garantie
 L'équipement technique est réputé garanti lorsque
-
 a
 
 toutes les installations requises sont en place ou qu'il est établi qu'elles seront achevées au plus
@@ -119,8 +111,8 @@ accessibles aux corps de sapeurs-pompiers [Teneur du 25. 5. 2005] et aux service
 la longueur du chemin ne doit pas excéder 100 m.
 3 Lors de la détermination de l'agencement d'une route et notamment de la largeur de la chaussée, il faut
 
-tenir compte de la sécurité routière ainsi que des sites et du paysage (art. 24 e LCER [RSB 732.11]). Il faut
-tenir compte, dans la limite des articles 7 à 10, des circonstances particulières, telles que les données
+tenir compte de la sécurité routière ainsi que des sites et du paysage [Teneur du 29. 10. 2008] . Il faut tenir
+compte, dans la limite des articles 7 à 10, des circonstances particulières, telles que les données
 topographiques défavorables, la présence de constructions constituant des obstacles, la nécessité de
 ralentir le trafic, la perspective que le trafic sera faible (accès pour un nombre de logements ne dépassant
 pas 20 ou dont l'affectation provoque un trafic de même intensité), ainsi que des besoins particuliers du
@@ -147,11 +139,11 @@ la route présente un long tronçon sans visibilité, des places d'évitement do
 autres routes.
 Art. 8
 2.3 Voies de présélection et voies fléchées
-
 Des voies de présélection, voies fléchées, etc. doivent être prévues uniquement si la difficulté particulière
 des conditions de circulation l'exige, notamment pour l'entrée et la sortie des bâtiments et installations qui
 provoquent un trafic inhabituellement important.
 Art. 9
+
 2.4 Déclivité
 1 La déclivité des routes de desserte ne doit pas excéder 12 pour cent dans l'axe de la route. Le 2e alinéa
 
@@ -211,13 +203,13 @@ Art. 13 [Teneur du 25. 10. 2000]
 1 Les inventaires des monuments historiques (recensement architectural) et des autres objets relevant de
 
 la protection particulière des paysages sont dressés par les services cantonaux spécialisés, en
-
 collaboration avec les communes. Avec l'accord des services spécialisés, les inventaires peuvent être
 dressés par les communes.
 2 Le recensement archéologique est effectué par le service spécialisé du canton.
 3 Les inventaires désignent les objets pour lesquels l'inventaire a valeur d'inventaire cantonal (art. 22, 3e
 
 al. DPC [RSB 725.1]). Il s'agit notamment:
+
 a
 
 des monuments historiques déclarés «dignes de protection» dans le recensement architectural;
@@ -249,7 +241,7 @@ après l'entrée en vigueur du nouvel inventaire.
 4 Les communes et les personnes qui ont demandé que l'inventaire soit complété sont autorisées à
 
 adresser un recours à la Direction compétente en la matière. Le recours ne pourra invoquer que le
-caractère incomplet de l'inventaire. Ladite Direction statue en dernier ressort.
+caractère incomplet de l'inventaire. [Teneur du 29. 10. 2008]
 Art. 13b [Introduit le 26. 10. 1994]
 2.3 Entrée en vigueur; droit à la consultation
 1 Les inventaires entrent en vigueur au plus tôt au moment où ils sont publiés selon l'article 13a, 3e alinéa.
@@ -281,13 +273,13 @@ Les inventaires doivent être mis à jour périodiquement. Les mises à jour son
 dispositions des articles 13 à 13c.
 Art. 13e [Introduit le 26. 10. 1994]
 3. Autres inventaires [Teneur du 25. 10. 2000]
-
 1 Les autres inventaires ou listes fédérales, cantonales et communales qui portent sur des objets relevant
 
 de la protection particulière des paysages, des objets archéologiques, des monuments historiques et des
 zones à protéger sont également publics. Toute personne peut les consulter auprès du service compétent
 du canton ainsi qu'auprès des communes, lorsqu'il s'agit d'inventaires cantonaux ou communaux. [Teneur
 du 25. 10. 2000]
+
 2 Les inventaires de la Confédération sont notamment
 
 a
@@ -357,12 +349,12 @@ zones au sens de l'article 18 de la loi sur l'aménagement du territoire [RS 700
 désignent dans le plan de zones ou dans les plans de quartier; l'Office des affaires communales et de
 l'organisation du territoire les désigne lorsqu'il s'agit d'eaux échappant à la souveraineté communale; les
 services cantonaux intéressés doivent être consultés.
-
 3 Le Conseil-exécutif tient la liste des rivières qui tombent sous le coup de l'article 11 de la loi sur les
 
 constructions [RSB 721.0].
 Art. 17
 7. Antennes extérieures et autres
+
 7.1 Généralités [Teneur du 25. 10. 2000]
 1 Les antennes extérieures réceptrices de radio et télévision ainsi que celles destinées à la radiodiffusion
 
@@ -437,6 +429,7 @@ possible, mais en tout cas lors de la procédure d'octroi du permis de construir
 
 réservée.
 Art. 20
+
 2. Demandes de promulgation d'un plan de quartier pour des bâtiments et installations de nature
 particulière
 1 Les propriétaires fonciers qui, en vertu de l'article 19, 3e alinéa de la loi sur les constructions [RSB
@@ -597,7 +590,6 @@ intervalles brefs, est située à une distance n'excédant pas 300 m (longueur d
 peuvent y accéder sans danger, ou lorsque un service régulier de desserte est assuré en permanence
 entre le centre d'achat et la halte la plus proche.
 Art. 27
-
 6.2.3 Trafic des véhicules à moteur privés
 1 Le trafic des véhicules à moteur provoqué par le centre d'achat ne doit pas surcharger le réseau des
 
@@ -680,6 +672,7 @@ programmes, des plans sectoriels ou des plans directeurs de quelle manière les 
 l'aménagement ainsi que les exigences de la législation sur la protection de l'environnement et d'autres
 actes législatifs applicables sont respectés lors de l'enneigement de domaines skiables d'un seul tenant.
 Art. 29b [Introduit le 20. 9. 2000]
+
 2. Paysage
 1 Les terrains modifiés pour la construction d'une installation doivent être rendus à l'agriculture
 
@@ -752,6 +745,7 @@ devaient se concentrer sur le tronçon qui traverse des zones d'habitation ou qu
 d'hôpitaux, de foyers ou d'écoles et que les atteintes en résultant ne puissent être évitées d'une autre
 manière, l'utilisation d'une route de contournement doit être ordonnée dans le permis de construire. Si
 aucune route de ce type n'existe, le permis de construire doit être refusé, tant que l'aménagement d'une
+
 route de contournement n'est pas garanti.
 Art. 32
 3. Prescriptions d'exploitation
@@ -774,11 +768,11 @@ est applicable.
 3 Avant le début des opérations de décharge ou d'extraction de matériaux, le requérant doit fournir des
 
 sûretés pour l'exécution de l'obligation de rétablir un état naturel. L'Office des affaires communales et de
-l'organisation du territoire [Teneur du 10. 11. 1993] et l'Office de la protection des eaux et de la gestion des
-déchets fixent d'un commun accord la nature et le montant des sûretés dans la dérogation au sens de
-l'article 24 de la loi sur l'aménagement du territoire [RS 700] lorsque celle-ci est requise, et sinon dans
+l'organisation du territoire [Teneur du 10. 11. 1993] et l'Office des eaux et des déchets [Teneur du 29. 10.
+2008] fixent d'un commun accord la nature et le montant des sûretés dans la dérogation au sens de l'article
+24 de la loi sur l'aménagement du territoire [RS 700] lorsque celle-ci est requise, et sinon dans
 l'autorisation en matière de protection des eaux.
-4 L'Office de la protection des eaux et de la gestion des déchets doit avoir la preuve, avant le début des
+4 L'Office des eaux et des déchets [Teneur du 29. 10. 2008] doit avoir la preuve, avant le début des
 
 travaux, que la sûreté a été fournie.
 Art. 34
@@ -815,6 +809,7 @@ frais, interventions et démarches.
 réservées.
 VI. Entreprises de démolition d'automobiles
 Art. 36
+
 1. Définitions
 1 Par places collectrices des entreprises de démolition d'automobiles, on entend le terrain ainsi que les
 
@@ -873,19 +868,19 @@ Art. 40
 1 Les places collectrices doivent être entourées d'une clôture qui ne soit pas choquante, qui empêche
 
 l'accès aux personnes non autorisées et qui dissimule, depuis l'extérieur, les vieux matériaux entreposés.
-La loi sur la construction et l'entretien des routes [RSB 732.11] est réservée pour les clôtures se trouvant le
-long des routes publiques.
+La loi sur les routes [RSB 732.11] est réservée pour les clôtures se trouvant le long des routes publiques.
+[Teneur du 29. 10. 2008]
 2 Les emplacements où sont effectués des travaux pouvant polluer les eaux (vidange d'essence et d'huile,
 
 démontage de pièces de véhicules, compressage de carrosserie, etc.) doivent être situés sur un sol
 imperméable, équipé de séparateurs d'huile et d'essence, et placés sous toit.
-
 3 Si les impératifs de la protection des eaux le commandent, les parties du terrain destinées à
 
 l'entreposage temporaire des vieux matériaux doivent être recouvertes d'un revêtement imperméable et
 pourvues de séparateurs d'huile et d'essence.
 Art. 41
 3.4 Prescriptions d'exploitation
+
 1 Immédiatement après leur livraison, les vieux matériaux doivent être vidés de tout liquide pouvant
 
 polluer les eaux.
@@ -952,6 +947,7 @@ appartements, mais au minimum 20 m2, ou bien l'ajouter à la surface au sens du 
 
 de loisirs et des places de jeux pour enfants sera adéquat – réduire équitablement la surface minimale
 requise si les conditions liées au bien-fonds sont difficiles ou si la surface calculée conformément aux
+
 premier et deuxième alinéas devait être disproportionnée au vu de circonstances particulières.
 4 La surface des terrasses, balcons et autres, larges de 2 m au moins, peut être imputée à concurrence
 
@@ -1005,7 +1001,6 @@ différemment.
 Art. 50 [Teneur du 22. 12. 1999]
 2. Véhicules à moteur
 2.1 Fourchette [Teneur du 22. 12. 1999]
-
 1 Le nombre de places de stationnement est limité par une fourchette à l'intérieur de laquelle il est
 
 déterminé par la partie requérante.
@@ -1015,6 +1010,7 @@ personnel, des visiteurs et des handicapés.
 3 Les places destinées aux véhicules suivants ne sont pas comprises dans la fourchette et doivent donc
 
 être autorisées en plus:
+
 a
 
 véhicules nécessaires à l'exploitation tels que taxis, voitures de livraison et véhicules du service
@@ -1244,6 +1240,7 @@ court et sûr. La moitié d'entre elles au moins seront couvertes.
 
 notamment, la part du trafic cycliste est nettement supérieure ou inférieure à la moyenne, par exemple en
 raison de l'affectation prévue ou de la topographie.
+
 Art. 55
 4. Obstacles à l'exécution de l'obligation d'aménager des places de stationnement [Teneur du 22. 12. 1999]
 1 L'autorité chargée de l'octroi du permis de construire libère dans la mesure requise, le maître de
@@ -1314,6 +1311,7 @@ les places de stationnement pour voitures.
 
 terre.
 Art. 59
+
 3. Escaliers, ascenseurs
 1 Les locaux doivent pouvoir être évacués rapidement et sans danger.
 2 Dans les maisons locatives au sens de l'article 43, alinéa 3 et dans les immeubles commerciaux, les
@@ -1374,6 +1372,7 @@ bureaux, les cabinets, les études, les locaux de vente, les ateliers, les salle
 Art. 64
 3. Prescriptions applicables aux locaux d'habitation et aux locaux de travail
 3.1 Luminosité, ensoleillement et aération
+
 1 Les locaux d'habitation et de travail doivent recevoir suffisamment d'air et de lumière directement de
 
 l'extérieur. La surface des fenêtres doit représenter au minimum un dixième de celle du plancher et une
@@ -1434,7 +1433,6 @@ avec cuisine commune sont réservés.
 2 Les articles 64, 1er alinéa, 65, 66 et 67, 1er et 2e alinéas s'appliquent également aux cuisines. Le 3e
 
 alinéa ci-après est réservé.
-
 3 Les cuisines ne doivent pas être aménagées dans une pièce borgne. Les coins-cuisines doivent recevoir
 
 suffisamment de lumière naturelle du reste de la pièce et être équipés d'une bonne aération artificielle; leur
@@ -1443,6 +1441,7 @@ fenêtres.
 Art. 69
 5. Installations sanitaires
 1 Tout bâtiment abritant des locaux d'habitation et de travail doit avoir l'eau potable.
+
 2 Tout appartement et tout lieu de travail doit être équipé d’un local de toilettes au moins satisfaisant aux
 
 conditions d’hygiène; il en est de même pour les pièces indépendantes situées dans les maisons locatives,
@@ -1498,7 +1497,6 @@ aux logements d'ouvriers sur les chantiers.
 être assurés contre l'incendie.
 Art. 72
 2.2 Locaux de séjour
-
 1 Lorsque les travaux de construction (bâtiments et génie civil) durent plus de 15 journées de travail, des
 
 baraquements ou des locaux de séjour doivent être mis à la disposition des ouvriers près du chantier.
@@ -1593,7 +1591,6 @@ clôturés.
 par une palissade de 2 m de haut, à la demande de l'autorité de police des constructions. Si nécessaire,
 un toit de 1,2 m de large au moins, incliné vers le chantier, doit être installé à 4,2 m au moins au dessus
 de cette palissade pour retenir les objets qui pourraient tomber sur la voie publique.
-
 3 L'accès des chantiers est interdit aux personnes non autorisées. Cette interdiction doit être signalée par
 
 l'apposition de panneaux en nombre voulu.
@@ -1602,6 +1599,7 @@ Art. 76
 1 Si l'échafaudage, l'équipement du chantier, les dépôts de matériaux, les machines pivotantes et autres
 
 empiètent sur la voie publique et l'espace sus-jacent, l'autorisation du propriétaire de la route est requise.
+
 2 L'autorisation doit être accordée uniquement si la sécurité de tous les usagers du trafic reste assurée et
 
 que le trafic ne soit pas trop fortement entravé.
@@ -1673,7 +1671,6 @@ continuer d'y travailler.
 maniement de grues et autres) ne doivent absorber aucune boisson alcoolique avant et pendant ces
 travaux.
 Art. 79
-
 5.2 Utilisation de machines de chantier
 1 Lorsque des grues, des engins de levage et d'autres machines de chantier sont utilisés, il faut veiller
 
@@ -1744,7 +1741,6 @@ ont été prises.
 3 Une autorisation spéciale doit être demandée à l'autorité de police des constructions pour les travaux au
 
 mouton ou à l'explosif.
-
 Art. 84
 5.7 Poussière et courants d'air
 1 Le dégagement de poussière pendant les travaux de construction doit être évité du mieux possible par
@@ -1755,6 +1751,7 @@ suffisamment aspergés d'eau.
 
 les courants d'air durant la saison froide.
 XII. Mesures à prendre pour les handicapés
+
 Art. 85
 1. Généralités
 1 Les bâtiments et installations doivent être du mieux possible aménagés de manière à être facilement
@@ -1778,7 +1775,7 @@ c
 
 la prise en considération des besoins des handicapés pour la conception des bâtiments et
 installations ouverts au public (art. 23 LC [RSB 721.0]) ainsi que des installations routières (art.
-24 d LCER [RSB 732.11]).
+24 d LCER) [Abrogée par L du 4. 6. 2008 sur les routes (LR); RSB 732.11] .
 
 3 Ces prescriptions sont, si nécessaire, précisées par les dispositions suivantes. En outre, les
 
@@ -1897,7 +1894,6 @@ habitation/artisanat.
 
 Art. 91
 2.2 Secteur jouxtant les zones d'habitation
-
 1 Seules peuvent être implantées ou agrandies dans le secteur jouxtant les zones d'habitation les
 
 entreprises qui ne sont pas susceptibles de produire sur la zone d'habitation des effets plus amples que
@@ -1908,6 +1904,7 @@ constructions [RSB 721.0]) et édicter des prescriptions plus sévères le régi
 XIV. Notions de la législation sur les constructions et sur l'aménagement du territoire
 Art. 92
 1. Degré de l'affectation
+
 1.1 Généralités
 1 Le degré de l'affectation autorisée en matière de construction est déterminé, à défaut de prescriptions
 
@@ -2081,6 +2078,7 @@ que le terrain initial.
 
 le mesurage de la hauteur des bâtiments.
 Art. 98
+
 3. Distances entre les bâtiments; mesurage
 1 Pour déterminer les distances entre les bâtiments, on mesure l'écart entre les surfaces extérieures des
 
@@ -2134,7 +2132,6 @@ territoire [Teneur du 10. 11. 1993] tranche. [Ancien alinéa 2]
 
 Art. 101a
 2. Approbation d'octroi du permis de construire dans une zone réservée cantonale
-
 Dans les zones réservées cantonales, l'octroi du permis de construire nécessite l'approbation de l'office
 cantonal qui a créé une telle zone (art. 62, 2e al. LC).
 Art. 102 [Teneur du 29. 10. 1997]
@@ -2146,6 +2143,7 @@ du permis de construire aux communes de moins de 10 000 habitants (art. 33, 3e a
 2 L'Office des affaires communales et de l'organisation du territoire donne son accord à l'octroi anticipé du
 
 permis de construire (art. 37, lit. c LC [RSB 721.0]).
+
 3 Il est le service compétent de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 25. 5. 2005]
@@ -2180,11 +2178,11 @@ approuve les statuts du syndicat et le plan du périmètre du remaniement (art. 
 
 c
 
-statue sur les recours administratifs formés contre les décisions de l'assemblée constitutive ou
-les décisions prises par d'autres assemblées du syndicat de remaniement (art. 122, 3e al. LC
-[RSB 721.0] ) ainsi que contre les modifications apportées à des biens-fonds de l'arrondissement
-de remaniement (art. 16, 2e al. DRTB [RSB 728.1]) et peut décider de modifier l'arrondissement
-de remaniement (art. 16, 4e al. DRTB [RSB 728.1]);
+statue sur les recours [Teneur du 29. 10. 2008] formés contre les décisions de l'assemblée
+constitutive ou les décisions prises par d'autres assemblées du syndicat de remaniement (art.
+122, 3e al. LC [RSB 721.0]) ainsi que contre les modifications apportées à des biens-fonds de
+l'arrondissement de remaniement (art. 16, 2e al. DRTB [RSB 728.1]) et peut décider de modifier
+l'arrondissement de remaniement (art. 16, 4e al. DRTB [RSB 728.1]);
 
 d
 
@@ -2219,9 +2217,9 @@ personne ou à l'entreprise du requérant; [Teneur du 26. 10. 1994]
 
 c
 
-la construction en vertu d'une autre dérogation (art. 26 LC, art. 66 LCER [RSB 732.11]), si les
-circonstances touchant à la personne ou à l'entreprise du requérant constituent le motif important
-déterminant.
+la construction en vertu d'une autre dérogation (art. 26 LC, art. 66 LCER) [Abrogée par L du 4. 6.
+2008 sur les routes (LR); RSB 732.11], si les circonstances touchant à la personne ou à l'entreprise
+du requérant constituent le motif important déterminant.
 
 2 Les ayants cause du requérant ne peuvent utiliser le permis ou la dérogation que s'ils remplissent
 
@@ -2233,6 +2231,7 @@ construction ne peut débuter que si l'autorité compétente (4e al.) a donné s
 4 L'autorité d'octroi du permis de construire autorise le début des travaux si les conditions légales sont
 
 remplies pour les ayants cause également; au besoin, elle entend préalablement les éventuels intéressés.
+
 [Teneur du 26. 10. 1994]
 5 Les décisions rendues selon le 4e alinéa peuvent être attaquées au même titre que celles qui portent sur
 
@@ -2299,6 +2298,7 @@ communales et de l'organisation du territoire de leur communiquer les consignes 
 par le droit et les plans supérieurs qui sont importants pour l'aménagement projeté. A cette fin, elles lui
 adressent une description de l'aménagement qui précise en particulier l'objectif de ce dernier et le
 périmètre pris en compte.
+
 2 L'Office des affaires communales et de l'organisation du territoire consulte les autres services cantonaux
 
 spécialisés qui sont concernés afin qu'ils lui communiquent leurs consignes dans un délai d'un mois; il
@@ -2385,6 +2385,7 @@ l'approbation.
 
 directeur et le rapport technique en six exemplaires chacun à l'Office des affaires communales et de
 l'organisation du territoire [Teneur du 10. 11. 1993] pour approbation.
+
 Art. 113
 2.2 Plans directeurs régionaux
 1 Les projets de plan directeur de la région d’aménagement ou de la conférence régionale [Teneur du 24.
@@ -2426,7 +2427,6 @@ le plan directeur l’état de la coordination et publie régulièrement la mise
 à l’article 104 de la loi sur les constructions [RSB 721.0]. La Direction de la justice, des affaires
 communales et des affaires ecclésiastiques requiert au besoin l’approbation du Conseil fédéral. [Teneur du
 25. 5. 2005]
-
 3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques introduit la procédure
 
 de réexamen intégral et de remaniement du plan directeur (art. 9, 3e al., LAT). L'article 104 de la loi sur les
@@ -2449,6 +2449,7 @@ l'ombragement et l'utilisation.
 3 L'Office des affaires communales et de l'organisation du territoire [Teneur du 10. 11. 1993] peut renoncer
 
 à certains documents ou en exiger d'autres (p. ex. maquettes ou montages-photo) et prescrire la pose de
+
 profils. Si la nécessité de procéder à l'examen préalable en temps utile l'exige, il peut également réclamer
 des exemplaires supplémentaires des documents à lui adresser.
 4 Il examine
@@ -2513,7 +2514,7 @@ un rapport du conseil communal sur les oppositions non vidées avec un préavis 
 10. 11. 1993], le préfet vérifie si les dossiers rentrés sont complets et formellement exacts. Il réclame les
 
 documents manquants et renvoie les documents inexacts à la commune pour correction. Il informe l'Office
-des affaires communales et de l'organisation du territoire des plaintes en matière communale formées
+des affaires communales et de l'organisation du territoire des recours formés [Teneur du 29. 10. 2008]
 contre les prescriptions à approuver.
 Art. 121
 4.2 Plans de quartier cantonaux
@@ -2529,6 +2530,7 @@ oppositions.
 plan de quartier. Dans sa décision, elle traite les oppositions non vidées. [Teneur du 25. 5. 2005]
 4 ... [Abrogé le 25. 5. 2005]
 5 ... [Abrogé le 25. 5. 2005]
+
 6 Si des plans sectoriels doivent être édictés, en vertu de la législation spéciale, en procédure
 
 d'élaboration du plan de quartier cantonal, les directions ou services déterminants d'après la législation
@@ -2575,7 +2577,6 @@ régionaux. Au surplus, les alinéas 1 à 4 sont applicables par analogie. [Tene
 
 d'opposition au sens de l'article 60 de la loi sur les constructions [RSB 721.0] doit être menée, avec
 mention de la volonté de procéder à la modification selon la procédure applicable pour la modification
-
 mineure de plans d'affectation. [Ancien alinéa 5]
 Art. 122a [Teneur du 10. 6. 1998]
 5. Renonciation à un plan de quartier après un concours de projets (art. 93,1er al., lit. b LC)
@@ -2598,6 +2599,7 @@ quartier.
 que si le résultat du concours est contraire aux conditions-cadres légales, à des dispositions de droit
 supérieur ou aux intérêts prépondérants de voisins, ou si le projet de construction n'est pas conforme au
 résultat du concours.
+
 6 La décision relative à la renonciation définitive est notifiée en même temps que celle qui concerne le
 
 permis de construire et peut être attaquée conjointement avec cette dernière par voie de recours.
@@ -2656,15 +2658,15 @@ pas de changement du plan ou des prescriptions et qui ont une incidence uniqueme
 demande de permis de construire et les plans du projet.
 
 Art. 122c [Introduit le 26. 10. 1994]
-7. Programme d'équipement (art. 108, 3e al. LC): procédure, voies de droit
+7. Programme d’équipement (art. 108, al. 3 LC): procédure [Teneur du 29. 10. 2008]
 1 Le programme communal d'équipement au sens de l'article 108, 3e alinéa de la loi sur les constructions
 
 [RSB 721.0] n'est soumis ni à l'examen préalable, ni à l'approbation par l'Office des affaires communales et
 de l'organisation du territoire. La commune en envoie toutefois une copie, pour information, au préfet et
 audit office.
-2 Le conseil communal publie la décision rendue en matière de programme d'équipement. Celle-ci peut
+2 Le conseil communal publie la décision rendue en matière de programme d'équipement. [Teneur du 29.
 
-être attaquée par voie de plainte en matière communale.
+10. 2008]
 3 Quiconque a le droit de consulter le programme d'équipement, lequel est déposé auprès du service
 
 communal compétent.
@@ -2727,7 +2729,6 @@ Appendice
 6.3.1985 O
 BL 1985/112; en vigueur dès le 1. 1. 1986
 Modifications
-
 11.2.1987 O
 BL 1987/83; en vigueur dès le 16. 4. 1987
 2.12.1992 O
@@ -2742,6 +2743,7 @@ les plans de mesures de protection de l'air; en vigueur dès le 1. 1. 1994
 26.10.1994 O
 ROB 94–127; en vigueur dès le 1. 1. 1995
 Dispositions transitoires
+
 1. Reconnaissance des inventaires existants
 Les inventaires des objets particulièrement dignes de protection dressés avant le 1er janvier 1995
 peuvent être reconnus par le service spécialisé à titre d'inventaires au sens de l'article 10, 2e
@@ -2776,7 +2778,6 @@ l'article 29a, alinéa 2.
 25.10.2000 O
 ROB 00–113 (art. 43); O sur la protection du patrimoine; en vigueur dès le 1. 1. 2001
 Dispositions transitoires
-
 1. Reconnaissance des recensements architecturaux existants.
 Les inventaires de monuments historiques dressés avant le 1er janvier 1995 peuvent être
 reconnus par voie de décision par le service cantonal spécialisé comme des inventaires au sens
@@ -2797,6 +2798,7 @@ désignés au sens de l'article 152 de la loi sur les constructions.
 ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 11.2.2004 O
+
 ROB 04–21 (art. 40); O sur les déchets (OD); en vigueur dès le 1. 6. 2004
 26.1.2005 O
 ROB 05–11 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
@@ -2810,3 +2812,11 @@ de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2008
 9.4.2008 O
 ROB 08–42 (II.); O sur l'hôtellerie et la restauration (OHR); en vigueur dès le 1. 7. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
+de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
