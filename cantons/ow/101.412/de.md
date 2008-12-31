@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "101.412"
 title: "Ausführungsbestimmungen über die Erhebung und Schreibweise der Lokalnamen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65588/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12700"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Die Nomenklaturkommission setzt die Schreibweise der Lokalnamen fest.
 2
 
 Die Benennung von Strassen, Plätzen und Objekten ist Sache der
-Gemeinde. Die Gemeinde holt vor der endgültigen Benennung die
-Stellungnahme der Nomenklaturkommission ein.
+Gemeinde. Die Gemeinde holt vor der Benennung die Stellungnahme der
+Nomenklaturkommission ein.5
 Art. 3
 
 Erhebung von Lokalnamen
@@ -73,15 +73,15 @@ und die Änderung bestehender Lokalnamen.
 2
 
 In den anerkannten Vermessungswerken sowie im Grundbuch sind die
-Lokalnamen zu überprüfen und nötigenfalls zu ändern.5
+Lokalnamen zu überprüfen und nötigenfalls zu ändern.6
 Art. 6
 
 Verzeichnis
 
-Das von der Nomenklaturkommission fortgeführte Obwaldner Namenverzeichnis6 wird dem Volkswirtschaftsdepartement, der Abteilung
+Das von der Nomenklaturkommission fortgeführte Obwaldner Namenverzeichnis7 wird dem Volkswirtschaftsdepartement, der Abteilung
 Grundbuch und Vermessung, dem Grundbuchgeometer sowie den
-Einwohnergemeinden zugestellt.7
-Art. 78
+Einwohnergemeinden zugestellt.8
+Art. 79
 
 AB über die Erhebung und Schreibweise der Lokalnamen
 
@@ -94,7 +94,7 @@ Kosten
 1
 
 Für Gutachten wird vom Gesuchstellenden eine Gebühr erhoben nach
-Massgabe der Allgemeinen Gebührengesetzgebung9. 10
+Massgabe der Allgemeinen Gebührengesetzgebung10. 11
 2
 
 Behörden und Amtsstellen sind von der Gebührenpflicht befreit.
@@ -104,7 +104,7 @@ Art. 9
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung
-durch das Eidgenössische Justiz- und Polizeidepartement, sofort in Kraft.11
+durch das Eidgenössische Justiz- und Polizeidepartement, sofort in Kraft.12
 
 1
 
@@ -118,17 +118,23 @@ durch das Eidgenössische Justiz- und Polizeidepartement, sofort in Kraft.11
 9
 10
 11
+12
 
 LB XVIII, 229; geändert durch die Vollziehungsverordnung über die amtliche
-Vermessung vom 27. April 1995, in Kraft seit 1. Januar 1995 (LB XXIII, 362), und die
+Vermessung vom 27. April 1995, in Kraft seit 1. Januar 1995 (LB XXIII, 362), die
 Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des
 Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (ABl 2007, 810 und
-1003)
+1003), und die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts
+des Regierungsrats zur Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008,
+1996)
 SR 510.625
 Geändert durch die Ausführungsbestimmungen über die Bereinigung des
 Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 1.)
 Aufgehoben durch Art. 44 Bst. c der VV über die amtliche Vermessung vom 27. April
 1995
+Geändert durch die AB zur Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (Ziff. I. 1.)
 Geändert durch die Ausführungsbestimmungen über die Bereinigung des
 Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 1.)
 Vom Regierungsrat genehmigt am 12. Januar 1952, als Sonderdruck veröffentlicht
