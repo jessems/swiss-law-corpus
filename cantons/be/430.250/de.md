@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/116943/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/116964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -180,6 +180,9 @@ Art. 10d [Eingefügt am 25. 9. 2005]
 Der Ersatz von Leistungen der Vorsorgeeinrichtungen, die Aufwendungen für Abfindungen und der
 Aufwand für flankierende Massnahmen unterliegen der Lastenverteilung, soweit die Aufwendungen des
 Kantons durch Lehrkräfte der Volksschule oder des Kindergartens verursacht werden.
+Art. 10e [Eingefügt am 2. 4. 2008]
+Austrittsvereinbarung
+Artikel 27a PG [BSG 153.01] findet auf die Anstellungsverhältnisse der Lehrkräfte keine Anwendung.
 Art. 11
 Rücktritt
 1 Der Rücktritt vom Lehramt erfolgt spätestens auf Ende des Schulsemesters, in welchem die Lehrkraft
@@ -189,12 +192,16 @@ das 65. Altersjahr vollendet.
 
 Gründe Lehrkräfte ausnahmsweise für jeweils ein Semester anstellen, auch wenn sie das 65. Altersjahr
 überschritten haben. Eine Verlängerung über das 70. Altersjahr hinaus ist ausgeschlossen.
+Art. 11a [Eingefügt am 2. 4. 2008]
+Befristete Arbeitsverhältnisse
+Artikel 16a PG [BSG 153.01] findet auf die Anstellungsverhältnisse der Lehrkräfte keine Anwendung.
 III. Gehaltssystem und Versicherung [Titel Fassung vom 25. 9. 2005]
 Art. 12 [Fassung vom 25. 9. 2005]
 Gehaltsbestandteile
 1 Das Gehalt setzt sich zusammen aus dem Grundgehalt und einem individuell festgelegten
 
 Gehaltsbestandteil.
+
 2 Das Grundgehalt bemisst sich nach der für die Funktion massgebenden Gehaltsklasse.
 3 Der individuelle Gehaltsbestandteil beträgt höchstens 57,75 Prozent des Grundgehaltes. [Fassung vom
 
@@ -203,7 +210,6 @@ Gehaltsbestandteil.
 Art. 12a [Fassung vom 25. 9. 2005]
 Gehaltsklassen
 1 Die Anzahl der Gehaltsklassen und die Grundgehälter werden im Anhang zu diesem Gesetz festgelegt.
-
 2 Die Beträge sind Jahresgehälter bei vollem Beschäftigungsgrad und schliessen das 13.Monatsgehalt
 
 ein. Sie werden im Ausmass des gewährten generellen Gehaltsaufstiegs jeweils angepasst.
@@ -257,6 +263,7 @@ Berufliche Vorsorge
 4 Der Anteil der Lastenverteilung der Gehälter der Lehrkräfte am auszufinanzierenden Deckungskapital
 
 beträgt 422 Millionen Franken. Der in die jährliche Lastenverteilung aufzunehmende Betrag entspricht dem
+
 Zins auf diesem Anteil. Der Zinssatz entspricht dem gewichteten durchschnittlichen Zinssatz, inklusive
 Kapitalbeschaffungskosten, der Bestände per 31. Dezember des Vorjahres für die am Geld- und
 Kapitalmarkt aufgenommenen kurz-, mittel- und langfristigen Fremdmittel des Kantons. [Eingefügt am 13. 6.
@@ -264,7 +271,6 @@ Kapitalmarkt aufgenommenen kurz-, mittel- und langfristigen Fremdmittel des Kant
 
 Art. 16
 ... [Aufgehoben am 25. 9. 2005]
-
 IV. Rechte und Pflichten
 Art. 17 [Fassung vom 25. 9. 2005]
 Berufsauftrag
@@ -326,21 +332,21 @@ V. Aufsicht
 Art. 23
 1 Die Lehrkräfte erfüllen ihren Auftrag im Rahmen der gesetzlichen Bestimmungen selbständig.
 2 Sie unterstehen der Aufsicht der Anstellungsbehörde gemäss Artikel 7. [Fassung vom 29. 1. 2008]
+
 3 Lehrkräften, die ihre Pflichten vorsätzlich oder fahrlässig verletzen oder durch ihr Verhalten Würde und
 
 Ansehen der Schule gefährden, kann von den Instanzen gemäss Absatz 2 ein schriftlicher Verweis erteilt
 werden.
 VI. Finanzierung
 Art. 24 [Fassung vom 7. 6. 2000]
-
 Kanton und Gemeinden
 1. Lastenverteilung
-1 Die Gehälter, Zulagen und Arbeitgeberbeiträge an die Sozialversicherungen, die auf Grund der
+1 Die Gehälter, Zulagen, Vergünstigungen [Fassung vom 2. 4. 2008] und Arbeitgeberbeiträge an die
 
-Bestimmungen dieses Gesetzes in den Bereichen Kindergarten und Volksschule anfallen, einschliesslich
-der Kosten für die zentrale Auszahlung der Gehälter durch den Kanton, werden im Rahmen eines
-Lastenausgleichssystems nach dem Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton
-und den Gemeinden aufgeteilt. [Fassung vom 27. 11. 2000]
+Sozialversicherungen, die auf Grund der Bestimmungen dieses Gesetzes in den Bereichen Kindergarten
+und Volksschule anfallen, einschliesslich der Kosten für die zentrale Auszahlung der Gehälter durch den
+Kanton, werden im Rahmen eines Lastenausgleichssystems nach dem Gesetz über den Finanz- und
+Lastenausgleich zwischen dem Kanton und den Gemeinden aufgeteilt. [Fassung vom 27. 11. 2000]
 2 ... [Aufgehoben am 27. 11. 2000]
 3 ... [Aufgehoben am 27. 11. 2000]
 4 Das für die Bewältigung der Lastenverteilung erforderliche Personal unterliegt dem System der
@@ -367,7 +373,7 @@ VII. Verfahren
 Art. 25
 1 Gegen Verfügungen über Anstellungsverhältnisse nach diesem Gesetz kann bei der zuständigen
 
-Direktion Verwaltungsbeschwerde geführt werden. [Fassung vom 25. 9. 2005]
+Direktion Beschwerde [Fassung vom 29. 10. 2008] geführt werden. [Fassung vom 25. 9. 2005]
 2 Im Übrigen gilt Artikel 108 PG. [Durch die Redaktionskommission am 25. November 2005 in Anwendung von
 
 Artikel 25 des Publikationsgesetzes berichtigt.]
@@ -382,12 +388,12 @@ Art. 26a
 ... [Aufgehoben am 25. 9. 2005]
 Art. 27 [Fassung vom 25. 9. 2005]
 Verordnungen des Regierungsrates
+
 1 Der Regierungsrat erlässt die zumVollzug dieses Gesetzes erforderlichen Bestimmungen.
 2 Er regelt durch Verordnung insbesondere:
 
 1. die Aufgaben von Personen mit Funktionen gemäss Artikel 2 Absatz 2,
 2. die Anstellungsvoraussetzungen,
-
 3. die Stellenausschreibung,
 4. die Bezeichnung der Anstellungsbehörden,
 5. das Nähere zur Auflösung infolge von Reorganisation,
@@ -431,31 +437,32 @@ weitergeführt.
 2 Nach altem Recht definitiv auf Amtsdauer gewählte Lehrkräfte gelten als unbefristet angestellt. Das
 
 Anstellungsverhältnis kann unter dem Vorbehalt des altersbedingten Rücktrittes nicht vor Ende der
+
 laufenden Amtsperiode aufgelöst werden.
 Art. 30
 ... [Aufgehoben am 25. 9. 2005]
 Art. 31
-
 Gemeindereglemente
 Gemeindereglemente sind innerhalb von fünf Jahren nach Inkrafttreten der Bestimmungen dieses
 Gesetzes anzupassen.
 Art. 32
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen [ [Aufgehoben durch
-G vom 8. 9. 2004 über die deutschsprachige Pädagogische Hochschule; BSG 436.91]]:
-2. Kindergartengesetz [BSG 432.11] vom 23. November 1983:
-3. Volksschulgesetz [BSG 432.210] vom 19. März 1992:
-4. Gesetz vom 3. März 1957 über die Mittelschulen [Aufgehoben durch G vom 12. 9. 1995 über die
-Maturitätsschulen; BSG 433.11]:
-5. Diplommittelschulgesetz [BSG 433.51] vom 17. Februar 1986:
+1. Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen [Aufgehoben durch G
+vom 8. 9. 2004 über die deutschsprachige Pädagogische Hochschule; BSG 436.91]:
+2. Kindergartengesetz vom 23. November 1983 [BSG 432.11]:
+3. Volksschulgesetz vom 19. März 1992 [BSG 432.210]:
+4. Gesetz vom 3. März 1957 über die Mittelschulen [Aufgehoben; jetzt Mittelschulgesetz vom 27. 3.
+2007, BSG 433.12] :
+5. Diplommittelschulgesetz vom 17. Februar 1986 [Aufgehoben durch Mittelschulgesetz vom 27. 3.
+2007, BSG 433.12]:
 6. Gesetz vom 9. November 1981 über die Berufsbildung [Aufgehoben, jetzt G vom 14. 6. 2005 über
 die Berufsbildung, die Weiterbildung und die Berufsberatung, BSG 435.11]:
 7. Gesetz vom 12. Februar 1990 über die Ingenieurschulen, Technikerschulen und Höheren
-Fachschulen [Aufgehoben; jetzt G vom 19. 6. 2003 über die Berner Fachhochschule, BSG 435.411]
-(Ingenieurschulgesetz):
-8. Gemeindegesetz [Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG 170.11] vom 20. Mai
-1973:
+Fachschulen (Ingenieurschulgesetz) [Aufgehoben; jetzt G vom 19. 6. 2003 über die Berner
+Fachhochschule, BSG 435.411]:
+8. Gemeindegesetz vom 20. Mai 1973 [Aufgehoben durch Gemeindegesetz vom 16. 3. 1998; BSG
+170.11]:
 Art. 33
 Aufhebung von Erlassen
 Das Gesetz vom 1. Juli 1973 über die Lehrerbesoldungen wird aufgehoben.
@@ -471,6 +478,7 @@ Im Namen des Grossen Rates
 Der Vizepräsident: Bieri
 Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 3050 vom 25. August 1993:
+
 1. Das Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) wird wie folgt in Kraft
 gesetzt:
 a
@@ -664,6 +672,7 @@ Rat durch Dekret.
 7.6.2000 G
 über die Berufsbildung und die Berufsberatung, BAG 00–137 (III.), in Kraft am 1. 8. 2001
 7.6.2000 G
+
 BAG 00–138, in Kraft am 1. 1. 2001
 Übergangsbestimmungen
 1. Die Mehrbelastung der Gemeinden ab 1. Januar 1998 auf Grund der Erhöhung des
@@ -677,7 +686,6 @@ Lastenausgleichsgesetzgebung, längstens bis am 31. Dezember 2004.
 2. Bis zur Aufhebung von Artikel 21 des Volksschulgesetzes vom 19. März 1992 gelten die
 Bestimmungen von Artikel 24 auch für die Weiterbildungsklassen.
 27. 11.2000 G
-
 über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
 14. 12.2004 G
 über die Bernische Lehrerversicherungskasse, BAG 05–29 (Art. 56), in Kraft am 1. 6. 2005
@@ -711,3 +719,7 @@ BAG 07–54, in Kraft am 1. 8. 2007
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
 29.1.2008 G
 Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
+2.4.2008 G
+Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
