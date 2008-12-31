@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/171012/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/171013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Art. 3 (15) Traitement initial
 1 Le traitement initial correspond à la classe prévue pour la fonction, annuité 0.
 2 La personne candidate ayant acquis antérieurement à son engagement une expérience utile au poste qu'il doit occuper peut bénéficier d'une majoration du traitement initial
 correspondant à une annuité de la classe d'engagement par année d'expérience reconnue. Les années d'expérience sont prises en considération à partir de l'âge de 18 ans; les
-fractions d'année n'entrent pas en ligne de compte; le nombre d'annuités qui peut ainsi être octroyé est limité à 10.
+fractions d'année n'entrent pas en ligne de compte. (23)
 3 Les articles 7 à 9 du présent règlement s'appliquent à la personne ayant interrompu son activité à l'Etat pour assumer exclusivement des tâches éducatives. Le traitement ainsi obtenu
 ne peut être inférieur à celui découlant de l'application de l'alinéa 2 ci-dessus.
 4 Les années consacrées exclusivement à l'éducation des enfants par la personne candidate sont prises en considération dans la fixation du traitement initial à raison d'une annuité
@@ -85,6 +85,8 @@ b) une double annuité et un coulissement dans la nouvelle classe ou dans la cla
 antérieure; (5)
 c) une annuité et un coulissement dans la nouvelle classe lorsque la nouvelle fonction est située une classe au-dessus de la fonction antérieure;
 d) le niveau salarial du titulaire promu ne peut être inférieur aux normes fixées à l’article 3.
+5 Pour les collaborateurs déjà membres de la fonction publique au 31 décembre 2008 bénéficiant d’un solde de compensation, le calcul s’effectue conformément à l’article 16, alinéa
+5.(23)
 Art. 9 Changement de fonction avec rétrogradation (19)
 1 Lorsqu’un titulaire postule une fonction moins bien classée que celle qu’il occupe et que sa demande est acceptée, son nouveau traitement est fixé dans la classe correspondant à sa
 nouvelle fonction.
@@ -92,10 +94,12 @@ nouvelle fonction.
 l’administration et des établissements publics médicaux, du 4 décembre 1997, son nouveau traitement est fixé dans la classe correspondant à sa nouvelle fonction.(19)
 3 Les normes prévues lors de la promotion s’appliquent dans ce cas de manière inverse; toutefois, le niveau de rémunération atteint ne subit pas de réduction lorsqu’il est inférieur au
 montant maximum de la nouvelle classe. Le traitement est, dans ce cas, bloqué jusqu’au moment où, par le jeu des annuités, le niveau salarial fixé dans la nouvelle classe dépasse le
+
 traitement antérieur. Le titulaire bénéficie alors d’un déblocage de sa rémunération et d’un coulissement dans la classe de sa nouvelle fonction.
 4 En aucun cas, le montant maximum de la classe de la nouvelle fonction ne peut être dépassé.
-
 5 Les fonctionnaires en poste depuis 20 ans au moins et qui se trouvent dans cette situation pour raison de santé conservent leur traitement de base ancien.
+6 Pour les collaborateurs déjà membres de la fonction publique au 31 décembre 2008 bénéficiant d’un solde de compensation, le calcul s’effectue conformément à l’article 16, alinéa
+5.(23)
 Art. 10(13) Suspension d’annuité en cas d’absence prolongée
 En cas d’absence de plus de 6 mois par année civile pour cause de congés non payés, l’augmentation ordinaire de traitement est supprimée, sous réserve des règles régissant le congé
 parental.
@@ -135,16 +139,19 @@ d’au moins 5 jours de travail consécutifs sur une année.
 4 L’indemnité n’est pas due en cas de remplacement pour vacances.
 Art. 13(15) Augmentations annuelles
 Les augmentations extraordinaires de promotion ne suppriment pas le droit aux augmentations ordinaires de traitement.
-Art. 13A(1) Calcul de la prime de fidélité
-1 La prime de fidélité est versée au membre du personnel avec son traitement du mois de juin. Elle est calculée sur le traitement mensuel, à l’exclusion de toute indemnité quelle qu’en
-soit la nature. Sous réserve de l’article 19 de la loi, la prime est due pour autant que le bénéficiaire soit en activité au moment du paiement.
-2 La première année compte pour le calcul si l’entrée en fonctions a eu lieu jusqu’au 1 er juillet inclus.
-3 Est considérée comme activité régulière au sens de l’article 17 de la loi, une activité continue faisant l’objet d’une rétribution mensuelle.
+Art. 13A(23) Versement et calcul du 13 e salaire
+1 Un 13 e salaire est versé au membre du personnel avec son traitement du mois de décembre.
+2 Le montant du 13 e salaire correspond à 1/13 du traitement annuel, à l'exclusion de toute indemnité, quelle qu'en soit la nature.
+3 Une part proportionnelle du 13 e salaire (prorata temporis) est due en cas d'engagement ou de fin des rapports de service en cours d'année.
+4 Le 13 e salaire est réputé inclus dans le salaire du personnel auxiliaire rétribué à l'heure ou sur facture.
+5 Est considérée comme activité régulière au sens de l’article 17 de la loi, une activité continue faisant l’objet d’une rétribution mensuelle.
 Art. 13B(1) Congé
 Un congé entraîne une modification de la date déterminante pour le calcul des années de service.
-Art. 13C(1) Mise à la retraite
-Les membres du personnel qui prennent leur retraite pendant le premier semestre ont droit à 50% de la prime de fidélité à condition qu’ils aient accompli au moins 10 ans de service au
-sein de l’administration cantonale et pour autant qu’ils ne continuent pas d’exercer une activité régulière au service de l’Etat ou d’un des établissements hospitaliers.
+Art. 13C(23) Mise à la retraite
+Les membres du personnel en fonction au 31 décembre 2008 ont droit à 50% du 13 e salaire lorsqu’ils prennent leur retraite pendant le premier semestre et à 100% du 13 e salaire
+lorsqu’ils prennent leur retraite pendant le second semestre, mais au maximum à concurrence du solde de compensation restant, aux conditions cumulatives suivantes :
+a) ils ont accompli au moins 10 ans de service au sein de l'administration cantonale et
+b) ils ne continuent pas d'exercer une activité régulière au service de l'Etat ou d'un des établissements hospitaliers.
 Art. 13D(4) Gratification pour années de service
 La gratification visée à l’article 20 de la loi est versée au bénéficiaire, dans le premier cas avec le traitement du mois coïncidant avec ses 25 ans de service et, dans le deuxième cas,
 avec le traitement du mois coïncidant avec ses 30 ans de service.
@@ -161,15 +168,2296 @@ b) au père ou à la mère lorsque :
 3° l’avis de naissance a été notifié.
 2 Le placement d’un enfant en vue d’adoption donne droit à une allocation d’accueil de 300 F le mois au cours duquel l’enfant est placé dans sa future famille et pour autant que l’enfant
 soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.
-Art. 13F(1) Prestations aux survivants
-L’allocation globale visée à l’article 22 de la loi n’est pas soumise à la retenue AVS.
+Art. 13F(23) Prestations aux survivants
+L’allocation globale visée à l’article 22 de la loi, qui correspond à 3/13 du montant du salaire annuel, n’est pas soumise à la retenue AVS.
+Art. 13G(24) Indemnité prévue à l’article 23A de la loi
+La liste des fonctions concernées est énoncée à l’annexe du présent règlement.
 Art. 14 Clause abrogatoire
 1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
 2 Le règlement d’exécution de la loi accordant diverses prestations aux magistrats, au personnel de l’Etat ainsi qu’au personnel des établissements hospitaliers, du 6 juin 1977, est
 abrogé.(1)
 Art. 15 Entrée en vigueur
+
 Le présent règlement entre en vigueur le 1 er janvier 1980.
-Art. 16(20)
+Art. 16(23) Dispositions transitoires
+Compensation
+
+1 Le mécanisme de compensation prévu à l'article 46 de la loi tient compte des définitions et des paramètres suivants :
+a) l’ancien système est celui en vigueur jusqu’au 31 décembre 2008. Il s’agit de l’addition de l’échelle des traitements 2008 indexée et de la prime de fidélité;
+b) le nouveau système est celui en vigueur dès le 1 er janvier 2009. Il s’agit de l’échelle des traitements 2009, incluant un 13 e salaire ainsi que la prime versée en application de
+l’article 23A de la loi.(24)
+c) l'écart entre l'ancien et le nouveau système de rémunération est calculé annuellement, en tenant compte des décisions du Conseil d'Etat relatives à l'indexation et en appliquant
+la progression régulière de la prime de fidélité à l’ancien système.
+2 Si l'écart annuel ainsi défini est d'emblée défavorable pour le collaborateur, celui-ci reçoit mensuellement, jusqu'à la fin des rapports de service, 1/12 de ce montant.
+3 Si l'écart annuel ainsi défini n'est pas d'emblée défavorable pour le collaborateur, mais le devient ultérieurement, celui-ci recevra un montant compensatoire selon les modalités
+suivantes :
+a) le solde de compensation est l’addition des écarts cumulés entre le nouveau et l’ancien système, calculé pour chaque collaborateur au 31 décembre 2008, pour ses années de
+service antérieures, comme si le nouveau système était en vigueur depuis son engagement, en tenant compte des décisions du Grand Conseil et du Conseil d’Etat concernant
+les annuités, la progression de la prime de fidélité et l’indexation;
+b) le calcul du solde de compensation est effectué sur la base du salaire équivalent à un plein temps, puis ramené, le cas échéant, aux taux d’activité effectif du collaborateur
+durant ses années de service dès le 1er janvier 2009;
+c) chaque année où le nouveau système lui est moins favorable que l’ancien, le collaborateur perçoit mensuellement 1/12 de l’écart défini à l’alinéa 1, lettre c, jusqu’à épuisement
+de son solde de compensation.
+4 Les montants compensatoires versés ne sont pas soumis à cotisation de prévoyance.
+Promotion et rétrogradation
+
+5 Aussi longtemps que l’échelle des traitements de l’article 2 de la loi n’est pas modifiée, excepté l’indexation,
+a) lors d’une promotion ou d’une rétrogradation intervenant alors qu’une compensation est versée, le montant annuel versé continue à être payé, jusqu’à épuisement du solde de
+compensation dans les cas visés à l’alinéa 3 et jusqu’à la fin des rapports de service dans ceux visés à l’alinéa 2;
+b) lors d’une promotion ou d’une rétrogradation intervenant avant qu’une compensation ne soit versée, le solde de compensation est supprimé.
+Départ
+
+6 En cas de départ du collaborateur, la compensation n'est plus versée, à moins que son nouvel employeur n’applique les normes salariales de l'Etat en vertu de la loi, d'une convention
+collective ou par analogie.
+Versement et calcul du 13 e salaire
+
+7 A titre transitoire durant les années 2009 et 2010, le 13 e salaire est versé en deux mensualités, la moitié avec le traitement de juin et l’autre moitié avec le traitement de décembre.
+ANNEXE (24)
+Liste des fonctions de cadres supérieurs, classe 27 et plus, avec responsabilités hiérarchiques
+N°
+1.
+
+UO libellé
+
+Fonction
+
+Classe de fonction
+
+Grand Conseil
+1.1
+
+2.
+
+Secrétariat général – GC
+
+Secrétaire générale du Grand Conseil
+
+32
+
+Pouvoir judiciaire
+2.1
+2.2
+2.3
+
+3.
+
+Secrétariat général – PJ
+
+Secrétaire général du pouvoir judiciaire
+
+Direction des finances et de la logistique
+
+Directeur des finances et de la logistique
+
+Direction des systèmes d’informations
+
+Directeur des systèmes d'informations – PJ
+
+30
+27
+27
+
+Chancellerie
+3.1
+3.2
+3.3
+3.4
+3.5
+
+4.
+
+Secrétariat général – CHA
+
+Secrétaire général de département
+
+Service du protocole
+
+Chef du protocole
+
+Direction des affaires juridiques
+
+Directeur des affaires juridiques
+
+Organisation et systèmes d'information
+
+Directeur organisation et si et dépouillement centralisé
+
+Finances, administration et logistique
+
+Directeur administration finances et logistique
+
+32
+27
+29
+27
+27
+
+Département des finances
+4.1
+4.2
+4.3
+4.4
+4.5
+4.6
+4.7
+4.8
+4.9
+
+4.10
+4.11
+4.12
+4.13
+4.14
+4.15
+4.16
+
+Secrétariat général – DF
+
+Secrétaire générale de département
+
+AFC – Perception
+
+Directeur perception – AFC
+
+OPE – Direction développement RH
+
+Directeur développement RH OPE
+
+OPE – Direction administration et finances
+
+Directeur financier – OPE
+
+AFC – Direction des affaires fiscales
+
+Directeur affaires fiscales – AFC
+
+AFC – Contrôle
+
+Directeur contrôle – AFC
+
+AFC – Taxation des personnes physiques
+
+Directeur personnes physiques – AFC
+
+Administration fiscale cantonale
+
+Directeur général adjoint – AFC
+
+DGFE – Direction du budget
+
+Directeur du budget de l'Etat – DGFE
+
+Office cantonal de la statistique
+
+Directeur de l'office cantonal de la statistique
+
+AFC – Taxation personnes morales, titres et immobilier
+
+Directeur personnes morales – AFC
+
+Administration fiscale cantonale
+
+Directeur général – AFC
+
+DGFE – Trésorerie générale
+
+Directeur trésorerie de l’Etat – DGFE
+
+Direction générale des finances de l’Etat
+
+Directeur général adjoint – DGFE
+
+Inspection cantonale des finances
+
+Directeur inspection cantonale des finances
+
+Unité des systèmes d'information
+
+Directeur systèmes d'information – DF
+
+32
+27
+27
+28
+27
+27
+27
+30
+27
+29
+27
+32
+27
+30
+30
+28
+
+4.17
+4.18
+4.19
+4.20
+5.
+
+OPE – Secteur santé du personnel de l'Etat
+
+Médecin adjoint B
+
+DGFE – Direction de la comptabilité générale de l'Etat
+
+Directeur comptabilité générale de l’Etat
+
+Office du personnel de l’Etat
+
+Directeur général office du personnel
+
+Direction générale des finances de l’Etat
+
+Directeur général DGFE
+
+27
+27
+32
+32
+
+Département de l'instruction publique
+5.1
+5.2
+5.3
+5.4
+5.5
+5.6
+5.7
+5.8
+5.9
+
+5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+5.16
+5.17
+5.18
+6.
+
+Secrétariat général – DIP
+
+Secrétaire général de département
+
+Direction générale de l’office de la jeunesse
+
+Directeur général office jeunesse
+
+Service médico-pédagogique
+
+Directeur service médico-pédagogique
+
+Direction financière
+
+Directeur financier DIP
+
+Office d'orientation et de formation professionnelle
+
+Directeur général OFPC
+
+Service écoles et médias
+
+Directeur service école-média
+
+Service de santé de la jeunesse
+
+Médecin directeur service santé jeunesse
+
+Service de la recherche en éducation
+
+Directeur service recherche en éducation
+
+Service de protection des mineurs
+
+Directeur SPMI
+
+Direction des ressources humaines
+
+Directrice RH – DIP
+
+Direction générale de l'enseignement postobligatoire
+
+Directeur général ordre enseignement
+
+Direction générale du cycle d'orientation
+
+Directeur général ordre enseignement
+
+Unité de l'enseignement supérieur
+
+Directrice de l’UES
+
+Secrétariat général du DIP
+
+Directeur des projets stratégiques
+
+Secrétariat général du DIP
+
+Directeur logistique
+
+Direction générale de l'enseignement primaire
+
+Directrice générale ordre d’enseignement a.i.
+
+Secrétariat général du DIP
+
+Directrice de l’unité juridique
+
+Secrétariat général du DIP
+
+Directeur du contrôle interne
+
+32
+30
+28
+29
+30
+28
+27
+28
+27
+27
+30
+30
+27
+32
+27
+26
+27
+27
+
+Département des institutions
+6.1
+6.2
+6.3
+6.4
+6.5
+6.6
+6.7
+6.8
+6.9
+
+6.10
+6.11
+6.12
+6.13
+6.14
+6.15
+6.16
+6.17
+6.18
+6.19
+7.
+
+Secrétariat général – DI
+
+Secrétaire général de département
+
+Corps de police
+
+Chef de la police
+
+Office des droits humains
+
+Directrice générale ODH
+
+Office des poursuites
+
+Préposé poursuites ou faillites
+
+Corps de police
+
+Commandant de gendarmerie
+
+Section gardiens de prison
+
+Directeur prison
+
+Corps de police
+
+Commissaire de police
+
+Office pénitentiaire
+
+Directeur de l’office pénitentiaire
+
+Systèmes d'information et logistique
+
+Directeur des systèmes d'information – DI
+
+Corps de police
+
+Chef de la police de sécurité internationale – PSI
+
+Office cantonal des automobiles et de la navigation
+
+Directeur service automobiles
+
+Gendarmerie
+
+Commandant remplaçant
+
+Police judiciaire
+
+Chef de la police judiciaire remplaçant
+
+Office des faillites
+
+Préposé poursuites ou faillites
+
+Corps de police
+
+Chef d’état-major
+
+Corps de police
+
+Chef des services généraux – Police
+
+Office cantonal de la population
+
+Directeur général de l'office cantonal de la population
+
+Corps de police
+
+Chef de la police remplaçant
+
+Corps de police
+
+Chef de la police judiciaire
+
+32
+33
+27
+28
+29
+28
+28
+28
+30
+29
+27
+27
+27
+28
+29
+33
+29
+31
+29
+
+Département des constructions et des technologies de l'information
+7.1
+7.2
+7.3
+
+Secrétariat général – DCTI
+
+Secrétaire général de département
+
+Direction générale du projet quartier Praille-Acacias-Vernet (PAV) Chargée de mission – PAV
+Office des autorisations de construire
+
+Directeur des autorisations de construire
+
+32
+30
+28
+
+7.4
+7.5
+7.6
+7.7
+7.8
+7.9
+7.10
+7.11
+7.12
+7.13
+7.14
+7.15
+8.
+
+Direction de support
+
+Directeur admin. et organisationnel
+
+Office du logement
+
+Directeur direction du logement
+
+CTI – Production
+
+Directeur production informatique – CTI
+
+Office du génie civil
+
+Ingénieur cantonal
+
+DSU – Finances – Comptabilité générale et secteur créancier
+
+Chef de la division finances – DCTI
+
+Centre des technologies de l’information
+
+Directeur général – CTI
+
+Centre des technologies de l’information
+
+Directeur opérationnel – CTI
+
+Office du patrimoine et sites
+
+Directeur du patrimoine et des sites – DCTI
+
+Office des bâtiments
+
+Directeur des bâtiments
+
+Secrétariat général du DCTI
+
+Secrétaire générale adjointe 3 en charge du contrôle interne et du contrôle de gestion
+
+Registre foncier
+
+Directeur conservateur registre foncier
+
+Office de la sécurité civile
+
+Direction sécurité civile et insp. cant. feu + SC
+
+28
+28
+27
+30
+27
+31
+28
+27
+29
+27
+28
+29
+
+Département du territoire
+8.1
+8.2
+8.3
+8.4
+8.5
+8.6
+8.7
+8.8
+8.9
+
+8.10
+8.11
+8.12
+8.13
+8.14
+8.15
+8.16
+8.17
+8.18
+9.
+
+Secrétariat général – DT
+
+Secrétaire général de département
+
+Environnement
+
+Directeur général de l’environnement
+
+Mobilité
+
+Directeur général de la mobilité
+
+Mobilité
+
+Directrice du service de la planification et des offres de mobilité
+
+Mobilité
+
+Directeur du service de l’organisation et de l’exploitation du réseau routier
+
+Intérieur
+
+Directeur général de l’intérieur
+
+DGE – Service de géologie, sols et déchets
+
+Directeur du service de géologie, sols et déchets
+
+SG – Service des finances
+
+Directeur du service des finances
+
+Nature et paysage
+
+Directeur général de la nature et du paysage
+
+SG – Service de l’organisation et des systèmes d’information
+
+Directeur du service d’organisation et des systèmes d’information
+
+DGI – Service des affaires extérieures
+
+Directeur du service des affaires extérieures
+
+DGI – Service de la mensuration officielle
+
+Directeur du service de la mensuration officielle
+
+DGI – Service des affaires militaires
+
+Directeur du service des affaires militaires
+
+Direction générale de l’eau
+
+Directeur général de l’eau
+
+DGAT – Service planif. directrice cant. et régionale
+
+Directrice du projet d’agglomération
+
+Aménagement du territoire
+
+Directrice générale de l’aménagement du territoire
+
+Agriculture
+
+Directeur général de l’agriculture
+
+SG – Service des ressources humaines et gestion
+
+Directeur du service des ressources humaines et gestion
+
+32
+29
+30
+27
+27
+29
+27
+27
+28
+27
+28
+27
+29
+28
+27
+29
+28
+27
+
+Département de la solidarité et de l’emploi
+9.1
+9.2
+9.3
+9.4
+9.5
+9.6
+9.7
+9.8
+9.9
+
+9.10
+10.
+10.1
+10.2
+10.3
+10.4
+
+Secrétariat général – DSE
+
+Secrétaire général de département
+
+Direction générale de l'action sociale
+
+Directeur politiques d’insertion
+
+Service des prestations complémentaires
+
+Directeur service des prestations complémentaires
+
+Direction générale de l'action sociale
+
+Directeur EMS
+
+Service du contrôle interne / GE-Pilote
+
+Directeur contrôle interne
+
+Direction générale de l'action sociale
+
+Directeur assurances sociales et handicap
+
+Service financier
+
+Directeur financier
+
+Office cantonal de l'emploi
+
+Directeur général office cantonal de l'emploi
+
+Direction générale de l'action sociale
+
+Directeur de l’action sociale
+
+OCIRT
+
+Directeur de l’OCIRT
+
+32
+27
+29
+27
+32
+27
+28
+30
+31
+27
+
+Département de l'économie et de la santé
+Secrétariat général – DES
+
+Secrétaire générale de département
+
+Direction générale de la santé
+
+Directeur de la santé – DES
+
+Service de la consommation et des affaires vétérinaires
+
+Chimiste cantonal
+
+Service du commerce – Direction
+
+Directeur Scom
+
+32
+31
+29
+28
+
+10.5
+10.6
+10.7
+10.8
+10.9
+10.10
+10.11
+10.12
+10.13
+11.
+11.1
+11.2
+12.
+12.1
+12.2
+12.3
+12.4
+12.5
+12.6
+12.7
+13.
+13.1
+13.2
+13.3
+13.4
+13.5
+13.6
+14.
+14.1
+14.2
+15.
+15.1
+16.
+16.1
+16.2
+16.3
+17.
+17.1
+17.2
+17.3
+17.4
+17.5
+17.6
+17.7
+17.8
+17.9
+17.10
+17.11
+17.12
+
+DGCASSRS
+
+Directrice des centres d'action sociale et de santé
+
+CGCCE
+
+Directeur des affaires politiques et communications
+Secrétaire général adjoint
+
+Direction générale des affaires économiques
+
+Directeur des affaires économiques – DES
+
+DAO
+
+Directeur administratif et organisationnel
+Secrétaire général adjoint
+
+Direction des affaires juridiques
+
+Directrice des affaires juridiques
+
+Direction financière
+
+Directeur finances et comptabilités – DES
+
+Service du pharmacien cantonal
+
+Pharmacien cantonal
+
+SCAV – Affaires vétérinaires
+
+Vétérinaire cantonal
+
+Service de la promotion économique
+
+Directeur du service de la promotion économique
+
+31
+27
+31
+27
+27
+28
+27
+28
+28
+
+Université
+Université
+
+Secrétaire général
+
+Université
+
+Directeur technologies info et communication
+
+27
+27
+
+HES
+Haute école spécialisée
+
+Directeur général ordre enseignement
+
+Haute école en santé
+
+Directeur d'école HES
+
+Haute école de gestion et d’information documentaire
+
+Directeur d'école HES
+
+Haute école d’art et de design
+
+Directeur d'école HES
+
+Ecole d’ingénieurs – HES
+
+Directeur d'école HES
+
+Haute école en travail social
+
+Directeur d'école HES
+
+Haute école de musique
+
+Directeur d'école HEM
+
+30
+28
+28
+28
+28
+28
+28
+
+Hospice général
+Direction
+
+Directeur général
+
+Direction
+
+Secrétaire général
+
+Action sociale
+
+Directeur
+
+Aide aux requérants d'asile et établissements
+
+Directeur
+
+Finances
+
+Directeur
+
+Ressources humaines
+
+Directeur
+
+31
+28
+28
+28
+27
+27
+
+Etablissements publics pour l’intégration
+Direction
+
+Directeur général
+
+Direction
+
+Directeur général adjoint
+
+30
+27
+
+EMS publics
+Maison de Vessy
+
+Directeur général
+
+27
+
+Office cantonal des assurances sociales
+Direction
+
+Directeur général
+
+CCGC
+
+Directeur général adjoint
+
+OCAI
+
+Directeur général adjoint
+
+29
+28
+27
+
+Hôpitaux universitaires de Genève
+DG – Direction générale
+
+Directeur général adjoint
+
+DG – Direction générale
+
+Adjointe du directeur général
+
+DG – Direction générale
+
+Directrice des projets et organisation
+
+AI – Audit interne
+
+Directeur de l’audit interne
+
+DM – Direction médicale
+
+Médecin – chef de service – directeur médical
+
+SG – Secrétariat général
+
+Secrétaire général
+
+DS – Direction des soins
+
+Directeur des soins
+
+CAIB – Centrale d'achats
+
+Directeur de la centrale d’achats
+
+DIG – Direction DIG
+
+Directeur division de l’informatique
+
+DAEF – Direction des affaires économiques et financières
+
+Directeur du DAEF
+
+DRH – Direction des ressources humaines
+
+Directeur des ressources humaines
+
+DLS – Direction de la logistique des soins
+
+Directrice de la logistique des soins
+
+32
+28
+27
+28
+28
+31
+30
+30
+30
+31
+30
+28
+
+17.13
+17.14
+17.15
+17.16
+17.17
+17.18
+17.19
+17.20
+17.21
+17.22
+17.23
+17.24
+17.25
+17.26
+17.27
+17.28
+17.29
+17.30
+17.31
+17.32
+17.33
+17.34
+17.35
+17.36
+17.37
+17.38
+17.39
+17.40
+17.41
+
+17.42
+17.43
+17.44
+17.45
+17.46
+17.47
+17.48
+17.49
+17.50
+17.51
+17.52
+17.53
+17.54
+17.55
+17.56
+17.57
+17.58
+
+DEXP – Département d'exploitation
+
+Directeur du département d’exploitation
+
+SG – Service – Gestion antenne BI
+
+Secrétaire général adjoint
+
+DS – Directeur et adjoints
+
+Directeur adjoint des soins
+
+DS – Directeur et adjoints
+
+Directeur adjoint des soins
+
+DSP – Staff secteur privé
+
+Directeur du secteur privé
+
+DRH – Médecine d'entreprise
+
+Chef de service santé du personnel
+
+DRH – gestion centre de formation
+
+Directeur centre de formation
+
+DIG – Direction DIG
+
+Directeur adjoint DIG
+
+DLS – Administration service pharmacie
+
+Pharmacien chef
+
+ME – Service d'angiologie et d'hémostase non-conso
+
+Médecin chef de service
+
+CH – Clinique d'orthopédie n-c
+
+Médecin chef de service
+
+AP – Service d'anesthésiologie « AR »
+
+Médecin chef de service
+
+NS – Rééducation – « INV »
+
+Médecin chef de service
+
+RA – Médecine nucléaire
+
+Médecin chef de service
+
+MGL – Iccc-encadrement
+
+Médecin chef de service
+
+GO – Service de gynécologie NC
+
+Médecin chef de service
+
+PE – Service de pédiatrie
+
+Médecin chef de service
+
+MC – Chefs de clinique
+
+Médecin chef de service
+
+PS – Direction départ. psy
+
+Médecin chef de service
+
+RG – Gestion du département
+
+Médecin chef de service
+
+SETE – Service technique-staff
+
+Chef de service technique
+
+SEC – Service études et constructions
+
+Chef du service projets constructions
+
+DM – Unité qualité des soins
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+DM – Unité de prévention et contrôle de l'infection
+
+Médecin adjoint agrégé
+
+DM – Gestion épidémiologie clinique
+
+Médecin chef de service
+
+DAEF – SC-Comptabilités
+
+Responsable comptabilités
+
+DIG – Unité applicatifs de développement
+
+Responsable unité développement
+
+DIG – Unité architecture technique
+
+Responsable unité architecture technique
+
+AP - Psychopharmacologie clinique
+
+Médecin adjoint agrégé
+
+AP – Unité d'anesthésie chir. ambulatoire
+
+Médecin adjoint agrégé
+
+AP – un anest pédiatrie
+
+Médecin adjoint agrégé resp. d’unité
+
+AP – Clinique des soins intensifs
+
+Médecin chef de service
+
+AP – Secteur chirurgie cardio-vasculaire et thorac.
+
+Médecin adjoint agrégé
+
+AP – Secteur chirurgie digestive et urologie
+
+Médecin adjoint agrégé
+
+AP – Secteur chirurgie digestive et urologie
+
+Médecin adjoint agrégé
+
+AP – Secteur chirurgie orthopédique
+
+Médecin adjoint agrégé
+
+CH – Clinique de chirurgie cardio-vasculaire n-c
+
+Médecin chef de service
+
+CH – Policlinique des services de chirurgie n-c
+
+Médecin chef de service
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin chef de service
+
+CH – Clinique d'urologie n-c
+
+Médecin chef de service
+
+CH – Unité de proctologie n-c
+
+Médecin adjoint agrégé resp. d’unité
+
+CH – Unité de transplantation n-c
+
+Médecin chef de service
+
+CH – Unité d'orthopédie et de traumatologie du spo
+
+Médecin adjoint agrégé resp. d’unité
+
+CH – Gestion service de chirurgie plastique et reco
+
+Médecin chef de service
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin adjoint agrégé
+
+CH – Administration, centre des admissions et de f
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+30
+27
+27
+27
+27
+28
+30
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+28
+27
+27
+27
+28
+
+28
+28
+28
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+
+17.59
+17.60
+17.61
+17.62
+17.63
+17.64
+17.65
+17.66
+17.67
+17.68
+17.69
+17.70
+17.71
+17.72
+17.73
+17.74
+17.75
+17.76
+17.77
+17.78
+
+17.79
+17.80
+17.81
+17.82
+17.83
+17.84
+17.85
+17.86
+17.87
+17.88
+17.89
+17.90
+17.91
+17.92
+17.93
+17.94
+17.95
+17.96
+17.97
+17.98
+17.99
+17.100
+17.101
+17.102
+17.103
+17.104
+
+CH – Clinique d'orthopédie n-c
+
+Médecin adjoint agrégé
+
+CH – Clinique d'orthopédie n-c
+
+Médecin adjoint agrégé
+
+CH – Unité de chirurgie thoracique n-c
+
+Médecin adjoint agrégé
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin adjoint agrégé
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin adjoint agrégé
+
+CH – Unité de transplantation n-c
+
+Médecin adjoint agrégé
+
+CH – Gestion service de chirurgie maxillo-faciale
+
+Médecin adjoint agrégé
+
+MGL – Laboratoire central de bactériologie
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Dermatologie – « INV »
+
+Médecin chef de service
+
+MGL – Spc-unité de pathologie gastro-entérologie
+
+Médecin chef de service
+
+MGL – Laboratoire d'hématologie spéciale
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Service de génétique médicale NC
+
+Médecin chef de service
+
+MGL – Laboratoire national de référence d'histocom
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Spc-unité de cytopathologie
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Laboratoire d'hémostase
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Laboratoire central de sérologie transfusion
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+MGL – Laboratoire central de virologie
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Unité de génétique psychiatrique
+
+Médecin adjoint agrégé
+
+MGL – Laboratoire d'immunologie et allergologie cl
+
+Médecin adjoint agrégé
+
+MGL – Spc-unité de neuropathologie
+
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+MGL – Laboratoire des agents infectieux
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+RG – EM SMIR Beau‑Séjour
+
+Médecin chef de service
+
+RG – Etat-major SMIR 3 – Chêne
+
+Médecin chef de service
+
+RG – Médecins – Service de gériatrie
+
+Médecin adjoint agrégé resp. d’unité
+
+RG – EM – Service des soins continus
+
+Médecin chef de service
+
+RG – Voie grise CH
+
+Médecin adjoint agrégé resp. d’unité
+
+RG – Etat-major maladies osseuses
+
+Médecin chef de service
+
+RG – Etat-major service de gériatrie
+
+Médecin chef de service
+
+RG – Médecins – Service de gériatrie
+
+Médecin adjoint agrégé
+
+RG – Cabinet dentaire Trois-Chêne
+
+Médecin adjoint agrégé resp. d’unité
+
+RG – Médecins – SMIR Trois-Chêne
+
+Médecin adjoint agrégé
+
+RG – Médecins – Service des maladies osseuses
+
+Médecin adjoint agrégé
+
+RG – Projets départementaux transversaux
+
+Médecin adjoint agrégé
+
+PE – Div. de néonatologie et S.I. de pédiatrie
+
+Médecin chef de service
+
+PE – UM/Unité de néphrologie pédiatrique
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Service d'accueil et d'urgences pédiatriques
+
+Médecin chef de service
+
+PE – Service du développement et de la croissance
+
+Médecin chef de service
+
+PE – UM/Unité d'onco-hématologie pédiatrique
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – UM/Unité d'orthopédie pédiatrique
+
+Médecin chef de service
+
+PE – Unité de soins intensifs
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Service SPEA staff
+
+Médecin chef de service
+
+PE – Santé jeunes
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Unité d’immuno-vaccinologie
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Allergologie
+
+Médecin adjoint agrégé
+
+PE – UM/Unité de néonatologie
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PE – Unités d'endocrinologie et diabétologie pédia
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+27
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+
+17.105
+17.106
+17.107
+17.108
+17.109
+17.110
+17.111
+17.112
+17.113
+17.114
+17.115
+17.116
+17.117
+17.118
+17.119
+17.120
+17.121
+17.122
+17.123
+17.124
+17.125
+17.126
+17.127
+17.128
+17.129
+17.130
+17.131
+17.132
+17.133
+17.134
+17.135
+17.136
+17.137
+17.138
+17.139
+17.140
+17.141
+17.142
+17.143
+17.144
+17.145
+17.146
+17.147
+17.148
+17.149
+17.150
+
+PE – Gestion psychiatrie enfant / adolescent
+
+Médecin adjoint agrégé
+
+PE – Unité de crise
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PE – Unité d'hospitalisation
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PE – Unité de guidance infantile
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PE – Unité de liaison
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+GO – Service d'obstétrique NC
+
+Médecin chef de service
+
+GO – Service de gynécologie NC
+
+Médecin adjoint agrégé resp. d’unité
+
+GO – Service de gynécologie NC
+
+Médecin adjoint agrégé resp. d’unité
+
+GO – Service d'obstétrique NC
+
+Médecin adjoint agrégé resp. d’unité
+
+GO – Service d'obstétrique NC
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+GO – Service d'obstétrique NC
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+GO – Service de gynécologie NC
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+RA – Radiologie générale et oncologique
+
+Médecin chef de service
+
+RA – Informatique médicale
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radio-oncologie
+
+Médecin chef de service
+
+RA – Informatique médicale
+
+Médecin chef de service
+
+RA – Neuroradiologie
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radiologie générale et oncologique
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radiologie générale et oncologique
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radio-pédiatrie
+
+Médecin adjoint agrégé resp. d’unité
+
+RA – Radiologie générale et oncologique
+
+Médecin adjoint agrégé resp. d’unité
+
+MC – Service d'enseignement thérapeutique pour maladie
+
+Médecin chef de service
+
+MC – Direction/administration – SU
+
+Médecin chef de service
+
+MC – Unité de médecine interne d'accueil et d'urge
+
+Médecin adjoint agrégé resp. d’unité
+
+MC – Direction / administration
+
+Médecin chef(fe) de service
+
+MC – Unité d'urgences pré-hospitalières et de réan
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+MC – Consultations interdiscipl. méd. prév., violen
+
+Médecin adjoint agrégé
+
+MC – Unité de chirurgie d'accueil et d'urgences
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+MC – Direction / enseignement
+
+Médecin adjoint resp. d’unité + univ.
+
+MC – Unité de médecine forensique
+
+Médecin adjoint agrégé
+
+MC – Expertises psychiatriques
+
+Médecin adjoint agrégé
+
+ME – Service d'oncologie
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service de rhumatologie
+
+Médecin chef de service
+
+ME – service de gastro-entérologie et d'hépatologie
+
+Médecin chef de service
+
+ME – Unité SIDA
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service des maladies infectieuses
+
+Médecin chef de service
+
+ME – Cardiologie
+
+Médecin chef de service
+
+ME – Néphrologie
+
+Médecin chef de service
+
+ME – Hématologie
+
+Médecin chef de service
+
+ME – Service de médecine interne générale
+
+Médecin chef de service
+
+ME – Endocrinologie
+
+Médecin chef de service
+
+ME – Unité de nutrition
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service de pneumologie
+
+Médecin chef de service
+
+ME – Cardiologie invasive
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Unité d'onco-chirurgie
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service d'oncologie
+
+Médecin chef de service
+
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+
+17.151
+17.152
+17.153
+17.154
+17.155
+17.156
+17.157
+17.158
+17.159
+17.160
+17.161
+17.162
+17.163
+17.164
+17.165
+17.166
+17.167
+17.168
+17.169
+17.170
+17.171
+17.172
+17.173
+17.174
+17.175
+17.176
+17.177
+17.178
+17.179
+17.180
+17.181
+17.182
+
+17.183
+17.184
+17.185
+17.186
+17.187
+17.188
+17.189
+17.190
+17.191
+17.192
+17.193
+17.194
+17.195
+17.196
+
+ME – Service d'immunologie et d'allergologie
+
+Médecin chef de service
+
+ME – Unité d'électrophysiologie cardiaque
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service d'angiologie et d'hémostase non-conso
+
+Médecin adjoint agrégé
+
+ME – Unité d'électrophysiologie cardiaque
+
+Médecin adjoint agrégé
+
+ME – Hématologie
+
+Médecin adjoint agrégé
+
+ME – Service d'oncologie
+
+Médecin adjoint agrégé
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service de rhumatologie
+
+Médecin adjoint agrégé
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service de rhumatologie
+
+Médecin adjoint agrégé
+
+ME – Unité hémato-oncologie 5FL
+
+Médecin adjoint agrégé
+
+ME – Service de pneumologie
+
+Médecin adjoint agrégé
+
+ME – Service de médecine interne générale
+
+Médecin adjoint agrégé
+
+ME – Hématologie
+
+Médecin adjoint agrégé
+
+ME – Centre transf. sanguine
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service de médecine interne générale
+
+Médecin adjoint agrégé
+
+ME – Endocrinologie
+
+Médecin adjoint agrégé
+
+ME – Service d'angiologie et d'hémostase non-conso
+
+Médecin adjoint agrégé
+
+ME – Néphrologie
+
+Médecin adjoint agrégé
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service des maladies infectieuses
+
+Médecin adjoint agrégé
+
+NS – Ophtalmologie – « INV »
+
+Médecin chef de service
+
+NS – Neurologie – « INV »
+
+Médecin chef de service
+
+NS – ORL – « INV »
+
+Médecin chef de service
+
+NS – Neurochirurgie – « INV »
+
+Médecin chef de service
+
+NS – Unité d'évaluation préchirurgicale de l'épile
+
+Médecin adjoint agrégé resp. d’unité
+
+NS – Ophtalmologie – « INV »
+
+Médecin adjoint agrégé resp. d’unité
+
+NS – Policlinique de neurologie
+
+Médecin adjoint agrégé resp. d’unité
+
+NS – Policlinique de neurologie
+
+Médecin adjoint agrégé resp. d’unité
+
+NS – Unité d'ENMG simple
+
+Médecin adjoint agrégé resp. d’unité
+
+NS – Unité de myologie
+
+Médecin chef de service
+
+NS – Unité de neuropsychologie
+
+Médecin adjoint agrégé resp. d’unité
+
+NS – Ophtalmologie – « INV »
+
+Médecin adjoint agrégé
+
+NS – Neurologie – « INV »
+
+Médecin adjoint agrégé
+
+NS – Neurologie – « INV »
+
+Médecin adjoint agrégé
+
+NS – Neurologie – « INV »
+
+Médecin adjoint agrégé
+
+PS – Unité de psychopathologie morphologique
+
+Médecin chef de service
+
+PS – Gestion psychiatrie de liaison
+
+Médecin chef de service
+
+PS – Gestion de psychiatrie pénitentiaire
+
+Médecin adjoint agrégé resp. d’unité
+
+PS – Gestion psychiatrie adulte
+
+Médecin chef de service
+
+PS – Gestion secteur Jonction
+
+Médecin adjoint agrégé resp. d’unité
+
+PS – Gestion secteur 1 (Eaux-Vives)
+
+Médecin adjoint agrégé resp. d’unité
+
+PS – Gestion secteur Pâquis
+
+Médecin adjoint agrégé resp. d’unité
+
+PS – Gestion psychiatrie adulte
+
+Médecin adjoint agrégé
+
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+
+17.197
+17.198
+17.199
+17.200
+17.201
+17.202
+17.203
+17.204
+18.
+18.1
+19.
+19.1
+20.
+20.1
+20.2
+20.3
+20.4
+20.5
+20.6
+21.
+21.1
+
+PS – Gestion service abus de substances
+
+Médecin chef de service
+
+PS – Neuro-imagerie psychiatrique
+
+Médecin adjoint agrégé resp. d’unité
+
+PS – Gestion UPDM
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PS – Gestion unités hospitalières psyger
+
+Médecin adjoint agrégé
+
+PS – Consultation gynécologie psychosomatique et s
+
+Médecin adjoint agrégé
+
+PS – Gestion secteur Servette
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PS – Programme bipolaire
+
+Médecin adjoint agrégé
+
+PS – Unité de psychopathologie morphologique
+
+Médecin adjoint agrégé
+
+28
+28
+27
+27
+27
+27
+27
+27
+
+Clinique de Joli-Mont
+Médical
+
+Médecin-chef
+
+31
+
+Clinique genevoise de Montana
+Médical
+
+Médecin-chef
+
+31
+
+Fondation des services d’aide et de soins à domicile
+FSASD
+
+Directeur général
+
+FSASD
+
+Secrétaire général
+
+FSASD
+
+Directeur des systèmes d'information
+
+FSASD
+
+Directeur financier
+
+FSASD
+
+Directrice des pratiques professionnelles
+
+FSASD
+
+Directrice des ressources humaines
+
+31
+29
+27
+27
+27
+27
+
+Fondation pour les terrains industriels de Genève
+Direction
+
+Directeur
+
+31
 
 RSG
 
@@ -233,6 +2521,8 @@ vigueur
 09.05.2007
 09.05.2007
 23.07.2008
+18.12.2008
+14.01.2009
 
 28.11.2002
 06.11.2003
@@ -241,6 +2531,8 @@ vigueur
 01.06.2007
 01.06.2007
 01.10.2008
+01.01.2009
+01.01.2009
 
 Modifications et commentaires:
 1. n. : 13A-13F, 14/2;
@@ -270,3 +2562,5 @@ a. : 2/2, 5/3, 5A/2, 6, tableaux
 20. a. : 16
 21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
 22. n.t. : 11C
+23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
+24. n. : 13G, annexe; n.t. : 16/1b
