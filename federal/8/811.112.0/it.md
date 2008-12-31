@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordinanza del 27 giugno 2007 sui diplomi, la formazione, il perfezionamento e l'esercizio della professione nelle professioni mediche universitarie (Ordinanza sulle professioni mediche, OPMed)"
 short: "OPMed"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20070901-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sui diplomi, la formazione, il perfezionamento e
 l’esercizio della professione nelle professioni mediche
 universitarie
-del 27 giugno 2007 (Stato 1° settembre 2007)
+del 27 giugno 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoversi 2 e 3, 18 capoverso 3, 25 capoverso 2, 33 capoverso 3, 35
@@ -40,7 +40,7 @@ dente della commissione d’esame competente.
 4 Non è rilasciato alcun nuovo diploma in caso di perdita dello stesso o di modifiche
 
 dello stato civile. Può essere richiesto un duplicato o un facsimile al segretariato della
-Commissione delle professioni mediche, sezione Formazione. Il duplicato e il
+Commissione delle professioni mediche, sezione «Formazione». Il duplicato e il
 facsimile recano la firma del direttore dell’UFSP.
 Art. 2
 
@@ -122,44 +122,114 @@ per i chiropratici, dalla direttiva 89/48/CEE del Consiglio del 21 dicembre
 2I
 
 diplomi e i titoli di perfezionamento sono riconosciuti rispettivamente dalla
-Commissione delle professioni mediche, sezione Formazione, e dalla Commissione
-delle professioni mediche, sezione Perfezionamento.
+Commissione delle professioni mediche (MEBEKO), sezione «Formazione», e dalla
+MEBEKO, sezione «Perfezionamento».
 
-3 Per il riconoscimento di diplomi e di titoli di perfezionamento esteri, la Commis-
+3 Per il riconoscimento di diplomi e di titoli di perfezionamento esteri, la MEBEKO
 
-sione delle professioni mediche può richiedere presso il servizio estero competente un
-attestato che comprovi l’autenticità dei diplomi o dei titoli di perfezionamento
-rilasciati.
+può richiedere presso il servizio estero competente un attestato che comprovi
+l’autenticità dei diplomi o dei titoli di perfezionamento rilasciati.
 4 Se il diploma o il titolo di perfezionamento è stato rilasciato da uno Stato membro
 
-dell’UE o dell’AELS, la Commissione delle professioni mediche può richiedere
-inoltre presso il servizio estero competente un attestato che comprovi che si tratta di
-un diploma o di un titolo di perfezionamento previsto dalla relativa direttiva CE
-secondo l’allegato 4.
-Art. 5
+dell’UE o dell’AELS, la MEBEKO può richiedere inoltre presso il servizio estero
+competente un attestato che comprovi che si tratta di un diploma o di un titolo di
+perfezionamento previsto dalla relativa direttiva CE secondo l’allegato 4.
+Art. 53
 
-Banca dati della Commissione delle professioni mediche
+Banca dati della MEBEKO
 
-1 La Commissione delle professioni mediche raccoglie in una banca dati le informa-
+1 La MEBEKO registra in una banca dati i dati rilevanti relativi ai diplomi federali e ai
 
-zioni rilevanti sui diplomi federali e i diplomi riconosciuti, sui titoli federali di
-perfezionamento e i titoli di perfezionamento riconosciuti, nonché sugli attestati di
-equivalenza.
-2 Il DFI emana disposizioni dettagliate sulle informazioni contenute nella banca dati.
+diplomi riconosciuti, ai titoli di perfezionamento federali e riconosciuti e agli attestati
+di equivalenza.
+2 Il segretariato della sezione «Formazione» della MEBEKO raccoglie i seguenti dati
+
+riguardanti i titolari di un diploma federale, di un diploma estero riconosciuto o di un
+diploma equivalente secondo l’articolo 36 capoverso 3 LPMed:
+
+3
 
 2
+
+a.
+
+il cognome, il nome o i nomi, il cognome precedente o i cognomi precedenti;
+
+b.
+
+la data di nascita e il sesso;
+
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 26 nov. 2008 sugli esami LPMed, in vigore
+dal 1° gen. 2009 (RS 811.113.3).
 
 Diplomi, formazione, perfezionamento e esercizio della professione nelle
 professioni mediche universitarie
 
-Art. 6
+c.
+
+la lingua di corrispondenza;
+
+d.
+
+il luogo o i luoghi di attinenza e la cittadinanza o le cittadinanze;
 
 811.112.0
 
+e.
+
+il numero di assicurato AVS;
+
+f.
+
+un numero di identificazione univoco per le persone appartenenti alle professioni mediche (GLN4);
+
+g.
+
+l’indirizzo, il numero di telefono e l’indirizzo elettronico;
+
+h.
+
+i diplomi federali con data d’emissione e luogo di rilascio del diploma;
+
+i.
+
+i diplomi esteri riconosciuti secondo l’articolo 15 capoverso 1 LPMed con
+data d’emissione, luogo e Paese di rilascio del diploma, nonché la data di
+riconoscimento dello stesso da parte della MEBEKO;
+
+j.
+
+per i diplomi di cui all’articolo 36 capoverso 3 LPMed, gli attestati di equivalenza con data d’emissione, luogo e Paese di rilascio del diploma, nonché la
+data dell’attestato di equivalenza concesso dalla MEBEKO.
+
+3 Il segretariato della sezione «Perfezionamento» della MEBEKO raccoglie i seguenti
+
+dati riguardanti i titolari di un titolo di perfezionamento federale, di un titolo di
+perfezionamento riconosciuto oppure di un titolo di perfezionamento equivalente
+secondo l’articolo 36 capoverso 3 LPMed:
+a.
+
+i titoli di perfezionamento riconosciuti secondo l’articolo 21 capoverso 1
+LPMed con data d’emissione, luogo e Paese di rilascio, nonché la data di
+riconoscimento da parte della MEBEKO;
+
+b.
+
+per i titoli di perfezionamento di cui all’articolo 36 capoverso 3 LPMed,
+l’attestato di equivalenza con data d’emissione, luogo e Paese di rilascio del
+titolo di perfezionamento, nonché la data dell’attestato di equivalenza concesso dalla MEBEKO.
+
+4 I dati di cui ai capoversi 1 e 2 sono messi regolarmente e gratuitamente a disposi-
+
+zione del DFI per la gestione del registro delle professioni mediche universitarie
+conformemente agli articoli 51–54 LPMed.
+Art. 6
+
 Attestato di conformità alle direttive
 
-Su domanda del titolare di un diploma federale o di un titolo federale di perfezionamento, la Commissione delle professioni mediche rilascia un attestato in cui si
-conferma che il documento in questione è conforme alle direttive CE.
+Su domanda del titolare di un diploma federale o di un titolo federale di perfezionamento, la MEBEKO rilascia un attestato in cui si conferma che il documento in
+questione è conforme alle direttive CE.
+
 Art. 7
 
 Esame periodico dei cicli di studio riconosciuti in chiropratica
@@ -168,9 +238,19 @@ Esame periodico dei cicli di studio riconosciuti in chiropratica
 
 l’accreditamento dei cicli di studio riconosciuti in chiropratica rispondono ai requisiti
 di qualità stabiliti dalla LPMed. A tale scopo, paragona gli standard internazionali in
+4
+
+GLN è l’acronimo di Global Location Number.
+
+3
+
+811.112.0
+
+Professioni sanitarie
+
 materia di qualità con gli standard definiti conformemente alla LPMed dall’organo di
 accreditamento e di garanzia della qualità giusta l’articolo 7 capoverso 2 lettera a della
-legge dell’8 ottobre 19993 sull’aiuto alle università.
+legge dell’8 ottobre 19995 sull’aiuto alle università.
 2 L’esame ha luogo almeno ogni sette anni.
 
 Sezione 2: Formazione
@@ -192,29 +272,24 @@ universitarie.
 regolamento disciplina in particolare la composizione, l’organizzazione e la procedura decisionale del Consiglio svizzero di accreditamento.
 4 Le spese di esercizio del Consiglio svizzero di accreditamento sono finanziate dalla
 
-Confederazione sino all’entrata in vigore della legge concernente l'aiuto alle scuole
+Confederazione sino all’entrata in vigore della legge concernente l’aiuto alle scuole
 universitarie e il coordinamento nel settore delle scuole universitarie.
 5 Il DFI emana disposizioni d’esecuzione riguardanti i principi e la procedura di
 
 accreditamento dei cicli di studio, nonché gli standard qualitativi che concretizzano i
 criteri d’accreditamento specifici di ciascuna professione medica universitaria.
-
-3
-
-RS 414.20
-
-3
-
-811.112.0
 Art. 9
-
-Professioni sanitarie
 
 Istituzione di accreditamento dei cicli di studio internazionalmente
 riconosciuta
 
 Un’agenzia di accreditamento è ritenuta istituzione di accreditamento internazionalmente riconosciuta ai sensi dell’articolo 48 capoverso 1 LPMed se soddisfa in
 particolare i seguenti criteri:
+
+5
+
+4
+
 a.
 
 è stata autorizzata dalla competente autorità dello Stato che ne ospita la sede;
@@ -237,6 +312,12 @@ e.
 
 soddisfa gli standard usuali riconosciuti sul piano nazionale e internazionale
 in materia di controllo della qualità delle agenzie di accreditamento, a condizione che essi non contraddicano le disposizioni della LPMed.
+RS 414.20
+
+Diplomi, formazione, perfezionamento e esercizio della professione nelle
+professioni mediche universitarie
+
+811.112.0
 
 Sezione 3: Perfezionamento
 Art. 10
@@ -252,7 +333,7 @@ Accreditamento dei cicli di perfezionamento
 1 L’organo di accreditamento ai sensi dell’articolo 48 capoverso 2 LPMed è l’organo
 
 di accreditamento e di garanzia della qualità secondo l’articolo 7 della legge dell’8
-ottobre 19994 sull’aiuto alle università.
+ottobre 19996 sull’aiuto alle università.
 2 La domanda di accreditamento deve essere presentata entro due anni dalla scadenza
 
 del periodo di validità dell’accreditamento.
@@ -271,17 +352,6 @@ ditamento sono pubblicati in rete dall’istanza di accreditamento.
 
 lettera b LPMed, il DFI definisce gli standard di qualità in un’ordinanza.
 
-4
-
-4
-
-RS 414.20
-
-Diplomi, formazione, perfezionamento e esercizio della professione nelle
-professioni mediche universitarie
-
-811.112.0
-
 Sezione 4: Designazione ed esercizio della professione
 Art. 12
 
@@ -299,6 +369,17 @@ nelle designazioni elencate all’allegato 1 per la professione di medico, all�
 per la professione di dentista e all’allegato 3 per la professione di chiropratico.
 Possono anche essere usati sinonimi correnti, purché non diano adito a malintesi. I
 titoli di perfezionamento esteri riconosciuti possono essere utilizzati anche nel tenore
+
+6
+
+RS 414.20
+
+5
+
+811.112.0
+
+Professioni sanitarie
+
 e nella lingua nazionale dello Stato che li ha rilasciati, con menzione del Paese
 d’origine.
 3 I diplomi e i titoli di perfezionamento esteri che non sono stati riconosciuti secondo
@@ -340,12 +421,6 @@ perfezionamento rilasciati da Stati non membri dell’UE e dell’AELS
 
 titolo di perfezionamento rilasciato da uno Stato con cui la Svizzera non ha concluso
 un accordo sul riconoscimento reciproco possono esercitare liberamente la professione se:
-5
-
-811.112.0
-
-Professioni sanitarie
-
 a.
 
 insegnano in un ospedale nell’ambito di un ciclo di studio o di perfezionamento accreditato ed esercitano liberamente la professione in tale ospedale; o
@@ -353,15 +428,21 @@ insegnano in un ospedale nell’ambito di un ciclo di studio o di perfezionament
 b.
 
 esercitano la professione in uno studio medico situato in una regione in cui è
-provata l'insufficienza della copertura sanitaria e padroneggiano una lingua
+provata l’insufficienza della copertura sanitaria e padroneggiano una lingua
 nazionale.
 
 2 Per provare l’equivalenza professionale e istituzionale, le persone di cui all’articolo
 
 36 capoverso 3 LPMed presentano alla competente autorità cantonale di vigilanza un
-attestato di equivalenza della Commissione delle professioni mediche per il loro
-diploma o titolo di perfezionamento.
+attestato di equivalenza della MEBEKO per il loro diploma o titolo di perfezionamento.
 3 L’autorizzazione si estende unicamente all’attività concreta esercitata in un determinato ospedale o studio medico.
+
+6
+
+Diplomi, formazione, perfezionamento e esercizio della professione nelle
+professioni mediche universitarie
+
+811.112.0
 
 Sezione 5: Emolumenti
 Art. 15
@@ -372,34 +453,20 @@ esercitata dalla persona che esegue il lavoro.
 3 In casi motivati, l’autorità che decide può chiedere un congruo anticipo delle spese.
 4 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
 
-zioni dell’ordinanza generale dell’8 settembre 20045 sugli emolumenti.
+zioni dell’ordinanza generale dell’8 settembre 20047 sugli emolumenti.
 
 Sezione 6: Disposizioni finali
 Art. 16
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 ottobre 2001 6 sul perfezionamento e sul riconoscimento dei
+L’ordinanza del 17 ottobre 2001 8 sul perfezionamento e sul riconoscimento dei
 diplomi e dei titoli di perfezionamento delle professioni mediche è abrogata.
-
-5
-6
-
-6
-
-RS 172.041.1
-[RU 2002 1189 1403, 2004 3869]
-
-Diplomi, formazione, perfezionamento e esercizio della professione nelle
-professioni mediche universitarie
-
 Art. 17
-
-811.112.0
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 giugno 1995 7 sull’assicurazione malattie è modificata come
+L’ordinanza del 27 giugno 1995 9 sull’assicurazione malattie è modificata come
 segue:
 Art. 38
 ...
@@ -413,6 +480,20 @@ Art. 42
 ...
 Art. 43
 ...
+7
+8
+9
+
+RS 172.041.1
+[RU 2002 1189 1403, 2004 3869]
+RS 832.102. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+7
+
+811.112.0
+
+Professioni sanitarie
+
 Art. 44 cpv. 1 e 2
 ...
 Art. 18
@@ -436,17 +517,6 @@ essere adempiute le altre condizioni di perfezionamento previste dal programma
 applicabile.
 4 Chi ha svolto almeno due anni di perfezionamento computabili per il titolo di
 medico specialista in medicina generale e, per ogni anno di perfezionamento mancante, ha esercitato per due anni autonomamente e prevalentemente nell’ambito delle
-
-7
-
-RS 832.102. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-7
-
-811.112.0
-
-Professioni sanitarie
-
 cure di base, ottiene il titolo di medico specialista in «medicina generale» senza che
 sia adempiuta alcuna condizione supplementare.
 5 Chi ha svolto almeno tre anni di perfezionamento computabili per il titolo di medico
@@ -476,7 +546,6 @@ Art. 19
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2007.
-
 8
 
 Diplomi, formazione, perfezionamento e esercizio della professione nelle
@@ -489,7 +558,7 @@ Allegato 1
 
 Perfezionamento dei medici
 1. Specializzazioni secondo l’articolo 5
-della direttiva 93/16/CEE8 e relativa durata
+della direttiva 93/16/CEE10 e relativa durata
 anestesiologia
 
 6 anni
@@ -590,7 +659,7 @@ chirurgia pediatrica
 
 6 anni
 
-8
+10
 
 Cfr. Allegato 4 lett. A.
 
@@ -645,7 +714,7 @@ malattie infettive
 6 anni
 
 2. Specializzazione e relativa durata secondo gli articoli 30–41 della
-direttiva 93/16/CEE9 («Formazione specifica in medicina generale»)
+direttiva 93/16/CEE11 («Formazione specifica in medicina generale»)
 medico generico
 
 3 anni
@@ -679,7 +748,7 @@ medicina legale
 
 5 anni
 
-9
+11
 
 10
 
@@ -695,7 +764,7 @@ Allegato 2
 
 Perfezionamento dei dentisti
 1. Specializzazioni e durata secondo l’articolo 4
-della direttiva 78/686/CEE10
+della direttiva 78/686/CEE12
 ortodonzia
 
 4 anni
@@ -713,7 +782,7 @@ medicina dentaria ricostruttiva
 
 3 anni
 
-10
+12
 
 Cfr. Allegato 4 lett. B.
 
@@ -728,10 +797,10 @@ Allegato 3
 
 Perfezionamento dei chiropratici
 Specializzazioni e durata in chiropratica secondo la direttiva
-89/48/CEE11
+89/48/CEE13
 chiropratica specialistica
 
-11
+13
 
 12
 
@@ -976,30 +1045,27 @@ può essere consultato gratuitamente presso l’UFSP.
 
 16
 
+811.112.0
+
 Diplomi, formazione, perfezionamento e esercizio della professione nelle
 professioni mediche universitarie
 
-811.112.0
-
-Allegato 5
+Allegato 514
 (art. 15)
 
 Emolumenti
 Sono fissati gli emolumenti seguenti:
 1.
 
-2.
-
-3.
-
-Per il diploma federale:
+Per il diploma federale e l’iscrizione nella banca dati della
+MEBEKO:
 a. rilascio, incluso quello della tessera
 b. duplicato
 c. facsimile
 d. attestato di diploma
 e. rilascio separato della tessera
 
-Franchi
+franchi
 
 500
 150
@@ -1007,21 +1073,26 @@ Franchi
 50
 50
 
-Per il riconoscimento di diplomi esteri:
+2.
+
+Per il riconoscimento di diplomi esteri e l’iscrizione nella banca
+dati della MEBEKO:
 a. procedura secondo l’articolo 15 capoverso 1 LPMed,
 incluso il rilascio della tessera
-b. procedura secondo l’articolo 15 capoverso 4 LPMed
-c. duplicato
-d. facsimile
-e. rilascio separato della tessera
-
 680
+b. procedura secondo l’articolo 15 capoverso 4 LPMed
 680–790
+c. duplicato
 150
+d. facsimile
 500
+e. rilascio separato della tessera
 50
 
-Per il riconoscimento di titoli di perfezionamento esteri:
+3.
+
+Per il riconoscimento di titoli di perfezionamento esteri e
+l’iscrizione nella banca dati della MEBEKO:
 a. procedura secondo l’articolo 21 capoverso 1 LPMed
 b. procedura secondo l’articolo 21 capoverso 4 LPMed
 c. duplicato
@@ -1031,28 +1102,33 @@ d. facsimile
 680–790
 150
 500
+150
 
 4.
 
-Emissione di certificati di conformità alle direttive per i diplomi
-e i titoli di perfezionamento federali
+Per l’emissione di certificati di conformità alle direttive per i
+diplomi e i titoli di perfezionamento federali
 
 5.
 
-Emissione di attestati di equivalenza secondo l’articolo 36
-capoverso 3 LPMed
+Per l’emissione di certificati di equivalenza secondo
+l’articolo 36 capoverso 3 LPMed e l’iscrizione nella banca
+dati della MEBEKO:
 
 680–790
 
+Per le decisioni conformemente al combinato disposto degli
+articoli 28 e 47 capoverso 2 LPMed
+
+10 000–50 00
+0
+
 6.
 
-Decisioni conformemente al combinato disposto degli articoli 28
-e 47 capoverso 2 LPMed
+14
 
-10 000–
-50 000
-
-150
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 26 nov. 2008 sugli esami LPMed, in vigore
+dal 1° gen. 2009 (RS 811.113.3).
 
 17
 
