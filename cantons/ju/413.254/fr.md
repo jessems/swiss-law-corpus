@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.254"
 title: "Ordonnance sur les conditions d’engagement et de rémunération des maîtres aux écoles professionnelles"
 lang: "fr"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/48976/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/48978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9245"
 format: "pdf"
 ---
@@ -24,9 +24,9 @@ arrête :
 SECTION 1 : Champ d‘application
 Ecoles et cours
 
-Article premier 1 La présente ordonnance s'applique à toutes les écoles
-professionnelles reconnues par le Département de l'Economie publique
-(dénommé ci-après "Département").
+Article premier 1 La présente ordonnance s'applique à toutes les
+écoles professionnelles reconnues par le Département de l'Economie
+publique (dénommé ci-après "Département").
 2
 
 Sont assimilées aux écoles professionnelles :
@@ -37,8 +37,8 @@ b) les institutions du perfectionnement professionnel remplissant les
 conditions de subventionnement.
 3
 
-L'ordonnance n'est pas applicable aux établissements d'enseignement
-supérieur à caractère technique ou économique.
+L'ordonnance n'est pas applicable aux établissements
+d'enseignement supérieur à caractère technique ou économique.
 Directeurs,
 suppléants,
 maîtres
@@ -61,18 +61,18 @@ facultatif donné dans les écoles professionnelles.
 
 413.254
 
-SECTION 2 : Définitions; conditions d'engagement des directeurs et
-des maîtres
+SECTION 2 : Définitions; conditions d'engagement des directeurs
+et des maîtres
 Directeur
 
 Art. 4 1 Dans chaque école, le directeur est responsable :
-− du respect des programmes et de la qualité de l'enseignement;
-− de l'organisation de l'école et de sa gestion.
+du respect des programmes et de la qualité de l'enseignement;
+de l'organisation de l'école et de sa gestion.
 2
 
-Sous réserve d'exception accordée par le Département sur proposition
-de la commission d'école et du Service de la formation professionnelle, il
-dispense au moins dix leçons d'enseignement.
+Sous réserve d'exception accordée par le Département sur
+proposition de la commission d'école et du Service de la formation
+professionnelle, il dispense au moins dix leçons d'enseignement.
 3
 
 Pour le surplus, la fonction de directeur est définie dans un cahier des
@@ -83,8 +83,8 @@ permanent
 Art. 5 1 En règle générale, seules les personnes disposant d'une
 formation de base appropriée répondant aux exigences fixées à l'article
 30 de l'ordonnance fédérale du 7 novembre 1979 sur la formation
-professionnelle (ci-après "ordonnance fédérale")2) peuvent être nommées
-comme maîtres permanents.
+professionnelle (ci-après "ordonnance fédérale")2) peuvent être
+nommées comme maîtres permanents.
 2
 
 Les maîtres de pratique et les maîtres de gymnastique et de sport
@@ -94,8 +94,9 @@ Maître de
 pratique
 
 Art. 6 1 Le maître de pratique, en atelier, laboratoire ou bureau
-technique d'une école de métiers ou d'arts appliqués, forme les apprentis
-dans les disciplines prévues par le règlement fédéral d'apprentissage.
+technique d'une école de métiers ou d'arts appliqués, forme les
+apprentis dans les disciplines prévues par le règlement fédéral
+d'apprentissage.
 2
 
 Le maître de pratique doit être titulaire de la maîtrise fédérale dans les
@@ -109,10 +110,10 @@ exigences de l'article 30 de l'ordonnance fédérale.
 4
 
 Dans les professions où la maîtrise fédérale n'existe pas, le maître de
-pratique doit justifier d'une pratique d'atelier ou de bureau technique d'au
-moins huit années après l'obtention du certificat fédéral de capacité; pour
-le maître de pratique en bureau technique, la durée des études de
-technicien et ou d'ingénieur ETS est prise en considération.
+pratique doit justifier d'une pratique d'atelier ou de bureau technique
+d'au moins huit années après l'obtention du certificat fédéral de
+capacité; pour le maître de pratique en bureau technique, la durée des
+études de technicien et ou d'ingénieur ETS est prise en considération.
 
 2
 
@@ -122,15 +123,16 @@ Maître de
 gymnastique et
 de sport
 
-Art. 7 Pour être nommé maître permanent, le maître de gymnastique et
-de sport doit satisfaire aux exigences fixées à l'article 9 de l'ordonnance
-fédérale du 14 juin 1976 sur l'enseignement de la gymnastique et des
-sports dans les écoles professionnelles3).
+Art. 7 Pour être nommé maître permanent, le maître de gymnastique
+et de sport doit satisfaire aux exigences fixées à l'article 9 de
+l'ordonnance fédérale du 14 juin 1976 sur l'enseignement de la
+gymnastique et des sports dans les écoles professionnelles3).
 
 Postulant
 
-Art. 8 1 Le postulant ne pouvant justifier d'une formation suffisante n'est
-éligible que s'il s'engage à la compléter dans les délais les meilleurs.
+Art. 8 1 Le postulant ne pouvant justifier d'une formation suffisante
+n'est éligible que s'il s'engage à la compléter dans les délais les
+meilleurs.
 2
 
 Le postulant est engagé à titre provisoire jusqu'à l'obtention du titre
@@ -162,8 +164,8 @@ d'école.
 
 Auxiliaires
 
-Art. 12 1 Au début de chaque semestre, le directeur établit le nombre de
-leçons qui exigent la collaboration de maîtres auxiliaires.
+Art. 12 1 Au début de chaque semestre, le directeur établit le nombre
+de leçons qui exigent la collaboration de maîtres auxiliaires.
 2
 
 Il définit le nombre de leçons attribuées à chacun.
@@ -176,6 +178,10 @@ Art. 13 Est éligible au poste de directeur ou de suppléant toute
 personne remplissant les conditions d'engagement d'un maître
 permanent.
 
+3
+
+413.254
+
 Maîtres
 permanents
 
@@ -183,10 +189,6 @@ Art. 14 Est éligible au poste de maître permanent toute personne
 remplissant les conditions fixées à l'article 5 de la présente ordonnance
 et enseignant à temps complet ou à temps partiel, mais pas moins de
 quatorze leçons.
-
-3
-
-413.254
 
 Autorité apte à
 nommer
@@ -198,8 +200,8 @@ proposition de la commission d'école au Département.
 Maîtres
 auxiliaires
 
-Art. 16 1 Le maître auxiliaire est engagé sur proposition du directeur par
-la commission d'école sur la base d'un contrat de travail.
+Art. 16 1 Le maître auxiliaire est engagé sur proposition du directeur
+par la commission d'école sur la base d'un contrat de travail.
 2
 
 Les parties au contrat sont le maître auxiliaire d'une part et le Service
@@ -223,9 +225,10 @@ métiers ou d'arts
 appliqués
 
 Art. 17 1 Sont éligibles aux écoles professionnelles artisanales et aux
-écoles de métiers ou d'arts appliqués les personnes titulaires du diplôme
-de l'Institut suisse de pédagogie pour la formation professionnelle ainsi
-que celles qui justifient d'une formation équivalente.
+écoles de métiers ou d'arts appliqués les personnes titulaires du
+diplôme de l'Institut suisse de pédagogie pour la formation
+professionnelle ainsi que celles qui justifient d'une formation
+équivalente.
 
 b) éligibilité aux
 écoles
@@ -234,17 +237,30 @@ commerciales
 
 Art. 18 Sont éligibles aux écoles professionnelles commerciales les
 personnes justifiant d'une formation universitaire complète ou d'une
-formation jugée équivalente et au bénéfice d'une formation pédagogique.
+formation jugée équivalente et au bénéfice d'une formation
+pédagogique.
 
 2
 
-Les maîtres de pratique et les maîtres de gymnastique et de sport sont
-éligibles pour autant qu'ils répondent aux conditions des articles 6 et 7.
+Les maîtres de pratique et les maîtres de gymnastique et de sport
+sont éligibles pour autant qu'ils répondent aux conditions des articles 6
+et 7.
 
-SECTION 5 : Période de fonction; réélection, démission,
-suppression de fonction
+4
+
+413.254
+
+SECTION 5 :
+
 Durée des
 fonctions
+
+Période de fonction;
+suppression de fonction
+
+réélection,
+
+démission,
 
 Art. 19 1 La période de fonction des directeurs, des suppléants et des
 maîtres permanents est de six ans. La première période a débuté le 1er
@@ -255,19 +271,14 @@ Les directeurs, les suppléants et les maîtres permanents nommés en
 cours de période exercent leurs fonctions jusqu'à la fin de celle-ci.
 3
 
-Durant la première année de l'engagement, considérée comme période
-probatoire, les rapports de service peuvent être résiliés dans le délai de
-trente jours pour la fin d'un mois.
-
-4
-
-413.254
-
+Durant la première année de l'engagement, considérée comme
+période probatoire, les rapports de service peuvent être résiliés dans le
+délai de trente jours pour la fin d'un mois.
 Réélection, nonréélection
 
-Art. 20 1 A l'expiration de la période, les directeurs, les suppléants et les
-maîtres permanents sont en principe reconduits automatiquement dans
-leurs fonctions.
+Art. 20 1 A l'expiration de la période, les directeurs, les suppléants et
+les maîtres permanents sont en principe reconduits automatiquement
+dans leurs fonctions.
 2
 
 En cas de non-réélection, l'intéressé en est avisé au moins six mois à
@@ -285,8 +296,8 @@ Art. 22 En cas de suppression de la fonction, l'article 46 de la loi du 26
 octobre 1978 sur le statut des magistrats et fonctionnaires de la
 République et Canton du Jura5) est applicable par analogie pour le
 domaine des écoles professionnelles.
-SECTION 6 : Droits et devoirs des directeurs, des suppléants et des
-maîtres
+SECTION 6 : Droits et devoirs des directeurs, des suppléants et
+des maîtres
 
 Domicile
 
@@ -296,7 +307,6 @@ tenus d'élire domicile dans le Canton.
 
 Cette exigence
 Gouvernement.
-Perfectionnement
 
 peut
 
@@ -310,15 +320,21 @@ par
 
 le
 
+5
+
+413.254
+
+Perfectionnement
+
 Art. 24 1 Les directeurs, suppléants et les maîtres permanents sont
 tenus de fréquenter les cours de perfectionnement obligatoires à teneur
 de la législation ou déclarés comme tels par le Département.
 2
 
 Les directeurs, suppléants et les maîtres permanents peuvent
-demander des congés pour des cours de perfectionnement professionnel
-facultatifs; le Département, d'entente avec le Service du personnel, règle
-les conditions de ces congés.
+demander des congés pour des cours de perfectionnement
+professionnel facultatifs; le Département, d'entente avec le Service du
+personnel, règle les conditions de ces congés.
 Programme
 d'enseignement
 
@@ -335,11 +351,6 @@ l'école
 
 Art. 26 1 Le maître est tenu de participer à toute activité qui concourt à
 la vie culturelle, pédagogique, sportive et administrative de l'école.
-
-5
-
-413.254
-
 2
 
 Lorsqu'un maître est chargé d'une tâche particulière d'intérêt pour
@@ -374,11 +385,17 @@ durée des leçons
 Art. 29 1 L'horaire hebdomadaire complet d'un maître permanent de
 branches générales ou de branches techniques est de vingt-six leçons
 de 45 minutes.12)
+
+6
+
+413.254
+
 2
 
 L'enseignement pratique dans les ateliers des écoles professionnelles
-et de métiers ou d'arts appliqués fait l'objet d'une réglementation spéciale
-soumise à l'approbation du Service de la formation professionnelle.
+et de métiers ou d'arts appliqués fait l'objet d'une réglementation
+spéciale soumise à l'approbation du Service de la formation
+professionnelle.
 3
 
 L’horaire hebdomadaire complet d’un enseignant dans une école
@@ -387,21 +404,30 @@ Leçons
 supplémentaires
 
 Art. 30 1 Le directeur de l'école peut, d'entente avec le maître
-permanent de branches générales ou de branches techniques assumant
-un horaire complet, attribuer à celui-ci jusqu'à quatre leçons
+permanent de branches générales ou de branches techniques
+assumant un horaire complet, attribuer à celui-ci jusqu'à quatre leçons
 hebdomadaires supplémentaires.
 2
 
-L'accord du Service de la formation professionnelle doit être requis pour
-attribuer un nombre de leçons supplémentaires dépassant cette limite.
+L'accord du Service de la formation professionnelle doit être requis
+pour attribuer un nombre de leçons supplémentaires dépassant cette
+limite.
 Allégement
 partiel pour
 raison d'âge
 
-Art. 31 Le maître permanent assumant un horaire complet, bénéficie,
-dès l'année scolaire qui suit celle de ses cinquante ans, d'un allégement
-de deux leçons sur son horaire hebdomadaire.
+Art. 3114) 1 Dès le début de l'année scolaire qui suit celle au cours de
+laquelle ils atteignent l'âge de 50 ans, les enseignants du Centre
+jurassien d'enseignement et de formation soumis à la présente
+ordonnance à programme complet bénéficient d'un allégement de leur
+programme de deux leçons hebdomadaires.
+2
 
+Dans les mêmes circonstances, les enseignants au bénéfice d'un
+programme à temps partiel correspondant au moins au 25 pour cent
+d'un temps plein ont droit à un allégement proportionnel équivalent. Ils
+bénéficient à cet effet d'un crédit annuel exprimé en leçons, les
+fractions de leçons étant arrondies vers le bas.
 Occupation
 accessoire
 
@@ -409,61 +435,57 @@ Art. 32 Après consultation de la commission d'école, le Département
 peut interdire aux directeurs, suppléants et maîtres permanents de se
 livrer à des occupations accessoires qui pourraient porter atteinte à la
 qualité de leur travail réglementaire.
-
-6
-
-413.254
-
 SECTION 7 : Traitements
+
 Généralités
 
-Art. 33 Les maîtres permanents des écoles professionnelles, de métiers
-ou d'arts appliqués sont rémunérés par le Canton. Le traitement est
-composé :
+Art. 33 Les maîtres permanents des écoles professionnelles, de
+métiers ou d'arts appliqués sont rémunérés par le Canton. Le traitement
+est composé :
 a) du traitement de base (traitement de base initial, augmentations
 annuelles, suppléments de traitement);
 b) des allocations sociales.
-
-Traitement des
-directeurs
-
-Art. 34 Les fonctions de directeur dans les écoles professionnelles sont
-rangées, conformément au décret du 6 décembre 1978 concernant le
-traitement des magistrats et fonctionnaires de la République et Canton
-du Jura6), dans les classes suivantes :
-− Ecoles professionnelles artisanales et écoles
-professionnelles supérieures :
-
-classes 16-19
-
-− Ecoles professionnelles commerciales et écoles
-professionnelles supérieures :
-
-classes 16-19
-
-− Ecoles de métiers ou d'arts appliqués et écoles
-professionnelles supérieures :
-
-classes 16-19
-
-− Ecoles professionnelles, écoles de métiers ou
-d'arts appliqués et écoles professionnelles
-réunies :
-
-classes 16-20
 
 7
 
 413.254
 
 Traitement des
+directeurs
+
+Traitement des
 maîtres
 a) échelle
 
-Art. 35 1 Les maîtres permanents des écoles professionnelles, des
-écoles de métiers ou d'arts appliqués sont rétribués selon l'échelle de
-traitement suivante, en fonction des critères de classification cités à
-l'article 36.
+Art. 34 Les fonctions de directeur dans les écoles professionnelles
+sont rangées, conformément au décret du 6 décembre 1978
+concernant le traitement des magistrats et fonctionnaires de la
+République et Canton du Jura6), dans les classes suivantes :
+Ecoles professionnelles artisanales et écoles
+professionnelles supérieures :
+
+classes 16-19
+
+Ecoles professionnelles commerciales et écoles
+professionnelles supérieures :
+
+classes 16-19
+
+Ecoles de métiers ou d'arts appliqués et écoles
+professionnelles supérieures :
+
+classes 16-19
+
+Ecoles professionnelles, écoles de métiers ou
+d'arts appliqués et écoles professionnelles
+réunies :
+
+classes 16-20
+
+Art. 35 1 Les maîtres permanents du Centre jurassien d'enseignement
+et de formation soumis à la présente ordonnance sont rétribués selon
+l'échelle des traitements suivante, en fonction des critères de
+classification cités à l'article 36.
 Annuités Classe III C
 
 Classe III B
@@ -476,162 +498,165 @@ Classe I
 
 0
 
-35'908
+66 307.45
 
-38'010
+70 131.90
 
-40'518
+74 694.85
 
-43'637
+80 370.05
 
-48'586
+89 372.80
 
 1
 
-37'433
+69 081.25
 
-39'637
+73 092.60
 
-42'213
+77 778.65
 
-45'468
+83 699.90
 
-50'417
+92 705.00
 
 2
 
-38'959
+71 858.35
 
-41'264
+76 052.10
 
-43'908
+80 862.35
 
-47'298
+87 029.85
 
-52'247
+96 033.75
 
 3
 
-40'484
+74 632.20
 
-42'891
+79 011.65
 
-45'603
+83 946.10
 
-49'129
+90 360.85
 
-54'078
+99 365.90
 
 4
 
-42'010
+77 409.40
 
-44'518
+81 972.30
 
-47'298
+87 029.85
 
-50'959
+93 690.80
 
-55'909
+102 695.85
 
 5
 
-43'535
+80 183.15
 
-46'146
+84 932.95
 
-48'993
+90 113.60
 
-52'790
+97 020.65
 
-57'739
+106 026.85
 
 6
 
-45'061
+82 960.30
 
-47'773
+87 894.75
 
-50'688
+93 198.45
 
-54'621
+100 352.80
 
-59'570
+109 356.75
 
 7
 
-46'586
+85 734.15
 
-49'400
+90 854.30
 
-52'383
+96 282.20
 
-56'451
+103 681.60
 
-61'400
+112 686.65
 
 8
 
-48'112
+88 510.15
 
-51'027
+93 815.00
 
-54'078
+99 365.90
 
-58'282
+107 013.75
 
-63'231
+116 017.65
 
-er
+1er supplément
 
 9
 
-51'163
+94 061.15
 
-54'282
+99 736.30
 
-57'468
+105 532.25
 
-61'943
+113 674.65
 
-66'892
+122 677.50
 
-e
+2e supplément
 
 10
 
-54'214
+99 612.10
 
-57'536
+105 656.50
 
-60'858
+111 699.80
 
-65'604
+120 334.45
 
-70'554
+129 340.65
 
-e
+8
+
+413.254
+3e supplément
 
 11
 
-55'740
+102 389.20
 
-59'163
+108 616.05
 
-62'553
+114 783.50
 
-67'435
+123 666.65
 
-74'215
+132 671.05
 
-1 supplément
-2 supplément
-3 supplément
-
-e
-
-- Traitements de base sans allocations sociales et sans 13 traitement
-- Les traitements de base correspondent à un indice de 106,2 points.
+Traitements annuels de base sans allocations sociales et sans 13e
+traitement.
+Ces traitements annuels de base s'entendent à l'indice 102.6 des prix
+à la consommation (base de référence de 100 points de décembre
+2005).
+A compter du 1er janvier 2009, les montants de l'échelle des
+traitements 2009 sont réduits de 0,75 %, à l'exclusion de la classe de
+traitement I.14)
 2
 
 Ces traitements s'entendent pour un horaire d'enseignement complet;
@@ -641,51 +666,50 @@ b) classification
 
 Art. 36 1 Les critères de classification sont :
 Classe III C
-− maître de sténographie, de dactylographie ou de technique de bureau
+maître de sténographie, de dactylographie ou de technique de bureau
 avec, pour une de ces branches, un diplôme reconnu par l'Etat;
-− maître de pratique titulaire du certificat fédéral de capacité.
+maître de pratique titulaire du certificat fédéral de capacité.
 Classe III B
-− maître de sténographie, de dactylographie ou de technique de bureau
+maître de sténographie, de dactylographie ou de technique de bureau
 avec, pour deux de ces branches, un diplôme reconnu par l'Etat;
-− maître de pratique titulaire du diplôme de maîtrise, du diplôme de
+maître de pratique titulaire du diplôme de maîtrise, du diplôme de
 contremaître ou du diplôme de technicien ET.
-
-8
-
-413.254
-
 Classe III A
-− maître de sténographie, de dactylographie et de technique de bureau
+maître de sténographie, de dactylographie et de technique de bureau
 avec, pour chacune de ces branches, un diplôme reconnu par l'Etat;
-− maître de pratique occupant la fonction de chef d'atelier et titulaire du
+maître de pratique occupant la fonction de chef d'atelier et titulaire du
 diplôme de maîtrise, de contremaître ou de technicien ET;
-− maître de pratique titulaire du diplôme d'ingénieur ETS;
-− maître titulaire du brevet fédéral 1 d'éducation physique, maître titulaire
-du diplôme de maître de sport de l'école fédérale de gymnastique et de
-sport.
+maître de pratique titulaire du diplôme d'ingénieur ETS;
+maître titulaire du brevet fédéral 1 d'éducation physique, maître
+titulaire du diplôme de maître de sport de l'école fédérale de
+gymnastique et de sport.
 Classe II
-− maître titulaire du diplôme fédéral de maître professionnel;
-− maître de pratique ingénieur ETS avec responsabilité particulière en
+maître titulaire du diplôme fédéral de maître professionnel;
+maître de pratique ingénieur ETS avec responsabilité particulière en
 pratique (responsable de section) et/ou enseignement théorique d'au
 moins huit leçons hebdomadaires;
-− maître titulaire du brevet secondaire;
-− maître titulaire du brevet fédéral II d'éducation physique.
+
+9
+
+413.254
+maître titulaire du brevet secondaire;
+maître titulaire du brevet fédéral II d'éducation physique.
 Classe I
-− maître titulaire d'un doctorat, d'une licence ou du titre d'ingénieur
+maître titulaire d'un doctorat, d'une licence ou du titre d'ingénieur
 diplômé EPF, avec, en plus, un brevet pédagogique reconnu.
 2
 
 Le Service de la formation professionnelle statuera sur l'équivalence à
-reconnaître aux formations et aux titres ne correspondant pas à l'une des
-définitions des classes I à III C indiquées ci-dessus. Pour l'enseignement
-de la gymnastique et du sport, le préavis de l'inspecteur cantonal
-d'éducation physique est requis.
+reconnaître aux formations et aux titres ne correspondant pas à l'une
+des définitions des classes I à III C indiquées ci-dessus. Pour
+l'enseignement de la gymnastique et du sport, le préavis de l'inspecteur
+cantonal d'éducation physique est requis.
 3
 
 Les maîtres postulants, au sens de l'article 8, seront, jusqu'à la fin du
 semestre scolaire au cours duquel ils obtiendront le titre requis, rangés
-dans la classe de traitement immédiatement inférieure pour leur montant
-à celle attribuée à leur poste.
+dans la classe de traitement immédiatement inférieure pour leur
+montant à celle attribuée à leur poste.
 Augmentations
 annuelles
 
@@ -694,34 +718,39 @@ annuelles dont la première est versée dès le début de la deuxième
 année de service.
 2
 
-Les années de service effectuées dans les écoles publiques suisses ou
-subventionnées par l'Etat, dont les programmes sont équivalents à ceux
-de l'enseignement professionnel, seront comptées en totalité.
+Les années de service effectuées dans les écoles publiques suisses
+ou subventionnées par l'Etat, dont les programmes sont équivalents à
+ceux de l'enseignement professionnel, seront comptées en totalité.
 3
 
 Sur proposition de la commission d'école, le Service de la formation
 professionnelle peut prendre en considération, entièrement ou
 partiellement, les années de service dans d'autres établissements
 scolaires ou entreprises privées.
-
-9
-
-413.254
-
 Suppléments de
 traitement
 
 Art. 38 1 Les maîtres permanents recevront les suppléments de
 traitement suivants :
-a) un premier supplément correspondant à deux allocations
+a)
+
+b)
+c)14)
+
+un premier supplément correspondant à deux allocations
 d'ancienneté sera versé, après 8 années de service, aux maîtres
 âgés de 35 ans révolus;
-b) le deuxième supplément, égal à deux allocations d'ancienneté, sera
-dû, après 12 années de service, aux maîtres âgés de 40 ans révolus;
-c) le troisième supplément, correspondant à deux allocations
-d'ancienneté pour la classe 1 et à une allocation d'ancienneté pour
-les classes II, III A à III C sera versé, après 15 années de service, aux
-maîtres âgés de 45 ans révolus.
+le deuxième supplément, égal à deux allocations d'ancienneté,
+sera dû, après 12 années de service, aux maîtres âgés de 40 ans
+révolus;
+le troisième supplément correspondant à une allocation
+d'ancienneté sera versé, après 15 années de service, aux maîtres
+âgés de 45 ans révolus.
+
+10
+
+413.254
+
 2
 
 Le droit aux suppléments de traitement prend naissance au début du
@@ -730,17 +759,17 @@ nombre d'années de service requis.
 Enseignement
 supplémentaire
 
-Art. 39 Les dispositions de la loi du 9 novembre 1978 sur les traitements
-des membres du corps enseignant7) sont applicables par analogie à la
-rétribution des leçons supplémentaires données par les maîtres
-permanents.
+Art. 39 Les dispositions de la loi du 9 novembre 1978 sur les
+traitements des membres du corps enseignant7) sont applicables par
+analogie à la rétribution des leçons supplémentaires données par les
+maîtres permanents.
 
 Traitement pour
 les cours de
 perfectionnement
 
-Art. 40 Le montant de la rétribution des maîtres dispensant des cours de
-perfectionnement est fixé par le Département d'entente avec le
+Art. 40 Le montant de la rétribution des maîtres dispensant des cours
+de perfectionnement est fixé par le Département d'entente avec le
 Département des Finances et de la Police et le Département de la
 Justice et de l'Intérieur.
 
@@ -757,15 +786,15 @@ Traitement après
 décès
 
 Art. 42 Les dispositions de la loi du 9 novembre 1978 sur le traitement
-des membres du corps enseignant sont applicables par analogie pour ce
-qui concerne le droit au traitement après décès.
+des membres du corps enseignant sont applicables par analogie pour
+ce qui concerne le droit au traitement après décès.
 
 Allocations
 sociales
 
 Art. 43 Le montant des allocations de famille et de celles pour enfants
-est déterminé d'après les dispositions du décret du 6 décembre 1978 sur
-les traitements des membres du corps enseignant9).
+est déterminé d'après les dispositions du décret du 6 décembre 1978
+sur les traitements des membres du corps enseignant9).
 
 Caisse de
 pensions
@@ -775,28 +804,27 @@ de la République et Canton du Jura est déterminée par le décret du 12
 février 1981 sur la Caisse de pensions de la République et Canton du
 Jura10).
 
-10
-
-413.254
-
 Assuranceaccidents
 
-Art. 45 L'assurance contre les accidents est réglée par la loi fédérale du
-20 mars 1981 sur l'assurance-accidents (LAA)11) et ses dispositions
+Art. 45 L'assurance contre les accidents est réglée par la loi fédérale
+du 20 mars 1981 sur l'assurance-accidents (LAA)11) et ses dispositions
 d'application.
 
 Droit supplétif
 
-Art. 46 Les dispositions de la loi du 9 novembre 1978 sur les traitements
-des membres du corps enseignant sont applicables par analogie aux
-matières non réglées par la présente ordonnance.
-SECTION 8 : Dispositions finales
+Art. 46 Les dispositions de la loi du 9 novembre 1978 sur les
+traitements des membres du corps enseignant sont applicables par
+analogie aux matières non réglées par la présente ordonnance.
 
+11
+
+413.254
+
+SECTION 8 : Dispositions finales
 Clause
 abrogatoire
 
-Art. 47
-L'ordonnance du 6 décembre 1978 sur les conditions
+Art. 47 L'ordonnance du 6 décembre 1978 sur les conditions
 d'engagement et de rémunération des maîtres aux écoles
 professionnelles artisanales et commerciales et l'arrêté du
 Gouvernement du 1er juillet 1980 concernant la classification des
@@ -810,6 +838,19 @@ Art. 48 Les modifications éventuelles de traitements des maîtres aux
 écoles professionnelles, découlant des dispositions de la présente
 ordonnance, seront applicables dès le 1er janvier 1985.
 
+Disposition
+transitoire
+relative aux
+suppléments de
+traitement
+
+Art. 48a15) Sous réserve de modification du taux d'occupation, le
+salaire nominal acquis à l'entrée en vigueur de la présente modification
+des articles 35, alinéa 1, et 38, alinéa 1, lettre c, est garanti. La
+réduction de salaire engendrée par la présente modification est opérée
+par compensation sur le renchérissement. Au besoin, cette réduction
+est opérée sur plusieurs années.
+
 Entrée en
 vigueur
 
@@ -821,27 +862,29 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Roger Jardin
 Le chancelier : Joseph Boinay
 
-11
-
-413.254
-
 1)
+2)
+3)
+4)
+
+5)
+6)
 
 RSJU 413.11
 RS 412.101
-3)
 RS 415.022
-4)
 Nouvelle teneur selon le ch. I de l'ordonnance du 4 décembre 1984, en vigueur
-er
-depuis le 1 janvier 1985
-5)
+depuis le 1er janvier 1985
 RSJU 173.11
-6)
 RSJU 173.411
+
+12
+
+413.254
+
 7)
+
 RSJU 410.251
-8)
 RSJU 410.252.5
 9)
 RSJU 410.251.1
@@ -851,12 +894,16 @@ RSJU 173.51
 RS 832.20
 12)
 Nouvelle teneur selon le ch. l de l’ordonnance du 10 septembre 2002, en vigueur
-er
-depuis le 1 août 2002
+depuis le 1er août 2002
 13)
-er
-Introduit par le ch. l de l’ordonnance du 10 septembre 2002, en vigueur depuis le 1
-août 2002
-2)
+Introduit par le ch. l de l’ordonnance du 10 septembre 2002, en vigueur depuis le
+1er août 2002
+14)
+Nouvelle teneur selon le ch. l de l’ordonnance du 16 décembre 2008, en vigueur
+depuis le 1er janvier 2009
+15)
+Introduit par le ch. l de l’ordonnance du 16 décembre 2008, en vigueur depuis le 1er
+janvier 2009
+8)
 
-12
+13
