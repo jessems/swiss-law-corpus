@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF)"
 short: "OPersTF"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20080701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale del Tribunale federale
 172.220.114
 
 (OPersTF)
-del 27 agosto 2001 (Stato 1° luglio 2008)
+del 27 agosto 2001 (Stato 1° gennaio 2009)
 
 Il Tribunale federale svizzero,
 visto l’articolo 37 capoverso 2 della legge federale del 24 marzo 20001 sul personale
@@ -114,8 +114,6 @@ Servizio medico e provvedimenti d’integrazione8
 1 Il Tribunale federale designa un servizio medico responsabile degli accertamenti
 
 medici e delle misure di medicina del lavoro.
-2 Nel caso di impedimento al lavoro dovuto a malattia o infortunio dell’impiegato, si
-ricorrerà a tutte le possibilità sensate e opportune per reintegrare la persona interes-
 
 7
 8
@@ -130,7 +128,9 @@ Personale del Tribunale federale
 
 172.220.114
 
-sata nel mondo del lavoro (provvedimenti d’integrazione). Nell’effettuare gli accertamenti possono essere coinvolti servizi specializzati idonei.9
+2 Nel caso di impedimento al lavoro dovuto a malattia o infortunio dell’impiegato, si
+ricorrerà a tutte le possibilità sensate e opportune per reintegrare la persona interessata nel mondo del lavoro (provvedimenti d’integrazione). Nell’effettuare gli accertamenti possono essere coinvolti servizi specializzati idonei.9
+
 Art. 5
 
 Responsabilità familiari e impegni sociali
@@ -516,11 +516,11 @@ Stipendio in caso di occupazione a tempo parziale
 
 1 Lo stipendio, l’indennità di residenza e gli assegni degli impiegati a tempo parziale
 
-corrispondono al loro tasso d’occupazione.
+corrispondono al loro tasso d’occupazione. Sono fatti salvi gli articoli 36 e 36a.13
 2 Se l’impiego è irregolare, si può convenire con gli impiegati un salario giornaliero,
 
 medio oppure orario.
-Art. 2513
+Art. 2514
 
 Evoluzione dello stipendio
 (art. 15 LPers)
@@ -595,11 +595,13 @@ tre per cento in caso di prestazioni eccellenti.
 6 Se i crediti attribuiti al datore di lavoro non sono sufficienti, gli aumenti previsti
 
 sono ridotti in modo corrispondente.
-
 13
+14
 
 8
 
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5957).
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
 
@@ -629,15 +631,14 @@ Versamento
 (art. 15 LPers)
 
 Lo stipendio è versato in tredici parti.
-Art. 2814
+Art. 2815
 
 Indennità di residenza
 (art. 15 LPers)
 
 È versata l’indennità di residenza corrispondente a quella stabilita dal Consiglio
 federale per i rispettivi luoghi di servizio.
-
-Art. 2915
+Art. 2916
 
 Compensazione del rincaro e aumento reale dello stipendio
 (art. 16 LPers)
@@ -646,8 +647,9 @@ Compensazione del rincaro e aumento reale dello stipendio
 
 stipendio corrispondenti a quelli stabiliti dal Consiglio federale per il personale
 dell’amministrazione generale della Confederazione.
-2 L’indennità di residenza e l’assegno di custodia sono adattati in modo corrispondente a quelli dell’amministrazione generale della Confederazione.
+2 L’indennità di residenza e gli assegni familiari sono adattati in modo corrisponden-
 
+te a quelli dell’amministrazione generale della Confederazione.17
 Art. 30
 
 Indennità
@@ -663,16 +665,19 @@ b.
 
 il servizio di picchetto.
 
-2 I principi del Dipartimento federale delle finanze sono applicati per analogia.16
+2 I principi del Dipartimento federale delle finanze sono applicati per analogia.18
 
-14
 15
 16
+17
+18
 
 Nuovo testo giusta il n. I dell’O del TF del 21 ago. 2008, in vigore dal 1° lug. 2008
 (RU 2008 4299).
 Nuovo testo giusta il n. I dell’O del TF del 2 giu. 2008, in vigore dal 2 giu. 2008
 (RU 2008 2921).
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5957).
 Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
 
@@ -691,10 +696,10 @@ Misure particolari
 misure di sviluppo delle attitudini, l’attribuzione a un posto meno esigente o altre
 misure appropriate. I casi sociali gravi sono tenuti adeguatamente in considerazione.
 2 Qualora la valutazione globale risulti insufficiente, a partire dalla classe di stipendio 29 lo stipendio viene ridotto. La riduzione è dell’uno per cento per il primo anno
-e del due per cento dal secondo anno.17
+e del due per cento dal secondo anno.19
 3 Se nonostante le misure adottate le prestazioni non migliorano, il rapporto di
 
-lavoro è disdetto.18
+lavoro è disdetto.20
 
 Sezione 7: Retribuzioni speciali
 Art. 32
@@ -721,15 +726,15 @@ Premi per prestazioni
 dell’importo massimo della classe di stipendio.
 2 Quale ricompensa per prestazioni particolari possono essere corrisposti piccoli
 
-premi in natura.19
-3 Premi per prestazioni possono essere assegnati anche a gruppi di impiegati. 20
-4 I principi del Dipartimento federale delle finanze sono applicati per analogia.21
+premi in natura.21
+3 Premi per prestazioni possono essere assegnati anche a gruppi di impiegati.22
+4 I principi del Dipartimento federale delle finanze sono applicati per analogia.23
 
-17
-18
 19
 20
 21
+22
+23
 
 10
 
@@ -756,7 +761,7 @@ Premi di riconoscimento
 1 Qualora lo stipendio abbia raggiunto l’importo massimo della classe di stipendio,
 
 può essere corrisposto un premio di riconoscimento, a condizione che le prestazioni
-corrispondano ai livelli di valutazione A+ o A++.22
+corrispondano ai livelli di valutazione A+ o A++.24
 2 Il premio di riconoscimento ammonta al massimo al 6 per cento dell’importo mas-
 
 simo della classe di stipendio.
@@ -774,42 +779,42 @@ Indennità in funzione del mercato del lavoro
 Per acquisire e mantenere personale particolarmente qualificato e indurlo a rimanere,
 può essere versata un’indennità in funzione del mercato del lavoro fino al 20 per
 cento dell’importo massimo della classe di stipendio.
-Art. 36
+Art. 3625
 
-Assegni di custodia
+Diritto all’assegno familiare
 (art. 31 cpv. 1 e 2 LPers)
 
-1 Un assegno di custodia è attribuito per ogni figlio di cui l’impiegato ha la custodia
-e con il quale esiste un rapporto di filiazione secondo l’articolo 252 del Codice
-civile23. Figliastri e affiliati che dipendono finanziariamente dall’impiegato sono
-equiparati ai figli di quest’ultimo.
-2 L’assegno è versato fino a che il figlio ha compiuto i 18 anni di età. Per i figli in
+L’assegno familiare è versato fino a che il figlio ha compiuto i 18 anni d’età. Per i
+figli in formazione e i figli incapaci al guadagno (art. 7 della LF del 6 ott. 200026
+sulla parte generale del diritto delle assicurazioni sociali), l’assegno familiare è
+versato al massimo fino al compimento del 25° anno d’età.
+Art. 36a27
 
-formazione l’assegno è versato al massimo fino al compimento del 25° anno di età,
-anche se l’impiegato non ne ha la custodia.
-3 Un assegno è attribuito per un figlio di cui l’impiegato non ha la custodia se
+Prestazioni complementari all’assegno familiare
 
-quest’ultimo, in base a un obbligo legale di mantenimento o di sostegno, versa contributi corrispondenti almeno al doppio dell’assegno di custodia secondo il capoverso 4.
-4 L’importo dell’assegno è stabilito secondo il disciplinamento dell’amministrazione
+Il Tribunale federale versa prestazioni complementari all’assegno familiare di
+importo uguale a quelle versate nell’amministrazione generale della Confederazione.
+Art. 36b28
 
-generale della Confederazione. Esso dipende dal tasso d’occupazione dell’impiegato.
-5 La metà dell’assegno secondo il capoverso 4 può essere versata a impiegati:
+Assegno per l’assistenza a congiunti
 
-22
-23
+La metà dell’importo dell’assegno previsto per ogni ulteriore figlio fino al compimento del 16° anno d’età può essere versato all’impiegato:
 
-a.
-
-il cui coniuge è impedito durevolmente di esercitare un’attività lucrativa a
-causa di grave malattia;
-
-b.
-
-che provvedono al sostegno di parenti prossimi su ordine dell’autorità.
+24
+25
+26
+27
+28
 
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
-RS 210
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5957).
+RS 830.1
+Introdotto dal n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5957).
+Introdotto dal n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5957).
 
 11
 
@@ -817,13 +822,13 @@ RS 210
 
 Personale federale
 
-6 L’impiegato a tempo parziale che non può pretendere presso un altro datore di
-lavoro assegni per figli, assegni familiari o assegni di custodia, riceve l’intero assegno a partire da un tasso d’occupazione del 50 per cento. In casi di rigore può essere
-versato l’intero assegno se il tasso d’occupazione è inferiore al 50 per cento.
-7 L’impiegato che non può pretendere presso un altro datore di lavoro assegni per
+a.
 
-figli, assegni familiari o assegni di custodia, riceve l’intero assegno solo se questo,
-sommato all’assegno esigibile altrove, non supera l’importo di cui al capoverso 4.
+il cui coniuge o partner in unione domestica registrata è impedito durevolmente di esercitare un’attività lucrativa a causa di grave malattia;
+
+b.
+
+che provvede al sostegno di parenti prossimi su ordine dell’autorità.
 
 Sezione 8: Valutazione
 Art. 37
@@ -858,11 +863,17 @@ offre un tempo di lavoro tra le 40 e le 44 ore settimanali con compensazione del
 ore in più o in meno mediante supplemento o riduzione di giorni di vacanza o di
 stipendio. Ai cancellieri sono offerti corrispondenti modelli di lavoro che prevedono
 giorni di vacanza supplementari contro riduzione dello stipendio.
-4 I cancellieri e gli altri collaboratori scientifici controllano di regola autonomamente
+4 Agli impiegati che hanno convenuto l’orario di lavoro basato sulla fiducia e che si
 
-il loro tempo di lavoro.
+dichiarano disposti a fornire ore supplementari senza compensazione del tempo di
+lavoro può essere concessa la stessa indennità riconosciuta al personale dell’amministrazione generale della Confederazione.29
+
+29
 
 12
+
+Nuovo testo giusta il n. I dell’O del TF del 23 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2009 353).
 
 Personale del Tribunale federale
 
@@ -926,13 +937,13 @@ sulle vacanze.
 
 Santo, il Lunedì di Pasqua, l’Ascensione, il Lunedì di Pentecoste, il 1° agosto (giorno della Festa nazionale), il Lunedì della Festa federale di ringraziamento, il Natale
 e il giorno di Santo Stefano. Il personale ha libero anche il pomeriggio della vigilia
-di Natale e il pomeriggio di san Silvestro.24
+di Natale e il pomeriggio di san Silvestro.30
 3 A Lucerna sono considerati giorni festivi il Capodanno, il 2 gennaio, il Venerdì
 
 Santo, il Lunedì di Pasqua, l’Ascensione, il Lunedì di Pentecoste, il Corpus Domini,
 il 1° agosto (giorno della Festa nazionale), l’Assunzione di Maria, il 2 ottobre,
 Ognissanti, l’Immacolata Concezione, il Natale e il giorno di Santo Stefano. Il
-24
+30
 
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
@@ -945,10 +956,10 @@ Personale federale
 
 personale ha libero anche una mezza giornata in occasione del giovedì grasso e del
 lunedì grasso, come pure il pomeriggio della vigilia di Natale e il pomeriggio di san
-Silvestro.25
+Silvestro.31
 4 Per gli impiegati del Tribunale federale che lavorano altrove valgono le prescrizio-
 
-ni federali in vigore per le relative sedi.26
+ni federali in vigore per le relative sedi.32
 Art. 41
 
 Vacanze
@@ -996,8 +1007,8 @@ essere presi in considerazione.
 
 analogia.
 
-25
-26
+31
+32
 
 14
 
@@ -1204,7 +1215,7 @@ i rapporti di lavoro proseguono presso un datore di lavoro ai sensi dell’artic
 b.
 
 la persona interessata percepisce una rendita di invalidità o di vecchiaia di
-PUBLICA27;
+PUBLICA33;
 
 c.
 
@@ -1226,12 +1237,12 @@ pendio mensile e al massimo a due stipendi annuali.
 
 corrisponde:
 
-27
-28
+33
+34
 
 a.
 
-allo stipendio dovuto durante la protezione dalla disdetta secondo l’articolo 336c CO28, in caso di disdetta in tempo inopportuno ai sensi dell’articolo 14 capoverso 1 lettera c LPers;
+allo stipendio dovuto durante la protezione dalla disdetta secondo l’articolo 336c CO34, in caso di disdetta in tempo inopportuno ai sensi dell’articolo 14 capoverso 1 lettera c LPers;
 
 b.
 
@@ -1265,7 +1276,7 @@ l’assunzione di costi straordinari connessi all’impiego, nella misura in cui
 non sono sopportati, con prestazioni corrispondenti, dall’organizzazione
 internazionale.
 
-Sezione 10a:29 Previdenza professionale
+Sezione 10a:35 Previdenza professionale
 Art. 52a
 
 Salario assicurabile
@@ -1274,7 +1285,7 @@ Salario assicurabile
 1 Sono assicurati presso PUBLICA, nel quadro delle disposizioni regolamentari, lo
 
 stipendio e le componenti dello stipendio di cui all’allegato 2 dell’ordinanza del
-3 luglio 200130 sul personale federale.
+3 luglio 200136 sul personale federale.
 2 Se, secondo l’articolo 26 capoverso 2, a un impiegato non viene versata alcuna
 
 indennità di rincaro, oppure se, secondo l’articolo 67 capoverso 2 o 3, il salario di un
@@ -1301,8 +1312,8 @@ Partecipazione al riscatto
 Il datore di lavoro può partecipare al riscatto regolamentare finanziandolo mediante i
 propri crediti per il personale se, in occasione di una nuova assunzione, la previdenza sembra inadeguata rispetto all’importanza della funzione e delle qualifiche della
 persona da assumere.
-29
-30
+35
+36
 
 18
 
@@ -1373,8 +1384,8 @@ Rendita transitoria
 1 Se una persona percepisce una rendita transitoria intera o una mezza rendita transi-
 
 toria secondo il RPIC, il datore di lavoro assume una parte dei costi per il finanziamento della rendita transitoria effettivamente percepita. L’importo della partecipazione del datore di lavoro è disciplinato nell’allegato 1 dell’ordinanza del 3 luglio
-200131 sul personale federale.
-31
+200137 sul personale federale.
+37
 
 RS 172.220.111.3
 
@@ -1487,8 +1498,8 @@ dell’esercizio della propria funzione, attinenti ai loro compiti di servizio, 
 autorizzazione scritta del datore di lavoro.
 4 Restano riservati gli articoli 150–156 in relazione con l’articolo 162 capoverso 1
 
-lettera c della legge federale del 13 dicembre 200232 sull’Assemblea federale.33
-Art. 5934
+lettera c della legge federale del 13 dicembre 200238 sull’Assemblea federale.39
+Art. 5940
 
 Sezione 12: Violazione degli obblighi professionali
 Art. 60
@@ -1501,9 +1512,9 @@ Inchiesta amministrativa
 richiede, nell’interesse pubblico, un intervento d’ufficio.
 2 L’inchiesta amministrativa non è diretta contro una determinata persona.
 
-32
-33
-34
+38
+39
+40
 
 RS 171.10
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
@@ -1520,7 +1531,7 @@ Personale federale
 3 L’inchiesta amministrativa è condotta da organi d’inchiesta non operanti nel set-
 
 tore in causa. Essa può essere affidata a persone esterne al Tribunale federale.
-4 La procedura è retta dalla legge federale del 20 dicembre 196835 sulla procedura
+4 La procedura è retta dalla legge federale del 20 dicembre 196841 sulla procedura
 
 amministrativa.
 Art. 61
@@ -1533,7 +1544,7 @@ Inchiesta disciplinare
 gerla. L’inchiesta può essere affidata a persone esterne al Tribunale federale.
 2 La procedura disciplinare di prima istanza è disciplinata dalla legge federale del
 
-20 dicembre 196836 sulla procedura amministrativa.
+20 dicembre 196842 sulla procedura amministrativa.
 3 L’inchiesta disciplinare termina con la cessazione del rapporto di lavoro.
 4 Se la violazione di obblighi professionali conduce simultaneamente a un’inchiesta
 
@@ -1572,11 +1583,11 @@ b.
 
 multa fino a 1/5 dello stipendio mensile lordo;
 
-c.37 cambiamento della durata del lavoro.
+c.43 cambiamento della durata del lavoro.
 
-35
-36
-37
+41
+42
+43
 
 22
 
@@ -1608,7 +1619,7 @@ Responsabilità civile
 
 La responsabilità degli impiegati per danni da loro causati alla Confederazione o a
 un terzo, come pure la procedura intesa alla riparazione di questo danno, sono
-determinate secondo la legge del 14 marzo 195838 sulla responsabilità.
+determinate secondo la legge del 14 marzo 195844 sulla responsabilità.
 Art. 65
 
 Responsabilità penale
@@ -1620,7 +1631,7 @@ in quanto infrazione punibile secondo il diritto penale federale o cantonale, gl
 con i verbali d’interrogatorio, sono trasmessi al Ministero pubblico della Confederazione.
 2 L’apertura di un procedimento penale contro gli impiegati è disciplinata dall’arti-
 
-colo 7 dell’ordinanza del 30 dicembre 195839 concernente la legge sulla responsabilità.
+colo 7 dell’ordinanza del 30 dicembre 195845 concernente la legge sulla responsabilità.
 Art. 66
 
 Sospensione dal servizio
@@ -1643,8 +1654,8 @@ c.
 
 2 Simultaneamente, possono essere ridotti o soppressi lo stipendio e altre prestazioni.
 
-38
-39
+44
+45
 
 RS 170.32
 RS 170.321
@@ -1786,14 +1797,15 @@ Pagamento continuato dello stipendio in caso di decesso
 (art. 29 cpv. 2 LPers)
 
 1 In caso di decesso dell’impiegato, i superstiti ricevono 1/6 dello stipendio annuale.
-2 Gli assegni sociali sono versati nella stessa misura.
+2 L’assegno per l’assistenza a congiunti secondo l’articolo 36b è versato in ugual
+misura.46
 
 Art. 74
 
 Prestazioni in caso di infortunio professionale
 (art. 29 cpv. 1 LPers)
 
-Le prestazioni in caso di infortunio professionale sono determinate secondo l’articolo 63 dell’ordinanza del 3 luglio 200140 sul personale federale, applicabile per
+Le prestazioni in caso di infortunio professionale sono determinate secondo l’articolo 63 dell’ordinanza del 3 luglio 200147 sul personale federale, applicabile per
 analogia.
 Art. 75
 
@@ -1812,7 +1824,7 @@ Prescrizione
 (art. 34 LPers)
 
 I termini di prescrizione per pretese derivanti dal rapporto di lavoro sono disciplinati
-dagli articoli 127 e 128 CO41.
+dagli articoli 127 e 128 CO48.
 
 Sezione 14: Ristrutturazioni
 Art. 77
@@ -1823,17 +1835,27 @@ Misure in caso di ristrutturazioni
 1 Le ristrutturazioni sono attuate in modo socialmente sopportabile.
 2 Le seguenti misure sono prioritarie rispetto alla risoluzione del rapporto di lavoro:
 
-40
-41
+a.
+
+46
+47
+48
 
 26
-
-a.
 
 l’occupazione degli impiegati in un altro posto presso un datore di lavoro ai
 sensi dell’articolo 3 LPers;
 
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5957).
+RS 172.220.111.3
+RS 220
+
+Personale del Tribunale federale
+
 b.
+
+172.220.114
 
 il collocamento degli impiegati minacciati di licenziamento presso un datore
 di lavoro che non sia la Confederazione;
@@ -1841,25 +1863,19 @@ di lavoro che non sia la Confederazione;
 c.
 
 la riconversione e il perfezionamento professionali;
-RS 172.220.111.3
-RS 220
-
-Personale del Tribunale federale
 
 d.
 
-172.220.114
-
 il pensionamento anticipato.
 
-3 ...42
+3 …49
 4 Gli impiegati sostengono gli sforzi del datore di lavoro. Collaborano attivamente
 
 alle misure intraprese e danno prova di spirito d’iniziativa, in particolare nella ricerca di un nuovo posto di lavoro.
 5 La
 
 Commissione amministrativa è competente per elaborare e sottoscrivere il
-piano sociale con le parti sociali.43
+piano sociale con le parti sociali.50
 
 Art. 78
 
@@ -1886,14 +1902,14 @@ più giovani, i cui posti sono soppressi.
 2 All’impiegato sono versate una rendita di PUBLICA e una rendita transitoria non
 
 restituibile ai sensi dell’articolo 64 RPIC. Questa pensione di vecchiaia è calcolata
-come una rendita di invalidità ai sensi dell’articolo 57 RPIC.44
+come una rendita di invalidità ai sensi dell’articolo 57 RPIC.51
 3 Il Tribunale federale rimborsa a PUBLICA la parte non finanziata, al momento del
 
 pensionamento anticipato, delle prestazioni secondo il capoverso 2.
 4 Altre prestazioni possono essere elargite nei casi di rigore.
 
 Sezione 15: Partecipazione e collaborazione con le parti sociali
-Art. 7945
+Art. 7952
 
 Parti sociali
 (Art. 33 LPers)
@@ -1901,13 +1917,10 @@ Parti sociali
 1 La partecipazione e la collaborazione delle parti sociali in merito a questioni con-
 
 cernenti il personale, in particolare nel quadro di ristrutturazioni, sono garantite
-principalmente mediante un’informazione tempestiva ed esauriente, la possibilità di
-prendere posizione e, per quanto necessario, mediante l’intavolazione di trattative.
-
-42
-43
-44
-45
+49
+50
+51
+52
 
 Abrogato dal n. I dell’O del TF del 24 mag. 2004, con effetto dal 1° lug. 2004
 (RU 2004 2995).
@@ -1924,6 +1937,8 @@ Nuovo testo giusta il n. I dell’O del TF del 24 mag. 2004, in vigore dal 1° l
 
 Personale federale
 
+principalmente mediante un’informazione tempestiva ed esauriente, la possibilità di
+prendere posizione e, per quanto necessario, mediante l’intavolazione di trattative.
 2 Le parti sociali sono informate in modo tempestivo ed esaustivo in merito a tutte le
 
 questioni importanti riguardanti il personale. Sono per lo meno consultate negli
@@ -1959,12 +1974,12 @@ c.
 
 sulle questioni relative alla salute e alla formazione.
 
-Art. 80a46
+Art. 80a53
 
 Commissione di conciliazione conformemente
 alla legge federale sulla parità dei sessi
 
-1 La commissione di conciliazione secondo la legge federale del 24 marzo 199547
+1 La commissione di conciliazione secondo la legge federale del 24 marzo 199554
 
 sulla parità dei sessi si compone di quattro membri. Essa conta un numero uguale di
 donne e di uomini.
@@ -1975,11 +1990,11 @@ almeno uno al proprio interno e almeno un cancelliere o una cancelliera. Il capo
 personale funge da presidente.
 3 La procedura è retta per analogia dalle norme dell’ordinanza del 10 dicembre
 
-200448 sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
+200455 sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
 
-46
-47
-48
+53
+54
+55
 
 28
 
@@ -2005,31 +2020,31 @@ federale.
 2 Contro i trasferimenti non disciplinari o altre istruzioni di servizio non è ammesso
 
 il ricorso.
-3 La procedura è retta dalla legge federale del 20 dicembre 196849 sulla procedura
+3 La procedura è retta dalla legge federale del 20 dicembre 196856 sulla procedura
 
 amministrativa.
 
 Sezione 17: Competenze
-Art. 8250
+Art. 8257
 
 Corte plenaria
 
 La Corte plenaria è competente per la conclusione, la modifica e la rescissione dei
 rapporti di lavoro del segretario generale e del suo sostituto.
-Art. 8351
+Art. 8358
 Art. 84
 
 Commissione amministrativa
 
 1 La Commissione amministrativa è competente per le questioni concernenti i can-
 
-cellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.52
+cellieri e i collaboratori scientifici direttamente sottoposti al segretario generale.59
 Decide in particolare in materia di:
 
-49
-50
-51
-52
+56
+57
+58
+59
 
 a.
 
@@ -2111,22 +2126,22 @@ suo sostituto;
 
 b.
 
-...53
+…60
 
-c.54 le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
+c.61 le Corti per l’assunzione e l’attribuzione dei loro cancellieri;
 d.
 
 i presidenti delle Corti per i propri collaboratori;
 
 e.
 
-...55
+…62
 
 f.
 
 i responsabili dei servizi per i propri collaboratori.
 
-2 ... 56
+2 …63
 
 Art. 87
 
@@ -2134,16 +2149,16 @@ Disposizioni d’esecuzione
 
 1 La Commissione amministrativa emana le direttive concernenti le condizioni di
 
-assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).57
+assunzione, lo stipendio iniziale e la carriera dei cancellieri (art. 21 e 23).64
 2 La Commissione amministrativa e il segretario generale emanano, nei rispettivi
 
 settori di competenza, le circolari e le direttive in applicazione della presente ordinanza, concernenti segnatamente:
 
-53
-54
-55
-56
-57
+60
+61
+62
+63
+64
 
 30
 
@@ -2208,24 +2223,28 @@ Art. 88
 Modifica del diritto previgente
 
 I seguenti atti legislativi sono modificati come segue:
-1. Regolamento del 14 dicembre 1978 58 del Tribunale federale
+1. Regolamento del 14 dicembre 1978 65 del Tribunale federale
 Art. 3 cifra 1, secondo comma
-...
+…
 Art. 10
-...
+…
 Art. 19 cpv. 1 n. 5
 abrogato
 Art. 19 cpv. 1 n. 7
-...
+…
 Art. 28 n. 2
 abrogato
 Art. 29 cpv. 2 n. 3–8
-...
+…
+Titolo prima dell’art. 32
+…
+Art. 32
+abrogato
 
-58
+65
 
-[RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004
-2343, 2005 483, 2006 2343. RU 2006 5635 art. 65 n. 1]
+[RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1,
+2004 2343, 2005 483, 2006 2343. RU 2006 5635 art. 65 n. 1]
 
 31
 
@@ -2233,20 +2252,16 @@ Art. 29 cpv. 2 n. 3–8
 
 Personale federale
 
-Titolo prima dell’art. 32
-...
-Art. 32
-abrogato
 Art. 33
-...
+…
 Art. 34
 ...
 Art. 35
-...
-2. Direttive del 24 agosto 1994 59 concernenti la cronaca giudiziaria
+…
+2. Direttive del 24 agosto 199466 concernenti la cronaca giudiziaria
 presso il Tribunale federale
 Art. 19
-...
+…
 Art. 89
 
 Disposizioni introduttive e transitorie
@@ -2254,7 +2269,7 @@ Disposizioni introduttive e transitorie
 1 I rapporti di servizio vigenti sono convertiti in rapporti di lavoro sottoposti al
 
 nuovo diritto dal 1° gennaio 2002, conformemente all’ordinanza di conversione
-OFLPers del 3 luglio 200160, applicabile per analogia.
+OFLPers del 3 luglio 200167, applicabile per analogia.
 2 È fatto salvo il periodo amministrativo del segretario generale e dei cancellieri
 
 nominati funzionari. Queste persone rimangono sottoposte fino al termine dell’anno
@@ -2272,10 +2287,11 @@ Art. 90
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
-59
-60
+
+66
+67
 
 32
 
 [RU 1994 2152, 2001 3258 art. 88 n. 2. RU 2006 5663 art. 16 ]
-RS 172.220.111.1
+[RU 2001 1846. RU 2007 4477 n. I 7]
