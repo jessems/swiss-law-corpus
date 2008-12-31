@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "131.0"
 title: "Loi sur le droit de cité neuchâtelois"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/59184/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/59185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11202"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le droit de cité neuchâtelois
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -169,7 +169,7 @@ l'étrangère dont le nom ou les prénoms se prononcent difficilement en frança
 d'en proposer une adaptation ou une simplification orthographique.
 2
 
-Le Conseil d'Etat statue.
+Le département statue.
 
 3
 
@@ -231,8 +231,8 @@ Ce droit ne peut s'exercer qu'une fois.
 
 11)
 
-Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
-avec effet au 1er janvier 2002
+Teneur selon L du 1er octobre 1991 (RLN XVI 147), L du 19 juin 2001 (FO 2001 N° 47) avec
+effet au 1er janvier 2002 et L du 5 novembre 2008 (FO 2008 N° 52)
 12)
 Teneur selon L du 1er octobre 1991 (RLN XVI 147)
 13)
@@ -385,10 +385,10 @@ La décision doit accorder ou refuser indivisément l'agrégation à toutes les
 personnes comprises dans la demande.
 Art. 3530)
 C. Approbation du
-Conseil d'Etat
+département
 
 Art. 3631) 1L'agrégation accordée par le Conseil communal doit être
-approuvée par le Conseil d'Etat.
+approuvée par le département.
 2
 
 L'approbation ne peut être refusée que si les conditions légales ne sont pas
@@ -398,18 +398,11 @@ dans une autre
 commune
 
 Art. 3732) 1Si le Conseil communal refuse l'agrégation, le requérant ou la
-requérante a le droit de demander au Conseil d'Etat, dans les soixante jours,
+requérante a le droit de demander au département, dans les soixante jours,
 l'autorisation de se faire agréger dans une autre commune.
 2
 
 Ce droit ne peut s'exercer qu'une fois.
-
-VI. Jour de
-l'acquisition du
-droit de cité
-
-Art. 38 L'agrégation est acquise au jour où elle a été approuvée par le
-Conseil d'Etat.
 
 26)
 
@@ -422,20 +415,29 @@ Teneur selon L du 1er octobre 1991 (RLN XVI 147)
 30)
 Abrogé par L du 1er octobre 1991 (RLN XVI 147)
 31)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 5 novembre 2008 (FO 2008 N°
+52)
 32)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 5 novembre 2008 (FO 2008 N°
+52)
 27)
 
 5
 
 131.0
+VI. Jour de
+l'acquisition du
+droit de cité
+
+Art. 3833) L'agrégation est acquise au jour où elle a été approuvée par le
+département.
+
 VII. Annulation de
 l'agrégation
 frauduleuse
 
-Art. 39 1Dans les deux ans qui suivent l'acquisition du droit de cité communal,
-le Conseil d'Etat peut, à la demande du Conseil communal, annuler
+Art. 3934) 1Dans les deux ans qui suivent l'acquisition du droit de cité
+communal, le département peut, à la demande du Conseil communal, annuler
 l'agrégation obtenue par des déclarations mensongères ou par la dissimulation
 de faits graves.
 2
@@ -444,10 +446,10 @@ L'annulation ne frappe que les personnes de la famille impliquées dans la
 fraude.
 
 Dispositions communes
-Art. 4033)
-Art. 4134)
+Art. 4035)
+Art. 4136)
 III. Etude des
-Art. 4235) 1La commission communale des naturalisations et des agrégations
+Art. 4237) 1La commission communale des naturalisations et des agrégations
 dossiers dans la
 organise à son gré l'étude des dossiers qu'elle peut compléter par tous
 commission
@@ -458,7 +460,7 @@ communale
 Elle a en outre la faculté d'entendre toute personne qui est en mesure de la
 renseigner.
 IV. Consultation
-Art. 4336) 1Les membres de la commission peuvent consulter les dossiers
+Art. 4338) 1Les membres de la commission peuvent consulter les dossiers
 des dossiers et
 librement dès qu'ils ont été transmis à son président.
 informations
@@ -480,7 +482,7 @@ VI. Rapport au
 Conseil
 communal
 
-Art. 4537) 1La commission adresse son rapport au Conseil communal en
+Art. 4539) 1La commission adresse son rapport au Conseil communal en
 préavisant l'octroi ou le refus de la naturalisation ou de l'agrégation.
 2
 
@@ -489,30 +491,30 @@ la demande, sont désignés par leur nom et tous leurs prénoms. Le rapport
 indique en outre le pays ou le lieu d'origine, la date et le lieu de naissance,
 l'état civil, la profession, la durée du domicile en Suisse, dans le canton et la
 commune.
-Art. 4638)
-Art. 4739)
 
 33)
 
-Abrogé par L du 1er octobre 1991 (RLN XVI 147)
-Abrogé par L du 1er octobre 1991 (RLN XVI 147)
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
 35)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Abrogé par L du 1er octobre 1991 (RLN XVI 147)
 36)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+Abrogé par L du 1er octobre 1991 (RLN XVI 147)
 37)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+38)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+39)
 Teneur selon L du 2 février 1993 (FO 1993 N° 12) et L du 19 juin 2001 (FO 2001 N° 47) avec
 effet au 1er janvier 2002
-38)
-Abrogé par L du 1er octobre 1991 (RLN XVI 147)
-39)
-Abrogé par L du 1er octobre 1991 (RLN XVI 147)
 34)
 
 6
 
 131.0
+Art. 4640)
+Art. 4741)
+
 Réintégration
 I. Relations
 internationales
@@ -523,7 +525,7 @@ a perdu la nationalité suisse est régie par la législation fédérale.
 II. Relations
 internes
 
-Art. 4940) 1La Neuchâteloise, de bonne moralité, qui a perdu son droit de cité
+Art. 4942) 1La Neuchâteloise, de bonne moralité, qui a perdu son droit de cité
 par le mariage avec un Confédéré peut être réintégrée gratuitement, après six
 mois ininterrompus de domicile en Suisse lorsqu'elle est veuve, divorcée,
 femme dont le mariage a été déclaré nul ou séparée de corps pour une durée
@@ -535,7 +537,7 @@ l'autorité parentale de leur mère.
 B. Autorité
 compétente
 
-Art. 5041) 1La réintégration est accordée par le Conseil d'Etat, sur la
+Art. 5043) 1La réintégration est accordée par le Conseil d'Etat, sur la
 proposition du département, à qui la demande doit être présentée.
 2
 
@@ -575,6 +577,21 @@ internationales
 
 Art. 53 1La libération du droit de cité neuchâtelois, liée à celle de la
 nationalité suisse, est soumise à la législation fédérale.
+
+40)
+
+Abrogé par L du 1er octobre 1991 (RLN XVI 147)
+Abrogé par L du 1er octobre 1991 (RLN XVI 147)
+42)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147)
+43)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
+avec effet au 1er janvier 2002
+41)
+
+7
+
+131.0
 2
 
 Il n'y a pas de procédure de publication et d'opposition.
@@ -583,28 +600,16 @@ II. Relations
 internes
 A. Conditions
 
-Art. 5442) Le Neuchâtelois ou la Neuchâteloise qui a également un droit de
+Art. 5444) Le Neuchâtelois ou la Neuchâteloise qui a également un droit de
 cité confédéré a la faculté de demander, dès sa majorité, la libération de son
-
-40)
-
-Teneur selon L du 1er octobre 1991 (RLN XVI 147)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
-avec effet au 1er janvier 2002
-42)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147)
-41)
-
-7
-
-131.0
 droit de cité neuchâtelois, cas échéant, s'il a plusieurs droits de cité
 communaux, la libération de certains d'entre eux.
+
 B. Procédure
 1) autorité
 compétente
 
-Art. 5543) 1La demande de libération est adressée au département qui
+Art. 5545) 1La demande de libération est adressée au département qui
 constitue le dossier.
 2
 
@@ -620,7 +625,7 @@ Si le domicile est inconnu, la libération est publiée une fois dans la Feuille
 officielle et la publication a les mêmes effets qu'une notification personnelle.
 C. Effets familiaux
 
-Art. 5744) La libération s'étend aux enfants mineurs qui sont sous l'autorité
+Art. 5746) La libération s'étend aux enfants mineurs qui sont sous l'autorité
 parentale de la personne libérée.
 
 D. Jour de la
@@ -637,7 +642,7 @@ Art. 59 Le retrait du droit de cité neuchâtelois lié au retrait de la nationa
 suisse est régi par la législation fédérale.
 
 III. Autorités compétentes
-I. Constatation du Art. 6045)
+I. Constatation du Art. 6047)
 droit de cité
 
 1
@@ -654,35 +659,36 @@ doivent être entendues, quand elles ne sont ni demanderesses, ni recourantes.
 
 Dans les cas où la nationalité suisse est elle-même en cause, la décision est
 communiquée au Département fédéral de justice et police.
+
+44)
+
+Teneur selon L du 1er octobre 1991 (RLN XVI 147)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
+avec effet au 1er janvier 2002
+46)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147)
+47)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147), L du 19 juin 2001 (FO 2001 N° 47) avec
+effet au 1er janvier 2002 et L du 7 novembre 2007 (FO 2007 N° 86)
+45)
+
+8
+
+131.0
 II. Naturalisation
 facilitée,
 réintégration,
 libération,
 option
 
-Art. 6146) Le département est l'autorité compétente pour:
+Art. 6148) Le département est l'autorité compétente pour:
 a) donner ou refuser le consentement du canton dans les procédures
 fédérales de naturalisation facilitée et de réintégration;
 b) recevoir l'information fédérale de la notification d'une libération de la
 nationalité suisse;
 c) traiter avec l'autorité fédérale les questions relatives aux options prévues
 par les conventions internationales.
-43)
 
-Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
-avec effet au 1er janvier 2002
-44)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147)
-45)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147), L du 19 juin 2001 (FO 2001 N° 47) avec
-effet au 1er janvier 2002 et L du 7 novembre 2007 (FO 2007 N° 86)
-46)
-Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
-avec effet au 1er janvier 2002
-
-8
-
-131.0
 III. Annulation de la Art. 62 Le Conseil d'Etat est l'autorité compétente pour:
 naturalisation
 ou de la
@@ -713,11 +719,19 @@ Art. 64 Le Conseil d'Etat et le Conseil communal sont les autorités du canton
 et de la commune qui ont qualité pour recourir au Tribunal fédéral ou au
 Conseil fédéral dans les cas prévus par la législation fédérale.
 
+V. Recours contre Art. 64a49) Les décisions prises par le Conseil d'Etat en application de la
+les décisions du
+présente loi peuvent faire l'objet d'un recours auprès du Tribunal administratif,
+Conseil d'Etat
+
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 197950).
+
 IV. Actes, droits et émoluments
 Arrêtés du Conseil
 d'Etat
 
-Art. 6547)
+Art. 6551)
 
 1
 
@@ -727,6 +741,22 @@ a) les formules des actes de naturalisation ordinaire et d'agrégation;
 b) les droits cantonaux et communaux de naturalisation et d'agrégation;
 c) les émoluments que l'Etat et les communes peuvent percevoir pour l'étude
 des dossiers et la délivrance des actes.
+
+48)
+
+Teneur selon L du 1er octobre 1991 (RLN XVI 147) et L du 19 juin 2001 (FO 2001 N° 47)
+er
+avec effet au 1 janvier 2002
+49)
+Introduit par L du 5 novembre 2008 (FO 2008 N° 52)
+50)
+RSN 152.130
+51)
+Teneur selon L du 1er octobre 1991 (RLN XVI 147)
+
+9
+
+131.0
 2
 
 Il n'est pas perçu de droits de naturalisation pour les étrangers de la deuxième
@@ -756,19 +786,11 @@ autre commune neuchâteloise.
 
 Un règlement du Conseil d'Etat déterminera la procédure applicable à ces
 cas.
-
-47)
-
-Teneur selon L du 1er octobre 1991 (RLN XVI 147)
-
-9
-
-131.0
 3
 
 L'indemnité accordée aux communes de l'incorporation sera fixée par un
 décret.
-Art. 6848)
+Art. 6852)
 Dispositions
 abrogées
 
@@ -787,10 +809,10 @@ loi
 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu après les
 formalités du référendum, à la promulgation et à l'exécution de la présente loi.
 
-Loi promulguée par le Conseil d'Etat le 27 décembre 1955, avec effet au 1er
-avril 1956.
+Loi promulguée par le Conseil d'Etat le 27 décembre 1955, avec effet au
+1er avril 1956.
 
-48)
+52)
 
 10
 
@@ -801,49 +823,68 @@ LOI SUR LE DROIT DE CITE NEUCHATELOIS
 TABLE DES MATIERES
 Articles
 I. Acquisition et perte par le seul effet de la loi
-
 Acquisition
-I. En liaison avec l'état civil ................................................
+I. En liaison avec l'état civil .........................................................
 II. Femme et enfants suisses d'un étranger naturalisé
-A. Femme ............................................................................
-B. Enfants ............................................................................
+A. Femme ................................................................................
+B. Enfants ................................................................................
+Perte
+I. En liaison avec l'état civil .........................................................
+Abrogés ...................................................................................
 
 1
 2
 3
-
-Perte
-I. En liaison avec l'état civil ................................................
-Abrogés ...............................................................................
-
 4
 5à9
 
 II. Acquisition et perte par décision de l'autorité
-
 Acquisition par naturalisation ou par agrégation
 Naturalisation ordinaire
 I. Conditions
-A. Fédérales ...................................................................
+A. Fédérales ............................................................................
 B. Cantonales
-1) langue française et résidence ....................................
-Etrangers de la deuxième génération ........................
-2) droit de cité communal ...............................................
-3) adaptation du nom et des prénoms ............................
+1) langue française et résidence .............................................
+Etrangers de la deuxième génération .................................
+2) droit de cité communal ........................................................
+3) adaptation du nom et des prénoms .....................................
 II. Procédure
-A. Demande d'autorisation fédérale ...............................
-B. Enquête ......................................................................
-C. Consignation des émoluments ...................................
-D. Demande de naturalisation ........................................
-E. Procédure communale ...............................................
-H. Naturalisation dans une autre commune ...................
-I. Décision du Conseil d'Etat .........................................
+A. Demande d'autorisation fédérale ........................................
+B. Enquête ...............................................................................
+C. Consignation des émoluments ............................................
+D. Demande de naturalisation .................................................
+E. Procédure communale ........................................................
+Abrogés ...................................................................................
+H. Naturalisation dans une autre commune ............................
+I. Décision du Conseil d'Etat ..................................................
+Abrogés ...................................................................................
 III. Interruption, arrêt ou reprise de la procédure
-A. Interruption .................................................................
-B. Arrêt ou reprise ..........................................................
-IV. Naturalisation indivise et jour de l'acquisition du droit de
-cité ..................................................................................
-V. Annulation de la naturalisation ........................................
+A. Interruption ..........................................................................
+B. Arrêt ou reprise ...................................................................
+IV. Naturalisation indivise et jour de l'acquisition du droit de cité ..
+V. Annulation de la naturalisation .................................................
+
+25
+26
+27
+28
+
+Naturalisation facilitée
+Renvoi à la législation fédérale ....................................................
+
+29
+
+Agrégation
+I. Conditions ................................................................................
+Abrogé .....................................................................................
+III. Enfants mineurs .......................................................................
+Abrogé .....................................................................................
+V. Procédure
+A. Décision du Conseil communal ...........................................
+B. Abrogé .................................................................................
+C. Approbation du Conseil d'Etat .............................................
+D. Agrégation dans une autre commune .................................
+VI. Jour de l'acquisition du droit de cité .........................................
 
 10
 11
@@ -855,80 +896,75 @@ V. Annulation de la naturalisation ........................................
 16
 17
 18
+19-20
 21
 22
-25
-26
-27
-28
-
-Naturalisation facilitée
-Renvoi à la législation fédérale ...........................................
-
-29
-
-Agrégation
-I. Conditions .......................................................................
-III. Enfants mineurs ..............................................................
-V. Procédure
-A. Décision du Conseil communal ..................................
-B. Abrogé ........................................................................
-C. Approbation du Conseil d'Etat ....................................
+23-24
 
 30
+31
 32
+33
 34
 35
 36
-
+37
+38
 11
 
 131.0
-D. Agrégation dans une autre commune ........................
-VI. Jour de l'acquisition du droit de cité ................................
-VII.Annulation de l'agrégation frauduleuse
-
-37
-38
-39
-
+VII.Annulation de l'agrégation frauduleuse ...................................
 Dispositions communes
-III. Etude des dossiers dans la commission communale .....
-IV. Consultation des dossiers et informations ......................
-V. Droit d'être entendu ........................................................
-VI. Rapport au Conseil communal .......................................
+Abrogés .........................................................................................
+III. Etude des dossiers dans la commission communale ..............
+IV. Consultation des dossiers et informations ...............................
+V. Droit d'être entendu .................................................................
+VI. Rapport au Conseil communal ................................................
+Abrogés .........................................................................................
+Réintégration
+I. Relations internationales .........................................................
+II. Relations internes ....................................................................
+B. Autorité compétente ............................................................
+Droit de cité d'honneur
+I. Neuchâtelois et Confédérés ....................................................
+II. Etrangers .................................................................................
 
+39
+40-41
 42
 43
 44
 45
-
-Réintégration
-I. Relations internationales ................................................
-II. Relations internes ...........................................................
-B. Autorité compétente ...................................................
-
+46-47
 48
 49
 50
-
-Droit de cité d'honneur
-I. Neuchâtelois et Confédérés ...........................................
-II. Etrangers ........................................................................
-
 51
 52
 
 Perte par libération ou par retrait
 Libération
-I. Relations internationales ................................................
+I. Relations internationales .........................................................
 II. Relations internes
-A. Conditions ..................................................................
-B. Procédure ...................................................................
+A. Conditions ...........................................................................
+B. Procédure ............................................................................
 1) autorité compétente
-2) notification ..................................................................
-C. Effets familiaux ...........................................................
-D. Jour de la libération ....................................................
+2) notification ...........................................................................
+C. Effets familiaux ....................................................................
+D. Jour de la libération .............................................................
+Retrait
+Renvoi au droit fédéral .................................................................
+III. Autorités compétentes
+I. Constatation du droit de cité ....................................................
+II. Naturalisation facilitée, réintégration, libération, option ...........
+III. Annulation de la naturalisation ou de la réintégration,
+libération, retrait de la nationalité .............................................
+IV. Qualité pour agir et recourir .....................................................
+A. Constatation du droit de cité
+B. Autres cas ...........................................................................
+V. Recours contre les décisions du Conseil d'Etat .......................
+
+12
 
 53
 54
@@ -936,44 +972,31 @@ D. Jour de la libération ....................................................
 56
 57
 58
-
-Retrait
-Renvoi au droit fédéral ........................................................
-
 59
-
-III. Autorités compétentes
-I. Constatation du droit de cité ...........................................
-II. Naturalisation facilitée, réintégration, libération, option ..
-III. Annulation de la naturalisation ou de la réintégration,
-libération, retrait de la nationalité ....................................
-IV.Qualité pour agir et recourir ............................................
-A. Constatation du droit de cité
-B. Autres cas ..................................................................
-
 60
 61
 62
 63
 64
+64a
 
 IV. Actes, droits et émoluments
-Arrêté du Conseil d'Etat .......................................................
+Arrêté du Conseil d'Etat ................................................................
 
 65
 
 V. Dispositions finales
-Institution d'une commission communale des naturalisations
-et des agrégations ...............................................................
-Incorporation communale des Neuchâtelois dits de l'Etat ...
-Dispositions abrogées .........................................................
-Entrée en vigueur ................................................................
-Promulgation de la loi ..........................................................
-
-12
+Institution d'une commission communale des naturalisations et
+des agrégations ............................................................................
+Incorporation communale des Neuchâtelois dits de l'Etat ............
+Abrogé ..........................................................................................
+Dispositions abrogées ..................................................................
+Entrée en vigueur .........................................................................
+Promulgation de la loi ...................................................................
 
 66
 67
+68
 69
 70
 71
