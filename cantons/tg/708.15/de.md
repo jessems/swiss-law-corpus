@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "708.15"
 title: "Verordnung des Regierungsrates über den Maximaltarif für Kaminfegerarbeiten"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/90240/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/90242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18182"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ einschliesslich die Benützung von Geräten, Werkzeugen und Maschinen
 abgegolten. Die Vorgabezeiten entsprechen einem durchschnittlichen
 Zeitaufwand bei einem normalen Verschmutzungsgrad.
 
-2/2007
+1/2009
 
 Grundsatz
 
@@ -108,7 +108,7 @@ freiwillig.
 
 2
 
-2/2007
+1/2009
 
 Maximaltarif für Kaminfegerarbeiten - RRV
 
@@ -140,7 +140,7 @@ Rekurse gegen die Anwendung dieses Tarifs sind innert 20 Tagen seit
 erfolgter Rechnungsstellung der Gemeinde unter Beilage der Rechnung
 einzureichen.
 
-2/2007
+1/2009
 
 708.15
 
@@ -179,7 +179,7 @@ Die Verordnung des Regierungsrates über den Kaminfegertarif vom
 
 4
 
-2/2007
+1/2009
 
 708.15
 
@@ -265,7 +265,7 @@ Anlagen mit einer Leistung von über 1000 kW
 
 nach Aufwand
 
-2/2007
+1/2009
 
 0030
 – 0040
@@ -373,7 +373,7 @@ Verbrennungsluftventilator
 
 6
 
-2/2007
+1/2009
 
 708.15
 
@@ -430,7 +430,7 @@ Feuerungs- und Rauchabzugsanlagen
 Nicht der Raumheizung dienend, in gewerblichen,
 industriellen und dergleichen Betrieben
 
-2/2007
+1/2009
 
 nach Aufwand
 
@@ -454,7 +454,7 @@ nach Aufwand
 Die Mehrkosten dürfen 50 % der Kosten der mechanischen
 Reinigung ohne Grundtaxe betragen. In den Kosten sind
 der zeitliche Mehraufwand, das Material und die Entsorgungskosten eingeschlossen.
-14. Stundenansatz (ohne Mehrwertsteuer) 1)
+14. 2)Stundenansatz (ohne Mehrwertsteuer)
 Zeitaufwand
 
 Meister und Geselle
@@ -475,18 +475,18 @@ Minuten
 Minuten
 
 Fr.
-5.90
-11.80
-17.70
-23.70
-29.60
-35.50
-41.40
-47.30
-53.20
-59.20
-65.10
-71.00
+6.20
+12.50
+18.70
+24.90
+31.10
+37.40
+43.60
+49.80
+56.00
+62.30
+68.50
+74.70
 
 Fr.
 2.30
@@ -504,13 +504,13 @@ Fr.
 
 über 60 Minuten: pro Minute
 
-1.183
+1.245
 
 0.466
 
 Maximalansatz pro Stunde
 
-71.00
+74.70
 
 28.00
 
@@ -531,6 +531,10 @@ bis 5
 
 2007.
 
+2) Fassung gemäss RRV vom 9. Dezember 2008, in Kraft gesetzt auf den 1. Januar
+
+2009.
+
 8
 
-2/2007
+1/2009
