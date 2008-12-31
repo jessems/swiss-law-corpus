@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/171172/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/171173/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -217,8 +217,8 @@ et, en cas de besoin, un traducteur.(39)
 4 L’audition du requérant se fait en présence de son mandataire et d’un traducteur, s’il est de langue étrangère.
 5 Dès la rétention, l'étranger et ses biens peuvent faire l'objet de mesures de fouille aux conditions prévues à l'article 9 de la loi fédérale sur l'asile, du 26 juin 1998. La fouille n'est
 réitérée que si les circonstances le justifient.(39)
-6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l’office fédéral des réfugiés ou de la commission suisse de recours en matière d’asile. Cette décision doit être
-notifiée à l’intéressé et à son mandataire.
+6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l'office fédéral des migrations ou du Tribunal administratif fédéral. Cette décision doit être notifiée à l'intéressé
+et à son mandataire.(48)
 7 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
 
 Chapitre VI(28) Statut des fonctionnaires de police
@@ -258,7 +258,7 @@ Art. 27(39) Promotions
 – dès la 6 e année : appointé;
 – dès la 12e année : caporal.
 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet
-d'un recours auprès de la commission spéciale, conformément à l'article 40, alinéa 2, de la présente loi. La procédure est gratuite.
+d'un recours au Tribunal administratif. (48)
 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des
 candidats et en tenant compte des besoins du service.
 6 Les chefs de poste et les chefs de brigade de la gendarmerie sont choisis parmi les remplaçants chefs de poste et les remplaçants chefs de brigade ayant au minimum 1 an
@@ -371,26 +371,14 @@ le fonctionnaire de police auquel il est reproché un manquement incompatible av
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine.
 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des
 fonctionnaires de l'administration du canton de Genève (CIA) sont réservés. (39)
-Art. 40(28) Recours
-1 Le fonctionnaire de police a, pendant 10 jours après notification de la décision, le droit de recourir auprès du chef du département en cas de blâme ou de services hors tour. (44)
-2 En cas de résiliation des rapports de service, de réduction du traitement pour une durée déterminée, de dégradation, de révocation ou de refus de promotion (art. 27, al. 4), le
-fonctionnaire de police a, pendant 30 jours après notification de la décision, le droit de recourir devant une commission spéciale composée de 3 membres désignés :
-a) 1 par le Conseil d'Etat;
-b) 1 par les fonctionnaires du corps de police;
-c) 1 par le Tribunal administratif, parmi les membres de cette juridiction. (44)
-3 Les causes de récusation des membres de la commission spéciale sont les mêmes que celles fixées pour les juges par les articles 85 à 92 et 94 de la loi sur l’organisation judiciaire,
-du 22 novembre 1941.
-4 Le Conseil d’Etat fixe, par voie réglementaire, le mode de nomination des membres titulaires et suppléants de cette commission.
-5 Dans les cas prévus à l'alinéa 1, le recours à la commission spéciale est également ouvert contre les décisions du chef du département. (44)
-6 Le recours à la commission visée à l’alinéa 2 est également ouvert contre les décisions relatives à un certificat de travail et contre les décisions prises en application de l’article 5,
-alinéa 1, de la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes.(34)
-7 Le recours a effet suspensif, à moins que l’autorité qui a pris la décision attaquée n’ait ordonné l’exécution nonobstant recours. (34)
-8 Dans ce cas, la commission peut, sur demande du recourant, accorder l’effet suspensif. (34)
-Art. 40A(44) Proposition de réintégration faite par l'autorité de recours
-1 Lorsque l'autorité de recours retient que la résiliation des rapports de service ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente la réintégration.
-2 En cas de décision négative de l'autorité compétente, l'autorité de recours fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier
-traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois.
-3 L'autorité compétente ne peut refuser la réintégration lorsque l'autorité de recours a constaté l'absence de violation des devoirs de service.
+Art. 40(48) Recours
+Le Conseil d'Etat peut prévoir des recours préalables hiérarchiques pour les décisions concernant les fonctionnaires soumis à la présente loi.
+Art. 40A(48) Proposition de réintégration par le Tribunal administratif
+1 Le Tribunal administratif qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la
+réintégration.
+2 En cas de décision négative de l'autorité compétente, le Tribunal administratif fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier
+traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois.
+3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service.
 Art. 41(28) Réserve en faveur du droit commun
 1 En cas de démission, un fonctionnaire de police ne peut se retirer qu’après avoir subi la peine qui lui a été infligée.
 2 Les punitions prévues dans la présente loi le sont sans préjudice de peines plus fortes ou de dommages-intérêts en cas de contraventions, délits ou crimes.
@@ -420,7 +408,8 @@ Art. 43C(39) Traitements et autres prestations
 1 Sous réserve des alinéas 2 et 3, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du
 personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
 2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
-3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent.
+3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent, à
+l’exclusion du 13e salaire.(49)
 Art. 43D(39) Affiliation à la Caisse de pension
 1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration
 du canton de Genève (CIA).
@@ -430,7 +419,6 @@ Chapitre VII(28) Traitements et autres prestations
 Art. 44(39) Traitements
 1 Les fonctionnaires de police sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du personnel de l'Etat et des établissements hospitaliers,
 du 21 décembre 1973, sous réserve de conditions particulières fixées par le Conseil d'Etat.
-
 2 En raison de leur expérience et de leur ancienneté, les sous-brigadiers atteignant leur 18 e année de service ont un traitement équivalent à celui des brigadiers.
 3 En raison de leur expérience et de leur ancienneté, les inspecteurs principaux atteignant leur 18 e année de service ont un traitement équivalent à celui des chefs de groupe.
 4 En raison de leur expérience et de leur ancienneté, les caporaux de la police de la sécurité internationale atteignant leur 18 e année de service ont un traitement équivalent à celui des
@@ -439,8 +427,9 @@ Art. 45(39) Indemnités
 Le Conseil d'Etat détermine par règlement le montant des indemnités prévues aux articles 48 et 49 auxquelles ont droit les fonctionnaires de police, ainsi que le barème de majoration
 des heures supplémentaires effectuées par ces derniers.
 Art. 46(39)
-Art. 47(28) Indemnité pour inconvénients de service
-Les fonctionnaires de police reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d’un gendarme.
+Art. 47(49) Indemnité pour inconvénients de service
+
+Les fonctionnaires de police reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un gendarme, à l’exclusion du 13 e salaire.
 Art. 48(28) Indemnité d’habillement
 1 Tout fonctionnaire appartenant au corps de police et effectuant son service exclusivement en tenue civile reçoit une indemnité mensuelle d’habillement dont le montant est fixé par le
 Conseil d’Etat. Cette indemnité n’est plus versée lorsqu’un fonctionnaire est dispensé du service par ordonnance médicale pendant plus de 6 mois.
@@ -624,6 +613,8 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 45. a. : chap. IX, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68
 46. n.t. : 27/6
 47. a. : 22
+48. n.t. : 25A/6, 27/4, 40, 40A
+49. n.t. : 43C/3, 47
 
 Modifications et commentaires :
 
@@ -703,7 +694,11 @@ Modifications et commentaires :
 24.01.2008
 25.04.2008
 26.06.2008
+18.09.2008
+13.11.2008
 
 01.07.2008
 24.06.2008
 01.11.2008
+01.01.2009
+01.01.2009
