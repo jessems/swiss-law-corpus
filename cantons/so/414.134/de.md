@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.134"
 title: "Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/80694/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/80696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16336"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Fachmittelschulausweises an
 kantonalen Fachmittelschulen
 (Prüfungsverordnung für die Abschlussprüfungen der
 Fachmittelschule FMS)
-RRB Nr. 2004/1013 vom 10. Mai 2004
+RRB Nr. 2004/1013 vom 10. Mai 2004 (Stand 1. Januar 2009)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 9 des Gesetzes über die Fachmittelschule vom 26. November
@@ -240,19 +240,21 @@ vom 12. Juni 2003 der Konferenz der kantonalen Erziehungsdirektoren.
 § 20. Schulversuche
 Im Rahmen von Schulversuchen kann in Absprache mit dem Departement
 für Bildung und Kultur von dieser Verordnung abgewichen werden.
-§ 21. Rechtsmittel
-Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn
-Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht
-werden. Der Entscheid des Departements für Bildung und Kultur ist endgültig.
 
 5
 
 414.134
+§ 21. Rechtsmittel
+Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn
+Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht
+1
+werden. ... )
+
 II. Übergangs- und Schlussbestimmungen
 § 22. Aufhebung geltenden Rechts
 1
 Die Vollzugsverordnung zum Gesetz über die Diplommittelschule vom 13.
-1
+2
 Mai 1991 ) ist aufgehoben. Vorbehalten bleibt Absatz 2.
 2
 Für die zweijährigen Diplommittelschulen gelten bis Ende des Schuljahrs
@@ -260,7 +262,9 @@ Für die zweijährigen Diplommittelschulen gelten bis Ende des Schuljahrs
 § 23. Repetierende der Diplommittelschulen
 Repetierende der Diplommittelschulen treten in die Fachmittelschule über,
 wobei für sie die Rechtsgrundlagen der Fachmittelschule gelten. Die Leitung der Fachmittelschule regelt die Einzelheiten.
-§ 24. Inkrafttreten
+3
+
+§ 24. Inkrafttreten )
 Diese Verordnung tritt am 1. August 2004 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 15. Juli 2004 unbenutzt abgelaufen.
@@ -270,7 +274,15 @@ ________________
 1
 
 )
+)
+)
+
+2
+3
 
 6
 
+§ 21 zweiter Satz aufgehoben am 13. Januar 2009.
 GS 92, 107 (BGS 414.132).
+Inkrafttreten der Änderungen vom:
+- 13. Januar 2009 am 1. Januar 2009.
