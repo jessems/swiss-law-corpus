@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.61"
 title: "LOI sur les fusions de communes"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/117204/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21331"
 format: "pdf"
 ---
 
-Adopté le 07.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.02.2005 (en vigueur)
+Adopté le 07.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les fusions de communes
@@ -95,16 +95,16 @@ Compétence des autorités délibérantes
 1
 La convention de fusion est adoptée simultanément par le conseil général ou communal de chacune des communes
 concernées.
-2
-
-Lorsque la proposition de fusion résulte d'une votation populaire, les conseils généraux ou communaux des communes
-concernées formulent uniquement une recommandation de vote sur la convention de fusion à l'attention des corps
-électoraux.
 
 175.61
 
 L. fusions de communes
 
+2
+
+Lorsque la proposition de fusion résulte d'une votation populaire, les conseils généraux ou communaux des communes
+concernées formulent uniquement une recommandation de vote sur la convention de fusion à l'attention des corps
+électoraux.
 Art. 8
 Votations populaires sur la convention de fusion
 1
@@ -163,25 +163,24 @@ autorités de la nouvelle commune seront constituées sans élection pour la fin
 convention de fusion doit indiquer le nombre des membres du conseil communal et de la municipalité, ainsi que les
 modalités de leur désignation. A défaut, le conseil communal et la municipalité sont constitués en réunissant les autorités de
 chacune des communes qui fusionnent. Dans tous les cas, la convention de fusion désigne nommément le syndic.
-Art. 14
-
-Représentativité
+Représentativité 1
 a) Elections
 1
 En dérogation à l'article 13, alinéa 1er de la présente loi, la convention de fusion peut prévoir que, pour la première
-élection, chacune des communes qui fusionnent continue à former un arrondissement électoral pour l'élection du conseil
-communal, de la municipalité ou de ces deux autorités.
+élection du conseil communal, de la municipalité ou de ces deux autorités, les communes qui fusionnent constituent
+plusieurs arrondissements électoraux composés chacun d'une ou de plusieurs communes.
+Art. 14
+
 2
 
 Dans ce cas, les sièges du conseil communal ou de la municipalité de la nouvelle commune sont répartis entre les
-communes qui fusionnent, proportionnellement à l'effectif de leur population selon le dernier recensement annuel cantonal.
-Il peut être dérogé aux limites que la loi sur les communes Afixe au nombre des membres du conseil communal. Chaque
-commune a droit au moins à un siège au conseil communal.
+arrondissements, proportionnellement à l'effectif de leur population selon le dernier recensement annuel cantonal. Il peut
+être dérogé aux limites que la loi sur les communes A fixe au nombre des membres du conseil communal. Chaque
+arrondissement a droit au moins à un siège au conseil communal.
 3
 
-Lorsque les communes qui fusionnent forment chacune un arrondissement électoral pour l'élection du conseil communal,
-la convention de fusion impose le mode d'élection qui s'appliquera à tous les arrondissements électoraux ou laisse chacune
-des communes qui fusionnent choisir le mode d'élection qu'elle entend appliquer.
+Lorsque les communes qui fusionnent constituent plusieurs arrondissements électoraux pour l'élection du conseil
+communal, la convention de fusion impose le mode d'élection qui s'appliquera à tous les arrondissements électoraux.
 4
 
 Lorsque la première élection a lieu en cours de législature, la convention de fusion peut prévoir que la même solution
@@ -190,16 +189,17 @@ s'applique encore une fois lors des élections générales pour la législature 
 
 La nouvelle commune forme un seul et unique arrondissement électoral pour l'élection du syndic.
 
-b) Vacances
-Art. 15
-1
-Au cours de la législature où chaque ancienne commune constitue un arrondissement électoral, les sièges devenus vacants
-au conseil communal ou à la municipalité doivent être repourvus séparément dans le ou les arrondissements concernés,
-conformément à la loi sur les communes Aet à la loi sur l'exercice des droits politiques B.
+L. fusions de communes
 
 175.61
 
-L. fusions de communes
+b) Vacances
+Art. 15 1
+1
+Au cours des législatures où les anciennes communes constituent plusieurs arrondissements électoraux au sens de
+l'article 14, alinéa 1er de la présente loi, les sièges devenus vacants au conseil communal ou à la municipalité doivent être
+repourvus séparément dans le ou les arrondissements concernés, conformément à la loi sur les communes A et à la loi sur
+l'exercice des droits politiques B.
 2
 
 En cas d'absence de candidat officiel dans un arrondissement électoral, la nouvelle commune forme alors l'arrondissement
@@ -277,28 +277,26 @@ pas à ce dernier cas.
 
 Les articles 104c à 104i et 106 de la loi du 28 février 1956 sur les communes Asont réservés.
 
+175.61
 Chapitre IV
+
+L. fusions de communes
 
 Incitation financière aux fusions de communes
 
 Art. 24
-Principe de l'incitation financière
+Principe de l'incitation financière 1
 1
 Les communes qui fusionnent ont droit à une incitation financière.
 2
 
-Un fonds d'incitation aux fusions de communes est constitué et alimenté conformément à un décret du Grand Conseil.
+…
 
 Art. 25
 Calcul de l'incitation financière
 1
 L'incitation financière consiste en un montant en francs par habitant des communes qui fusionnent. Ce montant est fixé
 par un décret du Grand Conseil.
-
-175.61
-
-L. fusions de communes
-
 2
 
 L'incitation financière est plafonnée à 1'500 habitants par commune qui fusionne et à 3'000 habitants pour l'ensemble des
@@ -343,21 +341,21 @@ Chapitre V
 Dispositions transitoires et finales
 
 Art. 28
-Incitation financière complémentaire (prime à la fusion)
+Incitation financière complémentaire (prime à la fusion) 1
 1
 L'incitation financière du chapitre IV est majorée pendant les 10 ans qui suivent l'entrée en vigueur de la présente loi.
 2
 
-La majoration consiste en la multiplication par 2 du montant de l'incitation financière pendant les 5 années qui suivent
+La majoration consiste en la multiplication par 2 du montant de l'incitation financière pendant les 7 années qui suivent
 l'entrée en vigueur de la présente loi.
 3
 
-La majoration consiste en la multiplication par 1,5 du montant de l'incitation financière dès la 6ème année qui suit l'entrée
+La majoration consiste en la multiplication par 1,5 du montant de l'incitation financière dès la 8ème année qui suit l'entrée
 en vigueur de la présente loi.
 4
 
 Le jour où les corps électoraux de toutes les communes qui fusionnent ont donné simultanément leur consentement à la
-convention de fusion est déterminant pour dire si la fusion a lieu dans les 5 ou 10 ans.
+convention de fusion est déterminant pour dire si la fusion a lieu dans les 7 ou 10 ans.
 5
 
 Les dispositions du chapitre IV s'appliquent par analogie aux dissolutions des fractions de communes. Pour le calcul de
@@ -381,6 +379,11 @@ vigueur des nouvelles dispositions relatives au droit d'initiative en matière c
 
 Le délai de deux mois de l'article 111, alinéa 2 de la loi du 16 mai 1989 sur l'exercice des droits politiques est porté à six
 mois.
+
+L. fusions de communes
+
+175.61
+
 Art. 31
 1
 
@@ -399,7 +402,7 @@ Tableau des modifications ( LFusCom )
 175.61
 
 en vigueur
-Etat au 01.02.2005
+Etat au 01.01.2009
 
 Loi sur les fusions de communes (LFusCom)
 du 07.12.2004
@@ -429,6 +432,10 @@ modif. en
 
 (RA/FAO 31.10.2008)
 
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+
 bloc le 07.10.2008
 Actes liés
 Art.
@@ -444,10 +451,6 @@ Alinéa(s)
 2-4
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
@@ -455,10 +458,10 @@ Modification
 Abrogation
 Modification
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 Tableau des commentaires (LFusCom)
 
@@ -483,6 +486,10 @@ Art. 22
 Comm. A :
 
 Loi du 28.02.1956 sur les communes ( RSV 175.11)
+
+Comm. B :
+
+Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
 
 Comm. B :
 
