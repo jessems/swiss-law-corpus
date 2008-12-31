@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20081101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. November 2008)
+vom 16. Mai 2007 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -93,7 +93,8 @@ sind (Kap. I B Ziff. 6 des Abkommens);
 
 b.
 
-Tiere der Schweinegattung: Bescheinigung, dass die Tiere frei von der Aujeszky’schen Krankheit sind (Kap. I B Ziff. 7 des Abkommens); und
+Tiere der Schweinegattung: Bescheinigung, dass die Tiere frei von der
+Aujeszky’schen Krankheit sind (Kap. I B Ziff. 7 des Abkommens); und
 
 c.
 
@@ -108,13 +109,14 @@ Tierarzt im Traces-Zeugnis vermerkt werden.
 3 Werden die Tiere aus Drittstaaten eingeführt, so ist von der amtlichen Tierärztin
 
 oder dem amtlichen Tierarzt eine Zusatzbescheinigung auszustellen, die eine seuchenpolizeiliche Bestätigung nach Absatz 1 enthält. Der Text der Zusatzbescheinigung wird im Internet7 veröffentlicht.
-Art. 5
+Art. 58
 
 Kontrolle durch den grenztierärztlichen Dienst
 
-Die Tiere und Tierprodukte aus Drittstaaten, die durch den grenztierärztlichen
-Dienst kontrolliert werden müssen, sind in Anhang 2 aufgeführt.
-Art. 5a8
+Die grenztierärztliche Kontrollpflicht für Sendungen aus Drittländern, die im Luftverkehr eingeführt werden, richtet sich nach der Entscheidung der Kommission
+2007/275/EG vom 17. April 20079 mit Verzeichnissen von Tieren und Erzeugnissen,
+die gemäss den Richtlinien 91/496/EWG und 97/78/EG des Rates an Grenzkontrollstellen zu kontrollieren sind.
+Art. 5a10
 
 Ein- und Durchfuhren mit besonderen Auflagen
 
@@ -125,11 +127,16 @@ aufgeführt.
 6
 7
 8
+9
+10
 
 2
 
 SR 0.916.026.81
 http://www.bvet.admin.ch/ein_ausfuhr/?lang=de
+Fassung gemäss Ziff. I der V des EVD vom 31. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5273).
+ABl. L 116 vom 4.5.2007, S. 9.
 Eingefügt gemäss Ziff. I der V des EVD vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4443).
 
@@ -142,67 +149,31 @@ Art. 6
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung des EVD vom 22. September 19979
+1. Verordnung des EVD vom 22. September 199711
 über die biologische Landwirtschaft
 Art. 16d Abs. 1
 …
 Anhang 9 Ziff. 17
 …
-2. Verordnung des EVD vom 23. November 200510 über die Hygiene beim
+2. Verordnung des EVD vom 23. November 200512 über die Hygiene beim
 Schlachten
 Ingress
 …
-Art. 7
-
-Übergangsbestimmungen
-
-1 Die stichprobenweise Kontrolle von Sendungen nach Artikel 52 Absatz 2 Buch-
-
-stabe d der EDAV ist durchzuführen für Sendungen nach Anhang 2.
-2 Selbstgefangene Fische und Fleisch von selbst erlegtem Wild mit einem Gewicht
-
-von höchstens 50 Kilogramm können bis zum 31. Dezember 2007 ohne grenztierärztliche Untersuchung eingeführt werden, falls die anmeldepflichtige Person bei der
-Einfuhr eine Berechtigung zur Jagd oder zur Fischerei im Herkunftsland der eingeführten Ware vorweisen kann. Davon ausgenommen ist Fleisch von selbst erlegtem
-Wild aus:
-a.
-
-Moldau;
-
-b.
-
-Russland;
-
-c.
-
-der Ukraine;
-
-d.
-
-Belarus;
-
-e.
-
-allen Ländern Afrikas;
-
-f.
-
-allen Ländern Asiens;
-
-g.
-
-allen Ländern Südamerikas mit Ausnahme von Chile.
-
+Art. 713
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft
 
-9
-10
+11
+12
+13
 
 SR 910.181. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 817.190.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Aufgehoben durch Ziff. I der V des EVD vom 31. Okt. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 5273).
 
 3
 
@@ -210,7 +181,7 @@ SR 817.190.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Landwirtschaft
 
-Anhang 111
+Anhang 114
 (Art. 3 Abs. 1)
 
 Erlasse der Europäischen Gemeinschaft betreffend Ein- und
@@ -254,16 +225,16 @@ Entscheidung 2007/453/EG der Kommission vom
 BSE-Risiko
 (ABl. L 172 vom 30.6.2007, S. 84)
 
-11
+14
 
 4
 
-Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385), 29. Okt.
-2007 (AS 2007 5053), 30. Okt. 2007 (AS 2007 5051), 19. Dez. 2007 (AS 2008 83),
-28. Jan. 2008 (AS 2008 333), 10. März 2008 (AS 2008 713), des BVET vom 4. Juni 2008
-(AS 2008 2639), vom 30. Juni 2008 (AS 2008 3171), vom 6. Aug. 2008 (AS 2008 3849),
-vom 26. Aug. 2008 (AS 2008 4039), vom 3. Okt. 2008 (AS 2008 4661) und vom 21. Okt.
-2008, in Kraft seit 1. Nov. 2008 (AS 2008 4795).
+Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385),
+29. Okt. 2007 (AS 2007 5053), 30. Okt. 2007 (AS 2007 5051), 19. Dez. 2007
+(AS 2008 83), 28. Jan. 2008 (AS 2008 333), 10. März 2008 (AS 2008 713), des BVET
+vom 4. Juni 2008 (AS 2008 2639), vom 30. Juni 2008 (AS 2008 3171), vom 6. Aug. 2008
+(AS 2008 3849), vom 26. Aug. 2008 (AS 2008 4039), vom 3. Okt. 2008 (AS 2008 4661)
+und vom 21. Okt. 2008, in Kraft seit 1. Nov. 2008 (AS 2008 4795).
 
 916.443.106
 
@@ -748,7 +719,7 @@ zuletzt geändert durch Verordnung (EG) Nr. 1666/2006 der
 Kommission vom 6. November 2006 zur Änderung der
 Verordnung (EG) Nr. 2076/2005 zur Festlegung von Übergangsregelungen für die Durchführung der Verordnungen (EG)
 Nr. 853/2004, (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des
-Europäischen Parlaments und des Rates12
+Europäischen Parlaments und des Rates15
 (ABl. L 320 vom 18.11.2006, S. 47)
 4. Gelatine
 
@@ -793,7 +764,7 @@ Verordnungen, Beschlüsse und Entscheidungen in den
 Bereichen freier Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des
 Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuer-
 
-12
+15
 
 Anmerkung:
 Die Einfuhr von Fischereierzeugnissen in die Schweiz aus Ländern gemäss Anhang II ist
@@ -1417,6 +1388,7 @@ Kommission vom 16. April 2007 zur Festlegung neuer
 Veterinärbescheinigungen für die Einfuhr von lebenden Tieren,
 Sperma, Embryonen, Eizellen und Erzeugnissen tierischen
 Ursprungs in die Gemeinschaft im Rahmen der Entscheidungen 79/542/EWG, 92/260/EWG, 93/195/EWG,
+93/196/EWG, 93/197/EWG, 95/328/EG, 96/333/EG,
 
 23
 
@@ -1428,7 +1400,6 @@ Landwirtschaft
 
 EU-Erlass
 
-93/196/EWG, 93/197/EWG, 95/328/EG, 96/333/EG,
 96/539/EG, 96/540/EG, 2000/572/EG, 2000/585/EG,
 2000/666/EG, 2002/613/EG, 2003/56/EG, 2003/779/EG,
 2003/804/EG, 2003/858/EG, 2003/863/EG, 2003/881/EG,
@@ -1486,7 +1457,6 @@ Verordnung (EG) Nr. 318/2007 der Kommission vom
 Einfuhr bestimmter Vogelarten in die Gemeinschaft sowie der
 dafür geltenden Quarantänebedingungen
 (ABl. L 84 vom 24.3.2007, S. 7)
-zuletzt geändert durch Verordnung (EG) Nr. 754/2008 der
 
 24
 
@@ -1498,6 +1468,7 @@ Kategorie
 
 EU-Erlass
 
+zuletzt geändert durch Verordnung (EG) Nr. 754/2008 der
 Kommission vom 31. Juli 2008 zur Änderung der Verordnung
 (EG) Nr. 318/2007 zur Festlegung der Veterinärbedingungen
 für die Einfuhr bestimmter Vogelarten in die Gemeinschaft
@@ -1549,10 +1520,6 @@ dieser Tiere und Erzeugnisse durch die Gemeinschaft
 zugelassen ist, zur Festlegung der diesbezüglichen Veterinärbescheinigungen und zur Änderung der Entscheidungen
 93/342/EWG, 2000/585/EG und 2003/812/EG
 (ABl. L 295 vom 25.10.2006, S. 1)
-zuletzt geändert durch Entscheidung 2007/843/EG der
-Kommission vom 11. Dezember 2007 über die Genehmigung
-von Programmen zur Bekämpfung von Salmonellen in Gallusgallus-Zuchtherden in bestimmten Drittländern gemäss der
-Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments
 
 25
 
@@ -1564,6 +1531,10 @@ Landwirtschaft
 
 EU-Erlass
 
+zuletzt geändert durch Entscheidung 2007/843/EG der
+Kommission vom 11. Dezember 2007 über die Genehmigung
+von Programmen zur Bekämpfung von Salmonellen in Gallusgallus-Zuchtherden in bestimmten Drittländern gemäss der
+Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments
 und des Rates und zur Änderung der Entscheidung
 2006/696/EG hinsichtlich bestimmter, die öffentliche Gesundheit betreffender Anforderungen bei der Einfuhr von Geflügel
 und Bruteiern
@@ -1609,11 +1580,6 @@ Entscheidung 2000/572/EG der Kommission vom
 und der Veterinärbescheinigungen für die Einfuhr von Hackfleisch/Faschiertem und Fleischzubereitungen aus Drittländern
 und zur Aufhebung der Entscheidung 97/29/EG
 (ABl. L 240 vom 23.9.2000, S. 19)
-zuletzt geändert durch Entscheidung 2008/592/EG der
-Kommission vom 3. Juli 2008 zur Änderung der Entscheidung
-2000/572/EG zur Festlegung der Veterinärbedingungen und
-der Veterinärbescheinigungen für die Einfuhr von Fleischzubereitungen aus Drittländern in die Gemeinschaft
-(ABl. L 190 vom 18.7.2008, S. 27)
 
 26
 
@@ -1625,6 +1591,11 @@ Kategorie
 
 EU-Erlass
 
+zuletzt geändert durch Entscheidung 2008/592/EG der
+Kommission vom 3. Juli 2008 zur Änderung der Entscheidung
+2000/572/EG zur Festlegung der Veterinärbedingungen und
+der Veterinärbescheinigungen für die Einfuhr von Fleischzubereitungen aus Drittländern in die Gemeinschaft
+(ABl. L 190 vom 18.7.2008, S. 27)
 24a. Speisegelatine,
 Kollagen und Rohstoffe zur
 Herstellung von Speisegelatine und Kollagen
@@ -1669,21 +1640,6 @@ Entscheidung 2003/779/EG der Kommission vom
 und des Veterinärzeugnisses für die Einfuhr von Tierdärmen
 aus Drittländern
 (ABl. L 285 vom 1.11.2003, S. 38)
-zuletzt geändert durch 2004/414/EG Entscheidung der
-Kommission vom 28. April 2004 zur Änderung der
-Entscheidung 2003/779/EG der Kommission hinsichtlich der
-Veterinärbedingungen und -bescheinigungen bei der Durchfuhr
-oder der vorübergehenden Lagerung von Tierdärmen in der
-Gemeinschaft
-(ABl. L 151 vom 30.4.2004, S. 65)
-
-27. tierische Nebenprodukte
-
-Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments
-und des Rates vom 3. Oktober 2002 mit Hygienevorschriften
-für nicht für den menschlichen Verzehr bestimmte tierische
-Nebenprodukte
-(ABl. L 273 vom 10.10.2002, S. 1)
 
 27
 
@@ -1695,12 +1651,27 @@ Landwirtschaft
 
 EU-Erlass
 
+zuletzt geändert durch 2004/414/EG Entscheidung der
+Kommission vom 28. April 2004 zur Änderung der
+Entscheidung 2003/779/EG der Kommission hinsichtlich der
+Veterinärbedingungen und -bescheinigungen bei der Durchfuhr
+oder der vorübergehenden Lagerung von Tierdärmen in der
+Gemeinschaft
+(ABl. L 151 vom 30.4.2004, S. 65)
+27. tierische Nebenprodukte
+
+Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments
+und des Rates vom 3. Oktober 2002 mit Hygienevorschriften
+für nicht für den menschlichen Verzehr bestimmte tierische
+Nebenprodukte
+(ABl. L 273 vom 10.10.2002, S. 1)
 zuletzt geändert durch Verordnung (EG) Nr. 777/2008 der
 Kommission vom 4. August 2008 zur Änderung der Anhänge
 I, V und VII der Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des Rates mit Hygienevorschriften für
 nicht für den menschlichen Verzehr bestimmte tierische
 Nebenprodukte
 (ABl. L 207 vom 5.8.2008, S. 9)
+
 28.
 
 …
@@ -1733,6 +1704,17 @@ Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments
 und des Rates und zur Änderung der Verordnungen (EG)
 Nr. 853/2004 und (EG) Nr. 854/2004
 (ABl. L 338 vom 22.12.2005, S. 27)
+
+28
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
+
 zuletzt geändert durch Verordnung (EG) Nr. 1244/2007 der
 Kommission vom 24. Oktober 2007 zur Änderung der
 Verordnung (EG) Nr. 2074/2005 hinsichtlich der Durchführungsmassnahmen für bestimmte Erzeugnisse tierischen
@@ -1750,17 +1732,6 @@ Entscheidung 2006/199/EG der Kommission vom
 Fischereierzeugnissen aus den Vereinigten Staaten von
 Amerika
 (ABl. L 71 vom 10.3.2006, S. 17)
-
-28
-
-916.443.106
-
-EDAV-Kontrollverordnung
-
-Kategorie
-
-EU-Erlass
-
 Entscheidung 2006/236/EG der Kommission vom
 21. März 2006 über Sondervorschriften für die Einfuhr von
 zum Verzehr bestimmten Fischereierzeugnissen aus
@@ -1790,6 +1761,17 @@ Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments
 und des Rates und zur Änderung der Verordnungen (EG)
 Nr. 853/2004 und (EG) Nr. 854/2004
 (ABl. L 338 vom 22.12.2005, S. 27)
+
+29
+
+916.443.106
+
+Kategorie
+
+Landwirtschaft
+
+EU-Erlass
+
 zuletzt geändert durch Verordnung (EG) Nr. 1244/2007 der
 Kommission vom 24. Oktober 2007 zur Änderung der
 Verordnung (EG) Nr. 2074/2005 hinsichtlich der Durchführungsmassnahmen für bestimmte Erzeugnisse tierischen
@@ -1797,7 +1779,6 @@ Ursprungs, die zum menschlichen Verzehr bestimmt sind, und
 zur Festlegung spezifischer Bestimmungen über amtliche
 Kontrollen zur Fleischuntersuchung
 (ABl. L 281 vom 25.10.2007, S. 12)
-
 32. Sperma, Eizellen und
 Embryonen von Schafen und
 Ziegen
@@ -1814,17 +1795,6 @@ Entscheidung 2006/656/EG der Kommission vom
 20. September 2006 über die Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Zierfischen
 (ABl. Nr. L 271, 30.09.2006, S. 71)
-
-29
-
-916.443.106
-
-Kategorie
-
-Landwirtschaft
-
-EU-Erlass
-
 zuletzt geändert durch Entscheidung 2008/641/EG der
 Kommission vom 31. Juli 2008 zur Abweichung von den
 Entscheidungen 2003/858/EG und 2006/656/EG und zur
@@ -1832,10 +1802,9 @@ Aussetzung der Einfuhren von Sendungen bestimmter lebender
 Fische und bestimmter Erzeugnisse der Aquakultur aus
 Malaysia in die Gemeinschaft
 (ABl. L 207 vom 5.8.2008, S. 34)
+
 34. Honig und andere
 Imkereierzeugnisse
-
-30
 
 Verordnung (EG) Nr. 2074/2005 der Kommission vom
 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG)
@@ -1856,298 +1825,25 @@ zur Festlegung spezifischer Bestimmungen über amtliche
 Kontrollen zur Fleischuntersuchung
 (ABl. L 281 vom 25.10.2007, S.12)
 
+30
+
 EDAV-Kontrollverordnung
 
 916.443.106
-Anhang 213
-(Art. 5)
+Anhang 216
 
-Tiere und Tierprodukte, die bei der Ein- und Durchfuhr vom
-grenztierärztlichen Dienst kontrolliert werden müssen
-Die grenztierärztliche Kontrollpflicht für Sendungen aus Drittländern, die im Luftverkehr eingeführt werden, richtet sich nach der Entscheidung der Kommission
-2007/275/EG vom 17. April 200714 mit Verzeichnissen von Tieren und Erzeugnissen, die gemäss den Richtlinien 91/496/EWG und 97/78/EG des Rates an Grenzkontrollstellen zu kontrollieren sind.
-Folgende Sendungen, die auf anderen Verkehrswegen aus Drittländern und auf allen
-Verkehrswegen aus der EG ein- oder durchgeführt werden, sind bis zur Vereinbarung der gegenseitigen Abschaffung der grenztierärztlichen Kontrollen mit der EU
-einer grenztierärztlichen Kontrolle zuzuführen (Art. 52 Abs. 2 Bst. a EDAV):
-Zolltarifnummer
+16
 
-a. Tiere
-0101
-0102
-0103
-0104
-0105
-0106.1100
-ex 0106.1900
-0106.3100/3990
-ex 0106.9000
-0301.9100/9980
-ex 0306.2100/2900
-ex 0307.1000/2100,
-3100, 4100, 5100,
-6000, 9100
-ex 9508
-
-Bezeichnung der Ware
-
-Pferde, Esel, Maultiere und Maulesel
-Tiere der Rindviehgattung
-Tiere der Schweinegattung
-Tiere der Schaf- oder Ziegengattung
-Hausgeflügel: Hühner, Enten, Gänse, Truthühner und Perlhühner
-Primaten
-andere Säugetiere, ausgenommen Mäuse, Ratten, Meerschweinchen
-und Goldhamster
-Vögel
-Frösche zu Speisezwecken; Bienenvölker, Bienenköniginnen mit
-Begleitbienen
-Fische (einschliesslich Rundmäuler)
-Krebstiere
-Weichtiere und andere wirbellose Wassertiere
-Lebende Tiere für Zirkusse und Tierschauen
-
-b. tierischer Samen, unbefruchtete Eier und Embryonen
-ex 0407
-Vogeleier, nicht zu Speisezwecken
-0511.1010/1090
-Samen von Stieren
-ex 0511.9190
-Fischeier
-ex 0511.9980
-Anderer tierischer Samen, unbefruchtete und befruchtete Eizellen
-(Embryonen) von Wirbeltieren
-13
-14
-
-Bereinigt gemäss Ziff. I der V des EVD vom 18. Aug. 2008, in Kraft seit 1. Sept. 2008
-(AS 2008 3941).
-ABl. L 116 vom 04.05.2007, S. 9.
+Aufgehoben durch Ziff. II der V des EVD vom 31. Okt. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 5273).
 
 31
 
 916.443.106
 
-Zolltarifnummer
-
 Landwirtschaft
 
-Bezeichnung der Ware
-
-c. Lebensmittel tierischer Herkunft
-0201/0210
-Fleisch und geniessbare Schlachtnebenprodukte
-0302/0307
-Fische, Krebstiere, Weichtiere und andere wirbellose Wassertiere,
-nicht lebend; Mehl, Pulver und Agglomerate in Form von Pellets
-davon, zur menschlichen Ernährung geeignet
-0401/0406
-Milch und Milchprodukte
-ex 0504.0031, 0090
-Därme, Magen und Blasen von anderen Tieren als Fischen, ganz oder
-geteilt, als Wursthüllen bestimmt oder zur menschlichen Ernährung
-geeignet
-0506
-Knochen und Stirnbeinzapfen, roh, entfettet, einfach bearbeitet (aber
-nicht zugeschnitten), mit Säure behandelt oder entleimt; Mehl und
-Abfälle dieser Stoffe
-ex 0511.9190
-Fischeier
-1501.0018/0019
-Schweinefett (einschliesslich Schweineschmalz)
-1502.0091/0099
-Fette von Tieren der Rindvieh-, Schaf- oder Ziegengattung, roh
-(nicht ausgeschmolzen)
-d. Lebensmittel mit einem Anteil von Lebensmitteln tierischer Herkunft
-1601/1602
-Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen auf der Grundlage dieser Erzeugnisse; andere Zubereitungen und Konserven aus
-Fleisch, Schlachtnebenprodukten oder Blut
-1604/1605
-Fischzubereitungen und Fischkonserven; Kaviar und Kaviarersatz
-aus Fischeiern zubereitet; Krebstiere, Weichtiere und andere wirbellose Wassertiere, zubereitet oder haltbar gemacht
-ex 1902.2000
-Teigwaren, gefüllt (auch gekocht oder in anderer Weise zubereitet),
-mit einem Gehalt an Fleisch von über 20 Gewichtsprozent
-ex 2103.9000
-Zubereitungen zum Herstellen von Gewürzsaucen und zubereitete
-Gewürzsaucen; zusammengesetzte Würzmittel: mit einem Gehalt an
-Fleisch von über 20 Gewichtsprozent
-ex 2104
-Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen oder
-Brühen, zubereitet; zusammengesetzte, homogenisierte Nahrungsmittelzubereitungen: mit einem Gehalt an Fleisch von über
-20 Gewichtsprozent
-ex 3002.1000
-Tierisches Blutplasma
-ex 4206.9000
-Waren aus Därmen, Goldschlägerhaut, Blasen oder Sehnen, als
-Wursthüllen bestimmt
-e. tierische Nebenprodukte (ausgenommen Futter für Aquarientiere)
-0201/0210
-Fleisch und geniessbare Schlachtnebenprodukte
-0302/0304,
-Fische, Krebstiere, Weichtiere und andere wirbellose Wassertiere
-0305.2000/
-0306.2400,
-0307.1000/6000
-0401/0406
-Milch und Milchprodukte
-ex 0409
-Honig für die Verwendung in der Imkerei
-0410
-Geniessbare Waren tierischen Ursprungs, anderweit weder genannt
-noch inbegriffen
-
-32
-
-EDAV-Kontrollverordnung
-
-916.443.106
-
-Zolltarifnummer
-
-Bezeichnung der Ware
-
-ex 0502
-0504.0010,
-0039/0090
-ex 0505.1010, 9011,
-9090
-
-Borsten, roh, unverarbeitet
-Därme, Blasen und Mägen von anderen Tieren als Fischen, ganz oder
-geteilt, ausgenommen Labpulver für die Käseherstellung
-Vogelbälge und andere Vogelteile, mit ihren Federn oder Daunen,
-Federn und Teile von Federn (auch beschnitten), Daunen, roh; Mehl
-und Abfälle von Federn oder Federteilen, roh
-Knochen und Stirnbeinzapfen, roh, entfettet, einfach bearbeitet (aber
-nicht zugeschnitten), mit Säure behandelt oder entleimt; Mehl und
-Abfälle dieser Stoffe
-Hörner, Geweihe, Hufe und Klauen von Huftieren, Krallen und
-Schnäbel von Vögeln, roh oder einfach bearbeitet, aber nicht
-zugeschnitten
-Bibergeil; Kanthariden; Galle, auch getrocknet; Drüsen und andere
-Stoffe tierischen Ursprungs, die zur Herstellung von Arzneiwaren
-verwendet werden, frisch, gekühlt, gefroren oder auf andere Weise
-vorläufig haltbar gemacht
-Waren tierischen Ursprungs, anderweit weder genannt noch
-inbegriffen; nicht lebende Tiere, der Kapitel 01 oder 03, zur
-menschlichen Ernährung nicht geeignet
-Tierische Fette und Öle und ihre Fraktionen (einschliesslich
-Schmalzstearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl);
-Zubereitungen aus solchen Fetten, Ölen, Fraktionen und dergleichen;
-Rückstände aus der Verarbeitung von solchen Fetten, Ölen,
-Fraktionen und dergleichen
-
-ex 0506
-ex 0507.9000
-ex 0510
-
-ex 0511.9110/9980
-1501.0012/0013,
-0022/0023,
-1502.0011/0019,
-1503.0010,
-1504.1010/2099,
-1506.0011/0019,
-1516.1010,
-1518.0093/0097
-ex 1521.9010/9020
-1601/1603
-
-1604/1605
-1905.9072/9079
-ex 2103. 1000/2000,
-9000
-2301
-
-ex 2309
-ex 2835.2500
-
-Bienenwachs zur Verwendung in der Imkerei
-Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen auf der Grundlage dieser Erzeugnisse; andere Zubereitungen und Konserven aus
-Fleisch, Schlachtnebenprodukten oder Blut; Extrakte und Säfte von
-Fleisch, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen
-Wassertieren
-Fischzubereitungen und Fischkonserven; Kaviar und Kaviarersatz
-aus Fischeiern zubereitet; Krebstiere, Weichtiere und andere wirbellose Wassertiere, zubereitet oder haltbar gemacht
-Backwaren mit einem Gehalt an Fleisch, Schlachtnebenprodukten,
-Blut, Wurst oder einer Kombination dieser Erzeugnisse von mehr als
-10, jedoch nicht mehr als 20 Gewichtsprozent
-Zubereitungen zum Herstellen von Gewürzsaucen und zubereitete
-Gewürzsaucen; zusammengesetzte Würzmittel: Bestandteile
-tierischer Herkunft enthaltend
-Mehl, Pulver und Agglomerate in Form von Pellets, von Fleisch,
-Schlachtnebenprodukten, Fischen, Krebstieren, Weichtieren oder
-anderen wirbellosen Wassertieren, zur menschlichen Ernährung nicht
-geeignet; Grieben
-Tierfutter, Bestandteile tierischer Herkunft enthaltend
-Calciumhydrogenorthophosphat (Dicalciumphosphat), unter
-Verwendung von Ausgangsstoffen tierischer Herkunft hergestellt
-
-33
-
-916.443.106
-
-Landwirtschaft
-
-Zolltarifnummer
-
-Bezeichnung der Ware
-
-ex 2835.2600
-
-Tricalciumphosphat, unter Verwendung von Ausgangsstoffen
-tierischer Herkunft hergestellt
-Antisera, andere Blutfraktionen und modifizierte immunologische
-Erzeugnisse; tierischer Herkunft, ausgenommen medizinische
-Produkte für den Endverbrauch
-Kaseine, Kaseinate und andere Kaseinderivate; Kaseinleime
-Eieralbumin, Milchalbumin
-Gelatine tierischen Ursprungs; Kollagen und andere tierische
-Eiweissstoffe
-Rohe Häute und Felle von Huftieren und Vögeln
-
-ex 3002.1000
-ex 3501
-ex 3502.1110/2000
-3503/3504.0000
-ex 4101/4102;
-4103.3000/9000
-ex 4205.0099
-ex 4206.0090
-ex 4301. 3000,
-8000/9000
-5103
-ex 9705.0000
-f. Heu und Stroh
-ex 1213
-ex 1214.9011/9090
-ex 3101
-
-Kauspielzeug, aus ungegerbten Huftierhäuten, ohne Zusatzstoffe,
-für Hunde
-Wursthüllen und Kauknochen oder Waren zur Herstellung von
-Kauknochen
-rohe Pelze oder Teile davon von Huftieren
-Abfälle von Wolle oder feinen oder groben Tierhaaren, roh, von
-Huftieren
-Trophäen von Vögeln oder Huftieren, keiner vollständigen
-taxodermischen Behandlung unterzogen
-Stroh
-Heu
-Tierdung, unbehandelt
-
-g. weitere Stoffe, die Träger von Seuchenerregern sein können
-ex 3002.9000
-tierpathogene Keime, Erzeugnisse, die tierisches Blut enthalten und
-immunologische Erzeugnisse, ausgenommen medizinische Produkte
-für den Endverbrauch
-
-34
-
-EDAV-Kontrollverordnung
-
-916.443.106
-Anhang 315
+Anhang 317
 (Art. 5a)
 
 Tierprodukte, für deren Einfuhr besondere Auflagen gelten
@@ -2155,14 +1851,16 @@ Tierprodukte, für deren Einfuhr die besonderen Auflagen nach Artikel 8 Absätze
 4 EDTpV gelten, sind Tierprodukte, für die eine der folgenden Bescheinigungen
 erforderlich ist:
 
-15
-16
+17
+18
+
+32
 
 1.
 
 Bescheinigung nach dem Muster in Anhang X Kapitel 16 der Verordnung
 (EG) Nr. 1774/2002 des Europäischen Parlaments und des Rates vom
-3. Oktober 200216 mit Hygienevorschriften für nicht für den menschlichen
+3. Oktober 200218 mit Hygienevorschriften für nicht für den menschlichen
 Verzehr bestimmte tierische Nebenprodukte (V (EG) Nr. 1774/2002) für die
 Einfuhr von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörner und Hornprodukten (ausgenommen Hornmehl) sowie Hufen
 und Hufprodukten (ausgenommen Hufmehl), die nicht zur Verwendung als
@@ -2209,14 +1907,19 @@ ABl. L 273 vom 10.10.2002, S. 1, geändert durch Verordnung (EG) Nr. 829/2007 de
 Kommission vom 28. Juni 2007 zur Änderung der Anhänge I, II, VII, VIII, X und XI zur
 Verordnung (EG) Nr. 1774/2002.
 
-35
+EDAV-Kontrollverordnung
 
-916.443.106
 8.
 
-36
-
-Landwirtschaft
+916.443.106
 
 Bescheinigung nach dem Muster in Anhang X Kapitel 4C der Verordnung
 (EG) Nr. 1774/2002 für die Einfuhr von Blutprodukten für technische Zwecke, ausgenommen Equidenseren und Zwischenerzeugnisse gemäss Artikel 1 der Verordnung (EG) Nr. 2007/2006 der Kommission.
+
+33
+
+916.443.106
+
+34
+
+Landwirtschaft
