@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10.01"
 title: "Règlement d’application de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170287/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/170288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30928"
 format: "pdf"
 ---
@@ -22,9 +22,8 @@ du 23 décembre 1998
 (Entrée en vigueur : 1 er janvier 1999)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965 (ci-après : loi), notamment son article 2,
-alinéa 1; (7)
-vu l'ordonnance 07 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 22 septembre 2006, (6)
+vu la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965 (ci-après : la loi), notamment son article 2,
+alinéa 1, (7)
 arrête :
 
 Chapitre I Réglementation cantonale(7)
@@ -160,8 +159,10 @@ survivants et à l’assurance-invalidité
 01.01.2008
 
 11.11.2008
+26.11.2008
 
 11.11.2008
+01.01.2009
 
 Modifications :
 1. n.t. : 2, 3/1, 4/2, 11
@@ -176,3 +177,4 @@ a. : 1, 9
 n.t. : 1°cons., chap. I, 4, 5;
 a. : 2, 3
 8. n.t. : rectification selon 7C/1, B 2 05 (1, 6/1, 7/1, 7/4, 8/2, 12/1, 12/3, 12/4, 13/1, 13/2, 13/3, 14/2, 15/1, 15/2)
+9. a. : 2°cons.
