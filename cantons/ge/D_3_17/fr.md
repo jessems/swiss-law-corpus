@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175735/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/175736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -27,13 +27,13 @@ Art. 1 Champ d’application
 La présente loi est applicable aux impôts régis par les lois suivantes et forme avec ces dernières la législation désignée ci-après législation fiscale :
 a) lois sur l’imposition des personnes physiques, à savoir :
 1° loi sur l’imposition des personnes physiques (LIPP-I) – Objet de l’impôt – Assujettissement à l’impôt, du 22 septembre 2000,
-2° loi sur l’imposition dans le temps des personnes physiques (LITPP-II), du 31 août 2000,
+2° loi sur l’imposition dans le temps des personnes physiques (LITPP‑II), du 31 août 2000,
 3° loi sur l’imposition des personnes physiques (LIPP-III) – Impôt sur la fortune, du 22 septembre 2000,
-4° loi sur l’imposition des personnes physiques (LIPP‑IV) – Impôt sur le revenu (revenu imposable), du 22 septembre 2000,
+4° loi sur l’imposition des personnes physiques (LIPP-IV) – Impôt sur le revenu (revenu imposable), du 22 septembre 2000,
 5° loi sur l’imposition des personnes physiques (LIPP-V) – Détermination du revenu net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de la progression à
 froid, du 22 septembre 2000;
 b) loi sur l’imposition des personnes morales, du 23 septembre 1994;
-c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 ère partie (Titres I, II et IV) et 2 e partie (Titres I et II).
+c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 re partie (Titres I, II et IV) et 2 e partie (Titres I et II).
 Art. 2 Hiérarchie des normes
 1 Les dispositions spéciales contenues dans d’autres lois cantonales genevoises sont applicables si elles dérogent à la présente loi.
 2 La loi sur la procédure administrative, du 12 septembre 1985, est applicable pour autant que la présente loi n’y déroge pas.
@@ -49,9 +49,10 @@ Art. 5 Collaboration des administrations municipales
 2 Les administrations municipales peuvent être appelées à seconder le département dans l’examen des déclarations des contribuables domiciliés sur leur territoire.
 Art. 6 Autorité de réclamation
 L’autorité compétente pour instruire une réclamation est l’autorité dont la décision est contestée.
-Art. 7 Autorités cantonales de recours
-1 L’autorité de première instance compétente pour connaître d’un recours contre la décision sur réclamation est la commission cantonale de recours en matière d’impôts.
-2 Le Tribunal administratif est l’autorité de seconde instance compétente pour connaître des recours contre les décisions de la commission cantonale de recours en matière d’impôts.
+Art. 7 (11) Autorités cantonales de recours
+1 L'autorité de première instance compétente pour connaître d'un recours contre la décision sur réclamation est la commission cantonale de recours en matière administrative.
+2 Le Tribunal administratif est l'autorité de seconde instance compétente pour connaître des recours contre les décisions de la commission cantonale de recours en matière
+administrative.
 Art. 8 Autorité en matière d’inventaire au décès
 L’inventaire est établi et les scellés apposés par l’autorité compétente mentionnée à l’article 8 du règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre
 1958.
@@ -91,8 +92,8 @@ En faveur des autorités cantonales
 formation professionnelle, et le travail des jeunes gens, du 21 juin 1985 (3e partie, titre I, chapitre II); de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi
 d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi
 générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil et du code des obligations, du 7 mai 1981; de la loi sur la statistique publique
-cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les prestations cantonales
 
+cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les prestations cantonales
 accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la
 loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à
 l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968;
@@ -105,17 +106,16 @@ b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
-f) au personnel du registre foncier et du service de la mensuration officielle (10);
+f) au personnel du registre foncier et du service de la mensuration officielle (12);
 g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
-h) à la commission cantonale de recours en matière d’impôts cantonaux et communaux et à la commission cantonale de recours en matière d’impôt fédéral direct pour
-l’instruction des cas dont elles sont saisies;
+h) à la commission cantonale de recours en matière administrative pour l'instruction des cas en matière fiscale dont elle est saisie; (11)
 i) au personnel de l’Hospice général chargé de l’application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur
 l’aide sociale individuelle, du 22 mars 2007;(6)
 j) au personnel des caisses d’allocations familiales;
 k) aux magistrats communaux qui ont accès au rôle des contribuables domiciliés ou exerçant une activité sur le territoire de leur commune ainsi qu’au personnel désigné par eux;
 l) (8)
 m) au personnel de la caisse cantonale genevoise de compensation;
-n) au personnel du service des prestations complémentaires (10) chargé d’appliquer la législation sur les prestations fédérales et cantonales complémentaires à l’AVS-AI;
+n) au personnel du service des prestations complémentaires (12) chargé d’appliquer la législation sur les prestations fédérales et cantonales complémentaires à l’AVS-AI;
 o) au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
 p) à l’office cantonal de l’inspection et des relations du travail (5);
 q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
@@ -182,8 +182,8 @@ Art. 18 Droit d’être entendu et offre de preuves
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
 Art. 19 Notification
-1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 
+1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l’exige.
 3 Le département peut exiger que le contribuable qui a son domicile ou son siège à l’étranger désigne un représentant en Suisse.
 4 Lorsque le contribuable n’a pas de domicile connu ou qu’il se trouve à l’étranger, sans avoir de représentant ou de domicile de notification en Suisse, les décisions ou prononcés lui
@@ -213,10 +213,7 @@ b) lorsque le contribuable ou une personne solidairement responsable avec lui re
 c) lorsqu’une demande tendant à l’obtention d’une remise d’impôt est déposée;
 d) lorsqu’une poursuite pénale est introduite ensuite de soustraction d’impôt consommée ou de délit fiscal.
 4 La prescription du droit de procéder à la taxation est acquise dans tous les cas quinze ans après la fin de la période fiscale.
-Art. 23 Prescription du droit de percevoir l’impôt
-1 Les créances d’impôt, de l’Etat et des communes, se prescrivent par cinq ans à compter de l’entrée en force de la taxation.
-2 Pour la suspension et l’interruption de la prescription, l’article 22, alinéas 2 et 3, s’applique par analogie.
-3 La prescription est acquise dans tous les cas dix ans à compter de la fin de l’année au cours de laquelle la taxation est entrée en force.
+Art. 23(10)
 
 Titre III Procédure de taxation ordinaire
 Chapitre I Travaux préparatoires
@@ -265,8 +262,8 @@ extraits de comptes signés (bilan, compte de résultats et, le cas échéant, a
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
-
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
+
 Art. 30 Obligations propres aux propriétaires d’immeubles
 1 Le contribuable propriétaire d’un immeuble est tenu de communiquer au département l’état des revenus bruts de chacun des immeubles qu’il possède ou exploite, ainsi que tous
 autres renseignements jugés nécessaires pour déterminer la situation et la valeur exacte de chaque immeuble et de son revenu.
@@ -339,7 +336,7 @@ Art. 39 Conditions
 2 Le contribuable qui a été taxé d’office peut déposer une réclamation contre cette taxation uniquement pour le motif qu’elle est manifestement inexacte. La réclamation doit être
 motivée et indiquer, le cas échéant, les moyens de preuve.
 3 La réclamation déposée contre une décision de taxation déjà motivée peut être considérée comme un recours et transmise à la commission cantonale de recours en matière
-d’impôts, si le contribuable y consent.
+administrative, si le contribuable y consent.(11)
 Art. 40 Reconnaissance de la somme due
 1 La réclamation a un effet suspensif quant au montant contesté.
 2 La somme que le contribuable reconnaît devoir doit être versée aux échéances prévues par la loi, indépendamment de toutes réclamations ou de tous recours ultérieurs.
@@ -351,8 +348,8 @@ férié officiel, le délai expire le premier jour ouvrable qui suit.
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
 3 Passé le délai de trente jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays
 ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
-
 Art. 42 Compétence du département
+
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
 2 Aucune suite n’est donnée au retrait de la réclamation s’il apparaît, au vu des circonstances, que la taxation était inexacte.
 Art. 43 Décision
@@ -363,81 +360,46 @@ modifier la taxation au désavantage de celui-ci.
 personne astreinte à fournir des renseignements, lorsque ceux-ci ont rendu nécessaires ces mesures d’instruction par un manquement coupable aux obligations de procédure.
 
 Titre V Procédure de recours
-Chapitre I Commission cantonale de recours en matière d’impôts
+Chapitre I Commission cantonale de recours en matière administrative(11)
 Section 1 Organisation et compétence
-Art. 44 Composition
-1 La commission cantonale de recours est composée comme suit :
-a) 1 membre par parti représenté au Grand Conseil et élu par lui;
-b) 6 membres désignés par le Conseil d’Etat, dont 2 sur la proposition du département.
-2 Les membres de cette commission doivent être pris parmi les citoyens âgés de 25 ans au moins. Ils doivent justifier de bonnes connaissances fiscales.
-3 Ils sont élus pour 4 ans, au début de chaque législature du Grand Conseil. Leur mandat commence le 1 er mars de l’année qui suit celle du renouvellement du Grand Conseil et du
-Conseil d’Etat.
-4 Ils sont immédiatement rééligibles au terme de leur mandat.
-5 Il est pourvu immédiatement aux remplacements en cas de vacance. Le membre nommé en remplacement d’un autre n’est élu que pour le temps pendant lequel celui qu’il remplace
-devait encore exercer ses fonctions.
-Art. 45 Organisation
-1 La commission cantonale de recours désigne son président et un vice-président.
-2 Elle se divise en sous-commissions qui sont compétentes pour procéder à toutes mesures d’instruction.
-3 Le greffe de la commission est rattaché hiérarchiquement à la commission de gestion du pouvoir judiciaire. Il comprend des collaborateurs ou collaboratrices de formation juridique,
-qui ont voix consultative aux séances de la commission et de ses sous-commissions.
-4 Il doit être tenu un procès-verbal des décisions de la commission, dans lequel doivent être relatés les moyens de preuve qui ont servi de base à ses décisions.
-Art. 46 Secret fiscal et devoirs de fonction
-1 Les membres de la commission prêtent devant le Conseil d’Etat le serment de remplir leurs fonctions avec zèle et impartialité et de garder le secret le plus absolu sur toutes les
-déclarations et communications dont ils ont eu connaissance, ainsi que sur les délibérations de la commission.
-2 Le serment doit être prêté à nouveau à chaque renouvellement de la commission.
-3 Tout membre de la commission qui a enfreint l’obligation du secret est révoqué de ses fonctions par le Conseil d’Etat; il n’est pas rééligible. L’article 320 du Code pénal est réservé.
-Art. 47 Indemnisation
-Les membres de la commission reçoivent pour les séances auxquelles ils ont assisté une indemnité dont le montant est fixé par le Conseil d’Etat.
-Art. 48 Quorum et vote
-1 Pour que les délibérations de la commission soient valables, la présence de la majorité des membres est nécessaire.
-2 Les décisions sont prises à la majorité des voix.
-3 En cas de partage égal des voix, celle du président est prépondérante.
-4 Les membres de la commission n’ont pas voix délibérante dans les cas mentionnés à l’article 10, alinéa 1.
+Art. 44(11) Composition
+Lorsqu’elle est compétente pour statuer en matière fiscale, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de première instance, qui
+la préside, et de deux juges assesseurs spécialisés dans les affaires fiscales.
+[Art. 45, 46, 47, 48] (11)
 
 Section 2 Procédure
 Art. 49 Conditions du recours
-1 Le contribuable peut s’opposer à la décision sur réclamation du département en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission
-cantonale de recours en matière d’impôts.
+1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la commission
+cantonale de recours en matière administrative.(11)
 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les moyens de preuve dont il entend se prévaloir. Les documents servant
 de preuve doivent être joints à l’acte ou décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y remédier, sous peine
 d’irrecevabilité.
 3 Toute erreur dans la décision attaquée et tout vice de procédure constituent des motifs de recours.
 4 L’article 41 s’applique par analogie.
 Art. 50 Procédure
-1 La commission cantonale de recours invite le département à se déterminer et à lui faire parvenir le dossier. Lorsque l’avis présenté par le département en réponse au recours du
-contribuable contient de nouveaux arguments de fait ou de droit, la commission cantonale de recours invite le contribuable à s’exprimer également sur ceux-ci.
-2 Dans la procédure de recours, la commission cantonale de recours a les mêmes compétences que le département dans la procédure de taxation.
+1 La commission cantonale de recours en matière administrative invite le département à se déterminer et à lui faire parvenir le dossier. Lorsque l'avis présenté par le département en
+réponse au recours du contribuable contient de nouveaux arguments de fait ou de droit, la commission cantonale de recours en matière administrative invite le contribuable à s'exprimer
+également sur ceux-ci.(11)
+2 Dans la procédure de recours, la commission cantonale de recours en matière administrative a les mêmes compétences que le département dans la procédure de taxation. (11)
 3 Le droit du contribuable de consulter le dossier est régi par l’article 17.
 Art. 51 Décision
-1 La commission cantonale de recours prend sa décision après instruction du recours. Elle peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le
-contribuable, elle peut également modifier la taxation au désavantage de ce dernier.
+1 La commission cantonale de recours en matière administrative prend sa décision après instruction du recours. Elle peut à nouveau déterminer tous les éléments imposables et, après
+avoir entendu le contribuable, elle peut également modifier la taxation au désavantage de ce dernier.(11)
 2 La décision est motivée et notifiée par écrit au contribuable ainsi qu’au département, partie à la procédure.
 Art. 52 Frais
-1 Les frais de la procédure devant la commission cantonale de recours sont mis à la charge de la partie qui succombe; lorsque le recours est partiellement admis, ils sont répartis
-proportionnellement.
-2 Tout ou partie des frais sont mis à la charge du recourant qui obtient gain de cause, lorsqu’en se conformant aux obligations qui lui incombaient, il aurait pu obtenir satisfaction dans la
-procédure de taxation ou de réclamation déjà ou lorsqu’il a entravé l’instruction de la commission cantonale de recours par son attitude dilatoire.
-3 La commission cantonale de recours peut renoncer à prononcer des frais lorsque des circonstances spéciales le justifient.
-4 Pour le montant des frais et l’allocation de dépens, l’article 87 de la loi sur la procédure administrative, du 12 septembre 1985, s’applique par analogie.
+1 Les frais de la procédure devant la commission cantonale de recours en matière administrative sont mis à la charge de la partie qui succombe; lorsque le recours est partiellement
+admis, ils sont répartis proportionnellement.(11)
+2 Tout ou partie des frais sont mis à la charge du recourant qui obtient gain de cause, lorsqu'en se conformant aux obligations qui lui incombaient, il aurait pu obtenir satisfaction dans la
+procédure de taxation ou de réclamation déjà ou lorsqu'il a entravé l'instruction de la commission cantonale de recours en matière administrative par son attitude dilatoire.(11)
+3 La commission cantonale de recours en matière administrative peut renoncer à prononcer des frais lorsque des circonstances spéciales le justifient. (11)
 
 Chapitre II Tribunal administratif
-Art. 53 Recours au Tribunal administratif
-1 Le contribuable oule département peuvent s’opposer à la décision de la commission cantonale de recours en matière d’impôts, en s’adressant, dans les 30 jours à compter de la
-notification de la décision attaquée, au Tribunal administratif.
-2 En cas de recours du contribuable ou du département au Tribunal administratif, si le contribuable n’a pas encore acquitté la somme qu’il reconnaît devoir, l’Etat peut, à la première
+Art. 53(11) Recours au Tribunal administratif
+En cas de recours du contribuable ou du département au Tribunal administratif, si le contribuable n'a pas encore acquitté la somme qu'il reconnaît devoir, l'Etat peut, à la première
 audience, obtenir par provision jugement pour la somme reconnue. Ce jugement est immédiatement exécutoire.
-3 L’article 41 s’applique par analogie.
-4 Pour le surplus, les articles 57 à 65 de la loi sur la procédure administrative, du 12 septembre 1985, sont directement applicables.
-Art. 54 Pouvoirs de décision du Tribunal administratif et recours au Tribunal fédéral
-1 Le Tribunal administratif prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, il peut
-
+Art. 54(11) Pouvoir de décision du Tribunal administratif
+Le Tribunal administratif prend sa décision après instruction du recours. Il peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, il peut
 également modifier la taxation au désavantage de ce dernier.
-2 La décision est motivée et notifiée par écrit au contribuable ainsi qu’au département, partie à la procédure. Dans le cas visé à l’alinéa 3 du présent article, la décision est notifiée à
-l’Administration fédérale des contributions.
-3 Le jugement du Tribunal administratif peut faire l’objet d’un recours de droit administratif devant le Tribunal fédéral, lorsqu’il porte sur une matière réglée dans les titres deuxième à
-cinquième et sixième, chapitre 1 er, LHID.
-4 Le contribuable, le département et l’Administration fédérale des contributions ont le droit de recourir.
-5 En cas d’acceptation du recours, le Tribunal fédéral annule la décision attaquée et renvoie l’affaire pour nouvelle décision à l’autorité inférieure.
 
 Titre VI Modification des décisions et prononcés entrés en force
 Chapitre I Révision
@@ -511,7 +473,6 @@ décès.
 Chapitre III Procédure
 Art. 64 Mesures conservatoires
 1 Les héritiers et les personnes qui administrent ou ont la garde des biens successoraux ne peuvent pas en disposer, avant l’inventaire, sans l’assentiment du département.
-
 2 Afin d’assurer l’exactitude de l’inventaire, le département peut ordonner l’apposition immédiate de scellés.
 Art. 65 Obligation de collaborer
 1 Les héritiers, les représentants légaux d’héritiers, l’administrateur de la succession et l’exécuteur testamentaire doivent :
@@ -546,6 +507,7 @@ au moment de son décès.
 4 Le Conseil d’Etat arrête les dispositions d’exécution du présent titre.
 
 3e partie Dispositions pénales
+
 Titre I Violation des obligations de procédure et soustraction d’impôt
 Chapitre I Violation des obligations de procédure
 Art. 68
@@ -618,16 +580,16 @@ opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai c
 moitié de sa durée initiale.
 
 Chapitre VI Perception et prescription des amendes et des frais
-Art. 78
-1 Les amendes et les frais résultant de la procédure pénale sont perçus selon les articles 350, 363, 364 à 367A, et 371 à 371B de la loi générale sur les contributions publiques, du 9
-novembre 1887.
-2 Pour la prescription, l’article 23 s’applique par analogie.
+Art. 78(10)
+Les amendes et les frais résultant de la procédure pénale sont perçus selon les dispositions de la loi relative à la perception et aux garanties des impôts des personnes physiques et
+des personnes morales, du 26 juin 2008.
 
 Titre II Délits
 Art. 79 Usage de faux
 1 Celui qui, dans le but de commettre une soustraction d’impôt au sens des articles 69 à 71, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres
 comptables, des bilans, des comptes de résultats, des annexes ou des certificats de salaire et autres attestations de tiers, dans le dessein de tromper le département, sera puni d'une
 peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.(4)
+
 2 La répression de la soustraction d’impôt demeure réservée.
 Art. 80(4) Procédure
 1 Le département dénonce le délit fiscal au procureur général.
@@ -677,7 +639,8 @@ Entrée en vigueur
 15.06.2007
 25.01.2008
 25.04.2008
-11.11.2008
+26.06.2008
+18.09.2008
 
 01.01.2007
 30.05.2006
@@ -688,6 +651,11 @@ Entrée en vigueur
 01.01.2008
 08.04.2008
 24.06.2008
+01.01.2009
+01.01.2009
+
+11.11.2008
+
 11.11.2008
 
 Modifications :
@@ -700,4 +668,7 @@ Modifications :
 7. n.t. : 12/1 phr. 1
 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
 9. n.t. : 12/1 phr. 1
-10. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
+10. n.t. : 78; a. : 23
+11. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
+a. : 45, 46, 47, 48, 52/4
+12. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
