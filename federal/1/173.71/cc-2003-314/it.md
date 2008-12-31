@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/314"
 title: "Legge del 4 ottobre 2002 sul Tribunale penale federale (LTPF)"
 short: "LTPF"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale penale federale
 173.71
 
 (LTPF)
-del 4 ottobre 2002 (Stato 31 ottobre 2006)
+del 4 ottobre 2002 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a della Costituzione federale1;
@@ -30,9 +30,9 @@ Art. 1
 Principio
 
 1 Il Tribunale penale federale è il tribunale penale ordinario della Confederazione.
-2 In quanto la legge non escluda il ricorso al Tribunale federale, giudica quale autori-
+2 In quanto la legge non escluda il ricorso al Tribunale federale, giudica quale auto-
 
-tà di grado precedente.
+rità di grado precedente.
 3 È dotato di 15–35 posti di giudice.
 4 L’Assemblea federale stabilisce il numero dei posti di giudice mediante ordinanza.
 5 Per far fronte a un afflusso straordinario di nuove pratiche, l’Assemblea federale
@@ -118,7 +118,6 @@ Incompatibilità personale
 1 Non possono esercitare nel medesimo tempo la funzione di giudice del Tribunale
 
 penale federale:
-a.
 
 4
 
@@ -126,17 +125,19 @@ a.
 
 2
 
-i coniugi, i partner registrati e le persone che convivono stabilmente;
-
 Nuovo testo giusta l’art. 3 dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003
-(RU 2003 2132).Vedi anche art. 1 cpv. 2 della LF del 21 giu. 2002 sul Tribunale penale
-federale (RS 173.72).
+(RU 2003 2132).Vedi anche art. 1 cpv. 2 della LF del 21 giu. 2002 sulle sedi del
+Tribunale penale federale e del Tribunale amministrativo federale(RS 173.72).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Tribunale penale federale
 
 173.71
+
+a.
+
+i coniugi, i partner registrati e le persone che convivono stabilmente;
 
 b.
 
@@ -198,10 +199,7 @@ Immunità
 
 crimine o delitto non connesso alla sua condizione o attività ufficiale, se non con il
 suo consenso scritto o con l’autorizzazione della Corte plenaria.7
-2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
 
-mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto.
 6
 7
 
@@ -216,6 +214,10 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Autorità giudiziarie federali
 
+2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
+
+mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
+deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto.
 3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedi-
 
 mento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
@@ -264,7 +266,9 @@ il vicepresidente del Tribunale.
 2 Il presidente e il vicepresidente stanno in carica due anni; la rielezione è possibile,
 
 ma una volta sola.
+3 Il presidente presiede la Corte plenaria e la Commissione amministrativa (art. 16).
 
+Rappresenta il Tribunale verso l’esterno.
 8
 9
 
@@ -277,9 +281,13 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Tribunale penale federale
 
-Art. 15
-
 173.71
+
+4 In caso di impedimento, il presidente è rappresentato dal vicepresidente e, se anche
+
+questi è impedito, dal giudice con la maggiore anzianità di servizio; se vi sono più
+giudici con la stessa anzianità di servizio, dal più anziano tra di loro.
+Art. 15
 
 Corte plenaria
 
@@ -314,13 +322,6 @@ i.16 altri compiti attribuitile per legge.
 circolazione degli atti partecipano almeno due terzi dei giudici.
 3 I giudici che esercitano la loro funzione a tempo parziale hanno un voto.
 
-Art. 1617
-
-Commissione amministrativa
-
-1 La Commissione amministrativa è composta:
-
-a.
 10
 11
 12
@@ -328,9 +329,7 @@ a.
 14
 15
 16
-17
 
-del presidente del Tribunale;
 Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
@@ -344,8 +343,6 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotta dal n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Introdotta dal n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 5
@@ -353,6 +350,16 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 173.71
 
 Autorità giudiziarie federali
+
+Art. 1617
+
+Commissione amministrativa
+
+1 La Commissione amministrativa è composta:
+
+a.
+
+del presidente del Tribunale;
 
 b.
 
@@ -414,7 +421,19 @@ dei reclami penali. Ne rende pubblica la composizione.
 sa dalla sua. Il giudice che ha prestato il proprio concorso in quanto membro della
 Corte dei reclami penali non può, nella stessa causa, fungere da membro della Corte
 penale.
+
+17
+
+6
+
+Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+Tribunale penale federale
+
 Art. 1818
+
+173.71
 
 Presidenza delle corti
 
@@ -425,18 +444,7 @@ anzianità di servizio; se vi sono più giudici con la stessa anzianità di serv
 anziano tra di loro.
 3 La presidenza di una corte non può essere esercitata per più di sei anni.
 
-18
-
-6
-
-Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-Tribunale penale federale
-
 Art. 1919
-
-173.71
 
 Votazione
 
@@ -476,18 +484,14 @@ Art. 22
 
 Cancellieri
 
-1 ...20
-2 I cancellieri partecipano all’istruzione e al giudizio delle cause. Hanno voto con-
+1 …20
 
-sultivo.
-3 Elaborano rapporti sotto la responsabilità di un giudice e redigono le sentenze del
-
-Tribunale penale federale.
-4 Adempiono gli altri compiti che il regolamento affida loro.
-
+18
 19
 20
 
+Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Abrogato dal n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
@@ -496,9 +500,18 @@ federale, con effetto dal 1° gen. 2007 (RS 173.32).
 7
 
 173.71
-Art. 23
 
 Autorità giudiziarie federali
+
+2 I cancellieri partecipano all’istruzione e al giudizio delle cause. Hanno voto con-
+
+sultivo.
+3 Elaborano rapporti sotto la responsabilità di un giudice e redigono le sentenze del
+
+Tribunale penale federale.
+4 Adempiono gli altri compiti che il regolamento affida loro.
+
+Art. 23
 
 Amministrazione
 
@@ -537,40 +550,34 @@ Informazione
 2 La pubblicazione delle sentenze deve di norma avvenire in forma anonimizzata.
 3 Il Tribunale disciplina in un regolamento i principi dell’informazione.
 4 Per la cronaca giudiziaria il Tribunale può prevedere un accreditamento.
+21
+
+22
+23
+24
+
+8
+
+Introdotto dal n. I 2 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
+dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
+FF 2006 2849).
+RS 173.110
+Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+Tribunale penale federale
 
 Art. 25a25
+
+173.71
 
 Principio di trasparenza
 
 1 La legge del 17 dicembre 200426 sulla trasparenza si applica per analogia al Tribu-
 
 nale penale federale laddove esso svolga compiti amministrativi.
-21
-
-22
-23
-24
-25
-26
-
-8
-
-Introdotto dal n. I 2 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
-dell'organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF
-2006 2849).
-RS 173.110
-Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 152.3
-
-Tribunale penale federale
-
-173.71
-
 2 Il Tribunale penale federale può prevedere che non venga svolta una procedura di
 
 conciliazione; in tal caso, sulla domanda di accedere ai documenti ufficiali si pronuncia con decisione ricorribile.
@@ -587,11 +594,10 @@ a.
 le cause penali sottoposte alla giurisdizione federale in virtù degli articoli 340 e
 340bis del Codice penale27, sempreché il procuratore generale della Confederazione non ne abbia deferito l’istruzione e il giudizio alle autorità cantonali;
 
-b.
-
-le cause penali amministrative che il Consiglio federale ha deferito al Tribunale penale federale in applicazione della legge federale del 22 marzo 197428
-sul diritto penale amministrativo;
-
+b.28 le cause penali amministrative che:
+1. sono sottoposte alla giurisdizione penale federale in virtù di una legge
+federale,
+2. il Consiglio federale ha deferito al Tribunale penale federale in applicazione della legge del 22 marzo 197429 sul diritto penale amministrativo;
 c.
 
 le domande di riabilitazione inerenti a sentenze pronunciate da una giurisdizione della Confederazione.
@@ -602,6 +608,14 @@ Composizione
 
 1 Le cause che rientrano nella competenza della Corte penale sono giudicate:
 
+25
+
+26
+27
+28
+29
+30
+
 a.
 
 dal presidente o da un giudice da questi designato, qualora la sanzione prevedibile sia la multa, l’arresto, la detenzione per un anno al massimo o una
@@ -609,12 +623,27 @@ misura non privativa della libertà;
 
 b.
 
-da tre giudici, qualora la sanzione prevedibile sia la detenzione o la reclusione superiori a un anno, ma al massimo fino a dieci anni, o una misura privativa della libertà ai sensi degli articoli 43, 44 e 100bis del Codice penale29;
+da tre giudici, qualora la sanzione prevedibile sia la detenzione o la reclusione superiori a un anno, ma al massimo fino a dieci anni, o una misura privativa della libertà ai sensi degli articoli 43, 44 e 100bis del Codice penale30;
 
+Introdotto dal n. 3 dell’all. alla LF del 17 dic. 2004 sulla trasparenza (RS 152.3). Nuovo
+testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 152.3
+RS 311.0. Ora: art. 336 e 337.
+Nuovo testo giusta il n. 5 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+RS 313.0
+RS 311.0. Ora: art. 59−61.
+
+9
+
+173.71
 c.
 
+Autorità giudiziarie federali
+
 da cinque giudici, qualora la sanzione prevedibile sia la reclusione per più di
-dieci anni o una misura privativa della libertà ai sensi dell’articolo 42 del
+dieci anni o una misura privativa della libertà ai sensi dell’articolo 4231 del
 Codice penale.
 
 2 Se nella sua prima composizione, la Corte penale accerta che sarà pronunciata una
@@ -626,26 +655,13 @@ giorni dalla comunicazione dell’atto d’accusa, che la Corte giudichi nella c
 4 La Corte penale giudica le domande di riabilitazione nella composizione di tre
 
 giudici.
-27
-28
-29
-
-RS 311.0
-RS 313.0
-RS 311.0
-
-9
-
-173.71
-
-Autorità giudiziarie federali
 
 Sezione 2: Corte dei reclami penali
 Art. 28
 
 Competenza
 
-1 La Corte dei reclami penali pronuncia su:30
+1 La Corte dei reclami penali pronuncia su:32
 
 a.
 
@@ -654,32 +670,24 @@ i reclami contro atti o omissioni del procuratore generale della Confederazione 
 b.
 
 le misure coercitive e i relativi atti, in quanto la legge federale del 15 giugno
-193431 sulla procedura penale o un’altra legge federale lo preveda;
+193433 sulla procedura penale o un’altra legge federale lo preveda;
 
 c.
 
 le domande di ricusazione contestate concernenti il procuratore generale
 della Confederazione, i giudici istruttori federali e i loro cancellieri;
 
-cbis.32 le designazioni di agenti infiltrati conformemente alla legge federale del
-20 giugno 200333 sull’inchiesta mascherata;
+cbis.34 le designazioni di agenti infiltrati conformemente alla legge federale del
+20 giugno 200335 sull’inchiesta mascherata;
 d.
 
 i reclami che le sono sottoposti in virtù della legge federale del 22 marzo
-197434 sul diritto penale amministrativo;
+197436 sul diritto penale amministrativo;
 
-e.35 i reclami in materia di assistenza giudiziaria internazionale conformemente
-1. alla legge federale del 20 marzo 198136 sull’assistenza internazionale in
+e.37 i reclami in materia di assistenza giudiziaria internazionale conformemente
+1. alla legge federale del 20 marzo 198138 sull’assistenza internazionale in
 materia penale,
-2. al decreto federale del 21 dicembre 199537 concernente la cooperazione
-con i tribunali internazionali incaricati del perseguimento penale delle
-violazioni gravi del diritto internazionale umanitario,
-3. alla legge federale del 22 giugno 200138 sulla cooperazione con la Corte penale internazionale,
-4. alla legge federale del 3 ottobre 197539 relativa al trattato conchiuso
-con gli Stati Uniti d’America sull’assistenza giudiziaria in materia
-penale;
 
-30
 31
 32
 33
@@ -688,19 +696,10 @@ penale;
 36
 37
 38
-39
-40
 
 10
 
-f.
-
-...40
-
-g.
-
-le contestazioni concernenti la competenza e l’assistenza nazionale in materia penale, in quanto una legge federale lo preveda;
-
+Ora: art. 64.
 Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 312.0
@@ -711,20 +710,35 @@ RS 313.0
 Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 351.1
-RS 351.20
-RS 351.6
-RS 351.93
-Abrogata dal n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 Tribunale penale federale
 
+2.
+3.
+4.
+
 173.71
 
-gbis.41 gli ordini di sorveglianza e i ricorsi che le sono deferiti in virtù della legge
-federale del 6 ottobre 200042 sulla sorveglianza della corrispondenza postale
+al decreto federale del 21 dicembre 199539 concernente la cooperazione
+con i tribunali internazionali incaricati del perseguimento penale delle
+violazioni gravi del diritto internazionale umanitario,
+alla legge federale del 22 giugno 200140 sulla cooperazione con la Corte penale internazionale,
+alla legge federale del 3 ottobre 197541 relativa al trattato conchiuso
+con gli Stati Uniti d’America sull’assistenza giudiziaria in materia
+penale;
+
+f.
+
+…42
+
+g.
+
+le contestazioni concernenti la competenza e l’assistenza nazionale in materia penale, in quanto una legge federale lo preveda;
+
+gbis.43 gli ordini di sorveglianza e i ricorsi che le sono deferiti in virtù della legge
+federale del 6 ottobre 200044 sulla sorveglianza della corrispondenza postale
 e del traffico delle telecomunicazioni;
-h.43 i ricorsi contro le decisioni del Tribunale amministrativo federale in materia
+h.45 i ricorsi contro le decisioni del Tribunale amministrativo federale in materia
 di rapporti di lavoro dei suoi giudici e del suo personale.
 2 Essa
 
@@ -738,34 +752,16 @@ La Corte dei reclami penali giudica nella composizione di tre giudici, salvo che
 legge attribuisca tale competenza al presidente.
 
 Sezione 3: Procedura
-Art. 3044
+Art. 3046
 
 Principio
 
 La procedura dinanzi al Tribunale penale federale è retta dalla legge federale del
-15 giugno 193445 sulla procedura penale; sono fatti salvi i casi previsti:
+15 giugno 193447 sulla procedura penale; sono fatti salvi i casi previsti:
 a.
 
-negli articoli 26 lettera b e 28 capoverso 1 lettera d, cui è applicabile la legge
-federale del 22 marzo 197446 sul diritto penale amministrativo;
-
-b.
-
-nell’articolo 28 capoverso 1 lettera e, cui sono applicabili la legge federale
-del 20 dicembre 196847 sulla procedura amministrativa nonché le disposizioni dei pertinenti atti normativi in materia di assistenza giudiziaria.
-
-Art. 31
-
-Revisione, interpretazione e rettifica delle decisioni della Corte
-dei reclami penali
-
-1 Gli articoli 121–129 della legge del 17 giugno 200548 sul Tribunale federale si
-
-applicano per analogia alla revisione, interpretazione e rettifica delle decisioni della
-Corte dei reclami penali.49
-2 Non sono proponibili come motivi di revisione i motivi che l’istante avrebbe
-
-potuto invocare con ricorso contro la decisione della Corte dei reclami penali.
+39
+40
 41
 42
 43
@@ -773,9 +769,14 @@ potuto invocare con ricorso contro la decisione della Corte dei reclami penali.
 45
 46
 47
-48
-49
 
+negli articoli 26 lettera b e 28 capoverso 1 lettera d, cui è applicabile la legge
+federale del 22 marzo 197448 sul diritto penale amministrativo;
+RS 351.20
+RS 351.6
+RS 351.93
+Abrogata dal n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 Introdotta dal n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 780.1
@@ -784,17 +785,30 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 RS 312.0
-RS 313.0
-RS 172.021
-RS 173.110
-Nuovo testo giusta il n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RS 173.110).
 
 11
 
 173.71
 
 Autorità giudiziarie federali
+
+b.
+
+nell’articolo 28 capoverso 1 lettera e, cui sono applicabili la legge federale
+del 20 dicembre 196849 sulla procedura amministrativa nonché le disposizioni dei pertinenti atti normativi in materia di assistenza giudiziaria.
+
+Art. 31
+
+Revisione, interpretazione e rettifica delle decisioni della Corte
+dei reclami penali
+
+1 Gli articoli 121–129 della legge del 17 giugno 200550 sul Tribunale federale si
+
+applicano per analogia alla revisione, interpretazione e rettifica delle decisioni della
+Corte dei reclami penali.51
+2 Non sono proponibili come motivi di revisione i motivi che l’istante avrebbe
+
+potuto invocare con ricorso contro la decisione della Corte dei reclami penali.
 
 Capitolo 3: Disposizioni finali
 Art. 32
@@ -816,15 +830,33 @@ cause pendenti dinanzi alla Corte penale federale e alla Camera d’accusa del T
 2 Il nuovo diritto è applicabile ai procedimenti pendenti al momento dell’entrata in
 
 vigore della presente legge.
+
+48
+49
+50
+51
+
+12
+
+RS 313.0
+RS 172.021
+RS 173.110
+Nuovo testo giusta il n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
+in vigore dal 1° gen. 2007 (RS 173.110).
+
+Tribunale penale federale
+
+173.71
+
 3 Fino all’entrata in vigore della revisione totale della legge federale del 16 dicembre
 
-194350 sull’organizzazione giudiziaria, le decisioni del Tribunale penale federale
+194352 sull’organizzazione giudiziaria, le decisioni del Tribunale penale federale
 sono impugnabili come segue:
 a.
 
 le decisioni della Corte dei reclami penali concernenti misure coercitive,
 mediante ricorso al Tribunale federale entro 30 giorni dalla notifica, per violazione del diritto federale. La procedura è retta dagli articoli 214–216, 218 e
-219 della legge federale del 15 giugno 193451 sulla procedura penale, applicabili per analogia;
+219 della legge federale del 15 giugno 193453 sulla procedura penale, applicabili per analogia;
 
 b.
 
@@ -839,12 +871,17 @@ Art. 34
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
 
-50
+Data dell’entrata in vigore:54
+Gli art. 1 – 14, 15 cpv. 1 lett. a – d cpv. 2 e 3, 16 – 20,
+22 – 24, 32 e 34, come pure il n. 2 – 6 dell’annesso: 1° agosto 2003
+Tutte le altre disposizioni: 1° aprile 2004
 
-51
+52
 
-12
+53
+54
 
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
@@ -859,20 +896,6 @@ n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 
 all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la
 L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
 RS 312.0
-
-Tribunale penale federale
-
-173.71
-
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore:52
-Gli art. 1 – 14, 15 cpv. 1 lett. a – d cpv. 2 e 3, 16 – 20,
-22 – 24, 32 e 34, come pure il n. 2 – 6 dell’annesso: 1° agosto 2003
-Tutte le altre disposizioni: 1° aprile 2004
-
-52
-
 Art. 1 dell’O del 25 giu. 2003 (RU 2003 2131).
 
 13
@@ -887,33 +910,33 @@ Allegato
 Modifica del diritto vigente
 Gli atti normativi seguenti sono modificati come segue:
 
-1. Legge federale del 21 marzo 1997 53 sulle misure per la salvaguardia
+1. Legge federale del 21 marzo 1997 55 sulle misure per la salvaguardia
 della sicurezza interna
 Art. 13 cpv. 4
-...
+…
 
-2. Legge del 26 giugno 1998 54 sull’archiviazione
+2. Legge del 26 giugno 1998 56 sull’archiviazione
 Art. 1 cpv. 1 lett. d
-...
+…
 Art. 4 cpv. 4
-...
+…
 
-3. Legge del 26 marzo 1934 55 sulle garanzie
+3. Legge del 26 marzo 1934 57 sulle garanzie
 Art. 4 cpv. 2
-...
+…
 Art. 5
-...
+…
 Art. 6 cpv. 2
-...
+…
 
-53
-54
 55
+56
+57
 
 14
 
-RS 120. La modifica qui appresso é stata inserita nella L menzionata.
-RS 152.1. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 120. La modifica qui appresso é inserita nella L menzionata.
+RS 152.1. Le modifiche qui appresso sono inserite nella L menzionata.
 [CS I 148, RU 1962 831 art. 60 cpv. 2, 1977 2249 I 121, 1987 226, 2000 273
 all. n. 1 414. RU 2003 3543 all. n. I 1]
 
@@ -922,35 +945,35 @@ Tribunale penale federale
 173.71
 
 Art. 8
-...
+…
 
-4. Legge del 14 marzo 1958 56 sulla responsabilità
+4. Legge del 14 marzo 1958 58 sulla responsabilità
 Art. 1 cpv. 1 frase introduttiva e lett. c
-...
+…
 Art. 14 cpv. 5 e 6
-...
+…
 Art. 15 cpv. 1 secondo periodo e cpv. 5bis
-...
+…
 5bis Abrogato
 
-5. Legge del 24 marzo 200057 sul personale federale
+5. Legge del 24 marzo 200059 sul personale federale
 Art. 2 cpv. 1 lett. f
-...
+…
 Art. 3 cpv. 3
-...
+…
 
-6. Legge federale del 23 giugno 200058 sulla Cassa pensioni della
+6. Legge federale del 23 giugno 200060 sulla Cassa pensioni della
 Confederazione
 Art. 1 cpv. 1 lett. e
-...
+…
 
-56
-57
 58
+59
+60
 
-RS 170.32. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 172.220.1. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 172.222.0. La modifica qui appresso é stata inserita nella L menzionata.
+RS 170.32. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 172.220.1. Le modifiche qui appresso sono inserite nella L menzionata.
+[RU 2001 707, 2004 5264, 2006 2197 all. n. 13, 2007 2821. RU 2007 2239 art. 27]
 
 15
 
@@ -958,29 +981,29 @@ RS 172.222.0. La modifica qui appresso é stata inserita nella L menzionata.
 
 Autorità giudiziarie federali
 
-7. Legge federale del 16 dicembre 194359 sull’organizzazione giudiziaria
+7. Legge federale del 16 dicembre 194361 sull’organizzazione giudiziaria
 Art. 12 cpv. 1 lett. d, f , g nonché cpv. 2
-...
+…
 Art. 13 cpv. 4
 Abrogato
 Art. 22 cpv. 1 frase introduttiva
-...
+…
 Art. 23 frase introduttiva
-...
+…
 Art. 26 cpv. 1
-...
+…
 Art. 27
 Abrogato
 
-8. Codice penale60
+8. Codice penale62
 Art. 340 n. 3
-...
+…
 Art. 351
-...
+…
 
-59
+61
 
-60
+62
 
 16
 
@@ -995,29 +1018,29 @@ all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2
 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767
 n. II 3988 all. n. 1, 2003 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]
-RS 311.0. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 311.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Tribunale penale federale
 
 173.71
 
 Art. 357
-...
+…
 Art. 372 n. 1 terzo comma
-...
+…
 Art. 381 cpv. 2
-...
+…
 Art. 394 lett. a
-...
+…
 
-9. Legge federale del 15 giugno 1934 61 sulla procedura penale
+9. Legge federale del 15 giugno 1934 63 sulla procedura penale
 Sostituzione di termini
-...
+…
 Art. 1 cpv. 1 n. 1 e 3–6
-...
+…
 1.
 
-...
+…
 
 3.
 
@@ -1029,7 +1052,7 @@ abrogato
 
 5.
 
-...
+…
 
 6.
 
@@ -1040,11 +1063,11 @@ Abrogato
 Art. 7–11
 Abrogati
 Art. 12
-...
+…
 
-61
+63
 
-RS 312.0. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 312.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 17
 
@@ -1054,27 +1077,25 @@ Abrogata
 Art. 18 cpv. 3 secondo periodo
 Abrogato
 Art. 18bis
-...
+…
 Art. 27 cpv. 6
-...
+…
 Art. 38 cpv. 1
-...
+…
 Titolo prima dell’art. 99
-
-...
+…
 Art. 99
-...
+…
 Art. 102 cpv. 2
-...
+…
 Art. 106 cpv. 1bis
-...
+…
 Titolo prima dell’art. 120
-
-...
+…
 Art. 120
-...
+…
 Art. 120bis
-...
+…
 
 18
 
@@ -1085,53 +1106,53 @@ Tribunale penale federale
 173.71
 
 Art. 121 secondo periodo
-...
+…
 Art. 122 cpv. 3
-...
+…
 Titolo prima dell’art. 125
 Abrogato
 Art. 126
-...
+…
 Art. 127
-...
+…
 Art. 128–134
 Abrogati
 Art. 135
 Abrogato
 Art. 136
-...
+…
 Art. 162
 Abrogato
 Art. 169 cpv. 2
-...
+…
 Art. 181
-...
+…
 Art. 212 cpv. 1
-...
+…
 
 19
 
 173.71
 Art. 213
-...
+…
 Art. 216
-...
+…
 Art. 219 cpv. 1 e 2
-...
+…
 Cifra II (art. 220–228)
 Abrogata
 Art. 229 frase introduttiva e n. 4
-...
+…
 Art. 232 cpv. 1 e 3
-...
+…
 Art. 233
-...
+…
 Art. 234
-...
+…
 Art. 236
-...
+…
 Art. 239 cpv. 1
-...
+…
 Art. 244
 Abrogato
 Art. 264
@@ -1148,34 +1169,33 @@ Tribunale penale federale
 Cifra IIIbis (art. 265bis –265quinquies)
 Abrogata
 Titolo prima dell’art. 279
-
-...
+…
 Art. 279
-...
+…
 
-10. Legge federale del 22 marzo 197462 sul diritto penale
+10. Legge federale del 22 marzo 197464 sul diritto penale
 amministrativo
 Sostituzione di termini
 ...
 Art. 41 cpv. 2
-...
+…
 Art. 43 cpv. 2
-...
+…
 Art. 83 cpv. 2
 Abrogato
 Art. 93 cpv. 2
-...
-11. Codice penale militare del 13 giugno 1927 63
+…
+11. Codice penale militare del 13 giugno 1927 65
 Art. 223 cpv. 1 e 2
-...
+…
 Art. 232b lett. b
-...
+…
 
-62
-63
+64
+65
 
-RS 313.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 321.0. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 313.0. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 321.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 21
 
@@ -1183,81 +1203,81 @@ RS 321.0. Le modifiche qui appresso sono state inserite nella L menzionata.
 
 Autorità giudiziarie federali
 
-12. Procedura penale militare del 23 marzo 1979 64
+12. Procedura penale militare del 23 marzo 1979 66
 Art. 21
-...
+…
 Art. 136 cpv. 2
-...
+…
 
-13. Legge federale del 20 marzo 1981 65 sull’assistenza internazionale
+13. Legge federale del 20 marzo 1981 67 sull’assistenza internazionale
 in materia penale
 Art. 48 cpv. 2
-...
+…
 
-14. Legge federale del 22 giugno 200166 sulla cooperazione con la Corte
+14. Legge federale del 22 giugno 200168 sulla cooperazione con la Corte
 penale internazionale
 Art. 19 cpv. 4 primo periodo
-...
+…
 Art. 20 cpv. 2 quarto periodo
-...
+…
 
-15. Decreto federale del 21 dicembre 1995 67 concernente la
+15. Decreto federale del 21 dicembre 1995 69 concernente la
 cooperazione con i tribunali internazionali incaricati del perseguimento
 penale delle violazioni gravi del diritto internazionale umanitario
 Art. 12 cpv. 2
-...
+…
 
-64
-65
 66
 67
+68
+69
 
 22
 
-RS 322.1. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 351.1. La modifica appresso é stata inserita nella L menzionata.
-RS 351.6. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 351.20. La modifica qui appresso è stata inserita nella L menzionata.
+RS 322.1. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 351.1. La modifica appresso é inserita nella L menzionata.
+RS 351.6. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 351.20. La modifica qui appresso è inserita nella L menzionata.
 
 Tribunale penale federale
 
 173.71
 
-16. Legge federale del 7 ottobre 1994 68 sugli Uffici centrali di polizia
+16. Legge federale del 7 ottobre 1994 70 sugli Uffici centrali di polizia
 giudiziaria della Confederazione
 Art. 4 cpv. 2
-...
+…
 
-17. Legge federale del 23 settembre 1953 69 sulla navigazione marittima
+17. Legge federale del 23 settembre 1953 71 sulla navigazione marittima
 sotto bandiera svizzera
 Art. 15 cpv. 1
-...
+…
 
-18. Legge federale del 6 ottobre 200070 sulla sorveglianza della
+18. Legge federale del 6 ottobre 200072 sulla sorveglianza della
 corrispondenza postale e del traffico delle telecomunicazioni
 Art. 7 cpv. 1 lett. a
-...
+…
 
-19. Legge del 22 marzo 1991 71 sulla radioprotezione
+19. Legge del 22 marzo 1991 73 sulla radioprotezione
 Art. 46 cpv. 1
-...
+…
 
-20. Legge federale dell’8 giugno 1923 72 concernente le lotterie e le
+20. Legge federale dell’8 giugno 1923 74 concernente le lotterie e le
 scommesse professionalmente organizzate
 Art. 51
-...
+…
 
-68
-69
 70
 71
 72
+73
+74
 
-RS 360. La modifica qui appresso è stata inserita nella L menzionata.
-RS 747.30. La modifica qui appresso è stata inserita nella L menzionata.
-RS 780.1. La modifica qui appresso è stata inserita nella L menzionata.
-RS 814.50. La modifica qui appresso è stata inserita nella L menzionata.
-RS 935.51. La modifica qui appresso è stata inserita nella L menzionata.
+RS 360. La modifica qui appresso è inserita nella L menzionata.
+RS 747.30. La modifica qui appresso è inserita nella L menzionata.
+RS 780.1. La modifica qui appresso è inserita nella L menzionata.
+RS 814.50. La modifica qui appresso è inserita nella L menzionata.
+RS 935.51. La modifica qui appresso è inserita nella L menzionata.
 
 23
 
@@ -1265,11 +1285,11 @@ RS 935.51. La modifica qui appresso è stata inserita nella L menzionata.
 
 Autorità giudiziarie federali
 
-21. Legge del 4 febbraio 191973 sulle cauzioni
+21. Legge del 4 febbraio 191975 sulle cauzioni
 Art. 20 cpv. 1
-...
+…
 
-73
+75
 
 24
 
