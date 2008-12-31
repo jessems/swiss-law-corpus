@@ -1,217 +1,174 @@
 ---
 jurisdiction: "LU"
 number: "801"
-title: "Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes"
+title: "Verordnung über die Zuständigkeiten im Gesundheitswesen"
 lang: "de"
-version: "1995-07-01"
-source: "https://www.lexfind.ch/tolv/59106/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/59108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11185"
 format: "pdf"
 ---
 
-Verordnung über den Geschäftskreis des Sanitätsratesund des Kantonsarztes
-vom 10. November 1923 *
+Verordnung
+über die Zuständigkeiten im Gesundheitswesen
+vom 9. Dezember 2008 *
 
 Der Regierungsrat des Kantons Luzern,
-in Ausführung des § 4 lit. a und b des Gesetzes über das Gesundheitswesen vom 25.Juni 1923 1 ,
+gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1 und 2, 21, 22 Absatz 1, 31 Absätze 1 und 2, 33,
+34, 39 Absatz 1, 57 Absatz 1 und 58 Absatz 2 des Gesundheitsgesetzes vom 13. September 2005 1 ,
 
 beschliesst:
 
-A. Der Sanitätsrat
+I. Geltungsbereich
 §1
-1 Die Mitglieder und Stellvertreter des Sanitätsrates müssen diplomierte Ärzte sein.
+1 Die Verordnung bezeichnet die für Entscheide im Gesundheitswesen zuständigen
 
-2 Der Regierungsrat wählt auf Vorschlag des Gesundheits- und Sozialdepartementes 2 den Präsidenten und
+Behörden.
 
-den Vizepräsidenten. Der Kantonsarzt ist von Amtes wegen Sekretär des Sanitätsrates 3 .
+2 Vorbehalten bleiben die Bestimmungen über die Zuständigkeiten in der Vollzugsverordnung zur
+
+Durchführung des straflosen Schwangerschaftsabbruchs vom 25. Oktober 2002 2 und in der
+Psychotherapeutenverordnung vom 9. Dezember 2008 3 .
+
+II. Universitäre Medizinalpersonen
 §2
-1 Der Sanitätsrat erstellt die medizinischen Obergutachten. Der Präsident ist befugt, wenn die Wichtigkeit der
 
-Sache es als angezeigt erscheinen lässt, die Stellvertreter mitwirken zu lassen.
+Berufsausübungs-, Stellvertreter- und Assistentenbewilligungen; Bewilligungen zur Führung einer Zweigpraxis
 
-2 Bei Beurteilung streitiger Geisteszustände kann der Direktor der kantonalen Irrenanstalt 4 mit beratender
+1 Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter- und der
 
-Stimme beigezogen werden. Wenn es zur Abklärung des Sachverhaltes nötig erscheint, sind die zu
-beurteilenden Personen zur Beobachtung in die Irrenanstalt 4 zu versetzen.
+Assistentenbewilligung sowie der Bewilligung zur Führung einer Zweigpraxis sind zuständig
+a. der Kantonsarzt oder die Kantonsärztin bei Ärztinnen und Ärzten sowie Chiropraktorinnen und
+Chiropraktoren,
+b. der Kantonstierarzt oder die Kantonstierärztin bei Tierärztinnen und -ärzten,
+c.
 
-3 Die Behörden, welche Obergutachten verlangen, haben die betreffenden Untersuchungsakten sowie
+der Kantonsapotheker oder die Kantonsapothekerin bei Apothekerinnen und Apothekern,
 
-bestimmte Fragen, welche beantwortet werden sollen, vorzulegen.
+d. der Kantonszahnarzt oder die Kantonszahnärztin bei Zahnärztinnen und -ärzten.
+
+2 Die zuständigen Behörden gemäss Absatz 1 sind zudem zuständig für die Publikation der erteilten
+
+Bewilligungen, der Entzüge oder des anderweitigen Verlöschens von Bewilligungen sowie der verfügten
+Berufsverbote gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005.
 §3
-Der Sanitätsrat kann vom Gesundheits- und Sozialdepartement bei der Vorbereitung von gesetzlichen
-Erlassen, Verordnungen, Reglementen und andern wichtigen Verfügungen betreffend das Gesundheitswesen
-beigezogen werden.
+
+Bewilligung zur Führung einer Privatapotheke
+
+1 Der Kantonsapotheker oder die Kantonsapothekerin erteilt die Bewilligung zur Führung einer
+
+Privatapotheke in Arzt- und Zahnarztpraxen sowie in Heimen und anderen Institutionen.
+
+2 Der Kantonstierarzt oder die Kantonstierärztin erteilt die Bewilligung zur Führung einer Privatapotheke in
+
+tierärztlichen Praxen.
 §4
-Er hat bei der Festsetzung des Tarifes betreffend die ärztliche Behandlung armer Kranker und der
-Hebammengebühren bei armen Gebärenden und Wöchnerinnen mitzuwirken und den kantonalen Tarif der
-ärztlichen Leistungen und der Arzneien für die vom Bunde anerkannten Krankenkassen zu begutachten.
+
+Befreiung vom Berufsgeheimnis
+
+Für die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen
+Strafgesetzbuches 4 sind zuständig
+a.
+
+der Kantonsarzt oder die Kantonsärztin bei Ärztinnen und Ärzten und ihren Hilfspersonen,
+
+b. der Kantonsapotheker oder die Kantonsapothekerin bei Apothekerinnen und Apothekern und ihren
+Hilfspersonen,
+c. der Kantonszahnarzt oder die Kantonszahnärztin bei Zahnärztinnen und Zahnärzten und ihren
+Hilfspersonen.
+
+III. Andere Berufe im Gesundheitswesen
 §5
 
-Er entscheidet über das Mass streitiger Forderungen von Ärzten und Hebammen und stellt seine Anträge
-betreffend die vom Kantonsarzte beanstandeten armenärztlichen Rechnungen.
+Bewilligungen und Publikation
+
+1 Für Entscheide im Zusammenhang mit der Berufsausübungs- und der Stellvertreterbewilligung sind
+
+zuständig
+a.
+
+der Kantonsarzt oder die Kantonsärztin bei
+Augenoptikerinnen und -optikern,
+Ergotherapeutinnen und -therapeuten,
+Ernährungsberaterinnen und -beratern,
+Hebammen und Entbindungshelfern,
+Leiterinnen und Leitern von Laboratorien,
+Logopädinnen und Logopäden,
+medizinischen Masseurinnen und Masseuren,
+Osteopathinnen und Osteopathen für Menschen,
+Pflegefachfrauen und -fachmännern,
+Physiotherapeutinnen und -therapeuten,
+Podologinnen und Podologen,
+
+b. der Kantonsapotheker oder die Kantonsapothekerin bei
+Drogistinnen und Drogisten,
+
+c.
+
+der Kantonszahnarzt oder die Kantonszahnärztin bei
+Dentalhygienikerinnen und -hygienikern,
+Zahntechnikerinnen und -technikern.
+
+2 Die zuständigen Behörden gemäss Absatz 1 sind zudem zuständig für die Publikation der erteilten
+
+Bewilligungen, der Entzüge oder des anderweitigen Verlöschens von Bewilligungen sowie der verfügten
+Berufsverbote gemäss § 21 des Gesundheitsgesetzes.
+
+IV. Betriebe im Gesundheitswesen
 §6
-Er begutachtet Fälle von Entzug der Bewilligung zur Ausübung des Berufes von Ärzten, Apothekern und
-Hebammen.
+
+Betriebsbewilligung
+
+Für Entscheide im Zusammenhang mit der Betriebsbewilligung sind zuständig
+a.
+
+der Kantonsarzt oder die Kantonsärztin bei
+Laboratorien gemäss dem Bundesgesetz über die Krankenversicherung vom 18. März 1994 5 ,
+Organisationen der Ergotherapie,
+
+b. der Kantonsapotheker oder die Kantonsapothekerin bei
+Abgabestellen für Mittel und Gegenstände,
+Betrieben, wie Spitäler, die Blut und Blutprodukte nur lagern,
+öffentlichen Apotheken und Spitalapotheken,
+Drogerien,
+c.
+
+die Dienststelle Spitäler bei
+Spitälern,
+Transport- und Rettungsunternehmen.
+
 §7
-1 Der Sanitätsrat hat überdies alle andern Fragen und Geschäfte auf dem Gebiete des Gesundheitswesens zu
 
-begutachten, die ihm vom Gesundheits- und Sozialdepartement zugewiesen werden.
+Kantonale Herstellungsbewilligung und Versandhandel
 
-2 Der Chef des Gesundheits- und Sozialdepartementes kann an den Sitzungen des Sanitätsrates teilnehmen.
-
-3 Der Präsident ist befugt, den Kantonsarzt zu den Verhandlungen des Kollegiums mit beratender Stimme
-
-beizuziehen.
+Der Kantonsapotheker oder die Kantonsapothekerin erteilt die Bewilligung für
+a. die Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener
+Formel gemäss Artikel 9 Absatz 2a, b und c des Bundesgesetzes über Arzneimittel und Medizinprodukte
+(Heilmittelgesetz) vom 15. Dezember 2000 6 ,
+b. den Versandhandel mit Arzneimitteln.
 §8
-Alle Aufträge und Anfragen an den Sanitätsrat, mit Ausnahme jener der medizinischen Obergutachten, sind
-an das Gesundheits- und Sozialdepartement zu richten.
 
-B. Der Kantonsarzt
+Zoofachgeschäfte
+
+Der Kantonstierarzt oder die Kantonstierärztin ist zuständig für Entscheide im Zusammenhang mit der
+Detailhandelsbewilligung für die Abgabe von Arzneimitteln an Zoofachgeschäfte.
+
+V. Schlussbestimmungen
 §9
-1 Der Kantonsarzt steht unmittelbar unter dem Chef des Gesundheits- und Sozialdepartementes und hat alle
+Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
-ihm von demselben zugewiesenen Geschäfte vorzubereiten und zu besorgen.
+Luzern, 9. Dezember 2008
 
-2 Er ist verpflichtet, die Lehren und Fortschritte der Hygiene sich zu eigen zu machen, diesen im Gebiete des
+Im Namen des Regierungsrates
+Der Präsident: Markus Dürr
+Der Staatsschreiber: Markus Hodel
 
-Kantons nach Möglichkeit Nachachtung zu verschaffen und die Tätigkeit von Behörden, Vereinen und
-Privaten zur Hebung der Volksgesundheit zu unterstützen.
-§ 10 5
-Der Kantonsarzt überwacht das gesamte Gesundheitswesen, mit Ausnahme der Lebensmittelpolizei und des
-Veterinärwesens.
-§ 11 6
-Er erstellt die Entwürfe von gesetzlichen Erlassen, Verordnungen, Verfügungen, Kreisschreiben,
-Beschwerde- und Rekursentscheiden und sonstigen Korrespondenzen betreffend das Gesundheitswesen.
-§ 12
-1 Er prüft die Fähigkeitsausweise der Ärzte, Zahnärzte, Apotheker, Hebammen, des medizinischen
+* G 2008 451
+1 SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2 SRL Nr. 801a
+3 G 2008 458 (SRL Nr. 806a)
+4
+5 SR 832.10
+6 SR 812.21
 
-Hilfspersonals und der Drogisten und führt die bezüglichen Verzeichnisse, über deren Anlage das
-Gesundheits- und Sozialdepartement besondere Vorschriften erlässt.
-
-2 Er überwacht mit den Amtsärzten die Berufsausübung der obgenannten Personen.
-
-§ 13
-Er überwacht und sorgt für den Vollzug der eidgenössischen und kantonalen gesetzlichen Vorschriften
-betreffend die öffentliche Gesundheitspflege und die Gesundheitspolizei.
-§ 14
-Er besorgt mit den Amtsärzten die Verhütung und Bekämpfung der übertragbaren Krankheiten, überwacht
-mit ihnen die Erfüllung der Anzeigepflicht der Ärzte und arbeitet alljährlich den Entwurf für die Anordnung
-der öffentlichen Schutzpockenimpfung aus.
-§ 15
-Er leitet die Massnahmen gegen das Kurpfuschertum, überwacht die Ankündigung und den Verkauf von
-Geheimmitteln, medizinischen Spezialitäten und Apparaten und stellt Anträge betreffend die Erteilung oder
-Verweigerung daheriger Bewilligungen.
-§ 16
-1 Er arbeitet alljährlich den Entwurf zum Beschluss des Regierungsrates betreffend die Ausübung der
-
-armenärztlichen Praxis im kommenden Jahre aus.
-
-2 Er besorgt die Kontrolle der Armenarztrechnungen und leitet die zu beanstandenden Rechnungen an den
-
-Sanitätsrat.
-§ 17
-Er ordnet die alljährlichen Hebammenwiederholungsprüfungen an, führt an Hand der daherigen
-Berichterstattungen der Amtsärzte die Hebammenkontrolle, stellt nach Einvernahme des betreffenden
-Amtsarztes seine Anträge für die Einberufung zu Wiederholungskursen an Hebammenschulen und bereitet
-die Zuteilung der Hebammenwartgelder vor.
-§ 18
-Er begutachtet mit dem betreffenden Amtsarzte die Neuanlage und die Erweiterung öffentlicher Friedhöfe
-und führt mit ihm die Aufsicht über das Friedhof- und das Bestattungswesen.
-§ 19
-Er kann mit dem Untersuche der gesundheitlichen Einrichtungen und des Gesundheitsdienstes in
-Schulhäusern, Armenanstalten 7 und Kinderasylen 7 beauftragt werden.
-§ 20 8
-§ 21
-Er erstellt die Statistik der übertragbaren Krankheiten und die Geburtsstatistik nach den Hebammentabellen.
-§ 22
-Er erstellt alljährlich einen Bericht über die Betätigung des Sanitätsrates sowie über seine eigenen amtlichen
-
-Verrichtungen, in welchen die eidgenössische Sterbestatistik, soweit sie den Kanton betrifft, aufzunehmen
-ist.
-§ 23
-Dem Kantonsarzte können durch das Gesundheits- und Sozialdepartement auch weitere Aufgaben auf dem
-Gebiete des Gesundheitswesens zugewiesen werden. Wenn seine Anstellung im Nebenamte erfolgt, so ist er
-berechtigt, die ärztliche Praxis auszuüben, soweit seine Amtspflichten dadurch nicht Schaden nehmen.
-§ 24
-Diese Verordnung ist durch das Kantonsblatt bekannt zu machen, in die Sammlung der Verordnungen
-aufzunehmen und urschriftlich ins Staatsarchiv niederzulegen.
-
-Luzern, 10. November 1923
-
-Namens des Regierungsrates
-Der Schultheiss: Zust
-Der Staatsschreiber: Segesser
-
-* V X 24
-1 G X 532. Aufgehoben durch das Gesundheitsgesetz vom 29. Juni 1981 (SRL Nr. 800).
-2 Departementsbezeichnung in den §§ 1, 3, 7–9, 12 und 23 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995
-(G 1995 263).
-3 Nach § 5 Abs. 1 des Gesundheitsgesetzes vom 29. Juni 1981 (SRL Nr. 800) wird dem Sanitätsrat ein rechtskundiger Sekretär beigegeben.
-4 Nach § 62 Abs. 1 des Gesundheitsgesetzes vom 29. Juni 1981 (SRL Nr. 800) ist die Bezeichnung «kantonale Irrenanstalt» überholt; neue
-Bezeichnung: «kantonale Psychiatrische Klinik St. Urban». Neben der Psychiatrischen Klinik St. Urban wird auch am Kantonsspital Luzern
-eine psychiatrische Klinik geführt.
-5 Fassung gemäss VV zum BG betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968 (SRL Nr. 843).
-6 Diese Bestimmung ist durch die Praxis weitgehend überholt.
-7 Gemäss Armengesetz vom 1. Oktober 1935 (SRL Nr. 892) sind diese Bezeichnungen überholt.
-8 Aufgehoben durch VV zum BG betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968 (SRL Nr. 843).
-
-Tabelle der Änderungen der Verordnung über den Geschäftskreis des Sanitätsrates
-und des Kantonsarztes vom 10. November 1923 (V X 24)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Band
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-V über die Abänderung von
-Erlassen des
-Regierungsrates
-auf dem Gebiete
-des Sanitätsund Veterinärwesens
-VV zum BG
-betreffend den
-Verkehr mit
-Lebensmitteln
-und Gebrauchsgegenständen
-
-11. 12. 61
-
-K 1961 1276
-
-V XVI 318
-
-§§ 1, 3, 7, 8, 9, 12, 23
-
-geändert
-
-26. 7. 68
-
-K 1968 1013
-
-V XVII 549
-
-§ 20
-§ 10
-
-aufgehoben
-geändert
-
-2.
-
-1
+SR 311.0
