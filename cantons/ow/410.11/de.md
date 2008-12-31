@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.11"
 title: "Bildungsverordnung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/69527/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/69529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13608"
 format: "pdf"
 ---
@@ -438,8 +438,7 @@ gefährdet oder der Schulbetrieb schwerwiegend beeinträchtigt wird, so
 beantragt der Schulrat bzw. das zuständige Amt bei der Vormundschaftsbehörde die Anordnung von Kindes- oder Jugendschutzmassnahmen.
 7
 Disziplinarmassnahmen gemäss Absatz 2, 3 und 4 können beim
-zuständigen Departement angefochten werden. Dieses entscheidet
-abschliessend.
+zuständigen Departement angefochten werden.4
 
 Bildungsverordnung
 
@@ -537,38 +536,50 @@ Bildungsverordnung
 Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch
 Ausführungsbestimmungen abgelöst und ausser Kraft gesetzt werden:
 a. Verordnung über die Berufsbildung des Landwirts und der Bäuerin vom
-30. Juni 19784,
+30. Juni 19785,
 b. Verordnung
 über
 die
 hauswirtschaftliche
 Weiterbildung
 vom
-13. November 19875.
+13. November 19876.
 Art. 26
 
 Aufhebung bisherigen Rechts
 
 Die Art. 1, 3, 4, 5, 6, 7, 9, 57 und 58 der Verordnung über den Kindergarten
-und die Volksschule (Schulverordnung) vom 30. Juni 19786 werden
+und die Volksschule (Schulverordnung) vom 30. Juni 19787 werden
 aufgehoben.
 Art. 27
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.7
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.8
 
 1
+
 2
 3
 4
 5
 6
 7
+8
 
-ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 77)
+ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 77); geändert durch die
+Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege
+(Übergangsrechtliche
+Anpassung
+von
+Erlassen)
+vom
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
 GDB 410.1
 SR 431.01
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 6.)
 GDB 416.41
 GDB 416.51
 LB XVI, 153
