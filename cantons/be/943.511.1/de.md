@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "943.511.1"
 title: "Verordnung über den Vollzug des eidgenössischen Waffenrechts"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/99418/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19452"
 format: "pdf"
 ---
@@ -51,9 +51,9 @@ Der Erlös fällt der Staatskasse zu, wenn der Besitz der Waffe unrechtmässig g
 3. Verfahren
 Art. 4
 Rechtspflege
-1 Gegen Verfügungen der Kantonspolizei kann bei der Polizei- und Militärdirektion
+1 Gegen Verfügungen der Kantonspolizei kann bei der Polizei- und Militärdirektion Beschwerde [Fassung
 
-Verwaltungsbeschwerde erhoben werden.
+vom 29. 10. 2008] erhoben werden.
 2 Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
 (VRPG [BSG 155.21]).
@@ -83,7 +83,6 @@ Waffenverordnung, KWV; BSG 943.511.1) wird aufgehoben.
 Art. 8
 Inkrafttreten
 Diese Verordnung tritt am 1. März 2005 in Kraft.
-
 Bern, 15. Dezember 2004
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
@@ -94,3 +93,5 @@ BAG 05–7, in Kraft am 1. 3. 2005
 Änderungen
 22.8.2007 V
 BAG 07–82, in Kraft am 1. 1. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009

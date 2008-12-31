@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "943.511.1"
 title: "Verordnung über den Vollzug des eidgenössischen Waffenrechts"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/99418/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19452"
 format: "pdf"
 ---
@@ -51,9 +51,9 @@ de l’Etat lorsque la propriété était illégitime.
 3. Procédure
 Art. 4
 Voies de droit
-1 Les décisions de la Police cantonale peuvent faire l’objet d’un recours administratif auprès de la
+1 Les décisions de la Police cantonale peuvent faire l’objet d’un recours [Teneur du 29. 10. 2008] auprès de
 
-Direction de la police et des affaires militaires.
+la Direction de la police et des affaires militaires.
 2 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
 (LPJA) [RSB 155.21] s’appliquent.
@@ -90,6 +90,9 @@ le chancelier: Nuspliger
 Appendice
 15.12.2004 O
 ROB 05–7; en vigueur dès le 1. 3. 2005
-Modification
+Modifications
 22.8.2007 O
 ROB 07–82; en vigueur dès le 1. 1. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
