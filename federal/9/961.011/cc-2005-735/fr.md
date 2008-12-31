@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordonnance du 9 novembre 2005 sur la surveillance des entreprises d'assurance privées (Ordonnance sur la surveillance, OS)"
 short: "OS"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20070901-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la surveillance des entreprises d’assurance privées
 (Ordonnance sur la surveillance, OS)
-du 9 novembre 2005 (Etat le 1er septembre 2007)
+du 9 novembre 2005 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)1,
@@ -84,10 +84,10 @@ Captives de réassurance
 
 d’une ou de plusieurs sociétés commerciales, industrielles ou financières et qui
 n’exercent leur activité de réassurance que pour les risques de ces entreprises.
-2 L’autorité de surveillance peut déclarer les art. 41 à 53 applicables lorsqu’une
+2 L’Autorité fédérale de surveillance des marchés financiers (FINMA) peut déclarer
 
-captive de réassurance comporte une structure de risques complexe ou des risques
-financiers considérables.
+les art. 41 à 53 applicables lorsqu’une captive de réassurance comporte une structure
+de risques complexe ou des risques financiers considérables. 5
 
 Titre 2
 Chapitre 1
@@ -99,9 +99,9 @@ Art. 3
 
 Portée de l’agrément
 
-1 L’autorité de surveillance accorde l’agrément pour l’exercice d’une activité dans
+1 La FINMA6 accorde l’agrément pour l’exercice d’une activité dans une ou plu-
 
-une ou plusieurs des branches mentionnées à l’annexe 1.
+sieurs des branches mentionnées à l’annexe 1.
 2 L’agrément relatif à la pratique d’une branche d’assurance dommages autorise
 
 également la pratique des branches B1 à B13, B16 et B18 dans la mesure où les
@@ -136,27 +136,36 @@ Art. 4
 
 Agrément de fusions, scissions et transformations
 
-1 L’autorité de surveillance accorde l’agrément au sens de l’art. 3, al. 2, LSA lorsque
+1 La FINMA accorde l’agrément au sens de l’art. 3, al. 2, LSA lorsque la protection
 
-la protection des assurés est garantie, en particulier contre les risques d’insolvabilité
-de l’entreprise reprenante et les abus.
+des assurés est garantie, en particulier contre les risques d’insolvabilité de
+l’entreprise reprenante et les abus.
+
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle expression selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161). Il a été tenu compte
+de cette modification dans tout le présent texte.
+
+Ordonnance sur la surveillance
+
+961.011
+
 2 Lors de fusions, de scissions et de transformations, les entreprises concernées
 
 doivent s’assurer que les rapports d’assurance sont maintenus sans changement.
 3 Les fusions, scissions et transformations ne peuvent être inscrites au registre du
 
 commerce qu’une fois l’agrément octroyé.
-
-2
-
-Ordonnance sur la surveillance
-
-961.011
-
 4 Si les fusions, scissions et transformations selon l’art. 3, al. 2 LSA sont inscrites au
 
-registre du commerce sans que l’agrément ait été octroyé, l’autorité de surveillance
-ordonne les mesures nécessaires pour rétablir la situation légale au frais des entreprises concernées.
+registre du commerce sans que l’agrément ait été octroyé, la FINMA ordonne les
+mesures nécessaires pour rétablir la situation légale au frais des entreprises concernées.
 Art. 5
 
 Devoir d’information lors de modifications du plan d’exploitation
@@ -179,13 +188,16 @@ Principe
 
 plusieurs risques, la branche ou le risque exigeant le montant le plus élevé est pris en
 considération pour la fixation du capital minimum.
-2 ...5
+2 ...7
 
 Art. 7
 
 Assurance sur la vie
 
 Pour les entreprises d’assurance qui exercent l’assurance sur la vie, le capital minimum s’élève à:
+
+7
+
 a.
 
 5 millions de francs pour les branches d’assurance A2.1, A2.4 et A7, ainsi
@@ -209,22 +221,19 @@ d.
 couverture totale est accordée (partie épargne dans la prévoyance professionnelle, avec prestation en capital, garantie du taux minimum et du taux de
 conversion des rentes).
 
-Art. 8
-
-Assurance dommages
-
-Pour les entreprises d’assurance qui exploitent l’assurance dommages, le capital
-minimum s’élève à:
-5
-
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
 
 3
 
 961.011
+Art. 8
 
 Assurance privée
 
+Assurance dommages
+
+Pour les entreprises d’assurance qui exploitent l’assurance dommages, le capital
+minimum s’élève à:
 a.
 
 8 millions de francs pour les branches d’assurance B1 à B8 et B10 à B15;
@@ -251,9 +260,9 @@ Art. 10
 
 Dérogation au capital minimum
 
-L’autorité de surveillance peut, dans le cadre des limites fixées à l’art. 8, al. 1, LSA,
-s’écarter des montants visés aux art. 7 à 9 si des circonstances particulières le justifient, notamment l’exposition de l’entreprise d’assurance au risque et le volume des
-affaires prévu.
+La FINMA peut, dans le cadre des limites fixées à l’art. 8, al. 1, LSA, s’écarter des
+montants visés aux art. 7 à 9 si des circonstances particulières le justifient, notamment l’exposition de l’entreprise d’assurance au risque et le volume des affaires
+prévu.
 
 Section 2
 
@@ -263,14 +272,14 @@ Art. 11
 1 Le fonds d’organisation s’élève en général à 20 % du capital minimum. Il peut être
 
 utilisé dans d’autres buts que ceux mentionnés à l’art. 10, al. 1, LSA au plus tôt trois
-ans après sa constitution et uniquement avec l’assentiment de l’autorité de surveillance.
+ans après sa constitution et uniquement avec l’assentiment de la FINMA.
 2 Pour les entreprises d’assurance qui exploitent la branche d’assurance C3, le fonds
 
 d’organisation s’élève à 300 000 francs au moins.
-3 L’autorité de surveillance peut exiger l’augmentation ou la reconstitution du fonds
+3 La FINMA peut exiger l’augmentation ou la reconstitution du fonds d’organisation
 
-d’organisation si une perte semble probable pour un exercice ou si l’entreprise
-d’assurance prévoit une extension extraordinaire du volume de ses affaires.
+si une perte semble probable pour un exercice ou si l’entreprise d’assurance prévoit
+une extension extraordinaire du volume de ses affaires.
 
 Chapitre 3
 
@@ -285,7 +294,7 @@ Conseil d’administration
 d’assumer les tâches de surveillance et de haute direction de l’entreprise d’assurance; il doit disposer en particulier des connaissances nécessaires en matière
 d’assurance.
 2 Le curriculum vitae de tout nouveau membre du conseil d’administration est remis
-à l’autorité de surveillance dans les quinze jours à compter de sa nomination.
+à la FINMA dans les quinze jours à compter de sa nomination.
 
 4
 
@@ -300,9 +309,9 @@ Doubles fonctions
 1 Le président du conseil d’administration ne peut être en même temps président de
 
 la direction.
-2 L’autorité de surveillance peut autoriser des exceptions sous conditions, lorsque
+2 La FINMA peut autoriser des exceptions sous conditions, lorsque cela est justifié
 
-cela est justifié dans un cas particulier.
+dans un cas particulier.
 Art. 14
 
 Direction
@@ -310,8 +319,8 @@ Direction
 1 Les personnes responsables de la direction doivent avoir les connaissances néces-
 
 saires à la conduite des secteurs de l’entreprise d’assurance qui leur sont subordonnés.
-2 Le curriculum vitae de tout nouveau membre de la direction est remis à l’autorité
-de surveillance dans les quinze jours à compter de la nomination.6
+2 Le curriculum vitae de tout nouveau membre de la direction est remis à la FINMA
+dans les quinze jours à compter de la nomination.8
 
 Chapitre 4
 Conditions complémentaires pour les entreprises d’assurance
@@ -329,7 +338,7 @@ valeurs répondant aux exigences de l’art. 79, al. 1, let. a, b, e ou g, corre
 10 % de la marge de solvabilité exigée, mais au moins au plus élevé des montants
 suivants:
 
-6
+8
 
 a.
 
@@ -382,19 +391,19 @@ suisses.
 2 Il doit avoir les connaissances nécessaires à l’exploitation d’affaires d’assurance.
 3 Préalablement à la nomination d’un nouveau mandataire général, son curriculum
 
-vitae et la procuration de la direction sont remis à l’autorité de surveillance.
+vitae et la procuration de la direction sont remis à la FINMA.
 Art. 17
 
 Obligations et attributions
 
-1 Le mandataire général représente l’entreprise d’assurance étrangère vis-à-vis de
+1 Le mandataire général représente l’entreprise d’assurance étrangère vis-à-vis de la
 
-l’autorité de surveillance et des tiers dans toutes les affaires qui concernent l’exécution de la législation sur la surveillance des assurances. Il a notamment les obligations et les attributions suivantes:
+FINMA et des tiers dans toutes les affaires qui concernent l’exécution de la législation sur la surveillance des assurances. Il a notamment les obligations et les attributions suivantes:
 a.
 
 il acquiert ou aliène, pour le compte de l’entreprise d’assurance, des biens
 destinés à la constitution ou à la modification du cautionnement ou de la fortune liée, selon les instructions reçues de l’entreprise d’assurance ou les
-décisions de l’autorité de surveillance;
+décisions de la FINMA;
 
 b.
 
@@ -462,9 +471,9 @@ mandataire général conserve les documents relatifs au portefeuille suisse
 d’assurance au siège de l’ensemble des affaires suisses et tient les livres et registres
 qui s’y rapportent.
 
-2 Sur demande motivée, l’autorité de surveillance peut autoriser que certains docu-
+2 Sur demande motivée, la FINMA peut autoriser que certains documents soient
 
-ments soient conservés dans un autre lieu.
+conservés dans un autre lieu.
 Art. 20
 
 Activités à l’étranger
@@ -472,8 +481,8 @@ Activités à l’étranger
 1 L’entreprise d’assurance étrangère, qui exerce son activité depuis la Suisse mais
 
 uniquement à l’étranger, doit prouver qu’elle possède l’autorisation d’exercer une
-activité d’assurance dans l’Etat où elle a son siège et que l’autorité de surveillance
-de cet Etat a approuvé son établissement en Suisse.
+activité d’assurance dans l’Etat où elle a son siège et que la FINMA de cet Etat a
+approuvé son établissement en Suisse. 9
 2 Les dispositions concernant le mandataire général s’appliquent par analogie.
 
 Titre 3
@@ -506,6 +515,11 @@ fonds propres exigés en fonction des risques auxquels est exposée l’entrepri
 compte (capital porteur de risques).
 
 2 Les deux méthodes sont appliquées indépendamment l’une de l’autre.
+
+9
+
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
 
 7
 
@@ -627,8 +641,8 @@ brutes acquises. Le plus élevé des deux montants est déterminant.
 2 Si les primes des branches B11, B12 et B13 ne peuvent être déterminées de
 
 manière précise, elles pourront l’être par des méthodes statistiques, moyennant
-l’accord de l’autorité de surveillance. Les montants des primes pour ces branches
-sont dans tous les cas majorés de 50 %.
+l’accord de la FINMA. Les montants des primes pour ces branches sont dans tous les
+cas majorés de 50 %.
 3 L’indice des primes est obtenu comme suit:
 
 a.
@@ -667,7 +681,8 @@ activités d’assurance directe et de réassurance versées pendant la période
 2 Si les sinistres, provisions ou recours des branches B11, B12 et B13 ne peuvent
 
 être déterminés de manière précise, ils pourront l’être par des méthodes statistiques,
-moyennant l’accord de l’autorité de surveillance. Les montants des sinistres, provisions et recours pour ces branches sont dans tous les cas majorés de 50 %.
+moyennant l’accord de la FINMA. Les montants des sinistres, provisions et recours
+pour ces branches sont dans tous les cas majorés de 50 %.
 3 L’indice des sinistres est obtenu comme suit:
 
 a.
@@ -842,9 +857,9 @@ pour l’assurance sur la vie, les provisions constituées pour la participation
 future aux excédents, dans la mesure où celle-ci n’a pas encore été attribuée
 aux assurés.
 
-2 Sur demande justifiée de l’entreprise d’assurance, l’autorité de surveillance peut
+2 Sur demande justifiée de l’entreprise d’assurance, la FINMA peut autoriser la prise
 
-autoriser la prise en compte d’autres éléments comme fonds propres, en particulier:
+en compte d’autres éléments comme fonds propres, en particulier:
 a.
 
 12
@@ -947,10 +962,9 @@ l’entreprise d’assurance;
 g.
 
 ils ne sont pas remboursables à l’initiative du propriétaire avant la date
-convenue sans l’autorisation préalable de l’autorité de surveillance. Cette
-autorisation doit être demandée au plus tard six mois avant la date de remboursement proposée. L’autorité de surveillance octroie l’autorisation si
-l’entreprise d’assurance démontre que le remboursement n’a pas pour effet
-que la marge de solvabilité disponible tombe en-dessous de la marge de solvabilité exigée.
+convenue sans l’autorisation préalable de la FINMA. Cette autorisation doit
+être demandée au plus tard six mois avant la date de remboursement proposée. La FINMA octroie l’autorisation si l’entreprise d’assurance démontre
+que le remboursement n’a pas pour effet que la marge de solvabilité disponible tombe en-dessous de la marge de solvabilité exigée.
 
 2 Les instruments hybrides sont pris en compte dans les limites suivantes:
 
@@ -975,10 +989,10 @@ Contrôle et rapport
 1 L’entreprise d’assurance charge un organe interne de contrôler la marge de solva-
 
 bilité disponible. A la fin de chaque exercice annuel, cet organe établit un rapport et
-le présente à la direction et à l’autorité de surveillance dans un délai de trois mois.
-2 Dans des situations particulières, l’autorité de surveillance peut ordonner que le
+le présente à la direction et à la FINMA dans un délai de trois mois.
+2 Dans des situations particulières, la FINMA peut ordonner que le rapport soit établi
 
-rapport soit établi plus d’une fois par année.
+plus d’une fois par année.
 
 Chapitre 3
 Section 1
@@ -1008,9 +1022,8 @@ Ordonnance sur la surveillance
 
 3 Le seuil du capital porteur de risque est la valeur en dessous de laquelle le capital
 
-porteur de risque ne descendra qu’avec une certaine probabilité de survenance.
-L’autorité de surveillance fixe la probabilité de survenance déterminante. Elle communique les modifications y relatives au moins une année civile avant leur entrée en
-vigueur.
+porteur de risque ne descendra qu’avec une certaine probabilité de survenance. La
+FINMA fixe la probabilité de survenance déterminante. Elle communique les modifications y relatives au moins une année civile avant leur entrée en vigueur.
 4 Le montant minimum est le besoin en capital nécessaire pour constituer le capital
 porteur de risques pendant la durée de liquidation des engagements actuariels.
 
@@ -1032,9 +1045,8 @@ c.
 
 une procédure d’agrégation qui regroupe les résultats du modèle et de l’évaluation des scénarios.
 
-2 L’autorité de surveillance définit les risques pertinents; il s’agit en règle générale
-
-des risques financiers et des risques d’assurance.
+2 La FINMA définit les risques pertinents; il s’agit en règle générale des risques
+financiers et des risques d’assurance.
 3 Pour déterminer le capital cible, les actifs sont évalués de manière proche du
 
 marché, et le capital étranger à la valeur estimative escomptée la meilleure possible
@@ -1056,16 +1068,14 @@ Modèle de quantification des risques
 1 Chaque entreprise d’assurance doit disposer d’un modèle de quantification des
 
 risques.
-2 L’autorité de surveillance définit un modèle standard, qui est uniforme pour toutes
+2 La FINMA définit un modèle standard, qui est uniforme pour toutes les entreprises
 
-les entreprises d’assurance lorsqu’il s’applique aux risques financiers, et aménagé en
-fonction des divers types d’assurances lorsqu’il s’applique aux risques d’assurance.
-Lorsque les risques encourus par une entreprise d’assurance sont trop éloignés du
-modèle standard, elle peut exiger son adaptation ou son remplacement par un
-modèle interne.
+d’assurance lorsqu’il s’applique aux risques financiers, et aménagé en fonction des
+divers types d’assurances lorsqu’il s’applique aux risques d’assurance. Lorsque les
+risques encourus par une entreprise d’assurance sont trop éloignés du modèle standard, elle peut exiger son adaptation ou son remplacement par un modèle interne.
 3 L’entreprise d’assurance peut utiliser entièrement ou en partie ses propres modèles
-de quantification des risques (modèles internes), sous réserve d’approbation par
-l’autorité de surveillance. Ces modèles internes sont approuvés s’ils satisfont aux
+de quantification des risques (modèles internes), sous réserve d’approbation par la
+FINMA. Ces modèles internes sont approuvés s’ils satisfont aux exigences qualitatives, quantitatives et organisationnelles de la FINMA.
 
 15
 
@@ -1073,7 +1083,6 @@ l’autorité de surveillance. Ces modèles internes sont approuvés s’ils sat
 
 Assurance privée
 
-exigences qualitatives, quantitatives et organisationnelles de l’autorité de surveillance.
 4 L’entreprise
 
 d’assurance réexamine régulièrement ses modèles internes et les
@@ -1081,31 +1090,33 @@ révise le cas échéant.
 
 5 Le choix du modèle, ses modifications importantes et le retour au modèle standard
 
-sont approuvés par l’autorité de surveillance.
+sont approuvés par la FINMA.
 Art. 44
 
 Scénarios
 
-1 L’autorité de surveillance définit les événements hypothétiques ou les combinai-
+1 La
 
-sons d’événements (scénarios) dont la survenance peut être envisagée durant l’année
-qui suit avec une probabilité déterminée et qui sont susceptibles d’avoir des effets
-négatifs d’une ampleur déterminée sur l’entreprise d’assurance. Elle fixe la probabilité de survenance de ces scénarios.
+FINMA définit les événements hypothétiques ou les combinaisons
+d’événements (scénarios) dont la survenance peut être envisagée durant l’année qui
+suit avec une probabilité déterminée et qui sont susceptibles d’avoir des effets négatifs d’une ampleur déterminée sur l’entreprise d’assurance. Elle fixe la probabilité de
+survenance de ces scénarios.
+
 2 L’entreprise
 
 d’assurance définit ses propres scénarios en tenant compte de sa
 situation individuelle de risques.
 
-3 En cas de situations de risques particulières, l’entreprise d’assurance soumet à
+3 En cas de situations de risques particulières, l’entreprise d’assurance soumet à la
 
-l’autorité de surveillance une proposition visant à modifier les scénarios prédéterminés.
+FINMA une proposition visant à modifier les scénarios prédéterminés.
 Art. 45
 
 Agrégation
 
-L’autorité de surveillance détermine comment agréger les résultats de l’application
-des modèles de l’art. 43 et ceux de l’évaluation des scénarios de l’art. 44. Pour les
-modèles internes, elle peut approuver d’autres méthodes d’agrégation.
+La FINMA détermine comment agréger les résultats de l’application des modèles de
+l’art. 43 et ceux de l’évaluation des scénarios de l’art. 44. Pour les modèles internes,
+elle peut approuver d’autres méthodes d’agrégation.
 Art. 46
 
 Procédure de détermination
@@ -1113,10 +1124,11 @@ Procédure de détermination
 1 Lors du calcul du capital cible, en particulier dans l’assurance sur la vie, on tient
 
 compte des garanties et des options intégrées dans les produits, et qui sont significatives.
-2 L’autorité de surveillance peut, sur demande, autoriser une entreprise d’assurance à
+2 La FINMA peut, sur demande, autoriser une entreprise d’assurance à prendre en
 
-prendre en compte, pour calculer le capital cible, les effets de diversification découlant de la structure d’un groupe d’assurance. Dans le calcul de ces effets, on tient
-compte en particulier de la fongibilité limitée du capital.
+compte, pour calculer le capital cible, les effets de diversification découlant de la
+structure d’un groupe d’assurance. Dans le calcul de ces effets, on tient compte en
+particulier de la fongibilité limitée du capital.
 
 Section 2
 
@@ -1133,15 +1145,18 @@ engagement. Il est égal à la somme du capital de base et du capital complémen
 
 capital de base. Fait exception le capital complémentaire inférieur selon l’art. 49,
 al. 2, qui ne peut être pris en compte qu’à concurrence de 50 % du capital de base.
+
 16
 
 Ordonnance sur la surveillance
 
 961.011
 
-3 Sur demande, l’autorité de surveillance peut autoriser des exceptions à ces limites.
+3 Sur demande, la FINMA peut autoriser des exceptions à ces limites. L’entreprise
 
-L’entreprise d’assurance doit en particulier démontrer comment les risques, la sécurité et la disponibilité des parties constituant le capital porteur de risques sont représentés dans le modèle interne.
+d’assurance doit en particulier démontrer comment les risques, la sécurité et la
+disponibilité des parties constituant le capital porteur de risques sont représentés
+dans le modèle interne.
 Art. 48
 
 Capital de base
@@ -1169,11 +1184,12 @@ de la taxe immobilière différée.
 2 Le capital de base est déterminé en se fondant sur un bilan à la valeur de marché
 
 dans lequel l’ensemble des positions économiquement pertinentes sont prises en
-compte. L’autorité de surveillance édicte des règles sur l’établissement du bilan à la
-valeur de marché sur la base du bilan statutaire.
-3 L’entreprise d’assurance peut, moyennant l’accord de l’autorité de surveillance,
+compte. La FINMA édicte des règles sur l’établissement du bilan à la valeur de
+marché sur la base du bilan statutaire.
+3 L’entreprise
 
-prendre en compte des obligations qui ne peuvent être transformées qu’en actions de
+d’assurance peut, moyennant l’accord de la FINMA, prendre en
+compte des obligations qui ne peuvent être transformées qu’en actions de
 l’entreprise d’assurance et d’autres instruments financiers innovants analogues.
 Art. 49
 
@@ -1206,8 +1222,9 @@ Art. 50
 
 Exceptions à la couverture du capital cible
 
-Dans des cas exceptionnels, l’autorité de surveillance peut libérer partiellement une
-entreprise d’assurance de l’obligation de couvrir le capital cible par du capital porteur de risques, lorsque:
+Dans des cas exceptionnels, la FINMA peut libérer partiellement une entreprise
+d’assurance de l’obligation de couvrir le capital cible par du capital porteur de
+risques, lorsque:
 17
 
 961.011
@@ -1221,8 +1238,8 @@ l’entreprise d’assurance est la filiale d’une autre entreprise d’assuran
 b.
 
 l’autre entreprise d’assurance calcule également pour elle-même le capital
-porteur de risques et le capital cible, et que ce calcul peut être vérifié par
-l’autorité de surveillance;
+porteur de risques et le capital cible, et que ce calcul peut être vérifié par la
+FINMA;
 
 c.
 
@@ -1261,7 +1278,7 @@ Fréquence du calcul
 1 Le capital cible et le capital porteur de risques sont calculés une fois par année.
 2 Si sa situation en matière de risques se modifie sensiblement, l’entreprise d’assu-
 
-rance détermine le montant approximatif du capital cible à intervalles plus rapprochés et communique les résultats à l’autorité de surveillance.
+rance détermine le montant approximatif du capital cible à intervalles plus rapprochés et communique les résultats à la FINMA.
 Art. 52
 
 Saisie des données
@@ -1276,14 +1293,12 @@ Rapport SST
 1 L’entreprise d’assurance établit chaque année un rapport sur le calcul du capital
 
 cible et du capital porteur de risques (rapport SST). Celui-ci est signé par la direction
-et remis à l’autorité de surveillance.
+et remis à la FINMA.
 2 Le rapport SST contient toutes les informations déterminantes permettant de com-
 
 prendre le calcul du capital cible et celui du capital porteur de risques, ainsi que la
 situation de risques de l’entreprise d’assurance.
-3 L’autorité de surveillance fixe chaque année un délai raisonnable pour la remise du
-
-rapport SST.
+3 La FINMA fixe chaque année un délai raisonnable pour la remise du rapport SST.
 
 18
 
@@ -1318,9 +1333,9 @@ portefeuilles d’assurance.
 
 lution des provisions techniques. Elle documente les méthodes de constitution des
 provisions appliquées et leur évaluation.
-4 L’autorité de surveillance règle les détails concernant le genre et le volume des
+4 La FINMA règle les détails concernant le genre et le volume des provisions tech-
 
-provisions techniques.
+niques.
 
 Section 2
 
@@ -1433,8 +1448,8 @@ Art. 59
 Système brut
 
 L’entreprise d’assurance constitue toutes les provisions techniques sans prendre en
-considération une éventuelle réassurance. L’autorité de surveillance peut admettre
-des exceptions s’il existe de justes motifs.
+considération une éventuelle réassurance. La FINMA peut admettre des exceptions
+s’il existe de justes motifs.
 Art. 60
 
 Taux d’intérêt pour le calcul des provisions techniques
@@ -1464,14 +1479,14 @@ les provisions techniques dès que celles-ci s’avèrent insuffisantes par rapp
 bases tarifaires jugées appropriées.
 2 En principe, les provisions techniques sont augmentées au moyen des excédents
 
-accumulés pour chaque portefeuille. L’autorité de surveillance peut autoriser un plan
-de renforcement des provisions techniques pour une période de dix ans au plus.
+accumulés pour chaque portefeuille. La FINMA peut autoriser un plan de renforcement des provisions techniques pour une période de dix ans au plus.
 3 Les provisions techniques sont renforcées pour chaque assuré si elles doivent lui
 
 être remises lors de sa sortie du groupe.
-4 L’autorité de surveillance peut ordonner des renforcements supplémentaires des
+4 La
 
-provisions techniques s’il existe de justes motifs.
+FINMA peut ordonner des renforcements supplémentaires des provisions
+techniques s’il existe de justes motifs.
 Art. 63
 
 Couverture des valeurs de rachat
@@ -1493,10 +1508,10 @@ d’acquisition non encore amortis
 
 les réserves mathématiques des succursales d’entreprises d’assurance suisses situées
 dans des Etats dont le droit de la surveillance tolère la zillmérisation.
-2 L’activation de frais d’acquisition non encore amortis est en principe autorisée.
+2 L’activation de frais d’acquisition non encore amortis est en principe autorisée. La
 
-L’autorité de surveillance édicte des directives concernant l’étendue et les modalités
-de l’activation. Pour de justes motifs, elle peut interdire l’activation.
+FINMA édicte des directives concernant l’étendue et les modalités de l’activation.
+Pour de justes motifs, elle peut interdire l’activation.
 Art. 66
 
 Autres provisions techniques
@@ -1645,24 +1660,24 @@ Date de calcul du débit de la fortune liée
 1 L’entreprise d’assurance calcule le débit à la date de clôture des comptes, séparé-
 
 ment pour chaque fortune liée.
-2 Sur demande motivée de l’entreprise d’assurance, l’autorité de surveillance peut
+2 Sur demande motivée de l’entreprise d’assurance, la FINMA peut décider que le
 
-décider que le débit est calculé à une autre date.
-3 L’autorité de surveillance peut exiger en tout temps un nouveau calcul ou une
+débit est calculé à une autre date.
+3 La FINMA peut exiger en tout temps un nouveau calcul ou une estimation du
 
-estimation du débit.
+débit.
 Art. 72
 
 Rapport
 
 1 Dans les trois mois suivant la fin de l’exercice, l’entreprise d’assurance communi-
 
-que à l’autorité de surveillance le débit calculé séparément pour chaque fortune liée,
-avec l’inventaire des valeurs de couverture.
+que à la FINMA le débit calculé séparément pour chaque fortune liée, avec
+l’inventaire des valeurs de couverture.
 2 Dans le même délai, les entreprises d’assurance ayant leur siège en Suisse présen-
 
-tent à l’autorité de surveillance un rapport supplémentaire pour chaque portefeuille
-d’assurance étranger pour lequel elle doit constituer des sûretés à l’étranger.
+tent à la FINMA un rapport supplémentaire pour chaque portefeuille d’assurance
+étranger pour lequel elle doit constituer des sûretés à l’étranger.
 Art. 73
 
 Portefeuille d’assurance étranger
@@ -1677,21 +1692,21 @@ Couverture
 1 Le débit doit être couvert en permanence par des actifs (art. 79).
 2 Si elle constate un découvert, l’entreprise d’assurance complète la fortune liée sans
 
-retard. Si des circonstances spéciales le justifient, l’autorité de surveillance peut
-accorder un délai.
-
-23
-
-961.011
+retard. Si des circonstances spéciales le justifient, la FINMA peut accorder un délai.
 Art. 75
-
-Assurance privée
 
 Prêt de valeurs mobilières
 
-1 L’autorité de surveillance édicte des prescriptions concernant le prêt de valeurs
+1 La FINMA édicte des prescriptions concernant le prêt de valeurs mobilières (Secu-
 
-mobilières (Securities Lending) effectué par les entreprises d’assurance, en particulier en ce qui concerne:
+rities Lending) effectué par les entreprises d’assurance, en particulier en ce qui
+concerne:
+23
+
+961.011
+
+Assurance privée
+
 a.
 
 les modalités des sûretés;
@@ -1760,6 +1775,7 @@ d’assurance suisse libellés en monnaies étrangères.
 
 d’assurance étranger, pour lequel aucune sûreté équivalente n’est constituée à
 l’étranger.
+
 24
 
 Ordonnance sur la surveillance
@@ -1859,18 +1875,18 @@ Assurance privée
 2 Dans certaines limites et à certaines conditions, les instruments financiers dérivés
 
 destinés à préparer des acquisitions, à augmenter le revenu ou à garantir des flux de
-paiement découlant des réserves techniques peuvent être affectés à la fortune liée.
-L’autorité de surveillance définit les limites et les conditions.
-Art. 807
+paiement découlant des réserves techniques peuvent être affectés à la fortune liée. La
+FINMA définit les limites et les conditions.
+Art. 8010
 Art. 81
 
 Biens admis pour les assurances vie liées à des participations
 
 1 La fortune liée pour la partie épargne des contrats d’assurance dans les branches
 
-d’assurance A2.1, A2.2 et A2.3 ne peut être constituée que de parts à des fonds de
-placements existants et soumis à la loi fédérale du 18 mars 1994 sur les fonds de
-placement8.
+d’assurance A2.1, A2.2 et A2.3 ne peut être constituée que de parts de placements
+collectifs ouverts soumis à la loi du 23 juin 2006 sur les placement collectifs de
+capitaux11.12
 2 La fortune liée pour la partie épargne des contrats d’assurance dans les branches
 
 A2.4, A2.5 et A2.6 peut être constituée de valeurs mentionnées à l’art. 79, aux
@@ -1908,8 +1924,9 @@ en tout temps négociables.
 
 investisseur unique dans la mesure où ceux-ci:
 
-7
-8
+10
+11
+12
 
 26
 
@@ -1927,9 +1944,9 @@ garantissent en tout temps la mainmise sur les placements individuels du
 fonds;
 
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
-[RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4. RO 2006 5379
-annexe ch. I]. Voir actuellement la loi du 23 juin 2006 sur les placements collectifs
-(RS 951.31).
+RS 951.31
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
 
 Ordonnance sur la surveillance
 
@@ -1955,7 +1972,7 @@ Art. 83
 
 Limites
 
-L’autorité de surveillance peut fixer des limites pour certaines catégories de placements.
+La FINMA peut fixer des limites pour certaines catégories de placements.
 
 Section 3
 
@@ -1965,10 +1982,9 @@ Art. 84
 
 Admission des biens
 
-1 L’autorité de surveillance décide si les biens peuvent être affectés à la fortune liée.
+1 La FINMA décide si les biens peuvent être affectés à la fortune liée. Elle fixe un
 
-Elle fixe un délai à l’échéance duquel les biens non admis à la fortune liée doivent
-être remplacés.
+délai à l’échéance duquel les biens non admis à la fortune liée doivent être remplacés.
 2 Les biens affectés à la fortune liée doivent être libres de tout engagement. Les
 
 engagements de l’entreprise d’assurance ne peuvent être compensés par des créances
@@ -1976,9 +1992,9 @@ appartenant à la fortune liée. L’art. 91, al. 3 (instruments financiers dér
 réservé.
 Art. 85
 
-Vérifications par l’autorité de surveillance
+Vérifications par la FINMA
 
-1 L’autorité de surveillance vérifie au moins une fois par an:
+1 La FINMA vérifie au moins une fois par an:
 
 a.
 
@@ -2022,16 +2038,16 @@ suffit de les placer dans des compartiments différents.
 valeurs conservées par un dépositaire sont désignées par celui-ci comme
 appartenant à la fortune liée et figurent comme telles sur les inventaires.
 
-4 S’il existe des raisons importantes, l’autorité de surveillance peut exiger en tout
+4 S’il existe des raisons importantes, la FINMA peut exiger en tout temps que le lieu
 
-temps que le lieu de dépôt, le dépositaire ou le mode de dépôt soient changés.
+de dépôt, le dépositaire ou le mode de dépôt soient changés.
 Art. 87
 
 Communication et responsabilité
 
-1 L’entreprise d’assurance communique à l’autorité de surveillance le lieu de dépôt,
+1 L’entreprise d’assurance communique à la FINMA le lieu de dépôt, le dépositaire
 
-le dépositaire et le mode de dépôt, ainsi que tout changement concernant ces indications.
+et le mode de dépôt, ainsi que tout changement concernant ces indications.
 2 La conservation par des tiers n’est autorisée que si le dépositaire répond en Suisse
 
 envers l’entreprise d’assurance de l’exécution des obligations de garde.
@@ -2050,14 +2066,14 @@ valeurs à intérêt fixe, libellés dans une monnaie donnée, et qui doivent ê
 immobiliers, d’après la méthode scientifique ou linéaire d’amortissement des coûts.
 2 Lorsque la valeur de marché d’une obligation convertible est nettement supérieure
 
-à sa valeur nominale, l’autorité de surveillance peut autoriser que l’obligation soit
-évaluée à sa valeur de marché. Les obligations qui doivent obligatoirement être
-converties en actions sont évaluées au maximum à leur valeur de marché.
+à sa valeur nominale, la FINMA peut autoriser que l’obligation soit évaluée à sa
+valeur de marché. Les obligations qui doivent obligatoirement être converties en
+actions sont évaluées au maximum à leur valeur de marché.
 3 Les produits structurés ou les combinaisons d’instruments financiers comparables à
 
 des papiers-valeurs à intérêt fixe peuvent être pris en compte, dans certaines limites
-et à certaines conditions, au maximum à la valeur obtenue selon la méthode scientifique ou linéaire d’amortissement des coûts. L’autorité de surveillance définit les
-limites et les conditions.
+et à certaines conditions, au maximum à la valeur obtenue selon la méthode scientifique ou linéaire d’amortissement des coûts. La FINMA définit les limites et les
+conditions.
 Art. 89
 
 Méthode d’amortissement des coûts
@@ -2066,15 +2082,14 @@ Méthode d’amortissement des coûts
 
 d’acquisition et la valeur de remboursement est comptabilisée à chaque bouclement
 du bilan, sous forme d’amortissement ou de réévaluation, de manière que le titre
-
+conserve jusqu’à son échéance le rendement de la valeur d’acquisition (rendement à
+l’échéance).
 28
 
 Ordonnance sur la surveillance
 
 961.011
 
-conserve jusqu’à son échéance le rendement de la valeur d’acquisition (rendement à
-l’échéance).
 2 Pour la méthode linéaire d’amortissement des coûts, la différence entre le prix
 d’acquisition et la valeur de remboursement est répartie sur la période qui reste à
 courir en sommes égales, à comptabiliser comme amortissement ou réévaluation à
@@ -2086,12 +2101,12 @@ Immeubles d’habitation et commerciaux et sociétés immobilières
 
 1 L’entreprise d’assurance affecte les immeubles d’habitation et commerciaux qui
 
-sont sa propriété jusqu’à concurrence de leur valeur du marché. L’autorité de surveillance arrête la procédure d’estimation de la valeur du marché.
+sont sa propriété jusqu’à concurrence de leur valeur du marché. La FINMA arrête la
+procédure d’estimation de la valeur du marché.
 2 Pour les sociétés immobilières dont plus de 50 % sont détenus par l’entreprise
 
-d’assurance, l’autorité de surveillance fixe la valeur d’affectation. Elle se fonde pour
-cela sur la valeur estimative des immeubles présents en tenant compte d’éventuels
-engagements.
+d’assurance, la FINMA fixe la valeur d’affectation. Elle se fonde pour cela sur la
+valeur estimative des immeubles présents en tenant compte d’éventuels engagements.
 Art. 91
 
 Instruments financiers dérivés
@@ -2099,7 +2114,9 @@ Instruments financiers dérivés
 1 Les instruments financiers dérivés visés à l’art. 79, al. 1, let. i, peuvent être affectés
 
 au maximum à la valeur du marché. S’ils ne sont pas cotés en bourse, ils sont affectés à une valeur obtenue selon une méthode d’évaluation usuelle sur le marché.
-2 Pour les instruments financiers dérivés visés l’art. 79, al. 2, l’autorité de surveillance détermine la valeur d’affectation.
+2 Pour les instruments financiers dérivés visés l’art. 79, al. 2, la FINMA détermine la
+
+valeur d’affectation.
 3 La
 
 compensation (netting) de toutes les opérations dérivées conclues dans un
@@ -2127,6 +2144,7 @@ comptables et les papiers-valeurs à taux d’intérêt variable et sans échéa
 peuvent être affectés au maximum à des valeurs du marché. S’ils ne sont pas cotés
 en bourse, ils sont affectés à une valeur obtenue selon une méthode d’évaluation
 usuelle sur le marché.
+
 29
 
 961.011
@@ -2148,9 +2166,9 @@ Art. 95
 
 Décision d’évaluation
 
-1 L’autorité de surveillance décide en ce qui concerne l’évaluation des valeurs affec-
+1 La FINMA décide en ce qui concerne l’évaluation des valeurs affectées à la for-
 
-tées à la fortune liée.
+tune liée.
 2 Elle peut fixer des valeurs d’affectation inférieures pour certaines valeurs et caté-
 
 gories de placements si cela paraît judicieux pour protéger les assurés.
@@ -2256,15 +2274,17 @@ Risques opérationnels
 1 L’entreprise d’assurance saisit et évalue ses risques opérationnels sous sa propre
 
 responsabilité.
-2 L’autorité de surveillance discute périodiquement les résultats de cette évaluation
+2 La
 
-avec l’entreprise d’assurance.
+FINMA discute périodiquement les résultats de cette évaluation avec
+l’entreprise d’assurance.
+
 3 Elle peut remettre des questionnaires facilitant l’auto-évaluation. Une fois remplis
 
 et signés par la direction, ces documents lui sont retournés dans les trois mois suivant le bouclement annuel.
 4 Si l’évaluation montre que certains risques pourraient conduire à une solvabilité
 
-insuffisante, l’autorité de surveillance peut notamment:
+insuffisante, la FINMA peut notamment:
 a.
 
 intensifier ses contrôles auprès de l’entreprise d’assurance;
@@ -2283,9 +2303,9 @@ Actuaire responsable
 
 Art. 99
 1 L’actuaire responsable doit posséder le titre d’Actuaire ASA ou un titre équivalent.
-2 Sur demande, l’autorité de surveillance peut aussi admettre comme preuve des
+2 Sur demande, la FINMA peut aussi admettre comme preuve des qualifications
 
-qualifications professionnelles une formation spécialisée analogue liée à une expérience professionnelle de cinq ans au moins en tant qu’actuaire.
+professionnelles une formation spécialisée analogue liée à une expérience professionnelle de cinq ans au moins en tant qu’actuaire.
 31
 
 961.011
@@ -2401,8 +2421,8 @@ Art. 109
 
 Surveillance
 
-L’entreprise d’assurance adresse une fois par an à l’autorité de surveillance un
-rapport sur les opérations en instruments financiers dérivés.
+L’entreprise d’assurance adresse une fois par an à la FINMA un rapport sur les
+opérations en instruments financiers dérivés.
 
 Chapitre 4
 
@@ -2434,13 +2454,11 @@ du fonds.
 
 l’exception de ceux qui servent à garantir la partie épargne des contrats d’assurances
 conclus dans les branches d’assurance A2.1, A2.2 et A2.3, figurent dans le bilan
-conformément à l’art. 667, al. 1 et 2, du code des obligations9.
-4 Avec
+conformément à l’art. 667, al. 1 et 2, du code des obligations13.
+4 Avec l’autorisation de la FINMA, l’entreprise d’assurance peut estimer les papiers-
 
-l’autorisation de l’autorité de surveillance, l’entreprise d’assurance peut
-estimer les papiers-valeurs concernant les domaines d’activité à l’étranger selon les
-prescriptions du droit de la surveillance des pays concernés.
-
+valeurs concernant les domaines d’activité à l’étranger selon les prescriptions du
+droit de la surveillance des pays concernés.
 5 Les parts de fonds de placement cotées en bourse qui servent à garantir la partie
 
 épargne des contrats d’assurances du portefeuille d’assurance suisse conclus dans les
@@ -2479,7 +2497,7 @@ fonction du risque, en particulier en ce qui concerne la négociabilité, les fr
 d’annulation et d’exécution, le risque de crédit ou l’importance des positions propres
 par rapport au volume du marché.
 
-9
+13
 
 34
 
@@ -2487,108 +2505,10 @@ RS 220
 
 Ordonnance sur la surveillance
 
-Chapitre 5
-
-Organe de révision
-
-Art. 112
-
-Procédure d’admission
-
 961.011
 
-1 Les sociétés de révision qui désirent exercer une activité de réviseur d’entreprises
-
-d’assurance soumettent à l’autorité de surveillance une demande écrite de reconnaissance en qualité d’organe de révision, avant de commencer cette activité.
-2 Tous les documents prouvant que les conditions prévues au présent chapitre sont
-
-remplies sont joints à la demande.
-Art. 11310
-
-Conditions générales d’admission
-
-Les entreprises de révision agréées par l’Autorité fédérale de surveillance en matière
-de révision en tant qu’entreprises de révision soumises à la surveillance de l’Etat en
-vertu de la loi du 16 décembre 2005 sur la surveillance de la révision11 sont admises
-en tant qu’organes de révision au sens de l’art. 28 LSA.
-Art. 114
-
-Conditions particulières d’admission
-
-1 Pour être reconnu, un organe de révision doit remplir les conditions suivantes:
-
-a.
-
-l’organisation de son exploitation garantit l’accomplissement approprié et
-durable des mandats de révision; elle est décrite avec précision dans les statuts, dans le contrat de société ou dans un règlement;
-
-b.12 les membres de la direction ont, dans leur ensemble, des connaissances suffisantes en matière d’assurance et dans les domaines financiers et comptables ayant trait à l’assurance;
-c.
-
-l’organe de révision dispose de suffisamment de personnel qualifié pour
-garantir une révision dans les règles de l’art;
-
-d.
-
-il délivre à l’autorité de surveillance une déclaration par laquelle il s’engage
-à limiter son activité aux services à des tiers et à renoncer à des activités
-pour son propre compte et à ses propres risques, sauf si celles-ci sont nécessaires à son exploitation, comme par exemple le placement de ses propres
-fonds;
-
-e.
-
-il dispose d’une assurance de responsabilité civile professionnelle adaptée à
-son activité.
-
-2 Avec l’autorisation de l’autorité de surveillance, l’organe de révision peut recourir
-
-à des tiers qualifiés pour procéder aux contrôles actuariels.
-3 Dans des cas particuliers, l’autorité de surveillance détermine les exigences aux-
-
-quelles doivent satisfaire l’organe de révision ou le réviseur.
-10
-11
-12
-
-Nouvelle teneur selon le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RS 221.302.3).
-RS 221.302
-Nouvelle teneur selon le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RS 221.302.3).
-
-35
-
-961.011
-Art. 11513
-
-Assurance privée
-
-Indépendance et incompatibilité
-
-1 Les
-
-dispositions sur l’indépendance des entreprises de révision soumises à la
-surveillance de l’Etat (art. 728 du code des obligations14 et art. 11 de la loi du
-16 déc. 2005 sur la surveillance de la révision15) s’appliquent à la révision des
-entreprises d’assurance.
-2 L’organe
-
-de révision n’assume aucun mandat de gestion ni de conseils de
-l’entreprise d’assurance à contrôler, ni d’autres tâches qui sont incompatibles avec le
-mandat de révision.
-Art. 11616
-
-Personne qui dirige la révision
-
-Peut être admise comme personne qui dirige la révision une personne physique qui:
-a.
-
-est agréée comme réviseur-expert conformément à la loi du 16 décembre
-2005 sur la surveillance de la révision17, et
-
-b.
-
-dispose de connaissances approfondies des affaires d’assurance et d’expérience en matière de révision d’entreprises d’assurance.
+Chapitre 514 …
+Art. 112 à 116
 
 Chapitre 6
 Autres principes régissant l’exercice de l’activité d’assurance
@@ -2600,15 +2520,6 @@ Comportement abusif
 
 personnes assurées ou aux ayants droit, lorsqu’ils se sont produits à plusieurs reprises ou sont de nature à se reproduire, ou qu’ils pourraient toucher un grand nombre
 de personnes, notamment:
-
-13
-14
-15
-16
-17
-
-36
-
 a.
 
 un comportement de l’entreprise d’assurance ou de l’intermédiaire qui est de
@@ -2625,21 +2536,9 @@ c.
 l’utilisation de dispositions contractuelles qui prévoient une répartition des
 droits et des obligations s’écartant fortement de la nature du contrat.
 
-Nouvelle teneur selon le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RS 221.302.3).
-RS 220
-RS 221.302
-Nouvelle teneur selon le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RS 221.302.3).
-RS 221.302
-
-Ordonnance sur la surveillance
-
-961.011
-
 2 Constitue également un abus le préjudice porté à une personne assurée ou à un
 
-ayant droit par une inégalité de traitement importante et juridiquement ou actuariellement injustifiable.18
+ayant droit par une inégalité de traitement importante et juridiquement ou actuariellement injustifiable.15
 Art. 118
 
 Prestations d’assurance avec délai d’attente
@@ -2657,6 +2556,20 @@ Versements dans des dépôts de primes
 
 La montant total des dépôts de primes que l’entreprise d’assurance gère pour un
 preneur d’assurance ne doit pas être supérieur au montant total des primes futures.
+
+14
+15
+
+Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4425).
+
+35
+
+961.011
+
+Assurance privée
 
 Titre 6
 Dispositions particulières à certaines branches d’assurance
@@ -2685,20 +2598,8 @@ de la prévoyance professionnelle
 1 Lorsque des contrats d’assurance sur la vie comportent une garantie d’intérêt, le
 
 taux d’intérêt technique utilisé pour la tarification en dehors de la prévoyance professionnelle ne peut dépasser 60 % de la moyenne roulante sur dix ans du taux
-d’intérêt de référence. L’autorité de surveillance fixe le taux d’intérêt de référence.
-2 Dans des cas particuliers, l’autorité de surveillance peut élever cette limite.
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4425).
-
-37
-
-961.011
-
-Assurance privée
-
+d’intérêt de référence. La FINMA fixe le taux d’intérêt de référence.
+2 Dans des cas particuliers, la FINMA peut élever cette limite.
 3 Si l’entreprise d’assurance donne des garanties dont la tarification repose sur des
 bases liées au marché des capitaux autres que des taux d’intérêt techniques, elle doit
 fixer ces bases prudemment et en fonction de la garantie.
@@ -2709,10 +2610,9 @@ Tables de mortalité et autres bases statistiques
 
 1 Pour la tarification des contrats d’assurance sur la vie, l’entreprise d’assurance
 
-utilise des tables de mortalité et d’autres bases statistiques reconnues par l’autorité
-de surveillance. Elle peut y intégrer les données statistiques provenant de son propre
-portefeuille d’assurés selon une procédure appropriée, reconnue par l’autorité de
-surveillance.
+utilise des tables de mortalité et d’autres bases statistiques reconnues par la FINMA.
+Elle peut y intégrer les données statistiques provenant de son propre portefeuille
+d’assurés selon une procédure appropriée, reconnue par la FINMA.
 2 L’entreprise d’assurance révise régulièrement ses propres bases statistiques utili-
 
 sées pour la tarification et les adapte au moins tous les dix ans, sur la base des
@@ -2724,6 +2624,13 @@ Classes tarifaires et tarification empirique
 1 L’entreprise d’assurance ne peut répartir les risques assurés en classes tarifaires et
 
 appliquer la tarification selon le cours individuel des sinistres (tarification empirique) que si cela a été convenu dans le contrat avec le preneur d’assurance.
+
+36
+
+Ordonnance sur la surveillance
+
+961.011
+
 2 Les modifications de primes résultant d’un changement de classe tarifaire ou de
 
 l’application du tarif empirique ne sont autorisées que si les conditions régissant ce
@@ -2760,13 +2667,7 @@ Assurance-invalidité
 
 Lorsqu’une entreprise d’assurance exploite l’assurance-invalidité dans le cadre de
 l’assurance sur la vie, les dispositions applicables à l’assurance sur la vie s’appliquent également à l’assurance-invalidité.
-38
-
-Ordonnance sur la surveillance
-
 Art. 126
-
-961.011
 
 Garantie d’assurabilité
 
@@ -2798,6 +2699,12 @@ les événements qui ouvrent le droit à une augmentation.
 
 tation.
 
+37
+
+961.011
+
+Assurance privée
+
 Section 2
 
 Réduction et rachat
@@ -2806,10 +2713,10 @@ Art. 127
 
 Valeurs de règlement
 
-1 Les valeurs de règlement sont soumises à l’autorité de surveillance pour approba-
+1 Les valeurs de règlement sont soumises à la FINMA pour approbation avant leur
 
-tion avant leur application. Font exception les valeurs de règlement que l’entreprise
-accorde de son plein gré.
+application. Font exception les valeurs de règlement que l’entreprise accorde de son
+plein gré.
 2 Les valeurs de règlement sont approuvées aux conditions suivantes:
 
 a.
@@ -2834,11 +2741,12 @@ l’entreprise d’assurance s’écarte de cette règle, elle doit le justifier
 e.
 
 le taux de zillmérisation à la base de la déduction pour frais d’acquisition
-non amortis ne peut excéder les pourcentages fixés par l’autorité de surveillance. Ces pourcentages tiennent compte des différences entre les couvertures contractuelles;
+non amortis ne peut excéder les pourcentages fixés par la FINMA. Ces pourcentages tiennent compte des différences entre les couvertures contractuelles;
 
 f.
 
-l’autorité de surveillance communique de manière appropriée les pourcentages selon la let. e et la base ayant servi à leur calcul;
+la FINMA communique de manière appropriée les pourcentages selon la
+let. e et la base ayant servi à leur calcul;
 
 g.
 
@@ -2847,15 +2755,9 @@ amortis ne doit pas être supérieur au tiers de la réserve mathématique
 d’inventaire si le preneur d’assurance a payé les primes pendant trois ans au
 moins.
 
-39
+3 Pour son approbation, la FINMA peut se fonder sur un rapport de l’actuaire res-
 
-961.011
-
-Assurance privée
-
-3 Pour son approbation, l’autorité de surveillance peut se fonder sur un rapport de
-
-l’actuaire responsable.
+ponsable.
 Art. 128
 
 Choix du capital
@@ -2872,6 +2774,12 @@ d’assurance susceptibles d’être rachetés (prêts sur police).
 2 La somme des prêts sur police que l’entreprise d’assurance accorde à un preneur
 
 d’assurance ne peut excéder la valeur de rachat du contrat d’assurance.
+
+38
+
+Ordonnance sur la surveillance
+
+961.011
 
 Section 3
 
@@ -2908,8 +2816,8 @@ le fait que le preneur d’assurance est renseigné annuellement sur la distribu
 f.
 
 les modalités d’une modification du système des excédents en cours de
-contrat et l’obligation préalable de communiquer une telle modification à
-l’autorité de surveillance.
+contrat et l’obligation préalable de communiquer une telle modification à la
+FINMA.
 
 Art. 131
 
@@ -2923,13 +2831,6 @@ décès est de 2500 francs au maximum. Si l’enfant décède avant d’avoir at
 de douze ans révolus, le montant du capital que l’entreprise d’assurance est autorisée
 à payer en cas de décès est de 20 000 francs au maximum pour l’ensemble des
 contrats sur la tête de l’enfant en cours chez elle.
-
-40
-
-Ordonnance sur la surveillance
-
-961.011
-
 2 Si elle dépasse la somme en cas de décès visée à l’al. 1, la somme des primes
 payées pour l’enfant, majorée d’un intérêt de 5 %, doit être remboursée.
 
@@ -2948,6 +2849,12 @@ garantie de tarif.
 4 Les primes ne peuvent être adaptées que lorsque les circonstances constituant la
 
 base de calcul des primes ont profondément changé.
+
+39
+
+961.011
+
+Assurance privée
 
 Section 4
 
@@ -2994,12 +2901,7 @@ d.
 le solde de la dette de l’assuré s’éteint dans la mesure des prestations de
 l’entreprise d’assurance au preneur d’assurance.
 
-41
-
-961.011
 Art. 135
-
-Assurance privée
 
 Restitution de parts de prime non utilisées
 
@@ -3009,6 +2911,12 @@ parts de prime non utilisées au preneur d’assurance.
 2 La restitution est effectuée directement à l’assuré si l’entreprise d’assurance s’y est
 
 obligée dans le contrat collectif.
+
+40
+
+Ordonnance sur la surveillance
+
+961.011
 
 Chapitre 2
 Excédents dans l’assurance sur la vie en dehors de la prévoyance
@@ -3060,17 +2968,18 @@ Excédent final
 provision individuelle distincte est constituée à cet effet et alimentée chaque année.
 La part d’excédents finale ne peut découler uniquement de la situation bénéficiaire à
 la fin du contrat.
-42
-
-Ordonnance sur la surveillance
-
-961.011
-
 2 Les provisions correspondant à la part d’excédents finale, qui sont dissoutes parce
 
 que le contrat d’assurance sur la vie prend totalement ou partiellement fin avant son
 échéance pour cause de décès ou de rachat, sont créditées au fonds d’excédents, à
 moins qu’elles ne soient payées au preneur d’assurance.
+
+41
+
+961.011
+
+Assurance privée
+
 3 Lorsque la part d’excédents finale est la composante d’excédents la plus impor-
 
 tante du contrat, l’entreprise d’assurance doit garantir contractuellement au preneur
@@ -3094,7 +3003,7 @@ professionnelle sont énumérés dans la comptabilité.
 sionnelle vers celle du reste des affaires qu’à la valeur comptable, et inversement. La
 différence entre la valeur comptable et la valeur du marché est reportée dans la
 comptabilité de la prévoyance professionnelle comme profit ou perte. Si une valeur
-du marché fait défaut, l’entreprise d’assurance détermine la valeur proche du marché. L’autorité de surveillance doit approuver la méthode d’évaluation.
+du marché fait défaut, l’entreprise d’assurance détermine la valeur proche du marché. La FINMA doit approuver la méthode d’évaluation.
 Art. 140
 
 Devoirs d’information
@@ -3125,17 +3034,17 @@ Droit aux parts d’excédents
 1 Les preneurs d’assurance ont droit à des parts d’excédents en application de la
 
 présente section.
-
-43
-
-961.011
-
-Assurance privée
-
 2 Sous réserve de l’art. 152, al. 3, les parts d’excédents sont distribuées une première
 
 fois à l’échéance de la première année d’assurance.
+
+42
+
+Ordonnance sur la surveillance
+
 Art. 142
+
+961.011
 
 Principes généraux de calcul
 
@@ -3203,13 +3112,12 @@ prestations d’assurance et le traitement des cas d’assurance, en particulier
 et de survivants, à la liquidation de rentes d’invalides et de survivants en cours, ainsi
 qu’à l’inclusion du résultat de la réassurance.
 
-44
-
-Ordonnance sur la surveillance
-
-Art. 145
+43
 
 961.011
+Art. 145
+
+Assurance privée
 
 Processus et composante de frais
 
@@ -3255,10 +3163,12 @@ des preneurs d’assurance (quote-part de distribution). La quote-part de distri
 comprend au moins 90 % des composantes (quote-part minimum).
 2 Si la composante épargne atteint 6 % ou plus de la réserve mathématique et que le
 taux minimum prévu à l’art. 15 de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (LPP)19 correspond à deux tiers ou
+professionnelle vieillesse, survivants et invalidité (LPP)16 correspond à deux tiers ou
 moins de ce taux en pour-cent, les excédents sont répartis de la manière suivante:
 
-19
+16
+
+44
 
 a.
 
@@ -3274,18 +3184,17 @@ d’exploitation pour la constitution de provisions, selon l’art. 149, al. 1, 
 
 RS 831.40
 
-45
+Ordonnance sur la surveillance
 
 961.011
-
-Assurance privée
 
 3 Si une entreprise d’assurance doit accroître ses fonds propres pour satisfaire aux
 
 exigences en matière de solvabilité, ou que la part de la différence entre la somme
 des composantes et la quote-part de distribution, qui est attribuée au capital propre,
 est disproportionnée par rapport à l’attribution au fonds d’excédents, elle en informe
-l’autorité de surveillance. Celle-ci peut, sur demande ou d’office, adopter une réglementation s’écartant des al. 1 et 2.
+la FINMA. Celle-ci peut, sur demande ou d’office, adopter une réglementation
+s’écartant des al. 1 et 2.
 4 La quote-part de distribution est soumise pour approbation, avec la preuve de
 
 l’utilisation.
@@ -3324,7 +3233,7 @@ de survivants,
 b.
 
 de couvrir les frais d’acquisition de capital risque supplémentaire, sous
-réserve de l’accord de l’autorité de surveillance;
+réserve de l’accord de la FINMA;
 
 c.
 
@@ -3335,17 +3244,15 @@ d’alimenter le fonds d’excédents.
 attribuées au fonds d’excédents.
 3 Le capital risque visé à l’al. 1, let. b, ne peut être acquis qu’avec l’autorisation de
 
-l’autorité de surveillance; il peut être utilisé pour satisfaire à des exigences du droit
-de la surveillance ou pour améliorer le rendement des placements de capitaux dans
-l’intérêt des assurés.
+la FINMA; il peut être utilisé pour satisfaire à des exigences du droit de la surveillance ou pour améliorer le rendement des placements de capitaux dans l’intérêt des
+assurés.
 
-46
-
-Ordonnance sur la surveillance
-
-Art. 150
+45
 
 961.011
+Art. 150
+
+Assurance privée
 
 Procédure en cas de solde global négatif
 
@@ -3402,21 +3309,22 @@ du fonds d’excédents par année.
 2 Les parts d’excédents sont distribuées aux institutions de prévoyance en fonction
 
 de la part à la réserve mathématique, du cours des sinistres pour les risques assurés
-et des dépenses de gestion causées, tout en tenant compte de l’art. 68a LPP20.
-3 Pour des motifs particuliers, l’autorité de surveillance peut prononcer des déroga-
+et des dépenses de gestion causées, tout en tenant compte de l’art. 68a LPP17.
+3 Pour des motifs particuliers, la FINMA peut prononcer des dérogations à la règle
 
-tions à la règle des deux tiers selon l’al. 1.
+des deux tiers selon l’al. 1.
 
-20
+17
+
+46
 
 RS 831.40
 
-47
+Ordonnance sur la surveillance
 
-961.011
 Art. 154
 
-Assurance privée
+961.011
 
 Couverture pour les institutions d’assurance en faveur du personnel
 
@@ -3452,10 +3360,11 @@ assuré ou qu’elle ne s’engage pas à prolonger le contrat à son échéance
 restituer à l’assuré une partie appropriée des provisions de vieillissement, pour
 autant que l’une des parties au contrat y mette fin ou que l’entreprise d’assurance ne
 prolonge pas le contrat à son échéance.
-2 Elle soumet pour approbation à l’autorité de surveillance un plan concernant la
-restitution d’une fraction des provisions de vieillissement. Ce plan contient en particulier les bases de calcul et le montant de la part à rembourser. Ces éléments doivent
-figurer dans les bases contractuelles.
+2 Elle soumet pour approbation à la FINMA un plan concernant la restitution d’une
 
+fraction des provisions de vieillissement. Ce plan contient en particulier les bases de
+calcul et le montant de la part à rembourser. Ces éléments doivent figurer dans les
+bases contractuelles.
 Art. 156
 
 Portefeuilles fermés
@@ -3475,13 +3384,12 @@ dans des portefeuilles ouverts.
 
 sont déterminants pour le passage au nouveau contrat.
 
-48
-
-Ordonnance sur la surveillance
-
-Art. 157
+47
 
 961.011
+Art. 157
+
+Assurance privée
 
 Classes de tarif et tarification empirique dans l’assurance-maladie
 collective d’indemnités journalières
@@ -3527,6 +3435,9 @@ Exceptions au champ d’application
 
 Les art. 163 à 170 de la présente ordonnance et l’art. 32, al. 1, LSA ne s’appliquent
 pas:
+
+48
+
 a.
 
 à l’activité de l’entreprise d’assurance de responsabilité civile exercée pour
@@ -3538,12 +3449,11 @@ b.
 
 aux litiges ou aux prétentions en rapport avec l’utilisation de navires de mer.
 
-49
+Ordonnance sur la surveillance
 
-961.011
 Art. 163
 
-Assurance privée
+961.011
 
 Devoir d’information
 
@@ -3586,8 +3496,8 @@ gestionnaire des sinistres
 sinistres doit notamment:
 a.
 
-contenir une clause selon laquelle l’autorité de surveillance peut contrôler le
-traitement des dossiers auprès de l’entreprise gestionnaire des sinistres;
+contenir une clause selon laquelle la FINMA peut contrôler le traitement des
+dossiers auprès de l’entreprise gestionnaire des sinistres;
 
 b.
 
@@ -3602,11 +3512,11 @@ dossiers pouvant être préjudiciables à la personne assurée.
 
 d’intérêts, de donner à l’entreprise d’assurance des informations sur les dossiers
 traités pouvant être préjudiciables à la personne assurée.
-50
-
-Ordonnance sur la surveillance
+49
 
 961.011
+
+Assurance privée
 
 4 L’entreprise d’assurance est liée par toute décision rendue à l’encontre de l’entre-
 
@@ -3666,12 +3576,13 @@ délier son mandataire du secret professionnel à l’égard de l’entreprise d
 n’est pas applicable s’il y a conflit d’intérêts et que la transmission à l’entreprise
 d’assurance de l’information demandée peut être préjudiciable à la personne assurée.
 
-51
+50
 
-961.011
+Ordonnance sur la surveillance
+
 Art. 169
 
-Assurance privée
+961.011
 
 Procédure en cas de divergences d’opinion
 
@@ -3730,11 +3641,11 @@ Exceptions à l’obligation d’assurance
 1 Ne font pas l’objet de l’assurance combinée incendie et dommages dus à des
 
 événements naturels les dommages causés:
-52
-
-Ordonnance sur la surveillance
+51
 
 961.011
+
+Assurance privée
 
 a.
 
@@ -3767,7 +3678,7 @@ aux serres, ainsi qu’aux vitrages et plantes de couche;
 g.
 
 aux installations nucléaires selon l’art. 3, let. d, de la loi fédérale du 21 mars
-2003 sur l’énergie nucléaire21.
+2003 sur l’énergie nucléaire18.
 
 2 Est réputé chantier de construction l’ensemble du terrain sur lequel se trouvent des
 
@@ -3786,7 +3697,9 @@ neige, les éboulements de rochers, les chutes de pierres et les glissements de 
 découvre les maisons dans le voisinage des choses assurées.
 3 Ne sont pas des dommages dus aux événements naturels:
 
-21
+18
+
+52
 
 a.
 
@@ -3814,12 +3727,11 @@ de vides créés artificiellement;
 
 RS 732.1
 
-53
+Ordonnance sur la surveillance
 
-961.011
 e.
 
-Assurance privée
+961.011
 
 les dommages causés par les secousses déclenchées par des processus tectoniques dans la croûte terrestre (tremblements de terre) et les éruptions volcaniques.
 
@@ -3838,7 +3750,7 @@ b.
 
 les dommages dus aux tempêtes et à l’eau que subissent les bateaux lorsqu’ils se trouvent sur l’eau.
 
-Art. 17522
+Art. 17519
 
 Franchise
 
@@ -3881,22 +3793,22 @@ Suisse ont à verser en raison d’un événement assuré à un seul preneur d�
 dépassent 25 millions de francs, ces indemnités seront alors réduites à ce montant.
 Une réduction plus importante selon l’al. 2 demeure réservée.
 
-22
-
-54
+19
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4425).
 
-Ordonnance sur la surveillance
+53
 
 961.011
+
+Assurance privée
 
 2 Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en
 
 Suisse ont à verser en raison d’un événement assuré dépassent 1 milliard de francs,
 les indemnités revenant aux différents ayants droit seront réduites de sorte qu’elles
-ne dépassent pas ensemble ce montant.23
+ne dépassent pas ensemble ce montant.20
 3 Les indemnités pour meubles et immeubles ne sont pas additionnées.
 4 Des dommages qui surviennent en des moments et en des lieux distincts consti-
 
@@ -3923,7 +3835,7 @@ Approbation de la prime uniforme et indication dans la police
 
 1 Les entreprises d’assurance soumettent en commun le tarif et le schéma servant à
 
-le calculer à l’autorité de surveillance, pour approbation.
+le calculer à la FINMA, pour approbation.
 2 Le montant de la prime doit être indiqué au preneur d’assurance dans la police,
 
 séparément des autres montants.
@@ -3933,25 +3845,26 @@ Statistiques
 
 1 Les entreprises d’assurance remettent chaque année les données sur l’assurance des
 
-dommages dus aux événements naturels au bureau de statistique désigné par l’autorité de surveillance.
-2 Le bureau de statistique établit sur la base des données et selon les directives de
+dommages dus aux événements naturels au bureau de statistique désigné par la
+FINMA.
+2 Le bureau de statistique établit sur la base des données et selon les directives de la
 
-l’autorité de surveillance une statistique donnant des renseignements fiables sur la
-situation de l’assurance des dommages dus aux événements naturels, en particulier
-sur les primes, les dépenses pour sinistres (paiements effectués et provisions nécessaires pour sinistres à régler par année de statistique) et la somme d’assurance, ainsi
-que sur les sinistres qui ont entraîné l’application d’une limitation des prestations
-selon l’art. 176.
+FINMA une statistique donnant des renseignements fiables sur la situation de
+l’assurance des dommages dus aux événements naturels, en particulier sur les primes, les dépenses pour sinistres (paiements effectués et provisions nécessaires pour
+sinistres à régler par année de statistique) et la somme d’assurance, ainsi que sur les
+sinistres qui ont entraîné l’application d’une limitation des prestations selon l’art.
+176.
 
-23
+20
+
+54
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4425).
 
-55
+Ordonnance sur la surveillance
 
 961.011
-
-Assurance privée
 
 3 Les personnes chargées de l’élaboration de la statistique sur l’assurance des dom-
 
@@ -3965,11 +3878,10 @@ Exceptions
 1 Les dommages dus à des événements naturels qui ne sont pas soumis à l’obligation
 
 d’assurance en vertu de l’art. 172 ne sont pas inclus dans la statistique.
-2 L’autorité de surveillance peut, sur demande motivée, dispenser une entreprise
+2 La FINMA peut, sur demande motivée, dispenser une entreprise d’assurance de
 
-d’assurance de l’obligation de fournir des données au bureau de statistique ou, sur
-demande motivée de celui-ci, exclure des statistiques les données d’une entreprise
-d’assurance.
+l’obligation de fournir des données au bureau de statistique ou, sur demande motivée
+de celui-ci, exclure des statistiques les données d’une entreprise d’assurance.
 3 La dispense et l’exclusion de la participation à la statistique selon l’al. 2 ne libèrent
 pas de l’obligation de participer à la couverture des frais selon l’art. 181.
 
@@ -3980,9 +3892,9 @@ Frais
 1 Les entreprises d’assurance supportent les frais d’établissement des tarifs et des
 
 statistiques.
-2 Elles dressent un plan pour la répartition des frais, qui est soumis à l’autorité de
+2 Elles dressent un plan pour la répartition des frais, qui est soumis à la FINMA pour
 
-surveillance pour approbation.
+approbation.
 3 Le plan est approuvé s’il prévoit une répartition équilibrée des frais.
 
 Titre 7
@@ -4002,9 +3914,6 @@ Obligation d’enregistrement
 1 L’intermédiaire d’assurance n’est pas soumis à l’obligation de se faire inscrire dans
 
 le registre selon l’art. 43, al. 1, LSA:
-
-56
-
 a.
 
 si ses commissions proviennent en majorité d’une ou de deux entreprises
@@ -4022,9 +3931,11 @@ si des accords de collaboration ou autres arrangements qu’il a conclus avec
 une entreprise d’assurance entament sa liberté de choisir une entreprise
 d’assurance;
 
-Ordonnance sur la surveillance
+55
 
 961.011
+
+Assurance privée
 
 d.
 
@@ -4051,9 +3962,9 @@ exerce une fonction dirigeante dans son entreprise d’intermédiation ou peut
 exercer d’une autre manière une influence sur la marche des affaires de son
 entreprise d’intermédiation.
 
-3 L’autorité de surveillance déroger aux al. 1 et 2 en ce qui concerne l’obligation
+3 La FINMA déroger aux al. 1 et 2 en ce qui concerne l’obligation d’enregistrement,
 
-d’enregistrement, pour autant que des circonstances particulières le justifient.
+pour autant que des circonstances particulières le justifient.
 Art. 184
 
 Qualification professionnelle
@@ -4061,10 +3972,10 @@ Qualification professionnelle
 1 L’intermédiaire démontre sa qualification professionnelle en réussissant un exa-
 
 men ou en présentant un titre équivalent.
-2 L’autorité de surveillance règle le contenu de l’examen. Elle peut édicter des
+2 La FINMA règle le contenu de l’examen. Elle peut édicter des prescriptions sur le
 
-prescriptions sur le déroulement de l’examen ou sur les motifs de dispense.
-3 L’autorité de surveillance décide si un autre titre est équivalent.
+déroulement de l’examen ou sur les motifs de dispense.
+3 La FINMA décide si un autre titre est équivalent.
 
 Art. 185
 
@@ -4097,13 +4008,13 @@ millions de francs pour tous les dommages d’une année.
 civile professionnelle qui l’inclut dans la couverture.
 3 A la place d’un contrat d’assurance de responsabilité civile professionnelle, il peut
 
-fournir une sûreté financière équivalente. L’autorité de surveillance décide dans
-chaque cas si la sûreté financière peut être considérée comme équivalente.
-57
+fournir une sûreté financière équivalente. La FINMA décide dans chaque cas si la
+sûreté financière peut être considérée comme équivalente.
+56
+
+Ordonnance sur la surveillance
 
 961.011
-
-Assurance privée
 
 4 La personne qui souhaite s’inscrire au registre en tant qu’intermédiaire aussi bien
 
@@ -4164,12 +4075,9 @@ Art. 189
 
 Modification de faits déterminants pour l’enregistrement
 
-1 Les intermédiaires inscrits communiquent les modifications suivantes à l’autorité
+1 Les intermédiaires inscrits communiquent les modifications suivantes à la FINMA,
 
-de surveillance, dans les 15 jours à compter de celui où ils en ont connaissance:
-
-58
-
+dans les 15 jours à compter de celui où ils en ont connaissance:
 a.
 
 un changement de nom;
@@ -4191,10 +4099,11 @@ e.
 
 le passage d’une activité d’intermédiation au sens de l’art. 43, al. 1, LSA à
 une activité d’intermédiaire au sens de l’art. 43, al. 2, LSA, ou vice-versa;
-
-Ordonnance sur la surveillance
+57
 
 961.011
+
+Assurance privée
 
 f.
 
@@ -4213,9 +4122,8 @@ un changement d’adresse.
 2 L’entreprise d’assurance avec laquelle l’intermédiaire a conclu une assurance de
 
 responsabilité civile professionnelle en vertu de l’art. 186, al. 1, doit informer
-immédiatement l’autorité de surveillance lorsque cette assurance est suspendue ou
-supprimée. Il en est de même lorsque la couverture descend en dessous du minimum
-prescrit.
+immédiatement la FINMA lorsque cette assurance est suspendue ou supprimée. Il en
+est de même lorsque la couverture descend en dessous du minimum prescrit.
 3 La même obligation incombe à la personne qui fournit une forme de garantie
 
 financière équivalente en faveur de l’intermédiaire.
@@ -4242,12 +4150,13 @@ Organisation
 1 Le groupe d’assurance dispose d’une organisation adéquate en fonction de son
 
 activité et de ses risques.
-2 Il remet à l’autorité de surveillance une description de sa structure de direction, de
+2 Il remet à la FINMA une description de sa structure de direction, de son organisa-
 
-son organisation et de son système de contrôle, et lui annonce d’éventuelles modifications dans les 15 jours suivant leur entrée en vigueur.
-3 L’autorité de surveillance désigne l’entreprise qui est son interlocutrice concernant
+tion et de son système de contrôle, et lui annonce d’éventuelles modifications dans
+les 15 jours suivant leur entrée en vigueur.
+3 La FINMA désigne l’entreprise qui est son interlocutrice concernant les obliga-
 
-les obligations du groupe d’assurance en matière de droit de surveillance.
+tions du groupe d’assurance en matière de droit de surveillance.
 4 Elle peut exiger du groupe d’assurance qu’il remette les statuts de l’entreprise
 
 désignée comme interlocutrice.
@@ -4258,24 +4167,23 @@ Structure du groupe
 1 Chaque
 
 année, dans les trois mois suivant la clôture des comptes, le groupe
-d’assurance remet à l’autorité de surveillance un organigramme du groupe complet,
-dans lequel figurent toutes les entreprises du groupe. L’autorité de surveillance peut
-exiger la remise de ce document à intervalles plus rapprochés.
+d’assurance remet à la FINMA un organigramme du groupe complet, dans lequel
+figurent toutes les entreprises du groupe. La FINMA peut exiger la remise de ce
+document à intervalles plus rapprochés.
 
-59
+2 Le groupe d’assurance annonce à la FINMA, au plus tard lors de la conclusion du
+
+contrat, la création, l’acquisition ou la vente d’une participation importante par l’une
+des entreprises du groupe.
+58
+
+Ordonnance sur la surveillance
 
 961.011
 
-Assurance privée
+3 La FINMA détermine dans les cas particuliers ce qu’il faut entendre par une parti-
 
-2 Le groupe d’assurance annonce à l’autorité de surveillance, au plus tard lors de la
-
-conclusion du contrat, la création, l’acquisition ou la vente d’une participation
-importante par l’une des entreprises du groupe.
-3 L’autorité de surveillance détermine dans les cas particuliers ce qu’il faut entendre
-
-par une participation importante, en se fondant sur la taille et la complexité du
-groupe d’assurance.
+cipation importante, en se fondant sur la taille et la complexité du groupe d’assurance.
 Art. 193
 
 Transactions internes
@@ -4316,28 +4224,22 @@ les autres opérations de transfert de risques.
 2 Sont réputées importantes, les transactions internes qui modifient, ou modifieront
 
 encore, sensiblement la situation financière du groupe d’assurance ou de l’une de ses
-entreprises, et qui excèdent les valeurs minimales fixées par l’autorité de surveillance.
+entreprises, et qui excèdent les valeurs minimales fixées par la FINMA.
 Art. 194
 
 Surveillance des transactions internes
 
-1 Le groupe d’assurance communique à l’autorité de surveillance toutes les transac-
+1 Le groupe d’assurance communique à la FINMA toutes les transactions internes
 
-tions internes importantes au plus tard 15 jours après que celles-ci ont déployé leurs
-effets juridiques. En outre, il remet chaque année, dans les trois mois suivant la fin
-de l’exercice, un rapport à l’autorité de surveillance sur l’état de ces transactions.
-L’autorité de surveillance peut exiger un rapport à intervalles plus rapprochés.
+importantes au plus tard 15 jours après que celles-ci ont déployé leurs effets juridiques. En outre, il remet chaque année, dans les trois mois suivant la fin de l’exercice,
+un rapport à la FINMA sur l’état de ces transactions. La FINMA peut exiger un
+rapport à intervalles plus rapprochés.
 2 L’al. 1 s’applique également lorsque les transactions internes sont réalisées par des
 
 personnes physiques ou morales extérieures au groupe d’assurance, en vue de soutenir les entreprises du groupe.
-3 L’autorité de surveillance arrête le genre et le contenu des rapports et fixe les
+3 La FINMA arrête le genre et le contenu des rapports et fixe les valeurs minimales
 
-valeurs minimales en tenant compte de la taille et de la complexité du groupe
-d’assurance.
-
-60
-
-Ordonnance sur la surveillance
+en tenant compte de la taille et de la complexité du groupe d’assurance.
 
 Section 2
 
@@ -4347,26 +4249,32 @@ Art. 195
 
 But et contenu
 
-961.011
-
 Les art. 96 et 98 s’appliquent par analogie au but et au contenu de la gestion des
 risques.
+
+59
+
+961.011
 Art. 196
+
+Assurance privée
 
 Documentation
 
 1 Le groupe d’assurance transmet la documentation relative à la gestion des risques à
 
-l’autorité de surveillance dans les trois mois suivant le bouclement annuel des comptes. Il signale les modifications importantes dans le délai d’un mois.
+la FINMA dans les trois mois suivant le bouclement annuel des comptes. Il signale
+les modifications importantes dans le délai d’un mois.
 2 Pour le reste, l’art. 97 s’applique par analogie.
 
 Art. 197
 
 Rapport sur les risques du groupe et les concentrations de risques
 
-1 Le groupe d’assurance fournit chaque année à l’autorité de surveillance, dans les
+1 Le groupe d’assurance fournit chaque année à la FINMA, dans les trois mois qui
 
-trois mois qui suivent le bouclement annuel des comptes ou à intervalles plus rapprochés si celle-ci l’exige, un rapport sur:
+suivent le bouclement annuel des comptes ou à intervalles plus rapprochés si celle-ci
+l’exige, un rapport sur:
 a.
 
 la situation des risques du groupe;
@@ -4376,7 +4284,7 @@ b.
 les concentrations de risques qui représentent un risque d’insolvabilité pour
 le groupe d’assurance ou l’une de ses entreprises.
 
-2 L’autorité de surveillance règle le genre et le contenu des rapports.
+2 La FINMA règle le genre et le contenu des rapports.
 
 Section 3
 
@@ -4403,17 +4311,11 @@ secteur de l’assurance dommages et le secteur de la réassurance, ainsi que po
 entreprises non soumises à des exigences prudentielles de fonds propres.
 3 Les marges de solvabilité spécifiques exigées pour chaque secteur sont calculées
 
-selon les art. 23 ss. L’autorité de surveillance détermine le calcul de la marge de
-solvabilité exigée pour les entreprises non soumises à des exigences prudentielles de
-fonds propres.
+selon les art. 23 ss. La FINMA détermine le calcul de la marge de solvabilité exigée
+pour les entreprises non soumises à des exigences prudentielles de fonds propres.
+4 Dans des cas exceptionnels, la FINMA peut:
 
-61
-
-961.011
-
-Assurance privée
-
-4 Dans des cas exceptionnels, l’autorité de surveillance peut:
+60
 
 a.
 
@@ -4425,7 +4327,11 @@ b.
 exclure certaines entreprises du calcul de la solvabilité du groupe, lorsque
 leur prise en compte serait inadéquate ou pourrait induire en erreur.
 
+Ordonnance sur la surveillance
+
 Art. 200
+
+961.011
 
 Marge de solvabilité disponible
 
@@ -4449,15 +4355,12 @@ d.
 
 déduction de frais d’acquisition activés dans l’assurance non vie.
 
-2 Sur
+2 Sur demande, la FINMA peut autoriser la prise en compte des emprunts subordon-
 
-demande, l’autorité de surveillance peut autoriser la prise en compte des
-emprunts subordonnés et d’autres éléments ayant le caractère de fonds propres.
-
+nés et d’autres éléments ayant le caractère de fonds propres.
 3 Si les comptes ne sont pas rendus selon des normes comptables reconnues inter-
 
-nationalement, l’autorité de surveillance fixe les fonds propres pouvant être pris en
-compte.
+nationalement, la FINMA fixe les fonds propres pouvant être pris en compte.
 Art. 201
 
 Méthode applicable au calcul de la solvabilité basé sur les risques
@@ -4466,36 +4369,41 @@ Méthode applicable au calcul de la solvabilité basé sur les risques
 
 modèle interne permettant d’identifier et de quantifier tous les types de risques
 importants.
-2 Le modèle doit être approuvé par l’autorité de surveillance. Celle-ci édicte des
+2 Le modèle doit être approuvé par la FINMA. Celle-ci édicte des dispositions sur
 
-dispositions sur les exigences quantitatives, qualitatives et organisationnelles.
+les exigences quantitatives, qualitatives et organisationnelles.
 Art. 202
 
 Rapport
 
 La solvabilité I du groupe selon les art. 199 et 200 et la solvabilité basée sur le
-risque selon l’art. 201 sont calculées semestriellement. Le calcul est remis à l’autorité de surveillance dans le délai de trois mois à compter du bouclement annuel ou
-du bouclement intermédiaire des comptes. Sur demande justifiée, l’autorité de
-surveillance peut prolonger ce délai.
+risque selon l’art. 201 sont calculées semestriellement. Le calcul est remis à la
+FINMA dans le délai de trois mois à compter du bouclement annuel ou du bouclement intermédiaire des comptes. Sur demande justifiée, la FINMA peut prolonger ce
+délai.
 Art. 203
 
 Vérification externe
 
-1 Le groupe d’assurance mandate un organe externe de révision. Celui-ci vérifie
+1 Le groupe d’assurance mandate une société d’audit21. Celui-ci vérifie annuelle-
 
-annuellement que le groupe d’assurance respecte les obligations contenues dans la
-présente ordonnance et qu’il applique les processus de contrôle de risques décrits
-dans la documentation visée à l’art. 196. Il rédige à ce sujet un rapport à l’attention
-de l’autorité de surveillance.
-62
+ment que le groupe d’assurance respecte les obligations contenues dans la présente
+ordonnance et qu’il applique les processus de contrôle de risques décrits dans la
+documentation visée à l’art. 196. Il rédige à ce sujet un rapport à l’attention de la
+FINMA.
+2 La FINMA fixe des directives pour la vérification. Elle peut autoriser qu’une tierce
 
-Ordonnance sur la surveillance
+personne, qualifiée et indépendante, effectue la vérification.
+
+21
+
+Nouvelle expression selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
+61
 
 961.011
 
-2 L’autorité de surveillance fixe des directives pour la vérification. Elle peut autori-
-
-ser qu’une tierce personne, qualifiée et indépendante, effectue la vérification.
+Assurance privée
 
 Chapitre 2
 
@@ -4516,7 +4424,7 @@ Répartition des entreprises entre les secteurs assurance et financier
 fonction de leur activité principale et du secteur auquel elles offrent leurs prestations. Lorsqu’une entreprise ne peut être clairement attribuée à l’un ou l’autre des
 secteurs, elle est intégrée au secteur assurances.
 2 La répartition des entreprises individuelles entre le secteur assurance et le secteur
-financier est soumise à l’autorité de surveillance pour approbation.
+financier est soumise à la FINMA pour approbation.
 
 Art. 206
 
@@ -4534,11 +4442,13 @@ exigences prudentielles de fonds propres.
 
 marge de solvabilité exigée pour le secteur assurance est calculée selon
 l’art. 199. Pour le secteur financier, elle est calculée selon les principes reconnus
-dans le domaine bancaire au niveau international, ou si l’autorité de surveillance y
-consent, au niveau national. L’autorité de surveillance règle le calcul des fonds
-propres exigés pour les entreprises du secteur financier non soumises à des exigences prudentielles de fonds propres.
+dans le domaine bancaire au niveau international, ou si la FINMA y consent, au
+niveau national. La FINMA règle le calcul des fonds propres exigés pour les entreprises du secteur financier non soumises à des exigences prudentielles de fonds
+propres.
 
-4 Dans des cas exceptionnels, l’autorité de surveillance peut:
+4 Dans des cas exceptionnels, la FINMA peut:
+
+62
 
 a.
 
@@ -4550,198 +4460,23 @@ b.
 exclure certaines entreprises du calcul de la solvabilité exigée, lorsqu’il
 serait inadéquat d’en tenir compte ou que cela pourrait induire en erreur.
 
-63
-
-961.011
-
-Assurance privée
-
-Titre 9
-Chapitre 1
-
-Personnel, comptabilité et financement
-Personnel et comptabilité
-
-Art. 207
-
-Rapports de service du personnel de l’autorité de surveillance
-
-1 Les rapports de service du personnel de l’autorité de surveillance sont réglés par la
-
-législation sur le personnel de la Confédération.
-2 Pour recruter ou retenir du personnel particulièrement qualifié, l’autorité de sur-
-
-veillance peut, en accord avec le Département fédéral des finances, s’écarter de la
-classification d’un poste et statuer librement sur la promotion et le salaire initial de
-certaines personnes, pour autant que les conditions du marché de l’emploi l’exigent.
-3 Elle n’est pas soumise aux règles du plafonnement des effectifs de la Confédéra-
-
-tion.
-Art. 208
-
-Comptabilité
-
-1 La tenue des comptes de l’autorité de surveillance est régie par les dispositions sur
-
-les finances de la Confédération.
-2 L’autorité de surveillance peut faire figurer dans son budget un crédit global,
-
-conformément à l’art. 25, al. 1, de l’ordonnance du 11 juin 1990 sur les finances de
-la Confédération24.
-
-Chapitre 2
-
-Financement de la surveillance des assurances
-
-Art. 209
-
-Taxe de surveillance des entreprises d’assurance
-
-1 Les coûts de la surveillance des entreprises d’assurance non couverts par des
-
-émoluments selon l’art. 212 sont couverts par une taxe de surveillance perçue chaque année auprès des entreprises d’assurance.
-2 Les coûts de la surveillance sont constitués par:
-
-24
-
-64
-
-a.
-
-les dépenses de l’autorité de surveillance inscrites au budget de l’exercice
-comptable pour la surveillance des entreprises d’assurance;
-
-b.
-
-la différence entre les dépenses de l’autorité de surveillance inscrites au
-budget de l’année précédente et ses dépenses figurant au compte d’Etat de
-l’année précédente, pour la surveillance des entreprises d’assurance;
-
-c.
-
-les charges supportées l’année précédente par d’autres services de la Confédération pour la surveillance des entreprises d’assurance. Les charges ou
-une partie des charges peuvent être perçues de façon forfaitaire;
-
-d.
-
-les coûts non couverts de la surveillance des intermédiaires d’assurance
-selon l’art. 43, al. 2.
-
-[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
-annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
-RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
-
 Ordonnance sur la surveillance
 
-Art. 210
-
 961.011
 
-Calcul de la taxe
+Titre 9
+...
+Chapitre 122 …
+Art. 207 et 208
 
-1 La taxe de surveillance est fixée en fonction du rapport existant entre le montant
+Chapitre 223 …
+Art. 209 à 214
 
-des primes encaissées par une entreprise d’assurance au cours de l’exercice précédent et le montant total des primes encaissées par toutes les entreprises d’assurance
-au cours du même exercice.
-2 Le montant déterminant des primes encaissées est constitué par:
+Titre 1024
 
-a.
-
-les primes provenant de l’assurance directe en Suisse pour les entreprises qui
-exercent leur activité en matière d’assurance directe;
-
-b.
-
-le quinzième des primes provenant de la réassurance, rétrocessions déduites,
-pour les entreprises qui n’exercent leur activité qu’en matière de réassurance.
-
-3 Pour les caisses-maladie soumises à la surveillance en vertu de l’art. 12, al. 3, de la
-
-loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)25, le montant déterminant est égal à la moitié des contributions encaissées dans les branches d’assurance soumises à la surveillance.
-4 Pour les groupes et les conglomérats d’assurance, la taxe de surveillance est cou-
-
-verte par les taxes payées par les entreprises d’assurance qui en font partie.
-Art. 211
-
-Montants et échéance de la taxe de surveillance
-
-1 L’autorité de surveillance fixe la taxe de surveillance des entreprises d’assurance,
-
-arrondie au franc.
-2 La taxe de surveillance est de 3000 francs au moins pour les entreprises d’assu-
-
-rance et de 1500 francs au moins pour les caisses-maladie soumises à la surveillance
-en vertu de l’article 12, al. 3, LAMal26.
-3 La taxe de surveillance échoit quatre semaines après la notification de la décision
-
-aux entreprises d’assurance.
-Art. 212
-
-Emolument
-
-1 L’émolument est fixé selon le temps investi, les connaissances nécessaires et le
-
-niveau de fonction du personnel exécutant. Le montant de l’émolument se situe entre
-500 et 10 000 francs.
-2 Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments27
-
-s’applique.
-
-25
-26
-27
-
-RS 832.10
-RS 832.10
-RS 172.041.1
-
-65
-
-961.011
-Art. 213
-
-Assurance privée
-
-Taxe et émoluments dus par les intermédiaires d’assurance
-
-1 L’autorité de surveillance perçoit un émolument pour toute nouvelle inscription au
-
-registre des intermédiaires, s’élevant à 200 francs pour les personnes morales et à
-300 francs pour les personnes physiques. Elle peut adapter ce montant aux frais
-effectifs.
-2 Elle
-
-peut percevoir un émolument pour le traitement par écrit des demandes
-concernant le registre.
-
-3 Elle perçoit des intermédiaires au sens de l’art. 43, al. 1, LSA inscrits au registre
-
-une taxe annuelle de surveillance calculée de façon uniforme pour chacun, la première fois durant l’année civile qui suit l’enregistrement. La taxe correspond aux
-frais de gestion du registre qui les concernent ainsi qu’autres frais de surveillance
-des intermédiaires. Elle échoit quatre semaines après la notification de la décision.
-Art. 214
-
-Couverture des frais des publications
-
-Sauf dispositions légales contraires, les entreprises d’assurance ou les intermédiaires
-d’assurance supportent les frais des publications prescrites par le droit de la surveillance ou ordonnées par l’autorité de surveillance.
-
-Titre 10
-
-Dispositions pénales
+…
 
 Art. 215
-Est punissable selon l’art. 86 LSA:
-a.
-
-quiconque contrevient aux obligations visées aux articles 108, 156, al. 2,
-189, al. 1, let. a, b, e, f et g, et l’al. 2 et 3, 190;
-
-b.
-
-quiconque contrevient aux obligations des groupes d’assurance et, en vertu
-de l’art. 204, à celles des conglomérats, visées aux art. 191, al. 2, 192, al. 1
-et 2, 194, 197, al. 1, et 202.
 
 Titre 11
 
@@ -4751,22 +4486,7 @@ Art. 216
 
 Dispositions transitoires
 
-1 Les doubles fonctions au sens de l’art. 13 doivent être éliminées dans le délai de
-
-deux ans à compter de l’entrée en vigueur de la présente ordonnance.
-2 S’il existe de justes motifs, l’autorité de surveillance peut accorder aux entreprises
-
-d’assurance un délai de trois ans au maximum, à compter de l’entrée en vigueur de
-la présente ordonnance, pour s’adapter aux nouvelles exigences en matière de capital
-minimum (art. 6 à 9), de cautionnement (art. 15, al. 2) et de marge de solvabilité
-disponible (art. 37 à 39).
-
-66
-
-Ordonnance sur la surveillance
-
-961.011
-
+1 et 2 …25
 3 D’éventuelles réserves d’évaluation selon l’art. 37, al. 2, let. c, constituées sur des
 
 papiers-valeurs à taux d’intérêt fixe peuvent être prises en compte pendant cinq dans
@@ -4776,186 +4496,154 @@ suivante à la fin de l’exercice.
 4 Concernant le capital cible (art. 41 à 46) et le capital porteur de risques (art. 47
 
 à 50), les dispositions suivantes s’appliquent:
-a.
 
-les entreprises d’assurance prennent toutes les mesures nécessaires pour
-déterminer le capital cible et le capital porteur de risques dans le délai de
-deux ans à compter de l’entrée en vigueur de la présente ordonnance;
+22
+23
+24
+25
 
-b.
+Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+Abrogé par l’art. 38 al. 2 de l’O du 15 oct. 2008 sur les émoluments et les taxes de la
+FINMA, avec effet au 1er janv. 2009 (RS 956.122).
+Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
 
-elles soumettent à l’autorité de surveillance un calendrier de l’application de
-ces mesures dans le délai d’un an à compter de l’entrée en vigueur de la présente ordonnance;
+63
 
-c.
+961.011
 
-elles déterminent le capital cible et le capital porteur de risques la première
-fois pour la troisième année suivant l’entrée en vigueur de la présente
-ordonnance, sous réserve des let. e, f et g;
+Assurance privée
 
+a. à c …26
 d.
 
 elles constituent le capital porteur de risques en couverture du capital cible
 dans le délai de cinq ans à compter de l’entrée en vigueur de la présente
 ordonnance;
 
-e.
-
-les entreprises d’assurance qui exercent l’assurance sur la vie et qui ont
-atteint pour l’année 2005 un volume de primes dépassant le milliard de
-francs, déterminent le capital cible et le capital porteur de risques pour les
-affaires suisses, dans le cadre d’un exercice en situation réelle, dès l’entrée
-en vigueur de la présente ordonnance;
-
-f.
-
-les entreprises d’assurance qui n’exercent que l’assurance dommages et qui
-ont atteint pour l’année 2005 un volume de primes dépassant 0,5 milliard de
-francs, déterminent le capital cible et le capital porteur de risques pour les
-affaires suisses, dans le cadre d’un exercice en situation réelle, dès l’entrée
-en vigueur de la présente ordonnance;
-
-g.
-
-l’inclusion des affaires conclues à l’étranger par les succursales des entreprises d’assurance dans le calcul des let. e et f peut être faite par approximation
-pendant les deux ans suivant l’entrée en vigueur de la présente ordonnance;
-
-h.
-
-les groupes et les conglomérats d’assurance soumettent leur modèle interne à
-l’autorité de surveillance pour approbation dans un délai de deux ans à
-compter de l’entrée en vigueur de la présente ordonnance. Ils constituent le
-capital porteur de risques dans le délai de cinq ans à compter de l’entrée en
-vigueur de la présente ordonnance.
-
-5 Les immeubles situés hors de Suisse, les titres de créances à l’encontre de débi-
-
-teurs à l’étranger, les participations et les prêts existants à l’intérieur des groupes,
-ainsi que les placements collectifs qui ne répondent pas aux critères de l’art. 82
-peuvent être affectés à la fortune liée pendant trois ans au plus à compter de l’entrée
-en vigueur de la présente ordonnance.
-67
-
-961.011
-
-Assurance privée
-
+e. à h …27
+5 …28
 6 Au plus tard lors de la première information annuelle qui aura lieu après l’entrée en
 
 vigueur de la présente ordonnance en application de l’art. 130, let. e, l’entreprise
 d’assurance fournit aux preneurs d’assurance un avenant au contrat, contenant les
 détails de la participation aux excédents selon l’art. 130. Cet avenant doit correspondre aux données contenues dans le plan d’exploitation.
-7 Les informations selon l’art. 140 «Devoirs d’information» doivent être communi-
-
-quées pour la première fois en 2006, pour l’exercice 2005.
-8 Les assurés des portefeuilles d’assurance déjà fermés au moment de l’entrée en
-
-vigueur obtiendront le droit de passage selon l’art. 156 au plus tard deux ans après
-l’entrée en vigueur de la présente ordonnance.
-9 Les entreprises d’assurance qui ont déjà obtenu un agrément pour exercer des
-
-affaires d’assurance avant l’entrée en vigueur de la présente ordonnance doivent
-remettre un nouveau plan d’exploitation dans les deux ans à compter de l’entrée en
-vigueur de la présente ordonnance. Les modifications du plan d’exploitation actuel
-visées à l’art. 5 LSA ne doivent être communiquées qu’après la remise du nouveau
-plan d’exploitation.
+7 à 9 …29
 10 Les entreprises d’assurance qui ne sont pas autorisées à exploiter des affaires
 d’assurance sur la vie et qui, à la date de l’entrée en vigueur de la présente ordonnance, avaient inclus le paiement d’une indemnité de décès dans des couvertures
 d’assurance avec des prestations limitées en cas d’accident, de maladie ou d’invalidité, comme par exemple l’assurance par abonnement à un périodique, peuvent
 maintenir cet arrangement concernant l’indemnité de décès jusqu’à l’échéance du
-contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie28 est réservé.
-11 Les conditions générales d’assurance et les tarifs qui ont été soumis pour approbation et pour lesquels la procédure d’examen est en cours lors de l’entrée en vigueur
-de la présente ordonnance, ne doivent plus être approuvés s’ils ne sont plus soumis à
-l’obligation d’approbation.
-12 Les sociétés de révision qui sont organes de révision d’entreprises d’assurance
-doivent satisfaire aux exigences de l’art. 28, al. 3, LSA dans les deux ans à compter
-de l’entrée en vigueur de la présente ordonnance.
-13 Les intermédiaires d’assurance tenus de s’inscrire au registre et exerçant déjà leur
-activité à la date d’entrée en vigueur de la présente ordonnance sont autorisés à la
-poursuivre pendant six mois sans être inscrits. S’ils ont présenté une demande d’inscription au registre dans ce délai, ils peuvent exercer leur activité sans être inscrits
-jusqu’à ce que l’autorité de surveillance ait statué sur leur demande.
-14 Les prescriptions de la présente ordonnance qui concernent le contenu de contrats
-d’assurance s’appliquent aux contrats en cours, à l’exception des articles 118 et 120
-à 124. Les documents faisant partie du contrat doivent être adaptés dans le délai d’un
-an après l’entrée en vigueur de la présente ordonnance.
-
-28
-
-68
-
-RS 832.102
-
-Ordonnance sur la surveillance
-
-961.011
-
-15 Des demandes se référant à l’art. 90, al. 8, LSA doivent être remises à l’autorité
-de surveillance dans les quatre mois suivant l’entrée en vigueur de la LSA et de la
-présente ordonnance.
+contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie30 est réservé.
+11 à 15 …31
 16 Les art. 175 et 176, al. 2, s’appliquent aux contrats d’assurance en cours au
 moment de l’entrée en vigueur de la modification du 18 octobre 2006 et à ceux qui
-sont conclus après cette date.29
+sont conclus après cette date.32
 
-Art. 216a30
+Art. 216a33
 
-Disposition transitoire sur l’entrée en vigueur de l’ordonnance
-du 22 août 2007 sur la surveillance de la révision31
-
-Les personnes physiques et les entreprises de révision qui obtiennent un agrément
-provisoire de l’Autorité fédérale de surveillance en matière de révision au plus tard
-le 31 décembre 2007 sont réputées remplir les conditions générales d’agrément
-visées aux art. 113 et 116, let. a, à condition que l’agrément définitif ne soit pas
-refusé par l’Autorité fédérale de surveillance en matière de révision.
-Art. 217
-
-Abrogation du droit en vigueur
-
-Les actes suivants sont abrogés:
-
+26
+27
+28
 29
 30
 31
 32
 33
-34
 
-35
-36
-37
+64
 
+Abrogées par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+Abrogées par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+RS 832.102
+Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4425).
+Introduit par le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
+révision (RS 221.302.3). Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les
+audits des marchés financiers, avec effet au 1er janv. 2009 (RS 956.161).
+
+Ordonnance sur la surveillance
+
+Art. 217
+
+961.011
+
+Abrogation du droit en vigueur
+
+Les actes suivants sont abrogés:
 1.
 
 Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en
 vigueur de la loi sur la surveillance des assurances et le maintien en vigueur
-de certains actes législatifs32;
+de certains actes législatifs34;
 
 2.
 
-Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance33;
+Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance35;
 
 3.
 
 Ordonnance du 11 septembre 1931 sur la surveillance des institutions
-d’assurance privées34;
+d’assurance privées36;
 
 4.
 
-Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances35;
+Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances37;
 
 5.
 
 Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à
-l’assurance par les institutions d’assurance privées36;
+l’assurance par les institutions d’assurance privées38;
 
 6.
 
-Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle37;
+Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle39;
 
-Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4425).
-Introduit par le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
-révision (RS 221.302.3).
-RS 221.302.3
+7.
+
+Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique40;
+
+8.
+
+Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des
+événements naturels41;
+
+9.
+
+Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie42;
+
+10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance
+sur la vie43;
+11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit44.
+Art. 218
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2006.
+
+34
+35
+36
+
+37
+38
+39
+40
+41
+42
+43
+44
+
 [RO 1978 1856, 1985 885 art. 4, 1986 689 art. 6, 1988 116 ch. II al. 1 let. c]
 [RO 1998 84]
 [RS 10 301; RO 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
@@ -4964,43 +4652,6 @@ RS 221.302.3
 [RO 1976 239]
 [RO 1980 53]
 [RO 1955 1040]
-
-69
-
-961.011
-
-Assurance privée
-
-7.
-
-Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique38;
-
-8.
-
-Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des
-événements naturels39;
-
-9.
-
-Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie40;
-
-10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance
-sur la vie41;
-11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit42.
-Art. 218
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2006.
-
-38
-39
-40
-41
-42
-
-70
-
 [RO 1992 2355]
 [RO 1992 2359, 1995 1063 1452, 2000 24]
 [RO 1993 3230, 1994 358, 1996 208 art. 2 let. s 2243 ch. I 39, 1998 84 annexe ch. 2,
@@ -5009,9 +4660,12 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 2005 2389]
 [RO 1992 2380]
 
-Ordonnance sur la surveillance
+65
 
 961.011
+
+Assurance privée
+
 Annexe 1
 
 Branches d’assurance
@@ -5067,6 +4721,8 @@ Opérations tontinières
 B.
 B1
 
+66
+
 Assurance dommages
 Accidents (y compris les accidents de travail et les maladies professionnelles)
 – prestations forfaitaires
@@ -5074,9 +4730,8 @@ Accidents (y compris les accidents de travail et les maladies professionnelles)
 – combinaisons de prestations
 – personnes transportées
 
-71
+Ordonnance sur la surveillance
 
-961.011
 B2
 
 Maladie
@@ -5088,7 +4743,7 @@ B3
 
 Corps de véhicules terrestres (autres que ferroviaires)
 
-Assurance privée
+961.011
 
 Tout dommage subi par:
 – les véhicules terrestres automoteurs
@@ -5138,13 +4793,12 @@ branches B3, B4, B5, B6 et B7) lorsque ce dommage est causé par la grêle,
 la gelée ou par tout autre événement qui n’est pas compris dans la branche 8,
 tel le vol
 
-72
-
-Ordonnance sur la surveillance
-
-B10
+67
 
 961.011
+B10
+
+Assurance privée
 
 Responsabilité civile pour véhicules terrestres automoteurs
 Toute responsabilité civile résultant de l’emploi de véhicules terrestres automoteurs (y compris la responsabilité du transporteur)
@@ -5201,12 +4855,14 @@ B17
 
 Protection juridique
 Protection juridique
-73
 
-961.011
+68
+
+Ordonnance sur la surveillance
+
 B18
 
-Assurance privée
+961.011
 
 Assistance
 Assistance aux personnes en difficultés au cours de déplacements ou
@@ -5229,11 +4885,11 @@ C3
 
 Réassurance exercée par les captives
 
-74
+69
 
 961.011
 
-Ordonnance sur la surveillance
+Assurance privée
 
 Annexe 2
 
@@ -5303,12 +4959,11 @@ ES[X] =1/α · E[ max( X- qα, 0 )] + qα.
 Le cas avec une répartition continue est compris dans le cas général. Dans le cas
 avec répartition continue, les formules (2) et (4) sont confondues.
 
-75
+70
+
+Ordonnance sur la surveillance
 
 961.011
-
-Assurance privée
-
 Annexe 3
 
 Evaluation proche du marché
@@ -5330,11 +4985,9 @@ Actifs
 
 d’évaluation. Entrent notamment dans cette catégorie les espèces, les emprunts
 d’Etat et les actions cotées en bourse.
-2 L’autorité de surveillance règle l’évaluation des actifs dont la valeur de marché ne
+2 La FINMA règle l’évaluation des actifs dont la valeur de marché ne peut être que
 
-peut être que difficilement déterminée. La valeur du marché est éventuellement
-déduite des modèles se rapportant à des instruments financiers analogues, mais cotés
-en bourse (combinaison de «Marking-to-Market» et de «Marking-to-Model»).
+difficilement déterminée. La valeur du marché est éventuellement déduite des modèles se rapportant à des instruments financiers analogues, mais cotés en bourse (combinaison de «Marking-to-Market» et de «Marking-to-Model»).
 3 Des modèles ne peuvent être utilisés pour déterminer la valeur proche du marché
 
 que:
@@ -5366,15 +5019,14 @@ l’intérêt sans risque (emprunts de la Confédération), en tenant compte des
 suivants:
 a.
 
-76
-
 exhaustivité: tous les engagements sont évalués, en particulier les options et
 les garanties implicites et explicites, les points suivants devant être observés:
 1. les options financières sont évaluées selon des méthodes de mathématiques financières reconnues, en tenant compte des particularités des
 options comme la durée ou du comportement des assurés,
 
-Ordonnance sur la surveillance
+71
 
+961.011
 2.
 
 3.
@@ -5382,7 +5034,7 @@ Ordonnance sur la surveillance
 4.
 5.
 
-961.011
+Assurance privée
 
 pour l’évaluation d’options intégrées dans les produits, comme les
 annulations, les options de rachat, les augmentations de couverture
@@ -5403,6 +5055,9 @@ Pour les sinistres dont le montant n’est pas encore connu, on constitue une
 provision à hauteur de la valeur escomptée du montant du sinistre. Pour les
 sinistres déjà survenus mais non encore annoncés (IBNyR), une provision
 appropriée est constituée;
+
+72
+
 b.
 
 principe de la valeur estimative la meilleure possible: l’évaluation ne comprend pas de suppléments implicites ou explicites de sécurité, de fluctuations
@@ -5419,12 +5074,4 @@ plus récentes;
 d.
 
 transparence: les modèles, les paramètres et les écarts par rapport aux bases
-reconnues sont exposés explicitement et soumis à l’autorité de surveillance.
-
-77
-
-961.011
-
-78
-
-Assurance privée
+reconnues sont exposés explicitement et soumis à la FINMA.
