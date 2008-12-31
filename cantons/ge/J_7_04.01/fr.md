@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 04.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2007-06-07"
-source: "https://www.lexfind.ch/tolv/171083/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/171084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31005"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 23 mars 2005
 (Entrée en vigueur : 1 er avril 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu les articles 10, alinéa 1, 12, alinéa 4, 19, alinéa 1, 22, alinéa 4, et 33 de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002 (ci-après : la loi);
 arrête :
 
@@ -69,6 +69,10 @@ a) à 2,30‰ si la somme des salaires est supérieure à 2 800 000 F par année
 b) à 1,74‰ si la somme des salaires est supérieure à 14 200 000 F par année, sans que la contribution puisse être inférieure à 32 660 F;
 c) à 1,46‰ si la somme des salaires est supérieure à 113 000 000 F par année, sans que la contribution puisse être inférieure à 196 620 F. (1)
 3 Le taux réduit est fixé d'après la somme des salaires de l'année courante; celle de l'année précédente peut servir de référence provisoire.
+Art. 10A(3) Taux de contribution aux frais d'administration – allocations familiales dans l'agriculture
+Le taux de contribution aux frais d'administration pour les allocations familiales aux travailleurs agricoles, fixé par le conseil d'administration conformément à l'article 6, lettre f, de la loi,
+s'élève à 0,12% des salaires sur lesquels un employeur agricole est tenu de verser des contributions aux allocations familiales en vertu de l'article 18, alinéa 1, de la loi fédérale sur les
+allocations familiales dans l'agriculture, du 20 juin 1952.
 Art. 11 Autorité chargée de préaviser en cas de remise
 L'autorité appelée à préaviser quant aux remises de cotisations prévues à l'article 11, alinéa 2, LAVS, est le maire ou le conseil administratif de la commune de domicile du requérant.
 
@@ -78,17 +82,17 @@ L'office de l'assurance-invalidité (ci-après : l'office) est organisé de mani
 cantonales en application de l'article 23, alinéa 2, de la loi.
 Art. 13 Organisation
 1 L'organisation et le mode de fonctionnement internes relèvent de la compétence du directeur de l'office.
-2 Un organigramme est établi par le directeur de l'office avec l'accord du conseil d'administration de l'OCAS. En cas de changement important au sens de l'article 92bis du règlement
-sur l'assurance-invalidité, du 17 janvier 1961, l'organigramme doit recevoir l'aval de l'office fédéral des assurances sociales.
+2 Un organigramme est établi par le directeur de l'office avec l’accord du conseil d’administration de l’OCAS. En cas de changement important au sens de l'article 92bis du règlement
+sur l'assurance-invalidité, du 17 janvier 1961, l'organigramme doit recevoir l’aval de l'office fédéral des assurances sociales.
 Art. 14 Direction
 1 La direction de l'office est constituée du directeur qui peut être assisté par des adjoints.
 2 Dans le cadre de l'exercice de ses attributions, le directeur peut se faire remplacer par l'un de ses adjoints.
 Art. 15 Signature
 1 L'office est valablement engagé par la signature de son directeur qui peut déléguer sa compétence dans la mesure nécessaire au bon fonctionnement de l'office.
+
 2 Les principes généraux en matière de signature sont énoncés dans les descriptions de poste qui sont portées à la connaissance du conseil d'administration de l'OCAS.
 
 Chapitre IV Voies de droit et assistance juridique gratuite
-
 Art. 16(2) Procédure d'opposition
 1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel auprès de la caisse.
 2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, la caisse consigne l'opposition dans un procès-verbal signé par l'opposant
@@ -141,10 +145,13 @@ Entrée en vigueur
 
 04.10.2006
 30.05.2007
+19.11.2008
 
 01.01.2007
 07.06.2007
+01.01.2009
 
 Modifications :
 1. n.t.: 10/1-2
 2. n.t. : 16, 17/2, 18
+3. n. : 10A
