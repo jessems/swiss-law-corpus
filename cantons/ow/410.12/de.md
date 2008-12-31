@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.12"
 title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/69798/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/69800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13704"
 format: "pdf"
 ---
@@ -493,41 +493,26 @@ Lohnentwicklung
 1
 
 Nach Anhörung der Einwohnergemeinden und Lehrpersonenverbände legt
-der
-Regierungsrat
-die
-Funktionsstufen
-(Anhang 2)
-und
-die
-Lohnentwicklungsmatrix
-mit
-Berechnungsfaktor
-für
-Lehrpersonen
-(Anhang 3) fest.
+der Regierungsrat die Funktionsstufen (Anhang 2) und die Lohnentwicklungsmatrix mit Berechnungsfaktor für Lehrpersonen (Anhang 3) fest.
 2
-
 Nachdem der Kantonsrat mit dem Voranschlag über die Entwicklung der
 individuellen Löhne entschieden hat, berechnet das Personalamt des
 Kantons die Lohnvorschläge für das folgende Jahr aufgrund der für die
 generelle und individuelle Lohnentwicklung zur Verfügung stehenden Mittel.
 3
+
 Die vom Personalamt berechneten Lohnvorschläge werden den Rektoraten
 bzw. Schulbehörden schriftlich mitgeteilt. Sie können diese Lohnvorschläge
 anpassen, sind dabei jedoch an die ihnen zur Verfügung stehende
 Lohnsumme gebunden.
-
 Art. 28
 
 Entlöhnung von Stellvertretungen
 
 1
-
 Stellvertretungen, die höchstens drei Wochen im Einsatz stehen, werden in
 der Regel im untersten Teil des zutreffenden Lohnbandes eingereiht.
 2
-
 Stellvertretungen, die mehr als drei Wochen im Einsatz stehen, erhalten in
 der Regel einen Lohn, der höchstens jenem der Lohnleitlinie des
 zutreffenden Lohnbandes entspricht.
@@ -540,22 +525,23 @@ x
 volle Unterrichtsverpflichtung
 
 4
+
 Mit diesem Lohn sind die Entschädigungen für Ferien und der Anteil des
 13. Monatslohns abgegolten.
 5
+
 Stellvertretungen, deren Einsatz mehr als drei Monate dauert, werden mit
 einem öffentlich-rechtlichen Anstellungsvertrag ordentlich angestellt.
 6
-
 Festangestellte Lehrpersonen, die eine Stellvertretung übernehmen,
 erhalten für die Zeitdauer der Stellvertretung eine Pensenerweiterung zu den
 Anstellungsbedingungen der festen Anstellung.
+
 Art. 29
 
 Steuerung des Lohnaufwandes
 
 1
-
 Der Lohnaufwand für die Lehrpersonen wird gestützt auf die
 Pflichtstundenzahl der Lehrpersonen gemäss Stundentafel sowie den
 Schulbetriebs- und Schulentwicklungspool festgelegt.
@@ -580,7 +566,6 @@ Schulleitungsaufgaben
 der mindestens 1¼ Lektionen bzw. 4.31 Stellenprozente pro Abteilung je
 Klasse beträgt.
 2
-
 Der Kanton stellt für die Schulleitungsaufgaben der Kantonsschule und der
 Berufsfachschule die notwendigen Stellenprozente zur Verfügung.
 3
@@ -599,16 +584,11 @@ Betriebs- und Schulentwicklungspool
 
 1
 
-Die
-Einwohnergemeinde
-stellt
-für
-Schulbetriebsund
-Schulentwicklungsaufgaben ihrer Schulen, die im Sinne von Zusatzaufgaben
-ausserhalb der Auftragsfelder der Lehrperson im Sinne von Art. 5 bis 8
-dieser Verordnung liegen, einen Schulbetriebs- und Schulentwicklungspool
-zur Verfügung, der mindestens eine halbe Lektion bzw. 1.72 Stellenprozente
-pro Vollpensum beträgt.
+Die Einwohnergemeinde stellt für Schulbetriebs- und Schulentwicklungsaufgaben ihrer Schulen, die im Sinne von Zusatzaufgaben ausserhalb der
+Auftragsfelder der Lehrperson im Sinne von Art. 5 bis 8 dieser Verordnung
+liegen, einen Schulbetriebs- und Schulentwicklungspool zur Verfügung, der
+mindestens eine halbe Lektion bzw. 1.72 Stellenprozente pro Vollpensum
+beträgt.
 2
 
 Der Kanton stellt für Schulbetriebs- und Schulentwicklungsaufgaben an der
@@ -833,12 +813,9 @@ Lehrpersonenverordnung
 
 410.12
 
-ANHANG 1 zur Lehrpersonenverordnung: Unterrichtsverpflichtung
-und Funktionsstufenzuteilung
-1.
-
-Allgemeine Bestimmungen
-
+Anhang 1
+Unterrichtsverpflichtung und Funktionsstufenzuteilung
+1. Allgemeine Bestimmungen
 1.1 Bei Klassenlehrpersonen von Klassen bis zum Abschluss der
 obligatorischen Schulpflicht vermindert sich die Unterrichtsverpflichtung
 jeweils um eine Lektion. Das Pflichtenheft wird vom Bildungs- und
@@ -847,29 +824,24 @@ werden dem Auftragsfeld Unterricht gemäss Art. 5 der Verordnung
 zugeordnet.
 1.2 Die Zuordnung der Lehrpersonen zu einer Funktionsstufe erfolgt
 gemäss Art. 24 bis 26 der Verordnung.
-1.3 Das Vollpensum einer Lehrperson wird über die
-Unterrichtsverpflichtung definiert, die aber nur eines der vier
-Auftragsfelder des beruflichen Auftrages gemäss Art. 4 bis 8 der
-Verordnung abdeckt.
-
-2.
-
-Einstufung der Lehrpersonen
-
-2.1. Lehrperson für den Kindergarten
+1.3 Das Vollpensum einer Lehrperson wird über die Unterrichtsverpflichtung definiert, die aber nur eines der vier Auftragsfelder des
+beruflichen Auftrages gemäss Art. 4 bis 8 der Verordnung abdeckt.
+2. Einstufung der Lehrpersonen
+2.1 Lehrperson für den Kindergarten
 Unterrichtsverpflichtung:
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
 
 29 Lektionen
 L9
-In der Unterrichtsverpflichtung sind fünf
-Lektionen für die Abdeckung der
-Empfangszeiten am Morgen und zwei
-Lektionen für die geleiteten Pausen am
+In der Unterrichtsverpflichtung
+sind fünf Lektionen für die
+Abdeckung der Empfangszeiten
+am Morgen und zwei Lektionen
+für die geleiteten Pausen am
 Morgen inbegriffen
 
-2.2. Lehrperson für den Heilpädagogischen Kindergarten
+2.2 Lehrperson für den Heilpädagogischen Kindergarten
 Unterrichtsverpflichtung:
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
@@ -878,8 +850,8 @@ Ergänzungen zum beruflichen Auftrag:
 L 10
 keine
 
-2.3. Lehrperson Deutsch für fremdsprachige Kinder
-Unterrichtsverpflichtung
+2.3 Lehrperson Deutsch für fremdsprachige Kinder
+Unterrichtsverpflichtung:
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
 
@@ -887,7 +859,7 @@ Ergänzungen zum beruflichen Auftrag:
 L 10
 keine
 
-2.4. Lehrperson für die Primarschule und Basisstufe
+2.4 Lehrperson für die Primarschule und Basisstufe
 Unterrichtsverpflichtung:
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
@@ -898,28 +870,27 @@ keine
 
 Gilt auch für Lehrpersonen der Musikschulen, die bei der integrierten
 musikalischen Grundschulung mitwirken.
-2.5. Schulische Heilpädagogin und Schulischer Heilpädagoge (Kiga
-und PS)
+2.5 Schulische Heilpädagogin und Schulischer Heilpädagoge
+(Kiga und PS)
 Unterricht als Lehrperson für integrative Förderung oder als Kleinklassenund Sonderschullehrperson
 Unterrichtsverpflichtung:
 Funktionsstufe:
-Ergänzungen zum beruflichen Auftrag:
 
 29 Lektionen
 L 12
-Behandlung von Lernbehinderungen,
-Verhaltensauffälligkeiten, Interkulturalität,
-Umgang mit bildungsfernen Schichten,
-Begabtenförderung
-
-Bei Lehrpersonen für integrative Förderung reduziert sich die
-Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
 
 Lehrpersonenverordnung
 
+Ergänzungen zum beruflichen Auftrag:
+
 410.12
 
-2.6. Lehrperson für die Orientierungsschule
+Behandlung von Lernbehinderungen, Verhaltensauffälligkeiten, Interkulturalität, Umgang
+mit bildungsfernen Schichten,
+Begabtenförderung
+
+Bei Lehrpersonen für integrative Förderung reduziert sich die Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
+2.6 Lehrperson für die Orientierungsschule
 Unterrichtsverpflichtung:
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
@@ -928,7 +899,7 @@ Ergänzungen zum beruflichen Auftrag:
 L 13
 keine
 
-2.7. Schulische Heilpädagogin und Schulischer Heilpädagoge (OS)
+2.7 Schulische Heilpädagogin und Schulischer Heilpädagoge (OS)
 Unterricht als Lehrperson für integrative Förderung oder als Kleinklassenund Sonderschullehrperson
 Unterrichtsverpflichtung:
 Funktionsstufe:
@@ -936,15 +907,14 @@ Ergänzungen zum beruflichen Auftrag:
 
 29 Lektionen
 L 13
-Behandlung von Lernbehinderungen,
-Verhaltensauffälligkeiten, Interkulturalität,
-Umgang mit bildungsfernen Schichten,
+Behandlung von Lernbehinderungen, Verhaltensauffälligkeiten, Interkulturalität, Umgang
+mit bildungsfernen Schichten,
 Begabtenförderung
 
-Bei Lehrpersonen für integrative Förderung reduziert sich die
-Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
-2.8. Lehrperson für die Kantonsschule
+Bei Lehrpersonen für integrative Förderung reduziert sich die Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
+2.8 Lehrperson für die Kantonsschule
 Unterrichtsverpflichtung:
+
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
 
@@ -953,8 +923,9 @@ Ergänzungen zum beruflichen Auftrag:
 L 16
 keine
 
-2.9. Lehrperson für die Berufsmaturitätsschule
+2.9 Lehrperson für die Berufsmaturitätsschule
 Unterrichtsverpflichtung:
+
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
 
@@ -963,7 +934,7 @@ Ergänzungen zum beruflichen Auftrag:
 L 16
 keine
 
-2.10. Lehrperson für das Berufs- und Weiterbildungszentrum
+2.10 Lehrperson für das Berufs- und Weiterbildungszentrum
 Unterrichtsverpflichtung:
 Funktionsstufe:
 Ergänzungen zum beruflichen Auftrag:
@@ -976,2169 +947,424 @@ Lehrpersonenverordnung
 
 410.12
 
-ANHANG 2 zur Lehrpersonenverordnung: Entlöhnung nach
-Funktionsstufen
+Anhang 214
+Entlöhnung nach Funktionsstufen
 1. Funktionsstufen Lehrpersonen
-Fu n kt io n sst u f e
+Funktionsstufe
 
-Fu n kt io n sw er t
+Funktionswert
 
-Fu n kt io n slo h n
+Lohnminimum
+Fr.
 
-Er f ah r u n g slo h n an t eil
+Erfahrungslohnanteil
+Fr.
 
-Fu n kt io n sst u f en m axim u m
+Lohnmaximum
+Fr.
 
 L1
 
 18
 
-3'520
+3 630.–
 
-1'788
+1 844.–
 
-5'308
+5 474.–
 
 L2
 
 19
 
-3'700
+3 810.–
 
-1'879
+1 935.–
 
-5'579
+5 745.–
 
 L3
 
 20
 
-3'880
+4 000.–
 
-1'971
+2 032.–
 
-5'851
+6 032.–
 
 L4
 
 21
 
-4'070
+4 190.–
 
-2'067
+2 128.–
 
-6'137
+6 318.–
 
 L5
 
 22
 
-4'270
+4 400.–
 
-2'169
+2 235.–
 
-6'439
+6 635.–
 
 L6
 
 23
 
-4'480
+4 610.–
 
-2'275
+2 341.–
 
-6'755
+6 951.–
 
 L7
 
 24
 
-4'700
+4 840.–
 
-2'387
+2 458.–
 
-7'087
+7 298.–
 
 L8
 
 25
 
-4'930
+5 080.–
 
-2'504
+2 580.–
 
-7'434
+7 660.–
 
 L9
 
 26
 
-5'180
+5 340.–
 
-2'631
+2 712.–
 
-7'811
+8 052.–
 
 L 10
 
 27
 
-5'440
+5 600.–
 
-2'763
+2 844.–
 
-8'203
+8 444.–
 
 L 11
 
 28
 
-5'710
+5 880.–
 
-2'900
+2 986.–
 
-8'610
+8 866.–
 
 L 12
 
 29
 
-6'000
+6 180.–
 
-3'047
+3 139.–
 
-9'047
+9 319.–
 
 L 13
 
 30
 
-6'300
+6 490.–
 
-3'200
+3 296.–
 
-9'500
+9 786.–
 
 L 14
 
 31
 
-6'610
+6 810.–
 
-3'357
+3 459.–
 
-9'967
+10 269.–
 
 L 15
 
 32
 
-6'940
+7 150.–
 
-3'525
+3 631.–
 
-10'465
+10 781.–
 
 L 16
 
 33
 
-7'290
+7 510.–
 
-3'703
+3 814.–
 
-10'993
+11 324.–
 
 2. Parameter für die Berechnung der Lohnleitlinien
-Die Bandbereiche b, c und d umfassen je 6%, bezogen auf die Lohnleitlinie.
-Lo h n b n ad
+Die Bandbreiten b, c und d umfassen je 6 Prozent bezogen auf die
+Lohnleitlinie.
+Lohnband
 
-m assg eb en d es
-Leb en salt er
-(St ar t jah r )
+Massgebendes
+Lebensalter
+(Startjahr)
 
-Min im allo h n
-je Mo n at
+Jährlicher
+Anstieg in
+den Jahren
+1–6
 
-jäh r lich er An st ieg in d en
-Jah r en 1 - 6
+Jährlicher
+Anstieg in
+den Jahren
+7 – 12
 
-jäh r lich er An st ieg in d en
-Jah r en 7 - 12
+Jährlicher
+Anstieg in
+den Jahren
+13 – 18
 
-jäh r lich er An st ieg in d en
-Jah r en 13 - 18
-
-jäh r lich er An st ieg in d en
-Jah r en 19 - 25
+Jährlicher
+Anstieg in
+den Jahren
+19 – 25
 
 L1
 
 19
 
-3'520
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L2
 
 19
 
-3'700
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L3
 
 20
 
-3'880
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L4
 
 20
 
-4'070
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L5
 
 21
 
-4'270
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L6
 
 21
 
-4'480
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L7
 
 22
 
-4'700
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L8
 
 22
 
-4'930
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L9
 
 22
 
-5'180
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L 10
 
 22
 
-5'440
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L 11
 
 22
 
-5'710
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L 12
 
 25
 
-6'000
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
+0.80 %
 
-0.80%
+Lehrpersonenverordnung
+
+410.12
 
 L 13
 
 25
 
-6'300
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L 14
 
 25
 
-6'610
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L 15
 
 28
 
-6'940
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
-
-0.80%
+0.80 %
 
 L 16
 
 28
 
-7'290
+2.88 %
 
-2.88%
+2.24 %
 
-2.24%
+1.68 %
 
-1.68%
+0.80 %
 
-0.80%
+3. Funktionsstufen 1 bis 16 für Lehrpersonen
+Das Personalamt hält die graphischen Darstellungen der Lohnbänder der
+Funktionsstufen 1 bis 16 zur Einsichtnahme zur Verfügung.
 
-Lehrpersonenverordnung
-
-410.12
-
-3. Funktionsstufen 1 – 16 für Lehrpersonen
-
-Fun kt ion sst uf e L 1
-5'500
-
-5'000
-
-4'500
-
-4'000
-
-3'500
-
-3'000
-19
-
-Massg e b e nd e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Lohn le it linie
-Ban d p o sit io n
-c u n t en
-
-25
-
-31
-
-37
-
-44
-
-50
-
-55
-
-60
-
-65
-
-19
-
-25
-
-31
-
-37
-
-44
-
-50
-
-55
-
-60
-
-65
-
-3'626
-
-4'252
-
-4'739
-
-5'105
-
-5'308
-
-5'308
-
-5'308
-
-5'308
-
-5'308
-
-3 '5 2 0
-
-4 '1 2 8
-
-4 '6 0 1
-
-4 '9 5 6
-
-5 '1 5 3
-
-5 '1 5 3
-
-5 '1 5 3
-
-5 '1 5 3
-
-5 '1 5 3
-
-3'414
-
-4'004
-
-4'463
-
-4'807
-
-4'999
-
-4'999
-
-4'999
-
-4'999
-
-4'999
-
-50
-
-55
-
-60
-
-65
-
-55
-
-60
-
-Fun kt ion sst uf e L 2
-6'000
-5'500
-5'000
-4'500
-4'000
-3'500
-3'000
-19
-
-Massg e be n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-25
-
-19
-
-31
-
-25
-
-37
-
-31
-
-44
-
-37
-
-44
-
-50
-
-65
-
-3'811
-
-4'470
-
-4'982
-
-5'366
-
-5'579
-
-5'579
-
-5'579
-
-5'579
-
-5'579
-
-3 '7 0 0
-
-4 '3 3 9
-
-4 '8 3 7
-
-5 '2 1 0
-
-5 '4 1 7
-
-5 '4 1 7
-
-5 '4 1 7
-
-5 '4 1 7
-
-5 '4 1 7
-
-3'589
-
-4'209
-
-4'692
-
-5'053
-
-5'254
-
-5'254
-
-5'254
-
-5'254
-
-5'254
-
-Lehrpersonenverordnung
-
-410.12
-
-Fun kt ion sst uf e L 3
-6'500
-6'000
-5'500
-5'000
-4'500
-4'000
-3'500
-20
-
-Massg e b e n d e s
-Le b e nsalt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-26
-
-32
-
-38
-
-45
-
-50
-
-55
-
-60
-
-65
-
-20
-
-26
-
-32
-
-38
-
-45
-
-50
-
-55
-
-60
-
-65
-
-3'996
-
-4'687
-
-5'224
-
-5'627
-
-5'851
-
-5'851
-
-5'851
-
-5'851
-
-5'851
-
-3 '8 8 0
-
-4 '5 5 0
-
-5 '0 7 2
-
-5 '4 6 3
-
-5 '6 8 0
-
-5 '6 8 0
-
-5 '6 8 0
-
-5 '6 8 0
-
-5 '6 8 0
-
-3'764
-
-4'414
-
-4'920
-
-5'299
-
-5'510
-
-5'510
-
-5'510
-
-5'510
-
-5'510
-
-55
-
-60
-
-Fun kt ion sst uf e L 4
-6'500
-6'000
-5'500
-5'000
-4'500
-4'000
-3'500
-20
-
-Massg e be n de s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Lohn le it linie
-Ban d p o sit io n
-c u n t en
-
-26
-
-32
-
-38
-
-45
-
-50
-
-65
-
-20
-
-26
-
-32
-
-38
-
-45
-
-50
-
-55
-
-60
-
-65
-
-4'192
-
-4'916
-
-5'480
-
-5'902
-
-6'137
-
-6'137
-
-6'137
-
-6'137
-
-6'137
-
-4 '0 7 0
-
-4 '7 7 3
-
-5 '3 2 0
-
-5 '7 3 1
-
-5 '9 5 8
-
-5 '9 5 8
-
-5 '9 5 8
-
-5 '9 5 8
-
-5 '9 5 8
-
-3'948
-
-4'630
-
-5'161
-
-5'559
-
-5'780
-
-5'780
-
-5'780
-
-5'780
-
-5'780
-
-Lehrpersonenverordnung
-
-410.12
-
-Fun kt ion sst uf e L 5
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-4'000
-21
-
-Massg e be n de s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Lohn le it linie
-Ban d p o sit io n
-c u n t en
-
-27
-
-21
-
-33
-
-27
-
-39
-
-33
-
-46
-
-39
-
-50
-
-46
-
-50
-
-55
-
-60
-
-55
-
-60
-
-65
-
-65
-
-4'398
-
-5'158
-
-5'749
-
-6'193
-
-6'439
-
-6'439
-
-6'439
-
-6'439
-
-6'439
-
-4 '2 7 0
-
-5 '0 0 8
-
-5 '5 8 2
-
-6 '0 1 2
-
-6 '2 5 1
-
-6 '2 5 1
-
-6 '2 5 1
-
-6 '2 5 1
-
-6 '2 5 1
-
-4'142
-
-4'858
-
-5'414
-
-5'832
-
-6'064
-
-6'064
-
-6'064
-
-6'064
-
-6'064
-
-50
-
-55
-
-60
-
-65
-
-55
-
-60
-
-Fun kt ion sst uf e L 6
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-4'000
-21
-
-Massg e b e n d e s
-Le be nsalt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-27
-
-21
-
-33
-
-27
-
-39
-
-33
-
-46
-
-39
-
-46
-
-50
-
-65
-
-4'614
-
-5'412
-
-6'032
-
-6'497
-
-6'755
-
-6'755
-
-6'755
-
-6'755
-
-6'755
-
-4 '4 8 0
-
-5 '2 5 4
-
-5 '8 5 6
-
-6 '3 0 8
-
-6 '5 5 9
-
-6 '5 5 9
-
-6 '5 5 9
-
-6 '5 5 9
-
-6 '5 5 9
-
-4'346
-
-5'097
-
-5'681
-
-6'119
-
-6'362
-
-6'362
-
-6'362
-
-6'362
-
-6'362
-
-Lehrpersonenverordnung
-
-410.12
-
-Fun kt ion sst uf e L 7
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-22
-
-Massg e b e n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-28
-
-34
-
-40
-
-47
-
-50
-
-55
-
-60
-
-65
-
-22
-
-28
-
-34
-
-40
-
-47
-
-50
-
-55
-
-60
-
-65
-
-4'841
-
-5'678
-
-6'328
-
-6'816
-
-7'087
-
-7'087
-
-7'087
-
-7'087
-
-7'087
-
-4 '7 0 0
-
-5 '5 1 2
-
-6 '1 4 4
-
-6 '6 1 8
-
-6 '8 8 1
-
-6 '8 8 1
-
-6 '8 8 1
-
-6 '8 8 1
-
-6 '8 8 1
-
-4'559
-
-5'347
-
-5'960
-
-6'419
-
-6'674
-
-6'674
-
-6'674
-
-6'674
-
-6'674
-
-50
-
-55
-
-60
-
-65
-
-55
-
-60
-
-Fun kt ion sst uf e L 8
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-4'500
-22
-
-Massg e b e n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-28
-
-22
-
-34
-
-28
-
-40
-
-34
-
-47
-
-40
-
-47
-
-50
-
-65
-
-5'078
-
-5'955
-
-6'638
-
-7'150
-
-7'434
-
-7'434
-
-7'434
-
-7'434
-
-7'434
-
-4 '9 3 0
-
-5 '7 8 2
-
-6 '4 4 4
-
-6 '9 4 1
-
-7 '2 1 8
-
-7 '2 1 8
-
-7 '2 1 8
-
-7 '2 1 8
-
-7 '2 1 8
-
-4'782
-
-5'608
-
-6'251
-
-6'733
-
-7'001
-
-7'001
-
-7'001
-
-7'001
-
-7'001
-
-Lehrpersonenverordnung
-
-410.12
-
-Fun kt ion sst uf e L 9
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-22
-
-Massg e b e n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-28
-
-22
-
-34
-
-28
-
-40
-
-34
-
-47
-
-40
-
-50
-
-47
-
-50
-
-55
-
-60
-
-55
-
-60
-
-65
-
-65
-
-5'335
-
-6'257
-
-6'974
-
-7'512
-
-7'811
-
-7'811
-
-7'811
-
-7'811
-
-7'811
-
-5 '1 8 0
-
-6 '0 7 5
-
-6 '7 7 1
-
-7 '2 9 3
-
-7 '5 8 4
-
-7 '5 8 4
-
-7 '5 8 4
-
-7 '5 8 4
-
-7 '5 8 4
-
-5'025
-
-5'893
-
-6'568
-
-7'075
-
-7'356
-
-7'356
-
-7'356
-
-7'356
-
-7'356
-
-50
-
-55
-
-60
-
-Fun kt ion sst uf e L 1 0
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-5'000
-22
-
-Massg e b e n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-28
-
-34
-
-40
-
-47
-
-65
-
-22
-
-28
-
-34
-
-40
-
-47
-
-50
-
-55
-
-60
-
-65
-
-5'603
-
-6'571
-
-7'325
-
-7'889
-
-8'203
-
-8'203
-
-8'203
-
-8'203
-
-8'203
-
-5 '4 4 0
-
-6 '3 8 0
-
-7 '1 1 1
-
-7 '6 6 0
-
-7 '9 6 4
-
-7 '9 6 4
-
-7 '9 6 4
-
-7 '9 6 4
-
-7 '9 6 4
-
-5'277
-
-6'189
-
-6'898
-
-7'430
-
-7'725
-
-7'725
-
-7'725
-
-7'725
-
-7'725
-
-Lehrpersonenverordnung
-
-410.12
-
-Fun kt ion sst uf e L 1 1
-
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-22
-
-Massg e b e n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-28
-
-22
-
-34
-
-28
-
-40
-
-34
-
-47
-
-40
-
-50
-
-47
-
-50
-
-55
-
-60
-
-55
-
-60
-
-65
-
-65
-
-5'881
-
-6'898
-
-7'688
-
-8'281
-
-8'610
-
-8'610
-
-8'610
-
-8'610
-
-8'610
-
-5 '7 1 0
-
-6 '6 9 7
-
-7 '4 6 4
-
-8 '0 4 0
-
-8 '3 5 9
-
-8 '3 5 9
-
-8 '3 5 9
-
-8 '3 5 9
-
-8 '3 5 9
-
-5'539
-
-6'496
-
-7'240
-
-7'798
-
-8'109
-
-8'109
-
-8'109
-
-8'109
-
-8'109
-
-50
-
-55
-
-60
-
-Fun kt ion sst uf e L 1 2
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-5'500
-25
-
-Massge b e n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-31
-
-37
-
-43
-
-65
-
-25
-
-31
-
-37
-
-43
-
-50
-
-55
-
-60
-
-65
-
-6'180
-
-7'248
-
-8'078
-
-8'701
-
-9'048
-
-9'048
-
-9'048
-
-9'048
-
-6 '0 0 0
-
-7 '0 3 7
-
-7 '8 4 3
-
-8 '4 4 8
-
-8 '7 8 4
-
-8 '7 8 4
-
-8 '7 8 4
-
-8 '7 8 4
-
-5'820
-
-6'826
-
-7'608
-
-8'195
-
-8'520
-
-8'520
-
-8'520
-
-8'520
-
-Lehrpersonenverordnung
-
-410.12
-
-Fun kt ion sst uf e L 1 3
-
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-20
-
-Massg e b e n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-25
-
-20
-
-31
-
-25
-
-37
-
-31
-
-43
-
-37
-
-43
-
-50
-
-55
-
-60
-
-50
-
-55
-
-60
-
-65
-
-65
-
-6'489
-
-7'610
-
-8'482
-
-9'137
-
-9'500
-
-9'500
-
-9'500
-
-9'500
-
-6 '3 0 0
-
-7 '3 8 9
-
-8 '2 3 5
-
-8 '8 7 0
-
-9 '2 2 3
-
-9 '2 2 3
-
-9 '2 2 3
-
-9 '2 2 3
-
-6'111
-
-7'167
-
-7'988
-
-8'604
-
-8'947
-
-8'947
-
-8'947
-
-8'947
-
-Fun kt ion sst uf e L 1 4
-10'500
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-6'000
-20
-
-Massg e be n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-25
-
-20
-
-31
-
-25
-
-37
-
-31
-
-43
-
-37
-
-50
-
-43
-
-50
-
-55
-
-55
-
-60
-
-60
-
-65
-
-65
-
-6'808
-
-7'985
-
-8'900
-
-9'586
-
-9'967
-
-9'967
-
-9'967
-
-9'967
-
-6 '6 1 0
-
-7 '7 5 2
-
-8 '6 4 1
-
-9 '3 0 7
-
-9 '6 7 7
-
-9 '6 7 7
-
-9 '6 7 7
-
-9 '6 7 7
-
-6'412
-
-7'520
-
-8'381
-
-9'028
-
-9'387
-
-9'387
-
-9'387
-
-9'387
-
-Lehrpersonenverordnung
-
-410.12
-
-Fun kt ion sst uf e L 1 5
-
-11'000
-10'500
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-20
-
-Massg e be n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-28
-
-20
-
-34
-
-28
-
-40
-
-34
-
-46
-
-40
-
-46
-
-53
-
-55
-
-60
-
-53
-
-55
-
-60
-
-65
-
-65
-
-7'148
-
-8'383
-
-9'344
-
-10'065
-
-10'465
-
-10'465
-
-10'465
-
-10'465
-
-6 '9 4 0
-
-8 '1 3 9
-
-9 '0 7 2
-
-9 '7 7 2
-
-1 0 '1 6 0
-
-1 0 '1 6 0
-
-1 0 '1 6 0
-
-1 0 '1 6 0
-
-6'732
-
-7'895
-
-8'800
-
-9'478
-
-9'855
-
-9'855
-
-9'855
-
-9'855
-
-53
-
-55
-
-60
-
-65
-
-Fun kt ion sst uf e L 1 6
-11'500
-11'000
-10'500
-10'000
-9'500
-9'000
-8'500
-8'000
-7'500
-7'000
-6'500
-20
-
-Massg e be n d e s
-Le b e n salt e r
-Ban d p o sit io n
-c o b en
-Loh n le it lin ie
-Ban d p o sit io n
-c u n t en
-
-28
-
-20
-
-34
-
-40
-
-46
-
-28
-
-34
-
-40
-
-46
-
-53
-
-55
-
-60
-
-65
-
-7'509
-
-8'806
-
-9'815
-
-10'572
-
-10'993
-
-10'993
-
-10'993
-
-10'993
-
-7 '2 9 0
-
-8 '5 5 0
-
-9 '5 2 9
-
-1 0 '2 6 4
-
-1 0 '6 7 3
-
-1 0 '6 7 3
-
-1 0 '6 7 3
-
-1 0 '6 7 3
-
-7'071
-
-8'293
-
-9'244
-
-9'956
-
-10'352
-
-10'352
-
-10'352
-
-10'352
-
-Lehrpersonenverordnung
-
-410.12
-
-ANHANG 3 zur Lehrpersonenverordnung: Lohnentwicklungsmatrix
-und Lohnberechnung
-Gemäss Art. 27 der Verordnung legt der Regierungsrat
-Lohnentwicklungsmatrix und den Berechnungsfaktor fest.
-
-die
-
+Anhang 3
+Lohnentwicklungsmatrix und Lohnberechnung
+Gemäss Art. 27 der Verordnung legt der Regierungsrat die Lohnentwicklungsmatrix und den Berechnungsfaktor fest.
 1. Lohnentwicklungsmatrix
+Bandposition
 
 Leistung
-Bandposition
-a
 
 A
 
 B
+
+a
 
 200
 
@@ -3168,10 +1394,7 @@ e
 
 0
 
-Berechnungsfaktor:
-
-50 Prozent
-
+Berechnungsfaktor: 50 Prozent
 2. Lohnberechnung
 Die Lohnberechnung erfolgt in zwei Schritten:
 a. Berechnung der Lohnvorschläge aufgrund der Bandposition gemäss
@@ -3180,51 +1403,62 @@ die Lohnerhöhung, welche von den für die individuelle Lohnentwicklung
 bewilligten Mitteln und der Indexzahl der Lohnentwicklungsmatrix
 abhängt, sich auf der Basis des Funktionslohnes errechnet;
 b. Entspricht die Summe aller Lohnvorschläge nicht den zur Verfügung
-gestellten
-Mitteln,
-so
-werden
-die
-Indexzahlen
-der
-Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem
-Verhältnis zwischen finanzieller Vorgabe und der Summe aller
-Lohnvorschläge gemäss Rechenschritt nach Buchstabe a ergibt. Die
-Monatslöhne werden auf zehn Franken gerundet.
-3. Berechnungsbeispiel:
+gestellten Mitteln, so werden die Indexzahlen der Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem Verhältnis
+zwischen finanzieller Vorgabe und der Summe aller Lohnvorschläge
+gemäss Rechenschritt nach Buchstabe a ergibt. Die Monatslöhne
+werden auf zehn Franken gerundet.
+3. Berechnungsbeispiel
 Bewilligte Mittel:
-2 Personen:
-Funktionsstufe:
-Bandposition:
-Lohnenwicklungsmatrix:
-Steigung der Lohnleitlinie:
-Berechnungsfaktor:
-Lohnentwicklung:
 
 1,2 Prozent der budgetierten Lohnsumme
 (individuelle Lohnentwicklung)
+
+2 Personen:
+
 Person 1 (Alter: 30 Jahre) bzw.
 Person 2 (Alter 50 Jahre)
+
+Funktionsstufe:
+
 beide L 10
+
+Bandposition:
+
 beide c
+
+Lohnentwicklungsmatrix:
+
 Indexwert für beide 100
-Person 1: 2,24Prozent
-Person 2: 0,0 Prozent
-auf 50 Prozent eingestellt
-Person 1: 2,32 Prozent
-Person 2: 1,20 Prozent
-
-Berechnung je Person 1 und (1,2 Prozent x 100) / 100 = 1,20 Prozent
-2:
-zusätzlich nur für Person 1:
-
-(2,24 Prozent x 100 x 50 Prozent) / 100 =
-1,12 Prozent
-1,20 Prozent + 1,12 % = 2,32 Prozent
 
 Lehrpersonenverordnung
 
+410.12
+
+Steigung der Lohnleitlinie:
+
+Person 1: 2,24 Prozent
+Person 2: 0,0 Prozent
+
+Berechnungsfaktor:
+
+auf 50 Prozent eingestellt
+
+Lohnentwicklung:
+
+Person 1: 2,32 Prozent
+Person 2: 1,20 Prozent
+
+Berechnung je Person
+1 und 2:
+
+(1,2 Prozent x 100) / 100 = 1,20 Prozent
+
+zusätzlich nur für Person 1: (2,24 Prozent x 100 x 50 Prozent) / 100 = 1,12
+Prozent
+1,20 Prozent + 1,12 % = 2,32 Prozent
+
 1
+
 2
 3
 4
@@ -3237,10 +1471,11 @@ Lehrpersonenverordnung
 11
 12
 13
+14
 
-410.12
-
-ABl 2008, 749
+ABl 2008, 749; geändert durch AB über Anpassungen im Lohnsystem des
+Staatspersonals und der Lehrpersonen vom 9. September 2008, in Kraft seit 1. Januar
+2009 (ABl 2008, 1503)
 GDB 410.1
 GDB 130.1
 GDB 410.1
@@ -3255,3 +1490,5 @@ LB XIX, 192, XX, 52, XXI, 1 und 209, XXII, 40 und 179, XXV, 107, ABl 2003, 331 u
 LB XX, 285, XXI, 117, XXII, 181, XXV, 109, ABl 2003, 333, und ABl 2005, 1476
 Nicht veröffentlicht
 Vom Regierungsrat auf 1. August 2008 in Kraft gesetzt
+Fassung gemäss AB über Anpassungen im Lohnsystem des Staatspersonals und der
+Lehrpersonen vom 9. September 2008
