@@ -4,8 +4,8 @@ sr: "173.711.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/686"
 title: "Règlement du 26 septembre 2006 sur les dépens et indemnités alloués devant le Tribunal pénal fédéral"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/686/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-686-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/686/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-686-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ devant le Tribunal pénal fédéral
 
 173.711.31
 
-du 26 septembre 2006 (Etat le 21 novembre 2006)
+du 26 septembre 2006 (Etat le 1er janvier 2009)
 
 Le Tribunal pénal fédéral,
 vu l’art. 15, al. 1, let. b, de la loi fédérale du 4 octobre 2002 sur le Tribunal pénal
@@ -99,10 +99,15 @@ c.
 
 le déjeuner et le dîner: 25 francs chacun;
 
-d.
+d.2 la nuitée, y compris le petit-déjeuner: 170 francs.
+3 En lieu et place du remboursement des frais du voyage en train, une indemnité peut
+exceptionnellement être accordée pour l’usage d’un véhicule automobile privé,
+notamment s’il permet un gain de temps considérable; l’indemnité est fixée en
+fonction des kilomètres parcourus, conformément à l’art. 46 de l’ordonnance du
+DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération3.4
+4 Si des circonstances particulières le justifient, un montant forfaitaire peut être
 
-la nuitée, y compris le petit-déjeuner: 150 francs.
-
+accordé en lieu et place du remboursement des frais effectifs prévus à l’al. 2.5
 Art. 5
 
 Paiement et remboursement
@@ -119,6 +124,25 @@ d’office.
 
 versés, dont le montant est arrêté par la direction de la procédure.
 
+2
+3
+4
+5
+
+2
+
+Nouvelle teneur selon le ch. I de l'A du TPF du 18 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5959).
+RS 172.220.111.31
+Introduit par le ch. I de l'A du TPF du 18 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5959).
+Introduit par le ch. I de l'A du TPF du 18 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5959).
+
+Dépens et indemnités alloués devant le Tribunal pénal fédéral
+
+173.711.31
+
 Section 2
 Indemnités allouées aux témoins et aux personnes appelées
 à donner des renseignements
@@ -132,13 +156,6 @@ boursement des débours nécessaires.
 2 Le tribunal peut allouer aux témoins appelés à se déplacer d’un autre canton ou de
 
 l’étranger une avance équitable sur les débours qui leur sont occasionnés par le procès.
-
-2
-
-Dépens et indemnités alloués devant le Tribunal pénal fédéral
-
-173.711.31
-
 3 Le tribunal peut priver provisoirement de leurs indemnités les témoins dont la
 
 déposition est susceptible de constituer une infraction; s’ils sont convaincus d’avoir
@@ -188,30 +205,32 @@ b.
 le voyage en avion depuis l’étranger: le prix du billet en classe économique,
 au tarif «arrangement spécial»;
 
+3
+
+173.711.31
 c.
+
+Autorités judiciaires fédérales
 
 le déjeuner et le dîner: 25 francs chacun;
 
-d.
+d.6 la nuitée, y compris le petit-déjeuner: 170 francs.
+1bis En lieu et place du remboursement des frais du voyage en train, une indemnité
 
-la nuitée, y compris le petit-déjeuner: 130 francs.
-
+peut exceptionnellement être accordée pour l’usage d’un véhicule automobile privé,
+notamment s’il permet un gain de temps considérable; l’indemnité est fixée en
+fonction des kilomètres parcourus, conformément à l’art. 46 de l’ordonnance du
+DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération7.8
 2 Si, par suite de maladie, en raison d’une infirmité, pour cause de vieillesse ou pour
 
 d’autres raisons de même nature, un témoin a dû emprunter un moyen de transport
 spécial, il a droit au remboursement des frais y relatifs. Si, en raison de circonstances
 particulières, un témoin a besoin d’une personne qui l’accompagne, cette personne a
 droit à une indemnité identique à celle qui est allouée aux témoins.
-3 Si des circonstances particulières le justifient, le tribunal peut rembourser les frais
+3 Si des circonstances particulières le justifient, un montant forfaitaire peut être
 
-effectifs au lieu de verser des montants forfaitaires.
-
-3
-
-173.711.31
+accordé en lieu et place du remboursement des frais effectifs prévus à l’al. 1.9
 Art. 9
-
-Autorités judiciaires fédérales
 
 Indemnité allouée aux personnes appelées à donner
 des renseignements
@@ -235,6 +254,26 @@ selon les tarifs de la branche à laquelle ils appartiennent ou selon convention
 règle générale, le montant de l’indemnité est fixé, dans chaque cas, sur la base de la
 note d’honoraires adressée par l’expert.
 2 Avant de confier un mandat d’expertise, le tribunal peut demander un devis.
+
+6
+7
+8
+9
+
+4
+
+Nouvelle teneur selon le ch. I de l'A du TPF du 18 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5959).
+RS 172.220.111.31
+Introduit par le ch. I de l'A du TPF du 18 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5959).
+Nouvelle teneur selon le ch. I de l'A du TPF du 18 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5959).
+
+Dépens et indemnités alloués devant le Tribunal pénal fédéral
+
+173.711.31
+
 3 Si la facture semble surfaite, notamment parce que l’expert ne s’est pas acquitté
 
 correctement de son mandat ou n’a pas respecté le délai fixé, le tribunal peut réduire
@@ -260,23 +299,17 @@ remboursement des frais de voyage et de repas ainsi qu’aux autres débours des
 interprètes et traducteurs.
 4 Les indemnités s’entendent hors TVA.
 
-4
-
-Dépens et indemnités alloués devant le Tribunal pénal fédéral
-
 Section 4
-
-173.711.31
 
 Disposition finale
 
 Art. 12
 1 Le règlement du 11 février 2004 sur les dépens et indemnités alloués devant le
 
-Tribunal pénal fédéral2 est abrogé.
+Tribunal pénal fédéral10 est abrogé.
 2 Le présent règlement entre en vigueur le 1er janvier 2007.
 
-2
+10
 
 [RO 2004 1581]
 
