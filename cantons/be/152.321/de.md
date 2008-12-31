@@ -3,259 +3,249 @@ jurisdiction: "BE"
 number: "152.321"
 title: "Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/126505/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22625"
 format: "pdf"
 ---
 
 152.321
-16. März 1995
+28. März 2006
 
 Gesetz
-über die Regierungsstatthalterinnen und Regierungsstatthalter (RstG)
+über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 93 Absätze 2 und 3 der Kantonsverfassung [BSG 101.1],
-auf Antrag des Regierungsrates,
 beschliesst:
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 Art. 1
 Organisation
-1 Für jeden Amtsbezirk wählen die Stimmberechtigten eine Regierungsstatthalterin oder einen
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter ist die Verwaltungs- und
 
-Regierungsstatthalter. Eine Person kann in mehr als einem Amtsbezirk als Regierungsstatthalterin oder
-als Regierungsstatthalter gewählt werden. [Fassung vom 20. 11. 2002]
-2 Im Amtsbezirk Bern werden für dieses Amt zwei Personen gewählt. Der Regierungsrat regelt die
+Verwaltungsjustizbehörde des Verwaltungskreises.
+2 Für jeden Verwaltungskreis wählen die Stimmberechtigten eine Regierungsstatthalterin oder einen
 
-Organisation durch Verordnung.
-3 Wo die Geschäftslast es erlaubt, reduziert der Regierungsrat den Beschäftigungsgrad der
-
-Regierungsstatthalterin oder des Regierungsstatthalters.
+Regierungsstatthalter.
 Art. 2
-Amts- und Wohnsitz
-1 Der Amtssitz befindet sich am Hauptort des Amtsbezirkes. Durch Beschluss des Grossen Rates kann
-
-ein anderer Ort als Amtssitz bezeichnet werden.
-2 Die Regierungsstatthalterin oder der Regierungsstatthalter wohnt im Amtsbezirk. Wird eine
-
-Regierungsstatthalterin oder ein Regierungsstatthalter in mehreren Amtsbezirken in dieses Amt gewählt,
-wohnt sie oder er in einem der betreffenden Amtsbezirke. [Fassung vom 20. 11. 2002]
-Art. 3
 Wählbarkeitsvoraussetzungen
 Wählbar ist jede in eidgenössischen Angelegenheiten stimmberechtigte Person.
+Art. 3
+Amts- und Wohnsitz
+1 Der Amtssitz befindet sich im Verwaltungskreis. Der Regierungsrat bestimmt den Ort.
+2 Die Regierungsstatthalterin oder der Regierungsstatthalter wohnt im Verwaltungskreis.
+
 Art. 4
 Stellvertretung
-1 Der Regierungsrat regelt die Stellvertretung jeder Regierungsstatthalterin und jedes
-
-Regierungsstatthalters. [Fassung vom 20. 11. 2002]
-2 Eine Vertretung von mehr als einer Woche ist der Justiz-, Gemeinde- und Kirchendirektion zu melden.
-3 Ist auch die ordentliche Stellvertretung verhindert, setzt die Justiz-, Gemeinde- und Kirchendirektion eine
-
-ausserordentliche Stellvertretung ein. [Fassung vom 20. 11. 2002]
+Der Regierungsrat regelt die Stellvertretung der Regierungsstatthalterinnen und Regierungsstatthalter
+durch Verordnung.
 Art. 5
 Ablehnung und Ausstand
-1 Die Justiz-, Gemeinde- und Kirchendirektion entscheidet endgültig über Ablehnungsbegehren und den
-
-bestrittenen Ausstand der Regierungsstatthalterin oder des Regierungsstatthalters sowie ihrer
-beziehungsweise seiner Stellvertretung (Art. 9 des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege [BSG 155.21]).
-2 Liegen auch gegen die Stellvertreterin oder den Stellvertreter Ablehnungs- oder Ausstandsgründe vor,
-
-setzt die Justiz-, Gemeinde- und Kirchendirektion eine ausserordentliche Stellvertretung ein (Art. 4 Abs. 3).
+Für die Zuständigkeit bei Ablehnung und Ausstand gelten die Bestimmungen von Artikel 9 Absatz 2 des
+Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
+2. Aufsicht, Ausbildung, Berichterstattung
 Art. 6
+Aufsicht
+1 Die Regierungsstatthalterinnen und Regierungsstatthalter unterstehen der Aufsicht des
 
-Amtseid und Amtsgelübde
-Die Regierungsstatthalterin oder der Regierungsstatthalter legt vor dem Amtsantritt den Amtseid oder das
-Amtsgelübde vor dem Regierungsrat ab.
-II. Aufsicht und Ausbildung
+Regierungsrates.
+2 Der Regierungsrat übt die Aufsicht über die Regierungsstatthalterinnen und Regierungsstatthalter durch
+
+die Justiz-, Gemeinde- und Kirchendirektion aus.
+3 Die Justiz-, Gemeinde- und Kirchendirektion nimmt die administrative, organisatorische und fachliche
+
+Führung wahr. Sie setzt dazu ein Führungsgremium ein.
+4 Sie kann den Regierungsstatthalterinnen und Regierungsstatthaltern verbindliche generelle Weisungen
+
+erteilen.
 Art. 7
-Aufsicht und Berichterstattung
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter sowie die Stellvertretung stehen unter der
 
-Aufsicht des Regierungsrates.
-2 Der Regierungsrat übt diese Aufsicht durch die Justiz-, Gemeinde- und Kirchendirektion aus. Diese
-
-nimmt die administrative, organisatorische und fachliche Führung und Beratung der
-Regierungsstatthalterinnen und Regierungsstatthalter wahr und kann ihnen verbindliche Weisungen
-erteilen. [Fassung vom 20. 11. 2002]
-3 Die Regierungsstatthalterin oder der Regierungsstatthalter erstattet dem Regierungsrat jährlich Bericht
-
-über Tätigkeit und Wahrnehmungen.
-Art. 8
 Ausbildung
-Die Justiz-, Gemeinde- und Kirchendirektion sorgt für eine zweckmässige Aus- und Weiterbildung der
-Regierungsstatthalterinnen und Regierungsstatthalter sowie deren Stellvertretung.
-III. Aufgaben
+Die Justiz-, Gemeinde- und Kirchendirektion sorgt für die Aus- und Weiterbildung der
+Regierungsstatthalterinnen und Regierungsstatthalter.
+Art. 8
+Berichterstattung
+Die Regierungsstatthalterinnen und Regierungsstatthalter erstellen jährlich einen Bericht zuhanden des
+Regierungsrates über die wesentlichen Aspekte ihrer Tätigkeit sowie besondere Ereignisse im
+Verwaltungskreis.
+3. Aufgaben
 Art. 9
 Allgemeine Aufgaben
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter erfüllt im Amtsbezirk insbesondere die
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter erfüllt im Verwaltungskreis insbesondere die
 
-folgenden Aufgaben: Sie oder er
+folgenden Aufgaben: sie oder er
 a
 
-vertritt den Regierungsrat;
+vertritt den Regierungsrat,
 
 b
 
-überwacht den ordnungsgemässen Gang der Bezirksverwaltung und beaufsichtigt die
-Gemeinden;
+beaufsichtigt und berät die Gemeinden,
 
 c
 
 ist in den von der Gesetzgebung bezeichneten Fällen Aufsichts-, Bewilligungs-, Genehmigungs-,
-Verwaltungsjustiz- und Vollzugsbehörde;
+Verwaltungsjustiz- und Vollzugsbehörde,
 
 d
 
-wirkt als Polizeibehörde und erfüllt bei Katastrophen und in Notlagen [Fassung vom 24. 6.
-2004]Führungs- und Koordinationsaufgaben;
+wirkt als Polizeibehörde und erfüllt Führungs- und Koordinationsaufgaben im Bereich des
+Bevölkerungsschutzes,
 
 e
 
-berät und unterstützt nach Anweisung der Justiz-, Gemeinde- und Kirchendirektion die
-Dienststellen der Gerichts- und Justizverwaltung in Fragen des Personals, der Organisation und
-Administration.
+vermittelt im Rahmen ihrer oder seiner Aufgaben und Zuständigkeiten nach Möglichkeit zwischen
+der Bevölkerung und den Behörden des Kantons und der Gemeinden, nimmt Aufgaben im
+Bereich der Bekämpfung der häuslichen Gewalt wahr.
 
-2 Die weiteren Aufgaben der Regierungsstatthalterin oder des Regierungsstatthalters richten sich nach
+2 Die weiteren Aufgaben richten sich nach der besonderen Gesetzgebung.
 
-der besonderen Gesetzgebung.
 Art. 10
-Koordination und Information
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter unterstützt und koordiniert im Amtsbezirk im
+Koordination, Information
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter koordiniert im Verwaltungskreis die Tätigkeit
 
-Rahmen der gemeinsamen Geschäftsbereiche die Tätigkeit und den Geschäftsverkehr zwischen der
-kantonalen Verwaltung und den Gemeinden und ist deren Verbindungsstelle.
-2 Die Beteiligten stellen ihr oder ihm die für die Durchführung und Durchsetzung der Aufgaben gemäss
+und den Geschäftsverkehr zwischen der kantonalen Verwaltung und den Gemeinden und ist deren
+Verbindungsstelle.
+2 Die Beteiligten stellen ihr oder ihm für die Durchführung dieser Aufgaben die notwendigen Informationen
 
-Absatz 1 notwendigen Informationen und Unterlagen zur Verfügung.
+und Unterlagen zeitgerecht zur Verfügung.
 Art. 11
-Beratung
-Die Regierungsstatthalterin oder der Regierungsstatthalter steht der Bevölkerung und den Behörden mit
-Rat zur Verfügung.
-Art. 12
-
 Öffentliche Ordnung und Sicherheit
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter wacht über die Wahrung der öffentlichen
 
-Ordnung und Sicherheit im Amtsbezirk und trifft in Absprache mit den Gemeinden die nötigen
-Massnahmen, um störende oder gefährdende Zustände zu verhindern oder zu beseitigen.
-2 Dazu stehen ihr oder ihm die Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] ,
+Ordnung und Sicherheit im Verwaltungskreis und trifft in Absprache mit den Gemeinden und den
+zuständigen kantonalen Stellen die nötigen Massnahmen, um störende oder gefährdende Zustände zu
+verhindern oder zu beseitigen.
+2 Sie oder er kann dabei die Unterstützung der Polizeiorgane des Kantons und der Gemeinden, der
 
-die Feuerwehr [Fassung vom 25. 3. 2002] , der Zivilschutz sowie weitere personelle und materielle Mittel zur
-Verfügung.
+Feuerwehr und des Zivilschutzes anfordern. Bei Bedarf können weitere personelle oder materielle Mittel
+zur Verfügung gestellt werden.
+Art. 12
+Vollstreckung, Amts- und Rechtshilfe
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter wirkt im Rahmen der besonderen
+
+Gesetzgebung bei der Vollstreckung von gerichtlichen Urteilen sowie Entscheiden und Verfügungen der
+Verwaltungs- und Verwaltungsjustizbehörden mit und leistet auf deren Ersuchen Amts- und Rechtshilfe.
+4. Verschiedene Bestimmungen
 Art. 13
-Vollstreckung und Rechtshilfe
-Die Regierungsstatthalterin oder der Regierungsstatthalter vollstreckt vorbehältlich anderer Regelung die
-gerichtlichen Urteile sowie Entscheide und Verfügungen der Verwaltungs- und Verwaltungsjustizbehörden
-und leistet auf deren Ersuchen Rechtshilfe.
+Personal, Räumlichkeiten, Hilfsmittel
+
+Der Kanton stellt den Regierungsstatthalterinnen und Regierungsstatthaltern das erforderliche Personal
+sowie die nötigen Räumlichkeiten, Einrichtungen und Hilfsmittel zur Verfügung.
 Art. 14
-Leichenschau
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter kann bei den von der Untersuchungsrichterin
-
-oder vom Untersuchungsrichter überwiesenen Todesfällen eine Untersuchung durchführen.
-2 Sie oder er ordnet auf Begehren der Angehörigen eine amtliche Leichenöffnung an und übergibt die
-
-Leiche den Angehörigen oder den Polizeiorganen der Gemeinde [Fassung vom 11. 3. 2007] zur Bestattung.
+Geschäftsordnung
+Die Regierungsstatthalterin oder der Regierungsstatthalter regelt Aufgaben, Befugnisse und
+Verantwortung des Personals in einer Geschäftsordnung. Diese ist durch die Justiz-, Gemeinde- und
+Kirchendirektion zu genehmigen.
+5. Übergangs- und Schlussbestimmungen
 Art. 15
-Beeidigung und Beglaubigung
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter nimmt in den von der besonderen
+Übergangsbestimmungen
+1 Die nach bisherigem Recht am 1. Januar 2008 beginnende Amtsdauer der Regierungsstatthalterinnen
 
-Gesetzgebung vorgesehenen Fällen den Eid oder das Gelübde ab.
-2 Sie oder er beglaubigt zuhanden der eidgenössischen oder kantonalen Verwaltung die Unterschriften
+und Regierungsstatthalter endet mit dem Inkrafttreten dieses Gesetzes.
+2 Die Regierungsstatthalterinnen und Regierungsstatthalter der Verwaltungskreise werden auf diesen
 
-von Angehörigen der Kantons– und Gemeindeverwaltungen, soweit die Beglaubigung nicht durch die
-Staatskanzlei beziehungsweise durch eine Direktion des Regierungsrates vorgenommen wird, sowie von
-Privaten, soweit die Beglaubigung nicht durch eine im Notariatsregister des Kantons Bern eingetragene
-Notarin oder einen im Notariatsregister des Kantons Bern eingetragenen Notar vorgenommen wird.
-[Fassung vom 22. 11. 2005]
-3 Der Regierungsrat bezeichnet durch Verordnung die Angehörigen der Kantons- und
-
-Gemeindeverwaltung, deren Unterschriften durch die Regierungsstatthalterin oder den
-Regierungsstatthalter zu beglaubigen sind.
+Zeitpunkt hin nach neuem Recht gewählt.
 Art. 16
-Aufsichtsrechtliche Untersuchungen
-a Einleitung
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter führt als Aufsichtsbehörde auf Anzeige hin
-
-oder von Amtes wegen aufsichtsrechtliche Untersuchungen durch.
-2 Die Behörden der Gemeinden und des Kantons melden ihr oder ihm festgestellte Unregelmässigkeiten.
-3 Sofern nach der Gesetzgebung eine andere Behörde die Aufsicht führt, leitet die Regierungsstatthalterin
-
-oder der Regierungsstatthalter die aufsichtsrechtliche Anzeige an diese weiter oder meldet ihr die eigenen
-Feststellungen.
+Stellenaufhebungen
+Bei Stellenaufhebungen zufolge der Reform der dezentralen kantonalen Verwaltung gilt grundsätzlich die
+Personalgesetzgebung. Der Regierungsrat kann eine abweichende Regelung treffen.
 Art. 17
-b Verfahren
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter ist befugt, die Sicherung der Beweise oder
+Änderung von Erlassen
+Folgende Erlasse werden geändert:
+1. Publikationsgesetz vom 18. Januar 1993 (PuG [BSG 103.1])
+2. Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR [BSG 141.1])
+3. Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz; GRG [BSG 151.21])
+4. Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
+(Organisationsgesetz; OrG [BSG 152.01])
+5. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
+6. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
+(GOG [BSG 161.1])
+7. Gemeindegesetz vom 16. März 1998 (GG [BSG 170.11])
+8. Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
+ZGB [BSG 211.1])
+9. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
+Massnahmen der persönlichen Fürsorge (FFEG BSG 213.316)
+10. Gesetz vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht (BPG [BSG 215.124.1])
+11. Einführungsgesetz vom 25. September 1988 zum Bundesgesetz vom 16. Dezember 1983 über
+den Erwerb von Grundstücken durch Personen im Ausland (EG BewG [BSG 215.126.1])
+12. Gesetz vom 18. März 1992 betreffend die Handänderungs- und Pfandrechtssteuern (HPG [BSG
+215.326.2])
+13. Gesetz vom 15. Januar 1996 über die amtliche Vermessung (AVG [BSG 215.341])
+14. Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [BSG 271.1])
+15. Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs
+(EG SchKG BSG 281.1)
+16. Gesetz vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1])
+17. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug (SMVG [BSG 341.1])
 
-vorsorgliche Massnahmen gemäss dem Gesetz über die Verwaltungsrechtspflege [BSG 155.21] zu
-verfügen.
-2 Desgleichen kann sie oder er Hausdurchsuchungen anordnen oder durchführen, wenn es der
-
-Untersuchungszweck verlangt. Die Vorschriften des Gesetzes über das Strafverfahren sind sinngemäss
-anzuwenden.
-3 Die Bestimmungen über die Gewaltenteilung bleiben vorbehalten.
-
+18. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]
+19. Gesetz vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz; DPG BSG
+426.41)
+20. Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004 (KBZG [BSG 521.1])
+21. Polizeigesetz vom 8. Juni 1997 (PolG [BSG 551.1])
+22. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen [BSG 555.1]
+23. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG [BSG 620.0])
+24. Gesetz vom 3. Oktober 1965 über die Enteignung [BSG 711.0]
+25. Baugesetz vom 9. Juni 1985 (BauG BSG 721.0)
+26. Gesetz vom 14. Februar 1989 über Gewässerunterhalt und Wasserbau (Wasserbaugesetz; WBG
+[BSG 751.11])
+27. Gesundheitsgesetz vom 2. Dezember 1984 (GesG [BSG 811.01])
+28. Gesetz vom 4. November 1992 über die Arbeit, Betriebe und Anlagen (ABAG [BSG 832.01])
+29. Gesetz vom 7. Februar 1978 über die Einigungsämter [BSG 833.21]
+30. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG [BSG 860.1])
+31. Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG [BSG 871.11])
+32. Fischereigesetz vom 21. Juni 1995 (FiG [BSG 923.11])
+33. Gesetz vom 4. November 1992 über Handel und Gewerbe (HGG [BSG 930.1])
+34. Gastgewerbegesetz vom 11. November 1993 (GGG [BSG 935.11])
+35. Lotteriegesetz vom 4. Mai 1993 [BSG 935.52]
 Art. 18
-
-Nähere Umschreibung der Aufgaben
-Der Regierungsrat regelt im Rahmen dieses Gesetzes durch Verordnung die Aufgaben und den
-Beschäftigungsgrad der Regierungsstatthalterin oder des Regierungsstatthalters im einzelnen.
+Aufhebung eines Erlasses
+Das Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter (BSG
+152.321) wird aufgehoben.
 Art. 19
-Rechtsschutz
-Der Rechtsschutz gegen Verfügungen und Entscheide der Regierungsstatthalterin oder des
-Regierungsstatthalters richtet sich nach den Vorschriften des Verwaltungsrechtspflegegesetzes [BSG
-155.21].
-IV. Personal, Administration und Organisation
-Art. 20
-Personal
-Der Regierungsrat bewilligt im Rahmen der verfügbaren Kontingente die Stellen für das erforderliche
-Personal.
-Art. 21
-Administration und Organisation
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter sorgt für die Erfüllung der Aufgaben des
-
-Amtes.
-2 Sie oder er regelt mit Zustimmung der Justiz-, Gemeinde- und Kirchendirektion im Rahmen einer
-
-Geschäftsordnung die Organisation des Amtes und legt Aufgaben, Befugnisse und Verantwortung des
-Personals fest.
-3 Der Kanton stellt dem Amt die notwendigen Einrichtungen und Hilfsmittel zur Verfügung.
-
-Art. 22
-Ausgabenbefugnisse
-Die Ausgabenbefugnisse der Regierungsstatthalterin oder des Regierungsstatthalters bestimmen sich
-nach der Zuweisung durch die Justiz-, Gemeinde- und Kirchendirektion.
-V. Schlussbestimmungen
-Art. 23
-Aufhebung von Erlassen
-Folgende Erlasse werden aufgehoben:
-1. Gesetz vom 3. September 1939 über die Regierungsstatthalter,
-2. Dekret vom 12. November 1941 über die Organisation des Regierungsstatthalteramtes Bern.
-Art. 24
 Inkrafttreten
-1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-2 Das Inkrafttreten kann zeitlich gestaffelt erfolgen.
-
-Bern, 16. März 1995
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Bern, 28. März 2006
 Im Namen des Grossen Rates
-Der Präsident: Marthaler
-Der Staatsschreiber: Nuspliger
-RRB Nr. 2348 vom 6. September 1995:
-Inkraftsetzung auf den 1. Januar 1997
-Anhang
-16. 3.1995 G
-BAG 95–66, in Kraft am 1. 1. 1997
+Der Präsident: Koch
+Der Vizestaatsschreiber: Krähenbühl
+RRB Nr. 2008 vom 3. Dezember 2008:
+Folgende Bestimmungen des Gesetzes vom 28. März 2006 über die Regierungsstatthalterinnen und
+Regierungsstatthalter (RStG) treten am 1. Januar 2009 in Kraft:
+–
 
-Änderungen
-8. 6.1997 G
-Polizeigesetz, BAG 97–135 (Art. 65), in Kraft am 1.1. 1998
-25.3.2002 G
-Feuerschutz- und Feuerwehrgesetz, BAG 02–67 (II.), in Kraft am 1. 1. 2003
-20.11.2002 G
-BAG 03–42, in Kraft am 1. 8. 2003
-24.6.2004 G
-Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BAG 04–100 (Art. 82), in Kraft am 1. 1. 2005
-22.11.2005 G
-Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
-11.3.2007 G
-Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
+Artikel 1 Absatz 2
+
+–
+
+Artikel 15 Absatz 2
+
+–
+
+Artikel 17 Ziffer 2, Änderung von Artikel 43a des Gesetzes vom 5. Mai 1980 über die politischen
+Rechte (GPR; BSG 141.1)
+
+–
+
+Artikel 17 Absatz 4, Artikel 39a des Gesetzes vom 20. Juni 1995 über die Organisation des
+Regierungsrates und der Verwaltung (Organisationsgesetz; OrG; BSG 152.01 und Anhang 2 zu
+Artikel 39a ORG
+
+RRB Nr. 1248 vom 1. Juli 2009 (BAG 09–90):
+Die folgenden am 28. März 2006 vom Grossen Rat beschlossenen Erlasse treten am 1. Januar 2010 wie
+folgt in Kraft:
+
+–
+
+Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG) (BAG 08–134): am
+1. Januar 2010, soweit dieses nicht bereits mit Regierungsratsbeschluss Nr. 2008 vom 3.
+Dezember 2008 in Kraft gesetzt wurde,
+
+–
+
+Dekret über die Reform der dezentralen kantonalen Verwaltung (BAG 08–135): am 1. Januar
+2010, soweit dieses nicht bereits mit Regierungsratsbeschluss Nr. 2008 vom 3. Dezember 2008
+in Kraft gesetzt wurde.
+
+Anhang
+28.3.2006 G
+BAG 08–134, in Kraft am 1. 1. 2009 bzw. 1. 1. 2010
