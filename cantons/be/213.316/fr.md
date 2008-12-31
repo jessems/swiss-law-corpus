@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/121619/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -328,9 +328,9 @@ Art. 33
 1 La personne en cause ou une personne qui lui est proche peut, dans un délai de dix jours, former un
 
 recours devant le préfet contre les décisions rendues par l'autorité tutélaire.
-2 La Chambre des orphelins statue sur les recours administratifs formés contre les décisions des autorités
+2 La Chambre des orphelins statue sur les recours [Teneur du 29. 10. 2008] formés contre les décisions
 
-tutélaires de la commune bourgeoise de Berne.
+des autorités tutélaires de la commune bourgeoise de Berne.
 3 La personne en cause ou une personne qui lui est proche dispose d'un délai de dix jours pour attaquer
 
 les décisions sur recours rendues par le préfet ou la Chambre des orphelins devant la Cour d'appel de la
@@ -559,3 +559,6 @@ ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès l
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
 22.11.2007 L
 ROB 08–48; en vigueur dès le 1. 7. 2008
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009

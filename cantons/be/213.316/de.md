@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/121619/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -329,9 +329,9 @@ Art. 33
 
 Person innert zehn Tagen beim Regierungsstatthalter oder bei der Regierungsstatthalterin Beschwerde
 führen.
-2 Verwaltungsbeschwerden gegen Verfügungen der Vormundschaftsbehörden der Burgergemeinde Bern
+2 Beschwerden [Fassung vom 29. 10. 2008] gegen Verfügungen der Vormundschaftsbehörden der
 
-werden von der Oberwaisenkammer beurteilt.
+Burgergemeinde Bern werden von der Oberwaisenkammer beurteilt.
 3 Beschwerdeentscheide des Regierungsstatthalters oder der Regierungsstatthalterin oder der
 
 Oberwaisenkammer können von der betroffenen oder einer ihr nahestehenden Person innert zehn Tagen
@@ -563,3 +563,5 @@ Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
 22.11.2007 G
 BAG 08–48, in Kraft am 1. 7. 2008
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
