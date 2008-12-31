@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121414/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -268,10 +268,7 @@ Verwaltungsrechtspflege
 2 Gegen Verfügungen der zuständigen Stelle der Finanzdirektion im Sinne von Artikel 8 kann bei der
 
 Steuerrekurskommission Beschwerde geführt werden. Diese entscheidet kantonal letztinstanzlich.
-3 Entscheide der Volkswirtschaftsdirektion unterliegen der Beschwerde an das Verwaltungsgericht, ausser
-
-es stehe die Beschwerde an die Rekurskommission des eidgenössischen Volkswirtschaftsdepartementes
-offen.
+3 ... [Aufgehoben am 10. 4. 2008]
 4 Im übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege.
 
 Art. 20
@@ -281,9 +278,9 @@ IV. Schlussbestimmungen
 Art. 21
 Änderung von Erlassen
 Folgende Erlasse werden geändert
-
 1. Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen
 Zivilgesetzbuches (EG ZGB): [BSG 211.1]
+
 2. Gesetz vom 13. November 1978 über Bodenverbesserungen und landwirtschaftliche
 Hochbauten [Aufgehoben durch G vom 16. 6. 1997 über das Verfahren bei Boden- und
 Waldverbesserungen; BSG 913.1](Meliorationsgesetz):
@@ -309,3 +306,5 @@ Kantonales Landwirtschaftsgesetz, BAG 97–126 (Art. 55), in Kraft am 1. 1. 1998
 über das Verfahren bei Boden- und Waldverbesserungen, BAG 97–128 (Art. 35), in Kraft am 1. 1. 1998
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
