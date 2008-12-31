@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/66285/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "pdf"
 ---
@@ -355,8 +355,17 @@ das
 
 Aufgaben und Zuständigkeit des Rektorats
 
+1
+
 Die Aufgaben und die Zuständigkeit des Rektorats des Berufs- und
 Weiterbildungszentrums richten sich sinngemäss nach Art. 127 BiG.
+2
+
+Das Rektorat des Berufs- und Weiterbildungszentrums ist
+Zusammenarbeit mit dem Rektorat der Kantonsschule verpflichtet.7
+
+zur
+
 D. Qualifikationsverfahren
 Art. 24
 
@@ -390,12 +399,12 @@ a. ernennt die Expertinnen und Experten sowie Kantonsvertreterinnen und
 Kantonsvertreter in ausserkantonale Prüfungsgremien;
 b. überwacht den ordnungsgemässen Prüfungsablauf;
 c. erlässt die notwendigen Anordnungen und Weisungen;
-d. erstellt jährlich das Prüfungsprogramm;
 
 AB über die Berufsbildung und die Weiterbildung
 
 416.111
 
+d. erstellt jährlich das Prüfungsprogramm;
 e. stellt das eidgenössische Berufsattest und das eidgenössische
 Fähigkeitszeugnis sowie allfällige kantonale Ausweise aus.
 Art. 27
@@ -417,27 +426,30 @@ zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Amt
 für Berufsbildung kann bei begründeter Absenz besondere Nachprüfungen
 anordnen.
 2
+
 Bei unbegründeter Absenz hat die angemeldete Person die verursachten
 Kosten zu tragen. Die verpassten Teile des Qualifikationsverfahren gelten
 als nicht bestanden.
-
 Art. 29
 
 Anrechnung von Lernleistungen
 
 1
+
 Das Amt für Berufsbildung entscheidet in Zusammenarbeit mit den
 betroffenen Organisationen der Arbeitswelt über die Anerkennung nicht
 formal erworbener Bildung und die Zulassung zu Qualifikationsverfahren.
 2
 
 Es stellt einen Ausweis für die nicht formal erworbene Bildung aus, wenn:
-a. die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch
+Kompetenzen, die ausserhalb üblicher Bildungsgänge durch
 berufliche oder ausserberufliche Praxiserfahrung erworben worden sind,
 zusammengestellt und dokumentiert sind (Selbstevaluation);
 b. diese Kompetenzen durch die zuständige Stelle (Betrieb, Schule,
 Organisation der Arbeitswelt) institutionell überprüft und anerkannt
 worden sind (Fremdevaluation).
+a. die
+
 Art. 30
 
 Nachholbildung
@@ -452,7 +464,6 @@ Es prüft die Voraussetzungen, welche die Lernenden mitbringen müssen
 und legt die noch zu erbringenden Lernleistungen fest.
 
 3
-
 Für Lernende ohne Abschluss auf der Sekundarstufe II ist die
 Nachholbildung kostenlos. Alle übrigen haben sich an den Kosten zu
 beteiligen. Die Kostenbeteiligung ist so zu bemessen, dass sie den Zugang
@@ -755,7 +766,7 @@ Kostentragung im Qualifikationsverfahren
 In der Regel verzichtet der Kanton auf die Weiterverrechnung der Kosten
 für Prüfungsmaterial und für Prüfungsräume an die Lehrbetriebe. In
 begründeten Fällen, insbesondere bei hohen Beträgen, kann das Amt für
-Berufsbildung von diesem Grundsatz abweichen.7
+Berufsbildung von diesem Grundsatz abweichen.8
 2
 
 Die Entschädigung der Kommission für Qualifikationsverfahren und der
@@ -798,22 +809,22 @@ Durch diese Ausführungsbestimmungen werden im Sinne von Art. 132
 Abs. 3 Bst. b BiG und Art. 25 Abs. 2 BiV folgende Erlasse abgelöst und
 ausser Kraft gesetzt:
 a. die Vollziehungsverordnung zur Bundesgesetzgebung über die
-Berufsbildung (Berufsbildungsverordnung) vom 8. September 19958,
+Berufsbildung (Berufsbildungsverordnung) vom 8. September 19959,
 b. die Verordnung über die Berufsbildung des Landwirts und der Bäuerin
-vom 30. Juni 19789,
+vom 30. Juni 197810,
 c. die Verordnung über die hauswirtschaftliche Weiterbildung vom
-13. November 198710.
+13. November 198711.
 2
 
 Es werden aufgehoben:
 a. die Ausführungsbestimmungen über die Berufsbildung (übergangsrechtliche Bestimmungen über die Organe der Berufsbildung und die
-Zuständigkeiten) vom 4. Juli 200611,
+Zuständigkeiten) vom 4. Juli 200612,
 b. die Ausführungsbestimmungen über Gebühren und Entschädigungen im
-Berufsbildungsbereich vom 14. Oktober 199712,
+Berufsbildungsbereich vom 14. Oktober 199713,
 c. die Ausführungsbestimmungen über die Kostgelder an der
-landwirtschaftlichen Schule in Giswil vom 15. September 199213,
+landwirtschaftlichen Schule in Giswil vom 15. September 199214,
 d. die Ausführungsbestimmungen über Kurs- und Schulgelder an der
-hauswirtschaftlichen Fachschule vom 28. Juni 199414.
+hauswirtschaftlichen Fachschule vom 28. Juni 199415.
 Art. 53
 
 Inkrafttreten
@@ -821,6 +832,7 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 
 1
+
 2
 3
 4
@@ -834,14 +846,17 @@ Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 12
 13
 14
+15
 
 ABl 2007, 492; geändert durch Nachtrag vom 19. August 2008, in Kraft rückwirkend
-seit 1. August 2008 (ABl 2008, 1360)
+seit 1. August 2008 (ABl 2008, 1360), und die Ausführungsbestimmungen über die
+Kantonsschule vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1998)
 SR 412.10
 GDB 410.1
 GDB 410.11
 GDB 416.211
 GDB 416.212
+Eingefügt durch die AB über die Kantonsschule vom 25. November 2008 (Art. 16)
 Geändert durch Nachtrag vom 19. August 2008
 LB XXIII 427, XXV, 309, XXV, 381, ABl 2001, Anhang S. 48, ABl 2006, 1014
 LB XVI, 180, XXII, 235, XXV, 309, ABl 2001, 109
