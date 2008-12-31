@@ -4,19 +4,19 @@ sr: "916.310.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/53"
 title: "Verordnung des BLW vom 7. Dezember 1998 über die Gewährung von Beiträgen in der Tierzucht"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.310.31
 Verordnung des BLW
 über die Gewährung von Beiträgen in der Tierzucht
-vom 7. Dezember 1998 (Stand am 1. Januar 2008)
+vom 7. Dezember 1998 (Stand am 1. Januar 2009)
 
 Das Bundesamt für Landwirtschaft,
-gestützt auf die Artikel 13 Absatz 2 und 3 und 29 Absatz 3 der Tierzuchtverordnung
-vom 14. November 20071,2
+gestützt auf die Artikel 13 Absätze 2 und 3, 14, 15 Absatz 7 und 29 Absatz 3
+der Tierzuchtverordnung vom 14. November 20071,2
 verordnet:
 
 1. Abschnitt:
@@ -54,8 +54,8 @@ AS 1999 448
 1
 SR 916.310
 2
-Fassung gemäss Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6425).
+Fassung gemäss Ziff. I der V des BLW vom 11. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6511).
 3
 Fassung gemäss Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6425).
@@ -105,13 +105,12 @@ Kürzung der Beiträge
 
 Beim Erreichen der jährlichen Höchstbeträge je Tierkategorie werden an erster
 Stelle die Beiträge für Leistungsprüfungen und an letzter Stelle die Herdebuchbeiträge gekürzt.
+Art. 3d8
 
-2. Abschnitt: Exportbeiträge
-Art. 4
+Fristen, Stichtage und Referenzperioden
 
-Anforderungen an die Exporttiere
-
-Exportbeiträge werden an Zucht- und Nutztiere ausgerichtet, die:8
+Die Gesuchsfristen sowie die Stichtage und Referenzperioden für die Abrechnung
+der Beiträge sind im Anhang festgelegt.
 
 5
 6
@@ -120,6 +119,25 @@ Exportbeiträge werden an Zucht- und Nutztiere ausgerichtet, die:8
 
 2
 
+Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+Eingefügt durch Ziff. I der V des BLW vom 11. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6511).
+
+916.310.31
+
+Gewährung von Beiträgen in der Tierzucht
+
+2. Abschnitt: Exportbeiträge
+Art. 4
+
+Anforderungen an die Exporttiere
+
+Exportbeiträge werden an Zucht- und Nutztiere ausgerichtet, die:9
 a.
 
 in der Schweiz geboren sind;
@@ -129,25 +147,15 @@ b.
 bezüglich Exterieur und Leistungen von überdurchschnittlicher Qualität
 sind;
 
-Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6425).
-Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6425).
-Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6425).
-Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 117).
-
-916.310.31
-
-Gewährung von Beiträgen in der Tierzucht
-
 c.
 
 gesund, unverletzt und in einem guten Nähr- und Pflegezustand sind;
 
-d.9 eine offizielle Abstammungbescheinigung haben.
-Art. 510
+d.10
+
+eine offizielle Abstammungbescheinigung haben.
+
+Art. 511
 
 Exportbeiträge für Tiere der Rindergattung
 
@@ -196,7 +204,7 @@ g.
 
 weibliche Jungtiere (10–20 Monate)
 
-600.11
+600.12
 
 2 Für die Ausfuhr in andere Länder werden für die einzelnen Tierkategorien um
 
@@ -204,32 +212,19 @@ weibliche Jungtiere (10–20 Monate)
 3 Kühe dürfen höchsten fünf Jahre alt und höchstens seit drei Monaten in Laktation
 
 sein.
-4 Trächtige Kühe und Rinder müssen seit mindestens drei Monaten trächtig sein.12
+4 Trächtige Kühe und Rinder müssen seit mindestens drei Monaten trächtig sein.13
 5 Jungtiere im Alter von vier bis neun Monaten können mit oder ohne Abstam-
 
 mungsbescheinigung ausgeführt werden.
-Art. 613
-Art. 714
-
-Exportbeiträge für Equiden
-
-Die Exportbeiträge für Equiden der anerkannten Rassen betragen bei Tieren:
 
 9
 10
 11
 12
 13
-14
 
-a.
-
-zwischen 2–3 Jahren je Tier 1000 Franken;
-
-b.
-
-zwischen 3–8 Jahren je Tier 1300 Franken.
-
+Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 117).
 Eingefügt durch Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
 (AS 2006 117).
 Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
@@ -238,17 +233,28 @@ Fassung gemäss Ziff. I der V des BLW vom 15. Nov. 2006, in Kraft seit 1. Jan. 2
 (AS 2006 5245).
 Fassung gemäss Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6425).
-Aufgehoben durch Ziff. I der V des BLW vom 16. Dez. 2005, mit Wirkung seit
-1. Febr. 2006 (AS 2006 117).
-Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 117).
 
 3
 
 916.310.31
-Art. 8
 
 Landwirtschaft
+
+Art. 614
+Art. 715
+
+Exportbeiträge für Equiden
+
+Die Exportbeiträge für Equiden der anerkannten Rassen betragen bei Tieren:
+a.
+
+zwischen 2–3 Jahren je Tier 1000 Franken;
+
+b.
+
+zwischen 3–8 Jahren je Tier 1300 Franken.
+
+Art. 8
 
 Exportbeiträge für Schafe und Ziegen
 
@@ -267,4 +273,178 @@ zwischen 12 und 36 Monaten je Tier 300 Franken.
 Art. 9
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
+14
+15
+
 4
+
+Aufgehoben durch Ziff. I der V des BLW vom 16. Dez. 2005, mit Wirkung seit
+1. Febr. 2006 (AS 2006 117).
+Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 117).
+
+916.310.31
+
+Gewährung von Beiträgen in der Tierzucht
+
+Anhang16
+(Art. 3d)
+1. Rindviehzucht
+
+Herdebuchtiere und Nichtherdebuchtiere
+in Herdebuchbeständen
+Exterieurbeurteilungen
+Milchproben 1. Jahresquartal
+Milchproben 2. Jahresquartal
+Milchproben 3. Jahresquartal
+Milchproben 4. Jahresquartal
+Fleischleistungsprüfungen
+
+Stichtag/Referenzperiode
+
+Gesuchsfrist
+
+31. August
+
+30. September
+
+1. November bis 31. Oktober
+16. Dezember bis 31. März
+1. April bis 30. Juni
+1. Juli bis 30. September
+1. Oktober bis 15. Dezember
+1. Dezember bis 30. November
+
+30. November
+15. April
+15. Juli
+15. Oktober
+20. Dezember
+15. Dezember
+
+Referenzperiode
+
+Gesuchsfrist
+
+1. Dezember bis 30. November
+1. November bis 31. Oktober
+1. November bis 31. Oktober
+1. November bis 31. Oktober
+
+15. Dezember
+30. November
+30. November
+30. November
+
+Stichtag/Referenzperiode
+
+Gesuchsfrist
+
+Durchschnittlicher Bestand
+von Herdebuchtieren an
+folgenden vier Stichtagen:
+31. März, 30. Juni, 30. September
+und 31. Dezember
+1. Januar bis 31. Dezember
+1. Januar bis 31. Dezember
+1. Januar bis 31. Dezember
+
+9. Januar
+
+2. Pferdezucht
+
+Identifizierte und registrierte Fohlen
+Leistungsprüfungen
+Hengstprüfungen in einer Station
+Hengstprüfungen im Felde
+
+3. Schweinezucht
+
+Herdebuchtiere
+
+Feldprüfungen
+Stationsprüfungen
+Infrastruktur zur Durchführung
+der Stationsprüfungen, für die Erhebung
+und Auswertung von Fruchtbarkeitsund Schlachtdaten, für die Typisierung
+genetischer Marker und für
+die Publikation und Verbreitung
+der züchterischen Ergebnisse
+
+16
+
+9. Januar
+9. Januar
+9. Januar
+
+Eingefügt durch Ziff. II der V des BLW vom 11. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6511).
+
+5
+
+916.310.31
+
+Landwirtschaft
+
+4. Schafzucht (ohne Milchschafzucht)
+
+Herdebuchtiere
+
+Stichtag
+
+Gesuchsfrist
+
+1. Mai
+
+15. Juni
+
+Stichtag/Referenzperiode
+
+Gesuchsfrist
+
+1. Mai
+
+15. Juni
+
+1. Dezember bis 30. November
+1. Dezember bis 30. November
+
+15. Dezember
+15. Dezember
+
+Stichtag
+
+Gesuchsfrist
+
+31. August
+
+30. September
+
+5. Ziegen- und Milchschafzucht
+
+Herdebuchtiere und Nichtherdebuchtiere
+in Herdebuchbeständen
+Milchleistungsprüfungen
+Aufzuchtleistungsprüfungen Ziegen
+
+6. Neuweltkamelidenzucht
+
+Herdebuchtiere
+
+7. Erhaltungsmassnahmen für Schweizer Rassen
+
+Erhaltung der Freibergerrasse
+Abrechnungen Projekte zur Erhaltung
+von Schweizer Rassen
+
+6
+
+Referenzperiode
+
+Gesuchsfrist
+
+1. Dezember bis 30. November
+1. Dezember bis 30. November
+
+15. Dezember
+15. Dezember
