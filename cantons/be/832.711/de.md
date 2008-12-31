@@ -1,398 +1,328 @@
 ---
 jurisdiction: "BE"
 number: "832.711"
-title: "Kinderzulagenverordnung"
+title: "Verordnung über die Familienzulagen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104004/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19996"
 format: "pdf"
 ---
 
 832.711
-28. April 1961
+17. September 2008
 
-Kinderzulagenverordnung (KZV) [Fassung vom 27. 10. 1993]
+Verordnung
+über die Familienzulagen (KFamZV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 1 Absatz 4 und Artikel 35 Absatz 2 des Gesetzes vom 5. März 1961 über
-Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer [BSG 832.71], [Fassung vom 27. 10. 1993]
-auf Antrag der Direktion der Volkswirtschaft,
+gestützt auf Artikel 7 Absatz 2, Artikel 8 Absatz 2, Artikel 10 Absatz 5, Artikel 16 Absatz 1, Artikel 29 und
+31 Absatz 4 des Gesetzes vom 11. Juni 2008 über die Familienzulagen (Familienzulagengesetz,
+KFamZG) [BSG 832.71],
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
-I. Geltungsbereich
-1. Erfassung und Kassenzugehörigkeit
+1. Allgemeine Bestimmungen
+1.1 Familienzulagen
 Art. 1
-Betriebsstätte
-Betriebsstätte im Sinne von Artikel 3 des Gesetzes ist eine Einrichtung, in der, wenn auch in beschränkter
-Dauer, eine gewerbliche, industrielle oder kaufmännische Tätigkeit ausgeübt wird.
+Geltendmachung des Anspruchs
+1 Arbeitnehmerinnen und Arbeitnehmer AHV-beitragspflichtiger Arbeitgeber haben ihren Anspruch auf
+
+Familienzulagen beim Arbeitgeber oder bei der Familienausgleichskasse, der ihr Arbeitgeber
+angeschlossen ist, geltend zu machen.
+2 Selbstständigerwerbende haben ihren Anspruch auf Familienzulagen bei der Familienausgleichskasse,
+
+der sie angeschlossen sind, geltend zu machen.
+3 Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger Arbeitgeber und Nichterwerbstätige
+
+haben ihren Anspruch auf Familienzulagen bei der Familienausgleichskasse des Kantons Bern oder bei
+der AHV-Zweigstelle an ihrem Wohnsitz geltend zu machen.
 Art. 2
-... [Aufgehoben am 27. 10. 1993]
+Abrechnung mit der Familienausgleichskasse und mit den Arbeitnehmerinnen und Arbeitnehmern
+1 Arbeitgeber, Selbstständigerwerbende und Arbeitnehmerinnen und Arbeitnehmer nicht AHV-
+
+beitragspflichtiger Arbeitgeber rechnen mit der Familienausgleichskasse, der sie angeschlossen sind,
+periodisch über die Familienzulagen ab.
+2 Die Arbeitgeber rechnen mit ihren Arbeitnehmerinnen und Arbeitnehmern deren allfälligen Beiträge für
+
+freiwillige Leistungen (Art. 16 Abs. 3 Bst. d KFamZG [BSG 832.71]) monatlich ab.
+1.2 Anschlusspflicht an eine Familienausgleichskasse
 Art. 3
-Örtliche Zuständigkeit und Anschlusspflicht
-1 Die in Artikel 3 des Gesetzes erwähnten Arbeitgeber haben sich innert drei Monaten seit Beginn ihrer
+1 Arbeitgeber und Selbstständigerwerbende haben sich innert drei Monaten, seit sie der Zulagenordnung
 
-Beitragspflicht bei der AHV-Zweigstelle [Fassung vom 27. 3. 2002] ihres Wohn- oder Geschäftssitzes zu
-melden und sich zuhanden der kantonalen Familienausgleichskasse darüber auszuweisen, dass sie
-a
+des Kantons Bern unterstehen, einer Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a oder c
+des Bundesgesetzes vom 24. März 2006 über die Familienzulagen (FamZG) [SR 836.2] anzuschliessen
+oder sich bei der Familienausgleichskasse des Kantons Bern oder bei der AHV-Zweigstelle am Ort ihres
+Geschäftssitzes, ihrer Zweigniederlassung oder ihrer Betriebsstätte anzumelden.
+2 Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger Arbeitgeber haben sich innert drei
 
-nach Artikel 5 oder 6 des Gesetzes von der Anschlusspflicht an eine Familienausgleichskasse
-befreit sind, oder
+Monaten, seit sie der Zulagenordnung des Kantons Bern unterstehen, bei der Familienausgleichskasse
+des Kantons Bern oder bei der AHV-Zweigstelle an ihrem Wohnsitz anzumelden.
+3 Erfolgt keine Anmeldung nach Absatz 1 oder 2 oder keine Meldung nach Artikel 12 Absatz 2 Buchstabe
 
-b
-
-einer anerkannten privaten Familienausgleichskasse (Art. 17 des Gesetzes) angeschlossen sind,
-oder dass
-
-c
-
-ihre Arbeitnehmer aufgrund der Gesetzgebung eines andern Kantons anspruchsberechtigt sind.
-
-2 Die Meldungen gemäss Absatz 1 Buchstaben a und b können ebenfalls durch die beruflichen
-
-Organisationen oder die privaten Ausgleichskassen für die diesen angeschlossenen Mitglieder gesamthaft
-an die kantonale Familienausgleichskasse erfolgen.
-3 Arbeitgeber, die diesen Nachweis nicht erbringen können, werden nach Artikel 11 des Gesetzes der
-
-kantonalen Familienausgleichskasse angeschlossen.
-4 ... [Aufgehoben am 21. 9. 2005]
-5 Die Arbeitgeber sind verpflichtet, allfällige Änderungen des Wohn-oder Geschäftssitzes, der
-
-Kassenzugehörigkeit sowie den Widerruf der Befreiung usw. der örtlich zuständigen AHV-Zweigstelle
-[Fassung vom 27. 3. 2002] zu melden.
-2. Befreiung von der Anschlusspflicht
+b, wird der Arbeitgeber oder die der Zulagenordnung unterstellte Person rückwirkend auf den Zeitpunkt, ab
+dem er oder sie der Zulagenordnung des Kantons Bern unterstellt ist, der Familienausgleichskasse des
+Kantons Bern angeschlossen.
+2. Familienausgleichskassen
+2.1. Familienausgleichskassen im Sinne von Artikel 14 Buchstaben a und c FamZG
 Art. 4
-Gemischt-wirtschaftliche und andere Unternehmungen von erheblicher Bedeutung
-1 Gemischtwirtschaftliche Unternehmungen im Sinne von Artikel 5 des Gesetzes sind privatrechtlich
 
-organisierte Betriebe und Anstalten, die wichtige öffentliche Interessen wahrnehmen und an denen die
-öffentliche Hand in erheblicher Weise finanziell oder durch Vertreter in ihrer Verwaltung beteiligt ist.
-2 Eine Unternehmung von erheblicher Bedeutung mit ausgebauter Besoldungsordnung ist gegeben, wenn
+Reglement
+1 Familienausgleichskassen im Sinne von Artikel 14 Buchstaben a und c FamZG [SR 836.2] haben im
 
-sie in ihrem Betrieb eine generelle Ordnung der Löhne und Besoldungen anwendet, die schriftlich und
-unter Mitwirkung des Personals aufgestellt worden ist und den Arbeitnehmern ausgehändigt wird, sofern
-sie
-
+Reglement zu regeln:
 a
 
-im Verlaufe eines Geschäftsjahres im Kanton Bern mindestens 500 Arbeitnehmer beschäftigt,
-oder sich
+ihren Sitz,
 
 b
 
-im Verlaufe eines Geschäftsjahres im Kanton Bern mindestens über eine der AHV-Beitragspflicht
-unterliegende Lohnsumme von 10 000 000 Franken [Fassung vom 27. 10. 1993] ausweist.
-
-3 Wird in einer Unternehmung mit einer Mehrzahl von Arbeitnehmern eine überbetriebliche
-
-Besoldungsordnung, die für einen ganzen Berufszweig mit mindestens 2000 Arbeitnehmern im Kanton
-Bern aufgestellt worden ist, angewendet, so kann sie auch ohne die in Absatz 2 Buchstaben a und b
-enthaltenen Voraussetzungen als Unternehmung von erheblicher Bedeutung anerkannt werden.
-Art. 5
-Gesamtarbeitsvertrag und ähnliche kollektive Vereinbarungen
-1 Gesamtarbeitsverträge sind Vereinbarungen zwischen Arbeitgeberverbänden oder einzelnen
-
-Arbeitgebern und einem oder mehreren Arbeitnehmerverbänden über die Arbeitsverhältnisse im Sinn von
-Artikel 356 des Schweizerischen Obligationenrechts [SR 220] in der Fassung vom 25. Juni 1971 [Fassung
-vom 27. 10. 1993], wobei auf der Arbeitnehmerseite eine überbetriebliche Organisation beteiligt sein muss.
-2 Einem Gesamtarbeitsvertrag kann eine ähnliche kollektive Vereinbarung über die Arbeitsverhältnisse
-
-dann gleichgestellt werden, wenn auf beiden Seiten überbetriebliche Organisationen beteiligt sind, die für
-die Einhaltung des Abkommens durch ihre Mitglieder sorgen.
-Art. 6
-Befreiungsgesuch
-1 Die Befreiung von der gesetzlichen Anschlusspflicht an eine Familienausgleichskasse in Anwendung der
-
-Artikel 5 und 6 des Gesetzes erfolgt auf schriftliches und begründetes Gesuch hin in der Regel auf Beginn
-eines Kalenderjahres.
-2 Die Gesuche sind bis spätestens Ende September des Vorjahres beim Amt für Sozialversicherung und
-
-Stiftungsaufsicht [Fassung vom 27. 10. 1993] einzureichen:
-a
-
-durch den Arbeitgeber bei Unternehmungen mit ausgebauten Besoldungsordnungen (Art. 5 des
-Gesetzes), und
-
-b
-
-durch die Vertragsparteien gemeinsam bei Gesamtarbeitsverträgen und ähnlichen kollektiven
-Vereinbarungen (Art. 6 des Gesetzes).
-
-3 Die Gesuchsteller haben nachzuweisen, dass die gesetzlichen Voraussetzungen der Befreiung erfüllt
-
-sind; die massgebenden Unterlagen sind beim Amt für Sozialversicherung und Stiftungsaufsicht [Fassung
-vom 27. 10. 1993] zu hinterlegen.
-4 Für die Ausdehnung der nachgesuchten Befreiung auf die in Artikel 6 Absatz 5 des Gesetzes genannten
-
-Arbeitsverhältnisse haben die Gesuchsteller zudem beizubringen:
-a
-
-ein Zusatzabkommen, wonach diese Arbeitsverhältnisse hinsichtlich Kinderzulagen in die
-Regelung des Gesamtarbeitsvertrages oder des kollektiven Abkommens einbezogen sind, oder
-
-b
-
-eine schriftliche Erklärung des Arbeitgebers und des Arbeitnehmers, dass sie sich mit
-Zustimmung der Vertragsparteien dem Gesamtarbeitsvertrag oder dem kollektiven Abkommen in
-bezug auf die Kinderzulagen anschliessen (Art. 356b OR [SR 220]) [Fassung vom 27. 10. 1993] ,
-oder
+die Organisation der Familienausgleichskasse,
 
 c
 
-eine schriftliche Erklärung des Arbeitgebers, wonach er diesen Arbeitnehmern die im
-Gesamtarbeitsvertrage oder kollektiven Abkommen festgelegten Kinderzulagen ebenfalls
-ausrichte.
-
-Art. 7
-Melde- und Auskunftspflicht
-1 Jede Änderung der Verhältnisse, aufgrund welcher ein Arbeitgeber von der Anschlusspflicht befreit
-
-wurde, ist durch ihn (Art. 5 des Gesetzes) oder durch die Vertragsparteien, die das Gesuch zur Befreiung
-unterzeichnet haben (Art. 6 des Gesetzes) unverzüglich dem Amt für Sozialversicherung und
-Stiftungsaufsicht [Fassung vom 27. 10. 1993] zu melden.
-2 Alle von der Anschlusspflicht befreiten Arbeitgeber sind ferner verpflichtet, auf Verlangen dem Amt für
-
-Sozialversicherung und Stiftungsaufsicht [Fassung vom 27. 10. 1993] Auskunft über die
-Kinderzulagenregelung in ihrem Betrieb zu erteilen.
-
-Art. 8 [Fassung vom 27. 3. 2002]
-Verzicht auf die Befreiung
-Ein Verzicht des Arbeitgebers auf die gemäss Artikel 5 und 6 KZG [BSG 832.71] verfügte Befreiung von
-der Anschlusspflicht kann auf Ende des Kalenderjahres durch schriftliche Mitteilung bis zum 30.
-September an das Amt für Sozialversicherung und Stiftungsaufsicht erfolgen.
-Art. 9
-... [Aufgehoben am 27. 10. 1993]
-II. Kinderzulagen
-Art. 10
-Geltendmachung des Anspruches
-1 Der Anspruch auf Kinderzulagen wird vom Arbeitnehmer in der Regel durch Einreichen eines
-
-ausgefüllten Anmeldeformulars beim Arbeitgeber oder bei der Familienausgleichskasse, welcher der
-Arbeitgeber angehört, geltend gemacht.
-2 Sofern der Arbeitnehmer seinen Anspruch nicht selber geltend macht, kann die Anmeldung durch den
-
-andern Elternteil, den gesetzlichen Vertreter sowie die Person oder Fürsorgestelle, die für das Kind sorgt,
-erfolgen.
-Art. 11
-Auskunfts- und Meldepflicht des Arbeitnehmers
-Wer Kinderzulagen beansprucht, hat dem Arbeitgeber oder den zuständigen Kassenorganen über alle für
-die Ausrichtung der Zulagen massgebenden Verhältnisse wahrheitsgetreu Auskunft zu geben, ihnen jede
-Veränderung unverzüglich anzuzeigen und seinen Anspruch auf Verlangen durch entsprechende
-Ausweise zu belegen.
-Art. 12
-Auskunftspflicht des Arbeitgebers
-1 Der Arbeitgeber ist verpflichtet, seinen Arbeitnehmern über die Familienausgleichskasse, der er
-
-angehört, sowie über deren Kinderzulagenregelung und das Bezugsverfahren Auskunft zu geben.
-2 Er hat der zuständigen Familienausgleichskasse alle für die ordnungsgemässe Durchführung des
-
-Gesetzes notwendigen Angaben zu machen und die erforderlichen Bescheinigungen über das
-Dienstverhältnis des Arbeitnehmers, der Kinderzulagen beansprucht, auszustellen.
-Art. 12a [Eingefügt am 27. 10. 1993]
-Höhe der Zulage [Fassung vom 25. 10. 2000]
-1 Die Kinderzulage beträgt 160 Franken pro Monat für Kinder bis zu 12 Jahren und 190 Franken pro
-
-Monat für Kinder ab 12 Jahren.
-2 Der Anspruch auf eine erhöhte Kinderzulage entsteht am ersten Tag des Monats, in dem das zwölfte
-
-Altersjahr vollendet wird. [Entspricht dem bisherigen Absatz 1]
-Art. 13 [Fassung vom 27. 10. 1993]
-Teilzeitarbeit im allgemeinen
-1 Beträgt die Arbeitszeit bei branchenüblichem Lohn mindestens 80 Stunden im Monat, besteht Anspruch
-
-auf eine ganze Kinderzulage.
-2 Beträgt die Arbeitszeit weniger als 80 Stunden im Monat, ist die Kinderzulage nach dem Stundenansatz
-
-zu berechnen. Der Stundenansatz stellt den achtzigsten Teil einer ganzen Kinderzulage dar.
-Art. 13a [Eingefügt am 27. 10. 1993]
-Teilzeitarbeit von Alleinerziehenden
-1 Alleinerziehende, deren Arbeitszeit mindestens 40 Stunden im Monat beträgt und die einen
-
-branchenüblichen Lohn beziehen, haben Anspruch auf eine ganze Kinderzulage.
-2 Als Alleinerziehende gelten:
-
-a
-
-Verwitwete,
-
-b
-
-Geschiedene,
-
-c
-
-gerichtlich Getrennte,
+die Arten von Zulagen und die Grundsätze ihrer Bemessung,
 
 d
 
-Ledige,
+die Grundsätze, nach denen die Beiträge erhoben werden,
 
 e
 
-Ehegatten von Invaliden.
+die Kassenrevision,
 
-3 Beträgt die Arbeitszeit weniger als 40 Stunden im Monat, ist die Kinderzulage nach dem Stundenansatz
+f
 
-zu berechnen. Der Stundenansatz stellt den vierzigsten Teil einer ganzen Kinderzulage dar.
-Art. 13b [Eingefügt am 27. 10. 1993]
-Kurzarbeit
-Bei Kurzarbeit besteht Anspruch auf diejenige Kinderzulage, welche ohne Anordnung von Kurzarbeit zur
-Ausrichtung gelangen würde.
-Art. 14
-Auszahlung der Kinderzulagen
-1 Die Familienausgleichskassen sind befugt zu bestimmen, ob der Arbeitgeber oder die Kasse die
+die Arbeitgeberkontrolle.
 
-Kinderzulagen auszahlt. Erfolgt die Auszahlung durch den Arbeitgeber, so hat dieser der Ausgleichskasse
-auf Verlangen die Empfangsbestätigungen der Arbeitnehmer einzureichen.
-2 Die Kinderzulage wird auf Monatsende fällig, sofern sie nicht schon vorher mit dem Lohn zusammen
+2 Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a FamZG weisen im Reglement zudem
 
-ausbezahlt wird.
-3 Wird sie gleichzeitig mit dem Lohn ausbezahlt, so ist sie ziffernmässig gesondert aufzuführen. Wird sie
+ihre Rechtsform aus.
+Art. 5
+Anerkennung
+1 Die Familienausgleichskasse einer beruflichen oder zwischenberuflichen Organisation, die sich im
 
-nicht mit dem Lohn ausbezahlt, so ist sie dem Berechtigten in der Regel monatlich gebührenfrei durch die
-Post anzuweisen oder persönlich auszuzahlen.
-III. Familienausgleichskassen
-Art. 15
-Abrechnung mit der Familienausgleichskasse
-Die nicht von der Anschlusspflicht befreiten Arbeitgeber haben über die geschuldeten Beiträge und die
-ausbezahlten Kinderzulagen mit der zuständigen Familienausgleichskasse periodisch abzurechnen.
-Art. 16
-Kassenwechsel
-1 Der Wechsel in der Mitgliedschaft zwischen Familienausgleichskassen ist jährlich auf den 1. Januar
+Kanton Bern als Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a FamZG [SR 836.2]
+anerkennen lassen will, muss die in Artikel 8 Absatz 1 KFamZG [BSG 832.71] genannten Voraussetzungen
+erfüllen. Zudem müssen die der Familienausgleichskasse angeschlossenen Arbeitgeber im Kanton Bern
+mindestens 500 Arbeitnehmerinnen und Arbeitnehmer beschäftigen.
+2 Das schriftliche Anerkennungsgesuch ist beim Amt für Sozialversicherung und Stiftungsaufsicht mit
 
-zulässig. Die Übertritte sind jeweils bis am 30. September zu melden. Die bisherige Kasse erstattet der
-neuen und der Familienausgleichskasse des Kantons Bern innert Monatsfrist Meldung.
-2 Die Familienausgleichskasse des Kantons Bern ist befugt, über das Meldewesen der anerkannten
+folgenden Unterlagen einzureichen:
+a
 
-Familienausgleichskassen verbindliche Weisungen zu erlassen.
-1. Kantonale Familienausgleichskasse
-Art. 17 [Fassung vom 27. 3. 2002]
-Verbindungsstelle
-1 Die Verbindungsstelle ist zuständig für Auskunftsbegehren aus dem EU- und EFTA-Raum sowie für die
+dem Reglement,
 
-Rückforderung von zu Unrecht ausbezahlten Kinderzulagen. [Fassung vom 23. 10. 2002]
-2 Verbindungsstelle des Kantons Bern ist das Amt für Sozialversicherung und Stiftungsaufsicht des
+b
 
-Kantons Bern (ASVS).
-Art. 17a [Eingefügt am 27. 3. 2002]
+dem Nachweis, dass die Voraussetzungen von Absatz 1 und Artikel 8 Absatz 1 Buchstabe a
+KFamZG erfüllt sind.
+
+3 Das Anerkennungsgesuch ist bis zum 31. August des vorangehenden Jahres beim Amt für
+
+Sozialversicherung und Stiftungsaufsicht einzureichen.
+Art. 6
+Anmeldung
+1 Familienausgleichskassen im Sinne von Artikel 14 Buchstabe c FamZG [SR 836.2] haben mit der
+
+Anmeldung dem Amt für Sozialversicherung und Stiftungsaufsicht folgende Unterlagen einzureichen:
+a
+
+das Reglement,
+
+b
+
+die Bewilligung des Bundes zum Vollzug der Familienzulagenordnung als übertragene Aufgabe.
+
+2 Die Anmeldung ist bis zum 31. August des vorangehenden Jahres beim Amt für Sozialversicherung und
+
+Stiftungsaufsicht einzureichen.
+Art. 7
+Zeitpunkt der Anerkennung und der Zulassung
+Die Anerkennung von Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a FamZG [SR 836.2]
+und die Zulassung zum Vollzug der Zulagenordnung im Kanton Bern für Familienausgleichskassen im
+Sinne von Artikel 14 Buchstabe c FamZG erfolgen auf den Beginn eines Kalenderjahres.
+Art. 8
+Verzicht auf die Anerkennung und Zulassung
+1 Familienausgleichskassen im Sinne von Artikel 14 Buchstaben a und c FamZG [SR 836.2] können nur
+
+auf das Ende eines Kalenderjahres auf die Anerkennung oder die Zulassung zum Vollzug der
+Zulagenordnung im Kanton Bern verzichten.
+2 Der Verzicht ist dem Amt für Sozialversicherung und Stiftungsaufsicht bis zum 31. August mitzuteilen.
+
+Art. 9
+
+Kassenzusammenschluss und -auflösung
+1 Soll eine Familienausgleichskasse aufgelöst werden, verlangt das Amt für Sozialversicherung und
+
+Stiftungsaufsicht von den Trägern dieser Kasse eine schriftliche Garantieerklärung oder von der
+aufzulösenden Familienausgleichskasse die Sicherstellung eines angemessenen Teils der Reserven zur
+Deckung allfälliger Familienzulagenforderungen bis zum Ablauf der Verjährungsfrist der Ansprüche auf
+Familienzulagen.
+2 Gibt die Familienausgleichskasse, welche die finanziellen Verpflichtungen und die der aufzulösenden
+
+Familienausgleichskasse angeschlossenen Arbeitgeber und Selbstständigerwerbenden übernimmt, eine
+schriftliche Garantieerklärung ab, so kann auf Massnahmen nach Absatz 1 verzichtet werden.
+3 Eine Familienausgleichskasse wird vom Amt für Sozialversicherung und Stiftungsaufsicht in der Regel
+
+auf Ende eines Kalenderjahres aufgelöst.
+4 Wurde ein angemessener Teil der Reserven zur Deckung allfälliger Familienzulagenforderungen im
+
+Sinne von Absatz 1 sichergestellt, so wird die Familienausgleichskasse nach Ablauf der Verjährungsfrist
+der Familienzulagen vom Amt für Sozialversicherung und Stiftungsaufsicht aufgelöst.
+5 Ein allfälliger Liquidationsüberschuss geht an die Familienausgleichkassen, denen sich die bisher der
+
+aufgelösten Familienausgleichskassen angeschlossenen Arbeitgeber und Selbstständigerwerbenden neu
+anschliessen.
+2.2 Familienausgleichskasse des Kantons Bern
+Art. 10
 AHV-Zweigstellen
-Die AHV-Zweigstellen wirken beim Vollzug des KZG mit. Ihre Aufgaben richten sich sinngemäss nach der
-Einführungsgesetzgebung zum Bundesgesetz vom 20. Dezember 1946 über die Alters- und
-Hinterlassenenversicherung [SR 831.10]. Die Ausgleichskasse des Kantons Bern trifft die erforderlichen
-Anforderungen und erteilt den Gemeinden und AHV-Zweigstellen die nötigen Weisungen.
+1 Die Mitwirkung der AHV-Zweigstellen richtet sich sinngemäss nach der Einführungsgesetzgebung zur
 
-Art. 18
-Organe der kantonalen Familienausgleichskasse
-Die Organe der Ausgleichskasse des Kantons Bern handeln bei der Erfüllung der Aufgaben aus dem
-Gesetz über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer [BSG 832.71] als Organe und unter
-dem Namen der kantonalen Familienausgleichskasse.
-Art. 19
-Rechnungsführung Geschäftsjahr
-Die kantonale Familienausgleichskasse führt eine eigene Rechnung. Als Geschäftsjahr gilt das für die
-Ausgleichskasse der eidgenössischen Alters- und Hinterlassenenversicherung vorgeschriebene
-Rechnungsjahr.
-Art. 20
+AHV und der Verordnung vom 4. November 1998 über die Ausgleichskasse des Kantons Bern und ihre
+Zweigstellen (AKBV) [BSG 841.111].
+2 Die Ausgleichskasse des Kantons Bern erteilt den Gemeinden und AHV-Zweigstellen die
+
+entsprechenden Weisungen.
+Art. 11
 Kostenersatz
-1 Die kantonale Familienausgleichskasse leistet der Ausgleichskasse des Kantons Bern eine Vergütung
-
-nach Massgabe der Beanspruchung für die Besorgung ihrer Geschäfte. [Fassung vom 27.10.1993]
-2 Die Kostenvergütung wird vom Regierungsrat auf Antrag der Justiz-, Gemeinde- und Kirchendirektion
-
-[Fassung vom 27.10.1993] festgesetzt.
-
-2. Private Familienausgleichskassen
-Art. 21
-Anerkennungsgesuch
-1 Arbeitgeber oder Arbeitgeberorganisationen, die eine private Familienausgleichskasse errichten wollen,
-
-sowie bereits vor Inkrafttreten des Gesetzes bestehende Familienausgleichskassen, welche die
-Anerkennung begehren, haben dem Amt für Sozialversicherung und Stiftungsaufsicht [Fassung vom 27. 10.
-1993] ein schriftliches Gesuch einzureichen. Darin ist der Nachweis zu erbringen, dass insbesondere die
-Voraussetzungen nach Artikel 17, 18 und 20 des Gesetzes für die Anerkennung erfüllt sind; die
-massgebenden Unterlagen sind beim Amt für Sozialversicherung und Stiftungsaufsicht [Fassung vom 27.
-10. 1993] zu hinterlegen.
-2 Hat eine private Familienausgleichskasse ihren Sitz ausserhalb des Kantons Bern, so hat sie zudem
-
-ihrem Gesuch die ausdrückliche Erklärung beizulegen, dass sie sich dem bernischen Gesetz über
-Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer [BSG 832.71] und den dazugehörigen
-Vollzugserlassen unterstellt und die Zuständigkeit der bernischen Verwaltungs- und Gerichtsbehörden
-anerkennt. Sie hat ferner ein Zustellungsdomizil für alle amtlichen und gerichtlichen Mitteilungen und
-Vorladungen im Kanton Bern zu bezeichnen (Art. 20 Bst. b des Gesetzes).
-3 Die Anerkennung erfolgt auf den Beginn eines Kalenderjahres. Das Gesuch ist bis zum 30. September
-
-des vorangehenden Jahres zu stellen.
-Art. 22
-Verzicht auf die Anerkennung
-1 Eine Familienausgleichskasse kann nur auf das Ende eines Kalenderjahres auf die Anerkennung
-
-verzichten. Der Verzicht ist dem Amt für Sozialversicherung und Stiftungsaufsicht [Fassung vom 27. 10.
-1993] bis zum 30. September anzuzeigen.
-2 Die Kasse darf frühestens auf den Zeitpunkt des Wegfalles der Anerkennung aufgelöst werden.
-
-Art. 23
-Entzug der Anerkennung
-Die Anerkennung wird einer Familienausgleichskasse beim Vorliegen wichtiger Gründe entzogen,
-insbesondere, wenn die Voraussetzungen, unter denen sie erfolgte, nicht mehr erfüllt sind, oder wenn die
-Kasse festgestellte Mängel nach vorangegangener Mahnung nicht behebt.
-Art. 24
-... [Aufgehoben am 27. 10. 1993]
-Art. 25
-
-Haftung
-Mit der Anerkennung einer privaten Familienausgleichskasse übernimmt der Staat Bern weder Gewähr für
-die Geschäftsführung noch die Haftung für ihre Verbindlichkeiten.
-Art. 26
-Meldepflicht
-Die anerkannten Familienausgleichskassen haben dem Amt für Sozialversicherung und Stiftungsaufsicht
-[Fassung vom 27. 10. 1993] jede Änderung der Verhältnisse, aufgrund welcher die Anerkennung erfolgte,
-
-innerhalb Monatsfrist schriftlich zu melden.
-Art. 27
+Die Familienausgleichskasse des Kantons Bern vergütet der Ausgleichskasse des Kantons Bern den
+Verwaltungsaufwand, der dieser durch den Vollzug der Zulagenordnung entstanden ist.
+2.3 Gemeinsame Bestimmungen
+Art. 12
 Mitgliederregister
-1 Die anerkannten Familienausgleichskassen führen ein Verzeichnis der ihnen angeschlossenen
+1 Die Familienausgleichskassen führen ein Verzeichnis der ihnen angeschlossenen Arbeitgeber und
 
-Arbeitgeber, die dem Gesetz über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer [BSG 832.71]
-unterstehen.
-2 Sie sind verpflichtet, der kantonalen Familienausgleichskasse innert Monatsfrist nach Aufnahme des
+Selbstständigerwerbenden.
+2 Familienausgleichskassen im Sinne von Artikel 14 Buchstaben a und c FamZG [SR 836.2] melden der
 
-Betriebes ihre dem Gesetz über Kinderzulagen für Arbeitnehmer unterstehenden Mitglieder auf amtlichem
-Formular zu melden und in der Folge alle Mutationen mit Angabe des Eintritts- oder Austrittsdatums
-innerhalb Monatsfrist mitzuteilen.
-Art. 28
-... [Aufgehoben am 27. 10. 1993]
-V. Schlussbestimmungen
-Art. 29
+Familienausgleichskasse des Kantons Bern
+a
+
+innert 30 Tagen seit Aufnahme ihrer Geschäftstätigkeit die ihr angeschlossenen Arbeitgeber und
+Selbstständigerwerbenden,
+
+b
+
+alle Mutationen, mit Angabe des Eintritts- und allfälligen Austrittsdatums, innert 30 Tagen seit
+Erhalt der Mitteilung des Arbeitgebers oder Selbstständigerwerbenden.
+
+3 Die Familienausgleichskasse des Kantons Bern kann über das Meldeverfahren der
+
+Familienausgleichskassen (Abs. 2) Weisungen erlassen.
+Art. 13
+Berichterstattung
+1 Die Familienausgleichskassen weisen die im Kanton Bern für die obligatorischen und freiwilligen
+
+Leistungen je vereinnahmten Beiträge und je ausbezahlten Familienzulagen besonders aus.
+2 Familienausgleichskassen, die in mehreren Kantonen tätig sind, können die in Absatz 1 verlangten
+
+Angaben auch ohne besondere Rechnung ausweisen. Die übrigen Einnahmen und Ausgaben sowie die
+Schwankungsreserve sind dem Kanton Bern im Verhältnis zu den insgesamt ausbezahlten
+
+Familienzulagen zuzuordnen.
+3 Die Familienausgleichskassen reichen den Nachweis, dass die Jahresrechnung von ihrem dafür
+
+zuständigen Organ genehmigt wurde, dem Amt für Sozialversicherung und Stiftungsaufsicht innert 60
+Tagen seit Genehmigung ein.
+4 Als statistischer Anhang (Art. 18 Bst. a KFamZG [SR 836.2]) ist der Datenkatalog «Statistische Angaben
+
+über die Familienzulagen ausserhalb der Landwirtschaft» des Bundesamtes für Sozialversicherungen
+ausgefüllt dem Amt für Sozialversicherung und Stiftungsaufsicht einzureichen.
+Art. 14
+Kassenwechsel
+1 Der Wechsel der Kassenzugehörigkeit ist jährlich auf den 1. Januar zulässig.
+2 Die Familienausgleichskasse, die ein Mitglied einer andern Familienausgleichskasse übernimmt, hat den
+
+Kassenwechsel bis am 31. August des vorangehenden Jahres der bisherigen Familienausgleichskasse zu
+melden.
+3 Die Familienausgleichskasse des Kantons Bern kann über das Meldeverfahren der
+
+Familienausgleichskassen (Abs. 2) Weisungen erlassen.
+3. Vollzug
+Art. 15
+Familienzulagenkommission
+1 Die Familienzulagenkommission tritt auf Einladung des Amtes für Sozialversicherung und
+
+Stiftungsaufsicht zusammen oder wenn mindestens die Hälfte der Mitglieder die Einberufung einer Sitzung
+verlangt.
+2 Eine Vertreterin oder ein Vertreter des Amtes für Sozialversicherung und Stiftungsaufsicht nimmt von
+
+Amtes wegen an den Kommissionssitzungen mit beratender Stimme teil.
+3 Das Sekretariat wird vom Amt für Sozialversicherung und Stiftungsaufsicht geführt.
+4 Im Übrigen konstituiert sich die Kommission selbst.
+
+4. Übergangsbestimmungen
+Art. 16
+Anschluss an eine Familienausgleichskasse
+1 Arbeitgeber, die bis am 31. Dezember 2008 von der Anschlusspflicht an eine Familienausgleichskasse
+
+befreit oder der Kinderzulagenordnung nicht unterstellt sind, sowie Selbstständigerwerbende haben sich
+bis am 31. März 2009 einer Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a oder c FamZG
+[SR 836.2] rückwirkend auf den 1. Januar 2009 anzuschliessen oder sich bis am 31. März 2009 bei der
+Familienausgleichskasse des Kantons Bern oder bei der AHV-Zweigstelle am Ort ihres Geschäftssitzes,
+ihrer Zweigniederlassung oder ihrer Betriebsstätte anzumelden.
+2 Arbeitgeber und Selbstständigerwerbende, die keiner Verpflichtung gemäss Absatz 1 nachkommen,
+
+werden der Familienausgleichskasse des Kantons Bern rückwirkend auf den 1. Januar 2009
+angeschlossen.
+Art. 17
+Bestehende Familienausgleichskassen
+Unter dem bisherigen Recht bestehende Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a
+FamZG [SR 836.2] behalten ihre Anerkennung und Familienausgleichskassen im Sinne von Artikel 14
+Buchstabe c FamZG behalten ihre Zulassung zum Vollzug der Zulagenordnung im Kanton Bern, wenn sie
+die Anforderungen von Artikel 8 Absatz 1 KFamZG erfüllen und ihre aufgrund der neuen Gesetzgebung
+notwendigen Reglementsänderungen dem Amt für Sozialversicherung und Stiftungsaufsicht bis zum 30.
+Juni 2009 einreichen.
+Art. 18
+Neue Familienausgleichskassen
+Eine Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a oder c FamZG, die ihre Tätigkeit am
+1. Januar 2009 aufnehmen will, hat ihr Anerkennungsgesuch (Art. 5) oder ihre Anmeldung (Art. 6) bis zum
+
+31. Januar 2009 dem Amt für Sozialversicherung und Stiftungsaufsicht einzureichen.
+Art. 19
+Berichterstattung
+Die unter bisherigem Recht bestehenden Familienausgleichskassen haben für das Geschäftsjahr 2008
+dem Amt für Sozialversicherung und Stiftungsaufsicht den Jahresbericht, die Jahresrechnung, den
+Revisionsbericht und das Statistikblatt des Amtes für Sozialversicherung und Stiftungsaufsicht
+einzureichen.
+5. Schlussbestimmungen
+Art. 20
+Änderung von Erlassen
+Folgende Erlasse werden geändert:
+1. Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-,
+Gemeinde- und Kirchendirektion (Organisationsverordnung JGK; OrV JGK) [BSG 152.221.131]:
+2. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
+(Gebührenverordnung; GebV) [BSG 154.21]:
+3. Verordnung vom 10. September 1980 über Inkassohilfe und Bevorschussung von
+Unterhaltsbeiträgen für Kinder [BSG 213.221]:
+4. Regierungsratsbeschluss Nr. 1793 vom 24. Oktober 2007: Normalarbeitsvertrag für die
+Landwirtschaft (NAV Landwirtschaft) [BSG 222.153.21]:
+5. Regierungsratsbeschluss Nr. 714 vom 25. April 2007: Normalarbeitsvertrag für den Hausdienst
+(NAV Hausdienst) [BSG 222.153.22]:
+6. Regierungsratsbeschluss Nr. 2032 vom 15. November 2006: Normalarbeitsvertrag für den
+Detailhandel (NAV Detailhandel) [BSG 222.153.23]:
+7. Verordnung vom 7. Juni 1995 über das Dienstverhältnis der evangelisch-reformierten
+Lernvikarinnen und Lernvikare [BSG 414.312]:
+8. Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV) [BSG 430.251.0]:
+9. Verordnung vom 4. Juni 1997 über die Anstellung und die Gehälter an den Musikschulen
+(AGMV) [BSG 430.255.1]:
+10. Verordnung vom 4. Mai 2005 über die Angebote zur sozialen Integration (ASIV) [BSG 860.113]:
+Art. 21
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+1. Verordnung vom 28. April 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer
+(KZV) (BSG 832.711),
+2. Verordnung vom 22. September 1982 über die Kinderzulagen an ausländische
+Arbeitnehmerinnen und Arbeitnehmer für Kinder im Ausland (KZVA) (BSG 832.721).
+Art. 22
 Inkrafttreten
-1 Das Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmer [BSG 832.71] und die vorliegende
-
-Vollziehungsverordnung treten auf 1. Oktober 1961 in Kraft. Von diesem Zeitpunkt an werden die Beiträge
-gemäss Artikel 12 Absatz 2 des Gesetzes erhoben.
-2 Die Anspruchsberechtigung der Arbeitnehmer auf Kinderzulagen beginnt am 1. Januar 1962.
-
-Art. 30
-Übergangsbestimmung
-Gesuche um Befreiung von der gesetzlichen Anschlusspflicht an eine anerkannte
-Familienausgleichskasse sowie Gesuche um Anerkennung einer Familienausgleichskasse sind dem
-kantonalen Versicherungsamt bis zum 31. August 1961 einzureichen.
-Bern, 28. April 1961
+Diese Verordnung tritt zusammen mit dem kantonalen Gesetz vom 11. Juni 2008 über die
+Familienzulagen (KFamZG) (BSG 832.71) in Kraft.
+Bern, 17. September 2008
 Im Namen des Regierungsrates
-Der Präsident: Moser
-Der Staatsschreiber: Schneider
+Die Präsidentin: Egger-Jenzer
+Der Staatsschreiber: Nuspliger
+Vom Eidgenössischen Departement des Innern zur Kenntnis genommen am
 Anhang
-28.4.1961 V
-GS 1961/88, in Kraft am 1. 10. 1961
-Änderungen
-27.10.1993 V
-GS 1993/627, in Kraft am 1. 1. 1994
-25.10.2000 V
-BAG 00–111, in Kraft am 1. 1. 2001
-27.3.2002 V
-BAG 02–25, in Kraft am 1. 6. 2002
-23.10.2002 V
 
-BAG 02–83, in Kraft am 1. 1. 2003
-21.9.2005 V
-BAG 05–111, in Kraft am 1. 1. 2006
-Übergangsbestimmungen
-Zweigniederlassungen und Zweigbetriebe eines Arbeitgebers, welche am 31. Dezember 2005 auf Grund
-einer interkantonalen Vereinbarung der Familienausgleichskasse eines anderen Kantons angeschlossen
-sind, müssen ab dem 1. Januar 2007 einer anerkannten privaten oder der kantonalen
-Familienausgleichskasse angeschlossen werden.
+17.9.2008 V
+BAG 08–107, in Kraft am 1. 1. 2009
