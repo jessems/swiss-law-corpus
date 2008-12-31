@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.11"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/112541/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/112544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20854"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2009 – 6
 
 413.11
 §2
@@ -123,7 +123,7 @@ Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2
 414.11
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2009 – 6
 
 413.11
 2
@@ -136,64 +136,62 @@ Er kann Investitions- und Betriebsbeiträge an die von ihm anerkannten
 Einrichtungen gewähren.
 5
 …1)
-§7
+§ 72)
 Rechtspflege
 a) Einsprache
-Einsprache kann erhoben werden
-a) gegen die Notengebung bei der Schulleitung. Der Entscheid der Schulleitung ist endgültig, soweit die angefochtene Note nicht bei der Lehrabschlussprüfung berücksichtigt wird;
-b) gegen die Notengebung bei Lehrabschlussprüfungen bei der Prüfungsleitung;
-c) gegen die Notengebung bei Diplomprüfungen der höheren Fachschulen
-bei der zuständigen Prüfungskommission.
+1
+Gegen Zeugnisnoten, gegen die Notengebung bei Abschlussprüfungen
+sowie gegen alle übrigen Entscheide, die auf Noten basieren, kann Einsprache erhoben werden.
+2
+Der Einspracheentscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die Promotion oder das Qualifikationsverfahren hat.
 
-§8
+§ 82)
 b) Beschwerde
 1
-Gegen Verfügungen des Amts für Berufsbildung, der Lehrabschlussprüfungsleitungen, der Prüfungskommissionen und der Schulleitungen kann
-bei der zuständigen Direktion Beschwerde erhoben werden.
+Gegen Verfügungen und Einspracheentscheide, die nicht endgültig sind,
+kann bei der Volkswirtschaftsdirektion Beschwerde erhoben werden.
 2
-Verfügungen der zuständigen Direktion können beim Verwaltungsgericht angefochten werden.
-3
 Die Notengebung wird nur in Bezug auf Verfahrensfehler und Willkür
 überprüft.
 §9
 c) Zivilrechtliche Streitigkeiten
 Bei Streitigkeiten aus dem Lehrverhältnis hat in allen Fällen vor Einreichung der Klage ein Einigungsversuch vor dem Amt für Berufsbildung stattzufinden.
-
-1)
-
-4
-
-Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 415; GS 29, 219); in Kraft am 1. Aug. 2006.
-
-413.11
 § 10
 Schlussbestimmungen
 a) Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Erlasse aufgehoben, insbesondere:
 a) das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom
-22. Mai 19861);
-b) der Kantonsratsbeschluss betreffend Führung einer Höheren Kaufmännischen Gesamtschule vom 19. Dezember 19962);
+22. Mai 19863);
+Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 415; GS 29, 219); in Kraft am 1. Aug. 2006.
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
+3)
+GS 22, 779
+1)
+2)
+
+4
+
+413.11
+b) der Kantonsratsbeschluss betreffend Führung einer Höheren Kaufmännischen Gesamtschule vom 19. Dezember 19961);
 c) der Kantonsratsbeschluss betreffend Beteiligung des Kantons am Institut
-für Finanzdienstleistungen Zug vom 28. November 19963);
+für Finanzdienstleistungen Zug vom 28. November 19962);
 d) Kantonsratsbeschluss betreffend Beteiligung des Kantons an der Zuger
-Techniker- und Informatikschule vom 19. Dezember 19914);
-e) Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 19905).
+Techniker- und Informatikschule vom 19. Dezember 19913);
+e) Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 19904).
 § 11
 b) Inkrafttreten
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
 Kantonsverfassung. Es tritt am 1. Januar 2002 in Kraft.
 
-GS 22, 779
 GS 25, 509
-3)
 GS 25, 525
-4)
+3)
 GS 23, 915
-5)
+4)
 GS 24, 780
 1)
 2)
 
 5
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2009 – 6
