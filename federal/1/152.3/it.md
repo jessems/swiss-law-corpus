@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Legge federale del 17 dicembre 2004 sul principio di trasparenza dell'amministrazione (Legge sulla trasparenza, LTras)"
 short: "LTras"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul principio di trasparenza dell’amministrazione
 152.3
 
 (Legge sulla trasparenza, LTras)
-del 17 dicembre 2004 (Stato 20 giugno 2006)
+del 17 dicembre 2004 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;
@@ -49,12 +49,28 @@ c.
 
 ai Servizi del Parlamento.
 
-2 La presente legge non si applica alla Banca nazionale svizzera né alla Commis-
+2 La presente legge non si applica alla Banca nazionale svizzera, né all’Autorità
 
-sione federale delle banche.
-3 Il Consiglio federale può escludere dal campo d’applicazione altre unità dell’am-
+federale di vigilanza sui mercati finanziari.4
+3 Il Consiglio federale può escludere dal campo d’applicazione altre unità dell’amministrazione federale nonché altre organizzazioni e persone esterne all’Amministrazione federale, se:
 
-ministrazione federale nonché altre organizzazioni e persone esterne all’Amministrazione federale, se:
+RU 2006 2319
+1
+RS 101
+2
+FF 2003 1783
+3
+RS 172.021
+4
+Nuovo testo giusta il n. 1 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+
+1
+
+152.3
+
+Diritti fondamentali
+
 a.
 
 è necessario per l’adempimento dei compiti loro affidati;
@@ -66,20 +82,6 @@ l’assoggettamento alla presente legge pregiudica la loro competitività; oppur
 c.
 
 i compiti che sono stati loro affidati sono di poca importanza.
-
-RU 2006 2319
-1
-RS 101
-2
-FF 2003 1783
-3
-RS 172.021
-
-1
-
-152.3
-
-Diritti fondamentali
 
 Art. 3
 
@@ -104,7 +106,7 @@ amministrativa di prima istanza.
 
 2 L’accesso ai documenti ufficiali che contengono dati del richiedente è retto dalla
 
-legge federale del 19 giugno 19924 sulla protezione dei dati (LPD).
+legge federale del 19 giugno 19925 sulla protezione dei dati (LPD).
 Art. 4
 
 Riserva di disposizioni speciali
@@ -140,11 +142,18 @@ concernente l’adempimento di un compito pubblico.
 2 Sono considerati ufficiali anche i documenti che possono essere allestiti mediante
 
 un trattamento informatico semplice sulla base di informazioni registrate che soddisfano le condizioni di cui al capoverso 1 lettere b e c.
-3 Non sono considerati ufficiali i documenti:
 
-4
+5
 
 2
+
+RS 235.1
+
+L sulla trasparenza
+
+152.3
+
+3 Non sono considerati ufficiali i documenti:
 
 a.
 
@@ -157,12 +166,6 @@ la cui elaborazione non è terminata; o
 c.
 
 destinati all’uso personale.
-
-RS 235.1
-
-L sulla trasparenza
-
-152.3
 
 Sezione 2: Diritto di accesso ai documenti ufficiali
 Art. 6
@@ -230,15 +233,6 @@ Casi particolari
 1 Non sussiste il diritto di accesso ai documenti ufficiali della procedura di corap-
 
 porto.
-2 I documenti ufficiali possono essere resi accessibili soltanto allorché la decisione
-
-politica o amministrativa per la quale costituiscono la base è stata presa.
-3 Il Consiglio federale può eccezionalmente disporre che documenti ufficiali della
-
-procedura di consultazione degli Uffici non vengano resi accessibili nemmeno dopo
-la decisione.
-4 L’accesso a documenti ufficiali concernenti posizioni relative a negoziati in corso
-o futuri è in ogni caso escluso.
 
 3
 
@@ -246,6 +240,14 @@ o futuri è in ogni caso escluso.
 
 Diritti fondamentali
 
+2 I documenti ufficiali possono essere resi accessibili soltanto allorché la decisione
+politica o amministrativa per la quale costituiscono la base è stata presa.
+3 Il Consiglio federale può eccezionalmente disporre che documenti ufficiali della
+
+procedura di consultazione degli Uffici non vengano resi accessibili nemmeno dopo
+la decisione.
+4 L’accesso a documenti ufficiali concernenti posizioni relative a negoziati in corso
+o futuri è in ogni caso escluso.
 5 L’accesso ai rapporti di valutazione dell’efficienza dell’Amministrazione federale
 
 e dell’efficacia delle sue misure è garantito.
@@ -258,7 +260,7 @@ Protezione dei dati personali
 anonimi prima di essere consultati.
 2 Se la domanda di accesso concerne documenti ufficiali che non possono essere resi
 
-anonimi, si applica l’articolo 19 LPD5. La procedura di accesso è retta dalla presente
+anonimi, si applica l’articolo 19 LPD6. La procedura di accesso è retta dalla presente
 legge.
 
 Sezione 3: Procedura di accesso ai documenti ufficiali
@@ -300,6 +302,16 @@ Diritto di essere consultati
 1 Se la domanda di accesso concerne documenti ufficiali che contengono dati per-
 
 sonali, l’autorità, qualora preveda di accordare l’accesso, consulta la persona interessata e le dà la possibilità di presentare le proprie osservazioni entro dieci giorni.
+6
+
+4
+
+RS 235.1
+
+L sulla trasparenza
+
+152.3
+
 2 L’autorità informa la persona consultata della sua presa di posizione sulla domanda
 
 di accesso.
@@ -310,17 +322,6 @@ Presa di posizione dell’autorità
 1 L’autorità si pronuncia il più presto possibile, ma al più tardi venti giorni dopo la
 
 ricezione della domanda.
-
-5
-
-4
-
-RS 235.1
-
-L sulla trasparenza
-
-152.3
-
 2 Il termine può essere eccezionalmente prorogato di venti giorni se la domanda
 
 concerne documenti voluminosi, complessi o difficili da reperire. È prorogato della
@@ -372,21 +373,9 @@ Decisione
 1 Il richiedente o la persona consultata può chiedere, entro dieci giorni dalla rice-
 
 zione della raccomandazione, l’emanazione di una decisione ai sensi dell’articolo 5
-della legge federale del 20 dicembre 19686 sulla procedura amministrativa.
-2 Per il resto l’autorità pronuncia una decisione se, diversamente da quanto racco-
+della legge federale del 20 dicembre 19687 sulla procedura amministrativa.
 
-mandato:
-
-6
-
-a.
-
-intende limitare, differire o negare il diritto di accesso a un documento ufficiale;
-
-b.
-
-intende accordare il diritto di accesso a un documento ufficiale che contiene
-dati personali.
+7
 
 RS 172.021
 
@@ -396,10 +385,22 @@ RS 172.021
 
 Diritti fondamentali
 
+2 Per il resto l’autorità pronuncia una decisione se, diversamente da quanto racco-
+
+mandato:
+a.
+
+intende limitare, differire o negare il diritto di accesso a un documento ufficiale;
+
+b.
+
+intende accordare il diritto di accesso a un documento ufficiale che contiene
+dati personali.
+
 3 La decisione è pronunciata entro venti giorni dalla ricezione della raccomanda-
 
 zione o dalla ricezione della richiesta di decisione ai sensi del capoverso 1.
-Art. 167
+Art. 168
 
 Ricorso
 
@@ -443,18 +444,24 @@ Art. 18
 Compiti e competenze
 
 Secondo la presente legge, l’Incaricato federale della protezione dei dati e della
-trasparenza (Incaricato), di cui all’articolo 26 LPD8, ha in particolare i compiti e le
+trasparenza (Incaricato), di cui all’articolo 26 LPD9, ha in particolare i compiti e le
 competenze seguenti:
+a.
 
-7
 8
+9
 
 6
 
-a.
-
 dirige la procedura di mediazione (art. 13) ed emana una raccomandazione
 se la mediazione non ha successo (art. 14);
+Nuovo testo giusta il n. 7 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173 32).
+RS 235.1
+
+L sulla trasparenza
+
+152.3
 
 b.
 
@@ -464,15 +471,7 @@ c.
 
 si pronuncia in merito ai progetti di atti legislativi federali e ai provvedimenti federali che concernono in misura considerevole il principio della trasparenza.
 
-Nuovo testo giusta il n. 7 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173 32).
-RS 235.1
-
-L sulla trasparenza
-
 Art. 19
-
-152.3
 
 Valutazione
 
@@ -524,96 +523,105 @@ Disposizione transitoria
 
 La presente legge è applicabile ai documenti ufficiali stilati o ricevuti da un’autorità
 dopo la sua entrata in vigore.
+
+7
+
+152.3
 Art. 24
+
+Diritti fondamentali
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 20069
+Data dell’entrata in vigore: 1° luglio 200610
 
-9
+10
+
+8
 
 DCF del 24 mag. 2006 (RU 2006 2326).
 
-7
+L sulla trasparenza
 
 152.3
-
-Diritti fondamentali
-
 Allegato
 (art. 22)
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
 
-1. Legge federale del 21 marzo 199710 sulle misure per la salvaguardia
+1. Legge federale del 21 marzo 199711 sulle misure per la salvaguardia
 della sicurezza interna
 Art. 18 cpv. 1–4
-...
+…
 
-2. Organizzazione giudiziaria del 16 dicembre 194311
+2. Legge federale del 16 dicembre 194312 sull’organizzazione giudiziaria
 Art. 17a
-...
+…
 
-3. Legge del 4 ottobre 200212 sul Tribunale penale federale
+3. Legge del 4 ottobre 200213 sul Tribunale penale federale
 Art. 25a
-...
+…
 
-4. Legge federale del 19 giugno 199213 sulla protezione dei dati
+11
+12
+
+13
+
+RS 120. La modifica qui appresso è stata inserita nella LF menzionata.
+[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
+784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
+1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
+art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
+1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
+all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
+all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
+all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114
+n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767
+n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985
+all. n. II 1 4719 all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
+RS 173.71. La modifica qui appresso è inserita nella LF menzionata.
+
+9
+
+152.3
+
+Diritti fondamentali
+
+4. Legge federale del 19 giugno 199214 sulla protezione dei dati
 Sostituzione di espressioni
 Negli articoli 6 capoverso 2 e 11 capoverso 1, nonché nel titolo precedente l’articolo 26 l’espressione «Incaricato federale della protezione dei dati» è sostituita con
 «Incaricato federale della protezione dei dati e della trasparenza».
 Negli articoli 27 capoverso 1, 28, 29 capoversi 1, 30 capoverso 1, 31 capoverso 2,
 32 capoverso 1, 33 capoverso 1 lettera a, nonché 34 capoverso 2 lettera b
 l’espressione «Incaricato della protezione dei dati» è sostituita con «Incaricato ».
-
-10
-11
-12
-13
-
-8
-
-RS 120. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 173.110. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 173.71. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 235.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-L sulla trasparenza
-
-152.3
-
 Negli articoli 25 capoverso 5, 29 capoverso 4, 30 capoverso 2, 32 capoverso 3 e 33
 capoverso 1, nonché nel titolo precedente l’articolo 33 l’espressione «Commissione
 federale della protezione dei dati» è sostituita con «Commissione federale della
 protezione dei dati e della trasparenza».
 Art. 19 cpv. 1bis e 3bis
-...
+…
 Art. 20 cpv. 3
-...
+…
 Art. 25bis
-...
+…
 Art. 26 cpv. 1
-...
+…
 Art. 31 cpv. 1, frase introduttiva e lett. e
-...
+…
 
-5. Legge federale del 7 ottobre 199414 sugli Uffici centrali di polizia
+5. Legge federale del 7 ottobre 199415 sugli Uffici centrali di polizia
 giudiziaria della Confederazione
 Art. 14 cpv. 2 e 3
-...
+…
 
 14
-
-RS 360. La modifica qui appresso è stata inserita nella LF menzionata.
-
-9
-
-152.3
+15
 
 10
 
-Diritti fondamentali
+RS 235.1. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 360. La modifica qui appresso è inserita nella LF menzionata.

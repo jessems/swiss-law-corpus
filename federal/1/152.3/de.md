@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Bundesgesetz vom 17. Dezember 2004 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz, BGÖ)"
 short: "BGÖ"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 152.3
 
 (Öffentlichkeitsgesetz, BGÖ)
-vom 17. Dezember 2004 (Stand am 20. Juni 2006)
+vom 17. Dezember 2004 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,
@@ -52,12 +52,30 @@ c.
 
 die Parlamentsdienste.
 
-2 Das Gesetz gilt nicht für die Schweizerische Nationalbank sowie die Eidgenössische
+2 Das Gesetz gilt nicht für die Schweizerische Nationalbank und die Eidgenössische
 
-Bankenkommission.
+Finanzmarktaufsicht.4
 3 Der Bundesrat kann weitere Einheiten der Bundesverwaltung sowie weitere Orga-
 
 nisationen und Personen, die nicht der Bundesverwaltung angehören, vom Geltungsbereich ausnehmen, wenn:
+
+AS 2006 2319
+1
+SR 101
+2
+BBl 2003 1963
+3
+SR 172.021
+4
+Fassung gemäss Anhang Ziff. 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+
+1
+
+152.3
+
+Grundrechte
+
 a.
 
 dies für die Erfüllung der ihnen übertragenen Aufgaben erforderlich ist;
@@ -70,20 +88,6 @@ beeinträchtigt würde; oder
 c.
 
 die ihnen übertragenen Aufgaben von geringer Bedeutung sind.
-
-AS 2006 2319
-1
-SR 101
-2
-BBl 2003 1963
-3
-SR 172.021
-
-1
-
-152.3
-
-Grundrechte
 
 Art. 3
 
@@ -108,7 +112,7 @@ die Einsichtnahme einer Partei in die Akten eines erstinstanzlichen Verwaltungsv
 2 Der Zugang zu amtlichen Dokumenten, die persönliche Daten der Gesuchstellerin
 
 oder des Gesuchstellers enthalten, richtet sich nach dem Bundesgesetz vom 19. Juni
-19924 über den Datenschutz (Datenschutzgesetz).
+19925 über den Datenschutz (Datenschutzgesetz).
 Art. 4
 
 Vorbehalt von Spezialbestimmungen
@@ -145,11 +149,18 @@ die Erfüllung einer öffentlichen Aufgabe betrifft.
 
 schen Vorgang aus aufgezeichneten Informationen erstellt werden können, welche
 die Anforderungen nach Absatz 1 Buchstaben b und c erfüllen.
-3 Nicht als amtliche Dokumente gelten Dokumente, die:
 
-4
+5
 
 2
+
+SR 235.1
+
+Öffentlichkeitsgesetz
+
+152.3
+
+3 Nicht als amtliche Dokumente gelten Dokumente, die:
 
 a.
 
@@ -162,12 +173,6 @@ nicht fertig gestellt sind; oder
 c.
 
 zum persönlichen Gebrauch bestimmt sind.
-
-SR 235.1
-
-Öffentlichkeitsgesetz
-
-152.3
 
 2. Abschnitt: Recht auf Zugang zu amtlichen Dokumenten
 Art. 6
@@ -233,6 +238,12 @@ Informationen vermittelt werden können, die der Behörde von Dritten freiwillig
 verweigert, wenn durch seine Gewährung die Privatsphäre Dritter beeinträchtigt
 werden kann; ausnahmsweise kann jedoch das öffentliche Interesse am Zugang
 überwiegen.
+3
+
+152.3
+
+Grundrechte
+
 Art. 8
 
 Besondere Fälle
@@ -243,13 +254,6 @@ fahrens.
 2 Amtliche Dokumente dürfen erst zugänglich gemacht werden, wenn der politische
 
 oder administrative Entscheid, für den sie die Grundlage darstellen, getroffen ist.
-
-3
-
-152.3
-
-Grundrechte
-
 3 Der
 
 Bundesrat kann ausnahmsweise beschliessen, amtliche Dokumente des
@@ -270,7 +274,7 @@ Schutz von Personendaten
 der Einsichtnahme zu anonymisieren.
 2 Zugangsgesuche, die sich auf amtliche Dokumente beziehen, welche nicht anony-
 
-misiert werden können, sind nach Artikel 19 des Datenschutzgesetzes5 zu beurteilen.
+misiert werden können, sind nach Artikel 19 des Datenschutzgesetzes6 zu beurteilen.
 Das Zugangsverfahren richtet sich nach dem vorliegenden Gesetz.
 
 3. Abschnitt: Verfahren für den Zugang zu amtlichen Dokumenten
@@ -291,6 +295,10 @@ internationalen Organisationen vorsehen.
 3 Das Gesuch muss hinreichend genau formuliert sein.
 4 Der Bundesrat regelt die Einzelheiten des Verfahrens:
 
+6
+
+4
+
 a.
 
 Er nimmt auf die besonderen Bedürfnisse der Medien Rücksicht.
@@ -305,7 +313,13 @@ c.
 Er kann für Gesuche, die eine besonders aufwändige Bearbeitung erfordern,
 längere Bearbeitungsfristen vorsehen.
 
+SR 235.1
+
+Öffentlichkeitsgesetz
+
 Art. 11
+
+152.3
 
 Anhörung
 
@@ -315,17 +329,7 @@ Behörde die Gewährung des Zugangs in Betracht, so konsultiert sie die betroffe
 Person und gibt ihr Gelegenheit zur Stellungnahme innert zehn Tagen.
 2 Die Behörde informiert die angehörte Person über ihre Stellungnahme zum Gesuch.
 
-5
-
-4
-
-SR 235.1
-
-Öffentlichkeitsgesetz
-
 Art. 12
-
-152.3
 
 Stellungnahme der Behörde
 
@@ -381,21 +385,6 @@ Art. 14
 Empfehlung
 
 Kommt keine Schlichtung zustande, so gibt die oder der Eidgenössische Datenschutzund Öffentlichkeitsbeauftragte innert 30 Tagen nach Empfang des Schlichtungsantrages den am Schlichtungsverfahren Beteiligten eine schriftliche Empfehlung ab.
-Art. 15
-
-Verfügung
-
-1 Der Gesuchsteller, die Gesuchstellerin oder die angehörte Person kann innerhalb
-
-von zehn Tagen nach Erhalt der Empfehlung den Erlass einer Verfügung nach
-Artikel 5 des Verwaltungsverfahrensgesetzes6 verlangen.
-2 Im Übrigen erlässt die Behörde eine Verfügung, wenn sie in Abweichung von der
-
-Empfehlung:
-
-6
-
-SR 172.021
 
 5
 
@@ -403,6 +392,17 @@ SR 172.021
 
 Grundrechte
 
+Art. 15
+
+Verfügung
+
+1 Der Gesuchsteller, die Gesuchstellerin oder die angehörte Person kann innerhalb
+
+von zehn Tagen nach Erhalt der Empfehlung den Erlass einer Verfügung nach
+Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 19687 verlangen.
+2 Im Übrigen erlässt die Behörde eine Verfügung, wenn sie in Abweichung von der
+
+Empfehlung:
 a.
 
 das Recht auf Zugang zu einem amtlichen Dokument einschränken, aufschieben oder verweigern will;
@@ -416,7 +416,7 @@ gewähren will.
 
 Verfügung ist innert 20 Tagen nach Empfang der Empfehlung oder nach
 Eingang des Gesuches nach Absatz 1 zu erlassen.
-Art. 167
+Art. 168
 
 Beschwerde
 
@@ -452,6 +452,19 @@ Abweichende Gebührenregelungen durch die Spezialgesetzgebung bleiben vorbehalte
 
 mationsträgern kann in jedem Fall eine Gebühr erhoben werden.
 
+7
+8
+
+6
+
+SR 172.021
+Fassung gemäss Anhang Ziff. 7 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+Öffentlichkeitsgesetz
+
+152.3
+
 4. Abschnitt:
 Die oder der Eidgenössische Datenschutz- und
 Öffentlichkeitsbeauftragte
@@ -460,24 +473,11 @@ Art. 18
 Aufgaben und Kompetenzen
 
 Die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (die oder
-der Beauftragte) nach Artikel 26 des Datenschutzgesetzes8 hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Kompetenzen:
+der Beauftragte) nach Artikel 26 des Datenschutzgesetzes9 hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Kompetenzen:
 a.
-
-7
-8
-
-6
 
 Sie oder er leitet das Schlichtungsverfahren (Art. 13) und gibt, für den Fall,
 dass es zu keiner Schlichtung kommt, eine Empfehlung ab (Art. 14).
-
-Fassung gemäss Anhang Ziff. 7 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-SR 235.1
-
-Öffentlichkeitsgesetz
-
-152.3
 
 b.
 
@@ -520,6 +520,9 @@ Art. 21
 Vollzug
 
 Der Bundesrat kann insbesondere Vorschriften erlassen über:
+
+9
+
 a.
 
 die Bewirtschaftung amtlicher Dokumente;
@@ -531,8 +534,14 @@ die Information über amtliche Dokumente;
 c.
 
 die Publikation amtlicher Dokumente.
+SR 235.1
 
+7
+
+152.3
 Art. 22
+
+Grundrechte
 
 Änderung bisherigen Rechts
 
@@ -543,22 +552,16 @@ Art. 23
 
 Dieses Gesetz ist auf amtliche Dokumente anwendbar, die nach seinem Inkrafttreten
 von einer Behörde erstellt oder empfangen wurden.
-
-7
-
-152.3
 Art. 24
-
-Grundrechte
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 20069
+Datum des Inkrafttretens: 1. Juli 200610
 
-9
+10
 
 8
 
@@ -573,26 +576,26 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-1. Bundesgesetz vom 21. März 199710 über Massnahmen zur Wahrung
+1. Bundesgesetz vom 21. März 199711 über Massnahmen zur Wahrung
 der inneren Sicherheit
-Art. 18 Abs. 1–411
-...
+Art. 18 Abs. 1–412
+…
 
-2. Bundesrechtspflegegesetz vom 16. Dezember 194312
+2. Bundesrechtspflegegesetz vom 16. Dezember 194313
 Art. 17a
-...
+…
 
-3. Strafgerichtsgesetz vom 4. Oktober 200213
+3. Strafgerichtsgesetz vom 4. Oktober 200214
 Art. 25a
-...
+…
 
-10
 11
 12
-
 13
 
-SR 120. Die hiernach aufgeführte Änd.ist eingefügt im genannten BG.
+14
+
+SR 120. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 Abs. 2 zweiter und dritter Satz haben heute eine neue Fassung.
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767,
 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42,
@@ -616,35 +619,35 @@ SR 173.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Grundrechte
 
-4. Bundesgesetz vom 19. Juni 199214 über den Datenschutz
+4. Bundesgesetz vom 19. Juni 199215 über den Datenschutz
 Ersatz von Ausdrücken:
 In den Artikeln 6 Absatz 2, 11 Absätze 1 und 2 und im Gliederungstitel vor Artikel 26
-wird der Ausdruck «Eidgenössischer Datenschutzbeauftragter» durch «...» ersetzt; die
-unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen
+wird der Ausdruck «Eidgenössischer Datenschutzbeauftragter» durch «…» ersetzt;
+die unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen
 Änderungen sind vorzunehmen.
 In den Artikeln 27 Absätze 1 und 2, 28, 29 Absätze 1, 3 und 4, 30 Absatz 1, 32
-Absätze 1 und 3, 33 Absatz 1 Buchstabe a15 und Absatz 2 sowie 34 Absatz 2 Buchstabe b wird der Ausdruck «Datenschutzbeauftragter» durch «...» ersetzt.
+Absätze 1 und 3, 33 Absatz 1 Buchstabe a16 und Absatz 2 sowie 34 Absatz 2 Buchstabe b wird der Ausdruck «Datenschutzbeauftragter» durch «…» ersetzt.
 In den Artikeln 25 Absatz 5, 29 Absatz 4, 30 Absatz 2, 32 Absatz 3, 33 Absätze 1 und
-2 und im Gliederungstitel vor Artikel 33 wird der Ausdruck «Datenschutzkommission» durch «...» ersetzt; die unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen Änderungen sind vorzunehmen.16
+2 und im Gliederungstitel vor Artikel 33 wird der Ausdruck «Datenschutzkommission» durch «…» ersetzt; die unmittelbar mit der Begriffsänderung zusammenhängenden grammatikalischen Änderungen sind vorzunehmen.17
 Art. 19 Abs. 1bis und 3bis
-...
+…
 Art. 20 Abs. 3
-...
+…
 Art. 25bis
-...
+…
 Art. 26 Abs. 1
-...
+…
 Art. 31 Abs. 1 Einleitungssatz und Bst. e
-...
+…
 
-5. Bundesgesetz vom 7. Oktober 199417 über kriminalpolizeiliche
+5. Bundesgesetz vom 7. Oktober 199418 über kriminalpolizeiliche
 Zentralstellen des Bundes
 Art. 14 Abs. 2 und 3
-...
-14
+…
 15
 16
 17
+18
 
 10
 
