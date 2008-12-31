@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.51"
 title: "Kantonale Tierseuchenverordnung"
 lang: "fr"
-version: "2006-08-15"
-source: "https://www.lexfind.ch/tolv/100773/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/100784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19650"
 format: "pdf"
 ---
@@ -198,7 +198,7 @@ officiels ou des inspecteurs et des inspectrices des ruchers.
 aux travaux de nettoyage et de désinfection, sans avoir droit à une indemnité de la Caisse des épizooties.
 3 Les excréments liquides et solides provenant d'exploitations contaminées doivent être éliminés
 
-d'entente avec l'Office de la protection des eaux et de la gestion des déchets.
+d'entente avec l'Office des eaux et des déchets [Teneur du 29. 10. 2008] .
 Art. 20
 Frais des mesures de lutte
 Dans la mesure où les frais des mesures de lutte doivent être supportés par l'Etat, ils sont mis à la charge
@@ -338,8 +338,8 @@ VII. Voies de droit
 Art. 32
 1 Les décisions du Service vétérinaire cantonal et des organes de la police des épizooties qui lui sont
 
-subordonnés peuvent être attaquées dans un délai de 30 jours par voie de recours administratif à la
-Direction de l'économie publique.
+subordonnés peuvent être attaquées dans un délai de 30 jours par voie de recours [Teneur du 29. 10. 2008]
+à la Direction de l'économie publique.
 2 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
 administratives.
@@ -370,3 +370,9 @@ publiques dans les domaines de compétence de la Direction de l'économie publiq
 ROB 04–21 (art. 40); O sur les déchets (OD); en vigueur dès le 1. 6. 2004
 31.5.2006 O
 ROB 06–73; en vigueur dès le 15. 8. 2006
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
+de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
