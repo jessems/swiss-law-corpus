@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordonnance du 26 août 1998 sur l'assainissement des sites pollués (Ordonnance sur les sites contaminés, OSites)"
 short: "OSites"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20080701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assainissement des sites pollués
 814.680
 
 (Ordonnance sur les sites contaminés, OSites1)
-du 26 août 1998 (Etat le 1er juillet 2008)
+du 26 août 1998 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 32c, al. 1, deuxième phrase, et 39, al. 1, de la loi
@@ -375,25 +375,34 @@ Protection contre la pollution atmosphérique
 Un site pollué nécessite un assainissement du point de vue de la protection des personnes contre la pollution atmosphérique si l’air interstitiel dépasse la valeur de
 concentration mentionnée à l’annexe 2 et si les émissions dégagées par le site atteignent des endroits dans lesquels des personnes peuvent se trouver régulièrement
 pendant un certain temps.
-Art. 12
+Art. 127
 
 Protection contre les atteintes portées aux sols
 
-Les atteintes portées aux sols par des sites pollués, ainsi que les atteintes portées à
-l’homme, aux animaux et aux plantes par des sols réputés sites pollués sont évaluées
-selon les art. 34 et 35 LPE.
+1 Un sol qui constitue un site pollué ou une partie de site pollué nécessite un assai-
 
+nissement lorsqu’une substance qu’il contient dépasse la valeur de concentration
+correspondante fixée à l’annexe 3. Cela s’applique aussi aux sols faisant déjà l’objet
+d’une restriction d’utilisation.
 6
+7
 
 Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
 eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
 
 5
 
 814.680
-Art. 13
 
 Protection de l’équilibre écologique
+
+2 Les sols qui ne nécessitent pas un assainissement au sens de l’al. 1, même s’ils
+
+constituent un site pollué ou une partie de site pollué, et les atteintes portées aux sols
+par les sites pollués sont évalués selon l’ordonnance du 1er juillet 1998 sur les atteintes portées aux sols8.
+Art. 13
 
 Démarche de l’autorité
 
@@ -454,6 +463,11 @@ visés aux art. 9 à 12.
 2 Quand l’assainissement vise à protéger les eaux souterraines, on s’écartera de ce
 
 but:
+
+8
+
+6
+
 a.
 
 si, ce faisant, on réduit globalement la pollution de l’environnement;
@@ -462,21 +476,15 @@ b.
 
 si cela permet d’éviter des coûts disproportionnés, et
 
-c.7 si l’utilisation des eaux souterraines situées dans le secteur Au de protection
-des eaux est garantie ou si les eaux de surface en liaison hydraulique avec les
-eaux souterraines situées hors du secteur Au de protection des eaux satisfont
-
-7
-
-6
-
-Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
-eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
+RS 814.12
 
 Ordonnance sur les sites contaminés
 
 814.680
 
+c.9 si l’utilisation des eaux souterraines situées dans le secteur Au de protection
+des eaux est garantie ou si les eaux de surface en liaison hydraulique avec les
+eaux souterraines situées hors du secteur Au de protection des eaux satisfont
 aux exigences relatives à la qualité des eaux formulées dans la législation sur
 la protection des eaux.
 3 Quand l’assainissement vise à protéger les eaux de surface, on s’écartera du but:
@@ -505,31 +513,34 @@ Section 5
 
 Assainissement
 
-Art. 16
+Art. 1610
 
 Mesures d’assainissement
 
-Le but de l’assainissement doit être atteint par des mesures qui permettent:
+1 Le but de l’assainissement doit être atteint par des mesures qui permettent:
+
 a.
 
-d’éliminer les substances dangereuses pour l’environnement (décontamination);
+d’éliminer les substances dangereuses pour l’environnement (décontamination); ou
 
 b.
 
 d’empêcher et de surveiller durablement la dissémination des substances
-dangereuses dans l’environnement (confinement), ou
+dangereuses dans l’environnement (confinement).
 
-c.
+2 Ces mesures d’assainissement doivent aussi être appliquées aux sols faisant déjà
 
-de restreindre l’utilisation du sol lorsque celui-ci est atteint (art. 34, al. 2,
-LPE).
-
+l’objet d’une restriction d’utilisation.
 Art. 17
 
 Projet d’assainissement
 
 L’autorité exige qu’un projet d’assainissement soit élaboré pour les sites contaminés
 en fonction de l’urgence de l’assainissement. Ce projet décrit notamment:
+
+9
+10
+
 a.
 
 les mesures d’assainissement, y compris les mesures de surveillance et
@@ -544,16 +555,21 @@ c.
 
 les dangers subsistant pour l’environnement après l’assainissement;
 
-d.
-
-les parts de responsabilité des personnes impliquées par rapport au site contaminé si la personne tenue d’assainir le site exige une décision sur la répartition des coûts (art. 32d, al. 3, LPE).
+Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 28 oct. 1998 sur la protection des
+eaux, en vigueur depuis le 1er janv. 1999 (RS 814.201).
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
 
 7
 
 814.680
-Art. 18
+d.
 
 Protection de l’équilibre écologique
+
+les parts de responsabilité des personnes impliquées par rapport au site contaminé si la personne tenue d’assainir le site exige une décision sur la répartition des coûts (art. 32d, al. 3, LPE).
+
+Art. 18
 
 Détermination des mesures à prendre
 
@@ -597,17 +613,13 @@ c.
 
 les autres charges et conditions à remplir pour la protection de l’environnement.
 
-Art. 19
+Art. 1911
 
-Suivi et devoir d’information
+Suivi
 
-1 Les personnes tenues d’assainir le site doivent informer l’autorité des mesures
-
+Les personnes tenues d’assainir le site doivent informer l’autorité des mesures
 d’assainissement prises et prouver que les objectifs de l’assainissement ont été
 atteints. L’autorité prend position.
-2 L’autorité communique à l’office fédéral de l’environnement8 (office) les sites
-
-assainis, les indications mentionnées à l’art. 17 ainsi que les mesures prescrites.
 
 Section 6
 Obligation de prendre des mesures d’investigation, de surveillance et
@@ -620,13 +632,12 @@ cutées par le détenteur du site pollué.
 
 les mesures de surveillance ou à effectuer l’investigation de détail lorsqu’il y a lieu
 de penser que leur comportement est à l’origine de la pollution du site.
+11
 
 8
 
-8
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
 
 Ordonnance sur les sites contaminés
 
@@ -641,13 +652,17 @@ Section 7
 
 Dispositions finales
 
-Art. 219
+Art. 2112
 
 Exécution
 
 1 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
 
-l’exécution à la Confédération.
+l’exécution à la Confédération. Ils notifient à l’OFEV pour la fin de l’année civile
+les données mentionnées aux art. 5, al. 3, et 6, ainsi que celles mentionnées à
+l’art. 17 pour les sites assainis.13
+1bis L’OFEV évalue les données et informe régulièrement le public sur l’état de la
+gestion des sites contaminés.14
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
 
 nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 41, al. 2 et 4, LPE; les dispositions
@@ -661,7 +676,7 @@ pollués (art. 5, al. 4), l’établissement d’une liste de priorités (art. 5
 
 dans le cadastre (art. 5 et 6). Ceux-ci inscrivent dans leur cadastre une annotation
 renvoyant aux sites pollués correspondants.
-Art. 2210
+Art. 2215
 Art. 23
 
 Collaboration avec les personnes concernées
@@ -671,6 +686,26 @@ Collaboration avec les personnes concernées
 sonnes directement concernées. Elles examinent en particulier l’opportunité
 d’appliquer, pour l’exécution de la présente ordonnance, les mesures prévues dans
 les accords conclus de plein gré par les secteurs économiques.
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
+Introduit par le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
+Abrogé par le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
+
+9
+
+814.680
+
+Protection de l’équilibre écologique
+
 2 Les autorités s’attachent à s’entendre avec les personnes directement concernées
 
 sur les évaluations à effectuer et sur les mesures à prendre pour satisfaire aux exigences de la présente ordonnance. A cet effet, elles consultent le plus tôt possible les
@@ -680,21 +715,7 @@ personnes directement concernées.
 peuvent renoncer à rendre des décisions si l’exécution des mesures
 d’investigation, de surveillance et d’assainissement requises est assurée d’une autre
 manière.
-
-9
-10
-
-Nouvelle teneur selon le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-Abrogé par le ch. II 16 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-
-9
-
-814.680
 Art. 24
-
-Protection de l’équilibre écologique
 
 Dérogation aux règles de procédure
 
@@ -723,22 +744,39 @@ Directives
 
 Pour élaborer des directives concernant l’application de la présente ordonnance,
 l’office collabore avec les cantons et les organisations économiques concernées.
-Art. 25a11
+Art. 25a16
 
 Géoinformation
 
 L’office prescrit les modèles de géodonnées et les modèles de représentation
 minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
 est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation12.
+l’ordonnance du 21 mai 2008 sur la géoinformation17.
 Art. 26
 
 Modification du droit en vigueur
 
-L’ordonnance du 10 décembre 199013 sur le traitement des déchets est modifiée
+L’ordonnance du 10 décembre 199018 sur le traitement des déchets est modifiée
 comme suit:
 Art. 23, al. 1, deuxième phrase, al. 2, phrase introductive
-...
+…
+
+16
+17
+18
+
+10
+
+Introduit par le ch. 11 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
+en vigueur depuis le 1er juillet 2008 (RS 510.620).
+RS 510.620
+RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+Ordonnance sur les sites contaminés
+
+814.680
+
 Art. 23, 3e al.
 abrogé
 Art. 27
@@ -751,22 +789,14 @@ Art. 28
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1998.
+
 11
-12
-13
-
-10
-
-Introduit par le ch. 11 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
-vigueur depuis le 1er juillet 2008 (RS 510.620).
-RS 510.620
-RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur les sites contaminés
 
 814.680
-Annexe 1
+
+Protection de l’équilibre écologique
+
+Annexe 119
 (art. 9 et 10)
 
 Valeurs de concentration pour l’évaluation des atteintes portées
@@ -775,9 +805,8 @@ aux eaux par les sites pollués
 
 valeurs de concentration indiquées dans le tableau ci-après. Si aucune valeur de
 concentration n’a été déterminée pour certaines substances pouvant polluer les eaux
-et se trouvant sur un site, on se référera aux prescriptions de la législation sur la
-protection des eaux pour évaluer les besoins de surveillance et d’assainissement du
-site.
+et se trouvant sur un site, l’autorité se référera aux prescriptions de la législation sur
+la protection des eaux pour évaluer, d’entente avec l’office, les besoins de surveillance et d’assainissement du site.
 2 Si l’évaluation se réfère au lixiviat des matériaux présents sur le site, le prélève-
 
 ment d’échantillons, la préparation et l’analyse des lixiviats seront soumis aux exigences suivantes:
@@ -803,7 +832,7 @@ substances.
 
 pollution particulièrement hétérogène (p. ex. les sites de stockage définitifs), ces
 échantillons pourront être considérés comme des lixiviats.
-4 Pour évaluer les atteintes causées par des substances volatiles14, on considère l’eau
+4 Pour évaluer les atteintes causées par des substances volatiles20, on considère l’eau
 de percolation comme lixiviat; s’il n’est pas possible de prélever des échantillons de
 l’eau de percolation, la concentration de cette dernière sera calculée à partir des
 mesures de la concentration de l’air interstitiel.
@@ -812,19 +841,23 @@ mesures de la concentration de l’air interstitiel.
 constater, sur la base d’autres indications telles que la composition ou la provenance
 des matériaux présents sur le site, les paramètres totaux, les analyses écotoxicologiques ou les déductions mathématiques à partir des teneurs globales, que la
 valeur de concentration a été dépassée ou non.
-6 L’office édicte des directives sur le prélèvement d’échantillons, la préparation des
-lixiviats et leur analyse ainsi que sur l’évaluation des atteintes par des substances
-volatiles.
-14
 
+19
+20
+
+12
+
+Mise à jour selon le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
 Signalées par un * dans le tableau
 
-11
+Ordonnance sur les sites contaminés
 
 814.680
 
-Protection de l’équilibre écologique
-
+6 L’office édicte des directives sur le prélèvement d’échantillons, la préparation des
+lixiviats et leur analyse ainsi que sur l’évaluation des atteintes par des substances
+volatiles.
 Substance
 
 Valeur de concentration
@@ -891,8 +924,6 @@ Hydrocarbures halogénés
 – Tétrachlorométhane (tétrachlorure de carbone)*
 – 1,1,1-trichloréthane*
 – Trichloréthène (Tri)*
-– Trichlorméthane (chloroforme)*
-– Chlorure de vinyle*
 
 0,05 µg/l1
 3 mg/l
@@ -906,25 +937,28 @@ Hydrocarbures halogénés
 0,002 mg/l
 2 mg/l
 0,07 mg/l
-0,04 mg/l
-0,1 µg/l
 
+13
+
+814.680
+
+Protection de l’équilibre écologique
+
+Substance
+
+Valeur de concentration
+
+– Trichlorméthane (chloroforme)*
+– Chlorure de vinyle*
 1
 
 *
 
-12
+0,04 mg/l
+0,1 µg/l
 
 Seuil de quantification.
 Evalué selon l’al. 4.
-
-Ordonnance sur les sites contaminés
-
-Substance
-
-814.680
-
-Valeur de concentration
 
 – Chlorobenzène
 – 1,2-dichlorobenzène
@@ -991,8 +1025,6 @@ Hydrocarbures aromatiques polycycliques (HAP)
 – Fluoranthène
 – Fluorène
 – Indéno(1,2,3-cd)pyrène
-– Naphtalène
-– Pyrène
 
 2 mg/l
 10 mg/l1
@@ -1005,17 +1037,30 @@ Hydrocarbures aromatiques polycycliques (HAP)
 1 mg/l1
 1 mg/l
 0,5 µg/l1
-1 mg/l
-1 mg/l2
 
+14
+
+Ordonnance sur les sites contaminés
+
+Substance
+
+– Naphtalène
+– Pyrène
 1
 2
+
+814.680
+
+Valeur de concentration
+
+1 mg/l
+1 mg/l2
 
 PCB: la somme des 6 isomères 28, 52, 101, 138, 153 et 180 multipliée par 4.3 ne doit pas
 dépasser la valeur de concentration.
 En principe indécelable dans le lixiviat à de telles concentrations.
 
-13
+15
 
 814.680
 
@@ -1030,7 +1075,7 @@ des sites pollués
 
 centration du tableau ci-après. Si le site dégage des émissions pour lesquelles aucune
 valeur de concentration n’a été déterminée, par exemple des odeurs ou de la poussière, il nécessite un assainissement lorsque les émissions risquent de devenir des
-immissions excessives au sens de l’ordonnance du 16 décembre 198515 sur la protection de l’air.
+immissions excessives au sens de l’ordonnance du 16 décembre 198521 sur la protection de l’air.
 2 Le prélèvement d’échantillons et l’analyse de l’air interstitiel sont soumis aux exigences suivantes:
 
 a.
@@ -1071,9 +1116,9 @@ Essence minérale légère
 (teneur en composants aromatiques 0–10 % vol.)
 Méthane
 
-15
+21
 
-14
+16
 
 RS 814.318.142.1
 
@@ -1138,10 +1183,139 @@ Hydocarbures aromatiques polycycliques (HAP)
 0,0002 ml/m3
 10 ml/m3
 
-15
+17
 
 814.680
 
-16
+Protection de l’équilibre écologique
+
+Annexe 322
+(art. 12, al. 1)
+
+Valeurs de concentration pour l’évaluation du besoin
+d’assainissement de sols
+Pour évaluer le besoin d’assainissement de sols, on se basera sur les valeurs de
+concentration indiquées dans le tableau ci-après. Si aucune valeur de concentration
+n’a été fixée pour certaines substances pouvant polluer les sols et se trouvant sur un
+site, l’autorité se référera aux prescriptions de la législation sur la protection de
+l’environnement pour évaluer, d’entente avec l’office, les besoins de surveillance et
+d’assainissement du site.
+
+1
+
+Sites utilisés à des fins agricoles ou horticoles
+
+Substance
+
+Valeur de concentration
+
+Substances inorganiques
+Plomb
+Cadmium
+Cuivre
+Zinc
+
+2000 mg Pb/kg
+30 mg Cd/kg
+1000 mg Cu/kg
+2000 mg Zn/kg
+
+Substances organiques
+Biphényles polychlorés (PCB)
+Hydrocarbures aromatiques polycycliques (HAP)*
+Benzo(a)pyrène
+
+3 mg/kg
+100 mg/kg
+10 mg/kg
+
+*
+
+∑16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène, phénanthrène,
+anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène, benzo[a]pyrène,
+benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène,
+benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
+
+22
+
+Introduite par le ch. II 2 de l’annexe à l’O du 26 sept. 2008 relative à la taxe pour
+l’assainissement des sites contaminés, en vigueur depuis le 1er janv. 2009 (RS 814.681).
+
+18
+
+Ordonnance sur les sites contaminés
+
+2
+
+814.680
+
+Sites dans les jardins privés et familiaux,
+sur des places de jeux et d’autres lieux où des enfants
+jouent régulièrement
+
+Substance
+
+Valeur de concentration
+
+Substances inorganiques
+Antimoine
+Arsenic
+Plomb
+Cadmium
+Chrome (VI)
+Cuivre
+Nickel
+Mercure
+Argent
+Zinc
+
+50 mg Sb/kg
+50 mg As/kg
+1000 mg Pb/kg
+20 mg Cd/kg
+100 mg CrVI/kg
+1000 mg Cu/kg
+1000 mg Ni/kg
+5 mg Hg/kg
+500 mg Ag/kg
+2000 mg Zn/kg
+
+Substances organiques
+Hydrocarbures chlorés volatils*
+Biphényles polychlorés (PCB)**
+Hydrocarbures aliphatiques C5 à C10***
+Hydrocarbures aliphatiques C11 à C40
+Hydrocarbures aromatiques monocycliques (BTEX)****
+Benzène
+Hydrocarbures aromatiques polycycliques (HAP)*****
+Benzo[a]pyrène
+
+1 mg/kg
+1 mg/kg
+5 mg/kg
+500 mg/kg
+500 mg/kg
+1 mg/kg
+100 mg/kg
+10 mg/kg
+
+∑7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane, tétrachlorométhane, cis-1,2-dichloroéthylène, 1,1,1-trichloroéthane, trichloroéthylène (Tri), tétrachloréthylène (Per)
+**
+∑6 congénères de PCB × 4,3: no 28, 52, 101, 138, 153, 180
+***
+∑HC C5 à C10: surface du chromatogramme FID entre le n-pentane et le n-décane,
+multipliée par le facteur de réponse du n-hexane, moins ∑BTEX
+**** ∑6BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène
+***** ∑16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène,
+phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène,
+benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène,
+benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène
+*
+
+19
+
+814.680
+
+20
 
 Protection de l’équilibre écologique
