@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119"
 title: "Bundesgesetz vom 29. September 1952 über Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG)"
 short: "BüG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20080801-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 141.0
 
 (Bürgerrechtsgesetz [BüG])1
-vom 29. September 1952 (Stand am 1. August 2008)
+vom 29. September 1952 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 43 Absatz 1, 44 und 68 der Bundesverfassung2,3
@@ -77,8 +77,7 @@ Bürgerrecht. Niederlassung. Aufenthalt
 2 Das unmündige ausländische Kind eines schweizerischen Vaters, der
 
 mit der Mutter nicht verheiratet ist, erwirbt das Schweizer Bürgerrecht,
-wie wenn der Erwerb mit der Geburt erfolgt wäre, durch die
-Begründung des Kindesverhältnisses zum Vater.9
+wie wenn der Erwerb mit der Geburt erfolgt wäre, durch die Begründung des Kindesverhältnisses zum Vater.9
 3 Hat das unmündige Kind, das nach Absatz 2 das Schweizer Bürger-
 
 recht erwirbt, eigene Kinder, so erwerben diese ebenfalls das Schweizer Bürgerrecht.
@@ -172,6 +171,7 @@ bleibt.16
 2 Wird die Adoption aufgehoben, so gilt der Verlust des Schweizer
 
 Bürgerrechts als nicht eingetreten.
+Art. 917
 
 13
 
@@ -180,6 +180,7 @@ Bürgerrechts als nicht eingetreten.
 15
 
 16
+17
 
 Fassung gemäss Ziff. II 2 des BG vom 30. Juni 1972 über die Änd. des Zivilgesetzbuches
 (Adoption und Art. 321), in Kraft seit 1. April 1973 (AS 1972 2819 2829;
@@ -193,6 +194,7 @@ Eingefügt durch Ziff. II 2 des BG vom 30. Juni 1972 über die Änd. des Zivilge
 BBl 1971 I 1200).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 1984, in Kraft seit 1. Juli 1985
 (AS 1985 420 423; BBl 1984 II 211).
+Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
 
 3
 
@@ -200,7 +202,6 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 1984, in Kraft seit 1. Juli 1985
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Art. 917
 Art. 10
 Bei Geburt
 im Ausland
@@ -224,8 +225,7 @@ die Ausstellung von Ausweisschriften.
 nicht rechtzeitig abgeben konnte, kann sie gültig noch innerhalb eines
 Jahres nach Wegfall des Hinderungsgrundes abgeben.
 Art. 11
-Kantons–
-und Gemeindebürgerrecht
+Kantonsund Gemeindebürgerrecht
 
 Wer das Schweizer Bürgerrecht von Gesetzes wegen verliert, verliert
 damit das Kantons– und Gemeindebürgerrecht.
@@ -243,7 +243,7 @@ einer Gemeinde.
 2 Die Einbürgerung ist nur gültig, wenn eine Einbürgerungsbewilli-
 
 gung des zuständigen Bundesamtes (Bundesamt)20 vorliegt.21
-17
+
 18
 19
 20
@@ -251,7 +251,6 @@ gung des zuständigen Bundesamtes (Bundesamt)20 vorliegt.21
 
 4
 
-Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1984, in Kraft seit 1. Juli 1985
 (AS 1985 420 423; BBl 1984 II 211).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1984, in Kraft seit 1. Juli 1985
@@ -288,8 +287,7 @@ in die schweizerischen Verhältnisse eingegliedert ist;
 
 b.
 
-mit den schweizerischen Lebensgewohnheiten, Sitten und
-Gebräuchen vertraut ist;
+mit den schweizerischen Lebensgewohnheiten, Sitten und Gebräuchen vertraut ist;
 
 c.
 
@@ -310,6 +308,10 @@ drei in den letzten fünf Jahren vor Einreichung des Gesuches.
 
 Bewerber zwischen seinem vollendeten 10. und 20. Lebensjahr in der
 Schweiz gelebt hat, doppelt gerechnet.26
+3 Stellen Ehegatten gemeinsam ein Gesuch um Bewilligung und erfüllt
+
+der eine die Erfordernisse von Absatz 1 oder 2, so genügt für den
+andern ein Wohnsitz von insgesamt fünf Jahren in der Schweiz, wovon
 
 22
 
@@ -336,10 +338,6 @@ Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-3 Stellen Ehegatten gemeinsam ein Gesuch um Bewilligung und erfüllt
-
-der eine die Erfordernisse von Absatz 1 oder 2, so genügt für den
-andern ein Wohnsitz von insgesamt fünf Jahren in der Schweiz, wovon
 ein Jahr unmittelbar vor der Gesuchstellung, sofern er seit drei Jahren
 in ehelicher Gemeinschaft mit dem andern Ehegatten lebt.27
 4 Die Fristen von Absatz 3 gelten auch für einen Gesuchsteller, dessen
@@ -354,40 +352,49 @@ Bürger lebt.29
 6 Für
 
 eingetragene Partnerschaften zwischen ausländischen Staatsangehörigen gelten die Absätze 3 und 4 sinngemäss.30
-Art. 16
+Art. 15a31
 
-Ehrenbürgerrecht
+Verfahren
+im Kanton
 
-Die Verleihung des Ehrenbürgerrechts an einen Ausländer durch einen
-Kanton oder eine Gemeinde ohne eidgenössische Bewilligung hat
-nicht die Wirkungen einer Einbürgerung.
-Art. 1731
+1 Das
 
-b. Wiedereinbürgerung
-Art. 1832
-Grundsatz
+Verfahren im Kanton und in der Gemeinde wird durch das
+kantonale Recht geregelt.
 
-1 Die Wiedereinbürgerung setzt voraus, dass die Bewerberin oder der
+2
 
-Bewerber:33
+Das kantonale Recht kann vorsehen, dass ein Einbürgerungsgesuch
+den Stimmberechtigten an einer Gemeindeversammlung zum Entscheid vorgelegt wird.
+Art. 15b32
+
+Begründungspflicht
+
+1 Die Ablehnung eines Einbürgerungsgesuches ist zu begründen.
+
+Schutz der
+Privatsphäre
+
+1 Die Kantone sorgen dafür, dass bei der Einbürgerung im Kanton und
+
+2
+
+Die Stimmberechtigten können ein Einbürgerungsgesuch nur ablehnen, wenn ein entsprechender Antrag gestellt und begründet wurde.
+Art. 15c33
 
 27
 28
 29
 30
 31
+
 32
+
 33
 
 6
 
-a.
-
-die Voraussetzungen von Artikel 21 oder 23 erfüllt;
-
-b.
-
-mit der Schweiz verbunden ist;
+in der Gemeinde die Privatsphäre beachtet wird.
 
 Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 (AS 1991 1034 1043; BBl 1987 III 293).
@@ -397,27 +404,99 @@ Eingefügt durch Anhang Ziff. 1 des Partnerschaftsgesetzes vom 18. Juni 2004, in
 seit 1. Jan. 2007 (SR 211.231).
 Eingefügt durch Anhang Ziff. 1 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (SR 211.231).
-Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
+Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Verfahren im Kanton/Beschwerde
+vor einem kantonalen Gericht), in Kraft seit 1. Jan. 2009 (AS 2008 5911 5912;
+BBl 2005 6941 7125).
+Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Verfahren im Kanton/Beschwerde
+vor einem kantonalen Gericht), in Kraft seit 1. Jan. 2009 (AS 2008 5911 5912;
+BBl 2005 6941 7125).
+Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Verfahren im Kanton/Beschwerde
+vor einem kantonalen Gericht), in Kraft seit 1. Jan. 2009 (AS 2008 5911 5912;
+BBl 2005 6941 7125).
 
 141.0
 
 Bürgerrechtsgesetz
 
-c.34 die schweizerische Rechtsordnung beachtet; und
+2 Den Stimmberechtigten sind die folgenden Daten bekannt zu geben:
+
+a.
+
+Staatsangehörigkeit;
+
+b.
+
+Wohnsitzdauer;
+
+c.
+
+Angaben, die erforderlich sind zur Beurteilung der Einbürgerungsvoraussetzungen, insbesondere der Integration in die
+schweizerischen Verhältnisse.
+
+3 Die Kantone berücksichtigen bei der Auswahl der Daten nach Ab-
+
+satz 2 den Adressatenkreis.
+Art. 16
+Ehrenbürgerrecht
+
+Die Verleihung des Ehrenbürgerrechts an einen Ausländer durch einen
+Kanton oder eine Gemeinde ohne eidgenössische Bewilligung hat
+nicht die Wirkungen einer Einbürgerung.
+Art. 1734
+
+b. Wiedereinbürgerung
+Art. 1835
+Grundsatz
+
+1 Die Wiedereinbürgerung setzt voraus, dass die Bewerberin oder der
+
+Bewerber:36
+a.
+
+die Voraussetzungen von Artikel 21 oder 23 erfüllt;
+
+b.
+
+mit der Schweiz verbunden ist;
+
+c.37 die schweizerische Rechtsordnung beachtet; und
 d.
 
 die innere oder äussere Sicherheit der Schweiz nicht gefährdet.
 
 2 Für Bewerberinnen und Bewerber, die nicht in der Schweiz wohnen,
 
-gilt die Voraussetzung von Absatz 1 Buchstabe c sinngemäss.35
-Art. 19–2036
-Art. 2137
+gilt die Voraussetzung von Absatz 1 Buchstabe c sinngemäss.38
+
+34
+35
+36
+
+37
+
+38
+
+Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+
+7
+
+141.0
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Art. 19–2039
+Art. 2140
 Bei Verwirkung
 wegen Geburt
 im Ausland
@@ -428,73 +507,71 @@ Meldung oder Erklärung unterlassen und dadurch das Schweizer Bürgerrecht verwi
 2 Ist die Bewerberin oder der Bewerber mit der Schweiz eng verbun-
 
 den, so kann sie oder er das Gesuch um Wiedereinbürgerung auch
-nach Ablauf der Frist stellen.38
-Art. 2239
-Art. 2340
+nach Ablauf der Frist stellen.41
+Art. 2242
+Art. 2343
 Entlassene
 Schweizer
 Bürgerinnen
-und Bürger41
+und Bürger44
 
-34
+Wer aus dem Schweizer Bürgerrecht entlassen worden ist, kann ein
+Gesuch um Wiedereinbürgerung stellen, wenn er seit einem Jahr in der
+Schweiz wohnt.
+2 Wer aus dem Schweizer Bürgerrecht entlassen wurde, um eine ande-
 
-35
-
-36
-37
-38
+re Staatsangehörigkeit erwerben oder behalten zu können, kann das
+Wiedereinbürgerungsgesuch auch bei Wohnsitz im Ausland stellen,
+wenn er oder sie mit der Schweiz eng verbunden ist.45
+Art. 2446
+Wirkung
 
 39
 40
 41
 
-Wer aus dem Schweizer Bürgerrecht entlassen worden ist, kann ein
-Gesuch um Wiedereinbürgerung stellen, wenn er seit einem Jahr in der
-Schweiz wohnt.
+42
+43
+44
 
+45
+
+46
+
+8
+
+Durch die Wiedereinbürgerung wird das Kantons- und Gemeindebürgerrecht, das der Gesuchsteller zuletzt besessen hat, erworben.
+
+Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
 schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
 BBl 2002 1911).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
 schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
 BBl 2002 1911).
-Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
 Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 (AS 1991 1034 1043; BBl 1987 III 293).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-
-7
 
 141.0
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Bürgerrechtsgesetz
 
-2 Wer aus dem Schweizer Bürgerrecht entlassen wurde, um eine ande-
-
-re Staatsangehörigkeit erwerben oder behalten zu können, kann das
-Wiedereinbürgerungsgesuch auch bei Wohnsitz im Ausland stellen,
-wenn er oder sie mit der Schweiz eng verbunden ist.42
-Art. 2443
-Wirkung
-
-Durch die Wiedereinbürgerung wird das Kantons-und Gemeindebürgerrecht, das der Gesuchsteller zuletzt besessen hat, erworben.
-Art. 2544
-
+Art. 2547
 Zuständigkeit
 
-Das Bundesamt45 entscheidet über die Wiedereinbürgerung; es hört
+Das Bundesamt48 entscheidet über die Wiedereinbürgerung; es hört
 den Kanton vorher an.
 
 c. Erleichterte Einbürgerung
-Art. 2646
+Art. 2649
 Voraussetzungen 1 Die erleichterte Einbürgerung setzt voraus, dass die Bewerberin oder
 
 der Bewerber:
@@ -513,48 +590,14 @@ die innere oder äussere Sicherheit der Schweiz nicht gefährdet.
 2 Für Bewerberinnen und Bewerber, die nicht in der Schweiz wohnen,
 
 gelten die Voraussetzungen von Absatz 1 sinngemäss.
-Art. 2747
+Art. 2750
 Ehegatte eines
 Schweizer
 Bürgers
 
-42
-
-43
-44
-45
-
-46
-
-47
-
-8
-
 1 Ein Ausländer kann nach der Eheschliessung mit einem Schweizer
 
 Bürger ein Gesuch um erleichterte Einbürgerung stellen, wenn er:
-
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-Ausdruck gemäss Anh. Ziff. II 1 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 1984 (AS 1985 420; BBl 1984 II 211).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-
-141.0
-
-Bürgerrechtsgesetz
-
 a.
 
 insgesamt fünf Jahre in der Schweiz gewohnt hat;
@@ -571,14 +614,44 @@ Bürger lebt.
 2 Der Bewerber erhält das Kantons- und Gemeindebürgerrecht seines
 
 schweizerischen Ehegatten.
-Art. 2848
+Art. 2851
 Ehegatte
 eines Auslandschweizers
+
+47
+48
+
+49
+
+50
+
+51
 
 1 Der ausländische Ehegatte eines Schweizers, der im Ausland lebt
 
 oder gelebt hat, kann ein Gesuch um erleichterte Einbürgerung stellen,
 wenn er:
+
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Ausdruck gemäss Anh. Ziff. II 1 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 1984 (AS 1985 420; BBl 1984 II 211).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+
+9
+
+141.0
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 a.
 
 seit sechs Jahren in ehelicher Gemeinschaft mit dem Schweizer Bürger lebt und
@@ -611,38 +684,42 @@ gilt keine Mindestfrist.
 4 Die Absätze 1 und 3 sind sinngemäss anwendbar auf den Ausländer,
 
 der das Schweizer Bürgerrecht durch Aufhebung des Kindesverhältnisses zum schweizerischen Elternteil verloren hat (Art. 8). Er erwirbt
-das Kantons- und Gemeindebürgerrecht, das er vorher besass.49
-
-48
-49
-
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043: BBl 1987 III 293).
-
-9
-
-141.0
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Art. 3050
+das Kantons- und Gemeindebürgerrecht, das er vorher besass.52
+Art. 3053
 Staatenloses
 Kind
 
 1 Ein staatenloses unmündiges Kind kann ein Gesuch um erleichterte
 
 Einbürgerung stellen, wenn es insgesamt fünf Jahre in der Schweiz
-gewohnt hat, wovon ein Jahr unmittelbar vor Einreichung des
-Gesuchs.
+gewohnt hat, wovon ein Jahr unmittelbar vor Einreichung des Gesuchs.
 2 Das
 
 Kind erwirbt das Bürgerrecht der Wohngemeinde und des
 Wohnkantons.
-Art. 3151
+Art. 3154
 
-Art. 31a52
+52
+53
+
+54
+
+10
+
+Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043: BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), mit Wirkung seit 1. Jan. 2006
+(AS 2005 5233 5237; BBl 2002 1911).
+
+Bürgerrechtsgesetz
+
+141.0
+
+Art. 31a55
 Kind eines
 eingebürgerten
 Elternteils
@@ -655,7 +732,7 @@ Jahre in der Schweiz gewohnt hat, wovon ein Jahr unmittelbar vor
 Einreichung des Gesuchs.
 2 Das Kind erwirbt das Bürgerrecht des schweizerischen Elternteils.
 
-Art. 31b53
+Art. 31b56
 Kind eines
 Elternteils, der
 das Schweizer
@@ -670,44 +747,13 @@ werden, wenn es eng mit der Schweiz verbunden ist.
 2 Das Kind erwirbt das Bürgerrecht, das der Elternteil, der das Bürger-
 
 recht verloren hat, zuletzt besass.
-Art. 3254
+Art. 3257
 Zuständigkeit
-
-50
-
-51
-
-52
-
-53
-
-54
-
-10
 
 Das Bundesamt entscheidet über die erleichterte Einbürgerung; es hört
 den Kanton vorher an.
 
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), mit Wirkung seit 1. Jan. 2006
-(AS 2005 5233 5237; BBl 2002 1911).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-
-Bürgerrechtsgesetz
-
-141.0
-
-d. Gemeinsame Bestimmungen55
+d. Gemeinsame Bestimmungen58
 Art. 33
 Einbezug
 der Kinder
@@ -725,11 +771,34 @@ erforderlich.
 2 Über 16 Jahre alte Bewerber haben zudem ihren eigenen Willen auf
 
 Erwerb des Schweizer Bürgerrechts schriftlich zu erklären.
+55
+
+56
+
+57
+58
+
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Tit. ursprünglich vor Art. 32.
+
+11
+
+141.0
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 Art. 35
 Mündigkeit
 
 Mündigkeit und Unmündigkeit im Sinne dieses Gesetzes richten sich
-nach schweizerischem Recht (Art. 14 des Zivilgesetzbuches56).
+nach schweizerischem Recht (Art. 14 des Zivilgesetzbuches59).
 Art. 36
 
 Wohnsitz
@@ -746,29 +815,13 @@ unterbricht den Wohnsitz nicht.
 
 ben, wenn der Ausländer sich polizeilich abmeldet oder während mehr
 als sechs Monaten tatsächlich im Ausland weilt.
-Art. 3757
+Art. 3760
 Erhebungen
-
-55
-56
-57
 
 Die Bundesbehörden können die kantonale Einbürgerungsbehörde mit
 den Erhebungen beauftragen, die für die Beurteilung der Einbürgerungsvoraussetzungen nötig sind.
+Art. 3861
 
-Tit. ursprünglich vor Art. 32.
-SR 210
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-
-11
-
-141.0
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Art. 3858
 Gebühr
 
 1 Die Bundesbehörden sowie die kantonalen und kommunalen Behör-
@@ -779,9 +832,36 @@ die Verfahrenskosten decken.
 
 Bund erlässt mittellosen Bewerberinnen und Bewerbern die
 Gebühr.
-Art. 3959
+Art. 3962
 
-Art. 4060
+Art. 4063
+
+59
+60
+
+61
+
+62
+63
+
+12
+
+SR 210
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
+BBl 2002 1911).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 1984 (AS 1985 420; BBl 1984 II 211).
+Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
+schweizerischer Herkunft und Gebühren), mit Wirkung seit 1. Jan. 2006
+(AS 2005 5233 5237; BBl 2002 1911).
+
+Bürgerrechtsgesetz
+
+141.0
+
 Art. 41
 Nichtigerklärung
 
@@ -796,7 +876,7 @@ den Artikeln 12–17 auch von der kantonalen Behörde nichtig erklärt
 werden.
 3 Die Nichtigkeit erstreckt sich auf alle Familienglieder, deren Schwei-
 
-zer Bürgerrecht auf der nichtigerklärten Einbürgerung beruht, sofern
+zer Bürgerrecht auf der nichtig erklärten Einbürgerung beruht, sofern
 nicht ausdrücklich anders verfügt wird.
 
 B. Verlust durch behördlichen Beschluss
@@ -809,37 +889,14 @@ Entlassungsgesuch und
 
 lassen, wenn er in der Schweiz keinen Wohnsitz hat und eine andere
 Staatsangehörigkeit besitzt oder ihm eine solche zugesichert ist. Für
-Unmündige gilt Artikel 34 sinngemäss.61
+Unmündige gilt Artikel 34 sinngemäss.64
 2 Die Entlassung wird von der Behörde des Heimatkantons ausgespro-
 
 chen.
-58
-
-59
-60
-
-61
-
-12
-
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
-BBl 2002 1911).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 1984 (AS 1985 420; BBl 1984 II 211).
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
-schweizerischer Herkunft und Gebühren), mit Wirkung seit 1. Jan. 2006
-(AS 2005 5233 5237; BBl 2002 1911).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-
-Bürgerrechtsgesetz
-
-141.0
-
 3 Der Verlust des Kantons– und Gemeindebürgerrechts und damit des
 
 Schweizer Bürgerrechts tritt mit der Zustellung der Entlassungsurkunde ein.
-Art. 4362
+Art. 4365
 Art. 44
 Einbezug
 von Kindern
@@ -854,6 +911,20 @@ Gewalt des Entlassenen stehenden Kinder einbezogen; Kinder über
 
 sen eine andere Staatsangehörigkeit besitzen, oder es muss ihnen eine
 solche zugesichert sein.
+
+64
+65
+
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
+
+13
+
+141.0
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 Art. 45
 Entlassungsurkunde
 
@@ -881,30 +952,15 @@ gesuches eine Kanzleigebühr zu beziehen.
 richtung der Gebühr abhängig gemacht werden.
 3 Das
 
-Bundesamt erhebt für seine Bemühungen im Entlassungsverfahren keine Gebühren.63
+Bundesamt erhebt für seine Bemühungen im Entlassungsverfahren keine Gebühren.66
 
 Art. 47
 Bürger mehrerer
 Kantone
 
-62
-63
-
 1 Bei Bürgern mehrerer Kantone entscheidet jeder Heimatkanton über
 
 die Entlassung.
-
-Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
-Fassung gemäss Anh. Ziff. II 1 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
-
-13
-
-141.0
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 2 Die Entlassungsurkunden werden gemeinsam zugestellt.
 3 Die
 
@@ -916,6 +972,18 @@ Art. 48
 Das Bundesamt kann mit Zustimmung der Behörde des Heimatkantons
 einem Doppelbürger das Schweizer, Kantons– und Gemeindebürgerrecht entziehen, wenn sein Verhalten den Interessen oder dem Ansehen der Schweiz erheblich nachteilig ist.
 
+66
+
+14
+
+Fassung gemäss Anh. Ziff. II 1 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845).
+
+141.0
+
+Bürgerrechtsgesetz
+
 III. Feststellungsverfahren
 Art. 49
 1 Wenn fraglich ist, ob eine Person das Schweizer Bürgerrecht besitzt,
@@ -924,33 +992,15 @@ so entscheidet, auf Antrag oder von Amtes wegen, die Behörde des
 Kantons, dessen Bürgerrecht mit in Frage steht.
 2 Antragsberechtigt ist auch das Bundesamt.
 
-IV.64 Bearbeitung von Personendaten
+IV.67 Bearbeitung von Personendaten
 Art. 49a
 Datenbearbeitung
 
-64
-
-65
-
-14
-
-1 Das Bundesamt65 kann zur Erfüllung seiner Aufgaben nach diesem
+1 Das Bundesamt68 kann zur Erfüllung seiner Aufgaben nach diesem
 
 Gesetz Personendaten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders schützenswerten Daten über die religiösen Ansichten, die politischen Tätigkeiten, die Gesundheit, über Massnahmen der sozialen Hilfe und über administrative oder strafrechtliche
 Verfolgungen und Sanktionen. Dazu betreibt es ein elektronisches
 Informationssystem.
-
-Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-Ausdruck gemäss Anh. Ziff. II 1 des BG vom 22. März 2002 über die Anpassung von
-Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-141.0
-
-Bürgerrechtsgesetz
-
 2 Der Bundesrat erlässt Ausführungsbestimmungen über:
 
 a.
@@ -980,48 +1030,21 @@ die Datensicherheit.
 Art. 49b
 Datenbekanntgabe
 
+67
+
+68
+
 1 Auf Anfrage und in Einzelfällen kann das Bundesamt den Behörden
 
 des Bundes, der Kantone und der Gemeinden, die mit Aufgaben im
 Zusammenhang mit dem Erwerb und Verlust des Schweizer Bürgerrechts betraut sind, alle Personendaten bekannt geben, die zur Erfüllung dieser Aufgaben notwendig sind.
-2 Es macht dem Bundesverwaltungsgericht diejenigen Personendaten
 
-durch ein Abrufverfahren zugänglich, die für die Instruktion von
-Beschwerden notwendig sind. Der Bundesrat regelt den Umfang dieser
-Daten.66
-
-V. Rechtsschutz67
-Art. 5068
-Art. 5169
-Beschwerde
-
-1 Beschwerden gegen letztinstanzliche Verfügungen der Kantone und
-
-gegen Entscheide der Verwaltungsbehörden des Bundes richten sich
-nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-2 Zur Beschwerde berechtigt sind auch die betroffenen Kantone und
-
-Gemeinden.70
-3 …71
-66
-67
-68
-69
-70
-71
-
-Fassung gemäss Ziff. II 2 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293). Ursprünglich IV. Titel.
-Aufgehoben durch Anhang Ziff. 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-Fassung gemäss Anhang Ziff. 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Aufgehoben durch Anhang Ziff. 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Ausdruck gemäss Anh. Ziff. II 1 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
+(AS 2003 187 188; BBl 2001 3845). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 15
 
@@ -1029,9 +1052,73 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Art. 52–5372
+2 Es macht dem Bundesverwaltungsgericht diejenigen Personendaten
 
-VI.73 Schluss- und Übergangsbestimmungen
+durch ein Abrufverfahren zugänglich, die für die Instruktion von
+Beschwerden notwendig sind. Der Bundesrat regelt den Umfang dieser
+Daten.69
+
+V. Rechtsschutz70
+Art. 5071
+Beschwerde
+vor einem
+kantonalen
+Gericht
+
+Die Kantone setzen Gerichtsbehörden ein, die als letzte kantonale
+Instanzen Beschwerden gegen ablehnende Entscheide über die ordentliche Einbürgerung beurteilen.
+Art. 5172
+
+Beschwerde auf
+Bundesebene 73
+
+1 Beschwerden gegen letztinstanzliche Verfügungen der Kantone und
+
+gegen Entscheide der Verwaltungsbehörden des Bundes richten sich
+nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
+2 Zur Beschwerde berechtigt sind auch die betroffenen Kantone und
+
+Gemeinden.74
+3 …75
+
+Art. 52–5376
+
+69
+70
+71
+
+72
+73
+
+74
+75
+76
+
+16
+
+Fassung gemäss Ziff. II 2 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293). Ursprünglich IV. Titel.
+Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Verfahren im Kanton/Beschwerde
+vor einem kantonalen Gericht), in Kraft seit 1. Jan. 2009 (AS 2008 5911 5912;
+BBl 2005 6941 7125).
+Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Verfahren im Kanton/Beschwerde
+vor einem kantonalen Gericht), in Kraft seit 1. Jan. 2009 (AS 2008 5911 5912;
+BBl 2005 6941 7125).
+Fassung gemäss Anhang Ziff. 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
+
+Bürgerrechtsgesetz
+
+141.0
+
+VI.77 Schluss- und Übergangsbestimmungen
 Art. 54
 Vollzug
 
@@ -1044,32 +1131,42 @@ Aufhebung von
 Bestimmungen
 
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, namentlich:
-das Bundesgesetz vom 3. Dezember 185074 betreffend die Heimatlosigkeit;
-das Bundesgesetz vom 25. Juni 190375 betreffend die Erwerbung des
+das Bundesgesetz vom 3. Dezember 185078 betreffend die Heimatlosigkeit;
+das Bundesgesetz vom 25. Juni 190379 betreffend die Erwerbung des
 Schweizer Bürgerrechts und den Verzicht auf dasselbe.
-Art. 5676
+Art. 5680
 
 …
 
-Art. 5777
+Art. 5781
 Nichtrückwirkung
 
 Erwerb und Verlust des Schweizer Bürgerrechts richten sich nach dem
 Recht, das bei Eintritt des massgebenden Tatbestandes in Kraft steht.
 Vorbehalten bleiben die nachfolgenden Bestimmungen.
-Art. 57a78
+Art. 57a82
+Art. 57b83
 
-72
-73
-74
-75
-76
+Ungültigerklärung der
+Ehe einer
+Schweizerin
+durch Heirat
+
 77
 78
+79
+80
+81
+82
 
-16
+83
+84
 
-Aufgehoben durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034; BBl 1987 III 293).
+1 Die Frau, die das Schweizer Bürgerrecht nach Artikel 3 Absatz 1 die-
+
+ses Gesetzes in der Fassung vom 29. September 195284 durch Eheschliessung erworben hat, behält nach der Ungültigerklärung der Ehe
+das Schweizer Bürgerrecht, sofern sie bei der Trauung gutgläubig war.
+
 Ursprünglich V. Titel
 [BS 1 99]
 [BS 1 101]
@@ -1080,38 +1177,33 @@ Fassung gemäss Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 Eingefügt durch Ziff. I des BG vom 23. März 1990, (AS 1991 1034 1043;
 BBl 1987 III 293). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen schweizerischer Herkunft und Gebühren), mit Wirkung seit
 1. Jan. 2006 (AS 2005 5233 5237; BBl 2002 1911).
+Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
+(AS 1991 1034 1043; BBl 1987 III 293).
+Art. 3 Abs. 1 in der Fassung vom 29. Sept. 1952 lautet: «Die ausländische Frau erwirbt
+durch Eheschliessung mit einem Schweizer Bürger das Schweizer Bürgerrecht.»
 
-Bürgerrechtsgesetz
+17
 
 141.0
 
-Art. 57b79
-Ungültigerklärung der
-Ehe einer
-Schweizerin
-durch Heirat
+Bürgerrecht. Niederlassung. Aufenthalt
 
-1 Die Frau, die das Schweizer Bürgerrecht nach Artikel 3 Absatz 1 die-
-
-ses Gesetzes in der Fassung vom 29. September 195280 durch Eheschliessung erworben hat, behält nach der Ungültigerklärung der Ehe
-das Schweizer Bürgerrecht, sofern sie bei der Trauung gutgläubig war.
 2 Kinder aus der ungültig erklärten Ehe bleiben Schweizer Bürger,
 
 auch wenn ihre Eltern die Ehe nicht in gutem Glauben geschlossen
 haben.
-Art. 5881
+Art. 5885
 Wiedereinbürgerung
 ehemaliger
 Schweizerinnen
 
-1 Die Frau, die vor Inkrafttreten der Änderung vom 3. Oktober 200382
-
+1 Die Frau, die vor Inkrafttreten der Änderung vom 3. Oktober 200386
 dieses Gesetzes durch Heirat oder Einbezug in die Entlassung des
 Ehemannes das Schweizer Bürgerrecht verloren hat, kann ein Gesuch
 um Wiedereinbürgerung stellen.
 2 Die Artikel 18, 24, 25 und 33–41 gelten sinngemäss.
 
-Art. 58a83
+Art. 58a87
 1 Das ausländische Kind, das vor dem 1. Juli 1985 geboren wurde und
 Erleichterte
 Einbürgerung für
@@ -1131,17 +1223,17 @@ um erleichterte Einbürgerung stellen, wenn sie eng mit der Schweiz
 verbunden sind.
 4 Die Artikel 26 und 32–41 gelten sinngemäss.
 
-79
-80
-81
+Art. 58b88
 
-82
-83
+85
 
-Eingefügt durch Ziff. I des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
-(AS 1991 1034 1043; BBl 1987 III 293).
-Art. 3 Abs. 1 in der Fassung vom 29. Sept. 1952 lautet: «Die ausländische Frau erwirbt
-durch Eheschliessung mit einem Schweizer Bürger das Schweizer Bürgerrecht.»
+86
+87
+
+88
+
+18
+
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
 schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
 BBl 2002 1911).
@@ -1150,15 +1242,15 @@ Eingefügt durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034 1043;
 BBl 1987 III 293). Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb
 von Personen schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006
 (AS 2005 5233 5237; BBl 2002 1911).
+Eingefügt durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034 1043;
+BBl 1987 III 293). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen schweizerischer Herkunft und Gebühren), mit Wirkung seit
+1. Jan. 2006 (AS 2005 5233 5237; BBl 2002 1911).
 
-17
+Bürgerrechtsgesetz
 
 141.0
 
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Art. 58b84
-Art. 58c85
+Art. 58c89
 1 Das Kind eines schweizerischen Vaters kann vor der Vollendung des
 Erleichterte
 Einbürgerung für
@@ -1166,7 +1258,7 @@ Einbürgerung für
 das Kind eines
 schweizerischen wenn es die Voraussetzungen von Artikel 1 Absatz 2 erfüllt und vor
 Vaters
-dem Inkrafttreten der Änderung vom 3. Oktober 200386 dieses Geset-
+dem Inkrafttreten der Änderung vom 3. Oktober 200390 dieses Geset-
 
 zes geboren wurde.
 2 Ist es mehr als 22 Jahre alt, so kann es ein Gesuch um erleichterte
@@ -1178,22 +1270,23 @@ Art. 59
 Inkrafttreten
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Januar 195387
+Datum des Inkrafttretens: 1. Januar 195391
 
-84
+89
 
-85
+90
+91
 
-86
-87
-
-18
-
-Eingefügt durch Ziff. I des BG vom 23. März 1990 (AS 1991 1034 1043;
-BBl 1987 III 293). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen schweizerischer Herkunft und Gebühren), mit Wirkung seit
-1. Jan. 2006 (AS 2005 5233 5237; BBl 2002 1911).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (Bürgerrechtserwerb von Personen
 schweizerischer Herkunft und Gebühren), in Kraft seit 1. Jan. 2006 (AS 2005 5233 5237;
 BBl 2002 1911).
 Vor dem 1. Jan. 2006 (AS 2005 5233)
 BRB vom 30. Dez. 1952 (AS 1952 1101)
+
+19
+
+141.0
+
+20
+
+Bürgerrecht. Niederlassung. Aufenthalt

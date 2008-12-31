@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119"
 title: "Loi fédérale du 29 septembre 1952 sur l'acquisition et la perte de la nationalité suisse (Loi sur la nationalité, LN)"
 short: "LN"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’acquisition et la perte de la nationalité suisse
 141.0
 
 (Loi sur la nationalité, LN)1
-du 29 septembre 1952 (Etat le 1er août 2008)
+du 29 septembre 1952 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 43, al. 1, 44 et 68 de la constitution2,3
@@ -354,19 +354,89 @@ Droit de cité. Etablissement. Séjour
 6 Les al. 3 et 4 s’appliquent par analogie aux étrangers liés par un par-
 
 tenariat enregistré.29
+Art. 15a30
+Procédure
+cantonale
+
+1 Le droit cantonal régit la procédure aux échelons cantonal et com-
+
+munal.
+2 Il peut prévoir qu’une demande de naturalisation soit soumise au
+
+vote de l’assemblée communale.
+Art. 15b31
+Obligation de
+motiver la
+décision
+
+1 Tout rejet d’une demande de naturalisation doit être motivé.
+2 Une demande de naturalisation ne peut être rejetée par les électeurs
+
+que si elle a fait l’objet d’une proposition de rejet motivée.
+Art. 15c32
+Protection de la
+sphère privée
+
+1 Les cantons veillent à ce que les procédures de naturalisation canto-
+
+nale et communale n’empiètent pas sur la sphère privée.
+2 Les données suivantes sont communiquées aux électeurs:
+
+a.
+
+nationalité;
+
+b.
+
+durée de résidence;
+
+c.
+
+informations indispensables pour déterminer si le candidat
+remplit les conditions de la naturalisation, notamment l’intégration dans la société suisse.
+
+3 Les cantons tiennent compte du cercle des destinataires lorsqu’ils
+
+choisissent les informations visées à l’al. 2.
 Art. 16
 Droit de cité
 d’honneur
 
+29
+30
+
+31
+
+32
+
+6
+
 L’octroi par un canton ou une commune du droit de cité d’honneur à
 un étranger, sans l’autorisation fédérale, n’a pas les effets d’une naturalisation.
-Art. 1730
+
+Introduit par le ch. 1 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RS 211.231).
+Introduit par le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours devant un
+tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+FF 2005 6495 6655).
+Introduit par le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours devant un
+tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+FF 2005 6495 6655).
+Introduit par le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours devant un
+tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+FF 2005 6495 6655).
+
+Acquisition et perte de la nationalité suisse – LF
+
+141.0
+
+Art. 1733
 
 b. Réintégration
-Art. 1831
+Art. 1834
 Principe
 
-1 La réintégration est accordée à condition que le requérant:32
+1 La réintégration est accordée à condition que le requérant:35
 
 a.
 
@@ -376,7 +446,7 @@ b.
 
 a des liens avec la Suisse;
 
-c.33 se conforme à la législation suisse;
+c.36 se conforme à la législation suisse;
 d.
 
 ne compromet pas la sûreté intérieure ou extérieure de la
@@ -384,24 +454,34 @@ Suisse.
 
 2 Si le requérant ne réside pas en Suisse, la condition prévue à l’al. 1,
 
-let. c, est applicable par analogie.34
-Art. 19 et 2035
+let. c, est applicable par analogie.37
+Art. 19 et 2038
+Art. 2139
+Péremption
+ensuite de
+naissance
+à l’étranger
 
-29
-30
-31
-32
+1 Quiconque a omis, pour des raisons excusables, de s’annoncer ou de
+
+faire une déclaration comme l’exige l’art. 10 et a perdu, de ce fait, la
+nationalité suisse par péremption peut, dans un délai de dix ans, former une demande de réintégration.
+2 Lorsque le requérant a des liens étroits avec la Suisse, il peut former
+
+une demande même après l’expiration du délai.40
 
 33
-
 34
-
 35
 
-6
+36
 
-Introduit par le ch. 1 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RS 211.231).
+37
+
+38
+39
+40
+
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
@@ -415,30 +495,24 @@ Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité p
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
 (RO 2005 5233 5236; FF 2002 1815).
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
+Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
+1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
+des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
+(RO 2005 5233 5236; FF 2002 1815).
 
-Acquisition et perte de la nationalité suisse – LF
+7
 
 141.0
 
-Art. 2136
-Péremption
-ensuite de
-naissance
-à l’étranger
+Droit de cité. Etablissement. Séjour
 
-1 Quiconque a omis, pour des raisons excusables, de s’annoncer ou de
-
-faire une déclaration comme l’exige l’art. 10 et a perdu, de ce fait, la
-nationalité suisse par péremption peut, dans un délai de dix ans, former une demande de réintégration.
-2 Lorsque le requérant a des liens étroits avec la Suisse, il peut former
-
-une demande même après l’expiration du délai.37
-Art. 2238
-Art. 2339
+Art. 2241
+Art. 2342
 Ressortissants
 suisses libérés
 de leur
-nationalité40
+nationalité43
 
 1 Quiconque
 
@@ -448,36 +522,51 @@ demande de réintégration après un an de résidence en Suisse.
 2 Le requérant qui a été libéré de la nationalité suisse pour acquérir ou
 
 maintenir une autre nationalité, mais qui a des liens étroits avec la
-Suisse, peut former une demande même s’il réside à l’étranger.41
-Art. 2442
+Suisse, peut former une demande même s’il réside à l’étranger.44
+Art. 2445
 Par la réintégration, le requérant acquiert le droit de cité cantonal et
 communal qu’il a eu en dernier lieu.
 
 Effet
 
-Art. 2543
+Art. 2546
 Compétence
 
-36
-37
+L’office47 statue sur la réintégration, après avoir consulté le canton.
 
-38
-39
-40
+c. Naturalisation facilitée
+Art. 2648
+Conditions
 
 41
-
 42
 43
+
 44
 
-L’office44 statue sur la réintégration, après avoir consulté le canton.
+45
+46
+47
 
-Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
-des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+48
+
+8
+
+1 La naturalisation facilitée est accordée à condition que le requérant:
+
+a.
+
+se soit intégré en Suisse;
+
+b.
+
+se conforme à la législation suisse;
+
+c.
+
+ne compromette pas la sécurité intérieure ou extérieure de la
+Suisse.
+
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
@@ -495,36 +584,18 @@ Nouvelle expression selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur
 des dispositions du droit fédéral en matière d’organisation, en vigueur depuis le
 1er fév. 2003 (RO 2003 187 188; FF 2001 3657). Il a été tenu compte de cette
 modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
+des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
+(RO 2005 5233 5236; FF 2002 1815).
 
-7
+Acquisition et perte de la nationalité suisse – LF
 
 141.0
-
-Droit de cité. Etablissement. Séjour
-
-c. Naturalisation facilitée
-Art. 2645
-Conditions
-
-1 La naturalisation facilitée est accordée à condition que le requérant:
-
-a.
-
-se soit intégré en Suisse;
-
-b.
-
-se conforme à la législation suisse;
-
-c.
-
-ne compromette pas la sécurité intérieure ou extérieure de la
-Suisse.
 
 2 Si le requérant ne réside pas en Suisse, les conditions prévues à
 
 l’al. 1 sont applicables par analogie.
-Art. 2746
+Art. 2749
 Conjoint d’un
 ressortissant
 suisse
@@ -548,7 +619,7 @@ il vit depuis trois ans en communauté conjugale avec un ressortissant suisse.
 2 Le requérant acquiert le droit de cité cantonal et communal de son
 
 conjoint suisse.
-Art. 2847
+Art. 2850
 Conjoint d’un
 Suisse de
 l’étranger
@@ -567,28 +638,6 @@ il a des liens étroits avec la Suisse.
 2 Le requérant acquiert le droit de cité cantonal et communal de son
 
 conjoint suisse.
-
-45
-
-46
-
-47
-
-8
-
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
-des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
-Abrogé par le ch. I de la LF du 14 déc. 1984 (RO 1985 420; FF 1984 II 214). Nouvelle
-teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 1034 1043; FF 1987 III 285).
-Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
-
-Acquisition et perte de la nationalité suisse – LF
-
-141.0
-
 Art. 29
 Nationalité
 suisse admise
@@ -604,12 +653,29 @@ cité communal que détermine ce canton.
 3 S’il a déjà servi dans l’armée suisse, il n’est soumis à aucune condi-
 
 tion de temps.
+
+49
+
+50
+
+Abrogé par le ch. I de la LF du 14 déc. 1984 (RO 1985 420; FF 1984 II 214). Nouvelle
+teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 1034 1043; FF 1987 III 285).
+Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
+1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+
+9
+
+141.0
+
+Droit de cité. Etablissement. Séjour
+
 4 Les al. 1 et 3 s’appliquent par analogie à l’étranger qui a perdu la
 
 nationalité suisse par annulation du lien de filiation à l’égard du parent
 de nationalité suisse (art. 8). Il acquiert le droit de cité cantonal et
-communal qu’il possédait auparavant.48
-Art. 3049
+communal qu’il possédait auparavant.51
+Art. 3052
 Enfant apatride
 
 1 Un enfant apatride mineur peut former une demande de naturalisa-
@@ -618,8 +684,8 @@ tion facilitée s’il a résidé au total cinq ans en Suisse, dont l’année p
 2 Il acquiert le droit de cité cantonal et communal de son lieu de rési-
 
 dence.
-Art. 3150
-Art. 31a51
+Art. 3153
+Art. 31a54
 Enfant d’une
 personne
 naturalisée
@@ -631,12 +697,29 @@ avant son 22e anniversaire, s’il a résidé au total cinq ans en Suisse,
 dont l’année précédant le dépôt de la demande.
 2 Il acquiert le droit de cité cantonal et communal du parent suisse.
 
-48
-49
+Art. 31b55
+Enfant d’une
+personne ayant
+perdu la nationalité suisse
 
-50
+1 L’enfant étranger qui n’a pu acquérir la nationalité suisse parce que
+
+l’un de ses parents l’avait perdue avant sa naissance peut obtenir la
+naturalisation facilitée s’il a des liens étroits avec la Suisse.
+2 Il acquiert le droit de cité cantonal et communal que le parent ayant
+
+perdu la nationalité suisse possédait en dernier lieu.
 
 51
+52
+
+53
+
+54
+
+55
+
+10
 
 Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1992
 (RO 1991 1034 1043; FF 1987 III 285).
@@ -649,32 +732,21 @@ personnes d’origine suisse et émoluments), avec effet au 1er janv. 2006
 Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
 (RO 2005 5233 5236; FF 2002 1815).
+Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
+personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
+(RO 2005 5233 5236; FF 2002 1815).
 
-9
+Acquisition et perte de la nationalité suisse – LF
 
 141.0
 
-Droit de cité. Etablissement. Séjour
-
-Art. 31b52
-Enfant d’une
-personne ayant
-perdu la nationalité suisse
-
-1 L’enfant étranger qui n’a pu acquérir la nationalité suisse parce que
-
-l’un de ses parents l’avait perdue avant sa naissance peut obtenir la
-naturalisation facilitée s’il a des liens étroits avec la Suisse.
-2 Il acquiert le droit de cité cantonal et communal que le parent ayant
-
-perdu la nationalité suisse possédait en dernier lieu.
-Art. 3253
+Art. 3256
 Compétence
 
 L’office statue sur la naturalisation facilitée, après avoir consulté le
 canton.
 
-d. Dispositions communes54
+d. Dispositions communes57
 Art. 33
 Enfants compris
 dans la naturalisation ou la
@@ -696,7 +768,7 @@ Art. 35
 Majorité
 
 Au sens de la loi, la majorité et la minorité sont celles du droit suisse
-(art. 14 CC55).
+(art. 14 CC58).
 Art. 36
 
 Résidence
@@ -708,35 +780,31 @@ Suisse conforme aux dispositions légales sur la police des étrangers.
 2 La résidence n’est pas interrompue lorsque l’étranger fait un court
 
 séjour hors de Suisse avec l’intention d’y revenir.
-52
+3 En revanche, elle prend fin dès la sortie de Suisse lorsque l’étranger
 
-53
-54
-55
+a déclaré son départ à la police ou a résidé en fait pendant plus de six
+mois hors de Suisse.
 
-10
+56
+57
+58
 
-Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
-personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
 Anciennement avant l’art. 32
 RS 210
 
-Acquisition et perte de la nationalité suisse – LF
+11
 
 141.0
 
-3 En revanche, elle prend fin dès la sortie de Suisse lorsque l’étranger
+Droit de cité. Etablissement. Séjour
 
-a déclaré son départ à la police ou a résidé en fait pendant plus de six
-mois hors de Suisse.
-Art. 3756
+Art. 3759
 Enquêtes
 
 Les autorités fédérales peuvent charger l’autorité cantonale de naturalisation d’effectuer les enquêtes nécessaires pour déterminer si le candidat remplit les conditions de la naturalisation.
-Art. 3857
+Art. 3860
 
 Emoluments
 
@@ -745,8 +813,8 @@ Emoluments
 tout au plus des émoluments couvrant les frais pour leurs décisions.
 2 Les émoluments de la Confédération sont remis en cas d’indigence.
 
-Art. 3958
-Art. 4059
+Art. 3961
+Art. 4062
 Art. 41
 Annulation
 
@@ -763,12 +831,14 @@ aux art. 12 à 17 peut être aussi annulée par l’autorité cantonale.
 nalité suisse aux membres de la famille qui l’ont acquise en vertu de la
 décision annulée.
 
-56
-
-57
-
-58
 59
+
+60
+
+61
+62
+
+12
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
@@ -781,11 +851,9 @@ Abrogé par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 personnes d’origine suisse et émoluments), avec effet au 1er janv. 2006
 (RO 2005 5233 5236; FF 2002 1815).
 
-11
+Acquisition et perte de la nationalité suisse – LF
 
 141.0
-
-Droit de cité. Etablissement. Séjour
 
 B. Perte par décision de l’autorité
 a. Libération
@@ -798,12 +866,12 @@ décision
 
 suisse s’il ne réside pas en Suisse et s’il a une nationalité étrangère ou
 l’assurance d’en obtenir une. L’art. 34 s’applique par analogie aux
-mineurs.60
+mineurs.63
 2 La libération est prononcée par l’autorité du canton d’origine.
 3 Le droit de cité cantonal et communal, de même que la nationalité
 
 suisse, se perdent lors de la notification de l’acte de libération.
-Art. 4361
+Art. 4364
 Art. 44
 Enfants
 compris dans
@@ -841,25 +909,26 @@ Emolument
 1 Les cantons peuvent percevoir un émolument de chancellerie pour
 
 l’examen d’une demande de libération.
-2 La notification de l’acte de libération ne peut toutefois dépendre du
 
-paiement de l’émolument.
-60
-61
-
-12
+63
+64
 
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 
-Acquisition et perte de la nationalité suisse – LF
+13
 
 141.0
 
+Droit de cité. Etablissement. Séjour
+
+2 La notification de l’acte de libération ne peut toutefois dépendre du
+
+paiement de l’émolument.
 3 L’office ne perçoit aucun émolument pour leur intervention dans la
 
-procédure de libération.62
+procédure de libération.65
 Art. 47
 Ressortissants
 de plusieurs
@@ -889,26 +958,26 @@ canton dont le droit de cité est en cause statue d’office ou sur
 demande.
 2 L’office a également qualité pour présenter la demande.
 
-62
+65
+
+14
 
 Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187 188; FF 2001 3657).
 
-13
+Acquisition et perte de la nationalité suisse – LF
 
 141.0
 
-Droit de cité. Etablissement. Séjour
-
-IV.63 Traitement de données personnelles
+IV.66 Traitement de données personnelles
 Art. 49a
 Traitement
 des données
 
 1 Pour accomplir les tâches qui lui incombent de par la présente loi,
 
-l’office64 peut traiter des données personnelles, y compris des données
+l’office67 peut traiter des données personnelles, y compris des données
 sensibles sur les opinions religieuses, les activités politiques, la santé,
 les mesures d’aide sociale et les poursuites ou sanctions pénales et
 administratives ainsi que des profils de la personnalité. Pour ce faire, il
@@ -952,15 +1021,13 @@ tâches.
 
 rend les données personnelles nécessaires à l’instruction des
 recours accessibles au Tribunal administratif fédéral par une procédure d’appel. Le Conseil fédéral définit quelles données peuvent être
-rendues accessibles.65
+rendues accessibles.68
 
-63
+66
 
-64
+67
 
-65
-
-14
+68
 
 Introduit par le ch. IV 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
@@ -972,14 +1039,25 @@ Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2008 relative à la mise �
 formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
 FF 2007 5789).
 
-Acquisition et perte de la nationalité suisse – LF
+15
 
 141.0
 
-V.66 Voies de recours67
-Art. 5068
-Art. 5169
-Recours70
+Droit de cité. Etablissement. Séjour
+
+V.69 Voies de recours70
+Art. 5071
+Recours devant
+un tribunal
+cantonal
+
+Les cantons instituent des autorités judiciaires qui connaissent des
+recours contre les refus de naturalisation ordinaire en qualité d’autorités cantonales de dernière instance.
+Art. 5172
+
+Recours à
+l'échelon
+fédéral73
 
 1 Les recours contre les décisions cantonales de dernière instance et
 
@@ -988,13 +1066,13 @@ sont régis par les dispositions générales de la procédure fédérale.
 2 Les
 
 cantons et communes concernés ont également qualité pour
-recourir.71
+recourir.74
 
-3 …72
+3 …75
 
-Art. 52 et 5373
+Art. 52 et 5376
 
-VI.74 Dispositions finales et transitoires
+VI.77 Dispositions finales et transitoires
 Art. 54
 Exécution
 
@@ -1003,27 +1081,31 @@ Exécution
 
 légitimation des ressortissants suisses.
 
-66
-67
-68
 69
 70
-
 71
+
 72
 73
+
 74
+75
+76
+77
+
+16
 
 Anciennement ch. IV
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
-Abrogé par le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours
+devant un tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+FF 2005 6495 6655).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
-des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours
+devant un tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+FF 2005 6495 6655).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Abrogé par le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
@@ -1031,11 +1113,9 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Anciennement ch. V
 
-15
+Acquisition et perte de la nationalité suisse – LF
 
 141.0
-
-Droit de cité. Etablissement. Séjour
 
 Art. 55
 Abrogation de
@@ -1043,18 +1123,18 @@ dispositions
 
 Toutes les dispositions contraires à la présente loi sont abrogées,
 notamment:
-La loi fédérale du 3 décembre 1850 sur l’heimatlosat75;
+La loi fédérale du 3 décembre 1850 sur l’heimatlosat78;
 la loi fédérale du 25 juin 1903 sur la naturalisation des étrangers et la
-renonciation à la nationalité suisse76.
-Art. 5677
-Art. 5778
+renonciation à la nationalité suisse79.
+Art. 5680
+Art. 5781
 
 Non rétroactivité
 
 L’acquisition et la perte de la nationalité suisse sont régies par le droit
 en vigueur au moment où le fait déterminant s’est produit. Les dispositions qui suivent sont réservées.
-Art. 57a79
-Art. 57b80
+Art. 57a82
+Art. 57b83
 
 Annulation du
 mariage d’une
@@ -1063,23 +1143,21 @@ mariage
 
 1 La femme qui a acquis la nationalité suisse par mariage en vertu de
 
-l’art. 3, al. 1, de la présente loi dans la teneur du 29 septembre 195281
+l’art. 3, al. 1, de la présente loi dans la teneur du 29 septembre 195284
 conserve la nationalité suisse après l’annulation du mariage si elle a
 contracté le mariage de bonne foi.
 2 Les enfants issus du mariage déclaré nul restent suisses même si
 
 leurs père et mère n’avaient pas contracté mariage de bonne foi.
 
-75
-76
-77
 78
 79
-
 80
 81
+82
 
-16
+83
+84
 
 [RS 1 91]
 [RS 1 93]
@@ -1096,11 +1174,13 @@ Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 
 Art. 3 al. 1 dans la teneur du 29 sept. 1952: «1 La femme étrangère acquiert la nationalité
 suisse par son mariage avec un Suisse.»
 
-Acquisition et perte de la nationalité suisse – LF
+17
 
 141.0
 
-Art. 5882
+Droit de cité. Etablissement. Séjour
+
+Art. 5885
 Réintégration
 d’anciennes
 Suissesses
@@ -1108,13 +1188,13 @@ Suissesses
 1 La
 
 femme qui, avant l’entrée en vigueur de la modification du
-3 octobre 200383, a perdu la nationalité suisse par mariage ou par
+3 octobre 200386, a perdu la nationalité suisse par mariage ou par
 inclusion dans la libération de son mari peut former une demande de
 réintégration.
 
 2 Les art. 18, 24, 25 et 33 à 41 sont applicables par analogie.
 
-Art. 58a84
+Art. 58a87
 Naturalisation
 facilitée des
 enfants de
@@ -1133,29 +1213,31 @@ une demande de naturalisation facilitée s’ils ont des liens étroits avec
 la Suisse.
 4 Les art. 26 et 32 à 41 sont applicables par analogie.
 
-Art. 58b85
-Art. 58c86
+Art. 58b88
+Art. 58c89
 Naturalisation
 facilitée des
 enfants de père
 suisse
 
-82
-
-83
-84
-
 85
 
 86
-
 87
+
+88
+
+89
+
+90
+
+18
 
 1 Un enfant de père suisse peut former une demande de naturalisation
 
 facilitée avant l’âge de 22 ans si les conditions de l’art. 1, al. 2, sont
 réunies et s’il est né avant l’entrée en vigueur de la modification du
-3 octobre 200387.
+3 octobre 200390.
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
@@ -1174,11 +1256,9 @@ personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 200
 (RO 2005 5233 5236; FF 2002 1815).
 Avant le 1er janv. 2006 (RO 2005 5233).
 
-17
+Acquisition et perte de la nationalité suisse – LF
 
 141.0
-
-Droit de cité. Etablissement. Séjour
 
 2 Après son 22e anniversaire, il peut former une demande de naturalisation facilitée s’il a des liens étroits avec la Suisse.
 3 Les art. 26 et 32 à 41 sont applicables par analogie.
@@ -1189,10 +1269,16 @@ vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
 loi.
-Date de l’entrée en vigueur: 1er janvier 195388
+Date de l’entrée en vigueur: 1er janvier 195391
 
-88
-
-18
+91
 
 ACF du 30 déc. 1952 (RO 1952 1129)
+
+19
+
+141.0
+
+20
+
+Droit de cité. Etablissement. Séjour

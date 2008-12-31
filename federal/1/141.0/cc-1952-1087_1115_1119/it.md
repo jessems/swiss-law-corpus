@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119"
 title: "Legge federale del 29 settembre 1952 su l'acquisto e la perdita della cittadinanza svizzera (Legge sulla cittadinanza, LCit)"
 short: "LCit"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’acquisto e la perdita della cittadinanza svizzera
 141.0
 
 (Legge sulla cittadinanza [LCit])1
-del 29 settembre 1952 (Stato 1° agosto 2008)
+del 29 settembre 1952 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 43 capoverso 1, 44 e 68 della Costituzione federale2;3
@@ -347,16 +347,83 @@ in vigore dal 1° gen. 2007 (RS 211.231).
 
 Cittadinanza. Domicilio. Dimora
 
+Art. 15a29
+Procedura
+nel Cantone
+
+1 La procedura a livello cantonale e comunale è retta dal diritto canto-
+
+nale.
+2 Il diritto cantonale può prevedere che una domanda di naturalizza-
+
+zione sia sottoposta per decisione agli aventi diritto di voto nell’ambito
+di un’assemblea comunale.
+Art. 15b30
+Obbligo di
+motivazione
+
+1 Il rifiuto di una domanda di naturalizzazione deve essere motivato.
+2 Gli aventi diritto di voto possono respingere una domanda di natura-
+
+lizzazione soltanto se una proposta di rifiuto è stata presentata e motivata.
+Art. 15c31
+Protezione della
+sfera privata
+
+1 I Cantoni provvedono affinché le procedure di naturalizzazione a
+
+livello cantonale e comunale tutelino la sfera privata.
+2 Agli aventi diritto di voto sono comunicati i dati seguenti:
+
+a.
+
+cittadinanza;
+
+b.
+
+durata di residenza;
+
+c.
+
+informazioni indispensabili per stabilire se il candidato adempie le condizioni di naturalizzazione, in particolare per quanto
+attiene alla sua integrazione nella società svizzera.
+
+3 Nella scelta dei dati secondo il capoverso 2, i Cantoni tengono conto
+
+della cerchia dei destinatari.
 Art. 16
 Cittadinanza
 onoraria
 
+29
+
+30
+
+31
+
+6
+
 Il conferimento da parte di un Cantone o di un Comune della cittadinanza onoraria a uno straniero, senza l’autorizzazione federale, non ha
 gli effetti di una naturalizzazione.
-Art. 1729
+
+Introdotto dal n. I della LF del 21 dic. 2007 (Procedura nel Cantone/Ricorso dinanzi a un
+tribunale cantonale), in vigore dal 1° gen. 2009 (RU 2008 5911 5912; FF 2005 6177
+6331).
+Introdotto dal n. I della LF del 21 dic. 2007 (Procedura nel Cantone/Ricorso dinanzi a un
+tribunale cantonale), in vigore dal 1° gen. 2009 (RU 2008 5911 5912; FF 2005 6177
+6331).
+Introdotto dal n. I della LF del 21 dic. 2007 (Procedura nel Cantone/Ricorso dinanzi a un
+tribunale cantonale), in vigore dal 1° gen. 2009 (RU 2008 5911 5912; FF 2005 6177
+6331).
+
+Acquisto e perdita della cittadinanza svizzera – LF
+
+141.0
+
+Art. 1732
 
 b. Reintegrazione
-Art. 1830
+Art. 1833
 Principio
 
 1 La reintegrazione presuppone che il richiedente:
@@ -369,16 +436,16 @@ b.
 
 ha vincoli con la Svizzera;
 
-c.31 si conforma all’ordinamento giuridico svizzero; e
+c.34 si conforma all’ordinamento giuridico svizzero; e
 d.
 
 non compromette la sicurezza interna o esterna della Svizzera.
 
 2 Se il richiedente non risiede in Svizzera si applica per analogia la
 
-condizione di cui al capoverso 1 lettera c.32
-Art. 19 e 2033
-Art. 2134
+condizione di cui al capoverso 1 lettera c.35
+Art. 19 e 2036
+Art. 2137
 Perenzione
 in seguito a
 nascita
@@ -391,18 +458,16 @@ cittadinanza svizzera per perenzione può, entro un termine di dieci
 anni, presentare una domanda di reintegrazione.
 2 Il richiedente che ha stretti vincoli con la Svizzera può presentare la
 
-domanda anche dopo la scadenza del termine.35
-
-29
-30
-31
+domanda anche dopo la scadenza del termine.38
 
 32
 33
 34
-35
 
-6
+35
+36
+37
+38
 
 Abrogato(i) dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
@@ -419,12 +484,14 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza
 persone di origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237;
 FF 2002 1736).
 
-Acquisto e perdita della cittadinanza svizzera – LF
+7
 
 141.0
 
-Art. 2236
-Art 2337
+Cittadinanza. Domicilio. Dimora
+
+Art. 2239
+Art 2340
 Svizzeri
 svincolati
 dalla loro
@@ -436,21 +503,21 @@ re una domanda di reintegrazione dopo un anno di residenza in Svizzera.
 2 Il richiedente che è stato svincolato dalla cittadinanza svizzera per
 
 acquistarne o conservarne un’altra può, se ha stretti vincoli con la
-Svizzera, presentare la domanda anche se risiede all’estero.38
-Art 2439
+Svizzera, presentare la domanda anche se risiede all’estero.41
+Art 2442
 Effetto
 
 Con la reintegrazione, il richiedente acquista la cittadinanza cantonale
 e l’attinenza comunale che ha avuto da ultimo.
-Art. 2540
+Art. 2543
 
 Competenza
 
-L’Ufficio federale41 pronuncia sulla reintegrazione; sente prima il
+L’Ufficio federale44 pronuncia sulla reintegrazione; sente prima il
 Cantone.
 
 c. Naturalizzazione agevolata
-Art. 2642
+Art. 2645
 Condizioni
 
 1 La naturalizzazione agevolata è accordata se il richiedente:
@@ -470,14 +537,16 @@ non compromette la sicurezza interna o esterna della Svizzera.
 2 Se il richiedente non risiede in Svizzera si applicano per analogia le
 
 condizioni di cui al capoverso 1.
-36
-37
-38
 39
 40
 41
-
 42
+43
+44
+
+45
+
+8
 
 Abrogato dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
@@ -496,13 +565,11 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza
 persone di origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237;
 FF 2002 1736).
 
-7
+Acquisto e perdita della cittadinanza svizzera – LF
 
 141.0
 
-Cittadinanza. Domicilio. Dimora
-
-Art. 2743
+Art. 2746
 Coniuge di
 un cittadino
 svizzero
@@ -526,7 +593,7 @@ vive da tre anni in unione coniugale con il cittadino svizzero.
 2 Il richiedente acquista la cittadinanza cantonale e l’attinenza comu-
 
 nale del coniuge svizzero.
-Art. 2844
+Art. 2847
 Coniuge di
 uno Svizzero
 dell’estero
@@ -567,14 +634,12 @@ zero, non è fissato termine minimo alcuno.
 
 la cittadinanza svizzera per annullamento del rapporto di filiazione con
 il genitore svizzero (art. 8). Egli acquista la cittadinanza cantonale e
-l’attinenza comunale che possedeva in precedenza.45
+l’attinenza comunale che possedeva in precedenza.48
 
-43
+46
 
-44
-45
-
-8
+47
+48
 
 Nuova espr. giusta il n. I della LF del 14 dic. 1984 (RU 1985 420; FF 1984 II 153).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
@@ -584,11 +649,13 @@ Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 Introdotto dal n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
 
-Acquisto e perdita della cittadinanza svizzera – LF
+9
 
 141.0
 
-Art. 3046
+Cittadinanza. Domicilio. Dimora
+
+Art. 3049
 Minorenne
 apolide
 
@@ -598,8 +665,8 @@ agevolata se ha risieduto complessivamente cinque anni in Svizzera,
 incluso l’anno precedente la domanda.
 2 Egli acquista la cittadinanza del Cantone e del Comune di residenza.
 
-Art. 3147
-Art. 31a48
+Art. 3150
+Art. 31a51
 Figlio di un
 genitore
 naturalizzato
@@ -614,7 +681,7 @@ domanda.
 
 acquista la cittadinanza cantonale e comunale del genitore
 svizzero.
-Art. 31b49
+Art. 31b52
 
 Figlio di un
 genitore che ha
@@ -627,16 +694,18 @@ stretti vincoli con la Svizzera, beneficiare della naturalizzazione agevolata.
 2 Egli acquista la cittadinanza cantonale e comunale che il genitore
 
 aveva da ultimo.
-Art. 3250
+Art. 3253
 Competenza
 
-46
-
-47
-
-48
 49
+
 50
+
+51
+52
+53
+
+10
 
 L’Ufficio federale pronuncia sulla naturalizzazione agevolata; sente
 prima il Cantone.
@@ -654,13 +723,11 @@ origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237; FF 20
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
 
-9
+Acquisto e perdita della cittadinanza svizzera – LF
 
 141.0
 
-Cittadinanza. Domicilio. Dimora
-
-d. Disposizioni comuni51
+d. Disposizioni comuni54
 Art. 33
 Estensione ai
 figli
@@ -682,7 +749,7 @@ Art. 35
 Maggiore età
 
 Per maggiore e minore età nel senso della presente legge si intendono
-quelle previste dalla legislazione svizzera (art. 14 CC52).
+quelle previste dalla legislazione svizzera (art. 14 CC55).
 Art. 36
 
 Residenza dello
@@ -699,14 +766,12 @@ breve tempo all’estero, con l’intenzione di ritornare nella Svizzera.
 
 zera dopo avere notificato la sua partenza alle autorità di polizia o ha
 soggiornato effettivamente all’estero durante più di sei mesi.
-Art. 3753
+Art. 3756
 Inchieste
 
-51
-52
-53
-
-10
+54
+55
+56
 
 Le autorità federali possono incaricare l’autorità cantonale di naturalizzazione di svolgere le inchieste necessarie per determinare se il
 candidato soddisfa le condizioni della naturalizzazione.
@@ -717,11 +782,13 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza
 persone di origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237;
 FF 2002 1736).
 
-Acquisto e perdita della cittadinanza svizzera – LF
+11
 
 141.0
 
-Art. 3854
+Cittadinanza. Domicilio. Dimora
+
+Art. 3857
 1 Le autorità federali e le autorità cantonali e comunali possono prele-
 
 Tasse
@@ -730,8 +797,8 @@ vare, per le loro decisioni, al massimo tasse che coprano le spese
 procedurali.
 2 La tassa federale è condonata in caso d’indigenza.
 
-Art 3955
-Art. 4056
+Art 3958
+Art. 4059
 Art. 41
 Annullamento
 
@@ -757,15 +824,17 @@ e decisione
 
 nanza se non risiede in Svizzera e possiede o gli è stata assicurata la
 cittadinanza di un altro Stato. L’articolo 34 è applicabile per analogia
-ai minorenni.57
+ai minorenni.60
 2 Lo svincolo è pronunciato dall’autorità del Cantone d’origine.
 
-54
-
-55
-56
-
 57
+
+58
+59
+
+60
+
+12
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle
 persone di origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237;
@@ -777,16 +846,14 @@ FF 2002 1736).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
 
-11
+Acquisto e perdita della cittadinanza svizzera – LF
 
 141.0
-
-Cittadinanza. Domicilio. Dimora
 
 3 La perdita della cittadinanza cantonale e dell’attinenza comunale, e
 
 con ciò la perdita della cittadinanza svizzera, avvengono con la notificazione dell’atto di svincolo.
-Art 4358
+Art 4361
 Art. 44
 Estensione
 ai figli
@@ -828,15 +895,13 @@ lo, una tassa di cancelleria.
 dipendere dal pagamento della tassa.
 3 L’Ufficio federale non riscuote tassa alcuna per il suo intervento
 
-nella procedura di svincolo.59
+nella procedura di svincolo.62
 Art. 47
 Cittadini di più
 Cantoni
 
-58
-59
-
-12
+61
+62
 
 1 Se il richiedente è cittadino di più Cantoni, l’autorità di ciascun
 
@@ -847,9 +912,11 @@ Nuovo testo giusta il n. II 1 dell’all. alla LF del 22 mar. 2002 concernente l
 di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 (RU 2003 187 188; FF 2001 3431).
 
-Acquisto e perdita della cittadinanza svizzera – LF
+13
 
 141.0
+
+Cittadinanza. Domicilio. Dimora
 
 2 Gli atti di svincolo dei Cantoni sono notificati tutti insieme.
 3 La notificazione di un solo atto di svincolo implica la perdita della
@@ -872,18 +939,20 @@ domanda l’autorità del Cantone del quale la persona ha la cittadinanza
 che è pure messa in discussione.
 2 La domanda può essere presentata anche dall’Ufficio federale.
 
-IV.60 Trattamento di dati personali
+IV.63 Trattamento di dati personali
 Art. 49a
 Trattamento dei
 dati
 
-60
+63
 
-61
+64
+
+14
 
 1 Per adempiere i suoi compiti conformemente alla presente legge,
 
-l’Ufficio federale (...)61 può trattare dati personali, compresi profili
+l’Ufficio federale (...)64 può trattare dati personali, compresi profili
 della personalità e dati degni di particolare protezione relativi alle
 opinioni religiose, alle attività politiche, alla salute, a misure di assistenza sociale e a perseguimenti e sanzioni amministrativi e penali. A
 tale scopo gestisce un sistema d’informazione elettronico.
@@ -895,11 +964,9 @@ Nuova espr. giusta il n. II 1 dell’all. alla LF del 22 mar. 2002 concernente l
 di disposizioni organizzative del diritto federale (RU 2003 187 188; FF 2001 3431).
 Di detta modifica é stato tenuto conto in tutto il presente testo.
 
-13
+Acquisto e perdita della cittadinanza svizzera – LF
 
 141.0
-
-Cittadinanza. Domicilio. Dimora
 
 2 Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 
@@ -938,51 +1005,60 @@ all’acquisto e alla perdita della cittadinanza svizzera tutti i dati necessari
 2 Rende accessibili per il Tribunale amministrativo federale, mediante
 
 procedura di richiamo, i dati personali necessari all’istruzione dei
-ricorsi. Il Consiglio federale disciplina il volume di tali dati.62
+ricorsi. Il Consiglio federale disciplina il volume di tali dati.65
 
-V. Rimedi giuridici63
-Art. 5064
-Art. 5165
-Ricorsi
+V. Rimedi giuridici66
+Art. 5067
+Ricorso dinanzi
+a un tribunale
+cantonale
+
+I Cantoni istituiscono autorità giudiziarie che decidono in ultima istanza cantonale sui ricorsi contro le decisioni di rifiuto della naturalizzazione ordinaria.
+Art. 5168
+
+Ricorsi a livello
+federale69
+
+65
+
+66
+67
+
+68
+69
 
 1 I ricorsi contro le decisioni cantonali di ultima istanza e contro le
 decisioni delle autorità amministrative della Confederazione sono disciplinati dalle disposizioni generali sull’amministrazione della giustizia
 federale.
-2 Sono parimenti legittimati a ricorrere i Cantoni e i Comuni diretta-
-
-mente interessati.66
-3 …67
-62
-
-63
-64
-65
-66
-67
-
-14
 
 Nuovo testo giusta il n. II 2 della LF del 20 mar. 2008 concernente l’aggiornamento
 formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
 FF 2007 5575).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245). Originario IV.
-Abrogato dal n. 2 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. I della LF del 21 dic. 2007 (Procedura nel Cantone/Ricorso
+dinanzi a un tribunale cantonale), in vigore dal 1° gen. 2009 (RU 2008 5911 5912;
+FF 2005 6177 6331).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
-Nuovo testo giusta il n. 2 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 2 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. I della LF del 21 dic. 2007 (Procedura nel Cantone/Ricorso
+dinanzi a un tribunale cantonale), in vigore dal 1° gen. 2009 (RU 2008 5911 5912; FF
+2005 6177 6331).
 
-Acquisto e perdita della cittadinanza svizzera – LF
+15
 
 141.0
 
-Art. 52 e 5368
+Cittadinanza. Domicilio. Dimora
 
-VI.69 Disposizioni finali e transitorie
+2 Sono parimenti legittimati a ricorrere i Cantoni e i Comuni diretta-
+
+mente interessati.70
+3 …71
+
+Art. 52 e 5372
+
+VI.73 Disposizioni finali e transitorie
 Art. 54
 Esenzione
 
@@ -998,27 +1074,33 @@ disposizioni
 
 Tutte le disposizioni contrarie alla presente legge sono abrogate, in
 particolare:
-la legge federale del 3 dicembre 185070 sui privi di patria;
-la legge federale del 25 giugno 190371 sull’acquisto della cittadinanza
+la legge federale del 3 dicembre 185074 sui privi di patria;
+la legge federale del 25 giugno 190375 sull’acquisto della cittadinanza
 svizzera e sulla rinunzia alla stessa.
-Art. 5672
-Art. 5773
+Art. 5676
+Art. 5777
 
 Irretroattività
 
-L’acquisto e la perdita della cittadinanza svizzera sono retti dal diritto
-vigente nel momento in cui è avvenuto il fatto determinante. Sono
-salvi gli articoli seguenti.
-Art. 57a74
-
-68
-69
 70
 71
 72
 73
 74
+75
+76
+77
 
+16
+
+L’acquisto e la perdita della cittadinanza svizzera sono retti dal diritto
+vigente nel momento in cui è avvenuto il fatto determinante. Sono
+salvi gli articoli seguenti.
+
+Nuovo testo giusta il n. 2 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Abrogato dal n. 2 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 Abrogati dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 Originario V.
 [CS 1 95]
@@ -1027,18 +1109,13 @@ Abgrogato dal n. II 2 della LF del 20 mar. 2008 concernente l’aggiornamento fo
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Nuovo testo giusta il n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
-Introdotto dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
-Abrogato dal n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle persone di
-origine svizzera e tasse), con effetto dal 1° gen. 2006 (RU 2005 5233 5237;
-FF 2002 1736).
 
-15
+Acquisto e perdita della cittadinanza svizzera – LF
 
 141.0
 
-Cittadinanza. Domicilio. Dimora
-
-Art. 57b75
+Art. 57a78
+Art. 57b79
 Annullamento
 del matrimonio
 di una svizzera
@@ -1047,23 +1124,23 @@ per matrimonio
 1 La donna che ha acquistato la cittadinanza svizzera per matrimonio
 
 secondo l’articolo 3 capoverso 1 della presente legge nel tenore del
-29 settembre 195276 conserva la cittadinanza svizzera dopo l’annullamento del matrimonio se al momento della celebrazione era in buona
+29 settembre 195280 conserva la cittadinanza svizzera dopo l’annullamento del matrimonio se al momento della celebrazione era in buona
 fede.
 2 I figli nati da un matrimonio dichiarato nullo rimangono cittadini
 
 svizzeri anche se i genitori avevano contratto matrimonio in malafede.
-Art. 5877
+Art. 5881
 Reintegrazione
 di ex svizzere
 
 1 La
 
 donna che, prima dell’entrata in vigore della modifica del
-3 ottobre 200378 della presente legge, ha perso la cittadinanza svizzera
+3 ottobre 200382 della presente legge, ha perso la cittadinanza svizzera
 per matrimonio o per inclusione nello svincolo del marito può presentare una domanda di reintegrazione.
 2 Si applicano per analogia gli articoli 18, 24, 25 e 33–41.
 
-Art. 58a79
+Art. 58a83
 Naturalizzazione
 agevolata dei
 figli di svizzere
@@ -1079,16 +1156,19 @@ aveva da ultimo, e con ciò la cittadinanza svizzera.
 
 ra, questi possono anch’essi presentare una domanda di naturalizzazione agevolata.
 4 Si applicano per analogia gli articoli 26 e 32–41.
-
-75
-76
-77
-
 78
+
 79
+80
+81
 
-16
+82
+83
 
+Introdotto dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
+Abrogato dal n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle persone di
+origine svizzera e tasse), con effetto dal 1° gen. 2006 (RU 2005 5233 5237;
+FF 2002 1736).
 Introdotto dal n. I della L del 23 mar. 1990, in vigore dal 1° gen. 1992
 (RU 1991 1034 1043; FF 1987 III 245).
 Art. 3 cpv. 1 nel tenore del 29 set. 1952: « La donna straniera acquista la cittadinanza
@@ -1102,12 +1182,14 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza
 persone di origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237;
 FF 2002 1736).
 
-Acquisto e perdita della cittadinanza svizzera – LF
+17
 
 141.0
 
-Art. 58b80
-Art. 58c81
+Cittadinanza. Domicilio. Dimora
+
+Art. 58b84
+Art. 58c85
 Naturalizzazione
 agevolata del
 figlio di padre
@@ -1115,7 +1197,7 @@ svizzero
 
 1 Il figlio di padre svizzero, se adempie le condizioni di cui all’arti-
 
-colo 1 capoverso 2 ed è nato prima dell’entrata in vigore della modifica del 3 ottobre 200382 della presente legge, può presentare una
+colo 1 capoverso 2 ed è nato prima dell’entrata in vigore della modifica del 3 ottobre 200386 della presente legge, può presentare una
 domanda di naturalizzazione agevolata prima del compimento del
 ventiduesimo anno d’età.
 2 Compiuti i ventidue anni, può presentare una domanda di naturaliz-
@@ -1127,13 +1209,15 @@ Art. 59
 Entrata in vigore
 
 Il Consiglio federale fissa l’entrata in vigore della presente legge.
-Data dell’entrata in vigore: 1° gennaio 195383
+Data dell’entrata in vigore: 1° gennaio 195387
 
-80
+84
 
-81
-82
-83
+85
+86
+87
+
+18
 
 Introdotto dal n. I della L del 23 mar. 1990 (RU 1991 1034; FF 1987 III 245).
 Abrogato dal n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle persone di
@@ -1143,11 +1227,3 @@ Introdotto dal n. I della LF del 3 ott. 2003 (Acquisto della cittadinanza delle 
 origine svizzera e tasse), in vigore dal 1° gen. 2006 (RU 2005 5233 5237; FF 2002 1736).
 Prima del 1° gen. 2006 (RU 2005 5233).
 DCF del 30 dic. 1952 (RU 1952 1133).
-
-17
-
-141.0
-
-18
-
-Cittadinanza. Domicilio. Dimora
