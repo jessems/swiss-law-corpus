@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "415.0"
 title: "Kirchensteuergesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117857/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21424"
 format: "pdf"
 ---
@@ -144,12 +144,12 @@ paroissial.
 Art. 15
 Contestation de l'assujettissement à l'impôt
 1 L'assujettissement à l'impôt paroissial peut faire l'objet d'une opposition devant le conseil de paroisse.
-2 La décision sur opposition rendue par le conseil de paroisse peut être contestée par un recours auprès
+2 La décision sur opposition rendue par le conseil de paroisse est susceptible de recours devant la
 
-de la Direction de la justice, des affaires communales et des affaires ecclésiastiques qui statue
-définitivement.
-3 La procédure est régie par la loi sur la procédure et la juridiction administratives.
+Direction de la justice, des affaires communales et des affaires ecclésiastiques. [Teneur du 10. 4. 2008]
+3 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
+administratives (LPJA) [RSB 155.21]. [Teneur du 10. 4. 2008]
 Art. 16 [Teneur du 21. 5. 2000]
 Contestation du calcul de l'impôt
 1 Les bases de calcul, l’application des tarifs ainsi que le calcul de l’impôt paroissial ne peuvent être
@@ -195,12 +195,12 @@ municipaux.
 2 La procédure est régie par la loi sur les impôts. [Teneur du 21. 5. 2000]
 3 ... [Abrogé le 21. 5. 2000]
 
-Art. 21
+Art. 21 [Teneur du 10. 4. 2008]
 Remise d'impôt
-1 Une remise de l'impôt cantonal [Teneur du 21. 5. 2000] accordée par l'autorité compétente est valable
+1 Une décision relative à la remise de l’impôt cantonal rendue par l’autorité compétente est valable dans
 
-dans les mêmes proportions pour l'impôt paroissial.
-2 Le conseil de paroisse statue en dernier ressort sur les demandes de remise de l'impôt paroissial.
+les mêmes proportions pour l’impôt paroissial.
+2 Le conseil de paroisse statue sur les demandes ne portant que sur la remise de l’impôt paroissial.
 
 Art. 22
 Responsabilité des héritiers
@@ -243,3 +243,5 @@ ROB 00–124 (art. 290); L sur les impôts; en vigueur dès le 1. 1. 2001
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
