@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080501-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 734.7
 
 (Stromversorgungsgesetz, StromVG)
-vom 23. März 2007 (Stand am 1. Mai 2008)
+vom 23. März 2007 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 89, 91 Absatz 1, 96 und 97 Absatz 1 der Bundesverfassung1,
@@ -239,7 +239,8 @@ die Gewährleistung eines sicheren, leistungsfähigen und effizienten Netzes;
 
 b.
 
-die Organisation der Netznutzung und die Regulierung des Netzes unter Berücksichtigung des Austausches mit anderen Netzen;
+die Organisation der Netznutzung und die Regulierung des Netzes unter
+Berücksichtigung des Austausches mit anderen Netzen;
 
 c.
 
@@ -396,7 +397,8 @@ keine freie Kapazität vorhanden ist;
 
 c.
 
-bei grenzüberschreitender Netznutzung vom ausländischen Staat kein Gegenrecht gewährt wird; oder
+bei grenzüberschreitender Netznutzung vom ausländischen Staat kein
+Gegenrecht gewährt wird; oder
 
 d.
 
@@ -476,7 +478,8 @@ Anrechenbare Netzkosten
 
 1 Als anrechenbare Kosten gelten die Betriebs- und Kapitalkosten eines sicheren,
 
-leistungsfähigen und effizienten Netzes. Sie beinhalten einen angemessenen Betriebsgewinn.
+leistungsfähigen und effizienten Netzes. Sie beinhalten einen angemessenen
+Betriebsgewinn.
 2 Als Betriebskosten gelten die Kosten für die mit dem Betrieb der Netze direkt
 
 zusammenhängenden Leistungen. Dazu zählen insbesondere die Kosten für Systemdienstleistungen sowie für den Unterhalt der Netze.
@@ -541,10 +544,12 @@ Verfahren regeln.
 haben Lieferungen auf Grund von internationalen Bezugs- und Lieferverträgen, die
 vor dem 31. Oktober 2002 abgeschlossen worden sind, sowie Lieferungen nach
 Artikel 13 Absatz 3 Vorrang.
-3 Die Nutzung zugeteilter Kapazität darf nur eingeschränkt werden, wenn die Si-
+3 Die
 
-cherheit des Übertragungsnetzes gefährdet ist und die nationale Netzgesellschaft
+Nutzung zugeteilter Kapazität darf nur eingeschränkt werden, wenn die
+Sicherheit des Übertragungsnetzes gefährdet ist und die nationale Netzgesellschaft
 keine anderen zumutbaren und wirtschaftlich vertretbaren Massnahmen zum Ausgleich der Netzbelastung ergreifen kann.
+
 4 Wird zugeteilte Kapazität nicht in Anspruch genommen, so muss sie erneut nach
 
 marktorientierten Verfahren zugeteilt werden.
@@ -609,11 +614,6 @@ Vertreter in den Verwaltungsrat abzuordnen. Sie berücksichtigen dabei eine ausg
 9 Die Vertretung der verschiedenen Erzeuger- und Verbraucherregionen ist in den
 
 Organen sicherzustellen.
-Art. 19
-
-Statuten der nationalen Netzgesellschaft
-
-1 Die Statuten und deren Änderung müssen vom Bundesrat genehmigt werden.
 
 9
 
@@ -621,6 +621,11 @@ Statuten der nationalen Netzgesellschaft
 
 Energie
 
+Art. 19
+
+Statuten der nationalen Netzgesellschaft
+
+1 Die Statuten und deren Änderung müssen vom Bundesrat genehmigt werden.
 2 Der Bundesrat prüft dabei insbesondere, ob die Statuten oder deren Änderung
 
 gewährleisten:
@@ -734,7 +739,8 @@ an Gemeinwesen. Sie kann Absenkungen verfügen oder Erhöhungen untersagen;
 
 c.
 
-den Entscheid über die Verwendung der Einnahmen nach Artikel 17 Absatz 5.
+den Entscheid über die Verwendung der Einnahmen nach Artikel 17
+Absatz 5.
 
 3 Die ElCom beobachtet und überwacht die Entwicklung der Elektrizitätsmärkte im
 
@@ -893,7 +899,8 @@ Art. 31
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 Art. 32
 
-Übergangsbestimmung für Einnahmen aus marktorientierten Zuteilungsverfahren
+Übergangsbestimmung für Einnahmen aus marktorientierten
+Zuteilungsverfahren
 
 Die Einnahmen aus marktorientierten Zuteilungsverfahren nach Artikel 17 Absatz 5
 dürfen während zwei Jahren ab Inkrafttreten dieses Gesetzes auch zur Entschädigung von weiteren Kosten im Übertragungsnetz, insbesondere von risikoadäquaten Entschädigungen der Eigentümer des Übertragungsnetzes, verwendet
@@ -927,11 +934,13 @@ Stromversorgungsgesetz
 
 734.7
 
-5 Kommen die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach Ab-
+5 Kommen
 
-satz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft oder
-von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen
-des Bundesgesetzes vom 20. Juni 19306 über die Enteignung sind nicht anwendbar.
+die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach
+Absatz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft
+oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 19306 über die Enteignung sind nicht
+anwendbar.
+
 6 Die nach den Absätzen 1 und 4 erforderlichen Umstrukturierungen sind von jeg-
 
 lichen direkten und indirekten Steuern des Bundes, der Kantone und Gemeinden
@@ -957,8 +966,8 @@ Art. 7 und 13 Abs. 3 Bst. b: zu einem späteren Zeitpunkt
 7
 
 SR 711
-V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14. März 2008 (AS 2008
-775)
+V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14. März 2008
+(AS 2008 775)
 
 15
 
@@ -978,257 +987,63 @@ Art. 27
 
 2. Energiegesetz vom 26. Juni 19989
 Art. 1 Abs. 3–5
-3 Die durchschnittliche Jahreserzeugung von Elektrizität aus erneuerbaren Energien
-
-ist bis zum Jahr 2030 gegenüber dem Stand im Jahr 2000 um mindestens 5400 GWh
-zu erhöhen. Der Bundesrat kann Elektrizität, welche aus erneuerbaren Energien im
-Ausland erzeugt wurde, bis zu einem Anteil von 10 Prozent diesem Ziel anrechnen.
-4 Die durchschnittliche Jahreserzeugung von Elektrizität aus Wasserkraftwerken ist
-
-bis zum Jahr 2030 gegenüber dem Stand im Jahr 2000 um mindestens 2000 GWh zu
-erhöhen.
-5 Der Endenergieverbrauch der privaten Haushalte ist bis zum Jahr 2030 mindestens
-
-auf dem Niveau im Zeitpunkt des Inkrafttretens dieser Bestimmung zu stabilisieren.
+…
 Art. 5a
-
-Kennzeichnung und Herkunftsnachweis von Elektrizität
-
-Zum Schutz der Endverbraucher kann der Bundesrat Vorschriften über die Kennzeichnung von Elektrizität erlassen, insbesondere über die Art der Elektrizitätserzeugung und die Herkunft der Elektrizität. Er kann eine Pflicht zur Kennzeichnung
-sowie zum Nachweis der Herkunft von Elektrizität einführen.
+…
 Art. 6a
+…
+Art. 7
+…
+Art. 7a
+…
+Art. 7b
+…
+Art. 8 Abs. 1 Einleitungssatz und 3
+…
 
-Versorgungssicherheit
-
-1 Zeichnet sich ab, dass die Versorgung der Schweiz mit Elektrizität längerfristig
-
-nicht genügend gesichert ist, schaffen Bund und Kantone im Rahmen ihrer Zuständigkeiten zeitgerecht die Voraussetzungen, dass möglichst im Inland Produktionskapazitäten bereitgestellt werden können. Sie stellen sicher, dass:
-a.
 8
 9
 
 16
 
-die notwendigen Abläufe und Verfahren rasch durchgeführt werden;
 SR 641.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 730.0
+SR 730.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Stromversorgungsgesetz
 
 734.7
 
-b.
+Art. 9 Abs. 2 und 3
+…
+Art. 15a
+…
+Art. 15b
+…
+Gliederungstitel vor Art. 15c
+…
+Art. 15c
+…
+Art. 19 Abs. 1 erster Satz
+…
+Art. 20 Abs. 3
+…
+Art. 25 Abs. 1bis
+…
+8. Kapitel: …
+Art. 28a
+…
 
-bei ihren Bauten sowie Anlagen, Planungen, Finanzierungen und anderen
-Tätigkeiten die Erzeugungstechnologien bevorzugt werden, die wirtschaftlich sowie klimaneutral sind und sich am betreffenden Standort eignen;
-
-c.
-
-der Staat mit der Energiewirtschaft zusammenarbeitet.
-
-2 Der Bund setzt sich für eine genügende Zusammenarbeit mit dem Ausland ein.
-
-Art. 7
-
-Anschlussbedingungen für fossile und erneuerbare Energie
-
-1 Netzbetreiber sind verpflichtet, in ihrem Netzgebiet die fossile und erneuerbare
-
-Energie, ausgenommen Elektrizität aus Wasserkraftanlagen mit einer Leistung über
-10 MW, in einer für das Netz geeigneten Form abzunehmen und zu vergüten. Bei
-der Produktion von Elektrizität aus fossilen Energien gilt die Abnahmepflicht nur,
-wenn die Elektrizität regelmässig produziert und gleichzeitig die erzeugte Wärme
-genutzt wird.
-2 Die Vergütung richtet sich nach marktorientierten Bezugspreisen für gleichwertige
-
-Energie. Der Bundesrat regelt die Einzelheiten.
-3 Die Netzbetreiber liefern die Energie den Produzenten zu Bezugspreisen, die sie
-
-von den übrigen Abnehmern verlangen.
-Art. 7a10
-...
-Art. 7b
-
-Lieferung von Elektrizität aus erneuerbaren Energien
-
-1 Zur Erreichung der Ziele nach Artikel 1 Absätze 3–5 treffen die Elektrizitätsver-
-
-sorgungsunternehmen untereinander Vereinbarungen über die Zubaumengen von
-Elektrizität aus erneuerbaren Energien sowie den Handel mit dem ökologischen
-Mehrwert dieser Elektrizität.
-2 Elektrizität, die nach Artikel 7a abgenommen und vergütet werden muss, wird
-
-allen Elektrizitätsversorgungsunternehmen entsprechend ihrem Lieferanteil von
-Elektrizität am gesamten Endverbrauch gutgeschrieben.
-3 Die Elektrizitätsversorgungsunternehmen treffen Massnahmen zur Förderung des
-
-sparsamen und rationellen Elektrizitätsverbrauchs sowie der Nutzung von einheimischen und erneuerbaren Energien.
-4 Falls sich abzeichnet, dass die Ziele nach Artikel 1 Absätze 3 und 4 nicht erreicht
-
-werden können, kann der Bundesrat den Elektrizitätsversorgungsunternehmen
-frühestens für das Jahr 2016 verpflichtende Vorgaben für die Lieferung von Elektrizität aus erneuerbaren Energien machen. Der Bundesrat regelt die Einzelheiten,
-insbesondere:
+3. Elektrizitätsgesetz vom 24. Juni 190210
+Art. 15 Abs. 2
+…
 
 10
 
-a.
-
-die erforderlichen Zubaumengen von Elektrizität aus erneuerbaren Energien;
-
-b.
-
-die Anforderungen an die Ausgabe und den Handel von Zertifikaten;
-
-Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 734.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 17
 
 734.7
-
-Energie
-
-c.
-
-die Bezeichnung der für die Ausgabe und den Handel der Zertifikate zuständigen Stellen;
-
-d.
-
-die Ersatzzahlungen, wenn die Zubaumengen nicht erreicht oder die Zertifikate nicht erbracht werden können.
-
-Art. 8 Abs. 1 Einleitungssatz und 311
-...
-Art. 9 Abs. 2 und 3
-2 Die Kantone erlassen Vorschriften über die sparsame und rationelle Energienut-
-
-zung in Neubauten und bestehenden Gebäuden und unterstützen die Umsetzung
-entsprechender Verbrauchsstandards. Dabei berücksichtigen sie den Stand der
-Technik und vermeiden ungerechtfertigte technische Handelshemmnisse.
-3 Sie erlassen insbesondere Vorschriften über:
-
-a.
-
-den maximal zulässigen Anteil nicht erneuerbarer Energien zur Deckung des
-Wärmebedarfs für Heizung und Warmwasser;
-
-b.
-
-die Neuinstallation und den Ersatz von ortsfesten elektrischen Widerstandsheizungen;
-
-c.
-
-Zielvereinbarungen mit Grossverbrauchern;
-
-d.
-
-die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung bei Neubauten und bei wesentlichen Erneuerungen bestehender Gebäude.
-
-Art. 15a
-
-Risikoabsicherungen
-
-1 Zur Erreichung der Ziele nach Artikel 1 Absätze 3 und 4 können die Netzbetreiber
-
-Bürgschaften zur Risikoabsicherung von Anlagen zur Nutzung von Geothermie
-leisten, deren Höhe höchstens 50 Prozent der Investitionskosten beträgt.
-2 Der Bundesrat regelt die Einzelheiten. Er kann insbesondere Mindestanforderun-
-
-gen an die Anlagen zur Nutzung von Geothermie nach Absatz 1 vorsehen.
-Art. 15b
-
-Zuschläge auf die Übertragungskosten der Hochspannungsnetze
-
-1 Die Netzgesellschaft erhebt einen Zuschlag auf die Übertragungskosten der Hoch-
-
-spannungsnetze zur Finanzierung:
-a.
-
-der nicht durch Marktpreise gedeckten Kosten der Netzbetreiber für die Übernahme von Elektrizität nach den Artikeln 7a Absatz 1 und 28a Absatz 1;
-
-b.
-
-der Kosten für wettbewerbliche Ausschreibungen nach Artikel 7a Absatz 3;
-
-c.
-
-der Verluste aus Bürgschaften nach Artikel 15a Absatz 1.
-
-2 Die Netzgesellschaft kann den Zuschlag auf die Betreiber der unterliegenden Netze
-
-überwälzen. Diese können den Zuschlag auf die Endverbraucher überwälzen.
-11
-
-18
-
-Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Stromversorgungsgesetz
-
-734.7
-
-3 Der Zuschlag darf für Endverbraucher, deren Elektrizitätskosten mehr als 10 Pro-
-
-zent der Bruttowertschöpfung ausmachen, höchstens 3 Prozent der Elektrizitätskosten betragen. Der Bundesrat kann in Härtefällen auch für andere Endverbraucher, die
-durch den Zuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden,
-einen Maximalsatz vorsehen.
-4 Die Summe der Zuschläge darf 0,6 Rappen pro kWh auf dem Endverbrauch pro
-
-Jahr nicht überschreiten; davon sind mindestens 0,5 Rappen für die Einspeisevergütung nach Artikel 7a reserviert. Die Summe der laufenden Bürgschaften und der auf
-die Übertragungskosten der Hochspannungsnetze überwälzten Bürgschaftsverluste
-darf 150 Millionen Franken nicht übersteigen.
-5 Die
-
-Netzgesellschaft kann einen Fonds einrichten, der bedarfsgerecht aus den
-Zuschlägen nach Absatz 1 geäufnet wird.
-Gliederungstitel vor Art. 15c
-
-4a. Kapitel: Internationale Vereinbarungen
-Art. 15c
-Der Bundesrat kann unter Vorbehalt von Artikel 7a Absatz 2 Regierungs- und
-Verwaltungsorganisationsgesetz vom 21. März 199712 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
-Art. 19 Abs. 1 erster Satz
-1 Die Kantone vollziehen die Artikel 6 und 9; sie werden dabei vom Bund unter-
-
-stützt. …
-Art. 20 Abs. 3
-3 Der Bundesrat beurteilt alle fünf Jahre die Wirkung der Massnahmen dieses Geset-
-
-zes und erstattet der Bundesversammlung Bericht über die Ergebnisse sowie den
-Stand zur Erreichung der in Artikel 1 genannten Ziele. Zeichnet sich ab, dass die
-Ziele nicht erreicht werden können, beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.
-Art. 25 Abs. 1bis
-1bis Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energieerzeugungsanlagen und den Zuschlägen auf die Übertragungskosten (Art. 7, 7a, 15b
-und 28a) beurteilt die Elektrizitätskommission.
-
-12
-
-SR 172.010
-
-19
-
-734.7
-
-Energie
-
-8. Kapitel: Schlussbestimmungen
-Art. 28a
-
-Übergangsbestimmungen zur Änderung vom 23. März 2007
-
-1 Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten
-
-für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen,
-gelten die Anschlussbedingungen nach Artikel 7 in der Fassung vom 26. Juni 199813
-für Wasserkraftwerke bis zum 31. Dezember 2035 und für alle übrigen Anlagen bis
-zum 31. Dezember 2025.
-2 Die Elektrizitätskommission kann bei Verträgen nach Absatz 1, welche die Ab-
-
-nahme von Elektrizität aus Wasserkraftwerken regeln, in Einzelfällen die Vergütung
-angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein
-offensichtliches Missverhältnis besteht.
-
-3. Elektrizitätsgesetz vom 24. Juni 190214
-Art. 15 Abs. 2
-…
 Art. 15a
 …
 Art. 19
@@ -1238,32 +1053,16 @@ Art. 44
 Art. 55
 …
 
-13
-14
-
-20
-
-AS 1999 197
-SR 734.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Stromversorgungsgesetz
-
-734.7
-
-4. Börsengesetz vom 24. März 199515
+4. Börsengesetz vom 24. März 199511
 Art. 2 Bst. b
 …
 Art. 2a
 …
 
-15
+11
+
+18
 
 SR 954.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-21
-
-734.7
-
-22
 
 Energie

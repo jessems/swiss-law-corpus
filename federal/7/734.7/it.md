@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080501-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.7
 
 (LAEl)
-del 23 marzo 2007 (Stato 1° maggio 2008)
+del 23 marzo 2007 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 89, 91 capoverso 1, 96 e 97 capoverso 1 della Costituzione federale1;
@@ -979,303 +979,86 @@ Le leggi qui appresso sono modificate come segue:
 
 1. Legge del 2 settembre 19998 sull’IVA
 Art. 27
-...
+…
 
-2. Legge del 26 giugno 19989 sull’energia10
+2. Legge del 26 giugno 19989 sull’energia
 Art. 1 cpv. 3–5
-3 La generazione annua media di elettricità a partire da energie rinnovabili deve
-
-essere aumentata entro il 2030 di almeno 5400 GWh rispetto al livello del 2000.
-Come parte integrante di questo aumento il Consiglio federale può considerare, fino
-al 10 per cento, anche l’elettricità generata all’estero a partire da energie rinnovabili.
-4 La generazione annua media di elettricità proveniente da centrali idroelettriche
-
-deve essere aumentata entro il 2030 di almeno 2000 GWh rispetto al livello del
-2000.
-5 Il consumo energetico finale delle economie domestiche private deve essere stabi-
-
-lizzato entro il 2030 almeno al suo livello al momento dell’entrata in vigore della
-presente disposizione.
+…
 Art. 5a
-
-Caratterizzazione dell’elettricità e attestazione della sua provenienza
-
-A tutela dei consumatori finali il Consiglio federale può emanare disposizioni sulla
-caratterizzazione dell’elettricità, segnatamente sul tipo di generazione e sulla provenienza dell’elettricità. Esso può introdurre un obbligo di caratterizzazione e di attestazione della provenienza.
+…
 Art. 6a
-
-Sicurezza dell’approvvigionamento
-
-1 Se si prospetta che l’approvvigionamento della Svizzera in elettricità non è suffi-
-
-cientemente assicurato a lungo termine, nel quadro delle loro competenze la Confederazione e i Cantoni creano tempestivamente le condizioni necessarie affinché si
+…
+Art. 7
+…
+Art. 7a
+…
+Art. 7b
+…
+Art. 8 cpv. 1 frase introduttiva e 3
+…
 
 8
 9
-10
 
 16
 
 RS 641.20. La modifica qui appresso é inserita nella L menzionata.
-RS 730.0
-Le modifiche qui appresso sono inserite nella L menzionata.
+RS 730.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Approvvigionamento elettrico
 
 734.7
 
-possano approntare capacità di produzione possibilmente in Svizzera. Essi assicurano che:
-a.
+Art. 9 cpv. 2 e 3
+…
+Art.15b
+…
+Titolo prima dell’art. 15c
 
-i processi e le procedure necessari siano eseguiti rapidamente;
+…
+Art. 15c
+…
+Art. 19 cpv. 1 primo periodo
+…
+Art. 20 cpv. 3
+…
+Art. 25 cpv. 1bis
+…
 
-b.
+Capitolo 8: …
+Art. 28a
+…
 
-a proposito di costruzioni, impianti, pianificazioni, finanziamenti e altre loro
-attività, vengano privilegiate le tecnologie di generazione improntate all’economicità e alla neutralità dell’impatto climatico, nonché idonee all’ubicazione corrispondente;
+3. Legge del 24 giugno 190210 sugli impianti elettrici
+Art. 15 cpv. 2
+…
+Art. 15a
+…
 
-c.
+10
 
-assicurano che lo Stato collabori con l’economia energetica.
-
-2 La Confederazione si adopera per una collaborazione sufficiente con l’estero.
-
-Art. 7
-
-Condizioni di raccordo per le energie fossili e per quelle rinnovabili
-
-1 I gestori di rete sono tenuti, nel loro comprensorio, a ritirare in una forma appro-
-
-priata per la rete e a rimunerare l’energia fossile e quella rinnovabile, eccettuata
-l’elettricità proveniente da centrali idroelettriche, con una prestazione superiore a
-10 MW. Per quanto concerne la produzione di elettricità generata a partire da energie fossili, tale obbligo vige soltanto se l’elettricità è prodotta periodicamente e se
-contemporaneamente il calore generato viene recuperato.
-2 La rimunerazione si fonda su prezzi d’acquisto di energia equivalente orientati al
-mercato. Il Consiglio federale disciplina i particolari.
-3 I gestori di rete forniscono l’energia ai produttori agli stessi prezzi praticati per gli
-
-altri acquirenti.
-Art. 7a11
-...
-Art. 7b
-
-Fornitura di elettricità generata a partire da energie rinnovabili
-
-1 Per conseguire gli obiettivi di cui all’articolo 1 capoversi 3–5, le imprese d’approv-
-
-vigionamento elettrico concludono tra di loro convenzioni sulla fornitura di quantità
-aggiuntive di elettricità generata a partire da energie rinnovabili ai propri clienti e
-sulla negoziazione del plusvalore ecologico di tale elettricità.
-2 L’elettricità
-
-ritirata e rimunerata secondo l’articolo 7a è accreditata a tutte le
-imprese d’approvvigionamento elettrico proporzionalmente alla loro quota di fornitura di elettricità rispetto al consumo finale complessivo.
-
-3 Le imprese d’approvvigionamento elettrico adottano misure volte a promuovere il
-
-consumo parsimonioso e razionale dell’elettricità e l’utilizzazione di energie indigene e rinnovabili.
-4 Se si prospetta che gli obiettivi di cui all’articolo 1 capoversi 3 e 4 non possono
-
-essere conseguiti, il Consiglio federale può impartire alle imprese d’approvvigionamento elettrico, al più presto per il 2016, direttive vincolanti per la fornitura di elet11
-
-La modifica qui appresso è stata inserita nella L menzionata.
+RS 734.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 17
 
 734.7
-
-Energia
-
-tricità generata a partire da energie rinnovabili. Esso disciplina i dettagli, in particolare:
-a.
-
-le quantità aggiuntive necessarie di elettricità generata a partire da energie
-rinnovabili;
-
-b.
-
-le esigenze poste all’emissione e alla negoziazione di certificati;
-
-c.
-
-la designazione degli uffici competenti per l’emissione e la negoziazione dei
-certificati;
-
-d.
-
-i pagamenti sostitutivi, qualora le quantità aggiuntive non possano essere
-raggiunte o i certificati non possano essere esibiti.
-
-Art. 8 cpv. 1, frase introduttiva, e 3
-1 ...
-3 ...
-
-Art. 9 cpv. 2 e 3
-2 I Cantoni emanano disposizioni sull’impiego parsimonioso e razionale dell’energia
-
-nelle nuove costruzioni e negli edifici esistenti e sostengono l’attuazione dei pertinenti standard di consumo. A tal fine tengono conto del livello della tecnica ed evitano ingiustificati ostacoli tecnici al commercio.
-3 I Cantoni emanano in particolare disposizioni concernenti:
-
-a.
-
-la quota massima ammissibile di energie non rinnovabili a copertura dell’approvvigionamento termico, per il riscaldamento e l’acqua calda;
-
-b.
-
-l’installazione di nuovi riscaldamenti elettrici fissi a resistenza e la loro
-sostituzione;
-
-c.
-
-le convenzioni sugli obiettivi concluse con i grandi consumatori;
-
-d.
-
-il conteggio individuale delle spese di riscaldamento e di acqua calda nelle
-nuove costruzioni e in caso di rinnovamenti essenziali negli edifici esistenti.
-
-Art. 15a
-
-Garanzie contro i rischi
-
-1 Per conseguire gli obiettivi di cui all’articolo 1 capoversi 3 e 4, i gestori di rete
-
-possono prestare, sotto forma di fideiussione, garanzie contro i rischi; l’importo della fideiussione non può superare il 50 per cento dei costi d’investimento di impianti
-per lo sfruttamento della geotermia.
-2 Il Consiglio disciplina i dettagli. Può segnatamente imporre esigenze minime agli
-
-impianti per lo sfruttamento della geotermia secondo il capoverso 1.
-Art.15b
-
-Supplementi sui costi di trasporto delle reti ad alta tensione
-
-1 La società di rete riscuote un supplemento sui costi di trasporto delle reti ad alta
-
-tensione per finanziare:
-
-18
-
-Approvvigionamento elettrico
-
-734.7
-
-a.
-
-i costi, non coperti dai prezzi di mercato, dei gestori di rete per il ritiro di
-elettricità secondo gli articoli 7a capoverso 1 e 28a capoverso 1;
-
-b.
-
-i costi dei bandi di gara di cui all’articolo 7a capoverso 3;
-
-c.
-
-le perdite da fideiussione secondo l’articolo 15a capoverso 1.
-
-2 La società di rete può traslare il supplemento sui gestori delle reti subalterne. Que-
-
-sti possono a loro volta traslarlo sui consumatori finali.
-3 Per i consumatori finali i cui costi per l’elettricità superano il 10 per cento del plus-
-
-valore lordo, il supplemento 1 può ammontare al massimo al 3 per cento dei costi
-dell’elettricità. Nei casi di rigore, il Consiglio federale può prevedere una percentuale massima anche per altri consumatori finali che a causa del supplemento risultassero considerevolmente menomati nella loro competitività.
-4 La somma dei supplementi non può superare 0,6 centesimi per kWh sul consumo
-
-finale per anno; almeno 0,5 centesimi di tale somma è riservato alla rimunerazione
-per l’immissione di energia di cui all’articolo 7a. La somma delle fideiussioni in
-corso e delle perdite da fideiussione traslate sui costi di trasporto delle reti ad alta
-tensione non può superare i 150 milioni di franchi.
-5 Con i supplementi la società di rete può istituire un fondo alimentato in funzione
-
-dei bisogni.
-Titolo prima dell’art. 15c
-
-Capitolo 4a: Convenzioni internazionali
-Art. 15c
-Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 199712
-sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può
-concludere convenzioni internazionali che rientrano nel campo d’applicazione della
-presente legge.
-Art. 19 cpv. 1, primo periodo
-1 I Cantoni eseguono i provvedimenti di cui agli articoli 6 e 9; a tal fine sono soste-
-
-nuti dalla Confederazione. …
-Art. 20 cpv. 3
-3 Il Consiglio federale valuta ogni cinque anni l’effetto dei provvedimenti della pre-
-
-sente legge e riferisce all’Assemblea federale sui risultati e sul raggiungimento degli
-obiettivi menzionati nell’articolo 1. Se si prospetta che gli obiettivi non possono
-essere conseguiti, esso propone contemporaneamente i provvedimenti supplementari
-necessari.
-
-12
-
-RS 172.010
-
-19
-
-734.7
-
-Energia
-
-Art. 25 cpv. 1bis
-1bis Le controversie concernenti le condizioni di raccordo per gli impianti di generazione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a)
-sono giudicate dalla Commissione dell’energia elettrica.
-
-Capitolo 8: Disposizioni finali
-Art. 28a
-
-Disposizioni transitorie della modifica del 23 marzo 2007
-
-1 Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti
-
-per il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili, le
-condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199813 si applicano alle centrali idroelettriche sino al 31 dicembre 2035 e a tutti gli altri impianti
-sino al 31 dicembre 2025.
-2 Per quanto concerne i contratti secondo il capoverso 1 che regolano il ritiro di elet-
-
-tricità proveniente da centrali idroelettriche, la Commissione dell’energia elettrica
-può, nel singolo caso, ridurre adeguatamente la rimunerazione se tra il prezzo di
-ripresa e i costi di produzione vi è una sproporzione evidente.
-
-3. Legge del 24 giugno 190214 sugli impianti elettrici
-Art. 15 cpv. 2
-...
-Art. 15a
-...
 Art. 19
 Abrogato
 Art. 44
-...
+…
 Art. 55
-...
+…
 
-13
-14
-
-20
-
-RU 1999 197
-RS 734.0. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Approvvigionamento elettrico
-
-734.7
-
-4. Legge del 24 marzo 199515 sulle borse
+4. Legge del 24 marzo 199511 sulle borse
 Art. 2 lett. b
-...
+…
 Art. 2a
-...
+…
 
-15
+11
+
+18
 
 RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
-
-21
-
-734.7
-
-22
 
 Energia
