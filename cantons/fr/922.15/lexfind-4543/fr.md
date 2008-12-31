@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2006, 2007 und 2008"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/19638/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/19640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -97,8 +97,11 @@ chevreuil de 13 kg ou plus avait été payée, la préfecture qui a délivré le
 permis rembourse un montant de 80 francs (240 francs si la majoration de
 prix prévue à l’article 22 al. 3 LCha a été appliquée).
 Art. 2
+
 Taxe et dépôt
+
 1 En plus du prix des permis A, B et C et du permis pour le tir du cerf, les
+
 montants suivants sont perçus :
 a) en faveur du fonds de la faune : 160 francs pour les personnes
 domiciliées dans le canton de Fribourg et 480 francs pour les personnes
@@ -189,8 +192,11 @@ interdite aux chasseurs domiciliés dans le canton de Fribourg ne peuvent
 pas obtenir le permis A, sauf s’ils l’ont obtenu au moins une fois depuis
 1982.
 Art. 6
+
 Chasse spéciale du chamois
+
 1 Une chasse spéciale du chamois peut avoir lieu dans les districts francs
+
 fédéraux, les réserves cantonales de faune en montagne, les réserves
 cantonales de faune en plaine et éventuellement dans certaines régions de
 plaine.
@@ -390,10 +396,12 @@ Exercice de la chasse en 2006, 2007 et 2008 – O
 
 les dispositions des alinéas 4 et 5. Un répondeur téléphonique (026 305 23
 53) renseigne sur le déroulement de la chasse du cerf.
-
 Art. 9
+
 Chasses complémentaires
+
 1 Si, eu égard à l’équilibre entre la forêt et le gibier ainsi qu’aux dégâts
+
 causés aux cultures agricoles, la régulation des populations d’ongulés par
 la chasse prévue par la présente ordonnance est insuffisante, le Service
 organise des chasses complémentaires.
@@ -405,8 +413,11 @@ les animaux prévus pour ces chasses complémentaires.
 3 Le Service règle toutes les autres modalités de ces chasses
 complémentaires.
 Art. 10
+
 Chasse d’automne du gibier à plume en plaine
+
 1 Le permis C confère à son titulaire le droit de tirer en plaine :
+
 a) cinq faisans, dont au maximum une poule,
 – du 18 septembre au 30 octobre 2006,
 – du 17 septembre au 31 octobre 2007,
@@ -446,7 +457,7 @@ en cours.
 lacs de Neuchâtel, de Morat, de Schiffenen et de la Gruyère.
 Art. 11
 Chasse des carnassiers en montagne
-1 Le permis D confère à son titulaire le droit de tirer en territoire de
+Le permis D confère à son titulaire le droit de tirer en territoire de
 montagne, exclusivement dans les bâtiments et à leurs abords immédiats,
 les renards, les blaireaux, les fouines et les martres.
 2 Cette chasse est autorisée :
@@ -459,9 +470,14 @@ les renards, les blaireaux, les fouines et les martres.
 à l’exclusion des vendredis.
 3 La chasse en battue est interdite.
 4 Pour cette chasse, le gibier ne peut être tiré qu’à grenaille.
+1
+
 Art. 12
+
 Chasse du sanglier en montagne
+
 1 Le permis D confère à son titulaire le droit de tirer les sangliers dans les
+
 secteurs de faune Nos 0507 (le Schwyberg et environs), 0508 (l’Ättenberg
 et environs), 0511 (les Recardets, Bürglenberg, la Spielmannda et
 environs), 0702 (Biffé et environs), 0703 (les Merlas, la Dent-du-Bourgo,
@@ -486,9 +502,14 @@ pour pister ; ce chien doit toujours être tenu en laisse. L’emploi de chiens
 de rouge pour la recherche du gibier blessé est également autorisé.
 5 Le tir des laies qui conduisent des marcassins rayés est interdit.
 Art. 13
+
 Chasse des carnassiers et du sanglier en plaine
+
 1 Le permis D confère à son titulaire le droit de tirer en plaine :
-– les renards, les blaireaux, les fouines, les martres et les chats harets
+
+–
+
+les renards, les blaireaux, les fouines, les martres et les chats harets
 ainsi que les corvidés mentionnés à l’article 7 ;
 – les sangliers (à l’exclusion des laies qui conduisent des marcassins
 rayés).
@@ -503,7 +524,7 @@ rayés).
 3 La chasse des sangliers est autorisée :
 – du 2 novembre au 30 décembre 2006, 1)
 – du 3 novembre au 31 décembre 2007,
-– du 3 novembre au 31 décembre 2008,
+– du 3 novembre au 31 décembre 2008, 2)
 1) Chasse prolongée jusqu’au 31.1.2007 par ordonnance du 15.12.2006 (ROF
 
 2007_005).
@@ -517,6 +538,16 @@ chasse prolongée jusqu’au 28.2.2007 par ordonnance du 29.1.2007 (ROF
 Exercice de la chasse en 2006, 2007 et 2008 – O
 
 922.15
+
+2) Pour les secteurs de faune no 0202 (Le Mouret, Burgerwald, Joux-sous-leCousimbert), no 0203 (Hauterive, Ependes, Treyvaux, Rossens, Pont-la-Ville),
+no 0504 (Plasselb, Oberschrotwald, Chnöwis, Gurli), no 0505
+(Plasselbschlund), no 0506 (Plasselbschlund, Kapberg, Torry, La Berra),
+no 1101 (Vully), no 1303 (Cheyres, Châtillon, Lully), no 1304 (Cheyres,
+Châbles, Font), no 1402 (Vallon, Delley, Portalban, Gletterens), no 1406
+(Font, Autavaux, Estavayer-le-Lac), no 1407 (Morens, Montbrelloz, Sévaz), à
+
+l’exception des réserves et réserves partielles, chasse prolongée jusqu’au
+31.1.2009 par ordonnance du 19.12.2008 (ROF 2008_165).
 
 à l’exclusion des vendredis. Si le nombre de sangliers abattus durant ces
 périodes est insuffisant, la Direction des institutions, de l’agriculture et des
@@ -548,14 +579,6 @@ la saison de chasse en cours.
 4 Seul le tir à l’affût est autorisé ; il ne peut être effectué que depuis la
 lisière de la forêt sise près du chemin Portalban–Gletterens et à l’intérieur
 de cette forêt.
-5 Tout tir à moins de 100 mètres des habitations est interdit, sauf
-autorisation, selon l’article 6 al. 2 let. a RExCha ; les chalets, mobile
-homes et caravanes sont considérés comme des habitations.
-6 Seul les miradors de type « échelle-siège » peuvent être utilisés ; lors de
-leur installation, aucune vis ni aucun clou ne doit être fixé dans les arbres.
-Ces miradors peuvent être installés trois jours avant l’ouverture de cette
-chasse et rester sur place jusqu’à trois jours après la fermeture de cette
-chasse.
 
 12
 
@@ -563,20 +586,24 @@ Exercice de la chasse en 2006, 2007 et 2008 – O
 
 922.15
 
+5
+
+Tout tir à moins de 100 mètres des habitations est interdit, sauf
+autorisation, selon l’article 6 al. 2 let. a RExCha ; les chalets, mobile
+homes et caravanes sont considérés comme des habitations.
+6 Seul les miradors de type « échelle-siège » peuvent être utilisés ; lors de
+leur installation, aucune vis ni aucun clou ne doit être fixé dans les arbres.
+Ces miradors peuvent être installés trois jours avant l’ouverture de cette
+chasse et rester sur place jusqu’à trois jours après la fermeture de cette
+chasse.
 7 L’emploi de chiens est interdit, sauf l’emploi de chiens de rouge pour la
-
 recherche du gibier blessé.
-
 8 Le tir des laies qui conduisent des marcassins rayés est interdit.
 9 L’agrainage avec au plus 10 kg de maïs par semaine et par chasseur est
-
 autorisé.
-Les chasseurs ne peuvent pénétrer dans la réserve qu’une heure au
+10 Les chasseurs ne peuvent pénétrer dans la réserve qu’une heure au
 maximum avant l’heure d’ouverture de la chasse. Ils doivent en sortir au
 plus tard trente minutes après l’heure de fermeture de la chasse.
-
-10
-
 Art. 15
 
 Chasse d’hiver du gibier d’eau sur les bords des cours d’eau,
@@ -599,6 +626,12 @@ dans les zones protégées ;
 – du 2 décembre 2006 au 31 janvier 2007,
 – du 1er décembre 2007 au 31 janvier 2008,
 – du 1er décembre 2008 au 31 janvier 2009,
+13
+
+Exercice de la chasse en 2006, 2007 et 2008 – O
+
+922.15
+
 à l’exclusion des vendredis.
 3 La chasse avec le permis E n’est autorisée que jusqu’à 100 mètres au plus
 à partir de la rive. Hors de cette limite, les armes doivent être déchargées.
@@ -606,17 +639,8 @@ La chasse en bateau est interdite. Sur les cours d’eau délimitant les
 réserves, la chasse n’est autorisée que de la rive opposée à celles-là.
 4 Le tir des cormorans n’est pas autorisé sur les rives des lacs de
 Neuchâtel, de Morat, de Schiffenen et de la Gruyère.
-
-13
-
-Exercice de la chasse en 2006, 2007 et 2008 – O
-
-922.15
-
 5 Le permis E cormoran confère à son titulaire le droit de tirer en plaine
-
 les cormorans exclusivement, selon les dispositions du présent article.
-
 Art. 16
 Chasse sur le lac de Neuchâtel
 Le permis F confère à son titulaire le droit de tirer le gibier d’eau, en
@@ -643,6 +667,13 @@ Montsalvens et de Schiffenen,
 vendredis des mois de novembre, décembre et janvier.
 2 Le tir des cormorans n’est pas autorisé sur les lacs de la Gruyère et de
 Schiffenen.
+
+14
+
+Exercice de la chasse en 2006, 2007 et 2008 – O
+
+922.15
+
 2. CHIENS
 Art. 19
 Essais généraux
@@ -652,12 +683,6 @@ autorisés :
 – du 20 août au 16 septembre 2007,
 – du 25 août au 21 septembre 2008,
 à l’exclusion des mardis et des vendredis.
-14
-
-Exercice de la chasse en 2006, 2007 et 2008 – O
-
-922.15
-
 3. CONTRÔLE DU GIBIER ABATTU
 Art. 20
 Formules et marques de contrôle
@@ -678,10 +703,21 @@ plus ;
 – des formules de contrôle pour sangliers.
 Art. 21
 Animaux abattus par erreur
-1 En cas de tir par erreur et pour autant que les conditions fixées par
+En cas de tir par erreur et pour autant que les conditions fixées par
 l’article 44 al. 2 RExCha soient remplies, le chasseur doit payer les
 indemnités suivantes :
-– 200 francs pour un chamois mâle âgé de 3½ ans et plus, selon l’article
+
+1
+
+15
+
+Exercice de la chasse en 2006, 2007 et 2008 – O
+
+922.15
+
+–
+
+200 francs pour un chamois mâle âgé de 3½ ans et plus, selon l’article
 5 al. 3 ; pour un chamois mâle âgé de 2½ ans, cette indemnité est de
 100 francs ; en outre, le trophée est séquestré ;
 – 250 francs pour un chamois âgé de 2½ ans et plus de l’autre sexe que
@@ -692,16 +728,7 @@ séquestré ;
 – 200 francs pour une chèvre de chamois suitée ;
 – 300 francs pour une biche suitée ;
 – 200 francs pour une chevrette suitée ;
-
-15
-
-Exercice de la chasse en 2006, 2007 et 2008 – O
-
-922.15
-
-–
-
-150 francs pour un chevreuil de 13 kg ou plus tiré à la place d’un
+– 150 francs pour un chevreuil de 13 kg ou plus tiré à la place d’un
 chevreuil de moins de 13 kg ou pour un brocard tiré à la place d’une
 chevrette ou l’inverse ; en outre, le trophée du brocard est séquestré ;
 – …
@@ -724,8 +751,15 @@ Art. 23
 Abrogation
 L’ordonnance du 20 mai 2003 sur l’exercice de la chasse en 2003, 2004 et
 2005 (RSF 922.15) est abrogée.
+
+16
+
+Exercice de la chasse en 2006, 2007 et 2008 – O
+
+922.15
+
 Art. 24
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 2006.
 
-16
+17
