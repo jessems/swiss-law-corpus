@@ -1,98 +1,85 @@
 ---
 jurisdiction: "AG"
 number: "911.137"
-title: "Vollziehungsverordnung zur Verordnung des Bundesrates über Bewirtschaftungsbeiträge an die Landwirtschaft mit erschwerten Produktionsbedingungen"
+title: "Vollziehungsverordnung zur Duldungspflicht im Bereich der Landwirtschaftsgesetzgebung des Bundes"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/3707/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/911.137/versions/487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1100"
-format: "pdf"
+format: "lexwork"
 ---
 
 911.137
 
-Vollziehungsverordnung
-zur Verordnung des Bundesrates über
-Bewirtschaftungsbeiträge an die Landwirtschaft
-mit erschwerten Produktionsbedingungen 1)
-Vom 14. Dezember 1981
+Vollziehungsverordnung zur Duldungspflicht im Bereich der Landwirtschaftsgesetzgebung des Bundes \*
+
+Vom 14.12.1981 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 26 Abs. 2 der Verordnung des Bundesrates über Bewirtschaftungsbeiträge an die Landwirtschaft mit erschwerten Produktionsbedingungen vom 16. Juni 1980 2),
+
+gestützt auf Art. 71 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LWG) vom 29. April 1998[^1] und § 47 des Gesetzes über die Erhaltung und Förderung der Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980[^2], \*
+
 beschliesst:
-§ 1
-1
-Der Vollzug der Bundesgesetzgebung über Bewirtschaftungsbeiträge an I. Bewirtschafdie Landwirtschaft mit erschwerten Produktionsbedingungen obliegt der tungsbeiträge
-a) Zuständigkeit
-Abteilung Landwirtschaft.
-2
-Die Gemeinden erstellen im Auftrag der Abteilung Landwirtschaft Verzeichnisse über die Eigentümer, die Bewirtschafter und die Bewirtschaftungsart der Landflächen, für die Beiträge ausgerichtet werden können.
-Diese Verzeichnisse sind öffentlich und regelmässig nachzuführen.
-§ 2
-1
-Gegen Verfügungen der Abteilung Landwirtschaft kann innert 20 Tagen b) Rechtsschutz
-seit Zustellung Einsprache erhoben werden.
-2
-Gegen den Entscheid der Abteilung Landwirtschaft über die Einsprache
-kann innert 20 Tagen seit Zustellung beim Regierungsrat Beschwerde
-erhoben werden.
 
-1) Heute: Verordnung vom 20. Dezember 1989 über Bewirtschaftsbeiträge an die
+###### § 1 \* …
 
-Landwirtschaft für erschwerte Produktionsbedingungen und ökologische
-Leistungen (Verordnung Bewirtschaftungsbeiträge) (SR 910.21).
-2) Heute: Verordnung vom 20. Dezember 1989 über Bewirtschaftsbeiträge an die
-Landwirtschaft für erschwerte Produktionsbedingungen und ökologische
-Leistungen (Verordnung Bewirtschaftungsbeiträge) (SR 910.21).
+###### § 2 \* …
 
-1
+###### § 3 \* II. Duldung der Bewirtschaftung von Brachland a) Verfahren
 
-911.137
+<sup>1</sup> Begehren um Duldung der Bewirtschaftung von Brachland im Sinne von Art. 71 des Bundesgesetzes über die Landwirtschaft und § 39 des kantonalen Landwirtschaftsgesetzes sind der Gemeinde anzumelden, auf deren Gebiet das beanspruchte Grundstück gelegen ist. Diese macht dem betroffenen Grundeigentümer Mitteilung und setzt ihm Frist zur Erstattung einer Antwort. Ist der Grundeigentümer mit der Duldung der Bewirtschaftung nicht einverstanden, kann er innert 30 Tagen Einsprache erheben.
 
-II. Duldung der
-Bewirtschaftung
-von Brachland
-a) Verfahren
+###### § 4 \* b) Zuständigkeit
 
-Bewirtschaftungsbeiträge bei erschwerten Produktionsbedingungen
+<sup>1</sup> Über Einsprachen sowie Streitigkeiten während der Dauer oder über die Beendigung der Duldung der Bewirtschaftung entscheidet das Departement Finanzen und Ressourcen.
 
-§ 3
-Begehren um Duldung der Bewirtschaftung von Brachland im Sinne von
-Art. 6 des Bundesgesetzes über Bewirtschaftungsbeiträge an die Landwirtschaft mit erschwerten Produktionsbedingungen vom 14. Dezember
-1979 1) und § 39 des kantonalen Gesetzes über die Erhaltung und Förderung der Landwirtschaft vom 11. November 1980 2) sind bei der Gemeinde anzumelden, auf deren Gebiet das beanspruchte Grundstück gelegen
-ist. Diese macht dem betroffenen Grundeigentümer Mitteilung und setzt
-ihm Frist zur Erstattung einer Antwort. Ist der Grundeigentümer mit der
-Duldung der Bewirtschaftung nicht einverstanden, kann er Einsprache
-erheben.
+###### § 5 \* …
 
-b) Zuständigkeit
+###### § 6 III. Inkrafttreten
 
-§ 4 3)
-Über Einsprachen sowie Streitigkeiten während der Dauer oder über die
-Beendigung der Duldung der Bewirtschaftung entscheidet das Departement Finanzen und Ressourcen.
+<sup>1</sup> Diese Verordnung tritt 8 Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 
-c) Rechtsschutz
+Aarau, den 14. Dezember 1981
 
-§ 5 4)
-Gegen Entscheide des Departements Finanzen und Ressourcen kann
-innert 20 Tagen seit Zustellung beim Regierungsrat Beschwerde erhoben
-werden.
+Regierungsrat Aargau
 
-III. Inkrafttreten
+Landammann
 
-§ 6
-Diese Verordnung tritt 8 Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
-Veröffentlichung: 23. Januar 1982
+Lang
 
-1) SR 910.2
-2) SAR 910.100
-3) Fassung
+Staatsschreiber
 
-gemäss Ziff. 111 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 452).
-4) Fassung gemäss Ziff. 111 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 452).
+Sieber
 
-2
+*Veröffentlichung: 23. Januar 1982*
+
+Bd. 10 S. 598
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 14.12.1981 | 31.01.1982 | Erlass | Erstfassung | Bd. 10 S. 598 |
+| 10.08.2005 | 01.09.2005 | § 4 | totalrevidiert | 2005 S. 452 |
+| 21.05.2008 | 01.01.2009 | Erlasstitel | geändert | 2008 S. 472 |
+| 21.05.2008 | 01.01.2009 | Ingress | geändert | 2008 S. 472 |
+| 21.05.2008 | 01.01.2009 | § 1 | aufgehoben | 2008 S. 472 |
+| 21.05.2008 | 01.01.2009 | § 2 | aufgehoben | 2008 S. 472 |
+| 21.05.2008 | 01.01.2009 | § 3 | totalrevidiert | 2008 S. 472 |
+| 21.05.2008 | 01.01.2009 | § 5 | aufgehoben | 2008 S. 472 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.12.1981 | 31.01.1982 | Erstfassung | Bd. 10 S. 598 |
+| Erlasstitel | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 472 |
+| Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 472 |
+| § 1 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 472 |
+| § 2 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 472 |
+| § 3 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 472 |
+| § 4 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 452 |
+| § 5 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 472 |
+
+[^1]: SR 910.1
+[^2]: SAR 910.100
