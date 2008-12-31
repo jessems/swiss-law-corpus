@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Verordnung vom 19. Dezember 2001 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20081205-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 19. Dezember 2001 (Stand am 5. Dezember 2008)
+vom 19. Dezember 2001 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19, 21 sowie 30 des Bundesgesetzes vom 21. März 19971
@@ -81,8 +81,7 @@ Sicherheit der Eidgenossenschaft
 
 Funktionenlisten. Diese Listen nennen die einzelnen Funktionen, welche geprüft
 werden müssen, und geben Auskunft darüber, nach welchem Prüfverfahren und mit
-welcher Periodizität die entsprechende Funktion geprüft werden muss. Diese Detaillisten werden nicht publiziert. Sie sind für die betroffenen Personen sowie die
-zuständigen Stellen einsehbar.
+welcher Periodizität die entsprechende Funktion geprüft werden muss. Diese Detaillisten werden nicht publiziert. Sie sind für die betroffenen Personen sowie die zuständigen Stellen einsehbar.
 Art. 3
 
 Fachstelle für Personensicherheitsprüfungen
@@ -134,9 +133,8 @@ Dritte
 Bei Dritten wird eine Sicherheitsprüfung durchgeführt, wenn sie:
 a.
 
-im Rahmen eines Vertrages oder als Mitarbeitende einer vertraglich verpflichteten Firma oder Organisation an einem klassifizierten Projekt im
-Bereich der inneren oder der äusseren Sicherheit mitwirken und dabei
-Zugang zu klassifizierten Informationen, Materialien oder Anlagen erhalten;
+im Rahmen eines Vertrages oder als Mitarbeitende einer vertraglich verpflichteten Firma oder Organisation an einem klassifizierten Projekt im Bereich der inneren oder der äusseren Sicherheit mitwirken und dabei Zugang
+zu klassifizierten Informationen, Materialien oder Anlagen erhalten;
 
 b.
 
@@ -194,8 +192,7 @@ Grundsicherheitsprüfung
 
 a.
 
-Angestellte der Bundesverwaltung und der Kantone mit regelmässigem
-Zugang zu VERTRAULICH klassifizierten Informationen;
+Angestellte der Bundesverwaltung und der Kantone mit regelmässigem Zugang zu VERTRAULICH klassifizierten Informationen;
 
 b.
 
@@ -216,8 +213,7 @@ Buchstabe a und d BWIS erhoben und die betreffende Person wird auf Grund dieser
 Daten beurteilt.
 3 Ist eine Person in den Registern nach Artikel 20 Absatz 2 Buchstabe a und d BWIS
 
-verzeichnet und beabsichtigt die Fachstelle aus diesem Grund, eine negative Verfügung oder eine Verfügung mit Auflagen zu erlassen, leitet sie eine erweiterte
-Sicherheitsprüfung mit Befragung nach Artikel 12 ein.
+verzeichnet und beabsichtigt die Fachstelle aus diesem Grund, eine negative Verfügung oder eine Verfügung mit Auflagen zu erlassen, leitet sie eine erweiterte Sicherheitsprüfung mit Befragung nach Artikel 12 ein.
 Art. 11
 
 Erweiterte Sicherheitsprüfung
@@ -228,8 +224,7 @@ Erweiterte Sicherheitsprüfung
 
 a.
 
-Angestellte der Bundesverwaltung und der Kantone mit regelmässigem
-Zugang zu GEHEIM klassifizierten Informationen;
+Angestellte der Bundesverwaltung und der Kantone mit regelmässigem Zugang zu GEHEIM klassifizierten Informationen;
 
 b.
 
@@ -276,14 +271,13 @@ j.6
 Angehörige der Armee nach Artikel 5, die für eine Führungs- oder Stabsfunktion in der Schweizer Armee ab Stufe Hauptmann oder als Fachoffizier,
 Adjutant Unteroffizier, Stabsadjutant, Hauptadjutant oder Chefadjutant vorgesehen sind.
 
-2 Bei erweiterten Sicherheitsprüfungen werden die Daten gemäss Artikel 20 Absatz
+2 Bei erweiterten Sicherheitsprüfungen werden die Daten gemäss Artikel 20 Ab-
 
-2 Buchstaben a–e BWIS erhoben und die betreffende Person wird auf Grund dieser
-Daten beurteilt.
+satz 2 Buchstaben a–e BWIS erhoben und die betreffende Person wird auf Grund
+dieser Daten beurteilt.
 3 Ist eine Person in den Registern nach Artikel 20 Absatz 2 Buchstabe a–d BWIS
 
-verzeichnet und beabsichtigt die Fachstelle aus diesem Grund eine negative Verfügung oder eine Verfügung mit Auflagen zu erlassen, leitet sie eine erweiterte
-Sicherheitsprüfung mit Befragung nach Artikel 12 ein.
+verzeichnet und beabsichtigt die Fachstelle aus diesem Grund eine negative Verfügung oder eine Verfügung mit Auflagen zu erlassen, leitet sie eine erweiterte Sicherheitsprüfung mit Befragung nach Artikel 12 ein.
 Art. 12
 
 Erweiterte Sicherheitsprüfung mit Befragung
@@ -564,8 +558,7 @@ Verfügung
 antrages eine Verfügung über das Ergebnis der Sicherheitsprüfung. Es kann erlassen
 werden eine:
 a. positive Risikoverfügung: die Fachstelle beurteilt die Person als kein Sicherheitsrisiko;
-b. Risikoverfügung mit Auflagen: die Fachstelle beurteilt die Person als
-Sicherheitsrisiko mit Vorbehalt;
+b. Risikoverfügung mit Auflagen: die Fachstelle beurteilt die Person als Sicherheitsrisiko mit Vorbehalt;
 c. negative Risikoverfügung: die Fachstelle beurteilt die Person als Sicherheitsrisiko;
 d. Feststellungsverfügung: der Fachstelle ist es mangels Datenverfügbarkeit
 nicht möglich, die für die Ausstellung einer Risikoverfügung notwendigen
@@ -599,16 +592,14 @@ a. bei Angestellten der Bundesverwaltung: die mit der Anstellung betraute oder
 die für die Aufgabenübertragung zuständige Stelle;
 b. bei Angehörigen der Armee, welchen die Fachstelle eine positive Risikoverfügung erteilt hat: die verwaltende oder die korpskontrollführende Stelle;
 c.18 bei Angehörigen der Armee, welchen die Fachstelle eine negative Risikoverfügung, eine Risikoverfügung mit Auflagen oder eine Feststellungsverfügung erteilt hat:
-1. bei Angehörigen der Stäbe Bundesrat und des Hauptquartiers der
-Armee: der Chef der Armee;
+1. bei Angehörigen der Stäbe Bundesrat und des Hauptquartiers der Armee: der Chef der Armee;
 2. bei Angehörigen anderer Stäbe oder Einheiten sowie der Gefässe Ausbildung und Support: der FST A, bei Bedarf nach Rücksprache mit den
 Kommandanten der Teilstreitkräfte Heer oder Luftwaffe sowie den
 Chefs Logistikbasis der Armee, Höhere Kaderausbildung der Armee
 oder Führungsunterstützungsbasis;
 d.
 
-bei an militärisch klassifizierten Projekten beteiligten Dritten: die für die
-Industriesicherheit im VBS zuständige Stelle;
+bei an militärisch klassifizierten Projekten beteiligten Dritten: die für die Industriesicherheit im VBS zuständige Stelle;
 
 e.
 
@@ -747,8 +738,6 @@ Anhang 120
 
 Funktionen in der Bundesverwaltung, für die eine
 Personensicherheitsprüfung durchgeführt werden muss21
-(Stand: April 2005)
-
 1. Generell einbezogene Funktionen in den Departementen
 und der Bundeskanzlei
 Funktion
@@ -767,6 +756,7 @@ Mitglieder Stäbe für ausserordentliche Lagen
 Direktorinnen/Direktoren von Gruppen und Ämtern sowie deren Stellvertreterinnen/-vertreter mit Ausnahme von:
 
 20
+
 21
 
 –
@@ -789,7 +779,9 @@ Bundesamt für Gesundheit
 
 Bundesamt für Statistik
 
-Fassung gemäss Ziff. II der V vom 7. Sept. 2005 (AS 2005 4571).
+Fassung gemäss Ziff. II der V vom 7. Sept. 2005 (AS 2005 4571). Bereinigt gemäss
+Anhang Ziff. 2 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (SR 732.21) und Anhang Ziff. 4 der V vom 12. Dez. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 6305).
 Nach Art. 2 Abs. 5 PSPV führen die Bundeskanzlei und die Departemente für ihre
 Bereiche detaillierte Funktionenlisten. Diese Listen nennen die einzelnen Funktionen,
 die geprüft werden müssen, und geben Auskunft darüber, nach welchem Prüfverfahren
@@ -904,8 +896,8 @@ ganzen Erlass berücksichtigt.
 
 Personensicherheitsprüfungen
 
-2. Zusätzliche Funktionen in den einzelnen Departementen
-und in der Bundeskanzlei
+2. Zusätzliche Funktionen in den einzelnen Departementen und
+in der Bundeskanzlei
 Bundeskanzlei
 Organisationseinheiten
 
@@ -1007,6 +999,27 @@ Chefin/Chef und Stv. Rechtsdienst
 Datenschutzberaterin/-berater
 Leiterin/Leiter Psychologischer Dienst
 Wissenschaftliche und juristische Mitarbeitende
+Chefin/Chef und Stv. sowie Mitarbeitende
+Meldestelle für Geldwäscherei
+Leiterin/Leiter und Mitarbeitende der Archivierung und der Dokumentation (POLDOK)
+
+Internationale Polizeikooperation Hauptabteilungschefin/-chef und Stv.
+Assistentin/Assistent Sekretariat
+Abteilungschefinnen/-chefs
+Mitarbeitende Auslandeinsätze, internationale
+Polizeizusammenarbeit, Einsatzzentrale, SireneBüro, Kooperationszentren CCPD,
+Polizeiattachées/-attachés Länder, Interpol,
+Europol
+
+16
+
+120.4
+
+Personensicherheitsprüfungen
+
+Organisationseinheiten
+
+Funktionen
 
 Stab für internationale Entwicklung und Krisenmanagement
 
@@ -1027,33 +1040,24 @@ Protokollführerinnen/-führer
 Abteilungschefinnen/-chefs
 Chefinnen/Chefs Kommissariate und Stv.
 Ermittlungsoffiziere
-
-16
-
-120.4
-
-Personensicherheitsprüfungen
-
-Organisationseinheiten
-
-Funktionen
-
 Vorermittlerinnen/Vorermittler und
 Ermittlerinnen/Ermittler
 Polizeiliche, technische, wissenschaftliche und
 juristische Mitarbeitende
-Koordinatorinnen/Koordinatoren mit DeskOfficer-Funktion
+Koordinatorinnen/Koordinatoren mit
+Desk-Officer-Funktion
 Länderkoordinatorinnen/-koordinatoren
-Polizeiattachées/-attachés Länder, Interpol,
-Europol
 Einsatzleiterinnen/-leiter, Kommissärinnen/
 Kommissäre
 Anwendungsbetreuerinnen/-betreuer Polizeisysteme
 Chefin/Chef Kontrolldienst und Stv.
+Mitarbeitende KOBIK und Analyse
+
 Bundessicherheitsdienst
 
-Abteilungschefin/-chef BSD und Stv.
+Hauptabteilungschefin/-chef BSD und Stv.
 Chefinnen/Chefs Kommissariate und Stv.
+Abteilungschefinnen/-chefs
 Sektionschefinnen/-chefs und Stv.
 Kommissärinnen/Kommissäre und
 Inspektorinnen/Inspektoren
@@ -1067,51 +1071,39 @@ Redaktorinnen/Redaktoren
 Assistentinnen/Assistenten
 Sekretariatsmitarbeitende
 Juristische Mitarbeitende
-Mitarbeitende des Nachtdienstes
-
-Dienst für Analyse und
-Prävention
-
-Hauptabteilungschefin/-chef DAP und Stv.
-Assistentinnen/Assistenten Sekretariat
-Übersetzerinnen/Übersetzer
-Referentinnen/Referenten
-Abteilungschefinnen/-chefs und Stv.
-Sektionschefinnen/-chefs und Stv.
-Chefinnen/Chefs Kommissariate und Stv.
-Kommissärinnen/Kommissäre
-Leiterin/Leiter und Mitarbeitende Ausländerdienst, Fotopasskontrolle, Bundeslagezentrum,
-Zentralstellen, Personensicherheitsprüfungen
-Polizeiliche, wissenschaftliche, technische und
-juristische Mitarbeitende
 
 17
 
 120.4
 
-Sicherheit der Eidgenossenschaft
-
 Organisationseinheiten
+
+Sicherheit der Eidgenossenschaft
 
 Funktionen
 
+Mitarbeitende des Nachtdienstes
+Mitarbeitende Krisenfälle
 Dienste
 
-Abteilungschefin/-chef DST und Stv.
+Hauptabteilungschefin/-chef DST und Stv.
 Assistentinnen/Assistenten
+Abteilungschefinnen/-chefs
 Sektionschefinnen/-chefs und Stv.
 Dienstchefinnen/-chefs und Stv.
-Dienstleiterinnen/-leiter und Stv.
+Fachsbereichsleiterinnen/-leiter und Stv.
+Leiterin/Leiter und Mitarbeitende der Sektion
+Informatik
 Polizeiliche, wissenschaftliche, technische und
 juristische Mitarbeitende
+Mitarbeitende Zentralstellen
 
-Support
+Ressourcen
 
-Abteilungschefin/-chef SUP und Stv.
+Abteilungschefin/-chef RES und Stv.
 Abteilungsassistentinnen/-assistenten
 Leiterin/Leiter und Mitarbeitende der Sektionen
-Personal, Finanzen, Informatik, Betrieb,
-Bibliothek und Dokumentation (POLDOK)
+Personal, Finanzen, Zentrale Dienste
 
 Bundesamt für Justiz
 Abteilung internationale
@@ -1156,16 +1148,20 @@ Chefin/Chef und Stv.
 Sachbearbeiterinnen/Sachbearbeiter
 Übersetzerinnen/Übersetzer
 
-Wirtschaftsprüfung
-
-Chefin/Chef
-Wirtschaftsprüferinnen/-prüfer
-
 18
 
 120.4
 
 Personensicherheitsprüfungen
+
+Organisationseinheiten
+
+Funktionen
+
+Wirtschaftsprüfung
+
+Chefin/Chef
+Wirtschaftsprüferinnen/-prüfer
 
 Eidg. Departement für Verteidigung, Bevölkerungsschutz und Sport
 Organisationseinheiten
@@ -1213,8 +1209,6 @@ Personal VBS
 Chefin/Chef und Stv.
 Chefin/Chef
 
-Mitarbeitende
-
 Informatik VBS
 
 Chefin/Chef, Stv. und Mitarbeitende
@@ -1222,6 +1216,8 @@ Chefin/Chef, Stv. und Mitarbeitende
 Raumordnungs- und Umweltpolitik
 
 Chefin/Chef, Stv. und Mitarbeitende
+
+Mitarbeitende
 
 Recht
 
@@ -1243,6 +1239,31 @@ Chefin/Chef und Stv.
 Chefin/Chef und Stv.
 Chefin/Chef und Stv.
 
+Dienst für Analyse und
+Prävention (DAP)
+
+Direktorin/Direktor des DAP und Stv.
+Assistentinnen/Assistenten Sekretariat
+Übersetzerinnen/Übersetzer
+Referentinnen/Referenten
+Abteilungschefinnen/-chefs und Stv.
+Sektionschefinnen/-chefs und Stv.
+19
+
+120.4
+
+Organisationseinheiten
+
+Sicherheit der Eidgenossenschaft
+
+Funktionen
+
+Chefinnen/Chefs Kommissariate und Stv.
+Kommissärinnen/Kommissäre
+Leiterin/Leiter und Mitarbeitende Ausländerdienst, Fotopasskontrolle, Bundeslagezentrum,
+Zentralstellen, Personensicherheitsprüfungen,
+wissenschaftliche, technische und juristische
+Mitarbeitende
 Direktion für Sicherheitspolitik Mitarbeitende
 Strategischer Nachrichtendienst Mitarbeitende
 Verteidigung
@@ -1257,16 +1278,6 @@ Wissenschaftliche/r Beraterin/Berater CdA
 Chefin/Chef Controlling V
 Zugeteilter Stabsoffizier CdA (d und f)
 Wissenschaftliche Mitarbeitende CdA
-19
-
-120.4
-
-Organisationseinheiten
-
-Sicherheit der Eidgenossenschaft
-
-Funktionen
-
 Sachbearbeiterinnen/-bearbeiter Geschäfte CdA
 Chefin/Chef Stabsdienste
 Assistentinnen/Assistenten CdA
@@ -1282,6 +1293,7 @@ V
 Projektleiterinnen/-leiter Finanzinspektorat V und
 Stv.
 Finanzinspektorinnen/-inspektoren V
+
 Personal Verteidigung
 
 Mitarbeitende
@@ -1301,6 +1313,16 @@ Mitarbeitende
 Führungsstab der Armee
 
 Mitarbeitende
+
+20
+
+120.4
+
+Personensicherheitsprüfungen
+
+Organisationseinheiten
+
+Funktionen
 
 Teilstreitkraft Heer
 Heeresstab
@@ -1345,21 +1367,9 @@ Territorialregionen
 Kdt Ter Reg, Stv. und Mitarbeitende Kdo/Stab
 
 Militärische Sicherheit
-
-Kdt Mil Sich, Stv. und Mitarbeitende Kdo/Stab
-
-20
-
-120.4
-
-Personensicherheitsprüfungen
-
-Organisationseinheiten
-
-Funktionen
-
 Einsatzstab Heer
 
+Kdt Mil Sich, Stv. und Mitarbeitende Kdo/Stab
 Chefin/Chef Ei Stab HE, Stv. und Mitarbeitende
 Kdo/Stab
 Chefin/Chef Brigaden, Stv. und Mitarbeitende
@@ -1394,6 +1404,16 @@ Chefin/Chef FIBU und stv. Chefin/Chef Finanzen
 Chefin/Chef Rechnungswesen/Controlling
 Chefin/Chef Rechtsdienst und stv. Chefin/Chef
 ZDLW
+21
+
+120.4
+
+Organisationseinheiten
+
+Sicherheit der Eidgenossenschaft
+
+Funktionen
+
 Stv. Chefin/Chef Rechtsdienst
 Chefin/Chef Informatik LBO LW
 LB Koordinatorinnen/Koordinatoren
@@ -1401,15 +1421,8 @@ Informatikplanerinnen/-planer,
 Controllerin/Controller
 Informatikprojektleiterinnen/-leiter
 Informatiksicherheitsbeauftragte/-beauftragter
-
 Stab Kommando Ausbildung
 Luftwaffe
-
-Ausbildungschefin/-chef LW (ACLW) und Stv.
-Berufsoffiziere, Berufsunteroffiziere und Fachlehrkräfte LW
-Mitarbeitende
-Mitarbeitende
-
 – Persönlicher Stab ACLW
 – Ei Stelle Lehrpersonal
 LW/Pers der Truppe
@@ -1419,27 +1432,19 @@ LW/Pers der Truppe
 – Lehrverband Flieger
 – Überwachungsgeschwader
 – Lehrverband Fliegerabwehr
+– Lehrverband Führungsunterstützung LW
+Betriebe Luftwaffe
 
+Ausbildungschefin/-chef LW (ACLW) und Stv.
+Berufsoffiziere, Berufsunteroffiziere und Fachlehrkräfte LW
+Mitarbeitende
+Mitarbeitende
 Mitarbeitende
 Mitarbeitende
 Chefin/Chef, Stv. und Mitarbeitende
 Kdt LVb Fl, Stv. und Mitarbeitende Kdo/Stab
 Kdt UeG, Stv. und Mitarbeitende
 Kdt LVb Flab, Stv. und Mitarbeitende Kdo/Stab
-
-21
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
-Organisationseinheiten
-
-Funktionen
-
-– Lehrverband Führungsunterstützung LW
-Betriebe Luftwaffe
-
 Kdt LVb FULW, Stv. und Mitarbeitende
 Kdo/Stab
 Mitarbeitende
@@ -1498,6 +1503,16 @@ Armeeapotheke
 
 Chefin/Chef, Stv. und Mitarbeitende
 
+22
+
+120.4
+
+Personensicherheitsprüfungen
+
+Organisationseinheiten
+
+Funktionen
+
 Höhere Kaderausbildung
 der Armee
 
@@ -1532,16 +1547,6 @@ armasuisse
 
 Mitarbeitende Rüstungschefin/Rüstungschef
 Leiterin/Leiter und Mitarbeitende Finanzinspektorat
-
-22
-
-120.4
-
-Personensicherheitsprüfungen
-
-Organisationseinheiten
-
-Funktionen
 
 Unternehmensbereich
 Zentrale Dienste
@@ -1578,11 +1583,20 @@ Bundesamt für Landestopografie (swisstopo)
 Leiterin/Leiter Kompetenzzentrum Militärgeografisches Institut und Stv.
 Mitarbeitende Produktionsstelle Druckerei
 Leiterin/Leiter Teilprozess Produktion
+23
+
+120.4
+
+Organisationseinheiten
+
+Sicherheit der Eidgenossenschaft
+
+Funktionen
+
 Thematische Kartografie
 Leiterin/Leiter Produktionsstelle GrafikdatenZentrum, Stv. und technische Mitarbeitende
 Systemadministratorinnen/-administratoren
 Applikationsspezialistinnen/-spezialisten
-
 Bevölkerungsschutz
 Bundesamt für Bevölkerungsschutz
 Stab
@@ -1604,16 +1618,6 @@ Chefin/Chef NAZ und Mitarbeitende
 Ausbildung
 
 Chefin/Chef Ausbildung und Stv.
-
-23
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
-Organisationseinheiten
-
-Funktionen
 
 Infrastruktur
 
@@ -1656,6 +1660,16 @@ Grenzwachtkommandanten I–IV
 Angehörige GWK mit Zugriff auf klassifizierte
 Systeme
 
+24
+
+120.4
+
+Personensicherheitsprüfungen
+
+Organisationseinheiten
+
+Funktionen
+
 Bundesamt für Informatik
 und Telekommunikation
 
@@ -1668,7 +1682,18 @@ Abteilung Immobilienmanagement
 – Immobiliengrundlagen (IGR)
 – Gutachten (GA)
 
-24
+Abteilung Projektmanagement
+– PM Deutschschweiz
+– PM Westschweiz
+– PM Tessin
+– PM Haustechnik
+– PM Gewässerschutz
+– PM Ausland
+Abteilung Objektmanagement
+– Daten- und Flächenmanagement
+– Liegenschaften
+– Objektbewirtschaftung und
+-betrieb
 
 Abteilungsleiterin/-leiter
 Assistentinnen/Assistenten PFM, IGR und GA
@@ -1679,17 +1704,6 @@ Projektleiterinnen/-leiter
 Ressortleiterin/-leiter
 Bereichsleiterinnen/-leiter
 Gutachterinnen/Gutachter
-
-120.4
-
-Personensicherheitsprüfungen
-
-Organisationseinheiten
-
-Funktionen
-
-Abteilung Projektmanagement
-
 Abteilungsleiterin/-leiter
 Realisierungsverantwortliche Schweiz und
 Ausland
@@ -1706,24 +1720,6 @@ Ressortleiterin/-leiter Schweiz und Ausland
 Projektleiterinnen/-leiter Schweiz und Ausland
 Ressortleiterin/-leiter Schweiz und Ausland
 Projektleiterinnen/-leiter Schweiz und Ausland
-
-– PM Deutschschweiz
-– PM Westschweiz
-– PM Tessin
-– PM Haustechnik
-– PM Gewässerschutz
-– PM Ausland
-Abteilung Objektmanagement
-– Daten- und Flächenmanagement
-– Liegenschaften
-– Objektbewirtschaftung und
--betrieb
-
-– Technisches
-Gebäudemanagement
-
-– Bundesgärtnerei
-
 Abteilungsleiterin/-leiter
 Ressortleiterin/-leiter
 Daten- und Flächenmanagerinnen/-manager
@@ -1736,6 +1732,25 @@ Objektverantwortliche Schweiz und Bern
 Gebietsleiterin/-leiter Schweiz
 Leiterin/Leiter Dienstleistungszentrum und Stv.
 Gebäudebetreiberinnen/-betreiber
+
+25
+
+120.4
+
+Organisationseinheiten
+
+– Technisches
+Gebäudemanagement
+
+– Bundesgärtnerei
+
+– Infrastrukturelles
+Gebäudemanagement
+
+Sicherheit der Eidgenossenschaft
+
+Funktionen
+
 Betriebsmitarbeiterinnen/-mitarbeiter
 Leiterin/Leiter Schreinerei und Mitarbeitende
 Ressortleiterin/-leiter
@@ -1750,20 +1765,6 @@ Leiterin/Leiter technischer Service und
 Mitarbeitende
 Ressortleiterin/-leiter
 Topfpflanzengärtnerinnen/-gärtner
-
-25
-
-120.4
-
-Organisationseinheiten
-
-– Infrastrukturelles
-Gebäudemanagement
-
-Sicherheit der Eidgenossenschaft
-
-Funktionen
-
 Landschaftsgärtnerinnen/-gärtner
 Floristinnen/Floristen
 Ressortleiterin/-leiter
@@ -1797,14 +1798,6 @@ Bürotechnik
 
 – Beschaffung Publikationen
 
-– Kompetenzzentrum
-Beschaffungswesen Bund
-
-Abteilung Vertrieb
-– Prozessverantwortliche
-Vertrieb
-– Kundendienst
-
 26
 
 Ressortleiterin/-leiter
@@ -1817,18 +1810,6 @@ Operative Einkäuferinnen/Einkäufer
 Einkaufssachbearbeiterinnen/-sachbearbeiter
 Ressortleiterin/-leiter
 Strategische Einkäuferinnen/Einkäufer
-Operative Einkäuferinnen/Einkäufer
-Einkaufssachbearbeiterinnen/-sachbearbeiter
-Ressortleiterin/-leiter
-Juristinnen/Juristen
-Sachbearbeiterinnen/Sachbearbeiter
-Sekretärinnen/Sekretäre
-Abteilungsleiterin/-leiter
-Prozessverantwortliche
-Ressortleiterin/-leiter
-Sachbearbeiterinnen/Sachbearbeiter Triage
-Anwendungsverantwortliche SAP/SD
-Sachbearbeiterinnen/Sachbearbeiter Kundendienst
 
 120.4
 
@@ -1838,8 +1819,30 @@ Organisationseinheiten
 
 Funktionen
 
+– Kompetenzzentrum
+Beschaffungswesen Bund
+
+Operative Einkäuferinnen/Einkäufer
+Einkaufssachbearbeiterinnen/-sachbearbeiter
+Ressortleiterin/-leiter
+Juristinnen/Juristen
+Sachbearbeiterinnen/Sachbearbeiter
+Sekretärinnen/Sekretäre
+
+Abteilung Vertrieb
+– Prozessverantwortliche
+Vertrieb
+– Kundendienst
+
+Abteilungsleiterin/-leiter
+Prozessverantwortliche
+
 – Transport, Entsorgung
 
+Ressortleiterin/-leiter
+Sachbearbeiterinnen/Sachbearbeiter Triage
+Anwendungsverantwortliche SAP/SD
+Sachbearbeiterinnen/Sachbearbeiter Kundendienst
 Sachbearbeiterinnen/Sachbearbeiter Katalogwesen
 Ressortleiterin/-leiter
 Verlagsberaterinnen/-berater
@@ -1861,9 +1864,9 @@ Abteilung Media Center Bund
 
 Abteilungsleiterin/-leiter und Mitarbeitende
 
-Sekretariat Eidg. Bankenkommission
+Eidg. Finanzmarktaufsicht26
 
-Präsidentin/Präsident Bankenkommission
+Präsidentin/Präsident Verwaltungsrat
 
 Eidg. Finanzkontrolle
 
@@ -1874,6 +1877,17 @@ Mitarbeitende
 – Verkauf Büroausrüstung
 
 – Materialwirtschaft, Lagerwirtschaft
+
+26
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+27
+
+120.4
+
+Sicherheit der Eidgenossenschaft
 
 Eidg. Volkswirtschaftsdepartement
 Organisationseinheiten
@@ -1897,67 +1911,61 @@ Sanktionen
 Leiterin/Leiter Ressort Exportkontrollen/Industrieprodukte
 Leiterin/Leiter Ressort Exportkontrollen/Kriegsmaterial
 
-27
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
 Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation
 Organisationseinheiten
 
 Funktionen
 
-Dienst für Besondere Aufgaben Leiterin/Leiter Dienst für Besondere Aufgaben
-(GS-UVEK)
-Sachbearbeiterinnen/Sachbearbeiter Zentrale
-Sachbearbeiterinnen/Sachbearbeiter Aussenstellen
 Bundesamt für Energie
 
 Kader des BFE Bern
-Mitarbeitende Personaldienst, Finanzdienst,
-Zentrale Informatik, Sektion Kernenergie und
-Assistenzdienst Kernenergie
+Mitarbeiterinnen und Mitarbeiter Personaldienst,
+Finanzdienst, Informatik, Sektion Internationales,
+Assistenzdienst Sektion Internationales
 Kader der Hauptabteilung für die Sicherheit der
 Kernanlagen (HSK)
+
+Eidgenössisches Nuklearsicherheitsinspektorat
+
+Alle Mitarbeiterinnen und Mitarbeiter
 
 Bundesamt für Umwelt
 Sektion Landschaft und
 Infrastruktur
 
 Sektionschefin/-chef und wissenschaftliche
-Mitarbeitende
+Mitarbeiterinnen und Mitarbeiter
 
 Sektion Sicherheitstechnik
 
 Sektionschefin/-chef und wissenschaftliche
-Mitarbeitende
+Mitarbeiterinnen und Mitarbeiter
 
 Sektion Nichtionisierende
 Strahlung
 
 Sektionschefin/-chef und wissenschaftliche
-Mitarbeitende
+Mitarbeiterinnen und Mitarbeiter
 
 Bundesamt für Zivilluftfahrt
 
-Mitarbeitende BAZL für Security-Fragen
-
-3. Parlamentsdienste
-Generalsekretärin/-sekretär und Stellvertreterin/Stellvertreter sowie Stellvertreterin/Stellvertreter in Funktion der/des Sekretärin/Sekretärs des Ständerates
-Mitarbeitende des Sekretariats der Geschäftsprüfungskommissionen und der
-Geschäftsprüfungsdelegation
-Mitarbeitende des Sekretariats der parlamentarischen Aufsicht über Finanzen und
-Alptransit
-Mitarbeitende des Sekretariats der Sicherheitspolitischen Kommissionen
-Mitarbeitende des Dienstes Informatik und neue Technologien
-Mitarbeitende des Dienstes Sicherheit und Infrastruktur
+Mitarbeiterinnen und Mitarbeiter BAZL für
+Security-Fragen
 
 28
 
 Personensicherheitsprüfungen
 
 120.4
+
+3. Parlamentsdienste
+Generalsekretärin/-sekretär und Stellvertreterin/Stellvertreter sowie Stellvertreterin/Stellvertreter in Funktion der/des Sekretärin/Sekretärs des Ständerates
+Mitarbeitende des Sekretariats der Geschäftsprüfungskommissionen und der Geschäftsprüfungsdelegation
+Mitarbeitende des Sekretariats der parlamentarischen Aufsicht über Finanzen und
+Alptransit
+Mitarbeitende des Sekretariats der Sicherheitspolitischen Kommissionen
+Mitarbeitende des Dienstes Informatik und neue Technologien
+Mitarbeitende des Dienstes Sicherheit und Infrastruktur
 
 4. Funktionen, die auf Grund internationaler Abkommen geprüft
 werden müssen
@@ -1971,7 +1979,7 @@ Sperrzonen erhalten soll.
 
 Sicherheit der Eidgenossenschaft
 
-Anhang 226
+Anhang 227
 (Art. 2 Abs. 2)
 
 Funktionen in der Armee, für die eine
@@ -2026,7 +2034,7 @@ Fest Art Abt
 
 Sämtliche
 
-26
+27
 
 30
 
