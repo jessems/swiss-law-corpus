@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.01"
 title: "LOI instituant l'office de l'assurance-invalidité pour le Canton de Vaud"
 lang: "fr"
-version: "2006-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f12573a1-6f23-4a70-96cc-0c87ad114e0a/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d037e9f1-1b22-4f15-9e27-1c9f293624b0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18341"
 format: "portal-html"
 ---
@@ -87,7 +87,7 @@ décrète
 
 ###### Art. 11 Tribunal arbitral[^9]
 
-<sup>1</sup> Le tribunal arbitral chargé de prononcer la privation de la faculté de traiter les assurés, de les fournir en médicaments ou en moyens auxiliaires (art. 26, al. 4, LAI)[^1] , est institué conformément aux dispositions de la loi du 2 décembre 1959 sur le Tribunal des assurances.
+<sup>1</sup> Le tribunal arbitral chargé de prononcer la privation de la faculté de traiter les assurés, de les fournir en médicaments ou en moyens auxiliaires (art. 26, al. 4 LAI[^1] ), est institué conformément à la loi sur la procédure administrative[^10] .
 
 ###### Art. 12 Personnel du secrétariat AI et de l'office régional AI
 
@@ -106,5 +106,5 @@ décrète
 [^7]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^8]: Historique: Modif. 1 du 12.05.1998 (Introduction Al. 2; entrée en vigueur au 01.01.1999)
 [^9]: Historique: Modif. 4 du 28.10.2008 (Modification Art. 11; entrée en vigueur au 01.01.2009)
-[^10]: Voir l'organigramme de l'Etat de Vaud
-[^11]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^10]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^11]: Voir l'organigramme de l'Etat de Vaud
