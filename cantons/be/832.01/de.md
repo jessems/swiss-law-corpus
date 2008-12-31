@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.01"
 title: "Gesetz über die Arbeit, Betriebe und Anlagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104201/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20018"
 format: "pdf"
 ---
@@ -361,10 +361,12 @@ Art. 31
 Beschwerde
 1 Entscheide und Verfügungen der Gemeinden und der zuständigen Stelle der Volkswirtschaftsdirektion
 
-[Fassung vom 29. 10. 1997] können mit Verwaltungsbeschwerde bei dieser angefochten werden.
-2 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes über die
+[Fassung vom 29. 10. 1997] können mit Beschwerde [Fassung vom 29. 10. 2008] bei dieser angefochten
 
-Verwaltungsrechtspflege [BSG 155.21].
+werden.
+2 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
+
+Verwaltungsrechtspflege (VRPG) [BSG 155.21].
 Art. 32
 Strafen
 1 Mit Busse von mindestens 100 Franken wird bestraft, wer ohne Bewilligung einen schulpflichtigen
@@ -425,3 +427,5 @@ GS 1993/472, in Kraft am 1. 7. 1993
 BAG 97–94, in Kraft am 1. 1. 1998
 12.6.2006 G
 über Handel und Gewerbe, BAG 06–131 (II.), in Kraft am 1. 1. 2007
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
