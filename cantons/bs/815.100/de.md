@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2006-12-31"
-source: "https://www.lexfind.ch/tolv/11013/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/11015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
 2)
 
 1
-1. 1. 2007 75
+1. 1. 2009 81
 
 815.100
 
@@ -138,7 +138,7 @@ Elternbeiträgen maximal 75% der durchschnittlichen Tageskosten subventionierter
 Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
 
 3
-1. 1. 2007 75
+1. 1. 2009 81
 
 815.100
 
@@ -156,6 +156,10 @@ richten sich die Beiträge der Eltern nach den Einkommens- und Vermögensverhäl
 2
 Das zuständige Departement bezeichnet die für die Berechnungen
 und das Inkasso der Elternbeiträge zuständigen Stellen.
+3
+Die massgebliche wirtschaftliche Haushaltseinheit und die Berechnung des massgeblichen Einkommens richten sich nach dem Gesetz
+über die Harmonisierung und Koordination von bedarfsabhängigen
+Sozialleistungen vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen).5)
 
 III. Förderung auf andere Art
 Unterstützungsleistungen an Institutionen und Arbeitgeberinnen oder
@@ -172,7 +176,12 @@ bei der Vermittlung eines geeigneten Betreuungsangebotes behilflich.
 2
 Das zuständige Departement kann diese Aufgaben delegieren.
 
+5)
+
 4
+
+§ 11 Abs. 3 beigefügt durch § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag
+Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
 
 Tagesbetreuung: G
 
@@ -188,10 +197,9 @@ einer geeigneten Institution übertragen.
 
 V. Datenschutz
 Datenbearbeitung
-§ 15. Das zuständige Departement erfasst die zur Erfüllung seiner
-Aufgaben geeigneten Daten. Diese können auch besonders schützenswerte Personendaten enthalten. Für die Bearbeitung der Daten ist das
-Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom
-18. März 1992 massgebend.
+§ 15.6) Für die Bearbeitung der Daten, einschliesslich besonders
+schützenswerter Personendaten, ist das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen im
+Kanton Basel-Stadt vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen) massgebend.
 Schweigepflicht
 § 16. Personen, die mit dem Vollzug dieses Gesetzes betraut sind,
 dazu beigezogen werden oder als Verantwortliche oder Mitarbeitende
@@ -214,8 +222,13 @@ gemäss den Bestimmungen des Gemeindegesetzes und des Gesetzes
 betreffend die Organisation des Regierungsrates und der Verwaltung
 an den Regierungsrat rekurriert werden.
 
+6)
+
+§ 15 in der Fassung von § 29 Ziff. 3 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag
+Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
+
 5
-1. 1. 2007 75
+1. 1. 2009 81
 
 815.100
 
@@ -226,9 +239,9 @@ VII. Übergangs- und Schlussbestimmungen
 § 18. Aktuelle Subventionsverhältnisse können bis zu deren zeitlichem Ablauf bestehen bleiben.
 Inkrafttreten
 § 19. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.5)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.7)
 
-5)
+7)
 
 6
 
