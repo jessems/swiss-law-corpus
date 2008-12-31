@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.411"
 title: "Verordnung über die Ausnahmen der Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2008-07-04"
-source: "https://www.lexfind.ch/tolv/3239/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/999"
 format: "pdf"
 ---
@@ -54,8 +54,6 @@ a) Materielles
 
 b) Verfahren
 
-c) Rechtsmittel
-
 § 2
 Bei den übrigen Kategorien von neuen Leistungserbringern, die unter die
 zahlenmässige Einschränkung der Zulassung zur Tätigkeit zu Lasten der
@@ -79,9 +77,7 @@ vom Verband der Krankenversicherer (santésuisse) sowie von Leistungserbringern,
 Das Departement Gesundheit und Soziales teilt dem Berufsverband der
 entsprechenden Kategorie von Leistungserbringern und dem Verband der
 Krankenversicherer (santésuisse) den Entscheid mit.
-§ 4 4)
-Gegen den Entscheid des Departements Gesundheit und Soziales kann
-beim Regierungsrat innert einer Frist von 20 Tagen Beschwerde geführt
+
 1) Fassung
 
 gemäss Ziff. 36 der Verordnung 1 über die Umsetzung der
@@ -92,9 +88,6 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
 3) Fassung gemäss Ziff. 36 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
 (AGS 2005 S. 382).
-4) Fassung gemäss Ziff. 36 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005
-(AGS 2005 S. 382).
 
 2
 
@@ -102,20 +95,22 @@ VAZL
 
 311.411
 
-werden. Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 1).
+§ 4 1)
 § 5
+1
 3. Publikation
 Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 und Inkrafttreten
 2
 Sie tritt am 1. Januar 2003 in Kraft und gilt längstens bis zum
-31. Dezember 2009. 2)
-1
+2)
+31. Dezember 2009.
 
-1) SAR 271.100
-2) Fassung
+1) Aufgehoben durch Ziff. 15. der Verordnung über die Anpassung der kantonalen
 
-gemäss Verordnung vom 2. Juli 2008, in Kraft seit 4. Juli 2008
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 458).
+2) Fassung gemäss Verordnung vom 2. Juli 2008, in Kraft seit 4. Juli 2008
 (AGS 2008 S. 304).
 
 3
