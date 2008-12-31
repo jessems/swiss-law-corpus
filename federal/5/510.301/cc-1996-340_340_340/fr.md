@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Ordonnance du 29 novembre 1995 sur l'administration de l'armée (OAA)"
 short: "OAA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301
 
 (OAA)
-du 29 novembre 1995 (Etat le 7 novembre 2006)
+du 29 novembre 1995 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 167, al. 3, de l’arrêté fédéral du 30 mars 1949 concernant l’administration
@@ -199,7 +199,7 @@ doivent être justifiés.
 9
 10
 
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 Abrogés par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
 
@@ -271,7 +271,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3532).
@@ -394,7 +394,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 3532).
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 Abrogés par le ch. I de l’O du 20 nov. 2002, avec effet au 1er janv. 2004 (RO 2002 4201).
 
@@ -959,12 +959,12 @@ particulier).
 
 14
 
-Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
-Introduit par le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Introduit par le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 Introduit par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 
 Administration de l’armée – O
@@ -1110,7 +1110,7 @@ prix fixé par le DDPS;
 
 c.
 
-...51
+…51
 
 d.
 
@@ -1121,9 +1121,9 @@ prix fixé par la Base logistique de
 l’armée.
 
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
-Abrogée par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogée par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 
 Administration de l’armée – O
 
@@ -1153,13 +1153,13 @@ Chapitre 2
 Section 1
 
 Subsistance en pension
-...52
+…52
 
 Art. 74
 1 S’il n’est pas possible de servir la subsistance en nature, la subsistance en pension
 
 peut être ordonnée dans les cas fixés par la Base logistique de l’armée.53
-2 ...54
+2 …54
 3 La Base logistique de l’armée fixe les indemnités de subsistance en pension. Elles
 
 se montent au plus à 50 francs par personne et par jour. Seuls les repas effectivement
@@ -1178,10 +1178,10 @@ d’entrée au service ou celui du licenciement, être mise en compte comme suit
 54
 55
 
-Abrogée par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Abrogée par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
-Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2706).
 
@@ -1207,14 +1207,14 @@ après 19 h. 30.
 
 Section 2
 
-...
+…
 
 Art. 7556
 Art. 76 à 7857
 
 Section 3
 
-...
+…
 
 Art. 79 à 8158
 
@@ -1235,7 +1235,7 @@ Art. 83
 Utilisation des subsistances
 
 1 Les subsistances livrées à la troupe sont destinées exclusivement à son usage.
-2 Il est interdit: 59
+2 Il est interdit:59
 
 a.60 de collecter des subsistances sans passer par le comptable;
 abis.61 de faire commerce de denrées alimentaires;
@@ -1248,9 +1248,9 @@ abis.61 de faire commerce de denrées alimentaires;
 
 18
 
-Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 Abrogés par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-Abrogés par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogés par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
@@ -1346,7 +1346,7 @@ logistique.
 
 Section 4
 
-...
+…
 
 Art. 8965
 
@@ -1531,9 +1531,9 @@ Montants
 
 1 L’indemnité de nuitée correspond au prix local courant d’une chambre jusqu’à
 
-concurrence de 46 francs par personne et par nuit. Dans des cas particuliers, la Base
-logistique de l’armée peut augmenter le prix des chambres jusqu’au montant de
-100 francs au plus par personne et par nuit.70
+concurrence de 70 francs par personne et par nuit. Dans des cas particuliers, la Base
+logistique de l’armée peut augmenter l'indemnité à 100 francs au plus par personne
+et par nuit.70
 2 Si la chambre n’est utilisée que pour une à quatre nuits, l’indemnité de nuitée est
 
 majorée de 25 %.
@@ -1576,8 +1576,8 @@ nité de chambre ni de nuitée.
 
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 2752).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2706).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4871).
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4201).
 
@@ -1690,7 +1690,7 @@ ordonnés par la troupe et les autorités militaires.
 ports publics, les documents nécessaires à la mise en compte des frais de transport
 (prix des billets et des transports de bagages, de véhicules, d’animaux, de matériel et
 des marchandises nécessaires à l’armée).
-3 ...76
+3 …76
 
 Section 2
 
@@ -1780,7 +1780,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1e
 (RO 2000 2976).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2976).
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 
 Administration de l’armée – O
@@ -1822,7 +1822,7 @@ L’autorisation est jointe à la facture.84
 
 Chapitre 3
 
-...
+…
 
 Art. 12085
 
@@ -2283,7 +2283,7 @@ Chapitre 5
 
 510.301
 
-...
+…
 
 Art. 14996
 Art. 150 et 151
@@ -2329,7 +2329,7 @@ certaines troupes.98
 97
 98
 
-Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
@@ -2389,7 +2389,7 @@ moment du relevé à l’abonné et à la troupe.103
 
 36
 
-Nouvelle teneur selon le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
@@ -2491,7 +2491,7 @@ le matériel de bureau dans le commerce, à la charge du crédit du commandant.
 
 Titre 12
 
-...
+…
 
 Art. 167109
 
@@ -2547,7 +2547,7 @@ de la troupe et l’indemnisation des organisations faîtières,
 2. les prétentions financières des cantons ou d’institutions privées résultant de cours d’instruction prémilitaires ou de subsides versés par la
 Confédération à des organisations privées, ainsi que les demandes de
 remboursement formulées par la Confédération,
-3. ...111
+3. …111
 4. les prétentions financières résultant du louage de chevaux et de chiens
 militaires,
 5. les prétentions financières résultant de la remise aux militaires de chevaux du train,
@@ -2564,7 +2564,7 @@ c.
 les Forces aériennes pour:
 1. les actions en dommages et intérêts à la suite de dommages causés à des
 aéronefs par des militaires,
-2. ...112
+2. …112
 3. les primes, les indemnités et les suppléments alloués à des militaires
 pour le service de vol militaire;
 
@@ -2582,8 +2582,8 @@ d’autres prestations en faveur de la troupe,
 négligence dans la tenue et le contrôle des comptes,
 5. les frais d’inhumation des militaires décédés,
 
-Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
-Abrogé par le ch. I de l'O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 
 39
 
@@ -2631,9 +2631,9 @@ instance.
 
 113
 
-Introduit par le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+Introduit par le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
-114 Introduit par le ch. I de l'O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+114 Introduit par le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 115 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
@@ -2923,8 +2923,9 @@ Fr.
 
 ×
 
-Anciennement annexe. Mise à selon le ch. II des O du 30 sept. 1996 (RO 1996 2752) et
-du 20 nov. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4201).
+Anciennement annexe. Mise à selon le ch. II des O du 30 sept. 1996 (RO 1996 2752),
+du 20 nov. 2002 (RO 2002 4201) et du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4871).
 
 510.301
 
@@ -3019,35 +3020,43 @@ Par
 personne
 et par nuit
 
-Locaux dans
-
-Hôtels et
-restaurants
-Fr.
-
 2.
 
 2.1
 
 2.2
 
-a
-b
+Les prix locaux (chauffage compris)
+sont applicables, mais au maximum
+Fr.:
 
 Chambres
 Service des chambres et de l’équipement
-personnel par la troupe (voir art. 107 à 109)
-Officiers et sous-officiers supérieurs et militaires
-féminins isolés qui doivent être logés en
-chambre:
-a.
-chambre, utilisation de la douche ou des
-bains à l’étage;
-b.
-chambre avec douche ou bain
-Sergents, caporaux, appointés et soldats lorsque
-pour des raisons de service ils doivent être logés
-en chambreb
+personnel par la troupe (voir art.107 à 109)
+Officiers, sous-officiers supérieurs et militaires
+féminins qui doivent être logés en:
+a. chambre individuelle;
+b. chambre à plusieurs lits.
+Sous-officiers et militaires de la troupe lorsque
+pour des raisons de service ils doivent être
+logés en chambre.2
+
+70.–1
+60.–1
+30.–1
+Les indemnités indiquées ci-dessus
+sont majorées de 25 % lorsque
+l’utilisation est de quatre nuits ou
+moins.
+
+1
+2
+
+Taxe sur la valeur ajoutée, au taux normal, comprise.
+Paiement directement au militaire qui paie lui-même la note que lui présente le logeur.
+Par
+
+3.
 
 3.1.
 3.2.
@@ -3055,39 +3064,6 @@ en chambreb
 3.3.
 
 46
-
-Les prix locaux (chauffage
-compris), sont applicables, mais au
-maximum:
-
-×
-×
-
-42.––a
-46.––a
-
-25.––
-27.––
-
-×
-15.––a
-14.––
-Les taux d’indemnités indiqués
-ci-dessus sont majorés de 25 %
-lorsque l’utilisation est de quatre
-nuits ou moins.
-
-Taxe sur la valeur ajoutée, au taux normal, comprise
-Paiement directement au militaire qui s’acquitte lui-même de la note que lui présente
-le logeur
-Par
-
-3.
-
-Bâtiments
-publics
-et privés
-Fr.
 
 Bureaux, locaux de poste,
 de travail, salles de théorie,
@@ -3105,6 +3081,8 @@ b.
 lits avec matelas sans literie
 c.
 matelas avec literie
+Le nettoyage de la literie est à la
+charge de la caisse de service
 
 Locaux dans
 Hôtels et
@@ -3160,6 +3138,25 @@ Administration de l’armée – O
 
 Par
 
+4.
+4.1.
+4.2.
+
+Locaux pour les rapports
+(utilisation sporadique)
+éclairage compris
+Local jusqu’à 30 m2
+Majoration pour surface plus
+grande
+
+Magasins
+éclairage compris
+5.1.
+Magasins généraux
+5.1.1. Local jusqu’à 30 m2
+5.1.2. Majoration pour surface plus
+grande
+
 Locaux dans
 Hôtels et
 restaurants
@@ -3186,27 +3183,6 @@ Fr.
 3.––
 
 –.50
-
-Le nettoyage de la literie est à la
-charge de la caisse de service
-4.
-4.1.
-4.2.
-
-Locaux pour les rapports
-(utilisation sporadique)
-éclairage compris
-Local jusqu’à 30 m2
-Majoration pour surface plus
-grande
-
-Magasins
-éclairage compris
-5.1.
-Magasins généraux
-5.1.1. Local jusqu’à 30 m2
-5.1.2. Majoration pour surface plus
-grande
 
 jour d’utilisation
 effective 15.––

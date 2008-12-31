@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Verordnung vom 29. November 1995 über die Verwaltung der Armee (VVA)"
 short: "VVA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.301
 
 (VVA)
-vom 29. November 1995 (Stand am 7. November 2006)
+vom 29. November 1995 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 167 Absatz 3 des Bundesbeschlusses vom 30. März 19491
@@ -213,8 +213,8 @@ Der Rechnungsführer bescheinigt die Richtigkeit aller Abschlüsse, Abrechnungen
 
 c.
 
-In besonderen Fällen, in denen der Rechnungsführer die materielle Richtigkeit oder die Berechtigung einer Ausgabe oder einer Einnahme nicht beurteilen kann, ist er verpflichtet, die Unterschrift des Kommandanten oder desjenigen Fachdienstoffiziers einzuholen, der die Ausgabe oder die Einnahme
-veranlasst oder die betreffende Sache behandelt hat.
+In besonderen Fällen, in denen der Rechnungsführer die materielle Richtigkeit oder die Berechtigung einer Ausgabe oder einer Einnahme nicht beurteilen kann, ist er verpflichtet, die Unterschrift des Kommandanten oder
+desjenigen Fachdienstoffiziers einzuholen, der die Ausgabe oder die Einnahme veranlasst oder die betreffende Sache behandelt hat.
 
 2 Die Richtigkeit der Belege der Fachdienstbuchhaltung ist durch den Rechnungs-
 
@@ -1032,7 +1032,7 @@ von Bundesbediensteten:
 den durch das VBS festgesetzten
 Preis
 
-c.51 ...
+c.51 …
 d.
 
 in allen übrigen von der Logistikbasis
@@ -1072,11 +1072,11 @@ Sofern Stäbe und kleine Detachemente nicht an einem Truppenhaushalt teilnehmen
 können, sind die Verpflegungsmittel einer Gaststätte oder einem Privaten zur Zubereitung gegen Entrichtung einer vom VBS festgesetzten Entschädigung abzugeben.
 
 2. Kapitel: Pensionsverpflegung
-1. Abschnitt: ... 52
+1. Abschnitt: …52
 Art. 74
 1 Sofern die Naturalverpflegung nicht möglich ist, kann die Pensionsverpflegung in
 den durch die Logistikbasis der Armee bestimmten Fällen angeordnet werden.53
-2 ...54
+2 …54
 3 Die Logistikbasis der Armee setzt die Pensionsverpflegungsentschädigung fest. Sie
 
 beträgt höchstens 50 Franken pro Person und Tag. Nur die wirklich abgegebenen
@@ -1124,11 +1124,11 @@ c.
 für das Nachtessen, wenn der Wohnort vor 19 Uhr verlassen bzw. nach
 19.30 Uhr erreicht wird.
 
-2. Abschnitt: ...
+2. Abschnitt: …
 Art. 7556
 Art. 76–7857
 
-3. Abschnitt: ...
+3. Abschnitt: …
 Art. 79−8158
 
 3. Kapitel: Beschaffung der Verpflegung
@@ -1150,8 +1150,7 @@ eigenen Verbrauch bestimmt.
 
 2 Verboten ist:59
 
-a.60 das Einsammeln von Verpflegungsmitteln, ausser es erfolgt durch den
-Rechnungsführer;
+a.60 das Einsammeln von Verpflegungsmitteln, ausser es erfolgt durch den Rechnungsführer;
 56
 57
 58
@@ -1212,8 +1211,7 @@ Art. 86
 
 Armeeproviant
 
-Die Logistikbasis der Armee beschafft und verwaltet die Vorräte an Verpflegungsmitteln der Armee (Armeeproviant). Es sorgt für rechtzeitigen Umsatz der
-Warenvorräte durch Belieferung der Truppen, ausnahmsweise durch freien Verkauf.
+Die Logistikbasis der Armee beschafft und verwaltet die Vorräte an Verpflegungsmitteln der Armee (Armeeproviant). Es sorgt für rechtzeitigen Umsatz der Warenvorräte durch Belieferung der Truppen, ausnahmsweise durch freien Verkauf.
 60
 61
 62
@@ -1252,7 +1250,7 @@ tikbasis der Armee.
 Truppen sind verpflichtet, die von den Logistiktruppen nachgeschobenen
 Verpflegungsmittel bei diesen zu beziehen.
 
-4. Abschnitt: ...
+4. Abschnitt: …
 Art. 8965
 
 5. Abschnitt: Verpflegung durch die Gemeinde
@@ -1311,10 +1309,11 @@ Art. 94
 
 Vorübergehende Abwesenheit
 
-1 Bei vorübergehender Abwesenheit der Truppe bis zu sechs Tagen bzw. fünf Näch-
+1 Bei
 
-ten kann die Truppe die Unterkunftsräume mit ihren Einrichtungen belegt lassen.
-Bei längerer Abwesenheit sind die Unterkunftsräume zurückzugeben.
+vorübergehender Abwesenheit der Truppe bis zu sechs Tagen bzw. fünf
+Nächten kann die Truppe die Unterkunftsräume mit ihren Einrichtungen belegt lassen. Bei längerer Abwesenheit sind die Unterkunftsräume zurückzugeben.
+
 2 Zimmer sind dagegen zu räumen, sofern die Abwesenheit länger als drei Nächte
 
 dauert und an einem andern Ort Zimmerunterkunft bezogen wird. Bei Abwesenheit
@@ -1408,8 +1407,8 @@ Verwaltung der Armee – V
 
 c.
 
-an besoldete Angehörige der Armee, welche die Motorfahrzeuge der Kommandanten der Grossen Verbände sowie der Direktoren der Bundesämter
-fahren und sich auf diesen Fahrten selbst unterzubringen haben;
+an besoldete Angehörige der Armee, welche die Motorfahrzeuge der
+Kommandanten der Grossen Verbände sowie der Direktoren der Bundesämter fahren und sich auf diesen Fahrten selbst unterzubringen haben;
 
 d.
 
@@ -1422,7 +1421,7 @@ Ansätze
 1 Die
 
 Logisentschädigung entspricht dem ortsüblichen Zimmerpreis; sie beträgt
-jedoch höchstens 46 Franken pro Person und Nacht. In besonderen Fällen kann die
+jedoch höchstens 70 Franken pro Person und Nacht. In besonderen Fällen kann die
 Logistikbasis der Armee die Logisentschädigung bis auf höchstens 100 Franken pro
 Person und Nacht erhöhen.70
 
@@ -1462,8 +1461,8 @@ Ansätzen der lokalen Kirchgemeinde ausgerichtet.
 
 Fassung gemäss Ziff. I der V vom 30. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2752).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2706).
+Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4871).
 Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4201).
 
@@ -1541,8 +1540,7 @@ Zusätzliches Personal
 
 1 Steht für die Dienstleistungen nach Artikel 108 kein Betriebspersonal zur Verfü-
 
-gung, oder werden solche Dienstleistungen für die Verlegungsphase von Rekrutenschulen und Ausbildungskursen nach Schultableau (ohne Kurse, die als Wiederholungskurse zählen) benötigt, kann die Logistikbasis der Armee zusätzliches
-Personal einstellen.
+gung, oder werden solche Dienstleistungen für die Verlegungsphase von Rekrutenschulen und Ausbildungskursen nach Schultableau (ohne Kurse, die als Wiederholungskurse zählen) benötigt, kann die Logistikbasis der Armee zusätzliches Personal einstellen.
 2 Der Einsatz von zusätzlichem Personal in der Verlegungsphase erfolgt auf Antrag
 des Kommandanten.
 
@@ -1553,7 +1551,8 @@ Art. 110
 
 Ausführungsbestimmungen
 
-Die Logistikbasis der Armee legt im Einvernehmen mit den Transportunternehmungen des öffentlichen Verkehrs die Ausführungsbestimmungen für die Reisen und Transporte der Truppe und Militärbehörden fest.
+Die Logistikbasis der Armee legt im Einvernehmen mit den Transportunternehmungen des öffentlichen Verkehrs die Ausführungsbestimmungen für die Reisen und
+Transporte der Truppe und Militärbehörden fest.
 Art. 111
 
 Ausweise
@@ -1566,7 +1565,7 @@ porte zu Lasten des Bundes werden die Beförderungspreise gestundet.
 ternehmungen des öffentlichen Verkehrs, die Ausweise, die für die Verrechnung der
 Beförderungspreise (Billettpreise, Frachten für Gepäck, Fahrzeuge, Armeetiere,
 Material und Waren für den Bedarf der Armee) benötigt werden.
-3 ...76
+3 …76
 
 2. Abschnitt: Reisen
 Art. 11277
@@ -1692,7 +1691,7 @@ die Kommandanten der Grossen Verbände ab 51 Personen.83
 
 Bewilligung ist der Rechnung beizulegen.84
 
-3. Kapitel: ...
+3. Kapitel: …
 Art. 12085
 
 82
@@ -1738,7 +1737,8 @@ Epidemien
 1 Bei
 
 Epidemien oder in anderen besonderen Fällen kann der Oberfeldarzt auf
-Antrag der Kommandanten die vorübergehende Anstellung von gelerntem Zivilkrankenpflegepersonal bewilligen.
+Antrag der Kommandanten die vorübergehende Anstellung von gelerntem
+Zivilkrankenpflegepersonal bewilligen.
 
 2 Das mit Bewilligung des Oberfeldarztes angestellte zivile Krankenpflegepersonal
 
@@ -1922,7 +1922,8 @@ Art. 138a91
 
 Medikamente
 
-Medikamente für Armeetiere sind in der Regel beim Armeeveterinärdienst zu bestellen; kleine Bezüge dürfen im freien Handel erfolgen.
+Medikamente für Armeetiere sind in der Regel beim Armeeveterinärdienst zu
+bestellen; kleine Bezüge dürfen im freien Handel erfolgen.
 
 8. Titel:92 Disposition und Einsatz ziviler Fahrzeuge
 1. Kapitel: Allgemeines
@@ -2098,7 +2099,7 @@ Verwendung ohne Bewilligung
 Die Verwendung ziviler Fahrzeuge ohne Bewilligung gibt keinen Anspruch auf
 Vergütung. Für Schäden besteht keine Haftung des Bundes.
 
-5. Kapitel: ...
+5. Kapitel: …
 Art. 14996
 Art. 150–151
 Aufgehoben
@@ -2284,7 +2285,7 @@ Ankauf
 Für ausserordentliche oder zusätzliche Bedürfnisse kaufen die Stäbe und Einheiten
 ihr Büromaterial im Privathandel zu Lasten des Kredites des Kommandanten.
 
-12. Titel: ...
+12. Titel: …
 Art. 167109
 
 106
@@ -2334,8 +2335,9 @@ b.
 das Heer betreffend:
 1. Streitigkeiten in Belangen des Schiesswesens ausser Dienst, der ausserdienstlichen Tätigkeit der Truppe und der Entschädigung der Dachverbände,
 2. Forderungen der Kantone oder privater Organisationen aus der Durchführung der vordienstlichen Ausbildung sowie aus der Beitragsleistung
-des Bundes an private Organisationen und Rückforderungen des Bundes,
-3. ... 111
+des Bundes an private Organisationen und Rückforderungen des
+Bundes,
+3. …111
 4. Ansprüche aus der Miete von Pferden und Diensthunden,
 5. Ansprüche aus der Abgabe von Trainbundespferden an Angehörige der
 Armee,
@@ -2350,7 +2352,7 @@ c.
 die Luftwaffe betreffend:
 1. Schadenersatzansprüche wegen Beschädigung von Luftfahrzeugen
 durch Angehörige der Armee,
-2. ...112
+2. …112
 
 Fassung gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4007).
@@ -2394,7 +2396,9 @@ verunfallter Angehöriger der Armee,
 13. Ansprüche aus Vermietung, Verlust oder Beschädigung von Sanitätsmaterial oder sanitätsdienstlichen Einrichtungen,
 14.113 Ansprüche aus der Behandlung kranker und verletzter Pferde und
 Diensthunde,
-15.114 Schadenersatzansprüche wegen Verlustes, Beschädigung und mangelnden Unterhalts von Spezialmaterial sowie von permanenten Infrastrukturanlagen der Luftwaffe;
+15.114 Schadenersatzansprüche wegen Verlustes, Beschädigung und
+mangelnden Unterhalts von Spezialmaterial sowie von permanenten
+Infrastrukturanlagen der Luftwaffe;
 
 e.
 
@@ -2474,9 +2478,9 @@ e.
 Abklärungen von Sachverständigen, die für die Behandlung des Schadens
 notwendig sind.
 
-3 Im Anhang 2 werden die in der Datensammlung des Schadenzentrums VBS enthal-
+3 Im Anhang 2 werden die in der Datensammlung des Schadenzentrums VBS ent-
 
-tenen Personendaten aufgeführt und im Anhang 3 der Umfang des Zugriffs sowie
+haltenen Personendaten aufgeführt und im Anhang 3 der Umfang des Zugriffs sowie
 die Berechtigung zur Datenbearbeitung festgelegt.
 Art. 168c119
 
@@ -2525,9 +2529,9 @@ Datensicherheit, Archivierung und Löschung
 
 14. Juni 1993121 zum Bundesgesetz über den Datenschutz und den Artikeln 8 und 9
 über die Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 2003122 sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
-2 Die Daten werden während maximal zehn Jahren nach Abschluss des Schadensfal-
+2 Die Daten werden während maximal zehn Jahren nach Abschluss des Schadens-
 
-les im System verwahrt und danach dem Bundesarchiv angeboten. Personendaten,
+falles im System verwahrt und danach dem Bundesarchiv angeboten. Personendaten,
 die nicht vom Bundesarchiv angenommen werden, sind zu vernichten.
 Art. 169123
 
@@ -2710,7 +2714,8 @@ Fr.
 ×
 
 Ursprünglich Anhang. Bereinigt gemäss Ziff. II der V vom 30. Sept. 1996
-(AS 1996 2752) und vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4201).
+(AS 1996 2752), vom 20. Nov. 2002 (AS 2002 4201) und vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 4871).
 
 43
 
@@ -2808,7 +2813,8 @@ Gebäuden
 Fr.
 
 Die ortsüblichen Zimmerpreise
-(inkl. Heizung), jedoch höchstens:
+(inkl. Heizung), jedoch höchstens
+Fr.:
 
 Zimmer
 Betreuung der Zimmer und der persönlichen
@@ -2817,35 +2823,18 @@ Ausrüstung durch die Truppe
 Offiziere, höhere Unteroffiziere und einzelne
 weibliche Angehörige der Armee, die in
 Zimmern untergebracht werden müssen:
-a. Zimmer mit Duschen- oder
-Badbenützung auf der Etage;
-b. Zimmer mit eigener Dusche/
-eigenem Bad.
-Wachtmeister, Korporale, Gefreite und
-Soldaten, sofern die dienstlichen Verhältnisse eine Benützung von Zimmern
-zulassen.2
+a. Einzelzimmer;
+b. Mehrbettzimmer.
+Unteroffiziere und Angehörige der Mannschaft, sofern die dienstlichen Verhältnisse
+eine Benützung von Zimmern zulassen.2
 
-x
-
-42.–1
-
-25.–
-
-x
-
-46.–1
-
-27.–
-
-x
-
-15.–1
-
-14.–
-
+70.–1
+60.–1
+30.–1
 Die Zimmerentschädigungen
 erhöhen sich bei Einquartierung bis
 zu vier Nächten um 25 Prozent
+
 1
 2
 
@@ -3343,17 +3332,17 @@ SZ VBS und deren Aufgabe
 Personenkreis
 der Kategorie
 
-– Leitung
-Hauptamtliche Mitarbeitende des Schaden- – Jurist
-– Versicherungszentrums VBS:
-fachperson
+Zugriffsberechtigung
+auf Datensammlung
+
+Hauptamtliche Mitarbei- – Leitung
+– Jurist
+tende des
+Schadenzentrums VBS: – Versicherungsfachperson
 Schadensregulierung
 –
 Sachbearbeitende
 im Schadenzentrum
-
-Zugriffsberechtigung
-auf Datensammlung
 
 Die Mitarbeitenden haben Leseund Schreibzugriff auf alle Daten
 und Dossiers der Applikation. Sie
@@ -3361,31 +3350,19 @@ können sämtliche Aktionen im
 Anwender-Bereich des Systems
 vollziehen.
 
-Nebenamtliche Mit– Sachverständige Die Mitarbeitenden haben Leseund Schreibzugriff auf die Daten
-arbeitende des Schaden- – Forstexperten
-zentrums VBS:
-– Erschütterungsex- die sie zur Bearbeitung der ihnen
+Nebenamtliche Mitarbeitende des
+Schadenzentrums VBS:
+
+Die Mitarbeitenden haben Leseund Schreibzugriff auf die Daten
+die sie zur Bearbeitung der ihnen
 zugewiesenen Dossiers benötigen.
-perten
+
 Abklärungen und
 Schadensregulierung
 vor Ort
 
-Ebenso können sie neue Dossiers
-und neue Schadenfälle erfassen,
-Aufgaben vergeben und Dossiers
-an andere Sachbearbeitende und
-Sachverständige abgeben.
-
 Fahrzeugexperten
 des Bundes:
-
-– Fahrzeugexperten Den Fahrzeugexperten wird von
-der Armeeden hauptamtlichen MitarbeitenMotorfahrzeug- den Lese- und Schreibzugriff auf
-parks
-einzelne, für deren Aufgabe
-unerlässliche Daten gewährt.
-
 Expertisen für Schäden
 an Fahrzeugen
 Externe Experten:
@@ -3393,13 +3370,27 @@ Spezialgutachten
 
 128
 
-Externen Experten wird kein
-– Fallweise beigezogene externe direkter Lese- und Schreibzugriff
+– Sachverständige
+– Forstexperten
+– Erschütterungsexperten
+
+Ebenso können sie neue Dossiers
+und neue Schadenfälle erfassen,
+Aufgaben vergeben und Dossiers
+an andere Sachbearbeitende und
+Sachverständige abgeben.
+– Fahrzeugexperten Den Fahrzeugexperten wird von
+der Armeeden hauptamtlichen MitarbeiMotorfahrzeug- tenden Lese- und Schreibzugriff
+parks
+auf einzelne, für deren Aufgabe
+unerlässliche Daten gewährt.
+– Fallweise beige- Externen Experten wird kein
+gezogene externe direkter Lese- und Schreibzugriff
 Experten
 auf die Applikation gewährt.
 Akten, die für ihre Tätigkeiten
-unerlässlich sind, werden ihnen in
-Papierform zugestellt.
+uner-lässlich sind, werden ihnen
+in Papierform zugestellt.
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 5. Dez. 2003 (AS 2003 5097).
 
