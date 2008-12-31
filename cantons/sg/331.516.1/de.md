@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.516.1"
-title: "Regierungsbeschluss über den Tarifvertrag über den Taxpunktwert zu TARMED zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer Krankenversicherer"
+title: "Regierungsbeschluss über die Genehmigung des Tarifvertrags über den Taxpunktwert zu TARMED zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer Krankenversicherer"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/74369/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/74370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14725"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 
 Regierungsbeschluss
 über die Genehmigung des Tarifvertrags über den Taxpunktwert zu
-TARMED zwischen der Stiftung Klinik Valens und santésuisse –
-Die Schweizer Krankenversicherer
+TARMED zwischen der Stiftung Klinik Valens und santésuisse Die Schweizer Krankenversicherer
 vom 9. Januar 2007 1
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -23,28 +22,30 @@ Krankenversicherung vom 18. März 19942
 als Beschluss:
 
 Art. 1.
-1 Der zwischen der Stiftung Klinik Valens und santésuisse – Die Schweizer
+1 Der zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer
 Krankenversicherer abgeschlossene Tarifvertrag3 über den Taxpunktwert zu
 TARMED vom 12. Dezember 2006 wird genehmigt.
+Art. 1a. 4
+1 Der zwischen der Stiftung Klinik Valens und santésuisse - Die Schweizer
+Krankenversicherer am 22. Dezember 2008 vereinbarte Anhang A zum
+Tarifvertrag wird genehmigt.
 Art. 2.
 1 Der Regierungsbeschluss zum Tarifvertrag über den TARMEDTaxpunktwert für Vergütungen der Krankenversicherer für ambulante
-ärztliche Leistungen in der Klinik Valens vom 30. März 20044 wird
+ärztliche Leistungen in der Klinik Valens vom 30. März 20045 wird
 aufgehoben.
 Art. 3.
 1 Dieser Beschluss wird ab 1. Januar 2006 angewendet.
 Art. 4.
 1 Gegen diesen Beschluss kann nach Art. 53 Abs. 1 des Bundesgesetzes über
-die Krankenversicherung vom 18. März 19945 Beschwerde an den Bundesrat
+die Krankenversicherung vom 18. März 19946 Beschwerde an den Bundesrat
 erhoben werden.
-Die Präsidentin der Regierung:
-Karin Keller-Sutter
-Der Staatssekretär:
-lic. iur. Martin Gehrer
 
-1 Im Amtsblatt veröffentlicht am 22. Januar 2007, ABl 2007, 299; in
-Vollzug ab 1. Januar 2006.
+1 nGS 42-45. Im Amtsblatt veröffentlicht am 22. Januar 2007, ABl 2007,
+299; in Vollzug ab 1. Januar2006. Geändert durch Nachtrag vom 24. Februar
+2009, nGS 44-64.
 2 SR 832.10.
-3 Zu beziehen beim Spitalamt des Kantons St.Gallen,
-Gesundheitsdepartement, Moosbruggstrasse 11, 9001 St.Gallen.
-4 nGS 39–85 (sGS 331.516.1.).
-5 SR 832.10.
+3 Zu beziehen beim Amt für Gesundheitsversorgung des Kantons St.Gallen,
+Gesundheitsdepartement, Davidstrasse 27, 9001 St.Gallen.
+4 Fassung gemäss Nachtrag.
+5 nGS 39-85 (sGS 331.516.1.).
+6 SR 832.10.
