@@ -3,404 +3,266 @@ jurisdiction: "AG"
 number: "253.371"
 title: "Verordnung über die Organisation des Jugendheims Aarburg"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/1057/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.371/versions/600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/345"
-format: "pdf"
+format: "lexwork"
 ---
 
 253.371
 
-Verordnung
-über die Organisation des Jugendheims Aarburg
-Vom 21. Januar 2004
+Verordnung<br>über die Organisation des Jugendheims Aarburg
+
+Vom 21.01.2004 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf §§ 20 und 241 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958 1),
+
+gestützt auf §§ 20 und 241 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^1] und § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2], \*
+
 beschliesst:
 
-I. Zweck
-§ 1
-1
-Der Kanton Aargau unterhält auf der Aarburg ein Jugendheim für männ- 1. Strafrechtlicher
-administraliche Jugendliche, die gerichtlich zum Vollzug strafrechtlicher Sanktionen und
-tiver Freiheitsoder administrativ zum Vollzug vormundschaftlicher Massnahmen einge- entzug
-wiesen werden.
-2
-In das Jugendheim werden aufgenommen:
-a) Jugendliche vom 14. bis zum 18. Altersjahr;
-b) junge Erwachsene bis zum 25. Altersjahr, sofern sich deren Unterbringung in einem Erziehungsheim für Jugendliche erzieherisch
-rechtfertigt.
-3
-Sofern es die Platzverhältnisse erlauben, können auch ausserkantonale
-Jugendliche aufgenommen werden.
-§ 2
-1
-Das Jugendheim betreibt eine Schule, Lehrwerkstätten und Ateliers. Es 2. Ausbildung
-und Betreuung
-bietet folgende Ausbildungsmöglichkeiten an:
-– Abschluss der obligatorischen Schulpflicht;
-– Anlehren;
-– Lehren.
-
-1) SAR 251.100
-
-1
-
-253.371
-
-V Organisation des Jugendheims Aarburg
-
-Das Jugendheim bietet Plätze insbesondere in geschlossenen Gruppen, in
-internen Wohngruppen, in Aussenwohngruppen, in begleiteten Jugendwohnungen und in Externaten an. Zusätzlich kann es Tagesaufenthalter
-aufnehmen.
-
-2
-
-II. Ziel
-
-Erziehung und
-Besserung
-
-§ 3
-1
-Durch eine enge erzieherische und therapeutische Betreuung und das
-Anbieten von schulischen und beruflichen Ausbildungsmöglichkeiten soll
-bessernd auf die Eingewiesenen eingewirkt und ihnen die Fähigkeit vermittelt werden, sich nach der Entlassung selbstverantwortlich in die
-soziale und berufliche Ordnung einzugliedern.
-2
-Bei den durch eine Strafbehörde Eingewiesenen wird die Aufarbeitung
-der Tat, ihrer Ursachen und Folgen, insbesondere für das Opfer, gefördert.
-Die Eingewiesenen werden zur Wiedergutmachung angehalten und in
-ihren entsprechenden Bemühungen unterstützt.
-
-III. Organisation
-
-1. Direktor
-
-§ 4
-Der Direktor
-– leitet das Heim und führt das Personal;
-– führt den Vorsitz in der Leitungskonferenz und vertritt das Heim
-nach aussen;
-– entscheidet über den Erlass, die Änderung und die Aufhebung der
-Hausordnungen, Konzepte und Reglemente und legt sie der Aufsichtsbehörde zur Genehmigung vor;
-– bestimmt seine Stellvertretung mit Genehmigung des Departements
-Volkswirtschaft und Inneres; 1)
-– ist für den richtigen Vollzug der angeordneten strafrechtlichen Sanktionen und vormundschaftlichen Massnahmen sowie für die Aufrechterhaltung von Ordnung und Sicherheit im Heim verantwortlich;
-– sorgt für effiziente und kostengünstige Betriebsabläufe;
-– leitet das Bau- und Unterhaltswesen;
-
-1) Fassung
-
-gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 368).
-
-2
-
-V Organisation des Jugendheims Aarburg
-
-–
-
-–
-
-–
-
-–
-–
-
-253.371
-
-beantragt die Aufhebung bestehender und die Einführung neuer
-pädagogischer Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
-koordiniert und überwacht die Aufgabenerfüllung der Mitarbeitenden, leitet deren Einsatz und sorgt für die berufliche Aus- und Weiterbildung des Personals;
-ist Anstellungsbehörde gemäss § 2 der Personal- und Lohnverordnung 1) unter Vorbehalt der Genehmigung durch das Departement
-Volkswirtschaft und Inneres bei Anstellung der Mitglieder der Leitungskonferenz; 2)
-erstellt die Voranschläge und Jahresrechnungen; 3)
-erstattet die Quartalsberichte zuhanden der Aufsichtsbehörde und die
-für zwei Jahre zusammengefassten Jahresberichte zuhanden des
-Regierungsrates und des Grossen Rates. 4)
-
-§ 5
-2. ErziehungsDer Erziehungsleiter
-leiter
-– ist für die sozialpädagogischen Belange verantwortlich;
-– leitet und koordiniert die Arbeiten in allen Bereichen des pädagogischen Betreuungsangebotes;
-– bearbeitet Disziplinarfälle und stellt hierzu Anträge beim Direktor;
-– wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in
-seinem Zuständigkeitsbereich betrifft.
-§ 6
-3. AusbildungsDer Ausbildungsleiter
-leiter
-– leitet den Bereich der Schule und Berufsausbildung sowie die Lehrbetriebe;
-– unterstützt und berät die Eingewiesenen bei der Wahl der Ausbildung;
-– wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in
-seinem Zuständigkeitsbereich betrifft.
-
-1) Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
-2) Fassung
-
-gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 368).
-3) Fassung gemäss § 23 Abs. 2 der Verordnung über das Rechnungswesen und die
-übrige Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1.
-September 2005 (AGS 2005 S. 334).
-4) Fassung gemäss § 23 Abs. 2 der Verordnung über das Rechnungswesen und die
-übrige Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1.
-September 2005 (AGS 2005 S. 334).
-
-3
-
-253.371
-
-V Organisation des Jugendheims Aarburg
-
-4. Leitungskonferenz
-
-1
-
-5. Übrige
-Angestellte
-
-6. Gemeinsame
-Bestimmungen
-
-7. Aufsichtsbehörde
-
-§ 7
-Die Leitungskonferenz setzt sich zusammen aus dem Direktor, dem
-Erziehungsleiter und dem Ausbildungsleiter. Der Direktor führt den Vorsitz.
-2
-Die Mitglieder der Leitungskonferenz beraten und unterstützen den
-Direktor in Fragen des richtigen Vollzugs der angeordneten strafrechtlichen Sanktionen und vormundschaftlichen Massnahmen, insbesondere in
-Bezug auf die Ausbildung und den Arbeitseinsatz der Eingewiesenen,
-sowie in Fragen der Aufrechterhaltung von Ordnung und Sicherheit im
-Heim.
-3
-Bei Bedarf können weitere vom Direktor bestimmte Mitarbeitende mit
-beratender Stimme an den Sitzungen der Leitungskonferenz teilnehmen.
-§ 8
-Die übrigen Angestellten erfüllen die Aufgaben und Funktionen gemäss
-dem für ihre Stelle geltenden Pflichtenheft.
-§ 9
-1
-Die Angestellten leisten ihre Arbeit gemäss den internen Vorschriften
-und dem Leitbild des Heimes.
-2
-Sie verhalten sich gegenüber Vorgesetzten und Mitarbeitenden jederzeit
-korrekt und unterstützen sich im Dienst gegenseitig.
-3
-Sie sind durch ihr Verhalten und ihre korrekte Pflichterfüllung den
-Eingewiesenen ein Vorbild. Sie begegnen den Eingewiesenen mit Respekt
-und vermeiden jede unangemessene Vertraulichkeit. Jede körperliche oder
-seelische Misshandlung der Eingewiesenen ist untersagt.
-4
-Die Angestellten haben über die Eingewiesenen und den Heimbetrieb
-Verschwiegenheit zu wahren (Art. 320 StGB 1)).
-5
-Das Vorgehen bei arbeitsrechtlichen Pflichtverletzungen durch Angestellte richtet sich nach den Bestimmungen des Personalgesetzes 2).
-§ 10
-1
-Das Jugendheim Aarburg ist eine unselbstständige Anstalt. Es ist im
-Departement Volkswirtschaft und Inneres eingegliedert, welches die
-Aufsicht wahrnimmt. 1)
-
-1) Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0)
-2) Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
-
-16. Mai 2000 (SAR 165.100)
-
-4
-
-V Organisation des Jugendheims Aarburg
-
-253.371
-
-Dem Departement Volkswirtschaft und Inneres obliegen insbesondere 2):
-a) die Genehmigung des Erlasses neuer oder der Änderung bestehender
-Reglemente, Konzepte und Hausordnungen;
-b) die Genehmigung der Bestimmung der Stellvertretung des Direktors
-und der Anstellung der Mitglieder der Leitungskonferenz;
-c) der Entscheid über Anträge des Direktors betreffend die Aufhebung
-bestehender oder die Einführung neuer pädagogischer Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
-d) 3) die Prüfung der Budgets und der Jahresberichte;
-e) die Behandlung der Beschwerden von Eingewiesenen.
-3
-Die fachliche Aufsicht über den Schulunterricht erfolgt durch das
-Inspektorat gemäss Schulgesetzgebung 4).
-2
-
-IV. Kosten
-§ 11
-1
-Das Departement Volkswirtschaft und Inneres legt die Kostgeldansätze 1. Kostgeld
-und die Nebenkosten als Pauschalen fest. Es ist zuständig, mit dem Bund
-Vereinbarungen über Pauschalabgeltungen abzuschliessen. 5)
-2
-Mit dem Kostgeld, das die Betriebskosten decken soll, sind insbesondere
-die Verpflegung sowie die Betreuung und die Ausbildung abgegolten.
-§ 12
-1
-Die einweisende Behörde hat vor der Aufnahme der Jugendlichen 2. Kostenverlegung
-Kostengutsprache für die Dauer des Heimaufenthaltes zu erteilen.
-2
-Die Beiträge der Eingewiesenen, der Eltern oder der unterstützungspflichtigen Gemeinwesen richten sich nach den einschlägigen Bestimmungen und interkantonalen Vereinbarungen.
-
-1) Fassung
-
-gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
-2) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
-3) Fassung gemäss § 23 Abs. 2 der Verordnung über das Rechnungswesen und die
-übrige Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1.
-September 2005 (AGS 2005 S. 334).
-4) Schulgesetz vom 17. März 1981 (SAR 401.100)
-5) Fassung gemäss Ziffer I./3. der Verordnung über die Umsetzung der neuen
-Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
-2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 353).
-
-5
-
-253.371
-
-V Organisation des Jugendheims Aarburg
-
-2bis
-
-Die Kostenverlegung bei Aufenthalten von administrativ zum Vollzug
-vormundschaftlicher Massnahmen Eingewiesenen erfolgt nach den einschlägigen Bestimmungen der Betreuungsgesetzgebung über die Kostenverteilung bei Aufenthalten in stationären Kinder- und Jugendeinrichtungen. 1)
-3
-Nicht vom Kostgeld gedeckte Auslagen sind von den Eingewiesenen,
-deren Eltern oder den unterstützungspflichtigen Gemeinwesen zu tragen.
-Die Deckung dieser Kosten ist nach Möglichkeit vorgängig sicherzustellen.
-
-V. Disziplinarwesen
-
-1. Zuständigkeiten und
-Sanktionen
-
-2. Verfahren und
-Rechtsmittel
-
-§ 13
-1
-Die Disziplinarbefugnis gegenüber Eingewiesenen steht dem Direktor
-zu.
-2
-Dem Direktor stehen folgende Disziplinarsanktionen zur Verfügung:
-– mündlicher oder schriftlicher Verweis;
-– Entzug, Einschränkung oder Verweigerung von Vergünstigungen;
-– Einschliessung auf dem Zimmer;
-– bedingter oder unbedingter Arrest bis 20 Tage.
-3
-Aus Sicherheitsgründen und bei Verdunklungsgefahr kann vor Erlass der
-Disziplinarverfügung Sicherheitshaft bis höchstens 24 Stunden angeordnet werden.
-4
-Mehrere disziplinarische Sanktionen können gleichzeitig verfügt
-werden.
-5
-Die strafrechtliche Ahndung eines Disziplinarverstosses bleibt vorbehalten.
-§ 14
-1
-Die Eingewiesenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich und begründet Beschwerde beim Departement
-Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die
-Beschwerde innert drei Tagen dem Heimpersonal übergeben wird. 2)
-
-1) Eingefügt
-
-durch Ziffer II./2. der Verordnung über die Einrichtungen für
-Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
-vom 8. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 214).
-2) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
-
-6
-
-V Organisation des Jugendheims Aarburg
-
-253.371
-
-Der Direktor überweist dem Departement Volkswirtschaft und Inneres
-Beschwerden der Eingewiesenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. 1)
-3
-Dem Departement Volkswirtschaft und Inneres stehen die gleichen
-Disziplinarsanktionen zu wie dem Direktor. 2)
-4
-Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in
-Disziplinarsachen, die eine Arreststrafe von mehr als 10 Tagen betreffen,
-können innert 20 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde (§ 51 VRPG 3)) angefochten werden. In den übrigen Fällen
-entscheidet das Departement Volkswirtschaft und Inneres endgültig. 4)
-5
-Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 5).
-2
-
-VI. Rechtsschutz
-§ 15
-1
-Gegen Anordnungen und Verfügungen von Angestellten können die 1. Rechtsschutz
-für Eingewiesene
-Eingewiesenen Beschwerde beim Direktor erheben.
-2
-Gegen Verfügungen und Beschwerdeentscheide des Direktors kann beim
-Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. 6)
-3
-Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
-§ 16
-Der Rechtsschutz der Angestellten richtet sich nach den Bestimmungen 2. Rechtsschutz
-für Angestellte
-des Personalgesetzes.
-
-1) Fassung
-
-gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
-2) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
-3) Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 (SAR 271.100)
-4) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
-5) SAR 271.100
-6) Fassung gemäss Ziff. 23 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 369).
-
-7
-
-253.371
-
-V Organisation des Jugendheims Aarburg
-
-VII. Schluss- und Übergangsbestimmungen
-
-1. Inkrafttreten
-
-2. Aufhebung
-bisherigen Rechts
-
-§ 17
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-mit Ausnahme des § 10 am 1. März 2004 in Kraft. § 10 tritt am 1. April
-2005 in Kraft.
-§ 18
-1
-Mit Inkrafttreten dieser Verordnung werden die §§ 1–3, 4 lit. b und 8–14
-des Dekrets über die Organisation des kantonalen Jugendheims Aarburg
-vom 27. Oktober 1959 1) aufgehoben.
-2
-Die §§ 1a, 4 lit. a, 5–7 und 18 des Dekrets über die Organisation des
-kantonalen Jugendheims Aarburg vom 27. Oktober 1959 1) werden per
-1. April 2005 aufgehoben.
-
-1) AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
-
-8
+# 1. Zweck
+
+###### § 1 1. Strafrechtlicher und administrativer Freiheitsentzug
+
+<sup>1</sup> Der Kanton Aargau unterhält auf der Aarburg ein Jugendheim für männliche Jugendliche, die gerichtlich zum Vollzug strafrechtlicher Sanktionen oder administrativ zum Vollzug vormundschaftlicher Massnahmen eingewiesen werden.
+
+<sup>2</sup> In das Jugendheim werden aufgenommen:
+
+- a) Jugendliche vom 14. bis zum 18. Altersjahr;
+- b) junge Erwachsene bis zum 25. Altersjahr, sofern sich deren Unterbringung in einem Erziehungsheim für Jugendliche erzieherisch rechtfertigt.
+
+<sup>3</sup> Sofern es die Platzverhältnisse erlauben, können auch ausserkantonale Jugendliche aufgenommen werden.
+
+###### § 2 2. Ausbildung und Betreuung
+
+<sup>1</sup> Das Jugendheim betreibt eine Schule, Lehrwerkstätten und Ateliers. Es bietet folgende Ausbildungsmöglichkeiten an:
+
+- a) Abschluss der obligatorischen Schulpflicht;
+- b) Anlehren;
+- c) Lehren.
+
+<sup>2</sup> Das Jugendheim bietet Plätze insbesondere in geschlossenen Gruppen, in internen Wohngruppen, in Aussenwohngruppen, in begleiteten Jugendwohnungen und in Externaten an. Zusätzlich kann es Tagesaufenthalter aufnehmen.
+
+# 2. Ziel
+
+###### § 3 Erziehung und Besserung
+
+<sup>1</sup> Durch eine enge erzieherische und therapeutische Betreuung und das Anbieten von schulischen und beruflichen Ausbildungsmöglichkeiten soll bessernd auf die Eingewiesenen eingewirkt und ihnen die Fähigkeit vermittelt werden, sich nach der Entlassung selbstverantwortlich in die soziale und berufliche Ordnung einzugliedern.
+
+<sup>2</sup> Bei den durch eine Strafbehörde Eingewiesenen wird die Aufarbeitung der Tat, ihrer Ursachen und Folgen, insbesondere für das Opfer, gefördert. Die Eingewiesenen werden zur Wiedergutmachung angehalten und in ihren entsprechenden Bemühungen unterstützt.
+
+# 3. Organisation
+
+###### § 4 1. Direktor
+
+<sup>1</sup> Der Direktor
+
+- a) leitet das Heim und führt das Personal;
+- b) führt den Vorsitz in der Leitungskonferenz und vertritt das Heim nach aussen;
+- c) entscheidet über den Erlass, die Änderung und die Aufhebung der Hausordnungen, Konzepte und Reglemente und legt sie der Aufsichtsbehörde zur Genehmigung vor;
+- d) \* bestimmt seine Stellvertretung mit Genehmigung des Departements Volkswirtschaft und Inneres;
+- e) ist für den richtigen Vollzug der angeordneten strafrechtlichen Sanktionen und vormundschaftlichen Massnahmen sowie für die Aufrechterhaltung von Ordnung und Sicherheit im Heim verantwortlich;
+- f) sorgt für effiziente und kostengünstige Betriebsabläufe;
+- g) leitet das Bau- und Unterhaltswesen;
+- h) beantragt die Aufhebung bestehender und die Einführung neuer pädagogischer Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
+- i) koordiniert und überwacht die Aufgabenerfüllung der Mitarbeitenden, leitet deren Einsatz und sorgt für die berufliche Aus- und Weiterbildung des Personals;
+- k) \* ist Anstellungsbehörde gemäss § 2 der Personal- und Lohnverordnung[^3] unter Vorbehalt der Genehmigung durch das Departement Volkswirtschaft und Inneres bei Anstellung der Mitglieder der Leitungskonferenz;
+- l) \* erstellt die Voranschläge und Jahresrechnungen;
+- m) \* erstattet die Quartalsberichte zuhanden der Aufsichtsbehörde und die für zwei Jahre zusammengefassten Jahresberichte zuhanden des Regierungsrates und des Grossen Rates.
+
+###### § 5 2. Erziehungsleiter
+
+<sup>1</sup> Der Erziehungsleiter
+
+- a) ist für die sozialpädagogischen Belange verantwortlich;
+- b) leitet und koordiniert die Arbeiten in allen Bereichen des pädagogischen Betreuungsangebotes;
+- c) bearbeitet Disziplinarfälle und stellt hierzu Anträge beim Direktor;
+- d) wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in seinem Zuständigkeitsbereich betrifft.
+
+###### § 6 3. Ausbildungsleiter
+
+<sup>1</sup> Der Ausbildungsleiter
+
+- a) leitet den Bereich der Schule und Berufsausbildung sowie die Lehrbetriebe;
+- b) unterstützt und berät die Eingewiesenen bei der Wahl der Ausbildung;
+- c) wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in seinem Zuständigkeitsbereich betrifft.
+
+###### § 7 4. Leitungskonferenz
+
+<sup>1</sup> Die Leitungskonferenz setzt sich zusammen aus dem Direktor, dem Erziehungsleiter und dem Ausbildungsleiter. Der Direktor führt den Vorsitz.
+
+<sup>2</sup> Die Mitglieder der Leitungskonferenz beraten und unterstützen den Direktor in Fragen des richtigen Vollzugs der angeordneten strafrechtlichen Sanktionen und vormundschaftlichen Massnahmen, insbesondere in Bezug auf die Ausbildung und den Arbeitseinsatz der Eingewiesenen, sowie in Fragen der Aufrechterhaltung von Ordnung und Sicherheit im Heim.
+
+<sup>3</sup> Bei Bedarf können weitere vom Direktor bestimmte Mitarbeitende mit beratender Stimme an den Sitzungen der Leitungskonferenz teilnehmen.
+
+###### § 8 5. Übrige Angestellte
+
+<sup>1</sup> Die übrigen Angestellten erfüllen die Aufgaben und Funktionen gemäss dem für ihre Stelle geltenden Pflichtenheft.
+
+###### § 9 6. Gemeinsame Bestimmungen
+
+<sup>1</sup> Die Angestellten leisten ihre Arbeit gemäss den internen Vorschriften und dem Leitbild des Heimes.
+
+<sup>2</sup> Sie verhalten sich gegenüber Vorgesetzten und Mitarbeitenden jederzeit korrekt und unterstützen sich im Dienst gegenseitig.
+
+<sup>3</sup> Sie sind durch ihr Verhalten und ihre korrekte Pflichterfüllung den Eingewiesenen ein Vorbild. Sie begegnen den Eingewiesenen mit Respekt und vermeiden jede unangemessene Vertraulichkeit. Jede körperliche oder seelische Misshandlung der Eingewiesenen ist untersagt.
+
+<sup>4</sup> Die Angestellten haben über die Eingewiesenen und den Heimbetrieb Verschwiegenheit zu wahren (Art. 320 StGB[^4]).
+
+<sup>5</sup> Das Vorgehen bei arbeitsrechtlichen Pflichtverletzungen durch Angestellte richtet sich nach den Bestimmungen des Personalgesetzes[^5].
+
+###### § 10 7. Aufsichtsbehörde
+
+<sup>1</sup> Das Jugendheim Aarburg ist eine unselbstständige Anstalt. Es ist im Departement Volkswirtschaft und Inneres eingegliedert, welches die Aufsicht wahrnimmt. \*
+
+<sup>2</sup> Dem Departement Volkswirtschaft und Inneres obliegen insbesondere: \*
+
+- a) die Genehmigung des Erlasses neuer oder der Änderung bestehender Reglemente, Konzepte und Hausordnungen;
+- b) die Genehmigung der Bestimmung der Stellvertretung des Direktors und der Anstellung der Mitglieder der Leitungskonferenz;
+- c) der Entscheid über Anträge des Direktors betreffend die Aufhebung bestehender oder die Einführung neuer pädagogischer Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
+- d) \* die Prüfung der Budgets und der Jahresberichte;
+- e) die Behandlung der Beschwerden von Eingewiesenen.
+
+<sup>3</sup> Die fachliche Aufsicht über den Schulunterricht erfolgt durch das Inspektorat gemäss Schulgesetzgebung[^6].
+
+# 4. Kosten
+
+###### § 11 1. Kostgeld
+
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres legt die Kostgeldansätze und die Nebenkosten als Pauschalen fest. Es ist zuständig, mit dem Bund Vereinbarungen über Pauschalabgeltungen abzuschliessen. \*
+
+<sup>2</sup> Mit dem Kostgeld, das die Betriebskosten decken soll, sind insbesondere die Verpflegung sowie die Betreuung und die Ausbildung abgegolten.
+
+###### § 12 2. Kostenverlegung
+
+<sup>1</sup> Die einweisende Behörde hat vor der Aufnahme der Jugendlichen Kostengutsprache für die Dauer des Heimaufenthaltes zu erteilen.
+
+<sup>2</sup> Die Beiträge der Eingewiesenen, der Eltern oder der unterstützungspflichtigen Gemeinwesen richten sich nach den einschlägigen Bestimmungen und interkantonalen Vereinbarungen.
+
+<sup>2<sup>bis</sup></sup> Die Kostenverlegung bei Aufenthalten von administrativ zum Vollzug vormundschaftlicher Massnahmen Eingewiesenen erfolgt nach den einschlägigen Bestimmungen der Betreuungsgesetzgebung über die Kostenverteilung bei Aufenthalten in stationären Kinder- und Jugendeinrichtungen. \*
+
+<sup>3</sup> Nicht vom Kostgeld gedeckte Auslagen sind von den Eingewiesenen, deren Eltern oder den unterstützungspflichtigen Gemeinwesen zu tragen. Die Deckung dieser Kosten ist nach Möglichkeit vorgängig sicherzustellen.
+
+# 5. Disziplinarwesen
+
+###### § 13 1. Zuständigkeiten und Sanktionen
+
+<sup>1</sup> Die Disziplinarbefugnis gegenüber Eingewiesenen steht dem Direktor zu.
+
+<sup>2</sup> Dem Direktor stehen folgende Disziplinarsanktionen zur Verfügung:
+
+- a) mündlicher oder schriftlicher Verweis;
+- b) Entzug, Einschränkung oder Verweigerung von Vergünstigungen;
+- c) Einschliessung auf dem Zimmer;
+- d) bedingter oder unbedingter Arrest bis 20 Tage.
+
+<sup>3</sup> Aus Sicherheitsgründen und bei Verdunklungsgefahr kann vor Erlass der Disziplinarverfügung Sicherheitshaft bis höchstens 24 Stunden angeordnet werden.
+
+<sup>4</sup> Mehrere disziplinarische Sanktionen können gleichzeitig verfügt werden.
+
+<sup>5</sup> Die strafrechtliche Ahndung eines Disziplinarverstosses bleibt vorbehalten.
+
+###### § 14 2. Verfahren und Rechtsmittel
+
+<sup>1</sup> Die Eingewiesenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung schriftlich und begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem Heimpersonal übergeben wird. \*
+
+<sup>2</sup> Der Direktor überweist dem Departement Volkswirtschaft und Inneres Beschwerden der Eingewiesenen gegen Disziplinarverfügungen umgehend zusammen mit einer Stellungnahme. \*
+
+<sup>3</sup> Dem Departement Volkswirtschaft und Inneres stehen die gleichen Disziplinarsanktionen zu wie dem Direktor. \*
+
+<sup>4</sup> Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+
+<sup>5</sup> Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^7].
+
+# 6. Rechtsschutz
+
+###### § 15 1. Rechtsschutz für Eingewiesene
+
+<sup>1</sup> Gegen Anordnungen und Verfügungen von Angestellten können die Eingewiesenen Beschwerde beim Direktor erheben.
+
+<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide des Direktors kann beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. Dessen Entscheide können mit Verwaltungsgerichtsbeschwerde angefochten werden. \*
+
+<sup>3</sup> Es gelten die Vorschriften des Verwaltungsrechtspflegegesetzes. Vorbehalten bleiben die abweichenden Bestimmungen im Disziplinarwesen.
+
+###### § 16 2. Rechtsschutz für Angestellte
+
+<sup>1</sup> Der Rechtsschutz der Angestellten richtet sich nach den Bestimmungen des Personalgesetzes.
+
+# 7. Schluss- und Übergangsbestimmungen
+
+###### § 17 1. Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit Ausnahme des § 10 am 1. März 2004 in Kraft. § 10 tritt am 1. April 2005 in Kraft.
+
+###### § 18 2. Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit Inkrafttreten dieser Verordnung werden die §§ 1–3, 4 lit. b und 8–14 des Dekrets über die Organisation des kantonalen Jugendheims Aarburg vom 27. Oktober 1959[^8] aufgehoben.
+
+<sup>2</sup> Die §§ 1a, 4 lit. a, 5–7 und 18 des Dekrets über die Organisation des kantonalen Jugendheims Aarburg vom 27. Oktober 1959[^9] werden per 1. April 2005 aufgehoben.
+
+Aarau, 21. Januar 2004
+
+Regierungsrat Aargau
+
+Landammann
+
+Beyeler
+
+Staatsschreiber
+
+Pfirter
+
+2004 S. 8
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 21.01.2004 | 01.03.2004 | Erlass | Erstfassung | 2004 S. 8 |
+| 29.06.2005 | 01.09.2005 | § 4 Abs. 1, lit. l) | geändert | 2005 S. 334 |
+| 29.06.2005 | 01.09.2005 | § 4 Abs. 1, lit. m) | geändert | 2005 S. 334 |
+| 29.06.2005 | 01.09.2005 | § 10 Abs. 2, lit. d) | geändert | 2005 S. 334 |
+| 10.08.2005 | 01.09.2005 | § 4 Abs. 1, lit. d) | geändert | 2005 S. 368 |
+| 10.08.2005 | 01.09.2005 | § 4 Abs. 1, lit. k) | geändert | 2005 S. 368 |
+| 10.08.2005 | 01.09.2005 | § 10 Abs. 1 | geändert | 2005 S. 369 |
+| 10.08.2005 | 01.09.2005 | § 10 Abs. 2 | geändert | 2005 S. 369 |
+| 10.08.2005 | 01.09.2005 | § 14 Abs. 1 | geändert | 2005 S. 369 |
+| 10.08.2005 | 01.09.2005 | § 14 Abs. 2 | geändert | 2005 S. 369 |
+| 10.08.2005 | 01.09.2005 | § 14 Abs. 3 | geändert | 2005 S. 369 |
+| 08.11.2006 | 01.01.2007 | § 12 Abs. 2<sup>bis</sup> | eingefügt | 2006 S. 214 |
+| 22.11.2006 | 01.01.2007 | § 11 Abs. 1 | geändert | 2006 S. 353 |
+| 21.05.2008 | 01.01.2009 | Ingress | geändert | 2008 S. 455 |
+| 21.05.2008 | 01.01.2009 | § 14 Abs. 4 | geändert | 2008 S. 455 |
+| 21.05.2008 | 01.01.2009 | § 15 Abs. 2 | geändert | 2008 S. 455 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.01.2004 | 01.03.2004 | Erstfassung | 2004 S. 8 |
+| Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
+| § 4 Abs. 1, lit. d) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
+| § 4 Abs. 1, lit. k) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
+| § 4 Abs. 1, lit. l) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
+| § 4 Abs. 1, lit. m) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
+| § 10 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
+| § 10 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
+| § 10 Abs. 2, lit. d) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
+| § 11 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 353 |
+| § 12 Abs. 2<sup>bis</sup> | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 214 |
+| § 14 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
+| § 14 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
+| § 14 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
+| § 14 Abs. 4 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
+| § 15 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
+
+[^1]: SAR 251.100
+[^2]: SAR 271.200
+[^3]: Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
+[^4]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0)
+[^5]: Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 (SAR 165.100)
+[^6]: Schulgesetz vom 17. März 1981 (SAR 401.100)
+[^7]: SAR 271.200
+[^8]: AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
+[^9]: AGS Bd. 4 S. 777; 2001 S. 101 (SAR 253.370)
