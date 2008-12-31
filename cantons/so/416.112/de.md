@@ -1,369 +1,585 @@
 ---
 jurisdiction: "SO"
 number: "416.112"
-title: "Vollzugsverordnung zum Gesetz über die Berufsbildung und die Erwachsenenbildung"
+title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/78295/de"
+version: "2009-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/3545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
-format: "pdf"
+format: "lexwork"
 ---
 
 416.112
-Vollzugsverordnung zum Gesetz über
-die Berufsbildung und die
-Erwachsenenbildung
-RRB vom 19. August 1986 (Stand 1. September 2007)
+
+Verordnung über die Berufsbildung
+
+(VBB)
+
+Vom 11.11.2008 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 115 des Gesetzes über die Berufsbildung und die Erwachse1
-nenbildung vom 1. Dezember 1985 )
-beschliesst :
 
-I. Geltungsbereich und Zuständigkeiten
-§ 1.
+gestützt auf § 43 Buchstabe a des Gesetzes über die Berufsbildung vom 3. September 2008[^1]
 
-Zuständigkeit des kantonalen Amtes für Berufsbildung und
-Berufsberatung G § 3
-Der Vollzug des Gesetzes über die Berufsbildung und die Erwachsenenbildung (im folgenden "Gesetz") obliegt dem kantonalen Amt für Berufsbildung und Berufsberatung (im folgenden "Amt", sofern nicht ausdrücklich eine andere Instanz als zuständig bezeichnet ist.
-2
-Verfügungen und Entscheide nach § 4 des Gesetzes werden vom Amt
-2
-namens des Departementes für Bildung und Kultur ) erlassen, sofern nicht
-im folgenden der Erlass von Verfügungen durch das Departement für
-3
-Bildung und Kultur ) selbst ausdrücklich vorgeschrieben wird.
-1
+beschliesst:
 
-§ 2.
+# 1. Allgemeines
 
-Zuständigkeit der Lehrabschlussprüfungskommissionen
-G § 71 f.
-Die Lehrabschlussprüfungskommissionen haben die folgenden Aufgaben:
-a) sie veranlassen und überwachen die Organisation und die Durchführung der Lehrabschlussprüfungen;
-b) sie wählen die Prüfungsleiter, Expertenobmänner und die Experten
-nach § 72 des Gesetzes;
-c) sie setzen die Prüfungstermine fest;
-d) sie erstellen die Prüfungsprogramme und -verzeichnisse.
+###### § 1 Zweck
 
-________________
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Gesetzes über die Berufsbildung (GBB) vom 3. September 2008[^2].
 
-)
-)
-)
+<sup>2</sup> Der Vollzug obliegt dem Amt für Berufsbildung, Mittel- und Hochschulen (nachfolgend Amt), sofern nicht ausdrücklich eine andere Instanz als zuständig bezeichnet ist.
 
-2
-3
+# 2. Berufliche Grundbildung
 
-BGS 416.111.
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
+###### § 2 Angebote zur Vorbereitung auf die berufliche Grundbildung (§ 3 GBB)
 
-1
+<sup>1</sup> Zur Vorbereitung auf die berufliche Ausbildung werden bei Bedarf an den kantonalen Berufsfachschulen insbesondere angeboten:
 
-416.112
-§ 3.
+- a) Vorlehren;
+- b) Integrationskurse für fremdsprachige Jugendliche;
+- c) Berufsvorbereitungskurse.
 
-Beschwerdekommission in Sachen der Berufsbildung
-G § 110
-Das Beschwerdeverfahren vor der Beschwerdekommission in Sachen der
-Berufsbildung richtet sich nach der Gesetzgebung über die Verwaltungs1
-rechtspflege ).
-2
+<sup>2</sup> Ziel der Angebote ist es, Lernende mit schulischen oder sozialen Schwächen und Lernende, die nach der obligatorischen Schulzeit keinen Ausbildungsplatz gefunden haben, auf die Berufsbildung vorzubereiten. Gefördert werden Fach-, Methoden- und Sozialkompetenzen. Zudem werden die Jugendlichen bei der Berufswahl begleitet und bei der Lehrstellensuche oder der Vorbereitung unterstützt.
 
-§ 4. ... )
+<sup>3</sup> Die Angebote dauern ein Schuljahr. Sie können nur in begründeten Ausnahmefällen wiederholt besucht werden.
 
-II. Berufsberatung
-§ 5.
+<sup>4</sup> Der Kanton kann Angebote Dritter durch Beratung und Beiträge unterstützen.
 
-Zentralstelle und Regionalstellen
-G § 13
-1
-Die Abteilung Berufsberatung des Amtes ist kantonale Zentralstelle für
-Berufsberatung im Sinne von Artikel 4 des Bundesgesetzes über die Be3
-rufsbildung vom 19. April 1978 ) (im folgenden "Bundesgesetz").
-2
-Ihr Leiter übt die Aufsicht über die regionalen Berufsberatungsstellen in
-Breitenbach, Grenchen, Olten und Solothurn aus.
-§ 6.
-Berufsinformationszentren
-Zur berufskundlichen Information und Dokumentation werden den Berufsberatungsstellen Berufsinformationszentren angegliedert.
-§ 7.
-Zusammenarbeit zwischen Berufsberatern und Lehrern
-1
-Die Lehrkräfte der Volksschule haben die Berufsberater bei ihrer Tätigkeit zu unterstützen.
-2
-Sie können im Rahmen der Berufswahlvorbereitung zur Besprechung von
-Fragen der Berufswahl im Klassenverband oder an Elternabenden Berufsberater beiziehen.
-3
-Für Einzelberatungen sind die Schüler vom Unterricht zu befreien.
-§ 8.
-Fortbildung der Berufsberater
-Das Amt fördert die Fortbildung der in der Berufsberatung tätigen Personen.
+<sup>5</sup> Das Departement regelt die Einzelheiten.
 
-III. Vorbereitung auf die berufliche
-Grundausbildung
-§ 9.
+###### § 3 Lehrwerkstätten und Lehrateliers (§ 7 GBB)
 
-Vorschulen für Pflegeberufe
-G § 15 Abs. 3
-Der Regierungsrat regelt Organisation, Aufsicht und Leitung der Vorschu4
-len für Pflegeberufe in einer besonderen Verordnung ).
-________________
-1
+<sup>1</sup> Das Zeitzentrum Uhrmacherschule Grenchen, als Teil des Berufsbildungszentrums BBZ Solothurn-Grenchen, führt eine Lehrwerkstätte.
 
-)
-)
-)
-4
-)
-2
-3
+<sup>2</sup> Die Schule für Mode und Gestalten wird im Sinne eines Lehrateliers geführt. Sie ist dem Berufsbildungszentrum BBZ Olten eingegliedert.
 
-2
+<sup>3</sup> Die in der Lehrwerkstätte und im Lehratelier Lernenden haben keinen Lohnanspruch.
 
-BGS 124.11.
-§ 4 aufgehoben am 4. Juli 2000.
-SR 412.10.
-BGS 811.421.
+<sup>4</sup> Dienstleistungserträge der Lehrwerkstätten und Lehrateliers werden für schulische Zwecke verwendet. Das Amt regelt die Einzelheiten.
 
-416.112
-§ 10.
+###### § 4 Anlehre (§ 8 GBB)
 
-Vorlehrklassen
-G § 15
-Zur Vorbereitung auf eine berufliche Ausbildung können an den Berufsschulen Vorlehrklassen geführt werden. Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
-§ 11.
+<sup>1</sup> Der Regierungsrat bestimmt, in welchen Berufsfeldern eine Anlehre mit kantonalem Ausweis möglich ist.
 
-Lehrstellennachweis
-G § 17
-Das Amt führt bei den Lehrbetrieben und den Schülern des 9. und 10.
-Schuljahres jährlich eine Umfrage über Angebot und Nachfrage bei den
-Lehrstellen durch.
+<sup>2</sup> Mit der Anlehre erhalten schulisch oder berufspraktisch schwächere Lernende, die eine berufliche Grundbildung mit eidgenössisch anerkanntem Berufsattest oder Fähigkeitszeugnis voraussichtlich nicht bestehen können, eine vorwiegend praxisorientierte Ausbildung.
 
-IV. Berufliche Grundausbildung
-1. Berufslehre
-a) Allgemeine Vorschriften
-§ 12.
+<sup>3</sup> Der Arbeitgeber reicht dem Amt den Anlehrvertrag zur Genehmigung ein. Der Vertrag muss die Dauer der Anlehre, die Berufsbezeichnung, das Berufsfeld und das besondere Ausbildungsprogramm des Anlehrbetriebes enthalten.
 
-Ausbildungsbewilligung
-G § 18 f.
-1
-Wer erstmals Lehrlinge ausbilden will, hat vor Abschluss des Lehrvertrages beim Amt um eine Ausbildungsbewilligung nachzusuchen.
-2
-Das Amt prüft durch einen Betriebsbesuch des zuständigen Berufsinspektors, ob die Voraussetzungen nach Artikel 10 Absatz 1 des Bundesgesetzes
-erfüllt sind.
-3
-Weitere Lehrverhältnisse werden in der Regel erst bewilligt, wenn der
-erste Lehrling ins letzte Lehrjahr eintritt. Vorbehalten bleiben abweichende Regelungen in den einschlägigen Ausbildungsreglementen.
-§ 13.
+<sup>4</sup> Das Departement erlässt die Lehrpläne des beruflichen Unterrichts.
 
-Anzahl Lehrlinge; Ausnahmebewilligungen
-G § 21
-Ausnahmebewilligungen für zusätzliche Lehrverhältnisse nach Artikel 15
-Absatz 3 des Bundesgesetzes sind vor Abschluss des entsprechenden Lehrvertrages beim Amt einzuholen.
-§ 14. Lehrmeisterkurse; Finanzielles G § 22
-1
-Für den Besuch von Lehrmeisterkursen und Lehrmeistertagungen werden
-weder Taggelder noch Reiseentschädigungen ausgerichtet.
-2
-Die Kursunterlagen und ein Beitrag an die Kurskosten werden den Kursteilnehmern in Rechnung gestellt.
+###### § 5 Zulassung zur beruflichen Grundbildung
 
-3
+<sup>1</sup> Zur Berufslehre wird zugelassen, wer die allgemeine Schulpflicht erfüllt hat, mindestens 15 Jahre alt ist und die Anforderungen an den gewählten Beruf erfüllt.
 
-416.112
-§ 15.
+<sup>2</sup> Über Ausnahmen entscheidet das Amt nach Massgabe der arbeitsrechtlichen Bestimmungen.
 
-Lehraufsicht;
-1. Umfang G §24
-Die Aufsicht, Beratung und Vermittlung der Berufsinspektoren erstreckt
-sich auf alle Lehr- und Anlehrverhältnisse, die vom Amt zu genehmigen
-sind.
-§ 16. 2. Zutritts- und Einsichtsrecht
-Den Berufsinspektoren ist freier Zutritt zum Lehrbetrieb und Einsicht in die
-Arbeitsbücher, Modell-Lehrgänge, Werkstatthefte, Ausbildungsberichte
-usw. zu gewähren und jede im Zusammenhang mit dem Lehrverhältnis
-stehende Auskunft zu erteilen.
-b) Lehrverhältnis
-§ 17. Lehrvertragsänderungen
-1
-Jede Änderung eines Lehrvertrages während dessen Laufzeit ist dem Amt
-schriftlich zu melden und bedarf dessen Genehmigung.
-2
-Melde- und genehmigungspflichtig ist auch die Übertragung der Verantwortung für die Ausbildung auf eine andere als die in der Ausbildungsbewilligung bezeichnete Person.
-3
-Die Nichterfüllung der Meldepflicht nach Absätzen 1 und 2 zieht Sanktionen nach Artikel 70 des Bundesgesetzes nach sich.
-§ 18.
+###### § 6 Beginn der beruflichen Grundbildung (§ 9 GBB)
 
-Einführungskurse
-G § 29
-Vor der Durchführung von Einführungskursen im Kanton hat der Berufsverband dem Amt den Voranschlag für die Kurskosten und nach Abschluss
-der Kurse die Kostenabrechnung mit den entsprechenden Unterlagen im
-Doppel einzureichen.
-§ 19.
+<sup>1</sup> Die Lehre beginnt frühestens am 15. Juli und spätestens bei Unterrichtsaufnahme der Berufsfachschulen im Kanton Solothurn.
 
-Krankenversicherung
-G § 30
-Der Lehrling ist mindestens für die Leistungen zu versichern, welche die
-Bundesgesetzgebung für die Krankenpflegeversicherung vorsieht.
-§ 20.
+<sup>2</sup> Über Ausnahmen entscheidet das Amt nach Anhören der zu besuchenden Schulen.
 
-Lehrvertragsgenehmigung; Gebühren
-G § 37
-Für die Genehmigung und die Auflösung eines Lehrvertrages sowie für die
-Erteilung von Ausnahmebewilligungen werden Gebühren erhoben, die im
-1
-kantonalen Gebührentarif ) festgelegt werden.
-§ 21.
+###### § 7 Erteilen der Bildungsbewilligung (§ 14 GBB)
 
-Lehrvertragsauflösung; Antragsberechtigung
-G § 36
-Der Antrag zur Auflösung eines Lehrverhältnisses kann von den Lehrvertragsparteien oder von der zuständigen Berufsschule gestellt werden.
+<sup>1</sup> Lehrbetriebe haben vor dem erstmaligen Abschluss von Lehrverträgen beim Amt um eine Bildungsbewilligung nachzusuchen.
 
-________________
-1
+<sup>2</sup> Die zulässige Anzahl der Lehrverhältnisse eines Betriebes richtet sich nach der entsprechenden Bildungsverordnung.
 
-)
+###### § 8 Verweigerung und Entzug der Bildungsbewilligung (§ 14 GBB)
 
-4
+<sup>1</sup> Das Amt kann die Bildungsbewilligung verweigern oder entziehen, wenn die Bildung in beruflicher Praxis ungenügend ist oder wenn die Berufsbildner und Berufsbildnerinnen nicht über die notwendigen fachlichen und persönlichen Eigenschaften verfügen, betriebliche oder andere gesetzliche Voraussetzungen nicht erfüllen oder ihre Pflichten verletzen.
 
-BGS 615.11.
+<sup>2</sup> Wird die Bildungsbewilligung entzogen, haben die Parteien den Lehrvertrag unverzüglich aufzulösen.
 
-416.112
-c) Beruflicher Unterricht
-1
+<sup>3</sup> Will die lernende Person die Ausbildung weiterführen, ist das Amt bei der Suche nach einem neuen Lehrbetrieb behilflich.
 
-§§ 22–31. ... )
-2
+###### § 9 Verkürzung oder Verlängerung der beruflichen Grundbildung (§ 10 GBB)
 
-§§ 32-37. ... )
-3
+<sup>1</sup> Das Amt entscheidet über eine individuelle Verkürzung oder Verlängerung der Dauer der beruflichen Grundbildung gemäss den Vorgaben der massgebenden Bildungsverordnung, den Empfehlungen der Schweizerischen Berufsbildungsämterkonferenz und nach Anhören der Lehrvertragsparteien und der zuständigen Berufsfachschule.
 
-§§ 38–43. ... )
-d) Lehrabschlussprüfungen
-§ 44. Prüfungskreise und -orte
-Das Amt bestimmt die Prüfungskreise und -orte.
-§ 45. Beiträge an Lehrabschlussprüfungen
-1
-Überträgt der Bund die Durchführung von Lehrabschlussprüfungen einem schweizerischen Berufsverband oder finden diese ausserkantonal
-statt, so übernimmt der Kanton den entsprechenden Kostenanteil.
-2
-Für ausserordentliche Kosten werden von den Lehrbetrieben Beiträge
-erhoben.
-§ 46. Massnahmen bei Prüfungsmisserfolg
-1
-In allen Fällen, in denen ein Lehrling die Lehrabschlussprüfung nicht
-besteht, klärt das Amt die Ursachen für den Misserfolg ab.
-2
-Falls die Ausbildung im Lehrbetrieb ungenügend war, kann das Amt dem
-Lehrbetrieb Auflagen machen oder, bei schweren Mängeln, die Ausbildungsbewilligung entziehen.
-§ 47. Aktenherausgabe
-In Beschwerdefällen sind die Prüfungsarbeiten und -akten der Beschwerdekommission in Sachen der Berufsbildung herauszugeben.
+###### § 10 Aufbau von Lehrbetriebsverbunden (§ 12 GBB)
 
-2. Anlehre
-§ 48. Eignungsabklärung
-1
-Im Rahmen der Eignungsabklärung nach Artikel 40 Absatz 3 der Verord4
-nung über die Berufsbildung vom 7. November 1979 ) kann das Amt beim
-Lehrer der Schule, die der Anlehrling zuletzt besucht hat, Auskünfte über
-dessen Schulleistungen und eine allgemeine Beurteilung seiner Persönlichkeit einholen.
-2
-Liegt eine Abklärung der Berufsberatung vor, so kann auch deren Ergebnis beigezogen werden.
-________________
-1
+<sup>1</sup> Das Amt unterstützt den Aufbau von Lehrbetriebsverbunden mit Information und Beratung.
 
-)
-)
-)
-4
-)
-2
-3
+<sup>2</sup> Für den Aufbau von Grossverbunden können Beiträge gewährt werden.
 
-§§ 22-31 aufgehoben am 24. August 1993; GS 92, 867.
-§§ 32-37 aufgehoben am 25. Juni 2007.
-§§ 38-43 aufgehoben am 24. August 1993; GS 92, 867.
-SR 412.101.
+###### § 11 Allgemeine Aufsicht (§ 13 GBB)
 
-5
+<sup>1</sup> Die Aufsicht, Beratung und Vermittlung durch das Amt erstreckt sich auf alle Lehr-, Vorlehr- und Anlehrverhältnisse, die vom Amt zu genehmigen sind.
 
-416.112
-§ 49.
+<sup>2</sup> Den zuständigen Personen des Amtes ist freier Zutritt zum Lehrbetrieb und Einsicht in alle Akten zu gewähren, soweit sie im Zusammenhang mit dem Lehrverhältnis stehen.
 
-Unterricht für Anlehrlinge
-G § 79
-Über die Führung von Anlehrklassen und über deren Schulort entscheidet
-das Amt.
-2
-In besonderen Fällen können auch Personen ohne Anlehrvertrag in Anlehrklassen aufgenommen werden. Den Entscheid trifft das Amt auf Antrag des zuständigen Rektors.
-1
+<sup>3</sup> Die Lehraufsicht wird namentlich wahrgenommen durch
 
-3. Landwirtschaftliche Berufsbildung
-§ 50. Massgebende Vorschriften
-Für die Absolventen einer landwirtschaftlichen Berufslehre gelten die Bestimmungen der Bundesgesetzgebung über die landwirtschaftliche Berufsbildung.
-1
+- a) Betriebsbesuche der Berufsinspektoren und Berufsinspektorinnen;
+- b) die Anordnung von Zwischenqualifizierungen;
+- c) die Auswertung von Evaluationen in der beruflichen Praxis, in den Berufsfachschulen und den überbetrieblichen Kursen;
+- d) die Auswertung der Ergebnisse der Qualifikationsverfahren.
 
-§ 51. ... )
+###### § 12 Übertragung von allgemeinen Aufsichtsaufgaben (§ 13 GBB)
 
-V. Kantonale Land- und Hauswirtschaftsschule
-Wallierhof
-§ 52. Zuständigkeit
-Die kantonale Land- und Hauswirtschaftsschule Wallierhof untersteht dem
-2
-Volkswirtschaftsdepartement ).
+<sup>1</sup> Der Regierungsrat kann Aufsichts-, Beratungs- und Vermittlungsaufgaben, insbesondere auf dem Gebiet der Land- und Forstwirtschaft, anderen Verwaltungseinheiten übertragen.
 
-VI. Schulpsychologische Beratung
-§ 53. Schulpsychologische Beratung G § 91
-Lehrlinge, welche die schulpsychologische Beratung beanspruchen wollen,
-wenden sich an die Berufsberatungsstelle ihres Berufsschulortes.
+###### § 13 Qualitätssichernde Massnahmen
 
-VII. Schlussbestimmungen
-§ 54. Übergangsbestimmung betr. Studienurlaub
-Lehrern, die im Schuljahr 1986/87 im 25. oder in einem höhern Dienstjahr
-stehen, kann ein einziger Studienurlaub gewährt werden, sofern noch
-kein solcher bezogen wurde. Dieser kann zu einem frei gewählten Zeitpunkt, jedoch nicht später als fünf Jahre vor dem Erreichen des Pensionierungsalters, bezogen werden.
+<sup>1</sup> Die Qualitätssicherung und -entwicklung in der Berufsbildung richtet sich nach den Vorgaben des Bundes.
 
-________________
-1
+<sup>2</sup> Das Amt kann einen Lehrbetrieb, dessen Bildungsangebot mangelhaft ist, zum Einsatz qualitätssichernder Instrumente verpflichten oder selber qualitätssichernde Massnahmen treffen. Die entstehenden Kosten können dem Lehrbetrieb auferlegt werden.
 
-)
-)
+<sup>3</sup> Ist der Erfolg der beruflichen Grundbildung wegen mangelhafter schulischer Leistungen der oder des Lernenden in Frage gestellt, treffen der Lehrbetrieb und die Berufsfachschule die notwendigen Massnahmen. Das Amt kann beigezogen werden.
 
-2
+###### § 14 Lehrvertrag (§§ 15 und 16 GBB)
 
-6
+<sup>1</sup> Der Lehrvertrag ist mit dem amtlichen Formular abzuschliessen und in der Regel bis Ende Mai, spätestens jedoch vor Beginn des Schuljahres, zur Genehmigung einzureichen.
 
-§ 51 aufgehoben am 3. Juni 2003.
-durch Departementszusammenlegung neue Departementsbezeichnung.
+<sup>2</sup> Jede Änderung des Lehrvertrages während dessen Laufzeit ist dem Amt schriftlich zu melden und bedarf dessen Genehmigung.
 
-416.112
-§ 55. Aufhebung bisherigen Rechts
-Alle mit dieser Verordnung in Widerspruch stehenden früheren Erlasse
-werden aufgehoben.
-2
-Insbesondere wird die Vollzugsverordnung zum Gesetz über die Berufs1
-bildung vom 10. April 1973 ) aufgehoben, mit Ausnahme von § 44.
-1
+<sup>3</sup> Melde- und genehmigungspflichtig ist auch die Übertragung der Verantwortung für die Ausbildung auf eine andere als die in der Bildungsbewilligung bezeichnete Person.
 
-§ 56. Inkrafttreten
-2
-Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft. )
-Inkrafttreten am 28. August 1986.
+###### § 15 Ferien (§§ 15 und 20 GBB)
 
-________________
-1
+<sup>1</sup> Die Lernenden haben ihre Ferien im Betrieb während den Ferien der Berufsfachschule zu beziehen.
 
-)
-)
+<sup>2</sup> Die Schulleitung kann in Absprache mit dem Lehrbetrieb Ausnahmen bewilligen, sofern wichtige Gründe vorliegen.
 
-2
+# 3. Berufsbildungszentren
 
-GS 86, 86.
-Inkrafttreten der Änderungen vom:
-- 20. Mai 1997 am 1. August 1997;
-- 4. Juli 2000 am 1. August 2001;
-- 3. Juni 2003 am 1. Februar 2004;
-- 25. Juni 2007 am 1. September 2007.
+###### § 16 Berufsfachschulen, Berufsbildungszentren (§ 17 GBB)
 
-7
+<sup>1</sup> Die Aufgaben der Berufsfachschulen richten sich nach den Vorschriften des Bundes über die Berufsbildung.
+
+<sup>2</sup> Die Berufsfachschulen einschliesslich der höheren Fachschulen und der Weiterbildungseinheiten werden zu Berufsbildungszentren zusammengefasst.
+
+<sup>3</sup> Dem Berufsbildungszentrum BBZ Solothurn-Grenchen mit Standorten in Solothurn und Grenchen gehören folgende Leistungsbereiche an:
+
+- a) die Gewerblich-Industrielle Berufsfachschule Solothurn;
+- b) die Gewerblich-Industrielle Berufsfachschule Grenchen;
+- c) die Kaufmännische Berufsfachschule Solothurn-Grenchen;
+- d) das Zeitzentrum (Uhrmacherschule) Grenchen;
+- e) das Erwachsenenbildungszentrum Solothurn-Grenchen;
+- f) die Höhere Fachschule für Technik Grenchen.
+
+<sup>4</sup> Dem Berufsbildungszentrum BBZ Olten mit Standort in Olten gehören folgende Leistungsbereiche an:
+
+- a) die Gewerblich-Industrielle Berufsfachschule Olten;
+- b) die Kaufmännische Berufsfachschule Olten;
+- c) das Erwachsenenbildungszentrum Olten.
+
+<sup>5</sup> Dem Bildungszentrum Gesundheit und Soziales BZ-GS mit Standorten in Olten und Solothurn gehören folgende Leistungsbereiche an:
+
+- a) die Berufsfachschule für Gesundheits- und Sozialberufe;
+- b) die Höhere Fachschule für Gesundheits- und Sozialberufe;
+- c) das Weiterbildungszentrum Gesundheit und Soziales.
+
+###### § 17 Übertragung von Berufsfachschulunterricht an Dritte (§ 17 GBB)
+
+<sup>1</sup> Der Regierungsrat kann Berufsfachschulunterricht mittels Leistungsvereinbarung an Dritte übertragen.
+
+###### § 18 Zuweisung der Berufe (§§ 17 und 19 GBB)
+
+<sup>1</sup> Das Amt ordnet den Berufsfachschulunterricht in einem Berufsfeld in der Regel einem Berufsbildungszentrum zu.
+
+<sup>2</sup> Der Berufsfachschulunterricht der kaufmännischen Berufe wird am BBZ Solothurn-Grenchen und am BBZ Olten geführt, soweit hinreichende Klassenbestände erreicht werden.
+
+<sup>3</sup> Das Amt bestimmt, an welchem Berufsbildungszentrum die Lernenden eines Berufes den Berufsfachschulunterricht sowie den Berufsmaturitätsunterricht erhalten.
+
+<sup>4</sup> Das Amt trifft mit anderen Kantonen Vereinbarungen über die Zuweisung an ausserkantonale Berufsfachschulen oder die Bildung von interkantonalen Klassen an einer Berufsfachschule im Kanton Solothurn.
+
+###### § 19 Leitende Organe der Berufsbildungszentren (GBB § 17)
+
+<sup>1</sup> Leitende Organe in einem Berufsbildungszentrum (BBZ) sind:
+
+- a) die Direktion;
+- b) die BBZ-Leitung;
+- c) die Leitungen der Leistungsbereiche und der Dienste.
+
+###### § 20 Direktion
+
+<sup>1</sup> Der Direktor oder die Direktorin (Direktion)
+
+- a) trägt die Gesamtverantwortung für das Berufsbildungszentrum und hat die entsprechenden Entscheidkompetenzen;
+- b) ist verantwortlich für die Erfüllung des Leistungsauftrages und die Einhaltung des Globalbudgets und trifft entsprechende Entscheide;
+- c) führt die BBZ-Leitung;
+- d) vertritt das Berufsbildungszentrum gegen aussen.
+
+###### § 21 BBZ-Leitung
+
+<sup>1</sup> Die BBZ-Leitung ist das operative Führungsorgan des Berufsbildungszentrums.
+
+<sup>2</sup> Sie setzt sich zusammen aus Direktion, Leitungen der Leistungsbereiche und Leitung Dienste.
+
+<sup>3</sup> Der BBZ-Leitung obliegen insbesondere folgende Aufgaben und Befugnisse:
+
+- a) Führung des Berufsbildungszentrums in pädagogischer, personeller, organisatorischer, administrativer und finanzieller Hinsicht;
+- b) Führung der Ausbildungsgänge gemäss der Gesetzgebung von Bund und Kanton;
+- c) Gestaltung der Schulentwicklung;
+- d) Anstellung der Lehrpersonen;
+- e) Entscheid über die Anstellung des administrativen und technischen Personals;
+- f) Zuteilung der dem Berufsbildungszentrum zustehenden finanziellen und personellen Ressourcen;
+- g) Einsetzung schulübergreifender Projektgruppen;
+- h) weitere vom Departement übertragene Aufgaben.
+
+<sup>4</sup> Die Zuordnung der Führungsaufgaben bedarf der Genehmigung des Departementes.
+
+###### § 22 Leitung der Leistungsbereiche
+
+<sup>1</sup> Leitungen der Leistungsbereiche sind
+
+- a) in den Berufsfachschulen: Rektoren oder Rektorinnen;
+- b) in den höheren Fachschulen und den Erwachsenenbildungs- und Weiterbildungszentren: Schulleiter oder Schulleiterinnen.
+
+<sup>2</sup> Die Leitungen der Leistungsbereiche
+
+- a) stellen den Betrieb der Leistungsbereiche, insbesondere die pädagogische Führung, sicher;
+- b) sorgen dafür, dass der erteilte Unterricht und die erbrachten Leistungen den kantonalen und eidgenössischen Anforderungen sowie dem Auftrag der Schulen entsprechen;
+- c) nehmen die zugeteilten organisatorisch-administrativen Aufgaben der Leistungsbereiche wahr;
+- d) übernehmen zugeordnete bereichsübergreifende Aufgaben;
+- e) erteilen auch Unterricht.
+
+###### § 23 Dienste
+
+<sup>1</sup> Die Dienste bestehen aus dem gesamten administrativen und technischen Personal eines Berufsbildungszentrums.
+
+<sup>2</sup> Zu den Aufgaben gehören namentlich die Ressourcenbewirtschaftung sowie der betriebswirtschaftliche, administrative und technische Support für das ganze Berufsbildungszentrum.
+
+###### § 24 Lehrer- und Lehrerinnenkonferenzen
+
+<sup>1</sup> Die Lehrer- und Lehrerinnenkonferenz setzt sich aus allen in einem Leistungsbereich unterrichtenden Lehrpersonen zusammen.
+
+<sup>2</sup> Sie wird von der zuständigen Leitung des Leistungsbereichs geleitet.
+
+<sup>3</sup> Bei Bedarf beruft die Direktion eine Gesamtkonferenz aller Lehrpersonen des Berufsbildungszentrums ein.
+
+<sup>4</sup> Die Lehrer- und Lehrerinnenkonferenzen können zu Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen und Anträge stellen.
+
+###### § 25 BBZ-Konferenz
+
+<sup>1</sup> Zur übergeordneten Führung und Koordination der Berufsbildungszentren wird eine BBZ-Konferenz eingesetzt.
+
+<sup>2</sup> Sie setzt sich zusammen aus den Direktionen der Berufsbildungszentren und dem Amt; dieses leitet die Konferenz.
+
+<sup>3</sup> Sie beschliesst über schulübergreifende Fragen, koordiniert und pflegt die Verbindungen zu den abgebenden und den weiterführenden Schulen und dient dem Departement als beratendes Organ.
+
+# 4. Beruflicher Unterricht
+
+###### § 26 Schulbesuch
+
+<sup>1</sup> Das Amt meldet die Lernenden nach der Genehmigung des Lehrvertrages bei der Berufsfachschule an.
+
+<sup>2</sup> Die Aufnahme von Lernenden mit ausserkantonalem Lehrbetriebsort an Berufsfachschulen des Kantons Solothurn richtet sich nach den interkantonalen Abkommen.
+
+<sup>3</sup> Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder der Berufsmittelschule nicht einigen, entscheidet das Amt.
+
+###### § 27 Interkantonale Fachkurse (§§ 17 und 23 GBB)
+
+<sup>1</sup> Der Kanton nimmt die Aufsicht über die interkantonalen Fachkurse wahr, die auf seinem Gebiet durchgeführt werden.
+
+###### § 28 Förderangebote (§ 18 GBB)
+
+<sup>1</sup> Die Organisation der Förderangebote liegt beim zuständigen Berufsbildungszentrum.
+
+<sup>2</sup> Stütz- und Freikurse sind nach Möglichkeit so anzusetzen, dass sie die Arbeitszeit im Betrieb nicht beeinträchtigen. Der Umfang der Kurse darf während der Arbeitszeit durchschnittlich einen halben Tag pro Woche nicht übersteigen.
+
+<sup>3</sup> Freifächer müssen grundsätzlich einen berufsbezogenen oder einen allgemeinbildenden Inhalt haben.
+
+<sup>4</sup> Die Leistungen in den Freifächern werden benotet und im Zeugnis der Berufsfachschule oder in einem besonderen Ausweis eingetragen.
+
+###### § 29 Lernende mit besonderen Begabungen (§ 18 GBB)
+
+<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit besonderen schulischen Fähigkeiten oder besonders hoher Leistungsbereitschaft entsprechend gefördert werden.
+
+<sup>2</sup> Begabungsförderung ist möglich
+
+- a) im Rahmen des Unterrichts;
+- b) durch die Anreicherung der Unterrichtsangebote;
+- c) mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Vertragsparteien, welche der Zustimmung des Amtes bedarf.
+
+###### § 30 Lernende mit schulischen Defiziten (§ 18 GBB)
+
+<sup>1</sup> Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten in einzelnen Fächern über einen bestimmten Zeitraum gefördert werden.
+
+<sup>2</sup> Förderung ist möglich
+
+- a) im Rahmen des Unterrichts;
+- b) durch Stützkurse;
+- c) mittels Verlängerung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung des Amtes bedarf.
+
+<sup>3</sup> Das Amt entscheidet bei Uneinigkeit über die Anordnung von Stützkursen.
+
+<sup>4</sup> Der angeordnete Besuch von Stützkursen ist für die Lernenden unentgeltlich. Sie haben die Kosten für Lehrmittel und Unterrichtsmaterialien zu bezahlen.
+
+###### § 31 Individuelle Begleitung (§ 11 GBB)
+
+<sup>1</sup> Die Berufsfachschule richtet nach den Vorgaben des Amtes eine individuelle Begleitung ein.
+
+<sup>2</sup> Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit es mit der Ausbildung zusammenhängt.
+
+# 5. Überbetriebliche Kurse
+
+###### § 32 Unterstützung durch den Kanton (§§ 23, 24 und 53 GBB)
+
+<sup>1</sup> Der Kanton unterstützt die Durchführung überbetrieblicher Kurse mittels Beratung, Beiträgen und Förderung der Zusammenarbeit beim Kursangebot.
+
+<sup>2</sup> Beiträge werden ausgerichtet, sofern und solange die Angebote den Vorschriften und Qualitätsanforderungen genügen und sie dem Bedarf entsprechen.
+
+<sup>3</sup> Die Berufsfachschulen arbeiten eng mit der Kursorganisation zusammen und unterstützen die Durchführung der Kurse durch Information und organisatorische Massnahmen.
+
+###### § 33 Kontrollrechte
+
+<sup>1</sup> Das Amt überwacht die Qualität der überbetrieblichen Kurse. Bestehen Zweifel an deren Qualität, kann das Amt bei den Lernenden und den Lehrbetrieben Erhebungen durchführen.
+
+<sup>2</sup> Bei Mängeln ergreift das Amt die notwendigen Verbesserungsmassnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder Dritten übertragen.
+
+<sup>3</sup> Dem Amt ist der Zutritt zu den Einrichtungen überbetrieblicher Kurse und Einsitz in die Kurskommissionen zu gewähren.
+
+# 6. Weiterbildung
+
+###### § 34 Weiterbildung (§§ 27 und 57 GBB)
+
+<sup>1</sup> Die Erwachsenenbildungs- und Weiterbildungszentren der kantonalen Berufsbildungszentren fördern die berufliche und die allgemeine Weiterbildung.
+
+<sup>2</sup> Die Kursangebote und die Kursgebühren richten sich nach den Vorgaben des Leistungsauftrages und den Bedürfnissen des Marktes.
+
+<sup>3</sup> Sie ergänzen die Angebote der Berufsverbände und privater Anbieter und sind grundsätzlich kostendeckend zu gestalten.
+
+# 7. Prüfungen und andere Qualifikationsverfahren
+
+###### § 35 Ausserordentliche Standortbestimmungen (§ 32 GBB)
+
+<sup>1</sup> Auf Antrag der Berufsfachschule, des Lehrbetriebs, des oder der Lernenden oder der Erziehungsberechtigten kann das Amt eine Zwischenprüfung oder Standortbestimmung anordnen, um allfällige Ausbildungsmängel, welche den Erfolg der beruflichen Grundbildung gefährden, festzustellen und Massnahmen dagegen zu ergreifen.
+
+<sup>2</sup> Das Amt auferlegt dem Lehrbetrieb die Kosten der Zwischenprüfung oder Standortbestimmung, wenn Ausbildungsmängel festgestellt werden, für die er einzustehen hat.
+
+###### § 36 Versäumte Qualifikationsverfahren
+
+<sup>1</sup> Wer ein Qualifikationsverfahren oder Teile davon aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Amt kann bei begründeter Abwesenheit in Absprache mit der zuständigen Organisation der Arbeitswelt besondere Nachprüfungen anordnen.
+
+<sup>2</sup> Bei unbegründeter Abwesenheit hat die angemeldete Person die verursachten Kosten zu tragen. Die versäumten Teile des Qualifikationsverfahrens gelten als nicht bestanden.
+
+###### § 37 Unredlichkeiten
+
+<sup>1</sup> Bei Verstoss gegen Prüfungsvorschriften oder Anweisungen der Prüfungsorgane und bei Betrug im Rahmen von Qualifikationsverfahren, insbesondere bei Gebrauch unerlaubter Hilfsmittel, bei unerlaubter Kommunikation mit Dritten oder bei nicht selbstständiger Erarbeitung von schriftlichen Arbeiten, können die Qualifikationsverfahren ganz oder teilweise für nicht bestanden erklärt werden.
+
+###### § 38 Anerkennung von Lernleistungen (§ 34 GBB)
+
+<sup>1</sup> Das Amt entscheidet in Zusammenarbeit mit den betroffenen Organisationen der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die Zulassung zu Qualifikationsverfahren.
+
+<sup>2</sup> Es stellt einen Ausweis für die nicht formal erworbene Bildung aus (Validierung), wenn die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung erworben wurden, dokumentiert und durch die zuständige Stelle (Betrieb, Schule, Organisation der Arbeitswelt) überprüft und anerkannt worden sind.
+
+# 8 Berufsbildungsverantwortliche
+
+###### § 39 Kurse für Berufsbildner und Berufsbildnerinnen (§ 36 GBB)
+
+<sup>1</sup> Das Amt sorgt für ein ausreichendes Angebot für die Aus- und Weiterbildung für Berufsbildner und Berufsbildnerinnen.
+
+<sup>2</sup> Die Berufsbildner und Berufsbildnerinnen haben die Kurse gemäss den Vorgaben des Bundes zu besuchen.
+
+<sup>3</sup> Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch entscheidet das Amt.
+
+<sup>4</sup> Die Kurse werden durch Beiträge des Bundes, des Kantons und der Teilnehmenden finanziert.
+
+###### § 40 Übertragung an Dritte
+
+<sup>1</sup> Das Amt kann die Durchführung von Kursen für die Aus- und Weiterbildung für Berufsbildner und Berufsbildnerinnen an Dritte übertragen.
+
+<sup>2</sup> Die Kurse sind unter Aufsicht des Amtes von ausgebildeten Fachpersonen durchzuführen.
+
+<sup>3</sup> Der Kursinhalt richtet sich nach den Mindestvorschriften des Bundes.
+
+###### § 41 Bewilligung von Kursen Dritter
+
+<sup>1</sup> Das Amt kann Kurse Dritter für Berufsbildner und Berufsbildnerinnen bewilligen, wenn sie den Mindestvorschriften des Bundes genügen.
+
+<sup>2</sup> Es kann bewilligte Kurse durch Kontrollbesuche und Befragungen der Teilnehmenden überprüfen und Einblick in die Kursunterlagen verlangen.
+
+###### § 42 Kursausweis
+
+<sup>1</sup> Das Amt stellt Teilnehmenden von kantonalen oder in kantonalem Auftrag durchgeführten Kursen für Berufsbildner und Berufsbildnerinnen einen Kursausweis aus.
+
+###### § 43 Bildung der Prüfungsverantwortlichen (§ 38 GBB)
+
+<sup>1</sup> Werden Prüfungsverantwortliche vom Amt zur Absolvierung von Aus- oder Weiterbildungskursen verpflichtet, trägt der Kanton die Kursgebühren.
+
+###### § 44 Entschädigung von Lehrpersonen im Auftragsverhältnis (§ 39 GBB)
+
+<sup>1</sup> Lehrpersonen, welche insbesondere in den Erwachsenen- und Weiterbildungszentren sowie den höheren Fachschulen im Auftragsverhältnis befristet eingesetzt werden, werden nach den Erfordernissen des Marktes entschädigt.
+
+<sup>2</sup> Die Entschädigung darf 300 Franken pro Stunde beziehungsweise 2'500 Franken pro Tag nicht übersteigen.
+
+# 9. Berufs-, Studien- und Laufbahnberatung
+
+###### § 45 Aufgaben (§ 42 GBB)
+
+<sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung
+
+- a) dient der Information und Beratung Jugendlicher und Erwachsener sowie beteiligter Dritter (Erziehungsberechtigte, Lehrpersonen) im Zusammenhang mit der Wahl des Berufes, der Ausbildung, der Laufbahn und der Weiterbildung;
+- b) unterstützt die Lehrpersonen der Sekundarstufe I und II im Berufs- und Studienwahlunterricht der Lernenden;
+- c) hilft Jugendlichen und Erwachsenen bei der Zusammenstellung von Lernleistungen und Kompetenznachweisen.
+
+<sup>2</sup> Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und Bildungsinstitutionen aller Stufen zusammen.
+
+<sup>3</sup> Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie mit anderen Institutionen im Bereich der beruflichen Integration ab.
+
+###### § 46 Beratungs- und Informationszentren (§ 42 GBB)
+
+<sup>1</sup> Das Amt führt für die Berufs-, Studien- und Laufbahnberatung sowie die berufskundliche Information und Dokumentation in Solothurn, Olten und Breitenbach Beratungs- und Informationszentren.
+
+###### § 47 Zusammenarbeit mit der Schule
+
+<sup>1</sup> Das Amt arbeitet mit dem Amt für Volksschule und Kindergarten sowie den Schulleitungen und Lehrpersonen der Sekundarstufe I und II zusammen.
+
+<sup>2</sup> Die Berufs-, Studien- und Laufbahnberatung kann im Rahmen der Berufs- bzw. Studienwahlvorbereitung im Klassenverband oder an Elternabenden beigezogen werden.
+
+<sup>3</sup> Für Einzelberatungen sind die Schüler und Schülerinnen vom Unterricht zu befreien.
+
+###### § 48 Kosten
+
+<sup>1</sup> Die berufskundliche Information und Dokumentation sowie Einzelberatungen von Jugendlichen und Erwachsenen ohne abgeschlossene berufliche Grundbildung sind kostenlos.
+
+<sup>2</sup> Kosten für besondere Abklärungen, die im Einverständnis mit dem oder der Ratsuchenden beziehungsweise den Erziehungsberechtigten vorgenommen werden, können ganz oder teilweise in Rechnung gestellt werden.
+
+<sup>3</sup> Einzelberatungen von Erwachsenen mit abgeschlossener beruflicher Grundbildung sowie weiterführende Dienstleistungen für Dritte sind kostenpflichtig.
+
+# 10. Kommissionen
+
+###### § 49 Prüfungskommission der Berufsbildung (§§ 46 und 47 GBB)
+
+<sup>1</sup> Der Regierungsrat setzt eine Prüfungskommission der Berufsbildung mit 11 - 21 Mitgliedern ein und bezeichnet das Präsidium.
+
+<sup>2</sup> Die Kommission gibt sich eine Geschäftsordnung, die der Genehmigung des Amtes bedarf.
+
+###### § 50 Schulkommissionen der Berufsbildungszentren (§§ 46 und 48 GBB)
+
+<sup>1</sup> Der Regierungsrat setzt für jedes Berufsbildungszentrum eine Schulkommission mit fünf bis neun Mitgliedern ein und bezeichnet das Präsidium.
+
+<sup>2</sup> Die Direktion und ein Vertreter oder eine Vertreterin der Lehrerschaft gehören ihr mit beratender Stimme an.
+
+<sup>3</sup> Das Departement kann bei Bedarf ergänzende Kommissionen als Konsultativorgane einsetzen, die insbesondere die Zusammenarbeit mit der Wirtschaft fördern und unterstützen.
+
+###### § 51 Expertenkommissionen der höheren Fachschulen (§§ 25 und 46 GBB)
+
+<sup>1</sup> Der Regierungsrat setzt für die Aufsicht über die höheren Fachschulen je eine Expertenkommission ein.
+
+<sup>2</sup> Die Expertenkommissionen üben die Aufsicht über die Abschluss- und Zwischenprüfungen aus.
+
+###### § 52 Beschwerdekommission der Berufsbildung (§ 49 GBB)
+
+<sup>1</sup> Der Regierungsrat setzt eine Beschwerdekommission der Berufsbildung mit drei bis fünf Mitgliedern, darunter eine Vertretung des Departementes, ein und bezeichnet das Präsidium.
+
+# 11. Finanzen
+
+###### § 53 Anteiliger Bundesbeitrag an kantonale Bauten (§§ 50 und 51 GBB)
+
+<sup>1</sup> Für Neu- und Umbauten sowie nutzungsbedingte Anpassungen an kantonalen Bauten wird ein anteiliger Bundesbeitrag von höchstens 20 Prozent der Kosten aus den Pauschalbeiträgen des Bundes eingesetzt.
+
+###### § 54 Bundesbeitrag an die Kosten der Berufsfachschulen (§§ 50 und 55 GBB)
+
+<sup>1</sup> Den kantonalen Berufsfachschulen wird ein anteiliger Bundesbeitrag von 20 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.
+
+<sup>2</sup> Die Kosten des Kantons für den ausserkantonalen Berufsfachschulbesuch von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 20 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.
+
+###### § 55 Interkantonale Fachkurse (§ 55 GBB)
+
+<sup>1</sup> Die Kosten des Kantons für den Besuch interkantonaler Fachkurse von Lernenden mit Lehrort im Kanton werden mit einem anteiligen Bundesbeitrag von 20 Prozent der Schulgeldkosten aus den Mitteln der Pauschalbeiträge des Bundes entlastet.
+
+###### § 56 Beiträge an überbetriebliche Kurse (§ 53 GBB)
+
+<sup>1</sup> Die Beiträge des Kantons an die Kosten der überbetrieblichen Kurse und der Kurse an vergleichbaren Lernorten richten sich grundsätzlich nach den Empfehlungen der Schweizerischen Berufsbildungsämter-Konferenz.
+
+<sup>2</sup> Die Beiträge des Kantons an die Kosten der überbetrieblichen Kurse werden mit einem anteiligen Bundesbeitrag von 50 Prozent aus den Mitteln der Pauschale des Bundes entlastet.
+
+<sup>3</sup> Das Amt wird ermächtigt, in begründeten Fällen höhere Beträge auszurichten, insbesondere wenn die empfohlenen Pauschalbeiträge geringere Beiträge als bisher ergeben.
+
+<sup>4</sup> Werden Lernenden die grundlegenden Fertigkeiten gemäss § 24 des Gesetzes über die Berufsbildung vom 3. September 2008[^3] betriebsintern vermittelt, wird dem Betrieb die entsprechende Pauschale für den überbetrieblichen Kurs vergütet.
+
+###### § 57 Beiträge an die Ausbildungen von Berufsbildnerinnen und Berufsbildnern (§ 54 GBB)
+
+<sup>1</sup> Vom Kanton anerkannte Anbieter von Berufsbildnerkursen werden mit 250 Franken je teilnehmende Person aus Lehrbetrieben mit Standort im Kanton aus der Pauschale des Bundes entlastet.
+
+<sup>2</sup> Beim Besuch eines ausserkantonalen Kurses von Teilnehmenden aus Lehrbetrieben mit Standort im Kanton entscheidet das Amt über den Subventionsbeitrag; dieser soll 250 Franken je teilnehmende Person nicht übersteigen.
+
+###### § 58 Kosten von Prüfungen und anderen Qualifikationsverfahren (§ 56 GBB)
+
+<sup>1</sup> Die Nettokosten des Kantons der Qualifikationsverfahren werden zu 20 Prozent aus den Mitteln der Pauschalbeiträge des Bundes subventioniert.
+
+<sup>2</sup> Kandidaten und Kandidatinnen ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
+
+<sup>3</sup> Die Prüfungsexperten und Prüfungsexpertinnen werden gemäss Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23. September 2002[^4] entschädigt.
+
+###### § 59 Beiträge an die höhere Berufsbildung und Weiterbildung (§ 57 GBB)
+
+<sup>1</sup> Beiträge an Bildungsangebote der höheren Berufsbildung und der berufsorientierten Weiterbildung richten sich nach dem massgebenden interkantonalen Abkommen.
+
+<sup>2</sup> Das Departement entscheidet, für welche Angebote Beiträge geleistet werden.
+
+<sup>3</sup> Die vom Departement geleisteten Schulgeldbeiträge für Angebote der höheren Berufsbildung und der berufsorientierten Weiterbildung werden zu 20 Prozent aus den Mitteln der Pauschalbeiträge des Bundes gedeckt.
+
+<sup>4</sup> Den kantonalen höheren Fachschulen werden 20 Prozent der Nettokosten des Vorjahres exklusive kalkulatorische Kosten der Infrastruktur gemäss der Kostenerhebung des Bundes aus den Pauschalbeiträgen des Bundes vergütet.
+
+<sup>5</sup> Bereiten berufsorientierte Weiterbildungsangebote der kantonalen Berufsbildungszentren auf Berufs- oder höhere Fachprüfungen vor, werden für die Teilnehmenden aus dem Kanton Beiträge nach dem massgebenden interkantonalen Abkommen geleistet.
+
+###### § 60 Investitionsbeiträge (§ 58 GBB)
+
+<sup>1</sup> An Investitionen Dritter für Gebäude und Mobiliar der beruflichen Grundbildung und der höheren Berufsbildung können Beiträge bis höchstens 50 Prozent geleistet werden. Dafür können Mittel aus den Pauschalbeiträgen des Bundes verwendet werden.
+
+###### § 61 Projekte zur Förderung und Entwicklung der Berufsbildung (§ 59 GBB)
+
+<sup>1</sup> Für Projekte zur Förderung und Entwicklung der Berufsbildung einschliesslich von Veranstaltungen zur Berufsinformation können Beiträge aus den Mitteln der Pauschalbeiträge des Bundes geleistet werden.
+
+###### § 62 Bildung von Rückstellungen für Investitionen
+
+<sup>1</sup> Die nach der Verteilung gemäss den §§ 53-61 verbleibenden Pauschalbeiträge des Bundes werden als für die Berufsbildung zweckgebundene Mittel für Investitionen zurückgestellt.
+
+# 12. Übergangs- und Schlussbestimmungen
+
+###### § 63 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+###### § 64 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a) Vollzugsverordnung zum Gesetz über die Berufsbildung und die Erwachsenenbildung vom 19. August 1986[^5]
+- b) Verordnung über Organisation und Betrieb der Berufsschulen (Berufsschulverordnung) vom 24. August 1993[^6]
+- c) Verordnung über den Aufbau und Betrieb von Erwachsenenbildungs-Zentren an den berufsbildenden Schulen vom 17. August 1993[^7]
+- d) Verordnung über das Berufsschulinpektorat vom 15. Dezember 1987[^8]
+- e) Verordnung über die Akademische Berufsberatung vom 14. Dezember 1973[^9]
+- f) Verordnung über Konzentration im Bereich der Berufsbildung vom 20. Januar 1998[^10]
+- g) Verordnung über die Organisation und den Betrieb des kantonalen Bildungszentrums für Gesundheitsberufe (BZG Kanton Solothurn) vom 27. März 2001[^11]
+
+###### § 65 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+Die Einspruchsfrist ist am 22. Januar 2009 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 6. Februar 2009.
+
+GS 103, 136
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 11.11.2008 | 01.01.2009 | Erlass | Erstfassung | GS 103, 136 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | GS 103, 136 |
+
+[^1]: BGS 416.111.
+[^2]: BGS 416.111.
+[^3]: BGS 416.111.
+[^4]: BGS 126.511.31.
+[^5]: GS 90, 517 (BGS 416.112).
+[^6]: GS 92, 844 (BGS 416.353.12).
+[^7]: GS 92, 841 (BGS 416.114).
+[^8]: GS 90, 1112 (BGS 416.125).
+[^9]: GS 86, 270 (BGS 416.213.1).
+[^10]: GS 94, 395 (BGS 416.117).
+[^11]: GS 96, 80 (BGS 811.422.1).
