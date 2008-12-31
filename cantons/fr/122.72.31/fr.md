@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Teuerungsanpassung und die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2008"
+title: "Verordnung über die Teuerungsanpassung und die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2009"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24563/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance
-du 18 décembre 2007
+du 9 décembre 2008
 
 relative à l’adaptation au renchérissement et à la fixation
-des échelles de traitement du personnel de l’Etat pour 2008
+des échelles de traitement du personnel de l’Etat pour 2009
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 81 et 137 de la loi du 17 octobre 2001 sur le personnel de
@@ -22,13 +22,13 @@ l’Etat (LPers) ;
 Vu l’article 155 du règlement du 17 décembre 2002 du personnel de l’Etat
 (RPers) ;
 Considérant :
-Le budget 2008 adopté par le Grand Conseil prend en compte une
-augmentation des traitements du personnel de l’Etat de 2 %. Or l’indice
+Le budget 2009 adopté par le Grand Conseil prend en compte une
+augmentation des traitements du personnel de l’Etat de 3 %. Or l’indice
 suisse des prix à la consommation servant de référence au calcul du
 renchérissement des traitements du personnel de l’Etat s’élève, à la fin de
-novembre 2007, à 107,8 points (base mai 2000 = 100 pts). Par rapport au
-mois de novembre 2006 (105,9 pts), il a ainsi augmenté de 1,9 point, soit
-de 1,8 % environ.
+novembre 2008, à 109,3 points (base mai 2000 = 100 pts). Par rapport au
+mois de novembre 2007 (107,8 pts), il a ainsi augmenté de 1,5 point, soit
+de 1,4 % environ.
 Compte tenu de la situation financière actuelle de l’Etat, de l’adaptation
 obligatoire périodique des échelles à l’évolution des salaires réels sur le
 marché du travail et du principe de l’intégration progressive de la prime de
@@ -54,8 +54,8 @@ Cette augmentation comprend la compensation intégrale du
 renchérissement et l’adaptation réelle des échelles de traitement. Il sera
 tenu compte de cette dernière lors des prochaines adaptations réelles des
 échelles de traitement selon l’article 81 al. 2 let. b LPers.
-3 Les échelles de traitement 2008 correspondent à l’indice de 107,8 points
-de novembre 2007 (mai 2000 = 100 pts).
+3 Les échelles de traitement 2009 correspondent à l’indice de 109,3 points
+de novembre 2008 (mai 2000 = 100 pts).
 Art. 2
 
 Augmentation du maximum des classes et diminution de la
@@ -66,9 +66,9 @@ compris).
 2 Conformément à l’article 155 al. 3 RPers, la prime de fidélité est
 diminuée de 150 francs.
 Art. 3
-Echelle générale au 1er janvier 2008
+Echelle générale au 1er janvier 2009
 1 L’échelle générale déterminante pour la fixation du traitement de base du
-personnel de l’Etat au 1er janvier 2008 est consignée dans le tableau
+personnel de l’Etat au 1er janvier 2009 est consignée dans le tableau
 suivant :
 Echelle
 
@@ -84,123 +84,123 @@ Maximum
 
 01
 
-39 202.20
+39 989.40
 
-42 469.05
+43 321.85
 
-55 113.00
+56 515.80
 
-59 705.75
+61 225.45
 
 02
 
-40 005.00
+40 809.00
 
-43 338.75
+44 209.75
 
-56 951.40
+58 384.80
 
-61 697.35
+63 250.20
 
 03
 
-40 917.60
+41 741.40
 
-44 327.40
+45 219.85
 
-58 924.80
+60 392.40
 
-63 835.20
+65 425.10
 
 04
 
-41 938.80
+42 781.20
 
-45 433.70
+46 346.30
 
-60 954.60
+62 481.60
 
-66 034.15
+67 688.40
 
 05
 
-43 075.80
+43 941.00
 
-46 665.45
+47 602.75
 
-63 126.60
+64 690.80
 
-68 387.15
+70 081.70
 
 06
 
-44 308.80
+45 199.20
 
-48 001.20
+48 965.80
 
-65 368.80
+66 971.40
 
-70 816.20
+72 552.35
 
 07
 
-45 649.20
+46 566.60
 
-49 453.30
+50 447.15
 
-67 743.60
+69 388.20
 
-73 388.90
+75 170.55
 
 08
 
-47 103.60
+48 050.40
 
-51 028.90
+52 054.60
 
-70 207.80
+71 921.40
 
-76 058.45
+77 914.85
 
 09
 
-48 662.40
+49 640.40
 
-52 717.60
+53 777.10
 
-72 749.40
+74 508.00
 
-78 811.85
+80 717.00
 
 10
 
-50 335.80
+51 347.40
 
-54 530.45
+55 626.35
 
-75 379.80
+77 185.80
 
-81 661.45
+83 617.95
 
 11
 
-52 123.80
+53 170.80
 
-56 467.45
+57 601.70
 
-78 202.80
+80 058.60
 
-84 719.70
+86 730.15
 
 12
 
-54 014.40
+55 099.80
 
-58 515.60
+59 691.45
 
-81 154.20
+83 089.20
 
-87 917.05
+90 013.30
 
 2
 
@@ -222,245 +222,245 @@ Maximum
 
 13
 
-56 024.40
+57 150.60
 
-60 693.10
+61 913.15
 
-84 121.80
+86 110.20
 
-91 131.95
+93 286.05
 
 14
 
-58 149.00
+59 317.80
 
-62 994.75
+64 260.95
 
-87 255.00
+89 301.00
 
-94 526.25
+96 742.75
 
 15
 
-60 387.00
+61 600.80
 
-65 419.25
+66 734.20
 
-90 450.60
+92 554.20
 
-97 988.15
+100 267.05
 
 16
 
-62 745.60
+64 006.20
 
-67 974.40
+69 340.05
 
-93 817.80
+95 982.60
 
-101 635.95
+103 981.15
 
 17
 
-65 222.40
+66 532.80
 
-70 657.60
+72 077.20
 
-97 226.40
+99 480.00
 
-105 328.60
+107 770.00
 
 18
 
-67 813.80
+69 176.40
 
-73 464.95
+74 941.10
 
-100 800.60
+103 120.80
 
-109 200.65
+111 714.20
 
 19
 
-70 531.20
+71 947.80
 
-76 408.80
+77 943.45
 
-104 500.80
+106 888.80
 
-113 209.20
+115 796.20
 
 20
 
-73 367.40
+74 841.00
 
-79 481.35
+81 077.75
 
-108 346.20
+110 805.00
 
-117 375.05
+120 038.75
 
 21
 
-76 324.20
+77 857.80
 
-82 684.55
+84 345.95
 
-112 234.80
+114 792.60
 
-121 587.70
+124 358.65
 
 22
 
-79 404.60
+81 000.00
 
-86 021.65
+87 750.00
 
-116 323.80
+118 957.80
 
-126 017.45
+128 870.95
 
 23
 
-82 614.60
+84 274.20
 
-89 499.15
+91 297.05
 
-120 543.00
+123 255.00
 
-130 588.25
+133 526.25
 
 24
 
-85 948.20
+87 674.40
 
-93 110.55
+94 980.60
 
-124 833.60
+127 626.00
 
-135 236.40
+138 261.50
 
 25
 
-89 411.40
+91 207.80
 
-96 862.35
+98 808.45
 
-129 254.40
+132 130.20
 
-140 025.60
+143 141.05
 
 26
 
-92 998.80
+94 867.20
 
-100 748.70
+102 772.80
 
-133 851.00
+136 838.40
 
-145 005.25
+148 241.60
 
 27
 
-96 712.80
+98 656.20
 
-104 772.20
+106 877.55
 
-138 547.80
+141 624.00
 
-150 093.45
+153 426.00
 
 28
 
-100 558.20
+102 578.40
 
-108 938.05
+111 126.60
 
-143 428.20
+146 595.60
 
-155 380.55
+158 811.90
 
 29
 
-104 533.20
+106 633.20
 
-113 244.30
+115 519.30
 
-148 360.20
+151 621.20
 
-160 723.55
+164 256.30
 
 30
 
-108 644.40
+110 827.20
 
-117 698.10
+120 062.80
 
-153 506.40
+156 890.40
 
-166 298.60
+169 964.60
 
 31
 
-112 885.80
+115 153.80
 
-122 292.95
+124 749.95
 
-158 782.80
+162 266.40
 
-172 014.70
+175 788.60
 
 32
 
-117 264.60
+119 620.80
 
-127 036.65
+129 589.20
 
-164 145.00
+167 730.00
 
-177 823.75
+181 707.50
 
 33
 
-121 777.80
+124 224.00
 
-131 925.95
+134 576.00
 
-169 692.60
+173 383.20
 
-183 833.65
+187 831.80
 
 34
 
-126 426.60
+128 966.40
 
-136 962.15
+139 713.60
 
-175 376.40
+179 200.80
 
-189 991.10
+194 134.20
 
 35
 
-131 217.00
+133 852.80
 
-142 151.75
+145 007.20
 
-181 201.80
+185 136.00
 
-196 301.95
+200 564.00
 
 36
 
-136 140.60
+138 875.40
 
-147 485.65
+150 448.35
 
-187 185.60
+191 234.40
 
-202 784.40
+207 170.60
 
-2 L’échelle correspond à l’indice des prix à la consommation de 107,8
+2 L’échelle correspond à l’indice des prix à la consommation de 109,3
 
 points (mai 2000 = 100 pts).
 
@@ -471,9 +471,9 @@ points (mai 2000 = 100 pts).
 Personnel de l'Etat, échelles de traitement – O
 
 Art. 4
-Echelle spéciale au 1er janvier 2008
+Echelle spéciale au 1er janvier 2009
 1 L’échelle spéciale déterminante pour la fixation du traitement de base de
-certaines catégories de personnel de l’Etat au 1er janvier 2008 est
+certaines catégories de personnel de l’Etat au 1er janvier 2009 est
 consignée dans le tableau suivant :
 Echelle
 
@@ -489,53 +489,52 @@ Maximum
 
 H01
 
-141 196.20
+144 032.40
 
-152 962.55
+156 035.10
 
-193 276.80
+197 440.80
 
-209 383.20
+213 894.20
 
 H02
 
-146 414.80
+149 355.60
 
-158 616.03
+161 801.90
 
-199 607.20
+203 918.40
 
-216 241.13
+220 911.60
 
 H03
 
-151 765.20
+154 813.80
 
-164 412.30
+167 714.95
 
-205 966.80
+210 399.60
 
-223 130.70
+227 932.90
 
 H04
 
-157 258.80
+160 418.40
 
-170 363.70
+173 786.60
 
-212 547.60
+217 105.80
 
-230 259.90
+235 197.95
 
-2 L’échelle correspond à l’indice des prix à la consommation de 107,8
+2 L’échelle correspond à l’indice des prix à la consommation de 109,3
 
 points (mai 2000 = 100 pts).
-
 Art. 5
 Abrogation
-L’ordonnance du 12 décembre 2006 relative à l’adaptation au
+L’ordonnance du 18 décembre 2007 relative à l’adaptation au
 renchérissement et à la fixation des échelles de traitement du personnel de
-l’Etat pour 2007 (RSF 122.72.31) est abrogée.
+l’Etat pour 2008 (RSF 122.72.31) est abrogée.
 Art. 6
 Secteurs subventionnés
 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
@@ -543,6 +542,6 @@ subventions y relatives sont adaptées dans la même proportion que les
 traitements du personnel de l’Etat.
 Art. 7
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2008.
+La présente ordonnance entre en vigueur le 1er janvier 2009.
 
 4
