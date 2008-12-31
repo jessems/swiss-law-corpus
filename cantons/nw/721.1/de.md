@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/64461/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/64463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12355"
 format: "pdf"
 ---
@@ -175,10 +175,10 @@ Aufgaben der Gemeinden
 
 das vorschriftsgemässe Sammeln, Verwerten, Behandeln und Entsorgen von Siedlungsabfällen;
 
-2.
+2. 16
 
-die Abgabe und die Entsorgung von kleinen Mengen von Sonderabfällen aus den Haushaltungen und dem
-Kleingewerbe;
+die Abgabe und die Entsorgung kleiner Mengen von Sonderabfällen aus den Haushaltungen und dem
+Kleingewerbe mit Ausnahme der Entsorgung von Chemikalien;
 
 3.
 
@@ -231,7 +231,6 @@ Bauabfälle
 1. Allgemeines
 
 1 Der Regierungsrat legt unter Vorbehalt der TVA 5 die Anforderungen für die Entsorgung von Bauabfällen bei
-
 Neubau-, Umbau- und Abbrucharbeiten fest.
 2 Er kann die Empfehlungen, Normen und Richtlinien von Fachverbänden als verbindlich erklären.
 
@@ -379,7 +378,7 @@ und –eigentümern konkrete Schallschutzmassnahmen an bestehenden Gebäuden an 
 4.
 
 sorgen unter Vorbehalt von Art. 30 und Art. 31 Abs. 2 LSV für den Lärm- und Schallschutz bei neuen und
-geänderten Gebäuden (Art. 29 – 35 LSV);
+geänderten Gebäuden (Art. 29–35 LSV);
 
 5.
 
@@ -402,7 +401,7 @@ der Erschliessung bestehender Bauzonen in lärmbelasteten Gebieten (Art. 30 LSV)
 
 3.
 
-der Genehmigung von Gestaltungs- und Bebauungsplänen (Art. 7 und Art. 29 – 31 LSV);
+der Genehmigung von Gestaltungs- und Bebauungsplänen (Art. 7 und Art. 29–31 LSV);
 
 4.
 
@@ -421,18 +420,16 @@ Schutz vor Schalleinwirkungen und Laserstrahlen bei Veranstaltungen
 
 Art. 30
 
-Aufgaben der Gemeinden
+... 16
 
-Die Standortgemeinde beantragt auf Gesuch der Veranstalterin oder des Veranstalters bei der zuständigen Instanz
-Erleichterungen, wenn die Begrenzung der Schallemissionen zu einer unverhältnismässigen Einschränkung der
-Veranstaltung führen würde.
 Art. 31
 
-Meldepflicht
+Meldepflicht 16
 
-1 Die Meldepflicht für Veranstaltungen mit Laseranlagen richtet sich nach dem Bundesrecht. Die Meldung hat bis
-spätestens 20 Tage vor dem Veranstaltungstermin an die Standortgemeinde zu erfolgen.
-2 Sie leitet die Meldungen an die zuständige Instanz weiter.
+1 Veranstaltungen mit Schalleinwirkungen oder Laserstrahlen sind nach den Vorschriften des Bundesrechts 17 der
+
+zuständigen Instanz im Voraus schriftlich zu melden.
+2 Diese informiert die Standortgemeinde.
 
 B.
 
@@ -455,16 +452,27 @@ Art. 33
 Massnahmenplan
 
 1 Der Regierungsrat erlässt nach Anhörung der Gemeinden den Massnahmenplan bei Luftverunreinigungen gemäss
-
 Art. 44a USG 2 und sorgt für dessen Umsetzung.
 2 Er stellt Antrag, wenn Massnahmen in die Zuständigkeit des Bundes fallen beziehungsweise die Mitwirkung anderer
-
 Kantone vorausgesetzt ist (Art. 34 Luftreinhalte-Verordnung; LRV 7 ).
+
+Art. 33a
+
+Sofortmassnahmen 16
+
+1 Der Regierungsrat kann in Abweichung der ordentlichen Zuständigkeitsvorschriften zur Bekämpfung übermässiger
+Luftschadstoffimmissionen zufolge spezieller Wetterlagen zeitlich befristete, allgemeinverbindliche Sofortmassnahmen
+
+zur Luftreinhaltung erlassen.
+2 Die Sofortmassnahmen sind mit den umliegenden Kantonen zu koordinieren.
+3 Der Regierungsrat regelt die Massnahmen und das Verfahren in einer Vollzugsverordnung.
+
 Art. 34
 
 Aufgaben der Gemeinden
 
-Die Gemeinden vollziehen die Luftreinhalte-Verordnung, indem sie:
+Die Gemeinden vollziehen unter Vorbehalt der Vorschriften über die Feuerungskontrolle gemäss Art. 35–39 die
+Luftreinhalte-Verordnung 7 , indem sie 16 :
 1.
 
 die vorsorglichen Emissionsbegrenzungen bei neuen (Art. 3 LRV 7 ) und bestehenden stationären Anlagen (Art. 7
@@ -484,10 +492,10 @@ die vorschriftsgemässe Erfassung und Ableitung der Emissionen kontrollieren (Ar
 im Rahmen des Baubewilligungsverfahrens sicherstellen, dass nur typengeprüfte Feuerungsanlagen in Betrieb
 genommen werden (Art. 20 LRV);
 
-5.
+5. 16
 
-unter Vorbehalt von Art. 38 die Einhaltung der Emissionsbegrenzungen überwachen, indem sie
-Emissionsmessungen und -kontrollen durchführen oder durchführen lassen (Art. 13 LRV);
+die Einhaltung der Emissionsbegrenzungen mittels Emissionsmessungen und -kontrollen überwachen (Art. 13
+LRV);
 
 6.
 
@@ -502,22 +510,9 @@ den Massnahmenplan in ihrem Kompetenzbereich umsetzen (Art. 33 LRV).
 Art. 35
 
 Feuerungskontrolle
-1. kontrollpflichtige Feuerungsanlagen
+1. mess- und kontrollpflichtige Feuerungsanlagen 16
 
-Kontrollpflichtige Feuerungsanlagen sind:
-1.
-
-Öl- und Gasfeuerungen;
-
-2.
-
-Kohle- und Holzfeuerungen mit einer Feuerungswärmeleistung über 70 kW;
-
-3.
-
-Holzfeuerungen mit einer Feuerungswärmeleistung über 40 kW, in denen Holzbrennstoffe gemäss Ziff. 3 Abs. 1
-Buchstabe c des Anhanges 5 zur LRV 7 verbrannt werden.
-
+Die Mess- und Kontrollpflicht von Feuerungsanlagen richtet sich nach der Luftreinhalte-Verordnung 7 .
 Art. 36
 
 2. Zuständigkeit
@@ -534,13 +529,16 @@ Art. 37
 3. Kontrollergebnis, Einregulierung
 
 1 Das Kontrollergebnis ist der Inhaberin oder dem Inhaber der Feuerungsanlage schriftlich mitzuteilen.
-2 Entsprechen die Emissionswerte und Abgabeverluste der Feuerungsanlage nicht den Vorschriften der Luftreinhalte-
+2 Entsprechen die Emissionswerte und Abgasverluste der Feuerungsanlage nicht den Vorschriften der Luftreinhalte-
 
 Verordnung 7 , verfügt die Feuerungskontrolleurin oder der Feuerungskontrolleur die Einregulierung der Anlage, wobei in
-der Regel eine Frist von zwei Monaten anzusetzen ist.
+der Regel eine Frist von zwei Monaten anzusetzen ist. 16
 3 Die Feuerungskontrolleurin oder der Feuerungskontrolleur ist berechtigt, im Einvernehmen mit der Eigentümerin oder
 dem Eigentümer der Feuerungsanlage die Einregulierung auf deren beziehungsweise dessen Kosten vorzunehmen
+4 Entsprechen die verwendeten Brennstoffe bei Holz- und Kohlefeuerungen nicht den Vorschriften der Luftreinhalte-
 
+Verordnung 7 oder zeigt der Aschetest die Verwendung unerlaubter Brennstoffe, hat eine Meldung an die kantonale
+Behörde zu erfolgen. 16
 Art. 38
 
 4. Reparatur, Sanierung, Stilllegung, Ersatz
@@ -549,13 +547,14 @@ Art. 38
 
 Feuerungskontrolleurin oder der Feuerungskontrolleur binnen angemessener Frist gemäss Art. 10 LRV 7 die Reparatur
 oder Sanierung der Anlage.
+
 2 Die Eigentümerin oder der Eigentümer der Feuerungsanlage hat der Feuerungskontrolleurin oder dem
 Feuerungskontrolleur die durch eine Fachperson vorgenommene Einregulierung, Reparatur oder Sanierung mitzuteilen.
 Wird die Mitteilung von der Fachperson unterschriftlich bestätigt, kann auf die Anordnung einer Nachkontrolle verzichtet
 werden.
 3 Auf die Sanierungsverfügung kann verzichtet werden, wenn die Eigentümerin oder der Eigentümer der Anlage
-
 schriftlich bestätigt, die Feuerungsanlage binnen zweier Jahre stillzulegen oder zu ersetzen.
+
 Art. 39
 
 5. Beratung
@@ -733,12 +732,11 @@ mitzuteilen.
 Art. 57
 
 Rechtsmittel
-1. Beschwerde
 
+1. Beschwerde
 1 Die Verfügungen von öffentlich-rechtlichen Anstalten, Ämtern, beauftragten Privaten, Strassenbauorganen,
 Gemeinden und der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
 Regierungsrat angefochten werden.
-
 2 Die Verfügungen und Beschwerdeentscheide des Regierungsrates können binnen 20 Tagen nach erfolgter
 Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
@@ -777,7 +775,6 @@ entscheiden.
 ist nach dem bisherigen Recht zu entscheiden.
 
 Art. 62
-Art. 63
 
 Änderung bisherigen Rechts
 1. Gemeindegesetz
@@ -785,13 +782,13 @@ Art. 63
 Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 10 wird wie folgt
 geändert:
 Art. 204 Abs. 1 Ziff. 1 ...
-Art. 64
+Art. 63
 
 2. Feuerschutzgesetz
 
 Das Gesetz vom 29. April 1973 über den Feuerschutz (Feuerschutzgesetz) 3 wird wie folgt geändert:
 Art. 10d Abs. 3 ...
-Art. 65
+Art. 64
 
 Aufhebung bisherigen Rechts
 
@@ -816,11 +813,12 @@ Art. 5 des Einführungsgesetzes vom 29. April 1973 zur Bundesgesetzgebung über 
 die Paragraphen 18, 19, 20 und 35 der Vollziehungsverordnung vom 8. Dezember 1974 zum Einführungsgesetz zur
 Bundesgesetzgebung über den Schutz der Gewässer (Gewässerschutzverordnung) 14 .
 
-Art. 66
+Art. 65
 
 Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
+
 2 Es bedarf nach Art. 37 USG 2 und Art. 962 Abs. 2 ZGB 15 der Genehmigung des Bundes.
 3 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
 
@@ -871,7 +869,7 @@ A 1986, 743
 
 12
 
-A 1986, 1365
+A 1986, 1067, 1365
 
 13
 
@@ -884,3 +882,11 @@ NG 722.11
 15
 
 SR 220
+
+16
+
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2087, A 2009, 2; in Kraft seit 1. Januar 2009
+
+17
+
+SR 814.49
