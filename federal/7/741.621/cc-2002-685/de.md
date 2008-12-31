@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SDR)"
 short: "SDR"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ auf der Strasse
 741.621
 
 (SDR)
-vom 29. November 2002 (Stand am 1. Januar 2008)
+vom 29. November 2002 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 103 und 106 des Strassenverkehrsgesetzes
@@ -217,11 +217,6 @@ Art. 11
 Beladen und Entladen ausserhalb öffentlicher Strasse
 
 Die Vorschriften für das Beladen und Entladen gefährlicher Güter und für die Reinigung der Fahrzeuge gelten auch ausserhalb der öffentlichen Strasse.
-Art. 12
-
-Füllen und Entleeren von Tanks
-
-1 Das Füllen und Entleeren der Tanks muss dauernd überwacht werden.
 
 10
 
@@ -230,9 +225,13 @@ Fassung gemäss Ziff. I der V vom 29. Juni 2005 (AS 2005 2719).
 3
 
 741.621
+Art. 12
 
 Strassenverkehr
 
+Füllen und Entleeren von Tanks
+
+1 Das Füllen und Entleeren der Tanks muss dauernd überwacht werden.
 2 Flüssige Brenn- und Treibstoffe sowie andere wassergefährdende Flüssigkeiten
 
 dürfen nicht an Stellen umgepumpt werden, wo sie leicht in ein ober- oder unterirdisches Gewässer oder unmittelbar in die Kanalisation fliessen könnten. Werden
@@ -278,7 +277,6 @@ Auskunftspflicht
 Die unter den Geltungsbereich dieser Verordnung fallenden Personen haben der
 Vollzugsbehörde alle notwendigen Auskünfte zum Vollzug dieser Verordnung und
 für die Kontrollen zu erteilen; sie haben ihr durch Zutritt zum Betrieb die notwendigen Untersuchungen zu ermöglichen.
-
 11
 12
 13
@@ -300,13 +298,12 @@ Art. 1714
 
 Meldungen von Verstössen und Zusammenarbeit mit der EU
 
-Das Meldewesen und die Zusammenarbeit mit der EU richten sich nach der Strassenverkehrskontrollverordnung vom 28. März 200715.
+Das Meldewesen und die Zusammenarbeit mit der EU richten sich nach der Strassenverkehrskontrollverordnung vom 28. März 200715 (SKV).
 Art. 1816
 
 Meldungen zu statistischen Zwecken
 
-Die Berichterstattung erfolgt nach der Strassenverkehrskontrollverordnung vom
-28. März 200717.
+Die Berichterstattung erfolgt nach SKV17.
 
 3. Abschnitt: Strafbestimmungen
 Art. 19
@@ -436,9 +433,9 @@ Art. 25
 Vollzug
 
 1 Die kantonalen Behörden sorgen für die Durchführung dieser Verordnung.
-2 Die Gefahrgutkontrolle auf der Strasse und in den Betrieben richtet sich nach der
+2 Die Gefahrgutkontrolle auf der Strasse und in den Betrieben richtet sich nach
 
-Strassenverkehrskontrollverordnung vom 28. März 200720.21
+SKV20.21
 3 Für die Genehmigung von Verpackungen, Druckgefässen, Tanks und ihrer Einrich-
 
 tungen sowie des Versands radioaktiver Stoffe sind folgende Behörden, Prüfstellen
@@ -448,11 +445,7 @@ a.
 für periodische Prüfungen von Gefässen für Acetylen:
 der Schweizerische Verein für Schweisstechnik (SVS) in Basel;
 
-b.
-
-für Versandstückmuster und den Versand radioaktiver Stoffe:
-die Hauptabteilung für die Sicherheit der Kernanlagen (HSK) in VilligenHSK;
-
+b.22 für Versandstückmuster und den Versand radioaktiver Stoffe: das Eidgenössische Nuklearsicherheitsinspektorat (ENSI);
 c.
 
 für alle übrigen Fälle: das Eidgenössische Gefahrgutinspektorat (EGI) in
@@ -461,14 +454,14 @@ diesem im Einvernehmen mit dem Bundesamt bezeichneter Sachverständiger.
 
 4 Bei den jährlich vorgeschriebenen Kontrollen für Fahrzeuge, die gefährliche Güter
 
-befördern (vgl. Art. 33 VTS22), werden Tanks, die auf dem Fahrzeug dauerhaft
+befördern (vgl. Art. 33 VTS23), werden Tanks, die auf dem Fahrzeug dauerhaft
 befestigt sind, sowie ihre Ausrüstung einer Sichtkontrolle unterzogen.
 Art. 26
 
 Meldungen über Ereignisse mit gefährlichen Gütern
 
 Meldungen über Ereignisse mit gefährlichen Gütern leiten die Kantone an das Bundesamt weiter.
-Art. 2723
+Art. 2724
 Art. 28
 
 Anpassungen und Weisungen
@@ -482,10 +475,13 @@ Umwelt, Verkehr, Energie und Kommunikation (Departement) erlassen und geändert 
 21
 22
 23
+24
 
 SR 741.013
 Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 2189).
+Fassung gemäss Anhang Ziff. 18 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 SR 741.41
 Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 2189).
@@ -501,38 +497,38 @@ Art. 29
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 17. April 198524 über die Beförderung gefährlicher Güter auf
+1 Die Verordnung vom 17. April 198525 über die Beförderung gefährlicher Güter auf
 
 der Strasse wird aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Ordnungsbussenverordnung vom 4. März 199625
+1. Ordnungsbussenverordnung vom 4. März 199626
 Anhang 1 Ziff. 104 und 105
-...
-2. Verordnung vom 19. Juni 199526 über die technischen Anforderungen
+…
+2. Verordnung vom 19. Juni 199527 über die technischen Anforderungen
 an Strassenfahrzeuge
 Art. 1 Abs. 4
-...
+…
 Art. 3 Abs. 3 Bst. r
-...
-3. Verordnung vom 19. Juni 199527 über Gebühren des Bundesamtes
+…
+3. Verordnung vom 19. Juni 199528 über Gebühren des Bundesamtes
 für Strassen im Bereich der Strassenverkehrsgesetzgebung
 Anhang 1 Ziff. 3
-...
-4. Verkehrsversicherungsverordnung vom 20. November 195928
+…
+4. Verkehrsversicherungsverordnung vom 20. November 195929
 Art. 12 Abs. 1
-...
-5. Verordnung vom 19. Juni 199529 über die Typengenehmigung
+…
+5. Verordnung vom 19. Juni 199530 über die Typengenehmigung
 von Strassenfahrzeugen
 Anhang 1, Ziffer 2.3, 7. Lemma
 Aufgehoben
 
-24
 25
 26
 27
 28
 29
+30
 
 8
 
@@ -540,7 +536,8 @@ Aufgehoben
 4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II, 2002 1183]
 SR 741.031. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 741.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.091. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1995 3991, 1998 1796 Art. 1 Ziff. 3, 2002 4212 Art. 29 Abs. 2 Ziff. 3, 2003 3369,
+2006 1673 4705 Ziff. II 61. AS 2007 5773 Art. 9].
 SR 741.31. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 741.511
 
@@ -548,15 +545,15 @@ Beförderung gefährlicher Güter auf der Strasse
 
 741.621
 
-6. Verordnung vom 15. Juni 200130 über Gefahrgutbeauftragte für
+6. Verordnung vom 15. Juni 200131 über Gefahrgutbeauftragte für
 die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässer
 Art. 3 Bst. b
-...
+…
 Art. 30
 
 Übergangsbestimmung
 
-Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1531 der Verordnung vom 17. April 198532 über die Beförderung gefährlicher Güter auf der Strasse
+Einträge in Fahrzeugausweise von Tankfahrzeugen nach Artikel 1532 der Verordnung vom 17. April 198533 über die Beförderung gefährlicher Güter auf der Strasse
 ersetzen bis zum nächsten Halterwechsel oder bis zur nächsten Fahrzeugprüfung die
 gemäss ADR geforderte Zulassungsbescheinigung.
 Art. 31
@@ -565,9 +562,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-30
 31
 32
+33
 
 SR 741.622. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 AS 1994 3006
@@ -579,27 +576,27 @@ AS 1994 3006
 
 Strassenverkehr
 
-Anhang 133
-Anhang 234
-Anhang 335
-
-33
+Anhang 134
+Anhang 235
+Anhang 336
 
 34
 
 35
+
+36
 
 10
 
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen
-werden (siehe AS 2002 4224, 2005 2351, 2006 4905).
+werden (siehe AS 2002 4224, 2005 2351, 2006 4905, 2008 5087).
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen
-werden (siehe AS 2002 4224, 2005 2351, 2006 4905, 2007 6829).
+werden (siehe AS 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087).
 Dieser Anhang und seine Änderungen werden weder in der AS noch in der SR
 veröffentlicht. Separatdrucke können beim Bundesamt für Bauten und Logistik (BBL),
 Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, bezogen
-werden (siehe AS 2002 4224).
+werden (siehe AS 2002 4224, 2008 5087).
