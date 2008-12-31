@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/53234/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/53237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -561,7 +561,7 @@ Funktions- und ausserordentlichen Zulagen.
 
 Lohn
 
-1 Der Kantonsrat 2a legt in der Besoldungsordnung die Lohnklassen und deren Mindest- und Höchstansätze
+1 Der Kantonsrat 3 legt in der Besoldungsordnung die Lohnklassen und deren Mindest- und Höchstansätze
 
 fest. Er ordnet den Lohnklassen die Funktionsgruppen zu.
 
@@ -582,7 +582,7 @@ die vorläufige Einreihung für ein Jahr vor.
 
 für die lineare und die individuelle Lohnentwicklung eine Quote festlegen.
 
-6 Der Regierungsrat erstattet dem Kantonsrat 2a im Rahmen des Voranschlags regelmässig Bericht und
+6 Der Regierungsrat erstattet dem Kantonsrat 3 im Rahmen des Voranschlags regelmässig Bericht und
 
 Antrag zur Anpassung der Besoldungsordnung an die Reallohnentwicklung, wenn sich aus der Lohn- und
 Gehaltserhebung der zuständigen Bundesstelle wesentliche Veränderungen ergeben.
@@ -629,7 +629,7 @@ regeln.
 § 37
 1 Die Angestellten haben Anspruch auf Geburts-, Kinder- und Ausbildungszulagen gemäss dem Gesetz über
 
-die Familienzulagen 3 .
+die Familienzulagen 4 .
 
 2 Der Regierungsrat regelt eine besondere Sozialzulage.
 
@@ -887,13 +887,13 @@ Personalförderung
 Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die
 Weiterbildung der Angestellten.
 
-2. Dienststelle Personal 3a
+2. Dienststelle Personal 5
 
 § 59
 
 Aufgaben
 
-1 Die Dienststelle Personal 3a betreut als Stabsstelle das Personalwesen des Kantons.
+1 Die Dienststelle Personal 5 betreut als Stabsstelle das Personalwesen des Kantons.
 
 2 Sie wirkt im Rahmen ihrer Befugnisse auf die rechtsgleiche Anwendung des Personalrechts hin.
 
@@ -982,7 +982,7 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 ist Luzern.
 
-2 Alle nach dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 4
+2 Alle nach dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 6
 
 obligatorisch versicherten Angestellten sind verpflichtet, der Kasse beizutreten. Der Regierungsrat kann
 weitere Angestellte zum Beitritt verpflichten und in besonderen Fällen Angestellte bei anderen
@@ -997,7 +997,7 @@ Vorsorgeeinrichtungen versichern.
 
 Versicherung gegen Unfall und Berufskrankheiten
 
-1 Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) 5
+1 Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) 7
 
 gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten versichert.
 
@@ -1019,7 +1019,7 @@ Grundsatz
 
 1 Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die
 
-Verwaltungsrechtspflege 6 anzuwenden.
+Verwaltungsrechtspflege 8 anzuwenden.
 
 2 Die Angestellten sind vor Erlass eines sie belastenden Entscheids, insbesondere bei Kündigung und
 
@@ -1043,7 +1043,7 @@ ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
 d. die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die
 Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen
 beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen
-Schulen des Kantons. 6a
+Schulen des Kantons 9 .
 § 67
 
 Zuständige Behörde für die übrigen personalrechtlichen Entscheide
@@ -1063,22 +1063,11 @@ oberste Dienstaufsichtsbehörde, gilt Absatz 2.
 
 3. Rechtsschutz
 
-§ 68
+§ 68 10
 
 Grundsatz
 
-1 Personalrechtliche Entscheide sind anfechtbar. Gegen den Beschwerdeentscheid gibt es kein ordentliches
-
-Rechtsmittel.
-
-2 Der Rechtsschutz gegen personalrechtliche Entscheide in Anwendung des Bundesgesetzes über die
-
-Gleichstellung von Mann und Frau vom 24. März 1995 7 richtet sich nach den allgemeinen Bestimmungen
-der Bundesrechtspflege.
-
-3 Weitere bundesrechtliche Vorschriften und die Bestimmungen der Europäischen
-
-Menschenrechtskonvention (EMRK) 8 bleiben vorbehalten.
+Personalrechtliche Entscheide sind nach den Grundsätzen des Verwaltungsrechtspflegegesetzes anfechtbar.
 § 69
 
 Schlichtungsstelle
@@ -1105,7 +1094,8 @@ Verwaltungsgerichtsbeschwerde angefochten werden. Das Verwaltungsgericht überpr
 
 2 Andere personalrechtliche Entscheide können beim Regierungsrat mit Verwaltungsbeschwerde
 
-angefochten werden.
+angefochten werden. Der Beschwerdeentscheid ist mit Verwaltungsgerichtsbeschwerde beim
+Verwaltungsgericht anfechtbar. 11
 § 71
 
 Beschwerde gegen personalrechtliche Entscheide der Gerichtsbehörden
@@ -1162,59 +1152,56 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a.
 
-Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988 9 ,
+Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988 12 ,
 
 b. die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4 und 146 Absatz 1d des
-Erziehungsgesetzes vom 28. Oktober 1953 10 .
+Erziehungsgesetzes vom 28. Oktober 1953 13 .
 § 77
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang 11 geändert:
+Folgende Erlasse werden gemäss Anhang 14 geändert:
 a.
 
-Stimmrechtsgesetz vom 25. Oktober 1988 12 ,
+Stimmrechtsgesetz vom 25. Oktober 1988 15 ,
 
 b. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995
-13
+16
 ,
 c.
 
-Haftungsgesetz vom 13. September 1988 14 ,
+Haftungsgesetz vom 13. September 1988 17 ,
 
-d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 15 ,
-e.
-
-Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom
-
-17. November 1970 16 ,
+d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 18 ,
+e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom
+17. November 1970 19 ,
 f.
 
-Besoldungsordnung für das Staatspersonal vom 29. November 1988 17 ,
+Besoldungsordnung für das Staatspersonal vom 29. November 1988 20 ,
 
 g.
 
-Gemeindegesetz vom 9. Oktober 1962 18 ,
+Gemeindegesetz vom 9. Oktober 1962 21 ,
 
-h. Grundbuch-Gesetz vom 14. Juli 1930 19 ,
+h. Grundbuch-Gesetz vom 14. Juli 1930 22 ,
 i.
 
-Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 20 ,
+Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973 23 ,
 
-k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 21 ,
+k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 24 ,
 l.
 ,
 
-Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998 22
+Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998 25
 
-m. Erziehungsgesetz vom 28. Oktober 1953 23 ,
-n. Gesetz über den Feuerschutz vom 5. November 1957 24 ,
+m. Erziehungsgesetz vom 28. Oktober 1953 26 ,
+n. Gesetz über den Feuerschutz vom 5. November 1957 27 ,
 o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7.
-September 1992 25 ,
+September 1992 28 ,
 p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992
-26
+29
 ,
-q. Sozialhilfegesetz vom 24. Oktober 1989 27 .
+q. Sozialhilfegesetz vom 24. Oktober 1989 30 .
 § 78
 
 Beamte und Beamtinnen
@@ -1250,14 +1237,13 @@ sind.
 2 Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die
 
 bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
-
 § 82
 
 Inkrafttreten
 
-1 Der Regierungsrat bestimmt das Inkrafttreten. 28
+1 Der Regierungsrat bestimmt das Inkrafttreten. 31
 
-2 Das Gesetz unterliegt dem fakultativen Referendum. 29
+2 Das Gesetz unterliegt dem fakultativen Referendum. 32
 
 Luzern, 26. Juni 2001
 
@@ -1267,46 +1253,46 @@ Der Staatsschreiber: Viktor Baumeler
 
 * K 2001 1707 und G 2002 305; Abkürzung PG
 1 GR 2001 429
-2 Fassung gemäss dem Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
-2a Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 63 die Bezeichnung
+2 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
+3 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 32 und 63 die Bezeichnung
 «Grosser Rat» durch «Kantonsrat» ersetzt.
-3 SRL Nr. 885
-3a Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+4 SRL Nr. 885
+5 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle
 Personal» ersetzt.
-4 SR 831.40
-5 SR 832.20
-6 SRL Nr. 40
-6a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-7 SR 151.1
-8 SR 0.101
-9 K 1988 1257 und G 1988 163 (SRL Nr. 51)
-10 SRL Nr. 400
-11 Die Erlassänderungen, die der Grosse Rat am 26. Juni 2001 zusammen mit dem Personalgesetz beschlossen hat, bilden gemäss § 77
+6 SR 831.40
+7 SR 832.20
+8 SRL Nr. 40. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+10 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+11 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+12 K 1988 1257 und G 1988 163 (SRL Nr. 51)
+13 SRL Nr. 400
+14 Die Erlassänderungen, die der Grosse Rat am 26. Juni 2001 zusammen mit dem Personalgesetz beschlossen hat, bilden gemäss § 77
 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung
 veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
-12 SRL Nr. 10
-13 SRL Nr. 20
-14 SRL Nr. 23
-15 SRL Nr. 40
-16 SRL Nr. 50
-17 SRL Nr. 73
-18 SRL Nr. 150
-19 SRL Nr. 225
-20 SRL Nr. 255
-21 SRL Nr. 260
-22 SRL Nr. 278
+15 SRL Nr. 10
+16 SRL Nr. 20
+17 SRL Nr. 23
+18 SRL Nr. 40
+19 SRL Nr. 50
+20 SRL Nr. 73
+21 SRL Nr. 150
+22 SRL Nr. 225
+23 SRL Nr. 255
+24 SRL Nr. 260
+25 SRL Nr. 278
 
-23 SRL Nr. 400
-24 SRL Nr. 740
-25 SRL Nr. 880
-26 SRL Nr. 882
-27 SRL Nr. 892
-28 Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl.
+26 SRL Nr. 400
+27 SRL Nr. 740
+28 SRL Nr. 880
+29 SRL Nr. 882
+30 SRL Nr. 892
+31 Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl.
 Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen
 der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und
 Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
-29 Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
+32 Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
 
 Tabelle der Änderungen des Gesetzes über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001 (G 2002 305)
 Nr. der
@@ -1331,22 +1317,29 @@ Art der
 
 1.
 2.
+3.
 
+Änderung
 Änderung
 Änderung
 
 11. 3. 06
 19. 3. 07
+16. 6. 08
 
 K 2006 2129
 K 2007 740
+K 2008 1660
 
 G 2007 95
 G 2007 108
+G 2008 333
 
 §1
 § 66
+§§ 68, 70
 
+geändert
 geändert
 geändert
 
