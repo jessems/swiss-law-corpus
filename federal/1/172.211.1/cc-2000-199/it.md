@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/199"
 title: "Ordinanza del 29 marzo 2000 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE)"
 short: "OOrg-DFAE"
 lang: "it"
-version: "2006-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20060901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20060901-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ degli affari esteri
 172.211.1
 
 (OOrg-DFAE)
-del 29 marzo 2000 (Stato 4 luglio 2006)
+del 29 marzo 2000 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -125,12 +125,6 @@ Sezione 1: Segreteria generale
 Art. 54
 La Segreteria generale svolge le funzioni di cui all’articolo 42 LOGA e adempie
 segnatamente i seguenti compiti principali:
-
-3
-4
-
-2
-
 a.
 
 sostiene il capo del Dipartimento nella direzione del Dipartimento e nella
@@ -140,21 +134,30 @@ b.
 
 è incaricata della strategia, della pianificazione, del controlling e del coordinamento a livello dipartimentale;
 
-c.
+c.5 svolge gli incarichi conferiti al Dipartimento ai sensi della legislazione sulla
+comunicazione dell’immagine nazionale; in particolare, trasmette
+informazioni all’interno e all’esterno del Paese sulla politica estera della
+3
+4
+5
 
-informa all’interno e all’estero sulla politica estera della Svizzera;
-
-d.
-
-esercita la vigilanza sulla gestione diplomatica e consolare delle rappresentanze svizzere all’estero;
+2
 
 Introdotta dal n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 2056).
 Nuovo testo giusta il n. I dell’O del 10 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1155).
+Nuovo testo giusta l'art. 8 n. 2 dell'O del 12 dic. 2008 sulla comunicazione dell’immagine
+nazionale, in vigore dal 1° gen. 2009 (RS 194.11).
 
 Organizzazione del DFAE
 
 172.211.1
+
+Svizzera, promuove l’immagine nazionale all’estero e coordina le sue attività con quelle che altri uffici, interni o esterni alla Confederazione, svolgono
+in questo ambito;
+d.
+
+esercita la vigilanza sulla gestione diplomatica e consolare delle rappresentanze svizzere all’estero;
 
 e.
 
@@ -200,15 +203,13 @@ sviluppa strategie e concetti di politica estera;
 
 b.
 
-promuove l’immagine della Svizzera all’estero e coordina le relative attività;
+...6
 
 c.
 
 gestisce il servizio del protocollo;
 
-d.5
-
-elabora, d’intesa con i dipartimenti competenti, la politica internazionale di
+d.7 elabora, d’intesa con i dipartimenti competenti, la politica internazionale di
 sicurezza e di disarmo.
 
 Sezione 3: Uffici
@@ -219,8 +220,19 @@ Direzione politica
 1 La Direzione politica persegue, sotto la direzione del Segretario di Stato, i seguenti
 
 obiettivi:
+6
+7
 
-5
+Abrogata dall'art. 8 n. 2 dell'O del 12 dic. 2008 sulla comunicazione dell’immagine
+nazionale, con effetto dal 1° gen. 2009 (RS 194.11).
+Abrogata dal n. I dell’O del 10 apr. 2002 (RU 2002 1155). Nuovo testo giusta il n. I
+dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 2056).
+
+3
+
+172.211.1
+
+Cancelleria federale e Dipartimenti federali
 
 a.
 
@@ -235,15 +247,7 @@ c.
 
 garantisce la coerenza della posizione svizzera nei confronti delle organizzazioni e degli organismi internazionali;
 
-Abrogata dal n. I dell’O del 10 apr. 2002 (RU 2002 1155). Nuovo testo giusta il n. I
-dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 2056).
-
-3
-
-172.211.1
 d.
-
-Cancelleria federale e Dipartimenti federali
 
 assicura in collaborazione con i dipartimenti competenti, il coordinamento in
 materia di politica estera nei settori della politica delle migrazioni, della
@@ -259,7 +263,7 @@ unità amministrative, in virtù di disposizioni speciali, trattano direttamente
 con le rappresentanze svizzere all’estero. Essa impartisce alle rappresentanze
 svizzere all’estero le istruzioni necessarie;
 
-b.6 attua, d’intesa con i dipartimenti competenti, provvedimenti e interventi di
+b.8 attua, d’intesa con i dipartimenti competenti, provvedimenti e interventi di
 politica di pace al fine di tutelare i diritti dell’uomo e la democrazia e tratta
 questioni relative alla politica delle sanzioni;
 c.
@@ -292,11 +296,19 @@ LOGA.
 rio di Stato del DFE e rappresenta il servizio per l’Unione europea (servizio UE)
 della Direzione politica del Dipartimento e del Segretariato di Stato dell’economia
 (SECO) del DFE.
-3 Esso svolge le seguenti funzioni:
 
-6
+8
 
 4
+
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002
+(RU 2002 2056).
+
+Organizzazione del DFAE
+
+172.211.1
+
+3 Esso svolge le seguenti funzioni:
 
 a.
 
@@ -307,13 +319,6 @@ b.
 
 si occupa della preparazione e della negoziazione di trattati con l’UE in collaborazione con gli uffici competenti in materia e coordina l’esecuzione e
 l’ulteriore sviluppo dei trattati;
-
-Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002
-(RU 2002 2056).
-
-Organizzazione del DFAE
-
-172.211.1
 
 c.
 
@@ -379,7 +384,6 @@ tratta inoltre i seguenti settori di compiti:
 fatte salve le competenze dell’Ufficio federale di giustizia nell’ambito
 della verifica della compatibilità del diritto svizzero con il diritto europeo,
 5. la navigazione renana e marittima.
-
 5
 
 172.211.1
@@ -391,8 +395,8 @@ Direzione dello sviluppo e della cooperazione
 
 1 La Direzione dello sviluppo e della cooperazione (DSC) persegue gli obiettivi fis-
 
-sati nella legge federale del 19 marzo 19767 sulla cooperazione allo sviluppo e
-l’aiuto umanitario internazionali nonché nel decreto federale del 24 marzo 19958
+sati nella legge federale del 19 marzo 19769 sulla cooperazione allo sviluppo e
+l’aiuto umanitario internazionali nonché nel decreto federale del 24 marzo 199510
 concernente la cooperazione con gli Stati dell’Europa dell’Est.
 2 Nel perseguire questi obiettivi, essa svolge insieme al SECO le seguenti funzioni:
 
@@ -408,7 +412,7 @@ Stati dell’Europa dell’Est.
 3 Essa è inoltre responsabile dell’aiuto umanitario della Confederazione e dell’aiuto
 
 in caso di catastrofe all’estero.
-Art. 10a9
+Art. 10a11
 
 Direzione delle risorse e rete esterna
 
@@ -444,9 +448,9 @@ comunicazione e il coordinamento tra la rete esterna e la Centrale.
 
 non siano delegate ad altre Direzioni:
 
-7
-8
 9
+10
+11
 
 6
 
@@ -463,7 +467,8 @@ c.
 provvede a prestazioni consolari efficienti e rispettose degli utenti;
 
 RS 974.0
-RS 974.1
+[RU 1998 868, 2000 1915 all. n. 3. RU 2007 2387 art. 20]. Ora la LF del 24 mar. 2006
+(RS 974.1).
 Introdotto dal n. I dell’O del 10 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1155).
 
 Organizzazione del DFAE
@@ -493,7 +498,7 @@ a profitto o su mandato della Confederazione:
 economiche,
 2. prestazioni di servizi nell’ambito dell’esecuzione dell’allontanamento e
 dell’espulsione di stranieri,
-3. prestazioni di servizi nell’ambito dell’organizzazione di conferenze.10
+3. prestazioni di servizi nell’ambito dell’organizzazione di conferenze.12
 
 Sezione 4: Rappresentanze svizzere all’estero
 Art. 11
@@ -512,10 +517,10 @@ dirette con le autorità e gli uffici esteri.
 4 Nell’ambito della loro competenza, forniscono i necessari servizi consolari.
 5 Sono sottoposte alla Direzione politica, ad eccezione delle funzioni della Direzione
 
-delle risorse e dalla rete esterna di cui nell’articolo 10a.11
+delle risorse e dalla rete esterna di cui nell’articolo 10a.13
 
-10
-11
+12
+13
 
 Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° set. 2006
 (RU 2006 2625).
@@ -533,11 +538,11 @@ Art. 12
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 9 maggio 197912 sui compiti dei dipartimenti, dei gruppi e degli
+1. L’ordinanza del 9 maggio 197914 sui compiti dei dipartimenti, dei gruppi e degli
 uffici è modificata come segue:
 Art. 2 e 3
 Abrogati
-2. L’ordinanza del 28 marzo 199013 sulla delega di competenze è modificata come
+2. L’ordinanza del 28 marzo 199015 sulla delega di competenze è modificata come
 segue:
 Art. 3, 4, 4a, 27 e 28
 Abrogati
@@ -547,9 +552,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2000.
 
-12
+14
 
-13
+15
 
 8
 

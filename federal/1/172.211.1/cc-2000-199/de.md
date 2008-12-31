@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/199"
 title: "Organisationsverordnung vom 29. März 2000 für das Eidgenössische Departement für auswärtige Angelegenheiten (OV-EDA)"
 short: "OV-EDA"
 lang: "de"
-version: "2006-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20060901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20060901-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für auswärtige Angelegenheiten
 172.211.1
 
 (OV-EDA)
-vom 29. März 2000 (Stand am 4. Juli 2006)
+vom 29. März 2000 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -149,13 +149,12 @@ b.
 
 172.211.1
 
-Es ist zuständig für die Strategie, die Planung, das Controlling und die
-Koordination auf Departementsstufe.
+Es ist zuständig für die Strategie, die Planung, das Controlling und die Koordination auf Departementsstufe.
 
-c.
-
-Es informiert im In- und Ausland über die Aussenpolitik der Schweiz.
-
+c.5 Es erfüllt die Aufgaben, die dem Departement durch die Gesetzgebung über
+die Landeskommunikation übertragen werden; namentlich informiert es im
+In- und Ausland über die Aussenpolitik der Schweiz, fördert das Ansehen
+der Schweiz im Ausland und koordiniert seine Tätigkeiten mit entsprechenden Tätigkeiten anderer bundesinterner oder -externer Stellen.
 d.
 
 Es übt die Aufsicht über die diplomatische und konsularische Geschäftsführung der schweizerischen Vertretungen im Ausland aus.
@@ -193,8 +192,7 @@ nach aussen;
 
 c.
 
-hat in Vertretung der Vorsteherin oder des Vorstehers des Departements
-umfassende Weisungsbefugnisse gegenüber den Direktorinnen und Direktoren;
+hat in Vertretung der Vorsteherin oder des Vorstehers des Departements umfassende Weisungsbefugnisse gegenüber den Direktorinnen und Direktoren;
 
 d.
 
@@ -204,6 +202,7 @@ und zwischen den Departementen.
 3 Das Staatssekretariat nimmt darüber hinaus folgende Funktionen wahr:
 
 5
+6
 
 a.
 
@@ -211,18 +210,16 @@ Es entwickelt aussenpolitische Strategien und Konzepte.
 
 b.
 
-Es fördert das Ansehen der Schweiz im Ausland und koordiniert entsprechende Aktivitäten.
+…6
 
 c.
 
 Es nimmt den Protokolldienst wahr.
 
-d.5
-
-In Absprache mit den zuständigen Departementen erarbeitet es die internationale Sicherheitspolitik und die Abrüstungspolitik.
-
-Aufgehoben durch Ziff. I der V vom 10. April 2002 (AS 2002 1155). Fassung gemäss
-Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2056).
+Fassung gemäss Art. 8 Ziff. 2 der Landeskommunikationsverordnung vom 12. Dez. 2008,
+in Kraft seit 1. Jan. 2009 (SR 194.11).
+Aufgehoben durch Art. 8 Ziff. 2 der Landeskommunikationsverordnung vom 12. Dez.
+2008, mit Wirkung seit 1. Jan. 2009 (SR 194.11).
 
 3
 
@@ -230,12 +227,16 @@ Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2056).
 
 Bundeskanzlei und eidgenössische Departemente
 
+d.7 In Absprache mit den zuständigen Departementen erarbeitet es die internationale Sicherheitspolitik und die Abrüstungspolitik.
+
 3. Abschnitt: Die Ämter
 Art. 7
 
 Die Politische Direktion
 
-1 Die Politische Direktion verfolgt unter Leitung der Staatssekretärin oder des
+1 Die
+
+Politische Direktion verfolgt unter Leitung der Staatssekretärin oder des
 Staatssekretärs folgende Ziele:
 a.
 
@@ -252,8 +253,7 @@ Sie stellt die Kohärenz der schweizerischen Haltung gegenüber internationalen 
 
 d.
 
-Sie stellt, in Zusammenarbeit mit den zuständigen Departementen, die aussenpolitische Koordination in den Bereichen Migrations-, Wirtschafts-,
-Finanzplatz-, Umwelt-, Wissenschafts- und Kulturpolitik sicher.
+Sie stellt, in Zusammenarbeit mit den zuständigen Departementen, die aussenpolitische Koordination in den Bereichen Migrations-, Wirtschafts-, Finanzplatz-, Umwelt-, Wissenschafts- und Kulturpolitik sicher.
 
 2 Zur Verfolgung dieser Ziele nimmt die Politische Direktion folgende Funktionen
 
@@ -265,9 +265,15 @@ Vorbehalt derjenigen Geschäftsbereiche, in denen die Verwaltungseinheiten
 auf Grund spezieller Regelungen direkt mit den schweizerischen Vertretungen im Ausland verkehren. Sie erteilt den schweizerischen Vertretungen im
 Ausland die entsprechenden Weisungen.
 
-b.6 In Absprache mit den zuständigen Departementen setzt sie friedenspolitische
+b.8 In Absprache mit den zuständigen Departementen setzt sie friedenspolitische
 Massnahmen und Interventionen zum Schutz der Menschenrechte und der
 Demokratie um und bearbeitet sie Fragen der Sanktionenpolitik;
+
+7
+8
+
+4
+
 c.
 
 Sie wirkt in internationalen Organisationen und Gremien, wo die Federführung bei anderen Departementen liegt, bei der Bearbeitung politischer,
@@ -281,25 +287,22 @@ Gastland internationaler Organisationen sowie der Präsenz von Schweizerinnen un
 e.
 
 Sie betreut konsularische Schutzfälle sowie Belange der Auslandschweizerinnen und Auslandschweizer unter Vorbehalt der Zuständigkeit des Eidgenössischen Justiz- und Polizeidepartements im Bereich der Auslandschweizerfürsorge und der internationalen Kindsentführungen.
+Aufgehoben durch Ziff. I der V vom 10. April 2002 (AS 2002 1155). Fassung gemäss
+Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2056).
+Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2056).
+
+Organisationsverordnung für das EDA
 
 Art. 8
+
+172.211.1
 
 Das Integrationsbüro
 
 1 Das Integrationsbüro ist das Kompetenzzentrum des Bundes für Fragen der euro-
 
 päischen Integration und in diesem Bereich im Sinne von Artikel 55 RVOG gemeinsames ständiges Koordinationsorgan des Departements und des EVD.
-6
-
-4
-
-Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 2056).
-
-Organisationsverordnung für das EDA
-
-172.211.1
-
 2 Es ist unmittelbar den Staatssekretärinnen oder Staatssekretären des Departements
 
 und des EVD unterstellt und bildet den Dienst für die Europäische Union (EUDienst) der Politischen Direktion des Departements und des Staatssekretariats für
@@ -357,8 +360,7 @@ Sie berät den Bundesrat rechtlich bei der Führung seiner Aussenpolitik.
 
 b.
 
-Sie wirkt bei der Erarbeitung des Völkerrechts mit, namentlich bei Verhandlungen, beim Abschluss und bei der Umsetzung von internationalen
-Verträgen.
+Sie wirkt bei der Erarbeitung des Völkerrechts mit, namentlich bei Verhandlungen, beim Abschluss und bei der Umsetzung von internationalen Verträgen.
 
 c.
 
@@ -367,39 +369,32 @@ und namentlich die Beziehungen zum Fürstentum Liechtenstein.
 
 d.
 
-Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die
-dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
+Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
+5
 
+172.211.1
 e.
+
+Bundeskanzlei und eidgenössische Departemente
 
 Sie bearbeitet überdies folgende Aufgabenbereiche:
 1. Menschenrechte unter Berücksichtigung der Zuständigkeiten anderer
 Departemente,
 2. humanitäres Völkerrecht,
-5
-
-172.211.1
-
-Bundeskanzlei und eidgenössische Departemente
-
-3.
-4.
-
-internationale Sicherheit und Neutralität,
-Europarecht in Zusammenarbeit mit dem Integrationsbüro, unter Vorbehalt der Zuständigkeiten des Bundesamtes für Justiz im Bereich der
+3. internationale Sicherheit und Neutralität,
+4. Europarecht in Zusammenarbeit mit dem Integrationsbüro, unter Vorbehalt der Zuständigkeiten des Bundesamtes für Justiz im Bereich der
 Überprüfung des schweizerischen Rechts auf seine Übereinstimmung
 mit dem Europarecht,
-Rhein- und Seeschifffahrt.
+5. Rhein- und Seeschifffahrt.
 
-5.
 Art. 10
 
 Die Direktion für Entwicklung und Zusammenarbeit
 
 1 Die Direktion für Entwicklung und Zusammenarbeit (DEZA) verfolgt die im Bun-
 
-desgesetz vom 19. März 19767 über die internationale Entwicklungszusammenarbeit
-und humanitäre Hilfe sowie die im Bundesbeschluss vom 24. März 19958 über die
+desgesetz vom 19. März 19769 über die internationale Entwicklungszusammenarbeit
+und humanitäre Hilfe sowie die im Bundesbeschluss vom 24. März 199510 über die
 Zusammenarbeit mit den Staaten Osteuropas festgelegten Ziele.
 2 Bei der Verfolgung dieser Ziele nimmt sie zusammen mit dem SECO folgende
 
@@ -410,33 +405,30 @@ Sie gestaltet die Entwicklungspolitik des Bundes.
 
 b.
 
-Sie vollzieht die internationale Entwicklungszusammenarbeit sowie die
-Zusammenarbeit mit den Staaten Osteuropas.
+Sie vollzieht die internationale Entwicklungszusammenarbeit sowie die Zusammenarbeit mit den Staaten Osteuropas.
 
 3 Sie ist verantwortlich für die humanitäre Hilfe des Bundes einschliesslich der
 
 Katastrophenhilfe im Ausland.
-Art. 10a9
+Art. 10a11
 
 Direktion für Ressourcen und Aussennetz
 
 1 Die Direktion für Ressourcen und Aussennetz ist verantwortlich für die Sicherstel-
 
-lung und Steuerung der Ressourcen und stellt die für eine ergebnisorientierte
-Betriebsführung erforderlichen Dienstleistungen auf Stufe Departement und insbesondere auch bei den schweizerischen Vertretungen im Ausland sicher.
+lung und Steuerung der Ressourcen und stellt die für eine ergebnisorientierte Betriebsführung erforderlichen Dienstleistungen auf Stufe Departement und insbesondere auch bei den schweizerischen Vertretungen im Ausland sicher.
 2 Sie verfolgt dabei folgende Ziele:
 
-7
-8
 9
+10
+11
 
 6
 
 a.
 
 Sie unterstützt die Vorsteherin oder den Vorsteher des Departements bei der
-Umsetzung der Ziele des Departements durch den wirksamen Einsatz der
-erforderlichen Ressourcen.
+Umsetzung der Ziele des Departements durch den wirksamen Einsatz der erforderlichen Ressourcen.
 
 b.
 
@@ -444,22 +436,23 @@ Sie unterhält ein Netz von schweizerischen Vertretungen im Ausland, das
 den Bedürfnissen der Aussenpolitik und der Schweizerinnen und Schweizer
 im Ausland angepasst ist.
 
+SR 974.0
+[AS 1998 868, 2000 1915 Anhang Ziff. 3. AS 2007 2387 Art. 20]. Heute: das BG vom
+24. März 2006 (SR 974.1).
+Eingefügt durch Ziff. I der V vom 10. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1155).
+
+Organisationsverordnung für das EDA
+
+172.211.1
+
 c.
 
 Sie schafft die Voraussetzungen für eine ergebnisorientierte und wirtschaftliche Betriebsführung in den schweizerischen Vertretungen im Ausland
 durch die Erbringung geeigneter Dienstleistungen und die Bereitstellung der
 nötigen Führungs- und Controllinginstrumente.
 
-SR 974.0
-SR 974.1
-Eingefügt durch Ziff. I der V vom 10. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1155).
-
-Organisationsverordnung für das EDA
-
 d.
-
-172.211.1
 
 Sie unterstützt die schweizerischen Vertretungen im Ausland bei der Erfüllung ihrer Aufgaben und stellt durch Logistik- und Informatikdienstleistungen die Kommunikation und Koordination zwischen dem Aussennetz und
 der Zentrale sicher.
@@ -502,20 +495,14 @@ Bundes:
 1. weltweite Reisedienstleistungen und Sicherstellung günstiger Reisekonditionen,
 2. Dienstleistungen im Zusammenhang mit dem Vollzug der Weg- und
 Ausweisung von ausländischen Personen,
-3. Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.10
+3. Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.12
 
 4. Abschnitt: Die schweizerischen Vertretungen im Ausland
 Art. 11
 1 Die schweizerischen Vertretungen im Ausland nehmen die Interessen der Schweiz
 
 in den Empfangsstaaten und bei den internationalen Organisationen wahr und erstatten an die zuständige Stelle in der Schweiz Bericht.
-2 Sie setzen sich für die Interessen der Schweiz ein und stellen im Ausland die
-
-Kohärenz der Aussenpolitik sicher.
-3 Sie besorgen oder vermitteln den Geschäftsverkehr zwischen staatlichen Stellen
-
-der Schweiz und des Auslandes unter Vorbehalt derjenigen Geschäftsbereiche, in
-10
+12
 
 Fassung gemäss Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Sept. 2006
 (AS 2006 2625).
@@ -526,6 +513,12 @@ Fassung gemäss Ziff. I der V vom 24. Mai 2006, in Kraft seit 1. Sept. 2006
 
 Bundeskanzlei und eidgenössische Departemente
 
+2 Sie setzen sich für die Interessen der Schweiz ein und stellen im Ausland die
+
+Kohärenz der Aussenpolitik sicher.
+3 Sie besorgen oder vermitteln den Geschäftsverkehr zwischen staatlichen Stellen
+
+der Schweiz und des Auslandes unter Vorbehalt derjenigen Geschäftsbereiche, in
 denen die staatlichen Stellen der Schweiz auf Grund spezialrechtlicher Regelungen
 oder auf Grund besonderer Vereinbarung mit dem Departement zum direkten Verkehr mit den ausländischen Behörden und Amtsstellen ermächtigt sind.
 4 Sie erbringen im Rahmen ihrer Zuständigkeit die nötigen konsularischen Dienst-
@@ -533,18 +526,18 @@ oder auf Grund besonderer Vereinbarung mit dem Departement zum direkten Verkehr 
 leistungen.
 5 Sie sind, unter Vorbehalt der Funktionen der Direktion für Ressourcen und Aus-
 
-sennetz nach Artikel 10a, der Politischen Direktion unterstellt.11
+sennetz nach Artikel 10a, der Politischen Direktion unterstellt.13
 
 3. Kapitel: Schlussbestimmungen
 Art. 12
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 9. Mai 197912 über die Aufgaben der Departemente,
+1. Die Verordnung vom 9. Mai 197914 über die Aufgaben der Departemente,
 Gruppen und Ämter wird wie folgt geändert:
 Art. 2 und 3
 Aufgehoben
-2. Die Delegationsverordnung vom 28. März 199013 wird wie folgt geändert:
+2. Die Delegationsverordnung vom 28. März 199015 wird wie folgt geändert:
 Art. 3, 4, 4a, 27 und 28
 Aufgehoben
 Art. 13
@@ -553,10 +546,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2000 in Kraft.
 
-11
-12
-
 13
+14
+
+15
 
 8
 
