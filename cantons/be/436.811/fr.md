@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/113745/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -185,7 +185,7 @@ que pour le rectorat. [Teneur du 12. 3. 2008]
 Art. 13
 Compétences
 1. Engagement
-Les autorités de nomination sont
+Les autorités d'engagement [Teneur du 15. 10. 2008] sont
 a
 
 le conseil de l’école pour le recteur ou la rectrice ainsi que les responsables de département,
@@ -230,9 +230,9 @@ l’objet d’une indemnisation conforme aux dispositions de la législation sur
 même journée, ses déplacements sont comptabilisés comme temps de travail.
 Art. 17
 Résiliation de l’engagement
-L’autorité de nomination ainsi que les enseignants et les enseignantes peuvent résilier l’engagement pour
-la fin d’un semestre, moyennant un préavis de trois mois. Les parties peuvent s’entendre sur un autre
-terme ou délai de préavis.
+L’autorité d'engagement [Teneur du 15. 10. 2008] ainsi que les enseignants et les enseignantes peuvent
+résilier l’engagement pour la fin d’un semestre, moyennant un préavis de trois mois. Les parties peuvent
+s’entendre sur un autre terme ou délai de préavis.
 Art. 18
 Vacances
 Les enseignants et les enseignantes prennent en règle générale leurs vacances en dehors des périodes
@@ -242,9 +242,9 @@ Départ à la retraite
 1 Les enseignants et les enseignantes prennent en règle générale leur retraite au plus tard à la fin du
 
 semestre au cours duquel ils atteignent l’âge de 65 ans.
-2 Dans des cas motivés, l’autorité de nomination peut autoriser un enseignant ou une enseignante à
+2 Dans des cas motivés, l’autorité d'engagement [Teneur du 15. 10. 2008] peut autoriser un enseignant ou
 
-prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l’âge de 65 ans.
+une enseignante à prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l’âge de 65 ans.
 Art. 20
 Exigences
 1 A titre exceptionnel, une personne ne remplissant pas les conditions énoncées à l’article 20, alinéa 1
@@ -278,14 +278,14 @@ participent à la gestion de la Haute école spécialisée bernoise.
 2 Les projets de recherche appliquée et de développement sont axés sur les pôles de recherche et de
 
 formation de la Haute école spécialisée bernoise.
-3 Le mandat est adapté périodiquement.
+3 Le mandat est adapté périodiquement. Le conseil de l’école règle les modalités de détail par voie de
 
+règlement. [Teneur du 17. 12. 2008]
 Art. 22
 Temps de travail
 1 Le temps de travail annuel des enseignants et des enseignantes correspond en principe à celui du
 
 personnel de l’administration cantonale bernoise.
-
 2 Les enseignants et les enseignantes consacrent en règle générale 80 pour cent de leur temps à
 
 l’enseignement et 20 pour cent à la recherche. [Teneur du 28. 6. 2006]
@@ -358,7 +358,6 @@ spécialité en étant déchargé de toute obligation d’enseignement.
 2 La compétence d’accorder des congés de recherche ou de formation à des enseignants ou
 
 enseignantes est dévolue au recteur ou à la rectrice.
-
 3 Un enseignant ou une enseignante ne peut obtenir plus de 18 mois de congé pendant toute la durée de
 
 son engagement à la Haute école spécialisée bernoise.
@@ -434,10 +433,10 @@ Activités annexes dans le domaine de spécialité
 1. Définition
 1 Sont considérées comme activités annexes dans le domaine de spécialité les activités qui s’inscrivent
 
-dans le cadre du mandat prévu dans la décision d’engagement de l’enseignant ou de l’enseignante
-concernée mais qui ne sont pas directement liées à l’accomplissement de ce mandat et qui sont exercées
+dans le cadre du mandat prévu dans le contrat de travail [Teneur du 15. 10. 2008] de l’enseignant ou de
 
-pour l’essentiel par la personne elle-même.
+l’enseignante concernée mais qui ne sont pas directement liées à l’accomplissement de ce mandat et qui
+sont exercées pour l’essentiel par la personne elle-même.
 2 Constituent des activités annexes dans le domaine de spécialité notamment
 
 a
@@ -448,7 +447,8 @@ des mandats d’enseignement pour la formation et la formation continue dans d�
 b
 
 des prestations de services telles que des activités de conseil, des mandats d’administrateur ou
-d’administratrice ou des arbitrages.
+d’administratrice, des mandats dans les conseils de fondation ou des arbitrages. [Teneur du 17.
+12. 2008]
 
 Art. 31
 2. Activités annexes généralement autorisées
@@ -483,15 +483,19 @@ Art. 32
 3. Autorisation
 1 Les autres activités annexes, notamment des mandats permanents en matière de conseil ou de
 
-formation continue ainsi que des mandats d’administrateur ou d’administratrice, sont soumises à
-l’autorisation du recteur ou de la rectrice [Teneur du 12. 3. 2008] . Les demandes en ce sens doivent être
-présentées par la voie de service.
+formation continue ainsi que des mandats d’administrateur ou d’administratrice et des mandats dans les
+conseils de fondation [Teneur du 17. 12. 2008] , sont soumises à l’autorisation du recteur ou de la rectrice
+[Teneur du 12. 3. 2008] . Les demandes en ce sens doivent être présentées par la voie de service.
 2 Si l’activité annexe mobilise durablement et substantiellement la personne intéressée, il y a
 
 généralement lieu de réduire son degré d’occupation en conséquence.
 3 Les personnes travaillant à temps partiel ne sont pas soumises aux présentes dispositions pour autant
 
 que leurs activités annexes se déroulent en dehors du temps de travail prévu par l’engagement.
+4 Les activités annexes ne peuvent pas être exercées au nom de la Haute école spécialisée bernoise.
+
+[Introduit le 17. 12. 2008]
+
 Art. 33
 4. Remplacement
 II n’est en principe pas permis de se faire remplacer pour des cours en raison d’une activité annexe.
@@ -509,10 +513,10 @@ transmet pour information à l’Office de l’enseignement supérieur [Teneur d
 
 Art. 35
 6. Assurance
+
 Il incombe à l’enseignant ou l’enseignante exerçant une activité annexe de s’assurer contre les risques
 inhérents à cette activité.
 Art. 36
-
 7. Indemnité pour l’utilisation de l’infrastructure
 1 Quiconque utilise l’infrastructure de la Haute école spécialisée bernoise pour l’exercice d’activités
 
@@ -554,7 +558,7 @@ Art. 38
 1 Les enseignants et les enseignantes invités sont des personnes qui exercent provisoirement une activité
 
 d’enseignement à la Haute école spécialisée bernoise.
-2 Ils sont engagés pour une durée déterminée par contrat de droit public.
+2 Ils sont engagés pour une durée déterminée. [Teneur du 15. 10. 2008]
 3 Si leur séjour n’est pas financé par des contributions de tiers, ils sont affectés à une classe de traitement
 
 ou se voient allouer une rémunération forfaitaire.
@@ -576,14 +580,13 @@ Exigences, conditions d’engagement
 1 Les assistants et les assistantes disposent en principe d’une formation en haute école sanctionnée par
 
 un titre.
-2 Leur engagement est limité à trois ans. L’autorité de nomination peut, pour de justes motifs, prolonger la
+2 Leur engagement est limité à trois ans. L’autorité d'engagement [Teneur du 15. 10. 2008] peut, pour de
 
-durée de l’engagement de deux ans au maximum.
+justes motifs, prolonger la durée de l’engagement de deux ans au maximum.
 3 En règle générale, les assistants et les assistantes prennent leurs vacances en dehors des périodes de
 
 cours.
-
-3 Chacune des parties peut résilier l’engagement pour la fin d’un mois, moyennant les délais de préavis
+4 Chacune des parties peut résilier l’engagement pour la fin d’un mois, moyennant les délais de préavis
 
 suivants:
 a
@@ -625,17 +628,11 @@ cours.
 
 d’un mois.
 3.2.8 Collaborateurs et collaboratrices financés par des contributions de tiers
-Art. 43
+Art. 43 [Teneur du 15. 10. 2008]
 Engagement
-1 Les collaborateurs et les collaboratrices dont le traitement est financé en totalité ou en partie par des
-
-contributions de tiers sont engagés pour le degré d’occupation visé par contrat de droit public.
-2 L’article 13 s’applique par analogie.
-3 Le contrat d’engagement est en règle générale à durée déterminée. Il doit préciser que le traitement est
-
-financé par des contributions de tiers.
-4 ... [Abrogé le 28. 6. 2006]
-
+Le contrat de travail des collaborateurs et collaboratrices dont le traitement est financé en totalité ou en
+partie par des contributions de tiers porte généralement sur une durée déterminée. Il doit mentionner que
+le traitement est financé par des fonds de tiers.
 Art. 44
 Traitement
 1 Le traitement des collaborateurs et des collaboratrices financés par des contributions de tiers est régi en
@@ -653,11 +650,24 @@ Prévoyance professionnelle
 1 Dans des cas motivés, le recteur ou la rectrice peut dispenser un collaborateur ou une collaboratrice
 
 dont le traitement est financé par des contributions de tiers d’adhérer à la Caisse de pension bernoise.
-
 2 En pareils cas, la prévoyance professionnelle est conforme au minimum exigé par la loi fédérale du 25
 
 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40]. Elle est
 confiée à une institution de prévoyance reconnue par la LPP.
+Art. 45a [Introduit le 17. 12. 2008]
+Assurance collective pour indemnités journalières en cas de maladie pour les collaborateurs et
+collaboratrices rétribués par des contributions de tiers
+1 La Haute école spécialisée bernoise peut conclure une assurance collective pour indemnités
+
+journalières en cas de maladie pour les collaborateurs et collaboratrices dont le traitement est financé par
+des contributions de tiers.
+2 Si une assurance collective pour indemnités journalières en cas de maladie est conclue, les coûts
+
+doivent être financés au moyen du compte de contributions de tiers correspondant.
+3 La participation à la prime est la même pour les collaborateurs et les collaboratrices dont le traitement
+
+est financé par des contributions de tiers que pour les collaborateurs et collaboratrices dont le traitement
+est financé par des fonds publics.
 Art. 46
 Résiliation de l’engagement
 1 Les deux parties peuvent résilier l’engagement pour la fin d’un mois. Les délais de préavis suivants
@@ -708,6 +718,7 @@ réservés.
 
 chaque type d’études, les professions apparentées et les filières équivalant aux formations préalables
 prévues par la législation fédérale.
+
 Art. 50 à 52
 ... [Abrogés le 12. 3. 2008]
 Art. 53
@@ -766,6 +777,7 @@ Direction de l’instruction publique.
 Art. 59
 2. Mesures
 Tous les moyens permettant aux candidats et aux candidates d’accéder à des filières d’études menacées
+
 de restrictions d’admission doivent être mis en œuvre, pour autant que le financement puisse être assuré
 et que la qualité de l’enseignement reste acceptable.
 Art. 60
@@ -779,7 +791,6 @@ considérée avant ou après l’admission.
 3 Elle est prescrite sur le plan du contenu par les départements et coordonnée par la direction de la haute
 
 école spécialisée. Sur proposition de cette dernière, le conseil de l’école édicte un règlement approuvé par
-
 la Direction de l’instruction publique.
 3.3.3 ... [Abrogé le 28. 6. 2006]
 Art. 61
@@ -828,6 +839,7 @@ bernoise.
 4 Au surplus, l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
 
 membres des commissions cantonales est applicable [RSB 152.256]. [Teneur du 28. 6. 2006]
+
 4.3 Année d'études
 Art. 66 [Teneur du 28. 6. 2006]
 1 L’année d’études commence le 1er août et se termine le 31 juillet de l’année suivante. Elle se compose
@@ -840,7 +852,6 @@ juillet.
 
 et tient compte des efforts de coordination interrégionale. Les besoins particuliers de chaque département
 peuvent être pris en considération. Le recteur ou la rectrice fixe la structure de l’année d’études.
-
 5. Plan de développement et financement
 5.1 Dispositions générales
 Art. 67
@@ -898,7 +909,6 @@ b
 
 Art. 72
 Taxe pour les études de bachelor et de master [Teneur du 28. 6. 2006]
-
 1 La taxe prélevée pour les études de bachelor et de master [Teneur du 28. 6. 2006] se monte à 600 francs
 
 par semestre.
@@ -955,7 +965,6 @@ manifestent un intérêt. Elles s’acquittent de 100 francs par heure de cours 
 Art. 78
 Tarifs des prestations de service de droit public
 L’approbation des tarifs fixés pour les prestations de service de droit public est dévolue à la Direction de
-
 l’instruction publique.
 5.3 Pour mille du salaire
 Art. 79 [Teneur du 13. 4. 2005]
@@ -1006,6 +1015,7 @@ Quorum et prise de décision
 4 Il ou elle désigne les spécialistes auxquels il faut faire appel.
 
 Art. 82
+
 Règlement
 Le conseil de l’école édicte un règlement concernant la commission de recours, qui est soumis à
 l’approbation de la Direction de l’instruction publique. Celui-ci fixe en particulier le mode de travail de la
@@ -1016,7 +1026,6 @@ Art. 83
 
 avec l’article 66, alinéas 1 à 3 LHESB [RSB 435.411] s’applique à tous les rapports de service au 1er
 décembre 2004.
-
 2 Ce transfert ainsi que la garantie nominale des droits acquis visée à l’article 66 LHESB interviennent
 
 dans le cadre des décisions d’engagement actuelles, sur la base du degré d’occupation déterminant le 30
@@ -1057,6 +1066,7 @@ entrent en vigueur le 1er septembre 2004. Les articles 67 et 110, alinéa 1 de l
 
 vigueur le 1er décembre 2004.
 Berne, le 5 mai 2004
+
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
@@ -1067,7 +1077,6 @@ ROB 04–30; en vigueur dès le 1. 7. 2004, le 1. 9. 2004 et le 1. 12. 2004
 Modifications
 13.4.2005 O
 ROB 05–34 (art. 63); O sur la Haute école pédagogique germanophone (OHEP); en vigueur dès le 1. 9.
-
 2005
 28.6.2006 O
 ROB 06–78; en vigueur dès le 1. 9. 2006 et le 1. 8. 2007 [article 66, alinéas 1 et 2]
@@ -1084,3 +1093,7 @@ financière selon l’article 22b.
 3. Le conseil de l’école exerce la compétence visée à l’article 49, alinéa 2 la première fois en
 prévision du début de l’année d’études 2008/2009. Les dispositions actuelles restent applicables
 jusqu’à la fin de l’année d’études 2007/2008.
+15.10.2008 O
+ROB 08–114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
+17.12.2008 O
+ROB 09–12 (II.); O sur l'Université (OUni); en vigueur dès le 1. 1. 2009
