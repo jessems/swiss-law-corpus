@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/99853/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -810,9 +810,9 @@ Ausführungsbestimmungen
 Der Regierungsrat erlässt die zum Vollzug notwendigen Ausführungsbestimmungen.
 Art. 48
 Rechtspflege
-1 Verwaltungsbeschwerden gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, beurteilt
+1 Beschwerden [Fassung vom 29. 10. 2008] gegen Verfügungen, die gestützt auf dieses Gesetz erlassen
 
-die Volkswirtschaftsdirektion. [Fassung vom 10. 4. 2000]
+werden, beurteilt die Volkswirtschaftsdirektion. [Fassung vom 10. 4. 2000]
 2 Entscheide der bernischen gastgewerblichen Berufsverbände über die Zulassung zu Kurs und Prüfung
 
 sowie die Verweigerung eines Fähigkeitsausweises gemäss Artikel 20 sind nur anfechtbar, wenn sie mit
@@ -967,3 +967,5 @@ BAG 00–74, in Kraft am 1. 12. 2000
 über Handel und Gewerbe, BAG 06–131 (II.), in Kraft am 1. 1. 2007
 21.11.2007 G
 BAG 08–51, in Kraft am 1. 7. 2008
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
