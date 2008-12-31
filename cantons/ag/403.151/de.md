@@ -3,192 +3,142 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1925/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/1314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
-format: "pdf"
+format: "lexwork"
 ---
 
 403.151
 
-Verordnung
-über das Schulgeld
-Vom 16. Dezember 1985
+Verordnung<br>über das Schulgeld
+
+Vom 16.12.1985 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 52 Abs. 4 und § 91 Abs. 1 des Schulgesetzes vom 17. März
-1981 1),
+
+gestützt auf § 52 Abs. 4 und § 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1],
+
 beschliesst:
-§ 1
-1
-Das Schulgeld berechnet sich aus einem Anlage- und einem Betriebskostenanteil sowie aus einem Anteil an den Kosten für den Personalaufwand gemäss Dekret über die Beteiligung am Personalaufwand der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom
-22. Februar 2005 2). Anlage- und Betriebskostenanteil dürfen drei Viertel
-des gemäss den nachstehenden Bestimmungen berechneten
-Maximalansatzes nicht unterschreiten. 3)
-2
-Für die Musikalische Grundschulung und die Musikschulen der
-Gemeinden werden spezielle Schulgelder nach dem Durchschnittskostenprinzip der Betriebskosten berechnet.
-3
-... 4)
-§ 2
-Die Sitzgemeinde einer Schule weist in der Verwaltungsrechnung den
-Anlagekostenanteil der eingehenden Schulgelder gesondert aus.
 
-1) SAR 401.100
-2) SAR 411.250
-3) Fassung gemäss Verordnung vom 16. November
+###### § 1
 
-2005, in Kraft seit 1. Januar
-2006 (AGS 2005 S. 697).
-4) Aufgehoben durch Verordnung vom 19. Dezember 1988, in Kraft seit 1. Januar
-1989 (AGS Bd. 12 S. 731).
+<sup>1</sup> Das Schulgeld berechnet sich aus einem Anlage- und einem Betriebskostenanteil sowie aus einem Anteil an den Kosten für den Personalaufwand gemäss Dekret über die Beteiligung am Personalaufwand der Volksschulen und Kindergärten (Gemeindebeteiligungsdekret, GbD) vom 22. Februar 2005[^2]. Anlage- und Betriebskostenanteil dürfen drei Viertel des gemäss den nachstehenden Bestimmungen berechneten Maximalansatzes nicht unterschreiten. \*
 
-1
+<sup>2</sup> Für die Musikalische Grundschulung und die Musikschulen der Gemeinden werden spezielle Schulgelder nach dem Durchschnittskostenprinzip der Betriebskosten berechnet.
 
-403.151
+<sup>3</sup> … \*
 
-Schulgeld
+###### § 2
 
-§ 3
-1
-Die Berechnung der Schulgelder erfolgt jährlich auf Grund der Verwaltungsrechnung der Einwohnergemeinde im Basisjahr. 1)
-2
-Das Basisjahr ist das zweite dem Zahlungsjahr vorausgehende Jahr.
-3
-Im Zahlungsjahr werden die Schulgelder den Gemeinden auf Grund der
-Schülerzahl des abgelaufenen oder laufenden Schuljahres in Rechnung
-gestellt.
-§ 4
-Der Anlagekostenanteil berechnet sich wie folgt:
-a) Der Wert der Kosteneinheit (Absatz 2) wird mit der Anzahl Kosteneinheiten für die betreffende Schulabteilung (Absatz 3) multipliziert.
-b) Die sich aus dem Produkt von litera a ergebenden Kosten für eine
-Schulabteilung werden mit der Anzahl Abteilungen der betreffenden
-Schulstufe multipliziert.
-c) 2) Die sich aus dem Produkt von litera b ergebenden Anlagekosten vermindern sich um 10 % für die Standortgunst und den im Basisjahr
-massgebenden Subventionssatz für Schulbauten der Gemeinden.
-d) Von den sich aus litera c ergebenden Nettoanlagekosten wird der
-Annuitätsanteil bei einem Zinssatz der Kantonalbank für Gemeindedarlehen im November des Basisjahres und einer Laufzeit von 40
-Jahren errechnet.
-e) Der Annuitätsanteil geteilt durch die Anzahl Schüler der in Betracht
-fallenden Schulabteilungen ergibt den Anlagekostenanteil des
-Schulgeldes.
-2
-Der Wert der für die Schulgeldberechnung massgebenden Kosteneinheit
-für Schulbauten, die im Basisjahr in Betrieb genommen worden sind,
-beträgt Fr. 360'000.–. Für Schulanlagen, die vor dem Basisjahr in Betrieb
-genommen worden sind, vermindert sich der Wert für jedes Jahr um
-1.5 %, höchstens um 30 % (Altersentwertung). 3)
-3
-Die Schulabteilungen weisen folgende Kosteneinheiten auf: 4)
-a) Primarschule, Einschulungsklasse und
-Kleinklasse Primarschule
-3.0 Kosteneinheiten
-b) Oberstufe der Volksschule
-4.3 Kosteneinheiten
-1
+<sup>1</sup> Die Sitzgemeinde einer Schule weist in der Verwaltungsrechnung den Anlagekostenanteil der eingehenden Schulgelder gesondert aus.
 
-1) Fassung gemäss Verordnung vom 8. April 1998, in Kraft seit 30. Juni 1998
+###### § 3
 
-(AGS 1998 S. 155).
-2) Fassung gemäss Verordnung vom 8. April 1998, in Kraft seit 30. Juni 1998
+<sup>1</sup> Die Berechnung der Schulgelder erfolgt jährlich auf Grund der Verwaltungsrechnung der Einwohnergemeinde im Basisjahr. \*
 
-(AGS 1998 S. 155).
-3) Fassung gemäss Verordnung vom 8. April 1998, in Kraft seit 30. Juni 1998
+<sup>2</sup> Das Basisjahr ist das zweite dem Zahlungsjahr vorausgehende Jahr.
 
-(AGS 1998 S. 155).
-4) Fassung gemäss Verordnung vom 8. April 1998, in Kraft seit 30. Juni 1998
+<sup>3</sup> Im Zahlungsjahr werden die Schulgelder den Gemeinden auf Grund der Schülerzahl des abgelaufenen oder laufenden Schuljahres in Rechnung gestellt.
 
-(AGS 1998 S. 155).
+###### § 4
 
-2
+<sup>1</sup> Der Anlagekostenanteil berechnet sich wie folgt:
 
-Schulgeld
+- a) Der Wert der Kosteneinheit (Absatz 2) wird mit der Anzahl Kosteneinheiten für die betreffende Schulabteilung (Absatz 3) multipliziert.
+- b) Die sich aus dem Produkt von litera a ergebenden Kosten für eine Schulabteilung werden mit der Anzahl Abteilungen der betreffenden Schulstufe multipliziert.
+- c) \* Die sich aus dem Produkt von litera b ergebenden Anlagekosten vermindern sich um 10 % für die Standortgunst und den im Basisjahr massgebenden Subventionssatz für Schulbauten der Gemeinden.
+- d) Von den sich aus litera c ergebenden Nettoanlagekosten wird der Annuitätsanteil bei einem Zinssatz der Kantonalbank für Gemeindedarlehen im November des Basisjahres und einer Laufzeit von 40 Jahren errechnet.
+- e) Der Annuitätsanteil geteilt durch die Anzahl Schüler der in Betracht fallenden Schulabteilungen ergibt den Anlagekostenanteil des Schulgeldes.
 
-403.151
+<sup>2</sup> Der Wert der für die Schulgeldberechnung massgebenden Kosteneinheit für Schulbauten, die im Basisjahr in Betrieb genommen worden sind, beträgt Fr. 360'000.–. Für Schulanlagen, die vor dem Basisjahr in Betrieb genommen worden sind, vermindert sich der Wert für jedes Jahr um 1.5 %, höchstens um 30 % (Altersentwertung). \*
 
-3bis
-Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist anteilmässig
-zu kürzen, wenn einzelne Schulräume nicht vorhanden oder kleiner sind
-oder die Voraussetzungen für die Subventionierung gemäss der
-Verordnung über Errichtung, Benützung und Subventionierung der
-Schulbauten (Schulbauverordnung) vom 25. Oktober 1995 1) nicht erfüllen. 2)
-4
-Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
-5
-Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen
-in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem
-Annuitätsanteil gemäss Absatz 1 lit.d berücksichtigt. Die Anlagekosten
-dürfen gesamthaft nicht höher sein, als wenn die Schulanlage im Basisjahr
-in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich
-nach § 7 der Verordnung über den Finanzhaushalt der Gemeinden und der
-Gemeindeverbände (Finanzverordnung) vom 9. Juli 1984 3).
-Entsprechende Einnahmen sind in Abzug zu bringen, und zwar im Jahr
-der Entstehung der zur Hauptsache angefallenen Ausgaben. 4)
+<sup>3</sup> Die Schulabteilungen weisen folgende Kosteneinheiten auf: \*
 
-§ 5
-Der Betriebskostenanteil berechnet sich aus dem um 10 % für die
-Standortgunst verminderten Nettoaufwand, geteilt durch die Anzahl
-Schüler aller oder der betreffenden Schulstufen. 5)
-2
-Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den
-Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die
-Schulanlagen und die Schulverwaltung, abzüglich der Staatsbeiträge, der
-Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne
-Schulgelder und Benützungsgebühren.
-1
+- a) Primarschule, Einschulungsklasse und Kleinklasse Primarschule
+- b) Oberstufe der Volksschule
 
-1) SAR 403.111
-2) Eingefügt durch Verordnung vom 8. April 1998, in Kraft seit 30. Juni 1998
+<sup>3<sup>bis</sup></sup> Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist anteilmässig zu kürzen, wenn einzelne Schulräume nicht vorhanden oder kleiner sind oder die Voraussetzungen für die Subventionierung gemäss der Verordnung über Errichtung, Benützung und Subventionierung der Schulbauten (Schulbauverordnung) vom 25. Oktober 1995[^3] nicht erfüllen. \*
 
-(AGS 1998 S. 155).
-3) SAR 617.111
-4) Eingefügt durch Verordnung vom 26. Februar 1990, in Kraft seit 1. Januar 1990
+<sup>4</sup> Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
 
-(AGS Bd. 13 S. 233).
-5) Fassung gemäss Verordnung vom 8. April 1998, in Kraft seit 30. Juni 1998
+<sup>5</sup> Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss Absatz 1 lit.d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein, als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich nach § 7 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 9. Juli 1984[^4]. Entsprechende Einnahmen sind in Abzug zu bringen, und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. \*
 
-(AGS 1998 S. 155).
+###### § 5
 
-3
+<sup>1</sup> Der Betriebskostenanteil berechnet sich aus dem um 10 % für die Standortgunst verminderten Nettoaufwand, geteilt durch die Anzahl Schüler aller oder der betreffenden Schulstufen. \*
 
-403.151
+<sup>2</sup> Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die Schulverwaltung, abzüglich der Staatsbeiträge, der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder und Benützungsgebühren.
 
-Schulgeld
+###### § 5a \*
 
-§ 5a 1)
-1
-Der Gemeindeanteil an den Kosten des Personalaufwands für Lehrpersonen und Schulleitungen wird gemäss Gemeindebeteiligungsdekret auf
-die Schulträger verteilt.
-2
-Die Schulträger belasten ihren Gemeindeanteil ohne Anrechnung einer
-Standortgunst und getrennt von den übrigen Schulgeldern den Wohngemeinden der Schülerinnen und Schüler.
-3
-Gemeinden und Kreisschulverbände vereinbaren als Schulträger die
-Berechnungsweise und die Stichtage mit den Wohngemeinden.
-§ 6 2)
-Zuständig für die Festsetzung des Schulgeldes sowie für den Entscheid
-über die Erhebung oder Übernahme eines solchen ist der Gemeinderat.
-2
-Können sich die Beteiligten über die Tragung des Schulgelds, über
-dessen Höhe oder in Bezug auf den Anteil der Kosten für den Personalaufwand über die Berechnungsweise und den Stichtag nicht einigen,
-entscheidet hierüber in erster Instanz das Departement Bildung, Kultur
-und Sport. Dieser Entscheid ist an den Regierungsrat weiterziehbar. Im
-Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli
-1968 3). 4)
-1
+<sup>1</sup> Der Gemeindeanteil an den Kosten des Personalaufwands für Lehrpersonen und Schulleitungen wird gemäss Gemeindebeteiligungsdekret auf die Schulträger verteilt.
 
-§ 7
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. Januar 1986 in Kraft.
+<sup>2</sup> Die Schulträger belasten ihren Gemeindeanteil ohne Anrechnung einer Standortgunst und getrennt von den übrigen Schulgeldern den Wohngemeinden der Schülerinnen und Schüler.
 
-1) Eingefügt durch Verordnung vom 16. November
+<sup>3</sup> Gemeinden und Kreisschulverbände vereinbaren als Schulträger die Berechnungsweise und die Stichtage mit den Wohngemeinden.
 
-2005, in Kraft seit 1. Januar
-2006 (AGS 2005 S. 697).
-2) Fassung gemäss Verordnung vom 19. Dezember 1988, in Kraft seit 1. Januar
-1989 (AGS Bd. 12 S. 731).
-3) SAR 271.100
-4) Fassung gemäss Verordnung vom 16. November 2005, in Kraft seit 1. Januar
-2006 (AGS 2005 S. 697).
+###### § 6 \*
 
-4
+<sup>1</sup> Zuständig für die Festsetzung des Schulgeldes sowie für den Entscheid über die Erhebung oder Übernahme eines solchen ist der Gemeinderat.
+
+<sup>2</sup> Können sich die Beteiligten über die Tragung des Schulgelds, über dessen Höhe oder in Bezug auf den Anteil der Kosten für den Personalaufwand über die Berechnungsweise und den Stichtag nicht einigen, entscheidet hierüber in erster Instanz das Departement Bildung, Kultur und Sport. Dieser Entscheid ist an den Regierungsrat weiterziehbar. \*
+
+###### § 7
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1986 in Kraft.
+
+Aarau, den 16. Dezember 1985
+
+Regierungsrat Aargau
+
+Landammann
+
+Huber
+
+Staatsschreiber
+
+Sieber
+
+Bd. 11 S. 651
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 16.12.1985 | 01.01.1986 | Erlass | Erstfassung | Bd. 11 S. 651 |
+| 19.12.1988 | 01.01.1989 | § 1 Abs. 3 | aufgehoben | Bd. 12 S. 731 |
+| 19.12.1988 | 01.01.1989 | § 6 | totalrevidiert | Bd. 12 S. 731 |
+| 26.02.1990 | 01.01.1990 | § 4 Abs. 5 | eingefügt | Bd. 13 S. 233 |
+| 08.04.1998 | 30.06.1998 | § 3 Abs. 1 | geändert | 1998 S. 155 |
+| 08.04.1998 | 30.06.1998 | § 4 Abs. 1, lit. c) | geändert | 1998 S.155 |
+| 08.04.1998 | 30.06.1998 | § 4 Abs. 2 | geändert | 1998 S.155 |
+| 08.04.1998 | 30.06.1998 | § 4 Abs. 3 | geändert | 1998 S.155 |
+| 08.04.1998 | 30.06.1998 | § 4 Abs. 3<sup>bis</sup> | eingefügt | 1998 S. 155 |
+| 08.04.1998 | 30.06.1998 | § 5 Abs. 1 | geändert | 1998 S. 155 |
+| 16.11.2005 | 01.01.2006 | § 1 Abs. 1 | geändert | 2005 S. 697 |
+| 16.11.2005 | 01.01.2006 | § 5a | eingefügt | 2005 S. 697 |
+| 21.05.2008 | 01.01.2009 | § 6 Abs. 2 | geändert | 2008 S. 463 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.1985 | 01.01.1986 | Erstfassung | Bd. 11 S. 651 |
+| § 1 Abs. 1 | 16.11.2005 | 01.01.2006 | geändert | 2005 S. 697 |
+| § 1 Abs. 3 | 19.12.1988 | 01.01.1989 | aufgehoben | Bd. 12 S. 731 |
+| § 3 Abs. 1 | 08.04.1998 | 30.06.1998 | geändert | 1998 S. 155 |
+| § 4 Abs. 1, lit. c) | 08.04.1998 | 30.06.1998 | geändert | 1998 S.155 |
+| § 4 Abs. 2 | 08.04.1998 | 30.06.1998 | geändert | 1998 S.155 |
+| § 4 Abs. 3 | 08.04.1998 | 30.06.1998 | geändert | 1998 S.155 |
+| § 4 Abs. 3<sup>bis</sup> | 08.04.1998 | 30.06.1998 | eingefügt | 1998 S. 155 |
+| § 4 Abs. 5 | 26.02.1990 | 01.01.1990 | eingefügt | Bd. 13 S. 233 |
+| § 5 Abs. 1 | 08.04.1998 | 30.06.1998 | geändert | 1998 S. 155 |
+| § 5a | 16.11.2005 | 01.01.2006 | eingefügt | 2005 S. 697 |
+| § 6 | 19.12.1988 | 01.01.1989 | totalrevidiert | Bd. 12 S. 731 |
+| § 6 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 463 |
+
+[^1]: SAR 401.100
+[^2]: SAR 411.250
+[^3]: AGS 1995 S. 197; aufgehoben (AGS 2005 S. 668)
+[^4]: SAR 617.111
