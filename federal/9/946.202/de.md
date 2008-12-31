@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG)"
 short: "GKG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20070501-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202
 
 (Güterkontrollgesetz, GKG)
-vom 13. Dezember 1996 (Stand am 1. Mai 2007)
+vom 13. Dezember 1996 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -63,8 +63,8 @@ BBl 1995 II 1301
 SR 514.51
 6
 [AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
-2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719
-Anhang I Ziff. 1]. Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
+2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang I Ziff. 1].
+Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
 
 1
 
@@ -95,9 +95,9 @@ Technologie: Informationen für die Entwicklung, Herstellung oder Verwendung ein
 
 e.
 
-Vermittlung: die Schaffung der wesentlichen Voraussetzungen für den
-Abschluss von Verträgen oder der Abschluss von Verträgen, wenn die Leistung durch Dritte erbracht werden soll, ungeachtet des Ortes, wo sich die
-Güter befinden.
+Vermittlung: die Schaffung der wesentlichen Voraussetzungen für den Abschluss von Verträgen oder der Abschluss von Verträgen, wenn die Leistung
+durch Dritte erbracht werden soll, ungeachtet des Ortes, wo sich die Güter
+befinden.
 
 2. Abschnitt: Kontrollmassnahmen
 Art. 4
@@ -236,8 +236,9 @@ belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben weitergehend
 Bestimmungen des Verfahrens- und Prozessrechtes vorbehalten.
 2 Die Kontrollorgane können die Polizei der Kantone und Gemeinden sowie die
 
-Untersuchungsorgane der Zollverwaltung beiziehen. Bestehen Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie die zuständigen Polizeiorgane des
-Bundes beiziehen.
+Untersuchungsorgane der Eidgenössischen Zollverwaltung beiziehen. Bestehen
+Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie den Dienst für
+Analyse und Prävention und die zuständigen Polizeiorgane des Bundes beiziehen.11
 3 Die Kontrollorgane können im Rahmen der Zweckbestimmung dieses Gesetzes
 
 Personendaten bearbeiten. Von den besonders schützenswerten Personendaten dürfen nur solche über administrative oder strafrechtliche Verfolgungen und Sanktionen
@@ -256,19 +257,26 @@ Rechtsschutz
 
 Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet sich
 nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
-Art. 13
 
-Berichterstattung
+11
 
-Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses
-Gesetzes in seinen Berichten zur Aussenwirtschaftspolitik.
 4
+
+Fassung gemäss Ziff. I 8 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 
 Güterkontrollgesetz
 
+Art. 13
+
 946.202
 
-5. Abschnitt: Strafbestimmungen
+Berichterstattung
+
+Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses Gesetzes in seinen Berichten zur Aussenwirtschaftspolitik.
+
+5. Abschnitt: Strafbestimmungen12
 Art. 14
 
 Verbrechen und Vergehen
@@ -278,8 +286,7 @@ Verbrechen und Vergehen
 lich:
 a.
 
-ohne entsprechende Bewilligung Waren herstellt, lagert, weitergibt, verwendet, ein-, aus-, durchführt oder vermittelt oder an eine Bewilligung
-geknüpfte Bedingungen und Auflagen nicht einhält;
+ohne entsprechende Bewilligung Waren herstellt, lagert, weitergibt, verwendet, ein-, aus-, durchführt oder vermittelt oder an eine Bewilligung geknüpfte Bedingungen und Auflagen nicht einhält;
 
 b.
 
@@ -291,7 +298,7 @@ c.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-d.11 Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung
+d.13 Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung
 anmeldet;
 e.
 
@@ -318,33 +325,33 @@ Art. 15
 
 a.
 
-die Auskünfte, die Herausgabe von Unterlagen oder den Zutritt zu den
-Geschäftsräumen nach den Artikeln 9 und 10 Absatz 1 verweigert oder in
-diesem Zusammenhang falsche Angaben macht;
+12
 
-b.
+13
 
-auf andere Weise einer Bestimmung dieses Gesetzes oder einer Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder einer unter
-Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandelt, ohne dass ein strafbares Verhalten nach einem andern Straftatbestand vorliegt.
-
-2 Versuch und Gehilfenschaft sind strafbar.
-
-11
-
+die Auskünfte, die Herausgabe von Unterlagen oder den Zutritt zu den Geschäftsräumen nach den Artikeln 9 und 10 Absatz 1 verweigert oder in diesem Zusammenhang falsche Angaben macht;
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft seit
 1. Mai 2007 (SR 631.0).
 
 5
 
 946.202
+b.
 
 Aussenhandel
 
+auf andere Weise einer Bestimmung dieses Gesetzes oder einer Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder einer unter
+Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandelt, ohne dass ein strafbares Verhalten nach einem andern Straftatbestand vorliegt.
+
+2 Versuch und Gehilfenschaft sind strafbar.
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 40 000 Franken.
 4 Die Strafverfolgung verjährt in fünf Jahren. Die Verjährung kann durch Unterbre-
 
 chung nicht um mehr als die Hälfte hinausgeschoben werden.
-Art. 15a12
+Art. 15a14
 
 Ordnungswidrigkeiten
 
@@ -368,8 +375,8 @@ Art. 16
 
 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes13.
-Art. 1714
+Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197415.
+Art. 1716
 
 Einziehung von Material
 
@@ -377,21 +384,20 @@ Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Perso
 Einziehung des betreffenden Materials, wenn und soweit keine Gewähr für eine
 rechtmässige weitere Verwendung geboten wird. Das eingezogene Material sowie
 ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200415 über die Teilung eingezogener Vermögenswerte dem Bund.
+19. März 200417 über die Teilung eingezogener Vermögenswerte dem Bund.
 Art. 18
 
 Gerichtsbarkeit und Anzeigepflicht
 
 1 Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15
 
-unterstehen der Bundesstrafgerichtsbarkeit.16
-
-12
-
-13
+unterstehen der Bundesstrafgerichtsbarkeit.18
 14
+
 15
 16
+17
+18
 
 6
 
@@ -408,7 +414,7 @@ Güterkontrollgesetz
 
 946.202
 
-1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197417 verfolgt und beurteilt.18
+1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197419 verfolgt und beurteilt.20
 2 Die Bewilligungs- und Kontrollbehörden, die Polizeiorgane der Kantone und der
 
 Gemeinden sowie die Zollorgane sind verpflichtet, Widerhandlungen gegen dieses
@@ -428,9 +434,8 @@ Amtshilfe zwischen schweizerischen und ausländischen Behörden
 
 1 Die für den Vollzug, die Kontrolle, die Deliktsverhütung oder die Strafverfolgung
 
-zuständigen Behörden des Bundes können mit den zuständigen ausländischen
-Behörden sowie internationalen Organisationen oder Gremien zusammenarbeiten
-und die Erhebungen koordinieren, soweit:
+zuständigen Behörden des Bundes können mit den zuständigen ausländischen Behörden sowie internationalen Organisationen oder Gremien zusammenarbeiten und
+die Erhebungen koordinieren, soweit:
 a.
 
 dies zum Vollzug dieses Gesetzes oder entsprechender ausländischer Vorschriften erforderlich ist; und
@@ -443,11 +448,10 @@ gebunden sind und in ihrem Bereich Schutz vor Wirtschaftsspionage garantieren.
 
 2 Sie können ausländische Behörden und internationale Organisationen oder Gre-
 
-mien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren
-Erlangung können sie ihnen Daten bekanntgeben über:
+mien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren Erlangung können sie ihnen Daten bekanntgeben über:
 
-17
-18
+19
+20
 
 a.
 
@@ -483,8 +487,7 @@ nur für Zwecke bearbeitet werden, die diesem Gesetz entsprechen; und
 b.
 
 nur dann in einem gerichtlichen Strafverfahren verwendet werden, wenn sie
-nachträglich nach den Bestimmungen über die internationale Rechtshilfe
-beschafft worden sind.
+nachträglich nach den Bestimmungen über die internationale Rechtshilfe beschafft worden sind.
 
 4 Die Behörden des Bundes nach Absatz 1 können die Daten auch internationalen
 
@@ -492,7 +495,7 @@ Organisationen oder Gremien unter den Voraussetzungen von Absatz 3 bekanntgeben,
 5 Die Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben vor-
 
 behalten.
-Art. 2119
+Art. 2121
 
 Informationsdienst
 
@@ -516,11 +519,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199720
+Datum des Inkrafttretens: 1. Oktober 199722
 
-19
+21
 
-20
+22
 
 8
 
