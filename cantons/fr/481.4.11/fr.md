@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27340/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
@@ -186,6 +186,7 @@ une conférence de branche les professeur-e-s qui enseignent la ou les
 branches dont il ou elle a la responsabilité.
 2 La conférence de branche assure la coordination des objectifs
 pédagogiques, des contenus et des méthodes de l’enseignement dans
+
 4
 
 Conservatoire – O
@@ -283,7 +284,6 @@ Conservatoire – O
 2 L’année scolaire comprend au moins 37 semaines. La rentrée des classes
 
 a lieu entre le 15 août et le 15 septembre.
-
 3 Le calendrier scolaire et les dispositions sur le nombre et la durée des
 
 leçons sont établis par la Direction.
@@ -302,7 +302,6 @@ b) Degrés d’enseignement
 1 Le directeur ou la directrice fixe dans quels degrés chaque professeur-e
 
 est autorisé-e à exercer son enseignement.
-
 2 Pour prendre sa décision, le directeur ou la directrice s’appuie sur des
 
 critères et une procédure soumis préalablement à l’approbation de la
@@ -316,11 +315,9 @@ c) Lieux d’enseignement
 1 Le directeur ou la directrice fixe, au début de chaque année scolaire, le ou
 
 les lieux d’enseignement de chaque professeur-e.
-
 2 Chaque professeur-e est tenu-e d’accepter, à la demande du directeur ou
 
 de la directrice, des leçons dans un point d’enseignement décentralisé.
-
 Art. 23
 Siège de l’institution
 L’EM dispense des cours au siège du Conservatoire, à Granges-Paccot, à
@@ -393,7 +390,6 @@ Conservatoire – O
 2 Il ou elle entend le ou la professeur-e, l’élève ou, si ce dernier ou cette
 
 dernière est mineur-e, ses parents avant de prendre sa décision.
-
 Art. 29
 Sanctions disciplinaires
 En cas d’atteinte à l’ordre de l’EM, le directeur ou la directrice, après avoir
@@ -452,7 +448,6 @@ l’enseignant ou de l’enseignante et son lieu d’engagement.
 CHAPITRE 3
 Haute Ecole de musique (HEM)
 1. Organisation
-
 Art. 34
 Professeur-e titulaire
 La Direction désigne un ou une professeur-e titulaire pour chaque
@@ -510,7 +505,6 @@ Conditions d’admission
 1 L’accès à la HEM est subordonné à la réussite des examens d’admission.
 
 Ceux-ci se déroulent entre le mois de mai et celui de septembre.
-
 2 En outre, l’élève doit :
 
 a) être en possession d’une maturité gymnasiale ou professionnelle ou
@@ -797,7 +791,6 @@ Conservatoire – O
 2 Toute réclamation relative à la liste justificative peut être adressée au
 
 Conservatoire, dans un délai de trente jours dès réception de celle-ci.
-
 Art. 63
 Taxes de cours et d’examens
 1 Les taxes de cours et d’examens sont fixées par voie d’ordonnance.
@@ -884,8 +877,7 @@ dans les dix jours, faire l’objet d’une réclamation écrite des parents ou 
 l’élève au directeur ou à la directrice. L’élève mineur-e ne peut toutefois
 déposer lui-même ou elle-même une réclamation qu’avec l’accord de ses
 parents.
-2 L’évaluation du travail, du comportement ou des aptitudes d’un ou d’une
-élève ne peut être revue que sous l’angle de l’arbitraire.
+2…
 3 La réclamation contient un bref exposé des faits et des motifs ainsi que
 l’énoncé des conclusions.
 4 Le directeur ou la directrice demande aux professeur-e-s ou aux doyens
@@ -893,6 +885,7 @@ ou doyennes de se déterminer sans délai sur la réclamation.
 5 Le directeur ou la directrice mène la procédure avec célérité et statue à
 bref délai. Il ou elle établit les faits sans être limité-e par le contenu de la
 réclamation ; il ou elle entend l’élève concerné-e et ses parents s’il ou si
+
 18
 
 Conservatoire – O
@@ -960,7 +953,6 @@ Indication des voies de droit
 Les décisions écrites qui affectent le statut de l’élève, notamment les
 décisions de renvoi et les sanctions disciplinaires, doivent indiquer la voie
 et le délai de réclamation ou de recours.
-
 Art. 74
 Requêtes, plaintes et recours des professeur-e-s
 Les requêtes, plaintes et recours des professeur-e-s sont réglés par la
