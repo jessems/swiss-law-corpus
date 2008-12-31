@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "150.11"
 title: "LOI sur les associations illicites"
 lang: "fr"
-version: "1948-01-01"
-source: "https://www.lexfind.ch/tolv/95729/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18919"
 format: "pdf"
 ---
 
-Adopté le 21.11.1938, entrée en vigueur le 01.01.1939 - Etat au 01.04.2004 (en vigueur)
+Adopté le 21.11.1938, entrée en vigueur le 01.01.1939 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les associations illicites
@@ -21,9 +21,18 @@ du 21 novembre 1938
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 56 de la Constitution fédérale du 29 mai 1874 A
-vu les articles 52 et 78 du code civil suisse du 10 décembre 1907 B
-vu les articles 8 et 8 bis de la Constitution vaudoise du 1er mars 1885 C
+vu l'article 56 de la Constitution fédérale du 29 mai 1874
+
+A
+
+vu les articles 52 et 78 du code civil suisse du 10 décembre 1907
+
+B
+
+vu les articles 8 et 8 bis de la Constitution vaudoise du 1er mars 1885
+
+C
+
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -31,8 +40,8 @@ Art. 1
 1
 
 Les associations, organisations et groupements dont l'activité ou le but est contraire à l'ordre public, notamment ceux qui
-poursuivent le renversement par la violence des pouvoirs constitutionnels et des institutions publiques sont, quels que
-soient leur dénomination, leurs moyens et leurs buts apparents, illicites et interdits sur territoire vaudois.
+poursuivent le renversement par la violence des pouvoirs constitutionnels et des institutions publiques sont, quels que soient
+leur dénomination, leurs moyens et leurs buts apparents, illicites et interdits sur territoire vaudois.
 2
 
 Est également illicite et interdite sur territoire vaudois l'activité de telles associations, organisations et de tels groupements
@@ -42,12 +51,18 @@ ayant leur siège ou leur direction hors du canton.
 En conséquence, toute activité, politique ou autre, publique ou privée, est interdite notamment aux associations,
 organisations et groupements qui sont affiliés directement ou indirectement à l'Internationale communiste, ainsi qu'à toute
 autre organisation internationale ou étrangère dont l'activité est contraire à l'ordre public, ou qui travaillent dans l'intérêt des
-organisations précitées A.
+A
+organisations précitées .
 Art. 2
+
+4
+
 1
 
-Le Conseil d'Etat est chargé de prévenir et de faire cesser l'activité des associations, organisations et groupements visés à
-l'article premier.
+A
+
+Le département en charge de la police (ci-après :le département) est chargé de prévenir et de faire cesser l'activité des
+associations, organisations et groupements visés à l'article premier.
 2
 
 Il interdit en particulier l'offre, la vente, la remise, l'envoi, l'exposition, l'affichage et la circulation de tous journaux ou
@@ -58,55 +73,67 @@ par eux de tous autres moyens de diffusion.
 Il a le droit de séquestrer et de confisquer les objets ou valeurs servant à l'exercice de l'activité interdite.
 
 Art. 3
+Art. 4
+Art. 5
+Art. 6
 1
 
-En cas d'urgence, le Département de justice et police A est compétent pour prendre les mesures indiquées à l'article
-précédent, sous réserve de recours non suspensif au Conseil d'Etat.
-2
+4
 
-Ce recours s'exerce par acte écrit, en deux exemplaires, sur papier libre. Il doit être déposé au Département de justice et
-police ou à la Chancellerie d'Etat dans les 10 jours dès la notification de la décision.
-Art. 4 3
+3
+
+3
 
 …
-
-Art. 5 3
-
+…
 …
 
-Art. 6 1, 2
-1
+1, 2, 4
 
-Celui qui enfreint l'article premier de la présente loi sera puni des arrêts ou de l'amende.
+Celui qui enfreint l'article premier de la présente loi sera puni de l'amende.
 
 2
 
-Celui qui viole une décision prise par le Conseil d'Etat ou le Département de justice et police A aux termes des
-articles 1 à 3 de la présente loi, est puni, sur la dénonciation des ces autorités, des arrêts ou de l'amende.
+A
+
+Celui qui viole une décision prise par le département conformément à l'article 2 de la présente loi, est puni, sur la
+dénonciation de cette autorité, de l'amende.
 3
 
 Celui dont les fonctions ont expiré en raison des articles 4 et 5 de la présente loi et qui continue l'exercice des fonctions
 dont il était revêtu ou qui refuse de restituer les archives, sceaux ou autres objets appartenant à son office, est puni
-conformément à l'article 18 de la loi pénale vaudoise B.
-Art. 7 1
+B
+conformément à l'article 18 de la loi pénale vaudoise .
+Art. 7
+1
+
 1
 
 Celui qui, au cours de l'exécution d'un des délits prévus aux articles 1 et 2 ou à l'occasion de ceux-ci, commet un autre
 délit, est en outre passible de la peine établie pour ce délit, conformément aux règles sur le concours d'infractions.
 
 150.11
+Art. 8
 
 L. associations illicites
 
-Art. 8 1
 1
 
-La loi sur l'organisation judiciaire A, les dispositions générales sur les délits de la loi pénale vaudoise Bet le code de
-procédure pénale Csont en outre applicables aux infractions prévues par la présente loi.
+1
+
+A
+
+B
+
+La loi sur l'organisation judiciaire , les dispositions générales sur les délits de la loi pénale vaudoise et le code de
+C
+procédure pénale sont en outre applicables aux infractions prévues par la présente loi.
 Art. 9
 1
 
-La loi d'introduction dans le canton de Vaud du Code civil suisse, du 30 novembre 1910 A, est complétée par un article 8
+A
+
+La loi d'introduction dans le canton de Vaud du Code civil suisse, du 30 novembre 1910 , est complétée par un article 8
 bis de la teneur suivante:«La Cour civile du Tribunal cantonal est compétente pour connaître des actions en dissolution
 d'associations dont le but est illicite ou contraire aux moeurs (article 78 CCS).»
 Art. 10
@@ -114,14 +141,14 @@ Art. 10
 
 Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixera l'entrée en vigueur.
 
-Entrée en vigueur: 01.01.1939.
+Entrée en vigueur : 01.01.1939.
 
 Tableau des modifications ( LASSI )
 
 150.11
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2009
 
 Loi sur les associations illicites (LASSI)
 du 21.11.1938
@@ -174,12 +201,21 @@ Modification
 Modification
 8
 
-(RA/FAO 1944 63)
-
 150.11-02
 
 modif. en
 
+(RA/FAO 1944 63)
+
+ev le 10.03.1944
+
+historique
+historique
+historique
+
+(RA/FAO 1944 63)
+
+bloc le 28.02.1944
 EMPL :
 28.02.1944 pm 713
 
@@ -197,16 +233,6 @@ En vigueur le
 Etat
 Modification
 
-ev le 10.03.1944
-
-historique article
-historique article
-historique article
-
-(RA/FAO 1944 63)
-
-bloc le 28.02.1944
-
 Alinéa(s)
 
 150.11-03
@@ -221,7 +247,7 @@ EMPL :
 
 (RA/FAO 1947 515)
 
-historique article
+historique
 
 ev le 01.01.1948
 
@@ -238,10 +264,10 @@ Alinéa(s)
 En vigueur le
 Etat
 Abrogation
-historique article
+historique
 4
 Abrogation
-historique article
+historique
 5
 
 150.11-04
@@ -263,18 +289,43 @@ Art.
 
 Alinéa(s)
 1
-1-2
 
 En vigueur le
+
+1-2
+
+150.11-05
+
+modif. en
 
 Etat
 Modification
 Abrogation
 Modification
 
-historique article
-historique article
-historique article
+(RA/FAO 16.06.2009)
+
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+8
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Abrogation
+
+historique
 
 Tableau des commentaires (LASSI)
 
@@ -295,10 +346,10 @@ Art. 1
 
 lien vers article
 
-Comm. A : L'interdiaction de l'aﬃliation à l'Internationale communiste à été supprimée par décret du
-04.09.1946
+Comm. A : L'interdiction de l'aﬃliation à l'Internationale communiste a été supprimée par décret
+du 04.09.1946
 
-Art. 3
+Art. 2
 
 lien vers article
 
@@ -308,7 +359,7 @@ Art. 6
 
 lien vers article
 
-Comm. A : Actuellement Département de la sécurité et de l’environnement
+Comm. A : Actuellement Département de la sécurité et de l'envrionnement
 Comm. B : Loi pénale vaudoise du 19.11.1940 ( RSV 311.15)
 
 Art. 8
