@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX A/4"
 title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37407/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/37409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7405"
 format: "pdf"
 ---
@@ -47,14 +47,14 @@ Bürgschaft des Kantons zur Verfügung gestellt.
 Art. 4 *
 Verwendung der Mittel
 1 Der Kanton setzt die Mittel dieses Fonds wie folgt ein:
+
 a. zur Verbürgung von Bankkrediten;
 b. zur Gewährung zinsgünstiger, zu amortisierender Darlehen;
 c. zur Mitfinanzierung von Forschungs-, Investitions- und Entwicklungsprojekten, wobei diese Darlehen zeitlich zu befristen und nach angemessener Dauer zurückzuzahlen sind;
 d. zur Gewährung von Zinskostenbeiträgen.
 2 Bei allen Förderungsmassnahmen ist auf das Interesse des Kantons, der
 betreffenden Region oder Gemeinde Rücksicht zu nehmen. Den Belangen
-
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 1
 
@@ -81,20 +81,21 @@ des Dienstleistungssektors und der Arbeitnehmer angehören.
 Das Departement holt für die einzelnen Gesuche zuhanden der Kommission
 und des Regierungsrates die Stellungnahme der zuständigen Organe der
 betroffenen Gemeinde oder Region ein.
-Art. 6
+Art. 6 *
 Entscheid
 Der Regierungsrat befindet über die Gesuche auf Antrag der vorberatenden
-Kommission nach freiem Ermessen. Seine Entscheide brauchen nicht näher
-begründet zu werden und sind endgültig.
+Kommission nach freiem Ermessen. Seine Entscheide sind endgültig;
+vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter
+Zuwendungen.
 Art. 7
 Inkrafttreten, Vollzug
-1
-
-Dieses Gesetz tritt auf den 1. Juli 1978 in Kraft.
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-3 Er erstattet dem Landrat alljährlich im Amtsbericht Rechenschaft über die in
-Anwendung dieses Gesetzes getroffenen Massnahmen.
+1 Dieses Gesetz tritt auf den 1. Juli 1978 in Kraft.
 2
+
+Der Regierungsrat wird mit dem Vollzug beauftragt.
+Er erstattet dem Landrat alljährlich im Amtsbericht Rechenschaft über die in
+Anwendung dieses Gesetzes getroffenen Massnahmen.
+3
 
 Änderungen des Gesetzes:
 LG 4. Mai 1980
@@ -103,8 +104,21 @@ Art. 4 a (n)
 LG 7. Mai 1995
 (SBE 6. Bd. Heft 1 S. 28)
 Art. 4 Abs. 1 Bst. c und d (n) in Kraft ab 1. Juli 1995
-LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
-Art. 5 Abs. 2 und 3 in Kraft ab sofort (RVO)
 
 2
+
+Wirtschaftsförderungsgesetz
+LG 7. Mai 2006
+LG 4. Mai 2008
+
+1. 7. 2008 – 33
+
+IX A/4
+
+(SBE 10. Bd. Heft 1 S. 79)
+Art. 5 Abs. 2 und 3 in Kraft ab sofort (RVO)
+(SBE 10. Bd. Heft 7 S. 520)
+Art. 6 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+Ziff. III
+
+3
