@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/747"
 title: "Verordnung vom 8. November 2006 über die Kennzeichnungen «Berg» und «Alp» für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse (Berg- und Alp-Verordnung, BAlV)"
 short: "BAlV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/747/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-747-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/747/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-747-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 für landwirtschaftliche Erzeugnisse und
 verarbeitete landwirtschaftliche Erzeugnisse
 (Berg- und Alp-Verordnung, BAlV)
-vom 8. November 2006 (Stand am 5. Dezember 2006)
+vom 8. November 2006 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe c und 177 Absatz 1
@@ -82,16 +82,15 @@ SR 910.1
 1
 
 910.19
+Art. 3
 
 Landwirtschaft
 
-Art. 3
-
 Zertifizierung
 
-1 Die Kennzeichnung «Berg» oder «Alp» darf nur verwendet werden, wenn die
+1 Die Kennzeichnung «Berg» oder «Alp» darf nur verwendet werden, wenn die Ein-
 
-Einhaltung der Anforderungen zertifiziert wurde.
+haltung der Anforderungen zertifiziert wurde.
 2 Nicht zertifizierungspflichtig sind Sömmerungsbetriebe und Betriebe, die Direkt-
 
 verkauf von betriebseigenen landwirtschaftlichen Erzeugnissen und auf dem Betrieb
@@ -114,6 +113,16 @@ Erzeugnissen nach Buchstabe a hergestellt und im Sömmerungsgebiet oder
 einer ganz oder teilweise in einer Bergzone oder dem Sömmerungsgebiet
 gelegenen Gemeinde verarbeitet werden.
 
+1bis Die Kennzeichnung «Berg» darf auch verwendet werden für:
+
+a.
+
+Milch: wenn die Verarbeitung der Rohmilch zu genussfertiger Milch ausserhalb des Gebietes nach Absatz 1 erfolgt;
+
+b.
+
+Käse: wenn die Reifung ausserhalb des Gebietes nach Absatz 1 erfolgt.3
+
 2 Bei verarbeiteten landwirtschaftlichen Erzeugnissen, die aus landwirtschaftlichen
 
 Erzeugnissen nach Absatz 1 Buchstabe a hergestellt und in einem anderen Gebiet als
@@ -127,31 +136,47 @@ Futtermittel
 
 Bei Erzeugnissen mit der Kennzeichnung «Berg» müssen mindestens 70 Prozent der
 Futterration für Wiederkäuer, bezogen auf die Trockensubstanz, aus dem Sömmerungsgebiet oder einer Bergzone stammen.
-Art. 6
+Art. 64
 
 Zutaten
 
 1 Bei Erzeugnissen mit der Kennzeichnung «Berg» müssen die landwirtschaftlichen
 
 Zutaten aus dem Sömmerungsgebiet oder einer Bergzone stammen.
-2 Landwirtschaftliche
-
-Zutaten pflanzlichen Ursprungs sowie Naturdärme für die
-Wurstherstellung, die nicht aus dem Sömmerungsgebiet oder einer Bergzone stammen, dürfen verwendet werden, sofern sie in der Zutatenliste entsprechend gekennzeichnet werden. Ihr Anteil darf nicht mehr als 10 Prozent der landwirtschaftlichen
-Zutaten, bezogen auf das Gewicht zum Zeitpunkt der Verarbeitung, betragen. Zucker
-und Zutaten nicht landwirtschaftlichen Ursprungs werden nicht eingerechnet.
 
 2
+3
+4
 
 2
 
 SR 912.1
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
 
 Berg- und Alp-Verordnung
 
-Art. 7
-
 910.19
+
+2 Landwirtschaftliche
+
+Zutaten, die nicht aus dem Sömmerungsgebiet oder einer
+Bergzone stammen, dürfen verwendet werden, wenn der Betrieb gegenüber der
+Zertifizierungsstelle nachweisen kann, dass keine entsprechenden Zutaten aus dem
+Sömmerungsgebiet oder einer Bergzone verfügbar sind.
+
+3 Sie müssen im Verzeichnis der Zutaten entsprechend gekennzeichnet werden. Ihr
+
+Anteil darf nicht mehr als 10 Prozent der landwirtschaftlichen Zutaten, bezogen auf
+das Gewicht zum Zeitpunkt der Verarbeitung, betragen. Zucker und Zutaten nicht
+landwirtschaftlichen Ursprungs werden nicht eingerechnet.
+4 In einem Erzeugnis mit der Kennzeichnung «Berg» darf eine Zutat aus dem Söm-
+
+merungsgebiet oder einer Bergzone nicht zusammen mit derselben, jedoch nicht aus
+diesen Gebieten stammenden Zutat enthalten sein.
+Art. 7
 
 Besondere Vorschriften für die Fleischproduktion
 
@@ -174,48 +199,61 @@ a.
 
 landwirtschaftliche Erzeugnisse, die im Sömmerungsgebiet nach Artikel 1
 Absatz 2 der Landwirtschaftlichen Zonen-Verordnung vom 7. Dezember
-19983 erzeugt werden;
+19985 erzeugt werden;
 
 b.
 
 verarbeitete landwirtschaftliche Erzeugnisse, die aus landwirtschaftlichen
 Erzeugnissen nach Buchstabe a hergestellt und im Sömmerungsgebiet verarbeitet werden.
 
+1bis Die Kennzeichnung «Alp» darf auch verwendet werden für:
+
+a.
+
+Milch: wenn die Verarbeitung der Rohmilch zu genussfertiger Milch ausserhalb des Gebietes nach Absatz 1 erfolgt;
+
+b.
+
+Käse: wenn die Reifung ausserhalb des Gebietes nach Absatz 1 erfolgt.6
+
 2 Bei verarbeiteten landwirtschaftlichen Erzeugnissen, die aus landwirtschaftlichen
 
 Erzeugnissen nach Absatz 1 Buchstabe a hergestellt werden, jedoch nicht im Sömmerungsgebiet verarbeitet werden, kann für Rohstoffe die Kennzeichnung «Alp»
 verwendet werden, wenn diese Rohstoffe die Voraussetzungen von Absatz 1 Buchstabe a erfüllen.
-3 Absatz 2 gilt nicht für gereiften Käse im Sinne der Lebensmittelgesetzgebung.
-
-Art. 9
-
-Besondere Vorschriften für Alpprodukte
-
-1 Bei Erzeugnissen mit der Kennzeichnung «Alp» müssen die Anforderungen nach
-
-Artikel 10 Absatz 1 Buchstaben f und g der Sömmerungsbeitragsverordnung vom
-29. März 20004 eingehalten werden.
-2 Schlachttiere müssen im Kalenderjahr ihrer Schlachtung während der ortsüblichen
-
-Dauer gesömmert worden sein.
-3 Die Schlachtung der Tiere kann ausserhalb des Sömmerungsgebiets erfolgen.
-4 Landwirtschaftliche Zutaten pflanzlichen Ursprungs, sowie Naturdärme für die
-
-Wurstherstellung, die nicht aus dem Sömmerungsgebiet stammen, dürfen verwendet
-werden, sofern sie in der Zutatenliste entsprechend gekennzeichnet werden. Artikel 6
-Absatz 2 gilt sinngemäss.
-
-3
-4
+5
+6
 
 SR 912.1
-SR 910.133
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
 
 3
 
 910.19
 
 Landwirtschaft
+
+3 Absatz 2 gilt nicht für gereiften Käse im Sinne der Lebensmittelgesetzgebung.
+
+Art. 97
+
+Besondere Vorschriften für Alpprodukte
+
+1 Bei Erzeugnissen mit der Kennzeichnung «Alp» müssen die landwirtschaftlichen
+
+Zutaten aus dem Sömmerungsgebiet stammen.
+2 Landwirtschaftliche Zutaten, die nicht aus dem Sömmerungsgebiet stammen, dürfen
+
+verwendet werden, wenn der Betrieb gegenüber der Zertifizierungsstelle nachweisen
+kann, dass keine entsprechenden Zutaten aus dem Sömmerungsgebiet verfügbar sind.
+Artikel 6 Absätze 3 und 4 gilt sinngemäss.
+3 Bei Erzeugnissen mit der Kennzeichnung «Alp» müssen die Anforderungen nach
+
+Artikel 17 der Sömmerungsbeitragsverordnung vom 14. November 20078 eingehalten werden.
+4 Schlachttiere müssen im Kalenderjahr ihrer Schlachtung während der ortsüblichen
+
+Dauer gesömmert worden sein.
+5 Die Schlachtung der Tiere kann ausserhalb des Sömmerungsgebiets erfolgen.
 
 Art. 10
 
@@ -225,10 +263,12 @@ Kontrolle durch die Zertifizierungsstelle
 
 Kennzeichnungen «Berg» oder «Alp» für Endprodukte verwenden (Verwender),
 mindestens einmal alle zwei Jahre durch eine vom Verwender beauftragte Zertifizierungsstelle oder eine von dieser beauftragte Inspektionsstelle zu kontrollieren.
-2 Die Einhaltung der Anforderungen dieser Verordnung ist bei einer repräsentativen
+Die Einhaltung der Anforderungen dieser Verordnung ist bei einer repräsentativen
+Auswahl der Betriebe der Produktion, der Verarbeitung und des Vertriebs, die
+Erzeugnisse nach Artikel 1 direkt oder indirekt an die Verwender liefern, zu kontrollieren.9
 
-Auswahl der Betriebe, welche die Rohstoffe an die Verwender liefern (Lieferanten),
-zu kontrollieren.
+2
+
 3 Die Kontrollen nach den Absätzen 1 und 2 sind, soweit möglich, auf bestehende
 
 privatrechtliche und öffentlichrechtliche Kontrollen abzustimmen.
@@ -244,14 +284,28 @@ a.
 
 eine Buchhaltung führen;
 
-b.
+b.10 eine Liste der Betriebe führen, die dieser Verordnung unterstehende Erzeugnisse liefern;
+7
+8
+9
+10
 
-eine Liste der Lieferanten führen, die dieser Verordnung unterstehende Erzeugnisse liefern;
+4
 
-c.
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
+SR 910.133
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
 
-die Kosten der bei ihren Lieferanten vorgenommenen Kontrollen tragen;
+Berg- und Alp-Verordnung
 
+910.19
+
+c.11 die Kosten sämtlicher Kontrollen tragen, die im Rahmen der Zertifizierung
+durchgeführt werden;
 d.
 
 alle Massnahmen treffen, die zur Identifizierung der Warenpartien und zur
@@ -266,13 +320,9 @@ Art. 12
 
 Zertifizierungsstellen
 
-Die Zertifizierungs- und Inspektionsstellen müssen nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 19965 für ihre Tätigkeit nach dieser Verordnung:
+1 Die Zertifizierungs- und Inspektionsstellen müssen nach der Akkreditierungs- und
 
-5
-
-4
-
+Bezeichnungsverordnung vom 17. Juni 199612 für ihre Tätigkeit nach dieser Verordnung:
 a.
 
 in der Schweiz akkreditiert sein;
@@ -287,22 +337,21 @@ c.
 nach schweizerischem Recht auf andere Weise ermächtigt oder anerkannt
 sein.
 
-SR 946.512
+2 Die
 
-Berg- und Alp-Verordnung
+Zertifizierungsstellen müssen in Zusammenarbeit mit dem Verwender ein
+Konzept für die Durchführung der Kontrollen nach Artikel 10 Absatz 2 erstellen.13
 
 Art. 13
-
-910.19
 
 Vollzug
 
 1 Die Organe der kantonalen Lebensmittelkontrolle vollziehen diese Verordnung
 
 nach der Lebensmittelgesetzgebung.
-2 Sie melden dem Bundesamt und den Zertifizierungsstellen die festgestellten Un-
+2 Sie melden dem Bundesamt und den Zertifizierungsstellen die festgestellten Unre-
 
-regelmässigkeiten.
+gelmässigkeiten.
 3 Das Bundesamt beaufsichtigt die Zertifizierungsstellen, soweit die Aufsicht nicht im
 
 Rahmen der Akkreditierung gewährleistet ist. Es kann Weisungen erlassen.
@@ -310,11 +359,29 @@ Art. 14
 
 Änderung bisherigen Rechts
 
-Die Landwirtschaftliche Begriffsverordnung vom 7. Dezember 19986 wird wie folgt
+Die Landwirtschaftliche Begriffsverordnung vom 7. Dezember 199814 wird wie folgt
 geändert:
 Art. 29
 Aufgehoben
+
+11
+12
+13
+14
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
+SR 946.512
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5835).
+SR 910.91
+
+5
+
+910.19
 Art. 15
+
+Landwirtschaft
 
 Übergangsbestimmungen
 
@@ -331,13 +398,3 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 6
-
-SR 910.91
-
-5
-
-910.19
-
-6
-
-Landwirtschaft
