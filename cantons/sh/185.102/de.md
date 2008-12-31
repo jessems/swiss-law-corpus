@@ -3,11 +3,13 @@ jurisdiction: "SH"
 number: "185.102"
 title: "Reglement der Verwaltungskommission zur Verordnung über die Kantonale Pensionskasse Schaffhausen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74415/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/74418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14735"
 format: "pdf"
 ---
+
+185.102
 
 Reglement
 der Verwaltungskommission zur
@@ -15,108 +17,141 @@ Verordnung über die
 Kantonale Pensionskasse Schaffhausen
 vom 13. Dezember 2006
 
-Die Verwaltungskommission der Kantonalen Pensionskasse Schaffhausen,
-gestützt auf §19 der Verordnung des Regierungsrates über die Kantonale Pensionskasse Schaffhausen vom 26. September 2006,
+Die Verwaltungskommission
+Schaffhausen,
+
+der
+
+Kantonalen
+
+Pensionskasse
+
+gestützt auf §19 der Verordnung des Regierungsrates über die
+Kantonale Pensionskasse Schaffhausen vom 26. September 2006,
 beschliesst:
 
-1.
-
-Delegiertenversammlung
-
+1. Delegiertenversammlung
 §1
-Delegierten-versammlung
-
-Die Delegiertenversammlung setzt sich aus 56 Aktiv-Versicherten und aus vier Rentnerinnen bzw. Rentnern zusammen.
+Die Delegiertenversammlung setzt sich aus 56 Aktiv-Versicherten Delegiertenversammlung
+und aus vier Rentnerinnen bzw. Rentnern zusammen.
 §2
-Wahlgruppen
-1 Für die Wahl der Delegierten werden die Aktiv-Versicherten durch die Verwaltung der Kantonalen Pensionskasse nach Dienststellen,
-
-Anstalten, Berufen und angeschlossenen Arbeitgebern in Wahlgruppen eingeteilt. Die Einteilung wird der Verwaltungskommission vor jeder
-Wahl zur Entscheidung vorgelegt.
-2 Die Rentner und Rentnerinnen bilden eine eigene Wahlgruppe.
-
+1
+Für die Wahl der Delegierten werden die Aktiv-Versicherten durch Wahlgruppen
+die Verwaltung der Kantonalen Pensionskasse nach Dienststellen,
+Anstalten, Berufen und angeschlossenen Arbeitgebern in Wahlgruppen eingeteilt. Die Einteilung wird der Verwaltungskommission
+vor jeder Wahl zur Entscheidung vorgelegt.
+2
+Die Rentner und Rentnerinnen bilden eine eigene Wahlgruppe.
 §3
-Verteilung der Sitze
-1 Jede Wahlgruppe hat Anspruch auf eine bestimmte Anzahl Sitze.
-2 Die Anzahl Sitze einer Wahlgruppe bestimmt sich nach der Anzahl Aktiv-Versicherte der jeweiligen Wahlgruppe.
+1
+Jede Wahlgruppe hat Anspruch auf eine bestimmte Anzahl Sitze. Verteilung der
+Sitze
+2
+Die Anzahl Sitze einer Wahlgruppe bestimmt sich nach der Anzahl Aktiv-Versicherte der jeweiligen Wahlgruppe.
 
-§4
+Amtsblatt 2007, S. 1895
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+1
+
+185.102
+
 Wahlmodus
 
-Die Wahl der Delegierten kann sowohl auf Wahlversammlungen als auch auf dem Korrespondenzweg vorgenommen werden, sofern in
-letzterem Fall persönliche Stimmrechtsausweise ausgehändigt werden. Entsprechend dem Gesetz über die Durchführung von Wahlen ohne
-Wahlgang vom 19. November 1956 kann aber auch das stille Wahlverfahren durchgeführt werden.
-§5
 Zeitlicher Ablauf
 
-Rechtzeitig vor Ablauf der Amtsperiode legt die Verwaltung der Kantonalen Pensionskasse Schaffhausen der Verwaltungskommission eine
-Liste der Sitzverteilung und einen Vorschlag für den zeitlichen Ablauf der Wahlen vor.
-§6
 Wahlvorschläge
-1 Zum Zeitpunkt der Gesamterneuerungswahlen sind die Wahlen der Delegierten durchzuführen. Die Verwaltung der Kantonalen Pensionskasse
 
-Schaffhausen fordert die jeweilige Wahlgruppe mit Brief und Hinweis auf die verschiedenen Verfahrensmöglichkeiten auf, die Wahlen
-durchzuführen.
-2 Die entsprechenden Wahlprotokolle müssen der Verwaltung der Kantonalen Pensionskasse Schaffhausen bis spätestens Ende November des
+Ergänzungswahlen
 
-Wahljahres zugestellt werden.
+Reglement zur VO über die Kantonale Pensionskasse
+
+§4
+Die Wahl der Delegierten kann sowohl auf Wahlversammlungen als
+auch auf dem Korrespondenzweg vorgenommen werden, sofern in
+letzterem Fall persönliche Stimmrechtsausweise ausgehändigt
+werden. Entsprechend dem Gesetz über die Durchführung von
+Wahlen ohne Wahlgang vom 19. November 1956 kann aber auch
+das stille Wahlverfahren durchgeführt werden.
+§5
+Rechtzeitig vor Ablauf der Amtsperiode legt die Verwaltung der
+Kantonalen Pensionskasse Schaffhausen der Verwaltungskommission eine Liste der Sitzverteilung und einen Vorschlag für den zeitlichen Ablauf der Wahlen vor.
+§6
+1
+Zum Zeitpunkt der Gesamterneuerungswahlen sind die Wahlen
+der Delegierten durchzuführen. Die Verwaltung der Kantonalen
+Pensionskasse Schaffhausen fordert die jeweilige Wahlgruppe mit
+Brief und Hinweis auf die verschiedenen Verfahrensmöglichkeiten
+auf, die Wahlen durchzuführen.
+2
+Die entsprechenden Wahlprotokolle müssen der Verwaltung der
+Kantonalen Pensionskasse Schaffhausen bis spätestens Ende November des Wahljahres zugestellt werden.
 §7
-Ergänzungs-wahlen
-
-Ergänzungswahlen für während der Amtsperiode ausgeschiedene Delegierte finden nur statt, wenn die Delegiertenzahl einer Wahlgruppe unter
-die Hälfte der ihr zustehenden Sitze sinkt.
+Ergänzungswahlen für während der Amtsperiode ausgeschiedene
+Delegierte finden nur statt, wenn die Delegiertenzahl einer Wahlgruppe unter die Hälfte der ihr zustehenden Sitze sinkt.
 
 2.
 
 Entschädigungen
 
-§8
 Präsidium
 
-Die Präsidentin oder der Präsident bezieht kein Sitzungsgeld. Die Pauschalentschädigung in der Höhe von Fr. 5'000.- pro Jahr wird dem
-Ruhegehaltsfonds des Regierungsrates zugewiesen.
-§9
+§ 8 5)
+Die Präsidentin oder der Präsident bezieht kein Sitzungsgeld. Die
+Pauschalentschädigung in der Höhe von Fr. 5'000.- pro Jahr wird
+dem Kanton zugewiesen.
+
 Ausschuss
 
-Die Mitglieder des Ausschusses der Verwaltungskommission beziehen ein Sitzungsgeld in der Höhe von Fr. 400.- inkl. Spesen pro Sitzung.
+§9
+Die Mitglieder des Ausschusses der Verwaltungskommission beziehen ein Sitzungsgeld in der Höhe von Fr. 400.- inkl. Spesen pro
+Sitzung.
+
+2
+
+Schaffhauser Rechtsbuch 1997
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
 § 10
-Verwaltungs-kommisson
-
-Die Mitglieder der Verwaltungskommission beziehen ein Sitzungsgeld in der Höhe von Fr. 400.- inkl. Spesen pro Sitzung.
+Die Mitglieder der Verwaltungskommission beziehen ein Sitzungs- Verwaltungskommisson
+geld in der Höhe von Fr. 400.- inkl. Spesen pro Sitzung.
 § 11
-Anlage-kommission
-
-Die Mitglieder der Anlagekommission beziehen ein Sitzungsgeld in der Höhe von Fr. 400.- inkl. Spesen pro Sitzung.
+Die Mitglieder der Anlagekommission beziehen ein Sitzungsgeld in Anlagekommission
+der Höhe von Fr. 400.- inkl. Spesen pro Sitzung.
 § 12
-Liegenschaften-kommission
-1 Die Mitglieder der Liegenschaftenkommission beziehen ein Sitzungsgeld in der Höhe von Fr. 400.- inkl. Spesen pro Sitzung.
-2 Spesen für Besichtigungen von Liegenschaften richten sich nach der Verordnung des Regierungsrates des Kantons Schaffhausen über die
+1
+Die Mitglieder der Liegenschaftenkommission beziehen ein Sit- Liegenschaftenkommission
+zungsgeld in der Höhe von Fr. 400.- inkl. Spesen pro Sitzung.
+2
+Spesen für Besichtigungen von Liegenschaften richten sich nach
+der Verordnung des Regierungsrates des Kantons Schaffhausen
+über die Spesenvergütungen an das Staatspersonal.
 
-Spesenvergütungen an das Staatspersonal.
-
-3.
-
-Vorsorgeplan
-
+3. Vorsorgeplan
 § 13 3)
-Grunddaten
-
 Der Vorsorgeplan basiert auf folgenden Modellannahmen:
 Jährlicher Teuerungsausgleich:
-
 1.5 %
-
 Verzinsung des Altersguthabens:
-
 2.75%
 
+Grunddaten
+
 Modelllohnentwicklung
+Lohnentwicklung
+
 Massgebliches
 Alter
 
 Lohnentwicklung
 
-Massgebliches
+Mass
+gebliches
 Alter
 
 Lohnentwicklung
@@ -128,8 +163,6 @@ Lohnentwicklung
 
 Massgebliches
 Alter
-
-Lohnentwicklung
 
 25
 
@@ -243,6 +276,10 @@ Lohnentwicklung
 
 0.25 %
 
+55
+
+0.30 %
+
 32
 
 1.60 %
@@ -251,14 +288,6 @@ Lohnentwicklung
 
 0.60 %
 
-55
-
-0.30 %
-
-63
-
-0.25 %
-
 33
 
 1.60 %
@@ -266,10 +295,6 @@ Lohnentwicklung
 45
 
 0.60 %
-
-64
-
-0.25 %
 
 34
 
@@ -291,34 +316,56 @@ Lohnentwicklung
 
 1.60 %
 
-Die Erhöhung bezieht sich auf die versicherte Besoldung und ist auf den ersten Januar nach Vollendung des entsprechenden Altersjahres
-gerechnet.
-§ 14 3)
+Schaffhauser Rechtsbuch 1997
+
+63
+
+0.25 %
+
+64
+
+0.25 %
+
+1/2009
+
+3
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+Die Erhöhung bezieht sich auf die versicherte Besoldung und ist
+auf den ersten Januar nach Vollendung des entsprechenden Altersjahres gerechnet.
+
 Richtwerte
 
-Die Richtwerte der Altersguthaben am Ende des Kalenderjahres nach der Verbuchung der jährlichen Altersgutschriften und Zinsen sind in der
-folgenden Tabelle nach dem Alter der Versicherten in Prozent der versicherten Besoldung zusammengestellt:
-
+§ 14 3)
+Die Richtwerte der Altersguthaben am Ende des Kalenderjahres
+nach der Verbuchung der jährlichen Altersgutschriften und Zinsen
+sind in der folgenden Tabelle nach dem Alter der Versicherten in
+Prozent der versicherten Besoldung zusammengestellt:
 Vorsorgeplan Standard
+
+4
 
 Vorsorgeplan Plus
 
-Massgeb-liches
+Massgebliches
 Alter
 
 Richtwert
 
-Massgeb-liches
+Massgebliches
 Alter
 
 Richtwert
 
-Massgeb-liches
+Massgebliches
 Alter
 
 Richtwert
 
-Massgeb-liches
+Massgebliches
 Alter
 
 Richtwert
@@ -651,13 +698,24 @@ Richtwert
 
 330
 
-§ 15 3)
-Umwandlungs-sätze
-1Der Umwandlungssatz in Prozenten zur Bestimmung der jährlichen Rente ist der folgenden Tabelle zu entnehmen. Für Bruchteile von Jahren
+Schaffhauser Rechtsbuch 1997
 
-werden Zwischenwerte berechnet. Die Umwandlungssätze basieren auf der VZ 2005 und einem technischen Zinssatz von 3.5%.
-Massgebliches Umwandlungssatz Massgebliches
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+3)
+
+§ 15
+1
+Der Umwandlungssatz in Prozenten zur Bestimmung der jährli- Umwandlungschen Rente ist der folgenden Tabelle zu entnehmen. Für Bruchteile sätze
+von Jahren werden Zwischenwerte berechnet. Die Umwandlungssätze basieren auf der VZ 2005 und einem technischen Zinssatz
+von 3.5%.
+Massgebliches
 Alter
+
+Umwandlungssatz
+
+Massgebliches
 Alter
 
 Umwandlungssatz
@@ -706,11 +764,18 @@ Umwandlungssatz
 
 6.27
 
-2 Versicherten mit Geburtsjahrgang 1950 oder älter werden die Umwandlungssätze auf den 31. Dezember 2007 gerechnet nach folgender
+2
 
-Tabelle festgeschrieben. Bei der Berechnung der Altersrente gilt dann der höhere der beiden Umwandlungssätze nach Abs. 1 oder Abs. 2.
-Massgebliches Umwandlungssatz Massgebliches
+Versicherten mit Geburtsjahrgang 1950 oder älter werden die
+Umwandlungssätze auf den 31. Dezember 2007 gerechnet nach
+folgender Tabelle festgeschrieben. Bei der Berechnung der Altersrente gilt dann der höhere der beiden Umwandlungssätze nach
+Abs. 1 oder Abs. 2.
+Massgebliches
 Alter
+
+Umwandlungssatz
+
+Massgebliches
 Alter
 
 Umwandlungssatz
@@ -755,511 +820,499 @@ Umwandlungssatz
 
 7.15
 
-§ 16 3)
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+5
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
 Beitrag
 
+§ 16 5)
 Die Aktiv-Versicherten und die Arbeitgeber leisten folgende Beiträge in Prozenten der versicherten Besoldung:
 
 Vorsorgeplan Standard
-Aktiv-Versicherte
-Massgebliches
+Massgebliches Risikobeitrag
 Alter
-
-Risiko-beitrag Spar-beitrag
-
-Arbeitgeber
-
-Total-beitrag
-
-Totalbeitrag
-
 18 bis 24
-
-0.800
-
-0.000
-
-0.800
-
-1.200
-
 25 bis 30
-
-2.000
-
-5.500
-
-7.500
-
-11.250
-
 31 bis 35
-
-2.000
-
-6.500
-
-8.500
-
-12.750
-
 36 bis 40
-
-2.000
-
-7.000
-
-9.000
-
-13.500
-
 41 bis 45
-
-2.000
-
-7.750
-
-9.750
-
-14.625
-
 46 bis 50
-
-2.000
-
-8.750
-
-10.750
-
-16.125
-
 51 bis 55
-
-2.000
-
-9.250
-
-11.250
-
-16.875
-
 56 bis 65
 
+0.800
+2.000
+2.000
+2.000
+2.000
+2.000
+2.000
 2.000
 
-9.500
-
-11.500
-
-17.250
-
-Vorsorgeplan Plus
 Aktiv-Versicherte
-Massgebliches
-Alter
-
-Risiko-beitrag Spar-beitrag
+SparTotalbeitrag
+beitrag
+0.000
+6.000
+7.000
+7.500
+8.000
+9.000
+10.000
+11.000
 
 Arbeitgeber
-
-Total-beitrag
-
 Totalbeitrag
 
-18 bis 24
-
 0.800
-
-0.000
-
-0.800
+8.000
+9.000
+9.500
+10.000
+11.000
+12.000
+13.000
 
 1.200
-
-25 bis 30
-
-2.000
-
-5.500
-
-7.500
-
-11.250
-
-31 bis 35
-
-2.000
-
-6.500
-
-8.500
-
-12.750
-
-36 bis 40
-
-2.000
-
-7.000
-
-9.000
-
+12.000
 13.500
+14.250
+15.000
+16.500
+18.000
+19.500
 
-41 bis 45
-
-2.000
-
-7.750
-
-9.750
-
-14.625
-
-46 bis 50
-
-2.000
-
-14.125
-
-16.125
-
-16.125
-
-51 bis 55
-
-2.000
-
-14.875
-
-16.875
-
-16.875
-
-56 bis 63
-
-2.000
-
-15.250
-
-17.250
-
-17.250
-
-64 bis 65
-
-2.000
-
+Aktiv-Versicherte
+SparTotalbeitrag
+beitrag
+0.000
+0.800
+6.000
+8.000
+7.000
+9.000
+7.500
 9.500
+8.000
+10.000
+14.500
+16.500
+16.000
+18.000
+17.500
+19.500
+11.000
+13.000
 
-11.500
+Arbeitgeber
+Totalbeitrag
 
-17.250
+Vorsorgeplan Plus
+Massgebliches Risikobeitrag
+Alter
+18 bis 24
+0.800
+25 bis 30
+2.000
+31 bis 35
+2.000
+36 bis 40
+2.000
+41 bis 45
+2.000
+46 bis 50
+2.000
+51 bis 55
+2.000
+56 bis 63
+2.000
+64 bis 65
+2.000
+
+Risikobeitrag
+der Arbeitgeber
+
+1.200
+12.000
+13.500
+14.250
+15.000
+16.500
+18.000
+19.500
+19.500
 
 § 17 3)
-Risikobeitrag der Arbeitgeber
+0.25% der Gesamtsumme der versicherten Besoldungen gelten als
+Risikobeitrag der Arbeitgeber und sind in den Arbeitgeberbeiträgen
+von § 16 eingerechnet.
+5)
 
-0.25% der Gesamtsumme der versicherten Besoldungen gelten als Risikobeitrag der Arbeitgeber und sind in den Arbeitgeberbeiträgen von § 16
-eingerechnet.
-§ 18 3)
-Altersgut-schriften
+Altersgutschriften
 
-Am Ende des Kalenderjahres oder bei Beendigung der Versicherungspflicht werden dem Alterssparkonto gemäss nachfolgender Tabelle die
-jährlichen Altersgutschriften in Prozenten der versicherten Besoldung gutgeschrieben. Für Bruchteile von Jahren werden Zwischenwerte
-berechnet.
+6
+
+§ 18
+Am Ende des Kalenderjahres oder bei Beendigung der Versicherungspflicht werden dem Alterssparkonto gemäss nachfolgender
+Schaffhauser Rechtsbuch 1997
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+Tabelle die jährlichen Altersgutschriften in Prozenten der versicherten Besoldung gutgeschrieben. Für Bruchteile von Jahren werden
+Zwischenwerte berechnet.
 Vorsorgeplan Standard
 Massgebliches Alter
 
+25 bis 30
+31 bis 35
+36 bis 40
+41 bis 45
+46 bis 50
+51 bis 55
+56 bis 60
+61 bis 63
+64 bis 65
+
 Altersgutschrift
+
+12.000
+15.000
+19.000
+22.000
+25.000
+28.000
+31.000
+32.000
+32.000
 
 Vorsorgeplan Plus
 Altersgutschrift
 
-25 bis 30
+12.000
+15.000
+19.000
+22.000
+30.500
+34.000
+37.500
+38.500
+32.000
 
-11.000
-
-11.000
-
-31 bis 35
-
-14.000
-
-14.000
-
-36 bis 40
-
-17.500
-
-17.500
-
-41 bis 45
-
-21.250
-
-21.250
-
-46 bis 50
-
-24.000
-
-29.375
-
-51 bis 55
-
-26.500
-
-32.125
-
-56 bis 63
-
-27.250
-
-33.000
-
-64 bis 65
-
-27.250
-
-27.250
-
-4.
-
-Einkauf
-
+4. Einkauf
 § 19
-Eintrittsgeld
-
-Das maximale Eintrittsgeld ist so zu berechnen, dass das Altersguthaben am Ende des Eintrittsjahres den Richtwert gemäss § 14 erreicht.
+Das maximale Eintrittsgeld ist so zu berechnen, dass das Alters- Eintrittsgeld
+guthaben am Ende des Eintrittsjahres den Richtwert gemäss § 14
+erreicht.
 § 20
-Freiwilliger Einkauf, Wiedereinkäufe
-1 Im Januar erhält jedes Mitglied einen Versicherungsausweis, der den Stand des Altersguthabens am Ende des Vorjahres und den Richtwert
-
-gerechnet auf der aktuellen Besoldung enthält.
-2 Aktiv-Versicherte, die das 65. Altersjahr noch nicht erreicht haben und deren Altersguthaben unter dem Richtwert liegt, haben vorbehältlich
-
-der Bundesgesetzgebung die Möglichkeit, mit einem freiwilligen Einkauf das Altersguthaben auf den Richtwert zu bringen.
-3 Freiwillige Einkäufe können in einem Betrag oder in Monatsraten beglichen werden. Die Höhe der Raten wird mit dem Zinssatz der
-
+1
+Im Januar erhält jedes Mitglied einen Versicherungsausweis, der Freiwilliger
+den Stand des Altersguthabens am Ende des Vorjahres und den Einkauf,
+Wiedereinkäufe
+Richtwert gerechnet auf der aktuellen Besoldung enthält.
+2
+Aktiv-Versicherte, die das 65. Altersjahr noch nicht erreicht haben
+und deren Altersguthaben unter dem Richtwert liegt, haben vorbehältlich der Bundesgesetzgebung die Möglichkeit, mit einem freiwilligen Einkauf das Altersguthaben auf den Richtwert zu bringen.
+3
+Freiwillige Einkäufe können in einem Betrag oder in Monatsraten
+beglichen werden. Die Höhe der Raten wird mit dem Zinssatz der
 Altersguthaben der Aktiv-Versicherten berechnet.
-4 Wurden Einkäufe getätigt, dürfen die daraus resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus der Kasse
+4
+Wurden Einkäufe getätigt, dürfen die daraus resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus
+der Kasse zurückgezogen werden.
+5
+Wurden Vorbezüge für die Wohneigentumsförderung (WEF) getätigt, so dürfen freiwillige Einkäufe bis zum 57. Altersjahr erst vorgenommen werden, wenn die Vorbezüge zurückbezahlt sind. Nach
+Schaffhauser Rechtsbuch 1997
 
-zurückgezogen werden.
-5 Wurden Vorbezüge für die Wohneigentumsförderung (WEF) getätigt, so dürfen freiwillige Einkäufe bis zum 57. Altersjahr erst vorgenommen
+1/2009
 
-werden, wenn die Vorbezüge zurückbezahlt sind. Nach vollendetem 57. Altersjahr wird der mögliche Einkaufsbetrag um den Vorbezug für
-Wohneigentum reduziert.
-6 Von den Begrenzungen ausgenommen sind Wiedereinkäufe nach einer Ehescheidung oder nach einer Auflösung einer eingetragenen
+7
 
-Partnerschaft.
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+vollendetem 57. Altersjahr wird der mögliche Einkaufsbetrag um
+den Vorbezug für Wohneigentum reduziert.
+6
+Von den Begrenzungen ausgenommen sind Wiedereinkäufe nach
+einer Ehescheidung oder nach einer Auflösung einer eingetragenen Partnerschaft.
 
 5.
+Vorbezug
+
+Rückzahlung
+
+8
 
 Wohneigentumsförderung
 
 § 21
-Vorbezug
-1 Aktiv-Versicherte können bis zum vollendeten 57. Altersjahr ihr Altersguthaben für Wohneigentum zum eigenen Bedarf einsetzen.
-2 Der Mindestbetrag für den Vorbezug beträgt Fr. 20'000.-. Dieser Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an
-
+1
+Aktiv-Versicherte können bis zum vollendeten 57. Altersjahr ihr Altersguthaben für Wohneigentum zum eigenen Bedarf einsetzen.
+2
+Der Mindestbetrag für den Vorbezug beträgt Fr. 20'000.-. Dieser
+Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an
 Wohnbaugenossenschaften und von ähnlichen Beteiligungen sowie für Ansprüche gegenüber Freizügigkeitseinrichtungen.
-3 Ein Vorbezug kann alle fünf Jahre geltend gemacht werden.
-4 Aktiv-Versicherte dürfen bis zum 50. Altersjahr einen Betrag bis zur Höhe der Freizügigkeitsleistung beziehen. Aktiv-Versicherte, die das 50.
-
-Altersjahr überschritten haben, dürfen höchstens den grösseren der beiden nachfolgenden Beträge beziehen:
-a)
-
-den im Alter 50 ausgewiesenen Betrag der Freizügigkeit, erhöht um die nach Alter 50 vorgenommenen Rückzahlungen und vermindert um
-den Betrag, der aufgrund von Vorbezügen oder Verpfändungen nach dem Alter 50 für das Wohneigentum eingesetzt worden ist.
-
-b)
-
-die Hälfte der Differenz zwischen der Freizügigkeitsleistung im Zeitpunkt des Vorbezuges und der für das Wohneigentum in diesem
-Zeitpunkt bereits eingesetzten Freizügigkeitsleistungen.
-
-5 Aktiv-Versicherte können diesen Betrag auch für den Erwerb von Anteilscheinen einer Wohngenossenschaft oder ähnlicher Beteiligungen
-
-verwenden, wenn sie eine dadurch mitfinanzierte Wohnung selber benutzen.
-6 Ist die Antragstellerin resp. der Antragssteller verheiratet, so ist der Bezug nur zulässig, wenn der Ehegatte resp. die Ehegattin schriftlich
-
-zustimmt. Bei einer eingetragenen Partnerschaft wird diese Bestimmung sinngemäss angewandt.
+3
+Ein Vorbezug kann alle fünf Jahre geltend gemacht werden.
+4
+Aktiv-Versicherte dürfen bis zum 50. Altersjahr einen Betrag bis
+zur Höhe der Freizügigkeitsleistung beziehen. Aktiv-Versicherte,
+die das 50. Altersjahr überschritten haben, dürfen höchstens den
+grösseren der beiden nachfolgenden Beträge beziehen:
+a) den im Alter 50 ausgewiesenen Betrag der Freizügigkeit, erhöht um die nach Alter 50 vorgenommenen Rückzahlungen
+und vermindert um den Betrag, der aufgrund von Vorbezügen
+oder Verpfändungen nach dem Alter 50 für das Wohneigentum eingesetzt worden ist.
+b) die Hälfte der Differenz zwischen der Freizügigkeitsleistung
+im Zeitpunkt des Vorbezuges und der für das Wohneigentum
+in diesem Zeitpunkt bereits eingesetzten Freizügigkeitsleistungen.
+5
+Aktiv-Versicherte können diesen Betrag auch für den Erwerb von
+Anteilscheinen einer Wohngenossenschaft oder ähnlicher Beteiligungen verwenden, wenn sie eine dadurch mitfinanzierte Wohnung
+selber benutzen.
+6
+Ist die Antragstellerin resp. der Antragssteller verheiratet, so ist
+der Bezug nur zulässig, wenn der Ehegatte resp. die Ehegattin
+schriftlich zustimmt. Bei einer eingetragenen Partnerschaft wird
+diese Bestimmung sinngemäss angewandt.
 § 22
-Rückzahlung
-1 Der Mindestbetrag für die Rückzahlung beträgt Fr. 20'000.-.
-2 Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so ist die Rückzahlung in einem einzigen Betrag zu leisten.
+1
+Der Mindestbetrag für die Rückzahlung beträgt Fr. 20'000.-.
+
+Schaffhauser Rechtsbuch 1997
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+2
+Ist der ausstehende Vorbezug kleiner als der Mindestbetrag, so
+ist die Rückzahlung in einem einzigen Betrag zu leisten.
 
 § 23
-Verpfändung
-
-Der Anspruch auf Verpfändung richtet sich sinngemäss nach § 21 dieses Reglements.
+Der Anspruch auf Verpfändung richtet sich sinngemäss nach § 21 Verpfändung
+dieses Reglements.
 
 6.
 
 Invalidenrente
 
 § 24
-Härtefälle
-
-Die Höhe der Rente in einem Härtefall legt der Ausschuss gestützt auf § 62 Abs. 5 der Pensionskassenverordnung auf Antrag der Verwaltung
-fest.
+Die Höhe der Rente in einem Härtefall legt der Ausschuss gestützt Härtefälle
+auf § 62 Abs. 5 der Pensionskassenverordnung auf Antrag der
+Verwaltung fest.
 § 25
-Provisorische Rente
-
-Die Höhe der provisorischen Rente gemäss § 63 Abs. 1 der Pensionskassenverordnung wird von der Verwaltung festgesetzt.
+Die Höhe der provisorischen Rente gemäss § 63 Abs. 1 der Pensi- Provisorische
+Rente
+onskassenverordnung wird von der Verwaltung festgesetzt.
 
 7.
 
 Überbrückungsrente
 
 § 26 3)
-Überbrückungs-rente
-1 Eine Überbrückungsrente gemäss § 60 der Pensionskassenverordnung kann längstens bis zum Erreichen des ordentlichen AHV-Alters bezogen
-
-werden.
-2 Der lebenslange Abzug an der monatlichen Altersrente in Prozenten der monatlichen Überbrückungsrente ist der folgenden Tabelle zu
-
-entnehmen. Für Bruchteile von Jahren werden Zwischenwerte berechnet.
+1
+Eine Überbrückungsrente gemäss § 60 der Pensionskassenver- Überbrückungsordnung kann längstens bis zum Erreichen des ordentlichen AHV- rente
+Alters bezogen werden.
+2
+Der lebenslange Abzug an der monatlichen Altersrente in Prozenten der monatlichen Überbrückungsrente ist der folgenden Tabelle
+zu entnehmen. Für Bruchteile von Jahren werden Zwischenwerte
+berechnet.
 Bezugsdauer
-
-Abzug
-
-Bezugsdauer
-
-Abzug
-
 5 Jahre
 4 Jahre
 3 Jahre
 
+Abzug
 27.5 %
 23 %
 18.5 %
 
+Schaffhauser Rechtsbuch 1997
+
+Bezugsdauer
 2 Jahre
 1 Jahr
 
+Abzug
 13 %
 7%
 
-8.
+1/2009
 
+9
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+8.
 Sonderbeiträge
 
 § 27
-Sonderbeiträge
-
-Die Verwaltungskommission legt die Sonderbeiträge gemäss § 49 der Pensionskassenverordnung fest.
+Die Verwaltungskommission legt die Sonderbeiträge gemäss § 49
+der Pensionskassenverordnung fest.
 
 9.
+Indexfonds
+
+Indexfondsbeitrag
+
+Verzinsung
+
+Deckungskapital
+
+10
+
+Sonderbeiträge
 
 Indexfonds
 
 § 28
-Indexfonds
-1 Der Indexfonds dient zur Finanzierung von zusätzlichen Teuerungszulagen auf den Renten. Er wird entsprechend den Bestimmungen der
-
-Pensionskassenverordnung aus Beiträgen und allenfalls aus freien Mitteln der Kasse geäufnet.
-2 Die am 1. Januar 2007 laufenden Indexzulagen gleichen die Basisrenten bis zum Basisjahr 2000 auf den Indexstand des Landesindexes vom
-
-September 2001 aus.
+1
+Der Indexfonds dient zur Finanzierung von zusätzlichen Teuerungszulagen auf den Renten. Er wird entsprechend den Bestimmungen der Pensionskassenverordnung aus Beiträgen und allenfalls aus freien Mitteln der Kasse geäufnet.
+2
+Die am 1. Januar 2007 laufenden Indexzulagen gleichen die Basisrenten bis zum Basisjahr 2000 auf den Indexstand des Landesindexes vom September 2001 aus.
 § 29
-Indexfonds-beitrag
-
-Die Verwaltungskommission legt den gültigen Indexfondsbeitrag gemäss § 48 der Pensionskassenverordnung fest.
+Die Verwaltungskommission legt den gültigen Indexfondsbeitrag
+gemäss § 48 der Pensionskassenverordnung fest.
 § 30
-Verzinsung
-
-Das Fondsvermögen wird mit dem Zinssatz der Altersguthaben der Aktiv-Versicherten verzinst.
+Das Fondsvermögen wird mit dem Zinssatz der Altersguthaben der
+Aktiv-Versicherten verzinst.
 § 31
-Deckungs-kapital
-1 Die Deckungskapitalien der zusätzlichen Indexzulagen werden nach denselben Grundsätzen wie die Deckungskapitalien der übrigen
+1
+Die Deckungskapitalien der zusätzlichen Indexzulagen werden
+nach denselben Grundsätzen wie die Deckungskapitalien der übrigen Rentenleistungen berechnet.
+2
+Die Deckungskapitalien der zusätzlichen Indexzulagen, die entsprechenden Erhöhungen der Rückstellungen für die Zunahme der
+Lebenserwartung und die entsprechende Erhöhung der Bewertungsrückstellung technischer Zinssatz werden dem Indexfonds
+entnommen und in das Vorsorgekapital der Renten bzw. in die genannten Rückstellungen überführt.
 
-Rentenleistungen berechnet.
-2 Die Deckungskapitalien der zusätzlichen Indexzulagen, die entsprechenden Erhöhungen der Rückstellungen für die Zunahme der
+Schaffhauser Rechtsbuch 1997
 
-Lebenserwartung und die entsprechende Erhöhung der Bewertungsrückstellung technischer Zinssatz werden dem Indexfonds entnommen und in
-das Vorsorgekapital der Renten bzw. in die genannten Rückstellungen überführt.
+185.102
 
-10.
+Reglement zur VO über die Kantonale Pensionskasse
 
-Gebühren
-
+10. Gebühren
 § 32
-WEF-Vorbezug
-
-Der Gesuchsteller oder die Gesuchstellerin hat für einen WEF-Vorbezug eine Bearbeitungsgebühr von Fr. 200.- zu leisten.
+Der Gesuchsteller oder die Gesuchstellerin hat für einen WEF- WEF-Vorbezug
+Vorbezug eine Bearbeitungsgebühr von Fr. 200.- zu leisten.
 § 33
-Dienst-leistungen für angeschlossene Arbeitgeber
-1 Für die Ausrichtung der Übergangsrenten hat der jeweilige Arbeitgeber eine Gebühr zu entrichten. Die fällige Gebühr beträgt 2 % der für das
-
-jeweilige Jahr ausbezahlten Übergangsrentensumme.
-2 Für das Ausrichten von Indexzulagen, welche zu Lasten des Arbeitgebers von der Kasse ausgerichtet werden, hat der jeweilige Arbeitgeber
-
-eine Gebühr zu entrichten. Die fällige Gebühr beträgt 2 % der für das jeweilige Jahr ausbezahlten Indexzulagensumme.
+1
+Für die Ausrichtung der Übergangsrenten hat der jeweilige Ar- Dienstfür
+beitgeber eine Gebühr zu entrichten. Die fällige Gebühr beträgt 2 % leistungen
+angeschlossene
+der für das jeweilige Jahr ausbezahlten Übergangsrentensumme.
+Arbeitgeber
+2
+Für das Ausrichten von Indexzulagen, welche zu Lasten des Arbeitgebers von der Kasse ausgerichtet werden, hat der jeweilige
+Arbeitgeber eine Gebühr zu entrichten. Die fällige Gebühr beträgt
+2 % der für das jeweilige Jahr ausbezahlten Indexzulagensumme.
 § 34
-Ausser-ordentliche Dienst-leistungen
-
-Für ausserordentliche Aufwendungen, insbesondere Datenbekanntgaben, die umfangreiche Nachforschungen erfordern, kann eine Gebühr von
-maximal Fr. 300.- erhoben werden.
+Für ausserordentliche Aufwendungen, insbesondere Datenbekan- Ausserntgaben, die umfangreiche Nachforschungen erfordern, kann eine ordentliche
+DienstGebühr von maximal Fr. 300.- erhoben werden.
+leistungen
 
 11.
 
 Anhang
 
 § 35
-Anhang
-1 Die Höhe des massgeblichen Zinssatzes der Altersguthaben der Aktiv-Versicherten sowie die Höhe der zu leistenden Sonder- bzw.
-
+1
+Die Höhe des massgeblichen Zinssatzes der Altersguthaben der Anhang
+Aktiv-Versicherten sowie die Höhe der zu leistenden Sonder- bzw.
 Indexfondsbeiträge werden im Anhang aufgeführt.
-2 Die Verwaltungskommission hat jährlich über die Höhe des Zinssatzes der Altersguthaben der Aktiv-Versicherten und über die Höhe der zu
-
-leistenden Sonder- bzw. Indexfondsbeiträge zu beschliessen.
+2
+Die Verwaltungskommission hat jährlich über die Höhe des Zinssatzes der Altersguthaben der Aktiv-Versicherten und über die Höhe der zu leistenden Sonder- bzw. Indexfondsbeiträge zu beschliessen.
 
 12.
 
 Inkrafttreten
 
 § 36
+1
 Inkrafttreten
-1 Dieses Reglement tritt auf den 1. Januar 2007 in Kraft.
-2 Es ersetzt das Reglement vom 1. Januar 1995.
-3 Es ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+Dieses Reglement tritt auf den 1. Januar 2007 in Kraft.
+2
+Es ersetzt das Reglement vom 1. Januar 1995.
+1)
+3
+Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+11
+
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
 
 Fussnoten:
-Amtsblatt 2007, S. 189
 1) Amtsblatt 2006, S. 1895.
-2) Fassung gemäss B der Verwaltungskommission vom 16. März 2007,
+3) Fassung gemäss B der Verwaltungskommission vom 17. Oktober 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt
+2007, S. 1969).
+4) Fassung gemäss B der Verwaltungskommission vom 26.
+August 2008, in Kraft getreten am 1. Januar 2009 (Amtsblatt
+2008, S. 1986).
+5) Fassung gemäss B der Verwaltungskommission vom 17.
+Dezember 2008, in Kraft getreten am 1. Januar 2009 (Amtsblatt 2008, S. 1987).
 
-in Kraft getreten am 1. April 2007 (Amtsblatt 2007, S. 499).
-3) Fassung gemäss B der Verwaltungskommission vom 17. Oktober
+12
 
-2007, in Kraft getreten am 1. Januar 2008, (Amtsblatt 2007, S. 1969).
+Schaffhauser Rechtsbuch 1997
 
-Anhang zum Reglement der Verwaltungskommission zur Verordnung über die Kantonale
-Pensionskasse Schaffhausen
+185.102
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+Anhang zum Reglement der
+Verwaltungskommission zur Verordnung über
+die Kantonale Pensionskasse Schaffhausen
 1.
 
-Höhe des Zinssatzes der Altersguthaben für die Aktiv-Versicherten
-
-Das Altersguthaben der Aktiv-Versicherten wird mit einem Satz von jährlich 2.75 % verzinst. 3)
+Höhe des Zinssatzes der Altersguthaben für die AktivVersicherten
+Das Altersguthaben der Aktiv-Versicherten wird mit einem Satz von
+jährlich 2.00 % verzinst. 5)
 2.
 
 Sonderbeiträge gemäss § 27 des Reglements der Verwaltungskommission
-
-Die Aktiv-Versicherten und die Arbeitgeber leisten folgende Sonderbeiträge in Prozenten der versicherten Besoldung: 2)
+Die Aktiv-Versicherten und die Arbeitgeber leisten folgende Sonderbeiträge in Prozenten der versicherten Besoldung: 4)
 Aktiv-Versicherte:
-
-0.00
-
+1.00
 Arbeitgeber:
-
-0.00
-
+1.50
 3.
 
 Indexfondsbeitrag gemäss § 29 des Reglements der Verwaltungskommission
 
-Die Arbeitgeber leisten folgenden Indexfondsbeitrag in Prozenten der versicherten Besoldung: 2)
+Die Arbeitgeber leisten folgenden Indexfondsbeitrag in Prozenten
+4)
+der versicherten Besoldung:
 Arbeitgeber:
+0.00
 
-1.00
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+13
+
+185.102
+
+14
+
+Reglement zur VO über die Kantonale Pensionskasse
+
+Schaffhauser Rechtsbuch 1997
