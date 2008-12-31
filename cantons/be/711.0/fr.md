@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108660/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -299,8 +299,8 @@ l'expropriation paraît s'imposer d'urgence.
 vision locale et où la preuve concernant l'état de l'objet du litige avant l'envoi en possession est assurée.
 3 Le président de la commission d'estimation ou, en cas d'appel, le président de la cour du Tribunal
 
-administratif compétente statue définitivement après avoir entendu les intéressés sur la requête d'envoi
-anticipé en possession et ses conditions. [Teneur du 17. 9. 1992]
+administratif compétente statue après avoir entendu les intéressés sur la requête d'envoi anticipé en
+possession et ses conditions. [Teneur du 10. 4. 2008]
 4 A la demande de l'exproprié, l'expropriant est tenu de fournir des sûretés appropriées ou de procéder à
 
 des paiements en acompte. En cas de contestations, le 3e alinéa du présent article est applicable par
@@ -541,12 +541,13 @@ quand, pour d'autres motifs, cette publicité paraît inutile.
 4 La publication de la demande mentionnera aussi le ban d'expropriation (art. 31, 3e al.).
 
 Art. 41
-3. Décision
+3. Décision et voies de droit [Teneur du 10. 4. 2008]
 1 Le Grand Conseil statue sur l'attribution du droit d'expropriation pour autant que celle-ci n'est pas
 
 légalement du ressort du Conseil-exécutif.
 2 La demande est transmise au Grand Conseil avec une proposition du Conseil-exécutif.
 3 La décision motivée sera notifiée aux intéressés.
+4 La décision du Grand Conseil est susceptible de recours de droit administratif. [Introduit le 10. 4. 2008]
 
 C. Etendue de l'obligation de cession
 Art. 42
@@ -594,7 +595,6 @@ quatre années le président, le substitut et les six membres de la commission d
 2 Le président et le substitut doivent être titulaires du brevet bernois d'avocat ou de notaire [Teneur du 28.
 
 3. 2006].
-
 3 Les parents et alliés en ligne directe, ceux en ligne collatérale jusqu'au troisième degré inclusivement ou
 
 les personnes unies par mariage, par partenariat enregistré ou menant de fait une vie de couple ne
@@ -682,8 +682,8 @@ Tribunal administratif compétente [Teneur du 17. 9. 1992] peut exceptionnelleme
 commission d'estimation la compétence de statuer sur des expropriations en dehors de son
 arrondissement, pour obtenir une estimation uniforme ou éviter des frais.
 Art. 50
-3. Procédure devant la commission d'estimation
 
+3. Procédure devant la commission d'estimation
 a Introduction
 1 La procédure est introduite sans tentative préalable de conciliation par le dépôt d'une requête écrite au
 
@@ -731,10 +731,8 @@ de l'estimation. [Teneur du 17. 9. 1992]
 2 Le Tribunal administratif n'est pas lié par les conclusions des parties quant à la fixation du montant de
 
 l'indemnité.
-3 Les jugements du président de la commission d'estimation peuvent faire l'objet, dans les cas
+3 ... [Abrogé le 10. 4. 2008]
 
-expressément prévus par la loi, d'un appel devant le président de la cour du Tribunal administratif
-compétente. [Teneur du 17. 9. 1992]
 E. Exécution de l'expropriation
 Art. 55
 1. Paiement de l'indemnité [Titre marginal selon teneur du 14. 3. 1995]
@@ -749,6 +747,7 @@ aux locataires et fermiers seront versées directement aux ayants droit.
 3 Le Grand Conseil règle par voie de décret les détails concernant l'administration des indemnités et des
 
 paiements en acomptes déposés dans les bureaux du registre foncier ainsi que les intérêts qui leur sont
+
 appliqués. [Introduit le 14. 3. 1995]
 Art. 56
 2. Inscription au registre foncier et contrat d'expropriation
@@ -854,3 +853,5 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
