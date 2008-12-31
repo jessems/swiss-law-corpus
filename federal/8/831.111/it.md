@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.111
 
 (OAF)1
-del 26 maggio 1961 (Stato 1° gennaio 2008)
+del 26 maggio 1961 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -112,7 +112,7 @@ Condizioni
 1 Possono partecipare all’assicurazione facoltativa le persone che adempiono le con-
 
 dizioni di cui all’articolo 2 capoverso 1 LAVS, comprese le persone che sono assoggettate all’assicurazione obbligatoria per una parte del loro reddito.
-2 ...13
+2 …13
 
 9
 10
@@ -132,7 +132,7 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 200
 Introdotto dal n. I dell’O del 7 apr. 2004 (RU 2004 2027). Abrogato dal n. II 1 dell’O del
 2 nov. 2005, con effetto dal 1° apr. 2006 (RU 2006 923).
 
-Assicurazione facoltativa degli Svizzeri dell’estero – OAF
+Assicurazione facoltativa degli Svizzeri dell’estero. OAF
 
 Art. 814
 
@@ -273,7 +273,7 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 831.111
 
-Assicurazione facoltativa degli Svizzeri dell’estero – OAF
+Assicurazione facoltativa degli Svizzeri dell’estero. OAF
 
 Art. 13b28
 
@@ -283,11 +283,11 @@ Aliquota di contribuzione per l’AVS/AI
 
 contributi degli assicurati che esercitano un’attività lucrativa ammontano al
 9,8 per cento del reddito determinante. Gli assicurati devono versare almeno il
-contributo minimo di 864 franchi annui.
+contributo minimo di 892 franchi annui.
 
 2 Gli assicurati che non esercitano un’attività lucrativa pagano, sulla base della loro
 
-sostanza e del reddito conseguito in forma di rendite, un contributo compreso fra 864
+sostanza e del reddito conseguito in forma di rendite, un contributo compreso fra 892
 e 9800 franchi annui. Il contributo è calcolato nel modo seguente:
 Sostanza o reddito annuo conseguito in forma di
 rendite moltiplicato per 20
@@ -295,17 +295,18 @@ rendite moltiplicato per 20
 Contributo annuo
 (AVS+AI)
 
-fr.
-
-fr.
-
 Supplemento per ogni 50 000 franchi
 ulteriori di sostanza o di reddito in forma
 di rendite moltiplicato per 20
+
 fr.
 
-864
-882
+fr.
+
+fr.
+
+892
+980
 3332
 9800
 
@@ -316,12 +317,12 @@ fr.
 
 meno di
 
-500 000
-500 000
+550 000
+550 000
 1 750 000
 4 000 000 e oltre
 
-...29
+…29
 Art. 1430
 
 Base di calcolo dei contributi, anno contributivo
@@ -340,31 +341,29 @@ dell’ordinanza del 31 ottobre 194731 sull’assicurazione per la vecchiaia e p
 annuo medio dell’anno contributivo definito al capoverso 1. Il corso è stabilito dalla
 Cassa di compensazione.
 
-Art. 14a32
-
-Pagamento di acconti
-
-Durante l’anno contributivo gli assicurati possono versare periodicamente acconti.
 28
 29
 30
 31
-32
 
 Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I
-dell’O del 22 set. 2006. in vigore dal 1° gen. 2007 (RU 2006 4149).
+dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4719).
 Abrogato dal n. I dell’O del 18 ott. 2000 (RU 2000 2828).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
 RS 831.101
-Introdotto dal n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
 
 5
 
 831.111
-Art. 14b33
+Art. 14a32
 
 Assicurazione per la vecchiaia e per i superstiti
+
+Pagamento di acconti
+
+Durante l’anno contributivo gli assicurati possono versare periodicamente acconti.
+Art. 14b33
 
 Fissazione dei contributi, compensazione e termine di pagamento
 
@@ -394,17 +393,9 @@ Pagamento
 è considerato prorogato fino al momento in cui potranno essere trasferiti. È riservata
 la compensazione dei contributi, soggetti a moratoria ma non prescritti, con rendite
 scadute al verificarsi dell’evento assicurato.39
-4 ...40
+4 …40
 
-Art. 17
-
-Intimazione
-
-1 L’assicurato, che non fornisce entro il termine prescrittogli, le indicazioni necessa-
-
-rie per determinare i buoi contributi, dev’essere diffidato per iscritto, entro due mesi,
-ad adempiere i suoi obblighi all’uopo gli sarà assegnato un termine supplementare di
-trenta giorni. In caso d’inosservanza del termine supplementare, i contributi sono
+32
 33
 34
 35
@@ -416,6 +407,7 @@ trenta giorni. In caso d’inosservanza del termine supplementare, i contributi 
 
 6
 
+Introdotto dal n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
 Introdotto dal n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 1359).
 Introdotto dal n. I del DCF del 3 apr. 1964 (RU 1964 329). Abrogato dal n. I dell’O del
 18 ott. 2000 (RU 2000 2828).
@@ -430,10 +422,19 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 (RU 2007 1359).
 Abrogato dal n. I dell’O del 7 lug. 1982 (RU 1982 1282).
 
-Assicurazione facoltativa degli Svizzeri dell’estero – OAF
+Assicurazione facoltativa degli Svizzeri dell’estero. OAF
+
+Art. 17
 
 831.111
 
+Intimazione
+
+1 L’assicurato, che non fornisce entro il termine prescrittogli, le indicazioni necessa-
+
+rie per determinare i buoi contributi, dev’essere diffidato per iscritto, entro due mesi,
+ad adempiere i suoi obblighi all’uopo gli sarà assegnato un termine supplementare di
+trenta giorni. In caso d’inosservanza del termine supplementare, i contributi sono
 determinati mediante una tassazione d’ufficio, eccetto che l’assicurato non abbia
 ancora versato contributi all’assicurazione facoltativa.41
 2 L’assicurato che non paga contributi diventati esigibili deve essere diffidato, per
@@ -473,12 +474,6 @@ Calcolo e determinazione
 1 Le rendite e le indennità giornaliere sono calcolate e determinate in franchi svizzeri
 
 dalla Cassa di compensazione.46
-2 I contributi che, al momento della realizzazione del rischio assicurato, sono consi-
-
-derati come soggetti a moratoria, giusta l’articolo 16 capoverso 3, e non prescritti,
-saranno dedotti dalle rendite dovute. Gli anni di contributo corrispondenti sono
-computati al momento del calcolo della rendita. Gli anni di contributo a partire dal
-
 41
 42
 43
@@ -501,6 +496,11 @@ Nuovo testo giusta il n. IV del DCF del 15 gen. 1968 (RU 1968 43).
 
 Assicurazione per la vecchiaia e per i superstiti
 
+2 I contributi che, al momento della realizzazione del rischio assicurato, sono consi-
+
+derati come soggetti a moratoria, giusta l’articolo 16 capoverso 3, e non prescritti,
+saranno dedotti dalle rendite dovute. Gli anni di contributo corrispondenti sono
+computati al momento del calcolo della rendita. Gli anni di contributo a partire dal
 1° gennaio 1983, per i quali i contributi non sono stati pagati e sono caduti in prescrizione, non vengono presi in considerazione.47
 Art. 2048
 
@@ -523,10 +523,10 @@ in vita e se è cambiato il loro stato civile. Per questo richiede loro un relat
 domicilio. Su richiesta dell’avente diritto o della Cassa di compensazione, sono
 attestati dalla rappresentanza svizzera.50
 
-F. ...
+F. …
 Art. 2251
 
-G. ...
+G. …
 Art. 23 e 2452
 
 47
@@ -549,7 +549,7 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 Abrogato dal n. I dell’O del 18 ott. 2000 (RU 2000 2828).
 Abrogati dal n. I dell’O del 18 ott. 2000 (RU 2000 2828).
 
-Assicurazione facoltativa degli Svizzeri dell’estero – OAF
+Assicurazione facoltativa degli Svizzeri dell’estero. OAF
 
 831.111
 
@@ -574,7 +574,7 @@ per la vecchiaia e per i superstiti degli Svizzeri dell’estero.
 
 esso può emanare prescrizioni completive.
 
-Disposizioni finali della modificazione del 29 novembre 199557
+Disposizioni finali della modifica del 29 novembre 199557
 Disposizioni finali della modifica del 18 ottobre 200058
 1 Gli Svizzeri all’estero che risiedono in uno Stato membro della Comunità europea
 
@@ -588,16 +588,13 @@ pensionamento.
 
 uno Stato membro della Comunità europea a uno Stato non membro rimangono
 assicurati facoltativamente oltre tale data.
-4 Sino al 31 dicembre 2001, le persone assicurate facoltativamente che adempiono i
 
-requisiti di cui all’articolo 1 capoverso 4 lettera c LAVS sono trasferite, su semplice
-domanda, all’assicurazione obbligatoria e quindi alla Cassa di compensazione del
-coniuge.
 53
 54
 55
 56
 57
+
 58
 
 Nuovo testo giusta il n. 1 dell’O del 15 ott. 1975, in vigore dal 1° gen. 1976
@@ -605,8 +602,9 @@ Nuovo testo giusta il n. 1 dell’O del 15 ott. 1975, in vigore dal 1° gen. 197
 RS 831.101
 RS 831.201
 [RU 1954 424]
-RU 1996 686. Abrogate dal n. IV 43 dell'O del 22 ago. 2007 concernente l'aggiornamento
-formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+RU 1996 686. Abrogate dal n. IV 43 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
+(RU 2007 4477).
 RU 2000 2828
 
 9
@@ -614,6 +612,12 @@ RU 2000 2828
 831.111
 
 Assicurazione per la vecchiaia e per i superstiti
+
+4 Sino al 31 dicembre 2001, le persone assicurate facoltativamente che adempiono i
+
+requisiti di cui all’articolo 1 capoverso 4 lettera c LAVS sono trasferite, su semplice
+domanda, all’assicurazione obbligatoria e quindi alla Cassa di compensazione del
+coniuge.
 
 Disposizioni finali della modifica del 16 marzo 200759
 1 I contributi per gli anni che precedono l’entrata in vigore della presente modifica
@@ -630,7 +634,7 @@ verso 2 finora in vigore sono applicabili ai servizi AVS/AI ancora in attività 
 
 RU 2007 1359. Vedi anche all.
 
-Assicurazione facoltativa degli Svizzeri dell’estero – OAF
+Assicurazione facoltativa degli Svizzeri dell’estero. OAF
 
 831.111
 Allegato60
@@ -764,7 +768,7 @@ RU 1999 2685
 RU 1999 2685
 RU 1996 686, 1982 1282
 
-Assicurazione facoltativa degli Svizzeri dell’estero – OAF
+Assicurazione facoltativa degli Svizzeri dell’estero. OAF
 
 831.111
 
