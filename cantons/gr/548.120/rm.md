@@ -3,369 +3,335 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44283/rm"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/44293/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
 
-548.120 Disposiziuns executivas tar la lescha davart ils supplements da famiglia (DERtLSF)
-relaschadas da la regenza il 1. da zercladur 2004
+548.120
+
+Disposiziuns executivas tar la lescha davart ils
+supplements da famiglia (DERtLSF)
+relaschadas da la regenza ils 28 d'october 2008
+
 I.
-
-Disposiziuns generalas
-
-Art.
-
-1
-
-Persunas suttamessas
-
-1 Las noziuns lavurantas e lavurants, patrunas e patruns e persunas cun activitad da gudogn independenta sa drizzan
-
-tenor la lescha federala davart l'assicuranza per vegls e survivents (LAVS) 1 .
-2 Lavurantas e lavurants senza patrunas e patruns ch'èn obligads da pajar contribuziuns han il medem dretg sco
-
-persunas cun activitad da gudogn independenta.
-3 Sco persuna cun in'activitad da gudogn independenta a temp cumplain vala, tgi che procura cun il retgav da l'activitad
-
-da gudogn independenta cumplainamain u per gronda part per sia existenza er per l'existenza da sia famiglia.
-II.
 
 Supplements da famiglia
 
-Art.
+Art. 1
+1
+Tariffas dals
+La tariffa minimala dal supplement da famiglia importa mintga mais:
+supplements
+a) 220 francs per il supplement per uffants;
+b) 270 francs per il supplement per scolaziun.
+2
+La cassa da cumpensaziun per famiglias dal chantun Grischun paja la
+tariffa minimala.
+Art. 2
+1
+Sch'i n'è betg cler da bel principi, sche l'entrada minimala tenor l'artitgel Entrada da
+13 alinea 3 da la lescha federala davart ils supplements da famiglia gudogn minimala
+(LSFam) 1) vegn cuntanschida, han las cassas da cumpensaziun privatas
+per famiglias il dretg da decider davart il dretg da survegnir supplements
+da famiglia pir suenter la scadenza da l'onn chalendar correspundent.
+2
+En cas da relaziuns da lavur che na vegnan betg exequidas durant l'entir
+onn chalendar, vegn il salari convertì sin mais entirs per decider, sche
+l'entrada da gudogn minimala è vegnida cuntanschida.
+Art. 3
+1
+Igl è la chaussa da la persuna che ha il dretg da survegnir supplements Supplements per
+uffants ch'èn
+per uffants da cumprovar che l'uffant è incapabel da gudagnar.
+incapabels da
+2
+L'incapacitad da gudagnar vegn cumprovada d'in attestat da la media u gudagnar
+dal medi.
+Art. 4
+L'annunzia dal dretg da supplements da famiglia sto vegnir fatga cun ils Annunzia
+formulars d'annunzia designads da la cassa da cumpensaziun per
+famiglias.
+2
+Las lavurantas ed ils lavurants ston inoltrar l'annunzia tras lur patruna u
+tras lur patrun.
+1
+
+1) CS 836.2
+
+1-1-2011
+
+1
+
+548.120
+
+Disposiziuns executivas tar la lescha davart ils supplements da famiglia
+Las persunas senza activitad da gudogn sco er las lavurantas ed ils
+lavurants che han la medema posiziun ston inoltrar l'annunzia, e quai
+independentamain da lur appartegnientscha a la cassa da cumpensaziun
+per famiglias dal chantun Grischun, ed han d'agiuntar a l'annunzia l'ultima
+taxaziun definitiva da taglia (taglia federala).
+4
+Sin dumonda da la cassa da cumpensaziun per famiglias ston las petentas
+ed ils petents cumprovar – cun documents uffizials – il dretg da survegnir
+supplements. Sch'ils documents uffizials n'èn betg scrits en ina lingua
+uffiziala da la Svizra, po la cassa da cumpensaziun per famiglias pretender
+ina translaziun legalisada uffizialmain.
+3
+
+Obligaziun
+d'annunzia
+
+Pajament tras la
+patruna u tras il
+patrun
+
+Restituziun da
+supplements da
+famiglia pajads
 
 2
 
-Supplements da famiglia per uffants ch'èn incapabels da gudagnar
+Art. 5
+1
+Mintga midada essenziala da las relaziuns ch'èn decisivas per ina
+prestaziun sto vegnir communitgada immediatamain en scrit da las
+retschavidras e dals retschaviders che lavuran, da lur confamigliaras e da
+lur confamigliars sco er da terzas persunas, che profitan da las prestaziuns,
+a la cassa da cumpensaziun per famiglias cumpetenta ed a la patruna u al
+patrun.
+2
+Sche las patrunas e sch'ils patruns vegnan a savair che las relaziuns ch'èn
+decisivas per ina prestaziun èn sa midadas, sto quai vegnir communitgà
+immediatamain en scrit a la cassa da cumpensaziun per famiglias
+cumpetenta.
+3
+Mintga midada essenziala da las relaziuns ch'èn decisivas per ina
+prestaziun, en spezial sch'i vegn cumenzà cun in'activitad da gudogn, sto
+vegnir communitgada immediatamain en scrit da las retschavidras e dals
+retschaviders senza activitad da gudogn, da lur confamigliaras e da lur
+confamigliars sco er da terzas persunas, che profitan da las prestaziuns, a
+la cassa da cumpensaziun per famiglias cumpetenta.
+Art. 6
+1
+Las patrunas u ils patruns ston pajar ils supplements per uffants per regla
+mintga mais. Sch'ellas u sch'els n'adempleschan betg lur obligaziuns, paja
+la cassa da cumpensaziun per famiglias sezza ils supplements.
+2
+Sche las patrunas e sch'ils patruns pajan ils supplements ensemen cun il
+salari, ston els zavrar las cifras da quests e las designar sco talas.
+Art. 7
+1
+In dretg che supplements da famiglia pajads vegnian restituids exista mo,
+sche ed uschenavant che la cassa da cumpensaziun per famiglias ha
+disponì prestaziuns.
+2
+La restituziun vegn fatga per regla sin ils termins ch'èn decisivs per il
+pajament da la contribuziun.
 
-1 Sco uffants ch'èn incapabels da gudagnar valan uffants che na pon – per motivs da sanadad – betg realisar in gudogn
+1-1-2011
 
-suffizient u che n'èn betg en cas d'absolver ina scolaziun.
-2 L'incapacitad da gudagnar vegn cumprovada d'in attestat da la media u dal medi.
+Disposiziuns executivas tar la lescha davart ils supplements da famiglia
 
-Art.
+548.120
+
+3
+Durant l'onn vegnan las prestaziuns fixadas sin basa dals supplements
+disponids u sin basa d'anteriurs rendaquints.
+4
+Davart las prestaziuns ch'èn vegnidas fixadas provisoricamain vegni fatg
+giu quint sin basa da las indicaziuns definitivas da las patrunas e dals
+patruns suenter la fin da la perioda da rendaquint cun pajar la differenza u
+cun pretender la restituziun. Resalvada resta la scuntrada.
+
+Art. 8
+Ils supplements a persunas senza activitad da gudogn sco er a lavurantas Pajament a persenza actied a lavurants da patrunas e da patruns che n'han betg in'obligaziun da sunas
+vitad da gudogn
+pajar contribuziuns ston vegnir pajads per regla mintga quartal. En la sco er a lavuraned a lavurants
+summa da las contribuziuns debitadas pon quels vegnir scuntrads cun tas
+da patrunas e da
+quellas contribuziuns.
+patruns che n'han
+
+II.
+
+Organisaziun
+
+betg in'obligaziun
+da pajar contribuziuns
+
+Art. 9
+1
+Cassas da cumpensaziun per famiglias tenor l'artitgel 14 litera c Cassas da cumper
+LSFam 1) pon cumenzar cun lur activitad commerziala en il Grischun pensaziun
+famiglias che
+mintgamai il cumenzament da l'onn. L'annunzia tenor l'artitgel 14 alinea 4 vegnan manadas
+cassas da cumda la lescha davart ils supplements da famiglia (LSF) 2) sto vegnir da
+pensaziun da la
+inoltrada a la cassa chantunala fin ils 30 da settember da l'onn che preceda AVS
+l'onn, il qual cumenza l'activitad commerziala.
+2
+Cassas da cumpensaziun per famiglias tenor l'artitgel 14 litera c LSFam
+ston agiuntar a l'annunzia:
+a) la decisiun da l'uffizi federal d'assicuranzas socialas pertutgant la
+dumonda da la cassa da cumpensaziun da la AVS da pudair manar ina
+cassa da cumpensaziun per famiglias;
+b) lur statuts e lur reglaments;
+c) ina glista da lur commembras e da lur commembers che han il
+domicil en il chantun;
+d) ina glista da las lavurantas e dals lavurants che vegnan occupads da
+lur commembras e da lur commembers sin territori chantunal.
+3
+Patrunas e patruns sco er lavurantas e lavurants da patrunas e da patruns
+che n'han betg in'obligaziun da pajar contribuziuns e che appartegnan ad
+ina cassa da cumpensaziun da la AVS, che maina ina cassa da
+cumpensaziun per famiglias en il chantun Grischun, ston sa participar a
+questa cassa da cumpensaziun per famiglias.
+4
+Ad ina cassa da cumpensaziun per famiglias tenor l'artitgel 14 litera c
+LSFam che n'observan betg las prescripziuns chantunalas e che na
+1) CS 836.2
+2) DG 548.100
+
+1-1-2011
 
 3
 
-Supplements per scolaziun
+548.120
 
-1 Sco scolaziun vala in'activitad che serva a la preparaziun sistematica per in'activitad da gudogn futura e che dura
+Disposiziuns executivas tar la lescha davart ils supplements da famiglia
+garantescha uschia betg in'execuziun confurma a la LSFam ed a las
+disposiziuns chantunalas poi vegnir scumandà tras il departament
+d'economia publica e fatgs socials d'exequir sia activitad.
 
-almain in mais, spezialmain:
-a)
+Revisiun
 
-absolver in emprendissadi u in emprendissadi scursanì sco er frequentar ina scola media;
+Controlla da
+l'obligaziun
+d'associaziun
 
-b)
+Statistica
 
-frequentar ina scola da perfecziunament u professiunala, ina scola superiura u ina scola auta, sche la frequentaziun
-da la scola cumpiglia almain 20 uras per emna;
-
-c)
-
-mesiras professiunalas da l'assicuranza d'invaliditad.
-
-2 Temps da spetga tranter duas scolaziuns fin a sis mais sco er l'absolver il servetsch militar svizzer u il servetsch civil
-
-da cumpensaziun n'interrumpan betg il dretg da supplements da scolaziun.
-3 Ina scolaziun a l'exteriur vegn renconuschida, sche l'emprendissadi u sche la frequentaziun d'ina scolaziun è
-
-equivalenta a quella en Svizra.
-Art.
-
-4
-
-Supplements da famiglia en cas da la perdita da salari temporara e senza culpa
-
-1 Lavurantas e lavurants, dals quals il dretg da salari scada temporarmain pervia da l'incapacitad da lavurar senza che la
-
-relaziun da lavur vegniss desditga, han il dretg dal supplement da famiglia cumplain per il mais, il qual l'obligaziun da
-pajar il salari scada, e per il mais, il qual la lavur vegn reprendida.
-2 Sche l'obligaziun da pajar il salari en cas da malsognas vegn indemnisada da la patruna u dal patrun cun far
-
-in'assicuranza da diaria per malsauns, dura il dretg da survegnir supplements per uffants uschè ditg sco ch'i stuess
-vegnir pajà in salari, sch'i na dess nagina indemnisaziun.
-Art.
+Art. 10
 1
+Las cassas da cumpensaziun per famiglias che vegnan manadas sin basa
+privata sco er da cassas da cumpensaziun da la AVS ston designar in post
+da revisiun independent.
+2
+Il rapport da revisiun sto dar infurmaziuns, sche la cassa garantescha
+in'activitad reglada e legala e sche las reservas prescrittas da la lescha èn
+avant maun.
+Art. 11
+Las cassas da cumpensaziun per famiglias che vegnan manadas sin basa
+privata sco er da cassas da cumpensaziun da la AVS ston inoltrar a
+l'institut d'assicuranza sociala dal chantun Grischun (IASG) ina glista da
+tut las patrunas e da tut ils patruns ch'èn associads ad ellas e communitgar
+permanentamain las midadas dal dumber da commembras e da
+commembers.
+Art. 12
+La cassa chantunala rimna las datas statisticas en il senn da l'artitgel 20 da
+l'ordinaziun davart ils supplements da famiglia (OSFam) 1) tar las cassas
+da cumpensaziun per famiglias.
 
-5
-
-Tariffas dals supplements
-
-2 La tariffa minimala dal supplement per uffants importa mintga mais:
-
-a)
-
-195 francs per uffants fin la cumplenida dal 16avel onn da vegliadetgna;
-
-b)
-
-220 francs per uffants suenter la cumplenida dal 16avel onn da vegliadetgna.
-
-2 La cassa da cumpensaziun per famiglias dal chantun Grischun paja la tariffa minimala.
-
-Art.
-
-6
-
-Uffants a l'exteriur
-
-1 Las tariffas dals supplements per uffants cun domicil a l'exteriur vegnan calculadas – cun resalva dals contracts
-
-internaziunals – tenor la differenza tranter la tariffa minimala legala e la tariffa ch'è vegnida curregida areguard la
-capacitad d'acquist.
-2 Las tariffas correspundan:
-
-a)
-
-a la tariffa minimala legala, sche la differenza importa main che 25 pertschient;
-
-b)
-
-a 75 pertschient da la tariffa minimala legala, sche la differenza importa tranter 25 e 50 pertschient;
-
-c)
-
-3 50 pertschient da la tariffa minimala legala, sche la differenza importa tranter 50 e 75 pertschient;
-
-d)
-
-4 25 pertschient da la tariffa minimala legala, sche la differenza importa dapli che 75 pertschient.
-
-3 L'institut d'assicuranza sociala dal chantun Grischun (IASG) publitgescha annualmain ina cumpilaziun da las tariffas.
-
-Art.
-
-7
-
-Annunzia
-
-1 L'annunzia dal dretg da supplements da famiglia sto succeder cun ils formulars d'annunzia designads da la cassa da
-
-cumpensaziun per famiglias.
-2 Las lavurantas ed ils lavurants ston inoltrar l'annunzia tras lur patruna u tras lur patrun.
-3 Persunas cun activitad da gudogn independenta ston inoltrar – independentamain a tge cassa da cumpensaziun
-
-ch'ellas èn associadas – l'annunzia a la cassa da cumpensaziun per famiglias dal chantun Grischun.
-4 Sin dumonda da la cassa da cumpensaziun per famiglias ston las petentas ed ils petents cumprovar il dretg da
-
-supplements cun documents uffizials. Sche quels n'èn betg scrits en ina lingua uffiziala da la Svizra, po la cassa da
-cumpensaziun per famiglias pretender ina translaziun legalisada uffizialmain.
-Art.
-
-8
-
-Obligaziun d'annunzia
-
-1 Mintga midada essenziala da las relaziuns ch'èn decisivas per ina prestaziun sto vegnir communitgada immediatamain
-
-en scrit da las retschavidras e dals retschaviders che lavuran, da lur confamigliars e da terzas persunas, ils quals e las
-qualas profitan da las prestaziuns, a la cassa da cumpensaziun per famiglias cumpetenta ed a la patruna u al patrun.
-2 Sche las patrunas ed ils patruns vegnan a savair che las relaziuns ch'èn decisivas per ina prestaziun èn sa midadas,
-
-sto quai vegnir communitgà immediatamain en scrit a la cassa da cumpensaziun per famiglias cumpetenta.
-3 Mintga midada essenziala da las relaziuns ch'èn decisivas per ina prestaziun sto vegnir communitgada immediatamain
-
-en scrit da las retschavidras e dals retschaviders che han in'activitad da gudogn independenta, da lur confamigliars e da
-terzas persunas, ils quals e las qualas profitan da las prestaziuns, a la cassa da cumpensaziun per famiglias
-cumpetenta.
-Art.
-
-9
-
-Pajament tras la patruna u tras il patrun
-
-1 Las patrunas u ils patruns ston pajar ils supplements per uffants per regla mintga mais. Sch'ellas u sch'els
-
-n'adempleschan betg lur obligaziuns, paja la cassa da cumpensaziun per famiglias sezza ils supplements.
-2 Sche las patrunas ed ils patruns pajan ils supplements ensemen cun il salari, ston els zavrar las cifras da questas e las
-
-designar sco talas.
-Art.
-
-10
-
-Restituziun da supplements da famiglia pajads
-
-1 In dretg che supplements da famiglia pajads vegnian restituids exista mo, sche ed uschenavant che la cassa da
-
-cumpensaziun per famiglias ha disponì prestaziuns.
-2 La restituziun succeda per regla ils termins ch'èn decisivs per il pajament da la contribuziun.
-3 Durant l'onn vegnan las prestaziuns fixadas sin basa dals supplements disponids u sin basa d'anteriurs rendaquints.
-4 Davart las prestaziuns ch'èn vegnidas fixadas provisoricamain vegni fatg giu quint sin basa da las indicaziuns
-
-definitivas da las patrunas e dals patruns suenter la fin da la perioda da rendaquint cun pajar la differenza u cun
-pretender la restituziun. Resalvada resta la scuntrada.
-Art.
-
-11
-
-Pajament a persunas cun activitad da gudogn independenta
-
-Ils supplements a persunas cun activitad da gudogn independenta ston per regla vegnir pajads mintga quartal. En
-l'autezza da las contribuziuns debitadas pon quels vegnir scuntrads cun quellas contribuziuns.
 III.
-Art.
+Tariffas da
+contribuziun
 
-Organisaziun
-12
-
-Posts da rendaquint renconuschids
-
-Ils posts da rendaquint renconuschids dattan al IASG las infurmaziuns, ils documents, ils rapports e las indicaziuns
-statisticas che vegnan dumandads da quel.
-
-Art.
-
-13
-
-Revisiun da las cassas privatas da cumpensaziun per famiglias
-
-1 Las cassas privatas da cumpensaziun per famiglias ston inditgar in post da revisiun independent.
-2 Il rapport da revisiun sto dar infurmaziuns, sche la cassa garantescha in'activitad reglada e legala e sche las reservas
-
-prescrittas da la lescha èn avant maun.
-Art.
-
-14
-
-Controlla da l'obligaziun d'associaziun
-
-Las cassas privatas da cumpensaziun per famiglias ston dar al IASG ina glista da tut las patrunas e da tut ils patruns
-ch'èn associads ad ellas e communitgar permanentamain las midadas dal dumber da commembras e da commembers.
-IV.
+Fixaziun da las
+contribuziuns
 
 Finanziaziun e gulivaziun da grevezzas
 
-Art.
+Art. 13
+1
+Las patrunas ed ils patruns ch'èn associads a la cassa da cumpensaziun
+per famiglias dal chantun Grischun prestan ina contribuziun dad 1,90
+pertschient da l'entrada da las lavurantas e dals lavurants ch'è suttamessa a
+las contribuziuns da la AVS.
+2
+Las lavurantas ed ils lavurants ch'èn associads ad ellas e che han
+patrunas e patruns che n'han betg in'obligaziun da pajar contribuziuns,
+prestan ina contribuziun dad 1,90 pertschient da l'entrada ch'è suttamessa
+a las contribuziuns da la AVS.
+Art. 14
+Las contribuziuns da las lavurantas e dals lavurants da patrunas e da
+patruns che n'han betg in'obligaziun da pajar contribuziuns vegnan per
+regla fixadas sin basa da la disposiziun da contribuziun da la AVS per
+1) CS 836.21
 
-15
-
-Tariffas da contribuziun
-
-1 Las patrunas ed ils patruns ch'èn associads a la cassa da cumpensaziun per famiglias dal chantun Grischun prestan
-
-ina contribuziun dad 1.80 pertschient da l'entrada da las lavurantas e dals lavurants ch'è suttamessa a las contribuziuns
-da la AVS.
-2 Las persunas cun activitad da gudogn independenta cun dretg da retrair supplements per uffants prestan ina
-
-contribuziun da 2.40 pertschient da l'entrada ch'è suttamessa a las contribuziuns da la AVS.
-3
-
-5 Als supplements per persunas cun activitad da gudogn independenta prestan las cassas da cumpensaziun per
-
-famiglias per lavurantas e lavurants ina contribuziun da 0.08 pertschient da la summa dal salari suttamessa a las
-contribuziuns da la AVS pajada en il chantun Grischun da sias commembras e da ses commembers.
-Art.
-
-16
-
-Fixaziun da las contribuziuns
-
-Las contribuziuns da las persunas cun activitad da gudogn independenta vegnan per regla fixadas sin basa da la
-disposiziun da contribuziun da la AVS per l'onn da la retratga. Sche la disposiziun da contribuziun da la AVS per l'onn da
-la retratga n'è anc betg definitiva, vala provisoricamain l'ultima disposiziun da contribuziun aquint.
-Art.
-
-17
-
-Gulivaziun da las grevezzas
-
-1 Sco ulteriurs retgavs e custs imputabels valan:
-
-a)
-
-amortisaziuns, reducziuns e relaschs da contribuziuns;
-
-b)
-
-amortisaziuns e relaschs da pretensiuns da restituziun;
-
-c)
-
-amortisaziuns da tschains da retard sin contribuziuns;
-
-d)
-
-tschains da bunificaziun sin contribuziuns;
-
-e)
-
-restituziuns da prestaziuns;
-
-f)
-
-pajaments posteriurs da contribuziuns amortisadas;
-
-g)
-
-pajaments posteriurs da pretensiuns da restituziun amortisadas;
-
-h)
-
-pajaments da pretensiuns d'indemnisaziun;
-
-i)
-
-tschains da retard sin contribuziuns.
-
-2 La valitaziun da las activas e da las passivas sa drizza tenor las directivas che valan per las cassas da cumpensaziun
-
-AVS.
-3 Las cassas privatas da cumpensaziun per famiglias dattan al IASG las infurmaziuns ed ils documents che vegnan
-
-dumandads da quel.
 4
 
-6 La taxa da gulivaziun importa 0.02 pertschient da las summas dal salari suttamessas a las contribuziuns.
+1-1-2011
+
+Disposiziuns executivas tar la lescha davart ils supplements da famiglia
+
+548.120
+
+l'onn da la retratga. Sche la disposiziun da contribuziun da la AVS per
+l'onn da la retratga n'è anc betg definitiva, vala provisoricamain l'ultima
+disposiziun da contribuziun a quint.
+Art. 15
+1
+Gulivaziun da las
+Sco ulteriurs retgavs e custs imputabels valan:
+grevezzas
+a) amortisaziuns, reducziuns e relaschs da contribuziuns;
+b) amortisaziuns e relaschs da pretensiuns da restituziun;
+c) amortisaziuns da tschains da retard sin contribuziuns;
+d) tschains da bunificaziun sin contribuziuns;
+e) restituziuns da prestaziuns;
+f) pajaments posteriurs da contribuziuns amortisadas;
+g) pajaments posteriurs da pretensiuns da restituziun amortisadas;
+h) pajaments da pretensiuns d'indemnisaziun;
+i) tschains da retard sin contribuziuns.
+2
+La valitaziun da las activas e da las passivas sa drizza tenor las directivas
+che valan per las cassas da cumpensaziun da la AVS.
+3
+La taxa da gulivaziun importa 0,07 pertschient da las summas dal salari
+suttamessas a las contribuziuns.
+
+IV.
+
+Giurisdicziun
+
+Art. 16
+La cumpetenza da decider davart dispitas pervia da l'appartegnientscha a Dispitas pervia da
+la cassa en il senn da l'artitgel 23 alinea 1 LSF 1) vegn surdada al l'appartegnientscha a la cassa
+departament d'economia publica e fatgs socials.
 
 V.
-Art.
 
 Disposiziuns finalas
-18
 
-Aboliziun dal dretg vertent
+Art. 17
+Las disposiziuns executivas tar la lescha davart ils supplements da Aboliziun dal
+dretg vertent
+famiglia dal 1. da zercladur 2004 2) vegnan abolidas.
+Art. 18
+Per supplements da famiglia che n'èn betg vegnids retratgs l'onn 2008 u ils Surannaziun
+onns precedents vala la surannaziun dal dretg vegl da 2 onns.
 
-Las disposiziuns executivas tar la lescha davart ils supplements da famiglia dals 21 da matg 2002 7 vegnan abolidas.
-Art.
+1) DG 548.100
+2) CUL 2004, FUC 4281; CUL 2006, FUC 4409 e CUL 2006, FUC 4410
 
-19
-
-Entrada en vigur
-
-Questas disposiziuns executivas entran en vigur ensemen cun la lescha davart ils supplements da famiglia 8 .
-annotaziun finala
-1
-
-CS 831.10
-
-2
-
-versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
-
-3
-
-Fassung gemäss RB vom 23. November 2004
-
-4
-
-integraziun tenor CR dals 23 da november 2004
+1-1-2011
 
 5
 
-versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
+548.120
+
+Disposiziuns executivas tar la lescha davart ils supplements da famiglia
+
+Entrada en vigur
+
+Art. 19
+La regenza fixescha il termin da l'entrada en vigur da questas disposiziuns
+executivas 1).
+
+1) mess en vigur cun CR dals 28 d'october 2008 per il 1. da schaner 2009
 
 6
 
-versiun tenor CR dals 7 da november 2006; entrada en vigur il 1. da schaner 2007
-
-7
-
-CUL 2002, FUC 2002, 3866 e midada CUL 2003, FUC 2003, 3848
-
-8
-
-messa en vigur cun CR dal 1. da zercladur 2004 per il 1. da schaner 2005
+1-1-2011

@@ -3,362 +3,296 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44283/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/44293/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
 
-548.120 Disposizioni esecutive della legge sugli assegni familiari (Disp. LAF)
-emanate dal Governo il 1° giugno 2004
+548.120
+
+Disposizioni esecutive della legge sugli assegni
+familiari (DE LAF)
+emanate dal Governo il 28 ottobre 2008
+
 I.
-
-Disposizioni generali
-
-Art.
-
-1
-
-Persone assoggettate
-
-1 I termini dipendenti, datori di lavoro e persone esercitanti un'attività lucrativa indipendente si conformano alle
-
-disposizioni della legge federale su l'assicurazione per la vecchiaia e per i superstiti (LAVS) 1 .
-2 Dipendenti senza datori di lavoro tenuti a versare contributi sono equiparati alle persone esercitanti un’attività lucrativa
-
-indipendente.
-3 È considerato esercitante un’attività lucrativa indipendente a titolo principale chi provvede al proprio sostentamento e a
-
-quello della propria famiglia attingendo del tutto o in misura principale al reddito dell’attività lucrativa indipendente.
-II.
 
 Assegni familiari
 
-Art.
+Art. 1
+1
+Quote degli
+La quota minima dell'assegno familiare ammonta al mese a:
+assegni
+a) 220 franchi per l'assegno per i figli;
+b) 270 franchi per l'assegno di formazione.
+2
+La Cassa di compensazione per gli assegni familiari del Cantone dei
+Grigioni versa la quota minima.
+Art. 2
+1
+Qualora non sia certo a priori che il reddito minimo secondo l'articolo 13 Reddito da attivilucrativa minicapoverso 3 della legge federale sugli assegni familiari (LAFam) 1) viene tà
+mo
+raggiunto, le casse di compensazione per assegni familiari sono autorizzate a decidere in merito al diritto ad assegni familiari solo al termine del
+rispettivo anno civile.
+2
+In caso di rapporti di lavoro che non si estendono sull'intero anno civile,
+per determinare se il reddito da attività lucrativa minimo è raggiunto, lo
+stipendio viene calcolato sulla base di mesi interi.
+Art. 3
+1
+Spetta alla persona che ha diritto all'assegno per i figli dimostrare Assegni per figli
+incapaci al guadal'incapacità di guadagno del figlio.
+gno
+2
+L'incapacità di guadagno viene comprovata da un certificato medico.
+Art. 4
+1
+L'annuncio del diritto ad assegni familiari deve avvenire tramite i moduli Annuncio
+di annuncio definiti dalla cassa di compensazione per assegni familiari.
+2
+I dipendenti devono inoltrare l'annuncio tramite i datori di lavoro.
+3
+Le persone prive di attività lucrativa e i dipendenti a esse equiparati
+devono inoltrare l'annuncio alla Cassa di compensazione per gli assegni
+familiari del Cantone dei Grigioni, indipendentemente dall'affiliazione
+
+1) RS 836.2
+
+1.1.2009
+
+1
+
+548.120
+
+Disposizioni esecutive della LAF
+alla cassa, e devono allegare all'annuncio la tassazione definitiva più
+recente (imposta federale).
+4
+Su richiesta della cassa di compensazione per assegni familiari, i richiedenti devono comprovare con documenti ufficiali il loro diritto agli assegni. Se i documenti non sono redatti in una lingua ufficiale svizzera, la
+cassa di compensazione per assegni familiari può richiedere una traduzione autenticata.
+Art. 5
+Ogni cambiamento sostanziale nelle condizioni determinanti per una prestazione deve essere comunicato senza indugio per iscritto alla cassa di
+compensazione per assegni familiari competente e al datore di lavoro dal
+dipendente beneficiario, dai suoi parenti o da terzi cui spetta la prestazione.
+2
+Se i datori di lavoro vengono a conoscenza del fatto che le condizioni
+determinanti per una prestazione sono mutate, devono farne notifica senza
+indugio per iscritto alla cassa di compensazione per assegni familiari.
+3
+Ogni cambiamento sostanziale nelle condizioni determinanti per una prestazione, in particolare l'inizio di un'attività lucrativa, deve essere comunicato senza indugio per iscritto alla cassa di compensazione per assegni
+familiari competente dalla persona priva di attività lucrativa, dai suoi
+parenti o da terzi cui spetta la prestazione.
+
+Obbligo di
+notifica
+
+1
+
+Versamento da
+parte dei datori di
+lavoro
+
+1
+
+Rimborso per
+assegni familiari
+versati
+
+1
 
 2
 
-Assegni familiari per figli incapaci di esercitare un'attività lucrativa
-
-1 Sono considerati incapaci di esercitare un‘attività lucrativa i figli che per motivi di salute non sono in grado di conseguire
-
-un reddito sufficiente o di svolgere una formazione.
-2 L’incapacità di guadagno viene comprovata da un certificato medico.
-
-Art.
-
+Art. 6
+Di regola i datori di lavoro devono versare mensilmente gli assegni per i
+figli. Se non adempiono ai loro obblighi, gli assegni saranno versati
+direttamente dalla cassa di compensazione per assegni familiari.
+2
+Se i datori di lavoro versano gli assegni insieme al salario, devono
+dichiarare l'importo in cifre e definirlo come tale.
+Art. 7
+Il diritto al rimborso per assegni familiari versati esiste soltanto se e nella
+misura in cui la cassa di compensazione per assegni familiari ha ordinato
+delle prestazioni.
+2
+Il rimborso avviene di regola nei giorni determinanti per il versamento
+dei contributi.
 3
-
-Assegni per la formazione
-
-1 È considerata formazione un’attività volta alla preparazione sistematica ad una futura attività lucrativa e che abbia una
-
-durata di almeno un mese, segnatamente
-a)
-
-un apprendistato o una formazione empirica, nonché la frequenza di una scuola media;
-
-b)
-
-la frequenza di una scuola di ulteriore istruzione o professionale, di un istituto superiore oppure di un’università, se
-la frequenza scolastica ammonta ad almeno 20 ore settimanali;
-
-c)
-
-provvedimenti professionali dell’assicurazione invalidità.
-
-2 I periodi d’attesa di una durata fino a sei mesi tra due formazioni, nonché il servizio militare svizzero o il servizio civile
-
-sostitutivo non interrompono il diritto agli assegni per la formazione.
-3 Viene riconosciuta una formazione all’estero, se l’apprendistato o la frequenza scolastica sono equivalenti ad una
-
-formazione in Svizzera.
-Art.
-
+Durante l'anno, le prestazioni vengono stabilite sulla base degli assegni
+decisi o sulla base di conteggi precedenti.
 4
+Le prestazioni stabilite provvisoriamente vengono conteggiate sulla base
+delle indicazioni definitive dei datori di lavoro dopo la fine del periodo di
+conteggio, sotto forma di pagamento della differenza o di rimborso. È
+fatto salvo il computo.
 
-Assegni familiari in caso di perdita di salario temporanea senza propria colpa
+1.1.2009
 
-Dipendenti il cui diritto al salario si estingue temporaneamente senza propria colpa causa incapacità lavorativa, senza
-che il rapporto di servizio venga sciolto, hanno diritto all’intero assegno familiare per il mese in cui cessa l’obbligo di
-versamento del salario e per il mese della ripresa dell’attività lavorativa.
-2 Se l’obbligo di versamento del salario in caso di malattia viene compensato dal datore di lavoro tramite la stipulazione
+Disposizioni esecutive della LAF
 
-di un’assicurazione d’indennità giornaliera in caso di malattia, il diritto agli assegni per i figli dura fino a quando dovrebbe
-venire versato il salario se non vi fosse compensazione.
-Art.
-1
+548.120
 
-5
+Art. 8
+Gli assegni a persone prive di attività lucrativa e a dipendenti con datori di Versamento a perprive di attilavoro non tenuti al pagamento dei contributi vanno di norma versati sone
+vità lucrativa e a
+trimestralmente. Essi possono essere computati con gli importi dovuti.
+dipendenti con
 
-Quote degli assegni
-
-2 La quota minima dell’assegno per i figli ammonta al mese a:
-
-a)
-
-195 franchi per figli fino al compimento del 16° anno d’età;
-
-b)
-
-220 franchi per figli dopo il compimento del 16° anno d’età;
-
-2 La cassa di compensazione per gli assegni familiari del Cantone dei Grigioni versa la quota minima.
-
-Art.
-
-6
-
-Figli all’estero
-
-1 Fatti salvi i trattati internazionali, le quote degli assegni per i figli con domicilio all’estero vengono calcolate in base alla
-
-differenza tra la quota minima legale e la quota rettificata in funzione del potere d’acquisto.
-2 Le quote corrispondono:
-
-a)
-
-alla quota minima legale, se la differenza è inferiore al 25 percento;
-
-b)
-
-al 75 percento della quota minima legale, se la differenza si situa tra il 25 ed il 50 percento;
-
-c)
-
-3 al 50 percento della quota minima legale, se la differenza si situa tra il 50 ed il 75 percento;
-
-d)
-
-4 al 25 percento della quota minima legale, se la differenza è superiore al 75 percento.
-
-3 L‘Istituto delle assicurazioni sociali del Cantone dei Grigioni (IASG) pubblica ogni anno un elenco delle quote.
-
-Art.
-
-7
-
-Annuncio
-
-1 L’annuncio del diritto ad assegni familiari deve avvenire tramite i moduli di annuncio definiti dalla cassa di
-
-compensazione per gli assegni familiari.
-2 I dipendenti devono inoltrare l’annuncio tramite i datori di lavoro.
-3 Le persone esercitanti un’attività lucrativa indipendente devono inoltrare l’annuncio alla cassa di compensazione per gli
-
-assegni familiari del Cantone dei Grigioni indipendentemente dall’appartenenza alla cassa.
-4 Su richiesta della cassa di compensazione per gli assegni familiari, i richiedenti devono comprovare con documenti
-
-ufficiali il loro diritto agli assegni. Se i documenti non sono redatti in una lingua ufficiale svizzera, la cassa di
-compensazione per gli assegni familiari può richiedere una traduzione autenticata.
-Art.
-
-8
-
-Obbligo di notifica
-
-1 Ogni cambiamento sostanziale nelle condizioni determinanti per una prestazione deve essere comunicato senza
-
-indugio per iscritto alla cassa di compensazione per gli assegni familiari competente e al datore di lavoro dal dipendente
-beneficiario, dai suoi parenti o da terzi cui spetta la prestazione.
-2 Se i datori di lavoro vengono a conoscenza del fatto che le condizioni determinanti per una prestazione sono mutate,
-
-devono farne notifica senza indugio per iscritto alla cassa di compensazione per gli assegni familiari.
-3 Ogni cambiamento sostanziale nelle condizioni determinanti per una prestazione deve essere comunicato senza
-
-indugio per iscritto alla cassa di compensazione per gli assegni familiari competente dalla persona esercitante attività
-lucrativa beneficiaria, dai suoi parenti o da terzi cui spetta la prestazione.
-Art.
-
-9
-
-Versamento da parte dei datori di lavoro
-
-1 Di regola i datori di lavoro devono versare mensilmente gli assegni per i figli. Se non adempiono ai loro obblighi, gli
-
-assegni saranno versati direttamente dalla cassa di compensazione per gli assegni familiari.
-2 Se i datori di lavoro versano gli assegni insieme al salario, devono dichiarare l’importo in cifre e definirlo come tale.
-
-Art.
-
-10
-
-Rimborso per assegni familiari versati
-
-1 Il diritto al rimborso per assegni familiari versati esiste soltanto se e nella misura in cui la cassa di compensazione per
-
-gli assegni familiari ha ordinato delle prestazioni.
-2 Il rimborso avviene di regola nei giorni determinanti per il versamento dei contributi.
-3 Durante l’anno le prestazioni vengono stabilite sulla base degli assegni decisi o sulla base di conteggi precedenti.
-4 Le prestazioni stabilite provvisoriamente vengono conteggiate sulla base delle indicazioni definitive dei datori di lavoro
-
-dopo la fine del periodo di conteggio, sotto forma di pagamento della differenza o di rimborso. È fatto salvo il computo.
-Art.
-
-11
-
-Versamento alle persone esercitanti un’attività lucrativa indipendente
-
-Di regola gli assegni a persone esercitanti un’attività lucrativa indipendente devono essere versati trimestralmente. Essi
-possono essere computati con gli importi dovuti.
-III.
-Art.
+II.
 
 Organizzazione
-12
 
-Uffici di conteggio riconosciuti
+datori di lavoro
+non tenuti al
+pagamento dei
+contributi
 
-Gli uffici di conteggio riconosciuti forniscono all’IASG le informazioni, la documentazione, i rapporti ed i dati statistici da
-esso richiesti.
-Art.
+Art. 9
+1
+Le casse di compensazione per assegni familiari secondo l'articolo 14 Casse di compenper asselettera c LAFam 1) possono iniziare la loro attività nel Cantone dei Gri- sazione
+gni familiari
+gioni all'inizio di ogni anno. La notifica conformemente all'articolo 14 gestite da casse di
+capoverso 4 della legge cantonale sugli assegni familiari (LAF) 2) va inol- compensazione
+AVS
+trata alla cassa entro il 30 settembre dell'anno precedente.
+2
+Le casse di compensazione per assegni familiari secondo l'articolo 14
+lettera c LAFam devono allegare alla notifica:
+a) la decisione dell'Ufficio federale delle assicurazioni sociali in merito
+alla domanda della cassa di compensazione AVS relativa alla gestione
+di una cassa di compensazione per assegni familiari;
+b) i loro statuti e regolamenti;
+c) un elenco dei loro membri domiciliati nel territorio del Cantone;
+d) un elenco dei dipendenti occupati dai loro membri nel territorio del
+Cantone.
+3
+I datori di lavoro e i dipendenti con datori di lavoro non tenuti al pagamento dei contributi a una cassa di compensazione AVS che gestisce una
+cassa di compensazione per assegni familiari nel Cantone dei Grigioni
+devono affiliarsi a questa cassa di compensazione per assegni familiari.
+4
+Se una cassa di compensazione per assegni familiari secondo l'articolo
+14 lettera c LAFam non si attiene alle prescrizioni cantonali e non garantisce perciò un'attuazione conforme alle disposizioni della LAFam e del
+Cantone, il Dipartimento dell'economia pubblica e socialità può vietarle
+l'attività.
+Art. 10
+Le casse di compensazione per assegni familiari private e quelle gestite Revisione
+da casse di compensazione AVS devono designare un organo di revisione
+indipendente.
+2
+Il rapporto di revisione deve contenere informazioni riguardo alle garanzie offerte dalla cassa per un'attività ordinata e conforme alla legge e
+riguardo alle riserve prescritte dalla legge.
+1
 
-13
+1) RS 836.2
+2) CSC 548.100
 
-Revisione delle casse di compensazione per gli assegni familiari private
+1.1.2009
 
-1 Le casse di compensazione per gli assegni familiari private devono designare un organo di revisione indipendente.
-
-2 Il rapporto di revisione deve contenere informazioni riguardo alle garanzie offerte dalla cassa per un’attività ordinata e
-
-conforme alla legge e riguardo alle riserve prescritte dalla legge.
-Art.
-
-14
-
-Controllo dell’obbligo di affiliazione
-
-Le casse di compensazione per gli assegni familiari private devono inviare all’IASG un elenco di tutti i datori di lavoro
-affiliati e notificare costantemente i cambiamenti nell’effettivo dei loro membri.
-IV.
-
-Finanziamento e conguaglio degli oneri
-
-Art.
-
-15
-
-Aliquote contributive
-
-1 I datori di lavoro affiliati alla cassa di compensazione per gli assegni familiari del Cantone dei Grigioni versano un
-
-contributo dell’1,80 percento del reddito soggetto all’AVS dei dipendenti.
-2 Le persone esercitanti attività lucrativa indipendente aventi diritto ad assegni versano un contributo pari al 2,4 percento
-
-del reddito soggetto all’AVS.
 3
 
-5 Le casse di compensazione per gli assegni familiari per dipendenti versano agli assegni per le persone esercitanti
+548.120
 
-un’attività lucrativa indipendente un contributo dello 0,08 percento della massa salariale soggetta all’AVS versata dai
-propri membri nel Cantone dei Grigioni.
-Art.
+Controllo
+dell'obbligo di
+affiliazione
 
-16
+Statistica
 
-Determinazione dei contributi
+Disposizioni esecutive della LAF
 
-I contributi delle persone esercitanti attività lucrativa indipendente vengono di regola stabiliti sulla base della decisione di
-contribuzione AVS per l’anno di riferimento. Se la decisione di contribuzione AVS per l'anno di riferimento non è ancora
-definitiva, vale provvisoriamente la più recente decisione di contribuzione in acconto.
-Art.
+Art. 11
+Le casse di compensazione per assegni familiari private e quelle gestite da
+casse di compensazione AVS devono inviare all'Istituto delle assicurazioni
+sociali del Cantone dei Grigioni (IASG) un elenco di tutti i datori di
+lavoro affiliati e notificare costantemente i cambiamenti nell'effettivo dei
+loro membri.
+Art. 12
+La Cassa cantonale rileva presso le casse di compensazione per assegni
+familiari i dati statistici ai sensi dell'articolo 20 dell'ordinanza sugli assegni familiari (OAFami) 1).
 
-17
+III.
+Aliquote
+contributive
 
-Conguaglio degli oneri
+Determinazione
+dei contributi
 
+Compensazione
+degli oneri
+
+Finanziamento e compensazione degli oneri
+
+Art. 13
+1
+I datori di lavoro affiliati alla Cassa di compensazione per gli assegni
+familiari del Cantone dei Grigioni versano un contributo dell'1,90 percento del reddito soggetto all'AVS dei dipendenti.
+2
+I dipendenti a essa affiliati con datori di lavoro non tenuti al pagamento
+dei contributi versano un contributo dell'1,90 percento del reddito
+soggetto all'AVS.
+Art. 14
+I contributi dei dipendenti con datori di lavoro non soggetti al pagamento
+dei contributi vengono di norma determinati sulla base della decisione di
+contribuzione AVS per l'anno di riferimento. Se la decisione di contribuzione AVS per l'anno di riferimento non è ancora definitiva, vale
+provvisoriamente la decisione di contribuzione in acconto più recente.
+Art. 15
 Sono considerati ulteriori utili e spese computabili:
-a)
+a) ammortamenti, riduzioni ed esenzioni da contributi;
+b) ammortamenti ed esenzioni di pretese di rimborso;
+c) ammortamenti di interessi di mora su contributi;
+d) interessi rimunerativi su contributi;
+e) rimborsi di prestazioni;
+f) pagamenti retroattivi di contributi ammortati;
+g) pagamenti retroattivi di pretese di rimborso ammortate;
+h) pagamenti di pretese di risarcimento;
+i) interessi di mora sui contributi.
 
-ammortamenti, riduzioni ed esenzioni da contributi;
+1) RS 836.21
 
-b)
-
-ammortamenti ed esenzioni di pretese di rimborso;
-
-c)
-
-ammortamenti di interessi di mora su contributi;
-
-d)
-
-interessi rimunerativi su contributi;
-
-e)
-
-rimborsi di prestazioni;
-
-f)
-
-pagamenti retroattivi di contributi ammortati;
-
-g)
-
-pagamenti retroattivi di pretese di rimborso ammortate;
-
-h)
-
-pagamenti di pretese di risarcimento;
-
-i)
-
-interessi di mora sui contributi.
-
-2 La valutazione degli attivi e dei passivi si conforma alle direttive valide per le casse di compensazione AVS.
-3 Le casse di compensazione per gli assegni familiari private forniscono all’IASG le informazioni e la documentazione da
-
-esso richieste.
 4
 
-6 La tassa di conguaglio ammonta allo 0,02 percento delle masse salariali soggette a contributi.
+1.1.2009
+
+Disposizioni esecutive della LAF
+
+548.120
+
+La valutazione degli attivi e dei passivi si conforma alle direttive valide
+per le casse di compensazione AVS.
+3
+La tassa di compensazione ammonta allo 0,07 percento delle masse salariali soggette a contributi.
+2
+
+IV.
+
+Rimedi legali
+
+Art. 16
+La competenza di decidere in merito a controversie relative all'affiliazione Controversie
+all'affia una cassa ai sensi dell'articolo 23 capoverso 1 LAF 1) viene trasmessa al relative
+liazione a una
+cassa
+Dipartimento dell'economia pubblica e socialità.
 
 V.
 
 Disposizioni finali
 
-Art.
+Art. 17
+Le disposizioni esecutive della legge sugli assegni familiari del 1° giugno Abrogazione del
+diritto previgente
+2004 2) sono abrogate.
+Art. 18
+Per gli assegni familiari del 2008 o di anni precedenti non riscossi vale il Prescrizione
+termine di prescrizione di due anni, conformemente al diritto previgente.
+Art. 19
+Il Governo stabilisce la data dell'entrata in vigore 3) delle presenti disposi- Entrata in vigore
+zioni esecutive.
 
-18
+1) CSC 548.100
+2) AGS 2004, FUC 4281; AGS 2006, FUC 4409 e AGS 2006 FUC 4410
+3) Poste in vigore il 1° gennaio 2009 con DG del 28 ottobre 2008
 
-Abrogazione del diritto previgente
-
-Vengono abrogate le disposizioni esecutive della legge sugli assegni familiari del 21 maggio 2002 7 .
-Art.
-
-19
-
-Entrata in vigore
-
-Le presenti disposizioni esecutive entrano in vigore unitamente alla legge sugli assegni familiari 8 .
-Note finali
-1
-
-RS 831.10
-
-2
-
-Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
-
-3
-
-Testo giusta DG del 23 nov. 2004
-
-4
-
-Introduzione giusta DG del 23 nov. 2004
+1.1.2009
 
 5
-
-Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
-
-6
-
-Testo giusta DG del 7 nov. 2006; entrato in vigore il 1° gen. 2007
-
-7
-
-AGS 2002, FUC 2002_3866 e modifica AGS 2003, FUC 2003_3848
-
-8
-
-Posta in vigore con DG del 1° giu. 2004 per il 1° gen. 2005.
