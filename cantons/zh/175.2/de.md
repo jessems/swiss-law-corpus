@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/122605/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer I a. Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit35
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 1
 
@@ -130,7 +130,7 @@ a. dem Gesuchsteller, sofern zu seinem Gesuch nicht sofort münd- 1. Grundsätze
 lich Stellung genommen wurde;
 b. den weiteren am Verfahren Beteiligten;
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 3
 
@@ -214,7 +214,7 @@ abhängig gemacht werden.
 Begehren sonst nicht eingetreten werde, zur Sicherstellung der Verfahrenskosten angehalten werden:
 a.35 wenn er in der Schweiz keinen Wohnsitz hat;
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 5
 
@@ -309,7 +309,7 @@ Beachtung desselben in gleichartigen Fällen für die Gemeinde
 besondere finanzielle Auswirkungen hat.
 a.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 7
 
@@ -407,7 +407,7 @@ Stundung und Ratenzahlung in begründeten Fällen.
 2 Nach Ablauf der Zahlungsfrist wird der Schuldner gemahnt. Ab
 Datum der Mahnung schuldet er Verzugszins von 5%.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 9
 
@@ -498,7 +498,7 @@ die Entschädigung der Ersatzrichter8.
 dete oder offensichtlich begründete Rechtsmittel entscheidet das
 Gericht bei Einstimmigkeit auf dem Zirkulationsweg und mit summarischer Begründung.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 11
 
@@ -546,14 +546,18 @@ letztinstanzliche Anordnungen von Verwaltungsbehörden sowie gegen
 Anordnungen der Baurekurskommissionen, soweit dieses oder ein
 anderes Gesetz keine abweichende Zuständigkeit vorsieht oder eine
 Anordnung als endgültig bezeichnet.
-2 Gegen Anordnungen der Aufsichtskommission über die Anwältinnen und Anwälte und der Anwaltsprüfungskommission ist die Beschwerde an das Verwaltungsgericht zulässig.49
-
+2 Ausserdem ist die Beschwerde zulässig gegen Anordnungen60
+a. des Obergerichts im Zusammenhang mit der Erteilung des Anwaltspatentes und mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises für Betreibungsbeamte und des Fähigkeitsausweises oder Wahlfähigkeitszeugnisses für Notare;
+b. der Prüfungskommissionen betreffend die Fähigkeitsprüfung für
+Betreibungsbeamte und Notare;
 12
 
 Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
+c. der Aufsichtskommission über die Anwältinnen und Anwälte und
+der Anwaltsprüfungskommission.
 § 42.35 Die Beschwerde ist unzulässig gegen Anordnungen, die 2. Ausnahmen
 unmittelbar bei einer Verwaltungsbehörde oder einer Rekurskommis- a. Weiterzug
 an eine Verwalsion des Bundes angefochten werden können.*
@@ -588,21 +592,22 @@ Abs. 1 zulässig.**
 3 Ist die Beschwerde in der Hauptsache unzulässig, so ist sie es auch
 gegen Zwischenentscheide, Entscheide über Verfahrenskosten und
 Entschädigungen.
-§§ 44–47.33
 
 * Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer
 Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten werden können (OS 61, 480).
 ** Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen (OS 61, 480).
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 13
 
 175.2
+
+Verwaltungsrechtspflegegesetz (VRG)
+
+§§ 44–47.33
 3. Art der
 anfechtbaren
 Anordnung35
-
-Verwaltungsrechtspflegegesetz (VRG)
 
 § 48. 1 Das Verwaltungsgericht kann angerufen werden, wenn
 eine Sache materiell oder durch Nichteintreten erledigt worden ist.
@@ -696,7 +701,7 @@ Standpunktes angenommen werde.
 weisverfahrens kann ganz oder teilweise einer Abordnung oder einem
 Mitglied des Gerichtes übertragen werden. Die Bestimmungen der
 Zivilprozessordnung über das Beweisverfahren25 sind sinngemäss anzuwenden.
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 15
 
@@ -802,7 +807,7 @@ anderer Organe angefochten werden.37
 * Durch das Fachhochschulgesetz vom 2. April 2007 wurde der Ausdruck «des
 Bildungsrates» ersetzt durch die Ausdrücke «des Universitätsrates» und «des
 Fachhochschulrates» (OS 62, 189, 202).
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 17
 
@@ -911,7 +916,7 @@ g.35 Streitigkeiten über Rückforderungen von im Enteignungsverfahren abgetrete
 h.32 Streitigkeiten über das Vorkaufsrecht, das Kaufrecht, das Rückgriffsrecht gegenüber Dritten und den Übernahmeanspruch des
 Gemeinwesens nach dem Planungs- und Baugesetz18, dem Abfallgesetz20 und dem Einführungsgesetz zum Gewässerschutzgesetz19;
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 19
 
@@ -1008,7 +1013,7 @@ Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Eins
 3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG15 gelten sinngemäss.
 § 88.
 son37.
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 1
 
@@ -1104,7 +1109,7 @@ a. die betroffene Person einverstanden ist oder
 b. schwerwiegende öffentliche oder private Interessen überwiegen,
 die eine Weitergabe von Informationen rechtfertigen.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 23
 
@@ -1212,7 +1217,7 @@ LS 101.
 15 LS 611.
 2
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 25
 
@@ -1311,7 +1316,10 @@ Kraft seit 1. Januar 2008.
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 59 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
+60 Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung
+und Konkurs vom 26. November 2007 (OS 63, 553; ABl 2006, 1201). In Kraft
+seit 1. Januar 2009.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 27
