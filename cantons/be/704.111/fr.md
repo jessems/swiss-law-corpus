@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/108722/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 Ordonnance
 sur les rives des lacs et des rivières (ORL) [Titre selon teneur du 13. 9. 1995]
 Le Conseil-exécutif du canton de Berne,
-vu l'article 9, alinéa 1 de la loi du 6 juin 1982 sur les rives des lacs et des rivières (LRLR [RSB 704.1] ),
-sur proposition de la Direction des travaux publics, des transports et de l'énergie [Préambule selon teneur du
-21. 2. 2001]
+vu l'article 9, alinéa 1 de la loi du 6 juin 1982 sur les rives des lacs et des rivières (LRLR [RSB 704.1]),
+sur proposition de la Direction des travaux publics, des transports et de l'énergie [Préambule selon teneur
+du 21. 2. 2001]
 
 arrête:
 I. Généralités
@@ -33,12 +33,12 @@ Wiedlisbach–Wangen et le canal de l'Usine électrique à Wynau.
 2 La législation sur les rives des lacs et des rivières s'applique aux zones définies par les plans de
 
 protection des rives; jusqu'à ce que ces derniers soient édictés, ladite législation s'applique à la bande de
-terrain interdite à la construction, définie à l'article 8, 2 e alinéa, de la loi sur les rives des lacs et des
-rivières [RSB 704.1] .
-3 Tous les terrains situés le long des rives, y compris les zones à bâtir, la zone agricole et les autres zones
+terrain interdite à la construction, définie à l'article 8, 2e alinéa, de la loi sur les rives des lacs et des
+rivières [RSB 704.1].
+3 Tous les terrains situés le long des rives, y compris les zones à bâtir, la zone agricole et les autres
 
-d'affectation sont soumis à la législation sur les rives des lacs et des rivières; la forêt – sous réserve de la
-législation en la matière – y est soumise pour ce qui est du chemin de rive.
+zones d'affectation sont soumis à la législation sur les rives des lacs et des rivières; la forêt – sous réserve
+de la législation en la matière – y est soumise pour ce qui est du chemin de rive.
 Art. 2
 2. Champ d'application à raison de la matière
 Tous les bâtiments et installations, ainsi que les mesures visant au maintien des rives dans un état proche
@@ -50,10 +50,10 @@ Art. 2a [Introduit le 21. 2. 2001]
 
 endroits semblables. Des chemins de pénétration devront permettre d'accéder à de tels lieux tous les 300
 mètres environ.
-3 Est réputée économie substantielle une économie d'au moins 500 000 francs par kilomètre de chemin de
+3 Est réputée économie substantielle une économie d'au moins 500 000 francs par kilomètre de chemin
 
-rive. Il sera renoncé aux coûteux ouvrages d'art ou aux passerelles dont les frais d'entretien sont élevés et
-qui portent atteinte aux baies et aux rivages.
+de rive. Il sera renoncé aux coûteux ouvrages d'art ou aux passerelles dont les frais d'entretien sont élevés
+et qui portent atteinte aux baies et aux rivages.
 4 Les autres intérêts publics sont notamment ceux de la protection de la nature ou du paysage, ainsi que
 
 ceux de la législation sur les chemins pour piétons et de randonnée pédestre.
@@ -114,11 +114,11 @@ Art. 7
 1. Contenu et forme
 1 Le plan de protection des rives régit, sur la base du plan directeur, les objets mentionnés à l'article 3 de
 
-la loi sur les rives des lacs et des rivières [RSB 704.1] . Si le plan directeur fait défaut, la coordination avec
+la loi sur les rives des lacs et des rivières [RSB 704.1]. Si le plan directeur fait défaut, la coordination avec
 les communes voisines doit être assurée d'une autre manière. Si des modifications de la situation ou une
 opposition motivée obligent à s'écarter du plan directeur, la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] doit l'adapter au plan de protection des
-rives entré en vigueur.
+communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] doit l'adapter au plan de protection
+des rives entré en vigueur.
 2 Le plan de protection des rives se compose du plan de lotissement et des prescriptions spéciales au
 
 sens de la législation sur les constructions ainsi que du programme de réalisation. Il distingue le territoire
@@ -130,6 +130,7 @@ la protection du paysage des rives et pour l'accès aux rives.
 programme de réalisation décrit l'ordre chronologique que la commune entend suivre et les moyens qu'elle
 envisage d'utiliser pour réaliser les mesures du plan de protection des rives. Le programme de réalisation
 a la portée d'un plan directeur communal.
+
 4 Au moment d'édicter le plan de protection des rives, la commune peut voter un crédit-cadre destiné à
 
 financer la réalisation des mesures prévues.
@@ -142,7 +143,7 @@ d'une telle publication, conformément à l'usage local.
 2 Quiconque justifiant d'un intérêt propre et digne de protection, peut faire valoir au moyen d'une
 
 opposition écrite et motivée, déposée dans les 30 jours, que le plan est contraire aux dispositions de la loi
-sur les rives des lacs et des rivières [RSB 704.1] . Ce droit appartient également aux organisations qui
+sur les rives des lacs et des rivières [RSB 704.1]. Ce droit appartient également aux organisations qui
 s'occupent en permanence de poursuivre les buts de la loi sur les rives des lacs et des rivières.
 3 La commune organise des pourparlers de conciliation et remet la proposition de reconnaissance,
 
@@ -151,8 +152,8 @@ rapport à l'Office des affaires communales et de l'organisation du territoire q
 la décision de reconnaissance, statue sur les oppositions non vidées. [Teneur du 10. 11. 1993]
 4 La commune et les opposants peuvent contester la décision de reconnaissance par voie de recours
 
-devant la Direction de la justice, des affaires communales et des affaires ecclésiastiques qui statue en
-dernière instance. [Teneur du 10. 11. 1993]
+devant la Direction de la justice, des affaires communales et des affaires ecclésiastiques. [Teneur du 29.
+10. 2008]
 5 La commune rend la décision de reconnaissance publique.
 
 IV. Financement
@@ -165,7 +166,7 @@ a Elaboration
 1 Le montant des subventions versées par l'Etat aux frais d'élaboration du plan de protection des rives est
 
 régi par le décret concernant le financement de l'aménagement [Abrogé par L du 9. 6. 1985 sur les
-constructions; RSB 721.0] .
+constructions; RSB 721.0].
 2 Si pour des motifs particuliers, les frais d'élaboration ne peuvent être assumés par une commune, ils
 
 peuvent à titre exceptionnel être financés en totalité par l'Etat.
@@ -186,32 +187,38 @@ par l'Administration des finances. [Teneur du 22. 8. 2001]
 5 L'Etat peut encore octroyer une autre subvention supplémentaire ou rembourser la totalité des frais si le
 
 bâti de la commune est éloigné de la rive ou si un objet protégé d'importance nationale est situé sur la rive.
-6 Si, sur la demande ou avec l'approbation de la commune, la Direction des travaux publics, des transports
+6 Si, sur la demande ou avec l'approbation de la commune, la Direction des travaux publics, des
 
-et de l'énergie [Teneur du 13. 9. 1995] réalise à la place de celle-ci certaines mesures, elle peut, pendant dix
-ans au plus, avancer la part des frais incombant à la commune au taux d'intérêt appliqué par la Banque
-cantonale bernoise aux hypothèques de premier rang sur les immeubles d'habitation. [Teneur du 2. 12.
-1992]
+transports et de l'énergie [Teneur du 13. 9. 1995] réalise à la place de celle-ci certaines mesures, elle peut,
+pendant dix ans au plus, avancer la part des frais incombant à la commune au taux d'intérêt appliqué par
+la Banque cantonale bernoise aux hypothèques de premier rang sur les immeubles d'habitation. [Teneur
+du 2. 12. 1992]
 
 Art. 12
-c Directives
 
+c Directives
 1 La Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] édicte des
 
 directives auxquelles doit être conforme la mesure pour laquelle une subvention est demandée.
 2 Une mesure donne droit à subvention, si tant est qu'elle ne dépasse pas les exigences posées par les
 
 directives.
-3 Aucune subvention n'est prélevée du fonds de protection des rives pour une mesure qui n'est pas prévue
+3 Aucune subvention n'est prélevée du fonds de protection des rives pour une mesure qui n'est pas
 
-dans les directives.
+prévue dans les directives.
 Art. 13
 d Entretien
-1 L'Etat verse chaque année à la commune des subventions aux frais d'entretien pour l'année écoulée; ces
+1 L'Etat verse chaque année à la commune des subventions aux frais d'entretien pour l'année écoulée;
 
-subventions sont prélevées sur le fonds de protection des rives et s'élèvent à
-– 50 francs par are pour l'entretien des espaces d'utilité publique destinés à la détente et au sport
-– 500 francs par kilomètre pour l'entretien des chemins de rive.
+ces subventions sont prélevées sur le fonds de protection des rives et s'élèvent à
+–
+
+50 francs par are pour l'entretien des espaces d'utilité publique destinés à la détente et au sport
+
+–
+
+500 francs par kilomètre pour l'entretien des chemins de rive.
+
 La Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] adapte tous les cinq
 ans ces subventions aux fluctuations des frais d'entretien.
 2 L'Etat verse des subventions à la commune pour les frais engendrés par l'entretien de rives proches de
@@ -219,8 +226,14 @@ ans ces subventions aux fluctuations des frais d'entretien.
 l'état naturel et désignées comme telles dans le plan de protection des rives; les subventions sont
 prélevées sur le fonds de protection des rives et versées pendant l'année au cours de laquelle les travaux
 d'entretien ont été effectués. Elles s'élèvent au maximum à
-– 25 francs par are de rive entretenue ou
-– 250 francs par kilomètre de rive entretenue.
+–
+
+25 francs par are de rive entretenue ou
+
+–
+
+250 francs par kilomètre de rive entretenue.
+
 La Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] , en accord avec la
 Direction de l'économie publique [Teneur du 24. 3. 1993] , adapte tous les cinq ans ces subventions aux
 fluctuations des frais.
@@ -234,9 +247,9 @@ Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9.
 subventions de manière appropriée.
 Art. 14
 3. Procédure
-1 Les projets de mesures faisant l'objet d'une demande de subvention doivent être remis à la Direction des
+1 Les projets de mesures faisant l'objet d'une demande de subvention doivent être remis à la Direction
 
-travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] avant leur exécution en vue de la
+des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] avant leur exécution en vue de la
 promesse de subvention. Les communes adressent chaque année la facture des subventions aux frais
 d'entretien à la Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] . Celle-ci
 peut demander à la commune de lui fournir un rapport sur l'état des installations ainsi que sur les travaux
@@ -247,20 +260,26 @@ coordination entre les subventions prélevées sur le fonds de protection des ri
 subventions, telles que celles allouées par l'encouragement du tourisme ou la SEVA.
 3 La subvention est exigible dans la mesure:
 
-a où la commune a fourni la prestation devant bénéficier d'une subvention; et
-b que le fonds n'est pas épuisé.
-L'article 11, 3 e alinéa est réservé.
-4 Les subventions prélevées sur le fonds de protection des rives sont en outre régies, sous réserve du 3 e
+a
 
-alinéa et de l'article 16, 2 e alinéa, par les dispositions du décret concernant le financement de
+où la commune a fourni la prestation devant bénéficier d'une subvention; et
+
+b
+
+que le fonds n'est pas épuisé.
+
+L'article 11, 3e alinéa est réservé.
+4 Les subventions prélevées sur le fonds de protection des rives sont en outre régies, sous réserve du 3e
+
+alinéa et de l'article 16, 2e alinéa, par les dispositions du décret concernant le financement de
 l'aménagement [Abrogé par L du 9. 6. 1985 sur les constructions; RSB 721.0] relatives à la procédure, à la
 surveillance et aux infractions.
 5 La Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] peut verser des
 
 acomptes appropriés, si les moyens du fonds de protection des rives le permettent.
+
 Art. 15
 4. Surveillance
-
 La surveillance de la phase de planification incombe à l'Office des affaires communales et de
 l'organisation du territoire, celle des phases d'élaboration du projet, de construction et d'entretien à l'Office
 des ponts et chaussées. [Teneur du 13. 9. 1995]
@@ -283,7 +302,7 @@ Art. 17
 1 La publication ou la communication écrite de la demande de permis de construire mentionnent
 
 l'approbation requise au sens de l'article 5 de la loi sur les rives des lacs et des rivières [RSB 704.1] ou les
-dérogations au sens de l'article 6, 3 e alinéa de cette même loi.
+dérogations au sens de l'article 6, 3e alinéa de cette même loi.
 2 Après la tenue des pourparlers de conciliation, le dossier de la demande de permis de construire est
 
 remis au préfet qui le transmet, avec son rapport, à l'Office des affaires communales et de l'organisation
@@ -298,7 +317,7 @@ construire. De même que la décision portant sur l'octroi du permis de construi
 conformément aux dispositions de la législation sur les constructions. [Teneur du 13. 11. 1985]
 4 Pour les dérogations aux prescriptions cantonales et communales sur les constructions, ainsi qu'à la loi
 
-sur l'aménagement du territoire [RS 700] , les dispositions y relatives sont déterminantes.
+sur l'aménagement du territoire [RS 700], les dispositions y relatives sont déterminantes.
 5 Pour les bâtiments et installations, soumis à une procédure d'autorisation régie par le droit fédéral, la
 
 Direction de la justice, des affaires communales et des affaires ecclésiastiques examine à l'intention des
@@ -314,16 +333,17 @@ Qualité de partie reconnue à l'Etat
 1 L'Etat a qualité pour exproprier,
 
 a
-b
 
 lorsqu'il se fonde sur un plan cantonal de lotissement, ou
-qu'il agit à la place de la commune conformément à l'article 6, 2 e alinéa ou à l'article 8, 3 e alinéa
-de la loi sur les rives des lacs et des rivières [RSB 704.1] .
+
+b
+
+qu'il agit à la place de la commune conformément à l'article 6, 2e alinéa ou à l'article 8, 3e alinéa
+de la loi sur les rives des lacs et des rivières [RSB 704.1].
 
 2 Il est représenté lors de la procédure par la Direction des travaux publics, des transports et de l'énergie
 
 [Teneur du 13. 9. 1995] .
-
 3 Le droit d'expropriation de la commune et la qualité qui lui est reconnue lors de la procédure sont régis
 
 par les dispositions y relatives.
@@ -341,9 +361,9 @@ d'exécution par substitution. La décision de la Direction des travaux publics,
 
 Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] la fait exécuter par des
 organes de l'Etat ou par des tiers aux frais de la commune.
-3 Si les plans de protection des rives doivent être édictés par substitution, les dispositions relatives au plan
+3 Si les plans de protection des rives doivent être édictés par substitution, les dispositions relatives au
 
-cantonal de lotissement s'appliquent à la procédure.
+plan cantonal de lotissement s'appliquent à la procédure.
 Art. 21
 2. Frais
 1 La Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] perçoit auprès de
@@ -355,14 +375,14 @@ organes de l'Etat y compris. Elle déduit les subventions au sens du chapitre IV
 travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] . [Teneur du 2. 12. 1992]
 3 Après son entrée en vigueur, la décision sur les frais est assimilée à un jugement exécutoire au sens de
 
-l'article 80 de la loi sur la poursuite pour dettes et la faillite [RS 281.1] . [Ancien alinéa 2]
+l'article 80 de la loi sur la poursuite pour dettes et la faillite [RS 281.1]. [Ancien alinéa 2]
 VIII. Dispositions transitoires et finales
 Art. 22
 1. Frais engendrés par des plans existants et des mesures en cours; acquisition de terrain
 1 Les frais engendrés par des mesures prévues par des plans reconnus et régis par l'ancien droit ne sont
 
 subventionnés que si les travaux de réalisation ont été exécutés après l'entrée en vigueur de la loi sur les
-rives des lacs et des rivières [RSB 704.1] .
+rives des lacs et des rivières [RSB 704.1].
 2 L'Etat participe aux frais d'entretien des mesures déjà exécutées selon les règles prévues à l'article 13.
 3 L'Etat peut acquérir des terrains à l'amiable ou favoriser l'acquisition de terrains à l'amiable par les
 
@@ -373,19 +393,20 @@ Art. 23
 2. Elargissement et réduction de la bande de terrain interdite à la construction
 1 Après avoir été discutées avec l'Office des affaires communales et de l'organisation du territoire [Teneur
 
-du 13. 9. 1995] , les propositions émanant des conseils communaux ou des organisations de protection de
+du 13. 9. 1995], les propositions émanant des conseils communaux ou des organisations de protection de
 
 la nature et des rives, en vue d'une réduction ou d'un élargissement de la bande de terrain interdite à la
 construction sont publiées et mises à l'enquête publique, tout comme les plans de protection des rives.
-L'enquête publique produit les effets mentionnés à l'article 55, 2 e alinéa, lettres a et c de la loi sur les
+L'enquête publique produit les effets mentionnés à l'article 55, 2e alinéa, lettres a et c de la loi sur les
 constructions [Abrogée par L du 9. 6. 1985 sur les constructions; RSB 721.0] .
-2 Quiconque justifiant d'un intérêt propre et digne de protection peut faire valoir au moyen d'une opposition
+2 Quiconque justifiant d'un intérêt propre et digne de protection peut faire valoir au moyen d'une
 
-écrite et motivée déposée dans les 30 jours à compter de la publication, que la réduction de la bande de
-terrain interdite à la construction compromet l'accomplissement du but de la loi sur les rives des lacs et des
-rivières [RSB 704.1] , ou bien que l'élargissement de cette bande de terrain est, à cet égard, inutile. Ce droit
-appartient également aux organisations qui s'occupent en permanence de poursuivre les buts de la loi sur
-les rives des lacs et des rivières.
+opposition écrite et motivée déposée dans les 30 jours à compter de la publication, que la réduction de la
+
+bande de terrain interdite à la construction compromet l'accomplissement du but de la loi sur les rives des
+lacs et des rivières [RSB 704.1], ou bien que l'élargissement de cette bande de terrain est, à cet égard,
+inutile. Ce droit appartient également aux organisations qui s'occupent en permanence de poursuivre les
+buts de la loi sur les rives des lacs et des rivières.
 3 La commune organise des pourparlers de conciliation et remet la proposition, accompagnée des plans
 
 en six exemplaires, ainsi que des oppositions non vidées au préfet, qui transmet le dossier, accompagné
@@ -395,8 +416,7 @@ de son rapport, à l'Office des affaires communales et de l'organisation du terr
 réduction de la bande de terrain interdite à la construction, ainsi que sur les oppositions non vidées. La
 commune, les auteurs de la proposition et les opposants peuvent attaquer la décision de l'Office des
 affaires communales et de l'organisation du territoire par voie de recours devant la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques qui statue en dernière instance pour autant que le
-recours au Tribunal administratif soit exclu. [Teneur du 10. 11. 1993]
+des affaires communales et des affaires ecclésiastiques. [Teneur du 29. 10. 2008]
 5 La modification de la largeur de la bande de terrain interdite à la construction entre en vigueur avec la
 
 décision de l'Office des affaires communales et de l'organisation du territoire [Teneur du 10. 11. 1993] ; elle
@@ -405,7 +425,7 @@ Art. 24
 3. Projet de construction sur la bande de terrain interdite à la construction
 1 La demande d'approbation d'un projet de construction sur la bande de terrain interdite à la construction
 
-au sens de l'article 8, 2 e alinéa de la loi sur les rives des lacs et des rivières [RSB 704.1] est établie et
+au sens de l'article 8, 2e alinéa de la loi sur les rives des lacs et des rivières [RSB 704.1] est établie et
 publiée en même temps que la demande du permis de construire.
 2 Après avoir organisé les pourparlers de conciliation, la commune remet le dossier au préfet qui le
 
@@ -427,15 +447,29 @@ Au nom du Conseil-exécutif,
 le vice-président: Krähenbühl
 le chancelier: Josi
 Appendice
-29. 6. 1983 O BL 1983/204; en vigueur dès le 3. 9. 1983
+29.6.1983. O
+BL 1983/204; en vigueur dès le 3. 9. 1983
 Modifications
-13. 11. 1985 O BL 1985/398; en vigueur dès le 1. 1. 1986
-2. 12. 1992 O BL 1992/461; en vigueur dès le 31. 12. 1992
-24. 3. 1993 O BL 1993/268; en vigueur dès le 1. 1. 1993
-10. 11. 1993 O BL 1993/725; en vigueur dès le 1. 1. 1994
-26. 10. 1994 O ROB 94–126 (art. 35); O sur l'information du public; en vigueur dès le 1. 1. 1995
-13. 9. 1995 O ROB 95–61; en vigueur dès le 1. 1. 1996
-29. 10. 1997 O ROB 97–96; en vigueur dès le 1. 1. 1998
-21. 2. 2001 O ROB 01–23; en vigueur dès le 1. 5. 2001
-22. 8. 2001 O ROB 01–60 (art. 31); O sur la péréquation financière et la compensation des charges
-(OPFC); en vigueur dès le 1. 1. 2002
+13.11.1985 O
+BL 1985/398; en vigueur dès le 1. 1. 1986
+2.12.1992 O
+BL 1992/461; en vigueur dès le 31. 12. 1992
+24.3.1993 O
+BL 1993/268; en vigueur dès le 1. 1. 1993
+10.11.1993 O
+BL 1993/725; en vigueur dès le 1. 1. 1994
+26.10.1994 O
+ROB 94–126 (art. 35); O sur l'information du public; en vigueur dès le 1. 1. 1995
+
+13.9.1995 O
+ROB 95–61; en vigueur dès le 1. 1. 1996
+29.10.1997 O
+ROB 97–96; en vigueur dès le 1. 1. 1998
+21.2.2001 O
+ROB 01–23; en vigueur dès le 1. 5. 2001
+22.8.2001 O
+ROB 01–60 (art. 31); O sur la péréquation financière et la compensation des charges (OPFC); en vigueur
+dès le 1. 1. 2002
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/108722/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 See- und Flussuferverordnung (SFV) [Titel Fassung vom 13. 9. 1995]
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 1 des Gesetzes vom 6. Juni 1982 über See- und Flussufer (See- und
-Flussufergesetz, SFG [BSG 704.1] ), [Ingress Fassung vom 21. 2. 2001]
+Flussufergesetz, SFG [BSG 704.1]), [Ingress Fassung vom 21. 2. 2001]
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
 I. Allgemeines
@@ -29,7 +29,7 @@ Thun, Niederriedsee, alte Aare und Giessen zwischen Aarberg und Meienried, Hagne
 2 Entlang dieser Ufer gilt die See- und Flussufergesetzgebung innerhalb des Wirkungsbereiches der
 
 Uferschutzpläne, bis zu deren Inkrafttreten innerhalb des Bauverbotsstreifens gemäss Artikel 8 Absatz 2
-des See- und Flussufergesetzes [BSG 704.1] .
+des See- und Flussufergesetzes [BSG 704.1].
 3 Ihr unterliegt alles Uferland einschliesslich Bauzonen, Landwirtschaftszone und übrige Nutzungszonen;
 
 der Wald – unter Vorbehalt der Forstgesetzgebung – untersteht ihr hinsichtlich des Uferweges.
@@ -61,6 +61,7 @@ Flussufer [BSG 704.1] und für die Koordination unter den Gemeinden wesentlichen
 Art. 4
 2. Verfahren
 a Entwurf und Mitwirkung
+
 1 Der Entwurf des Richtplanes wird von der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11.
 
 1993] oder in ihrem Auftrag und nach ihren Vorgaben und Weisungen von der Region oder von Dritten mit
@@ -72,7 +73,6 @@ beigezogen werden.
 2 Der Entwurf wird in den von ihm berührten Gemeinden und beim Amt für Gemeinden und Raumordnung
 
 [Fassung vom 10. 11. 1993] während 30 Tagen öffentlich aufgelegt. Die Auflage wird im Amtsblatt und im
-
 Amtsanzeiger oder, wo kein solcher besteht, auf ortsübliche Weise bekanntgemacht. Während der
 Auflagefrist kann jedermann bei der Gemeinde oder beim Amt für Gemeinden und Raumordnung [Fassung
 vom 10. 11. 1993] schriftlich Einwände und Anregungen vorbringen.
@@ -109,23 +109,23 @@ Baugesetzgebung und aus dem Realisierungsprogramm. Er scheidet das mit Hochbaute
 überbaute Gebiet vom unüberbauten Gebiet nach den in der Ortsplanung für die Bildung von Zonen
 üblichen Grundsätzen. Er erfasst das Uferland, das für den Schutz der Uferlandschaft und für den Zugang
 zum Ufer erheblich ist.
-3 Die Gemeinde erstellt im Rahmen ihrer Finanzplanung das Realisierungsprogramm, das zeigt, in welcher
+3 Die Gemeinde erstellt im Rahmen ihrer Finanzplanung das Realisierungsprogramm, das zeigt, in
 
-zeitlichen Folge und mit welchen Mitteln sie die Massnahmen des Uferschutzplanes zu verwirklichen
-gedenkt. Es hat die Wirkung eines kommunalen Richtplanes.
+welcher zeitlichen Folge und mit welchen Mitteln sie die Massnahmen des Uferschutzplanes zu
+verwirklichen gedenkt. Es hat die Wirkung eines kommunalen Richtplanes.
 4 Gleichzeitig mit dem Uferschutzplan kann die Gemeinde einen Rahmenkredit für die Verwirklichung der
 
 vorgesehenen Massnahmen beschliessen.
 Art. 8
 2. Anerkennung bestehender Pläne
-1 Der Antrag des Gemeinderates auf Anerkennung eines bestehenden Nutzungsplanes als Uferschutzplan
+1 Der Antrag des Gemeinderates auf Anerkennung eines bestehenden Nutzungsplanes als
 
-ist im Amtsblatt und im Amtsanzeiger oder, wo kein solcher besteht, auf ortsübliche Weise bekannt zu
-machen.
+Uferschutzplan ist im Amtsblatt und im Amtsanzeiger oder, wo kein solcher besteht, auf ortsübliche Weise
+bekannt zu machen.
 2 Wer ein schutzwürdiges eigenes Interesse dartut, kann mit schriftlicher und begründeter Einsprache
 
 innert 30 Tagen geltend machen, der Plan widerspreche den Vorschriften des Gesetzes über See- und
-Flussufer [BSG 704.1] . Das gleiche Recht haben die Organisationen, die sich dauernd mit der Wahrung
+Flussufer [BSG 704.1]. Das gleiche Recht haben die Organisationen, die sich dauernd mit der Wahrung
 der vom Gesetz über See- und Flussufer verfolgten Interessen befassen.
 
 3 Die Gemeinde führt Einspracheverhandlungen durch und stellt den Anerkennungsantrag mit den
@@ -135,7 +135,7 @@ Gemeinden und Raumordnung weiterleitet, das sich in seiner Anerkennungsverfügun
 unerledigten Einsprachen auseinandersetzt. [Fassung vom 10. 11. 1993]
 4 Gemeinde und Einsprecher können die Anerkennungsverfügung mit Beschwerde bei der Justiz-,
 
-Gemeinde- und Kirchendirektion anfechten, welche letztinstanzlich entscheidet. [Fassung vom 10. 11. 1993]
+Gemeinde- und Kirchendirektion anfechten. [Fassung vom 29. 10. 2008]
 5 Die Gemeinde macht die Anerkennung öffentlich bekannt.
 
 IV. Finanzierung
@@ -181,9 +181,9 @@ Massnahme entsprechen muss, für welche ein Beitrag verlangt wird.
 2 Soweit eine Massnahme über die Anforderungen der Richtlinien hinausgeht, berechtigt sie zu keinem
 
 Beitrag.
-3 An eine Massnahme, die in den Richtlinien nicht enthalten ist, wird aus dem Uferschutzfonds kein Beitrag
+3 An eine Massnahme, die in den Richtlinien nicht enthalten ist, wird aus dem Uferschutzfonds kein
 
-geleistet.
+Beitrag geleistet.
 Art. 13
 d Unterhalt
 1 Der Staat leistet der Gemeinde jährlich und nachschüssig aus dem Uferschutzfonds an die Kosten des
@@ -203,8 +203,8 @@ Schwankungen der Unterhaltskosten an.
 
 bezeichnet sind, leistet der Staat im Jahr, da der Unterhalt erfolgte, nachschüssig aus dem
 Uferschutzfonds höchstens 25 Franken pro Are Uferfläche, oder 250 Franken pro Kilometer Uferstrecke.
-Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] passt diese Beiträge im Einvernehmen
-mit der Volkswirtschaftsdirektion alle 5 Jahre den Kostenschwankungen an.
+Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] passt diese Beiträge im
+Einvernehmen mit der Volkswirtschaftsdirektion alle 5 Jahre den Kostenschwankungen an.
 3 Unterhält die Gemeinde die Anlagen nicht oder schlecht, streicht oder kürzt die Bau-, Verkehrs- und
 
 Energiedirektion [Fassung vom 13. 9. 1995] die Beiträge. Die Ersatzvornahme bleibt vorbehalten.
@@ -213,12 +213,12 @@ Energiedirektion [Fassung vom 13. 9. 1995] die Beiträge. Die Ersatzvornahme ble
 Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] die Beiträge angemessen erhöhen.
 Art. 14
 3. Verfahren
-1 Projekte für Massnahmen, an die ein Beitrag verlangt wird, sind vor ihrer Ausführung der Bau-, Verkehrs-
+1 Projekte für Massnahmen, an die ein Beitrag verlangt wird, sind vor ihrer Ausführung der Bau-,
 
-und Energiedirektion [Fassung vom 13. 9. 1995] zur Beitragszusicherung einzureichen. Für die Beiträge an
-den Unterhalt stellen die Gemeinden der Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995]
-jährlich Rechnung. Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] kann von der
-Gemeinde einen Bericht über den Zustand der Anlagen sowie über ausgeführte und künftige
+Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] zur Beitragszusicherung einzureichen. Für die
+Beiträge an den Unterhalt stellen die Gemeinden der Bau-, Verkehrs- und Energiedirektion [Fassung vom
+13. 9. 1995] jährlich Rechnung. Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] kann
+von der Gemeinde einen Bericht über den Zustand der Anlagen sowie über ausgeführte und künftige
 Unterhaltsarbeiten verlangen.
 2 Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] koordiniert die Beiträge aus dem
 
@@ -227,9 +227,11 @@ SEVA.
 3 Die Fälligkeit des Beitragsanspruches setzt voraus:
 
 a
-b
 
 dass die zu unterstützende Leistung der Gemeinde erbracht ist, und
+
+b
+
 dass der Fonds nicht erschöpft ist. Artikel 11 Absatz 3 bleibt vorbehalten.
 
 4 Im übrigen gelten für Beiträge aus dem Uferschutzfonds unter Vorbehalt von Absatz 3 und von Artikel 16
@@ -252,15 +254,16 @@ der Regel für die Dauer von 2 Jahren und legt es dem Regierungsrat zum Beschlus
 
 Art. 16 a [Eingefügt am 2. 12. 1992]
 6. Einspracheverfahren
-Gegen Verfügungen der Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] über Beiträge, auf
-deren Gewährung ein Rechtsanspruch besteht, kann Einsprache erhoben werden.
+Gegen Verfügungen der Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] über Beiträge,
+auf deren Gewährung ein Rechtsanspruch besteht, kann Einsprache erhoben werden.
 V. Baubewilligungsverfahren
 Art. 17
 1. Zustimmung und Ausnahmen
-1 Die Publikation oder die schriftliche Mitteilung des Baugesuches enthalten den Hinweis auf beanspruchte
 
-Zustimmung nach Artikel 5 des Gesetzes über See- und Flussufer [BSG 704.1] oder Ausnahmen nach
-Artikel 6 Absatz 3 dieses Gesetzes.
+1 Die Publikation oder die schriftliche Mitteilung des Baugesuches enthalten den Hinweis auf
+
+beanspruchte Zustimmung nach Artikel 5 des Gesetzes über See- und Flussufer [BSG 704.1] oder
+Ausnahmen nach Artikel 6 Absatz 3 dieses Gesetzes.
 2 Die Baugesuchsakten werden nach Durchführung der Einspracheverhandlungen dem
 
 Regierungsstatthalter zugestellt, der sie mit seinem Bericht an das Amt für Gemeinden und Raumordnung
@@ -288,16 +291,18 @@ Parteistellung des Staates
 1 Der Staat ist zur Enteignung legitimiert, wo er
 
 a
-b
 
 sich auf einen kantonalen Überbauungsplan stützt, oder
+
+b
+
 gestützt auf Artikel 6 Absatz 2 oder Artikel 8 Absatz 3 des Gesetzes über See- und Flussufer
 [BSG 704.1] an der Stelle der Gemeinde handelt.
 
 2 Er wird im Verfahren durch die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] vertreten.
-3 Das Enteignungsrecht der Gemeinde und ihre Stellung im Verfahren richten sich nach den einschlägigen
+3 Das Enteignungsrecht der Gemeinde und ihre Stellung im Verfahren richten sich nach den
 
-Bestimmungen.
+einschlägigen Bestimmungen.
 VII. Ersatzvornahme
 Art. 20
 1. Verfahren
@@ -318,14 +323,14 @@ Gemeinde.
 kantonalen Überbauungsplan.
 Art. 21
 2. Kosten
-1 Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] erhebt bei der betroffenen Gemeinde
+1 Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] erhebt bei der betroffenen
 
-die Kosten der Ersatzvornahme einschliesslich der Verwaltungskosten der staatlichen Organe. Sie zieht
-die Beiträge nach Abschnitt IV ab.
+Gemeinde die Kosten der Ersatzvornahme einschliesslich der Verwaltungskosten der staatlichen Organe.
+Sie zieht die Beiträge nach Abschnitt IV ab.
+
 2 Gegen Kostenverfügungen der Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] kann
 
 Einsprache erhoben werden. [Fassung vom 2. 12. 1992]
-
 3 Ihre rechtskräftige Kostenverfügung ist einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80
 
 des Schuldbetreibungs- und Konkursgesetzes [SR 281.1] gleichgestellt. [Entspricht dem bisherigen Absatz 2]
@@ -362,10 +367,10 @@ unerledigten Einsprachen dem Regierungsstatthalter zu, der die Akten mit seinem 
 Gemeinden und Raumordnung weiterleitet.
 4 Das Amt für Gemeinden und Raumordnung entscheidet über die Ausdehnung oder Reduktion des
 
-Bauverbotsstreifens und setzt sich mit den unerledigten Einsprachen auseinander. Gemeinde,
-Antragsteller und Einsprecher können die Verfügung des Amtes für Gemeinden und Raumordnung mit
-Beschwerde bei der Justiz-, Gemeinde- und Kirchendirektion anfechten, welche letztinstanzlich
-entscheidet, soweit nicht die Beschwerde an das Verwaltungsgericht offensteht. [Fassung vom 10. 11. 1993]
+Bauverbotsstreifens und setzt sich mit den unerledigten Einsprachen auseinander. [Fassung vom 10. 11.
+1993] Gemeinde, Antragsteller und Einsprecher können die Verfügung des Amtes für Gemeinden und
+Raumordnung mit Beschwerde bei der Justiz-, Gemeinde- und Kirchendirektion anfechten. [Fassung vom
+29. 10. 2008]
 5 Die Änderung des Bauverbotsstreifens tritt mit der Verfügung des Amtes für Gemeinden und
 
 Raumordnung [Fassung vom 10. 11. 1993] in Kraft und wird von der Gemeinde öffentlich bekannt gemacht.
@@ -387,21 +392,33 @@ beeinträchtigen kann.
 Vorschriften der Baugesetzgebung angefochten werden. [Fassung vom 13. 11. 1985]
 Art. 25
 4. Inkrafttreten
-Diese Verordnung tritt mit ihrer Publikation im Amtsblatt in Kraft [3. 9. 1983] .
-Bern, 29. Juni 1983
+Diese Verordnung tritt mit ihrer Publikation im Amtsblatt in Kraft [3. 9. 1983].
 
+Bern, 29. Juni 1983
 Im Namen des Regierungsrates
 Der Vizepräsident: Krähenbühl
 Der Staatsschreiber: Josi
 Anhang
-29. 6. 1983 V GS 1983/198, in Kraft am 3. 9. 1983
+29.6.1983 V
+GS 1983/198, in Kraft am 3. 9. 1983
 Änderungen
-13. 11. 1985 V GS 1985/382, in Kraft am 1. 1. 1986
-2. 12. 1992 V GS 1992/440, in Kraft am 31. 12. 1992
-24. 3. 1993 V GS 1993/254, in Kraft am 1. 1. 1993
-10. 11. 1993 V GS 1993/682, in Kraft am 1. 1. 1994
-26. 10. 1994 V über die Information der Bevölkerung, BAG 94–126 (Art. 35), in Kraft am 1. 1. 1995
-13. 9. 1995 V BAG 95–61, in Kraft am 1. 1. 1996
-29. 10. 1997 V BAG 97–96, in Kraft am 1. 1. 1998
-21. 2. 2001 V BAG 01–23, in Kraft am 1. 5. 2001
-22. 8. 2001 V über den Finanz- und Lastenausgleich, BAG 01–60 (Art. 31), in Kraft am 1. 1. 2002
+13.11.1985 V
+GS 1985/382, in Kraft am 1. 1. 1986
+2.12.1992 V
+GS 1992/440, in Kraft am 31. 12. 1992
+24.3.1993 V
+GS 1993/254, in Kraft am 1. 1. 1993
+10.11.1993 V
+GS 1993/682, in Kraft am 1. 1. 1994
+26.10.1994 V
+über die Information der Bevölkerung, BAG 94–126 (Art. 35), in Kraft am 1. 1. 1995
+13.9.1995 V
+BAG 95–61, in Kraft am 1. 1. 1996
+29.10.1997 V
+BAG 97–96, in Kraft am 1. 1. 1998
+21.2.2001 V
+BAG 01–23, in Kraft am 1. 5. 2001
+22.8.2001 V
+über den Finanz- und Lastenausgleich, BAG 01–60 (Art. 31), in Kraft am 1. 1. 2002
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
