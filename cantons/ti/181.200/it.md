@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "181.200"
 title: "Legge sulla municipalizzazione dei servizi pubblici"
 lang: "it"
-version: "2006-12-15"
-source: "https://www.lexfind.ch/tolv/105717/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105726/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20171"
 format: "pdf"
 ---
@@ -36,11 +36,14 @@ persone giuridiche di diritto privato, per predisporle alla liberalizzazione del
 La trasformazione può estendersi, singolarmente o congiuntamente, alle attività di produzione e di
 commercio d’energia elettrica, alla proprietà e alla gestione di reti di distribuzione e ad attività analoghe per
 altre fonti d’energia e servizi connessi.
-Art. 3
-La contabilità delle aziende municipalizzate deve essere ordinata in modo che si possa stabilire
-in ogni tempo, senza diﬃcoltà e con esattezza, la situazione ﬁnanziaria, specialmente nei riguardi del
-capitale di impianto e del bilancio d’esercizio.
-L’amministrazione rassegnerà il proprio bilancio annuale.
+1
+
+Art. 32)
+Le aziende municipalizzate adottano il modello contabile armonizzato applicando per analogia
+le norme degli art. 151 e seguenti della LOC.
+2
+Il Dipartimento delle istituzioni tramite la Sezione degli enti locali è incaricato di procedere all’introduzione
+del modello contabile armonizzato per le aziende.
 Art. 4
 L’utile netto è destinato in primo luogo al pagamento degli interessi del capitale d’impianto o di
 riscatto.
@@ -60,13 +63,12 @@ la Commissione di revisione;
 la Direzione.
 CAPO II
 Dell’Assemblea e del Consiglio comunale
-Art. 72)
+Art. 73)
 L’assemblea, rispettivamente il Consiglio comunale:
 a) risolve l’assunzione dei pubblici servizi e se questi devono essere amministrati dalla Municipalità o da
 speciale Commissione mediante organizzazione separata;
 Gli eventuali ricorsi sul quesito se un determinato servizio possa essere ritenuto di pubblico interesse,
 e quindi assunto direttamente dal Comune, saranno introdotti e giudicati a norma di legge sulla
-procedura per le cause amministrative. La decisione del Consiglio di Stato è definita;
 
 b)
 c)
@@ -75,12 +77,13 @@ e)
 f)
 g)
 
+procedura per le cause amministrative. La decisione del Consiglio di Stato è definita;
 adotta il preventivo per le spese d’esercizio;
 approva il conto consuntivo;
 nomina la commissione di revisione;
 stabilisce gli emolumenti del direttore e degli impiegati;
 adotta il regolamento organico dell’azienda;
-approva i regolamenti3).
+approva i regolamenti4).
 
 Art. 8
 L’assunzione dei pubblici servizi dovrà venire risolta dai due terzi dell’Assemblea rispettivamente col voto aﬀermativo della maggioranza assoluta dei membri componenti il Consiglio
@@ -110,7 +113,7 @@ I membri di detta Commissione stanno in carica quattro anni e sono sempre rieleg
 nomina è fatta all’entrata in funzione della Municipalità. Eventuali sostituzioni o nomine durante il
 quadriennio si intendono durature nel periodo in corso. Ai membri della Commissione potrà venire
 assegnata una congrua retribuzione da fissarsi nel regolamento organico.
-Art. 124)
+Art. 125)
 Nella Commissione amministratrice dovrà entrare a far parte almeno un membro del Municipio.
 Possono inoltre farne parte tutti coloro che abbiano i requisiti per essere municipali e non siano impiegati o
 parenti di impiegati dell’azienda nei gradi previsti dall’articolo 83 legge organica comunale.
@@ -124,21 +127,22 @@ a) rappresenta l’azienda di fronte ai terzi e in giudizio per gli oggetti dell
 comunale, i quali deliberano a semplice maggioranza;
 b) presenta il preventivo e il consuntivo delle spese;
 c) nomina dietro concorso, il Direttore e gli impiegati;
-d) allestisce i regolamenti da sottoporre per l’approvazione al Consiglio comunale e approva le tariffe. 5)
+d) allestisce i regolamenti da sottoporre per l’approvazione al Consiglio comunale e approva le tariffe. 6)
 2. Nelle vertenze dipendenti da istanza per rigetto di opposizione e così pure nelle azioni possessorie o
 provvisionali può la Municipalità proporre istanze giudiziarie o accettare la contestazione delle cause
 promosse contro il Comune senza essere astretta all’obbligo di chiedere l’assenso dell’Assemblea o del
 Consiglio comunale.
 Art. 14
 
-…6)
+…7)
 CAPO V
 Dei regolamenti
 
 Art. 15
-Ogni azienda municipale è retta da un regolamento organico adottato come alla lettera f)
-dell’articolo 7.
 
+Ogni azienda municipale è retta da un regolamento organico adottato come alla lettera f)
+
+dell’articolo 7.
 Art. 16
 Oltre alle norme per il funzionamento amministrativo, contabile e tecnico dell’azienda, detto
 regolamento determina:
@@ -153,7 +157,7 @@ Art. 17
 
 La Municipalità adotterà inoltre gli altri regolamenti speciali richiesti dall’azienda.
 
-Art. 187) Tutti i regolamenti devono essere esposti al pubblico e approvati dal Consiglio di Stato secondo
+Art. 188) Tutti i regolamenti devono essere esposti al pubblico e approvati dal Consiglio di Stato secondo
 le norme della LOC. Il Consiglio di Stato stabilisce mediante regolamento criteri di uniformità formale delle
 tariffe e dei regolamenti tra le varie aziende del Cantone.
 CAPO VI
@@ -170,7 +174,7 @@ essere membri del Consiglio comunale stesso.
 Art. 20
 Gli obblighi e attributi della Commissione di revisione sono quelli previsti dal Codice federale
 delle Obbligazioni, le cui disposizioni sono pure applicabili per stabilire le responsabilità dei commissari.
-Art. 218)
+Art. 219)
 La carica di revisore potrà essere retribuita con indennità da ﬁssare nel regolamento organico.
 Alla stessa possono venire assunti i cittadini aventi i requisiti per essere municipali, salvo le incompatibilità
 previste dall’articolo 83 legge organica comunale.
@@ -192,17 +196,16 @@ delle leggi federali e cantonali sulla responsabilità dei padroni e capi di imp
 provvedere all’assicurazione dei propri impiegati in caso di vecchiaia o invalidità.
 CAPO IX
 Delle aziende consorziali
-Art. 259)
-Per ragioni di interesse pubblico e segnatamente per un più razionale coordinamento due o più
+Art. 2510) Per ragioni di interesse pubblico e segnatamente per un più razionale coordinamento due o più
 Comuni possono formare un consorzio. Sono per il resto applicabili le norme della legge sul
 consorziamento dei Comuni.
-Art 26-34 ...10)
-Art. 34bis ...11)
-CAPO X12)
+Art 26-34 ...11)
+Art. 34bis ...12)
 
+CAPO X13)
 Delle concessioni
 e del riscatto delle aziende di interesse pubblico
-Art. 3513) Qualunque concessione di aziende d’interesse pubblico per essere valida deve rispondere ai
+Art. 3514) Qualunque concessione di aziende d’interesse pubblico per essere valida deve rispondere ai
 seguenti requisiti:
 a) essere votata dai due terzi dell’Assemblea comunale rispettivamente dalla maggioranza assoluta dei
 membri componenti il Consiglio comunale.
@@ -233,7 +236,7 @@ grave violazione delle sue disposizioni.
 La concessione è sottoposta ai diritti di referendum e di iniziativa.
 Gli atti di concessione sono sottoposti per l’approvazione al Consiglio di Stato.
 La concessione diventa esecutiva con tale approvazione.
-Art. 35a14) Le concessioni di aziende che forniscono energia elettrica devono inoltre accordare ai Comuni
+Art. 35a15) Le concessioni di aziende che forniscono energia elettrica devono inoltre accordare ai Comuni
 le seguenti condizioni minime:
 1. a carico dell’azienda concessionata, un importo pari al 10% del ricavo per le forniture fatte nel Comune
 alle economie domestiche e all’artigianato e del 5% sulle forniture industriali e agricole.
@@ -241,7 +244,7 @@ La concessione può prevedere la sostituzione delle partecipazioni in denaro con
 equivalenti.
 2. Le tariﬀe previste nell’atto di concessione non devono essere superiori a quelle praticate dall’azienda
 concessionata nel Comune più favorito.
-Art. 3615)
+Art. 3616)
 Le medesime formalità devono esser osservate nei casi di rinnovo, di modiﬁcazione o di
 prolungazione di una concessione già accordata: sono esclusi in ogni caso il rinnovo e la prolungazione in
 forma tacita.
@@ -252,7 +255,7 @@ Il voto deﬁnitivo sul riscatto spetterà sempre all’Assemblea, rispettivamen
 forme stabilite dall’articolo 8 della presente legge e riservato il diritto di ricorso di cui all’articolo 7, lettera a).
 1
 
-Art. 3816)
+Art. 3817)
 Alla scadenza della concessione e se la medesima non è stata rinnovata, il Comune è tenuto
 ad assumere in proprio o a concedere ad una propria azienda municipalizzata o un’azienda consortile di cui
 fa parte il servizio d’interesse pubblico.
@@ -266,48 +269,50 @@ L’indennità di riscatto corrisponderà al valore reale e reperibile dei beni 
 L’indennità così determinata potrà essere corretta qualora si veriﬁcassero rilevanti divergenze con le
 risultanze contabili. Dal valore così determinato sono infine deducibili i contributi di terzi per allacciamento.
 5
-Il riscatto potrà essere chiesto quando sia trascorso un terzo della durata complessiva della concessione.
 
+5
+
+Il riscatto potrà essere chiesto quando sia trascorso un terzo della durata complessiva della concessione.
 Sarà preceduto dal preavviso di almeno due anni.
 6
 In caso di riscatto anticipato oltre all’indennità di riscatto calcolata come al cpv. 4 occorrerà aggiungere la
 perdita di guadagno che sarà stabilita sulla base della media degli utili netti degli ultimi dieci anni.
-Art. 3917) I Comuni o Consorzi che fanno luogo al riscatto si intendono sostituiti nei contratti, oneri e diritti
+Art. 3918) I Comuni o Consorzi che fanno luogo al riscatto si intendono sostituiti nei contratti, oneri e diritti
 dell’azienda riscattata, relativi all’esercizio del servizio pubblico, nonché negli obblighi verso il personale
 addetto al servizio stesso, purché i contratti siano stati stipulati e il personale regolarmente assunto prima
 della denuncia del riscatto.
 Degli oneri e diritti derivanti da detti contratti sarà tenuto calcolo nella determinazione
 dell’indennità di riscatto.
-CAPITOLO XI18)
+CAPITOLO XI19)
 Contestazioni e procedura
-Art. 4019)
+Art. 4020)
 Le contestazioni tra utenti e azienda municipalizzata o concessionaria sono decise in via di
 reclamo dal Consiglio di Stato. Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale
 amministrativo.
-Art. 4120)
+Art. 4121)
 Le contestazioni tra Comune e azienda concessionaria sono decise in via di reclamo dal
 Consiglio di Stato. Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale amministrativo.
-Art. 4221)
+Art. 4222)
 
 Per il resto sono applicabili le norme della legge di procedura per le cause amministrative.
 
-Art. 4322)
+Art. 4323)
 L’indennità di riscatto è stabilita, giusta le norme di cui all’art. 38 di questa legge, dal Tribunale
 delle espropriazioni, riservato il ricorso al Tribunale amministrativo ai sensi della legge di espropriazione.
-CAPITOLO XII23)
+CAPITOLO XII24)
 Norme transitorie
-Art. 4424) Le concessioni di aziende di interesse pubblico inerenti alla fornitura di energia elettrica facenti
+Art. 4425) Le concessioni di aziende di interesse pubblico inerenti alla fornitura di energia elettrica facenti
 capo ad una stessa società o a un gruppo collegato di società, dovranno essere allineate sullo stesso
 termine di scadenza del 31 dicembre 2000.
-Art. 4525) Fino al termine di cui all’art. 44, il Comune sede può richiedere alla propria azienda elettrica
+Art. 4526) Fino al termine di cui all’art. 44, il Comune sede può richiedere alla propria azienda elettrica
 municipalizzata un contributo corrispondente a quanto previsto dall’art. 35a.
-Art. 45a26) Le aziende sono tenute ad adeguare la loro contabilità a quanto previsto dall’art. 35 lett. d) e al
+Art. 45a27) Le aziende sono tenute ad adeguare la loro contabilità a quanto previsto dall’art. 35 lett. d) e al
 regolamento del Consiglio di Stato previsto dall’art. 18 cpv. 2 entro un anno dalla sua emanazione.
 Scadenze allineate delle concessioni nell’ambito della liberalizzazione del mercato
 dell’energia elettrica
 1
 
-Art. 45b27) Le concessioni aventi eﬀetto dopo il 31 dicembre 2000 devono contenere la facoltà di disdetta
+Art. 45b28) Le concessioni aventi eﬀetto dopo il 31 dicembre 2000 devono contenere la facoltà di disdetta
 da parte del Comune, esercitabile con preavviso di sei mesi per le scadenze del 31 dicembre 2002 o del 31
 dicembre 2007, per permettere al Comune di assumere la distribuzione di energia elettrica, o di acquisire gli
 impianti, in proprio o con altri Comuni o tramite un ente cui il Comune partecipa.
@@ -317,8 +322,8 @@ prevedere l’inefficacia delle concessioni, se in contrasto con queste nuove di
 3
 La disdetta di cui al cpv. 1 è possibile senza alcun risarcimento per perdita di guadagno. Sono riservati i
 diritti acquisiti quanto ai valori di riscatto previsti dalla legge.
-Art. 4628)
-La presente legge entra in vigore 29)dopo trascorso il termine per l’esercizio del diritto di
+Art. 4629)
+La presente legge entra in vigore 30)dopo trascorso il termine per l’esercizio del diritto di
 referendum. Da detta epoca si intendono abrogate tutte le disposizioni contrarie o incompatibili colla legge
 stessa.
 
@@ -332,75 +337,73 @@ Art. introdotto dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284.
 
 2)
 
-Art. modificato dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 200.
+Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 638.
 
 3)
 
-Lett. introdotta dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982,13.
+Art. modificato dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 200.
 
 4)
 
-Art. modificato dal DL 16.12.1991; in vigore dal 1. 3.1992 - BU 1992, 63.
+Lett. introdotta dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982,13.
 
 5)
 
-Lett. introdotta dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+Art. modificato dal DL 16.12.1991; in vigore dal 1. 3.1992 - BU 1992, 63.
 
 6)
 
-Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99.
+Lett. introdotta dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
 7)
 
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99.
 
 8)
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
+precedente modifica: BU 1982, 13.
+9)
 
 Art. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
 
-9)
+10)
 Art. modiﬁcato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13; precedente modiﬁca:
 BU 1975, 97.
-10)
+11)
 
 Art. abrogati dalla L 21.2.1974; in vigore dal 1.6.1975 - BU 1975, 97.
 
-11)
+12)
 Art. abrogato dalla L 21.2.1974; in vigore dal 1.6.1975 - BU 1975, 97; introdotto dal DL
 27.12.1920 - BU 1921, 107.
-12)
+13)
 
 Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
-13)
+14)
 Art. modiﬁcato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13; precedente modiﬁca:
 BU 1975, 97.
-14)
-
-Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-
 15)
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
+precedente modifica: BU 1982, 13.
+16)
 
 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
-16)
+17)
 Art. modiﬁcato dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284; precedente modiﬁca:
 BU 1982, 13.
-17)
-
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-
 18)
 
-Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
 19)
 
-Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 513.
+Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
 20)
 
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 513.
 
 21)
 
@@ -412,27 +415,29 @@ Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
 23)
 
-Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
 24)
 
-Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
 25)
-Art. modiﬁcato dalla L 10.3.1998; in vigore dal 1.1.1997 - BU 1998, 129; introdotto dalla L
-15.12.1981 - BU 1982, 13.
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
+precedente modifica: BU 1982, 13.
 26)
-
-Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
+precedenti modifiche: BU 1982, 13; BU 1998, 129.
 27)
-
-Art. introdotto dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284.
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
+precedente modifica: BU 1982, 13.
 
 28)
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 54;
+precedente modifica: BU 1999, 284.
+29)
 
 Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 
-29)
+30)
 
 Entrata in vigore: 21 febbraio 1908 - BU 1908, 95.
