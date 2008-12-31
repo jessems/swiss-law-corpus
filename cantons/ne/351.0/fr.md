@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.0"
 title: "Loi sur l’exécution des peines privatives de liberté et des mesures pour les personnes adultes"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63299/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/63301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12064"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Loi
 sur l’exécution des peines privatives de liberté
 et des mesures pour les personnes adultes (LPMA)
+
+Etat au
+1er janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code pénal suisse (CP), du 21 décembre 19371);
@@ -1111,9 +1114,10 @@ CHAPITRE 10
 Procédure
 Principe
 
-Art. 76 La commission d’application des mesures, le service pénitentiaire, les
-services désignés par le Conseil d’Etat et les unités d’organisation qui leur sont
-subordonnées rendent leurs décisions dans les formes prévues par la LPJA.
+Art. 766) Le service pénitentiaire, les services désignés par le Conseil d’Etat
+et les unités qui leur sont subordonnées rendent leurs décisions dans les
+formes prévues par la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 1979.
 
 Voies de droit
 
@@ -1175,7 +1179,11 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 21 novembre 2007.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2008.
 
+6)
+
 14
+
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
 
 351.0
 ANNEXE
@@ -1184,26 +1192,26 @@ ANNEXE
 Abrogation et modification du droit en vigueur
 Les actes législatifs ci-après sont modifiés comme suit:
 
-Code de procédure pénale neuchâtelois (CPPN), du 19 avril 19456)
-Art. 275, al. 17)
-Art. 276, chiffre 5 (nouveau)8)
+Code de procédure pénale neuchâtelois (CPPN), du 19 avril 19457)
+Art. 275, al. 18)
+Art. 276, chiffre 5 (nouveau)9)
 Art. 284, 285, 286, 287, 287a, 287b, 287c et 288a
 Abrogés
 
 Loi sur la procédure pénale applicable aux mineurs (LPMin), du
-31 octobre 20069)
-Art. 210)
+31 octobre 200610)
+Art. 211)
 
-6)
+7)
 
 RSN 322.0
 Texte inséré dans ledit code
-8)
-Texte inséré dans ledit code
 9)
-RSN 323.0
+Texte inséré dans ledit code
 10)
+RSN 323.0
+11)
 Texte inséré dans ladite L
-7)
+8)
 
 15
