@@ -3,79 +3,97 @@ jurisdiction: "BS"
 number: "162.840"
 title: "Verordnung betreffend Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen an den Spitälern des Kantons Basel-Stadt"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/12344/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.840/versions/3223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3092"
-format: "pdf"
+format: "lexwork"
 ---
 
-Praktikumsstellen für Psychologinnen und Psychologen: V
-
 162.840
 
-Verordnung betreffend Praktikumsstellen
-für postgraduierte klinische Psychologinnen und Psychologen
-an den Spitälern des Kantons Basel-Stadt
-Vom 5. Mai 1998
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 3 Abs. 1
-des Personalgesetzes vom 17. November 19991), beschliesst:2)
-Geltungsbereich
-§ 1.3) Diese Verordnung regelt die Anstellung klinischer Psychologinnen und Psychologen, die zum Zwecke einer praxisorientierten Weiterbildung nach Studienabschluss in den Psychiatrischen Kliniken und
-Polikliniken des Kantons Basel-Stadt tätig sind.
-Voraussetzungen für die Anstellung
-§ 2. Wer sich um eine Praktikumsstelle bewerben will, hat sich auszuweisen über ein abgeschlossenes Studium in Psychologie als Hauptfach
-oder in einer entsprechenden Fächerverbindung an einer schweizerischen oder einer vergleichbaren ausländischen Hochschule.
-Zuständigkeit
-§ 3. Die Vorsteherin bzw. der Vorsteher des Sanitätsdepartements
-bestimmt, in welchen Bereichen solche Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen eingerichtet werden und in welchem Umfang sie zur Verfügung gestellt werden können.
-Die Anstellung erfolgt durch die jeweilige Institution, welche die Praktikumsstelle bereitstellt.
-Anstellungsdauer
-§ 4. Das Praktikum dauert in der Regel sechs Monate, wobei eine
-Verlängerung auf maximal ein Jahr möglich ist. Bei teilzeitlicher Anstellung verlängert sich die Praktikumsdauer entsprechend.
-Entschädigung
-§ 5.4) Die Entschädigung richtet sich nach den generellen Ansätzen
-für Praktika/Volontariate nach abgeschlossenem Studium gemäss den
-gültigen Lohntabellen.
+Verordnung betreffend Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen an den Spitälern des Kantons Basel-Stadt
 
-1)
+Vom 5. Mai 1998 (Stand 1. Januar 2009)
 
-SG 162.100.
-Ingress in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-3)
-§ 1 Abs. 2 aufgehoben durch RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-4)
-§ 5 in der Fassung des RRB vom 23. 5. 2006 (wirksam seit 1. 6. 2006).
-2)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 10. 2006 74
+gestützt auf § 3 Abs. 1 des Personalgesetzes vom 17. November 1999[^1], \*
 
-162.840
+beschliesst:
 
-Staatspersonal: Dienstverhältnis
+###### § 1 Geltungsbereich
 
-Zulagen
-§ 6. Den postgraduierten klinischen Psychologinnen und Psychologen werden bei Vorliegen der entsprechenden Voraussetzungen die
-dem Staatspersonal zustehenden Haushalts- und Kinderzulagen ausgerichtet.
-Ferien
-§ 7. Der Ferienanspruch beträgt vier Wochen im Jahr und wird pro
-rata temporis gewährt.
-Militärdienst, Feuerwehr- und Zivilschutzdienst
-§ 8. Für die Entschädigung bei obligatorischen Militär-, Feuerwehrund Zivilschutzdienstleistungen gilt folgende Regelung:
-a) Bei einer Beschäftigungsdauer von weniger als drei Monaten erhalten Personen ohne Unterstützungspflicht 25% der Entschädigung, Personen mit Unterstützungspflicht 50% der Entschädigung.
-b) Bei einer Beschäftigungsdauer von insgesamt mehr als drei Monaten erhalten Personen ohne Unterstützungspflicht 331/3% der Entschädigung, Personen mit Unterstützungspflicht 75% der Entschädigung.
-2
-Diese Entschädigungen werden maximal für die Dauer eines Wiederholungskursus entrichtet.
-Vorsorge
-§ 9. Die postgraduierten klinischen Psychologinnen und Psychologen sind nach den Bestimmungen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982
-(BVG) bei der Pensionskasse des Basler Staatspersonals zu versichern.
-Übergangsbestimmung
-§ 10. Diese Verordnung wird bei einem laufenden Praktikum rückwirkend auf den Anstellungstermin wirksam.
-Inkrafttreten
-§ 11. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.5)
+<sup>1</sup> Diese Verordnung regelt die Anstellung klinischer Psychologinnen und Psychologen, die zum Zwecke einer praxisorientierten Weiterbildung nach Studienabschluss in den Psychiatrischen Kliniken und Polikliniken des Kantons Basel-Stadt tätig sind.
 
-5)
+<sup>2</sup> ... \*
 
-2
+###### § 2 Voraussetzungen für die Anstellung
 
-Wirksam seit 28. 5. 1998.
+<sup>1</sup> Wer sich um eine Praktikumsstelle bewerben will, hat sich auszuweisen über ein abgeschlossenes Studium in Psychologie als Hauptfach oder in einer entsprechenden Fächerverbindung an einer schweizerischen oder einer vergleichbaren ausländischen Hochschule.
+
+###### § 3 Zuständigkeit
+
+<sup>1</sup> Die Vorsteherin bzw. der Vorsteher des Sanitätsdepartements[^2] bestimmt, in welchen Bereichen solche Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen eingerichtet werden und in welchem Umfang sie zur Verfügung gestellt werden können. Die Anstellung erfolgt durch die jeweilige Institution, welche die Praktikumsstelle bereitstellt.
+
+###### § 4 Anstellungsdauer
+
+<sup>1</sup> Das Praktikum dauert in der Regel sechs Monate, wobei eine Verlängerung auf maximal ein Jahr möglich ist. Bei teilzeitlicher Anstellung verlängert sich die Praktikumsdauer entsprechend.
+
+###### § 5 \* Entschädigung
+
+<sup>1</sup> Die Entschädigung richtet sich nach den generellen Ansätzen für Praktika/Volontariate nach abgeschlossenem Studium gemäss den gültigen Lohntabellen.
+
+###### § 6 Zulagen
+
+<sup>1</sup> Den postgraduierten klinischen Psychologinnen und Psychologen werden bei Vorliegen der entsprechenden Voraussetzungen die dem Staatspersonal zustehenden Haushalts- und Kinderzulagen ausgerichtet.
+
+###### § 7 \* Ferien
+
+<sup>1</sup> Der Ferienanspruch berechnet sich nach der Ferien- und Urlaubsverordnung und wird pro rata temporis gewährt.
+
+###### § 8 Militärdienst, Feuerwehr- und Zivilschutzdienst
+
+<sup>1</sup> Für die Entschädigung bei obligatorischen Militär-, Feuerwehr- und Zivilschutzdienstleistungen gilt folgende Regelung:
+
+- a) Bei einer Beschäftigungsdauer von weniger als drei Monaten erhalten Personen ohne Unterstützungspflicht 25% der Entschädigung, Personen mit Unterstützungspflicht 50% der Entschädigung.
+- b) Bei einer Beschäftigungsdauer von insgesamt mehr als drei Monaten erhalten Personen ohne Unterstützungspflicht 33 1/3% der Entschädigung, Personen mit Unterstützungspflicht 75% der Entschädigung.
+
+<sup>2</sup> Diese Entschädigungen werden maximal für die Dauer eines Wiederholungskursus entrichtet.
+
+###### § 9 Vorsorge
+
+<sup>1</sup> Die postgraduierten klinischen Psychologinnen und Psychologen sind nach den Bestimmungen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (BVG) bei der Pensionskasse des Basler Staatspersonals zu versichern.
+
+###### § 10 Übergangsbestimmung
+
+<sup>1</sup> Diese Verordnung wird bei einem laufenden Praktikum rückwirkend auf den Anstellungstermin wirksam.
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^3]
+
+KB 27.05.1998
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.05.1998 | 28.05.1998 | Erlass | Erstfassung | KB 27.05.1998 |
+| 06.06.2000 | 01.07.2000 | Ingress | geändert | - |
+| 06.06.2000 | 01.07.2000 | § 1 Abs. 2 | aufgehoben | - |
+| 23.05.2006 | 01.06.2006 | § 5 | totalrevidiert | - |
+| 24.06.2008 | 01.01.2009 | § 7 | totalrevidiert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.05.1998 | 28.05.1998 | Erstfassung | KB 27.05.1998 |
+| Ingress | 06.06.2000 | 01.07.2000 | geändert | - |
+| § 1 Abs. 2 | 06.06.2000 | 01.07.2000 | aufgehoben | - |
+| § 5 | 23.05.2006 | 01.06.2006 | totalrevidiert | - |
+| § 7 | 24.06.2008 | 01.01.2009 | totalrevidiert | - |
+
+[^1]: SG 162.100.
+[^2]: § 3: Jetzt Gesundheitsdepartement.
+[^3]: Wirksam seit 28. 5. 1998.
