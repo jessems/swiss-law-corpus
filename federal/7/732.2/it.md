@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/775"
 title: "Legge federale del 22 giugno 2007 sull'Ispettorato federale della sicurezza nucleare (LIFSN)"
 short: "LIFSN"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/775/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-775-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/775/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-775-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Ispettorato federale della sicurezza nucleare
 732.2
 
 (LIFSN)
-del 22 giugno 2007 (Stato 1° gennaio 2008)
+del 22 giugno 2007 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 90 della Costituzione federale1;
@@ -438,27 +438,12 @@ Modifica del diritto vigente
 Le seguenti leggi federali sono modificate come segue:
 1. Legge federale del 16 dicembre 19949 sugli acquisti pubblici
 Art. 2 cpv. 1 lett. e
-1 Alla presente legge sottostanno:
-
-e.
-
-l’Ispettorato federale della sicurezza nucleare.
-
+…
 2. Legge federale del 21 marzo 200310 sull’energia nucleare
 Art. 70 cpv. 1
-1 Sono autorità di vigilanza:
-
-a.
-
-b.
-
-in materia di sicurezza nucleare interna ed esterna, l’Ispettorato federale
-della sicurezza nucleare conformemente alla legge federale del 22 giugno
-200711 sull’Ispettorato federale della sicurezza nucleare;
-altri organi designati dal Consiglio federale.
-
+…
 Art. 71
-...
+…
 Art. 26
 
 Referendum ed entrata in vigore
@@ -466,18 +451,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:12
+Data dell’entrata in vigore:11
 Articoli 5 lett. a, 6, 9 cpv. 2, 16, 18 cpv. 2 e 3, 24, 25 n. 2 (art. 71): 1° gennaio 2008
 Rimanenti articoli: 1° gennaio 2009
 
 9
 10
 11
-12
 
-RS 172.056.1
-RS 732.1. La modifica dell’art. 71 è stata inserita nel testo menzionato.
-RS 732.2
+RS 172.056.1. La modifica qui appresso è inserita nel testo menzionato
+RS 732.1. Le modifiche qui appresso sono inserite nel testo menzionato.
 DCF del 17 ott. 2007 (RU 2007 5642).
 
 7

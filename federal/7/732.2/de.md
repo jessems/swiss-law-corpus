@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/775"
 title: "Bundesgesetz vom 22. Juni 2007 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIG)"
 short: "ENSIG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/775/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-775-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/775/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-775-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
-über das Eidgenössische NuklearSicherheitsinspektorat
+über das Eidgenössische Nuklearsicherheitsinspektorat1
 
 732.2
 
 (ENSIG)
-vom 22. Juni 2007 (Stand am 1. Januar 2008)
+vom 22. Juni 2007 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 90 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 18. Oktober 20062,
+gestützt auf Artikel 90 der Bundesverfassung2,
+nach Einsicht in die Botschaft des Bundesrates vom 18. Oktober 20063,
 beschliesst:
 
 1. Abschnitt: Organisation und Aufgaben
@@ -30,7 +30,7 @@ Organisation
 
 1 Das
 
-Eidgenössische Nuklear-Sicherheitsinspektorat (ENSI) ist eine öffentlichrechtliche Anstalt des Bundes mit eigener Rechtspersönlichkeit.
+Eidgenössische Nuklearsicherheitsinspektorat (ENSI) ist eine öffentlichrechtliche Anstalt des Bundes mit eigener Rechtspersönlichkeit.
 
 2 Es organisiert sich selber und führt eine eigene Rechnung.
 3 Es wird nach betriebswirtschaftlichen Grundsätzen geführt. Der nuklearen Sicher-
@@ -55,15 +55,19 @@ und vertritt die Schweiz in internationalen Gremien.
 
 AS 2007 5635
 1
-SR 101
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 2
+SR 101
+3
 BBl 2006 8831
 
 1
 
 732.2
 
-Energie
+Kernenergie
 
 Art. 3
 
@@ -118,18 +122,18 @@ Unabhängigkeit zu beeinträchtigen.
 4 Der Bundesrat legt die Entschädigungen der Mitglieder des ENSI-Rates fest. Für
 
 das Honorar der Mitglieder des ENSI-Rates und die weiteren mit diesen Personen
-vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20003 sinngemäss.
+vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20004 sinngemäss.
 5 Der Bundesrat kann die Mitglieder des ENSI-Rates aus wichtigen Gründen abberu-
 
 fen.
 
-3
+4
 
 2
 
 SR 172.220.1
 
-Eidgenössisches Nuklear-Sicherheitsinspektorat
+Eidgenössisches Nuklearsicherheitsinspektorat
 
 732.2
 
@@ -153,8 +157,7 @@ Er erlässt unter Vorbehalt der Genehmigung durch den Bundesrat das Personalregl
 
 e.
 
-Er erlässt unter Vorbehalt der Genehmigung durch den Bundesrat die
-Gebührenordnung.
+Er erlässt unter Vorbehalt der Genehmigung durch den Bundesrat die Gebührenordnung.
 
 f.
 
@@ -200,8 +203,7 @@ d.
 Sie erlässt die Verfügungen und trägt die Verantwortung für die Gutachten.
 Sie erarbeitet die Grundlagen für die Entscheide des ENSI-Rates und berichtet ihm regelmässig, bei besonderen Ereignissen ohne Verzug.
 Sie stellt das Personal an.
-Sie erfüllt alle Aufgaben, die dieses Gesetz nicht einem anderen Organ
-zuweist.
+Sie erfüllt alle Aufgaben, die dieses Gesetz nicht einem anderen Organ zuweist.
 
 3 Das Organisationsreglement regelt die Einzelheiten.
 
@@ -210,16 +212,14 @@ zuweist.
 732.2
 Art. 8
 
-Energie
+Kernenergie
 
 Revisionsstelle
 
-1 Die
+1 Die Revisionsstelle wird vom Bundesrat für eine Amtsdauer von vier Jahren ge-
 
-Revisionsstelle wird vom Bundesrat für eine Amtsdauer von vier Jahren
-gewählt. Sie kann jeweils für eine weitere Amtsdauer wieder gewählt werden. Der
+wählt. Sie kann jeweils für eine weitere Amtsdauer wieder gewählt werden. Der
 Bundesrat kann die Revisionsstelle aus wichtigen Gründen abberufen.
-
 2 Der Bundesrat legt die Entschädigung der Revisionsstelle fest.
 3 Die Unabhängigkeit, der Gegenstand und der Umfang der Prüfung der Revisions-
 
@@ -236,7 +236,7 @@ Anstellungsverhältnisse
 im Personalreglement fest. Für den Lohn der Mitglieder der Geschäftsleitung und
 des weiteren Personals, das in vergleichbarer Weise entlöhnt wird, sowie für die
 weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a
-Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20004 sinngemäss.
+Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20005 sinngemäss.
 Art. 10
 
 Pensionskasse
@@ -250,8 +250,8 @@ Art. 11
 Gebühren und Aufsichtsabgaben
 
 Die Erhebung von Gebühren und Aufsichtsabgaben durch das ENSI richtet sich
-nach Artikel 83 des Kernenergiegesetzes vom 21. März 20035 und Artikel 42 des
-Strahlenschutzgesetzes vom 22. März 19916.
+nach Artikel 83 des Kernenergiegesetzes vom 21. März 20036 und Artikel 42 des
+Strahlenschutzgesetzes vom 22. März 19917.
 Art. 12
 
 Abgeltungen
@@ -265,9 +265,9 @@ Tresorerie
 
 Tresorerie die liquiden Mittel des ENSI.
 
-4
 5
 6
+7
 
 4
 
@@ -275,7 +275,7 @@ SR 172.220.1
 SR 732.1
 SR 814.50
 
-Eidgenössisches Nuklear-Sicherheitsinspektorat
+Eidgenössisches Nuklearsicherheitsinspektorat
 
 732.2
 
@@ -308,11 +308,9 @@ vollständig dar.
 
 der Stetigkeit und der Bruttodarstellung und orientiert sich an allgemein anerkannten
 Standards.
-3 Die
+3 Die aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und Be-
 
-aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und
-Bewertungsregeln sind offenzulegen.
-
+wertungsregeln sind offenzulegen.
 4 Der Bundesrat kann für das ENSI Vorschriften zur Rechnungslegung erlassen.
 
 Art. 16
@@ -321,7 +319,7 @@ Verantwortlichkeit
 
 1 Die Verantwortlichkeit des ENSI, seiner Organe, seines Personals sowie der vom
 
-ENSI Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 19587.
+ENSI Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 19588.
 2 Das ENSI und die von ihm Beauftragten haften nur, wenn:
 
 a.
@@ -337,7 +335,7 @@ Steuerfreiheit
 Das ENSI ist von sämtlichen direkten Steuern des Bundes, der Kantone und der
 Gemeinden befreit.
 
-7
+8
 
 SR 170.32
 
@@ -345,7 +343,7 @@ SR 170.32
 
 732.2
 
-Energie
+Kernenergie
 
 5. Abschnitt: Unabhängigkeit und Aufsicht
 Art. 18
@@ -363,7 +361,7 @@ Art. 19
 Verwaltungsverfahren
 
 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom
-20. Dezember 19688 über das Verwaltungsverfahren.
+20. Dezember 19689 über das Verwaltungsverfahren.
 Art. 20
 
 Rechtsschutz
@@ -390,13 +388,13 @@ erlässt entsprechende Bestimmungen. Die Übertragung und die notwendigen Eintr�
 
 ENSI notwendigen Mittel noch nicht verfügbar sind, stehen dem ENSI die im Bundesbudget für die HSK eingestellten Kredite und die Dienstleistungen zur Verfügung.
 
-8
+9
 
 6
 
 SR 172.021
 
-Eidgenössisches Nuklear-Sicherheitsinspektorat
+Eidgenössisches Nuklearsicherheitsinspektorat
 
 Art. 22
 
@@ -437,44 +435,28 @@ Art. 25
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Bundesgesetz vom 16. Dezember 19949 über das öffentliche
+1. Bundesgesetz vom 16. Dezember 199410 über das öffentliche
 Beschaffungswesen
 Art. 2 Abs. 1 Bst. e
-1 Diesem Gesetz unterstehen als Auftraggeberinnen:
-
-e.
-
-das Eidgenössische Nuklear-Sicherheitsinspektorat.
-
-2. Kernenergiegesetz vom 21. März 200310
+…
+2. Kernenergiegesetz vom 21. März 200311
 Art. 70 Abs. 1
-1 Aufsichtsbehörden sind:
+…
+Art. 71
+…
 
-a.
-
-b.
-9
 10
 11
 
-in Bezug auf die nukleare Sicherheit und Sicherung das Eidgenössische
-Nuklear-Sicherheitsinspektorat (ENSI) gemäss dem Bundesgesetz vom
-22. Juni 200711 über das Eidgenössische Nuklear-Sicherheitsinspektorat;
-weitere vom Bundesrat zu bezeichnende Stellen.
-
-SR 172.056.1
-SR 732.1. Die Änd. von Art. 71 ist eingefügt im genannten Gesetz.
-SR 732.2
+SR 172.056.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+SR 732.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 7
 
 732.2
-
-Energie
-
-Art. 71
-...
 Art. 26
+
+Kernenergie
 
 Referendum und Inkrafttreten
 

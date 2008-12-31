@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/775"
 title: "Loi du 22 juin 2007 sur l'Inspection fédérale de la sécurité nucléaire (LIFSN)"
 short: "LIFSN"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/775/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-775-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/775/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-775-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’Inspection fédérale de la sécurité nucléaire∗
 732.2
 
 (LIFSN)
-du 22 juin 2007 (Etat le 1er janvier 2008)
+du 22 juin 2007 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 90 de la Constitution1,
@@ -418,9 +418,9 @@ Transfert des droits et des obligations
 
 dique. A compter de cette date, elle remplace la Division principale de la Sécurité
 des Installations Nucléaires (DSN).
-2 Le Conseil fédéral spécifie les droits, les obligations et les valeurs qui sont trans-
+2 Le Conseil fédéral spécifie les droits, les obligations et les valeurs qui sont transfé-
 
-férés à l’IFSN, fixe la date de l’entrée en vigueur des effets juridiques et approuve le
+rés à l’IFSN, fixe la date de l’entrée en vigueur des effets juridiques et approuve le
 bilan d’ouverture. Il prend toute autre disposition nécessaire au transfert et édicte les
 dispositions correspondantes. Le transfert et les inscriptions nécessaires ne sont pas
 imposables ni soumis à émolument.
@@ -484,55 +484,38 @@ Modification du droit en vigueur
 Les lois fédérales ci-après sont modifiées comme suit:
 1. Loi fédérale du 16 décembre 1994 sur les marchés publics9
 Art. 2, al. 1, let. e
-1 Sont soumis à la présente loi:
-
-e.
-
-l’Inspection fédérale de la sécurité nucléaire.
-
+…
 2. Loi du 21 mars 2003 sur l’énergie nucléaire10
 Art. 70, al. 1
-1 Les autorités de surveillance sont:
+…
+Art. 71
+…
 
 9
 10
-11
 
-a.
-
-s’agissant de la sécurité et de la sûreté nucléaires, l’Inspection fédérale de la
-sécurité nucléaire (IFSN) conformément à la loi du 22 juin 2007 sur
-l’Inspection fédérale de la sécurité nucléaire11;
-
-b.
-
-d’autres organes désignés par le Conseil fédéral.
-
-RS 172.056.1
-RS 732.1
-RS 732.2. La modification de l'art. 71 est insérée dans ladite loi.
+RS 172.056.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 732.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 7
 
 732.2
+Art. 26
 
 Energie
-
-Art. 71
-...
-Art. 26
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:12
+Date de l’entrée en vigueur:11
 Les art. 5, let. a, 6, 9, al. 2, 16, 18, al. 2 et 3, 24, 25, ch. 2 (art. 71), entrent en vigueur le
 1er janvier 2008.
 Les autres dispositions entrent en vigueur le 1er janvier 2009.
 
-12
+11
 
 8
 
