@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/110467/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -408,9 +408,10 @@ quiconque tait des faits importants en relation avec le versement d'une subventi
 4 L'instigation et la complicité sont punissables.
 
 VII. Voies de droit
-Art. 28
-Les décisions sont susceptibles de recours conformément aux dispositions de la loi sur la procédure et la
-juridiction administratives.
+Art. 28 [Teneur du 10. 4. 2008]
+Les décisions rendues par une Direction ou par la Chancellerie d’Etat sont susceptibles d’opposition. Au
+surplus, la protection juridique est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la
+juridiction administratives (LPJA) [RSB 155.21].
 VIII. Dispositions transitoires et finales
 Art. 29
 Modification d'actes législatifs ainsi que de décisions et de contrats octroyant des subventions
@@ -433,7 +434,7 @@ la présidente: Zbinden
 le vice-chancelier: Krähenbühl
 ACE no 746 du 9 mars 1994: entrée en vigueur le 1er juin
 1994.
-Annexe [Teneur du 22. 11. 2005]
+Annexe [Teneur du 4. 6. 2008]
 (Art. 18, 1er al.)
 Numéro RSB
 
@@ -632,6 +633,10 @@ Art. 23a (encouragement et soutien du
 perfectionnement du corps enseignant)
 
 430.210.4
+
+Décret du 16. 9. 70 concernant le
+perfectionnement du corps enseignant
+
 Art. 2 (subventions au perfectionnement
 obligatoire et facultatif du corps enseignant)
 Art. 16 (participation aux frais des cours facultatifs
@@ -639,14 +644,11 @@ et aux éventuels frais de remplacement pour les
 enseignants fréquentant ces cours)
 Art. 17 (subsides pour d'autres cours de
 perfectionnement [non indiqués au programme])
-
-Décret du 16. 9. 70 concernant le
-perfectionnement du corps enseignant
-
 Art. 19 (subventions versées aux associations
 d'enseignants et autres organisations [qui mettent
 régulièrement sur pied des cours facultatifs de
 perfectionnement])
+
 Art. 20 (prise en charge des frais d'expériences
 scolaires ou préparation et évaluation de telles
 expériences)
@@ -771,12 +773,12 @@ gymnases
 Art. 1er ss (subventions en faveur des frais
 d'exploitation des gymnases)
 434.1
-Art. 3 à 13 (subventions en faveur de la formation
-des adultes)
 
 Loi du 10. 6. 90 sur l'aide à la formation des
 adultes
 
+Art. 3 à 13 (subventions en faveur de la formation
+des adultes)
 434.11
 
 Décret du 27. 6. 91 sur l'aide à la formation des
@@ -842,13 +844,12 @@ Art. 5a (subventions en faveur du «Sport bernois
 pour les jeunes»)
 Art. 8 (subventions aux frais d'investissement et
 d'exploitation)
-
 438.31
+Art. 1er ss (subsides de formation)
 
 Loi du 18. 11. 04 sur l'octroi de subsides de
 formation (LSF) [Teneur du 18. 11. 2004]
 
-Art. 1er ss (subsides de formation)
 521.1
 
 Loi du 11. 9. 85 sur les secours en cas de
@@ -914,34 +915,18 @@ Art. 1er ss (subventions aux frais de
 l'aménagement local et régional, de l'équipement,
 etc.)
 721
-Art. 138 à 140 (subventions aux frais de
-l'aménagement local et régional, de l'équipement,
-etc.)
 
 Loi du 9. 6. 85 sur les constructions
 
-732.11
-
-Loi du 2. 6. 64 sur la construction et l'entretien
-des routes
-
-Art. 39 (subventions versées pour la construction
-et l'aménagement des routes communales)
-Art. 46 (subventions versées pour l'entretien des
-routes communales)
-Art. 47 (subventions pour le service d'hiver)
-732.123.42
-
-Décret du 12. 2. 85 sur le financement des routes
-
-Art. 11 à 16 (subventions versées conformément
-aux articles 39, 46 et 47, 8e al. LCER)
+Art. 138 à 140 (subventions aux frais de
+l'aménagement local et régional, de l'équipement,
+etc.)
 741.1
+Art. 24 à 26 (subventions versées en faveur des
+mesures d'encouragement)
 
 Loi du 14. 5. 81 sur l'énergie
 
-Art. 24 à 26 (subventions versées en faveur des
-mesures d'encouragement)
 741.61
 
 Décret du 4. 2. 87 sur les prestations financières
@@ -989,15 +974,14 @@ sanitaire et de l'administration ainsi qu'aux frais
 des soins de santé publique)
 812.11
 
-Art. 40 à 46 (subventions aux frais de construction
-et d'installation)
-Art. 47 à 55 (subventions aux frais d'exploitation)
-Art. 55a à 55d (subventions aux essais-pilotes)
-
 Loi du 2. 12. 73 sur les hôpitaux et les écoles
 préparant aux professions hospitalières (Loi sur
 les hôpitaux)
 
+Art. 40 à 46 (subventions aux frais de construction
+et d'installation)
+Art. 47 à 55 (subventions aux frais d'exploitation)
+Art. 55a à 55d (subventions aux essais-pilotes)
 812.111 [Abrogé par L sur les soins hospitaliers
 (LSH); RSB 812.11; ROB 05–106, ROB 05–141]
 
@@ -1016,13 +1000,13 @@ maladies
 Art. 1er (subventions versées pour la lutte contre
 les maladies et pour les soins de santé publique)
 815.611
+Art. 1er, 2 et 2a (subventions versées
+conformément à la loi sur le Fonds de lutte contre
+les maladies)
 
 Décret du 5. 2. 79 sur le Fonds de lutte contre les
 maladies
 
-Art. 1er, 2 et 2a (subventions versées
-conformément à la loi sur le Fonds de lutte contre
-les maladies)
 821.61
 
 Décret du 7. 2. 73 concernant les subventions de
@@ -1084,15 +1068,15 @@ constituent des réserves de crise au sens de la loi
 fédérale du 3. 10. 51 sur la constitution de
 réserves de crise par l'économie privée)
 836.13
-
-Loi du 7. 11. 89 sur les réserves de crise
-bénéficiant d'allégements fiscaux
-
 Art. 1er (subventions accordées sous forme
 d'allégements fiscaux aux entreprises qui
 constituent des réserves au sens de la loi fédérale
 du 20. 12. 85 sur la constitution de réserves de
 crise bénéficiant d'allégements fiscaux)
+
+Loi du 7. 11. 89 sur les réserves de crise
+bénéficiant d'allégements fiscaux
+
 836.31
 
 Loi du 30. 8. 89 sur le service de l'emploi,
@@ -1159,12 +1143,13 @@ remboursables pour compléter les mesures prises
 par la Confédération)
 854.13
 
+Art. 1/4 (subventions aux frais d'amélioration des
+logements)
+
 Décret du 10. 11. 80 sur l'amélioration de l'habitat
 dans les régions de montagne (Décret II relatif à
 la loi sur l'amélioration de l'offre de logements)
 
-Art. 1/4 (subventions aux frais d'amélioration des
-logements)
 854.14
 
 Décret du 11. 11. 80 sur la réservation de terrain
@@ -1214,13 +1199,12 @@ Art. 1er ss (subsides versés en faveur de la lutte
 contre l'alcoolisme)
 866.1
 
-Art. 1er (allocations spéciales versées en faveur
-des personnes de condition modeste)
-
 Décret du 16. 2. 71 concernant les allocations
 spéciales en faveur des personnes de condition
 modeste
 
+Art. 1er (allocations spéciales versées en faveur
+des personnes de condition modeste)
 866.21
 
 Décret du 16. 11. 71 sur les contributions aux frais
@@ -1289,16 +1273,16 @@ Art. 1 à 7 (subventions versées pour l'amélioration
 des conditions d'existence dans les régions de
 montagne)
 910.1
+
+Loi du 25. 9. 60 portant introduction de la loi sur
+l'agriculture
+
 Art. 1 à 5a (contributions versées en faveur de la
 formation professionnelle, du service d'information
 et de recherches agricoles)
 Art. 6 à 7d (subventions versées en faveur du
 maintien de la culture des champs, de la
 production proche de l'état naturel, etc.)
-
-Loi du 25. 9. 60 portant introduction de la loi sur
-l'agriculture
-
 Art. 8 (subsides en faveur de la production
 végétale)
 Art. 17 à 38 (subventions versées en faveur de
@@ -1310,14 +1294,15 @@ Art. 44 (mesures destinées à relever l'état
 d'employé)
 910.2
 
+Art. 1 à 17 (contributions de surface et d'estivage)
+Art. 18 à 25 (contributions pour les stations
+sèches et les zones humides)
+
 Loi du 27. 8. 81 sur l'introduction de la loi fédérale
 instituant des contributions à l'exploitation agricole
 du sol et l'octroi de contributions cantonales à
 l'exploitation
 
-Art. 1 à 17 (contributions de surface et d'estivage)
-Art. 18 à 25 (contributions pour les stations
-sèches et les zones humides)
 910.215
 
 Décret du 14. 9. 89 sur l'octroi de contributions en
@@ -1506,25 +1491,25 @@ consommation abusive de boissons alcooliques)
 Art. 63 (subventions accordées en vue de
 l'amélioration des prestations)
 935.211
-Art. 3 ss (contributions allouées en faveur
-– des mesures d'encouragement
 
 Loi du 12. 2. 90 sur l'encouragement du tourisme
 
+Art. 3 ss (contributions allouées en faveur
+– des mesures d'encouragement
 – des organisations touristiques
 – des manifestations
 – des installations
 – des mesures de protection)
 –
-
-Loi du 16. 2. 92 sur les vapeurs à aubes
-
 Art. 2 (garantie du déficit d'exploitation des
 vapeurs à aubes)
 Appendice
 16.9.1992 L
 ROB 94–27; en vigueur dès le 1. 6. 1994
 Modifications
+
+Loi du 16. 2. 92 sur les vapeurs à aubes
+
 24.3.1994 L
 ROB 94–89; L sur les finances de l'Etat de Berne (II); en vigueur dès le 1. 1. 1995
 11.6.2002 L
@@ -1537,3 +1522,7 @@ ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 ROB 06–41 (art. 26); L sur l'octroi de subsides de formation (LSF); en vigueur dès le 1. 8. 2006
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+4.6.2008 L
+ROB 08–131 (art. 96); L sur les routes (LR); en vigueur dès le 1. 1. 2009
