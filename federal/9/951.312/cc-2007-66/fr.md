@@ -5,22 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/66"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 21 décembre 2006 sur les placements collectifs de capitaux (Ordonnance de la FINMA sur les placements collectifs, OPC-FINMA)"
 short: "OPC-FINMA"
 lang: "fr"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/66/20070215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-66-20070215-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/66/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-66-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance de la CFB
+Ordonnance
+de l’Autorité fédérale de surveillance
+des marchés financiers
 sur les placements collectifs de capitaux
 
 951.312
 
-(OPCC-CFB)
-du 21 décembre 2006 (Etat le 6 février 2007)
+(Ordonnance de la FINMA sur les placements collectifs, OPC-FINMA)1
+du 21 décembre 2006 (Etat le 1er janvier 2009)
 
-La Commission fédérale des banques (CFB),
-vu les art. 55, al. 3, 56, al. 3, 71, al. 2, 91 et 128, al. 5, de la loi fédérale du
-23 juin 2006 sur les placements collectifs (LPCC)1,
+L’Autorité fédérale de surveillance des marchés financiers (FINMA2),
+vu les art. 55, al. 3, 56, al. 3, 71, al. 2, 91 et 128, al. 2, de la loi du 23 juin 2006
+sur les placements collectifs (LPCC)3, 4
 arrête:
 
 Titre 1
@@ -31,18 +33,42 @@ Techniques de placement et dérivés
 Fonds en valeurs mobilières
 Prêt de valeurs mobilières («Securities Lending»)
 
-(art. 55, al. 1, let. a, LPCC et art. 76, O du 22 nov. 2006 sur les placements collectifs, OPCC2)
+(art. 55, al. 1, let. a, LPCC et art. 76, O du 22 nov. 2006 sur les placements collectifs, OPCC5)
 
 Art. 1
 
 Définition
 
-Au sens de la présente section, on entend par prêt de valeurs mobilières l’acte juridique par lequel une direction de fonds (direction) ou une société d'investissement à
+Au sens de la présente section, on entend par prêt de valeurs mobilières l’acte juridique par lequel une direction de fonds (direction) ou une société d’investissement à
 capital variable (SICAV) transfère temporairement la propriété de valeurs mobilières
 à un emprunteur, à charge pour celui-ci de rendre à l’échéance autant de valeurs
 mobilières de même genre et de même qualité et de verser au prêteur les revenus
 échus pendant la durée de l’opération ainsi qu’une rémunération.
+
+RO 2007 301
+1
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+2
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+3
+RS 951.31
+4
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+5
+RS 951.311
+
+1
+
+951.312
 Art. 2
+
+Instituts de crédit
 
 Principes
 
@@ -58,19 +84,7 @@ direction ou la SICAV conclut avec chaque emprunteur ou chaque intermédiaire un
 3 La direction ou la SICAV règle le prêt de valeurs mobilières dans une directive
 
 interne qu’elle revoit au moins une fois par année.
-
-RO 2007 301
-1
-RS 951.31
-2
-RS 951.311
-
-1
-
-951.312
 Art. 3
-
-Crédit
 
 Emprunteurs et intermédiaires autorisés
 
@@ -111,6 +125,13 @@ Volume et durée
 
 voir à nouveau disposer juridiquement des valeurs mobilières prêtées, elle ne peut
 pas prêter plus de 50 % de chaque genre pouvant être prêté.
+
+2
+
+Ordonnance de la FINMA sur les placements collectifs
+
+951.312
+
 2 Si par contre l’emprunteur ou l’intermédiaire garantit par contrat à la direction ou à
 
 la SICAV qu’elle pourra à nouveau disposer juridiquement, le même jour bancaire
@@ -132,14 +153,8 @@ le contrat-cadre standardisé, la direction ou la SICAV convient avec
 l’emprunteur ou avec l’intermédiaire:
 a.
 
-2
-
 que celui-ci met en gage ou transfère en propriété en faveur de la direction
 ou de la SICAV des sûretés selon l’art. 8 pour garantir le droit à restitution;
-
-Placements collectifs de capitaux - O de la CFB
-
-951.312
 
 b.
 
@@ -147,7 +162,7 @@ que la valeur des sûretés représentera constamment au minimum 105 % de la
 valeur vénale des valeurs mobilières prêtées ou 102 % lorsque les sûretés
 consistent en:
 1. des liquidités, ou
-2. des valeurs mobilières à revenu fixe ou variable disposant d’une notation actuelle pour le long terme d’au moins «AAA», «Aaa» ou équivalente d’une agence de notation reconnue par l’autorité de surveillance;
+2. des valeurs mobilières à revenu fixe ou variable disposant d’une notation actuelle pour le long terme d’au moins «AAA», «Aaa» ou équivalente d’une agence de notation reconnue par la FINMA6;
 
 c.
 
@@ -175,13 +190,25 @@ Sûretés
 
 a.
 
+6
+
 les liquidités;
+
+Nouvelle expression selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
+
+3
+
+951.312
+
+Instituts de crédit
 
 b.
 
 les placements collectifs qui investissent exclusivement en liquidités ou en
 instruments du marché monétaire et disposent d’une notation actuelle pour le
-long terme d’au moins «AAA», «Aaa» ou équivalente d’une agence de notation reconnue par l’autorité de surveillance;
+long terme d’au moins «AAA», «Aaa» ou équivalente d’une agence de notation reconnue par la FINMA;
 
 c.
 
@@ -191,12 +218,12 @@ d.
 
 les valeurs mobilières à revenu fixe ou variable disposant d’une notation
 actuelle pour le long terme d’au moins «A-», «A3» ou équivalente d’une
-agence de notation reconnue par l’autorité de surveillance;
+agence de notation reconnue par la FINMA;
 
 e.
 
 les accréditifs irrévocables (letters of credit) de banques tierces disposant
-d’une notation actuelle pour le long terme d’au moins «A-», «A3» ou équivalente d’une agence de notation reconnue par l’autorité de surveillance;
+d’une notation actuelle pour le long terme d’au moins «A-», «A3» ou équivalente d’une agence de notation reconnue par la FINMA;
 
 f.
 
@@ -204,12 +231,6 @@ les actions, qui sont négociées en bourse ou sur un autre marché réglementé
 ouvert au public en Suisse, dans un Etat membre de l’Union européenne,
 d’un Etat partie à l’Accord sur l’Espace économique européen ou aux EtatsUnis d’Amérique (USA), et qui sont émises par des sociétés participant à un
 indice représentatif de valeurs de haute capitalisation.
-
-3
-
-951.312
-
-Crédit
 
 2 Lorsque la notation d’un émetteur, des valeurs mobilières transférées à titre de
 
@@ -235,6 +256,9 @@ Obligations spéciales de la banque dépositaire
 
 La banque dépositaire est tenue de respecter les obligations spéciales suivantes dans
 le cadre du déroulement de prêts de valeurs mobilières:
+
+4
+
 a.
 
 elle informe régulièrement la direction ou la SICAV sur les affaires de prêts;
@@ -249,7 +273,11 @@ elle s’assure du déroulement sûr et conforme au contrat du prêt de valeurs
 mobilières et surveille notamment le respect des exigences concernant les
 sûretés;
 
+Ordonnance de la FINMA sur les placements collectifs
+
 d.
+
+951.312
 
 elle accomplit également, pendant la durée du prêt de valeurs mobilières, les
 actes d’administration qui lui incombent selon le règlement de dépôt et fait
@@ -268,17 +296,11 @@ dans le compte de fortune et le bilan.
 
 respect des restrictions de placement légales et réglementaires.
 
-4
-
-Placements collectifs de capitaux - O de la CFB
-
 Section 2
-
-951.312
 
 Opérations de pension («Repo, Reverse Repo»)
 
-(art. 55, al. 1, let. b, LPCC et art. 76 OPCC3)
+(art. 55, al. 1, let. b, LPCC et art. 76 OPCC7)
 
 Art. 11
 
@@ -317,6 +339,17 @@ conclure des opérations de pension en son propre nom et pour son propre compte
 avec une contrepartie («Principal») ou donner le mandat à un intermédiaire
 d’effectuer des opérations de pension avec une contrepartie, soit à titre fiduciaire en
 tant que représentant indirect («Agent»), soit en tant que représentant direct («Finder»).
+
+7
+
+RS 951.311
+
+5
+
+951.312
+
+Instituts de crédit
+
 2 La direction ou la SICAV conclut avec chaque contrepartie et chaque intermédiaire
 
 un contrat-cadre standardisé relatif aux opérations de pension.
@@ -333,16 +366,6 @@ direction ou la SICAV n’effectue des opérations de pension qu’avec des
 contreparties ou des intermédiaires de premier ordre spécialisés dans ce genre
 d’opérations, tels que des banques, des brokers et des assurances ainsi que des
 organismes de clearing de valeurs mobilières reconnus, qui garantissent une exécution irréprochable des opérations de pension.
-
-3
-
-RS 951.311
-
-5
-
-951.312
-
-Crédit
 
 2 La direction ou la SICAV doit obtenir l’accord écrit de la banque dépositaire
 lorsque celle-ci ne participe pas à l’opération de pension en tant que contrepartie ou
@@ -376,7 +399,7 @@ b.
 
 les valeurs mobilières à revenu fixe ou variable disposant d’une notation
 actuelle pour le long terme d’au moins «A-», «A3» ou équivalente d’une
-agence de notation reconnue par l’autorité de surveillance.
+agence de notation reconnue par la FINMA.
 
 2 Lorsque la notation d’un émetteur, des valeurs mobilières acquises ou d’un garant
 
@@ -386,7 +409,14 @@ doit être dénoncée dans un délai raisonnable en tenant compte des intérêts
 
 d’engagements résultant d’instruments financiers dérivés, les valeurs mobilières
 qu’elle a prises en pension.
+
+6
+
+Ordonnance de la FINMA sur les placements collectifs
+
 Art. 16
+
+951.312
 
 Conditions et délais de dénonciation
 
@@ -407,13 +437,6 @@ Volume et durée des mises en pension
 voir à nouveau disposer juridiquement des valeurs mobilières mises en pension, elle
 ne peut pas mettre en pension plus de 50 % de chaque genre pouvant être l’objet
 d’une mise en pension.
-
-6
-
-Placements collectifs de capitaux - O de la CFB
-
-951.312
-
 2 Si par contre la contrepartie ou l’intermédiaire garantit par contrat à la direction ou
 
 la SICAV qu’elle pourra à nouveau disposer juridiquement, le même jour bancaire
@@ -455,6 +478,11 @@ l’opération de pension et des prestations de compensation à fournir au
 sens de l’art. 18,
 2. de l’exercice d’autres droits patrimoniaux, tels que les droits de conversion et de souscription, et
 3. de la restitution, conformément au contrat, d’autant de valeurs mobilières de même genre et de même qualité;
+7
+
+951.312
+
+Instituts de crédit
 
 b.
 
@@ -470,12 +498,7 @@ c.
 le risque de compensation des créances en espèces et en titres résultant des
 opérations de pension avec des créances de la contrepartie ou de l’intermédiaire est exclu.
 
-7
-
-951.312
 Art. 20
-
-Crédit
 
 Obligations spéciales de la banque dépositaire
 
@@ -504,7 +527,7 @@ Mises en pension valant prise de crédit
 
 1 La conclusion de mises en pension est considérée, pour les fonds en valeurs mobi-
 
-lières, comme une prise de crédit au sens de l’art. 77, al. 2 OPCC4.
+lières, comme une prise de crédit au sens de l’art. 77, al. 2 OPCC8.
 2 Les engagements en espèces résultant des mises en pension ainsi que les éventuels
 
 autres crédits doivent respecter ensemble les restrictions légales et réglementaires en
@@ -520,7 +543,20 @@ Délimitation des prises en pension par rapport à un octroi de crédit
 
 1 La conclusion de prises en pension ne constitue pas un octroi de crédit au sens de
 
-l’art. 77, al. 1 OPCC5.
+l’art. 77, al. 1 OPCC9.
+
+8
+9
+
+8
+
+RS 951.311
+RS 951.311
+
+Ordonnance de la FINMA sur les placements collectifs
+
+951.312
+
 2 Les créances en espèces résultant de la conclusion de prises en pension sont consi-
 
 dérées comme liquidités au sens de l’art. 75 OPCC.
@@ -534,20 +570,7 @@ cadre du respect des restrictions de placement légales et réglementaires.
 2 Les créances en espèces résultant des prises en pension sont prises en compte dans
 
 le cadre du respect des restrictions de placement légales et réglementaires.
-
-4
-5
-
-8
-
-RS 951.311
-RS 951.311
-
-Placements collectifs de capitaux - O de la CFB
-
 Art. 24
-
-951.312
 
 Inventaire, compte de fortune, bilan et compte de résultat
 
@@ -579,7 +602,7 @@ Section 3
 
 Instruments financiers dérivés
 
-(art. 56, al. 3, LPCC et art. 72 OPCC6)
+(art. 56, al. 3, LPCC et art. 72 OPCC10)
 
 Art. 25
 
@@ -588,8 +611,21 @@ Définitions
 1 Sont réputés instruments financiers dérivés (dérivés) au sens de l’art. 56 LPCC, les
 
 instruments dont la valeur découle de placements au sens de l’art. 70, al. 1, let. a à d
-OPCC7 ou d’indices financiers, de taux d’intérêt, de crédits, de taux de change ou de
-devises.
+OPCC11 ou d’indices financiers, de taux d’intérêt, de crédits, de taux de change ou
+de devises.
+
+10
+11
+
+RS 951.311
+RS 951.311
+
+9
+
+951.312
+
+Instituts de crédit
+
 2 Les dérivés peuvent être:
 
 a.
@@ -611,19 +647,6 @@ des papiers-valeurs (warrant) ou des droits-valeurs.
 3 Ils peuvent être négociés en bourse ou sur un autre marché réglementé ouvert au
 
 public ou conclus OTC (over-the-counter).
-
-6
-7
-
-RS 951.311
-RS 951.311
-
-9
-
-951.312
-
-Crédit
-
 4 Au sens de la présente section, on entend par:
 
 10
@@ -652,12 +675,16 @@ signe opposé,
 d.
 
 augmentant l’engagement: l’engagement en dérivés qui, dans son effet économique, est comparable à l’achat d’un sous-jacent (p. ex. l’achat d’une
-option call, l’achat d’un future, la vente d’une option put, l’échange de paiements d’intérêts variables contre des paiements d’intérêts fixes ou la conclusion d’un credit default swap en tant que donneur de protection);
+option call, l’achat d’un future, la vente d’une option put, l’échange de
+paiements d’intérêts variables contre des paiements d’intérêts fixes ou la
+conclusion d’un credit default swap en tant que donneur de protection);
 
 e.
 
 réduisant l’engagement: l’engagement en dérivés qui, dans son effet économique, est comparable à la vente d’un sous-jacent (p. ex. la vente d’une
-option call, la vente d’un future, l’achat d’une option put, l’échange de paiements d’intérêts fixes contre des paiements d’intérêts variables ou la conclusion d’un credit default swap en tant que preneur de protection);
+option call, la vente d’un future, l’achat d’une option put, l’échange de
+paiements d’intérêts fixes contre des paiements d’intérêts variables ou la
+conclusion d’un credit default swap en tant que preneur de protection);
 
 f.
 
@@ -675,6 +702,10 @@ future: l’opération à terme standardisée, négociée en bourse ou sur un au
 marché réglementé ouvert au public, dont la valeur de marché est déterminée
 et les fluctuations compensées chaque jour (mark-to-market);
 
+Ordonnance de la FINMA sur les placements collectifs
+
+951.312
+
 i.
 
 gamma: la modification du delta d’une option lors d’une variation du prix du
@@ -686,10 +717,6 @@ valeur du contrat:
 1. pour un swap, le produit de la valeur nominale du sous-jacent et du
 multiplicateur,
 2. pour tous les autres dérivés, le produit de la valeur vénale du sousjacent et du multiplicateur;
-
-Placements collectifs de capitaux - O de la CFB
-
-951.312
 
 k.
 
@@ -752,18 +779,18 @@ si les sous-jacents des dérivés sont admis comme placement selon le règlement
 être supérieure à 100 % de sa fortune nette et la somme globale des engagements ne
 peut dépasser 200 % de sa fortune nette. Compte tenu de la possibilité, pour un
 fonds en valeurs mobilières, de recourir temporairement à des crédits jusqu’à
+11
+
+951.312
+
+Instituts de crédit
+
 concurrence de 10 % de sa fortune nette, la somme globale des engagements ne peut
 dépasser 210 % de sa fortune nette.
 4 La direction ou la SICAV s’assure qu’elle peut remplir en tout temps les engage-
 
 ments de paiement et de livraison contractés avec des dérivés.
-
-11
-
-951.312
 Art. 27
-
-Crédit
 
 Conditions pour l’utilisation de dérivés
 
@@ -821,15 +848,18 @@ la politique de risques:
 3. les exigences quant à la liquidité des marchés,
 4. les exigences quant à la représentativité et à la corrélation:
 – lors de l’utilisation de produits sur indices,
-– lors de la compensation de positions opposées, et
-– lors de la couverture d’engagements de livraison physique par
-d’autres placements;
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
+–
+–
 d.
 
 951.312
+
+lors de la compensation de positions opposées, et
+lors de la couverture d’engagements de livraison physique par
+d’autres placements;
 
 l’exécution et l’évaluation:
 1. la documentation des opérations,
@@ -859,7 +889,7 @@ Dérivés de crédit
 
 1 Un dérivé de crédit augmentant l’engagement n’est pas considéré comme étant une
 
-caution au sens de l’art. 77, al. 1, let. a OPCC8.
+caution au sens de l’art. 77, al. 1, let. a OPCC12.
 2 Le débiteur de référence d’un dérivé de crédit doit avoir émis des titres de partici-
 
 pation ou de créance ou des droits-valeurs qui sont négociés en bourse ou sur un
@@ -884,7 +914,15 @@ si elle connaît son fonctionnement et les facteurs qui influencent son prix.
 le dérivé exotique doit être pondéré, pour la conversion dans son équivalent de sousjacents conformément à l’art. 38, al. 1, avec son delta le plus élevé possible (valeur
 absolue). En outre, il doit être couvert comme suit:
 
-8
+12
+
+RS 951.311
+
+13
+
+951.312
+
+Instituts de crédit
 
 a.
 
@@ -894,14 +932,6 @@ selon l’art. 37, al. 5, et
 b.
 
 lorsque le delta minimal est négatif, il doit être pondéré avec le delta minimal et être couvert en permanence par des sous-jacents correspondants.
-
-RS 951.311
-
-13
-
-951.312
-
-Crédit
 
 3 Pour les fonds en valeurs mobilières complexes, le modèle de mesure des risques
 
@@ -948,6 +978,8 @@ compréhensible et doit pouvoir être vendu, liquidé ou dénoué par une opéra
 inverse en tout temps et à la valeur vénale.
 4 Si aucun prix de marché n’est disponible pour un dérivé conclu OTC:
 
+14
+
 a.
 
 le prix doit être vérifié en tout temps au moyen de modèles d’évaluation
@@ -965,20 +997,17 @@ c.
 
 la conclusion du contrat et la détermination du prix doivent être documentées de manière compréhensible.
 
+Ordonnance de la FINMA sur les placements collectifs
+
 Art. 33
+
+951.312
 
 Solvabilité
 
 1 Pour les opérations OTC, la contrepartie ou son garant doit disposer de la notation
 
-minimale actuelle suivante d’une agence de notation reconnue par l’autorité de
-surveillance:
-14
-
-Placements collectifs de capitaux - O de la CFB
-
-951.312
-
+minimale actuelle suivante d’une agence de notation reconnue par la FINMA:
 a.
 
 pour les engagements jusqu’à une année, la plus haute notation pour le court
@@ -1027,25 +1056,24 @@ Procédure de mesure des risques
 applique l’approche Commitment I ou II.
 2 Pour les fonds en valeurs mobilières complexes, elle applique l’approche par un
 
-modèle et effectue des simulations de crise. L’approbation de l’autorité de surveillance est nécessaire.
+modèle et effectue des simulations de crise. L’approbation de la FINMA est nécessaire.
 3 La direction ou la SICAV harmonise la procédure de mesure des risques appliquée
 
 par rapport aux objectifs et à la politique de placement ainsi qu’au profil de risque de
 chaque fonds en valeurs mobilières.
+
+15
+
+951.312
 Art. 37
+
+Instituts de crédit
 
 Approche Commitment I
 
 1 Pour un fonds en valeurs mobilières simple utilisant l’approche Commitment I,
 
 seule l’utilisation de dérivés au sens strict est admise.
-
-15
-
-951.312
-
-Crédit
-
 2 Les dérivés réduisant l’engagement doivent être couverts en permanence par les
 
 sous-jacents correspondants. Si le delta est calculé, il peut être pris en considération
@@ -1065,7 +1093,7 @@ al. 1) doit être couvert en permanence par des moyens proches des liquidités.
 
 a.
 
-les liquidités au sens de l’art. 75 OPCC9;
+les liquidités au sens de l’art. 75 OPCC13;
 
 b.
 
@@ -1118,20 +1146,19 @@ appliqué.
 
 sous-jacent peuvent être compensées. Les positions opposées de différents sousjacents ne peuvent être compensées que si leurs risques, comme le risque de marché,
 de crédit et de change, sont semblables et hautement corrélés.
-3 Les options call vendues et les options put achetées ne peuvent être incluses dans
-
-la compensation que si leur delta a été calculé.
-
-9
+13
 
 16
 
 RS 951.311
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
 951.312
 
+3 Les options call vendues et les options put achetées ne peuvent être incluses dans
+
+la compensation que si leur delta a été calculé.
 4 Les dérivés doivent être répartis dans les trois catégories de risque que sont les
 
 risques de marché, de crédit et de change. Lorsqu’un dérivé comprend plusieurs
@@ -1196,7 +1223,7 @@ convient au surplus de prendre en considération:
 
 951.312
 
-Crédit
+Instituts de crédit
 
 a.
 
@@ -1245,7 +1272,7 @@ doit être représentatif des objectifs de placement, de la politique de placeme
 
 placement d’un fonds en valeurs mobilières, il n’est pas possible de construire un
 portefeuille comparatif représentatif, une limite pour la VaR peut être convenue avec
-l’autorité de surveillance. Elle doit être mentionnée dans le prospectus et le prospectus simplifié.
+la FINMA. Elle doit être mentionnée dans le prospectus et le prospectus simplifié.
 Art. 42
 
 d. Examen du modèle de mesure des risques
@@ -1259,22 +1286,27 @@ doivent être comparées quotidiennement avec la VaR calculée ce jour (backtest
 3 L’échantillon applicable se compose des 250 observations préalablement réalisées.
 4 Si le modèle de mesure des risques ne se révèle pas utilisable dans le backtesting,
 
-l’organe de révision et l’autorité de surveillance doivent en être informés immédiatement.
+la société d’audit14 et la FINMA doivent en être informés immédiatement.
+14
 
 18
 
-Placements collectifs de capitaux - O de la CFB
+Nouvelle expression selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
+
+Ordonnance de la FINMA sur les placements collectifs
 
 951.312
 
 5 Si plus de six exceptions apparaissent lors du backtesting, la compatibilité du
 
-modèle de mesure des risques doit être vérifiée et l’organe de révision ainsi que
-l’autorité de surveillance doivent être informés immédiatement.
-6 Lorsqu’un modèle de mesure des risques se révèle inutilisable, l’autorité de sur-
+modèle de mesure des risques doit être vérifiée et la société d’audit ainsi que la
+FINMA doivent être informés immédiatement.
+6 Lorsqu’un modèle de mesure des risques se révèle inutilisable, la FINMA peut
 
-veillance peut exiger une régularisation rapide des défauts du modèle et ordonner
-une restriction supplémentaire du risque.
+exiger une régularisation rapide des défauts du modèle et ordonner une restriction
+supplémentaire du risque.
 Art. 43
 
 e. Simulations de crise
@@ -1296,16 +1328,14 @@ Art. 44
 
 f. Dérogations et modifications
 
-1 L’autorité de surveillance peut autoriser des dérogations aux exigences fixées aux
-
-art. 39 à 43.
+1 La FINMA peut autoriser des dérogations aux exigences fixées aux art. 39 à 43.
 2 Elle peut autoriser d’autres modèles de mesure des risques si ceux-ci garantissent
 
 une protection appropriée.
 3 Lorsque des modifications du modèle de mesure des risques, du backtesting ou des
 
 simulations de crise sont prévues, celles-ci doivent être soumises au préalable à
-l’approbation de l’autorité de surveillance.
+l’approbation de la FINMA.
 Art. 45
 
 Couverture d’un engagement de livraison physique
@@ -1338,7 +1368,7 @@ ces sous-jacents ou placements.
 
 951.312
 
-Crédit
+Instituts de crédit
 
 4 Des sous-jacents peuvent être utilisés en même temps comme couverture pour
 
@@ -1387,7 +1417,7 @@ Prescriptions générales en matière d’imputation
 (limites maximales et minimales), doivent être pris en compte:
 a.
 
-les placements (y compris les dérivés) au sens de l’art. 70 OPCC10;
+les placements (y compris les dérivés) au sens de l’art. 70 OPCC15;
 
 b.
 
@@ -1403,13 +1433,13 @@ les créances contre des contreparties découlant d’opérations OTC.
 delta, l’ordre légal doit être rétabli, en dérogation à l’art. 67, al. 2 OPCC, au plus
 tard dans les trois jours bancaires ouvrables en tenant compte des intérêts des investisseurs.
 
-10
+15
 
 20
 
 RS 951.311
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
 Art. 48
 
@@ -1497,7 +1527,7 @@ et en tenant compte des intérêts des investisseurs.
 951.312
 Art. 49
 
-Crédit
+Instituts de crédit
 
 Imputation des créances contre des contreparties
 
@@ -1508,7 +1538,7 @@ marge de sécurité de 5 %.
 2 Les valeurs de remplacement positives et négatives (y compris la marge de sécu-
 
 rité) provenant d’opérations sur dérivés avec la même contrepartie peuvent être
-compensées si une convention (contrat de netting) qui remplit les conditions énoncées à l’art. 12f de l’ordonnance du 17 mai 1972 sur les banques11 a été conclue avec
+compensées si une convention (contrat de netting) qui remplit les conditions énoncées à l’art. 12f de l’ordonnance du 17 mai 1972 sur les banques16 a été conclue avec
 cette contrepartie.
 3 Les créances d’opérations sur des dérivés contre une centrale de compensation
 
@@ -1547,13 +1577,13 @@ dans les documents publicitaires.
 5 Les risques de contrepartie de dérivés doivent être indiqués dans le prospectus et le
 prospectus simplifié.
 
-11
+16
 
 22
 
 RS 952.02
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
 Chapitre 2
 
@@ -1566,11 +1596,8 @@ Art. 51
 
 prêt de valeurs mobilières (art. 1 ss), les opérations de pension (art. 11 ss) et les
 dérivés (art. 25 ss) s’appliquent par analogie aux autres fonds en placements traditionnels.
-2 L’art. 100 OPCC12 demeure réservé.
-3 L’autorité
-
-de surveillance peut accorder des dérogations à ces prescriptions
-(art. 101 OPCC).
+2 L’art. 100 OPCC17 demeure réservé.
+3 La FINMA peut accorder des dérogations à ces prescriptions (art. 101 OPCC).
 
 Titre 2
 Tenue des livres, évaluation, présentation des comptes et obligation
@@ -1589,7 +1616,7 @@ nance n’en disposent pas autrement:
 a.
 
 les dispositions sur la comptabilité commerciale (art. 957 à 963 du code des
-obligations, CO13);
+obligations, CO18);
 
 b.
 
@@ -1602,16 +1629,16 @@ annuels et semestriels (art. 89 ss LPCC) et présenter une image fidèle corresp
 3 Les transactions, y compris les opérations hors bilan, doivent être saisies immédia-
 
 tement après la conclusion du contrat.
-4 Elles doivent être enregistrées de façon à ce que l’organe de révision et l’autorité
+4 Elles doivent être enregistrées de façon à ce que la société d’audit et la FINMA
 
-de surveillance puissent les reconstituer et les contrôler.
+puissent les reconstituer et les contrôler.
 5 Les valeurs de base relatives à des opérations sur instruments financiers dérivés, à
 
 des prêts de valeurs mobilières ou à des opérations de pension doivent être distinguées dans l’inventaire.
 6 La comptabilité doit prendre en compte les exigences du droit fiscal.
 
-12
-13
+17
+18
 
 RS 951.311
 RS 220
@@ -1621,7 +1648,7 @@ RS 220
 951.312
 Art. 53
 
-Crédit
+Instituts de crédit
 
 Unité de compte
 (art. 26, al. 3, let. l, 44 et 108 LPCC)
@@ -1651,7 +1678,7 @@ Placements collectifs ouverts
 Art. 54
 
 Compartiments et classes de parts
-(art. 92 à 94 LPCC et art. 112 et 113 OPCC14)
+(art. 92 à 94 LPCC et art. 112 et 113 OPCC19)
 
 1 Dans le cas de placements collectifs à compartiments, les dispositions du présent
 
@@ -1701,26 +1728,25 @@ trée de manière séparée.
 
 de manière séparée.
 
-14
+19
 
 24
 
 RS 951.311
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
 Art. 56
 
 951.312
 
 Fonds immobiliers
-(art. 59, al. 1, let. b, et 83 LPCC, art. 86, al. 3, let. b, et 93 OPCC15)
+(art. 59, al. 1, let. b, et 83 LPCC, art. 86, al. 3, let. b, et 93 OPCC20)
 
 1 Les fonds immobiliers et les sociétés immobilières leur appartenant doivent clôtu-
 
-rer leur exercice comptable le même jour. L’autorité de surveillance peut accorder
-des dérogations pour autant que l’établissement d’une comptabilité consolidée soit
-garanti.
+rer leur exercice comptable le même jour. La FINMA peut accorder des dérogations
+pour autant que l’établissement d’une comptabilité consolidée soit garanti.
 2 Les impôts afférents à la liquidation éventuelle d’un fonds immobilier doivent être
 
 pris en considération lors du calcul de la valeur nette d’inventaire (les impôts immobiliers et, le cas échéant, les droits de mutation).
@@ -1745,8 +1771,8 @@ Private Equity
 
 1 L’évaluation de placements en Private Equity doit être faite conformément aux
 
-standards internationaux reconnus ou à d’autres standards approuvés par l’autorité
-de surveillance, pour autant que l’évaluation ne soit pas réglée dans cette ordonnance.
+standards internationaux reconnus ou à d’autres standards approuvés par la FINMA,
+pour autant que l’évaluation ne soit pas réglée dans cette ordonnance.
 2 Les standards appliqués doivent être décrits de manière détaillée dans le prospectus
 
 ou dans le règlement.
@@ -1766,7 +1792,8 @@ des amortissements économiquement nécessaires.
 2 Les frais de fondation et d’organisation de la SICAV peuvent être portés à l’actif.
 
 Ils doivent être amortis linéairement sur une période de cinq ans.
-15
+
+20
 
 RS 951.311
 
@@ -1774,7 +1801,7 @@ RS 951.311
 
 951.312
 
-Crédit
+Instituts de crédit
 
 3 Les principes d’évaluation pour les actifs immobilisés matériels et immatériels
 
@@ -1794,7 +1821,7 @@ Société en commandite de placements collectifs
 Les art. 57 à 59 s’appliquent par analogie à l’évaluation.
 Art. 61
 
-Société d'investissement à capital fixe (SICAF)
+Société d’investissement à capital fixe (SICAF)
 (art. 117 LPCC)
 
 1 L’évaluation a lieu, dans le cadre de la clôture individuelle (art. 82, al. 1), selon les
@@ -1834,7 +1861,7 @@ publiée.
 
 26
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
 951.312
 
@@ -1868,7 +1895,7 @@ l’étendue des engagements contractés (Commitments).
 Art. 64
 
 Filiales
-(art. 90, al. 1, LPCC et art. 68 OPCC16)
+(art. 90, al. 1, LPCC et art. 68 OPCC21)
 
 1 Lorsque des filiales sont utilisées afin de mettre en œuvre la politique de place-
 
@@ -1885,7 +1912,7 @@ Compte annuel
 Art. 65
 
 SICAV
-(art. 36, al. 1, let. b, LPCC, art. 68, 70, 86 et 99 OPCC17)
+(art. 36, al. 1, let. b, LPCC, art. 68, 70, 86 et 99 OPCC22)
 
 1 Le compte annuel de la SICAV se compose du compte annuel des compartiments
 
@@ -1900,8 +1927,8 @@ autorisés au sens de l’al. 2 ainsi que les biens mobiliers, immobiliers ou im
 nécessaires à l’exercice direct de l’activité d’exploitation de la SICAV et les frais de
 fondation et d’organisation portés à l’actif (fortune d’exploitation).
 
-16
-17
+21
+22
 
 RS 951.311
 RS 951.311
@@ -1910,7 +1937,7 @@ RS 951.311
 
 951.312
 
-Crédit
+Instituts de crédit
 
 4 Le compte annuel indique, en outre, pour le compartiment des actionnaires entre-
 
@@ -1934,7 +1961,7 @@ compte de fortune, le bilan et le compte de résultat doivent être publiés dan
 Art. 67
 
 Fonds en valeurs mobilières
-(art. 53 à 57 et 89 LPCC et art. 70 à 85 OPCC18)
+(art. 53 à 57 et 89 LPCC et art. 70 à 85 OPCC23)
 
 Le compte de fortune, le bilan et le compte de résultat comportent au moins les
 postes suivants:
@@ -1957,7 +1984,7 @@ postes suivants:
 1.10
 1.11
 1.12
-18
+23
 
 28
 
@@ -1985,7 +2012,7 @@ Fortune nette du fonds
 
 RS 951.311
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
 1.13
 1.14
@@ -2087,8 +2114,9 @@ Produits des prises en pension
 3.16
 3.17
 3.18
+Art. 68
 
-Crédit
+Instituts de crédit
 
 Produits des valeurs mobilières, divisés en:
 Obligations, obligations convertibles, emprunts à option et autres titres de
@@ -2102,7 +2130,7 @@ Autres revenus
 Participation des souscripteurs aux revenus nets courus
 Total des revenus, dont à déduire:
 Intérêts passifs
-Frais de révision
+Frais d’audit24
 Rémunérations réglementaires versées:
 A la direction
 Aux actionnaires entrepreneurs
@@ -2116,11 +2144,8 @@ Gains et pertes en capitaux réalisés
 Résultat réalisé
 Gains et pertes en capitaux non réalisés
 Résultat total
-
-Art. 68
-
 Fonds immobiliers
-(art. 58 à 67 et 89 LPCC et art. 86 à 98 OPCC19)
+(art. 58 à 67 et 89 LPCC et art. 86 à 98 OPCC25)
 
 Le compte de fortune, le bilan et le compte de résultat comprennent au moins les
 postes suivants:
@@ -2130,38 +2155,44 @@ postes suivants:
 1.3
 1.3.1
 1.3.2
-1.4
-1.4.1
-1.4.2
+24
 
-19
+25
+26
 
 30
 
-Caisse, avoirs postaux et bancaires à vue, y compris les placements
+Caisse, avoirs postaux26 et bancaires à vue, y compris les placements
 fiduciaires auprès de banques tierces
 Avoirs en banque à terme, y compris les placements fiduciaires auprès de
 banques tierces
 Valeurs mobilières à court terme servant un intérêt fixe, groupés en:
 Garantie de projets de construction (art. 90 OPCC)
 Autres (art. 89 OPCC)
-Immeubles, divisés en:
-Immeubles d’habitation
-dont en droit de superficie
-Immeubles à usage commercial
-dont en droit de superficie
 
+Nouvelle expression selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette mod. dans tout le texte.
 RS 951.311
+Suite à l’ACF du 7 juin 2013 transformant l’établissement de la Poste en une société
+anonyme de droit public et PostFinance en une société anonyme de droit privé dès le
+26 juin 2013, le renvoi aux avoirs postaux est sans objet (FF 2013 4153).
 
-Placements collectifs de capitaux - O de la CFB
+Ordonnance de la FINMA sur les placements collectifs
 
-1.4.3
+1.4
+1.4.1
 
 951.312
 
 1.11
 1.12
 
+Immeubles, divisés en:
+Immeubles d’habitation
+dont en droit de superficie
+Immeubles à usage commercial
+dont en droit de superficie
 Immeubles à usage mixte
 dont en droit de superficie
 Propriétés par étages
@@ -2191,6 +2222,8 @@ Fortune nette du fonds
 Nombre de parts en circulation
 Valeur d’inventaire par part
 
+1.4.2
+1.4.3
 1.4.4
 1.4.5
 1.4.6
@@ -2220,10 +2253,6 @@ Valeur d’inventaire par part
 2.6.6
 2.6.7
 2.6.8
-2.6.9
-2.6.10
-2.7
-2.8
 
 Montant du compte d’amortissement des immeubles
 Montant du compte de provisions pour réparations futures
@@ -2240,18 +2269,22 @@ Marge de bénéfice d’exploitation
 Quote-part des charges d’exploitation du fonds
 Rendement des fonds propres
 Agio ou disagio
+31
+
+951.312
+2.6.9
+2.6.10
+2.7
+2.8
+2.9
+
+Instituts de crédit
+
 Performance
 Rendement de placement
 Informations sur les dérivés (art. 67 par analogie)
 Principes d’évaluation et de calcul de la valeur nette d’inventaire (méthode
 d’estimation, taux de capitalisation et taux d’escompte)
-31
-
-951.312
-2.9
-
-Crédit
-
 Informations sur le taux effectif des rémunérations dont les taux maximaux
 figurent dans le règlement
 
@@ -2287,7 +2320,11 @@ figurent dans le règlement
 3.22
 3.23
 
-Produits des avoirs postaux et bancaires
+27
+
+32
+
+Produits des avoirs postaux27 et bancaires
 Produits des valeurs mobilières à court terme servant un intérêt fixe
 Loyers (rendements bruts)
 Intérêts intercalaires portés à l’actif
@@ -2301,7 +2338,7 @@ Entretien et réparations
 Administration des immeubles, divisée en:
 Frais liés aux immeubles
 Frais d’administration
-Frais d’estimation et de révision
+Frais d’estimation et d’audit
 Amortissements des immeubles
 Provisions pour réparations futures
 Rémunérations réglementaires versées:
@@ -2319,30 +2356,27 @@ Résultat réalisé
 Gains et pertes en capitaux non réalisés
 Résultat total
 
+Suite à l’ACF du 7 juin 2013 transformant l’établissement de la Poste en une société
+anonyme de droit public et PostFinance en une société anonyme de droit privé dès le
+26 juin 2013, le renvoi aux avoirs postaux est sans objet (FF 2013 4153).
+
+Ordonnance de la FINMA sur les placements collectifs
+
 Art. 69
 
+951.312
+
 Autres fonds
-(art. 68 à 71 et 89 LPCC et art. 99 à 102 OPCC20)
+(art. 68 à 71 et 89 LPCC et art. 99 à 102 OPCC28)
 
 Les exigences relatives à la structure minimale pour les fonds en valeurs mobilières
 (art. 67) sont applicables par analogie aux autres fonds. Elles comprennent en outre
 les placements autorisés pour les autres fonds.
-
-20
-
-32
-
-RS 951.311
-
-Placements collectifs de capitaux - O de la CFB
-
 Art. 70
-
-951.312
 
 Structure minimale du bilan et du compte de résultat
 du compartiment des actionnaires entrepreneurs
-(art. 53 ss LPCC et art. 68 OPCC21)
+(art. 53 ss LPCC et art. 68 OPCC29)
 
 1 Le compartiment des actionnaires entrepreneurs doit être divisé en:
 
@@ -2355,7 +2389,7 @@ b.
 fortune d’exploitation.
 
 2 Les art. 67 à 69 sont applicables à la structure des placements.
-3 Les art. 663 et 663a CO22 sont applicables par analogie à la structure de la fortune
+3 Les art. 663 et 663a CO30 sont applicables par analogie à la structure de la fortune
 
 d’exploitation. Les frais de fondation et d’organisation doivent être indiqués séparément.
 4 L’art.
@@ -2387,13 +2421,30 @@ Compte global de la SICAV
 
 1 Le compte global de la SICAV se compose du bilan, du compte de résultat et des
 
-informations supplémentaires respectivement d’une annexe conformément au CO23
+informations supplémentaires respectivement d’une annexe conformément au CO31
 et comprend les compartiments des actionnaires investisseurs et le compartiment des
 actionnaires entrepreneurs.
 2 Pour l’établissement du bilan et du compte de résultat, les positions des comparti-
 
 ments des actionnaires investisseurs doivent être additionnées. La structure doit
 respecter les art. 67 à 69.
+
+28
+29
+30
+31
+
+RS 951.311
+RS 951.311
+RS 220
+RS 220
+
+33
+
+951.312
+
+Instituts de crédit
+
 3 Le compartiment des actionnaires entrepreneurs doit être indiqué séparément dans
 
 le bilan et le compte de résultat. Les art. 67 à 69 pour les placements ainsi que les
@@ -2406,19 +2457,6 @@ la SICAV.
 5 Les informations de l’art. 70, al. 5, doivent en outre être publiées dans le compte
 
 global.
-21
-22
-23
-
-RS 951.311
-RS 220
-RS 220
-
-33
-
-951.312
-
-Crédit
 
 Section 2
 
@@ -2437,7 +2475,6 @@ financiers dérivés, métaux précieux, commodities, etc.) et à l’intérieur
 placement, en tenant compte de la politique de placement, en fonction des branches,
 des régions géographiques, des types de valeurs mobilières (art. 67, ch. 1.4), et des
 monnaies.
-
 2 Le montant et le pourcentage de la participation à la fortune totale du placement
 
 collectif doivent être indiqués pour chaque groupe ou sous-groupe.
@@ -2457,7 +2494,7 @@ public;
 
 c.
 
-les valeurs mobilières selon l’art. 70, al. 3 OPCC24;
+les valeurs mobilières selon l’art. 70, al. 3 OPCC32;
 
 d.
 
@@ -2477,13 +2514,17 @@ Inventaire du fonds immobilier
 
 1 L’inventaire comprend au moins les postes suivants:
 
-24
+a.
+32
 
 34
 
-a.
-
 immeubles d’habitation;
+RS 951.311
+
+Ordonnance de la FINMA sur les placements collectifs
+
+951.312
 
 b.
 
@@ -2513,13 +2554,7 @@ h.
 
 parts dans d’autres fonds immobiliers et sociétés d’investissements immobiliers;
 
-RS 951.311
-
-Placements collectifs de capitaux - O de la CFB
-
 i.
-
-951.312
 
 hypothèques et autres prêts garantis par des hypothèques.
 
@@ -2557,7 +2592,6 @@ Liste des achats, des ventes et des autres opérations
 (art. 89, al. 1, let. e, LPCC)
 
 1 Toute modification dans la composition du placement collectif (achats, ventes,
-
 opérations hors bilan, actions gratuites, droits préférentiels de souscription, splits,
 etc.) doit être publiée dans le rapport annuel. Chaque élément de la fortune devra
 être désigné avec précision.
@@ -2573,6 +2607,13 @@ SICAV liées doivent être indiquées séparément.
 
 courant de l’exercice annuel et qui sont remboursés avant la clôture de l’exercice
 annuel doivent être mentionnés avec les conditions de taux et la durée.
+
+35
+
+951.312
+
+Instituts de crédit
+
 5 Les hypothèques et les autres engagements garantis par des hypothèques de même
 
 que les prêts et les crédits qui sont contractés dans le courant de l’exercice annuel et
@@ -2593,11 +2634,6 @@ la fortune nette du fonds au début de l’exercice;
 b.
 
 les distributions;
-35
-
-951.312
-
-Crédit
 
 c.
 
@@ -2640,6 +2676,9 @@ Utilisation du résultat
 1 Le tableau concernant l’utilisation du résultat doit comprendre au moins les postes
 
 suivants:
+
+36
+
 a.
 
 le produit net de l’exercice comptable;
@@ -2664,6 +2703,8 @@ f.
 
 le résultat prévu pour être distribué aux investisseurs;
 
+Ordonnance de la FINMA sur les placements collectifs
+
 g.
 
 le montant prévu pour être réinvesti;
@@ -2671,6 +2712,8 @@ le montant prévu pour être réinvesti;
 h.
 
 le report à nouveau.
+
+951.312
 
 2 La constitution de réserves n’est pas autorisée.
 
@@ -2685,11 +2728,6 @@ prévues dans le règlement.
 2 Les gains en capitaux ne peuvent être distribués que si les conditions suivantes sont
 
 remplies:
-
-36
-
-Placements collectifs de capitaux - O de la CFB
-
 a.
 
 la distribution doit être prévue dans le règlement;
@@ -2701,8 +2739,6 @@ les gains en capitaux doivent être réalisés;
 c.
 
 il ne s’agit pas d’une distribution intermédiaire.
-
-951.312
 
 3 La distribution de gains en capitaux est admise même s’il y a eu des pertes en
 
@@ -2717,7 +2753,7 @@ Art. 79
 
 Publication du prix d’émission, du prix de rachat et de la valeur
 d’inventaire
-(art. 26, al. 3, let. h, 79, 80, 83, al. 4, LPCC et art. 39 OPCC25)
+(art. 26, al. 3, let. h, 79, 80, 83, al. 4, LPCC et art. 39 OPCC33)
 
 1 Le prix d’émission, le prix de rachat et la valeur d’inventaire doivent être publiés
 
@@ -2744,28 +2780,25 @@ tuées doivent être indiqués dans le prospectus.
 5 Lorsque la valeur d’inventaire est publiée, la mention «commissions non compri-
 
 ses» doit y être ajoutée.
-Art. 80
 
-Prospectus simplifié
-(art. 76 LPCC et 107 OPCC26)
+33
 
-1 Les placements collectifs ou leurs compartiments comprenant plusieurs classes de
-
-parts doivent publier pour chaque classe de parts les informations selon l’annexe II
-ch. 3.3 OPCC.
-
-25
-26
-
-RS 951.311
 RS 951.311
 
 37
 
 951.312
+Art. 80
 
-Crédit
+Instituts de crédit
 
+Prospectus simplifié
+(art. 76 LPCC et 107 OPCC34)
+
+1 Les placements collectifs ou leurs compartiments comprenant plusieurs classes de
+
+parts doivent publier pour chaque classe de parts les informations selon l’annexe II
+ch. 3.3 OPCC.
 2 Les placements collectifs à compartiments peuvent publier un prospectus simplifié
 
 séparé pour chaque compartiment. Si tous les compartiments sont décrits dans un
@@ -2799,22 +2832,29 @@ SICAF
 conformément aux dispositions régissant les placements collectifs ouverts.
 2 L’obligation
 
-de consolidation s’effectue selon le CO27. La consolidation peut
+de consolidation s’effectue selon le CO35. La consolidation peut
 s’effectuer selon les standards internationaux reconnus.
 
+34
+35
+
+38
+
+RS 951.311
+RS 220
+
+Ordonnance de la FINMA sur les placements collectifs
+
+951.312
+
 Titre 3
-Chapitre 1
-Section 1
-
-Révision et rapport de révision
-Révision
-Principes
-
+Audit et rapport d’audit
+Chapitre 136 Audit
 Art. 83
 
 Répartition en audit des comptes annuels, audit prudentiel et étendue
 des audits
-(art. 128, al. 5, LPCC)
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers37)38
 
 1 Les audits annuels selon l’art. 128, al. 1, LPCC sont subdivisés en audit des comp-
 
@@ -2823,295 +2863,68 @@ du rapport selon l’art. 104, al. 1, let. a.
 2 S’agissant des fonds immobiliers, les audits visent également les sociétés immobi-
 
 lières dominées par ces derniers.
-27
-
-38
-
-RS 220
-
-Placements collectifs de capitaux - O de la CFB
-
-951.312
-
 3 Lorsque les titulaires d’une autorisation recourent à des filiales conformément à
 
 l’art. 64, celles-ci doivent être comprises dans les audits.
-Art. 84
-
-Normes d’audit
-(art. 128, al. 5, LPCC)
-
-1 L’audit des comptes annuels s’effectue selon des normes d’audit applicables et
-
-généralement reconnues par la profession qui sont adaptées aux principes d’établissement des comptes utilisés par les titulaires d’une autorisation.
-2 L’audit prudentiel s’effectue en particulier conformément aux dispositions de la
-
-présente ordonnance.
-3 Les normes reconnues ainsi que les mesures généralement prises par la profession
-
-en vue de garantir la qualité de l’audit (méthodologie d’audit, contrôles de qualité,
-«second partner review», etc.) sont applicables à l’audit des comptes annuels et à
-l’audit prudentiel.
-Art. 85
-
-Approche de l’audit
-(art. 128, al. 5, LPCC)
-
-1 Les audits découlent d’une approche orientée sur les risques.
-2 L’appréciation des risques comporte une saisie systématique et une analyse des
-
-risques qui sont essentiels pour permettre à l’organe de révision de porter un jugement sur l’objet de l’audit.
-Art. 86
-
-Réglementation détaillée
-(art. 128, al. 5, LPCC)
-
-Les audits sont réglés dans une circulaire de l’autorité de surveillance.
-
-Section 2
-Art. 87
-
-Devoirs d’annonce
-Annonces à l’autorité de surveillance
-(art. 128, al. 4, LPCC)
-
-1 Lorsque
-
-l’organe de révision constate des manquements aux prescriptions de
-l’art. 128, al. 1, LPCC, des irrégularités ou des infractions pénales, il en avertit
-immédiatement l’autorité de surveillance.
-
-2 En cas de manquements ou d’irrégularités de moindre importance, notamment
-
-celles qui ne mettent aucunement en danger la fortune du placement collectif,
-l’organe de révision peut, au lieu d’avertir immédiatement l’autorité de surveillance selon l’art. 128, al. 4, LPCC, fixer un délai raisonnable au titulaire de
-l’autorisation pour rétablir l’ordre légal. La régularisation de tels manquements ou
-irrégularités de moindre importance doit être mentionnée dans le rapport de révision
-détaillé.
-3 Si le délai n’est pas respecté, l’organe de révision en informe l’autorité de surveil-
-
-lance.
-39
-
-951.312
-
-Crédit
-
-Section 3
-
-Objets et but des audits
-
-Art. 88
-
-Audit des comptes annuels
-(art. 128, al. 1 et 5, LPCC)
-
-1 L’audit des comptes annuels a pour objet le compte annuel au sens large.
-2 En outre, l’organe de révision prend position sur l’adéquation de l’organisation et
-
-du contrôle interne lors de l’établissement des clôtures annuelles et clôtures intermédiaires ainsi que sur l’estimation des actifs, des passifs et des opérations hors bilan.
-3 Le but de l’audit des comptes annuels est l’émission d’une attestation d’audit
-
-portant sur la concordance du compte annuel avec les dispositions régissant
-l’établissement des comptes. L’attestation d’audit se base sur les normes d’audit
-appliquées.
-Art. 89
-
-Audit prudentiel
-(art. 14 ss, 20 ss, 54 ss, 128, al. 1 et 5, LPCC)
-
-1 Pour l’audit prudentiel, l’organe de révision vérifie si le titulaire de l’autorisation
-
-respecte les dispositions légales, contractuelles, statutaires et réglementaires
-(art. 128, al. 1, LPCC), notamment les conditions d’autorisation (art. 14 ss LPCC),
-les règles de conduite (art. 20 ss LPCC) et les prescriptions en matière de placement
-(art. 54 ss LPCC).
-2 Le but de l’audit prudentiel est l’émission d’une attestation d’audit portant sur le
-respect des dispositions de l’al. 1.
-
-Section 4
-
-Concept d’audit applicable à l’audit des comptes annuels
-
-(art.128, al. 1 et 5, LPCC)
+Art. 84 à 8939
 
 Art. 90
+
+Concept d’audit applicable à l’audit des comptes annuels40
+
 1 L’audit des comptes annuels du fonds de placement, de la SICAV, de la société en
 
 commandite de placements collectifs et de la SICAF comprend les informations
 exigées par les art. 89, al. 1, let. a à e et h, ainsi que 90 LPCC.
-2 L’audit des comptes annuels de la direction, du gestionnaire ainsi que du représentant est régi par l’art. 728 CO28. L’autorité de surveillance peut prévoir des dérogations pour le représentant.
+2 L’audit des comptes annuels de la direction, du gestionnaire ainsi que du représentant est régi par l’art. 728 CO41. La FINMA peut prévoir des dérogations pour le
+représentant.
 3 Il n’y a pas d’audit des comptes annuels et d’établissement d’un rapport selon la
 
 présente ordonnance pour la banque dépositaire et pour les autres entités qui sont
-libérées d’obtenir une autorisation conformément à l’art. 8 OPCC29.
+libérées d’obtenir une autorisation conformément à l’art. 8 OPCC42.
 
-28
-29
+36
 
+37
+38
+
+39
 40
 
+41
+42
+
+L’intitulé des sections a été supprimé dans tout ce chap. par le ch. I 1 de l’O de la FINMA
+du 20 nov. 2008 sur l’adaptation d’O arrêtées par les autorités à la loi sur la FINMA, avec
+effet au 1er janv. 2009 (RO 2008 5613).
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+Abrogés par le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O arrêtées
+par les autorités à la loi sur la FINMA, avec effet au 1er janv. 2009 (RO 2008 5613).
+Introduit par le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O arrêtées
+par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
 RS 220
 RS 951.311
 
-Placements collectifs de capitaux - O de la CFB
-
-Section 5
-Art. 91
+39
 
 951.312
 
-Concept d’audit applicable à l’audit prudentiel
-Types d’audits
-(art. 128, al. 1 et 5, LPCC)
+Instituts de crédit
 
-Les audits à effectuer dans le cadre des audits prudentiels comprennent:
-a.
-
-les audits orientés sur les risques, destinés à couvrir les risques essentiels
-d’audit;
-
-b.
-
-les audits obligatoires;
-
-c.
-
-les champs d’audit supplémentaires prescrits par l’autorité de surveillance;
-
-d.
-
-les audits approfondis.
-
-Art. 92
-
-Audit des risques essentiels d’audit
-(art. 128, al. 1 et 5, LPCC)
-
-1 Les risques essentiels d’audit sont les faits qui peuvent avoir une influence signifi-
-
-cative sur le jugement de l’organe de révision quant aux résultats de l’audit prudentiel.
-2 L’organe de révision identifie les risques essentiels d’audit en se procurant des
-
-informations complètes sur l’activité et l’environnement du titulaire d’une autorisation, en analysant les risques significatifs pour celui-ci et en identifiant le risque
-inhérent.
-3 Il identifie le risque de contrôle en soumettant le système de contrôle interne, la
-
-gestion des risques et la compliance à des audits orientés processus.
-4 Il identifie le risque combiné par une pondération du risque inhérent avec le risque
-
-de contrôle. La stratégie d’audit est déterminée, pour chaque champ d’audit, sur la
-base du risque combiné.
-Art. 93
-
-Audits obligatoires
-(art. 128, al. 1 et 5, LPCC)
-
-1 Les audits obligatoires garantissent que les champs d’audit essentiels sont exami-
-
-nés chaque année et que les attestations correspondantes peuvent être remises.
-2 La stratégie d’audit est déterminée pour chaque champ d’audit et il est effectué au
-
-moins une revue succincte au sens de l’art. 96, al. 2, let. b.
-3 Les audits obligatoires pour les différents titulaires d’une autorisation sont réglés
-
-par l’autorité de surveillance par voie de circulaire (art. 86).
-
-41
-
-951.312
-Art. 94
-
-Crédit
-
-Champs d’audit supplémentaires prescrits par l’autorité
-de surveillance
-(art. 128, al. 1 et 5, LPCC)
-
-L’autorité de surveillance peut prescrire annuellement des champs d’audit supplémentaires pour un seul ou pour plusieurs titulaires d’une autorisation ou pour une
-catégorie de titulaires d’une autorisation. La stratégie d’audit est déterminée selon
-les instructions de l’autorité de surveillance.
-Art. 95
-
-Audits approfondis
-(art. 128, al. 1 et 5, LPCC)
-
-1 L’organe de révision procède chaque année à un audit approfondi. L’autorité de
-
-surveillance peut accorder des exceptions.
-2 L’audit approfondi permet à l’organe de révision de se faire, sur la base d’un cycle
-
-pluriannuel, une image fiable de la qualité et de l’efficacité des contrôles internes
-qui sont nécessaires notamment au respect des conditions d’autorisation, des règles
-de conduite et des prescriptions en matière de placement.
-3 L’audit approfondi peut couvrir le champ d’audit déterminé par l’autorité de sur-
-
-veillance ou un autre champ d’audit, qui n’a en principe pas été l’objet durant les
-années précédentes, d’un audit au sens de l’art. 96, al. 2, let. a.
-Art. 96
-
-Degré de fiabilité et étendue de l’audit
-(art. 128, al. 1 et 5, LPCC)
-
-1 Le degré de fiabilité des déclarations de l’organe de révision est déterminé par la
-
-nature des procédures d’audit (étendue de l’audit).
-2 Le degré de fiabilité est défini comme suit:
-
-a.
-
-assurance de degré élevé («high assurance»), qui repose sur un audit et
-conduit à une attestation d’audit formulée positivement;
-
-b.
-
-assurance de degré modéré («moderate assurance»), qui repose sur une revue
-succincte («review») et conduit à une attestation d’audit formulée négativement;
-
-c.
-
-assurance de degré faible, qui repose sur un audit de plausibilité et conduit à
-une attestation d’audit formulée négativement avec la mention de l’étendue
-de l’audit «audit de plausibilité»;
-
-d.
-
-aucune assurance («no assurance»), lorsque aucun sondage n’a été effectué.
-
-Section 6
-
-Déroulement de l’audit
-
-Art. 97
-
-Planification de l’audit
-(art. 128, al. 2 et 5, LPCC)
-
-L’organe de révision planifie son activité d’audit en accord avec les normes applicables et généralement reconnues par la profession.
-42
-
-Placements collectifs de capitaux - O de la CFB
-
-Art. 98
-
-951.312
-
-Garantie de procédures d’audit périodiques et complètes
-(art. 128, al. 2 et 5, LPCC)
-
-L’organe de révision s’assure, dans le cadre de sa planification pluriannuelle des
-audits que les titulaires d’une autorisation sont soumis périodiquement à des audits
-dans tous les domaines importants qui ne sont pas couverts par des audits annuels
-obligatoires.
+Art. 91 à 98
 Art. 99
 
-Révision intermédiaire
-(art. 128, al. 1 et 5, LPCC)
+Audit intermédiaire
+(Art. 128, al. 1 et 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers43)44
 
-1 L’organe de révision soumet au moins une fois par année les titulaires d’une auto-
+1 La société d’audit soumet au moins une fois par année les titulaires d’une autorisa-
 
-risation, à l’exception du représentant, à une révision intermédiaire non annoncée
-(art. 128, al. 1, LPCC).
+tion, à l’exception du représentant, à une audit intermédiaire non annoncée (art. 128,
+al. 1, LPCC).
 2 Il examine en particulier:
 
 a.
@@ -3122,9 +2935,9 @@ b.
 
 l’existence des valeurs conservées.
 
-3 Lors de la révision intermédiaire, l’organe de révision examine également, en
+3 Lors de l’audit intermédiaire, la société d’audit examine également, en tenant
 
-tenant compte de l’approche orientée sur les risques:
+compte de l’approche orientée sur les risques:
 a.
 
 le respect des conditions d’autorisation et des conditions d’approbation;
@@ -3146,121 +2959,129 @@ e.
 le flux d’informations régulier entre les titulaires d’une autorisation et leurs
 mandataires.
 
-4 Lorsqu’il ressort de la révision intermédiaire que la situation est régulière, ce point
+4 Lorsqu’il ressort de l’audit intermédiaire que la situation est régulière, ce point doit
 
-doit être mentionné dans le rapport de révision détaillé. Dans le cas contraire,
-l’organe de révision doit informer immédiatement l’autorité de surveillance et lui
-remettre dans un délai de 30 jours un rapport de révision intermédiaire.
+être mentionné dans le rapport d’audit détaillé. Dans le cas contraire, la société
+d’audit doit informer immédiatement la FINMA et lui remettre dans un délai de 30
+jours un rapport d’audit intermédiaire.
 5 En cas de manquements ou d’irrégularités de moindre importance, notamment
 
-celles qui ne mettent aucunement en danger la fortune du placement collectif,
-l’organe de révision peut procéder selon l’art. 87, al. 2 et 3.
-Art. 100
-
-Audits subséquents
-(art. 128, al. 5, LPCC)
-
-1 Si l’organe de révision fixe un délai pour le rétablissement de l’ordre légal, il
-
-procède à un audit après l’écoulement du délai.
-2 S’il ressort de l’audit subséquent que l’irrégularité a été réglée, il en est fait men-
-
-tion dans le rapport de révision détaillé.
-3 Si les mesures nécessaires à la levée de l’irrégularité n’ont pas été mises en œuvre
-
-dans le délai imparti, un rapport concernant les résultats de l’audit subséquent doit
-être remis immédiatement à l’autorité de surveillance.
+ceux qui ne mettent aucunement en danger la fortune du placement collectif, la
+société d’audit peut procéder conformément à l’art. 27, al. 2, de la loi du 22 juin
+2007 sur la surveillance des marchés financiers45 au lieu d’en référer sans délai à la
+FINMA. La régularisation de tels manquements ou irrégularités de moindre importance doit être mentionnée dans le rapport d’audit détaillé. 46
+Art. 100 et 10147
 
 43
+44
 
-951.312
-Art. 101
+45
+46
 
-Crédit
+47
 
-Coordination avec la révision interne du titulaire d’une autorisation
-(art. 128, al. 5, LPCC)
+40
 
-1 Si le titulaire d’une autorisation dispose d’une révision interne, l’organe de révi-
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+RS 956.1
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+Abrogés par le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O arrêtées
+par les autorités à la loi sur la FINMA, avec effet au 1er janv. 2009 (RO 2008 5613).
 
-sion et la révision interne coordonnent leurs activités dans le cadre de la détermination de leurs stratégies d’audit respectives. L’organe de révision répond de l’exécution des audits.
-2 Les rapports de la révision interne doivent être remis à l’organe de révision.
-3 L’organe de révision prend en considération les résultats de ces rapports dans le
-
-cadre de ses propres audits.
-4 Il peut requérir de la révision interne des titulaires d’une autorisation les informa-
-
-tions supplémentaires dont il a besoin pour garantir l’exécution de ses tâches.
-
-Section 7
-
-Collaboration entre les organes de révision
+Ordonnance de la FINMA sur les placements collectifs
 
 Art. 102
 
-Collaboration avec l’organe de révision de la banque dépositaire
-(art. 128, al. 5, LPCC)
+951.312
 
-1 L’organe de révision de la banque dépositaire examine de sa propre initiative si la
+Collaboration avec la société d’audit de la banque dépositaire
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers48)49
+
+1 La société d’audit de la banque dépositaire examine de sa propre initiative si la
 
 banque dépositaire respecte ses obligations conformément à la LPCC, aux ordonnances et au contrat.
-2 Si l’organe de révision de la banque dépositaire constate des manquements dans
+2 Si la société d’audit de la banque dépositaire constate des manquements dans
 
 l’organisation ou le contrôle de la banque dépositaire, des violations de la LPCC, des
 ordonnances, des statuts ou du règlement par la banque dépositaire, par la direction,
 par la SICAV ou leurs mandataires, ou qu’il découvre des indices permettant de
 supposer que leurs organes, leurs mandataires ou des personnes qui leur sont liées,
-ont violé leurs devoirs, notamment celui de loyauté, il en informe immédiatement
-l’autorité de surveillance et l’organe de révision de la direction ou de la SICAV.
-3 L’organe de révision de la banque dépositaire remet, au plus tard trois mois après
+ont violé leurs devoirs, notamment celui de loyauté, il en informe immédiatement la
+FINMA et la société d’audit de la direction ou de la SICAV.
+3 La société d’audit de la banque dépositaire remet, au plus tard trois mois après la
 
-la date de clôture de l’exercice social de la direction ou de la SICAV, à l’autorité de
-surveillance et à l’organe de révision de la direction ou de la SICAV, un rapport
-concernant l’audit prudentiel des placements collectifs; il mentionne les irrégularités
-éventuelles dans le rapport d’audit prudentiel de la banque dépositaire.
-4 L’organe de révision de la direction ou de la SICAV tient compte des résultats de
+date de clôture de l’exercice social de la direction ou de la SICAV, à la FINMA et à
+la société d’audit de la direction ou de la SICAV, un rapport concernant l’audit
+prudentiel des placements collectifs; il mentionne les irrégularités éventuelles dans
+le rapport d’audit prudentiel de la banque dépositaire.
+4 et 5 ...50
 
-ce rapport dans le cadre de ses propres audits.
-5 Il peut requérir de l’organe de révision de la banque dépositaire les informations
-
-supplémentaires dont il a besoin pour garantir l’exécution de ses tâches.
 Art. 103
 
-Collaboration avec l’organe de révision d’autres mandataires
-(art. 126, al. 3 et 4, et 128, al. 5, LPCC)
+Collaboration avec la société d’audit d’autres mandataires
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers51)52
 
-1 Si la SICAV délègue l’administration à une direction qui n’est pas auditée par le
+1 Si la SICAV délègue l’administration à une direction qui n’est pas auditée par la
 
-même organe de révision, les deux organes de révision collaborent étroitement.
-
-44
-
-Placements collectifs de capitaux - O de la CFB
-
-951.312
-
+même société d’audit, les deux organes de révision collaborent étroitement.
 2 Si la direction, la SICAV, la société en commandite de placements collectifs ou la
 
 SICAF mandatent un gestionnaire, les deux organes de révision collaborent.
-3 Pour les audits approfondis selon l’art. 95, l’organe de révision d’une SICAV à
+3 Pour les audits approfondis, la société d’audit d’une SICAV à gestion externe se
 
-gestion externe se base sur les rapports de révision correspondants de l’organe de
-révision de la direction mandatée.
+base sur les rapports d’audit correspondants de la société d’audit de la direction
+mandatée. 53
+
+48
+49
+
+50
+51
+52
+
+53
+
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+Abrogés par le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O arrêtées
+par les autorités à la loi sur la FINMA, avec effet au 1er janv. 2009 (RO 2008 5613).
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+41
+
+951.312
+
+Instituts de crédit
 
 Chapitre 2
 Section 1
+
+Rapports d’audit
+Etablissement du rapport
+
 Art. 104
 
-Rapports de révision
-Etablissement du rapport
 Types de rapports
-(art. 128, al. 3, LPCC)
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers54)55
 
-1 L’organe de révision établit:
+1 La société d’audit établit:
 
 a.
 
-des rapports de révision détaillés portant sur l’audit du titulaire d’une autorisation et l’audit des fonds de placement ainsi que sur les représentants non
+des rapports d’audit détaillés portant sur l’audit du titulaire d’une autorisation et l’audit des fonds de placement ainsi que sur les représentants non
 soumis à une obligation d’autorisation;
 
 b.
@@ -3275,20 +3096,19 @@ timent séparément.
 l’audit prudentiel dans un seul document.
 Art. 105
 
-Rapport de révision détaillé
-(art. 128, al. 3 et 5, LPCC)
+Rapport d’audit détaillé
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers56)57
 
-1 L’organe de révision établit les rapports de révision détaillés dans les six mois qui
+1 La société d’audit établit les rapports d’audit détaillés dans les six mois qui suivent
 
-suivent la date de clôture de l’exercice comptable. L’autorité de surveillance peut,
-pour des raisons particulières, raccourcir ou prolonger ce délai.
-2 Les rapports de révision détaillés de la direction contiennent les fonds de place-
+la date de clôture de l’exercice comptable. La FINMA peut, pour des raisons particulières, raccourcir ou prolonger ce délai.
+2 Les rapports d’audit détaillés de la direction contiennent les fonds de placements
 
-ments qui sont gérés par elle. Si l’exercice comptable de la direction ne correspond
-pas à celui des fonds de placement, les rapports de révision de ces derniers seront
-établis, en tenant compte du délai selon l’al. 1, trimestriellement en complément au
-rapport de révision de la direction.
-3 Les rapports de révision détaillés sont rédigés de façon concise, claire et critique et
+qui sont gérés par elle. Si l’exercice comptable de la direction ne correspond pas à
+celui des fonds de placement, les rapports d’audit de ces derniers seront établis, en
+tenant compte du délai selon l’al. 1, trimestriellement en complément au rapport
+d’audit de la direction.
+3 Les rapports d’audit détaillés sont rédigés de façon concise, claire et critique et
 
 contiennent toutes les constatations essentielles pour les destinataires.
 4 Ils contiennent également les constatations et recommandations essentielles qui ont
@@ -3297,62 +3117,102 @@ contiennent toutes les constatations essentielles pour les destinataires.
 5 Ils doivent être signés:
 
 a.
+54
+55
 
-par le réviseur responsable compétent;
+56
+57
+
+58
+
+42
+
+par l’auditeur58 responsable compétent;
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+Nouvelle expression selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette mod. dans tout le texte.
+
+Ordonnance de la FINMA sur les placements collectifs
 
 b.
 
-par un autre collaborateur de l’organe de révision autorisé à signer.
-
-45
-
 951.312
 
-Crédit
+par un autre collaborateur de la société d’audit autorisé à signer.
 
-6 L’organe de révision remet les rapports de révision détaillés directement à l’organe
+6 La société d’audit remet les rapports d’audit détaillés directement à l’organe res-
 
-responsable selon les dispositions légales, les statuts ou le contrat de société, de la
+ponsable selon les dispositions légales, les statuts ou le contrat de société, de la
 haute direction, de la surveillance et du contrôle du titulaire de l’autorisation ainsi
-qu’à l’autorité de surveillance.
-7 Les rapports de révision détaillés des titulaires de l’autorisation et des fonds de
+qu’à la FINMA.
+7 Les rapports d’audit détaillés des titulaires de l’autorisation et des fonds de place-
 
-placement doivent être mis en circulation parmi les membres de l’organe responsable de la haute direction, de la surveillance et du contrôle. Chaque membre de cet
-organe doit attester par sa signature avoir pris connaissance des rapports. Les rapports de révision doivent être discutés et consignés au procès-verbal lors d’une
-séance de cet organe.
+ment doivent être mis en circulation parmi les membres de l’organe responsable de
+la haute direction, de la surveillance et du contrôle. Chaque membre de cet organe
+doit attester par sa signature avoir pris connaissance des rapports. Les rapports
+d’audit doivent être discutés et consignés au procès-verbal lors d’une séance de cet
+organe.
 Art. 106
 
 Annonces
-(art. 128, al. 5, LPCC)
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers59)60
 
-1 Si les rapports de révision détaillés de la direction ou de la SICAV contiennent des
+1 Si les rapports d’audit détaillés de la direction ou de la SICAV contiennent des
 
-irrégularités en relation avec la gestion des placements collectifs ouverts, l’organe de
-révision porte celles-ci à la connaissance de l’organe de gestion et de l’organe de
-révision de la banque dépositaire concernée.
-2 Si les rapports de révision détaillés du gestionnaire contiennent des irrégularités en
+irrégularités en relation avec la gestion des placements collectifs ouverts, la société
+d’audit porte celles-ci à la connaissance de l’organe de gestion et de la société
+d’audit de la banque dépositaire concernée.
+2 Si les rapports d’audit détaillés du gestionnaire contiennent des irrégularités en
 
-relation avec la gestion des placements collectifs, l’organe de révision porte celles-ci
-à la connaissance de l’organe de gestion et de l’organe de révision des placements
-collectifs concernés et de la direction.
+relation avec la gestion des placements collectifs, la société d’audit porte celles-ci à
+la connaissance de l’organe de gestion et de la société d’audit des placements collectifs concernés et de la direction.
 Art. 107
 
 Rapport abrégé
-(art. 89, al. 1, let. i, et 128, al. 3 et 5, LPCC)
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers61)62
 
-1 L’organe de révision établit les rapports abrégés à temps avant la publication des
+1 La société d’audit établit les rapports abrégés à temps avant la publication des
 
 rapports annuels. Les rapports abrégés sont repris dans les rapports annuels (art. 89,
 al. 1, let. i, LPCC).
 2 Les rapports abrégés doivent être signés:
 
+59
+60
+
+61
+62
+
 a.
 
-par le réviseur responsable compétent;
+par l’auditeur responsable compétent;
 
 b.
 
-par un autre collaborateur de l’organe de révision autorisé à signer.
+par un autre collaborateur de la société d’audit autorisé à signer.
+
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+43
+
+951.312
+
+Instituts de crédit
 
 Section 2
 
@@ -3360,22 +3220,15 @@ Forme et contenu des rapports
 
 Art. 108
 
-Rapport de révision détaillé
-(art. 128, al. 3 et 5, LPCC)
+Rapport d’audit détaillé
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers63)64
 
-La forme et le contenu des rapports de révision détaillés sont réglés en détail dans
-une circulaire de l’autorité de surveillance.
-
-46
-
-Placements collectifs de capitaux - O de la CFB
-
+La forme et le contenu des rapports d’audit détaillés sont réglés en détail dans une
+circulaire de la FINMA.
 Art. 109
 
-951.312
-
 Rapport abrégé
-(art. 89, al. 1, et 128, al. 1, 3 et 5, LPCC)
+(Art. 128, al. 2, LPCC, art. 20 de l’ordonnance sur les audits des marchés financiers65)66
 
 1 Le rapport abrégé se prononce sur le respect des dispositions légales, contractuel-
 
@@ -3383,18 +3236,20 @@ les, statutaires et réglementaires et sur la vérification des informations sel
 al. 1, LPCC, et, s’agissant des fonds immobiliers, selon l’art. 90 LPCC.
 2 S’agissant de la SICAV et de la SICAF, le rapport abrégé peut couvrir aussi
 
-l’établissement du rapport de l’organe de révision du droit de la société anonyme
-selon l’art. 728 CO30.
-3 L’autorité de surveillance peut reconnaître comme valable une attestation standard
+l’établissement du rapport de la société d’audit de la société anonyme selon
+l’art. 728 CO67.68
+3 La FINMA peut reconnaître comme valable une attestation standard de l’asso-
 
-de l’association professionnelle des organes de révision.
+ciation professionnelle des organes de révision. 69
 
 Titre 4
-Art. 110
 
 Collecte de données
+
+Art. 110
+
 Données fixes et variables, documents
-(art. 144, al. 1, LPCC et art. 142 OPCC31)
+(art. 144, al. 1, LPCC et art. 142 OPCC70)
 
 1 Les directions, SICAV, sociétés en commandite de placements collectifs, SICAF et
 
@@ -3403,6 +3258,39 @@ collectifs qu’ils administrent ou représentent, les données fixes et variabl
 2 La forme des annonces et le destinataire sont indiqués dans l’annexe.
 3 La forme des documents à communiquer et le destinataire sont indiqués dans
 l’annexe.
+63
+64
+
+65
+66
+
+67
+68
+
+69
+
+70
+
+44
+
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+RS 956.161
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+RS 220
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+Nouvelle teneur selon le ch. I 1 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+RS 951.311
+
+Ordonnance de la FINMA sur les placements collectifs
 
 Titre 5
 
@@ -3412,7 +3300,9 @@ Art. 111
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 24 janvier 2001 de la CFB sur les fonds de placement32 est abrogée.
+951.312
+
+L’ordonnance du 24 janvier 2001 de la CFB sur les fonds de placement71 est abrogée.
 Art. 112
 
 Dispositions transitoires
@@ -3423,28 +3313,13 @@ ment créés selon l’ancien droit, à l’exception des autres fonds à risque
 des fonds immobiliers. L’approche Commitment I est applicable à ces fonds de
 placement à partir du 1er février 2008 à moins que le contrat du fonds n’ait été
 adapté à l’approche Commitment II ou à l’approche par un modèle.
-
-30
-31
-32
-
-RS 220
-RS 951.311
-[RO 2001 1130, 2005 1449 5217, 2006 3867]
-
-47
-
-951.312
-
-Crédit
-
 2 Les
 
 dispositions de la présente ordonnance concernant la tenue des livres,
-l’évaluation, la présentation des comptes ainsi que la révision et le rapport de
-révision sont applicables pour l’exercice social, respectivement pour l’exercice
-comptable du titulaire d’une autorisation et des fonds de placement qui commence le
-1er janvier 2007 ou ultérieurement.
+l’évaluation, la présentation des comptes ainsi que l’audit et le rapport d’audit sont
+applicables pour l’exercice social, respectivement pour l’exercice comptable du
+titulaire d’une autorisation et des fonds de placement qui commence le 1er janvier
+2007 ou ultérieurement.
 
 3 L’obligation d’annoncer et de remettre des documents selon l’art. 108 est applica-
 
@@ -3455,4 +3330,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 février 2007.
 
-48
+71
+
+[RO 2001 1130, 2005 1449 5217, 2006 3867]
+
+45
+
+951.312
+
+46
+
+Instituts de crédit
