@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127847/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -368,37 +368,41 @@ de l'assurance et du commerce du bétail,
 
 g
 
-de la protection du sol, du droit foncier agricole et du droit en matière de bail à ferme agricole, de
-l'aménagement du territoire et de la construction en zone agricole ainsi que de la réparation des
-dommages causés par les éléments,
+de la direction spécialisée de la protection du sol et de la mise en œuvre de cette dernière dans
+les domaines de l’agriculture et de l’exploitation forestière, [Teneur du 29. 10. 2008]
 
 h
 
-de la conservation de la variété des plantes et des animaux sauvages dans leur milieu naturel,
-[Teneur du 22. 10. 2003]
+du droit foncier agricole, du droit en matière de bail à ferme agricole, de l’aménagement du
+territoire et de la construction en zone agricole ainsi que de la réparation des dommages causés
+par les éléments, [Teneur du 29. 10. 2008]
 
 i
 
-de la protection de la nature, notamment de la protection des espèces et des biotopes, des mises
-sous protection et de la compensation écologique, [Introduite le 22. 10. 2003]
+de la conservation de la variété des plantes et des animaux sauvages dans leur milieu naturel,
+[Anciennes lettres h à n]
 
 k
 
-de la pêche et de la chasse, notamment de la protection et de l'exploitation des effectifs des
-poissons et du gibier ainsi que de la gestion des régales, [Introduite le 22. 10. 2003]
+de la protection de la nature, notamment de la protection des espèces et des biotopes, des mises
+sous protection et de la compensation écologique, [Anciennes lettres h à n]
 
 l
 
-de la régénération des eaux publiques, [Introduite le 22. 10. 2003]
+de la pêche et de la chasse, notamment de la protection et de l'exploitation des effectifs des
+poissons et du gibier ainsi que de la gestion des régales, [Anciennes lettres h à n]
 
-m des tâches de police ayant trait à la protection de la nature, à la pêche et à la chasse, [Introduite
-le 22. 10. 2003]
-
+m de la régénération des eaux publiques, [Anciennes lettres h à n]
 n
 
+des tâches de police ayant trait à la protection de la nature, à la pêche et à la chasse, [Anciennes
+lettres h à n]
+
+o
+
 des activités ayant trait aux finances, à la comptabilité, au personnel, à l'informatique, au contrôle
-de gestion, ainsi que d'autres tâches interoffices relevant de sa compétence. [Introduite le 22. 10.
-2003]
+de gestion, ainsi que d'autres tâches interoffices relevant de sa compétence. [Anciennes lettres h
+à n]
 
 2 Les centres de formation et de vulgarisation en matière d'agriculture et d'économie ménagère rurale
 
@@ -538,9 +542,11 @@ Les actes législatifs suivants sont modifiés:
 152.221.111.1]
 
 2. ordonnance du 24 avril 1985 portant introduction de la législation fédérale sur la protection des
-animaux, [RSB 916.812]
+animaux, [Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB
+916.812]
+
 3. ordonnance du 25 septembre 1985 concernant la Commission des expériences sur animaux.
-[RSB 916.813]
+[Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812]
 
 Art. 14
 Entrée en vigueur
@@ -560,11 +566,11 @@ Modifications
 ROB 97–11; en vigueur dès le 1. 1. 1998
 29.10.1997 O
 ROB 97–104; en vigueur dès le 1. 1. 1998
+
 22.12.1999 O
 ROB 00–10 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat; en vigueur dès le 1. 3. 2000
 20.9.2000 O
 ROB 00–85; en vigueur dès le 1. 12. 2000
-
 21.2.2001 O
 ROB 01–25; en vigueur dès le 1. 5. 2001
 II.
@@ -585,3 +591,6 @@ ROB 07–8; en vigueur dès le 1. 2. 2007
 14.5.2008 O
 ROB 08–60 (II.); O sur l’organisation et les tâches de la Direction de la police et des affaires militaires (O
 d’organisation POM, OO POM); en vigueur dès le 1. 8. 2008
+29.10.2008 O
+ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
+de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009

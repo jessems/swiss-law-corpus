@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127847/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -371,33 +371,43 @@ Tierversicherung und des Viehhandels,
 
 g
 
-des Bodenschutzes, des landwirtschaftlichen Boden- und Pachtrechts, der Raumplanung und
-des Bauens in der Landwirtschaftszone sowie der Entschädigung von Naturschäden,
+der fachlichen Leitung des Bodenschutzes und dessen Umsetzung im land- und
+forstwirtschaftlichen Bereich, [Fassung vom 29. 10. 2008]
 
 h
 
-der Erhaltung der Vielfalt an wild lebenden Pflanzen und Tieren in ihren ursprünglichen
-Lebensräumen, [Fassung vom 22. 10. 2003]
+des landwirtschaftlichen Boden- und Pachtrechts, der Raumplanung und des Bauens in der
+Landwirtschaftszone sowie der Entschädigung von Naturschäden, [Fassung vom 29. 10. 2008]
 
 i
 
-des Naturschutzes wie Artenschutz, Biotopschutz, Unterschutzstellungen und ökologischer
-Ausgleich, [Eingefügt am 22. 10. 2003]
+der Erhaltung der Vielfalt an wild lebenden Pflanzen und Tieren in ihren ursprünglichen
+Lebensräumen, [Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n]
 
 k
 
-der Fischerei und der Jagd, insbesondere des Schutzes, der Hege und der Bewirtschaftung der
-Fisch- und Wildbestände einschliesslich der Verwaltung der Regale, [Eingefügt am 22. 10. 2003]
+des Naturschutzes wie Artenschutz, Biotopschutz, Unterschutzstellungen und ökologischer
+Ausgleich, [Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n]
 
 l
 
-der Renaturierung von öffentlichen Gewässern, [Eingefügt am 22. 10. 2003]
+der Fischerei und der Jagd, insbesondere des Schutzes, der Hege und der Bewirtschaftung der
+Fisch- und Wildbestände einschliesslich der Verwaltung der Regale, [Die Buchstaben i bis o
+entsprechen den bisherigen Buchstaben h bis n]
 
-m der Naturschutz-, Fischerei- und Jagdpolizei, [Eingefügt am 22. 10. 2003]
+m der Renaturierung von öffentlichen Gewässern, [Die Buchstaben i bis o entsprechen den bisherigen
+Buchstaben h bis n]
+
 n
 
+der Naturschutz-, Fischerei- und Jagdpolizei, [Die Buchstaben i bis o entsprechen den bisherigen
+Buchstaben h bis n]
+
+o
+
 des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren
-Querschnittsaufgaben in seinem Zuständigkeitsbereich. [Eingefügt am 22. 10. 2003]
+Querschnittsaufgaben in seinem Zuständigkeitsbereich. [Die Buchstaben i bis o entsprechen den
+bisherigen Buchstaben h bis n]
 
 2 Dem Amt für Landwirtschaft und Natur sind die landwirtschaftlichen und bäuerlich-hauswirtschaftlichen
 
@@ -538,9 +548,10 @@ Folgende Erlasse werden geändert:
 1. Die Verordnung vom 18. November 1992 über die Volkswirtschaftskommission
 [BSG 152.221.111.1] :
 2. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung
-[BSG 916.812]:
+[Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812] :
 3. Verordnung vom 25. September 1985 über die Kommission für Tierversuche
-[BSG 916.813]:
+[Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812] :
+
 Art. 14
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
@@ -553,11 +564,12 @@ Anhang I:
 
 Anhang II
 18.10.1995 V
-BAG 94–93, in Kraft am 1. 1. 1996
+BAG 95–93, in Kraft am 1. 1. 1996
 Änderungen
 11.12.1996 V
 BAG 97–11, in Kraft am 1. 1. 1998
 29.10.1997 V
+
 BAG 97–104, in Kraft am 1. 1. 1998
 22.12.1999 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 00–10, in Kraft am 1. 3. 2000
@@ -565,7 +577,6 @@ BAG 97–104, in Kraft am 1. 1. 1998
 BAG 00–85, in Kraft am 1. 12. 2000
 21.2.2001 V
 BAG 01–25, in Kraft am 1. 5. 2001
-
 Übergangsbestimmung
 Geschäfte, für welche vor dem 1. Januar 2001 Beiträge gestützt auf das Bundesgesetz vom 20. März
 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten [SR 844] zugesprochen wurden,
@@ -581,3 +592,6 @@ BAG 07–8, in Kraft am 1. 2. 2007
 14.5.2008 V
 über die Organisation und die Aufgaben der Polizei- und Militärdirektion, BAG 08–60 (II.), in Kraft am 1. 8.
 2008
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
+Kraft am 1. 1. 2009
