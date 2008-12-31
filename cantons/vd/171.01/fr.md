@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/101218/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2007 (en vigueur)
+Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur le Grand Conseil
@@ -289,18 +289,19 @@ Les députés ne sont pas salariés ; ils reçoivent une indemnité :
 a.
 b.
 c.
-d.
 
 de présence pour leur participation aux séances du Grand Conseil ;
 de présence pour leur participation aux séances du Bureau, des commissions ou à d'autres séances ou
 rencontres officialisées par le Bureau ;
 de déplacement ;
-spéciale lorsqu'ils agissent en tant que président du Grand Conseil, de président de commission, de rapporteur
 
 171.01
 
 L. Grand Conseil
 
+d.
+
+spéciale lorsqu'ils agissent en tant que président du Grand Conseil, de président de commission, de rapporteur
 (de majorité et de minorité) de commissions et de sous-commissions pour la rédaction du rapport ;
 e. de repas et de logement, dans des cas exceptionnels définis par le règlement A ;
 f. dans les cas exceptionnels prévus par le règlement ;
@@ -718,16 +719,16 @@ Réunion des présidents
 1
 Chaque fois qu'il l'estime nécessaire, mais une fois par an au moins, le Bureau réunit la conférence des présidents des
 commissions en matière de gestion et de finances et thématiques pour organiser et coordonner leurs travaux.
-Art. 49
-Présence du Conseil d'Etat
-1
-Les membres du Conseil d'Etat n'assistent aux séances des commissions en matière de gestion et de finances que s'ils y
-sont appelés.
 
 171.01
 
 L. Grand Conseil
 
+Art. 49
+Présence du Conseil d'Etat
+1
+Les membres du Conseil d'Etat n'assistent aux séances des commissions en matière de gestion et de finances que s'ils y
+sont appelés.
 2
 
 A leur demande, ils peuvent être présents lors de la discussion de la gestion, du budget et des comptes de leur
@@ -795,6 +796,10 @@ Grand Conseil leur confie des mandats particuliers dans le cadre de leur mission
 Elles peuvent établir de tels rapports de leur propre initiative dans le cadre de leur mission, après en avoir informé le
 Conseil d'Etat.
 
+171.01
+
+Parlement
+
 Sous-section II
 
 Commission de gestion
@@ -815,11 +820,6 @@ participations de l'Etat;
 – examine le rapport annuel du Conseil d'Etat et vérifie s'il a été tenu compte des observations précédemment
 présentées;
 – exécute les mandats spécifiques que le Grand Conseil lui confie.
-
-171.01
-
-Parlement
-
 Art. 55
 Communication
 1
@@ -875,7 +875,7 @@ Art. 59
 Compétences, constitution et élection
 1
 Les commissions thématiques se voient attribuer en principe le traitement des exposés des motifs et rapports du Conseil
-d'Etat ainsi que les interventions parlementaires pour la prise en considération desquelles une commission doit ¿tre
+d'Etat ainsi que les interventions parlementaires pour la prise en considération desquelles une commission doit être
 désignée. Elles peuvent être consultées par le Conseil d'Etat ou l'un de ses membres, ainsi que par tout organe du
 Parlement.
 2
@@ -892,6 +892,11 @@ mêmes groupes.
 
 Les membres des commissions thématiques peuvent être remplacés par un autre membre de leur groupe. Le règlement
 fixe les modalités du remplacement.
+
+171.01
+
+L. Grand Conseil
+
 5
 
 Les membres du Bureau du Grand Conseil peuvent être membres des commissions thématiques pour autant qu'ils y aient
@@ -908,19 +913,14 @@ La commission thématique en charge des affaires extérieures préavise sur les 
 postulats et les initiatives portant sur les relations extérieures du canton.
 2
 
-3
-
 Elle préavise en particulier :
 a. en matière d'exercice par le canton des droits réservés par les articles 141 et 160 de la Constitution fédérale A;
 b. sur le rapport annuel du Conseil d'Etat sur la politique extérieure du canton.
 
+3
+
 Elle peut être consultée par le Conseil d'Etat ou l'un de ses membres sur tout objet relatif aux relations extérieures du
 canton.
-
-171.01
-
-L. Grand Conseil
-
 Art. 61
 Conclusion de traités et concordats
 1
@@ -996,6 +996,10 @@ b. de deux membres permanents désignés par le Bureau pour cinq ans au début d
 c. du chef du département concerné ou d'un de ses chefs de service;
 d. du secrétaire général du Grand Conseil.
 
+171.01
+
+Parlement
+
 SECTION VII
 
 COMMISSION D'ENQUÊTE PARLEMENTAIRE
@@ -1019,11 +1023,6 @@ Constitution et désignation des membres
 La commission d'enquête est instituée sur requête de vingt députés, après que le Conseil d'Etat aura été entendu, par une
 décision du Grand Conseil qui en définit le mandat. Cette décision nécessite la majorité absolue des membres du Grand
 Conseil.
-
-Parlement
-
-171.01
-
 2
 
 Les membres de la commission sont désignés par le Bureau sur proposition des groupes politiques qui doivent tous être
@@ -1043,15 +1042,14 @@ responsabilités que la commission est chargée d'établir.
 En revanche, l'institution d'une commission d'enquête n'empêche pas le déroulement des autres procédures prévues par la
 loi.
 Art. 71
-Procédure
+Procédure 1
 1
 La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances A, les
 mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
 2
 
-Les dispositions de la loi sur la juridiction et la procédure administratives (LJPA) Brelatives à la récusation, aux mesures
-provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions
-particulières ci-après.
+Les dispositions de la loi sur la procédure administrative Brelatives à la récusation, aux mesures provisionnelles et à
+l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
 3
 
 Il est tenu procès-verbal des opérations conduites par la commission, sous la responsabilité de son président.
@@ -1090,6 +1088,11 @@ susceptibles de faire l'objet de l'enquête.
 
 Sont cependant exclus les documents et les informations se rapportant à une procédure judiciaire ou à une enquête
 administrative ou disciplinaire en cours décidée par l'autorité compétente.
+
+171.01
+
+L. Grand Conseil
+
 Art. 74
 Dispense de témoigner
 1
@@ -1110,11 +1113,6 @@ commission d'enquête, sera puni conformément à l'article 307 du Code pénal s
 
 Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des documents encourra les sanctions prévues à
 l'article 292 du Code pénal suisse.
-
-171.01
-
-L. Grand Conseil
-
 Art. 76
 Secret de fonction
 1
@@ -1186,6 +1184,10 @@ Art. 82
 Convocation, liste des matières
 1
 Le Bureau convoque le Grand Conseil par voie officielle.
+
+171.01
+
+Parlement
 2
 
 Le dernier vendredi de chaque mois, la liste de répartition des matières par commission est publiée.
@@ -1204,18 +1206,14 @@ Ordre du jour
 1
 L'ordre du jour établi par le président est communiqué aux députés avant la séance.
 2
-3
 
 Il peut être modifié par une décision souveraine du Grand Conseil.
+
+3
 
 Un député, soutenu par vingt autres, peut demander l'introduction, dans l'ordre du jour, d'une intervention personnelle; le
 président choisit le moment de la journée pour lequel la parole est donnée au député. Son intervention, d'une durée
 maximale de trois minutes, ne donne pas lieu à un débat.
-
-171.01
-
-Parlement
-
 Art. 85
 Ouverture de la séance
 1
@@ -1294,7 +1292,10 @@ Dans tous les cas, le représentant du Conseil d'Etat doit avoir pu s'exprimer a
 Cette motion d'ordre ne peut émaner que d'un député qui ne s'exprime plus sur le fond. Elle doit être mise immédiatement
 en discussion, et soumise au vote.
 
+171.01
 SECTION II
+
+L. Grand Conseil
 
 PROJETS DE LOIS, DE DÉCRETS ET RAPPORTS
 
@@ -1316,10 +1317,6 @@ faire l'examen et de donner son préavis au Grand Conseil.
 2
 
 En cas d'urgence, le Grand Conseil peut, à une majorité des deux tiers, décider de traiter l'objet séance tenante.
-
-171.01
-
-L. Grand Conseil
 
 Art. 94
 Entrée en matière
@@ -1401,6 +1398,11 @@ présents, est nécessaire lorsque des amendements ou des sous-amendements ont �
 
 Dans ce cas, le vote porte exclusivement sur eux en opposition aux décisions correspondantes du premier débat. Aucun
 nouvel amendement n'est possible.
+
+171.01
+
+Parlement
+
 Art. 102
 Discussion générale - vote définitif - majorités requises
 1
@@ -1418,10 +1420,6 @@ annuelle de plus de 200 000 francs engagée pour dix ans et plus;
 3
 
 L'ordre du jour doit mentionner cette exigence.
-
-171.01
-
-Parlement
 
 SECTION III
 
@@ -1501,6 +1499,11 @@ de la pétition.
 Si l'objet d'une pétition est de nature législative, la commission chargée des pétitions rapporte au Grand Conseil en
 proposant soit de prendre la pétition en considération, totale ou partielle, avec renvoi éventuel à une commission de
 surveillance ou thématique, soit de la classer purement ou simplement.
+
+171.01
+
+L. Grand Conseil
+
 4
 
 Si l'objet d'une pétition est d'une autre nature ou concerne notamment la gestion d'une autorité, cantonale ou communale,
@@ -1524,11 +1527,7 @@ concerné est portée à la connaissance du Grand Conseil dans un délai de troi
 
 Le président du Grand Conseil informe les pétitionnaires des mesures prises ou de la suite donnée à leur pétition prise en
 considération.
-
-171.01
 5
-
-L. Grand Conseil
 
 Une pétition peut être retirée par son auteur, jusqu'à sa prise en considération par le Grand Conseil.
 
@@ -1601,6 +1600,10 @@ députés présents.
 
 Le règlement Afixe les modalités pratiques.
 
+171.01
+
+Parlement
+
 SECTION III
 
 SIMPLE QUESTION
@@ -1631,11 +1634,6 @@ Objet de l'interpellation
 1
 L'interpellation consiste en une demande d'explications adressée au Conseil d'Etat sur un fait du Gouvernement ou de son
 administration.
-
-171.01
-
-Parlement
-
 Art. 116
 Forme de l'interpellation
 1
@@ -1707,6 +1705,11 @@ préaviser sur la prise en considération et le renvoi au Conseil d'Etat. L'alin
 Au terme de la discussion, le Grand Conseil décide soit de la prise en considération immédiate et du renvoi au Conseil
 d'Etat, éventuellement assorti d'un délai, soit du classement de la motion. Si, lors du vote conduisant au classement, vingt
 députés au moins ont soutenu la prise en considération, la motion est transmise à l'examen d'une commission.
+
+171.01
+
+L. Grand Conseil
+
 Art. 121
 Renvoi immédiat à une commission
 1
@@ -1736,11 +1739,6 @@ Transformation en postulat
 1
 Sur proposition d'un député, de la commission ou du Conseil d'Etat, le Grand Conseil peut, jusqu'à sa prise en
 considération, transformer une motion en un postulat.
-
-171.01
-
-L. Grand Conseil
-
 2
 
 Une telle transformation est subordonnée à l'accord de l'auteur de la motion lorsqu'elle précède le renvoi en commission
@@ -1802,6 +1800,11 @@ considération et le renvoi au Conseil d'Etat ou à une commission.
 
 La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette initiative est communiquée à
 tous les députés.
+
+171.01
+
+Parlement
+
 Art. 130
 Commission chargée de l'examen préalable de la prise en considération
 1
@@ -1826,19 +1829,16 @@ que fixe le Grand Conseil. Le projet ne peut cependant pas être transformé en 
 Le Conseil d'Etat peut, en même temps que son préavis, déposer un contre-projet à l'initiative ou proposer des
 amendements.
 3
-4
 
 Le Grand Conseil se prononce définitivement sur le rapport d'une commission.
+
+4
 
 En présence d'un contre-projet du Conseil d'Etat, le Grand Conseil se prononce d'abord sur le principe de l'innovation
 envisagée. S'il l'admet, il choisit ensuite entre le texte de l'initiative et celui du contre-projet. Son choix vaut entrée en
 matière sur le projet retenu. Si ce choix porte sur le contre-projet et que le Conseil d'Etat retire celui-ci par la suite ou que
 celui-ci est, en vote final, refusé par le Grand Conseil, il est alors procédé à un vote d'entrée en matière sur le texte de
 l'initiative.
-
-171.01
-
-Parlement
 5
 
 L'auteur de l'initiative peut toujours le retirer jusqu'à son acceptation définitive. Un autre député, une commission ou un
@@ -1905,7 +1905,10 @@ Elle est portée à l'ordre du jour et mise en discussion avant d'être soumise 
 
 L'article 117 est réservé.
 
+171.01
 Chapitre IX
+
+L. Grand Conseil
 
 Relations entre le Grand Conseil et le Conseil d'Etat
 
@@ -1942,10 +1945,6 @@ Il en informe le président du Grand Conseil, qui inscrit la déclaration à l'o
 3
 
 Le Grand Conseil peut décider d'engager la discussion.
-
-171.01
-
-L. Grand Conseil
 
 Art. 139
 Documents émanant du Conseil d'Etat
@@ -2004,6 +2003,10 @@ réservées au public et aux médias sont évacuées.
 
 Les personnes présentes sont tenues au secret des délibérations; aucune prise de vue ou de son n'est autorisée.
 
+171.01
+
+Parlement
+
 Art. 144
 Remise de documentation
 1
@@ -2036,10 +2039,6 @@ Art. 147
 Séances de commissions
 1
 Les séances des commissions ne sont pas publiques.
-
-171.01
-
-Parlement
 
 Chapitre XI
 
@@ -2101,6 +2100,10 @@ Le Secrétariat général veille à l'organisation et au classement des dossiers
 
 Il prend les dispositions utiles s'agissant des documents confidentiels.
 
+171.01
+
+L. Grand Conseil
+
 Chapitre XII
 
 Elections
@@ -2142,10 +2145,6 @@ au scrutin de liste, mais toujours à la majorité absolue au premier tour, rela
 3
 
 Dans tous les cas, l'élection a lieu séparément pour les juges et les juges suppléants.
-
-171.01
-
-L. Grand Conseil
 
 4
 
@@ -2212,13 +2211,17 @@ posées par l'article 156.
 Si les candidats qui obtiennent la majorité des voix sont plus nombreux qu'il n'y a de sièges vacants, les candidats en
 surnombre qui ont recueilli le moins de voix sont éliminés.
 4
+5
 
 En cas d'égalité des voix, le candidat est tiré au sort.
 
-5
-
 Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut
 avoir lieu à mains levées.
+
+171.01
+
+Parlement
+
 Art. 159
 1
 
@@ -2255,20 +2258,15 @@ Elle est désignée par le Grand Conseil au début de la législature. La désig
 présentation se fait au scrutin de liste, à la majorité absolue au premier tour et relative au second.
 4
 
-5
-
 Le Grand Conseil désigne deux catégories d'experts indépendants avec voix consultative :
 a. quatre experts chargés de préaviser l'élection des juges et les juges suppléants du Tribunal cantonal;
 b. quatre experts chargés de préaviser l'élection des membres de la Cour des comptes.
 
+5
+
 Le choix des experts indépendants repose sur leurs qualifications, qui doivent être propres à assurer que les juges et juges
 suppléants du Tribunal cantonal, d'une part, et les membres de la Cour des comptes, d'autre part, remplissent les conditions
 posées par la loi.
-
-171.01
-
-Parlement
-
 Art. 161
 
 Audition des candidats
@@ -2317,6 +2315,10 @@ Art. 167
 
 La loi du 3 février 1998 sur le Grand Conseil est abrogée.
 
+171.01
+
+L. Grand Conseil
+
 Art. 168
 1
 
@@ -2328,26 +2330,28 @@ Tableau des modifications ( LGC )
 
 171.01
 
-Actes liés
+en vigueur
+Etat au 01.01.2009
 
 Loi sur le Grand Conseil (LGC)
 
 171.01-01
 
-en vigueur
-Etat au 01.07.2007
-
 du 08.05.2007
 
 (RA/FAO 18/22.05.2007)
+
+ev le 01.07.2007
+
+(RA/FAO 03.07.2007)
 
 modif. en
 
 (RA/FAO 11.11.2008)
 
-ev le 01.07.2007
+ev le 01.01.2009
 
-(RA/FAO 03.07.2007)
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -2358,12 +2362,11 @@ Alinéa(s)
 2
 
 En vigueur le
-Inconnue
 
 Etat
 Modification
 
-historique article
+historique
 
 171.01
 
@@ -2455,7 +2458,7 @@ Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS
 
 Art. 71 lien vers article
 Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
-Comm. B : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
 Art. 74 lien vers article
 Comm. A : Actuellement art. 141 et 160 de la Constitution fédérale de la Confédération suisse du 18.04.1999
