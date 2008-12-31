@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.62"
 title: "Reglement über die Ausübung der Fischerei im Murtensee in den Jahren 2007, 2008 und 2009"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24210/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5442"
 format: "pdf"
 ---
@@ -66,8 +66,11 @@ maille au minimum ;
 d) du 1er mars au 31 mai et du 1er décembre au 31 décembre, ce filet ne
 peut pas être tendu à moins de 15 mètres de profondeur.
 Art. 4
+
 c) 29 à 31,9 mm de maille
+
 1 L’usage du filet de fond de 29 à 31,9 mm de maille est soumis aux
+
 restrictions suivantes :
 a) sa hauteur ne peut dépasser 2 mètres ;
 b) du 1er mars au 31 mai et du 15 octobre à la fin de la période de
@@ -191,25 +194,23 @@ d’un seul appât comprenant des hameçons simples, doubles ou triples,
 munis au maximum de 9 branches au total.
 Art. 16
 Hameçons et appâts
-1 L’usage de poissons d’appât vivants n’est autorisé que pour la pêche au
+L’utilisation des poissons d’appât vivants pour la pêche de poissons
+carnassiers est permise uniquement aux pêcheurs professionnels et aux
+détenteurs d’une attestation de compétence.
+2 L’usage de poissons d’appât vivants n’est autorisé que pour la pêche au
 moyen du fil ainsi que pour la pêche à la ligne flottante, plongeante et
 dormante pratiquée depuis une embarcation non mue volontairement. Il
 n’est autorisé qu’à l’intérieur d’une bande de zone riveraine de 300 mètres
 de large.
-2 Les poissons d’appât vivants ne peuvent être fixés à l’hameçon que par la
-bouche.
-3 Il est interdit d’utiliser comme appâts :
+3 Les poissons d’appât vivants doivent être fixés à l’hameçon uniquement
+par la bouche.
+4 Il est interdit d’utiliser comme appâts :
 a) des poissons et des écrevisses appartenant à des espèces étrangères au
 lac de Morat ;
 b) des poissons et des écrevisses partiellement ou entièrement protégés
 selon l’article 26 ;
 c) des œufs de poissons et de batraciens.
-Art. 17
-Gambe
-Une seule gambe peut être utilisée, aux conditions suivantes :
-a) son usage est interdit du 15 avril au 30 juin et du 1er novembre au 31
-décembre ;
-b) elle ne peut être utilisée qu’avec 5 hameçons simples au maximum ;
+1
 
 5
 
@@ -217,6 +218,20 @@ Exercice de la pêche dans le lac de Morat – R intercantonal
 
 923.62
 
+Art. 16a Hameçons munis d’un ardillon
+L’utilisation d’hameçons munis d’un ardillon est interdite ; seuls les
+pêcheurs professionnels et les pêcheurs titulaires d’une attestation de
+compétence peuvent utiliser des hameçons munis d’ardillon pour :
+– la pêche à la gambe ;
+– la pêche à la ligne traînante ;
+– la pêche à la ligne dormante ;
+– la pêche au fil dormant, flottant et au torchon.
+Art. 17
+Gambe
+Une seule gambe peut être utilisée, aux conditions suivantes :
+a) son usage est interdit du 15 avril au 30 juin et du 1er novembre au 31
+décembre ;
+b) elle ne peut être utilisée qu’avec 5 hameçons simples au maximum ;
 c) son usage est interdit à partir d’une embarcation mue volontairement et
 il est interdit d’attacher l’embarcation à une boille ou à un engin de
 pêche ou de s’en approcher à moins de 50 mètres ;
@@ -224,7 +239,7 @@ d) il est interdit de lancer la gambe depuis une embarcation ;
 e) le lest de la gambe ne peut être fixé qu’à l’extrémité de la ligne ou audessus du dernier hameçon.
 Art. 18
 Ligne traînante
-1 Il est permis d’utiliser des lignes traînantes totalisant 8 appâts au
+Il est permis d’utiliser des lignes traînantes totalisant 8 appâts au
 maximum par pêcheur et 16 appâts au maximum par embarcation.
 2 Chaque appât peut être muni au maximum de 5 hameçons simples,
 doubles ou triples. Les hameçons doivent être fixés directement sur
@@ -239,6 +254,14 @@ permis de pêche C ont le droit de naviguer parallèlement à la rive dans la
 zone riveraine intérieure et avec une embarcation portant la signalisation
 prescrite, cela dans le cadre de la pratique de la pêche à la traîne
 uniquement. La vitesse maximale est limitée à 10 km/h.
+1
+
+6
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+923.62
+
 Art. 19
 Autres lignes
 1 Il est permis d’utiliser au maximum 4 lignes parmi les suivantes : ligne
@@ -254,34 +277,45 @@ c) il ne peut servir qu’à la capture de poissons utilisés comme appâts et
 uniquement pour les propres besoins du titulaire de permis de pêche ;
 d) seuls les poissons qui n’appartiennent pas aux espèces citées à l’article
 26 al. 1 peuvent être capturés au moyen du carrelet.
-6
-
-Exercice de la pêche dans le lac de Morat – R intercantonal
-
-923.62
-
 Art. 21
+
 Bouteille à vairons
+
 1 Il est interdit d’utiliser plus de 2 bouteilles à vairons.
 2 La bouteille à vairons ne peut servir qu’à la capture des amorces dont le
+
 pêcheur a personnellement besoin.
 Art. 22
 Filoche ou épuisette
 La filoche ou épuisette ne peut servir qu’à retirer le poisson pêché au
 moyen d’un autre engin.
 Art. 23
+
 Balance à écrevisses
+
 1 Chaque titulaire d’un permis de pêche a le droit d’utiliser 10 balances à
+
 écrevisses.
 2 L’usage de la balance à écrevisses est soumis aux restrictions suivantes :
+
 a) son diamètre ne doit pas dépasser 30 centimètres ;
 b) elle ne peut être posée que jusqu’à une profondeur maximale de 5
 mètres ;
 c) elle doit demeurer sous le contrôle visuel du pêcheur.
 Art. 24
+
 Obligation de relever les engins
+
 1 Les titulaires de permis sont tenus de relever leurs engins de pêche dans
+
 les vingt-quatre heures s’il s’agit d’un engin autre qu’une nasse, tendu ou
+
+7
+
+923.62
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
 posé à moins de 20 mètres de profondeur dans la période du 1er mai au 30
 septembre.
 2 En cas de mauvais temps prolongé, les gardes-pêche peuvent autoriser
@@ -297,13 +331,6 @@ centimètres au moins ;
 b) les insignes qui marquent les extrémités d’un même filet ou d’une
 même couble de filets doivent être de même type (boille ou drapeau) et
 de même couleur ;
-
-7
-
-923.62
-
-Exercice de la pêche dans le lac de Morat – R intercantonal
-
 c) chaque nasse et chaque fil flottant autre que le torchon doit être muni
 d’une boille de 10 litres au minimum ; chaque insigne de nasse doit
 être marqué de manière bien visible de la lettre majuscule « N » ;
@@ -316,14 +343,17 @@ si ces deux premiers mètres sont remplacés par une corde.
 CHAPITRE 3
 Mesures de protection des poissons et écrevisses
 Art. 26
+
 Longueurs minimales et périodes de protection
+
 1 Aucun poisson ne peut être pêché pendant la période de sa protection ou
+
 s’il n’atteint pas la longueur minimale suivante, mesurée du bout du
 museau à l’extrémité de la nageoire caudale normalement déployée :
+Période de protection
+
 Longueur
 minimale
-
-Période de protection
 
 Truite
 
@@ -342,6 +372,11 @@ Brochet
 du 15 mars au 15 avril
 
 45 cm
+8
+
+923.62
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
 
 Silure
 
@@ -394,27 +429,29 @@ d’interdiction de pêche
 
 31 décembre 2009
 
-8
-
-Exercice de la pêche dans le lac de Morat – R intercantonal
-
-923.62
-
 3 La capture de la bouvière et des écrevisses, à l’exception de l’écrevisse
 
 américaine (Orconectes limosus) et de l’écrevisse à pattes grêles (Astacus
 leptodactylus), est interdite.
 4 Les poissons protégés ou qui n’atteignent pas la taille prescrite à l’alinéa
-1 doivent être immédiatement et soigneusement remis à l’eau, à
-l’exception des corégones et des perches capturés au moyen de filets ou de
-nasses qui peuvent être conservés.
+1, qui sont jugés non viables par le pêcheur, doivent être immédiatement
+mis à mort et remis à l’eau. S’ils sont jugés viables, ils ne doivent pas être
+mis à mort et doivent être remis immédiatement à l’eau, à l’exception des
+corégones et des perches capturés au moyen de filets ou de nasses qui
+peuvent être conservés.
 5 Les écrevisses pêchées dans le lac de Morat ne peuvent pas être
 transportées vivantes hors du plan d’eau.
 Art. 27
+
 Heures de pêche
+
 1 La pêche est autorisée pendant les heures suivantes :
-– durant l’heure d’été : de 4 à 22 heures ;
-– durant l’heure d’hiver : de 6 à 19 heures.
+
+–
+–
+
+durant l’heure d’été : de 4 à 22 heures ;
+durant l’heure d’hiver : de 6 à 19 heures.
 2 Une demi-heure avant l’ouverture de la pêche, il est permis de circuler
 sur le lac avec des engins de pêche secs.
 3 Une demi-heure après la fermeture de la pêche, il est interdit de se
@@ -422,14 +459,47 @@ trouver sur le lac avec des engins de pêche ou avec du poisson.
 4 Il est interdit de tendre ou de poser des engins de pêche le jour qui
 précède leur période d’interdiction et de les lever le jour qui suit une telle
 période.
+
+9
+
+Exercice de la pêche dans le lac de Morat – R intercantonal
+
+923.62
+
 Art. 28
-Contrôle du poisson pêché
-Les poissons capturés à partir d’une embarcation ne doivent pas, tant et
+Contrôle et détention du poisson pêché
+1 La capture des poissons et des écrevisses doit être effectuée avec
+ménagement.
+2 Les poissons destinés à la consommation doivent être mis à mort sans
+tarder. Toutefois, les pêcheurs professionnels et les pêcheurs titulaires
+d’une attestation de compétence, au sens de l’article 5a de l’ordonnance du
+24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP), peuvent
+stocker pour une courte durée des poissons vivants ; ces poissons ne
+doivent pas souffrir du fait du stockage.
+3 Par courte durée, on entend, en principe, jusqu’à la fin de la journée de
+pêche. Des exceptions sont possibles pour les poissons qui sentent la vase
+(carpes et autres cyprinidés en été).
+4 Les poissons blessés ne doivent pas être détenus vivants.
+5 Les poissons capturés par les pêcheurs professionnels, dont la mise à
+mort immédiate n’est pas possible en raison des conditions
+météorologiques défavorables ou de la masse de poissons capturés,
+peuvent être transportés sur de la glace et doivent être mis à mort dès que
+possible, mais au plus tard après le retour dans l’entreprise.
+6 Les poissons capturés à partir d’une embarcation ne doivent pas, tant et
 aussi longtemps qu’ils s’y trouvent, être mutilés d’une manière ne
 permettant plus de déterminer leur taille ou leur nombre.
+7 Il est interdit de remettre à l’eau un poisson qui a été stocké.
+8 Les prescriptions des alinéas 2 à 4 ne sont pas applicables pour les
+poissons d’appât vivants.
+9 La mise à mort des poissons et des écrevisses doit être effectuée
+conformément aux exigences de l’ordonnance fédérale du 23 avril 2008
+sur la protection des animaux (OPAn) (art. 177ss).
 Art. 29
+
 Nombre maximal de poissons capturés
+
 1 Le titulaire du permis de pêche de loisir, ainsi que la personne pratiquant
+
 un mode de pêche non soumis au régime des permis, ne peut capturer plus
 de 80 perches par jour et 1500 perches par année civile.
 2 Le titulaire de permis de pêche de loisir, ainsi que la personne pratiquant
@@ -438,8 +508,7 @@ jour plus de :
 – 5 brochets,
 – 5 sandres,
 – 10 corégones,
-
-9
+10
 
 Exercice de la pêche dans le lac de Morat – R intercantonal
 
@@ -474,8 +543,11 @@ c) dans un rayon de 300 mètres de l’embouchure de la Broye, du
 Chandon et du ruisseau de Löwenberg, pendant la période de
 protection de la truite.
 Art. 31
+
 Autres restrictions
+
 1 Il est interdit de pêcher :
+
 a) des môles et des embarcadères, lors du départ ou de l’arrivée d’un
 bateau assurant un service public ;
 b) à moins de 30 mètres des établissements de bains publics ouverts.
@@ -484,7 +556,7 @@ a) de lancer des lignes ou de pêcher au moyen d’une ligne au lancer ;
 b) de tendre des filets et de poser des nasses de manière à gêner la
 navigation ou à mettre en danger les bateaux et leurs occupants.
 
-10
+11
 
 923.62
 
@@ -564,7 +636,8 @@ mailles fermées
 33
 
 2,3
-11
+
+12
 
 923.62
 
@@ -606,7 +679,7 @@ Exercice de la pêche dans le lac de Morat – R intercantonal
 
 2,3
 
-12
+13
 
 923.62
 
@@ -676,4 +749,4 @@ mailles fermées
 
 5,0
 
-13
+14
