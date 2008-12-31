@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.11"
 title: "Loi d'impôt"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47958/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/47964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9034"
 format: "pdf"
 ---
@@ -65,18 +65,18 @@ dans le Canton.
 
 Allégements
 
-Art. 4 Lorsque le revenu, la fortune, le bénéfice ou le capital d'un
+Art. 452) Lorsque le revenu, la fortune, le bénéfice ou le capital d'un
 contribuable sont également imposés à l'étranger, le Département des
-Finances20), après avoir entendu les communes touchées, peut accorder des
-allégements fiscaux si des intérêts importants de l'économie jurassienne le
-justifient.
+Finances peut accorder des allégements fiscaux si des intérêts importants de
+l'économie jurassienne le justifient.
 
 Privilège fiscal
 
 1
 Art. 5
 Le Gouvernement peut accorder un privilège fiscal à une
-entreprise39) :
+39)
+entreprise :
 
 a)
 
@@ -87,7 +87,8 @@ d'aménagement local ou régional;
 c) lorsque, dans l'intérêt de l'économie jurassienne, il s'agit de faciliter la
 transformation, la modification des structures, la fusion ou la scission
 d'entreprises;
-d)28) lorsque la modification importante de l'activité de l'entreprise peut être
+28)
+d) lorsque la modification importante de l'activité de l'entreprise peut être
 assimilée à une fondation nouvelle.
 2
 
@@ -219,16 +220,11 @@ h)
 Lorsque la prestation est versée à un tiers, celui-ci est assujetti à l'impôt en
 lieu et place de la personne concernée.
 
-Membres et
-représentants
-des missions
-diplomatiques
+Exemption52)
 
-Art. 9a28) 1 Les membres des missions diplomatiques et des représentations
-consulaires accréditées auprès de la Confédération, ainsi que les membres
-des organisations internationales établies en Suisse et des missions
-représentées auprès d'elles, sont exemptés des impôts dans la mesure où le
-droit fédéral le prévoit.
+Art. 9a28) 1 Les personnes bénéficiaires d'exemptions fiscales visées à
+l'article 2, alinéa 2, de la loi fédérale du 22 juin 2007 sur l'Etat hôte (LEH)53)
+sont exemptées des impôts dans la mesure où le droit fédéral le prévoit.52)
 2
 
 Etendue
@@ -248,6 +244,7 @@ fortune qui s'y trouve située doivent pour le moins y être imposés.
 Les règles du droit fédéral relatives à l'interdiction de la double imposition
 intercantonale s'appliquent aux relations intercantonales et internationales,
 sous réserve des traités de double imposition.
+
 4
 
 641.11
@@ -426,6 +423,27 @@ comptabilité en bonne et due forme.22)
 
 641.11
 
+c) Imposition
+partielle des
+revenus produits
+par des
+participations de
+la fortune
+commerciale
+
+Art. 16b54) 1 Les dividendes, les parts de bénéfice, l'excédent de liquidation et
+tous autres avantages appréciables en argent provenant d'actions, de parts à
+des sociétés à responsabilité limitée, de parts à des sociétés coopératives et
+de bons de participation ainsi que les bénéfices provenant de l'aliénation de
+tels droits de participation sont imposables, après déduction des charges
+imputables, à hauteur de 50 %, lorsque ces droits de participation équivalent
+à 10 % au moins du capital-actions ou du capital social d'une société de
+capitaux ou d'une société coopérative.
+2
+
+L'imposition partielle n'est accordée sur les bénéfices d'aliénation que si les
+droits de participation sont restés propriété du contribuable ou de l'entreprise
+de personnes pendant un an au moins.
 Restructurations
 
 Art. 1741) 1 Les réserves latentes d'une entreprise de personnes (entreprise
@@ -462,6 +480,11 @@ restructuration, des droits de participation ou des droits de sociétariat sont
 aliénés à un prix supérieur à la valeur fiscalement déterminante du capital
 propre transféré; la personne morale peut en ce cas faire valoir les réserves
 latentes correspondantes imposées comme bénéfice.
+
+8
+
+641.11
+
 Rendement de la
 fortune
 a) Fortune
@@ -482,46 +505,94 @@ prestation est exonérée;
 abis)23) les revenus résultant de l'aliénation ou du remboursement d'obligations
 à intérêt unique prédominant (obligations à intérêt global, obligations à
 coupon zéro) qui échoient au porteur;
-
-8
-
-641.11
-b)27)
-
-c)22)
-d)
-e)
-f)
-
+27)52)
+b)
 les dividendes, les parts de bénéfice, l'excédent de liquidation et tous
-autres avantages appréciables en argent provenant de participations
-de tout genre, y compris l'attribution d'actions gratuites, ainsi que
-l'augmentation de la valeur nominale et la libération d'actions au
-moyen de fonds de la société; lorsque les droits de participation sont
-vendus conformément à l'article 4a de la loi fédérale du 13 octobre
-1965 sur l'impôt anticipé (LIA)5), à la société de capitaux ou à la société
-coopérative qui les a émis, l'excédent de liquidation est considéré
-comme étant réalisé dans l'année pendant laquelle la créance de
-l'impôt anticipé prend naissance (art. 12, al. 1 et 1bis, LIA);
+les autres avantages appréciables en argent provenant de
+participations de tout genre, y compris l'attribution d'actions gratuites,
+ainsi que l'augmentation gratuite de la valeur nominale et la libération
+d'actions au moyen de fonds de la société; lorsque les droits de
+participation sont vendus conformément à l'article 4a de la loi fédérale
+du 13 octobre 1965 sur l'impôt anticipé (LIA)5), à la société de capitaux
+ou à la société coopérative qui les a émis, l'excédent de liquidation est
+considéré comme étant réalisé dans l'année pendant laquelle la
+créance de l'impôt anticipé prend naissance (art. 12, al. 1 et 1bis, LIA);
+l'alinéa 2bis est réservé;
+22)
+c)
 les revenus provenant de la location, de l'affermage et de l'usufruit de
 biens mobiliers;
+d)
 les revenus réalisés par l'octroi ou la jouissance de droits de toute
 nature;
+e)
 les revenus de biens immatériels;
-le rendement des parts de fonds de placement, dans la mesure où
-l'ensemble des revenus du fonds excède les rendements de ses
-immeubles en propriété directe.
-
+52)
+f)
+le rendement des parts de placements collectifs de capitaux qui
+possèdent des immeubles en propriété directe, dans la mesure où
+l'ensemble des revenus du placement excède le rendements de ces
+immeubles.
 2
 
 Est considérée comme intérêt d'un avoir ou rendement d'une participation
 toute prestation appréciable en argent qui n'a pas le caractère juridique d'un
 remboursement du capital ou de la part sociale.
+
+9
+
+641.11
+
+2bis
+
+Les dividendes, les parts de bénéfice, l'excédent de liquidation et tous
+autres avantages appréciables en argent provenant d'actions, de parts à des
+sociétés à responsabilité limitée, de parts à des sociétés coopératives et de
+bons de participation (y compris les actions gratuites, les augmentations
+gratuites de la valeur nominale, etc.), sont imposables à hauteur de 60 %
+lorsque ces droits de participation équivalent à 10 % au moins du capitalactions ou du capital social d'une société de capitaux ou d'une société
+coopérative.54)
 3
 
 Le produit de l'aliénation des droits de souscription ne constitue pas un
 rendement de la fortune mobilière lorsque les droits patrimoniaux font partie
 de la fortune privée du contribuable.28)
+
+Cas particuliers
+
+Art. 18a54) 1 Sont également considérés comme rendement de la fortune
+mobilière au sens de l'article 18, alinéa 1, lettre b :
+a) le produit de la vente d'une participation d'au moins 20 % au capitalactions ou au capital social d'une société de capitaux ou d'une société
+coopérative représentant un transfert de la fortune privée à la fortune
+commerciale d'une autre personne physique ou d'une personne morale,
+pour autant que la substance non nécessaire à l'exploitation, existante et
+susceptible d'être distribuée au sens du droit commercial au moment de la
+vente, soit distribuée dans les cinq ans avec la participation du vendeur; il
+en va de même lorsque plusieurs participants procèdent en commun à la
+vente d'une telle participation ou que plusieurs participations représentant
+ensemble au moins 20 % sont vendues dans les cinq ans; si la substance
+ou une part de celle-ci est distribuée, le vendeur est, le cas échéant,
+imposé ultérieurement en procédure de rappel d'impôt au sens des articles
+173 à 175;
+b) le produit du transfert d'une participation d'au moins 5 % au capital-actions
+ou au capital social d'une société de capitaux ou d'une société coopérative
+représentant un transfert de la fortune privée à la fortune commerciale
+d'une entreprise de personnes ou d'une personne morale dans laquelle le
+vendeur ou la personne qui effectue l'apport détient une participation d'au
+moins 50 % au capital après le transfert, dans la mesure où le total de la
+contre-prestation reçue est supérieur à la valeur nominale de la
+participation transférée; il en va de même lorsque plusieurs participants
+effectuent le transfert en commun.
+2
+
+Il y a participation au sens de l'alinéa 1, lettre a, lorsque le vendeur sait ou
+devait savoir que des fonds seraient prélevés de la société pour en financer le
+prix d'achat et qu'ils ne lui seraient pas rendus.
+
+10
+
+641.11
+
 b) Fortune
 immobilière
 
@@ -547,11 +618,6 @@ Dans les limites autorisées par le droit fédéral, la valeur locative de
 l'immeuble affecté à l'usage personnel du propriétaire est fixée de manière
 modérée par rapport aux loyers du marché, afin d'encourager l'accès à la
 propriété et la prévoyance individuelle.17)
-
-9
-
-641.11
-
 2
 
 Le Parlement fixe dans un arrêté la valeur locative en fonction de la valeur
@@ -583,9 +649,6 @@ cotisations.
 Sont notamment considérées comme revenus provenant d'institutions de
 prévoyance professionnelle les prestations des caisses de prévoyance, des
 assurances d'épargne et de groupe ainsi que des polices de libre-passage.28)
-
-Autres revenus
-
 2
 
 …24)
@@ -593,6 +656,12 @@ Autres revenus
 3
 
 Les articles 14, lettre d, 36 et 37 sont réservés.
+
+11
+
+641.11
+
+Autres revenus
 
 Art. 22 Sont également imposables :
 a)
@@ -614,17 +683,11 @@ divorcé ou séparé judiciairement ou de fait, ainsi que les contributions
 d'entretien obtenues par l'un des parents pour les enfants sur lesquels
 il exerce l'autorité parentale;
 f)
-la différence en faveur du débirentier entre la valeur totale de la
-prestation périodique fournie par lui et la contre-prestation qu'il a reçue;
+…55)
 23)27)
 g)
 les gains de loterie et d'autres institutions semblables, selon
 l'article 37a.
-
-10
-
-641.11
-
 SECTION 2 : Détermination du revenu net
 Activité lucrative
 dépendante
@@ -648,6 +711,7 @@ les autres frais indispensables à l'exercice de la profession.
 
 Une ordonnance du Gouvernement règle les dispositions de détail relatives
 à l'évaluation de ces frais.
+
 b) Déductions
 forfaitaires
 
@@ -657,15 +721,19 @@ a)22)
 b)
 c)
 
-Activité lucrative
-indépendante
-a) En général
-
 20 % par les contribuables qui exercent une activité principale, mais au
 maximum 3 500 francs*;
 20 %, mais au maximum 1 500 francs*, par les contribuables qui
 exercent à titre principal une activité lucrative indépendante;
 …24)
+
+12
+
+641.11
+
+Activité lucrative
+indépendante
+a) En général
 
 Art. 25 1 Les frais liés à une activité lucrative indépendante, justifiés par
 l'usage commercial ou professionnel, sont déductibles.
@@ -693,11 +761,6 @@ participations visées à l'article 16, alinéa 2bis.
 
 Les commissions occultes, au sens du droit pénal suisse, versées à des
 agents publics suisses ou étrangers, ne sont pas déductibles.28)
-
-11
-
-641.11
-
 b) Amortissements
 
 Art. 26 1 Les amortissements qui traduisent la diminution de valeur d'actifs
@@ -728,6 +791,11 @@ Le Gouvernement édicte les dispositions d'application nécessaires.
 Art. 27 1 Des provisions peuvent être constituées pour les engagements d'un
 montant encore indéterminé ainsi que pour les risques de pertes imminentes
 qui existent au terme de l'exercice.
+
+13
+
+641.11
+
 1bis
 
 Sont assimilés aux provisions les futurs mandats de recherche et de
@@ -750,23 +818,20 @@ l'exploitation, sont remplacés par des éléments qui remplissent la même
 fonction dans l'entreprise, les réserves latentes sur ces biens peuvent être
 reportées sur les éléments acquis en remploi; le report de réserves latentes
 sur des actifs situés hors de Suisse est exclu.27)
-
-12
-
-641.11
-
 2
 
 Lorsque le remploi n'intervient pas durant le même exercice, une provision
 correspondant aux réserves latentes peut être constituée; elle doit être
 dissoute et affectée à l'amortissement de l'élément acquis en remploi, ou
 portée au crédit du compte de pertes et profits, dans un délai raisonnable.
+
 3
 
 Seuls les biens meubles immobilisés, directement utiles à une entreprise,
 sont considérés comme nécessaires à l'exploitation; n'en font pas partie,
 notamment, les biens qui ne sont utiles à l'entreprise que par leur valeur de
 placement ou leur rendement.
+
 e) Déduction des
 pertes
 
@@ -778,6 +843,7 @@ du calcul du revenu imposable de ces années.27)
 Les pertes des exercices antérieurs qui n'ont pas encore été déduites du
 revenu peuvent être portées en diminution des prestations de tiers destinées
 à équilibrer un bilan déficitaire dans le cadre d'un assainissement.
+
 3
 
 Les pertes qui résultent de l'aliénation d'immeubles faisant partie de la
@@ -788,6 +854,11 @@ Fortune privée
 Art. 30 1 Les frais que nécessite l'administration de la fortune mobilière ainsi
 que les impôts à la source étrangers qui ne peuvent être ni remboursés ni
 imputés sont déductibles.22)
+
+14
+
+641.11
+
 2
 
 Les frais d'entretien, les primes d'assurances, la taxe immobilière et les frais
@@ -806,25 +877,16 @@ pour la part qui excède les subventions touchées.23)
 En lieu et place du montant effectif des frais d'entretien et d'administration
 ainsi que des primes d'assurances relatifs aux immeubles privés, le
 contribuable peut faire valoir une déduction forfaitaire.
-
-13
-
-641.11
-
 4
 
 Le Gouvernement édicte les dispositions d'application nécessaires. Il fixe en
 particulier le taux de la déduction forfaitaire et peut prescrire que le passage,
 pour un même contribuable, de la déduction des frais effectifs à celle du forfait
 n'est pas admis.
-
 Déductions
 générales
 a) Prévoyance,
 assurances
-
-b) Autres
-déductions
 
 Art. 31 Le contribuable peut déduire :
 a)41) les montants, primes et cotisations légaux, statutaires, réglementaires
@@ -849,26 +911,25 @@ francs* lorsque le contribuable ou l'un des conjoints vivant en ménage
 commun ne verse pas de cotisations selon les lettres a et b; si cette
 condition est remplie par les deux conjoints, la déduction est de 1 000
 francs*.
+
+15
+
+641.11
+
+b) Autres
+déductions
+
 Art. 32 1 Sont également déductibles :
-a)27)
-
-b)27)
-c)27)
-
-les intérêts passifs privés échus à concurrence du rendement
-imposable de la fortune au sens des articles 18 et 19, augmenté d'un
-montant de 50 000 francs et pour autant qu'ils ne constituent pas des
-frais d'investissement;
-les charges durables et 40 % des rentes viagères versées par le
+a)27)52) les intérêts passifs privés échus à concurrence du rendement
+imposable de la fortune au sens des articles 18, 18a et 19, augmenté
+d'un montant de 50 000 francs et pour autant qu'ils ne constituent pas
+des frais d'investissement;
+b)27) les charges durables et 40 % des rentes viagères versées par le
 débirentier;
-la pension alimentaire versée au conjoint divorcé, séparé
+c)27) la pension alimentaire versée au conjoint divorcé, séparé
 judiciairement ou de fait, ainsi que les contributions d'entretien versées
 à l'un des parents pour les enfants sur lesquels il exerce l'autorité
 parentale;
-
-14
-
-641.11
 d)27)41) les dons en espèces et sous forme d’autres valeurs patrimoniales en
 faveur de personnes morales dont le siège est en Suisse et qui sont
 exonérées de l’impôt en raison de leurs buts de service public ou
@@ -883,12 +944,14 @@ paroisses ou à des institutions soutenues dans une mesure essentielle
 par l'Etat ou les communes; le Gouvernement édicte les prescriptions
 d’application nécessaires;
 23)41)
-e)
 les frais provoqués par la maladie ou les accidents du contribuable ou
+e)
 d’une personne à l’entretien de laquelle il subvient, lorsque le
 contribuable supporte lui-même ces frais, pour la part qui excède 5 %
 du revenu net (art. 33);
-f)43) les frais liés au handicap du contribuable ou d’une personne à
+43)
+f)
+les frais liés au handicap du contribuable ou d’une personne à
 l’entretien de laquelle il subvient, lorsque le contribuable ou cette
 personne est handicapé au sens de la loi fédérale sur l’élimination des
 inégalités frappant les personnes handicapées (Loi sur l'égalité pour
@@ -905,6 +968,10 @@ entreprise.
 
 …29)
 
+16
+
+641.11
+
 SECTION 3 : Détermination du revenu imposable
 Principe
 
@@ -915,28 +982,21 @@ Déductions
 personnelles
 
 Art. 34 1 Les déductions personnelles suivantes sont octroyées :
-a)
 …24)
-27)
-b)
 1 500 francs* pour les personnes veuves, divorcées ou séparées qui
 tiennent ménage indépendant sans enfant à charge;
 c)
 3 000 francs* pour les contribuables qui font un apprentissage ou des
 études à titre principal;
-
-15
-
-641.11
-d)36)
-
-4 500 francs* pour chaque enfant jusqu'à 18 ans révolus ou qui fait un
+36)52)
+d)
+5 400 francs* pour chaque enfant jusqu'à 18 ans révolus ou qui fait un
 apprentissage ou des études, à l'entretien duquel le contribuable
 pourvoit dans une mesure prépondérante; ce montant est porté à
-5 000 francs* par enfant à partir de trois enfants à charge;
+6 000 francs* par enfant à partir de trois enfants à charge;
 bis)28)
-d
 3 000 francs* au maximum pour chaque enfant qui, à la fin de la
+d
 période fiscale, n'a pas 15 ans révolus et pour lequel une déduction
 selon la lettre d est octroyée, lorsque des frais de garde sont supportés
 parce que :
@@ -948,25 +1008,33 @@ octroyée que s'ils exercent tous deux une activité lucrative.
 Cette déduction peut également être revendiquée par les contribuables
 qui supportent des frais de garde en raison d'une maladie grave ou de
 leur invalidité;
-27)
-e)
-un supplément de 5 500 francs* au maximum pour chaque enfant qui
+e)27) un supplément de 5 500 francs* au maximum pour chaque enfant qui
 est instruit hors du domicile familial et prend chambre et pension à
 l'extérieur; le supplément est de 2 300 francs* au maximum si l'enfant
 doit prendre au-dehors uniquement un repas principal par jour
 ouvrable; il est de 1 500 francs* au maximum si n'interviennent que des
 frais de déplacement, pour autant que ceux-ci s'élèvent à 490 francs*
 au moins;
-f)27) 1 800 francs* pour les contributions à l'entretien d'une personne
+27)
+1 800 francs* pour les contributions à l'entretien d'une personne
+f)
 nécessiteuse, partiellement ou totalement incapable d'exercer une
 activité lucrative, à condition que l'aide du contribuable atteigne au
 moins le montant de la déduction; cette déduction n'est accordée ni
 aux enfants pour lesquels la déduction mentionnée sous lettre d est
 accordée ni au conjoint qui donne droit à la déduction mentionnée sous
 lettre g;
-27)
+a)
+b)27)
+
+17
+
+641.11
+g)27)
+
+h)28)
+
 7 700 francs* lorsque le contribuable ou son conjoint est infirme ou a
-g)
 atteint l'âge donnant droit au versement d'une rente simple de
 l'assurance-vieillesse, pour autant que le revenu net diminué des
 autres déductions n'excède pas 32 000 francs* pour les contribuables
@@ -975,7 +1043,7 @@ cette déduction est portée à 8 900 francs* quand les deux époux sont
 infirmes ou ont atteint l'âge donnant droit à la rente précitée; elle se
 réduit de 1 100 francs* par tranche de 1 100 francs* dépassant les
 limites de revenu fixées;
-h)28) 2 000 francs* aux personnes veuves, divorcées, séparées ou
+2 000 francs* aux personnes veuves, divorcées, séparées ou
 célibataires qui exercent une activité lucrative et tiennent ménage
 indépendant avec leurs enfants à charge; en cas d'exercice commun
 de l'autorité parentale et pour autant qu'aucune contribution d'entretien
@@ -983,9 +1051,6 @@ ne soit versée en faveur des enfants à charge, la déduction est
 accordée au parent qui bénéficie du tarif de l'article 35, alinéa 1; le
 Gouvernement peut, par ordonnance, modifier cette disposition si cela
 lui permet d'harmoniser la pratique à celle des autres cantons.
-16
-
-641.11
 
 2
 
@@ -1017,6 +1082,15 @@ divorcées, séparées ou célibataires qui tiennent seules ménage indépendant
 avec des enfants à charge ou des personnes nécessiteuses dont ils assument
 pour l'essentiel l'entretien sont :
 0%
+
+pour les
+
+11 300
+
+premiers francs* de revenu;
+18
+
+641.11
 1,0 %
 2,6 %
 3,7 %
@@ -1033,10 +1107,8 @@ pour les
 pour les
 pour les
 pour les
-pour les
 au-delà.47)
 
-11 300
 5 500
 8 300
 18 000
@@ -1045,7 +1117,6 @@ au-delà.47)
 208 600
 250 400
 
-premiers francs* de revenu;
 francs* suivants;
 francs* suivants;
 francs* suivants;
@@ -1063,10 +1134,6 @@ d'octroi du tarif de l'alinéa 1, ce tarif est appliqué au parent qui assume la
 garde de fait la plus importante. Le Gouvernement peut, par ordonnance,
 modifier cette disposition si cela lui permet d'harmoniser la pratique à celle
 des autres cantons.28)
-
-17
-
-641.11
 2
 
 Les taux unitaires de l'impôt sur le revenu dû pour une année par les autres
@@ -1084,15 +1151,6 @@ capital
 remplaçant des
 prestations
 périodiques
-
-pour les
-pour les
-pour les
-pour les
-pour les
-pour les
-pour les
-au-delà.47)
 
 6 100
 6 900
@@ -1116,12 +1174,21 @@ autres revenus et des déductions autorisées, au taux applicable à une
 prestation annuelle servie au lieu de l'indemnité unique.
 2
 
-…29)
-
 Prestations en
 capital à
 caractère de
 prévoyance
+
+pour les
+pour les
+pour les
+pour les
+pour les
+pour les
+pour les
+au-delà.47)
+
+…29)
 
 1
 Art. 37
@@ -1131,6 +1198,10 @@ l'employeur et celles qui sont versées par une assurance-accidents ou
 responsabilité civile en cas de décès, de dommages corporels ou d'atteinte
 durable à la santé sont imposées séparément. Elles sont dans tous les cas
 soumises à un impôt annuel entier.22)
+
+19
+
+641.11
 
 Taux unitaire
 
@@ -1154,13 +1225,9 @@ contribuables au sens de l'article 35, alinéa 2 :
 
 3
 
-Les déductions prévues à l'article 34 ne sont pas octroyées.
-
-18
-
-641.11
-
 Gains de loterie
+
+Les déductions prévues à l'article 34 ne sont pas octroyées.
 
 Art. 37a23) 1 Les gains de loterie sont soumis, séparément des autres
 revenus, à un impôt annuel entier, calculé au taux unitaire de 2 %.
@@ -1172,6 +1239,45 @@ Les gains ne sont imposables que s'ils excèdent 4 000 francs.
 
 Une déduction de 5 % est accordée pour les mises effectuées par le
 contribuable.
+Procédure
+simplifiée selon
+la loi fédérale sur
+la travail au noir
+
+Art. 37b49) 1 Pour les petites rémunérations provenant d'une activité lucrative
+salariée, l'impôt est prélevé au taux de 9,5 % sans tenir compte des autres
+revenus, ni d'éventuels frais professionnels ou déductions sociales, à la
+condition que l'employeur paie l'impôt dans le cadre de la procédure simplifiée
+prévue aux articles 2 et 3 de la loi fédérale du 17 juin 2005 sur le travail au
+noir50). Les impôts cantonaux et communaux sur le revenu sont ainsi
+acquittés.
+2
+
+L'article 125, alinéa 1, lettre a, s'applique par analogie.
+
+3
+
+Le débiteur de la prestation imposable a l'obligation de verser
+périodiquement les impôts à la caisse de compensation AVS.
+
+4
+
+La caisse de compensation AVS remet au contribuable un relevé ou une
+attestation indiquant le montant de l'impôt retenu. Elle verse à l'autorité fiscale
+les impôts encaissés.
+5
+
+Le droit à une commission de perception selon l'article 125, alinéa 4, est
+transféré à la caisse de compensation AVS.
+
+20
+
+641.11
+
+6
+
+Le Gouvernement règle les modalités par voie d'ordonnance.
+
 SECTION 5 : Compensation des effets de la fluctuation de l'indice des
 prix
 Compensation
@@ -1179,24 +1285,18 @@ des effets de la
 fluctuation de
 l'indice des prix
 
-Art. 38 1 Lorsqu'au 31 août de l'année civile qui précède l'année fiscale
-l'indice suisse des prix à la consommation a augmenté ou a diminué de 3 %
-au moins par rapport à l'indice valable lors de la dernière adaptation, le
-Parlement peut adapter, dans la même mesure ou partiellement, les
-déductions et le tarif.27)
+Art. 3852) 1 Le Gouvernement adapte, par voie d'arrêté, pour chaque année
+fiscale, les déductions et les tarifs, selon l'indice suisse des prix à la
+consommation arrêté au 31 août de l'année civile précédente.
 2
 
 Cette adaptation a lieu par augmentation ou diminution en pour-cent des
 déductions en francs prévues aux articles 24, 31, lettre d, 32, alinéa 2, et 34,
-ainsi que des tranches de revenu figurant aux articles 35 et 37, alinéa 2; les
-nouveaux montants sont arrondis à la dizaine de francs inférieure s'ils
-n'atteignent pas 1 000 francs et à la centaine de francs inférieure dans les
-autres cas. Les reliquats dont on n'a pas tenu compte sont pris en
-considération lors de la prochaine adaptation.31)
-3
-
-Le montant des adaptations est fixé par arrêté du Parlement.25)
-
+ainsi que des tranches de revenu figurant aux articles 35 et 37, alinéa 2; et
+123, alinéas 2 et 3, lettre c; les nouveaux montants sont arrondis à la dizaine
+de francs inférieure s'ils n'atteignent pas 1 000 francs et à la centaine de
+francs inférieure dans les autres cas. Les reliquats dont on n'a pas tenu
+compte sont pris en considération lors de la prochaine adaptation.
 CHAPITRE III : Impôt sur la fortune
 SECTION 1 : Objet
 Principe
@@ -1210,13 +1310,9 @@ La fortune grevée d'usufruit est imposable auprès de l'usufruitier.23)
 
 3
 
-Les parts de fonds de placement sont imposables pour la différence entre la
-valeur de l'ensemble des actifs du fonds et celle des immeubles dont il est
-propriétaire direct.28)
-19
-
-641.11
-
+Les parts de placements collectifs de capitaux sont imposables pour la
+différence entre la valeur de l'ensemble des actifs du placement et celle des
+immeubles dont le contribuable est propriétaire direct.28)52)
 Exonérations
 
 Art. 40 1 Ne sont pas soumis à l'impôt sur la fortune :
@@ -1226,9 +1322,13 @@ c) …29)
 d) …24)
 2
 
-Dettes
-
 …29)
+
+21
+
+641.11
+
+Dettes
 
 Art. 41 1 Les dettes établies dont le contribuable répond seul sont
 entièrement déductibles.
@@ -1271,14 +1371,11 @@ Les terrains et bâtiments affectés exclusivement ou principalement à
 l'agriculture et dont la valeur est déterminée essentiellement par cette
 exploitation sont estimés selon la valeur de rendement.
 
-20
-
-641.11
-
 4
 
 Les règles d'estimation détaillées et la procédure sont fixées par décret du
 Parlement.
+
 b) Lieu
 
 Art. 43a28) 1 Les immeubles sont évalués officiellement dans la commune de
@@ -1286,6 +1383,10 @@ leur lieu de situation.
 2
 
 Les communes tiennent le registre des valeurs officielles.
+
+22
+
+641.11
 
 c) Durée
 
@@ -1319,8 +1420,6 @@ c)
 d)
 e)
 
-2. Extraordinaire
-
 la construction, la transformation ou la démolition de bâtiments et
 d'installations;
 la modification de l'affectation ou de l'état de terrains et de bâtiments;
@@ -1332,13 +1431,11 @@ l'existence de circonstances particulières qui font apparaître qu'une
 nouvelle évaluation conduirait à une modification de la valeur officielle de
 plus de 20 %.
 
+2. Extraordinaire
+
 Art. 43e28) A la demande et aux frais du contribuable, les mises à jour
 prévues à l'article 43d peuvent être faites en tout temps. Elles prennent effet à
 la fin de l'année fiscale au cours de laquelle la mise à jour a été faite.
-
-21
-
-641.11
 
 Fortune
 commerciale
@@ -1354,6 +1451,9 @@ la valeur vénale et la valeur de rendement.
 
 Les marchandises sont estimées à leur prix de revient ou à leur valeur
 marchande si celle-ci est inférieure.
+23
+
+641.11
 4
 
 Les éléments commerciaux de la fortune immobilière sont estimés à leur
@@ -1385,7 +1485,7 @@ toutefois du degré de probabilité du recouvrement.
 Assurances sur
 la vie
 
-Art. 46 1 Les assurances sur la vie sont comptées à la valeur de rachat.
+Art. 46 1 Les assurances sur la vie sont comptées à la valeur fiscale.52)
 2
 
 …42)
@@ -1397,10 +1497,6 @@ déductions
 Art. 4737) Peuvent être défalqués de la fortune nette :
 a) 50 000 francs** pour les couples mariés vivant en ménage commun;
 b) 25 000 francs** pour les autres contribuables;
-
-22
-
-641.11
 c)27) 25 000 francs** pour chaque enfant à charge donnant droit à la déduction
 prévue à l'article 34, alinéa 1, lettre d; pour les parents taxés séparément,
 dans la mesure où ils exercent l'autorité parentale conjointement sur
@@ -1411,9 +1507,17 @@ ne bénéficie de ce tarif, la déduction est octroyée à celui qui bénéficie
 la déduction prévue à l'article 34, alinéa 1, lettre d; le Gouvernement
 peut, par ordonnance, modifier cette disposition si cela lui permet
 d'harmoniser la pratique à celle des autres cantons;
-d) 50 000 francs** supplémentaires pour les personnes qui bénéficient de la
+
+24
+
+641.11
+
+d)
+
+50 000 francs** supplémentaires pour les personnes qui bénéficient de la
 déduction pour raison d'âge ou d'infirmité prévue à l'article 34, alinéa 1,
 lettre g.
+
 SECTION 4 : Calcul de l'impôt
 Taux unitaire
 
@@ -1442,14 +1546,13 @@ La fortune imposable est soumise à l'impôt lorsqu'elle atteint 51 000 francs**
 au moins.
 Compensation
 des effets de la
-fluctuation de la
-valeur de l'argent
+fluctuation de
+l'indice des
+prix52)
 
-Art. 49 1 Lorsqu'au 31 août de l'année civile qui précède l'année fiscale
-l'indice suisse des prix à la consommation a augmenté ou a diminué de 3 %
-au moins par rapport à l'indice valable lors de la dernière adaptation, le
-Parlement peut adapter, dans la même mesure ou partiellement, les
-déductions et le tarif.27)
+Art. 49 1 Le Gouvernement adapte, par voie d'arrêté, pour chaque année
+fiscale, les déductions et le tarif, selon l'indice suisse des prix à la
+consommation arrêté au 31 août de l'année civile précédente.27)52)
 2
 
 Cette adaptation a lieu par augmentation ou diminution en pour-cent des
@@ -1458,11 +1561,7 @@ ainsi que des tranches de fortune figurant à l'article 48, alinéa 1. Les
 corrections inférieures à 500 francs sont reportées sur l'adaptation suivante.27)
 3
 
-Le montant des adaptations est fixé par arrêté du Parlement.25)
-
-23
-
-641.11
+…55)
 
 CHAPITRE IV : Règles particulières
 Epoux, enfants
@@ -1475,6 +1574,10 @@ s'additionnent quel que soit le régime matrimonial.22)
 
 Le revenu et la fortune des enfants sous autorité parentale sont ajoutés à
 ceux du détenteur de l'autorité parentale.
+
+25
+
+641.11
 
 2bis
 
@@ -1513,11 +1616,14 @@ raison d'un rattachement économique, sont imposables conformément aux
 dispositions applicables aux personnes morales.
 
 Communauté
-héréditaire et
+héréditaire,
 sociétés de
-personnes
+personnes et
+placements
+collectifs de
+capitaux52)
 
-Art. 51a28) Chaque héritier ou associé ajoute à ses propres éléments
+Art. 51a28) 1 Chaque héritier ou associé ajoute à ses propres éléments
 imposables sa part du revenu et de la fortune de l'hoirie ou de la société de
 personnes.
 
@@ -1528,9 +1634,19 @@ Art. 52 1 Après le décès du contribuable, ses héritiers lui succèdent dans 
 droits et obligations; ils répondent solidairement des impôts dus par le défunt
 jusqu'à concurrence de leur part héréditaire, y compris les avancements
 d'hoirie.
-24
+
+2
+
+Chacun des investisseurs ajoute à ses propres éléments imposables sa part
+du revenu et de la fortune de placements collectifs de capitaux au sens de la
+loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux7)
+(dénommée ci-après : "LPCC"), sauf s'il s'agit de placements collectifs qui
+possèdent des immeubles en propriété directe.54)
+
+26
 
 641.11
+
 2
 
 Les impôts dus par le défunt doivent être acquittés avant tout partage de la
@@ -1584,7 +1700,7 @@ impôts dus par le défunt, jusqu'à concurrence de la valeur de la masse
 successorale, à moins qu'ils ne prouvent avoir pris tous les soins
 commandés par les circonstances;
 
-25
+27
 
 641.11
 f)28) les associés d'une société de personnes qui sont domiciliés en Suisse,
@@ -1639,7 +1755,7 @@ les alinéas 3 et 4 :
 a) les dettes et les intérêts passifs;
 b) les déductions liées à une activité lucrative dépendante (art. 23 et 24);
 c) les déductions personnelles (art. 34 et 47).
-26
+28
 
 641.11
 6
@@ -1691,7 +1807,7 @@ Le Gouvernement édicte les dispositions d'exécution nécessaires.
 
 Art. 5729)
 
-27
+29
 
 641.11
 
@@ -1746,7 +1862,7 @@ ce tarif, ils sont ajoutés à ceux du parent qui bénéficie de la déduction p
 modifier cette disposition si cela lui permet d'harmoniser la pratique à celle
 des autres cantons.
 
-28
+30
 
 641.11
 
@@ -1781,9 +1897,10 @@ associations, les fondations et les autres personnes morales sont assujetties
 Canton.
 2
 
-Les fonds de placement qui possèdent des immeubles en propriété directe
-au sens de l'article 31, alinéa 2, lettre a, de la loi fédérale du 1er juillet 1966
-sur les fonds de placement7) sont assimilés aux autres personnes morales.
+Les placements collectifs de capitaux qui possèdent des immeubles en
+propriété directe au sens de l'article 58 LPCC7) sont assimilés aux autres
+personnes morales. Les sociétés d'investissement à capital fixe au sens de
+l'article 110 LPCC sont imposées comme des sociétés de capitaux.52)
 3
 
 Les personnes morales, les sociétés commerciales et les communautés de
@@ -1791,7 +1908,7 @@ personnes de droit étranger sont assimilées aux personnes morales de droit
 suisse dont elles se rapprochent le plus par leur forme juridique ou leur
 structure effective.
 
-29
+31
 
 641.11
 
@@ -1843,7 +1960,7 @@ Les contribuables qui ont leur siège et leur administration effective à
 l'étranger doivent l'impôt au moins sur le bénéfice réalisé dans le Canton et
 sur le capital qui y est investi, au taux correspondant.22)
 
-30
+32
 
 641.11
 
@@ -1895,7 +2012,7 @@ sur l'harmonisation des impôts directs des cantons et des communes3).28)
 En cas de transfert des actifs et passifs d'une personne morale à une autre,
 les impôts dus par la première doivent être acquittés par la seconde.
 
-31
+33
 
 641.11
 
@@ -1961,7 +2078,7 @@ des tâches d'utilité publique accomplies par le Canton ou les
 communes;
 les Eglises reconnues et les paroisses, sur les ressources affectées à
 leurs tâches;
-32
+34
 
 641.11
 f)
@@ -1992,10 +2109,21 @@ bis 43)
 h ) les personnes morales qui visent des buts cultuels dans le Canton ou
 sur le plan suisse, sur le bénéfice et le capital exclusivement et
 irrévocablement affectés à ces buts;
+52)
 i)
 les Etats étrangers, sur leurs immeubles situés dans le Canton et
 affectés exclusivement à l'usage direct de leurs représentations
-diplomatique et consulaire, sous réserve de réciprocité.
+diplomatique et consulaire, ainsi que les bénéficiaires institutionnels
+d'exemptions fiscales visés à l'article 2, alinéa 1, de la loi fédérale du
+22 juin 2007 sur l'Etat hôte53), pour les immeubles dont ils sont
+propriétaires et qui sont occupés par leurs services;
+54)
+j)
+les placements collectifs qui possèdent des immeubles en propriété
+directe, dans la mesure où les investisseurs sont exclusivement des
+institutions de prévoyance professionnelle au sens de la lettre f ou des
+caisses indigènes d'assurances sociales et de compensation au sens
+de la lettre g exonérées de l'impôt.
 2
 
 Le Gouvernement peut exonérer de l'impôt, partiellement ou en totalité, les
@@ -2010,6 +2138,11 @@ Les articles 88, alinéa 2, et 113 sont réservés.
 
 Le Gouvernement édicte, par voie d'ordonnance, les dispositions d'exécution
 nécessaires.
+
+35
+
+641.11
+
 CHAPITRE II : Impôt sur le bénéfice
 Objet
 
@@ -2020,10 +2153,6 @@ Le bénéfice net imposable comprend :
 
 a) le solde du compte de pertes et profits, tout report de l'année précédente
 étant éliminé;
-
-33
-
-641.11
 b) tous les prélèvements opérés sur le résultat commercial avant le calcul du
 solde du compte de pertes et profits, qui ne servent pas à couvrir des
 dépenses justifiées par l'usage commercial, tels que :
@@ -2062,13 +2191,14 @@ Art. 71 1 Les charges justifiées par l'usage commercial comprennent
 notamment :
 a) les impôts fédéraux, cantonaux et communaux, mais non les amendes
 fiscales;
-b) les versements à des institutions de prévoyance en faveur du personnel
-de l'entreprise, à condition que soit exclue toute utilisation contraire à leur
-but;
-
-34
+36
 
 641.11
+b)
+
+les versements à des institutions de prévoyance en faveur du
+personnel de l'entreprise, à condition que soit exclue toute utilisation
+contraire à leur but;
 c)27)41) les dons en espèces et sous forme d’autres valeurs patrimoniales en
 faveur de personnes morales dont le siège est en Suisse et qui sont
 exonérées de l’impôt en raison de leurs buts de service public ou
@@ -2100,38 +2230,46 @@ Art. 72 Ne constituent pas un bénéfice imposable :
 Restructurations
 
 Art. 7341) 1 Les réserves latentes d’une personne morale ne sont pas
-imposées lors de restructurations, notamment lors d’une fusion, d’une
-scission ou d’une transformation, pour autant que la personne morale reste
-assujettie à l’impôt en Suisse et que les éléments commerciaux soient repris à
-leur dernière valeur déterminante pour l’impôt sur le bénéfice. Cela vaut en
-cas :
+imposées lors de restructurations, notamment lors de fusion, de scission ou
+de transformation, pour autant que la personne morale reste assujettie à
+l’impôt en Suisse et que les éléments commerciaux soient repris à leur
+dernière valeur déterminante pour l’impôt sur le bénéfice. Cela vaut en cas :
 
 a)22) les apports des membres de sociétés de capitaux et de sociétés
 coopératives, y compris l'agio et les prestations à fonds perdu;
 b) les augmentations de fortune provenant d'une succession, d'un legs ou
 d'une donation;
-c)28) le transfert, dans un autre canton, du siège, de l'administration, d'une
+28)
+c) le transfert, dans un autre canton, du siège, de l'administration, d'une
 entreprise ou d'un établissement stable, à condition qu'il n'y ait ni
 aliénation ni réévaluation comptable.
 
 a) de transformation en une société de personnes ou en une autre personne
 morale;
-b) de division ou de séparation d’une personne morale à condition que cette
-opération ait pour objet une ou plusieurs exploitations ou parties distinctes
-d’exploitation et pour autant que les personnes morales existantes après
-la scission poursuivent une exploitation ou une partie distincte
-d’exploitation;
-35
+
+37
 
 641.11
-c) d’échange de droits de participation ou de droits de sociétariat suite à une
-restructuration ou à une concentration équivalant économiquement à une
-fusion;
-d) de transfert à une société fille suisse d’exploitations ou de parties
+b)52)
+
+c)
+
+d)
+
+de division ou de séparation d’une personne morale à condition que ce
+transfert ait pour objet une ou plusieurs exploitations ou parties
+distinctes d’exploitation et pour autant que les personnes morales
+existantes après la scission poursuivent une exploitation ou une partie
+distincte d’exploitation;
+d’échange de droits de participation ou de droits de sociétariat suite à
+une restructuration ou à une concentration équivalant économiquement
+à une fusion;
+de transfert à une société fille suisse d’exploitations ou de parties
 distinctes d’exploitation, ainsi que d’éléments qui font partie des biens
 immobilisés de l’exploitation; on entend par société fille une société de
 capitaux ou une société coopérative dont la société de capitaux ou la
 société coopérative transférante possède au moins 20 % du capitalactions ou du capital social.
+
 2
 
 En cas de transfert à une société fille au sens de l’alinéa 1, lettre d, les
@@ -2148,13 +2286,13 @@ ou du capital social d’une autre société de capitaux ou d’une société
 coopérative, mais aussi des exploitations ou des parties distinctes
 d’exploitation ainsi que des éléments qui font partie des biens immobilisés de
 l’exploitation, peuvent être transférés, à leur dernière valeur déterminante
-pour l’impôt sur le bénéfice, à des sociétés de capitaux ou des sociétés
+pour l’impôt sur le bénéfice, entre des sociétés de capitaux ou des sociétés
 coopératives suisses qui, grâce à la détention de la majorité des voix ou d’une
 autre manière, sont réunies sous la direction unique d’une société de capitaux
 ou d’une société coopérative. Sont réservés :
 a) le transfert à une société fille selon l’article 73, alinéa 1, lettre d;
 b) le transfert d’éléments qui font partie des biens immobilisés de
-l’exploitation à une société qui est imposée selon l’article 83 ou 84.
+l’exploitation à une société qui est imposée selon l’article 83 ou 84.52)
 4
 
 Si, dans les cinq ans qui suivent un transfert selon l’alinéa 3, les éléments de
@@ -2166,7 +2304,7 @@ correspondantes imposées comme bénéfice. Les sociétés de capitaux et les
 sociétés coopératives suisses réunies sous une direction unique au moment
 de la violation du délai de blocage répondent solidairement du rappel d’impôt.
 
-36
+38
 
 641.11
 
@@ -2230,7 +2368,7 @@ compenser des pertes ne sont admis que si les réévaluations étaient
 autorisées par le droit commercial et que les pertes pouvaient être déduites
 conformément à l'article 75, alinéa 1, au moment de l'amortissement.
 
-37
+39
 
 641.11
 
@@ -2262,9 +2400,8 @@ pendant au moins un an.
 
 Lorsque le remploi n’intervient pas durant le même exercice, une provision
 correspondant aux réserves latentes peut être constituée; elle doit être
-dissoute et affectée à l’amortissement de l’élément acquis en remploi ou, en
-cas de non-remploi, portée au crédit du compte de pertes et profits, dans un
-délai raisonnable.
+dissoute et affectée à l’amortissement de l’élément acquis en remploi ou
+portée au crédit du compte de pertes et profits dans un délai raisonnable.52)
 
 4
 
@@ -2286,14 +2423,16 @@ analogie.
 
 Associations,
 fondations et
-fonds de
-placement
+placements
+collectifs de
+52)
+capitaux
 
 Art. 76 1 Les cotisations statutaires versées aux associations par leurs
 membres et les apports à la fortune des fondations ne font pas partie du
 bénéfice imposable.
 
-38
+40
 
 641.11
 
@@ -2310,8 +2449,8 @@ Les personnes morales autres que les sociétés de capitaux et les sociétés
 coopératives peuvent déduire 15 000 francs de leur bénéfice imposable.
 4
 
-Les fonds de placement sont soumis à l'impôt sur le bénéfice pour le
-rendement de leurs immeubles en propriété directe.
+Les placements collectifs de capitaux sont soumis à l'impôt sur le bénéfice
+pour le rendement de leurs immeubles en propriété directe.52)
 Calcul de l'impôt
 a) En général
 
@@ -2352,7 +2491,7 @@ commercial pour la société de capitaux ou la société coopérative qui les
 verse;
 …29)
 
-39
+41
 
 641.11
 4
@@ -2389,7 +2528,15 @@ diminution de la réduction. L'économie d'impôt est injustifiée lorsque les
 bénéfices en capital et les pertes en capital ou les amortissements relatifs à
 des participations au sens des articles 74a et 78 sont en relation de cause à
 effet.28)
+c) Placements
+collectifs de
+capitaux
+
+Art. 78a54) Le taux unitaire de l'impôt sur le bénéfice des placements
+collectifs de capitaux qui détiennent des immeubles en propriété directe
+équivaut au tiers du taux prévu à l'article 77.
 CHAPITRE III : Impôt sur le capital
+
 Objet
 
 Art. 79 1 L'impôt sur le capital a pour objet le capital propre.
@@ -2398,22 +2545,23 @@ Art. 79 1 L'impôt sur le capital a pour objet le capital propre.
 Le capital propre imposable comprend :
 
 a)
+abis)28)
 
 le capital-actions ou le capital social libéré ainsi que les réserves
 ouvertes et les réserves latentes constituées au moyen de bénéfices
 imposés;
-a)bis)28) pour les personnes morales définies aux articles 83 et 84, le capitalactions ou le capital social libéré, les réserves ouvertes et la part des
+pour les personnes morales définies aux articles 83 et 84, le capitalactions ou le capital social libéré, les réserves ouvertes et la part des
 réserves latentes qui aurait été constituée au moyen de bénéfices
 imposés, si l'impôt sur le bénéfice était prélevé;
-b)
-la part des fonds étrangers qui joue économiquement le rôle de capital
+42
+
+641.11
+b) la part des fonds étrangers qui joue économiquement le rôle de capital
 propre (sous-capitalisation).
 2bis
 
 Est imposable au moins le capital-actions ou le capital social libéré.28)
-40
 
-641.11
 3
 
 Le capital propre imposable des sociétés de capitaux et sociétés
@@ -2421,8 +2569,9 @@ coopératives en liquidation ainsi que celui des associations, fondations et
 autres personnes morales correspond à leur fortune nette.
 4
 
-Les fonds de placement sont assujettis à l'impôt sur le capital pour la fortune
-que représentent les immeubles détenus en propriété directe.
+Les placements collectifs de capitaux sont assujettis à l'impôt sur le capital
+pour la fortune que représentent les immeubles détenus en propriété
+directe.52)
 Evaluation des
 réserves
 
@@ -2464,15 +2613,14 @@ capital immobilier imposé est alors défalqué du capital propre imposable.
 
 …29)
 
+43
+
+641.11
+
 4
 
 La perception de l'impôt sur les gains immobiliers et de la taxe immobilière
 municipale demeure réservée.
-
-41
-
-641.11
-
 Sociétés de
 domicile
 
@@ -2506,28 +2654,42 @@ Les sociétés de domicile paient un impôt sur le capital au taux fixe de
 5 centimes par mille francs au-delà, mais de 200 francs au moins.41)
 4
 
+Les alinéas 2 et 4 de l'article 83 sont applicables par analogie.
+
 Conventions
 de double
 imposition
-
-Les alinéas 2 et 4 de l'article 83 sont applicables par analogie.
 
 Art. 84a28) Les recettes et rendements pour lesquels un dégrèvement des
 impôts à la source étrangers est demandé ne bénéficient pas des réductions
 de l'impôt sur le bénéfice prévues aux articles 83 et 84 lorsque la convention
 internationale prescrit que ces recettes et ces rendements doivent être
 imposés selon le régime ordinaire en Suisse.
-CHAPITRE V : Imposition dans le temps
 
+Changement de
+statut
+
+Art. 84b54) 1 En cas de changement de statut d'une société de capitaux
+imposée selon le barème déterminé à l'article 77 en société holding ou de
+domicile au sens des articles 83 et 84, l'article 73, alinéa 5, s'applique par
+analogie.
+
+44
+
+641.11
+2
+
+En cas de changement de statut d'une société holding ou de domicile au
+sens des articles 83 et 84 en société de capitaux imposée selon le barème
+déterminé à l'article 77, les réserves latentes sont fixées par décision prise
+lors du changement de statut. Elles peuvent être récupérées en franchise
+d'impôt lors de leur réalisation. Aucun report de pertes au sens de l'article 75
+n'est possible.
+CHAPITRE V : Imposition dans le temps
 Période fiscale
 
 Art. 85 1 Les impôts sur le bénéfice et sur le capital sont fixés et prélevés
 pour la période fiscale; celle-ci correspond à l'exercice commercial.
-
-42
-
-641.11
-
 2
 
 Chaque année civile, l'année de fondation exceptée, les contribuables
@@ -2557,6 +2719,11 @@ Le capital imposable est déterminé selon l'état à la fin de la période fisc
 Lorsque l'exercice commercial est supérieur ou inférieur à douze mois,
 l'impôt sur le capital est calculé sur la base de la durée de l'exercice en
 question.28)
+
+45
+
+641.11
+
 TITRE QUATRIEME : Impôt sur les gains immobiliers
 CHAPITRE PREMIER : Généralités
 Objet
@@ -2577,22 +2744,27 @@ Les gains ne sont imposés que s'ils se montent à 4 000 francs au moins.
 
 Sont soumis à l'impôt sur le revenu ou sur le bénéfice, à titre d'exception :
 
-a) les gains réalisés sur les immeubles dont le contribuable fait le commerce
-dans l'exercice de sa profession;
+a)
+b)
 
-43
+c)
+d)54)
 
-641.11
-b) les bonifications ou indemnités pour la charge temporaire d'immeubles et
-de forces hydrauliques constituée par des servitudes, ou par des
-restrictions de la propriété fondées sur le droit public, et pour l'octroi
-temporaire de droits personnels à l'exploitation ou à la jouissance; lorsque
-ces bonifications se rapportent à des actes juridiques équivalant à une
-aliénation partielle, elles ne sont imposables que dans la mesure où elles
-excèdent la part au prix d'acquisition;
-c) les sommes amorties conformément au droit fiscal et non imposées, qui
-sont réalisées lors d'une aliénation (art. 16, al. 2, lettre a).
 Assujettissement
+
+les gains réalisés sur les immeubles dont le contribuable fait le
+commerce dans l'exercice de sa profession;
+les bonifications ou indemnités pour la charge temporaire d'immeubles
+et de forces hydrauliques constituée par des servitudes, ou par des
+restrictions de la propriété fondées sur le droit public, et pour l'octroi
+temporaire de droits personnels à l'exploitation ou à la jouissance;
+lorsque ces bonifications se rapportent à des actes juridiques équivalant
+à une aliénation partielle, elles ne sont imposables que dans la mesure
+où elles excèdent la part au prix d'acquisition;
+les sommes amorties conformément au droit fiscal et non imposées, qui
+sont réalisées lors d'une aliénation (art. 16, al. 2, lettre a);
+les gains réalisés par les placements collectifs de capitaux qui
+détiennent des immeubles en propriété directe.
 
 Art. 88 1 Celui qui aliène un immeuble ou une force hydraulique sis dans le
 Canton, ou celui qui cède un droit à un immeuble est soumis à l'impôt sur les
@@ -2608,6 +2780,11 @@ La Confédération, selon le droit fédéral, et l'Etat du Jura sont exonérés 
 l'impôt sur les gains immobiliers, de même que les communes municipales,
 les communes mixtes et les syndicats de communes, les Eglises reconnues
 et leurs paroisses pour les gains qu'elles réalisent sur leur propre territoire.
+
+46
+
+641.11
+
 Aliénation
 
 Art. 89 1 Toute aliénation qui opère le transfert de la propriété d'un immeuble
@@ -2620,22 +2797,19 @@ société à un détenteur de droits de participation, le partage successoral, l
 dissolution d'une collectivité, la participation du cohéritier au bénéfice (art. 619
 CC et 28 à 35 LDFR) et les participations à un gain immobilier fondées sur un
 droit public.27)
-
 3
 
 Sont assimilés à une aliénation27) :
 
-a) les actes juridiques qui, relativement au pouvoir de disposer d'un
-immeuble, équivalent effectivement et économiquement à une aliénation,
-comme la réalisation de la participation majoritaire à une société
-immobilière et le transfert à titre onéreux d'un droit d'emption grevant un
-immeuble;
+a)
 
-44
-
-641.11
 b)27)
 
+les actes juridiques qui, relativement au pouvoir de disposer d'un
+immeuble, équivalent effectivement et économiquement à une
+aliénation, comme la réalisation de la participation majoritaire à une
+société immobilière et le transfert à titre onéreux d'un droit d'emption
+grevant un immeuble;
 la constitution de servitudes de droit privé sur un immeuble ou une
 force hydraulique ou les restrictions de droit public à la propriété
 foncière, lorsque celles-ci limitent l'exploitation ou diminuent la valeur
@@ -2665,20 +2839,22 @@ Art. 91 1 L'imposition du gain immobilier est différée :
 a)27)
 
 b)
-c)41)
-d)27)41)
-
-e)41)
-f)28)
 
 en cas de remembrement opéré soit en vue de remaniement
 parcellaire, de l'établissement d'un plan de quartier, de rectification de
 limites ou d'arrondissement de l'aire agricole, soit dans le cadre d'une
 procédure d'expropriation ou en raison d'une expropriation imminente;
 …29)
-en cas de restructurations d’entreprises constituées en raison
-individuelle ou en société de personnes selon l’article 17 et en
-personnes morales selon l’article 73;
+
+47
+
+641.11
+c)41)52) en cas de restructurations d’entreprises constituées en raison
+individuelle ou en société de personnes selon l’article 17 et de
+personnes morales selon l’article 73; les articles 17, alinéa 3, et 73,
+alinéas 2 et 4, s'appliquent par analogie;
+27)41)
+d)
 en cas d’aliénation d’un immeuble faisant partie des immobilisations
 nécessaires à l’exploitation (art. 28 et 74b), à condition que le produit
 de cette aliénation soit affecté dans un délai raisonnable à
@@ -2689,26 +2865,23 @@ remplacement appartient au contribuable et est exploité par lui-même,
 mais qu’il n’a pas la même fonction dans l’entreprise ou si le produit
 de l’aliénation est affecté à l’amélioration d’immeubles agricoles ou
 sylvicoles;
+e)41)
 en cas de restructurations d’institutions de prévoyance au sens de
 l’article 69, alinéa 1, lettre f;
+28)
 en cas de transfert de propriété entre époux en rapport avec le régime
+f)
 matrimonial ou en cas de dédommagement de contributions
 extraordinaires d'un époux à l'entretien de la famille (art. 165 CC) ou
 de prétentions découlant du droit du divorce, pour autant que les deux
 époux soient d'accord;
-45
-
-641.11
 g)28)
-
-h)28)41)
-
 en cas d'aliénation de l'habitation (maison ou appartement) ayant
 durablement et exclusivement servi au propre usage de l'aliénateur,
 dans la mesure où le produit ainsi obtenu est affecté, dans un délai
 approprié, à l'acquisition ou à la construction en Suisse d'une
 habitation servant au même usage;
-en cas de transfert de propriété par succession (dévolution d’hérédité,
+h)28)41) en cas de transfert de propriété par succession (dévolution d’hérédité,
 partage successoral, legs), donation ou avancement d’hoirie; en cas
 d’avancement d’hoirie, la gratuité est admise si la prestation du
 cessionnaire consiste exclusivement :
@@ -2717,7 +2890,6 @@ en faveur de tiers;
 en la constitution, en cas de cession à des descendants, d’un droit
 d’habitation ou d’un usufruit en faveur du cédant;
 en l’engagement de verser des compensations aux cohéritiers.
-
 2
 
 Lorsque l'immeuble acquis en remploi (lettres d et g de l'alinéa 1) est sis à
@@ -2731,6 +2903,10 @@ reporté que pour la part du gain compensée dans le montant réinvesti dans
 l'immeuble de remplacement. La part des réserves latentes dégagées par la
 réalisation de l'ancien élément de fortune qui n'est pas réinvestie est soumise
 à l'impôt sur le revenu.28)
+48
+
+641.11
+
 CHAPITRE II : Evaluation du gain immobilier
 Principe
 
@@ -2752,11 +2928,6 @@ foncier ou au prix moindre effectivement payé. Un prix plus élevé n'est pris 
 considération que si le propriétaire précédent a acquitté l'impôt sur le gain
 immobilier, y compris les amendes fiscales éventuelles, sur la totalité du
 produit réel de l'aliénation.
-
-46
-
-641.11
-
 2
 
 Les prestations périodiques portées au compte de l'aliénateur sont
@@ -2793,6 +2964,10 @@ précédente aliénation imposable.
 Si, lors de l'acquisition, l'imposition a été différée selon l'article 91, alinéa 1,
 lettres a, d et g, le prix d'acquisition déterminant est celui de l'immeuble cédé
 lors de l'aliénation dont l'imposition a été différée.
+
+49
+
+641.11
 3
 
 Lors de l'aliénation d'un immeuble dont l'acquisition ou l'amélioration a
@@ -2815,10 +2990,6 @@ impôts qui auraient été payés en trop sont remboursés.
 La somme de toutes les fractions du prix d'acquisition formées lors des
 différentes aliénations partielles ne saurait dépasser le montant total du prix
 d'acquisition.
-
-47
-
-641.11
 
 Impenses
 
@@ -2845,17 +3016,24 @@ contributions à la construction de routes, trottoirs et conduites;
 e)27) la valeur du travail personnel du contribuable qui a augmenté la valeur de
 l'immeuble pour autant qu'elle ait été imposée au titre de l'impôt sur le
 revenu;
-27)
-f) les indemnités versées en vue de la constitution d'une servitude ou d'une
+f)27) les indemnités versées en vue de la constitution d'une servitude ou d'une
 charge de droit privé ou pour une restriction de droit public limitant
 l'exploitation ou diminuant la valeur vénale de l'immeuble de manière
 durable et essentielle ou de la suppression d'un tel droit grevant
 l'immeuble;
-g) la valeur déterminée des impenses futures, si le contribuable s'engage
-par contrat à les effectuer dans un proche avenir après l'aliénation;
-h) les frais consacrés à un projet non exécuté spécifiquement conçu pour
-l'immeuble et irréalisable ailleurs.
+
+50
+
+641.11
+g)
+h)
+
 3
+
+la valeur déterminée des impenses futures, si le contribuable s'engage
+par contrat à les effectuer dans un proche avenir après l'aliénation;
+les frais consacrés à un projet non exécuté spécifiquement conçu pour
+l'immeuble et irréalisable ailleurs.
 
 Les frais de gérance et d'entretien courant ne constituent pas des impenses.
 
@@ -2873,11 +3051,6 @@ leur valeur en capital.27)
 
 En cas d'échange, la valeur vénale vaut comme produit, sous réserve de
 dispositions conventionnelles correspondant aux conditions économiques.
-
-48
-
-641.11
-
 3
 
 Lors d'une vente d'immeuble entre une société de capitaux et le détenteur
@@ -2905,6 +3078,11 @@ subjectif du contribuable.27)
 Pour les contribuables tenant comptabilité, les gains et les pertes sont
 additionnés pour autant qu'ils soient réalisés au cours du même exercice
 commercial.28)
+
+51
+
+641.11
+
 2
 
 Le cas échéant, les décisions de taxation antérieures portant sur le gain de
@@ -2920,11 +3098,6 @@ renchérissement qui découle de l'indice suisse des prix à la consommation.
 Le prix d'acquisition et toutes les impenses sont indexés individuellement à
 partir de la date de leur réalisation. Si cette date est antérieure à l'année
 1940, c'est l'indice de cette année qui s'applique.
-
-49
-
-641.11
-
 CHAPITRE III : Calcul de l'impôt
 Tarif
 
@@ -2974,6 +3147,10 @@ l'impôt
 Art. 104 1 Si le contribuable a été propriétaire de l'immeuble aliéné pendant
 dix ans au moins, l'impôt sur le gain immobilier est réduit de 1 % par année de
 possession au-delà de la dixième année, mais au maximum de 30 %.22)
+
+52
+
+641.11
 2
 
 La réduction prévue à l'alinéa précédent se calcule dès la dernière aliénation
@@ -2982,10 +3159,6 @@ imposition différée (art. 91).27)
 3
 
 …29)
-
-50
-
-641.11
 
 DEUXIEME PARTIE : Impôts communaux
 TITRE PREMIER : Impôts communaux ordinaires
@@ -3030,16 +3203,20 @@ d)
 e)
 f)
 
-Relations
-intercommunales
-a) Principe
-
 la tenue du rôle des contribuables;
 le préavis portant sur les déclarations d'impôt;
 l'encaissement;
 le préavis portant sur une demande de remise d'impôt;
-le préavis portant sur une demande de privilège fiscal;
-le préavis portant sur l'octroi de facilités de paiement.
+…55)
+…55)
+
+53
+
+641.11
+
+Relations
+intercommunales
+a) Principe
 
 Art. 108 1 Si le contribuable est lié à plusieurs communes jurassiennes en
 vertu de rattachements personnels et économiques, chaque commune
@@ -3050,9 +3227,6 @@ correspondante.
 Toute modification de l'assujettissement en raison d'un rattachement
 personnel ou économique est prise en considération à la fin de l'année
 fiscale.27)
-51
-
-641.11
 
 b) Plan de
 partage
@@ -3090,6 +3264,10 @@ Art. 112 Les communes et les sections de commune perçoivent, à titre
 d'impôt spécial, une taxe immobilière sur les immeubles et forces hydrauliques
 inscrits au registre des valeurs officielles.
 
+54
+
+641.11
+
 Exceptions
 
 Art. 113 1 Ne sont pas soumis à la taxe immobilière :
@@ -3107,11 +3285,6 @@ la taxe
 
 Art. 114 1 La taxe immobilière est calculée en pour mille de la valeur officielle
 inscrite au registre des valeurs officielles; aucune déduction n'est admise.
-
-52
-
-641.11
-
 2
 
 Le taux de la taxe varie en fonction de la quotité arrêtée chaque année pour
@@ -3165,6 +3338,10 @@ et suivants s’appliquent par analogie.41)
 Les bordereaux de paiement qui n'ont pas fait l'objet d'une réclamation sont
 assimilables à des jugements exécutoires au sens de l'article 80 de la loi
 fédérale sur la poursuite pour dettes et la faillite10).
+
+55
+
+641.11
 4
 
 …42)
@@ -3182,11 +3359,6 @@ Les impôts extraordinaires doivent se fonder sur un règlement.
 
 Ils ne sauraient frapper la matière soumise à redevances au profit de l'Etat
 sauf si la loi le prévoit expressément.
-
-53
-
-641.11
-
 Règlement
 
 Art. 117 1 Le règlement qui introduit un impôt communal extraordinaire doit
@@ -3208,12 +3380,17 @@ source
 Art. 118 1 Les travailleurs étrangers qui, sans être au bénéfice d'un permis
 d'établissement, sont, au regard du droit fiscal, domiciliés ou en séjour dans le
 Canton, sont assujettis à un impôt perçu à la source sur le revenu de leur
-activité lucrative dépendante.
+activité dépendante. En sont exclus les revenus soumis à l'imposition selon
+l'article 37b.51)
 2
 
 Les époux qui vivent en ménage commun sont imposés selon la procédure
 ordinaire, si l'un d'eux a la citoyenneté suisse ou est au bénéfice d'un permis
 d'établissement.
+
+56
+
+641.11
 
 Prestations
 imposables
@@ -3240,10 +3417,6 @@ d'après les taux de l'impôt sur le revenu des personnes physiques.
 
 Les retenues comprennent l'impôt fédéral, l'impôt cantonal, l'impôt
 communal et l'impôt ecclésiastique; l'alinéa 5 demeure réservé.
-
-54
-
-641.11
 3
 
 Lorsque les époux vivant en ménage commun exercent tous deux une
@@ -3257,9 +3430,9 @@ ainsi que des déductions pour double activité des conjoints (art. 32, al. 2) e
 pour charges de famille (art. 34).22)
 5
 
-La commune doit restituer l'impôt ecclésiastique retenu si une personne
-soumise à l'impôt à la source en fait la demande en établissant qu'elle n'est
-pas membre d'une Eglise reconnue; l'article 188 est applicable.
+Le Service des contributions doit restituer l'impôt ecclésiastique retenu si
+une personne soumise à l'impôt à la source en fait la demande en établissant
+qu'elle n'est pas membre d'une Eglise reconnue; l'article 188 est applicable.48)
 Impôt à la source
 et procédure
 ordinaire
@@ -3272,6 +3445,11 @@ Si le revenu brut du contribuable ou de son conjoint qui vit en ménage
 commun avec lui excède par an un montant à fixer par le Gouvernement, une
 taxation est faite ultérieurement selon la procédure ordinaire; l'impôt retenu à
 la source est imputé sur l'impôt perçu selon la procédure ordinaire.22)
+
+57
+
+641.11
+
 3
 
 Les personnes assujetties à l'impôt à la source sont imposables selon la
@@ -3287,26 +3465,19 @@ source
 Art. 122 1 Sont soumis à l'impôt à la source, lorsqu'ils ne sont ni domiciliés ni
 en séjour en Suisse :
 a)
-b)22)
-
-c)
 
 les travailleurs qui exercent une activité lucrative dépendante dans le
 Canton, sur le revenu de cette activité;
-les artistes, sportifs et conférenciers, sur le revenu de leur activité
+b)22) les artistes, sportifs et conférenciers, sur le revenu de leur activité
 personnelle dans le Canton, y compris les revenus et les indemnités
 qui ne sont pas versés à l'artiste, au sportif ou au conférencier luimême, mais au tiers qui a organisé ses activités; l'organisateur du
 spectacle est solidairement responsable du paiement de l'impôt;
+c)
 les membres de l'administration ou de la direction de personnes
 morales ayant leur siège ou leur administration effective dans le
 Canton, sur les tantièmes, jetons de présence, indemnités fixes et
 autres rémunérations qui leur sont versés;
-
-55
-
-641.11
 d)
-
 les membres de l'administration ou de la direction d'entreprises
 étrangères ayant un établissement stable dans le Canton, sur les
 tantièmes, jetons de présence, indemnités fixes et autres
@@ -3321,7 +3492,9 @@ les personnes qui, ensuite d'une activité pour le compte d'autrui régie
 par le droit public, reçoivent des pensions, des retraites ou d'autres
 prestations d'un employeur ou d'une caisse de prévoyance qui a son
 siège dans le Canton, sur ces prestations;
-f)bis)23) les bénéficiaires de revenus provenant d'institutions suisses de
+bis)23)
+f)
+les bénéficiaires de revenus provenant d'institutions suisses de
 prévoyance professionnelle de droit privé ou procurés selon des
 formes reconnues de prévoyance individuelle liée, sur ces revenus;
 g)
@@ -3331,6 +3504,11 @@ un salaire ou d'autres rémunérations d'un employeur ayant son siège
 ou un établissement stable dans le Canton, sur ces prestations;
 h)
 …24)
+
+58
+
+641.11
+
 2
 
 Les contribuables domiciliés à l'étranger, mentionnés à l'alinéa 1,
@@ -3352,40 +3530,41 @@ b)
 c)
 d)
 
-10 % pour des recettes journalières jusqu'à 200 francs;
-15 % pour des recettes journalières de 201 francs à 1 000 francs;
-20 % pour des recettes journalières de 1 001 francs à 3 000 francs;
-25 % pour des recettes journalières supérieures à 3 000 francs.22)
+10 % pour des recettes journalières jusqu'à 220* francs;
+15 % pour des recettes journalières de 221* francs à 1 100* francs;
+20 % pour des recettes journalières de 1 101* francs à 3 300* francs;
+25 % pour des recettes journalières supérieures à 3 300* francs.22)52)
 
 3
 
 Dans les cas prévus à l'article 122, alinéa 1, lettres c à fbis, l'impôt est perçu
 sur les recettes brutes au taux de :
-a) 20 % pour les tantièmes, jetons de présence, indemnités fixes et autres
-rémunérations (art. 122, al. 1, lettres c et d);
-b) 15 % pour les intérêts de créances hypothécaires (art. 122, al. 1, lettre e);
+a)
 
-56
-
-641.11
-c)32)
-
+20 % pour les tantièmes, jetons de présence, indemnités fixes et
+autres rémunérations (art. 122, al. 1, lettres c et d);
+b)
+15 % pour les intérêts de créances hypothécaires (art. 122, al. 1, lettre
+e);
+c)32)52) 10 % pour les pensions, retraites ou autres prestations (art. 122, al. 1,
+lettres f et fbis); pour les prestations en capital, l'impôt s'élève à :
+5,0 % pour les 53 400* premiers francs;
+6,0 % pour les 32 000* francs suivants;
+6,5 % pour les 32 000* francs suivants;
+7,0 % pour les 32 000* francs suivants;
+7,5 % au-delà.22)
 Substitution à
 l'impôt ordinaire
-
-10 % pour les pensions, retraites ou autres prestations (art. 122, al. 1,
-lettres f et fbis); pour les prestations en capital, l'impôt s'élève à :
-5,0 % pour les 50 000 premiers francs;
-6,0 % pour les 30 000 francs suivants;
-6,5 % pour les 30 000 francs suivants;
-7,0 % pour les 30 000 francs suivants;
-7,5 % au-delà.22)
 
 Art. 124 1 L'impôt à la source se substitue à l'impôt cantonal, à l'impôt
 communal et à l'impôt ecclésiastique perçus selon la procédure ordinaire.22)
 2
 
 L'article 120, alinéa 5, est applicable.
+
+59
+
+641.11
 
 TITRE TROISIEME : Débiteur
 Obligations du
@@ -3396,15 +3575,19 @@ imposables
 Art. 125 1 Le débiteur des prestations imposables a l'obligation :
 a)
 
-de retenir l'impôt à l'échéance des prestations en espèces et de prélever
-auprès du contribuable l'impôt dû sur les autres prestations, en particulier
-sur les revenus en nature et les pourboires;
-b) de remettre au contribuable un relevé ou une attestation indiquant le
+b)
+c)22)48)
+
+de retenir l'impôt à l'échéance des prestations en espèces et de
+prélever auprès du contribuable l'impôt dû sur les autres prestations,
+en particulier sur les revenus en nature et les pourboires;
+de remettre au contribuable un relevé ou une attestation indiquant le
 montant de l'impôt retenu;
-22)
-c) de verser périodiquement les impôts à la commune compétente, d'établir
-à l'intention de celle-ci les relevés correspondants et de lui permettre de
-consulter tous les documents utiles au contrôle de la perception.
+de verser périodiquement les impôts au Service des contributions,
+d'établir à l'intention de celui-ci les relevés correspondants et de lui
+permettre de consulter tous les documents utiles au contrôle de la
+perception.
+
 2
 
 Le débiteur des prestations imposables est responsable du paiement de
@@ -3413,6 +3596,7 @@ l'impôt à la source.
 
 Il doit également retenir l'impôt lorsque le contribuable est assujetti dans un
 autre canton.
+
 4
 
 Le débiteur des prestations imposables reçoit une commission de perception
@@ -3424,16 +3608,11 @@ contributions
 Art. 126 1 Si le débiteur des prestations imposables ne perçoit pas, en tout ou
 en partie, l'impôt à la source, le Service des contributions décide du montant à
 payer.
-
-57
-
-641.11
-
 2
 
-Le débiteur des prestations imposables et le contribuable peuvent former
-réclamation et recours contre une telle décision selon les dispositions de la
-présente loi (art. 157 et suivants).
+Le débiteur des prestations imposables, le contribuable et la commune
+intéressée peuvent former réclamation et recours contre une telle décision
+selon les dispositions de la présente loi (art. 157 et suivants).48)
 TITRE QUATRIEME : Relations intercantonales
 Relations
 intercantonales
@@ -3446,6 +3625,10 @@ Canton.
 Lorsque le contribuable n'est pas assujetti dans le Canton, le Service des
 contributions verse les impôts encaissés à l'autorité compétente du canton
 auquel appartient le droit d'imposer.
+
+60
+
+641.11
 3
 
 Lorsque le contribuable est assujetti dans le Canton et que le débiteur a son
@@ -3477,11 +3660,6 @@ forces hydrauliques, ainsi que des registres d'impôts.
 
 Ils sont soumis à la surveillance du Département des Finances et à la haute
 surveillance du Gouvernement.
-
-58
-
-641.11
-
 5
 
 Le Département des Finances peut allouer aux communes une bonification
@@ -3501,6 +3679,11 @@ b) Secret
 
 Art. 131 1 Les membres des autorités fiscales sont tenus de garder le secret
 sur les faits parvenus à leur connaissance dans l'exercice de leur fonction.
+
+61
+
+641.11
+
 2
 
 Ils ne fournissent des renseignements à d'autres autorités que lorsqu'une
@@ -3526,6 +3709,7 @@ déposée par le contribuable.
 
 Le contribuable a le droit de fournir tous les éléments qu'il juge utiles pour la
 détermination de sa taxation.
+
 3
 
 Il peut offrir des moyens de preuve et requérir des actes d'instruction.
@@ -3535,11 +3719,6 @@ Il peut offrir des moyens de preuve et requérir des actes d'instruction.
 L'autorité est tenue d'examiner les faits allégués par le contribuable ainsi
 que les preuves offertes, et d'administrer les preuves requises, dans la
 mesure où ces moyens ne paraissent pas d'emblée dénués de pertinence.
-
-59
-
-641.11
-
 Droit d'être
 entendu
 
@@ -3560,6 +3739,11 @@ dossier
 
 Art. 135 1 Le contribuable a le droit de consulter son dossier. Les époux qui
 doivent être taxés conjointement ont un droit de consultation réciproque.27)
+
+62
+
+641.11
+
 2
 
 La consultation des pièces autres que celles que le contribuable a déposées
@@ -3586,19 +3770,14 @@ autorisée à recevoir le courrier, toute notification doit être adressée aux 
 
 Les autorités fiscales peuvent exiger que le contribuable qui a son domicile
 ou son siège à l'étranger désigne un représentant en Suisse.
-
 Renvoi au Code
 de procédure
 administrative
 
 Art. 137 Pour le surplus, le Code de procédure administrative11) est
 applicable par analogie.
-
-60
-
-641.11
-
 SECTION 2 : Obligations du contribuable
+
 Collaboration
 
 Art. 138 1 Le contribuable est tenu de remettre à l'autorité une déclaration
@@ -3620,6 +3799,9 @@ pour chaque période fiscale, leurs comptes annuels signés (bilans, comptes
 de résultat) ou, en l'absence d'une comptabilité tenue selon l'usage
 commercial, l'état de leurs actifs et passifs, de leurs recettes et dépenses,
 ainsi que de leurs prélèvements et apports privés.
+63
+
+641.11
 4bis
 
 Les personnes physiques qui exercent une activité lucrative indépendante
@@ -3654,10 +3836,6 @@ Dans ce cas, l'autorité procède par appréciation en se fondant sur des
 coefficients expérimentaux, sur l'évolution de fortune ou sur la dépense du
 contribuable.
 
-61
-
-641.11
-
 CHAPITRE III : Dispositions générales de procédure
 Instruction
 
@@ -3678,6 +3856,11 @@ Le rapport consécutif à une expertise est en principe soumis au contribuable
 et approuvé ou contesté par lui séance tenante. S'il est établi ultérieurement, il
 est notifié à l'intéressé qui peut se prononcer à son sujet dans le délai imparti
 par l'autorité.
+
+64
+
+641.11
+
 3
 
 Si l'expertise révèle que la déclaration du contribuable était notablement
@@ -3709,11 +3892,6 @@ imposition incomplète.27)41)
 En particulier, le conservateur du Registre foncier annonce au Service des
 contributions dans les 8 jours tout fait parvenu à sa connaissance qui peut
 donner lieu à un gain immobilier.28)
-
-62
-
-641.11
-
 4
 
 Les organes des collectivités et des établissements auxquels ont été
@@ -3726,6 +3904,12 @@ Les organes de La Poste Suisse et des établissements publics de crédit sont
 libérés de l'obligation de donner des renseignements et des informations
 concernant les faits sur lesquels ils doivent garder le secret en vertu de
 dispositions légales spéciales.28)
+6
+
+Les autorités visées aux alinéas 1 et 2 sont habilitées à utiliser
+systématiquement le numéro d'assuré AVS pour l'accomplissement de leurs
+tâches légales, conformément aux dispositions de la loi fédérale du
+20 décembre 1946 sur l'assurance-vieillesse et survivants56).54)
 Traitement des
 données
 
@@ -3734,6 +3918,10 @@ citées à l’article 143, alinéa 1, échangent les données qui peuvent être
 l’accomplissement de leurs tâches. Les autorités citées à l’article 143,
 alinéa 2, communiquent aux autorités chargées de l’exécution de la présente
 loi les données qui peuvent être importantes pour son exécution.
+
+65
+
+641.11
 2
 
 Les données sont communiquées dans des cas d’espèce ou sous forme de
@@ -3756,8 +3944,7 @@ Art. 144 1 Sont tenus de remettre des attestations écrites au contribuable :
 a)27) les créanciers et les débiteurs, sur l'existence, le montant et les intérêts
 des dettes et des créances, ainsi que sur les sûretés dont elles sont
 assorties;
-b)
-les assureurs, sur la valeur de rachat des assurances-vie et sur les
+b)52) les assureurs, sur la valeur fiscale des assurances-vie et sur les
 prestations versées ou dues en vertu d'un contrat d'assurance;
 c)27) les institutions de prévoyance, sur les montants, les primes et les
 cotisations reçus;
@@ -3765,11 +3952,9 @@ d)
 les personnes qui ont ou ont eu des relations contractuelles avec le
 contribuable, sur les prétentions et prestations réciproques qui en
 découlent;
-
-63
-
-641.11
-e)28) les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et
+28)
+e)
+les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et
 autres personnes qui ont ou avaient la possession ou l'administration de
 la fortune du contribuable, sur cette fortune et les revenus de celle-ci.
 2
@@ -3787,22 +3972,25 @@ Le secret professionnel légalement protégé demeure réservé.
 
 Art. 145 1 Pour chaque période fiscale, une attestation est remise aux
 autorités fiscales par :
-a)
-
-l'employeur, sur ses prestations au travailleur et sur les montants versés
+a) l'employeur, sur ses prestations au travailleur et sur les montants versés
 par les caisses de retraite, de chômage, de compensation et d'autres
 institutions semblables;
 b) les personnes morales, sur les prestations versées aux membres de
 l'administration ou d'autres organes;
 c) les fondations, en outre, sur les prestations fournies à leurs bénéficiaires;
+
+66
+
+641.11
 d)27) les sociétés simples et les sociétés de personnes, sur tous les éléments
 qui revêtent de l'importance pour la taxation de leurs associés,
 notamment sur la part de ceux-ci au revenu et à la fortune de la société;
 un double de l'attestation est adressé au contribuable;
-e) les fonds de placement, sur les éléments déterminants pour l'imposition
-des immeubles détenus en propriété directe et leur rendement;
-28)
-f) les institutions de prévoyance, sur les prestations servies au titre de la
+52)
+e) les placements collectifs de capitaux, sur les éléments déterminants pour
+l'imposition des immeubles détenus en propriété directe et leur
+rendement;
+f)28) les institutions de prévoyance, sur les prestations servies au titre de la
 prévoyance professionnelle et de la prévoyance individuelle liée.
 2
 
@@ -3823,10 +4011,6 @@ Subrogation
 
 Art. 147 1 Les héritiers du contribuable, son tuteur ou le liquidateur lui sont
 subrogés dans une procédure de taxation en cours.
-
-64
-
-641.11
 2
 
 Les hoirs désignent un représentant commun dans un délai convenable; à
@@ -3848,6 +4032,11 @@ entre époux est supposée établie.27)
 
 Pour que les recours et autres écrits soient réputés introduits en temps utile,
 il suffit que l'un des époux ait agi dans les délais.28)
+
+67
+
+641.11
+
 Délais
 
 Art. 149 Pour les délais et leur restitution font règle, par analogie, les
@@ -3885,9 +4074,6 @@ Un nouveau délai de prescription commence à courir :
 a) lorsque l'autorité prend une mesure tendant à fixer ou faire valoir la
 créance d'impôt et en informe le contribuable ou une personne
 solidairement responsable avec lui du paiement de l'impôt;
-65
-
-641.11
 b) lorsque le contribuable ou une personne solidairement responsable avec
 lui reconnaît expressément la dette d'impôt;
 c) lorsqu'une poursuite pénale est introduite à la suite de soustraction d'impôt
@@ -3901,6 +4087,11 @@ Lieu de taxation
 
 Art. 152 1 Le lieu de taxation est déterminé par le rattachement personnel ou,
 à défaut, par le rattachement économique du contribuable.
+
+68
+
+641.11
+
 2
 
 S’il existe plusieurs rattachements économiques, le lieu de taxation est
@@ -3909,8 +4100,7 @@ déterminé par l’endroit où se trouvent les valeurs imposables les plus éle
 3
 
 En cas d'incertitude ou de conflit entre plusieurs communes, le Service des
-contributions fixe le lieu de taxation. Sa décision est soumise à opposition et à
-recours auprès de la Commission cantonale des recours en matière d'impôts.
+contributions fixe le lieu de taxation.52)
 Remise de la
 déclaration
 d'impôt
@@ -3938,11 +4128,6 @@ l'imposition.
 Le contribuable n'est pas libéré de ses obligations fiscales par le fait de
 n'avoir reçu aucune déclaration d'impôt. Il est en particulier tenu d'annoncer
 spontanément ses gains immobiliers.
-
-66
-
-641.11
-
 Dépôt de la
 déclaration
 d'impôt
@@ -3963,6 +4148,11 @@ de remise de la déclaration.
 Dans tous les cas, la déclaration complète doit être déposée jusqu'à la fin du
 mois d'octobre de l'année qui suit l'année fiscale ou six mois après réception,
 faute de quoi la taxation est arrêtée d'office.27)
+
+69
+
+641.11
+
 Préavis de la
 commune,
 transmission
@@ -3983,25 +4173,22 @@ procède aux investigations nécessaires.
 
 Si les données fournies demeurent insuffisantes, le Service des
 contributions procède à la taxation d'office (art. 140).
+
 3
 
 Il communique la décision de taxation au contribuable en lui indiquant les
 modifications apportées à sa déclaration ainsi que les voies de droit.
 4
 
+La commune obtient l'état des décisions communiquées à ses contribuables.
+
 Obligations de
 procédure
-
-La commune obtient l'état des décisions communiquées à ses contribuables.
 
 Art. 156a23) Le contribuable et le débiteur des prestations imposables doivent,
 sur demande des autorités fiscales, donner tous renseignements oraux ou
 écrits au sujet des éléments déterminants pour la perception de l'impôt à la
 source. Les articles 141 à 145 s'appliquent par analogie.
-
-67
-
-641.11
 
 Décision
 
@@ -4028,6 +4215,17 @@ se retourner contre le contribuable est réservé.
 
 Lorsque le débiteur de la prestation imposable a opéré une retenue d'impôt
 trop élevée, il doit restituer la différence au contribuable.
+
+70
+
+641.11
+
+3
+
+Si le contribuable ne travaille plus au service du débiteur de la prestation
+imposable qui a opéré une retenue d'impôt trop élevée, le Service des
+contributions restitue la différence au contribuable. L'article 188, alinéas 3 et
+4, demeure réservé.54)
 Voies de droit
 
 Art. 156d23) Les décisions rendues en matière d'impôt à la source sont
@@ -4043,24 +4241,21 @@ Introduction de la
 réclamation
 
 Art 157 1 Le contribuable et la commune intéressée peuvent adresser au
-Service des contributions une réclamation écrite contre la décision de taxation
-dans les 30 jours qui suivent sa notification.
+Service des contributions une réclamation écrite contre toute décision portant
+sur une matière réglée aux parties première, deuxième, troisième et
+quatrième, titre premier, sous réserve des décisions rendues dans les
+domaines mentionnés à l'article 168b.52)
 2
 
 La réclamation déposée contre une décision de taxation déjà motivée peut
 être considérée comme un recours et transmise à la Commission cantonale
 des recours si le contribuable et les autres ayants droit y consentent.27)
-
 3
 
 Le contribuable qui a été taxé d'office peut déposer une réclamation contre
 cette taxation uniquement pour le motif qu'elle est manifestement inexacte. La
 réclamation doit être motivée et indiquer, le cas échéant, les moyens de
 preuve.27)
-
-68
-
-641.11
 4
 
 Le Service des contributions transmet au contribuable la réclamation de la
@@ -4072,6 +4267,11 @@ décision
 Art. 158 1 Le Service des contributions vérifie tous les éléments de l'impôt et
 peut, après avoir entendu le contribuable, modifier la taxation au désavantage
 de ce dernier.
+
+71
+
+641.11
+
 2
 
 La réclamation peut être retirée tant que le Service des contributions n'a pas
@@ -4085,6 +4285,7 @@ Les principes qui régissent la procédure de taxation sont applicables.
 
 La nouvelle décision du Service des contributions contient les motifs et les
 voies de recours.
+
 5
 
 Frais
@@ -4118,10 +4319,6 @@ motifs
 
 Art. 161 1 Le délai de recours est de 30 jours à partir de la notification ou
 communication de la décision.
-
-69
-
-641.11
 2
 
 Le mémoire de recours doit contenir les conclusions et les motifs; les
@@ -4135,6 +4332,9 @@ la procédure
 
 Art. 162 1 La Commission cantonale des recours invite le Service des
 contributions à se déterminer et à produire le dossier officiel.
+72
+
+641.11
 2
 
 Elle établit les faits d'office et prend les mesures d'instruction nécessaires.
@@ -4143,7 +4343,6 @@ Elle établit les faits d'office et prend les mesures d'instruction nécessaires
 
 Tous les moyens de preuve prévus dans le Code de procédure
 administrative sont licites, à l'exception de l'affirmation supplétoire.
-
 4
 
 Pour le surplus, la Commission cantonale des recours a les mêmes
@@ -4159,7 +4358,6 @@ Elle arrête les décisions en séance plénière, sous réserve des compétence
 de son président qui vide comme juge unique les recours devenus sans objet,
 portant sur un impôt ou une amende n'excédant pas 300 francs, ou dirigés
 contre des décisions en matière de frais.
-
 3
 
 Si la Commission cantonale des recours envisage de modifier la décision sur
@@ -4178,15 +4376,15 @@ conformément au décret.
 
 Les frais sont mis à la charge des parties selon les règles générales de la
 procédure administrative.
-
-70
-
-641.11
-
 3
 
 La Commission cantonale des recours n'alloue de dépens que si la nature
 particulière de l'affaire le justifie.
+
+73
+
+641.11
+
 CHAPITRE III : Recours au Tribunal cantonal et au Tribunal fédéral27)
 SECTION 1 : Recours au Tribunal cantonal28)
 Droit de recours,
@@ -4206,6 +4404,7 @@ la décision.
 
 Le mémoire de recours doit contenir les conclusions et les motifs et indiquer
 les moyens de preuve.
+
 3
 
 Les motifs suivants peuvent être invoqués :
@@ -4235,25 +4434,25 @@ Procédure
 
 Art. 168 Pour la procédure font règle en outre les prescriptions du Code de
 procédure administrative.
-
-71
-
-641.11
-
 SECTION 2 : Recours au Tribunal fédéral28)
+
 Droit de recours,
 qualité de partie
 
 Art. 168a28) 1 L'arrêt de la Cour administrative peut faire l'objet d'un recours
-de droit administratif au Tribunal fédéral en application de l'article 73, alinéa 1,
-de la loi fédérale sur l'harmonisation des impôts directs des cantons et des
-communes3). Le contribuable, le Service des contributions et l'Administration
-fédérale des contributions ont qualité pour recourir.
+en matière de droit public devant le Tribunal fédéral en application de l'article
+73, alinéa 1, de la loi fédérale sur l'harmonisation des impôts directs des
+cantons et des communes3). Le contribuable, le Service des contributions et
+l'Administration fédérale des contributions ont qualité pour recourir.52)
+
+74
+
+641.11
+
 2
 
 En matière d'impôt à la source, la qualité pour recourir appartient également
 au débiteur de la créance fiscale.
-
 CHAPITRE IV : Révision
 Motifs de
 révision
@@ -4261,17 +4460,16 @@ révision
 Art. 169 1 Une décision entrée en force peut être révisée en faveur du
 contribuable, à sa demande ou d'office :
 a) lorsque des faits importants ou des preuves concluantes sont découverts;
-a) lorsque l'autorité qui a statué n'a pas tenu compte de faits importants ou
+b) lorsque l'autorité qui a statué n'a pas tenu compte de faits importants ou
 de preuves concluantes qu'elle connaissait ou devait connaître ou qu'elle a
 violé de quelque autre manière l'une des règles essentielles de la
 procédure;
-b) lorsqu'un crime ou un délit a influencé la décision.
+c) lorsqu'un crime ou un délit a influencé la décision.
 2
 
 La révision est exclue lorsque le requérant, en usant de l'attention
 raisonnablement exigible, aurait pu faire valoir le motif de révision invoqué au
 cours de la procédure ordinaire déjà.
-
 Délai
 
 Art. 170 La demande de révision doit être déposée dans les 90 jours qui
@@ -4291,11 +4489,6 @@ statue à nouveau.
 
 Le rejet de la demande de révision et la nouvelle décision peuvent être
 attaqués par les mêmes voies de droit que la décision antérieure.
-
-72
-
-641.11
-
 4
 
 Pour le surplus, les dispositions relatives à la procédure suivie lors de la
@@ -4307,6 +4500,10 @@ décisions
 Art. 172 1 Les erreurs de calcul et de transcription figurant dans une décision
 entrée en force peuvent être corrigées par l'autorité qui les a commises, sur
 demande ou d'office, dans les cinq ans qui suivent la notification.
+
+75
+
+641.11
 2
 
 La correction de l'erreur ou le refus d'y procéder peuvent être attaqués par
@@ -4343,11 +4540,12 @@ Procédure
 
 Art. 175 1 Le contribuable est avisé par écrit de l'ouverture d'une procédure
 en rappel d'impôt.
+1bis
 
-73
-
-641.11
-
+Si, au moment de l'ouverture de la procédure en rappel d'impôt, aucune
+procédure pénale pour soustraction d'impôt n'est ouverte ni pendante ni ne
+peut être exclue d'emblée, le contribuable est avis qu'une procédure pénale
+pour soustraction d'impôt pourra ultérieurement être ouverte contre lui.54)
 2
 
 Lorsque la procédure n'est pas encore introduite au décès du contribuable
@@ -4357,6 +4555,11 @@ héritiers.
 
 Pour le surplus, les dispositions concernant les principes généraux de
 procédure, les procédures de taxation et de recours s'appliquent par analogie.
+
+76
+
+641.11
+
 TITRE TROISIEME : Perception
 CHAPITRE PREMIER : Autorités, modalités de perception
 Autorités de
@@ -4400,25 +4603,25 @@ Art. 177a28) 1 Les impôts provisoires peuvent être perçus par acomptes.
 
 Les paiements par acomptes sont imputés sur les impôts dus selon la
 taxation définitive.
-
-74
-
-641.11
 3
 
 c) Décompte
 intermédiaire
 
+Le Parlement fixe les modalités de perception par voie de décret.
+
 Art. 177b28) 1 Pour les impôts périodiques, un décompte intermédiaire est
 envoyé au contribuable vers la fin de l'année fiscale ou, lorsque l'année
 fiscale ne correspond pas à l'année civile, durant l'année au cours de laquelle
 la période fiscale prend fin.
+
+77
+
+641.11
 2
 
 d) Décompte
 final
-
-Le Parlement fixe les modalités de perception par voie de décret.
 
 Les voies de droit ne sont pas ouvertes contre le décompte intermédiaire.
 
@@ -4432,6 +4635,7 @@ précédemment effectués, ainsi que des intérêts.
 
 Si les montants perçus à titre provisoire sont insuffisants, la différence est
 exigée; les montants perçus en trop sont restitués.
+
 e) Remboursement d'impôt
 1. Epoux non
 séparés
@@ -4466,10 +4670,6 @@ Pour les impôts dus par les personnes morales pour lesquelles l'exercice
 commercial ne coïncide pas avec l'année civile, l'autorité fiscale peut avancer
 le terme général d'échéance jusqu'à la date de la clôture de l'exercice
 commercial.28)
-
-75
-
-641.11
 2ter
 
 A l'exception des échéances prévues aux alinéas 3 et 4, l'échéance n'est
@@ -4482,6 +4682,10 @@ Sont échus dès la notification de la décision :
 a) les impôts fixés selon les articles 12, 37 et 37a;27)
 b) l'impôt sur les gains immobiliers;
 c) les rappels d'impôt et les amendes fiscales.
+
+78
+
+641.11
 4
 
 L'impôt est en outre échu :
@@ -4519,21 +4723,19 @@ le bénéfice et le capital doivent être acquittés au terme général d'éché
 
 Les impôts découlant du décompte final doivent être payés dans un délai de
 30 jours.
-
 3
 
 Les autres impôts ainsi que les amendes et les frais doivent être acquittés
 dans les 30 jours qui suivent l'échéance.
-
-76
-
-641.11
-
 Paiements
 volontaires
 
 Art. 180a28) Le contribuable peut effectuer des paiements volontaires jusqu'au
 décompte final.
+
+79
+
+641.11
 
 Intérêts
 compensatoires
@@ -4565,6 +4767,7 @@ rémunératoire
 Les paiements volontaires et l'impôt perçu en trop bénéficient d'un intérêt
 rémunératoire dès le jour de leur paiement. L'article 188, alinéa 2, est
 réservé.27)
+
 3
 
 Taux
@@ -4589,10 +4792,6 @@ de taxation.27)
 
 …29)
 
-77
-
-641.11
-
 3
 
 Pour la suspension et l'interruption de la prescription, l'article 151, alinéa 2,
@@ -4601,6 +4800,10 @@ lettres b et c, et alinéa 3, est applicable par analogie.27)
 
 La prescription est acquise dans tous les cas dix ans à compter de la fin de
 la période fiscale au cours de laquelle la taxation est entrée en force.28)
+80
+
+641.11
+
 Sommation
 
 Art. 183 1 Le contribuable qui n'a pas payé l'impôt dû dans les délais est
@@ -4612,7 +4815,6 @@ Poursuite
 
 Sous réserve de la prise de garanties, une poursuite est introduite contre le
 contribuable qui n'a pas donné suite à une deuxième sommation.
-
 2bis
 
 Si le débiteur de l'impôt n'a pas de domicile en Suisse ou qu'un séquestre
@@ -4640,27 +4842,30 @@ paiement est différé.
 
 Les facilités de paiement peuvent être subordonnées à des conditions ou à
 l'obtention de garanties appropriées.
-
 3
 
 Les facilités de paiement qui ont été accordées sont révoquées lorsque les
 circonstances qui justifiaient leur octroi n'existent plus ou que les conditions
 auxquelles elles sont subordonnées ne sont pas remplies.
+3bis
+
+Les autorités de perception se prononcent de manière définitive.54)
+
 4
 
 Le Département des Finances précise les modalités d'octroi des facilités de
 paiement.
-
-78
-
-641.11
-
 Remise
 a) Demande
 
 Art. 185 1 La dette fiscale est remise partiellement ou totalement au
 contribuable qui est tombé dans le dénuement ou pour qui le paiement
 entraînerait des conséquences très dures.
+
+81
+
+641.11
+
 2
 
 Les demandes de remise doivent être présentées à la commune de domicile
@@ -4711,12 +4916,13 @@ La demande en restitution doit être adressée au Service des contributions
 dans les cinq ans suivant la fin de l'année civile au cours de laquelle le
 paiement a eu lieu. Le rejet de la demande en restitution ouvre les mêmes
 voies de droit qu'une décision de taxation.
+
 4
 
 Le droit à la restitution s'éteint dix ans après la fin de l'année au cours de
 laquelle a eu lieu le paiement.
 
-79
+82
 
 641.11
 
@@ -4750,7 +4956,11 @@ Elle garantit l'impôt sur le gain immobilier ainsi que l'impôt sur la fortune
 afférent aux immeubles et aux forces hydrauliques dû pour l'année de
 l'ouverture de la faillite ou de la réquisition de vente ainsi que pour les deux
 années précédentes.
+4
 
+La décision d'hypothèque légale est sujette à recours de droit administratif à
+la Cour administrative dans les 30 jours qui suivent sa notification; elle n'est
+pas soumise à opposition.54)
 Sûretés
 
 Art. 191 1 Si le contribuable n'a pas de domicile en Suisse ou que la créance
@@ -4763,16 +4973,15 @@ La demande de sûretés indique le montant à garantir; elle est
 immédiatement exécutoire. Dans la procédure de poursuite, elle produit les
 mêmes effets qu'un jugement exécutoire.22)
 
+83
+
+641.11
+
 3
 
 Les sûretés doivent être fournies en argent, en titres sûrs et négociables ou
 sous la forme du cautionnement d'une banque ou de deux cautions solidaires
 solvables.
-
-80
-
-641.11
-
 4
 
 La décision de demande de sûretés est sujette à recours de droit
@@ -4786,6 +4995,7 @@ Le recours ne suspend pas l'exécution de la demande de sûretés.
 
 La procédure de séquestre selon les dispositions de la loi fédérale sur la
 poursuite pour dettes et la faillite est réservée.
+
 Séquestre
 
 Art. 191a23) 1 La demande de sûretés est assimilée à l'ordonnance de
@@ -4796,6 +5006,7 @@ compétent.
 
 L'opposition à l'ordonnance de séquestre prévue à l'article 278 de la loi
 fédérale sur la poursuite pour dettes et la faillite est irrecevable.27)
+
 Radiation du
 registre du
 commerce
@@ -4831,14 +5042,15 @@ enfants mineurs sous son autorité parentale.
 
 Les faits qui revêtent de l'importance pour la taxation sont établis et
 mentionnés dans l'inventaire.
+
+84
+
+641.11
+
 Procédure
 
 Art. 194 1 Afin d'assurer l'exactitude de l'inventaire, la succession est mise
 sous scellés sans retard.
-
-81
-
-641.11
 2
 
 Les héritiers et les personnes qui administrent ou ont la garde des biens
@@ -4865,7 +5077,6 @@ Les héritiers et les représentants légaux des héritiers qui faisaient ménag
 commun avec le défunt ou avaient la garde ou l'administration de certains de
 ses biens doivent également permettre la visite de leurs propres locaux et
 meubles.
-
 3
 
 Les héritiers, les représentants légaux d'héritiers, l'administrateur de la
@@ -4890,10 +5101,14 @@ remplie, le tiers peut fournir directement à l'autorité compétente les
 renseignements demandés.
 3
 
+Pour le surplus, les articles 144 et 145 s'appliquent par analogie.
+
+85
+
+641.11
+
 Dispositions
 d'application
-
-Pour le surplus, les articles 144 et 145 s'appliquent par analogie.
 
 Art. 197
 décret.
@@ -4907,14 +5122,10 @@ Il détermine notamment :
 
 a)
 b)
+c)
 
 l'autorité compétente pour dresser l'inventaire;
 la procédure d'établissement de l'inventaire;
-82
-
-641.11
-c)
-
 les rapports entre l'inventaire fiscal et les différentes formes d'inventaires
 prévues par le droit fédéral.
 
@@ -4931,6 +5142,7 @@ ses mesures d'application, est puni d'une amende.
 
 L'amende s'élève à 1 000 francs27) au plus, et à 10 000 francs au plus dans
 les cas graves ou de récidive.
+
 Soustraction
 d'impôt
 
@@ -4955,6 +5167,10 @@ Art. 200 Celui qui tente intentionnellement de commettre une soustraction
 d'impôt est puni d'une amende fixée aux deux tiers de celle qui aurait été
 infligée en cas de soustraction consommée.
 
+86
+
+641.11
+
 Instigation et
 complicité
 
@@ -4967,11 +5183,6 @@ par le contribuable.
 L'amende est de 10 000 francs au plus, et de 50 000 francs au plus dans les
 cas graves ou de récidive. En outre, l'autorité fiscale peut exiger de
 l'instigateur ou du complice le paiement solidaire de l'impôt soustrait.27)
-
-83
-
-641.11
-
 Dissimulation ou
 distraction de
 biens
@@ -5002,68 +5213,65 @@ lui est applicable par analogie.28)
 
 Les peines encourues par les organes ou ses représentants en vertu de
 l'article 201 demeurent réservées.
-
 3
 
 Les alinéas 1 et 2 s'appliquent par analogie aux corporations et
 établissements de droit étranger et aux communautés de personnes
 étrangères sans personnalité juridique.
-Héritiers
+Responsabilité
+des époux en
+cas de
+soustraction
 
-Art. 20430)
-
-Autorités
-
-Art. 20534) 1 La procédure en soustraction d'impôt, la procédure en violation
-des obligations de procédure et la procédure contre des contraventions en
-matière d'inventaire sont généralement menées conjointement à une
-procédure de taxation, une procédure de rappel d'impôt ou une procédure de
-recours conformément à la présente loi.
+Art. 20430)54) 1 Le contribuable marié qui vit en ménage commun avec son
+conjoint ne répond que de la soustraction des éléments imposables qui lui
+sont propres. L'article 201 est réservé.
 2
 
-Jusqu'à l'échéance du délai de recours, le contribuable ou les participants au
-sens de l'article 201 peuvent demander que l'affaire soit transmise au
-procureur général, qui procède en application des articles 96 et suivants du
-Code de procédure pénale14). Dans la procédure pénale, le Service des
-contributions peut exercer les droits de partie. L'obligation de collaborer à la
-procédure de rappel d'impôt est suspendue durant la procédure.
+Le seul fait de contresigner la déclaration d'impôt commune n'est pas
+constitutif d'une infraction au sens de l'article 201.
 
-84
+87
 
 641.11
 
+Autorités
+
+Art. 20534)52) 1 Les cas de soustraction consommée, de tentative de
+soustraction, ainsi que de dissimulation ou de distraction de biens
+successoraux sont traités par le Service des contributions.
+2
+
+La violation des obligations de procédure est réprimée par l'autorité devant
+laquelle le dossier fiscal est pendant.
 3
 
-Lorsque l'affaire est portée devant le procureur général, ce dernier ou le juge
-d'instruction à qui l'affaire est transmise est compétent pour les infractions
-commises par le conjoint du contribuable ainsi que pour tous les actes de
-participation.
-4
-
-Lorsque, malgré sommation, le contribuable ne satisfait pas à son obligation
-de collaborer dans la procédure menée conformément à l'alinéa 1, le Service
-des contributions ou l'instance de recours peut transmettre le dossier au
-procureur général selon l'alinéa 2. Cette transmission saisit définitivement la
-justice pénale.
+L'autorité compétente à l'égard de l'auteur l'est également pour les
+participants à l'infraction.
 Procédure
-menée par les
-autorités fiscales
 
-Art. 206 1 L'ouverture d'une procédure pour infraction est communiquée par
-écrit à l'intéressé, qui est informé de son droit de demander que sa cause soit
-portée devant la justice pénale et invité, cas échéant, à se prononcer sur les
-griefs formulés à son encontre.34)
-1bis
-
-La procédure pour violation des obligations de procédure peut être ouverte
-directement par le prononcé d'une amende. Dans ce cas, le contribuable est
-informé dans le prononcé d'amende de son droit de demander que sa cause
-soit portée devant la justice pénale.35)
+Art. 20652) 1 L'ouverture d'une procédure pour infraction est communiquée
+par écrit à l'intéressé, qui est invité à se prononcer sur les griefs formulés à
+son encontre.
 2
+
+Dans les cas d'ouverture d'une procédure pour soustraction d'impôt,
+l'intéressé est en outre informé de son droit de refuser de déposer et de
+collaborer.
+
+3
+
+Les moyens de preuve rassemblés dans le cadre de la procédure en rappel
+d'impôt ne peuvent être utilisés dans la procédure pour soustraction d'impôt
+que s'ils n'ont été rassemblés ni sous la menace d'une taxation d'office au
+sens de l'article 140, avec inversion du fardeau de la preuve en application de
+l'article 157, alinéa 3, ni sous la menace d'une amende en cas de violation
+d'une obligation de procédure.
+4
 
 L'instruction terminée, l'autorité rend une décision de condamnation ou de
 non-lieu qui est notifiée par écrit à l'intéressé.
-2bis
+5
 
 La décision de condamnation contient les indications suivantes :
 
@@ -5076,17 +5284,16 @@ f) les moyens de preuve;
 g) la faute;
 h) la sanction;
 i) les voies de droit;
-j) de brefs motifs.35)
-3
+j) de brefs motifs.
+6
 
-Les principes généraux de procédure ainsi que les règles de la procédure de
-taxation et de recours s'appliquent par analogie.
-
-85
+Les dispositions concernant les principes généraux de procédure, les
+procédures de taxation et de recours s'appliquent par analogie.
+88
 
 641.11
 
-4
+7
 
 Les frais occasionnés par des mesures spéciales d'instruction (expertise
 comptable, auditions) sont en principe mis à la charge de la personne
@@ -5094,7 +5301,6 @@ reconnue coupable. Ils peuvent également être imputés à celle qui bénéfici
 d'un non-lieu lorsque, par son comportement fautif, elle a amené l'autorité à
 entreprendre la poursuite pénale ou qu'elle a considérablement compliqué ou
 ralenti l'instruction.
-
 Prescription de la
 poursuite pénale
 
@@ -5120,7 +5326,6 @@ prescription; l'interruption de prescription vaut à l'égard de l'ensemble des
 participants. Aucune sanction ne peut cependant plus être prononcée après
 l'écoulement d'une durée égale au délai de prescription initial augmenté de la
 moitié.27)
-
 Perception
 
 Art. 208 1 Les amendes et frais qui résultent d'une procédure pénale sont
@@ -5139,10 +5344,9 @@ attestations de tiers, dans le dessein de tromper l’autorité fiscale, est pun
 d'une peine privative de liberté de trois ans au plus ou d'une peine
 pécuniaire.41)46)
 
-86
+89
 
 641.11
-
 2
 
 La répression de la soustraction est réservée.
@@ -5197,7 +5401,7 @@ définitivement fixée dans le cadre de la révision générale des valeurs
 officielles doit être prise en compte lorsqu'elle est inférieure à la valeur
 officielle actuelle majorée de 30 %.26)
 
-87
+90
 
 641.11
 
@@ -5227,7 +5431,6 @@ réservée.
 L'article 62 s'applique aux revenus extraordinaires réalisés en 1987 et 1988
 qui ne peuvent être imposés durant une année fiscale entière en raison de la
 fin de l'assujettissement ou d'une taxation intermédiaire survenue en 1989.
-
 3
 
 Un impôt spécial calculé conformément à l'article 62 peut en outre être perçu
@@ -5242,7 +5445,6 @@ participations, les gains provenant du commerce d'immeubles, les
 réévaluations comptables d'éléments de fortune, les provisions et réserves
 dissoutes, les amortissements et provisions justifiés par l'usage commercial
 qui ont été omis, ainsi que les abandons de créances non justifiés.
-
 Introduction de la Art. 215a28) 1 Pour la première période fiscale (2001) suivant la modification
 taxation annuelle
 mentionnée à l'article 56, la taxation relative à l'impôt sur le revenu des
@@ -5262,7 +5464,7 @@ charges qui sont en rapport immédiat avec l'acquisition des revenus
 extraordinaires peuvent être déduites. Les déductions prévues à l'article 34 ne
 sont pas octroyées.
 
-88
+91
 
 641.11
 
@@ -5275,6 +5477,7 @@ revenus extraordinaires provenant d'une activité lucrative indépendante, tels
 que les bénéfices en capital, les réévaluations comptables d'éléments de
 fortune, les provisions dissoutes, ainsi que les provisions et les
 amortissements justifiés par l'usage commercial qui ont été omis.
+
 4
 
 Les charges extraordinaires supportées pendant la période fiscale précédant
@@ -5321,7 +5524,7 @@ et dans tous les cas dès 50 000 francs, au bénéfice calculé selon l'alinéa 
 l'impôt sera déterminé sur la base de la moyenne entre ce dernier et le
 bénéfice imposable réalisé en 1987/1988.
 
-89
+92
 
 641.11
 
@@ -5390,7 +5593,7 @@ Ces frais ne donnent pas droit à une remise d'impôt pour l'année fiscale
 1993 (art. 185), sauf s'ils sont répétitifs et dus à un état ou une maladie
 chronique (placement dans un home, diabète).
 
-90
+93
 
 641.11
 
@@ -5452,7 +5655,7 @@ Art. 217g28) 1 L'adaptation des déductions de l'impôt sur le revenu à
 l'évolution de l'indice des prix à la consommation (art. 38 LI) est supprimée
 pour l'année fiscale 2001.
 
-91
+94
 
 641.11
 
@@ -5513,7 +5716,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Claude Hêche
 Le vice-chancelier : Jean-Claude Montavon
 
-92
+95
 
 641.11
 * Montants sujets à indexation (art. 38); voir arrêtés du Gouvernement et du Parlement
@@ -5533,8 +5736,7 @@ RS 642.21
 6)
 RS 831.40
 7)
-Voir actuellement l'art. 36, al. 2, de loi fédérale du 18 mars 1994 sur les fonds de
-placement (RS 951.31)
+RS 951.31
 8)
 RS 210
 9)
@@ -5608,10 +5810,9 @@ Nouvelle teneur selon le ch. I de la loi du 18 février 2004, en vigueur depuis 
 38)
 Introduit par le ch. I de la loi du 18 février 2004, en vigueur depuis le 1er janvier 2005
 
-93
+96
 
 641.11
-
 39)
 
 Nouvelle teneur selon le ch. l de la loi du 31 août 2005, en vigueur depuis le 1er janvier
@@ -5637,8 +5838,29 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1e
 47)
 Nouvelle teneur selon le ch. l de la loi du 23 mai 2007, en vigueur depuis le 1er janvier
 2007
+48)
+Nouvelle teneur selon le ch. l de la loi du 25 janvier 2006, en vigueur depuis le 1er janvier
+2009
+49)
+Introduit par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier 2008
+50)
+RS 822.41
+51)
+Nouvelle teneur selon le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier
+2008
+52)
+Nouvelle teneur selon le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier
+2009
+53)
+RS 192.12
+54)
+Introduit(e) par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier 2009
+55)
+Abrogé(e)(s) par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier 2009
+56)
+RS 831.10
 
-94
+97
 
 641.11
 
@@ -5650,105 +5872,109 @@ Genre d'impôt .................................................................
 Impôt simple et quotité................................................................................................... 2
 Droit fiscal intercantonal et international ........................................................................ 3
 Allégements ................................................................................................................... 4
-Privilège fiscal................................................................................................................ 5
-Conventions fiscales...................................................................................................... 6
+Privilège fiscal ................................................................................................................ 5
+Conventions fiscales ...................................................................................................... 6
 TITRE DEUXIEME : Imposition des personnes physiques
 CHAPITRE PREMIER : Assujettissement
-Assujettissement en raison d'un rattachement personnel.............................................. 7
+Assujettissement en raison d'un rattachement personnel .............................................. 7
 Assujettissement en raison d'un rattachement économique
 a) Entreprises, établissements stables, immeubles ....................................................... 8
 b) Autres éléments......................................................................................................... 9
-Membres et représentants des missions diplomatiques .............................................. 9a
+Exemption .................................................................................................................... 9a
 Etendue ....................................................................................................................... 10
 Pertes subies à l'étranger .......................................................................................... 10a
 Calcul de l'impôt en cas d'assujettissement partiel ...................................................... 11
 Début et fin de l'assujettissement ................................................................................ 12
 CHAPITRE II : Impôt sur le revenu
 SECTION 1 : Revenu soumis à l'impôt
-Principe........................................................................................................................ 13
-Revenus exonérés....................................................................................................... 14
-Produit d'une activité lucrative dépendante ................................................................. 15
+Principe ........................................................................................................................ 13
+Revenus exonérés ....................................................................................................... 14
+Produit d'une activité lucrative dépendante.................................................................. 15
 Produit d'une activité lucrative indépendante............................................................... 16
+c) Imposition partielle des revenus produits par des participations
+de la fortune commerciale.......................................................................................... 16b
 Restructurations........................................................................................................... 17
 Rendement de la fortune
 a) Fortune mobilière..................................................................................................... 18
-b) Fortune immobilière................................................................................................. 19
+Cas particuliers .......................................................................................................... 18a
+b) Fortune immobilière ................................................................................................. 19
 Rentes viagères et revenus périodiques analogues .................................................... 20
-Revenus provenant de la prévoyance sociale ou professionnelle ............................... 21
+Revenus provenant de la prévoyance sociale ou professionnelle................................ 21
 Autres revenus............................................................................................................. 22
+
+98
+
+641.11
+Article
 SECTION 2 : Détermination du revenu net
 Activité lucrative dépendante
 a) Frais effectifs ........................................................................................................... 23
 b) Déductions forfaitaires............................................................................................. 24
-
-95
-
-641.11
-Article
 Activité lucrative indépendante
 a) En général ............................................................................................................... 25
-b) Amortissements ....................................................................................................... 26
+b) Amortissements....................................................................................................... 26
 c) Provisions ................................................................................................................ 27
-d) Remploi.................................................................................................................... 28
+d) Remploi ................................................................................................................... 28
 e) Déduction des pertes............................................................................................... 29
 Fortune privée.............................................................................................................. 30
 Déductions générales
 a) Prévoyance, assurances ......................................................................................... 31
-b) Autres déductions .................................................................................................... 32
+b) Autres déductions.................................................................................................... 32
 SECTION 3 : Détermination du revenu imposable
-Principe ........................................................................................................................ 33
-Déductions personnelles.............................................................................................. 34
+Principe........................................................................................................................ 33
+Déductions personnelles ............................................................................................. 34
 SECTION 4 : Calcul de l'impôt
 Taux unitaires .............................................................................................................. 35
 Indemnités en capital remplaçant des prestations périodiques.................................... 36
 Prestations en capital à caractère de prévoyance ....................................................... 37
 Gains de loterie.......................................................................................................... 37a
+Procédure simplifiée selon la loi fédérale sur le travail au noir .................................. 37b
 SECTION 5 :Compensation des effets de la fluctuation de l'indice des prix
-Compensation des effets de la fluctuation de l'indice des prix ..................................... 38
+Compensation des effets de la fluctuation de l'indice des prix..................................... 38
 CHAPITRE III : Impôt sur la fortune
 SECTION 1 : Objet
-Principe ........................................................................................................................ 39
-Exonérations ................................................................................................................ 40
+Principe........................................................................................................................ 39
+Exonérations................................................................................................................ 40
 Dettes .......................................................................................................................... 41
 SECTION 2 : Evaluation
-Principe ........................................................................................................................ 42
+Principe........................................................................................................................ 42
 Immeubles
-a) Principe.................................................................................................................... 43
+a) Principe ................................................................................................................... 43
 b) Lieu........................................................................................................................ 43a
-c) Durée ..................................................................................................................... 43b
-d) Revision générale .................................................................................................. 43c
+c) Durée..................................................................................................................... 43b
+d) Revision générale...................................................................................................43c
 e) Mise à jour
-1. ordinaire ................................................................................................................. 43d
+1. ordinaire................................................................................................................. 43d
+99
+
+641.11
+Article
 2. extraordinaire ......................................................................................................... 43e
 Fortune commerciale ................................................................................................... 44
 Titres, créances et droits.............................................................................................. 45
 Assurances sur la vie................................................................................................... 46
-
-96
-
-641.11
-Article
 SECTION 3 : Déductions
 Montant des déductions............................................................................................... 47
 SECTION 4 : Calcul de l'impôt
 Taux unitaire ................................................................................................................ 48
-Compensation des effets de la fluctuation de la valeur de l'argent .............................. 49
+Compensation des effets de la fluctuation de l'indice des prix ..................................... 49
 CHAPITRE IV : Règles particulières
-Epoux, enfants sous autorité parentale ....................................................................... 50
+Epoux, enfants sous autorité parentale........................................................................ 50
 Partenariat enregistré ................................................................................................ 50a
 Communautés de personnes sans personnalité juridique ........................................... 51
-Communauté héréditaire et sociétés de personnes................................................... 51a
+Communauté héréditaire, sociétés de personnes et placements collectifs de capitaux
+................................................................................................................................... 51a
 Succession fiscale ....................................................................................................... 52
-Responsabilité pour le paiement de l'impôt ................................................................. 53
+Responsabilité pour le paiement de l'impôt.................................................................. 53
 Impôt d'après la dépense............................................................................................. 54
 CHAPITRE V : Imposition dans le temps
 SECTION 1 : Année fiscale
 Année fiscale ............................................................................................................... 55
 SECTION 2 : Taxation ordinaire
-Calcul du revenu.......................................................................................................... 56
-Calcul de la fortune...................................................................................................... 58
-Epoux ........................................................................................................................ 58a
-Enfant mineur ............................................................................................................ 58b
+Calcul du revenu .......................................................................................................... 56
+Calcul de la fortune ...................................................................................................... 58
+Epoux......................................................................................................................... 58a
+Enfant mineur............................................................................................................. 58b
 SECTION 3 : Taxation intermédiaire
 (articles 59 et 60 abrogés)
 SECTION 4 : Eléments extraordinaires
@@ -5757,18 +5983,17 @@ SECTION 5 : Taxation spéciale
 Prestations en capital, gains de loterie et gains immobiliers........................................ 63
 TITRE TROISIEME : Imposition des personnes morales
 CHAPITRE PREMIER : Assujettissement
-Rattachement personnel.............................................................................................. 64
+Rattachement personnel .............................................................................................. 64
+100
+
+641.11
+Article
 Rattachement économique .......................................................................................... 65
 Etendue de l'assujettissement ..................................................................................... 66
 Pertes subies à l'étranger .......................................................................................... 66a
 Début et fin de l'assujettissement ................................................................................ 67
 Responsabilité solidaire............................................................................................... 68
 Exonérations................................................................................................................ 69
-
-97
-
-641.11
-Article
 CHAPITRE II : Impôt sur le bénéfice
 Objet ............................................................................................................................ 70
 Charges ....................................................................................................................... 71
@@ -5776,29 +6001,36 @@ Eléments non déterminants ....................................................
 Restructurations........................................................................................................... 73
 Evaluation .................................................................................................................... 74
 Amortissements ......................................................................................................... 74a
-Remploi...................................................................................................................... 74b
-Déduction des pertes ................................................................................................... 75
-Associations, fondations et fonds de placement .......................................................... 76
+Remploi ..................................................................................................................... 74b
+Déduction des pertes................................................................................................... 75
+Associations, fondations et placements collectifs de capitaux ..................................... 76
 Calcul de l'impôt
 a) En général ............................................................................................................... 77
-b) Réduction................................................................................................................. 78
+b) Réduction ................................................................................................................ 78
+c) Placements collectifs de capitaux .......................................................................... 78a
 CHAPITRE III : Impôt sur le capital
 Objet ............................................................................................................................ 79
-Evaluation des réserves............................................................................................... 80
+Evaluation des réserves .............................................................................................. 80
 Associations, fondations et fonds de placement .......................................................... 81
-Calcul de l'impôt........................................................................................................... 82
+Calcul de l'impôt .......................................................................................................... 82
 CHAPITRE IV : Sociétés holding et de domicile
-Sociétés holding........................................................................................................... 83
-Sociétés de domicile .................................................................................................... 84
+Sociétés holding .......................................................................................................... 83
+Sociétés de domicile.................................................................................................... 84
 Conventions de double imposition ............................................................................. 84a
+Changement de statut ............................................................................................... 84b
 CHAPITRE V : Imposition dans le temps
 Période fiscale ............................................................................................................. 85
-Base d'évaluation......................................................................................................... 86
+Base d'évaluation ........................................................................................................ 86
 TITRE QUATRIEME : Impôt sur les gains immobiliers
 CHAPITRE PREMIER : Généralités
 Objet ............................................................................................................................ 87
 Assujettissement.......................................................................................................... 88
 Aliénation ..................................................................................................................... 89
+
+101
+
+641.11
+Article
 Exceptions à l'imposition
 a) (Non-assujettissement : article 90 abrogé)
 b) Imposition différée ................................................................................................... 91
@@ -5809,37 +6041,37 @@ a) En général ................................................................
 b) (Acquisition par voie de succession ou donation : article 94 abrogé)
 c) En cas d'imposition différée ..................................................................................... 95
 d) En cas d'aliénation partielle ..................................................................................... 96
-98
-
-641.11
-
-Article
 Impenses ..................................................................................................................... 97
 Produit ........................................................................................................................ 98
 Imposition dans le temps ........................................................................................... 100
-Calcul du gain immobilier........................................................................................... 101
+Calcul du gain immobilier ........................................................................................... 101
 CHAPITRE III : Calcul de l'impôt
-Tarif .......................................................................................................................... 102
+Tarif ........................................................................................................................... 102
 Majoration de l'impôt ................................................................................................. 103
-Réduction de l'impôt ................................................................................................. 104
+Réduction de l'impôt .................................................................................................. 104
 DEUXIEME PARTIE : Impôts communaux
 TITRE PREMIER : Impôts communaux ordinaires
 Principe ..................................................................................................................... 105
 Quotité ...................................................................................................................... 106
 Règlement d'impôt ..................................................................................................... 107
 Relations intercommunales
-a) Principe ................................................................................................................. 108
+a) Principe.................................................................................................................. 108
 b) Plan de partage ..................................................................................................... 109
-c) Dispositions d'exécution ........................................................................................ 110
-d) Droit complémentaire ............................................................................................ 111
+c) Dispositions d'exécution......................................................................................... 110
+d) Droit complémentaire............................................................................................. 111
 TITRE DEUXIEME : Impôt communal spécial (taxe immobilière)
 Assujettissement........................................................................................................ 112
 Exceptions ................................................................................................................. 113
 Taux et calcul de la taxe ............................................................................................ 114
 Taxation et perception ............................................................................................... 115
 TITRE TROISIEME : Impôts communaux extraordinaires
-Principe...................................................................................................................... 116
-Règlement ................................................................................................................. 117
+Principe ...................................................................................................................... 116
+Règlement.................................................................................................................. 117
+
+102
+
+641.11
+Article
 TROISIEME PARTIE : Imposition à la source
 TITRE PREMIER : Personnes physiques domiciliées ou en séjour dans le Canton
 Personnes soumises à l'impôt à la source................................................................. 118
@@ -5850,21 +6082,16 @@ TITRE DEUXIEME : Personnes sans domicile ou séjour en Suisse
 Personnes soumises à l'impôt à la source................................................................. 122
 Prestations imposables ............................................................................................. 123
 Substitution à l'impôt ordinaire................................................................................... 124
-
-99
-
-641.11
-Article
 TITRE TROISIEME : Débiteur
 Obligations du débiteur des prestations imposables.................................................. 125
 Taxation par le Service des contributions .................................................................. 126
 TITRE QUATRIEME : Relations intercantonales
-Relations intercantonales........................................................................................... 127
-Dispositions d'exécution............................................................................................. 128
+Relations intercantonales .......................................................................................... 127
+Dispositions d'exécution ............................................................................................ 128
 QUATRIEME PARTIE : Taxation et perception
 TITRE PREMIER : Procédure de taxation
 CHAPITRE PREMIER : Autorités
-Autorités..................................................................................................................... 129
+Autorités .................................................................................................................... 129
 Devoirs des autorités
 a) En général ............................................................................................................. 130
 b) Secret .................................................................................................................... 131
@@ -5872,20 +6099,24 @@ Organisation, procédure .......................................................
 CHAPITRE II : Droits et obligations du contribuable
 SECTION 1 : Droits du contribuable
 Droit d'allégation ........................................................................................................ 133
-Droit d'être entendu.................................................................................................... 134
-Droit de consulter le dossier....................................................................................... 135
-Représentation........................................................................................................... 136
+Droit d'être entendu ................................................................................................... 134
+Droit de consulter le dossier ...................................................................................... 135
+Représentation .......................................................................................................... 136
 Renvoi au Code de procédure administrative ............................................................ 137
 SECTION 2 : Obligations du contribuable
 Collaboration.............................................................................................................. 138
-Défaillance et insoumission........................................................................................ 139
-Taxation d'office ......................................................................................................... 140
+Défaillance et insoumission ....................................................................................... 139
+Taxation d'office......................................................................................................... 140
+
+103
+
+641.11
+Article
 CHAPITRE III : Dispositions générales de procédure
 Instruction .................................................................................................................. 141
 Auditions et expertises............................................................................................... 142
 Obligation de renseigner
 a) Collaboration entre les autorités ............................................................................ 143
-Traitement des données .......................................................................................... 143a
 b) Attestations de tiers ............................................................................................... 144
 c) Informations de tiers .............................................................................................. 145
 Parties........................................................................................................................ 146
@@ -5893,37 +6124,37 @@ Subrogation.....................................................................
 Situation des époux ................................................................................................... 148
 Délais ......................................................................................................................... 149
 Sommes arrondies..................................................................................................... 150
-100
-
-641.11
-Article
 Prescription du droit de taxer ..................................................................................... 151
 CHAPITRE IV : Déroulement de la procédure
-Lieu de taxation ......................................................................................................... 152
+Lieu de taxation.......................................................................................................... 152
 Remise de la déclaration d'impôt ............................................................................... 153
-Dépôt de la déclaration d'impôt ................................................................................. 154
+Dépôt de la déclaration d'impôt.................................................................................. 154
 Préavis de la commune, transmission ....................................................................... 155
-Décision de taxation .................................................................................................. 156
+Décision de taxation................................................................................................... 156
 Obligations de procédure......................................................................................... 156a
 Décision ................................................................................................................... 156b
-Paiement complémentaire et restitution d'impôt .......................................................156c
-Voies de droit........................................................................................................... 156d
+Paiement complémentaire et restitution d'impôt ...................................................... 156c
+Voies de droit ........................................................................................................... 156d
 TITRE DEUXIEME : Voies de droit
 CHAPITRE PREMIER : Réclamation
-Introduction de la réclamation.................................................................................... 157
+Introduction de la réclamation .................................................................................... 157
 Nouvelle décision....................................................................................................... 158
 Frais........................................................................................................................... 159
 CHAPITRE II : Recours à la Commission cantonale des recours
-Commission cantonale des recours........................................................................... 160
-Délai, forme, motifs.................................................................................................... 161
-Déroulement de la procédure .................................................................................... 162
+Commission cantonale des recours ........................................................................... 160
+Délai, forme, motifs .................................................................................................... 161
+Déroulement de la procédure..................................................................................... 162
 Décision ..................................................................................................................... 163
 Frais et dépens .......................................................................................................... 164
 CHAPITRE III : Recours au Tribunal cantonal et au Tribunal fédéral
 SECTION 1 : Recours au Tribunal cantonal
-Droit de recours, qualité de partie.............................................................................. 165
-Délai, forme, motifs.................................................................................................... 166
+Droit de recours, qualité de partie .............................................................................. 165
+Délai, forme, motifs .................................................................................................... 166
 Compétence, pouvoir de décision.............................................................................. 167
+104
+
+641.11
+Article
 Procédure .................................................................................................................. 168
 SECTION 2 : Recours au Tribunal fédéral
 Droit de recours, qualité de partie............................................................................ 168a
@@ -5933,37 +6164,37 @@ Délai .........................................................................
 Procédure de révision................................................................................................ 171
 CHAPITRE V : Erreurs de calcul et de transcription
 Rectification des décisions ........................................................................................ 172
-
-101
-
-641.11
-Article
 CHAPITRE VI : Rappel d'impôt
-Conditions .................................................................................................................. 173
-Prescription ................................................................................................................ 174
+Conditions.................................................................................................................. 173
+Prescription................................................................................................................ 174
 Procédure .................................................................................................................. 175
 TITRE TROISIEME : Perception
 CHAPITRE PREMIER : Autorités, modalités de perception
-Autorités de perception .............................................................................................. 176
+Autorités de perception.............................................................................................. 176
 Modalités de perception
-a) Principe.................................................................................................................. 177
+a) Principe ................................................................................................................. 177
 b) Acomptes............................................................................................................. 177a
-c) Décompte intermédiaire ....................................................................................... 177b
-d) Décompte final..................................................................................................... 177c
+c) Décompte intermédiaire....................................................................................... 177b
+d) Décompte final......................................................................................................177c
 e) Remboursement d'impôt
-1. Epoux non séparés .............................................................................................. 177d
-2. Epoux séparés ..................................................................................................... 177d
+1. Epoux non séparés.............................................................................................. 177d
+2. Epoux séparés..................................................................................................... 177d
 CHAPITRE II : Échéances
-Termes....................................................................................................................... 178
+Termes ...................................................................................................................... 178
 Portée de l'échéance ................................................................................................. 179
 CHAPITRE III : Paiement, intérêts
 Délais de paiement .................................................................................................... 180
-Paiements volontaires.............................................................................................. 180a
-Intérêts compensatoires........................................................................................... 180b
+Paiements volontaires ............................................................................................. 180a
+Intérêts compensatoires .......................................................................................... 180b
 Intérêt moratoire et rémunératoire
 a) Intérêt moratoire .................................................................................................... 181
 b) Intérêt rémunératoire ............................................................................................. 181
 Taux......................................................................................................................... 181a
+
+105
+
+641.11
+Article
 CHAPITRE IV : Recouvrement
 Prescription du droit de percevoir .............................................................................. 182
 Sommation................................................................................................................. 183
@@ -5976,37 +6207,37 @@ c) Dispositions d'exécution....................................................
 Restitution de l'impôt.................................................................................................. 188
 CHAPITRE V : Amnistie fiscale
 Amnistie fiscale .......................................................................................................... 189
-
-102
-
-641.11
-Article
 CHAPITRE VI : Garanties de la créance fiscale
 SECTION 1 : Garanties directes
-Hypothèque légale..................................................................................................... 190
+Hypothèque légale ..................................................................................................... 190
 Sûretés ...................................................................................................................... 191
 Séquestre ................................................................................................................ 191a
 Radiation du registre du commerce ......................................................................... 191b
 SECTION 2 : Inventaire fiscal
-Obligation d'établir un inventaire................................................................................ 192
+Obligation d'établir un inventaire ................................................................................ 192
 Objet de l'inventaire ................................................................................................... 193
 Procédure .................................................................................................................. 194
-Obligation de collaborer............................................................................................. 195
-Obligation de renseigner............................................................................................ 196
+Obligation de collaborer ............................................................................................. 195
+Obligation de renseigner ............................................................................................ 196
 Dispositions d'application........................................................................................... 197
 CINQUIEME PARTIE : Dispositions pénales
 TITRE PREMIER : Infractions de droit administratif
 Violation des obligations de procédure ...................................................................... 198
-Soustraction d'impôt .................................................................................................. 199
+Soustraction d'impôt................................................................................................... 199
 Tentative .................................................................................................................... 200
-Instigation et complicité ............................................................................................. 201
-Dissimulation ou distraction de biens successoraux.................................................. 202
-Personnes morales.................................................................................................... 203
-(Héritiers : article 204 abrogé)
-Autorités .................................................................................................................... 205
+Instigation et complicité.............................................................................................. 201
+Dissimulation ou distraction de biens successoraux .................................................. 202
+Personnes morales .................................................................................................... 203
+Responsabilité des époux en cas de soustraction ..................................................... 204
+Autorités..................................................................................................................... 205
 Procédure .................................................................................................................. 206
 Prescription de la poursuite pénale............................................................................ 207
-Perception ................................................................................................................. 208
+Perception.................................................................................................................. 208
+
+106
+
+641.11
+Article
 TITRE DEUXIEME : Délits
 Escroquerie................................................................................................................ 209
 Détournement de l'impôt à la source ......................................................................... 210
@@ -6016,30 +6247,25 @@ SIXIEME PARTIE : Dispositions transitoires et finales
 Evaluation officielle des immeubles ........................................................................... 213
 Déduction des pertes................................................................................................. 214
 Introduction de la taxation annuelle pour les personnes physiques........................... 215
-Introduction de la taxation annuelle postnumerando pour les
-personnes physiques
+Introduction de la taxation annuelle postnumerando pour les personnes physiques
 a) Principes.............................................................................................................. 215a
 b) Dépôt d'une déclaration d'impôt .......................................................................... 215b
-103
-
-641.11
-Article
 Introduction de la taxation annuelle pour les personnes morales
 assimilées aux personnes physiques selon l'ancien droit .......................................... 216
 Application du nouveau droit aux sociétés de capitaux et sociétés
-coopératives............................................................................................................... 217
-Indemnités de l'assurance-chômage........................................................................ 217a
+coopératives .............................................................................................................. 217
+Indemnités de l'assurance-chômage ....................................................................... 217a
 Bénéficiaires de contributions d'entretien pour enfants à charge............................. 217b
-Compensation des effets de la fluctuation de l'indice des prix ................................. 217c
-Fais de maladie, accidents ou invalidité................................................................... 217d
-Assurances de capitaux acquittées au moyen d'une prime unique.......................... 217e
+Compensation des effets de la fluctuation de l'indice des prix..................................217c
+Fais de maladie, accidents ou invalidité .................................................................. 217d
+Assurances de capitaux acquittées au moyen d'une prime unique ......................... 217e
 Gains en capital réalisés par les sociétés mixtes...................................................... 217f
-Compensation des effets de la fluctuation de l'indice des prix ................................. 217g
-Prestations en capital............................................................................................... 217h
-Adaptation des taux .................................................................................................. 217i
-Adaptation au droit en matière d'impôt fédéral direct ................................................. 218
-Abrogation.................................................................................................................. 219
+Compensation des effets de la fluctuation de l'indice des prix................................. 217g
+Prestations en capital .............................................................................................. 217h
+Adaptation des taux ...................................................................................................217i
+Adaptation au droit en matière d'impôt fédéral direct................................................. 218
+Abrogation ................................................................................................................. 219
 Référendum ............................................................................................................... 220
-Entrée en vigueur....................................................................................................... 221
+Entrée en vigueur ...................................................................................................... 221
 
-104
+107
