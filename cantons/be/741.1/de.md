@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/107133/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20303"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ und umweltschonenden Gesichtspunkten zweckmässig mit gemeinsamen Energieversorg
 erschliessen ist.
 Art. 4
 Zuständige Direktion
-Zuständige Direktion des Regierungsrates für Energiefragen ist die Direktion für Bau, Verkehr und Energie
-des Kantons Bern.
+Zuständige Direktion des Regierungsrates für Energiefragen ist die Direktion für Bau, Verkehr und
+Energie des Kantons Bern.
 II. Energieplanung
 Art. 5
 Grundlagen
@@ -495,9 +495,9 @@ Art. 32
 4. Rechtspflege
 1 Gegen Verfügungen der Gemeindeaufsichtsbehörde kann bei der Direktion für Bau, Verkehr und
 
-Energie Verwaltungsbeschwerde erhoben werden. Deren Beschwerdeentscheide können gemäss den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] angefochten werden.
-[Fassung vom 17. 9. 1992]
+Energie Beschwerde [Fassung vom 29. 10. 2008] erhoben werden. Deren Beschwerdeentscheide können
+gemäss den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] angefochten
+werden. [Fassung vom 17. 9. 1992]
 
 2 Die Anfechtung von Verfügungen nach Artikel 30 Absatz 3 richtet sich nach den Bestimmungen des
 
@@ -540,6 +540,7 @@ Art. 35
 Änderung von Erlassen
 Im Gesetz vom 4. November 1962 über die Gewinnung mineralischer Rohstoffe (Bergwerkgesetz
 [Aufgehoben durch Bergregalgesetz vom 18. 6. 2003; BSG 931.1] ) wird der Ausdruck «Forstdirektion des
+
 Kantons Bern» beziehungsweise «Forstdirektion» ersetzt durch «Direktion für Bau, Verkehr und Energie
 des Kantons Bern».
 Art. 36
@@ -569,3 +570,5 @@ BAG 97–100, in Kraft am 1. 1. 1998
 Wassernutzungsgesetz, BAG 97–139 (Art. 48), in Kraft am 1. 1. 1998
 6.6.2000 G
 BAG 00–127, in Kraft am 1. 1. 2001
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
