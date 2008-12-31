@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131493/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -437,7 +437,9 @@ Art. 34
 Führung
 1 Die Mittelschulen werden durch Schulleitungen geführt.
 2 Mehrere Bildungsgänge können derselben Schulleitung unterstellt werden.
-3 Mehrere Bildungsgänge können derselben Schulleitung unterstellt werden.
+3 Den Schulleitungen obliegen die pädagogische und betriebliche Leitung sowie die Qualitätsentwicklung
+
+der Schule.
 4 Die zuständige Stelle der Erziehungsdirektion ernennt die gesamtverantwortlichen Mitglieder der
 
 Schulleitung. Diese bestimmen die weiteren Mitglieder.
@@ -502,6 +504,7 @@ Anstellungsverhältnis
 
 Schuladministration oder in schulbezogenen Projekten wahrnehmen, wird durch die Gesetzgebung über
 die Anstellung von Lehrkräften geregelt.
+
 2 Mitarbeiterinnen und Mitarbeiter mit anderen Funktionen sind der Personalgesetzgebung unterstellt.
 
 Art. 40
@@ -557,6 +560,7 @@ Eltern 1. Gymnasialer Unterricht im 9. Schuljahr
 Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im gymnasialen Unterricht im 9.
 Schuljahr richten sich nach der Volksschulgesetzgebung.
 Art. 47
+
 2. Ab 10. Schuljahr
 1 Die zuständigen Organe der Mittelschulen und die Eltern sind soweit nötig zur gegenseitigen Information
 
@@ -654,6 +658,7 @@ Beiträge an Bildungsgänge mit anerkannten Abschlüssen privater Anbieter
 
 sofern die Ausbildungsabschlüsse kantonal anerkannt sind und Gewähr für das Einhalten der
 Qualitätsvorgaben besteht.
+
 2 Die Beiträge sind Finanzhilfen im Sinne der Staatsbeitragsgesetzgebung.
 3 Sie können pauschal pro Schülerin und Schüler mit stipendienrechtlichem Wohnsitz im Kanton Bern
 
@@ -717,9 +722,9 @@ mit welchen Berufsfeldern Fachmittelschulbildungsgänge im Kanton angeboten werd
 Art. 55
 Leistungsvereinbarungen
 1. Abschluss
+
 Die zuständige Stelle der Erziehungsdirektion schliesst mit den kantonalen Mittelschulen
 Leistungsvereinbarungen ab.
-
 Art. 56
 2. Inhalt
 1 Die Leistungsvereinbarungen regeln die zu erbringenden Bildungsangebote, die damit verbundenen
@@ -820,7 +825,9 @@ Wohnsitzkanton, die Schülerin oder den Schüler oder durch einen Dritten sicher
 2 Die Schulgebühren für Schülerinnen und Schüler mit stipendienrechtlichem Wohnsitz ausserhalb des
 
 Kantons richten sich nach den Tarifen des Regionalen Schulabkommens (RSA 2000) über die
-gegenseitige Aufnahme von Auszubildenden [BSG 439.14].
+gegenseitige Aufnahme von Auszubildenden [Aufgehoben durch GRB vom 27. 1. 2009 betreffend den Beitritt
+zum Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von
+Beiträgen (RSA 2009); BSG 439.14].
 3 Der Kanton kann bei Schülerinnen und Schülern mit stipendienrechtlichem Wohnsitz im Kanton, die aus
 
 wichtigen Gründen nicht einen Bildungsgang einer kantonalen Mittelschule besuchen können, die Kosten
@@ -841,15 +848,15 @@ Datenschutz
 1 Der Regierungsrat regelt die Bearbeitung und Bekanntgabe nicht besonders schützenswerter
 
 Personendaten an den Schulen durch Verordnung.
+
 2 Zur Qualitätssicherung des Aufnahmeverfahrens dürfen die Zeugnisnoten der Schülerinnen und Schüler
 
 am Ende des ersten Semesters den Behörden der vorher besuchten Schulen mitgeteilt werden.
-
 Art. 68
 Rechtspflege
-1 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann Verwaltungsbeschwerde bei
+1 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann Beschwerde [Fassung vom
 
-der Erziehungsdirektion geführt werden. Vorbehalten bleibt Absatz 4.
+29. 10. 2008] bei der Erziehungsdirektion geführt werden. Vorbehalten bleibt Absatz 4.
 2 Verfügungen und Beschwerdeentscheide der Erziehungsdirektion können nach den Bestimmungen des
 
 Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) angefochten werden.
@@ -908,9 +915,9 @@ Kommissionen
 Die nach bisherigem Recht bestellten Kommissionen bleiben bis zum Ablauf der Amtsdauer im Amt und
 erfüllen ab Inkrafttreten dieses Gesetzes die neu zugewiesenen Aufgaben.
 Art. 74
+
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Gesetz vom 13. September 2004 über das Sonderstatut des Berner Juras und über die
 französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz,
 SStG; BSG 102.1)
@@ -940,3 +947,6 @@ Inkraftsetzung auf den 1. August 2008
 Anhang
 27.3.2007 G
 BAG 08–7, in Kraft am 1. 8. 2008
+Änderungen
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009

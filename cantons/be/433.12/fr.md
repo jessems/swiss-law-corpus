@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131493/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -837,7 +837,9 @@ canton de domicile, l’élève ou un tiers est garantie.
 2 Les écolages applicables aux élèves dont le domicile légal en matière de subsides de formation est situé
 
 en dehors du canton sont conformes aux tarifs fixés dans la Convention scolaire régionale (CSR 2000)
-concernant l’accueil réciproque d’élèves [RSB 439.14].
+concernant l’accueil réciproque d’élèves [Abrogée par AGC du 27. 1. 2009 relatif à l'adhésion à la Convention
+scolaire régionale concernant l'accueil réciproque d'élèves et le versement de contributions (CSR 2009); RSB
+439.14].
 3 Les élèves ayant leur domicile légal en matière de subsides de formation dans le canton et étant
 
 empêchés par de justes motifs de fréquenter une des formations proposées dans les écoles moyennes
@@ -845,6 +847,7 @@ cantonales peuvent voir leurs frais pris en charge totalement ou partiellement p
 4 Les conventions scolaires intercantonales sont réservées, pour autant toutefois que le canton ait
 
 accepté les formations extracantonales concrètes.
+
 5 Le Conseil-exécutif règle la fréquentation scolaire extracantonale par voie d’ordonnance.
 
 Art. 66
@@ -913,9 +916,9 @@ exerce la surveillance des commissions scolaires et de l’activité des prestat
 pas la compétence à d’autres unités administratives.
 10. Dispositions transitoires et dispositions finales
 Art. 71
+
 Formations selon l’ancien droit
 Les élèves qui ont commencé des formations régies par l’ancien droit les terminent conformément à ce
-
 droit.
 Art. 72
 Procédures pendantes
