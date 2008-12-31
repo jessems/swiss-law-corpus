@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/123285/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -536,10 +536,10 @@ et des affaires ecclésiastiques, dès la réception de la demande de paiement d
 3 La fixation de la rémunération par la Cour suprême ou par le Tribunal administratif n’est pas susceptible
 
 de recours sur le plan cantonal.
-4 La fixation de la rémunération par la commune est susceptible de recours administratif devant le préfet
+4 La fixation de la rémunération par la commune est susceptible de recours [Teneur du 29. 10. 2008]
 
-ou la préfète. La décision préfectorale peut faire l’objet d’un recours de droit administratif devant le
-Tribunal administratif.
+devant le préfet ou la préfète. La décision préfectorale peut faire l’objet d’un recours de droit administratif
+devant le Tribunal administratif.
 11. Dispositions pénales
 Art. 44
 Sera punie d’une amende de 20 000 francs au plus la personne qui
@@ -600,3 +600,7 @@ le vice-chancelier: Krähenbühl
 Appendice
 28.3.2006 L
 ROB 06–94; en vigueur dès le 1. 1. 2007
+Modification
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009

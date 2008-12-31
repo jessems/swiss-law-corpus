@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/123285/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -307,7 +307,7 @@ Art. 25
 Hinweis im Geschäftsverkehr
 1 Die im Anwaltsregister eingetragenen Anwältinnen und Anwälte verwenden im Geschäftsverkehr den
 
-Hinweis «Eingetragen im Anwaltsregister des Kantons Bern» oder «Eingetragen im Anwaltsregister » in
+Hinweis «Eingetragen im Anwaltsregister des Kantons Bern» oder «Eingetragen im Anwaltsregister» in
 Verbindung mit der Geschäftsadresse und einem allfälligen Hinweis auf die Mitgliedschaft im kantonalen
 oder schweizerischen Anwaltsverband.
 2 Während der Dauer eines Berufsausübungsverbotes darf der Hinweis auf den Registereintrag nicht
@@ -325,7 +325,7 @@ Löschung.
 2 Gerichte, Verwaltungs- und Strafverfolgungsbehörden melden Vorfälle der Anwaltskammer, wenn diese
 
 die Löschung der Anwältin oder des Anwalts aus dem Anwaltsregister zur Folge haben könnten. [Fassung
-vom 17. 1. 2007 ; durch die Redaktionskommission in Anwendung von Artikel 25 des Publikationsgesetzes
+vom 17. 1. 2007; durch die Redaktionskommission in Anwendung von Artikel 25 des Publikationsgesetzes
 berichtigt.]
 
 Art. 28
@@ -534,10 +534,11 @@ Kirchendirektion mit dem Erhalt des Auszahlungsbegehrens der Anwältin oder des 
 3 Die Festsetzung der Entschädigung durch das Obergericht oder das Verwaltungsgericht kann mit
 
 keinem kantonalen Rechtsmittel angefochten werden.
-4 Die Festsetzung der Entschädigung durch die Gemeinde kann mit Verwaltungsbeschwerde bei der
+4 Die Festsetzung der Entschädigung durch die Gemeinde kann mit Beschwerde [Fassung vom 29. 10.
 
-Regierungsstatthalterin oder beim Regierungsstatthalter angefochten werden. Der Entscheid unterliegt der
-Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht.
+2008] bei der Regierungsstatthalterin oder beim Regierungsstatthalter angefochten werden. Der Entscheid
+
+unterliegt der Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht.
 11. Strafbestimmungen
 Art. 44
 Mit Busse bis zu 20 000 Franken wird bestraft, wer
@@ -603,3 +604,5 @@ BAG 06–94, in Kraft am 1. 1. 2007
 Änderungen
 17.1.2007 G
 BAG 07–23, in Kraft am 1. 3. 2007
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
