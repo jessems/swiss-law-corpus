@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65008/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12572"
 format: "pdf"
 ---
@@ -314,10 +314,9 @@ ganz von der Schule ausgeschlossen werden.
 5
 
 Der Kantonsrat regelt die einzelnen Disziplinarmassnahmen und die
-Zuständigkeiten durch Verordnung. Er kann den Weiterzug von
-Disziplinarmassnahmen beschränken. Der Regierungsrat kann in den
+Zuständigkeiten durch Verordnung. Der Regierungsrat kann in den
 Ausführungsbestimmungen zur Berufsbildung abweichende Vorschriften
-erlassen.
+erlassen.3
 
 Bildungsgesetz
 
@@ -329,7 +328,7 @@ Art. 21
 Begriff
 
 Erziehungsberechtigte sind Eltern und andere Personen, die nach
-Massgabe des Schweizerischen Zivilgesetzbuchs3 die Verantwortung für die
+Massgabe des Schweizerischen Zivilgesetzbuchs4 die Verantwortung für die
 Erziehung des Kindes tragen und berechtigt sind, dieses bei Entscheiden in
 schulischen Belangen zu vertreten.
 Art. 22
@@ -422,7 +421,7 @@ Lehrpersonen über die dafür notwendigen fachlichen, methodischen und
 sozialen Kompetenzen.
 2
 Sie besitzen einen Ausbildungsabschluss, der gestützt auf die
-Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen4 gültig ist. Es können auch Ausbildungsabschlüsse weiterer
+Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen5 gültig ist. Es können auch Ausbildungsabschlüsse weiterer
 Ausbildungseinrichtungen anerkannt werden.
 3
 
@@ -880,7 +879,7 @@ Auswärtiger Schulbesuch
 Liegen besondere Verhältnisse vor, so kann die Schule ausserhalb der
 Wohngemeinde besucht werden. Die Einwohnergemeinden verständigen
 sich über die Kostentragung. Können sie sich nicht einigen, so entscheidet
-der Kanton abschliessend.
+der Kanton.6
 Art. 59
 
 Qualitätssicherung und -entwicklung
@@ -1133,7 +1132,7 @@ können, haben für die Dauer der Schulpflicht Anspruch auf eine ihrer
 Bildungsfähigkeit entsprechende Sonderschulung.
 2
 Die Sonderschulung kann in begründeten Fällen in Übereinstimmung mit
-der Bundesgesetzgebung über die Invalidenversicherung5 bis zum
+der Bundesgesetzgebung über die Invalidenversicherung7 bis zum
 20. Altersjahr verlängert werden.
 3
 
@@ -1158,7 +1157,7 @@ die Einwohnergemeinde.
 
 Über Beschwerden gegen den Entscheid über eine Zuweisung entscheidet
 der Kanton unter Beizug einer externen ärztlichen oder psychologischen
-Fachperson endgültig.
+Fachperson.8
 
 Bildungsgesetz
 
@@ -1213,7 +1212,7 @@ die Schülerinnen und Schüler sowie Studierenden zur Hochschulreife.
 
 Sie gewährleistet den Anschluss an weiterführende Schulen wie
 Universitäten oder berufsbildende Schulen und verfolgt die Zielsetzungen
-der Maturitäts-Anerkennungsbestimmungen des Bundes6 und der
+der Maturitäts-Anerkennungsbestimmungen des Bundes9 und der
 Schweizerischen Konferenz der kantonalen Erziehungsdirektoren sowie der
 schweizerischen Rahmenlehrpläne.
 Art. 84
@@ -1523,7 +1522,7 @@ Kosten:
 a. für Angebote des Berufs- und Weiterbildungszentrums gemäss Art. 104
 dieses Gesetzes,
 b. für Angebote gemäss Art. 53 des Bundesgesetzes über die
-Berufsbildung7,
+Berufsbildung10,
 c. für die Ausbildung gemäss Art. 105 und 106 dieses Gesetzes,
 d. für den Bau und Unterhalt des Berufs- und Weiterbildungszentrums.
 2
@@ -1717,8 +1716,8 @@ Bildungsgesetz
 
 Er ist in Belangen der Volksschulstufe insbesondere zuständig für:
 a. den Entscheid bei Uneinigkeit betreffend Sicherstellung der Ausbildungsangebote der Einwohnergemeinde gemäss Art. 9 dieses Gesetzes,
-b. den abschliessenden Entscheid über die Kostentragung für auswärtigen
-Schulbesuch gemäss Art. 58 dieses Gesetzes,
+b. den Entscheid über die Kostentragung für auswärtigen Schulbesuch
+gemäss Art. 58 dieses Gesetzes,11
 c. den Erlass des Lehrplans und der Stundentafeln gemäss Art. 61 Abs. 3
 dieses Gesetzes.
 4
@@ -1806,9 +1805,8 @@ a. die Bestimmung der Lehrmittel und allfälliger Empfehlungen für
 Gebrauchsmittel gemäss Art. 62 dieses Gesetzes,
 b. Ausnahmebewilligungen bezüglich der integrierten Sonderschulung im
 Rahmen der Volksschule gemäss Art. 76 Abs. 4 dieses Gesetzes,
-c. die endgültige Zuweisung in eine Sonderschule im Falle einer
-Beschwerde gegen den Schulratsentscheid gemäss Art. 77 Abs. 2
-dieses Gesetzes.
+c. die Zuweisung in eine Sonderschule im Falle einer Beschwerde gegen
+den Schulratsentscheid gemäss Art. 77 Abs. 2 dieses Gesetzes.12
 4
 
 Das zuständige Departement zieht Betroffene bei der Planung von
@@ -1855,19 +1853,18 @@ Genehmigung der finanziellen Mittel, über welche die Schule verfügen
 kann;
 c. den Erlass eines Reglements über die Musikschulen gemäss Art. 44
 dieses Gesetzes.
-
-Bildungsgesetz
-
 Art. 125
-
-410.1
+1
 
 Schulrat
 
-1
-
 Der Schulrat besteht aus mindestens fünf Mitgliedern und wird auf eine
 Amtsdauer von vier Jahren gewählt. Der Einwohnergemeinderat muss im
+
+Bildungsgesetz
+
+410.1
+
 Schulrat vertreten sein. Die Schulleitung hat mit beratender Stimme Einsitz
 im Schulrat.
 2
@@ -1933,13 +1930,12 @@ h. die Erarbeitung eines Leitbilds, eines Organisationsstatuts und eines
 Schulprogramms gemäss Art. 60 Abs. 3 dieses Gesetzes,
 i. die Zuteilung der Lernenden auf die Klassen gemäss Art. 64 Abs. 1
 dieses Gesetzes,
+k. die Festlegung der täglichen Unterrichtszeiten gemäss Art. 65 Abs. 2
+dieses Gesetzes.
 
 Bildungsgesetz
 
 410.1
-
-k. die Festlegung der täglichen Unterrichtszeiten gemäss Art. 65 Abs. 2
-dieses Gesetzes.
 
 VIII. Rechtsschutz und Strafbestimmungen
 Art. 128
@@ -1961,15 +1957,16 @@ Einwohnergemeinderat bzw. das zuständige Departement richtet.
 2
 Beschwerden gegen Verfügungen in Disziplinarfällen und betreffend die
 Zuteilung der Schülerinnen und Schüler sowie Studierenden in die Klassen
-werden vom zuständigen Departement endgültig entschieden.
+werden vom zuständigen Departement entschieden.13
 3
 
 Die von einer Verfügung betroffenen Studierenden haben neben den
 Erziehungsberechtigten, ungeachtet ihrer Handlungsfähigkeit, ein selbstständiges Beschwerderecht.
 4
 
-Im Übrigen gelten die Bestimmungen des Staatsverwaltungsgesetzes8 und
-der Verwaltungsverfahrensverordnung9.
+Im Übrigen gelten die Bestimmungen des Staatsverwaltungsgesetzes14 und
+der Verwaltungsverfahrensverordnung15.
+
 Art. 129
 
 Strafbestimmungen
@@ -1978,19 +1975,19 @@ Strafbestimmungen
 
 Vorsätzliche Widerhandlungen gegen dieses Gesetz sowie darauf
 gestützte Erlasse und Verfügungen werden mit Busse bestraft. Strafbar ist
-insbesondere das unerlaubte Fernbleiben vom obligatorischen Schulunterricht.10
+insbesondere das unerlaubte Fernbleiben vom obligatorischen Schulunterricht.16
 2
 
 Strafbar sind die Erziehungsberechtigten, die selber gegen das Gesetz
 verstossen oder das Kind zu einer Widerhandlung veranlasst haben.
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung11.
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung17.
 
 4
 
 Von jedem rechtskräftigen Strafurteil gestützt auf Art. 62 oder 63 des
-Berufsbildungsgesetzes12 ist dem zuständigen Departement eine Kopie
+Berufsbildungsgesetzes18 ist dem zuständigen Departement eine Kopie
 zuzustellen.
 
 IX. Übergangs- und Schlussbestimmungen
@@ -1998,7 +1995,7 @@ Art. 130
 
 Änderung des Finanzausgleichsgesetzes
 
-Das Finanzausgleichsgesetz vom 26. September 199313 wird wie folgt
+Das Finanzausgleichsgesetz vom 26. September 199319 wird wie folgt
 geändert:
 a. Art. 1
 Grundsatz
@@ -2007,11 +2004,6 @@ a. Ressourcenausgleich zur Milderung stärkerer Unterschiede in der
 Steuerbelastung finanzschwacher Gemeinden;
 b. Lastenausgleich zur Entlastung überdurchschnittlicher Belastung aus
 der Führung der Volksschule.
-
-Bildungsgesetz
-
-410.1
-
 b. Art. 2
 Finanzierung
 1
@@ -2020,7 +2012,13 @@ a. durch jährliche Beiträge des Kantons in der Höhe von 4,1 Prozent des
 Nettoertrags der Staatssteuern des Vorjahrs samt Nebensteuern;
 b. durch Beiträge der Einwohnergemeinden, deren Steuerkraft mehr als
 130 Prozent des Mittels aller Gemeinden beträgt.
+
+Bildungsgesetz
+
+410.1
+
 2
+
 Der Lastenausgleich wird finanziert durch die jährlichen Beiträge des
 Kantons in der Höhe von 1,8 Prozent des Nettoertrags der Staatssteuern
 des Vorjahrs samt Nebensteuern, mindestens aber mit 1,5 Millionen
@@ -2051,7 +2049,7 @@ Art. 131
 
 Änderung der Finanzausgleichsverordnung
 
-Die Finanzausgleichsverordnung vom 15. Oktober 199314 wird wie folgt
+Die Finanzausgleichsverordnung vom 15. Oktober 199320 wird wie folgt
 geändert:
 a. Art. 3a
 Normaufwand und Normsteuerertrag
@@ -2083,19 +2081,18 @@ Rechnungswesen
 1
 Die Einwohnergemeinden führen ihre Rechnungen auf Grund des
 Handbuchs über das Rechnungswesen der Obwaldner Gemeinden.
-
-Bildungsgesetz
-
-410.1
-
 2
-
 Die Einwohnergemeinden haben ferner die vom Regierungsrat mit dem
 Musterreglement über den Finanzhaushalt der Gemeinden als
 verbindlich erklärten Bestimmungen und Abschreibungssätze für die
 ordentlichen Abschreibungen auf Investitionen, Anschaffungen und
 Beitragsleistungen anzuwenden. Zusätzliche Abschreibungen und
 Rückstellungen sind gesondert auszuweisen.
+
+Bildungsgesetz
+
+410.1
+
 e. Art. 7 Abs. 1
 1
 Der Regierungsrat kann Finanzausgleichsbeiträge kürzen, wenn gegen
@@ -2121,26 +2118,26 @@ Schuljahr 2006/2007 Aufgabe der Einwohnergemeinde.
 Die nachfolgenden Verordnungen bleiben in Kraft, bis sie durch
 Ausführungsbestimmungen gemäss diesem Gesetz abgelöst und ausser
 Kraft gesetzt werden:
-a. die Verordnung über die Kantonsschule vom 11. Oktober 198415,
+a. die Verordnung über die Kantonsschule vom 11. Oktober 198421,
 b. die Vollziehungsverordnung zur Bundesgesetzgebung über die
-Berufsbildung vom 8. September 199516,
+Berufsbildung vom 8. September 199522,
 c. die Verordnung über den kantonalen Sprachheildienst vom 21. Juli
-197217,
+197223,
 d. die Verordnung über den schulpsychologischen Dienst vom 26. März
-198718,
-e. die Verordnung über die Kantonsbibliothek vom 7. September 197819.
+198724,
+e. die Verordnung über die Kantonsbibliothek vom 7. September 197825.
 Art. 133
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über Schule und Bildung vom 28. Mai 197820 wird aufgehoben.
+Das Gesetz über Schule und Bildung vom 28. Mai 197826 wird aufgehoben.
 Art. 134
 
 Inkrafttreten und Referendum
 
 Das Gesetz, ausgenommen Art. 30 Abs. 2, tritt am 1. August 2006 in Kraft.
 Der Regierungsrat bestimmt, wann Art. 30 Abs. 2 in Kraft tritt. Das Gesetz
-unterliegt dem fakultativen Referendum.21
+unterliegt dem fakultativen Referendum.27
 
 Bildungsgesetz
 
@@ -2211,17 +2208,33 @@ Musikschule
 19
 20
 21
+22
+23
 
 ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 37) und 806; geändert
 durch das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
 (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420)
+420), und die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie
+sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
 GDB 101
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.a.)
 SR 210
 GDB 410.4
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.b.)
 SR 831.20
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.c.)
 SR 413.11
 SR 412.10
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.d.)
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.e.)
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 7.f.)
 GDB 130.1
 GDB 133.21
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 7.)
@@ -2232,6 +2245,16 @@ GDB 630.11
 LB XIX, 61 (GDB 414.21)
 LB XXIII, 427 (GDB 416.11)
 LB XIV, 110 (GDB 410.61)
+
+Bildungsgesetz
+
+24
+25
+26
+27
+
+410.1
+
 LB XX, 18 (GDB 410.71
 LB XVI, 200 (GDB 451.51)
 LB XVI, 121, XX, 96, XXII, 126, XXIV, 76, XXIV, 320, XXV, 410, ABI 2001, 845,
