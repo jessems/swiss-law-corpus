@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/760"
 title: "Ordinanza del 5 dicembre 2003 concernente il preallarme, l'allarme e la diffusione di istruzioni di comportamento presso la popolazione (Ordinanza sull'allarme, OAll)"
 short: "OAll"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20060101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di istruzioni di comportamento presso la popolazione
 520.12
 
 (Ordinanza sull’allarme, OAll)
-del 5 dicembre 2003 (Stato 30 dicembre 2003)
+del 5 dicembre 2003 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -58,22 +58,19 @@ l’ordinanza del 3 dicembre 19904 sulla Centrale nazionale d’allarme.
 3 Per l’allarme in caso di incidenti rilevanti vale inoltre l’ordinanza del 27 febbraio
 
 19915 sulla protezione contro gli incidenti rilevanti.
-Art. 2
-
-Definizioni
-
-I termini utilizzati in relazione al preallarme, all’allarme diffusi presso la popolazione e alla diffusione di istruzioni e raccomandazioni di comportamento sono spiegati
-nell’appendice.
 
 RU 2003 5165
 1
 RS 520.1
 2
-RS 732.32
+[RU 1991 1459, 1996 3027 art. 18 n. 2, 1997 2779 n. II 42, 1999 704 n. II 18.
+RU 2007 4943 art. 21]. Vedi ora l’O del 17 ott. 2007, in vigore dal 1° nov. 2007
+(RS 520.17).
 3
 RS 732.33
 4
-RS 732.34
+[RU 1991 735, 1996 3027 art. 18 n. 1, 1999 4 art. 28 cpv. 2. RU 2007 4953 art. 8]. Vedi
+ora l’O del 17 ott. 2007, in vigore dal 1° nov. 2007 (RS 520.18).
 5
 RS 814.012
 
@@ -82,6 +79,13 @@ RS 814.012
 520.12
 
 Protezione della popolazione e protezione civile
+
+Art. 2
+
+Definizioni
+
+I termini utilizzati in relazione al preallarme, all’allarme diffusi presso la popolazione e alla diffusione di istruzioni e raccomandazioni di comportamento sono spiegati
+nell’appendice.
 
 Sezione 2:
 Preallarme, allarme e diffusione di istruzioni di comportamento
@@ -147,7 +151,6 @@ compete al Cantone.
 3 Nei casi di massima urgenza la CENAL ordina l’allarme sotto la propria responsa-
 
 bilità.
-
 2
 
 Ordinanza sull’allarme
@@ -240,10 +243,7 @@ Incidenti in impianti nucleari
 per tempo il raggiungimento dei criteri per il preallarme e l’allarme.
 2 Essi trasmettono immediatamente l’avviso di dare il preallarme o l’allarme:
 
-a.
-
-alla Divisione principale per la sicurezza degli impianti nucleari (DSN);
-
+a.6 all’Ispettorato federale della sicurezza nucleare (IFSN);
 b.
 
 alla CENAL;
@@ -297,8 +297,12 @@ Segnale d’allarme «Allarme acqua»
 
 di accumulazione, prima di dare l’allarme acqua viene emesso il segnale «Allarme
 generale» per esortare la popolazione ad ascoltare la radio e ad osservare i comunicati e le istruzioni sul comportamento diramate.
+6
 
 4
+
+Nuovo testo giusta il n. 10 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 
 Ordinanza sull’allarme
 
@@ -401,7 +405,7 @@ c.
 
 i canali di comunicazione con l’esterno.
 
-2 Il regolamento d’emergenza deve essere approvato dalla DSN.
+2 Il regolamento d’emergenza deve essere approvato dall’IFSN.7
 
 Art. 19
 
@@ -423,17 +427,23 @@ c.
 
 i canali di comunicazione con l’esterno.
 
-2 Il
+2 Il regolamento d’emergenza deve essere approvato dall’Ufficio federale dell’ener-
 
-regolamento d’emergenza deve essere approvato dall’Ufficio federale delle
-acque e della geologia.
-
+gia8.
 3 Gli
 
 esercenti di impianti d’accumulazione garantiscono la manutenzione e la
 prontezza d’impiego permanente del sistema d’allarme acqua.
 
+7
+8
+
 6
+
+Nuovo testo giusta il n. 10 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 Ordinanza sull’allarme
 
@@ -470,21 +480,21 @@ Art. 22
 
 Abrogazione e modifica del diritto previgente
 
-1 L’ordinanza del 19 aprile 19726 concernente gli impianti di allarme acqua per le
+1 L’ordinanza del 19 aprile 19729 concernente gli impianti di allarme acqua per le
 
 zone adiacenti agli sbarramenti idrici è abrogata.
 2 Le seguenti ordinanze sono modificate come segue:
 
 1.
 
-Ordinanza del 7 dicembre 19987 sulla sicurezza degli impianti d’accumulazione
+Ordinanza del 7 dicembre 199810 sulla sicurezza degli impianti d’accumulazione
 Le seguenti disposizioni sono abrogate:
 Articolo 19 capoversi 2–4
 Articolo 20
 Articolo 22 capoverso 2
 
-6
-7
+9
+10
 
 Non pubblicata nella RU.
 RS 721.102
@@ -496,7 +506,7 @@ RS 721.102
 
 Protezione della popolazione e protezione civile
 
-Ordinanza del 28 novembre 19838 sulla protezione d’emergenza in prossimità degli impianti nucleari
+Ordinanza del 28 novembre 198311 sulla protezione d’emergenza in prossimità degli impianti nucleari
 Le seguenti disposizioni sono abrogate:
 Articolo 1
 Articolo 3–5
@@ -517,13 +527,13 @@ Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1°gennaio 2004.
 2 L’articolo 16 capoverso 4 entra in vigore il 1°gennaio 2006.
-3 L’articolo 15 capoverso 1 e l’articolo 24 dell’ordinanza del 28 novembre 19839
+3 L’articolo 15 capoverso 1 e l’articolo 24 dell’ordinanza del 28 novembre 198312
 
 sulla protezione d’emergenza in prossimità degli impianti nucleari sono abrogati il
 1°gennaio 2006.
 
-8
-9
+11
+12
 
 8
 
@@ -582,7 +592,7 @@ Cantone, Comune, esercenti di impianti d’accumulazione). La prontezza d’alla
 comprende la prontezza d’impiego dei dispositivi d’allarme, la garanzia di ricezione
 via radio degli ordini d’allarme presso i posti d’allarme e la prontezza operativa del
 personale addetto all’allarme.
-Zona contigua (art.13)
+Zona contigua (art. 13)
 Zona che nel caso di rottura totale dell’impianto d’accumulazione può essere sommersa nel giro di due ore.
 
 10

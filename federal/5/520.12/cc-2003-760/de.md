@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/760"
 title: "Verordnung vom 5. Dezember 2003 über die Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen an die Bevölkerung (Alarmierungsverordnung, AV)"
 short: "AV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20060101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Verhaltensanweisungen an die Bevölkerung
 520.12
 
 (Alarmierungsverordnung, AV)
-vom 5. Dezember 2003 (Stand am 30. Dezember 2003)
+vom 5. Dezember 2003 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021
@@ -59,28 +59,31 @@ die Verordnung vom 3. Dezember 19904 über die Nationale Alarmzentrale.
 
 die Alarmierung bei Störfällen gilt zusätzlich die Störfallverordnung vom
 27. Februar 19915.
-Art. 2
 
-Begriffsbestimmungen
-
-Die im Zusammenhang mit der Warnung und Alarmierung sowie mit der Verbreitung von Verhaltensanweisungen und von Verhaltensempfehlungen an die Bevölkerung verwendeten Begriffe werden im Anhang erläutert.
 AS 2003 5165
 1
 SR 520.1
 2
-SR 732.32
+[1991 1459, 1996 3027 Art. 18 Ziff. 2, 1997 2779 Ziff. II 42, 1999 704 Ziff. II 18.
+2007 4943 Art. 21]. Siehe heute: die V vom 17. Okt. 2007 (SR 520.17).
 3
 SR 732.33
 4
-SR 732.34
+[1991 735, 1996 3027 Art. 18 Ziff. 1, 1999 4 Art. 28 Abs. 2. AS 2007 4953 Art. 8]. Siehe
+heute: die V vom 17. Okt. 2007 (SR 520.18).
 5
 SR 814.012
 
 1
 
 520.12
+Art. 2
 
 Bevölkerungs- und Zivilschutz
+
+Begriffsbestimmungen
+
+Die im Zusammenhang mit der Warnung und Alarmierung sowie mit der Verbreitung von Verhaltensanweisungen und von Verhaltensempfehlungen an die Bevölkerung verwendeten Begriffe werden im Anhang erläutert.
 
 2. Abschnitt:
 Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen
@@ -144,7 +147,13 @@ die zuständigen kantonalen Behörden bei Ereignissen, für deren Bewältigung d
 3 Bei hoher Dringlichkeit ordnet die NAZ die Alarmierung in eigener Kompetenz
 
 an.
+2
+
+Alarmierungsverordnung
+
 Art. 6
+
+520.12
 
 Aufträge zur Alarmierung und zur Verbreitung
 von Verhaltensanweisungen
@@ -152,12 +161,6 @@ von Verhaltensanweisungen
 1 Die NAZ erteilt auf Grund der Anordnungen der Bundesbehörde oder auf Veran-
 
 lassung der kantonalen Behörde und bei hoher Dringlichkeit selbständig die Aufträge:
-2
-
-Alarmierungsverordnung
-
-520.12
-
 a.
 
 an die Gemeinden zur Auslösung des Allgemeinen Alarms mit stationären
@@ -213,6 +216,12 @@ Stürmen und starken flächigen Niederschlägen.
 Eidgenössische Institut für Schnee- und Lawinenforschung (SLF) ist als
 Fachstelle zuständig für Warnungen an die Behörden und allgemein gültige Verhaltensempfehlungen an die Öffentlichkeit bei Lawinengefahren.
 
+3
+
+520.12
+
+Bevölkerungs- und Zivilschutz
+
 3 Die Fachstellen regeln in Zusammenarbeit mit den Kantonen:
 
 a.
@@ -227,12 +236,6 @@ c.
 
 die Zuständigkeiten.
 
-3
-
-520.12
-
-Bevölkerungs- und Zivilschutz
-
 Art. 10
 
 Störfälle in Kernanlagen
@@ -242,10 +245,7 @@ Störfälle in Kernanlagen
 Warn- und Alarmierungskriterien rechtzeitig erkannt und gemeldet wird.
 2 Sie übermitteln das Erreichen der Kriterien unverzüglich an:
 
-a.
-
-die Hauptabteilung für die Sicherheit von Kernanlagen (HSK);
-
+a.6 das Eidgenössische Nuklearsicherheitsinspektorat (ENSI);
 b.
 
 die NAZ;
@@ -292,7 +292,19 @@ nach zwei Minuten Unterbruch einmal wiederholt.
 bedeutet, dass wegen drohender Gefahr Verhaltensanweisungen, amtliche
 Mitteilungen oder Informationen über Radio verbreitet werden, und fordert die
 Bevölkerung auf, das Radio anzustellen und die entsprechenden Mitteilungen entgegenzunehmen und zu befolgen.
+
+6
+
+4
+
+Fassung gemäss Anhang Ziff. 10 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+
+Alarmierungsverordnung
+
 Art. 13
+
+520.12
 
 Alarmierungszeichen «Wasseralarm»
 
@@ -301,13 +313,6 @@ Alarmierungszeichen «Wasseralarm»
 einer Stauanlage wird die Bevölkerung vor der Auslösung eines Wasseralarms mit
 dem Alarmierungszeichen «Allgemeiner Alarm» aufgefordert, das Radio anzustellen
 und die entsprechenden Mitteilungen und Verhaltensanweisungen entgegenzunehmen und zu befolgen.
-
-4
-
-Alarmierungsverordnung
-
-520.12
-
 2 Bei Wasseralarm wird die Bevölkerung in der Nahzone von Stauanlagen akustisch
 
 mit dem Alarmierungszeichen «Wasseralarm» alarmiert:
@@ -357,6 +362,12 @@ Vorgaben des Bundes.
 2 Sie legen die Massnahmen für die rechtzeitige Warnung der Behörden und die
 
 Alarmierung der Bevölkerung fest.
+5
+
+520.12
+
+Bevölkerungs- und Zivilschutz
+
 3 Sie sorgen dafür, dass sie jederzeit in der Lage sind, Meldungen und Aufträge
 
 entgegenzunehmen und diese an die zuständigen Stellen weiterzuleiten.
@@ -364,13 +375,6 @@ entgegenzunehmen und diese an die zuständigen Stellen weiterzuleiten.
 
 Fernsteuerung gesamthaft und in der Zone 2 sektorweise zentral ausgelöst werden
 können.
-
-5
-
-520.12
-
-Bevölkerungs- und Zivilschutz
-
 5 Sie informieren die Bevölkerung in den Zonen 1 und 2 von Kernanlagen sowie im
 
 Überflutungsgebiet (Nahzone und Fernzone) von Stauanlagen mit Merkblättern und
@@ -407,7 +411,7 @@ c.
 
 die Meldewege nach aussen.
 
-2 Das Notfallreglement muss von der HSK genehmigt werden.
+2 Das Notfallreglement muss vom ENSI genehmigt werden.7
 
 Art. 19
 
@@ -429,18 +433,24 @@ c.
 
 die Meldewege nach aussen.
 
-2 Das Notfallreglement muss vom Bundesamt für Wasser und Geologie genehmigt
-
-werden.
-3 Die Betreiber von Stauanlagen sorgen für den Unterhalt und die ständige Betriebs-
-
-bereitschaft des Wasseralarmsystems.
+2 Das Notfallreglement muss vom Bundesamt für Energie8 genehmigt werden.
+7
+8
 
 6
+
+Fassung gemäss Anhang Ziff. 10 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Alarmierungsverordnung
 
 520.12
+
+3 Die Betreiber von Stauanlagen sorgen für den Unterhalt und die ständige Betriebs-
+
+bereitschaft des Wasseralarmsystems.
 
 4. Abschnitt: Kostentragung
 Art. 20
@@ -477,33 +487,32 @@ Aufhebung und Änderung bisherigen Rechts
 
 1 Die
 
-Verordnung vom 19. April 19726 über Wasseralarmeinrichtungen für die
+Verordnung vom 19. April 19729 über Wasseralarmeinrichtungen für die
 Nahzone von Talsperren wird aufgehoben.
+
+9
+
+In der AS nicht veröffentlicht.
+
+7
+
+520.12
+
+Bevölkerungs- und Zivilschutz
 
 2 Die folgenden Verordnungen werden wie folgt geändert:
 
 1.
 
-Stauanlagenverordnung vom 7. Dezember 19987
+Stauanlagenverordnung vom 7. Dezember 199810
 Die folgenden Bestimmungen werden aufgehoben:
 Artikel 19 Absätze 2–4
 Artikel 20
 Artikel 22 Absatz 2
 
-6
-7
-
-In der AS nicht veröffentlicht.
-SR 721.102
-
-7
-
-520.12
 2.
 
-Bevölkerungs- und Zivilschutz
-
-Notfallschutzverordnung vom 28. November 19838
+Notfallschutzverordnung vom 28. November 198311
 Die folgenden Bestimmungen werden aufgehoben:
 Artikel 1
 Artikel 3–5
@@ -528,13 +537,15 @@ in Kraft.
 2 Artikel 16 Absatz 4 tritt am 1. Januar 2006 in Kraft.
 3 Artikel 15 Absatz 1 und Artikel 24 der Notfallschutzverordnung vom 28. Novem-
 
-ber 19839 werden auf den 1. Januar 2006 aufgehoben.
+ber 198312 werden auf den 1. Januar 2006 aufgehoben.
+
+10
+11
+12
 
 8
-9
 
-8
-
+SR 721.102
 SR 732.33
 SR 732.33
 
