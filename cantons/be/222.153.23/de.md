@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "222.153.23"
 title: "Normalarbeitsvertrag für den Detailhandel"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130340/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23169"
 format: "pdf"
 ---
@@ -317,7 +317,7 @@ oder er zur Entrichtung des Lohns verpflichtet, ohne dass die oder der Arbeitneh
 verpflichtet ist. Dies gilt insbesondere für die vereinbarte Arbeitszeit.
 Art. 26
 Zulagen
-1 Familien- und Kinderzulagen sind zusätzlich zum vereinbarten Lohn auszurichten.
+1 Familienzulagen [Fassung vom 17. 9. 2008] sind zusätzlich zum vereinbarten Lohn auszurichten.
 2 Sie dürfen weder bei der Festsetzung des Lohns berücksichtigt noch von diesem abgezogen werden.
 
 Art. 27
@@ -514,8 +514,13 @@ Bern, 15. November 2006
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Anhang I
+Anhang I [Fassung vom 22.10.2008]
 
 Anhang II
 15.11.2006 V
 BAG 06–128, in Kraft am 1. 1. 2007
+Änderungen
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
+22.10.2008 V
+BAG 08–118, in Kraft am 1. 1. 2009
