@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.14"
 title: "Verordnung über die Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111786/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20771"
 format: "pdf"
 ---
@@ -202,8 +202,10 @@ Art. 17
 Rekurs
 1 Gegen Entscheide des Stiftungsrates kann die betroffene Gemeinde innert 30 Tagen Rekurs einlegen.
 2 Rekursinstanz bildet eine dreiköpfige Rekurskommission, die vom Regierungsrat gewählt wird.
-3 Die Rekursinstanz entscheidet endgültig.
-4 Für das Verfahren ist das Gesetz über die Verwaltungsrechtspflege sinngemäss anwendbar.
+3 Die Rekursinstanz entscheidet kantonal letztinstanzlich. [Fassung vom 29. 10. 2008]
+4 Für das Verfahren ist das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG
+
+155.21]) sinngemäss anwendbar. [Fassung vom 29. 10. 2008]
 
 VII. Übergangs- und Schlussbestimmungen
 Art. 18
@@ -337,3 +339,6 @@ BAG 99–29, in Kraft am 1. 4. 1999
 über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
 18.10.2006 V
 BAG 06–108, in Kraft am 1. 1. 2007
+29.10.2008 V
+
+BAG 08–122, in Kraft am 1. 1. 2009

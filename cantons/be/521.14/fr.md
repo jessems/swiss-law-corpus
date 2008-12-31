@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.14"
 title: "Verordnung über die Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111786/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20771"
 format: "pdf"
 ---
@@ -213,9 +213,10 @@ jours.
 2 L'instance de recours est constituée par une commission de recours composée de trois membres et
 
 nommée par le Conseil-exécutif.
-3 Les décisions de l'instance de recours sont définitives.
-4 La loi sur la procédure et la juridiction administratives est applicable par analogie à la procédure.
+3 La commission de recours statue en dernière instance cantonale. [Teneur du 29. 10. 2008]
+4 La loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] est applicable
 
+par analogie à la procédure. [Teneur du 29. 10. 2008]
 VII. Dispositions transitoires et dispositions finales
 Art. 18
 Perception anticipée
@@ -342,6 +343,9 @@ ROB 99–29; en vigueur dès le 1. 4. 1999
 Modifications
 27.10.2004 O
 ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
-18.10.2006 O
 
+18.10.2006 O
 ROB 06–108; en vigueur dès le 1. 1. 2007
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
