@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.100"
 title: "Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/10332/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2803"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Vom Eidg. Justiz- und Polizeidepartement genehmigt am 11. 5. 2006.
 SR 210.
 
 1
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -55,13 +55,15 @@ B. Fähigkeitsausweis
 1. Erfordernis der bestandenen Prüfung
 § 3. Zur Erlangung des beruflichen Fähigkeitsausweises haben Bewerberinnen und Bewerber die Notariatsprüfung abzulegen. Die Prüfung wird von der Prüfungsbehörde durchgeführt.
 2. Zulassung zur Notariatsprüfung
-§ 4. Die Bewerberinnen und Bewerber melden sich bei der Vorsteherin oder beim Vorsteher des Justizdepartements. Sie müssen handlungsfähig sein, einen guten Leumund und die zur Ausübung des Notariats erforderliche Seh-, Hör- und Sprechfähigkeit besitzen und sich
-über ein bestandenes Lizentiat, ein Master- oder ein gleichwertiges Abschluss-Examen an einer schweizerischen juristischen Fakultät, ferner
-über praktische Tätigkeit in einem hiesigen Notariatsbüro, beim
+§ 4.3) Die Bewerberinnen und Bewerber melden sich bei der Vorsteherin oder beim Vorsteher des zuständigen Departements. Sie müssen
+handlungsfähig sein, einen guten Leumund und die zur Ausübung des
+Notariats erforderliche Seh-, Hör- und Sprechfähigkeit besitzen und
+sich über ein bestandenes Lizentiat, ein Master- oder ein gleichwertiges
+Abschluss-Examen an einer schweizerischen juristischen Fakultät, ferner über praktische Tätigkeit in einem hiesigen Notariatsbüro, beim
 Grundbuchamt und beim Handelsregisteramt ausweisen. Die Praktika
 müssen mindestens zehn Monate gedauert haben, wovon mindestens
 vier bei den Registerämtern. Die Vorsteherin oder der Vorsteher des
-Justizdepartements entscheidet über die Zulassung zur Prüfung.
+zuständigen Departements entscheidet über die Zulassung zur Prüfung.
 3. Prüfungsbehörde und Prüfung
 § 5. Die Prüfung wird durchgeführt durch die von der Justizkommission auf ihre eigene Amtsdauer gewählte Prüfungsbehörde von fünf bis
 sieben Mitgliedern. Ihr sollen in der Regel die Amtsvorsteherinnen
@@ -72,11 +74,19 @@ Nicht wählbar sind die Mitglieder der Justizkommission. Die Prüfungsbehörde w
 ihre Sekretärin oder ihren Sekretär.
 2
 Bei Verhinderung einzelner Mitglieder bezeichnet die Vorsteherin
-oder der Vorsteher des Justizdepartements auf Ansuchen der oder des
-Vorsitzenden der Prüfungsbehörde im Einzelfall die Stellvertretung.
+oder der Vorsteher des zuständigen Departements auf Ansuchen der
+oder des Vorsitzenden der Prüfungsbehörde im Einzelfall die Stellvertretung.4)
 3
 Der Regierungsrat regelt Gegenstand und Ablauf der Prüfung auf
 dem Verordnungswege.
+
+3)
+
+§ 4 in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008 (wirksam seit
+1. 1. 2009; Ratschlag Nr. 08.1209.01).
+4)
+§ 5 Abs. 2 in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008 (wirksam
+seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 2
 
@@ -114,7 +124,7 @@ Unvereinbar ist ausserdem die Übernahme von Bürgschaften und
 Garantien im Zusammenhang mit der Berufsausübung.
 
 3
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -130,8 +140,9 @@ Die Ablehnung des Gesuchs sowie die Nichterneuerung der Amtsdauer aus einem ande
 3
 Anlässlich der erstmaligen Verleihung hat die Gesuchstellerin oder
 der Gesuchsteller den Entwurf zum Notariatssiegel der Justizkommission zur Genehmigung vorzulegen, das genehmigte Siegel sowie ihre
-oder seine Unterschrift beim Justizdepartement in die Notariatsmatrikel einzutragen und der Vorsteherin oder dem Vorsteher des Justizdepartements für die getreue Erfüllung ihrer oder seiner Pflichten ein
-Handgelübde abzulegen. Der Entscheid über die Ablehnung eines Siegels ist endgültig.
+oder seine Unterschrift beim zuständigen Departement in die Notariatsmatrikel einzutragen und der Vorsteherin oder dem Vorsteher des
+zuständigen Departements für die getreue Erfüllung ihrer oder seiner
+Pflichten ein Handgelübde abzulegen. Der Entscheid über die Ablehnung eines Siegels ist endgültig.5)
 4. Administrative Suspendierung und Entzug
 § 9. Auf Antrag der Justizkommission suspendiert der Regierungsrat
 die Beurkundungsbefugnis auf bestimmte oder unbestimmte Zeit,
@@ -147,31 +158,33 @@ Suspendierung und Entzug unterliegen dem Rekurs an das Verwaltungsgericht.
 5. Erlöschen
 § 10. Die Beurkundungsbefugnis erlischt durch schriftliche Verzichtserklärung, Erreichen der gesetzlichen Altersgrenze, Tod, Nichterneuerung der Amtsdauer, Konkurseröffnung, Ausstellung von Verlustscheinen und Entzug.
 
+5)
+
 4
+
+§ 8 Abs. 3 in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008 (wirksam
+seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 Notariatsgesetz
 
 292.100
 
 6. Übertragung von Geschäften und Akten
-§ 11. Bei Erlöschen und längerfristiger Suspendierung der Beurkundungsbefugnis lässt die Vorsteherin oder der Vorsteher des Justizdepartements die Register, Urkundensammlungen, Siegel und Stempel
-der Notarin oder des Notars inventarisieren und in das Notariatsarchiv
-verbringen.
+§ 11.6) Bei Erlöschen und längerfristiger Suspendierung der Beurkundungsbefugnis lässt die Vorsteherin oder der Vorsteher des zuständigen Departements die Register, Urkundensammlungen, Siegel und
+Stempel der Notarin oder des Notars inventarisieren und in das Notariatsarchiv verbringen.
 2
 Zuvor lässt sie oder er durch noch vorhandene Hilfspersonen oder
 durch eine andere Notarin oder einen anderen Notar die bereits unterzeichneten Urkunden in die betreffenden Register und Urkundensammlungen aufnehmen und diese abschliessen, alles auf Kosten der
 vormaligen Notarin oder des vormaligen Notars oder der Erben.
 3
-Sind angefangene Geschäfte fertigzustellen, so beauftragt die Vorsteherin oder der Vorsteher des Justizdepartements eine Notarin oder
-einen Notar mit ihrer Vollendung.
+Sind angefangene Geschäfte fertigzustellen, so beauftragt die Vorsteherin oder der Vorsteher des zuständigen Departements eine Notarin
+oder einen Notar mit ihrer Vollendung.
 4
 Anstatt sie gemäss Abs. 1 ins Notariatsarchiv verbringen zu lassen,
-kann die Vorsteherin oder der Vorsteher des Justizdepartementes auf
-Gesuch der oder des das Amt aufgebenden Notarin oder Notars die Bewilligung erteilen, dass eine andere Notarin oder ein anderer Notar, die
-oder der sich dazu bereit erklärt, die Register und Urkundensammlungen gemäss § 56 Abs. 1 aufbewahrt. Auch in diesem Fall sind die
-Register und Urkundensammlungen, Siegel und Stempel zu inventarisieren und die Siegel und Stempel in das Notariatsarchiv zu verbringen.
-Die so bei einer anderen Notarin oder bei einem anderen Notar aufbewahrten Register und Urkundensammlungen sind spätestens nach
-30 Jahren in das Notariatsarchiv zu verbringen.
+kann die Vorsteherin oder der Vorsteher des zuständigen Departements auf Gesuch der oder des das Amt aufgebenden Notarin oder Notars die Bewilligung erteilen, dass eine andere Notarin oder ein anderer
+Notar, die oder der sich dazu bereit erklärt, die Register und Urkundensammlungen gemäss § 56 Abs. 1 aufbewahrt. Auch in diesem Fall
+sind die Register und Urkundensammlungen, Siegel und Stempel zu inventarisieren und die Siegel und Stempel in das Notariatsarchiv zu verbringen. Die so bei einer anderen Notarin oder bei einem anderen
+Notar aufbewahrten Register und Urkundensammlungen sind spätestens nach 30 Jahren in das Notariatsarchiv zu verbringen.
 5
 Will eine Notarin oder ein Notar, die auf die Fortführung der Notariatstätigkeit verzichtet hatte, dieselbe nachmals wieder aufnehmen, so
 ist ein begründetes Gesuch auf Wiedererteilung der Beurkundungsbefugnis und die Herausgabe der Register, Urkundensammlungen, Siegel
@@ -186,24 +199,34 @@ und des Siegels oder Stempels.
 2
 Der Regierungsrat regelt Form und Inhalt des Siegels und des Stempels auf dem Verordnungswege.
 
+6)
+
+§ 11 Abs. 1, 3 und Abs. 4 erster Satz in der Fassung von Abschn. II. 8. des GRB
+vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
+
 5
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
 Notariat
 
 D. Aufsicht
-1. Durch das Justizdepartement
-§ 14. Die Aufsicht über das Notariatswesen obliegt dem Justizdepartement. Die Justizkommission prüft periodisch die Register und Urkundensammlungen der Notarinnen und Notare. Sie erteilt die für die
-Führung des Notariats erforderlichen einzelnen oder allgemeinen Weisungen.
+1. Durch das zuständige Departement7)
+§ 14.7) Die Aufsicht über das Notariatswesen obliegt dem zuständigen
+Departement. Die Justizkommission prüft periodisch die Register und
+Urkundensammlungen der Notarinnen und Notare. Sie erteilt die für
+die Führung des Notariats erforderlichen einzelnen oder allgemeinen
+Weisungen.
 2
 Das im Staatsarchiv feuersicher untergebrachte Notariatsarchiv, in
 welchem die Siegel, Stempel, Register und Urkundensammlungen der
 nicht mehr amtenden Notarinnen und Notare aufbewahrt werden,
-steht unter der Aufsicht des Justizdepartements.
+steht unter der Aufsicht des zuständigen Departements.
 3
-Die Vorsteherin oder der Vorsteher des Justizdepartements entscheidet, ob und in welchem Umfange Einsicht in die Register und Urkundensammlungen des Archivs und Auszüge aus ihnen zu gestatten seien.
+Die Vorsteherin oder der Vorsteher des zuständigen Departements
+entscheidet, ob und in welchem Umfange Einsicht in die Register und
+Urkundensammlungen des Archivs und Auszüge aus ihnen zu gestatten seien.
 2. Anzeigen durch Behörden und Dritte
 § 15. Mitarbeiterinnen und Mitarbeiter des Kantons sind verpflichtet, und jede Person sonst ist berechtigt, bei Kenntnis von Ordnungswidrigkeiten in der Geschäftsführung einer Notarin oder eines Notars
 der Justizkommission Anzeige zu erstatten.
@@ -222,17 +245,24 @@ Sie haben insbesondere darauf zu achten, dass Geschäfts- und
 Rechtsunkundige, welche vor ihnen rechtsgeschäftliche Erklärungen
 abgeben, die nötigen Aufschlüsse erhalten und nicht in Unkenntnis der
 Rechtslage und Usanzen zu ihrem Nachteile handeln.
-3
-Sie dürfen zu nichts Hand bieten, was mit Recht und guter Sitte unvereinbar ist; vielmehr haben sie in ihrem Bereich nach Kräften dafür
-zu sorgen, dass im Rechtsleben Treu und Glauben gewahrt wird.
+
+7)
 
 6
+
+§ 14 samt Titel in der Fassung von Abschn. II. 8. des GRB vom 10. 12. 2008
+(wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 Notariatsgesetz
 
 292.100
 
+3
+
+Sie dürfen zu nichts Hand bieten, was mit Recht und guter Sitte unvereinbar ist; vielmehr haben sie in ihrem Bereich nach Kräften dafür
+zu sorgen, dass im Rechtsleben Treu und Glauben gewahrt wird.
 3. Unparteilichkeitspflicht
+
 § 18. Die Interessewahrung hat unparteilich zu geschehen.
 Im Zusammenhang mit der Beurkundung von Verträgen haben die
 Notarinnen und Notare auf die Vertretung von Parteistandpunkten zu
@@ -265,7 +295,7 @@ Notarinnen und Notare ohne Weiteres befugt, diese auf dem Rechtsweg einzufordern
 im erforderlichen Umfange Beweis zu führen.
 
 7
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -350,7 +380,7 @@ Von diesem Vorgehen ist Abstand zu nehmen, wo wegen der Natur
 des Geschäftes und des Ausstandsgrundes ein Anschein der Befangenheit unvermeidlich wäre.
 
 9
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -420,7 +450,7 @@ der Beurkundung teilnehmenden Personen die zusätzlichen Verfahrensvorschriften 
 Recht die Beurkundung des Geschäftes verlangt.
 
 11
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -508,7 +538,7 @@ Beurkundungen zur Schaffung von Beweismitteln, die Drittpersonen
 belasten, sind mit der notariellen Unparteilichkeit nicht vereinbar.
 
 13
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -589,7 +619,7 @@ b. Kopienbeglaubigung
 Notar im Original oder in beglaubigter Kopie eingesehenen Ausgangsdokument.
 
 15
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -648,7 +678,7 @@ vereinbarten Leistungen festlegen (wie Kaufpreise, Grundpfand- und
 Bürgschaftsbeträge, Fälligkeitsdaten etc.), sind in Worten zu wiederholen.
 
 17
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -719,7 +749,7 @@ die das Original im Rechtsverkehr vertreten.
 2
 
 19
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -802,7 +832,7 @@ nicht.
 Zuständig für die Beurteilung sind die für privatrechtliche Streitigkeiten zuständigen Gerichte.
 
 21
-1. 1. 2008 78
+1. 7. 2009 82
 
 292.100
 
@@ -834,17 +864,19 @@ die nach bisherigem Recht festgesetzte Dauer zu Ende geführt.
 XI. Schlussbestimmungen
 1. Änderung und Aufhebung bisherigen Rechts
 § 61.
-a) Das Gesetz vom 27. April 19113) betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches wird wie folgt geändert:4)
+a) Das Gesetz vom 27. April 19118) betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches wird wie folgt geändert:9)
 b) Das Notariatsgesetz vom 27. April 1911 wird aufgehoben.
 2. Publikation, Genehmigung, Wirksamkeit
 § 62. Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Es bedarf der Genehmigung des Bundes. Nach Eintritt der
-Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.
+Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.10)
 
-3)
-4)
+8)
 
 SG 211.100.
 Die Änderungen werden hier nicht abgedruckt.
+10)
+Wirksam seit 1. 1. 2008.
+9)
 
 22
