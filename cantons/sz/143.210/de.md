@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.210"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85542/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/85543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17394"
 format: "pdf"
 ---
@@ -278,7 +278,7 @@ Aufgehoben am 25. April 2007.
 SRSZ 430.110.
 18
 1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1.
-Januar 2008 (Abl 2007 2298) und vom 12. Dezember 2007 am 1. Januar 2008 (Abl 2009 2).
+Januar 2008 (Abl 2007 2298) und vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2).
 
 SRSZ 1.2.2009
 
