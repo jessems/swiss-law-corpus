@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route (SDR)"
 short: "SDR"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-685-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ par route (SDR)
 
 741.621
 
-du 29 novembre 2002 (Etat le 1er janvier 2008)
+du 29 novembre 2002 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 103 et 106 de la loi fédérale du 19 décembre 1958
@@ -474,11 +474,7 @@ a.
 pour les contrôles périodiques des récipients pour acétylène:
 l’Association suisse pour la technique du soudage (ASS) à Bâle;
 
-b.
-
-pour les modèles de colis et l’expédition de matières radioactives:
-la Division principale de la sécurité des Installations nucléaires (DSN) à Villigen-HSK;
-
+b.22 pour les modèles de colis et l’expédition de matières radioactives: l’Inspection fédérale de la sécurité nucléaire (IFSN);
 c.
 
 pour tous les autres cas: l’Inspection fédérale des marchandises dangereuses
@@ -487,7 +483,7 @@ l’EGI, un expert qu’elle aura désigné en accord avec l’Office fédéral.
 
 4 Lors des contrôles annuels prescrits pour les véhicules transportant des marchan-
 
-dises dangereuses (voir art. 33 OETV22), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
+dises dangereuses (voir art. 33 OETV23), les citernes fixes ou démontables mentionnées dans le permis de circulation seront contrôlées visuellement, ainsi que leurs
 équipements.
 Art. 26
 
@@ -501,11 +497,14 @@ impliquant des marchandises dangereuses.
 20
 21
 22
+23
 
 Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2189).
 RS 741.013
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 2189).
+Nouvelle teneur selon le ch. 18 de l'annexe à l'O du 12 nov. 2008 sur l'Inspection fédérale
+de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
 RS 741.41
 
 7
@@ -514,7 +513,7 @@ RS 741.41
 
 Circulation routière
 
-Art. 2723
+Art. 2724
 Art. 28
 
 Adaptations et instructions
@@ -537,28 +536,28 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 17 avril 1985 relative au transport des marchandises dangereuses
 
-par route24 est abrogée.
+par route25 est abrogée.
 2 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 4 mars 1996 sur les amendes d’ordre25
+1. Ordonnance du 4 mars 1996 sur les amendes d’ordre26
 Annexe 1, ch. 104 et 105
-...
+…
 2. Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour
-les véhicules routiers26
+les véhicules routiers27
 Art. 1, al. 4
-...
+…
 Art. 3, al. 3, let. r
-...
+…
 3. Ordonnance du 19 juin 1995 régissant les émoluments de l’Office fédéral
-des routes dans le domaine de la législation sur la circulation routière27
+des routes dans le domaine de la législation sur la circulation routière28
 Annexe 1, ch. 3
-...
+…
 
-23
 24
 25
 26
 27
+28
 
 8
 
@@ -568,30 +567,31 @@ Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 
 RS 741.031. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 741.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-RS 741.091. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1995 3991, 1998 1796 art. 1 ch. 3, 2003 3369, 2006 1673 4705 ch. II 61.
+RO 2007 5773 art. 9].
 
 Transport des marchandises dangereuses par route
 
 741.621
 
-4. Ordonnance du 20 novembre 1959 sur l’assurance des véhicules28
+4. Ordonnance du 20 novembre 1959 sur l’assurance des véhicules29
 Art. 12, al. 1
-...
+…
 5. Ordonnance du 19 juin 1995 sur la réception par type des véhicules
-routiers29
+routiers30
 Annexe 1, ch. 2.3, 7e tiret
 Abrogé
 6. Ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport de
-marchandises dangereuses par route, par rail ou par voie navigable30
+marchandises dangereuses par route, par rail ou par voie navigable31
 Art. 3, let. b
-...
+…
 Art. 30
 
 Disposition transitoire
 
 Les inscriptions figurant dans les permis de circulation des véhicules citernes
-(art. 1531 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
-dangereuses par route32) remplacent, jusqu’au prochain changement de détenteur ou
+(art. 1532 de l’ordonnance du 17 avril 1985 relative au transport des marchandises
+dangereuses par route33) remplacent, jusqu’au prochain changement de détenteur ou
 contrôle du véhicule, le certificat d’agrément exigé selon l’ADR.
 Art. 31
 
@@ -599,11 +599,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-28
 29
 30
 31
 32
+33
 
 RS 741.31. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 741.511
@@ -617,25 +617,27 @@ RO 1994 3006
 
 Circulation routière
 
-Appendice 133
-Appendice 234
-Appendice 335
-
-33
+Appendice 134
+Appendice 235
+Appendice 336
 
 34
 
 35
 
+36
+
 10
 
 Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224, 2005 2351, 2006 4905).
+Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et de la
+logistique, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
+(voir RO 2002 4224, 2005 2351, 2006 4905, 2008 5087).
 Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne, www.bundespublikationen.ch (voir RO 2002 4224, 2005 2351, 2006 4905,
-RO 2007 6829).
+Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et de la
+logistique, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
+(voir RO 2002 4224, 2005 2351, 2006 4905, 2007 6829, 2008 5087).
 Cet appendice et ses modifications ne sont publiés ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus auprès de l’OFCL, vente des publications fédérales,
-3003 Berne (voir RO 2002 4224).
+Des tirés à part peuvent être obtenus auprès de l’Office fédéral des constructions et de la
+logistique, Vente des publications fédérales, 3003 Berne, www.bundespublikationen.ch.
+(voir RO 2002 4224, 2008 5087).
