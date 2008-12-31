@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/110758/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -169,9 +169,9 @@ Sinne dieses Gesetzes.
 2 Der Regierungsrat erfasst periodisch die Zentrumslasten der Gemeinden mit Zentrumsfunktionen. Dabei
 
 berücksichtigt er den Zentrumsnutzen, die Standortvorteile und die Eigenfinanzierungsmöglichkeiten.
-3 Der Regierungsrat legt endgültig fest, welcher Anteil der erfassten Zentrumslasten für den Vollzug
+3 Der Regierungsrat legt kantonal letztinstanzlich [Fassung vom 10. 4. 2008] fest, welcher Anteil der
 
-dieses Gesetzes massgebend ist.
+erfassten Zentrumslasten für den Vollzug dieses Gesetzes massgebend ist.
 Art. 14
 Berücksichtigung der Zentrumslasten bei der Berechnung des Finanzausgleichs
 Bei der Berechnung des harmonisierten ordentlichen Steuerertrages gemäss Artikel 8 Absatz 2 werden
@@ -187,9 +187,9 @@ Sport und soziale Sicherheit einen jährlichen Zuschuss.
 
 Leistungen, Aufwendungen und Erträge und vergleichen die Ergebnisse mit den Planwerten. Sie erstatten
 dem Regierungsrat darüber jährlich Bericht.
-3 Der Regierungsrat setzt den Zuschuss endgültig fest. Er kann dabei die Zentrumslasten der einzelnen
+3 Der Regierungsrat setzt den Zuschuss kantonal letztinstanzlich [Fassung vom 10. 4. 2008] fest. Er kann
 
-Gemeinden mit Zentrumsfunktionen unterschiedlich gewichten.
+dabei die Zentrumslasten der einzelnen Gemeinden mit Zentrumsfunktionen unterschiedlich gewichten.
 Art. 16
 Finanzierung der pauschalen Abgeltung
 1 Die pauschale Abgeltung an die Gemeinden Bern, Biel und Thun wird finanziert durch
@@ -406,11 +406,13 @@ Art. 34
 Ausgleich bei Zusammenlegung von Gemeinden
 Der Regierungsrat gleicht Gemeinden, welche durch eine Zusammenlegung bei der Mindestausstattung
 oder beim Zuschuss für Gemeinden mit hoher Gesamtsteueranlage finanzielle Einbussen erleiden, die
-Differenz während einer Übergangszeit von höchstens fünf Jahren ganz oder teilweise aus.
+Differenz während einer Übergangszeit von höchstens fünf Jahren ganz oder teilweise aus. Sein
+Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
 2 Zusammenlegungswilligen Gemeinden kann der Regierungsrat für die Vorbereitung und Umsetzung
 
-projektbezogene Zuschüsse von bis zu 50 000 Franken ausrichten. [Fassung vom 25. 11. 2004]
+projektbezogene Zuschüsse von bis zu 50 000 Franken ausrichten. Sein Beschluss ist kantonal
 
+letztinstanzlich. [Fassung vom 10. 4. 2008]
 3 Sind am Zusammenschluss mehr als zwei Gemeinden beteiligt, so erhöht sich der Zuschuss um
 
 maximal 10 000 Franken pro zusätzliche Gemeinde, höchstens aber auf 100 000 Franken. [Eingefügt am
@@ -420,7 +422,7 @@ Art. 35
 Verweigerung von Zuschüssen
 Der Regierungsrat verweigert die Zuschüsse im Rahmen dieses Gesetzes ganz oder teilweise, wenn eine
 Gemeinde ihre Aufgaben nicht wirtschaftlich und sparsam erfüllt. Der Entscheid des Regierungsrates ist
-endgültig.
+kantonal letztinstanzlich [Fassung vom 10. 4. 2008] .
 Art. 36
 Rückerstattung von Zuschüssen
 1 Zuschüsse, die in Verletzung von Rechtsvorschriften oder auf Grund eines unrichtig oder unvollständig
@@ -434,10 +436,10 @@ Rechtspflege
 1 Die zuständigen kantonalen Stellen verfügen Ausgleichsleistungen, Zuschüsse oder Gemeindeanteile
 
 beim Lastenausgleich, soweit dieses Gesetz nicht den Regierungsrat als zuständig erklärt.
-2 Verfügungen des Regierungsrates über die Rückerstattung oder den Verfall von gewährten Zuschüssen
+2 ... [Aufgehoben am 10. 4. 2008]
+3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
 
-unterliegen der Verwaltungsgerichtsbeschwerde.
-3 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+[Fassung vom 10. 4. 2008] .
 
 Art. 38
 Verjährung
@@ -714,7 +716,8 @@ Schiesswesen [BSG 525.2]:
 
 6. Steuergesetz (StG) [BSG 661.11]:
 7. Gesetz vom 6. Juni 1982 über See- und Flussufer [BSG 704.1]:
-8. Gesetz vom 2. Februar 1964 über Bau und Unterhalt der Strassen [BSG 732.11]:
+8. Gesetz vom 2. Februar 1964 über Bau und Unterhalt der Strassen [Aufgehoben durch
+Strassengesetz vom 4. 6.2008, BSG 732.11]:
 9. Gesetz vom 16. September 1993 über den öffentlichen Verkehr [BSG 762.4]:
 10. Gesundheitsgesetz vom 2. Dezember 1984 [BSG 811.01]:
 11. Gesetz vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe (Spitalgesetz, SpG)
@@ -851,8 +854,24 @@ GA
 GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 25
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
-H Lastenausgleich Sozialversicherung AHV (Art. 26) [Aufgehoben am 28. 11. 2006]
-I Lastenausgleich Sozialversicherung IV (Art. 27) [Aufgehoben am 28. 11. 2006]
+H Lastenausgleich Sozialversicherung AHV (Art. 26)
+
+GA
+
+= Gemeindeanteil in Franken
+
+GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 26
+WBGn = Wohnbevölkerung aller Gemeinden
+WBG = Wohnbevölkerung der Gemeinde
+I Lastenausgleich Sozialversicherung IV (Art. 27)
+
+GA
+
+= Gemeindeanteil in Franken
+
+GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 27
+WBGn = Wohnbevölkerung aller Gemeinden
+WBG = Wohnbevölkerung der Gemeinde
 K Lastenausgleich Sozialversicherung EL (Art. 28)
 
 GA
@@ -880,6 +899,7 @@ Anhang II
 27.11.2000 G
 BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), alle übrigen Artikel treten am 1.
 1. 2002 in Kraft
+
 Änderungen
 25.6.2003 G
 über den Straf- und Massnahmenvollzug, BAG 04–25 (Art. 92), in Kraft am 1. 7. 2004
@@ -897,6 +917,7 @@ zum BG über die Invalidenversicherung, BAG 07–85 (II.), in Kraft am 1. 1. 200
 Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
 den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Invalidenversicherung für das
 verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
-
 29.1.2008 G
 Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
