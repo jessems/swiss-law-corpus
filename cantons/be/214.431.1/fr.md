@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "214.431.1"
 title: "Verordnung über die Errichtung des Inventars"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/121462/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21955"
 format: "pdf"
 ---
@@ -59,9 +59,9 @@ b
 lorsque la personne décédée était sous curatelle depuis dix ans au moins et qu'il y a un compte
 final de curatelle englobant toute la fortune.
 
-3 La fortune brute au sens de l'alinéa 2, lettre a, se compose de tous les actifs de la personne décédée,
+3 La fortune brute au sens de l’alinéa 2, lettre a se compose de tous les actifs, sans déduction des
 
-les passifs n'étant pas pris en compte.
+passifs. [Teneur du 29. 10. 2008]
 4 Quand il est renoncé à l'établissement d'un inventaire, le préfet ou la préfète en informe sans retard les
 
 héritiers et héritières et les avise qu'ils peuvent disposer de la succession.
@@ -119,9 +119,10 @@ la loi sur l'introduction du Code civil suisse.
 2 L'administrateur ou l'administratrice de la masse est sous la surveillance du préfet ou de la préfète.
 
 Celui-ci ou celle-ci tranche les plaintes portées contre l'administrateur ou l'administratrice.
-3 La décision du préfet ou de la préfète est susceptible de recours administratif, conformément aux
+3 La décision du préfet ou de la préfète est susceptible de recours conformément aux dispositions de la loi
 
-prescriptions de la loi sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
+du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] et de la loi sur
+l’introduction du Code civil suisse. [Teneur du 29. 10. 2008]
 Art. 7
 Délai
 1 Le ou la notaire doit avoir terminé l'inventaire fiscal ou l'inventaire successoral dans les six mois à
@@ -341,10 +342,12 @@ procès-verbal de scellés.
 2 S'il est ordonné un inventaire public, le préfet ou la préfète communique au ou à la notaire le nom de
 
 l'administrateur ou de l'administratrice de la masse.
-3 La décision du préfet ou de la préfète, ou encore de la commune, est susceptible de recours
+3 La protection juridique contre les décisions préfectorales et les décisions de la commune est régie par
 
-administratif conformément aux dispositions de la loi sur la procédure et la juridiction administratives.
-L'Intendance cantonale des impôts a également qualité pour recourir.
+les dispositions de la loi sur la procédure et la juridiction administratives ainsi que de la loi sur l’introduction
+du Code civil suisse. L’Intendance cantonale des impôts a également qualité pour recourir. [Teneur du 29.
+10. 2008]
+
 Art. 21
 3. Lieu et moment où l'inventaire est dressé
 1 Le ou la notaire procède sans retard à l'inventaire.
@@ -371,6 +374,7 @@ d'ouvrir tous les meubles et locaux.
 fortune de la personne décédée, ou qui détiennent des biens de cette dernière. S'il s'agit de personnes
 pour lesquelles la sauvegarde d'un secret professionnel ou d'affaires entre en considération, les héritiers
 et héritières doivent consentir à ce qu'elles donnent les renseignements requis.
+
 3 Le ou la notaire rend les héritiers et héritières ainsi que les tiers attentifs aux prescriptions légales
 
 fédérales et cantonales, de même qu'aux conséquences pénales de leur inobservation.
@@ -386,9 +390,10 @@ scellés.
 3 Le préfet ou la préfète prend les mesures nécessaires pour que l'inventaire puisse être dressé d'une
 
 manière répondant aux conditions de fait.
-4 La décision du préfet ou de la préfète est susceptible de recours administratif conformément aux
+4 La protection juridique contre les décisions préfectorales et les décisions de la commune est régie par
 
-dispositions de la loi sur la procédure et la juridiction administratives.
+les dispositions de la loi sur la procédure et la juridiction administratives ainsi que de la loi sur l’introduction
+du Code civil suisse. [Teneur du 29. 10. 2008]
 Art. 24
 Levée des scellés
 1 L'organe responsable des scellés commence par lever les scellés. Il établit à ce sujet un certificat
@@ -433,6 +438,7 @@ genre et valeur, en présence des personnes participant à l'inventaire.
 2 Les avoirs à la poste et à la banque doivent être déterminés par des attestations du solde indiquant les
 
 intérêts courus jusqu'au jour du décès.
+
 3 Pour les métaux précieux, il convient d'indiquer le poids et le titre.
 
 Art. 29
@@ -498,9 +504,9 @@ décès seront également indiquées.
 avancements d'hoirie ou des donations ont été consentis, et dans quelle mesure.
 Art. 35
 Usufruit
-S'il existe des biens grevés d'usufruit au profit de tiers, de même que si la fortune comprend un usufruit sur
-la propriété de tiers, le fait sera consigné séparément dans l'inventaire.
 
+S'il existe des biens grevés d'usufruit au profit de tiers, de même que si la fortune comprend un usufruit
+sur la propriété de tiers, le fait sera consigné séparément dans l'inventaire.
 Art. 36
 Dettes
 1 Les dettes seront déterminées selon leur état au jour du décès. L'inventaire énoncera le genre de la
@@ -560,7 +566,6 @@ reçues.
 
 Art. 42
 Clôture de la procédure
-
 1. Dépôt de l'inventaire
 1 Une fois l'état du passif établi, l'inventaire est clos. Toutes les pièces sont annexées à l'inventaire avec
 
@@ -618,10 +623,10 @@ fortune nette.
 Art. 48
 Taxation officielle
 L'administrateur ou l'administratrice de la masse, les héritiers et héritières, la personne chargée d'une
+
 tutelle, d'une curatelle ou d'un conseil légal, l'autorité tutélaire et, quand les frais sont à la charge du
 canton, l'Intendance cantonale des impôts, peuvent demander une taxation officielle des frais au préfet ou
 à la préfète.
-
 6. Disposition finale
 Art. 49
 La présente ordonnance entre en vigueur le 1er janvier 2001.
@@ -632,6 +637,9 @@ le chancelier: Nuspliger
 Appendice
 18.10.2000 O
 ROB 00–89; en vigueur dès le 1. 1. 2001
-Modification
+Modifications
 27.10.2004 O
 ROB 04–90 (art. 25); O sur le service de l'état civil (O sur l'état civil, OCEC); en vigueur dès le 1. 1. 2005
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
