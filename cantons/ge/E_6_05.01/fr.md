@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2008-09-04"
-source: "https://www.lexfind.ch/tolv/170301/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/170302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -22,8 +22,15 @@ Le CONSEIL D’ETAT de la République et canton de Genève,
 vu l’article 62 de la loi sur le notariat, du 25 novembre 1988 (ci-après : loi),
 arrête :
 
-Chapitre I Actes notariés, minutes et répertoires
-Art. 1 Modalités de l’instrumentation
+Chapitre I(9) Dispositions générales
+Art. 1 (9) Délégation de compétences
+Conformément à l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, et sur délégation du Conseil d’Etat, le
+département des institutions (ci-après : département) est compétent pour :
+a) nommer les notaires (art. 38, 39, 42 et 44 de la loi); toutefois, si le département entend refuser la nomination, il en avise le Conseil d'Etat qui statue;
+b) désigner un notaire en tant que gardien des minutes (art. 4 et 29 de la loi).
+
+Chapitre IA(9) Actes notariés, minutes et répertoires
+Art. 1A (9) Modalités de l’instrumentation
 1 Les actes doivent être écrits ou imprimés par tous les moyens techniques propres à en assurer la conservation, sur bon papier en un seul et même contexte, lisiblement, sans blanc,
 lacune ou intervalle, sous réserve de l’indication des titres, des chapitres et des paragraphes. Ils doivent énoncer, en toutes lettres, les sommes et les dates convenues entre les
 parties. Dans les inventaires, partages et autres actes comportant des listes d’objets ou de titres, il suffit que les totaux soient énoncés en toutes lettres.
@@ -84,6 +91,7 @@ a) droit de la famille, droit des successions et droit international privé suis
 b) droit immobilier et droit des obligations;
 c) droit de l'entreprise et droit fiscal;
 d) droit genevois dans les matières concernant le notariat. (7)
+
 Art. 12(4) Epreuves écrites
 1 Les épreuves écrites sont au nombre de 4, dont 3 consistent dans la rédaction d’un acte notarié, à laquelle peuvent s’ajouter des questions ponctuelles.
 2 Elles portent sur les branches suivantes :
@@ -91,7 +99,6 @@ a) droit civil (sauf droits réels);
 b) droit immobilier;(7)
 c) droit des sociétés;
 d) droit fiscal fédéral et genevois.
-
 Art. 13(4) Modalités et notation
 1 La commission fixe les modalités de l’examen et en informe les candidats.
 2 Pour chaque épreuve le maximum est 6.
@@ -105,9 +112,12 @@ En cas d’échec, le candidat peut recourir contre le résultat de l’examen a
 arbitraire d’un fait étant assimilé à une violation du droit.
 
 Chapitre IV Nomination des notaires
-Art. 14 Choix des notaires
-Nul n’a un droit acquis à obtenir l’ouverture d’une inscription en vue de la nomination aux fonctions de notaire. Aucun candidat, même s’il a subi l’examen avec succès, ne peut exiger
-sa nomination; le Conseil d’Etat est seul compétent pour en décider.
+Art. 14(9) Choix des notaires et délivrance du brevet
+1 Nul n'a un droit acquis à obtenir l'ouverture d'une inscription en vue de la nomination aux fonctions de notaire; aucun candidat, même s'il a subi l'examen avec succès, ne peut exiger
+sa nomination.
+2 Le département est seul compétent pour examiner les requêtes en ce sens; s'il estime que les conditions d'une nomination sont réalisées, le département délivre le brevet de notaire,
+moyennant un émolument de 2 000 F.
+3 Si le département entend refuser une nomination, il transmet la requête au Conseil d'Etat qui statue.
 
 Chapitre V Sûretés
 Art. 15 Montant et modalités des sûretés
@@ -117,7 +127,7 @@ engageant sa responsabilité et résultant de son activité ministérielle ou pr
 a) déposer à la caisse de l’Etat un montant en espèces de 500 000 F ou des titres d’une valeur équivalente;
 b) fournir, pour le montant minimum de 500 000 F, une garantie accordée par une institution assujettie à la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre
 1934;
-c) présenter un contrat d’assurance de sa responsabilité civile conclu à concurrence de 2 000 000 de F au minimum auprès d’une institution d’assurance soumise à la surveillance
+c) présenter un contrat d’assurance de sa responsabilité civile conclu à concurrence de 2 000 000 F au minimum auprès d’une institution d’assurance soumise à la surveillance
 fédérale.(2)
 3 La valeur des titres déposés est appréciée par le département dont la décision est définitive.
 4 La banque ou l’institution d’assurance doit prendre l’engagement d’aviser le département, moyennant un préavis de 3 mois, de toute révocation ou dénonciation de la garantie ou de
@@ -190,6 +200,10 @@ Entrée en vigueur
 
 04.09.2008
 
+18.12.2008
+
+01.01.2009
+
 Modifications :
 1. n.t. : dénomination du département (5)
 2. n. : 7/3, ( d. : 15/6 >> 15/7) 15/6,
@@ -204,3 +218,6 @@ n.t. : 6/1e, 7/2, 9, 10 (note), 10/1, 11/2, 12/2b, 13/6, 18
 8. n. : 18/3;
 n.t. : 13/4, 13/5;
 a. :12/3, 13/4 (d. : 13/5-8 >> 13/4-7)
+9. n. : (d. : chap. I >> chap. IA) chap. I,
+(d. : 1 >> 1A) 1;
+n.t. : 14
