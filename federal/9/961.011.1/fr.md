@@ -5,25 +5,29 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/736"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 9 novembre 2005 sur la surveillance des entreprises d'assurance privées (Ordonnance de la FINMA sur la surveillance des assurances, OS-FINMA)"
 short: "OS-FINMA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/736/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-736-20060101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/736/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-736-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-961.011.1
-Ordonnance de l’OFAP
-sur la surveillance des entreprises d’assurance privées
-(Ordonnance de l’OFAP sur la surveillance, OS-OFAP)
-du 9 novembre 2005 (Etat le 6 décembre 2005)
+Ordonnance
+de l’Autorité fédérale de surveillance
+des marchés financiers sur la surveillance
+des entreprises d’assurance privées
 
-L’Office fédéral des assurances privées,
-vu la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)1,
-vu l’ordonnance du 9 novembre 2005 sur la surveillance (OS)2
-en application de l’accord du 10 octobre 1989 entre la Confédération suisse et la
-Communauté économique européenne concernant l’assurance directe autre que
-l’assurance sur la vie3 et
-de l’accord du 19 décembre 1996 sur l’assurance directe entre la Confédération
-suisse et la Principauté du Liechtenstein4,
+961.011.1
+
+(Ordonnance de la FINMA sur la surveillance des assurances, OSFINMA)1
+du 9 novembre 2005 (Etat le 1er janvier 2009)
+
+L’Autorité fédérale de surveillance des marchés financiers (FINMA), 2
+vu la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)3;
+vu l’ordonnance du 9 novembre 2005 sur la surveillance (OS)4;
+ainsi qu’en application de l’accord du 10 octobre 1989 entre la Confédération suisse
+et la Communauté économique européenne concernant l’assurance directe autre que
+l’assurance sur la vie5 et
+de l’accord du 19 décembre 1996 sur l’assurance directe et l’intermédiation en
+assurance entre la Confédération suisse et la Principauté de Liechtenstein6,7
 arrête:
 
 Section 1
@@ -46,6 +50,33 @@ selon l’art. 68, al. 1, let. a à c, OS, mais au moins à 100 000 francs.
 2 Dans l’assurance sur la vie, le supplément tombe si l’entreprise d’assurance ne
 
 supporte pas de risque de placement.
+RO 2005 5383
+1
+Nouvelle teneur selon le ch. I 7 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+2
+Nouvelle teneur selon le ch. I 7 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+3
+RS 961.01
+4
+RS 961.011
+5
+RS 0.961.1
+6
+RS 0.961.514
+7
+Nouvelle teneur selon le ch. I 7 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+1
+
+961.011.1
+
+Assurance privée
 
 Section 2
 
@@ -61,24 +92,9 @@ partie technique du plan d’exploitation. Il désigne les tarifs à la base d�
 2 Il établit chaque année un rapport détaillé à l’attention de la direction. Les unités
 
 compétentes au sein de l’entreprise lui fournissent les informations nécessaires.
-RO 2005 5383
-1
-RS 961.01
-2
-RS 961.011
-3
-RS 0.961.1
-4
-RS 0.961.514
+3 Il informe immédiatement la direction, lorsque les bases de calcul prises en consi-
 
-1
-
-961.011.1
-
-Assurance privée
-
-3 Il informe immédiatement la direction, lorsque les bases de calcul prises en considération dans le dernier rapport ont subi d’importantes modifications.
-
+dération dans le dernier rapport ont subi d’importantes modifications.
 Art. 3
 
 Contenu du rapport
@@ -106,19 +122,31 @@ Art. 4
 Fin de la fonction
 
 Lorsqu’un actuaire responsable cesse d’assumer cette fonction, suite à une démission ou à une révocation, ou en commun accord avec l’entreprise d’assurance,
-lui-même et l’entreprise d’assurance en communiquent les raisons à l’autorité de
-surveillance.
+lui-même et l’entreprise d’assurance en communiquent les raisons à la FINMA8.
 
 Section 3
 
 Présentation des comptes
 
 Art. 5
-L’attribution aux réserves légales (art. 671 ou 860 CO5) s’élève à 10 % au moins du
+L’attribution aux réserves légales (art. 671 ou 860 CO9) s’élève à 10 % au moins du
 bénéfice annuel des entreprises d’assurance exploitant l’assurance sur la vie et à
 20 % au moins du bénéfice annuel net des autres entreprises d’assurance, jusqu’à ce
 que le fonds de réserve atteigne 50 % du capital statutaire ou, s’il a été entamé,
 jusqu’à ce qu’il soit ramené à ce niveau.
+
+8
+
+9
+
+2
+
+Nouvelle expression selon le ch. I 7 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+RS 220
+
+Ordonnance de la FINMA sur la surveillance des assurances
 
 Section 4
 
@@ -128,22 +156,13 @@ Art. 6
 
 Disposition transitoire
 
+961.011.1
+
 1 Les intermédiaires d’assurance qui, au 1er janvier 2006, disposent d’au moins
 
 cinq ans d’expérience professionnelle à titre d’occupation principale ou au moins
 huit ans d’expérience professionnelle à titre d’occupation accessoire dans le
 domaine de l’intermédiation d’assurance possèdent les qualifications professionnelles au sens de l’art. 184 OS.
-
-5
-
-2
-
-RS 220
-
-Ordonnance de l'OFAP sur la surveillance
-
-961.011.1
-
 2 Les intermédiaires d’assurance tenus de s’inscrire ont jusqu’au 31 décembre 2007
 
 pour remédier à une lacune dans leurs qualifications professionnelles.
