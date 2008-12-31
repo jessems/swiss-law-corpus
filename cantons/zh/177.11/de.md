@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/128565/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "pdf"
 ---
@@ -29,19 +29,18 @@ Bezirksgerichte und der Notariate,
 c. als Direktion: die Direktionen des Regierungsrates und die Staatskanzlei.
 § 2. 1 Soweit nicht besondere gesetzliche Vorschriften bestehen, Behörden
 gelten das Personalgesetz2 und seine Ausführungsbestimmungen auch im Nebenamt
-für
+für10
 a. die Mitglieder und Ersatzmitglieder der Bezirksräte und der Baurekurskommissionen,
 b. nicht vollamtliche Bezirksrichterinnen und Bezirksrichter sowie
 Ersatzmitglieder der Bezirksgerichte,
 c. die Mitglieder des Bildungsrats, des Kirchenrats und des Verkehrsrats,
-d. die Mitglieder der Bezirksschulpflegen,
-e. die Mitglieder des Handelsgerichts, die nicht vollamtlichen Mitglieder des Geschworenengerichts, die Mitglieder der Arbeitsgerichte,
+d. die Mitglieder des Handelsgerichts, die nicht vollamtlichen Mitglieder des Geschworenengerichts, die Mitglieder der Arbeitsgerichte,
 die Beisitzerinnen und Beisitzer der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
-f. die nebenamtlichen Mitglieder und Ersatzmitglieder der Steuerrekurskommissionen.
+e. die nebenamtlichen Mitglieder und Ersatzmitglieder der Steuerrekurskommissionen.
 2 Die Bestimmungen des Personalgesetzes2 über die Beendigung
 des Arbeitsverhältnisses durch Kündigung sind nicht anwendbar.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 1
 
@@ -67,8 +66,7 @@ vom Erfordernis des Schweizer Bürgerrechts bewilligen.
 
 Anstellungsbehörde
 
-§ 4. 1 Anstellungsbehörde für Angestellte der Zentral- und
-Bezirksverwaltung und der unselbständigen Anstalten ab Lohnklasse 24
+§ 4. 1 Anstellungsbehörde für Angestellte der Zentral- und Bezirksverwaltung und der unselbständigen Anstalten ab Lohnklasse 24
 ist der Regierungsrat, soweit er diese Zuständigkeit nicht ganz oder
 teilweise an ihm nachgeordnete Stellen delegiert.
 2 Der Regierungsrat bestimmt in der Vollzugsverordnung3 die Anstellungsbehörden bis Klasse 23 und deren Befugnisse.
@@ -127,7 +125,7 @@ denen die Inhaberin oder der Inhaber der Stelle ausgesetzt ist.
 umschreiben, soweit erforderlich, die Richtpositionen und die Voraus- der Richtsetzungen für die Zuordnung einer Stelle. Die Umschreibungen wer- positionen
 den nach Funktionsbereichen gegliedert.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 3
 
@@ -226,7 +224,7 @@ werden.
 2 Ist der Aufstieg nach § 16 gestützt auf § 21 ausgesetzt, ist mit der
 Qualifikation «Gut» die Beförderung um eine Stufe zulässig.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 5
 
@@ -318,7 +316,7 @@ Solche Zulagen sind nach den Bestimmungen zum Einreihungsverfahren zu begründen
 3 Besondere Leistungen können durch einmalige Zulagen oder
 andere Anreize, wie zusätzliche Frei-Tage oder Naturalien, belohnt
 werden. Der Regierungsrat regelt die Einzelheiten.
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 7
 
@@ -402,7 +400,7 @@ kann für Referate oder die Beteiligung an der Prozessleitung nach
 Massgabe der geleisteten Arbeit zusätzlich ganze oder halbe Taggelder
 gewähren.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 9
 
@@ -417,15 +415,7 @@ Taggeld gemäss Lohnklasse 23. Für die Vorbereitung einer Halbtagssitzung steht
 Ganztagssitzung ein ganzes Taggeld zu. Für Referententätigkeit,
 Augenscheine und Fachberichte werden zusätzlich die besondern Vergütungen nach § 31 ausgerichtet.
 § 36.8
-
-Bezirksschulpflegen
-
-§ 37. 1 Den Mitgliedern der Bezirksschulpflegen wird für Visitationen, Besichtigungen und Sitzungen ein Taggeld gemäss Lohnklasse
-23 ausgerichtet.
-2 Für die Präsidentinnen und Präsidenten sowie die Aktuarinnen
-und Aktuare der Bezirksschulpflegen setzt der Regierungsrat jährliche
-Pauschalvergütungen gemäss Lohnklasse 23 fest. Er bemisst sie nach
-Massgabe der Anzahl Abteilungen und Gemeinden sowie des Arbeitsaufwands je Bezirksschulpflege.
+§ 37.11
 
 Handelsgericht,
 Geschworenengericht
@@ -450,13 +440,6 @@ Bezirksgerichte; für die Beanspruchung ausserhalb von Sitzungen werden nach Mas
 ganze Taggelder ausgerichtet.
 3 Den Mitgliedern und Ersatzmitgliedern des Landwirtschaftsgerichts wird ein Taggeld gemäss Lohnklasse 25 ausgerichtet. Die Präsidentin oder der Präsident und deren Stellvertretung erhalten für jede
 Sitzung ein Taggeld gemäss Lohnklasse 26.
-
-10
-
-Personalverordnung
-
-177.11
-
 4 Das Taggeld einer Juristischen Sekretärin oder eines Juristischen
 Sekretärs des Landwirtschaftsgerichts bemisst sich nach Lohnklasse
 18. Für die Beanspruchung ausserhalb von Sitzungen erhalten die Präsidentin oder der Präsident, deren Stellvertretung und die Juristische
@@ -464,6 +447,11 @@ Sekretärin oder der Juristische Sekretär eine Stundenvergütung, die
 das Obergericht festlegt.
 5 Das Landwirtschaftsgericht kann für die Führung seiner Kanzlei
 Vergütungen ausrichten.
+10
+
+Personalverordnung
+
+177.11
 
 § 40. Den in §§ 34 und 35 sowie 37 bis 39 dieser Verordnung ge- Ersatz der
 nannten Behördemitgliedern steht der Ersatz der Fahrauslagen vom Fahrauslagen
@@ -480,7 +468,7 @@ als Vertreterin oder Vertreter des Regierungsrates oder von Direktionen fallen i
 3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördemitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-D. Teuerungszulagen, Kinderzulagen
+D. Teuerungszulagen, Familienzulagen10
 1. Teuerungszulagen
 § 42. 1 Der Regierungsrat setzt jeweils gemäss dem Zürcher Grundsatz
 Index vom November die Teuerungszulage auf den 1. Januar des fol- und Vollzug
@@ -489,40 +477,19 @@ des kantonalen Finanzhaushalts sowie das wirtschaftliche Umfeld.
 2 Die Teuerungszulage wird in den Grundlohn eingebaut.
 3 Der Regierungsrat regelt die Einzelheiten.
 
-1. 1. 08 - 59
+2. Familienzulagen10
+§ 43.10 Der Anspruch auf Familienzulagen richtet sich nach dem Massgebendes
+Bundesgesetz über die Familienzulagen vom 24. März 20065 und dem Recht
+hierzu erlassenen kantonalen Einführungsrecht4.
+§ 44.11
+
+1. 7. 09 - 65
 
 11
 
 177.11
 
 Personalverordnung
-
-2. Kinderzulagen
-Anspruch,
-Betrag
-
-§ 43. 1 Der Anspruch auf die Kinderzulage entsteht und erlischt
-mit dem Lohnanspruch. Die Zulage wird monatlich zusammen mit
-dem Lohn ausbezahlt.
-2 Die Kinderzulage entspricht dem gesetzlichen Mindestansatz. Erhöhungen bedürfen der Genehmigung des Kantonsrates.
-3 Die Kinderzulage wird vom ersten Tag des Geburtsmonats an bis
-zum Ende des Monats ausgerichtet, in dem das Kind das 18. Altersjahr
-vollendet. Für Kinder in Ausbildung besteht der Anspruch auf die Zulage bis zum Abschluss der Ausbildung, längstens aber bis zum Ende
-des Monats, in dem das Kind das 25. Altersjahr vollendet.
-4 Für Kinder, die wegen körperlicher oder psychischer Behinderung mindererwerbsfähig sind, besteht der Anspruch auf die Zulage
-bis zum Wegfall der Behinderung, längstens aber bis zum Ende des
-Monats, in dem das Kind das 25. Altersjahr vollendet.
-
-Anwendung
-des Gesetzes
-über Kinderzulagen für
-Arbeitnehmer,
-Anrechnung,
-Vollzug
-
-§ 44. 1 Die §§ 4, 6, 9, 10, 12, 13 und 14 des Gesetzes über Kinderzulagen für Arbeitnehmer4 finden sinngemäss Anwendung.
-2 Kinderzulagen aufgrund des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern5 werden auf die Kinderzulage gemäss dieser Verordnung angerechnet.
-3 Der Regierungsrat regelt die Einzelheiten.
 
 E. Mitsprache
 Mitsprache
@@ -539,23 +506,25 @@ von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
 a. eigene Rechtspersönlichkeit und Statuten haben und
 b. wesentliche Teile des Personals oder einer Personalgruppe vertreten, die von der Änderung betroffen sind.
 
-12
+Personalausschüsse
+a. Einsetzung,
+Allgemeines
 
-Personalverordnung
-
-177.11
-
-§ 46. 1 In Ämtern mit wenigstens 30 Angestellten wird ein Per- Personalsonalausschuss eingesetzt, sofern dies von mindestens einem Drittel ausschüsse
-des Personals schriftlich verlangt wird. In Ämtern mit 200 oder mehr a. Einsetzung,
-Mitarbeitenden können mehrere Personalausschüsse zur Behandlung Allgemeines
+§ 46. 1 In Ämtern mit wenigstens 30 Angestellten wird ein Personalausschuss eingesetzt, sofern dies von mindestens einem Drittel
+des Personals schriftlich verlangt wird. In Ämtern mit 200 oder mehr
+Mitarbeitenden können mehrere Personalausschüsse zur Behandlung
 von Fragen gebildet werden, die lediglich die einzelnen Unterabteilungen betreffen.
-2 Der Personalausschuss umfasst mindestens drei und höchstens 13
-Mitglieder und gleich viele Ersatzmitglieder.
+2 Der Personalausschuss umfasst mindestens drei und höchstens
+13 Mitglieder und gleich viele Ersatzmitglieder.
 3 In Ämtern mit hohem Organisationsgrad in einem Berufsverband
 werden die Aufgaben der Personalausschüsse vom entsprechenden
 Berufsverband wahrgenommen.
-§ 47. 1 Die Personalausschüsse wahren die Interessen des von b. Aufgaben und
-ihnen vertretenen Personals in betrieblichen und organisatorischen Befugnisse
+
+b. Aufgaben und
+Befugnisse
+
+§ 47. 1 Die Personalausschüsse wahren die Interessen des von
+ihnen vertretenen Personals in betrieblichen und organisatorischen
 Fragen, ausgenommen in Angelegenheiten persönlicher Natur, wie
 Anstellung, Einreihung, Beförderung, Versetzung oder Entlassung.
 Sie fördern die Zusammenarbeit zwischen der Leitung des Amtes und
@@ -565,6 +534,13 @@ a. Stellungnahme zu Fragen der Organisation, des Arbeitsablaufs
 und der Arbeitszeitregelung, soweit das Amt zu deren Gestaltung
 zuständig ist,
 b. Stellungnahmen zu Rationalisierungsmassnahmen sowie zu technischen und betrieblichen Neuerungen,
+
+12
+
+Personalverordnung
+
+177.11
+
 c. Stellungnahmen zur betrieblichen Aus- und Weiterbildung,
 d. Stellungnahmen zur Verpflegung sowie zu Sozial- und Freizeiteinrichtungen,
 e. Stellungnahmen zu Fragen, die ihnen von der Amtsleitung unterbreitet werden,
@@ -577,21 +553,9 @@ personalrechtlichen Bestimmungen zu, die spezifisch die von ihnen
 vertretenen Bereiche oder Berufsgruppen betreffen, jedoch nur soweit
 und innert derselben Frist, innert welcher auch die Amtsleitung ein
 Vernehmlassungsrecht hat.
-
-1. 1. 08 - 59
-
-13
-
-177.11
-
-Personalverordnung
-
 4 Die Personalausschüsse informieren das von ihnen vertretene
 Personal über wichtige Angelegenheiten und mindestens einmal jährlich über ihre Tätigkeit.
-
-c. Wahl
-
-§ 48. 1 Die Amtsdauer der Personalausschüsse beträgt vier Jahre.
+§ 48. 1 Die Amtsdauer der Personalausschüsse beträgt vier Jahre. c. Wahl
 Sie entspricht, je nach organisatorischer Eingliederung des Amtes, der
 Amtsdauer des Regierungsrates oder der Bezirksbehörden.
 2 Wahlberechtigt sind alle Angestellten des Amtes nach Ablauf der
@@ -601,16 +565,23 @@ drei bis fünf Mitgliedern, von denen eines von der Amtsleitung, die
 weitern vom Personalausschuss bestimmt werden.
 4 Die Wahl erfolgt schriftlich und geheim. Die Personalausschüsse
 konstituieren sich selbst.
-
-d. Sitzungen
-
-§ 49. 1 Der Personalausschuss wird von der oder dem Vorsitzenden nach Bedarf zu einer Sitzung einberufen. Eine Sitzung muss ferner
+§ 49. 1 Der Personalausschuss wird von der oder dem Vorsitzen- d. Sitzungen
+den nach Bedarf zu einer Sitzung einberufen. Eine Sitzung muss ferner
 stattfinden, wenn ein Drittel der Mitglieder oder die Amtsleitung es
 verlangt.
 2 Der Personalausschuss ist beschlussfähig, wenn die Mehrheit
 seiner Mitglieder anwesend ist. Wahlen und Abstimmungen erfolgen
 offen, wobei das einfache Mehr entscheidet. Bei Stimmengleichheit
 steht der oder dem Vorsitzenden der Stichentscheid zu.
+
+1. 7. 09 - 65
+
+13
+
+177.11
+
+Personalverordnung
+
 3 Über die Sitzungen wird ein Beschlussprotokoll geführt. Dieses
 wird der Amtsleitung zugestellt.
 4 Die Amtsleitung ist berechtigt, ihre Anliegen vor dem Personalausschuss zu vertreten. Der Personalausschuss kann eine Vertretung
@@ -634,27 +605,31 @@ Arbeitnehmerinnen und Arbeitnehmer in den Betrieben.
 2 Die Personalverbände und Personalausschüsse haben das Recht, in
 der Nähe aller Eingänge zu den Verwaltungs- und Betriebsgebäuden
 Anschlagbretter für ihre Informationen und Flugblätter anzubringen.
-14
 
-Personalverordnung
+Verbot der
+Benachteiligung
 
-177.11
-
-§ 52. 1 Die für die Ausübung des Rechts auf Mitsprache und Mit- Verbot der
-wirkung erforderliche Zeit gilt für Mitglieder von anerkannten Per- Benachteiligung
-sonalverbänden sowie für Mitglieder von Personalausschüssen als
+§ 52. 1 Die für die Ausübung des Rechts auf Mitsprache und Mitwirkung erforderliche Zeit gilt für Mitglieder von anerkannten Personalverbänden sowie für Mitglieder von Personalausschüssen als
 Arbeitszeit.
 2 Die Mitglieder von Personalverbänden und Personalausschüssen
 dürfen wegen der ordnungsgemässen Ausübung des Rechts auf Mitsprache und Mitwirkung weder direkt noch indirekt benachteiligt werden.
 
 IV. Schlussbestimmungen
-§ 53. 1 Diese Verordnung tritt nach Genehmigung durch den Inkrafttreten,
+Inkrafttreten,
 Aufhebung
-Kantonsrat6 am 1. Juli 1999 in Kraft.
 früheren Rechts
+
+§ 53. 1 Diese Verordnung tritt nach Genehmigung durch den
+Kantonsrat6 am 1. Juli 1999 in Kraft.
 2 Auf den gleichen Zeitpunkt wird die Verordnung über das
 Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege
 vom 15. Mai 1991 aufgehoben.
+
+14
+
+Personalverordnung
+
+177.11
 
 Übergangsbestimmung zur Änderung vom 5. Mai 2004 (OS 59, 351)
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum
@@ -665,18 +640,22 @@ Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung 
 OS 55, 196.
 LS 177.10.
 3 LS 177.111.
-4 LS 836.1.
-5 SR 836.1.
+4 LS 836.1, LS 836.11.
+5 SR 836.2.
 6 Genehmigt am 22. März 1999.
 7 Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
 2005.
 8 Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar
 2005.
-9 Fassung gemäss RRB vom 5. Dezember 2007 (OS 62, 561). In Kraft seit
-1. Januar 2008.
+9 Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285).
+In Kraft seit 1. Januar 2009.
+10 Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In
+Kraft seit 1. Januar 2009.
+11 Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339).
+In Kraft seit 1. Januar 2009.
 2
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 15
 
@@ -686,7 +665,7 @@ Personalverordnung
 
 Anhang9
 Beträge des Minimums sowie des 1. und 2. Maximums der Lohnklassen
-Besoldungsklasse
+Lohnklasse
 
 Minimum (ES 0)
 
@@ -724,95 +703,95 @@ Minimum (ES 0)
 28
 29
 
-44 702
-45 286
-46 027
-46 943
-48 050
-49 369
-50 915
-52 717
-54 783
-57 135
-59 803
-62 803
-66 159
-69 894
-74 030
-78 591
-83 603
-89 087
-94 300
-100 814
-107 877
-114 747
-122 998
-131 884
-141 430
-151 668
-162 623
-174 333
-186 817
+45 462
+46 056
+46 809
+47 741
+48 867
+50 208
+51 781
+53 613
+55 714
+58 106
+60 820
+63 871
+67 284
+71 082
+75 289
+79 927
+85 024
+90 601
+95 903
+102 528
+109 711
+116 698
+125 089
+134 126
+143 834
+154 246
+165 388
+177 297
+189 993
 
-56 782
-57 530
-58 480
-59 654
-61 071
-62 760
-64 741
-67 039
-69 684
-72 700
-76 115
-79 954
-84 252
-89 030
-93 548
-99 387
-105 802
-112 050
-119 712
-128 049
-137 090
-146 876
-157 437
-168 809
-181 030
-194 135
-208 161
-223 145
-239 127
+57 747
+58 508
+59 474
+60 668
+62 109
+63 827
+65 842
+68 179
+70 869
+73 936
+77 409
+81 313
+85 684
+90 544
+95 138
+101 077
+107 601
+113 955
+121 747
+130 226
+139 421
+149 373
+160 113
+171 679
+184 108
+197 435
+211 700
+226 938
+243 192
 
-64 546
-65 402
-66 487
-67 821
-69 440
-71 366
-73 626
-76 248
-79 267
-82 705
-86 599
-90 982
-95 105
-100 557
-106 595
-112 481
-119 796
-127 807
-136 546
-146 056
-156 369
-167 530
-179 577
-192 548
-206 486
-221 432
-237 431
-249 294*
-261 544**
+65 643
+66 514
+67 617
+68 974
+70 620
+72 579
+74 878
+77 544
+80 615
+84 111
+88 071
+92 529
+96 722
+102 266
+108 407
+114 393
+121 833
+129 980
+138 867
+148 539
+159 027
+170 378
+182 630
+195 821
+209 996
+225 196
+241 467
+253 532*
+265 990**
 
 * In Lohnklasse 28 entspricht das 2. Maximum der LS 5.
 ** In Lohnklasse 29 entspricht das 2. Maximum der LS 4.
