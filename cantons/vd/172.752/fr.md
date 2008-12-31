@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VD"
 number: "172.752"
-title: "DÉCRET créant le compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics»"
+title: "DÉCRET créant le compte spécial intitulé \"Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics\""
 lang: "fr"
-version: "1988-01-26"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b6f3e396-82df-460e-8a03-9f2c613e0411/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/901ddb96-1004-4ed4-ba6e-5b1d5714dbc2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21150"
 format: "portal-html"
 ---
@@ -25,17 +25,17 @@ décrète
 
 ###### Art. 1[^1]
 
-<sup>1</sup> Un compte spécial est ouvert au bilan de l'Etat pour l'achat de tous les véhicules lourds et spéciaux de l'Administration cantonale et le matériel du Département des travaux publics.
+<sup>1</sup> Un compte spécial est ouvert au bilan de l'Etat pour l'achat de tous les véhicules lourds et spéciaux de l'administration cantonale et le matériel du département en charge des infrastructures .
 
 ###### Art. 2[^2]
 
-<sup>1</sup> Des amortissements sont prévus chaque année au budget des départements intéressés pour l'achat des véhicules lourds et spéciaux mis à leur disposition, ainsi que du matériel du Département des travaux publics.
+<sup>1</sup> Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes pour les achats des véhicules lourds et spéciaux mis à la disposition des départements, ainsi que du matériel du département en charge des infrastructures .
 
 <sup>2</sup> Le produit de la vente des véhicules et du matériel usagé sera porté au crédit de ce compte.
 
 ###### Art. 3[^3]
 
-<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du Département des travaux publics, les acquisitions prévues par le présent décret.
+<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures , les acquisitions prévues dans le présent décret.
 
 <sup>2</sup> Celles-ci ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant 5 500 000 francs sans une nouvelle décision du Grand Conseil.
 
