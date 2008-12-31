@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.11"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/68547/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/68549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13373"
 format: "pdf"
 ---
@@ -199,7 +199,7 @@ Erziehungsberechtigten über die geeigneten Förderangebote.
 
 Sind die Beteiligten mit diesem Entscheid nicht einverstanden, so
 entscheidet der Schulrat nach Anhörung des Schulpsychologischen
-Dienstes abschliessend.
+Dienstes.3
 
 II. Bestimmungen für einzelne Stufen
 Art. 12
@@ -300,7 +300,7 @@ Schulergänzende Tagesstrukturen
 
 1
 Für die Führung von schulergänzenden Tagesstrukturen gemäss Art. 12
-Abs. 2 des Bildungsgesetzes3 werden an die Einwohnergemeinde oder an
+Abs. 2 des Bildungsgesetzes4 werden an die Einwohnergemeinde oder an
 private Institutionen während höchstens drei Jahren Beiträge geleistet.
 2
 
@@ -351,28 +351,30 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a. die Art. 8, 10, 11, 12, 15, 15a, 16, 19, 20, 21, 23, 33, 49, 52 bis 56, 61 bis
 63 der Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung) vom 30. Juni 19784,
+(Schulverordnung) vom 30. Juni 19785,
 b. die Richtlinien des Erziehungsdepartements betreffend die Festsetzung
 von Blockzeiten im Kindergarten und in der Primarschule vom 19. Januar
-19945,
+19946,
 c. Ziff. 5 des Erziehungsratsbeschlusses vom 30. November 1988
-betreffend die Dauer der Unterrichtsstunden für die Volksschule6.
+betreffend die Dauer der Unterrichtsstunden für die Volksschule7.
 
 Volksschulverordnung
-2
 
 412.11
 
+2
+
 Art. 58a der Verordnung über den Kindergarten und die Volksschule
-(Schulverordnung) vom 30. Juni 19787 wird auf den 1. August 2006
+(Schulverordnung) vom 30. Juni 19788 wird auf den 1. August 2006
 aufgehoben.
 Art. 20
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.8
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.9
 
 1
+
 2
 3
 4
@@ -380,9 +382,20 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.8
 6
 7
 8
+9
 
-ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 87)
+ABl 2006, Anhang (Abstimmungsvorlage vom 21. Mai 2006, S. 87); geändert durch die
+Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege
+(Übergangsrechtliche
+Anpassung
+von
+Erlassen)
+vom
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
 GDB 410.1
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 7.)
 GDB 410.1
 LB XVI, 153
 Unveröffentlicht
