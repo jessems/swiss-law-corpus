@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.361"
 title: "Verordnung über die Gebühren und Entschädigungen der Vormundschaftsbehörden"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/121511/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21961"
 format: "pdf"
 ---
@@ -495,10 +495,10 @@ de l'ordonnance du 22 février 1995 fixant les émoluments de l'administration c
 applicables, pour autant que la commune n'ait édicté aucune autre réglementation.
 III. Voies de droit
 Art. 31
-1 Conformément à la loi du 23 mai 1989 sur la procédure et la juridiction administratives [RSB 155.21] , la
+1 Conformément à la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
 
-fixation des émoluments, des rémunérations ou des débours peut faire l'objet d'un recours administratif
-formé devant le préfet ou la préfète. Celui-ci ou celle-ci statue définitivement.
+155.21], la fixation des émoluments, des rémunérations ou des débours peut faire l’objet d’un recours
+formé devant le préfet ou la préfète. [Teneur du 29. 10. 2008]
 2 La procédure devant le préfet ou la préfète est gratuite.
 3 Les voies de droit spéciales sont réservées, notamment le recours formé contre l'apurement des
 
@@ -527,3 +527,7 @@ ROB 06–122; O sur l'adaptation d'ordonnances aux nouvelles législations sur l
 en vigueur dàs le 1. 1. 2007
 25.4.2007 O
 ROB 07–47; en vigueur dès le. 1. 7. 2007
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+
+administratives; en vigueur dès le 1. 1. 2009
