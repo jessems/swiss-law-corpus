@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.1"
 title: "Gesetz über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/101039/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19710"
 format: "pdf"
 ---
@@ -396,8 +396,8 @@ Art. 32
 Recours
 1 La préparation et l'organisation d'élections et de décisions de l'organisme responsable ou du syndicat
 
-peuvent être contestées conformément aux dispositions légales régissant la plainte en matière
-communale.
+peuvent être contestées conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la
+juridiction administratives (LPJA) [RSB 155.21]. [Teneur du 10. 4. 2008]
 2 La Commission des améliorations foncières statue sur les recours dirigés contre les décisions sur
 
 opposition rendues par l'organisme responsable.
@@ -410,9 +410,10 @@ supérieur en matière de procédure s'appliquent.
 Art. 33
 
 Qualité pour former opposition et pour recourir
-1 Ont qualité pour former opposition et pour recourir les propriétaires des immeubles ou d'autres titulaires
+1 Ont qualité pour former opposition et pour recourir les propriétaires des immeubles ou d’autres titulaires
 
-de droits réels qui peuvent faire valoir un intérêt digne de protection.
+de droits réels qui sont particulièrement atteints par le projet et peuvent faire valoir un intérêt digne de
+protection. [Teneur du 10. 4. 2008]
 2 Le même droit revient aux organisations et autorités dont la qualité est définie par le droit fédéral ou par
 
 la législation sur les constructions.
@@ -449,3 +450,6 @@ Approuvée par le Département fédéral de justice et police le 21 novembre 199
 Appendice
 16.6.1997 L
 ROB 97–128; en vigueur dès le 1. 1. 1998
+Modification
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
