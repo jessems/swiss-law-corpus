@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.61"
 title: "Verordnung über die kantonalen Schulheime und die Kantonale Sprachheilschule Münchenbuchsee"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/101842/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19806"
 format: "pdf"
 ---
@@ -247,9 +247,9 @@ Lehreranstellungsgesetzgebung unterstellt.
 IV. Rechtspflege
 Art. 14
 Beschwerde, Verfahren
-1 Verfügungen der Schulheim- oder Sprachheilschulleitung können mit Verwaltungsbeschwerde bei der
+1 Verfügungen der Schulheim- oder Sprachheilschulleitung können mit Beschwerde [Fassung vom 29. 10.
 
-Gesundheits- und Fürsorgedirektion angefochten werden.
+2008] bei der Gesundheits- und Fürsorgedirektion angefochten werden.
 2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
 
 Verwaltungsrechtspflege [BSG 155.21].
@@ -272,3 +272,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 8. 2.2006 V
 BAG 06–32, in Kraft am 1. 4. 2006
+Änderungen
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
