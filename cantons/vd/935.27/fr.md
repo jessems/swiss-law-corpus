@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.27"
 title: "LOI sur les entreprises de sécurité"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba2f1a11-1473-491b-9dc1-c212880e95cd/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c820199a-b94b-4891-9bbb-6b43d2720298/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32169"
 format: "portal-html"
 ---
@@ -175,9 +175,9 @@ décrète
 
 ###### Art. 24 Recours[^19]
 
-<sup>1</sup> Les décisions prises en application de la présente législation peuvent faire l'objet d'un recours conformément à la loi sur la juridiction et la procédure administratives.
+<sup>1</sup> La loi sur la procédure administrative[^20] est applicable aux recours contre les décisions rendues en application de la présente loi.
 
-<sup>2</sup> Les autorités compétentes en vertu du chapitre IV de la présente loi ont qualité pour recourir au sens de l'article 37, alinéa 2, lettre a de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives.
+<sup>2</sup> Le département et la police cantonale ont qualité pour recourir contre les décisions incidentes.
 
 # Chapitre VI Dispositions transitoires, abrogatoires et finales
 
