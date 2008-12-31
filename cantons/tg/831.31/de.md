@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/92514/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/92518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -18,9 +18,7 @@ vom 11. Dezember 2007 1)
 I. Allgemeine Bestimmungen
 § 1
 1
-Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt
-wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines
-vorübergehenden Heimaufenthaltes.
+Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
 2
 Die kantonale Ausgleichskasse ist ermächtigt, allgemein auf das Datum
 der Rechnungsstellung abzustellen. Vorbehalten bleibt Absatz 3.
@@ -53,7 +51,7 @@ Krankenversicherung
 1) Vom Bund genehmigt am 10. März 2008.
 2) SR 832.102
 
-2/2008
+2/2009
 
 1
 
@@ -84,35 +82,49 @@ zwölf Monaten nach dem Tod verlangen.
 II. Heim-, Spital- oder Kuraufenthalte
 Heim, Spital
 
-§ 6
-2)1 Bei Aufenthalt in einem Heim oder Spital werden höchstens folgende
-Tagestaxen vergütet:
-1. Alters- und Pflegeheim ohne BESA-Einstufung:
-Fr. 100.–
-2. Wohnheim für Invalide (Menschen mit Behinderung),
+§ 6 2)
+Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden
+höchstens folgende Tagestaxen vergütet:
+1. Kinderheim, Pflegefamilie:
+Fr. 110.–
+2. Alters- und Pflegeheim ohne BESA- oder
+RAI/RUG-Einstufung:
+Fr. 110.–
+3. von der Politischen Gemeinde bewilligtes
+Betreuungs- und Pflegeangebot:
+Fr. 120.–
+4. Wohnheim für Invalide (Menschen mit Behinderung),
 exklusive Hilflosenentschädigung:
-Fr. 130.–
-3. Heim oder Spital bei Pflegebedürftigkeit nach
-3.1 BESA-Stufe 1:
-Fr. 140.–
-3.2 BESA-Stufe 2:
-Fr. 180.–
-3.3 BESA-Stufe 3:
-Fr. 230.–
-3.4 BESA-Stufe 4:
-Fr. 270.–
-2
-Von den Politischen Gemeinden bewilligte Betreuungs- und Pflegeangebote sind den Heimen gleichgestellt.
+Fr. 135.–
+
 1) SR 832.10
-2) Fassung gemäss RRV vom 25. März 2008, vom Bund genehmigt am 23. April
+2) Fassung gemäss
 
-2008, rückwirkend in Kraft gesetzt auf den 1. Januar 2008.
+RRV vom 25. November 2008, vom Bund genehmigt am
+13. Januar 2009, in Kraft gesetzt auf den 1. Januar 2009.
 
 2
 
-2/2008
+2/2009
+
+831.31
 
 Ergänzungsleistungen zur AHV/IV - RRV
+
+5.
+
+Heim oder Spital bei Pflegebedürftigkeit nach
+5.1 BESA- oder RAI/RUG-Stufe 1:
+5.2 BESA-Stufe 2 oder RAI/RUG-Stufen 2-3:
+5.3 BESA-Stufe 3 oder RAI/RUG-Stufen 4-5:
+5.4 BESA-Stufe 4 oder RAI/RUG-Stufen 6-9:
+5.5 RAI/RUG-Stufen 10-12:
+
+Fr. 150.–
+Fr. 190.–
+Fr. 245.–
+Fr. 285.–
+Fr. 300.–
 
 § 7
 1
@@ -129,8 +141,6 @@ Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad
 wird für die Verpflegung ein Betrag abgezogen. Der Abzug richtet sich
 nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung 1).
 
-831.31
-
 Kuraufenthalte
 
 Verpflegungsbeitrag
@@ -143,17 +153,10 @@ die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher
 zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
 § 10
 1
-Kosten für direkt angestelltes Pflegepersonal werden zu Hause
-wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung
-für mittelschwere oder schwere Hilflosigkeit nur für den Teil der Pflege
-und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation erbracht werden kann.
-2
-Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten
-Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann,
-sowie das Anforderungsprofil und den maximalen Stundenansatz der
-anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen
-oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten
-nicht vergütet.
+Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für
+mittelschwere oder schwere Hilflosigkeit nur für den Teil der Pflege und
+Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation
+erbracht werden kann.
 
 Spitexorganisationen
 
@@ -164,21 +167,28 @@ Personal
 1) SR 831.101
 2) SR 832.102
 
-2/2008
+2/2009
 
 3
 
 831.31
 
+Ergänzungsleistungen zur AHV/IV - RRV
+
+Das Gesundheitsamt legt die Pflege und Betreuung, die im konkreten
+Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann,
+sowie das Anforderungsprofil und den maximalen Stundenansatz der
+anzustellenden Person fest. Wird das Gesundheitsamt nicht beigezogen
+oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten
+nicht vergütet.
+2
+
 Familienangehörige
 
 Tagesstrukturen
 
-Haushalthilfe
-
-Ergänzungsleistungen zur AHV/IV - RRV
-
 § 11
+1
 Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige werden nur
 vergütet, wenn die betreffenden Familienangehörigen:
 1. nicht in der EL-Berechnung eingeschlossen sind und
@@ -187,48 +197,42 @@ Erwerbseinbusse erleiden.
 2
 Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens
 jedoch mit 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
-1
-
 § 12
 1
 Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im
 Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die
 Institutionen zur Förderung der Eingliederung von invaliden Personen 1)
 oder in Tagesstrukturen von anerkannten Heimen werden bei einem
-Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25
-Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro
-Tag vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
+Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25 Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro Tag
+vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
 2
 Keine Kosten werden vergütet:
 1. bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro
 Monat;
 2. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des
 Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) 2).
-§ 13
-1
-Kosten für die notwendige Hilfe und Betreuung im Haushalt durch
-anerkannte Spitexorganisationen werden vergütet. Bei einem abgestuften
-Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch 25 Franken
-pro Stunde.
 
 1) SR 831.26
 2) SR 831.30
 
 4
 
-2/2008
+2/2009
 
 Ergänzungsleistungen zur AHV/IV - RRV
 
-831.31
-
+§ 13
+1
+Kosten für die notwendige Hilfe und Betreuung im Haushalt durch
+anerkannte Spitexorganisationen werden vergütet. Bei einem abgestuften
+Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch 25 Franken
+pro Stunde.
+2
 Kosten für die notwendige Hilfe und Betreuung im Haushalt werden mit
 höchstens 25 Franken pro Stunde und 4 800 Franken pro Jahr (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von
 einer Person erbracht wird, welche:
 1. nicht im gleichen Haushalt lebt oder
 2. nicht über eine anerkannte Spitexorganisation eingesetzt wird.
-2
-
 § 14
 1
 Die Kosten für begleitetes oder betreutes Wohnen zu Hause werden mit
@@ -256,6 +260,10 @@ Betreuungskosten zu Hause die Hilflosenentschädigung der Invalidenoder der Unfa
 Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2
 sinngemäss.
 
+831.31
+
+Haushalthilfe
+
 Begleitetes oder
 betreutes Wohnen
 
@@ -264,7 +272,7 @@ Hilflosenentschädigung
 
 1) SR 831.30
 
-2/2008
+2/2009
 
 5
 
@@ -322,14 +330,14 @@ Zahnbehandlungen
 1
 Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militärund Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 
-2/2008
+2/2009
 
 Ergänzungsleistungen zur AHV/IV - RRV
 
 831.31
 
-Liegen die Kosten einer Zahnbehandlung (inklusive Labor)
-voraussichtlich höher als 1 000 Franken, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
+Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher als 1 000 Franken, ist der kantonalen Ausgleichskasse vor
+der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
 3
 Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
 4
@@ -346,7 +354,7 @@ VI. Schlussbestimmung
 § 22
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-2/2008
+2/2009
 
 Inkrafttreten
 
