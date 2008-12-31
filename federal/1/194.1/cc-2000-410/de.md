@@ -4,175 +4,87 @@ sr: "194.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/410"
 title: "Bundesgesetz vom 24. März 2000 über die Pflege des schweizerischen Erscheinungsbildes im Ausland"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-410-20070101-de-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2000-410-20090101-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Pflege des schweizerischen
-Erscheinungsbildes im Ausland
-
 194.1
 
-vom 24. März 2000 (Stand am 27. Dezember 2006)
+Bundesgesetz <br>über die Pflege des schweizerischen <br>Erscheinungsbildes im Ausland
+
+vom 24. März 2000 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 54 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 8. September 19992,
+
+gestützt auf Artikel 54 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 8. September 1999[^2],
+
 beschliesst:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Der Bund fördert die Vermittlung allgemeiner Kenntnisse über die Schweiz, die
+<sup>1</sup> Der Bund fördert die Vermittlung allgemeiner Kenntnisse über die Schweiz, die Schaffung von Sympathien für die Schweiz sowie die Darstellung der schweizerischen Vielfalt und Attraktivität.
 
-Schaffung von Sympathien für die Schweiz sowie die Darstellung der schweizerischen Vielfalt und Attraktivität.
-2 Er setzt zu diesem Zweck eine Organisation mit dem Namen Präsenz Schweiz ein.
+<sup>2</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) ist für die Wahrnehmung dieser Aufgabe zuständig.[^3]
 
-Art. 2
+###### Art. 2[^4] Aufgaben
 
-Präsenz Schweiz
+<sup>1</sup> Das EDA fördert den Auf- und Ausbau eines Beziehungsnetzes zwischen den an der Pflege des schweizerischen Erscheinungsbildes im Ausland beteiligten Personen und Institutionen; es beschafft ihnen die Informationen, die sie zur Wahrnehmung ihrer Aufgaben benötigen.
 
-1 Präsenz Schweiz lenkt den Aufbau und Ausbau eines Beziehungsnetzes zwischen
+<sup>2</sup> Es erarbeitet und aktualisiert regelmässig Grundbotschaften, die der Vermittlung eines realistischen und positiven Bildes der Schweiz im Ausland förderlich sind.
 
-den an der Pflege des schweizerischen Erscheinungsbildes im Ausland beteiligten
-Personen und Institutionen und beschafft die notwendigen Informationen zur Wahrnehmung ihrer Aufgaben. Sie ergreift eigene Initiativen und verstärkt und koordiniert die Tätigkeiten ihrer Mitglieder und Partner.
-2 Sie erarbeitet und aktualisiert regelmässig Grundbotschaften, die der Vermittlung
+<sup>3</sup> Es arbeitet insbesondere mit den betroffenen Bundesämtern eng zusammen.
 
-eines realistischen und positiven Bildes der Schweiz im Ausland förderlich sind.
-3 Sie arbeitet insbesondere mit den betroffenen Bundesämtern und den Auslands-
+<sup>4</sup> Es übernimmt die Projektleitung für die Auftritte der offiziellen Schweiz an Weltausstellungen und olympischen Spielen.
 
-vertretungen des Eidgenössischen Departementes für auswärtige Angelegenheiten
-eng zusammen.
-4 Sie steht in Verbindung mit schweizerischen Unternehmen im Ausland, mit den
+<sup>5</sup> Es kann die Pflege des schweizerischen Erscheinungsbildes im Ausland durch finanzielle Unterstützung geeigneter Massnahmen fördern.
 
-Auslandschweizervereinigungen und mit schweizerischen Delegationen in internationalen Organisationen.
-5 Sie kann die Pflege des schweizerischen Erscheinungsbildes im Ausland durch
+<sup>6</sup> Es kann einzelne Aufgaben Dritten innerhalb und ausserhalb der Bundesverwaltung übertragen; es beaufsichtigt die Aufgabenerfüllung.
 
-finanzielle Unterstützung geeigneter Massnahmen fördern.
-6 Sie kann einzelne Aufgaben unter ihrer Aufsicht Dritten innerhalb und ausserhalb
+<sup>7</sup> Es veröffentlicht einen Jahresbericht.
 
-der Bundesverwaltung übertragen.
+###### Art. 3[^5] Finanzierung
 
-AS 2000 2585
-1
-SR 101
-2
-BBl 1999 9559
+<sup>1</sup> Die Aufgaben werden über den jährlichen Voranschlag des EDA finanziert.
 
-1
+<sup>2</sup> Offizielle Auftritte der Schweiz an Weltausstellungen und olympischen Spielen werden über ausserordentliche Beiträge der Eidgenossenschaft finanziert.
 
-194.1
-Art. 3
+###### Art. 4–6[^6]
 
-Pflege des schweizerischen Erscheinungsbildes
+###### Art. 7[^7]
 
-Organe
+###### Art. 8[^8]
 
-Die Organe von Präsenz Schweiz sind:
-a.
+###### Art. 9 Ausführungsbestimmungen
 
-die Kommission;
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-b.
+<sup>2 und <sup>3</sup></sup> …[^9]
 
-die Geschäftsstelle.
+###### Art. 10 Aufhebung bisherigen Rechts
 
-Art. 4
+Das Bundesgesetz vom 19. März 1976[^10] über die Einsetzung einer Koordinationskommission für die Präsenz der Schweiz im Ausland wird aufgehoben.
 
-Kommission
+###### Art. 11 Übergangsbestimmung
 
-1 Die Kommission besteht aus Vertreterinnen und Vertretern der Bundesverwaltung
+Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren gilt das neue Recht.
 
-sowie weiterer Organisationen und privater Kreise, die für die Pflege des schweizerischen Erscheinungsbildes im Ausland von Bedeutung sind.
-2 Sie hat die Rechtsform einer Behördenkommission.
+###### Art. 12 Referendum und Inkrafttreten
 
-Art. 5
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Geschäftsstelle
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-1 Die Geschäftsstelle ist das ausführende Organ von Präsenz Schweiz.
-2 Sie entscheidet im Rahmen der Beschlüsse der Kommission über die Verwendung
+Datum des Inkrafttretens: 15. November 2000[^11]
 
-der finanziellen Mittel von Präsenz Schweiz.
-Art. 6
-
-Wahlen
-
-Der Bundesrat wählt auf Antrag des Eidgenössischen Departementes für auswärtige
-Angelegenheiten:
-a.
-
-den Präsidenten oder die Präsidentin von Präsenz Schweiz;
-
-b.
-
-die Kommissionsmitglieder sowie deren Stellvertreterinnen oder Stellvertreter;
-
-c.
-
-den Leiter oder die Leiterin der Geschäftsstelle.
-
-Art. 73
-Art. 8
-
-Berichterstattung
-
-Präsenz Schweiz veröffentlicht einen Jahresbericht.
-Art. 9
-
-Ausführungsbestimmungen
-
-1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Er regelt im Rahmen der bestehenden gesetzlichen Vorschriften die Organisation
-
-von Präsenz Schweiz sowie deren Stellung gegenüber Bundesbehörden und Organisationen, die für die Präsenz der Schweiz im Ausland tätig sind.
-
-3
-
-2
-
-Aufgehoben durch Ziff. I 4 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-
-194.1
-
-Bundesgesetz
-
-3 Er legt die Voraussetzungen für die Unterstützung von Massnahmen zum Zwecke
-
-der Pflege des schweizerischen Erscheinungsbildes im Ausland fest.
-Art. 10
-
-Aufhebung bisherigen Rechts
-
-Das Bundesgesetz vom 19. März 19764 über die Einsetzung einer Koordinationskommission für die Präsenz der Schweiz im Ausland wird aufgehoben.
-Art. 11
-
-Übergangsbestimmung
-
-Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren gilt das
-neue Recht.
-Art. 12
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 15. November 20005
-
-4
-5
-
-[AS 1976 2087]
-BRB vom 25. Okt. 2000 (AS 2000 2587).
-
-3
-
-194.1
-
-4
-
-Pflege des schweizerischen Erscheinungsbildes
+[^1]: SR 101
+[^2]: BBl 1999 9559
+[^3]: Fassung gemäss Anhang Ziff. II 2 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^4]: Fassung gemäss Anhang Ziff. II 2 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^5]: Fassung gemäss Anhang Ziff. II 2 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^6]: Aufgehoben durch Anhang Ziff. II 2 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^7]: Aufgehoben durch Ziff. I 4 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
+[^8]: Aufgehoben durch Anhang Ziff. II 2 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^9]: Aufgehoben durch Anhang Ziff. II 2 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^10]: [AS 1976 2087]
+[^11]: BRB vom 25. Okt. 2000 (AS 2000 2587)
