@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 short: "LPP"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.40
 
 (LPP)
-du 25 juin 1982 (Etat le 1er août 2008)
+du 25 juin 1982 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution et l’art. 11 des dispositions transitoires
@@ -117,8 +117,8 @@ voyance professionnelle doivent être affectés durablement à la prévoyance pr
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Actuellement «19 890 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 22 sept. 2006 RS 831.441.1).
+Actuellement «20 520 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 26 sept. 2008 RS 831.441.1).
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
@@ -177,8 +177,8 @@ depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
 RS 831.42
 Nouvelle teneur selon le ch. I de la LF du 18 juin 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4635 4638; FF 2003 5835).
-Actuellement «19 890 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 22 sept. 2006 –
+Actuellement «20 520 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 26 sept. 2008 –
 RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
@@ -253,13 +253,13 @@ d.
 lorsque le droit aux indemnités journalières de l’assurance-chômage s’éteint
 parce que le délai-cadre est écoulé.22
 
-Actuellement «entre 23 205 et 79 560 francs» (art. 5 de l’O du 18 avril 1984 sur la
+Actuellement «entre 23 940 et 82 080 francs» (art. 5 de l’O du 18 avril 1984 sur la
 prévoyance professionnelle vieillesse, survivants et invalidité, dans la teneur du
-22 sept. 2006 – RS 831.441.1).
+26 sept. 2008 – RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Actuellement «3315 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 22 sept. 2006 –
+Actuellement «3420 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 26 sept. 2008 –
 RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
@@ -1476,8 +1476,8 @@ même mesure que précédemment auprès de l’institution supplétive.
 
 22
 
-Actuellement «19 890 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 22 sept. 2006 –
+Actuellement «20 520 francs» (art. 5 de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 26 sept. 2008 –
 RS 831.441.1).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur
 depuis le 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
@@ -2706,7 +2706,7 @@ d’assurance
 
 més par des institutions de prévoyance enregistrées conformément à la présente loi
 doivent assortir leurs offres de tarifs qui ne couvrent que les risques de décès et d’invalidité légalement prescrits. Le Conseil fédéral édicte des prescriptions de détail.
-2 ...164
+2 …164
 3 Les institutions d’assurance donnent aux institutions de prévoyance les indications
 
 nécessaires pour que celles-ci soient en mesure d’appliquer la transparence exigée
@@ -2876,7 +2876,7 @@ Loi fédérale
 3 Le for est au siège ou domicile suisse du défendeur ou au lieu de l’exploitation
 
 dans laquelle l’assuré a été engagé.
-4 ...175
+4 …175
 
 Art. 74176
 
@@ -3760,33 +3760,24 @@ Art. 48 et 93: 1er janvier 1984
 Art. 60: 1er juillet 1984
 Art. 81, al. 2 et 3, 82 et 83: 1er janvier 1987
 
-Dispositions transitoires de la modification du 21 juin 1996234
-
 230
-231
-232
-
-233
-234
-
-56
 
 Introduit par le ch. I de la LF du 3 oct. 2003 (1re révision LPP), en vigueur depuis le
 1er janv. 2005 (RO 2004 1677 1700; FF 2000 2495).
-Phrase abrogée par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle
+231 Phrase abrogée par le ch. II 41 de la LF du 20 mars 2008 relative à la mise à jour formelle
 du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation
+232 Nouvelle teneur selon le ch. II 411 de la LF du 15 déc. 1989 relative à l’approbation
 d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991
 (RO 1991 362 369; FF 1988 II 1293).
-Art. 1 de l’O du 29 juin 1983 [RO 1983 827]
-RO 1996 3067. Abrogées par le ch. II 41 de la LF du 20 mars 2008 relative à la mise
-à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452;
-FF 2007 5789).
+233 Art. 1 de l’O du 29 juin 1983 [RO 1983 827]
 
-831.40
+56
 
 Loi fédérale
 
+831.40
+
+Dispositions transitoires de la modification du 21 juin 1996234
 Dispositions transitoires de la modification du 3 octobre 2003
 (1re révision LPP)235
 a. Rentes de vieillesse, de survivants et d’invalidité en cours
@@ -3827,6 +3818,23 @@ le taux de conversion minimal applicable.
 c. Bonifications de vieillesse
 Pour le calcul des bonifications de vieillesse, le taux de 18 % est applicable aux âges
 suivants de la retraite des femmes236:
+
+234
+
+RO 1996 3067. Abrogées par le ch. II 41 de la LF du 20 mars 2008 relative à la mise
+à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+235 RO 2004 1677; FF 2000 2495
+236 Actuellement «64 ans» (art. 62a al. 2 let. b de l’O du 18 avril 1984 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité, dans la teneur du 18 août 2004 –
+RS 831.441.1).
+
+57
+
+831.40
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 Années dès l’entrée en vigueur
 
 Age de la retraite des femmes
@@ -3838,20 +3846,6 @@ moins de 2 ans
 63
 64
 65
-
-235
-236
-
-RO 2004 1677; FF 2000 2495
-Actuellement «64 ans» (art. 62a al. 2 let. b de l’O du 18 avril 1984 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité, dans la teneur du 18 août 2004 –
-RS 831.441.1).
-
-57
-
-831.40
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 d. Défaut de couverture
 Le fonds de garantie couvre, dans les cinq ans suivant l’entrée en vigueur de la présente modification, le défaut de couverture des institutions de prévoyance selon
@@ -3902,25 +3896,25 @@ Annexe
 Modification du droit fédéral
 1. Code civil suisse240
 Art. 89bis, al. 4 et 6
-...
+…
 
 2. Code des obligations241
 Art. 331, al. 3
-...
+…
 Art. 331a, al. 3bis
-...
+…
 Art. 331b, al. 3bis
-...
+…
 Art. 331c, al. 1
-...
+…
 Art. 339d, al. 1
-...
+…
 Art. 342, al. 1, let. a
-...
+…
 
 3. Loi fédérale du 2 avril 1908 sur le contrat d’assurance242
 Art. 46, al. 1
-...
+…
 240
 241
 242
@@ -3938,7 +3932,7 @@ Prévoyance professionnelle vieillesse, survivants et invalidité
 4. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
 la faillite243
 Art. 92, ch. 13
-...
+…
 
 5. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
 survivants244
@@ -3976,11 +3970,11 @@ Loi fédérale
 7. Loi fédérale du 19 mars 1965 sur les prestations complémentaires
 à l’assurance-vieillesse, survivants et invalidité247
 Art. 3, al. 4, let. d
-...
+…
 
 8. Loi fédérale du 20 mars 1981 sur l’assurance-accidents248
 Art. 40
-...
+…
 
 247
 
