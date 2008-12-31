@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Ordonnance du 24 octobre 2007 sur l'organisation de la conduite de la politique de sécurité du Conseil fédéral"
 lang: "fr"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20071201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20071201-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de sécurité du Conseil fédéral
 
 120.71
 
-du 24 octobre 2007 (Etat le 1er décembre 2007)
+du 24 octobre 2007 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 30 de la loi fédérale du 21 mars 1997 instituant des mesures visant
@@ -253,10 +253,7 @@ f.
 
 le directeur de l’Office fédéral des migrations;
 
-g.
-
-le chef du Service d’analyse et de prévention;
-
+g.5 le directeur du Service d’analyse et de prévention;
 h.
 
 le directeur de la Direction de la politique de sécurité;
@@ -326,6 +323,8 @@ Tâches de l’Ordiséc
 
 L’Ordisec assume les tâches suivantes:
 
+5
+
 4
 
 a.
@@ -336,16 +335,19 @@ b.
 
 il analyse et évalue l’éventail de la violence, ainsi que ses évolutions possibles à l’intérieur de la Suisse et dans son environnement stratégique;
 
+Nouvelle teneur selon le ch. 6 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
+Organisation de la conduite de la politique de sécurité du Conseil fédéral
+
+120.71
+
 c.
 
 il assure la détection précoce des nouvelles formes de menace possibles, des
 risques et des dangers, ainsi que l’alerte précoce;
 
-Organisation de la conduite de la politique de sécurité du Conseil fédéral
-
 d.
-
-120.71
 
 il coordonne et prépare les affaires interdépartementales relevant de la politique de sécurité, élabore des stratégies et des options d’intervention à l’intention de la Délséc et conseille cette dernière.
 
@@ -366,7 +368,7 @@ du DDPS soumet au Conseil fédéral les mesures propres à maîtriser la situati
 permet.
 3 Les mesures sont notamment les suivantes:
 
-5
+6
 
 a.
 
@@ -394,7 +396,7 @@ d.
 
 engagement des moyens de la Confédération en cas d’augmentation de la
 radioactivité conformément à l’ordonnance du 17 octobre 2007 relative à
-l’organisation d’intervention en cas d’augmentation de la radioactivité5;
+l’organisation d’intervention en cas d’augmentation de la radioactivité6;
 
 e.
 
@@ -467,10 +469,10 @@ Devoir d’annoncer et de renseigner
 
 Le chef de l’EM Délséc doit obtenir toutes les informations qu’il demande dans le
 domaine de la sûreté intérieure et de la sécurité extérieure. Sont réservées les dispositions sur la protection des sources prévues à l’art. 99, al. 4, de la loi du 3 février
-1995 sur l’armée et l’administration militaire6 et à l’art. 17 de la loi fédérale du
+1995 sur l’armée et l’administration militaire7 et à l’art. 17 de la loi fédérale du
 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure.
 
-6
+7
 
 6
 
@@ -496,13 +498,13 @@ Art. 13
 Abrogation du droit en vigueur
 
 Les directives du 5 juillet 2006 sur l’organisation de la conduite de la politique de
-sécurité du Conseil fédéral7 sont abrogées.
+sécurité du Conseil fédéral8 sont abrogées.
 Art. 14
 
 Modification du droit en vigueur
 
 L’ordonnance du 7 mars 2003 sur l’organisation du Département fédéral de la
-défense, de la protection de la population et des sports8 est modifiée comme suit:
+défense, de la protection de la population et des sports9 est modifiée comme suit:
 Art. 6
 ...
 Art. 15
@@ -511,8 +513,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2007.
 
-7
 8
+9
 
 FF 2006 6333
 RS 172.214.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
