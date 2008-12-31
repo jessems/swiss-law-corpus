@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.150"
 title: "Kantonale Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41365/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/41374/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7906"
 format: "pdf"
 ---
@@ -21,9 +21,8 @@ Art.
 Campo di validità
 
 1 L'ordinanza regola l'esecuzione dell'esame dell'impatto sull'ambiente (EIA) nel Cantone dei Grigioni.
-2
+2 Con l'EIA si constata se gli impianti che non sono soggetti all'obbligo EIA corrispondono alle prescrizioni sulla
 
-Con l'EIA si constata se gli impianti che non sono soggetti all'obbligo EIA corrispondono alle prescrizioni sulla
 protezione dell'ambiente della Confederazione e del Cantone. Ne fanno parte in modo particolare la legge sulla
 protezione dell'ambiente e le prescrizioni che concernono la protezione dell'ambiente e del patrimonio culturale, la
 protezione del paesaggio e delle acque, la conservazione del bosco, la caccia e la pesca.
@@ -85,20 +84,19 @@ c)
 per le bonifiche: la corporazione.
 
 Art.
-1
 
 5
 
 Compiti dell'autorità decisionale
 
 12 L'autorità decisionale provvede alla preparazione dell'esame, come pure al coordinamento con altre procedure ed
-
 esegue l'esame.
-2
+1
+
+2 All'autorità decisionale spettano segnatamente i seguenti compiti:
 
 a)
 
-All'autorità decisionale spettano segnatamente i seguenti compiti:
 la decisione circa l'obbligo EIA di un impianto. In caso di controversia essa emana una disposizione impugnabile
 dopo aver udito l'Ufficio specialistico;
 
@@ -156,7 +154,7 @@ specialistico e dell'Ufficio federale circa chiarimenti suppletivi.
 avanza la proposta.
 4
 
-25 L'autorità decisionale può affidare i compiti, giusta il capoverso 2 lettere b-i, all'Ufficio specialistico.
+25 L'autorità decisionale può affidare i compiti, giusta il capoverso 2 lettere b–i, all'Ufficio specialistico.
 
 Art.
 
@@ -284,8 +282,6 @@ No.
 
 Tipo d'impianto 37
 
-Procedura decisiva
-
 1
 
 Trasporti
@@ -296,17 +292,21 @@ Circolazione stradale
 
 11.2
 
-*) Strade principali, costruite con il Procedura cantonale
+*) Strade principali, costruite con il
 contributo della Confederazione
-d'approvazione dei piani (art. 33
-segg. legge stradale 38 )
 
 11.3
 
-Altre strade a grande traffico e
-altre strade principali (SGT e SP)
+Altre strade a grande traffico e altre
+strade principali (SGT e SP)
+
+Procedura decisiva
 
 Autorità decisionale
+
+Procedura cantonale
+d'approvazione dei piani (art. 33
+segg. legge stradale 38 )
 
 Governo
 
@@ -322,27 +322,27 @@ LPTC 40 ), nella misura in cui essa
 consenta un esame globale;
 
 Governo
+
 Comune
 
 negli altri casi procedura del piano
 di quartiere (art. 45 LPTC 41 ) o
-procedura per il rilascio della licenza
-edilizia (art. 5 cpv. 1 LPTC 42 )
+procedura per il rilascio della
+licenza edilizia (art. 5 cpv. 1
+LPTC 42 )
 13
 
 Navigazione
 
 13.2
 
-Porti industriali con dispositivi fissi Procedura per il rilascio della
+Porti industriali con dispositivi fissi
 per il carico e lo scarico
-licenza edilizia (art. 5 cpv. 1
-LPTC 43 )
 
 13.3
 
-Porti per battelli da diporto con
-oltre 100 posti d'ormeggio
+Porti per battelli da diporto con oltre
+100 posti d'ormeggio
 
 2
 
@@ -354,25 +354,38 @@ Produzione d'energia
 
 21.2
 
+21.3
+
+Procedura per il rilascio della
+licenza edilizia (art. 5 cpv. 1
+LPTC 43 )
+
+Comune
+
 *) Impianti termici per la riduzione
 di energia, on una potenza
 superiore a 100 MWth
 
 Procedura per il rilascio della
 licenza edilizia risp. procedura
-d'approvazione 44 (art. 5 cpv. 1 e 2
-LTC 45 )
+d'approvazione 44 (art. 5 cpv. 1 e
+2 LTC 45 )
+
+46 Comune/Dipartimento
+
+dell'economia pubblica e
+socialità 47
 
 *) Centrali idroelettriche a bacino
 d'accumulazione, centrali
-idroelettriche a filo d'acqua
-nonché centrali elettriche ad
+idroelettriche a filo d'acqua nonché
+centrali elettriche ad
 accumulazione/pompaggio di oltre
 3 MW
 
 48 Esame plurifase
 
-21.3
+Governo
 
 1a fase:
 procedura per la concessione dei
@@ -380,14 +393,6 @@ diritti d'acqua (procedura di
 approvazione della concessione
 giusta art. 52 segg. legge sui diritti
 d'acqua, LGDA 49 ) 50
-
-Comune
-
-46 Comune/Dipartimento
-
-dell'economia pubblica e socialità 47
-
-Governo
 
 Governo
 
@@ -400,27 +405,23 @@ diritti d'acqua, LGDA)
 21.5 55
 
 Impianti geotermici (compresi gli
-impianti che sfruttano il calore
-delle acque sotterranee) di oltre 5
-MWth
-
 Procedura per il rilascio della
-licenza edilizia risp. procedura
-d'approvazione 51 (art. 5 cpv. 1 e 2
-LPTC 52 )
-
+impianti che sfruttano il calore delle licenza edilizia risp. procedura
+acque sotterranee) di oltre 5 MWth d'approvazione 51 (art. 5 cpv. 1 e
+2 LPTC 52 )
 Officine di produzione del gas,
 cokerie, impianti per
 l'idrogenazione del carbone
 
 Procedura per il rilascio della
 licenza edilizia risp. procedura
-d'approvazione 56 (art. 5 cpv. 1 e 2
-LPTC 57 ), nel caso non possa
-essere effettuata alcuna procedura
-per il rilascio della licenza edilizia
-Procedura di approvazione dei piani
-(art. 7 LL 58 )
+d'approvazione 56 (art. 5 cpv. 1 e
+2 LPTC 57 ), nel caso non possa
+essere effettuata alcuna
+procedura per il rilascio della
+licenza edilizia
+Procedura di approvazione dei
+piani (art. 7 LL 58 )
 
 21.6 61
 
@@ -428,8 +429,8 @@ Procedura di approvazione dei piani
 
 21.7 62
 
-Impianti per l'estrazione di
-petrolio, gas naturale o carbone
+Impianti per l'estrazione di petrolio,
+gas naturale o carbone
 
 22
 
@@ -437,25 +438,22 @@ Trasporto e deposito d'energia
 
 53 Comune/Dipartimento
 
-dell'economia pubblica e socialità 54
-
+dell'economia pubblica e
+socialità 54
 59 Comune/Dipartimento
 
-dell'economia pubblica e socialità 60
+dell'economia pubblica e
+socialità 60
 
 22.3
 
-22.4
-
-Procedura per il rilascio della
-licenza edilizia risp. procedura
-carburanti, con una capacità
-3
-superiore a 5 000 m di liquido o a d'approvazione 64 (art. 5 cpv. 1 e 2
-50 000 m3 di gas in condizioni
-LPTC 65 )
-normali
 63 Deposito di gas, combustibili o
+
+carburanti, con una capacità
+superiore a 5 000 m3 di liquido o a
+50 000 m3 di gas in condizioni
+normali
+22.4
 
 Deposito di carbone con una
 capacità superiore a 50 000 m3
@@ -474,35 +472,50 @@ prescrizioni d'esercizio
 
 Procedura per il rilascio della
 licenza edilizia risp. procedura
-d'approvazione 68 (art. 5 cpv. 1 e 2
-LPTC 69 )
-
-Procedura per il rilascio della
-licenza edilizia risp. procedura
-d'approvazione 72 (art. 5 cpv. 1 e 2
-LPTC 73 )
+d'approvazione 64 (art. 5 cpv. 1 e
+2 LPTC 65 )
 
 66 Comune/Dipartimento
 
-dell'economia pubblica e socialità 67
+dell'economia pubblica e
+socialità 67
+
+Procedura per il rilascio della
+licenza edilizia risp. procedura
+d'approvazione 68 (art. 5 cpv. 1 e
+2 LPTC 69 )
 
 70 Comune/Dipartimento
+dell'economia pubblica e
+socialità 71
 
-dell'economia pubblica e socialità 71
+Procedura per il rilascio della
+licenza edilizia risp. procedura
+d'approvazione 72 (art. 5 cpv. 1 e
+2 LPTC 73 )
 
-74 Comune/Dipartimento
+76 Comune/Dipartimento
 
-dell'economia pubblica e socialità 75
+dell'economia pubblica e
+socialità 77
 
+74 Procedura cantonale di
+
+78 Governo
+
+approvazione del progetto (art. 10
+segg. della legge cantonale sulla
+sistemazione dei corsi d'acqua,
+LCSCA) 75
 30.2
 
-76 Opere idrauliche quali:
-sbarramenti, arginature,
-correzioni, impianti destinati a
-trattenere il materiale alluvionale o
-le piene, se il preventivo supera i
-15 milioni di franchi
+79 Opere idrauliche quali:
 
+sbarramenti, arginature, correzioni,
+impianti destinati a trattenere il
+materiale alluvionale o le piene, se
+il preventivo supera i 15 milioni di
+franchi
 30.3
 
 Riporto di più di 10 000 m3 di
@@ -512,10 +525,9 @@ materiale in un lago
 
 Estrazione di oltre 50 000 m3
 all'anno di ghiaia, sabbia e altri
-materiali da corsi d'acqua
-(esclusa l'estrazione annuale
-effettuata per motivi di sicurezza
-piene)
+materiali da corsi d'acqua (esclusa
+l'estrazione annuale effettuata per
+motivi di sicurezza piene)
 
 4
 
@@ -527,22 +539,27 @@ Impianti «Shredder» per la
 demolizione di autoveicoli
 
 Procedura per il rilascio della
-licenza edilizia (art. 5 LPTC 82 )
+licenza edilizia (art. 5 LPTC 85 )
 
 40.4
 
 Discarica per materiali inerti, con
 un volume di oltre 500 000 m3
 
-Procedura d'approvazione del piano Governo
-d'utilizzazione (art. 37 LPTC 83 ),
-nella misura in cui essa consenta un
-86 Comune/Dipartimento
-esame globale, negli altri casi
-procedura per il rilascio della licenza dell'economia pubblica e socialità 87
-edilizia risp. procedura
-d'approvazione 84 (art. 5 cpv. 1 e 2
-LPTC 85 )
+Procedura d'approvazione del
+Governo
+piano d'utilizzazione (art. 37
+LPTC 86 ), nella misura in cui essa
+consenta un esame globale, negli
+89 Comune/Dipartimento
+altri casi procedura per il rilascio
+della licenza edilizia risp.
+dell'economia pubblica e
+87
+procedura d'approvazione
+(art. socialità 90
+88
+5 cpv. 1 e 2 LPTC )
 
 40.5
 
@@ -551,6 +568,24 @@ Discariche reattori
 40.6
 
 Discariche per sostanze residue
+
+Procedura d'approvazione del
+Governo
+piano d'utilizzazione (art. 37
+LPTC 80 ), nella misura in cui essa
+consenta un esame globale, negli
+83 Comune/Dipartimento
+altri casi procedura per il rilascio
+della licenza edilizia risp.
+dell'economia pubblica e
+procedura pubblica
+socialità 84
+81
+d'approvazione
+(art. 5 cpv. 1 e
+2 LPTC 82 )
+
+Comune
 
 40.7
 
@@ -563,30 +598,9 @@ all'anno
 40.8
 
 Deposito temporaneo per più di
-1 000 t di rifiuti speciali sotto
-forma liquida o più di 5 000 t sotto
-forma solida o semiliquida
-
-Procedura d'approvazione del piano Governo
-d'utilizzazione (art. 37 LPTC 77 ),
-nella misura in cui essa consenta un
-80 Comune/Dipartimento
-esame globale, negli altri casi
-procedura per il rilascio della licenza dell'economia pubblica e socialità 81
-edilizia risp. procedura pubblica
-d'approvazione 78 (art. 5 cpv. 1 e 2
-LPTC 79 )
-
-Procedura per il rilascio della
-licenza edilizia risp. procedura
-d'approvazione 88 (art. 5 cpv. 1 e 2
-LPTC 89 )
-
-Comune
-
-90 Comune/Dipartimento
-
-dell'economia pubblica e socialità 91
+1 000 t di rifiuti speciali sotto forma
+liquida o più di 5 000 t sotto forma
+solida o semiliquida
 
 40.9
 
@@ -596,31 +610,61 @@ superiore a 20 000 equivalentiabitanti
 
 5
 
-Difesa nazionale 92
+Difesa nazionale 95
 
-52 93
-52.1 94
-50.5 95
+Procedura per il rilascio della
+licenza edilizia risp. procedura
+d'approvazione 91 (art. 5 cpv. 1 e
+2 LPTC 92 )
+
+93 Comune/Dipartimento
+
+dell'economia pubblica e
+socialità 94
+
+52 96
+52.1 97
+50.5 98
 
 Impianti di tiro a 300 m con più di
 15 bersagli
 
-6 100
+Procedura per il rilascio della
+licenza edilizia risp. procedura
+d'approvazione 99 (art. 5 cpv. 1 e
+2 LPTC 100 )
+
+6 103
 
 Sport, turismo e tempo libero
 
 60.2
 
-Piste per veicoli a motore
-destinate a manifestazioni
-sportive
+Piste per veicoli a motore destinate Procedura d'approvazione del
+a manifestazioni sportive
+piano d'utilizzazione (art. 37
+LPTC 104 ),
 
+101 Comune/Dipartimento
+
+dell'economia pubblica e
+socialità 102
+
+Governo
+107 Comune/Dipartimento
+
+nella misura in cui essa consenta dell'economia pubblica e
+un esame globale, negli altri casi socialità 108
+procedura per il rilascio della
+licenza edilizia risp. procedura
+d'approvazione 105 (art. 5 cpv. 1 e
+2 LPTC 106 )
 60.3
 
 Piste da sci che richiedono
-modifiche del terreno di oltre
-2 000 m2, non valutate nella
-procedura per funivie o sciovie
+modifiche del terreno di oltre 2 000
+m2, non valutate nella procedura
+per funivie o sciovie
 
 60.4
 
@@ -639,27 +683,8 @@ superficie superiore a 75 000 m2 o
 una capacità superiore a 4000
 visitatori al giorno
 
-Procedura per il rilascio della
-licenza edilizia risp. procedura
-d'approvazione 96 (art. 5 cpv. 1 e 2
-LPTC 97 )
-
-98 Comune/Dipartimento
-
-dell'economia pubblica e socialità 99
-
-Procedura d'approvazione del piano Governo
-d'utilizzazione (art. 37 LPTC 101 ),
-nella misura in cui essa consenta un 104 Comune/Dipartimento
-esame globale, negli altri casi
-dell'economia pubblica e
-procedura per il rilascio della licenza socialità 105
-edilizia risp. procedura
-d'approvazione 102 (art. 5 cpv. 1 e 2
-LPTC 103 )
-
-60.7 106 Campi da golf con 9 buche o più
-7 107
+60.7 109 Campi da golf con 9 buche o più
+7 110
 
 Industria
 
@@ -668,17 +693,17 @@ Industria
 *) Impianti per la produzione di
 alluminio
 
-111 Comune/Dipartimento
+114 Comune/Dipartimento
 Procedura per il rilascio della
 licenza edilizia risp. procedura
 dell'economia pubblica e
-d'approvazione 108 (art. 5 cpv. 1 e 2 socialità 112
-LPTC 109 ), nel caso non debba
-essere eseguita una procedura per
-il rilascio della licenza edilizia
+d'approvazione 111 (art. 5 cpv. 1 e socialità 115
+2 LPTC 112 ), nel caso non debba
+essere eseguita una procedura
+per il rilascio della licenza edilizia
 
-Procedura d'approvazione dei piani
-(art. 7 LL 110 )
+Procedura d'approvazione dei
+piani (art. 7 LL 113 )
 
 70.2
 
@@ -706,17 +731,16 @@ superiore a 1 000 t all'anno
 70.6
 
 Impianti per la lavorazione di
-prodotti chimici, con una
-superficie d'esercizio superiore a
-5 000 m2 o con una capacità di
-produzione superiore a 10 000 t
-all'anno
+prodotti chimici, con una superficie
+d'esercizio superiore a 5 000 m2 o
+con una capacità di produzione
+superiore a 10 000 t all'anno
 
 70.7
 
-Depositi di prodotti chimici con
-una capacità di deposito superiore
-a 1 000 t
+Depositi di prodotti chimici con una
+capacità di deposito superiore a
+1 000 t
 
 70.8
 
@@ -724,21 +748,22 @@ Fabbriche di esplosivi e munizioni
 
 70.9
 
-116 Comune/Dipartimento
 Macelli e aziende per la
-Procedura per il rilascio della
 lavorazione delle carni, con una
+capacità di produzione superiore a
+50 000 t all'anno
+
+119 Comune/Dipartimento
+Procedura per il rilascio della
 licenza edilizia risp. procedura
 dell'economia pubblica e
-capacità di produzione superiore a d'approvazione 113 (art. 5 cpv. 1 e 2 socialità 117
-50 000 t all'anno
-LPTC 114 ), nel caso non debba
+d'approvazione 116 (art. 5 cpv. 1 e socialità 120
+2 LPTC 117 ), nel caso non debba
+essere eseguita una procedura
+per il rilascio della licenza edilizia
 
-essere eseguita una procedura per
-il rilascio della licenza edilizia
-
-Procedura d'approvazione dei piani
-(art. 7 LL 115 )
+Procedura d'approvazione dei
+piani (art. 7 LL 118 )
 70.10
 
 *) Cementifici
@@ -767,54 +792,63 @@ Fabbriche di pannelli di masonite
 
 70.15
 
-118 Altri impianti il cui flusso
+121 Altri impianti il cui flusso
 
 massimo dei gas di scarico non
 trattati (in caso di non
 funzionamento del sistema di
 lavaggio dei gas), con regime
-massimo d'esercizio, superi i
-valori limite dell'ordinanza contro
-l'inquinamento atmosferico 119
-a) di oltre 20 volte per le sostanze
-secondo la cifra 5 dell'allegato 1 o
-b) d a) oltre 100 volte per le altre
+massimo d'esercizio, superi i valori
+limite dell'ordinanza contro
+l'inquinamento atmosferico 122
+a)
+
+di oltre 20 volte per le
+sostanze secondo la cifra 5
+dell'allegato 1 o
+
+b)
+
+da) oltre 100 volte per le altre
 sostanze dell'allegato 1
+
 8
 
 Altri impianti
 
 80.1
 
-120 Procedura d'approvazione del
-122 Comune/Dipartimento
+123 Procedura d'approvazione del 125 Comune/Dipartimento
 Bonifiche fondiarie generali, cioè
-raggruppamenti parcellari di oltre progetto (art. 44bis segg. legge
-dell'economia pubblica e socialità
-400 ha o accompagnati da misure sulle bonifiche fondiarie del Cantone
+raggruppamenti parcellari di oltre
+progetto (art. 44bis segg. legge
+dell'economia pubblica e
+400 ha o accompagnati da misure sulle bonifiche fondiarie del
+socialità
 tecniche a fini agricoli, come
-dei Grigioni 121 )
+124
+Cantone dei Grigioni
+)
 l'irrigazione o il drenaggio di oltre
 20 ha di terre agricole o
 accompagnati da modifiche del
 terreno di oltre 5 ha, come pure
-progetti di bonifica agraria
-generale di oltre 400 ha
+progetti di bonifica agraria generale
+di oltre 400 ha
 
 80.2
 
-123 Progetti generali di
+126 Progetti generali di
 
-124 Procedura d'approvazione del
-
-Governo
+127 Procedura d'approvazione del
 
 raggruppamento forestale e
-progetto (art. 14 legge cantonale
-progetti forestali di urbanizzazione forestale 125 )
+progetti forestali di urbanizzazione
 di oltre 400 ha (giusta perimetro
 dello studio preliminare)
-80.3
+
+progetto (art. 14 legge cantonale
+forestale 128 )
 
 Cave di ghiaia, sabbia o pietre e
 altre aziende d'estrazione di
@@ -823,19 +857,37 @@ produzione di energia, con un
 volume globale asportabile
 superiore a 300 000 m3
 
-80.4 131 Impianti per l'allevamento di
+Procedura d'approvazione del
+Governo
+piano d'utilizzazione (art. 37
+LPTC 129 ), nella misura in cui
+essa non consenta un esame
+132 Comune/Dipartimento
+globale,
+negli altri casi procedura per il
+dell'economia pubblica e
+rilascio della licenza edilizia risp.
+socialità 133
+130
+procedura d'approvazione
+(art.
+5 cpv. 1 e 2 LPTC 131 )
+
+80.3
+
+80.4 134 Impianti per l'allevamento di
 bestiame da reddito con più di
 –
 
-125 posti per bestiame
-grosso (tranne stalle per
-alpeggio)
+125 posti per bestiame grosso
+(tranne stalle per alpeggio)
+
+Governo
 
 oppure
 –
 
-100 posti per vitelli da
-ingrasso
+100 posti per vitelli da ingrasso
 
 oppure
 –
@@ -865,33 +917,19 @@ oppure
 1 500 posti per tacchini da
 ingrasso
 
-80.5 132 Centri commerciali con una
+80.5 135 Centri commerciali con una
 superficie di vendita superiore a
 5 000 m2
+80.6 136 Piazze per il trasbordo di merci e
+centri di distribuzione, con superfici
+di deposito superiori a 20 000 m2
+80.7 137
 
-Procedura d'approvazione del piano Governo
-d'utilizzazione (art. 37 LPTC 126 ),
-nella misura in cui essa non
-consenta un esame globale,
-129 Comune/Dipartimento
-negli altri casi procedura per il
-rilascio della licenza edilizia risp.
-dell'economia pubblica e
-procedura d'approvazione 127 (art. socialità 130
-5 cpv. 1 e 2 LPTC 128 )
-
-80.6 133 Piazze per il trasbordo di merci e
-centri di distribuzione, con
-superfici di deposito superiori a
-20 000 m2
-80.7 134
-
-135 Impianti fissi di
+138 Impianti fissi di
 
 radiocomunicazione (soltanto gli
 impianti di diffusione) con una
-potenza pari o superiore a 500
-kW.
+potenza pari o superiore a 500 kW.
 Note finali
 1
 
@@ -1192,199 +1230,199 @@ Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 74
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Testo giusta DG del 16 dicembre 2008; entrato in vigore il 1° gennaio 2009
 
 75
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+CSC 807.700
 
 76
 
-Testo giusta DG del 27 feb. 1996; vedi nota all'art. 2
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 77
 
-Ora art. 49 LPTC; CSC 801.100
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 78
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+Testo giusta DG del 16 dicembre 2008; entrato in vigore il 1° gennaio 2009
 
 79
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+Testo giusta DG del 27 feb. 1996; vedi nota all'art. 2
 
 80
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Ora art. 49 LPTC; CSC 801.100
 
 81
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 82
 
-Ora art. 86 cpv. 1 LPTC; CSC 801.100
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 83
 
-Ora art. 49 LPTC; CSC 801.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 84
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 85
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+Ora art. 86 cpv. 1 LPTC; CSC 801.100
 
 86
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Ora art. 49 LPTC; CSC 801.100
 
 87
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 88
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 89
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 90
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 91
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 92
 
-nuovo: costruzioni e impianti militari, cfr. OEIA; RS 814.011
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 93
 
-superato, cfr. OEIA; RS 814.011
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 94
 
-superato, cfr. OEIA; RS 814.011
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 95
 
-Nuova numerazione, cfr. OEIA; RS 814.011
+nuovo: costruzioni e impianti militari, cfr. OEIA; RS 814.011
 
 96
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+superato, cfr. OEIA; RS 814.011
 
 97
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+superato, cfr. OEIA; RS 814.011
 
 98
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Nuova numerazione, cfr. OEIA; RS 814.011
 
 99
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 100
 
-Testo giusta DG del 27 ott. 1998 (ad eccezione del tipo di impianto 4)
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 101
 
-Ora art. 49 LPTC; CSC 801.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 102
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 103
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+Testo giusta DG del 27 ott. 1998 (ad eccezione del tipo di impianto 4)
 
 104
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Ora art. 49 LPTC; CSC 801.100
 
 105
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 106
 
-Testo giusta DG del 27 feb. 1996; vedi nota all'art. 2
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 107
 
-Testo giusta DG del 27 ott. 1998
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 108
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 109
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+Testo giusta DG del 27 feb. 1996; vedi nota all'art. 2
 
 110
 
-RS 822.11
+Testo giusta DG del 27 ott. 1998
 
 111
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 112
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 113
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+RS 822.11
 
 114
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 115
 
-RS 822.11
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 116
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 117
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 118
 
-Testo giusta DG del 27 feb. 1996; vedi nota all'art. 2
+RS 822.11
 
 119
 
-RS 814.318.142.1
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 120
 
-Testo giusta DG del 27 feb. 1996; vedi nota art. 2
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 121
 
-CSC 915.100
+Testo giusta DG del 27 feb. 1996; vedi nota all'art. 2
 
 122
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+RS 814.318.142.1
 
 123
 
@@ -1392,48 +1430,60 @@ Testo giusta DG del 27 feb. 1996; vedi nota art. 2
 
 124
 
-Testo giusta DG del 27 feb. 1996; vedi nota art. 2
+CSC 915.100
 
 125
 
-CSC 920.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 126
 
-Ora art. 49 LPTC; CSC 801.100
+Testo giusta DG del 27 feb. 1996; vedi nota art. 2
 
 127
 
-Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
+Testo giusta DG del 27 feb. 1996; vedi nota art. 2
 
 128
 
-Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
+CSC 920.100
 
 129
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+Ora art. 49 LPTC; CSC 801.100
 
 130
 
-Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
+Secondo nuova LPTC: procedura per il rilascio della licenza edilizia risp. procedura d'approvazione EFZ
 
 131
 
-Testo giusta DG del 27 ott. 1998
+Ora art. 86 cpv. 1 e art. 87 LPTC; CSC 801.100
 
 132
 
-Testo giusta DG del 27 ott. 1998
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 133
 
-Testo giusta DG del 27 ott. 1998
+Autorità competente secondo nuova LPTC: Comune/Ufficio per lo sviluppo del territorio
 
 134
 
 Testo giusta DG del 27 ott. 1998
 
 135
+
+Testo giusta DG del 27 ott. 1998
+
+136
+
+Testo giusta DG del 27 ott. 1998
+
+137
+
+Testo giusta DG del 27 ott. 1998
+
+138
 
 Testo giusta DG del 27 feb. 1996; vedi nota all'art. 2
