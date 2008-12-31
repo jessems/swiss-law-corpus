@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/84511/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ besetzen.
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 1
 
@@ -203,7 +203,7 @@ c) Erreichen der Altersgrenze am Letzten des Monats, in welchem der Mitarbeiter 
 d) Tod.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 3
 
@@ -327,7 +327,7 @@ Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine
 ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine
 Überbrückungsrente.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 5
 
@@ -457,7 +457,7 @@ Er kann verlangen, dass falsche persönliche Daten berichtigt und unvollständig
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 7
 
@@ -595,7 +595,7 @@ In den Vollzugserlassen wird die Beanspruchung von Arbeitszeit und die Übernahm
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 9
 
@@ -614,7 +614,7 @@ a) Allgemeines Lohnsystem
 
 1
 Der Jahreslohn der Mitarbeiter beträgt für die gesamte Normalarbeitszeit nach
-der Allgemeinen Lohntabelle (Anhang). Die Lohnsätze entsprechen dem Landesindex der Konsumentenpreise von 158.3 Punkten (Basisindex Dezember 1982 =
+der Allgemeinen Lohntabelle (Anhang). Die Lohnsätze entsprechen dem Landesindex der Konsumentenpreise von 160.6 Punkten (Basisindex Dezember 1982 =
 100).
 2
 Dem Grundlohn (Lohnstufe E0; 100%) sind drei Lohnstufen vorangestellt, die
@@ -634,7 +634,7 @@ sechs Schritten von je 2.5 % erreicht.
 b) Kaderlohnsystem
 
 Der Jahreslohn der Kadermitarbeiter richtet sich für die gesamte Normalarbeitszeit nach der Kaderlohntabelle (Anhang). Die Lohnansätze entsprechen
-dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
+dem Landesindex der Konsumentenpreise von 160.6 Punkten (Basisindex Dezember 1982 = 100).
 2
 Als Kadermitarbeiter gelten die Führungskräfte I bis III gemäss Einreihungsplan. Der Regierungsrat kann weitere Mitarbeiter mit Führungsfunktion als Kadermitarbeiter anerkennen.
 3
@@ -714,7 +714,7 @@ teilt den Departementen, Anstalten und Gerichten ihre Anteile zu. Er berücksich
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 11
 
@@ -839,7 +839,7 @@ b) Anteilmässige Besoldung
 Ein anteilsmässiger Besoldungsanspruch auf die Leistungen nach §§ 42 f., 49
 und 51-53 besteht, wenn:
 a) eine Teilzeitarbeit geleistet wird;
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 13
 
@@ -947,7 +947,7 @@ den 1. Januar 1992 nach neuem Recht in die Lohnklassen ein und nimmt auf
 diesen Zeitpunkt die Einzeleinweisung in den Lohnstufen vor, die der Arbeitsbewertung Rechnung trägt.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 15
 
@@ -1016,10 +1016,10 @@ Der Regierungsrat bestimmt das Inkrafttreten von § 50.
 16
 
 145.110
-
 Anhang: Lohntabellen 78
 
-Allgemeine Lohntabelle (Index 158.3)
+Allgemeine Lohntabelle (Index 160.6)
+
 Lohnklasse
 
 Grundlohn
@@ -1037,126 +1037,6 @@ Lohnstufe A8
 3. Maximum
 159.0 %
 Lohnstufe Q6
-
-42 101
-43 824
-45 659
-47 605
-49 662
-51 831
-54 110
-56 501
-59 003
-61 616
-64 340
-67 176
-70 122
-73 180
-76 349
-79 630
-83 022
-86 525
-90 138
-93 863
-97 700
-101 647
-105 706
-109 875
-114 157
-118 550
-123 053
-127 667
-132 392
-
-52 205
-54 343
-56 618
-59 030
-61 581
-64 270
-67 096
-70 060
-73 163
-76 404
-79 782
-83 298
-86 951
-90 743
-94 674
-98 741
-102 947
-107 290
-111 771
-116 390
-121 147
-126 042
-131 075
-136 246
-141 554
-147 000
-152 585
-158 307
-164 167
-
-60 626
-63 107
-65 749
-68 552
-71 513
-74 635
-77 918
-81 362
-84 964
-88 727
-92 650
-96 733
-100 977
-105 380
-109 943
-114 666
-119 550
-124 595
-129 799
-135 163
-140 688
-146 371
-152 216
-158 221
-164 385
-170 710
-177 195
-183 841
-190 646
-
-66 941
-69 680
-72 598
-75 692
-78 963
-82 410
-86 035
-89 837
-93 814
-97 969
-102 301
-106 809
-111 495
-116 358
-121 396
-126 612
-132 004
-137 574
-143 319
-149 243
-155 342
-161 619
-168 072
-174 703
-181 509
-188 493
-195 653
-202 990
-210 505
 
 1
 2
@@ -1188,14 +1068,144 @@ Lohnstufe Q6
 28
 29
 
-SRSZ 1.2.2008
+42 713
+44 461
+46 322
+48 297
+50 384
+52 584
+54 896
+57 322
+59 861
+62 512
+65 275
+68 152
+71 141
+74 243
+77 458
+80 787
+84 228
+87 782
+91 448
+95 227
+99 119
+103 124
+107 242
+111 472
+115 816
+120 272
+124 841
+129 522
+134 316
+
+52 964
+55 132
+57 440
+59 888
+62 476
+65 204
+68 071
+71 078
+74 226
+77 514
+80 941
+84 509
+88 215
+92 062
+96 050
+100 176
+104 443
+108 849
+113 395
+118 081
+122 907
+127 873
+132 979
+138 226
+143 610
+149 136
+154 802
+160 607
+166 553
+
+61 506
+64 024
+66 705
+69 548
+72 552
+75 720
+79 050
+82 544
+86 199
+90 016
+93 997
+98 138
+102 444
+106 911
+111 540
+116 332
+121 287
+126 406
+131 685
+137 126
+142 732
+148 498
+154 428
+160 520
+166 773
+173 190
+179 769
+186 512
+193 416
+
+67 913
+70 692
+73 652
+76 792
+80 111
+83 607
+87 285
+91 142
+95 177
+99 393
+103 788
+108 361
+113 115
+118 048
+123 159
+128 452
+133 922
+139 573
+145 401
+151 411
+157 599
+163 967
+170 514
+177 241
+184 146
+191 232
+198 496
+205 940
+213 564
+
+SRSZ 1.2.2009
 
 17
 
 145.110
 
-Kaderlohntabelle (Index 158.3)
+Kaderlohntabelle (Index 160.6) 79
 Kaderlohnklasse
+
+Grundlohn
+
+Maximum
+
+100 %
+
+Qualifikationsbereich
+127 %
+
 K01
 K02
 K03
@@ -1208,59 +1218,51 @@ K09
 K10
 K11
 
-Grundlohn
+91 996
+96 211
+100 425
+104 639
+108 853
+113 067
+117 282
+121 496
+125 710
+129 924
+134 138
 
-Maximum
+116 835
+122 188
+127 540
+132 892
+138 243
+143 595
+148 948
+154 300
+159 652
+165 003
+170 355
 
-100%
+155 473
+162 597
+169 718
+176 840
+183 962
+191 083
+198 207
+205 328
+212 450
+219 572
+226 693
 
-Qualifikationsbereich
-127%
-
-90 679
-94 833
-98 987
-103 140
-107 294
-111 448
-115 602
-119 756
-123 910
-128 063
-132 217
-
-115 162
-120 438
-125 713
-130 988
-136 263
-141 539
-146 815
-152 090
-157 366
-162 640
-167 916
-
-153 248
-160 268
-167 288
-174 307
-181 327
-188 347
-195 367
-202 388
-209 408
-216 426
-223 447
-
-169%
+169 %
 
 1
 GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember
 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649),
 vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14.
 Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS
-21-102), vom 25. April 2007 (GS 21-125) und vom 11. Dezember 2007 (GS 21-157).
+21-102), vom 25. April 2007 (GS 21-125), vom 11. Dezember 2007 (GS 21-157) und vom 10.
+Dezember 2008 (GS 22-48).
 2
 SRSZ 100.000.
 3
@@ -1301,19 +1303,19 @@ Fassung vom 22. März 2000 (Abs. 2 neu).
 Fassung vom 22. März 2000 (Abs. 2 und 3 aufgehoben).
 21
 Fassung vom 22. März 2000 (Abs. 2 aufgehoben).
+22
+Fassung vom 25. April 2007 (Abs. 2 und 3 neu).
+23
+Fassung vom 22. März 2000 (Abs. 3 neu).
+24
+Fassung vom 22. März 2000.
 
 18
 
 145.110
-22
-
-Fassung vom 25. April 2007 (Abs. 2 und 3 neu).
-Fassung vom 22. März 2000 (Abs. 3 neu).
-24
-Fassung vom 22. März 2000.
 25
+
 Abs. 2 in der Fassung vom 25. April 2007 und Abs. 3 neu eingefügt am 22. März 2000.
-26
 Fassung vom 22. März 2000 (Abs. 3 neu).
 27
 Neu eingefügt am 22. März 2000.
@@ -1358,10 +1360,10 @@ Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „An
 47
 Fassung vom 25. April 2007 (Abs. 2 aufgehoben).
 48
-Abs. 1 in der Fassung vom 11. Dezember 2007 und Abs. 2 bis 5 neu eingefügt am 25. April
+Abs. 1 in der Fassung vom 10. Dezember 2008 und Abs. 2 bis 5 neu eingefügt am 25. April
 2007.
 49
-Fassung vom 25. April 2007.
+Abs. 1 in der Fassung vom 10. Dezember 2008.
 50
 Fassung vom 25. April 2007 (Abs. 3 aufgehoben).
 51
@@ -1398,22 +1400,22 @@ SRSZ 370.100.
 Fassung vom 25. April 2007.
 67
 Aufgehoben am 22. März 2000.
-23
+68
+Fassung vom 22. März 2000.
+69
+Aufgehoben am 22. März 2000.
+70
+Fassung vom 22. März 2000 (Abs. 3 neu).
+26
 
-SRSZ 1.2.2008
+SRSZ 1.2.2009
 
 19
 
 145.110
-68
+71
 
 Fassung vom 22. März 2000.
-Aufgehoben am 22. März 2000.
-70
-Fassung vom 22. März 2000 (Abs. 3 neu).
-71
-Fassung vom 22. März 2000.
-72
 Überschrift und Abs. 3 in der Fassung vom 22. März 2000.
 73
 Neu eingefügt am 25. April 2007.
@@ -1429,10 +1431,12 @@ In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000
 vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14.
 Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember
 2005 am 1. Januar 2006 (Abl 2005 2022), vom 12. Dezember 2006 am 1. Januar 2007 (Abl
-2006 2174) und vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007
-2298 und 2300).
+2006 2174), vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298
+und 2300) und vom 10. Dezember 2008 am 1. Januar 2009 (Abl 2008 2628).
 78
-Fassung vom 11. Dezember 2007.
-69
+Fassung vom 10. Dezember 2008.
+79
+Fassung vom 10. Dezember 2008.
+72
 
 20
