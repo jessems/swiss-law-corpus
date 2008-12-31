@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur le séjour et l'établissement des étrangers"
 lang: "fr"
-version: "2008-06-24"
-source: "https://www.lexfind.ch/tolv/175505/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/175506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -37,29 +37,17 @@ Art. 2 (3) Délégation de compétence
 1 Dans les limites fixées à l'article 1, alinéa 2, le département peut déléguer à l'office cantonal de la population la compétence de prendre toutes les mesures de police des étrangers, à
 l'exception des décisions de révocation de permis d'établissement.(13)
 2 Le département de la solidarité et de l’emploi peut déléguer tout ou partie de ses compétences à l'office cantonal de l'inspection et des relations du travail. (11)
-Art. 3 (3) Recours
-1 Les décisions que le département ou l’office cantonal de la population prennent en matière de police des étrangers sont susceptibles de faire l’objet d’un recours à la commission
-cantonale de recours de police des étrangers, qui statue en instance unique.
-2 Les dispositions des chapitres II et IIA sont réservées. (11)
-3 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail peuvent faire l'objet d'un recours au Conseil d'Etat, dont la décision est définitive.
-Toutefois, lorsqu'un recours en matière de droit public au Tribunal fédéral est ouvert contre la décision cantonale de dernière instance, le Conseil d'Etat se dessaisit de la cause et la
-transmet à la commission cantonale de recours de police des étrangers pour contrôle de la légalité de la décision attaquée, à moins qu'il n'admette le recours pour des motifs
-d'opportunité.(13)
-Art. 4 (3) Commission cantonale de recours de police des étrangers
-1 La commission instituée à l’article 3 est nommée pour quatre ans au début de chaque législature. Elle siège dans la composition suivante : un président, juge ou ancien juge, et deux
-assesseurs de formation juridique.(5)
-2 La Cour de justice désigne un président titulaire et trois présidents suppléants. Le Grand Conseil nomme un nombre d'assesseurs correspondant à deux assesseurs par parti
-représenté au Grand Conseil. Les assesseurs siègent à tour de rôle.(8)
-3 (5)
-4 Le président et ses suppléants ne peuvent être choisis parmi les juges en exercice du Tribunal administratif. (4)
-5 La commission est soumise pour le surplus à la loi concernant les membres des commissions officielles, du 24 septembre 1965.
-6 Sous réserve des dérogations prévues par la présente loi, elle applique la loi sur la procédure administrative, du 12 septembre 1985. (9)
-7 Elle est compétente pour apprécier l'opportunité des décisions portées devant elle, sauf lorsque la décision entreprise émane de l’office cantonal de l’inspection et des relations du
-travail (12).
-8 Elle statue sur les recours dont elle est saisie dans les 6 mois qui suivent le dépôt du recours, sous réserve d'une part des périodes durant lesquelles l'instruction du recours est
-suspendue et d'autre part de délais plus courts, mais pas inférieurs à 2 mois, que le Conseil d'Etat est habilité à fixer par voie réglementaire pour certaines catégories de recours de
-police des étrangers. (8)
-9 La commission dispose d’un greffe. (8)
+Art. 3 (14) Recours
+1 Les décisions que le département ou l'office cantonal de la population prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès de la commission
+cantonale de recours en matière administrative.
+2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en
+matière administrative pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à
+reconsidérer la décision entreprise.
+3 Le recours au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative n'a pas d'effet suspensif. L’article 66, alinéa 2, de la loi sur la
+procédure administrative, du 12 septembre 1985, est réservé.
+Art. 4 (14) Autorité de recours
+Lorsqu’elle est compétente pour statuer en matière de police des étrangers, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de
+première instance, qui la préside, et de deux juges assesseurs de formation juridique.
 
 Chapitre II(4) Dispositions particulières
 Art. 5 (13) Mesures d’éloignement
@@ -90,7 +78,6 @@ Art. 7 (4) Autorités compétentes
 a) proposer à l'officier de police d'ordonner l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale) pour une durée de 6
 mois au maximum;
 b) demander à la commission visée à l'article 4 de prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une région
-
 déterminée;
 c) proposer à l'officier de police d'ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue d'un renvoi ou expulsion, en cas de non-collaboration à
 l'obtention des documents de voyage ou pour insoumission (art. 73, 75 à 79 de la loi fédérale);
@@ -106,6 +93,7 @@ c) soumettre un étranger à la fouille et à la saisie de ses biens au dehors d
 d) demander au président de la commission d'ordonner la fouille, à son domicile, d'un étranger et la saisie de ses biens, (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile)
 ou la perquisition d'un appartement ou d'autres locaux (art. 70, al. 2, de la loi fédérale). (13)
 3 Le président de la commission est compétent pour ordonner la fouille, à son domicile, d'un étranger et la saisie de ses biens (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile)
+
 ou la perquisition d'un appartement ou d'autres locaux (art. 70, al. 2, de la loi fédérale). (13)
 4 La commission est compétente pour :
 a) examiner sur opposition la légalité et l'adéquation de l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale);
@@ -116,7 +104,6 @@ e) prolonger la détention en vue de renvoi ou d'expulsion au-delà de 3 mois et
 78, al. 2, de la loi fédérale);
 f) contrôler sur requête, a posteriori, la légalité de la rétention (art. 73, al. 5, de la loi fédérale);
 g) statuer sur les demandes de levée de détention que l'étranger peut déposer en tout temps. (13)
-5 Le Tribunal administratif est compétent pour connaître, sur recours, des décisions que la commission prend en vertu de l’alinéa 4.
 Art. 7A (4) Procédure devant l’officier de police
 1 Dès son interpellation, l'étranger est conduit devant un officier de police qui lui donne connaissance de la proposition de mise en rétention, d'assignation territoriale ou de mise en
 détention émanant de l'office cantonal de la population et lui donne l'occasion de s'exprimer à ce sujet.(13)
@@ -173,7 +160,6 @@ Art. 12(4) Assistance et représentation
 professionnellement qualifié, avec lesquels il doit pouvoir prendre contact, s'entretenir et correspondre librement et sans témoin.(13)
 2 Au cas où l’étranger ne dispose pas d’un avocat ou d’un mandataire, un avocat est mis d’office à sa disposition pour les procédures prévues aux articles 9 et 10.
 3 La possibilité d’obtenir l’assistance juridique, au sens de l’article 143A de la loi sur l’organisation judiciaire, du 22 novembre 1941, demeure réservée.
-
 Art. 12A(4) Exécution de la rétention et de la détention (13)
 1 La rétention et la détention sont exécutées dans un établissement fermé, à l'intérieur duquel la liberté de circulation est garantie dans les limites imposées par la gestion d'une
 structure communautaire.(13)
@@ -186,6 +172,7 @@ Chapitre IIA(11) Dispositions pénales
 Art. 12C(13)
 Art. 12D(11) Compétences
 1 Le département des institutions et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par
+
 l'article 120 de la loi fédérale et ses ordonnances d'exécution. (13)
 2 (13)
 3 Ils peuvent déléguer ces compétences à l'un de leurs services.
@@ -262,6 +249,10 @@ vigueur
 20.02.2007
 24.06.2008
 
+18.09.2008
+
+01.01.2009
+
 Modifications :
 1. n.t. : 6/2
 2. n.t. : dénomination du département (1)
@@ -271,8 +262,8 @@ n.t. : 4/3-4, 5-6, 7, 8-12
 5. n.t. : 4/1-2; a. : 4/3
 6. n. : 1/3, 3/3; n.t. : 1 (note)
 7. n. : 3/3 phr. 2; n.t. : 4/6
-8. n. : (d. : 4/74/9) 4/7, 4/8,
-(d. : 7A/3-57A/4-6) 7A/3;
+8. n. : (d. : 4/7 >> 4/9) 4/7, 4/8,
+(d. : 7A/3-5 >> 7A/4-6) 7A/3;
 n.t. : 4/2, 4/6, 6/2, 6A/1, 7/1c, 7/2b, 7/2c-d, 7/3, 7/4a, 7/4d, 8/1, 9/1
 9. n. : 16; n.t. : 1/3, 3/3 phr. 1, 4/6-7
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 13B)
@@ -283,3 +274,4 @@ n.t. : 1/3, 3/2
 n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/3, 6A/1, 6A/2, 7/1, 7/2, 7/3, 7/4, 7A/1, 7A/2, 7A/3, 7A/5, 8/1, 8/4, 9/1a, 9/2, 9/3, 12/1, 12A (note),
 12A/1, 12B, 12D/1;
 a. : 12C, 12D/2
+14. n.t. : 3, 4; a. : 7/5
