@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "726.01"
 title: "LOI sur les marchés publics"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/118541/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21509"
 format: "pdf"
 ---
 
-Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.11.2008 (en vigueur)
+Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les marchés publics
@@ -85,23 +85,23 @@ Seuils 1
 Les seuils des marchés publics sont mentionnés aux annexes 1a), 1b) et 2 de l'accord intercantonal sur les marchés publics
 (AIMP) A.
 2
+3
 
 La taxe sur la valeur ajoutée n'est pas prise en considération pour l'estimation de la valeur du marché.
 
-3
-
 Si un adjudicateur adjuge plusieurs marchés de construction pour la réalisation d'un ouvrage, la valeur totale des travaux
 de bâtiment et de génie civil est déterminante quant à la soumission aux traités internationaux.
+
+726.01
+
+L. marchés publics
+
 4
 
 Les marchés de construction soumis aux traités internationaux qui n'atteignent pas séparément la valeur de deux millions
 de francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur totale de l'ouvrage, sont passés selon les
 dispositions applicables aux marchés publics non soumis aux traités internationaux (clause de minimis).
-
-726.01
 5
-
-L. marchés publics
 
 Le Département des infrastructures publie chaque année une liste des seuils applicables aux différents types de marché.
 
@@ -157,9 +157,9 @@ Pour les concours d'études ou les concours portant sur les études et la réali
 Art. 7a
 Choix de la procédure 1
 1
-Les marchés soumis aux traités internationaux peuvent être passés selon les procédures ouverte ou sélective selon l'annexe
-1 de l'AIMP A. Dans des cas particuliers déterminés par les traités eux-mêmes, ils peuvent être passés selon la procédure de
-gré à gré, aux conditions définies dans un règlement du Conseil d'Etat B.
+Les marchés soumis aux traités internationaux peuvent être passés selon les procédures ouverte ou sélective selon
+l'annexe 1 de l'AIMP A. Dans des cas particuliers déterminés par les traités eux-mêmes, ils peuvent être passés selon la
+procédure de gré à gré, aux conditions définies dans un règlement du Conseil d'Etat B.
 2
 
 Les marchés publics non soumis aux traités internationaux peuvent être passés selon les procédures ouverte, sélective, sur
@@ -173,6 +173,10 @@ Dispositions d'exécution 1
 1
 Le Conseil d'Etat fixe par voie de règlement Ales dispositions cantonales d'exécution, des accords intercantonaux et de la
 présente loi.
+
+726.01
+
+Marchés publics
 2
 
 Elles régleront notamment:
@@ -187,10 +191,6 @@ h. la possibilité d'interrompre, ou le cas échéant de répéter ou renouveler
 justes motifs uniquement;
 i. l'archivage;
 j. la surveillance et l'information des adjudicateurs soumis à la présente loi.
-
-726.01
-
-Marchés publics
 
 Art. 9
 Conclusion du contrat
@@ -207,10 +207,9 @@ TITRE III
 PROTECTION JURIDIQUE
 
 Art. 10
-Droit et délai de recours 1, 3
+Droit et délai de recours 1, 3, 5
 1
-Le recours, motivé, contre les décisions suivantes doit être déposé auprès de la Cour de droit administratif et public dans
-les dix jours dès la notification de la décision ou sa publication :
+Les décisions suivantes peuvent faire l'objet d'un recours dans les dix jours dès leur notification ou leur publication :
 a. l'appel d'offres ;
 b. la décision concernant le choix des participants à la procédure sélective ;
 c. l'exclusion de la procédure ;
@@ -220,17 +219,11 @@ f. les sanctions ;
 g. le refus ou la radiation de l'inscription sur une liste permanente de soumissionnaires qualifiés.
 2
 Les féries judiciaires ne s'appliquent pas.
-Art. 11
-Motif du recours 1
-1
-Le recours peut être formé:
-a. pour violation du droit, y compris l'excès ou l'abus du pouvoir d'appréciation;
-b. pour constatation inexacte ou incomplète de faits pertinents.
-2
-
-Le grief d'inopportunité ne peut pas être invoqué.
-
 3
+
+La loi sur la procédure administrative Aest applicable pour le surplus.
+
+Art. 11 1, 5
 
 …
 
@@ -279,6 +272,11 @@ Sanctions 1, 4
 Les violations, intentionnelles ou par négligence, des règles régissant les marchés publics par un soumissionnaire pendant
 la procédure d'adjudication ou l'exécution du contrat peuvent selon leur gravité être sanctionnées par l'adjudicateur par
 l'avertissement ou la révocation de l'adjudication.
+
+726.01
+
+L. marchés publics
+
 2
 
 Le Département des infrastructures, sur dénonciation, peut prononcer une amende allant jusqu'à 10% du prix final de
@@ -290,12 +288,9 @@ au sens de l'article 13 de la loi fédérale du 17 juin 2005 concernant des mesu
 
 Les sanctions n'excluent pas d'autres poursuites judiciaires à l'encontre du soumissionnaire fautif.
 
-726.01
 Art. 15 1
 
 TITRE V
-
-L. marchés publics
 
 …
 
@@ -317,7 +312,7 @@ Tableau des modifications ( LMP-VD )
 726.01
 
 en vigueur
-Etat au 01.11.2008
+Etat au 01.01.2009
 
 Loi sur les marchés publics (LMP-VD)
 du 24.06.1996
@@ -423,26 +418,26 @@ Alinéa(s)
 
 modif. en
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 22.11.2005)
 
@@ -453,7 +448,7 @@ EMPL :
 2ème débat :
 01.11.2005 am 4751
 
-Modification en suspend
+Modification en suspens.
 Art.
 Alinéa(s)
 1,a
@@ -470,7 +465,7 @@ Modification
 
 (RA/FAO 29.06.2007)
 
-historique article
+historique
 
 ev le 01.01.2008
 
@@ -495,7 +490,7 @@ Modification
 
 (RA/FAO 15.07.2008)
 
-historique article
+historique
 
 ev le 01.11.2008
 
@@ -514,13 +509,17 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 726.01-05
 
 modif. en
 
 (RA/FAO 11.11.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -534,18 +533,15 @@ Alinéa(s)
 3
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
 Introduction
 Abrogation
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 726.01
 
@@ -564,8 +560,9 @@ lien vers article
 Comm. A : Voir Régime tarifaire GATT/OMC (RS 632.2)
 
 Art. 7a lien vers article
-Comm. A :
-Comm. B :
+Comm. A : Accord intercantonal du 25.11.1994 sur les marchés publics ( RSV 726.91)
+Comm. B : Règlement du 07.07.2004 d'application de la loi du 24.06.1996 sur les marchés publics (
+RSV 726.01.1)
 
 Art. 8
 
@@ -575,10 +572,10 @@ Comm. A : Voir art. 11 ss règlement du 07.07.2004 d'application de la loi du 24
 publics ( RSV 726.01.1)
 
 Art. 10 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 14 lien vers article
-Comm. A :
+Comm. A : Accord intercantonal du 25.11.1994 sur les marchés publics ( RSV 726.91)
 
 Art. 14a lien vers article
 Comm. A : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
