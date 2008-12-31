@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.11"
 title: "Gesetz über Niederlassung und Aufenthalt der Schweizer"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/129587/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23060"
 format: "pdf"
 ---
@@ -154,10 +154,10 @@ service compétent en vertu du règlement communal peuvent ordonner l'exécution
 du 8. 9. 2005]
 2 Les retardataires supportent les frais de la procédure.
 
-Art. 15 [Teneur du 17. 9. 1992]
+Art. 15 [Teneur du 29. 10. 2008]
 Recours
-Un recours administratif peut être formé contre les décisions rendues par les organes communaux,
-conformément aux dispositions de la loi sur les communes [RSB 170.11].
+Un recours peut être formé contre les décisions rendues par les organes communaux, conformément aux
+dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
 Art. 16
 Peines
 1 Les infractions à l'obligation de déposer des pièces, de s'annoncer et de renseigner sont punies d'une
@@ -196,3 +196,6 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.11.2006 L
 ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
