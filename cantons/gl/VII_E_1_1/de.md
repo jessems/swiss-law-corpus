@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/1"
 title: "Energiegesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/33071/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/33073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6761"
 format: "pdf"
 ---
@@ -395,7 +395,7 @@ zur Einsichtnahme aufgelegt.
 Einsprache ist zu begründen. Sie wird dem Gesuchsteller unverzüglich mitgeteilt und ihm eine Frist von 30 Tagen zur Stellungnahme angesetzt.
 4 Bewilligungen gemäss Artikel 3 werden im Amtsblatt publiziert.
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 9
 
@@ -407,11 +407,13 @@ Energiegesetz
 
 Frist zur Beschwerdeerhebung gegen Verfügungen der Gemeinden,
 des zuständigen Departements oder der zuständigen kantonalen Verwaltungsbehörde beträgt 14 Tage.
+6 Gegen Entscheide über Förderungsmassnahmen ist die Beschwerde an
+das Verwaltungsgericht nicht zulässig; vorbehalten bleiben Entscheide
+betreffend die Rückforderung gewährter Zuwendungen.
 3. Abschnitt: Weitere Bestimmungen
 Art. 32
 Auskunftspflicht
-1
-Der Kanton und die Gemeinden sind befugt, Erhebungen über den Energieverbrauch anzustellen.
+1 Der Kanton und die Gemeinden sind befugt, Erhebungen über den Energieverbrauch anzustellen.
 2
 Jede Person ist verpflichtet, den Behörden die für den Vollzug der Energiegesetzgebung nötigen Auskünfte zu erteilen und Unterlagen zur Verfügung
 zu stellen. Den Behörden ist während der üblichen Arbeitszeit der Zutritt zu
@@ -419,20 +421,23 @@ Bauten und Anlagen zu ermöglichen.
 
 Art. 33
 Gebühren
-1 Kanton und Gemeinden können Gebühren erheben für die Erteilung von
-
+1
+Kanton und Gemeinden können Gebühren erheben für die Erteilung von
 Bewilligungen, die Vornahme von Prüfungen und Kontrollen sowie für die
 Erbringung von besonderen Dienstleistungen.
-2
-Der Regierungsrat erlässt einen Gebührentarif.
+2 Der Regierungsrat erlässt einen Gebührentarif.
+
 4. Abschnitt: Straf- und Schlussbestimmungen
 Art. 34
 Strafbestimmungen
-1 Wer gegen dieses Gesetz oder die Vollzugsbestimmungen verstösst, wird
+1
+Wer gegen dieses Gesetz oder die Vollzugsbestimmungen verstösst, wird
 mit Haft oder Busse bestraft, sofern nicht Strafbestimmungen des Bundesrechts Anwendung finden.
-2 Erfolgt die Widerhandlung aus Gewinnsucht, so ist der Richter an den
+2
+Erfolgt die Widerhandlung aus Gewinnsucht, so ist der Richter an den
 Bussenhöchstbetrag nicht gebunden.
-3 Vorbehalten bleiben in jedem Fall Massnahmen des Verwaltungszwanges.
+3
+Vorbehalten bleiben in jedem Fall Massnahmen des Verwaltungszwanges.
 
 Art. 35
 Übergangsbestimmung
@@ -476,11 +481,16 @@ LG 7. Mai 2006
 Art. 3 Abs. 1, 3 und 5, 7 Abs. 2, 3 (+) und 4 (+), 8 Sachüberschrift und
 Abs. 1, 9 Abs. 2, 14, 16 Abs. 3, 17 Abs. 1, 18 Abs. 1, 19 Abs. 1, 22 Abs. 1,
 24 Abs. 3, 25, 26, 27, 28 a (n), 31 in Kraft ab sofort (RVO)
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 518)
+Art. 31 Abs. 6 (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie);
+Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7
+S. 521 Ziff. III
 
 1)
 
 B des RR vom 21. November 2000
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 11
