@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/126980/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -288,10 +288,10 @@ ist zuständig für den Rechtsdienst der Finanzdirektion und derjenigen Ämter d
 die über keinen eigenen Rechtsdienst verfügen, und unterstützt die Rechtsdienste der Ämter bei
 ihrer Aufgabenerfüllung; [Fassung vom 27. 4. 2005]
 
-m instruiert Verwaltungsbeschwerden gegen Verfügungen der Ämter und vertritt die Finanzdirektion
-sowie den Regierungsrat im Geschäftskreis der Finanzdirektion vor kantonalen und
-eidgenössischen Verwaltungsjustizbehörden und Gerichten, soweit diese Aufgabe nicht einem
-Amt übertragen ist;
+m instruiert Beschwerden [Fassung vom 29. 10. 2008] gegen Verfügungen der Ämter und vertritt die
+Finanzdirektion sowie den Regierungsrat im Geschäftskreis der Finanzdirektion vor kantonalen
+und eidgenössischen Verwaltungsjustizbehörden und Gerichten, soweit diese Aufgabe nicht
+einem Amt übertragen ist;
 n
 
 koordiniert und unterstützt die Planung, den Vollzug und das Berichtswesen der Ämter bezüglich
@@ -689,3 +689,5 @@ BAG 04–98, in Kraft am 1. 1. 2005
 BAG 05–35, in Kraft am 1. 7. 2005
 12.3.2008 V
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
