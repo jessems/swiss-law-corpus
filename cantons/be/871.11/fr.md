@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101566/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -444,7 +444,9 @@ Les charges en matière de protection contre le feu (art. 6) peuvent faire l'obj
 de la procédure d'octroi d'autorisation correspondante.
 Art. 37
 2. contre des mesures
-1 Les décisions rendues en vertu de l'article 7, 3e alinéa peuvent faire l'objet d'un recours administratif
+1 Les décisions rendues en vertu de l'article 7, 3e alinéa peuvent faire l'objet d'un recours [Teneur du 29.
+
+10. 2008]
 
 a
 
@@ -455,9 +457,9 @@ b
 
 auprès du préfet ou de la préfète, si la décision a été rendue par la commune.
 
-2 Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction
+2 Au surplus, la procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la
 
-administratives [RSB 155.21].
+juridiction administratives (LPJA) [RSB 155.21]. [Teneur du 29. 10. 2008]
 Art. 38
 Emoluments
 Les autorités compétentes peuvent percevoir des émoluments couvrant les coûts de l'exécution de la
@@ -483,6 +485,7 @@ pour réduire convenablement les risques inhérents au feu.
 2 Il convient de prendre dûment en considération les éléments architecturaux des objets dignes de
 
 protection ou de conservation, inscrits à l'inventaire du patrimoine immobilier. [Teneur du 25. 3. 2002]
+
 3 Des délais suffisants seront impartis pour l'adaptation de constructions existantes aux exigences
 
 techniques de la protection contre le feu.
@@ -502,7 +505,7 @@ Voies de droit
 une propriétaire et un ramoneur ou une ramoneuse.
 2 Dans les autres cas de litiges, le préfet ou la préfète rend une décision qui peut faire l'objet d'un recours
 
-administratif auprès de la Direction de l'économie publique.
+[Teneur du 29. 10. 2008] auprès de la Direction de l'économie publique.
 3 Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction
 
 administratives.
@@ -530,21 +533,21 @@ tunnels. [Introduit le 25. 3. 2002]
 sont réglés par une convention de prestations. [Introduit le 25. 3. 2002]
 Art. 45
 Voies de droit
-1 Les décisions des préfets et préfètes selon l'article 43, 2e alinéa peuvent faire l'objet d'un recours
+1 Les décisions des préfets et des préfètes selon l’article 43, alinéa 2 peuvent faire l’objet d’un recours
 
-administratif auprès du Conseil-exécutif qui statue en dernier ressort.
+devant le Conseil-exécutif. [Teneur du 10. 4. 2008]
 2 Les décisions de la commune concernant le service obligatoire dans le corps des sapeurs-pompiers
 
 [Teneur du 25. 3. 2002] , la taxe d'exemption, le remboursement des frais d'intervention et la contribution
-aux installations d'extinction peuvent faire l'objet d'un recours administratif auprès du préfet ou de la
-préfète.
+aux installations d'extinction peuvent faire l'objet d'un recours [Teneur du 29. 10. 2008] auprès du préfet ou
+de la préfète.
 3 Les décisions que l'Assurance immobilière rend dans le cadre des tâches qui lui ont été conférées en
 
-vertu de l'article 44, alinéa 3, sont susceptibles de recours administratif auprès de la Direction compétente
-à raison de la matière. [Teneur du 25. 3. 2002]
+vertu de l'article 44, alinéa 3, sont susceptibles de recours [Teneur du 29. 10. 2008] auprès de la Direction
+compétente à raison de la matière. [Teneur du 25. 3. 2002]
 4 Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction
 
-administratives [RSB 155.21]. [Ancien alinéa 3]
+administratives [RSB 155.21]. [Teneur du 29. 10. 2008]
 
 5. Dispositions d'exécution
 Art. 46
@@ -640,3 +643,8 @@ ROB 04–100 (art. 82); L cantonale sur la protection de la population et sur la
 vigueur dès le 1. 1. 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
