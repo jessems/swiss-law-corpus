@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.721"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/121134/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21915"
 format: "pdf"
 ---
@@ -52,9 +52,9 @@ Seesaibling
 1. Januar bis 30. April
 Felchen (alle Rassen) 20. November bis 31. Dezember
 Hecht
-1. Januar bis 30. April
+1. März bis 30. April5
 
-1. 4. 08 - 60
+1. 7. 10 - 69
 
 Schonzeiten
 
@@ -107,11 +107,9 @@ Köderfischfang
 C. Angelfischerei
 Freiangelfischerei
 
-§ 10. Vom Ufer aus darf ohne Patent mit einer Angelrute oder
-einer Schnur mit einem einzigen Köder mit einfachem Haken gefischt
-werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche
-Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal
-Hakengrösse 8 aufweisen.
+§ 10.4 Vom Ufer aus darf ohne Patent mit einer Angelrute oder
+einer Schnur mit einem einzigen Köder mit einfachem Haken ohne
+Widerhaken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
 
 Patente
 
@@ -139,7 +137,7 @@ Hilfsmittel
 und Hilfsmittel erlaubt:
 a. ein Köder pro Schnur/Zügel (Ausnahme: Hegene),
 b. höchstens drei Einzel- oder Mehrfachhaken pro Köder,
-c. Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken,
+c.4 Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken, Einfachhaken mit Widerhaken dürfen nur durch Personen mit Sachkundenachweis verwendet werden,
 d. die Hegene mit höchstens fünf Ködern mit Einfachhaken,
 e. Feumer (Kescher),
 f. Fischortungsgeräte,
@@ -167,8 +165,7 @@ Fische fangen:
 5 Stück
 – Egli
 50 Stück
-
-1. 4. 08 - 60
+1. 7. 10 - 69
 
 3
 
@@ -231,7 +228,8 @@ Fangstatistik
 § 22. Die Berufsfischer führen gemäss Weisung der Kantone eine
 tägliche Fangstatistik. Die Formulare sind jeden Monat an den zuständigen Fischereiaufseher abzuliefern.
 
-Gehilfen, Stellvertretung
+Gehilfen,
+Stellvertretung
 
 § 23. 1 Die Kantone können Gehilfen des Berufsfischers die
 Berechtigung zur Mithilfe bei der Fischerei erteilen. Der Gehilfe darf
@@ -286,7 +284,7 @@ Fische
 Berufsfischer
 tungsmassnahmen verpflichtet werden.
 
-1. 4. 08 - 60
+1. 7. 10 - 69
 
 5
 
@@ -317,11 +315,14 @@ OS 63, 31.
 LS 923.72.
 3 Die §§ 2–17, 21, 24, 25 und 27–29 sind am 18. Dezember 2007 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 UVEK genehmigt worden.
+4 Fassung gemäss B vom 13. November 2008 (OS 64, 302). In Kraft seit 1. Januar
+2009.
+5 Redaktionell berichtigt.
 2
 
 6
 
-1. 4. 08 - 60
+1. 7. 10 - 69
 
 A) Netzsperrgebiet Stadt Zürich
 
@@ -409,7 +410,7 @@ Anhang III
 923.721
 Fischerei im Zürichsee und Obersee – Ausführungsbestimmungen
 
-1. 4. 08 - 60
+1. 7. 10 - 69
 
 50 m
 
