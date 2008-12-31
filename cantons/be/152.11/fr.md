@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127984/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ sur l'organisation du Conseil-exécutif
 (Ordonnance d'organisation CE; OO CE)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 50, lettre ade la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration
-[RSB 152.01] (loi d'organisation, LOCA),
+(loi d'organisation, LOCA) [RSB 152.01],
 arrête:
 I. Siège et jour de séance du Conseil-exécutif
 Article premier
@@ -73,9 +73,9 @@ produits dans les domaines ressortissant à leur Direction.
 Art. 5
 
 Récusation
-Si le Conseil-exécutif doit statuer sur un recours administratif, le conseiller ou la conseillère d'Etat qui a
-signé la décision ou la décision sur recours contestée se récuse. Il ou elle peut préalablement s'exprimer
-sur l'affaire.
+Si le Conseil-exécutif doit statuer sur un recours [Teneur du 29. 10. 2008] , le conseiller ou la conseillère
+d'Etat qui a signé la décision ou la décision sur recours contestée se récuse. Il ou elle peut préalablement
+s'exprimer sur l'affaire.
 Art. 6
 Ordre du jour des séances
 1 Chaque Direction remet à la Chancellerie d'Etat jusqu'au vendredi matin la liste des projets d'arrêtés à
@@ -133,10 +133,9 @@ Information du public
 1 Le Conseil-exécutif informe régulièrement le public sur ses décisions et ses délibérations.
 2 En règle générale, le ou la chef de l'Office de la communication [Teneur du 2. 7. 2008] participe aux
 
-séances du Conseil-exécutif. L'Office d'information soumet au Conseil-exécutif des propositions relatives à
-l'organisation de conférences de presse et à la communication d'informations écrites. L'information est
-donnée en fonction des circonstances rapidement, de manière complète, en conformité aux faits et de
-façon claire.
+séances du Conseil-exécutif. L'Office de la communication [Teneur du 2. 7. 2008] soumet au Conseilexécutif des propositions relatives à l'organisation de conférences de presse et à la communication
+d'informations écrites. L'information est donnée en fonction des circonstances rapidement, de manière
+complète, en conformité aux faits et de façon claire.
 Art. 12
 Participation de tiers
 Le Conseil-exécutif peut inviter des agents de l'administration ou des tiers à participer à ses séances pour
@@ -251,7 +250,10 @@ le chancelier: Nuspliger
 Appendice
 18.10.1995 O
 ROB 95–82; en vigueur dès le 1. 1. 1996
-Modification
+Modifications
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
 CHA); en vigueur dès le 1. 8. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
