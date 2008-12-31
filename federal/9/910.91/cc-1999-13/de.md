@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20070501-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über landwirtschaftliche Begriffe und die Anerkennung
 von Betriebsformen
 (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (Stand am 1. Mai 2007)
+vom 7. Dezember 1998 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftgesetzes vom 29. April 19981
@@ -211,8 +211,10 @@ a.
 der Bewirtschafter oder die Bewirtschafterin die Entscheide zur Führung des
 Betriebes nicht unabhängig von Bewirtschaftern anderer Betriebe treffen
 kann;
+
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873). Siehe jedoch die Ausnahmeregelung in Art. 5 Abs. 2 der BioVerordnung vom 22. Sept. 1997 (SR 910.18).
+(AS 2003 4873). Siehe jedoch die Ausnahmeregelung in Art. 5 Abs. 2
+der Bio-Verordnung vom 22. Sept. 1997 (SR 910.18).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 SR 910.13
@@ -272,8 +274,8 @@ c.
 
 d.
 
-von einer öffentlich-rechtlichen Körperschaft oder Allmendkorporation
-bewirtschaftet wird.
+von einer öffentlich-rechtlichen Körperschaft, einer Allmendkorporation
+oder einer Personengesellschaft bewirtschaftet wird.12
 
 Art. 9
 
@@ -282,6 +284,7 @@ Sömmerungsbetrieb
 1 Als Sömmerungsbetrieb gilt ein landwirtschaftliches Unternehmen, das:
 
 11
+12
 
 4
 
@@ -304,12 +307,14 @@ sind;
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3813).
 
 Landwirtschaftliche Begriffsverordnung
 
 910.91
 
-e.12 während der Sömmerung bewirtschaftet wird; und
+e.13 während der Sömmerung bewirtschaftet wird; und
 f.
 
 von andern Sömmerungsbetrieben unabhängig ist.
@@ -334,8 +339,8 @@ b.
 die Betriebe unmittelbar vor dem Zusammenschluss während mindestens
 drei Jahren als selbständige Betriebe geführt wurden;
 
-c.13 jeder der Betriebe beim Zusammenschluss den Mindest-Arbeitsbedarf nach
-Artikel 18 DZV14 erreicht;
+c.14 jeder der Betriebe beim Zusammenschluss den Mindest-Arbeitsbedarf nach
+Artikel 18 DZV15 erreicht;
 d.
 
 der Betriebsgemeinschaft das Land (Art. 14) und die betriebsnotwendigen
@@ -364,6 +369,11 @@ sind.
 
 engesellschaft, Kommanditaktiengesellschaft oder Gesellschaft mit beschränkter
 Haftung bewirtschaftet, ist als Mitglied der Betriebsgemeinschaft zugelassen, wenn:
+
+13
+14
+15
+
 a.
 
 sie an der Gesellschaft über eine Mehrheitsbeteiligung verfügt;
@@ -378,20 +388,11 @@ c.
 die Gesellschaft oder deren Aktionäre beziehungsweise Gesellschafter an
 keinem anderen Betrieb und an keiner anderen Betriebsgemeinschaft beteiligt sind.
 
-3 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
-
-Buchstabe e des Bundesgesetzes vom 4. Oktober 198515 über die landwirtschaftliche
-12
-13
-14
-15
-
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1378).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 SR 910.13
-SR 221.213.2
 
 5
 
@@ -399,12 +400,15 @@ SR 221.213.2
 
 Landwirtschaft
 
+3 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
+
+Buchstabe e des Bundesgesetzes vom 4. Oktober 198516 über die landwirtschaftliche
 Pacht (LPG) parzellenweise verpachtet waren oder vor dem Zusammenschluss
 bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach
 Absatz 1 Buchstabe b nicht.
 4 Die Betriebsgemeinschaft gilt als ein Betrieb.
 
-Art. 1116
+Art. 1117
 
 Tierhaltung
 
@@ -414,17 +418,24 @@ merungsbetriebe sowie Betriebsgemeinschaften und Betriebszweiggemeinschaften,
 auf denen landwirtschaftliche Nutztiere gehalten werden.
 2 Eine Tierhaltung umfasst einen Bestand oder mehrere Bestände nach Artikel 6
 
-Buchstabe p der Tierseuchenverordnung vom 27. Juni 199517.
+Buchstabe p der Tierseuchenverordnung vom 27. Juni 199518.
 3 Bei Betrieben, die Nutztiere im Rahmen einer Betriebszweiggemeinschaft halten,
 
 besteht mindestens eine Tierhaltung pro Betrieb.
 4 Der Bewirtschafter nach Artikel 2 gilt als Tierhalter.
 
-Art. 1218
+Art. 1219
 
 Betriebszweiggemeinschaft
 
 1 Eine Betriebszweiggemeinschaft besteht, wenn:
+
+16
+17
+18
+19
+
+6
 
 a.
 
@@ -458,29 +469,22 @@ g.
 
 die Gemeinschaft ein Mitglied bezeichnet hat, das sie vertritt.
 
-2 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
-
-Buchstabe e LPG19 parzellenweise verpachtet waren oder vor der Zusammenarbeit
-bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach
-Absatz 1 Buchstabe b nicht.
-
-16
-17
-18
-19
-
-6
-
+SR 221.213.2
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 SR 916.401
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
-SR 221.213.2
 
 Landwirtschaftliche Begriffsverordnung
 
 910.91
+
+2 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
+
+Buchstabe e LPG20 parzellenweise verpachtet waren oder vor der Zusammenarbeit
+bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach
+Absatz 1 Buchstabe b nicht.
 
 3. Abschnitt: Flächen
 Art. 13
@@ -540,29 +544,33 @@ Hochtunnel, Treibbeet);
 f.
 
 die Fläche mit Hecken, Ufer- und Feldgehölzen, die nicht zum Wald nach
-dem Waldgesetz vom 4. Oktober 199120 gehört;
+dem Waldgesetz vom 4. Oktober 199121 gehört;
 
-g.21 die Fläche im Uferbereich von Fliessgewässern mit einer Gerinnesohlenbreite von höchstens 5 m, die unter Einhaltung der besonderen Voraussetzungen und Auflagen nach Artikel 45, 47 und 48 DZV22 als extensiv genutzte Wiese, Streuefläche, Ufergehölz oder als Weide bewirtschaftet wird und
-eine Neigung von höchstens 50 Prozent aufweist (Böschung), und welche:
-1. sich im Eigentum des Bewirtschafters oder der Bewirtschafterin befindet, oder
-2. unabhängig von ihrer Grösse gemäss den massgebenden Bestimmungen
-des LPG23 mit schriftlichem Vertrag gepachtet ist.
-
+g.22 die Fläche im Uferbereich von Fliessgewässern mit einer Gerinnesohlenbreite von höchstens 5 m, die unter Einhaltung der besonderen Voraussetzungen und Auflagen nach Artikel 45, 47 und 48 DZV23 als extensiv
+genutzte Wiese, Streuefläche, Ufergehölz oder als Weide bewirtschaftet wird
+und eine Neigung von höchstens 50 Prozent aufweist (Böschung), und welche:
 20
 21
 22
 23
 
+SR 221.213.2
 SR 921.0
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 SR 910.13
-SR 221.213.2
 
 7
 
 910.91
 
 Landwirtschaft
+
+1.
+2.
+
+sich im Eigentum des Bewirtschafters oder der Bewirtschafterin befindet, oder
+unabhängig von ihrer Grösse gemäss den massgebenden Bestimmungen
+des LPG24 mit schriftlichem Vertrag gepachtet ist.
 
 2 Nicht zur LN gehören Streueflächen, die:
 
@@ -572,7 +580,7 @@ innerhalb des Sömmerungsgebietes liegen; oder
 
 b.
 
-zu Sömmerungs- oder Gemeinschaftsweidebetrieben gehören.24
+zu Sömmerungs- oder Gemeinschaftsweidebetrieben gehören.25
 
 Art. 15
 
@@ -600,7 +608,8 @@ Blacken, Ackerkratzdisteln, Flughafer, Quecken;
 
 c.
 
-weniger als 2 m breite Flächenstreifen nach Artikel 14 Absatz 1 Buchstabe g, die durch Wege oder Flächen, welche nicht zur landwirtschaftlichen Nutzfläche zählen, isoliert sind;
+weniger als 2 m breite Flächenstreifen nach Artikel 14 Absatz 1 Buchstabe g, die durch Wege oder Flächen, welche nicht zur landwirtschaftlichen
+Nutzfläche zählen, isoliert sind;
 
 d.
 
@@ -614,7 +623,7 @@ Strassen;
 f.
 
 Flächen im Uferbereich und im ausgemarchten Bereich von Fliessgewässern
-mit einer Gerinnesohlenbreite von mehr als 5 m.25
+mit einer Gerinnesohlenbreite von mehr als 5 m.26
 
 2 Hauptzweckbestimmung ist nicht die landwirtschaftliche Nutzung, wenn:
 
@@ -634,32 +643,34 @@ der Pflegecharakter überwiegt.
 3 Flächen nach Absatz 1 Buchstaben d, e und f zählen zur landwirtschaftlichen
 
 Nutzfläche, wenn:
-a.
-
 24
 25
+26
 
 8
 
-der Bewirtschafter oder die Bewirtschafterin nachweist, dass es sich um Flächen nach Artikel 14 Absatz 1 Buchstaben a, b, d oder e handelt, die ausserhalb des Bereichs der nichtlandwirtschaftlichen Nutzung liegen und die
-Hauptzweckbestimmung die landwirtschaftliche Nutzung ist; und
-
+SR 221.213.2
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 
 Landwirtschaftliche Begriffsverordnung
 
-b.
-
 910.91
 
-für Flächen nach Absatz 1 Buchstaben e und f ein schriftlicher Pachtvertrag
-gemäss den massgebenden Bestimmungen des LPG26 abgeschlossen ist und
-die vom Bewirtschafter oder von der Bewirtschafterin zusammenhängend
-bewirtschaftete Fläche mindestens 25 Aren misst.27
+a.
 
-Art. 1728
+der Bewirtschafter oder die Bewirtschafterin nachweist, dass es sich um Flächen nach Artikel 14 Absatz 1 Buchstaben a, b, d oder e handelt, die ausserhalb des Bereichs der nichtlandwirtschaftlichen Nutzung liegen und die
+Hauptzweckbestimmung die landwirtschaftliche Nutzung ist; und
+
+b.
+
+für Flächen nach Absatz 1 Buchstaben e und f ein schriftlicher Pachtvertrag
+gemäss den massgebenden Bestimmungen des LPG27 abgeschlossen ist und
+die vom Bewirtschafter oder von der Bewirtschafterin zusammenhängend
+bewirtschaftete Fläche mindestens 25 Aren misst.28
+
+Art. 1729
 
 Flächen im Ausland
 
@@ -670,7 +681,7 @@ Betriebes, wenn:
 a.
 
 sie in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom
-18. März 200529 liegen;
+18. März 200530 liegen;
 
 b.
 
@@ -700,38 +711,37 @@ setzt sich aus der offenen Ackerfläche und den Kunstwiesen zusammen.
 2 Als offene Ackerfläche gilt die Fläche, auf der einjährige Acker-, Gemüse- und
 
 Beerenkulturen sowie einjährige Gewürz- und Medizinalpflanzen angebaut werden.
-Buntbrachen und Rotationsbrachen zählen zur offenen Ackerfläche.
+Buntbrache, Rotationsbrache und Säume auf Ackerland zählen zur offenen Ackerfläche.31
 3 Als Kunstwiese gilt die als Wiese angesäte Fläche, die innerhalb einer Fruchtfolge
 
 während mindestens einer Vegetationsperiode bewirtschaftet wird.
-Art. 19
-
-Dauergrünfläche
-
-1 Als Dauergrünfläche gilt die mit Gräsern und Kräutern bewachsene Fläche ausser-
-
-halb der Sömmerungsflächen (Art. 24). Sie besteht seit mehr als sechs Jahren als
-Dauerwiese oder als Dauerweide.30
-
-26
 27
 28
 29
 30
+31
 
 SR 221.213.2
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (SR 631.01).
 SR 631.0
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3813).
 
 9
 
 910.91
+Art. 19
 
 Landwirtschaft
 
+Dauergrünfläche
+
+1 Als Dauergrünfläche gilt die mit Gräsern und Kräutern bewachsene Fläche ausser-
+
+halb der Sömmerungsflächen (Art. 24). Sie besteht seit mehr als sechs Jahren als
+Dauerwiese oder als Dauerweide.32
 2 Als Dauerwiese gilt die Fläche, die jährlich mindestens ein Mal zur Futtergewin-
 
 nung gemäht wird.
@@ -740,10 +750,10 @@ nung gemäht wird.
 oder unproduktive Teile einer Weide sind nicht anrechenbar. Anrechenbar sind hingegen die Weideflächen von Waldweiden ausserhalb der Sömmerungsfläche.
 4 Als Waldweiden gelten die bestockten Weiden (Wytweiden) nach Artikel 2 der
 
-Waldverordnung vom 30. November 199231.
+Waldverordnung vom 30. November 199233.
 5 Heuwiesen im Sömmerungsgebiet gehören zur Dauergrünfläche, wenn:
 
-a.32 sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
+a.34 sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
 b.
 
 das geerntete Raufutter zur Winterfütterung auf dem Betrieb verwendet
@@ -777,16 +787,27 @@ Streuefläche
 Als Streueflächen gelten extensiv genutzte Flächen an Nass- und Feuchtstandorten,
 die alle ein bis drei Jahre geschnitten werden und deren Ertrag nur ausnahmsweise
 als Futter auf dem Betrieb verwendet wird.
+
+32
+33
+34
+
+10
+
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+SR 921.01
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+
+Landwirtschaftliche Begriffsverordnung
+
 Art. 22
+
+910.91
 
 Fläche mit Dauerkulturen
 
 1 Als Dauerkulturen gelten:
-
-31
-32
-
-10
 
 a.
 
@@ -807,14 +828,6 @@ mehrjährige Gewürz- und Medizinalpflanzen;
 e.
 
 Hopfen;
-
-SR 921.01
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
 
 f.
 
@@ -880,6 +893,12 @@ Alter der Bestockung höchstens 20 Jahre.
 
 4 Hecken, Ufer- und Feldgehölze haben einen vorgelagerten Krautsaum.
 
+11
+
+910.91
+
+Landwirtschaft
+
 Art. 24
 
 Sömmerungsfläche (SF)
@@ -901,19 +920,8 @@ verwendet wird.
 
 2 Die Flächen im Sömmerungsgebiet nach Artikel 1 Absatz 2 der Landwirtschaft-
 
-lichen Zonen-Verordnung vom 7. Dezember 199833 gelten als Sömmerungsflächen,
+lichen Zonen-Verordnung vom 7. Dezember 199835 gelten als Sömmerungsflächen,
 auch wenn sie anders genutzt werden.
-
-33
-
-SR 912.1
-
-11
-
-910.91
-
-Landwirtschaft
-
 Art. 25
 
 Gemeinschaftsweiden
@@ -943,6 +951,16 @@ Raufutter verzehrende Grossvieheinheiten (RGVE) gelten die Faktoren im Anhang.
 
 sein Alter am Stichtag der Erhebung.
 
+35
+
+12
+
+SR 912.1
+
+Landwirtschaftliche Begriffsverordnung
+
+910.91
+
 5. Abschnitt: Produkte
 Art. 28
 
@@ -959,22 +977,12 @@ b.
 im eigenen Betrieb oder Sömmerungsbetrieb zu Produkten verarbeitet wird,
 die nicht der Selbstversorgung dienen.
 
-Art. 2934
-
-34
-
-12
-
-Aufgehoben durch Art. 14 der Berg- und Alp-Verordnung vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (SR 910.19).
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
+Art. 2936
 
 3. Kapitel:
 Anerkennung der Betriebs- und Gemeinschaftsformen,
-Flächenüberprüfung35
-Art. 29a36
+Flächenüberprüfung37
+Art. 29a38
 
 Anerkennung der Betriebsformen (Art. 6–9),
 der Betriebsgemeinschaften (Art. 10),
@@ -987,39 +995,29 @@ sowie Betriebs- und Betriebszweiggemeinschaften müssen von der zuständigen kan
 
 2 Auf einem landwirtschaftlichen Gewerbe nach dem Bundesgesetz vom 4. Oktober
 
-199137 über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt
+199139 über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt
 werden.
-3 Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2bis bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.38
+3 Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2bis bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.40
 
-Art. 29b39
+Art. 29b41
 
 Anerkennung bei Betriebsteilungen
 
 Betriebe, die aus der Aufteilung eines bestehenden Betriebes hervorgehen, können
 anerkannt werden, wenn:
+a.
 
-35
 36
 37
 38
 39
 40
-
-a.
+41
 
 der aufgeteilte Betrieb:
-1. bisher mehrere Gewerbe nach BGBB40 umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
-2. ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle
-definitiv in mehrere Gewerbe aufgeteilt wird; und
 
-b.
-
-während mindestens fünf Jahren:
-1. die Bewirtschafter nicht Gesamteigentümer, Miteigentümer oder
-gemeinsam Pächter von Land, Gebäuden oder Einrichtungen des aufgeteilten Betriebes sind, und
-2. jeder Bewirtschafter alleine Eigentümer seines Pächtervermögens ist
-und den Betrieb als Selbstbewirtschafter führt.
-
+Aufgehoben durch Art. 14 der Berg- und Alp-Verordnung vom 8. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 910.19).
 Ursprünglich vor Art. 30. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4873).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -1028,7 +1026,6 @@ SR 211.412.11
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
-SR 211.412.11
 
 13
 
@@ -1036,21 +1033,35 @@ SR 211.412.11
 
 Landwirtschaft
 
+1.
+2.
+b.
+
+bisher mehrere Gewerbe nach BGBB42 umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
+ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle
+definitiv in mehrere Gewerbe aufgeteilt wird; und
+
+während mindestens fünf Jahren:
+1. die Bewirtschafter nicht Gesamteigentümer, Miteigentümer oder
+gemeinsam Pächter von Land, Gebäuden oder Einrichtungen des aufgeteilten Betriebes sind, und
+2. jeder Bewirtschafter alleine Eigentümer seines Pächtervermögens ist
+und den Betrieb als Selbstbewirtschafter führt.
+
 Art. 30
 
-Anerkennungsverfahren41
+Anerkennungsverfahren43
 
 1 Die
 
 Anerkennungsgesuche sind mit den nötigen Unterlagen dem zuständigen
-Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.42
+Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.44
 
 2 Der Anerkennungsentscheid gilt ab dem Datum der Gesuchseinreichung. Wurde
 
 für eine Gemeinschaftsform ein späterer Vertragsbeginn vereinbart, so gilt der Anerkennungsentscheid ab dem Datum des Vertragsbeginns.
-3 ...43
+3 …45
 
-Art. 30a44
+Art. 30a46
 
 Überprüfung der Anerkennung
 
@@ -1063,6 +1074,15 @@ der Widerruf gilt.
 
 Wechsel von beteiligten Bewirtschaftern und Bewirtschafterinnen sowie bei einer
 Änderungen des bei der Anerkennung bestehenden Eigentums an den Produktionsstätten oder bei einer Änderung der bei der Anerkennung bestehenden Gewerbepachtverträge. Die Anerkennung wird insbesondere widerrufen, wenn:
+
+42
+43
+44
+45
+46
+
+14
+
 a.
 
 einer oder mehrere der an der Gemeinschaft beteiligten Betriebe die Voraussetzungen nach Artikel 6 Absatz 1 Buchschstabe b nicht mehr erfüllt; oder
@@ -1071,11 +1091,25 @@ b.
 
 die Bewirtschafter und Bewirtschafterinnen die Produktionsstätten im
 Wesentlichen:
-1. in gemeinsamem Eigentum (Miteigentum) halten, oder
-2. gemeinsam pachten.
 
+SR 211.412.11
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+Aufgehoben durch Ziff. I der V vom 9. Juni 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 2493).
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+
+Landwirtschaftliche Begriffsverordnung
+
+1.
+2.
 Art. 31
 
+910.91
+
+in gemeinsamem Eigentum (Miteigentum) halten, oder
+gemeinsam pachten.
 Überprüfung von Flächenangaben und Flächenabgrenzungen
 
 1 Der Kanton überprüft anhand der Daten der amtlichen Vermessung die Flächen-
@@ -1086,32 +1120,14 @@ angaben und die Abgrenzung der Flächen.
 tatsächliche Nutzung.
 3 Fehlt die amtliche Vermessung, so erhebt der Kanton die Flächen.
 
-41
-42
-43
-44
-
-14
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-Aufgehoben durch Ziff. I der V vom 9. Juni 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 2493).
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-
-Landwirtschaftliche Begriffsverordnung
-
 Art. 32
-
-910.91
 
 Zuständigkeit
 
 1 Zuständig für die Anerkennung der Betriebs- und Gemeinschaftsformen und die
 
 Überprüfung der Flächen ist der Kanton, in dessen Gebiet der Betrieb, der Gemeinschaftsweidebetrieb, der Hirtenbetrieb, der Sömmerungsbetrieb, die Betriebs- oder
-Betriebszweiggemeinschaft oder die Fläche liegt.45
+Betriebszweiggemeinschaft oder die Fläche liegt.47
 2 Besteht zwischen Betrieben in verschiedenen Kantonen eine Abhängigkeit, so ist
 
 für die Prüfung und Anerkennung derjenige Kanton zuständig, in dem sich das
@@ -1120,7 +1136,7 @@ Betriebszentrum des grösseren Betriebes befindet.
 
 schaft oder einer Betriebszweiggemeinschaft zusammen, so ist für die Anerkennung
 derjenige Kanton zuständig, in dem sich das Mitglied befindet, das die Gemeinschaft
-gegen aussen vertritt.46
+gegen aussen vertritt.48
 
 4. Kapitel: Schlussbestimmungen
 Art. 33
@@ -1130,8 +1146,22 @@ Vollzug
 1 Die Kantone vollziehen diese Verordnung.
 2 Das Bundesamt für Landwirtschaft beaufsichtigt den Vollzug.
 
-Art. 3447
-Art. 34a48
+47
+48
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+
+15
+
+910.91
+
+Landwirtschaft
+
+Art. 3449
+Art. 34a50
 
 Übergangsbestimmung zur Änderung vom 26. November 2003
 
@@ -1143,27 +1173,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-45
-46
-47
-48
+49
+50
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
+16
+
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 4873).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 
-15
+Landwirtschaftliche Begriffsverordnung
 
 910.91
-
-Landwirtschaft
-
-Anhang49
+Anhang51
 (Art. 27)
 
 Faktoren für die Umrechnung des Tierbestandes
@@ -1171,50 +1194,39 @@ in Grossvieheinheiten
 Faktor
 je Tier
 
-Tiere der Rindergattung
-Zucht und Nutzung
-Kühe (ohne Mutter- und Ammenkühe)
-Stiere und Rinder über 2-jährig
-Jungvieh 1- bis 2-jährig
-Jungvieh unter 1-jährig
+Tiere der Rindergattung (Gattung bos) und
+Wasserbüffel (bubalus bubalis)
+Kühe
+Milchkühe
+andere Kühe
 
-1,0
-0,6
-0,4
-0,25
+1,00
+0,80
 
-Mutter- und Ammenkuhhaltung
-Mutter- und Ammenkühe (ohne Kälber), Ausmastkühe
-Kälber von Mutter- und Ammenkühen unter 1-jährig
+andere Tiere der Rindergattung
+über 730 Tage alt
+über 365−730 Tage alt
+über 120−365 Tage alt
+bis 120 Tage alt
 
-0,8
-0,17
-
-Grossviehmast
-Rinder, Stiere und Ochsen über 4 Monate alt
-Kälber zur Grossviehmast unter 4 Monate alt
-
-0,4
-0,08
-
-Kälbermast
-Mastkälber (2,8 bis 3 Umtriebe pro Platz)
-
-0,1
+0,60
+0,40
+0,30
+0,10
 
 Tiere der Pferdegattung
 Säugende und trächtige Stuten
 Fohlen bei Fuss (im Faktor der Mutter eingerechnet)
-Andere Pferde über 3-jährig
-Andere Fohlen unter 3-jährig
+Andere Pferde über 30 Monate alt
+Andere Fohlen bis 30 Monate alt
 Maultiere und Maulesel jeden Alters
 Ponys, Kleinpferde und Esel jeden Alters
 
-1,0
-0,0
-0,7
-0,5
-0,4
+1,00
+0,00
+0,70
+0,50
+0,40
 0,25
 
 Schafe
@@ -1225,23 +1237,10 @@ eingerechnet)
 Weidelämmer (Mast) unter 1/2-jährig, welche nicht den Muttertieren
 anzurechnen sind (ganzjährige Weidelämmermast)
 
-49
-
-16
-
-Fassung gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
 0,25
 0,17
 0,0
 0,03
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
-Faktor
-je Tier
 
 Ziegen
 Ziegen gemolken
@@ -1249,10 +1248,24 @@ Andere Ziegen über 1-jährig
 Jungziegen unter 1-jährig (im Faktor des weiblichen Tieres eingerechnet)
 Zwergziegen: Nutztierhaltung (grössere Bestände zu Erwerbszwecken)
 
+51
+
 0,2
 0,17
 0,0
 0,085
+
+Fassung gemäss Ziff. II der V vom 26. Nov. 2003 (AS 2003 4873). Bereinigt gemäss
+Ziff. II der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3813).
+
+17
+
+910.91
+
+Landwirtschaft
+
+Faktor
+je Tier
 
 Andere Raufutter verzehrende Nutztiere
 Bisons über 3-jährig (erwachsene Zuchttiere)
@@ -1318,10 +1331,4 @@ Strausse älter als 13 Monate
 Weitere Umrechnungsfaktoren können im Bedarfsfall vom Bundesamt für Landwirtschaft auf Grund der Stickstoff- und Phosphor-Ausscheidung der Tiere festgelegt
 werden.
 
-17
-
-910.91
-
 18
-
-Landwirtschaft
