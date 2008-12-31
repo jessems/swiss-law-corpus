@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.51"
 title: "Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102128/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/102131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19829"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ SR 941.411
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 942.51
 c) Ausnahmebewilligungen zur Verwendung von Schiesspulver für die Feier
@@ -127,7 +127,7 @@ Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 942.51
 b) Verbrauchermagazine für die Lagerung von höchstens 100 kg Sprengstoff
@@ -173,50 +173,33 @@ Gebühren für Bewilligungen und besondere Kontrollen werden im Rahmen von Art. 
 Für die Ausnahmebewilligung zur Verwendung von Schiesspulver für
 die Feier historischer Anlässe und ähnlicher Bräuche wird eine Gebühr von
 Fr. 30.– erhoben.
-§ 10
-Rechtsmittel
+§ 101)
+Rechtspflege
 1
-Gegen Entscheide des Gemeinderates, des Polizeikommandos, der Gebäudeversicherung oder des Amtes für Wirtschaft und Arbeit1) kann innert 20
-Tagen seit der Mitteilung bei derjenigen Behörde, welche den Entscheid erlassen hat, Einsprache erhoben werden.2)
+Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
+Verwaltungssachen (Verwaltungsrechtspflegegesetz).
 2
-Gegen Einsprache-Entscheide des Gemeinderates, des Polizeikommandos, der Gebäudeversicherung oder des Amtes für Wirtschaft und Arbeit1)
-kann innert 20 Tagen seit der Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.2)
-3
-Gegen Entscheide des Regierungsrates kann innert 30 Tagen seit der
-Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde erhoben werden. Innert der gleichen Frist ist die Beschwerde an das Verwaltungsgericht überdies zulässig gegen Verfügungen der Sicherheitsdirektion3), sofern in der Streitsache ein ordentliches Rechtsmittel an eine Bundesbehörde
-gegeben ist.
-4
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den
-Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)4).
+Gegen Entscheide des Gemeinderats, des Polizeikommandos, der Gebäudeversicherung oder des Amts für Wirtschaft und Arbeit kann Einsprache
+erhoben werden.
 § 11
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung sind alle mit ihr in Widerspruch
 stehenden Bestimmungen aufgehoben, insbesondere die Verordnung über das
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
-Fassung gemäss Änderung vom 9. Nov. 1992 (GS 24, 128).
-3)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-4)
-BGS 162.1
-1)
-2)
-
-5
-2. A. – 1. 1. 2008 – 3
-
-942.51
-Verbot des Freudenschiessens vom 14. Juni 19451), der Regierungsratsbeschluss über explosionsgefährliche Stoffe vom 26. August 19802) sowie die
-§§ 117 bis und mit 121 der Vollziehungsverordnung zum Gesetz über die Feuerpolizei (Technische Vorschriften) vom 19. Dezember 19743).
+Verbot des Freudenschiessens vom 14. Juni 19452), der Regierungsratsbeschluss über explosionsgefährliche Stoffe vom 26. August 19803) sowie die
+§§ 117 bis und mit 121 der Vollziehungsverordnung zum Gesetz über die Feuerpolizei (Technische Vorschriften) vom 19. Dezember 19744).
 § 12
 Inkrafttreten
 Diese Verordnung tritt nach der Genehmigung durch den Bundesrat und
 mit der Publikation im Amtsblatt in Kraft.
 
+Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 947); in Kraft am 1. Jan. 2009.
 GS 15, 265
-GS 21, 485
 3)
+GS 21, 485
+4)
 GS 20, 489
 1)
 2)
 
-6
+5
+2. A. – 1. 1. 2009 – 6
