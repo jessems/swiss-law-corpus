@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.110"
 title: "Verordnung zum Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2002-03-03"
-source: "https://www.lexfind.ch/tolv/13343/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3246"
 format: "pdf"
 ---
@@ -113,7 +113,7 @@ Aufbewahrung der Wahl- und Abstimmungsunterlagen . . . . . . . . . . . . . . . .
 10
 
 1
-1. 5. 2002 61
+1. 1. 2009 81
 
 132.110
 
@@ -158,10 +158,10 @@ Wahlverordnung
 132.110
 
 Verordnung zum Gesetz über Wahlen und Abstimmungen
-(Wahlverordnung)1)
-Vom 3. Januar 19952)
+(Wahlverordnung)1) 2)
+Vom 3. Januar 19953)
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 90 des
-Gesetzes über Wahlen und Abstimmungen vom 21. April 19943), beschliesst:
+Gesetzes über Wahlen und Abstimmungen vom 21. April 19944), beschliesst:
 
 i. vorbereitung der wahlen und abstimmungen
 Publikation
@@ -180,40 +180,45 @@ oder Ämter zu besetzen sind, so werden die letzten Namen gestrichen.
 § 39 des Gesetzes findet auch Anwendung, wenn für eine Kandidatur
 eine Zustimmungserklärung nach § 37 Abs. 1 lit. d des Gesetzes vorliegt.
 Stimmrechtsausweis
-§ 3.4) Der Stimmrechtsausweis wird als Briefumschlag gestaltet, der
+§ 3.5) Der Stimmrechtsausweis wird als Briefumschlag gestaltet, der
 sowohl die persönliche Stimmabgabe an der Urne als auch die briefliche Stimmabgabe ermöglicht. Er enthält ein abtrennbares Adressfeld.
 2
 Der Stimmrechtsausweis wird für jeden Urnengang mit einer neuen
 Kennziffer versehen.
-3
-Die Kennziffern dürfen nur im Zusammenhang mit der Kontrolle der
-Stimmberechtigung, mit Beschwerden oder strafrechtlichen Vorkommnissen entschlüsselt werden.
 
 1)
 
 Kurztitel redaktionell berichtigt.
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 4 (wirksam seit 1. 1. 2009, publiziert am 18. 3.
+2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 4, 8 Abs. 2, 9 Abs. 2 und Abs. 3, 10 erster
+Satz, 11 Abs. 5, 20 Abs. 1 und 31).
+3)
 Von der Bundeskanzlei genehmigt am 16. 1. 1995.
-SG 132.100.
 4)
+SG 132.100.
+5)
 § 3: Abs. 2 und 3 beigefügt durch RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996,
 publiziert am 27. 4. 1996).
 2)
-3)
 
 3
-1. 5. 2002 61
+1. 1. 2009 81
 
 132.110
 
 Wahlen und Abstimmungen
 
+3
+
+Die Kennziffern dürfen nur im Zusammenhang mit der Kontrolle der
+Stimmberechtigung, mit Beschwerden oder strafrechtlichen Vorkommnissen entschlüsselt werden.
 Beanstandungen
-§ 4. Die Stimmberechtigten können beim Kontrollbüro5) bzw. bei den
-Gemeindeverwaltungen Beanstandungen über unrichtige Stimmrechtsausweise und unvollständige Wahl- und Abstimmungsunterlagen geltend machen.
+§ 4. Die Stimmberechtigten können bei der Staatskanzlei bzw. bei
+den Gemeindeverwaltungen Beanstandungen über unrichtige Stimmrechtsausweise und unvollständige Wahl- und Abstimmungsunterlagen geltend machen.
 2
 Im Sinn von § 5 Abs. 2 des Gesetzes können die Stimmberechtigten
 ein Duplikat für nicht erhaltene oder verlorene Stimmrechtsausweise
-beantragen, das persönlich beim Kontrollbüro6) bzw. bei den Gemeindeverwaltungen abzuholen ist. Das Duplikat wird gegen Unterzeichnung einer Bestätigung ausgestellt, in der die Stimmberechtigten auf
+beantragen, das persönlich bei der Staatskanzlei bzw. bei den Gemeindeverwaltungen abzuholen ist. Das Duplikat wird gegen Unterzeichnung einer Bestätigung ausgestellt, in der die Stimmberechtigten auf
 die Strafbestimmungen bei Missbrauch aufmerksam gemacht werden.
 Stimmregister
 § 5. Die Einsicht in das Stimmregister steht unter Vorbehalt der Datenschutzgesetzgebung. Sie kann während der Wahl- und Abstimmungstage beschränkt werden.
@@ -233,46 +238,44 @@ oder Abstimmung teilnehmen will, hat die erforderlichen Voraussetzungen im Sinn 
 Wer mangels dieser Voraussetzungen nicht in das Stimmregister eingetragen werden kann, erhält keinen Stimmrechtsausweis und kann
 sein Stimmrecht nicht ausüben.
 Persönliche Stimmabgabe
-§ 7.7) Bei Stimmabgabe an der Urne werden der Stimmrechtsausweis
+§ 7.6) Bei Stimmabgabe an der Urne werden der Stimmrechtsausweis
 sowie die Wahl- und Stimmzettel getrennt im Wahllokal abgegeben.
 2
 In Zweifelsfällen über die Stimmberechtigung kann die Vorlage
 eines persönlichen Ausweises verlangt werden.
 
-5)
-
-§§ 4 Abs. 1 und 2, 8 Abs. 2, 10, 11 Abs. 5 sowie 20 Abs. 1: Umbenennung des
-Kontrollbüros anlässlich der Organisationsstrukturänderung (RRB vom 14. 1.
-1997) in «Einwohnerdienste Basel-Stadt».
 6)
-§ 4 Abs. 2: Siehe Fussnote 5.
-7)
-§ 7 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert
-am 27. 4. 1996).
 
 4
+
+§ 7 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert
+am 27. 4. 1996).
 
 Wahlverordnung
 
 132.110
 
 Briefliche Stimmabgabe
-§ 8.8) Bei brieflicher Stimmabgabe sind die ausgefüllten Wahl- und
+§ 8.7) Bei brieflicher Stimmabgabe sind die ausgefüllten Wahl- und
 Stimmzettel in den Stimmrechtsausweis zu legen und dieser zu verschliessen. Zur Beförderung durch die Post wird das Adressfeld entfernt.
 2
 Die Übergabe an die Post hat so rechtzeitig zu erfolgen, dass der
-Stimmrechtsausweis am Abstimmungssamstag, 12.00 Uhr, beim Kontrollbüro9) bzw. bei der Gemeindekanzlei eingetroffen ist.
+Stimmrechtsausweis am Abstimmungssamstag, 12.00 Uhr, bei der
+Staatskanzlei bzw. bei der Gemeindekanzlei eingetroffen ist.
 3
 Später eintreffende Stimmrechtsausweise bleiben in jedem Fall unberücksichtigt.
 
 iii. wahllokale
 Öffentliche Wahllokale
-§ 9.10) Im Kanton wird eine dem Abstimmungsverhalten der Stimmberechtigten und deren Bedürfnissen entsprechende Anzahl öffentlicher Wahllokale eingerichtet.
+§ 9.8) Im Kanton wird eine dem Abstimmungsverhalten der Stimmberechtigten und deren Bedürfnissen entsprechende Anzahl öffentlicher
+Wahllokale eingerichtet.
 2
-Das Polizei- und Militärdepartement legt die Öffnungstage und Öffnungszeiten für das Abstimmungswochenende fest und gibt sie mit den
-Wahl- und Abstimmungsunterlagen bekannt.
+Das Präsidialdepartement legt die Öffnungstage und Öffnungszeiten
+für das Abstimmungswochenende fest und gibt sie mit den Wahl- und
+Abstimmungsunterlagen bekannt.
 3
-In den Landgemeinden steht diese Befugnis den Gemeinderäten zu.
+In den Gemeinden Bettingen und Riehen steht diese Befugnis den
+Gemeinderäten zu.
 4
 Für die vorzeitige Stimmabgabe gelten zusätzlich folgende Öffnungszeiten:
 Basel, Rathaus
@@ -285,28 +288,26 @@ Bettingen, GemeindeDonnerstag und Freitag, von 10.00–12.00
 verwaltung
 Uhr.
 
-8)
+7)
 
 § 8 Abs. 1 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
-§ 8 Abs. 2: Siehe Fussnote 5.
-10)
+8)
 § 9 in der Fassung des RRB vom 8. 12. 1998 (wirksam seit 24. 12. 1998) und
 Abs. 4 geändert durch RRB vom 26. 2. 2002 (wirksam seit 3. 3. 2002).
-9)
 
 5
-1. 5. 2002 61
+1. 1. 2009 81
 
 132.110
 
 Wahlen und Abstimmungen
 
 Sammlung der brieflich abgegebenen Stimmen
-§ 10.11) Für die briefliche Stimmabgabe wird in der Stadt beim Kontrollbüro12) und in den Landgemeinden bei der Gemeindekanzlei je ein
-Wahllokal eingerichtet, in dem die eingehenden Stimmrechtsausweise
-gesammelt und ungeöffnet in einem versiegelten Behältnis verwahrt
-werden. Nicht abgetrennte Adressfelder werden zur Wahrung des
-Stimmgeheimnisses zuvor von Amtes wegen entfernt.
+§ 10.9) Für die briefliche Stimmabgabe wird in der Stadt bei der
+Staatskanzlei und in den Gemeinden Bettingen und Riehen bei der Gemeindekanzlei je ein Wahllokal eingerichtet, in dem die eingehenden
+Stimmrechtsausweise gesammelt und ungeöffnet in einem versiegelten
+Behältnis verwahrt werden. Nicht abgetrennte Adressfelder werden
+zur Wahrung des Stimmgeheimnisses zuvor von Amtes wegen entfernt.
 
 iv. wahlbüro
 Organisation
@@ -323,8 +324,8 @@ Wahllokal und dessen unmittelbarer Nähe ist zu untersagen. Zuwiderhandelnde Per
 Befinden sich zu viele Personen im Wahllokal oder ist aus einem anderen Grund die Wahrung des Stimmgeheimnisses beeinträchtigt, so
 kann ein leitendes Mitglied das Wahllokal vorübergehend schliessen.
 5
-Radio-, Film- und Fernsehaufnahmen sind nur mit Bewilligung des
-Kontrollbüros13) zulässig.
+Radio-, Film- und Fernsehaufnahmen sind nur mit Bewilligung der
+Staatskanzlei zulässig.
 Wahl- und Abstimmungshandlung
 § 12. Die Mitglieder des Wahlbüros überwachen die persönliche
 Stimmabgabe und die Wahrung des Stimmgeheimnisses.
@@ -336,15 +337,14 @@ Wollen Stimmberechtigte ihre Wahl- und Stimmzettel durch einen
 Dritten ausfüllen lassen, so hat sich ein Mitglied des Wahlbüros von
 deren körperlicher Behinderung im Sinn von § 9 des Gesetzes zu überzeugen.
 
-11)
-
-§ 10 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
-12)
-§ 10: Siehe Fussnote 5.
-13)
-§ 11 Abs. 5: Siehe Fussnote 5.
+9)
 
 6
+
+§ 10: Satz 1 in der Fassung von § 3 Ziff. 4 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110), Satz 2 in der
+Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4.
+1996).
 
 Wahlverordnung
 
@@ -400,7 +400,7 @@ Teilergebnis
 Abstimmungergebnis ermittelt und protokolliert.
 
 7
-1. 5. 2002 61
+1. 1. 2009 81
 
 132.110
 
@@ -456,7 +456,7 @@ Wahlverordnung
 
 Zentralwahlbüro
 § 20. Alle von den Wahllokalen übermittelten Teilergebnisse werden
-vom Zentralwahlbüro unter Leitung des Kontrollbüros14) auf ihre Richtigkeit überprüft und zusammengefasst.
+vom Zentralwahlbüro unter Leitung der Staatskanzlei auf ihre Richtigkeit überprüft und zusammengefasst.
 2
 Im ersten Wahlgang der Majorzwahlen errechnet das Zentralwahlbüro gleichzeitig das absolute Mehr.
 3
@@ -477,26 +477,24 @@ welche die Ergebnisse im Kantonsblatt publiziert.
 4
 Das Zentralwahlbüro teilt jeder gewählten Person ihre Wahl mit.
 
-vi. beobachtung der urnengänge15)
+vi. beobachtung der urnengänge10)
 Wahl der Beauftragten
 § 21a. Der Regierungsrat wählt mindestens drei Beauftragte, welche
 die Aufgaben gemäss § 13 und § 79 Abs. 2 des Gesetzes wahrnehmen.
 
-14)
-15)
+10)
 
-§ 20 Abs. 1: Siehe Fussnote 5.
 Abschn. VI sowie § 21a eingefügt durch RRB vom 26. 2. 2001 (wirksam seit
 3. 3. 2002); dadurch wurden die bisherigen Abschn. VI–IX zu Abschn. VII–X.
 
 9
-1. 5. 2002 61
+1. 1. 2009 81
 
 132.110
 
 Wahlen und Abstimmungen
 
-vii. sicherung der abstimmungsunterlagen16)
+vii. sicherung der abstimmungsunterlagen11)
 Urnen
 § 22. Vor Beginn des Urnenganges haben sich die Mitglieder des
 Wahlbüros zu überzeugen, dass die Urnen leer sind.
@@ -519,17 +517,17 @@ Räumlichkeiten
 Aufbewahrung der Wahl- und Abstimmungsunterlagen
 § 25. Die Wahl- und Abstimmungsunterlagen werden bis zur Validierung an einem sicheren Ort aufbewahrt und danach vernichtet.
 
-16)
+11)
 
 10
 
-Abschn. VII: Siehe Fussnote 15.
+Abschn. VII: Siehe Fussnote 10.
 
 Wahlverordnung
 
 132.110
 
-viii. entschädigungen17)
+viii. entschädigungen12)
 Beauftragte des Regierungsrates
 § 26. Die Beauftragten des Regierungsrates für Wahlen und Abstimmungen erhalten für ihre Mitarbeit folgende Pauschalentschädigung:
 Pro Wahl/Abstimmung
@@ -549,38 +547,39 @@ Fr. 150.–
 Anpassung
 § 28. Die Entschädigungsansätze werden periodisch auf ihre Angemessenheit überprüft und gegebenenfalls angepasst.
 
-ix. ordnungsvorschriften18)
+ix. ordnungsvorschriften13)
 Schweigepflicht
 § 29. Alle mit der Wahl- und Abstimmungshandlung sowie mit dem
 Wahl- und Abstimmungsergebnis betrauten Personen haben das Wahlund Abstimmungsgeheimnis zu wahren.
 Zutrittsverbot
 § 30. Während der Ermittlung der Wahl- und Abstimmungsergebnisse darf sich ausser den Mitgliedern der Wahlbüros sowie den Beauftragten des Regierungsrates niemand im Wahllokal aufhalten. Unberechtigten ist der Zutritt zu verbieten.
 
-17)
-18)
+12)
+13)
 
-Abschn. VIII: Siehe Fussnote 15.
-Abschn. IX: Siehe Fussnote 15.
+Abschn. VIII: Siehe Fussnote 10.
+Abschn. IX: Siehe Fussnote 10.
 
 11
-1. 5. 2002 61
+1. 1. 2009 81
 
 132.110
 
 Wahlen und Abstimmungen
 
-x. schlussbestimmungen19)
+x. schlussbestimmungen14)
 Ergänzende Weisungen
-§ 31. Das Polizei- und Militärdepartement erlässt ergänzende Weisungen an die Mitglieder der Wahlbüros.
+§ 31. Das Präsidialdepartement erlässt ergänzende Weisungen an die
+Mitglieder der Wahlbüros.
 Aufhebung bisherigen Rechts
 § 32. Die Verordnung betreffend Entschädigung der Mitglieder, Sekretäre und Abwarte der Wahlbüros sowie der Beauftragten des Regierungsrates für Wahlen und Abstimmungen vom 31. Januar 1989 wird
 aufgehoben.
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1995 wirksam.20)
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1995 wirksam.15)
 
-19)
-20)
+14)
+15)
 
 12
 
-Abschn. X: Siehe Fussnote 15.
+Abschn. X: Siehe Fussnote 10.
 Publiziert am 7. 1. 1995.
