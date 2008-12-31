@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/820"
 title: "Ordinanza del 14 novembre 2007 sul coordinamento dei controlli delle aziende agricole (Ordinanza sul coordinamento dei controlli, OCoC)"
 short: "OCoC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/820/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-820-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/820/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-820-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul coordinamento dei controlli delle aziende agricole
 910.15
 
 (Ordinanza sul coordinamento dei controlli, OCoC)
-del 14 novembre 2007 (Stato 1° gennaio 2008)
+del 14 novembre 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 3 della legge federale del 16 dicembre 20051 sulla
@@ -64,11 +64,6 @@ g.
 
 ordinanza del 22 settembre 199712 sull’agricoltura biologica;
 
-h.
-
-ordinanza del 23 novembre 200513 concernente la produzione primaria
-(OPPrim);
-
 RU 2007 6167
 1
 RS 455
@@ -81,7 +76,10 @@ RS 910.1
 5
 RS 916.40
 6
-RS 455.1
+[RU 1981 572 951, 1986 1408, 1991 2349, 1997 1121 n. II, 1998 2303 n. II, 2001 1337
+all. n. 1 2063 3595 n. II, 2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1. RU 2008 2985
+all. 6 n. 1]. Vedi ora l'O del 23 apr. 2008 sulla protezione degli animali, in vigore dal
+1° set. 2008 (RS 455.1).
 7
 RS 812.212.27
 8
@@ -94,14 +92,17 @@ RS 910.133
 RS 910.17
 12
 RS 910.18
-13
-RS 916.020
 
 1
 
 910.15
 
 Agricoltura
+
+h.
+
+ordinanza del 23 novembre 200513 concernente la produzione primaria
+(OPPrim);
 
 i.
 
@@ -117,8 +118,9 @@ ordinanza del 27 giugno 199516 sulle epizoozie (OFE);
 
 l.
 
-ordinanza BDTA del 23 novembre 200517.
+ordinanza BDTA del 23 novembre 200517;
 
+m.18 ordinanza del 14 novembre 200719 sull’allevamento (OAlle).
 2 La presenta ordinanza si applica ai controlli:
 
 a.
@@ -137,8 +139,9 @@ agricoli prima della macellazione;
 d.
 
 delle disposizioni rientranti nel campo d’applicazione delle ordinanze
-secondo il presente articolo che richiedono la presenza del gestore.
+secondo il presente articolo che richiedono la presenza del gestore;
 
+e.20 relativi alla stabulazione fissa dei cavalli della razza delle Franches Montagnes.
 Art. 2
 
 Frequenza dei controlli
@@ -167,8 +170,7 @@ in caso di eventi straordinari come malattie o epizoozie.
 
 3 Il periodo massimo ammesso tra due controlli consecutivi è di:
 
-a.
-
+13
 14
 15
 16
@@ -176,36 +178,29 @@ a.
 18
 19
 20
-21
-22
-23
 
 2
 
-4 anni per i controlli in virtù dell’OPAn18, dell’OPAc19, dell’OPD20 (prova
-che le esigenze ecologiche sono rispettate, contributi ecologici, contributi
-etologici), dell’OCCamp21, dell’OPPrim22 e dell’OIgPL23;
-
+RS 916.020
 RS 916.351.0
 RS 916.351.021.1
 RS 916.401
 RS 916.404
-RS 455.1
-RS 814.201
-RS 910.13
-RS 910.17
-RS 916.020
-RS 916.351.021.1
+Introdotta dal n. II dell'O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
+RS 916.310
+Introdotta dal n. II dell'O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
 
 Ordinanza sul coordinamento dei controlli
 
-b.
-
 910.15
 
-12 anni per i controlli in virtù dell’OMVet24, dell’OPD (dati relativi alla
-struttura aziendale), dell’OCEst25, dell’OQL26, dell’OFE27 e dell’ordinanza
-BDTA del 23 novembre 200528.
+a.21 4 anni per i controlli in virtù dell’OPAn22, dell’OPAc23, dell’OPD24 (prova
+che le esigenze ecologiche sono rispettate, contributi ecologici, contributi etologici), dell’OCCamp25, dell’OPPrim26, dell’OAlle27 e dell’OIgPL28;
+b.
+
+12 anni per i controlli in virtù dell’OMVet29, dell’OPD (dati relativi alla
+struttura aziendale), dell’OCEst30, dell’OQL31, dell’OFE32 e dell’ordinanza
+BDTA del 23 novembre 200533.
 
 4 Fino al 31 dicembre 2009, ogni anno almeno il 2 per cento delle aziende è sottopo-
 
@@ -217,9 +212,9 @@ Qualità e riconoscimento dei controlli
 
 1 Per lo svolgimento delle attività di cui all’articolo 1, gli organi di controllo privati
 
-devono essere accreditati secondo la norma europea ISO/IEC 1702029 «Criteri
+devono essere accreditati secondo la norma europea ISO/IEC 1702034 «Criteri
 generali per il funzionamento dei vari tipi di organismi che effettuano attività di
-ispezione» e secondo l’ordinanza del 17 giugno 199630 sull’accreditamento e sulla
+ispezione» e secondo l’ordinanza del 17 giugno 199635 sull’accreditamento e sulla
 designazione.
 2 I risultati dei controlli eseguiti da un organo di controllo sono vincolanti per tutte le
 
@@ -229,7 +224,49 @@ mandato da parte degli organi di controllo privati.
 
 all’organo di controllo le lacune riscontrate, indipendentemente dall’oggetto del
 controllo. Gli organi di esecuzione e gli organi di controllo adottano le misure adeguate.
+
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+
+35
+
+Nuovo testo giusta il n. II dell'O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+RS 455.1
+RS 814.201
+RS 910.13
+RS 910.17
+RS 916.020
+RS 916.310
+RS 916.351.021.1
+RS 812.212.27
+RS 910.133
+RS 916.351.0
+RS 916.401
+RS 916.404
+Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
+(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
+fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
+RS 946.512
+
+3
+
+910.15
 Art. 4
+
+Agricoltura
 
 Compiti dei Cantoni
 
@@ -245,32 +282,7 @@ e all’Ufficio federale della sanità pubblica.
 misure amministrative decise come anche i dati concernenti la riduzione o il rifiuto
 di contributi in un sistema di informazione dettagliato, standardizzato e comune
 gestito dalla Confederazione in collaborazione con i Cantoni.
-
-24
-25
-26
-27
-28
-29
-
-30
-
-RS 812.212.27
-RS 910.133
-RS 916.351.0
-RS 916.401
-RS 916.404
-Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
-(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
-fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
-RS 946.512
-
-3
-
-910.15
 Art. 5
-
-Agricoltura
 
 Compiti della Confederazione
 
@@ -311,28 +323,28 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 27 giugno 199531 sulle epizoozie
+1. Ordinanza del 27 giugno 199536 sulle epizoozie
 Art. 292a
 ...
 
-2. Ordinanza del 23 novembre 200532 concernente la qualità del latte
+2. Ordinanza del 23 novembre 200537 concernente la qualità del latte
 Art. 12 cpv. 4 e 5
 ...
 
-3. Ordinanza BTDA del 23 novembre 200533
+3. Ordinanza BTDA del 23 novembre 200538
 Art. 16 cpv. 2–4
 ...
 
-4. Ordinanza del 18 agosto 200434 sui medicamenti veterinari
+4. Ordinanza del 18 agosto 200439 sui medicamenti veterinari
 Art. 30 cpv. 1 lett. c
 ...
 Art. 31
 ...
 
-31
-32
-33
-34
+36
+37
+38
+39
 
 RS 916.401. La modifica qui appresso é inserita nell’O menzionata.
 RS 916.351.0. La modifica qui appresso é inserita nell’O menzionata.
