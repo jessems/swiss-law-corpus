@@ -2,16 +2,16 @@
 jurisdiction: "CH"
 sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
-title: "Regolamento d'esecuzione comune del 30 settembre 2003 all'Atto del 1999 e all'Atto del 1960 relativi all'Accordo dell'Aja (con tariffe)"
+title: "Regolamento d'esecuzione del 30 settembre 2003 relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali (con tariffe)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20080101/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20080101-it-xml-1.xml"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20090101/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20090101-it-xml-4.xml"
 format: "akn"
 ---
 
 0.232.121.42
 
-<sup></sup> RU **2006** 1375
+<sup></sup>RU **2006** 1375
 
 Traduzione[^1]
 
@@ -19,7 +19,7 @@ Regolamento d’esecuzione comune <br>all’Atto del 1999, all’Atto del 1960 e
 
 Adottato dall’Assemblea dell’Unione dell’Aja il 30 settembre 2003<br>Entrato in vigore il 1° aprile 2004
 
-(Stato 1° gennaio 2008)
+(Stato 1° gennaio 2009)
 
 # Capitolo 1 Disposizioni generali
 
@@ -370,6 +370,29 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 6) [*Trasmissione di copie delle notifiche*] L’Ufficio internazionale trasmette al titolare una copia delle notifiche ricevute ai sensi dei capoversi 1) c) ii), 2) o 4).
 
+## Regola 18<sup>bis</sup>[^6]Dichiarazione di concessione della protezione
+
+1) [*Dichiarazione di concessione della protezione qualora non sia stata comunicata alcuna notifica di rifiuto provvisorio*]
+
+- a) Un Ufficio che non ha comunicato una notifica di rifiuto può, entro il termine applicabile in virtù della regola 18.1)a) o b), inviare all’Ufficio internazionale una dichiarazione secondo cui la protezione dei disegni o modelli industriali oggetto della registrazione internazionale è accordata nella parte contraente interessata, essendo inteso che, qualora si applichi la regola 12.3), la concessione della protezione è subordinata al pagamento della seconda parte della tassa di designazione individuale.
+- b)
+  La dichiarazione deve indicare:
+  - i) l’Ufficio che ha effettuato la dichiarazione;
+  - ii) il numero della registrazione internazionale; e
+  - iii) la data della dichiarazione.
+
+2) [*Dichiarazione di concessione della protezione in seguito a un rifiuto*]
+
+- a) Un Ufficio che ha comunicato una notifica di rifiuto e ha deciso di ritirare, parzialmente o totalmente, tale rifiuto può, in luogo di una notifica di ritiro di rifiuto conformemente alla regola 18.4)a), inviare all’Ufficio internazionale una dichiarazione secondo cui la protezione dei disegni e modelli industriali, o di taluni dei disegni o modelli industriali, oggetto della registrazione internazionale è accordata nella parte contraente interessata, essendo inteso che, qualora si applichi la regola 12.3), la concessione della protezione è subordinata al pagamento della seconda parte della tassa di designazione individuale.
+- b)
+  La dichiarazione deve indicare:
+  - i) l’Ufficio che ha effettuato la dichiarazione;
+  - ii) il numero della registrazione internazionale;
+  - iii) se la dichiarazione non concerne tutti i disegni o modelli industriali oggetto della registrazione internazionale, quelli che concerne o non concerne; e
+  - iv) la data della dichiarazione.
+
+3) [*Iscrizione, informazione del titolare e trasmissione di copie*] L’Ufficio internazionale iscrive nel registro internazionale tutte le dichiarazioni ricevute in virtù della presente regola, ne informa il titolare e, qualora la dichiarazione sia stata comunicata, o possa essere riprodotta, sotto forma di documento distinto, trasmette una copia di tale documento al titolare.
+
 ## Regola 19Rifiuti irregolari
 
 1) [*Notifica non considerata come tale*]
@@ -446,7 +469,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 1) [*Rettifica*] Se, agendo d’ufficio o su richiesta del titolare, ritiene che il registro internazionale contenga un errore relativo a una registrazione internazionale, l’Ufficio internazionale modifica il registro e ne informa il titolare.
 
-2) [*Rifiuto degli effetti della rettifica*] L’Ufficio di ogni parte contraente designata ha il diritto di dichiarare, mediante una notifica indirizzata all’Ufficio internazionale, che si rifiuta di riconoscere gli effetti della rettifica. Le regole 18 e 19 sono applicabili *mutatis mutandi*s.
+2) [*Rifiuto degli effetti della rettifica*] L’Ufficio di ogni parte contraente designata ha il diritto di dichiarare, mediante una notifica indirizzata all’Ufficio internazionale, che si rifiuta di riconoscere gli effetti della rettifica. Le regole 18 – 19 sono applicabili *mutatis mutandi*s.[^7]
 
 # Capitolo 5 Rinnovi
 
@@ -495,12 +518,12 @@ Sei mesi prima della scadenza di un periodo di cinque anni, l’Ufficio internaz
 1) [*Informazioni concernenti le registrazioni internazionali*] L’Ufficio internazionale pubblica nel bollettino i dati pertinenti relativi:
 
 - i) alle registrazioni internazionali, conformemente alla regola 17;
-- ii) ai rifiuti iscritti in virtù della regola 18.5), indicando se il riesame o il ricorso è possibile, ma senza pubblicare i motivi del rifiuto;
+- ii) ai rifiuti, indicando se il riesame o il ricorso è possibile, ma senza pubblicare i motivi del rifiuto, e alle altre comunicazioni iscritte in virtù delle regole 18.5) e 18<sup>bis</sup>.3);
 - iii) alle invalidazioni iscritte in virtù della regola 20.2);
 - iv) ai cambiamenti del titolare, alla modifica del nome o dell’indirizzo del titolare, alle rinunce e alle limitazioni iscritti in virtù della regola 21;
 - v) alle rettifiche effettuate in virtù della regola 22;
 - vi) ai rinnovi iscritti in virtù della regola 25.1);
-- vii) alle registrazioni internazionali che non sono state rinnovate.
+- vii) alle registrazioni internazionali che non sono state rinnovate.[^8]
 
 2) [*Informazioni concernenti le dichiarazioni; altre informazioni*] L’Ufficio internazionale pubblica nel bollettino ogni dichiarazione fatta da una parte contraente in virtù dell’Atto del 1999, dell’Atto del 1960 o del presente regolamento d’esecuzione nonché l’elenco dei giorni dell’anno civile in corso e di quello successivo, in cui è previsto che l’Ufficio internazionale non sarà aperto al pubblico.
 
@@ -552,7 +575,7 @@ Ogni emolumento di designazione standard o di designazione individuale pagato al
 
 # Capitolo 8 Domande internazionali rette esclusivamente o parzialmente dall’Atto del 1934 e registrazioni internazionali che ne risultano
 
-## Regola 30Applicabilità del presente regolamento d’esecuzione alle domande internazionali rette esclusivamente dall’Atto del 1934<br>e alle registrazioni internazionali che ne risultano
+## Regola 30Applicabilità del presente regolamento d’esecuzione alle domande internazionali rette esclusivamente dall’Atto del 1934 e alle registrazioni internazionali che ne risultano
 
 1) [*Principio generale*] Salvo indicazioni contrarie e fatto salvo il capoverso 2), il presente regolamento d’esecuzione è applicabile alle domande internazionali rette esclusivamente dall’Atto del 1934 e alle registrazioni internazionali che ne risultano.
 
@@ -567,7 +590,7 @@ Ogni emolumento di designazione standard o di designazione individuale pagato al
 - g) Nonostante la regola 15.1), le raffigurazioni dei disegni o modelli industriali contenuti in una domanda internazionale retta esclusivamente dall’Atto del 1934 non sono iscritte nel registro internazionale.
 - h) Nonostante la regola 17.1), una registrazione internazionale risultante da una domanda internazionale retta esclusivamente dall’Atto del 1934 è pubblicata immediatamente dopo la registrazione.
 - i) Nonostante la regola 17.2) ii), le raffigurazioni dei disegni e modelli industriali contenuti in una registrazione internazionale risultante da una domanda internazionale retta esclusivamente dall’Atto del 1934 non sono pubblicate nel Bollettino.
-- j) Nonostante la regola 18, gli effetti di una registrazione internazionale risultante da una domanda internazionale retta esclusivamente dall’Atto del 1934 non possono essere oggetto di una notifica di rifiuto di protezione.
+- j)[^9] Nonostante le regole 18) e 18<sup>bis</sup>), gli effetti di una registrazione internazionale risultante da una domanda internazionale retta esclusivamente dall’Atto del 1934 non possono essere oggetto di una notifica di rifiuto di protezione o di una dichiarazione di concessione della protezione.
 - k) Nonostante la regola 21.3), un cambiamento di titolare non è iscritto per una parte contraente designata in virtù dell’Atto del 1934 se, in base alle indicazioni di cui alla regola 21.2) iv), l’Atto del 1934 cessasse di essere applicabile nei confronti di tale parte contraente.
 - l) Nonostante la regola 24.1) a), una registrazione internazionale risultante da una domanda internazionale retta esclusivamente dall’Atto del 1934 è rinnovata dietro pagamento della tassa di base di cui alla regola 24.1) a) i).
 - m) Nonostante la regola 24.2) b), una registrazione internazionale risultante da una domanda internazionale retta esclusivamente dall’Atto del 1934 non può essere rinnovata se la durata della protezione internazionale di 15 anni di cui all’articolo 7 dell’Atto del 1934 è scaduta.
@@ -588,7 +611,7 @@ Ogni emolumento di designazione standard o di designazione individuale pagato al
 - b) Nonostante la regola 21.3), un cambiamento di titolare non è iscritto nei confronti di una parte contraente designata se, sulla base delle indicazioni oggetto della regola 21.2) iv), l’Atto del 1934 cessasse di essere applicabile, o diventasse applicabile, nei confronti di tale parte contraente.
 - c) Nei confronti delle parti contraenti designate in virtù dell’Atto del 1934 in una domanda internazionale di cui al capoverso 1), o in una registrazione internazionale che ne risulta,
   - i) gli emolumenti di cui alla regola 12.1) a) ii)–iv) non sono esigibili;
-  - ii) gli effetti della registrazione internazionale in questione non possono essere oggetto di una notifica di rifiuto della protezione di cui alla regola 18);
+  - ii)[^10] gli effetti della registrazione internazionale in questione non possono essere oggetto di una notifica di rifiuto della protezione di cui alla regola 18) o di una dichiarazione di concessione della protezione di cui alla regola 18<sup>bis</sup>);
   - iii) gli emolumenti di rinnovo di cui alla regola 24.1) a) ii) e iii) non sono esigibili;
   - iv) la registrazione internazionale in questione non può essere rinnovata se la durata della protezione internazionale di 15 anni di cui all’articolo 7 dell’Atto del 1934 è scaduta, nonostante la regola 24.2) b).
 
@@ -657,22 +680,30 @@ Ogni emolumento di designazione standard o di designazione individuale pagato al
 
 Tariffe
 
-(in vigore il 1° gennaio 2008)
+(in vigore il 1° gennaio 2009)
 
-I. Domande internazionali rette esclusivamente o parzialmente dall’Atto<br>del 1960 o dall’Atto del 1999
+I. Domande internazionali rette esclusivamente o parzialmente dall’Atto del 1960 o dall’Atto del 1999
 
-| 1. | Tassa di base |  | Franchi svizzeri |  |
-|---|---|---|---|---|
-|  | 1.1 | Per un disegno o modello |  | 397.– |
-|  | 1.2 | Per ogni disegno o modello supplementare<br>compreso nella stessa domanda internazionale |  | 19.– |
-| 2. | Tassa di pubblicazione |  |  |  |
-|  | 2.1 | Per ogni raffigurazione da pubblicare in bianco e nero |  | 12.– |
-|  | 2.2 | Per ogni pagina supplementare sulla quale sono presentate una o più raffigurazioni (se le raffigurazioni sono presentate su carta) |  | 150.– |
-| 3. | Tassa supplementare se la descrizione supera le 100 parole (per ogni parola oltre la centesima) |  | 2.– |  |
-| 4. | Tassa di designazione standard |  |  |  |
-|  | 4.1 | Per un disegno o modello |  | 42.– |
-|  | 4.2 | Per ogni disegno o modello supplementare<br>compreso nella stessa domanda internazionale |  | 2.– |
-| 5. | Tassa di designazione individuale (l’importo della tassa di designazione individuale è fissato da ogni parte contraente interessata)[^6]*** |  |  |  |
+|  |  |  | Franchi svizzeri |  |  |
+|---|---|---|---|---|---|
+| 1. | Tassa di base[^11]* |  |  |  |  |
+|  | 1.1 | Per un disegno o modello |  | 397.– |  |
+|  | 1.2 | Per ogni disegno o modello supplementare compreso nella stessa domanda internazionale |  | 19.– |  |
+| 2. | Tassa di pubblicazione<sup>*</sup> |  |  |  |  |
+|  | 2.1 | Per ogni raffigurazione da pubblicare |  | 17.– |  |
+|  | 2.2 | Per ogni pagina supplementare sulla quale sono presentate una o più raffigurazioni (se le raffigurazioni sono presentate su carta) |  | 150.– |  |
+| 3. | Tassa supplementare se la descrizione supera le 100 parole (per parola)<sup>*</sup> |  | 2.– |  |  |
+| 4. | Tassa di designazione standard[^12]** |  |  |  |  |
+|  | 4.1 | Quando si applica il livello uno: |  |  |  |
+|  |  | 4.1.1 | Per un disegno o modello |  | 42.– |
+|  |  | 4.1.2 | Per ogni disegno o modello supplementare compreso nella stessa domanda internazionale |  | 2.– |
+|  | 4.2 | Quando si applica il livello due: |  |  |  |
+|  |  | 4.2.1 | Per un disegno o modello |  | 60.– |
+|  |  | 4.2.2 | Per ogni disegno o modello supplementare compreso nella stessa domanda internazionale |  | 20.– |
+|  | 4.3 | Quando si applica il livello tre: |  |  |  |
+|  |  | 4.3.1 | Per un disegno o modello |  | 90.– |
+|  |  | 4.3.2 | Per ogni disegno o modello supplementare compreso nella stessa domanda internazionale |  | 50.– |
+| 5. | Tassa di designazione individuale (l’importo della tassa di designazione individuale è fissato da ogni parte contraente interessata)[^13]*** |  |  |  |  |
 
 II Domande internazionali rette esclusivamente dall’Atto del 1934
 
@@ -692,7 +723,7 @@ III. Rinnovo di una registrazione internazionale risultante da una domanda inter
 |  | 8.1 | Per un disegno o modello |  | 21.– |
 |  | 8.2 | Per ogni disegno o modello supplementare<br>compreso nella stessa registrazione internazionale |  | 1.– |
 | 9. | Tassa di designazione individuale (l’importo della tassa di designazione individuale è fissato da ogni parte contraente interessata) |  |  |  |
-| 10. | Supplemento (periodo di grazia) |  | **[^7] |  |
+| 10. | Supplemento (periodo di grazia) |  | **[^14] |  |
 
 IV. Rinnovo di una registrazione internazionale risultante da una domanda internazionale retta esclusivamente dall’Atto del 1934
 
@@ -738,5 +769,12 @@ VI. Informazioni relative alle registrazioni internazionali pubblicate
 [^3]: RS 0.232.121.2
 [^4]: RS 0.232.121.1
 [^5]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 3 ott. 2007, in vigore dal 1° gen. 2008 (RU 2025 422).
-[^6]: *** [Nota dell’OMPI]: Raccomandazione adottata dall’Assemblea dell’Unione dell’Aja: «Le parti contraenti che effettuano, o hanno effettuato, la dichiarazione prevista all’articolo 7.2) dell’Atto del 1999 o dalla regola 36.1) del regolamento d’esecuzione comune sono invitate a indicare, in tale dichiarazione o in una nuova dichiarazione, che, per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria dei paesi meno avanzati, conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, la tassa individuale da pagare per la loro designazione è ridotta al 10 % dell’importo normalmente riscosso (arrotondato, all’occorrenza, al numero intero più vicino)».
-[^7]: 50 % della tassa di base per il rinnovo
+[^6]: Introdotta dalla Dec. della Assemblea dell'Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
+[^7]: Nuovo testo giusta la Dec. della Assemblea dell'Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
+[^8]: Nuovo testo giusta la Dec. della Assemblea dell'Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
+[^9]: Nuovo testo giusta la Dec. della Assemblea dell'Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
+[^10]: Nuovo testo giusta la Dec. della Assemblea dell'Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
+[^11]: * Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % dell’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di base ammonta a 40 franchi svizzeri (per un disegno o modello) e a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale), la tassa di pubblicazione ammonta a 2 franchi svizzeri per ogni raffigurazione e a 15 franchi svizzeri per ogni pagina in più della prima in cui sono presentate una o più raffigurazioni, e la tassa supplementare quando la descrizione supera le 100 parole ammonta a 1 franco svizzero per ogni gruppo di cinque parole in più della centesima parola.
+[^12]: ** Per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria di paesi meno avanzati (PMA), conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono PMA, le tasse dovute all’Ufficio internazionale sono ridotte al 10 % del’importo prescritto (arrotondato al numero intero più vicino). Tale riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei PMA o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa, e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999. In caso di pluralità di depositanti ognuno di essi deve soddisfare questi criteri. – Qualora sia applicata questa riduzione di tassa, la tassa di designazione standard ammonta a 4 franchi svizzeri (per un disegno o modello) e a 1 franco svizzero (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello uno, a 6 franchi svizzeri (per un disegno o modello) e a 2 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale) per il livello due e a 9 franchi svizzeri (per un disegno o modello) e a 5 franchi svizzeri (per ogni disegno o modello supplementare compreso nella stessa domanda internazionale per il livello tre.
+[^13]: *** [Nota dell’OMPI]: Raccomandazione adottata dall’Assemblea dell’Unione dell’Aja: – «Le parti contraenti che effettuano, o hanno effettuato, la dichiarazione prevista all’articolo 7.2) dell’Atto del 1999 o alla regola 36.1) del regolamento d’esecuzione comune sono invitate a indicare, in tale dichiarazione o in una nuova dichiarazione, che, per le domande internazionali depositate da depositanti il cui diritto a tale riguardo deriva esclusivamente da un legame con un paese della categoria dei paesi meno avanzati, conformemente alla lista allestita dall’Organizzazione delle Nazioni Unite, o a un’organizzazione intergovernativa la cui maggioranza di Stati membri sono paesi della categoria dei paesi meno avanzati, la tassa individuale da pagare per la loro designazione è ridotta al 10% dell’importo e normalmente riscosso (arrotondato, all’occorrenza, al numero intero più vicino). Tali parti contraenti sono inoltre invitate a indicare che la riduzione si applica altresì nei confronti di una domanda internazionale depositata da un depositante il cui diritto a tale riguardo non deriva esclusivamente da un legame con un’organizzazione intergovernativa di questo genere, purché qualsiasi altro diritto del depositante a tale riguardo derivi da un legame con una parte contraente che appartiene alla categoria dei paesi meno avanzati o, se ciò non è il caso, che è uno Stato membro di tale organizzazione intergovernativa e purché, in tal caso, la domanda internazionale sia retta esclusivamente dall’Atto del 1999».
+[^14]: 50 % della tassa di base per il rinnovo
