@@ -4,8 +4,8 @@ sr: "734.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499"
 title: "Verordnung vom 7. Dezember 1992 über das Eidgenössische Starkstrominspektorat (ESTI-Verordnung)"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20010101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 734.24
 
-vom 7. Dezember 1992 (Stand am 28. Dezember 2000)
+vom 7. Dezember 1992 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 21 Ziffer 2 des Elektrizitätsgesetzes
@@ -28,11 +28,9 @@ Art. 1
 
 Eidgenössisches Starkstrominspektorat
 
-1
+1 Aufsichts- und Kontrollbehörde für elektrische Anlagen, die nicht dem Bundesamt
 
-Aufsichts- und Kontrollbehörde für elektrische Anlagen, die nicht dem Bundesamt
 für Verkehr unterstehen, ist das Eidgenössische Starkstrominspektorat (Inspektorat).4
-
 2 Das Inspektorat ist eine besondere Dienststelle des Schweizerischen Elektrotechni-
 
 schen Vereins (SEV) mit eigener Rechnung. Die Einzelheiten werden in einem Vertrag zwischen dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und
@@ -41,11 +39,11 @@ Kommunikation5 (Departement) und dem SEV geregelt.
 
 dem Vertrag erlässt dieses eine Verfügung.6
 Art. 2
-1
 
 Aufgaben
 
-Das Inspektorat hat folgende Aufgaben:
+1 Das Inspektorat hat folgende Aufgaben:
+
 a.
 
 Aufsicht und Kontrolle über Bau, Betrieb und Instandhaltung von elektrischen Anlagen;
@@ -72,8 +70,8 @@ Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Bereinigung gemäss nicht veröffentlichtem BRB vom 19. Dez 1997.
 6
 Zweiter Satz eingefügt durch Anhang Ziff. 14 der V vom 3. Febr. 1993 über Vorinstanzen
-des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan.
-1994 (SR 173.51).
+des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit
+1. Jan. 1994 [AS 1993 901].
 7
 SR 734.1
 
@@ -109,12 +107,9 @@ i.
 
 Führung von technischen Statistiken über elektrische Anlagen;
 
-k.8
-
-Vollzug der Verordnung vom 9. April 19979 über die elektromagnetische
+k.8 Vollzug der Verordnung vom 9. April 19979 über die elektromagnetische
 Verträglichkeit, unter Vorbehalt der Zuständigkeit des Bundesamtes für
 Kommunikation im Bereich der Fernmeldeanlagen.10
-
 2 Das Inspektorat unterstützt das Departement bei der Erfüllung weiterer Aufgaben
 
 im Zusammenhang mit elektrischen Anlagen.11
@@ -157,19 +152,18 @@ Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Aufgehoben durch Ziff. I 2 der V vom 2. Febr. 2000 (AS 2000 762).
 
-Eidgenössisches Starkstrominspektorat
-
 734.24
+
+Eidgenössisches Starkstrominspektorat
 
 2. Abschnitt: Gebühren
 Art. 6
 
 Gebührenpflichtige Tätigkeiten
 
-1
+1 Das Inspektorat erhebt Gebühren für die Tätigkeiten nach Artikel 2 Absatz 1 Buch-
 
-Das Inspektorat erhebt Gebühren für die Tätigkeiten nach Artikel 2 Absatz 1 Buchstaben a–f und k.13
-
+staben a–f und k.13
 2 Auslagen werden gesondert berechnet.
 3 Als Auslagen gelten namentlich:
 
@@ -202,7 +196,8 @@ Gebührenpflicht
 tes verursacht.
 2 Für Tätigkeiten des Inspektorates im Rahmen der Oberaufsicht über elektrische
 
-Anlagen ist der Inhaber der Anlage oder der Inverkehrbringer von elektrischen Erzeugnissen gebührenpflichtig.14
+Anlagen ist der Inhaber der Anlage oder der Inverkehrbringer von elektrischen
+Erzeugnissen gebührenpflichtig.14
 3 Die Gebührenpflicht für Tätigkeiten des Inspektorates im Zusammenhang mit Ent-
 
 eignungsverfahren wird im Enteignungsentscheid festgesetzt.
@@ -212,24 +207,44 @@ Art. 8
 
 Planvorlagen
 
-1 Die
+1 Die Gebühren für die Genehmigung von Planvorlagen betragen bei einem ge-
 
-Gebühren für die Genehmigung von Planvorlagen betragen bei einem geschätzten Anlagewert:
-a. bis 100 000 Franken 385 Franken +
+schätzten Anlagewert:
+a.
+
+bis
+
+385 Franken +
+
 15 ‰ des Anlagewertes
-b. bis 1 000 000 Franken 1585 Franken +
+
+b.
+
+bis 1 000 000 Franken 1585 Franken +
+
+100 000 Franken
+
 3,0 ‰ des Anlagewertes
-c. bis 2 000 000 Franken 3785 Franken +
+
+c.
+
+bis 2 000 000 Franken 3785 Franken +
+
 0,8 ‰ des Anlagewertes
-d. bis 3 000 000 Franken 4185 Franken +
+
+d.
+
+bis 3 000 000 Franken 4185 Franken +
+
 0,6 ‰ des Anlagewertes
-e. über 3 000 000 Franken
+
+e.
+
+über 3 000 000 Franken
+
 2,0 ‰ des Anlagewertes.
 
 2 In dieser Gebühr ist die Abnahmekontrolle eingeschlossen.
-3 Für die allfällige Prüfung von Festigkeitsberechnungen sowie die Berechnung und
-
-Messung von elektromagnetischen Feldern werden gesonderte Gebühren nach Zeitaufwand erhoben.
 
 13
 14
@@ -243,6 +258,11 @@ Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 
 Energie
 
+2bis Das Inspektorat reduziert die Gebühr nach Absatz 1, wenn sich zeigt, dass die
+Gebühreneinnahmen den Aufwand für die Bearbeitung der Plangenehmigungsgesuche übersteigen.15
+3 Für die allfällige Prüfung von Festigkeitsberechnungen sowie die Berechnung und
+
+Messung von elektromagnetischen Feldern werden gesonderte Gebühren nach Zeitaufwand erhoben.
 4 Der Gesuchsteller hat mit der Planvorlage eine Schätzung des Anlagewertes vorzu-
 
 legen. Das Inspektorat ist an die Schätzung des Gesuchstellers nicht gebunden. Es
@@ -265,10 +285,11 @@ Andere Verfügungen und Entscheide
 
 1 Für die Erteilung, Änderung oder Aufhebung von Zulassungen und Bewilligungen,
 
-den Erlass von Verboten und für andere Verfügungen und Entscheide erhebt das Inspektorat eine Gebühr von höchstens 1500 Franken. Massgebende Bemessungsgrundlage ist der für eine Verfügung benötigte tatsächliche Aufwand des Inspektorates.15
+den Erlass von Verboten und für andere Verfügungen und Entscheide erhebt das
+Inspektorat eine Gebühr von höchstens 1500 Franken. Massgebende Bemessungsgrundlage ist der für eine Verfügung benötigte tatsächliche Aufwand des Inspektorates.16
 2 Ist das Inspektorat Beschwerdeinstanz, so richten sich die Kosten des Beschwerde-
 
-verfahrens nach der Verordnung vom 10. September 196916 über Kosten und Entschädigungen im Verwaltungsverfahren.
+verfahrens nach der Verordnung vom 10. September 196917 über Kosten und Entschädigungen im Verwaltungsverfahren.
 Art. 10
 
 Übrige Tätigkeiten
@@ -279,7 +300,23 @@ wand zuzüglich eines Zuschlags von höchstens 20 Prozent bemessen.
 2 Berechnungsgrundlage sind die in der Privatwirtschaft üblichen Ansätze für gleich-
 
 artige Arbeiten.
+
+15
+16
+17
+
+4
+
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5801).
+Fassung gemäss Ziff. 1 der V vom 7. Dez. 1998 (AS 1999 17).
+SR 172.041.0
+
+Eidgenössisches Starkstrominspektorat
+
 Art. 11
+
+734.24
 
 Fälligkeit
 
@@ -289,28 +326,13 @@ Art. 12
 
 Inkasso
 
-1 Die rechtskräftigen
+1 Die rechtskräftigen Gebühren- und Auslagenverfügungen stehen vollstreckbaren
 
-Gebühren- und Auslagenverfügungen stehen vollstreckbaren
-Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes17
+Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes18
 gleich.
-15
-16
-17
+2 Das Inspektorat besorgt das Inkasso der Gebühren und Auslagen und ist Partei
 
-4
-
-Fassung gemäss Ziff. 1 der V vom 7. Dez. 1998 (AS 1999 17).
-SR 172.041.0
-SR 281.1
-
-Eidgenössisches Starkstrominspektorat
-
-734.24
-
-2 Das Inspektorat besorgt das Inkasso der Gebühren und Auslagen und ist Partei ei-
-
-nes allfälligen Betreibungsverfahrens.
+eines allfälligen Betreibungsverfahrens.
 Art. 13
 
 Verjährung
@@ -325,37 +347,40 @@ Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Oktober 196718 über das Eidgenössische Starkstrominspektorat wird aufgehoben.
+Die Verordnung vom 24. Oktober 196719 über das Eidgenössische Starkstrominspektorat wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 6. September 198919 über elektrische Niederspannungsinstallationen wird wie folgt geändert:
+1. Die Verordnung vom 6. September 198920 über elektrische Niederspannungsinstallationen wird wie folgt geändert:
 Art. 38
-...
-2. Die Verordnung vom 26. Juni 199120 über das Plangenehmigungsverfahren für
+…
+2. Die Verordnung vom 26. Juni 199121 über das Plangenehmigungsverfahren für
 Starkstromanlagen wird wie folgt geändert:
 Art. 32 Bst. b
-...
-Art. 16
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1993 in Kraft.
+…
 
 18
 19
 20
+21
 
+SR 281.1
 [AS 1967 1543, 1977 1945, 1986 1062, 1989 1834 Art. 42 Ziff. 1 2126, 1991 2476
 Art. 34 Ziff. 1].
-SR 734.27. Die hiernach aufgeführte And. ist eingefügt im genannten Erlass.
+[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
+Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43].
 [AS 1991 1476, 1992 2499, 1997 1016, 1998 54, 1999 704 754].
 
 5
 
 734.24
-
-6
+Art. 16
 
 Energie
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1993 in Kraft.
+
+6
