@@ -5,94 +5,103 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Verordnung des UVEK vom 3. Dezember 1996 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die Beförderung gefährlicher Güter
-mit der Eisenbahn
-
 742.401.6
-
+Verordnung
+des UVEK über die Beförderung
+gefährlicher Güter mit der Eisenbahn und mit Seilbahnen1
 (RSD)
-vom 3. Dezember 1996 (Stand am 4. Juli 2006)
+vom 3. Dezember 1996 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation1,
-gestützt auf Artikel 43 der Transportverordnung vom 5. November 19862,
+Kommunikation2,
+gestützt auf Artikel 43 der Transportverordnung vom 5. November 19863,
 verordnet:
 Art. 1
 
 Anwendbare Vorschriften
 
-1 Für die Beförderung gefährlicher Güter mit der Eisenbahn gelten im nationalen
+1 Für die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen
 
-und im internationalen Verkehr die Vorschriften der Ordnung für die internationale
-Eisenbahnbeförderung gefährlicher Güter (RID)3.
+gelten im nationalen und im internationalen Verkehr die Vorschriften der Ordnung
+für die internationale Eisenbahnbeförderung gefährlicher Güter (RID)4.5
 2 Vom RID abweichende Vorschriften sind im Anhang aufgeführt.
 
-Art. 2
+Zuständige Behörde, Prüfstelle und anerkannter Sachverständiger
 
-Zuständige Behörden und Prüfstellen
+Art. 26
 
-Als zuständige Behörde, Prüfstelle oder anerkannter Sachverständiger im Sinne des
-RID gelten:
+1 Zuständige Behörde, Prüfstelle oder anerkannter Sachverständiger im Sinne des
+
+RID ist:
 a.
 
-für die Klasse 7 und den Anhang VII: die Hauptabteilung für die Sicherheit
-der Kernanlagen (HSK) in Würenlingen;
+für die Klassen 1–6, 8 und 9 das Bundesamt für Verkehr (BAV), vorbehalten
+ist Absatz 2;
 
-b.4 für alle übrigen Fälle: das Eidgenössische Gefahrgutinspektorat (EGI) in
-Wallisellen unter Aufsicht des Bundesamtes für Verkehr (BAV) oder anstelle des EGI, ein von ihm im Einvernehmen mit dem BAV bezeichneter
-Experte.
+b.
+
+für die Klasse 7: das Eidgenössische Nuklearsicherheitsinspektorat (ENSI).
+
+2 Für die Klassifizierung von Stoffen und für die Genehmigung, Zulassung und
+
+Prüfung von Verpackungen und Tanks zuständig ist das Eidgenössische Gefahrgutinspektorat (EGI) unter Aufsicht des BAV oder ein vom EGI im Einvernehmen mit
+dem BAV bezeichneter Sachverständiger.
 
 AS 1996 3436
 1
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5995).
 2
-SR 742.401
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 3
-Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke mit Einschluss der Änd. können beim Bundesamt für
-Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, bezogen werden
-(siehe AS 2000 1656, 2001 1609, 2004 2967 3631, 2006 2675).
+SR 742.401
 4
-Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 778).
+Das RID (Anhang C zum Übereink. vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird weder in der AS noch in der SR
+veröffentlicht. Separatdrucke mit Einschluss der Änd. können beim Bundesamt für
+Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, bezogen.
+5
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5995).
+6
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5995).
 
 1
 
 742.401.6
-Art. 3
+Art. 37
 
 Eisenbahnen
 
-Weisungen, Ausnahmen
+Richtlinien, Ausnahmen
 
-1 Das BAV kann für den Vollzug dieser Verordnung Weisungen erlassen und bei
+1 Das BAV kann für den Vollzug dieser Verordnung Richtlinien erlassen.
+2 Es
 
-zwingenden Gründen Ausnahmen von einzelnen Bestimmungen gestatten, wenn
-daraus keine erhöhte Gefahr für die betreffenden Transporte entsteht.
-2 ...5
-
+kann in Einzelfällen Ausnahmen von einzelnen Bestimmungen bewilligen,
+wenn deren Zweck gewahrt bleibt.
 Art. 4
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-5
+7
 
 2
 
-Aufgehoben durch Ziff. I der V des UVEK vom 25. Nov. 1998 (AS 1999 778).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5995).
 
 Beförderung gefährlicher Güter mit der Eisenbahn
 
 742.401.6
-Anhang6
+Anhang8
 (Art. 1 Abs. 2)
 
 Vom RID abweichende Vorschriften
@@ -109,78 +118,95 @@ Die nachstehend aufgeführten Gegenstände:
 – UN 0338, UN 0014, Patronen für Waffen, Manöver;
 – UN 0379, UN 0055, Treibladungshülsen, leer, mit
 Treibladungsanzünder
-unterliegen nicht den Vorschriften in 1.3, 5.3, 7.2, 7.5.11
+unterliegen nicht den Vorschriften in 5.3, 6, 7.2, 7.5.11
 CW1 des RID, sofern folgende Bedingungen erfüllt sind:
 1. Diese Gegenstände dürfen nur im Einvernehmen mit der
 zuständigen Behörde den vorstehenden Benennungen
 zugeordnet werden.
-2. Diese Gegenstände müssen, wie in Kapitel 3.2 RID
-Tabelle A Spalten 8, 9a und 9b angegeben und im Einzelnen erläutert, verpackt sein. Die allgemeinen Verpackungsvorschriften der Unterabschnitte 4.1.1.1, 4.1.1.2, 4.1.1.5
-sowie die besonderen Verpackungsvorschriften der Unterabschnitte 4.1.5.2, 4.1.5.10 bis 4.1.5.14 sind zu beachten.
-3. Die zulässige Höchstmasse beträgt 10 kg je Versandstück und 50 kg je Sendung.
+2. Die zulässige Höchstmasse beträgt 10 kg je Versandstück und 50 kg je Sendung (Bruttomasse).
+1.1.4.4
 Die zur Beförderung im Huckepackverkehr aufgegebenen
 Strassenfahrzeuge sowie deren Inhalt müssen den
-Bedingungen der Verordnung vom 17. April 19857 über die
-Beförderung gefährlicher Güter auf der Strasse (SDR)
-entsprechen.
+Bedingungen der Verordnung vom 29. November 20029
+über die Beförderung gefährlicher Güter auf der Strasse
+(SDR) entsprechen.
+4.1.4.1 P200 (3) (d) und P200 (9) Bei Gefässen aus Verbundwerkstoffen für Gase der
+Gruppen A, O und F müssen die wiederkehrenden
+Prüfungen alle fünf Jahre durchgeführt werden.
+Diese Prüffrist kann von der zuständigen Behörde bis
+auf zehn Jahre verlängert werden, sofern der Nachweis
+der Dauerfestigkeit erbracht ist.
+4.1.4.1 P200 (9)
 Zu Tauchzwecken verwendete Gefässe für Gase der
 Klassifizierungscode 1A und 1O (RID 2.2.2.1.2 und
 2.2.2.1.3) müssen alle zweieinhalb Jahre einer Sichtprüfung
 und alle fünf Jahre einer vollständigen wiederkehrenden
 Prüfung unterzogen werden.
-Bei Gefässen aus Verbundwerkstoffen für Gase der
-Gruppen A, O und F müssen die wiederkehrenden
-Prüfungen alle 5 Jahre durchgeführt werden.
+Diese Vorschriften gelten nicht für Seilbahnen.
+5.3.1.3
+5.3.1.4
+5.3.1.5
+5.3.1.6
+5.3.2
+5.3.3
+5.3.4
+5.3.5
+8
+9
 
-1.1.4.4
-
-4.1.4.1 P200 (9)
-
-6
-7
-
-Fassung gemäss Ziff. I der V des UVEK vom 24. Jan. 2003 (AS 2003 392).
-[AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Anhang 1 Ziff. II 11 4866, 1997 422
-Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II. AS 2002 4212 Art. 29 Abs. 1].
-Siehe heute die V vom 29. Nov. 2002 (SR 741.621).
+Fassung gemäss Ziff. II der V des UVEK vom 4. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5995).
+SR 741.621
 
 3
 
 742.401.6
 
-Eisenbahnen
-
 Nummern der RID-Vorschriften
+
+5.4
+5.4.1.1.1
+
+6
+
+6.8.2.4.3
+
+7.1.7 und 7.6
+Keine Vorschriften
+
+4
+
+Eisenbahnen
 
 Abweichende Vorschriften für die Beförderung gefährlicher Güter
 mit der Eisenbahn im nationalen Verkehr
 
-5.4.1.1.1
-
-Für die Bezeichnung des Gutes im Frachtbrief darf auch
-wie folgt vorgegangen werden:
+Für die Bezeichnung des Gutes im Beförderungspapier darf
+auch wie folgt vorgegangen werden:
 Mit Ausnahme von Stoffen und Gegenständen der Klasse 7
 darf eine entsprechende Sammelbezeichnung verwendet
-werden, sofern dem Frachtbrief eine Liste (z. B. Lieferschein oder Beförderungspapier für Strassentransport) beigeheftet ist, welche die in 5.4.1.1.1 RID vorgeschriebenen
-Angaben enthält. Die Sammelbezeichnung ist mit der
-Abkürzung «RSD» und dem Hinweis «siehe beil. Liste» zu
-ergänzen (z. B. «Chemikalien RSD, siehe beil. Liste»).
-Das Anbringen eines Kreuzes im Frachtbrief entfällt.
+werden, sofern dem Beförderungspapier eine Liste
+(z.B. Lieferschein oder Beförderungspapier für Strassentransport) beigeheftet ist, welche die in 5.4.1.1.1 RID
+vorgeschriebenen Angaben enthält. Die Sammelbezeichnung ist mit der Abkürzung «RSD» und dem Hinweis
+«siehe beil. Liste» zu ergänzen (z.B. «Chemikalien RSD,
+siehe beil. Liste»).
+Das Anbringen eines Kreuzes im Beförderungspapier
+entfällt.
 Übergangsvorschriften
-Tankcontainer, die nach den bis 31. Dezember 1987
-geltenden Vorschriften von Absatz 1.2.8.5 des Anhangs X
-für die Beförderung bestimmter Stoffe zugelassen wurden,
-dürfen als Grosspackmittel (IBC) für die Beförderung
-dieser Stoffe weiter verwendet werden, sofern sie den
-folgenden Vorschriften des RID entsprechen: 6.5.1.5,
-6.5.1.6.4, 6.5.1.6.5 und 6.5.4.14.
+Tankcontainer, die nach den bis 31. Dezember 1987 geltenden Vorschriften von Absatz 1.2.8.5 des Anhangs X für die
+Beförderung bestimmter Stoffe zugelassen wurden, dürfen
+als Grosspackmittel (IBC) für die Beförderung dieser Stoffe
+weiter verwendet werden, sofern sie den folgenden Vorschriften des RID entsprechen: 6.5.3, 6.5.4.4 und 6.5.4.5
+Baustellentanks (BT):
+Baustellentanks dürfen für den Transport von Treibstoffen
+verwendet werden, wenn sie mit den Vorschriften für den
+Bau, die Ausrüstung, die Zulassung des Baumusters sowie
+die Prüfung nach Kapitel 6.14 oder des Unterabschnittes
+1.6.3.28 des Anhangs 1 SDR konform sind.
+Abschnitt 7.5.7 RID ist sinngemäss anwendbar.
 Die Einrichtungen für die Gaspendelung während des
-Befüllens und Entleerens der Kesselwagen, abnehmbaren
-Tanks, Tankcontainer und Tankwechselaufbauten (Tankwechselbehälter) sowie von Batteriewagen und MEGC
-(siehe 4.3.2.3.3 RID) gelten als Bedienungsausrüstung des
-Tanks. Diese Einrichtungen müssen bei der erstmaligen
-Prüfung, den wiederkehrenden und den Ausrüstungsprüfungen der Tanks von der zuständigen Behörde auf
-Dampfdichtheit geprüft werden.
+Befüllens und Entleerens der Tanks, Batteriewagen und
+MEGC (siehe 4.3.2.3.3 RID) gelten als Bedienungsausrüstung des Tanks. Diese Einrichtungen müssen auf Gasdichtheit geprüft werden.
 Im Sinne dieses Absatzes gilt Rail Express als Expressgut.
 Ergänzende Bestimmungen:
 Vorschriften für die Beförderung gefährlicher Güter auf
@@ -188,28 +214,11 @@ Schiffen:
 Für die Beförderung gefährlicher Güter auf Schiffen gelten
 folgende Bestimmungen:
 1. Fahrgastschiffe
-Die Vorschriften in 7.6 und 7.1.7 RID gelten sinngemäss.
+Die Vorschriften in 7.1.7 und 7.6 RID gelten sinngemäss.
 Die Stoffe und Gegenstände des RID, die nur in Güterzügen befördert werden dürfen, sind zur Beförderung auf
 Fahrgastschiffen nicht zugelassen.
 Die Stoffe und Gegenstände des RID dürfen nicht in für
 Fahrgäste zugängliche Räume verladen werden.
-2. Fährschiffe
-Auf den Fährstrecken Horgen–Meilen und Beckenried–
-Gersau dürfen Motorfahrzeuge und ihre Anhänger oder
-andere Transportmittel unter folgender Bedingung auf
-Fährschiffen befördert werden: Diese Fahrzeuge und
-Transportmittel (inklusive Ladegut) müssen den geltenden
-Vorschriften für die Beförderung gefährlicher Güter auf den
-für Motorfahrzeuge geöffneten Strassen entsprechen.
-
-6
-
-6.8.2.4.3
-
-7.6 und 7.1.7
-Keine Vorschriften
-
-4
 
 Beförderung gefährlicher Güter mit der Eisenbahn
 
@@ -220,10 +229,12 @@ Nummern der RID-Vorschriften
 Abweichende Vorschriften für die Beförderung gefährlicher Güter
 mit der Eisenbahn im nationalen Verkehr
 
-3. Transport von UN 1076 Phosgen
-Der Transport von Phosgen in Kesselwagen oder
-Transportbehältern über 1000 kg Nettoinhalt ist ab dem
-1. Januar 2004 verboten.
+2. Fähren
+Auf den Fährstrecken Horgen–Meilen und Beckenried–
+Gersau dürfen Motorfahrzeuge und ihre Anhänger oder
+andere Transportmittel unter folgender Bedingung auf
+Fähren befördert werden: Diese Fahrzeuge und Transportmittel (inklusive Ladegut) müssen den geltenden Vorschriften für die Beförderung gefährlicher Güter auf den für
+Motorfahrzeuge geöffneten Strassen entsprechen.
 
 5
 
