@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Verordnung vom 17. August 2005 über den Lufttransport (LTrV)"
 short: "LTrV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20080701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.411
 
 (LTrV)
-vom 17. August 2005 (Stand am 1. Juli 2008)
+vom 17. August 2005 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6a und 75 des Luftfahrtgesetzes vom 21. Dezember 19481
@@ -395,8 +395,7 @@ b.
 
 für Verspätung bei der Beförderung von Reisegepäck: bis zum Betrag von
 1000 Sonderziehungsrechten je Reisenden, es sei denn der Reisende habe
-bei der Aufgabe einen höheren Wert angegeben und gegebenenfalls den
-dafür verlangten Zuschlag entrichtet; in diesem Fall hat der Luftfrachtführer
+bei der Aufgabe einen höheren Wert angegeben und gegebenenfalls den dafür verlangten Zuschlag entrichtet; in diesem Fall hat der Luftfrachtführer
 bis zur Höhe des angegebenen Betrags Ersatz zu leisten, sofern er nicht
 nachweist, dass dieser Betrag das tatsächliche Interesse des Reisenden an der
 Lieferung übersteigt;
@@ -556,15 +555,14 @@ Ausnahmen bewilligen. Bei internationalen Flügen hat der Gesuchsteller die
 Zustimmung der zu überfliegenden Staaten einzuholen.
 4 Für die Genehmigung von Versandstückmustern sowie des Versands radioaktiver
 
-Stoffe im Sinne der in Absatz 1 angeführten Normen ist die Hauptabteilung für die
-Sicherheit der Kernanlagen zuständig.
-Art. 16a7
+Stoffe im Sinne der in Absatz 1 angeführten Normen ist das Eidgenössische Nuklearsicherheitsinspektorat zuständig.7
+Art. 16a8
 
 Schulung für die Beförderung gefährlicher Güter
 
 1 Die Aufgaben in Zusammenhang mit der Beförderung gefährlicher Güter in der
 
-Luft, die unter eine der 12 Kategorien fallen, welche im Kapitel 1–4 der Technischen Vorschriften des Anhangs 18 zum Übereinkommen vom 7. Dezember 19448
+Luft, die unter eine der 12 Kategorien fallen, welche im Kapitel 1–4 der Technischen Vorschriften des Anhangs 18 zum Übereinkommen vom 7. Dezember 19449
 über die internationale Zivilluftfahrt aufgeführt sind, dürfen nur von Personen wahrgenommen werden, welche die folgenden Voraussetzungen erfüllen:
 a.
 
@@ -597,7 +595,10 @@ angepasst werden.
 
 7
 8
+9
 
+Fassung gemäss Anhang Ziff. 21 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 Eingefügt durch Ziff. I der V vom 14. Mai 2008, in Kraft seit 1. Juli 2008
 (AS 2008 2301).
 SR 0.748.0
@@ -620,7 +621,7 @@ Beförderung von Leichen
 
 Für die Beförderung von Leichen zwischen einem ausländischen Staat und der
 Schweiz oder durch die Schweiz bleiben die Bestimmungen des Internationalen
-Abkommens vom 10. Februar 19379 über Leichenbeförderung vorbehalten.
+Abkommens vom 10. Februar 193710 über Leichenbeförderung vorbehalten.
 Art. 19
 
 Gemischte Beförderung
@@ -662,7 +663,7 @@ Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
-9
+10
 
 10
 
@@ -679,12 +680,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 5. September 2005 in Kraft.
 
-Übergangsbestimmung der Änderung vom 14. Mai 200810
+Übergangsbestimmung der Änderung vom 14. Mai 200811
 Die Ausbildungsbewilligungen für Kategorie 6, welche das Bundesamt vor dem
 Inkrafttreten der Änderung vom 14. Mai 2008 gestützt auf das alte Recht erteilt hat,
 bleiben längstens bis am 30. September 2008 gültig.
 
-10
+11
 
 AS 2008 2301
 
@@ -699,9 +700,9 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Lufttransportreglement vom 3. Oktober 195211 wird aufgehoben.
+Das Lufttransportreglement vom 3. Oktober 195212 wird aufgehoben.
 II
-Die Verordnung vom 14. November 197312 über die Luftfahrt wird wie folgt geändert:
+Die Verordnung vom 14. November 197313 über die Luftfahrt wird wie folgt geändert:
 Art. 106 Abs. 1
 …
 Art. 108 Abs. 1 Bst. f
@@ -717,8 +718,8 @@ Art. 132a
 Art. 137 Abs. 1
 …
 
-11
 12
+13
 
 12
 

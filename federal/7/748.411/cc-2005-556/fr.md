@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordonnance du 17 août 2005 sur le transport aérien (OTrA)"
 short: "OTrA"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20080701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-556-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport aérien
 748.411
 
 (OTrA)
-du 17 août 2005 (Etat le 1er juillet 2008)
+du 17 août 2005 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 6a et 75 de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)1,
@@ -523,8 +523,7 @@ Transport de marchandises dangereuses
 
 1 Les normes de l’Organisation de l’aviation civile internationale contenues dans
 
-l’annexe 18 de la Convention du 7 décembre 1944 relative à l’aviation civile internationale5, y compris les prescriptions techniques qui s’y rapportent6, sont directement
-applicables au transport de marchandises dangereuses par aéronefs sur des vols
+l’annexe 18 de la Convention du 7 décembre 1944 relative à l’aviation civile internationale5, y compris les prescriptions techniques qui s’y rapportent6, sont directement applicables au transport de marchandises dangereuses par aéronefs sur des vols
 internes et internationaux. Les dérogations notifiées en vertu de l’art. 38 de la Convention sont réservées.
 2 Le présent article s’applique également aux transports non commerciaux effectués
 
@@ -536,11 +535,13 @@ des catégories spéciales de transports. S’il s’agit de vols internationaux
 doit avoir obtenu l’accord des Etats devant être survolés.
 4 L’autorité compétente pour les approbations de modèles de colis et d’expéditions
 
-de matières radioactives au sens des normes mentionnées à l’al. 1 est la Division
-principale de la sécurité des installations nucléaires.
+de matières radioactives au sens des normes mentionnées à l’al. 1 est l’Inspection
+fédérale de la sécurité nucléaire.7
 
 5
 6
+
+7
 
 8
 
@@ -550,12 +551,14 @@ Les normes et les prescriptions techniques ne sont publiées ni dans le RO ni da
 Elles peuvent être consultées en langue française ou anglaise auprès de l’office et
 des services d’information des aéroports nationaux; elles ne sont traduites ni en allemand
 ni en italien.
+Nouvelle teneur selon le ch. 21 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
 
 748.411
 
 Transport aérien
 
-Art. 16a7
+Art. 16a8
 
 Formation en matière de transport de marchandises dangereuses
 
@@ -563,7 +566,7 @@ Formation en matière de transport de marchandises dangereuses
 
 tombent dans l’une des douze catégories définies au chap. 1 à 4 des instructions
 techniques de l’annexe 18 de la Convention du 7 décembre 1944 relative à l’aviation
-civile internationale8 ne peuvent être accomplies que par du personnel ayant suivi:
+civile internationale9 ne peuvent être accomplies que par du personnel ayant suivi:
 a.
 
 une formation correspondant à ses responsabilités et
@@ -602,11 +605,11 @@ Art. 18
 Transport de cadavres
 
 Pour le transport de cadavres entre un Etat étranger et la Suisse ou en transit par la
-Suisse, les dispositions de l’Arrangement international du 10 février 1937 concernant le transport des corps9 sont réservées.
+Suisse, les dispositions de l’Arrangement international du 10 février 1937 concernant le transport des corps10 sont réservées.
 
-7
 8
 9
+10
 
 Introduit par le ch. I de l’O du 14 mai 2008, en vigueur depuis le 1er juillet 2008
 (RO 2008 2301).
@@ -664,12 +667,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 septembre 2005.
 
-Disposition transitoire de la modification du 14 mai 200810
+Disposition transitoire de la modification du 14 mai 200811
 Les autorisations de formation de la catégorie 6 qui ont été délivrées par l’office en
 vertu de l’ancien droit avant l’entrée en vigueur de la modification du 14 mai 2008
 restent valables jusqu’au 30 septembre 2008 au plus tard.
 
-10
+11
 
 10
 
@@ -683,9 +686,9 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-Le règlement de transport aérien du 3 octobre 195211 est abrogé
+Le règlement de transport aérien du 3 octobre 195212 est abrogé
 II
-L’ordonnance du 14 novembre 1973 sur l’aviation12 est modifiée comme suit:
+L’ordonnance du 14 novembre 1973 sur l’aviation13 est modifiée comme suit:
 Art. 106, al. 1
 …
 Art. 108, al. 1, let. f
@@ -701,8 +704,8 @@ Art. 132a
 Art. 137, al. 1
 …
 
-11
 12
+13
 
 [RO 1952 1087, 1953 25, 1963 676, 1994 3028 ch. II 2, 1997 2779 ch. II 54]
 RS 748.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
