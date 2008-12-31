@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.11"
 title: "Fischereigesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100173/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/100181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19558"
 format: "pdf"
 ---
@@ -916,13 +916,11 @@ Voies de droit
 
 l'économie publique, les organes mandatés par lui ou par le préfet ou la préfète sont susceptibles de
 recours auprès de la Direction de l'économie publique.
-2 Les décisions de refus de patente de pêche professionnelle rendues par la Direction de l'économie
+2 ... [Abrogé le 10. 4. 2008]
 
-publique sont susceptibles de recours auprès du Tribunal administratif.
+3 Pour le surplus, les prescriptions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
-3 Pour le surplus, les prescriptions de la loi sur la procédure et la juridiction administratives [RSB 155.21]
-
-sont applicables.
+administratives (LPJA) [RSB 155.21] sont applicables [Teneur du 10. 4. 2008] .
 9. Dispositions transitoires et finales
 Art. 70
 Prescriptions limitant la pratique d'activités sportives [Rectifié par la Commission de rédaction le 4 août 1995
@@ -970,3 +968,5 @@ ROB 02–68 (art. 36); L sur la chasse et la protection de la faune sauvage (LCh
 
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009

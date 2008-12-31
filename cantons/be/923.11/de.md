@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.11"
 title: "Fischereigesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100173/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/100181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19558"
 format: "pdf"
 ---
@@ -885,11 +885,10 @@ Verwaltungsrechtspflege
 
 Organen oder von den Regierungsstatthalterinnen und Regierungsstatthaltern gestützt auf die
 Fischereigesetzgebung erlassen werden, unterliegen der Beschwerde an die Volkswirtschaftsdirektion.
-2 Der Entscheid der Volkswirtschaftsdirektion über die Verweigerung des Berufsfischerpatentes unterliegt
+2 ... [Aufgehoben am 10. 4. 2008]
+3 Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
-der Beschwerde an das Verwaltungsgericht.
-3 Im übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21]
-
+(VRPG [BSG 155.21]). [Fassung vom 10. 4. 2008]
 9. Übergangs- und Schlussbestimmungen
 Art. 70
 Vorschriften zur Beschränkung der Ausübung sportlicher Aktivitäten *
@@ -935,3 +934,5 @@ BAG 95–110, in Kraft am 1. 1. 1996
 über Jagd und Wildtierschutz, BAG 02–68 (Art. 36), in Kraft am 1. 5. 2003
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
