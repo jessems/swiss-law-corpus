@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.75"
 title: "LOI sur la police des chiens"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/91d67252-b85b-4d73-8588-285d4944f0b9/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1c7942be-6063-45b2-8087-4f727af24b5d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24158"
 format: "portal-html"
 ---
@@ -267,9 +267,11 @@ décrète
 
 # Titre IV Dispositions finales
 
-###### Art. 37 Recours[^17]
+###### Art. 37 Recours au département[^17]
 
-<sup>1</sup> Les décisions prises en vertu de la présente loi peuvent faire l'objet d'un recours auprès du département. Les décisions du département peuvent faire l'objet d'un recours auprès de la Cour de droit administratif et public selon la loi sur la juridiction et la procédure administratives.
+<sup>1</sup> Les décisions prises en vertu de la présente loi peuvent faire l'objet d'un recours auprès du département.
+
+<sup>2</sup> Au surplus, la loi sur la procédure administrative[^18] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 ###### Art. 38
 
@@ -292,8 +294,8 @@ décrète
 [^15]: Historique: Modif. 3 du 03.12.2013 (Introduction Art. 3, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 12a; entrée en vigueur au 01.05.2014; Introduction Art. 16, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 17, Al. 2-5; entrée en vigueur au 01.05.2014; Introduction Art. 19, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 23, Al. 2; entrée en vigueur au 01.05.2014; Introduction Art. 27, Al. 2-3; entrée en vigueur au 01.05.2014; Introduction Art. 28, Al. 1f,4; entrée en vigueur au 01.05.2014; Introduction Art. 30, Al. 2-4; entrée en vigueur au 01.05.2014; Modification Al. t,1,2; entrée en vigueur au 01.05.2014; Introduction Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 33a; entrée en vigueur au 01.05.2014)
 [^16]: Historique: Modif. 3 du 03.12.2013 (Introduction Art. 3, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 12a; entrée en vigueur au 01.05.2014; Introduction Art. 16, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 17, Al. 2-5; entrée en vigueur au 01.05.2014; Introduction Art. 19, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 23, Al. 2; entrée en vigueur au 01.05.2014; Introduction Art. 27, Al. 2-3; entrée en vigueur au 01.05.2014; Introduction Art. 28, Al. 1f,4; entrée en vigueur au 01.05.2014; Introduction Art. 30, Al. 2-4; entrée en vigueur au 01.05.2014; Introduction Art. 31, Al. 3; entrée en vigueur au 01.05.2014; Abrogation Art. 32; entrée en vigueur au 01.05.2014; Introduction Art. 33a; entrée en vigueur au 01.05.2014)
 [^17]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Art. 37; entrée en vigueur au 01.01.2009) / Modif. 3 du 03.12.2013 (Introduction Art. 3, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 12a; entrée en vigueur au 01.05.2014; Introduction Art. 16, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 17, Al. 2-5; entrée en vigueur au 01.05.2014; Introduction Art. 19, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 23, Al. 2; entrée en vigueur au 01.05.2014; Introduction Art. 27, Al. 2-3; entrée en vigueur au 01.05.2014; Introduction Art. 28, Al. 1f,4; entrée en vigueur au 01.05.2014; Introduction Art. 30, Al. 2-4; entrée en vigueur au 01.05.2014; Introduction Art. 31, Al. 3; entrée en vigueur au 01.05.2014; Introduction Art. 33a; entrée en vigueur au 01.05.2014; Modification Al. t,2; entrée en vigueur au 01.05.2014; Abrogation Al. 1; entrée en vigueur au 01.05.2014)
-[^18]: Code rural et foncier du 08.12.1987 (BLV 211.41)
-[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^18]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^19]: Code rural et foncier du 08.12.1987 (BLV 211.41)
 [^20]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^21]: Concordat du 18.10.1996 sur les entreprises de sécurité (BLV 935.91)
 [^22]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
