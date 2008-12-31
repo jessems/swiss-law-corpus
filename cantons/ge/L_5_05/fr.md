@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2008-04-22"
-source: "https://www.lexfind.ch/tolv/171237/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/171239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -171,11 +171,8 @@ Prolongation
 
 département peut prolonger d'une année la validité de l'autorisation de construire; dans ce cas, la présentation
 des pièces prévues à l'article 2, alinéa 2, n'est pas exigible.(7)
-8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois. La
-
-décision refusant une deuxième prolongation n'est pas susceptible de recours.(24)
-9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle; elle n'est pas susceptible de
-recours.(7)
+8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42)
+9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 Art. 5 Demande préalable
 Objet
 
@@ -269,12 +266,13 @@ législation cantonale sur les constructions.
 Chapitre II Règlements spéciaux
 Art. 10 Règlements spéciaux
 1 Dans un périmètre délimité, le Conseil d'Etat peut édicter, sur préavis de la commission d'urbanisme et de la
-commission d'architecture, et après consultation de la commune, des règlements concernant la limitation du
 
+commission d'architecture, et après consultation de la commune, des règlements concernant la limitation du
 degré d'occupation des terrains, les dimensions, le caractère architectural, le genre et la destination des
 constructions afin de conserver ou d'assurer le caractère, l'harmonie ou l'aménagement de certains quartiers.
 Dans les zones protégées, le préavis de la commission des monuments, de la nature et des sites est requis en
 lieu et place de celui de la commission d'architecture.
+
 2 Ces règlements peuvent prescrire des hauteurs inférieures ou supérieures à celles qui sont prévues par la
 
 présente loi. Ils peuvent de même imposer l'obligation d'atteindre la hauteur maximum autorisée par la loi ou
@@ -354,7 +352,6 @@ nouveau délai de six mois dès réception du rapport du Conseil d'Etat, le Gran
 dérogations accordées.
 
 Art. 13 Autres dérogations
-
 Les conditions des dérogations quant à la destination des constructions et aux constructions en limite de zone
 ou dans les hameaux situés en zone agricole sont fixées conformément aux articles 22, 25 et 27 de la loi
 d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987.
@@ -431,7 +428,6 @@ dispositions de l'article 21 (H ≤ 5 D + 3).
 dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des
 voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur
 les zones de développement, du 29 juin 1957 (H ≤ 24).(7)
-
 4 Lorsqu'en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la
 
 hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun
@@ -512,6 +508,7 @@ Art. 24 Constructions à la limite de propriétés
 
 présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai
 maximum de 10 ans.
+
 Art. 25 Distances aux limites de propriétés
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette
 
@@ -573,6 +570,7 @@ et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 Section 2 Rapport des constructions avec les limites de propriétés
 Art. 28 Constructions à la limite de propriétés
+
 1 Les constructions ne peuvent être édifiées au-dessus du sol, à la limite de propriétés privées, que sur une
 profondeur de 20 m mesurée :
 
@@ -641,11 +639,11 @@ constructions contiguës et de même hauteur, ou lorsqu'un propriétaire veut ad
 à un mur en attente.
 3 Le département peut subordonner l'autorisation d'édifier des constructions avec mur en attente à la
 présentation préalable par le demandeur d'un plan d'ensemble dont l'exécution soit assurée dans un délai
-
 maximum de 10 ans.
 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département
 
 peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu
+
 qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4,
 alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
 Art. 34 Distances aux limites de propriétés
@@ -720,6 +718,7 @@ conditions fixées par le règlement d'application.
 Section 3 Constructions en sous-sol
 Art. 44 Constructions en sous-sol
 Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétrant de plus de 4 m en dessous du
+
 niveau naturel du terrain, il est exigé un rapport géotechnique dont le contenu est précisé par le règlement
 d'application.
 
@@ -867,11 +866,11 @@ de la loi générale sur les zones de développement, du 29 juin 1957.
 plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la
 somme des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments.
 7 Les constructions de peu d'importance ne sont pas prises en considération pour le calcul du rapport des
+
 surfaces.(7)
-
 8 La surface des constructions en sous-sol, exprimée en m2 de plancher brut, ne doit pas excéder la surface
-
 de plancher hors sol qui peut être autorisée en application de l'alinéa 1.(3)
+
 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu
 d'importance, ne peut excéder le 20% de la surface de la parcelle.(3)
 
@@ -879,7 +878,6 @@ d'importance, ne peut excéder le 20% de la surface de la parcelle.(3)
 des surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol
 permet de renoncer à l'édification de constructions de peu d'importance à destination de garages en
 surface.(3)
-
 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu'aux
 bâtiments ou installations d'intérêt général dont l'emplacement est imposé par leur destination.(3)
 
@@ -945,12 +943,13 @@ Art. 67 Construction à la limite de propriétés
 1 Les constructions ne peuvent être édifiées en dessus du sol, à la limite de 2 propriétés privées.
 
 2 Le département peut cependant autoriser des constructions en dessus du sol, à la limite de 2 propriétés
-privées :
 
+privées :
 a) lorsque les conditions de l'article 71 sont remplies et que le mur en limite est traité comme une façade
 ordinaire, avec retour de corniches et de toitures;
 b) lorsque les constructions sont édifiées en ordre contigu.
 Art. 68 Constructions de peu d'importance
+
 Des constructions de peu d'importance peuvent être édifiées à la limite de propriété ou à une distance
 inférieure à celles prévues à l'article 69, dans les conditions fixées par le règlement d'application.
 Art. 69 Distances aux limites de propriétés
@@ -1026,8 +1025,8 @@ libre ventilé d'au moins 0,30 m. Le terrain sous-jacent à ces locaux doit êtr
 
 Art. 77 Vides d'étages
 1 Les vides d'étages (soit hauteur entre planchers et plafonds) ne doivent pas, en règle générale, être
-inférieurs à 2,40 m.
 
+inférieurs à 2,40 m.
 2 Pour les pièces dont le plafond suit la pente de la toiture, la surface habitable est comptée en plein lorsque le
 vide d'étage est égal ou supérieur à 2,40 m et pour moitié lorsqu'il est situé entre 1,80 m et 2,40 m.(3)
 Art. 78 Aménagements intérieurs
@@ -1108,6 +1107,7 @@ dérogations aux dispositions de l'alinéa 1 si une telle mesure est dictée par
 
 Art. 88 Assainissement des îlots
 En vue d'assainir un îlot ou d'améliorer l'aménagement des cours et jardins, le département peut subordonner
+
 l'octroi d'une autorisation de construire ou de transformer à des mesures telles que la démolition partielle ou
 totale de bâtiments, l'exécution de terrassements ou la suppression de murs de clôture.
 
@@ -1178,8 +1178,8 @@ doivent être préservés.
 s'harmoniser avec le caractère du vieux Carouge.
 3 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres
 objets soumis à la vue du public.
-Art. 95 Plan de site
 
+Art. 95 Plan de site
 1 Le Conseil d'Etat établit, au fur et à mesure des besoins, des plans de site au sens de la loi sur la protection
 des monuments, de la nature et des sites, du 4 juin 1976.
 Dispositions applicables
@@ -1343,6 +1343,7 @@ matière de protection des eaux.
 3 Le règlement d'application détermine les autres conditions auxquelles sont soumises ces constructions; il
 
 peut prévoir des dérogations aux dispositions de l'alinéa 1, à condition que cela ne présente pas d'inconvénient
+
 pour le voisinage.
 Art. 111 Roulottes
 1 L'utilisation de roulottes comme logement n'est permise qu'aux forains professionnels. Le permis
@@ -1416,11 +1417,12 @@ public :
 3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le
 fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone
 de protection;
-
 b) elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son
 exploitation, un danger ou une gêne pour la circulation.(21)
+
 Art. 122 Responsabilité des propriétaires
 Les propriétaires sont responsables, dans l'application de la présente loi et sous réserve des droits civils, de la
+
 sécurité et de la salubrité des constructions et installations.
 Art. 123 Eau de puits
 L'eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département
@@ -1492,12 +1494,11 @@ Les propriétaires ou leurs mandataires, les entrepreneurs et les usagers sont t
 mesures ordonnées par le département en application des articles 129 et 130 de la présente loi.
 Art. 132 Procédure
 1 Le département notifie aux intéressés, par lettre recommandée, les mesures qu'il ordonne. Il fixe un délai
-
 pour leur exécution, à moins qu‘il n'invoque l'urgence.
 2 Ces mesures sont dispensées de la procédure d'autorisation. Le département peut toutefois exiger la
 présentation des pièces prévues à l'article 2.
-
 Art. 133 Travaux d'office
+
 1 En cas d'urgence, les mesures qui n'ont pas été exécutées dans les 24 heures qui suivent la notification sont
 entreprises d'office par le département.
 2 Toutefois, en cas de danger imminent, le département peut prendre immédiatement les mesures
@@ -1573,7 +1574,6 @@ les décisions définitives infligeant une amende ou imposant le paiement d'une 
 bordereaux définitifs relatifs aux émoluments administratifs et aux frais des travaux d'office sont assimilés à
 des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du
 11 avril 1889.
-
 Légitimation
 
 2 Le recouvrement est poursuivi à la requête du conseiller d'Etat chargé du département, représentant l'Etat
@@ -1606,26 +1606,11 @@ accompagnée de la décision ou du bordereau dûment visé par le conseiller d'E
 
 Chapitre III Voies de recours
 Section 1(26) Composition de la commission cantonale de recours en
-matière de constructions
-Art. 143 Composition de la commission
-1 La commission cantonale de recours en matière de constructions comprend 2 sections de 3 membres. Les
-sections ne peuvent siéger que lorsqu'elles sont complètes.(26)
-2 Chaque section est présidée par un juge au Tribunal de première instance; les 2 autres membres titulaires
-sont choisis en dehors de l'administration. Sont désignés en outre 2 juges et 4 membres suppléants.
-3 Les 4 juges, soit les présidents et leurs 2 suppléants, sont désignés par le Tribunal de première instance.
-
-4 Les 4 autres membres titulaires et leurs 4 suppléants sont nommés par le Conseil d'Etat pour la durée de la
-législature du Grand Conseil ou pour la fin de la période en cours et peuvent être reconduits dans leurs
-fonctions. Ils doivent être choisis parmi les personnes ayant des compétences spéciales en matière de
-construction, d'urbanisme et d'hygiène publique.
-5 La fonction de président de la commission de recours est exercée pour la période de 2 ans par chaque
-
-président de section à tour de rôle.
-6 Les causes de récusation des membres sont les mêmes que celles fixées pour les juges par les articles 85 à
-92 et 94 de la loi sur l'organisation judiciaire, du 22 novembre 1941. Le président de chaque section ou, s'il
-est lui-même en cause, le président de l'autre section, statue sur ces demandes de récusation.
-7 La commission dispose du secrétariat nécessaire.
-
+matière administrative(42)
+Art. 143(42) Composition
+Lorsqu'elle est compétente pour statuer en matière de constructions, la commission cantonale de recours en
+matière administrative est composée d'un juge du Tribunal de première instance, qui la préside, et de deux
+juges assesseurs spécialisés en matière de construction, d'urbanisme et d'hygiène publique.
 Art. 144 Fonctionnement
 1 Les 2 sections exercent les mêmes compétences. Elles se répartissent entre elles l'instruction des recours.
 2 Chaque section rend sa décision au nom de la commission de recours.
@@ -1677,12 +1662,10 @@ Section 3 Recours au Tribunal administratif
 Art. 149 Recours et qualité pour agir
 1 En cas de recours au Tribunal administratif contre les décisions de la commission de recours, l'article 146 est
 applicable par analogie.(26)
+
 2 Lorsque le recours porte sur une autorisation de construire confirmée par la commission de recours, le
 recourant n'est pas autorisé à répliquer aux réponses au recours.
-
-Art. 150(6) Travaux sans autorisation
-Lorsque des travaux sont entrepris sans autorisation, le recours contre la mesure ou la sanction doit être
-formé au Tribunal administratif.
+Art. 150(42)
 
 Titre VII Dispositions finales
 Art. 151 Règlements
@@ -1743,6 +1726,10 @@ L sur les constructions et les installations diverses
 
 11.11.1989
 
+3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2,
+(d. : 59/8 >> 59/11) 59/8-10;
+n.t. : 15/2, 36, 42, 59/2, 77/2
+
 05.10.1989
 
 02.12.1989
@@ -1765,8 +1752,7 @@ L sur les constructions et les installations diverses
 
 13.06.1992
 
-7. n. : (d. : 4/6-8
-4/7-9) 4/6, 137/6;
+7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6;
 n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c,
 42 (note), 59/7
 
@@ -1831,6 +1817,8 @@ n.t. : 113/3, 119
 
 14.01.1995
 
+17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147
+
 24.03.1995
 
 20.05.1995
@@ -1853,23 +1841,13 @@ L 5 05
 
 Modifications :
 
-3. n. : 11/6, (d. : 49/2-4
-
-49/3-5) 49/2,
-
-(d. : 59/8
-59/11) 59/8-10;
-n.t. : 15/2, 36, 42, 59/2, 77/2
-
-17. n. : (d. : 3/4-7
-
-3/5-8) 3/4; n.t. : 147
-
 20. n. : titre IIIA, 118A
 
 25.04.1997
 
 21.06.1997
+
+21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2
 
 12.06.1997
 
@@ -1932,7 +1910,7 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 
 01.12.2001
 
-31. n. : (d. : 1/21/5) 1/2, 1/3-4
+31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4
 
 30.05.2002
 
@@ -1944,7 +1922,7 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 
 24.05.2003
 
-33. n. : (d. : 1/51/6) 1/5
+33. n. : (d. : 1/5 >> 1/6) 1/5
 
 02.05.2003
 
@@ -1986,26 +1964,24 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 
 20.11.2007
 
+40. n. : (d. : 113/2-3 >> 113/3-4) 113/2;
+n.t. : 113 (note)
+
 16.12.2007
 
 29.01.2008
+
+41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7,
+(d. : 29/2-3 >> 29/3-4) 29/2;
+n.t. : 23/2, 23/3, 27/2, 27/3
 
 22.02.2008
 
 22.04.2008
 
-21. n. : 108/2, (d. : 121/2
+42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143;
+a. : 150
 
-40. n. : (d. : 113/2-3
-n.t. : 113 (note)
+18.09.2008
 
-121/3) 121/2
-
-113/3-4) 113/2;
-
-41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4
-(d. : 29/2-3
-29/3-4) 29/2;
-n.t. : 23/2, 23/3, 27/2, 27/3
-
-25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7,
+01.01.2009
