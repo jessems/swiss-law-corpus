@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Wahrung der inneren Sicherheit
 120.6
 
 (BWIS-Abgeltungsverordnung)1
-vom 1. Dezember 1999 (Stand am 19. Dezember 2006)
+vom 1. Dezember 1999 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 und 30 des Bundesgesetzes vom 21. März 19972 über
@@ -32,12 +32,10 @@ Art. 2
 
 Abgeltung für die Informationsbearbeitung
 
-1 Die
+1 Die Abgeltung der Leistungen der Kantone für die Informationsbearbeitung be-
 
-Abgeltung der Leistungen der Kantone für die Informationsbearbeitung
-berechnet sich nach der Anzahl Stellen, die dafür bereitgestellt werden, und dem
+rechnet sich nach der Anzahl Stellen, die dafür bereitgestellt werden, und dem
 schweizerischen Durchschnitt der entsprechenden Lohnkosten.
-
 2 Die Anzahl Stellen bestimmt sich nach der Summe der Stellenanteile derjenigen
 
 Personen, bei welchen die Erfüllung der Aufgaben nach dem dritten Abschnitt des
@@ -46,15 +44,12 @@ BWIS einen wichtigen Anteil ihrer regelmässigen Arbeit bildet.
 
 und an gesetzlich vorgesehene Versicherungsprämien sowie Inkonvenienzentschädigungen. Weitere Lohnnebenkosten, Arbeitsplatz-, Ausbildungs-, Ausrüstungskosten
 oder andere Kosten sind damit abgegolten und werden nicht zusätzlich vergütet.
-4 Das Bundesamt für Polizei (Bundesamt) kontrolliert die Aufgabenerfüllung der
+4 Der Dienst für Analyse und Prävention (DAP) kontrolliert die Aufgabenerfüllung
 
-Kantone und prüft, ob diese mit den ihr durch die Kantone einzureichenden Angaben und Belegen über die Anzahl Stellen, die dafür vorgesehenen Personen und die
-entsprechenden Lohnkosten im Einklang steht. Es setzt zudem die Anspruchsberechtigung für jeweils zwei Jahre fest. Der hierfür massgebliche Durchschnittslohn wird
-vom Eidgenössischen Justiz- und Polizeidepartement (Departement) ebenfalls für
-jeweils zwei Jahre festgesetzt.
-5 Können sich das Bundesamt und der Kanton über die Höhe der Abgeltung nicht
-
-einigen, entscheidet das Departement nach Anhören der kantonalen Polizeidirektion.
+der Kantone und prüft, ob diese mit den ihr durch die Kantone einzureichenden
+Angaben und Belegen über die Anzahl Stellen, die dafür vorgesehenen Personen und
+die entsprechenden Lohnkosten im Einklang steht. Es setzt zudem die Anspruchsberechtigung für jeweils zwei Jahre fest. Der hierfür massgebliche Durchschnittslohn wird vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz
+und Sport (VBS) ebenfalls für jeweils zwei Jahre festgesetzt.4
 
 AS 2000 61
 1
@@ -64,6 +59,9 @@ Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 SR 120
 3
 Siehe Art. 6 Abs. 2 BWIS
+4
+Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 
 1
 
@@ -71,15 +69,17 @@ Siehe Art. 6 Abs. 2 BWIS
 
 Sicherheit der Eidgenossenschaft
 
+5 Können sich der DAP und der Kanton über die Höhe der Abgeltung nicht einigen,
+
+so entscheidet das VBS nach Anhören der kantonalen Polizeidirektion.5
 Art. 3
 
 Abgeltung für Schutzaufgaben
 
 1 Der Bund leistet eine Abgeltung, wenn ein Kanton im Auftrag des Bundesamtes
 
-regelmässig wiederkehrende oder dauernde Schutzaufgaben erfüllt, die mehr als
-5 Prozent der jährlichen Lohnkosten des betroffenen Polizeikorps oder mehr als
-1 Million Franken ausmachen.
+für Polizei (fedpol) regelmässig wiederkehrende oder dauernde Schutzaufgaben
+erfüllt, die mehr als 5 Prozent der jährlichen Lohnkosten des betroffenen Polizeikorps oder mehr als 1 Million Franken ausmachen.6
 2 Die Modalitäten der Abgeltung von dauernden erhöhten Leistungen werden unter
 
 Berücksichtigung der besonderen Verhältnisse und allfälliger wirtschaftlicher und
@@ -119,12 +119,29 @@ Hilfeleistung unter Teilnahme des Bundes.
 3 Die Abgeltung wird pauschal bestimmt oder es wird festgelegt, welche massgeben-
 
 den Kosten zu welchem Satz abgegolten werden. Die Entschädigung von mithelfenden Kantonen ist Sache des ersuchenden Kantons.
-4 Werden bestimmte Kosten abgegolten, schickt der Kanton dem Bundesamt nach
+4 Werden bestimmte Kosten abgegolten, so schickt der Kanton fedpol nach Erfül-
 
-Erfüllung des Auftrages die notwendigen Angaben. Können sich das Bundesamt und
-der Kanton über die Höhe der Abgeltung nicht einigen, entscheidet das Departement
-nach Anhören der kantonalen Polizeidirektion.
-Art. 4a4
+lung des Auftrages die notwendigen Angaben. Können sich fedpol und der Kanton
+über die Höhe der Abgeltung nicht einigen, so entscheidet das Eidgenössische Justiz- und Polizeidepartement nach Anhören der kantonalen Polizeidirektion.7
+
+5
+6
+7
+
+2
+
+Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+Fassung gemäss Anhang Ziff. 5 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+
+BWIS-Abgeltungsverordnung
+
+Art. 4a8
+
+120.6
 
 Interkantonale Polizeieinsätze zu Gunsten des Bundes
 
@@ -135,18 +152,7 @@ pro eingesetzte Person entschädigt. Der angebrochene Tag wird voll vergütet. S
 2 Auf Pikett gesetzte Einsatzkräfte werden mit einer Tagespauschale von 200 Fran-
 
 ken pro Person und angebrochenem Tag entschädigt.
-4
-
-2
-
-Eingefügt durch Ziff. I der V vom 25. April 2001 (AS 2001 1369). Fassung gemäss Ziff. I
-der V vom 8. Dez. 2006 (AS 2006 5249).
-
-BWIS-Abgeltungsverordnung
-
 Art. 5
-
-120.6
 
 Finanzhilfe an das Schweizerische Polizeiinstitut
 
@@ -164,6 +170,11 @@ Art. 6
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
+
+8
+
+Eingefügt durch Ziff. I der V vom 25. April 2001 (AS 2001 1369). Fassung gemäss Ziff. I
+der V vom 8. Dez. 2006 (AS 2006 5249).
 
 3
 
