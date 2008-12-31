@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Ordonnance du 7 juin 2004 relative au système d'information Ordipro du Département fédéral des affaires étrangères (O Ordipro)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Département fédéral des affaires étrangères
 235.21
 
 (O Ordipro)
-du 7 juin 2004 (Etat le 1er janvier 2008)
+du 7 juin 2004 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données
@@ -257,7 +257,7 @@ f.
 
 la Caisse cantonale de compensation de Genève;
 
-g.13 la Caisse de compensation de Berne.
+g.13 la Caisse de compensation de Berne;
 
 9
 10
@@ -272,7 +272,7 @@ Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l�
 (RS 192.121).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduite par le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte (RS 192.121).
+Introduite par le ch. 6 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte (RS 192.121).
 
 3
 
@@ -280,6 +280,7 @@ Introduite par le ch. 6 de l’annexe à l’O du 7 décembre 2007 sur l’Etat 
 
 Protection des données
 
+h.14 le Service d’analyse et de prévention.
 3 Les services des automobiles et les offices de la circulation routière des cantons ont
 
 un droit d’accès limité au contrôle des véhicules et à la vérification de l’identité des
@@ -301,7 +302,7 @@ Les données sont régulièrement communiquées aux autorités et institutions p
 suivantes, afin qu’elles puissent s’acquitter de tâches légales:
 a.
 
-l’Office fédéral des migrations (ODM)14;
+l’Office fédéral des migrations (ODM)15;
 
 b.
 
@@ -333,21 +334,23 @@ les autorités de la Confédération et des cantons chargées de percevoir la ta
 d’exemption de l’obligation de servir, uniquement pour les citoyens suisses
 âgés de 20 à 30 ans;
 
-h.15 les services chargés de tenir les registres des habitants;
-i.16 la CdC pour l’attribution et la communication du numéro d’assuré AVS.
+h.16 les services chargés de tenir les registres des habitants;
+i.17 la CdC pour l’attribution et la communication du numéro d’assuré AVS.
 Art. 8
 
 Communication des données à des personnes
 
 Les données visées à l’art. 3, let. a à i, m à q et s peuvent être communiquées à des
 personnes morales et physiques qui font état d’un besoin particulier.
-
 14
 15
 16
+17
 
 4
 
+Introduite par le ch. 11 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv.
+2009 (RO 2008 6305).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
@@ -388,7 +391,7 @@ en justifiant de son identité, des renseignements sur les données la concernan
 3 La communication des renseignements demandés peut être refusée, restreinte ou
 
 différée, conformément à l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection
-des données17.
+des données18.
 Art. 11
 
 Droit de rectification
@@ -418,7 +421,7 @@ techniques conformes aux dispositions sur la protection des données.
 3 Tout traitement de données doit être protégé au moyen de profils d’utilisateurs
 
 individuels et de mots de passe.
-17
+18
 
 RS 235.1
 
@@ -480,7 +483,7 @@ données personnelles qu’ils ont traitées.
 
 Système d'information Ordipro du DFAE
 
-Section 518
+Section 519
 
 Dispositions finales
 
@@ -493,18 +496,18 @@ du 21 novembre 2007
 
 Le numéro d’assuré AVS des personnes déjà enregistrées dans Ordipro à la date de
 la première attribution globale et de la communication du numéro d’assuré AVS est
-saisi. La procédure est réglée par les art. 133bis et 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants19.
+saisi. La procédure est réglée par les art. 133bis et 134quater du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants20.
 
-Section 620
+Section 621
 
 Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er juillet 2004.
 
-18
 19
 20
+21
 
 Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
 en vigueur depuis le 1er janv. 2008 (RS 431.021).
@@ -591,12 +594,12 @@ déterminer le statut juridique du Centre en Suisse (RS 0.192.122.972.11).
 
 Protection des données
 
-Annexe 221
+Annexe 222
 (art. 5, al. 4)
 
 Matrice d’accès
 
-21
+22
 
 10
 
