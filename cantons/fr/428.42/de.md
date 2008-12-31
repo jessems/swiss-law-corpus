@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "428.42"
-title: "Reglement über die Verwendung des Fonds für anwendungsorientierte Forschung und Entwicklung der Fachhochschule Freiburg für Technik und Wirtschaft"
+title: "Reglement über die Verwendung des Fonds für anwendungsorientierte Forschung und Entwicklung der Fachhochschule Freiburg für Technik und Wirtschaft --> 432.12.55"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/19997/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4610"
 format: "pdf"
 ---
@@ -28,28 +28,41 @@ Ziel
 Der Fonds für anwendungsorientierte Forschung und Entwicklung (der
 Fonds) der Fachhochschule Freiburg für Technik und Wirtschaft (die FHFTW) dient der Finanzierung von Projekten, die an der Schule im Bereich
 der anwendungsorientierten Forschung und Entwicklung durchgeführt
-werden. Mit den Fondsbeiträgen müssen insbesondere die
+werden.
+Mit
+den
+Fondsbeiträgen
+müssen
+insbesondere
+die
 Lancierungskosten von Projekten der anwendungsorientierten Forschung
 und Entwicklung gedeckt werden können.
 Art. 2
+
 Höchstbetrag
+
 Der Fonds darf über finanzielle Mittel von höchstens 500 000 Franken
 verfügen.
 Art. 3
+
 Verwendung des Fonds
-1 Fondsbeiträge können bewilligt werden, wenn eine der folgenden
+
+1
+
+Fondsbeiträge können bewilligt werden, wenn eine der folgenden
 Bedingungen erfüllt ist:
 a) Das Projekt ist für die Entwicklung der FHF-TW oder einer ihrer
 Schulen von grosser strategischer Bedeutung.
 b) Der finanzielle Beitrag wird benötigt, damit ein Projekt vorbereitet und
 insbesondere bei der Fachhochschule Westschweiz (FH-Westschweiz),
+bei der Kommission für Technologie und Innovation (KTI) oder beim
+
 1
 
 FHF-TW, Fonds für Forschung und Entwicklung – R
 
 428.42
 
-bei der Kommission für Technologie und Innovation (KTI) oder beim
 Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen
 Forschung (SNF) eingegeben werden kann.
 c) Die für das Projekt benötigte Drittfinanzierung kann von keinem
@@ -58,7 +71,6 @@ privaten oder öffentlichen Partner übernommen werden.
 10 000 Franken pro Projekt gewährt werden.
 Art. 4
 Gesuchsunterlagen
-1
 Das Beitragsgesuch für ein Projekt muss die gesamten
 Finanzierungsmöglichkeiten durch Dritte berücksichtigen. Dem Gesuch
 müssen Unterlagen mit folgenden Angaben beigelegt werden:
@@ -70,8 +82,12 @@ e) Liste der erwarteten Resultate und ihrer Eigenschaften;
 f) Liste der am Projekt beteiligten Personen und Partner.
 2 Falls der geforderte Beitrag 20 000 Franken nicht übersteigt, werden nur
 die Unterlagen nach Absatz 1 Bst. a, b, c und e verlangt.
+1
+
 Art. 5
+
 Einreichen der Gesuchsunterlagen
+
 Die Gesuchsunterlagen werden der Präsidentin oder dem Präsidenten des
 Verwaltungsausschusses des Fonds zusammen mit der Stellungnahme der
 betroffenen Schuldirektion eingereicht.
@@ -83,7 +99,7 @@ Verwaltungsausschusses weiter.
 2 Die Unterlagen werden an der Sitzung von der verantwortlichen Person
 des Projekts oder einer anderen, von ihr bezeichneten Person vorgestellt.
 3 Der Verwaltungsausschuss entscheidet innert kurzer Frist über das
-Gesuch und begründet seinen Entscheid. Dieser ist definitiv.
+Gesuch und begründet seinen Entscheid.
 4 Der Entscheid wird der verantwortlichen Person des Projekts über die
 Direktion der betroffenen Schule eröffnet.
 1
@@ -92,13 +108,17 @@ Direktion der betroffenen Schule eröffnet.
 
 FHF-TW, Fonds für Forschung und Entwicklung – R
 
+Art. 7
+
 428.42
 
-Art. 7
 Sitzungen und Abstimmungsverfahren
+
 1 Die Sitzungen des Verwaltungsausschusses werden von der Präsidentin
+
 oder vom Präsidenten nach Bedarf einberufen.
 2 Die Beschlüsse werden mit der Mehrheit der Stimmen der anwesenden
+
 Mitglieder gefasst. Bei Stimmengleichheit hat die Präsidentin oder der
 Präsident den Stichentscheid.
 Art. 8
@@ -111,7 +131,9 @@ Die FHF-TWG unterbreitet dem Finanzinspektorat jeweils am Ende des
 Rechnungsjahres die Fondsbuchhaltung, das gesetzlich vorgeschriebene
 Inventar sowie einen Kurzbericht über den Stand der Projekte.
 Art. 10
+
 Inkrafttreten
+
 Dieses Reglement tritt am 1. Januar 2004 in Kraft.
 
 3
