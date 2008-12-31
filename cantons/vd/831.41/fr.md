@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2521b3e3-706a-43a7-bd4b-b8f839ecca9e/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c3cef5e4-19d2-4267-9c01-f5f4ad8eea28/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "portal-html"
 ---
@@ -149,17 +149,17 @@ décrète
 
 ###### Art. 20 Réclamation[^11]
 
-<sup>1</sup> Tout assuré ou ayant droit peut déposer une réclamation contre une décision des RP portant sur ses droits ou ses obligations. La réclamation doit être écrite, brièvement motivée et adressée aux RP dans les trente jours dès la notification de la décision.
+<sup>1</sup> Tout assuré ou ayant droit peut déposer auprès des RP une réclamation contre une décision portant sur ses droits ou ses obligations.
 
-<sup>2</sup> Après examen, le conseil d'administration notifie à l'intéressé une nouvelle décision motivée et indiquant les voie et délai de recours (art. 21).
+<sup>2</sup> La loi sur la procédure administrative[^12] est applicable.
 
 <sup>3</sup> A défaut de recours, la décision du conseil d'administration est exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^8] .
 
-###### Art. 21 Recours[^12]
+###### Art. 21 Recours[^13]
 
-<sup>1</sup> L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal des assurances contre les décisions du conseil d'administration portant sur leurs droits ou leurs obligations.
+<sup>1</sup> L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal cantonal contre les décisions du conseil d'administration portant sur leurs droits ou leurs obligations.
 
-<sup>2</sup> Le recours s'exerce par acte écrit adressé au Tribunal des assurances dans les trente jours dès la notification de la décision attaquée.
+<sup>2</sup> La loi sur la procédure administrative[^12] est applicable.
 
 # Chapitre VI Dispositions finales
 
@@ -186,8 +186,8 @@ décrète
 [^9]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 [^10]: Loi fédérale du 02.04.1908 sur le contrat d’assurance (RS 221.229.1)
 [^11]: Historique: Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
-[^12]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 21; entrée en vigueur au 01.01.2009)
-[^13]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
-[^14]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^13]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 21; entrée en vigueur au 01.01.2009)
+[^14]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
 [^15]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^16]: Code des obligations du 30 mars 1911, RS 220
