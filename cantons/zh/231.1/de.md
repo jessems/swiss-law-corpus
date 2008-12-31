@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/127589/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ fest, während denen Ehepaare getraut und Partnerschaften beurkundet werden. Das
 oder Beurkundungen von Partnerschaften vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der eidgenössischen
 Zivilstandsverordnung (ZStV)4 und Notbeurkundungen nach Art. 75a
 Abs. 3 ZStV4.
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 1
 
@@ -87,8 +87,7 @@ Stellvertretung
 § 7. 1 Mit Zustimmung des Gemeinderates eines andern Zivilstandskreises kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter dieses Amtes als Stellvertretung ernannt werden.
 2 Sind die Zivilstandsbeamtinnen und Zivilstandsbeamten eines
 Zivilstandsamtes wie auch deren Stellvertretung aus zwingenden
-Gründen während längerer Zeit verhindert, so bezeichnet die kantonale Aufsichtsbehörde nach Anhörung des Gemeinderates eine
-ausserordentliche Stellvertretung.
+Gründen während längerer Zeit verhindert, so bezeichnet die kantonale Aufsichtsbehörde nach Anhörung des Gemeinderates eine ausserordentliche Stellvertretung.
 
 Meldung
 
@@ -139,14 +138,16 @@ Kosten für die zentrale Datenbank nach Massgabe der Bevölkerungszahl der Zivil
 F. Amtstätigkeit
 § 14. 1 Für Zivilstandsfälle, die im Kanton Zürich zu beurkunden Gerichts- und
 Verwaltungssind, sind die Zivilstandsämter in folgender Reihenfolge zuständig:
-entscheide
+entscheide9
 1. das Zivilstandsamt am zürcherischen Wohnsitz einer der beteilig- a. Zuständigkeit
 ten Personen,
-für die Beurkun2. das Zivilstandsamt am zürcherischen Heimatort einer der beteilig- dung
+für die
+2. das Zivilstandsamt am zürcherischen Heimatort einer der beteilig- Beurkundung
+im Allgemeinen
 ten Personen,
 3. das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 3
 
@@ -159,7 +160,14 @@ und ausländische Entscheidungen oder Urkunden gemäss Art. 23 Abs. 1
 ZStV4 werden vom Zivilstandsamt am Heimatort einer der beteiligten
 Personen beurkundet.
 
-b. Mitteilung
+b. Bei
+Bürgerrechtsentlassungen
+
+§ 14 a.8 Wird eine Person nur aus dem Gemeindebürgerrecht
+oder dem Kantonsbürgerrecht entlassen, ist das Zivilstandsamt am
+Sitz der Entlassungsbehörde für die Beurkundung zuständig.
+
+c. Mitteilung9
 
 § 15. 1 Gerichte, Verwaltungsbehörden und weitere Organe teilen
 ihre Entscheidungen dem gemäss § 14 zuständigen Zivilstandsamt mit.
@@ -224,14 +232,15 @@ Sitz des Zivilstandskreises ändern.
 aufgehoben.
 § 23. 1 Neben der vom Bundesrat vorgeschriebenen ereignisbezo- Übergangsgenen Rückerfassung erfolgt eine systematische Rückerfassung und bestimmung
 Überführung von Personendaten in die zentrale Datenbank Infostar.
-2 Die systematische Rückerfassung bezieht sich auf die seit dem
-1. Januar 1988 neu angelegten Familienregisterblätter. Sie ist bis
-31. Dezember 2008 abzuschliessen.
-3 In erster Priorität werden Personendaten auf Grund eines zivilstandsamtlichen Ereignisses oder auf Grund eines Rückerfassungsauftrages aus einem anderen Zivilstandskreis in das neue System übertragen.
+2 Die systematische Rückerfassung ist abzuschliessen9
+a. bis 31. Dezember 2008, soweit sie sich auf die seit dem 1. Januar
+1988 neu angelegten Familienregisterblätter bezieht,
+b. bis 31. Dezember 2012 für alle lebenden Personen.
+3 In erster Priorität werden Personendaten aufgrund eines zivilstandsamtlichen Ereignisses oder aufgrund eines Rückerfassungsauftrages aus einem anderen Zivilstandskreis in das neue System übertragen.
 4 Die Zivilstandsämter erstatten jährlich Bericht an die kantonale
 Aufsichtsbehörde über den Stand der Rückerfassung in ihrem Zivilstandskreis.
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 5
 
@@ -255,6 +264,10 @@ LS 211.17.
 In Kraft seit 1. Januar 2007.
 7 Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696).
 In Kraft seit 1. Januar 2008.
+8 Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661).
+In Kraft seit 1. Januar 2009.
+9 Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In
+Kraft seit 1. Januar 2009.
 2
 
 6
@@ -263,7 +276,7 @@ Kantonale Zivilstandsverordnung (ZVO)
 
 231.1
 
-Anhang
+Anhang9
 (§§ 1 und 21)
 
 Zivilstandskreise im Kanton Zürich
@@ -343,7 +356,7 @@ Regensdorf
 Boppelsen, Buchs, Dällikon, Dänikon,
 Hüttikon, Otelfingen und Regensdorf
 
-1. 1. 08 - 59
+1. 7. 09 - 65
 
 7
 
@@ -381,18 +394,15 @@ Küsnacht
 
 Küsnacht
 
-Erlenbach, Küsnacht und Zumikon
+Erlenbach, Herrliberg, Küsnacht und
+Zumikon
 
 Männedorf
 
 Männedorf
 
-Männedorf und Oetwil a. S.
-
-Meilen-Herrliberg- Meilen
-Uetikon am See
-
-Herrliberg, Meilen und Uetikon a. S.
+Männedorf, Meilen, Oetwil a. S. und
+Uetikon a. S.
 
 Pfäffikon
 
