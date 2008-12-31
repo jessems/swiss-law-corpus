@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50086/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/50087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -1081,6 +1081,13 @@ L'organisation et le financement des comités intercommunaux, l'utilisation du
 fonds d'aide aux fusions et la procédure de fusion sont réglés par un décret
 du Parlement.
 
+5
+
+Une fusion de communes peut intervenir en cours de législature. Avant
+l'entrée en force de la fusion, les communes concernées procèdent aux
+élections des autorités de la nouvelle commune pour la période courant
+jusqu'à la fin de la législature.25)
+
 c) Transfert de
 biens
 
@@ -1127,19 +1134,20 @@ C. Attributions
 Art. 72 1 La commune municipale a toutes les attributions de caractère
 communal qui ne rentrent pas dans le champ d'activité d'une autre commune
 en vertu des dispositions légales.
+
+18
+
+190.11
+
 2
 
 Elle décide selon sa libre appréciation, dans les limites de ses possibilités, si
 elle entend assumer de nouvelles attributions qui sont d'intérêt public et qui ne
 lui sont pas déférées par l'Etat.
-
 3
 
 Elle collabore dans la mesure prévue par les lois à l'exécution des
 attributions de la Confédération et du Canton.
-18
-
-190.11
 4
 
 Les prescriptions concernant les sections de communes et les syndicats de
@@ -1177,29 +1185,30 @@ a)
 
 b)
 
-c)
-
-l'élection du président des assemblées communales, du président et
-des autres membres du conseil communal et, si le règlement a institué
-un conseil général, des membres de cette autorité;
+l'élection du président des assemblées communales, du président et des
+autres membres du conseil communal et, si le règlement a institué un
+conseil général, des membres de cette autorité;
 l'adoption et la modification :
 aa) du règlement d'organisation;
-bb) du régime de base des constructions (règlement des constructions et
-plan des zones), sous réserve de dispositions spéciales de la
+bb) du régime de base des constructions (règlement des constructions
+et plan des zones), sous réserve de dispositions spéciales de la
 législation sur les constructions;
+
+19
+
+190.11
 cc) des règlements concernant les impôts communaux extraordinaires et
 les charges préférentielles (contributions des propriétaires fonciers);
 dd) des autres règlements, à moins que le règlement d'organisation n'en
 attribue expressément l'adoption et la modification au conseil général
 ou au conseil communal;
+c)
 l'avis, prévu à l'article 112, alinéa 1, de la Constitution cantonale, à
 donner concernant la réunion de la commune à une autre et la
 modification de sa circonscription;
-
-19
-
-190.11
-d)18) l'affiliation de la commune à un syndicat de communes et la modification
+18)
+d)
+l'affiliation de la commune à un syndicat de communes et la modification
 des dispositions réglementaires du syndicat de communes concernant
 son but et les compétences financières des communes membres;
 e)
@@ -1248,18 +1257,19 @@ autres semblables, ainsi que l'octroi de prêts ne représentant pas un
 placement sûr;
 g)
 l'ouverture ou l'abandon de procès ou l'appel à un tribunal arbitral.
-h)19) les modifications de dispositions réglementaires des syndicats auxquels
+19)
+les modifications de dispositions réglementaires des syndicats auxquels
+h)
 appartient la commune ne portant ni sur le but du syndicat ni sur les
 compétences financières de la commune.
-2
-
-Demeurent réservées les prescriptions d'autres lois relatives à la
-compétence.
 
 20
 
 190.11
+2
 
+Demeurent réservées les prescriptions d'autres lois relatives à la
+compétence.
 D. Cas d'urgence
 
 Art. 76 Si un cas de force majeure (guerre, catastrophe naturelle, épidémie
@@ -1314,7 +1324,6 @@ communiquée au Service des communes avec l'état des objets à traiter.
 4
 
 La convocation d'urgence n'est pas admise pour les scrutins.
-
 21
 
 190.11
@@ -2083,6 +2092,8 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1e
 24)
 Introduit par le ch. Vll de la loi du 22 novembre 2006 modifiant les actes législatifs liés à la
 réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+25)
+Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1er janvier 2009
 13)
 
 34
