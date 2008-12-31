@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "546.100"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "1984-01-01"
-source: "https://www.lexfind.ch/tolv/85363/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/85365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17343"
 format: "pdf-layout"
 ---
@@ -93,13 +93,13 @@ Von der Hundesteuer befreit sind die Halter von ausgebildeten Armee-, Lawinen-, 
 
 <sup>2</sup> Personen, die wiederholt wegen Übertretung der Vorschriften dieses Gesetzes oder wegen Missachtung von Anordnungen oder Verfügungen des Gemeinderates bestraft worden sind, kann der Gemeinderat ungeachtet der Strafbarkeit die Hundehaltung auf bestimmte oder unbestimmte Zeit verbieten.
 
-###### § 11 Generelle Anordnungen des Gemeinderats
+###### § 11[^3] Generelle Anordnungen des Gemeinderats
 
 <sup>1</sup> Der Gemeinderat kann zum Schutz von Personen und Sachen gegen Beeinträchtigung oder Gefährdung durch Hunde örtlich begrenzte Verbote und Gebote erlassen und auf deren Missachtung Strafe androhen.
 
 <sup>2</sup> Solche Anordnungen sind im Amtsblatt und in den örtlichen Publikationsorganen zu veröffentlichen.
 
-<sup>3</sup> Wer ein Interesse dartut, kann dagegen innert 20 Tagen seit der Veröffentlichung Einsprache an den Gemeinderat und gegen dessen Entscheid Beschwerde an den Regierungsrat erheben, der endgültig entscheidet.
+<sup>3</sup> Wer ein Interesse dartut, kann dagegen innert 20 Tagen seit der Veröffentlichung Einsprache an den Gemeinderat und gegen dessen Entscheid Beschwerde an den Regierungsrat erheben.
 
 ###### § 12 Strafbestimmungen
 
@@ -113,7 +113,7 @@ Verfügungen des Gemeinderates sind nach Massgabe der Verordnung über die Verwa
 
 ###### § 14 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über das Halten von Hunden vom 16. Februar 1967 aufgehoben.[^3]
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über das Halten von Hunden vom 16. Februar 1967 aufgehoben.[^4]
 
 ###### § 15 Volksabstimmung, Inkrafttreten
 
@@ -121,8 +121,10 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über das Halten von Hunde
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat ist mit dem Vollzug beauftragt; er bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>3</sup> Der Regierungsrat ist mit dem Vollzug beauftragt; er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
 
-[^1]: GS 17-445.
+[^1]: GS 17-445 mit Änderung vom 24. Oktober 2007 (VRP, GS 21-148g).
 [^2]: Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 862 Ja gegen 9 158 Nein (Abl 1983 1062). Inkraftsetzung auf den 1. Januar 1984 (Abl 1983 1146).
-[^3]: GS 15-374.
+[^3]: Abs. 3 in der Fassung vom 24. Oktober 2007.
+[^4]: GS 15-374.
+[^5]: 1. Januar 1984 (Abl 1983 1146. Änderung vom 24. Oktober 2007 ist am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
