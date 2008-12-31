@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2008-08-15"
-source: "https://www.lexfind.ch/tolv/60437/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/60439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-15 août 2008
+1er janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -99,34 +99,35 @@ Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 152.100.0
 2. Département de Art. 53) Le Département de la santé et des affaires sociales (DSAS) assume
 la santé et des
-les tâches dévolues à l'Etat dans les domaines de la santé publique, de l'action
+les tâches dévolues à l’Etat dans les domaines de la santé publique, de l’action
 affaires sociales
 
-sociale, de l'assurance-maladie, des mineurs et des tutelles, ainsi que dans
-ceux relatifs aux services médico-psychologiques pour enfants et adolescents
-et aux établissements spécialisés.
+sociale, de l’assurance-maladie, des mineurs et des tutelles, ainsi que dans
+celui relatif aux établissements spécialisés.
 
-3. Département de Art. 6 Le Département de la gestion du territoire (DGT) assume les tâches
+3. Département de Art. 64) Le Département de la gestion du territoire (DGT) assume les tâches
 la gestion du
-dévolues à l'Etat dans les domaines des transports et communications, des
+dévolues à l’Etat dans les domaines du développement durable, des transports
 territoire
 
-travaux publics, de l'énergie, de l'aménagement du territoire, de la protection
-de l'environnement, de la nature, des forêts, de la faune ainsi que dans ceux
-relatifs au cadastre, au registre foncier, aux automobiles, à la navigation, aux
+et communications, des travaux publics, de l’énergie, de l’aménagement du
+territoire, de la protection de l’environnement, de la nature, des forêts, de la
+faune, ainsi que dans ceux relatifs au cadastre, au registre foncier, aux
 bâtiments et au logement.
 
-4. Département de Art. 74)
+4. Département de Art. 75)
 l'économie
 
-Le Département de l'économie (DEC) assume les tâches dévolues à
-l'Etat dans les domaines du développement et de la promotion de l'économie
-et du tourisme, de la statistique, de l'emploi et de la lutte contre le chômage, de
-l'intégration professionnelle, du séjour et de l'établissement des étrangers et de
-leur intégration, de la police du commerce, de la protection des travailleurs,
-des assurances sociales fédérales (AVS, AI et APG), ainsi que dans ceux
-relatifs à l'agriculture, à la viticulture, à l'approvisionnement économique, à la
-consommation, à la médecine vétérinaire, aux poursuites et faillites et au
+Le Département de l’économie (DEC) assume les tâches dévolues à
+l’Etat dans le domaine du développement et de la promotion de l’économie et
+du tourisme, de la politique régionale et des affaires extérieures, de la
+statistique, de l’emploi et de la lutte contre le chômage, de l’intégration
+professionnelle, des migrations, de l’intégration des étrangers et de la
+prévention du racisme, de la police du commerce et des établissements
+publics, de la protection des travailleurs, des assurances sociales fédérales
+AVS, AI, et APG, des allocations familiales, ainsi que dans ceux relatifs à
+l’agriculture, à la viticulture, à l’approvisionnement économique, à la
+consommation, aux affaires vétérinaires, aux poursuites et faillites et au
 registre du commerce.
 
 5. Département de Art. 8 Le Département de l'éducation, de la culture et des sports (DECS)
@@ -163,7 +164,7 @@ l'objet d'une annexe au présent arrêté.
 Abrogation
 
 Art. 12 L'arrêté fixant les attributions et l'organisation des départements et de
-la chancellerie, du 13 mai 19975), est abrogé.
+la chancellerie, du 13 mai 19976), est abrogé.
 
 Entrée en vigueur
 
@@ -177,23 +178,26 @@ Le présent arrêté entre en vigueur le 31 mai 2005.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
 3)
 4)
 5)
+6)
 
 2
 
-Teneur selon A du 6 juin 2005 (FO 2005 N° 43)
-Teneur selon A du 6 juin 2005 (FO 2005 N° 43)
+Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 22 décembre 2008 (F0 2008 N° 58)
+Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (F0 2008 N° 58)
 FO 1997 N° 36
 
 152.100.0
 ANNEXE
+(article premier)
 NOUVELLE STRUCTURE DE L'ADMINISTRATION CANTONALE
-DÈS LE 31 MAI 20056)
+DÈS LE 31 MAI 20057)
 (loi portant révision de la loi sur l'organisation du Conseil d'Etat
 et de l'administration cantonale, du 25 janvier 2005)
+
 Composition des départements et de la chancellerie
 Département de la justice, de la sécurité et des finances (DJSF)
 Secrétariat général
@@ -237,10 +241,10 @@ Bureau de gestion des bases de données
 Administration de la Caisse de pensions de l'Etat de Neuchâtel
 Service de la gérance des immeubles
 Service des communes
-6)
+7)
 
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94), A du 5 mars 2008 (FO 2008 N° 16)
-et A du 13 août 2008 (FO 2008 N° 39)
+Teneur selon A du 13 août 2008 (FO 2008 N° 39), A du 12 novembre 2008 (FO 2008 N° 52)
+et A du 22 décembre 2008 (FO 2008 N° 58)
 
 3
 
@@ -248,11 +252,10 @@ et A du 13 août 2008 (FO 2008 N° 39)
 Département de la santé et des affaires sociales (DSAS)
 Secrétariat général
 Service de la santé publique
-Service médico-psychologique pour enfants et adolescents
-Hôpital psychiatrique cantonal de Perreux sur Boudry
 Service de l'action sociale
 Office de l'aide sociale
 Office de recouvrement et d'avances des contributions d'entretien
+Office des bourses
 Service de l'assurance-maladie
 Service des mineurs et des tutelles
 Office des mineurs de Neuchâtel
@@ -266,12 +269,11 @@ Secrétariat général
 Office des transports
 Office du logement
 Service des ponts et chaussées
-Services généraux
 Office des routes cantonales
 Office de construction de la route nationale 5
 Office de l'entretien
-Section électromécanique
-Bureau de l'économie des eaux
+Office des ressources générales (OREG)
+Laboratoire d’Etudes et d’Analyses Routières (LEAR)
 Bureau des affaires juridiques et des acquisitions de terrains
 Service de la protection de l'environnement
 Service de l'énergie
@@ -279,94 +281,84 @@ Service de l'aménagement du territoire
 Service de la géomatique et du registre foncier
 Office du registre foncier de l'arrondissement des Montagnes et du Val-de-Ruz
 Office du registre foncier de l'arrondissement du Littoral et du Val-de-Travers
-Service des forêts
-Office de la conservation de la nature
-Service de la faune
+Service de la faune, des forêts et de la nature (SFFN)
 Service des bâtiments
-Service des automobiles et de la navigation
 
 Département de l'économie (DEC)
 Secrétariat général
-Office des affaires extérieures
-Service de la promotion économique
-Office de l'économie et du tourisme
-Office de la statistique
-Office des vins et des produits du terroir
-Développement économique du canton de Neuchâtel (DEN) Sàrl
-Observatoire cantonal
-Service des poursuites et faillites et du registre du commerce
-Office des poursuites du Littoral et du Val-de-Travers
+Service de l'économie
+Office du développement économique et régional
+Office de la promotion économique
+Office du commerce
+Office cantonal de la statistique
+Office du registre du commerce
+Service des poursuites et faillites
+Office des poursuites
+Office des faillites
+Evologia
+Tourisme neuchâtelois
+Réseau urbain neuchâtelois
+Service de l'emploi
+Direction de la formation
+Direction juridique
+Office des emplois temporaires
 
 4
 
 152.100.0
-Office des poursuites des Montagnes et du Val-de-Ruz
-Office des faillites
-Office du registre du commerce
-Service du commerce et des patentes
-Site de Cernier
-Service de l'emploi
-Direction de la formation
-Direction juridique
-ORP du Littoral neuchâtelois
-ORP des Montagnes neuchâteloises
-Office des emplois temporaires
-Office de surveillance
+Office régional de placement du Littoral neuchâtelois
+Office régional de placement des Montagnes neuchâteloises
+Office de surveillance, d'inspection et de la santé au travail
 Office de conciliation en matière de conflits du travail
-Service de l'inspection et de la santé au travail
+Office de développement, d’analyses et de projets
 Centre neuchâtelois d'intégration professionnelle (CNIP)
-Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC)
-Fondation neuchâteloise de secours aux chômeurs
+Caisse cantonale neuchâteloise d'assurance-chômage
 Caisse cantonale neuchâteloise de compensation
 Office de l'assurance-invalidité
-Service de l'économie agricole
-Office des améliorations foncières
+Service de l'agriculture
 Office de l'approvisionnement économique du pays
-Office du bétail
-Office du droit foncier
+Office des améliorations foncières
 Office de l'équipement agricole
 Office des paiements directs
 Office phytosanitaire
-Service de la viticulture et station d'essais viticoles
-Service de la consommation
-Office de vérification en métrologie
-Service vétérinaire
-Service des étrangers
-Section séjour et établissement
-Section main-d'œuvre
-Service de l'asile et des réfugiés
-Office d'accueil des requérants d'asile
-Office de la procédure d'asile
-Bureau du délégué aux étrangers
+Office des vins et des produits du terroir
+Station viticole et encavage de l'Etat
+Service de la consommation et des affaires vétérinaires
+Service des migrations
+Office du séjour et de l'établissement
+Office de la main-d'œuvre
+Office social de l'asile
+Direction juridique
+Service de la cohésion multiculturelle
 
 Département de l'éducation, de la culture et des sports (DECS)
 Secrétariat général
 Caisse de remplacement
-Office de la statistique et de l'informatique scolaires
 Centre d'accompagnement et de prévention pour les professionnels des
 établissements scolaires (CAPPES)
-Office des bourses
-Office cantonal d'orientation scolaire et professionnelle (OCOSP)
-OROSP du Littoral neuchâtelois
-OROSP des Montagnes neuchâteloises
 Service de l'enseignement obligatoire
+Office de l’enseignement spécialisé
+Bureau de l’informatique scolaire
 Centre de psychomotricité
-Service de la formation professionnelle
-Service de la formation universitaire
+Service de la formation professionnelle et des lycées
+Bureau des lycées académiques neuchâtelois
+Service des hautes écoles et de la recherche
+Service de l’orientation scolaire et professionnelle
+Office régional de l’orientation scolaire et professionnelle du Littoral neuchâtelois
+Office régional de l’orientation scolaire et professionnelle des Montagnes
+neuchâteloises
 Service des sports
-
-5
-
-152.100.0
 Service des affaires culturelles
-Service de la protection des monuments et des sites
-Service et musée d'archéologie
-Service des archives de l'Etat de Neuchâtel
+Office de la protection des monuments et des sites
+Office et Musée d'archéologie
+Office des archives de l'Etat
+Conservatoire de musique neuchâtelois
 
 Chancellerie d'Etat
 Secrétariat général
 Service du Grand Conseil
-Service de l'économat et du matériel scolaire
-Service de l'inspection des finances
+Service du matériel et des imprimés
 
-6
+Contrôle cantonal des finances
+Préposé cantonal à la gestion de l’information
+5
