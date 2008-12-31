@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.36"
 title: "LOI sur le recouvrement et les avances sur pensions alimentaires"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/95914/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18944"
 format: "pdf"
 ---
 
-Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.01.2007 (en vigueur)
+Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur le recouvrement et les avances sur pensions alimentaires
@@ -139,9 +139,14 @@ Poursuites pénales 1
 1
 Les autorités ayant qualité pour porter plainte pour violation d'une obligation d'entretien en vertu de l'article 217 du Code
 pénal Asont :
-a. le service en charge de la prévoyance et de l'aide sociale;
-b. les autorités de tutelle et le tuteur général;
-c. le service en charge de la protection de la jeunesse.
+a.
+b.
+c.
+
+le service en charge de la prévoyance et de l'aide sociale ;
+les autorités de tutelle et le tuteur général ;
+le service en charge de la protection de la jeunesse.
+
 Art. 12
 Obligation de renseigner
 1
@@ -191,15 +196,15 @@ Obligation de renseigner des autorités
 1
 Les autorités administratives cantonales, régionales et communales fournissent gratuitement au service les renseignements
 et pièces nécessaires à l'application de la présente loi.
-2
-
-Le service fournit aussi gratuitement aux autorités cantonales, régionales et communales des renseignements utiles à
-l'ouverture d'un dossier servant à octroyer une aide financière complémentaire à la sienne.
 
 Pensions alimentaires, insolvabilité
 
 850.36
 
+2
+
+Le service fournit aussi gratuitement aux autorités cantonales, régionales et communales des renseignements utiles à
+l'ouverture d'un dossier servant à octroyer une aide financière complémentaire à la sienne.
 Art. 16
 Collaboration intercantonale et internationale
 1
@@ -211,7 +216,7 @@ Evaluation
 Les effets de la présente loi sont évalués périodiquement.
 2
 
-Le service cantonal de recherche et d'information statistiques (SCRIS) est chargé, en collaboration avec le département,
+Le service cantonal de recherche et d'information statistiques (SCRIS) Aest chargé, en collaboration avec le département,
 de définir, rassembler, traiter et analyser les données collectées par le département.
 
 Chapitre V
@@ -229,10 +234,10 @@ Chapitre VI
 Recours
 
 Art. 19
-Recours
+Procédure 3
 1
-Les décisions du service sont notifiées par écrit aux personnes concernées. Elles sont motivées et indiquent les voies de
-droit, en particulier l'autorité de recours et le délai de recours, qui est fixé à 30 jours dès la notification.
+La loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux
+recours contre dites décisions.
 
 Chapitre VII
 
@@ -250,7 +255,7 @@ Tableau des modifications ( LRAPA )
 850.36
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2013
 
 Loi sur le recouvrement et les avances sur pensions
 alimentaires (LRAPA)
@@ -290,44 +295,58 @@ Art.
 Alinéa(s)
 1
 
-850.36-02
-
 1er débat :
 2ème débat :
 20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
 En vigueur le
-
-modif. en
 
 Etat
 Modification
 
 (RA/FAO 26.12.2006)
 
-historique article
+850.36-02
+
+modif. en
+
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
+Art.
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
-Art.
-1
 
 Alinéa(s)
 
 850.36-03
 
-En vigueur le
-
 modif. en
 
-Etat
-Modification
-
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -336,13 +355,60 @@ Art.
 
 Alinéa(s)
 
+850.36-04
+
 En vigueur le
-Inconnue
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 23.11.2010)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 19.06.2012)
+
+bloc le 09.11.2010
+Actes liés
+Art.
+9a
+
+Alinéa(s)
+
+850.36-05
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+
+(RA/FAO 26.06.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 29.05.2012
+Actes liés
+Art.
+11b
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (LRAPA)
 
@@ -370,6 +436,12 @@ lien vers article
 Comm. A : Règlement du 30.11.2005 d'application de la loi du 10.02.2004 sur le recouvrement et les
 avances sur pensions alimentaires ( RSV 850.36.1)
 
+Art. 9a
+
+lien vers article
+
+Comm. A : Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires ( RSV 850.36)
+
 Art. 11
 
 lien vers article
@@ -390,8 +462,21 @@ lien vers article
 Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 
+Art. 17
+
+lien vers article
+
+Comm. A : Actuellement Statistique Vaud, entité stratégique rattachée au Département des ﬁnances et
+des relations extérieures
+
 Art. 18
 
 lien vers article
 
 Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
+
+Art. 19
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
