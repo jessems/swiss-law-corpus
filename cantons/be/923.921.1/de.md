@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.921.1"
 title: "Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/242583/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/255572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19540"
 format: "pdf"
 ---
@@ -15,40 +15,173 @@ format: "pdf"
 
 Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die
 Fischerei in den Grenzgewässern der Aare
-vom 22.09.1995 (Stand 01.01.1996)
+vom 04.11.2008 (Stand 01.01.2009)
 
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes 1) in
-der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
-Die von der Volkswirtschaftsdirektion des Kantons Bern in Anwendung von Artikel 67 Absatz 3 des Fischereigesetzes2) und Artikel 3 Absatz 2 der Verordnung über die Fischerei (FiV)3) abgeschlossene Vereinbarung ersetzt die
-gleichnamige Vereinbarung vom 6. November 1973 per 1.1.1996.
-Sie wird in Anwendung von Artikel 3 Absatz 3 FiV im Anhang IV.2 der Direktionsverordnung über die Fischerei (FiDV; BAG 95-119)4) wiedergegeben und
-kann mit dieser bei folgender Stelle bezogen werden:
-Fischereiinspektorat des Kantons Bern
-Schwand 17
-3110 Münsingen
+Der Kanton Solothurn, handelnd durch den Regierungsrat, und der Kanton
+Bern, handelnd durch die Volkswirtschaftsdirektion,
+gestützt auf Artikel 48 der Bundesverfassung vom 18. April 1999 1), Artikel 24
+des Bundesgesetzes über die Fischerei vom 21. Juni 1991 (BFG) 2), § 21 Absatz 2 des solothurnischen Fischereigesetzes vom 12. März 2008 (FiG) 3), Artikel 67 Absatz 3 des bernischen Fischereigesetzes vom 21. Juni 1995 (FiG) 4)
+und auf Artikel 3 Absatz 2 der bernischen Fischereiverordnung vom 20. September 1995 (FiV)5),
+schliessen folgende Vereinbarung:
 
+1 Gegenstand und Geltungsbereich
+Art. 1
+1
+Diese Vereinbarung regelt die Ausübung der Fischerei und Bewirtschaftungsmassnahmen in der Aare, soweit sie die Grenze zwischen den Kantonen Bern
+und Solothurn bildet (von Niederholz unterhalb Büren a/A. bis zur Hagmatten
+bei Leuzigen und von unterhalb des Elektrizitätswerks bei Ober-Wynau bis zur
+Einmündung der Murg in die Aare).
+
+2 Ausübung der Fischerei
+Art. 2
+1
+Die Ausübung der Fischerei im Gewässer der Aare steht den Berechtigten
+beider Kantone gleichermassen offen.
+Art. 3
+1
+Die Fangmindestmasse und Schonzeiten betragen:
 1)
 
-BSG 103.1
-BSG 923.11
+SR 101
+SR 923.0
 3)
-BSG 923.111
+BGS 625.11
 4)
-BSG 923.111.1
+BSG 923.11
+5)
+BSG 923.111
 * Änderungstabellen am Schluss des Erlasses
-96-8
+25-061
 2)
 
 923.921.1
 
 2
 
+Fischart
+
+Fangmindestmass
+
+Schonzeit
+
+Bachforelle
+
+28 cm
+
+01.10 .-15.03.
+
+Äsche
+
+36 cm
+
+01.01.-15.05.
+
+Hecht
+
+45 cm
+
+01.03.-30.04.
+
+Flussbarsch (Egli)
+
+kein
+
+keine
+
+Felchen
+
+25 cm
+
+01.11.-31.12.
+
+Art. 4
+1
+Die Fangzahlbeschränkungen betragen:
+Fischart
+
+Pro Tag
+
+Forellen
+
+6 Stk.
+
+Äsche
+
+2 Stk.
+
+Hecht
+
+5 Stk.
+
+Flussbarsch (Egli)
+
+50 Stk.
+
+Felchen
+
+25 Stk.
+
+Art. 5
+1
+Für Fischereiberechtigte beider Kantone bestehen für die Fischereiausübung
+keine tageszeitlichen Beschränkungen.
+Art. 6
+1
+Sofern in dieser Vereinbarung nichts Besonderes festgelegt ist, gelten für Inhaber und Inhaberinnen einer bernischen Fischereiberechtigung die bernischen Vorschriften und für Besitzer und Besitzerinnen einer solothurnischen Fischereiberechtigung die solothurnischen Vorschriften, unbekümmert darum, ob
+die Fischerei auf dem Gebiet des einen oder andern Kantons ausgeübt wird.
+
+3 Bewirtschaftungsmassnahmen und Schongebiete
+Art. 7
+1
+Die Fischereiverwaltungen beider Kantone können gemeinsam Bewirtschaftungsmassnahmen und Schongebiete festlegen.
+
+3
+
+923.921.1
+
+4 Fischereiaufsicht
+Art. 8
+1
+Die Aufsichtsorgane beider Kantone üben die Aufsicht über die Gesamtheit
+der unter die Bestimmungen dieser Vereinbarung fallenden Gewässer aus.
+
+5 Schlussbestimmungen
+Art. 9
+1
+Diese Vereinbarung ersetzt diejenige zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare vom 19. / 22.
+September 1995.
+Art. 10
+1
+Diese Vereinbarung tritt am 1. Januar 2009 in Kraft.
+Art. 11
+1
+Diese Vereinbarung kann von jedem Vertragspartner mindestens 6 Monate
+zum Voraus auf das Ende eines Kalenderjahres durch schriftliche Erklärung
+gekündigt werden.
+
+Solothurn, 27. Oktober 2008 / Bern, 4. November 2008
+Landammann
+E. Gassler
+Der Staatsschreiber
+A. Eng
+
+Frau
+
+Der Volkswirtschaftsdirektor
+A. Rickenbacher
+
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 16. Dezember 2008
+
+923.921.1
+
+4
+
 Änderungstabelle - nach Beschluss
 Beschluss
-22.09.1995
+04.11.2008
 
 Inkrafttreten
-01.01.1996
+01.01.2009
 
 Element
 Erlass
@@ -57,9 +190,9 @@ Erlass
 Erstfassung
 
 BAG-Fundstelle
-96-8
+25-061
 
-3
+5
 
 923.921.1
 
@@ -68,13 +201,13 @@ Element
 Erlass
 
 Beschluss
-22.09.1995
+04.11.2008
 
 Inkrafttreten
-01.01.1996
+01.01.2009
 
 Änderung
 Erstfassung
 
 BAG-Fundstelle
-96-8
+25-061
