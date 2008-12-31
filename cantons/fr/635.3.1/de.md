@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.3.1"
 title: "Gesetz betreffend besondere Besteuerung der Immobilien von Gesellschaften, Vereinen und Stiftungen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/18493/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4326"
 format: "pdf"
 ---
@@ -26,25 +26,25 @@ Art. 1
 I. Im Allgemeinen
 Unterstellung
 1 Die Aktiengesellschaften, Gesellschaften mit beschränkter Haftung,
-Kommanditaktiengesellschaften, Genossenschaften, Vereine und im
-allgemeinen alle Personenverbindungen, die das Recht der Persönlichkeit
-besitzen, ferner die Stiftungen, sind einer jährlichen, verhältnismässigen
-Steuer unterworfen, nach Massgabe des Steuerwertes der Immobilien, die
-am 1. Januar des Steuerjahres in ihrem Eigentum stehen.
+Kommanditaktiengesellschaften, Genossenschaften, Vereine, kollektiven
+Kapitalanlagen mit direktem Grundbesitz, Investmentgesellschaften mit
+festem Kapital und im allgemeinen alle Personenverbindungen, die das
+Recht der Persönlichkeit besitzen, ferner die Stiftungen, sind einer
+jährlichen, verhältnismässigen Steuer unterworfen, nach Massgabe des
+Steuerwertes der Immobilien, die am 1. Januar des Steuerjahres in ihrem
+Eigentum stehen.
 2 Von dieser Steuer sind ausgenommen: Immobilien oder Teile von
 solchen, die sie zum Betrieb ihres Geschäftes oder Gewerbes oder für die
 Unterbringung ihres Personals benützen.
 Art. 2
 Ausnahmen und Befreiungen
-1 Sind ausgenommen: die öffentlich-rechtlichen Körperschaften, die
+Sind ausgenommen: die öffentlich-rechtlichen Körperschaften, die
 kirchlichen Stiftungen, die Vereine und Stiftungen, die ausschliesslich
 einen religiösen oder wohltätigen Zweck verfolgen, die als gemeinnütziger
 Natur erklärten Körperschaften und Stiftungen, die entweder im Kanton
 ihren Sitz haben oder in einem Kanton, der Gegenrecht zusichert.
 2 Der Staatsrat befindet über die Ausnahmen.
-3 Die Vereine, Stiftungen und Genossenschaften, die Liegenschaften
-besitzen, jedoch keine andere Gewinnverteilung irgendwelcher Art
-vornehmen, ausser in Form einer Mietzinsermässigung oder einer den vom
+1
 
 1
 
@@ -52,6 +52,11 @@ Besteuerung der Immobilien von Gesellschaften und Stiftungen – G
 
 635.3.1
 
+3
+
+Die Vereine, Stiftungen und Genossenschaften, die Liegenschaften
+besitzen, jedoch keine andere Gewinnverteilung irgendwelcher Art
+vornehmen, ausser in Form einer Mietzinsermässigung oder einer den vom
 Staatsrat festgesetzten Satz nicht übersteigenden Dividende, sind für das
 laufende Jahr von der Steuer befreit.
 4 Die mit Rechtspersönlichkeit ausgestatteten Vorsorgeeinrichtungen des
@@ -87,10 +92,6 @@ Verrechnungssteuer auf Dividenden oder Zinsen erhalten haben oder
 erhalten können.
 2 Die in Artikel 4 erwähnten Stiftungen werden von der Steuer befreit,
 wenn sie ein Namensverzeichnis der Genussberechtigten einreichen.
-3 Die gemäss Artikel 4 während einer jährlichen Steuerperiode bezogene
-Steuer kann den Vereinen vor Ablauf der laufenden jährlichen
-Steuerperiode zurückerstattet werden, wenn sie die in Artikel 5 Abs. 1 Bst.
-b vorgesehene Bedingung erfüllen.
 
 2
 
@@ -98,6 +99,11 @@ Besteuerung der Immobilien von Gesellschaften und Stiftungen – G
 
 635.3.1
 
+3 Die gemäss Artikel 4 während einer jährlichen Steuerperiode bezogene
+
+Steuer kann den Vereinen vor Ablauf der laufenden jährlichen
+Steuerperiode zurückerstattet werden, wenn sie die in Artikel 5 Abs. 1 Bst.
+b vorgesehene Bedingung erfüllen.
 Art. 6
 
 III. Gemeinsame Bestimmungen
@@ -134,15 +140,20 @@ Art. 12
 Es werden aufgehoben:
 – das Gesetz vom 17. November 1933 betreffend besondere Besteuerung
 der Liegenschaft von Gesellschaften und Stiftungen;
-– das Gesetz vom 18. November 1941 zur Anpassung des Gesetzes vom
-17. November 1933 an das neue OR.
-Art. 13
-Der Staatsrat ist mit der Ausführung dieses Gesetzes, das am 1. Januar
-1958 in Kraft tritt, beauftragt.
+
 3
 
 Besteuerung der Immobilien von Gesellschaften und Stiftungen – G
 
+–
+
 635.3.1
+
+das Gesetz vom 18. November 1941 zur Anpassung des Gesetzes vom
+17. November 1933 an das neue OR.
+
+Art. 13
+Der Staatsrat ist mit der Ausführung dieses Gesetzes, das am 1. Januar
+1958 in Kraft tritt, beauftragt.
 
 4
