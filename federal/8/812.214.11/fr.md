@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er août 2008)
+du 9 novembre 2001 (Etat le 1er janvier 2009)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -34,8 +34,8 @@ Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
 Pharmacopoea Europaea, 6e édition (Ph. Eur. 6), de mars 20067, supplément
-6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la Pharmacopoea Europaea de mars 20077 et la modification urgente des monographies Heparinum calcicum et Heparinum natricum à la Pharmacopoea
-Europaea de juillet 20088;
+6.1 à la Pharmacopoea Europaea de mars 20077, supplément 6.2 à la Pharmacopoea Europaea de mars 20077, la modification urgente des monographies Heparinum calcicum et Heparinum natricum à la Pharmacopoea Europaea de juillet 20088 et supplément 6.3 à la Pharmacopoea Europaea de mars
+20077;
 
 RO 2001 3008
 1
@@ -63,8 +63,9 @@ de la version allemande, les épreuves des textes en langue allemande peuvent ê
 obtenues auprès de la division Pharmacopée de Swissmedic, Institut suisse des produits
 thérapeutiques.
 8
-Les textes intégraux peuvent être obtenus auprès de la division Pharmacopée de Swissmedic, Institut suisse des produits thérapeutiques, ou téléchargés à l’adresse
-http://www.swissmedic.ch
+Les textes intégraux peuvent être obtenus auprès de la division Pharmacopée de
+Swissmedic, Institut suisse des produits thérapeutiques, ou téléchargés à l’adresse
+http://www.swissmedic.ch.
 
 1
 
@@ -73,7 +74,8 @@ b.
 
 Substances thérapeutiques
 
-Pharmacopoea Helvetica, 10e édition (Ph. Helv. 10), de mai 20069 et supplément 10.1 à la Pharmacopoea Helvetica de juin 20079.
+Pharmacopoea Helvetica, 10e édition (Ph. Helv. 10), de mai 20069, supplément 10.1 à la Pharmacopoea Helvetica de juin 20079 et supplément 10.2 à
+la Pharmacopoea Helvetica de septembre 20089.
 
 Art. 1a10
 
