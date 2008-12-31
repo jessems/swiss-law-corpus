@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "836.11"
 title: "LOI réglant le paiement des allocations familiales et encourageant d'autres mesures de prévoyance sociale dans l'agriculture et la viticulture (Charte sociale agricole)"
 lang: "fr"
-version: "1991-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7b69cf11-c3cf-4e69-aa5c-85e991ce3c33/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1f50c7db-2281-4a28-85c1-ba69fc0222d4/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20261"
 format: "portal-html"
 ---
@@ -74,7 +74,7 @@ décrète
 
 <sup>2</sup> Le montant de la contribution est arrêté pour chaque affilié d'après ses déclarations ou d'office à défaut de telles déclarations.
 
-<sup>3</sup> Les bordereaux sont établis par le directeur de la Caisse générale. Ils peuvent faire l'objet, dans un délai de trente jours, d'un recours au conseil d'administration qui tranche en dernier ressort. Les bordereaux définitifs ont force exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite.
+<sup>3</sup> Les bordereaux sont établis par le directeur de la Caisse générale. Ils peuvent faire l'objet d'un recours au conseil d'administration. La loi sur la procédure administrative est applicable. Les bordereaux définitifs ont force exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite pour dettes et la faillite.
 
 ###### Art. 8 Cotisation d'assurance sociale professionnelle[^8]
 
