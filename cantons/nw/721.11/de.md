@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.11"
 title: "Vollzugsverordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/64441/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/64444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12351"
 format: "pdf"
 ---
@@ -193,12 +193,12 @@ Elektrische und elektronische Geräte
 Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über die Rückgabe, die Rücknahme und die
 Entsorgung elektrischer und elektronischer Geräte (VREG) 8 .
 
+Sonderabfälle 22
+
 § 16
 
-Sonderabfälle
-
-Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über den Verkehr mit Sonderabfällen (VVS) 9 , soweit
-der Vollzug nicht einer anderen Instanz übertragen ist.
+Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über den Verkehr mit Abfällen (VeVA) 9 , soweit der
+Vollzug nicht einer anderen Instanz übertragen ist.
 § 17
 
 Belastete Standorte
@@ -211,9 +211,7 @@ allfälliger Beitragsberechnungen abgezogen.
 
 § 18
 
-2.
-
-Landwirtschafts- und Umweltdirektion
+2. Landwirtschafts- und Umweltdirektion
 
 Die Landwirtschafts- und Umweltdirektion:
 1.
@@ -234,11 +232,10 @@ verfügt die Kostenverteilung und Nutzungseinschränkungen.
 
 § 19
 
-3.
-
-Amt für Umwelt
+3. Amt für Umwelt
 
 1 Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über die Sanierung von belasteten Standorten
+
 (Altlasten-Verordnung; AltlV) 10 , soweit der Vollzug nicht einer anderen Instanz übertragen ist.
 2 Es ist insbesondere zuständig für:
 
@@ -268,10 +265,10 @@ Lärm- und Schallschutz sowie Erschütterungen bei Strassen
 Regierungsrat
 
 Der Regierungsrat:
-1.
+1. 22
 
-erstellt Mehrjahrespläne (Art. 24 Lärmschutz-Verordnung; LSV) 11 und Strassensanierungsprogramme (Art. 19
-LSV);
+schliesst die Programmvereinbarung mit dem Bund ab (Art. 23 Lärmschutz-Verordnung [LSV] 11 in Verbindung
+mit Art. 42a des Gesetzes über den Finanzhaushalt des Kantons (Finanzhaushaltgesetz) 23 ;
 
 2.
 
@@ -285,37 +282,38 @@ Fenster gegen Schall zu dämmen (Art. 10 und 15 LSV).
 
 § 21
 
-Baudirektion
-
-1 Die Baudirektion erarbeitet zu Handen des Regierungsrates die Mehrjahrespläne sowie die
-Strassensanierungsprogramme für Kantons- und Nationalstrassen. Sie hört dabei die Landwirtschafts- und
-Umweltdirektion an.
-2 Das Tiefbauamt reicht die Mehrjahrespläne und die Beitragsgesuche beim Bund ein.
+... 22
 
 § 22
 
-Landwirtschafts- und Umweltdirektion
+Landwirtschafts- und Umweltdirektion 22
 
-Die Landwirtschafts- und Umweltdirektion bearbeitet Verfahren über:
+1 Die Landwirtschafts- und Umweltdirektion vollzieht die Bestimmungen der Lärmschutz-Verordnung 11 , soweit der
+
+Vollzug nicht einer anderen Instanz übertragen ist. Sie ist insbesondere zuständig für:
 1.
 
-die Gewährung von Erleichterungen bei der Errichtung neuer oder der Sanierung bestehender Strassen;
+die Erarbeitung der Grundlagen für die Programmvereinbarung mit dem Bund betreffend die Beiträge für
+Sanierungen und Schallschutzmassnahmen bei Strassen;
 
 2.
 
-Strassensanierungsprogramme;
+die Einreichung des Gesuches um Beiträge für Sanierungen und Schallschutzmassnahmen bei Strassen nach Art.
+21 Abs. 1 lit. b LSV;
 
 3.
 
-die generelle Verpflichtung der Eigentümerinnen und Eigentümer bestehender, strassenlärmexponierter Gebäude,
-die Fenster gegen Schall zu dämmen.
+das Aushandeln der Höhe der Beiträge gemäss Art. 24 Abs. 3 LSV;
+
+4.
+
+die Berichterstattung im Sinne von Art. 26 Abs. 1 LSV.
+2 Sie hört in den Fällen von Abs. 1 Ziff. 1 und 2 das Strassenbauorgan an.
 
 B.
-
-Übriger Lärm- und Schallschutz, Erschütterungen
-
 § 23
 
+Übriger Lärm- und Schallschutz, Erschütterungen
 Landwirtschafts- und Umweltdirektion
 
 Die Landwirtschafts- und Umweltdirektion:
@@ -357,17 +355,16 @@ ordnet die Empfindlichkeitsstufen im Einzelfall zu (Art. 44 Abs. 3 LSV);
 
 5.
 
-ist die zuständige Instanz im Sinne von Art. 31 Abs. 2 des kantonalen Umweltschutzgesetzes 2 .
+... 22
 
 VII. SCHUTZ VOR SCHALLEINWIRKUNGEN UND LASERSTRAHLEN BEI VERANSTALTUNGEN SOWIE
 SCHUTZ VOR LICHTEINWIRKUNGEN
 § 25
 
-Kantonspolizei
+Kantonspolizei 22
 
 Die Kantonspolizei vollzieht die Bestimmungen der Verordnung über den Schutz des Publikums von Veranstaltungen vor
-gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung) 12 und gewährt
-insbesondere Erleichterungen im Sinne von Art. 4 der Schall- und Laserverordnung.
+gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV) 12 .
 § 26
 
 Amt für Umwelt
@@ -419,11 +416,10 @@ anderen Instanz übertragen ist.
 
 die Zustimmung zur Verwendung von Umgehungsleitungen (Art. 16 LRV);
 
-2.
-
-die Entgegennahme von Meldungen im Sinne von Art. 23 LRV;
-
+2. 22
 3.
+
+die Bewilligung zur Verbrennung von Abfällen im Einzelfall (Art. 26b LRV) 13 ;
 
 die Überwachung des Standes und die Entwicklung der Luftverunreinigung (Art. 27 LRV).
 
@@ -441,6 +437,7 @@ geeicht sein und über eine automatische Messwertausgabe verfügen.
 Meldepflicht bei Korrosionsschutzarbeiten
 
 1 Korrosionsschutzarbeiten im Sinne von Art. 41 des kantonalen Umweltschutzgesetzes 2 sind zu melden, wenn die
+
 zu behandelnde Gesamtfläche mindestens 50 m2 beträgt.
 2 Die Meldung hat mindestens 14 Tage vor dem Beginn der Arbeiten an die kantonale Umweltschutzfachstelle zu
 erfolgen.
@@ -464,6 +461,7 @@ Art. 34 Abs. 2 und 3 USG 4 .
 Amt für Umwelt
 
 1 Das Amt für Umwelt vollzieht die Aufgaben im Zusammenhang mit dem Bodenschutz gemäss Art. 33 USG 4 und
+
 nach kantonalem Recht, soweit der Vollzug nicht einer anderen Instanz übertragen ist.
 2 Es begutachtet insbesondere Terrainveränderungen ausserhalb der Bauzonen.
 
@@ -477,16 +475,16 @@ Das Amt für Umwelt vollzieht die Aufgaben nach der Verordnung über die Umweltv
 soweit der Vollzug nicht einer anderen Instanz übertragen ist.
 § 35
 
-Fristen
+Fristen 22
 
-Die zuständige kantonale Instanz:
+Die Umweltschutzfachstelle nimmt in der Regel Stellung:
 1.
 
-nimmt im Sinne von Art. 8 Abs. 5 UVPV 14 in der Regel binnen zwei Monaten Stellung zum Pflichtenheft.
+binnen zweier Monate zu Voruntersuchung und Pflichtenheft gemäss Art. 12a Abs. 1 UVPV 14 ;
 
 2.
 
-beurteilt im Sinne von Art. 12 Abs. 1 UVPV in der Regel binnen drei Monaten die Berichte zu Projekten.
+binnen dreier Monate zum Bericht gemäss Art. 12b Abs. 1 UVPV.
 
 § 36
 
@@ -502,56 +500,13 @@ Verfahren nicht mehr umfassend überprüft werden kann, findet eine mehrstufige 
 
 statt, für deren erste Stufe das Verfahren gemäss Abs. 2 und für deren zweite Stufe das Verfahren gemäss Anhang
 massgeblich ist.
+... 22
+
 XI.
-§ 37
 
-UMWELTGEFÄHRDENDE STOFFE
-Amt für Umwelt
+§ 37 –39
 
-Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über umweltgefährdende Stoffe (Stoffverordnung,
-StoV) 15 , soweit der Vollzug in dieser Verordnung oder in den Vorschriften der Landwirtschafts- 16 oder der
-Waldgesetzgebung 17 nicht einer anderen Instanz übertragen ist.
-§ 38
-
-Amt für Landwirtschaft
-
-Das Amt für Landwirtschaft:
-1.
-
-überwacht in Zusammenarbeit mit dem Amt für Umwelt in der Landwirtschaft die Einhaltung der Düngervorschriften
-im Sinne von Anhang 4.5 StoV 15 ;
-
-2.
-
-organisiert die Fachberatung bei der Verwendung von Düngern und von Pflanzenschutzmitteln in der
-Landwirtschaft (Art. 60 Abs. 1 StoV).
-
-§ 39
-
-Laboratorium der Urkantone
-
-Das Laboratorium der Urkantone ist zuständig für:
-1.
-
-die Erteilung von Fach- und Anwendungsbewilligungen (Art. 45 Abs. 3, Art. 46 Abs. 1 lit. a StoV 15 ) und die
-Kontrolle der Einhaltung der Bestimmungen (Art. 60 Abs. 2 StoV);
-
-2.
-
-die Stellungnahme zu Handen der Bundesbehörden (Art. 46 Abs. 4 StoV);
-
-3.
-
-die Vornahme von Kontrollen (Art. 53 Abs. 2 StoV);
-
-4.
-
-die Durchführung der Marktüberwachung im Sinne der Art. 54-58 StoV und die Anordnung der notwendigen
-Massnahmen;
-
-5.
-
-den Vollzug des Anhangs 4.15 StoV (Kältemittel).
+... 22
 
 XII.
 
@@ -564,23 +519,25 @@ Amt für Umwelt
 Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über die Lenkungsabgabe auf flüchtigen organischen
 Verbindungen (VOCV) 18 .
 XIII.
-§ 41
 
 GEN- UND BIOTECHNOLOGIE
-Landwirtschafts- und Umweltdirektion
 
-Die Landwirtschafts- und Umweltdirektion verfügt die Massnahmen gemäss Art. 26 Abs. 2 der Verordnung über den
-Umgang mit Organismen in der Umwelt (Freisetzungsverordnung; FrSV) 19 und Art. 20 Abs. 4 der Verordnung über den
-Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) 20 .
+§ 41
+
+Landwirtschafts- und Umweltdirektion 22
+
+Die Landwirtschafts- und Umweltdirektion verfügt die erforderlichen Massnahmen nach Art. 49 Abs. 2 der Verordnung
+über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung; FrSV) 19 und nach Art. 20 Abs. 4 der
+Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) 20 .
 § 42
 
 Laboratorium der Urkantone
 
-1 Das Laboratorium der Urkantone vollzieht die Bestimmungen der Freisetzungs- 19 und der
+4 Das Laboratorium der Urkantone vollzieht die Bestimmungen der Freisetzungs- 19 und der
 
 Einschliessungsverordnung 20 , soweit die Kantone zuständig sind und der Vollzug nicht einer anderen Instanz
 übertragen ist.
-2 Es überwacht insbesondere die Einhaltung der Sorgfaltspflicht und kontrolliert die Betriebe durch Stichproben.
+5 Es überwacht insbesondere die Einhaltung der Sorgfaltspflicht und kontrolliert die Betriebe durch Stichproben.
 
 XIV.
 
@@ -597,7 +554,6 @@ nicht über den Eidgenössischen Fachausweis gemäss § 29 Abs. 1 verfügen, sin
 Änderung bisherigen Rechts
 
 Der Anhang (Gebührentarif) zur Vollzugsverordnung vom 4. Dezember 2001 zum Gesetz über die amtlichen Kosten
-
 (Gebührenverordnung) 21 wird wie folgt geändert: ...
 § 45
 
@@ -607,7 +563,7 @@ Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund 1 auf den 
 Endnoten
 1
 
-A 2005, 1142; vom Bund genehmigt am ...
+A 2005, 1142; vom Bund genehmigt am 28. September 2005
 
 2
 
@@ -688,3 +644,12 @@ SR 814.912
 21
 
 NG 265.51
+
+22
+
+Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2633; in Kraft seit 1. Januar 2009; vom
+Bund genehmigt am 10. Juli 2009
+
+23
+
+NG 511.1
