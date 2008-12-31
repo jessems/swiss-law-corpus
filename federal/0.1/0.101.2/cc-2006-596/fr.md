@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Règlement de la Cour européenne des droits de l'homme du 4 novembre 1998"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20060701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Texte original
 
 Règlement
 de la Cour européenne des droits de l’homme1
-du 4 novembre 1998 (Etat le 3 octobre 2006)
+du 4 novembre 1998 (Etat le 1er janvier 2009)
 
 La Cour européenne des droits de l’homme,
 vu la Convention de sauvegarde des droits de l’homme et des libertés
@@ -66,9 +66,10 @@ le terme «Cour» désigne indifféremment la Cour plénière, la Grande Chambre
 RO 2006 3961
 1
 Cette nouvelle version inclut les amendements adoptés par la Cour le 8 déc. 2000,
-les 17 juin et 18 juillet 2002, le 7 juillet 2003, le 13 déc. 2004, le 4 juillet et le
-7 nov. 2005. Les annexes ne sont pas publiés au RO; les textes en français
-peuvent être consultés sur le site Internet de la Cour: www.echr.coe.int
+les 17 juin et 8 juillet 2002, le 7 juillet 2003, le 13 déc. 2004, le 4 juillet et le
+7 nov. 2005, le 29 mai 2006, le 14 mai et le 11 déc. 2007, le 22 sept. et le 1er déc. 2008.
+Les annexes ne sont pas publiés au RO; les textes en français peuvent être consultés sur le
+site Internet de la Cour: www.echr.coe.int
 2
 RS 0.101
 3
@@ -554,8 +555,7 @@ mois.
 
 b)
 
-Lorsqu’il examine une demande de renvoi, le collège ne comporte aucun
-juge ayant pris part à l’examen de la recevabilité ou du fond de l’affaire en
+Lorsqu’il examine une demande de renvoi, le collège ne comporte aucun juge ayant pris part à l’examen de la recevabilité ou du fond de l’affaire en
 question.
 
 c)
@@ -591,8 +591,7 @@ Cour européenne des droits de l'homme - Règlement
 équilibrée tant du point de vue géographique que du point de vue de la représentation des sexes et tenir compte des différents systèmes juridiques existant dans les
 Parties contractantes.
 3. Lorsqu’un juge cesse de faire partie de la Cour avant l’échéance de la période
-pour laquelle la section a été constituée, son successeur à la Cour le remplace
-comme membre de la section.
+pour laquelle la section a été constituée, son successeur à la Cour le remplace comme membre de la section.
 4. Le président de la Cour peut exceptionnellement procéder à des modifications
 dans la composition des sections si les circonstances le requièrent.
 5. Sur proposition du président, la Cour plénière peut constituer une section supplémentaire.
@@ -604,11 +603,8 @@ Constitution des chambres
 sections.
 a)
 
-Sous réserve du par. 2 du présent article et de l’art. 28 par. 4, dernière
-phrase, du présent règlement, la chambre comprend pour chaque affaire le
-président de la section et le juge élu au titre de toute Partie contractante
-concernée. Si ce dernier n’est pas membre de la section à laquelle la requête
-a été attribuée conformément aux art. 51 ou 52 du présent règlement, il siège
+Sous réserve du par. 2 du présent article et de l’art. 28 par. 4, dernière phrase, du présent règlement, la chambre comprend pour chaque affaire le président de la section et le juge élu au titre de toute Partie contractante concernée. Si ce dernier n’est pas membre de la section à laquelle la requête a été
+attribuée conformément aux art. 51 ou 52 du présent règlement, il siège
 comme membre de droit de la chambre, conformément à l’art. 27 par. 2 de la
 Convention. L’art. 29 du présent règlement s’applique si ledit juge ne peut
 siéger ou se déporte.
@@ -690,8 +686,8 @@ chambre, qui le dispense de siéger.
 de l’une des causes de déport énumérées au par. 2 du présent article, la chambre
 décide. Elle entend le juge concerné, puis délibère et vote hors sa présence. Aux fins
 des délibérations et vote en question, l’intéressé est remplacé par le premier juge
-suppléant de la chambre. Il en va de même s’il siège au titre d’une Partie contractante concernée, auquel cas celle-ci est réputée avoir désigné pour siéger en qualité
-de juge en son lieu et place, conformément à l’art. 29 par. 1 du présent règlement, le
+suppléant de la chambre. Il en va de même s’il siège au titre d’une Partie contractante concernée, auquel cas celle-ci est réputée avoir désigné pour siéger en qualité de
+juge en son lieu et place, conformément à l’art. 29 par. 1 du présent règlement, le
 premier juge suppléant.
 5. Les dispositions ci-dessus s’appliquent également à la participation d’un juge à
 un comité, étant entendu que la notification visée aux par. 1 et 3 est adressée au
@@ -790,9 +786,9 @@ du présent règlement, sont accessibles au public, selon les modalités pratiqu
 pour les raisons indiquées au par. 2 du présent article, soit d’office, soit à la demande d’une partie ou de toute autre personne intéressée.
 2. L’accès du public à un document ou à une partie d’un document peut être restreint dans l’intérêt de la moralité, de l’ordre public ou de la sécurité nationale dans
 une société démocratique lorsque les intérêts des mineurs ou la protection de la vie
-privée des parties l’exigent, ou, dans la mesure jugée strictement nécessaire par le
-président de la chambre, lorsque, dans des circonstances spéciales, la publicité serait
-de nature à porter atteinte aux intérêts de la justice.
+privée des parties ou de toute autre personne concernée l’exigent, ou, dans la mesure
+jugée strictement nécessaire par le président de la chambre, lorsque, dans des circonstances spéciales, la publicité serait de nature à porter atteinte aux intérêts de la
+justice.
 3. Toute demande de confidentialité formulée au titre du par. 1 du présent article
 doit être motivée et préciser si elle vise tous les documents ou seulement une partie
 d’entre eux.
@@ -825,8 +821,8 @@ a déposées au greffe.
 
 Toutes communications avec le requérant ou son représentant et toutes
 observations soumises par le requérant ou son représentant et se rapportant à
-une audience, ou intervenant après que l’affaire a été portée à la connaissance d’une Partie contractante, doivent se faire ou être rédigées dans l’une
-des langues officielles de la Cour, sauf si le président de la chambre donne
+une audience, ou intervenant après que l’affaire a été portée à la connaissance d’une Partie contractante, doivent se faire ou être rédigées dans l’une des
+langues officielles de la Cour, sauf si le président de la chambre donne
 l’autorisation de continuer à employer la langue officielle d’une Partie
 contractante.
 
@@ -1083,8 +1079,6 @@ assorties de conditions, y compris de délai, fixées par le président de la ch
 cas de non-respect de ces conditions, le président peut décider de ne pas verser les
 observations au dossier ou de limiter la participation à l’audience dans la mesure
 qu’il juge appropriée.
-5. Les observations écrites soumises au titre du présent article doivent être rédigées
-dans l’une des langues officielles, comme le prévoit l’art. 34 par. 4 du présent règlement. Le greffier les transmet aux parties, qui, sous réserve des conditions, y
 
 19
 
@@ -1092,6 +1086,8 @@ dans l’une des langues officielles, comme le prévoit l’art. 34 par. 4 du pr
 
 Droits de l'homme et libertés fondamentales
 
+5. Les observations écrites soumises au titre du présent article doivent être rédigées
+dans l’une des langues officielles, comme le prévoit l’art. 34 par. 4 du présent règlement. Le greffier les transmet aux parties, qui, sous réserve des conditions, y
 compris de délai, fixées par le président de la chambre, sont autorisées à y répondre
 par écrit ou, le cas échéant, à l’audience.
 Art. 44a
@@ -1121,8 +1117,7 @@ Art. 44d
 
 Observations hors de propos formulées par une partie
 
-Si le représentant d’une partie formule des observations abusives, frivoles, vexatoires, trompeuses ou prolixes, le président de la chambre peut l’exclure de la procédure, refuser d’admettre tout ou partie des observations en cause ou rendre toute
-ordonnance qu’il juge appropriée, sans préjudice de l’art. 35 par. 3 de la Convention.
+Si le représentant d’une partie formule des observations abusives, frivoles, vexatoires, trompeuses ou prolixes, le président de la chambre peut l’exclure de la procédure, refuser d’admettre tout ou partie des observations en cause ou rendre toute ordonnance qu’il juge appropriée, sans préjudice de l’art. 35 par. 3 de la Convention.
 Art. 44e
 
 Non-maintien d’une requête
@@ -1131,21 +1126,20 @@ Comme le prévoit l’art. 37 par. 1 a) de la Convention, si une Partie contract
 requérante ou un individu requérant n’entend plus maintenir sa requête, la chambre
 peut rayer celle-ci du rôle de la Cour, conformément à l’art. 43 du présent règlement.
 
+20
+
+Cour européenne des droits de l'homme - Règlement
+
 Chapitre II
 Art. 45
+
+0.101.2
 
 De l’introduction de l’instance
 Signatures
 
 1. Toute requête formulée en vertu des art. 33 ou 34 de la Convention doit être
 présentée par écrit et signée par le requérant ou son représentant.
-
-20
-
-Cour européenne des droits de l'homme - Règlement
-
-0.101.2
-
 2. Lorsque la requête est présentée par une organisation non gouvernementale ou
 par un groupe de particuliers, elle est signée par les personnes habilitées à représenter l’organisation ou le groupe. La chambre ou le comité concernés décident de toute
 question relative au point de savoir si les personnes qui ont signé une requête avaient
@@ -1182,15 +1176,13 @@ pour le compte de la ou des parties censément lésées;
 f)
 
 les nom et adresse de la ou des personnes désignées comme agents;
+et en l’assortissant:
 
 g)
 
-des copies de tous documents pertinents et en particulier des décisions, judiciaires ou autres, concernant l’objet de la requête.
-
-et en l’assortissant:
-
 Art. 47
 
+des copies de tous documents pertinents et en particulier des décisions, judiciaires ou autres, concernant l’objet de la requête.
 Contenu d’une requête individuelle
 
 1. Toute requête déposée en vertu de l’art. 34 de la Convention est présentée sur le
@@ -1208,6 +1200,12 @@ c)
 
 la ou les Parties contractantes contre lesquelles la requête est dirigée;
 
+21
+
+0.101.2
+
+Droits de l'homme et libertés fondamentales
+
 d)
 
 un exposé succinct des faits;
@@ -1221,12 +1219,8 @@ f)
 
 un exposé succinct concernant le respect par le requérant des critères de recevabilité énoncés à l’art. 35 par. 1 de la Convention (épuisement des voies
 de recours internes et observation du délai de six mois);
-21
 
-0.101.2
 g)
-
-Droits de l'homme et libertés fondamentales
 
 l’objet de la requête;
 et il est assorti:
@@ -1244,13 +1238,15 @@ par. 1 h) du présent article, permettant d’établir que sont réunies les con
 b)
 
 faire savoir s’il a soumis ses griefs à une autre instance internationale d’enquête ou de règlement.
-
 3. Le requérant qui ne désire pas que son identité soit révélée doit le préciser et
 fournir un exposé des raisons justifiant une dérogation à la règle normale de publicité de la procédure devant la Cour. Le président de la chambre peut autoriser
-l’anonymat dans des cas exceptionnels et dûment justifiés.
+l’anonymat ou décider de l’accorder d’office.
 4. En cas de non-respect des obligations énumérées aux paragraphes 1 et 2 du présent article, la requête peut ne pas être examinée par la Cour.
-5. En règle générale, la requête est réputée introduite à la date de la première communication du requérant exposant – même sommairement – l’objet de la requête. La
-Cour, si elle l’estime justifiée, peut toutefois décider de retenir une autre date.
+5. Aux fins de l’art. 35 § 1 de la Convention, la requête est en règle générale réputée
+introduite à la date de la première communication du requérant exposant – même
+sommairement – son objet, à condition qu’un formulaire de requête dûment rempli
+ait été soumis dans les délais fixés par la Cour. Si elle l’estime justifié, la Cour peut
+toutefois décider de retenir une autre date.
 6. Le requérant doit informer la Cour de tout changement d’adresse et de tout fait
 pertinent pour l’examen de sa requête.
 
@@ -1263,6 +1259,13 @@ Requêtes étatiques
 1. Lorsque la Cour est saisie en vertu de l’art. 33 de la Convention, la chambre
 constituée pour examiner l’affaire nomme juge(s) rapporteur(s) un ou plusieurs de
 ses membres qu’elle charge de soumettre un rapport sur la recevabilité, après réception des observations des Parties contractantes concernées.
+
+22
+
+Cour européenne des droits de l'homme - Règlement
+
+0.101.2
+
 2. Le ou les juges rapporteurs soumettent à la chambre les rapports, projets de textes
 et autres documents susceptibles d’aider celle-ci et son président à s’acquitter de
 leurs fonctions.
@@ -1273,13 +1276,6 @@ Requêtes individuelles
 1. Lorsque les éléments produits par le requérant suffisent par eux-mêmes à révéler
 que la requête est irrecevable ou devrait être rayée du rôle, celle-ci est examinée par
 un comité, sauf raison spéciale de procéder autrement.
-
-22
-
-Cour européenne des droits de l'homme - Règlement
-
-0.101.2
-
 2. Lorsque la Cour est saisie en vertu de l’art. 34 de la Convention et que la requête
 semble justifier un examen par une chambre, le président de la section à laquelle
 l’affaire est attribuée désigne le juge qui examinera la requête en qualité de juge
@@ -1287,8 +1283,7 @@ rapporteur.
 3. Au cours de son examen, le juge rapporteur:
 a)
 
-peut demander aux parties de soumettre, dans un délai donné, tous renseignements relatifs aux faits, tous documents ou tous autres éléments qu’il
-juge pertinents;
+peut demander aux parties de soumettre, dans un délai donné, tous renseignements relatifs aux faits, tous documents ou tous autres éléments qu’il juge pertinents;
 
 b)
 
@@ -1306,8 +1301,7 @@ Art. 50
 Procédure devant la Grande Chambre
 
 Lorsqu’une affaire a été déférée à la Grande Chambre en vertu de l’art. 30 ou de
-l’art. 43 de la Convention, le président de la Grande Chambre désigne comme
-juge(s) rapporteur(s) un ou – dans le cas d’une requête étatique – un ou plusieurs de
+l’art. 43 de la Convention, le président de la Grande Chambre désigne comme juge(s) rapporteur(s) un ou – dans le cas d’une requête étatique – un ou plusieurs de
 ses membres.
 
 Chapitre IV
@@ -1323,6 +1317,12 @@ des Parties contractantes requérantes et défenderesses font partie de plein dr
 chambre constituée pour examiner l’affaire. L’art. 30 du présent règlement s’applique si la requête a été introduite par plusieurs Parties contractantes ou si des
 requêtes ayant le même objet et introduites par plusieurs Parties contractantes sont
 examinées conjointement en application de l’art. 42 du présent règlement.
+23
+
+0.101.2
+
+Droits de l'homme et libertés fondamentales
+
 3. Une fois l’affaire attribuée à une section, le président de la section constitue la
 chambre conformément à l’art. 26 par. 1 du présent règlement et invite la Partie
 contractante défenderesse à présenter par écrit ses observations sur la recevabilité de
@@ -1330,13 +1330,6 @@ la requête. Le greffier communique les observations ainsi obtenues à la Partie
 4. Avant l’intervention de la décision sur la recevabilité de la requête, la chambre ou
 son président peut décider d’inviter les parties à lui présenter des observations
 complémentaires par écrit.
-
-23
-
-0.101.2
-
-Droits de l'homme et libertés fondamentales
-
 5. Une audience sur la recevabilité est organisée si l’une ou plusieurs des Parties
 contractantes concernées en font la demande ou si la chambre en décide ainsi
 d’office.
@@ -1354,8 +1347,7 @@ travail entre les sections.
 par le président de la section concernée, conformément à l’art. 26 par. 1 du présent
 règlement.
 3. En attendant la constitution d’une chambre conformément au par. 2 du présent
-article, le président de la section exerce les pouvoirs que le présent règlement
-confère au président de la chambre.
+article, le président de la section exerce les pouvoirs que le présent règlement confère au président de la chambre.
 Art. 53
 
 Procédure devant un comité
@@ -1373,10 +1365,13 @@ Procédure devant une chambre
 
 1. La chambre peut sur-le-champ déclarer la requête irrecevable ou la rayer du rôle
 de la Cour.
-2. Sinon, la chambre ou son président peuvent:
-
 24
 
+Cour européenne des droits de l'homme - Règlement
+
+0.101.2
+
+2. Sinon, la chambre ou son président peuvent:
 a)
 
 demander aux parties de soumettre tous renseignements relatifs aux faits,
@@ -1388,11 +1383,7 @@ b)
 donner connaissance de la requête à la Partie contractante défenderesse et
 inviter celle-ci à soumettre par écrit des observations sur la requête et, à réception de ces dernières, inviter le requérant à y répondre;
 
-Cour européenne des droits de l'homme - Règlement
-
 c)
-
-0.101.2
 
 inviter les parties à soumettre par écrit des observations complémentaires.
 
@@ -1426,7 +1417,13 @@ Exceptions d’irrecevabilité
 
 Si la Partie contractante défenderesse entend soulever une exception d’irrecevabilité,
 elle doit le faire, pour autant que la nature de l’exception et les circonstances le permettent, dans les observations écrites ou orales sur la recevabilité de la requête présentées par elle au titre, selon le cas, de l’art. 51 ou de l’art. 54 du présent règlement.
+
+25
+
+0.101.2
 Art. 56
+
+Droits de l'homme et libertés fondamentales
 
 Décision de la chambre
 
@@ -1434,13 +1431,7 @@ Décision de la chambre
 2. La décision de la chambre est communiquée par le greffier au requérant. Si la
 Partie ou les Parties contractantes concernées et, le cas échéant, le ou les tiers intervenants ont précédemment été informés de la requête en application du présent
 règlement, la décision doit également leur être communiquée.
-
-25
-
-0.101.2
 Art. 57
-
-Droits de l'homme et libertés fondamentales
 
 Langue de la décision
 
@@ -1473,7 +1464,14 @@ même pour chacune des parties.
 une audience sur le fond si elle l’estime nécessaire à l’accomplissement de ses
 fonctions au titre de la Convention
 4. Le président de la chambre fixe, le cas échéant, la procédure écrite et orale.
+
+26
+
+Cour européenne des droits de l'homme - Règlement
+
 Art. 60
+
+0.101.2
 
 Demande de satisfaction équitable
 
@@ -1484,13 +1482,6 @@ découlant de celle-ci doit formuler une demande spécifique à cet effet.
 ses prétentions, chiffrées et ventilées par rubrique et accompagnées des justificatifs
 pertinents, dans le délai qui lui a été imparti pour la présentation de ses observations
 sur le fond.
-
-26
-
-Cour européenne des droits de l'homme - Règlement
-
-0.101.2
-
 3. Si le requérant ne respecte pas les exigences décrites dans les paragraphes qui
 précèdent, la chambre peut rejeter tout ou partie de ses prétentions.
 4. Les prétentions du requérant sont transmises au gouvernement défendeur pour
@@ -1529,17 +1520,16 @@ d’office, soit à la demande d’une partie ou de toute autre personne intére
 2. L’accès de la salle peut être interdit à la presse et au public pendant la totalité ou
 une partie de l’audience, dans l’intérêt de la moralité, de l’ordre public ou de la
 sécurité nationale dans une société démocratique, lorsque les intérêts des mineurs ou
-la protection de la vie privée des parties l’exigent, ou dans la mesure jugée strictement nécessaire par la chambre, lorsque, dans des circonstances spéciales, la publicité serait de nature à porter atteinte aux intérêts de la justice.
-3. Toute demande d’audience à huis clos formulée au titre du par. 1 du présent
-article doit être motivée et indiquer si elle vise l’intégralité ou une partie seulement
-des débats.
-
 27
 
 0.101.2
 
 Droits de l'homme et libertés fondamentales
 
+la protection de la vie privée des parties l’exigent, ou dans la mesure jugée strictement nécessaire par la chambre, lorsque, dans des circonstances spéciales, la publicité serait de nature à porter atteinte aux intérêts de la justice.
+3. Toute demande d’audience à huis clos formulée au titre du par. 1 du présent
+article doit être motivée et indiquer si elle vise l’intégralité ou une partie seulement
+des débats.
 Art. 64
 
 Direction des débats
@@ -1591,21 +1581,20 @@ disposent à cette fin.
 4. Une fois corrigé, le compte rendu est signé par le président de la chambre et le
 greffier; il fait foi de son contenu.
 
+28
+
+Cour européenne des droits de l'homme - Règlement
+
 Chapitre VII
 Art. 71
+
+0.101.2
 
 De la procédure devant la Grande Chambre
 Applicabilité des dispositions procédurales
 
 1. Les dispositions régissant la procédure devant les chambres s’appliquent, mutatis
 mutandis, à celle devant la Grande Chambre.
-
-28
-
-Cour européenne des droits de l'homme - Règlement
-
-0.101.2
-
 2. Les pouvoirs conférés aux chambres par les art. 54 par. 3 et 59 par. 3 du présent
 règlement en matière de tenue d’audiences peuvent, dans les procédures devant la
 Grande Chambre, être aussi exercés par le président de la Grande Chambre.
@@ -1639,6 +1628,12 @@ existant. Il ne la retient que s’il estime que l’affaire soulève bien parei
 La décision de rejet de la demande n’a pas besoin d’être motivée.
 3. Si le collège retient la demande, la Grande Chambre statue par un arrêt.
 
+29
+
+0.101.2
+
+Droits de l'homme et libertés fondamentales
+
 Chapitre VIII
 Art. 74
 
@@ -1667,11 +1662,6 @@ le nom des agents, conseils et conseillers des parties;
 e)
 
 l’exposé de la procédure;
-29
-
-0.101.2
-
-Droits de l'homme et libertés fondamentales
 
 f)
 
@@ -1719,7 +1709,14 @@ indiqué, des intérêts moratoires seront dus sur les sommes allouées.
 4. Si la Cour reçoit communication d’un accord intervenu entre la partie lésée et la
 Partie contractante responsable, elle vérifie qu’il est équitable et, si elle le juge tel,
 raye l’affaire du rôle conformément à l’art. 43 par. 3 du présent règlement.
+
+30
+
+Cour européenne des droits de l'homme - Règlement
+
 Art. 76
+
+0.101.2
 
 Langue de l’arrêt
 
@@ -1736,15 +1733,10 @@ Signature, prononcé et communication de l’arrêt
 juge désigné par lui. Les agents et représentants des parties sont dûment prévenus de
 la date de l’audience. Sinon, la communication visée au par. 3 du présent article
 vaudra prononcé.
-30
-
-Cour européenne des droits de l'homme - Règlement
-
-0.101.2
-
 3. L’arrêt est transmis au Comité des Ministres. Le greffier en communique copie
-certifiée conforme aux parties, au Secrétaire général du Conseil de l’Europe, à tout
-tiers intervenant et à toute autre personne directement concernée. L’exemplaire original, dûment signé et scellé, est déposé aux archives de la Cour.
+aux parties, au Secrétaire général du Conseil de l’Europe, à tout tiers intervenant et à
+toute autre personne directement concernée. L’exemplaire original, dûment signé et
+scellé, est déposé aux archives de la Cour.
 Art. 78
 
 Publication des arrêts et autres documents
@@ -1767,6 +1759,13 @@ n’en justifie l’examen. S’il n’est pas possible de réunir la chambre in
 4. Si la chambre n’écarte pas la demande, le greffier communique celle-ci à toute
 autre partie concernée, en l’invitant à présenter ses observations écrites éventuelles
 dans le délai fixé par le président de la chambre. Celui-ci fixe aussi la date de l’audience si la chambre décide d’en tenir une. La chambre statue par un arrêt.
+
+31
+
+0.101.2
+
+Droits de l'homme et libertés fondamentales
+
 Art. 80
 
 Demande en révision d’un arrêt
@@ -1784,13 +1783,6 @@ président de la Cour constitue ou complète la chambre par tirage au sort.
 4. Si la chambre n’écarte pas la demande, le greffier communique celle-ci à toute
 autre partie concernée, en l’invitant à présenter ses observations écrites éventuelles
 dans le délai fixé par le président de la chambre. Celui-ci fixe aussi la date de l’audience si la chambre décide d’en tenir une. La chambre statue par un arrêt.
-
-31
-
-0.101.2
-
-Droits de l'homme et libertés fondamentales
-
 Art. 81
 
 Rectification d’erreurs dans les décisions et arrêts
@@ -1821,6 +1813,13 @@ b)
 les nom et adresse de la ou des personnes désignées par le Comité des Ministres pour fournir à la Cour toute explication qu’elle pourrait demander.
 
 Est joint à la demande tout document pouvant servir à élucider la question.
+
+32
+
+Cour européenne des droits de l'homme - Règlement
+
+0.101.2
+
 Art. 84
 1. Dès réception d’une demande, le greffier adresse un exemplaire de celle-ci et de
 ses annexes à tous les membres de la Cour.
@@ -1835,12 +1834,6 @@ Art. 86
 Après clôture de la procédure écrite, le président de la Cour décide s’il y a lieu de
 permettre aux Parties contractantes qui ont présenté des observations écrites de les
 développer oralement lors d’une audience fixée à cet effet.
-32
-
-Cour européenne des droits de l'homme - Règlement
-
-0.101.2
-
 Art. 87
 1. Une Grande Chambre est constituée pour examiner la demande d’avis consultatif.
 2. Si la Grande Chambre estime que la demande ne relève pas de sa compétence
@@ -1857,6 +1850,13 @@ La décision motivée ou l’avis consultatif peuvent être lus en audience publ
 l’une des deux langues officielles, par le président de la Cour ou par un autre juge
 délégué par lui, le Comité des Ministres et toutes les Parties contractantes ayant été
 prévenus. A défaut, il est procédé à la notification prévue à l’art. 90 du règlement.
+
+33
+
+0.101.2
+
+Droits de l'homme et libertés fondamentales
+
 Art. 90
 L’avis consultatif ou la décision motivée sont signés par le président de la Grande
 Chambre et par le greffier. L’exemplaire original, dûment signé et scellé, est déposé
@@ -1877,13 +1877,6 @@ l’art. 54 par. 2 b) du présent règlement, la Partie contractante défenderes
 2. Sous réserve de l’art. 96 du présent règlement, lorsque le requérant s’est vu
 accorder l’assistance judiciaire pour la défense de sa cause devant la chambre, il
 continue d’en bénéficier devant la Grande Chambre.
-
-33
-
-0.101.2
-
-Droits de l'homme et libertés fondamentales
-
 Art. 92
 L’assistance judiciaire ne peut être accordée que si le président de la chambre constate:
 a)
@@ -1905,6 +1898,13 @@ invitée à présenter ses observations par écrit.
 3. Après avoir recueilli les renseignements visés au par. 1 du présent article, le
 président de la chambre décide de l’octroi ou du refus de l’assistance judiciaire. Le
 greffier en informe les parties intéressées.
+
+34
+
+Cour européenne des droits de l'homme - Règlement
+
+0.101.2
+
 Art. 94
 1. Les honoraires ne peuvent être versés qu’à un conseil ou à une autre personne
 désignée conformément à l’art. 36 par. 4 du présent règlement. Ils peuvent, le cas
@@ -1927,13 +1927,7 @@ S’il est convaincu que les conditions énoncées à l’art. 92 du présent r�
 sont plus remplies, le président de la chambre peut à tout moment retirer ou modifier
 le bénéfice de l’assistance judiciaire.
 
-34
-
-Cour européenne des droits de l'homme - Règlement
-
 Titre III
-
-0.101.2
 
 Dispositions transitoires
 
@@ -1958,6 +1952,13 @@ de la chambre n’en décide autrement.
 en mesure d’adopter un rapport au titre de l’ancien art. 31 de la Convention, la Cour
 prend en considération les comptes rendus intégraux, la documentation et l’avis émis
 par les délégations de la Commission à l’issue de ces investigations.
+
+35
+
+0.101.2
+
+Droits de l'homme et libertés fondamentales
+
 Art. 100
 
 Procédure devant une chambre et la Grande Chambre
@@ -1974,13 +1975,6 @@ sont déférées à la Grande Chambre par le président de la Cour.
 no 11, la Grande Chambre est complétée par des juges désignés par rotation au sein
 de l’un des groupes évoqués à l’art. 24 par. 3 du présent règlement, les affaires étant
 attribuées alternativement à chacun des groupes.
-
-35
-
-0.101.2
-
-Droits de l'homme et libertés fondamentales
-
 Art. 101
 
 Octroi de l’assistance judiciaire
@@ -2023,8 +2017,14 @@ b)
 
 Les membres de la section non désignés ainsi siègent comme juges suppléants.
 
+36
+
+Cour européenne des droits de l'homme - Règlement
+
 Titre IV
 Art. 103
+
+0.101.2
 
 Clauses finales
 Amendement ou suspension d’un article
@@ -2035,13 +2035,6 @@ préalablement. La proposition de modification, formulée par écrit, doit parve
 greffier au moins un mois avant la session où elle sera examinée. Lorsqu’il reçoit
 une telle proposition, le greffier en donne le plus tôt possible connaissance à tous les
 membres de la Cour.
-
-36
-
-Cour européenne des droits de l'homme - Règlement
-
-0.101.2
-
 2. L’application de toute disposition concernant le fonctionnement interne de la
 Cour peut être immédiatement suspendue sur proposition d’un juge, à condition que
 cette décision soit prise à l’unanimité par la chambre concernée. La suspension ainsi
@@ -2056,13 +2049,16 @@ Le présent règlement entre en vigueur le 1er novembre 1998.
 5
 
 Les amendements adoptés le 8 déc. 2000 sont entrés en vigueur immédiatement.
-Les amendements adoptés le 17 juin 2002 et le 8 juillet 2002 sont entrés en vigueur le
-1er oct. 2002.
+Les amendements adoptés le 17 juin et le 8 juillet 2002 sont entrés en vigueur
+le 1er oct. 2002.
 Les amendements adoptés le 7 juillet 2003 sont entrés en vigueur le 1er nov. 2003.
 Les amendements adoptés le 13 déc. 2004 sont entrés en vigueur le 1er mars 2005.
 Les amendements adoptés le 4 juillet 2005 sont entrés en vigueur le 3 oct. 2005.
 Les amendements adoptés le 7 nov. 2005 sont entrés en vigueur le 1er déc. 2005.
 Les amendements adoptés le 29 mai 2006 sont entrés en vigueur le 1er juillet 2006.
+Les amendements adoptés le 14 mai 2007 sont entrés en vigueur le 1er juillet 2007.
+Les amendements adoptés le 11 déc. 2007, le 22 sept. et le 1er déc. 2008 sont entrés en
+vigueur le 1er janv. 2009.
 
 37
 

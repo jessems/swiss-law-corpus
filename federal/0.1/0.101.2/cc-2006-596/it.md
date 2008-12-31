@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Regolamento della Corte europea dei diritti dell'uomo del 4 novembre 1998"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20060701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Regolamento
 della Corte europea dei diritti dell’uomo2
-del 4 novembre 1998 (Stato 3 ottobre 2006)
+del 4 novembre 1998 (Stato 1° gennaio 2009)
 
 La Corte europea dei diritti dell’uomo,
 vista la Convenzione del 4 novembre 19503 per la salvaguardia dei diritti dell’uomo
@@ -63,9 +63,10 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 presente Raccolta.
 2
 Questa nuova versione comprende gli emendamenti adottati dalla Corte l’8 dic. 2000,
-i 17 giu. e 18 lug. 2002, il 7 lug. 2003, il 13 dic. 2004, il 4 lug. ed il 7 nov. 2005. Gli
-all. non sono pubblicati nella RU. I testi in francese possono essere consultati nel
-sito internet della Corte: www.echr.coe.int
+i 17 giu. e 8 lug. 2002, il 7 lug. 2003, il 13 dic. 2004, il 4 lug. ed il 7 nov. 2005, il 29 mag.
+2006, il 14 mag. e l’11 dic. 2007, il 22 set. ed il 1° dic. 2008. Gli all. non sono pubblicati
+nella RU. I testi in francese possono essere consultati nel sito internet della Corte:
+www.echr.coe.int
 3
 RS 0.101
 4
@@ -140,7 +141,7 @@ r)
 i termini «vecchia Corte» e «Commissione» designano, rispettivamente, la
 Corte e la Commissione europea dei diritti dell’uomo istituite giusta il vecchio articolo 19 della Convenzione.
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -248,7 +249,7 @@ ultimo nell’ordine di precedenza giusta l’articolo 5 del presente regolament
 
 1° dic. 2005
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -355,7 +356,7 @@ candidata, se ve n’è una, e poi al candidato più anziano.
 
 6
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -456,7 +457,7 @@ del presidente è preponderante. Il presente paragrafo si applica salvo disposiz
 contraria del presente regolamento.
 8
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -576,7 +577,7 @@ almeno quattro Sezioni.
 2. Ciascun giudice è membro di una Sezione. La composizione delle Sezioni deve
 essere equilibrata sia sotto il profilo geografico sia sotto il profilo della rappresen10
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -685,7 +686,7 @@ presidente della Sezione.
 
 12
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 Art. 29
 
@@ -771,7 +772,7 @@ questioni quali la comparizione alle udienze e il deposito di osservazioni per s
 o di altri documenti.
 Art. 33
 
-Pubblicità dei documenti
+Pubbblicità dei documenti
 
 1. Tutti i documenti depositati in cancelleria dalle parti o da terzi intervenienti e
 relativi a un ricorso, ad eccezione di quelli presentati nell’ambito di trattative volte a
@@ -781,8 +782,9 @@ istanza di una parte o d’ogni altra persona interessata.
 2. L’accesso del pubblico a un documento o a parte di esso può essere vietato
 nell’interesse della morale, dell’ordine pubblico o della sicurezza nazionale in una
 società democratica quando lo esigono gli interessi dei minori o la protezione della
-sfera privata delle parti o, nella misura ritenuta strettamente necessaria dal presidente della Camera, quando, in circostanze speciali, la pubblicità potrebbe pregiudicare
-gli interessi della giustizia.
+sfera privata delle parti o di altre persone interessate oppure, nella misura ritenuta
+strettamente necessaria dal presidente della Camera, quando, in circostanze speciali,
+la pubblicità potrebbe pregiudicare gli interessi della giustizia.
 3. Ogni richiesta di riservatezza formulata conformemente al paragrafo 1 deve
 essere motivata e deve indicare se concerne tutti i documenti o soltanto parte di essi.
 4. Le decisioni e le sentenze della Camera sono accessibili al pubblico. La Corte
@@ -797,7 +799,7 @@ Uso delle lingue
 le comunicazioni con il ricorrente o con il suo rappresentante e tutte le osservazioni orali o scritte presentate dal ricorrente o dal suo rappresentante, se esse non
 14
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -915,7 +917,7 @@ quest’ultimo se richiede l’autorizzazione ad assumere personalmente la difes
 
 16
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -1023,7 +1025,7 @@ Intervento di terzi
 Quando un ricorso presentato ai sensi dell’articolo 34 della Convenzione è
 portato alla conoscenza della Parte contraente convenuta in virtù dell’articolo 54 paragrafo 2 lettera b del presente regolamento, il cancelliere comunica simultaneamente una copia del ricorso a ogni altra Parte contraente di
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -1136,7 +1138,7 @@ un gruppo di privati, deve essere sottoscritto dai legali rappresentanti dell’
 
 20
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -1243,13 +1245,15 @@ b)
 comunicare se ha sottoposto la sua doglianza a un’altra istanza internazionale di inchiesta o di conciliazione.
 
 3. Il ricorrente che desidera conservare l’anonimato deve precisarlo ed esporre i
-motivi che giustificano una deroga alla normale regola della pubblicità del procedimento davanti alla Corte. Il presidente della Camera può autorizzare l’anonimato in
-casi eccezionali e debitamente giustificati.
+motivi che giustificano una deroga alla normale regola della pubblicità del procedimento davanti alla Corte. Il presidente della Camera può autorizzare l’anonimato o
+decidere di accordarlo d’ufficio.
 4. In caso di inosservanza degli obblighi previsti nei paragrafi 1 e 2 del presente
 articolo, il ricorso non può essere esaminato dalla Corte.
-5. Di norma, il ricorso si considera introdotto alla data della prima comunicazione
-del ricorrente che espone – anche sommariamente – l’oggetto del ricorso. La Corte,
-se lo ritiene giustificato, può tuttavia decidere di considerare una data diversa.
+5. Ai fini dell’articolo 35 § 1 della Convenzione, di norma, il ricorso si considera
+introdotto alla data della prima comunicazione del ricorrente che espone – anche
+sommariamente – l’oggetto del ricorso, a condizione che un formulario di ricorso
+debitamente compilato sia stato sottoposto entro i termini fissati dalla Corte. La
+Corte, se lo ritiene giustificato, può tuttavia decidere di considerare una data diversa.
 6. Il ricorrente deve informare la Corte di ogni cambiamento di indirizzo e di ogni
 fatto pertinente per l’esame del suo ricorso.
 
@@ -1271,14 +1275,14 @@ Ricorsi individuali
 che il ricorso è irricevibile o che dovrebbe essere stralciato dal ruolo, questo è esaminato da un Comitato, fatta salva una speciale ragione per procedere diversamente.
 2. Quando la Corte è investita a norma dell’articolo 34 della Convenzione, e il
 ricorso sembra giustificare un esame da parte di una Camera, il presidente della
-Sezione cui il caso è attribuito nomina il giudice che esaminerà il ricorso in qualità
-di giudice relatore.
 22
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
+Sezione cui il caso è attribuito nomina il giudice che esaminerà il ricorso in qualità
+di giudice relatore.
 3. Nel corso del suo esame, il giudice relatore:
 a)
 
@@ -1323,7 +1327,6 @@ suo presidente può decidere di invitare le parti a presentare per scritto osser
 complementari.
 5. Viene effettuata un’udienza sulla ricevibilità se una o più Parti contraenti interessate ne fanno richiesta o se la Camera decide in tal senso d’ufficio.
 6. Prima di fissare la procedura scritta e, se del caso, la procedura orale, il presidente della Camera consulta le parti.
-
 23
 
 0.101.2
@@ -1382,7 +1385,7 @@ Camera non decida diversamente.
 
 24
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 Art. 54a
 
@@ -1487,7 +1490,7 @@ Composizione amichevole
 presidente, si mette a disposizione delle parti al fine di pervenire a una composizione
 26
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -1596,7 +1599,7 @@ all’esame della Camera solleva gravi problemi di interpretazione della Convenz
 o dei suoi Protocolli, o se la sua soluzione rischia di creare contraddizioni con una
 28
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -1719,13 +1722,13 @@ Firma, pronuncia e comunicazione della sentenza
 giudice da questo designato. Gli agenti e i rappresentanti delle parti sono debitamente avvisati della data dell’udienza. In caso contrario, la comunicazione di cui al
 paragrafo 3 del presente articolo equivarrà a pronuncia.
 3. La sentenza è trasmessa al Comitato dei Ministri. Il cancelliere ne comunica
-copia autenticata alle parti, al Segretario Generale del Consiglio d’Europa, ai terzi
-intervenienti e a ogni altra persona direttamente interessata. L’originale, debitamente
-firmato e sigillato, viene depositato negli archivi della Corte.
+copia alle parti, al Segretario Generale del Consiglio d’Europa, ai terzi intervenienti
+e a ogni altra persona direttamente interessata. L’originale, debitamente firmato e
+sigillato, viene depositato negli archivi della Corte.
 
 30
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 Art. 78
 
@@ -1819,7 +1822,7 @@ Concluso il procedimento scritto, il presidente della Corte decide sull’opport
 consentire alle Parti contraenti che hanno presentato osservazioni per scritto di svilupparle oralmente nel corso di un’udienza fissata a tale scopo.
 32
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 0.101.2
 
@@ -1900,7 +1903,7 @@ revocare o modificare il beneficio del gratuito patrocinio.
 
 34
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 Titolo III
 
@@ -2018,7 +2021,7 @@ proposta.
 
 36
 
-Corte europea dei diritti dell’uomo – Reg.
+Corte europea dei diritti dell’uomo. Reg.
 
 Art. 104
 
@@ -2031,13 +2034,16 @@ Il presente regolamento entra in vigore il 1° novembre 1998.
 6
 
 Gli emendamenti adottati l’8 dic. 2000 sono entrati in vigore immediatamente.
-Gli emendamenti adottati il 17 giu. 2002 e l’8 lug. 2002 sono entrati in vigore il
+Gli emendamenti adottati il 17 giu. e l’8 lug. 2002 sono entrati in vigore il
 1° ott. 2002.
 Gli emendamenti adottati il 7 lug. 2003 sono entrati in vigore il 1° nov. 2003.
 Gli emendamenti adottati il 13 dic. 2004 sono entrati in vigore il 1° mar. 2005.
 Gli emendamenti adottati il 4 lug. 2005 sono entrati in vigore il 3 ott. 2005.
 Gli emendamenti adottati il 7 nov. 2005 sono entrati in vigore il 1° dic. 2005.
 Gli emendamenti adottati il 29 mag. 2006 sono entrati in vigore il 1° lug. 2006.
+Gli emendamenti adottati il 14 mag. 2007 sono entrati in vigore il 1° lug. 2007.
+Gli emendamenti adottati l’11 dic. 2007, il 22 set. e il 1° dic. 2008 sono entrati
+in vigore il 1° gen. 2009.
 
 37
 
