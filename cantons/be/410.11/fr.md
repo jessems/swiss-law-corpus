@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/118936/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -354,9 +354,10 @@ Vicaires, ecclésiastiques auxiliaires et desservants
 
 période à déterminer dans chaque cas et sous réserve de l'approbation du service compétent de la
 Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-2 La décision dudit service est susceptible de recours administratif à ladite Direction, qui statue en dernier
+2 La décision dudit service est susceptible de recours [Teneur du 29. 10. 2008] à ladite Direction. [Teneur
 
-ressort.
+du 10. 4. 2008]
+
 Art. 33a [Introduit le 9. 12. 1985]
 Limite d'âge
 1 Les ecclésiastiques au sens des articles 31 à 33 rémunérés par l'Etat sont tenus de prendre leur retraite
@@ -413,10 +414,10 @@ d'une nouvelle élection et que des propositions spontanées ont été formulée
 
 Art. 52
 ... [Abrogé le 12. 9. 1995]
-Art. 53 [Teneur du 12. 9. 1995]
+Art. 53 [Teneur du 10. 4. 2008]
 Voies de droit [Teneur du 12. 9. 1995]
-Les dispositions de la loi sur les communes [RSB 170.11] relatives à la plainte en matière communale sont
-applicables aux élections des ecclésiastiques.
+Les voies de droit sont régies par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
+administratives (LPJA) [RSB 155.21].
 V. Régime des finances [Titre selon teneur du 12. 9. 1995]
 Art. 54 [Teneur du 12. 9. 1995]
 Traitement des ecclésiastiques [Teneur du 12. 9. 1995]
@@ -563,10 +564,11 @@ Cercles électoraux procédure électorale [Titre marginal selon teneur du 11. 1
 
 électoraux pour l'élection des délégués au Synode ecclésiastique. Les dispositions de la Convention du 23
 
-décembre 1958 entre les Etats de Berne et de Soleure [RSB 411.232.12]avec les compléments
+décembre 1958 entre les Etats de Berne et de Soleure [RSB 411.232.12] avec les compléments
 subséquents, sont réservées.
-2 Le mode de procéder aux élections est fixé par décret du Grand Conseil.
+2 Le mode de procéder aux élections est fixé par décret du Grand Conseil. Le Synode connaît en dernière
 
+instance cantonale des recours concernant l’élection de délégués. [Teneur du 10. 4. 2008]
 Art. 65
 Conseil synodal
 1 L'autorité supérieure d'exécution, d'administration et de surveillance de l'Eglise nationale réformée
@@ -624,8 +626,8 @@ Sont membres de l'Eglise nationale catholique romaine, tous les habitants du can
 remplissent les exigences canoniques de cette Eglise. Les dispositions de l'article 6 demeurent réservées.
 Art. 69
 Rapports avec l'Evêché de Bâle
-1 La partie catholique romaine de la population du canton de Berne se rattache au Diocèse de Bâle.
 
+1 La partie catholique romaine de la population du canton de Berne se rattache au Diocèse de Bâle.
 2 Les rapports de ce chef sont réglés par la Convention du 26 mars 1828 sur la réorganisation et nouvelle
 
 circonscription de l'Evêché de Bâle [RSB 410.331], celle du 28 mars/24 avril/2 mai 1828 entre les Etats de
@@ -833,10 +835,15 @@ de santé de la Waldau et Münsingen,
 6. décret du 13 novembre 1967 sur les impôts paroissiaux,
 7. les décrets et arrêtés du Grand Conseil portant création de postes d'ecclésiastiques.
 19.4.2004 L
-ROB 04–72; L sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
+ROB 04–72; L sur la mise en oeuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction des travaux publics, des transports et de
 l'énergie; en vigueur dès le 1. 1. 2005
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
 23.2.2005 L
 ROB 05–107; en vigueur dès le 1. 1. 2006
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
