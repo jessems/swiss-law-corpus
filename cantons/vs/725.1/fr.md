@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "725.1"
 title: "Strassengesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94654/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18764"
 format: "pdf"
 ---
@@ -594,8 +594,7 @@ Si la réalisation de l'œuvre est imminente, l'autorité compétente peut égal
 de l'immeuble.
 Art. 512
 Abrogé.
-Art. 522
-Droit d'expropriation a) Objet et modalités
+Art. 522,7 Droit d'expropriation a) Objet et modalités
 1
 Tous les travaux prévus dans les projets d'exécution approuvés sont déclarés
 d'utilité publique. L'approbation de ces plans confère le droit d'exproprier tous
@@ -603,18 +602,10 @@ les droits réels immobiliers et les droits résultant des dispositions sur la p
 2
 Ces droits peuvent être transférés, supprimés, restreints ou créés, soit définitivement, soit temporairement.
 3
-L'expropriation à titre temporaire est limitée dans sa durée à cinq ans au
-maximum, à moins que la loi ou une convention n'en dispose autrement. Le
-délai court dès la prise de possession et prend fin en tout cas trois mois après
-l'achèvement de l'œuvre.
+Pour le surplus, la loi sur les expropriations est applicable pour tous les cas
+non prévus par la présente loi.
 4
-Les parties intégrantes et les parties accessoires d'un immeuble exproprié,
-susceptibles d'en être séparées sans frais disproportionnés, sont exceptées de
-l'expropriation:
-a) à la demande de l'exproprié lorsqu'elles ne sont pas nécessaires à l'entreprise
-de l'expropriant;
-b) à la demande de l'expropriant, lorsqu'elles peuvent être utilisées avec profit
-par l'exproprié, indépendamment de la chose principale.
+Abrogé
 5
 L'exproprié peut exiger une compensation réelle. Dans ce cas, l'expropriant
 doit, dans la mesure du possible, fournir un terrain de remplacement.
@@ -623,43 +614,8 @@ Lors d'une expropriation partielle, l'exproprié peut demander, sous réserve
 d'une déduction équitable de l'indemnité d'expropriation, le report de densité
 initiale sur le solde de la parcelle, dans la mesure où le règlement communal le
 prévoit.
-Art. 532
-b) Extension
-1
-L'exproprié peut demander l'expropriation totale ou élargie lorsque la demande d'expropriation ne vise qu'une partie d'un immeuble ou plusieurs immeubles dépendant économiquement les uns des autres et que le reste n'est
-plus susceptible d'être utilisé selon l'affectation qui lui était destinée ou qu'il ne
-saurait l'être sans difficultés excessives.
-
-725.1
-- 13 2
-
-Les excédents et les parcelles attenants ainsi expropriés peuvent, si l'autorité
-compétente ne juge pas nécessaire de les incorporer au domaine public, être
-cédés à des tiers.
-3
-Lorsque l'expropriation d'une servitude foncière ne permet plus à l'exproprié
-d'utiliser le fonds dominant selon l'affectation que permettait cette servitude, il
-peut demander l'expropriation du fonds dominant.
-4
-Lorsque la constitution d'un droit réel restreint ne permet plus à l'exproprié
-d'utiliser l'immeuble selon l'affectation qui lui était destinée ou que cette utilisation soulèverait des difficultés excessives, il peut demander l'expropriation de
-l'immeuble.
-5
-Dans les trente jours après l'entrée en vigueur de la décision sur l'indemnité,
-l'exproprié peut renoncer à l'extension par déclaration écrite adressée au
-Conseil d'Etat.
-6
-Lorsque, en cas d'expropriation partielle, l'indemnité à payer pour la dépréciation de la partie restante est supérieure à la moitié de la valeur réelle de cette
-partie, l'expropriant peut exiger l'expropriation totale sauf si l'exproprié réduit
-ses prétentions en conséquence dans les trente jours dès la fixation définitive
-de l'indemnité.
-7
-Lorsque, en cas d'expropriation d'une servitude foncière, l'indemnité à payer
-pour la dépréciation du fonds dominant est supérieure à la moitié de la valeur
-de ce fonds, l'expropriant peut exiger l'expropriation totale sauf si l'exproprié
-réduit ses prétentions en conséquence dans les trente jours dès la fixation définitive de l'indemnité.
-Dans les soixante jours suivant la fixation définitive de l'indemnité, l'expropriant doit déclarer s'il opte pour l'expropriation partielle ou pour l'expropriation totale. Sur demande de l'expropriant, la commission d'estimation peut
-prolonger ce délai; les expropriés doivent en être avisés.
+Art. 532,7
+Abrogé
 Art. 542
 Demande d'abandon d'un projet d'exécution
 1
@@ -673,7 +629,10 @@ L'autorité précitée est tenue de se prononcer dans l'année qui suit le dép�
 la demande. Sa décision est portée à la connaissance du requérant et du public
 et tout intéressé peut recourir contre elle au Conseil d'Etat dans les trente
 jours.
-4
+
+725.1
+- 13 4
+
 De nouvelles demandes ne peuvent être formulées que dix ans après la décision prise par le département compétent ou le conseil municipal ou, en cas de
 recours, par le Conseil d'Etat.
 Art. 552
@@ -681,12 +640,7 @@ Fixation et modification des alignements
 Les articles 38 et suivants sont applicables par analogie pour la fixation et la
 modification d'alignements le long des voies publiques.
 Art. 56-572
-
-725.1
-- 14 Abrogés.
-
-725.1
-- 15 -
+Abrogés.
 
 Section 4: Remaniements parcellaires
 Art. 582
@@ -706,7 +660,7 @@ b) que le terrain nécessaire pour la construction des voies publiques affectée
 au trafic général de transit sera acquis par une déduction en pour cent sur
 les biens-fonds touchés contre une indemnité en valeur vénale.
 Art. 59-612
-Abrogés.
+Abrogés
 
 Section 5: Servitudes, accès, déplacement de bâtiments
 Art. 622
@@ -724,6 +678,9 @@ Les indemnités sont fixées conformément à la loi sur la matière.
 4
 L'expropriation de ces droits immobiliers peut être prévue par le projet d'exécution, conformément à l'article 39.
 
+725.1
+- 14 -
+
 Section 6: Indemnités et abornement
 Art. 632
 Indemnité; prise de possession anticipée
@@ -735,10 +692,7 @@ mesure où la présente loi ne contient aucune disposition, la procédure d'esti
 Une fois le droit d'expropriation en force, le Conseil d'Etat peut autoriser la
 prise de possession anticipée des droits à exproprier, si le requérant prouve
 que la réalisation de l'œuvre est d'une urgente nécessité. Cette mesure est exclue pour les bâtiments habités.
-
-725.1
-- 16 3
-
+3
 La commission d'estimation procède sans délai à une inspection des lieux et
 prend les mesures conservatoires nécessaires à la taxation.
 4
@@ -781,7 +735,9 @@ les voies publiques communales et au département compétent pour les autres
 voies publiques.
 2
 L'autorité compétente approuve le plan d'abornement et le tableau des indemnités et statue sur les oppositions.
-Art. 672
+
+725.1
+- 15 Art. 672
 Recours
 Les décisions sur les oppositions peuvent faire l'objet d'un recours au Conseil
 d'Etat.
@@ -789,17 +745,13 @@ Art. 682
 Intérêts
 L'indemnité porte un intérêt dès le jour de l'échéance, au taux fixé par le Tribunal fédéral pour les expropriations fédérales.
 
-725.1
-- 17 -
-
 Section 7: Prestations en nature des communes et bourgeoisies
-Art. 692
+Art. 692,7
 1
 Les communes, les bourgeoisies et l'Etat fournissent gratuitement leurs terrains impropres à la culture dont l'utilisation est nécessaire à la construction et
 à la correction des voies publiques cantonales et communales et de leurs annexes.
 2
-Il y a cependant lieu à indemnité sans le supplément légal prévu à l'article 15
-de la loi sur les expropriations pour cause d'utilité publique:
+Il y a cependant lieu à indemnité:
 a) pour les terrains acquis de particuliers par ces collectivités, à l'exception de
 l'emprise des voies publiques communales qui deviennent cantonales et inversément;
 b) pour les terrains rattachés à une zone de construction déterminée conformément aux prescriptions légales.
@@ -808,15 +760,12 @@ Abrogé.
 4
 Les forêts naturelles sont, pour le sol, assimilées aux terrains impropres à la
 culture. Les bois coupés demeurent propriété de la commune ou de la bourgeoisie. Ces collectivités sont indemnisées pour le dommage résultant de la
-coupe anticipée et pour le reboisement compensatoire. Est exclu toutefois le
-supplément de taxe prévu à l'article 15 de la loi sur les expropriations pour
-cause d'utilité publique.
+coupe anticipée et pour le reboisement compensatoire.
 5
 L'emprise des voies publiques communales et de leurs annexes est également
 assimilée aux terrains impropres à la culture.
 6
-Cependant, les places publiques, en tant qu'elles ne constituent pas des places de stationnement rattachées à la voie publique sont indemnisées sans le
-supplément légal précité.
+Cependant, les places publiques, en tant qu’elles ne constituent pas des places de stationnement rattachées à la voie publique, sont indemnisées.
 7
 Les communes fournissent également, au tarif ordinaire appliqué aux usagers
 de la commune, l'eau de leur réseau de distribution, nécessaire aux travaux de
@@ -837,15 +786,14 @@ Autorité compétente
 1
 Pour les voies publiques cantonales, l'appel à contribution peut être décidé au
 profit de l'œuvre par l'autorité compétente en vertu de l'article 17. Dans ce cas,
-le périmètre et l'échelle de répartition sont établis par le département compétent.
+
+725.1
+- 16 le périmètre et l'échelle de répartition sont établis par le département compétent.
 2
 Si l'autorité cantonale compétente renonce à un appel à contribution, celui-ci
 peut être décidé par les communes intéressées individuellement à raison de leur
 part des frais et dans les limites prévues à l'article 76, alinéa 2, lettre a.
-
-725.1
-- 18 3
-
+3
 Pour les voies publiques communales, l'appel à contribution des propriétaires
 relève du conseil municipal.
 Art. 721,2 Procédure
@@ -887,17 +835,16 @@ la route nationale St-Maurice – Brigue.
 2
 La part du canton aux frais de construction de la route nationale St-Maurice –
 Brigue fait l’objet d’un crédit porté annuellement au budget.
-Art. 81
+
+725.1
+- 17 Art. 81
 Routes cantonales a) caractéristiques - largeur
 1
 La largeur des voies publiques cantonales est fonction du nombre de voies:
 elle est fixée par le Conseil d'Etat.
 2
 La largeur de chaque voie est, en principe, de 3 m 50.
-
-725.1
-- 19 3
-
+3
 Il peut être exceptionnellement dérogé à cette norme pour les routes principales à deux voies, les routes de montagne et les routes secondaires à une voie
 avec places d'évitement.
 4
@@ -943,13 +890,13 @@ voies publiques cantonales sont supportés à raison de 75 pour cent par l'Etat
 et 25 pour cent par les communes.
 2
 Par contre, les frais de construction, de correction et de réfection sont supportés entièrement par l'Etat:
-a) pour les sections de routes principales conduisant hors du canton, dès la
+
+725.1
+- 18 a) pour les sections de routes principales conduisant hors du canton, dès la
 sortie de la dernière localité traversée sur territoire valaisan;
 b) pour les sections de routes principales franchissant un col intérieur, entre
 les deux dernières localités traversées de part et d'autre du col;
-
-725.1
-- 20 c) pour les sections de routes principales conduisant hors du canton par un
+c) pour les sections de routes principales conduisant hors du canton par un
 tunnel routier ou un tunnel ferroviaire muni d'un quai de chargement, dès la
 sortie de la dernière localité située avant le tunnel.
 Art. 882,3 – Communes appelées à participer
@@ -992,14 +939,15 @@ révision au début de chaque période administrative.
 4
 Le compte de répartition est dressé par le département compétent et notifié
 aux communes intéressées sous forme de décision.
-5
+
+725.1
+- 19 5
+
 Cette décision peut faire l’objet d’un recours au Conseil d’Etat conformément à l’article 233. Une fois en force, elle vaut titre exécutoire au sens de
 l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 Art. 90-972
 Abrogés.
-
-725.1
-- 21 Art. 98
+Art. 98
 f) Traversée de localité
 1
 Sont, en principe, considérées comme traversées de localité, les voies publiques bordées de part ou d'autre de bâtiments contigus ou normalement espacés.
@@ -1044,19 +992,17 @@ du possible, être entretenues et exploitées de telle sorte qu'elles soient mai
 2
 L'entretien et le nettoyage des voies publiques cantonales ou communales
 incombent à la collectivité désignée par la présente loi, à moins que d'autres
-personnes ou d'autres propriétaires de biens-fonds n'y soient tenus en vertu de
+
+725.1
+- 20 personnes ou d'autres propriétaires de biens-fonds n'y soient tenus en vertu de
 dispositions de droit public.
 3
 L'entretien et le nettoyage des routes privées ouvertes à la circulation générale
 incombent aux collectivités publiques concernées.
-Art. 1032
-
-Service hivernal a) Principe, déblaiement et fermeture des routes
-
-725.1
-- 22 1
-
+Art. 1032 Service hivernal a) Principe, déblaiement et fermeture des routes
+1
 Celui qui en assume la charge décide des mesures à prendre.
+2
 En cas de chutes de neige ou de verglas, les routes publiques doivent être
 déneigées et maintenues praticables, ce dans la mesure des disponibilités en
 personnel et en matériel et pour autant que les travaux soient justifiés du point
@@ -1070,8 +1016,6 @@ doivent être fermées en cas de danger.
 L'étendue du service hivernal dépend de la largeur de la chaussée. Si elle ne
 permet pas le croisement des véhicules, des places d'évitement sont aménagées
 partout où cela est possible.
-2
-
 Art. 104 b) Frais de matériel
 La signalisation, l'achat et la pose de clôture pare-neige, la location et la remise
 en état du matériel, en particulier des machines, font partie du service hivernal.
@@ -1100,7 +1044,9 @@ a) en cas de croisement à niveau, ils sont imputés sur le compte de la route
 classée en catégorie supérieure pour la largeur de sa chaussée;
 b) en cas de croisement à un niveau différent, les frais d’entretien de l’ouvrage
 d’art sont imputés sur le compte de la voie publique classée en catégorie
-supérieure. L’entretien des autres éléments du croisement est imputé sur le
+
+725.1
+- 21 supérieure. L’entretien des autres éléments du croisement est imputé sur le
 compte des routes dont ils sont parties intégrantes.
 2
 Les intéressés peuvent convenir d’une autre répartition des frais.
@@ -1108,10 +1054,12 @@ Les intéressés peuvent convenir d’une autre répartition des frais.
 En cas de contestation, le Conseil d’Etat décide.
 4
 La législation sur les routes nationales est réservée.
+Art. 110
 
-725.1
-- 23 Art. 110 Murs de revêtement et de soutènement
+Murs de revêtement et de soutènement
+
 1
+
 Sauf convention contraire ou droits existants, l’entretien des murs de revêtement ou de soutènement est imputé sur le compte de la voie publique.
 2
 Si l’entretien d’un mur incombe à un propriétaire riverain et que, en dépit
@@ -1154,15 +1102,15 @@ a) pour les sections de routes principales conduisant hors du canton, dès la
 sortie de la dernière localité traversée sur territoire valaisan;
 b) pour les sections de routes principales franchissant un col intérieur, entre
 les deux dernières localités traversées de part et d'autre du col;
-c) pour les sections de routes principales conduisant hors du canton par un
+
+725.1
+- 22 c) pour les sections de routes principales conduisant hors du canton par un
 tunnel routier ou un tunnel ferroviaire muni d'un quai de chargement, dès la
 sortie de la dernière localité située avant le tunnel.
 3
 Les dispositions de l'article 89, alinéas 1, 3, 4 et 5 sont applicables par analogie à la procédure de répartition des frais d'entretien.
 Art. 1132
-
-725.1
-- 24 Abrogé.
+Abrogé.
 Art. 1142,3
 Abrogé.
 Art. 1152,3 b) Exécution des travaux
@@ -1207,15 +1155,16 @@ Art. 119 A l'intérieur des localités: a) Obligation
 1
 A l'intérieur des localités, excepté le service d'hiver, l'entretien de la chaussée
 des voies publiques cantonales incombe pour 50% à l'Etat et 50% à la commune. Les travaux sont exécutés par l'Etat.
-2
+
+725.1
+- 23 2
+
 L'entretien des autres ouvrages et installations, y compris les trottoirs, les
 canalisations publiques, l'éclairage, le nettoyage de la chaussée et des trottoirs
 sont entièrement à la charge de la commune sous réserve de l'article 106, alinéa.1.
 3
 Pour le service d'hiver, l'article 116 est applicable.
-
-725.1
-- 25 Art. 120 b) Défaut d'entretien
+Art. 120 b) Défaut d'entretien
 1
 Si l'état des ouvrages dont l'entretien incombe entièrement à la commune est
 défectueux et que celle-ci néglige d'y remédier dans le délai qui lui a été imparti,
@@ -1251,7 +1200,10 @@ Art. 125 Défaut d'entretien
 1
 Si une route privée affectée à la circulation publique n'est pas convenablement
 entretenue ou éclairée ou si elle est dans un état de propreté défectueux, l'autorité de surveillance met en demeure le ou les propriétaires intéressés de pourvoir à son entretien et de procéder, dans un délai déterminé, aux travaux nécessaires à sa mise en état.
-2
+
+725.1
+- 24 2
+
 Après échéance de ce délai, l'autorité précitée fait d'office exécuter, pour le
 compte et aux frais des propriétaires intéressés, les travaux qu'elle a ordonnés.
 3
@@ -1259,10 +1211,7 @@ Ces frais sont répartis proportionnellement à la surface des parcelles formant
 la route et, en cas d'indivision, proportionnellement aux parts de copropriété.
 4
 Si la route est grevée de droits de passage, la répartition intervient conformément aux dispositions de l'acte constitutif de la servitude.
-
-725.1
-- 26 5
-
+5
 Les droits que les propriétaires intéressés peuvent faire valoir entre eux sont
 réservés.
 Art. 126 Règlement communal
@@ -1301,17 +1250,16 @@ L'article 131, alinéa 2, est réservé.
 Art. 130 Bénéfices
 Les bénéfices d'exploitation sont affectés en premier lieu, dans une mesure
 déterminée par le règlement, à l'amortissement et au renouvellement des installations techniques. S'il reste un solde, il est versé à un fonds de réserve.
-Art. 1312,3 Déficit
+
+725.1
+- 25 Art. 1312,3 Déficit
 1
 Le déficit éventuel, dans la mesure où il ne peut être résorbé par le fonds de
 réserve, est supporté entre l’Etat et les communes conformément à l’article 89,
 alinéa 1, lettre a, applicable par analogie.
 2
 Toutefois, s’il est causé par une mauvaise gestion de la ou des communes qui
-en assurent l’exploitation, il peut être mis en tout ou partie à la charge de cel-
-
-725.1
-- 27 les-ci, leur droit de recours contre les administrations responsables demeurant
+en assurent l’exploitation, il peut être mis en tout ou partie à la charge de celles-ci, leur droit de recours contre les administrations responsables demeurant
 réservé.
 3
 Les frais d’entretien d’un moyen de transport public sont assimilables à ceux
@@ -1323,11 +1271,11 @@ a) pour un transport public en site propre, la longueur du tracé ou du réseau;
 b) pour un téléphérique, la longueur d’une route fictive reliant les gares supérieure et inférieure avec une pente de 7 pour-cent.
 Art. 132 Droit réservé
 Les prescriptions particulières fédérales et cantonales relatives à la construction, à l'exploitation et à la police des transports publics sont réservées.
-Art. 133 Expropriation
+Art. 1337 Expropriation
 1
 Les droits immobiliers nécessaires à la construction des moyens de transports
-publics présentant un intérêt général peuvent être acquis par voie d'expropriation conformément à la loi sur la matière et aux dispositions du chapitre 1,
-section 6 ci-dessus.
+publics présentant un intérêt général peuvent être acquis par voie
+d’expropriation conformément à la loi en la matière.
 2
 Ils peuvent être réservés par un plan analogue à un plan général ou à un projet
 d'exécution.
@@ -1341,21 +1289,21 @@ Art. 1352 Moyens de transports publics existants
 Les moyens de transports publics existants subventionnés par l'Etat en lieu et
 place d'une route qui eût été construite en application de la loi du 18 mai 1927
 concernant la construction des routes et chemins reliant les villages de la montagne à la plaine ou de la loi du 1er février 1933 sur les routes, demeurent propriété de la commune et continuent à être exploités par celle-ci sous la surveillance du département compétent dans la mesure où ils n'ont pas été repris par
-l'Etat. Toutefois, si l'exploitation est déficitaire, elle est reprise par le département compétent. Dans ce cas, l'article 128 est applicable.
+l'Etat. Toutefois, si l'exp loitation est déficitaire, elle est reprise par le département compétent. Dans ce cas, l'article 128 est applicable.
 Art. 1362,4 Sort juridique en cas de construction d'une voie publique
 1
 Si un moyen de transport public a été construit en lieu et place d'une voie
 publique et que la construction d'une voie publique se révèle néanmoins indispensable dans l'intérêt général du trafic, l'autorité compétente selon l'article 17
 peut, la commune entendue, décider de la suppression ou du maintien du
-moyen de transport public. En cas de maintien du moyen de transport public,
+
+725.1
+- 26 moyen de transport public. En cas de maintien du moyen de transport public,
 les dispositions de la loi sur les transports publics sont applicables.
 2
 Lorsqu'une voie publique cantonale existante et un moyen de transport public
 existant appartenant à une commune sont maintenus et que les deux moyens
 de liaison à la plaine s'avèrent néanmoins indispensables dans l'intérêt général
-
-725.1
-- 28 du trafic, la commune concernée demeure propriétaire du moyen de transport
+du trafic, la commune concernée demeure propriétaire du moyen de transport
 public. Dans ce cas, l'autorité compétente selon l'article 17 peut octroyer à la
 commune les indemnités et les aides financières prévues par la loi sur les
 transports publics.
@@ -1396,7 +1344,9 @@ l'usage commun, notamment si le domaine public est utilisé à des fins industri
 2
 Des autorisations peuvent être révoquées ou modifiées en tout temps et sans
 indemnité pour de justes motifs, pour des raisons de police ou pour inobservation des conditions et charges fixées.
-Art. 1402 b) Concession
+
+725.1
+- 27 Art. 1402 b) Concession
 1
 Une concession est nécessaire lorsque le domaine public est utilisé pour des
 constructions ou des installations à caractère durable. Elle est liée à des accords
@@ -1404,10 +1354,7 @@ contractuels.
 2
 Les concessions sont accordées pour une durée maximale de trente ans. Elles
 peuvent être renouvelées.
-
-725.1
-- 29 3
-
+3
 Sous réserve des conditions dont elles sont assorties, les concessions ne peuvent être révoquées ou limitées avant leur échéance que par la voie de l'expropriation.
 4
 L'autorité qui les a accordées peut toutefois les révoquer si le concessionnaire
@@ -1450,15 +1397,15 @@ Ces taxes doivent être affectées au financement des voies publiques.
 Art. 144-1482
 Abrogés.
 
+725.1
+- 28 -
+
 Section 2: Utilisation des voies publiques
 Art. 1492 Usage commun
 1
 Le droit d'utiliser une voie publique appartient à chacun dans les limites
 fixées par l'article 137.
-
-725.1
-- 30 2
-
+2
 Dans le cadre de l'usage commun, le mouvement a la priorité sur le stationnement. Il n'y a pas d'usage commun lorsque la voie publique est utilisée de façon
 prédominante à des fins autres que celles intéressant le trafic.
 3
@@ -1499,14 +1446,13 @@ Demeurent réservées les prescriptions fédérales sur le trafic routier.
 Art. 154 Taxis
 1
 Toute personne qui se propose d'exploiter professionnellement et publiquement un service de transport de personnes (service de taxis) doit préalablement
-en obtenir l'autorisation de l'autorité de la commune où s'exercera son activité.
+
+725.1
+- 29 en obtenir l'autorisation de l'autorité de la commune où s'exercera son activité.
 Cette autorité s'assure que le requérant remplit les conditions de moralité et de
 capacité requises et que le ou les véhicules affectés au service répondent aux
 exigences de celui-ci.
-
-725.1
-- 31 2
-
+2
 Seules les personnes au bénéfice de cette autorisation ont le droit de qualifier
 leur voiture de «taxi» et de l'équiper d'un compteur horokilométrique (taximètre).
 3
@@ -1533,7 +1479,7 @@ c) avec des animaux dangereux non munis d'entraves.
 2
 L'autorisation fixe les mesures de sécurité à prendre.
 Art. 1572
-Abrogé.
+Abrogé
 Art. 1582 Animaux
 1
 Abrogé.
@@ -1554,11 +1500,13 @@ endommager, à les encombrer, à les salir ou à entraver la circulation.
 2
 Les dommages ainsi que les frais de réparation ou de nettoyage sont à la
 charge du contrevenant.
-3
-La plainte pénale est réservée.
 
 725.1
-- 32 Art. 160 Autorisation de dépôts
+- 30 3
+
+La plainte pénale est réservée.
+
+Art. 160 Autorisation de dépôts
 1
 Des dépôts destinés à la construction ou à l'entretien de bâtiments et autres
 ouvrages peuvent être autorisés, particulièrement à l'intérieur des localités.
@@ -1603,12 +1551,13 @@ En règle générale, les conduites et les câbles doivent être placés dans le
 4
 Les poteaux des lignes électriques, télégraphiques ou téléphoniques doivent,
 autant que possible, être implantés à l'extérieur des banquettes.
-5
-Les lignes aériennes et les fils doivent se trouver à 6 m au moins au-dessus de
-la chaussée.
 
 725.1
-- 33 Art. 164 Conditions d'autorisation ou concession
+- 31 5
+
+Les lignes aériennes et les fils doivent se trouver à 6 m au moins au-dessus de
+la chaussée.
+Art. 164 Conditions d'autorisation ou concession
 1
 L'autorisation ou la concession est accordée sur demande préalable accompagnée d'un plan explicite. Elle fixe la date et les conditions d'exécution de cellesci, telles que garanties, assurances responsabilité civile, signalisation et toutes
 autres dispositions jugées nécessaires pour assurer une circulation sans danger
@@ -1658,7 +1607,7 @@ Cette hauteur est mesurée dès le niveau du bord de la chaussée.
 Des dérogations peuvent être accordées par l'autorité compétente.
 
 725.1
-- 34 Art. 167 b) Entretien
+- 32 Art. 167 b) Entretien
 1
 Lorsqu'un mur ou une clôture bordant une voie publique est en mauvais état,
 l'autorité de surveillance peut, après mise en demeure écrite, le faire réparer ou
@@ -1712,7 +1661,7 @@ la visibilité est insuffisante, l'autorité peut exiger une plus grande distanc
 faire abattre les arbres trop rapprochés. Dans ce cas, une indemnité est due au
 
 725.1
-- 35 propriétaire. A défaut d'entente, elle est fixée selon la procédure prévue par la
+- 33 propriétaire. A défaut d'entente, elle est fixée selon la procédure prévue par la
 loi sur les expropriations.
 3
 Ces dispositions ne s'appliquent pas aux plantations et alignements d'arbres
@@ -1757,7 +1706,7 @@ matériaux sont interdits à moins de 2 m de la chaussée. Si leur hauteur excè
 2 m, ils seront reculés d'autant.
 
 725.1
-- 36 5
+- 34 5
 
 En aucun cas, ils ne devront masquer la vue dans les courbes et raccordements
 de voies publiques. Ils seront étayés de manière qu'ils ne s'effondrent pas.
@@ -1805,7 +1754,7 @@ tenu de prendre les mesures de sécurité nécessaires. En cas d'urgence, l'auto
 peut prendre ces mesures sans autres formalités.
 
 725.1
-- 37 2
+- 35 2
 
 Lorsque les mesures précitées nécessitent l'utilisation du terrain d'un tiers, ce
 dernier sera indemnisé selon les dispositions de la loi sur les expropriations
@@ -1854,7 +1803,7 @@ et installations au bénéfice d'un droit acquis, faisant obstacle à une améli
 des conditions du trafic soient supprimées contre versement d'une indemnité.
 
 725.1
-- 38 2
+- 36 2
 
 A défaut d'entente, celle-ci est fixée conformément à la procédure prévue par
 la loi sur les expropriations pour cause d'utilité publique.
@@ -1907,7 +1856,7 @@ déterminé les eaux provenant de biens-fonds ou de bâtiments et imposer aux
 propriétaires de ces immeubles le versement d'une taxe initiale de raccordement
 
 725.1
-- 39 à l'égout et d'une taxe périodique d'usage. Ces taxes sont soumises à l'approbation du Conseil d'Etat.
+- 37 à l'égout et d'une taxe périodique d'usage. Ces taxes sont soumises à l'approbation du Conseil d'Etat.
 2
 L'assujetti établit et entretient à ses frais la conduite de raccordement entre
 son immeuble et l'égout public.
@@ -1953,7 +1902,7 @@ incombe au propriétaire de cette dernière;
 b) l'évacuation à travers des fonds privés doit être tolérée contre pleine indemnité pour le dommage causé;
 
 725.1
-- 40 c) le propriétaire d'une canalisation générale a l'obligation de recevoir, contre
+- 38 c) le propriétaire d'une canalisation générale a l'obligation de recevoir, contre
 indemnité, l'eau provenant de la voie publique lorsque cette canalisation le
 permet. Il incombe au propriétaire de la voie publique de construire et d'entretenir les regards recevant les eaux de la chaussée et les raccordements au
 collecteur principal.
@@ -2011,7 +1960,7 @@ Distances non déterminées par des alignements:
 a) Voies cantonales
 
 725.1
-- 41 1
+- 39 1
 
 Lorsqu'elle n'est pas déterminée par un alignement ou que les alignements
 fixés par un plan antérieur à la présente loi sont reconnus insuffisants, la distance à observer le long des routes cantonales pour les constructions et autres
@@ -2060,7 +2009,7 @@ Lorsque la limite de la voie publique coïncide avec l'alignement, aucune partie
 de bâtiment ne peut être construite à l'intérieur du gabarit d'espace libre à
 
 725.1
-- 42 moins de 4 m 50 m au-dessus de la chaussée et de 2 m 50 au-dessus du trottoir.
+- 40 moins de 4 m 50 m au-dessus de la chaussée et de 2 m 50 au-dessus du trottoir.
 2
 Dans le cadre des hauteurs mentionnées au premier alinéa, aucune porte, aucun portail ou volet ne doit pouvoir s'ouvrir dans le gabarit d'espace libre de la
 voie publique.
@@ -2107,7 +2056,7 @@ L'autorité compétente peut, pour de justes motifs et à condition que ni l'int
 exceptions aux dispositions qui précèdent relatives à la construction de bâtiments et autres ouvrages dans la zone de protection des voies publiques.
 
 725.1
-- 43 2
+- 41 2
 
 L'autorisation peut être assortie de charges et conditions particulières susceptibles d'être mentionnées au Registre foncier comme restrictions de droit public
 à la propriété foncière.
@@ -2155,7 +2104,7 @@ L'aire de ces emplacements sera suffisante pour que les services prévisibles
 de livraison à domicile n'encombrent pas la voie publique.
 
 725.1
-- 44 Art. 216 b) Bâtiments et installations existants
+- 42 Art. 216 b) Bâtiments et installations existants
 Le propriétaire d'un bâtiment ou d'une installation existants peut également
 être tenu d'aménager les places de stationnement et les voies de circulation
 nécessaires pour les usagers et les visiteurs, en tenant compte des conditions
@@ -2205,7 +2154,7 @@ Les propriétaires de bâtiments ou d'installations, qui ne peuvent être astrei
 d'une place de stationnement commune dans le sens de l'article 220, peuvent
 
 725.1
-- 45 être appelés à contribuer aux frais d'aménagement de moyens de parcage ou de
+- 43 être appelés à contribuer aux frais d'aménagement de moyens de parcage ou de
 garage publics dans le quartier, à raison des avantages qu'ils en retirent.
 2
 Les articles 70 et suivants et, particulièrement l'article 76, alinéa 2, lettre b,
@@ -2255,7 +2204,7 @@ Les dispositions qui précèdent relatives aux aires de stationnement et aux
 voies de circulation pour véhicules à moteur sont applicables par analogie.
 
 725.1
-- 46 -
+- 44 -
 
 Chapitre 3: Acquisition de la propriété foncière et indemnité
 Art. 2252 Acquisition de la propriété
@@ -2264,32 +2213,12 @@ terrains et des autres droits nécessaires à la construction et à l'entretien 
 voies publiques sont acquis dans le cadre de la procédure d'expropriation ou
 dans le cadre de la procédure d'améliorations foncières conformément à l'article
 58.
-Art. 2262 Expropriation matérielle
-1
-Les restrictions de droit public à la propriété résultant de la présente loi et
-celles résultant d'arrêtés ou de décisions fondés sur cette dernière donnent droit
-à une pleine indemnité:
-a) lorsque dans leurs effets elles équivalent à une expropriation;
-b) lorsqu'une telle prétention est expressément prévue dans la loi.
-2
-L'indemnité d'expropriation est due par la collectivité qui a pris la décision
-relative à la restriction du droit de propriété.
-3
-L'indemnité est calculée au jour de l'entrée en vigueur de la restriction du droit
-de propriété. Ce moment est également déterminant pour l'annonce et le paiement des intérêts de la créance en indemnisation.
-4
-Les demandes d'indemnité doivent être adressées à l'autorité compétente.
-Pour le surplus, les principes relatifs à l'expropriation formelle sont applicables par analogie.
-Art. 2272 Prescription
-Les prétentions à l'indemnité d'expropriation se prescrivent par cinq ans à
-partir de l'entrée en vigueur de la restriction à la propriété mais au plus tard dix
-ans après sa survenance.
-Art. 227bis2 Remboursement
-1
-L'indemnité doit être remboursée de manière équitable par tout propriétaire,
-lorsque la restriction à la propriété est par la suite diminuée de façon essentielle ou lorsqu'elle est supprimée.
-2
-Le droit au remboursement s'éteint une année après la réduction ou la disparition de la restriction.
+Art. 2262,7
+Abrogé
+Art. 2272,7
+Abrogé
+Art. 227bis2,7
+Abrogé
 
 Titre 4: Autorités compétentes - Infractions
 Chapitre 1: Autorités compétentes
@@ -2299,9 +2228,7 @@ Sous réserve des compétences de l'autorité fédérale, les voies publiques so
 placées sous la haute surveillance du Conseil d'Etat.
 2
 Cette haute surveillance est exercée par l'intermédiaire du département compétent.
-
-725.1
-- 47 Art. 229 Surveillance
+Art. 229 Surveillance
 1
 Le département compétent est l'autorité de surveillance des voies publiques
 cantonales de même que des routes et chemins privés affectés à l'usage général
@@ -2323,7 +2250,9 @@ de recours au Conseil d'Etat.
 Les autorisations délivrées par les communes contrairement aux dispositions
 de la présente loi peuvent être annulées par le Conseil d'Etat sur demande du
 département compétent ou sur recours de tout intéressé.
-Art. 2312 Police de la route
+
+725.1
+- 45 Art. 2312 Police de la route
 Les agents assermentés de la police cantonale et communale et les cantonniers,
 par voie de service, dénoncent les infractions aux dispositions de la présente
 loi.
@@ -2347,9 +2276,7 @@ entendues.
 5
 La pose et l'entretien de ces panneaux incombent à ceux qui ont la charge d'entretien de ces voies publiques. A défaut d'entente, le département compétent
 décide.
-
-725.1
-- 48 Art. 2332 Recours
+Art. 2332 Recours
 1
 Tout particulier et toute collectivité intéressés peuvent recourir au Conseil
 d'Etat contre les décisions prises par les communes ou le département compétent en application de la présente loi.
@@ -2358,10 +2285,9 @@ Abrogé.
 
 Chapitre 2: Infractions
 Art. 234
+1
 
 Mesures
-
-1
 
 Lorsque des communes ou des particuliers ne donnent pas suite aux décisions
 qui leur sont notifiées en vertu de la présente loi et de ses dispositions d'exécution, l'autorité de surveillance prend toute mesure utile en lieu et place et aux
@@ -2375,7 +2301,9 @@ propriétaires fonciers ou titulaires d'entreprises.
 4
 L'autorité communale peut, au besoin, s'adresser au département compétent
 afin que celui-ci pourvoie à l'exécution des décisions qu'elle a prises.
-Art. 2352 Dispositions pénales
+
+725.1
+- 46 Art. 2352 Dispositions pénales
 1
 Sont punies d'amende jusqu'à 100 000 francs les contraventions aux dispositions de la présente loi d'exécution et règlements communaux s'y rapportant,
 ainsi que les infractions aux autorisations données et aux décisions prises en
@@ -2403,10 +2331,7 @@ en procédure de recours.
 Art. 2362 Organes de répression des contraventions
 1
 L'autorité de surveillance désignée par l'article 229 est compétente pour prononcer les sanctions en tant qu'elles ne relèvent pas du juge pénal.
-
-725.1
-- 49 2
-
+2
 En cas de carence de l'autorité communale, le département compétent se substituera à elle.
 3
 La procédure de réclamation et de recours est réglée par la législation spéciale.
@@ -2432,7 +2357,9 @@ Celle-ci avise le contrevenant et l'invite à formuler ses observations dans les
 14 jours. Elle procède à l'enquête, entend les témoins qu'elle assermente et fixe
 les dommages après avoir, au besoin, ordonné une expertise. Les témoins sont
 indemnisés conformément au décret du 17 novembre 1977 fixant le tarif des
-frais et des dépens en matière administrative. Les frais d'enquête et de décision
+
+725.1
+- 47 frais et des dépens en matière administrative. Les frais d'enquête et de décision
 sont mis à la charge du contrevenant. S'il y a plusieurs coupables, ceux-ci peuvent être condamnés à payer solidairement le dommage et les frais.
 3
 La décision est notifiée aux intéressés sous pli recommandé.
@@ -2454,9 +2381,7 @@ diplôme suisse ou d'un diplôme étranger reconnu équivalent.
 Art. 2452 Abrogation et modification
 1
 Sont abrogées toutes dispositions contraires à la présente loi, notamment:
-
-725.1
-- 50 a) l'article 5 de la loi du 1er décembre 1887 concernant les expropriations pour
+a) l'article 5 de la loi du 1er décembre 1887 concernant les expropriations pour
 cause d'utilité dont la nouvelle teneur est la suivante:
 «1 Lorsque le droit d'expropriation est requis pour une œuvre d'utilité publique, une demande motivée doit être déposée auprès du Conseil d'Etat qui
 désigne l'organe d'instruction.
@@ -2482,7 +2407,9 @@ La décision du Conseil d'Etat relative à l'expropriation est également néces
 La décision du Conseil d'Etat peut être déférée par la voie de recours de
 droit administratif auprès du Tribunal cantonal, dans les trente jours dès la
 notification.»
-b) l'article 29 de la loi du 24 juin 1980 sur la gestion et le contrôle administratifs et financiers du canton est modifié comme il suit:
+
+725.1
+- 48 b) l'article 29 de la loi du 24 juin 1980 sur la gestion et le contrôle administratifs et financiers du canton est modifié comme il suit:
 «1 Dans la mesure où des dépenses sans base légale au sens de l'article 3 de
 la présente loi ne sont pas soumises à la votation populaire, elles sont décidées par le Grand Conseil et approuvées avec le budget.
 2
@@ -2504,10 +2431,7 @@ pour autant qu’il existe un plan de route en force.
 2
 Les procédures d’expropriation pendantes lors de l’entrée en vigueur de la
 révision de la présente loi sont achevées selon l’ancien droit.
-
-725.1
-- 51 3
-
+3
 Sont caducs les droits d’expropriation conférés plus de cinq ans avant
 l’entrée en vigueur de la présente révision de la loi et pour lesquels la procédure d’estimation n’a pas été introduite et poursuivie.
 4
@@ -2523,7 +2447,9 @@ expropriation est antérieure à son entrée en vigueur.
 Ainsi adopté en seconds débats, en séance du 3 septembre 1965.
 Le président du Grand Conseil: A. Copt
 Les secrétaires: H. Parchet, W. Perrig
-Intitulé et modifications
+
+725.1
+- 49 Intitulé et modifications
 
 Publication
 
@@ -2554,14 +2480,17 @@ L sur les transports publics du 28 septembre
 1998: n.t.: art. 128, 136
 RO/VS 1999, 6
 5
-Modification du 6 décembre 2002: n.t.: art.
-BO No 17/2006
+Modification du 6 décembre 2002: n.t.: art. RO/VS 2006, 21
 9ter
 6
 Modification du 13 septembre 2007: n.t.: art.
 16, 17, 80, 87, 111, 112, 200 (valable jusqu’au
 31.12.2010)
-BO No 52/2007
+RO/VS 2007, 168
+7
+Modification du 8 mai 2008: a.: art. 53, 226,
+227, 227bis; n.t.: art. 52, 69, 133
+BO No 23/2008
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
@@ -2576,3 +2505,4 @@ Vigueur
 1.5.2006
 
 1.1.2008
+1.1.2009
