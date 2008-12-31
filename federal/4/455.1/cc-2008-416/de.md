@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20080901-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 

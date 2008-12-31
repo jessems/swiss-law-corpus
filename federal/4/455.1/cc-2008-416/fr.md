@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20080901-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
