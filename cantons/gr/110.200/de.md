@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50584/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/50589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ Kreis Belfort mit den Gemeinden Alvaneu, Brienz/Brinzauls, Lantsch/Lenz, Schmitt
 
 3.
 
-Kreis Bergün mit den Gemeinden Bergün/Bravuogn, Filisur und Wiesen;
+Kreis Bergün mit den Gemeinden Bergün/Bravuogn, Filisur und Wiesen 3 ;
 
 4.
 
@@ -61,17 +61,17 @@ Kreis Avers mit der Gemeinde Avers;
 
 2.
 
-Kreis Domleschg mit den Gemeinden Almens, Feldis/Veulden, Fürstenau, Paspels, Pratval, Rodels,
-Rothenbrunnen, Scharans, Scheid, Sils i.D., Trans und Tumegl/Tomils;
+Kreis Domleschg mit den Gemeinden Almens, Feldis/Veulden 4 , Fürstenau, Paspels, Pratval, Rodels,
+Rothenbrunnen, Scharans, Scheid 5 , Sils i.D., Trans 6 und Tumegl/Tomils 7 ;
 
 3.
 
-Kreis Rheinwald mit den Gemeinden Hinterrhein, Medels i.Rh. 3 , Nufenen, Splügen 4 und Sufers;
+Kreis Rheinwald mit den Gemeinden Hinterrhein, Medels i.Rh. 8 , Nufenen, Splügen 9 und Sufers;
 
 4.
 
-Kreis Schams mit den Gemeinden Andeer, Ausserferrera 5 , Casti-Wergenstein, Clugin, Donath 6 , Innerferrera 7 ,
-Lohn, Mathon, Patzen-Fardün 8 , Pignia, Rongellen und Zillis-Reischen;
+Kreis Schams mit den Gemeinden Andeer 10 , Ausserferrera 11 , Casti-Wergenstein, Clugin 12 , Donath 13 ,
+Innerferrera 14 , Lohn, Mathon, Patzen-Fardün 15 , Pignia 16 , Rongellen und Zillis-Reischen;
 
 5.
 
@@ -108,7 +108,7 @@ Kreis Sur Tasna mit den Gemeinden Ardez, Guarda, Lavin, Susch, Tarasp und Zernez
 
 4.
 
-Kreis Val Müstair mit den Gemeinden Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv und Valchava.
+17 Kreis Val Müstair mit den Gemeinden Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv und Valchava.
 
 VI.
 
@@ -116,7 +116,7 @@ Bezirk Landquart umfassend:
 
 1.
 
-Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis, Mastrils, Says 9 , Trimmis 10 , Untervaz und Zizers;
+Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis, Mastrils, Says 18 , Trimmis 19 , Untervaz und Zizers;
 
 2.
 
@@ -161,12 +161,12 @@ Kreis Chur mit der Gemeinde Chur;
 
 2.
 
-Kreis Churwalden mit den Gemeinden Churwalden, Malix, Parpan, Praden und Tschiertschen;
+Kreis Churwalden mit den Gemeinden Churwalden, Malix, Parpan, Praden 20 und Tschiertschen 21 ;
 
 3.
 
-Kreis Schanfigg mit den Gemeinden Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig 11 , Peist
-und St. Peter 12 .
+Kreis Schanfigg mit den Gemeinden Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig 22 , Peist
+und St. Peter 23 .
 
 X.
 
@@ -174,7 +174,7 @@ Bezirk Prättigau/Davos umfassend:
 
 1.
 
-Kreis Davos mit der Gemeinde Davos;
+Kreis Davos mit der Gemeinde Davos 24 ;
 
 2.
 
@@ -190,7 +190,7 @@ Kreis Küblis mit den Gemeinden Conters i.P., Küblis und Saas i.P.;
 
 5.
 
-Kreis Luzein mit den Gemeinden Luzein, St. Antönien 13 und St. Antönien-Ascharina 14 ;
+Kreis Luzein mit den Gemeinden Luzein, St. Antönien 25 und St. Antönien-Ascharina 26 ;
 
 6.
 
@@ -198,7 +198,7 @@ Kreis Schiers mit den Gemeinden Grüsch und Schiers;
 
 7.
 
-Kreis Seewis mit den Gemeinden Fanas, Seewis 15 und Valzeina.
+Kreis Seewis mit den Gemeinden Fanas, Seewis 27 und Valzeina.
 
 XI.
 
@@ -211,13 +211,13 @@ Trun;
 
 2.
 
-Kreis Ilanz mit den Gemeinden Castrisch, Falera, Flond, Ilanz, Laax, Ladir, Luven, Pitasch, Riein, Ruschein,
+Kreis Ilanz mit den Gemeinden Castrisch, Falera, Flond 28 , Ilanz, Laax, Ladir, Luven, Pitasch, Riein, Ruschein,
 Sagogn, Schluein, Schnaus, Sevgein, Valendas und Versam;
 
 3.
 
-Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 16 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
-Surcasti 17 , Surcuolm, Tersnaus 18 , Uors-Peiden 19 , Vals, Vignogn, Vella und Vrin;
+Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 29 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
+Surcasti 30 , Surcuolm 31 , Tersnaus 32 , Uors-Peiden 33 , Vals, Vignogn, Vella und Vrin;
 
 4.
 
@@ -233,7 +233,7 @@ Art.
 
 Änderungen
 
-1 Die Vorschriften des kantonalen Gemeindegesetzes 20 über die Eingemeindung und über die Festsetzung
+1 Die Vorschriften des kantonalen Gemeindegesetzes 34 über die Eingemeindung und über die Festsetzung
 
 und Änderung von Gemeindegrenzen finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
 2 Die Festsetzung und Änderung von Gemeinde- und Kreisgrenzen gilt ohne weiteres auch für den Bezirk.
@@ -258,9 +258,8 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz vom 1. April 1851 21 aufgehoben.
+Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz vom 1. April 1851 35 aufgehoben.
 Endnoten
-
 1
 
 B vom 23. Februar 1999, 57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
@@ -271,89 +270,159 @@ In der neuen KV Art. 68; BR 110.100
 
 3
 
-Medels i.Rh. und Splügen zur Gemeine Splügen vereinigt; GRB vom 7. Dezember 2005, B vom 6. September 2005, 977,
-GRP 2005/2006, 815
+Davos und Wiesen zur Gemeinde Davos vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 67; GRP 2008/2009,
+69; am 1. Januar 2009 in Kraft getreten.
 
 4
 
-Medels i.Rh. und Splügen zur Gemeine Splügen vereinigt; GRB vom 7. Dezember 2005, B vom 6. September 2005, 977,
-GRP 2005/2006, 815
+Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27.
+Mai 2008, 49; GRP 2008/2009, 76; am 1. Januar 2009 in Kraft getreten.
 
 5
 
-Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007,
-418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
+Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27.
+Mai 2008, 49; GRP 2008/2009, 76; am 1. Januar 2009 in Kraft getreten.
 
 6
 
-Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom 26. November 2002; B vom 17. September 2002,
-177; GRP 2002/2003, 700; die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in Farden.
+Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27.
+Mai 2008, 49; GRP 2008/2009, 76; am 1. Januar 2009 in Kraft getreten.
 
 7
+
+Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27.
+Mai 2008, 49; GRP 2008/2009, 76; am 1. Januar 2009 in Kraft getreten.
+
+8
+
+Medels i.Rh. und Splügen zur Gemeinde Splügen vereinigt; GRB vom 7. Dezember 2005, B vom 6. September 2005, 977,
+GRP 2005/2006, 815
+
+9
+
+Medels i.Rh. und Splügen zur Gemeinde Splügen vereinigt; GRB vom 7. Dezember 2005, B vom 6. September 2005, 977,
+GRP 2005/2006, 815
+
+10
+
+Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9. Dezember 2008; B vom 19. August 2008, 533;
+GRP 2008/2009, 424; am 1. Januar 2009 in Kraft getreten.
+
+11
 
 Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007,
 418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
 
-8
+12
+
+Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9. Dezember 2008; B vom 19. August 2008, 533;
+GRP 2008/2009, 424; am 1. Januar 2009 in Kraft getreten.
+
+13
 
 Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom 26. November 2002; B vom 17. September 2002,
 177; GRP 2002/2003, 700; die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in Farden.
 
-9
-
-Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 383; GRP
-2007/2008, 344; am 1. Januar 2008 in Kraft getreten.
-
-10
-
-Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 383; GRP
-2007/2008, 344; am 1. Januar 2008 in Kraft getreten.
-
-11
-
-Pagig und St. Peter zur Gemeinde St. Peter-Pagig vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 400;
-GRP 2007/2008, 348; am 1. Januar 2008 in Kraft getreten.
-
-12
-
-Pagig und St. Peter zur Gemeinde St. Peter-Pagig vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 400;
-GRP 2007/2008, 348; am 1. Januar 2008 in Kraft getreten.
-
-13
-
-St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
-Mai 2006, 331; GRP 2006/2007, 272
-
 14
 
-St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
-Mai 2006, 331; GRP 2006/2007, 272
+Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007,
+418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
 
 15
 
-Seewis im Prättigau
+Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom 26. November 2002; B vom 17. September 2002,
+177; GRP 2002/2003, 700; die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in Farden.
 
 16
+
+Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9. Dezember 2008; B vom 19. August 2008, 533;
+GRP 2008/2009, 424; am 1. Januar 2009 in Kraft getreten.
+
+17
+
+Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv und Valchava zur Gemeinde Val Müstair vereinigt; GRB vom 28. August
+2008; B vom 3. Juni 2008, 167; GRP 2008/2009, 78; am 1. Januar 2009 in Kraft getreten.
+
+18
+
+Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 383; GRP
+2007/2008, 344; am 1. Januar 2008 in Kraft getreten.
+
+19
+
+Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 383; GRP
+2007/2008, 344; am 1. Januar 2008 in Kraft getreten.
+
+20
+
+Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB vom 9. Dezember 2008; B vom 9.
+September 2008, 681; GRP 2008/2009, 430; am 1. Januar 2009 in Kraft getreten.
+
+21
+
+Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB vom 9. Dezember 2008; B vom 9.
+September 2008, 681; GRP 2008/2009, 430; am 1. Januar 2009 in Kraft getreten.
+
+22
+
+Pagig und St. Peter zur Gemeinde St. Peter-Pagig vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 400;
+GRP 2007/2008, 348; am 1. Januar 2008 in Kraft getreten.
+
+23
+
+Pagig und St. Peter zur Gemeinde St. Peter-Pagig vereinigt; GRB vom 3. Dezember 2007; B vom 14. August 2007, 400;
+GRP 2007/2008, 348; am 1. Januar 2008 in Kraft getreten.
+
+24
+
+Davos und Wiesen zur Gemeinde Davos vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 67; GRP 2008/2009,
+69; am 1. Januar 2009 in Kraft getreten.
+
+25
+
+St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
+Mai 2006, 331; GRP 2006/2007, 272
+
+26
+
+St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
+Mai 2006, 331; GRP 2006/2007, 272
+
+27
+
+Seewis im Prättigau
+
+28
+
+Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember 2008; B vom 19. August 2008, 547; GRP
+2008/2009, 426; am 1. Januar 2009 in Kraft getreten.
+
+29
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; GRB vom 27. November 2001; B vom
 11. September 2001, 407; GRP 2001/2002, 434
 
-17
+30
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
 
-18
+31
+
+Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember 2008; B vom 19. August 2008, 547; GRP
+2008/2009, 426; am 1. Januar 2009 in Kraft getreten.
+
+32
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
 
-19
+33
 
 Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
 
-20
+34
 
 BR 175.050
 
-21
+35
 
 aRB 17 und Änderungen gemäss Sachwortregister BR
