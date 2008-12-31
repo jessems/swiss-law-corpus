@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2008-09-18"
-source: "https://www.lexfind.ch/tolv/177100/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/177102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -101,64 +101,89 @@ Art. 12 Traitement des données concernant les personnes soumises au concordat
 1 Le service des armes, explosifs et autorisations tient un fichier des entreprises, des succursales et des agents de sécurité titulaires d’une autorisation délivrée par le canton. (3)
 2 Il communique régulièrement aux autorités compétentes des cantons concordataires l’état des personnes soumises au concordat et autorisées dans le canton.
 Art. 13 Emoluments
-1 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments suivants : (3)
-a)
-
-octroi et renouvellement d’une autorisation d’exploiter
+1 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments suivants :
+a) octroi et renouvellement d'une autorisation d'exploiter (art. 8 du concordat)
 
 500 F
 
-b)
+b) examen pour les chefs d'entreprises et de succursales (art. 8, al. 2, et art. 9, al. 2, du concordat) :
+–
 
-octroi et renouvellement d’une autorisation d’engager du personnel
-
-300 F
-
-c)
-
-octroi d'une autorisation limitée dans le temps
-
-100 F
-
-d)
-
-octroi d’une autorisation d’exercer
-
-100 F
-
-e)
-
-octroi et renouvellement d'une autorisation de conducteur de chiens
-
-100 F
-
-f)
-
-examen pour les chefs d’entreprises et de succursales
+examen complet
 
 500 F
 
-g)
+–
 
-examen pour les conducteurs de chiens
-
-300 F
-
-h)
-
-reconnaissance d’autorisations, de certificats de capacité ou d'attestations d'aptitude de maître-chiens 100 F
-
-i)
-
-approbation du matériel utilisé
+répétition d'une partie
 
 200 F
 
-j)
+–
 
-duplicata d’une carte de légitimation
+répétition de deux parties
+
+400 F
+
+–
+
+répétition de trois parties
+
+500 F
+
+c) octroi et renouvellement d'une autorisation d'engager (art. 9 du concordat)
+
+300 F
+
+d) octroi et renouvellement d'une autorisation d'exercer (art. 10, al. 1 et 2, du concordat)
+
+300 F
+
+e) reconnaissance d'autorisations (art. 10, al. 3, du concordat) :
+–
+
+lorsque les autorisations présentées sont équivalentes à celles prévues par le concordat (application de
+la loi fédérale sur le marché intérieur)
+
+–
+
+dans les autres cas
+f) octroi d'une autorisation limitée dans le temps (art. 12, al. 2, du concordat)
+
+g) octroi et renouvellement d'une autorisation d'utiliser un chien (art. 10A, al. 1, du concordat)
+h) test d'aptitude pour conducteurs de chiens (art. 10A, al. 2 et 3, du concordat)
+
+gratuit
+200 à 300 F
+100 F
+50 à 100 F
+300 F
+
+i) reconnaissance d'autorisations, de certificats de capacité ou d'attestations d'aptitude de maîtres-chiens
+(art. 10A, al. 4, du concordat) :
+–
+
+lorsque les autorisations, les certificats de capacité ou les attestations d'aptitude sont équivalents à ceux
+prévus par le concordat (application de la loi fédérale sur le marché intérieur)
+
+gratuit
+
+–
+
+dans les autres cas
 
 100 F
+
+j)
+
+approbation du matériel utilisé (art. 20 du concordat)
+
+k)
+
+duplicata d'une carte de légitimation
+
+100 F
+100 F (6)
 
 2 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments prévus à l’alinéa 1 dès le dépôt de la requête et à différer l’examen de celle-ci en cas de nonpaiement.(3)
 3 Les émoluments restent acquis ou dus en cas de rejet ou de retrait de la requête.
@@ -193,11 +218,13 @@ Entrée en vigueur
 04.10.2006
 20.12.2006
 10.09.2008
+08.12.2008
 
 30.05.2006
 12.10.2006
 30.12.2006
 18.09.2008
+01.01.2009
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -207,3 +234,4 @@ a. : chap. II, 6, 8-9, 11
 3. n.t. : 2/2, 4, 7, 12/1, 13/1-2; a. : 3
 4. n. : 8, 9
 5. n. : 4/o
+6. n.t. : 13/1
