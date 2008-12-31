@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50584/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/50589/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Circolo di Belfort con i Comuni di Alvaneu, Brienz/Brinzauls, Lantsch/Lenz, Schm
 
 3.
 
-Circolo di Bergün con i Comuni di Bergün/Bravuogn, Filisur e Wiesen;
+Circolo di Bergün con i Comuni di Bergün/Bravuogn, Filisur e Wiesen 3 ;
 
 4.
 
@@ -62,17 +62,17 @@ Circolo di Avers con il Comune di Avers;
 
 2.
 
-Circolo di Domleschg con i Comuni di Almens, Feldis/Veulden, Fürstenau, Paspels, Pratval, Rodels,
-Rothenbrunnen, Scharans, Scheid, Sils i.D., Trans e Tumegl/Tomils;
+Circolo di Domleschg con i Comuni di Almens, Feldis/Veulden 4 , Fürstenau, Paspels, Pratval, Rodels,
+Rothenbrunnen, Scharans, Scheid 5 , Sils i.D., Trans 6 e Tumegl/Tomils 7 ;
 
 3.
 
-Circolo di Rheinwald con i Comuni di Hinterrhein, Medels i.Rh. 3 , Nufenen, Splügen e Sufers;
+Circolo di Rheinwald con i Comuni di Hinterrhein, Medels i.Rh. 8 , Nufenen, Splügen e Sufers;
 
 4.
 
-Circolo di Schams con i Comuni di Andeer, Ausserferrera 4 , Casti-Wergenstein, Clugin, Donath 5 , Innerferrera 6 ,
-Lohn, Mathon, Patzen-Fardün 7 , Pignia, Rongellen e Zillis-Reischen;
+Circolo di Schams con i Comuni di Andeer 9 , Ausserferrera 10 , Casti-Wergenstein, Clugin 11 , Donath 12 ,
+Innerferrera 13 , Lohn, Mathon, Patzen-Fardün 14 , Pignia 15 , Rongellen e Zillis-Reischen;
 
 5.
 
@@ -108,7 +108,7 @@ Circolo di Sur Tasna con i Comuni di Ardez, Guarda, Lavin, Susch, Tarasp e Zerne
 
 4.
 
-Circolo di Val Müstair con i Comuni di Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava.
+16 Circolo di Val Müstair con i Comuni di Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava.
 
 VI.
 
@@ -116,7 +116,7 @@ Distretto di Landquart comprendente:
 
 1.
 
-Circolo di Fünf Dörfer con i Comuni di Haldenstein, Igis, Mastrils, Says 8 , Trimmis 9 , Untervaz e Zizers;
+Circolo di Fünf Dörfer con i Comuni di Haldenstein, Igis, Mastrils, Says 17 , Trimmis 18 , Untervaz e Zizers;
 
 2.
 
@@ -132,9 +132,8 @@ Circolo della Bregaglia con i Comuni di Bondo, Castasegna, Soglio, Stampa e Vico
 
 2.
 
-Circolo dell'Oberengadin con i Comuni di Bever, Celerina/
-Schlarigna, Madulain, Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl, Silvaplana e
-Zuoz.
+Circolo dell'Oberengadin con i Comuni di Bever, Celerina/Schlarigna, Madulain, Pontresina, La Punt-Chamues-ch,
+Samedan, St. Moritz, S-chanf, Sils i.E./Segl, Silvaplana e Zuoz.
 
 VIII.
 
@@ -162,12 +161,12 @@ Circolo di Coira con il Comune di Coira;
 
 2.
 
-Circolo di Churwalden con i Comuni di Churwalden, Malix, Parpan, Praden e Tschiertschen;
+Circolo di Churwalden con i Comuni di Churwalden, Malix, Parpan, Praden 19 e Tschiertschen 20 ;
 
 3.
 
-Circolo di Schanfigg con i Comuni di Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig 10 , Peist
-e St. Peter 11 .
+Circolo di Schanfigg con i Comuni di Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig 21 , Peist
+e St. Peter 22 .
 
 X.
 
@@ -191,7 +190,7 @@ Circolo di Küblis con i Comuni di Conters i.P., Küblis e Saas i.P.;
 
 5.
 
-Circolo di Luzein con i Comuni di Luzein, St. Antönien 12 e St. Antönien-Ascharina 13 ;
+Circolo di Luzein con i Comuni di Luzein, St. Antönien 23 e St. Antönien-Ascharina 24 ;
 
 6.
 
@@ -217,8 +216,8 @@ Sagogn, Schluein, Schnaus, Sevgein, Valendas e Versam;
 
 3.
 
-Circolo della Lumnezia/Lugnez con i Comuni di Camuns 14 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
-Surcasti 15 , Surcuolm, Tersnaus 16 , Uors-Peiden 17 , Vals, Vignogn, Vella e Vrin;
+Circolo della Lumnezia/Lugnez con i Comuni di Camuns 25 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
+Surcasti 26 , Surcuolm 27 , Tersnaus 28 , Uors-Peiden 29 , Vals, Vignogn, Vella e Vrin;
 
 4.
 
@@ -234,7 +233,7 @@ Art.
 
 Modifiche
 
-1 Le prescrizioni della legge cantonale sui comuni 18 relative alla fusione di comuni e alla determinazione e modifica dei
+1 Le prescrizioni della legge cantonale sui comuni 30 relative alla fusione di comuni e alla determinazione e modifica dei
 
 confini comunali sono applicate per analogia ai circoli appartenenti allo stesso distretto.
 2 La determinazione e la modifica dei confini comunali e di circolo fa pure stato per il distretto.
@@ -272,76 +271,136 @@ Nella nuova Cost. cant. art. 68; CSC 110.100
 
 3
 
-Medels i.Rh. e Splügen aggregati a formare il Comune di Splügen; DGC del 7 dic. 2005, M del 6 set. 2005, 977, PGC
-2005/2006, 815
+Davos e Wiesen aggregati a formare il Comune di Davos; DGC del 28 agosto 2008; M del 27 maggio 2008, 67; PGC
+2008/2009, 69; entrata in vigore il 1° gennaio 2009.
 
 4
 
-Ausserferrera e Innerferrera aggregati a formare il Comune di Ferrera; DGC del 3 dicembre 2007; M del 14 ago. 2007,
-418; PGC 2007/2008, 349; entrata in vigore il 1° gen. 2008.
+Feldis/Veulden, Scheid, Trans e Tumegl/Tomils aggregati a formare il Comune di Tomils; DGC del 28 agosto 2008; M del
+27 maggio 2008, 49; PGC 2008/2009, 76; entrata in vigore il 1° gennaio 2009.
 
 5
 
-Donath e Patzen-Fardün aggregati a formare il Comune di Donat; DGC del 26 nov. 2002; M del 17 set. 2002, 177; PGC
-2002/2003, 700; i nomi delle località sono stati modificati come segue: Patzen in Pazen e Fardün in Farden.
+Feldis/Veulden, Scheid, Trans e Tumegl/Tomils aggregati a formare il Comune di Tomils; DGC del 28 agosto 2008; M del
+27 maggio 2008, 49; PGC 2008/2009, 76; entrata in vigore il 1° gennaio 2009.
 
 6
+
+Feldis/Veulden, Scheid, Trans e Tumegl/Tomils aggregati a formare il Comune di Tomils; DGC del 28 agosto 2008; M del
+27 maggio 2008, 49; PGC 2008/2009, 76; entrata in vigore il 1° gennaio 2009.
+
+7
+
+Feldis/Veulden, Scheid, Trans e Tumegl/Tomils aggregati a formare il Comune di Tomils; DGC del 28 agosto 2008; M del
+27 maggio 2008, 49; PGC 2008/2009, 76; entrata in vigore il 1° gennaio 2009.
+
+8
+
+Medels i.Rh. e Splügen aggregati a formare il Comune di Splügen; DGC del 7 dic. 2005, M del 6 set. 2005, 977, PGC
+2005/2006, 815
+
+9
+
+Andeer, Clugin e Pignia aggregati a formare il Comune di Andeer ; DGC del 9 dicembre 2008; M del 19 agosto 2008, 533;
+PGC 2008/2009, 424; entrata in vigore il 1° gennaio 2009.
+
+10
 
 Ausserferrera e Innerferrera aggregati a formare il Comune di Ferrera; DGC del 3 dicembre 2007; M del 14 ago. 2007,
 418; PGC 2007/2008, 349; entrata in vigore il 1° gen. 2008.
 
-7
-
-Donath e Patzen-Fardün aggregati a formare il Comune di Donat; DGC del 26 nov. 2002; M del 17 set. 2002, 177; PGC
-2002/2003, 700; i nomi delle località sono stati modificati come segue: Patzen in Pazen e Fardün in Farden.
-
-8
-
-Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 383; PGC
-2007/2008, 344; entrata in vigore il 1° gen. 2008.
-
-9
-
-Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 383; PGC
-2007/2008, 344; entrata in vigore il 1° gen. 2008.
-
-10
-
-Pagig e St. Peter aggregati a formare il Comune di St. Peter-Pagig ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 400;
-PGC 2007/2008, 348; entrata in vigore il 1° gen. 2008.
-
 11
 
-Pagig e St. Peter aggregati a formare il Comune di St. Peter-Pagig ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 400;
-PGC 2007/2008, 348; entrata in vigore il 1° gen. 2008.
+Andeer, Clugin e Pignia aggregati a formare il Comune di Andeer ; DGC del 9 dicembre 2008; M del 19 agosto 2008,
+533; PGC 2008/2009, 424; entrata in vigore il 1° gennaio 2009.
 
 12
 
-St. Antönien e St. Antönien-Ascharina aggregati a formare il Comune di St. Antönien; DGC del 1° set. 2006, M del 30
-mag. 2006, 331, PGC 2006/2007, 272
+Donath e Patzen-Fardün aggregati a formare il Comune di Donat; DGC del 26 novembre 2002; M del 17 settembre 2002,
+177; PGC 2002/2003, 700; i nomi delle località sono stati modificati come segue: Patzen in Pazen e Fardün in Farden.
 
 13
 
+Ausserferrera e Innerferrera aggregati a formare il Comune di Ferrera; DGC del 3 dicembre 2007; M del 14 ago. 2007,
+418; PGC 2007/2008, 349; entrata in vigore il 1° gen. 2008.
+
+14
+
+Donath e Patzen-Fardün aggregati a formare il Comune di Donat; DGC del 26 novembre 2002; M del 17 settembre 2002,
+177; PGC 2002/2003, 700; i nomi delle località sono stati modificati come segue: Patzen in Pazen e Fardün in Farden.
+
+15
+
+Andeer, Clugin e Pignia aggregati a formare il Comune di Andeer ; DGC del 9 dicembre 2008; M del 19 agosto 2008,
+533; PGC 2008/2009, 424; entrata in vigore il 1° gennaio 2009.
+
+16
+
+Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava aggregati a formare il Comune di Val Monastero; DGC del 28
+agosto 2008; M del 3 giugno 2008, 167; PGC 2008/2009, 78; entrata in vigore il 1° gennaio 2009.
+
+17
+
+Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 383; PGC
+2007/2008, 344; entrata in vigore il 1° gen. 2008.
+
+18
+
+Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 383; PGC
+2007/2008, 344; entrata in vigore il 1° gen. 2008.
+
+19
+
+Praden e Tschiertschen aggregati a formare il Comune di Tschiertschen-Praden; DGC del 9 dicembre 2008; M del 9
+settembre 2008, 681; PGC 2008/2009, 430; entrata in vigore il 1° gennaio 2009.
+
+20
+
+Praden e Tschiertschen aggregati a formare il Comune di Tschiertschen-Praden; DGC del 9 dicembre 2008; M del 9
+settembre 2008, 681; PGC 2008/2009, 430; entrata in vigore il 1° gennaio 2009.
+
+21
+
+Pagig e St. Peter aggregati a formare il Comune di St. Peter-Pagig ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 400;
+PGC 2007/2008, 348; entrata in vigore il 1° gen. 2008.
+
+22
+
+Pagig e St. Peter aggregati a formare il Comune di St. Peter-Pagig ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 400;
+PGC 2007/2008, 348; entrata in vigore il 1° gen. 2008.
+
+23
+
 St. Antönien e St. Antönien-Ascharina aggregati a formare il Comune di St. Antönien; DGC del 1° set. 2006, M del 30
 mag. 2006, 331, PGC 2006/2007, 272
 
-14
+24
+
+St. Antönien e St. Antönien-Ascharina aggregati a formare il Comune di St. Antönien; DGC del 1° set. 2006, M del 30
+mag. 2006, 331, PGC 2006/2007, 272
+
+25
 
 Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; DGC del 27 nov. 2001; M dell’11
 set. 2001, 407, PGC 2001/2002, 434
 
-15
+26
 
-Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
+Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camuns
 
-16
+27
 
-Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
+Flond e Surcuolm aggregati a formare il Comune di Mundaun; DGC del 9 dicembre 2008; M del 19 agosto 2008, 547;
+PGC 2008/2009, 426; entrata in vigore il 1° gennaio 2009.
 
-17
+28
 
-Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
+Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camuns
 
-18
+29
+
+Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camuns
+
+30
 
 CSC 175.050
