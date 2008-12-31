@@ -1,0 +1,44 @@
+---
+jurisdiction: "SG"
+number: "331.536.3"
+title: "Regierungsbeschluss über den Vertrag zwischen dem Verein Betagtenheim Halden, St.Gallen, und santésuisse - Die Schweizer Krankenversicherer betreffend Spitex-Pflichtleistungen in den betreuten Wohnungen"
+lang: "de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/83436/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16893"
+format: "pdf"
+---
+
+331.536.3
+
+Regierungsbeschluss
+über den Vertrag zwischen dem Verein Betagtenheim Halden,
+St.Gallen, und santésuisse – Die Schweizer Krankenversicherer
+betreffend Spitex-Pflichtleistungen in den betreuten Wohnungen
+vom 24. Februar 2009 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19942
+als Beschluss:
+
+Art. 1.
+1 Der zwischen dem Verein Betagtenheim Halden, St.Gallen, und santésuisse
+– Die Schweizer Krankenversicherer am 7. Januar 2009 abgeschlossene
+Vertrag betreffend Spitex-Pflichtleistungen nach KVG in den betreuten
+Wohnungen des Vereins Betagtenheim Halden, St.Gallen, wird genehmigt.
+Art. 2.
+1 Dieser Beschluss wird ab 1. Januar 2009 angewendet.
+Art. 3.
+1 Gegen diesen Beschluss kann nach Art. 53 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19943 Beschwerde beim
+Bundesverwaltungsgericht geführt werden.
+Die Präsidentin der Regierung:
+Heidi Hanselmann
+Der Staatssekratär:
+Canisius Braun
+
+1 Im Amtsblatt veröffentlicht am 9. März 2009, ABl 2009, 742; in Vollzug
+ab 1. Januar2009.
+2 SR 832.10.
+3 SR 832.10.
