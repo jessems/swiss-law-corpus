@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105529/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -135,15 +135,16 @@ Universitätsspitäler und weitere inner-, ausser- oder interkantonale Leistungs
 
 Art. 10
 Regionale Spitalzentren (RSZ)
-1 Der Regierungsrat bezeichnet die Regionalen Spitalzentren (RSZ), die für die Sicherstellung der
+1 Der Regierungsrat bezeichnet kantonal letztinstanzlich [Fassung vom 10. 4. 2008] die Regionalen
 
-umfassenden Grundversorgung in den Regionen notwendig sind.
+Spitalzentren (RSZ), die für die Sicherstellung der umfassenden Grundversorgung in den Regionen
+notwendig sind.
 2 Die RSZ können in besonderen Vereinbarungen beauftragt werden, Leistungen in hoch spezialisierter
 
 Versorgung zu erbringen und in Ergänzung zu den Universitätsspitälern Lehre und Forschung zu
 betreiben.
-3 Den RSZ können mit Leistungsverträgen weitere Aufgaben übertragen werden.
 
+3 Den RSZ können mit Leistungsverträgen weitere Aufgaben übertragen werden.
 4 Der Regierungsrat berücksichtigt weitere inner-, ausser- und interkantonale Leistungserbringer für die
 
 Leistungserbringung in Bereichen der umfassenden Grundversorgung, soweit dies aus medizinischen,
@@ -212,8 +213,8 @@ Die zuständige Behörde bestellt Leistungen bei weiteren inner-, ausser- oder i
 Leistungserbringern, die auf der Spitalliste stehen, soweit dies aus medizinischen, versorgungsmässigen
 oder wirtschaftlichen Gründen angezeigt ist.
 2.3 Leistungsverträge
-Art. 16
 
+Art. 16
 Abschluss von Leistungsverträgen
 1 Die zuständige Behörde schliesst mit den Erbringern von Spitalleistungen Rahmen- und
 
@@ -379,11 +380,11 @@ Abgeltungen teilweise oder ganz kürzen.
 2 Bei schwerwiegenden Pflichtverletzungen können die Verträge fristlos gekündigt werden.
 
 Art. 26
+
 Veränderung der Verhältnisse
 1 Kann ein Vertrag vom Leistungserbringer auf Grund nicht voraussehbarer wesentlicher Veränderungen
 
 der Verhältnisse nicht eingehalten werden, ist er den Verhältnissen anzupassen.
-
 2 Der Leistungserbringer hat die Gesundheits- und Fürsorgedirektion unverzüglich zu informieren, sobald
 
 sich abzeichnet, dass der Vertrag gemäss Absatz 1 nicht eingehalten werden kann. Andernfalls findet
@@ -447,6 +448,7 @@ Regierungsrat bezeichneten Gesundheitsberufen erbracht werden, soweit diese Aufw
 nicht in den gemäss dem KVG ausgehandelten Tarifen enthalten sind.
 
 Art. 31
+
 Abgeltung von Investitionen
 1 Die Investitionen der Leistungserbringer werden vom Kanton durch separate Investitionsbeiträge oder
 
@@ -515,8 +517,8 @@ sich daraus ergebender finanzieller Verpflichtungen, für diese weiteren Tätigk
 Art. 36
 Beteiligung
 1 Der Kanton beteiligt sich an den RSZ.
-2 Er hält kapital- und stimmenmässig mindestens die Mehrheit an der Institution.
 
+2 Er hält kapital- und stimmenmässig mindestens die Mehrheit an der Institution.
 3 Der Regierungsrat kann eine Beteiligung des Kantons ausnahmsweise abweichend von Absatz 2
 
 beschliessen, wenn er zusammen mit anderen öffentlichen Gemeinwesen kapital- und stimmenmässig
@@ -576,8 +578,8 @@ gemäss Artikel 620ff. OR geführt, so hält der Kanton kapital- und stimmenmäs
 Im Übrigen sind die Bestimmungen über die Organisation der RSZ sinngemäss anwendbar.
 2.5.3 Universitätsspitäler
 Art. 42
-Inselspital
 
+Inselspital
 1 Das Inselspital in Bern gilt als Universitätsspital gemäss Artikel 12ff.
 2 Der Grosse Rat kann die Führung des Universitätsspitals in der Form einer Aktiengesellschaft gemäss
 
@@ -643,8 +645,8 @@ Die Ärztin oder der Arzt muss dem Leistungserbringer den gesamten Infrastruktur
 Personalaufwand abgelten, der durch die privatärztliche Tätigkeit verursacht wird. Vorbehalten bleibt
 Artikel 49.
 Art. 48
-2. Pauschalabgabe
 
+2. Pauschalabgabe
 1 Der Leistungserbringer kann die Abgabe als Pauschalabgabe erheben.
 2 Wählt er das System der Pauschalabgabe, so gilt dieses für die privatärztliche Tätigkeit an sämtlichen
 
@@ -701,8 +703,8 @@ Einsatzleitung
 3 Sie ist im Rahmen der Einsatzplanung und -leitung gegenüber sämtlichen Erbringern von
 
 Rettungsleistungen weisungsbefugt.
-Art. 55
 
+Art. 55
 Regionale Rettungsdienste
 1 Die regionalen Rettungsdienste versorgen die Bevölkerung mit Rettungsleistungen.
 2 Der Regierungsrat bezeichnet die Einsatzgebiete der regionalen Rettungsdienste.
@@ -1415,3 +1417,6 @@ vorliegenden Regierungsratsbeschluss
 Anhang
 5.6.2005 G
 BAG 05–106, in Kraft am 1. 1. 2006 bzw. 1. 1. 2007
+Änderungen
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009

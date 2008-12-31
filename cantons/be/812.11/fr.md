@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105529/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -139,9 +139,9 @@ hôpitaux universitaires et d’autres fournisseurs cantonaux, extracantonaux ou
 
 Art. 10
 Centres hospitaliers régionaux (CHR)
-1 Le Conseil-exécutif désigne les centres hospitaliers régionaux (CHR) chargés d’assurer les soins de
+1 Le Conseil-exécutif désigne en qualité de dernière instance cantonale [Teneur du 10. 4. 2008] les centres
 
-base dans les régions.
+hospitaliers régionaux (CHR) chargés d’assurer les soins de base dans les régions.
 2 Dans le cadre de conventions particulières, les CHR peuvent être chargés de fournir des prestations de
 
 la médecine de pointe et d’assumer des tâches relevant de l’enseignement et de la recherche en
@@ -1416,6 +1416,8 @@ L'ACE no 2458 du 17 août 2005 est abrogé et remplacé par le présent arrêté
 Appendice
 5.6.2005 L
 ROB 05–106; en vigueur dès le 1. 1. 2006 et le 1. 1. 2007
-Modification
+Modifications
 30.11.2007 L
 ROB 08–3; en vigueur dès le 1. 2. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
