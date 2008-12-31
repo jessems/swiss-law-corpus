@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF)"
 short: "LTAF"
 lang: "it"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20080201-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale amministrativo federale
 173.32
 
 (LTAF)
-del 17 giugno 2005 (Stato 1° febbraio 2008)
+del 17 giugno 2005 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a della Costituzione federale1,
@@ -112,13 +112,7 @@ Altre attività
 
 I giudici possono esercitare attività al di fuori del Tribunale amministrativo federale
 soltanto con l’autorizzazione di quest’ultimo.
-Art. 8
 
-Incompatibilità personale
-
-1 Non possono esercitare nel medesimo tempo la funzione di giudice del Tribunale
-
-amministrativo federale:
 3
 
 2
@@ -130,8 +124,15 @@ e del Tribunale amministrativo federale, in vigore dal 1°gen. 2007 (RU 2006 106
 
 Tribunale amministrativo federale
 
+Art. 8
+
 173.32
 
+Incompatibilità personale
+
+1 Non possono esercitare nel medesimo tempo la funzione di giudice del Tribunale
+
+amministrativo federale:
 a.
 
 i coniugi, i partner registrati e le persone che convivono stabilmente;
@@ -198,10 +199,6 @@ Immunità
 
 per un crimine o delitto non connesso alla sua condizione o attività ufficiale, se non
 con il suo consenso scritto o con l’autorizzazione della Corte plenaria.
-2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
-
-mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto.
 
 3
 
@@ -209,6 +206,10 @@ deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il mag
 
 Autorità giudiziarie federali
 
+2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
+
+mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
+deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto.
 3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedimento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
 plenaria che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda
 non ha effetto sospensivo.
@@ -262,7 +263,6 @@ Rappresenta il Tribunale verso l’esterno.
 
 questi è impedito, dal giudice con la maggiore anzianità di servizio; se vi sono più
 giudici con la stessa anzianità di servizio, dal più anziano tra di loro.
-
 4
 
 Tribunale amministrativo federale
@@ -497,13 +497,6 @@ riunite.
 circolazione degli atti partecipano almeno due terzi dei giudici di ciascuna corte
 interessata. La decisione è presa senza dibattimento ed è vincolante per la corte che
 deve giudicare la causa.
-Art. 26
-
-Cancellieri
-
-1 I cancellieri partecipano all’istruzione e al giudizio delle cause. Hanno voto con-
-
-sultivo.
 
 4
 
@@ -512,9 +505,15 @@ RS 142.31
 7
 
 173.32
+Art. 26
 
 Autorità giudiziarie federali
 
+Cancellieri
+
+1 I cancellieri partecipano all’istruzione e al giudizio delle cause. Hanno voto con-
+
+sultivo.
 2 Elaborano rapporti sotto la responsabilità di un giudice e redigono le sentenze del
 
 Tribunale amministrativo federale.
@@ -566,8 +565,8 @@ Informazione
 8
 
 Introdotto dal n. I 3 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
-dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213; FF
-2006 2849).
+dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
+FF 2006 2849).
 RS 173.110
 
 Tribunale amministrativo federale
@@ -642,8 +641,8 @@ le decisioni in materia di rilascio, modifica o rinnovo di concessioni
 d’infrastrutture ferroviarie;
 RS 152.3
 RS 711
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari (RS 956.1; RU 2008 269).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° feb. 2008 (RS 956.1).
 RS 172.021
 
 9
@@ -728,24 +727,18 @@ i.
 
 delle autorità cantonali, in quanto una legge federale preveda che le loro
 decisioni sono impugnabili mediante ricorso dinanzi al Tribunale amministrativo federale.
-Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari (RS 956.1; RU 2008 269).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° feb. 2008 (RS 956.1).
 RS 951.11
-RS 956.1; FF 2007 4245
+RS 956.1
 
 Tribunale amministrativo federale
 
-Art. 34
-
 173.32
 
-Assicurazione malattie
+Art. 3414
 
-Il Tribunale amministrativo federale giudica i ricorsi contro le decisioni dei Governi
-cantonali di cui agli articoli 39, 45, 46 capoverso 4, 47, 48 capoversi 1–3, 49 capoverso 7, 51, 54, 55 e 55a della legge federale del 18 marzo 199414 sull’assicurazione
-malattie.
-
-Sezione 2: Prima istanza
+Sezione 2: Azione15
 Art. 35
 
 Principio
@@ -760,7 +753,7 @@ b.
 
 le controversie concernenti raccomandazioni nel settore del diritto privato
 formulate dall’Incaricato della protezione dei dati (art. 29 cpv. 4 della LF del
-19 giu. 199215 sulla protezione dei dati);
+19 giu. 199216 sulla protezione dei dati);
 
 c.
 
@@ -774,37 +767,50 @@ Eccezione
 L’azione è inammissibile se un’altra legge federale deferisce la controversia a una
 delle autorità menzionate nell’articolo 33.
 
-Capitolo 3: Procedura
-Sezione 1: Disposizioni generali
-Art. 37
+Sezione 3:17
+Divergenze di opinione in materia di assistenza amministrativa
+e giudiziaria a livello nazionale
+Art. 36a
+1 Sempreché una legge federale lo preveda, il Tribunale amministrativo federale giu-
 
-Principio
-
-La procedura dinanzi al Tribunale amministrativo federale è retta dalla PA16, in
-quanto la presente legge non disponga altrimenti.
-Art. 38
-
-Ricusazione
-
-Le disposizioni della legge del 17 giugno 200517 sul Tribunale federale concernenti
-la ricusazione si applicano per analogia alla procedura dinanzi al Tribunale amministrativo federale.
+dica le divergenze di opinione in materia di assistenza amministrativa e giudiziaria
+tra autorità federali e tra autorità della Confederazione e dei Cantoni.
+2 I terzi non possono partecipare alla procedura
 
 14
 15
 16
 17
 
-RS 832.10
+Abrogato dal n. II della LF del 21 dic. 2007 (Finanziamento ospedaliero), con effetto
+dal 1° gen. 2009 (RU 2008 2049 2057; FF 2004 4903).
+Nuovo testo giusta il n. 4 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 RS 235.1
-RS 172.021
-RS 173.110
+Introdotta dal n. 4 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 
 11
 
 173.32
-Art. 39
 
 Autorità giudiziarie federali
+
+Capitolo 3: Procedura
+Sezione 1: Disposizioni generali
+Art. 37
+
+Principio
+
+La procedura dinanzi al Tribunale amministrativo federale è retta dalla PA18, in
+quanto la presente legge non disponga altrimenti.
+Art. 38
+
+Ricusazione
+
+Le disposizioni della legge del 17 giugno 200519 sul Tribunale federale concernenti
+la ricusazione si applicano per analogia alla procedura dinanzi al Tribunale amministrativo federale.
+Art. 39
 
 Giudice dell’istruzione
 
@@ -823,7 +829,7 @@ Dibattimento
 
 1 Laddove si debbano giudicare diritti di carattere civile o accuse penali a tenore
 
-dell’articolo 6 paragrafo 1 della Convenzione del 4 novembre 195018 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, il giudice dell’istruzione
+dell’articolo 6 paragrafo 1 della Convenzione del 4 novembre 195020 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, il giudice dell’istruzione
 ordina un dibattimento pubblico:
 a.
 
@@ -831,7 +837,7 @@ ad istanza di parte; o
 
 b.
 
-qualora importanti interessi pubblici lo giustifichino.19
+qualora importanti interessi pubblici lo giustifichino.21
 
 2 Il presidente della corte o il giudice unico può ordinare un dibattimento pubblico
 
@@ -847,6 +853,22 @@ Deliberazione
 1 Di regola, il Tribunale amministrativo federale giudica mediante circolazione degli
 
 atti.
+18
+19
+20
+21
+
+12
+
+RS 172.021
+RS 173.110
+RS 0.101
+Nella versione francese della L, il cpv. 1 non comporta nessuna struttura.
+
+Tribunale amministrativo federale
+
+173.32
+
 2 Delibera oralmente se:
 
 a.
@@ -867,20 +889,7 @@ Pronuncia della sentenza
 
 Il Tribunale amministrativo federale mette a disposizione del pubblico il dispositivo
 delle sue sentenze per 30 giorni dopo la loro notificazione.
-
-18
-19
-
-12
-
-RS 0.101
-Nella versione francese della L, il cpv. 1 non comporta nessuna struttura.
-
-Tribunale amministrativo federale
-
 Art. 43
-
-173.32
 
 Esecuzione viziata
 
@@ -891,7 +900,7 @@ Sezione 2:
 Disposizioni particolari per i procedimenti promossi mediante azione
 Art. 44
 1 Se il Tribunale amministrativo federale giudica in prima istanza, la procedura è
-retta dagli articoli 3–73 e 79–85 della legge del 4 dicembre 194720 di procedura
+retta dagli articoli 3–73 e 79–85 della legge del 4 dicembre 194722 di procedura
 civile federale.
 2 Il Tribunale amministrativo federale accerta d’ufficio i fatti.
 
@@ -901,10 +910,22 @@ Art. 45
 
 Principio
 
-Gli articoli 121–128 della legge del 17 giugno 200521 sul Tribunale federale si
+Gli articoli 121–128 della legge del 17 giugno 200523 sul Tribunale federale si
 applicano per analogia alla revisione delle sentenze del Tribunale amministrativo
 federale.
+
+22
+23
+
+RS 273
+RS 173.110
+
+13
+
+173.32
 Art. 46
+
+Autorità giudiziarie federali
 
 Rapporto con il ricorso
 
@@ -916,25 +937,11 @@ Art. 47
 Domanda di revisione
 
 Per il contenuto, la forma, il miglioramento e il completamento della domanda di
-revisione è applicabile l’articolo 67 capoverso 3 PA22.
-
-20
-21
-22
-
-RS 273
-RS 173.110
-RS 172.021
-
-13
-
-173.32
-
-Autorità giudiziarie federali
+revisione è applicabile l’articolo 67 capoverso 3 PA24.
 
 Sezione 2: Interpretazione e rettifica
 Art. 48
-1 L’articolo 129 della legge del 17 giugno 200523 sul Tribunale federale si applica
+1 L’articolo 129 della legge del 17 giugno 200525 sul Tribunale federale si applica
 
 per analogia all’interpretazione e alla rettifica delle sentenze del Tribunale amministrativo federale.
 2 Dall’interpretazione o dalla rettifica decorre nuovamente un eventuale termine di
@@ -953,7 +960,7 @@ federali che, nonostante siano in contraddizione con la presente legge, non sono
 modificate formalmente dalla stessa.
 Art. 50
 
-Coordinamento con la legge del 18 marzo 200524 sulle dogane
+Coordinamento con la legge del 18 marzo 200526 sulle dogane
 (nuova legge sulle dogane)
 
 Indipendentemente dal fatto che entri prima in vigore la nuova legge sulle dogane
@@ -962,46 +969,41 @@ vigore o in caso di entrata in vigore simultanea di queste due leggi il numero 5
 dell’allegato alla presente legge diviene privo d’oggetto e l’articolo 116 della nuova
 legge sulle dogane riceve il seguente tenore:
 Art. 116
-...
-Art. 51
+…
 
-Coordinamento con il decreto federale del 17 dicembre 200425
-che approva e traspone nel diritto svizzero gli accordi bilaterali con
-l’UE per l’associazione della Svizzera alla normativa di Schengen e
-Dublino, art. 3 n. 7 (art. 182 cpv. 2 della LF del 14 dic. 199026
-sull’imposta federale diretta, LIFD)
-
-Indipendentemente dal fatto che entri prima in vigore il decreto federale del 17
-dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con
-l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino o la
-presente legge, all’atto della seconda di queste entrate in vigore o in caso di entrata
-
-23
 24
 25
 26
 
 14
 
+RS 172.021
 RS 173.110
-RS 631.0. La modifica qui appresso è stata inserita nella LF menzionata.
-FF 2004 6343
-RS 642.11
+RS 631.0. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
+Art. 51
+
 173.32
 
+Coordinamento con il decreto federale del 17 dicembre 200427
+che approva e traspone nel diritto svizzero gli accordi bilaterali con
+l’UE per l’associazione della Svizzera alla normativa di Schengen e
+Dublino, art. 3 n. 7 (art. 182 cpv. 2 della LF del 14 dic. 199028
+sull’imposta federale diretta, LIFD)
+
+Indipendentemente dal fatto che entri prima in vigore il decreto federale del 17
+dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con
+l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino o la
+presente legge, all’atto della seconda di queste entrate in vigore o in caso di entrata
 in vigore simultanea del decreto e della presente legge l’articolo 182 capoverso 2
 LIFD riceve il seguente tenore:
 Art. 182 cpv. 2
-2 Contro le decisioni cantonali di ultima istanza è ammesso il ricorso in materia di
-
-diritto pubblico al Tribunale federale secondo la legge del 17 giugno 200527 sul
-Tribunale federale. La giurisdizione penale è esclusa.
+…
 Art. 52
 
-Coordinamento con la legge del 17 dicembre 200428 sulla
+Coordinamento con la legge del 17 dicembre 200429 sulla
 sorveglianza degli assicuratori (nuova LSA)
 
 Indipendentemente dal fatto che entri prima in vigore la nuova LSA del 17 dicembre
@@ -1010,7 +1012,7 @@ di entrata in vigore simultanea di queste due leggi il numero 147 dell’allegat
 presente legge diviene privo d’oggetto e l’articolo 83 della nuova LSA riceve il
 seguente tenore:
 Art. 83
-...
+…
 Art. 53
 
 Disposizioni transitorie
@@ -1024,28 +1026,37 @@ pendenti presso le commissioni federali di ricorso o d’arbitrato o presso i se
 ricorsi dei dipartimenti al momento dell’entrata in vigore della presente legge. Il
 giudizio si svolge secondo il nuovo diritto processuale.
 
+27
+28
+29
+
+RS 362
+RS 642.11. La modifica qui appresso è inserita nella LF menzionata.
+RS 961.01. La modifica qui appresso è inserita nella LF menzionata.
+
+15
+
+173.32
 Art. 54
+
+Autorità giudiziarie federali
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200729
+Data dell’entrata in vigore: 1° gennaio 200730
 
-27
-28
-29
+30
 
-RS 173.110
-RS 961.01. La modifica qui appresso è stata inserita nella LF menzionata.
+16
+
 Art. 1 lett. b dell’O del 1° mar. 2006 (RU 2006 1069)
-
-15
 
 173.32
 
-Autorità giudiziarie federali
+Tribunale amministrativo federale
 
 Allegato
 (art. 49 cpv. 1)
@@ -1053,72 +1064,36 @@ Allegato
 Modifica del diritto vigente
 Gli atti normativi qui appresso sono modificati come segue:
 
-1. Legge federale del 21 marzo 199730 sulle misure per la salvaguardia
+1. Legge federale del 21 marzo 199731 sulle misure per la salvaguardia
 della sicurezza interna
 Art. 18 cpv. 2 secondo e terzo per.
-...
+…
 
-2. Legge del 29 settembre 195231 sulla cittadinanza
+2. Legge del 29 settembre 195232 sulla cittadinanza
 Art. 50
 Abrogato
 Art. 51 cpv. 2 e 3
-...
+…
 3 Abrogato
 
-3. Legge federale del 26 marzo 193132 concernente la dimora e
+3. Legge federale del 26 marzo 193133 concernente la dimora e
 il domicilio degli stranieri
 Art. 20
-...
+…
 Art. 21 e 22
 Abrogati
-Art. 22b primo per.
-...
 
-30
 31
 32
-
-16
-
-RS 120. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 141.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 142.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
-
-Tribunale amministrativo federale
-
-173.32
-
-Art. 22e cpv. 1 lett. e33
-...
-Art. 22f primo per.
-...
-
-4. Legge del 26 giugno 199834 sull’asilo
-Art. 6
-...
-Art. 12 cpv. 3
-...
-Art. 16 cpv. 3
-Abrogato
-Art. 42 cpv. 1
-...
-Art. 44 cpv. 5
-...
-Art. 101 cpv. 1 frase introduttiva, nonché lett. d ed e35
-...
-e. abrogata
-Art. 102 cpv. 1 e 2
-...
-Art. 104
-Abrogato
-
 33
-34
-35
 
-Privo d’oggetto (RU 2006 5247).
-RS 142.31. Le modifiche qui appresso sono state inserite nella LF menzionata.
-Privo d’oggetto (RU 2006 5247).
+RS 120. La modifica qui appresso è inserita nella LF menzionata.
+RS 141.0. La modifica qui appresso è stata inserita nella LF menzionata.
+[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
+701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685
+all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 3459 all. n. 1 4745 all. n. 1, 2007 359
+all. n. 1. RU 2007 5437 all. n. I].
 
 17
 
@@ -1126,77 +1101,75 @@ Privo d’oggetto (RU 2006 5247).
 
 Autorità giudiziarie federali
 
-Art. 105
-...
-Art. 106 cpv. 1 frase introduttiva e 3
-1 Concerne soltanto il testo tedesco.
-3 ...
+Art. 22b primo per.
+…
+Art. 22e cpv. 1 lett. e34
+…
+Art. 22f primo per.
+…
 
-Art. 108 cpv. 2
-...
-Art. 109
-...
-Art. 111 cpv. 1
-...
-Art. 112 cpv. 1 e 2
-...
+4. Legge del 26 giugno 199835 sull’asilo
+Art. 6
+…
+Art. 12 cpv. 3
+…
+Art. 16 cpv. 3
+Abrogato
+Art. 42 cpv. 1
+…
+Art. 44 cpv. 5
+…
+Art. 101 cpv. 1 frase introduttiva, nonché lett. d ed e36
+…
+e. abrogata
+Art. 102 cpv. 1 e 2
+…
 
-5. Legge del 13 dicembre 200236 sui disabili
-Art. 10 cpv. 3
-...
-
-6. Legge del 26 giugno 199837 sull’archiviazione
-Art. 1 cpv. 1 lett. d
-...
-Art. 4 cpv. 4
-...
-
+34
+35
 36
-37
 
 18
 
-RS 151.3. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 152.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
+Privo d’oggetto (RU 2006 5247).
+RS 142.31. Le modifiche qui appresso sono inserite nella LF menzionata.
+Privo d’oggetto (RU 2006 5247).
 
 Tribunale amministrativo federale
 
 173.32
 
-7. Legge del 17 dicembre 200438 sulla trasparenza
-Art. 16
-...
+Art. 104
+Abrogato
+Art. 105
+…
+Art. 106 cpv. 1 frase introduttiva e 3
+1 Concerne soltanto il testo tedesco.
+3…
 
-8. Legge del 14 marzo 195839 sulla responsabilità
-Art. 1 cpv. 1 lett. c
-...
-Art. 10 cpv. 1 secondo per. e cpv. 2 primo per.
-...
-Art. 15 cpv. 1 secondo per. 5 e 5bis
-...
-Art. 19 cpv. 3
-...
+Art. 108 cpv. 2
+…
+Art. 109
+…
+Art. 111 cpv. 1
+…
+Art. 112 cpv. 1 e 2
+…
 
-9. Legge federale del 21 marzo 199740 sull’organizzazione del Governo e
-dell’Amministrazione
-Art. 47 cpv. 6
-...
+5. Legge del 13 dicembre 200237 sui disabili
+Art. 10 cpv. 3
+…
 
-10. Legge federale del 20 dicembre 196841 sulla procedura
-amministrativa
-Art. 1 cpv. 2 lett. cbis
-...
-Art. 2 cpv. 4
-...
+6. Legge del 26 giugno 199838 sull’archiviazione
+Art. 1 cpv. 1 lett. d
+…
+Art. 4 cpv. 4
+…
+37
 38
-39
-40
-41
 
-RS 152.3. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 170.32. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 172.010. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 172.021. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 151.3. La modifica qui appresso è inserita nella LF menzionata.
+RS 152.1. Le modifiche qui appresso state inserite nella LF menzionata.
 
 19
 
@@ -1204,64 +1177,70 @@ RS 172.021. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 5 cpv. 2
-...
-Art. 9 cpv. 3
-...
-Art. 11 cpv. 1
-...
-Art. 11b
-...
-Art. 14 cpv. 1 lett. c
-...
-Art. 16 cpv. 1bis
-...
-Art. 20 cpv. 2bis e 3
-...
-Art. 21 tit. marginale e cpv. 3
-...
-Art. 21a
-...
-Art. 22a cpv. 1 lett. c e 2
-...
-Art. 24 cpv. 1
-...
-Art. 25a
-...
+7. Legge del 17 dicembre 200439 sulla trasparenza
+Art. 16
+…
+
+8. Legge del 14 marzo 195840 sulla responsabilità
+Art. 1 cpv. 1 lett. c
+…
+Art. 10 cpv. 1 secondo per. e cpv. 2 primo per.
+…
+Art. 15 cpv. 1 secondo per. 5 e 5bis
+…
+Art. 19 cpv. 3
+…
+
+9. Legge federale del 21 marzo 199741 sull’organizzazione del Governo e
+dell’Amministrazione
+Art. 47 cpv. 6
+…
+
+10. Legge federale del 20 dicembre 196842 sulla procedura
+amministrativa
+Art. 1 cpv. 2 lett. cbis
+…
+
+39
+40
+41
+42
 
 20
+
+RS 152.3. La modifica qui appresso è inserita nella LF menzionata.
+RS 170.32. Le modifiche qui appresso state inserite nella LF menzionata.
+RS 172.010. La modifica qui appresso è inserita nella LF menzionata.
+RS 172.021. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-Art. 26 cpv. 1bis
-...
-Art. 33a
-...
-Art. 33b
-...
-Art. 34 cpv. 1bis e 2
-...
-Art. 36 lett. b
-...
-Art. 37
-Abrogato
-Art. 44 tit. marginale
-Art. 45
-...
-Art. 46
-II. ...
-
-...
-Art. 46a
-...
-Art. 47 cpv. 1 lett. b–d nonché cpv. 3
-...
-3 Abrogato
-
-Art. 47a
-Abrogato
+Art. 2 cpv. 4
+…
+Art. 5 cpv. 2
+…
+Art. 9 cpv. 3
+…
+Art. 11 cpv. 1
+…
+Art. 11b
+…
+Art. 14 cpv. 1 lett. c
+…
+Art. 16 cpv. 1bis
+…
+Art. 20 cpv. 2bis e 3
+…
+Art. 21 tit. marginale e cpv. 3
+…
+Art. 21a
+…
+Art. 22a cpv. 1 lett. c e 2
+…
+Art. 24 cpv. 1
+…
 
 21
 
@@ -1269,30 +1248,32 @@ Abrogato
 
 Autorità giudiziarie federali
 
-Art. 48
-...
-Art. 50
-...
-Art. 51
+Art. 25a
+…
+Art. 26 cpv. 1bis
+…
+Art. 33a
+…
+Art. 33b
+…
+Art. 34 cpv. 1bis e 2
+…
+Art. 36 lett. b
+…
+Art. 37
 Abrogato
-Art. 55 cpv. 2 e 3
-...
-Art. 56
-...
-Art. 57 cpv. 1
-...
-Art. 60
-...
-Art. 63 cpv. 4, 4bis e 5
-...
-Art. 64 cpv. 5
-...
-Art. 65 cpv. 1, 2 e 5
-...
-Art. 66
-...
-Art. 67 cpv. 1 e 1bis
-...
+Art. 44 tit. marginale
+Art. 45
+…
+Art. 46
+II. …
+
+…
+Art. 46a
+…
+Art. 47 cpv. 1 lett. b–d nonché cpv. 3
+…
+3 Abrogato
 
 22
 
@@ -1300,32 +1281,30 @@ Tribunale amministrativo federale
 
 173.32
 
-Art. 70 e 71a–71d
-Abrogati
-Art. 72
-...
-Art. 73
-...
-Art. 74
-...
-Art. 75 tit. marginale
-
-Art. 76 tit. marginale
-
-Art. 77 tit. marginale
-
-Disposizione finale della modifica del 17 giugno 2005
-...
-
-11. Legge federale del 16 dicembre 199442 sugli acquisti pubblici
-Art. 22
-...
-Art. 27
-...
-
-42
-
-RS 172.056.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
+Art. 47a
+Abrogato
+Art. 48
+…
+Art. 50
+…
+Art. 51
+Abrogato
+Art. 55 cpv. 2 e 3
+…
+Art. 56
+…
+Art. 57 cpv. 1
+…
+Art. 60
+…
+Art. 63 cpv. 4, 4bis e 5
+…
+Art. 64 cpv. 5
+…
+Art. 65 cpv. 1, 2 e 5
+…
+Art. 66
+…
 
 23
 
@@ -1333,70 +1312,67 @@ RS 172.056.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 28 cpv. 2
-...
-Art. 32
-...
-Art. 33
-...
-Art. 35 cpv. 2
-...
+Art. 67 cpv. 1 e 1bis
+…
+Art. 70 e 71a–71d
+Abrogati
+Art. 72
+…
+Art. 73
+…
+Art. 74
+…
+Art. 75 tit. marginale
 
-12. Legge federale del 24 marzo 200043 sul personale federale
-Art. 2 cpv. 1 lett. f
-...
-Art. 3 cpv. 2 e 3
-...
-Art. 9 cpv. 3
-Abrogato
-Art. 36
-...
-Art. 36a
-...
-Art. 38 cpv. 4 lett. a, secondo membro del per.
-...
+Art. 76 tit. marginale
+
+Art. 77 tit. marginale
+
+Disposizione finale della modifica del 17 giugno 2005
+…
+
+11. Legge federale del 16 dicembre 199443 sugli acquisti pubblici
+Art. 22
+…
 
 43
 
 24
 
-RS 172.220.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 172.056.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-13. Legge federale del 23 giugno 200044 sulla cassa pensioni
-della Confederazione
-Art. 1 cpv. 1 lett. e e f
-...
+Art. 27
+…
+Art. 28 cpv. 2
+…
+Art. 32
+…
+Art. 33
+…
+Art. 35 cpv. 2
+…
 
-14. Legge del 4 ottobre 200245 sul Tribunale penale federale
-Art. 3
-...
-Art. 8
-...
-Art. 11a cpv. 1 e 3 primo per.
-....
-
-Art. 14
-...
-Art. 15 cpv. 1 frase introduttiva nonché lett. a, b, f–i
-...
-Art. 16
-...
-Art. 18
-...
-Art. 19
-...
-Art. 22 cpv. 1
+12. Legge federale del 24 marzo 200044 sul personale federale
+Art. 2 cpv. 1 lett. f
+…
+Art. 3 cpv. 2 e 3
+…
+Art. 9 cpv. 3
 Abrogato
+Art. 36
+…
+Art. 36a
+…
+Art. 38 cpv. 4 lett. a, secondo membro del per.
+…
 
 44
-45
 
-RS 172.222.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 173.71. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 172.220.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 25
 
@@ -1404,79 +1380,76 @@ RS 173.71. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 24
-...
-Art. 25
-...
-Art. 25a
-...
-Art. 28 cpv. , frase introduttiva nonché lett. cbis, e, f, gbis e h
-...
-f. abrogata
-...
-Art. 30
-...
+13. Legge federale del 23 giugno 200045 sulla cassa pensioni
+della Confederazione
+Art. 1 cpv. 1 lett. e e f
+…
 
-15. Codice civile46
-Art. 269c cpv. 4
+14. Legge del 4 ottobre 200246 sul Tribunale penale federale
+Art. 3
+…
+Art. 8
+…
+Art. 11a cpv. 1 e 3 primo per.
+…
+Art. 14
+…
+Art. 15 cpv. 1 frase introduttiva nonché lett. a, b, f–i
+…
+Art. 16
+…
+Art. 18
+…
+Art. 19
+…
+Art. 22 cpv. 1
 Abrogato
 
-16. Legge federale del 17 dicembre 200447 sulle sterilizzazioni
-Art. 9 secondo per.
-Abrogato
-
-17. Legge federale del 16 dicembre 198348 sull’acquisto di fondi da
-parte di persone all’estero
-Art. 21
-...
-
+45
 46
-47
-48
 
 26
 
-RS 210
-RS 211.111.1
-RS 211.412.41. Le modifiche qui appresso sono state inserite nella LF menzionata.
+[RU 2001 707, 2004 5264, 2007 2821. RU 2007 2239 art. 27]
+RS 173.71. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-Art. 22 cpv. 2
-...
+Art. 24
+…
+Art. 25
+…
+Art. 25a
+…
+Art. 28 cpv. , frase introduttiva nonché lett. cbis, e, f, gbis e h
+…
+f. abrogata
+…
+Art. 30
+…
 
-18. Legge federale del 4 ottobre 198549 sull’affitto agricolo
-Art. 51
+15. Codice civile47
+Art. 269c cpv. 4
 Abrogato
 
-19. Legge del 9 ottobre 199250 sul diritto d’autore
-Tit. precedente l’art. 74
-
-...
-Art. 74
-...
-
-20. Legge del 9 ottobre 199251 sulle topografie
-Art. 17
+16. Legge federale del 17 dicembre 200448 sulle sterilizzazioni
+Art. 9 secondo per.
 Abrogato
 
-21. Legge del 28 agosto 199252 sulla protezione dei marchi
-Tit. precedente l’art. 36 ed art. 36
-Abrogati
-Art. 41 cpv. 1 primo per.
-...
+17. Legge federale del 16 dicembre 198349 sull’acquisto di fondi da
+parte di persone all’estero
+Art. 21
+…
 
+47
+48
 49
-50
-51
-52
 
-RS 221.213.2
-RS 231.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 231.2
-RS 232.11. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 210
+RS 211.111.1
+RS 211.412.41. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 27
 
@@ -1484,75 +1457,76 @@ RS 232.11. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-22. Legge del 5 ottobre 200153 sul design
-Tit. precedente l’art. 32 e art. 32
-Abrogati
+Art. 22 cpv. 2
+…
 
-23. Legge del 25 giugno 195454 sui brevetti
-Art. 46a cpv. 1
-...
-Art. 59c ed art. 76 cpv. 2
-Abrogati
-Art. 87 cpv. 5
-...
-Art. 106
-...
-Art. 106a cpv. 1 frase introduttiva
-...
-Art. 141 cpv. 2
-...
-
-24. Legge federale del 20 marzo 197555 sulla protezione delle
-novità vegetali
-Art. 25
+18. Legge federale del 4 ottobre 198550 sull’affitto agricolo
+Art. 51
 Abrogato
 
+19. Legge del 9 ottobre 199251 sul diritto d’autore
+Tit. precedente l’art. 74
+
+…
+Art. 74
+…
+
+20. Legge del 9 ottobre 199252 sulle topografie
+Art. 17
+Abrogato
+
+21. Legge del 28 agosto 199253 sulla protezione dei marchi
+Tit. precedente l’art. 36 ed art. 36
+Abrogati
+Art. 41 cpv. 1 primo per.
+…
+
+50
+51
+52
 53
-54
-55
 
 28
 
-RS 232.12
-RS 232.14. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 232.16
+RS 221.213.2
+RS 231.1. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 231.2
+RS 232.11. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-25. Legge federale del 5 giugno 193156 per la protezione degli stemmi
-pubblici e di altri segni pubblici
-Art. 20 cpv. 3
+22. Legge del 5 ottobre 200154 sul design
+Tit. precedente l’art. 32 e art. 32
+Abrogati
+
+23. Legge del 25 giugno 195455 sui brevetti
+Art. 46a cpv. 1
+…
+Art. 59c ed art. 76 cpv. 2
+Abrogati
+Art. 87 cpv. 5
+…
+Art. 106
+…
+Art. 106a cpv. 1 frase introduttiva
+…
+Art. 141 cpv. 2
+…
+
+24. Legge federale del 20 marzo 197556 sulla protezione delle
+novità vegetali
+Art. 25
 Abrogato
 
-26. Legge federale del 19 giugno 199257 sulla protezione dei dati
-Art. 25 cpv. 5
-Abrogato
-Art. 29 cpv. 4
-...
-Art. 30 cpv. 2 terzo per.
-...
-Art. 32 cpv. 3
-...
-Tit. precedente l’art. 33
-...
-Art. 33
-...
-
-27. Legge del 6 ottobre 199558 sui cartelli
-Art. 31 cpv. 1, secondo per. e 2
-...
-Art. 36 cpv. 1, secondo per. e 2
-...
-
+54
+55
 56
-57
-58
 
-RS 232.21
-RS 235.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 251. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 232.12
+RS 232.14. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 232.16
 
 29
 
@@ -1560,76 +1534,79 @@ RS 251. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 44
-Abrogato
-Art. 53, rubrica e cpv. 2
-...
-2 Abrogato
-
-28. Legge federale del 19 marzo 200459 sulla ripartizione dei valori
-patrimoniali confiscati
-Tit. precedente l’art. 6
-
-...
-Art. 7 rubrica e cpv. 1
-...
-
-29. Legge federale del 20 giugno 200360 sull’indagine mascherata
-Art. 8 cpv. 1 lett. a e abis
-...
-Art. 14 lett. abis
-...
-
-30. Legge federale del 20 marzo 198161 sull’assistenza internazionale
-in materia penale
-Art. 17 cpv. 1 secondo per.
-...
-Art. 23
+25. Legge federale del 5 giugno 193157 per la protezione degli stemmi
+pubblici e di altri segni pubblici
+Art. 20 cpv. 3
 Abrogato
 
+26. Legge federale del 19 giugno 199258 sulla protezione dei dati
+Art. 25 cpv. 5
+Abrogato
+Art. 29 cpv. 4
+…
+Art. 30 cpv. 2 terzo per.
+…
+Art. 32 cpv. 3
+…
+Tit. precedente l’art. 33
+…
+Art. 33
+…
+
+27. Legge del 6 ottobre 199559 sui cartelli
+Art. 31 cpv. 1, secondo per. e 2
+…
+Art. 36 cpv. 1, secondo per. e 2
+…
+
+57
+58
 59
-60
-61
 
 30
 
-RS 312.4. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 312.8. Le modifiche qui appresso sono state inserite nella LF menzionata.
-Fussnotentext
+RS 232.21
+RS 235.1. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 251. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-Art. 25 rubrica e cpv. 1, 3 e 6
-...
-Art. 26 secondo per.
+Art. 44
 Abrogato
-Art. 48 cpv. 2 secondo per.
-...
-Art. 55 cpv. 2, primo per. e 3
-...
-Art. 80e
-...
-Art. 80f, 80g e 80i cpv. 2
-Abrogati
-Art. 80l cpv. 1 e 3
-...
-Art. 80p cpv. 4
-...
-Art. 110b
-...
+Art. 53, rubrica e cpv. 2
+…
+2 Abrogato
 
-31. Decreto federale del 21 dicembre 199562 concernente la
-cooperazione con i tribunali internazionali incaricati del perseguimento
-penale delle violazioni gravi del diritto internazionale umanitario
-Art. 6 cpv. 1–4
-...
-Art. 12 cpv. 2 secondo per.
-...
+28. Legge federale del 19 marzo 200460 sulla ripartizione dei valori
+patrimoniali confiscati
+Tit. precedente l’art. 6
+
+…
+Art. 7 rubrica e cpv. 1
+…
+
+29. Legge federale del 20 giugno 200361 sull’indagine mascherata
+Art. 8 cpv. 1 lett. a e abis
+…
+Art. 14 lett. abis
+…
+
+30. Legge federale del 20 marzo 198162 sull’assistenza internazionale
+in materia penale
+Art. 17 cpv. 1 secondo per.
+…
+Art. 23
+Abrogato
+
+60
+61
 62
 
-RS 351.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 312.4. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 312.8. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 351.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 31
 
@@ -1637,157 +1614,147 @@ RS 351.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 13 cpv. 2 e 3
-...
-3 Abrogato.
+Art. 25 rubrica e cpv. 1, 3 e 6
+…
+Art. 26 secondo per.
+Abrogato
+Art. 48 cpv. 2 secondo per.
+…
+Art. 55 cpv. 2, primo per. e 3
+…
+Art. 80e
+…
+Art. 80f, 80g e 80i cpv. 2
+Abrogati
+Art. 80l cpv. 1 e 3
+…
+Art. 80p cpv. 4
+…
+Art. 110b
+…
 
-Art. 14 cpv. 2 e 3
-...
-3 Abrogato.
-
-Art. 24 cpv. 1 e 2
-...
-Art. 28 cpv. 1 e 3
-...
-
-32. Legge federale del 22 giugno 200163 sulla cooperazione con la
-Corte penale internazionale
-Art. 19 cpv. 4 secondo per.
-...
-Art. 20 cpv. 2 quinto per.
-...
-Art. 49
-...
-Art. 52 cpv. 2 e 3
-...
-
-33. Legge federale del 3 ottobre 197564 relativa al Trattato conchiuso
-con gli Stati Uniti d’America sull’assistenza giudiziaria in materia
-penale
-Art. 4 terzo per
-...
+31. Decreto federale del 21 dicembre 199563 concernente la
+cooperazione con i tribunali internazionali incaricati del perseguimento
+penale delle violazioni gravi del diritto internazionale umanitario
+Art. 6 cpv. 1–4
+…
+Art. 12 cpv. 2 secondo per.
+…
 63
-64
 
 32
 
-RS 351.6. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 351.93. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 351.20. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-Art. 5 cpv. 1
-...
-Art. 8 cpv. 4
-...
-Art. 10 cpv. 4
-Abrogato
-Art. 11 cpv. 1 frase introduttiva, nonché lett. a n. 1 e cpv. 3
-...
-3 Concerne soltanto il testo francese.
+Art. 13 cpv. 2 e 3
+…
+3 Abrogato.
 
-Art. 12 cpv. 2
-...
-Art. 15a cpv. 2 e 3
-...
-Art. 16 e 16a
-Abrogati
-Art. 17 rubrica, nonché cpv. 1, 1bis, 3 e 4
-...
-3 e 4 Abrogati
+Art. 14 cpv. 2 e 3
+…
+3 Abrogato.
 
-Art. 17a
-...
-Art. 17b
-...
-Art. 17c
-...
-Art. 18 cpv. 2 e 3
-Abrogati
+Art. 24 cpv. 1 e 2
+…
+Art. 28 cpv. 1 e 3
+…
+
+32. Legge federale del 22 giugno 200164 sulla cooperazione con la
+Corte penale internazionale
+Art. 19 cpv. 4 secondo per.
+…
+Art. 20 cpv. 2 quinto per.
+…
+Art. 49
+…
+Art. 52 cpv. 2 e 3
+…
+
+33. Legge federale del 3 ottobre 197565 relativa al Trattato conchiuso
+con gli Stati Uniti d’America sull’assistenza giudiziaria in materia
+penale
+Art. 4 terzo per
+…
+64
+65
+
+RS 351.6. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 351.93. Le modifiche qui appresso sono inserite nella LF menzionata.
+
 33
 
 173.32
+Art. 5 cpv. 1
+…
+Art. 8 cpv. 4
+…
+Art. 10 cpv. 4
+Abrogato
+Art. 11 cpv. 1 frase introduttiva, nonché lett. a n. 1 e cpv. 3
+…
+3 Concerne soltanto il testo francese.
+
+Art. 12 cpv. 2
+…
+Art. 15a cpv. 2 e 3
+…
+Art. 16 e 16a
+Abrogati
+Art. 17 rubrica, nonché cpv. 1, 1bis, 3 e 4
+…
+3 e 4 Abrogati
+
+Art. 17a
+…
+Art. 17b
+…
+Art. 17c
+…
+Art. 18 cpv. 2 e 3
+Abrogati
+34
 
 Autorità giudiziarie federali
 
-Art. 19 cpv. 1 primo per.
-...
-Art. 19a
-...
-Art. 26 cpv. 1 primo per., cpv. 2 e 3
-...
-Art. 37b
-...
+Tribunale amministrativo federale
 
-34. Legge federale del 14 dicembre 200165 che promuove l’impiego
+173.32
+
+Art. 19 cpv. 1 primo per.
+…
+Art. 19a
+…
+Art. 26 cpv. 1 primo per., cpv. 2 e 3
+…
+Art. 37b
+…
+
+34. Legge federale del 14 dicembre 200166 che promuove l’impiego
 delle tecnologie dell’informazione e della comunicazione nelle scuole
 Art. 10
 Abrogato
 
-35. Legge federale del 13 dicembre 200266 sulla formazione
+35. Legge federale del 13 dicembre 200267 sulla formazione
 professionale
 Art. 61 cpv. 1 lett. b–d
-...
+…
 c. e d. abrogate
 
-36. Legge del 4 ottobre 199167 sui PF
+36. Legge del 4 ottobre 199168 sui PF
 Art. 37
-...
+…
 
-65
 66
 67
-
-34
-
-RS 411.4
-RS 412.10. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 414.110. La modifica qui appresso è stata inserita nella LF menzionata.
-
-Tribunale amministrativo federale
-
-173.32
-
-37. Legge federale del 6 ottobre 199568 sulle scuole universitarie
-professionali
-Tit. precedente l’art. 22a e art. 22a
-Abrogati
-
-38. Legge federale del 9 ottobre 198769 concernente il promovimento
-dell’istruzione dei giovani Svizzeri all’estero
-Art. 13
-Abrogato
-
-39. Legge federale del 7 ottobre 198370 sulla ricerca
-Art. 13 cpv. 2, 3 e 5
-...
-3 e 5 Abrogati
-
-Art. 14
-Abrogato
-
-40. Legge federale del 6 ottobre 197871 sull’Istituto svizzero di diritto
-comparato
-Art. 13
-...
-
-41. Legge federale del 14 dicembre 200172 sul cinema
-Art. 14 cpv. 3
-Abrogato
-
 68
-69
-70
-71
-72
 
-RS 414.71
-RS 418.0
-RS 420.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 425.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 443.1. La modifica qui appresso è stata inserita nella LF menzionata.
+[RO 2002 1898, 2006 2197]
+RS 412.10. La modifica qui appresso è inserita nella LF menzionata.
+RS 414.110. La modifica qui appresso è inserita nella LF menzionata.
 
 35
 
@@ -1795,78 +1762,85 @@ RS 443.1. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 32
-...
+37. Legge federale del 6 ottobre 199569 sulle scuole universitarie
+professionali
+Tit. precedente l’art. 22a e art. 22a
+Abrogati
 
-42. Legge federale del 17 dicembre 196573 concernente la Fondazione
-«Pro Helvetia»
-Art. 11a cpv. 2 e 3
-...
-3 Abrogato
-
-43. Legge federale del 1° luglio 196674 sulla protezione della natura
-e del paesaggio
-Art. 12 cpv. 1
-...
-Art. 25c
+38. Legge federale del 9 ottobre 198770 concernente il promovimento
+dell’istruzione dei giovani Svizzeri all’estero
+Art. 13
 Abrogato
 
-44. Legge federale del 19 dicembre 198075 sul parco nazionale
-Art. 9 cpv. 3
-...
+39. Legge federale del 7 ottobre 198371 sulla ricerca
+Art. 13 cpv. 2, 3 e 5
+…
+3 e 5 Abrogati
 
-45. Legge federale del 9 marzo 197876 sulla protezione degli animali
-Art. 26
+Art. 14
 Abrogato
 
+40. Legge federale del 6 ottobre 197872 sull’Istituto svizzero di diritto
+comparato
+Art. 13
+…
+
+41. Legge federale del 14 dicembre 200173 sul cinema
+Art. 14 cpv. 3
+Abrogato
+
+69
+70
+71
+72
 73
-74
-75
-76
 
 36
 
-RS 447.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 451. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 454. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 455
+RS 414.71
+RS 418.0
+RS 420.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 425.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 443.1. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-46. Legge militare del 3 febbraio 199577
-Art. 40 cpv. 2
-...
-Art. 130, rubrica e cpv. 1
-Rubrica: Abrogata
-...
+Art. 32
+…
 
-47. Legge federale del 4 ottobre 200278 sulla protezione della
-popolazione e sulla protezione civile
-Art. 66
-...
-Art. 67 cpv. 4
+42. Legge federale del 17 dicembre 196574 concernente la Fondazione
+«Pro Helvetia»
+Art. 11a cpv. 2 e 3
+…
+3 Abrogato
+
+43. Legge federale del 1° luglio 196675 sulla protezione della natura
+e del paesaggio
+Art. 12 cpv. 1
+…
+Art. 25c
 Abrogato
 
-48. Legge federale dell’8 ottobre 198279 sull’approvvigionamento
-del Paese
-Art. 34 cpv. 2 secondo per.
-...
-Art. 37a
-...
-Art. 38
-...
-Art. 39 frase introduttiva
-...
+44. Legge federale del 19 dicembre 198076 sul parco nazionale
+Art. 9 cpv. 3
+…
 
+45. Legge federale del 9 marzo 197877 sulla protezione degli animali
+Art. 26
+Abrogato
+
+74
+75
+76
 77
-78
-79
 
-RS 510.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 520.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 531. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 447.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 451. La modifica qui appresso è inserita nella LF menzionata.
+RS 454. La modifica qui appresso è inserita nella LF menzionata.
+[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3. RU
+2008 2965 art. 43]
 
 37
 
@@ -1874,78 +1848,78 @@ RS 531. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 40
+46. Legge militare del 3 febbraio 199578
+Art. 40 cpv. 2
+…
+Art. 130, rubrica e cpv. 1
+Rubrica: Abrogata
+…
+
+47. Legge federale del 4 ottobre 200279 sulla protezione della
+popolazione e sulla protezione civile
+Art. 66
+…
+Art. 67 cpv. 4
 Abrogato
 
-49. Legge del 5 ottobre 199080 sui sussidi
-Art. 34
-Abrogato
-Art. 35
-...
+48. Legge federale dell’8 ottobre 198280 sull’approvvigionamento
+del Paese
+Art. 34 cpv. 2 secondo per.
+…
+Art. 37a
+…
+Art. 38
+…
+Art. 39 frase introduttiva
+…
 
-50. Legge federale del 1° ottobre 192581 sulle dogane
-Art. 22 cpv. 1, terzo per.
-...
-Art. 109 cpv. 1, lett. b–e, cpv. 2 e 3
-...
-d. ed e. abrogate
-2 Concerne soltanto i testi tedesco e francese.
-
-...
-Tit. precedente l’art. 141 ed art. 141
-Abrogati
-
-51. Legge federale del 27 giugno 197382 sulle tasse di bollo
-Art. 32 cpv. 3
-...
-
+78
+79
 80
-81
-82
 
 38
 
-RS 616.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 631.0; cfr anche art. 50 LTAF (Coordinamento con la L del 18 mar. 2005 sulle
-dogane). Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 641.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 510.10. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 520.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 531. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-Tit. precedente l’art. 39
-
-...
-Art. 39 rubrica, 39a e 40
-Abrogati
-Art. 43 cpv. 3–5
-...
-5 Abrogato
-
-Art. 44 cpv. 2
+Art. 40
 Abrogato
 
-52. Legge del 2 settembre 199983 sull’IVA
-Art. 54 cpv. 3
-...
-Art. 57 cpv. 2 terzo per.
-...
-Art. 64 cpv. 2
-...
-Art. 65 e 66
+49. Legge del 5 ottobre 199081 sui sussidi
+Art. 34
+Abrogato
+Art. 35
+…
+
+50. Legge federale del 1° ottobre 192582 sulle dogane
+Art. 22 cpv. 1, terzo per.
+…
+Art. 109 cpv. 1, lett. b–e, cpv. 2 e 3
+…
+d. ed e. abrogate
+2 Concerne soltanto i testi tedesco e francese.
+
+…
+Tit. precedente l’art. 141 ed art. 141
 Abrogati
-Art. 67, rubrica, nonché cpv. 2 e 3
-...
-2 e 3 Abrogati
 
-Art. 70 cpv. 3–5
-...
-5 Abrogato
+51. Legge federale del 27 giugno 197383 sulle tasse di bollo
+Art. 32 cpv. 3
+…
 
+81
+82
 83
 
-RS 641.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 616.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 631.0; cfr anche art. 50 LTAF (Coordinamento con la L del 18 mar. 2005 sulle
+dogane). Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 641.10. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 39
 
@@ -1953,83 +1927,81 @@ RS 641.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-53. Legge federale del 21 marzo 196984 sull’imposizione del tabacco
-Art. 33
+Tit. precedente l’art. 39
+
+…
+Art. 39 rubrica, 39a e 40
+Abrogati
+Art. 43 cpv. 3–5
+…
+5 Abrogato
+
+Art. 44 cpv. 2
 Abrogato
 
-54. Legge federale del 21 giugno 199685 sull’imposizione degli
-autoveicoli
-Art. 33 cpv. 2
-...
-Art. 34 e 35 cpv. 1
+52. Legge del 2 settembre 199984 sull’IVA
+Art. 54 cpv. 3
+…
+Art. 57 cpv. 2 terzo per.
+…
+Art. 64 cpv. 2
+…
+Art. 65 e 66
 Abrogati
+Art. 67, rubrica, nonché cpv. 2 e 3
+…
+2 e 3 Abrogati
 
-55. Legge federale del 21 giugno 199686 sull’imposizione degli
-oli minerali
-Art. 35 cpv. 2
-...
-Art. 36 e 37 cpv. 1
-Abrogati
+Art. 70 cpv. 3–5
+…
+5 Abrogato
 
-56. Legge del 19 dicembre 199787 sul traffico pesante
-Art. 23 cpv. 3 e 4
-...
-
-57. Legge federale del 14 dicembre 199088 sull’imposta federale diretta
-Art. 108 cpv. 1 secondo per.
-...
 84
-85
-86
-87
-88
 
 40
 
-RS 641.31
-RS 641.51. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 641.61. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 641.81. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 642.11. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 641.20. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-Art. 112a cpv. 7 secondo per.
-…
-Art. 146
-...
-Art. 147 cpv. 3
-...
-Art. 167 cpv. 3
+53. Legge federale del 21 marzo 196985 sull’imposizione del tabacco
+Art. 33
 Abrogato
-Art. 169 cpv. 3 e 4
-...
-Art. 182 cpv. 289
-...
-Art. 197 cpv. 2
-...
 
-58. Legge federale del 14 dicembre 1990 90 sull’armonizzazione delle
-imposte dirette dei Cantoni e dei Comuni
-Art. 57bis cpv. 291
-...
-Art. 73 cpv. 1
-...
+54. Legge federale del 21 giugno 199686 sull’imposizione degli
+autoveicoli
+Art. 33 cpv. 2
+…
+Art. 34 e 35 cpv. 1
+Abrogati
 
+55. Legge federale del 21 giugno 199687 sull’imposizione degli
+oli minerali
+Art. 35 cpv. 2
+…
+Art. 36 e 37 cpv. 1
+Abrogati
+
+56. Legge del 19 dicembre 199788 sul traffico pesante
+Art. 23 cpv. 3 e 4
+…
+
+57. Legge federale del 14 dicembre 199089 sull’imposta federale diretta
+Art. 108 cpv. 1 secondo per.
+…
+85
+86
+87
+88
 89
 
-90
-91
-
-Cfr. anche art. 51 LTAF (Coordinamento con il DF del 17 dic. 2004 che approva e
-traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della
-Svizzera alla normativa di Schengen e Dublino, art. 3 n. 7).
-RS 642.14. Le modifiche qui appresso sono state inserite nella LF menzionata.
-Modifica dell’art. 57bis LAID nel tenore del 17 dic. 2004 (art. 3 n. 8 del DF del
-17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per
-l’associazione della Svizzera alla normativa di Schengen e Dublino; FF 2004 6343).
+RS 641.31
+RS 641.51. La modifica qui appresso è inserita nella LF menzionata.
+RS 641.61. La modifica qui appresso è inserita nella LF menzionata.
+RS 641.81. La modifica qui appresso è inserita nella LF menzionata.
+RS 642.11. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 41
 
@@ -2037,74 +2009,77 @@ l’associazione della Svizzera alla normativa di Schengen e Dublino; FF 2004 63
 
 Autorità giudiziarie federali
 
-59. Legge federale dell’8 ottobre 199992 sulle società d’investimento
-in capitale di rischio
-Art. 6 cpv. 5
+Art. 112a cpv. 7 secondo per.
+…
+Art. 146
+…
+Art. 147 cpv. 3
+…
+Art. 167 cpv. 3
 Abrogato
+Art. 169 cpv. 3 e 4
+…
+Art. 182 cpv. 290
+…
+Art. 197 cpv. 2
+…
 
-60. Legge federale del 13 ottobre 196593 sull’imposta preventiva
-Art. 3 cpv. 1
-...
-Art. 39 cpv. 3
-...
-Art. 42 tit. marginale
-...
-Art. 42a e 43
-Abrogati
-Art. 47 cpv. 3–5
-...
-5 Abrogato
+58. Legge federale del 14 dicembre 1990 91 sull’armonizzazione delle
+imposte dirette dei Cantoni e dei Comuni
+Art. 57bis cpv. 292
+…
+Art. 73 cpv. 1
+…
 
-Art. 56
-...
-Art. 58 cpv. 4
-...
-Art. 59 cpv. 3
-Abrogato
+90
 
+91
 92
-93
 
 42
 
-RS 642.15
-RS 642.21. Le modifiche qui appresso sono state inserite nella LF menzionata.
+Cfr. anche art. 51 LTAF (Coordinamento con il DF del 17 dic. 2004 che approva e
+traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della
+Svizzera alla normativa di Schengen e Dublino, art. 3 n. 7).
+RS 642.14. Le modifiche qui appresso sono inserite nella LF menzionata.
+Modifica dell’art. 57bis LAID nel tenore del 17 dic. 2004 (art. 3 n. 8 del DF del
+17 dic. 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per
+l’associazione della Svizzera alla normativa di Schengen e Dublino; FF 2004 6343).
 
 Tribunale amministrativo federale
 
 173.32
 
-61. Legge del 17 dicembre 200494 sulla fiscalità del risparmio
-Art. 9 cpv. 5–7
-...
-6 e 7 Abrogati
-
-Art. 15 cpv. 3
-...
-Art. 24 cpv. 1, 3 e 4
-...
-4 Abrogato
-
-62. Legge federale del 12 giugno 195995 sulla tassa d’esenzione
-dall’obbligo militare
-Art. 31 cpv. 3
-...
-Art. 36 cpv. 3 e 4
-...
-
-63. Legge del 21 giugno 193296 sull’alcool
-Art. 47
+59. Legge federale dell’8 ottobre 199993 sulle società d’investimento
+in capitale di rischio
+Art. 6 cpv. 5
 Abrogato
-Art. 49
-...
 
+60. Legge federale del 13 ottobre 196594 sull’imposta preventiva
+Art. 3 cpv. 1
+…
+Art. 39 cpv. 3
+…
+Art. 42 tit. marginale
+…
+Art. 42a e 43
+Abrogati
+Art. 47 cpv. 3–5
+…
+5 Abrogato
+
+Art. 56
+…
+Art. 58 cpv. 4
+…
+Art. 59 cpv. 3
+Abrogato
+
+93
 94
-95
-96
 
-RS 641.91. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 661. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 680. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 642.15
+RS 642.21. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 43
 
@@ -2112,146 +2087,143 @@ RS 680. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-64. Legge federale del 22 giugno 197997 sulla pianificazione
-del territorio
-Art. 33 cpv. 3 lett. a
-...
-Art. 34
-...
+61. Legge del 17 dicembre 200495 sulla fiscalità del risparmio
+Art. 9 cpv. 5–7
+…
+6 e 7 Abrogati
 
-65. Legge federale del 20 giugno 193098 sull’espropriazione
-Art. 13 cpv. 2
-...
-Art. 15 cpv. 2 secondo per.
-...
-Art. 19bis cpv. 2 secondo per.
-...
-Art. 59 cpv. 1 lett. a e c
-...
-Art. 60 cpv. 4 secondo per.
-...
-Art. 61 primo per.
-...
-Art. 62 primo per.
-Concerne solo il testo tedesco.
-Art. 63
-...
+Art. 15 cpv. 3
+…
+Art. 24 cpv. 1, 3 e 4
+…
+4 Abrogato
 
+62. Legge federale del 12 giugno 195996 sulla tassa d’esenzione
+dall’obbligo militare
+Art. 31 cpv. 3
+…
+Art. 36 cpv. 3 e 4
+…
+
+63. Legge del 21 giugno 193297 sull’alcool
+Art. 47
+Abrogato
+Art. 49
+…
+
+95
+96
 97
-98
 
 44
 
-RS 700. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 711. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 641.91. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 661. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 680. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-Art. 64 cpv. 2
-...
-Art. 65 cpv. 2
-...
-Art. 69 cpv. 2
-...
-Art. 75
-...
-Art. 76 cpv. 3 e 6
-...
-6 Abrogato
+64. Legge federale del 22 giugno 197998 sulla pianificazione
+del territorio
+Art. 33 cpv. 3 lett. a
+…
+Art. 34
+…
 
-Tit. precedente l’art. 77
+65. Legge federale del 20 giugno 193099 sull’espropriazione
+Art. 13 cpv. 2
+…
+Art. 15 cpv. 2 secondo per.
+…
+Art. 19bis cpv. 2 secondo per.
+…
+Art. 59 cpv. 1 lett. a e c
+…
+Art. 60 cpv. 4 secondo per.
+…
+Art. 61 primo per.
+…
+Art. 62 primo per.
+Concerne solo il testo tedesco.
+Art. 63
+…
 
-...
-Art. 77
-...
-Art. 78 cpv. 2 primo per.
-...
-Art. 79
-Abrogato
-Art. 80 cpv. 1 e 2, secondo per.
-...
-Art. 81
-...
-Art. 87
-...
+98
+99
+
+RS 700. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 711. Le modifiche qui appresso sono inserite nella LF menzionata.
+
 45
 
 173.32
 
 Autorità giudiziarie federali
 
-Art. 108 secondo per.
+Art. 64 cpv. 2
+…
+Art. 65 cpv. 2
+…
+Art. 69 cpv. 2
+…
+Art. 75
+…
+Art. 76 cpv. 3 e 6
+…
+6 Abrogato
+
+Tit. precedente l’art. 77
+
+…
+Art. 77
+…
+Art. 78 cpv. 2 primo per.
+…
+Art. 79
 Abrogato
-Art. 113 tit. marginale e cpv. 2
-...
-2 Abrogato
-
-Art. 116 tit. marginale, cpv. 1, primo per., 3
-...
-
-Disposizioni finali della modifica del 17 giugno 2005
-...
-
-66. Legge federale del 21 giugno 199199 sulla sistemazione dei
-corsi d’acqua
-Art. 16
-...
-
-67. Legge federale del 22 dicembre 1916100 sull’utilizzazione delle
-forze idriche
-Art. 71 cpv. 2
-...
-Art. 72 cpv. 3
-Abrogato
-
-99
-100
-
+Art. 80 cpv. 1 e 2, secondo per.
+…
+Art. 81
+…
+Art. 87
+…
 46
-
-RS 721.100. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 721.80. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-68. Legge federale dell’8 marzo 1960101 sulle strade nazionali
-Art. 14 cpv. 3 secondo per.
+Art. 108 secondo per.
+Abrogato
+Art. 113 tit. marginale e cpv. 2
+…
+2 Abrogato
+
+Art. 116 tit. marginale, cpv. 1, primo per., 3
+…
+
+Disposizioni finali della modifica del 17 giugno 2005
 ...
-Art. 28 cpv. 5
+
+66. Legge federale del 21 giugno 1991100 sulla sistemazione dei
+corsi d’acqua
+Art. 16
+…
+
+67. Legge federale del 22 dicembre 1916101 sull’utilizzazione delle
+forze idriche
+Art. 71 cpv. 2
+…
+Art. 72 cpv. 3
 Abrogato
 
-69. Legge federale del 26 giugno 1998102 sull’energia
-Art. 25 cpv. 1
-...
-
-70. Legge federale del 21 marzo 2003103 sull’energia nucleare
-Tit. precedente l’art. 76 e art. 76
-Abrogati
-
-71. Legge federale del 18 marzo 1983104 sulla responsabilità civile
-in materia nucleare
-Art. 14 cpv. 3 secondo per.
-Abrogato
-
-72. Legge del 24 giugno 1902105 sugli impianti elettrici
-Art. 23
-...
-
+100
 101
-102
-103
-104
-105
 
-RS 725.11. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 730.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 732.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 732.44
-RS 734.0. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 721.100. La modifica qui appresso è inserita nella LF menzionata.
+RS 721.80. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 47
 
@@ -2259,79 +2231,80 @@ RS 734.0. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-73. Legge federale del 19 dicembre 1958106 sulla circolazione stradale
-Art. 2 cpv. 3bis
-...
-Art. 3 cpv. 3, secondo per. e cpv. 4, terzo e quarto per.
-3 ... Abrogato
-4 ... (quarto per.: abrogato)
-
-Art. 24
-...
-Art. 89 cpv. 3
-...
-
-74. Legge del 25 giugno 1976107 sul contributo alla prevenzione
-degli infortuni
-Art. 9 cpv. 1
-...
-
-75. Legge federale del 20 dicembre 1957108 sulle ferrovie
-Art. 11, 18h cpv. 5, 18s cpv. 3 quarto per., 40 cpv. 2 secondo per.
-Abrogati
-Art. 40a
-...
-Art. 48
-...
-Art. 51 cpv. 4 secondo per.
+68. Legge federale dell’8 marzo 1960102 sulle strade nazionali
+Art. 14 cpv. 3 secondo per.
+…
+Art. 28 cpv. 5
 Abrogato
+
+69. Legge federale del 26 giugno 1998103 sull’energia
+Art. 25 cpv. 1
+…
+
+70. Legge federale del 21 marzo 2003104 sull’energia nucleare
+Tit. precedente l’art. 76 e art. 76
+Abrogati
+
+71. Legge federale del 18 marzo 1983105 sulla responsabilità civile
+in materia nucleare
+Art. 14 cpv. 3 secondo per.
+Abrogato
+
+72. Legge del 24 giugno 1902106 sugli impianti elettrici
+Art. 23
+…
+
+102
+103
+104
+105
 106
-107
-108
 
 48
 
-RS 741.01. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 741.81. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 742.101. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 725.11. La modifica qui appresso è inserita nella LF menzionata.
+RS 730.0. La modifica qui appresso è inserita nella LF menzionata.
+RS 732.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 732.44
+RS 734.0. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-76. Legge federale del 5 ottobre 1990109 sui binari di raccordo
-ferroviario
-Art. 21 cpv. 2 e 3 secondo per.
-...
-3 ... Abrogato
+73. Legge federale del 19 dicembre 1958107 sulla circolazione stradale
+Art. 2 cpv. 3bis
+…
+Art. 3 cpv. 3, secondo per. e cpv. 4, terzo e quarto per.
+3 … Abrogato
+4 … (quarto per.: abrogato)
 
-77. Legge federale del 29 marzo 1950110 sulle imprese filoviarie
-Art. 8
-...
+Art. 24
+…
+Art. 89 cpv. 3
+…
 
-78. Legge del 4 ottobre 1963111 sugli impianti di trasporto in condotta
-Art. 1 cpv. 5 e 23 cpv. 3
+74. Legge del 25 giugno 1976108 sul contributo alla prevenzione
+degli infortuni
+Art. 9 cpv. 1
+…
+
+75. Legge federale del 20 dicembre 1957109 sulle ferrovie
+Art. 11, 18h cpv. 5, 18s cpv. 3 quarto per., 40 cpv. 2 secondo per.
 Abrogati
-
-79. Legge federale del 28 settembre 1923112 sul registro del naviglio
-Art. 3 cpv. 3
+Art. 40a
+…
+Art. 48
+…
+Art. 51 cpv. 4 secondo per.
 Abrogato
-
-80. Legge federale del 3 ottobre 1975113 sulla navigazione interna
-Art. 8 cpv. 3
-Abrogato
-
+107
+108
 109
-110
-111
-112
-113
 
-RS 742.141.5. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 744.21. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 746.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 747.11
-RS 747.201. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 741.01. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 741.81. La modifica qui appresso è inserita nella LF menzionata.
+RS 742.101. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 49
 
@@ -2339,78 +2312,81 @@ RS 747.201. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Tit. precedente l’art. 38
+76. Legge federale del 5 ottobre 1990110 sui binari di raccordo
+ferroviario
+Art. 21 cpv. 2 e 3 secondo per.
+…
+3 … Abrogato
 
-...
-Art. 38 e 39 rubrica
+77. Legge federale del 29 marzo 1950111 sulle imprese filoviarie
+Art. 8
+…
+
+78. Legge del 4 ottobre 1963112 sugli impianti di trasporto in condotta
+Art. 1 cpv. 5 e 23 cpv. 3
 Abrogati
 
-81. Legge federale del 23 settembre 1953114 sulla navigazione marittima
-sotto bandiera svizzera
-Art. 13 cpv. 2 e 161 cpv. 4
-Abrogati
-
-82. Legge federale del 21 dicembre 1948115 sulla navigazione aerea
-Art. 6 cpv. 1
-...
-Art. 37s cpv. 3 quarto per.
+79. Legge federale del 28 settembre 1923113 sul registro del naviglio
+Art. 3 cpv. 3
 Abrogato
 
-83. Legge federale del 7 ottobre 1959116 sul registro aeronautico
-Art. 17
+80. Legge federale del 3 ottobre 1975114 sulla navigazione interna
+Art. 8 cpv. 3
 Abrogato
 
-84. Legge federale del 6 ottobre 2000117 sulla sorveglianza
-della corrispondenza postale e del traffico delle telecomunicazioni
-Art. 10 cpv. 5 lett. a
-...
-
+110
+111
+112
+113
 114
-115
-116
-117
 
 50
 
-RS 747.30
-RS 748.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 748.217.1
-RS 780.1. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 742.141.5. La modifica qui appresso è inserita nella LF menzionata.
+RS 744.21. La modifica qui appresso è inserita nella LF menzionata.
+RS 746.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 747.11
+RS 747.201. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-85. Legge federale del 30 aprile 1997118 sulle poste
-Art. 8 cpv. 2
-Abrogato
-Art. 18
-...
+Tit. precedente l’art. 38
 
-86. Legge federale del 30 aprile 1997119 sulle telecomunicazioni
-Art. 11 cpv. 4 primo per.
-...
-Art. 61 e 63
+…
+Art. 38 e 39 rubrica
 Abrogati
 
-87. Legge del 18 dicembre 1998120 sulla medicina della procreazione
-Art. 13 e 27 cpv. 5
+81. Legge federale del 23 settembre 1953115 sulla navigazione marittima
+sotto bandiera svizzera
+Art. 13 cpv. 2 e 161 cpv. 4
 Abrogati
 
-88. Legge federale del 19 dicembre 1877121 sulla libera circolazione
-del personale medico
-Art. 20
+82. Legge federale del 21 dicembre 1948116 sulla navigazione aerea
+Art. 6 cpv. 1
+…
+Art. 37s cpv. 3 quarto per.
 Abrogato
 
+83. Legge federale del 7 ottobre 1959117 sul registro aeronautico
+Art. 17
+Abrogato
+
+84. Legge federale del 6 ottobre 2000118 sulla sorveglianza
+della corrispondenza postale e del traffico delle telecomunicazioni
+Art. 10 cpv. 5 lett. a
+…
+
+115
+116
+117
 118
-119
-120
-121
 
-RS 783.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 784.10. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 810.11
-RS 811.11
+RS 747.30
+RS 748.0. La modifica qui appresso è inserita nella LF menzionata.
+RS 748.217.1
+RS 780.1. La modifica qui appresso è inserita nella LF menzionata.
 
 51
 
@@ -2418,79 +2394,76 @@ RS 811.11
 
 Autorità giudiziarie federali
 
-89. Legge del 15 dicembre 2000122 sugli agenti terapeutici
-Art. 84 rubrica e cpv. 1
-Rubrica: Abrogata
-...
-Art. 85
+85. Legge federale del 30 aprile 1997119 sulle poste
+Art. 8 cpv. 2
 Abrogato
+Art. 18
+…
 
-90. Legge del 15 dicembre 2000123 sui prodotti chimici
-Tit. precedente l’art. 48 e art. 48
+86. Legge federale del 30 aprile 1997120 sulle telecomunicazioni
+Art. 11 cpv. 4 primo per.
+…
+Art. 61 e 63
 Abrogati
 
-91. Legge federale del 7 ottobre 1983124 sulla protezione dell’ambiente
-Art. 54
-...
-Art. 55 cpv. 1 frase introduttiva
-...
-Art. 56 cpv. 3
+87. Legge del 18 dicembre 1998121 sulla medicina della procreazione
+Art. 13 e 27 cpv. 5
+Abrogati
+
+88. Legge federale del 19 dicembre 1877122 sulla libera circolazione
+del personale medico
+Art. 20
 Abrogato
 
-92. Legge del 24 gennaio 1991125 sulla protezione delle acque
-Art. 67i
-...
-Art. 67a cpv. 2
-Abrogato
+119
+120
+121
 122
-123
-124
-125
 
 52
 
-RS 812.21. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 813.1
-RS 814.01. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 814.20. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 783.0. La modifica qui appresso è inserita nella LF menzionata.
+RS 784.10. La modifica qui appresso è inserita nella LF menzionata.
+RS 810.11
+[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701. RU 2007 4031 art. 61]
 
 Tribunale amministrativo federale
 
 173.32
 
-93. Legge del 21 marzo 2003126 sull’ingegneria genetica
-Art. 27
-...
+89. Legge del 15 dicembre 2000123 sugli agenti terapeutici
+Art. 84 rubrica e cpv. 1
+Rubrica: Abrogata
+…
+Art. 85
+Abrogato
 
-94. Legge del 9 ottobre 1992127 sulle derrate alimentari
+90. Legge del 15 dicembre 2000124 sui prodotti chimici
+Tit. precedente l’art. 48 e art. 48
+Abrogati
+
+91. Legge federale del 7 ottobre 1983125 sulla protezione dell’ambiente
 Art. 54
-...
-
-95. Legge del 18 dicembre 1970 128 sulle epidemie
-Art. 34
+…
+Art. 55 cpv. 1 frase introduttiva
+…
+Art. 56 cpv. 3
 Abrogato
 
-96. Legge federale del 13 giugno 1928129 per la lotta contro la
-tubercolosi
-Art. 16
+92. Legge del 24 gennaio 1991126 sulla protezione delle acque
+Art. 67i
+…
+Art. 67a cpv. 2
 Abrogato
-
-97. Legge federale del 19 marzo 1976 130 sulla sicurezza delle
-installazioni e degli apparecchi tecnici
-Art. 12
-...
-
+123
+124
+125
 126
-127
-128
-129
-130
 
-RS 814.91. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 817.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 818.101
-RS 818.102
-RS 819.1. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 812.21. La modifica qui appresso è inserita nella LF menzionata.
+RS 813.1
+RS 814.01. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 814.20. La modifica qui appresso è inserita nella LF menzionata.
 
 53
 
@@ -2498,85 +2471,84 @@ RS 819.1. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-98. Legge del 13 marzo 1964131 sul lavoro
-Art. 55 e 57
-Abrogati
-Art. 58
-...
+93. Legge del 21 marzo 2003127 sull’ingegneria genetica
+Art. 27
+…
 
-...
+94. Legge del 9 ottobre 1992128 sulle derrate alimentari
+Art. 54
+…
 
-99. Legge dell’8 ottobre 1971132 sulla durata del lavoro
-Art. 18 rubrica e cpv. 3
-...
-3 Abrogato
+95. Legge del 18 dicembre 1970 129 sulle epidemie
+Art. 34
+Abrogato
 
-100. Legge federale del 20 marzo 1981133 sul lavoro a domicilio
+96. Legge federale del 13 giugno 1928130 per la lotta contro la
+tubercolosi
 Art. 16
 Abrogato
 
-101. Legge del 6 ottobre 1989134 sul collocamento
-Art. 38 cpv. 2 lett. b–d e 3 secondo per.
-...
-d. abrogata
-...
+97. Legge federale del 19 marzo 1976 131 sulla sicurezza delle
+installazioni e degli apparecchi tecnici
+Art. 12
+…
 
-102. Legge federale dell’8 ottobre 1999135 sui lavoratori distaccati
-in Svizzera
-Art. 10
-Abrogato
+127
+128
+129
+130
 131
-132
-133
-134
-135
 
 54
 
-RS 822.11. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 822.21. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 822.31
-RS 823.11. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 823.20
+RS 814.91. La modifica qui appresso è inserita nella LF menzionata.
+RS 817.0. La modifica qui appresso è inserita nella LF menzionata.
+RS 818.101
+RS 818.102
+RS 819.1. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-103. Legge federale del 3 ottobre 1951136 sulla costituzione di riserve
-di crisi da parte dell’economia privata
-Art. 12
+98. Legge del 13 marzo 1964132 sul lavoro
+Art. 55 e 57
+Abrogati
+Art. 58
+…
+
+…
+
+99. Legge dell’8 ottobre 1971133 sulla durata del lavoro
+Art. 18 rubrica e cpv. 3
+…
+3 Abrogato
+
+100. Legge federale del 20 marzo 1981134 sul lavoro a domicilio
+Art. 16
 Abrogato
 
-104. Legge federale del 20 dicembre 1985137 sulla costituzione di riserve
-di crisi beneficianti di sgravi fiscali
-Art. 20 cpv. 1
-...
+101. Legge del 6 ottobre 1989135 sul collocamento
+Art. 38 cpv. 2 lett. b–d e 3 secondo per.
+…
+d. abrogata
+…
 
-105. Legge del 6 ottobre 1995 138 sul servizio civile
-Art. 58 cpv. 3
+102. Legge federale dell’8 ottobre 1999136 sui lavoratori distaccati
+in Svizzera
+Art. 10
 Abrogato
-Art. 63
-...
-Art. 65
-...
-Art. 66 frase introduttiva
-...
-
-106. Legge federale del 6 ottobre 2000139 sulla parte generale del diritto
-delle assicurazioni sociali
-Art. 38 cpv. 2bis, 3 e 4 lett. c
-...
-
+132
+133
+134
+135
 136
-137
-138
-139
 
-RS 823.32
-RS 823.33. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 824.0. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 830.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 822.11. La modifica qui appresso è inserita nella LF menzionata.
+RS 822.21. La modifica qui appresso è inserita nella LF menzionata.
+RS 822.31
+RS 823.11. La modifica qui appresso è inserita nella LF menzionata.
+RS 823.20
 
 55
 
@@ -2584,73 +2556,75 @@ RS 830.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 41
-...
-Art. 55 cpv. 1bis
-...
-Art. 62
-...
-
-107. Legge federale del 20 dicembre 1946140 sull’assicurazione per
-la vecchiaia e i superstiti
-Art. 54 cpv. 3 terzo per.
-...
-Art. 85bis cpv. 1–3
-...
-Art. 86 e 101ter
-Abrogati
-
-108. Legge federale del 19 giugno 1959141 sull’assicurazione
-per l’invalidità
-Art. 69 cpv. 2
-...
-Art. 75bis
+103. Legge federale del 3 ottobre 1951137 sulla costituzione di riserve
+di crisi da parte dell’economia privata
+Art. 12
 Abrogato
 
+104. Legge federale del 20 dicembre 1985138 sulla costituzione di riserve
+di crisi beneficianti di sgravi fiscali
+Art. 20 cpv. 1
+…
+
+105. Legge del 6 ottobre 1995 139 sul servizio civile
+Art. 58 cpv. 3
+Abrogato
+Art. 63
+…
+Art. 65
+…
+Art. 66 frase introduttiva
+…
+
+106. Legge federale del 6 ottobre 2000140 sulla parte generale del diritto
+delle assicurazioni sociali
+Art. 38 cpv. 2bis, 3 e 4 lett. c
+…
+
+137
+138
+139
 140
-141
 
 56
 
-RS 831.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 831.20. La modifica qui appresso è stata inserita nella LF menzionata.
+[RU 1952 13, 1988 1420 art. 26, 2000 187 art. 6. RU 2008 2893]
+RS 823.33. La modifica qui appresso è inserita nella LF menzionata.
+RS 824.0. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 830.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-109. Legge federale del 25 giugno 1982142 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità
-Art. 73 cpv. 4 e 74
-Abrogati
-Art. 79 cpv. 2
-...
+Art. 41
+…
+Art. 55 cpv. 1bis
+…
+Art. 62
+…
 
-110. Legge federale del 18 marzo 1994143 sull’assicurazione malattie
-Art. 18 cpv. 8
-...
-Art. 53 e 90
+107. Legge federale del 20 dicembre 1946141 sull’assicurazione per
+la vecchiaia e i superstiti
+Art. 54 cpv. 3 terzo per.
+…
+Art. 85bis cpv. 1–3
+…
+Art. 86 e 101ter
 Abrogati
-Art. 90a
-...
-Art. 91
-...
 
-111. Legge federale del 20 marzo 1981144 sull’assicurazione contro
-gli infortuni
-Art. 57 cpv. 5
-...
-Art. 106
+108. Legge federale del 19 giugno 1959142 sull’assicurazione
+per l’invalidità
+Art. 69 cpv. 2
+…
+Art. 75bis
 Abrogato
-Art. 109
-...
-142
-143
-144
 
-RS 831.40. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 832.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 832.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
+141
+142
+
+RS 831.10. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 831.20. La modifica qui appresso è inserita nella LF menzionata.
 
 57
 
@@ -2658,78 +2632,75 @@ RS 832.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-Art. 110
-Abrogato
-Art. 111
-...
-
-112. Legge federale del 19 giugno 1992145 sull’assicurazione militare
-Art. 27 cpv. 5
-...
-Art. 104 e 107
+109. Legge federale del 25 giugno 1982143 sulla previdenza professionale
+per la vecchiaia, i superstiti e l’invalidità
+Art. 73 cpv. 4 e 74
 Abrogati
+Art. 79 cpv. 2
+…
 
-113. Legge del 25 settembre 1952146 sulle indennità di perdita
-di guadagno
-Art. 24 cpv. 2
-...
+110. Legge federale del 18 marzo 1994144 sull’assicurazione malattie
+Art. 18 cpv. 8
+…
+Art. 53 e 90
+Abrogati
+Art. 90a
+…
+Art. 91
+…
 
-114. Legge federale del 20 giugno 1952147 sugli assegni familiari
-nell’agricoltura
-Art. 6
-...
-Art. 22 cpv. 2
-...
-
+111. Legge federale del 20 marzo 1981145 sull’assicurazione contro
+gli infortuni
+Art. 57 cpv. 5
+…
+Art. 106
+Abrogato
+Art. 109
+…
+143
+144
 145
-146
-147
 
 58
 
-RS 833.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 834.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 836.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
+RS 831.40. La modifica qui appresso è inserita nella LF menzionata.
+RS 832.10. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 832.20. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-115. Legge del 25 giugno 1982148 sull’assicurazione contro
-la disoccupazione
-Art. 101
-...
+Art. 110
+Abrogato
+Art. 111
+…
 
-116. Legge del 21 marzo 2003149 sulla promozione dell’alloggio
-Art. 56 cpv. 2 e 57
+112. Legge federale del 19 giugno 1992146 sull’assicurazione militare
+Art. 27 cpv. 5
+…
+Art. 104 e 107
 Abrogati
 
-117. Legge federale del 4 ottobre 1974150 che promuove la costruzione
-di abitazioni e l’accesso alla loro proprietà
-Art. 59
-Abrogato
+113. Legge del 25 settembre 1952147 sulle indennità di perdita
+di guadagno
+Art. 24 cpv. 2
+…
 
-118. Legge federale del 20 marzo 1970151 per il miglioramento delle
-condizioni d’abitazione nelle regioni di montagna
-Art. 18a
-Abrogato
+114. Legge federale del 20 giugno 1952148 sugli assegni familiari
+nell’agricoltura
+Art. 6
+…
+Art. 22 cpv. 2
+…
 
-119. Legge federale del 24 giugno 1977152 sull’assistenza
-Art. 34 cpv. 2 e 3
-...
-3 Abrogato
-
+146
+147
 148
-149
-150
-151
-152
 
-RS 837.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 842
-RS 843
-RS 844
-RS 851.1. La modifica qui appresso è stata inserita nella LF menzionata.
+RS 833.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 834.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 836.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 
 59
 
@@ -2737,87 +2708,80 @@ RS 851.1. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-120. Legge federale del 21 marzo 1973153 su prestazioni assistenziali
-agli Svizzeri all’estero
-Art. 22
-...
+115. Legge del 25 giugno 1982149 sull’assicurazione contro
+la disoccupazione
+Art. 101
+…
 
-121. Legge federale del 4 ottobre 2002154 sugli aiuti finanziari per la
-custodia di bambini complementare alla famiglia
-Tit. precedente l’art. 6
-
-...
-Art. 7
-Abrogato
-
-122. Legge federale del 21 marzo 1997155 sull’aiuto agli investimenti
-nelle regioni montane
-Art. 24
-...
-
-123. Legge federale del 25 giugno 1976156 sulla concessione di
-fideiussioni e di contributi sui costi di interesse nelle regioni montane
-Tit. precedente l’art. 11 e art. 11
+116. Legge del 21 marzo 2003150 sulla promozione dell’alloggio
+Art. 56 cpv. 2 e 57
 Abrogati
 
-124. Decreto federale del 21 marzo 1997157 a sostegno di cambiamenti
-strutturali nelle aree rurali
-Art. 7
+117. Legge federale del 4 ottobre 1974151 che promuove la costruzione
+di abitazioni e l’accesso alla loro proprietà
+Art. 59
 Abrogato
+
+118. Legge federale del 20 marzo 1970152 per il miglioramento delle
+condizioni d’abitazione nelle regioni di montagna
+Art. 18a
+Abrogato
+
+119. Legge federale del 24 giugno 1977153 sull’assistenza
+Art. 34 cpv. 2 e 3
+…
+3 Abrogato
+
+149
+150
+151
+152
 153
-154
-155
-156
-157
 
 60
 
-RS 852.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 861. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 901.1. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 901.2
-RS 901.3
+RS 837.0. La modifica qui appresso è inserita nella LF menzionata.
+RS 842
+RS 843
+RS 844
+RS 851.1. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-125. Legge del 29 aprile 1998158 sull’agricoltura
-Art. 166 cpv. 2 e 2bis
-...
-Art. 167 cpv. 1 secondo per.
-...
+120. Legge federale del 21 marzo 1973154 su prestazioni assistenziali
+agli Svizzeri all’estero
+Art. 22
+…
 
-126. Legge del 1° luglio 1966159 sulle epizoozie
-Tit. precedente l’art. 46
+121. Legge federale del 4 ottobre 2002155 sugli aiuti finanziari per la
+custodia di bambini complementare alla famiglia
+Tit. precedente l’art. 6
 
-...
-Art. 46
+…
+Art. 7
 Abrogato
 
-127. Legge forestale del 4 ottobre 1991160
-Art. 46 cpv. 1, 1bis e 1ter
-...
-1bis e 1ter Abrogati
+122. Legge federale del 21 marzo 1997156 sull’aiuto agli investimenti
+nelle regioni montane
+Art. 24
+…
 
-128. Legge del 20 giugno 1986161 sulla caccia
-Art. 25a
-Abrogato
-
-129. Legge federale del 21 giugno 1991162 sulla pesca
-Art. 26a e 26b
+123. Legge federale del 25 giugno 1976157 sulla concessione di
+fideiussioni e di contributi sui costi di interesse nelle regioni montane
+Tit. precedente l’art. 11 e art. 11
 Abrogati
-158
-159
-160
-161
-162
 
-RS 910.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 916.40. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 921.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 922.0
-RS 923.0
+154
+155
+156
+
+RS 852.1. La modifica qui appresso è inserita nella LF menzionata.
+RS 861. La modifica qui appresso è inserita nella LF menzionata.
+[RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 allegato n. 122 2359 art. 1. RU 2007 681 allegato n. I 2].
+157 RS 901.2
 
 61
 
@@ -2825,79 +2789,77 @@ RS 923.0
 
 Autorità giudiziarie federali
 
-130. Legge federale del 20 giugno 2003163 sulla promozione del settore
-alberghiero
-Art. 13
-Abrogato
-
-131. Legge federale del 10 ottobre 1997164 che promuove l’innovazione e
-la collaborazione nel turismo
+124. Decreto federale del 21 marzo 1997158 a sostegno di cambiamenti
+strutturali nelle aree rurali
 Art. 7
 Abrogato
 
-132. Legge federale dell’8 giugno 1923165 concernente le lotterie e le
-scommesse professionalmente organizzate
-Art. 27
+125. Legge del 29 aprile 1998159 sull’agricoltura
+Art. 166 cpv. 2 e 2bis
+…
+Art. 167 cpv. 1 secondo per.
+…
+
+126. Legge del 1° luglio 1966160 sulle epizoozie
+Tit. precedente l’art. 46
+
+…
+Art. 46
 Abrogato
 
-133. Legge del 18 dicembre 1998166 sulle case da gioco
-Tit. precedente l’art. 54 e art. 54
-Abrogati
+127. Legge forestale del 4 ottobre 1991161
+Art. 46 cpv. 1, 1bis e 1ter
+…
+1bis e 1ter Abrogati
 
-134. Legge federale del 9 giugno 1977167 sulla metrologia
-Art. 26
-Abrogato
+158
 
-163
-164
-165
-166
-167
+[RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 allegato n. 122 2359 art. 1. RU 2007 681 allegato n. I 3].
+159 RS 910.1. Le modifiche qui appresso sono inserite nella LF menzionata.
+160 RS 916.40. La modifica qui appresso è inserita nella LF menzionata.
+161 RS 921.0. La modifica qui appresso è inserita nella LF menzionata.
 
 62
-
-RS 935.12
-RS 935.22
-RS 935.51
-RS 935.52
-RS 941.20
 
 Tribunale amministrativo federale
 
 173.32
 
-135. Legge del 20 giugno 1933168 sul controllo dei metalli preziosi
-Art. 12 cpv. 3
+128. Legge del 20 giugno 1986162 sulla caccia
+Art. 25a
 Abrogato
-Art. 18 cpv. 2 secondo per.
-...
-Art. 26 cpv. 4, 40 cpv. 2 terzo per. e 43 cpv. 2 e 3
+
+129. Legge federale del 21 giugno 1991163 sulla pesca
+Art. 26a e 26b
 Abrogati
 
-136. Legge federale del 25 marzo 1977169 sugli esplosivi
-Art. 36
-...
-
-137. Legge federale del 20 dicembre 1985170 sulla sorveglianza
-dei prezzi
-Art. 20
-...
-Art. 22
+130. Legge federale del 20 giugno 2003164 sulla promozione del settore
+alberghiero
+Art. 13
 Abrogato
 
-138. Legge federale del 6 ottobre 1995171 sul mercato interno
-Art. 9 cpv. 2 e 3
-...
+131. Legge federale del 10 ottobre 1997165 che promuove l’innovazione e
+la collaborazione nel turismo
+Art. 7
+Abrogato
 
-168
-169
-170
-171
+132. Legge federale dell’8 giugno 1923166 concernente le lotterie e le
+scommesse professionalmente organizzate
+Art. 27
+Abrogato
 
-RS 941.31. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 941.41. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 942.20. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 943.02. La modifica qui appresso è stata inserita nella LF menzionata.
+162
+163
+164
+165
+166
+
+RS 922.0
+RS 923.0
+RS 935.12
+RS 935.22
+RS 935.51
 
 63
 
@@ -2905,85 +2867,84 @@ RS 943.02. La modifica qui appresso è stata inserita nella LF menzionata.
 
 Autorità giudiziarie federali
 
-139. Legge federale del 26 settembre 1958172 concernente la garanzia
-dei rischi delle esportazioni
-Art. 15a
-Abrogato
-
-140. Legge federale del 6 ottobre 2000173 sulla promozione
-delle esportazioni
-Art. 6 cpv. 1 e 2
-...
-2 Abrogato
-
-141. Legge federale del 25 giugno 1982174 sulle misure economiche
-esterne
-Art. 6 cpv. 2 e 3
+133. Legge del 18 dicembre 1998167 sulle case da gioco
+Tit. precedente l’art. 54 e art. 54
 Abrogati
 
-142. Legge del 3 ottobre 2003175 sulla Banca nazionale
-Art. 53
-...
-
-143. Legge federale del 18 marzo 1994176 sui fondi d’investimento
-Art. 62 cpv. 2
+134. Legge federale del 9 giugno 1977168 sulla metrologia
+Art. 26
 Abrogato
 
-172
-173
-174
-175
-176
+135. Legge del 20 giugno 1933169 sul controllo dei metalli preziosi
+Art. 12 cpv. 3
+Abrogato
+Art. 18 cpv. 2 secondo per.
+…
+Art. 26 cpv. 4, 40 cpv. 2 terzo per. e 43 cpv. 2 e 3
+Abrogati
+
+136. Legge federale del 25 marzo 1977170 sugli esplosivi
+Art. 36
+…
+
+137. Legge federale del 20 dicembre 1985171 sulla sorveglianza
+dei prezzi
+Art. 20
+…
+
+167
+168
+169
+170
+171
 
 64
 
-[RU 1959 385, 1973 1022, 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444.
-RU 2006 1801 art. 37 cpv. 1]
-RS 946.14. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 946.201
-RS 951.11. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 951.31
+RS 935.52
+RS 941.20
+RS 941.31. La modifica qui appresso è inserita nella LF menzionata.
+RS 941.41. La modifica qui appresso è inserita nella LF menzionata.
+RS 942.20. La modifica qui appresso è inserita nella LF menzionata.
 
 Tribunale amministrativo federale
 
 173.32
 
-144. Decreto federale del 6 ottobre 1995177 in favore delle zone di
-rilancio economico
-Art. 8
+Art. 22
 Abrogato
 
-145. Legge dell’8 novembre 1934178 sulle banche
-Art. 24 cpv. 1
-...
+138. Legge federale del 6 ottobre 1995172 sul mercato interno
+Art. 9 cpv. 2 e 3
+…
 
-146. Legge del 24 marzo 1995179 sulle borse
-Tit. precedente l’art. 39 e art. 39
+139. Legge federale del 26 settembre 1958173 concernente la garanzia
+dei rischi delle esportazioni
+Art. 15a
+Abrogato
+
+140. Legge federale del 6 ottobre 2000174 sulla promozione
+delle esportazioni
+Art. 6 cpv. 1 e 2
+…
+2 Abrogato
+
+141. Legge federale del 25 giugno 1982175 sulle misure economiche
+esterne
+Art. 6 cpv. 2 e 3
 Abrogati
 
-147. Legge del 23 giugno 1978180 sulla sorveglianza degli assicuratori
-Art. 45a
-Abrogato
+142. Legge del 3 ottobre 2003176 sulla Banca nazionale
+Art. 53
+…
+172
+173
 
-148. Legge federale del 20 marzo 1970181 concernente la garanzia
-dei rischi degli investimenti
-Art. 24
-Abrogato
-
-177
-178
-179
-180
-
-RS 951.93
-RS 952.0. La modifica qui appresso è stata inserita nella LF menzionata.
-RS 954.1
-[RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
-1993 3204, 1995 1328 all. n. 2 3517 n. I 12 5679, 2000 2355 all. n. 28, 2003 232,
-2004 1677 all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3].Cfr. anche art. 52 LTAF
-(Coordinamento con la L del 17 dic. 2004 sulla sorveglianza degli assicuratori;
-FF 2004 6453).
-181 RS 977.0
+RS 943.02. La modifica qui appresso è inserita nella LF menzionata.
+[RU 1959 385, 1973 1022, 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444.
+RU 2006 1801 art. 37 cpv. 1]
+174 RS 946.14. La modifica qui appresso è stata inserita nella LF menzionata.
+175 RS 946.201
+176 RS 951.11. La modifica qui appresso è inserita nella LF menzionata.
 
 65
 
@@ -2991,19 +2952,63 @@ FF 2004 6453).
 
 Autorità giudiziarie federali
 
-149. Legge federale del 21 marzo 1980182 sulle domande d’indennità
+143. Legge federale del 18 marzo 1994177 sui fondi d’investimento
+Art. 62 cpv. 2
+Abrogato
+
+144. Decreto federale del 6 ottobre 1995178 in favore delle zone di
+rilancio economico
+Art. 8
+Abrogato
+
+145. Legge dell’8 novembre 1934179 sulle banche
+Art. 24 cpv. 1
+…
+
+146. Legge del 24 marzo 1995180 sulle borse
+Tit. precedente l’art. 39 e art. 39
+Abrogati
+
+147. Legge del 23 giugno 1978181 sulla sorveglianza degli assicuratori
+Art. 45a
+Abrogato
+
+177
+178
+
+RS 951.31
+[RU 1997 2995, 2000 179 187 art. 9, 2002 290 2504, 2003 267, 2004 3439 art. 1,
+2006 2197 allegato n. 122 2359 art. 1. RU 2007 681 allegato n. I 4]
+179 RS 952.0. La modifica qui appresso è inserita nella LF menzionata.
+180 RS 954.1
+181 [RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
+1993 3204, 1995 1328 all. n. 2 3517 n. I 12 5679, 2000 2355 all. n. 28, 2003 232,
+2004 1677 all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3].
+
+66
+
+Tribunale amministrativo federale
+
+173.32
+
+148. Legge federale del 20 marzo 1970182 concernente la garanzia
+dei rischi degli investimenti
+Art. 24
+Abrogato
+
+149. Legge federale del 21 marzo 1980183 sulle domande d’indennità
 nei confronti dell’estero
 Art. 2 cpv. 2 secondo per.
 Abrogato
 Art. 3
-...
+…
 Art. 7
 Abrogato
 Art. 8 cpv. 2, 4 e 5
-...
+…
 4 e 5 Abrogati
 
-150. Decreto federale del 20 settembre 1957183 concernente
+150. Decreto federale del 20 settembre 1957184 concernente
 l’assegnazione d’indennità anticipate in favore di Svizzeri vittime della
 persecuzione nazionalsocialista
 Art. 5
@@ -3011,8 +3016,16 @@ Abrogato
 
 182
 183
+184
 
-66
+RS 977.0
+RS 981. Le modifiche qui appresso sono inserite nella LF menzionata.
+[RU 1958 205. RU 2008 3437 n. I 17]
 
-RS 981. Le modifiche qui appresso sono state inserite nella LF menzionata.
-RS 983.2
+67
+
+173.32
+
+68
+
+Autorità giudiziarie federali
