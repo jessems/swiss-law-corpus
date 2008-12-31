@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "721.11_Anhang"
 title: "Vollzugsverordnung zum kantonalen Umweltschutzgesetz (Anhang: Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren)"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/64424/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/64427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12347"
 format: "pdf"
 ---
 
-721.11_Anhang zur Umweltschutzverordnung
-Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren:
+721.11_Anhang Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren:
 1
 
 Verkehr
@@ -30,25 +29,23 @@ Massgebliches Verfahren
 Hauptstrassen, die mit Bundeshilfe
 ausgebaut werden
 
-Verfahren betreffend
-Ausführungsprojekt (Art. 33
-Strassengesetz; StrG) 1
+Verfahren betreffend Ausführungsprojekt (Art.
+33 Strassengesetz; StrG) 1
 
 11.3
 
 Andere Hochleistungs- und
-Hauptverkehrsstrassen (HLS und
-HVS)
+Hauptverkehrsstrassen (HLS und HVS)
 
 Analog Nr. 11.2
 
-11.4
+11.4 9
 
-Parkhäuser und –plätze für mehr als
-300 Motorwagen
+Parkhäuser und -plätze für mehr als 500
+Motorwagen
 
-Baubewilligungsverfahren (Art. 212 ff.
-Baugesetz; BauG) 2
+Baubewilligungsverfahren
+(Art. 212 ff. Baugesetz; BauG) 2
 
 13
 
@@ -62,15 +59,17 @@ Massgebliches Verfahren
 
 13.2
 
-Industriehafen mit ortsfesten Ladeund Entlademöglichkeiten
+Industriehafen mit ortsfesten Lade- und
+Entlademöglichkeiten
 
-Nutzungsplanungsverfahren (Art. 80 ff.
-Baugesetz; BauG) 2
+Nutzungsplanungsverfahren
+(Art. 80 ff. Baugesetz; BauG) 2
 
-13.3
+13.3 9
 
 Bootshafen mit mehr als 100
-Bootsplätzen
+Bootsplätzen in See oder mehr als 50
+Bootsplätzen in Fliessgewässern
 
 Analog Nr. 13.2
 
@@ -88,25 +87,41 @@ Anlagetyp
 
 Massgebliches Verfahren
 
-21.2
+21.2 9
 
-Thermische Anlagen zur
-Plangenehmigungsverfahren (Art. 7
+Anlagen zur thermischen
 Energieerzeugung mit einer
-Arbeitsgesetz; ArG) 3
-Feuerleistung von mehr als 100 MWth
-wenn kein
-Plangenehmigungsverfahren:
-Baubewilligungsververfahren (Art. 212
-ff. Baugesetz; BauG) 2
+Feuerungswärmeleistung oder einer
+pyrolytischen Leistung von
 
-21.3
+Plangenehmigungsverfahren
+(Art. 7 Arbeitsgesetz; ArG) 3
 
-Speicher- und Laufkraftwerke und
-Pumpspeicherwerke mit mehr als 3
-MW
+– mehr als 100 MWth bei fossilen
+Energieträgern
 
-2. Stufe Analog Nr. 21.2
+wenn kein Plangenehmigungsverfahren:
+Baubewilligungsververfahren (Art. 212 ff.
+Baugesetz; BauG) 2
+
+– mehr als 20 MWth bei erneuerbaren
+Energieträgern
+– mehr als 20 MWth bei kombinierten
+Energieträgern (fossil und erneuerbar)
+21.2a
+9
+
+Vergärungsanlagen mit einer
+Analog Nr. 21.2
+Behandlungskapazität von mehr als 5000
+t Substrat (Frischsubstanz) pro Jahr
+
+21.3 9
+
+Speicher- und Laufkraftwerke sowie
+2. Stufe
+Pumpspeicherwerke mit einer installierten Analog Nr. 21.2
+Leistung von mehr als 3 MW
 
 21.4
 
@@ -114,18 +129,11 @@ Anlagen zur Nutzung der Erdwärme
 (einschliesslich der Wärme von
 Grundwasser) mit mehr als 5 MWth
 
-Baubewilligungsverfahren (Art. 212ff.
-Baugesetz; BauG) 2
+Baubewilligungsverfahren
+(Art. 212ff. Baugesetz; BauG) 2
 Für Wärme von Grundwasser
-Verleihungsverfahren (Art. 31 ff.
-Wasserrechtsgesetz; WRG) 4
-
-21.5
-
-Gaswerke, Kokereien,
-Kohleverflüssigungsanlagen
-
-Analog Nr. 21.2
+Verleihungsverfahren
+(Art. 31ff. Wasserrechtsgesetz; WRG) 4
 
 21.6
 
@@ -138,9 +146,21 @@ Analog Nr. 21.2
 Anlagen zur Gewinnung von Erdöl,
 Erdgas oder Kohle
 
-Analog Nr. 21.2
+21.8 9
+
+Anlagen zur Nutzung der Windenergie mit Analog Nr. 21.2
+einer installierten Leistung von mehr als 5
+MW
+
+21.9 9
+
+Fotovoltaikanlagen mit einer installierten Analog Nr. 21.2
+Leistung von mehr als 5 MW, die nicht an
+Gebäuden angebracht sind
 
 22
+
+Analog Nr. 21.2
 
 Übertragung und Lagerung von Energie
 
@@ -152,21 +172,12 @@ Massgebliches Verfahren
 
 22.3
 
-Lager für Gas, Brennstoff und
-Treibstoff, die bei
-Normalbedingungen mehr als 50'000
-m3 Gas bzw. 5'000 m3 Flüssigkeit
-enthalten
+Lager für Gas, Brennstoff und Treibstoff,
+die bei Normalbedingungen mehr als
+50'000 m3 Gas bzw. 5'000 m 3 Flüssigkeit enthalten
 
-Baubewilligungsververfahren (Art. 212
-ff. Baugesetz; BauG) 2
-
-22.4
-
-Kohlenlager mit mehr als 50'000 m3
-Lagerkapazität
-
-Analog Nr. 22.3
+Baubewilligungsververfahren
+(Art. 212ff. Baugesetz; BauG) 2
 
 3
 
@@ -176,51 +187,50 @@ Nr.
 
 Anlagetyp
 
-30.1
+Massgebliches Verfahren
+
+30.1 9
 
 Werke zur Regulierung des
-Projektierungsverfahren (Art. 30
-Wasserstandes oder des Abflusses
-Wasserrechtsgesetz; WRG) 4
-von natürlichen Seen von mehr als 0.5
-km2 mittlerer Seeoberfläche
-einschliesslich Betriebsvorschriften
+Wasserstandes oder des Abflusses von
+natürlichen Seen von mehr als 3 km2
 
-30.2
+Projektierungsverfahren
+(Art. 30 Wasserrechtsgesetz; WRG) 4
+
+mittlerer Seeoberfläche einschliesslich
+Betriebsvorschriften
+
+30.2 9
 
 Wasserbauliche Massnahmen wie
 Verbauungen, Eindämmungen,
 Korrektion, Geschiebe- und
 Hochwasserrückhalteanlagen im
-Kostenvoranschlag von mehr als 15
+Kostenvoranschlag von mehr als 10
 Millionen Franken
 
-Verfahren betreffend
-Wasserbauprojekt (Art. 13 ff.
-Wasserrechtsgesetz; WRG) 4
+Verfahren betreffend Wasserbauprojekt
+(Art. 13ff. Wasserrechtsgesetz; WRG) 4
 
 30.3
 
-Schüttungen in Seen von mehr als
-10'000 m3
+Schüttungen in Seen von mehr als 10'000
+m3
 
-Wasserrechtliches
-Bewilligungsverfahren (Art. 28 Ziff. 5
-Wasserrechtsgesetz; WRG) 4
+Wasserrechtliches Bewilligungsverfahren
 
 30.4
 
-Ausbeutung von Kies, Sand und
-anderem Material aus Gewässern von
-mehr als 50'000 m3 pro Jahr (ohne
-einmalige Entnahme aus Gründen der
-Hochwassersicherheit)
+Ausbeutung von Kies, Sand und anderem Analog Nr. 30.1
+Material aus Gewässern von mehr als
+50'000 m3 pro Jahr (ohne einmalige Entnahme aus
 
-Analog Nr. 30.1
+(Art. 28 Ziff. 5 Wasserrechtsgesetz; WRG) 4
+
+Gründen der Hochwassersicherheit)
 
 4
-
-Massgebliches Verfahren
 
 Entsorgung
 
@@ -230,86 +240,63 @@ Anlagetyp
 
 Massgebliches Verfahren
 
-40.3
-
-Autoshredder-Anlagen
-
-Baubewilligungsverfahren (Art. 212 ff.
-Baugesetz; BauG) 2
-
 40.4
 
 Inertstoffdeponien mit einem
-Deponievolumen von mehr als
-500'000 m3
+Deponievolumen von mehr als 500'000
+m3
 
-Umweltschutzrechtliches
-Errichtungsbewilligungsverfahren (Art.
-21 Abs. 1 der Technischen
-Verordnung über Abfälle; TVA) 5
-
-40.5
+Umweltschutzrechtliches Errichtungsbewilligungsverfahren
+(Art. 21 Abs. 1 der Technischen Verordnung über Abfälle; TVA)
 
 Reaktordeponien
 
 Analog Nr. 40.4
 
-40.6
+40.5
 
-Reststoffdeponien
+5
 
-Analog Nr. 40.4
+40.7 9
 
-40.7
-
-Anlagen zum Sortieren, Behandeln,
-Verwerten oder Verbrennen von
-Abfällen mit einer
-Behandlungskapazität von mehr als
-1'000 t pro Jahr
+Abfallanlagen:
+a. Anlagen für die Trennung oder
+mechanische Behandlung von mehr als
+10 000 t Abfällen pro Jahr
 
 Umweltschutzrechtliches
-Errichtungsbewilligungsverfahren (Art.
-21 kantonales Umweltschutzgesetz)
+Errichtungsbewilligungsverfahren
+(Art. 21 kantonales Umweltschutzgesetz) 6
 
-Zwischenlager für mehr als 1'000 t
-flüssige oder mehr als 5'000 t feste
-oder schlammförmige Sonderabfälle
+b. Anlagen für die biologische
+Behandlung von mehr als 5000 t Abfällen
+pro Jahr
+c. Anlagen für die thermische oder
+chemische Behandlung von mehr als 1
+000 t Abfällen pro Jahr
+40.8 9
+
+Zwischenlager für mehr als 5 000 t
+Sonderabfälle
 
 Analog Nr. 40.7
 
-40.8
-
-6
-
 40.9
-
-5
 
 Abwasserreinigungsanlagen für eine
 Kapazität von mehr als 20'000
 Einwohnergleichwerten
 
 Gewässerschutzrechtliches
-Projektgenehmigungsverfahren (§ 15
-kantonale
-Gewässerschutzverordnung) 7
+Projektgenehmigungsverfahren
+(§ 15 kantonale Gewässerschutzverordnung) 7
+
+5
 
 Militärische Bauten und Anlagen
 
-Nr.
-
-Anlagetyp
-
-50.5
-
-300-m-Schiessanlage mit mehr als 15 Baubewilligungsververfahren (Art.
-Scheiben
-212ff. Baugesetz; BauG) 2
-
+... 9
 6
-
-Massgebliches Verfahren
 
 Sport, Tourismus und Freizeit
 
@@ -319,51 +306,59 @@ Anlagetyp
 
 Massgebliches Verfahren
 
-60.2
+60.2 9
 
-Pistenanlagen für motorsportliche
-Veranstaltungen
+Skilifte zur Erschliessung neuer
+Geländekammern oder für den
+Zusammenschluss von
+Schneesportgebieten
 
-Baubewilligungsverfahren (Art. 212 ff.
-Baugesetz; BauG) 2
+Baubewilligungsverfahren
+(Art. 212ff. Baugesetz; BauG) 2
 
-60.3
+60.3 9
 
-Skipisten mit Terrainveränderungen
-von mehr als 2'000 m2, die nicht im
-Verfahren über Luftseilbahnen oder
-Skilifte beurteilt worden sind
+Terrainveränderungen von mehr als
+5'000 m2 für Schneesportanlagen
 
 Analog Nr. 60.2
 
-60.4
+60.4 9
 
 Beschneiungsanlagen, sofern die
-beschneite Fläche über 5 ha beträgt
+beschneibare Fläche über 50 000 m2
 
 Analog Nr. 60.2
 
+beträgt
 60.5
 
 Sportstadion mit ortsfesten
 Tribünenanlagen für mehr als 20'000
 Zuschauer
 
-Nutzungsplanungsverfahren (Art. 80ff.
-Baugesetz; BauG) 2
+Nutzungsplanungsverfahren
+(Art. 80ff. Baugesetz; BauG) 2
 
 60.6
 
-Vergnügungsparks mit einer Fläche
-von mehr als 75'000 m2 oder einer
-Kapazität von mehr als 4'000
-Besuchern pro Tag
+Vergnügungsparks mit einer Fläche von
+mehr als 75'000 m2 oder einer Kapazität von
 
 Analog Nr. 60.5
+
+mehr als 4'000 Besuchern pro Tag
 
 60.7
 
 Golfplatz mit neun und mehr Löchern
+
+Analog Nr. 60.5
+
+60.8 9
+
+Pistenanlagen für motorsportliche
+Veranstaltungen
 
 Analog Nr. 60.5
 
@@ -381,12 +376,11 @@ Massgebliches Verfahren
 
 Aluminiumhütten
 
-Plangenehmigungsverfahren (Art. 7
-Arbeitsgesetz; ArG) 3
-wenn kein
-Plangenehmigungsverfahren:
-Baubewilligungsververfahren (Art. 212
-ff. Baugesetz; BauG) 2
+Plangenehmigungsverfahren
+(Art. 7 Arbeitsgesetz; ArG) 3
+wenn kein Plangenehmigungsverfahren:
+Baubewilligungsververfahren (Art. 212ff.
+Baugesetz; BauG) 2
 
 70.2
 
@@ -402,34 +396,48 @@ Analog Nr. 70.1
 
 70.4
 
-Anlagen zur Aufbereitung und
-Verhüttung von Schrott und
-Aluminium
+Anlagen zur Aufbereitung und Verhüttung Analog Nr. 70.1
+von Schrott und Aluminium
+
+70.5 9
+
+Anlagen mit mehr als 5'000 m2
+
+70.5a 9
+
+Anlagen mit einer Produktionskapazität
+Analog Nr. 70.1
+von mehr als 100 t pro Jahr zur Synthese
+von Pflanzenschutzmittel-, Biozid- und
+Arzneimittelwirkstoffen
+
+70.6 9
+
+Anlagen mit mehr als 5'000 m2
 
 Analog Nr. 70.1
 
-70.5
-
-Anlagen zur Synthese von
-chemischen Produkten mit mehr als
-5'000 m2 Betriebsfläche oder einer
-Produktionskapazität von mehr als
-10'000 t pro Jahr
+Betriebsfläche oder einer Produktionskapazität von
+mehr als 1 000 t pro Jahr zur Synthese von
+chemischen Produkten
 
 Analog Nr. 70.1
 
-70.6
+Betriebsfläche oder einer Produktionskapazität von
+mehr als 10 000 t pro Jahr für die Verarbeitung von
+chemischen Produkten
+70.6a 9
 
-Anlagen für die Verarbeitung von
-chemischen Produkten mit mehr als
-5'000 m2 Betriebsfläche oder einer
-Produktionskapazität von mehr als
-10'000 t pro Jahr
+Anlagen mit einer Produktionskapazität
+von mehr als 10 000 t pro Jahr für die
+Verarbeitung von chemischen Produkten
+mit Pflanzenschutzmittel- Biozid- und
+Arzneimittelwirkstoffen
 
 70.7
 
-Chemielager mit einer Lagerkapazität Analog Nr. 70.1
-von mehr als 1'000 t
+Chemielager mit einer Lagerkapazität von Analog Nr. 70.1
+mehr als 1'000 t
 
 70.8
 
@@ -439,16 +447,23 @@ Analog Nr. 70.1
 
 70.9
 
-Schlächtereien und
-fleischverarbeitende Betriebe mit
-einer Produktionskapazität von mehr
-als 5'000 t im Jahr
+Schlächtereien und fleischverarbeitende
+Betriebe mit einer Produktionskapazität
+von mehr als 5'000 t im Jahr
 
 Analog Nr. 70.1
 
 70.10
 
 Zementfabriken
+
+Analog Nr. 70.1
+
+70.10a
+
+Belagswerke mit einer
+Produktionskapazität von mehr als 20
+000 t pro Jahr
 
 Analog Nr. 70.1
 
@@ -462,17 +477,9 @@ Analog Nr. 70.1
 
 70.12
 
-Zellstoff-(Zellulose-) Fabriken mit
-einer Produktionskapazität von mehr
-als 50'000 t im Jahr
-
-Analog Nr. 70.1
-
-70.13
-
-Betriebe zur Gewinnung und
-Verarbeitung von Asbest und
-asbesthaltigen Materialien
+Zellstoff-(Zellulose-) Fabriken mit einer
+Produktionskapazität von mehr als
+50'000 t im Jahr
 
 Analog Nr. 70.1
 
@@ -482,144 +489,101 @@ Spanplattenwerke
 
 Analog Nr. 70.1
 
-70.15
-
-Weitere Anlage, deren
-Analog Nr. 70.1
-Rohgasmassenstrom (bei Ausfall der
-Rauchgasreinigung) im Volllastbetrieb
-die Emissionsbegrenzungen der
-Luftreinhalte-Verordnung
-a)
-
-für Stoffe nach Anhang 1 Ziff. 5
-um mehr als das 20fache oder
-
-b)
-
-für andere Stoffe nach Anhang 1
-um mehr als das 100fache
-überschreitet
-
-Analog Nr. 70.1
+9
 
 8
-
-Andere Anlagen
-
 Nr.
 
+Analog Nr. 70.1
+
+Andere Anlagen
 Anlagetyp
-
-80.1
-
-Gesamtmeliorationen, das heisst
-Projektierungsverfahren (§ 35
-Güterzusammenlegungen von mehr
-kantonale Landwirtschaftsverordnung)
-8
-als 400 ha oder mit kulturtechnischen
-Massnahmen, wie Bewässerungen
-und Entwässerungen von Kulturland
-von mehr als 20 ha oder mit
-Terrainveränderungen von mehr als 5
-ha, sowie generelle landwirtschaftliche
-Gesamterschliessungsprojekte von
-mehr als 400 ha
-
-80.2
-
-Generelle Waldzusammenlegungsund forstliche Erschliessungsprojekte
-von mehr als 400 ha
 
 Massgebliches Verfahren
 
-Verfahren betreffend
-Ausführungsprojekt (Art. 33
-Strassengesetz; StrG) 1
+80.1 9
+
+Gesamtmeliorationen:
+a. Gesamtmeliorationen von mehr als
+400 ha
+
+Projektierungsverfahren (§ 35 kantonale
+Landwirtschaftsverordnung) 8
+
+b. Gesamtmeliorationen mit
+Bewässerungen oder Entwässerungen
+von Kulturland von mehr als 20 ha oder
+Terrainveränderungen von mehr als 5 ha
+c. Landwirtschaftliche
+Gesamterschliessungsprojekte von mehr
+als 400 ha
+80.2 9
+
+Forstliche Erschliessungsprojekte von
+mehr als 400 ha
+
+Verfahren betreffend Ausführungsprojekt
+(Art. 33 Strassengesetz; StrG) 1
 
 80.3
 
-Kies- und Sandgruben, Steinbrüche
-und andere nicht der
-Energiegewinnung dienende
-Materialentnahmen aus dem Boden
-mit einem abbaubaren
+Kies- und Sandgruben, Steinbrüche und
+andere nicht der Energiegewinnung
+dienende Materialentnahmen aus dem
+Boden mit einem abbaubaren
 Gesamtvolumen von 300'000 m3
 
-80.4
+Baubewilligungsverfahren
+
+80.4 9
 
 Anlagen für die Haltung
-Analog Nr. 80.3
-landwirtschaftlicher Nutztiere mit mehr
-als:
-–
-
-125 Plätzen für Grossvieh
-(ausgenommen Alpställe) oder
-
-–
-
-100 Plätzen für Mastkälber oder
-
-–
-
-75 Plätzen für Mutterschweine
-oder;
-
-–
-
-500 Plätzen für Mastschweine
-oder;
-
-–
-
-6000 Plätzen für Legehennen oder
-
-–
-
-6000 Plätzen für Mastpoulets oder
-
-–
-
-1500 Masttruten
-
-Baubewilligungsverfahren (Art. 212 ff.
-Baugesetz; BauG) 2
-
-80.5
-
-Einkaufszentren mit mehr als 5‘000 m2 Analog Nr. 80.3
-Verkaufsfläche
-
-80.6
-
-Güterumschlagsplätze und
-Verteilzentren mit mehr als 20'000 m2
-Lagerfläche
+landwirtschaftlicher Nutztiere, wenn die
+Gesamtkapazität des Betriebs 125
+Grossvieheinheiten (GVE) übersteigt.
+Ausgenommen sind Alpställe. Raufutter
+verzehrende Tiere zählen nur mit dem
+halben GVE-Faktor gemäss der
+landwirtschaftlichen Begriffsverordnung,
+LBV vom 7. Dezember 1998 10
 
 Analog Nr. 80.3
 
+80.5 9
+
+Einkaufszentren und Fachmärkte mit einer Analog Nr. 80.3
+Verkaufsfläche von mehr als 7 500 m2
+
+80.6 9
+
+Güterumschlagsplätze und Verteilzentren
+mit einer Lagerfläche von mehr als 20'000
+m2 Lagerfläche oder einem Lagervolumen von mehr
+
+(Art. 212ff. Baugesetz; BauG) 2
+
+Analog Nr. 80.3
+
+als 120 '000 m3
 80.7
 
 Ortsfeste Funkanlagen (nur
 Sendeeinrichtungen) mit 500 kW oder
 mehr Sendeleistung
 
-Analog Nr. 80.3
-
 80.8
 
+Plangenehmigungsverfahren
 Betriebe, in denen mit gentechnisch
+(Art. 7 Arbeitsgesetz; ArG) 3
 veränderten oder pathogenen
-Organismen eine Tätigkeit der Klasse
-3 oder 4 nach der
+Organismen eine Tätigkeit der Klasse 3
+wenn kein Plangenehmigungsverfahren:
+oder 4 nach der
+Baubewilligungsververfahren (Art. 212ff.
 Einschliessungsverordnung vom 25.
-August 199910 durchgeführt werden
-soll
-
-Plangenehmigungsverfahren (Art. 7
-Arbeitsgesetz; ArG) 3
+2
+August 1999 11 durchgeführt werden soll Baugesetz; BauG)
 
 Endnoten
 1
@@ -654,7 +618,17 @@ NG 722.11
 
 NG 821.11
 
-wenn kein
-Plangenehmigungsverfahren:
-Baubewilligungsververfahren (Art. 212
-ff. Baugesetz; BauG) 2
+Analog Nr. 80.3
+
+9
+
+Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2633; in Kraft seit 1. Januar 2009; vom
+Bund genehmigt am 10. Juli 2009
+
+10
+
+SR 910.91
+
+11
+
+SR 814.912
