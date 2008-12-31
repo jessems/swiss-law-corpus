@@ -3,309 +3,235 @@ jurisdiction: "SO"
 number: "815.21"
 title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/76871/de"
+version: "2009-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/815.21/versions/3749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15417"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.21
-Vollzugsverordnung zum Bundesgesetz
-über Lebensmittel und
-Gebrauchsgegenstände
+
+Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
+
 (kantonale Lebensmittelverordnung)
-KRB vom 30. August 1995
+
+Vom 30.08.1995 (Stand 01.01.2009)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 71 Absatz 2 der Kantonsverfassung vom 8. Juni 1986
-und auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchs1
-gegenstände (LMG) vom 9. Oktober 1992 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 13. Juni 1995
+
+gestützt auf Artikel 71 Absatz 2 der Kantonsverfassung vom 8. Juni 1986 und auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (LMG) vom 9. Oktober 1992[^1] nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 13. Juni 1995
+
 beschliesst:
 
-A. Gegenstand der Verordnung
-§ 1.
-Gegenstand
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über Lebensmit2
-tel und Gebrauchsgegenstände vom 9. Oktober 1992 ), soweit er dem
-Kanton obliegt.
+# 1. Gegenstand der Verordnung
 
-B. Organisation und Zuständigkeit
-§ 2.
-Aufsicht
-Das zuständige Departement übt die Aufsicht über den Vollzug der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände aus.
-§ 3.
-Vollzug
-Die Lebensmittelkontrolle wird vollzogen:
-a) von der Kantonalen Lebensmittelkontrolle;
-b) vom Kantonalen Veterinärdienst.
-§ 4.
+###### § 1 Gegenstand
 
-Kantonale Lebensmittelkontrolle
-a) Allgemeines
-1
-Die Kantonale Lebensmittelkontrolle führt die Lebensmittelkontrolle
-durch, soweit nicht nach der eidgenössischen Lebensmittelgesetzgebung
-oder dieser Verordnung andere Organe zuständig sind.
-2
-In ihrem Zuständigkeitsbereich erlässt sie insbesondere die notwendigen
-Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
-________________
-1
-2
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992[^2], soweit er dem Kanton obliegt.
 
-) SR 817.0.
-) SR 817.0.
+# 2. Organisation und Zuständigkeit
 
-1
+###### § 2 Aufsicht
 
-815.21
-3
+<sup>1</sup> Das zuständige Departement übt die Aufsicht über den Vollzug der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände aus.
 
-Sie sorgt für die Aus- und Weiterbildung der mit der Kontrolle betrauten
-Personen. Sie legt im Rahmen der Bundesgesetzgebung die Dauer der
-Ausbildung für Lebensmittelkontrolleure und Lebensmittelkontrolleurinnen fest. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-§ 5.
-b) Kantonschemiker bzw. Kantonschemikerin
-Der Kantonschemiker bzw. die Kantonschemikerin steht der Kantonalen
-Lebensmittelkontrolle vor.
-§ 6.
-c) Labor
-1
-Zur Untersuchung der Lebensmittelproben ist in der Kantonalen Lebensmittelkontrolle ein Labor integriert.
-2
-Die Untersuchungen werden in der Regel im Labor durchgeführt. Der
-Kantonschemiker bzw. die Kantonschemikerin kann daneben geeignete
-andere Laboratorien mit der Untersuchung beauftragen.
-3
-Es können dem Labor auch Untersuchungen gerichtlicher, polizeilicher
-oder administrativer Natur übertragen werden.
-4
-Sofern es der Personalbestand und die Einrichtungen gestatten, und
-dadurch der gesetzliche Auftrag nicht beeinträchtigt wird, kann das Labor
-kostendeckend Untersuchungen für die amtlichen Laboratorien anderer
-Kantone und für Private ausführen.
-§ 7.
+###### § 3\* Vollzug
 
-d) Lebensmittelinspektoren oder Lebensmittelinspektorinnen und
-Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen
-Die kantonalen Lebensmittelinspektoren oder Lebensmittelinspektorinnen und die kantonalen Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen sind dem Kantonschemiker bzw. der Kantonschemikerin
-unterstellt.
-2
-Sie können vorsorgliche Massnahmen ergreifen.
-3
-Der Kantonschemiker bzw. die Kantonschemikerin kann weitere unterstellte Personen mit Kontrollaufgaben betrauen.
-1
+<sup>1</sup> Das Lebensmittelgesetz und die dazugehörigen Ausführungserlasse des Bundes werden vollzogen:
 
-§ 8.
+- a) von der Kantonalen Lebensmittelkontrolle;
+- b) vom Kantonalen Veterinärdienst.
 
-Kantonaler Veterinärdienst
-a) Allgemeines
-1
-Der Kantonale Veterinärdienst führt die Lebensmittelkontrolle im Bereich
-der Tierhaltung und der Schlachtung durch.
-2
-Er ist zusätzlich für die Kontrolle der Fleischverarbeitung zuständig,
-wenn der fleischverarbeitende Betrieb einer Schlachtanlage angegliedert
-ist oder wenn er ein Zulieferbetrieb eines Ausfuhrbetriebes ist. In diesen
-Betrieben ist der Kantonale Veterinärdienst ebenfalls für die Kontrolle der
-Fleischlagerung, -zerlegung und des Fleischtransportes verantwortlich. Im
-weiteren kontrolliert er die Darmhandlungen und die Fleischlagerung in
-den Tiefkühllagerhäusern.
-3
-In seinem Zuständigkeitsbereich erlässt er insbesondere die notwendigen
-Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
-4
-Er sorgt für die Aus- und Weiterbildung der mit der Kontrolle betrauten
-Personen. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-5
-Er lässt die zu Kontrollzwecken erhobenen Proben in Laboratorien eigener Wahl untersuchen.
-2
+###### § 4 Kantonale Lebensmittelkontrolle a) Allgemeines
 
-815.21
-6
+<sup>1</sup> Die Kantonale Lebensmittelkontrolle führt die Lebensmittelkontrolle durch, soweit nicht nach der eidgenössischen Lebensmittelgesetzgebung oder dieser Verordnung andere Organe zuständig sind. Sie führt überdies die Kontrolle der Primärproduktion nach der Verordnung des EVD über die Hygiene bei der Milchproduktion vom 23. November 2005[^3] durch.\*
 
-Der Regierungsrat kann bestimmen, dass Schlachtungen von kranken
-Tieren in den von ihm bezeichneten Schlachtanlagen (Notschlachtanlagen)
-durchgeführt werden (Art. 19 Abs. 3 der Fleischhygieneverordnung) und
-dass in Betrieben, in denen Tiere nach Artikel 34 Absatz 3 der Fleischhygieneverordnung geschlachtet und bearbeitet werden, regelmässig eine
-Fleischuntersuchung durchgeführt wird.
-§ 9.
-b) Kantonstierarzt bzw. Kantonstierärztin
-Der Kantonstierarzt bzw. die Kantonstierärztin steht dem Kantonalen
-Veterinärdienst vor.
-§ 10.
+<sup>2</sup> In ihrem Zuständigkeitsbereich erlässt sie insbesondere die notwendigen Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
 
-c) Fleischinspektoren oder Fleischinspektorinnen und
-Fleischkontrolleure oder Fleischkontrolleurinnen
-1
-Die kantonalen Fleischinspektoren oder Fleischinspektorinnen und die
-kantonalen Fleischkontrolleure oder Fleischkontrolleurinnen sind dem
-Kantonstierarzt oder der Kantonstierärztin unterstellt.
-2
-Ihre Aufgaben und Befugnisse richten sich insbesondere nach der eidgenössischen Lebensmittelgesetzgebung. Sie können zu weiteren Aufgaben
-hinzugezogen werden.
-3
-Der Kantonstierarzt bzw. die Kantonstierärztin kann weitere unterstellte
-Personen mit Kontrollaufgaben betrauen.
-§ 11. Koordination
-Die Kantonale Lebensmittelkontrolle und der Kantonale Veterinärdienst
-koordinieren ihre Vollzugstätigkeit.
-§ 12. Pilzkontrolle
-1
-Für die Kontrolle von wildgewachsenen Speisepilzen können die Gemeinden Pilzkontrolleure oder Pilzkontrolleurinnen einsetzen.
-2
-Die eingesetzten Kontrollpersonen sind der Kantonalen Lebensmittelkontrolle zu melden.
-3
-Für diese Kontrollpersonen veranstaltet die Kantonale Lebensmittelkontrolle Ergänzungskurse. Sie kann die Durchführung dieser Kurse auch
-Fachorganisationen übertragen.
+<sup>3</sup> Sie sorgt für die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen. Sie legt im Rahmen der Bundesgesetzgebung die Dauer der Ausbildung für Lebensmittelkontrolleure und Lebensmittelkontrolleurinnen fest. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-C. Vollzugsbestimmungen
-§ 13. Nicht beanstandete Proben
-1
-Die Kantonale Lebensmittelkontrolle bzw. der Kantonale Veterinärdienst
-vergüten auf Verlangen nicht beanstandete Proben zum Ankaufswert,
-sofern sie den vom Bundesrat festgelegten Mindestwert erreichen (Art. 25
-Abs. 4 LMG).
-2
-Der Anspruch auf Vergütung erlischt ein Jahr nach Erhalt des Untersuchungsberichtes.
-§ 14. Gebühren
-1
-Für Kontrollen, Bewilligungen und weitere Massnahmen werden Gebühren in dem von der eidgenössischen Lebensmittelgesetzgebung zugelassenen Rahmen erhoben.
-3
+###### § 5 b) Kantonschemiker bzw. Kantonschemikerin
 
-815.21
-2
+<sup>1</sup> Der Kantonschemiker bzw. die Kantonschemikerin steht der Kantonalen Lebensmittelkontrolle vor.
 
-Der Regierungsrat setzt die Gebühren für die Schlachttier- und Fleischuntersuchung fest.
-3
-Die übrigen Gebühren richten sich nach dem kantonalen Gebührentarif.
-§ 15. Mitwirkung von anderen kantonalen Behörden
-1
-Die Kontrollorgane können bei der Ausübung ihrer Tätigkeit die Mitwirkung der Kantonspolizei verlangen.
-2
-Sie können auch weitere kantonale Behörden für besondere Kontrollaufgaben beiziehen.
-§ 16. Strafverfolgung
-Die Vollzugsorgane der Lebensmittelkontrolle haben bei der Erfüllung
-ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei (Art.
-50 Abs. 4 LMG).
-§ 17. Strafurteile
-Die Gerichte haben Urteile über Widerhandlungen gegen die Lebensmittelgesetzgebung der zuständigen Kontrollbehörde zuzustellen.
+###### § 6 c) Labor
 
-D. Rechtsschutz
-§ 18. Einsprache
-1
-Gegen Verfügungen über Massnahmen im Sinne des Lebensmittelgesetzes (Art. 28-30 LMG) kann innert 5 Tagen je nach Zuständigkeit bei der
-Kantonalen Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst
-Einsprache erhoben werden.
-§ 19. Beschwerde
-1
-Gegen Einspracheentscheide und gegen Verfügungen, gegen die eine
-Einsprache nach § 18 nicht zulässig ist, kann beim zuständigen Departement (§ 2) Beschwerde geführt werden.
-2
-Für Beschwerden gegen Verfügungen im Rahmen der Lebensmittelkontrolle (Art. 24 und 28-30 LMG) beträgt die Beschwerdefrist 10 Tage.
-3
-Für Beschwerden gegen Verfügungen im Rahmen der Schlachttier- und
-Fleischuntersuchung (Art. 26, 28 und 30 LMG) beträgt die Beschwerdefrist
-5 Tage.
+<sup>1</sup> Zur Untersuchung der Lebensmittelproben ist in der Kantonalen Lebensmittelkontrolle ein Labor integriert.
 
-E. Schlussbestimmungen
-§ 20. Ausführungsbestimmungen
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+<sup>2</sup> Die Untersuchungen werden in der Regel im Labor der Kantonalen Lebensmittelkontrolle durchgeführt. Der Kantonschemiker oder die Kantonschemikerin kann daneben andere akkreditierte Laboratorien mit einzelnen Untersuchungen beauftragen.\*
 
-4
+<sup>3</sup> Es können dem Labor auch Untersuchungen gerichtlicher, polizeilicher oder administrativer Natur übertragen werden.
 
-815.21
-§ 21. Änderung bisherigen Rechts
-1
-Der Gebührentarif vom 24. Oktober 1979 ) wird wie folgt geändert:
-§ 49 wird aufgehoben.
-§ 51 lautet neu:
-§ 51. Kontrollen, Dienstleistungen und Bewilligungen nach
-Artikel 45 Absatz 2 literae c, d und e des Lebensmittelgesetzes
-vom 9. Oktober 1992
+<sup>4</sup> Sofern es der Personalbestand und die Einrichtungen gestatten, und dadurch der gesetzliche Auftrag nicht beeinträchtigt wird, kann das Labor kostendeckend Untersuchungen für die amtlichen Laboratorien anderer Kantone und für Private ausführen.
 
-50-5000
+###### § 7 d) Lebensmittelinspektoren oder Lebensmittelinspektorinnen und Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen
 
-bis
+<sup>1</sup> Die kantonalen Lebensmittelinspektoren oder Lebensmittelinspektorinnen und die kantonalen Lebensmittelkontrolleure oder Lebensmittelkontrolleurinnen sind dem Kantonschemiker bzw. der Kantonschemikerin unterstellt.
 
-Als § 51 wird eingefügt:
-bis
-§ 51 . Prüfung für Fleischkontrolleure
-und Fleischkontrolleurinnen
-§ 106 lautet neu:
-1
-§ 106. Untersuchungen und Inspektionen der Kantonalen
-Lebensmittelkontrolle nach Artikel 45 des
-Lebensmittelgesetzes vom 9. Oktober 1992
+<sup>2</sup> Sie können vorsorgliche Massnahmen ergreifen.
 
-400
+<sup>3</sup> Der Kantonschemiker bzw. die Kantonschemikerin kann weitere unterstellte Personen mit Kontrollaufgaben betrauen.
 
-50-10000
+###### § 8 Kantonaler Veterinärdienst a) Allgemeines
 
-2
+<sup>1</sup> Der Kantonale Veterinärdienst führt die Lebensmittelkontrolle im Bereich der Tierhaltung und der Schlachtung durch.
 
-Die Gebühr innerhalb des Gebührenrahmens nach Absatz 1 wird im Einzelfall nach der Verordnung über die Gebühren für die Lebensmittelkontrolle und nach dem Gebührentarif für amtliche Laboratorien der Lebensmittelkontrolle der Schweiz vom 1. Juli 1989 festgelegt.
-3
-Weitere Tätigkeiten und Bewilligungen der Kantonalen
-Lebensmittelkontrolle
-50-5000
-4
-Prüfung für Lebensmittelkontrolleure und Lebensmittekontrolleurinnen
-400
-bis
+<sup>2</sup> Er ist zusätzlich für die Kontrolle der Fleischverarbeitung zuständig, wenn der fleischverarbeitende Betrieb einer Schlachtanlage angegliedert ist. In diesen Betrieben ist der Kantonale Veterinärdienst ebenfalls für die Kontrolle der Fleischlagerung, -zerlegung und des Fleischtransportes verantwortlich. Im weiteren kontrolliert er die Darmhandlungen und die Fleischlagerung in den Tiefkühllagerhäusern.\*
 
-§ 106 wird aufgehoben.
-§ 22. Aufhebung widersprechenden Rechts
-Mit dem Inkrafttreten dieser Verordnung treten alle damit im Widerspruch stehenden früheren Erlasse ausser Kraft.
-2
-Insbesondere sind aufgehoben:
-a) Vollzugsverordnung zur Bundesgesetzgebung über den Verkehr mit
-2
-Lebensmitteln und Gebrauchsgegenständen vom 9. Dezember 1975 );
-b) Vollziehungs-Verordnung zur eidgenössischen Fleischschau-Verord3
-nung vom 6. Dezember 1963 );
-4
-c) Verordnung über den Fleischmarkt vom 16. Juli 1974 );
-d) Regierungsratsbeschluss zum Verbot des Inverkehrbringens von Schädlingsbekämpfungsmitteln mit chlorierten persistenten Kohlenwasser5
-stoffen vom 10. Januar 1969 );
-1
+<sup>3</sup> In seinem Zuständigkeitsbereich erlässt er insbesondere die notwendigen Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
 
-________________
-1
+<sup>4</sup> Er sorgt für die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+<sup>5</sup> Er lässt die zu Kontrollzwecken erhobenen Proben in Laboratorien eigener Wahl untersuchen.
 
-GS 88, 186 (BGS 615.11).
-GS 86, 738 (BGS 815.22).
-GS 82, 449 (BGS 815.242).
-GS 86, 416 (BGS 815.243).
-GS 84, 259 (BGS 815.117).
+<sup>6</sup> Der Regierungsrat kann bestimmen, dass Schlachtungen von kranken Tieren in den von ihm bezeichneten Schlachtanlagen (Notschlachtanlagen) durchgeführt werden (Art. 12 Abs. 3 der Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005[^4]).\*
 
-5
+###### § 9 b) Kantonstierarzt bzw. Kantonstierärztin
 
-815.21
-e) § 40 der Vollzugsverordnung zum Bundesgesetz betreffend Massnah1
-men gegen die Tuberkulose vom 15. April 1939 ).
-§ 23. Inkrafttreten
-Diese Vollzugsverordnung untersteht dem fakultativen Referendum.
-2
-Sie tritt auf den 1. Januar 1996 in Kraft.
-1
+<sup>1</sup> Der Kantonstierarzt bzw. die Kantonstierärztin steht dem Kantonalen Veterinärdienst vor.
 
-Die Referendumsfrist ist am 14. Dezember 1995 unbenutzt abgelaufen
-Publiziert im Amtsblatt vom 22. Dezember 1995
+###### § 10\* c) Amtliche Tierärzte und Tierärztinnen
 
-_______________
-1
+<sup>1</sup> Die amtlichen Tierärzte und amtlichen Tierärztinnen sind dem Kantonstierarzt oder der Kantonstierärztin unterstellt.
 
-) GS 74, 505 (BGS 816.123).
+<sup>2</sup> Ihre Aufgaben und Befugnisse richten sich insbesondere nach der eidgenössischen Lebensmittelgesetzgebung. Sie können zu weiteren Aufgaben hinzugezogen werden.
 
-6
+<sup>3</sup> Der Kantonstierarzt oder die Kantonstierärztin kann weitere unterstellte Personen mit Kontrollaufgaben betrauen.
+
+###### § 11 Koordination
+
+<sup>1</sup> Die Kantonale Lebensmittelkontrolle und der Kantonale Veterinärdienst koordinieren ihre Vollzugstätigkeit.
+
+###### § 12 Pilzkontrolle
+
+<sup>1</sup> Für die Kontrolle von wildgewachsenen Speisepilzen können die Gemeinden Pilzkontrolleure oder Pilzkontrolleurinnen einsetzen.
+
+<sup>2</sup> Die eingesetzten Kontrollpersonen sind der Kantonalen Lebensmittelkontrolle zu melden.
+
+<sup>3</sup> Für diese Kontrollpersonen veranstaltet die Kantonale Lebensmittelkontrolle Ergänzungskurse. Sie kann die Durchführung dieser Kurse auch Fachorganisationen übertragen.
+
+# 3. Vollzugsbestimmungen
+
+###### § 13\* Vollzugsgrundsätze
+
+<sup>1</sup> Der rechtliche Vollzug des Lebensmittelgesetzes und seiner Ausführungserlasse erfolgt nach den Vorschriften von Artikel 27 bis 31 sowie 45 des Lebensmittelgesetzes.
+
+<sup>2</sup> Für die Kontrolle der Primärproduktion nach der Verordnung des EVD über die Hygiene bei der Milchproduktion vom 23. November 2005[^5] (§ 4 Abs. 1) gelten grundsätzlich die Vollzugsverfahren des Lebensmittelgesetzes gemäss Absatz 1.
+
+###### § 14\* Gebühren
+
+<sup>1</sup> Werden keine Beanstandungen ausgesprochen, sind die Kontrollen nach dieser Verordnung gebührenfrei.
+
+<sup>2</sup> Gebühren werden erhoben für Kontrollen, die zu Beanstandungen geführt haben, sowie für Bewilligungen und andere Massnahmen.
+
+<sup>3</sup> Der Regierungsrat setzt die Gebühren für die Schlachttier- und Fleischuntersuchung fest.
+
+<sup>4</sup> Die übrigen Gebühren richten sich nach dem kantonalen Gebührentarif vom 24. Oktober 1979[^6].
+
+###### § 14<sup>bis</sup>\* Nicht beanstandete Proben
+
+<sup>1</sup> Die Vollzugsorgane vergüten auf Verlangen nicht beanstandete Proben zum Ankaufswert, sofern dieser den vom Bundesrat festgelegten Mindestwert erreicht. Der Anspruch auf Vergütung erlischt ein Jahr nach Erhalt des Untersuchungsberichtes.
+
+###### § 15 Mitwirkung von anderen kantonalen Behörden
+
+<sup>1</sup> Die Kontrollorgane können bei der Ausübung ihrer Tätigkeit die Mitwirkung der Kantonspolizei verlangen.
+
+<sup>2</sup> Sie können auch weitere kantonale Behörden für besondere Kontrollaufgaben beiziehen.
+
+###### § 16 Strafverfolgung
+
+<sup>1</sup> Die Vollzugsorgane der Lebensmittelkontrolle haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei (Art. 50 Abs. 4 LMG).
+
+###### § 17 Strafurteile
+
+<sup>1</sup> Die Gerichte haben Urteile über Widerhandlungen gegen die Lebensmittelgesetzgebung der zuständigen Kontrollbehörde zuzustellen.
+
+# 4. Rechtsschutz
+
+###### § 18 Einsprache
+
+<sup>1</sup> Gegen Verfügungen über Massnahmen im Sinne des Lebensmittelgesetzes (Art. 28-30 LMG) kann innert 5 Tagen je nach Zuständigkeit bei der Kantonalen Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst Einsprache erhoben werden.
+
+###### § 19 Beschwerde
+
+<sup>1</sup> Gegen Einspracheentscheide und gegen Verfügungen, gegen die eine Einsprache nach § 18 nicht zulässig ist, kann beim zuständigen Departement (§ 2) Beschwerde geführt werden.
+
+<sup>2</sup> Für Beschwerden gegen Verfügungen im Rahmen der Lebensmittelkontrolle (Art. 24 und 28-30 LMG) beträgt die Beschwerdefrist 10 Tage.
+
+<sup>3</sup> Für Beschwerden gegen Verfügungen im Rahmen der Schlachttier- und Fleischuntersuchung (Art. 26, 28 und 30 LMG) beträgt die Beschwerdefrist 5 Tage.
+
+# 5. Schlussbestimmungen
+
+###### § 20 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+###### § 21 Änderung bisherigen Rechts
+
+<sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+
+###### § 22 Aufhebung widersprechenden Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung treten alle damit im Widerspruch stehenden früheren Erlasse ausser Kraft.
+
+<sup>2</sup> Insbesondere sind aufgehoben:
+
+- a) Vollzugsverordnung zur Bundesgesetzgebung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 9. Dezember 1975[^7];
+- b) Vollziehungs-Verordnung zur eidgenössischen Fleischschau-Verordnung vom 6. Dezember 1963[^8];
+- c) Verordnung über den Fleischmarkt vom 16. Juli 1974[^9];
+- d) Regierungsratsbeschluss zum Verbot des Inverkehrbringens von Schädlingsbekämpfungsmitteln mit chlorierten persistenten Kohlenwasserstoffen vom 10. Januar 1969[^10];
+- e) § 40 der Vollzugsverordnung zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose vom 15. April 1939[^11].
+
+###### § 23 Inkrafttreten
+
+<sup>1</sup> Diese Vollzugsverordnung untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Sie tritt auf den 1. Januar 1996 in Kraft.
+
+Die Referendumsfrist ist am 14. Dezember 1995 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 22. Dezember 1995.
+
+GS 93, 631
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.08.1995 | 01.01.1996 | Erlass | Erstfassung | GS 93, 631 |
+| 05.12.2007 | 01.01.2009 | § 3 | totalrevidiert | - |
+| 05.12.2007 | 01.01.2009 | § 4 Abs. 1 | geändert | - |
+| 05.12.2007 | 01.01.2009 | § 6 Abs. 2 | geändert | - |
+| 05.12.2007 | 01.01.2009 | § 8 Abs. 2 | geändert | - |
+| 05.12.2007 | 01.01.2009 | § 8 Abs. 6 | geändert | - |
+| 05.12.2007 | 01.01.2009 | § 10 | totalrevidiert | - |
+| 05.12.2007 | 01.01.2009 | § 13 | totalrevidiert | - |
+| 05.12.2007 | 01.01.2009 | § 14 | totalrevidiert | - |
+| 05.12.2007 | 01.01.2009 | § 14<sup>bis</sup> | eingefügt | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.08.1995 | 01.01.1996 | Erstfassung | GS 93, 631 |
+| § 3 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
+| § 4 Abs. 1 | 05.12.2007 | 01.01.2009 | geändert | - |
+| § 6 Abs. 2 | 05.12.2007 | 01.01.2009 | geändert | - |
+| § 8 Abs. 2 | 05.12.2007 | 01.01.2009 | geändert | - |
+| § 8 Abs. 6 | 05.12.2007 | 01.01.2009 | geändert | - |
+| § 10 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
+| § 13 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
+| § 14 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
+| § 14<sup>bis</sup> | 05.12.2007 | 01.01.2009 | eingefügt | - |
+
+[^1]: SR 817.0.
+[^2]: SR 817.0.
+[^3]: SR 916.351.021.1.
+[^4]: SR 817.190.
+[^5]: SR 916.351.021.1.
+[^6]: BGS 615.11.
+[^7]: GS 86, 738 (BGS 815.22).
+[^8]: GS 82, 449 (BGS 815.242).
+[^9]: GS 86, 416 (BGS 815.243).
+[^10]: GS 84, 259 (BGS 815.117).
+[^11]: GS 74, 505 (BGS 816.123).
