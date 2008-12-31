@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.01"
 title: "LOI sur le contrôle des habitants"
 lang: "fr"
-version: "2007-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/daeffbec-7c08-432e-b5fe-04cf55d470e1/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/17d064bb-9dda-40ef-9fd5-6b266c3e04d5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21348"
 format: "portal-html"
 ---
@@ -178,7 +178,7 @@ décrète
 
 <sup>2</sup> La communication systématique de données à des fins commerciales ou publicitaires est interdite.
 
-<sup>3</sup> Le Conseil d'Etat et, sous réserve de dispositions réglementaires, la municipalité peuvent toutefois autoriser la transmission de renseignements à des organismes privés pour permettre la réalisation de travaux d'intérêt général.
+<sup>3</sup> Le département en charge de la population et, sous réserve de dispositions réglementaires, la municipalité peuvent toutefois autoriser la transmission de renseignements à des organismes privés pour permettre la réalisation de travaux d'intérêt général.
 
 <sup>4</sup> Les renseignements sont fournis d'après les registres, sans garantie, et leur inexactitude éventuelle n'entraîne aucune responsabilité de la part de l'Etat ou des communes.
 
