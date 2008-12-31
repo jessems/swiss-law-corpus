@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.110"
 title: "Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/84511/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17115"
 format: "pdf-layout"
 ---
@@ -367,7 +367,7 @@ Die Besoldung setzt sich aus dem Lohn gemäss §§ 42f. sowie allfälligen Zulag
 
 ###### § 42[^48] Lohnsysteme – a) Allgemeines Lohnsystem
 
-<sup>1</sup> Der Jahreslohn der Mitarbeiter beträgt für die gesamte Normalarbeitszeit nach der Allgemeinen Lohntabelle (Anhang). Die Lohnsätze entsprechen dem Landesindex der Konsumentenpreise von 158.3 Punkten (Basisindex Dezember 1982 = 100).
+<sup>1</sup> Der Jahreslohn der Mitarbeiter beträgt für die gesamte Normalarbeitszeit nach der Allgemeinen Lohntabelle (Anhang). Die Lohnsätze entsprechen dem Landesindex der Konsumentenpreise von 160.6 Punkten (Basisindex Dezember 1982 = 100).
 
 <sup>2</sup> Dem Grundlohn (Lohnstufe E0; 100%) sind drei Lohnstufen vorangestellt, die als Anlaufstufen in drei Schritten von je 3 % durchlaufen werden.
 
@@ -379,7 +379,7 @@ Die Besoldung setzt sich aus dem Lohn gemäss §§ 42f. sowie allfälligen Zulag
 
 ###### § 43[^49] b) Kaderlohnsystem
 
-<sup>1</sup> Der Jahreslohn der Kadermitarbeiter richtet sich für die gesamte Normalarbeitszeit nach der Kaderlohntabelle (Anhang). Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 155.5 Punkten (Basisindex Dezember 1982 = 100).
+<sup>1</sup> Der Jahreslohn der Kadermitarbeiter richtet sich für die gesamte Normalarbeitszeit nach der Kaderlohntabelle (Anhang). Die Lohnansätze entsprechen dem Landesindex der Konsumentenpreise von 160.6 Punkten (Basisindex Dezember 1982 = 100).
 
 <sup>2</sup> Als Kadermitarbeiter gelten die Führungskräfte I bis III gemäss Einreihungsplan. Der Regierungsrat kann weitere Mitarbeiter mit Führungsfunktion als Kadermitarbeiter anerkennen.
 
@@ -605,56 +605,60 @@ Die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. M
 
 # Anhang: Lohntabellen[^78]
 
-Allgemeine Lohntabelle (Index 158.3)
+Allgemeine Lohntabelle (Index 160.6)
 
-| Lohn- | Grundlohn | 1. Maximum | 2. Maximum | 3. Maximum |
+|  | Lohn- Grundlohn 1. Maximum 2. Maximum |  |  | 3. Maximum |
 |---|---|---|---|---|
-| klasse | 100 % Lohnstufe E0 | 124.0 % Lohnstufe E8 | 144.0 % Lohnstufe A8 | 159.0 % Lohnstufe Q6 |
-| 1 | 42 101 | 52 205 | 60 626 | 66 941 |
-| 2 | 43 824 | 54 343 | 63 107 | 69 680 |
-| 3 | 45 659 | 56 618 | 65 749 | 72 598 |
-| 4 | 47 605 | 59 030 | 68 552 | 75 692 |
-| 5 | 49 662 | 61 581 | 71 513 | 78 963 |
-| 6 | 51 831 | 64 270 | 74 635 | 82 410 |
-| 7 | 54 110 | 67 096 | 77 918 | 86 035 |
-| 8 | 56 501 | 70 060 | 81 362 | 89 837 |
-| 9 | 59 003 | 73 163 | 84 964 | 93 814 |
-| 10 | 61 616 | 76 404 | 88 727 | 97 969 |
-| 11 | 64 340 | 79 782 | 92 650 | 102 301 |
-| 12 | 67 176 | 83 298 | 96 733 | 106 809 |
-| 13 | 70 122 | 86 951 | 100 977 | 111 495 |
-| 14 | 73 180 | 90 743 | 105 380 | 116 358 |
-| 15 | 76 349 | 94 674 | 109 943 | 121 396 |
-| 16 | 79 630 | 98 741 | 114 666 | 126 612 |
-| 17 | 83 022 | 102 947 | 119 550 | 132 004 |
-| 18 | 86 525 | 107 290 | 124 595 | 137 574 |
-| 19 | 90 138 | 111 771 | 129 799 | 143 319 |
-| 20 | 93 863 | 116 390 | 135 163 | 149 243 |
-| 21 | 97 700 | 121 147 | 140 688 | 155 342 |
-| 22 | 101 647 | 126 042 | 146 371 | 161 619 |
-| 23 | 105 706 | 131 075 | 152 216 | 168 072 |
-| 24 | 109 875 | 136 246 | 158 221 | 174 703 |
-| 25 | 114 157 | 141 554 | 164 385 | 181 509 |
-| 26 | 118 550 | 147 000 | 170 710 | 188 493 |
-| 27 | 123 053 | 152 585 | 177 195 | 195 653 |
-| 28 | 127 667 | 158 307 | 183 841 | 202 990 |
-| 29 | 132 392 | 164 167 | 190 646 | 210 505 |
-|  | Kaderlohntabelle (Index 158.3) |  |  |  |
-| Kaderlohn- |  | Grundlohn Qualifikations- | Maximum |  |
-| klasse |  |  | bereich 100% 127% 169% |  |
-| K01 |  |  | 90 679 115 162 153 248 |  |
-| K02 |  |  | 94 833 120 438 160 268 |  |
-| K03 |  |  | 98 987 125 713 167 288 |  |
-| K04 | 103 140 | 130 988 | 174 307 |  |
-| K05 | 107 294 | 136 263 | 181 327 |  |
-| K06 | 111 448 | 141 539 | 188 347 |  |
-| K07 | 115 602 | 146 815 | 195 367 |  |
-| K08 | 119 756 | 152 090 | 202 388 |  |
-| K09 | 123 910 | 157 366 | 209 408 |  |
-| K10 | 128 063 | 162 640 | 216 426 |  |
-| K11 | 132 217 | 167 916 | 223 447 |  |
+| klasse | 100 % | 124.0 % Lohnstufe E8 Lohnstufe A8 | 144.0 % | 159.0 % Lohnstufe Q6 |
+| 1 | 42 713 | 52 964 | 61 506 | 67 913 |
+| 2 | 44 461 | 55 132 | 64 024 | 70 692 |
+| 3 | 46 322 | 57 440 | 66 705 | 73 652 |
+| 4 | 48 297 | 59 888 | 69 548 | 76 792 |
+| 5 | 50 384 | 62 476 | 72 552 | 80 111 |
+| 6 | 52 584 | 65 204 | 75 720 | 83 607 |
+| 7 | 54 896 | 68 071 | 79 050 | 87 285 |
+| 8 | 57 322 | 71 078 | 82 544 | 91 142 |
+| 9 | 59 861 | 74 226 | 86 199 | 95 177 |
+| 10 | 62 512 | 77 514 | 90 016 | 99 393 |
+| 11 | 65 275 | 80 941 | 93 997 | 103 788 |
+| 12 | 68 152 | 84 509 | 98 138 | 108 361 |
+| 13 | 71 141 | 88 215 | 102 444 | 113 115 |
+| 14 | 74 243 | 92 062 | 106 911 | 118 048 |
+| 15 | 77 458 | 96 050 | 111 540 | 123 159 |
+| 16 | 80 787 | 100 176 | 116 332 | 128 452 |
+| 17 | 84 228 | 104 443 | 121 287 | 133 922 |
+| 18 | 87 782 | 108 849 | 126 406 | 139 573 |
+| 19 | 91 448 | 113 395 | 131 685 | 145 401 |
+| 20 | 95 227 | 118 081 | 137 126 | 151 411 |
+| 21 | 99 119 | 122 907 | 142 732 | 157 599 |
+| 22 | 103 124 | 127 873 | 148 498 | 163 967 |
+| 23 | 107 242 | 132 979 | 154 428 | 170 514 |
+| 24 | 111 472 | 138 226 | 160 520 | 177 241 |
+| 25 | 115 816 | 143 610 | 166 773 | 184 146 |
+| 26 | 120 272 | 149 136 | 173 190 | 191 232 |
+| 27 | 124 841 | 154 802 | 179 769 | 198 496 |
+| 28 | 129 522 | 160 607 | 186 512 | 205 940 |
+| 29 | 134 316 | 166 553 | 193 416 | 213 564 |
 
-[^1]: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21-102), vom 25. April 2007 (GS 21-125) und vom 11. Dezember 2007 (GS 21-157).
+Kaderlohntabelle (Index 160.6)[^79]
+
+Kader- Grundlohn Qualifikations- Maximum lohn- bereich
+
+| klasse | 100 % | 127 % | 169 % |
+|---|---|---|---|
+| K01 | 91 996 | 116 835 | 155 473 |
+| K02 | 96 211 | 122 188 | 162 597 |
+| K03 | 100 425 | 127 540 | 169 718 |
+| K04 | 104 639 | 132 892 | 176 840 |
+| K05 | 108 853 | 138 243 | 183 962 |
+| K06 | 113 067 | 143 595 | 191 083 |
+| K07 | 117 282 | 148 948 | 198 207 |
+| K08 | 121 496 | 154 300 | 205 328 |
+| K09 | 125 710 | 159 652 | 212 450 |
+| K10 | 129 924 | 165 003 | 219 572 |
+| K11 | 134 138 | 170 355 | 226 693 |
+
+[^1]: GS 18-129 mit Änderungen vom 12. Mai 1993 (GS 18-343), vom 15. Dezember 1994 (GS 18-533), vom 9. Dezember 1997 (GS 19-267), vom 13. Mai 1998 (GS 19-306), vom 14. Dezember 1999 (GS 19-476), vom 22. März 2000 (GS 19-559), vom 12. Dezember 2000 (GS 19-649), vom 11. Dezember 2001 (GS 20-165), vom 10. Dezember 2002 (GS 20-352), vom 10. Dezember 2003 (GS 20-470), vom 19. Mai 2004 (Pensionskassenverordnung, GS 20-567), vom 14. Dezember 2004 (GS 20-623), vom 6. Dezember 2005 (GS 21-47), vom 12. Dezember 2006 (GS 21-102), vom 25. April 2007 (GS 21-125), vom 11. Dezember 2007 (GS 21-157) und vom 10. Dezember 2008 (GS 22-48).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 1 in der Fassung vom 22. März 2000.
 [^4]: Fassung vom 22. März 2000.
@@ -701,8 +705,8 @@ Allgemeine Lohntabelle (Index 158.3)
 [^45]: Abs. 1 in der Fassung vom 22. März 2000 (Begriff „Wahlbehörde“ durch „Anstellungsbehörde“ ersetzt).
 [^46]: Überschrift und Abs. 1 in der Fassung vom 25. April 2007.
 [^47]: Fassung vom 25. April 2007 (Abs. 2 aufgehoben).
-[^48]: Abs. 1 in der Fassung vom 11. Dezember 2007 und Abs. 2 bis 5 neu eingefügt am 25. April 2007.
-[^49]: Fassung vom 25. April 2007.
+[^48]: Abs. 1 in der Fassung vom 10. Dezember 2008 und Abs. 2 bis 5 neu eingefügt am 25. April 2007.
+[^49]: Abs. 1 in der Fassung vom 10. Dezember 2008.
 [^50]: Fassung vom 25. April 2007 (Abs. 3 aufgehoben).
 [^51]: Fassung vom 25. April 2007 (Abs. 2 neu).
 [^52]: Fassung vom 25. April 2007.
@@ -730,5 +734,6 @@ Allgemeine Lohntabelle (Index 158.3)
 [^74]: GS 15-549; SRSZ 140.510.
 [^75]: Neu eingefügt am 25. April 2007.
 [^76]: SRSZ 143.210; GS 19-384.
-[^77]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174) und vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 2300).
-[^78]: Fassung vom 11. Dezember 2007.
+[^77]: In Kraft getreten am 1. Januar 1992 (Abl 1991 747); Änderung vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2135), vom 10. Dezember 2003 am 1. Januar 2004 (Abl 2003 2044), vom 19. Mai 2004, vom 14. Dezember 2004 am 1. Januar 2005 (Abl 2004 1418 bzw. Abl 2004 2102), vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2022), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2174), vom 25. April 2007 und 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2298 und 2300) und vom 10. Dezember 2008 am 1. Januar 2009 (Abl 2008 2628).
+[^78]: Fassung vom 10. Dezember 2008.
+[^79]: Fassung vom 10. Dezember 2008.
