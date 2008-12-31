@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20081101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er novembre 2008)
+du 16 mai 2007 (Etat le 1er janvier 2009)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -113,27 +113,34 @@ certificat Traces.
 
 doit émettre un certificat additionnel donnant les garanties de police des épizooties
 figurant à l’al. 1. Le texte du certificat additionnel est publié sur Internet7.
-Art. 5
+Art. 58
 
 Contrôles du Service vétérinaire de frontière
 
-Les animaux et les produits animaux en provenance de pays tiers qui doivent être
-contrôlés par le Service vétérinaire de frontière figurent à l’annexe 2.
-Art. 5a8
+L’obligation de soumettre au contrôle vétérinaire de frontière les lots importés en
+Suisse par voie aérienne en provenance de pays tiers est régie par la décision
+2007/275/CE de la Commission du 17 avril 2007 relative aux listes des animaux et
+des produits devant faire l’objet de contrôles aux postes d’inspection frontaliers
+conformément aux directives du Conseil 91/496/CEE et 97/78/CE9.
+Art. 5a10
 
 Importations et transit soumis à des charges spéciales
 
 Les produits animaux visés à l’art. 8, al. 1, let. a OITPA, assortis des charges spéciales fixées à l’art. 8, al. 2 à 4 OITPA, à respecter au moment de l’importation, sont
 mentionnés à l’annexe 3.
-
 6
 7
 8
+9
+10
 
 2
 
 RS 0.916.026.81
 http://www.bvet.admin.ch/ein_ausfuhr/?lang=fr
+Nouvelle teneur selon le ch. I de l'O du DFE du 31 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5273).
+JO L 116 du 4.5.2007, p. 9.
 Introduit par le ch. I de l’O du DFE du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4443).
 
@@ -146,69 +153,31 @@ Art. 6
 Modification du droit en vigueur
 
 Les ordonnances ci-dessous sont modifiées comme suit:
-1. Ordonnance du DFE du 22 septembre 1997 sur l’agriculture biologique9
+1. Ordonnance du DFE du 22 septembre 1997 sur l’agriculture biologique11
 Art. 16d, al. 1
 …
 Annexe 9, ch. 17
 …
 2. Ordonnance du DFE du 23 novembre 2005 concernant l’hygiène lors de
-l’abattage d’animaux10
+l’abattage d’animaux12
 Préambule
 …
-Art. 7
-
-Dispositions transitoires
-
-1 Les contrôles par sondage requis à l’art. 52, al. 2, let. d, OITE sont à effectuer sur
-
-les lots visés à l’annexe 2.
-2 Jusqu’au 31 décembre 2007, la personne assujettie à l’obligation de déclarer peut
-
-importer les poissons qu’elle a pêchés elle-même et la viande du gibier qu’elle a
-abattu elle-même sans visite vétérinaire de frontière pour autant que le poids des
-poissons ou de la viande ne dépasse pas 50 kilogrammes et que la personne assujettie puisse présenter lors de l’importation un permis de pêche ou de chasse valable
-dans le pays de provenance de la marchandise. La présente disposition n’est pas
-applicable à la viande de gibier en provenance:
-a.
-
-de la République de Moldova;
-
-b.
-
-de la Russie;
-
-c.
-
-de l’Ukraine;
-
-d.
-
-du Bélarus;
-
-e.
-
-de tous les pays d’Afrique;
-
-f.
-
-de tous les pays d’Asie;
-
-g.
-
-de tous les pays d’Amérique du Sud, à l’exception du Chili.
-
+Art. 713
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-9
-10
+11
+12
+13
 
 RS 910.181. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 RS 817.190.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Abrogé par le ch. I de l'O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5273).
 
 3
 
@@ -216,7 +185,7 @@ RS 817.190.1. La modification mentionnée ci-dessous est insérée dans ladite o
 
 Agriculture
 
-Annexe 111
+Annexe 114
 (art. 3, al. 1)
 
 Actes de la Communauté européenne relatifs aux conditions
@@ -260,7 +229,7 @@ des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB
 (JO L 172 du 30.6.2007, p. 84)
 
-11
+14
 
 4
 
@@ -293,7 +262,7 @@ Commission du 17 octobre 2008 modifiant la décision
 Brésil, au Monténégro et à la Serbie figurant dans la liste des
 pays tiers et des parties de ces pays en provenance desquels les
 importations dans la Communauté d’équidés vivants et de
-sperme, d’ovules et d'embryons de l’espèce équine sont
+sperme, d’ovules et d’embryons de l’espèce équine sont
 autorisées
 (JO L 277 du 18.10.2008, p. 36)
 
@@ -817,7 +786,7 @@ Texte législatif communautaire
 
 transitoires des règlements du Parlement européen et du
 Conseil (CE) no 853/2004, (CE) no 854/2004 et (CE)
-no 882/200412
+no 882/200415
 (JO L 320 du 18.11.2006, p. 47)
 4. gélatine
 
@@ -868,7 +837,7 @@ modifié en dernier lieu par le Règlement (CE) no 1791/2006 du
 Conseil du 20 novembre 2006 portant adaptation de certains
 règlements et décisions adoptés dans les domaines de la libre
 
-12
+15
 
 Remarque:
 L’importation en Suisse de produits de la pêche en provenance des pays visés
@@ -1477,9 +1446,9 @@ dans la Communauté de lots de certains poissons vivants et
 de certains produits d’aquaculture en provenance de Malaisie
 (JO L 207 du 5.8.2008, p. 34)
 Règlement (CE) no 2074/2005 de la Commission du
-5 décembre 2005 établissant les mesures d’application relatives
-à certains produits régis par le règlement (CE) no 853/2004
+5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le règlement (CE) no 853/2004
 du Parlement européen et du Conseil et à l’organisation des
+contrôles officiels prévus par les règlements (CE) no 854/2004
 
 22
 
@@ -1491,7 +1460,6 @@ Catégorie
 
 Texte législatif communautaire
 
-contrôles officiels prévus par les règlements (CE) no 854/2004
 du Parlement européen et du Conseil et (CE) no 882/2004
 du Parlement européen et du Conseil, portant dérogation au
 règlement (CE) no 852/2004 du Parlement européen et du
@@ -1552,6 +1520,7 @@ modifiée en dernier lieu par la Décision 2007/240/CE de la
 Commission du 16 avril 2007 établissant de nouveaux
 certificats vétérinaires d’introduction des animaux vivants, de
 la semence, des embryons, des ovules et des produits d’origine
+animale dans la Communauté dans le cadre des décisions
 
 23
 
@@ -1563,7 +1532,6 @@ Agriculture
 
 Texte législatif communautaire
 
-animale dans la Communauté dans le cadre des décisions
 79/542/CEE, 92/260/CEE, 93/195/CEE, 93/196/CEE,
 93/197/CEE, 95/328/CE, 96/333/CE, 96/539/CE, 96/540/CE,
 2000/572/CE, 2000/585/CE, 2000/666/CE, 2002/613/CE,
@@ -2031,62 +1999,12 @@ l’inspection des viandes
 Ordonnance sur les contrôles OITE
 
 916.443.106
-Annexe 213
-(art. 5)
+Annexe 216
 
-Animaux et produits animaux que le Service vétérinaire
-de frontière doit contrôler au moment de leur importation et
-de leur transit
-L’obligation de contrôler les lots importés en Suisse par voie aérienne en provenance de pays tiers est régie par la décision 2007/275/CE de la Commission du
-17 avril 2007 relative aux listes des animaux et des produits devant faire l’objet de
-contrôles aux postes d’inspection frontaliers conformément aux directives du
-Conseil 91/496/CEE et 97/78/CE14.
-Dans l’attente d’un accord abolissant les contrôles vétérinaires mutuels de frontière
-entre la Suisse et l’UE, les lots suivants, importés ou en transit, et qu’ils soient en
-provenance d’un pays tiers et acheminés par d’autres voies que la voie aérienne, ou
-en provenance de la CE et acheminés par n’importe quel moyen de transport, doivent être présentés au vétérinaire de frontière pour le contrôle (art. 52, al. 2, let. a,
-OITE):
-Numéro du tarif des douanes Désignation de la marchandise
+16
 
-a. Animaux
-0101
-0102
-0103
-0104
-0105
-0106.1100
-ex 0106.1900
-0106.3100/3990
-ex 0106.9000
-0301.9100/9980
-ex 0306.2100/2900
-ex 0307.1000/2100,
-3100, 4100, 5100,
-6000, 9100
-ex 9508
-
-13
-14
-
-Chevaux, ânes, mulets et bardots
-Animaux de l’espèce bovine
-Animaux de l’espèce porcine
-Animaux des espèces ovine et caprine
-Volaille domestique: poules, canards, oies, dindes et pintades
-Primates
-Autres mammifères à l’exclusion des souris, rats, cobayes et
-hamsters dorés
-Oiseaux
-Grenouilles pour l’alimentation humaine, ruches habitées, reines
-d’abeilles (même accompagnées d’ouvrières)
-Poissons (cyclostomes compris)
-Crustacés
-Mollusques et autres invertébrés aquatiques
-Animaux vivants de cirques et de ménageries
-
-Mise à jour selon le ch. I de l’O du DFE du 18 août 2008, en vigueur depuis le
-1er sept. 2008 (RO 2008 3941).
-JO L 116 du 04.05.2007, p. 9.
+Abrogée par le ch. II de l'O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5273).
 
 31
 
@@ -2094,223 +2012,7 @@ JO L 116 du 04.05.2007, p. 9.
 
 Agriculture
 
-Numéro du tarif des douanes Désignation de la marchandise
-
-b. Sperme d’animaux, ovules non fécondés et embryons
-ex 0407
-Œufs d’oiseaux, non destinés à la consommation humaine
-0511.1010/1090
-Sperme de taureaux
-ex 0511.9190
-Œufs de poissons
-ex 0511.9980
-Autre sperme d’animaux, ovules non fécondés (embryons)
-de vertébrés
-c. Denrées alimentaires d’origine animale
-0201/0210
-Viandes et abats comestibles
-0302/0307
-Poissons, crustacés, mollusques et autres invertébrés aquatiques, non
-vivants; farines, poudres et agglomérés sous forme de pellets, propres
-à l’alimentation humaine
-0401/0406
-Lait et produits laitiers
-ex 0504.0031, 0090
-Boyaux, vessies et estomacs d’animaux, autres que ceux de poissons,
-entiers ou en morceaux, destinés à servir d’enveloppes à saucisses ou
-propres à l’alimentation humaine
-0506
-Os et cornillons, bruts, dégraissés, simplement préparés (mais non
-découpés en forme), acidulés ou dégélatinés; poudres et déchets de
-ces matières
-ex 0511.9190
-Œufs de poissons
-1501.0018/0019
-Graisses de porc (y compris le saindoux)
-1502.0091/0099
-Graisses des animaux des espèces bovine, ovine ou caprine, brutes
-(non fondues)
-d. Denrées alimentaires ayant une part de denrées alimentaires d’origine animale
-1601/1602
-Saucisses, saucissons et produits similaires, de viande, d’abats ou de
-sang; préparations alimentaires à base de ces produits; autres
-préparations et conserves de viandes, d’abats ou de sang
-1604/1605
-Préparations et conserves de poissons; caviar et ses succédanés
-préparés à partir d’œufs de poisson; crustacés, mollusques et autres
-invertébrés aquatiques, préparés ou conservés
-ex 1902.2000
-Pâtes alimentaires farcies (même cuites ou autrement préparées),
-d’une teneur en poids de viande supérieure à 20 %
-ex 2103.9000
-Préparations pour sauces et sauces préparées; condiments et
-assaisonnements, composés: d’une teneur en poids de viande
-supérieure à 20 %
-ex 2104
-Préparations pour soupes, potages ou bouillons; soupes, potages ou
-bouillons préparés: préparations alimentaires composites
-homogénéisées, d’une teneur en poids de viande supérieure à 20 %
-ex 3002.1000
-Plasma sanguin animal
-ex 4206.9000
-Ouvrages en boyaux, baudruches, vessies ou tendons: destinés à
-servir d’enveloppes à saucisses
-
-32
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Numéro du tarif des douanes Désignation de la marchandise
-
-e. Sous-produits animaux (à l’exception des aliments pour animaux d’aquarium)
-0201/0210
-Viandes et abats comestibles
-0302/0304,
-Poissons, crustacés, mollusques et autres invertébrés aquatiques
-0305.2000/
-0306.2400,
-0307.1000/6000
-0401/0406
-Lait et produits laitiers
-ex 0409
-Miel destiné à l’apiculture
-0410
-Produits comestibles d’origine animale, non dénommés ni compris
-ailleurs
-ex 0502
-Soies, brutes, non préparées
-0504.0010,
-Boyaux, vessies et estomacs d’animaux, autres que ceux de poissons,
-0039/0090
-entiers ou en morceaux, sauf poudre de caillettes pour la fabrication
-de fromage
-ex 0505.1010, 9011, Peaux et autres parties d’oiseaux revêtues de leurs plumes ou de leur
-9090
-duvet, plumes ou parties de plumes (même rognées), duvet, bruts;
-farines et déchets de plumes ou parties de plumes, bruts
-ex 0506
-Os et cornillons, bruts, dégraissés, simplement préparés (mais non
-découpés en forme), acidulés ou dégélatinés; poudres et déchets de
-ces matières
-ex 0507.9000
-Os, bois, sabots d’ongulés, griffes et becs d’oiseaux, bruts ou
-simplement préparés, mais non découpés
-ex 0510
-Castoréum, cantharides, bile, même séchée, glandes et autres
-substances d’origine animale, utilisées pour la préparation de
-produits pharmaceutiques, fraîches, réfrigérées ou autrement
-conservées de façon provisoire
-ex 0511.9110/9980
-Produits d’origine animale, non dénommés ni compris ailleurs;
-animaux morts des chap. 1 ou 3, non destinés à la consommation
-humaine
-1501.0012/0013,
-Graisses et huiles d’origine animale et leurs fractions (y compris
-0022/0023,
-huile de stéarine, huile de saindoux, oléo-stéarine, oléo-margarine et
-1502.0011/0019,
-graisse de suint); préparations à base de telles graisses, huiles,
-1503.0010,
-fractions et autres; résidus de la préparation de telles graisses, huiles,
-1504.1010/2099,
-fractions et autres
-1506.0011/0019,
-1516.1010,
-1518.0093/0097
-ex 1521.9010/9020
-Cires d’abeilles destinées à l’apiculture
-1601/1603
-Saucisses, saucissons et produits similaires, de viande, d’abats ou de
-sang; préparations alimentaires à base de ces produits; autres
-préparations et conserves de viandes, d’abats ou de sang; extraits et
-jus de viande, de poissons, des crustacés, de mollusques et d’autres
-invertébrés aquatiques
-1604/1605
-Préparations et conserves de poissons; caviar et ses succédanés
-préparés à partir d’œufs de poisson; crustacés, mollusques et autres
-invertébrés aquatiques, préparés ou conservés
-1905.9072/9079
-Produits de la boulangerie d’une teneur de viande, d’abats, de sang,
-de saucisse ou une combinaison de ces produits excédant 10 % mais
-n’excédant pas 20 %
-
-33
-
-916.443.106
-
-Agriculture
-
-Numéro du tarif des douanes Désignation de la marchandise
-
-ex 2103. 1000/2000,
-9000
-2301
-ex 2309
-ex 2835.2500
-ex 2835.2600
-ex 3002.1000
-ex 3501
-ex 3502.1110/2000
-3503/3504.0000
-ex 4101/4102;
-4103.3000/9000
-ex 4205.0099
-ex 4206.0090
-ex 4301. 3000,
-8000/9000
-5103
-ex 9705.0000
-f. Paille et foin
-ex 1213
-ex 1214.9011/9090
-ex 3101
-
-Préparations pour sauces et sauces préparées; condiments et
-assaisonnements, composés: contenant des composants d’origine
-animale
-Farines, poudres et agglomérés sous forme de pellets, de viandes,
-d’abats, de poissons ou de crustacés, de mollusques et d’autres
-invertébrés aquatiques, impropres à l’alimentation humaine; cretons
-Préparations des types utilisés pour l’alimentation des animaux,
-contenant des composants d’origine animale
-Hydrogénoorthophosphates de calcium («phosphate dicalcique»)
-fabriqués à partir de matière première d’origine animale
-Phosphate tricalcique, fabriqué avec de la matière première d’origine
-animale
-Antisérums, autres fractions du sang et produits immunologiques
-modifiés, d’origine animale, à l’exception des médicaments pour le
-dernier utilisateur
-Caséines, caséinates et autres dérivés des caséines; colles de caséine
-Ovalbumines, lactalbumines
-Gélatine d’origine animale; collagène et autres matières protéiques
-d’origine animale
-Cuirs et peaux brutes d’ongulés et d’oiseaux
-Jouets à ronger, en peaux d’animaux à onglons non tannées, sans
-additifs, pour chiens
-Enveloppes à saucisse, os à ronger ou produits destinés à fabriquer
-des os à ronger
-Peaux brutes ou parties d’animaux à onglons
-Déchets de laine ou poils fins ou grossiers, d’animaux à onglons
-Trophées d’oiseaux ou d’ongulés, dont la préparation taxidermique
-n’est pas complète
-Paille
-Foin
-Engrais d’origine animale, non préparés
-
-g. Substances diverses pouvant être les vecteurs d’agents épizootiques
-ex 3002.9000
-Germes pathogènes pour les animaux, produits contenant du sang
-animal et produits immunologiques à l’exception des médicaments
-pour le dernier utilisateur
-
-34
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-Annexe 315
+Annexe 317
 (art. 5a)
 
 Produits animaux dont l’importation est soumise
@@ -2319,15 +2021,17 @@ Les produits animaux dont l’importation est soumise à des charges spéciales 
 l’art. 8, al. 2 à 4 OITPA, sont des produits pour lesquels il faut présenter un des
 certificats sanitaires suivants:
 
-15
-16
+17
+18
+
+32
 
 1.
 
 Certificat sanitaire selon le modèle fixé à l’annexe X, chap. 16 du règlement
 (CE) no 1774/2002 du Parlement européen et du Conseil du 3 octobre 2002
 établissant des règles sanitaires applicables aux sous-produits animaux non
-destinés à la consommation humaine [règlement (CE) no 1774/2002]16 pour
+destinés à la consommation humaine [règlement (CE) no 1774/2002]18 pour
 les importations d’os et de produits à base d’os (à l’exclusion de la farine
 d’os), de cornes et de produits à base de cornes (à l’exclusion de la farine de
 cornes) ainsi que d’onglons et de produits à base d’onglons (à l’exclusion de
@@ -2370,17 +2074,22 @@ JO L 273 du 10.10.2002, p. 1, modifié par le règlement (CE) 829/2007 de la Com
 du 28 juin 2007 modifiant les annexes I, II, VII, VIII, X et XI du règlement (CE)
 no 1774/2002.
 
-35
+Ordonnance sur les contrôles OITE
 
-916.443.106
 8.
 
-36
-
-Agriculture
+916.443.106
 
 Certificat sanitaire selon le modèle fixé à l’annexe X, chap. 4C du règlement
 (CE) no 1774/2002 pour les importations de produits sanguins bruts, à
 l’exception du sérum d’équidés et des produits intermédiaires visés à
 l’article 1 du règlement (CE) no 2007/2006 de la Commission utilisés à des
 fins techniques.
+
+33
+
+916.443.106
+
+34
+
+Agriculture
