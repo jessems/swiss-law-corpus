@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20081205-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-vom 21. Dezember 1937 (Stand am 5. Dezember 2008)
+vom 21. Dezember 1937 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64bis der Bundesverfassung1,2
@@ -2767,8 +2767,7 @@ Weisungen
 
 Die Weisungen, welche das Gericht oder die Strafvollzugsbehörde
 dem Verurteilten für die Probezeit erteilen kann, betreffen insbesondere
-die Berufsausübung, den Aufenthalt, das Führen eines Motorfahrzeuges, den Schadenersatz sowie die ärztliche und psychologische
-Betreuung.
+die Berufsausübung, den Aufenthalt, das Führen eines Motorfahrzeuges, den Schadenersatz sowie die ärztliche und psychologische Betreuung.
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
@@ -6206,7 +6205,7 @@ des Völkermordes nicht anwendbar.
 
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
 (AS 2000 2725 2729; BBl 1999 5327).
-Aufgehoben durch Art. 37 des Tierschutzgesetzes vom 9. März 1978 (SR 455).
+Aufgehoben durch Art. 37 des Tierschutzgesetzes vom 9. März 1978 [AS 1981 562].
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 15. Dez. 2000
 (AS 2000 2725 2729; BBl 1999 5327).
 Strafdrohungen neu umschrieben gemäss Ziff. II 1 Abs. 16 des BG vom 13. Dez. 2002,
@@ -6257,7 +6256,7 @@ werden.
 201
 
 SR 101
-SR 131.211/.235
+SR 131.211/131.235
 Ausdruck gemäss Ziff. II 1 Abs. 11 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007
 (AS 2006 3459 3535; BBl 1999 1979). Diese Änd. wurde im ganzen zweiten Buch
 berücksichtigt.
@@ -6447,7 +6446,7 @@ Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
 SR 101
-SR 131.211/.235
+SR 131.211/131.235
 
 Zweites Buch: Besondere Bestimmungen
 
@@ -8305,34 +8304,34 @@ Art. 355a306
 e. Zusammenarbeit mit Europol
 Datenaustausch
 
-1 Das
+1 Das Bundesamt für Polizei (fedpol) und der Dienst für Analyse und
 
-Bundesamt für Polizei kann dem Europäischen Polizeiamt
-(Europol) Personendaten, einschliesslich besonders schützenswerter
-Personendaten und Persönlichkeitsprofile, weitergeben.
-
+Prävention (DAP) können dem Europäischen Polizeiamt (Europol)
+Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, weitergeben.307
 2 Für die Weitergabe dieser Daten gelten insbesondere die Voraus-
 
 setzungen nach den Artikeln 3 und 10–13 des Abkommens vom
-24. September 2004307 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
+24. September 2004308 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
 3 Gleichzeitig mit der Weitergabe von Daten unterrichtet das Bundes-
 
 amt für Polizei Europol über die Zweckbestimmung der Daten sowie
 über alle Beschränkungen hinsichtlich ihrer Bearbeitung, die ihm
 selbst nach Massgabe der eidgenössischen oder der kantonalen Gesetzgebung auferlegt sind.
-Art. 355b308
+Art. 355b309
 Mandatserweiterung
 
 305
 306
 
 307
-308
 
+308
 309
 
+310
+
 Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3
-Absatz 3 des Abkommens vom 24. September 2004309 zwischen der
+Absatz 3 des Abkommens vom 24. September 2004310 zwischen der
 Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt
 Änderungen des Mandatsbereichs zu vereinbaren.
 
@@ -8341,6 +8340,9 @@ Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (SR 361).
 Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
 Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
 (AS 2006 1017 1018; BBl 2005 983).
+Fassung gemäss Ziff. I 3 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 SR 0.360.268.2
 Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
 Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
@@ -8353,12 +8355,12 @@ SR 0.360.268.2
 
 Schweizerisches Strafgesetzbuch
 
-Art. 355c310
+Art. 355c311
 f. Zusammenarbeit im Rahmen
 der SchengenAssoziierungsabkommen.
 Zuständigkeit
 
-Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Schengen-Assoziierungsabkommen311 nach Massgabe des
+Die Polizeiorgane des Bundes und der Kantone vollziehen die Bestimmungen der Schengen-Assoziierungsabkommen312 nach Massgabe des
 innerstaatlichen Rechts.
 
 Nationaler Teil
@@ -8367,7 +8369,7 @@ Informationssystems
 
 1 Das Bundesamt für Polizei errichtet und betreibt unter Mitwirkung
 
-Art. 355d312
+Art. 355d313
 anderer Behörden des Bundes und der Kantone den nationalen Teil des
 Schengener Informationssystems (N-SIS). Der N-SIS ist ein automatisiertes Datenverarbeitungssystem zur Speicherung internationaler
 Ausschreibungen und enthält Daten bezüglich gesuchter Personen,
@@ -8376,7 +8378,7 @@ Fahrzeuge und weiterer Sachen.
 
 Kantone bei der Erfüllung folgender gesetzlicher Aufgaben:
 
-310
+311
 
 a.
 
@@ -8391,9 +8393,8 @@ Anordnung und Kontrolle von Einreisesperren und Einreisebeschränkungen gegenüb
 
 Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung
 und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU
-über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008
-(SR 362).
-311 Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
+über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (SR 362).
+312 Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses
 Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 (SR 0.360.268.1); Abk. vom 28. April 2005 zwischen der Schweizerischen
@@ -8404,7 +8405,7 @@ Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die
 Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die
 Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.360.598.1).
-312 Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung
+313 Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung
 und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU
 über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (SR 362).
 
@@ -8414,7 +8415,7 @@ Drittes Buch: Einführung und Anwendung des Gesetzes
 
 311.0
 
-nes Staates sind, der durch eines der Schengen-Assoziierungsabkommen313 gebunden ist;
+nes Staates sind, der durch eines der Schengen-Assoziierungsabkommen314 gebunden ist;
 c.
 
 Ermittlung des Aufenthaltes vermisster Personen;
@@ -8443,7 +8444,7 @@ Fahndung nach abhanden gekommenen Fahrzeugen und weiteren Sachen.
 
 Ausschreibungen für die Eingabe in den N-SIS melden:
 
-313
+314
 
 a.
 
@@ -8582,13 +8583,13 @@ Drittes Buch: Einführung und Anwendung des Gesetzes
 
 8 Betreffend die Rechte nach Absatz 7 Buchstaben e und f bleiben
 
-Artikel 18 des Bundesgesetzes vom 21. März 1997314 über Massnahmen zur Wahrung der inneren Sicherheit und Artikel 14 des Bundesgesetzes vom 7. Oktober 1994315 über kriminalpolizeiliche Zentralstellen des Bundes vorbehalten.
-Art. 355e316
+Artikel 18 des Bundesgesetzes vom 21. März 1997315 über Massnahmen zur Wahrung der inneren Sicherheit und Artikel 14 des Bundesgesetzes vom 7. Oktober 1994316 über kriminalpolizeiliche Zentralstellen des Bundes vorbehalten.
+Art. 355e317
 SIRENE-Büro
 
 1 Das
 
-Bundesamt für Polizei führt eine zentrale Stelle (SIRENEBüro317), die für den N-SIS zuständig ist.
+Bundesamt für Polizei führt eine zentrale Stelle (SIRENEBüro318), die für den N-SIS zuständig ist.
 
 2 Das SIRENE-Büro ist Anlauf-, Koordinations- und Konsultations-
 
@@ -8628,17 +8629,16 @@ Behörde statt.
 2 Fernmeldetechnisch übertragene Haftbefehle sind sofort schriftlich
 
 zu bestätigen.
-314
 315
 316
+317
 
 SR 120
 SR 360
 Eingefügt durch Art. 3 Ziff. 4 des BB vom 17. Dez. 2004 über die Genehmigung
 und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU
-über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008
-(SR 362).
-317 Supplementary Information REquest at the National Entry
+über die Assoziierung an Schengen und an Dublin, in Kraft seit 1. Juni 2008 (SR 362).
+318 Supplementary Information REquest at the National Entry
 (Anträge auf Zusatzinformationen bei der nationalen Eingangsstelle).
 
 139
@@ -8658,7 +8658,7 @@ Unentgeltlichkeit 1 Die Rechtshilfe wird unentgeltlich geleistet. Immerhin sind 
 
 für wissenschaftliche oder technische Gutachten durch die ersuchende
 Behörde zu ersetzen.
-2 Artikel 27bis Absatz 1 des Bundesgesetzes vom 15. Juni 1934318 über
+2 Artikel 27bis Absatz 1 des Bundesgesetzes vom 15. Juni 1934319 über
 die Bundesstrafrechtspflege bleibt vorbehalten.
 3 Werden einer Partei Kosten auferlegt, so sind ihr im gleichen Masse
 
@@ -8688,13 +8688,13 @@ einen andern Kanton Folge zu leisten.
 
 5 An Personen, die in einem andern Kanton wohnen, können Entschei-
 
-de und Urteile sowie Strafbefehle und Strafmandate nach den Bestimmungen über Gerichtsurkunden in den gestützt auf Artikel 11 des Postgesetzes vom 30. April 1997319 erlassenen Allgemeinen Geschäftsbedingungen der Schweizerischen Post zur Briefpost320 zugestellt
+de und Urteile sowie Strafbefehle und Strafmandate nach den Bestimmungen über Gerichtsurkunden in den gestützt auf Artikel 11 des Postgesetzes vom 30. April 1997320 erlassenen Allgemeinen Geschäftsbedingungen der Schweizerischen Post zur Briefpost321 zugestellt
 werden, auch wenn eine ausdrückliche Annahmeerklärung des Angeschuldigten nötig ist, um das Strafverfahren ohne dessen Einvernahme
 oder ohne gerichtliche Beurteilung abzuschliessen. Die Unterzeich-
 
-318
 319
 320
+321
 
 140
 
@@ -8769,7 +8769,7 @@ Register getrennt bearbeitet.
 
 der Kantone bei der Erfüllung folgender Aufgaben:
 
-321
+322
 
 a.
 
@@ -8790,12 +8790,12 @@ zivile und militärische Sicherheitsprüfungen;
 e.
 
 Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländern nach dem Bundesgesetz vom 26. März
-1931321 über Aufenthalt und Niederlassung der Ausländer sowie der übrigen Ausweisungen und Landesverweisungen;
+1931322 über Aufenthalt und Niederlassung der Ausländer sowie der übrigen Ausweisungen und Landesverweisungen;
 
 f.
 
 Prüfung der Asylwürdigkeit nach dem Asylgesetz vom
-26. Juni 1998322;
+26. Juni 1998323;
 
 g.
 
@@ -8804,7 +8804,7 @@ Einbürgerungsverfahren;
 h.
 
 Erteilung und Entzug von Führer- oder Lernfahrausweisen
-nach dem Strassenverkehrsgesetz vom 19. Dezember 1958323;
+nach dem Strassenverkehrsgesetz vom 19. Dezember 1958324;
 
 i.
 
@@ -8813,7 +8813,7 @@ Durchführung des konsularischen Schutzes;
 j.
 
 statistische Bearbeitung nach dem Bundesstatistikgesetz vom
-9. Oktober 1992324;
+9. Oktober 1992325;
 
 k.
 
@@ -8826,9 +8826,9 @@ Verhängung oder Aufhebung vormundschaftlicher Massnahmen oder von Massnahmen de
 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005
 über die Ausländerinnen und Ausländer (SR 142.20).
-322 SR 142.31
-323 SR 741.01
-324 SR 431.01
+323 SR 142.31
+324 SR 741.01
+325 SR 431.01
 
 142
 
@@ -8866,17 +8866,17 @@ die Tatsachen, die eine Änderung erfolgter Eintragungen herbeiführen.
 verurteilt worden sind:
 a.
 
-zu einem Freiheitsentzug (Art. 25 JStG325); oder
+zu einem Freiheitsentzug (Art. 25 JStG326); oder
 
 b.
 
 zu einer Unterbringung in einer geschlossenen Einrichtung
-(Art. 15 Abs. 2 JStG).326
+(Art. 15 Abs. 2 JStG).327
 
 4 Im Register sind ebenfalls Personen aufgeführt, gegen die in der
 
 Schweiz Strafverfahren wegen Verbrechen und Vergehen hängig
-sind.327
+sind.328
 Art. 367
 Bearbeitung
 der Daten und
@@ -8917,13 +8917,13 @@ b.
 
 die Bundesanwaltschaft;
 
-325
 326
+327
 
 SR 311.1
 Eingefügt durch Art. 44 Ziff. 1 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit
 1. Jan. 2007 (SR 311.1).
-327 Ursprünglich Abs. 3.
+328 Ursprünglich Abs. 3.
 
 143
 
@@ -8937,12 +8937,12 @@ das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfah
 
 d.
 
-der Führungsstab der Armee328;
+der Führungsstab der Armee329;
 
-e.329 das Bundesamt für Migration;
+e.330 das Bundesamt für Migration;
 f.
 
-…330
+…331
 
 g.
 
@@ -8957,14 +8957,14 @@ i.
 die Bundesbehörden, die zuständig sind für die Durchführung
 von Personensicherheitsüberprüfungen im Sinne von Artikel 2
 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März
-1997331 über Massnahmen zur Wahrung der inneren Sicherheit;
+1997332 über Massnahmen zur Wahrung der inneren Sicherheit;
 
-j.332 die Vollzugsstelle für den Zivildienst.
+j.333 die Vollzugsstelle für den Zivildienst.
 3 Der
 
 Bundesrat kann, wenn es die Anzahl der Auskunftsersuchen
 rechtfertigt, nach Anhörung des Eidgenössischen Datenschutz- und
-Öffentlichkeitsbeauftragten333 bis zur Inkraftsetzung der Rechtsgrundlagen in einem formellen Gesetz die Einsichtsrechte nach Absatz 2 auf
+Öffentlichkeitsbeauftragten334 bis zur Inkraftsetzung der Rechtsgrundlagen in einem formellen Gesetz die Einsichtsrechte nach Absatz 2 auf
 weitere Justiz- und Verwaltungsbehörden des Bundes und der Kantone
 ausdehnen.
 
@@ -8976,14 +8976,14 @@ im Rahmen von hängigen Strafverfahren dürfen nur durch die Behörden nach Absa
 eine Koordinationsstelle.
 6 Der Bundesrat legt die Einzelheiten fest, insbesondere:
 
-328
 329
-
 330
 
 331
+
 332
 333
+334
 
 144
 
@@ -9068,7 +9068,7 @@ c.
 
 zehn Jahre bei Freiheitsstrafen unter einem Jahr;
 
-d.334 zehn Jahre bei Freiheitsentzug nach Artikel 25 JStG335.
+d.335 zehn Jahre bei Freiheitsentzug nach Artikel 25 JStG336.
 2 Die Fristen nach Absatz 1 verlängern sich um die Dauer einer bereits
 
 eingetragenen Freiheitsstrafe.
@@ -9087,14 +9087,14 @@ a.
 b.
 
 zehn Jahren bei geschlossener Unterbringung nach Artikel 15
-Absatz 2 des JStG.336
+Absatz 2 des JStG.337
 
-334
+335
 
 Eingefügt durch Art. 44 Ziff. 1 des Jugendstrafgesetzes vom 20. Juni 2003, in Kraft seit
 1. Jan. 2007 (SR 311.1).
-335 SR 311.1
-336 Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+336 SR 311.1
+337 Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 
 145
@@ -9103,12 +9103,12 @@ Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 468
 
 Schweizerisches Strafgesetzbuch
 
-4bis Urteile, die eine ambulante Behandlung nach Artikel 63 allein enthalten, werden von Amtes wegen nach zehn Jahren entfernt.337
+4bis Urteile, die eine ambulante Behandlung nach Artikel 63 allein enthalten, werden von Amtes wegen nach zehn Jahren entfernt.338
 4ter Urteile, die eine Massnahme nach den Artikeln 66–67b oder nach
 
-den Artikeln 48, 50 und 50a des Militärstrafgesetzes338 in der Fassung
-vom 21. März 2003339 allein enthalten, werden von Amtes wegen nach
-zehn Jahren entfernt.340
+den Artikeln 48, 50 und 50a des Militärstrafgesetzes339 in der Fassung
+vom 21. März 2003340 allein enthalten, werden von Amtes wegen nach
+zehn Jahren entfernt.341
 5 Die Fristen nach Absatz 4 verlängern sich um die Dauer einer Rest-
 
 strafe.
@@ -9123,7 +9123,7 @@ b.
 
 bei Urteilen nach den Absätzen 4 und 4bis: mit dem Tag, an
 dem die Massnahme aufgehoben wird oder der Betroffene
-endgültig aus der Massnahme entlassen ist.341
+endgültig aus der Massnahme entlassen ist.342
 
 7 Nach der Entfernung darf die Eintragung nicht mehr rekonstruierbar
 
@@ -9146,17 +9146,17 @@ Privatpersonen
 
 betreffenden schriftlichen Auszug aus dem Strafregister anfordern. In
 diesem erscheinen Urteile wegen Verbrechen und Vergehen; Urteile
-wegen Übertretungen erscheinen nur im Auszug, wenn ein Berufsverbot nach Artikel 67 verhängt wurde.342
+wegen Übertretungen erscheinen nur im Auszug, wenn ein Berufsverbot nach Artikel 67 verhängt wurde.343
 2 Urteile betreffend Jugendliche erscheinen im Strafregisterauszug nur,
 
 wenn diese als Erwachsene wegen weiterer Taten verurteilt wurden,
 die in den Strafregisterauszug aufzunehmen sind.
-337
 338
 339
 340
 341
 342
+343
 
 146
 
@@ -9181,7 +9181,7 @@ terauszug aufgenommen, wenn zwei Drittel der für die Entfernung
 nach Artikel 369 massgebenden Dauer abgelaufen sind.
 3bis Ein Urteil, das eine bedingte oder teilbedingte Strafe enthält,
 erscheint nicht mehr im Strafregisterauszug, wenn der Verurteilte sich
-bis zum Ablauf der Probezeit bewährt hat.343
+bis zum Ablauf der Probezeit bewährt hat.344
 4 Ein Urteil, das neben einer Strafe eine Massnahme oder eine Mass-
 
 nahme allein enthält, wird nicht mehr in den Strafregisterauszug aufgenommen, wenn die Hälfte der für die Entfernung nach Artikel 369
@@ -9210,7 +9210,7 @@ der Bundesstrafbehörden gegen Ersatz der Kosten zu vollziehen.
 Behörden erlassenen Strafentscheide und die Beschlüsse der Einstellungsbehörden gleichgestellt.
 3 Die Kantone gewährleisten einen einheitlichen Vollzug strafrecht-
 
-licher Sanktionen.344
+licher Sanktionen.345
 Art. 373
 2. Geldstrafen,
 Bussen, Kosten
@@ -9225,11 +9225,11 @@ Verfügungsrecht
 1 Über die auf Grund dieses Gesetzes verhängten Geldstrafen, Bussen
 
 und Einziehungen verfügen die Kantone.
-343
+344
 
 Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-344 Eingefügt durch Ziff. II 2 des BG vom 6. Okt. 2006 über die Neugestaltung des
+345 Eingefügt durch Ziff. II 2 des BG vom 6. Okt. 2006 über die Neugestaltung des
 Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft
 seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
@@ -9252,7 +9252,7 @@ bleibt vorbehalten.
 4 Vorbehalten
 
 sind die Bestimmungen des Bundesgesetzes vom
-19. März 2004345 über die Teilung eingezogener Vermögenswerte.346
+19. März 2004346 über die Teilung eingezogener Vermögenswerte.347
 
 Art. 375
 3. Gemeinnützige Arbeit
@@ -9314,8 +9314,8 @@ oder eine Aus- oder Weiterbildung erhalten.
 
 menvollzug vorgesehenen Einrichtungen.
 
-345
 346
+347
 
 148
 
@@ -9391,7 +9391,7 @@ der Verurteilten.
 
 Schweizerisches Strafgesetzbuch
 
-7a. Titel:347
+7a. Titel:348
 Haftung bei Aufhebung der lebenslänglichen Verwahrung
 Art. 380a
 1 Wird eine lebenslänglich verwahrte Person bedingt entlassen oder
@@ -9402,11 +9402,11 @@ Gemeinwesen für den daraus entstandenen Schaden.
 2 Für den Rückgriff auf den Täter und die Verjährung des Anspruchs
 
 auf Schadenersatz oder Genugtuung gelten die Bestimmungen des
-Obligationenrechts348 über die unerlaubten Handlungen.
+Obligationenrechts349 über die unerlaubten Handlungen.
 3 Für den Rückgriff auf die Mitglieder der anordnenden Behörde ist
 
 das kantonale Recht beziehungsweise das Verantwortlichkeitsgesetz
-vom 14. März 1958349 massgebend.
+vom 14. März 1958350 massgebend.
 
 Achter Titel:
 Begnadigung, Amnestie, Wiederaufnahme des Verfahrens
@@ -9433,18 +9433,18 @@ Begnadigungsgesuch
 
 lichen Vertreter und, mit Einwilligung des Verurteilten, von seinem
 Verteidiger oder von seinem Ehegatten, seiner eingetragenen Partnerin
-oder seinem eingetragenen Partner gestellt werden.350
+oder seinem eingetragenen Partner gestellt werden.351
 2 Bei politischen Verbrechen und Vergehen und bei Straftaten, die mit
 
 einem politischen Verbrechen oder Vergehen zusammenhängen, ist
 
-347
+348
 
 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem
 gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-348 SR 220
-349 SR 170.32
-350 Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+349 SR 220
+350 SR 170.32
+351 Fassung gemäss Anhang Ziff. 18 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (SR 211.231).
 
 150
@@ -9492,7 +9492,7 @@ zu Gunsten des Verurteilten zu gestatten.
 Neunter Titel:
 Präventionsmassnahmen, ergänzende Bestimmungen und
 allgemeine Übergangsbestimmungen
-Art. 386351
+Art. 386352
 1. Präventionsmassnahmen
 
 1 Der Bund kann Aufklärungs-, Erziehungs- und weitere Massnahmen
@@ -9504,7 +9504,7 @@ haben.
 3 Er kann sich an Organisationen beteiligen, welche Massnahmen im
 
 Sinne von Absatz 1 durchführen oder derartige Organisationen schaffen und unterstützen.
-351
+352
 
 In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723)
 
@@ -9554,7 +9554,7 @@ Bundesrat erlässt die für die Bildung der Eidgenössischen
 Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich
 verwahrter Straftäter (Art. 64c Abs. 1) notwendigen Bestimmungen
 über die Wahl der Kommissionsmitglieder und deren Entschädigung,
-über das Verfahren und die Organisation der Kommission.352
+über das Verfahren und die Organisation der Kommission.353
 2 Der Bundesrat kann über die Trennung der Anstalten des Kantons
 
 Tessin auf Antrag der zuständigen kantonalen Behörde besondere
@@ -9581,7 +9581,7 @@ Aufsicht der Kantone.
 
 Sanktionen und Vollzugsformen und den privat geführten Strafvollzug
 (Abs. 4) bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
-352
+353
 
 152
 
@@ -9658,8 +9658,8 @@ Dieses Gesetz tritt am 1. Januar 1942 in Kraft.
 
 Schweizerisches Strafgesetzbuch
 
-Schlussbestimmungen der Änderung vom 18. März 1971353
-Schlussbestimmungen der Änderung vom 13. Dezember 2002354
+Schlussbestimmungen der Änderung vom 18. März 1971354
+Schlussbestimmungen der Änderung vom 13. Dezember 2002355
 1. Vollzug von Strafen
 1 Artikel 46 ist auf den Widerruf des bedingten Strafvollzugs, der nach bisherigem
 
@@ -9667,14 +9667,14 @@ Recht angeordnet wurde, anwendbar. Das Gericht kann an Stelle der Freiheitsstraf
 eine Geldstrafe (Art. 34–36) oder gemeinnützige Arbeit (Art. 37–39) anordnen.
 2 Die nach bisherigem Recht ausgesprochenen Nebenstrafen Amtsunfähigkeit (alt-
 
-Art. 51355), Entziehung der elterlichen Gewalt und der Vormundschaft (altArt. 53356), Landesverweisung auf Grund eines Strafurteils (alt-Art. 55357), Wirtshausverbot (alt-Art. 56358) sind mit Inkrafttreten des neuen Rechts aufgehoben.
+Art. 51356), Entziehung der elterlichen Gewalt und der Vormundschaft (altArt. 53357), Landesverweisung auf Grund eines Strafurteils (alt-Art. 55358), Wirtshausverbot (alt-Art. 56359) sind mit Inkrafttreten des neuen Rechts aufgehoben.
 3 Die
 
 Bestimmungen des neuen Rechts über den Vollzug von Freiheitsstrafen
 (Art. 74–85, 91 und 92) sowie über die Bewährungshilfe, die Weisungen und die
 freiwillige soziale Betreuung (Art. 93–96) sind auch auf die Täter anwendbar, die
 nach bisherigem Recht verurteilt worden sind.
-2.359 Anordnung und Vollzug von Massnahmen
+2.360 Anordnung und Vollzug von Massnahmen
 
 1 Die Bestimmungen des neuen Rechts über die Massnahmen (Art. 56–65) und über
 
@@ -9689,7 +9689,7 @@ Ziffer 1 Absatz 2 des bisherigen Rechts möglich gewesen wäre.
 b.
 
 Die Einweisung junger Erwachsener in eine Arbeitserziehungsanstalt
-(Art. 100bis in der Fassung vom 18. März 1971360) und eine Massnahme für
+(Art. 100bis in der Fassung vom 18. März 1971361) und eine Massnahme für
 junge Erwachsene (Art. 61) dürfen nicht länger als vier Jahre dauern.
 
 2 Bis spätestens zwölf Monate nach Inkrafttreten des neuen Rechts überprüft das
@@ -9699,15 +9699,15 @@ bisherigen Rechts verwahrt sind, die Voraussetzungen für eine therapeutische
 Massnahme (Art. 59–61 oder 63) erfüllt sind. Trifft dies zu, so ordnet das Gericht die
 entsprechende Massnahme an; andernfalls wird die Verwahrung nach neuem Recht
 weitergeführt.
-353
-
 354
+
 355
 356
 357
 358
 359
 360
+361
 
 154
 
@@ -9738,7 +9738,7 @@ spätestens sechs Monate nach Inkrafttreten des neuen Rechts entfernt die
 zuständige Behörde von Amtes wegen Eintragungen betreffend:
 a.
 
-Erziehungsmassnahmen (Art. 91 in der Fassung vom 18. März 1971361),
+Erziehungsmassnahmen (Art. 91 in der Fassung vom 18. März 1971362),
 ausgenommen diejenigen, die gestützt auf Artikel 91 Ziffer 2 in der Fassung
 vom 18. März 1971 angeordnet wurden;
 
@@ -9749,24 +9749,24 @@ besondere Behandlung (Art. 92 in der Fassung vom 18. März 1971);
 c.
 
 die Verpflichtung zu einer Arbeitsleistung (Art. 95 in der Fassung vom
-18. März 1971).362
+18. März 1971).363
 
 3 Nach
 
 bisherigem Recht gelöschte Eintragungen erscheinen nicht mehr im
-Strafregisterauszug für Privatpersonen.363
+Strafregisterauszug für Privatpersonen.364
 4. Einrichtungen für den Massnahmenvollzug
 Die Kantone errichten bis spätestens zehn Jahre nach Inkrafttreten dieser
 Änderungen Einrichtungen für den Vollzug der Massnahmen nach den Artikeln 59
 Absatz 3 sowie 64 Absatz 3.
 
-361
 362
+363
 
 AS 1971 777
 Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-363 Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
+364 Eingefügt durch Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
 
 155
