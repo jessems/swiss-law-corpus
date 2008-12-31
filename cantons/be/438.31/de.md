@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.31"
 title: "Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/113131/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20928"
 format: "pdf"
 ---
@@ -340,23 +340,14 @@ Zuständigkeit
 Ausführungsbestimmungen.
 2 Sie bewilligt die Beiträge abschliessend, unabhängig von der Beitragshöhe.
 
-Art. 21
+Art. 21 [Fassung vom 10. 4. 2008]
 Rechtsmittel
-1 Gegen Verfügungen der zuständigen Stelle der Erziehungsdirektion kann Beschwerde bei der
-
-Erziehungsdirektion geführt werden. Diese entscheidet endgültig, soweit Beiträge für Härtefälle umstritten
-sind.
-2 Soweit die Erziehungsdirektion nicht endgültig entscheidet, steht gegen ihre Entscheide die
-
-Verwaltungsgerichtsbeschwerde offen.
-Art. 22
+Gegen Verfügungen der zuständigen Stelle der Erziehungsdirektion kann Beschwerde bei der
+Erziehungsdirektion geführt werden.
+Art. 22 [Fassung vom 10. 4. 2008]
 Verfahren
-1 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
-
-Verwaltungsrechtspflege (VRPG [BSG 155.21]). Vorbehalten bleibt Absatz 2
-2 Mit Verwaltungsgerichtsbeschwerde kann die Unangemessenheit einer Verfügung oder eines
-
-Entscheides nicht gerügt werden.
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 Art. 23
 Darlehensbewirtschaftung
 1 Der Kanton kann die Bewirtschaftung der Darlehen einer Bank oder Dritten übertragen.
@@ -442,7 +433,11 @@ Bern, 18. November 2004
 Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Staatsschreiber: Nuspliger
-RRB Nr. 773 vom 5. April 2006: Inkraftsetzung auf den 1. August 2006
+RRB Nr. 773 vom 5. April 2006:
+Inkraftsetzung auf den 1. August 2006
 Anhang
 18.11.2004 G
 BAG 06–41, in Kraft am 1. 8. 2006
+Änderungen
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
