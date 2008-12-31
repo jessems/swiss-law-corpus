@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/120970/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -3885,15 +3885,13 @@ X
 
 X
 
-6.3. Wasserwirtschaftsamt (WWA)
+6.3. Amt für Wasser und Abfall [Fassung
 
 X
 
-6.4. Amt für Gewässerschutz und
-Abfallwirtschaft (GSA)*
+vom 29. 10. 2008]
 
-X
-
+6.4. [Aufgehoben am 29. 10. 2008]
 6.5. Amt für Umweltkoordination und
 Energie (AUE)
 
@@ -3984,3 +3982,6 @@ Die Jahresgebühr 2007 der Gemeinden für den Zugriff auf das Grundstückdatenin
 GRUDIS berechnet sich nach dieser Änderung, sofern dies für die Gemeinde günstiger ist. Andernfalls
 berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
 dem Inkrafttreten dieser Änderung erteilt worden ist.
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
+Kraft am 1. 1. 2009

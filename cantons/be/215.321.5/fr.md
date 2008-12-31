@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/120970/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -345,7 +345,7 @@ la présidente: Zölch
 le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 14 février 2003
 Annexe 1 [Teneur du 20. 6. 2007]
-ad article 13
+à l'article 13
 Profils des utilisateurs de GRUDIS
 Droits:
 X = Droit de consultation
@@ -4007,7 +4007,7 @@ M
 –
 
 Annexe 2 [Teneur du 20. 6. 2007]
-ad article 13
+à l'article 13
 Attribution des profils
 Les autorités dont le nom est suivi d’un astérisque (*) peuvent importer intégralement des données.
 Profils
@@ -4111,8 +4111,8 @@ X
 
 X
 
-Direction de la police
-et des affaires
+3. Direction de la
+police et des affaires
 militaires (POM)
 3.1. Police cantonale
 (POCA)*
@@ -4164,16 +4164,12 @@ géographique (OIG)
 
 X
 
-6.3. Office de
-l’économie hydraulique
-(OEH)
+6.3. Office des eaux et
+des déchets (OED)*
+[Teneur du 29. 10. 2008]
 
-X
-
-6.4. Office de la
-protection des eaux et
-de la gestion des
-déchets (OPED)*
+6.4. ... [Abrogé le 29.
+10. 2008]
 
 X
 
@@ -4236,19 +4232,17 @@ conservatrices
 au registre des
 notaires du canton de
 Berne
+
+X
+
+X
+
 13. Centrales
 d’approvisionnement
 et centres
 d’élimination des
 déchets (énergie,
 eau)*
-
-X
-
-X
-
-X
-
 14. Tribunal
 administratif,
 tribunaux civils,
@@ -4264,6 +4258,13 @@ Commission
 cantonale des
 améliorations
 foncières
+
+X
+
+X
+
+X
+
 15. Institutions de
 prévoyance de droit
 public bernois
@@ -4271,10 +4272,6 @@ public bernois
 bernoise, Caisse
 d’assurance du corps
 enseignant bernois)
-
-X
-
-X
 
 X
 
@@ -4298,3 +4295,6 @@ L’émolument de 2007 dû par les communes pour l’accès à GRUDIS est calcul
 présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire,
 l’émolument de 2007 est déterminé conformément à l’ancien droit, pour autant que le droit d’accès ait été
 accordé à la commune avant l’entrée en vigueur de la présente modification.
+29.10.2008 O
+ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
+de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
