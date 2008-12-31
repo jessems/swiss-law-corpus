@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.2"
 title: "Taxtarif für die Fischerei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/70594/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/70595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13983"
 format: "pdf"
 ---
@@ -37,23 +37,25 @@ Bodensee-Obersee
 Angelfischereipatente
 
 111 6
-111
-111
-111
-111
-111
-112 7
 
 Uferpatent:
+
+111
+111
+111
+111
+111
+
 .1 für ein Kalenderjahr
 .2 für einen Monat
-.3 für zwei Wochen
-.4 für eine Woche
+.3 ...
+.4 ...
 .5 Jugendpatent für ein Kalenderjahr
+(10- bis 16-Jährige
 
-90.-45.-30.-20.-10.--
+112 7
 
-Bootspatent:
+Bootspatent (inklusive Ufer):
 
 112
 
@@ -65,11 +67,15 @@ Bootspatent:
 112
 
 .2 für einen Monat
-.3 für zwei Wochen
+.3 ...
 .4 für eine Woche
-.5 für einen Tag oder für ein Wochenende
+.5 Gastpatent für ein Kalenderjahr (nur Boot)
 
-180.90.-55.-35.-25.--
+90.-45.--
+
+20.--
+
+180.90.-30.-50.--
 
 12.8
 
@@ -99,9 +105,12 @@ St.Gallischer Rhein
 
 21
 22
+23
 
 Jahrespatent
 Patent für dreissig Tage
+Jugendpatent für ein Kalenderjahr
+(12- bis 16-Jährige)
 
 3 17
 
@@ -109,7 +118,7 @@ Zürichsee und Obersee
 
 122 11
 
-80.-40.--
+80.-40.-30.-
 
 31
 
@@ -184,8 +193,6 @@ Uferpatent für Jugendliche
 
 412 21
 
-10.--
-
 Uferpatent:
 
 412
@@ -227,6 +234,8 @@ je
 je
 40.-Kalenderjahr
 
+10.--
+
 50.-25.--
 
 120.60.--
@@ -253,33 +262,22 @@ Landgarn
 
 Klusgarn
 
-5 28
-
-Jugendgewässer
-
-5129
-
-Jugendpatent
-
 200.-
 
-10.--
-
-5230
-6 31
+6 28
 
 Zuschläge
-Personen mit Wohnsitz in einem anderen Kanton bezahlen
-die doppelte Taxe. Hält ihr Wohnsitzkanton Gegenrecht,
-so bezahlen sie die einfache Taxe. Personen mit Wohnsitz
-im Ausland bezahlen die dreifache Taxe.
+Personen mit Wohnsitz in einem anderen Kanton oder im
+Ausland bezahlen die doppelte Taxe. Hält ihr
+Wohnsitzkanton Gegenrecht, so bezahlen sie die einfache
+Taxe.
 
 II.
 1. Es werden aufgehoben:
 a) Art. 6 Abs. 1, Art. 7 Abs. 1 und die Ansätze gemäss Art. 16 Abs. 1 der
-Verordnung über die Fischerei vom 29. Dezember 1952 32;
+Verordnung über die Fischerei vom 29. Dezember 195229;
 b) Art. 15 und Art. 19bis Abs. 1 der Verordnung über die Fischerei im
-Bodensee vom 15. November 195533.
+Bodensee vom 15. November 195530.
 2. Dieser Taxtarif wird ab 1. Januar 1978 angewendet.
 
 1 nGS 12-73; nGS 21-32; nGS 26-144; nGS 30-102. In Vollzug ab 1. Januar
@@ -288,14 +286,15 @@ der V über die Fischerei im Bodensee-Obersee vom 27. März 1984, nGS 1948 (sGS 
 Nachtrag vom 18. November 1986, nGS 21-148; IV. Nachtrag vom 5.
 November 1991, nGS 26-143; Abschnitt II Ziff. 3 des IV. Nachtrags zur FV
 vom 29. August 1995, nGS 30-100 (sGS 854.11); V. Nachtrag vom
-4. Dezember 2001, nGS 37-16; VI. Nachtrag vom 12. August 2003, nGS 38112; VII. Nachtrag vom 11. Dezember 2007, nGS 43-41.
+4. Dezember 2001, nGS 37-16; VI. Nachtrag vom 12. August 2003, nGS 38112; VII. Nachtrag vom 11. Dezember 2007, nGS 43-41; Art. 32 der
+Fischereiverordnung vom 2. Dezember 2008, nGS 44-32 (sGS 854.11).
 2 Aufgehoben, nunmehr BG über die Fischerei vom 21. Juni 1991, SR
 923.0.
-3 sGS 854.1.
+3 Aufgehoben, nunmehr Fischereigesetz, nGS 44-31 (sGS 854.1).
 4 sGS 854.351.
 5 Geändert durch IV. Nachtrag zur FV.
-6 Geändert durch IV. Nachtrag zur FV.
-7 Geändert durch IV. Nachtrag zur FV.
+6 Geändert durch Fischereiverordnung.
+7 Geändert durch Fischereiverordnung
 8 Geändert durch Art. 24 der V über die Fischerei im Bodensee-Obersee.
 9 Fassung gemäss II. Nachtrag.
 10 Fassung gemäss IV. Nachtrag.
@@ -316,11 +315,6 @@ vom 29. August 1995, nGS 30-100 (sGS 854.11); V. Nachtrag vom
 25 Eingefügt durch IV. Nachtrag zur FV.
 26 Eingefügt durch IV. Nachtrag zur FV.
 27 Eingefügt durch IV. Nachtrag zur FV.
-28 Eingefügt durch II. Nachtrag.
-29 Eingefügt durch II. Nachtrag.
-30 Aufgehoben durch IV. Nachtrag zur FV.
-31 Als Nr. 5 eingefügt durch Nachtrag; zu Nr. 6 geworden durch II.
-Nachtrag.
-
-32 nGS 6, 145 (aufgehoben).
-33 bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (aufgehoben).
+28 Geändert durch Fischereiverordnung
+29 nGS 6, 145 (aufgehoben).
+30 bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (aufgehoben).
