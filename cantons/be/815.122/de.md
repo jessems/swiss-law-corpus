@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105047/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105061/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -471,27 +471,21 @@ Beschwerden:
 a Im allgemeinen
 1 Gegen Verfügungen der mit dem Vollzug dieser Verordnung betrauten Organe kann gemäss den
 
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] Beschwerde geführt werden.
-2 Die Bestimmungen über die Gemeindebeschwerde, den Beschwerdeweg nach der Schulgesetzgebung
+Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
+[Fassung vom 29. 10. 2008] Beschwerde geführt werden.
+2 Die Bestimmungen über den Beschwerdeweg nach der Schulgesetzgebung sowie über die Anfechtung
 
-sowie über die Anfechtung von Massnahmen der Vormundschaftsbehörden bleiben vorbehalten.
+von Massnahmen der Vormundschaftsbehörden bleiben vorbehalten. [Fassung vom 29. 10. 2008]
 Art. 49 [Fassung vom 2. 12. 1992]
 b Bei Absonderungen
 Gegen Verfügungen des Kantonsarztamtes über Absonderungen kann innert 30 Tagen direkt beim
 Präsidenten der verwaltungsrechtlichen Abteilung oder der Abteilung für französischsprachige Geschäfte
 des Verwaltungsgerichts Beschwerde geführt werden.
 Art. 50
-Klagen
-1 Die Zuständigkeit zur Beurteilung vermögensrechtlicher Ansprüche gegen Gemeinden und den Kanton
-
-richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
-2 Handeln mit dem Vollzug dieser Verordnung betraute Beamte widerrechtlich, so richtet sich das
-
-Verfahren nach den Bestimmungen über die vermögensrechtliche Verantwortlichkeit der Staats- und
-Gemeindebeamten.
-
+... [Aufgehoben am 29. 10. 2008]
 VI. Schlussbestimmungen
 Art. 51
+
 Änderung von Erlassen
 Es werden folgende Erlasse geändert:
 1. Verordnung vom 6. September 1972 über den schulärztlichen Dienst [Aufgehoben durch V vom 3.
@@ -530,3 +524,5 @@ BAG 06–116, in Kraft am 1. 1. 2007
 II.
 Die Regierungsratsbeschlüsse Nr.1618 vom 24. Mai 1978 und Nr. 0541 vom 4. Februar 1987 werden
 aufgehoben.
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
