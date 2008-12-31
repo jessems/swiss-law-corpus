@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/104721/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -316,20 +316,13 @@ am 4. 7.
 
 * Hauptstrassen, die mit
 Kantonsstrassen
-Bundeshilfe ausgebaut werden Erlass der kantonalen
-(Art. 12 Treibstoffzollgesetz, SR Überbauungsordnung
-725.116.2)
-(Strassenbaugesetz, BSG
-732.11, und Baugesetz, BSG
-721.0)
-
-Regierungsrat; bei
-kleinen Strassenbauten
-i. S. v. Artikel 33 Absatz
-3 des
-Strassenbaugesetzes:
 Bau-, Verkehrs- und
-Energiedirektion
+Bundeshilfe ausgebaut werden Erlass des Strassenplans (Art. Energiedirektion
+(Art. 12 Treibstoffzollgesetz, SR 29 Strassengesetz, BSG
+[Fassung vom 29. 10.
+725.116.2)
+732.11) [Fassung vom 29. 10. 2008]
+2008]
 
 11.3
 
@@ -338,15 +331,15 @@ Hauptverkehrsstrassen (HLS
 und HVS)
 
 Gemeindestrassen
-Genehmigung der
-kommunalen
-Überbauungsordnung
-(Strassenbaugesetz, BSG
-732.11, und Baugesetz, BSG
-721.0)
-
 Justiz-, Gemeinde- und
+Genehmigung der
 Kirchendirektion
+kommunalen
+Überbauungsordnung (Art. 43
+Strassengesetz, BSG 732.11,
+und Art. 88 ff. Baugesetz, BSG
+721.0) [Fassung vom 29. 10.
+2008]
 
 11.4
 
@@ -1021,10 +1014,10 @@ am 4. 7.
 2001]
 
 Anhang II
+16.5.1990 V
 
 Baubewilligungsbehörde
 
-16.5.1990 V
 1990/274, in Kraft am 1. 9. 1990
 Änderungen
 24.3.1993 V
@@ -1051,3 +1044,5 @@ BAG 04–26, in Kraft am 1. 7. 2004
 Kraft am 1. 1. 2006
 27.8.2008 V
 Kantonale Gewässerschutzverordnung, BAG 08–95 (II.), in Kraft am 1. 11. 2008
+29.10.2008 V
+Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
