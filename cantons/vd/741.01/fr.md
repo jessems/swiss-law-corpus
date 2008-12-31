@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "741.01"
 title: "LOI sur la circulation routière"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108810/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20467"
 format: "pdf"
 ---
 
-Adopté le 25.11.1974, entrée en vigueur le 01.01.1976 - Etat au 01.01.2007 (en vigueur)
+Adopté le 25.11.1974, entrée en vigueur le 01.01.1976 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la circulation routière
@@ -25,39 +25,68 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Art. 1
+
 Champ d'application
+
 1
-La présente loi régit l'application dans le canton de Vaud des lois fédérales sur la circulation routière (LCR) Aet sur les
-amendes d'ordre infligées aux usagers de la route (LAO) B, ainsi que de leurs dispositions d'exécution C.
+
+A
+
+La présente loi régit l'application dans le canton de Vaud des lois fédérales sur la circulation routière (LCR) et sur les
+B
+C
+amendes d'ordre infligées aux usagers de la route (LAO) , ainsi que de leurs dispositions d'exécution .
 
 Chapitre I
+Art. 2
+1
 
 Autorités administratives
+Conseil d'Etat
 
-Art. 2
-Conseil d'Etat 5
-1
+5
+
 Le Conseil d'Etat:
-1. donne au Conseil fédéral les préavis que cette autorité requiert, le cas échéant après avoir consulté les
+ donne au Conseil fédéral les préavis que cette autorité requiert, le cas échéant après avoir consulté les
 communes ou certaines d'entre elles, si l'objet les intéresse;
-2. arrête le tarif des émoluments administratifs dus en matière de circulation routière A;
-3. peut instituer le contrôle des cycles et celui des cyclistes dont les aptitudes suscitent des doutes;
-4. peut interdire le trafic des véhicules lourds les jours fériés légaux au sens de la loi d'application de la législation
-fédérale sur le travail B;
-5. peut édicter des prescriptions complémentaires sur la circulation routière au sens de l'article 106 LCR C;
-6. désigne les communes dont le corps de police est autorisé à exercer la police de la circulation et définit les
+A
+ arrête le tarif des émoluments administratifs dus en matière de circulation routière ;
+ peut instituer le contrôle des cycles et celui des cyclistes dont les aptitudes suscitent des doutes;
+ peut interdire le trafic des véhicules lourds les jours fériés légaux au sens de la loi d'application de la législation
+B
+fédérale sur le travail ;
+C
+ peut édicter des prescriptions complémentaires sur la circulation routière au sens de l'article 106 LCR ;
+ désigne les communes dont le corps de police est autorisé à exercer la police de la circulation et définit les
 compétences de ces corps en matière de constatation et de dénonciation des infractions aux règles fédérales ou
-cantonales de circulation routière D; il tient compte de l'importance et de l'organisation de ces corps de police,
+D
+cantonales de circulation routière ; il tient compte de l'importance et de l'organisation de ces corps de police,
 ainsi que de la formation et des aptitudes de leurs agents.
+
 Art. 3
-Département de la justice, de la police et des affaires militaires
+
+Département en charge de la circulation routière
+
+10
+
 1
-Le Département de la justice, de la police et des affaires militaires Aest l'autorité cantonale chargée de l'exécution des
-prescriptions en matière de circulation routière, sauf disposition contraire de la loi ou de ses arrêtés d'exécution B.
+
+A
+
+Le département en charge de la circulation routière (ci-après :le département) est l’autorité cantonale chargée de
+l’exécution des prescriptions fédérales en matière de circulation routière, sauf disposition contraire de la présente loi ou de
+ses dispositions d’exécution.
 Art. 4
-Département des travaux publics 7
 1
-Le Département des travaux publics Aest compétent en matière de signalisation routière.
+
+Département en charge des routes
+
+7, 10
+
+A
+
+Le département en charge des routes est compétent en matière de signalisation routière.
+
 2
 
 Pour la signalisation à l'intérieur des localités, il peut déléguer sa compétence aux municipalités ou à certaines d'entre
@@ -65,238 +94,339 @@ elles; il peut limiter cette délégation à certaines catégories de signaux ou
 l'absence d'une telle délégation, la municipalité est préalablement consultée.
 3
 
-La législation relative à la publicité sur les routes, autoroutes et semi-autoroutes et à leurs abords est réservée B.
-
 Art. 5
-Département de l'agriculture, de l'industrie et du commerce
 1
-Le Département de l'agriculture, de l'industrie et du commerce Aest chargé de l'application des règles fédérales sur la durée
-du travail et du repos des conducteurs professionnels de véhicules automobiles B.
+
+B
+
+La législation relative à la publicité sur les routes, autoroutes et semi-autoroutes et à leurs abords est réservée .
+Département en charge de la protection des travailleurs
+
+10
+
+A
+
+Le département en charge de la protection des travailleurs est chargé de l'application des règles fédérales sur la durée du
+B
+travail et du repos des conducteurs professionnels de véhicules automobiles .
 2
 
 Avec l'accord du Conseil d'Etat, il peut déléguer sa compétence à l'autorité communale, dans le cadre des dispositions du
 droit fédéral.
-Art. 6
-Commission consultative de circulation
-1
-La Commission consultative de circulation est nommée par le Conseil d'Etat ; elle est composée de représentants du
-Département de la justice, de la police et des affaires militaires Aet du Département des travaux publics B; elle comprend
-des personnes étrangères à l'administration cantonale.
-2
-
-Elle donne son préavis :
-1.
-2.
-
-sur les projets du Département des travaux publics fixant la vitesse maximale autorisée des véhicules ;
-sur les objets que lui soumet le Conseil d'Etat ou un département.
 
 741.01
-Art. 7 1, 4, 5
 
 L. circulation routière
 
-…
+Art. 6
+
+Commission consultative de circulation
+
+10
+
+1
+
+La Commission consultative de circulation est nommée par le Conseil d'Etat ; elle est composée de représentants du
+A
+département et du département en charge des routes elle comprend des personnes étrangères à l'administration cantonale.
+2
+
+Elle donne son préavis :
+
+
+
+Art. 7
+
+sur les projets du département en charge des routes fixant la vitesse maximale autorisée des véhicules ;
+sur les objets que lui soumet le Conseil d'Etat ou un département.
+
+1, 4, 5
 
 Art. 8
+
+…
 Autorités communales
+
 1
+
 Outre les pouvoirs qui leur sont délégués en vertu de la présente loi, les communes sont compétentes pour réglementer le
 service des taxis.
 2
 
 Les communes sont également l'autorité compétente au sens de l'article 20, alinéas 1 et 2, de l'ordonnance sur les règles de
-la circulation routière (OCR) A.
-Art. 9 5
+A
+la circulation routière (OCR) .
+Art. 9
+
+5
+
+Art. 10
 
 …
-
-Art. 10 5
+5
 
 …
 
 Chapitre II
+Art. 11
 
 Constatation et dénonciation des infractions
-
-Art. 11
 Agents de la police cantonale
+
 1
+
 Les agents de la police cantonale sont compétents pour constater sur tout le territoire cantonal et dénoncer à l'autorité de
 répression prévue au chapitre suivant et à l'autorité administrative toutes les infractions aux dispositions de droit fédéral ou
 cantonal en matière de circulation routière.
 Art. 12
+
 Agents des polices municipales
+
 1
+
 Les compétences des agents des polices municipales autorisées à exercer la police de la circulation pour constater et
 dénoncer à l'autorité compétente les infractions aux règles fédérales ou cantonales de circulation routière sont fixées dans
-l'arrêté édicté par le Conseil d'Etat en vertu de l'article 2, chiffre 7 A.
+A
+l'arrêté édicté par le Conseil d'Etat en vertu de l'article 2, chiffre 7 .
 2
 
 Elles ne peuvent s'étendre aux infractions commises sur les autoroutes ou les semi-autoroutes.
 
 Chapitre III
+Art. 13
 
 Autorités de répression
 
-Art. 13
 Dispositions générales
+
 1
+
 Les infractions aux dispositions de droit fédéral ou cantonal en matière de circulation routière sont réprimées, selon leur
 nature ou leur gravité, par les autorités municipale, préfectorale ou judiciaire dans les limites de leur compétence.
 2
 
-Sauf disposition contraire, la loi sur les sentences municipales A, la loi sur les contraventions B, la loi sur la juridiction
-pénale des mineurs Cou le Code de procédure pénale Dsont applicables.
-Autorité municipale 7
-a) Compétence générale
-1
-L'autorité municipale est compétente pour réprimer les contraventions commises à l'intérieur des localités:
-1. à l'obligation ou à l'interdiction que comporte un signal de prescription ou une marque, excepté le signal de
-limitation de vitesse et la ligne de sécurité;
-2. aux articles 18 à 20 et 41, alinéa 1 bis, OCR A.
+Sauf disposition contraire, la loi sur les sentences municipales, la loi sur les contraventions, la loi sur la juridiction pénale
+des mineurs ou le Code de procédure pénale sont applicables.
 Art. 14
+1
 
-b) Extension de la compétence municipale 7
+L'autorité municipale est compétente pour réprimer les contraventions commises à l'intérieur des localités:
+ à l'obligation ou à l'interdiction que comporte un signal de prescription ou une marque, excepté le signal de
+limitation de vitesse et la ligne de sécurité;
+A
+ aux articles 18 à 20 et 41, alinéa 1 bis, OCR .
+
 Art. 15
 1
+
+7
+
+Autorité municipale
+a) Compétence générale
+
+b) Extension de la compétence municipale
+
+7
+
 Dans la mesure où la police municipale est habilitée à constater et dénoncer l'infraction, l'autorité municipale est
 compétente pour réprimer par voie d'amende d'ordre perçue par les agents qu'elle désigne ou par voie de sentence
 municipale les contraventions mentionnées dans l'annexe I de l'ordonnance sur les amendes d'ordre infligées aux usagers de
-la route (OAO) A.
+A
+la route (OAO) .
+
+741.01
+
+Circulation routière en général
 2
 
 Lorsque l'une des infractions mentionnées à l'alinéa précédent est constatée par un agent de la police cantonale, elle sera
 réprimée par l'autorité préfectorale.
 c) Exclusion de la compétence municipale
+
 Art. 16
 1
+
 La répression des contraventions relevées à la charge de personnes impliquées dans un accident ou qui ont été commises
 sur une autoroute ou une semi-autoroute n'est pas de la compétence municipale.
-d) Montant maximum de l'amende 2, 8
+d) Montant maximum de l'amende
+
 Art. 17
 1
-En dérogation à la loi sur les sentences municipales A, l'autorité municipale peut prononcer contre chaque contrevenant,
+
+2, 8
+A
+
+En dérogation à la loi sur les sentences municipales , l'autorité municipale peut prononcer contre chaque contrevenant,
 même en l'absence de récidive, une amende de 1'000 francs au maximum.
 2
 
 L'autorité municipale doit se dessaisir en faveur de l'autorité préfectorale ou judiciaire si l'infraction commise lui paraît
 devoir entraîner une peine excédant sa compétence.
 Art. 18
-Préfet 8
+
+Préfet
+
+8
+
 1
+
 Sous réserve des attributions de l'autorité municipale, le préfet est compétent pour réprimer les contraventions et les délits
 lorsqu'une peine d'amende paraît suffisante.
-
-Circulation routière en général
 2
-
-741.01
 
 S'il estime une peine d'amende insuffisante, il transmet le dossier directement à l'autorité judiciaire compétente.
 
 Art. 19
-Autorité judiciaire 8, 9
+
+Autorité judiciaire
+
+8, 9
+
 1
+
 L'autorité judiciaire est compétente lorsque l'infraction constitue un délit et paraît devoir entraîner une peine pécuniaire
 supérieure à 90 jours-amende.
 2
 
 En règle générale, le juge instructeur instruit l'enquête en la forme sommaire prévue par les articles 254 à 259 du Code de
-procédure pénale A.
+procédure pénale.
 3
 
 Si le juge instructeur estime, avant toute opération, que les délits commis justifient une peine pécuniaire inférieure à 90
 jours-amende, il transmet le dossier directement au préfet qui a alors l'obligation de statuer.
 
 Chapitre IV
+Art. 20
 
 Règles diverses
 
-Art. 20
 Prise de sang et examen médical
+
 1
-La prise de sang et l'examen médical complémentaire prévus par la LCR Aet l'arrêté du Conseil fédéral sur la constatation
-de l'ébriété des usagers de la route Bsont ordonnés par le juge instructeur ou par la police judiciaire conformément aux
-articles 165 et 233 du Code de procédure pénale C.
-Art. 20a 2, 7
+
+La prise de sang et l'examen médical complémentaire prévus par la LCR et l'arrêté du Conseil fédéral sur la constatation
+de l'ébriété des usagers de la route sont ordonnés par le juge instructeur ou par la police judiciaire conformément aux
+articles 165 et 233 du Code de procédure pénale.
+Art. 20a
+
+2, 7
+
 1
 
 En cas d'infraction à la loi sur la circulation routière, le détenteur d'un véhicule est tenu d'indiquer à la police qui a conduit
-ou à qui il a été confié. Les règles particulières aux témoins, au sens des articles 193 à 197 du CPP A, sont applicables par
+ou à qui il a été confié. Les règles particulières aux témoins, au sens des articles 193 à 197 du CPP, sont applicables par
 analogie.
 Art. 21
 
-Droit d'être entendu (art. 23 LCR)
-a) Retrait de permis ou interdiction de conduire
+Retrait de permis, interdiction et avertissement
+
+10, 11
+
 1
-Lorsque le Département de la justice, de la police et des affaires militaires Aenvisage de prononcer à l'égard d'un
-conducteur une mesure de retrait de permis ou d'interdiction de conduire, il en avise l'intéressé en lui donnant un délai
-raisonnable pour consulter le dossier et se déterminer oralement ou par écrit.
-b) Avertissement
-Art. 22
-1
-Le Département de la justice, de la police et des affaires militaires An'est pas tenu d'appliquer l'article qui précède lorsqu'il
-n'envisage de prononcer qu'une mesure d'avertissement en lieu et place d'un retrait de permis ou d'une interdiction de
-conduire.
+
+Lorsque le département envisage de prononcer à l’égard d’un conducteur une mesure de retrait de permis, d’interdiction
+de conduire ou un avertissement, il en avise l’intéressé en lui donnant un délai raisonnable pour consulter le dossier et se
+déterminer oralement ou par écrit.
 2
 
-La décision d'avertissement prise sans avis préalable peut être frappée d'opposition dans les dix jours dès sa
-communication.
-3
+A
 
-En cas d'opposition, le département procède conformément à l'article 21 et prend ensuite une nouvelle décision
-susceptible de recours.
-Art. 23
-Décisions des autorités administratives
-1
-Les décisions d'espèces prises par une autorité administrative en application de la présente loi et de ses dispositions
-d'exécution doivent être motivées et indiquer les modalités, le délai et l'autorité de recours ordinaire ou d'opposition.
-2
-
-L'autorité administrative peut renoncer à appliquer l'alinéa précédent si elle fait entièrement droit aux conclusions de
-toutes les parties.
-Amende d'ordre 7
-a) Application de la procédure
-1
-La procédure d'amende d'ordre prévue par la LAO Aet l'OAO Best applicable :
-Art. 24
-
-1.
-2.
-
-par les agents en uniforme de la police cantonale, sur tout le territoire cantonal ;
-par les agents en uniforme des polices municipales autorisés à exercer la police de la circulation
-(articles 2 chiffre 7, 12 et 15).
-2
-En ce qui concerne les contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités, la
-procédure d'amende d'ordre peut être appliquée par des employés des polices municipales dépourvus d'uniforme, désignés
-par les autorités communales au bénéfice de l'extension mentionnée à l'article 15; ces employés doivent être munis d'un
-signe distinctif attestant de leur qualité (casquette, brassard, etc.) et être porteurs de leur carte de légitimation.
-b) Répartition des amendes d'ordre; dénonciation 7
-Art. 25
-1
-Le produit des amendes d'ordre perçues sur place ou payées dans le délai de réflexion prévu par la LAO Areste acquis à la
-corporation publique dont dépend l'agent qui a constaté l'infraction.
-2
-
-A défaut de paiement sur place ou dans le délai de réflexion, l'infraction est dénoncée à l'autorité compétente au sens des
-articles 14 à 18 ci-dessus. L'amende est alors acquise à la corporation publique dont relève cette autorité.
+La décision rendue par le département peut faire l'objet d'une réclamation. La loi sur la procédure administrative est
+applicable.
 
 741.01
 
 L. circulation routière
 
-Art. 26
-Enlèvement des véhicules stationnés illicitement
+3
+
+…
+
+4
+
+…
+
+5
+
+…
+
+6
+
+…
+
+7
+
+…
+
+Art. 22
+Art. 23
+
+10
+
+…
+
+10
+
+…
+7
+
+Art. 24
 1
+
+Amende d'ordre
+a) Application de la procédure
+A
+
+B
+
+La procédure d'amende d'ordre prévue par la LAO et l'OAO est applicable :
+
+
+
+par les agents en uniforme de la police cantonale, sur tout le territoire cantonal ;
+par les agents en uniforme des polices municipales autorisés à exercer la police de la circulation
+(articles 2 chiffre 7, 12 et 15).
+
+2
+
+En ce qui concerne les contraventions aux règles de stationnement des véhicules commises à l'intérieur des localités, la
+procédure d'amende d'ordre peut être appliquée par des employés des polices municipales dépourvus d'uniforme, désignés
+par les autorités communales au bénéfice de l'extension mentionnée à l'article 15; ces employés doivent être munis d'un
+signe distinctif attestant de leur qualité (casquette, brassard, etc.) et être porteurs de leur carte de légitimation.
+b) Répartition des amendes d'ordre; dénonciation
+
+Art. 25
+
+7
+
+1
+
+A
+
+Le produit des amendes d'ordre perçues sur place ou payées dans le délai de réflexion prévu par la LAO reste acquis à la
+corporation publique dont dépend l'agent qui a constaté l'infraction.
+2
+
+A défaut de paiement sur place ou dans le délai de réflexion, l'infraction est dénoncée à l'autorité compétente au sens des
+articles 14 à 18 ci-dessus. L'amende est alors acquise à la corporation publique dont relève cette autorité.
+Art. 26
+
+Enlèvement des véhicules stationnés illicitement
+
+1
+
 Tout véhicule dont l'arrêt ou le stationnement est contraire aux prescriptions, qui gêne la circulation, la met en danger, ou
 qui occupe indûment une place peut être, si le conducteur ne peut être atteint ou s'il refuse d'obtempérer aux injonctions de
 la police, des voyers ou des cantonniers, déplacé par ceux-ci, sous la responsabilité et aux frais du conducteur ou du
 détenteur du véhicule.
 Art. 26a
-Fourrière, garde et élimination des véhicules 3
+
+Fourrière, garde et élimination des véhicules
+
+3
+
 1
+
 Le détenteur du véhicule gardé en fourrière est sommé par écrit de venir le retirer dans les trente jours et informé que,
 passé ce délai, l'administration peut faire vendre le véhicule aux enchères. Si le détenteur est inconnu ou ne peut être atteint,
 cette sommation intervient par voie de publication dans la Feuille des avis officiels.
@@ -305,41 +435,51 @@ cette sommation intervient par voie de publication dans la Feuille des avis offi
 Le droit à la restitution du produit de la vente, sous déduction des frais, s'éteint cinq ans après communication ou
 publication de la sommation.
 Art. 27
+
 Communication des décisions et jugements
+
+10
+
 1
+
 Dans les limites arrêtées par le Conseil d'Etat, les autorités de répression mentionnées au chapitre III envoient au
-Département de la justice, de la police et des affaires militaires Aune copie de leurs décisions et jugements rendus en
-application de la loi sur la circulation routière, de la présente loi ou de leurs dispositions d'exécution.
+département une copie de leurs décisions et jugements rendus en application de la loi sur la circulation routière, de la
+présente loi ou de leurs dispositions d'exécution.
 
 Chapitre V
+Art. 28
 
 Dispositions finales
+Dispositions complémentaires
 
-Art. 28
-Dispositions complémentaires 6
+6, 10
+
 1
-Le Conseil d'Etat fixe par voie d'arrêté les dispositions d'exécution ou de droit transitoire Anécessaires à l'application de la
-présente loi notamment :
-–
-–
 
+A
+
+Le Conseil d'Etat fixe par voie d'arrêté les dispositions d'exécution ou de droit transitoire nécessaires à l'application de la
+présente loi notamment :
 la composition et la procédure de la Commission consultative de circulation ;
-les communications des autorités de répression au Département de la justice, de la police et des affaires
-militaires.
+les communications des autorités de répression au département.
+
+Circulation routière en général
 
 Art. 29
 1
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Entrée en vigueur: 01.01.1976
+Entrée en vigueur : 01.01.1976
+
+741.01
 
 Tableau des modifications ( LVCR )
 
 741.01
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur la circulation routière (LVCR)
 du 25.11.1974
@@ -415,7 +555,7 @@ Etat
 Modification
 Introduction
 
-historique article
+historique
 
 ev le 03.02.1984
 
@@ -449,8 +589,8 @@ En vigueur le
 Etat
 Introduction
 
-historique article
-historique article
+historique
+historique
 
 ev le 29.07.1986
 
@@ -483,7 +623,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 ev le 01.01.1990
 
@@ -524,7 +664,7 @@ Abrogation
 Abrogation
 Abrogation
 
-historique article
+historique
 
 ev le 01.07.1991
 
@@ -560,10 +700,10 @@ bloc le 27.02.1991
 
 Alinéa(s)
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.07.1991
 
@@ -579,7 +719,7 @@ modif. en
 
 (RA/FAO 1994 195)
 
-historique article
+historique
 
 ev le 01.09.1994
 
@@ -625,12 +765,12 @@ modif. en
 
 (RA/FAO 1999 106)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.10.1999
 
@@ -668,9 +808,9 @@ modif. en
 
 (RA/FAO 25.07.2006)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.2007
 
@@ -699,7 +839,7 @@ Modification
 
 (RA/FAO 20.05.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -747,18 +887,22 @@ Abrogation
 Modification
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -770,16 +914,66 @@ Alinéa(s)
 2
 3-7
 
+741.01-12
+
 En vigueur le
-Inconnue
-Inconnue
+
+modif. en
 
 Etat
 Modification
 Abrogation
 
-historique article
-historique article
+(RA/FAO 16.06.2009)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+13
+13
+17
+18
+18
+19
+20
+20a
+
+1
+2
+1
+2
+
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 741.01
 
@@ -791,76 +985,47 @@ lien vers acte en vigueur
 
 Loi sur la circulation routière (LVCR)
 du 25.11.1974
-Art. 1
-
-lien vers article
-
+Art. 1 lien vers article
 Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
 Comm. B : Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
 Comm. C : Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11) et ordonnance du
 04.03.1996 sur les amendes d'ordre (RS 741.031)
 
-Art. 2
-
-lien vers article
-
+Art. 2 lien vers article
 Comm. A : Règlement du 07.07.2004 sur les émoluments perçus par le Service des automobiles et de la
 navigation ( RSV 741.15.1)
 Comm. B : Actuellement loi du 05.07.2005 sur l'emploi ( RSV 822.11)
 Comm. C : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-Comm. D : Règlement du 09.08.2006 désignant et colloquant les communes autorisées à exercer la police de
+Comm. D : Règlement du 04.02.2009 désignant et colloquant les communes autorisées à exercer la police de
 la circulation ( RSV 741.21.1)
 
-Art. 3
+Art. 3 lien vers article
+Comm. A : Actuellement Département des infrastructures
 
-lien vers article
-
-Comm. A : Actuellement Département de la sécurité et de l'environnement
-Comm. B : Règlement du 02.11.1977 d'application de la loi vaudoise du 25.11.1974 sur la circulation routière
-( RSV 741.01.1)
-
-Art. 4
-
-lien vers article
-
+Art. 4 lien vers article
 Comm. A : Actuellement Département des infrastructures
 Comm. B : Voir art. 6 loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), art. 53 loi fédérale du
 08.03.1960 sur les routes nationales (RS 725.11) ainsi que loi du 06.12.1988 sur les procédés de
 réclame ( RSV 943.11) et règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les
 procédés de réclame ( RSV 943.11.1)
 
-Art. 5
-
-lien vers article
-
+Art. 5 lien vers article
 Comm. A : Actuellement Département de l'économie
 Comm. B : Ordonnance du 19.06.1995 sur la durée du travail et du repos des conducteurs professionnels de
 véhicules automobiles (RS 822.221) et ordonnance du 06.05.1981 sur la durée du travail et du
-repos des conducteurs professionnels de véhicules légers aﬀectés au transport de personnes et
-de voitures de tourisme lourdes (RS 822.222)
+repos des conducteurs professionnels de véhicules légers aﬀectés au transport de personnes et de
+voitures de tourisme lourdes (RS 822.222)
 
-Art. 6
+Art. 6 lien vers article
+Comm. A : Actuellement Département des infrastructures
 
-lien vers article
-
-Comm. A : Actuellement Département de la sécurité et de l'environnement
-Comm. B : Actuellement Département des infrastructures
-
-Art. 8
-
-lien vers article
-
+Art. 8 lien vers article
 Comm. A : Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
 
 Art. 12 lien vers article
-Comm. A : Règlement du 09.08.2006 désignant et colloquant les communes autorisées à exercer la police de
-la circulation ( RSV 741.21.1)
 
-Art. 13 lien vers article
-Comm. A : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15)
-Comm. B : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
-Comm. C : Loi du 31.10.2006 sur la juridiction pénale des mineurs ( RSV 312.05)
-Comm. D : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Règlement du 04.02.2009 désignant et colloquant les communes autorisées à exercer la police de
+la circulation ( RSV 741.21.1)
 
 Art. 14 lien vers article
 Comm. A : Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
@@ -871,34 +1036,15 @@ Comm. A : Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
 Art. 17 lien vers article
 Comm. A : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15)
 
-Art. 19 lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 20 lien vers article
-Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-Comm. B : Abrogé par ordonnance du 27.10.1976 réglant l'admission des personnes et des véhicules à la
-circulation routière (RS 741.51)
-Comm. C : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 20a lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
 Art. 21 lien vers article
-Comm. A : Actuellement Département de la sécurité et de l'environnement
-
-Art. 22 lien vers article
-Comm. A : Actuellement Département de la sécurité et de l'environnement
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 24 lien vers article
 Comm. A : Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
 Comm. B : Ordonnance du 04.03.1996 sur les amendes d'ordre (RS 741.031)
 
 Art. 25 lien vers article
-
 Comm. A : Loi fédérale du 24.06.1970 sur les amendes d'ordre (RS 741.03)
-
-Art. 27 lien vers article
-Comm. A : Actuellement Département de la sécurité et de l'environnement
 
 Art. 28 lien vers article
 Comm. A : Voir règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière ( RSV
