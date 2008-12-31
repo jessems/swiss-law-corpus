@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.100"
 title: "Gesetz über Wildschutz, Vogelschutz und Jagd"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/3595/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1073"
 format: "pdf"
 ---
@@ -697,9 +697,9 @@ Jagdgesetz
 
 § 51
 1
-Auf Vorschlag der Interessiertenkreise bestellen für je vier Jahre die Bezirksjagdzuständige Regierungsdirektion 1) eine Jagdkommission pro Bezirk und kommissionen;
-kantonale Jagdder Regierungsrat eine kantonale Jagdkommission als Beschwerdeinstanz, kommission
-die endgültig entscheidet.
+Auf Vorschlag der Interessiertenkreise bestellen für je vier Jahre das Bezirksjagdzuständige Departement eine Jagdkommission pro Bezirk und der Regie- kommissionen;
+kantonale Jagdkommission
+rungsrat eine kantonale Jagdkommission als Beschwerdeinstanz. 1)
 2
 In jeder Kommission sind die Einwohnergemeinden mit Land- und
 Forstwirtschaft, die Jagdpächter und der Staat vertreten.
@@ -708,18 +708,14 @@ Der Regierungsrat erlässt die erforderlichen Verfahrensvorschriften.
 § 52
 1
 Gegen alle das Jagdwesen betreffenden Verfügungen von Bezirksämtern Rechtsmittel
-oder Gemeinderäten kann, soweit nicht der Zivilrichter zuständig ist,
-innert 20 Tagen seit Zustellung des Entscheides oder Kenntnisnahme
-hievon bei der zuständigen Regierungsdirektion 2), gegebenenfalls zuhanden des Regierungsrates, Beschwerde geführt werden.
+oder Gemeinderäten kann innert 30 Tagen seit Zustellung des Entscheids
+beim Regierungsrat Beschwerde geführt werden. 2)
 2
 Ebenso kann wegen der Art der Ausübung des Jagdrechts durch die
 Jagdberechtigten Beschwerde geführt werden.
 3
-Der Weiterzug von Verfügungen der für das Jagdwesen zuständigen
-Regierungsdirektion 3) oder des Regierungsrates nach den geltenden
-Bestimmungen bleibt vorbehalten.
+… 3)
 § 53
-1
 Im Einvernehmen mit den Gemeindebehörden stellen die Jagdpächter für Jagdaufseher;
 jedes Revier mindestens einen Jagdaufseher an und entschädigen diesen Jagdpolizeiorgan
 e
@@ -729,6 +725,7 @@ Die Jagdaufseher werden als Organe der Jagdpolizei in Pflicht genommen und erhal
 3
 Der Kanton sorgt für eine angemessene Aus- und Weiterbildung der
 Jagdpolizeiorgane.
+1
 
 VII. Abschnitt
 
@@ -739,9 +736,16 @@ Wer vorsätzlich und unbegründet den Wildbestand gefährdet oder Straftatbestä
 nach kantonalem
 beunruhigt oder den Jagdbetrieb stört,
 Recht
-1) Heute: Departement
-2) Heute: Departement
-3) Heute: Departement
+1) Fassung gemäss Ziff. II./31. des Gesetzes über die Verwaltungsrechtspflege
+
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 374).
+2) Fassung gemäss Ziff. II./31. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 374).
+3) Aufgehoben durch Ziff. II./31. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 374).
 
 13
 
