@@ -1,278 +1,376 @@
 ---
 jurisdiction: "BL"
 number: "111.11"
-title: "Reglement über Niederlassung und Aufenthalt"
+title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/13328/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
 
-111.11
-
-2
-
-111.11
-
-Reglement
-über Niederlassung und Aufenthalt
-
-1.
-
-Vom 30. Oktober 1973
-
-2.
-
-GS 25.303
-
-3.
-
-für das Niederlassungsregister
-a. die in § 2 des Gesetzes aufgeführten Schriften und Ausweise
-b. die Mitteilungen des Zivilstandsamtes und der Vormundschaftsbehörde
-gemäss § 11 Absätze 1 und 5
-für das Aufenthalterregister
-a. die in § 8 des Gesetzes aufgeführten Schriften und Ausweise
-b. die Mitteilungen des Zivilstandsamtes und der Vormundschaftsbehörde
-gemäss § 11 Absätze 1 und 5
-für das Gemeindebürgerregister
-a. das Familienregister
-b. der Heimatschein
-c. die Mitteilungen des Zivilstandsamtes und der Vormundschaftsbehörde
-gemäss § 11 Absätze 1 und 5.
+> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 1
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 22 des Gesetzes vom 20. März 1972 über Niederlassung und Aufenthalt1 (im folgenden Gesetz genannt), beschliesst:
-1.
+Erlasstitel
 
-Register
+Anmeldungs- und Registerverordnung (ARV)
+
+Anmeldungs- und Registerverordnung (ARV)
+
+SGS-Nr.
+
+111.11
+
+GS-Nr.
+
+36.0976
+
+Erlass-Datum
+
+17. März 2009
+
+In Kraft seit
+
+1. Januar 2009 (rw)
+
+Inkrafttreten der
+letzten Änderung
+
+--
+
+111.11
+
+Vom 17. März 2009
+
+GS 36.0976
+
+Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+A.
+
+Allgemeine Bestimmungen
 
 §1
-1
-In jeder Gemeinde ist ein Register über die Niederlassungs- und die Aufenthaltsbewilligung sowie über die in der Gemeinde wohnhaften Gemeindebürger zu
-führen. Die kantonale Drucksachen- und Materialverwaltung liefert die Registerbücher zum Selbstkostenpreis.
-2
-Anstelle von Registerbüchern kann ein zweckentsprechendes Kartensystem
-verwendet werden. Beim Kartensystem darf auf den einzelnen Karten nur eine
-Familie aufgeführt werden.
-3
-Die Führung der Register in anderer Form bedarf der Zustimmung der Direktion
-des Innern.
+Regelungsbereich
+Diese Verordnung vollzieht das Anmeldungs- und Registergesetz vom 19. Juni
+2008 1 (ARG).
 §2
-Die Führung der Niederlassungs-, der Aufenthalter- und der Gemeindebürgerregister obliegt dem Gemeindeschreiber bzw. der Gemeindeverwaltung.
+Zuständige Stelle (Art. 9 RHG)
+Das Statistische Amt ist die gemäss Artikel 9 des Registerharmonisierungsgesetzes 2 (RHG) zuständige Stelle.
 §3
-Die Register enthalten alle Personen, die in der Gemeinde gesetzlichen Wohnsitz haben oder mit Heimatausweis in der Gemeinde wohnen.
+
+Erhebung der Daten der Eltern und der Kinder
+(§ 2 Abs. 3 Buchst. a ARG)
+1
+Die Gemeindeverwaltung erhebt die Daten der Eltern und der Kinder nur bei der
+Anmeldung.
+2
+Sie kann dabei auf die Erhebung des Geburtsdatums verzichten.
 §4
-Als Grundlage für die Führung der Register haben zu dienen:
+Familienrechtliche Beziehungen (§ 2 Abs. 3 Buchst. b ARG)
+Als familienrechtliche Beziehungen zu den Personen im selben Haushalt gelten:
+a. Ehe,
+b. eingetragene Partnerschaft,
+c. elterliche Sorge,
+d. Kindsverhältnis,
+e. Pflegekindsverhältnis.
 
 1
+2
 
-SGS 111
+GS 36.752, SGS 211
+SR 431.02
 
-78 - 1.1.2007
+83 - 1.9.2009
+
+2
+B.
+
+111.11
+Meldungen
 
 §5
-Die einzelnen Register enthalten folgende Angaben:
-1. das Niederlassungsregister
-a. die Ordnungsnummer
-b.1 den Familiennamen, den Ledignamen und die Vornamen aller Familienmitglieder
-c. das Geburtsdatum
-d. den Beruf und den Arbeitgeber
-e. den Heimatort und den Heimatkanton
-f. den Zivilstand sowie Vormundschaft bzw. Beiratschaft
-g. die Konfession
-h. die Art der hinterlegten Ausweisschriften und deren Gültigkeitsdauer
-i. die Wohnadresse und den Logisgeber
-k. das Datum des Zuzugs in die Gemeinde und der frühere Wohnort
-l. das Datum der Erteilung der Niederlassungsbewilligung und deren Gültigkeitsdauer
-m. das Datum des Wegzugs
-n.2 den Grund der Streichung oder Austragung (Verheiratung, Eintragung der
-Partnerschaft, Tod, Scheidung, Auflösung der eingetragenen Partnerschaft, Namensänderung, Wegzug mit Angabe des neuen Wohnortes)
-2. das Aufenthalterregister
-a. sinngemäss die Angaben für das Niederlassungsregister gemäss Ziffer 1
-Buchstaben a–k und m
+
+Abstimmung der An- und Abmeldungsverfügungen
+(§ 6 Abs. 1 ARG)
 1
+Ist gegenüber einer Person die An- oder die Abmeldung zu verfügen, stimmen
+die Zu- und die W egzugsgemeinde ihre Verfügungen inhaltlich und zeitlich aufeinander ab.
 2
-
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-
-111.11
-
-4
-
-111.11
-
-b. das Datum der Erteilung der Aufenthaltsbewilligung und deren Gültigkeitsdauer
-c.1 den Grund der Streichung oder Austragung (Verheiratung, Eintragung der
-Partnerschaft, Tod, Scheidung, Auflösung der eingetragenen Partnerschaft, Namensänderung, Erteilung der Niederlassungsbewilligung,
-Wegzug mit Angabe des neuen Wohnortes)
-das Gemeindebürgerregister
-sinngemäss die Angaben für das Niederlassungs- und das Aufenthalterregister.
-
-d.
-e.
-
-das Geburtsdatum des Inhabers
-die Angaben über die hinterlegten Ausweisschriften und deren Gültigkeitsdauer
-das Datum der Erteilung der Aufenthaltsbewilligung
-das Datum des Ablaufs der Aufenthaltsbewilligung.
-
-3
-
-3.
-
-f.
-g.
-
+Können sich die Zu- und die W egzugsgemeinde nicht einigen, entscheidet der
+Regierungsrat.
 §6
-Die Eintragungen in den Registern sind, soweit dies nicht bereits erfolgt ist,
-gemäss § 5 zu ergänzen.
-
-§9
-1
-Die Aufenthaltsbewilligung wird auf die mutmassliche Dauer des Aufenthaltes
-ausgestellt. Sie ist in der Regel in eine Niederlassungsbewilligung umzuwandeln,
-wenn der Aufenthalt dauernden Charakter angenommen hat.
+Heimatscheine
+Die Gemeindeverwaltung bewahrt hinterlegte Heimatscheine bis auf weiteres
+auf.
 2
-Hinterlegte befristete Ausweisschriften sind, sofern der Aufenthalt bei Ablauf
-der Bewilligung andauert, vom Aufenthalter rechtzeitig zur Erneuerung durch das
-ausstellende Amt anzufordern.
+Sie gibt den Heimatschein der betroffenen Person auf Verlangen heraus.
 
-2.
-
-3.
-
-Bewilligungen
+1
 
 §7
-Die Niederlassungsbewilligung hat mindestens zu enthalten:
-a. die Ordnungsnummer
-b. den Heimatort und den Heimatkanton
-c.2 den Familiennamen, den Ledignamen und die Vornamen aller Familienmitglieder
-d. das Geburtsdatum des Inhabers
-e. die Wohnadresse
-f. die Angaben über die hinterlegten Ausweisschriften und deren Gültigkeitsdauer
-g. das Datum der Erstellung der Niederlassungsbewilligung
-h. das Datum des Ablaufs der Niederlassungsbewilligung.
-§8
-Die Aufenthaltsbewilligung hat mindestens zu enthalten:
-a. die Ordnungsnummer
-b. den Heimatort und den Heimatkanton
-c.3 den Familiennamen, den Ledignamen und die Vornamen aller Familienmitglieder
-
+Adressnachtragsmeldungen (§ 8 ARG)
 1
-2
+Die Gemeindeverwaltung bietet Adressnachtragsmeldungen an folgende kantonalen Verwaltungsstellen an:
+a. Grundbuchamt,
+b. Handelsregisteramt.
+
 3
-
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-
-78 - 1.1.2007
-
-Meldepflicht
-
-§ 10
-Kinder von Niedergelassenen, Aufenthaltern und Gemeindebürgern, die deren
-Wohnsitz verlassen, haben sich selbst oder durch den Inhaber der elterlichen
-Gewalt beim Gemeindeschreiber bzw. bei der Gemeindeverwaltung abzumelden.
-Kehren sie zu ihren Eltern zurück, so haben sie ihre Ausweisschriften innert 14
-Tagen bei der Gemeindekanzlei zu hinterlegen.
-§ 11
-Die Zivilstandsbeamten sind verpflichtet, der Gemeindekanzlei wöchentlich
-folgende Mitteilungen zukommen zu lassen:
-1. die Angaben über die eigenen Beurkundungen in den Geburts-, Todes-,
-Ehe- und Legitimationsregistern des Zivilstandskreises
-2. die ihnen gemäss den Artikeln 120–133 der eidgenössischen Verordnung
-vom 1. Juni 1953 über das Zivilstandswesen zukommenden Mitteilungen.
-
-1
-
-2
-
-Von der Meldepflicht sind die Zivilstandsbeamten befreit, wenn sie selbst
-Gemeindeschreiber sind oder wenn dem Gemeindeschreiber als Führer des
-Familienregisterdoppels die genannten Unterlagen sonst zukommen.
-3
-Die Originale der in Absatz 1 Ziffer 2 genannten Mitteilungen sind, soweit sie
-nicht Gemeindebürger am Wohnort betreffen, nach dem Eintragen in die Eingangskontrolle an die Gemeindekanzlei weiterzuleiten.
-4
-Die übrigen Mitteilungen an die Gemeindekanzlei erfolgen wie die Mitteilungen
-an die Führer der Familienregisterdoppel.
-5
-Die Vormundschaftsbehörden sind verpflichtet, die Errichtung und Aufhebung
 
 111.11
 
-6
+§9
 
-von Vormundschaften und Beiratschaften der Gemeindekanzlei zu melden.
-6
-Die Angaben und Mitteilungen gemäss den Absätzen 1 und 5 sind spätestens
-innert 8 Tagen in das Niederlassungs-, Aufenthalter- bzw. Gemeindebürgerregister einzutragen.
+Datenmeldungen für den erstmaligen Datenbestand
+(§ 23 Abs. 2 ARG)
+1
+Die Einwohnergemeinden melden für den erstmaligen Datenbestand des
+kantonalen Personenregisters bis spätestens zum 15. April 2010 alle per 31.
+März 2010 aktualisierten Daten des Einwohnerregisters. Bei den Personen mit
+Aufenthalt in Kollektivhaushalten gemäss Artikel 2 Buchstabe a Ziffern 5 und 6
+der Registerharmonisierungsverordnung1 (RHV) melden sie lediglich die Daten
+zu den Merkmalen gemäss Artikel 6 Buchstaben a, c, d, e, f, g, h, j, k, m, p und
+q RHG 2 .
+2
+Die Grundbuchämter melden für den erstmaligen Datenbestand des kantonalen
+Personenregisters bis spätestens zum 15. April 2010 alle per 31. März 2010
+aktualisierten Daten gemäss § 10 Absätze 2 und 3 ARG 3 .
+3
+Die Direktion regelt den Vollzug.
+§ 10
+
+Datenmeldungen bei Personen mit Grundeigentum im Kanton
+(§ 11 Abs. 2 ARG)
+Die Daten gemäss § 10 Absätze 2 und 3 ARG 4 werden durch folgende Stellen an
+das kantonale Personenregister gemeldet:
+a. durch die Grundbuchämter bei Eigentumsübertragungen,
+b. durch die Grundbuchämter, die Steuerverwaltung und die Einwohnergemeinden in den übrigen Fällen.
 
 2
 
+Die Sicherheitsdirektion stellt den Gemeindeverwaltungen Formulare für die
+Adressnachtragsmeldungen zur Verfügung.
+
+C.
+
+Kantonales Personenregister
+
+§8
+Register (§ 9 Abs. 1 ARG)
+1
+Das kantonale Personenregister enthält den erstmaligen Datenbestand per 31.
+März 2010 sowie alle nachfolgend aktualisierten Daten.
+2
+Es wird von der Finanz- und Kirchendirektion (kurz: Direktion) betrieben. Diese
+richtet dazu eine Fachstelle beim Statistischen Amt ein.
+3
+Die Fachstelle
+a. sorgt für konsistente Daten,
+b. ordnet den kantonalen Personenidentifikator zu,
+c. protokolliert die Abfragen,
+d. kontrolliert die Einhaltung der Abfrageberechtigungen durch Stichproben.
+
+§ 11
+Datenübermittlung (§ 11 Abs. 3 ARG)
+Die Datenübermittlungen an das kantonale Personenregister sowie des kantonalen Personenregisters erfolgen über Sedex gemäss Artikel 2 Buchstabe b
+RHV 5 .
+§ 12
+
+Abfrageberechtigungen der kantonalen Stellen
+(§ 14 Abs. 3 ARG)
+Der Regierungsrat bestimmt im Anhang zu gegebenem Zeitpunkt die abfrageberechtigten Untereinheiten der kantonalen Stellen und legt die Merkmale fest, die
+diese abfragen dürfen.
+§ 13
+
+Abfrageberechtigungen der Einwohnergemeinden
+(§ 14 Abs. 3 ARG)
+1
+Der Regierungsrat bestimmt im Anhang zu gegebenem Zeitpunkt die Aufgabenbereiche der Verwaltungen der Einwohnergemeinden, die zur Abfrage von Daten
+1
+2
+3
+4
 5
 
-Die Statthalter sind verpflichtet, bei ihren jährlichen Inspektionen der Gemeindeverwaltungen auf die geordnete Führung der Register sowie auf die Aufbewahrung der Heimatausweise und der zivilstandsamtlichen Mitteilungen zu achten.
+SR 431.021
+SR 431.02
+GS 36.752, SGS 111
+GS 36.752, SGS 111
+SR 431.021
 
-8.
-4.
+83 - 1.9.2009
+
+4
+
+111.11
+
+ausserkommunaler Personen berechtigt sind, und legt die Merkmale fest, die sie
+abfragen dürfen.
+2
+Die Gemeindeverwalterin oder der Gemeindeverwalter
+a. meldet der Fachstelle schriftlich die abfrageberechtigten Personen der einzelnen Aufgabenbereiche,
+b. nimmt die Meldung gemäss Buchstabe a unverzüglich nach Erteilung oder
+nach Entzug der Abfrageberechtigung vor,
+c. beaufsichtigt die Abfragen der Mitarbeiterinnen und Mitarbeiter,
+d. gibt der Fachstelle auf Anfrage Auskunft über alle erfolgten Abfragen,
+e. vollzieht gegebenenfalls deren Anweisungen.
+§ 14
+Abfrageverbot
+Daten zu Personen mit Aufenthalt in Kollektivhaushalten gemäss Artikel 2 Buchstabe a Ziffern 5 und 6 RHV 1 dürfen in keinem Falle abgefragt werden.
+§ 15
+Datenschutz- und -sicherheitskonzept (§ 16 Abs. 2 ARG)
+1
+Das Datenschutz- und -sicherheitskonzept für den Betrieb des kantonalen
+Personenregisters zeigt die konkreten rechtlichen, technischen und organisatorischen Schutz- und Sicherheitsaspekte und -massnahmen auf.
+2
+Es zeigt insbesondere auf,
+a. alle massgebenden Rechtsgrundlagen für die Datenbearbeitung und für das
+Abrufverfahren;
+b. wie technisch und organisatorisch sichergestellt ist, dass die Rechte der
+betroffenen Personen, insbesondere das Recht auf Auskunft und Einsicht,
+der Anspruch auf Berichtigung sowie das Recht auf Sperrung der Datenbekanntgabe gewährleistet sind;
+c. wie technisch und organisatorisch sichergestellt ist, dass die Datenbearbeitungen rechtmässig und verhältnismässig erfolgen und durch Kontrollmassnahmen überprüfbar sind;
+d. wie technisch und organisatorisch sichergestellt ist, dass die aufgenommenen Daten in Bestand und Qualität langfristig erhalten bleiben;
+e. wie die Verantwortlichkeiten für den Datenschutz und die Datensicherheit
+unter der Direktion und der Fachstelle sowie unter den Datenlieferanten und
+den Datenbezügern geregelt sind.
+3
+
+111.11
+
+a. die Einrichtung und die W artung der Gemeindeschnittstellen zu Sedex,
+b. die Einrichtung und der Betrieb der Übermittlungsleitungen.
+
+D.
 
 Schlussbestimmungen
 
-Aufbewahrung der Belege
-
-§ 12
-1
-Die Ausweisschriften sind von der Gemeindekanzlei sorgfältig aufzubewahren,
-ebenso in separater Mappe die Mitteilungen der Zivilstandsämter und der Vormundschaftsbehörden.
+§ 17
+Änderung der Verordnung über die politischen Rechte
+Die Verordnung vom 17. Dezember 19911 zum Gesetz über die politischen Rechte wird wie folgt geändert: ...2
+§ 18
+Änderung der Datenschutzverordnung
+Die Verordnung vom 13. August 1991 3 zum Datenschutzgesetz wird wie folgt
+geändert: ...4
+§ 20
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a. das Reglement vom 30. Oktober 1973 5 über Niederlassung und Aufenthalt,
+b. die Verordnung vom 8. Juni 1976 6 über Gebühren für Niederlassung und
+Aufenthalt.
+§ 20
+Inkrafttreten, Kenntnisgabe
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2009 in Kraft.
 2
-Die hinterlegten Ausweisschriften sind den Inhabern beim Wegzug (ausgenommen beim Wegzug ins Ausland) auszuhändigen, bei deren Ableben jedoch
-der Heimatgemeinde unter Angabe des Zustellungsgrundes zu übersenden.
-Beim Wegzug in das Ausland sind die Schriften bei der Heimatgemeinde zu
-deponieren.
+Sie ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
 
-5.
+1
+
+Es ist permanent auf dem aktuellen Stand zu halten.
+
+§ 16
+Kosten (§ 17 Abs. 2 ARG)
+Die vom Kanton zu tragenden Kosten der Datenübermittlung umfassen:
+
+1
+
+5
+
+SR 431.021
+
+1
+2
+3
+4
+5
+6
+
+GS 30.773, SGS 120.11
+GS 36.980
+GS 30.634, SGS 162.11
+GS 36.980
+GS 25.303, SGS 111.11
+GS 26.111, SGS 111.12
+
+83 - 1.9.2009
+
+6
 
 111.11
 
-§ 16
-Dieses Reglement tritt am 1. November 1973 in Kraft.
+Anhang I
+Auszüge aus dem Bundesrecht
+Bundesgesetz vom 23. Juni 2006 1 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG):
+Art. 3 Begriffe
+In diesem Gesetz bedeuten:
+a. Einwohnerregister: manuell oder elektronisch durch den Kanton oder die
+Gemeinde geführtes Register, in dem alle Personen erfasst sind, die sich im
+Kanton oder in der Gemeinde niedergelassen haben oder aufhalten;
+b. Niederlassungsgemeinde: Gemeinde, in der sich eine Person in der Absicht
+dauernden Verbleibens aufhält, um dort den Mittelpunkt ihres Lebens zu
+begründen, welcher für Dritte erkennbar sein muss; eine Person wird in
+derjenigen Gemeinde als niedergelassen betrachtet, in der sie das erforderliche Dokument hinterlegt hat, und kann nur eine Niederlassungsgemeinde
+haben;
+c. Aufenthaltsgemeinde: Gemeinde, in der sich eine Person zu einem bestimmten Zweck ohne Absicht dauernden Verbleibens mindestens während dreier
+aufeinanderfolgender Monate oder dreier Monate innerhalb eines Jahres
+aufhält; der Aufenthalt zum Zweck des Besuchs einer Lehranstalt oder Schule und die Unterbringung einer Person in einer Erziehungs-, Versorgungs-,
+Heil- oder Strafanstalt begründen eine Aufenthaltsgemeinde;
+d. Haushalt: Einheit aller Bewohnerinnen und Bewohner, die in der gleichen
+W ohnung leben;
+Art. 6 Minimaler Inhalt
+Die Einwohnerregister enthalten von jeder Person, die sich niedergelassen hat
+oder aufhält, mindestens die Daten zu den folgenden Identifikatoren und Merkmalen:
+a. Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 1946 2 über die Alters- und Hinterlassenenversicherung (AHVG);
+b. Gemeindenummer des Bundesamtes und amtlicher Gemeindename;
+c. Gebäudeidentifikator nach dem eidgenössischen Gebäude- und W ohnungsregister (GW R) des Bundesamtes;
+d. W ohnungsidentifikator nach dem GW R, Haushaltszugehörigkeit und Haushaltsart;
+
+1
 2
-Gleichzeitig wird der Regierungsratsbeschluss vom 24. April 1931 betreffend die
-Führung der Niederlassungs-, der Aufenthalter- und der Ortsbürgerkontrolle1
-aufgehoben.
+
+SR 431.02
+SR 831.10
+
+7
+
+111.11
+
+e. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten
+Namen einer Person;
+f. alle Vornamen in der richtigen Reihenfolge;
+g. W ohnadresse und Zustelladresse einschliesslich Postleitzahl und Ort;
+h. Geburtsdatum und Geburtsort;
+i. Heimatorte bei Schweizerinnen und Schweizern;
+j. Geschlecht;
+k. Zivilstand;
+l. Zugehörigkeit zu einer öffentlich-rechtlich oder auf andere W eise vom Kanton
+anerkannten Religionsgemeinschaft;
+m. Staatsangehörigkeit;
+n. bei Ausländerinnen und Ausländern die Art des Ausweises;
+o. Niederlassung oder Aufenthalt in der Gemeinde;
+p. Niederlassungsgemeinde oder Aufenthaltsgemeinde;
+q. bei Zuzug: Datum und Herkunftsgemeinde beziehungsweise Herkunftsstaat;
+r. bei W egzug: Datum und Zielgemeinde beziehungsweise Zielstaat;
+s. bei Umzug in der Gemeinde: Datum;
+t. Stimm- und W ahlrecht auf Bundes-, Kantons- und Gemeindeebene;
+u. Todesdatum.
+
+Registerharmonisierungsverordnung vom 21. November 2007 1 (RHV):
+Art. 2 Begriffe
+In dieser Verordnung bedeuten:
+a. Kollektivhaushalte:
+1. Alters- und Pflegeheime,
+2. W ohn- und Erziehungsheime für Kinder und Jugendliche,
+3. Internate und Studentenwohnheime,
+4. Institutionen für Behinderte,
+5. Spitäler, Heilstätten und ähnliche Institutionen im Gesundheitsbereich,
+6. Institutionen des Straf- und Massnahmenvollzugs,
+7. Gemeinschaftsunterkünfte für Asylsuchende,
+8. Klöster und andere Unterkünfte religiöser Vereinigungen.
 
 1
 
-Geschäftsdomizil
+SR 431.021
 
-§ 13
-In jeder Gemeinde soll ein Verzeichnis der gemäss § 21 des Gesetzes angemeldeten Geschäftsdomizile mit Namen und Adresse der Inhaber geführt werden.
-
-6.
-
-Verweisung
-
-§ 14
-Wer trotz der gemäss § 18 des Gesetzes ausgefällten Busse seiner Meldepflicht
-nicht nachkommt, wird nach Ablauf einer kurzen Nachfrist aus der Gemeinde
-verwiesen. Notfalls kann dazu die Hilfe der Kantonspolizei in Anspruch genommen werden.
-
-7.
-
-Aufsicht
-
-§ 15
-1
-Die unmittelbare Aufsicht über die Führung der Niederlassungs-, der Aufenthalter- und der Gemeindebürgerregister übt der Gemeinderat aus.
-1
-
-78 - 1.1.2007
-
-GS 17.485
+83 - 1.9.2009
