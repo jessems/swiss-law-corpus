@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20080901-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale
 741.01
 
 (LCStr)
-del 19 dicembre 1958 (Stato 1° settembre 2008)
+del 19 dicembre 1958 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 34ter, 37bis, 64 e 64bis della Costituzione federale1;2
@@ -254,7 +254,7 @@ paggiamento dei veicoli a motore e dei loro rimorchi.
 4
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 
 741.01
 
@@ -519,9 +519,9 @@ Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 200
 Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005
 (RU 2002 2767, 2004 2849; FF 1999 3837).
 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 (RU 1991 71 77; FF 1986 III 185).
 
@@ -887,8 +887,8 @@ atamente considerate le conseguenze, per la persona interessata, del
 divieto di condurre pronunciato all’estero. La durata minima della
 revoca può essere ridotta. Per le persone che non figurano nel registro
 delle misure amministrative (art. 104b), la durata della revoca non può
-eccedere la durata del divieto di condurre pronunciato all'estero nel
-luogo dell'infrazione.
+eccedere la durata del divieto di condurre pronunciato all’estero nel
+luogo dell’infrazione.
 Art. 16d45
 Revoca della
 licenza di
@@ -1027,7 +1027,7 @@ Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005
 (RU 2002 2767, 2004 2849; FF 1999 3837).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Nuovo testo giusta il n. I della LF del 19 dic. 1997, in vigore dal 15 mag. 1998
 (RU 1998 1438 1439; FF 1997 IV 982).
 
@@ -1177,7 +1177,7 @@ anche per le aziende dell’industria dei veicoli a motore;
 Nuovo testo giusta il n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 
 17
 
@@ -1229,8 +1229,8 @@ e.
 l’insegnamento delle norme della circolazione ai conducenti di
 veicoli a motore e ai ciclisti che hanno ripetutamente contravvenuto a dette norme.
 
-3bis ...57
-4 ...58
+3bis …57
+4 …58
 
 Titolo terzo: Norme della circolazione
 Art. 26
@@ -1320,7 +1320,7 @@ e di notte, in modo ben visibile.
 Nuovo testo giusta il n. 14 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.0).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 
 19
 
@@ -1443,8 +1443,8 @@ d’impedimento per i veicoli che giungono in senso inverso. Nella cir65
 69
 
 Abrogato dal n. I della LF del 14 dic. 2001 (RU 2002 2767; FF 1999 3837).
-Abrogato dal n. I della LF del 20 mar. 1975
-(RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
+Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257, 1976 2810 n. II cpv. 2;
+FF 1973 II 1053).
 Nuovo testo giusta il n. I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963
 (RU 1962 1417; RS 741.11 art. 99 cpv. 2).
 Nuovo testo giusta il n. I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963
@@ -1979,7 +1979,7 @@ della quantità di merci trasportate o di prestazioni analoghe.78
 78
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 (RU 1991 71 77; FF 1986 III 185).
 
@@ -2316,11 +2316,11 @@ Nuovo testo giusta l’art. 54 n. 2 della LF del 4 ott. 1985 sul trasporto pubbl
 dal 1° gen. 1987 (RS 742.40).
 RS 742.40
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 
 741.01
 
@@ -2519,7 +2519,7 @@ Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° mar. 200
 103 Abrogato dal n. I della LF del 14 dic. 2001, con effetto dal 1° mar. 2004
 (RU 2002 2767 2781, 2004 647; FF 1999 3837).
 104 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 105 Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 (RU 1991 71 77; FF 1986 III 185).
 
@@ -2869,8 +2869,7 @@ Legge federale
 
 2 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
 
-stabiliscono questi contributi, che devono essere approvati dall’Ufficio
-federale delle assicurazioni private.117
+stabiliscono questi contributi, che devono essere approvati dall’Autorità federale di vigilanza sui mercati finanziari (FINMA).117
 3 Gli assicuratori di responsabilità civile degli autoveicoli riscuotono i
 
 contributi con i premi.118
@@ -2922,8 +2921,8 @@ garanzia per quanto concerne:
 
 117
 
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5462 5464; FF 1995 I 29).
+Nuovo testo giusta il n. 10 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 118 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5462 5464; FF 1995 I 29).
 119 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
@@ -2985,8 +2984,8 @@ Nuovo testo del per. 2 giusta il n. I della LF del 6 ott. 1989, in vigore dal 1�
 121 Abrogato dal n. 7 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni
 (RS 832.20).
 122 Abrogato n.I della LF del 4 ott. 2002 (RU 2003 222 228; FF 2002 4093).
-123 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
-(RU 2003 222 228; FF 2002 4093).
+123 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
 
 44
 
@@ -3062,7 +3061,8 @@ Circolazione stradale
 
 b.
 
-fornendo una risposta motivata alle osservazioni formulate nella richiesta, se la responsabilità è contestata o non è chiaramente stabilita o se il danno non è stato quantificato integralmente.
+fornendo una risposta motivata alle osservazioni formulate
+nella richiesta, se la responsabilità è contestata o non è chiaramente stabilita o se il danno non è stato quantificato integralmente.
 
 2 Il termine di tre mesi decorre dal momento in cui la richiesta con
 
@@ -3115,16 +3115,17 @@ Reciprocità
 1 Gli articoli 79a–79d sono applicabili a un altro Paese soltanto se esso
 
 accorda alla Svizzera la reciprocità.
-2 L’Ufficio federale delle assicurazioni private pubblica una lista dei
+2 La FINMA pubblica l’elenco degli Stati che accordano la recipro-
 
-Paesi che accordano la reciprocità.
-
+cità.128
 126
 
 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
 (RU 2003 222 228; FF 2002 4093).
 127 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
 (RU 2003 222 228; FF 2002 4093).
+128 Nuovo testo giusta il n. 10 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 
 46
 
@@ -3133,25 +3134,25 @@ Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
 Legge federale
 
 Capo quarto: Rapporti con altre assicurazioni
-Art. 80128
+Art. 80129
 Assicurazione
 obbligatoria
 contro gli
 infortuni
 
 La parte lesa, assicurata conformemente alle legge del 20 marzo
-1981129 sull’assicurazione contro gli infortuni, conserva i diritti che le
+1981130 sull’assicurazione contro gli infortuni, conserva i diritti che le
 spettano in virtù della presente legge.
-Art. 81130
+Art. 81131
 
 Assicurazione
 militare
 
 Se una persona assoggettata all’assicurazione militare è uccisa o ferita
-da un veicolo militare, la Confederazione risarcisce i danni esclusivamente secondo la legge federale del 19 giugno 1992131 su l’assicurazione militare.
+da un veicolo militare, la Confederazione risarcisce i danni esclusivamente secondo la legge federale del 19 giugno 1992132 su l’assicurazione militare.
 
 Capo quinto: Disposizioni comuni
-Art. 82132
+Art. 82133
 Assicuratore
 
 Le assicurazioni prescritte nella presente legge devono essere stipulate
@@ -3177,11 +3178,11 @@ sabile vale anche verso l’assicuratore, e viceversa.
 
 infortunio cagionato da veicoli a motore o da velocipedi, come anche
 gli altri diritti di regresso previsti nella presente legge si prescrivono in
-128
 129
 130
 131
 132
+133
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
@@ -3200,10 +3201,10 @@ Circolazione stradale
 
 due anni dal giorno in cui la prestazione fu effettuata integralmente e il
 responsabile fu noto.
-4 Per il rimanente, è applicabile il Codice delle obbligazioni133.
+4 Per il rimanente, è applicabile il Codice delle obbligazioni134.
 
-Art. 84134
-Art. 85135
+Art. 84135
+Art. 85136
 Art. 86
 Apprezzamento
 delle prove
@@ -3249,9 +3250,9 @@ o velocità minime e quelli che sono usati raramente sulle strade pubbliche.
 i veicoli provvisti di targhe professionali o trasferibili e in casi simili.
 3 Contro le decisioni delle autorità cantonali sull’assoggettamento di
 
-un veicolo, di un’impresa o di una manifestazione sportiva alle disposizioni della presente legge concernenti la responsabilità civile e l’ob133
-134
+un veicolo, di un’impresa o di una manifestazione sportiva alle disposizioni della presente legge concernenti la responsabilità civile e l’ob134
 135
+136
 
 48
 
@@ -3265,7 +3266,7 @@ Abrogato dal n. I lett. d dell’all. alla LF del 18 dic. 1987 sul diritto priva
 Legge federale
 
 bligo d’assicurazione è ammissibile il ricorso secondo le disposizioni
-generali sull’amministrazione della giustizia federale.136
+generali sull’amministrazione della giustizia federale.137
 
 Titolo quinto: Disposizioni penali
 Art. 90
@@ -3275,14 +3276,14 @@ circolazione
 
 1. Chiunque contravviene alle norme della circolazione contenute
 nella presente legge o nelle prescrizioni di esecuzione del Consiglio
-federale, è punito con la multa137.
-2.138 Chiunque, violando gravemente le norme della circolazione,
+federale, è punito con la multa138.
+2.139 Chiunque, violando gravemente le norme della circolazione,
 cagiona un serio pericolo per la sicurezza altrui o assume il rischio di
 detto pericolo, è punito con una pena detentiva sino a tre anni o con
-una pena pecuniaria139.
-3.140 L’articolo 237 numero 2 del Codice penale svizzero141 non è
+una pena pecuniaria140.
+3.141 L’articolo 237 numero 2 del Codice penale svizzero142 non è
 applicabile in questi casi.
-Art. 91142
+Art. 91143
 
 Guida in stato di
 inattitudine
@@ -3290,7 +3291,7 @@ inattitudine
 1 Chiunque conduce un veicolo a motore in stato di ebrietà è punito
 
 con la multa. Una pena detentiva sino a tre anni o una pena pecuniaria
-è inflitta143 quando è rilevata una concentrazione qualificata di alcol
+è inflitta144 quando è rilevata una concentrazione qualificata di alcol
 nel sangue (art. 55 cpv. 6).
 2 Chiunque per altri motivi è inabile alla guida e conduce un veicolo a
 
@@ -3300,16 +3301,16 @@ pecuniaria.
 
 motore è punito con la multa.
 
-136
 137
-
 138
-139
 
+139
 140
+
 141
 142
 143
+144
 
 Nuovo testo giusta il n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
@@ -3317,12 +3318,12 @@ Nuova espressione giusta il n. 2 cpv. 1 dell’all. alla LF del 13 dic. 2002, in
 1° gen. 2007 (RU 2006 3459 3534; FF 1999 1969). Di detta modifica é stato tenuto conto
 in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.01 art. 1; FF 1953 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Nuova espressione giusta il n. 2 cpv. 2 dell’all. alla LF del 13 dic. 2002, in vigore dal
 1° gen. 2007 (RU 2006 3459 3534; FF 1999 1969). Di detta modifica é stato tenuto conto
 in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.01 art. 1; FF 1953 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 RS 311.0
 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005
 (RU 2002 2767, 2004 2849; FF 1999 3837).
@@ -3335,7 +3336,7 @@ Nuova espressione giusta il n. 2 cpv. 2 dell’all. alla LF del 13 dic. 2002, in
 
 Circolazione stradale
 
-Art. 91a144
+Art. 91a145
 Elusione di
 provvedimenti
 per accertare
@@ -3372,7 +3373,7 @@ del veicolo
 
 1. Chiunque, intenzionalmente, compromette la sicurezza di un veicolo, in modo che ne risulti pericolo d’infortunio, è punito con una
 pena detentiva sino a tre anni o con una pena pecuniaria.
-Se l’autore ha agito per negligenza, la pena è della multa145.
+Se l’autore ha agito per negligenza, la pena è della multa146.
 2. Chiunque conduce un veicolo, di cui sa o dovrebbe sapere, prestando tutta l’attenzione richiesta dalle circostanze, che non è conforme alle prescrizioni, è punito con la multa.
 La stessa pena è comminata al detentore o a colui che è responsabile
 come un detentore dello stato di sicurezza del veicolo, se tollera intenzionalmente o per negligenza l’uso di un veicolo che non è conforme
@@ -3381,7 +3382,7 @@ Art. 94
 
 Furto d’uso
 
-144
+145
 
 1. Chiunque sottrae un veicolo a motore per farne uso e chiunque circola, come conducente o passeggero, con questo veicolo, sapendo sin
 dall’inizio che è stato sottratto, è punito con una pena detentiva sino a
@@ -3389,7 +3390,7 @@ tre anni o con una pena pecuniaria.
 
 Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005
 (RU 2002 2767, 2004 2849; FF 1999 3837).
-145 Nuovo testo della comminatoria penale giusta il n. 2 cpv. 1 dell’all. alla LF del
+146 Nuovo testo della comminatoria penale giusta il n. 2 cpv. 1 dell’all. alla LF del
 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459 3534; FF 1999 1969). Di detta
 modifica é stato tenuto conto in tutto il presente testo.
 
@@ -3407,17 +3408,17 @@ di parte; la pena è della multa.
 un veicolo a motore affidatogli, è punito, a querela di parte, con la
 multa.
 3. Chiunque sottrae un velocipede senza averne diritto è punito con la
-multa.146 Se l’autore è un congiunto o un membro della comunione
+multa.147 Se l’autore è un congiunto o un membro della comunione
 domestica del possessore, il perseguimento penale è promosso solo a
 querela di parte.
-4. L’articolo 141 del Codice penale147 non è applicabile in questi
-casi.148
+4. L’articolo 141 del Codice penale svizzero148 non è applicabile in
+questi casi.149
 Art. 95
 Guida senza
 licenza di
 condurre o
 nonostante
-revoca149
+revoca150
 
 1. Chiunque conduce un veicolo a motore senza essere titolare della
 licenza di condurre richiesta,
@@ -3436,13 +3437,13 @@ dà professionalmente lezioni di guida,
 è punito con la multa.
 2. Chiunque conduce un veicolo a motore, sebbene la licenza per
 allievo conducente o la licenza di condurre gli sia stata rifiutata, revocata o non riconosciuta, è punito con una pena detentiva sino a tre anni
-o con una pena pecuniaria.150
+o con una pena pecuniaria.151
 
-146
 147
 148
 149
 150
+151
 
 Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 (RU 1991 71 77; FF 1986 III 185).
@@ -3461,8 +3462,8 @@ Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 200
 Circolazione stradale
 
 3. Chiunque conduce un velocipede, sebbene la circolazione con
-siffatto veicolo gli sia stata vietata, è punito con la multa.151
-4. Chiunque conduce un veicolo a trazione animale, sebbene la circolazione con siffatto veicolo gli sia stata vietata, è punito con la multa.152
+siffatto veicolo gli sia stata vietata, è punito con la multa.152
+4. Chiunque conduce un veicolo a trazione animale, sebbene la circolazione con siffatto veicolo gli sia stata vietata, è punito con la multa.153
 Art. 96
 Veicoli a motore
 senza licenza di
@@ -3477,11 +3478,11 @@ chiunque non osserva le limitazioni o le altre condizioni, in particolare
 circa il peso totale ammesso del veicolo, cui una licenza di circolazione o un permesso è subordinato in virtù della presente legge o nel
 singolo caso,
 è punito con la multa.
-2.153 Chiunque conduce un veicolo a motore, sebbene sappia o dovesse sapere, prestando l’attenzione dovuta, che non sussiste la prescritta
+2.154 Chiunque conduce un veicolo a motore, sebbene sappia o dovesse sapere, prestando l’attenzione dovuta, che non sussiste la prescritta
 assicurazione di responsabilità civile, è punito con una pena detentiva
-sino a tre anni o con una pena pecuniaria.154 Con la pena detentiva è
-cumulata una pena pecuniaria.155
-Nei casi di lieve gravità, il colpevole è punito con una pena pecuniaria.156
+sino a tre anni o con una pena pecuniaria.155 Con la pena detentiva è
+cumulata una pena pecuniaria.156
+Nei casi di lieve gravità, il colpevole è punito con una pena pecuniaria.157
 3. Le stesse pene sono comminate al detentore o a chi, in sua vece,
 dispone del veicolo, se conosce o, prestando tutta l’attenzione richiesta
 dalle circostanze, dovrebbe conoscere l’infrazione.
@@ -3491,12 +3492,12 @@ Abuso della
 licenza e delle
 targhe
 
-151
 152
 153
 154
 155
 156
+157
 
 52
 
@@ -3534,7 +3535,7 @@ chiunque, intenzionalmente, si appropria illecitamente di targhe di
 controllo di contrassegni per velocipedi allo scopo di usarli egli stesso
 o di cederne l’uso a terzi,
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
-2. Le disposizioni speciali del Codice penale svizzero157 non sono
+2. Le disposizioni speciali del Codice penale svizzero158 non sono
 applicabili a questi casi.
 Art. 98
 Segnali e
@@ -3554,11 +3555,11 @@ sottoposti all’esame del tipo, che non sono conformi a un modello
 approvato, è punito con la multa.
 2. Il detentore che, dopo avere ripreso un veicolo a motore o il rimorchio di un veicolo a motore da un altro detentore o dopo avere trasferito il luogo di stanza da un Cantone a un altro, non richiede la nuova
 licenza nel termine stabilito, è punito con una multa sino a 100 franchi.
-3.158 Il conducente di un veicolo che non porta con sé le licenze o i
+3.159 Il conducente di un veicolo che non porta con sé le licenze o i
 permessi necessari è punito con la multa.
 
-157
 158
+159
 
 RS 311.0
 Nuovo testo giusta il n. II della LF del 6 ott. 1995, in vigore dal 1° set. 1996
@@ -3570,13 +3571,13 @@ Nuovo testo giusta il n. II della LF del 6 ott. 1995, in vigore dal 1° set. 199
 
 Circolazione stradale
 
-3.bis159 Chiunque su domanda si rifiuta di presentare agli organi di
+3.bis160 Chiunque su domanda si rifiuta di presentare agli organi di
 controllo le licenze o i permessi necessari è punito con la multa.
 4. Chiunque circola con un velocipede sprovvisto di contrassegno
 valido,
 chiunque lascia usare ad altri, segnatamente a un fanciullo, un velocipede sprovvisto di contrassegno valido,
 è punito con la multa.
-5.160 Chiunque imita gli effetti degli speciali segnalatori dei veicoli
+5.161 Chiunque imita gli effetti degli speciali segnalatori dei veicoli
 del servizio antincendio, del servizio sanitario, della polizia, delle
 dogane o di quelli dei veicoli postali di montagna,
 chiunque usa illecitamente distintivi della polizia stradale,
@@ -3586,7 +3587,7 @@ punito con la multa.
 7. Chiunque organizza illecitamente manifestazioni sportive con veicoli a motore o velocipedi o effettua corse di prova, o non prende, per
 tali manifestazioni o corse autorizzate, le misure di sicurezza richieste,
 è punito con la multa.
-8.161 Chiunque mette in commercio apparecchi o dispositivi che ostacolano, perturbano o vanificano i controlli ufficiali della circolazione
+8.162 Chiunque mette in commercio apparecchi o dispositivi che ostacolano, perturbano o vanificano i controlli ufficiali della circolazione
 stradale, li acquista, li monta o li trasporta nei veicoli, li fissa su
 quest’ultimi o li usa in qualsiasi modo,
 chiunque contribuisce a far pubblicità a tali apparecchi o dispositivi, è
@@ -3597,21 +3598,21 @@ Punibilità
 1. Salvo disposizione espressa e contraria della presente legge, anche
 la negligenza è punibile.
 Nei casi particolarmente lievi, il prevenuto è esentato da qualsiasi
-pena.162
+pena.163
 2. La stessa pena del conducente è comminata al datore di lavoro o al
 superiore che induce il conducente di un veicolo a motore a commettere un reato secondo la presente legge oppure che non lo impedisce
-secondo le sue possibilità.163
+secondo le sue possibilità.164
 
-159
 160
 161
 162
 163
+164
 
 54
 
 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 Nuovo testo giusta il n. 14 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.0).
 Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
@@ -3619,7 +3620,7 @@ Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005
 (RU 2002 2767, 2004 2849; FF 1999 3837).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 
 741.01
 
@@ -3631,7 +3632,7 @@ attenuare la pena del conducente o esentare questo da ogni pena, qualora sia giu
 dei reati commessi durante gli esercizi di guida, se contravviene agli
 obblighi che le incombono in virtù della sua funzione.
 L’allievo conducente è responsabile delle infrazioni che avrebbe dovuto evitare secondo il suo grado di istruzione.
-4.164 Nei viaggi ufficiali urgenti, il conducente di un veicolo del
+4.165 Nei viaggi ufficiali urgenti, il conducente di un veicolo del
 servizio antincendio, del servizio sanitario, della polizia o delle dogane
 che ha usato gli speciali segnalatori prescritti e la prudenza imposta
 dalle particolari circostanze non è punibile per avere violato le norme e
@@ -3651,11 +3652,11 @@ e non accetti la giurisdizione penale straniera.
 2 Il giudice applica le disposizioni penali, ma non pronuncia pene pri-
 
 vative della libertà, se il diritto del luogo dove l’infrazione è stata commessa non ne commina.
-Art. 102165
+Art. 102166
 Rapporti con
 altre leggi penali
 
-1. Sono applicabili le disposizioni generali del Codice penale svizzero166 salvo disposizione contraria della presente legge.
+1. Sono applicabili le disposizioni generali del Codice penale svizzero167 salvo disposizione contraria della presente legge.
 2. Sono riservate le disposizioni speciali del Codice penale svizzero e
 la legislazione sulla polizia ferroviaria.
 Art. 103
@@ -3674,13 +3675,13 @@ no le sue prescrizioni d’esecuzione alla presente legge.
 3 Il Consiglio federale può emanare prescrizioni sul controllo delle
 
 sentenze penali che non sono iscritte nel casellario giudiziale federale.
-164
+165
 
 Nuovo testo giusta il n. 14 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.0).
-165 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-166 RS 311.0
+166 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
+167 RS 311.0
 
 55
 
@@ -3700,13 +3701,13 @@ amministrativo previsto nella presente legge.
 
 forma anonimizzata, per scritto o per via elettronica, gli incidenti della
 circolazione stradale che hanno registrato. L’Ufficio federale di statistica rileva i dati per scopi statistici. Per il rimanente è applicabile la
-legge del 9 ottobre 1992167 sulla statistica federale.168
-3 …169
-4 …170
+legge del 9 ottobre 1992168 sulla statistica federale.169
+3 …170
+4 …171
 5 I Cantoni devono comunicare il nome dei detentori di veicoli e dei
 
 loro assicuratori, se il richiedente rende verosimile un sufficiente interesse. L’elenco dei detentori di veicoli può essere pubblicato.
-Art. 104a171
+Art. 104a172
 Registro dei
 veicoli e dei
 detentori di
@@ -3724,23 +3725,23 @@ a.
 
 controllo dell’ammissione alla circolazione, dell’assicurazione
 dei veicoli, dello sdoganamento e dell’imposizione ai sensi
-della legge federale del 21 giugno 1996172 sull’imposizione
+della legge federale del 21 giugno 1996173 sull’imposizione
 degli autoveicoli;
 
 b.
 
 allestimento della statistica dei veicoli;
 
-c.173 identificazione del detentore, protezione delle vittime della circolazione e ricerca;
+c.174 identificazione del detentore, protezione delle vittime della circolazione e ricerca;
 d.
 
-167
 168
 169
 170
 171
 172
 173
+174
 
 56
 
@@ -3767,7 +3768,7 @@ Legge federale
 
 passato in Svizzera, i nomi, le date di nascita, gli indirizzi e i Paesi
 d’origine dei detentori come pure le indicazioni relative alla loro
-assicurazione di responsabilità civile.174
+assicurazione di responsabilità civile.175
 4 Oltre all’ufficio federale competente per la gestione del registro, le
 
 autorità seguenti trattano nel registro i dati personali e i dati relativi ai
@@ -3795,14 +3796,13 @@ b.
 Ufficio federale di statistica per quanto attiene ai dati relativi ai
 veicoli;
 
-c.175 Ufficio nazionale di assicurazione e Fondo nazionale di garanzia, nella misura in cui ciò sia necessario per l’adempimento
+c.176 Ufficio nazionale di assicurazione e Fondo nazionale di garanzia, nella misura in cui ciò sia necessario per l’adempimento
 dei loro compiti. Essi possono trasmettere a terzi i dati del
 registro nell’ambito delle disposizioni della presente legge.
-d.
-
-autorità doganali e di polizia per quanto attiene ai dati necessari per il controllo dell’ammissione alla circolazione, l’identificazione del detentore e del suo assicuratore come anche la
-ricerca;
-
+d.177 autorità doganali e di polizia, nonché il Servizio di analisi e
+prevenzione (SAP) per quanto attiene ai dati necessari per il
+controllo dell’ammissione alla circolazione, l’identificazione
+del detentore e del suo assicuratore come anche la ricerca;
 e.
 
 autorità doganali per quanto attiene ai dati necessari per il controllo dello sdoganamento e dell’imposizione ai sensi della
@@ -3826,17 +3826,15 @@ d.
 
 la rettifica dei dati;
 
-e.
-
-l’organizzazione e la gestione del sistema informatizzato di
-trattamento dei dati;
-
-174
+175
 
 Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003
 (RU 2003 222 3368; FF 2002 4093).
-175 Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003
+176 Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003
 (RU 2003 222 3368; FF 2002 4093).
+177 Nuovo testo giusta il n. I 7 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
 57
 
@@ -3844,7 +3842,12 @@ Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003
 
 Circolazione stradale
 
-f.176 la collaborazione con le autorità e le organizzazioni interessate;
+e.
+
+l’organizzazione e la gestione del sistema informatizzato di
+trattamento dei dati;
+
+f.178 la collaborazione con le autorità e le organizzazioni interessate;
 g.
 
 le autorità cui i dati possono essere di caso in caso comunicati;
@@ -3857,7 +3860,7 @@ la sicurezza dei dati.
 
 Liechtenstein che svolgono i compiti enumerati nei capoversi 4 e 5 a
 partecipare alla gestione e all’utilizzazione del registro.
-Art. 104b177
+Art. 104b179
 Registro delle
 misure
 amministrative
@@ -3865,7 +3868,7 @@ amministrative
 1 L’Ufficio federale delle strade gestisce in collaborazione con i Can-
 
 toni un registro
-(ADMAS).178
+(ADMAS).180
 
 automatizzato
 
@@ -3894,9 +3897,9 @@ allestimento della statistica delle misure amministrative.
 
 3 Il registro comprende tutte le misure amministrative decise da autori-
 
-tà svizzere oppure ordinate da autorità straniere contro persone residenti in Svizzera:179
+tà svizzere oppure ordinate da autorità straniere contro persone residenti in Svizzera:181
 
-176
+178
 
 a.
 
@@ -3927,17 +3930,13 @@ g.
 
 oneri imposti;
 
-h.
-
-nuovo esame di conducente;
-
 Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003
 (RU 2003 222 3368; FF 2002 4093).
-177 Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2001
+179 Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2001
 (RU 2000 2795 2798; FF 1997 IV 1029).
-178 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
+180 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
 (RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
-179 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
+181 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
 (RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
 
 58
@@ -3945,6 +3944,10 @@ Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003
 741.01
 
 Legge federale
+
+h.
+
+nuovo esame di conducente;
 
 i.
 
@@ -3955,13 +3958,13 @@ j.
 
 revoca o modifica delle misure ai sensi delle lettere a–i;
 
-k.180 proroga del termine della licenza di condurre in prova;
-l.181 scadenza della licenza di condurre in prova;
-m.182 abrogazione o modifica delle misure ai sensi delle lettere a–l.
+k.182 proroga del termine della licenza di condurre in prova;
+l.183 scadenza della licenza di condurre in prova;
+m.184 abrogazione o modifica delle misure ai sensi delle lettere a–l.
 4 Oltre all’Ufficio federale delle strade, le autorità della Confederazio-
 
 ne e dei Cantoni competenti per il rilascio e la revoca delle licenze di
-condurre trattano dati personali contenuti nel registro.183
+condurre trattano dati personali contenuti nel registro.185
 5 Nell’ambito di procedure per il giudizio delle infrazioni in materia di
 
 circolazione stradale, le autorità preposte al perseguimento penale e
@@ -4006,16 +4009,15 @@ la sicurezza dei dati.
 
 Liechtenstein che svolgono i compiti enumerati nei capoversi 4 e 5 a
 partecipare alla gestione e all’utilizzazione del registro.
-Art. 104c184
+Art. 104c186
 Registro delle
 autorizzazioni a
 condurre
-
-180
-181
 182
 183
 184
+185
+186
 
 1 L’Ufficio federale delle strade gestisce in collaborazione con i Cantoni
 
@@ -4136,7 +4138,7 @@ Legge federale
 
 Liechtenstein, che adempiono i compiti di cui ai capoversi 4 e 5, a
 partecipare alla gestione e all’esercizio del registro.
-Art. 104d185
+Art. 104d187
 Registro dei tipi
 di veicoli
 
@@ -4189,16 +4191,10 @@ a.
 
 le autorità federali e cantonali competenti per l’immatricolazione come anche i servizi incaricati dell’esecuzione dei controlli ufficiali dei veicoli;
 
-b.
-
-le autorità di polizia e doganali.
-
+b.188 le autorità di polizia e doganali, nonché il SAP.
 5 Il Consiglio federale disciplina i particolari, segnatamente per quanto
 
 concerne:
-
-185
-
 a.
 
 la responsabilità del trattamento dei dati;
@@ -4215,19 +4211,24 @@ d.
 
 la rettifica dei dati;
 
-e.
-
-l’organizzazione e la gestione del sistema automatizzato di
-trattamento dei dati;
+187
 
 Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005
 (RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
+188 Nuovo testo giusta il n. I 7 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
 61
 
 741.01
 
 Circolazione stradale
+
+e.
+
+l’organizzazione e la gestione del sistema automatizzato di
+trattamento dei dati;
 
 f.
 
@@ -4277,15 +4278,13 @@ legge
 1 Il Consiglio federale emana le necessarie prescrizioni esecutive della
 
 presente legge e designa le autorità federali competenti per eseguirla.
-Può autorizzare l’Ufficio federale delle strade a disciplinare i particolari.186
+Può autorizzare l’Ufficio federale delle strade a disciplinare i particolari.189
 2 Per il rimanente, i Cantoni sono incaricati di eseguire la presente
 
 legge. Essi prendono le misure necessarie a tale scopo e designano le
 autorità cantonali competenti.
-3 I Cantoni rimangono competenti a emanare prescrizioni completive
 
-sulla circolazione stradale, in quanto non concernano i veicoli a motore, i velocipedi e i veicoli ferrotranviari.
-186
+189
 
 62
 
@@ -4296,9 +4295,12 @@ Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1°
 
 Legge federale
 
+3 I Cantoni rimangono competenti a emanare prescrizioni completive
+
+sulla circolazione stradale, in quanto non concernano i veicoli a motore, i velocipedi e i veicoli ferrotranviari.
 4 Il Consiglio federale può sottoporre a periti o a commissioni speciali
 
-problemi concernenti l’esecuzione della presente legge. …187
+problemi concernenti l’esecuzione della presente legge. …190
 5 Il Consiglio federale è autorizzato a prendere provvisoriamente, fin-
 
 che la materia sia disciplinata per legge, tutte le misure imposte dai
@@ -4323,7 +4325,7 @@ prevedere autorizzazioni per viaggi di veicoli svizzeri o esteri
 con pesi superiori a quelli stabiliti nell’articolo 9 della presente
 legge; rilascia le autorizzazioni soltanto in via eccezionale e
 nella misura in cui sia consentito dagli interessi della sicurezza
-della circolazione e della protezione dell’ambiente.188 189
+della circolazione e della protezione dell’ambiente.191 192
 
 8 Il
 
@@ -4331,17 +4333,17 @@ Consiglio federale può vietare, contingentare, sottomettere ad
 autorizzazione o ad altre restrizioni i viaggi di veicoli stranieri, se uno
 Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri
 e dei loro conducenti, oppure applica loro prescrizioni di circolazione
-più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.190
+più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.193
 
 Sec. e terzo per. abrogati dal n. I della LF del 14 dic. 2001
 (RU 2002 2767 2781; FF 1999 3837).
-188 Nuovo testo del per. n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005
+191 Nuovo testo del per. n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005
 (RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
-189 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+192 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-190 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+193 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-187
+190
 
 63
 
@@ -4355,11 +4357,11 @@ nenti la costruzione e l’equipaggiamento dei veicoli, l’equipaggiamento degl
 dell’energia e delle comunicazioni può aderire agli emendamenti dei
 regolamenti tecnici relativi a questi accordi ove non sia necessario
 adattare il diritto svizzero. Può anche riprendere le modifiche degli
-allegati dell’Accordo europeo del 30 settembre 1957191 relativo al
-trasporto internazionale su strada delle merci pericolose.192 193
+allegati dell’Accordo europeo del 30 settembre 1957194 relativo al
+trasporto internazionale su strada delle merci pericolose.195 196
 10 Il Consiglio federale può sottoporre ad autorizzazione determinati
 lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al
-rilascio dell’autorizzazione e disciplina la sorveglianza.194
+rilascio dell’autorizzazione e disciplina la sorveglianza.197
 
 Art. 107
 Disposizioni
@@ -4373,26 +4375,26 @@ sente legge.
 adeguare alla presente legge i contratti di assicurazione per la responsabilità civile esistenti.
 3 Sono abrogate tutte le disposizioni contrarie alla presente legge, in
 
-particolare la legge federale del 15 marzo 1932195 sulla circolazione
+particolare la legge federale del 15 marzo 1932198 sulla circolazione
 degli autoveicoli e dei velocipedi.
-Art. 108196
+Art. 108199
 Disposizione
 transitoria della
 revisione del
 1980
 
-191
-192
-193
 194
 195
 196
 197
 198
+199
+200
+201
 
 64
 
-I nuovi articoli 76197 e 76a198 s’applicano, dalla loro entrata in vigore,
+I nuovi articoli 76200 e 76a201 s’applicano, dalla loro entrata in vigore,
 anche ai sinistri accaduti prima e non ancora liquidati. Il Consiglio
 federale disciplina i particolari.
 
@@ -4415,14 +4417,14 @@ I cpv. 1 - 3 hanno ora un nuovo testo.
 Legge federale
 
 Data dell’entrata in vigore:
-art. 10 cpv. 3, 104 a 107: 1° ottobre 1959199
-art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960200
-art. 8, 9, 93, 100, 101, 103: 1° novembre 1960201
-art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960202
-le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963203
-art. 12: 1° marzo 1967204
+art. 10 cpv. 3, 104 a 107: 1° ottobre 1959202
+art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960203
+art. 8, 9, 93, 100, 101, 103: 1° novembre 1960204
+art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960205
+le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963206
+art. 12: 1° marzo 1967207
 
-Disposizione finale della modifica del 23 giugno 1995205
+Disposizione finale della modifica del 23 giugno 1995208
 1 L’articolo 63 capoverso 3 lettera a modificato è applicabile a tutti i
 
 sinistri che si verificano dopo l’entrata in vigore della presente modificazione. Sono inefficaci le disposizioni del contratto d’assicurazione
@@ -4431,7 +4433,7 @@ aventi tenore diverso.
 
 capoverso 3 lettera a modificato, entro la fine dell’anno di assicurazione.
 
-Disposizioni finali della modifica del 14 dicembre 2001206
+Disposizioni finali della modifica del 14 dicembre 2001209
 1 Le disposizioni della presente modifica si applicano al conducente
 che dopo l’entrata in vigore della stessa commette un’infrazione lieve,
 mediograve o grave delle prescrizioni sulla circolazione stradale.
@@ -4444,14 +4446,14 @@ modifica sono applicati in base al diritto previgente.
 so 2 lettera e si applicano anche alle revoche di licenze di condurre
 secondo il previgente articolo 16 capoverso 3 lettera e.
 
-199
-200
-201
 202
 203
 204
 205
 206
+207
+208
+209
 
 N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
 Art. 61 cpv. 1 dell’O del 20 nov. 1959 (RS 741.31). Vedi nondimeno gli art. 71 cpv. 1 e 73
