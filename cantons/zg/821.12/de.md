@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.12"
 title: "Verordnung II zum Gesundheitsgesetz (Anforderungen an die Qualität des Badewassers und an die Bäder)"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/104062/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20001"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.12
 §3
@@ -72,8 +72,7 @@ Bade- und Duschwasser müssen in chemischer, physikalischer und biologischer Hin
 §5
 Beratung und Aufsicht
 1
-Das Amt für Lebensmittelkontrolle2) berät die Eigentümer der Bäder in
-Fragen der Hygiene.
+Das Amt für Verbraucherschutz2) berät die Eigentümer der Bäder in Fragen der Hygiene.
 2
 Die Gesundheitsdirektion1) übt die Aufsicht über die Bäder aus.
 3
@@ -85,7 +84,7 @@ einer qualifizierten Person überwacht werden.
 2
 
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
 
 821.12
 §6
@@ -93,22 +92,22 @@ Wasserkontrollen und Betriebsleitung
 1
 Die Betriebsleitung von Bädern mit künstlichen Schwimmbecken ist
 verpflichtet, täglich eine Wasserkontrolle durchzuführen. Der Umfang der
-Kontrolle wird durch das Amt für Lebensmittelkontrolle1) festgelegt.
+Kontrolle wird durch das Amt für Verbraucherschutz1) festgelegt.
 2
 Bei unbefriedigenden Kontrollergebnissen ist unverzüglich das Amt für
-Lebensmittelkontrolle1) zu orientieren.
+Verbraucherschutz1) zu orientieren.
 §7
-Wasserkontrollen des Amtes für Lebensmittelkontrolle1)
+Wasserkontrollen des Amtes für Verbraucherschutz1)
 1
-Das Amt für Lebensmittelkontrolle1) führt unangemeldet während der
-Öffnungszeiten Kontrollen in allen Bädern durch. Diese umfasst Probenahmen zur chemischen und mikrobiologischen Untersuchung sowie Inspektionen der Anlagen.
+Das Amt für Verbraucherschutz1) führt unangemeldet während der Öffnungszeiten Kontrollen in allen Bädern durch. Diese umfasst Probenahmen
+zur chemischen und mikrobiologischen Untersuchung sowie Inspektionen
+der Anlagen.
 2
-Bei unbefriedigenden Kontrollergebnissen kann das Amt für Lebensmittelkontrolle1) Verfügungen zur Behebung von Mängeln erlassen mit
-gleichzeitiger Meldung an die Gesundheitsdirektion2) und an die Ortsgesundheitskommission.
+Bei unbefriedigenden Kontrollergebnissen kann das Amt für Verbraucherschutz1) Verfügungen zur Behebung von Mängeln erlassen mit gleichzeitiger Meldung an die Gesundheitsdirektion2) und an die Ortsgesundheitskommission.
 3
 Die Kosten der Untersuchungen gehen zu Lasten des Eigentümers. Die
 Gebühren berechnen sich nach dem vom Bund festgelegten Gebührentarif für
-die amtliche Lebensmittelkontrolle der Schweiz.
+die amtliche Lebensmittelkontrolle3) der Schweiz.
 §8
 Schliessung des Bades
 Sofern die Gesundheit der Badenden erheblich gefährdet ist und der
@@ -116,23 +115,26 @@ Eigentümer nicht selber die Gefahr behebt, hat der Gemeinderat solange die
 Schliessung des Bades zu verfügen, als die Gefährdung andauert.
 §9
 Meldepflicht
-Ausserordentliche Vorkommnisse beim Badebetrieb wie häufiges Auftreten von Haut- und Augenerkrankungen sind von der Betriebsleitung unverzüglich dem Amt für Lebensmittelkontrolle1) zu melden.
+Ausserordentliche Vorkommnisse beim Badebetrieb wie häufiges Auftreten von Haut- und Augenerkrankungen sind von der Betriebsleitung unverzüglich dem Amt für Verbraucherschutz1) zu melden.
+
+1)
+2)
+3)
+
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+vgl. auch BGS 824.26
+
+3
+2. A. – 1. 1. 2009 – 6
+
+821.12
 § 10
 Verwaltungsmassnahmen
 1
 Genügt ein Bad in schwerwiegender Weise dieser Verordnung nicht und
 wird der Mangel trotz Mahnung innert angemessener Frist nicht behoben, so
-kann die Gesundheitsdirektion2) die Betriebsbewilligung entziehen.
-1)
-2)
-
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
-3
-2. A. – 1. 1. 2007 – 0
-
-821.12
+kann die Gesundheitsdirektion1) die Betriebsbewilligung entziehen.
 2
 Die Zuständigkeit des Kantonsarztes gemäss Epidemiengesetzgebung
 bleibt vorbehalten.
@@ -152,4 +154,8 @@ im Betrieb sind, erhalten auf diesen Zeitpunkt die Betriebsbewilligung gemäss �
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1982 in Kraft.
 
+1)
+
 4
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
