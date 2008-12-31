@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "648.21"
 title: "LOI sur la dation en paiement d'impôts sur les successions et donations"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f7c106c6-b1b3-474c-ac94-abc3f9526273/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/648.21?id=780962f8-48bd-4a9d-b9a7-167ea786f84d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21436"
 format: "portal-html"
 ---
@@ -41,7 +41,7 @@ décrète
 
 ###### Art. 3 Proposition des autorités
 
-<sup>1</sup> Sur préavis du département en charge des affaires culturelles , l'Administration cantonale des impôts peut proposer au contribuable de payer l'impôt par dation de biens culturels d'importance majeure pour le canton.
+<sup>1</sup> Sur préavis du département en charge des affaires culturelles[^2] , l'Administration cantonale des impôts peut proposer au contribuable de payer l'impôt par dation de biens culturels d'importance majeure pour le canton.
 
 <sup>2</sup> L'autorité impartit au contribuable un délai pour se déterminer et indiquer la nature et la valeur des biens dont la dation est envisagée.
 
@@ -65,7 +65,7 @@ décrète
 
 ###### Art. 6 Procédure d'agrément – a) Transmission examen préliminaire
 
-<sup>1</sup> La proposition de dation du contribuable ou acceptée par ce dernier est transmise sans délai par l'Administration cantonale des impôts au département en charge des affaires culturelles .
+<sup>1</sup> La proposition de dation du contribuable ou acceptée par ce dernier est transmise sans délai par l'Administration cantonale des impôts au département en charge des affaires culturelles[^2] .
 
 <sup>2</sup> Si elle a adopté un arrêté d'imposition permettant la dation en paiement d'impôts, la commune concernée est aussi informée de la proposition.
 
@@ -79,7 +79,7 @@ décrète
 
 ###### Art. 7 b) Constitution de la Commission d'agrément
 
-<sup>1</sup> La Commission d'agrément est constituée de deux représentants du département en charge des affaires culturelles , un représentant du Département des finances , un représentant de l'Administration cantonale des impôts et une personnalité de renom tant en matière culturelle que par sa connaissance de la vie publique du canton.
+<sup>1</sup> La Commission d'agrément est constituée de deux représentants du département en charge des affaires culturelles[^2] , un représentant du Département des finances[^2] , un représentant de l'Administration cantonale des impôts et une personnalité de renom tant en matière culturelle que par sa connaissance de la vie publique du canton.
 
 <sup>2</sup> Les membres de la commission sont désignés par le Conseil d'Etat pour chaque législature.
 
@@ -97,7 +97,7 @@ décrète
 
 <sup>3</sup> Si le contribuable ne se détermine pas dans le délai imparti, il est réputé accepter le ou les experts.
 
-<sup>4</sup> Le département en charge des affaires culturelles est compétent pour trancher définitivement les litiges au sujet du ou des experts.
+<sup>4</sup> Le département en charge des affaires culturelles[^2] est compétent pour trancher définitivement les litiges au sujet du ou des experts.
 
 <sup>5</sup> L'indemnisation du ou des experts externes est fixée par le département en charge des affaires culturelles.
 
@@ -131,7 +131,7 @@ décrète
 
 <sup>3</sup> Si le Conseil d'Etat modifie les termes de la proposition de la Commission d'agrément, l'article 11 s'applique par analogie.
 
-<sup>4</sup> Si la décision du Conseil d'Etat est positive, l'Administration cantonale des impôts procède, avec l'aide du département en charge des affaires culturelles , à l'exécution de la dation.
+<sup>4</sup> Si la décision du Conseil d'Etat est positive, l'Administration cantonale des impôts procède, avec l'aide du département en charge des affaires culturelles[^2] , à l'exécution de la dation.
 
 <sup>5</sup> Il n'y a pas de voie de recours contre la décision du Conseil d'Etat.
 
@@ -139,13 +139,13 @@ décrète
 
 <sup>1</sup> La dation en paiement ne donne pas lieu au versement d'une soulte de la part de l'Etat.
 
-###### Art. 14 Frais[^2]
+###### Art. 14 Frais[^3]
 
 <sup>1</sup> Lorsque la dation en paiement aboutit, la Commission d'agrément répartit les frais par moitié entre l'Etat et le contribuable.
 
 <sup>2</sup> Dans les autres cas, les frais sont répartis par la Commission d'agrément compte tenu de l'ensemble des circonstances, et notamment du fait que la proposition émanait du contribuable ou de l'Etat.
 
-<sup>3</sup> La décision de la Commission d'agrément relative aux frais est susceptible de recours à la Cour de droit administratif et public sans préjudice de la procédure de dation en paiement, dans les trente jours dès la notification du rapport de la Commission d'agrément au contribuable.
+<sup>3</sup> La décision de la Commission d'agrément relative aux frais est susceptible de recours sans préjudice de la procédure de dation en paiement. Le délai court dès la notification du rapport de la Commission d'agrément au contribuable. La loi sur la procédure administrative[^4] est applicable.
 
 <sup>4</sup> L'Administration cantonale des impôts est compétente pour percevoir les frais selon la répartition effectuée par la Commission d'agrément.
 
@@ -178,6 +178,6 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 18 ci-dessus.
 
 [^1]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
-[^2]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
-[^3]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^4]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
+[^4]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
