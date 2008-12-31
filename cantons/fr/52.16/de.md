@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "52.16"
-title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2008"
+title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2009"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/21462/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
 
 52.16
 Tarif
-vom 27. November 2007
+vom 16. Dezember 2008
 
 der Beiträge für den Ersatz und den Einkauf von
-Schutzplätzen für 2008
+Schutzplätzen für 2009
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den
@@ -30,7 +30,7 @@ auf Antrag der Sicherheits- und Justizdirektion,
 beschliesst:
 Art. 1
 Die Ersatzbeiträge für Schutzplätze (Beiträge für die Erstellung von
-öffentlichen Schutzplätzen und deren Inneneinrichtungen) werden für 2008
+öffentlichen Schutzplätzen und deren Inneneinrichtungen) werden für 2009
 wie folgt festgelegt:
 Anzahl
 Plätze
@@ -499,13 +499,12 @@ Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
 2 Sie können die Einkaufsbeiträge für die Ausrüstung von gemeinsamen
 
 privaten Schutzräumen verwenden.
-
 Art. 4
 Die Einkaufs- und Ersatzbeiträge können nur mit Zustimmung des Amtes
 für Militär und Bevölkerungsschutz (Zivilschutz) verwendet werden.
 Art. 5
-Dieser Tarif tritt am 1. Januar 2008 in Kraft und gilt für alle Dossiers, die
-nach dem 31. Dezember 2007 bei der Gemeindeverwaltung eingereicht
+Dieser Tarif tritt am 1. Januar 2009 in Kraft und gilt für alle Dossiers, die
+nach dem 31. Dezember 2008 bei der Gemeindeverwaltung eingereicht
 werden.
 
 3
