@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18569/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -28,6 +28,10 @@ Besondere Ordnungen
 deren Arbeitszeit von der Norm abweicht, kann der Regierungsrat besondere von dieser Verordnung abweichende Bestimmungen festlegen.
 
 ii. ferien
+Ferienregelung
+§ 2a.1) Der Ferienanspruch beträgt 22 Arbeitstage pro Kalenderjahr.
+Er erhöht sich im Kalenderjahr, in welchem das 50. Altersjahr vollendet wird, auf 26 Arbeitstage und im Kalenderjahr, in dem das
+60. Altersjahr vollendet wird, auf 301/2 Arbeitstage.
 Besondere Ferienregelungen
 § 3. Bis zum vollendeten 20. Altersjahr haben Mitarbeiterinnen und
 Mitarbeiter fünf Wochen Ferien pro Jahr.
@@ -38,18 +42,22 @@ Berechnung der Ferien
 § 4. Eine Ferienwoche entspricht der Zahl der vereinbarten durchschnittlichen Arbeitstage pro Woche.
 2
 Ein einzelner Ferientag entspricht der vereinbarten durchschnittlichen täglichen Arbeitszeit.
-Ein- und Austritt im Laufe des Jahres
-§ 5. Bei Arbeitseintritt oder -austritt im Laufe des Kalenderjahres ist
-die Feriendauer im Verhältnis der Arbeitszeit zu bemessen. Die Feriendauer ist bei Arbeitsverhältnissen von wenigstens einem Monat auf
-halbe Tage aufzurunden.
+1)
+
+§ 2a eingefügt durch RRB vom 24. 6. 2009 (wirksam seit 1. 1. 2009, publiziert am
+9. 5. 2009).
 
 1
-1. 10. 2008 80
+1. 1. 2009 81
 
 162.410
 
 Staatspersonal: Dienstverhältnis
 
+Ein- und Austritt im Laufe des Jahres
+§ 5. Bei Arbeitseintritt oder -austritt im Laufe des Kalenderjahres ist
+die Feriendauer im Verhältnis der Arbeitszeit zu bemessen. Die Feriendauer ist bei Arbeitsverhältnissen von wenigstens einem Monat auf
+halbe Tage aufzurunden.
 Zeitpunkt und Aufteilung der Ferien
 § 6. Die Ferien sind in der Regel im Verlauf des betreffenden Jahres
 zu beziehen; wenigstens zwei Wochen müssen zusammenhängen.
@@ -79,13 +87,6 @@ um jeweils 1/12 pro Abwesenheitsmonat.
 2
 Ist eine Mitarbeiterin bzw. ein Mitarbeiter über das Jahresende hinaus arbeitsunfähig, wird die für die Ferienkürzung massgebende Frist
 am 1. Januar nicht unterbrochen.
-Kürzung der Ferien bei Urlaub
-§ 11. Die Gewährung von bezahltem Urlaub hat keine Kürzung der
-Ferien zur Folge.
-2
-Unbezahlter Urlaub bis zu einem Monat hat keinen Einfluss auf den
-Ferienanspruch. Dauert der unbezahlte Urlaub länger als einen Monat,
-so werden die Ferien im Verhältnis des Urlaubes zum vollen Jahr gekürzt.
 
 2
 
@@ -93,6 +94,13 @@ Ferien- und UrlaubsV
 
 162.410
 
+Kürzung der Ferien bei Urlaub
+§ 11. Die Gewährung von bezahltem Urlaub hat keine Kürzung der
+Ferien zur Folge.
+2
+Unbezahlter Urlaub bis zu einem Monat hat keinen Einfluss auf den
+Ferienanspruch. Dauert der unbezahlte Urlaub länger als einen Monat,
+so werden die Ferien im Verhältnis des Urlaubes zum vollen Jahr gekürzt.
 Finanzielle Abgeltung bei Beendigung des Arbeitsverhältnisses
 § 12. Eine finanzielle Abgeltung von Ferien ist nur dann zulässig,
 wenn die Ferien bis zur Beendigung des Arbeitsverhältnisses nicht bezogen werden können.
@@ -111,35 +119,35 @@ Urlaubsgrund in den Ferien
 Tag, einschliesslich arbeitsfreien Samstag oder Sonntag, so wird der Urlaub nicht vor- oder nachgewährt.
 2
 Ebenso begründet freiwillig nicht bezogener Urlaub keinen Anspruch auf Ersatz.
-Bezahlter Urlaub während der Erbringung von entschädigungspflichtigen Dienstleistungen gemäss dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz).1)
-§ 15.1) Für die Erbringung von entschädigungspflichtigen obligatorischen Dienstleistungen gemäss Art. 1a Abs. 1–3 des Erwerbsersatzgesetzes wird bezahlter Urlaub von längstens vier Monaten gewährt. Für
+Bezahlter Urlaub während der Erbringung von entschädigungspflichtigen Dienstleistungen gemäss dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz).2)
+§ 15.2) Für die Erbringung von entschädigungspflichtigen obligatorischen Dienstleistungen gemäss Art. 1a Abs. 1–3 des Erwerbsersatzgesetzes wird bezahlter Urlaub von längstens vier Monaten gewährt. Für
 obligatorische Feuerwehrdienstleistungen wird bezahlter Urlaub im
 Umfang des obligatorischen Feuerwehrdienstes des Kantons BaselStadt gewährt.
 2
 Für diejenigen Dienstleistungen, die während eines Jahres den genannten Umfang übersteigen, sowie für freiwilligen Dienst und für aus
 dem Dienst resultierende selbstverschuldete Arbeitsverhinderung ist
 der Anspruch auf den Erwerbsersatz beschränkt.
-3
-Während der Dauer der Lohnzahlung fällt die Erwerbsausfallentschädigung an den Arbeitgeber.
-4
-Für die Erfüllung gesetzlicher Pflichten eines Wohnsitzstaates der
-Europäischen Union sowie der EFTA wird bezahlter Urlaub gemäss
-Abs. 1 und 2 gewährt. Abs. 3 findet sinngemäss Anwendung.
-
-1)
+2)
 
 § 15 samt Titel in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 1. 1.
 2008).
 
 3
-1. 10. 2008 80
+1. 1. 2009 81
 
 162.410
 
 Staatspersonal: Dienstverhältnis
 
+3
+
+Während der Dauer der Lohnzahlung fällt die Erwerbsausfallentschädigung an den Arbeitgeber.
+4
+Für die Erfüllung gesetzlicher Pflichten eines Wohnsitzstaates der
+Europäischen Union sowie der EFTA wird bezahlter Urlaub gemäss
+Abs. 1 und 2 gewährt. Abs. 3 findet sinngemäss Anwendung.
 Bezahlter Urlaub bei Dienstjubiläum
-§ 15a.2) Mitarbeiterinnen und Mitarbeiter haben ab 20 Dienstjahren
+§ 15a.3) Mitarbeiterinnen und Mitarbeiter haben ab 20 Dienstjahren
 mit jedem Dienstaltersgeschenk Anspruch auf einen Tag bezahlten Urlaub.
 Bezahlter Urlaub für die Ausübung eines öffentlichen Amtes
 § 16. Als öffentliches Amt gemäss § 20 Abs. 1 des Personalgesetzes
@@ -160,7 +168,20 @@ Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 li
 Für Abwesenheiten infolge Ausübung eines öffentlichen Amtes gemäss Abs. 1 lit. b bis e können im erforderlichen Ausmass jedoch maximal 15 Arbeitstage pro Jahr bezahlter Urlaub bewilligt werden.
 Bezahlter Urlaub für die Mitwirkung in Personalverbänden
 § 17. Soweit es die Ausübung der Funktion gestattet, kann Verbandsfunktionärinnen und -funktionären für die Mitwirkung in Personalverbänden, namentlich für die Teilnahme an Sitzungen von Personalverbänden und zur Beratung betrieblicher Fragen bezahlter Urlaub bewilligt werden.
+
+3)
+
+4
+
+§ 15a eingefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008, publiziert am
+6. 9. 2008).
+
+Ferien- und UrlaubsV
+
+162.410
+
 2
+
 Sofern Verbandsfunktionärinnen und -funktionäre von ihrem Personalverband ein entsprechendes Mandat haben, kann ihnen pro Jahr bezahlter Urlaub im folgenden Umfang bewilligt werden:
 – als Delegierte von Personalverbänden in Dachorganisationen oder
 zwischenstaatlichen Arbeitsgemeinschaften:
@@ -172,20 +193,8 @@ die erforderliche Arbeitszeit, maximal 10 Arbeitstage
 die erforderliche Arbeitszeit, maximal 5 Arbeitstage.
 3
 Die in Abs. 2 in unterschiedlicher Höhe gewährten Arbeitstage können nicht kumuliert werden.
-
-2)
-
-4
-
-§ 15a eingefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008, publiziert am
-6. 9. 2008).
-
-Ferien- und UrlaubsV
-
-162.410
-
 Bezahlter Urlaub für persönliche Angelegenheiten
-§ 18.3) Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten
+§ 18.4) Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten
 Urlaub in folgendem Umfang:
 1. Heirat oder Eintragung der Partnerschaft der
 Mitarbeiterin bzw. des Mitarbeiters . . . . . . . . . . . 2 Arbeitstage
@@ -207,6 +216,20 @@ stehenden Personen:
 Bestattung in Basel und Umgebung . . . . . . . . . . . bis ½ Arbeitstag
 bei grösserer Entfernung . . . . . . . . . . . . . . . . . . . bis 1 Arbeitstag
 8. Wohnungswechsel . . . . . . . . . . . . . . . . . . . . . . . . . 1 Arbeitstag
+
+4)
+
+§ 18: Abs. 1 Ziff. 1 und 2 sowie Abs. 2 in der Fassung des RRB vom 11. 7. 2006
+(wirksam seit 10. 12. 2006); Abs. 1 Ziff 4 und 5 in der Fassung des RRB vom
+11. 12. 2007 (wirksam seit 1. 1. 2008).
+
+5
+1. 1. 2009 81
+
+162.410
+
+Staatspersonal: Dienstverhältnis
+
 9. Im erforderlichen Umfang bei Vorladungen vor eine Behörde oder
 ein Gericht als Zeugin, Zeuge, Auskunftsperson oder Expertin,
 Experte
@@ -215,27 +238,13 @@ Als nahe Angehörige im Sinne dieser Verordnung gelten alle im gleichen Haushalt
 Person, mit welcher eine faktische Lebensgemeinschaft geführt wird,
 die Kinder, die Eltern, die Geschwister, Stiefeltern und Stiefgeschwister sowie die Eltern und Kinder der Ehegattin bzw. des Ehegatten, der
 eingetragenen Partnerin bzw. des eingetragenen Partners und der Person, mit welcher eine faktische Lebensgemeinschaft geführt wird.
-
-3)
-
-§ 18: Abs. 1 Ziff. 1 und 2 sowie Abs. 2 in der Fassung des RRB vom 11. 7. 2006
-(wirksam seit 10. 12. 2006); Abs. 1 Ziff 4 und 5 in der Fassung des RRB vom
-11. 12. 2007 (wirksam seit 1. 1. 2008).
-
-5
-1. 10. 2008 80
-
-162.410
-
-Staatspersonal: Dienstverhältnis
-
 Objektive Arbeitsverhinderung
 § 19. Kein bezahlter Urlaub wird gewährt, wenn eine Mitarbeiterin
 oder ein Mitarbeiter aus einem Grund, der nicht in den persönlichen
 Verhältnissen der Mitarbeiterin oder des Mitarbeiters liegt, oder
 wegen höherer Gewalt an der Arbeitsleistung verhindert ist.
 iv. unbezahlter urlaub
-§ 20.4) Zuständig zur Bewilligung von unbezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
+§ 20.5) Zuständig zur Bewilligung von unbezahltem Urlaub ist die Anstellungsbehörde, sofern sie diese Kompetenz nicht delegiert hat.
 2
 Beginn und Ende des unbezahlten Urlaubes müssen immer festgelegt werden.
 3
@@ -252,6 +261,18 @@ Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin bzw.
 dem Mitarbeiter bezüglich der Pensionskassenversicherung das Wahlrecht zu, entweder die Vollversicherung unter Übernahme sowohl der
 Arbeitnehmer- als auch der Arbeitgeberbeiträge für die Dauer des gesamten unbezahlten Urlaubs weiterzuführen oder aber nur eine
 Risikoversicherung für Tod und Invalidität abzuschliessen unter Übernahme des Risikobeitrags für die gesamte Dauer des unbezahlten Urlaubs.
+
+5)
+
+6
+
+§ 20 Abs. 4 und 5 beigefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008,
+publiziert am 6. 9. 2008).
+
+Ferien- und UrlaubsV
+
+162.410
+
 v. schluss- und übergangsbestimmungen
 Übergangsbestimmung
 § 21. Allfällige Ferienrestanzen aus den Jahren 2004 und früher sind
@@ -261,9 +282,6 @@ Aufhebung von Erlassen
 Verordnung betreffend Ferien und Urlaub der Beamten und Angestellten des Kantons Basel-Stadt vom 15. September 1970 aufgehoben.
 § 23. Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar
 2005 wirksam.
-4)
 
-6
-
-§ 20 Abs. 4 und 5 beigefügt durch RRB vom 2. 9. 2008 (wirksam seit 1. 1. 2008,
-publiziert am 6. 9. 2008).
+7
+1. 1. 2009 81
