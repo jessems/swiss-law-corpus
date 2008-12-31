@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "321.1"
 title: "Strafprozessordnung für den Kanton Zug"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108073/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20405"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 20
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 b) wenn die Tat neben andern im Hinblick auf die zu erwartende Gesamtstrafe oder Massnahme keinen wesentlichen Einfluss hätte,
@@ -142,7 +142,7 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 20
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 4
@@ -235,7 +235,7 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 20
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 Erstreckt sich das Verfahren über längere Zeit, können Abschlagszahlungen
@@ -322,7 +322,7 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 20
 2)
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 2
@@ -408,7 +408,7 @@ offensichtlich kein Grund für eine Strafuntersuchung ergibt.
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 2
@@ -499,7 +499,7 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 20
 vom 25. Jan. 2007.
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 16bis 1)
@@ -592,7 +592,7 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 20
 2)
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 2
@@ -687,7 +687,7 @@ weiter.
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 4
@@ -778,7 +778,7 @@ Haus aufzuhalten;
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 17
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 4. die Auflage, sich regelmässig bei einer Amtsstelle zu melden;
@@ -869,7 +869,7 @@ Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633) und vom 25. Jan. 2007 (
 am 1. Jan. 2008.
 
 19
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 1. körperlich untersucht werden, namentlich zur Entdeckung von Tatspuren;
@@ -963,7 +963,7 @@ Fassung gemäss § 47 PolG vom 30. Nov. 2006 (GS 29, 11); in Kraft am 1. Jan. 20
 2)
 
 21
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 4
@@ -1050,7 +1050,7 @@ Der Privatkläger kann zur schriftlichen Vervollständigung der Strafklage angeh
 Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 633); in Kraft am 1. Jan. 2003.
 
 23
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 26bis 1)
@@ -1134,7 +1134,7 @@ Fassung gemäss § 42 Ziff. 3 des Sozialhilfegesetzes vom 16. Dez. 1982 (GS 22, 
 2)
 
 25
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 3
@@ -1224,7 +1224,7 @@ Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 20
 1)
 
 27
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 3
@@ -1321,7 +1321,7 @@ bestimmte Person geführt wurde, so erlässt die Staatsanwaltschaft in sinngemä
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 29
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 2
@@ -1418,7 +1418,7 @@ sein können.
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 31
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 411)
@@ -1510,7 +1510,7 @@ mit der Hauptsache weitergezogen werden.
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 33
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 47
@@ -1604,7 +1604,7 @@ Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 20
 Aufgehoben durch Änderung vom 25. Jan. 2007 (GS 29, 133).
 
 35
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 2
@@ -1702,7 +1702,7 @@ Stellungnahme angesetzt. Eine Verhandlung findet statt, wenn
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 37
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 1. eine unbedingte Freiheitsstrafe von über sechs Monaten oder die Anordnung einer Massnahme nach Art. 59 – 61 und 63 StGB in Betracht fallen;
@@ -1784,7 +1784,7 @@ Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 20
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 39
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 bleiben Übertretungen, die in die Kompetenz der Gemeinderäte fallen. Wird
@@ -1879,7 +1879,7 @@ Eingefügt durch Änderung vom 15. März 1979 (GS 21, 241).
 2)
 
 41
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 69 ter 1)
@@ -1970,7 +1970,7 @@ Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 20
 2)
 
 43
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 3
@@ -2061,7 +2061,7 @@ Aufgehoben durch Änderung vom 19. Dez. 2002 (GS 27, 633)
 1)
 
 45
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 751)
@@ -2151,7 +2151,7 @@ gegen die ungesetzliche Anordnung einer Überwachung (§ 21ter);
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 47
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 6. gegen die Einstellungsverfügung des Staats- oder Jugendanwalts (§ 34);
@@ -2238,7 +2238,7 @@ Fassung gemäss Änderung vom 5. Juli 2007 (Aufgabenteilung NFA; GS 29, 331); in
 2)
 
 49
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 Aufsicht über die Vollstreckung von Schutzmassnahmen und Strafen gegenüber Jugendlichen aus.
@@ -2259,7 +2259,8 @@ Sie ist ausserdem zuständig für:
 3. die Unbrauchbarmachung oder Vernichtung von eingezogenen Gegenständen, soweit das Gericht dies nicht bereits angeordnet hat (Art. 69 Abs. 2
 StGB).
 3
-Die Verfügungen der Sicherheitsdirektion können im Rahmen des Verwaltungsrechtspflegegesetzes2) an den Regierungsrat oder an das Verwaltungsgericht weitergezogen werden.
+Beschwerden gegen Entscheide der Sicherheitsdirektion sind im Rahmen des Verwaltungsrechtspflegegesetzes an den Regierungsrat zu richten.2)
+
 § 84bis 1)
 d) Jugendanwalt
 Dem Jugendanwalt obliegt der Vollzug der Schutzmassnahmen und Strafen gegenüber Jugendlichen.
@@ -2275,7 +2276,7 @@ teilweise erlassen werden.
 2)
 
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
-BGS 162.1
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 
 50
 
@@ -2321,7 +2322,7 @@ Die Zuständigkeit richtet sich nach § 2 Abs. 2 StPO.1)
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
 51
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 871)
@@ -2416,7 +2417,7 @@ GS 5, 119
 2)
 
 53
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 321.1
 § 991)
@@ -2492,4 +2493,4 @@ schriftlichen Verfahren über die nicht geregelten Fragen des Übergangsrechts.
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 133); in Kraft am 1. Jan. 2008.
 
 55
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
