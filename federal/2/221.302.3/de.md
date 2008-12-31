@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302.3
 
 (Revisionsaufsichtsverordnung, RAV)
-vom 22. August 2007 (Stand am 1. Januar 2008)
+vom 22. August 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 15 Absatz 2, 21 Absatz 3, 33 Absatz 2,
@@ -55,13 +55,6 @@ Form des Gesuchs
 1 Das Gesuch um Zulassung ist in elektronischer Form und auf Papier einzureichen.
 2 Das Gesuch auf Papier muss unterzeichnet sein.
 
-Art. 3
-
-Inhalt des Gesuchs und Unterlagen
-
-1 Die Gesuchstellerin oder der Gesuchsteller muss im Gesuch alle Angaben machen
-
-und sämtliche Unterlagen bezeichnen, aus denen hervorgeht, dass die Voraussetzungen für die Zulassung erfüllt sind.
 AS 2007 3989
 1
 SR 221.302
@@ -73,9 +66,15 @@ SR 172.010
 1
 
 221.302.3
+Art. 3
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+Inhalt des Gesuchs und Unterlagen
+
+1 Die Gesuchstellerin oder der Gesuchsteller muss im Gesuch alle Angaben machen
+
+und sämtliche Unterlagen bezeichnen, aus denen hervorgeht, dass die Voraussetzungen für die Zulassung erfüllt sind.
 2 Die Unterlagen sind erst auf Verlangen der Aufsichtsbehörde hin einzureichen.
 3 Die Unterlagen sind als Kopien des Originals einzureichen. Die Aufsichtsbehörde
 kann die Einreichung des Originals oder einer beglaubigten Kopie auf Papier oder in
@@ -123,23 +122,22 @@ Die Fachpraxis gilt als unter Beaufsichtigung erworben, wenn die Gesuchstellerin
 oder der Gesuchsteller einer Fachperson, welche die gesetzlichen Anforderungen
 erfüllt, formell unterstellt war und die Tätigkeit weisungsgebunden ausgeübt hat.
 Art. 8
+1 Natürliche
 
 Eintragung ins Handelsregister
 
-1 Natürliche
-
 Personen dürfen nur dann selbstständig Revisionsdienstleistungen
 erbringen, wenn sie als Einzelunternehmen im Handelsregister eingetragen sind.
-
-2 Revisionsunternehmen mit Sitz im Ausland dürfen nur dann Revisionsdienstleistungen nach schweizerischem Recht erbringen, wenn sie eine eingetragene Zweigniederlassung in der Schweiz haben.
 
 2
 
 Revisionsaufsichtsverordnung
 
-Art. 9
-
 221.302.3
+
+2 Revisionsunternehmen mit Sitz im Ausland dürfen nur dann Revisionsdienstleistungen nach schweizerischem Recht erbringen, wenn sie eine eingetragene Zweigniederlassung in der Schweiz haben.
+
+Art. 9
 
 Führungsstruktur
 
@@ -204,6 +202,13 @@ unternehmen in seiner letzten genehmigten Jahresrechnung für Revisionsdienstlei
 4 Für staatlich beaufsichtigte Revisionsunternehmen, die keine Prüfhonorare von
 
 Publikumsgesellschaften verbuchen, gilt Absatz 2 Buchstabe c.
+
+3
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 5 Die
 
 Aufsichtsbehörde kann die Deckungssumme im Einzelfall erhöhen, wenn
@@ -212,13 +217,6 @@ diese der Geschäftstätigkeit und den damit verbundenen Risiken sowie dem Risik
 6 Sie entscheidet im Einzelfall, welche finanziellen Sicherheiten als gleichwertig im
 
 Sinne von Absatz 1 gelten.
-
-3
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 7 Das
 
 staatlich beaufsichtigte Revisionsunternehmen muss der Aufsichtsbehörde
@@ -272,12 +270,7 @@ Revisionsaufsichtsverordnung
 221.302.3
 
 2. Abschnitt: Revisorenregister
-Art. 16
-
-Eintragung ins Revisorenregister
-
-Mit Eintritt der Rechtskraft der Zulassungsverfügung trägt die Aufsichtsbehörde die
-natürliche Person oder das Revisionsunternehmen unverzüglich ins Revisorenregister ein.
+Art. 164
 Art. 17
 
 Anforderungen an das Register
@@ -303,6 +296,9 @@ Art. 19
 Natürliche Personen
 
 Der Eintrag natürlicher Personen enthält folgende Angaben:
+
+4
+
 a.
 
 persönliche Registernummer;
@@ -340,6 +336,9 @@ i.
 
 gegebenenfalls spezialgesetzliche Zulassungen im Schweizer Prüfwesen,
 einschliesslich des Namens und der Adresse der Zulassungsbehörde.
+
+Aufgehoben durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (SR 956.161).
 
 5
 
@@ -412,25 +411,31 @@ a.
 den Namen und Vornamen der Person oder die Firma oder den Namen des
 Unternehmens gemäss Eintrag im Handelsregister;
 
-b.
+b.5 die Registernummer der Person oder die Handelsregisternummer des Unternehmens;
+c.6 die Art und die Rechtsgrundlage der Zulassung; und
+d.7 das Datum der Zulassung.
 
-die Registernummer der Person oder die Handelsregisternummer des Unternehmens; und
+5
+6
+7
 
-c.
+6
 
-die Art und die Rechtsgrundlage der Zulassung.
+Fassung gemäss Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+Fassung gemäss Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+Eingefügt durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+
+Revisionsaufsichtsverordnung
+
+221.302.3
 
 4 Die spezialgesetzlichen Aufsichtsbehörden und die Aufsichtsbehörde teilen einan-
 
 der den befristeten oder unbefristeten Entzug und jede andere Änderung einer Zulassung mit.
-
-6
-
-Revisionsaufsichtsverordnung
-
 Art. 22
-
-221.302.3
 
 Löschung des Eintrags
 
@@ -442,8 +447,7 @@ die zugelassene Person verstorben ist;
 
 b.
 
-das zugelassene Unternehmen aufgelöst und im Handelsregister gelöscht
-wurde;
+das zugelassene Unternehmen aufgelöst und im Handelsregister gelöscht wurde;
 
 c.
 
@@ -500,17 +504,15 @@ Die Daten werden nach anerkannten Normen und entsprechend dem aktuellen Stand de
 d.
 
 Es liegt eine Dokumentation zum Programm und zum Format vor.
-
-2 Die Aufsichtsbehörde regelt die Berechtigung zum Zugriff auf die Daten und auf
-
-die elektronischen Systeme in einer Verordnung.
-
 7
 
 221.302.3
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+2 Die Aufsichtsbehörde regelt die Berechtigung zum Zugriff auf die Daten und auf
+
+die elektronischen Systeme in einer Verordnung.
 3 Sie erlässt ein Betriebsreglement über:
 
 a.
@@ -575,7 +577,14 @@ gung von Revisionsdienstleistungen für Publikumsgesellschaften an Prüfungsstan
 
 international anerkannte Standards. Bestehen keine Standards oder sind diese unzureichend, so kann sie eigene Standards erlassen oder bestehende Standards ergänzen
 oder derogieren.
+
+8
+
+Revisionsaufsichtsverordnung
+
 Art. 29
+
+221.302.3
 
 Leitende Revisorinnen und Revisoren
 
@@ -583,13 +592,6 @@ Leitende Revisorinnen und Revisoren
 
 leistung eine Person bezeichnen, die die Verantwortung trägt (leitende Revisorin
 oder leitender Revisor).
-
-8
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
 2 Sie
 
 dürfen nur Personen als leitende Revisorinnen oder leitende Revisoren
@@ -639,6 +641,12 @@ Art. 33
 Bei Revisionsunternehmen, die sich freiwillig der Aufsicht unterstellt haben, überprüft die Aufsichtsbehörde Revisionsdienstleistungen für Unternehmen, die nicht
 Publikumsgesellschaften sind.
 
+9
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 4. Abschnitt: Aufsichtsbehörde
 Art. 34
 
@@ -654,11 +662,6 @@ vermitteln, die für die Erbringung von gesetzlich vorgeschriebenen Revisionsdie
 b.
 
 in einer Amtssprache des Bundes oder in Englisch durchgeführt werden.
-9
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 2 Sie kann weitere Vorschriften erlassen, insbesondere zum Inhalt der Lehrgänge
 
@@ -704,10 +707,19 @@ Grundsatz
 gen Gebühren.
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 20044 .
-4F
+mungen der Allgemeinen Gebührenverordnung vom 8. September 20048.
+
+8
+
+10
+
+SR 172.041.1
+
+Revisionsaufsichtsverordnung
 
 Art. 38
+
+221.302.3
 
 Zulassung
 
@@ -725,17 +737,6 @@ Revisionsunternehmen: 1500 Franken.
 2 Von Einzelunternehmen, in denen nur die Inhaberin oder der Inhaber Revisions-
 
 dienstleistungen erbringt, wird nur die Gebühr nach Absatz 1 Buchstabe a erhoben.
-
-4
-
-10
-
-SR 172.041.1
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
 3 Bei aussergewöhnlichem Aufwand wird die doppelte Gebühr erhoben. Auslagen
 
 werden gesondert in Rechnung gestellt.
@@ -781,6 +782,13 @@ Aufsichtsabgabe
 
 men jährlich eine Aufsichtsabgabe zur Finanzierung der nicht durch Gebühren
 gedeckten Kosten.
+
+11
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 2 Die Aufsichtsabgabe ergibt sich aus dem Verhältnis der Prüfhonorare des einzel-
 
 nen Revisionsunternehmens zur Summe aller Prüfhonorare, welche die staatlich
@@ -793,13 +801,7 @@ Art. 43
 Dauer der Abgabepflicht
 
 Die Aufsichtsabgabe ist während der Dauer der Zulassung zu entrichten.
-
-11
-
-221.302.3
 Art. 44
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 Zahlungsmodus
 
@@ -840,7 +842,14 @@ Art. 46
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
+
+12
+
+Revisionsaufsichtsverordnung
+
 Art. 47
+
+221.302.3
 
 Provisorische Zulassung
 
@@ -856,12 +865,6 @@ Gesuch abgewiesen.
 Personen, die bei einem Revisionsunternehmen angestellt oder an
 einem solchen beteiligt sind, und das jeweilige Revisionsunternehmen müssen die
 Einreichung ihrer Gesuche koordinieren.
-
-12
-
-Revisionsaufsichtsverordnung
-
-221.302.3
 
 4 Die Gesuchstellerin oder der Gesuchsteller erhält eine elektronische Bestätigung
 
@@ -896,20 +899,20 @@ Prüfung nicht bis zum 31. August 2008 erfolgreich abgeschlossen wurden.
 mehrheitlich für ein Revisionsunternehmen mit Sitz in der Schweiz tätig und haben
 sie vorwiegend Revisionsdienstleistungen nach schweizerischem Recht erbracht, so
 müssen sie weder einen Lehrgang noch eine Prüfung zum Nachweis der notwendigen Kenntnisse des schweizerischen Rechts absolvieren.
+
+13
+
+221.302.3
 Art. 49
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Qualitätssicherungssystem
 
 Revisionsunternehmen, in denen nur eine Person Revisionsdienstleistungen erbringt,
 müssen sich bis zum 31. August 2010 einem System der regelmässigen Beurteilung
 ihrer Prüftätigkeit durch gleichrangige Berufsleute (Art. 9 Abs. 2) anschliessen.
-
-13
-
-221.302.3
 Art. 50
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 Zulassung von natürlichen Personen nach altem Recht
 
@@ -920,7 +923,7 @@ Revisionsexpertinnen oder Revisionsexperten oder als Revisorinnen oder Revisoren
 zugelassen werden, wenn sie nachweisen, dass sie:
 a.
 
-am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 19925 über die
+am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 19929 über die
 fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
 
 b.
@@ -935,7 +938,7 @@ Art. 51
 Rotationspflicht
 
 Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730a Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des
-Obligationenrechts vom 16. Dezember 20056 zu laufen. Die leitende Revisorin oder
+Obligationenrechts vom 16. Dezember 200510 zu laufen. Die leitende Revisorin oder
 der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
 Art. 52
 
@@ -950,13 +953,13 @@ treten von Artikel 8 RAG in Kraft.
 3 Artikel 21 tritt am 1. September 2009 in Kraft.
 4 Die Ziffern II/7, II/8 und II/9 des Anhangs treten am 1. Januar 2008 in Kraft.
 
-5
-6
+9
+10
 
 14
 
 AS 1992 1210
-BBl 2005 7289
+AS 2007 4791
 
 Revisionsaufsichtsverordnung
 
@@ -966,28 +969,28 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 15. Juni 19927 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+Die Verordnung vom 15. Juni 199211 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
 
 1. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 19988
+vom 25. November 199812
 Anhang
-...
+…
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
-...
+…
 
-2. Organisationsverordnung vom 17. November 19999
+2. Organisationsverordnung vom 17. November 199913
 für das Eidgenössische Justiz- und Polizeidepartement
 Gliederungstitel vor Art. 29a
 
-...
+…
 Art. 29a
-...
+…
 
-7
-8
-9
+11
+12
+13
 
 [AS 1992 1210]
 SR 172.010.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -999,31 +1002,31 @@ SR 172.213.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten 
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-3. Verordnung vom 24. August 200510 über die Revisionsstelle
+3. Verordnung vom 24. August 200514 über die Revisionsstelle
 von Stiftungen
 Art. 1 Abs. 1 und 2
-...
+…
 Art. 2
 Aufgehoben
 
-4. Mitteilungsverordnung vom 10. November 200411
+4. Mitteilungsverordnung vom 10. November 200415
 Art. 3 Ziff. 25bis
-...
+…
 Anhang Ziff. 21bis
-...
+…
 
-5. Reglement der Gottfried-Keller-Stiftung vom 1. Juni 194812
+5. Reglement der Gottfried-Keller-Stiftung vom 1. Juni 194816
 Art. 26a Abs. 1
-...
+…
 
-6. Seeschifffahrtsverordnung vom 20. November 195613
+6. Seeschifffahrtsverordnung vom 20. November 195617
 Art. 5f
-...
+…
 
-10
-11
-12
-13
+14
+15
+16
+17
 
 16
 
@@ -1036,35 +1039,35 @@ Revisionsaufsichtsverordnung
 
 221.302.3
 
-7. Verordnung vom 18. April 198414 über die berufliche Alters-,
+7. Verordnung vom 18. April 198418 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge
 Art. 33
-...
+…
 Art. 36 Abs. 3
-...
+…
 
-8. Verordnung vom 27. Juni 199515 über die Krankenversicherung
+8. Verordnung vom 27. Juni 199519 über die Krankenversicherung
 Art. 86
-...
+…
 Art. 87 Abs. 1
-...
+…
 Art. 88 Abs. 1 und 2
-...
+…
 Übergangsbestimmung zur Änderung vom 22. August 2007
-...
+…
 
-9. Spielbankenverordnung vom 24. September 200416
+9. Spielbankenverordnung vom 24. September 200420
 Art. 75 Abs. 1, 1bis und 1ter
-...
+…
 
-10. Kollektivanlagenverordnung vom 22. November 200617
+10. Kollektivanlagenverordnung vom 22. November 200621
 Art. 136
-...
+…
 
-14
-15
-16
-17
+18
+19
+20
+21
 
 SR 831.441.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 832.102. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -1077,21 +1080,21 @@ SR 951.311. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-11. Aufsichtsverordnung vom 9. November 200518
+11. Aufsichtsverordnung vom 9. November 200522
 Art. 14 Abs. 2
-...
+…
 Art. 113
-...
+…
 Art. 114 Abs. 1 Bst. b
-...
+…
 Art. 115
-...
+…
 Art. 116
-...
+…
 Art. 216a
-...
+…
 
-18
+22
 
 18
 

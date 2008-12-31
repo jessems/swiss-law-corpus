@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° gennaio 2008)
+del 22 agosto 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -277,13 +277,7 @@ Ordinanza sui revisori
 221.302.3
 
 Sezione 2: Registro dei revisori
-Art. 16
-
-Iscrizione nel registro dei revisori
-
-Con l’entrata in vigore della decisione di abilitazione, l’autorità di sorveglianza
-iscrive immediatamente la persona fisica o l’impresa di revisione nel registro dei
-revisori.
+Art. 166
 Art. 17
 
 Esigenze relative al registro
@@ -313,6 +307,9 @@ Art. 19
 Persone fisiche
 
 L’iscrizione concernente una persona fisica contiene i dati seguenti:
+
+6
+
 a.
 
 numero di registrazione personale;
@@ -350,6 +347,9 @@ l’eventuale menzione dell’appartenenza a un’associazione professionale;
 i.
 
 eventuali abilitazioni fondate su leggi speciali nell’ambito del sistema svizzero dei controlli, compresi il nome e l’indirizzo dell’autorità di abilitazione.
+
+Abrogato dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RS 956.161).
 
 5
 
@@ -423,27 +423,33 @@ a.
 il cognome e il nome della persona oppure la ditta o il nome dell’impresa
 secondo iscrizione nel registro di commercio;
 
-b.
+b.7 il numero di registrazione personale della persona o il numero del registro di
+commercio dell’impresa;
+c.8 il tipo e la base legale dell’abilitazione; e
+d.9 la data dell’abilitazione.
 
-il numero di registrazione personale della persona o il numero del registro di
-commercio dell’impresa; e
-
-c.
-
-il tipo e la base legale dell’abilitazione.
-
-4 Le autorità di sorveglianza istituite da una legge speciale e l’autorità di sorveglianza
-
-si comunicano reciprocamente la revoca a tempo determinato o indeterminato e ogni
-altra modifica di un’abilitazione.
+7
+8
+9
 
 6
 
+Nuovo testo giusta il n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+Nuovo testo giusta il n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+Introdotta dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RS 956.161).
+
 Ordinanza sui revisori
 
-Art. 22
-
 221.302.3
+
+4 Le autorità di sorveglianza istituite da una legge speciale e l’autorità di sorveglianza
+si comunicano reciprocamente la revoca a tempo determinato o indeterminato e ogni
+altra modifica di un’abilitazione.
+
+Art. 22
 
 Cancellazione dell’iscrizione
 
@@ -517,6 +523,12 @@ d.
 
 deve essere allestita una documentazione relativa al programma e al formato.
 
+7
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+
 2 L’autorità di sorveglianza disciplina in un’ordinanza l’autorizzazione ad accedere ai
 
 dati e ai sistemi elettronici.
@@ -529,11 +541,6 @@ la salvaguardia periodica dei dati su supporti decentralizzati;
 b.
 
 la manutenzione dei dati e dei sistemi elettronici;
-7
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
 c.
 
@@ -582,13 +589,25 @@ Rispetto di standard di controllo
 
 1 Nel fornire servizi di revisione a società con azioni quotate in borsa, le imprese di
 
-revisione sotto sorveglianza statale devono rispettare determinati standard di controllo.
+revisione sotto sorveglianza statale devono rispettare gli standard di revisione.10
 2 Gli standard sono determinati dall’autorità di sorveglianza, che si basa su standard
 
 riconosciuti a livello nazionale e internazionale. Se non esistono standard o se questi
 si rivelano insufficienti, l’autorità di sorveglianza può emanarne di propri oppure
 prevedere estensioni o deroghe a standard esistenti.
+
+10
+
+8
+
+Nuovo testo giusta il n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+
+Ordinanza sui revisori
+
 Art. 29
+
+221.302.3
 
 Capi revisori
 
@@ -600,13 +619,6 @@ responsabile (capo revisore) per ogni servizio di revisione fornito.
 impartire istruzioni e che conoscono la loro organizzazione, le loro procedure e la loro
 strategia.
 3 Il capo revisore firma il rapporto di revisione o l’attestato di prova.
-
-8
-
-Ordinanza sui revisori
-
-221.302.3
-
 4 L’impresa di revisione annuncia immediatamente all’autorità di sorveglianza ogni
 
 sostituzione di un capo revisore, indicandone i motivi.
@@ -645,6 +657,12 @@ spontaneamente a sorveglianza
 Nel caso di imprese di revisione che si sono sottoposte spontaneamente a sorveglianza, l’autorità di sorveglianza controlla i servizi di revisione forniti a società con
 azioni non quotate in borsa.
 
+9
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+
 Sezione 4: Autorità di sorveglianza
 Art. 34
 
@@ -666,12 +684,6 @@ i corsi si tengono in una lingua ufficiale della Confederazione o in inglese.
 
 al contenuto del ciclo di corsi e dell’esame.
 3 Il ciclo di corsi può essere tenuto dalla stessa autorità di sorveglianza.
-
-9
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
 Art. 35
 
@@ -710,9 +722,19 @@ Principio
 prestazioni.
 2 Nella misura in cui la presente ordinanza non prevede una regolamentazione parti-
 
-colare, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 20046
-sugli emolumenti.
+colare, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
+200411 sugli emolumenti.
+11
+
+10
+
+RS 172.041.1
+
+Ordinanza sui revisori
+
 Art. 38
+
+221.302.3
 
 Abilitazione
 
@@ -733,17 +755,6 @@ revisione, viene riscosso unicamente l’emolumento di cui al capoverso 1 letter
 3 In caso di oneri straordinari, viene riscosso un emolumento doppio. Le spese
 
 vengono contabilizzate separatamente.
-
-6
-
-10
-
-RS 172.041.1
-
-Ordinanza sui revisori
-
-221.302.3
-
 4 Per la valutazione della domanda di abilitazione di imprese di revisione sotto
 
 sorveglianza statale è riscosso un emolumento in funzione del tempo impiegato. La
@@ -791,6 +802,12 @@ statale una tassa annua per finanziare le spese non coperte dagli emolumenti.
 
 singola impresa di revisione e la somma di tutti gli onorari contabilizzati dalle imprese
 di revisione sotto sorveglianza statale. Essa ammonta almeno a 10 000 franchi.
+11
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+
 3 Sono determinanti gli onorari ai sensi dell’articolo 11 capoverso 3.
 
 Art. 43
@@ -798,13 +815,6 @@ Art. 43
 Durata dell’obbligo di pagare la tassa
 
 La tassa di sorveglianza è dovuta per la durata dell’abilitazione.
-
-11
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
-
 Art. 44
 
 Modalità di pagamento
@@ -856,6 +866,12 @@ che si tratta di un’abilitazione provvisoria.
 2 Se le condizioni di abilitazione non sono manifestamente soddisfatte, l’abilitazione
 
 provvisoria è negata.
+12
+
+Ordinanza sui revisori
+
+221.302.3
+
 3 Le persone fisiche impiegate presso un’impresa di revisione, o che vi partecipano, e
 
 l’impresa di revisione devono coordinare la presentazione delle loro domande.
@@ -863,13 +879,6 @@ l’impresa di revisione devono coordinare la presentazione delle loro domande.
 
 riceve una comunicazione elettronica di ogni abilitazione provvisoria di imprese sotto
 sorveglianza statale.
-
-12
-
-Ordinanza sui revisori
-
-221.302.3
-
 5 L’autorità di sorveglianza impartisce alle persone e imprese con abilitazione provvisoria un termine ragionevole entro cui trasmettere la documentazione relativa alla
 domanda. Nel contempo commina la revoca dell’abilitazione provvisoria nel caso in
 cui la documentazione non fosse prodotta entro il termine impartito. Per motivi gravi e
@@ -907,7 +916,18 @@ Sistema di assicurazione della qualità
 
 Le imprese di revisione in cui soltanto una persona fornisce servizi di revisione
 devono aderire, entro il 31 agosto 2010, a un sistema di valutazione periodica della
-loro attività di controllo da parte di professionisti di pari grado (art. 9 cpv. 2).7
+loro attività di controllo da parte di professionisti di pari grado (art. 9 cpv. 2).12
+
+12
+
+RU 2007 4419
+
+13
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
+
 Art. 50
 
 Abilitazione di persone fisiche che hanno operato in base al diritto
@@ -918,22 +938,11 @@ anteriore
 applicazione dell’articolo 43 capoverso 6 LSR, se dimostrano che:
 a.
 
-7
-8
-
 entro il 1° luglio 1992 hanno potuto seguire una delle formazioni e la relativa
-pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 19928
+pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199213
 sui requisiti professionali dei revisori particolarmente qualificati;
 
-RU 2007 4419
-[RU 1992 1210]
-
-13
-
-221.302.3
 b.
-
-Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
 dal 1° luglio 1992 sono stati attivi prevalentemente e senza interruzioni
 significative nei campi della contabilità e della revisione contabile.
@@ -946,7 +955,7 @@ Art. 51
 Obbligo di rotazione
 
 Il termine di sette anni per la rotazione dei capi revisori (art. 730a cpv. 2 CO) decorre
-dall’entrata in vigore della modifica del 16 dicembre 20059 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
+dall’entrata in vigore della modifica del 16 dicembre 200514 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
 annuali al massimo.
 Art. 52
 
@@ -959,11 +968,13 @@ temporaneamente all’articolo 8 LSR.
 3 L’articolo 21 entra in vigore il 1° settembre 2009.
 4 I numeri II/7, II/8 e II/9 dell’allegato entrano in vigore il 1° gennaio 2008.
 
-9
+13
+14
 
 14
 
-FF 2005 6473
+[RU 1992 1210]
+RU 2007 4751
 
 Ordinanza sui revisori
 
@@ -973,31 +984,31 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 15 giugno 199210 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
+L’ordinanza del 15 giugno 199215 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 25 novembre 199811
+1. Ordinanza del 25 novembre 199816
 sull’organizzazione del Governo e dell’Amministrazione
 Allegato
-...
+…
 
-2. Ordinanza del 17 novembre 199912
+2. Ordinanza del 17 novembre 199917
 sull’organizzazione del Dipartimento federale di giustizia e polizia
 Titolo prima dell’art. 29a
-...
+…
 Art. 29a
-...
+…
 
-3. Ordinanza del 24 agosto 200513
+3. Ordinanza del 24 agosto 200518
 concernente l’ufficio di revisione delle fondazioni
 Art. 1 cpv. 1 e 2
-...
+…
 
-10
-11
-12
-13
+15
+16
+17
+18
 
 [RU 1992 1210]
 RS 172.010.1. La modifica qui appresso è inserita nella O menzionata.
@@ -1013,32 +1024,32 @@ Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 Art. 2
 Abrogato
 
-4. Ordinanza del 10 novembre 200414
+4. Ordinanza del 10 novembre 200419
 concernente la comunicazione di decisioni penali cantonali
 Art. 3 n. 25bis
-...
+…
 Allegato n. 21bis
-...
+…
 
-5. Regolamento della fondazione Goffredo Keller, del 1° giugno 194815
+5. Regolamento della fondazione Goffredo Keller, del 1° giugno 194820
 Art. 26a cpv. 1
-...
+…
 
-6. Ordinanza del 20 novembre 195616 sulla navigazione marittima
+6. Ordinanza del 20 novembre 195621 sulla navigazione marittima
 Art. 5f
-...
+…
 
-7. Ordinanza del 18 aprile 198417 sulla previdenza professionale
+7. Ordinanza del 18 aprile 198422 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità
 Art. 33
-...
+…
 Art. 36 cpv. 3
-...
+…
 
-14
-15
-16
-17
+19
+20
+21
+22
 
 16
 
@@ -1051,35 +1062,35 @@ Ordinanza sui revisori
 
 221.302.3
 
-8. Ordinanza del 27 giugno 199518 sull’assicurazione malattie
+8. Ordinanza del 27 giugno 199523 sull’assicurazione malattie
 Art. 86
-...
+…
 Art. 87 cpv. 1
-...
+…
 Art. 88 cpv. 1 e 2
-...
+…
 Disposizione transitoria relativa alla modifica del 22 agosto 2007
-...
+…
 
-9. Ordinanza del 24 settembre 200419
+9. Ordinanza del 24 settembre 200424
 sul gioco d’azzardo e le case da gioco
 Art. 75 cpv. 1, 1bis e 1ter
-....
+…
 
-10. Ordinanza del 22 novembre 200620
+10. Ordinanza del 22 novembre 200625
 sugli investimenti collettivi di capitale
 Art. 136
-...
+…
 
-11. Ordinanza del 9 novembre 200521
+11. Ordinanza del 9 novembre 200526
 sulla sorveglianza delle imprese di assicurazione private
 Art. 14 cpv. 2
-...
+…
 
-18
-19
-20
-21
+23
+24
+25
+26
 
 RS 832.102. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 935.521. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -1093,14 +1104,14 @@ RS 961.011. Le modifiche qui appresso sono inserite nell’O menzionata.
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
 Art. 113
-...
+…
 Art. 114 cpv. 1, frase introduttiva e lett. b
-...
+…
 Art. 115
-...
+…
 Art. 116
-...
+…
 Art. 216a
-...
+…
 
 18
