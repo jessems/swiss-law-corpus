@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "312.41"
 title: "LOI d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/125873/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/125885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22535"
 format: "pdf"
 ---
 
-Adopté le 16.12.1992, entrée en vigueur le 05.03.1993 - Etat au 01.01.2005 (en vigueur)
+Adopté le 16.12.1992, entrée en vigueur le 05.03.1993 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 312.41
@@ -156,15 +156,15 @@ du 22 octobre 1997 fixant la procédure de recours devant les autorités adminis
 
 Le DIRE, par le Service de justice et législation, peut se faire communiquer le dossier pénal lorsqu'une enquête a été
 ouverte.
-d) Notification et recours 1
+d) Notification et recours 1, 3
 Art. 14
 1
 L'instruction close, le DIRE, par le Service de justice et législation A, notifie à la victime sa décision, sommairement
 motivée.
 2
 
-Il y a recours au Tribunal cantonal des assurances. Le recours s'exerce par écrit dans un délai de vingt jours dès la
-communication de la décision attaquée.
+Il y a recours au Tribunal cantonal.
+
 Art. 15
 Gratuité 1
 1
@@ -186,23 +186,23 @@ Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 05.03.1993.
+Entrée en vigueur : 05.03.1993.
 
 Tableau des modifications ( LVLAVI )
 
 312.41
 
 en vigueur
-Etat au 01.01.2005
+Etat au 01.01.2009
 
 Loi d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux
 victimes d'infractions (LVLAVI)
+EMPL :
+14.12.1992 pm 2937, 2988
+
 du 16.12.1992
 
 (RA/FAO 1992 479)
-
-EMPL :
-14.12.1992 pm 2937, 2988
 
 1er débat :
 14.12.1992 pm 3007, 3008
@@ -210,12 +210,23 @@ EMPL :
 2ème débat :
 16.12.1992 am 3185, 3186
 
-312.41-01
+ev le 05.03.1993
 
-modif. en
+(RA/FAO 1992 479)
+
+Abrogé et remplacé par loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RSV 312.41)
+
+312.41-01
 
 (RA/FAO 1999 366)
 
+modif. en
+
+ev le 01.01.2000
+
+(RA/FAO 1999 366)
+
+bloc le 15.06.1999
 EMPL :
 08.06.1999 pm 1346
 
@@ -255,26 +266,33 @@ Modification
 Modification
 Abrogation
 
-ev le 05.03.1993
-
-(RA/FAO 1992 479)
-
-ev le 01.01.2000
-
-(RA/FAO 1999 366)
-
-bloc le 15.06.1999
-
 Alinéa(s)
 
 1
 2
 
+(RA/FAO 2003 754)
+
 312.41-02
 
 modif. en
 
-(RA/FAO 2003 754)
+EMPL :
+03.11.2003 am 3938
+
+1er débat :
+11.11.2003 am 4435
+
+2ème débat :
+24.11.2003 am 4987
+
+Art.
+8
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 historique article
@@ -294,31 +312,15 @@ ev le 01.01.2005
 (RA/FAO 2004 852)
 
 bloc le 24.11.2003
-EMPL :
-03.11.2003 am 3938
-
-1er débat :
-11.11.2003 am 4435
-
-2ème débat :
-24.11.2003 am 4987
-
-Art.
-8
-
-En vigueur le
-
-Etat
-Modification
 
 Alinéa(s)
 2
 
 312.41-03
 
-modif. en
-
 (RA/FAO 20.05.2008)
+
+modif. en
 
 historique article
 
@@ -331,6 +333,8 @@ Actes liés
 Art.
 14
 
+312.41-99
+
 Alinéa(s)
 2
 
@@ -339,7 +343,24 @@ En vigueur le
 Etat
 Modification
 
+(RA/FAO 06.03.2009)
+
+acte
+
 historique article
+
+ev le 01.05.2009
+
+abrogé le 24.02.2009
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+(RA/FAO 28.04.2009)
 
 Tableau des commentaires (LVLAVI)
 
@@ -349,23 +370,23 @@ en vigueur
 
 lien vers acte en vigueur
 
-Loi d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux victimes
-d'infractions (LVLAVI)
+Loi d'application de la loi fédérale du 4 octobre 1991 sur l'aide aux
+victimes d'infractions (LVLAVI)
 du 16.12.1992
 Préambule
-Comm. A : Loi fédérale du 04.10.1991 sur l’aide aux victimes d’infractions (RS 312.5)
+Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l’aide aux victimes d’infractions (RS 312.5)
+Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l’aide aux victimes d’infractions (RS 312.5)
+Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
 
 Art. 7
 
@@ -377,7 +398,7 @@ Art. 8
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l’aide aux victimes d’infractions (RS 312.5)
+Comm. A : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
 Comm. B : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 10
@@ -391,7 +412,7 @@ Art. 11
 lien vers article
 
 Comm. A : Actuellement Service juridique et législatif
-Comm. B : Loi fédérale du 04.10.1991 sur l’aide aux victimes d’infractions (RS 312.5)
+Comm. B : Actuellement loi fédérale du 23.03.2007 sur l’aide aux victimes d’infractions (RS 312.5)
 
 Art. 13
 
