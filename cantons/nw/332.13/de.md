@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "332.13"
 title: "Verordnung über den Schutz der Moore von nationaler Bedeutung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65800/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12754"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ Zweck
 
 1 Der Beschluss bezweckt den Schutz und Unterhalt der Moore im Sinne von Art. 18a des Bundesgesetzes über den
 Natur- und Heimatschutz.
-2 Zum Schutzziel gehören insbesondere die Erhaltung der standortheimischen Pflanzen- und Tierwelt und
-ihrer ökologischen Grundlagen sowie die Erhaltung der geomorphologischen Eigenart der Moore.
+2 Zum Schutzziel gehören insbesondere die Erhaltung der standort-heimischen Pflanzen- und Tierwelt und ihrer
+ökologischen Grundlagen sowie die Erhaltung der geomorphologischen Eigenart der Moore.
 
 Art. 2
 
@@ -67,9 +67,12 @@ das Errichten von Bauten und Anlagen aller Art;
 
 die Vornahme von Bodenveränderungen sowie das Ablagern von Gegenständen aller Art;
 
-3.
+3. 11
 
-das Ausbringen von Stoffen oder Erzeugnissen im Sinne der Stoffverordnung vom 9. Juni 1986 7 ;
+das Ausbringen von Pflanzenschutzmitteln und Düngern gemäss den Anhängen 2.5 und 2.6 der
+eidgenössischen Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten
+besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung,
+ChemRRV) 12 ;
 
 4.
 
@@ -207,3 +210,11 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 10
 
 heute Art. 46 Naturschutzgesetz, NG 331.1
+
+11
+
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2087, A 2009, 2; in Kraft seit 1. Januar 2009
+
+12
+
+SR 814.81
