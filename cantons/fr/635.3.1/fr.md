@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.3.1"
 title: "Gesetz betreffend besondere Besteuerung der Immobilien von Gesellschaften, Vereinen und Stiftungen"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/18493/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4326"
 format: "pdf"
 ---
@@ -24,25 +24,27 @@ Décrète :
 Art. 1
 I. En général, Assujettissement
 1 Les sociétés anonymes, les sociétés à responsabilité limitée, les sociétés
-en commandite par actions, les sociétés coopératives, les associations et,
-d’une manière générale, toutes les sociétés possédant la personnalité
-morale, ainsi que les fondations, sont astreintes à un impôt annuel et
-proportionnel à la valeur fiscale des immeubles dont elles sont
-propriétaires au premier janvier de l’année fiscale.
+en commandite par actions, les sociétés coopératives, les associations, les
+placements collectifs qui possèdent des immeubles en propriété directe, les
+sociétés d’investissement à capital fixe et, d’une manière générale, toutes
+les sociétés possédant la personnalité morale, ainsi que les fondations, sont
+astreints à un impôt annuel et proportionnel à la valeur fiscale des
+immeubles dont ils sont propriétaires au 1er janvier de l’année fiscale.
 2 Elles sont exonérées de cet impôt pour les immeubles ou parties
 d’immeubles qu’elles utilisent pour l’exploitation de leur commerce ou de
 leur industrie ou pour le logement de leur personnel.
 Art. 2
 Exemption et exonération
-1 Sont exemptées les personnes morales de droit public, les fondations
-ecclésiastiques, les sociétés et fondations poursuivant exclusivement un but
-religieux ou de charité, les corporations et fondations déclarées d’utilité
-publique ayant leur siège dans le canton ou dans un canton assurant la
-réciprocité.
+Sont exemptées les personnes morales de droit public, les fondations
+ecclésiastiques, les sociétés et fondations poursuivant exclusivement un
+but religieux ou de charité, les corporations et fondations déclarées
+d’utilité publique ayant leur siège dans le canton ou dans un canton
+assurant la réciprocité.
 2 Le Conseil d’Etat statue sur les exemptions.
 3 Les associations, fondations et les sociétés coopératives propriétaires
-d’immeubles qui ne font aucune répartition de bénéfice sous quelque forme
-que ce soit, sauf sous la forme d’une réduction de loyer ou du paiement
+d’immeubles qui ne font aucune répartition de bénéfice sous quelque
+forme que ce soit, sauf sous la forme d’une réduction de loyer ou du
+1
 
 1
 
@@ -50,8 +52,8 @@ Imposition des immeubles des sociétés et fondations – L
 
 635.3.1
 
-d’un dividende ne dépassant pas le taux fixé par le Conseil d’Etat, sont
-exonérées de l’impôt pour l’exercice en cours.
+paiement d’un dividende ne dépassant pas le taux fixé par le Conseil
+d’Etat, sont exonérées de l’impôt pour l’exercice en cours.
 4 Les institutions de prévoyance de droit privé qui ont la personnalité
 juridique et les institutions de prévoyance de droit public ne sont pas
 exemptées.
@@ -70,6 +72,7 @@ des immeubles ou à aliéner, gérer ou exploiter un ou des immeubles leur
 appartenant ou dont les immeubles représentent le principal actif.
 Art. 5
 1 Les sociétés et associations visées à l’article 4 sont exonérées de l’impôt
+
 au taux complémentaire :
 a) lorsqu’elles produisent, avec leur déclaration d’impôt, un état
 nominatif, au 1er janvier, de leurs actionnaires, associés, porteurs de
