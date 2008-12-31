@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "725.01"
 title: "LOI sur les routes"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/132694/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/132706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23631"
 format: "pdf"
 ---
 
-Adopté le 10.12.1991, entrée en vigueur le 01.04.1992 - Etat au 01.01.2007 (en vigueur)
+Adopté le 10.12.1991, entrée en vigueur le 01.04.1992 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les routes
@@ -79,7 +79,7 @@ Arrondissements de voyers 5
 Le canton est divisé en arrondissements, placés sous la responsabilité de voyers.
 2
 
-Le Conseil d¿Etat définit, par voie réglementaire, le nombre des arrondissements.
+Le Conseil d'Etat définit, par voie réglementaire, le nombre des arrondissements.
 
 Art. 4
 
@@ -98,15 +98,15 @@ d. autres routes secondaires;
 e. routes de berges, situées sur le domaine public cantonal construites sur des berges de cours d'eau ou de canaux
 et destinées en priorité à l'entretien de ceux-ci;
 f. passages publics en faveur du canton.
-2
-
-La classification des routes cantonales fait l'objet d'un règlement du Conseil d'Etat A; lorsqu'une modification de cette
-classification est envisagée, les communes territoriales sont consultées au préalable.
 
 725.01
 
 L. routes
 
+2
+
+La classification des routes cantonales fait l'objet d'un règlement du Conseil d'Etat A; lorsqu'une modification de cette
+classification est envisagée, les communes territoriales sont consultées au préalable.
 c) Routes communales 4
 Art. 6
 1
@@ -146,14 +146,14 @@ l'aménagement du territoire et de la protection de l'environnement.
 Les éléments déterminés par des études de base sont adjoints au plan directeur d'aménagement du territoire sous forme de
 fiches de coordination tenues à jour.
 Art. 9
-Plans d'affectation fixant des limites de constructions
+Plans d'affectation fixant des limites de constructions 7
 1
 Il peut être établi, pour les routes ou fractions de routes existantes ou à créer, des plans d'affectation fixant la limite des
 constructions. Ces plans peuvent comporter un gabarit d'espace libre, ainsi qu'une limite secondaire pour les constructions
 souterraines et les dépendances de peu d'importance.
 2
 
-Une zone réservée peut être adoptée par le Conseil d'Etat d'office ou à la requête d'une commune concernée.
+Une zone réservée peut être adoptée par le département d'office ou à la requête d'une commune concernée.
 
 3
 
@@ -194,15 +194,16 @@ applicables par analogie.
 
 Pour les plans cantonaux, l'autorité d'adoption est le département. Les articles 73 et 74 LATC sont applicables par
 analogie.
+
+Routes et voies de communications en général
+
+725.01
+
 Art. 14
 Acquisition de terrains
 1
 Les terrains nécessaires à l'ouvrage peuvent être acquis de gré à gré, par remaniement parcellaire ou par expropriation.
-
-Routes et voies de communications en général
 2
-
-725.01
 
 Les expropriations nécessaires à la réalisation de l'ouvrage font l'objet d'une procédure distincte. La loi sur l'expropriation
 est applicable.
@@ -292,6 +293,11 @@ soumises à l'approbation du département. Les communes peuvent en outre adopter
 
 A l'exception des routes désignées à l'article 6, lettre c, les tronçons ainsi fermés à la circulation seront dûment signalés et
 leur liste publiée.
+
+725.01
+
+L. routes
+
 Art. 24
 Phénomènes naturels
 1
@@ -299,10 +305,7 @@ Lorsque la sécurité de la circulation sur une route cantonale ou communale n'e
 menacée par un phénomène naturel, la municipalité, ou à défaut l'autorité cantonale compétente, intervient immédiatement
 pour remédier au danger. L'autorité dont dépend la route est avisée dans les plus brefs délais.
 
-725.01
 Chapitre IV
-
-L. routes
 
 Usage des routes
 
@@ -385,7 +388,11 @@ Places publiques
 1
 Les dispositions du présent chapitre sont applicables par analogie aux places publiques.
 
+Routes et voies de communications en général
+
 Chapitre V
+
+725.01
 
 Les routes et leurs abords
 
@@ -404,10 +411,6 @@ s'intègre à l'aménagement du territoire et à l'environnement.
 3
 
 Les frais de l'ouvrage incombent au propriétaire intéressé.
-
-Routes et voies de communications en général
-
-725.01
 
 4
 
@@ -474,13 +477,17 @@ A défaut de plan fixant la limite des constructions souterraines, l'autorité c
 dépendances de peu d'importance à une distance de 3 mètres au moins du bord de la chaussée; l'autorisation est refusée
 lorsque la sécurité du trafic ou la stabilité de la chaussée l'exigent.
 2
+3
 
 L'alinéa qui précède est applicable par analogie à la pose de poteaux de lignes aériennes.
 
-3
-
 Le règlement d'application Apeut prévoir des distances plus élevées pour des installations particulières, telles que les
 garages s'ouvrant sur la voie publique.
+
+725.01
+
+L. routes
+
 c) Constructions existantes
 Art. 38
 1
@@ -496,10 +503,6 @@ par une diminution de la visibilité, ne peuvent être créés sans autorisation
 2
 
 Le règlement d'application Afixe les distances et hauteurs à observer.
-
-725.01
-
-L. routes
 
 Art. 40
 
@@ -571,6 +574,11 @@ Dérivation d'eaux privées
 1
 La modification du régime de l'écoulement des eaux de surface en amont des routes et la dérivation d'eaux privées sur les
 routes sont soumises à autorisation.
+
+Routes et voies de communications en général
+
+725.01
+
 Art. 48
 Neige; écoulement des eaux
 1
@@ -591,13 +599,9 @@ Piquetage; entretien
 Les propriétaires intéressés sont tenus de tolérer sur leur terrain les travaux de relevé et de piquetage effectués dans le
 cadre d'un projet routier. Il en va de même des travaux d'entretien, effectués en particulier sur des ouvrages annexes à la
 route.
-
-Routes et voies de communications en général
 2
 
-725.01
-
-Les propriétaires sont avisés ¿ l'avance de l'exécution de ces travaux.
+Les propriétaires sont avisés à l'avance de l'exécution de ces travaux.
 
 Art. 51
 Indemnité
@@ -664,6 +668,11 @@ charge des communes territoriales.
 
 Ces travaux, à l'exclusion des travaux d'entretien, peuvent être subventionnés à concurrence de 50 % au maximum de la
 dépense.
+
+725.01
+
+L. routes
+
 3
 
 Ce taux peut être augmenté pour les routes à fort trafic, lorsque les nécessités de la circulation imposent aux communes
@@ -690,10 +699,7 @@ Les subventions prévues par les articles 56 et 57 sont accordées par décret d
 
 Le Conseil d'Etat peut en outre déléguer cette compétence au département par voie réglementaire.
 
-725.01
 Chapitre VII
-
-L. routes
 
 Dispositions finales
 
@@ -731,7 +737,7 @@ Celui qui, intentionnellement ou par négligence, viole les obligations qui lui 
 chapitres IV et V de la présente loi, ainsi que des dispositions réglementaires correspondantes, est passible d'une amende.
 2
 
-La loi sur les contraventions Aest applicable.
+La loi sur les contraventions A est applicable.
 
 Art. 63
 Dispositions d'application 4
@@ -752,14 +758,14 @@ Exécution
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.04.1992.
+Entrée en vigueur : 01.04.1992.
 
 Tableau des modifications ( LRou )
 
 725.01
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur les routes (LRou)
 du 10.12.1991
@@ -799,11 +805,11 @@ En vigueur le
 Etat
 2
 Modification
-historique article
+historique
 10
 2,3
 Modification
-historique article
+historique
 13
 
 725.01-02
@@ -858,10 +864,10 @@ EMPL :
 
 (RA/FAO 2003 109)
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.01.2004
 
@@ -880,11 +886,11 @@ En vigueur le
 Etat
 2,3
 Modification
-historique article
+historique
 3
 2,3
 Modification
-historique article
+historique
 13
 
 (RA/FAO 24.05.2005)
@@ -935,27 +941,36 @@ modif. en
 
 (RA/FAO 28.11.2006)
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 23.01.2007)
 
 bloc le 14.11.2006
+EMPL :
+07.11.2006 am 4897
+
+1er débat :
+07.11.2006 am 4897, 4912
+
+2ème débat :
+14.11.2006 5194
+
 Art.
 3a
-
-Alinéa(s)
 
 En vigueur le
 
 Etat
 Introduction
 
-historique article
+Alinéa(s)
+
+historique
 
 725.01-06
 
@@ -999,11 +1014,11 @@ modif. en
 
 (RA/FAO 20.05.2008)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2009
 
@@ -1022,7 +1037,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 725.01
 
@@ -1087,7 +1102,7 @@ Art. 51 lien vers article
 Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
 
 Art. 62 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 
 Art. 63 lien vers article
 Comm. A : Règlement du 19.01.1994 d'application de la loi du 10.12.1991 sur les routes ( RSV 725.01.1)
