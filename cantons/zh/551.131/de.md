@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.131"
 title: "Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/551.131-053.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/551.131-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21932"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -61,7 +61,7 @@ Die Dienstzulage beträgt je nach Tätigkeit monatlich:
 
 ###### § 6 Voraussetzungen
 
-<sup>1</sup> Angehörigen des Polizeikorps und der Flughafen-Sicherheitspolizei kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:
+<sup>1</sup> Angehörigen des Polizeikorps kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:[^3]
 
 - a. Die betreffende Person bekleidet mindestens den Grad eines Korporals.
 - b. Ihr ist eine Aufgabe zugeteilt, für die im Stellenwertstufenplan des Beförderungsreglements ein höherer Dienstgrad als Wachtmeister vorgesehen ist.
@@ -98,7 +98,7 @@ Landstationierte und ihnen durch Verfügung der Direktion gleichgestellte Korpsa
 | § 11. <sup>1</sup>Die jährliche Entschädigung beträgt: für einen Personenwagen | Fr. 300.— |
 |---|---|
 | für ein Motorrad | Fr. 50.— |
-| für ein Kleinmotorrad für die Garage 80% des Nettomietzinses (bei Eigenheimen 80% des Nettomietwertes, höchstens <sup>2</sup>Die Bezügerinnen und Bezüger Abs. 1 erhalten den folgenden jährlichen Beitrag an Haftpflichtversicherung: | Fr. 22.50 aber Fr. 870.–) einer Entschädigung gemäss die Prämie der |
+| für ein Kleinmotorrad für die Garage 80% des Nettomietzinses (bei Eigenheimen 80% des Nettomietwertes, höchstens <sup>2</sup>Die Bezügerinnen und Bezüger einer Abs. 1 erhalten den folgenden jährlichen Beitrag an Haftpflichtversicherung: | Fr. 22.50 aber Fr. 870.–) Entschädigung gemäss die Prämie der |
 | für einen Personenwagen | Fr. 200.— |
 | für ein Kleinmotorrad | Fr. 30.— |
 | für ein Motorrad bis 125 ccm Zylinderinhalt ohne Sozius | Fr. 40.— |
@@ -106,7 +106,7 @@ Landstationierte und ihnen durch Verfügung der Direktion gleichgestellte Korpsa
 | für ein Motorrad über 125 ccm Zylinderinhalt ohne Sozius | Fr. 95.— |
 | mit Sozius | Fr. 150.— |
 
-<sup>3</sup> Die Direktion kann den Bezug der Entschädigung gemäss Abs. 2 weiteren Korpsangehörigen sowie Angehörigen der Flughafen-Sicherheitspolizei in Spezialformationen bewilligen.
+<sup>3</sup> Die Direktion kann den Bezug der Entschädigung gemäss Abs. 2 weiteren Korpsangehörigen bewilligen.[^3]
 
 <sup>4</sup> Schäden an den für Dienstfahrten verwendeten Privatfahrzeugen werden nach den Bestimmungen der staatlichen Kaskoversicherung gedeckt. Ist ein Schaden im Verlauf einer polizeilichen Intervention entstanden, können Selbstbehalt und Bonusverlust ersetzt werden.
 
@@ -118,9 +118,9 @@ Bei Erhöhung der Verkehrsabgaben oder der Versicherungsprämien können die Ans
 
 # E. Entschädigung für das Halten eines Diensthundes
 
-###### § 13 Voraussetzungen
+###### § 13[^3] Voraussetzungen
 
-Anspruch auf Entschädigung haben Angehörige des Polizeikorps und der Flughafen-Sicherheitspolizei, die im Einverständnis mit dem Polizeikommando einen tauglichen eigenen Diensthund halten.
+Anspruch auf Entschädigung haben Angehörige des Polizeikorps, die im Einverständnis mit dem Polizeikommando einen tauglichen eigenen Diensthund halten.
 
 ###### § 14 Höhe der Entschädigung
 
@@ -141,7 +141,7 @@ Anspruch auf Entschädigung haben Angehörige des Polizeikorps und der Flughafen
 
 ###### § 16 Überzeit im ordentlichen Aufgabenbereich
 
-Die gemäss § 23 der Kantonspolizeiverordnung[^3] anfallende Überzeit im ordentlichen Aufgabenbereich wird pauschal durch höchstens zwölf Ruhetage pro Jahr abgegolten. Der Vollzug obliegt dem Polizeikommando.
+Die gemäss § 23 der Kantonspolizeiverordnung[^4] anfallende Überzeit im ordentlichen Aufgabenbereich wird pauschal durch höchstens zwölf Ruhetage pro Jahr abgegolten. Der Vollzug obliegt dem Polizeikommando.
 
 ###### § 17 Überzeit bei ausserordentlichen Einsätzen
 
@@ -164,4 +164,5 @@ Die gemäss § 23 der Kantonspolizeiverordnung[^3] anfallende Überzeit im orden
 
 [^1]: OS 58, 110.
 [^2]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^3]: LS 551.11.
+[^3]: Fassung gemäss RRB vom 5. November 2008 (OS 63, 600; ABl 2008, 1958). In Kraft seit 1. Januar 2009.
+[^4]: LS 551.11.
