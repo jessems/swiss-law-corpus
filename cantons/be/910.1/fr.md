@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101290/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -580,6 +580,9 @@ voie de recours auprès de la Direction de l'économie publique.
 2 L'exclusion des voies de droit au sens de l'article 48 et les compétences d'autres instances de la
 
 législation spéciale sont réservées.
+3 Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
+
+est applicable. [Introduit le 10. 4. 2008]
 Art. 48
 Exceptions
 L'organe compétent en matière financière statue en dernier ressort sur l'octroi et le montant des
@@ -612,6 +615,7 @@ Responsabilité des sociétés commerciales
 1 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou
 
 d'une société en commandite, celle-ci répond solidairement de l'amende, des gains à confisquer et des
+
 frais.
 2 Elle peut exercer les droits de partie en procédure pénale.
 
@@ -682,9 +686,9 @@ Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Loi du 13 septembre 1995 sur la viticulture [RSB 916.141.1] (LVit):
 2. Loi du 21 juin 1995 sur le droit foncier rural et le bail à ferme agricole [RSB 215.124.1] :
+
 Art. 56
 Abrogation de textes législatifs
-
 Les actes législatifs suivants sont abrogés:
 1. loi du 25 septembre 1960 portant introduction de la loi sur l'agriculture,
 2. loi du 27 août 1981 instituant des contributions à l'exploitation,
@@ -723,3 +727,5 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 14.6.2005 L
 ROB 05–142 (art. 61); L sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP); en vigueur dès le 1. 1. 2006
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
