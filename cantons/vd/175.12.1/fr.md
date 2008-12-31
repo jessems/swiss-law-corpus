@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.12.1"
 title: "ARRÊTÉ relatif aux armoiries communales"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/132337/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/132346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23572"
 format: "pdf"
 ---
 
-Adopté le 10.02.1925, entrée en vigueur le 10.02.1925 - Etat au 01.11.2007 (en vigueur)
+Adopté le 10.02.1925, entrée en vigueur le 10.02.1925 - Etat au 01.01.2009 (en vigueur)
 
 ARRÊTÉ
 relatif aux armoiries communales
@@ -23,7 +23,10 @@ LE CONSEIL D'ETAT DU CANTON DE VAUD
 
 en vue de faciliter aux communes la composition d'armoiries nouvelles ou la modification de celles existantes sans déroger
 aux principes héraldiques
-vu le préavis du Département de l'instruction publique et des cultes A
+vu le préavis du Département de l'instruction publique et des cultes
+
+A
+
 arrête
 
 Art. 1
@@ -38,7 +41,9 @@ Il en est de même pour toutes modifications à ces armoiries et sceaux.
 Art. 2
 1
 
-La commission des armoiries communales, dépendant du Département de l'instruction publique et des cultes A, donnera
+A
+
+La commission des armoiries communales, dépendant du Département de l'instruction publique et des cultes , donnera
 son préavis dans chaque cas.
 Art. 3
 1
@@ -53,15 +58,253 @@ Les décisions de l'autorité exécutive seront publiées dans la Feuille des av
 Art. 5
 1
 
-Le Département de l'instruction publique et des cultes A est chargé de l'exécution du présent arrêté, qui entre
+Le Département de l'instruction publique et des cultes
 immédiatement en vigueur.
+
+A
+
+est chargé de l'exécution du présent arrêté, qui entre
+
+A. Armoiries
+des
+communes
+
+District d’Aigle
+
+2
+
+3
+
+District d’Aubonne
+
+4
+
+5
+
+District d’Avenches5,10
+
+CUDREFIN
+Coupé, au 1 parti de
+gueules et d’argent, à la
+truite d’azur brochant en
+fasce; au 2 d’or à l’écrevisse de gueules.
+
+6
+
+7
+
+District de Cossonay4
+
+8
+
+9
+
+10
+
+11
+
+District d’Echallens
+
+12
+
+13
+
+14
+
+15
+
+District de Grandson
+
+16
+
+17
+
+18
+
+District de Lausanne
+
+19
+
+20
+
+District de La Vallée
+
+21
+
+District de Lavaux
+
+22
+
+23
+
+District de Morges1
+
+24
+
+25
+
+26
+
+27
+
+District de Moudon
+
+28
+
+29
+
+30
+
+31
+
+District de Nyon
+
+32
+
+33
+
+34
+
+35
+
+36
+
+District d’Orbe3
+
+37
+
+38
+
+VALLORBE
+
+VAULION
+
+D’or à la bande ondée
+d’azur chargée d’une truite au naturel
+
+D’argent à la lettre V de
+gueules surmontée de
+trois cœurs appointés de
+sinople, de gueules et d’or
+
+VUITEBŒUF
+D’argent à la fasce ondée
+d’azur, accompagnée en
+chef de trois roues de
+moulin de sable et en
+pointe d’une église au
+naturel, couverte de
+gueules.
+
+39
+
+District d’Oron6
+
+40
+
+MARACON
+Parti, de gueules à la
+bande d’or accompagnée de deux cotices
+d’argent, et d’argent à
+deux bandes ondées de
+gueules, au chef d’or au
+lion
+naissant
+de
+gueules.
+
+41
+
+42
+
+District de Payerne9
+
+43
+
+44
+
+District du Pays-d’Enhaut
+
+45
+
+District de Rolle
+
+46
+
+47
+
+District de Vevey2
+
+48
+
+49
+
+District d’Yverdon8,11
+
+50
+
+CHESEAUX-NORÉAZ
+
+CRONAY
+
+De sinople à la bande d’or
+chargée de trois maisonnettes de sable, posées en
+pal, et accompagnée de
+deux noix d’or.
+
+D’argent au sautoir en-grêlé
+d’azur accompagné de quatre
+tourteaux de gueules.
+
+51
+
+ROVRAY
+D'azur semé de glands
+d'argent, au tunnel maçonné
+de même, ouvert d'azur à
+quatre pals d'or, au tilleul
+arraché au naturel brochant
+sur le palé, le tout surmonté
+d'un cerf élancé d'or.
+
+52
+
+53
+
+54
+
+B. Armoiries
+des
+fractions
+de
+communes
+
+55
+
+District de Cossonay
+
+COMMUNE DE L’ISLE
+
+District de La Vallée7
+
+COMMUNE DE L’ABBAYE
+
+56
+
+COMMUNE DU CHENIT
+
+57
+
+COMMUNE DU LIEU
+
+58
 
 Tableau des modifications ( AAC )
 
 175.12.1
 
 en vigueur
-Etat au 01.11.2007
+Etat au 01.01.2009
 
 Arrêté relatif aux armoiries communales (AAC)
 
@@ -90,6 +333,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-02
@@ -109,6 +353,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-03
@@ -138,6 +383,8 @@ modif. en
 
 ev le 14.07.1998
 
+historique
+
 (RA/FAO 1998 224)
 
 bloc le 13.05.1998
@@ -156,6 +403,8 @@ modif. en
 (RA/FAO 2001 450)
 
 ev le 31.08.2001
+
+historique
 
 (RA/FAO 2001 450)
 
@@ -176,6 +425,8 @@ modif. en
 
 ev le 01.01.2003
 
+historique
+
 (RA/FAO 2002 251)
 
 bloc le 28.05.2002
@@ -195,6 +446,10 @@ modif. en
 
 ev le 01.04.2004
 
+historique
+
+(RA/FAO 2004 53)
+
 bloc le 20.01.2004
 Cette modification résulte du décret du 20.01.2004 sur la dissolution de la fraction de commune du village du Lieu
 Art.
@@ -204,7 +459,7 @@ Etat
 Abrogation
 Annexe
 
-(RA/FAO 2004 53)
+historique
 
 175.12.1-08
 
@@ -225,6 +480,7 @@ En vigueur le
 Etat
 01.01.2005
 Modification
+historique
 Annexe
 
 175.12.1-09
@@ -246,6 +502,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-10
@@ -262,6 +519,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-11
@@ -302,7 +560,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 Annexe
 
 175.12.1
