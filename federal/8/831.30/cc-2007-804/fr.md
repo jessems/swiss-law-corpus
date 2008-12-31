@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC)"
 short: "LPC"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’AVS et à l’AI∗
 831.30
 
 (Loi sur les prestations complémentaires; LPC)
-du 6 octobre 20061 (Etat le 1er janvier 2008)
+du 6 octobre 20061 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112a et 112c, al. 2, de la Constitution2,
@@ -272,26 +272,28 @@ Dépenses reconnues
 1 Pour les personnes qui ne vivent pas en permanence ni pour une longue période
 
 dans un home ou dans un hôpital (personnes vivant à domicile), les dépenses reconnues comprennent:
-a.
-
-11
-
-4
-
-les montants destinés à la couverture des besoins vitaux, soit, par année:
+a.12 les montants destinés à la couverture des besoins vitaux, soit, par année:
 1. 18 140 francs pour les personnes seules,
 2. 27 210 francs pour les couples,
 3. 9480 francs pour les enfants ayant droit à une rente d’orphelin ou donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
 montant déterminant étant prise en compte pour les deux premiers
-enfants, les deux tiers pour deux autres enfants et un tiers pour chacun
-des enfants suivants;
+
+11
+12
+
+4
 
 RS 832.10
+Ces montants sont respectivement fixés à 18 720 fr., 28 080 fr. et 9780 fr. ( art. 1 de l’O
+09 du 26 sept. 2008 sur les adaptations dans le régime des prestations complémentaires à
+l’AVS/AI - RS 831.304).
 
 831.30
 
 Loi fédérale
 
+enfants, les deux tiers pour deux autres enfants et un tiers pour chacun
+des enfants suivants;
 b.
 
 le loyer d’un appartement et les frais accessoires y relatifs; en cas de présentation d’un décompte final des frais accessoires, ni demande de restitution, ni
@@ -360,7 +362,6 @@ lucrative est intégralement pris en compte;
 b.
 
 le produit de la fortune mobilière et immobilière;
-
 5
 
 831.30
@@ -410,7 +411,7 @@ montant.
 a.
 
 les aliments fournis par les proches en vertu des art. 328 à 330 du code
-civil12;
+civil13;
 
 b.
 
@@ -441,7 +442,7 @@ annuelles
 
 du mois au cours duquel la demande est déposée, pour autant que toutes les conditions légales soient remplies.
 
-12
+13
 
 6
 
@@ -461,7 +462,7 @@ remplies.
 dépend cesse d’être remplie.
 4 Le Conseil fédéral édicte des dispositions sur le paiement des arriérés de presta-
 
-tions; il peut réduire la durée prévue à l’art. 24, al. 1, LPGA13.
+tions; il peut réduire la durée prévue à l’art. 24, al. 1, LPGA14.
 Art. 13
 
 Financement
@@ -479,7 +480,7 @@ revenus en rapport direct avec le séjour en home ou à l’hôpital ne sont pas
 compte. Le solde est à la charge des cantons.
 3 Les subventions allouées par la Confédération sont prélevées sur les ressources
 générales, à moins qu’elles ne puissent l’être sur la réserve prévue à l’art. 111
-LAVS14.
+LAVS15.
 4 Le Conseil fédéral peut prévoir des procédures simplifiées pour déterminer la part
 
 fédérale et fixe la procédure à suivre pour son versement.
@@ -495,8 +496,8 @@ Frais de maladie et d’invalidité
 cantons remboursent aux bénéficiaires d’une prestation complémentaire
 annuelle les frais suivants de l’année civile en cours, s’ils sont dûment établis:
 
-13
 14
+15
 
 a.
 
@@ -534,7 +535,7 @@ frais de moyens auxiliaires;
 
 g.
 
-frais payés au titre de la participation aux coûts selon l’art. 64 LAMal15.
+frais payés au titre de la participation aux coûts selon l’art. 64 LAMal16.
 
 2 Les cantons précisent quels frais peuvent être remboursés en vertu de l’al. 1. Ils
 
@@ -600,7 +601,7 @@ Art 16
 Financement
 
 Les cantons financent les prestations prévues à l’art. 14.
-15
+16
 
 8
 
@@ -636,7 +637,7 @@ un montant maximal de 2,7 millions de francs à la fondation suisse Pro
 Juventute.
 
 2 Le Conseil fédéral décide de l’augmentation des montants maximaux visés à l’al. 1
-lorsqu’il fixe les nouvelles rentes au sens de l’art. 33ter LAVS16.
+lorsqu’il fixe les nouvelles rentes au sens de l’art. 33ter LAVS17.
 3 Il fixe le montant des subventions annuelles. Il édicte des dispositions sur leur
 
 répartition entre les organes centraux, cantonaux et régionaux des institutions d’utilité publique.
@@ -673,7 +674,7 @@ cier des prestations visées à l’al. 1, let. a et b.
 
 des subventions.
 
-16
+17
 
 RS 831.10
 
@@ -708,7 +709,7 @@ Art. 19
 Adaptation des prestations
 
 Le Conseil fédéral peut, lorsqu’il fixe les nouvelles rentes conformément à
-l’art. 33ter LAVS17, adapter de manière appropriée le montant des dépenses reconnues (art. 10, al. 1), des revenus déterminants (art. 11, al. 1) et des frais de maladie et
+l’art. 33ter LAVS18, adapter de manière appropriée le montant des dépenses reconnues (art. 10, al. 1), des revenus déterminants (art. 11, al. 1) et des frais de maladie et
 d’invalidité (art. 14, al. 3 et 4).
 Art. 20
 
@@ -739,7 +740,7 @@ Comptabilité
 Le Conseil fédéral édicte les dispositions nécessaires concernant la comptabilité des
 organes visés à l’art. 21, al. 2.
 
-17
+18
 
 10
 
@@ -758,7 +759,7 @@ Révision
 révisés au moins une fois par an. La révision doit s’étendre à l’application des dispositions légales quant au fond, à la comptabilité et à la gestion en général.
 2 La révision d’une caisse de compensation qui fixe et verse les prestations complé-
 
-mentaires incombe au bureau de révision compétent en vertu de l’art. 68 LAVS18.
+mentaires incombe au bureau de révision compétent en vertu de l’art. 68 LAVS19.
 3 Le canton désigne le bureau de révision chargé de la révision des autres organes
 
 d’exécution. Il peut confier cette tâche à un bureau de révision reconnu comme
@@ -782,33 +783,33 @@ Art. 25
 
 Responsabilité en cas de dommage
 
-En dérogation à l’art. 78 LPGA19, la responsabilité en cas de dommage des organes
+En dérogation à l’art. 78 LPGA20, la responsabilité en cas de dommage des organes
 au sens de l’art. 21, al. 2, est régie par le droit cantonal.
-Art. 2620
+Art. 2621
 
 Application de dispositions de la LAVS
 
-Les dispositions de la LAVS21 sur le traitement de données personnelles et la communication de données, y compris celles qui dérogent à la LPGA22, ainsi que les
+Les dispositions de la LAVS22 sur le traitement de données personnelles et la communication de données, y compris celles qui dérogent à la LPGA23, ainsi que les
 dispositions de la LAVS sur le numéro d’assuré sont applicables par analogie.
 Art. 27
 
 Effet suspensif
 
-L’art. 97 LAVS23 sur le retrait de l’effet suspensif est applicable par analogie.
+L’art. 97 LAVS24 sur le retrait de l’effet suspensif est applicable par analogie.
 
-18
 19
 20
-
 21
+
 22
 23
+24
 
 RS 831.10
 RS 830.1
 Nouvelle teneur selon le ch. III 2 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 RS 831.10
 RS 830.1
 RS 831.10
@@ -846,14 +847,14 @@ Art. 30
 
 Exclusion du recours contre le tiers responsable
 
-Les art. 72 à 75 LPGA24 ne sont pas applicables.
+Les art. 72 à 75 LPGA25 ne sont pas applicables.
 Art. 31
 
 Dispositions pénales
 
 1 Est puni, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus
 
-élevée par le code pénal25, d’une peine pécuniaire n’excédant pas 180 jours-amende:
+élevée par le code pénal26, d’une peine pécuniaire n’excédant pas 180 jours-amende:
 a.
 
 celui qui, par des indications fausses ou incomplètes, ou de toute autre
@@ -871,14 +872,14 @@ celui qui n’observe pas l’obligation de garder le secret ou abuse, dans
 l’application de la présente loi, de sa fonction ou tire avantage de sa situation
 professionnelle au détriment de tiers ou pour son propre profit;
 
-d.26 celui qui manque à son obligation de communiquer (art. 31, al. 1, LPGA27).
+d.27 celui qui manque à son obligation de communiquer (art. 31, al. 1, LPGA28).
 2 Est puni d’une amende de 5000 francs au plus, à moins que les faits ne relèvent de
 
 l’al. 1:
-24
 25
 26
 27
+28
 
 12
 
@@ -901,7 +902,7 @@ b.
 celui qui s’oppose à un contrôle ordonné par l’autorité compétente ou rend
 ce contrôle impossible de toute autre manière.
 
-3 L’art. 90 LAVS28 est applicable.
+3 L’art. 90 LAVS29 est applicable.
 
 Chapitre 5
 
@@ -911,36 +912,36 @@ Art. 32
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/7129 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement,
+no 1408/7130 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement,
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
 a.
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes30,
+circulation des personnes (accord sur la libre circulation des personnes31,
 dans la version du protocole du 26 octobre 2004 relatif à l’extension de
 l’accord sur la libre circulation des personnes aux nouveaux Etats membres
-de la CE31, son annexe II et les règlements nos 1408/71 et 574/7232 dans leur
+de la CE32, son annexe II et les règlements nos 1408/71 et 574/7233 dans leur
 version adaptée;
 
 b.
 
 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange (AELE)33 dans la version de l’Accord du 21 juin 2001 amendant la Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos 1408/71 et 574/72 dans leur version adaptée.
+libre-échange (AELE)34 dans la version de l’Accord du 21 juin 2001 amendant la Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos 1408/71 et 574/72 dans leur version adaptée.
 
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-28
 29
-
 30
+
 31
 32
-
 33
+
+34
 
 RS 831.10
 Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
@@ -978,29 +979,33 @@ Art. 34
 Disposition transitoire
 
 Tant que les cantons n’ont pas défini les frais susceptibles d’être remboursés au sens
-de l’art. 14, al. 1, de la présente loi, les art. 3 à 18 de l’ordonnance relative au remboursement des frais de maladie et des frais résultant de l’invalidité en matière de
-prestations complémentaires34 dans sa version en vigueur le 31 décembre de l’année
-précédant l’entrée en vigueur de loi fédérale du 6 octobre 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons35, restent
-applicables par analogie, mais pour une durée maximale de trois ans à compter de
-l’entrée en vigueur de la présente loi.
+de l’art. 14, al. 1, de la présente loi, les art. 3 à 18 de l’ordonnance du 29 décembre
+1997 relative au remboursement des frais de maladie et des frais résultant de
+l’invalidité en matière de prestations complémentaires35 dans sa version en vigueur
+le 31 décembre de l’année précédant l’entrée en vigueur de loi fédérale du 6 octobre
+2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de
+la péréquation financière et de la répartition des tâches entre la Confédération et les
+cantons36, restent applicables par analogie, mais pour une durée maximale de trois
+ans à compter de l’entrée en vigueur de la présente loi.
 Art. 35
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité36 est abrogée.
-Date de l’entrée en vigueur: 1er janvier 200837
+La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité37 est abrogée.
+Date de l’entrée en vigueur: 1er janvier 200838
 
-34
 35
 36
-
 37
+
+38
 
 14
 
-RS 831.301.1
+[RO 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RO 2007 5823 ch. II 9]
 RO 2007 5779
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
-1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 701 ch. I 6 3371 annexe
-ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV].
+1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
+3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259
+ch. IV].
 ACF du 7 nov. 2007 (RO 2007 6068).
