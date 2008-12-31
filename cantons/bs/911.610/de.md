@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "911.610"
 title: "Verordnung zum Waldgesetz Basel-Stadt"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/10929/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2906"
 format: "pdf"
 ---
@@ -13,17 +13,17 @@ Waldverordnung
 
 911.610
 
-Verordnung zum Waldgesetz Basel-Stadt (WaV BS)
-Vom 18. Dezember 20011)
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 19912),
-das Waldgesetz Basel-Stadt (WaG BS) vom 16. Februar 20003), die Bundesverordnung über den Wald (Waldverordnung, WaV) vom 30. November 19924) und die Bundesverordnung über Pflanzenschutz (Pflanzenschutzverordnung, PSV) vom 28. Februar 20015), beschliesst:
+Verordnung zum Waldgesetz Basel-Stadt (WaV BS)1)
+Vom 18. Dezember 20012)
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 19913),
+das Waldgesetz Basel-Stadt (WaG BS) vom 16. Februar 20004), die Bundesverordnung über den Wald (Waldverordnung, WaV) vom 30. November 19925) und die Bundesverordnung über Pflanzenschutz (Pflanzenschutzverordnung, PSV) vom 28. Februar 20016), beschliesst:
 
 a. zuständigkeit
 § 1. Das Forstamt beider Basel (kurz: Forstamt) nimmt sämtliche
 Aufgaben und Befugnisse der eidgenössischen und kantonalen Waldgesetzgebung wahr, die nicht ausdrücklich einer anderen Behörde zugeordnet sind. Es ist zuständig für die Koordinierung aller Ansprüche
 an den Wald.
 2
-Dem Wirtschafts- und Sozialdepartement (kurz: Departement) obliegen
+Dem Departement für Wirtschaft, Soziales und Umwelt (kurz: Departement) obliegen
 a) die ihm mit der vorliegenden Verordnung übertragenen Aufgaben;
 b) die mit der vorliegenden Verordnung den Einwohnergemeinden
 übertragenen Obliegenheiten, soweit sie das Stadtgebiet betreffen;
@@ -32,37 +32,40 @@ c) die Aufsicht über das Forstamt.
 b. rodung und waldfeststellung (Art. 4–10 WaG)
 Rodungsbewilligung (Art. 6 Abs. 1 WaG)
 § 2. Das Departement erteilt die kantonalen Ausnahmebewilligungen für Rodungen.
+
+1)
+
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 121 (wirksam seit 1. 1. 2009, publiziert am
+18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 4 Abs. 1; 10 Abs. 1 Einleitungssatz, lit. a und b; 11 Abs. 2; 15 Abs. 1; 18; 29 Abs. 1.
+2)
+§§ 13 und 23–28 vom Eidg. Departement für Umwelt, Verkehr, Energie und
+Kommunikation genehmigt am 21. 6. 2002.
+3)
+SR 921.0.
+4)
+SG 911.600.
+5)
+SR 921.01.
+6)
+SR 916.20.
+
+1
+1. 1. 2009 81
+
+911.610
+
+Landwirtschaft / Forstwesen / Familiengärten
+
 Rodungsgesuch (Art. 5 Abs. 1 WaV)
 § 3. Das Rodungsgesuch ist dem Forstamt einzureichen. Dieses sorgt
 zusammen mit der für das Leitverfahren zuständigen Behörde für die
 notwendige Verfahrenskoordination.
 2
 Der Rodungsersatz ist im Rodungsgesuch auszuweisen.
-
-1)
-
-§§ 13 und 23–28 vom Eidg. Departement für Umwelt, Verkehr, Energie und
-Kommunikation genehmigt am 21. 6. 2002.
-SR 921.0.
-3)
-SG 911.600.
-4)
-SR 921.01.
-5)
-SR 916.20.
-2)
-
-1
-1. 9. 2002 62
-
-911.610
-
-Landwirtschaft / Forstwesen / Familiengärten
-
 Rodungsverfahren (Art. 5 Abs. 2 WaV, § 4 Abs. 3 WaG BS)
 § 4. Das Forstamt oder die für das Leitverfahren zuständige Behörde
 legt das Rodungsgesuch während 30 Tagen öffentlich auf. Die Auflage
-ist im Kantonsblatt und in den amtlichen Publikationsorganen der betroffenen Landgemeinden anzuzeigen.
+ist im Kantonsblatt und in den amtlichen Publikationsorganen der betroffenen Gemeinden Bettingen und Riehen anzuzeigen.
 2
 Gegen das Rodungsgesuch kann innert der Auflagefrist schriftlich
 und begründet bei der für die Auflage zuständigen Behörde Einsprache erhoben werden.
@@ -86,6 +89,13 @@ Waldfeststellung (Art. 10 Abs. 1 WaG)
 § 7. Das Begehren um Waldfeststellung ist dem Forstamt einzureichen.
 2
 Das Departement erlässt die kantonalen Waldfeststellungsverfügungen. Es ist ermächtigt, kantonale Richtlinien zu erlassen.
+
+2
+
+Waldverordnung
+
+911.610
+
 Waldrandlinie
 § 8. Die Waldrandlinie verläuft in 3 m Abstand zur Verbindungslinie
 von Stockmitte zu Stockmitte der äussersten Bäume oder Stöcke. Sind
@@ -97,12 +107,6 @@ insbesondere Mauern, Fahrwege, Strassen und Parzellengrenzen.
 Bestockungen beidseits von Verkehrsflächen oder Gewässern gelten
 als zusammenhängende Bestockung, wenn die Verkehrsfläche oder die
 offene Wasserfläche nicht breiter als 4 m ist.
-
-2
-
-Waldverordnung
-
-911.610
 
 c. abgrenzung von wald und bauzonen (waldgrenzenkarten)
 Grundsätze (§ 5 WaG BS)
@@ -116,11 +120,12 @@ tragen.
 
 Verfahren (§ 5 Abs. 3 WaG BS)
 § 10. Das Forstamt entwirft zusammen mit dem Grundbuch- und
-Vermessungsamt und in Absprache mit dem Hochbau- und Planungsamt und den zuständigen Behörden in den Landgemeinden die Waldgrenzenkarten und legt sie unter Berücksichtigung der folgenden
-Grundsätze während 30 Tagen öffentlich auf:
+Vermessungsamt und in Absprache mit dem Hochbau- und Planungsamt und den zuständigen Behörden in den Gemeinden Bettingen und
+Riehen die Waldgrenzenkarten und legt sie unter Berücksichtigung der
+folgenden Grundsätze während 30 Tagen öffentlich auf:
 a) die Waldgrenzenkarte wird beim Hochbau- und Planungsamt
-sowie bei den betroffenen Landgemeinden aufgelegt;
-b) die Auflage ist im Kantonsblatt sowie im amtlichen Publikationsorgan der betroffenen Landgemeinden anzuzeigen;
+sowie bei den betroffenen Gemeinden Bettingen und Riehen aufgelegt;
+b) die Auflage ist im Kantonsblatt sowie im amtlichen Publikationsorgan der betroffenen Gemeinden Bettingen und Riehen anzuzeigen;
 c) Grundeigentümerinnen und Grundeigentümer, deren Grundstücke eine Änderung in Bezug auf die Waldfläche erfahren, werden schriftlich über die Auflage informiert.
 2
 Gegen den Entwurf der Waldgrenzenkarte kann innert der Auflagefrist schriftlich und begründet beim Forstamt Einsprache erhoben werden.
@@ -129,6 +134,14 @@ Das Forstamt versucht, Einsprachen einvernehmlich zu bereinigen.
 4
 Über unerledigte Einsprachen entscheidet das Departement beim
 Erlass der Waldgrenzenkarte.
+
+3
+1. 1. 2009 81
+
+911.610
+
+Landwirtschaft / Forstwesen / Familiengärten
+
 Orientierungspflicht
 § 11. Rechtskräftig festgesetzte Waldgrenzen sind vom Forstamt den
 zuständigen Ämtern zu melden zur:
@@ -137,15 +150,10 @@ Raumplanung vom 22. Juni 1979;
 b) Darstellung in den amtlichen Vermessungs- und Planwerken und
 im Grundbuchplan.
 2
-Das Hochbau- und Planungsamt und die Landgemeinden orientieren das Forstamt über vorgesehene Änderungen der Nutzungspläne in
-ihrem Zuständigkeitsgebiet, die den Wald betreffen könnten.
-
-3
-1. 9. 2002 62
-
-911.610
-
-Landwirtschaft / Forstwesen / Familiengärten
+Das Hochbau- und Planungsamt und die Gemeinden Bettingen und
+Riehen orientieren das Forstamt über vorgesehene Änderungen der
+Nutzungspläne in ihrem Zuständigkeitsgebiet, die den Wald betreffen
+könnten.
 
 d. bauen im wald
 Bewilligungspflicht (Art. 14 WaV)
@@ -173,6 +181,13 @@ d) andere wichtige, im öffentlichen Interesse liegende Gründe.
 3
 Die Beschaffenheit der Einzäunung darf Menschen und Tiere nicht
 gefährden und das Waldbild nicht übermässig beeinträchtigen.
+
+4
+
+Waldverordnung
+
+911.610
+
 Veranstaltungsbewilligung (§ 9 Abs. 4 WaG BS)
 § 15. Für die Bewilligung von Veranstaltungen ist die Revierförsterin
 oder der Revierförster zuständig. Betrifft eine Veranstaltung mehr als
@@ -190,13 +205,6 @@ geeigneter Weise über erteilte Veranstaltungsbewilligungen.
 Kann eine Veranstaltungsbewilligung erteilt werden, ist das wichtige
 private Interesse für eine beschränkte Fahrbewilligung gemäss § 10
 Abs. 2 WaG BS in der Regel gegeben.
-
-4
-
-Waldverordnung
-
-911.610
-
 Ausnahmen von der Bewilligungspflicht (§ 9 Abs. 4 WaG BS)
 § 16. Keine Bewilligungspflicht besteht für:
 a) fasnächtliche Marschübungen auf den Waldstrassen in den Langen Erlen während der vier Wochen vor dem Beginn der Basler
@@ -212,7 +220,15 @@ Die Bewilligung zum Befahren von Waldstrassen in der Wasserschutzzone darf nur m
 Die Bewilligung ist zu befristen.
 Radfahren und Reiten (§ 11 Abs. 2 WaG BS)
 § 18. Für Entscheidungen über Einschränkungen der Erlaubnis oder
-über Ausnahmen vom Verbot ist in den Landgemeinden der Gemeinderat, auf dem Stadtgebiet das Forstamt zuständig.
+über Ausnahmen vom Verbot ist in den Gemeinden Bettingen und Riehen der Gemeinderat, auf dem Stadtgebiet das Forstamt zuständig.
+
+5
+1. 1. 2009 81
+
+911.610
+
+Landwirtschaft / Forstwesen / Familiengärten
+
 Leseholz (§ 13 WaG BS)
 § 19. Mit Leseholz wird im Wald liegendes, von den Wurzeln getrenntes Holz mit einem Durchmesser von höchstens 12 cm bezeichnet.
 2
@@ -230,14 +246,6 @@ Veräusserung und Teilung von Wald (Art. 25 WaG)
 2
 Gesamtentscheide im Sinne von Art. 25 Abs. 2 WaG obliegen dem
 Departement.
-
-5
-1. 9. 2002 62
-
-911.610
-
-Landwirtschaft / Forstwesen / Familiengärten
-
 Schutzmassnahmen (§ 18 Abs. 1 und 2 WaG BS)
 § 21. Das Forstamt ist zuständig für
 a) die Anordnung von Massnahmen zur Sicherung der Anrissgebiete
@@ -257,6 +265,12 @@ Stoffe (Stoffverordnung).
 2
 Das Amt für Umwelt und Energie ist die anzuhörende kantonale
 Fachstelle gemäss Art. 25 Abs. 2 WaV.
+
+6
+
+Waldverordnung
+
+911.610
 
 g. forstliche planung (§ 21 WaG BS)
 Planungsgrundlagen (Art. 18 Abs. 1 lit. d WaV)
@@ -280,13 +294,6 @@ nach.
 3
 Die kantonalen und kommunalen Behörden stellen dem Forstamt
 die notwendigen Unterlagen und Angaben unentgeltlich zur Verfügung.
-
-6
-
-Waldverordnung
-
-911.610
-
 Waldentwicklungsplan (§ 21 WaG BS)
 § 24. Der Waldentwicklungsplan umfasst das gesamte Kantonsgebiet.
 2
@@ -304,10 +311,18 @@ Bezug auf die vom Wald verlangten und zu erbringenden Wirkungen
 und Leistungen und berücksichtigen Interessen und Aufgaben des Waldes auch ausserhalb des Planungsperimeters.
 4
 Der Waldentwicklungsplan ist alle 15 Jahre bzw. bei grundlegend veränderten Verhältnissen ganz oder teilweise zu revidieren.
+
+7
+1. 1. 2009 81
+
+911.610
+
+Landwirtschaft / Forstwesen / Familiengärten
+
 Auflage
 § 25. Das Forstamt legt den Entwurf des Waldentwicklungsplanes
 während 30 Tagen öffentlich auf. Die Auflage ist im Kantonsblatt Basel-Stadt und in den amtlichen Publikationsorganen der betroffenen
-Landgemeinden anzuzeigen.
+Gemeinden Bettingen und Riehen anzuzeigen.
 2
 Die Waldeigentümerinnen und Waldeigentümer werden schriftlich
 über die Auflage informiert.
@@ -318,16 +333,9 @@ den betroffenen Waldeigentümerinnen und Waldeigentümern unentgeltlich zur Verf
 Jede Person kann den Waldentwicklungsplan bei der Revierförsterin
 oder beim Revierförster und die Planungsgrundlagen beim Forstamt
 einsehen.
-
-7
-1. 9. 2002 62
-
-911.610
-
-Landwirtschaft / Forstwesen / Familiengärten
-
 Betriebsplan (§23 WaG BS)
 § 27. Das Forstamt ist zuständig für die Genehmigung der Betriebspläne.
+2
 Der Betriebsplan besteht aus einem Analyse-, einem Planungs- und
 einem Kontrollteil und enthält mindestens:
 a) die Zielerreichungskontrolle über die vergangene Planungsperiode;
@@ -341,8 +349,6 @@ Jahren nach Erlass des Waldentwicklungsplanes zu revidieren und dem
 Forstamt zur Genehmigung einzureichen.
 4
 Das Forstamt kann bei stark veränderten Verhältnissen eine vorzeitige Revision anordnen.
-2
-
 Programme (§ 23 Abs. 5 WaG BS)
 § 28. Das Forstamt ist zuständig für die Genehmigung der Nutzungsund Pflegeprogramme. Diese hat die Wirkung einer Holzschlagbewilligung gemäss Art. 21 WaG.
 2
@@ -351,12 +357,17 @@ Das Nutzungsprogramm bezeichnet die vorgesehenen Holzschläge.
 Das Pflegeprogramm bezeichnet die geplante Eingriffsart und die
 Zielsetzung pro Bestand.
 
+8
+
+Waldverordnung
+
+911.610
+
 h. ausbildung (§§ 27 und 28 WaG BS)
 Zuständigkeit und Inhalte
-§ 29. Das Forstamt ist zusammen mit dem Amt für Berufsbildung
-und Berufsberatung zuständig für die forstfachliche Aus-, Fort- und
-Weiterbildung des Forstpersonals sowie der Waldarbeiterinnen und
-Waldarbeiter.
+§ 29. Das Forstamt ist zusammen mit der Abteilung Berufsberatung,
+Berufs- und Erwachsenenbildung zuständig für die forstfachliche Aus-,
+Fort- und Weiterbildung des Forstpersonals sowie der Waldarbeiterinnen und Waldarbeiter.
 2
 Die Kurse für Waldarbeiterinnen und Waldarbeiter vermitteln
 Grundkenntnisse über die Regeln der Holzhauerei, der Holzbringung
@@ -364,12 +375,6 @@ und der Waldökologie. Dabei ist das Schwergewicht auf Unfallverhütung, Erste H
 Arbeitsausführung zu legen.
 3
 Das Forstamt bietet Praktikaplätze für angehende Forstingenieurinnen und Forstingenieure sowie für angehende Försterinnen und Förster an.
-
-8
-
-Waldverordnung
-
-911.610
 
 i. beiträge, vergütungen und gebühren
 Kantonsbeiträge (§ 29 WaG BS)
@@ -392,6 +397,14 @@ Fr. 2.– pro Silve Hiebsatz und Fr. 1.– pro Einwohnerin oder Einwohner.
 Durch die Vergütungen sind abgegolten:
 a) die Sicherstellung einer nachhaltigen und naturnahen Waldbewirtschaftung sowie die Umsetzung der in der forstlichen Planung festgehaltenen Ziele und Massnahmen;
 b) die Aufsicht, Koordination und Beratung in den Bereichen Rodung, Waldfeststellung, Bauwesen, Forstschutz, nachteilige Nutzungen, allgemeine Forstpolizei und Strafverfolgung;
+
+9
+1. 1. 2009 81
+
+911.610
+
+Landwirtschaft / Forstwesen / Familiengärten
+
 c) die Beratung der Waldeigentümerinnen und Waldeigentümer, die
 Erteilung der Holzschlagbewilligung im nicht-betriebsplanpflichtigen Wald sowie die vom Forstamt angeordnete Information der
 Öffentlichkeit;
@@ -399,14 +412,6 @@ d) die fachliche Instruktion durch und die Berichterstattung an das
 Forstamt.
 4
 Die durch Abs. 3 nicht erfassten Dienstleistungen werden dem Forstrevier Riehen-Bettingen jährlich nach den aufgewendeten Selbstkosten vergütet.
-
-9
-1. 9. 2002 62
-
-911.610
-
-Landwirtschaft / Forstwesen / Familiengärten
-
 Gebühren
 § 33. Nach Massgabe des kantonalen Gesetzes über die Verwaltungsgebühren werden Gebühren erhoben für:
 a) Rodungsbewilligungen (§ 2); Fr. 500.– bis Fr. 1000.–
@@ -429,6 +434,13 @@ Berichterstattungspflicht
 l. schlussbestimmungen
 Beschwerderecht des Kantons (Art. 46 Abs. 3 WaG)
 § 36. Das Beschwerderecht des Kantons wird vom Departement ausgeübt.
+
+10
+
+Waldverordnung
+
+911.610
+
 Übergangsrecht
 § 37. Solange kein rechtskräftiger Betriebsplan besteht, gelten die
 bisherigen Waldwirtschaftspläne.
@@ -437,4 +449,5 @@ Aufhebung bisherigen Rechts
 und Bauzonen vom 8. April 1997 wird aufgehoben.
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2002 wirksam.
 
-10
+11
+1. 1. 2009 81
