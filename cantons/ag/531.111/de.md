@@ -3,478 +3,357 @@ jurisdiction: "AG"
 number: "531.111"
 title: "Verordnung über den Dienst des Polizeikorps"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/387/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.111/versions/867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/83"
-format: "pdf"
+format: "lexwork"
 ---
 
 531.111
 
-Verordnung
-über den Dienst des Polizeikorps
+Verordnung<br>über den Dienst des Polizeikorps
+
 (Dienstreglement)
-Vom 11. Oktober 1976
+
+Vom 11.10.1976 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) 1) vom 16. Mai 2000 sowie § 10 des
-Dekretes über die Organisation der Kantonspolizei vom 2. Juni 1976 2), 3)
+
+gestützt auf § 4 Abs. 2 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1] sowie § 10 des Dekretes über die Organisation der Kantonspolizei vom 2. Juni 1976[^2], \*
+
 beschliesst:
 
-A. Allgemeine Pflichten
-§ 1 4)
-Die Angehörigen des Polizeikorps schulden dem Staat und seiner Regie- Treuepflicht
-rung Treue und Hingabe.
-§ 1a 5)
-Die in dieser Verordnung verwendeten Personen- und Funktionsbezeich- Personen- und
-Funktionsnungen beziehen sich auf beide Geschlechter.
-bezeichnungen
-§ 2
-Die Angehörigen des Polizeikorps sind zur Disziplin im Sinne der Ein- Disziplin
-ordnung der Einzelnen im Interesse des Ganzen verpflichtet.
-
-1) SAR 165.100
-2) SAR 531.110
-3) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+# 1. Allgemeine Pflichten
 
-(AGS 2001 S. 29).
-4) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+###### § 1 \* Treuepflicht
 
-(AGS 2001 S. 29).
-5) Eingefügt durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+<sup>1</sup> Die Angehörigen des Polizeikorps schulden dem Staat und seiner Regierung Treue und Hingabe.
 
-(AGS 2001 S. 29).
+###### § 1a \* Personen- und Funktionsbezeichnungen
 
-1
+<sup>1</sup> Die in dieser Verordnung verwendeten Personen- und Funktionsbezeichnungen beziehen sich auf beide Geschlechter.
 
-531.111
+###### § 2 Disziplin
 
-Verhalten im
-Dienst
+<sup>1</sup> Die Angehörigen des Polizeikorps sind zur Disziplin im Sinne der Einordnung der Einzelnen im Interesse des Ganzen verpflichtet.
 
-Verhalten
-ausser Dienst
+###### § 3 Verhalten im Dienst
 
-Zusammenarbeit
+<sup>1</sup> Der Angehörige des Polizeikorps hat seine Aufgabe unter Einsatz aller seiner Kräfte zu erfüllen. \*
 
-R Kantonspolizei
+<sup>2</sup> Bei der Ausübung seiner Dienstpflichten hat der Angehörige des Polizeikorps ohne Ansehen der Person vorzugehen und ist zu strengster Sachlichkeit verpflichtet. \*
 
-§ 3
-1
-Der Angehörige des Polizeikorps hat seine Aufgabe unter Einsatz aller
-seiner Kräfte zu erfüllen. 1)
-2
-Bei der Ausübung seiner Dienstpflichten hat der Angehörige des Polizeikorps ohne Ansehen der Person vorzugehen und ist zu strengster Sachlichkeit verpflichtet. 2)
-3
-Im Verkehr mit dem Publikum hat sich der Angehörige des Polizeikorps
-durch Höflichkeit und Zuvorkommenheit das Vertrauen zu erwerben, dessen er zur Erfüllung seiner Aufgaben bedarf. 3)
-4
-Sein Verhalten soll dem Korps und seinem Beruf Ehre machen.
-§ 4 4)
-Der Angehörige des Polizeikorps hat ausser Dienst jedes Verhalten zu
-unterlassen, das geeignet ist, dem Ansehen der Polizei zu schaden.
-§ 5 5)
-Die Angehörigen des Polizeikorps sind verpflichtet, sich gegenseitig zu
-unterstützen.
+<sup>3</sup> Im Verkehr mit dem Publikum hat sich der Angehörige des Polizeikorps durch Höflichkeit und Zuvorkommenheit das Vertrauen zu erwerben, dessen er zur Erfüllung seiner Aufgaben bedarf. \*
 
-1) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+<sup>4</sup> Sein Verhalten soll dem Korps und seinem Beruf Ehre machen.
 
-(AGS 2001 S. 29).
-2) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+###### § 4 \* Verhalten ausser Dienst
 
-(AGS 2001 S. 29).
-3) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+<sup>1</sup> Der Angehörige des Polizeikorps hat ausser Dienst jedes Verhalten zu unterlassen, das geeignet ist, dem Ansehen der Polizei zu schaden.
 
-(AGS 2001 S. 29).
-4) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+###### § 5 \* Zusammenarbeit
 
-(AGS 2001 S. 29).
-5) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+<sup>1</sup> Die Angehörigen des Polizeikorps sind verpflichtet, sich gegenseitig zu unterstützen.
 
-(AGS 2001 S. 29).
+###### § 6 \* …
 
-2
+###### § 7 \* …
 
-R Kantonspolizei
+###### § 8 \* …
 
-531.111
+# 2. Versetzung \*
 
-§§ 6–8 1)
+###### § 9 \* …
 
-B. Versetzung 2)
-§ 9 3)
-§ 10 4)
-Erbringt ein Angehöriger des Polizeikorps ungenügende Leistungen, ohne Versetzung
-dass die Voraussetzungen zu einem Disziplinarverfahren gegeben sind, so wegen
-ungenügender
-ist er nach erfolgter schriftlicher Ermahnung durch den Polizeikomman- Leistungen
-danten zu einem Bewährungsdienst von sechs Monaten auf einen Bezirksposten zu versetzen.
+###### § 10 \* Versetzung wegen ungenügender Leistungen
 
-C. Mitsprache 5)
-§ 11 6)
-§ 12 7)
-1
-Dem Angehörigen des Polizeikorps steht ein Mitspracherecht über seine Mitsprache
-Dienstverwendung zu. Er kann Wünsche über Versetzungen, Zuteilung zu
-bestimmten Posten-Kategorien, Verwendung in Spezialdiensten, Rücksichtnahme auf ausserdienstliche, persönliche Gründe etc. äussern. Ihre
-Berücksichtigung erfolgt nach Massgabe der Berufserfahrung und der
-Eignung sowie der dienstlichen Bedürfnisse und Möglichkeiten.
-2
-Bewerben sich mehrere Angehörige des Polizeikorps mit gleicher Eignung um die selbe Stelle, so hat der dienstältere Vorrang.
+<sup>1</sup> Erbringt ein Angehöriger des Polizeikorps ungenügende Leistungen, ohne dass die Voraussetzungen zu einem Disziplinarverfahren gegeben sind, so ist er nach erfolgter schriftlicher Ermahnung durch den Polizeikommandanten zu einem Bewährungsdienst von sechs Monaten auf einen Bezirksposten zu versetzen.
 
-1) Aufgehoben durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+# 3. Mitsprache \*
 
-(AGS 2001 S. 29).
-2) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+###### § 11 \* …
 
-(AGS 2001 S. 29).
-3) Aufgehoben durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+###### § 12 \* Mitsprache
 
-(AGS 2001 S. 29).
-4) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
+<sup>1</sup> Dem Angehörigen des Polizeikorps steht ein Mitspracherecht über seine Dienstverwendung zu. Er kann Wünsche über Versetzungen, Zuteilung zu bestimmten Posten-Kategorien, Verwendung in Spezialdiensten, Rücksichtnahme auf ausserdienstliche, persönliche Gründe etc. äussern. Ihre Berücksichtigung erfolgt nach Massgabe der Berufserfahrung und der Eignung sowie der dienstlichen Bedürfnisse und Möglichkeiten.
 
-(AGS 2001 S. 29).
-5) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-6) Aufgehoben durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-7) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-
-3
-
-531.111
-
-Berufsorganisation
-
-R Kantonspolizei
-
-§ 13 1)
-1
-Den Angehörigen des Polizeikorps und dem Verband der Kantonspolizei
-ist das Mitspracherecht in Fragen der Ordnung der allgemeinen Dienstverhältnisse gewährleistet. Vor dem Erlass neuer oder der Abänderung
-bestehender Dekrete, Verordnungen und Besoldungserlasse ist der Verband der Kantonspolizei anzuhören.
-2
-Der Verband der Kantonspolizei hat Anspruch auf einen Vertreter in der
-Polizeikommission.
-
-D. Besondere Dienstpflichten
-
-Polizeikommandant
-
-§ 14 2)
-Der Polizeikommandant leitet als Abteilungschef des Departements
-Volkswirtschaft und Inneres das Korps und erlässt die für den Dienstbetrieb nötigen Weisungen.
-
-Bezirkschefs
-
-§ 15 3)
-Die Bezirkschefs leiten den Einsatz der ihnen zugeteilten Angehörigen
-des Polizeikorps. Sie sind verantwortlich für die Zusammenarbeit mit dem
-Kommando.
-
-Dienstchefs
-
-§ 16
-Die Dienstchefs leiten ihre Fachbereiche und sind für die Zusammenarbeit
-mit den Bezirkschefs verantwortlich.
-
-Aufenthalt bei
-Pikettdienst
-
-§ 16a 4)
-Angehörige des Polizeikorps im Pikettdienst müssen sich im Pikettrayon
-oder an einem Ort aufhalten, von dem aus der Arbeitsort innert
-30 Minuten erreicht werden kann.
-2
-In begründeten Fällen kann die Polizeikommandantin oder der Polizeikommandant eine Ausnahme von der Aufenthaltspflicht bewilligen.
-1
-
-1) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-gemäss Ziff. 70 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 419).
-3) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-(AGS 2001 S. 29).
-4) Eingefügt durch Verordnung vom 19. März 2003, in Kraft seit 1. Mai 2003
-(AGS 2003 S. 109).
-2) Fassung
-
-4
-
-R Kantonspolizei
-
-531.111
-
-E. Disziplinarwesen
-§ 17
-1
-Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist disziplina- Disziplinarische
-Verantwortlichrisch strafbar.
-keit
-1)
-2
-Die Disziplinargewalt steht dem Polizeikommandanten zu.
-§ 18 2)
-1
-Disziplinarstrafen
-Disziplinarstrafen sind:
-1. Verweis,
-2. Busse bis Fr. 100.–,
-3. Strafversetzung,
-4. Strafversetzung auf eigene Kosten oder mit Kostenbeteiligung.
-2
-Mehrere Strafen können verbunden werden. Die Strafen können ausserdem mit Auflagen verknüpft werden, die im Interesse des Angehörigen
-des Polizeikorps oder des Dienstes liegen.
-§ 19
-1
-Disziplinaruntersuchungen werden vom Polizeikommandanten geführt. DisziplinarIn Ausnahmefällen kann der Vorsteher des Departements Volkswirtschaft untersuchung
-und Inneres die Untersuchung einer anderen Person übertragen. 3)
-2
-Die Rechte des Beschuldigten sind im Disziplinarverfahren in vollem
-Umfang zu wahren. Sämtliche Anschuldigungen sind ihm zur Kenntnis zu
-bringen. Er hat das Recht auf vollständige Akteneinsicht und auf rechtliches Gehör.
-3
-Erfüllt das Verhalten des Beschuldigten gleichzeitig einen gemeinrechtlichen Tatbestand, so kann die Disziplinaruntersuchung bis zur Erledigung des strafrechtlichen Verfahrens ausgesetzt werden.
-4
-Der Beschuldigte kann für die Dauer der Untersuchung auf Antrag des
-Polizeikommandanten durch den Vorsteher des Departements Volkswirtschaft und Inneres provisorisch in seiner Funktion eingestellt werden. 4)
-1) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-2) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-gemäss Ziff. 70 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 419).
-4) Fassung gemäss Ziff. 70 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 419).
-3) Fassung
-
-5
-
-531.111
-
-R Kantonspolizei
-
-Disziplinarbeschwerde
-
-§ 20 1)
-Der Disziplinarentscheid ist dem Betroffenen schriftlich und begründet zu
-eröffnen. Der Entscheid kann innert 20 Tagen der verwaltungsinternen
-Schlichtungskommission vorgelegt werden.
-
-F. Dienstbeschwerde
-
-Dienstbeschwerde
-
-§ 21 2)
-Der Korpsangehörige kann sich mit einer internen Dienstbeschwerde
-wehren, wenn er sich in seiner Ehre oder in seinen Persönlichkeitsrechten
-durch Vorgesetzte oder Ranggleiche verletzt fühlt.
-§ 22
-Vorgängig der Dienstbeschwerde ist der Untergebene verpflichtet, eine
-dienstliche Unterredung zu verlangen, der Vorgesetzte, sie zu gewähren.
-Die dienstliche Unterredung ist eine offene Aussprache ohne Rücksicht
-auf Gradunterschiede. Sie soll beidseits vom festen Willen getragen sein,
-die Differenz zu bereinigen. Gegebenenfalls kann die Durchführung einer
-dienstlichen Unterredung unter Leitung des Kommandanten verlangt werden.
-2
-Bei Differenzen zwischen Ranggleichen ist sinngemäss vorzugehen.
-
-Dienstliche
-Unterredung
-
-1
+<sup>2</sup> Bewerben sich mehrere Angehörige des Polizeikorps mit gleicher Eignung um die selbe Stelle, so hat der dienstältere Vorrang.
 
-Behandlung der
-Dienstbeschwerde
+###### § 13 \* Berufsorganisation
 
-1
+<sup>1</sup> Den Angehörigen des Polizeikorps und dem Verband der Kantonspolizei ist das Mitspracherecht in Fragen der Ordnung der allgemeinen Dienstverhältnisse gewährleistet. Vor dem Erlass neuer oder der Abänderung bestehender Dekrete, Verordnungen und Besoldungserlasse ist der Verband der Kantonspolizei anzuhören.
 
-§ 23
-Führt die dienstliche Unterredung nicht zu einer Einigung, so kann der
-Verletzte beim Kommandant bzw. beim Vorsteher des Departements
-Volkswirtschaft und Inneres eine Dienstbeschwerde einreichen. 3)
-2
-Kommandant und Vorsteher des Departements Volkswirtschaft und
-Inneres behandeln Dienstbeschwerden persönlich. 4)
-3
-Richtet sich eine Dienstbeschwerde gegen einen Befehl, so kommt ihr
-keine aufschiebende Wirkung zu.
-
-1) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-2) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-gemäss Ziff. 70 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 419).
-4) Fassung gemäss Ziff. 70 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 419).
-3) Fassung
-
-6
-
-R Kantonspolizei
-
-531.111
-
-Ergibt sich nach durchgeführtem Dienstbeschwerdeverfahren, dass die
-Voraussetzungen für eine tragbare Zusammenarbeit nicht mehr vorliegen,
-sind die nötigen Vorkehren zu treffen.
-4
-
-§ 24
-1
-Der Entscheid über eine Dienstbeschwerde kann nach den Vorschriften Beschwerde
-gegen den
-über das Disziplinarverfahren weitergezogen werden.
-Dienst1)
-2
-beschwerde...
-entscheid
-
-G. Rechtsschutz
-§ 25 2)
-
-H. Ausrüstung
-§§ 26–28 3)
-§ 29a 4)
-Bei Pensionierung kann der Korpsangehörige die persönliche Uniform Pensionierung
-sowie die Dienstwaffe behalten.
-
-I. Krankheit, Ruhetage, Stellvertretung
-§ 30 5)
-Erkrankt ein Angehöriger des Polizeikorps, so hat er dem Kommando Krankheit
-unverzüglich auf dem Dienstweg davon Meldung zu erstatten.
-
-1) Aufgehoben durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-2) Aufgehoben durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-3) Aufgehoben durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-4) Eingefügt durch Verordnung vom 18. Dezember 1989, in Kraft seit 1. Januar
-
-1990 (AGS Bd. 13 S. 165).
-5) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-
-7
-
-531.111
-
-R Kantonspolizei
-
-§ 31 1)
-
-Stellvertretung
-
-§ 32 2)
-Beim Ausfall von Angehörigen des Polizeikorps durch Krankheit, Ferien
-oder Freizeit trifft der Polizeikommandant die erforderlichen Massnahmen
-zur Aufrechterhaltung des Dienstbetriebes.
-
-K. Waffengebrauch und Zwangsmittel
-
-Tragen von
-Waffen
-
-Polizeilicher
-Zwang
-
-Gebrauch der
-Schusswaffe
-
-§ 33
-Die Angehörigen des Polizeikorps leisten ihren Dienst bewaffnet.
-§ 34 3)
-Von den polizeilichen Zwangsmitteln darf ohne Befehl des Vorgesetzten
-nur soweit Gebrauch gemacht werden, als die Wichtigkeit der Diensthandlung, die Bedeutung der verletzten Interessen und die Wahrung der
-polizeilichen Autorität es rechtfertigen. Beim Vorliegen dieser Voraussetzungen ist der Angehörige des Polizeikorps zur Anwendung der Zwangsmittel verpflichtet.
-§ 35
-Die Polizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer
-den Umständen angemessenen Weise von der Waffe Gebrauch zu
-machen,
-a) wenn sie mit einem gefährlichen Angriff unmittelbar bedroht oder
-gefährlich angegriffen wird,
-b) wenn andere Personen mit einem gefährlichen Angriff unmittelbar
-bedroht oder gefährlich angegriffen werden,
-c) wenn die dienstlichen Aufgaben nicht anders als durch Waffengebrauch auszuführen sind, insbesondere
-1. wenn Personen, welche ein schweres Verbrechen oder ein
-schweres Vergehen begangen haben oder eines solchen dringend
-verdächtigt sind, sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
-1
-
-1) Aufgehoben durch Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-2) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-3) Fassung gemäss Verordnung vom 31. Januar 2001, in Kraft seit 1. April 2001
-
-(AGS 2001 S. 29).
-
-8
-
-R Kantonspolizei
-
-531.111
-
-2.
-
-wenn sie auf Grund erhaltener Informationen oder auf Grund
-persönlicher Feststellungen annehmen darf oder muss, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und
-Leben darstellen und sich diese der Festnahme oder einer bereits
-vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
-3. zur Befreiung von Geiseln,
-4. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der
-Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer
-Verletzlichkeit eine besondere Gefahr bilden.
-2
-Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen,
-sofern der Zweck und die Umstände es zulassen.
-3
-Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die
-Wirkung eines Warnrufes vereiteln.
-§ 36
-Dem durch Waffengebrauch Verletzten ist die nötige Hilfe zu leisten.
-
-Beistandspflicht
-
-§ 37
-Über jeden Gebrauch der Waffen ist dem Polizeikommandanten unver- Meldepflicht
-züglich Meldung zu erstatten.
-
-L. Schlussbestimmungen
-§ 38
-1
-Diese Verordnung tritt 8 Tage nach der Veröffentlichung in der Geset- Inkrafttreten,
-Aufhebung
-zessammlung in Kraft.
-bisherigen Rechts
-2
-Das Dienstreglement für das Polizeikorps vom 7. Oktober 1955/12. Juni
-1970 1) ist aufgehoben.
-
-Veröffentlichung: 27. November 1976
-
-1) AGS Bd. 4 S. 305, Bd. 7 S. 428
-
-9
+<sup>2</sup> Der Verband der Kantonspolizei hat Anspruch auf einen Vertreter in der Polizeikommission.
+
+# 4. Besondere Dienstpflichten
+
+###### § 14 \* Polizeikommandant
+
+<sup>1</sup> Der Polizeikommandant leitet als Abteilungschef des Departements Volkswirtschaft und Inneres das Korps und erlässt die für den Dienstbetrieb nötigen Weisungen.
+
+###### § 15 \* Bezirkschefs
+
+<sup>1</sup> Die Bezirkschefs leiten den Einsatz der ihnen zugeteilten Angehörigen des Polizeikorps. Sie sind verantwortlich für die Zusammenarbeit mit dem Kommando.
+
+###### § 16 Dienstchefs
+
+<sup>1</sup> Die Dienstchefs leiten ihre Fachbereiche und sind für die Zusammenarbeit mit den Bezirkschefs verantwortlich.
+
+###### § 16a \* Aufenthalt bei Pikettdienst
+
+<sup>1</sup> Angehörige des Polizeikorps im Pikettdienst müssen sich im Pikettrayon oder an einem Ort aufhalten, von dem aus der Arbeitsort innert 30 Minuten erreicht werden kann.
+
+<sup>2</sup> In begründeten Fällen kann die Polizeikommandantin oder der Polizeikommandant eine Ausnahme von der Aufenthaltspflicht bewilligen.
+
+# 5. Disziplinarwesen
+
+###### § 17 Disziplinarische Verantwortlichkeit
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig seine Pflichten verletzt, ist disziplinarisch strafbar.
+
+<sup>2</sup> Die Disziplinargewalt steht dem Polizeikommandanten zu. \*
+
+###### § 18 \* Disziplinarstrafen
+
+<sup>1</sup> Disziplinarstrafen sind:
+
+- a) Verweis,
+- b) Busse bis Fr. 100.–,
+- c) Strafversetzung,
+- d) Strafversetzung auf eigene Kosten oder mit Kostenbeteiligung.
+
+<sup>2</sup> Mehrere Strafen können verbunden werden. Die Strafen können ausserdem mit Auflagen verknüpft werden, die im Interesse des Angehörigen des Polizeikorps oder des Dienstes liegen.
+
+###### § 19 Disziplinaruntersuchung
+
+<sup>1</sup> Disziplinaruntersuchungen werden vom Polizeikommandanten geführt. In Ausnahmefällen kann der Vorsteher des Departements Volkswirtschaft und Inneres die Untersuchung einer anderen Person übertragen. \*
+
+<sup>2</sup> Die Rechte des Beschuldigten sind im Disziplinarverfahren in vollem Umfang zu wahren. Sämtliche Anschuldigungen sind ihm zur Kenntnis zu bringen. Er hat das Recht auf vollständige Akteneinsicht und auf rechtliches Gehör.
+
+<sup>3</sup> Erfüllt das Verhalten des Beschuldigten gleichzeitig einen gemeinrechtlichen Tatbestand, so kann die Disziplinaruntersuchung bis zur Erledigung des strafrechtlichen Verfahrens ausgesetzt werden.
+
+<sup>4</sup> Der Beschuldigte kann für die Dauer der Untersuchung auf Antrag des Polizeikommandanten durch den Vorsteher des Departements Volkswirtschaft und Inneres provisorisch in seiner Funktion eingestellt werden. \*
+
+###### § 20 \* Disziplinarbeschwerde
+
+<sup>1</sup> Der Disziplinarentscheid ist der oder dem Betroffenen schriftlich und begründet zu eröffnen. Der Entscheid kann innert 30 Tagen der verwaltungsinternen Schlichtungskommission vorgelegt werden.
+
+# 6. Dienstbeschwerde
+
+###### § 21 \* Dienstbeschwerde
+
+<sup>1</sup> Der Korpsangehörige kann sich mit einer internen Dienstbeschwerde wehren, wenn er sich in seiner Ehre oder in seinen Persönlichkeitsrechten durch Vorgesetzte oder Ranggleiche verletzt fühlt.
+
+###### § 22 Dienstliche Unterredung
+
+<sup>1</sup> Vorgängig der Dienstbeschwerde ist der Untergebene verpflichtet, eine dienstliche Unterredung zu verlangen, der Vorgesetzte, sie zu gewähren. Die dienstliche Unterredung ist eine offene Aussprache ohne Rücksicht auf Gradunterschiede. Sie soll beidseits vom festen Willen getragen sein, die Differenz zu bereinigen. Gegebenenfalls kann die Durchführung einer dienstlichen Unterredung unter Leitung des Kommandanten verlangt werden.
+
+<sup>2</sup> Bei Differenzen zwischen Ranggleichen ist sinngemäss vorzugehen.
+
+###### § 23 Behandlung der Dienstbeschwerde
+
+<sup>1</sup> Führt die dienstliche Unterredung nicht zu einer Einigung, so kann der Verletzte beim Kommandant bzw. beim Vorsteher des Departements Volkswirtschaft und Inneres eine Dienstbeschwerde einreichen. \*
+
+<sup>2</sup> Kommandant und Vorsteher des Departements Volkswirtschaft und Inneres behandeln Dienstbeschwerden persönlich. \*
+
+<sup>3</sup> Richtet sich eine Dienstbeschwerde gegen einen Befehl, so kommt ihr keine aufschiebende Wirkung zu.
+
+<sup>4</sup> Ergibt sich nach durchgeführtem Dienstbeschwerdeverfahren, dass die Voraussetzungen für eine tragbare Zusammenarbeit nicht mehr vorliegen, sind die nötigen Vorkehren zu treffen.
+
+###### § 24 Beschwerde gegen den Dienstbeschwerdeentscheid
+
+<sup>1</sup> Der Entscheid über eine Dienstbeschwerde kann nach den Vorschriften über das Disziplinarverfahren weitergezogen werden.
+
+<sup>2</sup> … \*
+
+# 7. Rechtsschutz
+
+###### § 25 \* …
+
+# 8. Ausrüstung
+
+###### § 26 \* …
+
+###### § 27 \* …
+
+###### § 28 \* …
+
+###### § 29 Entschädigung für Dienstleistung in Zivil
+
+<sup>1</sup> Korpsangehörige, die aus dienstlichen Gründen vorwiegend in Zivil Dienst leisten müssen, haben Anspruch auf eine angemessene Barentschädigung.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Werden bei der Dienstausübung die Zivilkleider ausserordentlich beschädigt, so entscheidet der Polizeikommandant über Ersatz oder Instandstellung zu Lasten des Staates.
+
+<sup>4</sup> Beim Austritt aus dem Korps sind bezogene Barentschädigungen im Verhältnis zur geleisteten Dienstzeit zurückzuerstatten.
+
+###### § 29a \* Pensionierung
+
+<sup>1</sup> Bei Pensionierung kann der Korpsangehörige die persönliche Uniform sowie die Dienstwaffe behalten.
+
+# 9. Krankheit, Ruhetage, Stellvertretung
+
+###### § 30 \* Krankheit
+
+<sup>1</sup> Erkrankt ein Angehöriger des Polizeikorps, so hat er dem Kommando unverzüglich auf dem Dienstweg davon Meldung zu erstatten.
+
+###### § 31 \* …
+
+###### § 32 \* Stellvertretung
+
+<sup>1</sup> Beim Ausfall von Angehörigen des Polizeikorps durch Krankheit, Ferien oder Freizeit trifft der Polizeikommandant die erforderlichen Massnahmen zur Aufrechterhaltung des Dienstbetriebes.
+
+# 10. Waffengebrauch und Zwangsmittel
+
+###### § 33 Tragen von Waffen
+
+<sup>1</sup> Die Angehörigen des Polizeikorps leisten ihren Dienst bewaffnet.
+
+###### § 34 \* Polizeilicher Zwang
+
+<sup>1</sup> Von den polizeilichen Zwangsmitteln darf ohne Befehl des Vorgesetzten nur soweit Gebrauch gemacht werden, als die Wichtigkeit der Diensthandlung, die Bedeutung der verletzten Interessen und die Wahrung der polizeilichen Autorität es rechtfertigen. Beim Vorliegen dieser Voraussetzungen ist der Angehörige des Polizeikorps zur Anwendung der Zwangsmittel verpflichtet.
+
+###### § 35 Gebrauch der Schusswaffe
+
+<sup>1</sup> Die Polizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer den Umständen angemessenen Weise von der Waffe Gebrauch zu machen,
+
+- a) wenn sie mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen wird,
+- b) wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden,
+- c) wenn die dienstlichen Aufgaben nicht anders als durch Waffengebrauch auszuführen sind, insbesondere
+  -  wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind, sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
+  -  wenn sie auf Grund erhaltener Informationen oder auf Grund persönlicher Feststellungen annehmen darf oder muss, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich diese der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
+  -  zur Befreiung von Geiseln,
+  -  zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden.
+
+<sup>2</sup> Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es zulassen.
+
+<sup>3</sup> Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung eines Warnrufes vereiteln.
+
+###### § 36 Beistandspflicht
+
+<sup>1</sup> Dem durch Waffengebrauch Verletzten ist die nötige Hilfe zu leisten.
+
+###### § 37 Meldepflicht
+
+<sup>1</sup> Über jeden Gebrauch der Waffen ist dem Polizeikommandanten unverzüglich Meldung zu erstatten.
+
+# 11. Schlussbestimmungen
+
+###### § 38 Inkrafttreten, Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung tritt 8 Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
+
+<sup>2</sup> Das Dienstreglement für das Polizeikorps vom 7. Oktober 1955/12. Juni 1970[^3] ist aufgehoben.
+
+Aarau, den 11. Oktober 1976
+
+Im Namen des Regierungsrates
+
+Der Landstatthalter
+
+Ursprung
+
+Der Staatsschreiber
+
+Suter
+
+*Veröffentlichung: 27. November 1976*
+
+Bd. 9 S. 345
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 11.10.1976 | 05.12.1976 | Erlass | Erstfassung | Bd. 9 S. 345 |
+| 18.12.1989 | 01.01.1990 | § 29 Abs. 2 | aufgehoben | Bd. 13 S. 165 |
+| 18.12.1989 | 01.01.1990 | § 29a | eingefügt | Bd. 13 S. 165 |
+| 31.01.2001 | 01.04.2001 | Ingress | geändert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 1 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 1a | eingefügt | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 3 Abs. 1 | geändert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 3 Abs. 2 | geändert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 3 Abs. 3 | geändert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 4 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 5 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 6 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 7 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 8 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | Titel 2. | geändert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 9 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 10 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | Titel 3. | geändert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 11 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 12 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 13 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 15 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 17 Abs. 2 | geändert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 18 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 21 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 24 Abs. 2 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 25 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 26 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 27 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 28 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 30 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 31 | aufgehoben | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 32 | totalrevidiert | 2001 S. 29 |
+| 31.01.2001 | 01.04.2001 | § 34 | totalrevidiert | 2001 S. 29 |
+| 19.03.2003 | 01.05.2003 | § 16a | eingefügt | 2003 S. 109 |
+| 10.08.2005 | 01.09.2005 | § 14 | totalrevidiert | 2005 S. 419 |
+| 10.08.2005 | 01.09.2005 | § 19 Abs. 1 | geändert | 2005 S. 419 |
+| 10.08.2005 | 01.09.2005 | § 19 Abs. 4 | geändert | 2005 S. 419 |
+| 10.08.2005 | 01.09.2005 | § 23 Abs. 1 | geändert | 2005 S. 419 |
+| 10.08.2005 | 01.09.2005 | § 23 Abs. 2 | geändert | 2005 S. 419 |
+| 21.05.2008 | 01.01.2009 | § 20 | totalrevidiert | 2008 S. 465 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.10.1976 | 05.12.1976 | Erstfassung | Bd. 9 S. 345 |
+| Ingress | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| § 1 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 1a | 31.01.2001 | 01.04.2001 | eingefügt | 2001 S. 29 |
+| § 3 Abs. 1 | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| § 3 Abs. 2 | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| § 3 Abs. 3 | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| § 4 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 5 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 6 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 7 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 8 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| Titel 2. | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| § 9 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 10 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| Titel 3. | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| § 11 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 12 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 13 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 14 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 419 |
+| § 15 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 16a | 19.03.2003 | 01.05.2003 | eingefügt | 2003 S. 109 |
+| § 17 Abs. 2 | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 29 |
+| § 18 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 19 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 419 |
+| § 19 Abs. 4 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 419 |
+| § 20 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 465 |
+| § 21 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 23 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 419 |
+| § 23 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 419 |
+| § 24 Abs. 2 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 25 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 26 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 27 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 28 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 29 Abs. 2 | 18.12.1989 | 01.01.1990 | aufgehoben | Bd. 13 S. 165 |
+| § 29a | 18.12.1989 | 01.01.1990 | eingefügt | Bd. 13 S. 165 |
+| § 30 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 31 | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 29 |
+| § 32 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+| § 34 | 31.01.2001 | 01.04.2001 | totalrevidiert | 2001 S. 29 |
+
+[^1]: SAR 165.100
+[^2]: SAR 531.110
+[^3]: AGS Bd. 4 S. 305, Bd. 7 S. 428
