@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN)"
 short: "LBN"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Banque nationale suisse
 951.11
 
 (Loi sur la Banque nationale, LBN)
-du 3 octobre 2003 (Etat le 1er janvier 2008)
+du 3 octobre 2003 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 99, 100 et 123 de la Constitution1,
@@ -72,7 +72,7 @@ RS 220
 951.11
 Art. 4
 
-Crédit
+Instituts de crédit
 
 Monopole d’émission des billets de banque
 
@@ -216,7 +216,7 @@ monnaies étrangères et en moyens de paiement internationaux.
 951.11
 Art. 11
 
-Crédit
+Instituts de crédit
 
 Opérations pour le compte de la Confédération
 
@@ -259,8 +259,9 @@ Collecte de données statistiques
 ses tâches légales et à l’observation de l’évolution des marchés financiers.
 2 Dans la collecte des données statistiques, elle collabore avec les services compé-
 
-tents de la Confédération, en particulier l’Office fédéral de la statistique et la Commission fédérale des banques, avec les autorités compétentes d’autres pays et avec
-des organisations internationales.
+tents de la Confédération, en particulier l’Office fédéral de la statistique et l’Autorité
+fédérale de surveillance des marchés financiers, avec les autorités compétentes
+d’autres pays et avec des organisations internationales.4
 Art. 15
 
 Obligation de renseigner
@@ -269,18 +270,24 @@ Obligation de renseigner
 
 tion des fonds de placement suisses et les représentants des fonds de placement
 étrangers en Suisse sont tenus de fournir à la Banque nationale des données statistiques sur leurs activités.
+
+4
+
+4
+
+Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+
+Loi sur la Banque nationale
+
+951.11
+
 2 La Banque nationale peut collecter auprès d’autres personnes physiques et morales,
 
 notamment auprès des assurances, des institutions de prévoyance professionnelle,
 des sociétés de placement, des sociétés holding, des exploitants de systèmes de
 paiement et de systèmes de règlement des opérations sur titres visés à l’art. 19, al. 1,
 et de la Poste, des données statistiques relatives à leurs activités dans la mesure où
-4
-
-Loi sur la Banque nationale
-
-951.11
-
 ces données sont nécessaires pour suivre l’évolution des marchés financiers, pour
 acquérir une vue d’ensemble du trafic des paiements et pour établir la balance des
 paiements et la statistique de la position extérieure nette.
@@ -302,7 +309,7 @@ autorités et organisations visées à l’art. 14, al. 2.
 4 Elle est autorisée à échanger les données collectées avec les autorités suisses char-
 
 gées de la surveillance des marchés financiers.
-5 Au demeurant la loi fédérale du 19 juin 1992 sur la protection des données4 est
+5 Au demeurant la loi fédérale du 19 juin 1992 sur la protection des données5 est
 
 applicable.
 
@@ -330,14 +337,8 @@ Modalités
 
 détenir en moyenne pour période donnée. Sont considérés comme réserves minimales les pièces de monnaie, billets de banque et avoirs en comptes de virement à la
 Banque nationale que les banques détiennent en francs suisses.
-2 Le taux des réserves minimales ne doit pas dépasser 4 % des engagements à court
 
-terme en francs suisses des banques. Sont considérés comme engagements à court
-terme les engagements à vue ou d’une durée résiduelle de trois mois au plus ainsi
-que les engagements vis-à-vis de clients sous forme d’épargne ou de placements
-(sans les capitaux de la prévoyance liée). En tant que le but de la loi le permet, cer-
-
-4
+5
 
 RS 235.1
 
@@ -345,9 +346,14 @@ RS 235.1
 
 951.11
 
-Crédit
+Instituts de crédit
 
-taines catégories d’engagements peuvent être libérées partiellement ou totalement de
+2 Le taux des réserves minimales ne doit pas dépasser 4 % des engagements à court
+
+terme en francs suisses des banques. Sont considérés comme engagements à court
+terme les engagements à vue ou d’une durée résiduelle de trois mois au plus ainsi
+que les engagements vis-à-vis de clients sous forme d’épargne ou de placements
+(sans les capitaux de la prévoyance liée). En tant que le but de la loi le permet, certaines catégories d’engagements peuvent être libérées partiellement ou totalement de
 l’obligation d’être couvertes par des réserves minimales.
 3 La Banque nationale applique par analogie les dispositions sur les réserves mini-
 
@@ -392,17 +398,17 @@ engendrer des risques pour la stabilité du système financier. Ces exigences pe
 porter en particulier sur les fondements de l’organisation, sur les conditions appliquées par l’exploitant, sur la sécurité opérationnelle, sur l’admission de participants
 au système, sur les conséquences des difficultés d’exécution rencontrées par des
 participants au système et sur les moyens de paiement utilisés.
-3 La Banque nationale fixe les modalités dans une ordonnance. Elle consulte au pré-
-
-alable l’autorité suisse chargée de la surveillance des marchés financiers.
 
 6
 
 Loi sur la Banque nationale
 
-Art. 21
-
 951.11
+
+3 La Banque nationale fixe les modalités dans une ordonnance. Elle consulte au pré-
+
+alable l’autorité suisse chargée de la surveillance des marchés financiers.
+Art. 21
 
 Collaboration avec des autorités de surveillance
 
@@ -455,19 +461,19 @@ soumise à l’obligation de renseigner ou de détenir des réserves minimales.
 attestant la détention des réserves minimales prescrites, ou s’il y a obstruction à un
 contrôle ordonné ou effectué par la Banque nationale, celle-ci dénonce le cas au
 Département fédéral des finances (département).
+
+7
+
+951.11
 Art. 23
+
+Instituts de crédit
 
 Sanctions de droit administratif
 
 1 Lorsqu’une banque ne détient pas les réserves minimales prescrites, elle verse des
 
 intérêts à la Banque nationale sur le montant manquant pour la durée de la détention
-7
-
-951.11
-
-Crédit
-
 de réserves insuffisantes. La Banque nationale fixe le taux d’intérêt déterminant; ce
 taux peut dépasser de 5 points au maximum le taux appliqué sur le marché monétaire aux crédits interbancaires pour la même période.
 2 Lorsque l’exploitant d’un système de paiement ou d’un système de règlement des
@@ -489,7 +495,7 @@ autre manière à la connaissance du public; une telle mesure doit être précé
 
 Art. 24
 
-Disposition pénale5
+Disposition pénale6
 
 1 Sera punie des arrêts ou d’une amende de 200 000 francs au plus toute personne
 
@@ -509,8 +515,21 @@ aura fait obstruction à un contrôle effectué ou ordonné par la Banque nation
 plus.
 3 Les infractions sont poursuivies et jugées par le département conformément aux
 
-dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif6.
+dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif7.
 4 La poursuite des infractions se prescrit par cinq ans.
+
+6
+
+7
+
+8
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+RS 313.0
+
+Loi sur la Banque nationale
 
 Chapitre 4
 Section 1
@@ -522,25 +541,12 @@ Art. 25
 
 Capital-actions et forme des actions
 
+951.11
+
 1 Le capital-actions de la Banque nationale est de 25 millions de francs. Il est divisé
 
 en 100 000 actions nominatives d’une valeur nominale de 250 francs. Les actions
 sont entièrement libérées.
-5
-
-6
-
-8
-
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-RS 313.0
-
-Loi sur la Banque nationale
-
-951.11
-
 2 En lieu et place d’actions, la Banque nationale peut émettre des certificats portant
 
 sur plusieurs actions. Elle peut en outre renoncer à l’impression et à la livraison de
@@ -556,7 +562,7 @@ au registre des actions. Le conseil de banque règle les modalités de l’inscr
 
 d’un actionnaire est limitée à 100 actions. Cette restriction ne
 s’applique pas aux collectivités et aux établissements suisses de droit public ni aux
-banques cantonales au sens de l’art. 3a de la loi du 8 novembre 1934 sur les banques7.
+banques cantonales au sens de l’art. 3a de la loi du 8 novembre 1934 sur les banques8.
 3 L’inscription est refusée si l’acquéreur, en dépit de la demande de la Banque natio-
 
 nale, ne déclare pas expressément qu’il a acquis et qu’il détient les actions en son
@@ -587,7 +593,16 @@ Comptes annuels
 Les comptes annuels de la Banque nationale, composés du compte de résultat, du
 bilan et de l’annexe, sont dressés conformément au droit de la société anonyme et
 aux principes généralement admis en matière d’établissement des comptes.
+8
+
+RS 952.0
+
+9
+
+951.11
 Art. 30
+
+Instituts de crédit
 
 Détermination du bénéfice
 
@@ -597,16 +612,7 @@ ves monétaires au niveau requis par la politique monétaire. Ce faisant, elle s
 sur l’évolution de l’économie suisse.
 2 Le produit restant représente le bénéfice pouvant être versé.
 
-7
-
-RS 952.0
-
-9
-
-951.11
 Art. 31
-
-Crédit
 
 Répartition du bénéfice
 
@@ -619,7 +625,7 @@ tion et pour deux tiers aux cantons. Le département et la Banque nationale conv
 Les cantons sont informés préalablement.
 3 La part revenant aux cantons est répartie en fonction de leur population résidante.
 
-Le Conseil fédéral règle les modalités après avoir entendu les cantons.8
+Le Conseil fédéral règle les modalités après avoir entendu les cantons.9
 Art. 32
 
 Liquidation
@@ -643,6 +649,16 @@ Art. 33
 Les organes de la Banque nationale sont l’assemblée générale des actionnaires, le
 conseil de banque, la direction générale et l’organe de révision.
 
+9
+
+10
+
+Nouvelle teneur selon le ch. II 33 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+
+Loi sur la Banque nationale
+
 Section 2
 
 Assemblée générale
@@ -651,26 +667,15 @@ Art. 34
 
 Fonctionnement
 
+951.11
+
 1 L’assemblée générale ordinaire a lieu chaque année, au plus tard à fin juin.
 2 Les assemblées générales extraordinaires sont convoquées sur décision du conseil
 
 de banque, sur demande de l’organe de révision ou si des actionnaires représentant
 ensemble 10 % au moins du capital-actions le requièrent par écrit en indiquant les
 objets à inscrire à l’ordre du jour ainsi que leurs propositions.
-
-8
-
-10
-
-Nouvelle teneur selon le ch. II 33 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-Loi sur la Banque nationale
-
 Art. 35
-
-951.11
 
 Convocation et ordre du jour
 
@@ -727,7 +732,13 @@ blée générale.
 2 Tout actionnaire peut autoriser par écrit un autre actionnaire à le représenter à
 
 l’assemblée générale.
+
+11
+
+951.11
 Art. 38
+
+Instituts de crédit
 
 Décisions
 
@@ -737,12 +748,6 @@ absolue des voix attribuées aux actions représentées. En cas d’égalité de
 président a voix prépondérante.
 2 Les votes et les élections ont lieu à main levée. Ils ont lieu au scrutin secret sur
 décision du président ou sur demande de 20 actionnaires présents.
-
-11
-
-951.11
-
-Crédit
 
 Section 3
 
@@ -786,7 +791,14 @@ reste de la durée du mandat.
 
 plit plus les conditions nécessaires à l’exercice de son mandat ou s’il a commis une
 faute grave. En pareil cas, il nomme un remplaçant conformément à l’al. 2.
+
+12
+
+Loi sur la Banque nationale
+
 Art. 42
+
+951.11
 
 Tâches
 
@@ -795,8 +807,6 @@ Tâches
 nationale; il s’assure en particulier que la loi, les règlements et les directives sont
 respectés.
 2 Il a notamment les tâches suivantes:
-
-12
 
 a.
 
@@ -808,10 +818,6 @@ b.
 
 il décide de la création ou de la suppression de succursales, d’agences et de
 représentations;
-
-Loi sur la Banque nationale
-
-951.11
 
 c.
 
@@ -848,7 +854,7 @@ j.
 
 il fixe dans un règlement le montant des indemnités de ses membres ainsi
 que le salaire des membres de la direction générale; l’art. 6a, al. 1 à 6, de la
-loi du 24 mars 2000 sur le personnel de la Confédération9 est applicable par
+loi du 24 mars 2000 sur le personnel de la Confédération10 est applicable par
 analogie;
 
 k.
@@ -863,6 +869,16 @@ de la Banque nationale.
 3 Le conseil de banque décide de toutes les affaires que la loi ou le règlement
 
 d’organisation n’attribuent pas à un autre organe.
+
+10
+
+RS 172.220.1
+
+13
+
+951.11
+
+Instituts de crédit
 
 Section 4
 
@@ -889,17 +905,6 @@ Conditions
 
 chable et avoir une expérience reconnue dans les domaines monétaire, bancaire et
 financier. Ils doivent être de nationalité suisse et avoir leur domicile en Suisse.
-
-9
-
-RS 172.220.1
-
-13
-
-951.11
-
-Crédit
-
 2 Ils ne peuvent exercer aucune autre activité professionnelle ou commerciale ni
 
 aucune fonction au service de la Confédération ou d’un canton. Le conseil de banque peut autoriser des exceptions si l’exercice de tels mandats est utile à
@@ -928,6 +933,8 @@ représente la Banque nationale auprès du public et assume l’obligation de re
 compte prévue à l’art. 7.
 2 La direction générale a notamment les tâches suivantes:
 
+14
+
 a.
 
 elle prend les décisions de politique monétaire sur les plans stratégique et
@@ -942,7 +949,11 @@ c.
 
 elle statue sur le placement des actifs;
 
+Loi sur la Banque nationale
+
 d.
+
+951.11
 
 elle exerce les attributions en matière de politique monétaire définies au
 chap. 3;
@@ -962,10 +973,6 @@ commercial.
 
 3 La répartition des tâches est fixée dans le règlement d’organisation.
 
-14
-
-Loi sur la Banque nationale
-
 Section 5
 
 Organe de révision
@@ -974,14 +981,12 @@ Art. 47
 
 Election et conditions
 
-951.11
-
 1 L’assemblée générale élit l’organe de révision. Cet organe peut être constitué
 
 d’une ou de plusieurs personnes physiques ou morales. Les réviseurs sont élus pour
 un an. Leur mandat est renouvelable.
 2 Les réviseurs doivent avoir les qualifications professionnelles particulières définies
-à l’art. 727b CO10; ils doivent être indépendants du conseil de banque, de la direction générale et des principaux actionnaires.
+à l’art. 727b CO11; ils doivent être indépendants du conseil de banque, de la direction générale et des principaux actionnaires.
 
 Art. 48
 
@@ -1011,6 +1016,16 @@ mandat ou leurs rapports de travail ont pris fin.
 3 Toute personne qui viole le secret de fonction ou le secret d’affaires est punie de
 
 l’emprisonnement ou de l’amende.
+11
+
+RS 220
+
+15
+
+951.11
+
+Instituts de crédit
+
 4 N’est pas punissable la personne qui a divulgué un secret avec le consentement
 
 écrit de l’autorité supérieure.
@@ -1020,24 +1035,13 @@ Echange d’informations
 
 La Banque nationale est autorisée à transmettre aux autorités suisses chargées de la
 surveillance des marchés financiers les renseignements et les documents non accessibles au public dont elles ont besoin pour s’acquitter de leurs tâches.
-
-10
-
-RS 220
-
-15
-
-951.11
-
-Crédit
-
 Art. 51
 
 Responsabilité
 
 1 La responsabilité de la Banque nationale, de ses organes et de ses employés est
 
-régie par la loi du 14 mars 1958 sur la responsabilité11.
+régie par la loi du 14 mars 1958 sur la responsabilité12.
 2 Pour les actes relevant du droit privé, la responsabilité de la Banque nationale, de
 
 ses organes et de ses employés est régie par le droit privé.
@@ -1056,8 +1060,8 @@ sont rendues sous la forme de décisions sujettes à recours.
 2 Les décisions entrées en force qui ordonnent le paiement d’une somme d’argent
 
 sont assimilées à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite12.
-Art. 5313
+11 avril 1889 sur la poursuite pour dettes et la faillite13.
+Art. 5314
 
 Voies de droit
 
@@ -1083,18 +1087,9 @@ Juridiction civile
 
 Les contestations de droit privé entre la Banque nationale et les tiers ressortissent
 aux tribunaux civils.
-
-Chapitre 7
-Section 1
-
-Dispositions finales
-Abrogation et modification du droit en vigueur
-
-Art. 55
-L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-11
 12
 13
+14
 
 16
 
@@ -1105,7 +1100,16 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Loi sur la Banque nationale
 
+Chapitre 7
+Section 1
+
 951.11
+
+Dispositions finales
+Abrogation et modification du droit en vigueur
+
+Art. 55
+L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 Section 2
 
@@ -1122,7 +1126,7 @@ Art. 57
 
 Réduction du capital-actions et transfert du fonds de réserve
 
-1 Les art. 732 à 735 CO14 ne sont pas applicables à la réduction du capital-actions de
+1 Les art. 732 à 735 CO15 ne sont pas applicables à la réduction du capital-actions de
 
 la Banque nationale, qui passe de 50 millions à 25 millions de francs (art. 25).
 2 Le fonds de réserve est transféré aux provisions visées à l’art. 30, al. 1.
@@ -1143,7 +1147,17 @@ prix d’acquisition. Si celui-ci est plus élevé que la valeur de remboursemen
 S’il est inférieur, la différence peut, tout au plus, être répartie sur le nombre d’années
 à courir jusqu’à l’échéance.
 
+15
+
+RS 220
+
+17
+
+951.11
+
 Section 3
+
+Instituts de crédit
 
 Référendum et entrée en vigueur
 
@@ -1151,21 +1165,18 @@ Art. 59
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:15 1er mai 2004
+Date de l’entrée en vigueur:16 1er mai 2004
 Annexe ch. II/5 art. 4: 1er janvier 2005
 
-14
-15
+16
 
-RS 220
+18
+
 ACF du 24 mars 2004 (RO 2004 2002)
 
-17
+Loi sur la Banque nationale
 
 951.11
-
-Crédit
-
 Annexe
 (art. 55)
 
@@ -1174,38 +1185,36 @@ I
 Les actes mentionnés ci-après sont abrogés:
 1.
 
-la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération16;
+la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération17;
 
 2.
 
-la loi du 23 décembre 1953 sur la Banque nationale17;
+la loi du 23 décembre 1953 sur la Banque nationale18;
 
 3.
 
 l’arrêté fédéral du 26 juin 1930 sur la participation de la Banque nationale
-suisse à la Banque des Règlements Internationaux18;
+suisse à la Banque des Règlements Internationaux19;
 
 4.
 
 l’arrêté fédéral du 28 novembre 1996 renouvelant le privilège d’émission de
-la Banque nationale suisse19.
+la Banque nationale suisse20.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194320
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194321
 Art. 98, let. abis
-...
+…
 Art. 116, let. d
-...
+…
 
-16
 17
 18
 19
 20
-
-18
+21
 
 [RS 6 10]
 [RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7,
@@ -1225,38 +1234,42 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
 
-Loi sur la Banque nationale
+19
 
 951.11
 
-2. Code des obligations21
+Instituts de crédit
+
+2. Code des obligations22
 Art. 1028, al. 2
-...
+…
 Art. 1118
-...
+…
 
-3. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération22
+3. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération23
 Art. 36, al. 3
-...
+…
 
-4. Loi fédérale du 18 mars 1994 sur les fonds de placement23
+4. Loi fédérale du 18 mars 1994 sur les fonds de placement24
 Art. 64
 Abrogé
 Art. 70, al. 1, let. d
 Abrogée
 
-5. Loi du 8 novembre 1934 sur les banques24
+5. Loi du 8 novembre 1934 sur les banques25
 Art. 1bis
-...
+…
 Art. 4
-...
+…
 Chapitre V (art. 7 à 9)
 Abrogé
-21
 22
-
 23
+
 24
+25
+
+20
 
 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
@@ -1266,14 +1279,12 @@ ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch.
 [RO 1994 2523, 2000 2355 annexe ch. 27. RO 2006 5379 annexe ch. I]
 RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-19
+Loi sur la Banque nationale
 
 951.11
 
-Crédit
-
 Art. 23bis, al. 3 et 4
-...
+…
 Art. 46, al. 1
 h.
 
@@ -1281,21 +1292,27 @@ abrogée
 
 i.
 
-...
+…
 
 Art. 48
 ...
 Art. 49, al. 1, let. e
-...
+…
 
-6. Loi du 24 mars 1995 sur les bourses25
+6. Loi du 24 mars 1995 sur les bourses26
 Art. 10bis
-...
+…
 Art. 34bis
-...
+…
 
-25
-
-20
+26
 
 RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+21
+
+951.11
+
+22
+
+Instituts de crédit
