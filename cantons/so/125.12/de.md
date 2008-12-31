@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/77411/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/77414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
 
 125.12
 Gesetz über die Gerichtsorganisation
-Vom 13. März 1977 (Stand 1. April 2008)
+Vom 13. März 1977 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 1
@@ -98,7 +98,9 @@ und kann Bussen bis zum Höchstbetrag von 300 Franken sowie Ersatzfreiheitsstraf
 zige Arbeit (Art. 107 StGB) kann er nicht anordnen. )
 1
 
-II. ...5)
+5
+
+II. ... )
 § 7. ...)
 
 6
@@ -334,7 +336,6 @@ Die Amtsgerichtspräsidenten müssen die Wahl für die Dauer einer Amtsperiode a
 Amtszwang befreien.
 3
 Das Jugendgericht ist administrativ einem Amtsgericht angegliedert.
-
 ________________
 1
 
@@ -385,8 +386,9 @@ Der Jugendgerichtspräsident beurteilt Einsprachen gegen Verfügungen
 des Jugendanwalts und des Untersuchungsbeamten der Jugendanwaltschaft.
 2
 Das Jugendgericht fällt als erste Instanz alle Entscheide gegen Jugendliche, für die nicht der Jugendanwalt zuständig ist (§ 16).
+2
 
-VII. Haftrichter2)
+VII. Haftrichter )
 3
 
 § 19. ) 1. Bestand, Wahlart und Stellvertretung
@@ -762,46 +764,48 @@ Fassung vom 12. Juni 1994.
 d) die Rückübertragung enteigneter Rechte und damit zusammenhängende Fristverlängerungen.
 2
 Den Gemeinden gleichgestellt sind andere öffentlich-rechtliche Körperschaften und Anstalten, eingeschlossen Gemeindeverbände.
-§ 49. b) Verwaltungsgerichtsbeschwerde
+1
+
+§ 49. ) b) Verwaltungsgerichtsbeschwerde
 1
 Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen und
-Entscheide:
-1
-a) des Regierungsrates über )
-1. den Vollzug der Gesetzgebung über das Staatspersonal (§ 53 Gesetz
+Entscheide in Verwaltungssachen von Behörden des Kantons und der Gemeinden, gegen die kein anderes ordentliches kantonales Rechtsmittel
+oder die Beschwerde an das Bundesverwaltungsgericht vorgesehen ist und
+die nicht von einem anderen oberen Gericht ausgehen.
 2
-über das Staatspersonal); )
-2. Disziplinarstrafen nach Massgabe des Verantwortlichkeitsgesetzes;
-3. Ausübung einer beruflichen oder gewerblichen Tätigkeit;
-4. Enteignungen, öffentlich-rechtliche Eigentumsbeschränkungen und
-Nutzungen öffentlicher Sachen;
-5. Nutzungspläne und andere für die Grundeigentümer verbindliche
-Pläne sowie zugehörige Vorschriften;
-6. Angelegenheiten, in denen die Verwaltungsgerichtsbeschwerde an
-das Bundesgericht zulässig ist;
-bis
-a )der Gerichtsverwaltungskommission über
-1. den Vollzug der Gesetzgebung über das Staatspersonal (§ 53 Gesetz
-über das Staatspersonal);
-2. Disziplinarstrafen nach Massgabe des Verantwortlichkeitsgesetzes;
-3. die Verweigerung der Bewilligung zur Ausübung einer Nebenbebis 3
-schäftigung nach § 91 . )
+Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der
+Kantonalen Schätzungskommission; vorbehalten bleibt § 59 Absatz 1 litera c.
+3
+In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes
+2
+über die politischen Rechte ) Beschwerde beim Verwaltungsgericht geführt werden.
 4
-b) der Departemente unter Vorbehalt von § 50; )
-c) der Vorsteher der Oberämter unter Ausschluss von Vormundschaftssa5
-chen; )
-d) selbständiger Anstalten, Stiftungen und Genossenschaften des kantonalen öffentlichen Rechts, mit Ausnahme der Flurgenossenschaften
-6
-und anderer Bodenverbesserungsunternehmen. )
-bis
-d )der Direktion der kantonalen Gebäudeversicherung nach § 10 Absatz 2
-7
-des Gebäudeversicherungsgesetzes; )
-ter
-d )der kantonalen Schätzungsstellen und der Schätzungsexperten nach
-der Landwirtschaftsgesetzgebung, der Kommission für Investitionshilfen in der Landwirtschaft gemäss der Verordnung über Investitionshilfen in der Landwirtschaft sowie der Schätzungskommission von Strukturverbesserungsgenossenschaften mit Ausnahme der Entscheide über
-8
-die Neuzuteilung; )
+In Gemeindeangelegenheiten kann nach Massgabe des Gemeindegeset3
+zes ) Beschwerde beim Verwaltungsgericht geführt werden.
+4
+
+§ 50. ) c) Ausschluss
+Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates, ausgenommen solche betreffend
+Disziplinarmassnahmen und Auflösung von Dienstverhältnissen.
+2
+Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Regierungsrates über
+1. Begnadigungen;
+2. Behördenwahlen;
+3. die Aufsicht über Behörden;
+4. den öffentlichen Verkehr;
+5. Beiträge, auf die kein Rechtsanspruch besteht;
+6. die Schulkreisbildung.
+3
+Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide der Gerichtsverwaltungskommission über die Aufsicht
+über Gerichte.
+4
+Sie ist überdies nicht zulässig gegen Erlasse und gegen Verfügungen und
+Entscheide über die Genehmigung von Erlassen und – insbesondere zwischen Gemeinden geschlossenen - Verträgen sowie über Bürgerrechtsangelegenheiten.
+1
+
+5
+
+§§ 51.- 52. ... )
 
 ________________
 1
@@ -813,164 +817,19 @@ ________________
 )
 5
 )
-6
-)
-7
-)
-8
-)
 2
 3
 
-§ 49 Buchstabe a Fassung vom 4. Mai 1997.
-§ 49 Buchstabe a Ziffer 1 Fassung vom 8. November 2000.
-bis
-§ 49 Buchstabe a eingefügt am 23. Juni 2004.
-§ 49 Buchstabe b Fassung vom 23. Juni 2004.
-§ 49 Absatz 1 Buchstabe c Fassung vom 16. Mai 2006.
-§ 49 Buchstabe d Fassung vom 8. November 2000.
-bis
-§ 49 Buchstabe d eingefügt am 23. Juni 2004.
-ter
-§ 49 Buchstabe d eingefügt am 23. Juni 2004.
+§ 49 Fassung vom 29. Oktober 2008.
+GS 93, 1060 (BGS 113.111).
+GS 92, 325 (BGS 131.1).
+§ 50 Fassung vom 29. Oktober 2008.
+§§ 51-52 aufgehoben am 29. Oktober 2008.
 
 11
 
 125.12
-e) der Kantonalen Schätzungskommission; vorbehalten bleibt § 59 Absatz
-1
-1 litera c; )
-f) anderer, mit verwaltungsrechtlichen Kompetenzen ausgestatteten
-2
-Spezialkommissionen; )
-g) der Gemeindebehörden über Baubeschwerden in Fällen, in denen der
-Staat als Partei am Verfahren beteiligt ist, und weitere durch Gesetz
-3
-oder durch Beschluss des Kantonsrates bezeichnete Gegenstände; )
-h) der Anstalten, des Arztes und des Vormundes nach den Vorschriften
-4
-des Einführungsgesetzes zur fürsorgerischen Freiheitsentziehung; )
-i) aller übrigen Verwaltungsbehörden, gegen die kein anderes ordentliches kantonales Rechtsmittel vorgesehen ist;
-5
-j) der Solothurner Spitäler AG. )
-2
-Gegen die Kantonsrats- und Regierungsratswahlen kann nach Massgabe
-des Gesetzes über die politischen Rechte vom 22. September 19966) Be7
-schwerde beim Verwaltungsgericht geführt werden. )
-§ 50. c) Ausschluss
-1
-Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Entscheide des Kantonsrates und des Regierungsrates. Vorbehalten bleibt § 49 litera a, ferner § 52 Absatz 1 des Gesetzes über die Einfüh8
-rung des ZGB vom 4. April 1954. )
-2
-Sie ist überdies nicht zulässig gegen Verfügungen der Departemente, der
-Vorsteher der Oberämter und der Gemeinden in folgenden Angelegenhei9
-ten: )
-10
-a) nach Gemeindegesetz und in bezug auf Gemeindereglemente; )
-b) nach der Gesetzgebung über die politischen Rechte; vorbehalten bleiben Beschwerden gegen die Kantonsrats- und Regierungsratswahlen
-11
-(§ 49 Absatz 2); )
-c) in Aufenthalts- und Niederlassungssachen, ausgenommen in Angelegenheiten, in denen die Verwaltungsgerichtsbeschwerde an das Bun12
-desgericht offensteht; )
-d) im Nutzungsplan- und Landumlegungsverfahren sowie in bezug auf
-die Nutzung öffentlicher Sachen und die Unterschutzstellung nach der
-13
-Gesetzgebung über den Natur- und Heimatschutz; )
-e) nach der Schulgesetzgebung;
-14
-f) nach der Bürgerrechtsgesetzgebung; )
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
-
-5
-
-)
-)
-)
-8
-)
-9
-)
-10
-)
-11
-)
-12
-)
-13
-)
-14
-)
-6
-7
-
-12
-
-§ 49 Buchstabe e Fassung vom 4. Mai 1997.
-§ 49 Buchstabe f Fassung vom 23. Juni 2004.
-Buchstabe g Fassung nach § 35 DelG.
-§ 49 Buchstabe h eingefügt durch § 36 Buchstabe d Ziff. 2 EG füF. Buchstabe h
-a.F. wird zu Buchstabe i.
-§ 49 Absatz 1 Buchstabe j eingefügt am 31. Januar 2007.
-BGS 113.111.
-§ 49 Absatz 2 eingefügt am 28. Januar 2004 GpR.
-§ 50 Absatz 1 Satz 2 Fassung vom 4. Mai 1997; BGS 211.1.
-§ 50 Absatz 2 Ingress Fassung vom 16. Mai 2006.
-Buchstabe a zweite Satzhälfte neu.
-§ 50 Absatz 2 Buchstabe b Fassung vom 28. Januar 2004 GpR.
-§ 50 Absatz 2 Buchstabe c Fassung vom 4. Mai 1997.
-§ 50 Absatz 2 Buchstabe d Fassung vom 4. Mai 1997.
-§ 50 Absatz 2 Buchstabe f Fassung vom 24. September 2006 Bürgerrechtsgesetz.
-
-125.12
-1
-
-g) in Militär- und Zivilschutzangelegenheiten; )
-2
-h) nach dem Gesetz über den öffentlichen Verkehr. )
-3
-In diesen Fällen ist die Beschwerde gegen Verfügungen und Entscheide
-der Departemente, der Vorsteher der Oberämter und der Gemeinden an
-3
-den Regierungsrat gegeben. )
-§ 51. d) Vorbehalt
-Wegen Rechtsverweigerung, Rechtsverzögerung oder Verletzung der
-Vorschriften über die Zuständigkeit, den Ausstand und das rechtliche
-Gehör kann gegen letztinstanzlich zuständige Verwaltungsbehörden,
-ausgenommen den Regierungsrat, beim Verwaltungsgericht Beschwerde
-geführt werden, auch wenn dieses in der Sache selbst nicht zuständig ist.
-§ 52. e) Beschwerdegründe
-Mit der Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht kann
-geltend gemacht werden:
-a) Verletzung von kantonalem oder Bundesrecht; Überschreitung oder
-Missbrauch des Ermessens gelten als Rechtsverletzung;
-b) unrichtige oder unvollständige Feststellung des rechtserheblichen
-Sachverhaltes.
-2
-Richtet sich die Verwaltungsgerichtsbeschwerde gegen Verfügungen und
-Entscheide von Beamten oder Behörden, die in der Sache als erste und
-einzige Instanz verfügt oder entschieden haben, kann überdies Unangemessenheit geltend gemacht werden, unter Vorbehalt der Grundsätze der
-4
-Gemeindeautonomie. )
-3
-Mit Beschwerden gegen Nichtwiederwahlen (§ 200 Gemeindegesetz),
-Entlassungen aus wichtigen Gründen (§ 200 Gemeindegesetz), Kündigungen definitiver Anstellungsverhältnisse (§ 200 Gemeindegesetz), Kündigungen eines Dienstverhältnisses während und nach Ablauf der Probezeit
-bis
-(§ 18 Absatz 4 und § 27 Gesetz über das Staatspersonal), fristlose Kündigungen eines Dienstverhältnisses aus wichtigen Gründen (§ 28 Gesetz über
-das Staatspersonal)sowie gegen Entscheide der juristischen Prüfungskommission kann Unangemessenheit nicht geltend gemacht werden. Beschwerden gegen Disziplinarmassnahmen können in allen Fällen auch
-5
-Unangemessenheit rügen. )
-1
-
-bis 6
+bis 1
 
 § 52 . ) f) Präsidialkompetenz
 Der Präsident des Verwaltungsgerichts entscheidet als Einzelrichter über
@@ -978,50 +837,20 @@ Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige
 Eingaben sowie Abschreibung eines Verfahrens, wenn kein Urteil und kein
 Nichteintretensentscheid zu fällen sind.
 
-________________
-1
-
-)
-)
-
-2
-
-3
-
-)
-)
-)
-6
-)
-4
-5
-
-Buchstabe h a.F. neu Buchstabe g.
-§ 50 Absatz 2 Buchstabe h eingefügt durch § 17 ÖVG vom 27. September 1992;
-GS 92, 620.
-§ 50 Absatz 3 Fassung vom 16. Mai 2006.
-§ 52 Absatz 2 zweiter Satz aufgehoben am 5. April 1981; GS 88, 683.
-§ 52 Absatz 3 Fassung vom 8. November 2000.
-bis
-§ 52 eingefügt am 12. Juni 1994; GS 93, 112.
-
-13
-
-125.12
 XIII. Versicherungsgericht
-1
+2
 
 § 53. ) 1. Bestand, Wahlart und Stellvertretung
 1
 Das Obergericht teilt die Richter für die Dauer einer Amtsperiode dem
-Versicherungsgericht zu. Dieses konstituiert sich selbst und tagt in Dreier2
+Versicherungsgericht zu. Dieses konstituiert sich selbst und tagt in Dreier3
 besetzung. )
 2
-3
+4
 Der Kantonsrat wählt 2 Ersatzrichter. )
 3
 Weitere Ersatzmitglieder sind die übrigen Mitglieder des Obergerichtes.
-4
+5
 
 § 54. ) 2. Gesamtgerichtskompetenz
 1
@@ -1029,13 +858,13 @@ Das Versicherungsgericht beurteilt alle Streitigkeiten in Sozialversicherungssac
 eidgenössischen und kantonalen Gesetzgebung.
 2
 Vorbehalten bleibt die Zuständigkeit der Schiedsgerichte.
-bis 5
+bis 6
 
-6
+7
 
 § 54 . ) 3. Präsidialkompetenz )
 Der Präsident des Versicherungsgerichtes entscheidet als Einzelrichter über
-a) Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 8000 Fran7
+a) Streitigkeiten nach § 54 mit einem Streitwert bis höchstens 8000 Fran8
 ken ); vorbehalten bleibt Absatz 3;
 b) Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige
 Eingaben sowie Abschreibung eines Verfahrens, wenn kein Urteil und
@@ -1048,20 +877,13 @@ Der Präsident kann Streitsachen von grundsätzlicher Bedeutung dem
 Gesamtgericht übertragen.
 3
 Das Gesamtgericht beurteilt sämtliche Streitigkeiten nach dem Kinderzulagengesetz, Klagen nach Artikel 52 AHVG und Klagen gegen die Staatliche Pensionskasse.
-ter 8
-
-§ 54 . ) 4. Verfahren
-1
-Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in
-einer Verordnung.
-2
-Er bestimmt Organisation und Verfahren der Schiedsgerichte.
 
 ________________
 1
 
 )
 )
+3
 )
 4
 )
@@ -1074,10 +896,12 @@ ________________
 8
 )
 2
-3
 
-14
+12
 
+bis
+
+§ 52 eingefügt am 12. Juni 1994; GS 93, 112.
 § 53 Fassung vom 28. Juni 1987; GS 90, 892.
 § 53 Absatz 1 Fassung vom 23. Juni 2004.
 § 53 Absatz 2 Fassung vom 23. Juni 2004.
@@ -1086,61 +910,62 @@ bis
 § 54 eingefügt am 28. Juni 1987.
 Fassung vom 12. Juni 1994; GS 93, 112.
 Fassung vom 12. Juni 1994; GS 93, 112.
-ter
-§ 54 eingefügt am 28. Juni 1987; GS 90, 892.
 
 125.12
+ter 1
+
+§ 54 . ) 4. Verfahren
 1
+Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in
+einer Verordnung.
+2
+Er bestimmt Organisation und Verfahren der Schiedsgerichte.
+2
 
 XIV. Kantonales Steuergericht )
 § 55. 1. Bestand, Wahlart, Stellvertretung und Beschlussfähigkeit
 1
-2
+3
 Das Kantonale Steuergericht ) besteht aus 7 Mitgliedern und 3 Ersatzrichtern.
 2
 Der Kantonsrat wählt den Präsidenten, den Vizepräsidenten, die übrigen
 Mitglieder und die Ersatzrichter.
 3
-3
+4
 Das Steuergericht ) ist beschlussfähig, wenn unter Einrechnung allfällig
 aufgebotener Ersatzrichter 5 Mitglieder anwesend sind.
 § 56. 2. Kompetenzen
 1
 Das Kantonale Steuergericht beurteilt Beschwerden und Rekurse gegen
-Entscheide über öffentlich-rechtliche Abgaben an Bund, Kanton und Ge4
+Entscheide über öffentlich-rechtliche Abgaben an Bund, Kanton und Ge5
 meinden, insbesondere )
-5
+6
 a) über direkte Staats- und Gemeindesteuer; )
-b) über Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer, Billettsteuer, Hundesteuer, Motorfahrzeugsteuer, Feuerwehr6
+b) über Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer, Billettsteuer, Hundesteuer, Motorfahrzeugsteuer, Feuerwehr7
 steuer, Fronsteuer; )
 c) über direkte Bundessteuer, Militärpflichtersatz, Verrechnungssteuer
 und Arbeitsbeschaffungsreserven.
-7
+8
 d) ... )
 2
-8
+9
 ... )
 3
 Ausgenommen sind die Gebühren- und Kostenentscheide des Kantonsrates, des Regierungsrates und der Gerichte sowie Entscheide über Konzessionsgebühren.
 4
 Soweit bisher der Regierungsrat entscheidende Behörde war, hat das
 zuständige Departement den beschwerdefähigen Entscheid zu erlassen.
-9
+10
 
 § 57. ) 3. Geschäftsreglement
 Das Kantonale Steuergericht ordnet seine Geschäftsführung in einem
 Reglement.
-
-XV. Kantonale Schätzungskommission
-§ 58. 1. Bestand, Wahlart und Stellvertretung
-1
-Die Kantonale Schätzungskommission besteht aus 3 Mitgliedern und 3
-Ersatzmitgliedern.
 ________________
 1
 
 )
 )
+3
 )
 4
 )
@@ -1154,9 +979,13 @@ ________________
 )
 9
 )
+10
+)
 2
-3
 
+ter
+
+§ 54 eingefügt am 28. Juni 1987; GS 90, 892.
 Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
 Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
 Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
@@ -1169,11 +998,15 @@ Fassung nach § 260 Absatz 5 StG vom 1. Dezember 1985; GS 90, 185.
 1989;
 GS 91, 464.
 
-15
+13
 
 125.12
+XV. Kantonale Schätzungskommission
+§ 58. 1. Bestand, Wahlart und Stellvertretung
+1
+Die Kantonale Schätzungskommission besteht aus 3 Mitgliedern und 3
+Ersatzmitgliedern.
 2
-
 Der Kantonsrat wählt den Präsidenten, die übrigen Mitglieder und die
 Ersatzmitglieder.
 § 59. 2. Kompetenzen
@@ -1232,7 +1065,7 @@ ________________
 2
 3
 
-16
+14
 
 § 59 Absatz 1 Fassung vom 4. Mai 1997.
 BGS 931.11.
@@ -1311,7 +1144,7 @@ quater
 § 60
 eingefügt am 23. Juni 2004.
 
-17
+15
 
 125.12
 II. Gerichtsverwalter
@@ -1370,7 +1203,7 @@ ________________
 )
 2
 
-18
+16
 
 quinquies
 
@@ -1391,6 +1224,7 @@ octies 1
 § 60 . ) Grundsatz
 Die Spezialgerichte, das Jugendgericht und die Haftrichter führen ihre
 Verwaltung selber, soweit nicht andere Organe zuständig sind.
+
 Vierter Titel
 
 Gerichtsschreiber, Aktuare und Kanzleipersonal
@@ -1456,7 +1290,7 @@ Titel Fassung vom 5. November 2003.
 § 63 Absatz 1 Fassung vom 23. Juni 2004.
 § 63 Absatz 3 angefügt am 16. Mai 2006.
 
-19
+17
 
 125.12
 IV. Gerichtsschreiber des Obergerichtes, des
@@ -1526,7 +1360,7 @@ ________________
 2
 3
 
-20
+18
 
 Titel Fassung vom 5. November 2003.
 § 64 Fassung vom 23. Juni 2004.
@@ -1549,6 +1383,7 @@ Die Gerichtsverwaltungskommission stellt das Kanzleipersonal an.
 2
 
 § 70. ... )
+
 Fünfter Titel
 
 Staatsanwaltschaft3)
@@ -1607,7 +1442,7 @@ Titel Fassung vom 5. November 2003.
 § 72 Fassung vom 5. November 2003.
 § 73 Fassung vom 5. November 2003.
 
-21
+19
 
 125.12
 1
@@ -1662,6 +1497,9 @@ Staatsanwalt; Eröffnung, Einstellung und Anklageerhebung sowie
 Zwangsmassnahmen bleiben jedoch dem Staatsanwalt vorbehalten.
 1
 
+9
+
+§§ 77-81. ... )
 ________________
 1
 
@@ -1678,10 +1516,12 @@ ________________
 )
 8
 )
+9
+)
 2
 3
 
-22
+20
 
 Titel eingeschoben am 5. November 2003.
 § 74 Fassung vom 5. November 2003.
@@ -1691,16 +1531,14 @@ Titel eingeschoben am 5. November 2003.
 SR 313.0.
 § 75 Absatz 4 angefügt am 16. Mai 2006.
 § 76 Fassung vom 5. November 2003.
+§§ 77-81 und dazugehörige Titel aufgehoben am 5. November 2003.
 
 125.12
-1
-
-§§ 77-81. ... )
 Sechster Titel
 
 Jugendanwaltschaft
 I. Jugendanwalt
-2
+1
 
 § 82. ) 1. Bestand, Wahlart und Stellvertretung
 1
@@ -1711,21 +1549,21 @@ Die Jugendanwälte vertreten einander gegenseitig.
 Der leitende Jugendanwalt führt die Jugendanwaltschaft. Er hat im Jugendstrafverfahren die gleichen Kompetenzen wie der Oberstaatsanwalt
 (§ 72). Der Regierungsrat regelt die Organisation und Geschäftsführung
 der Jugendanwaltschaft durch Verordnung.
-3
+2
 
 § 83. ) 2. Kompetenzen des Jugendanwalts
 a) als untersuchende Behörde
 Der Jugendanwalt leitet die Strafuntersuchung gegen Jugendliche und
 nimmt alle zur Wahrheitsfindung notwendigen Handlungen vor. Er nimmt
 die in diesem Gesetz und in der Strafprozessordnung der Staatsanwaltschaft übertragenen Aufgaben wahr. Soweit er den Fall nicht als urteilende Behörde abschliesst (§ 16), überweist er ihn dem Jugendgericht.
-4
+3
 
 II. ... )
-5
+4
 
 § 84. ) b) als urteilende Behörde
 Der Jugendanwalt ist urteilende Behörde im Sinne von § 16.
-6
+5
 
 § 85. ) c) als vollziehende Behörde
 Der Jugendanwalt vollzieht die gegenüber Jugendlichen angeordneten
@@ -1734,7 +1572,9 @@ Jugendliche, die im Jugendstrafgesetz der Vollzugsbehörde oder der zuständigen
 2
 Die vom Jugendanwalt angeordnete Verkehrsschulung wird von der
 Kantonspolizei und von den städtischen Polizeikorps vollzogen. Die Polizei
-ordnet gegenüber jungen Jugendlichen, welche Übertretungen der Strassenverkehrsgesetzgebung begangen haben, die auf der Ordnungsbussen1
+ordnet gegenüber jungen Jugendlichen, welche Übertretungen der Strassenverkehrsgesetzgebung begangen haben, die auf der Ordnungsbussenliste aufgeführt sind, Verkehrsschulung an und vollzieht sie; die Verzeigung von jungen Jugendlichen, welche sich der Verkehrsschulung nicht
+unterziehen, an den Jugendanwalt bleibt vorbehalten.
+1
 
 ________________
 1
@@ -1746,23 +1586,18 @@ ________________
 )
 5
 )
-6
-)
 2
 3
 
-§§ 77-81 und dazugehörige Titel aufgehoben am 5. November 2003.
 § 82 Fassung vom 5. November 2003.
 § 83 Fassung vom 16. Mai 2006.
 Titel aufgehoben am 5. November 2004.
 § 84 Fassung vom 5. November 2003.
 § 85 Fassung vom 16. Mai 2006.
 
-23
+21
 
 125.12
-liste aufgeführt sind, Verkehrsschulung an und vollzieht sie; die Verzeigung von jungen Jugendlichen, welche sich der Verkehrsschulung nicht
-unterziehen, an den Jugendanwalt bleibt vorbehalten.
 bis 1
 
 § 85 . ) 3. Untersuchungsbeamte
@@ -1803,6 +1638,9 @@ a) Solothurn-Lebern: Solothurn;
 b) Bucheggberg-Wasseramt ): Solothurn;
 8
 c) Thal-Gäu ): Balsthal;
+d) Olten-Gösgen: Olten;
+e) Dorneck-Thierstein: Dornach.
+
 ________________
 1
 
@@ -1822,7 +1660,7 @@ ________________
 )
 2
 
-24
+22
 
 bis
 
@@ -1837,9 +1675,8 @@ Fassung nach Art. 43 KV vom 8. Juni 1986; GS 90, 453.
 Fassung nach Art. 43 KV vom 8. Juni 1986; GS 90, 453.
 
 125.12
-d) Olten-Gösgen: Olten;
-e) Dorneck-Thierstein: Dornach.
 3
+
 Amtssitz für das Obergericht, das Verwaltungsgericht, das Versicherungsgericht, das Kantonale Steuergericht, die Kantonale Schätzungskommission, die Staatsanwaltschaft, den Haftrichter und die Jugendanwaltschaft ist Solothurn. Amtssitz für das Jugendgericht ist der Amtssitz
 1
 desjenigen Amtsgerichtes, dem es administrativ angegliedert ist. )
@@ -1874,7 +1711,12 @@ stische oder andere fachbezogene Ausbildung. )
 3
 7
 ... )
+8
 
+§ 89. ) b) Jugendanwalt
+Wahlerfordernis für den Jugendanwalt ist eine an einer schweizerischen
+Hochschule abgeschlossene juristische Ausbildung sowie pädagogische und
+psychologische Kenntnisse.
 ________________
 1
 
@@ -1889,6 +1731,8 @@ ________________
 )
 7
 )
+8
+)
 2
 3
 
@@ -1899,22 +1743,17 @@ ________________
 § 88 Absatz 1 Fassung vom 5. November 2003.
 § 88 Absatz 2 Fassung vom 5. November 2003.
 § 88 Absatz 3 aufgehoben am 23. Juni 2004.
+§ 89 Fassung vom 5. November 2003.
 
-25
+23
 
 125.12
 1
 
-§ 89. ) b) Jugendanwalt
-Wahlerfordernis für den Jugendanwalt ist eine an einer schweizerischen
-Hochschule abgeschlossene juristische Ausbildung sowie pädagogische und
-psychologische Kenntnisse.
-2
+... )
 
 § 90.
-
-... )
-3
+2
 
 § 91. ) d) Gerichtsschreiber und Untersuchungsbeamte
 1
@@ -1932,14 +1771,14 @@ Verwaltungsbeamten einer Gerichtskanzlei.
 3
 Das Gerichtsschreiberpatent wird vom Regierungsrat an Personen erteilt,
 die eine Prüfung bestanden haben. Der Regierungsrat regelt die Zulassungsvoraussetzungen, die erforderliche Ausbildung und die Prüfung in
-4
+3
 einer Verordnung. )
 Achter Titel
 
 bis
 
 Nebenbeschäftigung
-bis 5
+bis 4
 
 § 91 . ) Nebenbeschäftigung von Richtern
 1
@@ -1958,14 +1797,11 @@ ________________
 )
 4
 )
-5
-)
 2
 3
 
-26
+24
 
-§ 89 Fassung vom 5. November 2003.
 § 90 Fassung vom 5. November 2003.
 § 91 Fassung vom 5. November 2003.
 § 91 Absatz 3 angefügt am 16. Mai 2006.
@@ -2025,7 +1861,7 @@ ________________
 § 92 Buchstabe d Fassung vom 5. November 2003.
 § 93 Ingress Fassung vom 5. November 2003.
 
-27
+25
 
 125.12
 d) wenn er zu einer Partei im Verhältnis besonderer Feindschaft oder
@@ -2082,7 +1918,7 @@ ________________
 
 2
 
-28
+26
 
 § 98 Absatz 1 Buchstabe b Fassung vom 5. November 2003.
 bis
@@ -2144,7 +1980,7 @@ ________________
 § 98 Absatz 1 Buchstabe f aufgehoben am 16. Mai 2006.
 § 98 Absatz 3 Fassung vom 5. November 2003.
 
-29
+27
 
 125.12
 Zehnter Titel
@@ -2198,7 +2034,7 @@ ________________
 2
 3
 
-30
+28
 
 § 101 Fassung vom 23. Juni 2004.
 § 102 Absatz 1 Fassung vom 23. Juni 2004.
@@ -2280,7 +2116,7 @@ bis
 § 106 Absatz 4 angefügt am 23. Juni 2004.
 § 106 Absatz 5 angefügt am 23. Juni 2004.
 
-31
+29
 
 125.12
 1
@@ -2346,7 +2182,7 @@ ________________
 2
 3
 
-32
+30
 
 § 107 Fassung vom 23. Juni 2004.
 § 108 Absatz 1 Fassung vom 5. November 2003.
@@ -2425,7 +2261,7 @@ ________________
 Titel eingefügt am 5. Dezember 2007 VRG.
 § 116 Fassung vom 5. Dezember 2007 VRG.
 
-33
+31
 
 125.12
 Zwölfter Titel
@@ -2467,7 +2303,7 @@ Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Prozesse finde
 Bereits erhobene Rechtsmittel sind von der nach bisherigem Recht zuständigen Instanz zu beurteilen, auch wenn dies nach neuem Recht nicht
 möglich wäre.
 
-34
+32
 
 125.12
 3
@@ -2477,11 +2313,13 @@ Die Übergangsbestimmungen zur Gesetzesänderung vom 5. November
 ten. )
 bis 2
 
-§ 122
-
 bis
 
-) 6 . Übergangsbestimmung zur Gesetzesänderung vom 23. Juni
+ter 3
+
+ter
+
+§ 122 . ) 6 . Übergangsbestimmung zur Gesetzesänderung vom 23. Juni
 2004 (Selbständige Gerichtsverwaltung)
 1
 Verfahren, die bei Inkrafttreten dieses Gesetzes hängig sind, werden von
@@ -2489,6 +2327,15 @@ der bisher nach altem Recht zuständigen Behörde weitergeführt.
 2
 Verfahren, die bei Inkrafttreten dieses Gesetzes bei der FinanzausgleichsRekurskommission, der Rekurs-Schätzungskommission in Gebäudeversicherungssachen oder bei der Kantonalen Landwirtschaftlichen Rekurskommission hängig sind, werden dem Verwaltungsgericht zur Weiterbehandlung
 überwiesen, wenn die Hauptverhandlung noch nicht stattgefunden hat.
+§ 122 . ) 6 . Übergangsbestimmung zur Gesetzesänderung vom
+29. Oktober 2008 (Anpassungen des öffentlich-rechtlichen
+Rechtsschutzes an die Vorgaben des Bundesrechts (Rechtsweggarantie / Bundesgerichtsgesetz))
+1
+Verfahren, die bei Inkrafttreten dieses Gesetzes hängig sind, werden von
+der bisher nach altem Recht zuständigen Behörde weitergeführt.
+2
+Beschwerdeverfahren, die bei Inkrafttreten dieses Gesetzes beim Regierungsrat hängig sind, werden an das Verwaltungsgericht zur Weiterbehandlung überwiesen, wenn nach neuem Recht der Regierungsrat nicht
+mehr zuständig und die Beschwerde ans Verwaltungsgericht nicht ausgeschlossen ist.
 § 123. 7. Anstände
 Das Obergericht hat allfällige Anstände über die Anwendung des alten
 oder neuen Rechts zu entscheiden.
@@ -2503,14 +2350,18 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 § 122 Absatz 3 angefügt am 5. November 2003.
 bis
 § 122 eingefügt am 23. Juni 2004.
+ter
+§ 122 eingefügt am 29. Oktober 2008.
 
-35
+33
 
 125.12
 § 126. 10. Inkrafttreten
@@ -2525,7 +2376,7 @@ ________________
 
 )
 
-36
+34
 
 Inkrafttreten der Änderungen vom:
 - 5. April 1981 am 1. Januar 1982;
@@ -2558,4 +2409,5 @@ gilt § 122;
 - 28. Juni 2006 am 1. Januar 2007;
 - 6. Dezember 2006 am 1. Mai 2007;
 - 31. Januar 2007 am 1. Juni 2007;
-- 5. Dezember 2007 am 1. April 2008.
+- 5. Dezember 2007 am 1. April 2008;
+- 29. Oktober 2008 am 1. Januar 2009.
