@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/122401/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -704,7 +704,7 @@ Amtsbezirk Seftigen
 332. Riggisberg
 333. Rüeggisberg
 334. Rümligen
-335. Rüti bei Riggisberg
+335. ... [Aufgehoben am 15. 10. 2008]
 336. Seftigen
 337. Toffen
 338. Uttigen
@@ -782,7 +782,7 @@ Amtsbezirk Wangen
 400. ... [Aufgehoben am 24. 10. 2007]
 401. Ochlenberg
 
-402. Röthenbach bei Herzogenbuchsee
+402. ... [Aufgehoben am 15. 10. 2008]
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -790,7 +790,7 @@ Amtsbezirk Wangen
 407. Walliswil bei Wangen
 408. Wangen an der Aare
 409. Wangenried
-410. Wanzwil
+410. ... [Aufgehoben am 15. 10. 2008]
 411. Wiedlisbach
 412. Wolfisberg
 
@@ -827,3 +827,6 @@ BAG 05–26, in Kraft am 1. 1. 2005
 BAG 06–126, in Kraft am 1. 1. 2007
 24.10.2007 RRB
 BAG 07–132, in Kraft am 1. 1. 2008
+
+15.10.2008 RRB
+BAG 08–116, in Kraft am 1. 1. 2009

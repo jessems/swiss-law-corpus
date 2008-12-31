@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/122401/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -710,7 +710,7 @@ District de Seftigen
 332. Riggisberg
 333. Rüeggisberg
 334. Rümligen
-335. Rüti bei Riggisberg
+335. ... [Abrogé le 15. 10. 2008]
 336. Seftigen
 337. Toffen
 338. Uttigen
@@ -780,15 +780,15 @@ District de Wangen
 392. Graben
 393. Heimenhausen
 394. Hermiswil
-
 395. Herzogenbuchsee
+
 396. Inkwil
 397. Niederbipp
 398. Niederönz
 399. Oberbipp
-400. Oberönz
+400. ... [Abrogé le 24. 10. 2007]
 401. Ochlenberg
-402. Röthenbach bei Herzogenbuchsee
+402. ... [Abrogé le 15. 10. 2008]
 403. Rumisberg
 404. Seeberg
 405. Thörigen
@@ -796,7 +796,7 @@ District de Wangen
 407. Walliswil bei Wangen
 408. Wangen an der Aare
 409. Wangenried
-410. Wanzwil
+410. ... [Abrogé le 15. 10. 2008]
 411. Wiedlisbach
 412. Wolfisberg
 Art. 6
@@ -824,9 +824,9 @@ No 1567; en vigueur dès le 30. 3. 1988
 BL 1993; en vigueur dès le 1. 1. 1993
 19.2.1997 O
 ROB 97–27; en vigueur dès le 1. 7. 1996
-
 12.12.2001 L
 ROB 02–5 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+
 vigueur dès le 25. 2. 2002
 14.1.2004 ACE
 ROB 04–7; en vigueur dès le 1. 1. 2004
@@ -836,3 +836,5 @@ ROB 05–26; en vigueur dès le 1. 1. 2005
 ROB 06–126; en vigueur dès le 1. 1. 2007
 24.10.2007 ACE
 ROB 07–132; en vigueur dès le 1. 1. 2008
+15.10.2008 ACE
+ROB 08–116; en vigueur dès le 1. 1. 2009
