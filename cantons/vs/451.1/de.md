@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94612/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -307,15 +307,14 @@ des Natur- und Heimatschutzes.
 
 Er kann im Rahmen seiner Aufgaben Studien unterstützen, in Auftrag geben
 oder selber durchführen.
-Art. 231
-Entschädigungen der Eigentumsbeschränkung
+Art. 231,2 Entschädigungen der Eigentumsbeschränkung
 1
 Die öffentlich-rechtlichen Eigentumsbeschränkungen, die sich aus diesem
 Gesetz und den sich darauf stützenden Verordnungen und Verfügungen ergeben, begründen einen Anspruch auf volle Entschädigung:
 a) wenn sie in ihrer Wirkung einer Enteignung gleichkommen oder
 b) wenn ein solcher Anspruch im Gesetz ausdrücklich vorgesehen ist.
 2
-Für die Festsetzung des massgebenden Zeitpunkts, der Verzinsung, der Verjährung der Ansprüche und der Rückerstattungspflicht sind die entsprechenden Bestimmungen des Strassengesetzes anwendbar.
+Für die Festsetzung des massgebenden Zeitpunkts der Verzinsung, der Verjährung der Ansprüche und der Rückerstattungspflicht gilt das Enteignungsgesetz.
 3
 Der Kanton trägt die Kosten für Objekte von nationaler und kantonaler Bedeutung. Er kann die Gemeinden zu einer Beteiligung bis 40 Prozent der anerkannten Kosten verpflichten unter Berücksichtigung der Bedeutung und der
 Qualität der Projekte, ihrer Gesamtbelastung durch Massnahmen des Naturund Heimatschutzes, des Denkmalschutzes und der Archäologie sowie des
@@ -563,6 +562,8 @@ November 1998
 1
 Änderung vom 13. September 2007: n.W.: Art.
 23, 24 (gültig bis 31.12.2010)
+2
+Änderung vom 8. Mai 2008: n.W.: Art. 23
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -573,6 +574,8 @@ GS/VS 2000, 3
 
 1.10.2000
 
-Abl. Nr. 52/2007
+GS/VS 2007, 170
+Abl. Nr. 23/2008
 
 1.1.2008
+1.1.2009
