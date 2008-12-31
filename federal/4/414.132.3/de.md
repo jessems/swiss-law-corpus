@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20080901-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne
 414.132.3
 
 (Ausbildungsverordnung ETHL)
-vom 14. Juni 2004 (Stand am 1. September 2008)
+vom 14. Juni 2004 (Stand am 1. Januar 2009)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -113,25 +113,24 @@ Erforderliche Anzahl ECTS-Kreditpunkte
 1 Das Bachelorstudium hat erfolgreich durchlaufen, wer die 180 ECTS-Kreditpunkte
 
 gemäss der Studienkontrollverordnung ETHL vom 14. Juni 20045 und den Vollzugsreglementen nach Artikel 6 Absatz 1 besagter Verordnung erworben hat.
-2 Das Masterstudium hat erfolgreich durchlaufen, wer, entsprechend der Studienkon-
+2 Das Masterstudium hat erfolgreich durchlaufen, wer, entsprechend der Studien-
 
-trollverordnung ETHL vom 14. Juni 2004 und den Vollzugsreglementen, zusätzlich
-zum Bachelor 60 ECTS-Kreditpunkte beziehungsweise 90 ECTS-Kreditpunkte in
-den Sektionen, welche dies gemäss Anhang I verlangen, erworben sowie die Masterarbeit, für die 30 Kreditpunkte vergeben werden, erfolgreich abgeschlossen hat.6
+kontrollverordnung ETHL vom 14. Juni 2004 und den Vollzugsreglementen,
+zusätzlich zum Bachelor 60 ECTS-Kreditpunkte beziehungsweise 90 ECTS-Kreditpunkte in den Sektionen, welche dies gemäss Anhang I verlangen, erworben sowie
+
 4
 5
-6
 
 2
 
 SR 414.132.2
 SR 414.132.2
-Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit
-23. Okt. 2006 (AS 2006 3307).
 
 Ausbildungsverordnung ETHL
 
 414.132.3
+
+die Masterarbeit, für die 30 Kreditpunkte vergeben werden, erfolgreich abgeschlossen hat.6
 
 2. Abschnitt: Bachelor
 Art. 6
@@ -179,9 +178,12 @@ Sozialwissenschaften.
 den. Der erfolgreiche Abschluss der Bachelorstufe ist die Voraussetzung für die
 Zulassung zum Masterprogramm. Artikel 31 Absatz 1 der Studienkontrollverordnung ETHL vom 14. Juni 20047 bleibt vorbehalten.8
 
+6
 7
 8
 
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit
+23. Okt. 2006 (AS 2006 3307).
 SR 414.132.2
 Dritter Satz eingefügt durch Ziff. III der V der ETHL-Schulleitung vom 2. Juni 2008,
 in Kraft seit 1. Sept. 2008 (AS 2008 3721).
@@ -236,9 +238,9 @@ Art. 11
 Masterarbeit
 
 1 Wer die Masterarbeit erfolgreich abschliesst, erwirbt 30 ECTS-Kreditpunkte.
-2
+2 Die bestandene Masterstufe ist Voraussetzung für die Inangriffnahme der Master-
 
-Die bestandene Masterstufe ist Voraussetzung für die Inangriffnahme der Masterarbeit. Artikel 31 Absatz 3 der Studienkontrollverordnung ETHL vom 14. Juni
+arbeit. Artikel 31 Absatz 3 der Studienkontrollverordnung ETHL vom 14. Juni
 20049 bleibt vorbehalten.10
 
 4. Abschnitt: Studiendauer
@@ -394,6 +396,10 @@ Master** of Science MSc Kerntechnik
 Nuclear Engineering
 EPF Lausanne –ETH
 Zürich
+
+Kerntechnikingenieur/in
+(Dipl. Kerntech.-Ing. ETH)
+
 Bachelor of Science BSc
 
 Chemie und
@@ -408,19 +414,21 @@ biologische Chemie
 Molecular and Biological
 Chemistry
 
+Chemiker/in
+
+Chemie- und
+
+Chemieingenieur/in
+
+Master of Science MSc
 11
 
 6
 
-Kerntechnikingenieur/in
-(Dipl. Kerntech.-Ing. ETH)
-
-Chemiker/in
 (Dipl. Chem. ETH)
 
-Fassung gemäss Ziff. II der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit
-23. Okt. 2006 (AS 2006 3307). Bereinigt gemäss Ziff. I der V der ETHL-Schulleitung
-vom 2. Juni 2008, in Kraft seit 1. Sept. 2008 (AS 2008 3729).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 2. Juni 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 3729).
 
 414.132.3
 
@@ -430,25 +438,19 @@ Bachelor und Master
 
 Sektionen / Lehrgebieten
 
-Master of Science MSc
+Den Master begleitende
+Berufsbezeichnung
 
-Chemie- und
-Chemieingenieur/in
 Biochemie-Ingenieurwesen (Dipl. Chem.-Ing. ETH)
 Chemical and Biochemical
 Engineering
-
 Bachelor of Science BSc
-
-Mathematik
-Mathematics
-Mathematik
-Mathematics
-
 Master of Science MSc
 
-Den Master begleitende
-Berufsbezeichnung
+Mathematik
+Mathematics
+Mathematik
+Mathematics
 
 Mathematiker
 (Dipl. Math. ETH)
@@ -481,8 +483,8 @@ Engineering
 Werkstoffingenieur/in
 (Dipl. Werkstoff-Ing. ETH)
 
-Bachelor of Arts BA
-Master of Arts MA
+Bachelor of Science BSc
+Master* of Science MSc
 
 Architektur
 Architecture

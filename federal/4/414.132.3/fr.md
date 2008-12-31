@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20080901-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 1er septembre 2008)
+du 14 juin 2004 (Etat le 1er janvier 2009)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -139,7 +139,7 @@ RS 414.132.2
 Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 12 juin 2006,
 en vigueur depuis le 23 oct. 2006 (RO 2006 3307).
 
-Ordonnance sur la formation à l'EPFL
+Ordonnance sur la formation à l’EPFL
 
 Section 2
 
@@ -283,7 +283,7 @@ RS 414.132.2
 Nouvelle teneur selon le ch. III de l’O de la direction de l’EPFL du 2 juin 2008,
 en vigueur depuis le 1er sept. 2008 (RO 2008 3721).
 
-Ordonnance sur la formation à l'EPFL
+Ordonnance sur la formation à l’EPFL
 
 Section 5
 
@@ -441,13 +441,12 @@ Ingénieur en génie nucléaire
 Chimiste
 (chim. dipl. EPF)
 
-Nouvelle teneur selon le ch. II de l’O de la Direction de l’EPFL du 12 juin 2006,
-(RO 2006 3307). Mise à jour selon le ch. I de l’O de la Direction de l’EPFL du
-2 juin 2008, en vigueur depuis le 1er sept. 2008 (RO 2008 3729).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 2 juin 2008, en vigueur
+depuis le 1er janv. 2009 (RO 2008 3729).
 
 414.132.3
 
-Ordonnance sur la formation à l'EPFL
+Ordonnance sur la formation à l’EPFL
 
 Bachelor et master
 
@@ -497,8 +496,8 @@ Ingénieur en science des
 matériaux
 (ing. sc. mat. dipl. EPF)
 
-Bachelor of Arts BA
-* Master of Arts MA
+Bachelor of Science BSc
+Master* of Science MSc
 
 Architecture
 Architecture
