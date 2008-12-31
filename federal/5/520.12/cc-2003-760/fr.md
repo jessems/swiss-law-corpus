@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/760"
 title: "Ordonnance du 5 décembre 2003 sur l'alerte, la transmission de l'alarme à la population et la diffusion de consignes de comportement (Ordonnance sur l'alarme, OAL)"
 short: "OAL"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20060101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/760/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-760-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’alerte, la transmission de l’alarme à la population
 et la diffusion de consignes de comportement
 (Ordonnance sur l’alarme, OAL)
-du 5 décembre 2003 (Etat le 30 décembre 2003)
+du 5 décembre 2003 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection
@@ -67,11 +67,13 @@ RO 2003 5165
 1
 RS 520.1
 2
-RS 732.32
+[RO 1991 1459, 1996 3027 art. 18 ch. 2, 1997 2779 ch. II 42, 1999 704 ch. II 18.
+RO 2007 4943 art. 21]. Voir actuellement l'O du 17 oct. 2007 (RS 520.17).
 3
 RS 732.33
 4
-RS 732.34
+[RO 1991 735, 1996 3027 art. 18 ch. 1, 1999 4 art. 28 al. 2. RO 2007 4953 art. 8]. Voir
+actuellement l'O du 17 oct. 2007 (RS 520.18).
 5
 RS 814.012
 
@@ -249,10 +251,7 @@ Incidents survenus dans des installations nucléaires
 que les critères d’alerte et d’alarme sont atteints et de le communiquer à qui de droit.
 2 Ils transmettent sans délai l’annonce:
 
-a.
-
-à la Division principale de la sécurité des installations nucléaires (DSN);
-
+a. 6 à l’Inspection fédérale de la sécurité nucléaire (IFSN);
 b.
 
 à la CENAL;
@@ -297,8 +296,12 @@ et est répétée après une interruption de deux minutes.
 des communications officielles et des informations vont être diffusées par la radio et
 que la population doit donc allumer la radio, écouter ces communications et s’y
 conformer.
+6
 
 4
+
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
 
 Ordonnance sur l'alarme
 
@@ -414,7 +417,7 @@ c.
 
 les canaux de communication avec les organes externes.
 
-2 Le règlement d’urgence doit être approuvé par la DSN.
+2 Le règlement d’urgence doit être approuvé par l'IFSN.7
 
 Art. 19
 
@@ -434,14 +437,19 @@ c.
 
 les canaux de communication avec les organes externes.
 
-2 Le règlement d’urgence doit être approuvé par l’Office fédéral des eaux et de la
-
-géologie.
+2 Le règlement d’urgence doit être approuvé par l’Office fédéral de l’énergie8.
 3 Les exploitants d’ouvrages d’accumulation veillent à l’entretien de leur dispositif
 
 d’alarme-eau et à ce qu’il soit opérationnel en permanence.
+7
+8
 
 6
+
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Ordonnance sur l'alarme
 
@@ -493,19 +501,19 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 19 avril 1972 concernant les installations d’alarme-eau pour les
 
-zones rapprochées des barrages6 est abrogée.
+zones rapprochées des barrages9 est abrogée.
 2 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1.
 
-Ordonnance du 7 décembre 1998 sur les ouvrages d’accumulation7
+Ordonnance du 7 décembre 1998 sur les ouvrages d’accumulation10
 Les dispositions suivantes sont abrogées:
 Art. 19, al. 2 à 4
 Art. 20
 Art. 22, al. 2
 
-6
-7
+9
+10
 
 Non publiée au RO
 RS 721.102
@@ -518,7 +526,7 @@ RS 721.102
 Protection de la population et protection civile
 
 Ordonnance du 28 novembre 1983 sur la protection en cas d’urgence au
-voisinage des installations nucléaires8
+voisinage des installations nucléaires11
 Les dispositions suivantes sont abrogées:
 Art. 1
 Art. 3 à 5
@@ -541,11 +549,11 @@ Entrée en vigueur
 2 L’art. 16, al. 4, entre en vigueur le 1er janvier 2006.
 3 L’art. 15, al. 1, et l’art. 24 de l’ordonnance du 28 novembre 1983 sur la protection
 
-en cas d’urgence au voisinage des installations nucléaires9 sont abrogés avec effet le
-1er janvier 2006.
+en cas d’urgence au voisinage des installations nucléaires12 sont abrogés avec effet
+le 1er janvier 2006.
 
-8
-9
+11
+12
 
 8
 
