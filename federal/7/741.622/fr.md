@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail ou par voie navigable (Ordonnance sur les conseillers à la sécurité, OCS)"
 short: "OCS"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ par voie navigable
 741.622
 
 (Ordonnance sur les conseillers à la sécurité, OCS)
-du 15 juin 2001 (Etat le 19 décembre 2006)
+du 15 juin 2001 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 103, al. 1, et 106, al. 1, de la loi fédérale du 19 décembre 1958
@@ -47,8 +47,7 @@ Champ d’application
 
 ses dangereuses par la route, par le rail et par les voies navigables ou qui effectuent
 des opérations d’emballage, de remplissage, d’expédition, de chargement et de
-déchargement afférentes à ces transports; les funiculaires tombent sous le coup de
-l’al. 1bis.3
+déchargement afférentes à ces transports.3
 1bis L’autorité d’exécution peut soumettre, au cas par cas, les transports à câble à la
 présente ordonnance en raison de leur danger potentiel.4
 2 Ses dispositions ne sont pas applicables à la navigation sur le Rhin.
@@ -59,7 +58,8 @@ RS 741.01
 2
 RS 742.40
 3
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005 (RO 2005 2513).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5089).
 4
 Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2513).
 
@@ -93,6 +93,7 @@ Désignation des conseillers à la sécurité
 
 que activité afférente à la manutention de marchandises dangereuses.
 2 Peuvent être conseillers à la sécurité, les membres du personnel ou le propriétaire
+
 de l’entreprise ou des tiers.
 3 Les conseillers à la sécurité sont désignés par écrit.
 
@@ -114,6 +115,13 @@ gner des conseillers à la sécurité dans les situations particulières ou extr
 
 exemptions de l’obligation de désigner des conseillers à la sécurité, pour autant que
 cette dernière demeure assurée. Dans le domaine routier, l’octroi de telles dérogations nécessite l’assentiment de l’Office fédéral des routes.9
+Art. 6
+
+Affectation des conseillers à la sécurité
+
+1 Les conseillers à la sécurité ne peuvent être affectés qu’aux domaines pour lesquels
+
+ils ont reçu un certificat de formation.
 
 5
 6
@@ -132,17 +140,11 @@ Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2513).
 Marchandises dangereuses par route, par rail ou par voie navigable.
 Conseillers à la sécurité
 
-Art. 6
-
 741.622
 
-Affectation des conseillers à la sécurité
+2 L’entreprise qui désigne plusieurs conseillers à la sécurité doit délimiter leurs
 
-1 Les conseillers à la sécurité ne peuvent être affectés qu’aux domaines pour lesquels
-
-ils ont reçu un certificat de formation.
-2 L’entreprise qui désigne plusieurs conseillers à la sécurité doit délimiter leurs attributions et fixer leurs tâches et leurs compétences respectives par écrit.
-
+attributions et fixer leurs tâches et leurs compétences respectives par écrit.
 Art. 7
 
 Communication aux autorités
@@ -184,12 +186,6 @@ pour qu’elle puisse procéder aux investigations nécessaires.
 
 moins et les présentent sur demande à l’autorité d’exécution.
 
-3
-
-741.622
-
-Circulation routière
-
 Section 3
 
 Tâches des conseillers à la sécurité
@@ -207,8 +203,12 @@ examiner le respect des règles relatives au transport de marchandises dangereus
 b.
 
 conseiller les entreprises dans les opérations concernant le transport de marchandises dangereuses;
+3
 
+741.622
 c.
+
+Circulation routière
 
 dresser un rapport annuel sur les activités de l’entreprise concernant le transport de marchandises dangereuses à l’attention de la direction.
 
@@ -229,7 +229,8 @@ moyens de transport, des besoins particuliers relatifs aux marchandises dangereu
 c.
 
 les procédés permettant de vérifier le matériel utilisé pour le transport des
-marchandises dangereuses ou pour les opérations de chargement ou de déchargement;
+marchandises dangereuses ou pour les opérations de chargement ou de
+déchargement;
 
 d.
 
@@ -266,11 +267,6 @@ le fait que le personnel chargé du transport de marchandises dangereuses ou
 des opérations d’emballage, de remplissage, d’expédition, de chargement et
 de déchargement afférentes à ce transport dispose de consignes et d’instructions détaillées;
 
-Marchandises dangereuses par route, par rail ou par voie navigable.
-Conseillers à la sécurité
-
-741.622
-
 j.
 
 la mise en place de mesures de sensibilisation aux risques liés au transport
@@ -281,12 +277,18 @@ k.
 
 la mise en place de procédés de vérification destinés à assurer la présence, à
 bord des moyens de transport, des documents et des équipements de sécurité
-nécessaires et la conformité de ces documents et de ces équipements à la réglementation;
+nécessaires et la conformité de ces documents et de ces équipements à la
+réglementation;
 
 l.
 
 la mise en place de procédés de vérification destinés à assurer le respect des
 dispositions relatives aux opérations de chargement et de déchargement;
+
+Marchandises dangereuses par route, par rail ou par voie navigable.
+Conseillers à la sécurité
+
+741.622
 
 m.10 l’existence du plan de sûreté visé dans la sous-section 1.10.3.2 de l’Accord
 européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)11 et dans la sous-section 1.10.3.2 du
@@ -319,22 +321,6 @@ et les mesures prises pour éviter d’autres accidents du même genre.
 
 cution.
 
-10
-11
-12
-
-Introduite par le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
-RS 0.741.621
-Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS.
-Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne, www.bundespublikationen.ch.
-
-5
-
-741.622
-
-Circulation routière
-
 Section 4
 
 Formation et examen des conseillers à la sécurité
@@ -353,6 +339,23 @@ Etendue de la formation
 
 transport de marchandises dangereuses et aux activités connexes, des dispositions
 pertinentes et des tâches définies aux art. 11 et 12.
+
+10
+11
+12
+
+Introduite par le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
+RS 0.741.621
+Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS.
+Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne, www.bundespublikationen.ch.
+
+5
+
+741.622
+
+Circulation routière
+
 2 Elle peut se limiter à un ou deux modes de transport et à une ou plusieurs des
 
 matières d’enseignement (classes) suivantes, définies par l’ADR13 et le RID14:15
@@ -372,10 +375,8 @@ d.
 
 classes 3, 4.1, 4.2, 4.3, 5.1, 5.2, 6.1, 6.2, 8, 9;
 
-e.
-
-classe 3 nos ONU 1202, 1203, 1223 (huiles minérales).
-
+e.16 classe 3 nos ONU 1202, 1203, 1223, 3475 et carburant aviation classé sous
+les nos 1268 et 1863.
 Art. 15
 
 Organisation de la formation
@@ -390,34 +391,18 @@ Art. 16
 
 Durée de la formation
 
-1 La formation, qui porte sur une partie générale fournissant les connaissances né-
+1 La
 
-cessaires à tous les conseillers à la sécurité et sur une partie spécifique à un mode de
-transport, comprend 24 unités d’enseignement.
+formation, qui porte sur une partie générale fournissant les connaissances
+nécessaires à tous les conseillers à la sécurité et sur une partie spécifique à un mode
+de transport, comprend 24 unités d’enseignement.
+
 2 Elle comprend quatre unités d’enseignement pour chaque mode de transport sup-
 
 plémentaire.
 3 Une unité d’enseignement dure au moins 45 minutes.
 
-13
-14
-
-15
-
-6
-
-RS 0.741.621
-Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS.
-Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne, www.bundespublikationen.ch.
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
-
-Marchandises dangereuses par route, par rail ou par voie navigable.
-Conseillers à la sécurité
-
 Art. 17
-
-741.622
 
 Attestation de cours
 
@@ -426,6 +411,14 @@ Attestation de cours
 qui ont suivi les unités d’enseignement prescrites pour son obtention.
 2 L’attestation de cours est valable une année à compter de la fin de la formation.
 3 Elle contient les indications suivantes:
+
+13
+14
+
+15
+16
+
+6
 
 a.
 
@@ -439,6 +432,17 @@ c.
 
 pièce d’identité officielle présentée (passeport, carte d’identité, permis de
 conduire);
+
+RS 0.741.621
+Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS.
+Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne, www.bundespublikationen.ch.
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5089).
+
+Marchandises dangereuses par route, par rail ou par voie navigable.
+Conseillers à la sécurité
 
 d.
 
@@ -456,13 +460,15 @@ Art. 18
 
 Conditions d’admission à l’examen
 
+741.622
+
 1 Le titulaire d’une attestation de cours peut se présenter à un examen.
 2 Un permis au sens des art. 51 et 52 de l’ordonnance du 27 novembre 2000 sur les
 
-explosifs16 a valeur d’attestation de cours pour la classe 1 (art. 14, al. 2).
+explosifs17 a valeur d’attestation de cours pour la classe 1 (art. 14, al. 2).
 3 Un certificat émis pour les professions du ch. 11.2 du tableau 3B de l’annexe 3 de
 
-l’ordonnance du 15 septembre 1998 sur la formation en radioprotection17 a valeur
+l’ordonnance du 15 septembre 1998 sur la formation en radioprotection18 a valeur
 d’attestation de cours pour la classe 7 (art. 14, al. 2).
 4 La personne qui se présente à l’examen pour prolonger son certificat de formation
 
@@ -476,30 +482,17 @@ Examen
 cours.
 1bis Il convient de passer un examen séparé pour les matières dangereuses de la
 
-classe 7.18
-2 A l’examen, les candidats doivent prouver qu’ils possèdent les connaissances né-
+classe 7.19
+2A
 
-cessaires sur les mesures générales destinées à prévenir les risques et sur les mesures
-de sécurité ainsi que sur les dispositions spécifiques aux modes de transport des
-textes législatifs nationaux et internationaux.
-
-16
-17
-18
-
-RS 941.411
-RS 814.501.261
-Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2513).
-
-7
-
-741.622
-
-Circulation routière
+l’examen, les candidats doivent prouver qu’ils possèdent les connaissances
+nécessaires sur les mesures générales destinées à prévenir les risques et sur les
+mesures de sécurité ainsi que sur les dispositions spécifiques aux modes de transport
+des textes législatifs nationaux et internationaux.
 
 3 Les matières de l’examen sont définies conformément aux sous-sections 1.8.3.11
 
-ADR19 et 1.8.3.11 RID20.
+ADR20 et 1.8.3.11 RID21.
 4 Les organes chargés des examens doivent communiquer les dates de ces derniers
 
 aux autorités d’exécution au début de chaque année.
@@ -510,6 +503,27 @@ Organes chargés des examens
 1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication reconnaît les organes habilités à organiser des examens.
+
+17
+18
+19
+20
+21
+
+RS 941.411
+RS 814.501.261
+Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2513).
+RS 0.741.621
+Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à
+part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
+3003 Berne, www.bundespublikationen.ch.
+
+7
+
+741.622
+
+Circulation routière
+
 2 Tout organe chargé des examens doit:
 
 a.
@@ -536,7 +550,7 @@ f.
 
 être en mesure d’organiser les examens en allemand, en français et en italien.
 
-3 L’organe chargé des examens ne peut pas être un organisme de formation.21
+3 L’organe chargé des examens ne peut pas être un organisme de formation.22
 
 Art. 21
 
@@ -551,27 +565,38 @@ qui ont réussi l’examen.
 cours de l’année précédant son échéance.
 4 Le contenu et la présentation du certificat de formation doivent être conformes au
 
-modèle des sous-sections 1.8.3.18 ADR22 et 1.8.3.18 RID23. Ledit certificat doit en
+modèle des sous-sections 1.8.3.18 ADR23 et 1.8.3.18 RID24. Ledit certificat doit en
 outre indiquer l’étendue de la formation au sens de l’art. 14, al. 2.
 5 Les organes chargés des examens tiennent une liste des certificats de formation
 
 délivrés et prolongés. Elle peut être consultée par tout un chacun.
+Art. 22
 
-19
-20
+Certificats de formation étrangers
 
-21
+Les autorités compétentes reconnaissent les certificats de formation étrangers établis
+selon la directive 96/35/CE du Conseil, du 3 juin 199625, concernant la désignation
+ainsi que la qualification professionnelle de conseillers à la sécurité pour le transport
+par route, par rail ou par voie navigable de marchandises dangereuses, la section
+1.8.3 ADR26 ou la section 1.8.3 RID27.
+
 22
 23
+24
+
+25
+26
+27
 
 8
 
+Introduit par le ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er juillet 2007
+(RO 2006 5365).
 RS 0.741.621
 Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à
 part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
 3003 Berne, www.bundespublikationen.ch.
-Introduit par le ch. I de l’O du 8 déc. 2006, en vigueur depuis le 1er juillet 2007
-(RO 2006 5365).
+JO No L 145 du 19.6.1996, p. 10
 RS 0.741.621
 Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à
 part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
@@ -579,18 +604,6 @@ part peuvent être obtenus auprès de l’OFCL, Vente des publications fédéral
 
 Marchandises dangereuses par route, par rail ou par voie navigable.
 Conseillers à la sécurité
-
-Art. 22
-
-741.622
-
-Certificats de formation étrangers
-
-Les autorités compétentes reconnaissent les certificats de formation étrangers établis
-selon la directive 96/35/CE du Conseil, du 3 juin 199624, concernant la désignation
-ainsi que la qualification professionnelle de conseillers à la sécurité pour le transport
-par route, par rail ou par voie navigable de marchandises dangereuses, la section
-1.8.3 ADR25 ou la section 1.8.3 RID26.
 
 Section 5
 
@@ -600,7 +613,9 @@ Art. 23
 
 Chefs d’entreprise
 
-Sera puni de l’amende, tout chef d’entreprise qui:27
+741.622
+
+Sera puni de l’amende, tout chef d’entreprise qui:28
 a.
 
 ne désigne pas de conseiller à la sécurité;
@@ -611,7 +626,8 @@ ne communique pas la désignation du conseiller à la sécurité dans les délai
 
 c.
 
-ne veille pas à ce que les conseillers à la sécurité puissent accomplir leurs tâches;
+ne veille pas à ce que les conseillers à la sécurité puissent accomplir leurs
+tâches;
 
 d.
 
@@ -629,33 +645,12 @@ incite les conseillers à la sécurité à commettre un acte punissable selon la
 présente ordonnance ou ne les empêche pas dans la mesure de ses moyens de
 commettre un tel acte.
 
-Art. 2428
+Art. 2429
 
 Conseillers à la sécurité
 
 Tout conseiller à la sécurité qui n’effectue pas les tâches énoncées aux art. 11 et 12
 sera puni de l’amende.
-
-24
-25
-26
-
-27
-28
-
-JO No L 145 du 19.6.1996, p. 10
-RS 0.741.621
-Le RID (annexe I de la CIM – RS 0.742.403.1) n’est publié ni au RO ni au RS. Des tirés à
-part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne, www.bundespublikationen.ch.
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
-Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
-
-9
-
-741.622
-
-Circulation routière
 
 Section 6
 
@@ -668,8 +663,11 @@ Exécution
 1 Pour les routes, l’exécution de la présente ordonnance incombe aux cantons. Ceux-
 
 ci prennent les mesures nécessaires et désignent les autorités compétentes.
-2 Pour les transports publics, l’exécution de la présente ordonnance incombe à
+2 Pour
+
+les transports publics, l’exécution de la présente ordonnance incombe à
 l’Office fédéral des transports.
+
 3 Pour les transports militaires, l’exécution de la présente ordonnance incombe au
 Département fédéral de la défense, de la protection de la population et des sports.
 4 Lorsque l’exécution relève à la fois de la Confédération et des cantons, les autori-
@@ -681,7 +679,18 @@ exiger de consulter les documents qui concernent les tâches des conseillers à 
 6 Elles peuvent à tout moment et sans préavis procéder à des contrôles de la forma-
 
 tion et des examens.
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
+Nouvelle teneur selon le ch. I de l’O du 8 déc. 2006 (RO 2006 5365).
+
+9
+
+741.622
 Art. 26
+
+Circulation routière
 
 Dispositions transitoires
 
@@ -689,52 +698,66 @@ Dispositions transitoires
 2 Un examen équivalent à celui qui est prévu à l’art. 19, réussi pendant les trois dernières années précédant l’entrée en vigueur de la présente ordonnance, a valeur de
 certificat de formation pendant cinq ans à compter de la date à laquelle il a eu lieu.
 
+Art. 26a30
+
+Disposition transitoire relative à la modification du 22 octobre 2008
+
+Les attestations de cours et les certificats de formation délivrés avant le 1er janvier
+2009 pour la classe 3 des nos ONU 1202, 1203 et 1223 sont également valables pour
+le no ONU 3475 et le carburant aviation classé sous les nos ONU 1268 et 1863.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2001.
 
+30
+
 10
+
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5089).
 
 Marchandises dangereuses par route, par rail ou par voie navigable.
 Conseillers à la sécurité
 
 741.622
 
-Annexe29
+Annexe31
 (art. 5, al. 1)
 
 Exemptions
 Sont exemptées de l’obligation de désigner des conseillers à la sécurité:
 
-29
-30
 31
 
 32
+33
+
+34
 
 1.
 
 les entreprises dont les activités concernées portent sur des quantités limitées
 qui, par unité de transport ou wagon, sont inférieures aux valeurs limites
-fixées au par. 2.2.7.1.2, aux chap. 3.3 et 3.4 ou, lorsque les marchandises
-sont transportées par colis, à la sous-section 1.1.3.6 ADR30/RID31;
+fixées à la sous-section 1.7.1.4, chap. 3.3 à 3.5, ou, lorsque les marchandises
+sont transportées par colis, à la sous-section 1.1.3.6 ADR32/RID33.
 
 2.
 
 les entreprises dont les activités concernées se limitent:
-a. aux conteneurs-citernes de chantier au sens du par. 1.1.3.6.3.b SDR32;
+a. aux conteneurs-citernes de chantier au sens du par. 1.1.3.6.3.b SDR34;
 b. à 2 unités de radiographie n° ONU 2916 d’une activité maximale de dix
 fois la valeur A2 (ou A1 s’il s’agit de sources de radiation sous forme
 spéciale) ou à 2 sondes à isotopes no ONU 3332 par unité de transport.
 
-Nouvelle teneur selon le ch. II de l’O du 10 juin 2005 (RO 2005 2513). Mise à jour selon
-le ch. II de l’O du 8 déc. 2006 (RO 2006 5365).
+Nouvelle teneur selon le ch. II de l’O du 10 juin 2005 (RO 2005 2513). Mise à jour
+selon le ch. II des O du 8 déc. 2006 (RO 2006 5365) et du 22 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 5089).
 RS 0.741.621
-Le RID (annexe I de la CIM; RS 0.742.403.1) n’est publié ni au RO ni au RS.
+Le RID (annexe I de la CIM; RS 0.742.403.1) n’est pas publié ni au RO ni au RS.
 Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne, www.bundespublikationen.ch.
+3003 Berne.
 RS 741.621
 
 11
