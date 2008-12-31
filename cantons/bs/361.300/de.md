@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "361.300"
 title: "Verordnung betreffend die Bekämpfung von Tierseuchen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/18468/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4321"
 format: "pdf"
 ---
@@ -43,13 +43,14 @@ f) die Mitwirkung bei Tiergesundheitsdiensten;
 
 Vom BR genehmigt am 22. 5. 1980.
 SR 916.40.
+3)
 SR 916.401.
 4)
 Diese V ist aufgehoben. Massgebend ist jetzt die V über die Entsorgung von
 tierischen Nebenprodukten (VTNP) vom 23. 6. 2004 (SR 916.441.22).
 5)
-Ingress, §§ 2, 14, 15, 16 samt Titel, 17, 20, 22 samt Titel, 29 und 30 in der Fassung
-des RRB vom 28. 10. 1997 (wirksam seit 6. 11. 1997).
+Ingress, §§ 2, 14, 15, 16 samt Titel, 17, 20 Abs. 1–3, 22 samt Titel, 29 und 30 in der
+Fassung des RRB vom 28. 10. 1997 (wirksam seit 6. 11. 1997).
 6)
 Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
 7)
@@ -57,10 +58,9 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 8)
 § 2: Siehe Fussnote 5.
 2)
-3)
 
 1
-1. 5. 2005 70
+1. 1. 2009 81
 
 361.300
 
@@ -148,7 +148,7 @@ Taxen für Verkehrsscheine
 § 9: Siehe Fussnote 6.
 
 3
-1. 5. 2005 70
+1. 1. 2009 81
 
 361.300
 
@@ -239,7 +239,7 @@ Veterinäramt ausgeübt.
 15)
 
 5
-1. 5. 2005 70
+1. 1. 2009 81
 
 361.300
 
@@ -268,8 +268,8 @@ Tiere stattzufinden; massgebend für die Schatzung ist der Verkehrswert
 Notschlachtungen und Tötungen von seuchenkranken oder seuchenverdächtigen Tieren dürfen erst nach Verständigung mit dem Kantonalen Veterinäramt vorgenommen werden.
 4
 Für die Bekämpfung von Fischseuchen ordnet der Kantonstierarzt
-im Einvernehmen mit dem Fischereiinspektor des Polizeidepartements
-die erforderlichen Massnahmen an.
+im Einvernehmen mit der Fischereiaufsicht des Departements für
+Wirtschaft, Soziales und Umwelt die erforderlichen Massnahmen an.
 Desinfektion
 § 21. Die zur Tierseuchenbekämpfung erforderlichen Desinfektionsmittel werden vom Kanton unentgeltlich zur Verfügung gestellt. Für
 die Reinigung und Desinfektion von öffentlichen Gebäuden, Strassen,
@@ -279,7 +279,8 @@ Plätzen und Brunnen können die Gemeinden herangezogen werden.
 
 6
 
-§ 20: Siehe Fussnote 5.
+§ 20 Abs. 1–3: Siehe Fussnote 5; Abs. 4 in der Fassung von § 3 Ziff. 38 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
 
 Tierseuchenbekämpfung: V
 
@@ -320,7 +321,7 @@ vom Kantonstierarzt beauftragten Experten.
 § 22 samt Titel: Siehe Fussnote 5.
 
 7
-1. 5. 2005 70
+1. 1. 2009 81
 
 361.300
 
@@ -386,4 +387,4 @@ Diese Verordnung ist nach erfolgter Genehmigung durch den Bundesrat zu publizier
 Publiziert am 7. 6. 1980.
 
 9
-1. 5. 2005 70
+1. 1. 2009 81
