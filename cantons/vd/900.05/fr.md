@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "900.05"
 title: "LOI sur l'appui au développement économique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/85989efb-d5ec-45c6-a6d4-1238ecaa71e5/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/94842411-57ac-476f-bf71-336f0cedfb32/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21738"
 format: "portal-html"
 ---
@@ -73,6 +73,10 @@ Structure interdépartementale : structure créée par le Conseil d'Etat, où so
 
 - a. par le département ou la structure interdépartementale si le Conseil d'Etat en a décidé ainsi, jusqu'à un million de francs, avec compétence de délégation ;
 - b. par le Conseil d'Etat au-delà d'un million de francs.
+
+<sup>2</sup> Les décisions rendues par l'autorité désignée à la lettre a peuvent faire l'objet d'un recours à l'autorité hiérarchique supérieure. Celle-ci statue définitivement.
+
+<sup>3</sup> Les décisions rendues par le Conseil d'Etat sont définitives.
 
 ###### Art. 6 Bénéficiaires
 
