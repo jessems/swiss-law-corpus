@@ -3,11 +3,13 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/71463/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/71464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
+
+172.101
 
 Verordnung
 über die Organisation
@@ -16,8 +18,10 @@ der kantonalen Verwaltung
 vom 6. Mai 1986
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 68 der Kantonsverfassung 1) sowie Art. 31 und 33 des Gesetzes über die Organisation der Regierungs- und Verwaltungstätigkeit
-(Organisationsgesetz) vom 18. Februar 1985 2),
+1)
+
+gestützt auf Art. 68 der Kantonsverfassung sowie Art. 31 und 33
+des Gesetzes über die Organisation der Regierungs- und Verwaltungstätigkeit (Organisationsgesetz) vom 18. Februar 1985 2),
 verordnet:
 
 I.
@@ -25,11 +29,13 @@ I.
 Aufgabenbereich der Departemente
 
 § 1 3)
-Departement des Innern
-1 Der Aufgabenbereich des Departementes des Innern umfasst:
-
+1
+Departement
+Der Aufgabenbereich des Departementes des Innern umfasst:
+des Innern
 a) Allg. Gesundheitswesen (inkl. Prävention)
-b) Spitäler 11)
+11)
+b) Spitäler
 c) Alters- und Pflegeheime
 d) ... 15)
 e) Krankenversicherung
@@ -43,133 +49,95 @@ l) Gastgewerbe und Spielautomaten
 m) Warenhandel und Hausierwesen
 n) Jagd und Fischerei
 o) Opferhilfe 8)
-p) Bewilligung von Lotterie- und Ausspielgeschäften (OR Art. 515) 21)
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
+p) Bewilligung von Lotterie- und Ausspielgeschäften (OR Art.
+515) 21)
+Amtsblatt 1986, S. 435.
+Schaffhauser Rechtsbuch 1997
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+1/2009
 
-Sekretariat (mit Gesundheitsamt und Koordinationsstelle für Umweltschutz)
-Ausländeramt
-Amt für Lebensmittelkontrolle und Umweltschutz
-... 17)
-... 17)
-... 12)
-Sozialamt
-Sozialversicherungsamt
+1
 
-3 Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen
-zugeordnet. 18)
+172.101
+
+Organisationsverordnung
+
+2
+Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
+Anstalten gebildet:
+a) Sekretariat (mit Gesundheitsamt und Koordinationsstelle für
+Umweltschutz)
+b) Ausländeramt
+c) Amt für Lebensmittelkontrolle und Umweltschutz
+d) ... 17)
+e) ... 17)
+f) ... 12)
+g) Sozialamt
+h) Sozialversicherungsamt
+3
+Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen zugeordnet. 18)
+
+Erziehungsdepartement
+
+2
 
 § 2 23)
-Erziehungsdepartement
-1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
-
+1
+Der Aufgabenbereich des Erziehungsdepartementes umfasst:
 a) Kindergarten / Vorschule
-b)
-
-Primarschule, Schulen der Sekundarstufe I
-
-c)
-
-Sonderpädagogik
-
-d)
-
-Sonderschulen
-
+b) Primarschule, Schulen der Sekundarstufe I
+c) Sonderpädagogik
+d) Sonderschulen
 e) Schulische Abklärungen und Beratungen
-f)
-
-Schulen der Sekundarstufe II
-
-g)
-
-Höhere Berufsbildung und Weiterbildung
-
-h)
-
-Fachhochschulen und Hochschulen
-
-i)
-
-Berufsbildung
-
-j)
-
-Berufs-, Studien- und Laufbahnberatung
-
-k)
-
-Stipendien und Studiendarlehen
-
-l)
-
-Schulärztliche und schulzahnärztliche Aufgaben
-
+f) Schulen der Sekundarstufe II
+g) Höhere Berufsbildung und Weiterbildung
+h) Fachhochschulen und Hochschulen
+i) Berufsbildung
+j) Berufs-, Studien- und Laufbahnberatung
+k) Stipendien und Studiendarlehen
+l) Schulärztliche und schulzahnärztliche Aufgaben
 m) Sport
-n)
-
-Kultur
-
-o)
-
-Jugend und Familien, soweit nicht andere Departemente zu-ständig sind 26)
-
-p)
-
-Kirchenwesen
-
-q)
-
-Informatik
-
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
-
+n) Kultur
+o) Jugend und Familien, soweit nicht andere Departemente zuständig sind 26)
+p) Kirchenwesen
+q) Informatik
+2
+Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
 a) Departementssekretariat und Hochschulbildung
 aa) Stabsdienste
 bb) Recht
-cc) Pädagogische Hochschule
-b)
+Schaffhauser Rechtsbuch 1997
 
+172.101
+
+Organisationsverordnung
+
+cc) Pädagogische Hochschule
 Primar- und Sekundarstufe I
 aa) Schulentwicklung, Steuerung und Aufsicht (mit Schulinspektorat)
 bb) externe Evaluation
 cc) Sonderpädagogik (mit Fachstelle Sonderpädagogik, Sozialdienst und Sprachheildienst)
 dd) schulische Abklärung und Beratung (mit Schulpsychologischem Dienst und Erziehungsberatung)
 ee) Finanz- und Personalwesen
-ff)
-
-c)
-
-Schulzahnklinik
-
-Mittelschul- und Berufsbildung
-aa) Berufsbildung (mit Stipendien und Studiendarlehen und Fachstelle Erwachsenenbildung)
+ff) Schulzahnklinik
+c) Mittelschul- und Berufsbildung
+aa) Berufsbildung (mit Stipendien und Studiendarlehen und
+Fachstelle Erwachsenenbildung)
 bb) Berufs-, Studien- und Laufbahnberatung
 cc) Kantonsschule
 dd) Berufsbildungszentrum BBZ mit höheren Fachschulen
 ee) Physiotherapieschule
-
-d)
-
-Sport (mit Inspektorat für den Sport)
-
+d) Sport (mit Inspektorat für den Sport)
 e) Informatik-Strategie
-3 Ausserdem werden dem Erziehungsdepartement die Fachstelle für Kulturfragen, die KSD (Kanton und Stadt Schaffhausen Datenverarbeitung)
+3
+Ausserdem werden dem Erziehungsdepartement die Fachstelle
+für Kulturfragen, die KSD (Kanton und Stadt Schaffhausen Datenverarbeitung) und die Schaffhauser Sonderschulen sowie mit privater Trägerschaft und Leistungsvereinbarung die Handelsschule des
+Kaufmännischen Verbandes zugeordnet.
+b)
 
-und die Schaffhauser Sonderschulen sowie mit privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen
-Verbandes zugeordnet.
 § 3 3)
-Baudepartement
-1 Der Aufgabenbereich des Baudepartementes umfasst:
-
+1
+Der Aufgabenbereich des Baudepartementes umfasst:
 a) Hochbau
 b) Tiefbau (inkl. Nationalstrassen)
 c) Strassenverkehr und Schifffahrt
@@ -182,37 +150,43 @@ i) Forstwirtschaft
 j) Wasserwirtschaft
 k) Denkmalpflege und Archäologie
 l) Energie
+
+Schaffhauser Rechtsbuch 1997
+
+Baudepartement
+
+1/2009
+
+3
+
+172.101
+
+Organisationsverordnung
+
 m) Aussenbeziehungen, soweit nicht andere Departemente zuständig sind
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-
-Sekretariat
-Rechtsdienst
-… 24)
-Planungs- und Naturschutzamt (mit Denkmalpflege, Bauinspektorat) 25)
-Tiefbauamt
-Strassenverkehrs- und Schifffahrtsamt
-Hochbauamt (mit Energiefachstelle und Kantonsarchäologie)
-Kantonsforstamt
-Koordinationsstelle öffentlicher Verkehr 7)
-
-3 Dem Baudepartement werden zugeordnet: 7)
-
+2
+Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
+a) Sekretariat
+b) Rechtsdienst
+c) … 24)
+d) Planungs- und Naturschutzamt (mit Denkmalpflege, Bauinspektorat) 25)
+e) Tiefbauamt
+f) Strassenverkehrs- und Schifffahrtsamt
+g) Hochbauamt (mit Energiefachstelle und Kantonsarchäologie)
+h) Kantonsforstamt
+i) Koordinationsstelle öffentlicher Verkehr 7)
+3
+Dem Baudepartement werden zugeordnet: 7)
 a) Elektrizitätswerk des Kantons Schaffhausen AG
 b) Regionale Verkehrsbetriebe Schaffhausen RVSH
-§ 4 3)
-Volkswirtschaftsdepartement
-1 Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
 
+Volkswirtschaftsdepartement
+
+4
+
+§ 4 3)
+1
+Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
 a) Industrie, Gewerbe und Arbeit
 b) Wirtschaftsförderung
 c) Landwirtschaft
@@ -222,7 +196,8 @@ f) Justizverwaltung (inkl. Staatsanwaltschaft)
 g) Justizvollzug 20)
 h) Gefängnis 5)
 i) Zivilstand, Bürgerrecht, Adoptionen, Namensänderungen, Vormundschaft, Erbschaft und Ehevermittlung
-j) Gemeindewesen, soweit nicht andere Departemente zuständig sind
+j) Gemeindewesen, soweit nicht andere Departemente zuständig
+sind
 k) Finanzausgleich
 l) Grundbuch
 m) Grundstückschätzung
@@ -233,171 +208,190 @@ q) Handelsregister
 r) Aufsicht über die Stiftungen 22)
 s) Statistik
 t) Datenschutz
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
+Schaffhauser Rechtsbuch 1997
 
-Sekretariat
-Wirtschaftsamt
-Arbeitsamt
-Landwirtschaftsamt
-Amt für Justiz und Gemeinden
-Staatsanwaltschaft
-Gefängnisverwaltung 5)
-Grundbuchamt
-Amt für Grundstückschätzungen
-Vermessungsamt
-Handelsregisteramt
+172.101
 
-3 Dem Volkswirtschaftsdepartement werden zugeordnet:
+Organisationsverordnung
 
-a)
-b)
-c)
-d)
-e)
-
-Schaffhauser Kantonalbank
-… 27)
-Bauernkreditkasse
-Aufsichtsstelle über den Datenschutz
-Wirtschaftsförderungsstelle
+2
+Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
+Anstalten gebildet:
+a) Sekretariat
+b) Wirtschaftsamt
+c) Arbeitsamt
+d) Landwirtschaftsamt
+e) Amt für Justiz und Gemeinden
+f) Staatsanwaltschaft
+g) Gefängnisverwaltung 5)
+h) Grundbuchamt
+i) Amt für Grundstückschätzungen
+j) Vermessungsamt
+k) Handelsregisteramt
+3
+Dem Volkswirtschaftsdepartement werden zugeordnet:
+a) Schaffhauser Kantonalbank
+b) … 27)
+c) Bauernkreditkasse
+d) Aufsichtsstelle über den Datenschutz
+e) Wirtschaftsförderungsstelle
 
 § 5 3)
-Finanzdepartement
-1 Der Aufgabenbereich des Finanzdepartementes umfasst:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-
-Finanzverwaltung
-Finanzkontrolle
-Steuern
-Personal
-Polizeiwesen (inkl. Feuerpolizei) 13)
-Verkehrsstrafsachen
-Katastrophenbewältigung
-Zivilschutz (inkl. Kulturgüterschutz)
-Militärisches Kontrollwesen
-Zeughausverwaltung
-Gebäudeversicherung und Feuerwehr
-
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
-
+1
+FinanzDer Aufgabenbereich des Finanzdepartementes umfasst:
+departement
+a) Finanzverwaltung
+b) Finanzkontrolle
+c) Steuern
+d) Personal
+e) Polizeiwesen (inkl. Feuerpolizei) 13)
+f) Verkehrsstrafsachen
+g) Katastrophenbewältigung
+h) Zivilschutz (inkl. Kulturgüterschutz)
+i) Militärisches Kontrollwesen
+j) Zeughausverwaltung
+k) Gebäudeversicherung und Feuerwehr
+2
+Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
+Anstalten gebildet:
 a) Sekretariat
 b) Personalamt
-
 c) ... 9)
 d) Finanzverwaltung
 e) Steuerverwaltung
 f) Polizei
 g) Verkehrsstrafamt
 h) Amt für Militär und Zivilschutz
-i) Feuerpolizei 14)
-3 Dem Finanzdepartement werden zugeordnet:
+
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+5
+
+172.101
+
+Organisationsverordnung
+Feuerpolizei 14)
+Dem Finanzdepartement werden zugeordnet:
 a) Kantonale Pensionskasse Schaffhausen
 b) Gebäudeversicherung
 c) Finanzkontrolle 10)
 
+i)
+3
+
 II.
+Staatskanzlei
+
+Umweltschutz
+
+Zuteilung neuer
+Sachgebiete
+
+Unterteilung der
+Dienststellen
 
 Ergänzende Bestimmungen
 
 § 5a 6)
-Staatskanzlei
-
 Die Staatskanzlei (inkl. Staatsarchiv) ist dem Departement des jeweiligen Regierungspräsidenten zugeordnet.
 § 6
-Umweltschutz
-
-Die Aufgaben des Umweltschutzes werden entsprechend der vom Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
+Die Aufgaben des Umweltschutzes werden entsprechend der vom
+Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
 § 7
-Zuteilung neuer Sachgebiete
-
 Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat einem Departement zu.
 § 8
-Unterteilung der Dienststellen
-1 Die Departemente können ihre Dienststellen weiter unterteilen in Abteilungen. 23)
-2 Mit der Unterteilung ist auch die Unterschriftenberechtigung zu regeln.
+1
+Die Departemente können ihre Dienststellen weiter unterteilen in
+Abteilungen. 23)
+2
+Mit der Unterteilung ist auch die Unterschriftenberechtigung zu regeln.
 
-§ 9
 Pflichtenheft
 
+§ 9
 Für jede Stelle ist ein Pflichtenheft zu erlassen, das Aufgabenbereich, Kompetenzen und Verantwortung festlegt.
-§ 10
+
 Inkrafttreten
 
+§ 10
 Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung
 aufzunehmen.
 Fussnoten:
-Amtsblatt 1986, S. 435
 1) SHR 101.000.
 2) SHR 172.100.
-3) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am 1. Januar
-2001 (Amtsblatt 2001, S. 63).
+3) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am 1.
+Januar 2001 (Amtsblatt 2001, S. 63).
 4) Amtsblatt 1986, S. 435.
-5) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am 1. Juni 2001
-(Amtsblatt 2001, S. 63).
-6) Eingefügt durch RRB vom 3. Januar 2001, in Kraft getreten am 1. Januar
-2001 (Amtsblatt 2001, S. 63).
-7) Fassung gemäss RRB vom 29. Mai 2001, in Kraft getreten am 1. Juni 2001
-(Amtsblatt 2001, S. 855).
-8) Eingefügt durch RRB vom 26. März 2002, in Kraft getreten am 1. April 2002
-(Amtsblatt 2002, S. 463).
-9) Aufgehoben gemäss RRB vom 25. Juni 2002, in Kraft getreten am 1. Juli
-2002 (Amtsblatt 2002, S. 981).
-10) Eingefügt durch RRB vom 25. Juni 2002, in Kraft getreten am 1. Juli 2002
-(Amtsblatt 2002, S. 981).
-11) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2005, S. 115).
-12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2005, S. 115).
-13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
 
-2005 (Amtsblatt 2004, S. 1919).
-14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2004, S. 1919).
-15) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2005, S. 619).
-16) Fassung gemäss RRB vom 29. November 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1647).
-17) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft getreten am 1.
-Januar 2006 (Amtsblatt 2005, S. 1785).
-18) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am 1. Januar
-2006 (Amtsblatt 2005, S. 1785).
-19) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am 1. Februar
-2006 (Amtsblatt 2006, S. 86).
-20) Fassung gemäss RRB vom 19. Dezember 2006, in Kraft getreten am 1. Januar
-2007 (Amtsblatt 2006, S. 1851).
-21) Eingefügt durch RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli 2007
-(Amtsblatt 2007, S. 901).
-22) Fassung gemäss RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli 2007
-(Amtsblatt 2007, S. 901).
-23) Fassung gemäss RRB vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008
-(Amtsblatt 2007, S.1031).
-24) Aufgehoben gemäss RRB vom 2. September 2008, in Kraft getreten am 1.
-Oktober 2008 (Amtsblatt 2008, S. 1249).
-25) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am 1.
-Oktober 2008 (Amtsblatt 2008, S. 1249).
-26) Fassung gemäss RRB vom 23. September 2008, in Kraft getreten am 1.
-Januar 2009 (Amtsblatt 2008, S. 1354).
-27) Aufgehoben durch RRB vom 11. November 2008, in Kraft getreten am 11.
-November 2008 (Amtsblatt 2008, S. 1662).
+6
+
+Schaffhauser Rechtsbuch 1997
+
+Organisationsverordnung
+
+172.101
+
+5) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am 1.
+Juni 2001 (Amtsblatt 2001, S. 63).
+6) Eingefügt durch RRB vom 3. Januar 2001, in Kraft getreten am 1.
+Januar 2001 (Amtsblatt 2001, S. 63).
+7) Fassung gemäss RRB vom 29. Mai 2001, in Kraft getreten am 1. Juni 2001 (Amtsblatt 2001, S. 855).
+8) Eingefügt durch RRB vom 26. März 2002, in Kraft getreten am 1. April 2002 (Amtsblatt 2002, S. 463).
+9) Aufgehoben gemäss RRB vom 25. Juni 2002, in Kraft getreten am 1.
+Juli 2002 (Amtsblatt 2002, S. 981).
+10) Eingefügt durch RRB vom 25. Juni 2002, in Kraft getreten am 1. Juli
+2002 (Amtsblatt 2002, S. 981).
+11) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am 1.
+Januar 2005 (Amtsblatt 2005, S. 115).
+12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2005, S. 115).
+13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2004, S. 1919).
+14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2004, S. 1919).
+15) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2005, S. 619).
+16) Fassung gemäss RRB vom 29. November 2005, in Kraft getreten am
+1. Januar 2006 (Amtsblatt 2005, S. 1647).
+17) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft getreten
+am 1. Januar 2006 (Amtsblatt 2005, S. 1785).
+18) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am
+1. Januar 2006 (Amtsblatt 2005, S. 1785).
+19) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am 1.
+Februar 2006 (Amtsblatt 2006, S. 86).
+20) Fassung gemäss RRB vom 19. Dezember 2006, in Kraft getreten am
+1. Januar 2007 (Amtsblatt 2006, S. 1851).
+21) Eingefügt durch RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli
+2007 (Amtsblatt 2007, S. 901).
+22) Fassung gemäss RRB vom 19. Juni 2007, in Kraft getreten am 1. Juli 2007 (Amtsblatt 2007, S. 901).
+23) Fassung gemäss RRB vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S.1031).
+24) Aufgehoben gemäss RRB vom 2. September 2008, in Kraft getreten
+am 1. Oktober 2008 (Amtsblatt 2008, S. 1249).
+25) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am
+1. Oktober 2008 (Amtsblatt 2008, S. 1249).
+26) Fassung gemäss RRB vom 23. September 2008, in Kraft getreten
+am 1. Januar 2009 (Amtsblatt 2008, S. 1354).
+27) Aufgehoben durch RRB vom 11. November 2008, in Kraft getreten
+am 11. November 2008 (Amtsblatt 2008, S. 1662).
+
+Schaffhauser Rechtsbuch 1997
+
+7
+
+172.101
+
+8
+
+Organisationsverordnung
+
+Schaffhauser Rechtsbuch 1997 1/2009
+
+Organisationsverordnung
+
+172.101
+
+Schaffhauser Rechtsbuch 1997
+
+9
