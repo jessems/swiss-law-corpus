@@ -3,887 +3,555 @@ jurisdiction: "AG"
 number: "997.111"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2827/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.111/versions/1407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/912"
-format: "pdf"
+format: "lexwork"
 ---
 
 997.111
 
-Verordnung
-über die Schifffahrt
-Vom 26. Januar 1981
+Verordnung<br>über die Schifffahrt
+
+Vom 26.01.1981 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 19 des Einführungsgesetzes zum Bundesgesetz über die
-Binnenschifffahrt vom 7. Mai 1980 1), § 4 Abs. 2 des Gesetzes über die
-Nutzung und den Schutz der öffentlichen Gewässer vom 22. März 1954 2)
-und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren
-vom 23. November 1977 3),
+
+gestützt auf § 19 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 7. Mai 1980[^1], § 4 Abs. 2 des Gesetzes über die Nutzung und den Schutz der öffentlichen Gewässer vom 22. März 1954[^2] und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3],
+
 beschliesst:
 
-A. Geltungsbereich
-§ 1
-1
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Bin- Geltungsbereich,
-von
-nenschifffahrt 5) und des Einführungsgesetzes zum Bundesgesetz über die Bezeichnung
-Personen 4)
-6)
-Binnenschifffahrt .
-2
-Diese Verordnung gilt auch auf dem zum Kanton Aargau gehörenden
-Teil des Rheins, soweit nicht internationale Vereinbarungen und darauf
-beruhende Vorschriften Anwendung finden.
-3
-Die in dieser Verordnung verwendeten Personenbezeichnungen beziehen
-sich auf beide Geschlechter. 7)
-
-1) SAR 997.100
-2) SAR 763.200
-3) SAR 661.100
-4) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-5) SR 747.201
-6) SAR 997.100
-7) Eingefügt durch Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-
-1
-
-997.111
-
-V Schifffahrt
-
-B. Zulassung der Schiffe
-
-Zuteilung der
-Kennzeichen
-
-Zulassung von
-Schiffen auf dem
-Hallwilersee
-a) Mit Standplatz
-
-§ 2
-Es werden folgende Kennzeichen zugeteilt für:
-a) Schiffe mit Standplatz auf oder an öffentlichen Gewässern:
-1. 1) Hallwilersee:
-Nr. 0001–0599
-Schiffe mit Verbrennungsmotoren
-Nr. 0600–1499
-Segelschiffe
-Nr. 1500–1999 und
-Nr. 5100–5999
-übrige Schiffe
-2. Rhein:
-Nr. 2000–2999
-3. Limmat:
-Nr. 3000–3999
-4. Aare:
-Nr. 4000–4999
-5. 2) Reuss:
-Nr. 5000–5099
-b) Schiffe ohne Standplatz auf oder an
-öffentlichen Gewässern (Wanderboote):
-Nr. 6000–7999
-c) Kollektiv-Schiffsausweise:
-Nr. 8000–8050
-d) Unverzollte Schiffe:
-Nr. 90000–90100
-§ 3
-1
-Auf dem Hallwilersee wird die Zulassungsbewilligung für Schiffe mit
-Standplatz auf oder am See mit der Zuteilung der Kennzeichen der Serie
-Nr. 1–1999 oder Nr. 5100–5999 und der Abgabe des eidgenössischen
-Schiffsausweises erteilt. Inhaber einer Bewilligung müssen natürliche
-Personen sein. Ausnahmen können bei öffentlichen Diensten und Wassersportvereinen gemacht werden. 3)
-2
-Segelschiffe, die auf dem Hallwilersee ohne Verbrennungsmotor zugelassen sind, einen solchen jedoch beim Einsatz auf anderen Gewässern
-verwenden können, dürfen den Motor auf dem Hallwilersee nicht mitführen. Diese Auflage ist im Schiffsausweis einzutragen.
-3
-Das Strassenverkehrsamt führt nach Ausschöpfung der Kontingente
-gemäss § 5 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt eine Warteliste. Unter das festgesetzte Kontingent für Segelschiffe fallen auch solche mit Elektromotoren. Für den Eintrag und die
-Bewilligungserteilung ist die Reihenfolge der Anmeldungen massgebend.
-1) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-2) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-3) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-
-2
-
-V Schifffahrt
-
-997.111
-
-Beim Freiwerden eines Platzes verfällt die Bewilligungszusicherung,
-wenn der an die Reihe kommende Gesuchsteller nicht innert sechs
-Monaten ein Schiff immatrikuliert.
-4
-Wird ein Schiff ausser Verkehr gesetzt und nicht innert einem Jahr wieder immatrikuliert oder durch ein anderes ersetzt, so verfällt die Zulassungsbewilligung. 1)
-5
-Die Zulassungsbewilligung lautet auf die im Schiffsausweis
-eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist
-die Übertragung auf den Ehegatten, den eingetragenen Partner, eine
-einzelne Person innerhalb der Verwandtschaft in gerader Linie oder beim
-Bootsgewerbe mit Geschäftsübergabe. 2)
-6
-Wird ein Halterwechsel gemäss Art. 97 Abs. 3 der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 3) nicht gemeldet und dadurch die Zulassungsbewilligung
-missbräuchlich verwendet, so ist diese zu entziehen.
-§ 4
-Immatrikulierte Ruderboote und nicht kennzeichnungspflichtige Schiffe b) Ohne
-Standplatz
-dürfen auf dem Hallwilersee ohne besondere Bewilligung verkehren.
-2
-Schiffe mit Verbrennungsmotoren, die auf dem Hallwilersee keinen
-Standplatz haben, sind auf ihm nicht zugelassen. 4)
-3
-Segelschiffe ohne Standplatz auf dem Hallwilersee dürfen auf diesem
-nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in
-Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste Saisonhälfte ist gültig
-bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1. August.
-Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst
-diejenigen Gesuchsteller berücksichtigt, die für die erste Saisonhälfte
-keine Bewilligung erhalten haben.
-4
-Bei Segelregatten auf dem Hallwilersee wird die Zulassung für Segelschiffe ohne Standplatz auf dem See mit der nautischen Bewilligung
-erteilt. Diese Segelschiffe sind vom Veranstalter mit den vom Strassenverkehrsamt abgegebenen Vignetten zu kennzeichnen.
-1
-
-1) Fassung gemäss Verordnung vom 16. Oktober 1989, in Kraft seit 1. Dezember
-
-1989 (AGS Bd. 13 S. 101).
-2) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
-
-2007 (AGS 2006 S. 312).
-3) SR 747.201.1
-4) Fassung gemäss Verordnung vom 12. März 1984, in Kraft seit 1. April 1984
-
-(AGS Bd. 11 S. 162).
-
-3
-
-997.111
-
-Beschränkung
-der Schiffsgrösse
-
-Fährbetrieb
-a) Bewilligungspflicht
-
-b) Voraussetzungen,
-Bedingungen
-und Auflagen
-
-Flosse
-
-V Schifffahrt
-
-§ 5
-1
-Die in § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt enthaltenen Höchstmasse gelten nicht für Güterschiffe, Schiffe
-der öffentlichen Dienste und für Forschungszwecke, schwimmende
-Geräte für Arbeiten auf dem Wasser, Weidlinge sowie für Übersetzboote
-der Pontonier- und Wasserfahrvereine auf Flüssen.
-2
-Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die
-Berufsfischer Ausnahmen von den gesetzlichen Höchstmassen bewilligen.
-§ 6
-1
-Bau und Betrieb einer Fähre bedürfen der Bewilligung des Departements
-Bau, Verkehr und Umwelt. 1)
-2
-Die Ufergemeinden sind vor dem Entscheid anzuhören.
-§ 7
-1
-Die Bewilligung wird erteilt, wenn
-a) ein genügendes Bedürfnis besteht;
-b) der Inhaber des Fährbetriebes für einen einwandfreien Betrieb die
-erforderliche Gewähr bietet;
-c) die Fährleute geeignet sind;
-d) die Betriebssicherheit des Fährbetriebes gewährleistet ist.
-2
-Mit der Bewilligung können Bedingungen und Auflagen, insbesondere
-betreffend Bau und Ausrüstung der Fähre sowie der Landungsanlagen,
-des Unterhaltes und der Kontrolle, verbunden werden.
-§ 8
-Das Fahren mit Flossen sowie deren vorübergehendes Stationieren und
-Verankern bedarf gemäss Art. 73 der bundesrätlichen Verordnung über
-die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 2)
-einer Bewilligung des Strassenverkehrsamtes.
-2
-Mit der Bewilligung können Bedingungen und Auflagen, insbesondere
-betreffend Bau und Ausrüstung, Haftpflichtversicherung, Rettungsmaterial und Stationieren, verbunden werden.
-1
-
-1) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
-
-2007 (AGS 2006 S. 312).
-2) SR 747.201.1
-
-4
-
-V Schifffahrt
-
-997.111
-
-§ 9 1)
-Beim Auftreten von Schiffen mit bisher in der Kleinschifffahrt nicht Schiffe mit
-üblichen oder neuen Antriebsanlagen oder Bauarten trifft das besonderen
-Antriebsanlagen
-Departement Volkswirtschaft und Inneres vorläufige Anordnungen.
-oder Bauarten
-
-C. Beschränkungen der Schifffahrt
-§ 10
-1
-Allgemeines
-Das Fahren mit Schiffen und Schwimmkörpern jeder Art ist verboten:
-Fahrverbot,
-a) auf dem Hallwilersee:
-Verbot für
-1. in der Naturschutzzone Boniswiler-Moos, begrenzt durch die Schiffe mit
-Maschinenantrieb
-Bojenfelder Alliswil – Südspitze Risle-Wald, und in der Natur- und Segelschiffe
-schutzzone Erlenhölzli, begrenzt durch Teufenbach – Moos, bis
-zu einer dem Schilfgürtel vorgelagerten Zone von 50 m;
-2. auf dem öffentlichen Badeanlagen vorgelagerten Wasserstreifen
-von 150 m, ausgenommen sind Badegeräte;
-b) auf dem Aabach im Bereich des Wassergrabens um das Schloss
-Hallwil;
-c) auf dem Flachsee Unterlunkhofen;
-d) auf der Reuss zwischen der Kantonsgrenze Jonen und der Einmündung des Unterwasserkanals des Kraftwerkes BremgartenBruggmühle vom 1. November bis 15. März, eingeschlossen die
-westlich des Flachsees verlaufende, rund 25 m breite Fahrrinne;
-e) auf den Altläufen der Reuss;
-f) auf den Moorseen;
-g) 2) auf dem Egelsee;
-h) 300 m oberhalb und 100 m unterhalb von Kraftwerken und Stauwehren, ausgenommen für Schiffe zum Übersetzen bei Kahnrampen
-und zum Schleusen.
-2
-Der Verkehr von Schiffen mit Maschinenantrieb ist untersagt:
-a) auf der Reuss;
-b) auf dem Aabach.
-3
-Der Klingnauer Stausee darf mit Segelschiffen nicht befahren werden.
-4
-Vorbehalten bleiben dringende Fahrten für:
-a) den Unterhalt der Gewässer und die Aufsicht;
-
-1) Fassung
-
-gemäss Ziff. 127 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 465).
-2) Fassung gemäss Verordnung vom 18. Mai 1992, in Kraft seit 1. Juli 1992 (AGS
-Bd. 14 S. 73).
-
-5
-
-997.111
-
-V Schifffahrt
-
-b) 1) Forschungszwecke mit besonderer Bewilligung des Strassenverkehrsamtes nach Anhörung der Sektion Natur und Landschaft des
-Departements Bau, Verkehr und Umwelt;
-c) die Fischereibewirtschaftung mit besonderer Bewilligung des Strassenverkehrsamtes nach Anhörung des kantonalen Fischereiaufsehers;
-d) den Rettungsdienst sowie Übungen im Rahmen der Hochwasseralarmorganisation;
-e) militärische Übungen.
-
-Abstand von
-Uferröhrichten
-
-Einsetzen und
-Verwenden von
-Segelbrettern
-
-§ 10bis 2)
-Vom 1. März bis zum 31. August haben Schiffsführer gegenüber Uferröhrichten einen Abstand von mindestens 10 m einzuhalten.
-§ 11
-Auf dem Hallwilersee dürfen Segelbretter in Naturschutz-, Schilf- und
-Seerosengebieten sowie in öffentlichen Badeanlagen gemäss Anhang
-nicht eingesetzt und an Land gebracht werden.
-2
-Die Verwendung von Segelbrettern ist verboten:
-a) bei Nacht;
-b) auf dem Hallwilersee im Umkreis von 150 m um die Landungsanlagen der Schifffahrtsgesellschaft, wenn deren Fahrgastschiffe anlegen
-und auslaufen;
-c) auf dem Klingnauer Stausee.
-1
-
-bis
-
-Verwendung von
-Drachensegelbrettern
-
-Verwendung von
-Wellenbrettern
-und ähnlichen
-Geräten
-
-§ 11 3)
-Die Verwendung von Drachensegelbrettern ist auf allen Gewässern verboten.
-§ 12
-1
-Das Verwenden von Wellenbrettern, Wasserdrachen und ähnlichen
-Geräten von Zugschiffen aus ist verboten.
-2
-Auf fliessenden Gewässern ist die Verwendung von Wellenbrettern, die
-ortsfest angebracht sind, gestattet. Sie sind nach der Benützung einzuziehen. 1)
-1) Fassung
-
-gemäss Ziff. 127 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 465).
-2) Eingefügt durch Verordnung vom 18. Mai 1992, in Kraft seit 1. Juli 1992 (AGS
-Bd. 14 S. 73).
-3) Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-(AGS 2002 S. 72).
-
-6
-
-V Schifffahrt
-
-997.111
-
-§ 13
-1
-Im Rahmen des Gemeingebrauchs ist die Verwendung von Modellschif- Verwendung von
-Modellschiffen
-fen gestattet.
-und Modell2
-Nicht gestattet ist der rennmässige Betrieb mit Modellschiffen sowie die flugzeugen
-Verwendung von Modellflugzeugen auf und über dem Wasser.
-§ 14
-1
-Die Höchstgeschwindigkeit für Schiffe mit Maschinenantrieb beträgt, Höchstunter Vorbehalt der besonderen bundesrechtlichen Vorschriften für die geschwindigkeit
-Häfen und Uferzonen, 20 km/h und auf Stauseen 10 km/h.
-2
-Auf fliessenden Gewässern ist die Höchstgeschwindigkeit gegenüber
-dem Ufer massgebend.
-§ 15
-1
-Das Wassern von Schiffen auf der Reuss zwischen der Brücke Rotten- Wassern und
-auf der
-schwil und den Geisshöfen ist nur von den militärischen Aufrüstplätzen Anlegen
-Reuss im Bereich
-linksufrig der Reuss aus gestattet.
-des Flachsees
-2
-Das Anlegen von Schiffen ist nur an Bootsstegen und den dafür vorgesehenen Stellen mit Anbindevorrichtung gestattet.
-§ 16
-1
-Verkehrsbeschränkungen sind im Amtsblatt des Kantons Aargau zu ver- Veröffentlichung
-von Verkehrsöffentlichen, wenn sie länger als 30 Tage dauern sollen.
-beschränkungen
-2
-Gegen Verkehrsbeschränkungen kann innert 20 Tagen seit der Veröffentlichung Einsprache erhoben werden. Gegen Einspracheentscheide
-kann innert 20 Tagen beim Regierungsrat Beschwerde geführt werden.
-3
-Die Kosten für die Signalisation und die Veröffentlichung wegen Bauarbeiten oder Bauten werden den Verursachern in Rechnung gestellt.
-
-D. Sturmwarn- und Rettungsdienst auf dem Hallwilersee
-§ 17
-1
-Der Kanton richtet auf dem Hallwilersee einen Sturmwarndienst ein. Die Sturmwarndienst
-auf dem
-Sturmwarnleuchte befindet sich beim Zopf in Meisterschwanden.
-Hallwilersee
-2
-Bei Sturmwarnung mit rund 90 Intervallen pro Minute haben die
-Schiffsführer und die Insassen der Schiffe die erforderlichen Sicherheitsmassnahmen zu treffen. Die nicht kennzeichnungspflichtigen Schiffe,
-wie Paddelboote, Kajaks, Windsurfer, Strand- und ähnliche kleine Ver1) Fassung gemäss Verordnung vom 18. Mai 1992, in Kraft seit 1. Juli 1992 (AGS
-
-Bd. 14 S. 73).
-
-7
-
-997.111
-
-V Schifffahrt
-
-gnügungsboote, und Ruderboote haben unverzüglich die nächsten windgeschützten Anlegestellen anzulaufen.
-
-Rettungsdienst
-auf dem
-Hallwilersee
-
-Auferlegung der
-Rettungskosten
-
-§ 18
-1
-Auf dem Hallwilersee wird der Rettungsdienst vom 1. Mai bis 30. September durch private Institutionen aufrechterhalten. Das Strassenverkehrsamt kann Beginn und Ende der Einsatzdauer abweichend festlegen,
-wenn die Verhältnisse es erfordern. 1)
-2
-Dem Rettungsdienst obliegen:
-a) die Überwachung des Sees bei Sturmwarnung;
-b) die Hilfeleistung auf dem See gegenüber Personen, die in Not geraten
-sind, sowie bei Unfällen jeder Art;
-c) die sofortige Benachrichtigung der Polizei, wenn Personen ertrunken
-sind;
-d) die Unterstützung der Polizei bei Suchaktionen;
-e) die Ausbildung der Rettungsmannschaften.
-3
-Der Regierungsrat setzt den jährlichen Kostenbeitrag des Kantons für
-den Rettungsdienst fest.
-§ 19
-Aus Seenot geretteten Personen werden in der Regel keine Kosten auferlegt, sofern sie die Vorschriften über die Schifffahrt beachtet und den
-Anordnungen der Kantonspolizei und des Rettungsdienstes Folge geleistet
-haben. Vorbehalten bleibt die Auferlegung der Kosten bei schwierigen
-und Zeit raubenden Bergungseinsätzen.
-2
-Über die Auferlegung der Rettungskosten entscheidet das Strassenverkehrsamt auf Antrag des Rettungsdienstes oder der Kantonspolizei.
-1
-
-E. Steuern
-
-Berechnungsgrundlagen
-
-§ 20
-1
-Als Motorenleistung gilt die an der Motorwelle gemessene Kraft des
-Motors, ausgedrückt in Kilowatt. Bei der Bestimmung der Motorenleistung sind in der Regel die Angaben der Herstellers massgebend.
-2
-Bruchteile bis 0,49 kW werden ab-, solche von 0,5 kW an aufgerundet.
-3
-Bei den Segelschiffen wird auf die im Schiffsausweis eingetragene
-Länge abgestellt.
-
-1) Fassung gemäss Verordnung vom 12. März 1984, in Kraft seit 1. April 1984
-
-(AGS Bd. 11 S. 162).
-
-8
-
-997.111
-
-V Schifffahrt
-
-§ 21
-Die Jahressteuer wird Ende März fällig. Die Zahlungsfrist beträgt 30 Fälligkeit der
-Steuern
-Tage.
-§ 22
-Forderungen auf Nachzahlung oder Rückerstattung von Steuern sind ver- Verwirkung
-wirkt, wenn sie nicht innert 5 Jahren nach Eintritt der Fälligkeit geltend
-gemacht werden.
-§ 23
-Gebrechlichen werden die Steuern ermässigt, wenn sie nicht in guten Ermässigung
-wirtschaftlichen Verhältnissen leben.
-
-F. Gebühren
-§ 24
-1
-Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgesetzt. Praktische
-Prüfungen
-Der Stundenansatz beträgt Fr. 125.–. 1)
-2
-Das Strassenverkehrsamt setzt die Dauer der Schiffs- und Schiffsführerprüfungen fest.
-3
-Bei auswärtigen Prüfungen werden die Dienstkilometer und Zuschläge
-auf Prüfungsgebühren wie folgt berechnet: 2)
-a) Kilometerentschädigung
-Fr. –.80
-b) Zuschläge
-nach Aufwand 10–25 % der Prüfungsgebühr
-4
-Bei der Abnahme von mehreren Schiffen oder Schiffsprüfungen am
-gleichen Ort oder am gleichen Tag werden die Kilometerentschädigung
-und die Zuschläge gemäss Absatz 3 verursachergerecht verteilt. 3)
-§ 25 4)
-Für Theorieprüfungen sind folgende Gebühren zu entrichten:
-a) Gruppenprüfung
-
-Theorieprüfungen
-
-Fr. 30.–
-
-1) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-2) Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-3) Eingefügt durch Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-4) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-
-9
-
-997.111
-
-V Schifffahrt
-
-b)
-
-Fernbleiben von
-einer Prüfung
-
-Schiffsführerausweise
-
-Schiffsausweise
-
-Einzelprüfung nach dem Stundenansatz
-gemäss § 24 Abs. 1
-
-§ 26 1)
-Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer
-Prüfung ist die Gebühr für die reservierte Zeit zu entrichten.
-§ 27 2)
-Die Gebühren für Schiffsführerausweise betragen:
-a) 3) Schiffsführerausweis
-b) 4) Duplikat, internationaler Schiffsführerausweis
-c) 5) Eintrag einer weiteren Kategorie in den Schiffsführerausweis, Umschreibung eines ausserkantonalen oder
-eidgenössischen Schiffsführerausweises, Namensänderung
-oder Einbürgerung
-d) Eintragung von Adressänderungen und Auflagen
-§ 28 6)
-Die Gebühren für Schiffsausweise betragen:
-a) 7) Schiffsausweis für alle Kategorien
-b) 8) Duplikat, internationaler Schiffsausweis, Versicherungswechsel
-c) 9) Änderung des Schiffsausweises
-d) 1) Zulassungsbewilligung für Segelschiffe ohne Standplatz
-auf dem Hallwilersee mit Vignetten
-
-Fr. 50.–
-Fr. 35.–
-
-Fr. 35.–
-gratis
-
-Fr. 50.–
-Fr. 35.–
-Fr. 25.–
-Fr. 25.–
-
-1) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-2) Fassung gemäss Verordnung vom 18. Mai 1992, in Kraft seit 1. Juli 1992 (AGS
-
-Bd. 14 S. 73).
-3) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-4) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-5) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-6) Fassung gemäss Verordnung vom 18. Mai 1992, in Kraft seit 1. Juli 1992 (AGS
-
-Bd. 14 S. 73).
-7) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-8) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-9) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-
-10
-
-997.111
-
-V Schifffahrt
-
-e) 2) Eintrag von Adressänderungen
-
-gratis
-
-§ 29
-Bewilligungen
-Für die folgenden Bewilligungen betragen die Gebühren:
-3) Nautische Veranstaltungen
-bis Fr. 500.–
-a)
-b) 4) Ausnahmebewilligungen,
-Erstellen von Schiffsprüfberichten
-Fr. 20.– bis Fr. 200.–
-c) Für die übrigen nicht ausdrücklich genannten
-Bewilligungen
-bis Fr. 300.–
-§ 30 5)
-Die Kosten für Rettungseinsätze werden nach dem Aufwand berechnet. Rettungskosten
-Der Stundenansatz beträgt Fr. 60.– pro Mann und Fr. 85.– für ein
-Rettungsboot mit Maschinenantrieb.
-§ 31
-Für zusätzliche Umtriebe beim Bezug der Steuern und Gebühren, bei zeit- Administrative
-6)
-aufwändigen Nachforschungen sowie beim Entzug und Einzug von Aus- Umtriebe
-weisen betragen die Gebühren 7):
-a) Entzug oder Androhung des Entzugs von Schiffsführerund Schiffsausweisen
-Fr. 20.– bis Fr. 200.–
-b) 8) Auftrag an die Polizei zum Einzug von Ausweisen
-Fr. 125.–
-c) 9) Zeitaufwändige Nachforschungen, zusätzliche Umtriebe
-beim Bezug von Schiffssteuern, Gebühren und damit
-zusammenhängenden Auskunftserteilungen sowie die
-Zustellung von nicht abgeholten Postsendungen
-bis Fr. 200.–
-1) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-2) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-3) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-4) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-5) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-6) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-7) Fassung des Einleitungssatzes gemäss Verordnung vom 20. Februar 2002, in
-
-Kraft seit 1. April 2002 (AGS 2002 S. 72).
-8) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-9) Fassung gemäss Verordnung vom 20. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 72).
-
-11
-
-997.111
-
-V Schifffahrt
-
-d)
-
-Erlass und
-Ermässigung
-
-... 1)
-
-§ 32
-1
-Die Prüfungsgebühren werden Gebrechlichen erlassen.
-2
-Die Gebühren für Bewilligungen, die entweder wegen Rückzug der
-Gesuche nicht erteilt werden oder verweigert werden müssen, werden
-ermässigt.
-3
-Das Strassenverkehrsamt kann in Härtefällen Gebühren erlassen oder
-ermässigen.
-
-G. Bezug der Steuern und Gebühren
-
-Steuerpflicht
-
-Verrechnung
-
-Bezug
-
-§ 33
-1
-Die Steuerpflicht beginnt mit der Zuteilung der aargauischen Kennzeichen oder in dem Zeitpunkt, in dem ein Schiff mit aargauischen Kennzeichen hätte versehen werden müssen.
-2
-Für die Rheinschiffe, die im eidgenössischen Schiffsregister eingetragen
-sind, beginnt die Steuerpflicht mit der Registrierung im Schiffsregisteramt
-oder im Zeitpunkt der Registrierungspflicht. 2)
-3
-Wird ein Schiff ausser Verkehr und unter dem gleichen Kennzeichen ein
-neues Schiff in Verkehr gesetzt, so ist die Steuer für das Schiff mit dem
-höheren Steuertarif zu entrichten. 3)
-§ 34
-1
-Beim Wechsel des Schiffes oder der Kennzeichen werden dem gleichen
-Halter die bezahlten und nicht verfallenen Steuern angerechnet.
-2
-Beim Halterwechsel erfolgt eine Verrechnung nur mit schriftlicher
-Zustimmung des bisherigen Halters.
-§ 35
-1
-Die Steuern und Gebühren können durch Vorauszahlung, Barzahlung
-oder durch Zustellung einer Rechnung oder Nachnahme erhoben werden.
-Bei Nachnahmezustellung werden die Postspesen in Rechnung gestellt.
-
-1) Aufgehoben
-
-durch Verordnung vom 16. Oktober 1989, in Kraft seit 1.
-Dezember 1989 (AGS Bd. 13 S. 101).
-2) Fassung gemäss Verordnung vom 18. Mai 1992, in Kraft seit 1. Juli 1992 (AGS
-Bd. 14 S. 73).
-3) Eingefügt durch Verordnung vom 18. Mai 1992, in Kraft seit 1. Juli 1992 (AGS
-Bd. 14 S. 73).
-
-12
-
-V Schifffahrt
-
-997.111
-
-Bei der Berechnung der Steuern und Gebühren werden Bruchteile von
-Franken auf- oder abgerundet.
-2
-
-§ 36
-1
-Bezahlte und nicht verfallene Steuern werden bei Rückgabe des Schiffs- Rückerstattung,
-ausweises zurückerstattet oder gutgeschrieben. Gutschriften sind auf Gutschrift
-Verlangen zurückzuerstatten.
-2
-Gutschriften werden bei einer Mutation verrechnet.
-3
-Die Rückerstattung der Hälfte der Steuer oder die Gutschrift erfolgt
-dann, wenn der Schiffsausweis spätestens am ersten Arbeitstag im Monat
-August hinterlegt oder der Post übergeben wird.
-4
-Vom Rückerstattungsbetrag werden die Postspesen abgezogen.
-
-H. Verschiedene Vorschriften
-§ 37
-Bewilligte
-Als Standplätze gelten:
-Standplätze
-a) bewilligte Liegeplätze auf den öffentlichen Gewässern;
-b) bewilligte Land-Liegeplätze auf Uferparzellen; vorbehalten bleibt § 5
-Abs. 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt.
-§ 38
-Schiffe mit Maschinenantrieb, auf denen die Schleppangelfischerei aus- Schleppangelauf dem
-geübt wird, dürfen gestützt auf Art. 53 Abs. 1 lit. a der bundesrätlichen fischerei
-Hallwilersee
-Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8.
-November 1978 1) auch in der inneren Uferzone von 150 m verkehren.
-§ 39
-Für Berufsfischer auf dem Hallwilersee gilt im Berufseinsatz das Nacht- Ausnahme vom
-fahrverbot gemäss § 7 Abs. 1 des Einführungsgesetzes zum Bundesgesetz Nachtfahrverbot
-auf dem
-über die Binnenschifffahrt nicht.
-Hallwilersee
-§ 40
-Die Bewilligung für die Eröffnung einer Fahr- oder Segelschule jeder Anforderungen
-an Fahr- und
-Art wird erteilt, wenn der Inhaber:
-Segelschulen
-a) das 20. Altersjahr vollendet hat;
-1
-
-1) SR 747.201.1
-
-13
-
-997.111
-
-V Schifffahrt
-
-b)
-
-nach seinem bisherigen Verhalten für eine einwandfreie Berufsausübung Gewähr bietet;
-c) 1) sich über die notwendigen fachlichen, methodischen und pädagogischen Voraussetzungen ausweist.
-2
-Die Voraussetzungen gemäss Absatz 1 gelten auch für Angestellte einer
-Fahr- oder Segelschule.
-3
-In der Fahr- oder Segelschule muss eine vollständige theoretische und
-praktische Ausbildung nach pädagogischen und methodischen Grundsätzen geboten werden.
-4
-Die Bewilligung nach Absatz 1 ist nach erfolgloser Verwarnung zu entziehen, wenn Missstände vorliegen, die eine zweckmässige Ausbildung
-oder eine einwandfreie Geschäftsführung in Frage stellen.
-
-Zuständigkeit
-a) Strassenverkehrsamt
-
-b) Polizeikommando
-
-c) Departement
-Bau, Verkehr und
-Umwelt
-
-§ 41 2)
-Dem Strassenverkehrsamt obliegen:
-a) die Zulassung von Schiffsführern und Schiffen zum Verkehr sowie
-der Entzug von Schiffsführer- und Schiffsausweisen,
-b) der Bezug von Steuern und Gebühren,
-c) die Ermässigung der Steuern,
-d) die Koordination des Rettungsdienstes auf dem Hallwilersee mit den
-Ufergemeinden und den am Rettungsdienst beteiligten privaten
-Institutionen.
-§ 42
-Dem Polizeikommando obliegt die Aufsicht über den Wasserverkehr.
-2
-Für den Hallwilersee ist ausschliesslich die Verkehrspolizei zuständig.
-1
-
-§ 43 3)
-Das Departement Bau, Verkehr und Umwelt ist zuständig für:
-a) die Stationierung von Schiffen und die Bewilligung von Standplätzen
-auf öffentlichen Gewässern,
-b) die Erteilung von Bewilligungen für nautische Veranstaltungen,
-c) den Erlass von Verkehrsbeschränkungen,
-d) die Signalisation mit Unterhalt der Sturmwarnleuchten,
-e) den Bezug der entsprechenden Gebühren.
-1) Fassung gemäss Verordnung vom 14. Februar 1996, in Kraft seit 1. Mai 1996
-
-(AGS 1996 S. 64).
-2) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
-
-2007 (AGS 2006 S. 312).
-3) Fassung gemäss Verordnung vom 22. November 2006, in Kraft seit 1. Januar
-
-2007 (AGS 2006 S. 312).
-
-14
-
-V Schifffahrt
-
-997.111
-
-I. Übergangs- und Schlussbestimmungen
-§ 44
-1
-Die altrechtlichen kantonalen Schiffsausweise sind bis zum Austausch Übergangsrecht
-gültig. Sie sind auf Aufforderung hin auszutauschen. Gleichzeitig erfolgt
-die Zuteilung der Kennzeichen nach § 2.
-2
-Muss einem im Verkehr stehenden Schiff ein neues Kennzeichen gemäss
-§ 2 zugeteilt werden, so wird der Schiffsausweis kostenlos ausgestellt.
-3
-Die Schiffssteuer für das Jahr 1981 wird nach abgeschlossener Datenerfassung eingefordert.
-§ 45
-Aufhebung
-Es sind aufgehoben:
-bisherigen Rechts
-a) die Verordnung über den Betrieb öffentlicher Fähren vom 8. Mai
-1)
-1931 ;
-b) die Verordnung über die Regelung des Schiffsverkehrs auf dem
-Hallwilersee vom 14. April 1964 2);
-c) § 4 Abs. 2 der Verordnung über den Schutz der Reuss und ihrer Ufer
-vom 17. März 1966 3);
-d) § 3 der Verordnung über den vorsorglichen Schutz des Flachsees
-Unterlunkhofen vom 5. April 1976 4);
-e) die Verordnung über die Gebühren in der Schifffahrt vom 31. März
-1980 5).
-§ 46
-Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt Inkrafttreten
-am 1. April 1981 in Kraft.
-
-1) AGS Bd. 2 S. 437
-2) AGS Bd. 6 S. 77
-3) SAR 761.520
-4) AGS Bd. 9 S. 300
-5) AGS Bd. 10 S. 136
-
-15
+# 1. Geltungsbereich
+
+###### § 1 Geltungsbereich, Bezeichnung von Personen \*
+
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Binnenschifffahrt[^4] und des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt[^5].
+
+<sup>2</sup> Diese Verordnung gilt auch auf dem zum Kanton Aargau gehörenden Teil des Rheins, soweit nicht internationale Vereinbarungen und darauf beruhende Vorschriften Anwendung finden.
+
+<sup>3</sup> Die in dieser Verordnung verwendeten Personenbezeichnungen beziehen sich auf beide Geschlechter. \*
+
+# 2. Zulassung der Schiffe
+
+###### § 2 Zuteilung der Kennzeichen
+
+<sup>1</sup> Es werden folgende Kennzeichen zugeteilt für:
+
+- a) Schiffe mit Standplatz auf oder an öffentlichen Gewässern:
+  -  Hallwilersee: Nr. 0001–0599: Schiffe mit Verbrennungsmotoren; Nr. 0600–1499: Segelschiffe; Nr. 1500–1999 und Nr. 5100–5999: übrige Schiffe
+  -  Rhein: Nr. 2000 – 2999
+  -  Limmat: Nr. 3000 – 3999
+  -  Aare: Nr. 4000 – 4999
+  -  Reuss: Nr. 5000 – 5099
+- b) Schiffe ohne Standplatz auf oder an öffentlichen Gewässern (Wanderboote): Nr. 6000 – 7999
+- c) Kollektiv-Schiffsausweise: Nr. 8000 – 8050
+- d) Unverzollte Schiffe: Nr. 90000 – 90100
+
+###### § 3 Zulassung von Schiffen auf dem Hallwilersee a) Mit Standplatz
+
+<sup>1</sup> Auf dem Hallwilersee wird die Zulassungsbewilligung für Schiffe mit Standplatz auf oder am See mit der Zuteilung der Kennzeichen der Serie Nr. 1–1999 oder Nr. 5100–5999 und der Abgabe des eidgenössischen Schiffsausweises erteilt. Inhaber einer Bewilligung müssen natürliche Personen sein. Ausnahmen können bei öffentlichen Diensten und Wassersportvereinen gemacht werden. \*
+
+<sup>2</sup> Segelschiffe, die auf dem Hallwilersee ohne Verbrennungsmotor zugelassen sind, einen solchen jedoch beim Einsatz auf anderen Gewässern verwenden können, dürfen den Motor auf dem Hallwilersee nicht mitführen. Diese Auflage ist im Schiffsausweis einzutragen.
+
+<sup>3</sup> Das Strassenverkehrsamt führt nach Ausschöpfung der Kontingente gemäss § 5 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt eine Warteliste. Unter das festgesetzte Kontingent für Segelschiffe fallen auch solche mit Elektromotoren. Für den Eintrag und die Bewilligungserteilung ist die Reihenfolge der Anmeldungen massgebend. Beim Freiwerden eines Platzes verfällt die Bewilligungszusicherung, wenn der an die Reihe kommende Gesuchsteller nicht innert sechs Monaten ein Schiff immatrikuliert.
+
+<sup>4</sup> Wird ein Schiff ausser Verkehr gesetzt und nicht innert einem Jahr wieder immatrikuliert oder durch ein anderes ersetzt, so verfällt die Zulassungsbewilligung. \*
+
+<sup>5</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten, den eingetragenen Partner, eine einzelne Person innerhalb der Verwandtschaft in gerader Linie oder beim Bootsgewerbe mit Geschäftsübergabe. \*
+
+<sup>6</sup> Wird ein Halterwechsel gemäss Art. 97 Abs. 3 der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^6] nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, so ist diese zu entziehen.
+
+###### § 4 b) Ohne Standplatz
+
+<sup>1</sup> Immatrikulierte Ruderboote und nicht kennzeichnungspflichtige Schiffe dürfen auf dem Hallwilersee ohne besondere Bewilligung verkehren.
+
+<sup>2</sup> Schiffe mit Verbrennungsmotoren, die auf dem Hallwilersee keinen Standplatz haben, sind auf ihm nicht zugelassen. \*
+
+<sup>3</sup> Segelschiffe ohne Standplatz auf dem Hallwilersee dürfen auf diesem nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
+
+<sup>4</sup> Bei Segelregatten auf dem Hallwilersee wird die Zulassung für Segelschiffe ohne Standplatz auf dem See mit der nautischen Bewilligung erteilt. Diese Segelschiffe sind vom Veranstalter mit den vom Strassenverkehrsamt abgegebenen Vignetten zu kennzeichnen.
+
+###### § 5 Beschränkung der Schiffsgrösse
+
+<sup>1</sup> Die in § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt enthaltenen Höchstmasse gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und für Forschungszwecke, schwimmende Geräte für Arbeiten auf dem Wasser, Weidlinge sowie für Übersetzboote der Pontonier- und Wasserfahrvereine auf Flüssen.
+
+<sup>2</sup> Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die Berufsfischer Ausnahmen von den gesetzlichen Höchstmassen bewilligen.
+
+###### § 6 Fährbetrieb a) Bewilligungspflicht
+
+<sup>1</sup> Bau und Betrieb einer Fähre bedürfen der Bewilligung des Departements Bau, Verkehr und Umwelt. \*
+
+<sup>2</sup> Die Ufergemeinden sind vor dem Entscheid anzuhören.
+
+###### § 7 b) Voraussetzungen, Bedingungen und Auflagen
+
+<sup>1</sup> Die Bewilligung wird erteilt, wenn
+
+- a) ein genügendes Bedürfnis besteht;
+- b) der Inhaber des Fährbetriebes für einen einwandfreien Betrieb die erforderliche Gewähr bietet;
+- c) die Fährleute geeignet sind;
+- d) die Betriebssicherheit des Fährbetriebes gewährleistet ist.
+
+<sup>2</sup> Mit der Bewilligung können Bedingungen und Auflagen, insbesondere betreffend Bau und Ausrüstung der Fähre sowie der Landungsanlagen, des Unterhaltes und der Kontrolle, verbunden werden.
+
+###### § 8 Flosse
+
+<sup>1</sup> Das Fahren mit Flossen sowie deren vorübergehendes Stationieren und Verankern bedarf gemäss Art. 73 der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^7] einer Bewilligung des Strassenverkehrsamtes.
+
+<sup>2</sup> Mit der Bewilligung können Bedingungen und Auflagen, insbesondere betreffend Bau und Ausrüstung, Haftpflichtversicherung, Rettungsmaterial und Stationieren, verbunden werden.
+
+###### § 9 \* Schiffe mit besonderen Antriebsanlagen oder Bauarten
+
+<sup>1</sup> Beim Auftreten von Schiffen mit bisher in der Kleinschifffahrt nicht üblichen oder neuen Antriebsanlagen oder Bauarten trifft das Departement Volkswirtschaft und Inneres vorläufige Anordnungen.
+
+# 3. Beschränkungen der Schifffahrt
+
+###### § 10 Allgemeines Fahrverbot, Verbot für Schiffe mit Maschinenantrieb und Segelschiffe
+
+<sup>1</sup> Das Fahren mit Schiffen und Schwimmkörpern jeder Art ist verboten:
+
+- a) auf dem Hallwilersee:
+  -  in der Naturschutzzone Boniswiler-Moos, begrenzt durch die Bojenfelder Alliswil – Südspitze Risle-Wald, und in der Naturschutzzone Erlenhölzli, begrenzt durch Teufenbach – Moos, bis zu einer dem Schilfgürtel vorgelagerten Zone von 50 m;
+  -  auf dem öffentlichen Badeanlagen vorgelagerten Wasserstreifen von 150 m, ausgenommen sind Badegeräte;
+- b) auf dem Aabach im Bereich des Wassergrabens um das Schloss Hallwil;
+- c) auf dem Flachsee Unterlunkhofen;
+- d) auf der Reuss zwischen der Kantonsgrenze Jonen und der Einmündung des Unterwasserkanals des Kraftwerkes Bremgarten-Bruggmühle vom 1. November bis 15. März, eingeschlossen die westlich des Flachsees verlaufende, rund 25 m breite Fahrrinne;
+- e) auf den Altläufen der Reuss;
+- f) auf den Moorseen;
+- g) \* auf dem Egelsee;
+- h) 300 m oberhalb und 100 m unterhalb von Kraftwerken und Stauwehren, ausgenommen für Schiffe zum Übersetzen bei Kahnrampen und zum Schleusen.
+
+<sup>2</sup> Der Verkehr von Schiffen mit Maschinenantrieb ist untersagt:
+
+- a) auf der Reuss;
+- b) auf dem Aabach.
+
+<sup>3</sup> Der Klingnauer Stausee darf mit Segelschiffen nicht befahren werden.
+
+<sup>4</sup> Vorbehalten bleiben dringende Fahrten für:
+
+- a) den Unterhalt der Gewässer und die Aufsicht;
+- b) \* Forschungszwecke mit besonderer Bewilligung des Strassenverkehrsamtes nach Anhörung der Sektion Natur und Landschaft des Departements Bau, Verkehr und Umwelt;
+- c) die Fischereibewirtschaftung mit besonderer Bewilligung des Strassenverkehrsamtes nach Anhörung des kantonalen Fischereiaufsehers;
+- d) den Rettungsdienst sowie Übungen im Rahmen der Hochwasseralarmorganisation;
+- e) militärische Übungen.
+
+###### § 10<sup>bis</sup> \* Abstand von Uferröhrichten
+
+<sup>1</sup> Vom 1. März bis zum 31. August haben Schiffsführer gegenüber Uferröhrichten einen Abstand von mindestens 10 m einzuhalten.
+
+###### § 11 Einsetzen und Verwenden von Segelbrettern
+
+<sup>1</sup> Auf dem Hallwilersee dürfen Segelbretter in Naturschutz-, Schilf- und Seerosengebieten sowie in öffentlichen Badeanlagen gemäss Anhang nicht eingesetzt und an Land gebracht werden.
+
+<sup>2</sup> Die Verwendung von Segelbrettern ist verboten:
+
+- a) bei Nacht;
+- b) auf dem Hallwilersee im Umkreis von 150 m um die Landungsanlagen der Schifffahrtsgesellschaft, wenn deren Fahrgastschiffe anlegen und auslaufen;
+- c) auf dem Klingnauer Stausee.
+
+###### § 11<sup>bis</sup> \* Verwendung von Drachensegelbrettern
+
+<sup>1</sup> Die Verwendung von Drachensegelbrettern ist auf allen Gewässern verboten.
+
+###### § 12 Verwendung von Wellenbrettern und ähnlichen Geräten
+
+<sup>1</sup> Das Verwenden von Wellenbrettern, Wasserdrachen und ähnlichen Geräten von Zugschiffen aus ist verboten.
+
+<sup>2</sup> Auf fliessenden Gewässern ist die Verwendung von Wellenbrettern, die ortsfest angebracht sind, gestattet. Sie sind nach der Benützung einzuziehen. \*
+
+###### § 13 Verwendung von Modellschiffen und Modellflugzeugen
+
+<sup>1</sup> Im Rahmen des Gemeingebrauchs ist die Verwendung von Modellschiffen gestattet.
+
+<sup>2</sup> Nicht gestattet ist der rennmässige Betrieb mit Modellschiffen sowie die Verwendung von Modellflugzeugen auf und über dem Wasser.
+
+###### § 14 Höchstgeschwindigkeit
+
+<sup>1</sup> Die Höchstgeschwindigkeit für Schiffe mit Maschinenantrieb beträgt, unter Vorbehalt der besonderen bundesrechtlichen Vorschriften für die Häfen und Uferzonen, 20 km/h und auf Stauseen 10 km/h.
+
+<sup>2</sup> Auf fliessenden Gewässern ist die Höchstgeschwindigkeit gegenüber dem Ufer massgebend.
+
+###### § 15 Wassern und Anlegen auf der Reuss im Bereich des Flachsees
+
+<sup>1</sup> Das Wassern von Schiffen auf der Reuss zwischen der Brücke Rottenschwil und den Geisshöfen ist nur von den militärischen Aufrüstplätzen linksufrig der Reuss aus gestattet.
+
+<sup>2</sup> Das Anlegen von Schiffen ist nur an Bootsstegen und den dafür vorgesehenen Stellen mit Anbindevorrichtung gestattet.
+
+###### § 16 Veröffentlichung von Verkehrsbeschränkungen
+
+<sup>1</sup> Verkehrsbeschränkungen sind im Amtsblatt des Kantons Aargau zu veröffentlichen, wenn sie länger als 30 Tage dauern sollen.
+
+<sup>2</sup> Gegen Verkehrsbeschränkungen kann innert 30 Tagen seit der Veröffentlichung Einsprache erhoben werden. Gegen Einspracheentscheide kann innert 30 Tagen beim Regierungsrat Beschwerde geführt werden. \*
+
+<sup>3</sup> Die Kosten für die Signalisation und die Veröffentlichung wegen Bauarbeiten oder Bauten werden den Verursachern in Rechnung gestellt.
+
+# 4. Sturmwarn- und Rettungsdienst auf dem Hallwilersee
+
+###### § 17 Sturmwarndienst auf dem Hallwilersee
+
+<sup>1</sup> Der Kanton richtet auf dem Hallwilersee einen Sturmwarndienst ein. Die Sturmwarnleuchte befindet sich beim Zopf in Meisterschwanden.
+
+<sup>2</sup> Bei Sturmwarnung mit rund 90 Intervallen pro Minute haben die Schiffsführer und die Insassen der Schiffe die erforderlichen Sicherheitsmassnahmen zu treffen. Die nicht kennzeichnungspflichtigen Schiffe, wie Paddelboote, Kajaks, Windsurfer, Strand- und ähnliche kleine Vergnügungsboote, und Ruderboote haben unverzüglich die nächsten windgeschützten Anlegestellen anzulaufen.
+
+###### § 18 Rettungsdienst auf dem Hallwilersee
+
+<sup>1</sup> Auf dem Hallwilersee wird der Rettungsdienst vom 1. Mai bis 30. September durch private Institutionen aufrechterhalten. Das Strassenverkehrsamt kann Beginn und Ende der Einsatzdauer abweichend festlegen, wenn die Verhältnisse es erfordern. \*
+
+<sup>2</sup> Dem Rettungsdienst obliegen:
+
+- a) die Überwachung des Sees bei Sturmwarnung;
+- b) die Hilfeleistung auf dem See gegenüber Personen, die in Not geraten sind, sowie bei Unfällen jeder Art;
+- c) die sofortige Benachrichtigung der Polizei, wenn Personen ertrunken sind;
+- d) die Unterstützung der Polizei bei Suchaktionen;
+- e) die Ausbildung der Rettungsmannschaften.
+
+<sup>3</sup> Der Regierungsrat setzt den jährlichen Kostenbeitrag des Kantons für den Rettungsdienst fest.
+
+###### § 19 Auferlegung der Rettungskosten
+
+<sup>1</sup> Aus Seenot geretteten Personen werden in der Regel keine Kosten auferlegt, sofern sie die Vorschriften über die Schifffahrt beachtet und den Anordnungen der Kantonspolizei und des Rettungsdienstes Folge geleistet haben. Vorbehalten bleibt die Auferlegung der Kosten bei schwierigen und Zeit raubenden Bergungseinsätzen.
+
+<sup>2</sup> Über die Auferlegung der Rettungskosten entscheidet das Strassenverkehrsamt auf Antrag des Rettungsdienstes oder der Kantonspolizei.
+
+# 5. Steuern
+
+###### § 20 Berechnungsgrundlagen
+
+<sup>1</sup> Als Motorenleistung gilt die an der Motorwelle gemessene Kraft des Motors, ausgedrückt in Kilowatt. Bei der Bestimmung der Motorenleistung sind in der Regel die Angaben der Herstellers massgebend.
+
+<sup>2</sup> Bruchteile bis 0,49 kW werden ab-, solche von 0,5 kW an aufgerundet.
+
+<sup>3</sup> Bei den Segelschiffen wird auf die im Schiffsausweis eingetragene Länge abgestellt.
+
+###### § 21 Fälligkeit der Steuern
+
+<sup>1</sup> Die Jahressteuer wird Ende März fällig. Die Zahlungsfrist beträgt 30 Tage.
+
+###### § 22 Verwirkung
+
+<sup>1</sup> Forderungen auf Nachzahlung oder Rückerstattung von Steuern sind verwirkt, wenn sie nicht innert 5 Jahren nach Eintritt der Fälligkeit geltend gemacht werden.
+
+###### § 23 Ermässigung
+
+<sup>1</sup> Gebrechlichen werden die Steuern ermässigt, wenn sie nicht in guten wirtschaftlichen Verhältnissen leben.
+
+# 6. Gebühren
+
+###### § 24 Praktische Prüfungen
+
+<sup>1</sup> Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgesetzt. Der Stundenansatz beträgt Fr. 125.–. \*
+
+<sup>2</sup> Das Strassenverkehrsamt setzt die Dauer der Schiffs- und Schiffsführerprüfungen fest.
+
+<sup>3</sup> Bei auswärtigen Prüfungen werden die Dienstkilometer und Zuschläge auf Prüfungsgebühren wie folgt berechnet: \*
+
+- a) Kilometerentschädigung
+- b) Zuschläge
+
+<sup>4</sup> Bei der Abnahme von mehreren Schiffen oder Schiffsprüfungen am gleichen Ort oder am gleichen Tag werden die Kilometerentschädigung und die Zuschläge gemäss Absatz 3 verursachergerecht verteilt. \*
+
+###### § 25 \* Theorieprüfungen
+
+<sup>1</sup> Für Theorieprüfungen sind folgende Gebühren zu entrichten:
+
+- a) Gruppenprüfung
+- b) Einzelprüfung nach dem Stundenansatz gemäss § 24 Abs. 1
+
+###### § 26 \* Fernbleiben von einer Prüfung
+
+<sup>1</sup> Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer Prüfung ist die Gebühr für die reservierte Zeit zu entrichten.
+
+###### § 27 \* Schiffsführerausweise
+
+<sup>1</sup> Die Gebühren für Schiffsführerausweise betragen:
+
+- a) \* Schiffsführerausweis
+- b) \* Duplikat, internationaler Schiffsführerausweis
+- c) \* Eintrag einer weiteren Kategorie in den Schiffsführerausweis, Umschreibung eines ausserkantonalen oder eidgenössischen Schiffsführerausweises, Namensänderung oder Einbürgerung
+- d) Eintragung von Adressänderungen und Auflagen
+
+###### § 28 \* Schiffsausweise
+
+<sup>1</sup> Die Gebühren für Schiffsausweise betragen:
+
+- a) \* Schiffsausweis für alle Kategorien
+- b) \* Duplikat, internationaler Schiffsausweis, Versicherungswechsel
+- c) \* Änderung des Schiffsausweises
+- d) \* Zulassungsbewilligung für Segelschiffe ohne Standplatz auf dem Hallwilersee mit Vignetten
+- e) \* Eintrag von Adressänderungen
+
+###### § 29 Bewilligungen
+
+<sup>1</sup> Für die folgenden Bewilligungen betragen die Gebühren:
+
+- a) \* Nautische Veranstaltungen
+- b) \* Ausnahmebewilligungen, Erstellen von Schiffsprüfberichten
+- c) Für die übrigen nicht ausdrücklich genannten Bewilligungen
+
+###### § 30 \* Rettungskosten
+
+<sup>1</sup> Die Kosten für Rettungseinsätze werden nach dem Aufwand berechnet. Der Stundenansatz beträgt Fr. 60.– pro Mann und Fr. 85.– für ein Rettungsboot mit Maschinenantrieb.
+
+###### § 31 Administrative Umtriebe \*
+
+<sup>1</sup> Für zusätzliche Umtriebe beim Bezug der Steuern und Gebühren, bei zeitaufwändigen Nachforschungen sowie beim Entzug und Einzug von Ausweisen betragen die Gebühren: \*
+
+- a) Entzug oder Androhung des Entzugs von Schiffsführer- und Schiffsausweisen
+- b) \* Auftrag an die Polizei zum Einzug von Ausweisen
+- c) \* Zeitaufwändige Nachforschungen, zusätzliche Umtriebe beim Bezug von Schiffssteuern, Gebühren und damit zusammenhängenden Auskunftserteilungen sowie die Zustellung von nicht abgeholten Postsendungen
+- d) \* …
+
+###### § 32 Erlass und Ermässigung
+
+<sup>1</sup> Die Prüfungsgebühren werden Gebrechlichen erlassen.
+
+<sup>2</sup> Die Gebühren für Bewilligungen, die entweder wegen Rückzug der Gesuche nicht erteilt werden oder verweigert werden müssen, werden ermässigt.
+
+<sup>3</sup> Das Strassenverkehrsamt kann in Härtefällen Gebühren erlassen oder ermässigen.
+
+# 7. Bezug der Steuern und Gebühren
+
+###### § 33 Steuerpflicht
+
+<sup>1</sup> Die Steuerpflicht beginnt mit der Zuteilung der aargauischen Kennzeichen oder in dem Zeitpunkt, in dem ein Schiff mit aargauischen Kennzeichen hätte versehen werden müssen.
+
+<sup>2</sup> Für die Rheinschiffe, die im eidgenössischen Schiffsregister eingetragen sind, beginnt die Steuerpflicht mit der Registrierung im Schiffsregisteramt oder im Zeitpunkt der Registrierungspflicht. \*
+
+<sup>3</sup> Wird ein Schiff ausser Verkehr und unter dem gleichen Kennzeichen ein neues Schiff in Verkehr gesetzt, so ist die Steuer für das Schiff mit dem höheren Steuertarif zu entrichten. \*
+
+###### § 34 Verrechnung
+
+<sup>1</sup> Beim Wechsel des Schiffes oder der Kennzeichen werden dem gleichen Halter die bezahlten und nicht verfallenen Steuern angerechnet.
+
+<sup>2</sup> Beim Halterwechsel erfolgt eine Verrechnung nur mit schriftlicher Zustimmung des bisherigen Halters.
+
+###### § 35 Bezug
+
+<sup>1</sup> Die Steuern und Gebühren können durch Vorauszahlung, Barzahlung oder durch Zustellung einer Rechnung oder Nachnahme erhoben werden. Bei Nachnahmezustellung werden die Postspesen in Rechnung gestellt.
+
+<sup>2</sup> Bei der Berechnung der Steuern und Gebühren werden Bruchteile von Franken auf- oder abgerundet.
+
+###### § 36 Rückerstattung, Gutschrift
+
+<sup>1</sup> Bezahlte und nicht verfallene Steuern werden bei Rückgabe des Schiffsausweises zurückerstattet oder gutgeschrieben. Gutschriften sind auf Verlangen zurückzuerstatten.
+
+<sup>2</sup> Gutschriften werden bei einer Mutation verrechnet.
+
+<sup>3</sup> Die Rückerstattung der Hälfte der Steuer oder die Gutschrift erfolgt dann, wenn der Schiffsausweis spätestens am ersten Arbeitstag im Monat August hinterlegt oder der Post übergeben wird.
+
+<sup>4</sup> Vom Rückerstattungsbetrag werden die Postspesen abgezogen.
+
+# 8. Verschiedene Vorschriften
+
+###### § 37 Bewilligte Standplätze
+
+<sup>1</sup> Als Standplätze gelten:
+
+- a) bewilligte Liegeplätze auf den öffentlichen Gewässern;
+- b) bewilligte Land-Liegeplätze auf Uferparzellen; vorbehalten bleibt § 5 Abs. 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt.
+
+###### § 38 Schleppangelfischerei auf dem Hallwilersee
+
+<sup>1</sup> Schiffe mit Maschinenantrieb, auf denen die Schleppangelfischerei ausgeübt wird, dürfen gestützt auf Art. 53 Abs. 1 lit. a der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^8] auch in der inneren Uferzone von 150 m verkehren.
+
+###### § 39 Ausnahme vom Nachtfahrverbot auf dem Hallwilersee
+
+<sup>1</sup> Für Berufsfischer auf dem Hallwilersee gilt im Berufseinsatz das Nachtfahrverbot gemäss § 7 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt nicht.
+
+###### § 40 Anforderungen an Fahr- und Segelschulen
+
+<sup>1</sup> Die Bewilligung für die Eröffnung einer Fahr- oder Segelschule jeder Art wird erteilt, wenn der Inhaber:
+
+- a) das 20. Altersjahr vollendet hat;
+- b) nach seinem bisherigen Verhalten für eine einwandfreie Berufsausübung Gewähr bietet;
+- c) \* sich über die notwendigen fachlichen, methodischen und pädagogischen Voraussetzungen ausweist.
+
+<sup>2</sup> Die Voraussetzungen gemäss Absatz 1 gelten auch für Angestellte einer Fahr- oder Segelschule.
+
+<sup>3</sup> In der Fahr- oder Segelschule muss eine vollständige theoretische und praktische Ausbildung nach pädagogischen und methodischen Grundsätzen geboten werden.
+
+<sup>4</sup> Die Bewilligung nach Absatz 1 ist nach erfolgloser Verwarnung zu entziehen, wenn Missstände vorliegen, die eine zweckmässige Ausbildung oder eine einwandfreie Geschäftsführung in Frage stellen.
+
+###### § 41 \* Zuständigkeit a) Strassenverkehrsamt
+
+<sup>1</sup> Dem Strassenverkehrsamt obliegen:
+
+- a) die Zulassung von Schiffsführern und Schiffen zum Verkehr sowie der Entzug von Schiffsführer- und Schiffsausweisen,
+- b) der Bezug von Steuern und Gebühren,
+- c) die Ermässigung der Steuern,
+- d) die Koordination des Rettungsdienstes auf dem Hallwilersee mit den Ufergemeinden und den am Rettungsdienst beteiligten privaten Institutionen.
+
+###### § 42 b) Polizeikommando
+
+<sup>1</sup> Dem Polizeikommando obliegt die Aufsicht über den Wasserverkehr.
+
+<sup>2</sup> Für den Hallwilersee ist ausschliesslich die Verkehrspolizei zuständig.
+
+###### § 43 \* c) Departement Bau, Verkehr und Umwelt
+
+<sup>1</sup> Das Departement Bau, Verkehr und Umwelt ist zuständig für:
+
+- a) die Stationierung von Schiffen und die Bewilligung von Standplätzen auf öffentlichen Gewässern,
+- b) die Erteilung von Bewilligungen für nautische Veranstaltungen,
+- c) den Erlass von Verkehrsbeschränkungen,
+- d) die Signalisation mit Unterhalt der Sturmwarnleuchten,
+- e) den Bezug der entsprechenden Gebühren.
+
+# 9. Übergangs- und Schlussbestimmungen
+
+###### § 44 Übergangsrecht
+
+<sup>1</sup> Die altrechtlichen kantonalen Schiffsausweise sind bis zum Austausch gültig. Sie sind auf Aufforderung hin auszutauschen. Gleichzeitig erfolgt die Zuteilung der Kennzeichen nach § 2.
+
+<sup>2</sup> Muss einem im Verkehr stehenden Schiff ein neues Kennzeichen gemäss § 2 zugeteilt werden, so wird der Schiffsausweis kostenlos ausgestellt.
+
+<sup>3</sup> Die Schiffssteuer für das Jahr 1981 wird nach abgeschlossener Datenerfassung eingefordert.
+
+###### § 45 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es sind aufgehoben:
+
+- a) die Verordnung über den Betrieb öffentlicher Fähren vom 8. Mai 1931[^9];
+- b) die Verordnung über die Regelung des Schiffsverkehrs auf dem Hallwilersee vom 14. April 1964[^10];
+- c) § 4 Abs. 2 der Verordnung über den Schutz der Reuss und ihrer Ufer vom 17. März 1966[^11];
+- d) § 3 der Verordnung über den vorsorglichen Schutz des Flachsees Unterlunkhofen vom 5. April 1976[^12];
+- e) die Verordnung über die Gebühren in der Schifffahrt vom 31. März 1980[^13].
+
+###### § 46 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am 1. April 1981 in Kraft.
+
+Aarau, den 26. Januar 1981
+
+Regierungsrat Aargau
+
+Landammann
+
+Huber
+
+Staatsschreiber
+
+Sieber
+
+Bd. 10 S. 321
+
+# Anhänge
+
+- [Anhang 997.111: Anhang Verordnung über die Schifffahrt](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3729)
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 26.01.1981 | 01.04.1981 | Erlass | Erstfassung | Bd. 10 S. 321 |
+| 12.03.1984 | 01.04.1984 | § 4 Abs. 2 | geändert | Bd. 11 S. 162 |
+| 12.03.1984 | 01.04.1984 | § 18 Abs. 1 | geändert | Bd. 11 S. 162 |
+| 16.10.1989 | 01.12.1989 | § 3 Abs. 4 | geändert | Bd. 13 S. 101 |
+| 16.10.1989 | 01.12.1989 | § 31 Abs. 1, lit. d) | aufgehoben | Bd. 13 S. 101 |
+| 18.05.1992 | 01.07.1992 | § 10 Abs. 1, lit. g) | geändert | Bd. 14 S. 73 |
+| 18.05.1992 | 01.07.1992 | § 10<sup>bis</sup> | eingefügt | Bd. 14 S. 73 |
+| 18.05.1992 | 01.07.1992 | § 12 Abs. 2 | geändert | Bd. 14 S. 73 |
+| 18.05.1992 | 01.07.1992 | § 27 | totalrevidiert | Bd. 14 S. 73 |
+| 18.05.1992 | 01.07.1992 | § 28 | totalrevidiert | Bd. 14 S. 73 |
+| 18.05.1992 | 01.07.1992 | § 33 Abs. 2 | geändert | Bd. 14 S. 73 |
+| 18.05.1992 | 01.07.1992 | § 33 Abs. 3 | eingefügt | Bd. 14 S. 73 |
+| 14.02.1996 | 01.05.1996 | § 1 | Titel geändert | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 1 Abs. 3 | eingefügt | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 26 | totalrevidiert | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 27 Abs. 1, lit. a) | geändert | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 28 Abs. 1, lit. a) | geändert | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 29 Abs. 1, lit. a) | geändert | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 29 Abs. 1, lit. b) | geändert | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 30 | totalrevidiert | 1996 S. 64 |
+| 14.02.1996 | 01.05.1996 | § 40 Abs. 1, lit. c) | geändert | 1996 S. 64 |
+| 20.02.2002 | 01.04.2002 | § 2 Abs. 1, lit. a), 1. | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 2 Abs. 1, lit. a), 5. | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 3 Abs. 1 | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 11<sup>bis</sup> | eingefügt | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 24 Abs. 1 | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 24 Abs. 3 | eingefügt | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 24 Abs. 4 | eingefügt | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 25 | totalrevidiert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 27 Abs. 1, lit. b) | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 27 Abs. 1, lit. c) | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 28 Abs. 1, lit. b) | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 28 Abs. 1, lit. c) | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 28 Abs. 1, lit. d) | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 28 Abs. 1, lit. e) | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 31 | Titel geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 31 Abs. 1 | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 31 Abs. 1, lit. b) | geändert | 2002 S. 72 |
+| 20.02.2002 | 01.04.2002 | § 31 Abs. 1, lit. c) | geändert | 2002 S. 72 |
+| 10.08.2005 | 01.09.2005 | § 9 | totalrevidiert | 2005 S. 465 |
+| 10.08.2005 | 01.09.2005 | § 10 Abs. 4, lit. b) | geändert | 2005 S. 465 |
+| 22.11.2006 | 01.01.2007 | § 3 Abs. 5 | geändert | 2006 S. 312 |
+| 22.11.2006 | 01.01.2007 | § 6 Abs. 1 | geändert | 2006 S. 312 |
+| 22.11.2006 | 01.01.2007 | § 41 | totalrevidiert | 2006 S. 312 |
+| 22.11.2006 | 01.01.2007 | § 43 | totalrevidiert | 2006 S. 312 |
+| 21.05.2008 | 01.01.2009 | § 16 Abs. 2 | geändert | 2008 S. 476 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.01.1981 | 01.04.1981 | Erstfassung | Bd. 10 S. 321 |
+| § 1 | 14.02.1996 | 01.05.1996 | Titel geändert | 1996 S. 64 |
+| § 1 Abs. 3 | 14.02.1996 | 01.05.1996 | eingefügt | 1996 S. 64 |
+| § 2 Abs. 1, lit. a), 1. | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 2 Abs. 1, lit. a), 5. | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 3 Abs. 1 | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 3 Abs. 4 | 16.10.1989 | 01.12.1989 | geändert | Bd. 13 S. 101 |
+| § 3 Abs. 5 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 312 |
+| § 4 Abs. 2 | 12.03.1984 | 01.04.1984 | geändert | Bd. 11 S. 162 |
+| § 6 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 312 |
+| § 9 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 465 |
+| § 10 Abs. 1, lit. g) | 18.05.1992 | 01.07.1992 | geändert | Bd. 14 S. 73 |
+| § 10 Abs. 4, lit. b) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 465 |
+| § 10<sup>bis</sup> | 18.05.1992 | 01.07.1992 | eingefügt | Bd. 14 S. 73 |
+| § 11<sup>bis</sup> | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
+| § 12 Abs. 2 | 18.05.1992 | 01.07.1992 | geändert | Bd. 14 S. 73 |
+| § 16 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 476 |
+| § 18 Abs. 1 | 12.03.1984 | 01.04.1984 | geändert | Bd. 11 S. 162 |
+| § 24 Abs. 1 | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 24 Abs. 3 | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
+| § 24 Abs. 4 | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
+| § 25 | 20.02.2002 | 01.04.2002 | totalrevidiert | 2002 S. 72 |
+| § 26 | 14.02.1996 | 01.05.1996 | totalrevidiert | 1996 S. 64 |
+| § 27 | 18.05.1992 | 01.07.1992 | totalrevidiert | Bd. 14 S. 73 |
+| § 27 Abs. 1, lit. a) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
+| § 27 Abs. 1, lit. b) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 27 Abs. 1, lit. c) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 28 | 18.05.1992 | 01.07.1992 | totalrevidiert | Bd. 14 S. 73 |
+| § 28 Abs. 1, lit. a) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
+| § 28 Abs. 1, lit. b) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 28 Abs. 1, lit. c) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 28 Abs. 1, lit. d) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 28 Abs. 1, lit. e) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 29 Abs. 1, lit. a) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
+| § 29 Abs. 1, lit. b) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
+| § 30 | 14.02.1996 | 01.05.1996 | totalrevidiert | 1996 S. 64 |
+| § 31 | 20.02.2002 | 01.04.2002 | Titel geändert | 2002 S. 72 |
+| § 31 Abs. 1 | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 31 Abs. 1, lit. b) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 31 Abs. 1, lit. c) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 31 Abs. 1, lit. d) | 16.10.1989 | 01.12.1989 | aufgehoben | Bd. 13 S. 101 |
+| § 33 Abs. 2 | 18.05.1992 | 01.07.1992 | geändert | Bd. 14 S. 73 |
+| § 33 Abs. 3 | 18.05.1992 | 01.07.1992 | eingefügt | Bd. 14 S. 73 |
+| § 40 Abs. 1, lit. c) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
+| § 41 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 312 |
+| § 43 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 312 |
+
+[^1]: SAR 997.100
+[^2]: AGS Bd. 4 S. 173; aufgehoben (AGS 2008 S. 222)
+[^3]: SAR 661.100
+[^4]: SR 747.201
+[^5]: SAR 997.100
+[^6]: SR 747.201.1
+[^7]: SR 747.201.1
+[^8]: SR 747.201.1
+[^9]: AGS Bd. 2 S. 437
+[^10]: AGS Bd. 6 S. 77
+[^11]: SAR 761.520
+[^12]: AGS Bd. 9 S. 300
+[^13]: AGS Bd. 10 S. 136
