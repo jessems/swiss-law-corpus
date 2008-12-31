@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/76482/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/76486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -126,42 +126,18 @@ a) übt die Oberaufsicht aus;
 b) genehmigt die Wahl des Leiters.
 
 3. Datenschutz
-Bearbeitung von Personendaten
 Art. 8.13
-1 Die Organe der Staatsverwaltung bearbeiten Personendaten, soweit dies für
-die Erfüllung ihrer Aufgaben notwendig ist.
-Bekanntgabe von Personendaten
 Art. 9.14
-1
-Die Bekanntgabe von Personendaten durch Organe der Staatsverwaltung ist
-zu beschränken. Sie kann aus wichtigen öffentlichen oder aus schutzwürdigen
-privaten Interessen zugelassen, mit Auflagen verbunden oder verweigert
-werden.
-Rechte der betroffenen Person
-Art. 10. 15
-
-1 Das Organ, das die Datensammlung führt, erteilt der betroffenen Person auf
-
-Gesuch Auskunft, welche Personendaten über sie bearbeitet werden. Es
-gewährt ihr Einsicht in die Personendaten.
-2
-Auskunft und Einsicht werden eingeschränkt oder verweigert, soweit
-öffentliche oder schutzwürdige private Interessen überwiegen.
-3
-Die betroffene Person kann verlangen, dass unrichtige Daten berichtigt oder
-durch eine kurze Gegendarstellung ergänzt werden.
-
-Aufsicht
-Art. 11. 16
-1 Die Regierung bezeichnet ein Kontrollorgan, das für die Einhaltung des
-Datenschutzes sorgt.
+Art. 10.15
+Art. 11.16
 
 II. Organisation und Zuständigkeit von Regierung und Verwaltung
 1. Regierung
 Grundsatz
 Art. 12.
-1
-Die Regierung ist Kollegialbehörde.
+
+1 Die Regierung ist Kollegialbehörde.
+
 Bestand
 Art. 13.
 1 Der Regierung gehören die Regierungsräte und mit beratender Stimme der
@@ -176,11 +152,11 @@ Stellvertreter die weiteren Regierungsräte in der Reihenfolge ihrer erstmaligen
 Wahl. Bei gleichzeitiger Wahl ist das höhere Lebensalter massgebend.
 Regierungsrat
 Art. 15.
-1
-Der Regierungsrat ist Vorsteher eines Departementes.
+1 Der Regierungsrat ist Vorsteher eines Departementes.
 Befugnisse
 Art. 16.18
-1 Die Regierung:
+1
+Die Regierung:
 a) ...;
 b) leitet die Staatsverwaltung;
 c) stellt die Führung in ausserordentlichen Lagen sicher;
@@ -193,37 +169,33 @@ nichtstaatlichen Einrichtungen,
 h) erfüllt weitere ihr durch Gesetz übertragene Aufgaben.
 Planung und Steuerung der Staatstätigkeit
 Art. 16a.19
-1
-Die Regierung plant und steuert die Staatstätigkeit.
+1 Die Regierung plant und steuert die Staatstätigkeit.
 2
 Sie überwacht die Erfüllung der Staatsaufgaben.
 Regierungsprogramm
 a) Erstellung
 Art. 16b.20
-1 Die Regierung beschliesst bis Ende des ersten Jahres der Amtsdauer das
+1
+Die Regierung beschliesst bis Ende des ersten Jahres der Amtsdauer das
 Regierungsprogramm, das während vier Jahren gilt.
-2
-Das Regierungsprogramm enthält:
+2 Das Regierungsprogramm enthält:
 a) Schwerpunktziele staatlichen Handelns;
 b) geplante Massnahmen zur Erreichung der Ziele.
-3
-Der Kantonsrat nimmt vom Regierungsprogramm Kenntnis.
+3 Der Kantonsrat nimmt vom Regierungsprogramm Kenntnis.
 b) Einbezug der Gemeinden
 Art. 16c.21
 1
 Die Regierung gibt vor ihrer Beschlussfassung den Gemeinden Gelegenheit
 zur Stellungnahme, soweit sich das Regierungsprogramm auf Staatsaufgaben
 bezieht, die von Kanton und Gemeinden gemeinsam erfüllt werden oder wenn
-
 wesentliche Interessen der Gemeinden betroffen sind.
-
 Aufgaben- und Finanzplan
 a) Zuständigkeit
 Art. 16d.22
-1 Die Regierung erstellt jährlich den Aufgaben- und Finanzplan für die drei
+1
+Die Regierung erstellt jährlich den Aufgaben- und Finanzplan für die drei
 dem Voranschlag folgenden Kalenderjahre.
-2
-Der Kantonsrat genehmigt den Aufgaben- und Finanzplan.
+2 Der Kantonsrat genehmigt den Aufgaben- und Finanzplan.
 b) Inhalt
 Art. 16e.23
 1
@@ -234,6 +206,7 @@ b) für die Umsetzung des Regierungsprogramms:
 1. die zur Erreichung der Ziele geplanten Massnahmen;
 2. die Folgen für laufende Rechnung und Investitionsrechnung;
 3. Messgrössen für die Erfolgskontrolle der Zielerreichung;
+
 c) die Gesetzesvorhaben und ihre Folgen für die laufende Rechnung und die
 Investitionsrechnung;
 d) die Vorhaben von grosser finanzieller Tragweite und ihre Folgen für die laufende
@@ -251,7 +224,8 @@ c) der Umsetzung der Gesetzesvorhaben;
 d) der Umsetzung der Vorhaben von grosser finanzieller Tragweite.
 b) Departementscontrolling
 Art. 16g.25
-1 Departemente und Staatskanzlei überprüfen nach den Weisungen der
+1
+Departemente und Staatskanzlei überprüfen nach den Weisungen der
 Regierung, ob die Staatsaufgaben:
 a) notwendig und finanzierbar sind;
 b) wirtschaftlich und wirksam erfüllt werden.
@@ -263,15 +237,15 @@ Departemente und Staatskanzlei berichten der Regierung über die
 Ergebnisse.
 Zusammenwirken mit dem Bund
 Art. 17.26
-1
-Die Regierung vertritt den Kanton gegenüber dem Bund, soweit nicht der
+1 Die Regierung vertritt den Kanton gegenüber dem Bund, soweit nicht der
 Kantonsrat ausschliesslich zuständig ist.
 2
 Sie kann mit dem Bund ein- oder mehrjährige Programmvereinbarungen
 abschliessen oder diese Kompetenz an das zuständige Departement
 übertragen. Sie informiert den Kantonsrat periodisch über den Abschluss von
 Programmvereinbarungen und über deren Umsetzung.
-3 In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar
+3
+In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar
 mit Bundesstellen.
 Zusammenwirken mit andern Kantonen und dem Ausland
 Art. 18.27
@@ -285,19 +259,16 @@ c) über die Gewährung von Gegenrecht;
 d) über die Benützung staatlicher Einrichtungen durch Personen mit
 Wohnsitz oder Sitz ausserhalb des Kantons. Vorbehalten bleiben die
 Finanzbefugnisse des Kantonsrates.
-3
-In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar
+3 In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar
 mit Stellen anderer Kantone und des Auslandes.
 Zusammenwirken mit Gemeinden
 Art. 19.
 1
 Die Regierung vertritt den Kanton gegenüber Gemeinden, soweit nicht nach
-
 Gesetz die Departemente oder andere Dienststellen zuständig sind.
 2
 In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar
 mit den Gemeinden.
-
 Staatssekretär
 Art. 20.28
 1
@@ -313,6 +284,7 @@ d) leitet die Staatskanzlei.
 Die Regierung regelt die Stellvertretung.
 
 2. Departemente
+
 Gliederung
 a) Linienorganisation
 Art. 21.
@@ -328,8 +300,7 @@ Art. 22.
 1
 Dem Departement ist als zentrale Stabsstelle das Generalsekretariat
 beigegeben.
-2
-Die Regierung kann der Linienorganisation Stabsstellen beigeben. Diese
+2 Die Regierung kann der Linienorganisation Stabsstellen beigeben. Diese
 können in Dienste gegliedert werden.
 Befugnisse
 Art. 23.
@@ -354,12 +325,12 @@ Departement. Dieses handelt, wenn das zuständige Departement oder sein
 Vorsteher befangen erscheint.
 Weitere Dienststellen
 Art. 26.
-1 Für die weiteren Dienststellen handeln ihre Leiter.
+1
+Für die weiteren Dienststellen handeln ihre Leiter.
 2 Die vorgesetzte Dienststelle ordnet die Stellvertretung.
 Delegation
 Art. 27.
-1
-Die Regierung kann durch Verordnung Beamte und Angestellte
+1 Die Regierung kann durch Verordnung Beamte und Angestellte
 ermächtigen, in besonders bezeichneten Angelegenheiten im Namen des
 Departementes oder für eine andere Dienststelle zu handeln.
 Generalsekretär
@@ -370,14 +341,12 @@ a) leitet das Generalsekretariat;
 b) ist für den Geschäftsverkehr des Departementes verantwortlich;
 c) sorgt für den Personaldienst des Departementes;
 d) leitet die Erstellung des Voranschlags des Departementes;
-
 e) stellt das Departementscontrolling sicher;
 f) sorgt für die Öffentlichkeitsarbeit;
 g) erfüllt weitere ihm vom Departementsvorsteher übertragene Aufgaben.
 2
 Er vertritt den Departementsvorsteher, soweit die Gesetzgebung nichts
 anderes vorsieht.
-
 Projektorganisation
 Art. 29.
 1
@@ -385,24 +354,30 @@ Die Regierung kann abweichend von der ordentlichen Organisation der
 Staatsverwaltung projektbezogene Organisationsformen festlegen.
 Amtsnotariat
 Art. 30. 31
-1 Das Amtsnotariat erfüllt die ihm durch die Gesetzgebung übertragenen
+1
+Das Amtsnotariat erfüllt die ihm durch die Gesetzgebung übertragenen
 Aufgaben.
-2
-Die Regierung legt durch Verordnung Notariatskreise fest.
-3 Sie setzt im Notariatskreis ein Amtsnotariat ein und bestimmt dessen Sitz.
+2 Die Regierung legt durch Verordnung Notariatskreise fest.
+3
+Sie setzt im Notariatskreis ein Amtsnotariat ein und bestimmt dessen Sitz.
+
 Sie kann Zweigstellen errichten.
+
 Art. 31. 32
 
 3. Zentrale Dienste
 Staatskanzlei
 a) Stellung
 Art. 32.33
-1 Die Staatskanzlei ist Stabsstelle von Regierung und Kantonsrat.
-2 Sie ist der Regierung, in Angelegenheiten des Kantonsrates dem Präsidium
+1
+Die Staatskanzlei ist Stabsstelle von Regierung und Kantonsrat.
+2
+Sie ist der Regierung, in Angelegenheiten des Kantonsrates dem Präsidium
 unterstellt.
 b) Aufgaben
 Art. 33.34
-1 Die Staatskanzlei unterstützt Regierung und Kantonsrat durch:
+1
+Die Staatskanzlei unterstützt Regierung und Kantonsrat durch:
 a) Vorbereitung der Sitzungen;
 b) Stellungnahmen zu Gesetzgebung und Verwaltungsorganisation sowie zu
 allgemeinen staatsrechtlichen, staatspolitischen und
@@ -427,8 +402,7 @@ a) der Staatssekretär als Präsident;
 b) die Generalsekretäre.
 2 Die Generalsekretäre-Konferenz bearbeitet Koordinationsfragen der
 Staatsverwaltung.
-3
-Die Staatskanzlei führt das Sekretariat.
+3 Die Staatskanzlei führt das Sekretariat.
 Art. 36.35
 Art. 37.36
 Art. 38.37
@@ -438,11 +412,7 @@ Art. 40.39
 1
 Der Dienst für politische Planung und Controlling ist das Fachorgan der
 Regierung für Planung und Steuerung der Staatstätigkeit.
-
-2
-
-Der Dienst für politische Planung und Controlling:
-
+2 Der Dienst für politische Planung und Controlling:
 a) erarbeitet gemeinsam mit den Departementen und der Staatskanzlei die Grundlagen
 für das Regierungsprogramm und dessen Umsetzung;
 b) erfüllt nach Weisung der Regierung Aufgaben des Regierungscontrollings;
@@ -457,6 +427,7 @@ Art. 41.40
 Art. 42.41
 
 IIbis. Finanzkontrolle42
+
 1. Stellung und Organisation43
 Stellung
 Art. 42a.44
@@ -469,27 +440,26 @@ b) die Regierung und die Departemente bei der Ausübung der Dienstaufsicht
 2
 Die Finanzkontrolle ist fachlich unabhängig und selbstständig. Sie ist in
 ihrer Prüfungstätigkeit ausschliesslich Verfassung und Gesetz verpflichtet.
-3 Die Finanzkontrolle ist administrativ dem Finanzdepartement zugeordnet.
+3
+Die Finanzkontrolle ist administrativ dem Finanzdepartement zugeordnet.
 Aufsichtsbereich
 Art. 42b.45
 1 Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich
 besonderer gesetzlicher Vorschriften:
 a) der Kantonsrat;
 b) die Staatsverwaltung;
+b bis) die kantonale Fachstelle für Datenschutz;
 c) die Gerichte und andere Justizbehörden;
-d) die selbstständigen öffentlich-rechtlichen Anstalten des Kantons.
-2
-Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo nach Gesetz
+d) die selbständigen öffentlich-rechtlichen Anstalten des Kantons.
+2 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo nach Gesetz
 oder Statuten eine eigene Revisionsstelle beauftragt ist. Sie stimmt ihre
 Tätigkeit mit anderen Organen ab, die Prüfungsaufgaben wahrnehmen.
-3
-Die Finanzkontrolle kann bei Organisationen und Personen, die
+3 Die Finanzkontrolle kann bei Organisationen und Personen, die
 Staatsbeiträge empfangen oder denen Staatsaufgaben übertragen sind, in
 Absprache mit dem zuständigen Departement Prüfungen durchführen.
 Geschäftsverkehr
 Art. 42c.46
-1
-Die Finanzkontrolle verkehrt direkt mit:
+1 Die Finanzkontrolle verkehrt direkt mit:
 a) den zuständigen Organen des Kantonsrates;
 b) der Regierung;
 c) den Gerichten;
@@ -497,8 +467,7 @@ d) den Stellen, die ihrer Aufsicht unterstehen.
 Wahl und Abwahl des Leiters
 Art. 42d.47
 1 Die Regierung wählt den Leiter der Finanzkontrolle.
-2
-Sie kann sein Dienstverhältnis bei Amtspflichtverletzung oder fachlichem
+2 Sie kann sein Dienstverhältnis bei Amtspflichtverletzung oder fachlichem
 Ungenügen auflösen.
 3 Wahl und Auflösung des Dienstverhältnisses bedürfen der Genehmigung
 durch das Präsidium des Kantonsrates.
@@ -509,12 +478,9 @@ beschlossenen Voranschlags das erforderliche Personal ein und erlässt die das
 Dienstverhältnis betreffenden Verfügungen.
 Beizug von Dritten
 Art. 42f.49
-
 1 Die Finanzkontrolle kann Sachverständige beiziehen, wenn die
-
 Aufgabenerfüllung besondere Fachkenntnisse erfordert oder mit dem
 ordentlichen Personal nicht gewährleistet werden kann.
-
 Finanzen
 Art. 42g.50
 1 Die Finanzkontrolle erstellt ihren Abschnitt des Voranschlags selbstständig.
@@ -526,15 +492,18 @@ Beachtung der allgemeinen Bestimmungen über den Finanzhaushalt.
 2. Prüfungsgrundsätze und Aufgaben51
 Prüfungsgrundsätze
 Art. 42h.52
-1 Die Finanzkontrolle übt ihre Tätigkeit nach den Bestimmungen dieses
+1
+Die Finanzkontrolle übt ihre Tätigkeit nach den Bestimmungen dieses
+
 Erlasses und nach anerkannten Grundsätzen aus.
-2
-Sie darf nicht mit Vollzugsaufgaben beauftragt werden.
+2 Sie darf nicht mit Vollzugsaufgaben beauftragt werden.
 3 Sie legt jährlich ein Prüfprogramm fest und bringt dieses der zuständigen
 Kommission des Kantonsrates und der Regierung zur Kenntnis.
+
 Inhalt der Finanzaufsicht
 Art. 42i.53
-1 Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der
+1
+Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der
 Ordnungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit und der
 Sparsamkeit.
 Allgemeine Aufgaben
@@ -554,14 +523,14 @@ Departemente können der Finanzkontrolle besondere Prüfungsaufträge
 erteilen und sie in Fragen der Finanzaufsicht als beratendes Organ beiziehen.
 2 Die Finanzkontrolle führt das Sekretariat der zuständigen Kommission des
 Kantonsrates.
-3 Sie kann von der Regierung und den Departementen beratend beigezogen
+3
+Sie kann von der Regierung und den Departementen beratend beigezogen
 werden:
 a) bei Fragen der Rechnungslegung und der Organisation des
 Rechnungswesens;
 b) bei der Einführung von Systemen des Personal- und Rechnungswesens;
 c) bei der Erarbeitung von Vorschriften über den Finanzhaushalt.
-4
-Sie kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen
+4 Sie kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen
 Prüfprogramms durch deren Erfüllung beeinträchtigt würde.
 
 3. Berichterstattung56
@@ -583,9 +552,7 @@ geboten erscheinen, informiert die Finanzkontrolle unverzüglich das
 vorgesetzte Organ der geprüften Dienststelle.
 4
 Bei der Erfüllung von besonderen Aufträgen nach Art. 42k dieses Erlasses
-
 erfolgt die Berichterstattung nur an die auftraggebende Stelle.
-
 b) zuhanden von Regierung und Kantonsrat
 Art. 42m.58
 1 Die Finanzkontrolle erstattet der zuständigen Kommission des Kantonsrates
@@ -601,13 +568,13 @@ Art. 42n.59
 1
 Bestehen Meinungsverschiedenheiten zwischen der Finanzkontrolle und
 dem zuständigen Departement, dem zuständigen Gericht oder der Leitung der
+
 zuständigen selbständigen öffentlich-rechtlichen Anstalt über festgestellte
 Mängel und deren Behebung, entscheidet die Regierung, das Präsidium des
 zuständigen obersten kantonalen Gerichtes oder das oberste Organ der
 selbständigen öffentlich-rechtlichen Anstalt über die notwendigen
 Massnahmen. Die Finanzkontrolle stellt Antrag.
-2
-Kommt auch zwischen der Regierung, dem Präsidium des zuständigen
+2 Kommt auch zwischen der Regierung, dem Präsidium des zuständigen
 obersten kantonalen Gerichtes oder dem obersten Organ der selbständigen
 öffentlich-rechtlichen Anstalt und der Finanzkontrolle keine Einigung
 zustande, teilt die Finanzkontrolle dies der zuständigen Kommission des
@@ -616,20 +583,24 @@ Kantonsrates mit.
 4. Einsichtsrechte und Mitwirkungspflicht60
 Datenzugriff
 Art. 42o.61
-1 Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der
+1
+Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der
 Finanzaufsicht unentbehrlichen Daten einschliesslich besonders geschützter
 Personendaten aus den Datensammlungen der Dienststellen einzusehen.
 Mitwirkungspflicht
 Art. 42p.62
-1 Wer der Aufsicht durch die Finanzkontrolle untersteht, unterstützt sie bei
+1
+Wer der Aufsicht durch die Finanzkontrolle untersteht, unterstützt sie bei
 der Durchführung ihrer Aufgaben. Insbesondere werden ihr auf Verlangen die
 notwendigen Unterlagen vorgelegt und die erforderlichen Auskünfte erteilt.
-2 Beschlüsse und Verfügungen des Kantonsrates, der Regierung, der Gerichte
+2
+Beschlüsse und Verfügungen des Kantonsrates, der Regierung, der Gerichte
 und der Dienststellen, die den Finanzhaushalt des Kantons betreffen, sind der
 Finanzkontrolle unaufgefordert zuzustellen.
 Anzeigepflicht
 Art. 42q.63
-1 Schwerwiegende Mängel und solche von wesentlicher finanzieller
+1
+Schwerwiegende Mängel und solche von wesentlicher finanzieller
 Bedeutung, die von den Dienststellen selbst festgestellt werden, sind der
 Finanzkontrolle unverzüglich zu melden.
 
@@ -637,8 +608,7 @@ III. Finanzhaushalt
 1. Haushaltsgrundsätze und Rechnungsführung
 Rechnungsführung
 Art. 43. 64
-1
-Die Rechnungen des Staates werden nach anerkannten Grundsätzen der
+1 Die Rechnungen des Staates werden nach anerkannten Grundsätzen der
 Rechnungsführung erstellt.
 2 Sie geben über die wesentlichen Rechnungsbestandteile und -vorgänge
 klaren, vollständigen und wahrheitsgetreuen Aufschluss. Die Verrechnung
@@ -648,11 +618,9 @@ Gemeinwesen vergleichbar sein.
 Bestandesrechnung
 a) Inhalt
 Art. 44. 65
-1
-Die Bestandesrechnung enthält die Vermögenswerte und die
+1 Die Bestandesrechnung enthält die Vermögenswerte und die
 Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag am Ende
 des Kalenderjahres.
-
 b) Verwaltungsvermögen
 Art. 45. 66
 1 Das Verwaltungsvermögen besteht aus den Vermögenswerten, die
@@ -669,16 +637,17 @@ Art. 46bis.68
 Das Eigenkapital besteht aus freiem und besonderem Eigenkapital.
 2 Das besondere Eigenkapital ist Kapital, auf das nur im Rahmen
 planmässiger Vorgaben Zugriff genommen werden kann. Ihm werden
+
 ausserordentliche Erträge zugewiesen, wenn deren kurzfristiger Verzehr
 verhindert werden soll.
 3 Der Kantonsrat entscheidet über die Bildung von besonderem Eigenkapital
 und über die Möglichkeiten des Zugriffs durch allgemein verbindlichen
 Beschluss.
+
 Verwaltungsrechnung
 a) Inhalt
 Art. 47. 69
-1
-Die Verwaltungsrechnung enthält Einnahmen und Ausgaben eines
+1 Die Verwaltungsrechnung enthält Einnahmen und Ausgaben eines
 Kalenderjahres, die unmittelbar der Erfüllung staatlicher Aufgaben dienen.
 2 Sie setzt sich zusammen aus der laufenden und der Investitionsrechnung.
 b) laufende Rechnung
@@ -726,14 +695,13 @@ Jede Ausgabe bedarf eines Voranschlagskredites.
 aus, ist ein Nachtragskredit erforderlich.
 3
 Sonderkredite sind erforderlich für Ausgaben, welche die für das allgemeine
-
 fakultative Finanzreferendum massgebende Betragsgrenze erreichen. Die auf
 ein Kalenderjahr entfallenden Ausgaben aus Sonderkrediten werden in den
 Voranschlag aufgenommen.
-
 b) Verwendung
 Art. 53.
-1 Ein Kredit darf nur seiner Bestimmung gemäss und im vorgesehenen
+1
+Ein Kredit darf nur seiner Bestimmung gemäss und im vorgesehenen
 zeitlichen Rahmen verwendet werden.
 2
 Voranschlagskredite können ausnahmsweise für ein Jahr reserviert werden.
@@ -745,19 +713,20 @@ Art. 54.75
 Unumgängliche Ausgaben, für die kein Nachtragskredit eingeholt werden
 konnte, sowie Ausgaben, denen im gleichen Rechnungsjahr unmittelbar
 entsprechende Einnahmen gegenüberstehen, sind als Kreditüberschreitung
+
 dem Kantonsrat mit der Staatsrechnung zur Genehmigung zu unterbreiten.
-2 Als Kreditüberschreitungen werden auch Ausgaben behandelt, die das
+2
+Als Kreditüberschreitungen werden auch Ausgaben behandelt, die das
 Jahresbetreffnis eines Sonderkredites übersteigen.
+
 Dringliche Ausgaben
 Art. 55.
-1
-Zur Abwendung drohenden Schadens oder bei unvorhersehbaren
+1 Zur Abwendung drohenden Schadens oder bei unvorhersehbaren
 Ereignissen können dringliche Ausgaben beschlossen werden.
 Verpflichtungen
 a) ohne zeitlichen Spielraum
 Art. 56.
-1
-Leistungen an Dritte, auf die ein gesetzlicher Rechtsanspruch besteht, dürfen
+1 Leistungen an Dritte, auf die ein gesetzlicher Rechtsanspruch besteht, dürfen
 zugesichert und ausgerichtet werden, auch wenn der erforderliche Kredit noch
 nicht gewährt ist.
 b) mit zeitlichem Spielraum
@@ -786,33 +755,31 @@ Voranschlag der laufenden Rechnung den geschätzten Ertrag von 3 Prozent
 der einfachen Steuer nicht übersteigt. Der Beizug von Eigenkapital ist
 zulässig, derjenige von besonderem Eigenkapital jedoch höchstens im
 Umfang der vorgesehenen Zugriffsmöglichkeiten.
-2
-Der Staatssteuerfuss kann gesenkt werden, wenn das freie Eigenkapital den
+2 Der Staatssteuerfuss kann gesenkt werden, wenn das freie Eigenkapital den
 geschätzten Ertrag von 20 Prozent der einfachen Steuer übersteigt.
 Art. 62.80
 Staatsrechnung
 a) Inhalt
 Art. 63. 81
-1 Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
-
+1
+Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
 a) den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen
 vom Voranschlag;
 b) die reservierten Kredite;
 c) die Bestandesrechnung;
 d) die Rechnungen der vom Staat verwalteten Vermögensbestände.
-
 b) Überschüsse
 Art. 64.82
 1 Der Ertragsüberschuss der laufenden Rechnung wird zur Bildung von
 freiem Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen
 eingesetzt werden.
-2
-Der Aufwandüberschuss der laufenden Rechnung wird dem Voranschlag
+2 Der Aufwandüberschuss der laufenden Rechnung wird dem Voranschlag
 des übernächsten Jahres belastet, soweit er nicht durch freies Eigenkapital
 gedeckt werden kann.
 
 4. Zuständigkeit
 Kantonsrat
+
 Art. 65.83
 1 Der Kantonsrat beschliesst unter Vorbehalt der Volksrechte über:
 a) Voranschlag und Nachtragskredite;
@@ -825,8 +792,7 @@ soweit nicht die Regierung zuständig ist;
 f) Darlehen und Beteiligungen im Verwaltungsvermögen.
 Regierung
 Art. 66.
-1
-Die Regierung beschliesst über:
+1 Die Regierung beschliesst über:
 a) dringliche Ausgaben und Kreditüberschreitungen;
 b) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen,
 wenn deren Preis die Betragsgrenze des allgemeinen fakultativen
@@ -862,12 +828,9 @@ besonderer Vorschrift geheim sind.
 3 Das Amtsgeheimnis besteht nach Auflösung des Dienstverhältnisses weiter.
 b) Ausnahmen
 Art. 69. 87
-
 1 Der zuständige Departementsvorsteher oder der Staatssekretär kann die
-
 Bekanntgabe von Angelegenheiten, die dem Amtsgeheimnis unterliegen,
 bewilligen oder anordnen.
-
 Verbot der Annahme von Geschenken
 Art. 70. 88
 1 Wer im Staatsdienst steht, darf für seine amtliche Tätigkeit keine Geschenke
@@ -879,14 +842,15 @@ Angehörige der Staatsverwaltung dazu veranlassen.
 Arbeitsbedingungen
 Art. 72. 90
 1 Der Staat sorgt für zeitgemässe Arbeitsbedingungen.
-2
-Er fördert die berufliche Fort- und Weiterbildung des Personals.
+
+2 Er fördert die berufliche Fort- und Weiterbildung des Personals.
 3 Er schützt die Angehörigen der Staatsverwaltung gegen ungerechtfertigte
+
 Angriffe.
+
 Mitwirkung
 Art. 73. 91
-1
-Der Staat pflegt die Sozialpartnerschaft.
+1 Der Staat pflegt die Sozialpartnerschaft.
 2 Die Regierung informiert die Vertretung des Personals und hört diese an,
 bevor sie Vorschriften erlässt oder abändert, welche die Rechtsstellung des
 Personals betreffen.
@@ -896,8 +860,7 @@ a) Magistratspersonen
 
 Amtsträger
 Art. 74. 92
-1
-Magistratspersonen sind die Regierungsräte und der Staatssekretär.
+1 Magistratspersonen sind die Regierungsräte und der Staatssekretär.
 Vereidigung
 Art. 75.93
 1 Regierungsräte und Staatssekretär leisten den Amtseid oder das
@@ -906,7 +869,8 @@ b) Beamte
 
 Begriff
 Art. 76. 94
-1 Die Regierung bezeichnet durch Verordnung die durch Beamtung zu
+1
+Die Regierung bezeichnet durch Verordnung die durch Beamtung zu
 besetzenden Stellen.
 2 Die Wahl erfolgt auf Amtsdauer. Vorbehalten bleibt eine von der
 Wahlbehörde festgesetzte Probezeit von längstens einem Jahr nach der ersten
@@ -931,13 +895,9 @@ möglich spätestens drei Monate vorher der Wahlbehörde eingereicht. Diese
 entscheidet, ob und auf welchen Zeitpunkt die Auflösung erfolgt.
 b) fristlose Auflösung
 Art. 78. 96
-
-1
-
-Die Wahlbehörde kann das Beamtenverhältnis aus wichtigem Grund fristlos
+1 Die Wahlbehörde kann das Beamtenverhältnis aus wichtigem Grund fristlos
 auflösen, namentlich wenn der Wahlbehörde nach Treu und Glauben die
 Fortsetzung des Dienstverhältnisses nicht zugemutet werden kann.
-
 c) Übertritt in den Ruhestand
 Art. 79. 97
 1 Das Beamtenverhältnis endet mit dem Übertritt in den Ruhestand.
@@ -951,6 +911,7 @@ der Amtsdauer eröffnet;
 b) der Beamte drei Monate vor Ablauf der Amtsdauer auf die Wiederwahl
 verzichtet.
 2 Die Wahlbehörde kann die Wiederwahl mit Auflagen verbinden oder von
+
 Bedingungen abhängig machen.
 c) Angestellte
 
@@ -959,16 +920,15 @@ Art. 81. 99
 1 Angestellt ist, wer im Staatsdienst steht, ohne beamtet zu sein.
 Auflösung des Angestelltenverhältnisses
 Art. 82. 100
-1
-Das Angestelltenverhältnis kann unter Einhaltung einer Kündigungsfrist
+1 Das Angestelltenverhältnis kann unter Einhaltung einer Kündigungsfrist
 von drei Monaten auf das Ende eines Kalendermonats gekündigt werden.
 Vorbehalten bleibt die Auflösung aus wichtigen Gründen.
-2 Während einer Probezeit beträgt die Kündigungsfrist vierzehn Tage.
+2
+Während einer Probezeit beträgt die Kündigungsfrist vierzehn Tage.
 3 Das Angestelltenverhältnis endet mit dem Übertritt in den Ruhestand.
 Kündigungsschutz
 Art. 83. 101
-1
-Soweit durch Verordnung keine weitergehenden
+1 Soweit durch Verordnung keine weitergehenden
 Kündigungsschutzbestimmungen vorgesehen sind, werden die Bestimmungen
 des Schweizerischen Obligationenrechts102 sachgemäss angewendet.
 d) Gemeinsame Bestimmungen
@@ -985,7 +945,8 @@ a) wirtschaftliche Folgen von Alter, Invalidität und Tod. Die Versicherten
 bezahlen angemessene Beiträge;
 b) Berufs- und Nichtberufsunfälle. Die Versicherten kommen für die Prämien
 der Nichtberufsunfallversicherung auf.
-2 Wer vom Volk oder vom Kantonsrat gewählt ist, kann gegen wirtschaftliche
+2
+Wer vom Volk oder vom Kantonsrat gewählt ist, kann gegen wirtschaftliche
 Folgen der unverschuldeten Nichtwiederwahl versichert werden.
 3 Die Regierung erlässt eine Versicherungsverordnung. Sie bedarf der
 Genehmigung des Kantonsrates.
@@ -993,19 +954,15 @@ Sonderregelungen
 Art. 86. 105
 1 Eine von den allgemeinen Vorschriften abweichende Regelung kann durch
 Vertrag getroffen werden, wenn besondere Umstände es rechtfertigen.
-2
-Das Dienstverhältnis untersteht im übrigen der Gesetzgebung über den
+2 Das Dienstverhältnis untersteht im übrigen der Gesetzgebung über den
 Staatsdienst.
 Wohnsitz
 Art. 87. 106
-1
-Wenn es für die Amtsausübung wichtig ist, kann die Wahlbehörde bei der
+1 Wenn es für die Amtsausübung wichtig ist, kann die Wahlbehörde bei der
 Wahl:
 a) Wohnsitz im Kanton St.Gallen verlangen;
-
 b) Wohnsitz an einem Wohnort verlangen, von wo aus der Arbeitsort in
 kurzer Zeit erreichbar ist.
-
 Zuteilung neuer Aufgaben
 Art. 88. 107
 1 Die Wahlbehörde kann zusätzliche oder neue Aufgaben zuweisen, wenn die
@@ -1019,6 +976,7 @@ zuständig.
 Erfüllung der Dienstpflichten beeinträchtigen kann.
 Wahlbehörden
 a) Regierung
+
 Art. 90.109
 1 Die Regierung wählt:
 a) die Generalsekretäre;
@@ -1027,7 +985,8 @@ c) ...;
 d) den Leiter des Dienstes für politische Planung und Controlling;
 e) Chefärzte und leitende Ärzte der kantonalen psychiatrischen Dienste und
 Laboratorien.
-2 Sie kann sich weitere Wahlen vorbehalten.
+2
+Sie kann sich weitere Wahlen vorbehalten.
 b) Departemente und Staatskanzlei
 Art. 91.110
 1 Departemente und Staatskanzlei wählen, soweit keine andere Behörde
@@ -1037,8 +996,7 @@ Anstalten oder Abteilungen übertragen.
 Dienstrechtliche Verfügungen
 a) Grundsatz
 Art. 92.111
-1
-Die Wahlbehörde erlässt die das Dienstverhältnis betreffenden
+1 Die Wahlbehörde erlässt die das Dienstverhältnis betreffenden
 Verfügungen.
 2 Hat das Volk oder der Kantonsrat gewählt, ist die Regierung zuständig.
 b) Delegation
@@ -1058,24 +1016,23 @@ Kantonsrates mit.
 
 V. Schlussbestimmungen
 Verordnungen
-Art. 95.
+Art. 95.114
 1 Die Regierung erlässt durch Verordnung nähere Vorschriften insbesondere
 über:
 a) ihre Geschäftsordnung;
 b) Organisation und Zuständigkeit der Staatsverwaltung;
 c) Planung und Steuerung der Staatstätigkeit;
-d) den Datenschutz;
+d) ...;
 e) Archivierung der Akten;
 f) Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
 g) den Staatsdienst und die Mitwirkung.
 Änderung bisherigen Rechts
-
 a) Gemeindegesetz
 Art. 96.
-Das Gemeindegesetz vom 23. August 1979 114 wird wie folgt geändert:
+Das Gemeindegesetz vom 23. August 1979 115 wird wie folgt geändert:
 Datenschutz
 
-Art. 9bis. 115
+Art. 9bis. 116
 1 Die Vorschriften über den Datenschutz in der Staatsverwaltung
 gelten sachgemäss für die Gemeinden. Der Regierungsrat legt
 Ausnahmen fest.
@@ -1084,29 +1041,31 @@ c) Einreichung von Unterlagen
 
 Art. 233bis.
 1 Die Gemeinden reichen dem zuständigen Departement ein:
+
 a)Beschlüsse über Jahresrechnung, Voranschlag und Steuerfuss;
 b)Protokoll der Bürgerversammlung.
+
 Art. 234 bis 236 und Art. 237 Abs. 2 werden aufgehoben.
 b) Verantwortlichkeitsgesetz
 Art. 97.
-116
+117
 
 c) Volksschulgesetz
 Art. 98.
-117
+118
 
 d) Polizeigesetz
 Art. 99.
-118
+119
 
 e) Gastwirtschaftsgesetz
 Art. 100.
-Das Gastwirtschaftsgesetz vom 1. Dezember 1983 119 wird wie folgt geändert:
+Das Gastwirtschaftsgesetz vom 1. Dezember 1983 120 wird wie folgt geändert:
 
 Art. 11 wird aufgehoben.
 f) G über das Pfandleihgewerbe
 Art. 101.
-Das Gesetz über das Pfandleihgewerbe vom 1. Juli 1912 120 wird wie folgt
+Das Gesetz über das Pfandleihgewerbe vom 1. Juli 1912 121 wird wie folgt
 geändert:
 
 In Art. 3 werden die Worte «dem Bezirksammann zuhanden des
@@ -1115,27 +1074,28 @@ Departement».
 g) EG zum ZGB
 Art. 102.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942121 wird wie folgt geändert:
+1911/22. Juni 1942122 wird wie folgt geändert:
 
 In Art. 7 Abschnitt «im Personenrecht» wird «EG 45 Abs. 4
 (Aufsicht über privatrechtliche Korporationen)» gestrichen.
 Art. 63 Abs. 2 wird aufgehoben.
 h) Gerichtsgesetz
 Art. 103.
-122
+123
 
 i) G über die Verwaltungsrechtspflege
 Art. 104.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965123 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965124 wird wie
 folgt geändert:
 
-Art. 59. 124
+Art. 59. 125
 Art. 72 lit. b wird aufgehoben.
 Art. 79 Randtitel. Klagefälle a) im allgemeinen
 b) vermögensrechtliche Ansprüche
 
 Art. 79bis (neu).
-1 Das Verwaltungsgericht beurteilt vermögensrechtliche
+1
+Das Verwaltungsgericht beurteilt vermögensrechtliche
 Ansprüche aus der Mitgliedschaft bei einer Behörde oder aus
 dem öffentlichen Beamten- oder Angestelltenverhältnis;
 ausgenommen sind Ansprüche von Behördemitgliedern,
@@ -1144,7 +1104,9 @@ Versicherungen.
 c) Ausnahmen
 
 Art. 97bis.
+
 1 Keine amtlichen Kosten werden erhoben:
+
 a)in Klagefällen betreffend fürsorgerische Freiheitsentziehung,
 wenn sich der Betroffene in ungünstigen wirtschaftlichen
 Verhältnissen befindet;
@@ -1153,19 +1115,19 @@ Dienstverhältnis; Art. 343 Abs. 3 des Schweizerischen
 Obligationenrechts wird sachgemäss angewendet.
 2 Vorbehalten bleiben die Bestimmungen von Art. 95 Abs. 2
 dieses Gesetzes.
+
 k) G über die Strafrechtspflege
 Art. 105.
-125
+126
 
 Aufhebung bisherigen Rechts
-Art. 106.126
+Art. 106.127
 1 Aufgehoben werden:
 a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und
-Bezirke (Organisationsgesetz) vom 29. Dezember 1947127;
-128
-b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929 129;
+Bezirke (Organisationsgesetz) vom 29. Dezember 1947128;
+b)129 das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929 130;
 c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum
-Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975130.
+Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975131.
 Vollzugsbeginn
 Art. 107.
 1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
@@ -1185,7 +1147,7 @@ Nachtrag vom 31. Juli 2007, nGS 42-100; Art. 1 des G über die Umsetzung
 der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
 Bund und Kantonen vom 23. September 2007, nGS 43-40 (sGS 813.6); IV.
 Nachtrag vom 10. Juni 2008, nGS 43-108; V. Nachtrag vom 10. Juni 2008,
-nGS 43-109.
+nGS 43-109; Art. 41 des Datenschutzgesetzes vom 20. Januar 2009, nGS 4437 (sGS 142.1).
 2 ABl 1993, 758.
 3 Aufgehoben; nGS 25-61 (sGS 111.1).
 4 Überholt; nGS 18-2 (sGS 111.11).
@@ -1194,14 +1156,13 @@ nGS 43-109.
 7 Fassung gemäss IV. Nachtrag.
 8 Eingefügt durch IV. Nachtrag.
 9 Fassung gemäss V. Nachtrag.
-
 10 Fassung gemäss V. Nachtrag.
 11 Eingefügt durch V. Nachtrag.
 12 Eingefügt durch V. Nachtrag.
-13 In Vollzug ab 1. Januar 1996.
-14 In Vollzug ab 1. Januar 1996.
-15 In Vollzug ab 1. Januar 1996.
-16 In Vollzug ab 1. Januar 1996.
+13 Aufgehoben durch Datenschutzgesetz.
+14 Aufgehoben durch Datenschutzgesetz.
+15 Aufgehoben durch Datenschutzgesetz.
+16 Aufgehoben durch Datenschutzgesetz.
 17 Fassung gemäss IV. Nachtrag.
 18 Fassung gemäss IV. Nachtrag.
 19 Eingefügt durch IV. Nachtrag.
@@ -1212,6 +1173,7 @@ nGS 43-109.
 24 Eingefügt durch IV. Nachtrag.
 25 Eingefügt durch IV. Nachtrag.
 26 Geändert durch G über die Umsetzung der Neugestaltung des
+
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 27 Fassung gemäss IV. Nachtrag.
 28 Fassung gemäss IV. Nachtrag.
@@ -1231,7 +1193,7 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 42 Eingefügt durch III. Nachtrag.
 43 Eingefügt durch III. Nachtrag.
 44 Eingefügt durch III. Nachtrag.
-45 Eingefügt durch III. Nachtrag.
+45 Geändert durch Datenschutzgesetz.
 46 Eingefügt durch III. Nachtrag.
 47 Eingefügt durch III. Nachrag.
 48 Eingefügt durch III. Nachtrag.
@@ -1267,7 +1229,6 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 78 In Vollzug ab 1. Januar 1997.
 79 Fassung gemäss II. Nachtrag.
 80 Aufgehoben durch IV. Nachtrag.
-
 81 In Vollzug ab 1. Januar 1997.
 82 Fassung gemäss II. Nachtrag.
 83 Fassung gemäss IV. Nachtrag.
@@ -1285,6 +1246,7 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 95 In Vollzug ab 1. Juli 1996.
 96 In Vollzug ab 1. Juli 1996.
 97 In Vollzug ab 1. Juli 1996.
+
 98 In Vollzug ab 1. Juli 1996.
 99 In Vollzug ab 1. Juli 1996.
 100 In Vollzug ab 1. Juli 1996.
@@ -1303,20 +1265,21 @@ Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
 111 Fassung gemäss IV. Nachtrag.
 112 In Vollzug ab 1. Juli 1996.
 113 Fassung gemäss III. Nachtrag.
-114 sGS 151.2.
-115 In Vollzug ab 1. Januar 1996.
-116 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
-117 Überholt durch VII. Nachtrag zum VSG, nGS 39-53 (sGS 213.1).
-118 Überholt durch III. Nachtrag zum StP, nGS 42-30 (sGS 962.1).
-119 sGS 553.1.
-120 sGS 555.1.
-121 sGS 911.1.
-122 Überholt durch III. Nachtrag zum GerG, nGS 38-54 (sGS 941.1).
-123 sGS 951.1.
-124 Überholt durch V. Nachtrag zum VRP, nGS 42-55 (sGS 951.1).
-125 Überholt durch StP, nGS 35-34 (sGS 962.1).
-126 Fassung gemäss IV. Nachtrag.
-127 nGS 16-52 (sGS 151.1).
-128 Art. 106 lit. b in Vollzug ab 1. Januar 1997.
-129 nGS 11-105 (sGS 831.1).
-130 nGS 22-50 (sGS 831.5).
+114 Geändert durch Datenschutzgesetz.
+115 sGS 151.2.
+116 In Vollzug ab 1. Januar 1996.
+117 Überholt durch II. NG zum VG, nGS 35-35 (sGS 161.1).
+118 Überholt durch VII. Nachtrag zum VSG, nGS 39-53 (sGS 213.1).
+119 Überholt durch III. Nachtrag zum StP, nGS 42-30 (sGS 962.1).
+120 sGS 553.1.
+121 sGS 555.1.
+122 sGS 911.1.
+123 Überholt durch III. Nachtrag zum GerG, nGS 38-54 (sGS 941.1).
+124 sGS 951.1.
+125 Überholt durch V. Nachtrag zum VRP, nGS 42-55 (sGS 951.1).
+126 Überholt durch StP, nGS 35-34 (sGS 962.1).
+127 Fassung gemäss IV. Nachtrag.
+128 nGS 16-52 (sGS 151.1).
+129 Art. 106 lit. b in Vollzug ab 1. Januar 1997.
+130 nGS 11-105 (sGS 831.1).
+131 nGS 22-50 (sGS 831.5).
