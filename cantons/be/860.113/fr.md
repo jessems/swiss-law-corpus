@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/102509/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/102524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -436,9 +436,8 @@ le salaire brut, part du 13e salaire incluse,
 b
 
 les revenus de remplacement (aide sociale non comprise), les gratifications, les allocations
-sociales, les allocations pour enfant, les rentes ainsi que les contributions d’entretien obtenues
-par une personne divorcée ou séparée, judiciairement ou de fait, pour elle-même ou pour les
-enfants dont elle a la garde, [Teneur du 23. 4. 2008]
+sociales, les allocations familiales [Teneur du 17. 9. 2008] , les rentes ainsi que les contributions
+d’entretien obtenues par une personne divorcée ou séparée, judiciairement ou de fait, pour ellemême ou pour les enfants dont elle a la garde, [Teneur du 23. 4. 2008]
 
 c
 
@@ -590,16 +589,16 @@ repas.
 Art. 51
 Coûts normatifs
 1. Prise en charge
-1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 23. 4. 2008]
+1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 6. 4. 2009]
 
 a
 
-10,75 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
+11,10 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
 année,
 
 b à ... [Abrogées le 28. 5. 2008]
 d
-e 8,30 francs chez les parents de jour.
+e 8,55 francs chez les parents de jour.
 2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d’ouverture
 
 soient au minimum de 11,5 heures par jour pendant au moins 235 jours par année pour les garderies.
@@ -815,3 +814,14 @@ en vigueur avec effet rétroactif au 1er janvier 2008.
 ROB 08–64 (art. 20); O sur les écoles à journée continue (OEC); en vigueur dès le 1. 8. 2008
 19.6.2008 O
 ROB 08–70; en vigueur dès le 1. 8. 2008
+17.9.2008 O
+ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
+6.4.2009 O
+ROB 09–45; en vigueur dès le 1. 1. 2009
+Dispositions transitoires
+2. Les coûts normatifs par heure et par enfant dans les structures d’accueil exploitées durant la
+période transitoire mais jusqu’au 31 juillet 2010 au plus tard conformément aux dispositions de la
+législation sur l’aide sociale selon l’article 19 OEC se monte à:
+11,20 francs dans les écoles à journée continue et les écoles gardiennes,
+5,35 francs dans les unités d’accueil de l’après-midi,
+4,35 francs dans les cantines.
