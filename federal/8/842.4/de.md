@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Verordnung des BWO vom 27. Januar 2004 über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20070301-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des BWO
 über die Kostenlimiten und Darlehensbeträge
 für Miet- und Eigentumsobjekte
-vom 27. Januar 2004 (Stand am 1. März 2007)
+vom 27. Januar 2004 (Stand am 1. Januar 2009)
 
 Das Bundesamt für Wohnungswesen (BWO),
 gestützt auf die Artikel 8 Absatz 2, 16 Absatz 2 und 24 Absatz 4 des Bundesgesetzes
@@ -62,50 +62,48 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-115 000
-170 000
-225 000
-285 000
-345 000
-
 135 000
 195 000
-255 000
-320 000
-390 000
+265 000
+330 000
+400 000
 
 160 000
 225 000
-290 000
-360 000
-435 000
+295 000
+365 000
+450 000
 
-180 000
-250 000
-320 000
-400 000
-480 000
+185 000
+255 000
+330 000
+405 000
+490 000
 
 205 000
 280 000
-355 000
-440 000
-525 000
+360 000
+445 000
+540 000
 
 225 000
 305 000
-385 000
-475 000
-565 000.2
+390 000
+480 000
+575 000
 
-2 Innerhalb der Kostenlimiten nach Absatz 1 ist der am jeweiligen Standort für ver-
+250 000
+335 000
+425 000
+520 000
+620 000.2
 
-gleichbare Wohnungen erzielbare Mietzins für die Anerkennung der Kosten massgebend.
 AS 2004 659
 1
 SR 842
 2
-Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
+Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6147).
 
 1
 
@@ -113,10 +111,12 @@ Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
 
 Wohnverhältnisse
 
-Art. 43
+2 Innerhalb der Kostenlimiten nach Absatz 1 ist der am jeweiligen Standort für ver-
 
+gleichbare Wohnungen erzielbare Mietzins für die Anerkennung der Kosten massgebend.
 Kostenlimiten für Eigentumsobjekte
 
+Art. 43
 1 Bei
 
 Stockwerkeigentum können für Direktdarlehen und Fonds-de-RoulementDarlehen je nach Kostenstufe höchstens folgende Anlagekosten geltend gemacht
@@ -141,35 +141,35 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-210 000
-265 000
-320 000
-375 000
-
-235 000
-295 000
-355 000
-420 000
-
-265 000
-325 000
-395 000
-460 000
-
-290 000
-355 000
+245 000
+305 000
+365 000
 430 000
-505 000
 
-320 000
-390 000
-470 000
-550 000
+270 000
+335 000
+405 000
+480 000
 
-345 000
-420 000
-505 000
-590 000
+300 000
+365 000
+445 000
+520 000
+
+330 000
+400 000
+485 000
+570 000
+
+360 000
+435 000
+525 000
+615 000
+
+385 000
+465 000
+560 000
+655 000.4
 
 2 Bei Reihen- und Einfamilienhäusern können für Direktdarlehen und Fonds-de-
 
@@ -192,29 +192,29 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-345 000
-390 000
-470 000
+400 000
+450 000
+545 000
 
-385 000
 440 000
-525 000
-
-430 000
-495 000
-585 000
-
-470 000
-550 000
-645 000
-
-510 000
+505 000
 600 000
-700 000
 
-550 000
-650 000
-760 000
+490 000
+560 000
+665 000
+
+530 000
+620 000
+725 000
+
+570 000
+670 000
+780 000
+
+615 000
+725 000
+845 000.5
 
 3 Beim Erwerb eines mehr als fünf Jahre alten Eigentumsobjektes werden die Kosten
 
@@ -234,6 +234,23 @@ c.
 4 Für Objekte, die mit Bürgschaften der Hypothekar-Bürgschaftsgenossenschaften
 
 gefördert werden, kann das BWO die Kostenlimiten um bis zu 15 Prozent erhöhen.
+
+3
+4
+5
+
+2
+
+Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
+Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6147).
+Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6147).
+
+842.4
+
+Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte
+
 Art. 5
 
 Kostenlimiten für Abstellplätze und Nebenräume
@@ -253,47 +270,36 @@ Stufe III + IV
 
 Stufe V + VI
 
-24 000
-14 000
+26 000
+15 000
 5 000
-11 000
+12 000
 
-27 000
-17 000
+29 000
+18 000
 7 000
-14 000
+15 000
 
-30 000
-20 000
-9 000
-17 000.4
+32 000
+21 000
+10 000
+18 000.6
 
 2 Für Mietwohnungen können in der Regel für jede Wohnung die Kosten für einen
 
-Garagenplatz, einen Einstellhallenplatz, einen gedeckten Parkplatz oder einen Park3
-4
-
-2
-
-Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
-Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
-
-Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte
-
-842.4
-
-platz im Freien und für jeweils drei Wohnungen die Kosten für einen Nebenraum
+Garagenplatz, einen Einstellhallenplatz, einen gedeckten Parkplatz oder einen Parkplatz im Freien und für jeweils drei Wohnungen die Kosten für einen Nebenraum
 geltend gemacht werden. Ein wesentlich davon abweichendes Angebot muss mit
 Stockwerkeigentumsbegründung ausgeschieden und separat finanziert werden.
 3 Für Eigentumsobjekte können die Kosten für einen Garagen-, einen Einstellhallen-
 
 platz oder einen gedeckten Parkplatz und entweder einen Parkplatz im Freien oder
 einen Nebenraum geltend gemacht werden.
-Art. 6
+Art. 67
 
 Erhöhung der Kostenlimiten für spezielle Massnahmen
 
-Die Kostenlimiten nach den Artikeln 3 und 4 werden je um höchstens 5 Prozent
+1 Die Kostenlimiten nach den Artikeln 3 und 4 werden je um höchstens 5 Prozent
+
 erhöht für:
 a.
 
@@ -303,6 +309,10 @@ b.
 
 spezielle alters- und behindertengerechte bauliche Massnahmen.
 
+2 Für spezielle bauliche Massnahmen wegen ungünstiger Bauverhältnisse kann ein
+
+Zuschlag gewährt werden.
+
 2. Abschnitt: Darlehensbeträge
 Art. 7
 
@@ -311,6 +321,10 @@ Darlehen für Mietwohnungen
 1 Für neu erstellte Mietwohnungen werden folgende Beträge als Darlehen ausgerich-
 
 tet:
+
+6
+7
+
 a.
 
 2-Zimmerwohnung
@@ -334,6 +348,17 @@ d.
 5-Zimmerwohnung
 
 135 000
+
+Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6147).
+Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6147).
+
+3
+
+842.4
+
+Wohnverhältnisse
 
 2 Für 1-Zimmerwohnungen werden nur in Ausnahmefällen Darlehen ausgerichtet.
 
@@ -372,14 +397,8 @@ c.
 der Erneuerung von Eigentumsobjekten beträgt das Darlehen maximal
 50 Prozent der von der zuständigen Stelle anerkannten wertvermehrenden Investitionen. Als Obergrenze gelten die Darlehensbeträge nach Absatz 1.
 
-3
-
-842.4
-
 3. Abschnitt: Inkrafttreten
 Art. 9
 Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 
 4
-
-Wohnverhältnisse
