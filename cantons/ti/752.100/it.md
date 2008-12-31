@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2006-07-14"
-source: "https://www.lexfind.ch/tolv/103990/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104018/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
@@ -17,73 +17,99 @@ IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamate:
 la Legge federale sulle ferrovie del 20 dicembre 1957;
-la Legge sul servizio delle poste del 2 ottobre 1924; 1)
+1
+la Legge sul servizio delle poste del 2 ottobre 1924;
 la Legge federale sul trasporto pubblico del 4 ottobre 1985;
-visti il messaggio 28 settembre 1993 n. 4162 del Consiglio di Stato e il rapporto 10 novembre 1994 n. 4162
-R della Commissione della gestione e delle finanze,
-d e c r e t a :
+visti il messaggio 28 settembre 1993 n. 4162 del Consiglio di Stato e il rapporto 10 novembre 1994
+n. 4162 R della Commissione della gestione e delle finanze,
+decreta:
 TITOLO I
 Disposizioni generali
 Scopo
 Art. 1
-Scopo della legge è di permettere la realizzazione di una rete integrata di trasporto pubblico al
-servizio dei passeggeri, al fine di:
+Scopo della legge è di permettere la realizzazione di una rete integrata di trasporto
+pubblico al servizio dei passeggeri, al fine di:
 a) permettere alla popolazione un’adeguata mobilità su tutto il territorio cantonale;
 b) migliorare il rapporto tra l’uso del trasporto pubblico e quello individuale motorizzato.
 Definizioni
 a) trasporto pubblico
 Art. 2
-Il trasporto pubblico di persone comprende ogni servizio su strada, rotaia, funivia, funicolare e sui
-laghi esercitato in proprio dalla Confederazione o da altre imprese titolari di una concessione federale o di
-un’autorizzazione cantonale.
+Il trasporto pubblico di persone comprende ogni servizio su strada, rotaia, funivia,
+funicolare e sui laghi esercitato in proprio dalla Confederazione o da altre imprese titolari di una
+concessione federale o di un’autorizzazione cantonale.
 b) Linee d’importanza cantonale e locale
-1
-Art. 32)
-Sono d’importanza cantonale le linee regionali secondo le normative federali o quelle che
-servono località periferiche o servizi centrali, le linee transfrontaliere, le linee urbane d’interesse regionale e
-le linee che servono i posteggi di corrispondenza per utenti provenienti prevalentemente dall’esterno
-(impianti Park and Ride).
 2
-Sono linee d’importanza locale quelle che hanno lo scopo prioritario di servire capillarmente singoli
-quartieri o quelle che costituiscono un servizio supplementare rispetto alle linee di importanza cantonale.
+1Sono d’importanza cantonale le linee regionali secondo le normative federali o quelle
+Art. 3
+che servono località periferiche o servizi centrali, le linee transfrontaliere, le linee urbane
+d’interesse regionale e le linee che servono i posteggi di corrispondenza per utenti provenienti
+prevalentemente dall’esterno (impianti Park and Ride).
+2Sono linee d’importanza locale quelle che hanno lo scopo prioritario di servire capillarmente
+singoli quartieri o quelle che costituiscono un servizio supplementare rispetto alle linee di
+importanza cantonale.
 Competenze cantonali e comunali
 1Gli interventi del Cantone concernono le linee ed i servizi di trasporto che rivestono
 Art. 4
 un’importanza cantonale e non sono destinati prevalentemente al traffico turistico.
 2Gli interventi dei Comuni concernono le linee ed i servizi d’importanza locale.
 Commissioni regionali dei trasporti
-Art. 53)
-Le Commissioni regionali dei trasporti (in seguito Commissioni regionali), istituite dalla legge sul
-coordinamento pianiﬁcatorio e ﬁnanziario in materia di infrastrutture e di servizi di trasporto, operano anche
-nel settore dei trasporti pubblici.
-TITOLO IA4)
+3
+Art. 5
+Le Commissioni regionali dei trasporti (in seguito Commissioni regionali), istituite dalla
+legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di servizi di
+trasporto, operano anche nel settore dei trasporti pubblici.
+4
+
+TITOLO IA
 Trasporto di viaggiatori su strada
 Competenza per autorizzazioni, tasse e sorveglianza
-Art. 5a5) 1In applicazione della legislazione federale sul trasporto di viaggiatori e l’accesso alle professioni
-di trasportatore su strada, il Consiglio di Stato rilascia le autorizzazioni che conferiscono il diritto di
-trasportare regolarmente ed a titolo professionale viaggiatori su strada, che non sono sottoposte a
-concessione o autorizzazione federale.
-2A tal ﬁne riscuote delle tasse comprese tra fr. 250.-- e fr. 1’000.--, che possono essere adeguate
+5
+1In applicazione della legislazione federale sul trasporto di viaggiatori e l’accesso alle
+Art. 5a
+professioni di trasportatore su strada, il Consiglio di Stato rilascia le autorizzazioni che conferiscono
+il diritto di trasportare regolarmente ed a titolo professionale viaggiatori su strada, che non sono
+sottoposte a concessione o autorizzazione federale.
+
+1
+
+Ora L sulle poste del 30 aprile 1997; RS 783.0
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+3
+Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
+4
+Titolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+5
+Art. introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+2
+
+1
+
+2A tal fine riscuote delle tasse comprese tra fr. 250.-- e fr. 1’000.--, che possono essere adeguate
+
 all’evoluzione dell’indice nazionale dei prezzi al consumo.
-
-3Il Consiglio di Stato esercita inoltre la sorveglianza sul trasporto pubblico e sulle autorizzazioni per il
-
-trasporto di viaggiatori su strada.
+3Il Consiglio di Stato esercita inoltre la sorveglianza sul trasporto pubblico e sulle autorizzazioni per
+il trasporto di viaggiatori su strada.
 TITOLO II
 Pianificazione cantonale dei trasporti pubblici
-Scopo6)
-Art. 67)
-La pianiﬁcazione cantonale dei trasporti (in seguito Pianiﬁcazione cantonale), prevista dalla
-legge sul coordinamento pianiﬁcatorio e ﬁnanziario in materia di infrastrutture e di servizi di trasporto, è lo
-strumento per promuovere ed organizzare anche la politica cantonale dei servizi di trasporto pubblico.
+6
+
+Scopo
+7
+Art. 6
+La pianificazione cantonale dei trasporti (in seguito Pianificazione cantonale), prevista
+dalla legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di servizi di
+trasporto, è lo strumento per promuovere ed organizzare anche la politica cantonale dei servizi di
+trasporto pubblico.
 Art. 7-8
 
-...8)
+8
+
+...
+
 TITOLO III
 Attuazione degli interventi
 CAPITOLO I
 Offerta di trasporto per le linee d’importanza cantonale
-
 Offerta:
 a) scopo e contenuto
 1L’offerta di trasporto concreta gli indirizzi della Pianificazione cantonale.
@@ -95,226 +121,276 @@ c) le modalità d’esercizio, in particolare la frequenza dei collegamenti;
 d) il quadro tariffale;
 e) i costi e la loro ripartizione tra Cantone e Comuni e fra i Comuni medesimi.
 b) allestimento
-1Il Consiglio di Stato, su proposta delle Commissioni regionali ed in collaborazione con i Municipi
+1Il Consiglio di Stato, su proposta delle Commissioni regionali ed in collaborazione con i
 Art. 10
-e le imprese interessate, allestisce l’oﬀerta di trasporto per ciascun comprensorio regionale, la coordina per
-l’intero Cantone e ne verifica periodicamente l’efficacia.
-2Il Consiglio di Stato procede autonomamente all’allestimento dell’oﬀerta se le Commissioni regionali non
-provvedono a formulare le loro proposte nei termini stabiliti.
+Municipi e le imprese interessate, allestisce l’offerta di trasporto per ciascun comprensorio
+regionale, la coordina per l’intero Cantone e ne verifica periodicamente l’efficacia.
+2Il Consiglio di Stato procede autonomamente all’allestimento dell’offerta se le Commissioni
+regionali non provvedono a formulare le loro proposte nei termini stabiliti.
 c) adozione, intimazione e opposizioni
-1L’oﬀerta di trasporto è poi adottata dal Consiglio di Stato ed intimata ai Comuni interessati ed
+1L’offerta di trasporto è poi adottata dal Consiglio di Stato ed intimata ai Comuni
 Art. 11
-alle persone private, a carico delle quali è previsto il prelievo di una tassa di collegamento (art. 35).
-2I Comuni possono presentare opposizione al Gran Consiglio nel termine di 30 giorni dall’intimazione.
+interessati ed alle persone private, a carico delle quali è previsto il prelievo di una tassa di
+collegamento (art. 35).
+2I Comuni possono presentare opposizione al Gran Consiglio nel termine di 30 giorni
+dall’intimazione.
 d) approvazione e decisione sulle opposizioni
 dei Comuni
-1Il Gran Consiglio approva l’oﬀerta di trasporto, vota i crediti necessari alla sua esecuzione e
+1Il Gran Consiglio approva l’offerta di trasporto, vota i crediti necessari alla sua
 Art. 12
-decide le opposizioni dei Comuni.
-2Il Consiglio di Stato è competente ad approvare l’oﬀerta di trasporto nei limiti ﬁssati dall’art. 26 ed a
-decidere definitivamente sulle eventuali opposizioni dei Comuni.
+esecuzione e decide le opposizioni dei Comuni.
+2Il Consiglio di Stato è competente ad approvare l’offerta di trasporto nei limiti fissati dall’art. 26 ed
+a decidere definitivamente sulle eventuali opposizioni dei Comuni.
 e) modifiche
-1Per la modifica sostanziale dell’offerta di trasporto valgono le norme per la sua approvazione.
+1Per la modifica sostanziale dell’offerta di trasporto valgono le norme per la sua
 Art. 13
+approvazione.
 2Modifiche non sostanziali sono decise dal Consiglio di Stato.
 CAPITOLO II
 Offerta di trasporto per le linee d’importanza locale
 Offerta:
 a) contenuti
+6
+
+Nota marginale modificata dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
+Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
+8
+Art. abrogati dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
+7
+
+2
+
 Art. 14
-L’oﬀerta di trasporto per le linee ed i servizi d’importanza locale, i cui contenuti sono analoghi a
-quelli indicati dall’art. 9, è coordinata con la rete dei servizi d’importanza cantonale.
+L’offerta di trasporto per le linee ed i servizi d’importanza locale, i cui contenuti sono
+analoghi a quelli indicati dall’art. 9, è coordinata con la rete dei servizi d’importanza cantonale.
 b) allestimento, informazione ed approvazione
 1L’offerta di trasporto è allestita dal Municipio previa informazione della popolazione.
 Art. 15
-
 2Essa è poi adottata dal legislativo comunale.
-
 CAPITOLO III
 Mandato di prestazioni e comunità tariffali
 A. Linee d’importanza cantonale
 Mandato di prestazione
 Art. 16
-I mandati di prestazione sono contratti di diritto pubblico stipulati dal Consiglio di Stato con le
-imprese conformemente all’offerta di trasporto.
+I mandati di prestazione sono contratti di diritto pubblico stipulati dal Consiglio di Stato
+con le imprese conformemente all’offerta di trasporto.
 Comunità tariffali
-1La comunità tariﬀale è un sistema uniformato di tariﬀe applicate in un determinato
+1La comunità tariffale è un sistema uniformato di tariffe applicate in un determinato
 Art. 17
 comprensorio.
-2Essa permette gli spostamenti sulle linee del comprensorio definito con un unico titolo di trasporto.
-3Gli studi e le proposte relative alla costituzione di comunità tariﬀali sono promossi e coordinati dal
-Dipartimento competente d’intesa con le Commissioni regionali, i Municipi e le imprese di trasporto.
-4La comunità tariﬀale, se non è inclusa nel mandato di prestazioni, è stipulata contrattualmente dal
+2Essa permette gli spostamenti sulle linee del comprensorio definito con un unico titolo di
+trasporto.
+3Gli studi e le proposte relative alla costituzione di comunità tariffali sono promossi e coordinati dal
+Dipartimento competente d’intesa con le Commissioni regionali, i Municipi e le imprese di
+trasporto.
+4La comunità tariffale, se non è inclusa nel mandato di prestazioni, è stipulata contrattualmente dal
 Consiglio di Stato con le imprese interessate.
 Facilitazioni tariffali
 Art. 18
 Il Cantone può adottare facilitazioni tariffali finalizzate all’acquisizione di utenti regolari.
-Art. 18a9) Il Consiglio di Stato può decidere e ﬁnanziare facilitazioni tariﬀali, che possono andare sino alla
-gratuità dei trasporti pubblici, in caso d’inquinamento molto forte in una regione, principalmente nei giorni
-feriali.
+9
+
+Art. 18a Il Consiglio di Stato può decidere e finanziare facilitazioni tariffali, che possono andare
+sino alla gratuità dei trasporti pubblici, in caso d’inquinamento molto forte in una regione,
+principalmente nei giorni feriali.
 B. Linee d’importanza locale
 Mandati di prestazione e contratti tariffali
 Art. 19
-I mandati di prestazione ed i contratti relativi a misure tariﬀali sono stipulati dal Municipio e
-ratificati dal Legislativo comunale.
+I mandati di prestazione ed i contratti relativi a misure tariffali sono stipulati dal
+Municipio e ratificati dal Legislativo comunale.
 CAPITOLO IV
 Altri provvedimenti comuni
 Infrastrutture stradali e gestione della circolazione
-1Il Cantone ed i Comuni, conformemente all’oﬀerta di trasporto approvata, adottano i
+1Il Cantone ed i Comuni, conformemente all’offerta di trasporto approvata, adottano i
 Art. 20
-provvedimenti opportuni per favorire la circolazione dei veicoli addetti al servizio di trasporto pubblico ed
-agevolarne l’uso da parte degli utenti.
-2Tali provvedimenti riguardano interventi infrastrutturali sulle rispettive reti stradali, come corsie riservate
-per i servizi di linea, aree attrezzate per le fermate, posteggi per gli utenti dei trasporti pubblici e, nei limiti
-riservati dalla legislazione federale sulla circolazione stradale, misure di disciplinamento della circolazione.
-3
-Per interventi infrastrutturali che modiﬁcano il sedime stradale, il ﬁnanziamento è disciplinato dalle
-rispettive norme della Legge sulle strade; per interventi a favore di linee d’importanza cantonale su strade
-comunali, il finanziamento avviene in base all’articolo 30.10)
+provvedimenti opportuni per favorire la circolazione dei veicoli addetti al servizio di trasporto
+pubblico ed agevolarne l’uso da parte degli utenti.
+2Tali provvedimenti riguardano interventi infrastrutturali sulle rispettive reti stradali, come corsie
+riservate per i servizi di linea, aree attrezzate per le fermate, posteggi per gli utenti dei trasporti
+pubblici e, nei limiti riservati dalla legislazione federale sulla circolazione stradale, misure di
+disciplinamento della circolazione.
+3Per interventi infrastrutturali che modificano il sedime stradale, il finanziamento è disciplinato dalle
+rispettive norme della Legge sulle strade; per interventi a favore di linee d’importanza cantonale su
+10
+strade comunali, il finanziamento avviene in base all’articolo 30.
 Studi, ricerche, promozione
-1Il Cantone collabora con le imprese di trasporto nello svolgimento di rilievi dell’utenza e pubblica
+1Il Cantone collabora con le imprese di trasporto nello svolgimento di rilievi dell’utenza e
 Art. 21
-periodicamente un rapporto sull’evoluzione dei servizi.
-2Può eseguire o contribuire all’allestimento di studi, ricerche ed alla sperimentazione di nuove tecniche o
-servizi che perseguono un miglioramento delle prestazioni, una razionalizzazione dell’esercizio o la
-riduzione dell’impatto ambientale.
-3Può partecipare con le Commissioni regionali, i Comuni e le imprese di trasporto ad interventi di carattere
-promozionale ed informativo.
+pubblica periodicamente un rapporto sull’evoluzione dei servizi.
+2Può eseguire o contribuire all’allestimento di studi, ricerche ed alla sperimentazione di nuove
+tecniche o servizi che perseguono un miglioramento delle prestazioni, una razionalizzazione
+dell’esercizio o la riduzione dell’impatto ambientale.
+3Può partecipare con le Commissioni regionali, i Comuni e le imprese di trasporto ad interventi di
+carattere promozionale ed informativo.
 TITOLO IV
+9
+10
+
+Art. introdotto dalla L 11.5.2004; in vigore dal 2.7.2004 - BU 2004, 271.
+Cpv. introdotto dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+
+3
+
 Finanziamento
 CAPITOLO I
 Generalità
 Campo d’applicazione:
-
 a) in generale
-Art. 2211)
-Il Cantone e i Comuni, per attuare l’oﬀerta di trasporto approvata, accordano alle imprese di
-trasporto o ad altri enti pubblici o privati, contributi ﬁnanziari per gli investimenti e la gestione attraverso la
-sottoscrizione di un mandato di prestazioni.
+11
+Art. 22
+Il Cantone e i Comuni, per attuare l’offerta di trasporto approvata, accordano alle
+imprese di trasporto o ad altri enti pubblici o privati, contributi finanziari per gli investimenti e la
+gestione attraverso la sottoscrizione di un mandato di prestazioni.
 b) investimenti e spese di gestione
-1
-Art. 2312)
-Sono considerati investimenti:
-a)
-la realizzazione di infrastrutture per aumentare la capacità e razionalizzare l’esercizio della rete
-ferroviaria regionale e per migliorarne la sicurezza e/o l’accessibilità agli utenti;
+12
+1Sono considerati investimenti:
+Art. 23
+a) la realizzazione di infrastrutture per aumentare la capacità e razionalizzare l’esercizio della
+rete ferroviaria regionale e per migliorarne la sicurezza e/o l’accessibilità agli utenti;
 b) la costruzione di punti di interscambio, piazze di giro e fermate;
-c)
-la costruzione di posteggi per i veicoli a motore e/o le biciclette destinati agli utenti dei servizi di
-trasporto pubblico presso le stazioni e le fermate;
+c) la costruzione di posteggi per i veicoli a motore e/o le biciclette destinati agli utenti dei servizi
+di trasporto pubblico presso le stazioni e le fermate;
 d) l’acquisto di materiale rotabile;
 e) l’attività di ricerca o sperimentazioni di nuove tecniche e modalità di trasporto.
-2
-Sono considerate spese di gestione:
+2Sono considerate spese di gestione:
 a) le prestazioni richieste;
 b) le comunità tariffali;
 c) altre facilitazioni tariffali;
 d) gli interventi promozionali ed informativi;
 e) altre spese di studio.
 c) spese computabili
-1Per le prestazioni richieste secondo l’art. 23 cpv. 2 lett. a), è computabile la diﬀerenza tra i costi
+1Per le prestazioni richieste secondo l’art. 23 cpv. 2 lett. a), è computabile la differenza
 Art. 24
-stabiliti nel mandato di prestazioni e le entrate del trasporto e delle attività accessorie ad esse collegate.
-2Per le comunità e le altre facilitazioni tariﬀali secondo l’art. 23 cpv. 2 lett. b) e c), è computabile l’eventuale
-perdita di introiti provocata da queste iniziative.
+tra i costi stabiliti nel mandato di prestazioni e le entrate del trasporto e delle attività accessorie ad
+esse collegate.
+2Per le comunità e le altre facilitazioni tariffali secondo l’art. 23 cpv. 2 lett. b) e c), è computabile
+l’eventuale perdita di introiti provocata da queste iniziative.
 Partecipazione al capitale sociale
-1La partecipazione al capitale sociale delle imprese di trasporto concessionarie conferisce il
+1La partecipazione al capitale sociale delle imprese di trasporto concessionarie
 Art. 25
-diritto ad una proporzionale rappresentanza nei loro Consigli di amministrazione.
-2Il Consiglio di Stato nomina i rappresentanti dello Stato nei Consigli di amministrazione delle imprese di
-trasporto.
+conferisce il diritto ad una proporzionale rappresentanza nei loro Consigli di amministrazione.
+2Il Consiglio di Stato nomina i rappresentanti dello Stato nei Consigli di amministrazione delle
+imprese di trasporto.
 Competenza
-1Il contributo cantonale è accordato dal Consiglio di Stato, quando si tratta di una spesa unica
+1Il contributo cantonale è accordato dal Consiglio di Stato, quando si tratta di una spesa
 Art. 26
-fino a fr. 500’000.-- o di una spesa ricorrente fino a fr. 100’000.- annui e, negli altri casi, dal Gran Consiglio.
-2Il contributo comunale è accordato secondo le competenze stabilite dalla Legge organica comunale.
+unica fino a fr. 500’000.-- o di una spesa ricorrente fino a fr. 100’000.- annui e, negli altri casi, dal
+Gran Consiglio.
+2Il contributo comunale è accordato secondo le competenze stabilite dalla Legge organica
+comunale.
 Imprese di trasporto:
 a) obblighi
-1Le imprese di trasporto beneﬁciarie dei contributi devono adottare tutte le disposizioni
-Art. 2713)
+13
+1Le imprese di trasporto beneficiarie dei contributi devono adottare tutte le disposizioni
+Art. 27
 necessarie per assicurare un servizio attrattivo per l’utenza ed una sua gestione economica.
-2
-Sono inoltre tenute a fornire in ogni tempo tutte le informazioni richieste dall’Autorità preposta al
-ﬁnanziamento, in particolare quelle relative allo stato tecnico dei loro impianti. La medesima autorità può
-visionare tutti gli atti contabili dell’impresa.
-3Devono pure allestire un conto d’esercizio, secondo le norme federali, unitamente ad una statistica delle
-prestazioni e del numero dei viaggiatori per ogni linea.
-4
-Al momento della presentazione dei risultati, ove non possa coprire i suoi costi globali per il tramite dei
-suoi prodotti e delle prestazioni ﬁnanziarie del Cantone e dei Comuni ﬁssate nel mandato di prestazione,
-l’impresa risponde del disavanzo. Essa lo riporta a conto nuovo. Ove i prodotti e le prestazioni ﬁnanziarie
-del Cantone e dei Comuni superino i costi globali, l’impresa dispone di un eccedente di prodotti. Nella
-misura in cui essi provengono da linee d’importanza cantonale, li mette in riserva per la copertura di futuri
-disavanzi.
+2Sono inoltre tenute a fornire in ogni tempo tutte le informazioni richieste dall’Autorità preposta al
+finanziamento, in particolare quelle relative allo stato tecnico dei loro impianti. La medesima
+autorità può visionare tutti gli atti contabili dell’impresa.
+3Devono pure allestire un conto d’esercizio, secondo le norme federali, unitamente ad una
+statistica delle prestazioni e del numero dei viaggiatori per ogni linea.
+4Al momento della presentazione dei risultati, ove non possa coprire i suoi costi globali per il
+tramite dei suoi prodotti e delle prestazioni finanziarie del Cantone e dei Comuni fissate nel
+mandato di prestazione, l’impresa risponde del disavanzo. Essa lo riporta a conto nuovo. Ove i
+prodotti e le prestazioni finanziarie del Cantone e dei Comuni superino i costi globali, l’impresa
+dispone di un eccedente di prodotti. Nella misura in cui essi provengono da linee d’importanza
+cantonale, li mette in riserva per la copertura di futuri disavanzi.
 b) condizioni
-1Le imprese beneﬁciarie del contributo, in sintonia con l’oﬀerta stabilita, possono essere
+11
+
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+13
+Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+12
+
+4
+
+1Le imprese beneficiarie del contributo, in sintonia con l’offerta stabilita, possono essere
 Art. 28
-obbligate in particolare a collaborare tra di loro e ad associarsi per taluni obiettivi, come l’acquisto di
-materiale standard, l’utilizzazione comune di oﬃcine e depositi, la partecipazione a comunità tariﬀali ed altri
-scopi analoghi.
+obbligate in particolare a collaborare tra di loro e ad associarsi per taluni obiettivi, come l’acquisto
+di materiale standard, l’utilizzazione comune di officine e depositi, la partecipazione a comunità
+tariffali ed altri scopi analoghi.
 2I contributi possono essere subordinati ad una cooperazione o fusione con altre imprese o ad un
-cambiamento del modo di trasporto o ad altre misure di razionalizzazione in funzione dell’offerta stabilita.
+cambiamento del modo di trasporto o ad altre misure di razionalizzazione in funzione dell’offerta
+stabilita.
 
 CAPITOLO II
 Linee d’importanza cantonale
 Modalità di finanziamento
-1
-Art. 2914)
-Il Cantone contribuisce al ﬁnanziamento dell’oﬀerta di trasporto pubblico per le linee
+14
+1Il Cantone contribuisce al finanziamento dell’offerta di trasporto pubblico per le linee
+Art. 29
 d’importanza cantonale e richiede la partecipazione dei Comuni.
-2
-Tutti i Comuni del Cantone partecipano al ﬁnanziamento del costo non coperto delle spese di gestione
-delle linee regionali secondo le normative federali, delle linee che servono località periferiche o servizi
-centrali e delle linee transfrontaliere.
-3
-I Comuni serviti dalle linee urbane d’importanza cantonale e dalle linee che servono i posteggi di
+2Tutti i Comuni del Cantone partecipano al finanziamento del costo non coperto delle spese di
+gestione delle linee regionali secondo le normative federali, delle linee che servono località
+periferiche o servizi centrali e delle linee transfrontaliere.
+3I Comuni serviti dalle linee urbane d’importanza cantonale e dalle linee che servono i posteggi di
 corrispondenza per utenti proveniente prevalentemente dall’esterno (Park and Ride) partecipano al
 finanziamento del costo non coperto delle spese di gestione.
-4
-Nel caso di investimenti per opere del sistema ferroviario regionale di cui beneﬁciano più regioni del
-Cantone, i Comuni possono essere esonerati dal versamento di contributi.
-5
-I crediti necessari al pagamento della quota cantonale sono decisi dal Gran Consiglio con il preventivo.
+4Nel caso di investimenti per opere del sistema ferroviario regionale di cui beneficiano più regioni
+del Cantone, i Comuni possono essere esonerati dal versamento di contributi.
+5L’impegno finanziario per gli aiuti di cui al cpv. 1 è determinato ogni 4 anni dal Gran Consiglio
+all’inizio della legislatura.
+6Il Consiglio di Stato determina annualmente, tenuto conto del credito quadriennale concesso ai
+sensi del cpv. 5, il contributo versato per il finanziamento dell’offerta di trasporto pubblico.
 Tassi di partecipazione dei Comuni
 a) regola generale
-1
-Art. 3015)
-Per le prestazioni richieste di cui all’art. 23, cpv. 2, lett. a:
-a)
-Tutti i Comuni del Cantone partecipano ﬁno ad un massimo del 10% alla quota netta a carico del
-Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è calcolato sulla base
-della chiave di riparto fissata per la Comunità tariffale.
-b) I Comuni serviti dalle linee di cui all’art. 29 cpv. 3 partecipano nella misura del 50% al ﬁnanziamento
-del costo non coperto lordo.
-2
-Dedotti i contributi federali e/o di terzi, la partecipazione ﬁnanziaria dei Comuni sull’onere residuo ai sensi
-dell’art. 23 è la seguente:
+15
+1Per le prestazioni richieste di cui all’art. 23, cpv. 2, lett. a:
+Art. 30
+a) Tutti i Comuni del Cantone partecipano fino ad un massimo del 25% alla quota netta a carico
+del Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è calcolato
+16
+sulla base della chiave di riparto fissata per la Comunità tariffale.
+b) I Comuni serviti dalle linee di cui all’art. 29 cpv. 3 partecipano nella misura del 50% al
+finanziamento del costo non coperto lordo.
+2Dedotti i contributi federali e/o di terzi, la partecipazione finanziaria dei Comuni sull’onere residuo
+ai sensi dell’art. 23 è la seguente:
 a) fino al 50% per gli investimenti di cui all’articolo 23 cpv. 1 lett. a), b), c);
 b) del 50% per le spese di gestione di cui all’articolo 23 cpv. 2 lett. b) e c);
 c) fino al 50% per le spese di gestione di cui all’art. 23 cpv. 2 lett. d) e e);
-d) ﬁno al 50% per interventi infrastrutturali a favore di linee d’importanza cantonale su strade comunali, di
-cui all’art. 20 cpv. 3.
-3
-Il contributo dei Comuni per gli investimenti è stabilito in funzione dei vantaggi loro derivanti, come, ad
-esempio, il miglioramento dell’accessibilità e della sicurezza locali, la riduzione delle immissioni, la migliore
-sistemazione urbanistica. Nello stabilire il contributo si tiene pure conto della capacità economica dei
-Comuni stessi.
+d) fino al 50% per interventi infrastrutturali a favore di linee d’importanza cantonale su strade
+comunali, di cui all’art. 20 cpv. 3.
+3Il contributo dei Comuni per gli investimenti è stabilito in funzione dei vantaggi loro derivanti,
+come, ad esempio, il miglioramento dell’accessibilità e della sicurezza locali, la riduzione delle
+immissioni, la migliore sistemazione urbanistica. Nello stabilire il contributo si tiene pure conto della
+capacità economica dei Comuni stessi.
 Art. 31
 
-…16)
+17
+
+…
 
 Ripartizione della partecipazione tra i Comuni
 1I Comuni stabiliscono consensualmente le rispettive quote di partecipazione.
 Art. 32
 2In caso di mancato accordo o di inerzia, la ripartizione è stabilita dal Consiglio di Stato, nell’ambito
-dell’oﬀerta di trasporto, in base ai vantaggi, alle prestazioni oﬀerte, alla popolazione residente ed alla forza
-finanziaria.
+dell’offerta di trasporto, in base ai vantaggi, alle prestazioni offerte, alla popolazione residente ed
+alla forza finanziaria.
 Convenzioni con Cantoni o regioni confinanti
-1I rapporti con i Cantoni o le regioni conﬁnanti che hanno per oggetto servizi di reciproco
+1I rapporti con i Cantoni o le regioni confinanti che hanno per oggetto servizi di
 Art. 33
-interesse, vengono regolati con apposite Convenzioni, che devono in particolare speciﬁcare le rispettive
-partecipazioni finanziarie.
-2Le Convenzioni sono stipulate dalle Autorità competenti a decidere sul finanziamento secondo l’articolo 26.
+reciproco interesse, vengono regolati con apposite Convenzioni, che devono in particolare
+specificare le rispettive partecipazioni finanziarie.
+
+14
+
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; precedenti modifiche: BU
+2003, 154; BU 2005, 53.
+15
+Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modifica: BU
+2003, 154.
+16
+Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
+17
+Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+
+5
+
+2Le Convenzioni sono stipulate dalle Autorità competenti a decidere sul finanziamento secondo
+
+l’articolo 26.
 CAPITOLO III
 Linee d’importanza locale
 Principio
@@ -325,175 +401,113 @@ CAPITOLO IV
 Partecipazione finanziaria dei privati
 
 Tassa di collegamento
-
-1I titolari di diritti reali o personali su ediﬁci ed impianti privati, generatori di importanti correnti di
+1I titolari di diritti reali o personali su edifici ed impianti privati, generatori di importanti
 Art. 35
-traﬃco, sono tenuti a partecipare alle spese per il collegamento alla rete di trasporto pubblico e per
-l’esercizio della relativa linea.
-2L’ammontare della tassa, che non può superare il 50% del disavanzo d’esercizio, è ﬁssato dal Consiglio di
-Stato.
-3L’importo a carico di ciascun obbligato è deﬁnito in funzione del volume di traﬃco generato e dei vantaggi
-particolari ottenuti.
+correnti di traffico, sono tenuti a partecipare alle spese per il collegamento alla rete di trasporto
+pubblico e per l’esercizio della relativa linea.
+2L’ammontare della tassa, che non può superare il 50% del disavanzo d’esercizio, è fissato dal
+Consiglio di Stato.
+3L’importo a carico di ciascun obbligato è definito in funzione del volume di traffico generato e dei
+vantaggi particolari ottenuti.
 4Il Regolamento stabilisce le ulteriori condizioni.
-5
-I privati interessati possono ricorrere contro il suo ammontare al Tribunale cantonale amministrativo, nel
-termine di 30 giorni dall’approvazione dell’offerta da parte del Gran Consiglio.17)
+5I privati interessati possono ricorrere contro il suo ammontare al Tribunale cantonale
+18
+amministrativo, nel termine di 30 giorni dall’approvazione dell’offerta da parte del Gran Consiglio.
+19
 
-CAPITOLO V18)
+CAPITOLO V
 Traffico regionale
 Art. 35a
 
-…19)
+20
+
+…
+
 TITOLO V
 Servizi integrativi
-
 Definizione
 Art. 36
-Sono considerati servizi integrativi quelli al beneﬁcio di una concessione federale II o sottratti alla
-privativa della Confederazione, adibiti al trasporto di passeggeri in particolare nelle fasce orarie marginali,
-nei giorni festivi o nelle zone discoste a debole domanda.
+Sono considerati servizi integrativi quelli al beneficio di una concessione federale II o
+sottratti alla privativa della Confederazione, adibiti al trasporto di passeggeri in particolare nelle
+fasce orarie marginali, nei giorni festivi o nelle zone discoste a debole domanda.
 Servizi d’importanza cantonale:
 a) condizioni e competenza finanziaria
 1Il Cantone, consultate le imprese interessate e d’intesa con i Municipi interessati e le
 Art. 37
-Commissioni regionali, può assegnare contributi ai servizi integrativi d’importanza cantonale (art. 3 cpv. 1 in
-analogia), quando:
+Commissioni regionali, può assegnare contributi ai servizi integrativi d’importanza cantonale (art. 3
+cpv. 1 in analogia), quando:
 a) le finalità del trasporto rispondono agli obiettivi della presente legge;
-b)
-la domanda di trasporto viene soddisfatta con un impiego più funzionale dei mezzi e migliori eﬀetti
-ambientali, rispetto ai servizi di linea;
-c)
-i costi d’esercizio non sono coperti ed il loro rapporto con la qualità del servizio ed il suo grado
+b) la domanda di trasporto viene soddisfatta con un impiego più funzionale dei mezzi e migliori
+effetti ambientali, rispetto ai servizi di linea;
+c) i costi d’esercizio non sono coperti ed il loro rapporto con la qualità del servizio ed il suo grado
 d’impiego è conveniente.
 2La competenza ad accordare i contributi avviene conformemente all’art. 26.
 b) contributi: destinazione ed entità
-1I contributi ai servizi integrativi d’importanza cantonale sono concessi secondo i principi stabiliti
+1I contributi ai servizi integrativi d’importanza cantonale sono concessi secondo i principi
 Art. 38
-agli articoli da 22 a 24.
-2La ripartizione del ﬁnanziamento tra Cantone e Comuni è stabilita secondo le modalità indicate agli articoli
-30 e 31; quella tra i Comuni secondo l’articolo 32.
+stabiliti agli articoli da 22 a 24.
+2La ripartizione del finanziamento tra Cantone e Comuni è stabilita secondo le modalità indicate
+agli articoli 30 e 31; quella tra i Comuni secondo l’articolo 32.
 Servizi d’importanza locale
 Art. 39
 I Comuni possono sostenere servizi integrativi a livello locale.
 Convenzione
-1I rapporti con i beneﬁciari dei contributi sono regolati da convenzioni che indicano in particolare
+1I rapporti con i beneficiari dei contributi sono regolati da convenzioni che indicano in
 Art. 40
-la loro durata, il servizio prestato, le modalità d’esecuzione ed il contributo concesso.
+particolare la loro durata, il servizio prestato, le modalità d’esecuzione ed il contributo concesso.
 2La Convenzione è stipulata dal Consiglio di Stato.
+18
+
+Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
+Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+20
+Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L 10.3.1998 BU 1998, 155.
+19
+
+6
+
 3A livello comunale la Convenzione è stipulata dal Municipio con la ratifica del suo legislativo.
+
 Rapporti e controlli
-1I beneﬁciari del contributo sono tenuti a sottoporre al Consiglio di Stato rispettivamente al
+1I beneficiari del contributo sono tenuti a sottoporre al Consiglio di Stato rispettivamente
 Art. 41
-Municipio un rapporto annuale sullo svolgimento del servizio, corredato dai dati ﬁnanziari ed a fornire tutte
-le informazioni richieste, relative in particolare alla sicurezza.
+al Municipio un rapporto annuale sullo svolgimento del servizio, corredato dai dati finanziari ed a
+fornire tutte le informazioni richieste, relative in particolare alla sicurezza.
 2Il Consiglio di Stato ed i Municipi hanno il diritto di procedere ai controlli necessari.
 TITOLO VI
 Disposizioni finali
 Sanzioni e ricorsi
-
 Art. 42
-Contro le decisioni del Consiglio di Stato che impongono la revoca o la restituzione totale o
-parziale dei contributi da parte del beneficiario, è dato ricorso al Tribunale cantonale amministrativo.
+Contro le decisioni del Consiglio di Stato che impongono la revoca o la restituzione
+totale o parziale dei contributi da parte del beneficiario, è dato ricorso al Tribunale cantonale
+amministrativo.
 Disposizioni speciali
 a) Commissioni regionali
-1Se le Commissioni regionali non sono ancora costituite, la pianiﬁcazione cantonale, l’oﬀerta di
+1Se le Commissioni regionali non sono ancora costituite, la pianificazione cantonale,
 Art. 43
-trasporto e la costituzione di comunità tariﬀali, sono elaborate dal Consiglio di Stato in collaborazione con i
-Comuni e le imprese interessate.
+l’offerta di trasporto e la costituzione di comunità tariffali, sono elaborate dal Consiglio di Stato in
+collaborazione con i Comuni e le imprese interessate.
 2Le altre disposizioni in materia rimangono invariate.
 b) Comunità tariffali
-1Per motivi d’opportunità o d’urgenza, il Cantone può decidere la costituzione di comunità tariﬀali
+1Per motivi d’opportunità o d’urgenza, il Cantone può decidere la costituzione di
 Art. 44
-in attesa dell’adozione della pianificazione cantonale e dell’offerta di trasporto.
-2La procedura applicata per analogia è quella prevista per l’allestimento dell’oﬀerta (art. 9 segg.) e le
-competenze sono quelle stabilite dalla presente legge (art. 26).
+comunità tariffali in attesa dell’adozione della pianificazione cantonale e dell’offerta di trasporto.
+2La procedura applicata per analogia è quella prevista per l’allestimento dell’offerta (art. 9 segg.) e
+le competenze sono quelle stabilite dalla presente legge (art. 26).
 Disposizioni abrogative
 Art. 45
-Con la sua entrata in vigore la presente legge abroga la Legge di sovvenzione cantonale alla
-costituzione delle ferrovie del 24 gennaio 1902.
+Con la sua entrata in vigore la presente legge abroga la Legge di sovvenzione
+cantonale alla costituzione delle ferrovie del 24 gennaio 1902.
 Entrata in vigore
-1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
+1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 46
-Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 20)
+nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.21
 
 Pubblicata nel BU 1995, 39.
 
-Note:
-1)
-
-Ora L sulle poste del 30 aprile 1997; RS 783.0
-
-2)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
-3)
-
-Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
-
-4)
-
-Titolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
-
-5)
-
-Art. introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
-
-6)
-
-Nota marginale modificata dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
-
-7)
-
-Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
-
-8)
-
-Art. abrogati dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
-
-9)
-
-Art. introdotto dalla L 11.5.2004; in vigore dal 2.7.2004 - BU 2004, 271.
-
-10)
-
-Cpv. introdotto dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
-11)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
-12)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
-13)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
-14)
-Art. modiﬁcato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modiﬁca:
-BU 2003, 154.
-15)
-Art. modiﬁcato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modiﬁca:
-BU 2003, 154.
-
-16)
-
-Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
-17)
-
-Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
-
-18)
-
-Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
-
-19)
-Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L
-10.3.1998 - BU 1998, 155.
-20)
+21
 
 Entrata in vigore: 1° marzo 1995 - BU 1995, 39.
+
+7
