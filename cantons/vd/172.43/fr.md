@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.43"
 title: "LOI sur la Caisse de pensions de l'Etat de Vaud"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/94979/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18805"
 format: "pdf"
 ---
 
-Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.01.2007 (en vigueur)
+Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la Caisse de pensions de l'Etat de Vaud
@@ -420,7 +420,7 @@ degré d'assurance constant.
 Art. 24
 Degré d'activité et degré d'assurance 4
 1
-En cas d'activité à temps partiel, le degré de cette activité, exprim¿ en pour cent, doit être enregistré tout au long de
+En cas d'activité à temps partiel, le degré de cette activité, exprimé en pour cent, doit être enregistré tout au long de
 l'affiliation.
 2
 
@@ -524,9 +524,13 @@ Art. 30
 Salaire assuré 4
 1
 Le salaire assuré est, selon les circonstances :
-a. la moyenne arithmétique des salaires cotisants des trois dernières ann¿es d'assurance précédant la mise au
-bénéfice d'une prestation de retraite;
-b. le dernier salaire cotisant lors de la mise au bénéfice d'une prestation d'invalidité ou de survivant d'assuré.
+a.
+b.
+
+la moyenne arithmétique des salaires cotisants des trois dernières années d'assurance précédant la mise au
+bénéfice d'une prestation de retraite ;
+le dernier salaire cotisant lors de la mise au bénéfice d'une prestation d'invalidité ou de survivant d'assuré.
+
 Art. 31
 Années de cotisations et d'assurance 3
 1
@@ -644,25 +648,27 @@ a) En général
 Les prestations d'invalidité, de conjoint et d'enfant, l'allocation de conjoint et le supplément temporaire AI, versés par la
 Caisse à un assuré devenu invalide, à ses ayants droit ou à ceux d'un assuré décédé sont réduits lorsque, globalement ou
 cumulés avec des prestations de même nature provenant
-– de l'Etat (ou d'un autre employeur, art. 6 et 9) ou d'une assurance-maladie ou accidents au paiement des primes
-de laquelle l'Etat (ou un autre employeur, art. 6 et 9) participe,
+Art. 36
+
+–
+
+de l'Etat (ou d'un autre employeur, art. 6 et 9) ou d'une assurance-maladie ou accidents au paiement des
+primes de laquelle l'Etat (ou un autre employeur, art. 6 et 9) participe,
 – de l'assurance-accidents fédérale A, de l'assurance militaire Bou d'une autre assurance-maladie ou accidents
 obligatoire en vertu de la législation fédérale C,
 – de l'assurance-invalidité Det de l'assurance-vieillesse et survivants Efédérales,
 ils excèdent,
 a. en cas de décès ou d'invalidité définitive de l'assuré, le salaire maximum actuel de la classe finale de la fonction
-dans laquelle il était colloqué lors de la cessation de ses fonctions, y compris les allocations familiales;
+dans laquelle il était colloqué lors de la cessation de ses fonctions, y compris les allocations familiales ;
 b. en cas d'invalidité temporaire de l'assuré, le salaire brut dont il est privé, y compris les allocations familiales,
 mais diminué des cotisations aux assurances sociales fédérales et à la Caisse de pensions.
-Art. 36
-
-2
-
-En cas d'invalidité partielle, les maxima indiqués à l'alinéa 1, lettres a et b, sont réduits proportionnellement.
 
 172.43
+2
 
 L. Caisse de pensions
+
+En cas d'invalidité partielle, les maxima indiqués à l'alinéa 1, lettres a et b, sont réduits proportionnellement.
 
 3
 
@@ -754,16 +760,16 @@ Sur préavis du Conseil d'administration, le Conseil d'Etat peut déclarer la r�
 catégories d'assurés, notamment au personnel soignant des établissements hospitaliers et au personnel gardien des
 établissements de détention et d'internement. Le Conseil d'administration applique à chaque assuré l'âge de retraite lié à sa
 fonction.
-4
-
-Le Conseil d'Etat peut fixer l'âge minimum de retraite à 57 ans pour les fonctionnaires de police dont l'activité ne permet
-pas d'être exercée au-delà de cet âge pour des motifs de sécurité publique liés aux risques engendrés. Le Conseil d'Etat fixe
-les conditions et modalités dans un règlement préalablement soumis au Conseil d'administration.
 
 Salaires, retraites, assurances du personnel de l'État
 
 172.43
 
+4
+
+Le Conseil d'Etat peut fixer l'âge minimum de retraite à 57 ans pour les fonctionnaires de police dont l'activité ne permet
+pas d'être exercée au-delà de cet âge pour des motifs de sécurité publique liés aux risques engendrés. Le Conseil d'Etat fixe
+les conditions et modalités dans un règlement préalablement soumis au Conseil d'administration.
 Art. 43a
 Retraite anticipée 4, 7
 1
@@ -910,10 +916,14 @@ prévues aux articles 12 et 13; cette durée entre dans le compte des années de
 b) Montant de la prestation 3, 4, 7
 ba) Dans le plan de base
 1
-En dérogation à l'article 35, la pension court dès le jour où l'assuré a épuisé son droit à un salaire; elle prend fin
-– au jour indiqué par le rapport médical ou de la reprise effective du travail, si celle-ci est ant¿rieure;
-– dès le jour de la cessation définitive des fonctions.
+En dérogation à l'article 35, la pension court dès le jour où l'assuré a épuisé son droit à un salaire ; elle prend fin
 Art. 53
+
+–
+–
+
+au jour indiqué par le rapport médical ou de la reprise effective du travail, si celle-ci est antérieure ;
+dès le jour de la cessation définitive des fonctions.
 
 2
 
@@ -956,17 +966,16 @@ années potentielles sont comptées au degré moyen d'assurance au moment de la 
 
 Dans le plan complémentaire, la pension est fixée conformément aux principes de l'article 53a.
 
+Salaires, retraites, assurances du personnel de l'État
 4
+
+172.43
 
 En cas d'invalidité partielle, la pension est calculée,
 – proportionnellement au taux d'invalidité par rapport à une activité à temps complet, lorsque l'assuré ne pourrait
 plus exercer d'activité à temps complet;
 – sur la différence entre l'ancien et le nouveau salaire assuré, lorsque l'intéressé est déplacé dans une autre
 fonction avec un salaire réduit, mais sans modification de son degré d'activité.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
 
 Procédure 4
 a) En général
@@ -1063,17 +1072,16 @@ cet assuré conformément à l'article 55, alinéa 3.
 
 La pension du conjoint d'un pensionné est égale à 60 % de la pension qu'avait ce pensionné à son décès.
 
+172.43
+
+L. Caisse de pensions
+
 c) Réduction de la pension
 Art. 62
 1
 Lorsque le mariage a été contracté par un pensionné ou un assuré, ayant atteint l'âge minimum de la retraite, avec un
 conjoint d'au moins quinze ans plus jeune que lui, la pension est réduite de 3 % par année complète de différence d'âge
 dépassant quinze ans, mais de 50 % au maximum. Aucune réduction n'est opérée si un enfant est issu du mariage.
-
-172.43
-
-L. Caisse de pensions
-
 d) Remariage
 Art. 63
 1
@@ -1159,16 +1167,21 @@ Art. 69
 Définition de l'enfant
 1
 Donne droit à une pension au sens de l'article 66,
-a. l'enfant uni par un lien de filiation ¿ l'assuré ou au pensionné (art. 252 CCS) A;
-b. l'enfant auquel l'assuré ou le pensionné a fourni des soins et pourvu à son éducation en vue de l'adoption (art.
-264 CCS);
-c. l'enfant recueilli (art. 28, al. 3, LAVS) B.
 
 Salaires, retraites, assurances du personnel de l'État
 
-SECTION VII
+a.
+b.
+c.
 
 172.43
+
+l'enfant uni par un lien de filiation à l'assuré ou au pensionné (art. 252 CCS) A;
+l'enfant auquel l'assuré ou le pensionné a fourni des soins et pourvu à son éducation en vue de l'adoption
+(art. 264 CCS) ;
+l'enfant recueilli (art. 28, al. 3, LAVS) B.
+
+SECTION VII
 
 LA PRESTATION DE SORTIE. 3
 
@@ -1247,17 +1260,18 @@ Divorce 3
 En cas de divorce, le juge peut décider qu'une partie de la prestation de sortie acquise par un conjoint pendant la durée du
 mariage sera transférée à l'institution de prévoyance de l'autre conjoint.
 2
-3
 
 L'article 82h est applicable par analogie.
-
-La Caisse informe l'assuré que le rachat des années d'assurance ainsi réduites est possible en tout temps, l'article 17 n'étant
-pas applicable. Toutefois, au-delà de 55 ans, le rachat doit intervenir dans un délai de six mois, dès jugement de divorce
-définitif et exécutoire.
 
 172.43
 
 L. Caisse de pensions
+
+3
+
+La Caisse informe l'assuré que le rachat des années d'assurance ainsi réduites est possible en tout temps, l'article 17 n'étant
+pas applicable. Toutefois, au-delà de 55 ans, le rachat doit intervenir dans un délai de six mois, dès jugement de divorce
+définitif et exécutoire.
 
 SECTION VIII
 
@@ -1309,7 +1323,7 @@ de la rente selon l'article 34 LAVS A;
 
 3
 
-Le montant des suppléments temporaires en cours ne peut être r¿duit.
+Le montant des suppléments temporaires en cours ne peut être réduit.
 
 4
 
@@ -1350,6 +1364,8 @@ Art. 79a
 Durée de l'avance 7
 1
 L'avance AVS est servie mensuellement dès la retraite effective.
+
+Salaires, retraites, assurances du personnel de l'État
 2
 
 Sous réserve des alinéas 3 et 4, l'assuré fixe librement la date de fin de versement de l'avance.
@@ -1362,12 +1378,11 @@ Cette date ne peut être ultérieure à l'ouverture du droit à la rente de viei
 
 La durée du droit à l'avance AVS ne peut être inférieure à six mois.
 
-Salaires, retraites, assurances du personnel de l'État
 5
 
-172.43
-
 Dans tous les cas, l'avance est supprimée dès le décès du retraité.
+
+172.43
 
 Art. 80
 Montant de l'avance 3, 4, 7
@@ -1455,13 +1470,13 @@ Frais administratifs 3
 1
 Les demandes fermes de versement anticipé ou de mise en gage ne sont exécutées que si l'assuré s'est acquitté des frais
 administratifs.
-2
-
-Le Conseil d'administration fixe le montant forfaitaire de ces frais.
 
 172.43
+2
 
 L. Caisse de pensions
+
+Le Conseil d'administration fixe le montant forfaitaire de ces frais.
 
 Art. 82h
 Réduction des prestations assurées 3, 4, 7
@@ -1636,17 +1651,17 @@ prestations échues de la Caisse peuvent être compensées avec toute somme due 
 Dans la même mesure, la Caisse retient, sur demande de l'Etat, les montants nécessaires au remboursement de sommes
 dues à celui-ci par des assurés, pensionnés ou leurs ayants droit ensuite de leur activité. L'article 39, alinéa 2, LPP Best
 réservé jusqu'à concurrence des prestations minimales obligatoires prévues par cette loi.
+
+172.43
+
+L. Caisse de pensions
+
 Art. 89
 Subrogation
 1
 La Caisse est subrogée dans les droits de l'assuré, du pensionné ou de ses ayants droit à l'égard du tiers responsable de
 l'invalidité ou du décès, jusqu'à concurrence de la valeur actuelle de ses prestations à la date du début de celles-ci, dans la
 mesure où, jointes à l'indemnité versée par le tiers, elles excèdent le dommage.
-
-172.43
-
-L. Caisse de pensions
-
 Art. 90
 Emploi des prestations
 1
@@ -1685,8 +1700,8 @@ L'assuré, le pensionné ou leurs ayants droit ainsi que l'employeur peuvent att
 la Caisse et du Conseil d'administration portant sur leurs droits et leurs obligations.
 2
 
-L'action est adressée au Tribunal cantonal des assurances ou au Conseil d'administration, qui la transmet immédiatement
-au tribunal. Les dispositions de la LPP Aet des assurances y relatives sont applicables.
+L'action est adressée au Tribunal cantonal ou au Conseil d'administration, qui la transmet immédiatement au Tribunal. Les
+dispositions de la LPP A et des assurances y relatives sont applicables.
 3
 
 Au surplus, les dispositions générales de procédure de la loi sur le Tribunal cantonal des assurances Bsont applicables.
@@ -1715,9 +1730,9 @@ Les personnes qui ont touché de la Caisse des prestations qui n'étaient pas du
 de l'article 96.
 2
 
-Lorsque des prestations ont été obtenues de manière abusive, la Caisse réclame des intérêts fixés au taux prévu à l'article 7
-de l'Ordonnance féd¿rale sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (OLP) A.
-L'article 131 est réservé.
+Lorsque des prestations ont été obtenues de manière abusive, la Caisse réclame des intérêts fixés au taux prévu à
+l'article 7 de l'Ordonnance fédérale sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et
+invalidité (OLP) A. L'article 131 est réservé.
 3
 
 Le Conseil d'administration libère l'intéressé de tout ou partie de la restitution due selon l'alinéa 1, lorsqu'il était de bonne
@@ -1742,7 +1757,7 @@ Pour le surplus, l'article 41 LPP Bs'applique.
 Salaires, retraites, assurances du personnel de l'État
 
 Chapitre VII
-Art. 97 3
+3
 
 …
 
@@ -1761,6 +1776,8 @@ Art. 100 3
 Art. 101 3
 
 …
+
+Art. 97
 
 Chapitre VIII
 
@@ -1837,15 +1854,16 @@ h. peut faire des propositions sur toute question intéressant la Caisse, et not
 modifications de la présente loi;
 i. est consultée sur tout projet de règlement de la compétence du Conseil d'administration conférée en vertu de la
 présente loi.
+
+172.43
+
+L. Caisse de pensions
+
 Conseil d'administration 4
 a) Composition
 1
 Le Conseil d'administration se compose de six membres.
 Art. 108
-
-172.43
-
-L. Caisse de pensions
 
 2
 
@@ -1945,6 +1963,11 @@ d'administration.
 
 Sauf décision contraire, le directeur de la Caisse des retraites populaires ou son remplaçant assiste, avec voix consultative,
 aux séances de l'Assemblée des délégués et du Conseil d'administration.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 Art. 116
 Rétribution
 1
@@ -1954,11 +1977,7 @@ de la gérante.
 
 Ces rétributions sont à la charge de la Caisse.
 
-Salaires, retraites, assurances du personnel de l'État
-
 SECTION II
-
-172.43
 
 GESTION FINANCIÈRE
 
@@ -2037,6 +2056,10 @@ d'exploitation prévisionnel à dix ans.
 
 Elle consulte l'expert mentionné à l'article 127 en vue de leur établissement.
 
+172.43
+
+L. Caisse de pensions
+
 b) Expertise
 Art. 127
 1
@@ -2053,11 +2076,6 @@ c) Mesures d'adaptation 5
 Art. 128
 1
 Le Conseil d'Etat informe le Grand Conseil des conclusions de l'expert.
-
-172.43
-
-L. Caisse de pensions
-
 2
 
 Il lui propose les mesures d'adaptation adéquates si le degré de couverture au bilan de la Caisse est inférieur, durablement
@@ -2136,6 +2154,11 @@ Art. 134
 1
 Les personnes affiliées à la Caisse selon la législation abrogée et qui ne pourraient plus l'être selon la présente loi peuvent
 rester assurées à la Caisse.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 d) Traitement cotisant
 Art. 135
 1
@@ -2154,13 +2177,8 @@ remboursement, avec intérêt, de l'éventuel rachat effectué pour abaisser leu
 l'article 43 en comptant 35 années d'assurance.
 2
 
-Seul est remboursé le rachat effectivement versé par l'assur¿e, à l'exclusion des montants provenant de la prévoyance
+Seul est remboursé le rachat effectivement versé par l'assurée, à l'exclusion des montants provenant de la prévoyance
 constituée auprès d'un précédent employeur.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 g) Assurées de plus de 49 ans
 Art. 138
 1
@@ -2227,8 +2245,13 @@ Art. 143 3
 m) Procureur général
 Art. 144
 1
-S'agissant du procureur général en fonction lors de l'entr¿e en vigueur de la présente loi, l'Etat prend à sa charge la totalité
+S'agissant du procureur général en fonction lors de l'entrée en vigueur de la présente loi, l'Etat prend à sa charge la totalité
 de la cotisation mentionnée à l'article 12.
+
+172.43
+
+L. Caisse de pensions
+
 Art. 144a 1, 3 …
 Art. 144b
 Capital vieillesse 3
@@ -2247,11 +2270,6 @@ Art. 144h
 1
 Le montant des prestations calculées (rentes, invalidité, décès et prestation de sortie) le jour précédant l'entrée en vigueur
 de la loi du 12 novembre 2001 est garanti à tous les assurés. La Caisse informe chaque assuré de ces montants.
-
-172.43
-
-L. Caisse de pensions
-
 Art. 144i 4, 6 …
 d) Composition du Conseil d'administration 4
 Art. 144j
@@ -2328,6 +2346,11 @@ application de l'alinéa 2 du présent article.
 Lorsque l'assuré est en train de s'acquitter d'un rachat par mensualités le jour précédant l'entrée en vigueur de la loi du 4
 octobre 2005, la prestation de sortie acquise est calculée comme si l'assuré s'était entièrement acquitté de son rachat. Les
 mensualités en cours restent dues sans changement.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 Art. 144n
 Ages d'entrée suite à l'augmentation de la durée d'assurance 7
 1
@@ -2354,11 +2377,6 @@ Restitution du rachat excédentaire 7
 Lorsqu'un assuré, présent dans la Caisse le 31 décembre 2005, dont l'âge minimum de la retraite était fixé à 57 ans et qui
 est né le 1er janvier 1954 ou ultérieurement, a effectué un rachat et réalise 37,5 années d'assurance avant l'âge minimum de
 la retraite de 58 ans, il a droit à la part excédentaire de son rachat.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 2
 
 Un règlement du Conseil d'administration détermine la manière de calculer la part excédentaire et les modalités de
@@ -2404,6 +2422,11 @@ Au cas où les prestations servies selon la présente loi seraient inférieures 
 prévoyance professionnelle vieillesse, survivants et invalidité ainsi que par la loi fédérale sur le libre passage dans la
 prévoyance professionnelle, survivants et invalidité B, la Caisse verserait à ses assurés, pensionnés et à leurs ayants droit les
 montants correspondant au moins aux prestations minimales obligatoires selon ces deux lois fédérales.
+
+172.43
+
+L. Caisse de pensions
+
 3
 
 …
@@ -2431,7 +2454,25 @@ Art. 149
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 148 ci-dessus.
-Entrée en vigueur: 01.01.1985.
+
+Chapitre XI
+
+Dispositions transitoires de la loi du 4 octobre 2005
+
+Art. 2
+1
+
+Un bilan sur l'effet des mesures structurelles prévues par la présente loi, en particulier par rapport à l'évolution du degré de
+couverture de la Caisse, sera établi dans le cadre de l'expertise au sens de l'article 127 de la loi sur la Caisse de pensions. Le
+bilan et l'expertise seront effectués la prochaine fois en 2010. Ils feront l'objet d'un rapport transmis par le Conseil d'Etat au
+Grand Conseil, le cas échéant accompagné de propositions de nouvelles mesures.
+Art. 3
+...
+1
+(L'article 3, alinéa 1 des dispositions transitoires de la loi du 4 otobre 2005 est abrogé par l'article 8, alinéa 2 du décret
+du 25 novembre 2008 relatif à la nouvelle classification des fonctions et à la nouvelle politique salariale de l'Etat de Vaud
+- RSV 172.320).
+Entrée en vigueur : 01.01.1985.
 
 1
 
@@ -2493,7 +2534,7 @@ Tableau des modifications ( LCP )
 172.43
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur la Caisse de pensions de l'Etat de Vaud (LCP)
 du 18.06.1984
@@ -2590,9 +2631,9 @@ Abrogation
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.07.1989
 
@@ -2609,13 +2650,13 @@ Alinéa(s)
 1c
 1d
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 1995 675)
 
@@ -2646,19 +2687,6 @@ Modification
 Introduction
 Modification
 Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 Introduction
 Modification
 Modification
@@ -2668,16 +2696,6 @@ Modification
 Modification
 Abrogation
 Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 172.43-03
 
@@ -2699,9 +2717,6 @@ C5, S10
 29
 31
 31
-
-Alinéa(s)
-
 36
 39
 42
@@ -2712,14 +2727,11 @@ Alinéa(s)
 48
 49
 
-3
-1 b, 3
-1
-3
-
 (RA/FAO 1995 675)
 
 bloc le 18.12.1995
+
+Alinéa(s)
 
 1 tt 8
 1a
@@ -2731,9 +2743,35 @@ bloc le 18.12.1995
 1 h, 2
 2
 2bis
-
+3
+1 b, 3
+1
+3
 3
 2
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 50
 51
@@ -2786,6 +2824,57 @@ bloc le 18.12.1995
 145
 146
 
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Abrogation
+Modification
+Introduction
+Abrogation
+Introduction
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Introduction
+Abrogation
+Modification
+Abrogation
+
 2
 2
 1-3
@@ -2797,7 +2886,6 @@ bloc le 18.12.1995
 
 3
 2
-
 3
 2
 3
@@ -2808,109 +2896,56 @@ bloc le 18.12.1995
 
 2
 
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Abrogation
-Introduction
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Introduction
-Abrogation
-Modification
-Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 172.43-04
 
@@ -2922,14 +2957,14 @@ EMPL :
 19.09.2001 am 3285
 
 1er débat :
-19.9.2001 am 3403, pm
-3492, 25.9.2001 pm
-3540,3545
+19.9.2001 am 3403,
+pm 3492,
+25.9.2001 pm 3540,3545
 
 2ème débat :
 9.10.2001 pm 3876,
-6.11.2001 am 4210, pm
-4238,4245
+6.11.2001 am 4210,
+pm 4238,4245
 
 3ème débat :
 12.11.2001 pm 4741, 4751
@@ -2968,51 +3003,30 @@ Alinéa(s)
 1 a, b
 1b
 
-(RA/FAO 2001 599)
+(RA/FAO 2002 656)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 12
 13
 15
 16
 16a
-
 16
 18
 21
 21a
 21b
-
-30.11.0002
-
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-
-30.11.0002
-
-Introduction
-
-1
-1, 2
-
-4,5
-1
-
 21c
-
 22
 23
 23a
@@ -3021,127 +3035,9 @@ Introduction
 26
 27
 28
-
-30.11.0002
-
-Modification
-Modification
-Modification
-Modification
-Introduction
-
-1,2
-
-2, 3
-1 a,c, 2
-1 a, 2
-1
-
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 16a, dont le texte sera le
-suivant: Sous réserve du
-droit fédéral, l¿assuré peut
-racheter les années
-manquantes dans le plan
-complémentaire, à
-concurrence de la somme
-des bonifications qu¿il aurait
-versées. Le rachat peut
-s¿étendre au maximum à la
-durée comprise entre
-l¿entrée dans le plan
-complémentaire et la date
-d¿entrée dans la Caisse en
-fonction du rachat opéré
-selon l¿article 16.Le calcul du
-rachat s¿opère sur la base
-du salaire soumis au plan
-complémentaire au moment
-de la décision de rachat.Le
-rachat de bonifications ayant
-fait l¿objet d¿un versement
-anticipé est exclusivement
-régi par l¿article 82i.
-historique article
-historique article
-historique article
-historique article
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 21b, dont le texte sera le
-suivant: Le plan de base est
-appliqué jusqu¿à un plafond
-dont le montant correspond à
-un salaire annuel brut de Fr.
-100'000.--, au niveau de
-l¿indice suisse des prix à la
-consommation applicable à
-l¿échelle des salaires de
-l¿Etat au moment de
-l¿entrée en vigueur de la
-présente loi.Le montant du
-plafond est automatiquement
-modifié dès que les salaires
-sont adaptés par le Conseil
-d¿Etat au coût de la vie sur
-la base de l¿indice des prix à
-la consommation ou
-revalorisés.
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 21c, dont le texte sera le
-suivant: La Caisse applique
-le système de la primauté
-des cotisations au sens de
-l¿article 15 LFLP au plan
-complémentaire.Le plan
-complémentaire concerne la
-part de salaire qui dépasse le
-montant du plafond (art. 21b).
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 28a
-
-30.11.0002
-
-Introduction
-
 28b
-
-30.11.0002
-
-Introduction
-
 28c
-
-30.11.0002
-
-Introduction
-
 28d
 28e
 29
@@ -3165,111 +3061,7 @@ Introduction
 52
 53
 53
-
-1 a-d
-2
-
-1
-1
-
-2,3
-1
-2
-3
-
-1
-1, 2
-3, 4
-
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 28a, dont le texte sera le
-suivant: Pour chaque assuré,
-la Caisse tient un avoir
-vieillesse individuel.
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 28ba, dont le texte sera
-le suivant: L¿avoir vieillesse
-comprend :a) les
-bonifications de vieillesse;b)
-le montant transféré par les
-autres institutions de
-prévoyance;c) les rachats;d)
-les intérêts;e) les bonus.
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 28c, dont le texte sera le
-suivant: Les bonifications de
-vieillesse sont calculées
-annuellement en pour-cent
-du salaire cotisant. Selon
-l¿âge de l¿assuré, les taux
-suivants sont appliqués :- de
-20 ans à 32 ans : 18%;- de
-33 ans à 42 ans : 19%;- de
-43 ans à 52 ans : 20%;- de
-53 ans à 62 ans : 21%;- dès
-63 ans : 18%.L¿âge
-déterminant le taux
-applicable au calcul de la
-bonification de vieillesse
-résulte de la différence entre
-l¿année civile en cours et
-l¿année de naissance.
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 53a
-
 53b
 54
 55
@@ -3293,48 +3085,41 @@ historique article
 81
 82h
 107
-108
-110
-110
-111
-112a
 
-117
+1
+1, 2
+Inconnue
+4,5
+1
 
-30.11.0002
+Inconnue
+Inconnue
+1,2
 
-Introduction
+2, 3
+1 a,c, 2
+1 a, 2
+1
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+1 a-d
+2
 
-30.11.0002
+1
+1
 
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
+2,3
+1
+2
+3
+
+1
+1, 2
+3, 4
+Inconnue
 
 2-4
 1, 3
@@ -3353,119 +3138,166 @@ Introduction
 2
 3
 1i
-1d
-1g
-2
-
-1
 
 Modification
-
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 53a, dont le texte sera le
-suivant: Dans le plan
-complémentaire, la pension
-est fixée en multipliant l¿avoir
-vieillesse déterminant par le
-taux de conversion du
-tableau IV correspondant à
-l¿âge terme.L¿avoir
-vieillesse déterminant
-comprend :- l¿avoir vieillesse
-acquis par l¿assuré à la
-naissance du droit à la rente
-d¿invalidité;- la somme des
-bonifications de vieillesse
-afférentes aux années
-potentielles jusqu¿à l¿âge
-terme, sans les intérêts.Les
-bonifications de vieillesse
-afférentes aux années
-potentielles sont calculées
-sur la base du dernier salaire
-soumis au plan
-complémentaire.
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 112a, dont le texte sera
-le suivant: Le comité de
-placement est composé
-paritairement de six
-personnes, trois élues par les
-assurés du plan
-complémentaire et trois
-nommées par le Conseil
-d¿Etat. Les membres du
-comité sont élus à la majorité
-simple pour quatre ans. Ils
-sont rééligibles.Le comité de
-placement peut s¿adjoindre
-l¿aide de spécialistes ou
-d¿experts dans le domaine
-des placements financiers.Il
-définit la politique de
-placement des avoirs des
-assurés du plan
-complémentaire. Il soumet
-ses propositions au Conseil
-d¿administration qui décide.
-historique article
-
-30.11.0002
-
-Introduction
+Modification
+Modification
 Modification
 Introduction
 Introduction
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
 Modification
 Modification
 Modification
 Abrogation
 Introduction
 Introduction
-
-144e
-
-30.11.0002
-
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
 Introduction
 
-144f
+RA 2002 656
 
-30.11.0002
+RA 2002 656
+RA 2002 656
 
-Introduction
+RA 2002 656
+RA 2002 656
+RA 2002 656
+RA 2002 656
+RA 2002 656
 
+RA 2002 656
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+108
+110
+110
+111
+112a
+117
 117
 119
 119a
@@ -3476,144 +3308,90 @@ Introduction
 129
 144c
 144d
+144e
+144f
+144g
+144h
+144i
+144j
+144k
 
+1d
+1g
+2
+Inconnue
+1
 3-5
 1
 2,3
 2
 1
 2
+Inconnue
+Inconnue
+Inconnue
+Inconnue
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 144d, dont le texte sera
-le suivant: A l¿entrée en
-vigueur de la loi du 12
-novembre 2001, l¿assuré
-déjà affilié à la CPEV, qui
-entre dans le plan
-complémentaire, voit sa
-prestation de sortie répartie
-entre les deux plans.La part
-versée dans le plan
-complémentaire à l¿avoir
-vieillesse est égale à la
-prestation de sortie acquise
-le jour précédant l¿entrée en
-vigueur de la loi du 12
-novembre 2001 divisée par le
-salaire cotisant acquis le jour
-précédant l¿entrée en
-vigueur de la loi du 12
-novembre 2001 et multiplié
-par la différence entre ledit
-salaire et le salaire cotisant
-du plan de base le jour de
-l¿entrée en vigueur de la loi.
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 144e, dont le texte sera
-le suivant:Jusqu¿à ce que le
-capital pilote du plan
-complémentaire ait atteint
-100%, le Conseil d¿Etat peut
-décider de verser aux
-assurés du plan
-complémentaire, dont la
-prestation de sortie est
-transférée du plan de base
-conformément à l¿article
-144d, alinéa 2, tout ou partie
-de la différence entre le
-montant d¿un éventuel
-bonus tel que calculé selon
-l¿article 28d, alinéa 2 et le
-montant du bonus obtenu sur
-la base d¿un capital pilote de
-100% du plan
-complémentaire.
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 144f, dont le texte sera le
-suivant: Le salaire cotisant
-dans le plan complémentaire
-des assurés touchés par
-l¿article 144d doit être au
-moins égal à la différence
-entre le salaire cotisant
-acquis le jour précédant
-l¿entrée en vigueur de la loi
-du 12 novembre 2001 et le
-salaire cotisant du plan de
-base.
+Modification
 
-30.11.0002
+historique
 
-144g
-
-144h
-144i
-144j
-144k
-
+Modification
 Introduction
-
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
 Introduction
 Introduction
 Introduction
 Introduction
 
-Par arrêté du 09.12.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 144g, dont le texte sera
-le suivant: En dérogation à
-l¿article 144d, les assurés
-âgés de 57 ans révolus (âge
-minimum de retraite à 60
-ans), respectivement de 54
-ans révolus (âge minimum de
-retraite à 57 ans) le jour
-précédant l¿entrée en
-vigueur de la loi du 12
-novembre 2001 peuvent
-demander à ne pas entrer
-dans le plan
-complémentaire.Ils
-annoncent par écrit leur
-décision à la Caisse au plus
-tard trois mois après
-réception de l¿information
-prévue à l¿article 144h.
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+RA 2002 656
+
+RA 2002 656
+RA 2002 656
+RA 2002 656
+RA 2002 656
 
 (RA/FAO 2003 750)
 
 ev le 01.01.2004
-3ème débat :
-24.11.2003 pm 5024
-
-172.43-05
-
-modif. en
-
-EMPL :
-11.11.2003 pm 4647
 
 1er débat :
 11.11.2003 pm 4695
@@ -3621,17 +3399,8 @@ EMPL :
 2ème débat :
 24.11.2003 pm 5017
 
-Art.
-34
-86
-95
-117
-119
-119
-120
-128
-144k
-144l
+3ème débat :
+24.11.2003 pm 5024
 
 En vigueur le
 
@@ -3646,6 +3415,24 @@ Modification
 Modification
 Introduction
 Introduction
+
+172.43-05
+
+modif. en
+
+EMPL :
+11.11.2003 pm 4647
+Art.
+34
+86
+95
+117
+119
+119
+120
+128
+144k
+144l
 
 (RA/FAO 2003 750)
 
@@ -3692,8 +3479,6 @@ Art.
 120
 122
 128a
-128b
-144i
 
 En vigueur le
 
@@ -3717,19 +3502,17 @@ Abrogation
 Abrogation
 Modification
 Introduction
-Introduction
-Abrogation
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2005
 
@@ -3746,179 +3529,89 @@ Alinéa(s)
 
 1,2
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
+128b
+144i
 145
+
+Introduction
+Abrogation
+Abrogation
 
 3
 
 172.43-07
 
-Abrogation
-
 modif. en
+
+EMPL :
+27.09.2005 am3893
+
+1er débat :
+27.09.2005 am 3993,,
+pm 4044
 
 (RA/FAO 25.10.2005)
 
-historique article
+historique
+historique
+historique
 
 ev le 01.01.2006
 
 (RA/FAO 20.12.2005)
 
 bloc le 04.10.2005
-EMPL :
-27.09.2005 am3893
 
-1er débat :
-27.09.2005 am 3993,, pm
-4044
-
-2ème débat :
-04.10.2005 am 4117
-
-Cette loi prévoit un article 2 et un article 3 qui ont la teneur suivantet: Art. 2.- Un bilan sur l¿eﬀet des mesures structurelles prévues par la présente loi,
-en particulier par rapport à l¿évolution du degré de couverture de la Caisse, sera établi dans le cadre de l¿expertise au sens de l¿article 127 de la loi
-sur la Caisse de pensions. Le bilan et l¿expertise seront eﬀectués la prochaine fois en 2010. Ils feront l¿objet d¿un rapport transmis par le Conseil
-d¿Etat au Grand Conseil, le cas échéant accompagné de propositions de nouvelles mesures.Art. 3.- Conformément aux articles 4 et 5 de la
-convention du 7 juillet 2005 conclue entre le Conseil d¿Etat et la Fédération des sociétés de fonctionnaires, l¿Etat employeur versera à la Caisse le
-montant des économies, à savoir CHF 0,5 mio la première année; néant la 2e année; CHF 1,7 mio la 3e année; CHF 3,7 mios la 4e année; CHF 5,2
-mio la 5e année; CHF 6 mios la 6e année; CHF 6,5 mios la 7e année; CHF 6,7 mios la 8e année; CHF 6,8 mios la 9e année; CHF 6,7 mios la 10e
-année; CHF 6,8 mios la 11e année; CHF 6,6 mios la 12e année; CHF 6,6 mios la 13e année; CHF 6,4 mios la 14e année et CHF 6,3 mios la 15e
-année.
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-I-60,I-58,I-57
-Modification
 Annexe
-II-57,II-60,IV
-Abrogation
 Annexe
-1
-Modification
-historique article
 3
-1,2
-Modification
-historique article
 7a
-1 ch.1
-Abrogation
-historique article
 10
-Abrogation
-historique article
 11
-1
-Modification
-historique article
 18
-Modification
-historique article
 22
-1,2
-Modification
-historique article
 23
-3
-Abrogation
-historique article
 23
-Introduction
-historique article
 31a
-3,4
-Modification
-historique article
 33
-1
-Modification
-historique article
 34
-Modification
-historique article
 42
-2
-Modification
-historique article
 43
-4
-Introduction
-historique article
 43
-Modification
-historique article
 43a
-2
-Modification
-historique article
 44
-1
-Modification
-historique article
 45
-2
-Modification
-historique article
 53
-2
-Modification
-historique article
 55
-2
-Modification
-historique article
 70
-1
-Modification
-historique article
 74
-Modification
-historique article
 75
-1
-Modification
-historique article
 76
-Introduction
-historique article
 76a
-2
-Modification
-historique article
 79
-Introduction
-historique article
 79a
-1
-Modification
-historique article
 80
-2
-Abrogation
-historique article
 80
 81
 82
@@ -3936,21 +3629,30 @@ historique article
 144s
 144t
 
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
+Alinéa(s)
+En vigueur le
+I-60,I-58,I-57
+II-57,II-60,IV
+1
+1,2
+1 ch.1
+1
+1,2
+3
+3,4
+1
+2
+4
+2
+1
+2
+2
+2
+1
+1
+2
+1
+2
 
 2
 1i
@@ -3960,48 +3662,134 @@ Introduction
 
 modif. en
 
+2ème débat :
+04.10.2005 am 4117
+Etat
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
+Introduction
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
 (RA/FAO 29.12.2006)
 
-bloc le 19.12.2006
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
+bloc le 19.12.2006
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
+Art.
+29a
+
+En vigueur le
+
+Etat
 Introduction
 
-29a
+Alinéa(s)
+
+historique
 
 172.43-09
 
 modif. en
 
 (RA/FAO 20.05.2008)
-
-historique article
 
 ev le 01.01.2009
 
@@ -4015,12 +3803,36 @@ Art.
 Alinéa(s)
 2
 
+172.43-10
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 23.03.2010)
+
+historique
+
+ev le 01.06.2010
+
+(RA/FAO 18.05.2010)
+
+bloc le 09.03.2010
+Actes liés
+Art.
+34a
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
 
 Tableau des commentaires (LCP)
 
@@ -4101,8 +3913,8 @@ Art. 36
 
 lien vers article
 
-Comm. A : Loi fédérale du 20.03.1981 sur l’assurance-accidents (RS 832.20)
-Comm. B : Loi fédérale du 19.06.1992 sur l’assurance militaire (RS 833.1)
+Comm. A : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+Comm. B : Loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
 Comm. C : Loi fédérale du 18.03.1994 sur l'assurance-maladie (RS 832.10)
 Comm. D : Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
 Comm. E : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
