@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2008-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20080515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20080515-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 15 mai 2008)
+du 14 juin 2002 (Etat le 1er janvier 2009)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -67,7 +67,7 @@ RS 784.10
 2
 RS 784.101.2
 3
-Nouvelle teneur du 2e membre de phrase selon le ch. I de l'O de l'OFCOM du
+Nouvelle teneur du 2e membre de phrase selon le ch. I de l’O de l’OFCOM du
 28 avril 2008 (RO 2008 1907).
 4
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
@@ -167,7 +167,7 @@ niveau international et que son exploitation n’est soumise à aucune restricti
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 
 Installations de télécommunication - O de l'OFCOM
 
@@ -243,10 +243,10 @@ spécifiques,
 2. IV en cas de procédure du dossier de construction technique,
 3. V en cas de procédure d’assurance qualité complète.
 
-Introduit par le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
-Introduit par le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 
 3
 
@@ -308,7 +308,7 @@ pendant cinq ans les pièces justificatives concernant la mise sur le marché, e
 
 4
 
-Nouvelle teneur selon le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 RS 784.102.1
 Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
 teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
@@ -371,7 +371,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2002.
 
 Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 [RO 1998 485, 2000 1077 3017, 2001 968 2881]
-Introduit par le ch. I de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 
 5
 
@@ -457,10 +457,12 @@ Installations de télécommunication - O de l'OFCOM
 Annexe 221
 (art. 1, al. 2)
 
-Interfaces prescrites selon l’art. 3, al. 1, OIT
+Interfaces prescrites selon l’art. 3, al. 1, OIT22
 Nº
 
 Titre du document
+
+Edition
 
 RIR0000
 RIR0101
@@ -492,87 +494,78 @@ RIR1006
 RIR1007
 RIR1008
 RIR1009
-RIR1010
-RIR1011
-RIR1012
-RIR1013
-RIR1021
 
 Prescription technique d’interface: document de base
-3
 Communication aéronautique
-3
 Navigation aéronautique
-3
 Surveillance aéronautique
-3
 Emetteurs de radiodiffusion terrestre
-5
 Installations auxiliaires à la radiodiffusion (ENG/OB et SAP/SAB)
-5
 Faisceaux hertziens point à multipoint
-4
 Faisceaux hertziens point à point
-8
 Téléphonie digitale cellulaire
-4
 Téléphones sans fil
-2
 Equipements radio pour services d’urgence
-3
 Installations de recherche de personnes (pager)
-2
 Installations de radiocommunication PMR/PAMR
-5
 Terminaux pour le système global de détresse et de sûreté maritime
-4
 Communication maritime
-4
 Navigation maritime
-3
 Sondes météorologiques
-2
 Radars météorologiques
-3
 Wind-Profiler
-2
 Stations terriennes fixes de communication par satellite (FSS)
-4
 Stations terriennes mobiles de communication par satellite (MSS)
-5
 Systèmes d’alarme
-5
 Applications ferroviaires
-4
 Recherche, suivi et acquisition de données
-3
 Radiorepérage
-6
 Applications inductives
-5
 Applications sans fil dans le domaine de la santé
-4
 Télécommandes de modèles réduits
-2
 Applications à courte portée non spécifiques
-6
 Microphones sans fil
-7
-Systèmes de transmission de données à large bande
+
 4
-Identification par fréquence radio (RFID)
+4
+4
+4
 6
-Télématique des transports et du trafic routiers
+6
+5
+9
+5
+3
 4
-Applications audio sans fil
+3
+6
+5
+5
+4
+3
+4
+3
+5
+6
+6
+5
+4
 7
-Télécommande, transmission de données et télémétrie à puissance élevée 4
+6
+5
+3
+7
+8
 
 21
+22
 
-Edition
-
-Nouvelle teneur selon le ch. II al. 1 de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6471).
+Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne ou à l’adresse Internet suivante:
+www.ofcom.ch, sous «L’OFCOM», puis «Bases légales», puis «Pratique en matière
+d’exécution», puis «Appareils et installations», puis «Prescriptions techniques d’interface
+(RIR) ».
 
 7
 
@@ -584,32 +577,45 @@ Nº
 
 Titre du document
 
-Edition
-
+RIR1010
+RIR1011
+RIR1012
+RIR1013
+RIR1021
 RIR1022
 RIR1023
 RIR1101
 RIR1102
 RIR1108
 
-Applications de biotélémétrie
-Applications à bande ultra-large (UWB)
-Equipements radioamateurs
-Equipements radio CB
-Radiolocalisation (civil)
-
-2
-2
+Systèmes de transmission de données à large bande
 5
-2
-2
+Identification par fréquence radio (RFID)
+7
+Télématique des transports et du trafic routiers
+5
+Applications audio sans fil
+8
+Télécommande, transmission de données et télémétrie à puissance élevée 5
+Applications de biotélémétrie
+3
+Applications à bande ultra-large (UWB)
+3
+Equipements radioamateurs
+6
+Equipements radio CB
+3
+Radiolocalisation (civil)
+3
 
 8
+
+Edition
 
 Installations de télécommunication - O de l'OFCOM
 
 784.101.21
-Annexe 322
+Annexe 323
 (art. 6a)
 
 Mise en place et exploitation d’installations de
@@ -625,7 +631,7 @@ Sous réserve d’une concession
 appropriée, l’exploitation prendra fin au
 plus tard le 31 décembre 2007.
 
-22
+23
 
 Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
@@ -635,7 +641,7 @@ Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
 Télécommunications
 
-Annexe 423
+Annexe 424
 (art. 3a)
 
 Marque de conformité au sens de l’art. 21, al. 1, let. e, OIT
@@ -656,13 +662,13 @@ Marque de conformité étrangère
 La marque de conformité suivante est définie à l’Annexe VII de la directive
 1999/5/CE du Parlement européen et du Conseil du 9 mars 1999 concernant les
 équipements hertziens et les équipements terminaux de télécommunications et la
-reconnaissance mutuelle de leur conformité24. L’illustration a un caractère informatif.
+reconnaissance mutuelle de leur conformité25. L’illustration a un caractère informatif.
 
-23
 24
+25
 
 10
 
-Introduite par le ch. II al. 2 de l'O de l'OFCOM du 28 avril 2008 (RO 2008 1907).
+Introduite par le ch. II al. 2 de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 JO no 91 du 7.4.1999, p. 27. Le texte de cette directive peut être obtenu auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
