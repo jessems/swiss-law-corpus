@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.335"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/68805/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/68806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13435"
 format: "pdf"
 ---
@@ -213,8 +213,8 @@ Prüfungskommission
 Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus
 vier bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem
 Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen
-Ausbildungsbereiche sowie einer Vertreterin oder einem Vertreter einer
-anderen Teilschule zusammensetzt.
+Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem
+Vertreter einer anderen Teilschule zusammensetzt.8
 2
 
 Sie entscheidet
@@ -232,18 +232,18 @@ Examinierende
 
 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelorund die Masterprüfung ab.
 2
-Sie beurteilen oder bewerten im Einvernehmen mit den externen
-Fachexpertinnen und -experten die von den Studierenden erbrachten
-Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
+Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen
+und -experten die von den Studierenden erbrachten Leistungen. Bei
+Uneinigkeit entscheiden die Fachexpertinnen und -experten.9
 
 Art. 11
 
 Fachexpertinnen und -experten
 
 1
-Die jeweilige Prüfungskommission setzt externe Fachexpertinnen und
--experten ein, die bei der Bachelor- und der Masterprüfung mitwirken und
-den ordnungsgemässen Verlauf der Prüfungen überwachen.
+Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten
+ein, die bei der Bachelor- und der Masterprüfung mitwirken und den
+ordnungsgemässen Verlauf der Prüfungen überwachen.10
 2
 
 Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig
@@ -282,8 +282,8 @@ Schlussprüfungen
 Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die
 Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur
 Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer
-Heilpädagogik mit der Masterprüfung abgeschlossen.8
-...9
+Heilpädagogik mit der Masterprüfung abgeschlossen.11
+...12
 Art. 14
 
 Grundsatz
@@ -308,9 +308,9 @@ nicht bestandener Module, die vom Konkordatsrat zu genehmigen sind. Die
 Prüfungskommission legt auf der Grundlage der Richtlinien die
 Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 3
+
 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des
 Grundjahrs wiederholt werden.
-
 2. Bachelorprüfung bei der Ausbildung zur Lehrperson der
 Sekundarstufe I
 Art. 16
@@ -325,6 +325,7 @@ schriftlichen und/oder mündlichen Teilprüfungen in den vier Fächern des
 Studienbereichs „Fach und Unterricht“ und in einem Fach des
 Studienbereichs „Kind, Jugend und Erziehung“ besteht.
 2
+
 Das Bestehen der Bachelorprüfung ist Voraussetzung für den Übertritt ins
 Masterstudium.
 
@@ -366,12 +367,12 @@ Masterarbeit ist Bestandteil der Bachelor- oder Masterprüfung.
 2
 
 Die Bachelor- oder Masterarbeit kann als Einzel- oder Gruppenarbeit
-verfasst werden.10
+verfasst werden.13
 3
 
 Die Bachelor- und die Masterarbeit werden von der oder dem betreuenden
 Dozierenden unter Beizug einer weiteren Fachexpertin oder einem weiteren
-Fachexperten bewertet.11
+Fachexperten bewertet.14
 4
 
 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal
@@ -395,7 +396,7 @@ Kindergarten/Unterstufe,
 d. in zwei frei wählbaren Studienbereichen gemäss Studienplan des
 Masterstudiengangs Schulische Heilpädagogik,
 e. in Berufspraxis und
-f. in einem Bereich der Bildungs- und Sozialwissenschaften.12
+f. in einem Bereich der Bildungs- und Sozialwissenschaften.15
 2
 
 Die Direktionskonferenz kann beschliessen, die Prüfungen
@@ -408,6 +409,7 @@ auf
 Die weiteren Fächer des Studienbereichs „Fach und Unterricht“ werden mit
 einem qualifizierten und gemäss ECTS differenzierten Leistungsausweis
 abgeschlossen.
+
 Art. 21
 
 Bestehen der Bachelor- oder Masterprüfung
@@ -433,11 +435,11 @@ und für die Primarstufe, für die Sekundarstufe I oder in Schulischer
 Heilpädagogik. Die Urkunde wird von der PHZ ausgestellt und von der
 Präsidentin oder dem Präsidenten des Konkordatsrats, der Direktorin oder
 dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teilschule
-unterzeichnet.13
+unterzeichnet.16
 2
 
 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden
-Anerkennungsreglementen14 sowie dem Titelreglement15 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+Anerkennungsreglementen17 sowie dem Titelreglement18 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
 3
 
 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
@@ -509,15 +511,17 @@ Art. 27
 Rechtsmittel
 
 1
+
 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach
 den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich
 und begründet Verwaltungsbeschwerde geführt werden.
+
 2
 
-Die Beschwerdefrist beträgt 20 Tage.
+Die Beschwerdefrist beträgt 30 Tage.19
 
-Art. 27bis16 Übergangsregelung
+Art. 27bis20 Übergangsregelung
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt
 bis und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008
 beginnen, kantonal luzernisches Recht.
@@ -536,6 +540,7 @@ aufgehoben.
 
 1
 2
+
 3
 4
 5
@@ -548,19 +553,27 @@ aufgehoben.
 12
 13
 14
-
 15
-
 16
+17
+
+18
+
+19
+20
 
 Geändert durch Nachtrag vom 4. Juli 2007
 ABl 2006, 1246; geändert durch Nachtrag vom 4. Juli 2007, in Kraft seit 1. August 2007
-(ABl 2007, 1282)
+(ABl 2007, 1282), und Nachtrag vom 18. Dezember 2008, in Kraft seit 1. Januar 2009
+(ABl 2009, 224)
 GDB 415.33
 GDB 415.332
 Fassung von Abs. 2 gemäss Nachtrag vom 4. Juli 2007
 Fassung gemäss Nachtrag vom 4. Juli 2007
 Geändert durch Nachtrag vom 4. Juli 2007
+Geändert durch Nachtrag vom 18. Dezember 2008
+Geändert durch Nachtrag vom 18. Dezember 2008
+Geändert durch Nachtrag vom 18. Dezember 2008
 Geändert durch Nachtrag vom 4. Juli 2007
 Titel aufgehoben durch Nachtrag vom 4. Juli 2007
 Geändert durch Nachtrag vom 4. Juli 2007
@@ -574,4 +587,5 @@ Sekundarstufe I vom 26. August 1999 (Ziffer 4.3.2.4. Erlasssammlung der EDK)
 Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im
 Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform
 (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK)
+Geändert durch Nachtrag vom 18. Dezember 2008
 Eingefügt durch Nachtrag vom 4. Juli 2007
