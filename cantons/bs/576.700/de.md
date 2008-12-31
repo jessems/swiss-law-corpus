@@ -3,191 +3,150 @@ jurisdiction: "BS"
 number: "576.700"
 title: "Verordnung betreffend Kontrolle und Unterhalt (Wartung, Reparatur und Revision) a) der Anlagen der örtlichen Schutzorganisation, der Schutzanlagen der Betriebe, der privaten Schutzräume, b) der geschützten Operationsstellen der Spitäler"
 lang: "de"
-version: "2000-11-28"
-source: "https://www.lexfind.ch/tolv/18905/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/576.700/versions/3670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4402"
-format: "pdf"
+format: "lexwork"
 ---
 
-Schutzraumunterhaltsverordnung
-
 576.700
 
-Verordnung betreffend
-Kontrolle und Unterhalt (Wartung, Reparatur und Revision)
-a) der Anlagen der örtlichen Schutzorganisation,
-der Schutzanlagen der Betriebe, der privaten Schutzräume,
-b) der geschützten Operationsstellen der Spitäler
+Verordnung betreffend Kontrolle und Unterhalt (Wartung, Reparatur und Revision) a) der Anlagen der örtlichen Schutzorganisation, der Schutzanlagen der Betriebe, der privaten Schutzräume, b) der geschützten Operationsstellen der Spitäler
+
 (Schutzraumunterhaltsverordnung)
-Vom 1. November 1977
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 22 des
-Gesetzes vom 4. April 19681) betreffend die Einführung des Bundesgesetzes über den Zivilschutz (23. März 1962), erlässt folgende Verordnung:
 
-I. Gegenstand der Verordnung
-Inhalt
-§ 1. Diese Verordnung regelt die Pflichten und die Zuständigkeit zur
-Kontrolle und zum Unterhalt sowie zur Gewährleistung der Einsatzbereitschaft der Anlagen der örtlichen Schutzorganisation, der Schutzanlagen der Betriebe und der privaten Schutzräume.
-2
-Sie legt ferner die Rechte und Pflichten der Behörden und der Spitäler zum Unterhalt der geschützten Operationsstellen im Rahmen des
-öffentlichen Gesundheitsdienstes fest.
-Anlagen und Einrichtungen der örtlichen Schutzorganisation
-und des Betriebsschutzes
-§ 2. Als Anlagen und Einrichtungen der örtlichen Schutzorganisation und des Betriebsschutzes unterliegen dieser Verordnung namentlich:
-a) in öffentlichen und privaten Bauten eingerichtete sowie selbständige öffentliche Schutzräume, Kommandoposten, Bereitstellungsräume der verschiedenen Dienste und ähnliche Anlagen gemäss
-Art. 105 der Verordnung über den Zivilschutz vom 24. März 1964;2)
-b) vom Hydrantennetz unabhängige Wasserversorgungen auf öffentlichen und privaten Grundstücken und auf Allmend;
-c) Sanitätshilfsstellen, Sanitätsposten, Notspitäler;
-d) AC-Stationen;
-e) Alarmsirenen.
-2)
+Vom 1. November 1977 (Stand 1. Januar 2009)
 
-1)
-2)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-SG 576.100.
-Die V vom 24. 3. 1964 ist aufgehoben. Massgebend ist jetzt die Zivilschutzverordnung vom 19. 10. 1994 (SR 520.11).
+gestützt auf § 22 des Gesetzes vom 4. April 1968[^1] betreffend die Einführung des Bundesgesetzes über den Zivilschutz (23. März 1962),
 
-1
-1. 10. 2001 59
+erlässt folgende Verordnung:
 
-576.700
+# I. Gegenstand der Verordnung
 
-Zivilschutz / Katastrophenhilfe
+###### § 1 Inhalt
 
-Geschützte Anlagen und Einrichtungen des zivilen Gesundheitsdienstes
-§ 3. Als Anlagen und Einrichtungen des öffentlichen Gesundheitsdienstes unterliegen dieser Verordnung die geschützten Operationsstellen mit Pflegeräumen in staatlichen und nicht staatlichen Spitälern.
-Private Schutzräume
-§ 4. Dieser Verordnung unterliegen die Schutzräume in privaten und
-öffentlichen Liegenschaften sowie in Gebäuden des Bundes, des Kantons und der Gemeinden (z. B. in Bauten der PTT oder SBB, Schulhäusern, Kirchen usw.).
+<sup>1</sup> Diese Verordnung regelt die Pflichten und die Zuständigkeit zur Kontrolle und zum Unterhalt sowie zur Gewährleistung der Einsatzbereitschaft der Anlagen der örtlichen Schutzorganisation, der Schutzanlagen der Betriebe und der privaten Schutzräume.
 
-II. Behörden
-1. baudepartement
+<sup>2</sup> Sie legt ferner die Rechte und Pflichten der Behörden und der Spitäler zum Unterhalt der geschützten Operationsstellen im Rahmen des öffentlichen Gesundheitsdienstes fest.
 
-Kommission für öffentliche Schutzbauten
-§ 5. Die dem Baudepartement beigegebene Kommission für öffentliche Schutzbauten übt die Aufsicht über die in dieser Verordnung den
-einzelnen Behörden überbundenen Aufgaben aus.
-Zivilschutzbauamt3)
-§ 6. Das Zivilschutzbauamt leitet und überwacht gemäss den Bestimmungen des kantonalen Gesetzes die baulichen Massnahmen im Zivilschutz, die Erstellung und die Ausrüstung aller Anlagen der örtlichen
-Schutzorganisation, des zivilen Gesundheitsdienstes sowie weiterer
-Anlagen mit ähnlicher Zweckbestimmung zum Schutz, zur Betreuung
-und zur Versorgung der Bevölkerung sowie zum Schutz kultureller
-Güter in Kriegszeiten bis die Bauarbeiten abgeschlossen sind und die
-Anlagen der zuständigen Stelle zur Verwaltung und zum Betrieb übergeben werden. Es zieht zu dieser Tätigkeit die fachtechnischen Instanzen (namentlich das Amt für Energie und technische Anlagen3), das
-Amt für Zivilschutz und das Gesundheitsamt4)) bei.
-2
-Ferner ist es zuständig für die baulichen Unterhalts- und Ergänzungsarbeiten in den Anlagen gemäss § 2 dieser Verordnung.
+###### § 2 Anlagen und Einrichtungen der örtlichen Schutzorganisation und des Betriebsschutzes
 
-3)
+<sup>1</sup> Als Anlagen und Einrichtungen der örtlichen Schutzorganisation und des Betriebsschutzes unterliegen dieser Verordnung namentlich:
 
-§§ 6, 7, 9 und 10: Zuständigkeitswechsel ins Amt für Bausubventionen und Zivilschutzbau gemäss RRB vom 21. 7. 1998.
-4)
-§§ 6, 7, 8, 10, 11 und 12: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000.
+- a) in öffentlichen und privaten Bauten eingerichtete sowie selbständige öffentliche Schutzräume, Kommandoposten, Bereitstellungsräume der verschiedenen Dienste und ähnliche Anlagen gemäss Art. 105 der Verordnung über den Zivilschutz vom 24. März 1964[^2];
+- b) vom Hydrantennetz unabhängige Wasserversorgungen auf öffentlichen und privaten Grundstücken und auf Allmend;
+- c) Sanitätshilfsstellen, Sanitätsposten, Notspitäler;
+- d) AC-Stationen;
+- e) Alarmsirenen.
 
-2
+###### § 3 Geschützte Anlagen und Einrichtungen des zivilen Gesundheitsdienstes
 
-Schutzraumunterhaltsverordnung
+<sup>1</sup> Als Anlagen und Einrichtungen des öffentlichen Gesundheitsdienstes unterliegen dieser Verordnung die geschützten Operationsstellen mit Pflegeräumen in staatlichen und nicht staatlichen Spitälern.
 
-576.700
+###### § 4 Private Schutzräume
 
-Amt für Energie und technische Anlagen5)
-§ 7.5) Das Amt für Energie und technische Anlagen sorgt im Einvernehmen mit dem Zivilschutzbauamt, dem Amt für Zivilschutz und der
-Zeughausverwaltung für die Behebung von Schäden und Mängeln
-sowie für den Ersatz maschineller, heizungs-, klima- und sanitärtechnischer Einrichtungen in den Anlagen der örtlichen Schutzorganisation.
-2
-Es kann vom Gesundheitsamt6), vom Amt für Zivilschutz sowie von
-privaten Bauherren für alle die technischen Anlagen betreffenden Fragen als Fachinstanz beigezogen werden.
+<sup>1</sup> Dieser Verordnung unterliegen die Schutzräume in privaten und öffentlichen Liegenschaften sowie in Gebäuden des Bundes, des Kantons und der Gemeinden (z. B. in Bauten der PTT oder SBB, Schulhäusern, Kirchen usw.).
 
-2. polizei- und militärdepartement
+# II. Behörden
 
-Amt für Zivilschutz
-§ 8. Das Amt für Zivilschutz sorgt für die taktische Einsatzbereitschaft der Anlagen der örtlichen Schutzorganisation, des Betriebsschutzes und der privaten Schutzräume im Rahmen der Gesamtkonzeption des Zivilschutzes. Es rüstet diese Anlagen mit dem vom Bund
-vorgeschriebenen Material (Korpsmaterial und Übermittlungseinrichtungen) aus.
-2
-Es rüstet ferner die Anlagen des öffentlichen Gesundheitsdienstes
-mit dem vom Bund vorgeschriebenen Material (Korpsmaterial und
-Übermittlungseinrichtungen) sowie mit eigenem Material in Zusammenarbeit mit dem Gesundheitsamt7) aus.
-Zeughausverwaltung
-§ 9. Die Zeughausverwaltung besorgt die Kontrollen und den Unterhalt der Anlagen und Einrichtungen der örtlichen Schutzorganisation
-ohne die Anlagen des Betriebsschutzes gemäss § 2 einschliesslich Mobiliar und Material.
-2
-Sie kann im Einvernehmen mit dem Amt für Energie und technische
-Anlagen8) für besondere Einrichtungsteile der Anlagen Serviceverträge abschliessen.
-3
-Mängel und Schäden an den Anlagen und Einrichtungen meldet sie
-dem Zivilschutzbauamt, das für deren Behebung zuständig ist.
+## 1. Baudepartement[^3]
 
-5)
+###### § 5 Kommission für öffentliche Schutzbauten
 
-§ 7 Titel und Abs. 1: Siehe Fussnote 3.
-§ 7 Abs. 2: Siehe Fussnote 4.
-7)
-§ 8: Siehe Fussnote 4.
-8)
-§ 9 Abs. 2: Siehe Fussnote 3.
-6)
+<sup>1</sup> Die dem Baudepartement[^4] beigegebene Kommission für öffentliche Schutzbauten übt die Aufsicht über die in dieser Verordnung den einzelnen Behörden überbundenen Aufgaben aus.
 
-3
-1. 10. 2001 59
+###### § 6 Zivilschutzbauamt[^5]
 
-576.700
+<sup>1</sup> Das Zivilschutzbauamt leitet und überwacht gemäss den Bestimmungen des kantonalen Gesetzes die baulichen Massnahmen im Zivilschutz, die Erstellung und die Ausrüstung aller Anlagen der örtlichen Schutzorganisation, des zivilen Gesundheitsdienstes sowie weiterer Anlagen mit ähnlicher Zweckbestimmung zum Schutz, zur Betreuung und zur Versorgung der Bevölkerung sowie zum Schutz kultureller Güter in Kriegszeiten bis die Bauarbeiten abgeschlossen sind und die Anlagen der zuständigen Stelle zur Verwaltung und zum Betrieb übergeben werden. Es zieht zu dieser Tätigkeit die fachtechnischen Instanzen (namentlich das Amt für Energie und technische Anlagen, das Amt für Zivilschutz und das Gesundheitsamt[^6]) bei.
 
-Zivilschutz / Katastrophenhilfe
+<sup>2</sup> Ferner ist es zuständig für die baulichen Unterhalts- und Ergänzungsarrbeiten in den Anlagen gemäss § 2 dieser Verordnung.
 
-3. sanitätsdepartement
+###### § 7 Amt für Energie und technische Anlagen[^7]
 
-Gesundheitsamt9)
-§ 10. Dem Gesundheitsamt9) unterstehen die geschützten Operationsstellen mit Pflegeräumen. Die sich aus dem Unterhalt ergebenden
-Kosten sowie die Gebühren und Abgaben der durch die Spitalverwaltungen friedensmässig nicht genutzten Räume und Einrichtungen
-gehen zu Lasten des Gesundheitsamtes9). Es kann für besondere Einrichtungsteile der Anlagen der geschützten Operationsstellen mit Pflegeräumen im Einvernehmen mit dem Amt für Energie und technische
-Anlagen10) Serviceverträge abschliessen.
+<sup>1</sup> Das Amt für Energie und technische Anlagen sorgt im Einvernehmen mit dem Zivilschutzbauamt, dem Amt für Zivilschutz und der Zeughausverwaltung für die Behebung von Schäden und Mängeln sowie für den Ersatz maschineller, heizungs-, klima- und sanitärtechnischer Einrichtungen in den Anlagen der örtlichen Schutzorganisation.
 
-III. Spitalverwaltungen
-§ 11.
-a) Den staatlichen und den nicht staatlichen Spitälern obliegt der Unterhalt ihrer Schutzräume und ihrer Betriebsschutzanlagen, auch
-wenn diese friedensmässig nicht genutzt werden.
-b) Sie unterhalten im weiteren ihre geschützten Operationsstellen
-mit Pflegeräumen. Soweit sie Teile davon friedensmässig nutzen,
-tragen sie die entsprechenden Unterhaltskosten.
-2
-Mängel und Schäden an den Anlagen und Einrichtungen melden sie dem Gesundheitsamt11).
+<sup>2</sup> Es kann vom Gesundheitsamt[^8], vom Amt für Zivilschutz sowie von privaten Bauherren für alle die technischen Anlagen betreffenden Fragen als Fachinstanz beigezogen werden.
 
-IV. Kontrollen
-Zuständigkeit
-§ 12.
-a) Das Amt für Zivilschutz kontrolliert den Zustand und die Einsatzbereitschaft der Anlagen und Einrichtungen der örtlichen Schutzorganisation, der Betriebsschutzorganisationen und der privaten
-Schutzräume. Es meldet der kantonalen Zeughausverwaltung
-Mängel an den Anlagen der örtlichen Schutzorganisation.
-2
-Es setzt die Behebung von Beanstandungen in privaten Schutzräumen durch.
-b) Das Gesundheitsamt12) kontrolliert den Unterhalt, den Zustand
-und die Einsatzbereitschaft der geschützten Operationsstellen mit
-Pflegeräumen der staatlichen und der nicht staatlichen Spitäler.
-2
-Es meldet Mängel dem Zivilschutzbauamt, das deren Behebung
-zu Lasten des Gesundheitsamtes12) veranlassen wird.
+## 2. Justiz- und Sicherheitsdepartement \*
 
-9)
+###### § 8 Amt für Zivilschutz
 
-§ 10: Siehe Fussnote 4.
-§ 10: Siehe Fussnote 3.
-11)
-§ 11: Siehe Fussnote 4.
-12)
-§ 12: Siehe Fussnote 4.
-10)
+<sup>1</sup> Das Amt für Zivilschutz sorgt für die taktische Einsatzbereitschaft der Anlagen der örtlichen Schutzorganisation, des Betriebsschutzes und der privaten Schutzräume im Rahmen der Gesamtkonzeption des Zivilschutzes. Es rüstet diese Anlagen mit dem vom Bund vorgeschriebenen Material (Korpsmaterial und Übermittlungseinrichtungen) aus.
 
-4
+<sup>2</sup> Es rüstet ferner die Anlagen des öffentlichen Gesundheitsdienstes mit dem vom Bund vorgeschriebenen Material (Korpsmaterial und Übermittlungseinrichtungen) sowie mit eigenem Material in Zusammenarbeit mit dem Gesundheitsamt[^9] aus.
 
-Schutzraumunterhaltsverordnung
+###### § 9 Zeughausverwaltung
 
-576.700
+<sup>1</sup> Die Zeughausverwaltung besorgt die Kontrollen und den Unterhalt der Anlagen und Einrichtungen der örtlichen Schutzorganisation ohne die Anlagen des Betriebsschutzes gemäss § 2 einschliesslich Mobiliar und Material.
 
-Ersatzvornahme
-§ 13. Kommt der Eigentümer einer Liegenschaft der Aufforderung
-zur Behebung von Beanstandungen gemäss § 12 dieser Verordnung innert der festgesetzten Frist nicht nach, können die beteiligten Ämter,
-gestützt auf §20 des Gesetzes betreffend den Vollzug des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz, anordnen, dass die
-erforderlichen Arbeiten durch die Behörde auf Kosten des Eigentümers auszuführen sind.
+<sup>2</sup> Sie kann im Einvernehmen mit dem Amt für Energie und technische Anlagen für besondere Einrichtungsteile der Anlagen Serviceverträge abschliessen.
+
+<sup>3</sup> Mängel und Schäden an den Anlagen und Einrichtungen meldet sie dem Zivilschutzbauamt, das für deren Behebung zuständig ist.
+
+## 3. Sanitätsdepartement[^10]
+
+###### § 10 Gesundheitsamt[^11]
+
+<sup>1</sup> Dem Gesundheitsamt[^12] unterstehen die geschützten Operationsstellen mit Pflegeräumen. Die sich aus dem Unterhalt ergebenden Kosten sowie die Gebühren und Abgaben der durch die Spitalverwaltungen friedensmässig nicht genutzten Räume und Einrichtungen gehen zu Lasten des Gesundheitsamtes[^13]. Es kann für besondere Einrichtungsteile der Anlagen der geschützten Operationsstellen mit Pflegeräumen im Einvernehmen mit dem Amt für Energie und technische Anlagen Serviceverträge abschliessen.
+
+# III. Spitalverwaltungen
+
+###### § 11
+
+<sup>1</sup>
+
+- a) Den staatlichen und den nicht staatlichen Spitälern obliegt der Unterhalt ihrer Schutzräume und ihrer Betriebsschutzanlagen, auch wenn diese friedensmässig nicht genutzt werden.
+- b) Sie unterhalten im weiteren ihre geschützten Operationsstellen mit Pflegeräumen. Soweit sie Teile davon friedensmässig nutzen, tragen sie die entsprechenden Unterhaltskosten. Mängel und Schäden an den Anlagen und Einrichtungen melden sie dem Gesundheitsamt[^14].
+
+# IV. Kontrollen
+
+###### § 12 Zuständigkeit
+
+<sup>1</sup>
+
+- a) Das Amt für Zivilschutz kontrolliert den Zustand und die Einsatzbereitschaft der Anlagen und Einrichtungen der örtlichen Schutzorganisation, der Betriebsschutzorganisationen und der privaten Schutzräume. Es meldet der kantonalen Zeughausverwaltung Mängel an den Anlagen der örtlichen Schutzorganisation.[^15]
+  -  Es setzt die Behebung von Beanstandungen in privaten Schutzräumen durch.
+- b) Das Gesundheitsamt[^16] kontrolliert den Unterhalt, den Zustand und die Einsatzbereitschaft der geschützten Operationsstellen mit Pflegeräumen der staatlichen und der nicht staatlichen Spitäler.
+  -  Es meldet Mängel dem Zivilschutzbauamt, das deren Behebung zu Lasten des Gesundheitsamtes[^17] veranlassen wird.
+
+###### § 13 Ersatzvornahme
+
+<sup>1</sup> Kommt der Eigentümer einer Liegenschaft der Aufforderung zur Behebung von Beanstandungen gemäss § 12 dieser Verordnung innert der festgesetzten Frist nicht nach, können die beteiligten Ämter, gestützt auf § 20 des Gesetzes betreffend den Vollzug des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz, anordnen, dass die erforderlichen Arbeiten durch die Behörde auf Kosten des Eigentümers auszuführen sind.
+
 Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
 
-5
-1. 10. 2001 59
+KB 09.11.1977
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.11.1977 | 01.11.1977 | Erlass | Erstfassung | KB 09.11.1977 |
+| 09.12.2008 | 01.01.2009 | Titel 2. | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.11.1977 | 01.11.1977 | Erstfassung | KB 09.11.1977 |
+| Titel 2. | 09.12.2008 | 01.01.2009 | geändert | - |
+
+[^1]: SG 576.100.
+[^2]: § 2 lit. a: Die V vom 24. 3. 1964 ist aufgehoben. Massgebend ist jetzt die Verordnung über den Zivilschutz vom 5. 12. 2003 (SR 520.11).
+[^3]: 1. Titel: Jetzt Bau - und Verkehrsdepartement.
+[^4]: § 5: Jetzt Bau- und Verkehrsdepartement.
+[^5]: § 6 Titel: Zuständigkeitswechsel ins Amt für Bausubventionen und Zivilschutzbau gemäss RRB vom 21. 7. 1998.
+[^6]: § 6 Abs. 1: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^7]: § 7 Titel: Zuständigkeitswechsel ins Amt für Bausubventionen und Zivilschutzbau gemäss RRB vom 21. 7. 1998.
+[^8]: § 7 Abs. 2: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^9]: § 8 Abs. 2: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^10]: 3. Titel: Jetzt Gesundheitsdepartement.
+[^11]: § 10 Titel: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^12]: § 10: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^13]: § 10: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^14]: § 11 lit. b): Umbenennung des "Gesundheitsamtes" in "Gesundheitsdienste" gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^15]: Softwarebedingte,redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^16]: § 12 lit. b): Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
+[^17]: § 12 lit. b): Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000. Erneute Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
