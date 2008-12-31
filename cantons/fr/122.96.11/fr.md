@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Beschluss über die Planung und die Anwendung der Informatik in der Kantonsverwaltung, im Unterrichtswesen und in den kantonalen Anstalten"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/22775/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/22779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -57,8 +57,11 @@ a) Statut
 Service) est le service spécialisé de l’Etat en matière d’informatique.
 2 Il est subordonné à la Direction des finances.
 Art. 3
+
 b) Attributions
+
 1 Le Service a pour tâches, en particulier :
+
 a) d’assurer l’élaboration de la politique informatique et du plan
 informatique, et de veiller à leur application ;
 b) de fournir des prestations informatiques (étude, développement,
@@ -115,8 +118,11 @@ statut est régi par les dispositions de la législation applicable aux membres
 des commissions de l’Etat.
 4 Le secrétariat de la Commission est assumé par le Service.
 Art. 5
+
 b) Attributions
+
 1 La Commission informatique donne son préavis :
+
 a) sur la politique informatique et le plan informatique ;
 b) sur les projets informatiques importants ;
 c) sur toute autre question importante en matière d’informatique.
@@ -124,14 +130,16 @@ c) sur toute autre question importante en matière d’informatique.
 informatique important.
 Art. 5a
 Commission cantonale d’informatique dans l’enseignement
-1 La Commission cantonale d’informatique dans l’enseignement est
+La Commission cantonale d’informatique dans l’enseignement est
 l’organe consultatif du Conseil d’Etat pour les questions d’informatique
 dans l’enseignement.
 2 Elle comprend sept à dix membres nommés par le Conseil d’Etat. Le
 directeur du Service en fait partie de par sa fonction, de même que le
-responsable du Centre FRI-TIC, mais celui-ci avec voix consultative. Son
-secrétariat est assumé par le Centre FRI-TIC.
+responsable du Centre fri-tic, mais celui-ci avec voix consultative. Son
+secrétariat est assumé par le Centre fri-tic.
 3 Elle a les attributions suivantes :
+1
+
 3
 
 Administration de l'Etat, gestion de l'informatique – A
@@ -142,31 +150,32 @@ a) préaviser le concept général se rapportant aux technologies de
 l’information et de la communication dans l’enseignement, en veillant
 à supprimer les incompatibilités et à promouvoir toutes les synergies
 possibles, et veiller à sa mise en œuvre ;
-b) exercer la surveillance du Centre FRI-TIC, préaviser son budget et
-assurer de manière générale le suivi du projet FRI-TIC ;
+b) soutenir le Centre fri-tic dans ses tâches de coordination
+interdirectionnelles ;
 c) préaviser les rapports établis par les écoles secondaires du deuxième
-degré, les écoles professionnelles et des métiers, les centres de
-formation de l’Institut agricole de l’Etat de Fribourg et la Haute Ecole
-pédagogique concernant leurs besoins et leurs projets futurs ;
+degré, les écoles professionnelles, des métiers et de stages, les centres
+de formation de l’Institut agricole de l’Etat de Fribourg, la Haute Ecole
+pédagogique et le Conservatoire concernant leurs besoins et leurs
+projets futurs ;
 d) examiner et donner son préavis sur les budgets dans le domaine de
 l’informatique des écoles.
 Art. 5b
-
-Groupe de pilotage de l’informatique
-dans l’enseignement
+Groupe de pilotage de l’informatique dans l’enseignement
 1 Le groupe de pilotage de l’informatique dans l’enseignement est un
 organe permanent rattaché au Service. Il définit la stratégie informatique
-des écoles concernant l’organisation et les aspects techniques. Il est présidé
-par le directeur du Service ; sa composition est déterminée d’entente entre
-le Service et la Commission cantonale de l’informatique dans
-l’enseignement. Le groupe de pilotage est représentatif des institutions
-citées à l’alinéa 2 let. a ci-après.
+des écoles concernant l’organisation et les aspects techniques.
+1bis Sa composition est déterminée d’entente entre le Service et la
+Commission cantonale d’informatique dans l’enseignement. Le groupe de
+pilotage est représentatif des institutions citées à l’alinéa 2 let. a ci-après. Il
+est présidé par le directeur du Service. Le responsable du Centre fri-tic en
+fait partie de par sa fonction, avec voix délibérative.
 2 Le champ d’application des attributions du groupe de pilotage porte sur :
-a) les écoles secondaires du deuxième degré, les écoles professionnelles
-et des métiers, les centres de formation de l’Institut agricole de l’Etat
-de Fribourg, la Haute Ecole pédagogique, le Centre FRI-TIC ainsi que
-les autres écoles et services qui font usage du réseau informatique
-cantonal destiné aux écoles (ci-après : les écoles) ;
+a) les écoles secondaires du deuxième degré, les écoles professionnelles,
+des métiers et de stages, les centres de formation de l’Institut agricole
+de l’Etat de Fribourg, la Haute Ecole pédagogique incluant le Centre
+fri-tic, le Conservatoire ainsi que les autres écoles et services qui font
+usage du réseau informatique cantonal destiné aux écoles (ci-après : les
+écoles) ;
 b) les enseignants, les élèves et étudiants ainsi que le personnel technique
 ou administratif faisant usage des systèmes d’information des écoles.
 3 Il a les attributions suivantes :
@@ -174,8 +183,6 @@ a) édicter des directives techniques et d’organisation ;
 b) assurer le suivi des réalisations techniques et la maintenance ;
 c) établir la planification budgétaire et technique et en assurer le suivi
 qualitatif et financier ;
-d) établir les instructions nécessaires au bon fonctionnement des systèmes
-d’information des écoles ;
 
 4
 
@@ -183,6 +190,8 @@ Administration de l'Etat, gestion de l'informatique – A
 
 122.96.11
 
+d) établir les instructions nécessaires au bon fonctionnement des systèmes
+d’information des écoles ;
 e) soumettre pour préavis à la Commission cantonale de l’informatique
 dans l’enseignement les projets stratégiques et le budget dans le
 domaine de l’informatique des écoles.
@@ -201,8 +210,11 @@ informatique.
 3 Elle est définie par le Conseil d’Etat, sur préavis de la Commission
 informatique.
 Art. 6a
+
 b) Concept de sécurité informatique
+
 1 Le concept de sécurité informatique fixe les exigences standard en la
+
 matière. Il contient notamment :
 a) une définition des responsabilités en matière de sécurité des systèmes,
 des applications et des réseaux informatiques ;
@@ -218,30 +230,30 @@ personnelles et est soumis pour avis à la Commission cantonale de la
 protection des données.
 3 Il est régulièrement mis à jour et porté à la connaissance des utilisateurs
 sous une forme appropriée.
-Art. 7
 
-Plan informatique
-
-1 Le plan informatique détermine, pour une période minimale de trois ans,
-
-les objectifs de la gestion de l’informatique et les moyens nécessaires à
-leur réalisation.
 5
 
 Administration de l'Etat, gestion de l'informatique – A
 
 122.96.11
 
-2
-
-Il est fondé sur la politique informatique et coordonné avec le plan
+Art. 7
+Plan informatique
+1 Le plan informatique détermine, pour une période minimale de trois ans,
+les objectifs de la gestion de l’informatique et les moyens nécessaires à
+leur réalisation.
+2 Il est fondé sur la politique informatique et coordonné avec le plan
 financier de l’Etat.
 3 Il est adopté par le Conseil d’Etat, sur préavis de la Commission
 informatique.
 Art. 8
+
 Disposition finale
+
 1 Cet arrêté entre en vigueur le 1er janvier 1988.
-2 Il abroge l’arrêté du 13 juillet 1982 sur le statut, l’organisation, les
+2
+
+Il abroge l’arrêté du 13 juillet 1982 sur le statut, l’organisation, les
 responsabilités et compétences du Centre de calcul de Fribourg.
 3 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
