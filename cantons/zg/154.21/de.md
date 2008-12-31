@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103302/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Staatsverwaltung, die kantonalen Anstalten mit Ausnahme des Kantonsspitals, die 
 Der Kanton als Arbeitgeber wird, sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, durch den Regierungsrat vertreten, im Bereich
 der Justizverwaltung durch das Obergericht bzw. das Verwaltungsgericht jeweils für die ihrer Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter.
 4
-Mit Bezug auf die Leiterinnen und Leiter der Ämter ist diese Zustän-digkeitsordnung zwingend. Bezüglich der übrigen Angestellten kann der Regierungsrat seine gesetzlichen Zuständigkeiten an die Direktionen delegieren
+Mit Bezug auf die Leiterinnen und Leiter der Ämter ist diese Zuständigkeitsordnung zwingend. Bezüglich der übrigen Angestellten kann der Regierungsrat seine gesetzlichen Zuständigkeiten an die Direktionen delegieren
 1)
 2)
 
@@ -41,7 +41,7 @@ GS 24, 535
 BGS 111.1
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 und diese zur Subdelegation an die ihnen direkt unterstellten Chefbeamtinnen
@@ -128,7 +128,7 @@ h) Tod.
 Eingefügt durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 2. Abschnitt
@@ -174,14 +174,14 @@ Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 20
 3
 Vor der Kündigung ist den Mitarbeiterinnen und Mitarbeitern das rechtliche Gehör zu gewähren. Die Kündigung ist zu begründen.
 4
-Bevor eine Kündigung ausgesprochen wird, ist die Angemessenheit weniger weitreichender Massnahmen zu erwägen wie Ermahnung, Verwarnung,
-Rüge, Verweis, Gehaltskürzung, Aufschub oder Verweigerung der Treue- und
-Erfahrungszulage, Zuweisung anderer Arbeit, Versetzung an eine andere Stelle (Funktionsänderung) oder Androhung der Entlassung.1)
+Bevor eine Kündigung ausgesprochen wird, ist die Angemessenheit
+weniger weitreichender Massnahmen zu erwägen wie förmliche Erteilung
+eines Verweises, Gehaltskürzung, Aufschub oder Verweigerung der Treueund Erfahrungszulage, Zuweisung anderer Arbeit, Versetzung an eine andere
+Stelle (Funktionsänderung) oder Androhung der Entlassung.1)
 5
-Das Aussprechen von Ermahnungen, Verwarnungen, Rügen und Verweisen sowie die Zuweisung anderer Arbeit fallen in die Zuständigkeit der
-Leiterinnen oder Leiter der Ämter und Abteilungen; für die Androhung der
-Entlassung sind die Direktionen zuständig. Gegen diese Massnahmen kann
-kein förmliches Rechtsmittel ergriffen werden.2)
+Die förmliche Erteilung eines Verweises sowie die Zuweisung anderer
+Arbeit fallen in die Zuständigkeit der Leiterinnen oder Leiter der Ämter und
+Abteilungen; für die Androhung der Entlassung sind die Direktionen zuständig.1)
 
 § 11
 Nichtige Kündigung
@@ -199,21 +199,18 @@ Die Kündigung, die während einer Sperrfrist erklärt wird, entfaltet keine Rec
 2
 Ist die Kündigung vor Beginn einer Sperrfrist erfolgt, aber die Kündigungsfrist bis zum Beginn der Sperrfrist noch nicht abgelaufen, so wird die
 Kündigungsfrist bis zum Ablauf der Sperrfrist unterbrochen.
-1)
-2)
-
-Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
-Eingefügt durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
-
-5
-2. A. – 1. 1. 2008 – 3
-
-154.21
 3
 Fällt der Endtermin für die Auflösung des Arbeitsverhältnisses (Ende eines Monats oder eines Schulhalbjahres) nicht mit dem Ende der fortgesetzten
+1)
+
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009
+
+5
+2. A. – 1. 1. 2010 – 9
+
+154.21
 Kündigungsfrist zusammen, so kann daraus kein Anspruch auf Verlängerung
 der Kündigungsfrist bis zum nächstfolgenden Endtermin abgeleitet werden.
-
 § 13
 Missbräuchliche Kündigung
 Die Kündigung seitens des Kantons ist missbräuchlich, wenn Verfahrensvorschriften verletzt wurden oder wenn sie sich nicht auf sachliche Gründe
@@ -235,6 +232,7 @@ Erfahrungszulage.
 Ein Anspruch auf Fortführung des Arbeitsverhältnisses kann aus einer
 missbräuchlichen Kündigung nicht abgeleitet werden. Beschwerden wegen
 missbräuchlicher Kündigung haben keine aufschiebende Wirkung.1)
+
 3. Abschnitt
 Befristetes Arbeitsverhältnis
 § 15
@@ -285,7 +283,7 @@ ungerechtfertigten fristlosen Kündigung nicht abgeleitet werden. Beschwerden we
 Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 § 18
@@ -361,7 +359,7 @@ Das Arbeitsverhältnis endet mit dem Anspruch auf die volle Invalidenrente gemä
 Fassung gemäss § 38 Ziff. 2 Pensionskassengesetz vom 31. Aug. 2006 (GS 29, 435); in Kraft am 1. Jan. 2008.
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 9. Abschnitt
@@ -441,7 +439,7 @@ guten Treuen zu wahren.
 Aufgehoben durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 § 29
@@ -521,7 +519,7 @@ Die Ausübung einer Nebenerwerbstätigkeit darf die dienstliche Aufgabenerfüllu
 Ausstandspflicht
 Mitarbeiterinnen und Mitarbeiter sind verpflichtet, in den Ausstand zu treten, wenn sie in einer Angelegenheit ein persönliches Interesse haben.
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 § 37
@@ -596,12 +594,11 @@ Von der Besoldung wird der Wert der Naturalbezüge (Wohnung, Verpflegung, Heizun
 2
 Der Regierungsrat setzt den Wert der Naturalbezüge fest.
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 § 43
-Besoldungsanspruch der Lehrerinnen und Lehrer
-der kantonalen Schulen
+Besoldungsanspruch der Lehrerinnen und Lehrer der kantonalen Schulen
 1
 Dauert das Arbeitsverhältnis von Anfang bis Ende des ordentlichen
 Schuljahres, so beginnt der Besoldungsanspruch am 1. August und endet am
@@ -616,29 +613,32 @@ Anteil Ferientage besteht.
 4
 Für Schulen, deren Schuljahr bezüglich Beginn oder Dauer mit dem ordentlichen Schuljahr nicht übereinstimmt, bleiben abweichende Regelungen
 vorbehalten.
-
 2. Abschnitt
 Gehaltsanspruch
-§ 44
+§ 441)
 Gehaltsklassen und Funktionsgruppen
 1
 Für die einzelnen Funktionsgruppen bestehen folgende Gehaltsklassen
 (Jahresgehalt):
-4. Klasse: Franken 40 557 bis 53 707
+4. Klasse: Franken 48 140 bis 63 749
 Büroangestellte/Büroangestellter
 Betriebsangestellte/Betriebsangestellter
-5. Klasse: Franken 43 261 bis 57 026
+5. Klasse: Franken 51 349 bis 67 688
 Büroangestellte/Büroangestellter
 Betriebsangestellte/Betriebsangestellter
-6. Klasse: Franken 46 088 bis 60 467
+6. Klasse: Franken 54 706 bis 71 773
 Betriebsangestellte/Betriebsangestellter
 Handwerkerin/Handwerker
 Technische Angestellte/Technischer Angestellter
 Verwaltungsangestellte/Verwaltungsangestellter
-7. Klasse: Franken 49 037 bis 64 031
+7. Klasse: Franken 58 206 bis 76 003
 Betriebsangestellte/Betriebsangestellter
 Handwerkerin/Handwerker
 Vorarbeiterin/Vorarbeiter
+1)
+
+Fassung gemäss Änderung vom 26. Febr. 2009 (GS 30, 115); in Kraft am 1. Jan. 2009.
+
 16
 
 154.21
@@ -655,26 +655,26 @@ Vorarbeiterin/Vorarbeiter
 
 Technische Angestellte/Technischer Angestellter
 Verwaltungsangestellte/Verwaltungsangestellter
-Franken 52 110 bis 67 718
+Franken 61 853 bis 80 380
 Handwerkerin/Handwerker
 Vorarbeiterin/Vorarbeiter
 Technische Angestellte/Technischer Angestellter
 Sekretärin/Sachbearbeiterin / Sekretär/Sachbearbeiter
-Franken 55 182 bis 71 528
+Franken 65 499 bis 84 902
 Handwerkerin/Handwerker
 Vorarbeiterin/Vorarbeiter
 Technische Angestellte/Technischer Angestellter
 Gefängnisaufseherin/Gefängnisaufseher
 Sekretärin/Sachbearbeiterin / Sekretär/Sachbearbeiter
 Meisterin/Meister
-Franken 58 500 bis 75 584
+Franken 69 438 bis 89 716
 Vorarbeiterin/Vorarbeiter
 Technische Angestellte/Technischer Angestellter
 Gefängnisaufseherin/Gefängnisaufseher
 Sekretärin/Sachbearbeiterin / Sekretär/Sachbearbeiter
 Meisterin/Meister
 Polizeisoldatin/Polizeisoldat
-Franken 62 065 bis 79 762
+Franken 73 670 bis 94 676
 Gefängnisaufseherin/Gefängnisaufseher
 Sekretärin/Sachbearbeiterin / Sekretär/Sachbearbeiter
 Meisterin/Meister
@@ -683,7 +683,7 @@ Polizeigefreite/Polizeigefreiter
 Technische Sachbearbeiterin/Technischer Sachbearbeiter
 Technikerin/Techniker
 Kontrollangestellte/Kontrollangestellter
-Franken 65 874 bis 84 187
+Franken 78 191 bis 99 927
 Sekretärin/Sachbearbeiterin / Sekretär/Sachbearbeiter in
 besonderer Stellung
 Meisterin/Meister
@@ -696,12 +696,12 @@ Kontrollangestellte/Kontrollangestellter
 Einschätzungsexpertin/Einschätzungsexperte
 Sozialarbeiterin/Sozialarbeiter
 17
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 13. Klasse:
 
-Franken 69 930 bis 88 734
+Franken 83 005 bis 105 325
 Sekretärin/Sachbearbeiterin / Sekretär/Sachbearbeiter in
 besonderer Stellung
 Meisterin/Meister in besonderer Stellung
@@ -715,7 +715,7 @@ Dipl. Sozialarbeiterin/Dipl. Sozialarbeiter
 
 14. Klasse:
 
-Franken 74 232 bis 93 404
+Franken 88 111 bis 110 868
 Sekretärin/Sachbearbeiterin / Sekretär/Sachbearbeiter in
 besonderer Stellung
 Meisterin/Meister in besonderer Stellung
@@ -732,7 +732,7 @@ Abteilungsleiterin/Abteilungsleiter
 
 15. Klasse:
 
-Franken 78 779 bis 98 197
+Franken 93 508 bis 116 557
 Meisterin/Meister in besonderer Stellung
 Polizeiwachtmeisterin/Polizeiwachtmeister mit besonderer
 Aufgabe
@@ -759,7 +759,7 @@ Lehrerin/Lehrer der Berufswahlschule
 
 18. Klasse:
 
-Franken 83 572 bis 103 113
+Franken 99 198 bis 122 392
 Polizeifeldweibel
 Polizeiadjutantin/Polizeiadjutant
 Technische Sachbearbeiterin/Technischer Sachbearbeiter
@@ -779,7 +779,7 @@ Berufsberaterin/Berufsberater
 Lehrerin/Lehrer der Berufswahlschule
 Berufsschullehrerin/Berufsschullehrer
 Hauptlehrerin/Hauptlehrer der Weiterbildungsschule
-Franken 88 611 bis 108 398
+Franken 105 179 bis 128 665
 Polizeiadjutantin/Polizeiadjutant
 Dipl. Ingenieurin oder Architektin/Dipl. Ingenieur oder
 Architekt
@@ -794,7 +794,7 @@ Berufsberaterin/Berufsberater
 Lehrerin/Lehrer der Berufswahlschule
 Berufsschullehrerin/Berufsschullehrer
 Hauptlehrerin/Hauptlehrer der Weiterbildungsschule
-Franken 93 896 bis 114 174
+Franken 111 452 bis 135 521
 Dipl. Ingenieurin oder Architektin/Dipl. Ingenieur oder
 Architekt
 Bücherexpertin/Bücherexperte
@@ -803,7 +803,7 @@ Abteilungsleiterin/Abteilungsleiter
 Berufsberaterin/Berufsberater
 Berufsberaterin/Berufsberater in besonderer Stellung
 19
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 
@@ -820,7 +820,7 @@ Hauptlehrerin/Hauptlehrer der Kantonsschule
 Wissenschaftliche Mitarbeiterin/Wissenschaftlicher
 Mitarbeiter
 Gerichtsschreiberin/Gerichtsschreiber
-Franken 99 426 bis 120 442
+Franken 118 016 bis 142 961
 Dipl. Ingenieurin oder Architektin/Dipl. Ingenieur oder
 Architekt
 Bücherexpertin/Bücherexperte
@@ -837,7 +837,7 @@ Mitarbeiter
 Gerichtsschreiberin/Gerichtsschreiber
 Staatsanwältin/Staatsanwalt1)
 Chefbeamtin/Chefbeamter
-Franken 105 202 bis 127 202
+Franken 124 872 bis 150 985
 Dipl. Ingenieurin oder Architektin/Dipl. Ingenieur oder
 Architekt
 Bücherexpertin/Bücherexperte in besonderer Stellung
@@ -860,7 +860,7 @@ Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 20
 154.21
 21. Klasse:
 
-Franken 111 225 bis 134 576
+Franken 132 021 bis 159 738
 Dipl. Ingenieurin oder Architektin/Dipl. Ingenieur oder
 Architekt
 Bücherexpertin/Bücherexperte in besonderer Stellung
@@ -877,7 +877,7 @@ Chefbeamtin/Chefbeamter
 
 22. Klasse:
 
-Franken 117 492 bis 142 564
+Franken 139 460 bis 169 220
 Wissenschaftliche Mitarbeiterin/Wissenschaftlicher
 Mitarbeiter
 Gerichtsschreiberin/Gerichtsschreiber
@@ -888,7 +888,7 @@ Chefbeamtin/Chefbeamter
 
 23. Klasse:
 
-Franken 124 006 bis 151 290
+Franken 147 192 bis 179 577
 Vorsteherin/Vorsteher Gerichtskanzlei
 Gerichtsschreiber/Gerichtsschreiberin
 Leitende Staatsanwältin/Leitender Staatsanwalt1)
@@ -897,7 +897,7 @@ Chefbeamtin/Chefbeamter
 
 24. Klasse:
 
-Franken 131 011 bis 160 753
+Franken 155 506 bis 190 809
 Vorsteherin/Vorsteher Gerichtskanzlei
 Staatsanwältin/Staatsanwalt
 Leitende Staatsanwältin/Leitender Staatsanwalt1)
@@ -906,7 +906,7 @@ Chefbeamtin/Chefbeamter in besonderer Stellung
 
 25. Klasse:
 
-Franken 138 385 bis 170 954
+Franken 164 259 bis 202 918
 Leitende Staatsanwältin/Leitender Staatsanwalt1)
 Oberstaatsanwältin/Oberstaatsanwalt1)
 Chefbeamtin/Chefbeamter in besonderer Stellung
@@ -916,12 +916,12 @@ Chefbeamtin/Chefbeamter in besonderer Stellung
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 
 21
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 26. Klasse:
 
-Franken 146 251 bis 181 892
+Franken 173 596 bis 215 901
 Oberstaatsanwältin/Oberstaatsanwalt
 Chefbeamtin/Chefbeamter in besonderer Stellung
 
@@ -950,10 +950,10 @@ Präsidentin/der Präsident des Kantonsgerichts eine solche von 10 Prozent des
 jeweiligen Jahresgehaltes. Eine Kumulation der Zulagen ist ausgeschlossen.
 3
 Das Jahresgehalt der vom Volk gewählten hauptamtlichen Richterinnen und Richter des Obergerichts und des Verwaltungsgerichts beträgt
-Fr. 194182.–.
+Fr. 230 489.–.
 4
 Das Jahresgehalt der Präsidentin oder des Präsidenten des Obergerichts
-und des Verwaltungsgerichts beträgt Fr. 200327.–.1)
+und des Verwaltungsgerichts beträgt Fr. 237 783.–.1)
 5
 Das Jahresgehalt der Landschreiberin oder des Landschreibers entspricht im Minimum der ersten Stufe der obersten Gehaltsklasse und im
 Maximum dem Gehalt der Präsidentin oder des Präsidenten des Obergerichts
@@ -964,7 +964,7 @@ Gehaltsstufen
 Jede Gehaltsklasse besteht aus zehn Gehaltsstufen. Die erste Stufe entspricht dem Minimum der Gehaltsklasse. Die weiteren Stufen erhöhen sich
 1)
 
-Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
+Fassung gemäss Änderung vom 26. Febr. 2009 (GS 30, 115); in Kraft am 1. Jan. 2009.
 
 22
 
@@ -1017,7 +1017,7 @@ Aufgehoben durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Juli 2
 Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 23
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 nahmsweise bis zu einem Viertel des Maximums der höchsten für die Funktion massgebenden Gehaltsklasse erhöht werden.
@@ -1034,16 +1034,15 @@ Gehaltsstufe oder Gehaltsklasse angeordnet werden. Dabei besteht keine Bindung a
 Anpassung an die Preisentwicklung
 1
 Das Gehalt basiert auf einem Landesindex der Konsumentenpreise von
-100,28 Indexpunkten (Ende Mai 1993 = 100).
+116,7 Indexpunkten per Ende Oktober 2008 (Ende Mai 1993 = 100).1)
 2
 Der Regierungsrat kann die Gehälter jeweils auf Jahresanfang unter
 Vorbehalt der Budgetgenehmigung durch den Kantonsrat ganz oder teilweise
 der Teuerung anpassen. Dabei können Teuerungseffekte, die auf fiskal- oder
-umweltpolitische Massnahmen des Bundes zurückzuführen sind, ausgeklammert werden.1)
-
+umweltpolitische Massnahmen des Bundes zurückzuführen sind, ausgeklammert werden.2)
 3. Abschnitt
 Zulagen, Dienstaltersgeschenk und besondere Vergütungen
-§ 522)
+§ 523)
 Familien- und Kinderzulage
 1
 Verheiratete oder in eingetragener Partnerschaft lebende Mitarbeiterinnen und Mitarbeiter erhalten eine jährliche Familienzulage von Fr. 2200.–,
@@ -1052,11 +1051,12 @@ a) die Mitarbeiterin/der Mitarbeiter muss nach dem Gesetz über die Kinderzulage
 b) die Mitarbeiterin/der Mitarbeiter muss ganz oder vorwiegend für den
 finanziellen Unterhalt der Familie oder der eingetragenen Partnerschaft
 aufkommen;
+Fassung gemäss Änderung vom 26. Febr. 2009 (GS 30, 115); in Kraft am 1. Jan 2009.
+Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 721); in Kraft am 15. Juli 2006.
+3)
+Fassung gemäss Ziff. II PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 1)
 2)
-
-Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 721); in Kraft am 15. Juli 2006.
-Fassung gemäss Ziff. II PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 
 24
 
@@ -1098,7 +1098,7 @@ des 13. Monatsgehaltes.
 Die Dauer gleichwertiger Tätigkeit im öffentlichen Dienst innerhalb des
 Kantons kann ganz oder teilweise angerechnet werden.
 25
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 § 54
@@ -1182,7 +1182,7 @@ Fassung gemäss § 28 Ziff. 3 PolOrgG vom 26. Nov. 2006 (GS 29, 33); in Kraft am
 1)
 
 27
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 154.21
 4. Abschnitt
@@ -1207,6 +1207,28 @@ werden.
 4
 Bei nachweisbarer Arbeitsunfähigkeit wegen Berufsunfalls oder Berufskrankheit ohne grobes Selbstverschulden besteht Anspruch auf volle Besoldung bis zur Wiederaufnahme der Arbeit, längstens aber bis zur Beendigung
 des Arbeitsverhältnisses.
+§ 58bis 1)
+Pflichten bei Krankheit und Unfall
+1
+Absenzen wegen Krankheit oder Unfall sind den Leiterinnen bzw. den
+Leitern der Ämter und Abteilungen sofort zu melden. Dauert die Abwesenheit
+länger als drei Tage, ist ein Arztzeugnis einzureichen, das sich über den Grad
+und die voraussichtliche Dauer der Arbeitsunfähigkeit ausspricht. Wird der
+Aufforderung zur Einreichung eines Arztzeugnisses keine Folge geleistet,
+kann die Gehaltszahlung gesperrt werden.
+2
+Bei länger dauernder Arbeitsunfähigkeit wegen Krankheit oder Unfall
+können periodisch weitere Arztzeugnisse verlangt oder Untersuchungen
+durch die Kantonsärztin oder den Kantonsarzt oder durch Spezialärztinnen
+oder Spezialärzte angeordnet werden.
+
+1)
+
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
+
+28
+
+154.21
 § 59
 Abtretung von Versicherungs- und Ersatzansprüchen
 Im Umfang der krankheits- oder unfallbedingten Gehaltsfortzahlung gehen die Ansprüche der Mitarbeiterin oder des Mitarbeiters gegenüber einer
@@ -1218,19 +1240,12 @@ Mutterschaftsurlaub
 Den Mitarbeiterinnen wird ein bezahlter Mutterschaftsurlaub gewährt.
 Dieser beträgt:
 a) 16 Wochen, wenn am Tag der Niederkunft das Arbeitsverhältnis mindestens 2 Jahre bestanden hat;1)
-1)
-
-Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
-
-28
-
-154.21
 b) 8 Wochen in den übrigen Fällen.
 2
 Der Mutterschaftsurlaub beginnt in der Regel frühestens 4 Wochen vor
 der voraussichtlichen Niederkunft.
 3
-… 1)
+… 2)
 4
 Wird der Mutterschaftsurlaub nicht voll beansprucht, so entsteht kein
 Anspruch auf Entschädigung.
@@ -1248,9 +1263,20 @@ Die Besoldung während freiwilligen Beförderungsdiensten kann, soweit
 sie die Erwerbsausfallentschädigung übersteigt, ganz oder teilweise zurückgefordert werden, wenn das Arbeitsverhältnis seitens der Mitarbeiterin oder
 des Mitarbeiters innert kurzer Zeit nach Beendigung des Dienstes gekündigt
 wird.
+1)
+2)
+
+Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
+Aufgehoben durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
+
+29
+2. A. – 1. 1. 2010 – 9
+
+154.21
 4
 Mitarbeiterinnen und Mitarbeiter, die vorwiegend zu ihrer eigenen Ausbildung beim Kanton tätig sind, wie Praktikanten, Auditoren und Volontäre,
-beziehen lediglich die Erwerbsausfallentschädigung. Der Anspruch der Lehrlinge richtet sich nach Abs. 1 und 2.2)
+beziehen lediglich die Erwerbsausfallentschädigung. Der Anspruch der Lehrlinge richtet sich nach Abs. 1 und 2.1)
+
 5. Abschnitt
 Ferien und Urlaub
 § 62
@@ -1260,20 +1286,8 @@ Pro Kalenderjahr besteht folgender Anspruch auf bezahlte Ferien:
 a) bis zum vollendeten 49. Altersjahr 4 Arbeitswochen;
 b) vom 50. Altersjahr an sowie für Jugendliche bis zum vollendeten 20.
 Altersjahr und Lehrlinge 5 Arbeitswochen.
-1)
-2)
-
-Aufgehoben durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
-Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
-
-29
-2. A. – 1. 1. 2008 – 3
-
-154.21
 2
-
 Die Ferien der Lehrpersonen richten sich nach dem Schuljahr.
-
 § 63
 Urlaub
 Beim Vorliegen besonderer Umstände, vor allem aus gesundheitlichen
@@ -1291,9 +1305,17 @@ Mitarbeiterbeurteilung
 1
 Leistung, Fähigkeit, Eignung und Verhalten der Mitarbeiterinnen und
 Mitarbeiter sind in angemessenen Zeitabständen zu beurteilen.
+1)
+
+Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
+
+30
+
+154.21
 2
 Die periodischen Mitarbeitergespräche bilden die Grundlage für eine
 Standortbestimmung, für die Beurteilung der Fort- und Weiterbildungsbedürfnisse, die Laufbahnplanung sowie für die fähigkeitsbezogene Funktionszuweisung und leistungsgerechte Entlöhnung.
+
 7. Abschnitt
 Mitspracherecht
 § 66
@@ -1305,9 +1327,6 @@ Sie haben Anspruch auf Information. Die Wahrnehmung ihrer Interessen
 erfolgt durch Eingaben, Anregungen, Anträge und Vernehmlassungen der
 Personalvertretungen sowie durch Verhandlungen zwischen Delegationen des
 Personals und des Kantons.
-30
-
-154.21
 § 67
 Personalvertretungen
 Der Kanton kann Verbände und Vereine, in denen Mitarbeiterinnen und
@@ -1328,12 +1347,17 @@ den Kosten zur Vermeidung einer Schmälerung der Vorsorgeleistungen beteiligen.
 Unfallversicherung
 1
 Die Mitarbeiterinnen und Mitarbeiter werden zu Lasten des Kantons gegen die Folgen von Berufs- und Nichtberufsunfällen angemessen versichert,
+31
+2. A. – 1. 1. 2010 – 9
+
+154.21
 soweit sie nicht bei der Schweizerischen Unfallversicherungsanstalt versichert sind. Die Nichtberufsunfall-Versicherung kann von der Übernahme
 eines angemessenen Anteils der Prämien durch die Versicherten abhängig
 gemacht werden.
 2
 Der Abschluss der erforderlichen Versicherungsverträge ist Sache der
 Finanzdirektion.1)
+
 7. TITEL
 
 Rechtspflege
@@ -1341,16 +1365,6 @@ Rechtspflege
 Rechtsschutz und Verfahren
 1
 Bei öffentlich-rechtlichen Arbeitsverhältnissen richtet sich die Rechtspflege nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)2).
-1)
-2)
-
-Fassung gemäss § 2 Abs. 2 Bst. b) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
-BGS 162.1 (I, 373)
-
-31
-2. A. – 1. 1. 2008 – 3
-
-154.21
 2
 Streitigkeiten aus Arbeitsverhältnissen von Behördemitgliedern, Mitarbeiterinnen und Mitarbeitern, die der Aufsicht des Obergerichts unterstehen, werden vom Verwaltungsgericht beurteilt. Zur Beurteilung von Streitigkeiten aus Arbeitsverhältnissen von Behördemitgliedern, Mitarbeiterinnen
 und Mitarbeitern, die der Aufsicht des Verwaltungsgerichts unterstehen, ist
@@ -1367,6 +1381,15 @@ veranlasst wurde, bis zu einem Streitwert von 20000 Franken kostenlos.
 Bei zivilrechtlichen Arbeitsverhältnissen richtet sich die Rechtspflege
 nach den Bestimmungen des Obligationenrechts und der Zivilprozessordnung.
 
+1)
+2)
+
+Fassung gemäss § 2 Abs. 2 Bst. b) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+BGS 162.1 (I, 373)
+
+32
+
+154.21
 8. TITEL
 
 Schluss- und Übergangsbestimmungen
@@ -1374,6 +1397,7 @@ Schluss- und Übergangsbestimmungen
 Behördenreferendum und Inkrafttreten
 Dieses Gesetz wird gemäss § 34 Abs. 4 der Kantonsverfassung der Volksabstimmung unterstellt. Es tritt unter Vorbehalt der Annahme durch das Volk
 am 1. Januar 1995 in Kraft.
+
 § 72
 Übergangsrecht
 1
@@ -1387,9 +1411,6 @@ Teuerungszulagen die Höhe der bisherigen Besoldungen erreichen.
 3
 Die rechtlichen Wirkungen von Arbeitsverhältnissen, die noch vor dem
 Inkrafttreten dieses Gesetzes enden, richten sich nach bisherigem Recht.
-32
-
-154.21
 4
 Die männlichen Mitarbeiter, die im Zeitpunkt des Inkrafttretens dieses
 Gesetzes das 60. Altersjahr überschritten haben und in ungekündigter Stellung sind, haben über die Altersgrenze hinaus bis zum Ende des Monats bzw.
@@ -1406,6 +1427,10 @@ Mitarbeiterinnen und Mitarbeitern, welche die Voraussetzungen für den
 Anspruch auf Familienzulage nicht erfüllen, die jedoch nach bisherigem
 Recht anspruchsberechtigt waren, wird, sofern sie nicht höher als in der 8.
 Gehaltsklasse eingereiht sind, die bisher ausbezahlte Familienzulage weiterhin wie folgt ausgerichtet:
+33
+2. A. – 1. 1. 2010 – 9
+
+154.21
 a) für die Dauer von zwei Jahren ab Inkrafttreten dieses Gesetzes zu 75 Prozent;
 b) für weitere zwei Jahre zu 50 Prozent.
 7
@@ -1417,7 +1442,6 @@ a) für die Dauer von zwei Jahren ab Inkrafttreten dieses Gesetzes 75 Prozent,
 b) für die beiden folgenden Jahre 50 Prozent
 der Differenz zwischen der Pensionskassenrente zuzüglich einer allfälligen
 Überbrückungsrente und dem zuletzt bezogenen Gehalt einschliesslich Teuerungs- und Sozialzulagen, jedoch ohne Treue- und Erfahrungszulage.
-
 § 73
 Vollzug
 1
@@ -1426,16 +1450,11 @@ Der Regierungsrat erlässt zu diesem Gesetz eine Vollziehungsverordnung.
 Soweit dieses Gesetz nichts Anderes bestimmt, obliegt der Vollzug dem
 Regierungsrat, im Bereich der Justizverwaltung dem Obergericht und dem
 Verwaltungsgericht.
-33
-2. A. – 1. 1. 2008 – 3
-
-154.21
 3
 Regierungsrat und Gerichte sorgen für die rechtsgleiche Behandlung der
 Mitarbeiterinnen und Mitarbeiter der Verwaltung und der Gerichte. Sie informieren sich gegenseitig über wichtige Personalentscheide.
 4
 Die Verantwortung für die Verwaltungstätigkeit liegt beim Regierungsrat, im Bereich der Justizverwaltung beim Obergericht und beim Verwaltungsgericht.
-
 § 74
 Aufhebung und Änderung bisherigen Rechts
 1
