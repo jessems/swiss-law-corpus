@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "133.15"
 title: "Verordnung über die Abschreibungen nach betriebswirtschaftlichen Gesichtspunkten"
 lang: "de"
-version: "2006-03-01"
-source: "https://zh.odat.ch/cc/133.15-052.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/133.15-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21841"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -66,6 +66,21 @@ verfügt:
 
 <sup>2</sup> An Stelle des Restbuchwertes nach § 137 Abs. 2 des Gemeindegesetzes[^3] können die Anlagen und Anlagenteile zu dem Wert bewertet werden, der sich ergibt, wenn an Stelle der degressiven oder der bewilligten linearen Abschreibung seit Anschaffung oder Erstellung der Anlagen und Anlagenteile betriebswirtschaftliche Abschreibungen vorgenommen worden wären.
 
+###### § 5b[^7] Wohnbauförderung
+
+<sup>1</sup> Als Anlagen im Sinne dieses Paragrafen gelten kommunale Bauten der Wohnbauförderung sowie Land, das die Gemeinde zur Erstellung solcher Bauten im Baurecht erhalten oder abgegeben hat.
+
+<sup>2</sup> Die Gemeinden erfassen Anlagen in folgenden Fällen als Verwaltungsvermögen und schreiben die Erstellungskosten gemäss § 23 Abs. 3 Satz 1 der Wohnbauförderungsverordnung vom 1. Juni 2005 (WBFV)[^8] ab:
+
+- a. Der Kanton gewährte für die Anlage gestützt auf § 8 des Gesetzes über die Wohnbau- und Wohneigentumsförderung vom 7. Juni 2004 (WBFG)[^9] einen Staatsbeitrag.
+- b. Die Gemeinde erbringt für die Anlage Leistungen in einem Umfang, der die Mietzinse in einer lit. a vergleichbaren Wirkung vergünstigt.
+
+<sup>3</sup> Hat ein Dritter der Gemeinde Land im Baurecht abgegeben und erstellt die Gemeinde darauf als Bauberechtigte Bauten der Wohnbauförderung, werden die Erstellungskosten nach § 23 Abs. 3 Satz 3 WBFV[^8] abgeschrieben. Ist ein Grundstück der Gemeinde mit einem Baurecht belastet, das der Wohnbauförderung dient, so entfallen nach § 23 Abs. 1 WBFV[^8] in Verbindung mit Art. 957–964 OR[^10] die Abschreibungen.
+
+<sup>4</sup> Bei der buchungsmässigen Erfassung der Anlagen können neben den Anforderungen gemäss WBFG[^9] und WBFV[^8] insbesondere die Bestimmungen dieser Verordnung über die Führung eines Spezialfinanzierungskontos gemäss § 1 Abs. 2 und der Verbuchung gemäss §§ 2ff. angewendet werden. In diesem Fall gilt als Zinssatz gemäss § 27 Abs. 3 der Verordnung über den Gemeindehaushalt vom 26. September 1984[^3] der Referenzzinssatz des eidgenössischen Mietrechts.
+
+<sup>5</sup> Die Gemeinde führt über die Anlagen ein Verzeichnis mit allen wesentlichen Angaben, insbesondere über den Beschluss des zuständigen Gemeindeorgans sowie Art, Höhe, Gegenstand und Wirkungen der Leistungen.
+
 ###### § 6 Anlagekartei
 
 Die einzelnen Anlagen oder Anlagenteile sind in einer Anlagekartei zu führen. Die Anlagekartei enthält alle für eine ordnungsgemässe Abschreibung erforderlichen Angaben. Das Gemeindeamt[^5] regelt die Einzelheiten.
@@ -82,9 +97,21 @@ Die von der Direktion des Innern erteilten Bewilligungen zur Vornahme betriebswi
 
 Diese Verordnung[^1] tritt am 1. Januar 2000 in Kraft.
 
+# Übergangsbestimmung zur Änderung vom 10. Februar 2006
+
+(OS 61, 72)
+
+Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung begonnen, sie nach betriebswirtschaftlichen Gesichtspunkten abzuschreiben, so sind die Abschreibungssätze des neuen Anhangs 3 erstmals im Rechnungsjahr 2007 anzuwenden.
+
+# Übergangsbestimmung zur Änderung vom 9. Dezember 2009
+
+(OS 64, 897)
+
+Die Gemeinden ordnen die Anlagen der Wohnbauförderung spätestens per 1. Januar 2011 gemäss § 5 b Abs. 2 dieser Verordnung dem Verwaltungsvermögen zu.
+
 # Anhang 1
 
-Auf Grund der nachfolgend aufgeführten Branchenregelungen können lineare Abschreibungen erfolgen:
+Aufgrund der nachfolgend aufgeführten Branchenregelungen können lineare Abschreibungen erfolgen:
 
 # Abwasserentsorgung
 
@@ -146,7 +173,7 @@ Parkhäuser sind entsprechend einer Nutzungsdauer von 25 Jahren abzuschreiben. F
 | Wärmeverteilung | 33 Jahre | 3% |
 | HKW-Gebäude, Fernwärmestollen | 50 Jahre | 2% |
 
-# Anhang 2.2[^7]
+# Anhang 2.2[^9]
 
 # Anlagen der Kehrichtverbrennung und Kehrichtentsorgung
 
@@ -159,9 +186,9 @@ Parkhäuser sind entsprechend einer Nutzungsdauer von 25 Jahren abzuschreiben. F
 | B. Ersatzinvestitionen |  |  |
 | Abschreibungen grundsätzlich in Abhängigkeit von der mutmasslichen Nutzungsdauer: | bis 5 Jahre | 20% |
 |  | 5 bis 10 Jahre | 10% |
-|  | über 10 Jahre | 6% |
+| über 10 Jahre | 6% |  |
 
-# Anhang 3[^1]
+# Anhang 3[^6]
 
 # 1. Alterswohnungen, Alters- und Pflegeheime
 
@@ -178,8 +205,7 @@ Die Gemeinden legen Aktivierungsgrenzen wie folgt fest:
 | 1.4 | Umgebungsarbeiten, Gartenanlagen | 20 Jahre | 5% |
 | 1.5 | Energieverteilungsanlagen | 20 Jahre | 5% |
 | 1.6 | Heizung und Sanitärinstallationen | 20 Jahre | 5% |
-| 1.7 | Notstrom- und |  |  |
-|  | Brandschutzanlagen | 10 Jahre | 10% |
+| 1.7 | Notstrom- und Brandschutzanlagen | 10 Jahre | 10% |
 | 1.8 | Glasfasernetze | 10 Jahre | 10% |
 | 1.9 | Lagereinrichtungen | 10 Jahre | 10% |
 | 1.10 | Laboreinrichtungen | 10 Jahre | 10% |
@@ -218,10 +244,14 @@ ABl 2006, 213)
 
 Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung begonnen, sie nach betriebswirtschaftlichen Gesichtspunkten abzuschreiben, so sind die Abschreibungssätze des neuen Anhangs 3 erstmals im Rechnungsjahr 2007 anzuwenden.
 
-[^1]: Fassung gemäss Verfügung vom 10. Februar 2006 (OS 61, 72; ABl 2006, 213). In Kraft seit 1. März 2006.
+[^1]: Fassung gemäss Vfg. vom 10. Februar 2006 (OS 61, 72; ABl 2006, 213). In Kraft seit 1. März 2006.
 [^2]: OS 55, 513.
 [^3]: LS 131.1.
-[^4]: Fassung gemäss Verfügung vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar 2001.
-[^5]: Fassung gemäss Verfügung vom 9. April 2003 (OS 58, 90). In Kraft seit 1. Mai 2003.
-[^6]: Eingefügt durch Verfügung vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar 2001.
-[^7]: Fassung gemäss Verfügung vom 5. Dezember 2000 (OS 56, 432). In Kraft seit 1. Januar 2001.
+[^4]: Fassung gemäss Vfg. vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar 2001.
+[^5]: Fassung gemäss Vfg. vom 9. April 2003 (OS 58, 90). In Kraft seit 1. Mai 2003.
+[^6]: Eingefügt durch Vfg. vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar 2001.
+[^7]: Eingefügt durch Vfg. vom 9. Dezember 2009 (OS 64, 897; ABl 2009, 2480). In Kraft seit 1. Januar 2009.
+[^8]: LS 841.1.
+[^9]: LS 841.
+[^10]: SR 220.
+[^11]: Fassung gemäss Vfg. vom 5. Dezember 2000 (OS 56, 432). In Kraft seit 1. Januar 2001.
