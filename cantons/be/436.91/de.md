@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/113614/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -541,7 +541,8 @@ Erziehungsdirektion,
 
 o
 
-ernennt die Institutsleiterinnen und Institutsleiter auf Antrag der Rektorin oder des Rektors,
+stellt die Institutsleiterinnen und Institutsleiter auf Antrag der Rektorin oder des Rektors an,
+[Fassung vom 2. 4. 2008]
 
 p
 
@@ -549,7 +550,7 @@ verabschiedet das Qualitätsentwicklungskonzept,
 
 q
 
-ernennt die Rektorin oder den Rektor,
+stellt die Rektorin oder den Rektor an, [Fassung vom 2. 4. 2008]
 
 r
 
@@ -605,8 +606,8 @@ führt den Finanzhaushalt und verwaltet das Vermögen der Pädagogischen Hochsch
 
 f
 
-ernennt auf Antrag der diesen jeweils vorgesetzten Stelle die Mitarbeiterinnen und Mitarbeiter mit
-Ausnahme der Institutsleiterinnen und Institutsleiter,
+stellt auf Antrag der diesen jeweils vorgesetzten Stelle die Mitarbeiterinnen und Mitarbeiter mit
+Ausnahme der Institutsleiterinnen und Institutsleiter an, [Fassung vom 2. 4. 2008]
 
 g
 
@@ -619,7 +620,7 @@ genehmigt die Studienpläne,
 
 i
 
-stellt Antrag für die Ernennung der Institutsleiterinnen und Institutsleiter,
+stellt Antrag für die Anstellung [Fassung vom 2. 4. 2008] der Institutsleiterinnen und Institutsleiter,
 
 k
 
@@ -631,7 +632,6 @@ ist Zulassungsbehörde,
 
 m entscheidet in allen Angelegenheiten der Pädagogischen Hochschule als Gesamtheit, soweit sie
 keinem andern Organ übertragen sind.
-
 2 Das Statut regelt das Nähere.
 
 4.2.3 Schulleitung
@@ -693,8 +693,8 @@ allen Angelegenheiten, die das Institut betreffen und keinem andern Organ übert
 
 5. Planung, Finanzierung, Berichterstattung
 Art. 45
-Hochschulplanung
 
+Hochschulplanung
 1 Die Hochschulplanung ist eine gemeinsame Aufgabe von Kanton und Pädagogischer Hochschule.
 2 Sie bestimmt die mittel- und langfristigen Schwerpunkte, Aufbau- und Abbaugebiete.
 3 Sie umfasst
@@ -750,6 +750,7 @@ Hochschulvereinbarungen
 Der Regierungsrat schliesst mit anderen Kantonen Vereinbarungen über Hochschulbeiträge ab.
 Art. 53
 Gebühren für die Grundausbildung und die Vorbereitungskurse für Grundausbildungen
+
 1 Die Pädagogische Hochschule erhebt für ihre Leistungen in der Grundausbildung und in den
 
 Vorbereitungskursen für Grundausbildungen Gebühren von den Studierenden.
@@ -954,10 +955,9 @@ Beschwerde bei der Erziehungsdirektion erhoben werden.
 
 Gesetzes ergehen, kann Beschwerde bei der Rekurskommission der Pädagogischen Hochschule erhoben
 werden.
-3 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde bei der Erziehungsdirektion
+3 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde beim Verwaltungsgericht
 
-erhoben werden. Diese entscheidet endgültig, soweit nicht nach den Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege die Verwaltungsgerichtsbeschwerde zulässig ist.
+geführt werden. [Fassung vom 10. 4. 2008]
 4 Bei Beschwerden gegen Ergebnisse von Prüfungen ist die Rüge der Unangemessenheit unzulässig.
 
 Art. 65
@@ -1181,3 +1181,7 @@ BAG 05–65, in Kraft am 1. 9. 2005
 Änderungen
 27.3.2007 G
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
+2.4.2008 G
+Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
