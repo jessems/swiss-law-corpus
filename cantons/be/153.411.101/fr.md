@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.411.101"
 title: "Reglement Nr. 1, Mitgliedschaft und Leistungen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125541/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/125552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22488"
 format: "pdf"
 ---
@@ -120,10 +120,15 @@ suivant la résiliation du rapport de service ou de travail, à moins qu'ils n'�
 rapport de travail pour lequel ils sont assujettis à l'assurance obligatoire prévue par la LPP [RS 831.40].
 5 Les affiliés âgés de plus de 50 ans peuvent, en cas de résiliation du rapport de service ou de travail, rester
 
-affiliés sans que leur gain assuré ne soit modifié. Ils versent alors leur propre cotisation ainsi que celle de
-l’employeur. Lorsqu’un affilié ou une affiliée âgé(e) de moins de 60 ans est en retard de trois mois dans le
-paiement de ses cotisations, la direction peut prononcer son exclusion et il ou elle reçoit alors la prestation de
-sortie prévue dans le présent règlement. [Teneur du 3. 5. 2005]
+assurés pendant deux années au plus sans que leur gain assuré ne soit modifié, pour autant qu’ils n’entrent
+pas dans un nouveau rapport de travail au titre duquel ils sont assujettis à l’assurance obligatoire
+conformément à la LPP. Ils versent alors leur propre cotisation ainsi que celle de l’employeur. Lorsqu’un affilié
+ou une affiliée âgé(e) de moins de 60 ans est en retard de trois mois dans le paiement de ses cotisations, la
+direction peut prononcer son exclusion et il ou elle reçoit alors la prestation de sortie prévue dans le
+règlement. [Teneur du 12. 12. 2007]
+6 Les affiliés qui étaient soumis à la réglementation antérieure lors de l’entrée en vigueur de la modification de
+
+l’article 5, alinéa 5, conservent l’affiliation individuelle sans limitation de durée. [Introduit le 12. 12. 2007]
 Art. 6
 Catégories d'assurance
 1 La CPB offre
@@ -163,11 +168,11 @@ les auxiliaires et les suppléants.
 4 L’affiliation à l’assurance-risque et à l’assurance-rente n’est pas subordonnée à la présentation d’une
 
 attestation de santé. Le transfert à l’assurance-rente intervient au plus tard le 1er janvier suivant le 24e
+
 anniversaire. [Teneur du 3. 5. 2005]
 5 La CPB offre en outre une caisse de secours.
 
 Art. 7 [Teneur du 12. 12. 2007]
-
 Types de cotisations [Teneur du 12. 12. 2007]
 1 La CPB perçoit les types suivants de cotisations selon les dispositions de la loi du 30 juin 1993 sur la
 
@@ -243,12 +248,12 @@ Traitement annuel déterminant
 1 1 Le traitement annuel déterminant correspond au traitement annuel, 13e mois compris. Est prise en
 
 compte au maximum une occupation à plein temps correspondant à un degré d’occupation de 100 pour cent.
+
 [Teneur du 3. 5. 2005]
 2 La commission administrative, pour les réglementations générales, et la direction, pour les cas particuliers,
 
 décident s'il y a lieu d'inclure des allocations spéciales ou des gains accessoires. Elles prendront à cet égard
 en considération les décisions fondamentales prises par le Conseil-exécutif en tenant compte des normes de
-
 la LPP [RS 831.40].
 3 Le traitement annuel déterminant des salariés des organisations affiliées est défini de façon analogue.
 
@@ -322,11 +327,11 @@ Salaire non assuré
 s'applique pas. Les administrateurs des deux caisses déterminent d'un commun accord laquelle des deux
 caisses se charge de l'assurance.
 Art. 16
+
 Années d'assurance, années de cotisation et âge d'entrée déterminant pour le calcul de la rente
 1 Sont considérées comme années d'assurance les années pour lesquelles l'affilié verse des cotisations, les
 
 années imputées d'après une ancienne convention de libre passage et les années rachetées.
-
 2 Sont considérées comme années de cotisation les années pendant lesquelles l'affilié a adhéré à la CPB et
 
 a versé des cotisations; les années imputées d'après une ancienne convention de libre passage sont réputées
@@ -389,10 +394,10 @@ personne affiliée souhaite.
 
 délai de cinq ans. Une fois ce délai écoulé, les données régissant le rachat sont remises à jour.
 Art. 19
+
 ... [Abrogé le 3. 5. 2005]
 Art. 20
 Dispositions générales concernant le rachat
-
 1 Pour les paiements postérieurs ou échelonnés, le montant de la prestation d'entrée non payé à la date de
 
 valeur doit porter intérêt simple et intérêt composé. La commission administrative fixe le taux d'intérêt.
@@ -451,11 +456,11 @@ Extinction du droit à la rente
 2 Le montant intégral de la prestation est versé pour le mois au cours duquel le droit à la rente prend fin.
 
 Art. 25
+
 Cession et mise en gage
 1 Le droit aux prestations ne peut ni être mis en gage, ni être cédé, ni donner lieu à un versement anticipé
 
 avant son échéance. Le versement anticipé et la mise en gage visés au 2e alinéa ainsi que le transfert visé au
-
 3e alinéa sont réservés.
 2 Dès lors qu'il s'agit de financer la propriété d'un logement pour ses propres besoins, une mise en gage ou
 
@@ -525,7 +530,6 @@ entrant en ligne de compte, excèdent 90 pour cent du gain présumé perdu. Est 
 traitement annuel déterminant au sens de l’article 11, auquel s’ajoutent l’allocation d’entretien, l’allocation pour
 enfant ainsi que les allocations de même nature et de même affectation. Les composantes du traitement
 perçues uniquement de manière occasionnelle ne sont pas prises en compte.
-
 2 Sont considérés comme revenus entrant en ligne de compte, les prestations de même nature et de même
 
 affectation qui sont versées à l'ayant droit en cas de survenance de l’événement dommageable, telles que les
@@ -587,11 +591,11 @@ pour l'ensemble du gain assuré. Le nombre d'années d'assurance est réduit en 
 
 ou 3 de l’article 25, l’âge d’entrée déterminant pour le calcul de la rente est recalculé et le nombre d’années
 d’assurance est réduit en conséquence. [Teneur du 3. 5. 2005]
+
 6 La direction détermine le montant de la rente lorsque, exceptionnellement, aucune prestation de sortie n'a
 
 été allouée après une réduction du degré d'occupation.
 Rentes exprimées en pourcentage du gain assuré
-
 Age d'entrée
 
 Nombre
@@ -1400,10 +1404,10 @@ représente moins de dix pour cent du gain assuré total, aucune rente de raccor
 
 réduite en conséquence.
 6 ... [Abrogé le 3. 5. 2005]
+
 7 La rente de raccordement est réduite d’un vingtième pour chaque année d’assurance manquant à la
 
 personne affiliée pour atteindre 20 années d’assurance à l’âge de 65 ans. [Introduit le 3. 5. 2005]
-
 Art. 35
 Droit à une rente pour enfant
 1 Les bénéficiaires d'une rente de vieillesse ont droit, pour leurs enfants entrant en ligne de compte, à une
@@ -1470,9 +1474,9 @@ au quart de la rente pour un taux d’invalidité d’au moins 40 pour cent.
 Art. 39
 ... [Abrogé le 3. 5. 2005]
 Art. 40
+
 ... [Abrogé le 3. 5. 2005]
 Art. 41 [Teneur du 3. 5. 2005]
-
 Réduction des prestations pour faute grave [Teneur du 3. 5. 2005]
 Lorsque l’AVS/AI réduit, retire ou refuse ses prestations parce que la personne assurée a provoqué son
 décès ou son invalidité en commettant une faute grave ou parce qu’elle s’oppose à une mesure de
@@ -1535,9 +1539,9 @@ La rente de viduité s’élève à 40/65 du montant de la rente d’invalidité
 droit de percevoir ou à 40/65 de la rente de vieillesse ou d’invalidité qu’elle touchait avant son décès. Si la
 dernière rente d’invalidité déjà servie avant le 1er janvier 1995 était réduite en raison d’une réserve, le montant
 intégral de la rente d’invalidité est pris comme base de calcul.
+
 Art. 46
 Réduction de la rente de viduité
-
 Si le conjoint survivant ou la conjointe survivante est plus jeune que la personne défunte et que la différence
 d'âge est supérieure à 15 ans, la rente de viduité est réduite de deux pour cent pour chaque année qui excède
 cette différence d'âge. Cette réduction diminue d'un dixième pour chaque année entière au-delà de cinq ans
@@ -1602,6 +1606,7 @@ de viduité touchent la double rente d'orphelin.
 5. Prestations en cas de non-reconduction de la nomination ou de licenciement sans qu'il y ait faute
 de la part de la personne affiliée
 Art. 51 [Teneur du 3. 5. 2005]
+
 Personnes au service du canton
 1 Si après au moins 16 années de cotisation, une personne affiliée âgée de 56 ans au minimum n’est pas
 
@@ -1740,8 +1745,8 @@ capital peut être versée en lieu et place d'une prestation périodique.
 Art. 56
 Montant des prestations
 L'assurance-risque alloue uniquement des prestations de survivants ou d'invalidité qui sont calculées en
-fonction des prestations minimales prévues dans la LPP [RS 831.40].
 
+fonction des prestations minimales prévues dans la LPP [RS 831.40].
 9. Caisse de secours
 Art. 57
 Ressources
@@ -2039,6 +2044,8 @@ K
 
 40,0
 
+jusqu'à
+
 41
 
 K
@@ -2064,8 +2071,6 @@ K
 38,0
 
 43,0
-
-jusqu'à
 
 42
 
@@ -2720,7 +2725,6 @@ l'affilié selon l'article 7 LCPB jusqu'à la fin du mois durant lequel le membr
 
 la rente, excède son ancien revenu global converti au moment de son départ, la rente est réduite au montant
 correspondant aux cotisations versées par la personne affiliée. [Introduit le 10. 2. 2000]
-
 3. Réglementation spéciale pour la Police cantonale
 Art. 64
 Police cantonale
@@ -3014,9 +3018,9 @@ au service d’une organisation affiliée, il perd son droit à la réglementati
 article. [Teneur du 3. 5. 2005]
 VI. Disposition transitoires et dispositions finales
 Art. 65
+
 Droits acquis
 Les droits acquis par les ayants droit de la Caisse d'assurance de l'administration de l'Etat de Berne leur sont
-
 consentis dans leur totalité.
 Art. 66
 Anciennes dispositions transitoires
@@ -3109,12 +3113,14 @@ Employeur
 
 Cotisation des membres de l’assurance-risque
 La cotisation des membres de l’assurance-risque représente, en pourcentage du salaire coordonné au sens
+
 de la LPP:
+
+Cotisation assurance-risque
+
 Affilié(e)
 
 Employeur
-
-Cotisation assurance-risque
 
 1,0
 
@@ -15681,7 +15687,7 @@ de travail ayant entraîné l’invalidité est intervenue avant le 1er janvier 
 moment-là demeurent applicables, y compris dans le cas d’une révision des rentes.
 Dans tous les autres cas, les nouvelles dispositions s’appliquent à compter du 1er janvier 2006.
 12.12.2007 R
-ROB 08–4; en vigueur dès le 1. 1. 2008
+ROB 08–4; en vigueur dès le 1. 1. 2008 et le 1. 1. 2009 (art. 5)
 Dispositions transitoires et dispositions finales
 Dispositions transitoires à partir du 1er janvier 2008
 Les dispositions spéciales de l’article 64 ne s’appliquent pas aux agents et agentes communaux intégrés à la

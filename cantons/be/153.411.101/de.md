@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.411.101"
 title: "Reglement Nr. 1, Mitgliedschaft und Leistungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125541/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/125552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22488"
 format: "pdf"
 ---
@@ -120,10 +120,14 @@ Arbeitsverhältnisses bei der BPK versichert, sofern es nicht vorher ein neues A
 der obligatorischen Versicherung gemäss BVG untersteht.
 5 Ein Mitglied, das über 50 Jahre alt ist, kann bei der Auflösung des Dienst- oder Arbeitsverhältnisses die
 
-Mitgliedschaft mit unverändertem versicherten Verdienst beibehalten. Das Mitglied hat neben dem persönlichen
-Beitrag auch den Arbeitgeberbeitrag zu entrichten. Kommt das Mitglied vor dem vollendeten 60. Altersjahr mit drei
-Monatsbeiträgen in Verzug, so kann es von der Direktion ausgeschlossen werden und erhält die Austrittsleistung
-gemäss diesem Reglement. [Fassung vom 9. 11. 2005]
+Mitgliedschaft mit unverändertem versichertem Verdienst für längstens zwei Jahre beibehalten, sofern es nicht ein
+neues Arbeitsverhältnis antritt, für das es der obligatorischen Versicherung gemäss BVG untersteht. Das Mitglied
+hat neben dem persönlichen Beitrag auch den Arbeitgeberbeitrag zu entrichten. Kommt das Mitglied vor dem
+vollendeten 60. Altersjahr mit drei Monatsbeiträgen in Verzug, so kann es von der Direktion ausgeschlossen werden
+und erhält die Austrittsleistung gemäss Reglement. [Fassung vom 12. 12. 2007]
+6 Mitglieder, welche bei Inkrafttreten der Änderung von Artikel 5 Absatz 5 der bisherigen Regelung unterstellt
+
+waren, behalten die Einzelmitgliedschaft ohne zeitliche Begrenzung. [Eingefügt am 12. 12. 2007]
 Art. 6
 Versicherungsabteilungen
 1 Die BPK führt eine
@@ -168,7 +172,6 @@ Rentenversicherung erfolgt spätestens auf den 1. Januar nach Vollendung des 24.
 
 Art. 7 [Fassung vom 12. 12. 2007]
 Art der Beiträge
-
 1 Die BPK erhebt folgende Arten von Beiträgen nach den Bestimmungen des Gesetzes über die Bernische
 
 Pensionskasse vom 30. Juni 1993 (BPKG):
@@ -248,11 +251,11 @@ Massgebender Jahreslohn
 1 Der massgebende Jahreslohn entspricht dem Jahresgehalt einschliesslich dem 13. Monatsgehalt. Es wird
 
 höchstens eine Vollbeschäftigung mit einem Beschäftigungsgrad von 100 Prozent berücksichtigt. [Fassung vom 9.
+
 11. 2005]
 2 Über den Einbezug von besonderen Zulagen und Nebenbezügen entscheidet bei generellen Regelungen die
 
 Verwaltungskommission und bei individuellen Lösungen die Direktion. Grundsätzliche Weichenstellungen durch den
-
 Regierungsrat unter Berücksichtigung der Normen des BVG werden dabei berücksichtigt.
 3 Für die Arbeitnehmerinnen und Arbeitnehmer der angeschlossenen Organisationen wird der massgebende
 
@@ -326,11 +329,11 @@ versichert.
 Absatz 1 nicht anwendbar. Die beiden Kassenverwaltungen bestimmen in gegenseitiger Absprache, bei welcher
 Kasse die Versicherung geführt wird.
 Art. 16
+
 Versicherungsjahre und Beitragsjahre, für die Rentenberechnung massgebendes Eintrittsalter
 1 Als Versicherungsjahre zählen die Jahre, für die das Mitglied Beiträge bezahlt, die nach seinerzeitigen
 
 Freizügigkeitsabkommen angerechneten Jahre sowie die eingekauften Jahre.
-
 2 Als Beitragsjahre zählen die Jahre, während denen das Mitglied der BPK angehört und Beiträge bezahlt hat; die
 
 nach seinerzeitigen Freizügigkeitsabkommen angerechneten Jahre gelten insoweit als Beitragsjahre als dies in den
@@ -392,11 +395,11 @@ zu entrichten. Nach Ablauf dieser Frist erfolgt der Weitereinkauf aufgrund aktua
 Art. 19
 ... [Aufgehoben am 9. 11. 2005]
 Art. 20
+
 Allgemeine Bestimmungen zum Einkauf
 1 Bei späterer oder ratenweiser Zahlung ist die nichteinbezahlte Eintrittsleistung vom mitgeteilten Wertdatum an mit
 
 Zins und Zinseszins zu verzinsen. Der Zinssatz wird von der Verwaltungskommission festgelegt.
-
 2 Die Gutschrift von der Versicherungszeit erfolgt laufend im Ausmass der bei der BPK eingehenden Zahlungen.
 3 Für den Einkauf in Sonderfällen, insbesondere für den Einkauf bei Beschäftigungsgraderhöhungen, erlässt die
 
@@ -454,6 +457,7 @@ Abtretung und Verpfändung
 1 Der Leistungsanspruch kann vor Fälligkeit weder verpfändet, vorbezogen noch abgetreten werden.
 
 Ausgenommen sind Vorbezug und Verpfändung nach Absatz 2 sowie Übertragungen nach Absatz 3.
+
 2 Zur Finanzierung von Wohneigentum zum eigenen Bedarf ist eine Verpfändung bzw. ein Vorbezug im Rahmen
 
 von Artikel 30a–30f BVG [SR 831.40] und Artikel 331d–331e OR [SR 220] möglich.
@@ -525,11 +529,11 @@ und Zweckbestimmung. Lohnbestandteile, die nur gelegentlich anfallen, werden weg
 
 Person aufgrund des schädigenden Ereignisses ausgerichtet werden, wie Renten oder Kapitalleistungen mit ihrem
 Rentenumwandlungswert in- und ausländischer Sozialversicherungen und Vorsorgeeinrichtungen, mit Ausnahme
+
 von Hilflosenentschädigungen, Abfindungen und ähnlichen Leistungen. Bezügern von Invalidenleistungen kann
 überdies das weiterhin erzielte oder zumutbarerweise noch erzielbare Erwerbs- oder Ersatzeinkommen angerechnet
 werden. Über die Anrechnung zumutbarerweise noch erzielbarer Einkommen entscheidet die
 Verwaltungskommission.
-
 3 Die Einkünfte der Witwe oder des Witwers und der Waisen werden zusammengerechnet.
 4 Der Leistungsberechtigte muss der BPK über alle anrechenbaren Einkünfte Auskunft geben. Wird die Auskunft
 
@@ -1399,6 +1403,7 @@ Anspruch auf Alters-Kinderrente
 1 Bezügerinnen und Bezüger von Altersrenten haben für ihre rentenberechtigten Kinder Anspruch auf eine Rente in
 
 der Höhe der Waisenrente. Rentenberechtigt sind Kinder, die im Falle des Todes der rentenbeziehenden Person
+
 Anspruch auf eine Waisenrente gemäss Artikel 49 hätten.
 2 Der Anspruch beginnt gleichzeitig mit dem Anspruch auf eine Altersrente. Er erlischt mit dem Wegfall der
 
@@ -1468,13 +1473,13 @@ Wiedereingliederung [Fassung vom 9. 11. 2005]
 1 Gehen Bezügerinnen oder Bezüger einer Invalidenrente wieder ein Dienstverhältnis ein, das zur Mitgliedschaft bei
 
 der BPK führt, wird die Versicherung ohne Austritt weitergeführt. Die Dauer des Rentenbezugs wird den
+
 Versicherungs- bzw. Beitragsjahren angerechnet. [Fassung vom 9. 11. 2005]
 2 Erlischt der Anspruch auf eine Rente der IV und demzufolge auf eine Invalidenrente der BPK ohne
 
 Wiederaufnahme eines Dienstverhältnisses, das zur Mitgliedschaft bei der BPK führt, so wird eine Austrittsleistung
 aufgrund des Alters der versicherten Person im Zeitpunkt des Wegfalls der Invalidenrente und aufgrund des
 versicherten Verdienstes im Zeitpunkt des Beginns der Invalidenrente berechnet. Die Dauer des Rentenbezugs wird
-
 den Versicherungs- bzw. Beitragsjahren angerechnet. Der versicherte Verdienst wird um die auf der Invalidenrente
 gewährten Teuerungsanpassungen erhöht. Diese Regelung gilt bei Verminderung des Invaliditätsgrades
 sinngemäss. [Fassung vom 9. 11. 2005]
@@ -1540,7 +1545,6 @@ Anspruch des geschiedenen Ehegatten auf Ehegattenrente
 
 und ihm im Scheidungsurteil eine Rente oder eine Kapitalabfindung anstelle einer lebenslänglichen Rente
 zugesprochen wurde.
-
 2 Die Leistung der BPK wird jedoch um jenen Betrag gekürzt, um den sie zusammen mit den Leistungen der
 
 übrigen Versicherungen, insbesondere AHV und IV, den Anspruch aus dem Scheidungsurteil übersteigt.
@@ -1602,6 +1606,7 @@ gemäss Artikel 7 BPKG [BSG 153.41] bis zur Vollendung des 65. Altersjahres des 
 Artikel 29 und 42 zur Anwendung.
 Art. 52
 Personal der angeschlossenen Organisationen
+
 1 Artikel 51 gilt für die Mitglieder der angeschlossenen Organisationen sinngemäss, wenn diese Organisationen bei
 
 der Aufnahme keine Erklärung abgeben, die seine Anwendbarkeit ausschliesst.
@@ -1609,7 +1614,6 @@ der Aufnahme keine Erklärung abgeben, die seine Anwendbarkeit ausschliesst.
 
 Kündigung festzustellen, ob die Nichtwiederernennung oder Entlassung vom Mitglied verschuldet ist. Ihr Entscheid
 ist für die BPK verbindlich.
-
 3 Die angeschlossene Organisation ist verpflichtet, eine allfällige gerichtliche Auseinandersetzung selber zu führen
 
 und der BPK den Streit zu verkünden.
@@ -1679,13 +1683,13 @@ werden ebenfalls abgezogen.
 4 Das Mitglied hat mindestens Anspruch auf die eingebrachten Eintrittsleistungen samt Zinsen sowie auf die von
 
 ihm während der Beitragsdauer geleisteten Beiträge gemäss Artikel 7 und Artikel 8 Absatz 1 BPKG ohne Zinsen
+
 samt einem Zuschlag von 4 Prozent pro Altersjahr ab dem 20. Altersjahr, höchstens aber von 100 Prozent (siehe
 Tabelle C im Anhang). Das Alter ergibt sich aus der Differenz zwischen dem Kalenderjahr und dem Geburtsjahr.
 5 Das Mitglied hat mindestens Anspruch auf das Altersguthaben nach Artikel 15 BVG. [SR 831.40]
 6 Hat sich der Kanton oder ein angeschlossener Arbeitgeber an der Eintrittsleistung direkt beteiligt, so wird im
 
 Freizügigkeitsfall die Regelung von Artikel 7 FZG [SR 831.42] angewendet. [Fassung vom 9. 11. 2005]
-
 7. Freiwillige Leistungen
 Art. 55
 Leistungen an Verwandte
@@ -1751,7 +1755,6 @@ Alters bei der Erhöhung berechnet. Die Verwaltungskommission regelt das Nähere
 Beschäftigungsgrades oder veränderter dienstlicher Beanspruchung herabgesetzt, so wird für die Differenz eine
 entsprechende Austrittsleistung ausgerichtet. Absatz 3 bleibt vorbehalten. Die Austrittsleistung wird für den Einkauf
 zusätzlicher Versicherungsjahre nach Artikel 17 verwendet. Übersteigt die Austrittsleistung die maximal mögliche
-
 Eintrittsleistung auf das 20. Altersjahr, wird der überschiessende Anteil auf ein Freizügigkeitskonto oder eine
 Freizügigkeitspolice überwiesen. [Fassung vom 9. 11. 2005]
 3 Liegen Herabsetzungen und Erhöhungen des Beschäftigungsgrades nicht mehr als drei Jahre auseinander, so
@@ -1814,13 +1817,13 @@ Regierungsrates die Bestimmungen dieses Reglementes Anwendung.
 verwendet. Für den Einkauf von fünf zusätzlichen Versicherungsjahren, höchstens aber bis zum 30. Altersjahr
 zurück, übernimmt der Kanton die Kosten. Die restliche Eintrittsleistung geht zu Lasten des Mitgliedes des
 Regierungsrates.
+
 3 Beim Ausscheiden aus dem Amt richtet sich die Höhe der Leistung nach dem Rücktrittsalter und der Zahl der im
 
 Zeitpunkt des Rücktrittes zurückgelegten Dienstjahre im Regierungsrat. Für ganze Jahre und bei einem erfolgten
 Einkauf auf das 30. Altersjahr zurück ist folgende Tabelle massgebend:
 Rente in Prozenten des versicherten Verdienstes, Bedingung: Einkauf auf das 30. Altersjahr zurückK =
 Kapitalabfindung
-
 Alter beim Dienstjahre als
 Rücktritt Regierungsrat
 1
@@ -2658,6 +2661,7 @@ Die Leistungen werden in Abweichung zu Artikel 31 mit dem Ausscheiden aus dem Am
 
 geleisteten Eintrittsleistung samt einfachem Zins sowie aus 200 Prozent der vom Mitglied des Regierungsrates
 geleisteten Beiträge ohne Zinsen zusammen. Die Abfindung wird gemäss den Regeln von Artikel 53 Absätze 2–5
+
 ausgerichtet.
 5 Die Rente wird für jedes nicht bis zum 30. Altersjahr zurück eingekaufte Versicherungsjahr um 2 Prozent des
 
@@ -3036,19 +3040,18 @@ Arbeitgeber
 
 180
 
+Verdiensterhöhungsbeitrag in % der
+Erhöhung
+
 60 – 65
 
 250
 
 250
 
-Verdiensterhöhungsbeitrag in % der
-Erhöhung
-
 *) Das massgebende Alter im Zeitpunkt der Erhöhung des versicherten Verdienstes wird wie folgt bestimmt:
 Kalenderjahr ./. Geburtsjahr.
 Polizeizusatzbeitrag
-
 Mitglieder der KAPO entrichten für ihre Sonderregelung einen zusätzlichen ordentlichen Beitrag in Prozenten des
 versicherten Verdienstes:
 
@@ -3124,6 +3127,7 @@ Tabelle A [Fassung vom 1. 7. 2001]
 Barwert der erworbenen Leistungen in % des versicherten Jahresverdienstes
 massgebendes
 aktuelles Eintrittsalter
+
 Alter
 
 20
@@ -9279,7 +9283,6 @@ Zuschlag in %
 
 Tabelle D [Fassung vom 1. 7. 2001]
 Eintrittsleistung in % des versicherten Jahresverdienstes
-
 massgebendes
 aktuelles Eintrittsalter
 Alter
@@ -9758,6 +9761,7 @@ Alter
 
 Tabelle D
 Eintrittsleistung in % des versicherten Jahresverdienstes
+
 massgebendes
 aktuelles Eintrittsalter
 Alter
@@ -15612,11 +15616,11 @@ Für alle andern Fälle gelten ab 1. Januar 2006 die neuen Bestimmungen.
 2. Inkrafttreten
 Diese Änderung tritt am 1. Januar 2006 in Kraft.
 12.12.2007 R
-BAG 08–4, in Kraft am 1. 1. 2008
+BAG 08–4, in Kraft am 1. 1. 2008 bzw. 1. 1. 2009 (Art. 5)
 Übergangs- und Schlussbestimmungen
+
 Übergangsbestimmungen ab 1. Januar 2008
 Die Sonderbestimmungen des Artikels 64 gelten nicht für die im Rahmen der Kantonalen Einheitspolizei in die
-
 KAPO übernommenen Mitarbeiterinnen und Mitarbeiter der Gemeinden, die im Zeitpunkt der Integration in die
 KAPO 58 Jahre alt oder älter waren.
 Inkrafttreten
