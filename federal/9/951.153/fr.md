@@ -4,8 +4,8 @@ sr: "951.153"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/438"
 title: "Règlement d'organisation de la Banque nationale suisse du 14 mai 2004"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20060701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ de la Banque nationale suisse
 
 951.153
 
-du 14 mai 2004 (Etat le 27 juin 2006)
+du 14 mai 2004 (Etat le 1er janvier 2009)
 Approuvé par le Conseil fédéral le 23 juin 2004
 
 Le Conseil de banque de la Banque nationale suisse (Conseil de banque),
@@ -68,7 +68,7 @@ RS 951.11
 951.153
 Art. 4
 
-Crédit
+Instituts de crédit
 
 Sphères d’activité
 
@@ -193,85 +193,99 @@ Section 4
 
 Conseil de banque
 
-Art. 10
+Art. 104
 
 Tâches
 
 1 Le Conseil de banque surveille et contrôle la gestion des affaires de la BNS.
-2 En plus des tâches précisées à l’art. 42, al. 2, LBN, le Conseil de banque est chargé:
 
-a.
+4
 
-d’approuver les changements majeurs apportés à l’organisation interne;
-
-b.
-
-d’édicter des règlements régissant la reconnaissance et la représentation
-d’actionnaires, les conseils consultatifs régionaux, ainsi que les rapports de
-travail des membres de la Direction générale et de leurs suppléants;
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 24 oct. 2008, approuvée
+par le CF le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
 
 3
 
 951.153
 
-Crédit
+Instituts de crédit
 
-c.4 d’évaluer la gestion des risques et de surveiller sa mise en œuvre;
+2 Il a les tâches et les compétences suivantes:
+
+a.
+
+il définit les grandes lignes de l’organisation interne de la Banque nationale
+et décide de la création ou de la suppression de succursales, d’agences et de
+représentations; il édicte des règlements régissant la reconnaissance et la représentation d’actionnaires, les conseils consultatifs régionaux ainsi que le
+droit de signer au nom de la Banque nationale;
+
+b.
+
+il règle l’organisation de la comptabilité, du contrôle financier et de la planification financière; il surveille l’activité des organes interne et externe de révision et évalue l’efficacité du système de contrôle interne (SCI);
+
+c.
+
+il approuve le budget annuel, les investissements et les dépenses administratives uniques, non inscrits au budget, qui dépassent 500 000 francs, et récurrents, non inscrits au budget, qui dépassent 100 000 francs par an; tout
+nouveau projet induisant un coût unique supérieur à 5 millions de francs et
+des coûts récurrents de plus de 1 million de francs doit lui être soumis séparément; le Conseil de banque valide le décompte sur l’utilisation du budget
+annuel;
+
 d.
 
-d’évaluer les principes fondamentaux du processus de placement et d’en surveiller l’observation;
+il approuve le niveau des provisions;
 
-e.5 d’approuver le budget annuel de la Banque, les nouveaux projets qui engendrent un coût unique supérieur à 5 millions de francs ou des coûts récurrents
-supérieurs à 1 million de francs par année devant désormais être présentés
-dans un document séparé, ainsi que le décompte portant sur l’utilisation de
-ce budget;
+e.
+
+il évalue la gestion des risques de crédit et de marché et surveille sa mise en
+œuvre; il évalue les principes fondamentaux du processus de placement et
+veille à leur observation;
+
 f.
 
-d’approuver les investissements et dépenses administratives uniques, non
-inscrits au budget, qui dépassent 500 000 francs par cas;
+il prend connaissance des stratégies de la Banque nationale en matière de
+gestion des ressources, notamment l’informatique, le personnel et les immeubles, et veille à ce qu’elles fassent l’objet d’un contrôle régulier;
 
 g.
 
-d’approuver les dépenses administratives périodiques, non inscrites au budget, qui dépassent 100 000 francs par an;
+il établit, à l’intention du Conseil fédéral, des propositions pour la nomination des membres de la Direction générale et de leurs suppléants; il statue sur
+l’engagement, la promotion et la révocation des directeurs;
 
 h.
 
-d’autoriser les achats et les ventes d’immeubles d’un montant supérieur à
-500 000 francs;
+il fixe dans un règlement le montant des indemnités de ses membres ainsi
+que le salaire des membres de la Direction générale et de leurs suppléants; il
+arrête les principes de la rémunération du personnel;
 
 i.
 
-d’autoriser l’acquisition et la cession de participations permanentes dans le
-capital de sociétés ou d’autres personnes morales pour un montant supérieur
-à 500 000 francs;
+il exerce la haute surveillance sur la gestion des affaires par la Direction générale élargie, notamment eu égard au respect des lois, des statuts, des règlements et des directives (compliance);
 
 j.
 
-de nommer les membres des conseils consultatifs régionaux;
+il évalue la gestion des risques opérationnels et surveille sa mise en œuvre;
 
 k.
 
-d’engager, de promouvoir et de révoquer les collaborateurs à l’échelon de la
-direction;
+il adopte le rapport annuel et les comptes annuels à l’intention du Conseil
+fédéral et de l’Assemblée générale, prépare l’Assemblée générale et exécute
+ses décisions;
 
 l.
 
-de prendre les décisions relatives aux principes fondamentaux de la politique
-du personnel et d’approuver les conditions générales d’engagement;
+il approuve les conventions conclues avec le Département fédéral des finances concernant la distribution des bénéfices;
 
-m. de délier les membres de la Direction générale et leurs suppléants de l’obligation de garder le secret selon l’art. 49 LBN;
+m. il choisit le graphisme des billets de banque;
 n.
 
-d’approuver les conventions conclues avec le Département fédéral des fnances au sujet de la distribution des bénéfices;
+4
 
-o.
+il nomme les membres des conseils consultatifs régionaux.
 
-de choisir le graphisme des billets de banque.
+Banque nationale suisse. Règlement d’organisation
 
-3 Le Conseil de banque décide de toutes les affaires que la loi ou le règlement
-
-d’organisation n’attribuent pas à un autre organe.
 Art. 11
+
+951.153
 
 Comité d’audit
 
@@ -281,22 +295,7 @@ deux membres du Conseil de banque.
 2 Il aide le Conseil de banque à surveiller la comptabilité et les rapports financiers,
 
 ainsi que le respect des lois et des directives prudentielles. Il évalue l’efficacité du
-système de contrôle interne (SCI) et surveille l’activité des organes externe et
-4
-5
-
-4
-
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
-par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
-par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
-
-Banque nationale suisse. Règlement d’organisation
-
-951.153
-
-interne de révision. Les tâches du Comité d’audit sont définies dans un règlement
+système de contrôle interne (SCI) et surveille l’activité des organes externe et interne de révision. Les tâches du Comité d’audit sont définies dans un règlement
 spécial.
 Art. 12
 
@@ -308,7 +307,7 @@ moins deux membres du Conseil de banque.
 2 Il aide le Conseil de banque à évaluer et à surveiller la gestion des risques et le
 
 processus de placement. Les tâches du Comité des risques sont définies dans un
-règlement spécial.6
+règlement spécial.5
 Art. 13
 
 Comité de rémunération
@@ -321,7 +320,7 @@ d’au moins trois membres du Conseil de banque, dont son président.
 tière d’indemnités et de salaires. Il établit une proposition, à l’intention du Conseil
 de banque, pour la fixation des salaires des membres de la Direction générale et de
 leurs suppléants. Pour ce faire, il se réfère aux principes prévus à l’art. 6a, al. 1 à 6,
-de la loi du 24 mars 2000 sur le personnel de la Confédération7. Les tâches du Comité de rémunération sont définies dans un règlement spécial.
+de la loi du 24 mars 2000 sur le personnel de la Confédération6. Les tâches du Comité de rémunération sont définies dans un règlement spécial.
 Art. 14
 
 Comité de nomination
@@ -340,18 +339,10 @@ Droit à l’information et obligation d’informer
 1 La Direction générale transmet au Conseil de banque, avec un bref commentaire,
 
 les résultats intermédiaires qui sont publiés chaque trimestre et les chiffres-clés de
-l’exercice annuel.8
-2 Elle met à la disposition du Conseil de banque, sur demande, tout autre document
-
-dont cet organe a besoin pour l’accomplissement de ses tâches.
-3 En outre, elle informe régulièrement le Conseil de banque de la situation économi-
-
-que, de la situation des marchés financiers, de la politique monétaire, de la stabilité
-du système financier et du placement des actifs.9
-
+l’exercice annuel.7
+5
 6
 7
-8
 
 Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
 par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
@@ -362,16 +353,23 @@ par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609
 5
 
 951.153
-Art. 16
 
-Crédit
+Instituts de crédit
+
+2 Elle met à la disposition du Conseil de banque, sur demande, tout autre document
+
+dont cet organe a besoin pour l’accomplissement de ses tâches.
+3 En outre, elle informe régulièrement le Conseil de banque de la situation économi-
+
+que, de la situation des marchés financiers, de la politique monétaire, de la stabilité
+du système financier et du placement des actifs.8
+Art. 16
 
 Séances
 
 1 En règle générale, le Conseil de banque se réunit en séance ordinaire six fois par
 
-an. Il peut être convoqué à des séances extraordinaires par le président ou à la
-demande de trois membres.
+an. Il peut être convoqué à des séances extraordinaires par le président ou à la demande de trois membres.
 2 Le Conseil de banque peut délibérer valablement en présence d’au moins six
 
 membres, le président inclus.
@@ -414,10 +412,16 @@ rendre compte prévue à l’art. 7 LBN.
 2 En plus des tâches énumérées à l’art. 46, al. 2, LBN, la Direction générale est
 
 chargée:
-
-9
+8
 
 6
+
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
+par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
+
+Banque nationale suisse. Règlement d’organisation
+
+951.153
 
 a.
 
@@ -433,14 +437,8 @@ publication de données importantes de politique monétaire;
 c.
 
 d’édicter des directives générales sur la politique de placement;
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
-par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
-
-Banque nationale suisse. Règlement d’organisation
 
 d.
-
-951.153
 
 d’édicter les conditions générales de la BNS et les conditions générales afférentes aux agences gérées par d’autres banques;
 
@@ -463,8 +461,7 @@ des services fédéraux;
 
 i.
 
-de décider d’engager des procès (à l’exception des procédures menées
-devant les tribunaux du travail et des baux).
+de décider d’engager des procès (à l’exception des procédures menées devant les tribunaux du travail et des baux).
 
 Art. 19
 
@@ -498,15 +495,16 @@ sous réserve ’des cas d’urgence.
 
 général ou par un remplaçant. Il doit comprendre le libellé exact des décisions et, si
 les délibérations portent sur des questions essentielles, les motifs des décisions.
-3 Le procès-verbal des séances de la Direction générale est adressé également au
-
-président du Conseil de banque.
 
 7
 
 951.153
 
-Crédit
+Instituts de crédit
+
+3 Le procès-verbal des séances de la Direction générale est adressé également au
+
+président du Conseil de banque.
 
 Section 6
 
@@ -518,91 +516,76 @@ Composition
 
 La Direction générale élargie de la BNS se compose des membres de la Direction
 générale et de leurs suppléants.
-Art. 22
+Art. 229
 
 Tâches
 
 1 La Direction générale élargie est responsable de la gestion opérationnelle et de
 
 l’exploitation de la BNS.
-2 La Direction générale élargie est chargée:
+2 Elle a les tâches et les compétences suivantes:
 
-a.
-
-d’édicter les directives internes;
-
-b.10 d’adopter les projets stratégiques et la planification du personnel;
-c.11 de procéder à l’examen préliminaire du budget annuel de la Banque, les
-nouveaux projets qui engendrent un coût unique supérieur à 5 millions de
-francs ou des coûts récurrents supérieurs à 1 million de francs par année
-étant désormais présentés dans un document séparé, et à l’examen préliminaire du décompte portant sur l’utilisation de ce budget;
-
-10
-11
+9
 
 8
 
+a.
+
+elle édicte les directives internes;
+
+b.
+
+elle adopte les projets stratégiques, les contraintes relatives au système de
+contrôle interne et à la gestion des risques opérationnels, les stratégies portant sur les ressources et la planification du personnel;
+
+c.
+
+elle procède aux travaux préliminaires en vue de l’établissement du budget
+annuel de la Banque et du décompte sur l’utilisation du budget annuel;
+
 d.
 
-de procéder à l’examen préliminaire des affaires non inscrites au budget et
-portant sur des investissements, des dépenses administratives, des immeubles et des participations, affaires qui doivent être soumises à l’approbation
-du Conseil de banque en vertu de l’art. 10, al. 2, let. f à i;
+elle procède aux travaux préliminaires liés aux affaires non inscrites au budget et portant sur des investissements, des dépenses administratives, des immeubles et des participations, affaires qui doivent être soumises à l’approbation du Conseil de banque en vertu de l’art. 10, al. 2, let. c;
 
 e.
 
-d’approuver les investissements et dépenses administratives uniques, non
-inscrits au budget, jusqu’à hauteur de 500 000 francs par cas, de même que
-les dépenses administratives périodiques, non inscrites au budget, jusqu’à
-hauteur de 100 000 francs par an;
+elle approuve les investissements et les dépenses administratives uniques,
+non inscrits au budget, jusqu’à hauteur de 500 000 francs, et récurrents, non
+inscrits au budget, jusqu’à hauteur de 100 000 francs par an;
 
 f.
 
-d’approuver les achats et les ventes d’immeubles et de participations permanentes jusqu’à hauteur de 500 000 francs;
+elle approuve l’achat et la vente d’immeubles et de participations permanentes jusqu’à hauteur de 500 000 francs;
 
 g.
 
-de statuer sur les questions de portée interdépartementale qui concernent le
-personnel et la formation;
+elle statue sur l’engagement, la promotion et la révocation des membres de
+la Direction, à l’exception des directeurs;
 
 h.
 
-d’engager, de promouvoir et de révoquer les collaborateurs qui ne font pas
-partie de la direction;
+elle délie les membres de la Direction de l’obligation de garder le secret selon l’art. 49 LBN;
 
 i.
 
-de délier les collaborateurs de l’obligation de garder le secret selon l’art. 49
-LBN;
+elle statue sur les affaires de portée interdépartementale relatives à l’organisation;
 
 j.
 
-de statuer sur les affaires de portée interdépartementale qui touchent à
-l’organisation;
+elle statue sur les affaires de portée interdépartementale relatives aux immeubles.
 
-k.
-
-de statuer sur les affaires de portée interdépartementale qui touchent à
-l’informatique;
-
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
-par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
-Nouvelle teneur selon le ch. I de la D du Conseil de banque du 31 mars 2006, approuvée
-par le CF le 16 juin 2006 et en vigueur depuis le 1er juillet 2006 (RO 2006 2609).
+Nouvelle teneur selon le ch. I de la D du Conseil de banque du 24 oct. 2008, approuvée
+par le CF le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
 
 Banque nationale suisse. Règlement d’organisation
 
-l.
-
 951.153
 
-de statuer sur les affaires immobilières de portée interdépartementale;
+3 La Direction générale élargie peut constituer des comités chargés de préparer
 
-m. de décider de faire appel à des conseillers externes.
-3 La Direction générale élargie peut constituer des comités chargés de préparer cer-
-
-taines affaires ou déléguer certaines affaires aux suppléants. S’il s’agit d’affaires
-d’une portée interdépartementale, les suppléants veillent à assurer la coordination
-nécessaire. Les détails sont réglés dans une directive interne.
+certaines affaires ou déléguer certaines affaires au Collège des suppléants. Elle peut
+reprendre à tout moment certaines affaires qui relèvent du Collège en vertu de
+l’art. 24b.
 Art. 23
 
 Séances
@@ -641,6 +624,115 @@ décisions.
 
 au président du Conseil de banque.
 
+Section 6a10 Collège des suppléants
+Art. 24a
+
+Composition
+
+1 Le Collège des suppléants (Collège) se compose des suppléants des membres de la
+
+Direction générale.
+2 La présidence est exercée en alternance pendant un an. Le mandat prend effet au
+
+début de l’année civile.
+10
+
+Introduite par le ch. I de la D du Conseil de banque du 24 oct. 2008, approuvée par le CF
+le 19 déc. 2008 et en vigueur depuis le 1er janv. 2009 (RO 2009 51).
+
+9
+
+951.153
+
+Instituts de crédit
+
+3 En cas d’absence d’un membre du Collège, la direction du département concerné
+
+peut désigner une autre personne du département pour participer, avec droit de vote,
+aux séances du Collège.
+Art. 24b
+
+Tâches
+
+1 Le Collège est responsable de l’exploitation opérationnelle de la Banque nationale
+
+et assure la coordination dans toutes les affaires de portée interdépartementale relatives à l’exploitation.
+2 Il a les tâches suivantes:
+
+a.
+
+il statue sur les affaires de portée interdépartementale relatives au personnel
+et à la formation;
+
+b.
+
+il statue sur l’engagement, la promotion ainsi que la révocation des cadres et
+octroie le droit de signer et la procuration;
+
+c.
+
+il délie les collaborateurs ne faisant pas partie de la Direction de l’obligation
+de garder le secret selon l’art. 49 LBN;
+
+d.
+
+il statue sur les affaires de portée interdépartementale relatives à l’informatique;
+
+e.
+
+il est responsable pour l’ensemble de la Banque de l’application des
+contraintes relatives au système de contrôle interne et à la gestion des risques opérationnels;
+
+f.
+
+il approuve les dépenses et les investissements uniques, non inscrits au budget, jusqu’à hauteur de 100 000 francs, et récurrents, non inscrits au budget,
+jusqu’à hauteur de 20 000 francs, ainsi que les dépassements de budget des
+domaines principaux;
+
+g.
+
+il adopte les instructions de travail qui s’adressent aux unités d’organisation
+dans plus d’un département.
+
+3 Le Collège est en outre chargé de préparer:
+
+a.
+
+les directives internes;
+
+b.
+
+les projets stratégiques, la stratégie portant sur les ressources et la planification du personnel;
+
+c.
+
+les contraintes stratégiques relatives au système de contrôle interne et à la
+gestion des risques opérationnels ainsi que l’établissement de rapports y afférents destinés à la Direction générale élargie;
+
+d.
+
+les décisions concernant les affaires de portée interdépartementale relatives à
+l’organisation.
+
+Art. 24c
+
+Séances et décisions
+
+1 Le Collège prend ses décisions à l’unanimité. En l’absence de celle-ci, il soumet
+
+l’affaire pour décision à la Direction générale élargie.
+
+10
+
+Banque nationale suisse. Règlement d’organisation
+
+951.153
+
+2 Le président du Collège informe la Direction générale élargie des décisions prises
+
+par le Collège. Ces décisions ne peuvent faire l’objet d’une discussion au sein de la
+Direction générale élargie qu’à la demande expresse d’un département.
+
 Section 7
 
 Autres dispositions
@@ -658,12 +750,8 @@ présidente ou président de la Direction générale;
 b.
 
 vice-présidente ou vice-président de la Direction générale;
-9
 
-951.153
 c.
-
-Crédit
 
 membre de la Direction générale.
 
@@ -715,10 +803,15 @@ mandat arrive à douze ans.
 
 élection ne sont plus remplies, il fait part au président de sa démission pour la date
 de la prochaine Assemblée générale ordinaire, même si son mandat n’est pas achevé.
+11
+
+951.153
 Art. 28
+
+Instituts de crédit
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur avec effet rétroactif au 1er mai 2004.
 
-10
+12

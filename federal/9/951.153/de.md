@@ -4,8 +4,8 @@ sr: "951.153"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/438"
 title: "Organisationsreglement der Schweizerischen Nationalbank vom 14. Mai 2004"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20060701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ der Schweizerischen Nationalbank
 
 951.153
 
-vom 14. Mai 2004 (Stand am 27. Juni 2006)
+vom 14. Mai 2004 (Stand am 1. Januar 2009)
 Vom Bundesrat genehmigt am 23. Juni 2004
 
 Der Bankrat der Schweizerischen Nationalbank (Bankrat),
@@ -29,7 +29,7 @@ Gegenstand
 
 Dieses Reglement legt die Aufbauorganisation der Schweizerischen Nationalbank
 (SNB) fest, ordnet den Ablauf der Generalversammlung in Ergänzung zu den Artikeln 34–38 NBG und regelt Aufgaben und Tätigkeit von Bankrat, Direktorium und
-erweitertem Direktorium.
+Erweitertem Direktorium2.
 Art. 2
 
 Verhältnis zu anderen Reglementen
@@ -55,20 +55,24 @@ beim Sitz Zürich, diejenigen des II. Departements mehrheitlich beim Sitz Bern.
 Departement wird von einem Mitglied des Direktoriums geleitet, das
 I. Departement von der Präsidentin oder dem Präsidenten des Direktoriums.
 
-4 Jedes Mitglied des Direktoriums hat eine Stellvertreterin oder einen Stellvertreter.
-
-Die Mitglieder des Direktoriums beziehen ihre Stellvertreterin oder ihren Stellvertreter in die Departementsleitung ein.
-
 AS 2004 3389
 1
 SR 951.11
+2
+Ausdruck gemäss Ziff. I des Beschlusses des Bankrates vom 24. Okt. 2008, vom BR
+genehmigt am 19. Dez. 2008 und in Kraft seit 1. Jan. 2009 (AS 2009 51). Diese Änd.
+wurde im ganzen Erlass berücksichtigt.
 
 1
 
 951.153
-Art. 4
 
-Kredit
+Kreditinstitute
+
+4 Jedes Mitglied des Direktoriums hat eine Stellvertreterin oder einen Stellvertreter.
+
+Die Mitglieder des Direktoriums beziehen ihre Stellvertreterin oder ihren Stellvertreter in die Departementsleitung ein.
+Art. 4
 
 Geschäftskreise
 
@@ -80,7 +84,7 @@ Volkswirtschaft, Recht und Dienste, Personalwesen, Kommunikation.
 ling, Systemstabilität und Überwachung, Sicherheit.
 3 Der Geschäftskreis des III. Departements umfasst: Finanzmärkte, Asset Manage-
 
-ment, Risikomanagement, Operatives Bankgeschäft, Informatik.2
+ment, Risikomanagement, Operatives Bankgeschäft, Informatik.3
 Art. 5
 
 Generalsekretariat
@@ -88,11 +92,10 @@ Generalsekretariat
 1 Das Generalsekretariat ist die Stabsstelle des Direktoriums und des Bankrats. Es
 
 wird vom Generalsekretär oder der Generalsekretärin geleitet.
-2 Es
+2 Es untersteht dem Direktorium. Im Rahmen seiner Tätigkeit für die Generalver-
 
-untersteht dem Direktorium. Im Rahmen seiner Tätigkeit für die Generalversammlung und den Bankrat ist es fachlich der Präsidentin oder dem Präsidenten
-des Bankrats unterstellt.
-
+sammlung und den Bankrat ist es fachlich der Präsidentin oder dem Präsidenten des
+Bankrats unterstellt.
 3 Das Generalsekretariat gehört administrativ zum I. Departement.
 
 Art. 6
@@ -104,10 +107,9 @@ Interne Revision
 Kontrolle der Geschäftstätigkeit der SNB. Sie ist der Präsidentin oder dem Präsidenten des Bankrats unterstellt.
 2 Die Interne Revision gehört administrativ zum I. Departement.
 
-Art. 73
-
 Zweigniederlassung und Vertretungen
 
+Art. 74
 1 Die SNB hat:
 
 a.
@@ -125,9 +127,8 @@ untersteht dem II. Departement.
 
 der SNB die Wirtschaftsbeobachtung und die Informationsvermittlung in ihrer
 Region. Die dafür zuständigen Delegierten für regionale Wirtschaftskontakte unterstehen dem I. Departement.
-
-2
 3
+4
 
 2
 
@@ -157,10 +158,8 @@ nicht wählbar.
 
 Generalsekretär beziehungsweise im Verhinderungsfall von einer Stellvertreterin
 oder einem Stellvertreter geführt.
-4 Es
-
-wird eine Präsenzliste erstellt. Diese enthält die Zahl der an der Generalversammlung anwesenden und vertretenen Aktionärinnen und Aktionäre und die
-Zahl der von ihnen vertretenen Aktien.
+4 Es wird eine Präsenzliste erstellt. Diese enthält die Zahl der an der Generalversammlung anwesenden und vertretenen Aktionärinnen und Aktionäre und die Zahl
+der von ihnen vertretenen Aktien.
 5 Protokoll und Präsenzliste sind zu unterzeichnen von:
 
 a.
@@ -190,106 +189,100 @@ so ist unverzüglich eine neue Generalversammlung einzuberufen, die dann unabhä
 NBG oder Auflösung der Nationalbank) können nur beschlossen werden, wenn
 mindestens die Hälfte sämtlicher Aktien vertreten ist.
 
+3
+
+951.153
+
+Kreditinstitute
+
 4. Abschnitt: Bankrat
-Art. 10
+Art. 105
 
 Aufgaben
 
 1 Der Bankrat übt die Aufsicht und Kontrolle über die Geschäftsführung der SNB
 
 aus.
-2 Zusätzlich zu den im Artikel 42 Absatz 2 NBG genannten Aufgaben obliegen dem
+2 Er hat folgende Aufgaben und Kompetenzen:
 
-Bankrat:
-
-3
-
-951.153
-
-Kredit
-
-a.
-
-die Genehmigung wesentlicher Änderungen der Aufbauorganisation;
-
-b.
-
-der Erlass von Reglementen über die Anerkennung und Vertretung von
-Aktionärinnen und Aktionären, die regionalen Wirtschaftsbeiräte sowie das
-Arbeitsverhältnis der Mitglieder des Direktoriums und ihrer Stellvertreterinnen oder Stellvertreter;
-
-c.4 die Beurteilung des Risikomanagements und die Überwachung von dessen
-Umsetzung;
-d.
-
-die Beurteilung der Grundsätze des Anlageprozesses und die Überwachung
-von deren Einhaltung;
-
-e.5 die Genehmigung des jährlichen Bankbudgets, wobei neue Vorhaben mit
-einmaligen Kosten von über 5 Millionen Franken bzw. wiederkehrenden
-Kosten von über 1 Million Franken pro Jahr in einer separaten Vorlage zu
-unterbreiten sind, sowie der jährlichen Budgetabrechnung;
-f.
-
-die Genehmigung von nicht-budgetierten, einmaligen Investitionen und Verwaltungsausgaben von über Fr. 500 000 im Einzelfall;
-
-g.
-
-die Genehmigung von nicht-budgetierten, wiederkehrenden Verwaltungsausgaben von über Fr. 100 000 pro Jahr;
-
-h.
-
-die Bewilligung des An- und Verkaufs von Grundstücken im Betrag von
-über Fr. 500 000;
-
-i.
-
-die Bewilligung des Erwerbs und der Veräusserung von dauernden Beteiligungen am Kapital von Gesellschaften oder anderen juristischen Personen
-im Betrag von über Fr. 500 000;
-
-j.
-
-die Wahl der Mitglieder der regionalen Wirtschaftsbeiräte;
-
-k.
-
-die Anstellung, Beförderung und Entlassung von Mitarbeiterinnen und Mitarbeitern auf Direktionsstufe;
-
-l.
-
-die Entscheide über personalpolitische Grundsätze und die Genehmigung
-der Allgemeinen Anstellungsbedingungen;
-
-m. die Entbindung von Mitgliedern des Direktoriums und ihrer Stellvertreterinnen oder Stellvertreter von der Geheimhaltungspflicht nach Artikel 49
-NBG;
-n.
-
-die Genehmigung von Gewinnausschüttungsvereinbarungen mit dem Eidgenössischen Finanzdepartement;
-
-o.
-
-der Entscheid über die Gestaltung der Banknoten.
-
-3 Der Bankrat entscheidet in allen Angelegenheiten, die nach Gesetz oder Organi-
-
-sationsreglement nicht einem anderen Organ zugewiesen sind.
-
-4
 5
 
 4
 
-Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 31. März 2006, vom BR
-genehmigt am 16. Juni 2006 und in Kraft seit 1. Juli 2006 (AS 2006 2609).
-Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 31. März 2006, vom BR
-genehmigt am 16. Juni 2006 und in Kraft seit 1. Juli 2006 (AS 2006 2609).
+a.
+
+Er legt die Grundzüge der Organisation der Nationalbank fest und
+beschliesst über die Errichtung oder die Aufhebung von Zweigniederlassungen, Agenturen und Vertretungen. Er erlässt Reglemente über die Anerkennung und Vertretungen von Aktionärinnen und Aktionären, über die regionalen Wirtschaftsbeiräte sowie über die Regeln zur rechtsverbindlichen
+Zeichnung namens der Nationalbank.
+
+b.
+
+Er regelt die Ausgestaltung des Rechnungswesens, der Finanzkontrolle und
+der Finanzplanung, überwacht die Tätigkeit der internen und externen Revision und beurteilt die Wirksamkeit des Internen Kontrollsystems (IKS).
+
+c.
+
+Er verabschiedet das Jahresbudget und genehmigt nicht budgetierte Investitionen und Verwaltungsausgaben von einmalig mehr als 500 000 Franken
+beziehungsweise wiederkehrend mehr als 100 000 Franken pro Jahr. Neue
+Vorhaben mit einmaligen Kosten von mehr als 5 Millionen Franken bzw.
+wiederkehrenden Kosten von mehr als 1 Million Franken sind in einer separaten Vorlage zu unterbreiten. Er genehmigt die jährliche Budgetabrechnung.
+
+d.
+
+Er genehmigt die Höhe der Rückstellungen.
+
+e.
+
+Er beurteilt das Management von Kredit- und Marktrisiken und überwacht
+dessen Umsetzung. Er beurteilt die Grundsätze des Anlageprozesses und
+überwacht deren Einhaltung.
+
+f.
+
+Er nimmt die Strategien zum Ressourcenmanagement der Nationalbank, insbesondere in den Bereichen Informatik, Personal und Liegenschaften, zur
+Kenntnis und veranlasst deren regelmässige Überprüfung.
+
+g.
+
+Er arbeitet zuhanden des Bundesrates Vorschläge für die Wahl der Mitglieder des Direktoriums sowie ihrer Stellvertreterinnen und Stellvertreter aus
+und entscheidet über Anstellung, Beförderung und Entlassung der Direktorinnen und Direktoren.
+
+h.
+
+Er legt in einem Reglement die Entschädigungen für seine Mitglieder sowie
+die Entlöhnung der Mitglieder des Direktoriums sowie ihrer Stellvertreterinnen und Stellvertreter fest. Er legt die Grundsätze der Entlöhnung des Personals fest.
+
+i.
+
+Er nimmt die Oberaufsicht über die Geschäftsführung durch das Erweiterte
+Direktorium wahr, insbesondere im Hinblick auf die Befolgung der Gesetze,
+Statuten, Reglemente und Weisungen (Compliance).
+Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 24. Okt. 2008, vom BR
+genehmigt am 19. Dez. 2008 und in Kraft seit 1. Jan. 2009 (AS 2009 51).
 
 Organisationsreglement der SNB
 
-Art. 11
-
 951.153
 
+j.
+
+Er beurteilt das Management von operationellen Risiken und überwacht dessen Umsetzung.
+
+k.
+
+Er verabschiedet den Jahresbericht und die Jahresrechnung zuhanden von
+Bundesrat und Generalversammlung, bereitet die Generalversammlung vor
+und führt ihre Beschlüsse aus.
+
+l.
+
+Er genehmigt die Gewinnausschüttungsvereinbarungen mit dem Eidgenössischen Finanzdepartement.
+
+m. Er entscheidet über die Gestaltung der Banknoten.
+n.
+Art. 11
+
+Er wählt die Mitglieder der regionalen Wirtschaftsbeiräte.6
 Prüfungsausschuss
 
 1 Der Bankrat setzt einen Prüfungsausschuss ein. Dieser besteht aus mindestens zwei
@@ -297,9 +290,9 @@ Prüfungsausschuss
 Mitgliedern des Bankrats.
 2 Er unterstützt den Bankrat in der Beaufsichtigung des Rechnungswesens und der
 
-finanziellen Berichterstattung sowie der Einhaltung von Gesetzen und regulatorischen Vorschriften. Er beurteilt die Wirksamkeit des internen Kontrollsystems
-(IKS) und überwacht die Tätigkeit der externen und der internen Revision. Die
-Aufgaben des Prüfungsausschusses werden in einem besonderen Reglement festgelegt.
+finanziellen Berichterstattung sowie der Einhaltung von Gesetzen und regulatorischen Vorschriften. Er beurteilt die Wirksamkeit des internen Kontrollsystems (IKS)
+und überwacht die Tätigkeit der externen und der internen Revision. Die Aufgaben
+des Prüfungsausschusses werden in einem besonderen Reglement festgelegt.
 Art. 12
 
 Risikoausschuss
@@ -307,10 +300,10 @@ Risikoausschuss
 1 Der Bankrat setzt einen Risikoausschuss ein. Dieser besteht aus mindestens zwei
 
 Mitgliedern des Bankrats.
-2 Er
+2 Er unterstützt den Bankrat in der Beurteilung und Überwachung des Risikomana-
 
-unterstützt den Bankrat in der Beurteilung und Überwachung des Risikomanagements und des Anlageprozesses. Die Aufgaben des Risikoausschusses werden in einem besonderen Reglement festgelegt.6
-
+gements und des Anlageprozesses. Die Aufgaben des Risikoausschusses werden in
+einem besonderen Reglement festgelegt.7
 Art. 13
 
 Entschädigungsausschuss
@@ -322,22 +315,14 @@ tens drei Mitgliedern des Bankrats, worunter dessen Präsidentin oder Präsident
 
 und Gehaltspolitik der SNB und stellt dem Bankrat Antrag zur Festsetzung der
 Löhne der Mitglieder des Direktoriums und von deren Stellvertreterinnen oder
-Stellvertretern. Er orientiert sich dabei an den Grundsätzen von Artikel 6a Absätze 1–6 des Bundespersonalgesetzes vom 24. März 20007. Die Aufgaben des Entschädigungsausschusses werden in einem besonderen Reglement festgelegt.
-Art. 14
-
-Ernennungsausschuss
-
-1 Der Bankrat setzt bei Vakanzen im erweiterten Direktorium einen Ernennungs-
-
-ausschuss ein. Dieser besteht aus mindestens drei Mitgliedern des Bankrats, worunter dessen Präsidentin oder Präsident.
-2 Er
-
-erarbeitet bei Vakanzen die Wahlvorschläge für die Mitglieder des Direktoriums und deren Stellvertreterinnen oder Stellvertreter im Sinne von Artikel 42
-Absatz 2 Buchstabe h NBG.
+Stellvertretern. Er orientiert sich dabei an den Grundsätzen von Artikel 6a Absätze 1–6 des Bundespersonalgesetzes vom 24. März 20008. Die Aufgaben des Entschädigungsausschusses werden in einem besonderen Reglement festgelegt.
 
 6
 7
+8
 
+Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 24. Okt. 2008, vom BR
+genehmigt am 19. Dez. 2008 und in Kraft seit 1. Jan. 2009 (AS 2009 51).
 Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 31. März 2006, vom BR
 genehmigt am 16. Juni 2006 und in Kraft seit 1. Juli 2006 (AS 2006 2609).
 SR 172.220.1
@@ -345,22 +330,33 @@ SR 172.220.1
 5
 
 951.153
-Art. 15
+Art. 14
 
-Kredit
+Kreditinstitute
+
+Ernennungsausschuss
+
+1 Der Bankrat setzt bei Vakanzen im Erweiterten Direktorium einen Ernennungs-
+
+ausschuss ein. Dieser besteht aus mindestens drei Mitgliedern des Bankrats, worunter dessen Präsidentin oder Präsident.
+2 Er erarbeitet bei Vakanzen die Wahlvorschläge für die Mitglieder des Direktori-
+
+ums und deren Stellvertreterinnen oder Stellvertreter im Sinne von Artikel 42 Absatz
+2 Buchstabe h NBG.
+Art. 15
 
 Informationsrechte und -pflichten
 
 1 Das Direktorium übermittelt dem Bankrat quartalsweise die veröffentlichten Zwi-
 
-schenergebnisse beziehungsweise Eckwerte des Jahresergebnisses mit Kurzkommentar.8
+schenergebnisse beziehungsweise Eckwerte des Jahresergebnisses mit Kurzkommentar.9
 2 Auf Verlangen stellt es dem Bankrat alle weiteren Unterlagen zur Verfügung, die
 
 dieser für die Erfüllung seiner Aufgaben benötigt.
 3 Ferner orientiert es den Bankrat regelmässig über die Wirtschaftslage, die Lage an
 
 den Finanzmärkten, die Geld- und Währungspolitik, die Stabilität des Finanzsystems
-und die Anlage der Aktiven.9
+und die Anlage der Aktiven.10
 Art. 16
 
 Sitzungen
@@ -390,16 +386,8 @@ Tagesordnung und Protokoll
 1 Die oder der Vorsitzende des Bankrats setzt die Tagesordnung fest. Jedes Mitglied
 
 kann bis 10 Tage vor der Sitzung schriftlich die Traktandierung eines Geschäfts
-beantragen. Die Vorlagen an den Bankrat können in deutscher oder französischer
-Sprache abgefasst sein.
-2 Das Protokoll des Bankrats wird von der Generalsekretärin oder dem Generalsek-
-
-retär oder von einer Stellvertreterin oder einem Stellvertreter geführt. Es soll den
-Wortlaut der Beschlüsse, bei Beratungen über wesentliche Fragen zudem die
-Begründung der Beschlüsse enthalten.
-
-8
 9
+10
 
 6
 
@@ -411,6 +399,14 @@ genehmigt am 16. Juni 2006 und in Kraft seit 1. Juli 2006 (AS 2006 2609).
 Organisationsreglement der SNB
 
 951.153
+
+beantragen. Die Vorlagen an den Bankrat können in deutscher oder französischer
+Sprache abgefasst sein.
+2 Das Protokoll des Bankrats wird von der Generalsekretärin oder dem Generalsek-
+
+retär oder von einer Stellvertreterin oder einem Stellvertreter geführt. Es soll den
+Wortlaut der Beschlüsse, bei Beratungen über wesentliche Fragen zudem die
+Begründung der Beschlüsse enthalten.
 
 5. Abschnitt: Direktorium
 Art. 18
@@ -425,7 +421,7 @@ ausführende Organ. Es vertritt die SNB in der Öffentlichkeit und erfüllt die 
 Direktorium:
 a.
 
-die Vorberatung der Geschäfte, die dem Bankrat vorgelegt werden, vorbehältlich derjenigen, die in die Kompetenz des erweiterten Direktoriums fallen (Art. 22 Abs. 2 Bst. b–d);
+die Vorberatung der Geschäfte, die dem Bankrat vorgelegt werden, vorbehältlich derjenigen, die in die Kompetenz des Erweiterten Direktoriums fallen (Art. 22 Abs. 2 Bst. b–d);
 
 b.
 
@@ -475,6 +471,13 @@ ausserordentlichen Sitzung verlangen.
 
 Sitzung schriftliche Anträge durch die Departemente oder das Generalsekretariat
 einzureichen.
+
+7
+
+951.153
+
+Kreditinstitute
+
 3 Die Präsidentin oder der Präsident des Bankrats ist berechtigt, an den Sitzungen
 des Direktoriums mit beratender Stimme teilzunehmen; davon ausgenommen sind
 die Sitzungen, an denen die geld- und währungspolitischen Entscheide vorbereitet
@@ -483,13 +486,6 @@ und gefällt werden.
 
 riums und die Stellvertreterin oder der Stellvertreter des abwesenden Mitglieds
 anwesend sind. Alle Beschlüsse werden mit Stimmenmehrheit gefällt.
-
-7
-
-951.153
-
-Kredit
-
 5 In dringenden Fällen können Beschlüsse in Telefonkonferenzen oder auf dem Zir-
 
 kularweg gefasst werden. Solche Beschlüsse sind in der nächsten Sitzung in das
@@ -514,88 +510,81 @@ Art. 21
 
 Zusammensetzung
 
-Das erweiterte Direktorium der SNB setzt sich aus den Mitgliedern des Direktoriums und deren Stellvertreterinnen oder Stellvertretern zusammen.
-Art. 22
+Das Erweiterte Direktorium der SNB setzt sich aus den Mitgliedern des Direktoriums und deren Stellvertreterinnen oder Stellvertretern zusammen.
+Art. 2211
 
 Aufgaben
 
-1 Das erweiterte Direktorium ist zuständig für die operativ-betriebliche Führung der
+1 Das Erweiterte Direktorium ist zuständig für die operativ-betriebliche Führung der
 
 SNB.
-2 Dem erweiterten Direktorium obliegen folgende Aufgaben:
+2 Es hat folgende Aufgaben und Kompetenzen:
 
-a.
-
-der Erlass der internen Weisungen;
-
-b.10 die Verabschiedung der strategischen Projekte und Personalplanung;
-c.11 die Vorberatung des jährlichen Bankbudgets, wobei neue Vorhaben mit
-einmaligen Kosten von über 5 Millionen Franken bzw. wiederkehrenden
-Kosten von über 1 Million Franken pro Jahr in einer separaten Vorlage
-unterbreitet werden, sowie der jährlichen Budgetabrechnung;
-d.
-
-10
 11
 
 8
 
-die Vorberatung von nicht-budgetierten Investitionen und Verwaltungsausgaben sowie von Grundstücks- und Beteiligungsgeschäften, die dem Bankrat zur Genehmigung vorgelegt werden müssen (Art. 10 Abs. 2 Bst. f–i);
+a.
 
-Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 31. März 2006, vom BR
-genehmigt am 16. Juni 2006 und in Kraft seit 1. Juli 2006 (AS 2006 2609).
-Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 31. März 2006, vom BR
-genehmigt am 16. Juni 2006 und in Kraft seit 1. Juli 2006 (AS 2006 2609).
+Es erlässt die internen Weisungen.
+
+b.
+
+Es verabschiedet die strategischen Projekte, die Vorgaben zum Internen
+Kontrollsystem und zum Management operationeller Risiken, die Ressourcenstrategien und die Personalplanung.
+
+Fassung gemäss Ziff. I des Beschlusses des Bankrates vom 24. Okt. 2008, vom BR
+genehmigt am 19. Dez. 2008 und in Kraft seit 1. Jan. 2009 (AS 2009 51).
 
 Organisationsreglement der SNB
 
 951.153
 
+c.
+
+Es bereitet das jährliche Bankbudget sowie die jährliche Budgetabrechnung
+vor.
+
+d.
+
+Es bereitet nicht budgetierte Investitionen und Verwaltungsausgaben sowie
+Grundstücks- und Beteiligungsgeschäfte vor, die dem Bankrat zur Genehmigung vorgelegt werden müssen (Art. 10 Abs. 2 Bst. c).
+
 e.
 
-die Genehmigung von nicht-budgetierten, einmaligen Investitionen und Verwaltungsausgaben bis Fr. 500 000 im Einzelfall und von nicht-budgetierten,
-wiederkehrenden Verwaltungsausgaben bis Fr. 100 000 pro Jahr;
+Es genehmigt nicht budgetierte Investitionen und Verwaltungsausgaben bis
+500 000 Franken im Einzelfall und nicht budgetierte wiederkehrende Investitionen und Verwaltungsausgaben bis 100 000 Franken pro Jahr.
 
 f.
 
-die Genehmigung des An- und Verkaufs von Grundstücken sowie von dauernden Kapitalbeteiligungen im Betrag bis zu Fr. 500 000;
+Es genehmigt den An- und Verkauf von Grundstücken sowie von dauernden
+Kapitalbeteiligungen im Betrag bis zu 500 000 Franken.
 
 g.
 
-die Entscheide über Personal- und Ausbildungsfragen, die von departementsübergreifender Bedeutung sind;
+Es entscheidet über die Anstellung, Beförderung und Entlassung von Mitgliedern der Direktion mit Ausnahme der Direktorinnen und Direktoren.
 
 h.
 
-die Anstellung, Beförderung und Entlassung von Mitarbeiterinnen und Mitarbeitern, die nicht der Direktion angehören;
+Es entbindet Mitglieder der Direktion von der Geheimhaltungspflicht
+gemäss Artikel 49 NBG.
 
 i.
 
-die Entbindung von Mitarbeiterinnen und Mitarbeitern von der Geheimhaltungspflicht gemäss Artikel 49 NBG;
+Es entscheidet über organisatorische Angelegenheiten, die von departementsübergreifender Bedeutung sind.
 
 j.
 
-die Entscheide über organisatorische Angelegenheiten, die von departementsübergreifender Bedeutung sind;
+Es entscheidet über Liegenschaften-Angelegenheiten, die von departementsübergreifender Bedeutung sind.
 
-k.
+3 Es kann Ausschüsse zur Vorbereitung einzelner Geschäfte bilden oder einzelne
 
-die Entscheide über Informatikangelegenheiten, die von departementsübergreifender Bedeutung sind;
-
-l.
-
-die Entscheide über Liegenschaften-Angelegenheiten, die von departementsübergreifender Bedeutung sind;
-
-m. der Entscheid über den Beizug von externen Beraterinnen und Beratern.
-3 Das erweiterte Direktorium kann Ausschüsse zur Vorbereitung einzelner Geschäfte
-
-bilden oder einzelne Geschäfte zur Behandlung an die Stellvertreterinnen oder
-Stellvertreter delegieren. Bei Geschäften mit departementsübergreifender Bedeutung
-sorgen die Stellvertreterinnen oder Stellvertreter für die nötige Koordination. Die
-Einzelheiten werden in einer internen Weisung geregelt.
+Geschäfte zur Behandlung an das Kollegium der Stellvertreterinnen und Stellvertreter delegieren. Es kann Geschäfte, die gemäss Artikel 24b diesem Kollegium obliegen, jederzeit an sich ziehen.
 Art. 23
 
 Sitzungen
 
-1 Das erweiterte Direktorium tritt in der Regel einmal pro Monat im Vorgang zur
+1 Das Erweiterte Direktorium tritt in der Regel einmal pro Monat im Vorgang zur
 
 Sitzung des Direktoriums zusammen. Die Präsidentin oder der Präsident oder die
 Vizepräsidentin oder der Vizepräsident des Direktoriums führt den Vorsitz.
@@ -604,8 +593,8 @@ Vizepräsidentin oder der Vizepräsident des Direktoriums führt den Vorsitz.
 Sitzung schriftliche Anträge durch die Departemente oder das Generalsekretariat
 einzureichen.
 3 Die Präsidentin oder der Präsident des Bankrats ist berechtigt, an den Sitzungen
-des erweiterten Direktoriums mit beratender Stimme teilzunehmen.
-4 Das erweiterte Direktorium ist beschlussfähig, wenn mindestens zwei Mitglieder
+des Erweiterten Direktoriums mit beratender Stimme teilzunehmen.
+4 Das Erweiterte Direktorium ist beschlussfähig, wenn mindestens zwei Mitglieder
 
 des Direktoriums, die Stellvertreterin oder der Stellvertreter des abwesenden Mitglieds sowie eine weitere Stellvertreterin oder ein weiterer Stellvertreter anwesend
 sind. Alle Beschlüsse werden mit Stimmenmehrheit der anwesenden Mitglieder
@@ -617,7 +606,7 @@ Stellvertreters eines abwesenden Mitglieds doppelt.
 951.153
 Art. 24
 
-Kredit
+Kreditinstitute
 
 Tagesordnung und Protokoll
 
@@ -625,13 +614,110 @@ Tagesordnung und Protokoll
 
 langen, dass die Behandlung von Anträgen, die auf der Traktandenliste nicht aufgeführt sind, auf eine spätere Sitzung vertagt wird, ausgenommen bei zeitlicher
 Dringlichkeit.
-2 Das Protokoll des erweiterten Direktoriums wird von der Generalsekretärin oder
+2 Das Protokoll des Erweiterten Direktoriums wird von der Generalsekretärin oder
 
 dem Generalsekretär oder von einer Stellvertreterin oder einem Stellvertreter geführt. Es soll den Wortlaut der Beschlüsse, bei Beratungen über wesentliche Fragen
 zudem die Begründung der Beschlüsse enthalten.
-3 Das Protokoll des erweiterten Direktoriums wird auch der Präsidentin oder dem
+3 Das Protokoll des Erweiterten Direktoriums wird auch der Präsidentin oder dem
 
 Präsidenten des Bankrats zugestellt.
+
+6a. Abschnitt:12 Kollegium der Stellvertreterinnen und Stellvertreter
+Art. 24a
+
+Zusammensetzung
+
+1 Das Kollegium der Stellvertreterinnen und Stellvertreter (Kollegium) setzt sich aus
+
+den Stellvertreterinnen und Stellvertretern der Mitglieder des Direktoriums zusammen.
+2 Der Vorsitz wechselt jährlich. Der Wechsel erfolgt auf Beginn eines Jahres.
+3 Bei Abwesenheit eines Kollegiumsmitglieds kann die Departementsleitung eine
+
+andere Person des Departements bezeichnen, die an den Kollegiumssitzungen mit
+Stimmrecht teilnimmt.
+Art. 24b
+
+Aufgaben
+
+1 Das Kollegium ist für den laufenden operativen Betrieb der Nationalbank ver-
+
+antwortlich und gewährleistet die Koordination in allen betrieblichen Angelegenheiten, die von departementsübergreifender Bedeutung sind.
+2 Es hat folgende Aufgaben:
+
+12
+
+10
+
+a.
+
+Es entscheidet in Personal- und Ausbildungsangelegenheiten von departementsübergreifender Bedeutung.
+
+b.
+
+Es entscheidet über die Anstellung, Beförderung und Entlassung von Mitgliedern des Kaders und erteilt die Zeichnungsberechtigung sowie die Prokura.
+
+c.
+
+Es entbindet Mitarbeiterinnen und Mitarbeiter, die nicht der Direktion angehören, von der Geheimhaltungspflicht gemäss Artikel 49 NBG.
+
+d.
+
+Es entscheidet in Informatikangelegenheiten von departementsübergreifender Bedeutung.
+
+Eingefügt durch Ziff. I des Beschlusses des Bankrates vom 24. Okt. 2008, vom BR
+genehmigt am 19. Dez. 2008 und in Kraft seit 1. Jan. 2009 (AS 2009 51).
+
+Organisationsreglement der SNB
+
+951.153
+
+e.
+
+Es ist zuständig für die bankweite Umsetzung der Vorgaben zum Internen
+Kontrollsystem und zum Management operationeller Risiken.
+
+f.
+
+Es bewilligt nicht budgetierte Ausgaben und Investitionen bis 100 000 Franken (einmalig) bzw. 20 000 Franken (wiederkehrend) und genehmigt Überschreitungen von Fachbereichsbudgets.
+
+g.
+
+Es verabschiedet Arbeitsanweisungen, die sich an Organisationseinheiten in
+mehr als einem Departement richten.
+
+3 Ihm obliegt die Vorbereitung:
+
+a.
+
+von internen Weisungen;
+
+b.
+
+der strategischen Projekte, der Ressourcenstrategie und der Personalplanung;
+
+c.
+
+der strategischen Vorgaben zum Internen Kontrollsystem und zum Management operationeller Risiken und der diesbezüglichen Berichterstattung an
+das Erweiterte Direktorium;
+
+d.
+
+von Entscheidungen in organisatorischen Angelegenheiten, die von departementsübergreifender Bedeutung sind.
+
+Art. 24c
+
+Sitzungen und Beschlüsse
+
+1 Das
+
+Kollegium fasst seine Beschlüsse einstimmig. Kommt kein Beschluss
+zustande, so legt es das Geschäft dem Erweiterten Direktorium zur Entscheidung
+vor.
+
+2 Der oder die Vorsitzende informiert das Erweiterte Direktorium über die Ent-
+
+scheidungen des Kollegiums. Eine Diskussion über diese Entscheidungen findet im
+Erweiterten Direktorium nur statt, sofern ein Departement dies ausdrücklich verlangt.
 
 7. Abschnitt: Weitere Bestimmungen
 Art. 25
@@ -665,6 +751,11 @@ terinnen und Stellvertreter treten bei Geschäften in den Ausstand:
 a.
 
 an denen sie ein persönliches Interesse haben;
+11
+
+951.153
+
+Kreditinstitute
 
 b.
 
@@ -686,14 +777,7 @@ in denen sie aus anderen Gründen befangen sein könnten.
 der Ausstand streitig, so entscheidet darüber das jeweilige Gremium unter
 Ausschluss des betreffenden Mitglieds. Bei Stimmengleichheit zählt die Stimme der
 oder des Vorsitzenden doppelt.
-
-10
-
-Organisationsreglement der SNB
-
 Art. 27
-
-951.153
 
 Rücktrittsbestimmungen für den Bankrat
 
@@ -715,10 +799,4 @@ Inkrafttreten
 
 Dieses Reglement tritt rückwirkend auf den 1. Mai 2004 in Kraft.
 
-11
-
-951.153
-
 12
-
-Kredit
