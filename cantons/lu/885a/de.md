@@ -1,208 +1,262 @@
 ---
 jurisdiction: "LU"
 number: "885a"
-title: "Vollzugsverordnung zum Gesetz über die Familienzulagen"
+title: "Verordnung zum Kantonalen Familienzulagengesetz"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/58076/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10993"
 format: "pdf"
 ---
 
-Vollzugsverordnung
-zum Gesetz über die Familienzulagen
-vom 13. Dezember 1994 *
-Der Regierungsrat des Kantons Luzern,
-gestützt auf § 28 Unterabsatz e des Gesetzes über die Familienzulagen vom 10. März 1981 1,
-auf Antrag des Sozialdepartementes,
+SRL-Nummer
 
-beschliesst:
+885a
 
-I. Geltungsbereich
-§1
+Titel
 
-Arbeitsstätten
+Verordnung zum Kantonalen Familienzulagengesetz (Kantonale
+Familienzulagenverordnung)
 
-Als Arbeitsstätten im Sinn von § 2 Absatz 1 des Gesetzes über die Familienzulagen (im folgenden «Gesetz» genannt) gelten Anlagen und
-Einrichtungen, in denen dauernd oder nur vorübergehend eine gewerbliche, industrielle oder kaufmännische Tätigkeit ausgeübt wird, sowie
-Haushalte, in denen Familienangehörige oder Dritte gegen Entgelt mitarbeiten.
+Abkürzung
 
-§2
+FZV
 
-Persönlicher Geltungsbereich
+Datum
 
-Für die Unterstellung unter das Gesetz spielen Wohn- und Arbeitsort der Beschäftigten keine Rolle. Vorbehalten bleiben § 12 Absatz 1 und §
-31 des Gesetzes.
-
-II. Leistungen
-§3
-
-Geburtszulage
-
-Einen Anspruch auf die Geburtszulage begründen Geburten, die ins Geburtenregister eingetragen werden, sowie die Aufnahme eines im
-Geburtenregister eingetragenen Findelkindes in die Familie; bei Mehrfachgeburten besteht für jedes Kind Anspruch auf die volle Zulage.
-
-§4
-1
-
-Ausbildungszulage
-
-Ein Anspruch auf Ausbildungszulage besteht insbesondere bei
-
-a.
-
-Besuch von Tagesschulen, einschliesslich Volksschuloberstufe,
-
-b. Berufslehre oder Anlehre,
-c.
-
-mindestens einen Monat dauerndem Volontariat oder Praktikum im Hinblick auf den künftigen Beruf.
-
-Keinen Zulagenanspruch begründen Ausbildungen, insbesondere Schul- und Kursbesuche, die eine
-überwiegende Erwerbstätigkeit zulassen.
-2
-
-Der schweizerische Militärdienst des in Ausbildung stehenden Jugendlichen unterbricht den Anspruch auf
-die Ausbildungszulage nicht.
-3
-
-III. Bezugsvoraussetzungen und Auszahlung
-
-§5
-
-Anspruchsberechtigung für Adoptivkinder
-
-Adoptivkinder sind nach Artikel 267 des Schweizerischen Zivilgesetzbuchs (ZGB) 2 den eigenen Kindern gleichgestellt und
-
-begründen den gleichen Zulagenanspruch wie eigene Kinder.
-§6
-
-Anmeldung
-
-Wer Leistungen aufgrund des Gesetzes beansprucht, hat sich beim Arbeitgeber oder bei der zuständigen
-Familienausgleichskasse anzumelden und die nötigen Nachweise zu erbringen.
-1
-
-Sofern die bezugsberechtigte Person den Anspruch nicht selber geltend macht, kann die Anmeldung durch
-die in § 13 Absatz 3 des Gesetzes genannten Personen oder Stellen erfolgen.
-2
-
-§7
-
-Meldepflicht
-
-Die bezugsberechtigten Personen sind verpflichtet, ihrem Arbeitgeber oder der zuständigen Familienausgleichskasse rechtzeitig von Tatsachen
-Kenntnis zu geben, die den bisherigen Zulagenanspruch beeinflussen.
-
-§8
-
-Zulagenansatz
-
-Personen, die während eines ganzen Monats beim gleichen Arbeitgeber vollbeschäftigt sind, haben
-unabhängig von der Lohnart Anspruch auf volle Kinder- oder Ausbildungszulagen.
-1
-
-2
-
-In den übrigen Fällen berechnen sich die Zulagen, unter Vorbehalt von § 11 des Gesetzes, wie folgt:
-
-a.
-
-Bei Anstellung im Monatslohn besteht Anspruch auf die der vergüteten Arbeitszeit entsprechenden Teilzulagen,
-
-b. bei Anstellung im Taglohn besteht Anspruch auf die den vergüteten Arbeitstagen entsprechenden Tagesansätze,
-c.
-
-bei Anstellung im Stundenlohn besteht Anspruch auf die den vergüteten Arbeitsstunden entsprechenden Stundenansätze.
-
-Der Tagesansatz entspricht dem zwanzigsten Teil des Monatsansatzes, der Stundenansatz dem achten Teil des Tagesansatzes.
-
-Für Beschäftigte, die Heim- oder Akkordarbeiten ausführen oder pauschal entschädigt sind, berechnen sich
-die Zulagen im Verhältnis zur branchenüblichen Arbeitsleistung.
-3
-
-§9
-
-Auszahlung
-
-Bei Auszahlung durch den Arbeitgeber sind die Zulagen als solche zu bezeichnen und betragsmässig
-auszuweisen.
-1
-
-Werden Zulagen direkt von der Kasse ausbezahlt, hat der Arbeitgeber zuhanden der zuständigen
-Familienausgleichskasse in der Regel monatlich für jede bezugsberechtigte Person eine Bescheinigung über
-die geleistete Arbeitszeit auszustellen. Die zuständige Familienausgleichskasse kann abweichende
-Meldeperioden festlegen.
-2
-
-IV. Familienausgleichskassen
-§ 10
-
-Rechnungsführung, Geschäftsjahr und Berichterstattung
-
-Die Familienausgleichskassen haben über ihre Einnahmen und Ausgaben sowie ihr allfälliges Vermögen
-eine eigene Rechnung zu führen.
-1
-
-Als Geschäftsjahr der Familienausgleichskassen gilt das für die Ausgleichskassen der eidgenössischen
-Alters- und Hinterlassenenversicherung vorgeschriebene Rechnungsjahr.
-2
-
-Die Familienausgleichskassen sind verpflichtet, der kantonalen Aufsichtskommission innert fünf Monaten
-nach Ablauf des Geschäftsjahrs die in § 30 Absatz 3 des Gesetzes genannten Berichte und Unterlagen
-einzureichen.
-3
-
-§ 11
-
-Meldepflicht bei Änderung der Verhältnisse
-
-Die anerkannten Familienausgleichskassen haben jede Änderung der Verhältnisse, aufgrund welcher die Anerkennung erfolgte, insbesondere
-jede Änderung der Gründerverbände sowie der Kassenvorschriften, der Aufsichtskommission unverzüglich schriftlich zu melden.
-
-§ 12
-
-Kassenwechsel
-
-Die Bestimmungen der Alters- und Hinterlassenenversicherung über den Kassenwechsel (Art. 121 AHVV) 3 finden sinngemäss
-
-Anwendung.
-§ 13
-
-Kassenverfügung
-
-Die Familienausgleichskassen sind, auch wenn sie die Arbeitgeber mit dem Vollzug der
-Familienzulagenordnung beauftragt haben, verpflichtet, über bestrittene Forderungen gegen Arbeitgeber oder
-über bestrittene Leistungsansprüche von Beschäftigten in Form einer schriftlich begründeten Verfügung mit
-Rechtsmittelbelehrung zu entscheiden.
-1
-
-Aus der Rechtsmittelbelehrung muss ersichtlich sein, dass innert 30 Tagen beim Verwaltungsgericht des
-Kantons Luzern Beschwerde geführt werden kann und die Beschwerdeschrift eine kurze Darstellung des
-Sachverhalts, ein Rechtsbegehren und eine kurze Begründung enthalten muss.
-2
-
-V. Schlussbestimmungen
-§ 14
-
-Aufhebung bisherigen Rechts
-
-Die Vollzugsverordnung zum Gesetz über die Familienzulagen vom 26. Juni 1987 4 wird aufgehoben.
-
-§ 15
+28. November 2008
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 1995 in Kraft. Sie ist zu veröffentlichen.
+1. Januar 2009
 
-Luzern, 13. Dezember 1994
+Fundstelle
 
+G 2008 428
+
+Änderungen
+Rechtstext
+Hinweise
+
+HTML
+
+PDF (105KB)
+
+Änderung per 1. Januar 2010
+
+SRL Nr. 885a
+Verordnung
+zum Kantonalen Familienzulagengesetz
+(Kantonale Familienzulagenverordnung)
+vom 28. November 2008*
+
+Der Regierungsrat des Kantons Luzern,
+gestützt auf die §§ 2 Absatz 4, 3 Absatz 4 und 12 Absatz 2 des Kantonalen Familienzulagengesetzes vom 8. September 20081,
+auf Antrag des Gesundheits- und Sozialdepartementes,
+beschliesst:
+
+I. Allgemeine Bestimmungen
+§1
+
+Geltungsbereich
+Die Verordnung regelt
+a. die Einzelheiten über den Bezug der Familienzulagen durch Nichterwerbstätige und
+Selbständigerwerbende,
+b. die Festsetzung der Arbeitgeberbeiträge an die Familienausgleichskasse des Kantons
+Luzern,
+c. die Einzelheiten zum Lastenausgleich.
+
+§2
+
+Zuständigkeit und Bezugsjahr
+
+1
+
+Die Familienzulagen an Nichterwerbstätige und an Selbständigerwerbende werden
+durch die Familienausgleichskasse des Kantons Luzern festgesetzt und ausgerichtet.
+2
+
+Sie werden jeweils für ein Kalenderjahr (Bezugsjahr) festgesetzt.
+
+* G 2008 428
+1
+SRL Nr. 885
+
+2
+
+Nr. 885a
+
+3
+Die Familienausgleichskasse des Kantons Luzern kann im Lauf des Bezugsjahres
+überprüfen, ob die Voraussetzungen für die Gewährung dieser Familienzulagen noch erfüllt sind.
+
+II. Familienzulagen an Nichterwerbstätige
+§3
+
+Beginn und Ende des Anspruchs
+
+1
+
+Bei Änderungen der Einkommensverhältnisse, insbesondere infolge Scheidung, Trennung, Aufnahme oder Beendigung einer Erwerbstätigkeit oder bei Beendigung eines
+Taggeldanspruchs der Arbeitslosenversicherung, beginnt oder endet der Anspruch von
+Nichterwerbstätigen auf Familienzulagen zu dem Zeitpunkt, in dem die Änderung eintritt.
+2
+
+Beginnt der Anspruch auf Familienzulagen im Lauf eines Bezugsjahres, muss der Gesuchsteller oder die Gesuchstellerin für dieses Jahr bei der AHV nicht als nichterwerbstätige Person gemäss Artikel 19 Absatz 1 des Bundesgesetzes über die Familienzulagen
+(Familienzulagengesetz) vom 24. März 20062 erfasst sein.
+
+§4
+
+Bemessung des Einkommens
+
+1
+
+Für die Bemessung des Einkommens der Nichterwerbstätigen ist das steuerbare Einkommen nach dem Bundesgesetz über die direkte Bundessteuer vom 14. Dezember
+19903 gemäss der letzten rechtskräftigen Steuerveranlagung massgebend.
+2
+
+Der Gesuchsteller oder die Gesuchstellerin hat der Familienausgleichskasse des Kantons Luzern schriftlich zu bestätigen und nachzuweisen, dass sich das steuerbare Einkommen seit der letzten rechtskräftigen Steuerveranlagung nicht massgeblich verändert
+hat.
+
+§5
+
+Abstellen auf die tatsächlichen wirtschaftlichen Verhältnisse
+Liegt die letzte rechtskräftige Steuerveranlagung mehr als zwei Jahre zurück oder entsprechen deren Werte nicht den tatsächlichen wirtschaftlichen Verhältnissen, sind statt
+des steuerbaren Einkommens die tatsächlichen Einkommensverhältnisse massgebend.
+Der Gesuchsteller oder die Gesuchstellerin hat die zu deren Ermittlung notwendigen Unterlagen beizubringen. Vorbehalten bleibt § 6.
+
+2
+3
+
+SR 836.2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 642.11
+
+Nr. 885a
+
+§6
+
+3
+Bezügerinnen und Bezüger von Sozialhilfe
+
+1
+
+Für Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss den §§ 28 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 19894 oder
+von Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes beginnt der Anspruch auf
+Familienzulagen in dem Monat, für den die Sozialhilfe erstmals gewährt wird. Vorbehalten bleibt ein anderweitiger Bezug der Familienzulagen.
+2
+
+Bei Beendigung der wirtschaftlichen Sozialhilfe oder der Mutterschaftsbeihilfe erlischt
+der Anspruch auf Familienzulagen in dem Monat, für den die Sozialhilfe letztmals gewährt wird.
+3
+
+Die zuständige Sozialbehörde meldet der Familienausgleichskasse des Kantons Luzern
+Beginn und Ende der wirtschaftlichen Sozialhilfe oder der Mutterschaftsbeihilfe. Sie
+kann gleichzeitig die Drittauszahlung beantragen.
+4
+Erfolgt innerhalb der Dauer des Anspruchs auf wirtschaftliche Sozialhilfe oder Mutterschaftsbeihilfe der Bezug der Familienzulagen künftig anderweitig, erlischt der Anspruch auf Familienzulagen auf diesen Zeitpunkt. Die zuständige Sozialbehörde meldet
+der Familienausgleichskasse des Kantons Luzern diese Veränderung.
+
+III. Familienzulagen an Selbständigerwerbende
+§7
+
+Anteilmässiger Anspruch
+
+Beginnt oder endet die selbständige Erwerbstätigkeit im Lauf des Bezugsjahres, besteht
+ein anteilmässiger Anspruch auf Familienzulagen.
+
+§8
+
+AHV-pflichtiges Einkommen
+Für die Ermittlung des AHV-pflichtigen Einkommens gemäss § 3 Absatz 2 des Gesetzes über die Familienzulagen (Kantonales Familienzulagengesetz) vom 8. September
+20085 sind die Werte der letzten rechtskräftigen AHV-Beitragsverfügung der zuständigen Ausgleichskasse massgebend.
+1
+
+2
+
+Liegt die Beitragsverfügung mehr als drei Jahre zurück, sistiert die Familienausgleichskasse des Kantons Luzern in der Regel das Verfahren, bis eine neue rechtskräftige Beitragsverfügung vorliegt.
+
+4
+5
+
+SRL Nr. 892
+SRL Nr. 885. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4
+
+§9
+
+Nr. 885a
+Abstellen auf die tatsächlichen wirtschaftlichen Verhältnisse
+
+Stellt die Familienausgleichskasse des Kantons Luzern bei der Prüfung des Anspruchs
+fest, dass die tatsächlichen wirtschaftlichen Verhältnisse im Bezugsjahr wesentlich von
+den Werten der letzten rechtskräftigen AHV-Beitragsverfügung abweichen, sind statt
+des AHV-pflichtigen Einkommens die tatsächlichen Einkommensverhältnisse massgebend. Der Gesuchsteller oder die Gesuchstellerin hat die zu deren Ermittlung notwendigen Unterlagen beizubringen.
+
+§ 10
+
+Änderung der Einkommensverhältnisse
+
+Haben sich die tatsächlichen Einkommensverhältnisse im Bezugsjahr gegenüber den
+Werten der letzten rechtskräftigen AHV-Beitragsverfügung wesentlich verändert, kann
+die selbständigerwerbende Person eine Neubeurteilung des Anspruchs auf Familienzulagen verlangen, sobald die AHV-Beitragsverfügung für das Bezugsjahr rechtskräftig
+geworden ist.
+
+§ 11
+
+AHV-Beitragsverfügungen
+Die zuständigen AHV-Ausgleichskassen stellen der Familienausgleichskasse des Kantons Luzern die erforderlichen AHV-Beitragsverfügungen sowie die weiteren notwendigen Informationen zur Prüfung des Anspruchs auf Familienzulagen kostenlos zur Verfügung.
+
+§ 12
+
+Ergänzendes Recht
+
+Soweit das Kantonale Familienzulagengesetz und diese Verordnung nichts anderes
+bestimmen, gilt für die Familienzulagen an Selbständigerwerbende das eidgenössische
+Familienzulagengesetz.
+
+IV. Arbeitgeberbeiträge der Familienausgleichskasse des Kantons Luzern
+§ 13
+
+Beitragssatz
+
+Die Familienausgleichskasse des Kantons Luzern erhebt einen Arbeitgeberbeitrag von
+1,7 Prozent des AHV-pflichtigen Einkommens.
+
+Nr. 885a
+
+5
+
+V. Lastenausgleich
+§ 14
+Für die Berechnung des Lastenausgleichs gelten die durch die Familienausgleichskassen
+gemäss § 20 Absatz 4 des Kantonalen Familienzulagengesetzes bis zum 31. März des
+folgenden Jahres gemeldeten Zahlen. Allfällige nach dem 31. März gemeldete, durch die
+Revisionsstellen bestätigte Korrekturen werden in der Berechnung des Folgejahres berücksichtigt.
+
+VI. Schlussbestimmungen
+§ 15
+
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+a. Vollzugsverordnung zum Gesetz über die Familienzulagen vom 13. Dezember
+19946,
+b. Beschluss über den Arbeitgeberbeitrag an die Familienausgleichskasse des Kantons
+Luzern vom 13. November 20077.
+
+§ 16
+
+Inkrafttreten
+
+Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 28. November 2008
 Im Namen des Regierungsrates
-Der Schultheiss: Egli
-Der Staatsschreiber: Baumeler
+Der Präsident: Markus Dürr
+Der Staatsschreiber: Markus Hodel
 
-* G 1994 496
-1 SRL Nr. 885. Auf dieses Gesetz wird in den folgenden Paragraphen nicht mehr hingewiesen.
-2 SR 210
-3 SR 831.101
-4 G 1987 167 (SRL Nr. 885a)
+6
+7
+
+G 1994 496 (SRL Nr. 885a)
+G 2007 326 (SRL Nr. 885b)
