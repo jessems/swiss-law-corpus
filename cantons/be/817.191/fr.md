@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.191"
 title: "Fleischkontrollverordnung"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/104866/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20085"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Ordonnance
 sur le contrôle des viandes (OCoV)
 Le Conseil-exécutif du canton de Berne,
 vu les articles 39 ss, 50 et 53 de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets
-usuels [RS 817.0] (loi sur les denrées alimentaires, LDAl), l'ordonnance du Conseil fédéral du 1 er mars
-1995 sur l'hygiène des viandes [RS 817.190] (OHyV), l'ordonnance du Conseil fédéral du 1 er mars 1995
+usuels [RS 817.0] (loi sur les denrées alimentaires, LDAl), l'ordonnance du Conseil fédéral du 1er mars
+1995 sur l'hygiène des viandes [RS 817.190] (OHyV), l'ordonnance du Conseil fédéral du 1er mars 1995
 sur la formation des organes chargés du contrôle de l'hygiène des viandes [RS 817.191.54] (OFHV),
 l'ordonnance du Département fédéral de l'économie publique du 3 mars 1995 sur le contrôle des viandes
 [RS 817.190.1] (OCV) ainsi que l'ordonnance du Département fédéral de l'économie publique du 3 mars
@@ -35,7 +35,6 @@ Surveillance et coordination
 1 Le Service vétérinaire cantonal exécute, sous la surveillance de l'Office de l'agriculture et de la nature
 
 [Teneur du 22. 10. 2003] et de la Direction de l'économie publique, les dispositions de la législation sur les
-
 denrées alimentaires relevant du champ d'application de la présente ordonnance.
 2 Le Service vétérinaire cantonal, le Laboratoire cantonal et l'Office du médecin cantonal coordonnent leur
 
@@ -55,35 +54,41 @@ contrôleuses des viandes selon l'article 49 OHyV.
 
 les fonctions suivantes:
 a
-b
-
-c
-d
-e
 
 approbation de plans et autorisation d'exploitation pour abattoirs dans la mesure où ce n'est pas
 l'Office vétérinaire fédéral qui est compétent,
+
+b
+
 décision et coordination d'inspections, de prélèvements d'échantillons et d'analyses confiés aux
 organes de contrôle,
-décision de mesures selon les articles 28 à 31 LDAl [RS 817.0] ,
+
+c
+
+décision de mesures selon les articles 28 à 31 LDAl [RS 817.0],
+
+d
+
 formation, perfectionnement et examens professionnels des organes de contrôle dans la mesure
 où ce n'est pas l'Office vétérinaire fédéral qui est compétent et
+
+e
+
 information de la population selon l'article 43 LDAl.
 
 Art. 4
-
 2. Inspecteurs et inspectrices des viandes
 1 La Direction de l'économie publique nomme les inspecteurs et inspectrices des viandes.
 2 Le Service vétérinaire cantonal définit leur cahier des charges dans le cadre de l'article 48 OHyV [RS
 
-817.190] .
+817.190].
 
 Art. 5
 3. Contrôleurs et contrôleuses des viandes
 1 Le Service vétérinaire cantonal fixe pour chaque abattoir l'effectif nécessaire de contrôleurs et
 
 contrôleuses des viandes ainsi que de suppléants et suppléantes, et il définit leur cahier des charges dans
-le cadre des articles 50 ss OHyV [RS 817.190] .
+le cadre des articles 50 ss OHyV [RS 817.190].
 2 Les communes nomment les contrôleurs et contrôleuses des viandes et communiquent les nominations
 
 au Service vétérinaire cantonal.
@@ -105,7 +110,7 @@ III. Formation et perfectionnement professionnels
 Art. 8
 1 Les exigences, les domaines et la durée de la formation et du perfectionnement professionnels des
 
-organes de contrôle sont régis par l'OFHV [RS 817.191.54] .
+organes de contrôle sont régis par l'OFHV [RS 817.191.54].
 2 Le Service vétérinaire cantonal renseigne sur demande les communes et autres intéressés quant aux
 
 dates des cours et des examens ainsi que sur les exploitations agréées pour la formation pratique.
@@ -127,8 +132,8 @@ qui abattent et préparent de grandes quantités de volailles, de lapins, de gib
 s'agit pas de viande déjà soumise à l'inspection régulière prescrite par le droit fédéral - ou de poissons.
 VI. Emoluments communaux et voies de recours
 Art. 11
-Emoluments communaux
 
+Emoluments communaux
 Les communes perçoivent des émoluments pour les travaux des contrôleurs et contrôleuses des viandes
 dans le cadre autorisé par la législation fédérale sur les denrées alimentaires.
 Art. 12
@@ -138,14 +143,14 @@ Voies de droit
 dans les cinq jours, auprès du Service vétérinaire cantonal.
 2 Les décisions sur opposition prises par le Service vétérinaire cantonal peuvent être attaquées par voie
 
-de recours administratif auprès de la Direction de l'économie publique.
-3 Pour la contestation de mesures selon l'article 29 LDAl [RS 817.0] , le délai de recours est de dix jours;
+de recours [Teneur du 29. 10. 2008] auprès de la Direction de l'économie publique.
+3 Pour la contestation de mesures selon l'article 29 LDAl [RS 817.0], le délai de recours est de dix jours;
 
 pour les contestations dans le cadre de l'inspection du bétail de boucherie et des viandes (art.26, 28 et 30
 LDAl), le délai de recours est de cinq jours.
 4 Pour le reste, la procédure de recours est régie par la loi du 23 mai 1989 sur la procédure et la juridiction
 
-administratives [RSB 155.21] .
+administratives [RSB 155.21].
 Art. 13
 Poursuites pénales
 1 Les organes de contrôle exercent, dans le domaine de la législation sur les denrées alimentaires, les
@@ -163,27 +168,34 @@ Art. 15
 Modification de textes législatifs
 Les textes législatifs suivants sont modifiés:
 1. Ordonnance du 21 septembre 1994 portant introduction de la loi fédérale sur les denrées
-alimentaires [RSB 817.0] :
+alimentaires [RSB 817.0]:
 2. Ordonnance du 25 novembre 1981 d'exécution de la législation fédérale sur les épizooties
 [Abrogée par O cantonale du 3. 11. 1999 sur les épizooties; RSB 916.51] :
 3. Ordonnance du 24 avril 1985 portant introduction de la législation fédérale sur la protection des
-animaux [RSB 916.812] :
-4. Ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale [RSB 154.21] :
+animaux [Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB
+916.812]:
+4. Ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale [RSB 154.21]:
 Art. 16
 Abrogation d'un texte législatif
 L'ordonnance du 2 mai 1958 portant exécution de l'ordonnance fédérale du 11 octobre 1957 sur le
 contrôle des viandes est abrogée.
 Art. 17
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er janvier 1997.
+La présente ordonnance entre en vigueur le 1er janvier 1997.
 Berne, 23 octobre 1996
+
 Au nom du Conseil-exécutif,
 le président: Lauri
 le chancelier: Nuspliger
-Appendice
 
-23. 10. 1996 O ROB 96–96; en vigueur dès le 1. 1. 1997
-Modification
-22. 10. 2003 O ROB 03–97; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des
-prestations publiques dans les domaines de compétence de la Direction de l'économie publique; en
-vigueur dès le 1. 1. 2004
+Appendice
+23.10.1996 O
+ROB 96–96; en vigueur dès le 1. 1. 1997
+Modifications
+22.10.2003 O
+ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
+publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
+1. 2004
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
