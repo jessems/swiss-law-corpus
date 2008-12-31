@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.022"
 title: "Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiments et terrains non agricoles)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54214/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/54216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10192"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de l'estimation cadastrale des immeubles
 (bâtiments et terrains non agricoles) (REI)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -136,24 +137,24 @@ Si un ou plusieurs garages sont incorporés dans un bâtiment, les normes
 prévues pour la partie principale sont applicables au tout.
 c) aménagements
 
-2
-
 Art. 5 Les bâtiments se répartissent dans les catégories suivantes:
 1. Primitif
+
+2
 
 pas d'eau ni d'électricité, pas de chauffage, W.-C.
 communs ou à l'extérieur;
 
-2. Simple
-
-eau et électricité, isolation insuffisante, chauffage par
-
 631.022
-fourneaux, boiler ou chauffe-eau, W.-C. à l'intérieur;
 
 d) état d'entretien
 
 e) normes
+
+2. Simple
+
+eau et électricité, isolation insuffisante, chauffage par
+fourneaux, boiler ou chauffe-eau, W.-C. à l'intérieur;
 
 3. Moyen
 
@@ -218,8 +219,8 @@ Si plus de 10% du cube effectif représente des combles ou surcombles
 inutilisables, le volume total est réduit dans la même proportion.
 Valeur du terrain
 
-Art. 8 1Le terrain servant d'assise et de dégagement à un bâtiment est estimé
-de la manière suivante:
+Art. 82) 1Le terrain servant d'assise et de dégagement à un bâtiment est
+estimé de la manière suivante:
 Lieu
 
 Valeur au m2
@@ -229,17 +230,20 @@ District de Neuchâtel:
 Neuchâtel zone d'ancienne localité
 (délimité comme suit: quai Philippe-Godet, rue du Pommier ,rue
 des Moulins, rue des Bercles, rue des Terreaux, rue de l'Hôtel-deVille, quai Osterwald ..........................................................................
+2)
 
 750.–
 
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+
+3
+
+631.022
 Centre de Neuchâtel (délimité comme suit: Lac, Université, Gare
 CFF, Château, Petit-Pontarlier, entrepôt des tramways) ...................
 
 500.–
 
-3
-
-631.022
 Autres quartiers de Neuchâtel ...........................................................
 
 350.–
@@ -252,11 +256,11 @@ Saint-Blaise ...................................................................
 
 300.–
 
-Marin-Epagnier ..................................................................................
+La Tène (localité de Marin-Epagnier) ................................................
 
 150.–
 
-Cornaux, Cressier, Le Landeron, Thielle-Wavre ...............................
+Cornaux, Cressier, Le Landeron, La Tène (localité de ThielleWavre) ...............................................................................................
 
 110.–
 
@@ -286,11 +290,11 @@ Brot-Dessous, Fresens, Montalchez ..............................................
 50.–
 
 District du Val-de-Travers:
-Môtiers, Couvet, Fleurier ...................................................................
+Val-de-Travers (localités de Môtiers, Couvet, Fleurier) .....................
 
 40.–
 
-Autres communes du Val-de-Travers ................................................
+Val-de-Travers (autres localités et communes du Val-de-Travers) ...
 
 35.–
 
@@ -480,7 +484,8 @@ en propriété par surface habitable, de l'aménagement et de l'état d'entretie
 2
 La salle de bains, la douche, les W.-C., la cave, le galetas, la buanderie et le
 maisons de
-réduit ne sont pas considérés comme des pièces habitables.
+réduit
+ne sont pas considérés comme des pièces habitables.
 vacances
 3
 
@@ -502,6 +507,11 @@ Mauvais
 Moyen
 
 Bon
+
+Neuf ou très
+bon
+
+Fr.
 
 Fr.
 
@@ -529,10 +539,6 @@ Fr.
 240.–
 265.–
 330.–
-
-Neuf ou très
-bon
-Fr.
 
 145.–
 190.–
@@ -839,12 +845,11 @@ Nature des
 terrains
 
 Art. 20 Les terrains se répartissent selon les catégories suivantes:
-
-8
-
 20. Terrains à bâtir
 21. Terrains frappés d'interdiction
-22. Terrains en zone industrielle
+22. Terrains en zone industrielle.
+
+8
 
 631.022
 TITRE III
@@ -862,7 +867,6 @@ Chaque article du cadastre fait l'objet d'une estimation cadastrale.
 
 Lorsque plusieurs bâtiments figurent sur un article du cadastre, chacun d'eux
 peut faire toutefois l'objet d'une estimation cadastrale distincte.
-
 Transformation
 complète
 
@@ -905,13 +909,13 @@ Art. 26 Les estimations cadastrales des bâtiments non agricoles en force au
 Abrogation
 
 Art. 27 Le règlement concernant la détermination de l'estimation cadastrale
-des immeubles (bâtiments et terrains non agricoles), du 25 novembre 19922),
+des immeubles (bâtiments et terrains non agricoles), du 25 novembre 19923),
 est abrogé.
 
 Entrée en vigueur
 et exécution
 
-Art. 283)
+Art. 284)
 
 1
 
@@ -923,8 +927,8 @@ Le Département de la justice, de la sécurité et des finances est chargé de
 veiller à l'exécution du présent règlement qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-2)
 3)
+4)
 
 RLN XVI 602
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -938,6 +942,7 @@ aménagement et son état d'entretien
 1. Maisons familiales, villas et maisons de vacances
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -988,6 +993,7 @@ Fr.
 2. Maisons comprenant deux ou trois appartements
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1038,6 +1044,7 @@ Fr.
 3. Maisons locatives
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1088,6 +1095,7 @@ Fr.
 4. Appartements en propriété par étage
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1145,6 +1153,7 @@ Très soigné
 5. Magasins
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1195,6 +1204,7 @@ Fr.
 6. Grandes surfaces commerciales
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1245,6 +1255,7 @@ Fr.
 7. Bureaux
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1295,6 +1306,7 @@ Fr.
 8. Bâtiments destinés à l'industrie fine
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1347,6 +1359,7 @@ Fr.
 9. Bâtiments destinés à l'industrie moyenne
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1397,6 +1410,7 @@ Fr.
 10. Bâtiments destinés à l'industrie lourde
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1447,6 +1461,7 @@ Fr.
 11. Salles de spectacle ou de réunion
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1497,6 +1512,7 @@ Fr.
 12. Hôtels, cafés et restaurants
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1555,6 +1571,7 @@ valeurs au mètre cube des entrepôts sont retenues.
 14. Entrepôts
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1605,6 +1622,7 @@ Fr.
 15. Bâtiments destinés à l'enseignement
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1655,6 +1673,7 @@ Fr.
 16. Hôpitaux, homes médicalisés
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 Moyen
@@ -1705,6 +1724,7 @@ Fr.
 17. Garages indépendants
 Etat d'entretien
 Aménagement
+
 Primitif
 Simple
 
