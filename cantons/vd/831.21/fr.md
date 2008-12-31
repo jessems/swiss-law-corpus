@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7b0a2e2b-9c40-4848-9b45-656e69fd8211/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/20464966-dd88-45ba-91c7-e783e035e9fe/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
 format: "portal-html"
 ---
@@ -81,7 +81,7 @@ décrète
 
 ###### Art. 8 Procédure et voie de droit[^15]
 
-<sup>1</sup> Les décisions sur opposition de la Caisse peuvent faire l'objet d'un recours au Tribunal des assurances dans les 30 jours dès leur notification. La procédure est fixée dans la législation fédérale, en particulier dans la LPGA et la LAVS. La loi sur le Tribunal des assurances s'applique au surplus.
+<sup>1</sup> Les décisions sur oppostition de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 ###### Art. 9 Répartition des dépenses et des revenus
 
