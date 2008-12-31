@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20070501-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti e i dispositivi medici
 812.21
 
 (Legge sugli agenti terapeutici, LATer)
-del 15 dicembre 2000 (Stato 1° maggio 2007)
+del 15 dicembre 2000 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 118 capoverso 2 della Costituzione federale1;
@@ -877,6 +877,8 @@ Pubblicità non ammessa
 
 1 Non è ammessa la pubblicità:
 
+12
+
 a.
 
 ingannevole o contraria all’ordine pubblico e al buon costume;
@@ -889,17 +891,15 @@ c.
 
 per medicamenti che non possono essere immessi in commercio in Svizzera.
 
+Medicamenti e dispositivi medici
+
+812.21
+
 2 Non è ammessa la pubblicità destinata al pubblico per medicamenti che:
 
 a.
 
-12
-
 possono essere dispensati solo su prescrizione medica;
-
-Medicamenti e dispositivi medici
-
-812.21
 
 b.
 
@@ -963,10 +963,6 @@ esiste un adeguato sistema di garanzia della qualità.
 verifica, per mezzo di un’ispezione, se le condizioni per il rilascio
 dell’autorizzazione sono adempiute.
 
-4 Le aziende, quali gli ospedali, che si limitano a immagazzinare sangue e suoi derivati necessitano di un’autorizzazione cantonale d’esercizio. I Cantoni disciplinano le
-condizioni e la procedura per il rilascio dell’autorizzazione. Effettuano controlli
-periodici presso le aziende.
-
 6
 
 RS 812.121
@@ -976,6 +972,10 @@ RS 812.121
 812.21
 
 Sostanze terapeutiche
+
+4 Le aziende, quali gli ospedali, che si limitano a immagazzinare sangue e suoi derivati necessitano di un’autorizzazione cantonale d’esercizio. I Cantoni disciplinano le
+condizioni e la procedura per il rilascio dell’autorizzazione. Effettuano controlli
+periodici presso le aziende.
 
 Art. 35
 
@@ -1006,8 +1006,8 @@ b.
 il cui sangue può trasmettere agenti patogeni.
 
 3 Il Consiglio federale disciplina i requisiti di idoneità alla donazione, la competenza
-
 per stabilire se essi sono adempiuti e i dati da rilevare.
+
 Art. 37
 
 Norme della Buona prassi di fabbricazione nel trattamento
@@ -1031,6 +1031,8 @@ Test obbligatorio
 agenti patogeni o di loro indicatori nonché a esami volti a garantire la tolleranza.
 2 Il Consiglio federale definisce:
 
+14
+
 a.
 
 i test ai quali sottoporre il sangue al fine di rilevare la presenza di agenti
@@ -1040,6 +1042,8 @@ b.
 
 la procedura in caso di esito reattivo dei test;
 
+Medicamenti e dispositivi medici
+
 c.
 
 gli esami che devono essere effettuati al fine di garantire la tolleranza;
@@ -1048,15 +1052,11 @@ d.
 
 le prescrizioni applicabili all’esecuzione dei test.
 
+812.21
+
 3 Può prevedere deroghe al test obbligatorio per le trasfusioni autologhe.
 
-14
-
-Medicamenti e dispositivi medici
-
 Art. 39
-
-812.21
 
 Obbligo di registrazione
 
@@ -1138,7 +1138,6 @@ Altre prescrizioni
 Il Consiglio federale può prescrivere altre misure di sicurezza; segnatamente può
 prevedere che le procedure volte ad eliminare o rendere inattivi gli eventuali agenti
 patogeni possano essere applicate soltanto dopo che l’Istituto le abbia omologate.
-
 15
 
 812.21
@@ -1199,14 +1198,13 @@ le lingue per l’informazione relativa al prodotto.
 
 quanto possibile indica norme armonizzate sul piano internazionale. Le deroghe
 devono essere approvate dall’autorità competente8.
-
 7
 8
 
 16
 
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LREC – RU 1974 1051].
-Attualmente: Segretariato di Stato dell’economia.
+Attualmente: Segreteria di Stato dell’economia.
 
 Medicamenti e dispositivi medici
 
@@ -2140,7 +2138,7 @@ non espressamente affidati alla Confederazione.
 Capitolo 7: Procedura amministrativa e protezione giuridica
 Art. 84
 
-...17
+…17
 
 1 Per quanto la presente legge non preveda disposizioni derogatorie, la procedura
 
@@ -2400,10 +2398,10 @@ Disposizioni transitorie
 blica, dall’Ufficio federale di veterinaria e dall’Ufficio intercantonale di controllo
 dei medicamenti mantengono la loro validità al più tardi fino a cinque anni dopo
 l’entrata in vigore della presente legge.
-2 Le omologazioni cantonali di medicamenti rimangono valide durante sette anni
+2 Le omologazioni cantonali di medicamenti rimangono valide sino al 31 dicembre
 
-dopo l’entrata in vigore della presente legge; i medicamenti possono essere omologati dall’Istituto entro due anni dopo la scadenza del termine transitorio. Sono fatte
-salve:
+2013; i medicamenti possono essere omologati dall’Istituto entro due anni dopo la
+scadenza del termine transitorio.31 Sono fatte salve:
 a.
 
 la revoca di un’omologazione da parte del Cantone;
@@ -2432,7 +2430,12 @@ federale può tuttavia prevedere deroghe per le persone che forniscono la prova 
 disporre della formazione sufficiente.
 7 Sono fatti salvi i provvedimenti amministrativi dell’Istituto di cui all’articolo 66.
 
+31
+
 34
+
+Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4873 4875; FF 2007 2181).
 
 Medicamenti e dispositivi medici
 
@@ -2443,10 +2446,10 @@ Art. 96
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:31 1° gennaio 2002
+Data dell’entrata in vigore:32 1° gennaio 2002
 art. 71 e 72: 1° ottobre 2001
 
-31
+32
 
 DCF del 28 set. 2001 (RU 2001 2823).
 
@@ -2460,29 +2463,29 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge del 6 ottobre 198932 sulla farmacopea è abrogata.
+La legge del 6 ottobre 198933 sulla farmacopea è abrogata.
 II
 I seguenti testi di legge sono modificati come segue:
 
-1. Legge federale del 17 marzo 197233 che promuove la ginnastica e
+1. Legge federale del 17 marzo 197234 che promuove la ginnastica e
 lo sport
 Ingresso
-...
+…
 Art. 1 lett. h
-...
-Vb. ...
+…
+Vb. …
 Art. 11b
-...
+…
 Art. 11c
-...
+…
 Art. 11d
-...
+…
 Art. 11e
-...
+…
 Art. 11f
-...
-32
+…
 33
+34
 
 36
 
@@ -2493,32 +2496,35 @@ Medicamenti e dispositivi medici
 
 812.21
 
-2. Legge federale del 21 giugno 199134 sulla radiotelevisione
+2. Legge federale del 21 giugno 199135 sulla radiotelevisione
 Ingresso
-...
+…
 Art. 18 cpv. 5 e 6
-...
+…
 
-3. Legge federale del 3 ottobre 195135 sugli stupefacenti
+3. Legge federale del 3 ottobre 195136 sugli stupefacenti
 Ingresso
-...
+…
 Sostituzione di termini:
 Nell’articolo 1 capoverso 4, la denominazione «Ufficio federale della sanità pubblica» è sostituita con «Istituto svizzero per gli agenti terapeutici», negli articoli 3
 capoverso 3, 5, 7, 9 capoversi 2a e 5, 16 capoverso 2, 17 capoverso 3, 32 e 33, con
 «Istituto».
 Art. 2 cpv. 1bis
-...
+…
 Art. 4 cpv. 1
-...
+…
 Art. 17 cpv. 2
-...
+…
 Art. 31 cpv. 1
-...
+…
 
-34
 35
 
-RS 784.40. Le modifiche qui appresso sono inserite nella L menzionata.
+36
+
+[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2.
+RU 2007 737 all. n. I.]
 RS 812.121. Le modifiche qui appresso sono inserite nella L menzionata.
 
 37
@@ -2527,34 +2533,34 @@ RS 812.121. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Sostanze terapeutiche
 
-4. Legge federale del 7 ottobre 198336 sulla protezione dell’ambiente
+4. Legge federale del 7 ottobre 198337 sulla protezione dell’ambiente
 Ingresso
-...
+…
 Art. 44 cpv. 3
-...
+…
 
-5. Legge federale del 9 ottobre 199237 sulle derrate alimentari e gli
+5. Legge federale del 9 ottobre 199238 sulle derrate alimentari e gli
 oggetti d’uso
 Ingresso
-...
+…
 Art. 5, frase introduttiva
-...
+…
 Art. 8 cpv. 6
-...
+…
 Art. 36 cpv. 5
-...
+…
 
-6. Legge federale del 18 dicembre 197038 per la lotta contro le malattie
+6. Legge federale del 18 dicembre 197039 per la lotta contro le malattie
 trasmissibili all’uomo
 Ingresso
 ...
 Art. 5 cpv. 1bis, 1ter e 2
-...
+…
 Art. 30 e 30a
 Abrogati
-36
 37
 38
+39
 
 38
 
@@ -2571,34 +2577,34 @@ k.
 
 Abrogata
 
-2 ...
+2…
 
 Art. 38a
 Abrogato
 
-7. Decreto federale del 22 marzo 199639 concernente il controllo del
+7. Decreto federale del 22 marzo 199640 concernente il controllo del
 sangue, dei suoi derivati e degli espianti
 Titolo
-...
+…
 Ingresso
-...
+…
 Art. 1
-...
+…
 Art. 2
 Abrogato
 Art. 3
-...
+…
 Art. 3a
-...
+…
 Art. 4
-...
+…
 Capitolo 2: (art. 5–16)
 Abrogato
 
-39
+40
 
-RS 818.111. Ora: D del 22 mar. 1996 concernente il controllo degli espianti.
-Le modifiche qui appresso sono inserite nel D menzionato.
+[RU 1996 2296, 2001 1505 2790 all. n. 7, 2002 3335 art. 1, 2005 4779. RU 2007 1935
+art. 72]
 
 39
 
@@ -2607,29 +2613,29 @@ Le modifiche qui appresso sono inserite nel D menzionato.
 Sostanze terapeutiche
 
 Art. 20 cpv. 3
-...
+…
 Art. 21 cpv. 2
-...
+…
 Art. 22 cpv. 1 primo periodo
-...
+…
 Art. 23
-...
+…
 Art. 24
-...
+…
 Art. 25 cpv. 1 frase introduttiva e 2
-...
+…
 Art. 26
-...
+…
 Art. 28
-...
+…
 Art. 29
-...
+…
 Art. 32 cpv. 1 lett. a e b
-...
+…
 Art. 33 cpv. 1 lett. a–d
 a.
 
-...
+…
 
 b.–d. abrogate
 Art. 36
@@ -2642,34 +2648,34 @@ Medicamenti e dispositivi medici
 812.21
 
 Art. 37 cpv. 3
-...
+…
 Allegato
 Abrogato
 
-8. Legge federale del 18 marzo 199440 sull’assicurazione malattie
+8. Legge federale del 18 marzo 199441 sull’assicurazione malattie
 Ingresso
-...
+…
 Art. 83 cpv. 2
-...
+…
 Art. 92 lett. d
-...
+…
 
-9. Legge federale del 1° luglio 196641 sulle epizoozie
+9. Legge federale del 1° luglio 196642 sulle epizoozie
 Ingresso
 ...
 Art. 27 cpv. 1 e 3
 1 Abrogato
-3 ...
+3…
 
-10. Legge federale del 5 ottobre 199042 sull’informazione dei
+10. Legge federale del 5 ottobre 199043 sull’informazione dei
 consumatori
 Ingresso
-...
+…
 Art. 2 cpv. 5
-...
-40
+…
 41
 42
+43
 
 RS 832.10. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 916.40. Le modifiche qui appresso sono inserite nella L menzionata.
