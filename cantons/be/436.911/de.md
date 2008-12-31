@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/113459/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -185,6 +185,17 @@ führen zu dürfen. Das Reglement wird der Erziehungsdirektion zur Kenntnis gebr
 2 Das Recht, die Funktionsbezeichnung Professorin oder Professor zu führen, erlischt bei Aufgabe der
 
 Tätigkeit an der Pädagogischen Hochschule.
+Art. 10a [Eingefügt am 17. 12. 2008]
+Krankentaggeldversicherung für durch Drittmittel finanzierte Mitarbeitende
+1 Die Pädagogische Hochschule kann für durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter eine
+
+Krankentaggeldversicherung abschliessen.
+2 Wird eine Krankentaggeldversicherung abgeschlossen, sind die Kosten über das jeweilige
+
+Drittmittelkonto zu finanzieren.
+3 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter beteiligen sich an der Prämie zu gleichen
+
+Teilen wie durch Staatsmittel finanzierte Angestellte.
 3.2 Dozentinnen und Dozenten
 Art. 11
 Auftrag
@@ -218,6 +229,7 @@ entspricht dem Umfang der Projektstelle.
 
 Teilen ihres Lehrauftrags entlastet oder zusätzlich zu ihrem Lehrauftrag angestellt werden, wenn sie in
 Forschungs- und Entwicklungsprojekten tätig sind.
+
 Art. 12a [Eingefügt am 28. 6. 2006]
 Beschäftigungsgrad von Dozentinnen und Dozenten mit Tätigkeit in besonderen Unterrichtsformen
 1 Dozentinnen und Dozenten, die in besonderen Unterrichtsformen tätig sind, können mit einem
@@ -230,7 +242,6 @@ Dozenten innerhalb der Bandbreite jeweils auf Beginn eines Semesters angepasst w
 3 Massgebend für die Bestimmungen über den Beschäftigungsgrad in der Personalgesetzgebung und in
 
 der Gesetzgebung über die deutschsprachige Pädagogische Hochschule ist grundsätzlich der
-
 durchschnittliche tatsächliche Beschäftigungsgrad der letzten fünf Jahre.
 4 Für die Berechnung des Ferienanspruchs, des Anspruchs auf arbeitsfreie Tage und auf Weiterbildung
 
@@ -293,22 +304,23 @@ d
 die Abgeltung aus Drittmitteln finanziert werden kann.
 
 Art. 16
-Beendigung des Dienstverhältnisses
-1 Die Dozentinnen und Dozenten sowie die Ernennungsbehörde können das Dienstverhältnis schriftlich
 
-und unter Wahrung einer Frist von drei Monaten jeweils auf Ende eines Semesters beenden.
+Beendigung des Dienstverhältnisses
+1 Die Dozentinnen und Dozenten sowie die Anstellungsbehörde [Fassung vom 15. 10. 2008] können das
+
+Dienstverhältnis schriftlich und unter Wahrung einer Frist von drei Monaten jeweils auf Ende eines
+Semesters beenden.
 2 Im gegenseitigen Einvernehmen kann von den in Absatz 1 genannten Terminen und Fristen abgewichen
 
 werden.
 Art. 17
 Zeitpunkt des Rücktritts
-
 1 Die Dozentinnen und Dozenten treten in der Regel spätestens auf Ende des Semesters zurück, in dem
 
 sie ihr 65. Altersjahr vollenden.
-2 Die Ernennungsbehörde kann in begründeten Fällen den Rücktritt auf Ende des Monats bewilligen, in
+2 Die Anstellungsbehörde [Fassung vom 15. 10. 2008] kann in begründeten Fällen den Rücktritt auf Ende
 
-dem die Dozentin oder der Dozent das 65. Altersjahr vollendet.
+des Monats bewilligen, in dem die Dozentin oder der Dozent das 65. Altersjahr vollendet.
 Art. 18
 Forschungs- und Bildungsurlaube
 1. Grundsatz und Zuständigkeit
@@ -367,6 +379,7 @@ die Erfüllung der Vorgabe in Artikel 18 Absatz 2.
 
 Lehrerbildung des Kantons Bern sowie an der Abteilung für das Höhere Lehramt der Universität Bern
 miteinzubeziehen. Forschungs- und Bildungsurlaube werden nicht als Dienstzeit angerechnet.
+
 3 Der letzte Forschungs- und Bildungsurlaub ist grundsätzlich spätestens drei Jahre vor Erreichen der
 
 Altersgrenze anzutreten.
@@ -378,7 +391,6 @@ Art. 22
 1 Die Dozentin oder der Dozent hat im Einvernehmen mit der Institutsleiterin oder dem Institutsleiter dafür
 
 zu sorgen, dass die Stellvertretung während des Urlaubs sichergestellt ist.
-
 2 Stellvertretungen sind aus der zehnprozentigen Gehaltskürzung und aus sonstigen Mitteln der
 
 Pädagogischen Hochschule zu finanzieren.
@@ -444,6 +456,7 @@ Weiterbildung sowie Verwaltungsratsmandate, richten sich nach den Bestimmungen d
 Art. 26
 Kategorien
 Assistentinnen und Assistenten sind
+
 a
 
 die Oberassistentinnen und Oberassistenten,
@@ -506,7 +519,8 @@ oder wissenschaftlicher Assistent ist auf jeweils höchstens sechs Jahre befrist
 2 Die Gesamtdauer der Anstellungen als Oberassistentin oder Oberassistent und wissenschaftliche
 
 Assistentin oder wissenschaftlicher Assistent beträgt höchstens zehn Jahre. Aus wichtigen Gründen kann
-die Ernennungsbehörde eine Verlängerung um höchstens zwei Jahre bewilligen.
+die Anstellungsbehörde [Fassung vom 15. 10. 2008] eine Verlängerung um höchstens zwei Jahre
+bewilligen.
 3 Die Dauer der Anstellung als Hilfsassistentin oder Hilfsassistent beträgt höchstens drei Jahre.
 
 Art. 31
@@ -523,6 +537,7 @@ bei einer Anstellungsdauer von mehr als einem Jahr: zwei Monate.
 
 3.4 Praxislehrkräfte
 Art. 32
+
 Kategorien und Auftrag
 1 Praxislehrkräfte sind
 
@@ -598,6 +613,7 @@ Art. 36
 1 Zum Studium wird zugelassen, wer mindestens über einen universitären Zwischenabschluss in den auf
 
 die Ausbildung bezogenen Fächern oder, in Bereichen, in welchen kein universitäres Studium möglich ist,
+
 mindestens über einen Zwischenabschluss einer Fachhochschule verfügt.
 2 Vor der Diplomierung an der Pädagogischen Hochschule muss der Abschluss des Fachstudiums
 
@@ -679,6 +695,7 @@ Grundsatz
 1 In Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten
 
 auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar
+
 sind, um den Studienanwärterinnen und Studienanwärtern den Zugang zum entsprechenden Studiengang
 zu ermöglichen.
 2 Der Regierungsrat kann auf Antrag des Schulrats unter den Voraussetzungen von Absatz 1 sowie
@@ -689,7 +706,6 @@ eine Eignungsabklärung absolvieren müssen.
 Art. 40
 Eignungsabklärung
 Der Schulrat erlässt auf Antrag der Schulleitung ein Reglement, welches Inhalt und Verfahren der
-
 Eignungsabklärung regelt. Das Reglement bedarf der Genehmigung der Erziehungsdirektion.
 5. Entschädigung der Mitglieder des Schulrats
 Art. 41
@@ -750,6 +766,7 @@ Beschlussfähigkeit und Beschlussfassung
 Art. 45
 Reglement
 Der Schulrat erlässt ein Reglement über die Rekurskommission, welches insbesondere deren
+
 Arbeitsweise regelt und von der Erziehungsdirektion genehmigt wird.
 8. Planung, Finanzierung
 8.1 Hochschulplanung
@@ -806,6 +823,7 @@ Art. 51
 
 den Gesamtbetrag von 500 Franken nicht übersteigen.
 2 Die Gebühren für die einzelnen Prüfungen werden in den Studienreglementen festgelegt.
+
 3 Zieht eine Kandidatin oder ein Kandidat die Anmeldung zu einer Prüfung rechtzeitig zurück, ist ihr oder
 
 ihm die bezahlte Prüfungsgebühr zurückzuerstatten. Die Frist zum rechtzeitigen Rückzug der Anmeldung
@@ -815,7 +833,6 @@ wird in den Studienreglementen festgesetzt.
 Art. 52 [Fassung vom 12. 3. 2008]
 Vorbereitungskurs für Grundausbildungen
 1 Die Gebühr für die Anmeldung zum Vorbereitungskurs beträgt 100 Franken.
-
 2 Die Gebühr für den Vorbereitungskurs für Grundausbildungen beträgt 600 Franken pro Semester.
 
 Art. 53
@@ -858,13 +875,13 @@ Gebührenbefreiung
 Studierende, die an einer anderen Hochschule immatrikuliert sind und auf Grund einer Vereinbarung
 gleichzeitig an der Pädagogischen Hochschule studieren, sind von der Anmelde- und
 Immatrikulationsgebühr, der Studiengebühr sowie der Abgabe für soziale und kulturelle Einrichtungen
+
 befreit.
 8.3 Legate und unselbstständige Stiftungen [Eingefügt am 12. 3. 2008]
 Art. 59a [Eingefügt am 12. 3. 2008]
 Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 59 PHG ein
 Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
 9. Übergangs- und Schlussbestimmungen
-
 Art. 60
 Anforderungsprofil der Dozentinnen und Dozenten
 Die bisher an den Instituten für Lehrerinnen- und Lehrerbildung, an der Abteilung für das Höhere Lehramt
@@ -906,6 +923,7 @@ Lehrerinnen- und Lehrfortbildung (BSG 430.210.42),
 deutschsprachigen Teil des Kantons Bern (BSG 430.210.511),
 4. Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für Schulische Heilpädagogik
 (BSG 430.210.71),
+
 5. Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und Diplomierung von
 Kandidatinnen und Kandidaten des Höheren Lehramtes (VHL) (BSG 430.214.11),
 6. Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und Diplomierung von
@@ -913,7 +931,6 @@ Handelslehrerinnen und Handelslehrern (magister rerum politicarum) (BSG 430.215.
 Art. 65
 Aufhebung von Regierungsratsbeschlüssen
 Folgende Regierungsratsbeschlüsse werden aufgehoben:
-
 1. Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität; Abteilung für das Höhere
 Lehramt, Vergütungen für Lehrpraktika,
 2. Regierungsratsbeschluss 2570 vom 29. August 2001 über die Genehmigung der
@@ -954,5 +971,10 @@ BAG 08–37, in Kraft am 1. 6. 2008
 1. Über Gesuche für die Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von
 Dozentinnen und Dozenten, die vor dem 1. Juni 2008 eingereicht wurden, entscheidet das Amt
 für Hochschulen.
+
 2. Zeitguthaben, die vordem 1. Juni 2008 entstanden sind, können gemäss Artikel 15a finanziell
 abgegolten werden.
+15.10.2008 V
+Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
+17.12.2008 V
+über die Universität, BAG 09–12 (II.), in Kraft am 1. 1. 2009
