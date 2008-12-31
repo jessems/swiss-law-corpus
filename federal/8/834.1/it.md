@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 1° agosto 2008)
+del 25 settembre 1952 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -67,7 +67,7 @@ Capo primo a: Indennità10
 I. Diritto all’indennità per chi presta servizio11
 Art. 1a12
 
-...13
+…13
 
 1 Le persone che prestano servizio nell’esercito svizzero e nel servizio della Croce
 
@@ -177,9 +177,7 @@ alla direzione di un’azienda in qualità di soci di una società in nome colle
 illimitatamente responsabili di una società in accomandita o di membri di un’altra
 unione di persone senza personalità giuridica che si prefigge uno scopo lucrativo, in
 quanto non conseguano un reddito superiore da un’attività dipendente.
-2 Le persone prestanti servizio che lavorano in un’azienda agricola in qualità di
 
-familiari possono pretendere l’assegno per l’azienda se, a causa del loro periodo di
 20
 21
 22
@@ -204,6 +202,9 @@ Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 
 Indennità per perdita di guadagno
 
+2 Le persone prestanti servizio che lavorano in un’azienda agricola in qualità di
+
+familiari possono pretendere l’assegno per l’azienda se, a causa del loro periodo di
 servizio di una certa durata, nell’azienda deve essere assunto un sostituto. Il Consiglio
 federale emana le prescrizioni particolari.26
 
@@ -387,7 +388,7 @@ Art. 16a36
 
 Indennità totale massima
 
-1 L’indennità totale massima ammonta a 215 franchi al giorno.37
+1 L’indennità totale massima ammonta a 21537 franchi al giorno.38
 2 Ad intervalli di almeno due anni, il Consiglio federale può adeguare l’indennità
 totale massima all’evoluzione dei salari per l’inizio dell’anno, se il livello salariale
 determinante per l’ultimo adeguamento si è nel frattempo modificato di almeno il
@@ -395,11 +396,13 @@ determinante per l’ultimo adeguamento si è nel frattempo modificato di almeno
 
 36
 37
+38
 
 6
 
 Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57 62;
 FF 1975 I 1195).
+Ora: 245 fr. (art. 7 cpv. 1 dell’O 09 del 26 set. 2008 – RS 831.108).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
 
@@ -407,7 +410,7 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 
 LF
 
-IIIa.38 Indennità in caso di maternità
+IIIa.39 Indennità in caso di maternità
 Art. 16b
 
 Aventi diritto
@@ -416,7 +419,7 @@ Aventi diritto
 
 a.
 
-era assicurata obbligatoriamente ai sensi della legge sull’AVS 39 durante i
+era assicurata obbligatoriamente ai sensi della legge sull’AVS 40 durante i
 nove mesi immediatamente precedenti il parto;
 
 b.
@@ -427,7 +430,7 @@ mesi;
 c.
 
 al momento del parto:
-1. è una salariata ai sensi dell’articolo 10 della LPGA40;
+1. è una salariata ai sensi dell’articolo 10 della LPGA41;
 2. è un’indipendente ai sensi dell’articolo 12 LPGA; o
 3. collabora nell’azienda del marito percependo un salario in contanti.
 
@@ -453,7 +456,7 @@ Inizio del diritto
 2 In caso di soggiorno ospedaliero prolungato del neonato, la madre può chiedere che
 
 l’indennità sia versata soltanto a partire dal giorno in cui il figlio è accolto a casa.
-Art. 16d41
+Art. 16d42
 
 Estinzione del diritto
 
@@ -468,10 +471,10 @@ Importo e calcolo dell’indennità
 
 prima dell’inizio del diritto all’indennità. All’accertamento di tale reddito è applicabile per analogia l’articolo 11 capoverso 1.
 
-38
 39
 40
 41
+42
 
 Introdotta dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429 1437;
 FF 2002 6713, 2003 1014 2529).
@@ -489,7 +492,7 @@ Art. 16f
 
 Importo massimo
 
-1 L’indennità di maternità ammonta al massimo a 172 franchi al giorno. L’artico-
+1 L’indennità di maternità ammonta al massimo a 17243 franchi al giorno. L’artico-
 
 lo 16a capoverso 2 è applicabile per analogia.
 2 L’indennità di maternità è ridotta nella misura in cui supera l’importo massimo
@@ -528,23 +531,23 @@ giornaliera in virtù di una delle leggi seguenti, l’indennità di maternità 
 almeno all’indennità giornaliera versata precedentemente:
 a.
 
-la legge federale del 19 giugno 195942 sull’assicurazione per l’invalidità;
+la legge federale del 19 giugno 195944 sull’assicurazione per l’invalidità;
 
 b.
 
-legge federale del 18 marzo 199443 sull’assicurazione malattie;
+legge federale del 18 marzo 199445 sull’assicurazione malattie;
 
 c.
 
-legge federale del 20 marzo 198144 sull’assicurazione contro gli infortuni;
+legge federale del 20 marzo 198146 sull’assicurazione contro gli infortuni;
 
 d.
 
-legge federale del 19 giugno 199245 sull’assicurazione militare;
+legge federale del 19 giugno 199247 sull’assicurazione militare;
 
 e.
 
-legge del 25 giugno 198246 sull’assicurazione contro la disoccupazione.
+legge del 25 giugno 198248 sull’assicurazione contro la disoccupazione.
 
 Art. 16h
 
@@ -561,14 +564,16 @@ Esercizio del diritto
 1 L’avente diritto fa valere l’indennità presso la cassa di compensazione competente.
 
 Se non esercita tale diritto, hanno veste per agire in sua vece:
-42
 43
 44
 45
 46
+47
+48
 
 8
 
+Ora: 196 fr. (art. 7 cpv. 2 dell’O 09 del 26 set. 2008 – RS 831.108).
 RS 831.20
 RS 832.10
 RS 832.20
@@ -587,12 +592,12 @@ di assistenza;
 b.
 
 il datore di lavoro che versa un salario all’avente diritto durante il periodo in
-cui esiste il diritto all’indennità.47
+cui esiste il diritto all’indennità.49
 
 2 Il Consiglio federale designa la cassa di compensazione competente e regola la
 
 procedura. Può emanare disposizioni concernenti il disciplinamento dei litigi relativi
-alla competenza territoriale e derogare all’articolo 35 LPGA48.49
+alla competenza territoriale e derogare all’articolo 35 LPGA50.51
 Art. 18
 
 Fissazione dell’indennità
@@ -605,9 +610,9 @@ l’indennità dovuta ai loro salariati.
 2 L’indennità
 
 è fissata mediante procedura semplificata ai sensi dell’articolo 51
-LPGA50. In deroga all’articolo 49 capoverso 1 LPGA, ciò vale anche per le indennità
-di notevole entità.51
-Art. 1952
+LPGA52. In deroga all’articolo 49 capoverso 1 LPGA, ciò vale anche per le indennità
+di notevole entità.53
+Art. 1954
 
 Pagamento delle indennità
 
@@ -622,7 +627,7 @@ b.
 se l’avente diritto trascura i suoi obblighi di mantenimento, le indennità
 concesse per le persone aventi diritto al mantenimento sono, su domanda,
 pagate agli interessati stessi o ai loro rappresentanti legali; in deroga
-all’articolo 20 capoverso 1 LPGA53, ciò vale anche se gli interessati non
+all’articolo 20 capoverso 1 LPGA55, ciò vale anche se gli interessati non
 dipendono dall’assistenza pubblica o privata.
 
 2 L’indennità è versata dalla cassa di compensazione alla quale deve essere presentata
@@ -634,13 +639,13 @@ rendano necessario il pagamento ad opera della cassa di compensazione.
 
 ed è addotta la prova che sono soddisfatte le relative condizioni.
 
-47
-48
 49
 50
 51
 52
 53
+54
+55
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
@@ -660,7 +665,7 @@ RS 830.1
 
 Indennità per perdita di guadagno
 
-Art. 19a54
+Art. 19a56
 
 Contributi alle assicurazioni sociali
 
@@ -680,27 +685,27 @@ all’ordinamento delle indennità di perdita di guadagno;
 
 d.
 
-se del caso, all’assicurazione contro la disoccupazione.55
+se del caso, all’assicurazione contro la disoccupazione.57
 
 1bis I contributi sono a carico per metà dell’avente diritto e per metà del Fondo di
 compensazione delle indennità di perdita di guadagno. Il Fondo di compensazione
 rimborsa inoltre il contributo del datore di lavoro per il personale agricolo secondo
-l’articolo 18 capoverso 1 della legge federale del 20 giugno 195256 sugli assegni
-familiari nell’agricoltura.57
+l’articolo 18 capoverso 1 della legge federale del 20 giugno 195258 sugli assegni
+familiari nell’agricoltura.59
 2 Il Consiglio federale regola i particolari e la procedura. Ha la facoltà di esentare certi
 
 gruppi di persone dall’obbligo di pagare i contributi e di prevedere che non saranno
 riscossi contributi per prestazioni di servizio di breve durata.
-Art. 2058
+Art. 2060
 
 Prescrizione e compensazione
 
-1 In deroga all’articolo 24 LPGA59 il diritto alle indennità non ricevute si estingue, per
+1 In deroga all’articolo 24 LPGA61 il diritto alle indennità non ricevute si estingue, per
 
 chi presta servizio, cinque anni dopo la fine del servizio che fonda il diritto alla
 prestazione e, in caso di maternità, cinque anni dopo l’estinzione del diritto all’indennità di cui all’articolo 16d.
-2 I crediti derivanti dalla presente legge, dalla legge sull’AVS60 e dalla legge federale
-del 20 giugno 195261 sugli assegni familiari nell’agricoltura possono essere compensati con le indennità esigibili in virtù della presente legge.
+2 I crediti derivanti dalla presente legge, dalla legge sull’AVS62 e dalla legge federale
+del 20 giugno 195263 sugli assegni familiari nell’agricoltura possono essere compensati con le indennità esigibili in virtù della presente legge.
 
 Capo secondo: Organizzazione
 Art. 21
@@ -711,15 +716,15 @@ Organi e disposizioni applicabili
 
 con la collaborazione dei contabili degli stati maggiori e delle unità militari. Per la
 
-54
-55
 56
 57
 58
-
 59
 60
+
 61
+62
+63
 
 10
 
@@ -742,20 +747,20 @@ RS 836.1
 LF
 
 protezione civile l’applicazione avviene con la collaborazione dei contabili degli
-organi di protezione.62
+organi di protezione.64
 2 Per quanto la presente legge non disponga altrimenti, si applicano per analogia le
 
-disposizioni della legge sull’AVS63 concernenti i datori di lavoro, le casse di compensazione, il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle
+disposizioni della legge sull’AVS65 concernenti i datori di lavoro, le casse di compensazione, il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle
 casse e il controllo dei datori di lavoro, l’Ufficio centrale di compensazione e il
 numero d’assicurato. La responsabilità per danni degli organi dell’AVS di cui
-all’articolo 49 della legge sull’AVS è retta dagli articoli 78 LPGA64 e, per analogia,
-52, 70 e 71a della legge sull’AVS.65
+all’articolo 49 della legge sull’AVS è retta dagli articoli 78 LPGA66 e, per analogia,
+52, 70 e 71a della legge sull’AVS.67
 3 In deroga all’articolo 78 LPGA, la responsabilità dei contabili degli stati maggiori e
 
-delle unità militari è sottoposta alla legge militare del 3 febbraio 199566, quella dei
-contabili dell’organizzazione di protezione sottostà alla legge del 17 giugno 199467
-sulla protezione civile.68
-Art. 2269
+delle unità militari è sottoposta alla legge militare del 3 febbraio 199568, quella dei
+contabili dell’organizzazione di protezione sottostà alla legge del 17 giugno 199469
+sulla protezione civile.70
+Art. 2271
 
 Copertura delle spese di amministrazione
 
@@ -763,20 +768,20 @@ A copertura delle loro spese di amministrazione, le casse di compensazione prele
 speciali contributi dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente e dalle persone che non esercitano un’attività lucrativa ad esse
 affiliate. Per le loro spese di amministrazione, alle casse potranno, inoltre, essere
 concessi sussidi prelevati dal Fondo di compensazione dell’ordinamento delle
-indennità per perdita di guadagno 70 . È applicabile l’articolo 69 della legge
-sull’AVS71.
+indennità per perdita di guadagno 72 . È applicabile l’articolo 69 della legge
+sull’AVS73.
 
-62
-63
 64
 65
 66
 67
-
 68
 69
+
 70
 71
+72
+73
 
 Per. introdotto dall’art. 93 della LF del 23 mar. 1962 sulla protezione civile, in vigore dal
 1° gen. 1963 (RS 520.1).
@@ -803,22 +808,22 @@ Art. 23
 
 Indennità per perdita di guadagno
 
-Vigilanza della Confederazione (art. 76 LPGA72)73
+Vigilanza della Confederazione (art. 76 LPGA74)75
 
-1 L’articolo 72 della legge sull’AVS74 si applica per analogia.75
+1 L’articolo 72 della legge sull’AVS76 si applica per analogia.77
 2 La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’inva-
 
-lidità76 ...77 istituisce nel suo seno una sottocommissione incaricata di dare parere al
+lidità78 …79 istituisce nel suo seno una sottocommissione incaricata di dare parere al
 Consiglio federale sulle questioni concernenti l’esecuzione e lo sviluppo ulteriore
 dell’ordinamento delle indennità per perdita di guadagno. La sottocommissione ha
 diritto di presentare, di propria iniziativa, proposte al Consiglio federale.
 
 Capo terzo: Contenzioso e disposizioni penali
-Art. 2478
+Art. 2480
 
 Particolarità concernenti il contenzioso
 
-1 In deroga all’articolo 58 capoverso 1 LPGA79, i ricorsi contro decisioni delle casse
+1 In deroga all’articolo 58 capoverso 1 LPGA81, i ricorsi contro decisioni delle casse
 
 cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo
 della cassa di compensazione.
@@ -826,17 +831,15 @@ della cassa di compensazione.
 giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere
 che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha
 domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85bis capoversi 2 e 3
-LAVS80 è applicabile per analogia.81
+LAVS82 è applicabile per analogia.83
 
 Art. 25
 
 Disposizioni penali
 
-Gli articoli 87 e 91 della legge sull’AVS82 sono applicabili alle persone che violano le
+Gli articoli 87 e 91 della legge sull’AVS84 sono applicabili alle persone che violano le
 prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
-72
-73
 74
 75
 76
@@ -846,6 +849,8 @@ prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 80
 81
 82
+83
+84
 
 12
 
@@ -871,7 +876,7 @@ RS 831.10
 LF
 
 Capo quarto: Finanziamento
-Art. 2683
+Art. 2685
 
 Regola
 
@@ -879,36 +884,34 @@ I mezzi finanziari occorrenti per le prestazioni a norma della presente legge so
 forniti:
 a.
 
-dai supplementi ai contributi dovuti conformemente alla legge sull’AVS84;
+dai supplementi ai contributi dovuti conformemente alla legge sull’AVS86;
 
 b.
 
 dal Fondo di compensazione dell’ordinamento delle indennità per perdita di
 guadagno.
 
-Art. 2785
+Art. 2787
 
 Supplementi ai contributi dell’assicurazione per la vecchiaia
 e per i superstiti
 
 1 Sono tenuti a pagare i contributi gli assicurati e i datori di lavoro indicati negli
-articoli 3 e 12 della legge sull’AVS86, eccettuati gli assicurati facoltativi.
+articoli 3 e 12 della legge sull’AVS88, eccettuati gli assicurati facoltativi.
 2 Per il calcolo dei contributi sono applicabili per analogia le disposizioni della legge
 
 sull’AVS. Il Consiglio federale stabilisce l’ammontare dei contributi tenendo conto
 dell’articolo 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia
 eccedere lo 0,5 per cento. Gli assicurati che non esercitano un’attività lucrativa
-pagano un contributo da 1587 a 500 franchi l’anno, secondo le loro condizioni sociali.
+pagano un contributo da 1589 a 500 franchi l’anno, secondo le loro condizioni sociali.
 I contributi di questi assicurati e i contributi calcolati secondo la tavola scalare sono
 digradati nello stesso modo dei contributi dell’assicurazione per la vecchiaia e i
 superstiti. In tal ambito è mantenuto il rapporto tra la percentuale summenzionata e il
 tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1 della legge
-sull’AVS. L’articolo 9bis della legge sull’AVS è applicabile per analogia.88
-3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della legge sull’AVS89 sono applicabili
-per analogia, comprese le deroghe alla LPGA90 che vi figurano.91
+sull’AVS. L’articolo 9bis della legge sull’AVS è applicabile per analogia.90
+3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della legge sull’AVS91 sono applicabili
+per analogia, comprese le deroghe alla LPGA92 che vi figurano.93
 
-83
-84
 85
 86
 87
@@ -916,6 +919,8 @@ per analogia, comprese le deroghe alla LPGA90 che vi figurano.91
 89
 90
 91
+92
+93
 
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
@@ -923,7 +928,7 @@ RS 831.10
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960
 (RU 1959 565; FF 1958 975).
 RS 831.10
-Ora: 13 fr. (art. 7 dell’O 07 del 22 set. 2006 – RS 831.108).
+Ora: 14 fr. (art. 9 dell’O 09 del 26 set. 2008 – RS 831.108).
 Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988
 (RU 1987 1393 1396; FF 1985 I 653).
 RS 831.10
@@ -939,7 +944,7 @@ FF 1968 I 671).
 
 Indennità per perdita di guadagno
 
-Art. 2892
+Art. 2894
 
 Fondo di compensazione dell’ordinamento delle indennità
 per perdita di guadagno
@@ -950,62 +955,58 @@ tutte le entrate e prestazioni a norma della presente legge. Per norma, tale fon
 deve essere inferiore alla metà dell’importo delle uscite annuali. Esso è amministrato
 dagli stessi organi che amministrano il Fondo di compensazione dell’assicurato per la
 vecchiaia e per i superstiti ed è impiegato nello stesso modo. È applicabile l’articolo
-110 della legge sull’AVS93.
+110 della legge sull’AVS95.
 
-Capo quinto:94 Rapporto con il diritto europeo
-Art. 28a95
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7196 e in relazione
+Capo quinto:96 Rapporto con il diritto europeo
+Art. 28a97
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7198 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
-92
-93
 94
-95
 
-96
-
-97
-98
-99
-
-14
-
-l’Accordo del 21 giugno 199997 tra la Confederazione Svizzera, da una parte,
-e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200498
+l’Accordo del 21 giugno 199999 tra la Confederazione Svizzera, da una parte,
+e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004100
 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7299 nella loro
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72101 nella loro
 versione aggiornata;
 
 Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
 (RU 1976 57 62; FF 1975 I 1185).
+95
 RS 831.10
+96
 Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
+97
 Nuovo testo giusta l’art. 2 n. 13 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
 nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
 FF 2004 5203 5863).
+98
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
 dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
 familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
 sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
 riveduto.
+99
 RS 0.142.112.681
-RU 2006 995
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
+100 RU 2006 995
+101 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
 applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
 circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 
+14
+
 834.1
 
 LF
 
-b.100 la Convenzione del 4 gennaio 1960101 istitutiva dell’Associazione europea di
+b.102 la Convenzione del 4 gennaio 1960103 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la
 Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
 n. 1408/71 e n. 574/72 nella loro versione aggiornata.
@@ -1013,37 +1014,42 @@ n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
-Capo sesto: Disposizioni finali e transitorie102
-Art. 29103
+Capo sesto: Disposizioni finali e transitorie104
+Art. 29105
 
 Disposizioni applicabili
 
-Le disposizioni della legge sull’AVS104 concernenti il trattamento di dati personali,
+Le disposizioni della legge sull’AVS106 concernenti il trattamento di dati personali,
 l’effetto sospensivo, l’assunzione delle spese e le tasse postali sono applicabili per
 analogia.
-Art. 29a105
+Art. 29a107
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su
 
 richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33
-LPGA106, alle autorità incaricate di applicare la legge federale del 12 giugno 1959107
+LPGA108, alle autorità incaricate di applicare la legge federale del 12 giugno 1959109
 sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
 legge.
-2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS108, incluse
+2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS110, incluse
 le deroghe alla LPGA.
 
-100
-101
+Art. 30111
+Art. 31112
+
 102
 103
 104
 105
-
 106
 107
+
 108
+109
+110
+111
+112
 
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
@@ -1057,6 +1063,9 @@ testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1
 RS 830.1
 RS 661
 RS 831.10
+Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
+Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 
 15
 
@@ -1064,9 +1073,7 @@ RS 831.10
 
 Indennità per perdita di guadagno
 
-Art. 30109
-Art. 31110
-Art. 32111
+Art. 32113
 Art. 33
 
 Adattamento dei decreti cantonali e dei regolamenti delle casse
@@ -1078,13 +1085,13 @@ Art. 34
 Entrata in vigore ed esecuzione
 
 1 La presente legge entra in vigore il 1° gennaio 1953.
-2 ...112
+2 …114
 3 Il Consiglio federale è incaricato di eseguire la presente legge ed emana le dispo-
 
 sizioni necessarie.
 
-Disposizione finale della modifica del 20 marzo 1981113
-Disposizioni finali della modifica del 3 ottobre 2003114
+Disposizione finale della modifica del 20 marzo 1981115
+Disposizioni finali della modifica del 3 ottobre 2003116
 1. Indennità per chi presta servizio
 1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
 della presente modifica.
@@ -1096,33 +1103,25 @@ aliquote delle indennità. È determinante il periodo di servizio attestato dal 
 
 Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durante i 98
 giorni precedenti l’entrata in vigore della presente modifica. In questi casi tuttavia le
-109
-110
-111
-112
+indennità sono pagate soltanto a partire dall’entrata in vigore e soltanto per il periodo
+restante del diritto all’indennità secondo l’articolo 16d.
+
 113
 
-114
-
-16
-
-Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
 CO (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
-Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-RS 832.20 all. n. 3. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437
-3453; FF 2007 5575).
-RU 2005 1429
+114 Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
+115 RS 832.20 all. n. 3. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
+(RU 2008 3437 3453; FF 2007 5575).
+116 RU 2005 1429
+
+16
 
 LF
 
 834.1
 
-indennità sono pagate soltanto a partire dall’entrata in vigore e soltanto per il periodo
-restante del diritto all’indennità secondo l’articolo 16d.
 3. Contratti d’assicurazione
 1 Le clausole di contratti d’assicurazione che prevedono indennità giornaliere in caso
 di maternità decadono con l’entrata in vigore dell’ordinamento relativo alle indennità
