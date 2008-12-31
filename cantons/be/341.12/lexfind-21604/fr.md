@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119208/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -265,11 +265,11 @@ demande de la personne condamnée et après examen de sa situation financière, 
 ou totalement d'une participation aux frais. [Teneur du 18. 12. 2002]
 4 Les frais restants sont à la charge de la Direction de la police et des affaires militaires.
 
-Art. 16
+Art. 16 [Teneur du 29. 10. 2008]
 Recours
-Recours administratif peut être formé contre les décisions fondées sur la présente ordonnance auprès de
-la Direction de la police et des affaires militaires. La procédure est régie par les dispositions de la loi sur la
-procédure et la juridiction administratives [RSB 155.21].
+Recours peut être formé contre les décisions fondées sur la présente ordonnance auprès de la Direction
+de la police et des affaires militaires. La procédure est régie par les dispositions de la loi du 23 mai 1989
+sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
 Art. 17
 Entrée en vigueur, durée de validité
 1 La présente ordonnance entre en vigueur le 1er septembre 1999 et reste valable jusqu’à échéance du
@@ -315,3 +315,6 @@ commencé ou n’est pas terminée.
 2. Si l’exécution de peines privatives de liberté sous forme d’arrêts domiciliaires se fonde sur
 l’article 2, alinéa 1, lettre a et que la peine a été prononcée avant le 31 décembre 2006, il est
 possible de purger un maximum de 360 heures sous la forme d’un travail d’intérêt général.
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
