@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.335"
 title: "Verordnung über die Zahnärzte"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/4157/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/4161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1200"
 format: "pdf"
 ---
@@ -378,11 +378,15 @@ b)
 
 die Erteilung einer Rüge,
 die Verhängung einer Ordnungsbusse bis Fr. 100.– unter Auferlegung der Untersuchungskosten,
-c) die vorübergehende Schliessung der Praxis,
-d) den Entzug der Bewilligung zur Berufsausübung,
-e) andere Massnahmen, insbesondere Ersatzvornahme.
+die vorübergehende Schliessung der Praxis,
+den Entzug der Bewilligung zur Berufsausübung,
+andere Massnahmen, insbesondere Ersatzvornahme.
+
+c)
+d)
+e)
 2
-Gegen derartige Verfügungen des Departements Gesundheit und Soziales kann innert 20 Tagen beim Regierungsrat Beschwerde geführt werden. 1)
+… 1)
 3
 Verfügungen sind gerichtlichen Urteilen gemäss Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
 
@@ -400,11 +404,10 @@ Diese Verordnung tritt am 1. Januar 1962 in Kraft.
 Das Departement Gesundheit und Soziales ist mit dem Vollzug beauftragt. 2)
 1
 
-1) Fassung
+1) Aufgehoben durch Ziff. 13. der Verordnung über die Anpassung der kantonalen
 
-gemäss Ziff. 33 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 381).
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 457).
 2) Fassung gemäss Ziff. 33 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 381).
