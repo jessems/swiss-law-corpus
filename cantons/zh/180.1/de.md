@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.1"
 title: "Kirchengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/132014/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/132017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23504"
 format: "pdf"
 ---
@@ -22,12 +22,12 @@ nach Einsichtnahme in die Anträge des Regierungsrates vom 31. Mai
 beschliesst:
 
 1. Abschnitt: Allgemeines
-§ 1.12 Dieses Gesetz regelt die Rechtsstellung sowie die Grund- Gegenstand
+§ 1.13 Dieses Gesetz regelt die Rechtsstellung sowie die Grund- Gegenstand
 züge der Organisation der Evangelisch-reformierten Landeskirche und
 ihrer Kirchgemeinden, der Römisch-katholischen Körperschaft und
 ihrer Kirchgemeinden sowie der Christkatholischen Kirchgemeinde
 als Körperschaften des öffentlichen Rechts.
-§ 2.12 In diesem Gesetz bedeuten:
+§ 2.13 In diesem Gesetz bedeuten:
 Begriffe
 1. Kantonale kirchliche Körperschaften:
 a. die Evangelisch-reformierte Landeskirche,
@@ -38,7 +38,7 @@ die Verfassungen der kantonalen kirchlichen Körperschaften.
 3. Direktion:
 die für die Beziehungen zu den Kirchen zuständige Direktion des
 Regierungsrates.
-§ 3.12 1 Als Mitglied einer kantonalen kirchlichen Körperschaft Mitgliedschaft
+§ 3.13 1 Als Mitglied einer kantonalen kirchlichen Körperschaft Mitgliedschaft
 und einer Kirchgemeinde gilt jede Person, die
 a. nach der jeweiligen kirchlichen Ordnung Mitglied der Kirche ist,
 b. in einer Kirchgemeinde des Kantons Zürich Wohnsitz hat und
@@ -47,7 +47,7 @@ Kirche erklärt hat.
 2 Erklärungen über Austritt oder Nichtzugehörigkeit sind der
 Kirchenpflege am Wohnsitz der betreffenden Person schriftlich einzureichen.
 
-1. 1. 08 - 59
+1. 1. 09 - 63
 
 1
 
@@ -60,7 +60,7 @@ Körperschaften
 
 Kirchengesetz (KiG)
 
-§ 4.12 1 Der Kanton und die kantonalen kirchlichen Körperschaften arbeiten partnerschaftlich zusammen.
+§ 4.13 1 Der Kanton und die kantonalen kirchlichen Körperschaften arbeiten partnerschaftlich zusammen.
 2 Der Kanton verkehrt mit den kantonalen kirchlichen Körperschaften in der Regel über deren Exekutiven.
 3 Er gibt den kantonalen kirchlichen Körperschaften und den
 Kirchen Gelegenheit zur Stellungnahme bei Geschäften, die sie betreffen.
@@ -72,7 +72,7 @@ Fakultät Stellung zu nehmen.
 A. Kantonale kirchliche Körperschaften
 Autonomie
 
-§ 5.12 1 Die kantonalen kirchlichen Körperschaften organisieren
+§ 5.13 1 Die kantonalen kirchlichen Körperschaften organisieren
 sich im Rahmen des kantonalen Rechts autonom.
 2 Sie legen ihre Organisation unter Wahrung rechtsstaatlicher und
 demokratischer Grundsätze fest.
@@ -82,7 +82,7 @@ an.
 
 Aufsicht
 
-§ 6.12 1 Der Kantonsrat übt die staatliche Oberaufsicht über die
+§ 6.13 1 Der Kantonsrat übt die staatliche Oberaufsicht über die
 kantonalen kirchlichen Körperschaften aus. Er nimmt deren Jahresbericht und Jahresrechnung zur Kenntnis.
 2 Der Regierungsrat übt die staatliche Aufsicht über die kantonalen kirchlichen Körperschaften aus.
 3 Er prüft die Kirchenordnungen auf ihre Übereinstimmung mit
@@ -90,7 +90,7 @@ der Verfassung und den Gesetzen und genehmigt sie.
 
 Organe
 
-§ 7.12 1 Die Organe der Evangelisch-reformierten Landeskirche
+§ 7.13 1 Die Organe der Evangelisch-reformierten Landeskirche
 sind:
 a. die Gesamtheit der Stimmberechtigten und die Kirchensynode als
 Legislative,
@@ -111,20 +111,20 @@ b. der Synodalrat als Exekutive und
 c. die Rekurskommission als Judikative.
 3 Die Christkatholische Kirchgemeinde verfügt über die Organe
 einer Kirchgemeinde gemäss § 11.
-§ 8.12 1 Die kantonalen kirchlichen Körperschaften sind mit Aus- Gebietsnahme der Christkatholischen Kirchgemeinde in Kirchgemeinden ein- einteilung
+§ 8.13 1 Die kantonalen kirchlichen Körperschaften sind mit Aus- Gebietsnahme der Christkatholischen Kirchgemeinde in Kirchgemeinden ein- einteilung
 geteilt.
 2 Sie können überdies kirchliche Regionen oder Bezirke bilden.
-§ 9.12 Die kantonalen kirchlichen Körperschaften sorgen mit Finanzausgleich
+§ 9.13 Die kantonalen kirchlichen Körperschaften sorgen mit Finanzausgleich
 einem Finanzausgleich für eine ausgewogene Steuerbelastung unter
 ihren Kirchgemeinden.
 
 B. Kirchgemeinden
-§ 10.12 1 Die kantonalen kirchlichen Körperschaften regeln die Bestand
+§ 10.13 1 Die kantonalen kirchlichen Körperschaften regeln die Bestand
 Zuständigkeit für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden.
 2 Die Exekutiven der kantonalen kirchlichen Körperschaften
 genehmigen Gebietsveränderungen von Kirchgemeinden.
 3 Die kantonalen kirchlichen Körperschaften legen ihre Kirchgemeinden in einem Verzeichnis zur Kirchenordnung fest.
-§ 11.12 1 Die Organe der Kirchgemeinden sind:
+§ 11.13 1 Die Organe der Kirchgemeinden sind:
 Organisation
 a. die Gesamtheit ihrer Stimmberechtigten und die Kirchgemeinde- und Aufsicht
 versammlung als Legislative,
@@ -137,7 +137,7 @@ Synodalrat.
 4 Die Kirchgemeinden stehen unter der Aufsicht des Bezirksrates
 und des Regierungsrates, soweit sie staatliches Recht anwenden.
 
-1. 1. 08 - 59
+1. 1. 09 - 63
 
 3
 
@@ -147,7 +147,7 @@ Kirchengesetz (KiG)
 
 Kirchenpflege
 
-§ 12.12 1 Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
+§ 12.13 1 Die Kirchenpflege besteht aus mindestens fünf Mitgliedern.
 2 Die Pfarrerinnen und Pfarrer können nicht Mitglieder der Kirchenpflege sein.
 3 Die Kirchenordnungen regeln die Teilnahme der Pfarrerinnen
 und Pfarrer sowie von weiteren Mitarbeitenden der Kirchgemeinden
@@ -155,7 +155,7 @@ an den Sitzungen der Kirchenpflege.
 
 Pfarrwahl
 
-§ 13.12 1 Die Stimmberechtigten der Kirchgemeinden wählen ihre
+§ 13.13 1 Die Stimmberechtigten der Kirchgemeinden wählen ihre
 Pfarrerinnen beziehungsweise Pfarrer auf eine Amtsdauer von höchstens sechs Jahren.
 2 Vorbehalten bleiben jene Pfarrstellen, für welche die Kirchenordnungen ein besonderes Besetzungsverfahren vorsehen.
 3 Zuständigkeit und Verfahren für die Wahl der Pfarrerinnen beziehungsweise Pfarrer richten sich nach dem Gesetz über die politischen
@@ -166,14 +166,14 @@ die Amtsausübung richten sich nach dem Recht der kantonalen kirchlichen Körper
 Benützung von
 Schulräumen
 
-§ 14.12 Die Kirchgemeinden haben gegenüber den politischen
+§ 14.13 Die Kirchgemeinden haben gegenüber den politischen
 Gemeinden und den Schulgemeinden Anspruch auf die unentgeltliche
 Benützung von öffentlichen Schulräumen für den kirchlichen Jugendunterricht.
 
 Zugang zu
 Personendaten
 
-§ 15.12 1 Die kantonalen kirchlichen Körperschaften und ihre
+§ 15.13 1 Die kantonalen kirchlichen Körperschaften und ihre
 Kirchgemeinden erhalten aus dem Einwohnerregister der Wohnsitzgemeinde und den Registern der Schulgemeinden unentgeltlich die
 Angaben, die sie zur Erfassung ihrer Mitglieder beziehungsweise zur
 Erfüllung ihrer kirchlichen Aufgaben benötigen.
@@ -185,13 +185,13 @@ Zulassung zur
 seelsorgerischen
 Tätigkeit
 
-§ 16.12 Die Pfarrerinnen und Pfarrer der anerkannten kirchlichen
+§ 16.13 Die Pfarrerinnen und Pfarrer der anerkannten kirchlichen
 Körperschaften haben Anspruch auf Zulassung zur Seelsorge in Einrichtungen des Kantons und der Gemeinden wie in Spitälern, Pflegeheimen oder Gefängnissen.
 
 Anwendung
 des Gemeindegesetzes
 
-§ 17.12 Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes4 sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
+§ 17.13 Auf die Kirchgemeinden sind die Bestimmungen des Gemeindegesetzes4 sinngemäss anwendbar. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes oder der Organisationsordnungen der kantonalen kirchlichen Körperschaften.
 
 4
 
@@ -200,7 +200,7 @@ Kirchengesetz (KiG)
 180.1
 
 C. Rechtsschutz
-§ 18.12 1 Anordnungen von kirchlichen Behörden sind bei den
+§ 18.13 1 Anordnungen von kirchlichen Behörden sind bei den
 staatlichen Organen anfechtbar, soweit sie sich unmittelbar auf kantonales Recht stützen.
 2 Im Übrigen gewährleisten die kantonalen kirchlichen Körperschaften einen dem kantonalen Recht gleichwertigen Rechtsschutz.
 Soweit sie keine eigenen Bestimmungen erlassen, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz8 und den entsprechenden Bestimmungen des Gemeindegesetzes4.
@@ -211,7 +211,7 @@ ausschliessen.
 
 3. Abschnitt: Finanzen
 A. Staatliche Leistungen
-§ 19.12 1 Der Kanton bewilligt mit einem Globalbudget Kosten- Kostenbeiträge
+§ 19.13 1 Der Kanton bewilligt mit einem Globalbudget Kosten- Kostenbeiträge
 beiträge an die kantonalen kirchlichen Körperschaften.
 2 Er unterstützt mit den Kostenbeiträgen ihre Tätigkeiten mit
 Bedeutung für die ganze Gesellschaft, insbesondere in den Bereichen
@@ -222,11 +222,11 @@ mit gesamtgesellschaftlicher Bedeutung erstellen.
 sechs Jahren fest. Die Direktion wird dazu angehört.
 5 Beiträge an die kantonalen kirchlichen Körperschaften auf Grund
 anderer rechtlicher Grundlagen bleiben vorbehalten.
-§ 20.12 1 Der Kantonsrat setzt mit einem Rahmenkredit den Ge- Gesamtbetrag
+§ 20.13 1 Der Kantonsrat setzt mit einem Rahmenkredit den Ge- Gesamtbetrag
 samtbetrag der Kostenbeiträge an die kantonalen kirchlichen Körper- der Kostenschaften jeweils für eine Beitragsperiode von sechs Jahren fest. Der beiträge
 Regierungsrat entscheidet über die jährliche Aufteilung des Rahmenkredits.
 
-1. 1. 08 - 59
+1. 1. 09 - 63
 
 5
 
@@ -243,7 +243,7 @@ die diesbezügliche Berichterstattung sowie die Entwicklung der Teuerung berück
 Anteile für die
 einzelnen kirchlichen Körperschaften
 
-§ 21.12 1 Die Direktion bewilligt den einzelnen kantonalen kirchlichen Körperschaften ihre jährlichen Anteile an den Kostenbeiträgen
+§ 21.13 1 Die Direktion bewilligt den einzelnen kantonalen kirchlichen Körperschaften ihre jährlichen Anteile an den Kostenbeiträgen
 für eine Beitragsperiode von sechs Jahren.
 2 Die Anteile der kantonalen kirchlichen Körperschaften werden
 als jährliche Pauschalbeiträge ausgerichtet und nach der Anzahl ihrer
@@ -253,7 +253,7 @@ Körperschaften Unterschiede auf, deren Umfang erheblich vom Verhältnis ihrer M
 
 Berichterstattung
 
-§ 22.12 1 Die kantonalen kirchlichen Körperschaften berichten
+§ 22.13 1 Die kantonalen kirchlichen Körperschaften berichten
 der Direktion jeweils auf das Ende einer Beitragsperiode über die Verwendung der Kostenbeiträge und über die Auswirkungen und die
 Wirksamkeit des durchgeführten Tätigkeitsprogramms.
 2 Die Direktion kann die Evaluation einzelner Punkte der Tätigkeitsprogramme verlangen. Der Kanton beteiligt sich zur Hälfte an
@@ -262,14 +262,14 @@ den Kosten einer solchen Evaluation.
 
 Rechtsschutz
 
-§ 23.12 1 Streitigkeiten im Zusammenhang mit der Verteilung der
+§ 23.13 1 Streitigkeiten im Zusammenhang mit der Verteilung der
 Anteile an den Kostenbeiträgen an die kantonalen kirchlichen Körperschaften entscheidet der Regierungsrat.
 2 Rekursentscheide des Regierungsrates können von den kantonalen kirchlichen Körperschaften mit Beschwerde beim Verwaltungsgericht angefochten werden.
 3 Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes8.
 
 Ausführungsbestimmungen
 
-§ 24.12 Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeiträgen sowie zur Festlegung der Anteile der
+§ 24.13 Der Regierungsrat regelt in einer Verordnung die Einzelheiten zu den Kostenbeiträgen sowie zur Festlegung der Anteile der
 kantonalen kirchlichen Körperschaften.
 6
 
@@ -278,7 +278,7 @@ Kirchengesetz (KiG)
 180.1
 
 B. Steuern natürlicher und juristischer Personen
-§ 25.12 1 Die Kirchgemeinden erheben von den Angehörigen
+§ 25.13 1 Die Kirchgemeinden erheben von den Angehörigen
 ihrer Konfession und den juristischen Personen nach Massgabe des
 Steuergesetzes9 die Kirchensteuer.
 2 Die Erträge aus den Kirchensteuern der juristischen Personen
@@ -297,11 +297,11 @@ dem Kanton und der Römisch-katholischen Körperschaft.
 
 4. Abschnitt: Schlussbestimmungen
 A. Aufhebung und Änderung bisherigen Rechts
-§ 27.12 Mit Inkrafttreten dieses Gesetzes werden das Gesetz über Aufhebung
+§ 27.13 Mit Inkrafttreten dieses Gesetzes werden das Gesetz über Aufhebung
 die evangelisch-reformierte Landeskirche vom 7. Juli 1963 und das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963 aufgehoben.
-§ 28.12
+§ 28.13
 
-1. 1. 08 - 59
+1. 1. 09 - 63
 
 Das bisherige Recht wird gemäss Anhang geändert.
 
@@ -317,7 +317,7 @@ B. Übergangsbestimmungen
 Gesamtbetrag
 der Kostenbeiträge
 
-§ 29.12 1 Der Gesamtbetrag der an die kantonalen kirchlichen
+§ 29.13 1 Der Gesamtbetrag der an die kantonalen kirchlichen
 Körperschaften zu entrichtenden Kostenbeiträge beträgt für die erste
 Beitragsperiode 50 Mio. Franken pro Jahr.
 2 Die erste Beitragsperiode dauert vier Jahre. Sie beginnt mit dem
@@ -327,7 +327,7 @@ Jahrs am 1. Januar des Folgejahrs.
 Angleichung
 der Kostenbeiträge
 
-§ 30.12 1 Auf den Beginn der ersten Beitragsperiode wird der
+§ 30.13 1 Auf den Beginn der ersten Beitragsperiode wird der
 Gesamtbetrag der nach bisherigem Recht für die Besoldung der evangelisch-reformierten Pfarrerinnen und Pfarrer aufzuwendenden Mittel
 festgestellt. Die Differenz zwischen diesem Betrag und den für die
 erste Beitragsperiode jährlich zu entrichtenden Kostenbeiträgen an
@@ -339,7 +339,7 @@ Beginn eines neuen Jahres.
 Berufliche
 Vorsorge
 
-§ 31.12 Bestehende Verträge zwischen den kirchlichen Körperschaften des öffentlichen Rechts und der Versicherungskasse für das
+§ 31.13 Bestehende Verträge zwischen den kirchlichen Körperschaften des öffentlichen Rechts und der Versicherungskasse für das
 Staatspersonal werden durch den Erlass dieses Gesetzes nicht berührt.
 
 Übertragung
@@ -358,7 +358,7 @@ Amtsdauer der
 Pfarrerinnen
 und Pfarrer
 
-§ 33.12 Die Amtsdauer der von den Stimmberechtigten, vom Regierungsrat und vom Kirchenrat gewählten Pfarrerinnen beziehungsweise Pfarrer endet im Zeitpunkt des Inkrafttretens dieses Gesetzes.
+§ 33.13 Die Amtsdauer der von den Stimmberechtigten, vom Regierungsrat und vom Kirchenrat gewählten Pfarrerinnen beziehungsweise Pfarrer endet im Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 8
 
@@ -370,7 +370,7 @@ Anhang
 Die nachstehenden Gesetze werden wie folgt geändert:
 a. Das Gemeindegesetz vom 6. Juni 19264: . . .11
 b. Das Gesetz über die politischen Rechte vom 1. September 20035: . . .11
-c. Das Kantonsratsgesetz vom 5. April 19816: . . .11
+c. . . .12
 d. Das Gesetz über die Bezirksverwaltung vom 10. März 19857: . . .11
 e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 19598: . . .11
 f. Das Steuergesetz vom 8. Juni 19979: . . .11
@@ -390,9 +390,11 @@ ABl 2006, 573.
 9 LS 631.1.
 10 LS 632.1.
 11 Text siehe OS 62, 482.
-12 Noch nicht in Kraft.
+12 Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl
+2007, 2325). In Kraft seit 1. Januar 2009.
+13 Noch nicht in Kraft.
 2
 
-1. 1. 08 - 59
+1. 1. 09 - 63
 
 9
