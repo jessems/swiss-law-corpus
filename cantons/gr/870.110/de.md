@@ -1,734 +1,331 @@
 ---
 jurisdiction: "GR"
 number: "870.110"
-title: "Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
+title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40942/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/40950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
 
-870.110 Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den
-Strassenverkehr (RVV zum SVG)
-Gestützt auf Art. 1, 16, 17 und 27 der grossrätlichen Ausführungsverordnung vom 27. September 1977 zum SVG 1
-von der Regierung erlassen am 24. Oktober 1977
+870.110
+
+Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr (RVzEGzSVG)
+Gestützt auf Artikel 45 Absatz 1 der Kantonsverfassung 1)
+von der Regierung erlassen am 8. Dezember 2008
+
 I.
 
-Allgemeine Bestimmungen
-1 2
+Zuständigkeiten
 
-Art.
+Art. 1
+Die Regierung legt für die Kantonsstrassen die verkehrs- und bautech- Regierung
+nisch verantwortbaren Höchstgrenzen hinsichtlich Masse und Gewichte
+der Motorfahrzeuge fest. Sie bestimmt die Fahrzeugarten, die auf gewissen Strassenstrecken nicht oder nur zeitweise verkehren dürfen.
+Art. 2
+Das Departement für Justiz, Sicherheit und Gesundheit ist zuständige Be- Departement
+hörde für die
+a) Bewilligung von allen motorsportlichen Veranstaltungen und von
+radsportlichen Veranstaltungen überregionaler Bedeutung im Sinne
+von Artikel 52 Strassenverkehrsgesetz 2);
+b) Anordnung von sämtlichen Geschwindigkeitsbeschränkungen gemäss Artikel 32 Strassenverkehrsgesetz auf allen Strassen des Kantonsgebietes.
+Art. 3
+StrassenverDas Strassenverkehrsamt:
+kehrsamt
+a) vollzieht, soweit nicht ausdrücklich anders geregelt, was gemäss
+Bundesgesetzgebung in die Zuständigkeit des Kantons oder einer Behörde fällt;
+b) sorgt für die Veranlagung und das Inkasso der Verkehrssteuern und
+der Schwerverkehrsabgabe;
+c) bewilligt Ausnahmefahrzeuge und Ausnahmetransporte sowie Ausnahmefahrten auf Strassenzügen mit signalisierten Gewichtsbeschränkungen;
+d) ist kantonale Strafbehörde im Sinne von Artikel 17 EGzSVG. 3)
+1) BR 110.100
+2) SR 741.01
+3) BR 870.100
 
-Vollzugsorgane
+1.01.2009
 
-Für die Regelung und Kontrolle des Strassenverkehrs stehen dem Departement die zuständigen Organe
-a)
+1
 
-der Kantonspolizei
+870.110
 
-b)
+Kantonspolizei
+1. Verkehrsregelung
 
-des Strassenverkehrsamtes
+RVVzEGzSVG
 
-c)
+Art. 4
+1
+Die Kantonspolizei ist kantonale Behörde für die:
+a) Regelung des Verkehrs im Sinne von Artikel 6 Absatz 1 EGzSVG 1)
+sowie Signalisation der Kantonsstrassen im Sinne von Artikel 7 Absatz 3 EGzSVG, soweit nicht eine andere Behörde zuständig ist;
+b) Zustimmung zu weiteren Signalen und Markierungen im Sinne von
+Artikel 7 Absatz 1 EGzSVG;
+c) Genehmigung von Signalen und Markierungen an kommunalen
+Strassen im Sinne von Artikel 7 Absatz 2 EGzSVG;
+d) Bewilligung von Werkverkehrsdiensten und privaten Diensten im
+Sinne von Artikel 9 EGzSVG.
+2
+Sie ist im Weiteren zuständig für die:
+a) Bewilligung von radsportlichen Veranstaltungen regionaler Bedeutung;
+b) Aufsicht über die Strassensignalisation im Sinne von Artikel 105 der
+Signalisationsverordnung 2) sowie der Markierungen;
+c) Anordnung von besonderen Markierungen mit Vorschriftscharakter,
+namentlich Sicherheitslinien, Fussgängerstreifen, Parkfelder, Barrieren und Abschrankungen auf allen Inner- und Ausserortsstrecken im
+Sinne von Artikel 101 Absatz 2 SSV;
+d) Zustimmung zu Lichtsignalanlagen inner- oder ausserorts.
+Art. 5
+Die Kantonspolizei erteilt, soweit nicht ausdrücklich anders geregelt, die
+nach Bundes- und kantonalem Recht vorgesehenen Ausnahmebewilligungen. Sie ist insbesondere zuständig für Ausnahmen:
+a) vom Sonntag- und Nachtfahrverbot;
+b) von der Höchstbreite auf bestimmten Strassenabschnitten und vom
+Anhängerverbot;
+c) von der Höchstbreite für Gesellschaftswagen im Linienverkehr;
+d) für das Befahren gesperrter Strecken mit gefährlichen Gütern.
 
-des kantonalen Tiefbauamtes
+2. Ausnahmebewilligungen
 
-d)
+1
 
-der Gemeindebehörden.
+3. Arbeits- und
+Ruhezeit der
+berufsmässigen
+Motorfahrzeugführer
 
-zur Verfügung.
-3 Das Strassenverkehrsamt vollzieht insbesondere, soweit nicht ausdrücklich anders geregelt, was gemäss
-Bundesgesetzgebung in die Zuständigkeit einer Behörde fällt. Ihm obliegt auch das Inkasso der Verkehrssteuern und der
-Schwerverkehrsabgabe.
+1
+
+Art. 6
+Die Kantonspolizei vollzieht die Verordnungen über die Arbeits- und
+Ruhezeit der berufsmässigen Motorfahrzeugführer und Motorfahrzeugführerinnen (Chauffeurverordnung, ARV 1 3)) und der berufsmässigen
+Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2 4)).
+
+1) BR 870.100
+2) SR 741.21
+3) SR 822.221
+4) SR 822.222
+
 2
 
-2 4
+1.01.2009
 
-Art.
+RVVzEGzSVG
 
-Zuständigkeit bei Sonder- und Ausnahmebewilligungen
+870.110
 
-1 Das Strassenverkehrsamt bewilligt Ausnahmefahrzeuge und Ausnahmetransporte sowie Ausnahmefahrten auf
-
-Strassenzügen mit signalisierten Gewichtsbeschränkungen nach Rücksprache mit der kantonalen Verkehrpolizei oder
-dem kantonalen Tiefbauamt, sofern sich Fragen verkehrspolizeilicher oder strassenbautechnischer Natur stellen.
-2 ... 5
-3 Das kantonale Polizeikommando bewilligt Ausnahmen vom Sonntag- und Nachtfahrverbot und von signalisierten
-
-Anhängerverboten in Einzelfällen. Es entscheidet auch über Gesuche betreffend Gesellschaftswagen im Linienverkehr,
-sportliche Veranstaltungen, Befahren gesperrter Strecken mit gefährlichen Gütern und über Gesuche um Erteilung
-anderer Ausnahmebewilligungen.
-Art.
-
-3 6
-
-Art.
-
-4 7
-
-Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer
-
-1 Die Kantonspolizei ist zuständig für den Vollzug der Verordnungen über die Arbeits- und Ruhezeit der berufsmässigen
-
-Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1) 8 und der berufsmässigen Führer von leichten
-Personentransportfahrzeugen und schweren Personenwagen (ARV 2).
-2 Das Strassenverkehrsamt gibt die Arbeitsbücher und die weiteren Formulare ab und stellt der Kantonspolizei die
-
-notwendigen Daten zur Verfügung.
-3 ...
-
-9
-
-Art.
-1
-
-5
-
-Versicherung bei Tagesbewilligungen
-
-10 Das Finanzdepartement schliesst eine Kollektiv-Haftpflichtversicherung für die mit Tagesausweisen versehenen
-
-Fahrzeuge ab.
-2 ... 11
-
-Art.
-
-6
-
-Signalisationen und Markierungen
-
-12 Die Aufsicht über die Strassensignalisation im Sinne von Artikel 105 SSV sowie die Markierungen obliegt der
-Kantonspolizei. Diese entscheidet auch über Änderungen und Ergänzungen. Die Ausführung besorgt der
-Strasseneigentümer.
-1
-
-2 ...
-
-13
-
-Art.
-1
-
-7
-
-Strassenreklame
-
-14 Zuständige Behörde für die Bewilligung von Strassenreklamen längs der Kantonsstrasse ist das kantonale
-
-Tiefbauamt. Dieses verfügt ebenfalls die Entfernung von rechtswidrig angebrachten Reklamen.
-15 Zu Begutachtungen verkehrspolizeilicher Natur steht dem kantonalen Tiefbauamt das zuständige Organ der
-Kantonspolizei zur Verfügung.
+Das Strassenverkehrsamt gibt die Arbeitsbücher und die weiteren Formulare ab und stellt der Kantonspolizei die notwendigen Daten zur Verfügung.
 2
 
-3 Das Nähere richtet sich nach Artikel 6 SVG 16 und den dazu erlassenen Bestimmungen.
+Art. 7
+Die Kantonspolizei vollzieht die Verordnung über die Beförderung gefähr- 4. Beförderung
+gefährlicher
+licher Güter auf der Strasse (SDR) 1).
+Güter auf der
+Strasse
 
-Art.
+Art. 8
+Die Kantonspolizei und die dazu ermächtigten Polizeiorgane sind zustän- 5. Massnahmen
+dig für die sofortige Abnahme der Fahrzeug- und Führerausweise im Sinne der Bundesgesetzgebung.
+Art. 9
+Das Departement für Finanzen und Gemeinden schliesst eine Kollektiv- Departement für
+und
+haftpflichtversicherung für die mit Tagesausweisen versehenen Fahrzeuge Finanzen
+Gemeinden
+sowie für Fahrräder und Motorfahrräder ab.
+
 II.
 
-8 17
+Dienstliche Fahrten
+
+Art. 10
+1
+Dienstliche Fahrten der Polizei, der Rettungsorganisationen, der Feuer- Erfüllung
+wehr, der Ölwehr, des Strassenunterhalts, der Jagd- und Fischereiauf- öffentlicher
+Aufgaben
+sichtsorgane, des Forstdienstes sowie der Justizorgane sind auf allen
+Strassen des Kantonsgebietes und im Gelände auf eigene Gefahr gestattet.
+2
+Das Gleiche gilt für Motorfahrzeuge jeglicher Art, welche im Rahmen
+einer Ereignisbewältigung vom Kanton oder den Gemeinden zur Hilfeleistung eingesetzt werden.
+
+III.
+
 Verkehrssteuern
 
-Art.
-
-9 18
-
-Zahlungmodus
-
-1 Die vom Grossen Rat festgesetzten Verkehrssteuern 19 werden zum voraus erhoben und sind mit der
-
-Rechnungsstellung fällig und innert 30 Tagen zu bezahlen.
-2 Die Fahrzeughalter sind bis zur Rückgabe der Kontrollschilder, Annullierung des Fahrzeugausweises oder steuerfreien
-
-Ausschreibung im schweizerischen Polizeianzeiger steuerpflichtig.
-3 Zahlungen und Gutschriften werden mit der ältesten noch offenen Rechnung verrechnet.
+Art. 11
+1
+Die Verkehrssteuer wird zum Voraus erhoben. Sie wird mit der Rech- Zahlungsmodus
+nungsstellung fällig und ist innert 30 Tagen zu bezahlen.
+2
+Die Fahrzeughalterinnen und Fahrzeughalter sind bis zur Rückgabe der
+Kontrollschilder, Annullierung des Fahrzeugausweises oder steuerfreien
+Ausschreibung im RIPOL steuerpflichtig.
+3
+Zahlungen und Gutschriften werden mit offenen Rechnungen verrechnet.
 4
+Es werden weder Vergütungszinsen ausgerichtet noch Verzugszinsen belastet.
+1) SR 741.621
 
-20 Für die Errichtung der Schwerverkehrsabgabe gemäss Verordnung über die Schwerverkehrsabgabe vom 12.
+1.01.2009
 
-September 1984 21 gelten folgende Bestimmungen:
-a)
+3
 
-Die Rechnungsstellung für die Jahresabgabe der inverkehrstehenden Fahrzeuge erfolgt jeweils Ende Dezember für
-das ganze folgende Jahr.
-
-b)
-
-Die Rechnung für die Jahresabgabe sowie die übrigen, bis zum 31. März erstellten Rechnungen, sind zahlbar bis
-30. April des laufenden Jahres.
-
-c)
-
-Der Zahlungstermin für Rechnungen, die nach dem 31. März erstellt werden, beträgt 30 Tage ab Fälligkeit.
-
-Art.
-
-10
+870.110
 
 Wechselschilder
 
-Die jährliche Verkehrssteuer für Wechselschilder bemisst sich nach dem höherzählenden Fahrzeug. Für das zweite und
-weitere Fahrzeuge werden je 20 Prozent der entsprechenden Steuer erhoben. Bei Wechselschildern für
-Arbeitsmaschinen, Arbeitskarren und Arbeitsanhänger ist für alle Fahrzeuge die volle Steuer zu entrichten. Bei
-Fahrzeugwechsel werden sich ergebende Änderungen verrechnet. Die Umschreibe- oder Immatrikulationsgebühr richtet
-sich nach den allgemeinen Gebührenansätzen.
-Art.
-
-11 22
-
-Art.
-
-12 23
-
-Berechnung der Steuern
-
-1 Für die Berechnung der Verkehrssteuern und allfällige Rückvergütungen ist das Kalenderjahr (365 Tage) massgebend.
-2 Die Verkehrssteuer wird ab Gültigkeitsdatum des Versicherungsnachweises, oder für Fahrzeuge, die keine
-
-Versicherung benötigen, ab Aushändigungs- bzw. Zustelldatum der Kontrollschilder erhoben. Sie wird jeweils bis Ende
-des Kalenderjahres berechnet.
-3 Die Verkehrssteuer beträgt 100 Prozent für 365 Tage und reduziert sich, sofern das Fahrzeug weniger als 365 Tage in
-
-Betrieb gesetzt wird, um ein Dreihundertfünfundsechzigstel pro Tag.
-4 Bei Fahrzeugwechsel wird der Tag der Umschreibung dem neuen Fahrzeug belastet.
-
-Art.
-
-13 24
+Berechnung der
+Verkehrssteuern
 
 Rückvergütung
 
-1 Wird ein Fahrzeug während des Kalenderjahres durch Hinterlegung der Kontrollschilder und/oder Annulierung des
+Ermässigung von
+Amtes wegen
 
-Fahrzeugausweises ausser Betrieb gesetzt, so werden bereits bezahlte Verkehrssteuern nach Abzug allfälliger
-Mandatsspesen erstattet.
-2 Der Rückerstattungsanspruch berechnet sich ab dem der Hinterlegung der Kontrollschilder folgenden Tag bzw. ab
-
-Annulationsdatum des Fahrzeugausweises.
-3 Werden die Kontrollschilder durch Postzustellung hinterlegt, ist der Poststempel massgebend. Ist dieser unleserlich, gilt
-
-der der Empfangnahme durch das Strassenverkehrsamt vorangehende Tag.
-
-14 25
-
-Art.
-
-Zinsberechnung
-
-Gutschriften werden nicht verzinst.
-15 26
-
-Art.
-
-Erlass
-
-1 Keine Verkehrssteuer wird erhoben für Fahrzeuge des Kantons, der Gemeindepolizei, des Zivilschutzes, der Feuer-
-
-und Ölwehr und für Fahrzeuge der vom Kanton anerkannten Spitäler und karitativer Institutionen sowie für Fahrzeuge
-der von der Eidgenossenschaft gemeldeten Personen mit Berechtigung auf Steuererlass.
-2 Für die übrigen Fahrzeuge der Gemeinden wird eine Ermässigung von 50 Prozent gewährt.
-
-16 27
-
-Art.
-1
-
-Ermässigung
-
-Das Strassenverkehrsamt kann auf Gesuch hin die Verkehrssteuer wie folgt ermässigen: 28
-29 50 Prozent Ermässigung für private Kranken- und Leichenwagen, die nur zu diesem Zweck verwendet werden
-
-a)
-
-können;
-30 30 Prozent Ermässigung für schwere Motorwagen und Anhänger über 3,5 t Gesamtgewicht, die nur im
-
-b)
-
-begrenzten Rayon einer Gemeinde verkehren;
-31 Erlass bzw. Ermässigung für ein Fahrzeug pro Halter und Halterin, sofern sie oder deren Angehörige infolge
-
-c)
-
-Invalidität auf ein solches angewiesen sind.
-2
-
-32 Über weitere Ermässigungen im Rahmen obiger Höchstansätze oder den Erlass in Spezialfällen entscheidet das
-
-Departement.
-3 Fahrzeuge, für die verschiedene Ermässigungsansätze in Betracht fallen, können nicht unter Wechselschild in Verkehr
-
-gesetzt werden.
 4
 
-33 Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende
+RVVzEGzSVG
 
-Jahr und in sinngemässer Anwendung von Artikel 12 Absatz 3 erstattet.
-III.
+Art. 12
+1
+Die Verkehrssteuer für Wechselschilder bemisst sich nach dem höherzählenden Fahrzeug. Für jedes weitere Fahrzeug werden 20 Prozent der
+entsprechenden Steuer erhoben.
+2
+Arbeitsmaschinen, Arbeitskarren und Arbeitsanhänger unterliegen auch
+unter Wechselschildern der vollen Besteuerung.
+Art. 13
+1
+Für die Berechnung der Verkehrssteuer ist das Kalenderjahr massgebend.
+2
+Sie wird ab Gültigkeitsdatum des Versicherungsnachweises oder ab Aushändigungs- beziehungsweise Zustelldatum der Kontrollschilder erhoben
+und jeweils bis Ende des Kalenderjahres berechnet.
+3
+Sie beträgt 100 Prozent für 365 Tage und reduziert sich bei kürzerer Immatrikulationsdauer des Fahrzeugs um ein Dreihundertfünfundsechzigstel
+pro Tag.
+4
+Bei Fahrzeugwechsel wird der Tag der Umschreibung dem neuen Fahrzeug belastet.
+Art. 14
+Wird ein Fahrzeug während des Kalenderjahres durch Abgabe der Kontrollschilder und/oder Annullierung des Fahrzeugausweises ausser Verkehr gesetzt, so werden bereits bezahlte Verkehrssteuern nach Verrechnung mit offenen Positionen und Abzug allfälliger Mandatsspesen erstattet.
+2
+Der Rückerstattungsanspruch berechnet sich in sinngemässer Anwendung von Artikel 13 Absatz 3 ab dem der Hinterlegung der Kontrollschilder oder der Annullierung des Fahrzeugausweises folgenden Tag.
+3
+Werden die Kontrollschilder durch Postzustellung hinterlegt, ist der Poststempel massgebend. Ist dieser unleserlich, gilt der der Empfangnahme
+durch das Strassenverkehrsamt vorangehende Tag.
+1
+
+Art. 15
+1
+Die Verkehrssteuer wird ermässigt:
+a) um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen
+CO2-Ausstoss von 160 g/km;
+b) um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen
+CO2-Ausstoss von 140 g/km.
+c) um 80 Prozent für schwere Motorfahrzeuge der jeweils strengsten auf
+dem Schweizer Markt erhältlichen EURO-Klasse.
+2
+Leichte Motorfahrzeuge gemäss Absatz 1 mit Dieselmotoren dürfen
+überdies einen Feinstaubausstoss von 0.01 g/km nicht überschreiten.
+
+1.01.2009
+
+RVVzEGzSVG
+
+870.110
+
+3
+Die Halterin oder der Halter hat nachzuweisen, welches Ermässigungskriterium ihr Fahrzeug erfüllt. Dasselbe gilt für Fahrzeuge, die mit verschiedenen Getriebearten typengenehmigt sind.
+4
+Die Regierung reduziert die Grenzwerte für den CO2-Ausstoss alle zwei
+Jahre, erstmals per 1. Januar 2011.
+5
+Der Anspruch auf Verkehrssteuerermässigung beginnt und endet sinngemäss nach den Regeln von Artikel 13.
+
+Art. 16
+1
+Das Strassenverkehrsamt kann auf Gesuch hin die Verkehrssteuer er- Ermässigung auf
+Gesuch
+mässigen:
+a) um 50 Prozent für private Kranken- und Leichenwagen, die nur zu
+diesem Zweck verwendet werden können;
+b) um 30 Prozent für schwere Motorwagen und Anhänger über 3,5 t Gesamtgewicht, die nur im begrenzten Rayon einer Gemeinde verkehren.
+2
+Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende Jahr und in sinngemässer Anwendung von Artikel 13 Absatz 3 erstattet.
+
+IV.
 
 Kontrollschilder für Motorfahrzeuge und Anhänger
 
-Art.
+Art. 17
+Kontrollschilder sind auf Dritte übertragbar.
 
-17
-
-Kontrollschilder
-
-1 ... 34
-2 ... 35
-3
-
-36 Der Fahrzeughalter kann zugunsten eines Dritten auf sein Kontrollschild verzichten.
-
-18 37
-
-Art.
-1
-
-Verlust- und Ersatz von Ausweisen und Kontrollschildern
-
-38 Die Inhaber von Ausweisen und Halter von Kontrollschildern haben deren Verlust unverzüglich dem
-
-Strassenverkehrsamt zu melden. Die Ersatzkosten gehen zu ihren Lasten.
-2 ... 39
-3 ... 40
-
-Art.
-IV.
-Art.
 V.
-Art.
-1
 
-19 41
-... 42
-20 43
+Kontrollschilderübertragung
+
 Fahrräder und Motorfahrräder
-21 44
 
-Ausgabestellen für Vignetten und Kontrollschilder
-
-45 Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflichtversicherung ist das Strassenverkehrsamt. Es
-
-kann diese Aufgabe an Dritte übertragen.
-
-2 ... 46
-3 ... 47
-
-48 Ausgabestellen für Motorfahrrad-Kontrollschilder sind die Gemeinden. Das Strassenverkehrsamt stellt ihnen die
-Kontrollschilder zur Verfügung.
-4
-
-5 ... 49
-6 ... 50
-7 Die Gemeinden haben über die eingezogenen Gebühren und Prämien jeweils bis 15. November abzurechnen. Sie
-
-führen über die abgegebenen Kontrollschilder und Mutationen Verzeichnisse und halten diese dem
-Strassenverkehrsamt, welches entsprechende Formulare abgibt, zur Verfügung.
-8 ...
-
-51
-
-Art.
-
-22 52
-
-Art.
-
-23
-
+Art. 18
 1
-
-Versicherung
-
-53 Das Finanzdepartement schliesst eine Kollektiv-Haftpflichtversicherung für Fahrräder und Motorfahrräder ab.
-
-2 ... 54
-
-24 55
-
-Art.
-VI.
-
-Verfahrens- und Organisationsbestimmungen
-25 56
-
-Art.
-
-Tatbestandsaufnahme
-
-1 Die Tatbestandsaufnahme bei Verkehrsunfällen und Widerhandlungen gegen die eidgenössischen und kantonalen
-
-Vorschriften über den Strassenverkehr ist Sache der zuständigen Polizeiorgane des Kantons und der dazu ermächtigten
-Gemeinden.
-2 ...
-
-57
-
-Art.
-
-26
-
-Strafanzeige
-
-1 Verkehrsunfälle und Widerhandlungen gegen das Bundesgesetz über den Strassenverkehr und die dazu erlassenen
-
-eidgenössischen und kantonalen Vorschriften sind unter Vorbehalt der Sonderbestimmungen in Artikel 27 dieser
-Verordnung durch die zuständigen Polizeiorgane der Staatsanwaltschaft zu melden.
-2 ...
-
-58
-
-3 Übertretungen der örtlichen Verkehrsregelung, deren Ahndung dem Gemeindevorstand obliegt, sind unter Vorbehalt
-
-der besonderen Bestimmungen über die Bussenerhebung auf der Stelle 59 diesem anzuzeigen.
-Art.
-
-27 60
-
-Zuweisung der Fälle
-
-1 Die Staatsanwaltschaft scheidet im Auftrag des Departementes die in dessen Zuständigkeit fallenden leichten Fälle von
-
-Übertretungen nach Massgabe von Artikel 50 StPO 61 und Artikel 22 Absatz 2 GAV zum SVG 62 aus und überweist sie
-zur weiteren Behandlung an das Strassenverkehrsamt.
-2 In den vom Bundesgesetz über Ordnungsbussen im Strassenverkehr und der dazu erlassenen Bussenliste erfassten
-
-Übertretungen sowie in den von der Staatsanwaltschaft bezeichneten leichten Verkehrsstrafsachen gehen die
-Verzeigungen durch die zuständigen Polizeiorgane an das Strassenverkehrsamt.
-Art.
-
-28
-
-Verfahren vor der kantonalen Verwaltungsbehörde
-
-1 Die zuständige Verwaltungsbehörde macht von Amtes wegen die erforderlichen Erhebungen und hat, sofern dies
-
-notwendig erscheint, Beschuldigte oder Zeugen selbst einzuvernehmen oder durch Vermittlung des Polizeikommandos
-einvernehmen zu lassen.
-2 Die Akten stehen den Beteiligten während zwei Wochen nach Aufforderung zur Vernehmlassung zur Einsicht offen. Im
-
-übrigen gilt für dieses Verfahren Artikel 178 StPO 63 .
-
-Art.
-
-29 64
-
-Art.
-
-30 65
-
-Art.
-
-31 66
-
-1 ...
-
-67
-
-2 ...
-
-68
-
-Strafkontrolle, Strafregister und weitere Meldungen
-
-3 Sämtliche von den zuständigen Behörden ausgefällten Strafen wegen Missachtung des Bundesgesetzes über den
-
-Strassenverkehr 69 und der dazu erlassenen Ausführungsvorschriften und Weisungen des Bundes und des Kantons
-sind von der Staatsanwaltschaft durch Zustellung eines Doppels des in Rechtskraft erwachsenen Urteils dem
-Strassenverkehrsamt zu melden.
-4 Die Polizei, die Staatsanwaltschaft und die zuständigen Strafbehörden haben alle Widerhandlungen, die eine der im
-
-Bundesgesetz vorgesehenen Massnahmen nach sich ziehen könnten, dem Strassenverkehrsamt zur Kenntnis zu
-bringen. Dieses führt die nähere Abklärung des Einzelfalles durch.
-Art.
-
-32
-
-Inkraftsetzung
-
-Diese revidierte Verordnung tritt auf den 1. Januar 1978 in Kraft. Sie ersetzt die regierungsrätliche
-Vollziehungsverordnung vom 25. August 1975 samt allen Zwischenrevisionen. 70
-Endnoten
-1
-
-BR 870.l00
-
+Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflicht- Ausgabestellen
+Vignetten und
+versicherung ist das Strassenverkehrsamt. Es kann diese Aufgabe an für
+Kontrollschilder
+Dritte übertragen.
 2
-
-Fassung gemäss RB vom 27. Oktober 1998
-
+Ausgabestellen für Motorfahrrad-Kontrollschilder sind die Gemeinden.
+Das Strassenverkehrsamt stellt ihnen die Kontrollschilder zur Verfügung.
 3
+Die Gemeinden haben über die eingezogenen Gebühren und Prämien jeweils bis 15. November abzurechnen. Sie führen über die abgegebenen
+Kontrollschilder und Mutationen Verzeichnisse und halten diese dem
+Strassenverkehrsamt zur Verfügung.
 
-Einfügung gemäss RB vom 30. April 2002
-
-4
-
-Fassung gemäss RB vom 30. April 2002
+1.01.2009
 
 5
 
-Aufgehoben gemäss RB vom 30. April 2002
+870.110
+
+RVVzEGzSVG
+
+VI.
+Tatbestandsaufnahme und
+Strafanzeige
+
+Zuweisung der
+Fälle
+
+Art. 19
+1
+Die Tatbestandsaufnahme bei Widerhandlungen gegen die eidgenössischen und kantonalen Vorschriften über den Strassenverkehr ist Sache der
+Kantonspolizei und der dazu ermächtigten Gemeinden.
+2
+Sie melden diese unter Vorbehalt der Sonderbestimmungen in Artikel 19
+EGzSVG 1) der Staatsanwaltschaft.
+3
+Anzeigen wegen Übertretungen der örtlichen Verkehrsregelung, deren
+Ahndung der Gemeinde obliegt, sind dieser einzureichen.
+Art. 20
+Die Staatsanwaltschaft bestimmt die leichten Fälle von Übertretungen im
+Sinne von Artikel 17 Absatz 2 EGzSVG 2) und überweist sie zur weiteren
+Behandlung an das Strassenverkehrsamt.
+2
+Die Kantonspolizei und die ermächtigten Gemeinden weisen die von der
+Staatsanwaltschaft bezeichneten leichten Verkehrsstrafsachen und jene gemäss Bussenliste der Ordnungsbussenverordnung direkt dem Strassenverkehrsamt zu.
+1
+
+VII.
+Inkraftsetzung
+
+Verfahrens- und Organisationsbestimmungen
+
+Schlussbestimmungen
+
+Art. 21
+Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 1977 3).
+
+1) BR 870.100
+2) BR 870.100
+3) AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
 
 6
 
-Aufgehoben gemäss RB vom 30. April 2002
-
-7
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-8
-
-SR 822.22
-
-9
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-10
-
-Fassung gemäss RB vom 30. April 2002
-
-11
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-12
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-13
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-14
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-15
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-16
-
-SR 741.01
-
-17
-
-Aufgehoben gemäss Verordnung über die Anpassung von Regierungsverordnungen an das
-Verwaltungsrechtspflegegesetz; AGS 2006, KA 2006_5032; am 1. Januar 2007 in Kraft getreten.
-
-18
-
-Fassung gemäss RB vom 20. November 1989
-
-19
-
-BR 870.120
-
-20
-
-Absatz 4 wurde bei der Teilrevision vom 20. November 1989 irrtümlich weggelassen
-
-21
-
-SR 741.71
-
-22
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-23
-
-Fassung gemäss RB vom 15. September 1986
-
-24
-
-Fassung gemäss RB vom 30. April 2002
-
-25
-
-Fassung gemäss RB vom 15. September 1986
-
-26
-
-Fassung gemäss RB vom 8. September 1986
-
-27
-
-Fassung gemäss RB vom 20. November 1989
-
-28
-
-Fassung Einleitungssatz gemäss RB vom 30. April 2002
-
-29
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-30
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-31
-
-Fassung gemäss RB vom 30. April 2002
-
-32
-
-Fassung gemäss RB vom 30. April 2002
-
-33
-
-Einfügung gemäss RB vom 30. April 2002
-
-34
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-35
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-36
-
-Fassung gemäss RB vom 23. November 1993
-
-37
-
-Fassung gemäss RB vom 20. November 1989
-
-38
-
-Fassung gemäss RB vom 30. April 2002
-
-39
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-40
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-41
-
-Aufgehoben gemäss gemäss RB vom 30. April 2002
-
-42
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-43
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-44
-
-Fassung gemäss RB vom 20. November 1989
-
-45
-
-Fassung gemäss RB vom 30. April 2002
-
-46
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-47
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-48
-
-Fassung gemäss RB vom 30. April 2002
-
-49
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-50
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-51
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-52
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-53
-
-Fassung gemäss RB vom 30. April 2002
-
-54
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-55
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-56
-
-Fassung gemäss RB vom 20. November 1989
-
-57
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-58
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-59
-
-BR 350.100
-
-60
-
-Fassung gemäss RB vom 27. Oktober 1998
-
-61
-
-BR 350.000
-
-62
-
-BR 870.100
-
-63
-
-BR 350.000
-
-64
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-65
-
-Aufgehoben gemäss RB vom 30. April 2002
-
-66
-
-Fassung gemäss RB vom 20. November 1989
-
-67
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-68
-
-Aufgehoben gemäss RB vom 27. Oktober 1998
-
-69
-
-SR 741.01
-
-70
-
-AGS 1975, 881, und AGS 1977, 149
+1.01.2009
