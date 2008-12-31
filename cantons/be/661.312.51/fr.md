@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.51"
 title: "Verordnung über die Unterhalts-, Betriebs- und Verwaltungskosten von Grundstücken"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109635/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20570"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ Ordonnance
 concernant la défalcation des frais d'entretien, d'exploitation et de
 gérance d'immeubles (OFI)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 34, 2e alinéa de la loi du 29 octobre 1944 sur les impôts directs de l'Etat et des communes
-[RSB 661.11] (LI), [Teneur du 19. 10. 1994]
+vu l'article 34, 2e alinéa de la loi du 29 octobre 1944 sur les impôts directs de l'Etat et des communes (LI)
+[RSB 661.11], [Teneur du 19. 10. 1994]
 sur proposition de la Direction des finances,
 arrête:
 I. Objet de la défalcation
-Article premier
+Art. 1
 Entretien
 1 Sont considérés comme frais d'entretien:
 
@@ -81,19 +81,14 @@ les frais de plans et de mensurations, droits de mutation et droits perçus pour
 gages, honoraires de notaires, frais de constitution d'hypothèques, courtages et autres frais liés à
 l'achat ou à la vente d'immeubles.
 
-3 Seule la moitié des frais visés à l'article 1, lettres a à f est déductible durant les cinq premières années
-
-suivant l'acquisition d'un immeuble dont l'entretien a été négligé. La déduction entière est admise en cas
-d'acquisition à titre gratuit selon l'article 131 LI [RSB 661.11] et d'acquisition par l'un des époux selon
-l'article 134, lettre b LI [RSB 661.11] si elle l'était également pour le ou la propriétaire précédente. [Introduit
-le 18. 10. 2000]
+3 ... [Abrogé le 28. 1. 2009]
 
 Art. 2
-
 Exploitation
 1 Font partie des frais d'exploitation, pour autant que, lors de location, ils ne soient pas facturés à part aux
 
 locataires:
+
 a
 
 les primes annuelles d'assurances de choses (assurance immobilière, assurances contre le bris
@@ -177,12 +172,12 @@ En général
 
 de calcul et sont effectivement supportés par le propriétaire foncier, l'usufruitiér ou le bénéficiaire d'un droit
 d'habitation.
-
 2 Les frais d'entretien, d'exploitation et de gérance des immeubles affectés à l'agriculture par la personne
 
 contribuable elle-même sont en principe pris en considération dans les normes du rendement brut rectifié,
 lorsque le revenu agricole n'est pas justifié par une comptabilité; une déduction supplémentaire n'est
 admise que lorsque les frais dépassent durant la période d'évaluation les montants forfaitaires contenus
+
 dans les normes.
 Art. 5 [Teneur du 10. 10. 1990]
 Genres de déductions
@@ -211,11 +206,8 @@ de dix ans au début de la période de taxation.
 
 propriété par étages, il ne peut revendiquer de déduction forfaitaire pour les frais d'entretien, d'exploitation
 et de gérance. [Ancien alinéa 3]
-Art. 5a [Introduit le 19. 10. 1994]
-Mesures d'économie d'énergie
-Le taux de déduction pour les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux
-énergies renouvelables (art. 1er, 1er al., lit. f) se monte à 50 pour cent au cours des cinq premières années
-après l'acquisition de l'immeuble et, passé ce délai, à 100 pour cent.
+Art. 5a
+... [Abrogé le 28. 1. 2009]
 Art. 6 [Teneur du 17. 10. 2007]
 Rendement immobilier brut [Teneur du 17. 10. 2007]
 Le rendement immobilier brut est constitué par la valeur locative ou le loyer, sans les frais de chauffage et
@@ -237,11 +229,11 @@ Abrogation d'anciennes dispositions
 L'ordonnance des 28 septembre 1956/25 octobre 1972 concernant la défalcation des frais d'entretien,
 d'assurances de choses et de gérance d'immeubles, ainsi que de la taxe immobilière, en vue de la taxation
 des impôts directs de l'Etat et des communes, est abrogée.
-
 Art. 10
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1981.
 Berne, 12 novembre 1980
+
 Au nom du Conseil-exécutif,
 le président: Favre
 le vice-chancelier: Etter
@@ -272,3 +264,5 @@ ROB 94–110; en vigueur dès le 1. 1. 1995
 ROB 00–95; en vigueur dès le 1. 1. 2001
 17.10.2007 O
 ROB 07–110; en vigueur dès le 1. 1. 2008
+28.1.2009 O
+ROB 09–20; en vigueur dès le 1. 1. 2009
