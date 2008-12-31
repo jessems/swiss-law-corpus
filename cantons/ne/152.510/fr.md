@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2008-08-13"
-source: "https://www.lexfind.ch/tolv/60927/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/60929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur le statut de la fonction publique (LSt)
 
 Etat au
-13 août 2008
+er
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -694,9 +695,12 @@ L'article 12 est réservé.
 Suppression de
 poste
 
-Art. 44 1Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux
-rapports de service moyennant un avertissement écrit donné six mois à
-l'avance:
+Art. 4414) 1La décision par laquelle l'autorité de nomination supprime un poste
+n'est pas susceptible de recours.
+1bis
+
+Lorsqu'un poste est supprimé, l'autorité de nomination met fin aux rapports
+de service moyennant un avertissement écrit donné six mois à l'avance:
 a) pour la fin d'un semestre scolaire s'agissant des membres du personnel
 enseignant;
 b) pour la fin d'un mois dans les autres cas.
@@ -739,14 +743,18 @@ dépendent de sa volonté ou lorsque les exigences de la fonction ne sont pas
 remplies à satisfaction, le chef de service doit en avertir par écrit l'intéressé
 après l'avoir entendu et lui fixer un délai raisonnable pour s'améliorer. Il lui en
 suggère autant que possible certains moyens.
-2
 
-Faute d'amélioration constatée dans le délai imparti, le chef de service
-transmet le dossier à l'autorité de nomination avec ses observations.
+14)
+
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
 
 9
 
 152.510
+2
+
+Faute d'amélioration constatée dans le délai imparti, le chef de service
+transmet le dossier à l'autorité de nomination avec ses observations.
 3
 
 Il en informe par écrit l'intéressé en mentionnant les faits ou omissions qui lui
@@ -756,7 +764,7 @@ c) procédure
 Art. 47 Avant de prendre sa décision, l'autorité de nomination entend
 l'intéressé en lui indiquant les faits ou omissions qui lui sont reprochés, ainsi
 que les moyens de défense dont il dispose, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197914), en
+procédure et la juridiction administratives (LPJA), du 27 juin 197915), en
 particulier son droit de consulter le dossier et de se faire assister d'un
 mandataire.
 
@@ -798,7 +806,7 @@ résultant d'une
 incompatibilité de
 fonction
 
-Art. 49a15) 1En cas d'incompatibilité de fonction avec la qualité de député-e
+Art. 49a16) 1En cas d'incompatibilité de fonction avec la qualité de député-e
 ou de député-e suppléant-e du Grand Conseil, le ou la titulaire de fonction
 publique est réputé-e démissionnaire de facto de son poste.
 2
@@ -819,13 +827,9 @@ Prescription
 Art. 50 1L'autorité ne peut prendre une décision au sens de l'article 48 plus
 d'une année après avoir reçu le dossier du chef de service et en tous les cas
 plus de cinq ans après que les faits se sont produits.
-2
 
-Si ces faits sont punissables pénalement, l'autorité peut statuer tant que la
-prescription de l'action pénale n'est pas acquise.
-
-14)
 15)
+16)
 
 10
 
@@ -833,6 +837,10 @@ RSN 152.130
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
 
 152.510
+2
+
+Si ces faits sont punissables pénalement, l'autorité peut statuer tant que la
+prescription de l'action pénale n'est pas acquise.
 3
 
 Il ne peut plus être fait état des faits qui ont motivé un blâme ou un
@@ -900,18 +908,18 @@ pour la fonction.
 
 Le Conseil d'Etat fixe les règles d'évolution du traitement.
 
+11
+
+152.510
 Supplément
 extraordinaire
 
 Art. 54 Lorsqu'il s'agit de s'assurer la collaboration d'une personne
 particulièrement qualifiée ou de la retenir au service de l'Etat, le Conseil d'Etat
-
-11
-
-152.510
 peut accorder au personnel administratif un supplément temporaire ou définitif
 de traitement jusqu'à concurrence du montant fixé par le tableau annexé à la
 présente loi.
+
 Autres dispositions Art. 55
 
 Le Conseil d'Etat détermine:
@@ -958,7 +966,7 @@ par la législation cantonale sur les allocations familiales.
 Allocation
 complémentaire
 
-Art. 58 1Les titulaires de fonctions publiques qui assument une obligation
+Art. 5817) 1Les titulaires de fonctions publiques qui assument une obligation
 légale d'entretien pour leurs enfants ont droit à une allocation complémentaire
 par enfant dont le montant est fixé par le Conseil d'Etat.
 2
@@ -969,7 +977,6 @@ Ce montant est réexaminé périodiquement.
 
 Chaque enfant
 complémentaire.
-4
 
 ne
 
@@ -987,19 +994,24 @@ seule
 
 allocation
 
+4
+
 L'allocation complémentaire est proportionnelle au temps de travail effectué
 par le titulaire de fonction publique concerné et est versée au prorata des jours
-de travail lorsque le début ou la cessation d'activité intervient au cours d'un
-mois.
+17)
 
 12
 
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
+2009
+
 152.510
+de travail lorsque le début ou la cessation d'activité intervient au cours d'un
+mois.
 5
 
-L'article 14 de la loi sur les allocations familiales, du 25 juin 198616), s'applique
-par analogie.
-
+L'article 3, alinéa 1, de la loi fédérale sur les allocations familiales (LAFam),
+du 24 mars 200618), est applicable par analogie.
 6
 
 L'allocation n'est pas versée aux maîtres de l'Ecole d'ingénieurs ETS, des
@@ -1047,26 +1059,25 @@ professionnelle
 Art. 62 Les titulaires de fonctions publiques sont assurés contre les
 conséquences économiques de la retraite, du décès et de l'invalidité
 conformément à la loi concernant la Caisse de pensions de l'Etat de Neuchâtel
-(LCP), du 19 mars 199017).
+(LCP), du 19 mars 199019).
 
 Accidents
 
 Art. 63 1Les titulaires de fonctions publiques sont assurés contre les
 accidents professionnels et non professionnels et contre les maladies
 professionnelles conformément aux prescriptions de la loi fédérale sur
-l'assurance-accidents (LAA), du 20 mars 198118).
+l'assurance-accidents (LAA), du 20 mars 198120).
 2
 
 Les primes de l'assurance contre les accidents non professionnels sont à leur
 charge.
-
-16)
-
-RSN 822.10; actuellement L du 24 mars 1997
-RSN 152.551
 18)
+
+RS 836.2
+RSN 152.551
+20)
 RS 832.20
-17)
+19)
 
 13
 
@@ -1086,7 +1097,7 @@ Art. 65 Les frais de remplacement des directeurs et du personnel enseignant
 des établissements d'enseignement public en cas de maladie, d'accident ou de
 maternité sont couverts en principe par la caisse régie par la loi sur la Caisse
 cantonale de remplacement du personnel des établissements d'enseignement
-public, du 2 octobre 196819).
+public, du 2 octobre 196821).
 
 CHAPITRE 5
 Pension de retraite
@@ -1140,7 +1151,7 @@ retraite intervient plus tôt.
 Dans ce dernier cas, le surplus de dépense qui en résulte pour la Caisse de
 pensions est financé par l'Etat.
 
-19)
+21)
 
 14
 
@@ -1210,7 +1221,7 @@ Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra êtr
 partagé avec le père pour autant que la mère y consente.
 d) parental
 
-Art. 74a20) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
+Art. 74a22) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
 la chef-fe de service un congé parental non payé d’une durée maximale de
 trois mois.
 2
@@ -1219,7 +1230,7 @@ D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
 publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
 son congé parental.
 
-20)
+22)
 
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
 
@@ -1228,12 +1239,12 @@ Introduit par L du 19 février 2008 (FO 2008 N° 16)
 152.510
 e) d'adoption
 
-Art. 7521) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
+Art. 7523) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
 congé de quatre mois avec maintien du traitement est accordé à la mère ou au
 père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
 cas échéant, être partagé entre les conjoints.
 
-f) sabbatique pour Art. 75a22) 1Après cinq années d'activité ininterrompue, les membres de la
+f) sabbatique pour Art. 75a24) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de
 direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
@@ -1260,7 +1271,7 @@ réglementaire.
 Temps consacré à
 l'allaitement
 
-Art. 75b23) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+Art. 75b25) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
@@ -1270,7 +1281,7 @@ Conséquences
 d’un congé longue
 durée
 
-Art. 75c24) Les mesures nécessaires pour pallier les conséquences du congé
+Art. 75c26) Les mesures nécessaires pour pallier les conséquences du congé
 non payé dans le domaine des assurances sociales et de la prévoyance
 professionnelle incombent au ou à la titulaire de fonction publique, qui en
 assume également les coûts.
@@ -1301,16 +1312,16 @@ après avoir sollicité les avis prévus par cette dernière.
 Il peut déléguer une partie de ses attributions et permettre d'en faire de même
 aux autres autorités chargées de l'application de la présente loi.
 
-21)
+23)
 
 Teneur selon L du 19 février 2008 (FO 2008 N° 16)
 Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006 et
 modifié par L du 19 février 2008 (FO 2008 N° 16)
-23)
+25)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-24)
+26)
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
-22)
+24)
 
 16
 
@@ -1375,33 +1386,37 @@ d'une autre autorité.
 
 Recours
 
-Art. 82 1Toute décision prise en vertu de la présente loi par une autorité
+Art. 8227) 1Toute décision prise en vertu de la présente loi par une autorité
 subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
 puis au Tribunal administratif conformément à la loi sur la procédure et la
 juridiction administratives, du 27 juin 1979, et à la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 22 mars 198325).
+Conseil d'Etat et de l'administration cantonale, du 22 mars 198328).
 2
 
-En dérogation à l'alinéa précédent, les décisions concernant la marche du
-service rendues au sens de l'article 80 de la présente loi peuvent faire l'objet
-de recours successifs jusqu'au Conseil d'Etat.
+Les recours contre les décisions concernant la marche du service rendues au
+sens de l'article 80 n'ont pas d'effet suspensif.
 3
 
-Les décisions du Conseil d'Etat relatives à la retraite anticipée (art. 41), au
-renvoi pour justes motifs ou raisons graves (art. 45) et à la suspension
-provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal administratif.
-25)
+Les décisions du Conseil d'Etat relatives à la retraite anticipée (art. 41), à la
+fin des rapports de service suite à une suppression de poste (art. 44), au
+renvoi pour justes motifs ou raisons graves (art. 45), au blâme et au
+déplacement dans un autre poste ou une autre fonction (art. 48) et à la
+27)
+28)
 
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
 RSN 152.100
 
 17
 
 152.510
+suspension provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal
+administratif.
 Procédure
 
 Art. 83 Sous réserve des dispositions particulières de la présente loi, la loi
-sur la procédure et la juridiction administratives, du 27 juin 197926), est
+sur la procédure et la juridiction administratives, du 27 juin 197929), est
 applicable.
 
 TITRE IV
@@ -1448,7 +1463,7 @@ retraite:
 professions
 pénibles
 
-Art. 8727) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
+Art. 8730) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
 la charge de la Caisse de pensions de l'Etat jusqu'au 31 décembre 2006
 conformément à l'article 118 de la loi sur la Caisse de pensions de l'Etat de
 Neuchâtel.
@@ -1457,34 +1472,32 @@ Dispositions
 modifiées
 
 Art. 88 Les articles 28, alinéa 2, et 31, lettre d, de la loi sur la procédure et la
-juridiction administratives, du 27 juin 197928), sont abrogés et remplacés par
+juridiction administratives, du 27 juin 197931), sont abrogés et remplacés par
 les dispositions suivantes:
-Art. 2829)
-Art. 3130)
+Art. 2832)
+Art. 3133)
 
-Abrogation du droit Art. 89
-antérieur
-
-La loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198131), est abrogée.
-
-26)
+29)
 
 RSN 152.130
 Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-28)
+31)
 RSN 152.130
-29)
+32)
+Texte inséré dans ladite loi
+33)
 Texte inséré dans ladite loi
 30)
-Texte inséré dans ladite loi
-31)
-RLN VII 984
-27)
 
 18
 
 152.510
+Abrogation du droit Art. 89
+antérieur
+
+La loi concernant le statut général du personnel relevant du budget de
+l'Etat, du 4 février 198134), est abrogée.
+
 Référendum
 
 Art. 90 La présente loi est soumise au référendum facultatif.
@@ -1507,6 +1520,10 @@ articles 27, 49 à 68a, 75 à 78, 104b et 104f, alinéa 2.
 Par arrêté du 18 décembre 1996, le Conseil d'Etat a fixé au 1er janvier 1997
 l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 
+34)
+
+RLN VII 984
+
 19
 
 152.510
@@ -1518,7 +1535,7 @@ Traitements annuels de base au 1er janvier 2001
 (en francs, indice des prix à la consommation de référence 101,1, de
 novembre 2000, selon base 100 de mai 2000).
 1. Conseillère ou conseiller d'Etat ........................
-2.32)
+2.35)
 3. Fonctionnaires ...............................................
 4. Membres d'une direction d'école .....................
 5. Personnel enseignant ......................................
@@ -1540,24 +1557,24 @@ définis ci-devant, sont augmentés de 3% hors indexation pour le calcul
 des traitements versés dès le 1er janvier 2003.
 9. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,33% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200733).
+calcul des traitements versés dès le 1er janvier 200736).
 10.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,66% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200834).
+calcul des traitements versés dès le 1er janvier 200837).
 11.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 4% hors indexation pour le calcul
-des traitements versés dès le 1er janvier 200935).
+des traitements versés dès le 1er janvier 200938).
 
-32)
+35)
 
 Abrogé par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
 Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 7 décembre 2005 (FO 2005 N°
 96) et L du 5 décembre 2006 (FO 2006 N° 95)
-34)
+37)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-35)
+38)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-33)
+36)
 
 20
 
