@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "711.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/84937/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf"
 ---
@@ -462,11 +462,10 @@ Sie haben Untersuchungen in und um die Anlagen zu dulden.
 Das zuständige Departement gibt Kontrollausweise ab.
 1
 
-§ 35
+§ 35 7
 
 6. Ersatzvornahme
 
-1
 Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie
 durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen
 Zivilgesetzbuch.
@@ -478,8 +477,8 @@ die säumige Gemeinde.
 3
 Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement
 kann die betroffene Gemeinde nach den Vorschriften der Verordnung über die
-Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben. Dieser
-entscheidet endgültig.
+Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben.
+1
 
 VI. Straf-, Übergangs- und Schlussbestimmungen
 § 36
@@ -528,7 +527,7 @@ widersprechen, vor.
 3. Aufhebung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung
-zum Bundesgesetz über den Umweltschutz vom 18. September 19857 aufgehoben.
+zum Bundesgesetz über den Umweltschutz vom 18. September 19858 aufgehoben.
 § 40
 
 4. Inkrafttreten
@@ -539,12 +538,13 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund8 den
-Zeitpunkt des Inkrafttretens.9
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bund9 den
+Zeitpunkt des Inkrafttretens.10
 
 1
-
-GS 19-603 mit Änderung vom 19. September 2007 (PBG, GS 21-146b).
+GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b) und vom 24.
+Oktober 2007 (VRP, GS 21-148h).
+2
 SR 814.01.
 3
 SRSZ 100.000.
@@ -555,14 +555,16 @@ Abs. 1 in der Fassung vom 19. September 2007.
 6
 SRSZ 210.100.
 7
-GS 17-707.
+Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
 8
+GS 17-707.
+9
 Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September
 2000 genehmigt
-9
-1. Januar 2001 (Abl 2000 1900). Änderung vom 19. September 2007 ist am 1. Juli 2008
-(Abl 2008 1314) in Kraft getreten.
-2
+10
+1. Januar 2001 (Abl 2000 1900). Inkrafttreten der Änderungen: vom 19. September 2007
+am 1. Juli 2008 (Abl 2008 1314) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008
+2697).
 
 SRSZ 1.2.2009
 
