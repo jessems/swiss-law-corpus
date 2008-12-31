@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte vom 4. November 1998"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20060701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfahrensordnung
 des Europäischen Gerichtshofs für Menschenrechte2
-vom 4. November 1998 (Stand am 3. Oktober 2006)
+vom 4. November 1998 (Stand am 1. Januar 2009)
 
 Der Europäische Gerichtshof für Menschenrechte,
 gestützt auf die Konvention vom 4. November 19503 zum Schutz der Menschenrechte und Grundfreiheiten und deren Protokolle4,
@@ -35,8 +35,7 @@ b)
 
 c)
 
-«Grosse Kammer» die Grosse Kammer mit siebzehn Richtern, die nach
-Artikel 27 Absatz 1 der Konvention gebildet wird;
+«Grosse Kammer» die Grosse Kammer mit siebzehn Richtern, die nach Artikel 27 Absatz 1 der Konvention gebildet wird;
 
 d)
 
@@ -64,8 +63,10 @@ Der Originaltext findet sich unter der gleichen Nummer in der französischen Aus
 dieser Sammlung.
 2
 Neue Fassung unter Berücksichtigung der Änd. vom 8. Dez. 2000, 17. Juni und
-18. Juli 2002, 7. Juli 2003, 13. Dez. 2004 und vom 4. Juli und 7. Nov. 2005. Die Anlagen
-werden in der AS nicht veröffentlicht. Ihre französischen Texte können auf der InternetSeite des Gerichtshofs: www.echr.coe.int eingesehen.
+8. Juli 2002, 7. Juli 2003, 13. Dez. 2004, 4. Juli und 7. Nov. 2005, 29. Mai 2006,
+14. Mai, 11. Dez. 2007, 22. Sept. und 1. Dez. 2008 (AS 2009 2605). Die Anlagen werden
+in der AS nicht veröffentlicht. Ihre französischen Texte können auf der Internet-Seite des
+Gerichtshofs: www.echr.coe.int eingesehen.
 3
 SR 0.101
 4
@@ -85,8 +86,7 @@ der Grossen Kammer oder einer Kammer benannt wird;
 
 i)
 
-«Richter» die Richter, die von der Parlamentarischen Versammlung des
-Europarats gewählt werden, und die Richter ad hoc;
+«Richter» die Richter, die von der Parlamentarischen Versammlung des Europarats gewählt werden, und die Richter ad hoc;
 
 j)
 
@@ -126,10 +126,9 @@ oder an einer mündlichen Verhandlung teilzunehmen;
 p)
 
 «mündliche Verhandlung» und «mündliche Verhandlungen» die mündlichen
-Verfahren, welche die Zulässigkeit und/oder die Begründetheit einer
-Beschwerde zum Gegenstand haben oder in Zusammenhang mit einem
-Antrag auf Wiederaufnahme des Verfahrens, auf Auslegung eines Urteils
-oder auf Erstattung eines Gutachtens durchgeführt werden;
+Verfahren, welche die Zulässigkeit und/oder die Begründetheit einer Beschwerde zum Gegenstand haben oder in Zusammenhang mit einem Antrag
+auf Wiederaufnahme des Verfahrens, auf Auslegung eines Urteils oder auf
+Erstattung eines Gutachtens durchgeführt werden;
 
 q)
 
@@ -271,15 +270,12 @@ Art. 9a
 Rolle des Präsidiums
 
 (1) a) Der Gerichtshof hat ein Präsidium, bestehend aus dem Präsidenten und den
-Vizepräsidenten des Gerichtshofs sowie den Sektionspräsidenten. Ist ein
-Vizepräsident oder ein Sektionspräsident verhindert, an einer Sitzung des
-Präsidiums teilzunehmen, so wird er durch den Vizepräsidenten der Sektion
+Vizepräsidenten des Gerichtshofs sowie den Sektionspräsidenten. Ist ein Vizepräsident oder ein Sektionspräsident verhindert, an einer Sitzung des Präsidiums teilzunehmen, so wird er durch den Vizepräsidenten der Sektion
 vertreten, andernfalls durch das Mitglied der Sektion, das ihm in der Rangordnung nach Artikel 5 unmittelbar folgt.
 b)
 
 Das Präsidium kann jedes andere Mitglied des Gerichtshofs oder jede andere
-Person, deren Anwesenheit es für erforderlich hält, zu seinen Sitzungen
-laden.
+Person, deren Anwesenheit es für erforderlich hält, zu seinen Sitzungen laden.
 
 (2) Das Präsidium wird vom Kanzler und von den Stellvertretenden Kanzlern
 unterstützt.
@@ -418,9 +414,7 @@ Sitz des Gerichtshofs
 (1) Der Gerichtshof hat seinen Sitz in Strassburg, dem Sitz des Europarats. Der
 Gerichtshof kann jedoch, wenn er es für zweckmässig hält, seine Tätigkeit an einem
 anderen Ort im Hoheitsgebiet der Mitgliedstaaten des Europarats ausüben.
-(2) Der Gerichtshof kann in jedem Stadium der Prüfung einer Beschwerde
-beschliessen, dass es notwendig ist, selbst oder durch eines oder mehrere seiner
-Mitglieder an einem anderen Ort eine Untersuchung vorzunehmen oder jede andere
+(2) Der Gerichtshof kann in jedem Stadium der Prüfung einer Beschwerde beschliessen, dass es notwendig ist, selbst oder durch eines oder mehrere seiner Mitglieder an einem anderen Ort eine Untersuchung vorzunehmen oder jede andere
 Aufgabe zu erledigen.
 Art. 20
 
@@ -446,8 +440,8 @@ Art. 21
 
 Andere Sitzungen des Gerichtshofs
 
-(1) Die Grosse Kammer, die Kammern und die Komitees tagen ständig. Der
-Gerichtshof legt jedoch jedes Jahr auf Vorschlag seines Präsidenten Sitzungsperioden fest.
+(1) Die Grosse Kammer, die Kammern und die Komitees tagen ständig. Der Gerichtshof legt jedoch jedes Jahr auf Vorschlag seines Präsidenten Sitzungsperioden
+fest.
 (2) In dringenden Fällen kann der Präsident die Grosse Kammer und die Kammern
 auch ausserhalb dieser Sitzungsperioden einberufen.
 Art. 22
@@ -501,9 +495,8 @@ Zusammensetzung der Grossen Kammer
 
 (1) Die Grosse Kammer besteht aus 17 Richtern und mindestens drei Ersatzrichtern.
 (2) a) Der Grossen Kammer gehören der Präsident und die Vizepräsidenten des
-Gerichtshofs sowie die Sektionspräsidenten an. Ist ein Vizepräsident des
-Gerichtshofs oder ein Sektionspräsident an der Teilnahme an einer Sitzung
-der Grossen Kammer verhindert, so wird er durch den Vizepräsidenten der
+Gerichtshofs sowie die Sektionspräsidenten an. Ist ein Vizepräsident des Gerichtshofs oder ein Sektionspräsident an der Teilnahme an einer Sitzung der
+Grossen Kammer verhindert, so wird er durch den Vizepräsidenten der
 betreffenden Sektion vertreten.
 b)
 
@@ -525,8 +518,7 @@ verwiesen werden, gehört der Grossen Kammer kein Richter an, welcher der
 Kammer angehörte, die das Urteil in der der verwiesenen Rechtssache fällte,
 , mit Ausnahme des Präsidenten jener Kammer und des Richters, der ihr für
 die betroffene Vertragspartei angehörte, ebenso wenig ein Richter, welcher
-der oder den Kammern angehörte, die sich über die Zulässigkeit der
-Beschwerde aussprachen.
+der oder den Kammern angehörte, die sich über die Zulässigkeit der Beschwerde aussprachen.
 
 e)
 
@@ -555,13 +547,11 @@ Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 (5) a) Der Ausschuss von fünf Richtern der Grossen Kammer, der einen nach
 Artikel 43 der Konvention vorgelegten Antrag zu prüfen hat, besteht aus:
 – dem Präsidenten des Gerichtshofs; ist der Präsident des Gerichtshofs
-verhindert, so wird er durch den rangälteren Vizepräsidenten des
-Gerichtshofs vertreten;
+verhindert, so wird er durch den rangälteren Vizepräsidenten des Gerichtshofs vertreten;
 – zwei Sektionspräsidenten, die im Rotationsverfahren bestimmt werden;
 ist ein so bestimmter Sektionspräsident verhindert, so wird er durch den
 Vizepräsidenten der Sektion vertreten;
-– zwei Richtern, die im Rotationsverfahren aus dem Kreis der Richter
-bestimmt werden, die von den verbleibenden Sektionen zur Mitwirkung
+– zwei Richtern, die im Rotationsverfahren aus dem Kreis der Richter bestimmt werden, die von den verbleibenden Sektionen zur Mitwirkung
 im Ausschuss für sechs Monate gewählt wurden;
 – mindestens zwei Ersatzrichtern, die im Rotationsverfahren aus dem
 Kreis der Richter bestimmt werden, die von den Sektionen zur Mitwirkung im Ausschuss für sechs Monate gewählt wurden.
@@ -574,14 +564,12 @@ c)
 Ein Richter, der für eine von einem Antrag auf Verweisung betroffene Vertragspartei gewählt wurde oder Staatsangehöriger einer solchen ist, kann
 nicht Mitglied des Ausschusses sein, wenn der Ausschuss diesen Antrag
 prüft. Ein gewählter Richter, der von der betroffenen Vertragspartei nach
-Artikel 29 oder 30 benannt worden ist, ist von der Prüfung eines solchen
-Antrags ebenfalls ausgeschlossen.
+Artikel 29 oder 30 benannt worden ist, ist von der Prüfung eines solchen Antrags ebenfalls ausgeschlossen.
 
 d)
 
-Ist ein Mitglied des Ausschusses aus einem unter Buchstabe b oder c
-genannten Grund verhindert, so wird es durch einen Ersatzrichter vertreten,
-der im Rotationsverfahren aus dem Kreis der Richter bestimmt wird, die von
+Ist ein Mitglied des Ausschusses aus einem unter Buchstabe b oder c genannten Grund verhindert, so wird es durch einen Ersatzrichter vertreten, der
+im Rotationsverfahren aus dem Kreis der Richter bestimmt wird, die von
 den Sektionen zur Mitwirkung im Ausschuss für sechs Monate gewählt
 wurden.
 
@@ -592,8 +580,7 @@ Bildung der Sektionen
 (1) Die in Artikel 26 Buchstabe b der Konvention vorgesehenen Kammern (in
 dieser Verfahrensordnung als «Sektionen» bezeichnet) werden auf Vorschlag des
 Präsidenten vom Plenum gebildet, und zwar für drei Jahre, von der Wahl der in
-Artikel 8 dieser Verfahrensordnung genannten Inhaber der Präsidialämter an
-gerechnet. Es werden mindestens vier Sektionen gebildet.
+Artikel 8 dieser Verfahrensordnung genannten Inhaber der Präsidialämter an gerechnet. Es werden mindestens vier Sektionen gebildet.
 (2) Jeder Richter ist Mitglied einer Sektion. Die Zusammensetzung der Sektionen
 soll sowohl in geographischer Hinsicht als auch in Bezug auf die Vertretung der
 Geschlechter ausgewogen sein und den unterschiedlichen Rechtssystemen der
@@ -622,8 +609,7 @@ Der Kammer gehören vorbehaltlich des Absatzes 2 sowie des Artikels 28
 Absatz 4, letzter Satz, für jede Rechtssache der Sektionspräsident und der für
 eine betroffene Vertragspartei gewählte Richter an. Ist der Letztere nicht
 Mitglied der Sektion, der die Beschwerde nach Artikel 51 oder 52 dieser
-Verfahrensordnung zugeteilt wurde, so gehört er der Kammer nach Artikel 27 Absatz 2 der Konvention von Amts wegen an. Ist dieser Richter verhindert oder befangen, so findet Artikel 29 dieser Verfahrensordnung
-Anwendung.
+Verfahrensordnung zugeteilt wurde, so gehört er der Kammer nach Artikel 27 Absatz 2 der Konvention von Amts wegen an. Ist dieser Richter verhindert oder befangen, so findet Artikel 29 dieser Verfahrensordnung Anwendung.
 
 b)
 
@@ -670,8 +656,8 @@ Verhinderung, Ablehnung, Freistellung
 2) Ein Richter darf an der Prüfung einer Rechtssache nicht teilnehmen:
 a)
 
-wenn er an der Rechtssache ein persönliches Interesse hat, zum Beispiel
-wegen einer ehelichen, elterlichen oder sonstigen engen verwandtschaftlichen, persönlichen oder beruflichen Beziehung oder eines Unterordnungsverhältnisses zu einer der Parteien;
+wenn er an der Rechtssache ein persönliches Interesse hat, zum Beispiel wegen einer ehelichen, elterlichen oder sonstigen engen verwandtschaftlichen,
+persönlichen oder beruflichen Beziehung oder eines Unterordnungsverhältnisses zu einer der Parteien;
 
 b)
 
@@ -683,14 +669,11 @@ anderer Eigenschaft;
 c)
 
 wenn er als Richter ad hoc oder als ehemaliger gewählter Richter, der nach
-Artikel 26 Absatz 3 weiter tätig ist, eine politische oder administrative
-Tätigkeit oder eine mit seiner Unabhängigkeit und Unparteilichkeit unvereinbare berufliche Tätigkeit aufnimmt;
+Artikel 26 Absatz 3 weiter tätig ist, eine politische oder administrative Tätigkeit oder eine mit seiner Unabhängigkeit und Unparteilichkeit unvereinbare berufliche Tätigkeit aufnimmt;
 
 d)
 
-wenn er über die Medien, schriftlich, durch öffentliches Handeln oder in
-anderer Weise in der Öffentlichkeit Ansichten geäussert hat, die objektiv
-geeignet sind, seine Unparteilichkeit zu beeinträchtigen;
+wenn er über die Medien, schriftlich, durch öffentliches Handeln oder in anderer Weise in der Öffentlichkeit Ansichten geäussert hat, die objektiv geeignet sind, seine Unparteilichkeit zu beeinträchtigen;
 
 e)
 
@@ -701,14 +684,21 @@ Kammerpräsidenten mit; dieser stellt ihn von der Teilnahme an der Rechtssache f
 (4) Hat der betroffene Richter oder der Kammerpräsident Zweifel, ob einer der in
 Absatz 2 genannten Ablehnungsgründe vorliegt, so entscheidet die Kammer. Nach
 Anhörung des betroffenen Richters berät die Kammer und stimmt ab; dabei ist der
-betroffene Richter nicht anwesend. Für die Zwecke der Beratungen und der
-Abstimmung der Kammer über diese Frage wird er durch den ersten Ersatzrichter
-der Kammer vertreten. Dasselbe gilt, wenn der Richter der Kammer für eine betroffene Vertragspartei angehört. In diesem Fall wird vermutet, die betroffene Vertragspartei habe für die Mitwirkung in der Kammer an seiner Stelle nach Artikel 29
-Absatz 1 den ersten Ersatzrichter benannt.
+betroffene Richter nicht anwesend. Für die Zwecke der Beratungen und der Abstimmung der Kammer über diese Frage wird er durch den ersten Ersatzrichter der
+Kammer vertreten. Dasselbe gilt, wenn der Richter der Kammer für eine betroffene
+Vertragspartei angehört. In diesem Fall wird vermutet, die betroffene Vertragspartei
+habe für die Mitwirkung in der Kammer an seiner Stelle nach Artikel 29 Absatz 1
+den ersten Ersatzrichter benannt.
 (5) Die Absätze 1 bis 4 gelten auch für die Mitwirkung eines Richters in einem
 Komitee; in diesem Fall ist die nach Absatz 1 oder 3 vorgeschriebene Mitteilung an
 den Sektionspräsidenten zu richten.
+
+13
+
+0.101.2
 Art. 29
+
+Menschenrechte und Grundfreiheiten
 
 Richter ad hoc
 
@@ -716,12 +706,6 @@ Richter ad hoc
 befangen oder freigestellt ist oder wenn es einen solchen Richter nicht gibt,
 fordert der Kammerpräsident diese Partei auf, ihm binnen 30 Tagen mitzuteilen, ob sie entweder einen anderen gewählten Richter oder einen Richter
 ad hoc für die Mitwirkung als Richter an dem Verfahren benennen will; in
-13
-
-0.101.2
-
-Menschenrechte und Grundfreiheiten
-
 diesem Fall fordert er sie auf, gleichzeitig den Namen der Person anzugeben,
 die sie benennt.
 b)
@@ -738,27 +722,21 @@ zum Ablauf einer vom Kammerpräsidenten gewährten Fristerstreckung7, so gilt di
 als Verzicht auf dieses Benennungsrecht. Benennt die betroffene Vertragspartei
 zweimal als Richter ad hoc Personen, die nach Feststellung der Kammer die Voraussetzungen nach Absatz 1 Buchstabe c nicht erfüllen, so gilt dies ebenfalls als Verzicht auf das Benennungsrecht.
 (3) Der Kammerpräsident kann beschliessen, die betroffene Vertragspartei zu einer
-Benennung nach Absatz 1 Buchstabe a erst dann aufzufordern, wenn ihr die
-Beschwerde nach Artikel 54 Absatz 2 zur Kenntnis gebracht wird. In diesem Fall
-wird angenommen, die betroffene Vertragspartei habe, bis sie eine Benennung
-vornimmt, an Stelle des gewählten Richters den ersten Ersatzrichter benannt.
-(4) Zu Beginn der ersten Sitzung in der betreffenden Rechtssache nach seiner
-Benennung leistet der Richter ad hoc den Eid oder gibt die feierliche Erklärung ab,
-die in Artikel 3 vorgesehen sind. Hierüber wird ein Protokoll aufgenommen.
+Benennung nach Absatz 1 Buchstabe a erst dann aufzufordern, wenn ihr die Beschwerde nach Artikel 54 Absatz 2 zur Kenntnis gebracht wird. In diesem Fall wird
+angenommen, die betroffene Vertragspartei habe, bis sie eine Benennung vornimmt,
+an Stelle des gewählten Richters den ersten Ersatzrichter benannt.
+(4) Zu Beginn der ersten Sitzung in der betreffenden Rechtssache nach seiner Benennung leistet der Richter ad hoc den Eid oder gibt die feierliche Erklärung ab, die
+in Artikel 3 vorgesehen sind. Hierüber wird ein Protokoll aufgenommen.
 (5) Richter ad hoc müssen sich zur Verfügung des Gerichtshofs halten und vorbehaltlich des Artikels 26 Absatz 2 an den Sitzungen der Kammer teilnehmen.
 Art. 30
 
 Interessengemeinschaft
 
-(1) Haben zwei oder mehr beschwerdeführende oder beschwerdegegnerische Vertragsparteien ein gemeinsames Interesse, so kann der Kammerpräsident sie auffordern, sich untereinander über die Benennung nur eines der für sie gewählten Richter
-als Richter der Interessengemeinschaft zu verständigen; dieser wird von Amts
-wegen zum Kammermitglied berufen. Kommt eine Einigung nicht zustande, so
-bestimmt der Präsident den Richter der Interessengemeinschaft aus der Zahl der von
-diesen Parteien vorgeschlagenen Richter durch das Los.
-(2) Der Kammerpräsident kann beschliessen, die betroffenen Vertragsparteien zu
-einer Benennung nach Absatz 1 erst dann aufzufordern, wenn die Beschwerde den
-beschwerdegegnerischen Vertragsparteien nach Artikel 54 Absatz 2 zur Kenntnis
-gebracht worden ist.
+(1) Haben zwei oder mehr beschwerdeführende oder beschwerdegegnerische Vertragsparteien ein gemeinsames Interesse, so kann der Kammerpräsident sie auffordern, sich untereinander über die Benennung nur eines der für sie gewählten
+Richter als Richter der Interessengemeinschaft zu verständigen; dieser wird von
+Amts wegen zum Kammermitglied berufen. Kommt eine Einigung nicht zustande,
+so bestimmt der Präsident den Richter der Interessengemeinschaft aus der Zahl der
+von diesen Parteien vorgeschlagenen Richter durch das Los.
 
 7
 
@@ -770,6 +748,10 @@ Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
 0.101.2
 
+(2) Der Kammerpräsident kann beschliessen, die betroffenen Vertragsparteien zu
+einer Benennung nach Absatz 1 erst dann aufzufordern, wenn die Beschwerde den
+beschwerdegegnerischen Vertragsparteien nach Artikel 54 Absatz 2 zur Kenntnis
+gebracht worden ist.
 (3) Besteht Streit über das Vorliegen einer Interessengemeinschaft oder über eine
 damit zusammenhängende Frage, so entscheidet die Kammer, nötigenfalls nach
 Einholung schriftlicher Stellungnahmen der betroffenen Vertragsparteien.
@@ -801,23 +783,23 @@ Rahmen von Verhandlungen über eine gütliche Einigung nach Artikel 62 vorgelegt
 werden, sind der Öffentlichkeit nach den vom Kanzler bestimmten Regelungen
 zugänglich, soweit nicht der Kammerpräsident aus den in Absatz 2 genannten Gründen anders entscheidet, sei es von Amts wegen, sei es auf Antrag einer Partei oder
 einer anderen betroffenen Person.
-(2) Der Zugang der Öffentlichkeit zu Unterlagen oder Teilen davon kann eingeschränkt werden, wenn dies im Interesse der Moral, der öffentlichen Ordnung
-oder der nationalen Sicherheit in einer demokratischen Gesellschaft liegt, wenn die
-Interessen von Jugendlichen oder der Schutz des Privatlebens der Parteien es verlangen oder – soweit der Kammerpräsident es für unbedingt erforderlich hält – wenn
-unter besonderen Umständen die Öffentlichkeit von Unterlagen die Interessen der
-Rechtspflege beeinträchtigen würde.
+(2) Der Zugang der Öffentlichkeit zu Unterlagen oder Teilen davon kann eingeschränkt werden, wenn dies im Interesse der Moral, der öffentlichen Ordnung oder
+der nationalen Sicherheit in einer demokratischen Gesellschaft liegt, wenn die Interessen von Jugendlichen oder der Schutz des Privatlebens der Parteien oder anderer
+betroffener Personen es verlangen oder – soweit der Kammerpräsident es für unbedingt erforderlich hält – wenn unter besonderen Umständen die Öffentlichkeit von
+Unterlagen die Interessen der Rechtspflege beeinträchtigen würde.
 (3) Anträge auf Vertraulichkeit nach Absatz 1 sind zu begründen; dabei ist anzugeben, ob sämtliche Unterlagen oder nur ein Teil davon der Öffentlichkeit nicht
 zugänglich sein sollen.
-(4) Entscheidungen und Urteile einer Kammer sind der Öffentlichkeit zugänglich.
-Der Gerichtshof macht der Öffentlichkeit in regelmässigen Abständen allgemeine
-Informationen über Entscheidungen zugänglich, die von den Komitees nach Artikel 53 Absatz 2 getroffen wurden.
 
 15
 
 0.101.2
-Art. 34
 
 Menschenrechte und Grundfreiheiten
+
+(4) Entscheidungen und Urteile einer Kammer sind der Öffentlichkeit zugänglich.
+Der Gerichtshof macht der Öffentlichkeit in regelmässigen Abständen allgemeine
+Informationen über Entscheidungen zugänglich, die von den Komitees nach Artikel 53 Absatz 2 getroffen wurden.
+Art. 34
 
 Gebrauch der Sprachen
 
@@ -825,10 +807,9 @@ Gebrauch der Sprachen
 (2) Wird eine Beschwerde nach Artikel 34 der Konvention erhoben, so erfolgen,
 solange diese Beschwerde noch keiner Vertragspartei nach dieser Verfahrensordnung zur Kenntnis gebracht worden ist, die Kommunikation mit dem Beschwerdeführer oder seinem Vertreter sowie die mündlichen und schriftlichen Stellungnahmen des Beschwerdeführers oder seines Vertreters, soweit nicht in einer der
 Amtssprachen des Gerichtshofs, in einer der Amtssprachen der Vertragsparteien.
-Wird nach Massgabe dieser Verfahrensordnung eine Vertragspartei über eine
-Beschwerde informiert oder eine Beschwerde ihr zur Kenntnis gebracht, so sind ihr
-die Beschwerde und alle beigefügten Unterlagen in der Sprache zu übermitteln, in
-der sie vom Beschwerdeführer bei der Kanzlei eingereicht wurden.
+Wird nach Massgabe dieser Verfahrensordnung eine Vertragspartei über eine Beschwerde informiert oder eine Beschwerde ihr zur Kenntnis gebracht, so sind ihr die
+Beschwerde und alle beigefügten Unterlagen in der Sprache zu übermitteln, in der
+sie vom Beschwerdeführer bei der Kanzlei eingereicht wurden.
 (3) a) Die Kommunikation mit dem Beschwerdeführer oder seinem Vertreter
 sowie die mündlichen und schriftlichen Stellungnahmen des Beschwerdeführers oder seines Vertreters in Bezug auf eine mündliche Verhandlung
 oder nachdem einer Vertragspartei die Beschwerde zur Kenntnis gebracht
@@ -837,13 +818,14 @@ der Kammerpräsident den weiteren Gebrauch der Amtssprache einer Vertragspartei 
 b)
 
 Wird diese Erlaubnis erteilt, so trifft der Kanzler die notwendigen Vorkehrungen dafür, dass die mündlichen und schriftlichen Stellungnahmen des
-Beschwerdeführers ganz oder teilweise ins Englische oder Französische
-gedolmetscht beziehungsweise übersetzt werden, soweit dies nach Auffassung des Kammerpräsidenten im Interesse einer ordnungsgemässen Durchführung des Verfahrens ist.
+Beschwerdeführers ganz oder teilweise ins Englische oder Französische gedolmetscht beziehungsweise übersetzt werden, soweit dies nach Auffassung
+des Kammerpräsidenten im Interesse einer ordnungsgemässen Durchführung
+des Verfahrens ist.
 
 c)
 
-Ausnahmsweise kann der Kammerpräsident die Erteilung der Erlaubnis
-davon abhängig machen, dass der Beschwerdeführer die dadurch entstehenden Kosten ganz oder teilweise trägt.
+Ausnahmsweise kann der Kammerpräsident die Erteilung der Erlaubnis davon abhängig machen, dass der Beschwerdeführer die dadurch entstehenden
+Kosten ganz oder teilweise trägt.
 
 d)
 
@@ -857,33 +839,27 @@ ist, sowie die mündlichen und schriftlichen Stellungnahmen einer solchen
 Vertragspartei erfolgen in einer der Amtssprachen des Gerichtshofs. Der
 Kammerpräsident kann der betreffenden Vertragspartei den Gebrauch einer
 ihrer Amtssprachen für mündliche und schriftliche Stellungnahmen erlauben.
-b)
-
 16
-
-Wird diese Erlaubnis erteilt, so hat die ersuchende Vertragspartei:
-i) innerhalb einer vom Kammerpräsidenten zu bestimmenden Frist eine
-Übersetzung ihrer schriftlichen Stellungnahmen in einer der Amtssprachen des Gerichtshofs einzureichen. Reicht diese Vertragspartei inner-
 
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
-ii)
-
 0.101.2
 
-halb dieser Frist die Übersetzung nicht ein, so kann der Kanzler auf
+b)
+
+Wird diese Erlaubnis erteilt, so hat die ersuchende Vertragspartei:
+i) innerhalb einer vom Kammerpräsidenten zu bestimmenden Frist eine
+Übersetzung ihrer schriftlichen Stellungnahmen in einer der Amtssprachen des Gerichtshofs einzureichen. Reicht diese Vertragspartei innerhalb dieser Frist die Übersetzung nicht ein, so kann der Kanzler auf
 Kosten der ersuchenden Vertragspartei die notwendigen Vorkehrungen
 für diese Übersetzung treffen;
-die Kosten für das Dolmetschen ihrer mündlichen Stellungnahmen ins
+ii) die Kosten für das Dolmetschen ihrer mündlichen Stellungnahmen ins
 Englische oder Französische zu tragen. Der Kanzler ist dafür verantwortlich, die notwendigen Vorkehrungen für das Dolmetschen zu treffen.
 
 c)
 
 Der Kammerpräsident kann anordnen, dass eine Vertragspartei, die in der
 Rechtssache Partei ist, innerhalb einer bestimmten Frist eine englische oder
-französische Übersetzung oder Zusammenfassung aller oder bestimmter
-Anlagen zu ihren schriftlichen Stellungnahmen oder anderer einschlägiger
-Unterlagen oder von Auszügen daraus vorzulegen hat.
+französische Übersetzung oder Zusammenfassung aller oder bestimmter Anlagen zu ihren schriftlichen Stellungnahmen oder anderer einschlägiger Unterlagen oder von Auszügen daraus vorzulegen hat.
 
 d)
 
@@ -906,12 +882,9 @@ Vertretung der Beschwerdeführer
 
 (1) Die in Artikel 34 der Konvention genannten natürlichen Personen, nichtstaatlichen Organisationen und Personengruppen können eine Beschwerde zunächst
 selbst oder durch einen Vertreter einreichen.
-(2) Sobald der beschwerdegegnerischen Vertragspartei die Beschwerde nach Artikel 54 Absatz 2 Buchstabe b zugestellt ist, muss der Beschwerdeführer nach
-Absatz 4 vertreten sein, wenn der Kammerpräsident nichts anderes bestimmt.
-(3) Auf diese Weise muss der Beschwerdeführer in jeder von der Kammer
-beschlossenen mündlichen Verhandlung vertreten sein, wenn der Kammerpräsident
-ihm nicht ausnahmsweise erlaubt, seine Interessen selbst zu vertreten, falls erforderlich mit Unterstützung eines Rechtsbeistands oder einer anderen zugelassenen Person.
-(4) a) Der nach den Absätzen 2 und 3 im Namen des Beschwerdeführers handelnde Vertreter muss ein in einer Vertragspartei zugelassener Rechtsbeistand
+(2) Sobald der beschwerdegegnerischen Vertragspartei die Beschwerde nach Artikel 54 Absatz 2 Buchstabe b zugestellt ist, muss der Beschwerdeführer nach Absatz 4 vertreten sein, wenn der Kammerpräsident nichts anderes bestimmt.
+(3) Auf diese Weise muss der Beschwerdeführer in jeder von der Kammer beschlossenen mündlichen Verhandlung vertreten sein, wenn der Kammerpräsident
+ihm nicht ausnahmsweise erlaubt, seine Interessen selbst zu vertreten, falls erforder-
 
 17
 
@@ -919,8 +892,9 @@ ihm nicht ausnahmsweise erlaubt, seine Interessen selbst zu vertreten, falls erf
 
 Menschenrechte und Grundfreiheiten
 
-mit Wohnsitz im Hoheitsgebiet einer Vertragspartei sein oder aber eine
-andere Person, die der Kammerpräsident zulässt.
+lich mit Unterstützung eines Rechtsbeistands oder einer anderen zugelassenen Person.
+(4) a) Der nach den Absätzen 2 und 3 im Namen des Beschwerdeführers handelnde Vertreter muss ein in einer Vertragspartei zugelassener Rechtsbeistand
+mit Wohnsitz im Hoheitsgebiet einer Vertragspartei sein oder aber eine andere Person, die der Kammerpräsident zulässt.
 b)
 
 Unter aussergewöhnlichen Umständen kann der Kammerpräsident, wenn er
@@ -937,8 +911,7 @@ b)
 
 Art. 37
 
-Verfügt der Betreffende nicht über hinreichende Kenntnisse, um sich in
-einer der Amtssprachen des Gerichtshofs auszudrücken, so kann ihm der
+Verfügt der Betreffende nicht über hinreichende Kenntnisse, um sich in einer der Amtssprachen des Gerichtshofs auszudrücken, so kann ihm der
 Kammerpräsident nach Artikel 34 Absatz 3 den Gebrauch einer der Amtssprachen der Vertragsstaaten erlauben.
 Mitteilungen, Zustellungen, Ladungen
 
@@ -961,7 +934,6 @@ in die Verfahrensakten, wenn der Kammerpräsident nichts anderes bestimmt.
 (2) Für die Berechnung der in Absatz 1 genannten Frist ist das belegte Datum der
 Absendung des Schriftstücks oder, falls ein solches Datum fehlt, das Datum des
 Eingangs bei der Kanzlei massgebend.
-
 18
 
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
@@ -973,8 +945,7 @@ Art. 38a
 Prüfung von Verfahrensfragen
 
 Von der Kammer zu entscheidende Verfahrensfragen werden gleichzeitig mit der
-Prüfung der Rechtssache beraten, wenn der Kammerpräsident nichts anderes
-bestimmt.
+Prüfung der Rechtssache beraten, wenn der Kammerpräsident nichts anderes bestimmt.
 Art. 39
 
 Vorläufige Massnahmen
@@ -1012,8 +983,7 @@ Art. 43
 
 Streichung und Wiedereintragung im Register
 
-(1) Der Gerichtshof kann jederzeit während des Verfahrens entscheiden, eine
-Beschwerde nach Artikel 37 der Konvention in seinem Register zu streichen.
+(1) Der Gerichtshof kann jederzeit während des Verfahrens entscheiden, eine Beschwerde nach Artikel 37 der Konvention in seinem Register zu streichen.
 (2) Teilt eine beschwerdeführende Vertragspartei dem Kanzler ihre Absicht mit,
 ihre Beschwerde nicht weiterzuverfolgen, so kann die Kammer diese Beschwerde
 nach Artikel 37 der Konvention im Register streichen, wenn die andere betroffene
@@ -1040,40 +1010,39 @@ Art. 44
 
 Beteiligung Dritter
 
-(1) a) Wird eine nach Artikel 34 der Konvention erhobene Beschwerde der
-beschwerdegegnerischen Vertragspartei nach Artikel 54 Absatz 2 Buchstabe b zur Kenntnis gebracht, so übermittelt der Kanzler gleichzeitig eine
-Kopie der Beschwerde jeder anderen Vertragspartei, deren Staatsangehörigkeit ein Beschwerdeführer besitzt. Ebenso unterrichtet er diese Vertragsparteien über eine Entscheidung, in dieser Rechtssache eine mündliche Verhandlung durchzuführen.
+(1) a) Wird eine nach Artikel 34 der Konvention erhobene Beschwerde der beschwerdegegnerischen Vertragspartei nach Artikel 54 Absatz 2 Buchstabe b
+zur Kenntnis gebracht, so übermittelt der Kanzler gleichzeitig eine Kopie der
+Beschwerde jeder anderen Vertragspartei, deren Staatsangehörigkeit ein Beschwerdeführer besitzt. Ebenso unterrichtet er diese Vertragsparteien über
+eine Entscheidung, in dieser Rechtssache eine mündliche Verhandlung
+durchzuführen.
 b)
 
 Möchte eine Vertragspartei von ihrem Recht auf schriftliche Stellungnahme
 oder auf Teilnahme an mündlichen Verhandlungen nach Artikel 36 Absatz 1
 der Konvention Gebrauch machen, so hat sie dies dem Kanzler spätestens
 zwölf Wochen nach der Übermittlung oder Unterrichtung nach Buchstabe a
-schriftlich anzuzeigen. Der Kammerpräsident kann ausnahmsweise eine
-andere Frist bestimmen.
+schriftlich anzuzeigen. Der Kammerpräsident kann ausnahmsweise eine andere Frist bestimmen.
 
 (2) a) Ist eine Beschwerde der beschwerdegegnerischen Vertragspartei nach Artikel 51 Absatz 1 oder Artikel 54 Absatz 2 Buchstabe b zur Kenntnis gebracht
 worden, so kann der Kammerpräsident im Interesse der Rechtspflege, wie in
 Artikel 36 Absatz 2 der Konvention vorgesehen, jede Vertragspartei, die in
-dem Verfahren nicht Partei ist, oder jede betroffene Person, die nicht
-Beschwerdeführer ist, auffordern oder ermächtigen, schriftlich Stellung zu
+dem Verfahren nicht Partei ist, oder jede betroffene Person, die nicht Beschwerdeführer ist, auffordern oder ermächtigen, schriftlich Stellung zu
 nehmen oder, falls aussergewöhnliche Umstände vorliegen, an der mündlichen Verhandlung teilzunehmen.
 b)
 
-Anträge auf eine solche Ermächtigung müssen mit einer gebührenden
-Begründung versehen und spätestens zwölf Wochen, nachdem die
-Beschwerde der beschwerdegegnerischen Vertragspartei zur Kenntnis
-gebracht worden ist, schriftlich nach Artikel 34 Absatz 4 in einer der Amtssprachen eingereicht werden. Der Kammerpräsident kann ausnahmsweise
-eine andere Frist bestimmen.
+20
 
-(3) a) In Rechtssachen, die von der Grossen Kammer zu prüfen sind, beginnen die
-in den Absätzen 1 und 2 bestimmten Fristen mit der Zustellung der Ent20
+Anträge auf eine solche Ermächtigung müssen mit einer gebührenden Begründung versehen und spätestens zwölf Wochen, nachdem die Beschwerde
+der beschwerdegegnerischen Vertragspartei zur Kenntnis gebracht worden
+ist, schriftlich nach Artikel 34 Absatz 4 in einer der Amtssprachen eingereicht werden. Der Kammerpräsident kann ausnahmsweise eine andere Frist
+bestimmen.
 
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
 0.101.2
 
-scheidung der Kammer, die Rechtssache nach Artikel 72 Absatz 1 an die
+(3) a) In Rechtssachen, die von der Grossen Kammer zu prüfen sind, beginnen die
+in den Absätzen 1 und 2 bestimmten Fristen mit der Zustellung der Entscheidung der Kammer, die Rechtssache nach Artikel 72 Absatz 1 an die
 Grosse Kammer abzugeben, oder der Entscheidung des Ausschusses der
 Grossen Kammer nach Artikel 73 Absatz 2, den Antrag einer Partei auf
 Verweisung der Rechtssache an die Grosse Kammer anzunehmen, an die
@@ -1088,17 +1057,14 @@ werden.
 Bedingungen geknüpft. Werden diese Bedingungen nicht eingehalten, so kann der
 Präsident beschliessen, die Stellungnahmen nicht in die Verfahrensakten aufzunehmen oder die Teilnahme an der mündlichen Verhandlung zu beschränken, soweit er
 dies für angebracht hält.
-(5) Schriftliche Stellungnahmen nach diesem Artikel müssen nach Artikel 34
-Absatz 4 in einer der Amtssprachen abgefasst sein. Der Kanzler übermittelt die
-Stellungnahmen den Parteien; diese können unter Einhaltung der vom Kammerpräsidenten bestimmten Bedingungen, einschliesslich der Fristen, schriftlich oder
+(5) Schriftliche Stellungnahmen nach diesem Artikel müssen nach Artikel 34 Absatz 4 in einer der Amtssprachen abgefasst sein. Der Kanzler übermittelt die Stellungnahmen den Parteien; diese können unter Einhaltung der vom Kammerpräsidenten bestimmten Bedingungen, einschliesslich der Fristen, schriftlich oder
 gegebenenfalls in der mündlichen Verhandlung darauf erwidern.
 Art. 44a
 
 Pflicht zur Zusammenarbeit mit dem Gerichtshof
 
-Die Parteien sind verpflichtet, bei der Durchführung des Verfahrens mit dem
-Gerichtshof in vollem Umfang zusammenzuarbeiten und insbesondere alle Massnahmen, soweit sie in ihrer Macht stehen, zu treffen, die der Gerichtshof für eine
-geordnete Rechtspflege für erforderlich hält. Diese Verpflichtung gilt erforderlichenfalls auch für eine Vertragspartei, die in dem Verfahren nicht Partei ist.
+Die Parteien sind verpflichtet, bei der Durchführung des Verfahrens mit dem Gerichtshof in vollem Umfang zusammenzuarbeiten und insbesondere alle Massnahmen, soweit sie in ihrer Macht stehen, zu treffen, die der Gerichtshof für eine geordnete Rechtspflege für erforderlich hält. Diese Verpflichtung gilt erforderlichenfalls
+auch für eine Vertragspartei, die in dem Verfahren nicht Partei ist.
 Art. 44b
 
 Nichtbefolgung einer Anordnung des Gerichtshofs
@@ -1127,9 +1093,8 @@ Art. 44d
 
 Unangemessene Stellungnahmen einer Partei
 
-Gibt der Vertreter einer Partei missbräuchliche, leichtfertige, schikanöse, irreführende oder weitschweifige Stellungnahmen ab, so kann der Kammerpräsident
-unbeschadet des Artikels 35 Absatz 3 der Konvention diesen Vertreter von dem
-Verfahren ausschliessen, die Annahme der Stellungnahmen ganz oder teilweise verweigern oder eine andere ihm angebracht erscheinende Anordnung treffen.
+Gibt der Vertreter einer Partei missbräuchliche, leichtfertige, schikanöse, irreführende oder weitschweifige Stellungnahmen ab, so kann der Kammerpräsident unbeschadet des Artikels 35 Absatz 3 der Konvention diesen Vertreter von dem Verfahren ausschliessen, die Annahme der Stellungnahmen ganz oder teilweise verweigern
+oder eine andere ihm angebracht erscheinende Anordnung treffen.
 Art. 44e
 
 Nichtweiterverfolgung einer Beschwerde
@@ -1173,9 +1138,7 @@ eine Darstellung der behaupteten Verletzungen der Konvention mit Begründung;
 
 d)
 
-eine Darstellung betreffend die Erfüllung der Zulässigkeitskriterien nach
-Artikel 35 Absatz 1 der Konvention (Erschöpfung der innerstaatlichen
-Rechtsbehelfe8 und Einhaltung der Sechsmonatsfrist);
+eine Darstellung betreffend die Erfüllung der Zulässigkeitskriterien nach Artikel 35 Absatz 1 der Konvention (Erschöpfung der innerstaatlichen Rechtsbehelfe8 und Einhaltung der Sechsmonatsfrist);
 
 Liechtenstein, Österreich: Rechtsmittel
 
@@ -1199,8 +1162,7 @@ g)
 Art. 47
 
 Kopien aller einschlägigen Unterlagen, insbesondere der gerichtlichen oder
-sonstigen Entscheidungen, die sich auf den Gegenstand der Beschwerde
-beziehen.
+sonstigen Entscheidungen, die sich auf den Gegenstand der Beschwerde beziehen.
 Inhalt einer lndividualbeschwerde
 
 (1) Beschwerden nach Artikel 34 der Konvention sind unter Verwendung des von
@@ -1232,8 +1194,7 @@ Begründung;
 f)
 
 eine kurze Darstellung betreffend die Erfüllung der Zulässigkeitskriterien
-nach Artikel 35 Absatz 1 der Konvention durch den Beschwerdeführer
-(Erschöpfung der innerstaatlichen Rechtsbehelfe und Einhaltung der Sechsmonatsfrist);
+nach Artikel 35 Absatz 1 der Konvention durch den Beschwerdeführer (Erschöpfung der innerstaatlichen Rechtsbehelfe und Einhaltung der Sechsmonatsfrist);
 
 g)
 
@@ -1243,8 +1204,7 @@ beizufügen sind:
 h)
 
 Kopien aller einschlägigen Unterlagen, insbesondere der gerichtlichen oder
-sonstigen Entscheidungen, die sich auf den Gegenstand der Beschwerde
-beziehen.
+sonstigen Entscheidungen, die sich auf den Gegenstand der Beschwerde beziehen.
 
 (2) Der Beschwerdeführer hat ferner:
 a)
@@ -1265,15 +1225,15 @@ mitzuteilen, ob er seinen Fall einer anderen internationalen Untersuchungsoder B
 Menschenrechte und Grundfreiheiten
 
 (3) Ein Beschwerdeführer, der nicht wünscht, dass seine Identität offen gelegt wird,
-hat dies mitzuteilen und die Gründe darzulegen, die eine Abweichung von der
-gewöhnlichen Regel rechtfertigen, nach der das Verfahren vor dem Gerichtshof
-öffentlich ist. Der Kammerpräsident kann dem Beschwerdeführer in aussergewöhnlichen, gebührend begründeten Fällen gestatten, anonym zu bleiben.
+hat dies mitzuteilen und die Gründe darzulegen, die eine Abweichung von der gewöhnlichen Regel rechtfertigen, nach der das Verfahren vor dem Gerichtshof öffentlich ist. Der Kammerpräsident kann dem Beschwerdeführer erlauben, anonym zu
+bleiben, oder von Amts wegen Anonymität gewähren.
 (4) Die Nichteinhaltung der Verpflichtungen nach den Absätzen 1 und 2 kann dazu
 führen, dass die Beschwerde vom Gerichtshof nicht geprüft wird.
-(5) Als Datum der Beschwerdeerhebung ist in der Regel das Datum der ersten Mitteilung des Beschwerdeführers anzusehen, in welcher der Gegenstand der
-Beschwerde – sei es auch nur zusammenfassend – dargelegt wird. Der Gerichtshof
-kann jedoch entscheiden, dass ein anderes Datum gilt, wenn er dies für gerechtfertigt
-hält.
+(5) Für die Zwecke des Artikels 35 Absatz 1 der Konvention ist als Datum der
+Beschwerdeerhebung in der Regel das Datum der ersten Mitteilung des Beschwerdeführers anzusehen, in welcher der Gegenstand der Beschwerde – sei es auch nur
+zusammenfassend – dargelegt wird; Voraussetzung hierfür ist jedoch, dass innerhalb
+der vom Gerichtshof bestimmten Fristen ein ordnungsgemäss ausgefülltes Beschwerdeformular eingereicht worden ist. Der Gerichtshof kann jedoch entscheiden,
+dass ein anderes Datum gilt, wenn er dies für gerechtfertigt hält.
 (6) Der Beschwerdeführer hat den Gerichtshof über jede Änderung seiner Adresse
 und jeden für die Prüfung seiner Beschwerde erheblichen Umstand zu informieren.
 
@@ -1384,8 +1344,7 @@ Verfahren vor einem Komitee
 
 (1) Ist der für eine beschwerdegegnerische Vertragspartei gewählte Richter nicht
 Mitglied des Komitees, so kann er gebeten werden, an dessen Beratungen teilzunehmen.
-(2) Nach Artikel 28 der Konvention kann das Komitee durch einstimmigen
-Beschluss eine Beschwerde für unzulässig erklären oder im Register streichen, wenn
+(2) Nach Artikel 28 der Konvention kann das Komitee durch einstimmigen Beschluss eine Beschwerde für unzulässig erklären oder im Register streichen, wenn
 eine solche Entscheidung ohne weitere Prüfung getroffen werden kann. Die Entscheidung ist endgültig. Sie wird dem Beschwerdeführer brieflich zur Kenntnis
 gebracht.
 (3) Trifft das Komitee keine Entscheidung nach Absatz 2, so übermittelt es die
@@ -1397,6 +1356,9 @@ Verfahren vor einer Kammer
 
 (1) Die Kammer kann die Beschwerde sofort für unzulässig erklären oder im Register streichen.
 (2) Andernfalls kann die Kammer oder ihr Präsident:
+
+26
+
 a)
 
 die Parteien ersuchen, Auskünfte bezüglich des Sachverhalts zu erteilen und
@@ -1412,14 +1374,12 @@ c)
 
 die Parteien auffordern, weitere schriftliche Stellungnahmen abzugeben.
 
-(3) Bevor die Kammer über die Zulässigkeit entscheidet, kann sie auf Antrag einer
-Partei oder von Amts wegen beschliessen, eine mündliche Verhandlung durchzuführen, wenn sie der Auffassung ist, dass dies zur Erfüllung ihrer Aufgaben nach der
-26
-
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
 0.101.2
 
+(3) Bevor die Kammer über die Zulässigkeit entscheidet, kann sie auf Antrag einer
+Partei oder von Amts wegen beschliessen, eine mündliche Verhandlung durchzuführen, wenn sie der Auffassung ist, dass dies zur Erfüllung ihrer Aufgaben nach der
 Konvention erforderlich ist. In diesem Fall werden die Parteien auch aufgefordert,
 sich zur Begründetheit der Beschwerde zu äussern, wenn die Kammer nicht ausnahmsweise etwas anderes bestimmt.
 Art. 54a
@@ -1459,17 +1419,17 @@ Mehrheitsbeschluss getroffen wurde; sie ist gleichzeitig oder später zu begrün
 wird auch der oder den betroffenen Vertragspartei(en) und jedem Drittbeteiligten
 mitgeteilt, soweit diesen zuvor die Beschwerde nach dieser Verfahrensordnung zur
 Kenntnis gebracht wurde.
+
+27
+
+0.101.2
 Art. 57
+
+Menschenrechte und Grundfreiheiten
 
 Sprache der Entscheidung
 
 (1) Der Gerichtshof erlässt seine Kammerentscheidungen in englischer oder französischer Sprache, wenn er nicht beschliesst, eine Entscheidung in beiden Amtssprachen zu erlassen. Die ergangenen Entscheidungen sind der Öffentlichkeit zugänglich.
-27
-
-0.101.2
-
-Menschenrechte und Grundfreiheiten
-
 (2) Die in Artikel 78 vorgesehene Veröffentlichung der Entscheidungen in der amtlichen Sammlung des Gerichtshofs erfolgt in beiden Amtssprachen des Gerichtshofs.
 
 Kapitel V
@@ -1505,16 +1465,16 @@ Ansprüche auf gerechte Entschädigung
 (1) Ein Beschwerdeführer, der will, dass ihm der Gerichtshof nach Artikel 41 der
 Konvention eine gerechte Entschädigung zuspricht, falls er eine Verletzung seiner
 Rechte aus der Konvention feststellt, muss einen entsprechenden Anspruch ausdrücklich geltend machen.
-(2) Soweit der Kammerpräsident nicht etwas anderes anordnet, muss der Beschwerdeführer innerhalb der Frist, die für seine Stellungnahme zur Begründetheit
-bestimmt wurde, alle Ansprüche unter Beifügung einschlägiger Belege beziffert und
-nach Rubriken geordnet geltend machen.
-(3) Erfüllt der Beschwerdeführer die in den Absätzen 1 und 2 genannten Anforderungen nicht, so kann die Kammer die Ansprüche ganz oder teilweise zurückweisen.
+
 28
 
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
 0.101.2
 
+(2) Soweit der Kammerpräsident nicht etwas anderes anordnet, muss der Beschwerdeführer innerhalb der Frist, die für seine Stellungnahme zur Begründetheit bestimmt wurde, alle Ansprüche unter Beifügung einschlägiger Belege beziffert und
+nach Rubriken geordnet geltend machen.
+(3) Erfüllt der Beschwerdeführer die in den Absätzen 1 und 2 genannten Anforderungen nicht, so kann die Kammer die Ansprüche ganz oder teilweise zurückweisen.
 (4) Die Ansprüche des Beschwerdeführers werden der beschwerdegegnerischen
 Regierung zur Stellungnahme übermittelt.
 Art. 61
@@ -1546,24 +1506,22 @@ Art. 63
 
 Öffentlichkeit der mündlichen Verhandlung
 
-(1) Die mündliche Verhandlung ist öffentlich, soweit nicht die Kammer nach
-Absatz 2 aufgrund besonderer Umstände anders entscheidet, sei es von Amts wegen,
+(1) Die mündliche Verhandlung ist öffentlich, soweit nicht die Kammer nach Absatz 2 aufgrund besonderer Umstände anders entscheidet, sei es von Amts wegen,
 sei es auf Antrag einer Partei oder einer anderen betroffenen Person.
 (2) Presse und Öffentlichkeit können während der ganzen oder eines Teiles einer
 mündlichen Verhandlung ausgeschlossen werden, wenn dies im Interesse der Moral,
 der öffentlichen Ordnung oder der nationalen Sicherheit in einer demokratischen
 Gesellschaft liegt, wenn die Interessen von Jugendlichen oder der Schutz des Privatlebens der Prozessparteien es verlangen oder – soweit die Kammer es für unbedingt
-erforderlich hält – wenn unter besonderen Umständen eine öffentliche Verhandlung
-die Interessen der Rechtspflege beeinträchtigen würde.
-(3) Anträge auf Ausschluss der Öffentlichkeit nach Absatz 1 sind zu begründen;
-dabei ist anzugeben, ob dies für die mündliche Verhandlung insgesamt oder teilweise gelten soll.
-
 29
 
 0.101.2
 
 Menschenrechte und Grundfreiheiten
 
+erforderlich hält – wenn unter besonderen Umständen eine öffentliche Verhandlung
+die Interessen der Rechtspflege beeinträchtigen würde.
+(3) Anträge auf Ausschluss der Öffentlichkeit nach Absatz 1 sind zu begründen;
+dabei ist anzugeben, ob dies für die mündliche Verhandlung insgesamt oder teilweise gelten soll.
 Art. 64
 
 Leitung der mündlichen Verhandlung
@@ -1615,6 +1573,12 @@ für die Berichtigung.
 (4) Nach dieser Berichtigung wird das Protokoll vom Kammerpräsidenten und vom
 Kanzler unterzeichnet und ist dann für seinen Inhalt beweiskräftig.
 
+30
+
+Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
+
+0.101.2
+
 Kapitel VII
 Das Verfahren vor der Grossen Kammer
 Art. 71
@@ -1622,13 +1586,6 @@ Art. 71
 Anwendbarkeit der Verfahrensvorschriften
 
 (1) Auf das Verfahren vor der Grossen Kammer sind die für die Kammern geltenden Vorschriften entsprechend anzuwenden.
-
-30
-
-Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
-
-0.101.2
-
 (2) Die Befugnisse, die einer Kammer nach den Artikeln 54 Absatz 3 und 59 Absatz
 3 in Bezug auf die Durchführung einer mündlichen Verhandlung übertragen sind,
 können in Verfahren vor der Grossen Kammer auch vom Präsidenten der Grossen
@@ -1653,16 +1610,21 @@ Verweisung an die Grosse Kammer auf Antrag einer Partei
 (1) Nach Artikel 43 der Konvention kann jede Partei in Ausnahmefällen innerhalb
 von drei Monaten nach dem Datum der Verkündung des Urteils einer Kammer bei
 der Kanzlei schriftlich einen Antrag auf Verweisung der Rechtssache an die Grosse
-Kammer stellen; sie hat dabei die schwerwiegende Frage der Auslegung oder
-Anwendung der Konvention oder ihrer Protokolle oder die schwerwiegende Frage
-von allgemeiner Bedeutung darzulegen, die ihrer Meinung nach eine Prüfung durch
-die Grosse Kammer rechtfertigt.
+Kammer stellen; sie hat dabei die schwerwiegende Frage der Auslegung oder Anwendung der Konvention oder ihrer Protokolle oder die schwerwiegende Frage von
+allgemeiner Bedeutung darzulegen, die ihrer Meinung nach eine Prüfung durch die
+Grosse Kammer rechtfertigt.
 (2) Ein nach Artikel 24 Absatz 5 gebildeter Ausschuss von fünf Richtern der Grossen Kammer prüft den Antrag ausschliesslich auf der Grundlage der Akten. Er
 nimmt den Antrag nur an, wenn er der Auffassung ist, der Fall werfe eine solche
 Frage auf. Die Entscheidung, den Antrag abzulehnen, braucht nicht begründet zu
 werden.
 (3) Nimmt der Ausschuss den Antrag an, so entscheidet die Grosse Kammer durch
 Urteil.
+
+31
+
+0.101.2
+
+Menschenrechte und Grundfreiheiten
 
 Kapitel VIII
 Die Urteile
@@ -1675,11 +1637,6 @@ a)
 
 die Namen des Präsidenten und der anderen Richter, aus denen sich die
 Kammer zusammensetzt, sowie den Namen des Kanzlers oder des Stellvertretenden Kanzlers;
-31
-
-0.101.2
-
-Menschenrechte und Grundfreiheiten
 
 b)
 
@@ -1733,23 +1690,13 @@ Art. 75
 Entscheidung über eine gerechte Entschädigung
 
 (1) Stellt die Kammer eine Verletzung der Konvention oder ihrer Protokolle fest, so
-entscheidet sie im selben Urteil über die Anwendung des Artikels 41 der Konvention, wenn ein entsprechender Anspruch nach Artikel 60 ausdrücklich geltend
-gemacht wurde und die Frage spruchreif ist; andernfalls behält sich die Kammer die
+entscheidet sie im selben Urteil über die Anwendung des Artikels 41 der Konvention, wenn ein entsprechender Anspruch nach Artikel 60 ausdrücklich geltend gemacht wurde und die Frage spruchreif ist; andernfalls behält sich die Kammer die
 Beurteilung der Frage ganz oder teilweise vor und bestimmt das weitere Verfahren.
 (2) Bei der Entscheidung über die Anwendung des Artikels 41 der Konvention tagt
 die Kammer möglichst in der gleichen Besetzung wie bei der Prüfung der Begründetheit. Ist dies nicht möglich, so ergänzt oder bildet der Präsident des Gerichtshofs
 die Kammer durch das Los.
 (3) Spricht die Kammer eine gerechte Entschädigung nach Artikel 41 der Konvention zu, so kann sie beschliessen, dass die zugesprochenen Beträge zu verzinsen
 sind, wenn die Zahlung nicht innerhalb der Frist erfolgt, die sie setzt.
-(4) Wird der Gerichtshof davon unterrichtet, dass zwischen der in ihren Rechten
-verletzten Partei und der verantwortlichen Vertragspartei eine Einigung erzielt worden ist, so prüft er, ob die Einigung billig ist, und streicht bejahendenfalls die
-Rechtssache nach Artikel 43 Absatz 3 im Register.
-Art. 76
-
-Sprache des Urteils
-
-(1) Der Gerichtshof erlässt seine Urteile in englischer oder französischer Sprache,
-wenn er nicht beschliesst, ein Urteil in beiden Amtssprachen zu erlassen.
 9
 
 32
@@ -1760,6 +1707,15 @@ Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
 0.101.2
 
+(4) Wird der Gerichtshof davon unterrichtet, dass zwischen der in ihren Rechten
+verletzten Partei und der verantwortlichen Vertragspartei eine Einigung erzielt worden ist, so prüft er, ob die Einigung billig ist, und streicht bejahendenfalls die
+Rechtssache nach Artikel 43 Absatz 3 im Register.
+Art. 76
+
+Sprache des Urteils
+
+(1) Der Gerichtshof erlässt seine Urteile in englischer oder französischer Sprache,
+wenn er nicht beschliesst, ein Urteil in beiden Amtssprachen zu erlassen.
 (2) Die in Artikel 78 vorgesehene Veröffentlichung der Urteile in der amtlichen
 Sammlung des Gerichtshofs erfolgt in beiden Amtssprachen des Gerichtshofs.
 Art. 77
@@ -1773,16 +1729,16 @@ Vertretern der Parteien wird der Termin der Verkündung rechtzeitig mitgeteilt.
 Andernfalls gilt die Übermittlung nach Absatz 3 als Verkündung.
 (3) Das Urteil wird dem Ministerkomitee zugeleitet. Der Kanzler übermittelt den
 Parteien, dem Generalsekretär des Europarats, den Drittbeteiligten und allen anderen
-unmittelbar betroffenen Personen eine beglaubigte Kopie. Das ordnungsgemäss
-unterzeichnete und gesiegelte Original wird im Archiv des Gerichtshofs verwahrt.
+unmittelbar betroffenen Personen eine Kopie. Das ordnungsgemäss unterzeichnete
+und gesiegelte Original wird im Archiv des Gerichtshofs verwahrt.
 Art. 78
 
 Veröffentlichung der Urteile und anderer Schriftstücke
 
-Nach Artikel 44 Absatz 3 der Konvention werden die endgültigen Urteile des
-Gerichtshofs unter der Verantwortung des Kanzlers in geeigneter Form veröffentlicht. Der Kanzler ist ausserdem für die Herausgabe der amtlichen Sammlung
-zuständig, die ausgewählte Urteile und Entscheidungen sowie sonstige Schriftstücke
-enthält, deren Veröffentlichung der Präsident des Gerichtshofs für zweckmässig hält.
+Nach Artikel 44 Absatz 3 der Konvention werden die endgültigen Urteile des Gerichtshofs unter der Verantwortung des Kanzlers in geeigneter Form veröffentlicht.
+Der Kanzler ist ausserdem für die Herausgabe der amtlichen Sammlung zuständig,
+die ausgewählte Urteile und Entscheidungen sowie sonstige Schriftstücke enthält,
+deren Veröffentlichung der Präsident des Gerichtshofs für zweckmässig hält.
 Art. 79
 
 Antrag auf Auslegung des Urteils
@@ -1792,6 +1748,13 @@ Verkündung beantragen.
 (2) Der Antrag ist bei der Kanzlei einzureichen. Der Teil des Dispositivs, dessen
 Auslegung begehrt wird, ist darin genau anzugeben.
 (3) Die ursprüngliche Kammer kann selbständig beschliessen, den Antrag abzuweisen, wenn kein Grund eine Prüfung rechtfertigt. Ist es nicht möglich, die ursprüngliche Kammer zusammenzusetzen, so bildet oder ergänzt der Präsident des Gerichtshofs die Kammer durch das Los.
+
+33
+
+0.101.2
+
+Menschenrechte und Grundfreiheiten
+
 (4) Weist die Kammer den Antrag nicht ab, so übermittelt ihn der Kanzler den
 anderen betroffenen Parteien und gibt ihnen Gelegenheit, innerhalb der vom Kammerpräsidenten bestimmten Frist schriftlich Stellung zu nehmen. Der Kammerpräsident bestimmt auch den Termin der mündlichen Verhandlung, wenn die Kammer
 beschliesst, eine solche durchzuführen. Die Kammer entscheidet durch Urteil.
@@ -1803,13 +1766,6 @@ Antrag auf Wiederaufnahme des Verfahrens
 Einfluss auf den Ausgang einer bereits entschiedenen Rechtssache auszuüben, so
 kann eine Partei, wenn diese Tatsache zum Zeitpunkt des Urteils dem Gerichtshof
 unbekannt war und der Partei nach menschlichem Ermessen nicht bekannt sein
-
-33
-
-0.101.2
-
-Menschenrechte und Grundfreiheiten
-
 konnte, innerhalb von sechs Monaten, nachdem sie von der Tatsache Kenntnis
 erhalten hat, beim Gerichtshof die Wiederaufnahme des Verfahrens beantragen.
 (2) Der Antrag muss das Urteil bezeichnen, auf das sich der Wiederaufnahmeantrag
@@ -1834,31 +1790,28 @@ Gutachten
 Art. 82
 Im Verfahren zur Erstattung von Gutachten wendet der Gerichtshof neben den Artikeln 47, 48 und 49 der Konvention die folgenden Bestimmungen an. Er wendet ferner die übrigen Bestimmungen dieser Verfahrensordnung an, soweit er dies für
 angebracht hält.
+34
+
+Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
+
+0.101.2
+
 Art. 83
 Der Antrag auf Erstattung eines Gutachtens ist beim Kanzler einzureichen. Er muss
 die Frage, zu der das Gutachten des Gerichtshofs angefordert wird, vollständig und
 genau bezeichnen; ferner sind anzugeben:
-
-34
-
 a)
 
-der Tag, an dem das Ministerkomitee den Beschluss nach Artikel 47
-Absatz 3 der Konvention gefasst hat;
+der Tag, an dem das Ministerkomitee den Beschluss nach Artikel 47 Absatz 3 der Konvention gefasst hat;
 
 b)
 
 Name und Adresse der Personen, die vom Ministerkomitee benannt worden
 sind, um dem Gerichtshof alle benötigten Erläuterungen zu geben.
 
-Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
-
-0.101.2
-
 Dem Antrag sind alle Unterlagen beizufügen, die zur Klärung der Frage dienen können.
 Art. 84
-(1) Nach Eingang des Antrags übermittelt der Kanzler allen Mitgliedern des
-Gerichtshofs eine Kopie des Antrags sowie der beigefügten Unterlagen.
+(1) Nach Eingang des Antrags übermittelt der Kanzler allen Mitgliedern des Gerichtshofs eine Kopie des Antrags sowie der beigefügten Unterlagen.
 (2) Er teilt den Vertragsparteien mit, dass sie zu dem Antrag schriftlich Stellung
 nehmen können.
 Art. 85
@@ -1878,19 +1831,18 @@ Art. 88
 (1) Begründete Entscheidungen und Gutachten werden von der Grossen Kammer
 mit Stimmenmehrheit beschlossen. Die Zahl der Richter, welche die Mehrheit
 gebildet haben, ist darin anzugeben.
-(2) Jeder Richter kann, wenn er dies wünscht, der begründeten Entscheidung oder
-dem Gutachten des Gerichtshofs entweder eine Darlegung seiner zustimmenden
-oder abweichenden persönlichen Meinung oder die blosse Feststellung seines
-abweichenden Votums beifügen.
-Art. 89
-Die begründete Entscheidung oder das Gutachten kann in öffentlicher Sitzung vom
-Präsidenten der Grossen Kammer oder von einem von ihm beauftragten anderen
 35
 
 0.101.2
 
 Menschenrechte und Grundfreiheiten
 
+(2) Jeder Richter kann, wenn er dies wünscht, der begründeten Entscheidung oder
+dem Gutachten des Gerichtshofs entweder eine Darlegung seiner zustimmenden
+oder abweichenden persönlichen Meinung oder die blosse Feststellung seines abweichenden Votums beifügen.
+Art. 89
+Die begründete Entscheidung oder das Gutachten kann in öffentlicher Sitzung vom
+Präsidenten der Grossen Kammer oder von einem von ihm beauftragten anderen
 Richter in einer der beiden Amtssprachen verlesen werden, nachdem das Ministerkomitee und alle Vertragsparteien benachrichtigt worden sind. Andernfalls gilt die
 Übermittlung nach Artikel 90 als Verkündung des Gutachtens oder der begründeten
 Entscheidung.
@@ -1912,6 +1864,11 @@ Prozesskostenhilfe bewilligt, so gilt die Bewilligung vorbehaltlich des Artikels
 im Verfahren vor der Grossen Kammer weiter.
 Art. 92
 Prozesskostenhilfe kann nur bewilligt werden, wenn der Kammerpräsident feststellt:
+
+10
+
+36
+
 a)
 
 dass die Bewilligung dieser Hilfe für die ordnungsgemässe Prüfung der
@@ -1921,21 +1878,16 @@ b)
 
 dass der Beschwerdeführer nicht über ausreichende finanzielle Mittel verfügt, um die anfallenden Kosten ganz oder teilweise zu begleichen.
 
-Art. 93
-(1) Um festzustellen, ob der Beschwerdeführer über ausreichende finanzielle Mittel
-verfügt, um die anfallenden Kosten ganz oder teilweise zu begleichen, wird er aufgefordert, ein Erklärungsformular auszufüllen, aus dem sein Einkommen, sein
-Kapitalvermögen und seine finanziellen Verpflichtungen gegenüber Unterhaltsberechtigten sowie alle sonstigen finanziellen Verpflichtungen hervorgehen. Diese
-
-10
-
-36
-
 Liechtenstein und Österreich: Verfahrenshilfe
 
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
 0.101.2
 
+Art. 93
+(1) Um festzustellen, ob der Beschwerdeführer über ausreichende finanzielle Mittel
+verfügt, um die anfallenden Kosten ganz oder teilweise zu begleichen, wird er aufgefordert, ein Erklärungsformular auszufüllen, aus dem sein Einkommen, sein
+Kapitalvermögen und seine finanziellen Verpflichtungen gegenüber Unterhaltsberechtigten sowie alle sonstigen finanziellen Verpflichtungen hervorgehen. Diese
 Erklärung muss von der oder den zuständigen innerstaatlichen Behörde(n) bestätigt
 sein.
 (2) Der Kammerpräsident kann die betroffene Vertragspartei auffordern, schriftlich
@@ -1970,23 +1922,20 @@ Art. 99
 Verhältnis zwischen Gerichtshof und Kommission
 
 (1) In Rechtssachen, die dem Gerichtshof nach Artikel 5 Absätze 4 und 5 des Protokolls Nr. 11 vorgelegt werden, kann der Gerichtshof die Kommission bitten, eines
-oder mehrere ihrer Mitglieder für die Teilnahme an der Prüfung der Rechtssache vor
-dem Gerichtshof zu entsenden.
-(2) In Rechtssachen nach Absatz 1 berücksichtigt der Gerichtshof den von der
-Kommission nach dem früheren Artikel 31 der Konvention angenommenen Bericht.
-
 37
 
 0.101.2
 
 Menschenrechte und Grundfreiheiten
 
+oder mehrere ihrer Mitglieder für die Teilnahme an der Prüfung der Rechtssache vor
+dem Gerichtshof zu entsenden.
+(2) In Rechtssachen nach Absatz 1 berücksichtigt der Gerichtshof den von der
+Kommission nach dem früheren Artikel 31 der Konvention angenommenen Bericht.
 (3) Wenn der Kammerpräsident nichts anderes bestimmt, sorgt der Kanzler so bald
 wie möglich nach der Anrufung des Gerichtshofs für die Veröffentlichung des
 Berichts.
-(4) Im Übrigen bleibt in Rechtssachen, die dem Gerichtshof nach Artikel 5
-Absätze 2–5 des Protokolls Nr. 11 vorliegen, die Verfahrensakte der Kommission,
-einschliesslich aller Schriftsätze und Stellungnahmen, vertraulich, wenn der Kammerpräsident nichts anderes bestimmt.
+(4) Im Übrigen bleibt in Rechtssachen, die dem Gerichtshof nach Artikel 5 Absätze 2–5 des Protokolls Nr. 11 vorliegen, die Verfahrensakte der Kommission, einschliesslich aller Schriftsätze und Stellungnahmen, vertraulich, wenn der Kammerpräsident nichts anderes bestimmt.
 (5) In Rechtssachen, in denen die Kommission Beweise erhoben hat, aber nicht in
 der Lage war, einen Bericht nach dem früheren Artikel 31 der Konvention anzunehmen, berücksichtigt der Gerichtshof die Protokolle und Unterlagen sowie die
 Meinungen, welche die Kommissionsbeauftragten im Anschluss an die Beweiserhebung geäussert haben.
@@ -2013,20 +1962,19 @@ Absätze 2–5 des Protokolls Nr. 11 zur Konvention vorliegen, im Verfahren vor 
 Kommission oder dem früheren Gerichtshof Prozesskostenhilfe bewilligt worden, so
 gilt die Bewilligung im Verfahren vor dem Gerichtshof weiter; Artikel 96 dieser
 Verfahrensordnung bleibt vorbehalten.
-Art. 102
-
-Antrag auf Wiederaufnahme des Verfahrens
-
-(1) Anträge einer Partei auf Wiederaufnahme eines Verfahrens des früheren
-Gerichtshofs werden vom Präsidenten des Gerichtshofs je nach Fall nach Artikel 51
-oder 52 einer Sektion zugewiesen.
 
 38
 
 Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 
+Art. 102
+
 0.101.2
 
+Antrag auf Wiederaufnahme des Verfahrens
+
+(1) Anträge einer Partei auf Wiederaufnahme eines Verfahrens des früheren Gerichtshofs werden vom Präsidenten des Gerichtshofs je nach Fall nach Artikel 51
+oder 52 einer Sektion zugewiesen.
 (2) Ungeachtet des Artikels 80 Absatz 3 bildet der Präsident der betroffenen Sektion
 für die Behandlung des Antrags eine neue Kammer.
 (3) Dieser Kammer gehören von Amts wegen folgende Mitglieder an:
@@ -2048,8 +1996,7 @@ sowie, unabhängig davon, ob sie der betroffenen Sektion angehören;
 dem Kreis der Mitglieder der betroffenen Sektion durch das Los.
 b)
 
-Die Mitglieder der Sektion, die nicht auf diese Weise bestimmt wurden,
-tagen als Ersatzrichter.
+Die Mitglieder der Sektion, die nicht auf diese Weise bestimmt wurden, tagen als Ersatzrichter.
 
 Titel IV
 Schlussbestimmungen
@@ -2062,18 +2009,25 @@ Mehrheit der in Plenarsitzung tagenden Richter auf vorherigen Vorschlag hin ange
 einen Monat vor der Sitzung zugehen, in der er geprüft werden soll. Erhält der
 Kanzler einen solchen Vorschlag, so setzt er so bald wie möglich alle Mitglieder des
 Gerichtshofs davon in Kenntnis.
-(2) Die Anwendung von Bestimmungen, welche die interne Arbeitsweise des
-Gerichtshofs betreffen, kann auf Vorschlag eines Richters sofort ausgesetzt werden,
+(2) Die Anwendung von Bestimmungen, welche die interne Arbeitsweise des Gerichtshofs betreffen, kann auf Vorschlag eines Richters sofort ausgesetzt werden,
 vorausgesetzt, dass die betroffene Kammer diesen Vorschlag einstimmig annimmt.
 Die Aussetzung ist nur für den konkreten Fall wirksam, für den sie vorgeschlagen
 wurde.
+
+39
+
+0.101.2
 Art. 104
+
+Menschenrechte und Grundfreiheiten
 
 Inkrafttreten der Verfahrensordnung11
 
 Diese Verfahrensordnung tritt am 1. November 1998 in Kraft.
 
 11
+
+40
 
 Die am 8. Dez. 2000 angenommenen Änd. sind sofort in Kraft getreten.
 Die am 17. Juni und 8. Juli 2002 angenommenen Änd. sind am 1. Okt. 2002 in Kraft
@@ -2083,11 +2037,6 @@ Die am 13. Dez. 2004 angenommenen Änd. sind am 1. März 2005 in Kraft getreten.
 Die am 4. Juli 2005 angenommenen Änd. sind am 3. Okt. 2005 in Kraft getreten.
 Die am 7. Nov. 2005 angenommenen Änd. sind am 1. Dez. 2005 in Kraft getreten.
 Die am 29. Mai 2006 angenommenen Änd. sind am 1. Juli 2006 in Kraft getreten.
-
-39
-
-0.101.2
-
-40
-
-Menschenrechte und Grundfreiheiten
+Die am 14. Mai 2007 angenommenen Änderungen sind am 1. Juli 2007 in Kraft getreten.
+Die am 11. Dez. 2007, 22. Sept. und 1. Dez. 2008 angenommenen Änderungen sind am 1.
+Jan. 2009 in Kraft getreten.
