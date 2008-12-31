@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Vollzugsverordnung zur Strassenverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82251/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/82254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf"
 ---
@@ -496,7 +496,7 @@ Katastergrenze Gemeindestrasse Morschach
 Länge
 in m1:
 
-Bezirk Schwyz
+Bezirk Schwyz 17
 Hauptplatz Schwyz
 (Verbindungsstück der
 Hauptstrasse Nr. 8)
@@ -507,8 +507,8 @@ Morschacherstrasse
 36
 8770
 224
-1661
-10 691
+1715
+10745
 
 Bezirk March
 Giessenstrasse
@@ -540,7 +540,7 @@ Post Innerthal
 8
 
 442.111
-Bezirk Einsiedeln
+Bezirk Einsiedeln 18
 Bennauer-/Burgern-/
 Schnabelsbergstrasse
 Langrüti-/Trachslauer-/
@@ -555,7 +555,8 @@ Seestrasse
 Eggerstrasse
 Studenstrasse
 
-SOB-Übergang Biberbrugg
+SOB-Übergang
+Biberbrugg
 Dorfplatz Einsiedeln
 
 Hauptstrasse Nr. 386.1
@@ -598,13 +599,13 @@ Verkehrsknoten Langrüti
 Hauptstrasse Nr. 386
 (Höhbort)
 
-3651
+3396
 
 3369
 3332
 1574
 2094
-25 111
+24856
 
 Bezirk Küssnacht
 Bahnhof-/Haltikerstrasse
@@ -663,19 +664,13 @@ Post Morschach
 
 331
 
-Bezirksgrenze Einsiedeln
-
-Brunni
-
-5725
-
 545
 3672
 
 Gemeinde Schwyz
 Bienenheimstrasse
 
-Gemeinde Muotathal 17
+Gemeinde Muotathal 19
 Bisisthalerstrasse
 
 Gemeinde Steinen
@@ -684,22 +679,26 @@ Rossbergstrasse
 Gemeinde Sattel
 Steinerstrasse
 
-Gemeinde Unteriberg 18
+Gemeinde Unteriberg 20
 Studenstrasse
 Waagtalstrasse
 
 Gemeinde Morschach
 Morschacherstrasse
 
-Gemeinde Alpthal
-Alpthalerstrasse
 SRSZ 1.2.2009
 
 9
 
 442.111
-Gemeinde Illgau
-Illgauerstrasse
+Gemeinde Alpthal
+Alpthalerstrasse
+
+Bezirksgrenze Einsiedeln
+
+Brunni
+
+5725
 
 Hauptstrasse Nr. 387
 
@@ -745,6 +744,9 @@ Gemeindegrenze Freienbach
 222
 152
 
+Gemeinde Illgau
+Illgauerstrasse
+
 Gemeinde Riemenstalden
 Riemenstaldenstrasse
 
@@ -781,15 +783,14 @@ Gemeinde Feusisberg
 Brandstrasse
 
 Oberallmeindkorporation
-Schwyz 19
+Schwyz 21
 
-Genossame Muotathal 20
+Genossame Muotathal 22
 
 Elektrizitätswerk des
-Bezirkes Schwyz 21
+Bezirkes Schwyz 23
 
-Etzelwerk AG, Altendorf 22
-
+Etzelwerk AG, Altendorf 24
 10
 
 442.111
@@ -821,12 +822,11 @@ SOB-Übergang in Wilen
 
 Total Länge
 
-90 847
+90 646
 
 1
 GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90),
-vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a) und vom 18. Juni 2008 (VVzPBG, GS
-22-19e).
+vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 2219e) und vom 16. Dezember 2008 (GS 22-53).
 2
 SRSZ 442.110.
 3
@@ -858,19 +858,24 @@ SRSZ 711.114.
 16
 Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November
 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl
-2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) und vom 18. Juni
-2008 am 1. Juli 2008 (Abl 2008 1323) in Kraft getreten.
+2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni
+2008 am 1. Juli 2008 (Abl 2008 1323) und vom 16. Dezember 2008 am 1. Januar 2009 (Abl
+2009 3) in Kraft getreten.
 17
-Fassung vom 29. November 2005.
+Fassung vom 16. Dezember 2008.
 18
-Fassung vom 24. Oktober 2006.
+Fassung vom 16. Dezember 2008.
 19
-Aufgehoben am 29. November 2005.
+Fassung vom 29. November 2005.
 20
-Aufgehoben am 29. November 2005.
+Fassung vom 24. Oktober 2006.
 21
 Aufgehoben am 29. November 2005.
 22
+Aufgehoben am 29. November 2005.
+23
+Aufgehoben am 29. November 2005.
+24
 Aufgehoben am 24. Oktober 2006.
 
 SRSZ 1.2.2009
