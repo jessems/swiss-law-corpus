@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2008-12-16"
-source: "https://www.lexfind.ch/tolv/178024/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/178025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -403,36 +403,8 @@ c) les bâtiments dont la part d'énergies non renouvelables ne dépasse pas 60%
 l'eau chaude sanitaire et dont la demande en électricité ne dépasse pas les valeurs-cibles de la norme SIA 380/4 pour les parties bâties qui ne sont pas destinées à l'habitat
 collectif ou individuel au sens de la norme SIA 380/1.
 
-Chapitre V(10) Producteurs indépendants
-Art. 27(10) Principe
-1 Lorsque les conditions techniques ou de gestion du réseau le permettent, les Services industriels de Genève ont l’obligation de reprendre l’énergie de réseau produite par les
-producteurs indépendants.
-2 La taxe de puissance facturée par les Services industriels aux producteurs indépendants est celle qui découle de l’électricité consommée exclusivement.
-Art. 28(10) Tarif
-Formule
-
-1 Les Services industriels de Genève rachètent l’électricité produite sur la base de la déclaration des coûts de production publiée par la commission fédérale pour les questions
-concernant les conditions de raccordement des producteurs indépendants.
-Energies renouvelables
-
-2 Pour les installations produisant de l’électricité à partir d’énergies renouvelables, le tarif est égal aux coûts de production spécifiques, y compris dépenses extraordinaires, mais :
-a) au minimum, le prix applicable à l’énergie équivalente fournie par les nouvelles installations sises en Suisse recommandé par la commission mentionnée à l'alinéa 1;
-b) au maximum, ce prix majoré de 300%.
-Centrales hydrauliques
-
-3 Dans le cas de centrales hydrauliques d’une puissance supérieure à 1 MW, le minimum prévu à l’alinéa 2, lettre a, est abaissé au prix d’une énergie équivalente pratiqué sur le
-marché recommandé par la commission mentionnée à l'alinéa 1.
-Energies non renouvelables
-
-4 Dans les conditions prévues par le droit fédéral, les Services industriels de Genève rachètent l’électricité produite par des producteurs indépendants à partir d’énergies non
-renouvelables qui n’est pas utilisée directement au prix d’une énergie équivalente pratiqué sur le marché. Dans le cas d’une installation conforme à un plan énergétique de zone et si les
-coûts de production spécifiques le justifient, ce prix est élevé jusqu’à concurrence du prix applicable à l’énergie équivalente fournie par les nouvelles installations sises en Suisse.
-Art. 28A(10) Procédure
-1 Les conditions de reprise de l’électricité sont fixées par contrat entre les parties.
-2 A défaut d’accord, le producteur indépendant peut saisir le département. Celui-ci rend alors une décision, qui est susceptible de recours.
-Art. 28B(10) Suivi
-Les déclarations des coûts de production, les contrats entre les Services industriels de Genève et les producteurs indépendants et toutes autres informations sur le fonctionnement des
-installations sont communiqués au service et, lorsque le droit fédéral le prévoit, à l’autorité qu’il désigne.
+Chapitre V(15)
+[Art. 27, 28, 28A, 28B] (15)
 
 Chapitre VI Emoluments
 Art. 29(10) Principe
@@ -533,11 +505,13 @@ Entrée en vigueur
 23.07.2008
 11.11.2008
 08.12.2008
+18.02.2009
 
 28.02.2006
 31.07.2008
 11.11.2008
 16.12.2008
+01.01.2009
 
 Modifications :
 1. n. : 13A-13C; n.t. : 13
@@ -558,3 +532,4 @@ a. : 8
 12. n. : 13A/1d, 13A/1e; n.t. : 13A/1 phr. 1
 13. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 14. n. : section 5 du chap. IV, 26A
+15. a. : chap. V, 27, 28, 28A, 28B
