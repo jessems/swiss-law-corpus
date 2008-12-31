@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "921.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110556/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20649"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 921.1
 §2
@@ -130,7 +130,7 @@ eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt
 Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 336); in Kraft am 1. Jan. 2008.
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 921.1
 2
@@ -209,7 +209,7 @@ BGS 721.11
 2)
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 921.1
 § 16
@@ -282,7 +282,7 @@ Kanton liegt, haben die Nachkommen der Eigentümerin bzw. des Eigentümers das V
 SR 221.213.2
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 921.1
 § 23
@@ -368,7 +368,7 @@ BGS 222.1
 2)
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 921.1
 § 30
@@ -376,7 +376,7 @@ Zivilrechtspflege im Pachtrecht
 Die Präsidentin oder der Präsident des Kantonsgerichts beurteilt Klagen
 auf Erstreckung des Pachtverhältnisses (Art. 26 LPG1)) im summarischen Verfahren. Alle übrigen Klagen aus landwirtschaftlichen Pachtverträgen werden
 im beschleunigten Verfahren gemäss § 58 ZPO2) beurteilt.
-§ 31
+§ 313)
 Rechtsschutz
 1
 Verfügungen des Landwirtschaftsamts können innert 30 Tagen nach
@@ -384,12 +384,12 @@ Mitteilung durch Beschwerde bei der Volkswirtschaftsdirektion angefochten
 werden.
 2
 Verfügungen und Beschwerdeentscheide der Volkswirtschaftsdirektion
-können innert 30 Tagen nach Mitteilung durch Beschwerde beim Verwaltungsgericht angefochten werden.
+im Bereich des Landwirtschaftsgesetzes4) können innert 30 Tagen nach Mitteilung durch Beschwerde beim Bundesverwaltungsgericht angefochten werden.
 3
-Die übrigen Bestimmungen richten sich nach dem Verwaltungsrechtspflegegesetz3).
+Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.
 § 32
 Strafbestimmungen
-Die Übertretung der Vorschriften wird gemäss § 8 des Polizeistrafgesetzes4) geahndet, sofern nicht bundesrechtliche Strafbestimmungen zur
+Die Übertretung der Vorschriften wird gemäss § 8 des Polizeistrafgesetzes5) geahndet, sofern nicht bundesrechtliche Strafbestimmungen zur
 Anwendung gelangen.
 
 10. Abschnitt
@@ -399,14 +399,16 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Erlasse aufgehoben, insbesondere:
 a) das Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
-vom 28. Oktober 19935);
+vom 28. Oktober 19936);
 SR 221.213.2
 BGS 222.1
 3)
-BGS 162.1
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 4)
-BGS 311.1
+SR 910.1
 5)
+BGS 311.1
+6)
 GS 24, 329
 1)
 2)
@@ -452,7 +454,7 @@ GS 17, 343
 2)
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 921.1
 § 35
