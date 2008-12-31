@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/269"
 title: "Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE)"
 short: "OITE"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20081001-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/269/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-269-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation, le transit
 et l’exportation d’animaux et de produits animaux
 (OITE)
-du 18 avril 2007 (Etat le 1er octobre 2008)
+du 18 avril 2007 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 14 et 15 de la loi du 16 décembre 2005 sur la protection des animaux1,
@@ -362,7 +362,7 @@ visées aux let. d à g par l’autorité cantonale compétente.
 3 Les denrées alimentaires et les sous-produits animaux d’un poids inférieur à 30 kg
 
 importés de pays tiers dans les bagages des voyageurs sont enregistrés au plus tard
-juste avant le contrôle vétérinaire de frontière. 25
+juste avant le contrôle vétérinaire de frontière.25
 Art. 7
 
 Accès à Traces
@@ -593,7 +593,7 @@ importer des lots de produits animaux de l’Union européenne, les textes de ce
 certificats et documents sont publiés sur Internet38.
 3 Pour les animaux et les produits animaux qui ne sont pas compris dans le champ
 
-d’application de l’Accord, l’OVF peut exiger la présentation de certificats supplémentaires, si des motifs de police des épizooties le justifient. 39
+d’application de l’Accord, l’OVF peut exiger la présentation de certificats supplémentaires, si des motifs de police des épizooties le justifient.39
 4 Si aucun des certificats visés aux al. 2 et 3 n’est requis, un document commercial
 
 doit accompagner les animaux et les produits animaux et contenir les informations
@@ -772,14 +772,11 @@ Art. 2248
 
 Lots provenant de pays tiers
 
-1 Les lots provenant de pays tiers et transitant par le territoire d’importation à desti-
-
-nation d’un autre pays tiers sont soumis aux dispositions de l’ordonnance du 18 avril
-2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers49, de l’ordonnance du 27 août 2008 concernant l’importation et
-le transit de produits animaux par voie aérienne en provenance de pays tiers50 ou de
-l’ordonnance du 18 avril 2007 concernant l’importation d’animaux de compagnie51.
-2 Les lots provenant de pays tiers et transitant par le territoire d’importation à destination d’un Etat membre de l’Union européenne sont soumis aux prescriptions de
-l’al. 1.
+Les lots provenant de pays tiers et transitant par le territoire d’importation à destination d’un autre pays tiers ou d’un pays membre de l’Union européenne sont soumis
+aux dispositions de l’ordonnance du 18 avril 2007 concernant l’importation et le
+transit d’animaux par voie aérienne en provenance de pays tiers49, de l’ordonnance
+du 27 août 2008 concernant l’importation et le transit de produits animaux par voie
+aérienne en provenance de pays tiers50 et de l’ordonnance du 18 avril 2007 concernant l’importation d’animaux de compagnie51.
 
 Chapitre 4
 Section 1
@@ -814,8 +811,8 @@ jusqu’à destination.
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4157).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4157).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5197).
 RS 916.443.12
 RS 916.443.13
 RS 916.443.14
@@ -1627,122 +1624,7 @@ ordonnance, exercent la fonction de vétérinaire de frontière visée à l’ar
 let. b et c, peuvent rattraper la formation définie à l’art. 35, al. 1, d’ici au 30 juin
 2012 au plus tard. L’OVF peut délier de l’obligation de formation les personnes qui
 ont 57 ans révolus le 1er octobre 2008.
-2 Dans l’attente d’un accord entre la Suisse et l’Union européenne abolissant les
-
-contrôles vétérinaires mutuels aux frontières, les dispositions suivantes s’appliquent:
-
-78
-
-79
-
-22
-
-a.
-
-Le DFE dresse la liste des animaux et des produits animaux qui ne sont pas
-importés de pays tiers par voie aérienne et qui doivent être contrôlés par le
-vétérinaire de frontière.
-
-b.
-
-Les lots à contrôler doivent être annoncés au bureau de douane désigné par
-l’OVF d’entente avec l’Administration des douanes. L’OVF peut restreindre
-le spectre d’espèces animales ou de produits animaux pouvant être importés
-à un bureau de douane si ce dernier ne dispose pas d’une infrastructure suffisante pour les contrôler.
-
-c.
-
-Les lots provenant de pays tiers doivent être contrôlés par le vétérinaire de
-frontière s’ils sont importés par voie aérienne directement du pays tiers ou
-via un Etat membre de l’Union européenne.
-
-[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
-3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
-2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
-2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60]
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4157).
-
-Importation, transit et exportation d’animaux et de produits animaux
-
-80
-81
-
-916.443.10
-
-d.
-
-Les lots doivent être contrôlés par sondage s’ils proviennent:
-1. d’Etats membres de l’Union européenne;
-2. d’Andorre, de Monaco, de Norvège ou de Saint-Marin;
-3. d’Islande, s’il s’agit de poissons ou de produits de la pêche; et
-4. de pays tiers et qu’ils ont été importés préalablement dans un Etat
-membre de l’Union européenne.
-
-e.
-
-Le Service vétérinaire de frontière et l’Administration des douanes
-s’entendent pour effectuer le contrôle documentaire, le contrôle d’identité et
-le contrôle physique des lots mentionnés à l’al. 2, let. d, par sondage. Lorsque le vétérinaire de frontière est absent, ces lots peuvent être dédouanés
-sans avoir été préalablement contrôlés par le Service vétérinaire de frontière.
-L’Administration des douanes appose son cachet sur les documents exigés
-par la présente ordonnance.
-
-f.
-
-Les dispositions des art. 13 à 19, 21 et 23 à 25, sont applicables:
-1. aux lots en provenance de la Norvège et à destination de ce pays; et
-2. aux lots de poissons et de produits de la pêche en provenance de
-l’Islande.
-
-g.
-
-Lorsque des dispositions de l’ordonnance du 18 avril 2007 concernant
-l’importation et le transit d’animaux par voie aérienne en provenance de
-pays tiers80 ou de l’ordonnance du 27 août 2008 concernant l’importation et
-le transit de produits animaux par voie aérienne en provenance de pays
-tiers81 mentionnent les Etats membres de l’Union européenne, ces dispositions sont applicables également:
-1. aux lots en provenance de la Norvège et à destination de ce pays; et
-2. aux lots de poissons et de produits de la pêche en provenance d’Islande.
-
-h.
-
-Il ne faut pas établir de DVCE ni de message Traces en rapport avec ce
-document, si les lots proviennent d’un Etat membre de l’Union européenne
-ou d’un pays tiers et qu’ils ont transité par un Etat membre de l’Union européenne.
-
-i.
-
-La procédure en cas de contestation des lots visés aux let. c et d est régie par
-l’ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers et par l’ordonnance du
-27 août 2008 concernant l’importation et le transit de produits animaux par
-voie aérienne en provenance de pays tiers.
-
-j.
-
-L’art. 22, al. 2, ne s’applique pas. Si le Service vétérinaire de frontière suspecte une violation de la législation sur les épizooties ou sur la protection
-des animaux, il est habilité à effectuer des contrôles par sondage.
-
-k.
-
-En dérogation à l’art. 36, al. 1, l’OVF, d’entente avec l’Administration des
-douanes, agrée les postes d’inspection frontaliers d’où peuvent être importés
-des animaux et des produits animaux.
-
-RS 916.443.12
-RS 916.443.13
-
-23
-
-916.443.10
-l.
-
-Agriculture
-
-En dérogation à l’art. 20a, des lots provenant de pays tiers peuvent aussi être
-importés par bateau sans avoir subi préalablement un contrôle vétérinaire
-dans un Etat membre de l’Union européenne. L’annonce de ces lots à un
-bureau de douane doit être effectuée conformément à l’al. 2, let.b.
+2 …80
 
 Art. 53
 
@@ -1754,13 +1636,24 @@ et 3.
 2 Les art. 23 à 30 entrent en vigueur le 1er mai 2007.
 3 Les art. 64 à 75 de l’ordonnance du 20 avril 1988 concernant l’importation, le
 
-transit et l’exportation d’animaux et de produits animaux82 sont abrogés le 1er mai
+transit et l’exportation d’animaux et de produits animaux81 sont abrogés le 1er mai
 2007.
 
-82
+78
 
-24
+79
+80
+81
 
+22
+
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60]
+Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 4157).
+Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5197).
 [RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
 3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
 2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
@@ -1821,22 +1714,22 @@ dûment signées et cachetées par la personne chargée de la certification.
 Le certificat doit être délivré avant que le lot auquel il se réfère ne quitte le
 service de contrôle de l’autorité compétente du pays expéditeur.
 
-25
+23
 
 916.443.10
 
 Agriculture
 
-Annexe 283
+Annexe 282
 (art. 36, al. 5)
 
 Conditions d’agrément des postes d’inspection frontaliers
 A. Pour les animaux
 Les postes d’inspection frontaliers doivent disposer:
 
-83
+82
 
-26
+24
 
 1.
 
@@ -1955,7 +1848,7 @@ d’un local d’inspection dans lequel les produits peuvent être examinés et 
 échantillons prélevés pour des tests ultérieurs; le lieu de prélèvement des
 échantillons peut se situer dans le local de contrôle;
 
-27
+25
 
 916.443.10
 
@@ -1998,7 +1891,7 @@ par le biais de Traces;
 k.
 
 des services d’une entreprise apte à procéder aux traitements prévus par
-l’OESPA84;
+l’OESPA83;
 
 l.
 
@@ -2011,9 +1904,9 @@ m. d’installations pour l’entreposage temporaire des échantillons sous cont
 de la température dans l’attente de leur envoi au laboratoire, ainsi que de
 conteneurs adaptés au transport de ces échantillons.
 
-84
+83
 
-28
+26
 
 RS 916.441.22
 
@@ -2026,7 +1919,7 @@ Annexe 3
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 27 mai 1981 sur la protection des animaux85
+1. Ordonnance du 27 mai 1981 sur la protection des animaux84
 Titre précédant l’art. 57
 …
 Art. 57
@@ -2037,13 +1930,13 @@ Art. 66a et 66b
 …
 
 2. Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine
-des médicaments86
+des médicaments85
 Art. 35, al. 2 et 3
 …
 
-85
+84
 
-86
+85
 
 RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
 2001 1337 annexe ch. I 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1.
@@ -2051,26 +1944,26 @@ RO 2008 2985 annexe 6 ch. I]
 RS 812.212.1. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
 
-29
+27
 
 916.443.10
 
 Agriculture
 
-3. Ordonnance du 26 novembre 2003 sur le bétail de boucherie87
+3. Ordonnance du 26 novembre 2003 sur le bétail de boucherie86
 Titre précédant l’art. 25a
 …
 Art. 25a
 …
 
-4. Ordonnance du 27 juin 1995 sur les épizooties88
+4. Ordonnance du 27 juin 1995 sur les épizooties87
 Art. 303
 …
 
+86
 87
-88
 
-30
+28
 
 RS 916.341. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
