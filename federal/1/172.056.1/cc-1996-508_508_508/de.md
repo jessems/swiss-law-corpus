@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.056.1
 
-vom 16. Dezember 1994 (Stand am 1. Januar 2008)
+vom 16. Dezember 1994 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -83,7 +83,8 @@ d.4 die Post- und Automobildienste der Schweizerischen Post, soweit sie nicht
 Tätigkeiten in Konkurrenz zu Dritten ausüben, welche dem GATT-Übereinkommen nicht unterstehen. Die Automobildienste der Schweizerischen Post
 unterstehen dem Gesetz zudem nur für Aufträge, die sie zur Durchführung
 ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports
-vergeben.
+vergeben;
+e.5 das Eidgenössische Nuklearsicherheitsinspektorat.
 2 Der
 
 Bundesrat bezeichnet die öffentlich-rechtlichen und die privatrechtlichen
@@ -103,6 +104,11 @@ Art. 3
 Ausnahmen
 
 1 Dieses Gesetz ist nicht anwendbar für:
+
+4
+5
+
+2
 
 a.
 
@@ -128,23 +134,21 @@ e.
 
 die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 
+Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
+in Kraft seit 1. Jan. 1998 (SR 783.1).
+Eingefügt durch Art. 25 Ziff. 1 des BG vom 22. Juni 2007 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.2).
+
+Öffentliches Beschaffungswesen - BG
+
+172.056.1
+
 2 Die Auftraggeberin braucht einen Auftrag nicht nach den Bestimmungen dieses
 
 Gesetzes zu vergeben, wenn:
 a.
 
-4
-
-2
-
 dadurch die Sittlichkeit oder die öffentliche Ordnung und Sicherheit gefährdet sind;
-
-Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (SR 783.1).
-
-Öffentliches Beschaffungswesen - BG
-
-172.056.1
 
 b.
 
@@ -178,7 +182,8 @@ Begriffe
 
 a.
 
-Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder einer Anbieterin über die Beschaffung beweglicher Güter, namentlich
+Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter
+oder einer Anbieterin über die Beschaffung beweglicher Güter, namentlich
 durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 
 b.
@@ -202,10 +207,21 @@ Umfang des Auftrags
 
 1 Dieses Gesetz ist nur anwendbar, wenn der geschätzte Wert des zu vergebenden
 
-öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:
+öffentlichen Auftrages folgenden Schwellenwert ohne Mehrwertsteuer erreicht:6
 a.
+6
 
 263 000 Franken bei Lieferungen;
+
+Für das Jahr 2009 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Lieferungen und
+Dienstleistungen nach Art. 2 Abs. 2 (Art. 1 der V des EVD vom 27. Nov. 2008 –
+SR 172.056.12).
+
+3
+
+172.056.1
+
+Weisungen an die Verwaltung
 
 b.
 
@@ -215,15 +231,12 @@ c.
 
 10,07 Millionen Franken bei Bauwerken;
 
-3
+d.7
 
-172.056.1
-
-Weisungen an die Verwaltung
-
-d.5 806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
+806 000 Franken bei Lieferungen und Dienstleistungen im Auftrag einer
 Auftraggeberin nach Artikel 2 Absatz 2 oder für Aufträge, welche die Automobildienste der Schweizerischen Post zur Durchführung ihrer in der
-Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.6
+Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben.
+
 2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) passt die Schwellenwerte
 
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch
@@ -263,8 +276,7 @@ Verfahrensgrundsätze
 
 a.
 
-5
-6
+7
 
 4
 
@@ -272,9 +284,6 @@ Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlun
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
-Für das Jahr 2008 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Lieferungen und
-Dienstleistungen nach Art. 2 Abs. 2 (Art. 1 der V des EVD vom 26. Nov. 2007 – SR
-172.056.12).
 
 Öffentliches Beschaffungswesen - BG
 
@@ -290,12 +299,13 @@ gewährleisten. Massgebend sind die Bestimmungen am Ort der Leistung.
 c.
 
 Sie vergibt den Auftrag nur an Anbieter oder Anbieterinnen, welche für jene
-Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit gewährleisten.
+Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz
+erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit gewährleisten.
 
 d.
 
-Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23
-Absätze 2 und 3 zu erteilenden Auskünfte.
+Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der
+Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23 Absätze 2 und 3 zu erteilenden Auskünfte.
 
 2 Der Auftraggeberin steht das Recht zu, die Einhaltung der Arbeitsschutzbestim-
 
@@ -308,7 +318,8 @@ Eignungskriterien
 
 1 Die Auftraggeberin kann die Anbieter und Anbieterinnen auffordern, einen Nach-
 
-weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu erbringen. Sie stellt dazu Eignungskriterien auf.
+weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu
+erbringen. Sie stellt dazu Eignungskriterien auf.
 2 Sie gibt die Eignungskriterien und die erforderlichen Nachweise in der Ausschrei-
 
 bung oder in den Ausschreibungsunterlagen bekannt.
@@ -437,7 +448,7 @@ wird, muss einzeln ausgeschrieben werden.
 
 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schweizerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
 Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
-Prüfungssystems nach Artikel 10 ausschreiben.7
+Prüfungssystems nach Artikel 10 ausschreiben.8
 
 Art. 19
 
@@ -481,7 +492,7 @@ Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Le
 
 ihrer Bedeutung aufzuführen.
 
-7
+8
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
@@ -495,7 +506,7 @@ Weisungen an die Verwaltung
 3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach
 
 dem Kriterium des niedrigsten Preises erfolgen.
-Art. 228
+Art. 229
 
 Vertragsschluss
 
@@ -559,7 +570,7 @@ organ.
 
 Zusammenhang mit Bauvorhaben sind die Ausschreibung und der Zuschlag wenigstens in der Amtssprache des Standortes der Baute zu veröffentlichen, bei allen
 übrigen Lieferungen und Dienstleistungen in wenigstens zwei Amtssprachen.
-8
+9
 
 8
 
@@ -591,9 +602,9 @@ Anwendbares Recht
 verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
 2 Für das Verfügungsverfahren nach dem 4. Abschnitt sind zudem die Artikel 22a,
 
-24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 19689 über das
+24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196810 über das
 Verwaltungsverfahren nicht anwendbar.
-Art. 2710
+Art. 2711
 
 Beschwerde
 
@@ -610,16 +621,16 @@ Aufschiebende Wirkung
 1 Die Beschwerde hat keine aufschiebende Wirkung.
 2 Das Bundesverwaltungsgericht kann die aufschiebende Wirkung auf Gesuch hin
 
-erteilen.11
+erteilen.12
 Art. 29
 
 Anfechtbare Verfügungen
 
 Als durch Beschwerde selbständig anfechtbare Verfügungen gelten:
 
-9
 10
 11
+12
 
 a.
 
@@ -666,7 +677,7 @@ Art. 31
 Beschwerdegründe
 
 Im Beschwerdeverfahren kann die Unangemessenheit nicht gerügt werden.
-Art. 3212
+Art. 3213
 
 Beschwerdeentscheid
 
@@ -676,7 +687,7 @@ verbindlichen Weisungen an die Auftraggeberin zurück.
 2 Erweist sich die Beschwerde als begründet und ist der Vertrag mit dem Anbieter
 
 oder der Anbieterin bereits abgeschlossen worden, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die angefochtene Verfügung Bundesrecht verletzt.
-Art. 3313
+Art. 3314
 
 Revision
 
@@ -689,12 +700,11 @@ Schadenersatz
 1 Der Bund oder die Auftraggeberinnen ausserhalb der ordentlichen Bundesverwal-
 
 tung haften für einen Schaden, den sie durch eine Verfügung verursacht haben,
-deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33
-festgestellt worden ist.
+deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 festgestellt worden ist.
 2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
 
 oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195814 anwendbar.
+3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195815 anwendbar.
 
 Art. 35
 
@@ -704,9 +714,9 @@ Schadenersatzbegehren und Frist
 
 traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Stelle.
 
-12
 13
 14
+15
 
 10
 
@@ -723,7 +733,7 @@ SR 170.32
 2 Gegen
 
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
-zulässig.15
+zulässig.16
 
 3 Das Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der Rechts-
 
@@ -734,9 +744,9 @@ Art. 36
 
 Änderung bisherigen Rechts
 
-Das Bundesrechtspflegegesetz vom 16. Dezember 194316 wird wie folgt geändert:
+Das Bundesrechtspflegegesetz vom 16. Dezember 194317 wird wie folgt geändert:
 Art. 100 Bst. x
-...
+…
 Art. 37
 
 Übergangsbestimmungen
@@ -752,12 +762,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199617
+Datum des Inkrafttretens: 1. Januar 199618
 
-15
 16
-
 17
+
+18
 
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).

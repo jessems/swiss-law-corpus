@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 1° gennaio 2008)
+del 16 dicembre 1994 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -78,7 +78,8 @@ Regolamenti per l'amministrazione
 d.4 i servizi postali e automobilistici della Posta svizzera, sempre che non esercitino attività in concorrenza con terzi non soggetti all’Accordo GATT. I
 servizi automobilistici della Posta svizzera sottostanno alla presente legge
 solo per commesse da essi appaltate per esercitare in Svizzera la loro attività
-nel settore del trasporto passeggeri.
+nel settore del trasporto passeggeri;
+e.5 l’Ispettorato federale della sicurezza nucleare.
 2 Il Consiglio federale designa le organizzazioni di diritto pubblico e privato che
 
 esercitano in Svizzera attività nei settori dell’erogazione dell’acqua e dell’energia,
@@ -125,6 +126,7 @@ dell’esercito.
 sizioni della presente legge se:
 
 4
+5
 
 2
 
@@ -143,6 +145,8 @@ sono lesi preesistenti diritti di protezione in materia di proprietà intellettu
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
+Introdotta dal n. 1 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.2).
 
 172.056.1
 
@@ -196,10 +200,11 @@ Entità della commessa
 1 La presente legge si applica unicamente se il valore stimato della commessa pub-
 
 blica da appaltare raggiunge il seguente valore soglia, esclusa l’imposta sul valore
-aggiunto:
+aggiunto:6
 
-5
 6
+
+7
 
 a.
 
@@ -213,18 +218,18 @@ c.
 
 10,07 milioni di franchi per opere edili;
 
-d.5
+d.7
 
 806i000 franchi per forniture e servizi su incarico di un committente giusta
 l’articolo 2 capoverso 2 o per commesse che i servizi automobilistici della
-Posta svizzera appaltano in esecuzione delle loro attività di trasporto passeggeri in Svizzera.6
+Posta svizzera appaltano in esecuzione delle loro attività di trasporto passeggeri in Svizzera.
 
+Per l’anno 2009 questi valori soglia ammontano rispettivamente a 248 950 franchi per
+forniture, a 248 950 franchi per prestazioni di servizi, a 9,575 milioni di franchi per opere
+edili e a 766 000 franchi per forniture e servizi su incarico di un committente giusta l’art.
+2 cpv. 2 (art. 1 dell’O del DFE del 27 nov. 2008; RS 172.056.12).
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Per l’anno 2008 questi valori soglia ammontano rispettivamente a 248 950 franchi per
-forniture, a 248 950 franchi per prestazioni di servizi, a 9,575 milioni di franchi per opere
-edili ed a franchi 766 000 franchi per forniture e servizi su incarico di un committente,
-giusta la lett. d (art. 1 dell’O del DFE del 26 nov. 2007 – RS 172.056.12).
 
 3
 
@@ -234,7 +239,7 @@ Regolamenti per l'amministrazione
 
 2 D’intesa con il Dipartimento federale delle finanze (DFF), il Dipartimento federale
 
-dell’economia (DFE)7 adegua periodicamente i valori soglia ai dati dell’Accordo
+dell’economia (DFE)8 adegua periodicamente i valori soglia ai dati dell’Accordo
 GATT.
 Art. 7
 
@@ -273,7 +278,7 @@ Principi procedurali
 
 principi:
 
-7
+8
 
 4
 
@@ -294,7 +299,9 @@ parità tra uomo e donna, in ambito salariale, ai lavoratori che forniscono pres
 
 d.
 
-il committente tutela la natura confidenziale di tutti i dati comunicatigli dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
+il committente tutela la natura confidenziale di tutti i dati comunicatigli
+dall’offerente. Sono salve le comunicazioni che saranno pubblicate dopo
+l’aggiudicazione e le informazioni previste dall’articolo 23 capoversi 2 e 3.
 
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
@@ -320,7 +327,7 @@ Art. 10
 
 Sistema di verifica
 
-1 Il committente8 può disporre un sistema di verifica dell’idoneità al quale saranno
+1 Il committente9 può disporre un sistema di verifica dell’idoneità al quale saranno
 
 sottoposti gli offerenti.
 2 Gli offerenti che soddisfano i criteri di cui all’articolo 9 vengono iscritti in un
@@ -369,7 +376,7 @@ del bando, dell’aggiudicazione e del contratto.
 
 nazionali che traspongono norme internazionali.
 
-8
+9
 
 Termine rettificato dalla Commissione di redazione dell’AF [art. 33 LRC –
 RU 1974 1051].
@@ -443,7 +450,7 @@ trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
 Acquisti pubblici
 
 determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
-queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.9
+queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.10
 Art. 19
 
 Requisiti formali
@@ -481,13 +488,13 @@ Criteri d’aggiudicazione
 
 minata considerando diversi criteri, segnatamente il termine, la qualità, il prezzo,
 l’economicità, i costi d’esercizio, il servizio clientela, l’opportunità della prestazione, l’estetica, la compatibilità ambientale e il valore tecnico.
-2 I criteri di aggiudicazione devono essere indicati nei documenti del bando, in or-
+2 I criteri di aggiudicazione devono essere indicati nei documenti del bando, in
 
-dine d’importanza.
+ordine d’importanza.
 3 Trattandosi di beni ampiamente standardizzati, l’aggiudicazione dell’appalto può
 
 avvenire anche tenendo conto unicamente del criterio del minor prezzo.
-Art. 2210
+Art. 2211
 
 Conclusione del contratto
 
@@ -499,8 +506,8 @@ sospensivo giusta l’articolo 28 capoverso 2.
 
 committente comunica senza indugio la conclusione del contratto al Tribunale
 amministrativo federale.
-9
 10
+11
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
@@ -550,7 +557,8 @@ fossero contrarie al diritto federale o lesive di interessi pubblici;
 
 b.
 
-fossero lesi interessi economici legittimi degli offerenti o la concorrenza leale tra gli stessi.
+fossero lesi interessi economici legittimi degli offerenti o la concorrenza
+leale tra gli stessi.
 
 Art. 24
 
@@ -588,11 +596,11 @@ strativa federale, sempre che la presente legge non disponga altrimenti.
 
 Acquisti pubblici
 
-2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196811
+2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196812
 sulla procedura amministrativa non si applicano alla procedura decisionale prevista
 nella sezione 4.
 
-Art. 2712
+Art. 2713
 
 Ricorso
 
@@ -609,7 +617,7 @@ Effetto sospensivo
 1 Il ricorso non ha effetto sospensivo.
 2 Il Tribunale amministrativo federale può accordare, su richiesta, l’effetto sospen-
 
-sivo.13
+sivo.14
 Art. 29
 
 Decisioni impugnabili
@@ -646,9 +654,9 @@ Motivi di ricorso
 
 Nell’ambito della procedura di ricorso non può essere addotto il motivo dell’inadeguatezza.
 
-11
 12
 13
+14
 
 RS 172.021
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -659,7 +667,7 @@ federale, in vigore dal 1° gen. 2007 (RS 173.32).
 9
 
 172.056.1
-Art. 3214
+Art. 3215
 
 Regolamenti per l'amministrazione
 
@@ -672,7 +680,7 @@ pratica al committente con istruzioni vincolanti.
 
 il Tribunale amministrativo federale accerta unicamente in quale misura la decisione
 impugnata violi il diritto federale.
-Art. 3315
+Art. 3316
 
 Revisione
 
@@ -689,7 +697,7 @@ o 33.
 2 La responsabilità di cui al capoverso 1 si limita alle spese indispensabili a carico
 
 dell’offerente, in relazione con la procedura di aggiudicazione e di ricorso.
-3 Per il rimanente, si applica la legge federale del 14 marzo 195816 sulla responsabi-
+3 Per il rimanente, si applica la legge federale del 14 marzo 195817 sulla responsabi-
 
 lità.
 Art. 35
@@ -699,12 +707,12 @@ Domanda di risarcimento dei danni e termine
 1 L’offerente presenta una domanda di risarcimento dei danni presso il committente.
 
 Il Consiglio federale designa il servizio cui spetta la decisione.
-2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.17
+2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.18
 
-14
 15
 16
 17
+18
 
 10
 
@@ -725,10 +733,10 @@ Art. 36
 
 Modificazione del diritto vigente
 
-La legge federale del 16 dicembre 194318 sull’organizzazione giudiziaria è
+La legge federale del 16 dicembre 194319 sull’organizzazione giudiziaria è
 modificata come segue:
 Art. 100 lett. x
-...
+…
 Art. 37
 
 Disposizioni transitorie
@@ -744,11 +752,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199619
-
-18
+Data dell’entrata in vigore: 1° gennaio 199620
 
 19
+
+20
 
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
