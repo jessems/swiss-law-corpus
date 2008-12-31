@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123075/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
@@ -320,14 +320,7 @@ l’admission à suivre le stage est de 400 à 1200 francs.
 
 6. Voies de droit
 Art. 25
-1 Les décisions de la commission des examens de notaire ainsi que celles de son président ou de sa
-
-présidente peuvent faire l’objet d’un recours devant la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques.
-2 Il ne peut être formé recours contre les résultats des examens que pour violation du droit.
-3 Pour le surplus, la loi sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] est
-
-applicable.
+... [Abrogé le 29. 10. 2008]
 7. Dispositions transitoires et dispositions finales
 Art. 26
 Brevet d’avocat
@@ -344,11 +337,14 @@ Art. 29
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 Berne, le 25 octobre 2006
-
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
-
 Appendice
+
 25.10.2006 O
 ROB 06–119; en vigueur dès le 1. 1. 2007
+Modification
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
