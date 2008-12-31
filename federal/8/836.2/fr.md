@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Loi fédérale du 24 mars 2006 sur les allocations familiales et les aides financières aux organisations familiales (Loi sur les allocations familiales, LAFam)"
 short: "LAFam"
 lang: "fr"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20070301-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales∗
 836.2
 
 (Loi sur les allocations familiales, LAFam)
-du 24 mars 2006 (Etat le 1er mars 2007)
+du 24 mars 2006 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 116, al. 2 et 4, de la Constitution1,
@@ -143,7 +143,7 @@ RS 210
 
 836.2
 
-Loi
+Loi fédérale
 
 Art. 5
 
@@ -283,7 +283,7 @@ RS 831.10
 
 836.2
 
-Loi
+Loi fédérale
 
 Art. 13
 
@@ -456,7 +456,7 @@ RS 836.1
 
 836.2
 
-Loi
+Loi fédérale
 
 Section 3
 
@@ -602,7 +602,7 @@ RS 831.10
 
 836.2
 
-Loi
+Loi fédérale
 
 c.
 
@@ -657,7 +657,7 @@ Référendum et entrée en vigueur
 
 deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
 premier jour du quatrième mois qui suit son acceptation par le peuple.
-Date de l'entrée en vigueur23: 1er janvier 2009
+Date de l’entrée en vigueur23: 1er janvier 2009
 Art. 17 et 26, al. 3: 1er mars 2007
 
 22
@@ -680,165 +680,58 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 1. Loi du 24 mars 2000 sur le personnel de la Confédération24
 Art. 31, al. 1
-1 Le Conseil fédéral définit les prestations versées à l’employé pour l’entretien des
-enfants en complément des allocations familiales prévues par les régimes cantonaux
-d’allocations familiales.
+…
 
 2. Loi fédérale du 20 juin 1952 sur les allocations familiales
 dans l’agriculture25
 Art. 1a, al. 3
-3 Les travailleurs agricoles n’ont droit à l’allocation de ménage que s’ils séjournent
-
-en Suisse avec leur famille (art. 13, al. 2, LPGA26). L’octroi de l’allocation pour
-enfant et de l’allocation de formation professionnelle, en faveur des enfants vivant à
-l’étranger est réglé conformément à l’art. 4, al. 3, de la loi du 24 mars 2006 sur les
-allocations familiales (LAFam)27.
+…
 Art. 2, titre et al. 1, 3 et 4
-Genres d’allocations et montants
-1 Les
-
-allocations familiales versées aux travailleurs agricoles consistent en une
-allocation de ménage, ainsi qu’une allocation pour enfant et une allocation de formation professionnelle au sens de l’art. 3, al. 1, LAFam28.
-
-3 Les montants de l’allocation pour enfant et de l’allocation de formation profes-
-
-sionnelle correspondent aux montants minimaux fixés à l’art. 5, al. 1 et 2, LAFam;
-ils sont toutefois supérieurs de 20 francs en zone de montagne.
+…
 4 Abrogé
+
+Art. 4
+…
+Art. 4a
+…
+Art. 7
+…
+Art. 9
+…
 
 24
 25
-26
-27
-28
 
 10
 
-RS 172.220.1
-RS 836.1
-RS 830.1
-RS 836.2
-RS 836.2
+RS 172.220.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 836.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Loi fédérale
 
 836.2
 
-Loi
-
-Art. 4
-
-Droit aux allocations familiales
-
-En cas d’engagement à titre permanent, seules des allocations entières sont versées.
-A droit aux allocations la personne qui paye des cotisations AVS sur un revenu
-annuel provenant d’une activité lucrative et correspondant au minimum à la moitié
-du montant annuel de la rente de vieillesse complète minimale de l’AVS.
-Art. 4a
-
-Paiement d’un salaire correspondant aux taux locaux usuels
-
-Les allocations familiales ne peuvent être versées que si le salaire payé par
-l’employeur correspond au moins aux taux locaux usuels pour les travailleurs agricoles.
-Art. 7
-
-Genres d’allocations et montants
-
-Les allocations familiales versées aux petits paysans se composent de l’allocation
-pour enfant et de l’allocation de formation professionnelle, au sens de l’art. 3, al. 1,
-LAFam29. Les montants de ces allocations correspondent à ceux fixés à l’art. 5, al. 1
-et 2, LAFam; ils sont toutefois supérieurs de 20 francs en zone de montagne.
-Art. 9
-
-Allocation pour enfant et allocation de formation professionnelle
-
-1 Donnent droit aux allocations prévues à l’art. 3, al. 1, LAFam30 les enfants visés à
-
-l’art. 4, al. 1, de cette loi.
-2 Les dispositions suivantes de la LAFam sont applicables par analogie, même si
-
-elles s’écartent de la LPGA31:
-a.
-
-art. 6 (interdiction du cumul);
-
-b.
-
-art. 7 (concours de droits);
-
-c.
-
-art. 8 (allocations familiales et contribution d’entretien);
-
-d.
-
-art. 9 (versement à des tiers);
-
-e.
-
-art. 10 (insaisissabilité).
-
 Art. 10, titre et al. 2 et 3
-Exercice simultané d’une activité lucrative en qualité de travailleur
-agricole et de petit paysan
-2 Si les petits paysans exerçant leur activité à titre principal exercent temporairement
+…
+Art. 14, al. 3
+Abrogé
+Art. 24
+…
+Art. 25, titre et al. 1
+…
 
-une activité de travailleurs agricoles, ils peuvent choisir pour cette période une des
-deux sortes d’allocation.
-3 Les petits paysans qui exercent leur activité à titre accessoire ainsi que les exploi-
+3. Loi du 25 juin 1982 sur l’assurance-chômage26
+Art. 22, al. 1
+…
 
-tants d’alpages n’ont droit aux allocations familiales que pour le temps qu’ils consacrent à l’exploitation de leur domaine agricole ou de l’alpage.
-29
-30
-31
+26
 
-RS 836.2
-RS 836.2
-RS 830.1
+RS 837. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 11
 
 836.2
 
-Allocations familiales
-
-Art. 14, al. 3
-Abrogé
-Art. 24
-
-Relation avec le droit cantonal
-
-En complément de la présente loi, les cantons peuvent fixer des allocations plus
-élevées ainsi que d’autres genres d’allocations familiales; ils peuvent en outre percevoir des contributions spéciales en vue de leur financement.
-Art. 25, titre et al. 1
-Application de la LAFam32 et de la LAVS33
-1 Si la présente loi et la LPGA34 ne règlent pas l’exécution de manière exhaustive,
-
-les dispositions de la LAFam et de la LAVS sont applicables par analogie.
-
-3. Loi du 25 juin 1982 sur l’assurance-chômage35
-Art. 22, al. 1
-1 L’indemnité journalière pleine et entière s’élève à 80 % du gain assuré. L’assuré
-
-perçoit en outre un supplément qui correspond au montant, calculé par jour, de
-l’allocation pour enfant et l’allocation de formation professionnelle légales auxquelles il aurait droit s’il avait un emploi. Ce supplément n’est versé qu’aux conditions
-suivantes:
-
-32
-33
-34
-35
-
 12
 
-a.
-
-les allocations ne sont pas versées à l’assuré durant la période de chômage;
-
-b.
-
-aucune personne exerçant une activité lucrative ne peut faire valoir de droit
-aux allocations pour ce même enfant.
-
-RS 836.2
-RS 831.10
-RS 830.1
-RS 837.0
+Allocations familiales
