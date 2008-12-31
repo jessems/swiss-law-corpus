@@ -3,359 +3,221 @@ jurisdiction: "OW"
 number: "783.21"
 title: "Ölwehrverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67865/de"
+version: "2009-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/783.21/versions/1266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13227"
-format: "pdf"
+format: "lexwork"
 ---
 
 783.21
-Ölwehrverordnung
-vom 29. Januar 19761
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-in Ausführung von Artikel 5 Absatz 3 des Bundesgesetzes über den Schutz
-der Gewässer gegen Verunreinigung vom 8. Oktober 19712, Artikel 10
-Absatz 3 der allgemeinen Gewässerschutzverordnung vom 19. Juni 19723
-und Artikel 32 der Verordnung zum Schutze der Gewässer gegen Verunreinigung durch wassergefährdende Flüssigkeiten vom 19. Juni 19724,
-gestützt auf Artikel 31 Absatz 3, Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 19685,
+Ölwehrverordnung
+
+vom 29.01.1976 (Stand 01.01.2009)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+in Ausführung von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer (GSchG) vom 24. Januar 1991[^1],
+
+gestützt auf Artikel 31 Absatz 3, Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^2], \*
+
 als Verordnung:
 
-I. Zweck und Organisation der Ölwehr
-Art. 1
+# 1. Zweck und Organisation der Ölwehr
 
-Zweck
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Zum Schutze der unter- und oberirdischen Gewässer vor Verunreinigung durch wassergefährdende Flüssigkeiten (Ölunfälle und dergleichen) wird ein Schadendienst, nachstehend Ölwehr genannt, geschaffen.
 
-Zum Schutze der unter- und oberirdischen Gewässer vor Verunreinigung
-durch wassergefährdende Flüssigkeiten (Ölunfälle und dergleichen) wird ein
-Schadendienst, nachstehend Ölwehr genannt, geschaffen.
-2
+<sup>2</sup> Die Ölwehr ist Aufgabe von Kanton und Gemeinden.
 
-Die Ölwehr ist Aufgabe von Kanton und Gemeinden.
+###### Art. 2 Organisation
 
-Art. 2
+<sup>1</sup> Die Durchführung der Ölwehr wird den Gemeindefeuerwehren gemäss Organisation und Verantwortlichkeit der Gesetzgebung über den vorbeugenden Brandschutz und die Feuerwehr[^3] übertragen. Kleinere Schadenfälle werden, soweit möglich, durch die Polizeiorgane oder den kantonalen Strassendienst behoben. Wenn nötig können durch das Schadenplatzkommando weiteres geeignetes Personal der Kantons- oder der Gemeindeverwaltungen sowie private Unternehmungen zugezogen werden. \*
 
-Organisation
+<sup>2</sup> In Sarnen und Engelberg werden regionale Ölwehrstützpunkte eingerichtet und betrieben.
 
-1
-Die Durchführung der Ölwehr wird den Gemeindefeuerwehren gemäss
-Organisation und Verantwortlichkeit der Gesetzgebung über die Feuerwehr6
-übertragen. Kleinere Schadenfälle werden, soweit möglich, durch die
-Polizeiorgane oder den kantonalen Strassendienst behoben. Wenn nötig
-können durch das Schadenplatzkommando weiteres geeignetes Personal
-der Staats- und der Gemeindeverwaltungen sowie private Unternehmungen
-zugezogen werden.7
-2
+<sup>3</sup> Für Autobahnen, Flugplätze, Bahnanlagen, Fabrikbetriebe, Tanklager und dergleichen kann das Volkswirtschaftsdepartement im Einvernehmen mit dem Amt für Landwirtschaft und Umwelt, dem Feuerwehrinspektorat, den Gemeinden und den Betriebsleitungen besondere Regelungen treffen. \*
 
-In Sarnen und Engelberg werden regionale Ölwehrstützpunkte eingerichtet
-und betrieben.
-3
+<sup>4</sup> Das Volkswirtschaftsdepartement kann mit Dritten Verträge über Hilfskräfte und Einsatzmittel abschliessen. \*
 
-Für Autobahnen, Flugplätze, Bahnanlagen, Fabrikbetriebe, Tanklager und
-dergleichen kann das Volkswirtschaftsdepartement8 im Einvernehmen mit
-dem Amt für Landwirtschaft und Umwelt9, dem Feuerwehrinspektorat, den
-Gemeinden und den Betriebsleitungen besondere Regelungen treffen.
-4
+###### Art. 3 Interkantonale Hilfe
 
-Das Volkswirtschaftsdepartement kann mit Dritten Verträge über Hilfskräfte
-und Einsatzmittel abschliessen.
-Art. 3
+<sup>1</sup> Der Regierungsrat ist berechtigt, interkantonale Vereinbarungen über die gegenseitige Hilfeleistung abzuschliessen.
 
-Interkantonale Hilfe
+<sup>2</sup> Die Stützpunkte Sarnen und Engelberg sind gegen Ersatz der Auslagen zur gegenseitigen interkantonalen Hilfeleistung verpflichtet.
 
-1
-Der Regierungsrat ist berechtigt, interkantonale Vereinbarungen über die
-gegenseitige Hilfeleistung abzuschliessen.
-2
-Die Stützpunkte Sarnen und Engelberg sind gegen Ersatz der Auslagen
-zur gegenseitigen interkantonalen Hilfeleistung verpflichtet.
+###### Art. 4 Ausrüstung
 
-Art. 4
+<sup>1</sup> Die Gemeinde-Ölwehren verfügen über einen Ölwehranhänger mit Ölwehrbesteck und Ölbindematerial.
 
-Ausrüstung
+<sup>2</sup> Die Stützpunkte Sarnen und Engelberg verfügen über ein Ölwehrfahrzeug, eine verstärkte Ausrüstung und eine grössere Menge Ölbindematerial.
 
-1
-Die Gemeinde-Ölwehren verfügen über einen Ölwehranhänger mit
-Ölwehrbesteck und Ölbindematerial.
+<sup>3</sup> Der Kanton unterhält ein Depot an Ölbindematerial.
 
-Ölwehrverordnung
+<sup>4</sup> Bei grösseren Kläranlagen, bei Ölumschlagstellen und auf Fahrzeugen, die wassergefährdende Flüssigkeiten transportieren, muss Ölbinde- und Behelfsmaterial im Depot gehalten bzw. mitgeführt werden. Das Bestandesverzeichnis ist der örtlichen Ölwehr abzugeben.
 
-783.21
+<sup>5</sup> Das Amt für Landwirtschaft und Umwelt kontrolliert mindestens einmal jährlich die Ausrüstung sowie die vorgeschriebenen Materialdepots der Ölwehr in den Gemeinden und der Privaten in bezug auf sachgemässe Lagerung und Vollständigkeit. \*
 
-2
+# 2. Ausbildung und Kosten
 
-Die Stützpunkte Sarnen und Engelberg verfügen über ein Ölwehrfahrzeug,
-eine verstärkte Ausrüstung und eine grössere Menge Ölbindematerial.
-3
+###### Art. 5 Ausbildung
 
-Der Kanton unterhält ein Depot an Ölbindematerial.
+<sup>1</sup> Das Feuerwehrinspektorat regelt und organisiert die Ausbildung der Ölwehrmannschaft im Einvernehmen mit dem Amt für Landwirtschaft und Umwelt und den Gemeinden. \*
 
-4
+<sup>2</sup> Es sind in allen Gemeinden jährlich Ölwehrübungen durchzuführen.
 
-Bei grösseren Kläranlagen, bei Ölumschlagstellen und auf Fahrzeugen, die
-wassergefährdende Flüssigkeiten transportieren, muss Ölbinde- und
-Behelfsmaterial im Depot gehalten bzw. mitgeführt werden. Das Bestandesverzeichnis ist der örtlichen Ölwehr abzugeben.
-5
+<sup>3</sup> Das Feuerwehrinspektorat überwacht in Zusammenarbeit mit dem Amt für Landwirtschaft und Umwelt die fachgemässe Ausbildung der Ölwehr in den Gemeinden. \*
 
-Das Amt für Landwirtschaft und Umwelt kontrolliert mindestens einmal
-jährlich die Ausrüstung sowie die vorgeschriebenen Materialdepots der
-Ölwehr in den Gemeinden und der Privaten in bezug auf sachgemässe
-Lagerung und Vollständigkeit.
+###### Art. 6 Kostentragung a. Ausbildungskosten
 
-II. Ausbildung und Kosten
-Art. 5
+<sup>1</sup> Die Kosten für die Grundausbildung der Ölwehr übernehmen der Kanton und die Gemeinden. Sie tragen je zur Hälfte das Taggeld der Kursteilnehmer. Allgemeine Kurskosten, Instruktoren-Honorar, Verpflegung, Reiseentschädigungen, Übungs- und Kursmaterial werden voll vom Kanton übernommen. Die Entschädigungen richten sich nach den Ansätzen für die Feuerwehr.
 
-Ausbildung
+<sup>2</sup> Die Kosten für die weitere Ausbildung und Übungen in den Gemeinden gehen zu Lasten der Gemeinden.
 
-1
+###### Art. 7 b. Materialkosten
 
-Das Feuerwehrinspektorat regelt und organisiert die Ausbildung der
-Ölwehrmannschaft im Einvernehmen mit dem Amt für Landwirtschaft und
-Umwelt und den Gemeinden.
-2
+<sup>1</sup> Die Kosten für das Material der Ölwehren in den Gemeinden wie Anhänger, Ölwehrbesteck und Ölbindematerial, werden von den Gemeinden getragen.
 
-Es sind in allen Gemeinden jährlich Ölwehrübungen durchzuführen.
+<sup>2</sup> Die Kosten der Anschaffung der Ölwehrfahrzeuge für die Stützpunkte Sarnen und Engelberg sowie ihrer über das Material gemäss Abs. 1 hinausgehenden, verstärkten Ausrüstung werden vom Kanton übernommen.
 
-3
+###### Art. 8 c. Unterhalts- und Verbrauchskosten
 
-Das Feuerwehrinspektorat überwacht in Zusammenarbeit mit dem Amt für
-Landwirtschaft und Umwelt die fachgemässe Ausbildung der Ölwehr in den
-Gemeinden.
-Art. 6
+<sup>1</sup> Der Verursacher bzw. Pflichtige eines Schadenfalles hat gemäss Artikel 13 für den Ersatz der Ausrüstung und des Verbrauchsmaterials aufzukommen. Das Amt für Landwirtschaft und Umwelt regelt den Nachschub und die Verrechnung des Materials. \*
 
-Kostentragung
-a. Ausbildungskosten
+<sup>2</sup> Die Kosten für die Unterbringung und den Unterhalt des Materials, den Ersatz des Übungsmaterials und für den Betrieb der Anlagen gehen zu Lasten der Gemeinden.
 
-1
-Die Kosten für die Grundausbildung der Ölwehr übernehmen der Kanton
-und die Gemeinden. Sie tragen je zur Hälfte das Taggeld der Kursteilnehmer. Allgemeine Kurskosten, Instruktoren-Honorar, Verpflegung, Reiseentschädigungen, Übungs- und Kursmaterial werden voll vom Kanton
-übernommen. Die Entschädigungen richten sich nach den Ansätzen für die
-Feuerwehr.
-2
-Die Kosten für die weitere Ausbildung und Übungen in den Gemeinden
-gehen zu Lasten der Gemeinden.
+<sup>3</sup> Die Kosten für den Betrieb der Ölwehrfahrzeuge und den Unterhalt des verstärkten Ölwehrmaterials der Stützpunkte Sarnen und Engelberg werden vom Kanton übernommen.
 
-Art. 7
+# 3. Massnahmen bei Ölunfällen
 
-b. Materialkosten
+###### Art. 9 Meldepflicht
 
-1
-Die Kosten für das Material der Ölwehren in den Gemeinden wie
-Anhänger, Ölwehrbesteck und Ölbindematerial, werden von den Gemeinden
-getragen.
-2
+<sup>1</sup> Ölunfälle oder ähnliche Schadenereignisse müssen ohne Verzug der Polizei gemeldet werden.
 
-Die Kosten der Anschaffung der Ölwehrfahrzeuge für die Stützpunkte
-Sarnen und Engelberg sowie ihrer über das Material gemäss Abs. 1
-hinausgehenden, verstärkten Ausrüstung werden vom Kanton übernommen.
-Art. 8
+<sup>2</sup> Diese leiten die Meldung gemäss der Ölwehrorganisation weiter.
 
-c. Unterhalts- und Verbrauchskosten
+###### Art. 10 Pflichten des Verursachers
 
-1
+<sup>1</sup> Der Verursacher wie der Pflichtige haben im Rahmen des Möglichen alle zur Verhinderung oder Behebung des Schadens erforderlichen Massnahmen zu treffen.
 
-Der Verursacher bzw. Pflichtige eines Schadenfalles hat gemäss Artikel 13
-für den Ersatz der Ausrüstung und des Verbrauchsmaterials aufzukommen.
-Das Amt für Landwirtschaft und Umwelt regelt den Nachschub und die
-Verrechnung des Materials.
-2
-Die Kosten für die Unterbringung und den Unterhalt des Materials, den
-Ersatz des Übungsmaterials und für den Betrieb der Anlagen gehen zu
-Lasten der Gemeinden.
+###### Art. 11 Massnahmen der Ölwehr
 
-Ölwehrverordnung
+<sup>1</sup> Die Gemeinde- bzw. Stützpunktölwehr trifft alle weitern erforderlichen Massnahmen zur Verhinderung und Behebung der Gewässerverunreinigung und sorgt für den nötigen Brandschutz.
 
-783.21
+<sup>2</sup> Bei Dringlichkeit, oder wenn zum vornherein feststeht, dass dem Haftpflichtigen die rechtlichen oder technischen Mittel fehlen, können die erforderlichen Massnahmen ohne Fristansetzung vom Schadenplatzkommandanten unverzüglich ergriffen werden.
 
-3
+###### Art. 12 Schadenplatzkommando
 
-Die Kosten für den Betrieb der Ölwehrfahrzeuge und den Unterhalt des
-verstärkten Ölwehrmaterials der Stützpunkte Sarnen und Engelberg werden
-vom Kanton übernommen.
+<sup>1</sup> Der Kommandant der Gemeindeölwehr übernimmt bis zum Eintreffen der Stützpunktölwehr das Schadenplatzkommando und gibt es nachher an dessen Kommandanten weiter.
 
-III. Massnahmen bei Ölunfällen
-Art. 9
+<sup>2</sup> Der Stützpunktkommandant kann, wenn nötig, die Hilfe weiterer Stellen anfordern.
 
-Meldepflicht
+<sup>3</sup> Der Vertreter des Amtes für Landwirtschaft und Umwelt löst den Schadenplatzkommandanten in der Leitung der Massnahmen ab, sobald die Mittel der Ölwehr nicht mehr benötigt werden und kein Brandschutz mehr erforderlich ist. Das Amt für Landwirtschaft und Umwelt kann für die Sanierung private Unternehmer und Fachleute zuziehen. \*
 
-1
-Ölunfälle oder ähnliche Schadenereignisse müssen ohne Verzug der
-Polizei gemeldet werden.
-2
+###### Art. 13 Eingriff in fremdes Eigentum
 
-Diese leiten die Meldung gemäss der Ölwehrorganisation weiter.
+<sup>1</sup> Die Ölwehrorgane sind berechtigt, zur Durchführung der erforderlichen Massnahmen in fremdes Eigentum einzugreifen.
 
-Art. 10
+# 4. Haftung und Rückgriff
 
-Pflichten des Verursachers
+###### Art. 14 Haftpflicht
 
-Der Verursacher wie der Pflichtige haben im Rahmen des Möglichen alle zur
-Verhinderung oder Behebung des Schadens erforderlichen Massnahmen zu
-treffen.
-Art. 11
+<sup>1</sup> Für die Kosten der zur Verhinderung oder Behebung von Schäden unter- oder oberirdischer Gewässer durch Ölunfälle oder ähnliche Schadenereignisse erforderlichen Massnahmen hat der Pflichtige im Sinne der eidgenössischen und kantonalen Gewässerschutzgesetzgebung aufzukommen.
 
-Massnahmen der Ölwehr
+<sup>2</sup> Vorbehalten bleibt die Haftung für die Schädigung von Gewässern aus anderen öffentlich-rechtlichen Vorschriften oder aus Zivilrecht.
 
-1
+###### Art. 15 Massgebliche Kosten
 
-Die Gemeinde- bzw. Stützpunktölwehr trifft alle weitern erforderlichen
-Massnahmen zur Verhinderung und Behebung der Gewässerverunreinigung
-und sorgt für den nötigen Brandschutz.
-2
+<sup>1</sup> Die Haftpflicht bezieht sich im Rahmen der Gewässerschutzgesetzgebung auf sämtliche Kosten für den Ölwehreinsatz, insbesondere für:
 
-Bei Dringlichkeit, oder wenn zum vornherein feststeht, dass dem
-Haftpflichtigen die rechtlichen oder technischen Mittel fehlen, können die
-erforderlichen Massnahmen ohne Fristansetzung vom Schadenplatzkommandanten unverzüglich ergriffen werden.
-Art. 12
+- a. Einsatz und Aufwendungen der Mannschaft einschliesslich eines angemessenen Anteils an der Ausbildung und Pikettstellung;
+- b. Einsatz und Aufwendungen der Kantons- und Gemeindeinstanzen;
+- c. Einsatz und Aufwendungen der beigezogenen Hilfskräfte und Mittel;
+- d. Verbrauchsmaterial, Transporte und Ablagerungen;
+- e. Einsatz und Instandstellung des Materials;
+- f. einen angemessenen Anteil an den Unterhalt und die Amortisation des Materials und der übrigen für die Ölwehr erforderlichen Einrichtungen;
+- g. Entschädigungsansprüche bei notwendigen Eingriffen in fremdes Eigentum.
 
-Schadenplatzkommando
+<sup>2</sup> Der Regierungsrat erlässt einen Tarif über die zu verrechnenden Kosten.[^4]
 
-1
+###### Art. 16 Kostentragung durch den Kanton und die Gemeinden
 
-Der Kommandant der Gemeindeölwehr übernimmt bis zum Eintreffen der
-Stützpunktölwehr das Schadenplatzkommando und gibt es nachher an
-dessen Kommandanten weiter.
-2
-Der Stützpunktkommandant kann, wenn nötig, die Hilfe weiterer Stellen
-anfordern.
-3
-Der Vertreter des Amtes für Landwirtschaft und Umwelt löst den
-Schadenplatzkommandanten in der Leitung der Massnahmen ab, sobald die
-Mittel der Ölwehr nicht mehr benötigt werden und kein Brandschutz mehr
-erforderlich ist. Das Amt für Landwirtschaft und Umwelt kann für die
-Sanierung private Unternehmer und Fachleute zuziehen.
+<sup>1</sup> Kann der Ersatzpflichtige nicht ermittelt werden oder ist er zahlungsunfähig, so fallen die Kosten für den Ölwehreinsatz gemäss Art. 15 je zur Hälfte zu Lasten des Kantons und der betreffenden Gemeinde.
 
-Art. 13
+###### Art. 17 Verfügung \*
 
-Eingriff in fremdes Eigentum
+<sup>1</sup> Das Amt für Landwirtschaft und Umwelt erlässt die als Folge von Ölunfällen erforderlichen Verfügungen und erstellt die Gesamtabrechnung.[^5] \*
 
-Die Ölwehrorgane sind berechtigt, zur Durchführung der erforderlichen
-Massnahmen in fremdes Eigentum einzugreifen.
+<sup>2–3</sup> … \*
 
-IV. Haftung und Rückgriff
-Art. 14
-1
+# 5. Schlussbestimmungen
 
-Haftpflicht
+###### Art. 18 Sanktionen
 
-Für die Kosten der zur Verhinderung oder Behebung von Schäden unteroder oberirdischer Gewässer durch Ölunfälle oder ähnliche Schadenereignisse erforderlichen Massnahmen hat der Pflichtige im Sinne der
-eidgenössischen und kantonalen Gewässerschutzgesetzgebung aufzukommen.
+<sup>1</sup> Zuwiderhandlungen gegen die Bestimmungen dieser Verordnung sowie pflichtwidriges Verhalten bei Ölunfällen und ähnlichen Schadenereignissen werden nach den Vorschriften der eidgenössischen und kantonalen Gewässerschutzgesetzgebung bestraft.
 
-Ölwehrverordnung
+###### Art. 19 Inkrafttreten, Vollzug
 
-783.21
+<sup>1</sup> Der Regierungsrat bestimmt nach Genehmigung durch den Bundesrat[^6], wann diese Verordnung in Kraft tritt.[^7]
 
-2
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-Vorbehalten bleibt die Haftung für die Schädigung von Gewässern aus
-anderen öffentlich-rechtlichen Vorschriften oder aus Zivilrecht.
-Art. 15
+**Informationen zum Erlass**
 
-Massgebliche Kosten
+Ursprüngliche Fundstelle: OGS 1976, 75
 
-1
-Die Haftpflicht bezieht sich im Rahmen der Gewässerschutzgesetzgebung
-auf sämtliche Kosten für den Ölwehreinsatz, insbesondere für:
-a. Einsatz und Aufwendungen der Mannschaft einschliesslich eines
-angemessenen Anteils an der Ausbildung und Pikettstellung;
-b. Einsatz und Aufwendungen der Kantons- und Gemeindeinstanzen;
-c. Einsatz und Aufwendungen der beigezogenen Hilfskräfte und Mittel;
-d. Verbrauchsmaterial, Transporte und Ablagerungen;
-e. Einsatz und Instandstellung des Materials;
-f. einen angemessenen Anteil an den Unterhalt und die Amortisation des
-Materials und der übrigen für die Ölwehr erforderlichen Einrichtungen;
-g. Entschädigungsansprüche bei notwendigen Eingriffen in fremdes Eigentum.
-2
+geändert durch
 
-Der Regierungsrat erlässt einen Tarif über die zu verrechnenden Kosten.
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13, Anhang Ziff. II.35),
+- das Gesetz über den vorbeugenden Brandschutz und die Feuerwehr (Feuerwehrgesetz) vom 23. Oktober 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 80)
 
-Art. 16
+OGS 1976, 75
 
-Kostentragung durch den Kanton
-und die Gemeinden
+# Änderungstabelle - Nach Beschluss
 
-Kann der Ersatzpflichtige nicht ermittelt werden oder ist er zahlungsunfähig,
-so fallen die Kosten für den Ölwehreinsatz gemäss Art. 15 je zur Hälfte zu
-Lasten des Kantons und der betreffenden Gemeinde.
-Art. 17
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.01.1976 | 01.05.1976 | Erlass | Erstfassung | OGS 1976, 75 |
+| 15.03.2007 | 01.08.2007 | Art. 2 Abs. 1 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 2 Abs. 3 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 2 Abs. 4 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 4 Abs. 5 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 5 Abs. 1 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 5 Abs. 3 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 8 Abs. 1 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 12 Abs. 3 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 17 | Titel geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 17 Abs. 1 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 17 Abs. 2 | aufgehoben | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 17 Abs. 3 | aufgehoben | OGS 2007, 13 |
+| 23.10.2008 | 01.01.2009 | Ingress | geändert | OGS 2008, 80 |
+| 23.10.2008 | 01.01.2009 | Art. 2 Abs. 1 | geändert | OGS 2008, 80 |
 
-Verfügung 10
+# Änderungstabelle - Nach Artikel
 
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.01.1976 | 01.05.1976 | Erstfassung | OGS 1976, 75 |
+| Ingress | 23.10.2008 | 01.01.2009 | geändert | OGS 2008, 80 |
+| Art. 2 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 2 Abs. 1 | 23.10.2008 | 01.01.2009 | geändert | OGS 2008, 80 |
+| Art. 2 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 2 Abs. 4 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 4 Abs. 5 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 5 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 5 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 8 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 12 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 17 | 15.03.2007 | 01.08.2007 | Titel geändert | OGS 2007, 13 |
+| Art. 17 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 17 Abs. 2 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
+| Art. 17 Abs. 3 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
 
-Das Amt für Landwirtschaft und Umwelt erlässt die als Folge von Ölunfällen
-erforderlichen Verfügungen und erstellt die Gesamtabrechnung.11
-2
-
-...12
-
-3
-
-...13
-
-V. Schlussbestimmungen
-Art. 18
-
-Sanktionen
-
-Zuwiderhandlungen gegen die Bestimmungen dieser Verordnung sowie
-pflichtwidriges Verhalten bei Ölunfällen und ähnlichen Schadenereignissen
-werden nach den Vorschriften der eidgenössischen und kantonalen
-Gewässerschutzgesetzgebung bestraft.
-Art. 19
-
-Inkrafttreten, Vollzug
-
-1
-
-Der Regierungsrat bestimmt nach Genehmigung durch den Bundesrat14,
-wann diese Verordnung in Kraft tritt.15
-2
-
-1
-
-2
-3
-4
-5
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-LB XV, 316; geändert durch das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
-AS 1972, 950
-AS 1972, 967
-AS 1972, 986
-GDB 101
-
-Ölwehrverordnung
-
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-
-783.21
-
-GDB 546
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.)
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.,
-Abs. 2); diese Änderung ist im ganzen Erlass berücksichtigt
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.,
-Abs. 1); diese Änderung ist im ganzen Erlass berücksichtigt
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.)
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.)
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.)
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.)
-Vom Bundesrat am 15. April 1976 genehmigt
-Vom Regierungsrat auf 1. Mai 1976 in Kraft gesetzt
+[^1]: SR 814.20
+[^2]: GDB 101.0
+[^3]: GDB 546
+[^4]: GDB 546.116
+[^5]: Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 35.)
+[^6]: Vom Bundesrat am 15. April 1976 genehmigt
+[^7]: Vom Regierungsrat auf 1. Mai 1976 in Kraft gesetzt
