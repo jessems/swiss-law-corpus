@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.131"
 title: "Promotionsordnung für das Kantonale Gymnasium Menzingen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/105402/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ GS 27, 451
 BGS 414.11
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.131
 §2
@@ -131,7 +131,7 @@ Schule aufgrund der Bestimmungen dieses Reglementes.
 Fassung gemäss Änderung vom 13. Jan. 2003 (GS 27, 623); in Kraft am 1. Jan. 2003.
 
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.131
 2
@@ -150,22 +150,17 @@ In der Regel werden die Promotionskonferenzen der Klassen zur Notenkonferenz der
 Promotions- und Notenkonferenz werden von der Rektorin bzw. vom
 Rektor geleitet.
 
-§8
-Rechtsmittel
-1
-Gegen einzelne Bewertungen im Semesterzeugnis kann gemäss § 84
-Bst. b des Schulgesetzes1) innert 20 Tagen seit der Mitteilung bei der Schulkommission Einsprache erhoben werden. Der Entscheid ist endgültig, wenn
-die angefochtene Bewertung keinen Einfluss auf die Promotion hat.
-2
-Gegen nicht endgültige Einspracheentscheide der Schulkommission
-kann gemäss § 85 Abs. 1 Bst. c des Schulgesetzes1) innert 20 Tagen seit der
-Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
+§ 8 …1)
 §9
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. August 2002 in Kraft.
+2
+Die Bestimmungen von § 3 und § 4 Bst. b) gelten erstmals für Schülerinnen und Schüler, die im Schuljahr 2008/2009 in die erste Klasse des
+kantonalen Gymnasiums Menzingen eingetreten sind.
 
 1)
 
 4
 
-BGS 412.11
+Aufgehoben durch Änderung vom 22. Dez. 2008 (GS 29, 1063); in Kraft am 1. Jan. 2009.
