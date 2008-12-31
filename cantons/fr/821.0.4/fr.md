@@ -1,37 +1,38 @@
 ---
 jurisdiction: "FR"
 number: "821.0.4"
-title: "Dekret über die Errichtung einer Sanitätsnotruf-Zentrale 144"
+title: "Gesetz über die Sanitätsnotruf-Zentrale 144"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20700/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4740"
 format: "pdf"
 ---
 
 821.0.4
-Décret
-du 12 février 1998
+Loi
+du 4 décembre 2008
 
-relatif à la création d’une centrale 144 d’appels d’urgence
-sanitaire 1)
-1) Prorogé jusqu’au 31.12.2008 par ordonnance du 12.12.2006.
+relative à la centrale 144 d’appels d’urgence sanitaire
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi du 6 mai 1943 sur la police de santé ;
-Vu le message du Conseil d’Etat du 14 octobre 1997 ;
+Vu la loi du 16 novembre 1999 sur la santé ;
+Vu le message du Conseil d’Etat du 28 octobre 2008 ;
 Sur la proposition de cette autorité,
 
 Décrète :
 Art. 1
-Centrale 144
-Il est créé une centrale 144 d’appels d’urgence sanitaire (la centrale).
+Objet
+La présente loi règle l’organisation, le fonctionnement et le financement de
+la centrale 144 d’appels d’urgence sanitaire (la centrale).
 Art. 2
+
 Mission
-La centrale a la mission de collecter les appels d’urgence sanitaire
-provenant de l’ensemble du canton, de les trier et de les transmettre aux
-services d’intervention compétents en indiquant l’importance des urgences
-et les moyens à engager.
+
+La centrale 144 d’appels d’urgence sanitaire a la mission de collecter les
+appels d’urgence sanitaire provenant de l’ensemble du canton, de les trier et
+de les transmettre aux services d’intervention compétents, en indiquant
+l’importance des urgences et les moyens à engager.
 Art. 3
 
 Tâches de l’Etat
@@ -39,88 +40,87 @@ a) Gestion
 L’Etat confie à un tiers l’entretien et l’exploitation de la centrale, sur la
 base d’un contrat de droit public ou privé.
 Art. 4
+
 b) Surveillance
+
 La centrale est placée sous la haute surveillance du Conseil d’Etat qui peut
 la déléguer à l’une de ses Directions.
+Art. 5
 
+Tâches des associations de communes
+
+Les associations de communes pour les services médico-sociaux
+organisent, seules ou en collaboration, par district ou par région, les
+services d’ambulance. En particulier, elles définissent, en accord avec la
+Commission cantonale pour les mesures sanitaires d’urgence, les zones
+d’intervention.
 1
 
-Centrale 144 d'appels d'urgence sanitaire – D
+Centrale 144 d'appels d'urgence sanitaire – L
+
+Art. 6
 
 821.0.4
 
-Art. 5
-Tâches des associations de communes
-Les associations des communes de district pour l’exploitation d’un hôpital
-ou pour les services médico-sociaux organisent, seules ou en collaboration,
-par district ou par région, les services d’ambulance. En particulier, elles
-définissent, en accord avec les commissions, les zones d’intervention.
-Art. 6
 Financement
-Les charges d’exploitation sont financées par le versement d’une
-enveloppe budgétaire à la charge de l’Etat, après déduction des
+
+Les charges d’exploitation de la centrale sont financées par le versement
+d’une enveloppe budgétaire à la charge de l’Etat, après déduction des
 participations de tiers.
 Art. 7
-Commissions
-La centrale est dotée d’une Commission de surveillance financière et de
-gestion (Commission de surveillance) et d’une Commission médicotechnique.
-Art. 8
-a) de surveillance
-La Commission de surveillance, nommée par le Conseil d’Etat, est
-composée d’au moins cinq membres.
-Art. 9
-Tâches
-1 La Commission de surveillance est l’organe consultatif du Conseil d’Etat
+
+Commission de surveillance
+a) Composition et tâches
+1 La centrale est dotée d’une Commission de surveillance financière et de
+gestion (Commission de surveillance). Elle compte cinq membres et un
+président ou une présidente nommés par le Conseil d’Etat, dont une
+personne représentant la Conférence des préfets, une personne représentant
+l’Association des communes fribourgeoises et une personne représentant la
+Société de médecine du canton de Fribourg. Le président ou la présidente
+de la Commission cantonale pour les mesures sanitaires d’urgence, une
+personne représentant la centrale et une personne représentant les services
+d’ambulance reconnus participent aux séances avec voix consultative.
+2 La Commission de surveillance est l’organe consultatif du Conseil d’Etat
 pour toutes les questions liées à la gestion de la centrale. Elle veille à ce
 que celle-ci exerce sa mission d’une manière efficace, rationnelle et
 économique.
-2 En particulier :
-a) elle organise la centrale pour tout ce qui concerne l’aménagement,
+3 Elle a en particulier les tâches suivantes :
+a) organiser la centrale pour tout ce qui concerne l’aménagement,
 l’équipement et le personnel ;
-b) elle se prononce sur les budgets et les comptes de la centrale ;
-c) elle collabore à l’organisation des services d’ambulance ;
-d) elle présente toute proposition nécessaire dans le sens ci-dessus au
-Conseil d’Etat.
-Art. 10
-b) médico-technique
-La Commission médico-technique est composée de cinq membres,
-nommés par le Conseil d’Etat après consultation des milieux concernés par
-la médecine d’urgence préhospitalière.
+b) se prononcer sur les budgets et les comptes de la centrale ;
+c) collaborer à l’organisation des services d’ambulance ;
+d) présenter toute proposition nécessaire dans le sens ci-dessus au Conseil
+d’Etat.
+Art. 8
+
+b) Fonctionnement
+
+1 La Commission de surveillance siège aussi souvent que nécessaire, mais
+
+au moins deux fois par année.
+2 Elle adresse chaque année, jusqu’au 31 mars, son rapport d’activité au
+Conseil d’Etat pour approbation.
+3 Le secrétariat de la Commission de surveillance est assuré par la centrale.
+4 Les frais de fonctionnement de la Commission de surveillance émargent
+au budget de la centrale.
 
 2
 
-Centrale 144 d'appels d'urgence sanitaire – D
+Centrale 144 d'appels d'urgence sanitaire – L
+
+Art. 9
 
 821.0.4
 
-Art. 11
-Tâches
-1 La Commission médico-technique est l’organe consultatif du Conseil
-d’Etat pour toutes les affaires médicales et techniques liées à l’exploitation
-de la centrale. Elle organise la formation continue du personnel et
-collabore à l’organisation des services d’ambulance.
-2 Elle présente toute proposition nécessaire dans ce sens au Conseil d’Etat.
-Art. 12
-Fonctionnement
-1 Les Commissions siègent aussi souvent que nécessaire, mais au moins
-deux fois par année. Un représentant de la centrale participe aux séances
-avec voix consultative.
-2 Les Commissions adressent chaque année, jusqu’au 31 mars, leurs
-rapports d’activité au Conseil d’Etat pour approbation. Le 30 avril 2003 au
-plus tard, elles présentent un rapport commun au Conseil d’Etat
-conformément à ses directives.
-3 Le secrétariat des Commissions est assuré par la centrale.
-4 Les frais de fonctionnement des Commissions émargent au budget de la
-centrale.
-Art. 13
-
 Dispositions finales
 
-1 Le présent décret déploie ses effets jusqu’au 31 décembre 2003.
-2 Le Conseil d’Etat est chargé de l’exécution du présent décret 1). Il est
+1
 
-autorisé à en prolonger la durée de cinq ans.
-
-1) Date d’entrée en vigueur : 3 juin 1998 (ACE 3.6.1998).
+La présente loi est soumise au referendum législatif. Elle n’est pas
+soumise au referendum financier.
+2 Elle déploie ses effets jusqu’au 31 décembre 2012. Le Conseil d’Etat est
+autorisé à en prolonger la durée de trois ans.
+3 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
+1) Date d’entrée en vigueur : 1er janvier 2009 (ACE 20.1.2009).
 
 3
