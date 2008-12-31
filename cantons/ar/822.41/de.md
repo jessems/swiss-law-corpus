@@ -1,396 +1,250 @@
 ---
 jurisdiction: "AR"
 number: "822.41"
-title: "Gesetz über die Kinderzulagen"
+title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/6748/de"
+version: "2009-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.41/versions/229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1863"
-format: "pdf"
+format: "lexwork"
 ---
 
-820
-
-Ausserrhodische Gesetzessammlung
-
 822.41
 
-Gesetz
-über die Kinderzulagen (KZG)
-vom 29. April 1984
+Einführungsgesetz<br>zum Bundesgesetz über die Familienzulagen
 
-Die Landsgemeinde des Kantons Appenzell A.Rh.,
+(EG zum FamZG)
+
+vom 01.12.2008 (Stand 01.01.2009)
+
+Der Kantonsrat von Appenzell Ausserrhoden,
+
+gestützt auf das Bundesgesetz vom 24. März 2006 über die Familienzulagen[^1] und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell Ausserrhoden vom 30. April 1995[^2],
+
 beschliesst:
 
-I. Zweck und Geltungsbereich
+# (1.) I. Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz regelt die Anwendung des Familienzulagengesetzes.
 
-Die Kinderzulagen dienen dem teilweisen Ausgleich der Familienlasten. Sie
-ergänzen den Leistungslohn und dürfen ihn nicht beeinflussen.
-Art. 2
+<sup>2</sup> Es regelt insbesondere die Arten und die Höhe der Zulagen, die Zuständigkeiten und die Organisation sowie die Finanzierung.
 
-Unterstellte Personen
+# (2.) II. Unterstellung
 
-1
+###### Art. 2 Geltungsbereich
 
-Dem Gesetz unterstehen
-a) die Arbeitgeber mit Geschäftssitz, Zweigniederlassung oder Betriebsstätte im Kanton Appenzell A.Rh. für die von ihnen beschäftigten Arbeitnehmer;
-b) die Arbeitgeber mit Wohnsitz im Kanton Appenzell A.Rh. für das von ihnen
-beschäftigte Hausdienstpersonal;
-c) die Selbständigerwerbenden mit Geschäftssitz im Kanton Appenzell A.Rh.
-2
+<sup>1</sup> Diesem Gesetz unterstehen:
 
-Nicht unter das Gesetz fallen
-a) die eidgenössischen Verwaltungen und Betriebe;
-b) die Arbeitgeber und Selbständigerwerbenden in der Landwirtschaft;
-c) die Arbeitgeber für den im Betrieb mitarbeitenden Ehegatten.
+- a) alle Arbeitgebende, die nach Art. 12 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^3] beitragspflichtig sind, soweit der rechtliche Sitz des Unternehmens im Kanton Appenzell Ausserrhoden ist oder wenn sich bei Fehlen eines solchen Sitzes der Wohnsitz der Arbeitgebenden im Kanton Appenzell Ausserrhoden befindet,
+- b) Arbeitnehmende nicht beitragspflichtiger Arbeitgebender nach Art. 6 AHVG, soweit sie im Kanton Appenzell Ausserrhoden für die AHV erfasst sind,
+- c) Nichterwerbstätige nach Art. 19 Abs. 1 FamZG, die im Kanton Appenzell Ausserrhoden Wohnsitz haben,
+- d) Personen, die nach dem AHVG als Selbständigerwerbende gelten und deren Geschäftssitz sich im Kanton Appenzell Ausserrhoden befindet.
 
-Bereinigte Fassung: Stand 1. Januar 2003
+###### Art. 3 Zweigniederlassungen
 
-1
+<sup>1</sup> Zweigniederlassungen im Kanton unterstehen grundsätzlich diesem Gesetz.
 
-822.41
+<sup>2</sup> Die kantonale Familienausgleichskasse kann mit anderen Kantonen oder ausserkantonalen Familienausgleichskassen für die Unterstellung von Zweigniederlassungen abweichende Regelungen vereinbaren.
 
-Kinderzulagengesetz
+# (3.) III. Leistungen
 
-820
+###### Art. 4 Arten von Zulagen
 
-II. Zulagen
+<sup>1</sup> Es werden Kinder- und Ausbildungszulagen ausgerichtet.
 
-1. Arten und Ansätze
-Art. 3
+###### Art. 5 Höhe der Zulagen
 
-Kinderzulage
+<sup>1</sup> Die Kinder- und Ausbildungszulagen entsprechen den Ansätzen gemäss Bundesrecht.
 
-1
+<sup>2</sup> Der Kantonsrat ist ermächtigt, die Höhe der Kinder- und Ausbildungszulagen gemäss Abs. 1 bis höchstens 20 Prozent über den Mindestansätzen des Bundesrechts festlegen.
 
-Die Mindesthöhe der Kinderzulage wird vom Kantonsrat festgesetzt.1)
-2
-Der Anspruch entsteht mit dem Monat, in dem das Kind geboren wird. Er erlischt nach dem Monat, in dem das Kind das 16. Altersjahr vollendet.
-3
-Für Kinder, die wegen Krankheit oder Gebrechen mindestens zur Hälfte erwerbsunfähig2) sind, beträgt die Altersgrenze 18 Jahre.
-Art. 4
+# (4.) IV. Finanzierung
 
-Ausbildungszulage
+###### Art. 6 Zulagen für Arbeitnehmende und Selbständigerwerbende
 
-1
+<sup>1</sup> Die Zulagen für Arbeitnehmende und Selbständigerwerbende werden mit Beiträgen der Arbeitgebenden und Selbständigerwerbenden finanziert. Der jeweilige Beitragssatz beträgt höchstens drei Prozent des AHV-pflichtigen Einkommens.
 
-Für Kinder, die in Ausbildung stehen und deswegen für ihren Lebensunterhalt im Wesentlichen nicht selbst aufkommen können, wird eine monatliche
-Ausbildungszulage in der Höhe der Kinderzulage gewährt.3)
-2
-Der Anspruch entsteht mit dem Monat, in dem das Kind die Ausbildung beginnt, frühestens nach dem vollendeten 16. Altersjahr. Er erlischt nach dem
-Monat, in dem das Kind die Ausbildung beendet, spätestens nach dem vollendeten 25. Altersjahr.
-3
-Der Kantonsrat regelt die weiteren Voraussetzungen des Anspruchs auf Ausbildungszulagen, insbesondere die Anforderungen an den Nachweis einer
-Ausbildung im Ausland.4)
+<sup>2</sup> Die Familienausgleichskassen erheben die Beiträge in Prozent des AHV-pflichtigen Einkommens. Sie legen ihre Beitragssätze so fest, dass sie mittelfristig eine ausgeglichene Rechnung ausweisen unter Berücksichtigung ihres Bedarfs für
 
-2. Zulageberechtigte Kinder
-Art. 5
+- a) die Zulagen,
+- b) die Äufnung der Schwankungsreserve sowie für
+- c) die Deckung der Verwaltungskosten.
 
-Zulageberechtigte Kinder
+<sup>3</sup> Die Beitragssätze der kantonalen Familienausgleichskasse werden durch den Regierungsrat festgelegt.
 
-Der Anspruch auf die Zulage besteht für
-a) eigene und adoptierte Kinder,
-b) Stief- und Pflegekinder sowie Geschwister, für deren Unterhalt der Anspruchsberechtigte überwiegend aufzukommen hat.
+###### Art. 7 Zulagen für Arbeitnehmende nicht beitragspflichtiger Arbeitgebender
 
-Art. 4 der Verordnung vom 29. Oktober 1984 zum Gesetz über die Kinderzulagen
-(KZV; bGS 822.411)
-2)
-Art. 5 KZV
-3)
-Art. 7 KZV
-4)
-Art. 9 KZV
-1)
+<sup>1</sup> Arbeitnehmende nicht beitragspflichtiger Arbeitgebender[^4] sind nach Art. 6 beitragspflichtig.
 
-2
+###### Art. 8 Zulagen für Nichterwerbstätige
 
-820
+<sup>1</sup> Nichterwerbstätige haben einen Anteil von 20 Prozent auf ihren AHV-Beiträgen, welche den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^5] übersteigen, zu leisten.
 
-Kinderzulagengesetz
+<sup>2</sup> Der Kanton trägt die übrigen Kosten, einschliesslich der Verwaltungskosten für die Durchführung der Zulagen für Nichterwerbstätige.
 
-822.41
+<sup>3</sup> Der Regierungsrat regelt das Verfahren.
 
-3. Anspruchsberechtigung
-Art. 6
+###### Art. 9 Verwendung der Beiträge
 
-Anspruchsberechtigte Personen
+<sup>1</sup> Die Beiträge sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen und zur Deckung der Verwaltungskosten verwendet werden.
 
-Anspruch auf Zulagen haben
-a) die Arbeitnehmer1), deren Arbeitgeber dem Gesetz unterstellt sind;
-b) die dem Gesetz unterstellten Selbständigerwerbenden.
-Art. 7
+<sup>2</sup> Die Revisionsstelle der jeweiligen Familienausgleichskasse hat zu prüfen, dass für die Durchführung des Gesetzes nur tatsächliche und angemessene Verwaltungskosten abgerechnet werden.
 
-Anspruchsdauer
+# (5.) V. Organisation
 
-Der Anspruch auf Zulagen entsteht oder erlischt
-a) mit dem Lohnanspruch2) des Arbeitnehmers;
-b) mit der Aufnahme oder Aufgabe der selbständigen Tätigkeit.
-Art. 8 3)
+###### Art. 10 Zugelassene Familienausgleichskassen
 
-Teilzulagen
+<sup>1</sup> Durchführungsorgane der Familienzulagen sind:
 
-1
+- a) die vom Kanton anerkannten beruflichen oder zwischenberuflichen Familienausgleichskassen;
+- b) die kantonale Familienausgleichskasse;
+- c) die von AHV-Ausgleichskassen geführten Familienausgleichskassen.
 
-Teilzeitbeschäftigte Arbeitnehmer haben nur Anspruch auf Teilzulagen, die
-der Arbeitszeit entsprechen.
-2
-Ordnet der Arbeitgeber Kurzarbeit an, sind die Zulagen voll auszurichten.
-3
-Nebenberuflich Selbständigerwerbende können Zulagen beanspruchen, soweit ihnen solche nicht aus ihrer Tätigkeit als Arbeitnehmer zustehen.
-4
-Nicht vollbeschäftigten Arbeitnehmern, unter deren Obhut ein zulagenberechtigtes Kind steht und die dieses allein erziehen, wird die volle Zulage ausgerichtet, wenn sie:
-a) einer regelmässigen Erwerbstätigkeit nachgehen, die mindestens 50 % der
-betriebsüblichen Arbeitszeit entspricht, oder
-b) bei verschiedenen dem Gesetz unterstellten Arbeitgebern stundenweise,
-pro Monat insgesamt aber mindestens 80 Stunden, tätig sind.
-Art. 9
+<sup>2</sup> Die Familienausgleichskassen gemäss Abs. 1 lit. a und c haben ihre Organisation, ihre Aufgaben, ihre Leistungen und deren Finanzierung in einem Reglement festzuhalten. Dieses Reglement sowie spätere Änderungen sind dem zuständigen Departement zur Genehmigung zu unterbreiten.
 
-Verhältnis zur Bundesgesetzgebung über Familienzulagen
+###### Art. 11 Anerkannte Familienausgleichskassen
 
-Kleinbauern, die sowohl gemäss der bundesrechtlichen Ordnung2) als auch
-gestützt auf dieses Gesetz zulagenberechtigt sind, haben insgesamt keinen
-grösseren Anspruch als gemäss Art. 3 und 4 dieses Gesetzes.
+<sup>1</sup> Als Durchführungsorgane nach Art. 10 Abs. 1 lit. a werden Familienausgleichskassen anerkannt, wenn
 
-Art. 11 KZV
-Art. 12 KZV
-3)
-Geändert am 25. April 1993 (lf. Nr. 430)
-4)
-SR 836.1
-1)
-2)
+- a) ihnen mindestens fünf Arbeitgebende angehören,
+- b) sie mindestens 1'000 Arbeitnehmende beschäftigen,
+- c) sie Gewähr bieten für eine rechtmässige Tätigkeit nach Bundesrecht sowie nach diesem Gesetz und,
+- d) sie die Geschäftsführung ordnungsgemäss besorgen.
 
-3
+<sup>2</sup> Der Regierungsrat regelt das Verfahren. Das zuständige Departement entscheidet über die Anerkennung.
 
-822.41
-Art. 10
+###### Art. 12 Widerruf der Anerkennung
 
-Kinderzulagengesetz
+<sup>1</sup> Das zuständige Departement widerruft die Anerkennung, wenn die Voraussetzungen, unter denen sie erteilt worden ist, nicht mehr erfüllt sind oder wenn Tatsachen, aufgrund derer die Anerkennung hätte verweigert werden müssen, erst nachträglich bekannt werden.
 
-820
+###### Art. 13 Kantonale Familienausgleichskasse
 
-Zusammentreffen mehrerer Ansprüche
+<sup>1</sup> Unter dem Namen „Familienausgleichskasse Appenzell Ausserrhoden“ besteht eine kantonale Familienausgleichskasse als selbständige öffentlichrechtliche Anstalt mit Sitz in Herisau.
 
-1
+<sup>2</sup> Die Führung der kantonalen Familienausgleichskasse ist der Ausgleichskasse Appenzell Ausserrhoden übertragen.
 
-Für ein Kind darf nur eine Zulage bezogen werden.
-Könnten mehrere Personen eine Zulage beanspruchen, so entsteht der Anspruch der Reihe nach bei
-a) der Person, in deren Obhut das Kind ist;
-b) dem Inhaber der elterlichen Gewalt;
-c) der Person, die im überwiegenden Mass für den Unterhalt des Kindes aufkommt.
-3
-Sind beide im gleichen Haushalt lebenden Ehegatten anspruchsberechtigt,
-so steht der Anspruch in der Regel dem Ehemann zu.
-2
+###### Art. 14 Anmeldung
 
-Art. 11
+<sup>1</sup> Die von AHV-Ausgleichskassen geführten Familienausgleichskassen gemäss Art. 10 Abs. 1 lit. c melden sich beim zuständigen Departement an.
 
-Auszahlung an Dritte
+###### Art. 15 Aufgaben der Familienausgleichskassen
 
-Bietet die bezugsberechtigte Person keine Gewähr für eine zweckmässige
-Verwendung der Zulagen, so sind sie jener Person, Amtsstelle oder Institution
-auszurichten, die für das Kind sorgt.
-4. Nachforderung und Rückerstattung
-Art. 12
+<sup>1</sup> Den Familienausgleichskassen obliegt die Durchführung der Gesetzgebung über die Familienzulagen. Sie haben die Beiträge zu erheben, die Familienzulagen im Einzelfall festzusetzen und auszuzahlen.
 
-Nachforderung
+<sup>2</sup> Die Familienausgleichskassen können die Auszahlung der Familienzulagen für Arbeitnehmende den Arbeitgebenden übertragen.
 
-Nichtbezogene Zulagen können für die letzten zwei Jahre vor der Geltendmachung des Anspruches nachgefordert werden.
-Art. 131)
+###### Art. 16 Aufgaben der Arbeitgebenden
 
-Rückerstattung
+<sup>1</sup> Die Arbeitgebenden melden die AHV-pflichtigen Löhne, entrichten die Beiträge und zahlen bei entsprechender Ermächtigung die Leistungen nach den Weisungen der Familienausgleichskassen an die Berechtigten aus.
 
-1
+###### Art. 17 Anschluss an die kantonale Familienausgleichskasse
 
-Zu Unrecht bezogene Zulagen sind zurückzuerstatten.
-Die Bestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des
-Sozialversicherungsrechts2) betreffend die Rückerstattung unrechtmässig bezogener Renten sind sinngemäss anwendbar.
-2
+<sup>1</sup> Der kantonalen Familienausgleichskasse werden alle Arbeitgebenden und Selbständigerwerbenden angeschlossen, die nicht einer anderen Familienausgleichskasse angehören.
 
-III. Organisation
-1. Allgemeines
-Art. 14
+<sup>2</sup> Nichterwerbstätige sind der kantonalen Familienausgleichskasse unterstellt. Der Kanton und die Gemeinden sowie weitere Körperschaften, Betriebe und Anstalten des öffentlichen Rechts werden der kantonalen Familienausgleichkasse angeschlossen, sofern sie nicht der Familienausgleichskasse der Eidgenössischen Ausgleichskasse angehören.
 
-Anschluss an eine Familienausgleichskasse
+<sup>3</sup> Der Anschluss an eine andere Familienausgleichskasse ist nur möglich, wenn gleichzeitig eine Kassenzugehörigkeit gemäss Art. 64 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^6] gegeben ist.
 
-Die dem Gesetz unterstellten Arbeitgeber und Selbständigerwerbenden sind
-verpflichtet, einer vom Regierungsrat anerkannten oder der kantonalen Familienausgleichskasse beizutreten.
-1)
-2)
+###### Art. 18 Auflösung von Familienausgleichskassen
 
-4
+<sup>1</sup> Bei der Auflösung einer Familienausgleichskasse fällt das Vermögen nach Massgabe der Beitragsleistungen nach diesem Gesetz anteilsmässig an die Familienausgleichskassen, welche die betroffenen Arbeitnehmenden übernehmen.
 
-Geändert am 17. Dezember 2002 (lf. Nr. 819)
-ATSG (SR 830.1)
+<sup>2</sup> Der vom zuständigen Organ einer Familienausgleichskasse gefällte Auflösungsbeschluss ist unverzüglich dem zuständigen Departement zu melden.
 
-820
-Art. 15
+###### Art. 19 Aufsicht
 
-Kinderzulagengesetz
+<sup>1</sup> Das zuständige Departement übt die Aufsicht über die Durchführung dieses Gesetzes aus.
 
-822.41
+<sup>2</sup> Die Familienausgleichskassen, die Arbeitgebenden sowie die dem Gesetz unterstellten Selbständigerwerbenden haben alle Auskünfte zu erteilen, welche für die Wahrnehmung der Aufsicht erforderlich sind.
 
-Anerkannte Familienausgleichskassen
+###### Art. 20 Kontrolle
 
-1
+<sup>1</sup> Die Familienausgleichskassen sind jährlich zu kontrollieren.
 
-Der Regierungsrat anerkennt Familienausgleichskassen von Berufs- und
-Wirtschaftsverbänden oder von privaten oder öffentlichen Betrieben, wenn
-sie die gesetzlichen Voraussetzungen erfüllen.
-2
-Er entzieht die Anerkennung, wenn eine Kasse die gesetzlichen Voraussetzungen nicht mehr erfüllt und trotz Aufforderung den gesetzmässigen Zustand innert angemessener Frist nicht wieder herstellt.
-Art. 16
+<sup>2</sup> Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
 
-Anerkennung
+<sup>3</sup> Der Regierungsrat erlässt Bestimmungen zur Revision der Familienausgleichskassen.
 
-Eine Kasse wird anerkannt, wenn sie Gewähr für eine rechtmässige Tätigkeit
-bietet.
-Art. 17
+###### Art. 21 Steuerbefreiung
 
-Befreiung
+<sup>1</sup> Die Familienausgleichskassen nach diesem Gesetz sind steuerbefreit.
 
-1
+# (6.) VI. Vollzug
 
-Arbeitgeber, die aufgrund eines Gesamtarbeitsvertrages oder ähnlicher Vereinbarungen oder von Verbandsbeschlüssen Zulagen nach den Bestimmungen dieses Gesetzes erbringen, werden durch den Regierungsrat vom Beitritt
-zu einer Familienausgleichskasse befreit.
-2
-Die Befreiung wird widerrufen, wenn die gesetzlichen Bestimmungen nicht
-mehr erfüllt werden.
-2. Kantonale Familienausgleichskasse
-Art. 18
+###### Art. 22 Ergänzendes Recht
 
-Rechtsform
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 
-1
+<sup>2</sup> Soweit dieses Gesetz nichts anderes bestimmt, finden die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^7] sinngemäss Anwendung, insbesondere für:
 
-Der Kanton führt eine kantonale Familienausgleichskasse als selbständige
-öffentliche Anstalt.
-2
-Sie wird gemäss Art. 63 Abs. 4 des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung1) von der Ausgleichskasse des Kantons Appenzell A.Rh. geführt.
-IV. Finanzierung
-1. Allgemeines
-Art. 19
+- a) Beiträge,
+- b) Rückerstattungen,
+- c) Nachzahlungen,
+- d) Verzugszinsen,
+- e) Verrechnungen von Beitragsforderungen mit Zulagenzahlungen,
+- f) Verjährungen,
+- g) Meldungen der Steuerbehörden,
+- h) Auskünfte und Mitwirkungspflichten,
+- i) Arbeitgeberhaftung und Schadenersatz,
+- j) Kassenzugehörigkeit,
+- k) Kassenwechsel,
+- l) Kassenhaftung,
+- m) Schweigepflicht,
+- n) Strafbestimmungen.
 
-Finanzierung
+###### Art. 23 Amtshilfe
 
-1
+<sup>1</sup> Die diesem Gesetz unterstellten Personen, die Arbeitgebenden, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden und die AHV-Zweigstellen, sind verpflichtet, den zuständigen Organen kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen. Daten können den zuständigen Stellen elektronisch zur Verfügung gestellt oder von diesen beim Dateninhaber abgerufen werden.
 
-Die Arbeitgeber und die Selbständigerwerbenden haben zur Deckung der
-Aufwendungen der Familienausgleichskassen Beiträge zu entrichten.
-1)
+# (7.) VII. Schluss- und Übergangsbestimmungen
 
-SR 831.10
+###### Art. 24 Beitritt und Anschluss
 
-5
+<sup>1</sup> Bisher befreite Arbeitgebende und solche, die eine betriebliche Familienausgleichskasse führten, haben sich bis zum Inkrafttreten dieses Gesetzes einer Familienausgleichskasse anzuschliessen.
 
-822.41
+###### Art. 25 Anerkennung bestehender Familienausgleichskassen
 
-Kinderzulagengesetz
+<sup>1</sup> Bestehende und nicht von AHV-Ausgleichskassen geführte Familienausgleichskassen behalten ihre Anerkennung, wenn sie die Anforderungen der neuen Gesetzgebung über die Familienzulagen erfüllen und ihre Reglemente bis sechs Monate nach Inkrafttreten des Gesetzes anpassen.
 
-820
+###### Art. 26 Übergangsbestimmungen
 
-2
+<sup>1</sup> Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen, werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
 
-Für die der kantonalen Familienausgleichskasse angeschlossenen Arbeitgeber und Selbständigerwerbenden setzt der Regierungsrat die Beiträge in
-Prozenten der nach den Vorschriften der eidgenössischenn Alters- und Hinterlassenenversicherung1) beitragspflichtigen Erwerbseinkommen fest. Sie
-sind so zu bemessen, dass auf die Dauer das Gleichgewicht im Kassenhaushalt gewährleistet ist.
-3
-Die Beiträge dürfen dem Arbeitnehmer nicht belastet werden.
+<sup>2</sup> Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet sind, werden nach bisherigem Recht eingefordert.
 
-V. Vollzug und Rechtspflege
-Art. 20
+###### Art. 27 Aufhebung bisherigen Rechts
 
-Aufsicht
+<sup>1</sup> Das Gesetz über die Kinderzulagen vom 29. April 1984[^8] wird aufgehoben.
 
-1
+###### Art. 28 Referendum und Inkrafttreten
 
-Die Aufsicht über die Durchführung dieses Gesetzes und der Ausführungsbestimmungen obliegt dem Regierungsrat.
-2
-Die Familienausgleichskassen und die Arbeitgeber haben der Aufsichtsbehörde sowie den Revisionsstellen alle Aufschlüsse zu erteilen, die zur Erfüllung der Kontroll- und Revisionspflichten erforderlich sind.
-Art. 212)
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^9]
 
-Einsprache und Beschwerde
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^10]
 
-1
+Lf. Nr. / Abl. 1098
 
-Gegen Verfügungen der Familienausgleichskassen kann innert 30 Tagen
-nach Eröffnung schriftlich Einsprache erhoben werden.
-1bis
-Die Bestimmungen der Bundesgesetzgebung über den Allgemeinen Teil
-des Sozialversicherungsrechts3) zum Einspracheverfahren sind sinngemäss
-anwendbar.
-2
-Einspracheentscheide können mit Beschwerde an das Verwaltungsgericht
-weitergezogen werden.
-3
-Gegen prozess- und verfahrensleitende Verfügungen kann keine Einsprache
-erhoben werden. Sie können innert 30 Tagen mit Beschwerde beim Verwaltungsgericht angefochten werden.
+# Änderungstabelle - Nach Beschluss
 
-Art. 224)
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 01.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1098 |
 
-Ergänzendes Recht
+# Änderungstabelle - Nach Artikel
 
-Soweit dieses Gesetz und die Vollzugsvorschriften des Kantonsrates keine
-Regelung enthalten, finden die Bestimmungen der Bundesgesetzgebung
-AHVG: SR 831.10, AHVV: SR 831.101
-Geändert am 9. September 2002 (lf. Nr. 794) und am 17. Dezember 2002 (lf. Nr. 819)
-3)
-ATSG (SR 830.1)
-4)
-Geändert am 17. Dezember 2002 (lf. Nr. 819)
-1)
-2)
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 01.12.2008 | 01.01.2009 | Erstfassung | 1098 |
 
-6
-
-820
-
-Kinderzulagengesetz
-
-822.41
-
-über den Allgemeinen Teil des Sozialversicherungsrechts1) und über die Alters- und Hinterlassenenversicherung2) als ergänzendes Recht sinngemäss
-Anwendung.
-Art. 23
-
-Strafbestimmungen
-
-Die Art. 87 bis 91 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung finden Anwendung auf Personen, die in einer darin umschriebenen Weise die Vorschriften dieses Gesetzes verletzen.
-
-VI. Schlussbestimmungen
-Art. 24
-
-Vereinbarungen mit anderen Kantonen
-
-Der Regierungsrat ist befugt, mit anderen Kantonen zur Vermeidung von Zuständigkeitsstreitigkeiten Vereinbarungen auf Gegenseitigkeit abzuschliessen, die von den Vorschriften dieses Gesetzes in Bezug auf den Geltungsbereich und die Bezugsberechtigung abweichen können.
-Art. 25
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz tritt am 1. Januar 1985 Kraft.
-2
-Der Kantonsrat erlässt die zum Vollzug erforderlichen Vorschriften3).
-Art. 26
-
-Aufhebung bisherigen Rechts
-
-Das Gesetz über die Kinderzulagen für Arbeitnehmer vom 25. April 19654)
-wird aufgehoben.
-
-ATSG (SR 830.1)
-SR 831.10
-3)
-bGS 822.411
-4)
-bGS 822.41 (aGS III/418)
-1)
-2)
-
-7
+[^1]: Familienzulagengesetz (FamZG; SR 836.2)
+[^2]: KV (bGS 111.1)
+[^3]: AHVG (SR 831.10)
+[^4]: Art. 12 Abs. 3 FamZG
+[^5]: AHVG (SR 831.10)
+[^6]: AHVG (SR 831.10)
+[^7]: AHVG (SR 831.10)
+[^8]: bGS 822.41 (lf. Nr. 820)
+[^9]: Die Referendumsfrist ist am 3. Februar 2009 unbenützt abgelaufen (Abl. 2009, S. 179)
+[^10]: 1. Januar 2009 unter Vorbehalt des unbenützten Ablaufs der Referendumsfrist (RRB vom 16. Dezember 2008, Abl. 2008, S. 1288).
