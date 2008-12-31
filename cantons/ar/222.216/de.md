@@ -1,391 +1,278 @@
 ---
 jurisdiction: "AR"
 number: "222.216"
-title: "Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft"
+title: "Verordnung über den Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/8161/de"
+version: "2009-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/222.216/versions/459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2245"
-format: "pdf"
+format: "lexwork"
 ---
 
-239
-
-Ausserrhodische Gesetzessammlung
-
 222.216
 
-Normalarbeitsvertrag
-für Betriebs- und Hausangestellte
-in der Landwirtschaft
-vom 8. Dezember 1986
+Verordnung<br>über den Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft
 
-Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 359 Abs. 2 des Schweizerischen Obligationenrechts1) und
-Art. 48 Ziff. 4 der Kantonsverfassung,
+vom 16.12.2008 (Stand 01.01.2009)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 359 Abs. 2 des Schweizerischen Obligationenrechts vom 30. März 1911[^1] und Art. 28 des Gesetzes vom 7. Juni 1998 über die Landwirtschaft[^2],
+
 verordnet:
 
-I. Geltungsbereich und Wirkung
-Art. 1
+# (1.) I. Geltungsbereich und Wirkung
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Dieser Normalarbeitsvertrag findet Anwendung auf alle Arbeitsverhältnisse in einem landwirtschaftlichen Betrieb oder einem landwirtschaftlichen Haushalt im Kanton Appenzell Ausserrhoden.
 
-Dieser Normalarbeitsvertrag regelt die Arbeitsverhältnisse von Arbeitnehmerinnen und Arbeitnehmern (nachfolgend Arbeitnehmer genannt), die in
-landwirtschaftlichen Betrieben oder landwirtschaftlichen Haushalten des
-Kantons Appenzell A.Rh. hauptberuflich oder regelmässig teilzeitlich beschäftigt sind.
-2
-Für Personen, die einem Lehrvertrag unterstehen, gelten die nachfolgenden Bestimmungen nur soweit, als der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden Regelungen vorsehen.
-3
-Für Alppersonal werden Art. 6–8 dieses Normalarbeitsvertrages für die
-Dauer der Alpzeit nicht angewendet.
+<sup>2</sup> Ausgenommen sind Arbeitsverhältnisse mit Personen, die in folgender Beziehung zur Betriebsleiterin oder zum Betriebsleiter stehen:
 
-Art. 2
+- a) Ehefrau oder Ehemann;
+- b) eingetragene Partnerin oder eingetragener Partner;
+- c) Verwandte in auf- und absteigender Linie sowie deren Ehegatten oder deren eingetragene Partnerin oder deren eingetragener Partner.
 
-Wirkung
+<sup>3</sup> Für Personen, die einem Lehrvertrag unterstehen, gelten die nachfolgenden Bestimmungen nur soweit, als der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden Regelungen vorsehen.
 
-1
+<sup>4</sup> Für Alppersonal werden Art. 6–8 für die Dauer der Alpzeit nicht angewendet.
 
-Der Normalarbeitsvertrag gilt als Vertragswille, soweit nicht für einzelne
-Bestimmungen schriftlich etwas anderes vereinbart wurde.
-2
+###### Art. 2 Wirkung
 
-Vorbehalten bleiben die zwingenden Vorschriften des Bundes und des
-kantonalen Rechtes.
-————————————
-1)
+<sup>1</sup> Der Normalarbeitsvertrag gilt als Vertragswille, soweit nicht für einzelne Vertragsgegenstände schriftlich etwas anderes vereinbart wurde.
 
-SR 220
+<sup>2</sup> Vorbehalten bleiben die zwingenden Bestimmungen des Bundes und des kantonalen Rechts.
 
-1
+# (2.) II. Dauer und Beendigung des Arbeitsverhältnisses
 
-222.216
+###### Art. 3 Einsatz
 
-Normalarbeitsvertrag für Betriebs- und
-Hausangestellte in der Landwirtschaft
+<sup>1</sup> Die Arbeitnehmenden sind ihren Fähigkeiten entsprechend und gemäss den Bedürfnissen des Betriebes einzusetzen.
 
-239
+###### Art. 4 Probezeit
 
-II. Dauer und Beendigung des Arbeitsverhältnisses
-Art. 3
+<sup>1</sup> Die Probezeit beträgt einen Monat.
 
-Probezeit
+<sup>2</sup> Sie beträgt zwei Wochen, wenn das Arbeitsverhältnis für weniger als vier Monate eingegangen wird.
 
-Der erste Monat des Arbeitsverhältnisses gilt als Probezeit.
-Art. 4
+<sup>3</sup> Sie kann durch schriftliche Abrede herabgesetzt oder ganz wegbedungen werden.
 
-Kündigung
+###### Art. 5 Kündigung
 
-1
+<sup>1</sup> Das Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden:
 
-Das Arbeitsverhältnis kann vom Arbeitgeber und Arbeitnehmer wie folgt
-gekündigt werden:
-a) Während der Probezeit auf das Ende einer Arbeitswoche unter Einhaltung einer Kündigungsfrist von drei Tagen;
-b) nach Ablauf der Probezeit bis und mit 5. Dienstjahr mit einer Kündigungsfrist von zwei Monaten auf das Ende eines Monats;
-c) vom 6. Dienstjahr an mit einer Kündigungsfrist von drei Monaten auf das
-Ende eines Monats;
-2
-Wird dem Arbeitnehmer vom Arbeitgeber eine Wohnung überlassen, so
-erlischt mit der Auflösung des Arbeitsverhältnisses auch das Recht auf die
-Benützung der Wohnung.
+- a) während der Probezeit auf das Ende einer Arbeitswoche, unter Einhaltung einer Kündigungsfrist von drei Tagen;
+- b) nach Ablauf der Probezeit bis zum Abschluss des fünften Dienstjahres auf das Ende eines Monats, unter Einhaltung einer Kündigungsfrist von zwei Monaten;
+- c) ab dem sechsten Dienstjahr auf das Ende eines Monats, unter Einhaltung einer Kündigungsfrist von drei Monaten.
 
-III. Arbeits- und Freizeit
-Art. 5
+<sup>2</sup> Mit der Beendigung des Arbeitsverhältnisses erlischt das Recht der Arbeitnehmenden zur Benützung der Dienstwohnung.
 
-Arbeitszeit
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über den Kündigungsschutz und die fristlose Auflösung des Arbeitsverhältnisses (Art. 336 ff. OR).
 
-1
+# (3.) III. Arbeitszeit und Freizeit
 
-Die tägliche Arbeitszeit beträgt während der Monate Mai bis September
-höchstens 11 Stunden, während der übrigen Monate höchstens 10 Stunden.
-2
+###### Art. 6 Arbeitszeit
 
-Am Sonntag bleibt die Arbeit auf das Notwendigste, wie füttern, melken,
-Viehpflege, Sicherung der Ernte und notwendige Hausarbeiten beschränkt.
-3
+<sup>1</sup> Die tägliche Arbeitszeit beträgt zehn Stunden. In der Arbeitszeit ist eine viertelstündige Pause pro Halbtag inbegriffen. Über die Mittagszeit ist in der Regel eine unbezahlte Pause von einer Stunde zu gewähren; darin inbegriffen ist die Essenszeit.
 
-Dem Arbeitnehmer, der das 18. Altersjahr noch nicht vollendet hat, ist eine
-tägliche Ruhezeit von wenigstens 10 aufeinanderfolgenden Stunden zu gewähren.
-Art. 6
-1
+<sup>2</sup> Die Vertragsparteien können andere Arbeitszeiten oder saisonal unterschiedliche Arbeitszeiten vereinbaren. Bei saisonal unterschiedlichen Arbeitszeiten darf die ordentliche Arbeitszeit bezogen auf den Jahresdurchschnitt die in Abs. 1 festgelegte Maximaldauer nicht überschreiten.
 
-Überstundenarbeit
+<sup>3</sup> Den Arbeitnehmenden ist bis zum vollendeten 18. Altersjahr eine tägliche Ruhezeit von wenigstens zehn aufeinander folgenden Stunden zu gewähren.
 
-Aus dringenden Gründen kann der Arbeitgeber Überstunden anordnen.
-Der Arbeitnehmer ist zu deren Leistung soweit verpflichtet, als er sie zu
-erbringen vermag und sie ihm nach Treu und Glauben zugemutet werden
-kann.
+###### Art. 7 Überstunden
 
-2
+<sup>1</sup> Die Arbeitnehmenden leisten in dringenden Fällen Überstundenarbeit, wenn diese nach Treu und Glauben zumutbar ist und sie diese zu leisten vermögen.
 
-Normalarbeitsvertrag für Betriebs- und
-Hausangestellte in der Landwirtschaft
+<sup>2</sup> Die Arbeitgebenden bestimmen, ob die Überstundenarbeit durch Lohn mit 25 Prozent Zuschlag abgegolten wird oder ob sie durch Freizeit von mindestens gleicher Dauer ausgeglichen wird.
 
-239
+<sup>3</sup> Die Arbeitgebenden haben eine einwandfreie Kontrolle der Überstunden zu führen. Die Überstunden sind am Ende jeden Monats festzuhalten.
 
-222.216
+<sup>4</sup> Die Auszahlung von Überstundenarbeit erfolgt mit der normalen Lohnzahlung. Der Ausgleich durch Freizeit erfolgt innert eines Jahres.
 
-2
-Der Arbeitgeber hat die Überstundenarbeit entweder durch vermehrte
-Freizeit von mindestens gleicher Dauer oder durch entsprechende Lohnzahlung mit einem Zuschlag von mindestens 25 % abzugelten.
-3
+###### Art. 8 Freizeit
 
-Der Ausgleich für die Überstundenarbeit ist jeweils bei der Lohnzahlung
-oder bei Gewährung von vermehrter Freizeit innerhalb von sechs Monaten
-vorzunehmen.
-Art. 7
+<sup>1</sup> Die Arbeitnehmenden haben Anspruch auf eineinhalb arbeitsfreie Tage pro Woche. Wenigstens ein arbeitsfreier Tag pro Monat ist ein Sonntag.
 
-Freizeit
+<sup>2</sup> An Sonn- und Feiertagen sind die Arbeiten auf das betriebsnotwendige Minimum zu beschränken.
 
-Der Arbeitnehmer hat Anspruch auf einen arbeitsfreien Tag pro Woche und
-zusätzlich einen arbeitsfreien Tag pro Monat. Je Monat muss mindestens ein
-freier Tag auf einen Sonntag fallen.
-Art. 8
+<sup>3</sup> Der Sonn- oder Feiertag wird als arbeitsfreier Halbtag gerechnet, wenn die Arbeitszeit weniger als vier Stunden beträgt und diese ausschliesslich am Morgen oder am Abend anfällt.
 
-Ferien
+<sup>4</sup> Bei der Festlegung der Freizeit wird auf die Bedürfnisse der Vertragsparteien angemessen Rücksicht genommen.
 
-1
+###### Art. 9 Ferien
 
-Der Arbeitnehmer hat Anspruch auf vier Wochen bezahlter Ferien pro Jahr.
-Für Jugendliche bis zum 20. Altersjahr und über 50-jährige Arbeit-nehmer
-ab dem 5. Dienstjahr beträgt der Ferienanspruch fünf Wochen.
-2
-Die Ferien sind im Verlauf des betreffenden Dienstjahres, spätestens während der ersten sechs Monate des ihm folgenden Dienstjahres, zu gewähren.
+<sup>1</sup> Es besteht folgender Anspruch auf bezahlte Ferien pro Jahr:
 
-Art. 9
+- a) Jugendliche bis zum vollendeten 20. Altersjahr
+- b) ab dem 50. Altersjahr
+- c) alle Übrigen
 
-Urlaub
+<sup>2</sup> Für ein angebrochenes Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.
 
-Der Arbeitnehmer hat bei folgenden Ereignissen Anrecht auf einen Urlaub,
-ohne dass ihm deswegen der Lohn gekürzt wird, oder diese Tage an die
-Ferien- oder Ruhetage angerechnet werden:
-a) Höchstens drei Tage:
-Eigene Heirat, Tod des Ehegatten, von Blutsverwandten in auf- und
-absteigender Linie, von Stief- und Adoptivkindern;
-b) höchstens einen Tag:
-Niederkunft der Ehegattin des Arbeitnehmers, eigener Wohnungswechsel,
-Taufe eine Kindes, Hochzeit eines eigenen, Stief- oder Adoptivkindes,
-Tod von Geschwistern, Schwiegereltern oder Schwager.
-Art. 10
+<sup>3</sup> Die Arbeitgebenden bestimmen den Zeitpunkt der Ferien. Auf die Wünsche der Arbeitnehmenden ist soweit Rücksicht zu nehmen, als dies mit den Interessen des Betriebes oder des Haushalts vereinbar ist. Die Ferien können in gegenseitigem Einverständnis aufgeteilt werden, wobei mindestens zwei Ferienwochen pro Dienstjahr zusammenhängen müssen.
 
-Weiterbildung
+###### Art. 10 Bezahlter Urlaub
 
-Der Arbeitgeber gestattet dem Arbeitnehmer den Besuch von Fachkursen
-und Vorträgen zur Aus- und Weiterbildung im Rahmen des Möglichen und
-fördert die Weiterbildung.
+<sup>1</sup> Die Arbeitnehmenden haben bei folgenden Ereignissen Anrecht auf Urlaub, ohne dass ihnen diese Tage als Ruhetage oder als Ferien angerechnet werden:
 
-3
+- a) 3 Tage: eigene Heirat oder Eintragung der Partnerschaft, Tod des Ehegatten, Tod der Partnerin oder des Partners, Tod eines Kindes oder eines Elternteils;
+- b) 2 Tage: Niederkunft der Partnerin;
+- c) 1 Tag: Taufe oder Heirat eines Kindes, Tod von Geschwistern, Schwiegereltern, Schwägerin oder Schwager, Wechsel der eigenen Wohnung.
 
-222.216
+###### Art. 11 Ersatz für Kost und Logis
 
-Normalarbeitsvertrag für Betriebs- und
-Hausangestellte in der Landwirtschaft
+<sup>1</sup> Haben die Arbeitnehmenden Anspruch auf Kost und Logis, besteht dieser Anspruch auch während der Ferien, der Freizeit und des Urlaubs. Fällt die Leistung der Kost aus, haben die Arbeitgebenden eine Kostgeldentschädigung nach den Ansätzen der AHV zu entrichten.
 
-239
+###### Art. 12 Aus- und Weiterbildung
 
-IV. Lohn
+<sup>1</sup> Der Besuch von Kursen und Vorträgen zur Aus- und Weiterbildung soll im Rahmen des Möglichen grosszügig gestattet und gefördert werden.
 
-Art. 11
+<sup>2</sup> Kurse und Vorträge werden nicht auf Ferien und Freizeit angerechnet, wenn ihr Besuch von den Arbeitgebenden angeordnet wurde oder während der Arbeitszeit bewilligt wurde.
 
-Lohn und Naturallohn
+# (4.) IV. Lohn
 
-1
+###### Art. 13 Art und Höhe des Lohnes
 
-Der Arbeitgeber hat dem Arbeitnehmer den Lohn zu entrichten, der
-verabredet oder üblich ist. Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten des Arbeitnehmers entsprechen. Er ist
-jährlich wenigstens einmal neu zu überprüfen und den Leistungen und
-Dienstjahren des Arbeitnehmers sowie einer allfälligen Teuerung anzupassen.
-2
-Lebt der Arbeitnehmer in Hausgemeinschaft mit dem Arbeitgeber, so
-bildet der Unterhalt im Hause mit Unterkunft und Verpflegung einen Teil des
-Lohnes. Werden Verpflegungen während der Ferien und Freitage nicht beansprucht, hat der Arbeitgeber die Verpflegungsentschädigung nach den AHVAnsätzen auszuzahlen.
-3
-Die gesetzlichen Familien- und Kinderzulagen dürfen bei der Festsetzung
-des Lohnes nicht berücksichtigt werden und sind ohne irgendwelche Abzüge auszurichten.
+<sup>1</sup> Der Lohn soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmenden entsprechen. Er ist jährlich wenigstens einmal zu überprüfen und unter Berücksichtigung der Leistungen und der Dienstjahre sowie einer allfälligen Teuerung anzupassen.
 
-Art. 12
+<sup>2</sup> Leben die Arbeitnehmenden in Hausgemeinschaft mit den Arbeitgebenden, bilden Unterkunft und Verpflegung einen Teil des Lohnes. Unterkunft und Verpflegung werden nach den Ansätzen der AHV bewertet.
 
-Auszahlung
+<sup>3</sup> Familien- und Kinderzulagen dürfen bei der Festsetzung des Lohnes nicht berücksichtigt werden und sind den Arbeitnehmenden ohne Abzüge auszurichten.
 
-1
+###### Art. 14 Auszahlung des Lohnes
 
-Der Arbeitgeber zahlt den Barlohn, einschliesslich Sozialzulagen und
-Lohnzuschlag von 25 % für Überstunden, am Monatsende.
-Er kann vom ersten Monatslohn 1/4 zurückbehalten. Bei normaler Beendigung eines Dienstverhältnisses wird dem Arbeitnehmer der volle Rückbehalt
-ausbezahlt.
-2
+<sup>1</sup> Der Lohn ist samt allfälligen Zulagen spätestens am Ende jeden Monats auszuzahlen.
 
-Art. 13
+<sup>2</sup> Die Arbeitgebenden haben spätestens bei der Auszahlung des Lohnes den Arbeitnehmenden eine schriftliche Lohnabrechnung zu übergeben, aus welcher die Abzüge und Zulagen klar ersichtlich sind. Die Lohnabrechnung enthält auch eine einwandfreie Kontrolle der Überstunden, der Freitage und des Ferienbezuges.
 
-Militär- und Zivilschutzdienst
+###### Art. 15 Lohnrückbehalt
 
-1
+<sup>1</sup> Vom ersten Monatslohn dürfen zurückbehalten werden:
 
-Der Arbeitnehmer, dessen Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen worden ist, hat bei
-obligatorischem Militär- oder Zivilschutzdienst Anspruch auf Lohn bis zu 23
-Tagen je Jahr.
-2
-Die Leistungen der Erwerbsersatzordnung kommen dem Arbeitgeber zu.
-Übersteigen sie den Lohn, so kommen sie an dessen Stelle dem Arbeitnehmer zu.
+- a) von den Arbeitgebenden vorgeschossene Auslagen für die Vermittlung der Stelle und die Anreise zum Stellenantritt;
+- b) bis ein Viertel des ersten Monatslohns als Sicherheit für andere Forderungen der Arbeitgebenden.
 
-Art. 14
-1
+<sup>2</sup> Der Lohnrückbehalt darf insgesamt die Hälfte des ersten Monatslohns nicht überschreiten.
 
-Andere Arbeitsverhinderung
+<sup>3</sup> Er ist nach den Bestimmungen über die Kaution gemäss Art. 330 OR zu verwalten.
 
-Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen wie
-Krankheit, Unfall, Schwangerschaft, Niederkunft, Erfüllung gesetzlicher
+###### Art. 16 Arbeitsverhinderung
 
-4
+<sup>1</sup> Ist das Arbeitsverhältnis für eine Dauer von mehr als drei Monaten eingegangen worden oder hat es mehr als drei Monate gedauert und werden die Arbeitnehmenden aus Gründen, die in ihrer Person liegen, wie Militär- oder Zivilschutzdienst, Krankheit, Unfall, Schwangerschaft, Niederkunft oder Erfüllung gesetzlicher Pflichten, ohne eigenes Verschulden an der Arbeitsleistung verhindert, besteht nach beendeter Probezeit ein Anspruch auf Lohn für:
 
-Normalarbeitsvertrag für Betriebs- und
-Hausangestellte in der Landwirtschaft
+- a) einen Monat im ersten und zweiten Dienstjahr;
+- b) zwei Monate vom dritten bis fünften Dienstjahr;
+- c) drei Monate vom sechsten bis zehnten Dienstjahr;
+- d) vier Monate ab dem elften Dienstjahr.
 
-239
+<sup>2</sup> Die Lohnausfallentschädigung aus einer von den Arbeitgebenden mindestens zur Hälfte mitfinanzierten Erwerbsausfallversicherung (inkl. Eidg. Erwerbsersatzordnung EO), fällt im Rahmen in dem die Arbeitgebenden zur Lohnfortzahlung verpflichtet sind, den Arbeitgebenden zu.
 
-222.216
+###### Art. 17 Treueprämie
 
-Pflichten, ohne sein Verschulden an der Arbeitsleistung verhindert, so hat er
-nach beendeter Probezeit Anspruch auf Lohn für
-a) einen Monat im 1. und 2. Dienstjahr,
-b) zwei Monate vom 3. bis 5. Dienstjahr,
-c) drei Monate vom 6. bis 10. Dienstjahr,
-d) vier Monate ab 11. Dienstjahr.
-2
-Lebt der Arbeitnehmer in Hausgemeinschaft mit dem Arbeitgeber, so hat
-er überdies Anspruch auf Pflege, so lange die Lohnfortzahlungspflicht besteht.
+<sup>1</sup> Die Arbeitnehmenden haben Anspruch auf eine Treueprämie in der Höhe von:
 
-Art. 15
+- a) einem Drittel des Monatslohnes nach fünf Dienstjahren;
+- b) einem halben Monatslohn nach zehn Dienstjahren;
+- c) drei Vierteln des Monatslohnes nach fünfzehn Dienstjahren;
+- d) einem Monatslohn alle fünf Jahre nach dem fünfzehnten Dienstjahr.
 
-Treueprämie
+<sup>2</sup> Die Höhe der Treueprämie berechnet sich nach dem durchschnittlichen Monatslohn des Bezugsjahres.
 
-1
+<sup>3</sup> Wollen die Arbeitnehmenden die Treueprämie ganz oder teilweise in der Form von Ferien beziehen, teilen sie dies den Arbeitgebenden rechtzeitig mit. Eine Treueprämie von einem Monatslohn berechtigt zu einem Ferienbezug von 22 Arbeitstagen. Eine Treueprämie von weniger als einem Monatslohn ergibt einen entsprechend geringeren Ferienanspruch.
 
-Der Arbeitnehmer hat Anspruch auf eine Treueprämie in der Höhe von
-5 Dienstjahren
-a) 1/3 des Monatslohns nach
-10 Dienstjahren
-b) 1/2 des Monatslohns nach
-c) 3/4 des Monatslohns nach
-15 Dienstjahren
-d) 1 Monatslohn alle fünf Jahre nach dem
-15. Dienstjahr
-2
+# (5.) V. Versicherungsschutz und Arbeitssicherheit
 
-Die Höhe der Treueprämie berechnet sich nach dem durchschnittlichen
-Monatslohn des Bezugsjahres.
+###### Art. 18 Staatliche Sozialwerke
 
-V. Unfall- und Krankenversicherungen
-Art. 16
+<sup>1</sup> Die Arbeitnehmenden sind bei den staatlichen Sozialwerken (AHV, IV, EO, AVI, FLG) zu versichern. Die Arbeitgebenden sind verpflichtet, mindestens die halbe Prämie für die AHV, IV, EO, AVI und die ganze Prämie für die Familienzulagen zu übernehmen.
 
-Unfälle und Berufskrankheiten
+###### Art. 19 Berufliche Vorsorge
 
-1
+<sup>1</sup> Die Arbeitgebenden haben den Arbeitnehmenden gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^3] einer Pensionskasse anzuschliessen. Sie übernehmen mindestens die halbe Prämie.
 
-Der Arbeitgeber versichert den Arbeitnehmer nach dem Bundesgesetz
-über die Unfallversicherung (UVG)1) für Berufs- und Nichtberufsunfälle sowie
-für Berufskrankheiten. Er trägt die Kosten für die Versicherung für Berufsunfälle und Berufskrankheiten.
-2
+###### Art. 20 Unfallversicherung
 
-Der Arbeitnehmer trägt die Kosten für die Versicherung für Nichtberufsunfälle.
-Art. 17
+<sup>1</sup> Die Arbeitnehmenden sind gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung[^4] zu versichern. Die Prämie für die Berufsunfallversicherung ist von den Arbeitgebenden zu übernehmen. Die Prämie für die Nichtberufsunfallversicherung kann den Arbeitnehmenden vom Lohn abgezogen werden.
 
-Krankheit
+###### Art. 21 Krankenversicherung
 
-1
+<sup>1</sup> Die Arbeitgebenden sind dafür verantwortlich, dass für den Lohnausfall bei Krankheit ein Krankentaggeld von 80 Prozent des Bruttolohnes mit einer Wartefrist von 30 Tagen für eine Bezugsdauer von 720 Tagen (abzüglich Wartefrist) innerhalb 900 Kalendertagen versichert ist. Sie sind verpflichtet, mindestens die halbe Prämie zu übernehmen.
 
-Der Arbeitgeber sorgt dafür, dass der Arbeitnehmer bei einer anerkannten
-Krankenkasse für Krankenpflege versichert ist (Arzt-, Arznei- und Spitalkosten in der allgem. Abteilung). Der Arbeitnehmer trägt die Kosten.
-2
-Der Arbeitgeber schliesst für den Arbeitnehmer eine Krankengeldversicherung, mit einer Leistungsdauer von 720 Tagen innert 900 aufeinanderfolgenden Tagen, ab (Taggeld von 80 % des Lohnes ab dem 31. Krankheitstag),
+<sup>2</sup> Sie kontrollieren, dass sich die Arbeitnehmenden gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung[^5] für Krankenpflege versichert haben.
 
-————————————
-1)
+<sup>3</sup> Fehlt eine Krankentaggeldversicherung, haften die Arbeitgebenden den Arbeitnehmenden in dem Umfang, als die Arbeitnehmenden aus einer bestehenden Versicherung Leistungen erhalten würden.
 
-SR 832.20
+###### Art. 22 Meldung von Arbeitsunfähigkeiten
 
-5
+<sup>1</sup> Die Arbeitnehmenden haben den Arbeitgebenden eine allfällige Arbeitsunfähigkeit unverzüglich zu melden. Dauert die Arbeitsunfähigkeit mehr als drei Arbeitstage, legen sie unaufgefordert ein Arztzeugnis vor.
 
-Normalarbeitsvertrag für Betriebs- und
-Hausangestellte in der Landwirtschaft
+###### Art. 23 Schutz für schwangere Frauen und stillende Mütter, Jugendschutz, Arbeitssicherheit und Arbeitshygiene
 
-222.216
+<sup>1</sup> Für schwangere Frauen und stillende Mütter sind die Bestimmungen des Arbeitsgesetzes[^6] anwendbar.
 
-239
+<sup>2</sup> Für Jugendliche sind die Bestimmungen des Arbeitsgesetzes[^7] über das Mindestalter anwendbar.
 
-sofern das Arbeitsverhältnis für mehr als einen Monat eingegangen worden
-ist. Arbeitgeber und Arbeitnehmer tragen die Kosten je zur Hälfte.
-3
-Fehlt der Versicherungsschutz, so haftet der Arbeitgeber dem Arbeitnehmer in dem Umfang, als dieser bei bestehendem Versicherungsschutz
-Leistungen erhielte.
+<sup>3</sup> Die Arbeitgebenden sind verpflichtet, ausreichende Massnahmen zur Sicherung der Arbeitshygiene, der Arbeitssicherheit, der Unfall- und der allgemeinen Schadensverhütung zu ergreifen, um die Gesundheit und das Leben der Arbeitnehmenden zu schützen. Die Arbeitnehmenden sind verpflichtet, diese Massnahmen einzuhalten und zu unterstützen.
 
-Vl. Berufliche Vorsorge
-Art. 18
+<sup>4</sup> Die Arbeitgebenden sind verpflichtet, die Bestimmungen der EKAS-Richtlinie 6508 über den Beizug von Arbeitsärzten und anderen Spezialisten der Arbeitssicherheit zu erfüllen.
 
-Versicherung gemäss BVG1)
+# (6.) VI. Abgangsentschädigung
 
-Der Arbeitgeber versichert den Arbeitnehmer nach den Mindestvorschriften
-des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und lnvalidenvorsorge (BVG)1). Arbeitgeber und Arbeitnehmer tragen die Kosten je zur
-Hälfte.
-Art. 19
+###### Art. 24 Abgangsentschädigung
 
-Abgangsentschädigung
+<sup>1</sup> Bei Beendigung des Arbeitsverhältnisses haben Arbeitnehmende ab dem 50. Altersjahr, mit 20 oder mehr Dienstjahren, Anspruch auf folgende Abgangsentschädigung:
 
-1
+- a) 20–25 Dienstjahre
+- b) 26–30 Dienstjahre
+- c) 31–35 Dienstjahre
+- d) 36–40 Dienstjahre
+- e) über 40 Dienstjahre
 
-Untersteht der Arbeitnehmer der obligatorischen beruflichen Vorsorge
-nicht, so hat er Anspruch auf eine Abgangsentschädigung in der Höhe von
-a) zwei Monatslöhnen nach
-b) drei Monatslöhnen nach
-c) fünf Monatslöhnen nach
-d) sechs Monatslöhnen nach
+<sup>2</sup> Im Übrigen richtet sich die Pflicht der Arbeitgebenden zur Entrichtung einer Abgangsentschädigung, namentlich auch der Wegfall der Entschädigung infolge Ersatzleistungen, nach Art. 339b ff. OR.
 
-20 bis 25 Dienstjahren
-26 bis 30 Dienstjahren
-31 bis 40 Dienstjahren
-über 40 Dienstjahren
+# (7.) VII. Schlussbestimmungen
 
-Ist die Freizügigkeitsleistung nach BVG1) geringer als die Abgangsentschädigung gemäss Abs. 1, wird die Differenz dem Altersguthaben des Arbeitnehmers zugeschlagen.
+###### Art. 25 Haftung
 
-2
+<sup>1</sup> Die Arbeitnehmenden haften den Arbeitgebenden für den absichtlich oder fahrlässig zugefügten Schaden.
 
-VII. Schlussbestimmungen
-Art. 20
+<sup>2</sup> Bei leichter Fahrlässigkeit haften sie nur im Wiederholungsfall.
 
-Streitigkeiten
+###### Art. 26 Gerichtsstand
 
-Für die Behandlung und Beilegung von Streitigkeiten aus landwirtschaftlichen Arbeitsverträgen ist der Einzelrichter des Kantonsgerichtes zuständig.
+<sup>1</sup> Für Streitigkeiten aus dem Arbeitsverhältnis gilt wahlweise der Gerichtsstand des Wohnsitzes des Beklagten oder des Arbeitsortes.
 
-————————————
-1)
+###### Art. 27 Aushändigung des Normalarbeitsvertrages
 
-6
+<sup>1</sup> Die Arbeitgebenden händigen den Arbeitnehmenden zu Beginn des Arbeitsverhältnisses ein Exemplar dieses Normalarbeitsvertrags aus.
 
-SR 831.40
+###### Art. 28 Aufhebung und Änderung bisherigen Rechts
 
-Normalarbeitsvertrag für Betriebs- und
-Hausangestellte in der Landwirtschaft
+<sup>1</sup> Der Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft vom 8. Dezember 1986[^8] wird aufgehoben.
 
-239
-Art. 21
+###### Art. 29 Inkrafttreten
 
-222.216
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-Aushändigung des Normalarbeitsvertrages
+Lf. Nr. / Abl. 1100
 
-Der Arbeitgeber händigt dem Arbeitnehmer zu Beginn des Dienstverhältnisses diesen Normalarbeitsvertrag aus.
-Art. 22
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1100 |
 
-Dieser Normalarbeitsvertrag tritt am 1. Januar 1987 in Kraft und ersetzt den
-bisherigen Normalarbeitsvertrag für Betriebs- und Hausangestellte in der
-Landwirtschaft vom 4. Dezember 19721).
+# Änderungstabelle - Nach Artikel
 
-————————————
-1)
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1100 |
 
-bGS 222.216 (aGS IV/611)
-
-7
+[^1]: OR (SR 220)
+[^2]: bGS 920.1
+[^3]: BVG (SR 831.40)
+[^4]: UVG (SR 832.20)
+[^5]: KVG (SR 832.10)
+[^6]: Art. 35 ff. ArG (SR 822.11)
+[^7]: Art. 30 ArG (SR 822.11)
+[^8]: bGS 222.216 (lf. Nr. 239)
