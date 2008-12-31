@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/12024/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/12026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ k) Gelegentlicher Nebenerwerb . . . . . . . . . . . . . . . . . . . . . . . . . 
 9
 
 1
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -310,7 +310,7 @@ in der Schweiz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 39
 
 3
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -423,7 +423,8 @@ IV. Quellensteuerverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Bezugsprovision . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 4. Meldepflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 5. Sicherstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Erhebung der Quellensteuer im Verhältnis zu den Landgemeinden . . . .
+6. Erhebung der Quellensteuer im Verhältnis zu den Gemeinden Bettingen
+und Riehen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7. Erhebung der Quellensteuer im interkantonalen Verhältnis . . . . . . . . . .
 a) Ausserkantonale Steuerpflichtige . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Ausserkantonale Steuerschuldner oder Steuerschuldnerinnen . . . . . .
@@ -522,7 +523,7 @@ b) Gebühren für Fristerstreckungen . . . . . . . . . . . . . . . . . . . . . .
 58
 
 5
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -538,7 +539,7 @@ III. Steuererlass . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 59
 59
 
-7. Teil: Verhältnis zu den Landgemeinden . . . . . . . . . . . . . . . . . . . . . . . . . . .
+7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen . . . . . . . . . . . .
 
 60
 
@@ -560,7 +561,7 @@ II. Rekursbehörde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 9. Teil: Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-60
+61
 
 6
 
@@ -606,7 +607,7 @@ bleiben vorbehalten.
 SG 640.100.
 
 7
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -697,7 +698,7 @@ Die mit der Diensttätigkeit im Zusammenhang stehenden Gewinnungskosten können 
 Franken abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 
 9
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -792,7 +793,7 @@ Titel d und § 15 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 200
 publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 
 11
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -890,7 +891,7 @@ am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 7)
 
 13
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -989,7 +990,7 @@ am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 10)
 
 15
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1073,7 +1074,7 @@ für Porti, Telefon, Inserate, Formulare und Betreibungen; ferner die
 tatsächlichen Entschädigungen an Liegenschaftsverwalter oder -verwalterin, nicht hingegen die kalkulatorischen Kosten für die eigene Arbeit des Hauseigentümers oder der Hauseigentümerin.
 
 17
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1139,7 +1140,7 @@ d) die Baurechtszinsen bei selbstgenutzten Wohnliegenschaften
 (Einfamilienhäuser und Eigentumswohnungen).
 
 19
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1245,7 +1246,7 @@ Hauptsache bestreitet und nicht im Konkubinat mit dem anderen Elternteil oder ei
 § 42 Abs. 2 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 
 21
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1322,7 +1323,7 @@ Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und
 buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
 
 23
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1411,18 +1412,19 @@ Monate umgerechnet.
 2004; Abs. 6 und 7 beigefügt durch den erstgenannten RRB vom 11. 11. 2003.
 18)
 § 50 Abs. 4:
-– Für die Steuerperiode 2004 wird der Kapitalisierungssatz zur Bestimmung
-des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,75% festgelegt (RRB vom 12. 10. 2004, KtBl 2004 II
-1425);
-– für die Steuerperiode 2005 wird der Kapitalisierungssatz zur Bestimmung
+– Für die Steuerperiode 2005 wird der Kapitalisierungssatz zur Bestimmung
 des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom 18. 10. 2005, KtBl 2005 II
 1542);
 – für die Steuerperiode 2006 wird der Kapitalisierungssatz zur Bestimmung
 des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom 26. 9. 2006, KtBl 2006 II
-1409).
+1409);
+– für die Steuerperioden 2007 und 2008 hat dieser Kapitalisierungssatz weiterhin Geltung behalten;
+– für die Steuerperiode 2009 wird der Kapitalisierungssatz zur Bestimmung
+des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom 15. 9. 2009, KtBl 2009 II
+1563).
 
 25
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1517,7 +1519,7 @@ eines Grundstücks oder bei einer Änderung der Nutzungsart.24)
 23)
 
 27
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1584,7 +1586,7 @@ Massgebend sind die Vorschriften des Bundesgesetzes über die berufliche Alters-
 § 61 Abs. 3 beigefügt durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
 29
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1659,7 +1661,7 @@ Personen (§ 30) gelten sinngemäss auch für die juristischen Personen.
 § 69 aufgehoben durch RRB vom 12. 10. 2004 (wirksam seit 1. 7. 2004, publiziert am 16. 10. 2004).
 
 31
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1741,7 +1743,7 @@ Bestimmend für den Steuersatz sind die der Besteuerung unterliegenden Erträge.
 steuerbare Eigenkapital zu Beginn der Steuerperiode.
 
 33
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1815,7 +1817,7 @@ und im Ausland keinerlei, in der Schweiz höchstens eine völlig untergeordnete 
 c) 15 Prozent für Kapitalgesellschaften, Genossenschaften oder Stiftungen, die eine ausschliesslich oder überwiegend auslandbezogene Geschäftstätigkeit ausüben.
 
 35
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1885,7 +1887,7 @@ dem Quellensteueranteil für die kantonalen Steuern auch den Quellensteueranteil
 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
 
 37
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -1953,7 +1955,7 @@ Schuldner oder die Schuldnerin der steuerbaren Leistung zu eigenen
 Lasten übernimmt.
 
 39
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2046,7 +2048,7 @@ Persönliche Arbeitsleistungen des Veräusserers oder der Veräussererin können
 § 87 Abs. 5 beigefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
 
 41
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2121,7 +2123,7 @@ von Aktenkopien kann eine angemessene Kopiaturgebühr verlangt
 werden.
 
 43
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2187,7 +2189,7 @@ Steuerzahlung erklärt.
 § 103 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
 
 45
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2195,15 +2197,17 @@ Allgemeine Steuern
 
 2. Abgabe der Steuererklärung
 a) Allgemeines
-§ 106. Eine Verlängerung der Frist für die Abgabe der Steuererklärung über das Abgabejahr hinaus wird nur bei Vorliegen triftiger
-Gründe und bei Leistung einer angemessenen Akontozahlung bewilligt.
+§ 106. Natürliche Personen haben die Steuererklärung grundsätzlich
+bis 31. März, juristische Personen bis 30. Juni des der Steuerperiode folgenden Kalenderjahrs abzugeben. Die Frist für die Abgabe der Steuererklärung kann verlängert werden. Eine Verlängerung der Frist über
+das Abgabejahr hinaus wird nur bei Vorliegen triftiger Gründe und bei
+Leistung einer angemessenen Akontozahlung bewilligt37).
 2
 Die Steuererklärung ist auch dann abzugeben, wenn das Einkommen
 und das Vermögen die steuerfreie Grenze nicht übersteigen.
 b) Gebühren bei nicht rechtzeitiger Abgabe der Steuererklärung
 i. Mahn- und Einschätzungsgebühren
 
-§ 107.37) Die Frist für die Abgabe der Steuererklärung kann erstreckt
+§ 107.38) Die Frist für die Abgabe der Steuererklärung kann erstreckt
 werden.
 2
 Wird die Steuererklärung nicht rechtzeitig eingereicht oder läuft eine
@@ -2216,7 +2220,7 @@ einer solchen Einschätzung ist eine Einschätzungsgebühr von 100 bis
 ii. Gebühren für Fristerstreckungen
 
 § 108. Für Gesuche um Erstreckung der Frist für die Abgabe der
-Steuererklärung wird eine Fristerstreckungsgebühr von 40 Franken erhoben.38)
+Steuererklärung wird eine Fristerstreckungsgebühr von 40 Franken erhoben.39)
 2
 Das erste Gesuch um Erstreckung der Frist für die Abgabe der Steuererklärung ist gebührenfrei,
 a) bei den auf den allgemeinen Fälligkeitstermin fällig werdenden
@@ -2228,10 +2232,12 @@ der Steuererklärung eingeräumten Abgabetermin beantragt wird.
 
 37)
 
+§ 106 Abs. 1 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
 § 107 Abs. 1 in der Fassung des RRB vom 12. 10. 2004 (wirksam seit 1. 1. 2005);
 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-38)
+39)
 § 108 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+38)
 
 46
 
@@ -2249,7 +2255,7 @@ Bei Beendigung der Steuerpflicht wegen Sitzverlegung ins Ausland
 haben juristische Personen die Steuererklärung für das laufende Kalenderjahr unverzüglich abzugeben und sämtliche ausstehenden Steuerschulden zu bezahlen, bevor sie beim Handelsregisteramt Löschung
 beantragen.
 d) Steuerformulare und Steuerausweise
-§ 110.39) Die Steuererklärung und die dazu gehörenden Formulare
+§ 110.40) Die Steuererklärung und die dazu gehörenden Formulare
 werden kostenlos abgegeben. Bei Bestellung zusätzlicher Formulare
 kann die Steuerverwaltung nebst den Formularkosten eine Gebühr bis
 40 Franken erheben.
@@ -2267,20 +2273,20 @@ hat mit der Steuerverwaltung nach deren Weisungen über die abzuliefernde Quelle
 2
 Die Abrechnung der Quellensteuer und ihre Ablieferung hat grundsätzlich innert 30 Tagen seit Fälligkeit zu erfolgen. Bei regelmässig wiederkehrenden Leistungen können Schuldner oder Schuldnerinnen
 vierteljährlich abrechnen, wenn sie für weniger als zehn Personen
-Quellensteuern abzuliefern haben.40)
+Quellensteuern abzuliefern haben.41)
 3
 Bei angemessener Vorauszahlung kann die Abrechnungsperiode bis
 zu einem Jahr erstreckt werden.
 
-39)
 40)
+41)
 
 § 110 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 § 112 Abs. 2 in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12.
 2001).
 
 47
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2303,23 +2309,23 @@ die Bezugsprovision herabsetzen oder ausschliessen. Sie entfällt, wenn
 die Steuerverwaltung mangels einer Abrechnung eine Schätzung der
 Quellensteuer vornehmen muss.
 4. Meldepflicht
-§ 114a.41) Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten der Europäischen Gemeinschaft (EG) und der
+§ 114a.42) Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten der Europäischen Gemeinschaft (EG) und der
 Europäischen Freihandelsassoziation (EFTA) der Steuerverwaltung
 innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
-5. Sicherstellung42)
-§ 115. Das Sicherheitsdepartement43) kann auf Antrag der Steuerverwaltung bei der Erteilung von Bewilligungen für Darbietungen von
-Künstlern, Künstlerinnen, Sportlern, Sportlerinnen, Referenten und
-Referentinnen vom Veranstalter oder von der Veranstalterin Sicherstellung der Quellensteuer verlangen.
+5. Sicherstellung43)
+§ 115.44) Das Justiz- und Sicherheitsdepartement kann auf Antrag der
+Steuerverwaltung bei der Erteilung von Bewilligungen für Darbietungen von Künstlern, Künstlerinnen, Sportlern, Sportlerinnen, Referenten und Referentinnen vom Veranstalter oder von der Veranstalterin
+Sicherstellung der Quellensteuer verlangen.
 
-41)
+42)
 
 § 114a samt Titel eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12.
 2003); dadurch wurden die Titel 4.–8. zu Titel 5.–9.
-§ 115, Titel: Siehe Fussnote 41.
+§ 115, Titel: Siehe Fussnote 42.
+44)
+§ 115 geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 43)
-§ 115: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartment des Kantons Basel-Stadt» durch RRB vom
-14. 9. 2004 (wirksam seit 1. 1. 2005).
-42)
 
 48
 
@@ -2327,20 +2333,23 @@ Steuerverordnung
 
 640.110
 
-6. Erhebung der Quellensteuer im Verhältnis zu den Landgemeinden44)
-§ 116. Gemäss § 228 Abs. 3 StG wird die Quellensteuer allein vom
+6. Erhebung der Quellensteuer im Verhältnis zu den Gemeinden
+Bettingen und Riehen45)
+§ 116.45) Gemäss § 228 Abs. 3 StG wird die Quellensteuer allein vom
 Kanton erhoben. Der Schuldner oder die Schuldnerin der steuerbaren
 Leistung hat alle Steuerabzüge an den Kanton nach dessen Tarifen und
-Weisungen vorzunehmen, auch wenn er bzw. sie oder die steuerpflichtige Person das Steuerdomizil in einer Landgemeinde hat.
+Weisungen vorzunehmen, auch wenn er bzw. sie oder die steuerpflichtige Person das Steuerdomizil in einer der Gemeinden Bettingen oder
+Riehen hat.
 2
-Die Berücksichtigung der nicht in den Quellensteuertarifen enthaltenen Steuersätze und Abzüge der Landgemeinde kann von der steuerpflichtigen Person bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres schriftlich bei der Steuerverwaltung verlangt
-werden. Das Verfahren richtet sich nach den §§ 191 und 192 StG und erfolgt unter Mitwirkung der Landgemeinde.
+Die Berücksichtigung der nicht in den Quellensteuertarifen enthaltenen Steuersätze und Abzüge der Gemeinde Bettingen oder Riehen
+kann von der steuerpflichtigen Person bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres schriftlich bei der Steuerverwaltung verlangt werden. Das Verfahren richtet sich nach den
+§§ 191 und 192 StG und erfolgt unter Mitwirkung der Gemeinde.
 3
-Die der Landgemeinde nach Massgabe von § 228 Abs. 3 StG sowie
-von vorgenanntem Abs. 2 zustehenden Anteile an der Quellensteuer
-werden ihr von der Steuerverwaltung periodisch überwiesen. Die
-Überweisungen erfolgen zinslos.
-7. Erhebung der Quellensteuer im interkantonalen Verhältnis45)
+Die den Gemeinden Bettingen und Riehen nach Massgabe von § 228
+Abs. 3 StG sowie von vorgenanntem Abs. 2 zustehenden Anteile an der
+Quellensteuer werden ihnen von der Steuerverwaltung periodisch
+überwiesen. Die Überweisungen erfolgen zinslos.
+7. Erhebung der Quellensteuer im interkantonalen Verhältnis46)
 a) Ausserkantonale Steuerpflichtige
 § 117. Unter Vorbehalt von nachgenanntem Abs. 3 hat der Schuldner
 oder die Schuldnerin der steuerbaren Leistung mit Wohnsitz, Sitz oder
@@ -2354,14 +2363,15 @@ Im Einvernehmen mit den beteiligten Kantonen kann der Schuldner
 oder die Schuldnerin der steuerbaren Leistung die Steuer nach dem
 Tarif des für die Besteuerung zuständigen Kantons erheben und sie direkt diesem Kanton abliefern.
 
-44)
 45)
 
-§ 116, Titel: Siehe Fussnote 41.
-§ 117, Titel: Siehe Fussnote 41.
+§ 116 samt Titel in der Fassung von § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110). Siehe zudem Fussnote 42.
+46)
+§ 117, Titel: Siehe Fussnote 42.
 
 49
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2382,7 +2392,7 @@ Rückerstattung und Nachbezug erfolgen durch die kantonale Steuerverwaltung dire
 c) Wechsel des steuerrechtlichen Wohnsitzes innerhalb der Schweiz
 § 119. Verlegt die an der Quelle besteuerte Person ihren steuerrechtlichen Wohnsitz oder Aufenthalt innerhalb der Schweiz, so ist sie im
 Kanton für die Dauer ihrer Zugehörigkeit steuerpflichtig.
-8. Erhebung der Quellensteuer im internationalen Verhältnis46)
+8. Erhebung der Quellensteuer im internationalen Verhältnis47)
 § 120. Der Schuldner oder die Schuldnerin der steuerbaren Leistung
 ist zur ungekürzten Auszahlung oder Gutschrift der steuerbaren Leistung ermächtigt, wenn ein Abkommen des Bundes zur Vermeidung der
 Doppelbesteuerung die steuerpflichtige Person von einer Besteuerung
@@ -2403,17 +2413,17 @@ seit deren Fälligkeit schriftlich einen entsprechenden Antrag stellt und
 dem Antrag eine Bestätigung der zuständigen Steuerbehörde des
 steuerberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
 
-46)
+47)
 
 50
 
-§ 120, Titel: Siehe Fussnote 41.
+§ 120, Titel: Siehe Fussnote 42.
 
 Steuerverordnung
 
 640.110
 
-9. Ordentliche Veranlagung bei Vergütungen aus dem Ausland47)
+9. Ordentliche Veranlagung bei Vergütungen aus dem Ausland48)
 § 121. Erhält die steuerpflichtige Person die Vergütungen von einem
 Leistungsschuldner oder einer Leistungsschuldnerin im Ausland oder
 werden diese nicht von einer Betriebsstätte oder einer festen Einrichtung in der Schweiz getragen, so wird sie im ordentlichen Verfahren
@@ -2452,12 +2462,12 @@ Veranlagungsverfahren.
 3
 Domizilgesellschaften haben über Art und Herkunft ihrer Einkünfte
 im Sinne von § 76 mittels einer gemäss Weisungen der Steuerverwaltung aufgegliederten Aufstellung (Spartenrechnung) glaubhaft Aufschluss zu geben.
-47)
+48)
 
-§ 121, Titel: Siehe Fussnote 41.
+§ 121, Titel: Siehe Fussnote 42.
 
 51
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2541,7 +2551,7 @@ Die Kommissionssekretäre und Kommissionssekretärinnen haben in
 den Verhandlungen beratende Stimme.
 
 53
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2619,7 +2629,7 @@ sie verpflichtet, dem Kanton die Verfahrens- und Anwaltskosten zu
 vergüten.
 
 55
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
@@ -2629,7 +2639,7 @@ Allgemeine Steuern
 i. zinsausgleich
 1. Allgemeines
 § 137. Der Regierungsrat legt die Sätze für den Zinsausgleich jeweils
-für ein Kalenderjahr fest.48)
+für ein Kalenderjahr fest.49)
 2
 Die Zinssätze gelten für alle Steuerbeträge und Bussen im betreffenden Kalenderjahr.
 3
@@ -2637,7 +2647,7 @@ Der Zinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen Abschluss.
 4
 Zinseszinsen werden keine erhoben.
 2. Vergütungszins
-§ 138.49) Der Vergütungszins wird, vorbehältlich der nachstehenden
+§ 138.50) Der Vergütungszins wird, vorbehältlich der nachstehenden
 Bestimmungen, auf Vorauszahlungen vom Zahlungseingang bis zum
 Fälligkeitstermin gewährt.
 2
@@ -2654,16 +2664,18 @@ Veranlagung zurückzuführen sind, gewährt. Er entspricht dem Belastungszins.
 4. Quellensteuern
 § 140. Auf dem Steuerabzug an der Quelle wird kein Vergütungsoder Rückerstattungszins gewährt.
 
-48)
+49)
 
 § 137 Abs. 1: Der Satz für den Zinsausgleich ist wie folgt festgelegt worden:
-– für das Kalenderjahr 2006 bei den natürlichen und juristischen Personen auf
-1% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 18. 10. 2005, KtBl 2005 II 1542);
-– für das Kalenderjahr 2007 bei den natürlichen und juristischen Personen auf
-1% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 26. 9. 2006, KtBl 2006 II 1409);
 – für das Kalenderjahr 2008 bei den natürlichen und juristischen Personen auf
-1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 18. 9. 2007, KtBl 2007 II 1437).
-49)
+1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 18. 9. 2007, KtBl 2007 II 1437);
+– für das Kalenderjahr 2009 bei den natürlichen und juristischen Personen auf
+2% für Gutschriftszins auf Steuervorauszahlungen und auf 4,5% für Belastungszins bei Steuerausständen (RRB vom 23. 9. 2008, KtBl 2008 II 1457);
+– für das Kalenderjahr 2010 bei den natürlichen und den juristischen Personen
+auf 1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4,5% für
+Belastungszins bei Steuerausständen (RRB vom 15. 9. 2009, KtBl 2009 II
+1563).
+50)
 § 138: Abs. 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12.
 2003); Abs. 3 aufgehoben durch RRB vom 12. 10. 2004 (wirksam seit 1. 1.
 2005).
@@ -2699,8 +2711,8 @@ Die Stundung oder die Zahlung in Raten befreit nicht von der Zinspflicht.
 Gesuche um Zahlungserleichterungen sind grundsätzlich schriftlich
 und begründet einzureichen.
 4. Gebühren bei nicht rechtzeitiger Zahlung der Steuer
-a) Mahn- und Inkassogebühren50)
-§ 144.50) Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern,
+a) Mahn- und Inkassogebühren51)
+§ 144.51) Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern,
 Zinsen, Bussen oder Gebühren nicht auf den vorgeschriebenen Zahlungstermin entrichtet, wird an den Ablauf der Frist erinnert. Diese Erinnerung ist gebührenfrei.
 2
 Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben.
@@ -2708,21 +2720,21 @@ Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unb
 Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person die Betreibung eingeleitet werden, erhebt die Steuerverwaltung für ihre Inkassomassnahmen eine Umtriebsgebühr von
 50 Franken.
 
-50)
+51)
 
 § 144: Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006);
 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006);
 Abs. 3 beigefügt durch den vorerwähnten RRB vom 5. 12. 2006.
 
 57
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
 Allgemeine Steuern
 
 b) Gebühren für Fristerstreckungen
-§ 145.51) Für Gesuche um Erstreckung der Frist für die Zahlung der
+§ 145.52) Für Gesuche um Erstreckung der Frist für die Zahlung der
 Steuer wird eine Fristerstreckungsgebühr von 40 Franken erhoben.
 2
 Das erste Gesuch um Erstreckung der Frist für die Zahlung der
@@ -2757,7 +2769,7 @@ ihren übrigen Gläubigern zugute kommen würde;
 d) die steuerpflichtige Person absichtlich oder grobfahrlässig sich
 ausserstande gesetzt hat, ihren Zahlungsverpflichtungen gegenüber dem Kanton nachzukommen.
 
-51)
+52)
 
 58
 
@@ -2771,39 +2783,49 @@ Steuerverordnung
 
 2. Form und Inhalt von Erlassgesuchen
 § 147. Das Erlassgesuch ist mit schriftlicher Begründung und unter
-Beilage der nötigen Beweismittel beim Finanzdepartement einzureichen.
+Beilage der nötigen Beweismittel bei der Steuerverwaltung einzureichen53).
 2
 Im Gesuch ist die Notlage darzulegen, derzufolge die Bezahlung der
 Steuern, Zinsen, Bussen, Gebühren oder Verfahrenskosten eine grosse
 Härte bedeuten würde.
 3. Erlassentscheid
-§ 148. Das Finanzdepartement berücksichtigt bei seinem Entscheid
-die gesamten wirtschaftlichen Verhältnisse der steuerpflichtigen Person. Massgebend ist dabei in erster Linie die Situation im Zeitpunkt des
-Entscheides, daneben auch die Entwicklung seit der Veranlagung, auf
-die sich das Erlassbegehren bezieht, sowie die Aussichten für die Zukunft.
+§ 148.54) Die Steuerverwaltung berücksichtigt bei ihrem Entscheid
+die gesamten wirtschaftlichen Verhältnisse der steuerpflichtigen Person. Massgebend sind dabei in erster Linie die Situation im Zeitpunkt
+des Entscheides, daneben auch die Entwicklung seit der Veranlagung,
+auf die sich das Erlassbegehren bezieht, sowie die Aussichten für die
+Zukunft.
 2
 Der Erlassentscheid wird der gesuchstellenden Person schriftlich
-mitgeteilt. Er kann eine kurze Begründung enthalten. Gegen einen Erlassentscheid ist kein Rechtsmittel möglich.
+mitgeteilt. Er enthält eine kurze Begründung
+3
+Steuererlasse über Beträge von mehr als 20'000 Franken bedürfen
+der Genehmigung durch das Finanzdepartement.
+
+53)
+54)
+
+§ 147 Abs. 1 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
+§ 148 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
 
 59
-1. 1. 2008 78
+1. 7. 2009 82
 
 640.110
 
 Allgemeine Steuern
 
-7. Teil: Verhältnis zu den Landgemeinden52)
-i. finanzausgleich53)
+7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen55)
+i. finanzausgleich56)
 1. Berechnungsgrundlagen
-§ 149.54)
+§ 149.57)
 2. Fälligkeit und Abrechnung
-§ 150.55)
+§ 150.58)
 
-ii. rekursbehörde56)
-§ 150a.56) Die Rechtsprechung über Rekurse gegen Einspracheentscheide der Landgemeinden betreffend die kommunale Einkommensoder Grundstückgewinnsteuer obliegt der kantonalen Steuerrekurskommission, sofern sie in den kommunalen Steuerordnungen als Rekursinstanz bezeichnet wird.
+ii. rekursbehörde59)
+§ 150a.59) Die Rechtsprechung über Rekurse gegen Einspracheentscheide der Gemeinden Bettingen und Riehen betreffend die kommunale Einkommens- oder Grundstückgewinnsteuer obliegt der kantonalen Steuerrekurskommission, sofern sie in den kommunalen Steuerordnungen als Rekursinstanz bezeichnet wird.
 
-8. Teil: Erhebung der Handänderungssteuer57)
-§ 150b.57) Der Vollzug des Gesetzes über die Handänderungssteuer
+8. Teil: Erhebung der Handänderungssteuer60)
+§ 150b.60) Der Vollzug des Gesetzes über die Handänderungssteuer
 obliegt, soweit nicht besondere Behörden bezeichnet sind, der Steuerverwaltung.
 2
 Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer ist die Finanzverwaltung.
@@ -2813,26 +2835,39 @@ das Handänderungssteuergesetz keine abweichenden Vorschriften
 enthält, auf die Erhebung der Handänderungssteuer sinngemäss
 Anwendung.
 
-9. Teil: Schlussbestimmungen58)
+55)
+
+Titel 7. Teil in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom
+9. 12. 2009 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+56)
+Titel I, Titel II und § 150a eingefügt durch RRB vom 3. 7. 2001 (wirksam seit
+1. 1. 2001, publiziert am 7. 7. 2001).
+57)
+§§ 149 und 150 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
+58)
+§ 150: Siehe Fussnote 57.
+59)
+Titel II und § 150a: Siehe Fussnote 56. § 150a geändert durch § 3 Ziff. 66 der
+ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3.
+2009, SG 153.110).
+60)
+§ 150b samt Titel 8. Teil eingefügt durch RRB vom 11. 11. 2003 (wirksam seit
+31. 12. 2003); dadurch wurde der bisherige Titel 8. Teil zu Titel 9. Teil.
+
+60
+
+Steuerverordnung
+
+640.110
+
+9. Teil: Schlussbestimmungen61)
 § 151. Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar
 2001 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung zum
 Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
-52)
 
-Titel 7. Teil in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
-53)
-Titel I, Titel II und § 150a eingefügt durch RRB vom 3. 7. 2001 (wirksam seit
-1. 1. 2001, publiziert am 7. 7. 2001).
-54)
-§§ 149 und 150 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
-55)
-§ 150: Siehe Fussnote 54.
-56)
-Titel II und § 150a: Siehe Fussnote 53.
-57)
-§ 150b samt Titel 8. Teil eingefügt durch RRB vom 11. 11. 2003 (wirksam seit
-31. 12. 2003); dadurch wurde der bisherige Titel 8. Teil zu Titel 9. Teil.
-58)
-Titel 9. Teil: Siehe Fussnote 57.
+61)
 
-60
+Titel 9. Teil: Siehe Fussnote 60.
+
+61
+1. 7. 2009 82
