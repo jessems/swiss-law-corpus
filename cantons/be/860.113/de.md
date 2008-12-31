@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/102509/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/102524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -442,9 +442,10 @@ den Bruttolohn, einschliesslich Anteil 13. Monatslohn,
 
 b
 
-Ersatzeinkommen (ohne Sozialhilfe), Gratifikationen, Sozial- und Kinderzulagen, Renten sowie
-Unterhaltsbeiträge, die eine Person bei Scheidung, gerichtlicher oder tatsächlicher Trennung für
-sich oder für die unter ihrer Obhut stehenden Kinder erhält, [Fassung vom 23. 4. 2008]
+Ersatzeinkommen (ohne Sozialhilfe), Gratifikationen, Sozial- und Familienzulagen [Fassung vom
+17. 9. 2008], Renten sowie Unterhaltsbeiträge, die eine Person bei Scheidung, gerichtlicher oder
+tatsächlicher Trennung für sich oder für die unter ihrer Obhut stehenden Kinder erhält, [Fassung
+vom 23. 4. 2008]
 
 c
 
@@ -608,7 +609,7 @@ Verpflegung festgesetzt.
 Art. 51
 Normkosten
 1. Betreuung
-1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 23. 4. 2008]
+1 Die Normkosten für die Betreuung je Kind und Stunde betragen für [Absatz 1 Fassung vom 6. 4. 2009]
 
 CHF
 a
@@ -625,9 +626,9 @@ e
 
 die Betreuung bei Tageseltern
 
-10.75
+11.10
 
-8.30
+8.55
 
 2 Die vollen Normkosten können nur geltend gemacht werden, sofern die Öffnungszeit des Angebots bei
 
@@ -842,3 +843,24 @@ treten rückwirkend auf den 1. Januar 2008 in Kraft.
 Tagesschulverordnung, BAG 08–64 (Art. 20), in Kraft am 1. 8. 2008
 19.6.2008 V
 BAG 08–70, in Kraft am 1. 8. 2008
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
+6.4.2009 V
+BAG 09–45, in Kraft am 1. 1. 2009
+Übergangsbestimmungen
+
+2. Die Normkosten für die Betreuung je Kind und Stunde betragen für folgende
+Betreuungsangebote, die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss
+Artikel 19 TSV noch nach den Bestimmungen der Sozialhilfegesetzgebung geführt werden:
+CHF
+Tagesschulen und Tageshorte
+
+11.20
+
+Nachmittagshorte
+
+5.35
+
+Mittagstische
+
+4.35
