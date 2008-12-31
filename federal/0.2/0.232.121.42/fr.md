@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
-title: "Règlement d'exécution commun du 30 septembre 2003 à l'Acte de 1999 et l'Acte de 1960 de l'Arrangement de La Haye (avec barème)"
+title: "Règlement d'exécution du 30 septembre 2003 de l’Acte de Genève (1999) de l’Arrangement de La Haye concernant l’enregistrement international des dessins et modèles industriels (avec barème)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20080101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20080101-fr-xml-1.xml"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20090101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Règlement d’exécution commun <br>à l’Acte de 1999, l’Acte de 1960 et l�
 
 Adopté par l’Assemblée de l’Union de La Haye le 30 septembre 2003<br>Entré en vigueur le 1<sup>er</sup> avril 2004
 
-(État le 1<sup>er</sup> janvier 2008)
+(État le 1<sup>er</sup> janvier 2009)
 
 # Chapitre premier Dispositions générales
 
@@ -376,6 +376,29 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 6) [*Transmission de copies des notifications*] Le Bureau international transmet au titulaire une copie des notifications reçues en vertu de l’al. 1) c) ii), 2) ou 4).
 
+###### Règle 18<sup>bis</sup>[^6] Déclaration d’octroi de la protection
+
+1) [*Déclaration d’octroi de la protection lorsque aucune notification de refus provisoire n’a été communiquée*]
+
+- a) Un Office qui n’a pas communiqué de notification de refus peut, dans le délai applicable en vertu de la règle 18.1)a) ou b), envoyer au Bureau international une déclaration selon laquelle la protection des dessins ou modèles industriels qui font l’objet de l’enregistrement international est accordée dans la Partie contractante concernée, étant entendu que, lorsque la règle 12.3) s’applique, l’octroi de la protection est subordonné au paiement de la deuxième partie de la taxe de désignation individuelle.
+- b)
+  La déclaration doit indiquer:
+  - i) l’Office qui fait la déclaration;
+  - ii) le numéro de l’enregistrement international; et
+  - iii) la date de la déclaration.
+
+2) [*Déclaration d’octroi de la protection à la suite d’un refus*]
+
+- a) Un Office qui a communiqué une notification de refus et a décidé de retirer, partiellement ou totalement, ce refus peut, en lieu et place d’une notification de retrait du refus conformément à la règle 18.4)a), envoyer au Bureau international une déclaration selon laquelle la protection des dessins ou modèles industriels, ou de certains des dessins ou modèles industriels, qui font l’objet de l’enregistrement international est accordée dans la Partie contractante concernée, étant entendu que, lorsque la règle 12.3) s’applique, l’octroi de la protection est subordonné au paiement de la deuxième partie de la taxe de désignation individuelle.
+- b)
+  La déclaration doit indiquer:
+  - i) l’Office qui fait la déclaration;
+  - ii) le numéro de l’enregistrement international;
+  - iii) si la déclaration ne concerne pas tous les dessins ou modèles industriels faisant l’objet de l’enregistrement international, ceux qu’elle concerne ou ne concerne pas; et
+  - iv) la date de la déclaration.
+
+3) [*Inscription, information du titulaire et transmission de copies*] Le Bureau international inscrit au registre international toute déclaration reçue en vertu de la présente règle, il en informe le titulaire et, lorsque la déclaration a été communiquée, ou peut être reproduite, sous forme de document distinct, il transmet une copie de ce document au titulaire.
+
 ###### Règle 19 Refus irréguliers
 
 1) [*Notification non considérée comme telle*]
@@ -453,7 +476,7 @@ le Bureau international inscrit toutefois le refus au registre international et 
 
 1) [*Rectification*] Si le Bureau international, agissant d’office ou sur demande du titulaire, considère que le registre international contient une erreur relative à un enregistrement international, il modifie le registre et informe le titulaire en conséquence.
 
-2) [*Refus des effets de la rectification*] L’Office de toute Partie contractante désignée a le droit de déclarer, dans une notification adressée au Bureau international, qu’il refuse de reconnaître les effets de la rectification. Les règles 18 et 19 s’appliquent *mutatis mutandis*.
+2) [*Refus des effets de la rectification*] L’Office de toute Partie contractante désignée a le droit de déclarer, dans une notification adressée au Bureau international, qu’il refuse de reconnaître les effets de la rectification. Les règles 18 à 19 s’appliquent *mu**tatis mutandis*.[^7]
 
 # Chapitre 5 Renouvellements
 
@@ -502,12 +525,12 @@ Six mois avant l’expiration d’une période de cinq ans, le Bureau internatio
 1) [*Informations concernant les enregistrements internationaux*] Le Bureau international publie dans le bulletin les données pertinentes relatives:
 
 - i) aux enregistrements internationaux, conformément à la règle 17;
-- ii) aux refus inscrits en vertu de la règle 18.5), en indiquant s’il y a une possibilité de réexamen ou de recours, mais sans publier les motifs de refus;
+- ii) aux refus, en indiquant s’il y a une possibilité de réexamen ou de recours, mais sans publier les motifs de refus, et aux autres communications inscrites en vertu des règles 18.5) et 18<sup>bis</sup>*.*3);
 - iii) aux invalidations inscrites en vertu de la règle 20.2);
 - iv) aux changements de titulaire, modifications du nom ou de l’adresse du titulaire, renonciations et limitations inscrits en vertu de la règle 21;
 - v) aux rectifications effectuées en vertu de la règle 22;
 - vi) aux renouvellements inscrits en vertu de la règle 25.1);
-- vii) aux enregistrements internationaux qui n’ont pas été renouvelés.
+- vii) aux enregistrements internationaux qui n’ont pas été renouvelés.[^8]
 
 2) [*Informations concernant les déclarations; autres informations*] Le Bureau international publie dans le bulletin toute déclaration faite par une Partie contractante en vertu de l’Acte de 1999, de l’Acte de 1960 ou du présent règlement d’exécution ainsi que la liste des jours où il est prévu que le Bureau international ne sera pas ouvert au public pendant l’année civile en cours et l’année suivante.
 
@@ -574,7 +597,7 @@ Toute taxe de désignation standard ou toute taxe de désignation individuelle p
 - g) Nonobstant la règle 15.1), les reproductions des dessins ou modèles industriels contenues dans une demande internationale régie exclusivement par l’Acte de 1934 ne sont pas inscrites au registre international.
 - h) Nonobstant la règle 17.1), un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 est publié immédiatement après l’enregistrement.
 - i) Nonobstant la règle 17.2) ii), les reproductions des dessins et modèles industriels contenues dans un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 ne sont pas publiées dans le Bulletin.
-- j) Nonobstant la règle 18, les effets d’un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 ne peuvent pas faire l’objet d’une notification de refus de protection.
+- j)[^9] Nonobstant la règle 18, les effets d’un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 ne peuvent pas faire l’objet d’une notification de refus de protection.
 - k) Nonobstant la règle 21.3), un changement de titulaire n’est pas inscrit à l’égard d’une Partie contractante désignée en vertu de l’Acte de 1934 si, sur la base des indications visées à la règle 21.2) iv), l’Acte de 1934 cessait d’être applicable à l’égard de cette Partie contractante.
 - l) Nonobstant la règle 24.1) a), un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 est renouvelé moyennant seulement le paiement de la taxe de base visée à la règle 24.1) a) i).
 - m) Nonobstant la règle 24.2) b), un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 ne peut pas être renouvelé lorsque la durée de protection internationale de 15 ans visée à l’art. 7 de l’Acte de 1934 a expiré.
@@ -596,7 +619,7 @@ Toute taxe de désignation standard ou toute taxe de désignation individuelle p
 - c)
   A l’égard des Parties contractantes désignées en vertu de l’Acte de 1934 dans une demande internationale visée à l’al. 1), ou dans un enregistrement international qui en est issu:
   - i) les taxes visées à la règle 12.1) a) ii) à iv) ne sont pas exigibles;
-  - ii) les effets de l’enregistrement international concerné ne peuvent pas faire l’objet d’une notification de refus de protection visée à la règle 18;
+  - ii)[^10] les effets de l’enregistrement international concerné ne peuvent pas faire l’objet d’une notification de refus de protection visée à la règle 18 ou d’une déclaration d’octroi de la protection visée à la règle 18<sup>bis</sup>;
   - iii) les taxes de renouvellement visées à la règle 24.1) a) ii) et iii) ne sont pas exigibles;
   - iv) l’enregistrement international concerné ne peut pas être renouvelé lorsque la durée de la protection internationale de 15 ans visée à l’art. 7 de l’Acte de 1934 a expiré, nonobstant la règle 24.2) b).
 
@@ -665,22 +688,30 @@ Toute taxe de désignation standard ou toute taxe de désignation individuelle p
 
 Barème des taxes
 
-(en vigueur le 1<sup>er</sup> janv. 2008)
+(en vigueur le 1<sup>er</sup> janvier 2009)
 
 I. Demandes internationales régies exclusivement ou partiellement par l’Acte de 1960 ou par l’Acte de 1999
 
-| 1. | Taxe de base |  | Francs suisses |  |
-|---|---|---|---|---|
-|  | 1.1 | Pour un dessin ou modèle |  | 397.– |
-|  | 1.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 19.– |
-| 2. | Taxe de publication[^6]* |  |  |  |
-|  | 2.1 | Pour chaque reproduction à publier en noir et blanc |  | 12.– |
-|  | 2.2 | Pour chaque page, en sus de la première,<br>sur laquelle sont présentées une ou plusieurs<br>reproductions (lorsque les reproductions sont<br>présentées sur papier) |  | 150.– |
-| 3. | Taxe supplémentaire lorsque la description excède 100 mots (par mot au-delà du 100<sup>ème</sup>) |  | 2.– |  |
-| 4. | Taxe de désignation standard |  |  |  |
-|  | 4.1 | Pour un dessin ou modèle |  | 42.– |
-|  | 4.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 2.– |
-| 5. | Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée)[^7]*** |  |  |  |
+|  |  |  | Francs suisses |  |  |
+|---|---|---|---|---|---|
+| 1. | Taxe de base[^11]* |  |  |  |  |
+|  | 1.1 | Pour un dessin ou modèle |  | 397.– |  |
+|  | 1.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 19.– |  |
+| 2. | Taxe de publication<sup>*</sup> |  |  |  |  |
+|  | 2.1 | Pour chaque reproduction à publier |  | 17.– |  |
+|  | 2.2 | Pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions (lorsque les reproductions sont présentées sur papier) |  | 150.– |  |
+| 3. | Taxe supplémentaire lorsque la description excède 100 mots <br>(par mot au-delà du 100<sup>e</sup>)<sup>*</sup> |  | 2.– |  |  |
+| 4. | Taxe de désignation standard[^12]** |  |  |  |  |
+|  | 4.1 | Lorsque le niveau un s’applique: |  |  |  |
+|  |  | 4.1.1 | Pour un dessin ou modèle |  | 42.– |
+|  |  | 4.1.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 2.– |
+|  | 4.2 | Lorsque le niveau deux s’applique: |  |  |  |
+|  |  | 4.2.1 | Pour un dessin ou modèle |  | 60.– |
+|  |  | 4.2.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 20.– |
+|  | 4.3 | Lorsque le niveau trois s’applique: |  |  |  |
+|  |  | 4.3.1 | Pour un dessin ou modèle |  | 90.– |
+|  |  | 4.3.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 50.– |
+| 5. | Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée)[^13]*** |  |  |  |  |
 
 II. Demandes internationales régies exclusivement par l’Acte de 1934
 
@@ -700,7 +731,7 @@ III. Renouvellement d’un enregistrement international issu d’une demande int
 |  | 8.1 | Pour un dessin ou modèle |  | 21.– |
 |  | 8.2 | Pour chaque dessin ou modèle supplémentaire compris dans le même enregistrement<br>international |  | 1.– |
 | 9. | Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée) |  |  |  |
-| 10. | Surtaxe (délai de grâce) |  | **[^8] |  |
+| 10. | Surtaxe (délai de grâce) |  | **[^14] |  |
 
 IV. Renouvellement d’un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934
 
@@ -746,6 +777,12 @@ VI. Informations concernant les enregistrements internationaux publiés
 [^3]: RS 0.232.121.1
 [^4]: Cette disposition se justifie par le fait que, dans la version anglaise des textes, la terminologie utilisée à l’égard des concepts concernés est différente selon l’Acte de 1999 d’une part, et les Actes de 1960 et de 1934 d’autre part (respectivement, «applicant» et «holder», et «depositor» et «owner»).
 [^5]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 3 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2025 422).
-[^6]: * Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes à l’intention du Bureau international sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de base s’établit à 40 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale), la taxe de publication s’établit à 2 francs suisses pour chaque reproduction et à 15 francs suisses pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions, et la taxe supplémentaire lorsque la description excède 100 mots s’établit à 1 franc suisse par groupe de cinq mots au‑delà du 100e.
-[^7]: *** [Note de l’OMPI]: Recommandation adoptée par l’Assemblée de l’Union de La Haye: «Les parties contractantes qui font, ou qui ont fait, la déclaration prévue à l’art. 7.2) de l’Acte de 1999 ou à la règle 36.1) du règlement d’exécution commun sont encouragées à indiquer, dans cette déclaration ou dans une nouvelle déclaration, que, pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, la taxe individuelle à payer pour leur désignation est ramenée à 10 % du montant normalement perçu (arrondi, le cas échéant, au nombre entier le plus proche)».
-[^8]: 50 % de la taxe de base de renouvellement
+[^6]: Introduit par la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
+[^7]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
+[^8]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
+[^9]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
+[^10]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
+[^11]: * Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes à l’intention du Bureau international sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de base s’établit à 40 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale), la taxe de publication s’établit à 2 francs suisses pour chaque reproduction et à 15 francs suisses pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions, et la taxe supplémentaire lorsque la description excède 100 mots s’établit à 1 franc suisse par groupe de cinq mots au‑delà du 100e.
+[^12]: ** Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes standard sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de désignation standard s’établit à 4 francs suisses (pour un dessin ou modèle) et à 1 franc suisse (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau un, à 6 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau deux et à 9 francs suisses (pour un dessin ou modèle) et à 5 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau trois.
+[^13]: *** [Note de l’OMPI]: Recommandation adoptée par l’Assemblée de l’Union de La Haye: – «Les parties contractantes qui font, ou qui ont fait, la déclaration prévue à l’art. 7.2) de l’Acte de 1999 ou à la règle 36.1) du règlement d’exécution commun sont encouragées à indiquer, dans cette déclaration ou dans une nouvelle déclaration, que, pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, la taxe individuelle à payer pour leur désignation est ramenée à 10 % du montant normalement perçu (arrondi au nombre entier le plus proche). Ces parties contractantes sont en outre encouragées à indiquer que la réduction s’applique, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des pays les moins avancés ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 199».
+[^14]: 50 % de la taxe de base de renouvellement
