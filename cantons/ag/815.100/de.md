@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "815.100"
 title: "Gesetz über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/1084/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/359"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Gesetz
 über Kinderzulagen für Arbeitnehmerinnen
-und Arbeitnehmer 1)
+und Arbeitnehmer 1) 2)
 Vom 23. Dezember 1963
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf die §§ 38 und 78 Abs. 1 der Kantonsverfassung 2),
+gestützt auf die §§ 38 und 78 Abs. 1 der Kantonsverfassung 3),
 beschliesst:
 
 I. Geltungsbereich
@@ -36,21 +36,20 @@ Dem Gesetz sind nicht unterstellt:
 der Unterstellung
 a) die kantonalen Gerichte, Verwaltungen, Anstalten und Betriebe,
 b) die landwirtschaftlichen Arbeitgeber,
-c) 3) Hausdienstarbeitgeber für ihre Angestellten, soweit nicht der Regierungsrat auf dem Verordnungsweg Ausnahmen vorsieht.
+c) 4) Hausdienstarbeitgeber für ihre Angestellten, soweit nicht der Regierungsrat auf dem Verordnungsweg Ausnahmen vorsieht.
 2
-... 4)
+... 1)
+
 1) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
 
 (AGS 2005 S. 157).
-2) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
+2) Erlass für das Jahr 2009 nicht anwendbar (AGS 2008 S. 503).
+3) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
 
 (AGS 2005 S. 157).
-3) Fassung gemäss Gesetz vom 13. September 1988, in Kraft seit 1. Januar 1989
+4) Fassung gemäss Gesetz vom 13. September 1988, in Kraft seit 1. Januar 1989
 
 (AGS Bd. 12 S. 701).
-4) Aufgehoben durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
-
-(AGS 2005 S. 157).
 
 1
 
@@ -73,7 +72,7 @@ Familienausgleichskasse eines Verbandes oder derjenigen des Kantons
 Aargau anzuschliessen.
 2
 Vorbehalten bleibt die Befreiung von der Anschlusspflicht gemäss § 13.
-§ 3a 1)
+§ 3a 2)
 Die Regelungen dieses Gesetzes stehen unter dem Vorbehalt interkantonaler und internationaler Verträge.
 
 II. Kinderzulagen
@@ -82,7 +81,7 @@ Anspruchsberechtigte
 Personen;
 öffentliche
 Arbeitslosenkasse
-2)
+3)
 
 § 4
 1
@@ -94,18 +93,21 @@ diesem Gesetz unterstellt sind.
 3
 Anspruchsberechtigt ist auch die öffentliche Arbeitslosenkasse, soweit
 sie gestützt auf Art. 22 Abs. 1 und Art. 29 Abs. 1 des Bundesgesetzes über
-die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982 3)
+die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982 4)
 Kinderzulagen ausbezahlt hat, welche die bisherige Arbeitgeberin beziehungsweise der bisherige Arbeitgeber nach diesem Gesetz hätte erbringen
-müssen. Der Anspruch richtet sich an die zuständige Familienausgleichskasse. 4)
+müssen. Der Anspruch richtet sich an die zuständige Familienausgleichskasse. 5)
 
-1) Eingefügt durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
-
-(AGS 2005 S. 157).
-2) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
+1) Aufgehoben durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
 
 (AGS 2005 S. 157).
-3) SR 837.0
-4) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
+2) Eingefügt durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
+
+(AGS 2005 S. 157).
+3) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
+
+(AGS 2005 S. 157).
+4) SR 837.0
+5) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
 
 (AGS 2005 S. 157).
 
@@ -659,52 +661,49 @@ G Kinderzulagen für Arbeitnehmer
 
 815.100
 
-nämlichen Frist beim Versicherungsgericht des Kantons Aargau einzureichen. 1)
+nämlichen Frist beim Versicherungsgericht des Kantons Aargau einzureichen. Das Beschwerdeverfahren ist kostenpflichtig. 1)
 § 32bis 2)
 1
 Gegen die schriftlichen Mitteilungen gemäss § 13 Abs. 3 dieses Gesetzes b) Mitteilungen
 Arbeitgeber
 kann innert 30 Tagen seit der Zustellung beim Versicherungsgericht des der
 bei
-Kantons Aargau Beschwerde geführt werden.
-gesamtarbeitsvertraglicher
+Kantons Aargau Beschwerde geführt werden. Das Beschwerdeverfahren gesamtarbeitsvertraglicher
+ist kostenpflichtig. 3)
+Regelung
 2
-Besteht ein durch Gesamtarbeitsvertrag eingesetztes Schiedsgericht, ist Regelung
+Besteht ein durch Gesamtarbeitsvertrag eingesetztes Schiedsgericht, ist
 die Beschwerde an dieses zu richten.
-§ 32ter 3)
+§ 32ter 4)
 Gegen Entscheide der kantonalen Familienausgleichskasse und des c) Beschwerde an
 kantonale
 Schiedsgerichts kann innert 30 Tagen seit der Zustellung beim Versiche- das
 Versicherungsrungsgericht des Kantons Aargau Beschwerde erhoben werden. Die gericht
 Beschwerde muss eine zusammengefasste Darstellung des Sachverhalts,
-ein Rechtsbegehren und eine kurze Begründung enthalten. Das Versicherungsgericht entscheidet endgültig.
+ein Rechtsbegehren und eine kurze Begründung enthalten. Das Versicherungsgericht entscheidet endgültig. Das Beschwerdeverfahren ist kostenpflichtig.
 § 33
+1
 Sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder StrafVergehen des Schweizerischen Strafgesetzbuches vorliegt, wird mit einer bestimmungen
 a) Vergehen
-Geldstrafe bis zu 180 Tagessätzen bestraft 4):
+Geldstrafe bis zu 180 Tagessätzen bestraft 5):
 a) wer sich vorsätzlich durch unwahre oder unvollständige Angaben
 oder in anderer Weise ganz oder teilweise der Beitragspflicht entzieht,
-b) wer vorsätzlich durch unwahre oder unvollständige Angaben oder in
-anderer Weise sich oder einem andern eine Leistung auf Grund dieses Gesetzes verschafft oder zu verschaffen sucht, die ihm nicht
-zukommt,
-c) wer vorsätzlich die Schweigepflicht verletzt oder bei Durchführung
-dieses Gesetzes seine Stellung als Organ oder Funktionär zum Nachteil Dritter oder zum eigenen Vorteil missbraucht.
-1
 
-1) Eingefügt durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
+1) Fassung gemäss Ziff. II./26. des Gesetzes über die Verwaltungsrechtspflege
 
-(AGS 2005 S. 157).
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 370).
 2) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
-
 (AGS 2005 S. 157).
-3) Eingefügt durch Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
-
-(AGS 2005 S. 157).
-4) Fassung des Einleitungssatzes gemäss Ziffer I./16. der Übergangsverordnung
-
-über die Umsetzung der neuen Bundesgestzgebung im Strafrecht und
-Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 332).
+3) Fassung gemäss Ziff. II./26. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 370).
+4) Fassung gemäss Ziff. II./26. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 370).
+5) Fassung des Einleitungssatzes gemäss Ziff. 13. des Gesetzes über die
+Umsetzung der neuen Bundesgesetzgebung im Strafrecht und Strafprozessrecht
+vom 18. März 2008, in Kraft seit 1. Januar 2009 (AGS 2008 S. 419).
 
 13
 
@@ -712,13 +711,18 @@ Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
 
 G Kinderzulagen für Arbeitnehmer
 
-2
+b)
 
+wer vorsätzlich durch unwahre oder unvollständige Angaben oder in
+anderer Weise sich oder einem andern eine Leistung auf Grund dieses Gesetzes verschafft oder zu verschaffen sucht, die ihm nicht
+zukommt,
+c) wer vorsätzlich die Schweigepflicht verletzt oder bei Durchführung
+dieses Gesetzes seine Stellung als Organ oder Funktionär zum Nachteil Dritter oder zum eigenen Vorteil missbraucht.
+2
 Beide Strafen können verbunden werden.
+3
 Die Ausgleichskassen sind verpflichtet, strafbare Handlungen der
 zuständigen Instanz anzuzeigen.
-
-3
 
 b) Verletzung
 von Ordnungsund Kontrollvorschriften
@@ -749,15 +753,22 @@ und Vollzug
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses
 Gesetzes. Er erlässt die erforderlichen Ausführungsbestimmungen.
 
-Inkrafttreten: 1. Januar 1965 4)
-
 1) Fassung gemäss Gesetz vom 14. September 2004, in Kraft seit 1. Juli 2005
 
 (AGS 2005 S. 157).
 2) SR 831.10
 3) SR 830.1
-4) § 29 Abs. 1 der Vollziehungsverordnung zum Gesetz über Kinderzulagen über
+
+14
+
+G Kinderzulagen für Arbeitnehmer
+
+815.100
+
+Inkrafttreten: 1. Januar 1965 1)
+
+1) § 29 Abs. 1 der Vollziehungsverordnung zum Gesetz über Kinderzulagen über
 
 Arbeitnehmer (AGS Bd. 6 S. 128).
 
-14
+15
