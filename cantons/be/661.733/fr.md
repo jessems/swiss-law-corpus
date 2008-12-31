@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109329/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -328,10 +328,11 @@ Art. 38
 
 Art. 39 [Teneur du 10. 11. 2004]
 3. Intérêts moratoires
-1 L'intendance cantonale des impôts statue à titre définitif sur toute demande de remise d'intérêts
+1 L’Intendance cantonale des impôts statue sur toute demande de remise d’intérêts moratoires qui n’a pas
 
-moratoires qui n'a pas déjà été examinée en relation avec une créance fiscale. Toute commune dont la
-part à la créance totale est supérieure à 20 000 francs par année fiscale est invitée à produire un préavis.
+déjà été examinée en relation avec une créance fiscale, indépendamment de son montant. Toute
+commune dont la part à la créance totale est supérieure à 20 000 francs par année fiscale est invitée à
+produire un préavis. [Teneur du 29. 10. 2008]
 2 L'Intendance cantonale des impôts peut déléguer tout ou partie de cette compétence aux autorités de
 
 remise d'impôt.
@@ -351,6 +352,7 @@ sur les allocations, DAlloc) [RSB 866.1] sont considérés comme ayant été sub
 exceptionnels particulièrement motivés.
 Art. 41
 Lieu de dépôt, forme et effet
+
 1 La demande de remise, motivée par écrit et accompagnée des moyens de preuve nécessaires, tels que
 
 le budget du ménage, est adressée à la commune compétente. Les personnes domiciliées à l'étranger qui
@@ -639,10 +641,10 @@ Berne, le 18 octobre 2000
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
-Annexe [Teneur du 12. 12. 2007]
+Annexe [Teneur du 17. 12. 2008]
 Le taux de l'intérêt moratoire et de l'intérêt rémunératoire applicable au cours de l'année fiscale 2008 est
-indiqué dans le tableau ci-dessous: [Ce tableau indique pour mémoire les taux d'intérêt toujours valables des
-années fiscales antérieures de 1997 à 2007]:
+indiqué dans le tableau ci-dessous: [Ce tableau indique pour mémoire les taux d'intérêt, toujours valables, des
+années fiscales antérieures de 1997 à 2008]:
 Année fiscale
 
 Taux de l'intérêt
@@ -650,43 +652,52 @@ Année fiscale
 moratoire et de l'intérêt
 rémunératoire
 
-Taux de l'intérêt
-moratoire et de l'intérêt
-rémunératoire
+2009
 
-2008
+3,5
+
+2008 [Modification du
 
 4,0
 
-3,75
-
-2002 [ACE du
-19.12.2001 pour l’année
-fiscale 2002]
-
-2007 [Modification du 29 3,5
-
-2001 [ACE du
-
-novembre 2006 de
-l’appendice à
+12.12.2007 de l’annexe de
 l’ordonnance sur la
 perception]
 
+2007 [Modification du
+29.11.2006 de l’annexe de
+l’ordonnance sur la
+perception]
+
+2002 [ACE du
+
+Taux de l'intérêt
+moratoire et de l'intérêt
+rémunératoire
+
+3,75
+
+19.12.2001 pour l’année
+fiscale 2002]
+
+3,5
+
+2001 [ACE du
 20.12.2000 pour l'année
 fiscale 2001]
+
+4,25
 
 2006
 
 3,25
 
 2000 [ACE du
-14.12.1999 pour l'année
-fiscale 2000]
-
-4,25
 
 4
+
+14.12.1999 pour l'année
+fiscale 2000]
 
 2005
 
@@ -699,18 +710,22 @@ fiscale 2000]
 20.12.1998 pour l'année
 fiscale 1999]
 
-2004 [Modification du 29 3,25
+2004 [Modification du
+
+3,25
+
+29.10.2003 de
+l’ordonnance sur la
+perception]
+
+2003 [Ordonnance du
 
 1998 [ACE du
 
-octobre 2003 de
-l'ordonnance sur la
-perception ]
+4
 
 22.10.1997 pour l'année
 fiscale 1998]
-
-2003 [Ordonnance du
 
 3,5
 
@@ -720,6 +735,13 @@ rémunératoires en matière
 d'impôts directs (RSB
 661.738.2) valable pour
 l'année fiscale 2003]
+
+1997 [ACE du
+
+4,5
+
+13.11.1996 pour l'année
+fiscale 1997]
 
 Appendice
 18.10.2000 O
@@ -737,11 +759,8 @@ ROB 07–114; en vigueur dès le 1. 1. 2008
 ROB 08–5; en vigueur dès le 1. 1. 2008
 20.2.2008 O
 ROB 08–30; en vigueur dès le 1. 1. 2008
-
-1997 [ACE du
-13.11.1996 pour l'année
-fiscale 1997]
-
-4
-
-4,5
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
+17.12.2008 O
+ROB 09–4; en vigueur dès le 1. 1. 2009
