@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/14151/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
 format: "pdf"
 ---
@@ -117,7 +117,7 @@ Salonprostitution . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 12
 
 1
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -285,7 +285,7 @@ Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 22
 
 3
-1. 10. 2008 80
+1. 1. 2009 81
 
 Übertretungsstrafgesetz
 
@@ -329,7 +329,7 @@ Nr. 05.0022.02).
 2)
 
 5
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -418,7 +418,7 @@ seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 8)
 
 7
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -504,7 +504,7 @@ Nr. 9278).
 12)
 
 9
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -586,7 +586,7 @@ bis 31. Dezember 2009.
 Nr. 05.0022.02).
 
 11
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -596,8 +596,8 @@ Salonprostitution16)
 § 38a.16) Wer die Prostitution betreibt und dadurch eine unzumutbare
 Belästigung der Anwohner veranlasst.
 2
-Das Sicherheitsdepartement17) kann bei unzumutbarer Belästigung
-der Nachbarschaft die Schliessung des Salons anordnen.
+Das zuständige Departement kann bei unzumutbarer Belästigung
+der Nachbarschaft die Schliessung des Salons anordnen.17)
 3
 Der Schliessungsverfügung hat eine behördliche Androhung vorauszugehen.
 4
@@ -628,9 +628,7 @@ können Ausnahmen bewilligt werden.18)
 
 § 38a samt Titel beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10.
 1996).
-§ 38a Abs. 2: Umbenennung «Polizei- und Militärdepartement des Kantons
-Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
-RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
+§ 38a Abs. 2: In der Fassung von Abschn. II. 6. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 18)
 § 40 Abs. 4 beigefügt durch GRB vom 13. 9. 1989 (wirksam seit 21. 5. 1990).
 17)
@@ -680,7 +678,7 @@ zuwiderhandelt.
 § 44 Abs. 2: Jetzt Rheinpolizei.
 
 13
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -791,7 +789,7 @@ Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007; Ratschlag
 Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 
 15
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -866,21 +864,25 @@ Hochschule offensichtlich nicht gleichwertig ist.
 Wer ohne Berechtigung öffentlich zu Erwerbszwecken kundgibt,
 dass er ein Diplom über eine Ausbildung oder eine Befähigung erworben habe.
 Advokatur und Notariat
-§ 65. Wer ohne Berechtigung den Beruf eines Advokaten ausübt
+§ 65.24) Wer ohne Berechtigung den Beruf eines Advokaten ausübt
 oder für seine Tätigkeit die Bezeichnung Advokat, Fürsprecher,
 Rechtsagent, Rechtsbüro oder ähnliches verwendet.
 2
 Wer ohne Eintrag im Anwaltsregister berufsmässig Dritte vor Gericht vertritt oder gegenüber der Öffentlichkeit, ohne im Besitze eines
 Anwaltspatents zu sein, die Bezeichnung Anwältin, Anwalt, Advokatin, Advokat oder eine gleichwertige Bezeichnung verwendet. Die
-Strafe ist eine Busse bis zu Fr. 20 000.–.24)
+Strafe ist eine Busse bis zu Fr. 20 000.–.
+3
+Wer ohne Berechtigung die Bezeichnung Notar, Notariatsbüro oder
+ähnliches verwendet.
 
 24)
 
 § 65 Abs. 2 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002
-(wirksam seit 30. 6. 2002, SG 291.100).
+(wirksam seit 30. 6. 2002, SG 291.100); dadurch wurde der bisherige Abs. 2 zu
+Abs. 3.
 
 17
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -957,7 +959,7 @@ Kaminfeger
 seit 1. 6. 2005, SG 563.100).
 
 19
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
@@ -1051,7 +1053,7 @@ seit 27. 4. 1997); Abs. 2 in der Fassung von § 40 des Waldgesetzes vom 16. 2.
 2000 (wirksam seit 1. 1. 2002, SG 911.600).
 
 21
-1. 10. 2008 80
+1. 1. 2009 81
 
 253.100
 
