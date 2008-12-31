@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/1000/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ gegenwärtige Einführungsgesetz bezeichnet.
 2
 Mit Beschwerde können angefochten werden: 3)
 
-1) Fassung gemäss Ziff. I. / 5. des Gesetzes über die Anpassungen der kantonalen
+1) Fassung gemäss Ziff. I./5. des Gesetzes über die Anpassungen der kantonalen
 
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 318).
@@ -98,17 +98,15 @@ Die Urkundsperson ist für die Richtigkeit der von ihr bezeugten Tatsachen
 und für die Beobachtung der gesetzlichen Formen verantwortlich.
 § 6
 Die Parteien oder deren Vertreter müssen persönlich dem Beurkundenden
-erklären, dass sie die Urkunde gelesen und dass sie mit deren Inhalt
-einverstanden seien. Sie müssen vor ihm die Urkunde eigenhändig unterzeichnen.
+erklären, dass sie die Urkunde gelesen und dass sie mit deren Inhalt einverstanden seien. Sie müssen vor ihm die Urkunde eigenhändig unterzeichnen.
 § 7
 Ist eine Partei durch einen Bevollmächtigten vertreten, so muss eine
 beglaubigte Vollmacht vorgewiesen und deren Vorlage in der Urkunde
 bescheinigt werden.
 § 8
-Kann eine Partei nicht schreiben oder nicht lesen, so hat ihr der Beurkundende in Gegenwart zweier Zeugen die Urkunde vorzulesen; die
-Zeugen müssen unterschriftlich bestätigen, dass der Partei die Urkunde
-vorgelesen worden sei und dass sie sich mit ihrem Inhalt einverstanden
-erklärt habe.
+Kann eine Partei nicht schreiben oder nicht lesen, so hat ihr der Beurkundende in Gegenwart zweier Zeugen die Urkunde vorzulesen; die Zeugen
+müssen unterschriftlich bestätigen, dass der Partei die Urkunde vorgelesen
+worden sei und dass sie sich mit ihrem Inhalt einverstanden erklärt habe.
 § 9
 Kennt eine Partei die Sprache nicht, in der die Urkunde abgefasst ist, so
 hat der Beurkundende oder eine andere beider Sprachen mächtige Person
@@ -116,8 +114,7 @@ ihr die Urkunde zu übersetzen und darin zu bezeugen, dass die Übersetzung gewi
 § 10
 Personen, die nicht handlungsfähig sind, die infolge eines strafgerichtlichen Urteils nicht im Besitz der bürgerlichen Ehren und Rechte sich
 befinden oder die des Schreibens und Lesens unkundig sind, können bei
-der öffentlichen Beurkundung weder als Zeugen noch als Übersetzer
-mitwirken.
+der öffentlichen Beurkundung weder als Zeugen noch als Übersetzer mitwirken.
 
 3
 
@@ -171,12 +168,10 @@ EG Zivilgesetzbuch
 
 210.100
 
-worden ist. Ebenso darf er eine Abschrift oder einen Auszug nur
-beglaubigen, wenn er die Originalurkunde eingesehen hat.
+worden ist. Ebenso darf er eine Abschrift oder einen Auszug nur beglaubigen, wenn er die Originalurkunde eingesehen hat.
 2
 Er hat in der Beglaubigung zu erklären, dass nach diesen Vorschriften
-verfahren worden sei, und seiner Unterschrift den amtlichen Stempel
-beizufügen.
+verfahren worden sei, und seiner Unterschrift den amtlichen Stempel beizufügen.
 § 17
 Für seine Verhinderung wegen Verwandtschaft oder Interesse gelten die
 gleichen Vorschriften wie für den Notar.
@@ -185,8 +180,7 @@ IV. Veröffentlichungen
 § 18
 1
 Die im Zivilgesetzbuch vorgesehenen Veröffentlichungen erfolgen
-durch das Aargauische Amtsblatt und überdies, wo es das Zivilgesetz
-vorschreibt, durch das Schweizerische Handelsamtsblatt.
+durch das Aargauische Amtsblatt und überdies, wo es das Zivilgesetz vorschreibt, durch das Schweizerische Handelsamtsblatt.
 2
 Ob sie auch noch in andern Zeitungen eingerückt werden sollen und ob
 ein öffentlicher Anschlag stattzufinden habe, bestimmt die Behörde,
@@ -420,8 +414,8 @@ Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und 
 Gebühren fest.
 § 38 3)
 1
-Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1
-BVG 4), Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen.
+Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG 4),
+Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen.
 2
 Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und legt im Rahmen der massgebenden Dekrete 5) kostendeckende
 Gebühren fest.
@@ -511,8 +505,7 @@ Anpassung und Aufhebung (172–179),
 e) Wiederherstellung des früheren Güterstandes (187 Abs. 2) bzw.
 der Gütergemeinschaft (191 Abs. 1),
 f) Aufnahme eines Inventars (195a Abs. 1),
-g) selbstständige Begehren über die Einräumung von Zahlungsfristen (203 Abs. 2, 218, 235 Abs. 2, 250 Abs. 2; 11 des
-Schlusstitels),
+g) selbstständige Begehren über die Einräumung von Zahlungsfristen (203 Abs. 2, 218, 235 Abs. 2, 250 Abs. 2; 11 des Schlusstitels),
 h) Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme
 einer Erbschaft (230 Abs. 2);
 3. das gemäss Gerichtsstandsgesetz zuständige Gericht über Anordnung
@@ -791,15 +784,13 @@ die Fürsorgebehörden zuständig.
 1
 Jedermann ist berechtigt, die Gefährdung von Kindern der Vormundschaftsbehörde zu melden.
 2
-Behörden und Beamte, namentlich Gerichte, Fürsorge-, Gesundheitsund Schulbehörden sowie Polizeiorgane sind zur Meldung an die
-Vormundschaftsbehörde verpflichtet.
+Behörden und Beamte, namentlich Gerichte, Fürsorge-, Gesundheitsund Schulbehörden sowie Polizeiorgane sind zur Meldung an die Vormundschaftsbehörde verpflichtet.
 § 55c 3)
 1
 Das Begehren um Entzug der elterlichen Gewalt gemäss Art. 311 Abs. 1
 ZGB ist von der Vormundschaftsbehörde zu stellen.
 2
-Für die Vormundschaftsbehörde und die vormundschaftliche Aufsichtsbehörde gelten bei Verfahren um Entzug und Wiederherstellung der
-elterlichen Gewalt die Verfahrensregeln des Gesetzes über die Verwaltungsrechtspflege.
+Für die Vormundschaftsbehörde und die vormundschaftliche Aufsichtsbehörde gelten bei Verfahren um Entzug und Wiederherstellung der elterlichen Gewalt die Verfahrensregeln des Gesetzes über die Verwaltungsrechtspflege.
 3
 Entscheidet die vormundschaftliche Aufsichtsbehörde erstinstanzlich, ist
 den Eltern Gelegenheit zu geben, sich zu äussern.
@@ -884,8 +875,7 @@ Zwei oder mehr Gemeinden können die Bildung einer gemeinsamen
 Vormundschaftskommission vertraglich vereinbaren. Deren Zuständigkeit
 erstreckt sich auf die vertragschliessenden Gemeinden. Der Vertrag hat
 den Schlüssel für die Wahl der Mitglieder der Kommission durch die
-beteiligten Gemeinden sowie für die Kostentragung festzulegen. Der
-Vertrag bedarf der Genehmigung durch den Regierungsrat.
+beteiligten Gemeinden sowie für die Kostentragung festzulegen. Der Vertrag bedarf der Genehmigung durch den Regierungsrat.
 4
 Vormundschaftliche Aufsichtsbehörde ist das Bezirksamt, Aufsichtsbehörde zweiter Instanz eine Kammer des Obergerichtes.
 5
@@ -896,8 +886,7 @@ Bestimmungen des Gesetzes über die Verwaltungsrechtspflege, insbesondere diejen
 Zuständig sind die Behörden des Wohnsitzes des Bevormundeten.
 2
 Der Vormundschaftsbehörde der Heimat stehen gegenüber Angehörigen,
-die in einer andern Gemeinde des Kantons wohnen, die gleichen
-1) Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September
+die in einer andern Gemeinde des Kantons wohnen, die gleichen Befug1) Aufgehoben durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September
 
 2003 (AGS 2003 S. 165).
 2) Eingefügt durch Gesetz vom 28. Oktober 1980, in Kraft seit 1. März 1981 (AGS
@@ -917,8 +906,8 @@ EG Zivilgesetzbuch
 
 210.100
 
-Befugnisse zu, die ihr das Zivilgesetzbuch (378) gegenüber Angehörigen
-in andern Kantonen einräumt.
+nisse zu, die ihr das Zivilgesetzbuch (378) gegenüber Angehörigen in
+andern Kantonen einräumt.
 § 61
 1
 Die Entmündigung gemäss Art. 369 und 370 ZGB und deren Aufhebung
@@ -931,9 +920,10 @@ Das gerichtliche Verfahren für die Entmündigung und deren Aufhebung
 ist das beschleunigte, unter Vorbehalt nachfolgender Bestimmungen:
 a) Zur Klageanhebung sind die Verwandten und Verschwägerten, der
 heimatliche Gemeinderat und die Vormundschaftsbehörde berechtigt.
-Die letztere ist hiezu verpflichtet, wenn ihr durch eigene Wahrnehmung oder durch eine glaubhafte Anzeige Gründe zur Entmündigung bekannt werden. Um Aufhebung der Entmündigung kann auch
-der Bevormundete sowie jedermann, der ein Interesse hat, beim
-Gerichte nachsuchen.
+Die letztere ist hiezu verpflichtet, wenn ihr durch eigene Wahrnehmung oder durch eine glaubhafte Anzeige Gründe zur Entmündigung
+bekannt werden. Um Aufhebung der Entmündigung kann auch der
+Bevormundete sowie jedermann, der ein Interesse hat, beim Gerichte
+nachsuchen.
 b) Das Gericht trifft von Amtes wegen die erforderlichen Massnahmen,
 um die Gründe zur Entmündigung oder deren Aufhebung festzustellen (369, 370, 374, 436, 437).
 § 63
@@ -961,10 +951,7 @@ oder mehreren ständigen Vormundschaftsverwaltern übertragen, unter
 Vorbehalt der Art. 380 und 381 des Zivilgesetzbuches.
 § 66
 1
-Über die Aufbewahrung und die Anlage vormundschaftlichen
-Vermögens sowie über die Ablage und die Prüfung der
-Vormundschaftsrechnungen erlässt der Regierungsrat eine Verordnung
-(425).
+Über die Aufbewahrung und die Anlage vormundschaftlichen Vermögens sowie über die Ablage und die Prüfung der Vormundschaftsrechnungen erlässt der Regierungsrat eine Verordnung (425).
 2
 Der Grosse Rat legt die Gebühren für die Prüfung der Rechnungen in
 Vormundschafts-, Beistandschafts- und Beiratschaftssachen fest. 1)
@@ -982,11 +969,11 @@ B. Fürsorgerische Freiheitsentziehung 2)
 Vor jeder zwangsweisen Freiheitsentziehung soll der freiwillige Eintritt
 oder Verbleib in einer Anstalt angestrebt werden.
 § 67b 4)
+1
 Über die Unterbringung oder Zurückbehaltung in einer geeigneten
 Anstalt (397) entscheidet
 a) bei mündigen oder entmündigten Personen das Bezirksamt,
 b) bei Unmündigen die Vormundschaftsbehörde (310, 405a).
-1
 
 1) Eingefügt durch Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
@@ -1012,9 +999,10 @@ Bei psychisch Kranken kann auch der Bezirksarzt die Unterbringung
 oder Zurückbehaltung anordnen.
 
 § 67c 1)
-Ist Gefahr im Verzuge, kann auch jeder praktizierende Arzt oder der
-Vormund die Unterbringung oder Zurückbehaltung vorläufig anordnen.
-Er benachrichtigt hierüber unverzüglich die zuständige Einweisungsbehörde, welche eine neue Anordnung erlässt und die nächsten Angehörigen davon in Kenntnis setzt.
+Ist Gefahr im Verzuge, kann auch jeder praktizierende Arzt oder der Vormund die Unterbringung oder Zurückbehaltung vorläufig anordnen. Er
+benachrichtigt hierüber unverzüglich die zuständige Einweisungsbehörde,
+welche eine neue Anordnung erlässt und die nächsten Angehörigen davon
+in Kenntnis setzt.
 § 67d 2)
 1
 Vor dem Entscheid über eine Anstaltsunterbringung kann die Einweisungsbehörde eine ärztliche Untersuchung anordnen. Für psychisch
@@ -1159,9 +1147,7 @@ Der betroffenen Person ist ein amtlicher Anwalt zu bestellen, wenn sie
 ihre Interessen nicht genügend zu wahren vermag oder andere Umstände
 dies erfordern.
 2
-Die Entschädigung des amtlichen Anwaltes richtet sich nach dem
-massgebenden Tarif. Sie kann vom kostenpflichtigen Betroffenen
-zurückgefordert werden.
+Die Entschädigung des amtlichen Anwaltes richtet sich nach dem massgebenden Tarif. Sie kann vom kostenpflichtigen Betroffenen zurückgefordert werden.
 1
 
 § 67o 3)
@@ -1476,10 +1462,10 @@ Lebende Hecken, die nicht höher sind als 1,80 m, dürfen bis auf 1 m,
 tote Hecken und andere Einfriedigungen von gleicher Höhe bis auf 60 cm
 an die Grenze gesetzt werden.
 2
-Wenn solche Einfriedigungen Gärten, Baumgärten oder Weiden voneinander trennen, dürfen sie bis an die Grenze gesetzt werden. Auf
-Begehren des Nachbars ist in diesem Falle die Einfriedigung in einer die
-Interessen beider Teile berücksichtigenden Weise gemeinsam zu erstellen
-und auf die Grenze zu setzen.
+Wenn solche Einfriedigungen Gärten, Baumgärten oder Weiden voneinander trennen, dürfen sie bis an die Grenze gesetzt werden. Auf Begehren
+des Nachbars ist in diesem Falle die Einfriedigung in einer die Interessen
+beider Teile berücksichtigenden Weise gemeinsam zu erstellen und auf
+die Grenze zu setzen.
 3
 Im Übrigen unterstehen die Einfriedigungen den Vorschriften der
 Gebäude und Pflanzungen.
@@ -1590,8 +1576,7 @@ B. Nutzniessung und Wohnrecht
 Sicherheit leiste (760 und 762), ferner über Streitigkeiten zwischen
 Eigentümer und Nutzniesser wegen Aufnahme des Inventars (763), wegen
 gemeinsam zu ergreifender Massregeln (773) oder wegen der Abtretung
-von Forderungen und Wertpapieren (775) wird im summarischen
-Verfahren 2) entschieden.
+von Forderungen und Wertpapieren (775) wird im summarischen Verfahren 2) entschieden.
 § 121
 Im beschleunigten Verfahren wird entschieden, welche Ausdehnung
 einem Wohnungsrechte zukommt (777 Abs. 2 und 3).
@@ -1628,13 +1613,13 @@ Die für Gülten erforderliche amtliche Schätzung der Pfänder (848)
 erfolgt gemeindeweise durch Schätzungsbehörden von je drei Mitgliedern, von denen zwei Mitglieder der Regierungsrat und eines der
 Gemeinderat der Gemeinde, wo die Pfänder liegen, wählt.
 2
-In Bezug auf den Bauwert der Gebäude haben sich die Schätzungsbehörden an die Schätzungen der kantonalen Gebäudeversicherungsanstalt zu halten.
+In Bezug auf den Bauwert der Gebäude haben sich die Schätzungsbehörden an die Schätzungen der kantonalen Gebäudeversicherungsanstalt
+zu halten.
 § 126
 1
 Auch in die Schuldbriefe wird eine amtliche Schätzung der Pfänder
 (843) aufgenommen. Bei ihr soll aber nicht bloss der Ertrags-, Boden- und
-Bauwert, sondern auch der Verkehrswert des Pfandes berücksichtigt
-werden.
+Bauwert, sondern auch der Verkehrswert des Pfandes berücksichtigt werden.
 
 1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
@@ -1694,37 +1679,38 @@ EG Zivilgesetzbuch
 
 210.100
 
-§ 134
+§ 134 1)
 1
-Eine Bewilligung zur Ausübung des Pfandleihgewerbes darf nur an
-öffentliche Anstalten des Kantons oder der Gemeinden oder an gemeinnützige Unternehmungen erteilt werden (907 Abs. 2).
+Der Regierungsrat erteilt die Bewilligung zur Ausübung des Pfandleihgewerbes, wenn der Betreiber oder die Betreiberin für eine ordnungsgemässe Geschäftsführung Gewähr bietet.
 2
-Weitere Vorschriften zur Ordnung des Pfandleihgewerbes erlässt der
-Regierungsrat (915).
+Die Anforderungen an eine ordnungsgemässe Geschäftsführung werden
+durch Verordnung geregelt.
 
 III. Abteilung
 
 Besitz und Grundbuch
 A. Besitzesklagen
-§ 135 1)
+§ 135 2)
 Die Klagen wegen Besitzesstörungen oder Besitzesentziehung durch verbotene Eigenmacht (927 und 928) werden im beschleunigten Verfahren
 behandelt.
 
 B. Grundbuch
 1. Organisation
-§ 136 2)
+§ 136 3)
 1
 Der Regierungsrat regelt die Organisation und die technischen Einzelheiten der Grundbuchführung.
 2
 Das Grundbuch kann mit elektronischer Datenverarbeitung (EDVGrundbuch) geführt werden.
 
-1) Fassung
+1) Fassung gemäss Gesetz vom 4. Dezember 2007, in Kraft seit 1. Januar 2009
 
+(AGS 2008 S. 377).
 gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung,
 ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12
 S. 390).
-2) Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998
+3) Fassung gemäss Ziff. 2 des Gesetzes über Massnahmen des Finanzpakets 1998
 vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 116).
+2) Fassung
 
 39
 
@@ -1841,9 +1827,8 @@ einem Güterstand gemäss dem Zivilgesetzbuch in der Fassung vom 10.
 Dezember 1907 (Art. 9e und 10 des Schlusstitels ZGB), kommen folgende Vorschriften zur Anwendung:
 1. 5) Über Begehren eines Gläubigers auf Anordnung der Gütertrennung
 (Art. 185 ZGB, Fassung vom 10. Dezember 1907) wird im summarischen Verfahren entschieden.
-2. Der gemäss Art. 180 des Zivilgesetzbuches zuständige Richter
-entscheidet im summarischen Verfahren über Begehren um Wiederherstellung des früheren Güterstandes (Art. 187 Abs. 2 ZGB, Fassung
-vom 10. Dezember 1907) und über Begehren der Ehefrau um
+2. Der gemäss Art. 180 des Zivilgesetzbuches zuständige Richter entscheidet im summarischen Verfahren über Begehren um Wiederherstellung des früheren Güterstandes (Art. 187 Abs. 2 ZGB, Fassung
+vom 10. Dezember 1907) und über Begehren der Ehefrau um Sicher-
 
 1) Fassung gemäss Gesetz vom 25. Februar 2003, in Kraft seit 1. September 2003
 
@@ -1863,8 +1848,8 @@ EG Zivilgesetzbuch
 
 210.100
 
-Sicherstellung ihres eingebrachten Gutes (Art. 189 Abs. 3 und 205
-ZGB, Fassung vom 10. Dezember 1907).
+stellung ihres eingebrachten Gutes (Art. 189 Abs. 3 und 205 ZGB,
+Fassung vom 10. Dezember 1907).
 § 151 1)
 Über die Aufhebung einer vor dem 1. Januar 1988 begründeten fortgesetzten Gütergemeinschaft und über die Ausscheidung eines Kindes aus
 derselben (Art. 233–235 ZGB, Fassung vom 10. Dezember 1907) wird im
@@ -1912,11 +1897,10 @@ Ihre spätere Ersetzung durch Titel des neuen Rechtes bleibt einer Verordnung de
 3
 
 § 154
-Vom 1. Januar 1912 hinweg bis zur Einführung des eigentlichen
-Grundbuches findet die Einräumung, Übertragung, Änderung oder
-Löschung dinglicher Rechte an Grundstücken nicht mehr durch Fertigung,
-sondern durch Eintragung in ein Interimregister statt, das vom
-Grundbuchführer gemeindeweise geführt wird.
+Vom 1. Januar 1912 hinweg bis zur Einführung des eigentlichen Grundbuches findet die Einräumung, Übertragung, Änderung oder Löschung
+dinglicher Rechte an Grundstücken nicht mehr durch Fertigung, sondern
+durch Eintragung in ein Interimregister statt, das vom Grundbuchführer
+gemeindeweise geführt wird.
 2
 Die Eintragung erfolgt nach den Vorschriften des Zivilgesetzbuches mit
 sofortiger Grundbuchwirkung, aber noch ohne Grundbuchwirkung zu
@@ -2078,7 +2062,7 @@ Fertigungsaktuare vom 11. Juli 1887, mit dem Inkrafttreten der in
 diesem Einführungsgesetz vorgesehenen grossrätlichen Verordnung
 betreffend Patentierung der Notare und der zur öffentlichen Beurkundung von Liegenschaftsverträgen berechtigten Gemeindeschreiber,
 2. die Regierungsverordnung vom 16. Wintermonat 1846 betreffend
-Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche Schuldenrüfe mit dem Inkrafttreten der in diesem Einfüh-
+Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche Schuldenrüfe mit dem Inkrafttreten der in diesem Einführungs-
 
 47
 
@@ -2088,7 +2072,7 @@ EG Zivilgesetzbuch
 
 3.
 
-rungsgesetz vorgesehenen regierungsrätlichen Verordnung betreffend
+gesetz vorgesehenen regierungsrätlichen Verordnung betreffend
 Siegelung und Inventare,
 die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und
 115 des Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841
