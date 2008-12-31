@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/177.11-059.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/177.11-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,14 +28,13 @@ Personalverordnung
 
 ###### § 2 Behörden im Nebenamt
 
-<sup>1</sup> Soweit nicht besondere gesetzliche Vorschriften bestehen, gelten das Personalgesetz[^2] und seine Ausführungsbestimmungen auch für
+<sup>1</sup> Soweit nicht besondere gesetzliche Vorschriften bestehen, gelten das Personalgesetz[^2] und seine Ausführungsbestimmungen auch für[^3]
 
 - a. die Mitglieder und Ersatzmitglieder der Bezirksräte und der Baurekurskommissionen,
 - b. nicht vollamtliche Bezirksrichterinnen und Bezirksrichter sowie Ersatzmitglieder der Bezirksgerichte,
 - c. die Mitglieder des Bildungsrats, des Kirchenrats und des Verkehrsrats,
-- d. die Mitglieder der Bezirksschulpflegen,
-- e. die Mitglieder des Handelsgerichts, die nicht vollamtlichen Mitglieder des Geschworenengerichts, die Mitglieder der Arbeitsgerichte, die Beisitzerinnen und Beisitzer der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
-- f. die nebenamtlichen Mitglieder und Ersatzmitglieder der Steuerrekurskommissionen.
+- d. die Mitglieder des Handelsgerichts, die nicht vollamtlichen Mitglieder des Geschworenengerichts, die Mitglieder der Arbeitsgerichte, die Beisitzerinnen und Beisitzer der Mietgerichte sowie die Mitglieder und Ersatzmitglieder des Landwirtschaftsgerichts,
+- e. die nebenamtlichen Mitglieder und Ersatzmitglieder der Steuerrekurskommissionen.
 
 <sup>2</sup> Die Bestimmungen des Personalgesetzes[^2] über die Beendigung des Arbeitsverhältnisses durch Kündigung sind nicht anwendbar.
 
@@ -53,7 +52,7 @@ Personalverordnung
 
 <sup>1</sup> Anstellungsbehörde für Angestellte der Zentral- und Bezirksverwaltung und der unselbständigen Anstalten ab Lohnklasse 24 ist der Regierungsrat, soweit er diese Zuständigkeit nicht ganz oder teilweise an ihm nachgeordnete Stellen delegiert.
 
-<sup>2</sup> Der Regierungsrat bestimmt in der Vollzugsverordnung[^3] die Anstellungsbehörden bis Klasse 23 und deren Befugnisse.
+<sup>2</sup> Der Regierungsrat bestimmt in der Vollzugsverordnung[^4] die Anstellungsbehörden bis Klasse 23 und deren Befugnisse.
 
 <sup>3</sup> Die obersten kantonalen Gerichte regeln im Sinne von Abs. 1 und 2 die Zuständigkeiten für das Personal der Rechtspflege.
 
@@ -93,7 +92,7 @@ Als Angehörige des höheren Kaders mit einer Kündigungsfrist von sechs Monaten
 
 ###### § 8 Einreihungsplan
 
-<sup>1</sup> Der Regierungsrat und die obersten kantonalen Gerichte legen in der Vollzugsverordnung[^3] den Einreihungsplan fest. Dieser enthält die Richtpositionen, die nach 29 Lohnklassen geordnet sind.
+<sup>1</sup> Der Regierungsrat und die obersten kantonalen Gerichte legen in der Vollzugsverordnung[^4] den Einreihungsplan fest. Dieser enthält die Richtpositionen, die nach 29 Lohnklassen geordnet sind.
 
 <sup>2</sup> Die Richtpositionen werden gemäss dem Verfahren der «Vereinfachten Funktionsanalyse» eingereiht. Massgebend sind die vorausgesetzte Ausbildung und Erfahrung, die mit der Stelle verbundenen geistigen Anforderungen, die Verantwortung, die psychischen und körperlichen Anforderungen und Belastungen, die Beanspruchung der Sinnesorgane und die besondern äussern Arbeitsbedingungen, denen die Inhaberin oder der Inhaber der Stelle ausgesetzt ist.
 
@@ -113,7 +112,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>1</sup> Der Lohn bildet das Entgelt für die gesamte amtliche Tätigkeit. Für Protokollführung, Augenscheine, Inspektionen und ähnliche dienstliche Verrichtungen werden keine besondern Vergütungen geleistet.
 
-<sup>2</sup> Vorbehalten bleibt der Ersatz der dienstlichen Auslagen gemäss der Vollzugsverordnung zum Personalgesetz[^3].
+<sup>2</sup> Vorbehalten bleibt der Ersatz der dienstlichen Auslagen gemäss der Vollzugsverordnung zum Personalgesetz[^4].
 
 <sup>3</sup> Die Angestellten haben für die zu ihren Pflichten gehörenden Verrichtungen keinen Anspruch auf Gebührenanteile, Taggelder, Provisionen und sonstige Entschädigungen. Solche Leistungen fallen an den Staat.
 
@@ -121,7 +120,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>1</sup> Der Jahreslohn wird in 13 gleichen Teilen ausbezahlt, zwölf davon monatlich.
 
-<sup>2</sup> Die Vollzugsverordnung[^3] regelt die Einzelheiten und legt fest, auf welchen Zulagen der 13. Monatslohn entrichtet wird.
+<sup>2</sup> Die Vollzugsverordnung[^4] regelt die Einzelheiten und legt fest, auf welchen Zulagen der 13. Monatslohn entrichtet wird.
 
 ###### § 13 Lohnklassen und Stufen
 
@@ -131,7 +130,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>3</sup> Dem Minimum der Lohnklassen sind zwei Anlaufstufen vorangestellt, die rund 7 bzw. 3,5% unterhalb des Minimums der betreffenden Lohnklasse liegen.
 
-<sup>4</sup> Das Minimum sowie das erste und zweite Maximum jeder Klasse sind im Anhang dieser Verordnung festgelegt; im Übrigen bestimmt der Regierungsrat die Beträge der einzelnen Stufen in der Vollzugsverordnung[^3].
+<sup>4</sup> Das Minimum sowie das erste und zweite Maximum jeder Klasse sind im Anhang dieser Verordnung festgelegt; im Übrigen bestimmt der Regierungsrat die Beträge der einzelnen Stufen in der Vollzugsverordnung[^4].
 
 ###### § 14 Leistungsklassen
 
@@ -191,7 +190,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>1</sup> Stufenaufstieg, Beförderungen und Rückstufungen setzen eine Mitarbeiterbeurteilung mit den gemäss §§ 16 bis 19 verlangten Qualifikationen voraus.
 
-<sup>2</sup> Die Vollzugsverordnung[^3] regelt das Nähere.
+<sup>2</sup> Die Vollzugsverordnung[^4] regelt das Nähere.
 
 ###### § 21 Ergänzende Bestimmungen und Sonderregelungen
 
@@ -233,7 +232,7 @@ Die Anstellungsbehörde gewährt Angestellten, denen während mindestens zwei Mo
 
 Die Anstellungsbehörde kann zur Gewinnung oder Erhaltung vorzüglicher Angestellter in wichtiger Stellung ausnahmsweise eine Erhöhung des Lohnes bis auf einen Viertel über den vorgesehenen Höchstlohn gewähren.
 
-###### § 28[^4] Dienstaltersgeschenk
+###### § 28[^5] Dienstaltersgeschenk
 
 <sup>1</sup> Für treue Tätigkeit im Staatsdienst wird den Angestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeitstage besoldeter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
 
@@ -290,13 +289,9 @@ Die Mitglieder nebenamtlicher Behörden gemäss §§ 34 und 35 sowie 37 bis 39 e
 
 Ersatzmitglieder der Baurekurskommissionen erhalten ein Taggeld gemäss Lohnklasse 23. Für die Vorbereitung einer Halbtagssitzung steht ihnen zusätzlich ein halbes, für die Vorbereitung einer Ganztagssitzung ein ganzes Taggeld zu. Für Referententätigkeit, Augenscheine und Fachberichte werden zusätzlich die besondern Vergütungen nach § 31 ausgerichtet.
 
-###### § 36[^5]
+###### § 36[^6]
 
-###### § 37 Bezirksschulpflegen
-
-<sup>1</sup> Den Mitgliedern der Bezirksschulpflegen wird für Visitationen, Besichtigungen und Sitzungen ein Taggeld gemäss Lohnklasse 23 ausgerichtet.
-
-<sup>2</sup> Für die Präsidentinnen und Präsidenten sowie die Aktuarinnen und Aktuare der Bezirksschulpflegen setzt der Regierungsrat jährliche Pauschalvergütungen gemäss Lohnklasse 23 fest. Er bemisst sie nach Massgabe der Anzahl Abteilungen und Gemeinden sowie des Arbeitsaufwands je Bezirksschulpflege.
+###### § 37[^7]
 
 ###### § 38 Handelsgericht, Geschworenengericht
 
@@ -330,7 +325,7 @@ Den in §§ 34 und 35 sowie 37 bis 39 dieser Verordnung genannten Behördemitgli
 
 <sup>3</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördemitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-## D. Teuerungszulagen, Kinderzulagen
+## D. Teuerungszulagen, Familienzulagen[^3]
 
 ### 1. Teuerungszulagen
 
@@ -342,25 +337,13 @@ Den in §§ 34 und 35 sowie 37 bis 39 dieser Verordnung genannten Behördemitgli
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-### 2. Kinderzulagen
+### 2. Familienzulagen[^3]
 
-###### § 43 Anspruch, Betrag
+###### § 43[^3] Massgebendes Recht
 
-<sup>1</sup> Der Anspruch auf die Kinderzulage entsteht und erlischt mit dem Lohnanspruch. Die Zulage wird monatlich zusammen mit dem Lohn ausbezahlt.
+Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^8] und dem hierzu erlassenen kantonalen Einführungsrecht[^9].
 
-<sup>2</sup> Die Kinderzulage entspricht dem gesetzlichen Mindestansatz. Erhöhungen bedürfen der Genehmigung des Kantonsrates.
-
-<sup>3</sup> Die Kinderzulage wird vom ersten Tag des Geburtsmonats an bis zum Ende des Monats ausgerichtet, in dem das Kind das 18. Altersjahr vollendet. Für Kinder in Ausbildung besteht der Anspruch auf die Zulage bis zum Abschluss der Ausbildung, längstens aber bis zum Ende des Monats, in dem das Kind das 25. Altersjahr vollendet.
-
-<sup>4</sup> Für Kinder, die wegen körperlicher oder psychischer Behinderung mindererwerbsfähig sind, besteht der Anspruch auf die Zulage bis zum Wegfall der Behinderung, längstens aber bis zum Ende des Monats, in dem das Kind das 25. Altersjahr vollendet.
-
-###### § 44 Anwendung des Gesetzes über Kinderzulagen für Arbeitnehmer, Anrechnung, Vollzug
-
-<sup>1</sup> Die §§ 4, 6, 9, 10, 12, 13 und 14 des Gesetzes über Kinderzulagen für Arbeitnehmer[^6] finden sinngemäss Anwendung.
-
-<sup>2</sup> Kinderzulagen aufgrund des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern[^7] werden auf die Kinderzulage gemäss dieser Verordnung angerechnet.
-
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+###### § 44[^7]
 
 ## E. Mitsprache
 
@@ -372,7 +355,7 @@ Den in §§ 34 und 35 sowie 37 bis 39 dieser Verordnung genannten Behördemitgli
 
 <sup>3</sup> Die Vereinigten Personalverbände werden vor dem Erlass oder der Änderung von Bestimmungen des Personalrechts zur Vernehmlassung eingeladen.
 
-<sup>4</sup> Personalverbände, die nicht den Vereinigten Personalverbänden angehören, werden vor Änderungen des Personalgesetzes[^2], der Personalverordnung, der Spezialverordnungen und der Vollzugsverordnung[^3] von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
+<sup>4</sup> Personalverbände, die nicht den Vereinigten Personalverbänden angehören, werden vor Änderungen des Personalgesetzes[^2], der Personalverordnung, der Spezialverordnungen und der Vollzugsverordnung[^4] von der Fachdirektion zur Vernehmlassung eingeladen, sofern sie
 
 - a. eigene Rechtspersönlichkeit und Statuten haben und
 - b. wesentliche Teile des Personals oder einer Personalgruppe vertreten, die von der Änderung betroffen sind.
@@ -444,7 +427,7 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 ###### § 53 Inkrafttreten, Aufhebung früheren Rechts
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^8] am 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^10] am 1. Juli 1999 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung über das Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege vom 15. Mai 1991 aufgehoben.
 
@@ -454,41 +437,41 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits entstanden, bleiben bestehen.
 
-# Anhang[^9]
+# Anhang[^11]
 
 ## Beträge des Minimums sowie des 1. und 2. Maximums der Lohnklassen
 
-| Besoldungsklasse | Minimum (ES 0) | 1. Maximum (ES 8) | 2. Maximum (LS 6) |
+| Lohnklasse | Minimum (ES 0) | 1. Maximum (ES 8) | 2. Maximum (LS 6) |
 |---|---|---|---|
-| 1 | 44 702 | 56 782 | 64 546 |
-| 2 | 45 286 | 57 530 | 65 402 |
-| 3 | 46 027 | 58 480 | 66 487 |
-| 4 | 46 943 | 59 654 | 67 821 |
-| 5 | 48 050 | 61 071 | 69 440 |
-| 6 | 49 369 | 62 760 | 71 366 |
-| 7 | 50 915 | 64 741 | 73 626 |
-| 8 | 52 717 | 67 039 | 76 248 |
-| 9 | 54 783 | 69 684 | 79 267 |
-| 10 | 57 135 | 72 700 | 82 705 |
-| 11 | 59 803 | 76 115 | 86 599 |
-| 12 | 62 803 | 79 954 | 90 982 |
-| 13 | 66 159 | 84 252 | 95 105 |
-| 14 | 69 894 | 89 030 | 100 557 |
-| 15 | 74 030 | 93 548 | 106 595 |
-| 16 | 78 591 | 99 387 | 112 481 |
-| 17 | 83 603 | 105 802 | 119 796 |
-| 18 | 89 087 | 112 050 | 127 807 |
-| 19 | 94 300 | 119 712 | 136 546 |
-| 20 | 100 814 | 128 049 | 146 056 |
-| 21 | 107 877 | 137 090 | 156 369 |
-| 22 | 114 747 | 146 876 | 167 530 |
-| 23 | 122 998 | 157 437 | 179 577 |
-| 24 | 131 884 | 168 809 | 192 548 |
-| 25 | 141 430 | 181 030 | 206 486 |
-| 26 | 151 668 | 194 135 | 221 432 |
-| 27 | 162 623 | 208 161 | 237 431 |
-| 28 | 174 333 | 223 145 | 249 294 \* |
-| 29 | 186 817 | 239 127 | 261 544 \*\* |
+| 1 | 45 462 | 57 747 | 65 643 |
+| 2 | 46 056 | 58 508 | 66 514 |
+| 3 | 46 809 | 59 474 | 67 617 |
+| 4 | 47 741 | 60 668 | 68 974 |
+| 5 | 48 867 | 62 109 | 70 620 |
+| 6 | 50 208 | 63 827 | 72 579 |
+| 7 | 51 781 | 65 842 | 74 878 |
+| 8 | 53 613 | 68 179 | 77 544 |
+| 9 | 55 714 | 70 869 | 80 615 |
+| 10 | 58 106 | 73 936 | 84 111 |
+| 11 | 60 820 | 77 409 | 88 071 |
+| 12 | 63 871 | 81 313 | 92 529 |
+| 13 | 67 284 | 85 684 | 96 722 |
+| 14 | 71 082 | 90 544 | 102 266 |
+| 15 | 75 289 | 95 138 | 108 407 |
+| 16 | 79 927 | 101 077 | 114 393 |
+| 17 | 85 024 | 107 601 | 121 833 |
+| 18 | 90 601 | 113 955 | 129 980 |
+| 19 | 95 903 | 121 747 | 138 867 |
+| 20 | 102 528 | 130 226 | 148 539 |
+| 21 | 109 711 | 139 421 | 159 027 |
+| 22 | 116 698 | 149 373 | 170 378 |
+| 23 | 125 089 | 160 113 | 182 630 |
+| 24 | 134 126 | 171 679 | 195 821 |
+| 25 | 143 834 | 184 108 | 209 996 |
+| 26 | 154 246 | 197 435 | 225 196 |
+| 27 | 165 388 | 211 700 | 241 467 |
+| 28 | 177 297 | 226 938 | 253 532 \* |
+| 29 | 189 993 | 243 192 | 265 990 \*\* |
 
 \* In Lohnklasse 28 entspricht das 2. Maximum der LS 5.
 
@@ -496,10 +479,12 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 
 [^1]: OS 55, 196.
 [^2]: LS 177.10.
-[^3]: LS 177.111.
-[^4]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^5]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^6]: LS 836.1.
-[^7]: SR 836.1.
-[^8]: Genehmigt am 22. März 1999.
-[^9]: Fassung gemäss RRB vom 5. Dezember 2007 (OS 62, 561). In Kraft seit 1. Januar 2008.
+[^3]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
+[^4]: LS 177.111.
+[^5]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^6]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^7]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
+[^8]: SR 836.2.
+[^9]: LS 836.1, LS 836.11.
+[^10]: Genehmigt am 22. März 1999.
+[^11]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
