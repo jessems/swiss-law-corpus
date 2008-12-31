@@ -3,26 +3,27 @@ jurisdiction: "AI"
 number: "170.010"
 title: "Behördenverordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/187439/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/751"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 1
 
-152
+170.010
 
 Behördenverordnung
 vom 15. Juni 19981
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 Art. 1
 1
 
-Diese Verordnung regelt die Rechte und Pflichten der kantonalen Behördenmitglieder*.
+Diese Verordnung regelt die Rechte und Pflichten der kantonalen Behördenmitglieder.
 
 Begriff und Geltungsbereich
 
@@ -55,15 +56,14 @@ Den Behördenmitgliedern ist es untersagt, für Amtshandlungen Geschenke oder
 andere Vorteile für sich oder andere zu fordern, anzunehmen oder sich versprechen
 zu lassen.
 
-1 Mit Revisionen vom 23. Juni 2003 und 25. Oktober 2004.
+1 Mit Revisionen vom 23. Juni 2003, 25. Oktober 2004 und 20. Oktober 2008.
 2 Ingress abgeändert durch GrRB vom 23. Juni 2003.
-* Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Verbot der Annahme von Geschenken
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
-152
+170.010
 
 2
 
@@ -89,82 +89,70 @@ Die nachfolgend aufgeführten Behördenmitglieder beziehen folgende feste Entsch
 
 Mitglieder der Standeskommission
 Mitglieder der Standeskommission
-Zulage regierender Landammann
+Zulage regierender Landammann*
 Übrige Behördenmitglieder
 Kantonsgerichtspräsident
 Grossratspräsident
-Bezirksgerichtspräsident i. L. (zivilrechtliche Abteilung)
-Bezirksgerichtspräsident i. L. (strafrechtliche Abteilung)
-Bezirksgerichtspräsident Oberegg
 Präsidenten der Vormundschafts- und
 Erbschaftsbehörden innerer Landesteil
 Präsidenten der Vormundschafts- und
 Erbschaftsbehörden äusserer Landesteil
-Präsident der Heimatschutzkommission
-Aktuar der Heimatschutzkommission
+Präsident der Fachkommission Heimatschutz
 
 Fr.
 Fr.
 
-69'456.—
-15'000.—
+85'000.—
+18'000.—
 
 Fr.
 Fr.
+
+3'800.—
+3'100.—
+
 Fr.
-Fr.
-Fr.
 
-3'600.—
-2'900.—
-14'200.—
-2'200.—
-3'600.—
+1'600.—
 
-je Fr.
-
-1'500.—
-
-je Fr.
 Fr.
 Fr.
 
-500.—
-5'000.—
-900.—
+550.—
+5'300.—
 
 2
 
-Die Mitglieder der Standeskommission können sich mit einem versicherten Lohn
-von Fr. 49'353.— (Basis 1. Januar 1996) der kantonalen Versicherungskasse anschliessen. Die Arbeitgeberbeiträge betragen 9,5% (8,5% +1%) des versicherten
-Lohnes. Für Mitglieder der Standeskommission, welche sich nicht der kantonalen
-Versicherungskasse anschliessen, werden 9,5% des versicherten Lohnes auf ein
-Freizügigkeitskonto oder eine andere Personalvorsorgeeinrichtung überwiesen.
-Art. 6bis 2
-Austrittsentschädigung
-Standeskommission
+Die Mitglieder der Standeskommission können sich mit der festen Entschädigung
+nach Abs. 1 Ziff. 1 dieses Artikels der kantonalen Versicherungskasse anschliessen.
+Die Arbeitgeberbeiträge betragen 10.5% (9.5% + 1%) des versicherten Lohnes. Für
+Mitglieder der Standeskommission, die sich nicht der kantonalen Versicherungskasse anschliessen, werden 10.5% des versicherten Lohnes auf ein Freizügigkeitskonto oder eine andere Personalvorsorgeeinrichtung überwiesen.
+Art. 72
+Austrittsentschädigung Standeskommission
 
 1
 
 Austretenden Mitgliedern der Standeskommission wird eine Austrittsentschädigung
 maximal in der Höhe der Hälfte der zuletzt bezogenen Entschädigung als Mitglied
 der Standeskommission, ohne Sitzungsgelder, übrige Zulagen, VR-Honorare und
+dgl. ausgerichtet. Der Anspruch ist auf die Anzahl Jahre der Zugehörigkeit zur Standeskommission oder längstens bis zur Erreichung des AHV-Alters limitiert.
 
-1 Abgeändert (Abs. 1 Ziff. 2.) durch GrRB vom 23. Juni 2003. Abgeändert (Abs. 1 Ziff. 1.) durch GrRB
-vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005).
-2 Eingefügt durch GrRB vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005)
+1Abgeändert (Abs. 1 Ziff. 2.) durch GrRB vom 23. Juni 2003. Abgeändert (Abs. 1 Ziff. 1.) durch GrRB
+vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005). Abgeändert durch GrRB vom 20. Oktober 2008
+(Inkrafttreten: 1. Januar 2009).
+*Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
+2Eingefügt durch GrRB vom 25. Oktober 2004 (Inkrafttreten: 1. Januar 2005). Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 2008 (Inkrafttreten: 1. Januar 2009).
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 3
 
-152
+170.010
 
-dgl. ausgerichtet. Der Anspruch ist auf die Anzahl Jahre der Zugehörigkeit zur Standeskommission oder längstens bis zur Erreichung des AHV-Alters limitiert.
 2
 
 Sofern das gesamte jährliche Brutto-Erwerbseinkommen nach dem Austritt aus der
-Standeskommission inkl. Einkünften aus Wertschriften, Liegenschaften, Sozialversicherungen, sonstigen Leistungen und obiger Austrittsentschädigung das Eineinhalbfache der Entschädigung eines Mitgliedes der Standeskommission übersteigt,
-wird die Austrittsentschädigung um den übersteigenden Betrag gekürzt.
+Standeskommission inkl. Einkünften aus Wertschriften, Liegenschaften, Sozialversicherungen, sonstigen Leistungen und obiger Austrittsentschädigung das Eineinhalbfache der Entschädigung eines Mitgliedes der Standeskommission übersteigt, wird
+die Austrittsentschädigung um den übersteigenden Betrag gekürzt.
 3
 
 Die Ausrichtung ist an folgende Bedingungen geknüpft:
@@ -176,7 +164,7 @@ stellen. Die Einstufung erfolgt durch den Säckelmeister bzw. für den Säckelme
 4
 
 Die Auszahlung erfolgt in zwölf gleichen Monatsbeträgen.
-Art. 71
+Art. 81
 
 1
 
@@ -197,27 +185,15 @@ In den Gerichten bezieht der jeweilige Referent für die Antragstellung eine zus
 
 Besondere Beanspruchung von Behördemitgliedern (wie Gutachtertätigkeit, Erstellung von gesetzgeberischen Entwürfen usw.) wird nach Massgabe der aufgewendeten Zeit angemessen entschädigt. Diesbezügliche Rechnungen sind vom Säckelmeister zu visieren. Ist der Rechnungssteller der Säckelmeister selbst, obliegt das
 Visumsrecht dem regierenden Landammann.
-5
-
-Die Mitglieder der Grundstückschatzungskommissionen werden mit Fr. 32.50 pro
-Stunde entschädigt.
-Art. 8
+Art. 92
 Weitere Entschädigungen werden durch die Standeskommission geregelt.
-
-1 Abgeändert durch GrRB vom 23. Juni 2003 (Inkrafttreten Abs. 1: 1.Januar 2004).
 
 Ergänzende Regelungen
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-152
-
-4
-
-Art. 9 - Art. 101
-Art. 11
-Inkrafttreten
-
+Art. 103
 Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
+1 Abgeändert durch GrRB vom 23. Juni 2003 (Abs. 1; Inkrafttreten: 1. Januar 2009). Neue Artikelnummerierung und Abs. 5 aufgehoben durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar 2009)
+2 Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar 2009).
+3 Neue Artikelnummerierung durch GrRB vom 20. Oktober 2008 (Inkrafttreten: 1. Januar 2009).
 
-1 Aufgehoben durch GrRB vom 23. Juni 2003.
+Inkrafttreten
