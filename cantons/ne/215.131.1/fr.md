@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.131.1"
 title: "Arrêté d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger (LCAIE)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56993/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/56994/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10791"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ sur l'acquisition d'immeubles par des personnes
 à l'étranger (LCAIE)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 14 de la loi d'application de la loi fédérale sur l'acquisition
@@ -44,9 +45,7 @@ sont les suivantes:
 – Région Centre-Jura: Le Locle, Les Brenets, Le Cerneux-Péquignot, La
 Brévine, La Chaux-du-Milieu, Les Ponts-de-Martel, Brot-Plamboz, La
 Chaux-de-Fonds, Les Planchettes, La Sagne.
-– Région Val-de-Travers: Môtiers, Couvet, Travers, Noiraigue, Boveresse,
-Fleurier, Buttes, La Côte-aux-Fées, Saint-Sulpice, Les Verrières, Les
-Bayards.
+– Région Val-de-Travers: Val-de-Travers, La Côte-aux-Fées, Les Verrières.
 – Région Val-de-Ruz: Cernier, Chézard-Saint-Martin, Dombresson, Villiers,
 Le Pâquier, Savagnier, Fenin-Vilars-Saules, Fontaines, Engollon,
 Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane, Les
@@ -56,13 +55,16 @@ Lignières.
 
 Les communes à vocation touristique, définies conformément à une étude
 officielle équivalente à un programme de développement, sont les suivantes:
-– Neuchâtel, Hauterive, Marin-Epagnier, Le Landeron, Peseux, CorcellesCormondrèche, Bevaix, Gorgier, Saint-Aubin-Sauges.
+– Neuchâtel, Hauterive, La Tène, Le Landeron, Peseux,
+Cormondrèche, Bevaix, Gorgier, Saint-Aubin-Sauges.
+
+Corcelles-
 
 RLN XI 252
 1)
 RS 215.131
 2)
-Teneur selon A du 14 mars 1988 (RLN XIII 302)
+Teneur selon A du 14 mars 1988 (RLN XIII 302) et A du 22 décembre 2008 (FO 2008 N° 58)
 
 1
 
