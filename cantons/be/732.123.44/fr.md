@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.123.44"
 title: "Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen"
 lang: "fr"
-version: "1992-12-15"
-source: "https://www.lexfind.ch/tolv/107270/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20317"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ sur les contributions des propriétaires fonciers pour les installations
 d'équipement et pour les ouvrages et mesures d'intérêt public (Décret
 sur les contributions des propriétaires fonciers/DCPF)
 Le Grand Conseil du canton de Berne,
-vu l'article 143, 1 er alinéa, lettre c, de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0] , l'article
-26, 5 e alinéa et l'article 36, 6 e alinéa, de la loi du 2 février 1964 sur la construction et l'entretien des
-routes (LCER) [RSB 732.11] , l'article 125, 1 er alinéa, de la loi du 3 décembre 1950 sur l'utilisation des
-eaux (LUE) [Abrogée par L du 23. 11. 1997 sur l'utilisation des eaux; RSB 752.41] ainsi que l'article 10, 3 e
-alinéa, de la loi du 14 mai 1981 sur l'énergie (LEn) [RSB 741.1] ,
+vu l’article 143, alinéa 1, lettre c de la loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0], l’article 11,
+lettre b de la loi du 11 novembre 1996 sur l’alimentation en eau (LAEE) [RSB 752.32], l’article 24, alinéa 2,
+lettre b de la loi cantonale du 11 novembre 1996 sur la protection des eaux (LCPE) [RSB 821.0] ainsi que
+l'article 10, alinéa 3 de la loi du 14 mai 1981 sur l’énergie (LEn) [RSB 741.1], [Teneur du 4. 6. 2008]
 sur proposition du Conseil-exécutif,
 décrète:
 I. Dispositions générales
@@ -50,10 +49,12 @@ Art. 3
 1 Des contributions sont perçues auprès des propriétaires fonciers
 
 a
+
+conformément à la loi sur les constructions [RSB 721.0], pour les frais de construction de routes
+des communes; [Teneur du 4. 6. 2008]
+
 b
 
-conformément à la loi sur les constructions [RSB 721.0] et à la loi sur la construction et l'entretien
-des routes [RSB 732.11] , pour les frais de construction de routes des communes;
 conformément aux éventuels règlements communaux,
 aa pour le financement préalable d'installations d'approvisionnement et d'évacuation;
 bb pour d'autres ouvrages ou mesures d'utilité publique (art. 141 LC).
@@ -64,16 +65,15 @@ propriétaires fonciers.
 3 Le propriétaire foncier retire notamment un avantage particulier
 
 a
-b
 
 si l'ouvrage permet le raccordement d'un bien-fonds au réseau public d'équipement ou s'il en
 facilite l'équipement privé requis;
+
+b
+
 si le développement de l'équipement augmente les possibilités d'affectation d'un bien-fonds;
 
 c
-
-d
-e
 
 si les mesures prises en matière de construction de routes (élargissement de la chaussée, tracé
 de route facilitant le trafic, installation de places de stationnement, de trottoirs, de passages
@@ -81,8 +81,14 @@ sous-voie et sur-voie, etc.) facilitent l'accès à un immeuble ou que par rappo
 l'emplacement de biens-fonds où s'exerce une activité commerciale ou bien où le public circule
 se trouve valorisé (magasins, hôtels, restaurants, entreprises de service, lieux de divertissement,
 etc.);
+
+d
+
 si l'ouvrage permet ou facilite le transport de marchandises à des entreprises pour lesquelles ces
 transports sont indispensables;
+
+e
+
 si, d'une autre manière encore, l'équipement servant à un bien-fonds est considérablement
 amélioré.
 
@@ -121,9 +127,11 @@ Art. 6
 
 inhérentes à l'obligation primaire
 a
-b
 
 les conditions de perception des contributions se sont trouvées remplies pour d'autres biensfonds;
+
+b
+
 les conditions de perception de contributions plus élevées se sont trouvées remplies pour un
 même bien-fonds.
 
@@ -131,23 +139,28 @@ même bien-fonds.
 
 contributions, lorsque
 a
-b
-
-c
 
 des ouvrages peuvent après coup être utilisés pour leur bien-fonds;
+
+b
+
 les possibilités d'affectation de leur bien-fonds, définies par le droit des constructions,
 s'améliorent suite à une modification de la réglementation en matière de construction et
 d'aménagement;
+
+c
+
 une dérogation améliore considérablement l'affectation.
 
 3 Aucune contribution postérieure ne peut plus être levée
 
 a
-b
 
 dès l'instant où les contributions versées par les propriétaires fonciers ont atteint le maximum
 légal;
+
+b
+
 dans tous les cas, après un délai de quinze ans à compter de l'achèvement de l'ouvrage.
 
 Art. 7
@@ -158,9 +171,9 @@ propriétaire du bien-fonds taxé ou par celui qui en est le superficiaire.
 2 L'obligation passe, en vertu de la loi, aux ayants cause du propriétaire foncier si elle est mentionnée au
 
 registre foncier. La commune peut en requérir la mention.
-3 Les contributions postérieures sont dues par le propriétaire foncier ou par son ayant cause au sens du 2
-e alinéa au moment où naît l'obligation postérieure.
+3 Les contributions postérieures sont dues par le propriétaire foncier ou par son ayant cause au sens du
 
+2e alinéa au moment où naît l'obligation postérieure.
 Art. 8
 5. Péremption
 Le droit qu'a la commune de lever les contributions se périme si elle ne le fait pas valoir par dépôt du plan
@@ -173,43 +186,54 @@ Art. 9
 de police, l'avantage qui a justifié la contribution est supprimé complètement ou en majeure partie dans les
 dix ans qui suivent l'entrée en force de la décision sur les contributions, le propriétaire foncier actuel a droit
 à la rétrocession proportionnelle de la contribution.
-2 La demande de rétrocession doit être présentée par écrit à la commune au plus tard un an après l'entrée
+2 La demande de rétrocession doit être présentée par écrit à la commune au plus tard un an après
 
-en vigueur des mesures arrêtées par les autorités, ou s'il s'agit de travaux, au plus tard un an après leur
-achèvement.
+l'entrée en vigueur des mesures arrêtées par les autorités, ou s'il s'agit de travaux, au plus tard un an
+après leur achèvement.
 3 Si la demande est rejetée totalement ou partiellement par la commune, le propriétaire foncier peut porter
 
-cette décision par voie de recours administratif devant le préfet dans les 30 jours à compter de la
-notification. La décision de ce dernier est susceptible de recours au Tribunal administratif.
+cette décision par voie de recours [Teneur du 29. 10. 2008] devant le préfet dans les 30 jours à compter de
+la notification. La décision de ce dernier est susceptible de recours au Tribunal administratif.
 Art. 10
 7. Prescriptions communales
 1 Dans leur règlement, les communes peuvent
 
 a
-b
-c
-d
-e
-f
 
 déclarer compétent un organe de la commune autre que le conseil communal;
+
+b
+
 prévoir la perception de contributions pour le financement préalable d'installations
 d'approvisionnement et d'évacuation;
+
+c
+
 étendre l'obligation de verser des contributions à d'autres ouvrages et mesures d'utilité publique,
 dans les limites fixées par l'article 26;
+
+d
+
 règler de manière différente le calcul des surfaces utiles imputables et faire abstraction des
 conditions locales particulières;
+
+e
+
 renoncer à imposer l'obligation postérieure de verser des contributions;
+
+f
+
 établir des prescriptions spéciales concernant le service des intérêts sur les contributions, le délai
 accordé pour leur versement et leur remise.
 
-2 Elles peuvent prévoir dans leur plan de quartier la fixation de contributions forfaitaires d'équipement et en
+2 Elles peuvent prévoir dans leur plan de quartier la fixation de contributions forfaitaires d'équipement et
 
-régler les modalités de détail.
+en régler les modalités de détail.
 3 Les prescriptions communales peuvent prévoir des dispositions complémentaires au présent décret.
 
 II. Contributions à la construction des routes
 Art. 11
+
 1. Objet; frais déterminants
 1 Des contributions peuvent être perçues auprès des propriétaires fonciers pour les frais de construction,
 
@@ -220,13 +244,13 @@ sont réservées.
 
 l'acquisition du terrain, les indemnités, les frais engendrés par le plan de route et l'élaboration du projet, la
 conduite des travaux et les intérêts du crédit de construction. Les subventions éventuelles et les
-contributions de tiers, ainsi que les frais d'équipement extraordinaires (art. 112, 3 e al., LC [RSB 721.0]
+contributions de tiers, ainsi que les frais d'équipement extraordinaires (art. 112, 3e al., LC [RSB 721.0]
 doivent être déduits.
 Art. 12
 2. Fixation de la part incombant aux propriétaires fonciers
 1 Lors de la fixation de la part incombant aux propriétaires fonciers, il doit être tenu compte, dans les
 
-limites des dispositions légales (art. 112, 1 er al., LC [RSB 721.0] ), de l'importance que revêt la construction
+limites des dispositions légales (art. 112, 1er al., LC [RSB 721.0]), de l'importance que revêt la construction
 de la route pour la collectivité d'une part et pour les propriétaires fonciers concernés d'autre part.
 2 La part incombant aux propriétaires fonciers doit, en règle générale, être fixée dans la décision
 
@@ -251,14 +275,14 @@ Art. 14
 nombre d'étages autorisé par le droit des constructions. L'indice sera fixé, par étage complet, à 0,2 dans
 les régions de construction en ordre non contigu, et à 0,3 dans les régions de construction en ordre
 contigu; si l'aménagement des combles est autorisé, l'indice est augmenté de 0,1.
-3 L'article 19, 2 e alinéa, lettre d est réservé pour les biens-fonds déjà bâtis.
+3 L'article 19, 2e alinéa, lettre d est réservé pour les biens-fonds déjà bâtis.
 
 Art. 15
 4.2 Affectation à des besoins publics
 1 La surface utile imputable des biens-fonds sis dans une zone affectée à des besoins publics (espace
 
 d'utilité publique) se calcule, si aucun indice d'utilisation n'est fixé, en fonction du but prévu.
-2 L'article 14, 2 e alinéa est déterminant pour les bâtiments prévus et l'espace environnant, l'article 16, 3 e
+2 L'article 14, 2e alinéa est déterminant pour les bâtiments prévus et l'espace environnant, l'article 16, 3e
 
 alinéa, pour les autres parties de l'installation ainsi que pour les espaces d'utilité publique sans but
 déterminé.
@@ -269,35 +293,36 @@ Art. 16
 4.3 Biens-fonds industriels; installations
 1 La surface utile imputable des biens-fonds industriels et artisanaux, pour lesquels aucun indice
 
-d'utilisation n'est fixé, est calculée conformément à l'article 14, 2 e alinéa. Si le nombre des étages n'est
-pas non plus déterminé, on retient le nombre maximum d'étages fixé dans la commune.
+d'utilisation n'est fixé, est calculée conformément à l'article 14, 2e alinéa. Si le nombre des étages n'est pas
+non plus déterminé, on retient le nombre maximum d'étages fixé dans la commune.
 2 L'indice d'utilisation doit être fixé à 0,6 pour les lieux de décharge et les lieux d'extraction de matériaux.
+
 3 La surface utile est calculée sur la base d'un indice d'utilisation de 0,3 pour les installations telles que
 
 terrains de camping, installations sportives, places de stationnement. Les parties de l'installation pourvues
 de plantations, de verdure ou de tout autre aménagement de nature paysagère, qui ne servent pas
 directement à l'affectation, ne sont pas comprises dans le calcul.
 Art. 17
-
 4.4 Biens-fonds agricoles; biens-fonds hors de la zone à bâtir
-1 Les dispositions suivantes s'appliquent à la zone de fermes ainsi qu'aux biens-fonds correspondants (art.
+1 Les dispositions suivantes s'appliquent à la zone de fermes ainsi qu'aux biens-fonds correspondants
 
-2, 2 e al., lit. b, Li loi fédérale sur le maintien de la propriété foncière rurale [Abrogée; actuellement L du 21. 6.
-1995 sur le droit foncier rural et le bail à ferme agricole; RSB 215.124.1] :
+(art. 2, 2e al., lit. b, Li loi fédérale sur le maintien de la propriété foncière rurale [Abrogée; actuellement L du
+21. 6. 1995 sur le droit foncier rural et le bail à ferme agricole; RSB 215.124.1]:
 a
-
-b
 
 l'indice d'utilisation de la surface des logements et des bâtiments d'exploitation ainsi que de
 l'espace environnant est fixé par le conseil communal. Cet indice devra être compris entre 0,1 et
 0,3. Par espace environnant, on entend la surface comprise entre les distances à la limite
 prescrites par rapport aux bâtiments d'habitation et d'exploitation ainsi que la surface attenante
 nécessaire pour circuler (cour fictive);
+
+b
+
 la surface utile imputable doit être augmentée équitablement, lorsque la construction de la route
 constitue également un avantage considérable pour l'exploitation du terrain.
 
 2 Les articles 14 à 16 et 19 s'appliquent aux autres biens-fonds agricoles sis dans la zone à bâtir.
-3 Le 1 er alinéa est applicable par analogie pour les biens-fonds agricoles sis hors de la zone à bâtir.
+3 Le 1er alinéa est applicable par analogie pour les biens-fonds agricoles sis hors de la zone à bâtir.
 4 La surface utile imputable des biens-fonds sis hors de la zone à bâtir, qui ne sont pas utilisés pour
 
 l'agriculture, est déterminée conformément aux articles 14 à 16 et 19.
@@ -310,11 +335,15 @@ biens-fonds concernés.
 2 L'échelonnement est fonction
 
 a
-b
-c
 
 de la longueur du tronçon de route desservant le bien-fonds;
+
+b
+
 de l'éloignement du bien-fonds par rapport à la route construite;
+
+c
+
 de l'existence en suffisance d'autres accès au bien-fonds.
 
 3 La surface déterminante pour le calcul de la contribution (surface de contribution) correspond au
@@ -329,21 +358,28 @@ utile imputable du bien-fonds concerné.
 2 On entend notamment par circonstances particulières les cas où
 
 a
-b
-c
-d
 
 l'affectation autorisée n'est pas réalisable pour des raisons de topographie, par égard pour le site
 ou le paysage ou pour d'autres motifs objectifs;
+
+b
+
 l'équipement, suffisant pour les constructions en place, doit être développé suite au
 raccordement de zones de constructions nouvelles;
+
+c
+
 à cause de l'octroi d'une dérogation ou à cause d'autres motifs, l'affectation est plus importante
 que prévu ou pourrait l'être;
+
+d
+
 les circonstances permettent de supposer que l'affectation supplémentaire autorisée pour des
 biens-fonds déjà bâtis ou pour des parties de bien-fonds ne sera pas réalisée.
 
 Art. 20
 7. Contribution postérieure
+
 1 La contribution postérieure doit être calculée sur la base des possibilités supplémentaires d'affectation
 
 définies par le droit des constructions au sens de l'article 6. On applique, par mètre carré de surface utile
@@ -353,7 +389,6 @@ imputable ou de surface de contribution, les taux utilisés pour le calcul des c
 
 III. Contributions aux autres installations d'équipement
 Art. 21
-
 1. Principes
 1 Les communes peuvent prévoir dans leur règlement que des contributions seront perçues auprès des
 
@@ -363,13 +398,17 @@ de la législation spéciale.
 2 Les règlements fixent
 
 a
-b
-c
 
 pour quelles parties des installations d'approvisionnement ou d'évacuation les contributions
 seront perçues;
+
+b
+
 quelle est la part des frais incombant respectivement au responsable de l'équipement et aux
 propriétaires fonciers;
+
+c
+
 quels sont les frais déterminants.
 
 Art. 22
@@ -378,7 +417,7 @@ Les contributions sont déterminées conformément aux dispositions applicables 
 à la construction des routes (art. 13 à 19).
 Art. 23
 3. Imputation
-1 Les contributions versées à titre d'avance sont imputées aux taxes dues. Sous réserve du 3 e alinéa, les
+1 Les contributions versées à titre d'avance sont imputées aux taxes dues. Sous réserve du 3e alinéa, les
 
 contributions ne portent pas intérêt.
 2 Les taxes qui ne sont pas couvertes par les commes imputées doivent être payées.
@@ -407,6 +446,7 @@ Art. 25
 1 Le forfait indique quel est le montant en francs devant être payé pour l'équipement, par mètre carré de
 
 surface de bien-fonds dans une zone déterminée.
+
 2 Le taux unitaire du forfait est calculé pour la région concernée, d'après la totalité des dépenses prévues
 
 par le devis pour l'équipement.
@@ -418,29 +458,37 @@ Art. 26
 1 Le règlement communal peut prévoir la perception, auprès des propriétaires fonciers, de contributions
 
 pour des ouvrages et mesures d'utilité du type suivant:
-
 a
-
-b
 
 les constructions et installations qui apportent aux immeubles avoisinants des avantages de
 stationnement particuliers, telles que les garages ou les places de stationnement publics situés à
 proximité d'entreprises de service n'offrant pas suffisamment de possibilités de stationnement;
+
+b
+
 le paiement de frais ou d'indemnités pour l'aménagement d'espaces verts, ou d'autres mesures
 d'aménagement qui augmentent la valeur des immeubles avoisinants.
 
 2 Le règlement doit au minimum fixer
 
 a
-b
-c
-d
-e
 
 à quels ouvrages ou mesures d'utilité publique les contributions sont destinées;
+
+b
+
 quelle est la part des frais à charge de la commune et celle à charge des propriétaires fonciers;
+
+c
+
 quels sont les frais déterminants;
+
+d
+
 par qui les contributions sont dues;
+
+e
+
 quel peut être le montant maximum des contributions et selon quels principes elles sont
 calculées.
 
@@ -452,7 +500,7 @@ Art. 27
 1 L'autorité communale compétente établit un plan des contributions qui définit le territoire concerné et fixe
 
 les contributions de chaque propriétaire foncier ainsi que les prestations éventuelles dues pour des frais
-d'équipement extraordinaires (art. 112, 3 e al., LC [RSB 721.0] ).
+d'équipement extraordinaires (art. 112, 3e al., LC [RSB 721.0]).
 2 Le plan des contributions doit faire ressortir quelles sont les bases de calcul. Si les contributions sont
 
 échelonnées en fonction des conditions locales, les classes de contribution auxquelles sont attribuées les
@@ -464,35 +512,35 @@ délai.
 Art. 28
 2. Mises au point du plan des contributions; décisions et voies de recours
 1 La commune tient des pourparlers de conciliation et met le plan des contributions au point.
-2 Une fois le plan des contributions mis au point, le conseil communal rend les décisions requises. [Teneur
+2 Une fois le plan des contributions mis au point, le conseil communal rend les décisions requises.
 
-du 17. 9. 1992]
-3 Les décisions peuvent être portées devant le préfet par voie de recours administrtif dans les 30 jours à
+[Teneur du 17. 9. 1992]
+3 Les décisions peuvent être portées devant le préfet par voie de recours [Teneur du 29. 10. 2008] dans les
 
-compter de leur notification. Les décisions du préfet peuvent être portées par voie de recours devant le
-Tribunal administratif conformément aux dispositions de la loi sur la procédure et la juridiction
+30 jours à compter de leur notification. Les décisions du préfet peuvent être portées par voie de recours
+devant le Tribunal administratif conformément aux dispositions de la loi sur la procédure et la juridiction
 administratives [Teneur du 17. 9. 1992; RSB 155.21] .
 4 Les pertes subies suite à l'acceptation d'un recours sont à la charge de la commune.
 
 VII. Perception des contributions
 Art. 29
 1. Titre exécutoire; exigibilité; sûreté
-1 Les décisions sur les contributions exécutoires et les décisions rendues au sens de l'article 112, 3 e
+
+1 Les décisions sur les contributions exécutoires et les décisions rendues au sens de l'article 112, 3e
 
 alinéa de la loi sur les constructions [RSB 721.0] sont assimilées à un jugement exécutoire au sens de
-l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite [RS 281.1] .
+l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite [RS 281.1].
 2 A moins que le règlement communal ne prévoie une date ultérieure, les contributions sont exigibles dès
 
 que les décisions sont exécutoires. Après expiration d'un délai de paiement de 90 jours, elles portent
 intérêt au taux de 5 pour cent.
-3 Pour ses créances en contributions, la commune a, sur les biens-fonds en question et pour une durée de
+3 Pour ses créances en contributions, la commune a, sur les biens-fonds en question et pour une durée
 
-dix ans à compter de l'exigibilité, un droit de gage légal postérieur aux droits de gage existants.
+de dix ans à compter de l'exigibilité, un droit de gage légal postérieur aux droits de gage existants.
 4 Le conseil communal est autorisé à requérir la mention de ce droit de gage au registre foncier. La
 
 mention doit être radiée après le paiement des contributions, mais au plus tard dix ans après leur
 exigibilité. Le conseil communal en informe le conservateur du registre foncier.
-
 Art. 30
 2. Compensation
 Les créances en contributions peuvent être compensées avec les créances du propriétaire foncier liées à
@@ -510,7 +558,7 @@ accomplis à l'ouvrage (corvée).
 3 L'ajournement devient caduc dès que le bien-fonds en question est aliéné à des fins de construction ou
 
 qu'il est construit.
-4 L'article 28, 3 e alinéa est applicable à la contestation des décisions rendues par le conseil communal.
+4 L'article 28, 3e alinéa est applicable à la contestation des décisions rendues par le conseil communal.
 
 Art. 32
 4. Libération de l'obligation
@@ -520,9 +568,9 @@ contributions. Les pertes en résultant sont à la charge de la commune.
 VIII. Dispositions transitoires et finales
 Art. 33
 1. Dispositions transitoires
-1 La perception de contributions auprès de propriétaires fonciers pour des ouvrages d'utilité publique, qui a
+1 La perception de contributions auprès de propriétaires fonciers pour des ouvrages d'utilité publique, qui
 
-débuté avant l'entrée en vigueur du présent décret, est régie par l'ancien droit.
+a débuté avant l'entrée en vigueur du présent décret, est régie par l'ancien droit.
 2 Les décisions relatives aux parts dues par les propriétaires fonciers pour des ouvrages dont la
 
 construction n'a pas encore débuté, restent en vigueur, dans la mesure où elles ne sont pas remplacées
@@ -535,18 +583,26 @@ dispositions régissant l'obligation primaire de verser des contributions, l'obl
 également régie par l'ancien droit.
 Art. 34
 2. Entrée en vigueur; abrogation de textes législatifs
-1 Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1986] du présent décret.
+1 Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1986]du présent décret.
 2 L'entrée en vigueur entraîne l'abrogation du décret du 17 septembre 1970 concernant les contributions
 
 des propriétaires fonciers aux frais de construction de routes des communes.
+
 Berne, 12 février 1985
 Au nom du Grand Conseil,
 le président: Mast
 le vice-chancelier: Nuspliger
 Décision du Conseil fédéral du 24 septembre 1985:
-les articles 7, 2 e alinéa et 29, 4 e alinéa sont approuvés.
+les articles 7, 2e alinéa et 29, 4e alinéa sont approuvés.
 Appendice
-12. 2. 1985 D BL 1985/66; en vigueur dès le 1. 1. 1986
-Modification
-
-17. 9. 1992 D BL 1992/361; en vigueur dès le 15. 12. 1992
+12.2.1985 D
+BL 1985/66; en vigueur dès le 1. 1. 1986
+Modifications
+17.9.1992 D
+BL 1992/361; en vigueur dès le 15. 12. 1992
+4.6.2008 D
+ROB 08–132 (II.); D concernant la procédure d’octroi du permis de construire (DPC); en vigueur dès le 1.
+1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
