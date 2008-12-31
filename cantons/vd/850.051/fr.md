@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/114226/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
 
-Adopté le 02.12.2003, entrée en vigueur le 01.01.2006 - Etat au 01.11.2008 (en vigueur)
+Adopté le 02.12.2003, entrée en vigueur le 01.01.2006 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'action sociale vaudoise
@@ -29,9 +29,10 @@ décrète
 TITRE I
 
 DISPOSITIONS GÉNÉRALES
+2
 
 Art. 1
-But 2
+But
 1
 La présente loi a pour but de venir en aide aux personnes ayant des difficultés sociales ou dépourvues des moyens
 nécessaires à la satisfaction de leurs besoins indispensables pour mener une existence conforme à la dignité humaine.
@@ -58,7 +59,7 @@ assurances sociales et aux autres prestations sociales, fédérales, cantonales,
 échéant, être accordée en complément de revenu ou à titre d'avance sur prestations sociales.
 2
 
-La subsidiarit¿ de l'aide implique pour les requérants l'obligation d'entreprendre toutes démarches utiles auprès des
+La subsidiarité de l'aide implique pour les requérants l'obligation d'entreprendre toutes démarches utiles auprès des
 personnes ou organismes concernés pour éviter ou limiter leur prise en charge financière.
 Art. 4
 Champ d'application 2
@@ -115,7 +116,7 @@ Le canton est divisé en régions d'action sociale (ci-après : RAS) dont les li
 préavis des communes.
 2
 
-Les limites peuvent être modifi¿es avec l'accord du Conseil d'Etat, sur demande des autorités concernées.
+Les limites peuvent être modifiées avec l'accord du Conseil d'Etat, sur demande des autorités concernées.
 
 3
 
@@ -254,7 +255,7 @@ Centre social d'intégration des réfugiés
 Il est institué, au sein du SPAS, un Centre social d'intégration des réfugiés (ci-après : CSIR).
 2
 
-Le CSIR est compétent pour appliquer l'action sociale aux personnes réfugiées statutaires au bén¿fice d'une autorisation
+Le CSIR est compétent pour appliquer l'action sociale aux personnes réfugiées statutaires au bénéfice d'une autorisation
 de séjour ou d'établissement depuis moins de cinq ans dès la décision d'octroi d'asile.
 Art. 17
 Organisation
@@ -266,8 +267,49 @@ Les collaborateurs du CSIR sont administrativement rattachés au SPAS. Ils sont 
 à la loi sur le personnel A, à l'exception des dispositions relatives à la résiliation du contrat et à la suppression du poste, pour
 lesquelles le Code des obligations Best applicable et à titre de droit cantonal supplétif.
 Art. 18
-
 Attributions des autorités d'application 4
+1
+Les communes, les associations de communes, par le biais des CSR ou des CSI, le CSC, le CSIR et les organes
+délégataires ont notamment pour attributions de :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+
+prêter leur concours en matière de prévention et dans l'élaboration de projets d'insertion ;
+appliquer l'action sociale et fournir au département toutes informations relatives à l'exécution de la présente loi,
+au moyen, notamment, des supports informatiques définis par le département ;
+informer le public sur les services à disposition ;
+signaler aux autorités compétentes les nouvelles problématiques nécessitant leur intervention et proposer des
+solutions ;
+offrir un appui social aux personnes en difficulté ;
+rendre les décisions en matière de RI, à l'exception de celles relatives à l'insertion professionnelle ; la commune
+de domicile du bénéficiaire est informée de l'octroi et de la suppression du RI ;
+verser les montants alloués et vérifier l'évolution de la situation financière et familiale du bénéficiaire ;
+élaborer, négocier et signer avec le bénéficiaire le contrat d'insertion sociale lorsqu'une mesure est accordée ;
+
+850.051
+
+L. action sociale vaudoise
+
+i.
+j.
+
+assurer le suivi de l'insertion en collaboration avec les ORP et les autres services concernés ;
+transmettre au département les formulaires de notification s'agissant des dossiers relevant des lois fédérales et
+des conventions internationales ;
+k. signaler à la justice de paix les cas où les tuteurs ou les curateurs négligent leurs devoirs envers leurs pupilles
+relevant de la présente loi ;
+l. signaler au Département de la formation et de la jeunesse, Service de protection de la jeunesse, les situations
+touchant des personnes mineures nécessitant des mesures de protection de la jeunesse ;
+m. solliciter la collaboration des services sociaux cantonaux, des organismes publics ou privés et des organes
+délégataires qui poursuivent, sur le plan local et régional, des buts proches ou similaires à ceux qui sont fixés
+par la présente loi ;
+n. signaler au département les infractions à la présente loi.
 
 Art. 19
 Frais de sépulture
@@ -278,10 +320,6 @@ conventions que l'Etat passe avec les communes où se trouve un hôpital ou un �
 
 Les frais de sépulture des Confédérés et des étrangers indigents qui ne sont pas obligatoirement à la charge des communes
 en vertu d'une autre disposition légale sont assumés par l'Etat.
-
-850.051
-
-L. action sociale vaudoise
 
 TITRE III
 
@@ -346,6 +384,11 @@ Définition
 1
 Le RI comprend une prestation financière et peut, cas échéant, également comprendre des prestations sous forme de
 mesures d'insertion sociale ou professionnelle.
+
+850.051
+
+Aide sociale
+
 Art. 28
 Autorités compétentes
 1
@@ -370,10 +413,6 @@ b. les données relatives au RI;
 c. les conclusions du bilan professionnel et du bilan social et la stratégie d'insertion;
 d. les données relatives aux mesures d'insertion professionnelle et sociale;
 e. les données relatives aux sanctions.
-
-850.051
-
-Aide sociale
 
 SECTION I
 
@@ -437,6 +476,10 @@ son partenaire enregistré ou de la personne qui mène de fait une vie de couple
 
 L'inscription, de même que la radiation ont lieu sur réquisition du SPAS.
 
+850.051
+
+L. action sociale vaudoise
+
 Art. 38
 Obligation de renseigner
 1
@@ -469,11 +512,7 @@ Art. 40
 Obligation de collaboration
 1
 La personne au bénéfice d'une aide doit collaborer avec l'autorité d'application.
-
-850.051
 2
-
-L. action sociale vaudoise
 
 Elle doit tout mettre en oeuvre afin de retrouver son autonomie.
 
@@ -532,6 +571,9 @@ particuliers ou circonstanciels).
 
 L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle.
 
+850.051
+
+Aide sociale
 3
 
 L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de l'obligation d'entretien ou de la dette
@@ -561,11 +603,6 @@ Compétences
 1
 Après consultation des autorités d'application, le SPAS organise et fournit les mesures d'insertion sociale répondant aux
 besoins des bénéficiaires et encourage leur mise à disposition.
-
-Aide sociale
-
-850.051
-
 2
 
 Il peut déléguer l'organisation de telles mesures à d'autres services ou organismes publics ou privés en principe à but non
@@ -642,7 +679,7 @@ réduction de la prestation financière par l'autorité d'application.
 L. action sociale vaudoise
 
 Chapitre IV
-Art. 57 2
+2
 
 …
 
@@ -665,6 +702,8 @@ Art. 61 2
 Art. 62 2
 
 …
+
+Art. 57
 
 TITRE IV
 
@@ -762,19 +801,17 @@ Le département peut avancer aux autorités d'application les fonds nécessaires
 RI.
 
 TITRE VII
+Art. 74
+1
+…
 
 RECOURS
+Recours 5
 
-Art. 74
-Recours
-1
-Les décisions des autorités chargées de l'application de la présente loi sont notifiées par écrit aux personnes concernées.
-Elles sont motivées et indiquent les voies de droit, en particulier l'autorité de recours et le délai de recours, qui est fixé
-à 30 jours dès la notification.
 2
 
-Le SPAS est l'autorité de recours de première instance contre les décisions prises en matière de RI par les CSR, les CSI,
-les centres sociaux communaux, le CSC, le CSIR et les organes délégataires.
+Les décisions prises en matière de RI par les CSR, les CSI, les centres sociaux communaux, le CSC, le CSIR et les
+organes délégataires peuvent faire l'objet d'un recours au SPAS. La loi sur la procédure administrative Aest applicable.
 
 TITRE VIII
 
@@ -846,7 +883,7 @@ Tableau des modifications ( LASV )
 850.051
 
 en vigueur
-Etat au 01.11.2008
+Etat au 01.01.2009
 
 Loi sur l'action sociale vaudoise (LASV)
 du 02.12.2003
@@ -915,15 +952,15 @@ Alinéa(s)
 1
 2
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 850.051-02
 
@@ -981,37 +1018,53 @@ Alinéa(s)
 1
 2
 
-850.051-03
-
 01.11.2006
 01.11.2006
-
-modif. en
 
 (RA/FAO 26.12.2006)
 
+850.051-03
+
+modif. en
+
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
+Art.
+31
+37
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
 (RA/FAO 15.08.2006)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
-Art.
-31
-37
 
 Alinéa(s)
 2
@@ -1019,18 +1072,12 @@ Alinéa(s)
 
 850.051-04
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
-Modification
 
 (RA/FAO 15.07.2008)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.11.2008
 
@@ -1049,13 +1096,17 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 850.051-05
 
 modif. en
 
 (RA/FAO 11.11.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1068,15 +1119,58 @@ Alinéa(s)
 2
 
 En vigueur le
-Inconnue
-Inconnue
 
 Etat
 Abrogation
 Modification
 
-historique article
-historique article
+modif. diff. le 06.10.2009 (RA/FAO 16.10.2009)
+
+850.051-06
+
+historique
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 04.12.2009)
+Actes liés
+
+Art.
+4
+16
+31
+34a
+38
+38
+50a
+
+Alinéa(s)
+2
+2
+1bis
+1-2
+3-7
+
+En vigueur le
+01.07.2010
+
+Etat
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 Tableau des commentaires (LASV)
 
@@ -1105,6 +1199,13 @@ lien vers article
 
 Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
+Art. 4
+
+lien vers article
+
+Comm. A : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
+142.21)
+
 Art. 5
 
 lien vers article
@@ -1124,7 +1225,7 @@ Art. 7
 lien vers article
 
 Comm. A : Règlement du 18.11.1977 d'application de la loi du 25 mai 1977 sur la prévoyance et l'aide
-sociales ( RSV 850.051.1)
+sociales (RSV 850.051.1)
 Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 Comm. C : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
@@ -1176,6 +1277,13 @@ Art. 71
 lien vers article
 
 Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
+
+Art. 74
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+
 Art. 75
 
 lien vers article
