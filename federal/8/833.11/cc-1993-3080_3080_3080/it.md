@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 1° gennaio 2008)
+del 10 novembre 1993 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -592,9 +592,10 @@ Art. 15
 Importo massimo del guadagno annuo assicurato in caso di indennità
 giornaliera e in caso di rendita di invalidità
 
-1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capover-
+1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capo-
 
-so 4 della legge necessario per determinare l’indennità giornaliera e la rendita d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 137 545 franchi.45
+verso 4 della legge necessario per determinare l’indennità giornaliera e la rendita
+d’invalidità secondo l’articolo 40 capoverso 3 della legge ammonta a 141 672 franchi.45
 2 Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
@@ -616,7 +617,6 @@ considerati.
 che nella contabilità commerciale risulta dal bilancio di esercizio e negli altri casi
 dal reddito lordo detratti i costi di produzione e, se del caso, gli ammortamenti, le
 perdite e le riserve. Se il reddito netto, segnatamente nella fase di costituzione
-
 43
 44
 45
@@ -627,8 +627,8 @@ perdite e le riserve. Se il reddito netto, segnatamente nella fase di costituzio
 RS 832.10
 Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
 in vigore dal 1° gen. 1996 (RS 832.102).
-Nuovo testo giusta l’art. 7 O AM concernente l’adeguamento, del 1° nov. 2006,
-in vigore dal 1° gen. 2007 (RS 833.12).
+Nuovo testo giusta l’art. 7 dell'O AM del 29 ott. 2008 concernente l’adeguamento,
+in vigore dal 1° gen. 2009 (RS 833.12).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 
@@ -862,7 +862,7 @@ Importo annuo delle rendite e valore annuo della rendita
 
 1 L’importo annuo che serve da base per il calcolo delle rendite per menomazione
 
-dell’integrità ammonta a 20 000 franchi.58 La rendita annua risulta dall’importo
+dell’integrità ammonta a 20 940 franchi.58 La rendita annua risulta dall’importo
 annuo che serve da base per il calcolo delle rendite, dalla percentuale della menomazione dell’integrità e dalla percentuale della responsabilità della Confederazione.
 2 L’adeguamento dell’importo annuo che serve da base per il calcolo delle rendite
 
@@ -887,8 +887,8 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 (RU 2002 3937).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3883).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5645).
+Nuovo testo giusta l’art. 7 dell'O AM del 29 ott. 2008 concernente l’adeguamento,
+in vigore dal 1° gen. 2009 (RS 833.12).
 
 833.11
 

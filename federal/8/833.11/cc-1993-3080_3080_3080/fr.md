@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 1er janvier 2008)
+du 10 novembre 1993 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -406,10 +406,10 @@ Introduit par le ch.I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2
 (RO 2000 3092).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5645).
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2007 7123).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007 (RO 2007 7123).
 RS 172.220.111.3
-Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2007 7123).
-Introduit par le ch. I de l'O du 7 déc. 2007 (RO 2007 7123).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007 (RO 2007 7123).
+Introduit par le ch. I de l’O du 7 déc. 2007 (RO 2007 7123).
 
 5
 
@@ -470,7 +470,7 @@ de la troupe à la décharge de l’assurance militaire.
 
 6
 
-Introduit par le ch. I de l'O du 7 déc. 2007 (RO 2007 7123).
+Introduit par le ch. I de l’O du 7 déc. 2007 (RO 2007 7123).
 Introduit par le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5645).
 RS 832.20
@@ -600,8 +600,8 @@ de l’indemnité journalière ou de la rente d’invalidité
 
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
-compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon
-l’art. 40, al. 3, de la loi, s’élève à 137 545 francs.45
+compte pour le calcul de l’indemnité journalière et de la rente d’invalidité selon l’art.
+40, al. 3, de la loi, s’élève à 141 672 francs .45
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
@@ -643,8 +643,8 @@ les valeurs établies, sur la base de la surface cultivable et de l’emplacemen
 45
 46
 
-Nouvelle teneur selon l’art. 7 de l’O AM du 1er nov. 2006 sur l’adaptation, en vigueur
-depuis le 1er janv. 2007 (RS 833.12).
+Nouvelle teneur selon l’art. 7 de l’O AM du 29 oct. 2008 sur l’adaptation, en vigueur
+depuis le 1er janv. 2009 (RS 833.12).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -801,7 +801,7 @@ Rentes de durée déterminée ou indéterminée
 l’invalidité ne peut être fixée de manière sûre et permanente à cause de l’instabilité
 de l’affection ou des conditions de travail.
 2 Si la rente court après que l’assuré a atteint l’âge de bénéficier de la rente AVS, son
-octroi pour une durée indéterminée est exclue.
+octroi pour une durée indéterminée est exclu.
 
 Art. 24
 
@@ -871,8 +871,9 @@ Montant annuel des rentes et valeur annuelle de la rente
 
 1 Le montant annuel servant de base au calcul de la rente pour atteinte à l’intégrité
 
-est de 20 000 francs.58 La rente annuelle est calculée sur la base du montant annuel
-de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la Confédération.
+s’élève à 20 940 francs.58 La rente annuelle est calculée sur la base du montant
+annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la
+Confédération.
 2 L’adaptation du montant annuel des rentes selon l’art. 49, al. 4, de la loi a lieu en
 
 même temps que l’adaptation des rentes selon l’art. 43 de la loi.
@@ -902,8 +903,8 @@ l’étendue de l’examen médical.61
 60
 61
 
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5645).
+Nouvelle teneur selon l’art. 7 de l’O AM du 29 oct. 2008 sur l’adaptation, en vigueur
+depuis le 1er janv. 2009 (RS 833.12).
 Nouvelle teneur selon le ch. 7 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement
 (RS 511.11).
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juillet 2005

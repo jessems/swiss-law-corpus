@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 1. Januar 2008)
+vom 10. November 1993 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -35,10 +35,9 @@ Militär- und Zivilschutzdienst
 satz 1 Buchstabe a des Gesetzes steht, wer die Wehrpflicht nach dem Militärgesetz
 vom 3. Februar 19954 und nach der Verordnung vom 19. November 20035 über die
 Militärdienstpflicht erfüllt.6
-2 ...7
+2 …7
 3 Im obligatorischen oder freiwilligen Zivilschutzdienst im Sinne von Artikel 1a
-Absatz 1 Buchstabe a des Gesetzes steht, wer nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 20028 und nach der Zivilschutzverordnung vom
-5. Dezember 20039 die Schutzdienstpflicht erfüllt.10
+Absatz 1 Buchstabe a des Gesetzes steht, wer nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 20028 und nach der Zivilschutzverordnung vom 5. Dezember 20039 die Schutzdienstpflicht erfüllt.10
 4 Nicht als Militärdienst oder Zivilschutzdienst gelten namentlich die Erfüllung der
 
 ausserdienstlichen Pflichten zur Instandhaltung der Bekleidung, der persönlichen
@@ -526,7 +525,7 @@ Vereinbarungen
 1 Die Zusammenarbeits- und Tarifverträge nach Artikel 26 des Gesetzes zwischen
 
 der Militärversicherung und den Ärzten, Zahnärzten, Chiropraktoren und medizinischen Hilfspersonen sind auf gesamtschweizerischer Ebene abzuschliessen.
-2 ...41
+2 …41
 3 Die Frist zur Kündigung von Zusammenarbeits- und Tarifverträgen beträgt min-
 
 destens sechs Monate.42
@@ -572,7 +571,7 @@ und bei der Invalidenrente
 1 Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des
 
 Gesetzes für die Ermittlung des Taggeldes und der Invalidenrente nach Artikel 40
-Absatz 3 des Gesetzes beträgt 137 545 Franken.45
+Absatz 3 des Gesetzes beträgt 141 672 Franken.45
 2 Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird
 
 nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität
@@ -606,8 +605,8 @@ Nettoeinkommen, namentlich in der Aufbauphase eines Betriebs, unverhältnismäs-
 SR 832.10
 Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung,
 in Kraft seit 1. Jan. 1996 (SR 832.102).
-Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 1. Nov. 2006, in Kraft seit
-1. Jan. 2007 (SR 833.12).
+Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 29. Okt. 2008, in Kraft seit
+1. Jan. 2009 (SR 833.12).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 
@@ -825,7 +824,7 @@ Art. 26
 
 Jahresrentenansatz und Rentenbetreffnis
 
-1 Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 20 000 Franken.57
+1 Der Jahresrentenansatz für die Integritätsschadenrenten beträgt 20 940 Franken.57
 
 Die Jahresrente ergibt sich aus dem Jahresrentenansatz, dem ermittelten Prozentsatz
 des Integritätsschadens und dem Prozentsatz der Bundeshaftung.
@@ -857,8 +856,8 @@ Artikel 63 des Gesetzes vor den Rekrutierungstagen zu Lasten der Militärversich
 
 Fassung gemäss Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3883).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5645).
+Fassung gemäss Art. 7 der MV-Anpassungsverordnung vom 29. Okt. 2008, in Kraft seit
+1. Jan. 2009 (SR 833.12).
 Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
 Fassung gemäss Anhang 2 Ziff. 7 der V vom 10. April 2002 (AS 2002 723).
@@ -939,7 +938,7 @@ ereignete, nur für die Folgen dieses Unfalles leistungspflichtig.
 
 die Militärversicherung, so meldet der Unfallversicherer seine Rente oder Komplementärrente der Militärversicherung. Beide Versicherer berechnen ihre Rente nach
 den für sie geltenden gesetzlichen Bestimmungen.
-6 ...63
+6 …63
 
 Art. 3264
 
