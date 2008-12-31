@@ -4,179 +4,87 @@ sr: "194.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/410"
 title: "Loi fédérale du 24 mars 2000 sur la promotion de l'image de la Suisse à l'étranger"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-410-20070101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/410/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-410-20090101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la promotion de l’image de la Suisse à l’étranger
-
 194.1
 
-du 24 mars 2000 (Etat le 27 décembre 2006)
+Loi fédérale<br>sur la promotion de l’image de la Suisse à l’étranger
+
+du 24 mars 2000 (État le 1<sup>er</sup> janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 54, al. 1, de la Constitution fédérale1,
-vu le message du Conseil fédéral du 8 septembre 19992,
+
+vu l’art. 54, al. 1, de la Constitution fédérale[^1], <br>vu le message du Conseil fédéral du 8 septembre 1999[^2],
+
 arrête:
-Art. 1
 
-Objet
+###### Art. 1 Objet
 
-1 La Confédération favorise la connaissance de la Suisse à l’étranger et les sympa-
+<sup>1</sup> La Confédération favorise la connaissance de la Suisse à l’étranger et les sympathies envers notre pays; elle fait ressortir sa diversité et ses attraits.
 
-thies envers notre pays; elle fait ressortir sa diversité et ses attraits.
-2 Dans ce but, elle institue un organisme nommé «Présence Suisse» chargé de pro-
+<sup>2</sup> L’accomplissement de cette tâche incombe au Département fédéral des affaires étrangères (DFAE).[^3]
 
-mouvoir l’image de la Suisse à l’étranger.
-Art. 2
+###### Art. 2[^4] Tâches
 
-Présence Suisse
+<sup>1</sup> Le DFAE encourage la mise sur pied et le développement d’un réseau de relations entre les personnes et les institutions qui contribuent à promouvoir l’image de la Suisse à l’étranger; il réunit les informations nécessaires à l’accomplissement de leurs tâches.
 
-1 Présence Suisse dirige la mise sur pied et le développement d’un réseau de rela-
+<sup>2</sup> Il élabore et met régulièrement à jour des messages qui favorisent la diffusion d’une image réaliste et positive de la Suisse à l’étranger.
 
-tions entre les personnes et les institutions qui contribuent à promouvoir l’image de
-la Suisse à l’étranger et réunit les informations nécessaires à l’accomplissement de
-ses tâches. Elle prend des initiatives et soutient et coordonne les activités de ses
-membres et de ses partenaires.
-2 Elle élabore et met régulièrement à jour des messages qui favorisent la diffusion
+<sup>3</sup> Il collabore étroitement avec les offices fédéraux concernés.
 
-d’une image réaliste et positive de la Suisse à l’étranger.
-3 Elle s’acquitte de ses tâches notamment en collaborant étroitement avec les offices
+<sup>4</sup> Il dirige la représentation officielle de la Suisse aux expositions universelles et aux Jeux olympiques.
 
-fédéraux concernés et avec les représentations à l’étranger du Département fédéral
-des affaires étrangères.
-4 De même, elle est en relation avec les entreprises suisses à l’étranger, avec les as-
+<sup>5</sup> Il peut promouvoir l’image de la Suisse à l’étranger en soutenant financièrement des mesures appropriées.
 
-sociations de Suisses de l’étranger et avec les délégations suisses auprès
-d’organisations internationales.
-5 Elle peut promouvoir l’image de la Suisse à l’étranger en soutenant financièrement
+<sup>6</sup> Il peut confier l’exécution de tâches particulières à des tiers appartenant ou non à l’administration fédérale; il en surveille l’accomplissement.
 
-des mesures appropriées.
-6 Elle peut, sous sa surveillance, confier l’exécution de tâches particulières à des
+<sup>7</sup> Il publie un rapport annuel.
 
-tiers appartenant ou non à l’administration fédérale.
+###### Art. 3[^5] Financement
 
-RO 2000 2585
-1
-RS 101
-2
-FF 1999 8895
+<sup>1</sup> Les tâches visées à l’art. 2 sont financées par le budget annuel du DFAE.
 
-1
+<sup>2</sup> La représentation officielle de la Suisse aux expositions universelles et aux Jeux olympiques au sens de l’art. 2, al. 4, est financée par des contributions extraordinaires de la Confédération.
 
-194.1
-Art. 3
+###### Art. 4 à 6[^6]
 
-Promotion de l’image de la Suisse à l’étranger
+###### Art. 7[^7]
 
-Organes
+###### Art. 8[^8]
 
-Les organes de Présence Suisse sont:
-a.
+###### Art. 9 Dispositions d’exécution
 
-la commission;
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
-b.
+<sup>2 et <sup>3</sup></sup> …[^9]
 
-le bureau.
+###### Art. 10 Abrogation du droit en vigueur
 
-Art. 4
+La loi fédérale du 19 mars 1976 instituant une commission de coordination pour la présence de la Suisse à l’étranger[^10] est abrogée.
 
-Commission
+###### Art. 11 Disposition transitoire
 
-1 La commission est formée de représentants de l’administration fédérale, d’autres
+Le nouveau droit s’applique aux procédures en cours au moment de l’entrée en vigueur de la présente loi.
 
-organismes et de milieux privés, qui contribuent à promouvoir l’image de la Suisse à
-l’étranger.
-2 Elle a le statut d’une commission décisionnelle.
+###### Art. 12 Référendum et entrée en vigueur
 
-Art. 5
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-Bureau
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-1 Le bureau est l’organe exécutif de Présence Suisse.
-2 Il gère les fonds alloués à Présence Suisse en fonction des décisions de la commis-
+Date de l’entrée en vigueur: 15 novembre 2000[^11]
 
-sion.
-Art. 6
-
-Nominations
-
-Sur proposition du Département fédéral des affaires étrangères, le Conseil fédéral
-nomme:
-a.
-
-le président de Présence Suisse;
-
-b.
-
-les membres de la commission et leurs suppléants;
-
-c.
-
-le chef du bureau.
-
-Art. 73
-Art. 8
-
-Rapports
-
-Présence Suisse publie un rapport annuel.
-Art. 9
-
-Dispositions d’exécution
-
-1 Le Conseil fédéral édicte les dispositions d’exécution.
-2 Il règle, dans les limites des dispositions légales, l’organisation de Présence Suisse,
-
-sa position à l’égard des autorités fédérales et des organisations qui, par leurs activités, assurent la présence de la Suisse à l’étranger.
-3 Il fixe les conditions du soutien accordé aux mesures de promotion de l’image de
-
-la Suisse à l’étranger.
-3
-
-2
-
-Abrogé par le ch. I 4 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation d'actes
-législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
-
-194.1
-
-Loi fédérale
-
-Art. 10
-
-Abrogation du droit en vigueur
-
-La loi fédérale du 19 mars 1976 instituant une commission de coordination pour la
-présence de la Suisse à l’étranger4 est abrogée.
-Art. 11
-
-Disposition transitoire
-
-Le nouveau droit s’applique aux procédures en cours au moment de l’entrée en
-vigueur de la présente loi.
-Art. 12
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 15 novembre 20005
-
-4
-5
-
-[RO 1976 2087]
-ACF du 25 oct. 2000 (RO 2000 2587)
-
-3
-
-194.1
-
-4
-
-Promotion de l’image de la Suisse à l’étranger
+[^1]: RS 101
+[^2]: FF 1999 8895
+[^3]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^4]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^5]: Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^6]: Abrogés par le ch. II 2 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^7]: Abrogé par le ch. I 4 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux dispositions de la L sur le TF et de la L sur le TAF (RO 2006 5599; FF 2006 7351).
+[^8]: Abrogé par le ch. II 2 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^9]: Abrogés par le ch. II 2 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^10]: [RO 1976 2087]
+[^11]: ACF du 25 oct. 2000 (RO 2000 2587)
