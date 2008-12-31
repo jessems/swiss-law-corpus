@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordonnance du 15 octobre 2008 sur l'index national de police"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20081205-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’index national de police
 
 361.4
 
-du 15 octobre 2008 (Etat le 5 décembre 2008)
+du 15 octobre 2008 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 17, al. 8, let. a, et 19 de la loi fédérale du 13 juin 2008 sur les systèmes
@@ -123,8 +123,7 @@ l’indication de l’autorité auprès de laquelle des informations supplément
 
 e.
 
-la désignation du système d’information ou du type de système dont les
-informations sont issues.
+la désignation du système d’information ou du type de système dont les informations sont issues.
 
 2 Ne peuvent être saisies dans l’index que les données concernant:
 
@@ -190,9 +189,7 @@ les autorités de justice militaire;
 
 j.
 
-le commandement de la Sécurité militaire pour l’accomplissement de ses
-tâches de police judiciaire et de police de sécurité dans le domaine de
-l’armée;
+le commandement de la Sécurité militaire pour l’accomplissement de ses tâches de police judiciaire et de police de sécurité dans le domaine de l’armée;
 
 k.
 
@@ -278,7 +275,7 @@ Archivage
 1 Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des
 
 données9, la remise de données du système d’information aux Archives fédérales
-selon l'art. 2, al. 2, let. a à c est régie par la loi fédérale du 26 juin 1998 sur
+selon l’art. 2, al. 2, let. a à c est régie par la loi fédérale du 26 juin 1998 sur
 l’archivage10.
 2 La remise aux Archives fédérales de données issues du système d’information au
 
@@ -324,7 +321,7 @@ e.
 pour les inscriptions issues des systèmes d’information de police des cantons
 participants, du droit cantonal applicable.
 
-2 Les personnes dont les données n'ont pas été traitées dans les systèmes-sources
+2 Les personnes dont les données n’ont pas été traitées dans les systèmes-sources
 sont informées en conséquence par fedpol trois ans après réception de leur demande.
 Art. 9
 
@@ -459,7 +456,7 @@ La présente ordonnance entre en vigueur le 5 décembre 2008.
 
 Index national de police
 
-Annexe
+Annexe19
 (art. 5, al. 3)
 
 Autorisations d’accès à l’index national de police
@@ -496,6 +493,21 @@ X
 
 X
 
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
 Identification de
 personnes
 
@@ -510,18 +522,6 @@ compétente
 
 Source des
 informations
-
-Centrale d’engagement
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Centrale d’engagement
 Commissariat I
@@ -589,7 +589,7 @@ compétente
 Source des
 informations
 
-Berne, protection de l'Etat
+Berne, protection de l’Etat
 
 X
 
@@ -624,6 +624,42 @@ X
 X
 
 X
+
+Conseiller à la protection
+des données
+Service juridique
+Bureau de communication en
+matière de blanchiment d’argent
+
+Police judiciaire fédérale
+
+Ministère public de la Confédération
+
+19
+
+Nouvelle teneur selon le ch. 24 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
+7
+
+361.4
+
+Coordination et prestation de service de la police
+
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
 
 CCECI
 
@@ -660,34 +696,6 @@ X
 X
 
 X
-
-Conseiller à la protection
-des données
-
-Police judiciaire fédérale
-
-Ministère public de la Confédération
-
-7
-
-361.4
-
-Coordination et prestation de service de la police
-
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
 
 Antenne Lugano
 
@@ -727,6 +735,552 @@ X
 
 X
 
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+Unité Evaluation de la menace
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Division Sécurité des personnes
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Commissariat Sécurité des
+magistrats et des représentations
+étrangères
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Commissariat Sécurité des visiteurs
+étrangers
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Division Sécurité des bâtiments
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Section Protection des biens
+immobiliers
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Coopération policière internationale
+
+Division Engagement et recherches
+Division Coopération policière
+opérationnelle
+
+Service fédéral de sécurité
+
+8
+
+361.4
+
+Index national de police
+
+Services
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+Domaine de direction Entraide
+judiciaire internationale, unité
+Extraditions
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Domaine de direction Entraide
+judiciaire internationale, unité
+Entraide judiciaire
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Division nationale Systèmes de
+police
+Offices centraux Armes / Explosifs
+et Pyrotechnie
+Domaine Hooliganisme
+
+Office fédéral de la justice
+
+Corps des gardes-frontière, Office central antifraude douanière
+de la Direction générale des douanes et sections antifraude douanière
+des Directions d’arrondissement
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+Section Opérations, cmdt Cgfr
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Centrales d’engagement,
+cmdts régionaux Cgfr
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Planification et engagement,
+cmdts régionaux
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Bureau de liaison / CCPD, Cgfr
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Responsables des applications et
+des processus, cmdt Cgfr
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Office central antifraude douanière,
+DGD
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Sections antifraude douanière,
+Directions d’arrondissement
+des douanes
+
+X
+
+X
+
+X
+
+X
+
+X
+
+9
+
+361.4
+
+Coordination et prestation de service de la police
+
+Autorités de justice militaire
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+Chancelleries tribunaux militaires
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Chancelleries tribunaux militaires
+d’appel
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Chancellerie du Tribunal militaire
+de cassation
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Office de l’auditeur en chef,
+service juridique
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+Coordinateurs d’engagement de la
+centrale de situation et d’engagement (Etat-major Séc. Mil.)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Engagement sof des centrales
+d’engagement (PM Rég)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Of et sof de police judiciaire des
+centrales d’engagement (PM Rég)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Police militaire de la circulation,
+sof des centrales d’engagement
+(PM Rég)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+S spéc PM Séc Mil: Détachement
+de reconnaissance PM et Etat-major
+
+X
+
+X
+
+X
+
+X
+
+X
+
+PM ter
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identification de
+personnes
+
+Date de
+l’inscription
+
+Motif de
+l’inscription
+
+Autorité
+compétente
+
+Source des
+informations
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Sécurité militaire
+
+Etat-major de conduite de l’armée
+
+Protection des informations et des
+objets, Service spéc Contr de séc
+relatif aux personnes
+
+10
+
+361.4
+
+Index national de police
+
+Service d’analyse et de prévention
 Identification de
 personnes
 
@@ -936,491 +1490,6 @@ X
 
 X
 
-Service d’analyse et de prévention
-
-8
-
-361.4
-
-Index national de police
-
-Service fédéral de sécurité
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
-
-Unité Evaluation de la menace
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Division Sécurité des personnes
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Commissariat Sécurité des
-magistrats et des représentations
-étrangères
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Commissariat Sécurité des visiteurs
-étrangers
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Division Sécurité des bâtiments
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Section Protection des biens
-immobiliers
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
-
-Bureau de communication en
-matière de blanchiment d’argent
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Service chargé de l’exploitation
-du système de recherches
-informatisées de police (RIPOL)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Section Recherches/RIPOL
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
-
-Domaine de direction Entraide
-judiciaire internationale, unité
-Extraditions
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Domaine de direction Entraide
-judiciaire internationale, unité
-Entraide judiciaire
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Services
-
-Office fédéral de la justice
-
-9
-
-361.4
-
-Coordination et prestation de service de la police
-
-Corps des gardes-frontière, Office central antifraude douanière
-de la Direction générale des douanes et sections antifraude douanière
-des Directions d’arrondissement
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
-
-Section Opérations, cmdt Cgfr
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Centrales d’engagement,
-cmdts régionaux Cgfr
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Planification et engagement,
-cmdts régionaux
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Bureau de liaison / CCPD, Cgfr
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Responsables des applications et
-des processus, cmdt Cgfr
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Office central antifraude douanière,
-DGD
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sections antifraude douanière,
-Directions d’arrondissement
-des douanes
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
-
-Chancelleries tribunaux militaires
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Chancelleries tribunaux militaires
-d’appel
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Chancellerie du Tribunal militaire
-de cassation
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Office de l’auditeur en chef,
-service juridique
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Autorités de justice militaire
-
-10
-
-361.4
-
-Index national de police
-
-Sécurité militaire
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
-
-Coordinateurs d’engagement de la
-centrale de situation et
-d’engagement
-(Etat-major Séc. Mil.)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Engagement sof des centrales
-d’engagement (PM Rég)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Of et sof de police judiciaire des
-centrales d’engagement (PM Rég)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Police militaire de la circulation,
-sof des centrales d’engagement
-(PM Rég)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-S spéc PM Séc Mil: Détachement
-de reconnaissance PM et Etat-major
-
-X
-
-X
-
-X
-
-X
-
-X
-
-PM ter
-
-X
-
-X
-
-X
-
-X
-
-X
-
 Identification de
 personnes
 
@@ -1445,37 +1514,6 @@ X
 X
 
 X
-
-Identification de
-personnes
-
-Date de
-l’inscription
-
-Motif de
-l’inscription
-
-Autorité
-compétente
-
-Source des
-informations
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Etat-major de conduite de l’armée
-
-Protection des informations et des
-objets, Service spéc Contr de séc
-relatif aux personnes
 
 Fournisseur de prestations informatiques
 

@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20081205-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.4
 
 (Polizeiindex-Verordnung)
-vom 15. Oktober 2008 (Stand am 5. Dezember 2008)
+vom 15. Oktober 2008 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 17 Absatz 8 Buchstabe a und 19 des Bundesgesetzes
@@ -72,10 +72,9 @@ SR 361.2
 1
 
 361.4
+Art. 3
 
 Polizeikoordination und Dienstleistungen
-
-Art. 3
 
 Zweck des Indexes
 
@@ -108,8 +107,7 @@ Grund des Eintrags, wenn eine Person erkennungsdienstlich behandelt worden ist;
 
 d.
 
-die Angabe der Behörde, bei der rechts- und amtshilfeweise um weitere
-Informationen über die Person ersucht werden kann;
+die Angabe der Behörde, bei der rechts- und amtshilfeweise um weitere Informationen über die Person ersucht werden kann;
 
 e.
 
@@ -132,10 +130,9 @@ Art. 5
 
 Zugriffsberechtigungen
 
-1 Zugriff
+1 Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten Ab-
 
-auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten
-Abrufverfahrens haben die folgenden Organisationseinheiten des Bundes:
+rufverfahrens haben die folgenden Organisationseinheiten des Bundes:
 
 2
 
@@ -199,18 +196,16 @@ m
 die Projektleiterin, bzw. der Projektleiter und die Systemadministratoren des
 vom Eidgenössischen Justiz- und Polizeidepartement beauftragten Informatik-Leistungserbringers für den technischen Unterhalt des Systems.
 
-2 Zugriff
+2 Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten Ab-
 
-auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten
-Abrufverfahrens haben ausserdem:
+rufverfahrens haben ausserdem:
 a.
 
 die kantonalen Strafverfolgungsbehörden der mitwirkenden Kantone;
 
 b.
 
-die Informationszentralen und die Ermittler der Polizeikommandos der
-mitwirkenden Kantone.
+die Informationszentralen und die Ermittler der Polizeikommandos der mitwirkenden Kantone.
 
 3 Die Zugriffsberechtigungen auf die Daten sind im Anhang geregelt.
 
@@ -438,7 +433,7 @@ Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
 Polizeiindex-Verordnung
 
-Anhang
+Anhang19
 (Art. 5 Abs. 3)
 
 Zugriffsrechte auf den Nationalen Polizeiindex
@@ -455,7 +450,11 @@ Stab fedpol
 Personenidentifizierung
 
 Datenschutzberater/-in
+Rechtsdienst
+Meldestelle für Geldwäscherei
 
+X
+X
 X
 
 Eintragungsdatum
@@ -463,7 +462,11 @@ Eintragungsdatum
 Eintragungsgrund
 
 X
+X
+X
 
+X
+X
 X
 
 Eintragungsdatum
@@ -476,7 +479,11 @@ Behörde
 Informationsquelle
 
 X
+X
+X
 
+X
+X
 X
 
 Zuständige
@@ -486,18 +493,6 @@ Informationsquelle
 
 Bundeskriminalpolizei
 Personenidentifizierung
-
-Einsatzzentrale
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Einsatzzentrale Kom I
 
@@ -621,6 +616,28 @@ X
 
 X
 
+19
+
+Fassung gemäss Anhang Ziff. 24 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+
+7
+
+361.4
+
+Polizeikoordination und Dienstleistungen
+
+Personenidentifizierung
+
+Eintragungsdatum
+
+Eintragungsgrund
+
+Zuständige
+Behörde
+
+Informationsquelle
+
 Zweigstelle Lausanne
 
 X
@@ -632,12 +649,6 @@ X
 X
 
 X
-
-7
-
-361.4
-
-Polizeikoordination und Dienstleistungen
 
 Zweigstelle Lugano
 
@@ -684,10 +695,10 @@ Behörde
 
 Informationsquelle
 
-Dienst für Analyse und Prävention
+Internationale Polizeikooperation
 Personenidentifizierung
 
-Stab
+Abteilung Einsatz und Fahndung
 
 X
 
@@ -699,7 +710,7 @@ X
 
 X
 
-Terrorismusabwehr
+Abteilung Operative Polizeizusammenarbeit
 
 X
 
@@ -710,185 +721,6 @@ X
 X
 
 X
-
-Extremismus
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Nachrichtendienst
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Nonproliferation
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Abteilung Operationen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Kommissariat OST
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Kommissariat MITTE
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Kommissariat WEST
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Infomanagement und Cybercrime
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sektion Voranalyse
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sektion Open Source Intelligence
-(OSINT)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Kommissariat Signal Intelligence
-(SIGINT)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Abteilung Analyse
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Ausländerdienst
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sektion Zentralstellen
-
-X
-
-X
-
-X
-
-X
-
-X
-
-8
-
-361.4
-
-Polizeiindex-Verordnung
-
-Bundessicherheitsdienst
-Personenidentifizierung
 
 Eintragungsdatum
 
@@ -898,6 +730,9 @@ Zuständige
 Behörde
 
 Informationsquelle
+
+Bundessicherheitsdienst
+Personenidentifizierung
 
 Fachbereich Gefährdungslage
 
@@ -923,9 +758,8 @@ X
 
 X
 
-Kommissariat Sicherheit
-Magistraten und ausländische
-Vertretungen (SMAV)
+Kommissariat Sicherheit Magistraten und ausländische Vertretungen
+(SMAV)
 
 X
 
@@ -982,44 +816,47 @@ Behörde
 
 Informationsquelle
 
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 Dienste
 Personenidentifizierung
 
-Meldestelle für Geldwäscherei
+Abteilung Nationale Polizeisysteme
+Zentralstellen Waffen/Sprengstoff
+und Pyrotechnik
+Fachbereich Hooliganismus
 
-X
+8
 
-X
+361.4
 
-X
+Polizeiindex-Verordnung
 
-X
-
-X
-
-Dienst für die Führung des automatisierten Polizeifahndungssystems (RIPOL)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sektion Fahndungen/RIPOL
-
-X
-
-X
-
-X
-
-X
-
-X
+Bundesamt für Justiz
+Personenidentifizierung
 
 Eintragungsdatum
 
@@ -1029,9 +866,6 @@ Zuständige
 Behörde
 
 Informationsquelle
-
-Bundesamt für Justiz
-Personenidentifizierung
 
 Direktionsbereich Internationale
 Rechtshilfe, Fachbereich Auslieferung
@@ -1059,15 +893,6 @@ X
 
 X
 
-9
-
-361.4
-
-Polizeikoordination und Dienstleistungen
-
-Grenzwachtkorps und die Zollfahndung
-Personenidentifizierung
-
 Eintragungsdatum
 
 Eintragungsgrund
@@ -1076,6 +901,9 @@ Zuständige
 Behörde
 
 Informationsquelle
+
+Grenzwachtkorps und die Zollfahndung
+Personenidentifizierung
 
 Sektion Operationen, Kdo GWK
 
@@ -1222,13 +1050,13 @@ X
 
 X
 
-10
+9
 
 361.4
 
-Polizeiindex-Verordnung
+Polizeikoordination und Dienstleistungen
 
-militärische Sicherheit
+Militärische Sicherheit
 Personenidentifizierung
 
 Eintragungsdatum
@@ -1342,18 +1170,241 @@ Behörde
 
 Informationsquelle
 
-X
-
-X
-
-X
-
-X
-
 Stab Chef der Armee
 Personenidentifizierung
 
 IOS, Fachstelle PSP
+
+X
+
+Dienst für Analyse und Prävention
+Personenidentifizierung
+
+Stab
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Terrorismusabwehr
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Extremismus
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Nachrichtendienst
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Nonproliferation
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Abteilung Operationen
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Kommissariat OST
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Kommissariat MITTE
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Kommissariat WEST
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Infomanagement und Cybercrime
+
+X
+
+X
+
+X
+
+X
+
+X
+
+10
+
+361.4
+
+Polizeiindex-Verordnung
+
+Personenidentifizierung
+
+Eintragungsdatum
+
+Eintragungsgrund
+
+Zuständige
+Behörde
+
+Informationsquelle
+
+Sektion Voranalyse
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Sektion Open Source Intelligence
+(OSINT)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Kommissariat Signal Intelligence
+(SIGINT)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Abteilung Analyse
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ausländerdienst
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Sektion Zentralstellen
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Eintragungsdatum
+
+Eintragungsgrund
+
+Zuständige
+Behörde
+
+Informationsquelle
+
+X
+
+X
+
+X
 
 X
 
