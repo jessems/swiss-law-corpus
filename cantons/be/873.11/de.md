@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.11"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/101487/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19774"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ beschliesst:
 I. Gebäudeversicherung des Kantons Bern
 Art. 1
 Rechtsstellung
-Die «Gebäudeversicherung des Kantons Bern», im nachfolgenden Gebäudeversicherung genannt, ist eine
-selbständige juristische Person des öffentlichen Rechts mit Sitz in Bern.
+Die «Gebäudeversicherung des Kantons Bern», im nachfolgenden Gebäudeversicherung genannt, ist
+eine selbständige juristische Person des öffentlichen Rechts mit Sitz in Bern.
 Art. 2
 Organisation
 1 Unter der Aufsicht des Regierungsrates stehen der Gebäudeversicherung als Organe vor:
@@ -54,8 +54,8 @@ Art. 7
 Erlöschen der Versicherungspflicht und Versicherung
 Versicherungspflicht und Versicherung für ein Gebäude erlöschen mit dessen Abbruch oder nach einem
 Totalschaden, selbst wenn das Gebäude wiederaufgebaut wird.
-III. Versicherungswerte
 
+III. Versicherungswerte
 Art. 8
 Versicherungswerte
 1 Die Gebäude sind zum Neuwert versichert; die Artikel 26 Absatz 2 und Artikel 30 bleiben vorbehalten.
@@ -70,8 +70,8 @@ Ermittlung der Versicherungswerte
 Versicherungswerte zu ermitteln sind.
 Art. 10
 Anpassung der Versicherungswerte
-Ändern die Baukosten um mehr als 5 Prozent, so passt die Gebäudeversicherung die Versicherungswerte,
-soweit erforderlich, dem neuen Stand der Baukosten an.
+Ändern die Baukosten um mehr als 5 Prozent, so passt die Gebäudeversicherung die
+Versicherungswerte, soweit erforderlich, dem neuen Stand der Baukosten an.
 IV. Finanzierung
 Art. 11
 Grundsätze
@@ -109,10 +109,10 @@ Gebäudeversicherung die ihr entgangenen Prämien und Prämienzuschläge nach.
 der Eigentümer der Gebäudeversicherung die Änderung schriftlich mitgeteilt hat.
 Art. 15
 Verjährung der Prämien
-Der Gebäudeversicherung entgangene oder von ihr zu Unrecht bezogene Prämien und Prämienzuschläge
 
-können höchstens für das laufende und die vorangegangenen fünf Jahre nach- oder zurückgefordert
-werden.
+Der Gebäudeversicherung entgangene oder von ihr zu Unrecht bezogene Prämien und
+Prämienzuschläge können höchstens für das laufende und die vorangegangenen fünf Jahre nach- oder
+zurückgefordert werden.
 Art. 16
 Prämien bei Ausschluss und Nichtaufnahme
 1 Der teilweise Ausschluss von der Versicherung oder die teilweise Nichtaufnahme des Gebäudes in die
@@ -144,8 +144,8 @@ Der Erwerber eines Gebäudes haftet der Gebäudeversicherung für die noch ausst
 Prämienzuschläge.
 Art. 21
 Rückversicherung
-Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen oder sich an einem Pool oder an
-Rückversicherungsinstitutionen beteiligen.
+Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen oder sich an einem Pool oder
+an Rückversicherungsinstitutionen beteiligen.
 Art. 22
 Reservefonds
 Die Gebäudeversicherung hat einen ihren Verpflichtungen entsprechenden Reservefonds zu unterhalten.
@@ -155,20 +155,14 @@ Art. 23
 Feuerversicherung
 1 Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
 
-1.
-2.
-3.
-4.
-
-Feuer, Rauch oder Hitze;
-Blitzschlag;
-Explosion;
-Meteore.
+1. Feuer, Rauch oder Hitze;
+2. Blitzschlag;
+3. Explosion;
+4. Meteore.
 
 2 Nicht vergütet werden Schäden, die durch Abnützung oder ordentliche Erfüllung des Zweckes eines
 
 Gebäudes oder Gebäudeteiles entstanden sind.
-
 3 Schäden an Gebäuden, die durch herabstürzende Luftfahrzeuge oder Luftfracht verursacht worden sind,
 
 hat die Gebäudeversicherung nur zu vergüten, wenn nicht ein Dritter hiefür ersatzpflichtig ist.
@@ -176,18 +170,11 @@ Art. 24
 Elementarschadenversicherung
 1 Die Gebäude sind versichert gegen Schäden, die entstanden sind durch:
 
-1.
-2.
-3.
-4.
-5.
-
-Sturmwind;
-Hagel;
-Hochwasser und Überschwemmung;
-Lawinen, Schneedruck und -rutsch;
-Steinschlag, Erdrutsch.
-
+1. Sturmwind;
+2. Hagel;
+3. Hochwasser und Überschwemmung;
+4. Lawinen, Schneedruck und -rutsch;
+5. Steinschlag, Erdrutsch.
 2 Keine Elementarschäden und nicht zu vergüten sind Schäden:
 
 1. die nicht auf eine Einwirkung von aussergewöhnlicher Heftigkeit oder die auf fortgesetztes
@@ -222,14 +209,14 @@ Ermittlung der Versicherungswerte zu berücksichtigen sind.
 Art. 29
 Sonderfälle
 a Zeitwert, vereinbarte Versicherungssummen
-1 Für Gebäude, die zum Zeitwert versichert sind, beschränkt sich die Entschädigung bei Wiederherstellung
+1 Für Gebäude, die zum Zeitwert versichert sind, beschränkt sich die Entschädigung bei
 
-auf den Zeitwert.
+Wiederherstellung auf den Zeitwert.
+
 2 Bei Gebäuden, für die eine andere Versicherungssumme vereinbart worden ist, beschränkt sich die
 
 Entschädigung bei Totalschaden auf die vereinbarte Versicherungssumme.
 Art. 30
-
 b Abbruchobjekte
 1 Bei Gebäuden, die zum Abbruch bestimmt oder wegen Zerfalls nicht mehr benützbar sind, beschränkt
 
@@ -279,11 +266,11 @@ Art. 36
 Verwirkung
 Entschädigungsansprüche, die nicht innert zwei Jahren nach dem Schadenereignis geltend gemacht
 werden, sind verwirkt.
+
 VI. Verfahren im Schadenfall
 Art. 37
 Schadenmeldung
 Der Eintritt eines Schadens ist unverzüglich zu melden.
-
 Art. 38
 Rettungspflicht
 1 Der Eigentümer ist verpflichtet, nach Eintritt eines Schadenereignisses für die Minderung des Schadens
@@ -335,12 +322,12 @@ Art. 43
 Ausschluss und Nichtaufnahme
 Die Gebäudeversicherung kann Gebäude, die einer besonders grossen Feuer-, Hitze-, Rauch- oder
 Explosionsgefahr oder einer besonders starken Gefährdung durch ein Elementarereignis ausgesetzt sind,
+
 ganz oder für einzelne Gefahren von der Versicherung ausschliessen oder die Aufnahme in die
 Versicherung verweigern, solange die Gefährdung besteht.
 IX. Rechte der Grundpfandgläubiger
 Art. 44
 Rechte der Grundpfandgläubiger
-
 1 Gegenüber Grundpfandgläubigern, deren Pfandrecht im Grundbuch eingetragen ist und die nachweisen,
 
 dass ihre Forderungen aus dem Vermögen des Eigentümers nicht gedeckt sind, haftet die
@@ -364,50 +351,31 @@ An die Schadenverhütung und die Schadenbekämpfung können die Gebäudeversiche
 privaten Versicherungsgesellschaften, die im Kanton Fahrnis gegen Feuerschaden versichern, zu
 jährlichen Beiträgen herangezogen werden.
 XI. Rechtspflege
-Art. 47 [Fassung vom 17. 9. 1992]
-Rekurskommission [Fassung vom 17. 9. 1992]
-1 Gegen ermittelte Versicherungswerte und Schadenschätzungen können die Eigentümer und die
+Art. 47
+... [Aufgehoben am 10. 4. 2008]
+Art. 48
+1 Gegen Verfügungen der Gebäudeversicherung kann bei der Volkswirtschaftsdirektion Beschwerde
 
-Gebäudeversicherung innert 30 Tagen Beschwerde erheben.
-2 Über die Beschwerde hat eine Rekurskommission zu befinden; die Kommission besteht aus einem vom
+geführt werden. [Fassung vom 10. 4. 2008]
+2 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 
-Eigentümer bezeichneten und einem von der Gebäudeversicherung bezeichneten Vertreter sowie einem
-vom Regierungsrat bestimmten Obmann.
-3 Die Rekurskommission kann die Beschwerde abweisen, wenn der Eigentümer ohne Zustimmung der
-
-Gebäudeversicherung oder des Obmannes der Rekurskommission vor Abschluss des
-Beschwerdeverfahrens am Gebäude Veränderungen vorgenommen hat. Artikel 41 Ziffer 2 bleibt
-vorbehalten.
-4 Für das Verfahren vor der Rekurskommission gelten die Bestimmungen des Gesetzes über die
-
-Verwaltungsrechtspflege [BSG 155.21] sinngemäss.
-5 Gegen Entscheide der Rekurskommission kann beim Verwaltungsgericht Beschwerde nach den
-
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] erhoben werden.
-Art. 48 [Fassung vom 17. 9. 1992]
-Direktion [Fassung vom 17. 9. 1992]
-1 Gegen andere Verfügungen der Gebäudeversicherung kann bei der Volkswirtschaftsdirektion
-
-Verwaltungsbeschwerde erhoben werden.
-2 Im übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes über die
-
-Verwaltungsrechtspflege [BSG 155.21] .
+[Fassung vom 10. 4. 2008]
 3 Die Zuständigkeit der Zivilgerichte zur Beurteilung von Streitigkeiten im Sinne von Artikel 42 dieses
 
-Gesetzes bleibt vorbehalten. [Entspricht dem bisherigen Absatz 2]
+Gesetzes bleibt vorbehalten.
 XII. Schluss- und Übergangsbestimmungen
 Art. 49
 Verbesserung der Versicherungsdeckung und -leistungen
 Die Gebäudeversicherung kann mit Zustimmung des Grossen Rates einem Konkordat oder einem Pool
 beitreten oder andere geeignete Massnahmen ergreifen, die es ermöglichen, die Versicherungsdeckung
-gemäss Artikel 23-25 oder die Leistungen gemäss Artikel 26-32 zu verbessern.
-
+gemäss Artikel 23–25 oder die Leistungen gemäss Artikel 26–32 zu verbessern.
 Art. 50
 Mitwirkung des Staates und der Gemeinden
 Der Staat und die Einwohnergemeinden können zur Mitwirkung beim Vollzug dieses Gesetzes
 herangezogen werden.
 Art. 51
 Strafkompetenzen zugunsten der Gemeinden
+
 Der Grosse Rat bezeichnet die Fälle, wo die in den Ausführungsbestimmungen zu diesem Gesetz
 vorgesehenen Strafen durch die zuständige Gemeindebehörde nach den Bestimmungen über das
 Busseneröffnungsverfahren in den Gemeinden ausgesprochen werden können.
@@ -421,17 +389,20 @@ dem sie entstanden sind.
 Neuschätzung weiter; sie sind auch massgebend für die Bestimmung des Neuwertes.
 Art. 53
 Ausführungsdekret
-Der Grosse Rat erlässt in einem Dekret [BSG 873.111] die Ausführungsbestimmungen zu den Artikeln 1, 2,
-3, 4, 5, 6, 8, 13, 22, 23, 26, 27, 30, 37, 39, 40, 43, 44, 46, 50, 51 und 54 dieses Gesetzes.
+Der Grosse Rat erlässt in einem Dekret [BSG 873.111] die Ausführungsbestimmungen zu den Artikeln 1,
+2, 3, 4, 5, 6, 8, 13, 22, 23, 26, 27, 30, 37, 39, 40, 43, 44, 46, 50, 51 und 54 dieses Gesetzes.
 Art. 54
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz in Kraft [1. 1. 1972] tritt. Mit dem
 Inkrafttreten werden das Gesetz über die kantonale Versicherung der Gebäude gegen Feuersgefahr vom
 1. März 1914 und folgende Beschlüsse des Grossen Rates aufgehoben:
--
+–
 
 vom 19. März 1918 betreffend die Ausrichtung von Zulagen zu den gesetzlichen
 Brandentschädigungen und
+
+–
+
 vom 18. November 1946 über die Anordnung einer Gesamtrevision der Schätzungen der
 Gebäude und die prozentuale Erhöhung der Versicherungssummen.
 
@@ -441,5 +412,9 @@ Der Präsident: Cattin
 Der Staatsschreiber i. V.: Kehrli
 Anhang
 Änderungen
-17. 9. 1992 D GS 1992/332, in Kraft am 15. 12. 1992
-20. 1. 1994 G Feuerschutz- und Wehrdienstgesetz, BAG 94-68 (Art. 52), in Kraft am 1. 1. 1995
+17.9.1992 D
+GS 1992/332, in Kraft am 15. 12. 1992
+20.1.1994 G
+Feuerschutz- und Wehrdienstgesetz, BAG 94–68 (Art. 52), in Kraft am 1. 1. 1995
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009

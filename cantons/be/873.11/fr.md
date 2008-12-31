@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.11"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "fr"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/101487/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19774"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ exécutif:
 3. l'organe de contrôle.
 2 Le Conseil-exécutif nomme le conseil d'administration; il approuve en outre les dispositions d'exécution
 
-relatives aux articles 9, 2 e alinéa, 12, 1 er alinéa, 13, 3 e alinéa, et 33 de la loi, ainsi que le règlement de
+relatives aux articles 9, 2e alinéa, 12, 1er alinéa, 13, 3e alinéa, et 33 de la loi, ainsi que le règlement de
 service de l'assurance immobilière.
 II. Obligation d'assurance
 Art. 3
@@ -54,13 +54,13 @@ L'assurance débute au moment où la demande d'assurance a été remise à l'off
 poste.
 Art. 7
 Extinction de l'obligation d'assurance et de l'assurance
-L'obligation d'assurance et l'assurance d'un bâtiment prennent fin avec sa démolition ou après un
 
+L'obligation d'assurance et l'assurance d'un bâtiment prennent fin avec sa démolition ou après un
 dommage total, même lorsque le bâtiment est reconstruit.
 III. Valeurs d'assurance
 Art. 8
 Valeurs d'assurance
-1 Les bâtiments sont assurés à la valeur à neuf; les articles 26, 2 e alinéa, et 30 sont réservés.
+1 Les bâtiments sont assurés à la valeur à neuf; les articles 26, 2e alinéa, et 30 sont réservés.
 2 Pour de justes motifs, l'assurance immobilière peut assurer un bâtiment à sa valeur aux prix du jour ou
 
 convenir avec le propriétaire d'une autre somme d'assurance.
@@ -83,7 +83,9 @@ Principes
 immobilière.
 Art. 12
 Primes
-1 L'assurance immobilière répartit les bâtiments en classes et fixe pour chacune d'elles le taux des primes.
+1 L'assurance immobilière répartit les bâtiments en classes et fixe pour chacune d'elles le taux des
+
+primes.
 2 Les primes doivent être fixées de telle manière que les recettes suffisent à couvrir les dommages, à
 
 entretenir un fonds de réserve approprié et à verser des subsides convenables pour la prévention des
@@ -109,8 +111,8 @@ après coup les primes et suppléments de primes qui lui ont échappé.
 3 En cas de diminution des risques, les primes et suppléments de primes seront rectifiés à partir du
 
 moment où le propriétaire a annoncé la modification par écrit à l'assurance immobilière.
-Art. 15
 
+Art. 15
 Prescription des primes
 Les primes et suppléments de primes qui ont échappé à l'assurance immobilière ou qu'elle a perçus à tort
 peuvent être réclamés au plus pour l'année en cours et pour les cinq années antérieures.
@@ -119,9 +121,9 @@ Primes en cas d'exclusion et de refus d'admission
 1 L'exclusion partielle de l'assurance ou le refus partiel d'admettre le bâtiment à l'assurance ne dispense
 
 pas le propriétaire d'acquitter les primes et suppléments de primes.
-2 En cas d'exclusion totale ou de refus total d'admission, les primes et suppléments de primes doivent être
+2 En cas d'exclusion totale ou de refus total d'admission, les primes et suppléments de primes doivent
 
-acquittés encore pendant deux ans.
+être acquittés encore pendant deux ans.
 Art. 17
 Prime partielle
 1 Si l'assurance ne court que pendant une partie de l'année, les primes et suppléments de primes ne
@@ -131,12 +133,12 @@ doivent être acquittés que pour cette période. Les mois commencés sont compt
 
 Art. 18
 Mainlevée d'opposition
-Les bordereaux de primes sont assimilés à un jugement exécutoire au sens de l'article 80 de la loi fédérale
-du 11 avril 1889 sur la poursuite pour dettes et la faillite [RS 281.1] .
+Les bordereaux de primes sont assimilés à un jugement exécutoire au sens de l'article 80 de la loi
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite [RS 281.1].
 Art. 19
 Droit de gage légal
 Les montants des primes font l'objet d'un droit de gage légal au sens de l'article 109, chiffre 3, de la loi
-bernoise d'introduction au Code civil suisse [RSB 211.1] .
+bernoise d'introduction au Code civil suisse [RSB 211.1].
 Art. 20
 Responsabilité pour les primes en cas de mutation
 L'acquéreur d'un bâtiment répond envers l'assurance immobilière des primes et suppléments de primes
@@ -154,20 +156,14 @@ Art. 23
 Assurance contre l'incendie
 1 Les bâtiments sont assurés contre les dommages dus:
 
-1.
-2.
-3.
-4.
+1. au feu, à la fumée ou à la chaleur;
+2. à la foudre;
+3. à l'explosion;
 
-au feu, à la fumée ou à la chaleur;
-à la foudre;
-à l'explosion;
-aux météores.
-
+4. aux météores.
 2 Ne sont pas couverts les dommages dus à l'usure ou à l'utilisation normale d'un bâtiment ou d'une partie
 
 de bâtiment.
-
 3 Les dommages causés à des bâtiments par la chute d'aéronefs ou de leur fret ne sont couverts par
 
 l'assurance immobilière que lorsque aucun tiers n'est tenu de les réparer.
@@ -175,18 +171,11 @@ Art. 24
 Assurance des dommages dus aux éléments
 1 Les bâtiments sont assurés contre les dommages ayant pour cause:
 
-1.
-2.
-3.
-4.
-5.
-
-l'ouragan;
-la grêle;
-les hautes eaux et l'inondation;
-les avalanches, le poids et le glissement de la neige;
-les chutes de pierres, les glissements de terrains.
-
+1. l'ouragan;
+2. la grêle;
+3. les hautes eaux et l'inondation;
+4. les avalanches, le poids et le glissement de la neige;
+5. les chutes de pierres, les glissements de terrains.
 2 Ne sont pas des dommages dus aux éléments et ne sont pas couverts:
 
 1. les dommages qui ne sont pas dus à une action d'une violence extraordinaire ou qui résultent
@@ -222,6 +211,7 @@ considération pour établir les valeurs d'assurance.
 Art. 29
 Cas spéciaux
 a Valeur aux prix du jour, sommes d'assurance convenues
+
 1 Pour les bâtiments assurés à la valeur aux prix du jour, l'indemnité de reconstruction est limitée à cette
 
 valeur.
@@ -229,11 +219,10 @@ valeur.
 
 limite, en cas de dommage total, à la somme d'assurance convenue.
 Art. 30
-
 b Objets voués à la démolition
-1 Pour les bâtiments destinés à être démolis ou que leur état de délabrement rend inutilisables, l'indemnité
+1 Pour les bâtiments destinés à être démolis ou que leur état de délabrement rend inutilisables,
 
-se limite à la valeur de démolition, même si ces bâtiments sont reconstruits.
+l'indemnité se limite à la valeur de démolition, même si ces bâtiments sont reconstruits.
 2 En cas de dommages partiels à de tels objets, l'assurance immobilière rembourse les frais d'une
 
 réparation de fortune, à condition qu'elle soit indiquée, mais au maximum la valeur de démolition.
@@ -265,9 +254,9 @@ une partie du dommage. Elle fixe le montant de cette participation.
 Art. 34
 Perte ou réduction de l'indemnité
 1 Le propriétaire qui a provoqué le sinistre intentionnellement perd tout droit à une indemnité.
-2 Si le propriétaire a provoqué le dommage par une grave négligence, l'assurance immobilière peut réduire
+2 Si le propriétaire a provoqué le dommage par une grave négligence, l'assurance immobilière peut
 
-l'indemnité dans une proportion correspondant au degré de la faute.
+réduire l'indemnité dans une proportion correspondant au degré de la faute.
 Art. 35
 Intérêt
 L'assurance immobilière décide si et dans quelle mesure les indemnités d'assurance portent intérêt.
@@ -275,12 +264,12 @@ Art. 36
 Péremption
 Les droits à des indemnités qui ne sont pas exercés dans les deux années qui suivent le sinistre sont
 périmés.
+
 VI. Marche à suivre en cas de sinistre
 Art. 37
 Déclaration du sinistre
 Tout sinistre doit être déclaré immédiatement.
 Art. 38
-
 Obligation de sauvetage
 1 Le propriétaire sinistré est tenu de faire son possible pour restreindre le dommage.
 2 S'il y manque, l'assurance immobilière peut réduire l'indemnité du montant dont elle eût été diminuée s'il
@@ -298,7 +287,7 @@ Etablissement de la cause du dommage
 Art. 40
 Evaluation du dommage
 1 L'assurance immobilière évalue le dommage à ses frais.
-2 L'article 9, 1 er alinéa, est applicable par analogie.
+2 L'article 9, 1er alinéa, est applicable par analogie.
 
 Art. 41
 Motifs de rejet
@@ -313,7 +302,7 @@ Recours
 1 Si un tiers est responsable du dommage, les droits du propriétaire à des dommages-intérêts passent à
 
 l'assurance immobilière dans la mesure où elle verse une indemnité. L'assurance immobilière a un droit de
-recours contre le responsable conformément aux dispositions du Code des obligations [RS 220] .
+recours contre le responsable conformément aux dispositions du Code des obligations [RS 220].
 2 Le propriétaire répond de tout acte par lequel il porte atteinte à ce droit de l'assurance immobilière.
 3 L'assurance immobilière est assimilée à un lésé au sens du Code de procédure pénale [RSB 321.1] .
 
@@ -325,6 +314,7 @@ immeubles particulièrement exposés à l'incendie, aux déprédations de la cha
 l'explosion, ou gravement menacés par les éléments. Elle peut aussi refuser d'admettre ces immeubles à
 l'assurance.
 IX. Droits des créanciers ayant un droit de gage sur l'immeuble
+
 Art. 44
 Droits en faveur des créanciers ayant un droit de gage sur l'immeuble
 1 Même lorsque le propriétaire perd son droit à l'indemnité, l'assurance immobilière répond, en cas de
@@ -335,7 +325,6 @@ propriétaire.
 2 Le propriétaire est tenu de restituer à l'assurance immobilière les prestations qu'elle a faites aux
 
 créanciers ayant un droit de gage sur l'immeuble conformément au premier alinéa.
-
 3 En cas d'exclusion totale d'un bâtiment ou de refus total d'admission à l'assurance, les droits des
 
 créanciers ayant un droit de gage sur l'immeuble demeurent garantis pendant deux ans.
@@ -350,32 +339,15 @@ L'assurance immobilière et les compagnies d'assurance privées qui assurent le 
 dans le canton peuvent être astreintes à verser des subsides annuels à la prévention des sinistres et à la
 lutte contre ceux-ci.
 XI. Voies de droit
-Art. 47 [Teneur du 17. 9. 1992]
-Commission de recours [Teneur du 17. 9. 1992]
-1 Le propriétaire et l'assurance immobilière peuvent former un recours dans les 30 jours contre les valeurs
-
-d'assurance établies et l'évaluation du dommage.
-2 Une commission de recours composée d'un membre désigné par le propriétaire, d'un membre désigné
-
-par l'assurance immobilière et d'un président nommé par le Conseil-exécutif connaît du recours.
-3 La commission de recours peut rejeter le recours lorsque, sans l'autorisation de l'assurance immobilière
-
-ou du président de la commission de recours, le propriétaire effectue des modifications au bâtiment avant
-la fin de la procédure de recours. L'article 41, 2 e alinéa est réservé.
-4 Les dispositions de la loi sur la procédure et la juridiction administratives s'appliquent par analogie à la
-
-procédure devant la commission de recours.
-5 Un recours contre les décisions de la commission de recours peut être formé devant le Tribunal
-
-administratif selon les dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21] .
+Art. 47
+... [Abrogé le 10. 4. 2008]
 Art. 48
-Direction [Teneur du 17. 9. 1992]
-1 Les autres décisions rendues par l'assurance immobilière sont susceptibles de recours administratif à la
+1 Les décisions rendues par l’assurance immobilière sont susceptibles de recours devant la Direction de
 
-Direction de l'économie publique. [Teneur du 17. 9. 1992]
-2 Pour le reste, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction
+l’économie publique. [Teneur du 10. 4. 2008]
+2 Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
 
-administratives [RSB 155.21] . [Teneur du 17. 9. 1992]
+est applicable. [Teneur du 10. 4. 2008]
 3 La compétence du juge civil pour statuer sur les litiges au sens de l'article 42 de la présente loi est
 
 réservée. [Ancien alinéa 2]
@@ -391,10 +363,10 @@ L'Etat et les communes peuvent être appelés à concourir à l'exécution de la
 Art. 51
 Compétences pénales des communes
 Le Grand Conseil désigne les cas dans lesquels les peines prévues par les dispositions d'exécution de la
-
 présente loi peuvent être prononcées par l'autorité communale compétente, en vertu des dispositions du
 décret concernant le pouvoir répressif des communes.
 Art. 52
+
 Droit applicable
 1 Les obligations de l'assurance immobilière et des propriétaires se règlent d'après le droit sous le régime
 
@@ -404,17 +376,20 @@ duquel elles ont pris naissance.
 estimation; elles font également règle pour établir la valeur à neuf.
 Art. 53
 Décret d'exécution
-Le Grand Conseil édicte dans un décret [RSB 873.111] les dispositions d'exécution se rapportant aux
+Le Grand Conseil édicte dans un décret [RSB 873.111]les dispositions d'exécution se rapportant aux
 articles 1, 2, 3, 4, 5, 6, 8, 13, 22, 23, 26, 27, 30, 37, 39, 40, 43, 44, 46, 50, 51 et 54 de cette loi.
 Art. 54
 Entrée en vigueur
-Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1972] de la présente loi. A cette date seront
-abrogés la loi sur l'assurance cantonale des bâtiments contre l'incendie du 1 er mars 1914 et les arrêtés du
+Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1972]de la présente loi. A cette date seront
+abrogés la loi sur l'assurance cantonale des bâtiments contre l'incendie du 1er mars 1914 et les arrêtés du
 Grand Conseil suivants:
--
+–
 
 Arrêté du Grand Conseil concernant l'allocation d'indemnités supplémentaires pour bâtiments
 incendiés, du 19 mars 1918;
+
+–
+
 Arrêté du Grand Conseil portant révision générale des estimations de bâtiments et relèvement
 des sommes assurées, du 18 novembre 1946.
 
@@ -423,7 +398,13 @@ Au nom du Grand Conseil,
 le président: Cattin
 le chancelier e. r.: Kehrli
 Appendice
+6.6.1971 L
+BL 1971/182; en vigueur dès le 1. 1. 1972
 Modifications
-17. 9. 1992 D BL 1992/346; en vigueur dès le 15. 12. 1992
-20. 1. 1994 L ROB 94-68; L sur la protection contre le feu et les services de défense (art. 52); en vigueur
-dès le 1. 1. 1995
+17.9.1992 D
+BL 1992/346; en vigueur dès le 15. 12. 1992
+20.1.1994 L
+ROB 94–68; L sur la protection contre le feu et les services de défense (art. 52); en vigueur dès le 1. 1.
+1995
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
