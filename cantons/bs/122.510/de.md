@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "122.510"
 title: "Verordnung zum Gesetz über die Integration der Migrationsbevölkerung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20181/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4643"
 format: "pdf"
 ---
@@ -29,8 +29,9 @@ c) sich mit den hiesigen gesellschaftlichen Verhältnissen und Lebensbedingungen
 und kulturellen Leben der Gesellschaft teilnehmen zu können.
 Organisation und Zuständigkeiten
 (§ 8 Integrationsgesetz i. V. m. § 34ff. OG)
-§ 2. «Integration Basel» ist die kantonale Integrationsstelle und Teil
-des Sicherheitsdepartements. Zu den Aufgaben von «Integration Basel» gehören die Koordination im Bereich der Ausländerpolitik, die Erarbeitung der dafür nötigen Planungs- und Entscheidungsgrundlagen
+§ 2.2) «Integration Basel» ist die kantonale Integrationsstelle und Teil
+des Präsidialdepartements. Zu den Aufgaben von «Integration Basel»
+gehören die Koordination im Bereich der Ausländerpolitik, die Erarbeitung der dafür nötigen Planungs- und Entscheidungsgrundlagen
 sowie die Erbringung der damit verbundenen Öffentlichkeitsarbeit.
 Sie ist Ansprechstelle im Sinne von § 8 Abs. 3 Integrationsgesetz.
 2
@@ -44,21 +45,26 @@ sowie die Koordination durch das zuständige Departement aller integrationsrelev
 und für fortlaufende Optimierung. Die Vertreterinnen und Vertreter
 der Departemente werden von der jeweiligen Departementsvorsteherin beziehungsweise vom jeweiligen Departementsvorsteher in das INI
 delegiert.
-4
-Stellen Mitarbeitende der kantonalen und kommunalen Verwaltung
-Integrationsdefizite bei Migrantinnen und Migranten fest, so melden
-sie diese dem Migrationsamt im Sicherheitsdepartement.
+
 1)
+2)
 
 SG 122.500.
+§ 2 Abs. 1 und 4 geändert durch § 3 Ziff. 2 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 122.510
 
 Aufenthalt und Niederlassung
 
+4
+
+Stellen Mitarbeitende der kantonalen und kommunalen Verwaltung
+Integrationsdefizite bei Migrantinnen und Migranten fest, so melden
+sie diese dem Migrationsamt im Justiz- und Sicherheitsdepartement.
 Schulung der kantonalen Mitarbeitenden (§ 4 Abs. 5 Integrationsgesetz)
 § 3. Der Zentrale Personaldienst sorgt in Zusammenarbeit mit «Integration Basel» für die Aus- und Weiterbildung der Mitarbeitenden der
 kantonalen Verwaltung im Umgang mit Migrantinnen und Migranten
@@ -84,12 +90,6 @@ Kursanbietenden, Kurse sowie Zertifikate sicher, welche die in § 7
 Abs. 2 Integrationsverordnung genannten Ziele erfüllen.
 2
 Das Erziehungsdepartement überprüft die Qualität der in Abs. 1 genannten Sprach- und Integrationskurse.
-Integrationsvereinbarung (§ 5 Integrationsgesetz)
-§ 7. Das Sicherheitsdepartement kann mit Migrantinnen oder Migranten, namentlich bei der Erteilung oder Verlängerung einer Aufenthaltsbewilligung, eine Integrationsvereinbarung abschliessen, falls die
-Migrantin oder der Migrant
-a) nicht in der Lage ist, für sich oder ihre bzw. seine Angehörige selbständig in den Angelegenheiten des täglichen Lebens zu handeln,
-b) Integrationsdefizite aufweist oder
-c) spezifischer Fördermassnahmen bedarf.
 
 2
 
@@ -97,8 +97,15 @@ Integrationsverordnung
 
 122.510
 
+Integrationsvereinbarung (§ 5 Integrationsgesetz)
+§ 7.3) Das Justiz- und Sicherheitsdepartement kann mit Migrantinnen
+oder Migranten, namentlich bei der Erteilung oder Verlängerung einer
+Aufenthaltsbewilligung, eine Integrationsvereinbarung abschliessen,
+falls die Migrantin oder der Migrant
+a) nicht in der Lage ist, für sich oder ihre bzw. seine Angehörige selbständig in den Angelegenheiten des täglichen Lebens zu handeln,
+b) Integrationsdefizite aufweist oder
+c) spezifischer Fördermassnahmen bedarf.
 2
-
 Die in der Integrationsvereinbarung festzuhaltenden Einzelheiten
 können umfassen:
 a) den Erwerb von Kenntnissen der deutschen Sprache: Alphabetisierung, Niveau A1, A2 oder B1 gemäss Europäischem Referenzrahmen; nachzuweisen durch Vorlegen einer Bestätigung eines
@@ -122,6 +129,18 @@ von der Partnerin beziehungsweise vom Partner mit zu unterzeichnen.
 Gleichstellung (§ 4 Abs. 2 Integrationsgesetz)
 § 8. Bei der Umsetzung des Integrationsgesetzes sorgen die involvierten Behörden für die tatsächliche Gleichstellung von Frauen und
 Männern und für die Behebung von Gleichstellungsdefiziten mit angemessenen Massnahmen.
+
+3)
+
+§ 7 Abs. 1 geändert durch § 3 Ziff. 2 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+3
+1. 1. 2009 81
+
+122.510
+
+Aufenthalt und Niederlassung
+
 Datenschutz (§ 3 Abs. 4 Integrationsgesetz)
 § 9. Meldungen nach § 2 Abs. 4 Integrationsverordnung erfolgen
 unter Wahrung der datenschutzrechtlichen Bestimmungen.
@@ -129,5 +148,4 @@ Schlussbestimmung
 § 10. Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar
 2008 wirksam.
 
-3
-1. 1. 2008 78
+4
