@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2008-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20080515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20080515-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 15. Mai 2008)
+vom 14. Juni 2002 (Stand am 1. Januar 2009)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -59,8 +59,8 @@ SR 784.10
 2
 SR 784.101.2
 3
-Fassung des zweiten Lemma gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS
-2008 1907).
+Fassung des zweiten Lemma gemäss Ziff. I der V des BAKOM vom 28. April 2008
+(AS 2008 1907).
 4
 Fassung gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 5
@@ -216,11 +216,14 @@ Identifikationsnummer
 
 1 Für die Identifikationsnummer der verantwortlichen Konformitätsbewertungsstelle
 
-für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen
-(Anhang III FAV), sofern die wesentlichen Funktestreihen von der Stelle gewählt
-worden sind, für das Verfahren Konstruktionsunterlagen (Anhang IV FAV) und für
-das Verfahren umfassende Qualitätssicherung (Anhang V FAV) wird folgende
-Darstellung benutzt:
+für das Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen (Anhang III FAV), sofern die wesentlichen Funktestreihen von der Stelle gewählt worden sind, für das Verfahren Konstruktionsunterlagen (Anhang IV FAV) und für das
+Verfahren umfassende Qualitätssicherung (Anhang V FAV) wird folgende Darstellung benutzt:
+
+9
+10
+11
+12
+
 a.
 
 für das Bundesamt:
@@ -230,14 +233,6 @@ b.
 
 für die anderen Konformitätsbewertungsstellen:
 SAS-aaaa X
-
-2 In den in Absatz 1 aufgeführten Darstellungen haben die Ziffern und Buchstaben
-
-folgende Bedeutung:
-9
-10
-11
-12
 
 Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
 Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
@@ -251,6 +246,9 @@ Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
 
 Fernmeldeverkehr
 
+2 In den in Absatz 1 aufgeführten Darstellungen haben die Ziffern und Buchstaben
+
+folgende Bedeutung:
 a.
 
 SAS-aaaa: die durch die schweizerische Akkreditierungsstelle zugeteilte
@@ -305,9 +303,6 @@ Händler gegen Quittung.
 sowie Adresse und Unterschrift der Person enthalten, welcher die Fernmeldeanlagen
 abgegeben wurden; gegebenenfalls ist auch die Nummer der vorgewiesenen Konzession in die Quittung einzutragen. Die Quittung muss nicht unterzeichnet werden,
 wenn die Anlagen per Post zugestellt werden.
-4 Wer eine der in den Absätzen 1 und 2 erwähnten Fernmeldeanlagen abgibt, muss
-
-die Quittung zwei Jahre aufbewahren.
 
 13
 14
@@ -321,6 +316,9 @@ Fernmeldeanlagen - V des BAKOM
 
 784.101.21
 
+4 Wer eine der in den Absätzen 1 und 2 erwähnten Fernmeldeanlagen abgibt, muss
+
+die Quittung zwei Jahre aufbewahren.
 5 Wer Anlagen nach Artikel 6 Absatz 4 FAV abgibt, muss die Belege zur Inver-
 
 kehrbringung, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.15
@@ -329,8 +327,7 @@ Art. 6a16
 Inbetriebnahme und Betreiben von gebrauchten Fernmeldeanlagen
 
 Gebrauchte Fernmeldeanlagen, für welche die anwendbaren technischen Normen
-wesentlich geändert haben (Art. 20a FAV), sowie die Vorschriften über ihre
-Inbetriebnahme und ihr Betreiben sind im Anhang 3 aufgeführt.
+wesentlich geändert haben (Art. 20a FAV), sowie die Vorschriften über ihre Inbetriebnahme und ihr Betreiben sind im Anhang 3 aufgeführt.
 Art. 7
 
 Regelung bei Änderung der technischen Normen
@@ -363,37 +360,39 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 199717
 über Fernmeldeanlagen wird aufgehoben.
+
+15
+16
+17
+
+Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
+gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
+[AS 1998 485, 2000 1077 3017, 2001 968 2881]
+
+5
+
+784.101.21
 Art. 9a18
+
+Fernmeldeverkehr
 
 Übergangsbestimmung zur Änderung vom 28. April 2008
 
 Fernmeldeanlagen, deren Verpackung kein Konformitätskennzeichen, gegebenenfalls keine Identifikationsnummer und keine Identifikation der Anlageklasse (Art. 3
 Abs. 2 Bst. a Ziff. 2) tragen, können noch bis 30. April 2009 angeboten und in
 Verkehr gebracht werden.
-
-15
-16
-17
-18
-
-Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
-gemäss Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
-Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007 (AS 2007 1001).
-[AS 1998 485, 2000 1077 3017, 2001 968 2881]
-Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
-
-5
-
-784.101.21
 Art. 10
-
-Fernmeldeverkehr
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
+18
+
 6
+
+Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
 
 Fernmeldeanlagen - V des BAKOM
 
@@ -482,7 +481,7 @@ Fernmeldeverkehr
 Anhang 222
 (Art. 1 Abs. 2)
 
-Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV
+Vorgeschriebene Schnittstellen gemäss Artikel 3 Absatz 1 FAV23
 Nr.
 
 Titel der technischen Anforderung
@@ -519,10 +518,6 @@ RIR1006
 RIR1007
 RIR1008
 RIR1009
-RIR1010
-RIR1011
-RIR1012
-RIR1013
 
 Technische Schnittstellenanforderungen: Basisdokument
 Flugfunk
@@ -554,76 +549,95 @@ Drahtlose Anwendungen im Gesundheitswesen
 Modell-Fernsteuerungen
 Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
-Breitband-Datenübertragungssysteme
-Hochfrequenz-Identifikationsanlagen (RFID)
-Strassentransport- und Verkehrstelematik
-Drahtlose Audioanlagen
 
+4
+4
+4
+4
+6
+6
+5
+9
+5
 3
+4
 3
-3
-3
+6
 5
 5
 4
+3
+4
+3
+5
+6
+6
+5
+4
+7
+6
+5
+3
+7
 8
-4
-2
-3
-2
-5
-4
-4
-3
-2
-3
-2
-4
-5
-5
-4
-3
-6
-5
-4
-2
-6
-7
-4
-6
-4
-7
 
 22
+23
 
 8
 
-Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 28. April 2008 (AS 2008 1907).
+Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6471).
+Die vorgeschriebene Schnittstellen können beim Bundesamt für Kommunikation,
+Zukunftstrasse 44, Postfach, 2501 Biel, oder unter der Adresse www.bakom.ch,
+«Das BAKOM», «Rechtliche Grundlagen», «Vollzugspraxis», «Geräte & Anlagen»,
+«Technische Schnittstellenanforderungen (RIR)» bezogen werden.
 
 Fernmeldeanlagen - V des BAKOM
+
+784.101.21
 
 Nr.
 
 Titel der technischen Anforderung
 
-RIR1021 Fernsteuerung, Fernmessung und Datenübertragung mit höheren
-Leistungen
-RIR1022 Biotelemetrie-Anwendungen
-RIR1023 Ultra-Breitband-Anwendungen (UWB)
-RIR1101 Amateurfunkanlagen
-RIR1102 CB-Funkanlagen
-RIR1108 Funkortung (zivil)
-
-784.101.21
-
 Ausgabe
 
-4
-2
-2
+RIR1010
+RIR1011
+RIR1012
+RIR1013
+RIR1021
+
+Breitband-Datenübertragungssysteme
+Hochfrequenz-Identifikationsanlagen (RFID)
+Strassentransport- und Verkehrstelematik
+Drahtlose Audioanlagen
+Fernsteuerung, Fernmessung und Datenübertragung mit höheren
+Leistungen
+Biotelemetrie-Anwendungen
+Ultra-Breitband-Anwendungen (UWB)
+Amateurfunkanlagen
+CB-Funkanlagen
+Funkortung (zivil)
+
 5
-2
-2
+7
+5
+8
+5
+
+RIR1022
+RIR1023
+RIR1101
+RIR1102
+RIR1108
+
+3
+3
+6
+3
+3
 
 9
 
@@ -631,7 +645,7 @@ Ausgabe
 
 Fernmeldeverkehr
 
-Anhang 323
+Anhang 324
 (Art. 6a)
 
 Inbetriebnahme und Betreiben von gebrauchten
@@ -646,7 +660,7 @@ Unter Vorbehalt einer entsprechenden
 Konzession ist das Betreiben spätestens
 am 31. Dezember 2007 einzustellen.
 
-23
+24
 
 10
 
@@ -655,7 +669,7 @@ Eingefügt durch Ziff. II der V des BAKOM vom 9. März 2007 (AS 2007 1001).
 Fernmeldeanlagen - V des BAKOM
 
 784.101.21
-Anhang 424
+Anhang 425
 (Art. 3a)
 
 Konformitätskennzeichen nach Artikel 21 Absatz 1 Buchstabe e
@@ -675,12 +689,12 @@ Grösse die abgebildeten Proportionen beibehalten.
 Ausländische Konformitätskennzeichen
 
 Das folgende Konformitätskennzeichen wird in Anhang VII der Richtlinie 99/5/EG
-des Europäischen Parlaments und des Rates vom 9. März 199925 über Funkanlagen
+des Europäischen Parlaments und des Rates vom 9. März 199926 über Funkanlagen
 und Telekommunikationsendeinrichtungen und die gegenseitige Anerkennung ihrer
 Konformität festgelegt. Die Abbildung dient nur der Information.
 
-24
 25
+26
 
 Eingefügt durch Ziff. II Abs. 2 der V des BAKOM vom 28. April 2008 (AS 2008 1907).
 ABl. L 91 vom 7.4.1999, S. 27. Der Text der Richtlinie kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
