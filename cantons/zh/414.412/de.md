@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2008-02-18"
-source: "https://zh.odat.ch/cc/414.412-060.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/414.412-064.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,7 +24,7 @@ Das Reglement regelt das Zulassungsverfahren an die Pädagogische Hochschule Zü
 
 ###### § 2[^4] Aufnahmekommission
 
-Für Aufgaben im Zusammenhang mit dem Aufnahmeverfahren setzt die Schulleitung eine Aufnahmekommission ein. Die Aufgaben und die Zusammensetzung der Kommission werden in einer Richtlinie festgehalten.
+Für Aufgaben im Zusammenhang mit dem Aufnahmeverfahren setzt die Hochschulleitung eine Aufnahmekommission ein. Die Aufgaben und die Zusammensetzung der Kommission werden in einer Richtlinie festgehalten.
 
 # II. Zulassung
 
@@ -45,19 +45,19 @@ Kandidatinnen und Kandidaten, die keinen eidgenössisch anerkannten Maturitätsa
 
 ###### § 5 Deutschkenntnisse
 
-Fremdsprachige Bewerberinnen und Bewerber, die auf Grund ihrer Vorbildung ohne Prüfungen zuzulassen sind, haben ausreichende Deutschkenntnisse nachzuweisen. Die Aufnahmekommission entscheidet im Einzelfall über die Zulassung. Sie kann eine Deutschprüfung anordnen.
+Fremdsprachige Bewerberinnen und Bewerber, die aufgrund ihrer Vorbildung ohne Prüfungen zuzulassen sind, haben ausreichende Deutschkenntnisse nachzuweisen. Die Aufnahmekommission entscheidet im Einzelfall über die Zulassung. Sie kann eine Deutschprüfung anordnen.
 
 ###### § 6 Leumund
 
 Zur Abklärung des Leumunds und der Vertrauenswürdigkeit ist ein Auszug aus dem Strafregister einzureichen. Die Prorektorin oder der Prorektor Ausbildung kann weitere Abklärungen anordnen und insbesondere Einsicht in Strafurteile verlangen.
 
-###### § 7[^4] Gesundheitliche und persönliche Eignung
+###### § 7[^5] Gesundheitliche und persönliche Eignung
 
 <sup>1</sup> Zur Abklärung der gesundheitlichen Eignung ist ein ärztliches Zeugnis zuhanden der Vertrauensärztin oder des Vertrauensarztes der Pädagogischen Hochschule einzureichen. Die Vertrauensärztin oder der Vertrauensarzt ist von der ärztlichen Schweigepflicht zu entbinden und meldet der Aufnahmekommission Bedenken über die gesundheitliche Eignung. Diese ordnet weitere Abklärungen an wie insbesondere die Begutachtung durch eine spezialisierte Fachperson.
 
-<sup>2</sup> Bestehen Zweifel an der persönlichen oder gesundheitlichen Eignung, kann die Aufnahmekommission Antrag auf Nichtaufnahme an die Prorektorin oder den Prorektor Ausbildung zuhanden der Schulleitung stellen.[^2]
+<sup>2</sup> Bestehen Zweifel an der persönlichen oder gesundheitlichen Eignung, kann die Aufnahmekommission Antrag auf Nichtaufnahme an die Prorektorin oder den Prorektor Ausbildung zuhanden der Hochschulleitung stellen.[^4]
 
-###### § 7a[^5] Zulassung zum Aufnahmeverfahren
+###### § 7a[^6] Zulassung zum Aufnahmeverfahren
 
 <sup>1</sup> Personen ohne eidgenössisch anerkannte gymnasiale Maturität oder anerkannten Vorbildungsausweis gemäss § 4 werden zum Aufnahmeverfahren an die PHZH zugelassen, wenn sie eine der folgenden Voraussetzungen erfüllen:
 
@@ -73,13 +73,13 @@ Zur Abklärung des Leumunds und der Vertrauenswürdigkeit ist ein Auszug aus dem
 
 ###### § 8[^2] Festlegung der Prüfungsfächer
 
-<sup>1</sup> Für Bewerberinnen und Bewerber mit einem Abschluss einer anerkannten dreijährigen Fachmittelschule oder Diplommittelschule, einer Fachmaturität oder einer Berufsmaturität setzt die Ressortleitung Aufnahmeverfahren die Prüfungsfächer auf Grund eines von der Aufnahmekommission standardisierten Verfahrens fest.
+<sup>1</sup> Für Bewerberinnen und Bewerber mit einem Abschluss einer anerkannten dreijährigen Fachmittelschule oder Diplommittelschule, einer Fachmaturität oder einer Berufsmaturität setzt die Ressortleitung Aufnahmeverfahren die Prüfungsfächer aufgrund eines von der Aufnahmekommission standardisierten Verfahrens fest.
 
 <sup>2</sup> Für die übrigen Bewerberinnen und Bewerber wird individuell abgeklärt, in welchen Fächern eine Prüfung abzulegen ist. Den Entscheid, in welchen Fächern eine Prüfung abzulegen ist, fällt die Aufnahmekommission.
 
 ###### § 9 Organisation und Durchführung der Aufnahmeprüfung
 
-Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahren zuständig. Es bestimmt die Examinatorinnen und Examinatoren sowie Expertinnen und Experten. Die Prüfungsgebühr richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^6].
+Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahren zuständig. Es bestimmt die Examinatorinnen und Examinatoren sowie Expertinnen und Experten. Die Prüfungsgebühr richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^7].
 
 ###### § 10[^2] Anforderungen
 
@@ -116,9 +116,19 @@ Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahr
 
 Überfachliche Kompetenzen: In einem Assessment-Verfahren werden in den Dimensionen Selbstkompetenz, Sozialkompetenz und Lernen verschiedene Verhaltensmerkmale geprüft.
 
-###### § 12[^7] Umfang der Aufnahmeprüfungen
+*Umfang der Aufnahmeprüfungen*
 
-<sup>1</sup> Deutsch: 4 Stunden schriftlich und 20 Minuten mündlich Mathematik: 3 Stunden schriftlich und 20 Minuten mündlich Naturwissenschaften: 2 Stunden schriftlich oder 30 Minuten mündlich\* Fremdsprache: 2 Stunden schriftlich und 20 Minuten mündlich Geschichte/Geografie: 2 Stunden schriftlich oder 30 Minuten mündlich\* Übrige Fächer: Gemäss publizierten Prüfungsmodalitäten \* Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den entsprechenden Fächern schriftlich oder mündlich geprüft wird.
+| § 12.<sup>[^8]</sup> <sup>1</sup>Deutsch: | 4 Stunden schriftlich und 20 Minuten mündlich |
+|---|---|
+| Mathematik: | 3 Stunden schriftlich und 20 Minuten mündlich |
+| Naturwissenschaften: | 2 Stunden schriftlich oder 30 Minuten mündlich\* |
+| Fremdsprache: | 2 Stunden schriftlich und 20 Minuten mündlich |
+| Geschichte/Geografie: | 2 Stunden schriftlich oder 30 Minuten mündlich\* |
+| Übrige Fächer: | Gemäss publizierten Prüfungsmodalitäten |
+
+\*
+
+Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den entsprechenden Fächern schriftlich oder mündlich geprüft wird.
 
 <sup>2</sup> Das Assessment für die überfachlichen Kompetenzen dauert höchstens einen ganzen Tag.
 
@@ -162,21 +172,21 @@ Die Aufnahmeprüfung gilt während zweier Jahre als Nachweis für das Erfüllen 
 
 ## C. Besondere Voraussetzungen
 
-###### § 19[^8]
+###### § 19[^9]
 
-###### § 20 Weiterbildungs- und andere Lehrveranstaltungen
+###### § 20 Weiterbildung und Lehrveranstaltungen
 
-<sup>1</sup> Zur Zulassung zu Weiterbildungsveranstaltungen, die auf einer Grundausbildung als Lehrkraft aufbauen, sind grundsätzlich dieselben Voraussetzungen zu erfüllen wie für die entsprechende Grundausbildung. Die Schulleitung kann hinsichtlich der allgemeinen Voraussetzungen Ausnahmen vorsehen.
+<sup>1</sup> Zur Zulassung zu Weiterbildungsveranstaltungen, die auf einer Grundausbildung als Lehrkraft aufbauen, sind grundsätzlich dieselben Voraussetzungen zu erfüllen wie für die entsprechende Grundausbildung. Die Hochschulleitung kann hinsichtlich der allgemeinen Voraussetzungen Ausnahmen vorsehen.[^4]
 
 <sup>2</sup> Es wird grundsätzlich davon ausgegangen, dass bei mehrjähriger Bewährung im Schuldienst die persönlichen Voraussetzungen für die Zulassung erfüllt sind. Auf Anordnung des zuständigen Prorektorats kann eine Eignungsklärung eingeleitet werden.
 
-<sup>3</sup> Die Zulassungsvoraussetzungen zu anderen Veranstaltungen werden von der Schulleitung auf Grund der Anforderungen der jeweiligen Veranstaltung festgelegt.
+<sup>3</sup> Die Zulassungsvoraussetzungen zu anderen Veranstaltungen werden von der Hochschulleitung aufgrund der Anforderungen der jeweiligen Veranstaltung festgelegt.[^4]
 
 # III. Anmeldeverfahren
 
 ###### § 21[^2] Anmeldung
 
-Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Einzelheiten fest und veröffentlicht diese im Studienführer sowie auf der Homepage der PHZH. Eine verspätete Anmeldung kann nur unter Nachweis wichtiger Gründe erfolgen. Als solche gelten insbesondere Krankheit und Unfall. Für die Anmeldung zum Aufnahmeverfahren ist eine Anmeldegebühr zu entrichten. Diese richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^6].
+Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Einzelheiten fest und veröffentlicht diese im Studienführer sowie auf der Homepage der PHZH. Eine verspätete Anmeldung kann nur unter Nachweis wichtiger Gründe erfolgen. Als solche gelten insbesondere Krankheit und Unfall. Für die Anmeldung zum Aufnahmeverfahren ist eine Anmeldegebühr zu entrichten. Diese richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^7].
 
 ###### § 22[^2] Unterlagen
 
@@ -208,7 +218,7 @@ Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge ist nicht gestatt
 
 <sup>1</sup> Die Bewerberinnen und Bewerber werden mit der Immatrikulation an der PHZH zum Studium zugelassen und erlangen die Berechtigung, Leistungen der PHZH in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn die Zulassungsvoraussetzungen erfüllt sind und die Semestergebühr bezahlt ist.[^2]
 
-<sup>2</sup> Sind die persönlichen Voraussetzungen gemäss § 8 Abs. 2 PHG[^3] nicht erfüllt, gewährt die Schulleitung der Bewerberin oder dem Bewerber vor der Antragstellung an den Schulrat das rechtliche Gehör.
+<sup>2</sup> Sind die persönlichen Voraussetzungen gemäss § 8 Abs. 2 PHG[^3] nicht erfüllt, gewährt die Hochschulleitung der Bewerberin oder dem Bewerber das rechtliche Gehör.[^4]
 
 <sup>3</sup> Studierende, die an einer schweizerischen Pädagogischen Hochschule infolge Nichtbestehens von Prüfungen endgültig vom Weiterstudium in ihrem gewählten Studiengang ausgeschlossen wurden, werden nicht mehr zum Studium in diesem Studiengang zugelassen.
 
@@ -248,17 +258,16 @@ Die Studierenden sind verpflichtet, die Immatrikulation semesterweise zu bestät
 
 Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen der PHZH in Anspruch zu nehmen.
 
-###### § 33[^2] Gründe
+###### § 33[^4] Gründe
 
 Die Streichung der Immatrikulation wird bewirkt durch:
 
 - a. schriftliche Austrittserklärung des oder der Studierenden.
-- b. Entscheid des Schulrats:
+- b. Entscheid der Hochschulleitung:
   - 1. bei schwerwiegendem Verstoss gegen die Disziplinarordnung,
-  - 2. bei Dahinfallen der persönlichen Zulassungsvoraussetzungen.
-- c. Entscheid der Schulleitung:
-  - 1. bei definitivem Ausschluss infolge ungenügender Leistungen oder mangelnder Eignung,
-  - 2. bei Nichtbezahlung der Semestergebühren trotz Mahnung.
+  - 2. bei Dahinfallen der persönlichen Zulassungsvoraussetzungen,
+  - 3. bei definitivem Ausschluss infolge ungenügender Leistungen oder mangelnder Eignung,
+  - 4. bei Nichtbezahlung der Semestergebühren trotz Mahnung.
 
 # V. Gaststudierende sowie Hörerinnen und Hörer
 
@@ -282,13 +291,14 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 
 <sup>1</sup> Dieses Reglement tritt auf den 1. Januar 2005 in Kraft und ersetzt das Reglement vom 9. September 2002.
 
-<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^8]
+<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^9]
 
 [^1]: OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am 3. Februar 2005.
 [^2]: Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
 [^3]: LS 414.41.
-[^4]: Fassung gemäss B vom 22. Mai 2006 (OS 62, 54). In Kraft seit 23. Oktober 2006.
-[^5]: Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
-[^6]: LS 414.20.
-[^7]: Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar 2008.
-[^8]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+[^4]: Fassung gemäss B vom 1. Dezember 2008 (OS 64, 69). In Kraft seit 1. Januar 2009.
+[^5]: Fassung gemäss B vom 22. Mai 2006 (OS 62, 54). In Kraft seit 23. Oktober 2006.
+[^6]: Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+[^7]: LS 414.20.
+[^8]: Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar 2008.
+[^9]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
