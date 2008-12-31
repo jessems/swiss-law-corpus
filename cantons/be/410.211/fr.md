@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/118809/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -158,9 +158,9 @@ Recours [Teneur du 17. 9. 1992]
 
 de dix jours.
 2 ... [Abrogé le 17. 9. 1992]
-3 Le Conseil synodal transmet les recours accompagnés d'un rapport au Synode qui statue
+3 Le Conseil synodal transmet les recours accompagnés d'un rapport au Synode qui statue en dernière
 
-définitivement.
+instance cantonale [Teneur du 29. 10. 2008] .
 Art. 16
 Validation des résultats d'élection
 Le Synode constate (valide) impérativement et définitivement les résultats apurés des élections en se
@@ -660,3 +660,6 @@ paroisses autonomes, Heimberg et Steffisburg (art. 5); en vigueur dès le 1. 7. 
 BL 1992/346; en vigueur dès le 15. 12. 1992
 10.11.1993 O
 BL 1993/714; en vigueur dès le 1. 1. 1994
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
