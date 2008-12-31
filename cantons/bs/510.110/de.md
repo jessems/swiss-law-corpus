@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/180665/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/180666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "pdf"
 ---
@@ -14,21 +14,20 @@ Polizeiverordnung
 510.110
 
 Verordnung betreffend die Kantonspolizei
-des Kantons Basel-Stadt (Polizeiverordnung, PolV)
+des Kantons Basel-Stadt (Polizeiverordnung, PolV)1)
 Vom 3. Juni 1997
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 63
 Abs. 4, 67 Abs. 2, 71 Abs. 4 und 72 Abs. 1 des Gesetzes betreffend die
 Kantonspolizei des Kantons Basel-Stadt (Polizeigesetz, PolG) vom
-13. November 19961), beschliesst:
+13. November 19962), beschliesst:
 
 i. organisation und dienstrecht
 Zivilpersonal mit polizeilichen Befugnissen
 § 1. Die Mitarbeiterinnen und Mitarbeiter des Sozialdienstes der
 Kantonspolizei sind befugt, im Rahmen des fürsorgerischen Freiheitsentzuges (§ 38 PolG) die notwendigen Massnahmen selbständig anzuordnen und durchzuführen.
 2
-Die mit der Rheinpolizei, der Fischereiaufsicht sowie der Jagd- und
-Tierpolizei betrauten Personen sind befugt, die nötigen Anordnungen
-zu treffen und entsprechende Kontrollen durchzuführen.
+Die mit der Rheinpolizei sowie der Jagd- und Tierpolizei betrauten
+Personen sind befugt, die nötigen Anordnungen zu treffen und entsprechende Kontrollen durchzuführen.
 Aufnahmebedingungen
 § 2. Über die nötige Beziehungsnähe zu unserem Gemeinwesen verfügt, wer mit den schweizerischen Lebensgewohnheiten, Sitten und
 Gebräuchen sowie mit Sprache und Recht vertraut ist und eine innere
@@ -48,10 +47,14 @@ Für Pikettdienstleistende können weitere Auflagen festgelegt werden.
 
 1)
 
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 51 (wirksam seit 1. 1. 2009, publiziert am
+18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 18 Abs. 1 Ziff. 3 Lemma 1
+und 4 sowie Abs. 3).
+2)
 SG 510.100.
 
 1
-1. 1. 2007 75
+1. 1. 2009 81
 
 510.110
 
@@ -122,14 +125,14 @@ Publikation
 § 13. Kann die berechtigte Person nicht erreicht werden, wird die Abholungsaufforderung mit Androhung der Verwertungsfolge im Kantonsblatt publiziert.
 
 3
-1. 1. 2007 75
+1. 1. 2009 81
 
 510.110
 
 Polizei
 
 Kaution
-§ 13a.2) Die Kantonspolizei kann, gestützt auf § 2 Abs. 1 Ziff. 4 PolG,
+§ 13a.3) Die Kantonspolizei kann, gestützt auf § 2 Abs. 1 Ziff. 4 PolG,
 zur Sicherung der Bezahlung von Bussen und Verfahrenskosten Kautionen zuhanden des Gerichts erheben, wenn die betroffene Person
 keinen Wohnsitz in der Schweiz hat.
 
@@ -158,7 +161,7 @@ hohem Gefährdungsgrad haben Priorität;
 4. ein Alarmdispositiv erarbeitet wird, das den polizeitaktischen Gegebenheiten Rechnung trägt;
 5. vor der Inbetriebnahme ein vierwöchiger, störungsfreier Probebetrieb durchgeführt wird;
 
-2)
+3)
 
 4
 
@@ -187,18 +190,14 @@ Häufung von Fehlalarmen kann die Bewilligung entzogen oder der Gebührenansatz 
 Die Gebühren sind in § 18 (Gebühren) aufgeführt.
 
 iv. kostenersatz
-Gebühren und Aufwendungsersatz3)
-§ 18.3) Die Kantonspolizei erhebt in der Regel die folgenden polizeilichen Gebühren:
+Gebühren und Aufwendungsersatz4)
+§ 18.4) Die Kantonspolizei erhebt in der Regel die folgenden polizeilichen Gebühren:
 1. Abgabe von Adressen von Inhaberinnen oder Inhabern polizeilicher Bewilligungen: Fr. 1.– pro Adresse, mindestens aber Fr. 30.–;
 2. Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
-3. – Bewilligungen für Filmvorführungen ausserhalb der ständigen
-Kinos: Fr. 30.– bis 400.–, je nach Aufwand;
-– Tagesmiete von Messeständen, Messetischen und sonstigem
+3. – Tagesmiete von Messeständen, Messetischen und sonstigem
 Messematerial: Fr. 30.– bis 400.–, je nach Aufwand;
 – Abschuss-, Schiess-, Spreng- und Feuerwerkbewilligungen (§ 93
 ÜStG): Fr. 30.– bis 400.–, je nach Aufwand;
-– Höhenfeuerbewilligungen (§ 94 ÜStG): Fr. 30.– bis 400.–, je
-nach Aufwand;
 – Lautsprecherbewilligungen (§ 32 ÜStG): Fr. 30.– bis 400.–, je
 nach Aufwand;
 – Bewilligungen zum Halten wilder Tiere (§ 87 ÜStG): Fr. 30.– bis
@@ -208,7 +207,7 @@ Abs. 5 PolG): Fr. 300.– bis 500.–, je nach Aufwand;
 – Abklärung der Handlungsfähigkeit und des Leumunds (§ 63
 Abs. 1 PolG): pro Person Fr. 20.–;
 
-3)
+4)
 
 § 18: Titel, Einleitungssatz, Abs. 1 Ziff. 7 und Abs. 3 in der Fassung des RRB
 vom 3. 8. 1999 (wirksam seit 8. 8. 1999); Abs. 1 Ziff. 2 in der Fassung des RRB
@@ -217,7 +216,7 @@ vom 20. 11. 2001) in der Fassung des RRB vom 22. 11. 2005 (wirksam seit 4. 12.
 2005).
 
 5
-1. 1. 2007 75
+1. 1. 2009 81
 
 510.110
 
@@ -274,7 +273,8 @@ Polizeiverordnung
 Der Regierungsrat kann bei der Festsetzung der Kosten für die allgemeinen staatlichen Dienstleistungen ausnahmsweise von den Ansätzen
 gemäss Abs. 1 Ziff. 7 lit. a und lit. b hiervor abweichen und über Gesuche um Ermässigung oder Erlass entscheiden. Dieser Entscheid steht
 der Departementsvorsteherin oder dem Departementsvorsteher zu,
-sofern ausserhalb des Sicherheitsdepartements3a) keine oder nur geringe Kosten anfallen.
+sofern ausserhalb des Justiz- und Sicherheitsdepartements keine oder
+nur geringe Kosten anfallen.
 
 v. schlussbestimmungen
 Aufhebung bisherigen Rechts
@@ -288,14 +288,11 @@ Schliessgeschäften vom 2. Dezember 1949;
 4. Verordnung betreffend die Privatdetektive vom 9. Januar 1962.
 Wirksamkeit
 § 20. Diese Verordnung ist zu publizieren; sie wird auf den 1. Juli 1997
-wirksam.4)
+wirksam.5)
 
-3a)
+5)
 
-§ 18 Ziff. 8 Abs. 3: Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
-RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
-4)
 § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
 
 7
-1. 1. 2007 75
+1. 1. 2009 81
