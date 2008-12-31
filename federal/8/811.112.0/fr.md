@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l'exercice des professions médicales universitaires (Ordonnance sur les professions médicales, OPMéd)"
 short: "OPMéd"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20070901-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les diplômes, la formation universitaire,
 la formation postgrade et l’exercice des professions
 médicales universitaires
-du 27 juin 2007 (Etat le 1er septembre 2007)
+du 27 juin 2007 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2 et 3, 18, al. 3, 25, al. 2, 33, al. 3, 35, al. 1, 36, al. 3, 39, 47, al. 1,
@@ -43,8 +43,7 @@ par l’Office fédéral de la santé publique (OFSP).
 4 En cas de perte du diplôme ou de modification de l’état civil, il n’est pas délivré de
 
 nouveau diplôme. Un duplicata ou un fac-similé peut être demandé au secrétariat de
-la Commission des professions médicales, section «formation universitaire». Le
-duplicata ou le fac-similé sont signés par le directeur de l’OFSP.
+la Commission des professions médicales (MEBEKO), section «formation universitaire». Le duplicata ou le fac-similé sont signés par le directeur de l’OFSP.
 Art. 2
 
 Titres postgrades fédéraux
@@ -134,33 +133,111 @@ de l’AELE, la MEBEKO peut également demander à l’organe étranger compéte
 une attestation prouvant qu’il s’agit d’un diplôme ou d’un titre postgrade conforme à
 ceux qui sont mentionnés dans les directives correspondantes de l’UE selon
 l’annexe 4.
-Art. 5
+Art. 53
 
 Banque de données de la MEBEKO
 
-1 La MEBEKO enregistre dans une banque de données les données pertinentes
+1 La MEBEKO saisit dans une banque de données les informations importantes
 
-concernant la surveillance des examens fédéraux, les diplômes fédéraux et reconnus,
-les titres postgrades fédéraux et reconnus, et les attestations d’équivalence.
-2 Le DFI édicte des dispositions de détails sur les données à enregistrer dans la
+relatives aux diplômes fédéraux, aux diplômes étrangers reconnus, aux titres postgrades reconnus et aux certificats d’équivalence.
 
-banque de donné.
+3
 
 2
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 nov. 2008 concernant les examens LPMéd, en vigueur depuis le 1er janv. 2009 (RS 811.113.3).
 
 Diplômes, formation universitaire, formation postgrade
 et exercice des professions médicales universitaires
 
-Art. 6
-
 811.112.0
+
+2 Le secrétariat de la section «formation universitaire» de la MEBEKO enregistre
+
+des données personnelles relatives aux diplômes fédéraux, aux diplômes étrangers
+reconnus ou aux certificats d’équivalence afférents selon l’art. 36, al. 3, LPMéd:
+a.
+
+nom et prénom(s), nom de jeune fille;
+
+b.
+
+date de naissance et sexe;
+
+c.
+
+langue de correspondance;
+
+d.
+
+lieu(x) d’origine et nationalité(s);
+
+e.
+
+numéro AVS;
+
+f.
+
+numéro d’identification pour les personnes relevant des professions médicales (GLN4);
+
+g.
+
+adresse, numéro de téléphone et adresse électronique;
+
+h.
+
+diplôme fédéral, date et lieu d’établissement du diplôme;
+
+i.
+
+diplôme étranger reconnu conformément à l’art. 15, al. 1, LPMéd, date
+d’établissement du diplôme, lieu et pays où le diplôme a été délivré, date de
+la reconnaissance du diplôme par la commission des professions médicales;
+
+j.
+
+certificat d’équivalence pour les diplômes conformément à l’art. 36, al. 3,
+LPMéd, date d’établissement, lieu et pays où le diplôme a été délivré, date à
+laquelle la commission des professions médicales a délivré le certificat
+d’équivalence.
+
+3 Le secrétariat de la section «formation postgrade» de la MEBEKO enregistre des
+
+données personnelles relatives aux titres postgrades fédéraux et aux titres postgrades
+étrangers reconnus ainsi qu’aux certificats d’équivalence afférents visés à l’art. 36,
+al. 3, LPMéd:
+a.
+
+titre postgrade étranger reconnu conformément à l’art. 21, al. 1, LPMéd, date
+d’établissement du titre, lieu et pays où le titre a été délivré, date de la
+reconnaissance du titre par la commission des professions médicales;
+
+b.
+
+certificat d’équivalence pour les titres postgrades selon l’art. 36, al. 3,
+LPMéd, date d’établissement, lieu et pays où le titre postgrade a été délivré,
+date à laquelle la commission des professions médicales a délivré le certificat d’équivalence.
+
+4 Les données visées aux al. 1 et 2 sont mises à la disposition du DFI, gratuitement
+
+et au fur et à mesure, aux fins de l’administration du registre des professions médicales universitaires selon les art. 51 à 54 LPMéd.
+Art. 6
 
 Attestations de conformité aux directives
 
 Sur demande du titulaire d’un diplôme fédéral ou d’un titre postgrade fédéral la
 MEBEKO confirme le cas échéant sous la forme d’une attestation, que le document
 est conforme aux directives européennes.
+4
+
+GLN est l’abréviation de «Global Location Number».
+
+3
+
+811.112.0
 Art. 7
+
+Professions sanitaires
 
 Contrôle périodique des filières d’études de chiropratique reconnues
 
@@ -169,7 +246,7 @@ Contrôle périodique des filières d’études de chiropratique reconnues
 l’accréditation des filières d’études de chiropratique reconnues sont conformes aux
 exigences de qualité prévues par la LPMéd. Pour ce faire, il compare les standards
 internationaux aux standards que l’organe d’accréditation et d’assurance qualité,
-visé à l’art. 7, al. 2, let. a, de la loi du 8 octobre 1999 sur l’aide aux universités3, a
+visé à l’art. 7, al. 2, let. a, de la loi du 8 octobre 1999 sur l’aide aux universités5, a
 élaborés conformément à la loi.
 2 Le contrôle a lieu tous les sept ans au moins.
 
@@ -195,7 +272,7 @@ des professions médicales universitaires.
 notamment sa composition, son organisation et sa procédure de décision.
 4 Les coûts d’exploitation du Conseil suisse d’accréditation sont financés par la
 
-Confédération jusqu’à l’entrée en vigueur de la loi fédérale sur l'aide aux hautes
+Confédération jusqu’à l’entrée en vigueur de la loi fédérale sur l’aide aux hautes
 écoles et la coordination dans le domaine des hautes écoles .
 5 Le DFI édicte des dispositions d’exécution relatives aux principes et à la procédure
 
@@ -207,15 +284,9 @@ Institution d’accréditation internationalement reconnue
 On entend par institution d’accréditation internationalement reconnue au sens de
 l’art. 48, al. 1, LPMéd une agence d’accréditation répondant aux critères suivants:
 
-3
+5
 
-RS 414.20
-
-3
-
-811.112.0
-
-Professions sanitaires
+4
 
 a.
 
@@ -236,7 +307,14 @@ d.
 elle doit disposer des connaissances sur les professions médicales fédérales
 et le système des hautes écoles suisses;
 
+RS 414.20
+
+Diplômes, formation universitaire, formation postgrade
+et exercice des professions médicales universitaires
+
 e.
+
+811.112.0
 
 elle doit remplir les standards pour la reconnaissance de qualité des agences
 d’accréditation généralement reconnus et en vigueur aux niveaux national et
@@ -259,7 +337,7 @@ Accréditation des filières de formation postgrade
 1 L’organe d’accréditation mentionné à l’art 48, al. 2, LPMéd est l’organe d’accré-
 
 ditation et d’assurance qualité visé à l’art. 7 de la loi du 8 octobre 1999 sur l’aide
-aux universités4.
+aux universités6.
 2 La demande d’accréditation doit être déposée au plus tard deux ans avant la fin de
 
 la durée de validité de l’accréditation.
@@ -277,15 +355,6 @@ ditation sont rendus publics en ligne par l’instance d’accréditation.
 
 sens de l’art. 25, al. 1, let. b LPMéd dans une ordonnance.
 
-4
-
-4
-
-RS 414.20
-
-Diplômes, formation universitaire, formation postgrade
-et exercice des professions médicales universitaires
-
 Section 4
 
 Dénomination et exercice de la profession
@@ -294,8 +363,6 @@ Art. 12
 
 Dénomination professionnelle
 
-811.112.0
-
 1 Les diplômes fédéraux sont utilisés dans leur énoncé officiel comme dénomination
 
 de la profession de médecin, de dentiste, de pharmacien, de chiropraticien ou de
@@ -303,6 +370,17 @@ vétérinaire alors que les diplômes étrangers reconnus sont, désignés confo
 la description contenue dans les directives correspondantes de l’UE dans la version
 selon l’annexe 4; ils peuvent également être utilisés dans l’énoncé et la langue
 nationale du pays qui les a délivrés, avec la mention du pays de provenance.
+
+6
+
+RS 414.20
+
+5
+
+811.112.0
+
+Professions sanitaires
+
 2 Les
 
 titres postgrades fédéraux et les titres postgrades étrangers reconnus sont
@@ -342,13 +420,7 @@ prouvant qu’ils exercent légalement les activités en question dans le pays.
 
 ment à l’al. 1 doivent produire en outre un titre postgrade reconnu au sens de
 l’art. 21 LPMéd.
-
-5
-
-811.112.0
 Art. 14
-
-Professions sanitaires
 
 Exercice de la profession pour les titulaires de diplômes
 et de titres postgrades délivrés par des Etats non membres
@@ -359,6 +431,8 @@ postgrade délivré par un Etat avec lequel la Suisse n’a pas conclu d’accor
 reconnaissance mutuelle peuvent exercer leur profession à titre indépendant dans les
 deux cas suivants:
 
+6
+
 a.
 
 lorsqu’il s’agit de personnes qui enseignent dans une filière d’études ou de
@@ -368,6 +442,11 @@ b.
 
 lorsqu’il s’agit de personnes qui exercent leur profession dans un cabinet
 dans une région où il est prouvé que l’offre de soins médicaux est insuffisante, et qui maîtrisent une langue nationale.
+
+Diplômes, formation universitaire, formation postgrade
+et exercice des professions médicales universitaires
+
+811.112.0
 
 2 Pour prouver l’équivalence professionnelle et institutionnelle, les personnes men-
 
@@ -395,16 +474,7 @@ appropriée.
 
 4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
 
-ments5 sont applicables, à moins que la présente ordonnance n’en dispose autrement.
-
-5
-
-6
-
-RS 172.041.1
-
-Diplômes, formation universitaire, formation postgrade
-et exercice des professions médicales universitaires
+ments7 sont applicables, à moins que la présente ordonnance n’en dispose autrement.
 
 Section 6
 
@@ -414,21 +484,33 @@ Art. 16
 
 Abrogation du droit en vigueur
 
-811.112.0
-
 L’ordonnance du 17 octobre 2001 sur la formation postgrade et la reconnaissance
-des diplômes et des titres postgrades des professions médicales6 est abrogée.
+des diplômes et des titres postgrades des professions médicales8 est abrogée.
 Art. 17
 
 Modification du droit en vigueur
 
-L’ordonnance du 27 juin 1995 sur l’assurance-maladie7 est modifiée comme suit:
+L’ordonnance du 27 juin 1995 sur l’assurance-maladie9 est modifiée comme suit:
 Art. 38
 ...
 Art. 39
 ...
 Art. 40
 ...
+7
+8
+9
+
+RS 172.041.1
+[RO 2002 1189 1403, 2004 3869]
+RS 832.102. Les dispositions mentionnées ci-dessous sont insérées dans ladite ordonnance.
+
+7
+
+811.112.0
+
+Professions sanitaires
+
 Art. 41
 ...
 Art. 42
@@ -449,19 +531,6 @@ fédéral, pour autant qu’il remplisse les conditions fixées aux al. 2 à 7.
 2 Les personnes habilitées à présenter une demande se voient décerner le titre de
 
 «médecin praticien» si elles ne reçoivent pas un titre visé aux al. 4 à 6.
-
-6
-7
-
-[RO 2002 1189 1403, 2004 3869]
-RS 832.102. Les dispositions mentionnées ci-dessous sont insérées dans ladite ordonnance.
-
-7
-
-811.112.0
-
-Professions sanitaires
-
 3 Peuvent être validés comme formation postgrade exigée pour un titre visé à l’art. 3,
 
 let. a, une activité exercée de manière indépendante à raison d’une année, ainsi que
@@ -484,6 +553,14 @@ d’une expérience psychothérapeutique personnelle.
 manière indépendante et prépondérante dans le domaine en question pendant au
 moins cinq ans, peut obtenir un titre fédéral de spécialiste en passant l’examen
 correspondant.
+
+8
+
+Diplômes, formation universitaire, formation postgrade
+et exercice des professions médicales universitaires
+
+811.112.0
+
 7 Les conditions relatives à l’obtention d’un titre postgrade visé aux al. 2 à 6 sont
 
 remplies le 31 décembre 2007 au plus tard. En outre, 80 heures par année de formation postgrade doivent avoir été prouvées, conformément aux exigences de
@@ -499,19 +576,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2007.
 
-8
+9
 
 811.112.0
 
-Diplômes, formation universitaire, formation postgrade
-et exercice des professions médicales universitaires
+Professions sanitaires
 
 Annexe 1
 (art. 2, al. 1, let. a et b et art. 10)
 
 Formation postgrade des médecins
 1. Domaines de formation postgrade selon l’art. 5
-de la directive 93/16/CEE8 et durée de la formation postgrade
+de la directive 93/16/CEE10 et durée de la formation postgrade
 anesthésiologie
 
 6 ans
@@ -612,19 +688,20 @@ chirurgie pédiatrique
 
 6 ans
 
-8
-
-Cf. annexe 4, let. A.
-
-9
-
-811.112.0
-
-Professions sanitaires
-
 pharmacologie et toxicologie cliniques
 
 6 ans
+
+10
+
+10
+
+Cf. annexe 4, let. A.
+
+Diplômes, formation universitaire, formation postgrade
+et exercice des professions médicales universitaires
+
+811.112.0
 
 radiologie
 
@@ -667,7 +744,7 @@ infectiologie
 6 ans
 
 2. Titre postgrade et durée de la formation postgrade selon
-les art. 30 à 41 de la directive 93/16/CEE9
+les art. 30 à 41 de la directive 93/16/CEE11
 («formation spécifique en médecine générale»)
 Médecin praticien
 
@@ -702,23 +779,22 @@ médecine légale
 
 5 ans
 
-9
-
-10
+11
 
 Cf. annexe 4, let. A.
 
+11
+
 811.112.0
 
-Diplômes, formation universitaire, formation postgrade
-et exercice des professions médicales universitaires
+Professions sanitaires
 
 Annexe 2
 (art. 2, al. 1, let. c et art. 10)
 
 Formation postgrade des dentistes
 1. Domaines de formation postgrade et durée de celle-ci selon l’art. 4
-de la directive 78/686/CEE10
+de la directive 78/686/CEE12
 orthodontie
 
 4 ans
@@ -736,36 +812,36 @@ médecine dentaire reconstructive
 
 3 ans
 
-10
+12
+
+12
 
 Cf. annexe 4, let. B.
 
-11
-
 811.112.0
 
-Professions sanitaires
+Diplômes, formation universitaire, formation postgrade
+et exercice des professions médicales universitaires
 
 Annexe 3
 (art. 2, al. 1, let. d et art. 10)
 
 Formation postgrade des chiropracticiens
 Autres domaines de formation postgrade et durée de celle-ci
-en chiropratique selon la directive 89/48/CEE11
+en chiropratique selon la directive 89/48/CEE13
 chiropratique spécialisée
 
-11
-
-12
-
-Cf. annexe 4, let. E.
+13
 
 2 ans
 
-Diplômes, formation universitaire, formation postgrade
-et exercice des professions médicales universitaires
+Cf. annexe 4, let. E.
+
+13
 
 811.112.0
+
+Professions sanitaires
 
 Annexe 4
 (Art. 4 et 12)
@@ -832,11 +908,12 @@ spécialiste (JO C 67 du 16.3.2002, p. 26);
 Le texte de cette directive peut être consulté sous eur-lex.europa.eu et gratuitement à
 l’OFSP.
 
-13
+14
+
+Diplômes, formation universitaire, formation postgrade
+et exercice des professions médicales universitaires
 
 811.112.0
-
-Professions sanitaires
 
 B.
 Art. 4, al. 1, let. b
@@ -902,15 +979,14 @@ des diplômes, certificats et autres titres en pharmacie et comportant des mesur
 destinées à faciliter l’exercice effectif du droit d’établissement pour certaines activités du domaine de la pharmacie (JO L 253 du 24.9.1985, p. 37), modifiées par:
 –
 
-14
-
 Directive 85/584/ CEE du Conseil du 20 décembre 1985 (JO L 372 du
 31.12.1985, p. 42);
 
-Diplômes, formation universitaire, formation postgrade
-et exercice des professions médicales universitaires
+15
 
 811.112.0
+
+Professions sanitaires
 
 –
 
@@ -949,6 +1025,9 @@ Directive 78/1026/CEE du Conseil du 18 décembre 1978 visant à la reconnaissanc
 mutuelle des diplômes, certificats et autres titres de vétérinaire et comportant des
 mesures destinées à faciliter l’exercice effectif du droit d’établissement et de libre
 prestation de services (JO L 362 du 23.12.1978, p. 1), modifiée par:
+
+16
+
 –
 
 Acte relatif aux conditions d’adhésion de la République hellénique et aux
@@ -988,11 +1067,10 @@ directives
 78/687/CEE,
 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE, 85/384/CEE,
 
-15
+Diplômes, formation universitaire, formation postgrade
+et exercice des professions médicales universitaires
 
 811.112.0
-
-Professions sanitaires
 
 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de praticien de l’art
 dentaire, de vétérinaire, de sage-femme, d’architecte, de pharmacien et de
@@ -1026,14 +1104,13 @@ médecin (JO L 206 du 31.7.2001, p. 1).
 Le texte de cette directive peut être consulté sous eur-lex.europa.eu et gratuitement à
 l’OFSP.
 
-16
-
-Diplômes, formation universitaire, formation postgrade
-et exercice des professions médicales universitaires
+17
 
 811.112.0
 
-Annexe 5
+Professions sanitaires
+
+Annexe 514
 (Art. 15)
 
 Emoluments
@@ -1042,73 +1119,82 @@ Des émoluments sont fixés pour:
 
 2.
 
-3.
-
-le diplôme fédéral:
-a. délivrance (y compris la carte)
-b. duplicata
-c. fac-similé
-d. attestation de diplôme
-e. délivrance séparée de la carte
-
-francs
-
 500
 150
 500
 50
 50
-
-la reconnaissance des diplômes étrangers:
-a. procédure selon l’art. 15, al. 1 LPMéd (y compris la carte)
-b. procédure selon l’art. 15, al. 4 LPMéd
-c. duplicata
-d. fac-similé
-e. délivrance séparée de la carte
 
 680
-680–790
+680 à 790
 150
 500
 50
 
-la reconnaissance des titres postgrades étrangers:
+la reconnaissance des titres postgrades étrangers et
+l’inscription dans la banque de données de la MEBEKO:
 a. procédure selon l’art. 21, al. 1 LPMéd
 b. procédure selon l’art. 21, al. 4 LPMéd
-c. duplicata
+c.
+duplicata
 d. fac-similé
 
 680
-680–790
+680 à 790
 150
 500
 
 4.
 
-l’établissement des attestations de conformité aux directives pour
-les diplômes et les titres postgrades fédéraux
+l’établissement des attestations de conformité aux directives
+pour les diplômes et les titres postgrades fédéraux
 
 150
 
 5.
 
-l’établissement des attestations d’équivalence selon l’art. 36, al. 3
-LPMéd
+pour l’établissement des attestations d’équivalence selon
+l’art. 36, al. 3 LPMéd et l’inscription dans la banque de
+données de la MEBEKO:
 
-680–790
-
-6.
+680 à 790
 
 les dispositions selon l’art. 28 en relation avec l’art. 47, al. 2
 LPMéd
 
-10 000–
+10 000 à
 50 000
 
-17
-
-811.112.0
+6.
 
 18
 
-Professions sanitaires
+francs
+
+la reconnaissance des diplômes étrangers et l’inscription dans
+la banque de données de la MEBEKO:
+a. procédure selon l’art. 15, al. 1 LPMéd
+(y compris la carte)
+b. procédure selon l’art. 15, al. 4 LPMéd
+c.
+duplicata
+d. fac-similé
+e.
+délivrance séparée de la carte
+
+3.
+
+14
+
+le diplôme fédéral et l’inscription dans la banque de données
+de la MEBEKO:
+a.
+délivrance (y compris la carte)
+b. duplicata
+c.
+fac-similé
+d. attestation de diplôme
+e.
+délivrance séparée de la carte
+
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 26 nov. 2008 concernant les examens LPMéd, en vigueur depuis le 1er janv. 2009 (RS 811.113.3).
