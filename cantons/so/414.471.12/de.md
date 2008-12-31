@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/80929/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/80930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 414.471.12
 Reglement über die Fachmaturitäten
 Verfügung des Departementes für Bildung und Kultur vom 26. Juni 2007
+(Stand 1. Januar 2009)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 1
@@ -51,9 +52,7 @@ Voraussetzungen für die Erteilung der Fachmaturität
 Die Fachmittelschule erteilt den Fachmaturitätsausweis, wenn folgende
 Leistungen erbracht sind:
 a) Erwerb des Fachmittelschulausweises im gewählten Berufsfeld;
-b) bestandenes Praktikum im gewählten Berufsfeld beziehungsweise
-bestandene Abschlussprüfungen in der ergänzten Allgemeinbildung im
-Berufsfeld Pädagogik; und
+
 ________________
 1
 
@@ -64,6 +63,9 @@ BGS 414.11.
 1
 
 414.471.12
+b) bestandenes Praktikum im gewählten Berufsfeld beziehungsweise
+bestandene Abschlussprüfungen in der ergänzten Allgemeinbildung im
+Berufsfeld Pädagogik; und
 c) eine mindestens als genügend bewertete Fachmaturitätsarbeit im
 gewählten Berufsfeld.
 § 6.
@@ -107,16 +109,15 @@ Die Fachmaturitätsarbeit beinhaltet in der Regel einen Praktikumsbericht
 mit Evaluation.
 2
 Sie ist schriftlich vorzulegen und mündlich zu präsentieren.
-§ 12. Bewertung der Fachmaturitätsarbeit
-1
-Die Fachmittelschule bewertet die Fachmaturitätsarbeit unter Beizug von
-Fachpersonen.
 
 2
 
 414.471.12
+§ 12. Bewertung der Fachmaturitätsarbeit
+1
+Die Fachmittelschule bewertet die Fachmaturitätsarbeit unter Beizug von
+Fachpersonen.
 2
-
 Eine als genügend bewertete schriftliche Arbeit ist Voraussetzung für die
 Zulassung zur mündlichen Präsentation.
 3
@@ -163,16 +164,15 @@ der Schule festgesetzten Frist verbessert werden. Die verbesserte Arbeit
 wird höchstens mit der Note 4 bewertet.
 4
 Für die Gesamtnote zählt die schriftliche Arbeit drei Viertel, die mündliche Präsentation ein Viertel.
-§ 16. Prüfungen
-1
-Zu den Abschlussprüfungen wird zugelassen, wer eine mindestens mit
-der Gesamtnote 4 bewertete Fachmaturitätsarbeit verfasst hat.
 
 3
 
 414.471.12
+§ 16. Prüfungen
+1
+Zu den Abschlussprüfungen wird zugelassen, wer eine mindestens mit
+der Gesamtnote 4 bewertete Fachmaturitätsarbeit verfasst hat.
 2
-
 Es werden geprüft:
 a) Deutsch: schriftlich (3 Stunden) und mündlich (15 Minuten);
 b) Französisch: schriftlich (2 ½ Stunden) und mündlich (15 Minuten);
@@ -212,14 +212,15 @@ zu entrichten.
 2
 Bei Abbruch des Lehrganges oder des Praktikums und bei Nichtantreten
 zu den Prüfungen besteht kein Anspruch auf Rückerstattung.
+
+4
+
+414.471.12
 § 21. Praktikumsentschädigung
 Auf Entschädigungen während der Praktika besteht kein Anspruch. Eine
 allfällige Entschädigung ist Sache der Institution, die den Praktikumsplatz
 anbietet.
 
-4
-
-414.471.12
 V. Rechtspflege
 § 22. Rechtsmittel
 1
@@ -229,11 +230,26 @@ zehn Tagen beim Departement für Bildung und Kultur Beschwerde geführt werden.
 Die Bewertung der mündlichen Präsentation der Fachmaturitätsarbeit ist
 nur im Rahmen der Gesamtnote anfechtbar.
 3
-Der Entscheid des Departements für Bildung und Kultur ist endgültig.
+1
+... )
 
 VI. Schlussbestimmung
-§ 23. Inkrafttreten
+2
+
+§ 23. Inkrafttreten )
 Dieses Reglement tritt am 1. August 2007 in Kraft.
 Publiziert im Amtsblatt vom 13. Juli 2007.
+
+________________
+1
+
+)
+)
+
+2
+
+§ 22 Absatz 3 aufgehoben am 11. März 2009.
+Inkrafttreten der Änderungen vom:
+- 11. März 2009 am 1. Januar 2009.
 
 5
