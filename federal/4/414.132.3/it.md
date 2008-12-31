@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20080901-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° settembre 2008)
+del 14 giugno 2004 (Stato 1° gennaio 2009)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -414,9 +414,8 @@ biologica
 Molecular and Biological
 Chemistry
 
-Nuovo testo giusta il n. II dell’O della Direzione del PFL del 12 giu. 2006 (RU 2006 3307).
-Aggiornato dal n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
-1° set. 2008 (RU 2008 3729).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 2 giu. 2008, in vigore dal
+1° gen. 2009 (RU 2008 3729).
 
 414.132.3
 
@@ -478,8 +477,8 @@ Ingegnere in scienza dei
 materiali
 (ing. sc. mat. dipl. PF)
 
-Bachelor of Arts BA
-* Master of Arts MA
+Bachelor of Science BSc
+Master* of Science MSc
 
 Architettura
 Architecture
