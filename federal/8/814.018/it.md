@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20080601-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organici volatili
 814.018
 
 (OCOV)
-del 12 novembre 1997 (Stato 1° giugno 2008)
+del 12 novembre 1997 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35a e 35c della legge federale del 7 ottobre 19831 sulla protezione
@@ -68,17 +68,19 @@ Art. 4
 
 Autorità esecutive
 
-1 L’Amministrazione federale delle dogane esegue la presente ordinanza, fatta ecce-
+1 La Direzione generale delle dogane esegue la presente ordinanza; fanno eccezione
 
-zione delle disposizioni sulla distribuzione del prodotto della tassa. Per l’esecuzione
-si avvale dell’aiuto dei Cantoni, salvo quando l’obbligo di pagare la tassa incombe
-alla Confederazione. I Cantoni verificano in particolare i bilanci dei COV (art. 10).
-2 L’Ufficio federale dell’ambiente2 (Ufficio federale) esegue le disposizioni sulla
+le disposizioni sulla distribuzione del prodotto della tassa.2
+1bis Per l’esecuzione si avvale dell’aiuto dei Cantoni, salvo quando l’obbligo di pagare la tassa riguarda la Confederazione. I Cantoni verificano in particolare i bilanci
+dei COV (art. 10).3
+2 L’Ufficio federale dell’ambiente4 (Ufficio federale) esegue le disposizioni sulla
 
 distribuzione del prodotto della tassa. Esamina l’effetto della tassa sulla qualità
 dell’aria e pubblica a intervalli regolari i risultati. L’Amministrazione federale delle
 dogane mette a disposizione dell’Ufficio federale i dati necessari a tale scopo, in
 particolare i bilanci dei COV.
+2bis Le autorità esecutive ricevono insieme l’1,5 per cento del prodotto complessivo
+(prodotto lordo) a titolo di indennità per il lavoro svolto.5
 3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
 cazioni (DATEC) emana, d’intesa con il Dipartimento federale delle finanze (DFF),
@@ -90,7 +92,7 @@ Commissione per la tassa d’incentivazione sui COV
 
 1 Il DATEC, d’intesa con il DFF, nomina una commissione d’esperti nella quale
 
-sono rappresentati la Confederazione, i Cantoni e le cerchie interessate. Detta commissione è costituita al massimo di dodici membri.3
+sono rappresentati la Confederazione, i Cantoni e le cerchie interessate. Detta commissione è costituita al massimo di dodici membri.6
 2 La Commissione consiglia la Confederazione e i Cantoni nelle questioni relative
 
 alla tassa d’incentivazione sui COV, in particolare nell’adattamento degli allegati e
@@ -105,40 +107,37 @@ Controlli
 
 presso le persone soggette al pagamento della tassa, quelle che devono redigere un
 bilancio dei COV e quelle che presentano una domanda di restituzione della tassa.
+
+2
+3
+4
+
+5
+6
+
+2
+
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
 2 Su richiesta, devono essere fornite alle autorità esecutive tutte le informazioni non-
 
 ché presentati tutti i documenti necessari all’esecuzione della presente ordinanza.
 
-2
-
-3
-
-2
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
-
-814.018
-
-Tassa d’incentivazione sui composti organici volatili
-
-Sezione 3:4 Aliquota della tassa
-Art. 7
-L’aliquota della tassa è fissata a franchi 3 per ogni chilogrammo di COV. Viene
-introdotta progressivamente nel modo seguente:
-a.
-
-dal 1° gennaio 2000 al 31 dicembre 2002:
-
-2 franchi;
-
-b.
-
-dal 1° gennaio 2003:
-
-3 franchi.
+Sezione 3:7 Aliquota della tassa
+Art. 78
+L’aliquota della tassa è fissata a franchi 3 per ogni chilogrammo di COV.
 
 Sezione 4: Esenzione dalla tassa e bilancio dei COV
 Art. 8
@@ -170,34 +169,56 @@ Esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni
 1I
 
 COV impiegati in impianti stazionari ai sensi dell’articolo 2 capoverso 1 e
-dell’allegato 1 cifra 32 dell’ordinanza del 16 dicembre 19855 contro l’inquinamento
-atmosferico (OIAt) sono esenti dalla tassa:
+dell’allegato 1 cifra 32 dell’ordinanza del 16 dicembre 19859 contro l’inquinamento
+atmosferico (OIAt) sono esenti dalla tassa fino al 31 dicembre 2012 se:
 
-4
-5
+7
+8
+9
 
-a.
+a
 
-fino al 31 dicembre 2003 se, grazie a provvedimenti, la quantità delle emissioni annue di COV di detti impianti è stata ridotta di almeno il 30 per cento
-rispetto alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente
-alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4
-dell’OIAt;
+la quantità delle emissioni annue di COV di detti impianti è stata ridotta, a
+seguito dell’adozione di provvedimenti, di almeno il 50 per cento rispetto
+alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4 dell’OIAt; e
 
 b.
 
-fino al 31 dicembre 2008 se, grazie a provvedimenti, la quantità delle emissioni annue di COV di detti impianti è stata ridotta di almeno il 50 per cento
-rispetto alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente
-alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4
-dell’OIAt.
+il dispositivo di abbattimento degli effluenti gassosi (dispositivo di abbattimento) impiegato a tal fine è tecnicamente in buono stato e disponibile
+durante il periodo d’esercizio secondo i valori indicati qui di seguito:
 
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
 RS 814.318.142.1
 
 3
 
 814.018
+1.
+2.
 
 Protezione dell’equilibrio ecologico
+
+nel caso di impianti di recupero: 93 per cento,
+nel caso di altri dispositivi di abbattimento: 95 per cento.10
+
+1bis Se, a causa di un evento straordinario, durante un anno d’esercizio non è stata
+raggiunta la disponibilità del dispositivo di abbattimento richiesta secondo il capoverso 1 lettera b, i COV emessi al di fuori dei periodi di interruzione di detto dispositivo sono esenti dalla tassa. 11
+1ter Se, a causa della sostituzione del dispositivo di abbattimento, durante un anno
+
+d’esercizio non è stata raggiunta la disponibilità del dispositivo di abbattimento
+richiesta secondo il capoverso 1 lettera b, i COV emessi al di fuori dei periodi di
+interruzione di detto dispositivo sono esenti dalla tassa soltanto se:
+a.
+
+l’autorità cantonale è stata previamente informata della prevista interruzione
+del dispositivo di abbattimento; e
+
+b.
+
+i lavori di sostituzione sono stati effettuati durante le vacanze aziendali o in
+periodi di bassa produzione.12
 
 2 I COV sono esenti dalla tassa soltanto se le emissioni sono captate ed evacuate
 
@@ -209,7 +230,7 @@ Bilancio dei COV
 1 Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35a capoverso 3 lettera c
 
 o capoverso 4 LPAmb oppure un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa (art. 21) deve tenere una contabilità dei COV e un
-bilancio dei COV.6
+bilancio dei COV.13
 2 Nel bilancio dei COV devono figurare:
 
 a.
@@ -240,6 +261,23 @@ delle dogane può autorizzare altre forme.
 
 Direzione generale delle dogane può derogare ai capoversi 1 e 2.
 
+10
+11
+12
+13
+
+4
+
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
 Sezione 5: Riscossione della tassa sul territorio nazionale
 Art. 11
 
@@ -252,11 +290,6 @@ Art. 12
 Nascita del credito fiscale
 
 Il credito fiscale sorge:
-
-6
-
-4
-
 a.
 
 per i COV prodotti nel territorio nazionale, al momento in cui lasciano
@@ -269,13 +302,7 @@ per i COV sui quali la tassa deve essere pagata posticipatamente secondo
 l’articolo 22 capoverso 2, al momento in cui la persona beneficiaria impiega
 essa stessa i COV o li fornisce a terzi.
 
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-
-Tassa d’incentivazione sui composti organici volatili
-
 Art. 13
-
-814.018
 
 Dichiarazione della tassa
 
@@ -284,7 +311,7 @@ Dichiarazione della tassa
 ché le persone che esercitano un commercio all’ingrosso di COV e possiedono
 un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa
 (art. 21 cpv. 2) devono inoltrare la dichiarazione della tassa alla Direzione generale
-delle dogane entro il quindici del mese che segue il sorgere del credito fiscale.7
+delle dogane entro il quindici del mese che segue il sorgere del credito fiscale.14
 2 Le persone tenute a pagare posticipatamente la tassa secondo l’articolo 22 capo-
 
 verso 2 devono inoltrare la dichiarazione della tassa alle autorità cantonali entro sei
@@ -298,14 +325,26 @@ generale delle dogane delle dogane può autorizzare altre forme.
 fica ufficiale.
 5 Chi inoltra una dichiarazione incompleta o non la inoltra entro il termine deve
 
-pagare un interesse di mora sulla tassa dovuta.8
+pagare un interesse di mora sulla tassa dovuta.15
 Art. 14
 
 Calcolo della tassa
 
 Determinante per il calcolo della tassa è la quantità di COV al momento in cui sorge
 il credito fiscale.
+
+14
+15
+
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+5
+
+814.018
 Art. 15
+
+Protezione dell’equilibrio ecologico
 
 Tassazione e termine di pagamento
 
@@ -330,19 +369,6 @@ Prescrizione del credito fiscale
 1 Il credito fiscale si prescrive in dieci anni, a contare dalla fine dell’anno civile in
 
 cui è sorto.
-
-7
-8
-
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 604).
-
-5
-
-814.018
-
-Protezione dell’equilibrio ecologico
-
 2 Il termine di prescrizione si interrompe:
 
 a.
@@ -364,18 +390,34 @@ Art. 18
 
 Premesse per la restituzione
 
-1 La tassa viene restituita soltanto se l’avente diritto dimostra che ha impiegato i
+1 La tassa viene restituita soltanto se l’avente diritto attesta che i COV sono stati
 
-COV in modo tale che siano esenti dalla tassa.
+impiegati in modo tale che siano esenti dalla tassa.16
 2 L’avente diritto deve conservare i documenti rilevanti per motivare la restituzione
 
 per cinque anni dall’inoltro della domanda.
 3 Gli importi inferiori a 3000 franchi non vengono restituiti. Fanno eccezione gli
 
 importi di almeno 300 franchi in relazione con l’esportazione di COV.
-4 L’importo restituito è calcolato in base all’aliquota della tassa con la quale i COV
+3bis Diversi aventi diritto possono unirsi in un gruppo e presentare una domanda
 
-sono stati gravati. L’avente diritto deve documentare tale aliquota.
+collettiva di restituzione. L’importo della restituzione è versato al rappresentante
+designato dal gruppo.17
+
+16
+17
+
+6
+
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
+4 L’avente diritto deve provare l’avvenuto pagamento della tassa.18
 5 Le domande di restituzione, ad eccezione di quelle che riguardano l’esportazione,
 
 possono essere presentate soltanto dopo la chiusura dell’anno d’esercizio.
@@ -406,8 +448,6 @@ alla Direzione generale delle dogane, se concerne COV esportati.
 
 2 Nella domanda riguardante COV esportati devono figurare:
 
-6
-
 a.
 
 le quantità di COV dichiarate sui documenti di esportazione, che sono state
@@ -417,18 +457,14 @@ b.
 
 i rapporti di fabbricazione, campioni nell’imballaggio originale o altri documenti necessari per stabilire le quantità di COV esportati;
 
-Tassa d’incentivazione sui composti organici volatili
-
 c.
-
-814.018
 
 su richiesta della Direzione generale delle dogane, altre indicazioni necessarie per il calcolo dell’importo da restituire.
 
 Sezione 7:
 Acquisto di COV temporaneamente non gravati dalla tassa
-(procedura di impegno volontario) 9
-Art. 2110
+(procedura di impegno volontario)19
+Art. 2120
 
 Autorizzazione
 
@@ -436,6 +472,12 @@ Autorizzazione
 
 di COV temporaneamente non gravati dalla tassa alle persone che per almeno 50 t di
 COV all’anno si impegnano:
+
+18
+19
+20
+21
+
 a.
 
 a utilizzarle o trattarle in modo che non possano pervenire nell’ambiente;
@@ -443,11 +485,23 @@ oppure
 
 b.
 
-a esportarle.11
+a esportarle.21
 
-1a Essa può concedere detta autorizzazione anche alle persone che utilizzano princi-
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
+(RU 2002 3117).
 
-palmente soltanto:
+7
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+1a Essa può concedere detta autorizzazione anche alle persone che utilizzano principalmente soltanto:
+
 a.
 
 stirene, se esse provano di utilizzare annualmente almeno una tonnellata di
@@ -458,12 +512,12 @@ b.
 un’altra sostanza secondo l’allegato 1 della presente ordinanza, se esse provano di utilizzare annualmente almeno una tonnellata di tale sostanza e che,
 attraverso la trasformazione chimica indotta dalla procedura di utilizzazione,
 l’emissione di tale sostanza nell’ambiente raggiunge in media il 2 per cento
-al massimo.12
+al massimo.22
 
 2 L’autorizzazione può essere accordata anche a persone che esercitano un commer-
 
 cio all’ingrosso di COV e provano di avere in media almeno 50 t di COV quali
-scorte di magazzino.13
+scorte di magazzino.23
 3 La dichiarazione di impegno volontario o la prova relativa alle scorte devono
 
 essere depositate presso la Direzione generale delle dogane.
@@ -477,41 +531,44 @@ dei COV alle autorità cantonali entro sei mesi dalla chiusura dell’anno d’e
 2 La tassa sui COV impiegati in modo che non siano esenti deve essere pagata posti-
 
 cipatamente.
-9
-10
-11
-12
-13
-
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3117).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
-Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3117).
-
-7
-
-814.018
-
-Protezione dell’equilibrio ecologico
-
-3 ...14
+3 …24
 4 I documenti relativi alla procedura per l’acquisto di COV temporaneamente non
 
 gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del
-bilancio dei COV.15
-Art. 22a16
+bilancio dei COV.25
+Art. 22a26
 
 Rettifica della dichiarazione doganale
 
 La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposizione
 doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo
-200517 sulle dogane deve provare che, al momento della dichiarazione doganale
+200527 sulle dogane deve provare che, al momento della dichiarazione doganale
 originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non
 gravati dalla tassa.
-Art. 22b18
+
+22
+23
+24
+25
+26
+27
+
+8
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
+(RU 2002 3117).
+Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Introdotto dal n. 43 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+RS 631.0
+
+Tassa d’incentivazione sui composti organici volatili
+
+Art. 22b28
+
+814.018
 
 Presentazione di un bilancio dei COV incompleto
 
@@ -534,60 +591,68 @@ valutazione coscienziosa e in considerazione delle uscite degli anni precedenti
 gravate dalla tassa.
 
 Sezione 8: Distribuzione del prodotto della tassa
-Art. 2319
-1 Gli assicuratori dell’assicurazione obbligatoria contro le malattie secondo la legge
+Art. 2329
+1 Gli assicuratori distribuiscono, su incarico e sotto la vigilanza dell’Ufficio fede-
 
-federale del 18 marzo 199420 sull’assicurazione malattie distribuiscono, su incarico e
-sotto la vigilanza dell’Ufficio federale, il prodotto della tassa alla popolazione. Il
-prodotto della tassa viene distribuito annualmente quale prodotto di un anno, costi14
-15
-16
-17
-18
-19
-20
+rale, il prodotto della tassa alla popolazione. Il prodotto della tassa è distribuito
+annualmente quale prodotto di un anno, costituito dall’ammontare delle entrate al
+31 dicembre, compresi gli interessi. La distribuzione avviene due anni dopo (anno di
+distribuzione).
+2 Per assicuratori si intendono:
 
-8
-
-Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-Introdotto dal n. 43 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-RS 631.0
-Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
-Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3117).
-RS 832.10
-
-Tassa d’incentivazione sui composti organici volatili
-
-814.018
-
-tuito dall’ammontare delle entrate al 31 dicembre compresi gli interessi. La distribuzione avviene due anni dopo (anno di distribuzione). Il prodotto degli anni 2000 e
-2001 viene distribuito congiuntamente nel 2003.
-2 Gli assicuratori distribuiscono il prodotto di un anno accreditandolo ai premi degli
-
-assicurati. Informano gli assicurati a tale riguardo in occasione della comunicazione
-dei nuovi premi per l’anno di distribuzione. Distribuiscono il prodotto annuo della
-tassa in parti uguali a tutti i loro assicurati che il 1° gennaio dell’anno di distribuzione:
 a.
 
-sono assoggettati all’assicurazione obbligatoria contro le malattie; e
+gli assicuratori dell’assicurazione obbligatoria contro le malattie secondo la
+legge del 18 marzo 199430 sull’assicurazione malattie (LAMal);
 
 b.
 
-sono domiciliati o dimorano abitualmente in Svizzera.
+l’assicurazione militare secondo la legge federale del 19 giugno 199231
+sull’assicurazione militare (LAM).
 
-3 Gli
+3 Gli assicuratori distribuiscono il prodotto di un anno detraendolo dai premi degli
 
-assicuratori comunicano, entro il 20 marzo di ogni anno di distribuzione,
-all’Ufficio federale della sanità pubblica21 il numero di assicurati che adempiono le
-premesse giusta il capoverso 2.
-4 Il prodotto della tassa è distribuito agli assicuratori in proporzione alla loro quota
+assicurati esigibili nell’anno di distribuzione. Informano gli assicurati a tale riguardo
+in occasione della comunicazione dei nuovi premi per l’anno di distribuzione.
+4 Gli assicuratori distribuiscono equamente il prodotto di un anno a tutte le persone
 
-entro il 30 aprile di ogni anno di distribuzione. Gli interessi sulla quota del prodotto
-della tassa risultanti da tale versamento anticipato indennizzano gli assicuratori per
-gli oneri da loro assunti.
+che al 1° gennaio dell’anno di distribuzione:
+
+28
+29
+30
+31
+
+a.
+
+sono assoggettate all’obbligo d’assicurazione secondo la LAMal o secondo
+l’articolo 2 capoverso 1 o 2 LAM; e
+
+b.
+
+sono domiciliate o dimorano abitualmente in Svizzera.
+
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
+RS 832.10
+RS 833.1
+
+9
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+5 Gli assicuratori comunicano all’Ufficio federale della sanità pubblica, entro il
+20 marzo dell’anno di distribuzione, il numero delle persone che soddisfano i presupposti secondo il capoverso 4.
+6 Il prodotto della tassa è versato agli assicuratori, in rapporto alla loro quota, entro il
+
+30 aprile dell’anno di distribuzione.
+7 Per l’onere da loro assunto, gli assicuratori sono indennizzati con gli interessi di
+
+cui beneficiano in seguito al versamento anticipato della loro quota del prodotto
+della tassa.
 
 Sezione 9: Disposizioni finali
 Art. 24
@@ -603,31 +668,31 @@ Entrata in vigore e prima riscossione della tassa d’incentivazione
 1 La presente ordinanza entra in vigore il 1° gennaio 1998.
 2 La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima
 
-volta il 1° gennaio 2000.22
+volta il 1° gennaio 2000.32
 
-21
-22
+32
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+10
+
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-
-9
 
 814.018
 
-Protezione dell’equilibrio ecologico
+Tassa d’incentivazione sui composti organici volatili
 
-Allegato 123
+Allegato 133
 (art. 2 lett. a)
 
 Elenco delle sostanze (composti organici volatili, COV,
 che sono soggetti alla tassa)
-N. di tariffa24
+N. di tariffa34
 
 COV
 
 ex 2915.3980
+
+acetato di 2-n-butossietile
+
 ex 2915.3980
 ex 2915.3980
 2915.3100
@@ -642,37 +707,65 @@ ex 2915.3980
 2707.1090 + 2902.2090
 2710.1191
 
-acetato di 2-n-butossietile
 acetato di 1-metossi-2-propile
+108-65-6
 acetato di 2-metossietile
+110-49-6
 acetato di etile
+141-78-6
 acetato di isobutile
+110-19-0
 acetato di isopropile
+108-21-4
 acetato di metile
+79-20-9
 acetato di n-butile
+123-86-4
 acetato di n-propile
+109-60-4
 acetone
+67-64-1
 acido acetico
+64-19-7
 anidride acetica
+108-24-7
 benzene
+71-43-2
 benzina e sue frazioni (miscele d’idrocarburi
+diversi
 principalmente non aromatici)
+bis (2-etossietil) etere (dietilen glicol dietil
+112-36-7
+etere, dietil carbitolo)
+bis (2-metossietil) etere (dietilene glicol dimetil 111-96-6
+etere, dimetil carbitolo)
 butan-1-olo (alcole butilico)
+71-36-3
 butan-2-olo (alcole sec-butilico)
+78-92-2
 n-butano
+106-97-8
 butanone (etilmetilchetone, metiletilchetone)
+78-93-3
 4-butirrolattone (tetrahydro-2-furanon)
+96-48-0
 2-n-butossietanolo
-2-(2-n-butossietossi) etanolo (etere monobutilico di dietilenglicole)
+111-76-2
+2-(2-n-butossietossi) etanolo (etere mono112-34-5
+butilico di dietilenglicole)
 1-n-butossipropan-2-olo
+5131-66-8
 1-tert-butossipropan-2-olo
+57018-52-7
 butossipropanolo (miscele di isomeri)
+diversi
 cicloesano
-p-cimene
-cumene (isopropilbenzene)
-diclorometano (dicloruro di metilene,
-cloruro di metilene)
+110-82-7
 
+35
+
+ex 2909.1999
+ex 2909.1999
 2905.1300
 ex 2905.1490
 2711.1390 + ex 2901.1019
@@ -684,63 +777,44 @@ ex 2909.4999
 ex 2909.4999
 ex 2909.4999
 2902.1190
-ex 2902.9099 + ex 3805.9000
-2902.7090
-2903.1200
-
-23
-
-24
-
-10
+33
+34
+35
 
 N.-CAS
 
 112-07-2
-108-65-6
-110-49-6
-141-78-6
-110-19-0
-108-21-4
-79-20-9
-123-86-4
-109-60-4
-67-64-1
-64-19-7
-108-24-7
-71-43-2
-diversi
-71-36-3
-78-92-2
-106-97-8
-78-93-3
-96-48-0
-111-76-2
-112-34-5
-5131-66-8
-57018-52-7
-diversi
-110-82-7
-99-87-6
-98-82-8
-75-09-2
 
-Testo adattatato dall’UFAM giusta l’O del 27 nov. 2001(RU 2001 2834).
-Aggiornato dal n. II 10 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2995).
+Nuovo testo giusta il n. II dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765 3433).
 RS 632.10, All.
+«x» qui sta per «a» ciò significa che solo le sostanze esplicitamente menzionate e
+corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
 
-Tassa d’incentivazione sui composti organici volatili
+11
+
+814.018
+
+Protezione dell’equilibrio ecologico
 
 N. di tariffa
 
 COV
 
-ex 2909.1999
+ex 2914.2200
+ex 2902.9099 + ex 3805.9000
+2902.7090
+2903.1200
 
+cicloesanone
+p-cimene
+cumene (isopropilbenzene)
+diclorometano (dicloruro di metilene,
+cloruro di metilene)
 1,2-dietossietano (etere dietilico
 di etilenglicole)
 1,2-dimetossietano
+di-n-propil etere (dipropil etere)
 1,4-diossano (diossido di dietilene)
 eptano
 esano
@@ -756,11 +830,12 @@ di etilenglicole, glicole etilico)
 formaldeide (metanale)
 formiato di etile
 formiato di metile
-D-limonene ((R)-p-menta-1,8-dien,
-oli essenziali terpenati di arancio)
-DL-limonene ((RS)-p-menta-1,8-dien,
-dipentene)
+D-limonene ((R)-p-menta-1,8-dien)
+DL-limonene ((RS)-p-menta-1,8-dien)
 L-limonene ((S)-p-menta-1,8-dien)
+D-, DL- e L-limoneni derivati da oli essenziali
+terpenati (ad es. oli essenziali terpenati di
+arancio, dipentene)
 metanolo (alcole metilico)
 2-metilbutano (isopentano)
 metilcicloesano
@@ -769,18 +844,15 @@ metilcicloesano
 1-metil-2-pirrolidone (1-metil-2-pirrolidinona)
 2-metilpentano (isoesano)
 2-metilpropan (isobutano)
-metilpropan-1-olo
+2-metilpropan-1-olo
 (alcole isobutilico, isobutanolo)
 2-metossietanolo
 (glicole metilico, metilossitolo)
 1-metossipropan-2-olo
 (etere 1-metilico di alfa-propilenglicole)
-miscele d’idrocarburi aromatici
-(tra cui solvente nafta)*
-ossido di dietile (etere, etere etilico,
-etere dietilico)
-ossido di diisopropile
 
+ex 2909.1999
+ex 2909.1999
 ex 2909.1999
 ex 2932.9980
 ex 2901.1099
@@ -793,9 +865,10 @@ ex 2909.4999
 2912.1100
 ex 2915.1300
 ex 2915.1300
-ex 2902.1999 + ex 3301.9090
-ex 2902.1999 + ex 3805.9000
-ex 2902.1999 + ex 3805.9000
+ex 2902.1999
+ex 2902.1999
+ex 2902.1999
+
 2905.1190
 ex 2901.1099
 ex 2902.1999
@@ -806,18 +879,18 @@ ex 2901.1099
 ex 2905.1490
 ex 2909.4480
 ex 2909.4999
-2707.5090
-2909.1100
-ex 2909.1999
 
-*
-
-814.018
+12
 
 N.-CAS
 
+108-94-1
+99-87-6
+98-82-8
+75-09-2
 629-14-1
 110-71-4
+111-43-3
 123-91-1
 142-82-5
 110-54-3
@@ -832,6 +905,7 @@ N.-CAS
 5989-27-5
 138-86-3
 5989-54-8
+
 67-56-1
 78-78-4
 108-87-2
@@ -842,49 +916,21 @@ N.-CAS
 78-83-1
 109-86-4
 107-98-2
-diversi
-60-29-7
-108-20-3
 
-Frazioni sino a 240 °C.
-
-11
-
-814.018
-
-Protezione dell’equilibrio ecologico
+Tassa d’incentivazione sui composti organici volatili
 
 N. di tariffa
 
-COV
-
+2707.5090
+2710.1199
+2909.1100
 ex 2909.1999
-ex 2919.1980
-ex 2919.1980
+ex 2909.1999
 ex 2901.1099
-ex 2919.1980
+ex 2905.1980
+ex 2905.1980
+ex 2905.1980
 2710.1991
-
-ossido di dimetile
-pentan-1-olo (alcole pentilico)
-pentan-2-olo (metilpropilcarbinolo)
-pentano
-pentanolo (miscele d’isomeri)
-petrolio (principalmente miscele d’idrocarburi
-non-aromatici)*
-propan-1-olo (alcole propilico,
-n-propanolo)
-propan-2-olo (alcole isopropilico)
-propano
-2-propossietanolo
-stirene
-tetracloroetilene (percloroetilene)
-tetraidrofurano (ossolano)
-toluene
-tricloroetilene
-trimetilbenzene (1,2,3-,1,2,4- e
-1,3,5-trimetilbenzene)
-
 ex 2905.1290
 ex 2905.1290
 2711.1290 + ex 2711.2990
@@ -903,10 +949,40 @@ ex 2902.9099
 
 *
 
-12
+814.018
 
-Frazioni sino a 240 °C.
+COV
 
+N.-CAS
+
+miscele d’idrocarburi aromatici
+(tra cui solvente nafta)*
+oli leggeri e preparazioni*
+ossido di dietile (etere, etere etilico,
+etere dietilico)
+ossido di diisopropile
+ossido di dimetile
+pentano
+pentan-1-olo (alcole pentilico)
+pentan-2-olo (metilpropilcarbinolo)
+pentanolo (miscele d’isomeri)
+petrolio (principalmente miscele d’idrocarburi
+non-aromatici)*
+propan-1-olo (alcole propilico,
+n-propanolo)
+propan-2-olo (alcole isopropilico)
+propano
+2-propossietanolo
+stirene
+tetracloroetilene (percloroetilene)
+tetraidrofurano (ossolano)
+toluene
+tricloroetilene
+
+diversi
+
+trimetilbenzene (1,2,3-,1,2,4- e
+1,3,5-trimetilbenzene)
 white spirits (principalmente miscele
 d’idrocarburi non aromatici)*
 o-xilene
@@ -914,12 +990,13 @@ m-xilene
 p-xilene
 xilene (miscele d’isomeri)
 
-N.-CAS
-
+diversi
+60-29-7
+108-20-3
 115-10-6
+109-66-0
 71-41-0
 6032-29-7
-109-66-0
 diversi
 diversi
 71-23-8
@@ -940,15 +1017,20 @@ diversi
 106-42-3
 diversi
 
-Tassa d’incentivazione sui composti organici volatili
+Frazioni sino a 240 °C.
+
+13
 
 814.018
-Allegato 225
+
+Protezione dell’equilibrio ecologico
+
+Allegato 236
 (art. 2 lett. b)
 
 Elenco dei prodotti (miscele o oggetti importati contenenti COV
 soggetti alla tassa)
-N. di tariffa26
+N. di tariffa37
 
 Prodotto(i)/Gruppo(i) di prodotti
 
@@ -966,6 +1048,8 @@ non atti al consumo come bevande o generi voluttuari
 – altri:
 – – alcole etilico non denaturato, con titolo alcolometrico volumico
 inferiore a 80 % vol
+Aceti commestibili e loro succedanei commestibili ottenuti dall’acido
+acetico non destinati a scopi alimentari
 Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi; preparazioni
 non nominate né comprese altrove, contenenti in peso 70 % o più di oli di
 petrolio o di minerali bituminosi e delle quali questi oli costituiscono
@@ -978,6 +1062,9 @@ Gas di petrolio e altri idrocarburi gassosi:
 – liquefatti:
 – – altri
 – – – altri
+Miscele bituminose a base di asfalto o di bitumi naturali, di bitume di
+petrolio, di catrame minerale o di pece di catrame minerale (per esempio,
+mastici bituminosi, «cut-backs»)
 Estratti per concia di origine vegetale; tannini e loro sali, eteri, esteri e altri
 derivati:
 – estratto di quebracho
@@ -986,6 +1073,81 @@ derivati:
 Prodotti per concia organici sintetici; prodotti per concia inorganici;
 preparazioni per concia, anche contenenti prodotti per concia naturali;
 preparazioni enzimatiche per preconcia:
+
+38
+
+1000
+2000
+ex 2208.
+
+9010
+ex 2209. 0000
+2710.
+
+1994
+1999
+2711.
+1990
+2715. 0000
+3201.
+1000
+2000
+9000
+3202.
+
+36
+37
+38
+
+14
+
+Nuovo testo giusta il n. II dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
+RS 632.10 allegato
+«ex» qui sta per «a» ciò significa che solo le merci esplicitamente menzionate e
+corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+814.018
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+1000
+9000
+3203.
+
+0010
+0090
+3204.
+
+1100
+1210
+1290
+1310
+1390
+1400
+1500
+1600
+1700
+1910
+1990
+2000
+9010
+9090
+3205. 0000
+3206.
+
+1100
+1900
+2000
+4100
+4200
+4900
+5000
+
 – prodotti per concia organici sintetici
 – altri
 Sostanze coloranti di origine vegetale o animale (compresi gli estratti per
@@ -994,84 +1156,6 @@ definita; preparazioni a base di sostanze coloranti di origine vegetale o
 animale previste nella nota 3 di questo capitolo:
 – – prodotti delle liste contenuti nella parte 1b
 – – altri
-
-10 00
-20 00
-ex 2208.
-
-90 10
-2710.
-
-19 94
-19 99
-2711.
-19 90
-3201.
-10 00
-20 00
-90 00
-3202.
-10 00
-90 00
-3203.
-
-00 10
-00 90
-
-25
-
-26
-
-Testo adattatato dall’UFAM giusta l’O del 27 nov. 2001 (RU 2001 2834).
-Aggiornato dal n. II 10 dell’all. 4 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2995).
-RS 632.10, All.
-
-13
-
-814.018
-
-Protezione dell’equilibrio ecologico
-
-N. di tariffa
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-3204.
-
-11 00
-12 10
-12 90
-13 10
-13 90
-14 00
-15 00
-16 00
-17 00
-19 10
-19 90
-20 00
-90 10
-90 90
-3205. 00 00
-3206.
-
-11 00
-19 00
-20 00
-41 00
-42 00
-49 00
-50 00
-3207.
-
-10 00
-20 00
-30 00
-40 00
-
-14
-
 Sostanze coloranti organiche sintetiche, anche di costituzione chimica
 definita; preparazioni a base di sostanze coloranti organiche sintetiche
 previste nella nota 3 di questo capitolo; prodotti organici sintetici dei tipi
@@ -1101,8 +1185,8 @@ avvivaggio»
 – altri:
 – – prodotti delle liste contenuti nella parte 1b
 – – altri
-Lacche coloranti; preparazioni a base di lacche coloranti, previste nella nota
-3 di questo capitolo
+Lacche coloranti; preparazioni a base di lacche coloranti, previste nella
+nota 3 di questo capitolo
 Altre sostanze coloranti; preparazioni previste nella nota 3 di questo
 capitolo, diverse da quelle delle voci 3203, 3204 o 3205; prodotti inorganici
 dei tipi utilizzati come «sostanze luminescenti», anche di costituzione
@@ -1117,6 +1201,52 @@ materia secca
 – – litopone, altri pigmenti e preparazioni a base di solfuro di zinco
 – – altri
 – prodotti inorganici dei tipi utilizzati come «sostanze luminescenti»
+
+15
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+3207.
+
+1000
+2000
+3000
+4000
+3208.
+1000
+2000
+9000
+3209.
+1000
+9000
+3210. 0000
+3211. 0000
+3212.
+
+1000
+9000
+3213.
+1000
+9000
+3214.
+1000
+9000
+3215.
+1100
+1900
+9000
+3301.
+
+9090
+
+16
+
 Pigmenti, opacizzanti e colori preparati, preparazioni vetrificabili, ingobbi,
 lustri liquidi e preparazioni simili, dei tipi utilizzati per la ceramica,
 la smalteria o la vetreria; fritte di vetro e altri vetri, in forma di polvere,
@@ -1125,46 +1255,6 @@ di granuli, di lamelle o di fiocchi:
 – preparazioni vetrificabili, ingobbi e preparazioni simili
 – lustri liquidi e preparazioni simili
 – fritte di vetro e altri vetri, in forma di polvere, di granuli, di lamelle o di fiocchi
-
-Tassa d’incentivazione sui composti organici volatili
-
-N. di tariffa
-
-814.018
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-3208.
-10 00
-20 00
-90 00
-3209.
-10 00
-90 00
-3210. 00 00
-3211. 00 00
-3212.
-
-10 00
-90 00
-3213.
-10 00
-90 00
-3214.
-10 00
-90 00
-3215.
-11 00
-19 00
-90 00
-3301.
-
-90 90
-3302.
-
-90 00
-3303. 00 00
-
 Pitture e vernici a base di polimeri sintetici o di polimeri naturali
 modificati, dispersi o disciolti in un veicolo non acquoso; soluzioni previste
 nella nota 4 di questo capitolo:
@@ -1190,7 +1280,7 @@ in pastiglie, tubetti, barattoli, flaconi, scodellini o confezioni simili:
 – colori in assortimenti
 – altri
 Mastice da vetraio, cementi di resina e altri mastici; stucchi utilizzati nella
-pittura; intonaci (stucchi) non refrattari die tipi utilizzati nella muratura:
+pittura; intonaci (stucchi) non refrattari dei tipi utilizzati nella muratura:
 – mastice da vetraio, cementi di resina ed altri mastici; stucchi utilizzati
 nella pittura
 – altri
@@ -1208,62 +1298,55 @@ della deterpenazione degli oli essenziali; acque distillate aromatiche e
 soluzioni acquose di oli essenziali:
 – altri
 – – altri
-Miscugli di sostanze odorifere e miscugli (comprese le soluzioni alcoliche) a
-base di una o più di tali sostanze, dei tipi utilizzati come materie prime per
-l’industria: altre preparazioni a base di sostanze odorifere, dei tipi
-utilizzati nell’industria delle bevande:
-– altri
-Profumi e acque da toeletta
 
-15
-
-814.018
-
-Protezione dell’equilibrio ecologico
+Tassa d’incentivazione sui composti organici volatili
 
 N. di tariffa
 
 Prodotto(i)/Gruppo(i) di prodotti
 
+3302.
+
+9000
+3303. 0000
 3304.
 
-10 00
-20 00
-30 00
-91 00
-99 00
+1000
+2000
+3000
+9100
+9900
 3305.
 
-10 00
-20 00
-30 00
-90 00
+1000
+2000
+3000
+9000
 
 3306.
-10 00
-20 00
-90 10
-90 90
+1000
+2000
+9010
+9090
 3307.
 
-10 00
-20 00
-30 00
-41 00
-49 00
-
+1000
+2000
+3000
+4100
+4900
+9010
+9090
 ex 3401.
 
-90 10
-90 90
+814.018
 
-30 00
-ex 3402.
-
-11 10
-
-16
-
+Miscugli di sostanze odorifere e miscugli (comprese le soluzioni alcoliche)
+a base di una o più di tali sostanze, dei tipi utilizzati come materie prime per
+l’industria: altre preparazioni a base di sostanze odorifere, dei tipi
+utilizzati nell’industria delle bevande:
+– altri
+Profumi e acque da toeletta
 Prodotti di bellezza o per il trucco preparati e preparazioni per la
 conservazione o la cura della pelle, diversi dai medicamenti, comprese le
 preparazioni antisolari e le preparazioni per abbronzature; preparazione per
@@ -1297,15 +1380,68 @@ aventi o no proprietà disinfettanti:
 – sali profumati e altre preparazioni per il bagno
 – preparazioni per profumeria o deodoranti per locali, ivi compresi
 preparazioni odorifere per cerimonie religiose:
-– – agarbatti» e altre preparazioni odorifere attive tramite combustione
+– – «agarbatti» e altre preparazioni odorifere attive tramite combustione
 – – altri
 – altri:
 – – soluzioni liquide per lenti a contatto o per occhi artificiali
 – altri
 Saponi; prodotti e preparazioni organici tensioattivi da usare come sapone,
 in barre, pani, pezzi o forme ottenute a stampo, anche contenenti sapone;
-carta, ovatte, feltri e stoffe non tessute, impregnati, spalmati o ricoperti di
-sapone o di detergenti:
+prodotti e preparazioni organici tensioattivi per la pulizia della pelle, sotto
+forma di liquido o di crema, condizionati per la vendita al minuto, anche
+contenenti sapone; carta, ovatte, feltri e stoffe non tessute, impregnati,
+spalmati o ricoperti di sapone o di detergenti:
+– saponi; prodotti e preparazioni organici tensioattivi, in barre, pani, pezzi o
+forme ottenute a stampo; carta, ovatte, feltri e stoffe non tessute,
+impregnati, spalmati o ricoperti di sapone o di detergenti:
+
+17
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+1100
+1990
+3000
+ex 3402.
+
+1110
+1190
+1210
+1290
+1310
+1390
+1900
+2000
+9000
+3403.
+
+1100
+.
+
+1900
+9100
+9900
+
+3405.
+
+1000
+2000
+3000
+4000
+9000
+3506.
+
+18
+
+– – da toeletta (compresi quelli ad uso medicinale)
+– – altri:
+– – – altri (oltre ai saponi ordinari)
 – prodotti e preparazioni organici tensioattivi per la pulizia della pelle,
 sotto forma di liquido o di crema, condizionati per la vendita al minuto,
 anche contenenti sapone
@@ -1317,49 +1453,6 @@ voce 3401; tranne i detersivi per tessili pronti all’uso delle voci di tariffa
 – agenti organici di superficie, anche condizionati per la vendita al minuto:
 – – anionici:
 – – – solfoleati
-
-Tassa d’incentivazione sui composti organici volatili
-
-N. di tariffa
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-11 90
-12 10
-12 90
-13 10
-13 90
-19 00
-20 00
-90 00
-3403.
-
-11 00
-.
-
-19 00
-91 00
-99 00
-
-3405.
-
-10 00
-20 00
-30 00
-40 00
-90 00
-3506.
-10 00
-
-91 10
-91 20
-91 90
-99 10
-99 90
-3707.
-
-814.018
-
 – – – altri
 – – cationici:
 – – – prodotti delle liste contenuti nella parte 1b
@@ -1398,38 +1491,30 @@ dei pavimenti o di altri rivestimenti di legno
 Colle e altri adesivi preparati, non nominati né compresi altrove; prodotti di
 ogni specie da usare come colle o adesivi, condizionati per la vendita al
 minuto come colle o adesivi, di peso netto non eccedente 1 kg:
-– prodotti di ogni specie da usare come colle o adesivi, condizionati per la
-vendita al minuto come colle o adesivi, di peso netto non eccedente 1 kg
-– – altri:
-– – adesivi a base di gomma o di materie plastiche (comprese le resine
-artificiali):
-– – – in solventi organici
-– – – in acqua
-– – – altri
-– – altri:
-– – – per l’alimentazione di animali
-– – – altri
-Preparazioni chimiche per usi fotografici, diverse dalle vernici, dalle colle,
-dagli adesivi e dalle preparazioni simili; prodotti non miscelati, presentati in
-dosi per usi fotografici oppure condizionati per la vendita al minuto per gli
-stessi usi e pronti per l’impiego:
 
-17
-
-814.018
-
-Protezione dell’equilibrio ecologico
+Tassa d’incentivazione sui composti organici volatili
 
 N. di tariffa
 
+814.018
+
 Prodotto(i)/Gruppo(i) di prodotti
 
-10 00
-90 00
+1000
+
+9110
+9120
+9190
+9910
+9990
+3707.
+
+1000
+9000
 3805.
 
-10 00
-90 00
+1000
+9000
 3808.
 
 5010
@@ -1445,20 +1530,25 @@ Prodotto(i)/Gruppo(i) di prodotti
 9900
 3809.
 
-10 10
-10 90
-91 00
-92 00
-93 00
-3810.
+1010
+1090
+9100
 
-10 00
-90 00
-3814.
-00 90
-
-18
-
+– prodotti di ogni specie da usare come colle o adesivi, condizionati per la
+vendita al minuto come colle o adesivi, di peso netto non eccedente 1 kg
+– altri:
+– – adesivi a base di gomma o di materie plastiche (comprese le resine
+artificiali):
+– – – in solventi organici
+– – – in acqua
+– – – altri
+– – altri:
+– – – per l’alimentazione di animali
+– – – altri
+Preparazioni chimiche per usi fotografici, diverse dalle vernici, dalle colle,
+dagli adesivi e dalle preparazioni simili; prodotti non miscelati, presentati in
+dosi per usi fotografici oppure condizionati per la vendita al minuto per gli
+stessi usi e pronti per l’impiego:
 – emulsioni per sensibilizzare le superfici
 – altri
 Essenze di trementina, di legno di pino o di cellulosa al solfato e altre
@@ -1498,6 +1588,53 @@ altrove:
 – – altri
 – altri:
 – – dei tipi utilizzati nell’industria tessile o nelle industrie simili
+
+19
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+9200
+9300
+3810.
+
+1000
+9000
+3814.
+0090
+3815.
+1100
+1200
+1900
+9000
+3817.
+0090
+3820. 0000
+3824.
+
+1010
+1090
+3000
+4000
+5000
+6000
+7100
+7200
+7300
+7400
+7500
+7600
+7700
+7800
+7900
+
+20
+
 – – dei tipi utilizzati nell’industria della carta o nelle industrie simili
 – – dei tipi utilizzati nell’industria del cuoio o nelle industrie simili
 Preparazioni per il decapaggio dei metalli; preparazioni disossidanti per
@@ -1511,54 +1648,13 @@ brasare, composte di metallo e di altri prodotti
 Solventi e diluenti organici compositi, non nominati né compresi altrove;
 preparazioni per togliere pitture e vernici:
 – altri
-
-Tassa d’incentivazione sui composti organici volatili
-
-N. di tariffa
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-3817.
-00 90
-3820. 00 00
-3824.
-
-10 10
-10 90
-30 00
-40 00
-50 00
-60 00
-7100
-7200
-7300
-7400
-7500
-7600
-7700
-7800
-7900
-
-8100
-8200
-8300
-
-90 11
-90 19
-
-3825.
-
-814.018
-
-90 91
-90 98
-
-10 00
-20 00
-30 00
-41 00
-49 00
-
+Preparazioni atte a iniziare o accelerare una reazione e preparazioni catalitiche, non nominate né comprese altrove
+– catalizzatori su supporti:
+– – aventi come sostanza attiva il nichel o un composto del nichel
+– – aventi come sostanza attiva un metallo prezioso o un composto di un
+metallo prezioso
+– – altri
+– altri
 Alchilbenzeni in miscele e alchilnaftaleni in miscele, diversi da quelli delle
 voci 2707 o 2902:
 – altri
@@ -1589,6 +1685,65 @@ contenenti clorofluorocarburi (CFC) o idroclorofluorocarburi (HCFC)
 – – altri
 – miscugli e preparazioni contenenti ossirano (ossido di etilene), polibromobifenili (PBB), policlorobifenili (PCB), policlorotrifenili (PCT) o
 fosfato di tris(2,3-dibromopropile):
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+8100
+8200
+8300
+
+9011
+9019
+
+3825.
+
+9091
+9098
+
+1000
+2000
+3000
+4100
+4900
+5000
+6100
+6900
+9010
+9090
+3901.
+
+1000
+2000
+3000
+9010
+9090
+
+3902.
+
+1000
+2000
+3000
+9010
+9090
+
+3903.
+1100
+1900
+2000
+3000
+9000
+3904.
+
+814.018
+
+1000
+2100
+2200
+
 – – contenenti ossirano (ossido di etilene)
 – – contenenti polibromobifenili (PBB), policlorotrifenili (PCT) o
 policlorobifenili (PCB)
@@ -1611,68 +1766,6 @@ contenenti COV [con bolletta di scorta per rifiuti speciali]):
 – residui di solventi organici:
 – – alogenati
 – – altri
-
-19
-
-814.018
-
-Protezione dell’equilibrio ecologico
-
-N. di tariffa
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-50 00
-61 00
-69 00
-90 10
-90 90
-3901.
-
-10 00
-20 00
-30 00
-90 10
-90 90
-
-3902.
-
-10 00
-20 00
-30 00
-90 10
-90 90
-
-3903.
-11 00
-19 00
-20 00
-30 00
-90 00
-3904.
-
-10 00
-21 00
-22 00
-30 00
-40 00
-50 00
-61 00
-69 00
-90 00
-
-3905.
-12 00
-19 00
-21 00
-29 00
-30 00
-91 00
-99 10
-99 90
-
-20
-
 – residui di liquidi decapanti per metalli, di liquidi idraulici, di liquidi
 per freni e di liquidi antigelo
 – altri rifiuti delle industrie chimiche o delle industrie connesse:
@@ -1707,6 +1800,65 @@ Polimeri di cloruro di vinile o di altre olefine alogenate, in forme primarie:
 – altro poli(vinilcloruro):
 – – non plastificato
 – – plastificato
+
+21
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+3000
+4000
+5000
+6100
+6900
+9000
+3905.
+1200
+1900
+2100
+2900
+3000
+9100
+9910
+9990
+3906.
+
+1000
+9010
+9090
+
+3907.
+
+1010
+1090
+2010
+2090
+3010
+3090
+4000
+5000
+6000
+7000
+9100
+9910
+9980
+3908.
+
+1000
+9000
+
+3909.
+1010
+1090
+2000
+
+22
+
 – copolimeri di cloruro di vinile e di acetato di vinile
 – altri copolimeri di cloruro di vinile
 – polimeri di cloruro di vinilidene
@@ -1728,60 +1880,6 @@ altri polimeri di vinile, in forme primarie:
 – – altri:
 – – – prodotti delle liste contenuti nella parte 1b
 – – – altri
-
-Tassa d’incentivazione sui composti organici volatili
-
-N. di tariffa
-
-3906.
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-10 00
-90 10
-90 90
-
-3907.
-
-10 10
-10 90
-20 10
-20 90
-30 10
-30 90
-40 00
-50 00
-60 00
-70 00
-91 00
-99 10
-99 80
-3908.
-
-814.018
-
-10 00
-90 00
-
-3909.
-10 10
-10 90
-20 00
-30 00
-40 10
-40 90
-50 00
-3910. 00 00
-3911.
-
-10 10
-10 90
-90 10
-90 90
-3912.
-11 00
-12 00
-
 Polimeri acrilici in forme primarie:
 – poli(metilmetacrilato)
 – altri:
@@ -1816,6 +1914,44 @@ Resine amminiche, resine fenoliche e poliuretani, in forme primarie:
 – prodotti delle liste contenuti nella parte 1b
 – altri
 – resine melamminiche
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+814.018
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+3000
+4010
+4090
+5000
+3910. 0000
+3911.
+
+1010
+1090
+9010
+9090
+3912.
+1100
+1200
+2000
+3110
+3190
+3910
+3990
+9010
+9090
+3913.
+1000
+9010
+9090
+3914.
+0010
+0090
+
 – altre resine amminiche
 – resine fenoliche:
 – – prodotti delle liste contenuti nella parte 1b
@@ -1837,34 +1973,6 @@ in forme primarie:
 – acetati di cellulosa:
 – – non plastificati
 – – plastificati
-
-21
-
-814.018
-
-Protezione dell’equilibrio ecologico
-
-N. di tariffa
-
-Prodotto(i)/Gruppo(i) di prodotti
-
-20 00
-31 10
-31 90
-39 10
-39 90
-90 10
-90 90
-3913.
-10 00
-90 10
-90 90
-3914.
-00 10
-00 90
-
-22
-
 – nitrati di cellulosa (compresi i collodi)
 – eteri di cellulosa:
 – – carbossimetilcellulosa e suoi sali:
@@ -1887,3 +1995,11 @@ Scambiatori di ioni a base di polimeri delle voci da 3901 a 3913, in forme
 primarie:
 – prodotti delle liste contenuti nella parte 1b
 – altri
+
+23
+
+814.018
+
+24
+
+Protezione dell’equilibrio ecologico
