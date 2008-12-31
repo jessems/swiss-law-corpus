@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2008-02-18"
-source: "https://www.lexfind.ch/tolv/122167/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ I. Allgemeine Bestimmungen
 gogische Hochschule Zürich (PHZH). Es stützt sich auf das Gesetz
 über die Pädagogische Hochschule Zürich (PHG vom 25. Oktober
 1999)3.
-§ 2.4 Für Aufgaben im Zusammenhang mit dem Aufnahme- Aufnahmeverfahren setzt die Schulleitung eine Aufnahmekommission ein. Die kommission
+§ 2.9 Für Aufgaben im Zusammenhang mit dem Aufnahmeverfah- Aufnahmeren setzt die Hochschulleitung eine Aufnahmekommission ein. Die kommission
 Aufgaben und die Zusammensetzung der Kommission werden in einer
 Richtlinie festgehalten.
 
@@ -42,7 +42,7 @@ Konferenz der kantonalen Erziehungsdirektoren (EDK)*.
 der Vorschulstufe und der Primarstufe vom 10. Juni 1999; Reglement über die
 Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom
 26. August 1999
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 1
 
@@ -57,9 +57,10 @@ b. einer Fachmaturität für das Berufsfeld Pädagogik.
 
 Deutschkenntnisse
 
-§ 5. Fremdsprachige Bewerberinnen und Bewerber, die auf
-Grund ihrer Vorbildung ohne Prüfungen zuzulassen sind, haben ausreichende Deutschkenntnisse nachzuweisen. Die Aufnahmekommission entscheidet im Einzelfall über die Zulassung. Sie kann eine
-Deutschprüfung anordnen.
+§ 5. Fremdsprachige Bewerberinnen und Bewerber, die aufgrund
+ihrer Vorbildung ohne Prüfungen zuzulassen sind, haben ausreichende
+Deutschkenntnisse nachzuweisen. Die Aufnahmekommission entscheidet im Einzelfall über die Zulassung. Sie kann eine Deutschprüfung
+anordnen.
 
 Leumund
 
@@ -77,7 +78,7 @@ zu entbinden und meldet der Aufnahmekommission Bedenken über
 die gesundheitliche Eignung. Diese ordnet weitere Abklärungen an
 wie insbesondere die Begutachtung durch eine spezialisierte Fachperson.
 2 Bestehen Zweifel an der persönlichen oder gesundheitlichen Eignung, kann die Aufnahmekommission Antrag auf Nichtaufnahme an
-die Prorektorin oder den Prorektor Ausbildung zuhanden der Schulleitung stellen.6
+die Prorektorin oder den Prorektor Ausbildung zuhanden der Hochschulleitung stellen.9
 
 Zulassung
 zum Aufnahmeverfahren
@@ -102,7 +103,7 @@ B. Allgemeines Aufnahmeverfahren für Personen ohne eidgenössisch
 anerkannte gymnasiale Maturität
 § 8.6 1 Für Bewerberinnen und Bewerber mit einem Abschluss Festlegung der
 einer anerkannten dreijährigen Fachmittelschule oder Diplommittel- Prüfungsfächer
-schule, einer Fachmaturität oder einer Berufsmaturität setzt die Ressortleitung Aufnahmeverfahren die Prüfungsfächer auf Grund eines von
+schule, einer Fachmaturität oder einer Berufsmaturität setzt die Ressortleitung Aufnahmeverfahren die Prüfungsfächer aufgrund eines von
 der Aufnahmekommission standardisierten Verfahrens fest.
 2 Für die übrigen Bewerberinnen und Bewerber wird individuell
 abgeklärt, in welchen Fächern eine Prüfung abzulegen ist. Den Entscheid, in welchen Fächern eine Prüfung abzulegen ist, fällt die Aufnahmekommission.
@@ -130,7 +131,7 @@ obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom
 Niveau B2 gemäss europäischem Sprachenportfolio (DELF B2, First
 Certificate of Cambridge, PLIDA B).
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 3
 
@@ -219,12 +220,11 @@ aus wichtigen Gründen erstreckt werden.
 
 C. Besondere Voraussetzungen
 § 19.7
-§ 20. 1 Zur Zulassung zu Weiterbildungsveranstaltungen, die auf Weiterbildungseiner Grundausbildung als Lehrkraft aufbauen, sind grundsätzlich und andere
-dieselben Voraussetzungen zu erfüllen wie für die entsprechende Lehrveranstaltungen
-Grundausbildung. Die Schulleitung kann hinsichtlich der allgemeinen
-Voraussetzungen Ausnahmen vorsehen.
+§ 20. 1 Zur Zulassung zu Weiterbildungsveranstaltungen, die auf Weiterbildung
+einer Grundausbildung als Lehrkraft aufbauen, sind grundsätzlich und Lehrverandieselben Voraussetzungen zu erfüllen wie für die entsprechende staltungen
+Grundausbildung. Die Hochschulleitung kann hinsichtlich der allgemeinen Voraussetzungen Ausnahmen vorsehen.9
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 5
 
@@ -236,14 +236,16 @@ Zulassung für das Studium an der Pädagogischen Hochschule – R
 Bewährung im Schuldienst die persönlichen Voraussetzungen für die
 Zulassung erfüllt sind. Auf Anordnung des zuständigen Prorektorats
 kann eine Eignungsklärung eingeleitet werden.
-3 Die Zulassungsvoraussetzungen zu anderen Veranstaltungen
-werden von der Schulleitung auf Grund der Anforderungen der jeweiligen Veranstaltung festgelegt.
+3 Die Zulassungsvoraussetzungen zu anderen Veranstaltungen werden von der Hochschulleitung aufgrund der Anforderungen der
+jeweiligen Veranstaltung festgelegt.9
 
 III. Anmeldeverfahren
 Anmeldung
 
 § 21.6 Das Immatrikulationsverfahren wird mit der schriftlichen
-Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Einzelheiten fest und veröffentlicht diese im Studienführer sowie auf der Homepage der PHZH. Eine verspätete Anmeldung kann nur unter Nachweis wichtiger Gründe erfolgen. Als solche gelten insbesondere
+Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Einzelheiten fest und veröffentlicht diese im Studienführer sowie auf der
+Homepage der PHZH. Eine verspätete Anmeldung kann nur unter
+Nachweis wichtiger Gründe erfolgen. Als solche gelten insbesondere
 Krankheit und Unfall. Für die Anmeldung zum Aufnahmeverfahren
 ist eine Anmeldegebühr zu entrichten. Diese richtet sich nach der Verordnung über die Studiengebühren an der Zürcher Fachhochschule2.
 
@@ -280,9 +282,10 @@ trikulation an der PHZH zum Studium zugelassen und erlangen die
 Berechtigung, Leistungen der PHZH in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn die Zulassungsvoraussetzungen erfüllt
 sind und die Semestergebühr bezahlt ist.6
 2 Sind die persönlichen Voraussetzungen gemäss § 8 Abs. 2 PHG3
-nicht erfüllt, gewährt die Schulleitung der Bewerberin oder dem
-Bewerber vor der Antragstellung an den Schulrat das rechtliche Gehör.
-3 Studierende, die an einer schweizerischen Pädagogischen Hochschule infolge Nichtbestehens von Prüfungen endgültig vom Weiterstudium in ihrem gewählten Studiengang ausgeschlossen wurden, werden nicht mehr zum Studium in diesem Studiengang zugelassen.
+nicht erfüllt, gewährt die Hochschulleitung der Bewerberin oder dem
+Bewerber das rechtliche Gehör.9
+3 Studierende, die an einer schweizerischen Pädagogischen Hochschule infolge Nichtbestehens von Prüfungen endgültig vom Weiterstudium in ihrem gewählten Studiengang ausgeschlossen wurden,
+werden nicht mehr zum Studium in diesem Studiengang zugelassen.
 § 26.6 Studierenden, die auf bewilligtes Gesuch an die PHZH Anrechnung von
 wechseln, können absolvierte Vorleistungen gemäss ECTS Kreditie- Vorleistungen
 rung angerechnet werden.
@@ -292,7 +295,7 @@ schule ist nicht gestattet.
 § 28.6 Die Studierenden sind verpflichtet, die Immatrikulation Immatrikulasemesterweise zu bestätigen und die Semestergebühr zu bezahlen, tionspflicht
 solange sie die Leistungen der PHZH beziehen.
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 7
 
@@ -323,7 +326,8 @@ Anspruch nehmen, müssen sich mittels Legitimationskarte ausweisen.6
 Namen, Zivilstand, Bürgerrecht und Bürgerort der Kanzlei der PHZH
 unter Vorlage der Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.6
 2 Adressänderungen sind innert zehn Tagen bekannt zu geben.
-Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
+Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt,
+wenn die Adressänderung nicht fristgerecht angezeigt wurde.
 
 Streichung der
 Immatrikulation
@@ -332,15 +336,14 @@ Immatrikulation
 
 Gründe
 
-§ 33.6 Die Streichung der Immatrikulation wird bewirkt durch:
+§ 33.9 Die Streichung der Immatrikulation wird bewirkt durch:
 a. schriftliche Austrittserklärung des oder der Studierenden.
-b. Entscheid des Schulrats:
+b. Entscheid der Hochschulleitung:
 1. bei schwerwiegendem Verstoss gegen die Disziplinarordnung,
-2. bei Dahinfallen der persönlichen Zulassungsvoraussetzungen.
-c. Entscheid der Schulleitung:
-1. bei definitivem Ausschluss infolge ungenügender Leistungen
+2. bei Dahinfallen der persönlichen Zulassungsvoraussetzungen,
+3. bei definitivem Ausschluss infolge ungenügender Leistungen
 oder mangelnder Eignung,
-2. bei Nichtbezahlung der Semestergebühren trotz Mahnung.
+4. bei Nichtbezahlung der Semestergebühren trotz Mahnung.
 
 8
 
@@ -381,11 +384,12 @@ OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am
 2006.
 5 Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
 2007.
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 9
 
 414.412
+
 6
 
 Zulassung für das Studium an der Pädagogischen Hochschule – R
@@ -395,5 +399,7 @@ Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
 7 Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
 8 Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar
 2008.
+9 Fassung gemäss B vom 1. Dezember 2008 (OS 64, 69). In Kraft seit 1. Januar
+2009.
 
 10
