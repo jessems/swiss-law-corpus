@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.16"
 title: "Gesetz über den Entschädigungsfonds für Tierverluste"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/113278/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20940"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ BGS 925.12
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2009 – 8
 
 925.16
 §2
@@ -93,6 +93,14 @@ Aufgehoben durch Änderung vom 2. Juni 2005.
 
 925.16
 § 51)
+Schlachtanlage Walterswil
+1
+Der Entschädigungsfonds für Tierverluste dient zusätzlich zu § 1 der
+Leistung von Beiträgen von 2/3, maximal jedoch Fr. 1.5 Mio., an die Kosten
+der Sanierung der Schlachtanlage Walterswil.
+2
+Die Gemeinden beteiligen sich an den verbleibenden Sanierungskosten
+nach Anzahl Einwohnerinnen und Einwohner (50 %) und Anzahl Grossvieheinheiten (50 %).
 §6
 Aufhebung bisherigen Rechts2)
 §7
@@ -102,8 +110,8 @@ Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsver
 1)
 2)
 
-Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 415); in Kraft am 1. Jan. 2006.
-Die Aufhebung der §§ 49 bis 49quinquies des G über das Gesundheitswesen (GS 19, 749), ist dort publiziert.
+Fassung gemäss Änderung vom 26. Febr. 2009 (GS 30, 121); in Kraft am 1. Jan. 2009.
+hinfällig
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2009 – 8
