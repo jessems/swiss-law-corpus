@@ -4,8 +4,8 @@ sr: "916.310.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/53"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente la concessione di contributi nell'allevamento di animali"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ nell’allevamento di animali
 
 916.310.31
 
-del 7 dicembre 1998 (Stato 1° gennaio 2008)
+del 7 dicembre 1998 (Stato 1° gennaio 2009)
 
 L’Ufficio federale dell’agricoltura,
-visti gli articoli 13 capoversi 2 e 3 nonché 29 capoverso 3 dell’ordinanza del
-14 novembre 20071 concernente l’allevamento di animali,2
+visti gli articoli 13 capoversi 2 e 3, 14, 15 capoverso 7 e 29 capoverso 3
+dell’ordinanza del 14 novembre 20071 sull’allevamento di animali,2
 ordina:
 
 Sezione 1:
@@ -56,8 +56,8 @@ RU 1999 448
 1
 RS 916.310
 2
-Nuovo testo giusta il n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6425).
+Nuovo testo giusta il n. I dell’O dell’UFAG dell'11 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6511).
 3
 Nuovo testo giusta il n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6425).
@@ -106,13 +106,12 @@ Riduzione dei contributi
 In caso di superamento del contributo massimo annuale per categoria animale sono
 ridotti in primo luogo i contributi per gli esami funzionali e in ultimo i contributi per
 il libro genealogico.
+Art. 3d8
 
-Sezione 2: Contributi all’esportazione
-Art. 4
+Termini, giorni di riferimento e periodi di riferimento
 
-Esigenze poste agli animali da esportare
-
-Vengono versati contributi all’esportazione per animali da allevamento e da reddito:8
+I termini per la presentazione delle domande nonché i giorni di riferimento e i
+periodi di riferimento per il conteggio dei contributi sono stabiliti nell’allegato.
 
 5
 6
@@ -121,6 +120,25 @@ Vengono versati contributi all’esportazione per animali da allevamento e da re
 
 2
 
+Introdotto dal n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6425).
+Introdotto dal n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6425).
+Introdotto dal n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6425).
+Introdotto dal n. I dell’O dell’UFAG dell'11 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6511).
+
+916.310.31
+
+Concessione di contributi nell’allevamento di animali
+
+Sezione 2: Contributi all’esportazione
+Art. 4
+
+Esigenze poste agli animali da esportare
+
+Vengono versati contributi all’esportazione per animali da allevamento e da reddito:9
 a.
 
 nati in Svizzera;
@@ -129,25 +147,15 @@ b.
 
 di qualità superiore alla media per quanto riguarda la morfologia e le prestazioni;
 
-Introdotto dal n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6425).
-Introdotto dal n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6425).
-Introdotto dal n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6425).
-Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
-(RU 2006 117).
-
-916.310.31
-
-Concessione di contributi nell’allevamento di animali
-
 c.
 
 sani, non feriti, ben nutriti e curati;
 
-d.9 con un certificato d’ascendenza ufficiale.
-Art. 510
+d.10
+
+con un certificato d’ascendenza ufficiale.
+
+Art. 511
 
 Contributi all’esportazione per i bovini
 
@@ -196,7 +204,7 @@ g.
 
 giovani animali femmina (da 10 a 20 mesi)
 
-600. 11
+600. 12
 
 2 Per l’esportazione in altri Paesi, per le singole categorie di animali vengono versati
 
@@ -204,32 +212,19 @@ contributi maggiorati di 200 franchi.
 3 Le vacche possono avere al massimo 5 anni di età ed essere in lattazione da al
 
 massimo 3 mesi.
-4 Le vacche e le giovenche gravide devono essere gravide di almeno 3 mesi.12
+4 Le vacche e le giovenche gravide devono essere gravide di almeno 3 mesi.13
 5 I giovani animali di età compresa tra 4 a 9 mesi possono essere esportati con o
 
 senza certificato d’ascendenza.
-Art. 613
-Art. 714
-
-Contributi all’esportazione per gli equini
-
-I contributi all’esportazione per gli equini delle razze riconosciute ammontano a:
 
 9
 10
 11
 12
 13
-14
 
-a.
-
-1000 franchi per animale di età compresa tra 2 a 3 anni;
-
-b.
-
-1300 franchi per animale di età compresa tra 3 a 8 anni.
-
+Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
+(RU 2006 117).
 Introdotta dal n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
 (RU 2006 117).
 Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
@@ -238,17 +233,28 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 15 nov. 2006, in vigore dal 
 (RU 2006 5245).
 Nuovo testo giusta il n. I dell’O dell’UFAG del 28 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6425).
-Abrogato dal n. I dell’O dell’UFAG del 16 dic. 2005, con effetto dal 1° feb. 2006
-(RU 2006 117).
-Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
-(RU 2006 117).
 
 3
 
 916.310.31
-Art. 8
 
 Agricoltura
+
+Art. 614
+Art. 715
+
+Contributi all’esportazione per gli equini
+
+I contributi all’esportazione per gli equini delle razze riconosciute ammontano a:
+a.
+
+1000 franchi per animale di età compresa tra 2 a 3 anni;
+
+b.
+
+1300 franchi per animale di età compresa tra 3 a 8 anni.
+
+Art. 8
 
 Contributi all’esportazione per gli ovini e i caprini
 
@@ -271,4 +277,210 @@ Sezione 3: Entrata in vigore
 Art. 9
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
+14
+15
+
 4
+
+Abrogato dal n. I dell’O dell’UFAG del 16 dic. 2005, con effetto dal 1° feb. 2006
+(RU 2006 117).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 16 dic. 2005, in vigore dal 1° feb. 2006
+(RU 2006 117).
+
+Concessione di contributi nell’allevamento di animali
+
+916.310.31
+Allegato16
+(art. 3d)
+
+1. Allevamento di bovini
+
+Animali iscritti nel libro genealogico
+e animali non iscritti nel libro
+genealogico facenti parte di effettivi
+che vi sono iscritti
+Apprezzamenti della conformazione
+Campioni di latte 1° trimestre
+Campioni di latte 2° trimestre
+Campioni di latte 3° trimestre
+Campioni di latte 4° trimestre
+Esami della produzione di carne
+
+Giorno di riferimento/
+periodo di riferimento
+
+Termine per la
+presentazione
+della domanda
+
+31 agosto
+
+30 settembre
+
+1° novembre–31 ottobre
+16 dicembre–31 marzo
+1° aprile–30 giugno
+1° luglio–30 settembre
+1° ottobre–15 dicembre
+1° dicembre–30 novembre
+
+30 novembre
+15 aprile
+15 luglio
+15 ottobre
+20 dicembre
+15 dicembre
+
+Periodo di riferimento
+
+Termine per la
+presentazione
+della domanda
+
+1° dicembre–30 novembre
+1° novembre–31 ottobre
+1° novembre–31 ottobre
+1° novembre–31 ottobre
+
+15 dicembre
+30 novembre
+30 novembre
+30 novembre
+
+Giorno di riferimento/
+periodo di riferimento
+
+Termine per la
+presentazione
+della domanda
+
+Effettivo medio di animali iscritti
+nel libro genealogico nei seguenti
+4 giorni di riferimento:
+31 marzo, 30 giugno,
+30 settembre e 31 dicembre
+1° gennaio–31 dicembre
+1° gennaio–31 dicembre
+
+9 gennaio
+
+2. Allevamento di equini
+
+Puledri identificati e registrati
+Esami funzionali
+Esami degli stalloni in una stazione
+Esami degli stalloni nell’azienda
+
+3. Allevamento di suini
+
+Animali iscritti nel libro genealogico
+
+Esami nell’azienda
+Esami in una stazione
+
+16
+
+9 gennaio
+9 gennaio
+
+Introdotto dal n. II dell’O dell’UFAG dell'11 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6511).
+
+5
+
+916.310.31
+
+Agricoltura
+
+Giorno di riferimento/
+periodo di riferimento
+
+Infrastruttura necessaria alla realizzazione
+1° gennaio–31 dicembre
+degli esami in una stazione, al rilevamento
+e alla valutazione dei dati relativi alla fecondità e alla macellazione, alla determinazione
+dei caratteri-traccia genotipici e alla pubblicazione e divulgazione dei risultati zootecnici
+
+Termine per la
+presentazione
+della domanda
+
+9 gennaio
+
+4. Allevamento di ovini (escluse le pecore da latte)
+
+Animali iscritti nel libro genealogico
+
+Giorno di riferimento
+
+Termine per la
+presentazione
+della domanda
+
+1° maggio
+
+15 giugno
+
+5. Allevamento di caprini e di pecore da latte
+
+Animali iscritti nel libro genealogico
+e animali non iscritti nel libro
+genealogico facenti parte di effettivi
+che vi sono iscritti
+Esami dell’attitudine lattifera
+Esami della capacità di sviluppo
+dei caprini
+
+Giorno di riferimento/
+periodo di riferimento
+
+Termine per la
+presentazione
+della domanda
+
+1° maggio
+
+15 giugno
+
+1° dicembre–30 novembre
+1° dicembre–30 novembre
+
+15 dicembre
+15 dicembre
+
+6. Allevamento di camelidi del nuovo mondo
+
+Animali iscritti nel libro genealogico
+
+Giorno di riferimento
+
+Termine per la
+presentazione
+della domanda
+
+31 agosto
+
+30 settembre
+
+7. Misure di conservazione delle razze svizzere
+
+Conservazione della razza delle Franches
+Montagnes
+Conteggi per progetti di conservazione
+delle razze svizzere
+
+6
+
+Periodo di riferimento
+
+Termine per la
+presentazione
+della domanda
+
+1° dicembre–30 novembre
+
+15 dicembre
+
+1° dicembre–30 novembre
+
+15 dicembre
