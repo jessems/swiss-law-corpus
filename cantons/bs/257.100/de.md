@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.100"
 title: "Strafprozessordnung des Kantons Basel-Stadt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/13876/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3351"
 format: "pdf"
 ---
@@ -1774,20 +1774,18 @@ Person bestimmte oder von ihr herrührende Mitteilungen entgegennehmen oder weit
 an Fernmeldeeinrichtungen kann stets überwacht werden, wenn der
 Verdacht begründet ist, dass die angeschuldigte oder verdächtige Person ihn benutzt.
 3
-Die Vorsteherin oder der Vorsteher des Sicherheitsdepartementes19)
+Die Vorsteherin oder der Vorsteher des zuständigen Departements
 kann zur Verhinderung eines Verbrechens oder Vergehens, dessen
 Schwere oder Eigenart den Eingriff rechtfertigt, den Post- und Fernmeldeverkehr überwachen oder technische Überwachungsgeräte einsetzen lassen, wenn bestimmte Umstände auf die Vorbereitung einer
 solchen Tat schliessen lassen und wenn die notwendigen Ermittlungen
-ohne die Überwachungen wesentlich erschwert würden.
+ohne die Überwachungen wesentlich erschwert würden.19)
 
 19)
 
-§ 86 Abs. 3: Umbenennung «Polizei- und Militärdepartement des Kantons
-Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
-RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
+§ 86 Abs. 3 in der Fassung von Abschn. II. 7. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 33
-1. 1. 2007 75
+1. 1. 2009 81
 
 257.100
 
@@ -1796,9 +1794,9 @@ Strafprozess · Rechtshilfe · Opferhilfe
 Verfahren
 § 87. Die Staatsanwaltschaft reicht innert 24 Stunden eine Abschrift
 ihrer Verfügung samt den Akten und einer kurzen Begründung der
-Haftrichterin oder dem Haftrichter zur Genehmigung ein, wenn die
-geheime Überwachung nicht in der Öffentlichkeit erfolgt. Die Vorsteherin oder der Vorsteher des Sicherheitsdepartements20) verfährt in
-gleicher Weise.
+Haftrichterin oder dem Haftrichter zur Genehmigung ein, wenn die geheime Überwachung nicht in der Öffentlichkeit erfolgt. Die Vorsteherin
+oder der Vorsteher des zuständigen Departements verfährt in gleicher
+Weise.20)
 2
 Die Haftrichterin oder der Haftrichter prüft die Verfügung anhand
 der Begründung und der Akten, verlangt, falls erforderlich, ergänzende Angaben und entscheidet innert vier Tagen. Die Verfügung wird
@@ -1832,7 +1830,7 @@ verfolgt werden, wenn auch bezüglich dieser Taten die Voraussetzungen der Über
 
 34
 
-§ 87 Abs. 1: Siehe Fussnote 19.
+§ 87 Abs. 1 in der Fassung von Abschn. II. 7. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 Strafprozessordnung
 
