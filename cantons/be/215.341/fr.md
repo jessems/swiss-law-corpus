@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341"
 title: "Gesetz über die amtliche Vermessung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120831/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21866"
 format: "pdf"
 ---
@@ -267,10 +267,11 @@ Mise à l'enquête publique
 après achèvement d'un premier relevé, la commune met à l'enquête publique, pendant 30 jours, le plan du
 registre foncier, les autres extraits du catalogue des données établis en vue de la tenue du registre foncier
 et, le cas échéant, le plan des zones de glissement.
-2 Toute personne touchée dans ses intérêts dignes de protection peut participer à la procédure en attirant
+2 Toute personne particulièrement atteinte et touchée dans ses intérêts dignes de protection [Teneur du
 
-l'attention de la commune, par écrit, sur les erreurs et les lacunes de la mensuration pendant la mise à
-l'enquête publique.
+10. 4. 2008] peut participer à la procédure en attirant l'attention de la commune, par écrit, sur les erreurs et
+
+les lacunes de la mensuration pendant la mise à l'enquête publique.
 3 La commune organise des pourparlers de conciliation. Après avoir fait supprimer les erreurs et les
 
 lacunes éventuelles, elle remet le dossier, accompagné de son rapport et de sa proposition, au service
@@ -577,7 +578,7 @@ Les anciennes prescriptions techniques sont applicables à la mise à jour des o
 exécutées selon les anciennes dispositions.
 Art. 54
 Modification d'un acte législatif
-La loi du 28 mai 1911 sur l'introduction du Code civil suisse [RSB 211.1] (LiCCS) est modifiée comme suit:
+La loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] est modifiée comme suit:
 Art. 55
 Abrogation d'actes législatifs
 Les textes législatifs suivants sont abrogés:
@@ -615,7 +616,9 @@ Ces articles entreront en vigueur le 1er janvier 1998.
 Appendice
 15.1.1996 L
 ROB 96–60; en vigueur dès le 1. 9. 1996
-Modification
+Modifications
 28.11.2006 L
 
 ROB 07–89; en vigueur dès le 1. 1. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
