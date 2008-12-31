@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordinanza del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza sulla sorveglianza, OS)"
 short: "OS"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20070901-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla sorveglianza delle imprese di assicurazione private
 (Ordinanza sulla sorveglianza, OS)
-del 9 novembre 2005 (Stato 1° settembre 2007)
+del 9 novembre 2005 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 vista la legge del 17 dicembre 20041 sulla sorveglianza degli assicuratori (LSA);
@@ -82,8 +82,10 @@ Captive di riassicurazione
 
 detenute da una o più società commerciali, industriali o di finanziamento e che
 riassicurano esclusivamente i rischi di queste società.
-2 Se la struttura dei rischi è complessa o se i rischi finanziari sono elevati, l’autorità
-di sorveglianza può dichiarare applicabili nel singolo caso gli articoli 41–53.
+2 Se la struttura dei rischi è complessa o se i rischi finanziari sono elevati, l’Autorità
+
+federale di vigilanza sui mercati finanziari (FINMA) può dichiarare applicabili nel
+singolo caso gli articoli 41–53.5
 
 Titolo secondo: Avvio dell’attività assicurativa
 Capitolo 1: In generale
@@ -91,9 +93,9 @@ Art. 3
 
 Estensione dell’autorizzazione
 
-1 L’autorità di sorveglianza rilascia l’autorizzazione per l’esercizio dell’attività in
+1 La FINMA6 rilascia l’autorizzazione per l’esercizio dell’attività in uno o più rami
 
-uno o più rami assicurativi secondo l’allegato 1.
+assicurativi secondo l’allegato 1.
 2 L’autorizzazione a esercitare un ramo dell’assicurazione contro i danni permette
 
 pure di esercitare i rami assicurativi B1–B13, B16 e B18, sempre che questi rischi:
@@ -129,34 +131,44 @@ Art. 4
 
 Autorizzazione in caso di fusioni, scissioni e trasformazioni
 
-1 L’autorità di sorveglianza rilascia l’autorizzazione di cui all’articolo 3 capoverso 2
+1 La FINMA rilascia l’autorizzazione di cui all’articolo 3 capoverso 2 LSA, se è
 
-LSA, se è garantita la protezione degli assicurati, in particolare dai rischi d’insolvenza dell’impresa di assicurazione assuntrice e dagli abusi.
+garantita la protezione degli assicurati, in particolare dai rischi d’insolvenza
+dell’impresa di assicurazione assuntrice e dagli abusi.
+
+5
+6
+
+2
+
+Nuovo testo giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+Nuova espressione giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica è tenuto conto in
+tutto il presente testo.
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 2 In caso di fusioni, scissioni e trasformazioni, le imprese interessate devono assicu-
 
 rarsi che i contratti di assicurazione siano mantenuti invariati.
 3 La richiesta dell’iscrizione di fusioni, scissioni e trasformazioni nel registro di
 
 commercio può essere fatta solo dopo l’ottenimento dell’autorizzazione.
-
-2
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 4 Se le fusioni, le scissioni o le trasformazioni di cui all’articolo 3 capoverso 2 LSA
-sono state iscritte nel registro di commercio senza l’autorizzazione dell’autorità di
-sorveglianza, questa dispone, a spese delle società interessate, i provvedimenti
-necessari per ripristinare la situazione legale.
 
+sono state iscritte nel registro di commercio senza l’autorizzazione della FINMA,
+questa dispone, a spese delle società interessate, i provvedimenti necessari per
+ripristinare la situazione legale.
 Art. 5
 
 Obbligo di comunicazione in caso di modifiche del piano d’esercizio
 
 Modifiche del piano d’esercizio secondo l’articolo 5 capoverso 2 LSA devono essere
-comunicate all’autorità di sorveglianza entro quindici giorni dal momento in cui
-interviene il relativo fatto.
+comunicate alla FINMA entro quindici giorni dal momento in cui interviene il
+relativo fatto.
 
 Capitolo 2: Condizioni per l’autorizzazione
 Sezione 1: Capitale minimo
@@ -168,7 +180,7 @@ Principio
 
 della determinazione del capitale minimo è considerato il ramo o il rischio con
 l’importo più elevato.
-2 ...5
+2 …7
 
 Art. 7
 
@@ -176,6 +188,9 @@ Assicurazione sulla vita
 
 Per le imprese di assicurazione che esercitano l’assicurazione sulla vita, il capitale
 minimo ammonta a:
+
+7
+
 a.
 
 5 milioni di franchi per i rami assicurativi A2.1, A2.4 e A7 come pure per i
@@ -198,22 +213,19 @@ d.
 copertura totale (gestione del processo di risparmio nella previdenza professionale, con copertura del capitale, garanzia del tasso di interesse minimo e
 dell’aliquota di conversione).
 
-Art. 8
-
-Assicurazione contro i danni
-
-Per le imprese di assicurazione che esercitano l’assicurazione contro i danni, il
-capitale minimo ammonta a:
-5
-
 Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
 
 3
 
 961.011
+Art. 8
 
 Assicurazione privata
 
+Assicurazione contro i danni
+
+Per le imprese di assicurazione che esercitano l’assicurazione contro i danni, il
+capitale minimo ammonta a:
 a.
 
 8 milioni di franchi per i rami assicurativi B1–B8 e B10–B15;
@@ -240,9 +252,9 @@ Art. 10
 
 Deroga al capitale minimo
 
-In circostanze particolari, segnatamente se l’esposizione dell’impresa di assicurazione ai rischi e il volume degli affari previsto lo giustificano, l’autorità di sorveglianza
-può, entro i limiti legali di cui all’articolo 8 capoverso 1 LSA, ammettere deroghe
-agli importi secondo gli articoli 7–9.
+In circostanze particolari, segnatamente se l’esposizione dell’impresa di assicurazione ai rischi e il volume degli affari previsto lo giustificano, la FINMA può, entro i
+limiti legali di cui all’articolo 8 capoverso 1 LSA, ammettere deroghe agli importi
+secondo gli articoli 7–9.
 
 Sezione 2: Fondo d’organizzazione
 Art. 11
@@ -250,14 +262,14 @@ Art. 11
 
 mo. Esso può essere impiegato per scopi diversi da quelli menzionati nell’articolo 10
 capoverso 1 LSA al più presto tre anni dopo essere stato costituito e solo d’intesa
-con l’autorità di sorveglianza.
+con la FINMA.
 2 Per le imprese di assicurazione autorizzate all’esercizio del ramo assicurativo C3,
 
 il fondo d’organizzazione ammonta almeno a 300 000 franchi.
-3 L’autorità di sorveglianza può esigere l’aumento o la ricostituzione del fondo
+3 La FINMA può esigere l’aumento o la ricostituzione del fondo d’organizzazione,
 
-d’organizzazione, qualora il conto annuale dovesse presentare una perdita o
-l’impresa di assicurazione pianificasse un’estensione straordinaria della sua attività.
+qualora il conto annuale dovesse presentare una perdita o l’impresa di assicurazione
+pianificasse un’estensione straordinaria della sua attività.
 
 Capitolo 3: Disposizioni sulla garanzia
 Art. 12
@@ -268,27 +280,26 @@ Consiglio di amministrazione
 
 nel suo insieme i compiti di sorveglianza e di direzione generale dell’impresa di
 assicurazione; in particolare bisogna garantire il possesso delle necessarie conoscenze in materia di assicurazioni.
-2 Il curriculum vitae di ogni nuovo membro del consiglio di amministrazione va
-
-inviato all’autorità di sorveglianza entro quindici giorni dalla nomina.
 
 4
 
 Ordinanza sulla sorveglianza
 
-Art. 13
-
 961.011
+
+2 Il curriculum vitae di ogni nuovo membro del consiglio di amministrazione va
+
+inviato alla FINMA entro quindici giorni dalla nomina.
+Art. 13
 
 Doppia funzione
 
 1 Il presidente del consiglio di amministrazione non può essere allo stesso tempo
 
 presidente della direzione.
-2 In
+2 In singoli casi motivati, la FINMA può autorizzare eccezioni a favore dell’impresa
 
-singoli casi motivati, l’autorità di sorveglianza può autorizzare eccezioni a
-favore dell’impresa di assicurazione, subordinandole a condizioni.
+di assicurazione, subordinandole a condizioni.
 Art. 14
 
 Gestione
@@ -296,9 +307,9 @@ Gestione
 1 Le persone responsabili della gestione devono disporre delle conoscenze necessarie
 
 per dirigere i settori dell’impresa di assicurazione loro sottoposti.
-2 Il curriculum vitae di ogni nuovo membro della direzione va inviato all’autorità di
+2 Il curriculum vitae di ogni nuovo membro della direzione va inviato alla FINMA
 
-sorveglianza entro quindici giorni dalla nomina.6
+entro quindici giorni dalla nomina.8
 
 Capitolo 4:
 Disposizioni complementari per le imprese di assicurazione estere
@@ -315,7 +326,7 @@ patrimoniali di cui all’articolo 79 capoverso 1 lettera a, b, e o g, nella mis
 10 per cento del margine di solvibilità richiesto, ma almeno il più elevato degli
 importi menzionati nel seguito:
 
-6
+8
 
 a.
 
@@ -363,21 +374,20 @@ zera e assume la direzione effettiva della sede per l’insieme degli affari svi
 2 Egli deve disporre delle conoscenze necessarie per esercitare l’attività assicurativa.
 3 Il curriculum vitae di ogni nuovo mandatario generale e la procura della direzione
 
-vanno inviati all’autorità di sorveglianza prima della designazione.
+vanno inviati alla FINMA prima della designazione.
 Art. 17
 
 Obblighi e attribuzioni
 
-1 Il
+1 Il mandatario generale rappresenta l’impresa di assicurazione estera di fronte alla
 
-mandatario generale rappresenta l’impresa di assicurazione estera di fronte
-all’autorità di sorveglianza e a terzi in ogni affare concernente l’esecuzione della
-legislazione sulla sorveglianza delle assicurazioni. Egli ha in particolare gli obblighi
-e le attribuzioni seguenti:
+FINMA e a terzi in ogni affare concernente l’esecuzione della legislazione sulla
+sorveglianza delle assicurazioni. Egli ha in particolare gli obblighi e le attribuzioni
+seguenti:
 a.
 
 acquisto o alienazione, per conto dell’impresa di assicurazione, di elementi
-patrimoniali per la prestazione o il mutamento della cauzione o del patrimonio vincolato secondo le istruzioni dell’impresa di assicurazione o le disposizioni dell’autorità di sorveglianza;
+patrimoniali per la prestazione o il mutamento della cauzione o del patrimonio vincolato secondo le istruzioni dell’impresa di assicurazione o le disposizioni della FINMA;
 
 b.
 
@@ -440,17 +450,17 @@ Conservazione degli atti
 1 Il mandatario generale conserva i documenti del portafoglio svizzero delle assicu-
 
 razioni nella sede dell’insieme degli affari svizzeri e tiene i relativi libri e registri.
-2 A richiesta motivata e col consenso dell’autorità di sorveglianza, taluni atti posso-
+2 A richiesta motivata e col consenso della FINMA, taluni atti possono essere con-
 
-no essere conservati in un altro luogo.
+servati in un altro luogo.
 Art. 20
 
 Attività all’estero
 
 1 Imprese di assicurazione estere che dalla Svizzera esercitano l’attività esclusiva-
 
-mente all’estero devono provare che sono autorizzate ad esercitare l’attività assicurativa nel proprio Stato di sede e che l’autorità di sorveglianza dello Stato di sede è
-d’accordo con l’istituzione di una succursale in Svizzera.
+mente all’estero devono provare che sono autorizzate a esercitare l’attività assicurativa nel proprio Stato di sede e che l’autorità di sorveglianza dello Stato di sede è
+d’accordo con l’istituzione di una succursale in Svizzera.9
 2 Le disposizioni concernenti il mandatario generale si applicano per analogia.
 
 Titolo terzo: Solvibilità
@@ -479,6 +489,11 @@ Test svizzero di solvibilità (SST): determinazione dei fondi propri necessari
 in funzione dei rischi cui è esposta l’impresa di assicurazione (capitale previsto) nonché dei fondi propri computabili (capitale sopportante i rischi).
 
 2 Entrambi i metodi devono essere applicati in modo indipendente l’uno dall’altro.
+
+9
+
+Nuovo testo giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
 
 7
 
@@ -598,8 +613,9 @@ Indice dei premi
 di competenza. È determinante l’importo più elevato.
 2 Se non è possibile determinare con esattezza i premi dei rami assicurativi B11, B12
 
-e B13, la loro attribuzione può avvenire, con il consenso dell’autorità di sorveglianza, mediante metodi statistici. Gli importi dei premi di questi rami assicurativi sono
-in ogni caso maggiorati del 50 per cento.
+e B13, la loro attribuzione può avvenire, con il consenso della FINMA, mediante
+metodi statistici. Gli importi dei premi di questi rami assicurativi sono in ogni caso
+maggiorati del 50 per cento.
 3 L’indice dei premi si ottiene come segue:
 
 a.
@@ -636,9 +652,8 @@ maggiorati delle riserve per sinistri in sospeso costituite alla fine dell’ult
 2 Se non è possibile determinare con esattezza i sinistri, le riserve o i regressi dei
 
 rami assicurativi B11, B12 e B13, la loro attribuzione può avvenire, con il consenso
-dell’autorità di sorveglianza, mediante metodi statistici. Gli importi per sinistri,
-riserve o regressi per questi rami assicurativi sono in ogni caso maggiorati del 50 per
-cento.
+della FINMA, mediante metodi statistici. Gli importi per sinistri, riserve o regressi
+per questi rami assicurativi sono in ogni caso maggiorati del 50 per cento.
 3 L’indice dei sinistri si ottiene come segue:
 
 a.
@@ -809,9 +824,9 @@ h.
 nell’assicurazione sulla vita, le riserve per la partecipazione futura alle
 eccedenze, nella misura in cui questa non sia ancora stata assegnata agli stipulanti.
 
-2 Su richiesta motivata dell’impresa di assicurazione, l’autorità di sorveglianza può
+2 Su richiesta motivata dell’impresa di assicurazione, la FINMA può autorizzare il
 
-autorizzare il computo di altri elementi quali fondi propri, in particolare:
+computo di altri elementi quali fondi propri, in particolare:
 a.
 
 12
@@ -922,10 +937,10 @@ dell’impresa di assicurazione;
 g.
 
 essi non possono essere rimborsati anticipatamente su iniziativa del portatore
-e solo con il previo consenso dell’autorità di sorveglianza. Il consenso deve
-essere chiesto almeno sei mesi prima del termine previsto per il rimborso.
-L’autorità di sorveglianza rilascia l’autorizzazione se l’impresa di assicurazione dimostra che il rimborso non ha per effetto che il margine di solvibilità
-disponibile scenda al di sotto del margine di solvibilità richiesto.
+e solo con il previo consenso della FINMA. Il consenso deve essere chiesto
+almeno sei mesi prima del termine previsto per il rimborso. La FINMA rilascia l’autorizzazione se l’impresa di assicurazione dimostra che il rimborso
+non ha per effetto che il margine di solvibilità disponibile scenda al di sotto
+del margine di solvibilità richiesto.
 
 2 Per il computo degli strumenti ibridi valgono le seguenti limitazioni:
 
@@ -950,10 +965,10 @@ Controllo e rapporto
 1 L’impresa di assicurazione incarica un organo interno di svolgere il controllo del
 
 margine di solvibilità disponibile. Tale organo allestisce un rapporto alla fine di ogni
-esercizio e lo sottopone alla direzione e all’autorità di sorveglianza entro tre mesi.
-2 In situazioni particolari l’autorità di sorveglianza può ordinare che il rapporto sia
+esercizio e lo sottopone alla direzione e alla FINMA entro tre mesi.
+2 In situazioni particolari la FINMA può ordinare che il rapporto sia allestito più di
 
-allestito più di una volta all’anno.
+una volta all’anno.
 
 Capitolo 3: Test svizzero di solvibilità (SST)
 Sezione 1: Capitale previsto
@@ -972,18 +987,18 @@ minimo di cui al capoverso 4.
 2 Il capitale sopportante i rischi è la differenza tra il valore conforme al mercato
 
 degli investimenti e la stima migliore di sconto degli obblighi attuariali.
-3 Il valore soglia del capitale sopportante i rischi è il valore che è inferiore a tale
 
-capitale solo con un dato livello di probabilità che si verifichi un evento. L’autorità
 14
 
 Ordinanza sulla sorveglianza
 
 961.011
 
-di sorveglianza definisce detto livello di probabilità. L’autorità di sorveglianza
-annuncia modifiche nella determinazione del livello di probabilità almeno un anno
-civile prima della loro entrata in vigore.
+3 Il valore soglia del capitale sopportante i rischi è il valore che è inferiore a tale
+
+capitale solo con un dato livello di probabilità che si verifichi un evento. La FINMA
+definisce detto livello di probabilità. La FINMA annuncia modifiche nella determinazione del livello di probabilità almeno un anno civile prima della loro entrata in
+vigore.
 4 L’importo minimo è il fabbisogno di capitale necessario per costituire il capitale
 sopportante i rischi da impiegare durante la liquidazione degli obblighi attuariali.
 
@@ -1006,9 +1021,9 @@ c.
 un procedimento di aggregazione che coniuga i risultati del modello e
 dell’analisi degli scenari.
 
-2 L’autorità di sorveglianza definisce i rischi rilevanti per la determinazione del
+2 La FINMA definisce i rischi rilevanti per la determinazione del capitale previsto;
 
-capitale previsto; di regola si tratta di rischi finanziari e assicurativi.
+di regola si tratta di rischi finanziari e assicurativi.
 3 Per la determinazione del capitale previsto, gli attivi sono stimati in base al merca-
 
 to e il capitale straniero è stimato con il migliore valore di stima (allegato 3).
@@ -1030,21 +1045,18 @@ Modello di quantificazione dei rischi
 1 Ogni impresa di assicurazione deve disporre di un modello di quantificazione dei
 
 rischi.
-2 L’autorità di sorveglianza definisce un modello standardizzato che è allestito in
+2 La FINMA definisce un modello standardizzato che è allestito in modo uniforme
 
-modo uniforme per i rischi finanziari di tutte le imprese di assicurazione e in modo
-differenziato per i rischi assicurativi dei diversi tipi di assicurazione. Essa può esigere il relativo adeguamento oppure l’utilizzazione di un modello interno se il modello
-standard non corrisponde sufficientemente alla specifica situazione di rischio di
-un’impresa di assicurazione.
+per i rischi finanziari di tutte le imprese di assicurazione e in modo differenziato per
+i rischi assicurativi dei diversi tipi di assicurazione. Essa può esigere il relativo
+adeguamento oppure l’utilizzazione di un modello interno se il modello standard non
+corrisponde sufficientemente alla specifica situazione di rischio di un’impresa di
+assicurazione.
 3 Le imprese di assicurazione possono utilizzare parzialmente o totalmente modelli
 
-propri (modelli interni) di quantificazione dei rischi, purché siano autorizzati
-dall’autorità di sorveglianza. L’autorizzazione è concessa se sono adempiute le
-condizioni qualitative, quantitative e organizzative dell’autorità di sorveglianza.
-4I
-
-modelli di quantificazione dei rischi devono essere regolarmente controllati
-dall’impresa di assicurazione ed eventualmente adeguati.
+propri (modelli interni) di quantificazione dei rischi, purché siano autorizzati dalla
+FINMA. L’autorizzazione è concessa se sono adempiute le condizioni qualitative,
+quantitative e organizzative della FINMA.
 
 15
 
@@ -1052,30 +1064,36 @@ dall’impresa di assicurazione ed eventualmente adeguati.
 
 Assicurazione privata
 
+4I
+
+modelli di quantificazione dei rischi devono essere regolarmente controllati
+dall’impresa di assicurazione ed eventualmente adeguati.
+
 5 La scelta, il cambiamento e le modifiche sostanziali del modello necessitano
-dell’approvazione all’autorità di sorveglianza.
+dell’approvazione alla FINMA.
 
 Art. 44
 
 Scenari
 
-1 L’autorità di sorveglianza definisce eventi ipotetici oppure la combinazione di
+1 La FINMA definisce eventi ipotetici oppure la combinazione di eventi (scenari)
 
-eventi (scenari) che possono verificarsi entro un anno con una determinata probabilità e che in una determinata misura influiscono sfavorevolmente sull’impresa di
-assicurazione. Essa stabilisce la probabilità di realizzazione di tali scenari.
+che possono verificarsi entro un anno con una determinata probabilità e che in una
+determinata misura influiscono sfavorevolmente sull’impresa di assicurazione. Essa
+stabilisce la probabilità di realizzazione di tali scenari.
 2 L’impresa di assicurazione definisce scenari propri che tengono conto della situa-
 
 zione di rischio individuale dell’impresa di assicurazione.
-3 In caso di situazioni di rischio particolari, l’impresa di assicurazione presenta
+3 In caso di situazioni di rischio particolari, l’impresa di assicurazione presenta alla
 
-all’autorità di sorveglianza domanda di modifica degli scenari dati.
+FINMA domanda di modifica degli scenari dati.
 Art. 45
 
 Aggregazione
 
-L’autorità di sorveglianza stabilisce come i risultati dell’analisi dei modelli di quantificazione dei rischi e i risultati dell’analisi degli scenari devono essere aggregati.
-Per i modelli interni, essa può autorizzare su domanda anche altri procedimenti di
-aggregazione.
+La FINMA stabilisce come i risultati dell’analisi dei modelli di quantificazione dei
+rischi e i risultati dell’analisi degli scenari devono essere aggregati. Per i modelli
+interni, essa può autorizzare su domanda anche altri procedimenti di aggregazione.
 Art. 46
 
 Procedimento di determinazione
@@ -1084,10 +1102,10 @@ Procedimento di determinazione
 
 razione sulla vita, occorre considerare le garanzie sostanziali e le opzioni integrate
 nei prodotti.
-2 L’autorità di sorveglianza può su domanda autorizzare che gli effetti di diversifica-
+2 La FINMA può su domanda autorizzare che gli effetti di diversificazione risultanti
 
-zione risultanti dalla struttura di un gruppo assicurativo siano considerate nella
-costituzione del capitale previsto. Il calcolo di tali effetti deve tenere conto in particolare della limitata fungibilità del capitale.
+dalla struttura di un gruppo assicurativo siano considerate nella costituzione del
+capitale previsto. Il calcolo di tali effetti deve tenere conto in particolare della limitata fungibilità del capitale.
 
 Sezione 2: Capitale sopportante i rischi
 Art. 47
@@ -1100,17 +1118,19 @@ essere libero e non gravato. Esso è ottenuto sommando il capitale di base e il 
 2 Il capitale complementare può essere computato al massimo al 100 per cento del
 
 capitale di base. È eccettuato il capitale complementare inferiore di cui all’articolo 49 capoverso 2, che è computabile al massimo al 50 per cento del capitale di base.
-3 L’autorità di sorveglianza può su domanda autorizzare eccezioni alle limitazioni di
 
-cui al capoverso 2. L’impresa di assicurazione deve in particolare spiegare le modalità con cui i rischi, la sicurezza e la disponibilità delle componenti del capitale
-sopportante i rischi sono rappresentati nel modello interno.
 16
 
 Ordinanza sulla sorveglianza
 
-Art. 48
-
 961.011
+
+3 La FINMA può su domanda autorizzare eccezioni alle limitazioni di cui al capo-
+
+verso 2. L’impresa di assicurazione deve in particolare spiegare le modalità con cui i
+rischi, la sicurezza e la disponibilità delle componenti del capitale sopportante i
+rischi sono rappresentati nel modello interno.
+Art. 48
 
 Capitale di base
 
@@ -1137,13 +1157,12 @@ le imposte latenti sugli immobili.
 
 2 Il capitale di base è determinato sulla base di un bilancio del valore di mercato che
 
-considera tutte le posizioni economicamente rilevanti. L’autorità di sorveglianza
-emana disposizioni concernenti l’allestimento del bilancio del valore di mercato
-sulla base del bilancio statutario.
-3 L’impresa di assicurazione può con l’approvazione dell’autorità di sorveglianza
+considera tutte le posizioni economicamente rilevanti. La FINMA emana disposizioni concernenti l’allestimento del bilancio del valore di mercato sulla base del
+bilancio statutario.
+3 L’impresa di assicurazione può con l’approvazione della FINMA computare nel
 
-computare nel capitale di base obbligazioni che possono essere convertite solo in
-capitale azionario dell’impresa di assicurazione e altri strumenti finanziari simili.
+capitale di base obbligazioni che possono essere convertite solo in capitale azionario
+dell’impresa di assicurazione e altri strumenti finanziari simili.
 Art. 49
 
 Capitale complementare
@@ -1172,29 +1191,28 @@ Art. 50
 
 Eccezione alla copertura del capitale previsto
 
-L’autorità di sorveglianza può in casi eccezionali esonerare parzialmente l’impresa
-di assicurazione dalla copertura del capitale previsto con capitale sopportante i
-rischi se:
+La FINMA può in casi eccezionali esonerare parzialmente l’impresa di assicurazione dalla copertura del capitale previsto con capitale sopportante i rischi se:
 a.
 
 l’impresa di assicurazione è filiale di un’altra impresa di assicurazione;
 
+17
+
+961.011
+
+Assicurazione privata
+
 b.
 
 l’altra impresa di assicurazione calcola anche per sé il capitale sopportante i
-rischi e il capitale previsto e tale calcolo può essere controllato dall’autorità
-di sorveglianza;
+rischi e il capitale previsto e tale calcolo può essere controllato dalla
+FINMA;
 
 c.
 
 la somma dei capitali sopportanti i rischi della filiale e dell’altra impresa di
 assicurazione non è inferiore alla somma dei capitali legali della filiale e
 dell’altra impresa di assicurazione;
-17
-
-961.011
-
-Assicurazione privata
 
 d.
 
@@ -1227,7 +1245,7 @@ anno.
 2 Se la situazione di rischio di un’impresa di assicurazione muta notevolmente, il
 
 capitale previsto deve essere approssimativamente stabilito anche per un periodo
-inferiore a un anno e comunicato all’autorità di sorveglianza.
+inferiore a un anno e comunicato alla FINMA.
 Art. 52
 
 Rilevazione dei dati
@@ -1241,14 +1259,14 @@ Rapporto SST
 1 L’impresa di assicurazione redige annualmente un rapporto concernente il calcolo
 
 del capitale previsto e del capitale sopportante i rischi (rapporto SST). Esso deve
-essere firmato dalla direzione e presentato all’autorità di sorveglianza.
+essere firmato dalla direzione e presentato alla FINMA.
 2 Il rapporto SST contiene tutte le informazioni rilevanti che sono necessarie per la
 
 comprensione del calcolo del capitale previsto e del capitale sopportante i rischi
 nonché per la situazione di rischio dell’impresa di assicurazione.
-3 L’autorità di sorveglianza stabilisce annualmente un congruo termine per la pre-
+3 La FINMA stabilisce annualmente un congruo termine per la presentazione del
 
-sentazione del rapporto SST.
+rapporto SST.
 
 18
 
@@ -1277,9 +1295,9 @@ diversificazione, dimensione e struttura del portafoglio d’assicurazione.
 
 tuzione e lo scioglimento delle riserve tecniche. Essa documenta il metodo utilizzato
 per le riserve e la valutazione degli impegni attuariali.
-4 L’autorità di sorveglianza disciplina i dettagli concernenti genere e modalità delle
+4 La FINMA disciplina i dettagli concernenti genere e modalità delle riserve tecni-
 
-riserve tecniche.
+che.
 
 Sezione 2: Assicurazione sulla vita
 Art. 55
@@ -1333,14 +1351,14 @@ k.
 
 il fondo per il rincaro;
 
+l.
+
+le riserve per compensare nel tempo le fluttuazioni del passivo, purché prescritto dal diritto in materia di sorveglianza; e
 19
 
 961.011
-l.
 
 Assicurazione privata
-
-le riserve per compensare nel tempo le fluttuazioni del passivo, purché prescritto dal diritto in materia di sorveglianza; e
 
 m. le riserve per altre garanzie e possibilità di scelta contrattualmente garantite.
 2 Non rientrano nelle riserve tecniche per la determinazione dell’importo legale del
@@ -1390,7 +1408,7 @@ Art. 59
 Principio degli importi lordi
 
 L’impresa di assicurazione costituisce tutte le riserve tecniche senza tenere conto di
-un’eventuale riassicurazione. L’autorità di sorveglianza può in casi fondati ammettere eccezioni.
+un’eventuale riassicurazione. La FINMA può in casi fondati ammettere eccezioni.
 Art. 60
 
 Tasso d’interesse per il calcolo delle riserve tecniche
@@ -1403,6 +1421,7 @@ Art. 61
 Basi biometriche per il calcolo delle riserve tecniche
 
 Per il calcolo delle riserve tecniche l’impresa di assicurazione utilizza basi biometriche uguali o più prudenti di quelle impiegate per il tariffario.
+
 20
 
 Ordinanza sulla sorveglianza
@@ -1419,17 +1438,16 @@ riserve tecniche non appena esse si dimostrano insufficienti tenuto conto delle 
 tariffali attualmente ritenute adeguate.
 2 L’aumento delle riserve tecniche avviene sostanzialmente con le eccedenze conse-
 
-guite da ciascun portafoglio. L’autorità di sorveglianza può rilasciare all’impresa di
-assicurazione l’autorizzazione alla regolare esecuzione del potenziamento delle
-riserve tecniche (potenziamento della riserva matematica) per un periodo di dieci
-anni al massimo.
+guite da ciascun portafoglio. La FINMA può rilasciare all’impresa di assicurazione
+l’autorizzazione alla regolare esecuzione del potenziamento delle riserve tecniche
+(potenziamento della riserva matematica) per un periodo di dieci anni al massimo.
 3 Il potenziamento della riserva matematica deve essere effettuato individualmente
 
 per ciascun assicurato sempre che esso gli debba essere consegnato in caso di una
 sua uscita dal gruppo.
-4 In casi motivati l’autorità di sorveglianza può ordinare un potenziamento supple-
+4 In casi motivati la FINMA può ordinare un potenziamento supplementare delle
 
-mentare delle riserve tecniche.
+riserve tecniche.
 Art. 63
 
 Copertura dei valori di riscatto
@@ -1454,9 +1472,10 @@ zillmerizzazione della riserva matematica non è ammesso. È eccettuata la
 riserva matematica delle filiali di imprese di assicurazione svizzere in Stati nei quali
 la zillmerizzazione è ammessa dal diritto in materia di sorveglianza.
 
-2 L’attivazione di valori di riscatto non ancora estinti è di regola ammessa. L’autorità
+2 L’attivazione di valori di riscatto non ancora estinti è di regola ammessa. La
 
-di sorveglianza emana direttive concernenti l’estensione e le modalità dell’attivazione. Essa può in casi motivati vietare l’attivazione.
+FINMA emana direttive concernenti l’estensione e le modalità dell’attivazione. Essa
+può in casi motivati vietare l’attivazione.
 Art. 66
 
 Altre riserve tecniche
@@ -1597,22 +1616,20 @@ vincolato
 di assicurazione deve calcolare l’importo legale al momento della
 chiusura dei conti separatamente per ciascun patrimonio vincolato.
 
-2 Su richiesta motivata dell’impresa di assicurazione l’autorità di sorveglianza può
+2 Su richiesta motivata dell’impresa di assicurazione la FINMA può disporre che
 
-disporre che l’importo legale venga calcolato a un altro momento.
-3 L’autorità di sorveglianza può in qualsiasi momento richiedere un nuovo calcolo o
+l’importo legale venga calcolato a un altro momento.
+3 La FINMA può in qualsiasi momento richiedere un nuovo calcolo o una stima
 
-una stima dell’importo legale.
+dell’importo legale.
 Art. 72
 
 Rapporto
 
-1 Entro
+1 Entro tre mesi dalla chiusura dei conti l’impresa di assicurazione comunica alla
 
-tre mesi dalla chiusura dei conti l’impresa di assicurazione comunica
-all’autorità di sorveglianza l’importo legale, calcolato separatamente per ciascun
-patrimonio vincolato, unitamente al registro dei valori di copertura.
-
+FINMA l’importo legale, calcolato separatamente per ciascun patrimonio vincolato,
+unitamente al registro dei valori di copertura.
 2 Le imprese di assicurazione con sede in Svizzera devono inoltre fornire informa-
 
 zioni in merito a ogni portafoglio assicurativo straniero per il quale esse devono
@@ -1630,7 +1647,8 @@ Copertura
 1 L’importo legale deve essere coperto in qualsiasi momento dagli attivi (art. 79).
 2 Se accerta un’insufficienza di copertura, l’impresa di assicurazione deve integrare
 
-senza indugio il patrimonio vincolato. L’autorità di sorveglianza può in casi particolari concedere un termine per l’integrazione.
+senza indugio il patrimonio vincolato. La FINMA può in casi particolari concedere
+un termine per l’integrazione.
 23
 
 961.011
@@ -1640,11 +1658,9 @@ Assicurazione privata
 
 Prestito di valori mobiliari
 
-1 L’autorità
+1 La FINMA emana disposizioni concernenti il prestito di valori mobiliari (securities
 
-di sorveglianza emana disposizioni concernenti il prestito di valori
-mobiliari (securities lending) da parte di imprese di assicurazione, concernenti
-segnatamente:
+lending) da parte di imprese di assicurazione, concernenti segnatamente:
 a.
 
 le modalità della garanzia;
@@ -1707,6 +1723,7 @@ costituito un patrimonio vincolato separato.
 3 Per i contratti del portafoglio di assicurazioni straniero, per i quali all’estero non
 
 deve essere fornita nessuna sicurezza equivalente, può essere costituito un patrimonio vincolato separato.
+
 24
 
 Ordinanza sulla sorveglianza
@@ -1797,28 +1814,29 @@ j.
 
 certificati di quote in investimenti collettivi e in fondi a investitore unico;
 
+2 A determinate condizioni ed entro certi limiti possono essere attribuiti al patrimo-
+
+nio vincolato anche strumenti finanziari derivati destinati a preparare acquisizioni,
+
 25
 
 961.011
 
 Assicurazione privata
 
-2 A determinate condizioni ed entro certi limiti possono essere attribuiti al patrimo-
-
-nio vincolato anche strumenti finanziari derivati destinati a preparare acquisizioni,
 aumentare il reddito e ad assicurare i flussi di pagamento derivanti da impegni
-attuariali. L’autorità di sorveglianza stabilisce le condizioni e i limiti.
-Art. 807
+attuariali. La FINMA stabilisce le condizioni e i limiti.
+Art. 8010
 Art. 81
 
 Elementi ammessi e assicurazioni sulla vita vincolate
 a partecipazioni
 
-1 Il patrimonio vincolato per la quota risparmio dei contratti assicurativi dei rami
+1 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
 
-assicurativi A2.1, A2.2 e A2.3 può essere costituito solo con certificati di quote di
-fondi d’investimento esistenti che rientrano nella legge federale del 18 marzo 19948
-sui fondi d’investimento.
+assicurativi A2.1, A2.2 e A2.3 può essere costituito solo con quote di investimenti
+collettivi di capitale aperti che rientrano nella legge federale del 23 giugno 200611
+sugli investimenti collettivi di capitale.12
 2 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
 
 assicurativi A2.4, A2.5 e A2.6 può essere costituito con elementi di cui all’articolo 79 alle seguenti condizioni:
@@ -1853,8 +1871,9 @@ oppure sono in qualsiasi momento alienabili.
 
 vincolato se tali fondi a investitore unico:
 
-7
-8
+10
+11
+12
 
 26
 
@@ -1875,17 +1894,18 @@ d.
 
 effettuano investimenti di cui all’articolo 79; e
 
+e.
+
+adempiono le condizioni di cui all’articolo 87.
+
 Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
-[RU 1994 2523, 2000 2355 all. n. 27, 2004 1985 all. n. II 4. RU 2006 5379 all. n. I]. Vedi
-ora la L del 23 giu. 2006 sugli investimenti collettivi (RS 951.31).
+RS 951.31
+Nuovo testo giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
 
 Ordinanza sulla sorveglianza
 
-e.
-
 961.011
-
-adempiono le condizioni di cui all’articolo 87.
 
 3 L’organizzazione degli investimenti collettivi e dei fondi a investitore unico deve
 
@@ -1900,17 +1920,17 @@ Art. 83
 
 Limitazioni
 
-L’autorità di sorveglianza può stabilire limitazioni per singole categorie d’investimento.
+La FINMA può stabilire limitazioni per singole categorie d’investimento.
 
 Sezione 3: Ammissione e controllo
 Art. 84
 
 Ammissione degli elementi
 
-1 L’autorità di sorveglianza decide se gli elementi del patrimonio vincolato sono
+1 La FINMA decide se gli elementi del patrimonio vincolato sono idonei. Essa
 
-idonei. Essa stabilisce un congruo termine per la sostituzione degli elementi che essa
-non ritiene idonei.
+stabilisce un congruo termine per la sostituzione degli elementi che essa non ritiene
+idonei.
 2 Gli elementi del patrimonio vincolato non devono essere gravati. I debiti del-
 
 l’impresa di assicurazione non possono essere compensati con i crediti appartenenti
@@ -1918,9 +1938,9 @@ al patrimonio vincolato. È riservato l’articolo 91 capoverso 3 (strumenti fin
 derivati).
 Art. 85
 
-Verifiche dell’autorità di sorveglianza
+Verifiche della FINMA
 
-1 L’autorità di sorveglianza verifica almeno una volta all’anno se:
+1 La FINMA verifica almeno una volta all’anno se:
 
 a.
 
@@ -1936,11 +1956,11 @@ gli elementi attribuiti al patrimonio vincolato:
 sorveglianza.
 
 2 Essa può effettuare il controllo per campionatura.
-3 L’autorità di sorveglianza può tenere conto dei risultati di un controllo effettuato
+3 La FINMA può tenere conto dei risultati di un controllo effettuato dagli organismi
 
-dagli organismi interni dell’impresa di assicurazione o da terzi mandatari. Per il
-controllo di elementi non custoditi dall’impresa di assicurazione essa può basarsi sul
-registro allestito dal depositario.
+interni dell’impresa di assicurazione o da terzi mandatari. Per il controllo di elementi
+non custoditi dall’impresa di assicurazione essa può basarsi sul registro allestito dal
+depositario.
 4 Essa può incaricare terzi di effettuare parzialmente o totalmente il controllo.
 
 27
@@ -1964,16 +1984,16 @@ custodia nel tesoro è sufficiente ricorrere a cassette di sicurezza separate.
 3 Chi custodisce elementi presso terzi tiene un registro di tali elementi e li definisce
 
 come appartenenti al patrimonio vincolato.
-4 Per motivi importanti l’autorità di sorveglianza può disporre, in qualsiasi momen-
+4 Per motivi importanti la FINMA può disporre, in qualsiasi momento, che sia
 
-to, che sia cambiato il luogo di custodia, il depositario o il genere di custodia.
+cambiato il luogo di custodia, il depositario o il genere di custodia.
 Art. 87
 
 Comunicazione e responsabilità del depositario
 
-1 L’impresa di assicurazione comunica all’autorità di sorveglianza il luogo di custo-
+1 L’impresa di assicurazione comunica alla FINMA il luogo di custodia, il deposita-
 
-dia, il depositario e il genere di custodia nonché le relative modifiche.
+rio e il genere di custodia nonché le relative modifiche.
 2 La custodia presso un depositario è ammessa solo se il depositario risponde in
 
 Svizzera verso l’impresa di assicurazione per l’adempimento degli obblighi di
@@ -1990,14 +2010,14 @@ interesse fisso, emessi in una valuta determinata, che devono essere rimborsati 
 ammortizzati a una data stabilita secondo il metodo scientifico o lineare dell’ammortamento dei costi.
 2 Se il valore di mercato di un’obbligazione convertibile è chiaramente superiore al
 
-suo valore nominale, l’autorità di sorveglianza può ammettere una valutazione al
-massimo al valore di mercato. Obbligazioni che sono obbligatoriamente convertite
-in azioni possono essere computate al massimo al valore di mercato.
+suo valore nominale, la FINMA può ammettere una valutazione al massimo al
+valore di mercato. Obbligazioni che sono obbligatoriamente convertite in azioni
+possono essere computate al massimo al valore di mercato.
 3 Prodotti strutturati o combinazioni di strumenti finanziari comparabili a titoli a
 
 interesse fisso possono essere computati, entro limiti definiti e condizioni quadro
-prescritti dall’autorità di sorveglianza, al massimo al valore secondo il metodo
-scientifico o lineare dell’ammortamento dei costi.
+prescritti dalla FINMA, al massimo al valore secondo il metodo scientifico o lineare
+dell’ammortamento dei costi.
 Art. 89
 
 Metodo di ammortamento dei costi
@@ -2023,13 +2043,13 @@ Case d’abitazione, edifici a uso commerciale e società immobiliari
 
 1 L’impresa di assicurazione computa case d’abitazione ed edifici a uso commerciale
 
-di sua proprietà al massimo al valore di mercato. L’autorità di sorveglianza stabilisce
-la procedura di determinazione del valore di mercato.
+di sua proprietà al massimo al valore di mercato. La FINMA stabilisce la procedura
+di determinazione del valore di mercato.
 2 Nel caso delle società immobiliari nelle quali l’impresa di assicurazione detiene
 
-una partecipazione di oltre il 50 per cento, l’autorità di sorveglianza fissa il valore
-computabile. Essa si fonda a tal fine sul valore di stima degli immobili esistenti e
-tiene conto di eventuali impegni.
+una partecipazione di oltre il 50 per cento, la FINMA fissa il valore computabile.
+Essa si fonda a tal fine sul valore di stima degli immobili esistenti e tiene conto di
+eventuali impegni.
 Art. 91
 
 Strumenti finanziari derivati
@@ -2038,15 +2058,17 @@ Strumenti finanziari derivati
 
 essere computati al massimo al valore di mercato. Se essi non sono quotati in borsa,
 è utilizzato un metodo di valutazione usuale sul mercato.
-2 Nel caso di strumenti finanziari derivati di cui all’articolo 79 capoverso 2 l’autorità
+2 Nel
 
-di sorveglianza stabilisce il valore computabile.
+caso di strumenti finanziari derivati di cui all’articolo 79 capoverso 2 la
+FINMA stabilisce il valore computabile.
+
 3 La compensazione (netting) di tutte le operazioni sui derivati stipulate in un con-
 
 tratto quadro è ammessa solo se tale contratto quadro è stipulato separatamente per
 ogni singolo patrimonio vincolato. Le voci negative che sorgono da tali contratti
-devono essere dedotte dal patrimonio vincolato. L’autorità di sorveglianza può
-imporre regole per la strutturazione dei contratti quadro.
+devono essere dedotte dal patrimonio vincolato. La FINMA può imporre regole per
+la strutturazione dei contratti quadro.
 Art. 92
 
 Investimenti collettivi
@@ -2091,12 +2113,8 @@ Art. 95
 
 Decisione concernente la valutazione
 
-1 L’autorità di sorveglianza decide sulla valutazione degli elementi del patrimonio
-
-vincolato.
-2 Essa può stabilire per singoli immobilizzi e categorie d’investimento valori compu-
-
-tabili più bassi se ciò appare ragionevole per la tutela degli assicurati.
+1 La FINMA decide sulla valutazione degli elementi del patrimonio vincolato.
+2 Essa può stabilire per singoli immobilizzi e categorie d’investimento valori computabili più bassi se ciò appare ragionevole per la tutela degli assicurati.
 3 Essa può ordinare in qualsiasi momento una valutazione degli elementi del patri-
 
 monio vincolato.
@@ -2194,16 +2212,15 @@ Rischi operativi
 1 L’impresa di assicurazione è responsabile per la registrazione e la valutazione dei
 
 rischi operativi.
-2 L’autorità di sorveglianza discute periodicamente i risultati di tale valutazione con
+2 La FINMA discute periodicamente i risultati di tale valutazione con l’impresa di
 
-l’impresa di assicurazione.
+assicurazione.
 3 Per facilitare l’autovalutazione essa può consegnare dei questionari, che sono da
-
 compilare e rispedire, corredati della firma della direzione, entro tre mesi dopo la
 chiusura annuale.
 4 Qualora l’autovalutazione evidenziasse rischi che potrebbero portare a un’insuffi-
 
-ciente solvibilità, l’autorità di sorveglianza può:
+ciente solvibilità, la FINMA può:
 a.
 
 aumentare l’attività di controllo presso l’impresa di assicurazione;
@@ -2224,10 +2241,10 @@ Requisiti professionali
 1 L’attuario responsabile deve disporre del titolo di attuario conferito dall’Associa-
 
 zione degli attuari svizzeri o un titolo equivalente.
-2 Su
+2 Su mandato, la FINMA può riconoscere quale attestazione dei requisiti professio-
 
-mandato, l’Autorità di sorveglianza può riconoscere quale attestazione dei
-requisiti professionali anche la relativa formazione specialistica legata a un’esperienza professionale di almeno cinque anni quale attuario.
+nali anche la relativa formazione specialistica legata a un’esperienza professionale di
+almeno cinque anni quale attuario.
 31
 
 961.011
@@ -2336,8 +2353,7 @@ Art. 109
 
 Sorveglianza
 
-L’impresa di assicurazione invia ogni anno all’autorità di sorveglianza un rapporto
-sulle transazioni con strumenti finanziari derivati.
+L’impresa di assicurazione invia ogni anno alla FINMA un rapporto sulle transazioni con strumenti finanziari derivati.
 
 Capitolo 4: Rendiconto
 Art. 110
@@ -2367,13 +2383,11 @@ secondo le disposizioni del presente articolo.
 
 che servono alla garanzia della quota di risparmio dei contratti d’assicurazione nei
 rami assicurativi A2.1, A2.2 e A2.3, devono figurare nel bilancio conformemente
-all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni9.
-4 Con
+all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni13.
+4 Con l’approvazione della FINMA, le imprese di assicurazione possono stimare
 
-l’approvazione dell’autorità di sorveglianza, le imprese di assicurazione
-possono stimare secondo le prescrizioni vigenti nei singoli Paesi i titoli riguardanti i
-campi di attività all’estero.
-
+secondo le prescrizioni vigenti nei singoli Paesi i titoli riguardanti i campi di attività
+all’estero.
 5 I certificati di quote quotati in borsa che servono alla garanzia della parte di
 
 risparmio dei contratti d’assicurazione vincolati a partecipazioni del portafoglio
@@ -2411,7 +2425,7 @@ tamente, in funzione del rischio, segnatamente per quanto concerne la negoziabil
 i costi d’esecuzione e di annullamento, i rischi legati ai crediti o il volume delle
 proprie posizioni rispetto al volume del mercato.
 
-9
+13
 
 34
 
@@ -2421,102 +2435,8 @@ Ordinanza sulla sorveglianza
 
 961.011
 
-Capitolo 5: Ufficio di revisione esterno
-Art. 112
-
-Procedura di abilitazione
-
-1 Le società di revisione che vogliono agire quale ufficio di revisione di imprese di
-
-assicurazione devono presentare all’autorità di sorveglianza una domanda intesa al
-riconoscimento quale ufficio di revisione, prima di iniziare detta attività.
-2 Alla domanda devono essere allegati tutti i documenti attestanti che le condizioni
-previste nel presente capitolo sono soddisfatte.
-
-Art. 11310
-
-Condizioni generali di abilitazione
-
-Come uffici di revisione secondo l’articolo 28 LSA possono essere abilitate soltanto
-le imprese di revisione che l’Autorità federale di sorveglianza dei revisori ha abilitato in quanto imprese di revisione sotto sorveglianza statale secondo la legge del
-16 dicembre 200511 sui revisori.
-Art. 114
-
-Condizioni di abilitazione particolari
-
-1 Per essere abilitato, l’ufficio di revisione deve adempiere le condizioni seguenti: 12
-
-a.
-
-la sua organizzazione garantisce l’esecuzione adeguata e regolare dei mandati affidatigli ed è inoltre disciplinata dettagliatamente nello statuto o nel
-contratto di società oppure in un regolamento;
-
-b.13 tutti i membri della direzione dispongono di conoscenze sufficienti in ambito
-assicurativo, finanziario e contabile;
-c.
-
-l’ufficio di revisione dispone di sufficiente personale qualificato per garantire revisioni specialistiche;
-
-d.
-
-l’ufficio di revisione consegna all’autorità di sorveglianza una dichiarazione
-secondo la quale si impegna a limitare la propria attività ai servizi a terzi e
-ad astenersi da qualsiasi attività commerciale per conto proprio e a suo
-rischio, a meno che tale attività non sia necessaria all’andamento dell’ufficio
-come, ad esempio, l’investimento di fondi propri;
-
-e.
-
-l’ufficio di revisione dispone di un’assicurazione di responsabilità civile professionale adeguata alla sua attività.
-
-2 Con l’autorizzazione dell’autorità di sorveglianza l’ufficio di revisione può impie-
-
-gare terzi debitamente qualificati per effettuare revisioni attuariali.
-3 L’autorità di sorveglianza definisce di volta in volta le condizioni poste agli uffici
-
-di revisione come pure ai revisori.
-
-10
-11
-12
-13
-
-Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
-RS 221.302
-Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
-Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
-
-35
-
-961.011
-Art. 11514
-
-Assicurazione privata
-
-Indipendenza e incompatibilità
-
-1 Per il controllo di imprese di assicurazione si applicano le disposizioni sull’indi-
-
-pendenza delle imprese di revisione sotto sorveglianza statale (art. 728 del Codice
-delle obbligazioni15 e art. 11 della L del 16 dic. 200516 sui revisori).
-2 L’ufficio
-
-di revisione non assume lavori amministrativi o di consulenza per
-l’impresa di assicurazione mandante né accetta altre funzioni incompatibili con il
-mandato affidatogli.
-Art. 11617
-
-Capi revisori
-
-Sono abilitate in quanto capi revisori le persone fisiche:
-a.
-
-che sono abilitate a esercitare la funzione di perito revisore ai sensi della
-legge del 16 dicembre 200518 sui revisori; e
-
-b.
-
-che dispongono di conoscenze approfondite in ambito assicurativo ed esperienza in materia di revisione di imprese di assicurazione.
+Capitolo 5:14 ...
+Art. 112 a 116
 
 Capitolo 6: Ulteriori principi per l’esercizio dell’attività assicurativa
 Art. 117
@@ -2544,26 +2464,7 @@ contratto.
 2 È ritenuto abuso anche il pregiudizio arrecato a un assicurato o a una persona
 
 avente diritto attraverso una notevole disparità di trattamento giuridica o attuariamente non giustificabile.
-
-14
-15
-16
-17
-18
-
-36
-
-Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
-RS 220
-RS 221.302
-Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
-RS 221.302
-
-Ordinanza sulla sorveglianza
-
 Art. 118
-
-961.011
 
 Prestazioni assicurative con termine di attesa
 
@@ -2580,6 +2481,17 @@ Versamenti in depositi di premi
 
 L’importo totale del deposito premi gestito dall’impresa di assicurazioni per ogni
 stipulante non può superare la somma dei futuri premi.
+
+14
+
+Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+
+35
+
+961.011
+
+Assicurazione privata
 
 Titolo sesto: Disposizioni per singoli rami assicurativi
 Capitolo 1: Assicurazione sulla vita
@@ -2605,9 +2517,8 @@ previdenza professionale
 
 tasso d’interesse tecnico impiegato per la tariffazione al di fuori della previdenza
 professionale non può superare il 60 per cento della media mobile decennale del
-tasso d’interesse di riferimento. L’autorità di sorveglianza fissa il tasso d’interesse di
-riferimento.
-2 In casi motivati l’autorità di sorveglianza può alzare questo limite.
+tasso d’interesse di riferimento. La FINMA fissa il tasso d’interesse di riferimento.
+2 In casi motivati la FINMA può alzare questo limite.
 3 Qualora venissero fornite garanzie la cui tariffazione si basa su altre basi determi-
 
 nate dal mercato diverse dal tasso d’interesse tecnico, queste basi devono essere
@@ -2618,14 +2529,7 @@ Tavole di mortalità e altre basi statistiche
 
 1 Per la tariffazione dei contratti d’assicurazione sulla vita, l’impresa di assicurazio-
 
-ne utilizza tavole di mortalità riconosciute e altre basi statistiche parimenti riconosciute dall’autorità di sorveglianza. Può includere i dati statistici rilevati dall’ef37
-
-961.011
-
-Assicurazione privata
-
-fettivo degli assicurati con una procedura adeguata, riconosciuta dall’autorità di
-sorveglianza.
+ne utilizza tavole di mortalità riconosciute e altre basi statistiche parimenti riconosciute dalla FINMA. Può includere i dati statistici rilevati dall’effettivo degli assicurati con una procedura adeguata, riconosciuta dalla FINMA.
 2 L’impresa di assicurazione elabora regolarmente le proprie basi statistiche utilizza-
 
 te per la tariffazione e le adegua almeno ogni dieci anni alle conoscenze più recenti.
@@ -2641,6 +2545,13 @@ con lo stipulante.
 2 Le modifiche di premi che risultano dalla ripartizione in un’altra classe tariffaria o
 dalla tariffazione empirica sono ammesse unicamente se con lo stipulante sono state
 convenute le condizioni che reggono la modifica verso l’alto o il basso.
+
+36
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 3 Se l’impresa di assicurazioni applica classi tariffarie o la tariffazione empirica, per
 
 la determinazione dei premi bisogna tenere debitamente conto sia dell’andamento
@@ -2685,11 +2596,6 @@ stato di salute (garanzia di assicurazione supplementare).
 
 supplementare deve limitare gli aumenti della copertura assicurativa e disciplinare
 nel contratto le seguenti questioni:
-
-38
-
-Ordinanza sulla sorveglianza
-
 a.
 
 la limitazione del singolo aumento;
@@ -2697,8 +2603,6 @@ la limitazione del singolo aumento;
 b.
 
 la limitazione dell’insieme degli aumenti possibili;
-
-961.011
 
 c.
 
@@ -2713,15 +2617,20 @@ eventi che giustificano il diritto a un aumento.
 
 e 2 devono essere contenute nel piano d’esercizio.
 
+37
+
+961.011
+
+Assicurazione privata
+
 Sezione 2: Liquidazione e riscatto
 Art. 127
 
 Valori di liquidazione
 
-1 I valori di liquidazione devono essere presentati, per approvazione, all’autorità di
+1 I valori di liquidazione devono essere presentati, per approvazione, alla FINMA
 
-sorveglianza prima del loro impiego. Sono esclusi i valori di liquidazione che
-l’impresa di assicurazione concede volontariamente.
+prima del loro impiego. Sono esclusi i valori di liquidazione che l’impresa di assicurazione concede volontariamente.
 2 I valori di liquidazione sono concessi alle seguenti condizioni:
 
 a.
@@ -2748,12 +2657,13 @@ deve fornire la motivazione;
 e.
 
 il tasso di zillmerizzazione che è alla base delle spese d’acquisizione non
-ammortizzate, non può superare la percentuale determinata dall’autorità di
-sorveglianza. Queste percentuali tengono conto delle diversità delle coperture contrattuali;
+ammortizzate, non può superare la percentuale determinata dalla FINMA.
+Queste percentuali tengono conto delle diversità delle coperture contrattuali;
 
 f.
 
-l’autorità di sorveglianza pubblica in maniera adeguata le percentuali secondo la lettera e come pure la base su cui vengono calcolate;
+la FINMA pubblica in maniera adeguata le percentuali secondo la lettera e
+come pure la base su cui vengono calcolate;
 
 g.
 
@@ -2762,16 +2672,9 @@ d’acquisizione non ammortizzate non può superare il terzo della riserva
 matematica d’inventario, sempre che lo stipulante abbia pagato i premi per
 tre anni.
 
-3 Per l’approvazione, l’autorità di sorveglianza può basarsi sul rapporto dell’attuario
+3 Per l’approvazione, la FINMA può basarsi sul rapporto dell’attuario responsabile.
 
-responsabile.
-
-39
-
-961.011
 Art. 128
-
-Assicurazione privata
 
 Opzione di capitale
 
@@ -2789,6 +2692,12 @@ riscattabili (prestito su polizza).
 
 assicurato non può superare il valore di riscatto attuale del contratto di assicurazione.
 
+38
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 Sezione 3: Requisiti dei contratti di assicurazione sulla vita
 Art. 130
 
@@ -2798,7 +2707,8 @@ Se è previsto il diritto alla partecipazione alle eccedenze, l’impresa di ass
 indica nelle basi contrattuali in particolare quanto segue:
 a.
 
-le modalità di assegnazione delle eccedenze, in particolare la quota che viene attribuita annualmente e solamente alla scadenza del contratto;
+le modalità di assegnazione delle eccedenze, in particolare la quota che
+viene attribuita annualmente e solamente alla scadenza del contratto;
 
 b.
 
@@ -2819,8 +2729,7 @@ delle quote di eccedenze che gli sono state assegnate;
 
 f.
 
-le modalità di una modifica del sistema di eccedenze vigente durante il contratto e l’obbligo di comunicare previamente tale modifica all’autorità di
-sorveglianza.
+le modalità di una modifica del sistema di eccedenze vigente durante il contratto e l’obbligo di comunicare previamente tale modifica alla FINMA.
 
 Art. 131
 
@@ -2838,14 +2747,7 @@ capitale garantito in caso di decesso di al massimo 20 000 franchi.
 
 superiore alla somma garantita in caso di decesso di cui al capoverso 1, deve essere
 rimborsata la somma dei premi compresi gli interessi.
-
-40
-
-Ordinanza sulla sorveglianza
-
 Art. 132
-
-961.011
 
 Clausola di adeguamento dei premi
 
@@ -2857,6 +2759,12 @@ sulla vita a nuove situazioni solo se ciò è espressamente previsto nelle basi 
 4 Possono essere effettuati adeguamenti dei premi unicamente se i rapporti alla base
 
 del calcolo dei premi hanno subito sensibili modifiche.
+
+39
+
+961.011
+
+Assicurazione privata
 
 Sezione 4: Contratti d’assicurazione sul debito residuo
 Art. 133
@@ -2904,17 +2812,12 @@ Art. 135
 
 Rimborso di parti di premi non utilizzate
 
-1 In caso di risoluzione anticipata del contratto individuale, l’impresa di assicurazio-
+1 In caso di risoluzione anticipata del contratto individuale, l’impresa di assicura-
 
-ne rimborsa allo stipulante le parti di premi non utilizzate.
+zione rimborsa allo stipulante le parti di premi non utilizzate.
 2 Il rimborso avviene direttamente all’assicurato qualora l’impresa di assicurazione
 
 abbia assunto tale impegno nel contratto collettivo.
-41
-
-961.011
-
-Assicurazione privata
 
 Capitolo 2:
 Prescrizioni concernenti le eccedenze nell’assicurazione sulla vita al di
@@ -2927,6 +2830,13 @@ Fondo delle eccedenze
 
 un fondo delle eccedenze. Tale fondo è una voce di bilancio attuariale per la messa a
 disposizione delle quote di eccedenze spettanti agli stipulanti.
+
+40
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 2 Nel fondo delle eccedenze viene tesaurizzata l’eccedenza conseguita nel corso di
 
 un esercizio e attribuita al collettivo di assicurati.
@@ -2970,11 +2880,12 @@ scadenza a causa di decesso o riscatto deve essere accreditata al fondo delle ec
 3 Se la quota di eccedenze finale è la componente eccedentaria più importante del
 contratto, l’impresa di assicurazione deve assicurare contrattualmente allo stipulante
 che in caso di decesso o di riscatto riceverà una parte adeguata della quota di eccedenze finale cumulata.
-42
 
-Ordinanza sulla sorveglianza
+41
 
 961.011
+
+Assicurazione privata
 
 Capitolo 3:
 Disposizioni speciali per le assicurazioni della previdenza professionale
@@ -2993,8 +2904,7 @@ za professionale a quello per la rimanente attività e viceversa soltanto al val
 contabile. La differenza tra il valore contabile e il valore di mercato è contabilizzata
 nel conto d’esercizio per la previdenza professionale quale profitto o perdita. Se
 manca il valore di mercato, l’impresa di assicurazione determina la valutazione
-conforme al mercato. Il metodo di valutazione deve essere approvato dall’autorità di
-sorveglianza.
+conforme al mercato. Il metodo di valutazione deve essere approvato dalla FINMA.
 Art. 140
 
 Obbligo d’informare
@@ -3033,12 +2943,13 @@ Principi per il calcolo
 conto devono essere suddivise in processo di risparmio, di rischio e dei costi.
 2 L’attribuzione delle eccedenze deve essere calcolata almeno una volta all’anno.
 
-43
+42
 
-961.011
+Ordinanza sulla sorveglianza
+
 Art. 143
 
-Assicurazione privata
+961.011
 
 Processo e componente di risparmio
 
@@ -3112,13 +3023,12 @@ delle rendite e di liquidazione delle rendite in corso.
 3 Le spese nel processo dei costi corrispondono ai costi di gestione e d’esercizio
 
 nell’assicurazione della previdenza professionale.
-44
-
-Ordinanza sulla sorveglianza
-
-Art. 146
+43
 
 961.011
+Art. 146
+
+Assicurazione privata
 
 Casi particolari
 
@@ -3147,7 +3057,7 @@ comprendere almeno il 90 per cento delle componenti (quota minima).
 2 Se le componenti di risparmio corrispondono al 6 per cento o più della riserva
 
 matematica e l’interesse minimo LPP fissato nell’articolo 15 della legge federale del
-25 giugno 198219 sulla previdenza professionale per la vecchiaia, i superstiti e
+25 giugno 198215 sulla previdenza professionale per la vecchiaia, i superstiti e
 l’invalidità (LPP) corrisponde a due terzi o meno di questo tasso in percentuale, le
 eccedenze devono essere ripartite come segue:
 a.
@@ -3167,22 +3077,22 @@ lettera a.
 solvibilità oppure se la quota della differenza tra la somma delle componenti e la
 quota di distribuzione attribuita al capitale proprio è in sproporzione all’attribuzione
 al fondo delle eccedenze, l’impresa di assicurazione ne deve dare comunicazione
-all’autorità di sorveglianza. Quest’ultima può, su domanda o d’ufficio, prevedere un
-disciplinamento che deroghi ai capoversi 1 e 2.
+alla FINMA. Quest’ultima può, su domanda o d’ufficio, prevedere un disciplinamento che deroghi ai capoversi 1 e 2.
 4 La quota di distribuzione e la prova dell’utilizzazione devono essere sottoposte per
 
 approvazione.
 
-19
+15
+
+44
 
 RS 831.40
 
-45
+Ordinanza sulla sorveglianza
 
-961.011
 Art. 148
 
-Assicurazione privata
+961.011
 
 Utilizzazione della quota di distribuzione
 
@@ -3217,7 +3127,7 @@ rendite per superstiti,
 b.
 
 la copertura dei costi per il capitale di rischio supplementare assunto con
-l’approvazione dell’autorità di sorveglianza;
+l’approvazione della FINMA;
 
 c.
 
@@ -3228,9 +3138,8 @@ l’alimentazione del fondo delle eccedenze.
 devono essere attribuite al fondo delle eccedenze.
 3 Il capitale di rischio di cui al capoverso 1 lettera b può essere assunto unicamente
 
-con l’approvazione dell’autorità di sorveglianza; esso può essere utilizzato per
-adempiere prescrizioni in materia di sorveglianza o nell’interesse degli assicurati per
-migliorare il reddito dell’investimento di capitali.
+con l’approvazione della FINMA; esso può essere utilizzato per adempiere prescrizioni in materia di sorveglianza o nell’interesse degli assicurati per migliorare il
+reddito dell’investimento di capitali.
 Art. 150
 
 Procedura in caso di saldo totale negativo
@@ -3238,9 +3147,6 @@ Procedura in caso di saldo totale negativo
 1
 
 In caso di saldo totale negativo bisogna adottare, nell’ordine, i seguenti provvedimenti fino alla copertura del disavanzo:
-
-46
-
 a.
 
 le riserve non più necessarie devono essere sciolte;
@@ -3259,11 +3165,12 @@ d.
 
 il disavanzo residuo viene coperto mediante i fondi propri liberi.
 
-Ordinanza sulla sorveglianza
-
-Art. 151
+45
 
 961.011
+Art. 151
+
+Assicurazione privata
 
 Fondo delle eccedenze
 
@@ -3301,11 +3208,11 @@ pari al massimo ai due terzi del fondo delle eccedenze.
 delle quote di eccedenze tra gli istituti di previdenza avviene
 conformemente alla proporzione della riserva matematica, all’andamento dei sinistri
 dei rischi assicurati e agli oneri amministrativi causati nonché tenendo conto
-dell’articolo 68a della LPP20.
+dell’articolo 68a della LPP16.
 
-3 L’autorità di sorveglianza può, per motivi particolari, ordinare deroghe alla regola
+3 La FINMA può, per motivi particolari, ordinare deroghe alla regola dei due terzi di
 
-dei due terzi di cui al capoverso 1.
+cui al capoverso 1.
 Art. 154
 
 Copertura per istituti di assicurazione in favore del personale
@@ -3313,7 +3220,9 @@ Copertura per istituti di assicurazione in favore del personale
 Le imprese di assicurazione svizzere o estere non autorizzate a praticare l’assicurazione sulla vita possono riassicurare i rischi assunti dagli istituti di assicurazione a
 favore del personale o di associazioni non sottoposti a sorveglianza, se:
 
-20
+16
+
+46
 
 a.
 
@@ -3331,11 +3240,9 @@ principi attuariali riconosciuti.
 
 RS 831.40
 
-47
+Ordinanza sulla sorveglianza
 
 961.011
-
-Assicurazione privata
 
 Capitolo 4: Assicurazione malattie e contro gli infortuni
 Art. 155
@@ -3348,11 +3255,11 @@ assicurazione a seguito del verificarsi dell’evento assicurato o si impegna a 
 proseguire il contratto dopo la sua scadenza, l’impresa di assicurazione deve restituire all’assicurato una parte adeguata delle riserve di senescenza, purché una delle
 parti sciolga il contratto d’assicurazione o l’impresa di assicurazione non prolunghi
 il contratto dopo la sua scadenza.
-2 Essa presenta all’autorità di sorveglianza per approvazione un piano per la restitu-
+2 Essa presenta alla FINMA per approvazione un piano per la restituzione della parte
 
-zione della parte alle riserve di senescenza. Nel piano figurano in particolare le basi
-di calcolo e l’ammontare della quota da restituire. Questi elementi devono essere
-stabiliti nelle basi contrattuali.
+alle riserve di senescenza. Nel piano figurano in particolare le basi di calcolo e
+l’ammontare della quota da restituire. Questi elementi devono essere stabiliti nelle
+basi contrattuali.
 Art. 156
 
 Portafogli chiusi
@@ -3391,13 +3298,12 @@ Art. 159
 Assicurazione di bambini
 
 Per l’assicurazione individuale o collettiva contro gli infortuni dei bambini l’articolo 131 si applica per analogia.
-48
-
-Ordinanza sulla sorveglianza
-
-Art. 160
+47
 
 961.011
+Art. 160
+
+Assicurazione privata
 
 Assicurazione per l’invalidità
 
@@ -3452,11 +3358,11 @@ Organizzazione
 verso 1 lettera a LSA unicamente le imprese di assicurazione che esercitano esclusivamente l’assicurazione della protezione giuridica, nonché le società anonime o le
 cooperative che non forniscono prestazioni in relazione con la liquidazione dei
 sinistri in altri rami assicurativi che non siano la protezione giuridica.
-49
+48
+
+Ordinanza sulla sorveglianza
 
 961.011
-
-Assicurazione privata
 
 2 L’impresa di gestione dei sinistri deve avere la propria sede o una succursale in
 
@@ -3479,7 +3385,7 @@ di gestione dei sinistri
 sinistri deve segnatamente:
 a.
 
-contenere una clausola secondo la quale l’autorità di sorveglianza può controllare il trattamento delle pratiche presso l’impresa di gestione dei sinistri;
+contenere una clausola secondo la quale la FINMA può controllare il trattamento delle pratiche presso l’impresa di gestione dei sinistri;
 
 b.
 
@@ -3515,11 +3421,11 @@ indicazione del contenuto della protezione giuridica e del premio corrispondente
 conformemente all’articolo 32 capoverso 1 lettera a LSA, detta impresa deve essere
 menzionata nel contratto distinto o nella parte distinta, con l’indicazione della ragione sociale e dell’indirizzo della sede.
 
-50
-
-Ordinanza sulla sorveglianza
+49
 
 961.011
+
+Assicurazione privata
 
 3 Se l’impresa di assicurazione concede all’assicurato il diritto di ricorrere a un
 
@@ -3581,11 +3487,11 @@ sinistri omette di informarne l’assicurato nel momento in cui rifiuta di forni
 prestazione, il bisogno dell’assicurato di essere coperto dalla protezione giuridica è
 considerato riconosciuto nella fattispecie.
 
-51
+50
+
+Ordinanza sulla sorveglianza
 
 961.011
-
-Assicurazione privata
 
 4 Se nel caso di un rifiuto della prestazione l’assicurato intenta un processo a sue
 
@@ -3651,22 +3557,21 @@ serre, la copertura in vetro dei letti di semina e le piantine;
 g.
 
 impianti atomici ai sensi dell’articolo 3 lettera d della legge federale del
-21 marzo 200321 sull’energia nucleare (LENu).
+21 marzo 200317 sull’energia nucleare (LENu).
 
 2 Per cantiere si intende l’intera area sulla quale si trovano beni mobili che sono in
 
 relazione con un’opera, anche prima dell’inizio e dopo la fine dei lavori.
-21
-
-52
+17
 
 RS 732.1
 
-Ordinanza sulla sorveglianza
-
-Art. 173
+51
 
 961.011
+Art. 173
+
+Assicurazione privata
 
 Danni causati dagli elementi naturali assicurati
 
@@ -3720,13 +3625,15 @@ b.
 i danni provocati da tempeste e dall’acqua a natanti che si trovano
 sull’acqua.
 
-Art. 17522
+Art. 17518
 
 Franchigia
 
 1 L’avente diritto assume la seguente franchigia:
 
-22
+18
+
+52
 
 a.
 
@@ -3745,12 +3652,11 @@ ogni sinistro, al minimo però 2500 franchi e al massimo 50 000 franchi;
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4425).
 
-53
+Ordinanza sulla sorveglianza
 
-961.011
 d.
 
-Assicurazione privata
+961.011
 
 nell’assicurazione di fabbricati:
 1. per quelli che servono esclusivamente da abitazione o a fini agricoli: il
@@ -3775,7 +3681,7 @@ importo. È riservata una riduzione maggiore secondo il capoverso 2.
 
 esercitare un’attività assicurativa in Svizzera superano per un evento assicurato
 1 miliardo di franchi, i risarcimenti spettanti ai singoli aventi diritto vengono ridotti
-in modo tale da non superare complessivamente detto importo.23
+in modo tale da non superare complessivamente detto importo.19
 3 I risarcimenti per i danni ai beni mobili e ai fabbricati non vengono addizionati.
 4 I danni verificatisi in epoche e luoghi diversi costituiscono un unico evento se sono
 
@@ -3797,20 +3703,20 @@ Art. 178
 
 Approvazione dei premi unici e comunicazione nella polizza
 
-1 Le imprese di assicurazione presentano per approvazione all’autorità di sorveglian-
+1 Le imprese di assicurazione presentano per approvazione alla FINMA la tariffa dei
 
-za la tariffa dei premi comprensiva dello schema di calcolo.
+premi comprensiva dello schema di calcolo.
 
-23
-
-54
+19
 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4425).
 
-Ordinanza sulla sorveglianza
+53
 
 961.011
+
+Assicurazione privata
 
 2 Il premio determinante è separato dalla polizza e viene presentato agli stipulanti
 
@@ -3822,14 +3728,15 @@ Statistiche
 
 1 Le imprese di assicurazione forniscono ogni anno a un ufficio di statistica designa-
 
-to dall’autorità di sorveglianza i dati sull’assicurazione contro i danni causati dagli
-elementi naturali.
-2 Sulla base di questi dati e delle istruzioni dell’autorità di sorveglianza, l’ufficio
+to dalla FINMA i dati sull’assicurazione contro i danni causati dagli elementi naturali.
+2 Sulla base di questi dati e delle istruzioni della FINMA, l’ufficio mette a punto una
 
-mette a punto una statistica che dà informazioni affidabili sulla situazione globale
-dell’assicurazione contro i danni causati dagli elementi naturali. In essa sono contenute in particolare indicazioni in merito ai premi, al costo complessivo dei sinistri
-(pagamenti effettuati e riserve necessarie per sinistri futuri, suddivisi per anno di
-statistica), alla somma di assicurazione e ai sinistri che hanno determinato l’applicazione di una limitazione della prestazione di cui all’articolo 176.
+statistica che dà informazioni affidabili sulla situazione globale dell’assicurazione
+contro i danni causati dagli elementi naturali. In essa sono contenute in particolare
+indicazioni in merito ai premi, al costo complessivo dei sinistri (pagamenti effettuati
+e riserve necessarie per sinistri futuri, suddivisi per anno di statistica), alla somma di
+assicurazione e ai sinistri che hanno determinato l’applicazione di una limitazione
+della prestazione di cui all’articolo 176.
 3 Le
 
 persone incaricate dell’elaborazione della statistica dei danni causati dagli
@@ -3842,10 +3749,12 @@ Deroghe
 1 I danni causati dagli elementi naturali non soggetti all’obbligo di assicurazione
 
 secondo l’articolo 172 non rientrano nella statistica.
-2 Su domanda motivata l’autorità di sorveglianza può esonerare un’impresa di assi-
+2 Su
 
-curazione dall’obbligo di fornire i dati all’ufficio di statistica o, dietro richiesta
-motivata dell’ufficio di statistica, escludere i dati di un’impresa di assicurazione.
+domanda motivata la FINMA può esonerare un’impresa di assicurazione
+dall’obbligo di fornire i dati all’ufficio di statistica o, dietro richiesta motivata
+dell’ufficio di statistica, escludere i dati di un’impresa di assicurazione.
+
 3 Esonero ed esclusione dalla partecipazione alla statistica secondo il capoverso 2
 
 non dispensano dall’obbligo di partecipare alle spese secondo l’articolo 181.
@@ -3858,14 +3767,14 @@ Spese
 tariffe e delle statistiche.
 2 Esse mettono a punto un piano per la ripartizione delle spese e lo sottopongono per
 
-approvazione all’autorità di sorveglianza.
+approvazione alla FINMA.
 3 Il piano viene approvato se prevede una ripartizione equilibrata delle spese.
 
-55
+54
+
+Ordinanza sulla sorveglianza
 
 961.011
-
-Assicurazione privata
 
 Titolo settimo: Intermediari assicurativi
 Art. 182
@@ -3918,9 +3827,9 @@ b.
 
 occupa una funzione dirigenziale in un’impresa di intermediazione assicurativa o può influenzare in altro modo l’andamento degli affari di un intermediario assicurativo.
 
-3 L’autorità di sorveglianza può disporre l’obbligo di iscrizione in deroga ai capo-
+3 La FINMA può disporre l’obbligo di iscrizione in deroga ai capoversi 1 e 2, purché
+circostanze speciali lo giustifichino.
 
-versi 1 e 2, purché circostanze speciali lo giustifichino.
 Art. 184
 
 Qualifiche professionali
@@ -3931,20 +3840,19 @@ L’intermediario assicurativo attesta la qualifica professionale con il superam
 un esame o presentando un certificato di pari valore.
 2
 
-L’autorità di sorveglianza disciplina il contenuto dell’esame. Essa può emanare
-disposizioni per lo svolgimento dell’esame e per i motivi di dispensa.
+La FINMA disciplina il contenuto dell’esame. Essa può emanare disposizioni per
+lo svolgimento dell’esame e per i motivi di dispensa.
 
 3
 
-L’autorità di sorveglianza decide dell’equipollenza di altri certificati professionali.
+La FINMA decide dell’equipollenza di altri certificati professionali.
 
-56
-
-Ordinanza sulla sorveglianza
-
-Art. 185
+55
 
 961.011
+Art. 185
+
+Assicurazione privata
 
 Condizioni personali
 
@@ -3977,8 +3885,8 @@ tutti i casi di danno di un anno deve ammontare ad almeno 2 milioni di franchi.
 tà civile professionale nella cui copertura è incluso l’intermediario assicurativo.
 3 Al posto di un’assicurazione di responsabilità civile professionale l’intermediario
 
-assicurativo può fornire una garanzia finanziaria equivalente. L’autorità di sorveglianza decide nel singolo caso quali altre garanzie finanziarie siano da considerare
-equivalenti.
+assicurativo può fornire una garanzia finanziaria equivalente. La FINMA decide nel
+singolo caso quali altre garanzie finanziarie siano da considerare equivalenti.
 4 Chiunque
 
 voglia farsi registrare secondo l’articolo 43 capoverso 1 o secondo
@@ -4022,16 +3930,15 @@ il numero di registro.
 2 L’intermediario assicurativo può iscriversi a registro secondo l’articolo 43 capo-
 
 verso 1 o secondo l’articolo 43 capoverso 2 LSA, ma non per lo stesso ramo assicurativo.
-
-57
-
-961.011
-
-Assicurazione privata
-
 3 Le persone giuridiche che esercitano un’attività di intermediazione assicurativa
 
 secondo l’articolo 43 capoverso 1 LSA sono iscritte a registro nella loro funzione di
+56
+
+Ordinanza sulla sorveglianza
+
+961.011
+
 intermediario assicurativo. Esse dimostrano di disporre di sufficienti collaboratori
 che posseggono le qualifiche richieste e che a loro volta sono iscritti a registro.
 Art. 188
@@ -4044,10 +3951,9 @@ Art. 189
 
 Modifica di fatti essenziali
 
-1 L’intermediario finanziario registrato è obbligato ad avvisare l’autorità di sorve-
+1 L’intermediario finanziario registrato è obbligato ad avvisare la FINMA entro
 
-glianza entro 15 giorni dal momento in cui è venuto a conoscenza delle seguenti
-modifiche:
+quindici giorni dal momento in cui è venuto a conoscenza delle seguenti modifiche:
 a.
 
 modifica del nome;
@@ -4086,9 +3992,9 @@ cambio di indirizzo.
 
 2 L’impresa di assicurazione con la quale l’intermediario finanziario ha concluso
 
-un’assicurazione di responsabilità civile professionale secondo l’articolo 186 capoverso 1 deve mettere immediatamente a conoscenza l’autorità di sorveglianza sulla
-cessazione o sospensione di questa assicurazione. Lo stesso vale se la copertura non
-raggiunge più il minimo prescritto.
+un’assicurazione di responsabilità civile professionale secondo l’articolo 186 capoverso 1 deve mettere immediatamente a conoscenza la FINMA sulla cessazione o
+sospensione di questa assicurazione. Lo stesso vale se la copertura non raggiunge
+più il minimo prescritto.
 3 Lo stesso obbligo incombe alla persona che fornisce una forma di garanzia finan-
 
 ziaria equivalente in favore dell’intermediario finanziario.
@@ -4100,11 +4006,11 @@ Se nelle informazioni fornite agli assicurati secondo l’articolo 45 capoverso 
 sopravvengono modifiche, l’intermediario assicurativo ne deve ragguagliare i clienti
 in occasione del prossimo contatto.
 
-58
-
-Ordinanza sulla sorveglianza
+57
 
 961.011
+
+Assicurazione privata
 
 Titolo ottavo: Gruppi assicurativi e conglomerati assicurativi
 Capitolo 1: Gruppi assicurativi
@@ -4117,12 +4023,13 @@ Organizzazione
 1 Il gruppo assicurativo dispone di un’organizzazione adeguata in funzione della sua
 
 attività e dei rischi.
-2 Esso presenta all’autorità di sorveglianza una descrizione della struttura organizza-
+2 Esso presenta alla FINMA una descrizione della struttura organizzativa, di control-
 
-tiva, di controllo e di gestione a livello di direzione del gruppo e le comunica eventuali modifiche entro 15 giorni dalla loro entrata in vigore.
-3 L’autorità di sorveglianza designa l’impresa sua interlocutrice responsabile per gli
+lo e di gestione a livello di direzione del gruppo e le comunica eventuali modifiche
+entro quindici giorni dalla loro entrata in vigore.
+3 La FINMA designa l’impresa sua interlocutrice responsabile per gli obblighi del
 
-obblighi del gruppo assicurativo in materia di diritto di sorveglianza.
+gruppo assicurativo in materia di diritto di sorveglianza.
 4 Essa può richiedere al gruppo assicurativo gli statuti dell’impresa designata come
 
 interlocutrice.
@@ -4130,17 +4037,17 @@ Art. 192
 
 Struttura del gruppo
 
-1 Il gruppo assicurativo presenta all’autorità di sorveglianza annualmente, entro tre
+1 Il gruppo assicurativo presenta alla FINMA annualmente, entro tre mesi dopo la
 
-mesi dopo la chiusura annuale, un organigramma completo del gruppo in cui sono
-descritte tutte le imprese del gruppo assicurativo. L’autorità di sorveglianza può
-richiedere l’organigramma completo a intervalli più brevi.
-2 Il gruppo assicurativo annuncia all’autorità di sorveglianza, al più tardi alla conclusione del contratto, la creazione, l’acquisizione o l’alienazione di un’importante
-partecipazione da parte di un’impresa del gruppo.
-3 L’autorità di sorveglianza stabilisce caso per caso, in funzione della grandezza e
+chiusura annuale, un organigramma completo del gruppo in cui sono descritte tutte
+le imprese del gruppo assicurativo. La FINMA può richiedere l’organigramma
+completo a intervalli più brevi.
+2 Il gruppo assicurativo annuncia alla FINMA, al più tardi alla conclusione del
 
-complessità del gruppo assicurativo, cosa bisogna intendere per partecipazione
-importante.
+contratto, la creazione, l’acquisizione o l’alienazione di un’importante partecipazione da parte di un’impresa del gruppo.
+3 La FINMA stabilisce caso per caso, in funzione della grandezza e complessità del
+
+gruppo assicurativo, cosa bisogna intendere per partecipazione importante.
 Art. 193
 
 Processi interni al gruppo
@@ -4148,6 +4055,9 @@ Processi interni al gruppo
 1 I processi interni al gruppo sono attività e transazioni in cui, per l’adempimento di
 
 un obbligo, le imprese sottoposte a sorveglianza si basano, direttamente o indirettamente, su altre imprese facenti parte dello stesso gruppo assicurativo; in particolare:
+
+58
+
 a.
 
 prestiti;
@@ -4168,12 +4078,6 @@ e.
 
 attività di riassicurazione;
 
-59
-
-961.011
-
-Assicurazione privata
-
 f.
 
 accordi sulla ripartizione dei costi; e
@@ -4182,27 +4086,31 @@ g.
 
 altre attività di trasferimento dei rischi.
 
+Ordinanza sulla sorveglianza
+
+961.011
+
 2 Sono considerati importanti i processi interni al gruppo che modificano, o che
 
 possono modificare, sostanzialmente la situazione finanziaria di una singola impresa
-o di tutto il gruppo assicurativo e che oltrepassano i valori minimi prestabiliti
-dall’autorità di sorveglianza.
+o di tutto il gruppo assicurativo e che oltrepassano i valori minimi prestabiliti dalla
+FINMA.
 Art. 194
 
 Sorveglianza sui processi interni al gruppo
 
-1 Il gruppo assicurativo deve presentare rapporto all’autorità di sorveglianza su tutti i
+1 Il gruppo assicurativo deve presentare rapporto alla FINMA su tutti i processi
 
-processi importanti interni al gruppo entro 15 giorni da quando hanno espletato i
-loro effetti giuridici. Inoltre, entro tre mesi dalla chiusura annuale bisogna presentare
-ogni anno un rapporto all’autorità di sorveglianza sullo stato dei processi. L’autorità
-di sorveglianza può richiedere un rapporto a intervalli più brevi.
+importanti interni al gruppo entro quindici giorni da quando hanno espletato i loro
+effetti giuridici. Inoltre, entro tre mesi dalla chiusura annuale bisogna presentare
+ogni anno un rapporto alla FINMA sullo stato dei processi. la FINMA può richiedere un rapporto a intervalli più brevi.
 2 Se i processi sono effettuati da persone fisiche e giuridiche esterne al gruppo
 
 assicurativo a sostegno delle imprese del gruppo, tali transazioni e attività devono
 figurare nel rapporto.
-3 L’autorità di sorveglianza disciplina il modo e il contenuto dei rapporti e stabilisce
-i valori minimi tenendo conto della grandezza e della complessità del gruppo assicurativo.
+3 La FINMA disciplina il modo e il contenuto dei rapporti e stabilisce i valori mini-
+
+mi tenendo conto della grandezza e della complessità del gruppo assicurativo.
 
 Sezione 2: Gestione dei rischi
 Art. 195
@@ -4215,9 +4123,10 @@ Art. 196
 
 Documentazione
 
-1 Entro tre mesi dalla chiusura annuale, il gruppo assicurativo presenta all’autorità di
+1 Entro tre mesi dalla chiusura annuale, il gruppo assicurativo presenta alla FINMA
 
-sorveglianza la documentazione concernente la gestione dei rischi. Modifiche essenziali devono essere comunicate entro un mese.
+la documentazione concernente la gestione dei rischi. Modifiche essenziali devono
+essere comunicate entro un mese.
 2 Per il resto l’articolo 97 è applicabile per analogia.
 
 Art. 197
@@ -4227,15 +4136,8 @@ dei rischi
 
 1 Entro tre mesi dalla chiusura annuale, il gruppo assicurativo allestisce all’atten-
 
-zione dell’autorità di sorveglianza un rapporto annuale, o se questa lo ordina, a
-intervalli più brevi, su:
-
-60
-
-Ordinanza sulla sorveglianza
-
-961.011
-
+zione della FINMA un rapporto annuale, o se questa lo ordina, a intervalli più brevi,
+su:
 a.
 
 la situazione dei rischi a livello di gruppo;
@@ -4245,7 +4147,13 @@ b.
 la concentrazione dei rischi che rappresentano un rischio di solvibilità per il
 gruppo assicurativo o per la singola impresa.
 
-2 L’autorità di sorveglianza disciplina il modo e il contenuto dei rapporti.
+2 La FINMA disciplina il modo e il contenuto dei rapporti.
+
+59
+
+961.011
+
+Assicurazione privata
 
 Sezione 3: Solvibilità
 Art. 198
@@ -4269,9 +4177,9 @@ assicurazione contro i danni, riassicurazione nonché per imprese senza condizio
 legali di sorveglianza in materia di fondi propri.
 3 I margini di solvibilità specifici richiesti per ogni settore devono essere calcolati
 
-secondo gli articoli 23 e seguenti. Per le imprese senza condizioni legali di sorveglianza in materia di fondi propri, l’autorità di sorveglianza stabilisce il calcolo del
-margine di solvibilità richiesto.
-4 In casi eccezionali l’autorità di sorveglianza può:
+secondo gli articoli 23 e seguenti. Per le imprese senza condizioni legali di sorveglianza in materia di fondi propri, la FINMA stabilisce il calcolo del margine di
+solvibilità richiesto.
+4 In casi eccezionali la FINMA può:
 
 a.
 
@@ -4307,47 +4215,50 @@ d.
 
 deduzione dei costi attivati di chiusura nel settore non vita.
 
-61
+2 Su richiesta, la FINMA può ammettere il computo di prestiti di grado posteriore e
 
-961.011
-
-Assicurazione privata
-
-2 Su richiesta, l’autorità di sorveglianza può ammettere il computo di prestiti di
-grado posteriore e di altri elementi con carattere di fondo proprio.
+di altri elementi con carattere di fondo proprio.
 3 Nel caso di una chiusura secondo un livello non riconosciuto internazionalmente in
 
-materia di rendiconto, l’autorità di sorveglianza stabilisce i fondi propri computabili.
+materia di rendiconto, la FINMA stabilisce i fondi propri computabili.
+
+60
+
+Ordinanza sulla sorveglianza
+
 Art. 201
+
+961.011
 
 Metodo per il calcolo della solvibilità in funzione dei rischi
 
 1 Per il calcolo della solvibilità in funzione dei rischi, il gruppo assicurativo utilizza
 
 un modello interno per determinare e quantificare tutti i tipi di rischio importanti.
-2 Il modello deve essere presentato per approvazione all’autorità di sorveglianza.
+2 Il
 
-L’autorità di sorveglianza emana prescrizioni sulle esigenze quantitative, qualitative
-e organizzative.
+modello deve essere presentato per approvazione alla FINMA. La FINMA
+emana prescrizioni sulle esigenze quantitative, qualitative e organizzative.
 Art. 202
 
 Rapporto
 
 Il calcolo della solvibilità del gruppo I secondo gli articoli 199 e 200 e della solvibilità in funzione dei rischi di cui all’articolo 201 avviene semestralmente. Il calcolo
-deve essere presentato all’autorità di sorveglianza entro tre mesi dalla chiusura
-rispettivamente dalla chiusura intermedia. Su richiesta motivata l’autorità di sorveglianza può prorogare tale termine.
+deve essere presentato alla FINMA entro tre mesi dalla chiusura rispettivamente
+dalla chiusura intermedia. Su richiesta motivata la FINMA può prorogare tale termine.
 Art. 203
 
 Controllo esterno
 
-1 Il
+1 Il gruppo assicurativo incarica una società di audit20. Questa società controlla
 
-gruppo assicurativo incarica un ufficio di revisione esterno. Questo ufficio
-controlla annualmente se il gruppo assicurativo rispetta gli obblighi contenuti nella
-presente ordinanza e se attua i processi di controllo del rischio descritti nella documentazione secondo l’articolo 196. Al riguardo esso redige un rapporto all’attenzione dell’autorità di sorveglianza.
+annualmente se il gruppo assicurativo rispetta gli obblighi contenuti nella presente
+ordinanza e se attua i processi di controllo del rischio descritti nella documentazione
+secondo l’articolo 196. Al riguardo essa redige un rapporto all’attenzione della
+FINMA.
+2 La FINMA emana istruzioni per il controllo. Essa può autorizzare un’altra terza
 
-2 L’autorità di sorveglianza emana istruzioni per il controllo. Essa può autorizzare
-un’altra terza persona qualificata e indipendente a effettuare il controllo.
+persona qualificata e indipendente a effettuare il controllo.
 
 Capitolo 2: Conglomerati assicurativi
 Art. 204
@@ -4367,14 +4278,19 @@ l’impresa fornisce prestazioni. Imprese che non possono essere attribuite in m
 chiaro vengono assegnate al settore assicurativo.
 2 L’assegnazione delle singole imprese al settore assicurativo o a quello finanziario
 
-deve essere sottoposta per approvazione all’autorità di sorveglianza.
-62
+deve essere sottoposta per approvazione alla FINMA.
 
-Ordinanza sulla sorveglianza
+20
 
-Art. 206
+Nuova espressione giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RS 956.161).
+
+61
 
 961.011
+Art. 206
+
+Assicurazione privata
 
 Margine di solvibilità richiesto
 
@@ -4389,11 +4305,10 @@ sorveglianza in materia di fondi propri.
 3 Il
 
 margine di solvibilità richiesto nel settore assicurativo si calcola secondo
-l’articolo 199. Per il settore finanziario esso si calcola secondo i principi internazionali o, se approvato dall’autorità di sorveglianza, secondo i principi riconosciuti a
-livello nazionale nel settore bancario. Per le imprese senza condizioni legali di
-sorveglianza in materia di fondi propri, l’autorità di sorveglianza determina il calcolo del margine di solvibilità richiesto.
+l’articolo 199. Per il settore finanziario esso si calcola secondo i principi internazionali o, se approvato dalla FINMA, secondo i principi riconosciuti a livello nazionale
+nel settore bancario. Per le imprese senza condizioni legali di sorveglianza in materia di fondi propri, la FINMA determina il calcolo del margine di solvibilità richiesto.
 
-4 In casi eccezionali l’autorità di sorveglianza può:
+4 In casi eccezionali la FINMA può:
 
 a.
 
@@ -4404,210 +4319,36 @@ b.
 
 escludere determinate imprese dal calcolo del margine di solvibilità richiesto, per quanto la loro inclusione sia inopportuna o fuorviante.
 
-Titolo nono: Personale, contabilità e finanziamento
-Capitolo 1: Personale e contabilità
-Art. 207
+Titolo nono: ...
+Capitolo 1:21 ...
+Art. 207 e 208
 
-Rapporto di servizio del personale dell’autorità di sorveglianza
+Capitolo 2:22 …
+Art. 209 a 214
 
-1 Il rapporto di servizio del personale dell’autorità di sorveglianza è disciplinato
+21
+22
 
-dalla legislazione sul personale della Confederazione.
-2 Se la situazione del mercato del lavoro lo richiede, allo scopo di assumere e man-
+62
 
-tenere al suo servizio personale particolarmente qualificato, per singole persone
-l’autorità di sorveglianza può, con il consenso del Dipartimento federale delle finanze, derogare alla classificazione di un posto e fissare liberamente la promozione e lo
-stipendio iniziale.
-3 Essa non soggiace al massimale delle retribuzioni del personale della Confedera-
-
-zione.
-Art. 208
-
-Contabilità
-
-1
-
-Per la contabilità dell’autorità di sorveglianza sono applicabili le prescrizioni
-concernenti le finanze federali.
-
-63
-
-961.011
-
-Assicurazione privata
-
-2 L’autorità di sorveglianza può inserire nel suo budget un credito globale secondo
-
-l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199024 sulle finanze della
-Confederazione.
-
-Capitolo 2: Finanziamento della sorveglianza degli assicuratori
-Art. 209
-
-Tassa di sorveglianza dell’impresa di assicurazione
-
-1
-
-Le spese per la sorveglianza delle imprese di assicurazione non coperte dagli
-emolumenti secondo l’articolo 212 devono essere coperte da una tassa di sorveglianza riscossa annualmente presso le imprese di assicurazione.
-
-2 Le spese di sorveglianza sono composte da:
-
-a.
-
-le uscite dell’autorità di sorveglianza per la sorveglianza delle imprese di
-assicurazione secondo il budget dell’anno contabile;
-
-b.
-
-la differenza tra le uscite dell’autorità di sorveglianza per la sorveglianza
-delle imprese di assicurazione secondo il budget dell’anno precedente e le
-sue uscite secondo il conto di Stato dell’anno precedente;
-
-c.
-
-gli oneri dell’anno precedente di altri servizi dell’Amministrazione federale
-per la sorveglianza delle imprese di assicurazione. Questi oneri possono
-essere riscossi, nella loro globalità o in parte, in modo forfettario;
-
-d.
-
-le spese non coperte per la sorveglianza degli intermediari assicurativi
-secondo l’articolo 43 capoverso 2 LSA.
-
-Art. 210
-
-Calcolo della tassa di sorveglianza
-
-1 La tassa di sorveglianza è stabilita in funzione del rapporto tra le entrate dei premi
-
-dell’anno precedente di una impresa di assicurazione e le entrate complessive dei
-premi di tutte le imprese di assicurazione.
-2 L’importo determinante delle entrate a titolo di premi corrisponde a:
-
-a.
-
-per le imprese di assicurazione che esercitano attività assicurative dirette: le
-entrate dei premi provenienti dalle attività assicurative dirette in Svizzera;
-
-b.
-
-per le imprese di assicurazione che esercitano esclusivamente attività di riassicurazione: il quindicesimo delle entrate dei premi provenienti dalle attività
-di riassicurazione previa deduzione dell’affare retrocesso.
-
-3 Per le casse malati assoggettate a sorveglianza secondo l’articolo 12 capoverso 3
-
-della legge federale del 18 marzo 199425 sull’assicurazione malattie (LAMal),
-l’importo determinante corrisponde alla metà delle entrate dei premi provenienti dai
-rami assicurativi sottoposti a sorveglianza.
-24
-
-25
-
-64
-
-[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
-2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
-art. 76]. Vedi ora l’ O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
-RS 832.10
+Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+Abrogato dall’art. 38 cpv. 2 dell’O del 15 ott. 2008 sugli emolumenti e sulle tasse della
+FINMA, con effetto dal 1° gen 2009 (RS 956.122).
 
 Ordinanza sulla sorveglianza
 
 961.011
 
-4 Per i gruppi assicurativi e i conglomerati, le tasse di sorveglianza sono coperte
-attraverso le tasse pagate dalle imprese di assicurazione che ne fanno parte.
-
-Art. 211
-
-Ammontare ed esigibilità della tassa di sorveglianza
-
-1 L’autorità
-
-di sorveglianza determina la tassa di sorveglianza delle imprese di
-assicurazione in franchi.
-
-2 La tassa di sorveglianza ammonta, per le imprese di assicurazione, ad almeno
-
-3000 franchi e per le casse malati assoggettate alla sorveglianza assicurativa secondo
-l’articolo 12 capoverso 3 della LAMal26, ad almeno 1500 franchi.
-3 La tassa di sorveglianza è esigibile entro quattro settimane dalla notifica della
-
-decisione all’impresa di assicurazione.
-Art. 212
-
-Emolumenti
-
-1 Gli emolumenti sono calcolati in particolare in funzione del tempo impiegato, della
-
-competenza specifica richiesta e del livello di funzione del personale esecutivo.
-L’ammontare dell’emolumento varia tra 500 e 10 000 franchi.
-2 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200427 sugli emo-
-
-lumenti.
-Art. 213
-
-Emolumenti e tasse degli intermediari assicurativi
-
-1 L’autorità di sorveglianza riscuote per le nuove iscrizioni nel registro degli inter-
-
-mediari assicurativi un emolumento di 200 franchi per le persone giuridiche e di
-300 franchi per le persone fisiche.
-2 Per l’elaborazione scritta di richieste concernenti il registro può riscuotere un
-
-emolumento.
-3 L’autorità di sorveglianza riscuote dagli intermediari assicurativi iscritti a registro
-
-secondo l’articolo 43 capoverso 1 LSA ogni anno e per persona una tassa di sorveglianza, la prima volta nell’anno civile successivo a quello dell’iscrizione a registro.
-La tassa è calcolata in funzione delle spese sopportate per la gestione del registro e
-per la rimanente sorveglianza degli intermediari assicurativi. Essa è esigibile entro
-quattro settimane dalla notifica della decisione.
-Art. 214
-
-Copertura delle spese di pubblicazione
-
-Fatte salve disposizioni legali di tenore contrario, le imprese di assicurazione o gli
-intermediari assicurativi sopportano le spese per le pubblicazioni previste dal diritto
-in materia di sorveglianza od ordinate dall’autorità di sorveglianza.
-
-26
-27
-
-RS 832.10
-RS 172.041.1
-
-65
-
-961.011
-
-Assicurazione privata
-
-Titolo decimo: Disposizioni penali
+Titolo decimo:23 ...
 Art. 215
-Secondo l’articolo 86 LSA è punibile:
-a.
-
-chiunque viola gli obblighi secondo gli articoli 108, 156 capoverso 2, 189
-capoverso 1 lettere a, b, e, f, g nonché i capoversi 2 e 3, 190;
-
-b.
-
-chiunque viola gli obblighi dei gruppi assicurativi e, sulla base dell’articolo 204, dei conglomerati assicurativi secondo gli articoli 191 capoverso 2,
-192 capoversi 1 e 2, 194, 197 capoverso 1, 202.
 
 Titolo undicesimo: Disposizioni transitorie e finali
 Art. 216
 
 Disposizioni transitorie
 
-1 I doppi mandati esistenti ai sensi dell’articolo 13 devono essere eliminati entro due
-
-anni dall’entrata in vigore.
-2 Su richiesta motivata, l’autorità di sorveglianza può accordare all’impresa di assi-
-
-curazione un termine fino a tre anni dall’entrata in vigore per adeguarsi alle nuove
-disposizioni concernenti il capitale minimo (art. 6–9), la cauzione (art. 15 cpv. 2) e il
-margine di solvibilità disponibile (art. 37–39).
+1 e 2 ...24
 3 Eventuali riserve di valutazione secondo l’articolo 37 capoverso 2 lettera c su titoli
 
 a tasso di interesse fisso possono essere computate al massimo durante cinque anni
@@ -4618,200 +4359,68 @@ successive alla fine dell’anno.
 4 Con riferimento al capitale previsto (art. 41–46) e al capitale sopportante i rischi
 
 (art. 47–50) valgono le seguenti disposizioni:
-
-66
-
-a.
-
-entro due anni dall’entrata in vigore, le imprese di assicurazione prendono
-tutte le misure preventive per la determinazione del capitale previsto e del
-capitale sopportante i rischi;
-
-b.
-
-entro un anno dall’entrata in vigore esse presentano all’autorità di sorveglianza un calendario contenente l’applicazione di queste misure;
-
-c.
-
-le imprese di assicurazione determinano per la prima volta il capitale previsto e il capitale sopportante i rischi al più tardi il terzo anno dall’entrata in
-vigore, fatte salve le lettere e, f e g;
-
+a. a c. ... 25
 d.
 
 esse costituiscono il capitale necessario sopportante i rischi a copertura del
 capitale previsto entro cinque anni dall’entrata in vigore;
 
-e.
-
-le imprese di assicurazione che gestiscono assicurazioni sulla vita e hanno
-raggiunto, per gli affari svizzeri, un volume lordo dei premi di oltre un
-miliardo di franchi per il 2005 determinano il capitale previsto e il capitale
-
-Ordinanza sulla sorveglianza
-
-961.011
-
-sopportante i rischi per gli affari svizzeri nel quadro di una prova pratica
-dall’entrata in vigore;
-f.
-
-le imprese di assicurazione che gestiscono l’assicurazione contro i danni e
-hanno raggiunto, per gli affari svizzeri, un volume lordo dei premi di oltre
-0,5 miliardi per il 2005, determinano il capitale previsto e il capitale sopportante i rischi per gli affari svizzeri nel quadro di una prova pratica
-dall’entrata in vigore;
-
-g.
-
-per l’inclusione di succursali estere dell’impresa di assicurazione secondo le
-lettere e–f è sufficiente per i primi due anni dall’entrata in vigore un accertamento approssimativo;
-
-h.
-
-entro due anni dall’entrata in vigore, i gruppi assicurativi e i conglomerati
-assicurativi sottopongono per approvazione all’autorità di sorveglianza il
-loro modello interno. Entro cinque anni dall’entrata in vigore, costituiscono
-il capitale sopportante i rischi.
-
-5 I fondi situati all’estero, i prestiti obbligazionari di debitori esteri, le partecipazioni
-
-interne al gruppo, i prestiti interni al gruppo nonché gli investimenti collettivi di
-capitali che non soddisfano i criteri dell’articolo 82 possono essere computati al
-patrimonio vincolato fino a tre anni dall’entrata in vigore.
+e. a h. ... 26
+5 ...27
 6 Al più tardi in occasione della prima informazione annua che avrà luogo dopo
 
 l’entrata in vigore, l’impresa di assicurazione fornisce allo stipulante, in applicazione dell’articolo 130 lettera e, un’aggiunta al contratto contenente i dettagli della
 distribuzione delle eccedenze secondo l’articolo 130. L’aggiunta deve essere conforme con le indicazioni contenute nel piano d’esercizio.
-7 Informazioni secondo l’articolo 140 «Obbligo di informare» sono da comunicare
-per la prima volta nel 2006 per l’esercizio 2005.
-8 Gli assicurati di portafogli assicurativi già chiusi al momento dell’entrata in vigore
-
-devono beneficiare del diritto di passaggio di cui all’articolo 156 al più tardi due
-anni dopo l’entrata in vigore.
-9 Le imprese di assicurazione che all’entrata in vigore dispongono già di un’autoriz-
-
-zazione a esercitare l’attività devono presentare per approvazione all’autorità di
-sorveglianza entro due anni dall’entrata in vigore un nuovo piano d’esercizio. Modifiche ai sensi dell’articolo 5 LSA del vigente piano d’esercizio devono essere comunicate con la presentazione del nuovo piano.
+7 a 9 ...28
 10 Le imprese di assicurazione non autorizzate a esercitare l’assicurazione sulla vita
 che, all’entrata in vigore, includono un’indennità di decesso nelle assicurazioni a
 prestazioni limitate in caso d’infortunio, malattia e invalidità, come l’assicurazione
 connessa con l’abbonamento a un periodico, possono continuare a offrire questa
-indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
-dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
-dell’ordinanza del 27 giugno 199528 sull’assicurazione malattie.
-
+23
+24
+25
+26
+27
 28
 
-RS 832.102
+Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+Abrogati dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+Abrogate dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+Abrogate dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+Abrogati dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
 
-67
+63
 
 961.011
 
 Assicurazione privata
 
-11 Le condizioni generali di assicurazione o tariffe sottoposte per approvazione, la
-cui procedura è ancora pendente al momento dell’entrata in vigore e che non sottostanno più all’obbligo di approvazione, non necessitano più di approvazione.
-12 Società di revisione che sono attive come ufficio di revisione di imprese di assicu-
-
-razione devono soddisfare le premesse dell’articolo 28 capoverso 3 LSA entro due
-anni dall’entrata in vigore.
-13 Intermediari assicurativi con l’obbligo di iscrizione che, al momento dell’entrata
-in vigore, sono già attivi nel settore dell’intermediazione assicurativa possono continuare a esercitare durante sei mesi senza l’iscrizione a registro. A condizione che si
-siano iscritti a registro entro questo termine, essi possono esercitare l’attività senza
-iscrizione a registro, fintanto che l’autorità di sorveglianza abbia deciso sulla richiesta.
-14 Le disposizioni della presente ordinanza che concernono il contenuto di contratti
-d’assicurazione sono, ad eccezione degli articoli 118 e 120–124, applicabili ai contratti già in vigore. I documenti che sono parte integrante del contratto devono essere
-adeguati entro un anno alle disposizioni vigenti.
-15 Le domande secondo l’articolo 90 capoverso 8 LSA devono essere inoltrate
-all’autorità di sorveglianza entro quattro mesi dall’entrata in vigore della LSA e
-della presente ordinanza.
+indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
+dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
+dell’ordinanza del 27 giugno 199529 sull’assicurazione malattie.
+11 a 15 ...30
 16 Gli articoli 175 e 176 si applicano a tutti i contratti d’assicurazione in corso dal
 momento dell’entrata in vigore della presente modifica del 18 ottobre 2006 e a tutti
-quelli conclusi dopo questa data.29
+quelli conclusi dopo questa data.31
 
-Art. 216a30
-
-Disposizione transitoria relativa all’entrata in vigore dell’ordinanza
-del 22 agosto 2007 sui revisori31
-
-Le persone fisiche e le imprese di revisione abilitate a titolo provvisorio dall’Autorità federale di sorveglianza dei revisori entro il 31 dicembre 2007 soddisfano le
-condizioni generali di abilitazione di cui agli articoli 113 e 116 lettera a, a condizione che l’Autorità federale di sorveglianza dei revisori non neghi l’abilitazione
-definitiva.
+Art. 216a32
 Art. 217
 
 Diritto previgente: abrogazione
 
 I seguenti atti sono abrogati:
-1.
 
 29
 30
 31
 32
-
-68
-
-Decreto del Consiglio federale del 22 novembre 197832 concernente l’entrata
-in vigore della legge sulla sorveglianza degli assicuratori e il mantenimento
-in vigore di taluni atti legislativi;
-
-Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
-Introdotto dal n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
-RS 221.302.3
-[RU 1978 1856, 1985 885, 1986 689 art. 6, 1988 116 n. II cpv. 1 lett. c]
-
-Ordinanza sulla sorveglianza
-
-961.011
-
-2.
-
-Ordinanza del 19 novembre 199733 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
-
-3.
-
-Ordinanza dell’11 settembre 193134 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
-
-4.
-
-Ordinanza dell’11 febbraio 197635 che delimita l’obbligo di sorveglianza
-delle assicurazioni;
-
-5.
-
-Ordinanza del 3 dicembre 197936 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
-
-6.
-
-Decreto del Consiglio federale del 22 novembre 195537 concernente
-l’assicurazione connessa con l’abbonamento a un periodico e l’assicurazione
-dei compratori e della clientela;
-
-7.
-
-Ordinanza del 18 novembre 199238 concernente l’assicurazione della tutela
-giudiziaria (Protezione giuridica);
-
-8.
-
-Ordinanza del 18 novembre 199239 concernente l’assicurazione contro i
-danni causati dagli elementi naturali;
-
-9.
-
-Ordinanza del 29 novembre 199340 sull’assicurazione diretta sulla vita
-(Ordinanza sull’assicurazione vita, OAssV);
-
-10. Ordinanza dell’8 settembre 199341 sull’assicurazione diretta diversa
-dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
-OADa);
-11. Ordinanza del 18 novembre 199242 concernente la riserva di compensazione
-nell’assicurazione crediti.
-Art. 218
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 33
 34
@@ -4820,10 +4429,51 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 37
 38
 39
-40
-41
-42
 
+64
+
+1.
+
+Decreto del Consiglio federale del 22 novembre 197833 concernente l’entrata
+in vigore della legge sulla sorveglianza degli assicuratori e il mantenimento
+in vigore di taluni atti legislativi;
+
+2.
+
+Ordinanza del 19 novembre 199734 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
+
+3.
+
+Ordinanza dell’11 settembre 193135 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
+
+4.
+
+Ordinanza dell’11 febbraio 197636 che delimita l’obbligo di sorveglianza
+delle assicurazioni;
+
+5.
+
+Ordinanza del 3 dicembre 197937 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
+
+6.
+
+Decreto del Consiglio federale del 22 novembre 195538 concernente
+l’assicurazione connessa con l’abbonamento a un periodico e l’assicurazione
+dei compratori e della clientela;
+
+7.
+
+Ordinanza del 18 novembre 199239 concernente l’assicurazione della tutela
+giudiziaria (Protezione giuridica);
+
+RS 832.102
+Abrogati dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RS 956.161).
+Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
+Introdotto dal n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RS 956.161).
+[RU 1978 1856, 1985 885, 1986 689 art. 6, 1988 116 n. II cpv. 1 lett. c]
 [RU 1998 84]
 [CS 10 305; RU 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
 1993 2614 3219, 1995 3867 all. n. 7, 1996 2243 n. I 38, 1998 84 all. n. 1, 1999 3671]
@@ -4831,12 +4481,43 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 [RU 1980 53]
 [RU 1955 1014]
 [RU 1992 2355]
+
+Ordinanza sulla sorveglianza
+
+961.011
+
+8.
+
+Ordinanza del 18 novembre 199240 concernente l’assicurazione contro i
+danni causati dagli elementi naturali;
+
+9.
+
+Ordinanza del 29 novembre 199341 sull’assicurazione diretta sulla vita
+(Ordinanza sull’assicurazione vita, OAssV);
+
+10. Ordinanza dell’8 settembre 199342 sull’assicurazione diretta diversa
+dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
+OADa);
+11. Ordinanza del 18 novembre 199243 concernente la riserva di compensazione
+nell’assicurazione crediti.
+Art. 218
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2006.
+
+40
+41
+42
+43
+
 [RU 1992 2359, 1995 1063, 2000 24]
 [RU 1993 3230, 1996 2243 n. I 39, 1998 84 all. n. 2, 2003 4991, 2004 1615, 2005 2387]
 [RU 1993 2620, 1995 5690, 1998 84 all. n. 3, 2001 1286 n. II, 2003 4999, 2005 2389]
 [RU 1992 2380]
 
-69
+65
 
 961.011
 
@@ -4898,7 +4579,7 @@ Operazioni tontinarie
 B.
 B1
 
-70
+66
 
 Assicurazione contro i danni
 Infortuni (compresi gli infortuni sul lavoro e le malattie professionali)
@@ -4968,7 +4649,7 @@ Ogni danno subito dai beni (diversi dai beni compresi nei rami B3, B4, B5,
 B6 e B7) causato dalla grandine o dal gelo, nonché da qualsiasi altro evento,
 quale il furto, diverso da quelli compresi al numero 8
 
-71
+67
 
 961.011
 B10
@@ -5030,7 +4711,7 @@ B17
 Protezione giuridica
 Protezione giuridica
 
-72
+68
 
 Ordinanza sulla sorveglianza
 
@@ -5058,7 +4739,7 @@ C3
 
 Riassicurazione mediante captive
 
-73
+69
 
 961.011
 
@@ -5130,7 +4811,7 @@ ES[X] =1/α · E[ max( X- qα, 0 )] + qα.
 Il caso con la distribuzione costante è contenuto nel caso generale. Nel caso della
 distribuzione costante le formule (2) e (4) coincidono.
 
-74
+70
 
 Ordinanza sulla sorveglianza
 
@@ -5156,10 +4837,10 @@ Attivi
 
 base di valutazione. In questa categoria rientrano segnatamente il denaro liquido, i
 prestiti dello Stato e le azioni quotate in borsa.
-2 Per gli attivi il cui valore di mercato è solo difficilmente determinabile, l’autorità
+2 Per gli attivi il cui valore di mercato è solo difficilmente determinabile, la FINMA
 
-di vigilanza ne disciplina la valutazione. Il valore conforme al mercato viene, se del
-caso, calcolato con modelli derivati da strumenti finanziari simili ma quotati (combinazione di Marking-to-Market e Marking-to-Model).
+ne disciplina la valutazione. Il valore conforme al mercato viene, se del caso, calcolato con modelli derivati da strumenti finanziari simili ma quotati (combinazione di
+Marking-to-Market e Marking-to-Model).
 3 Modelli per la determinazione del valore conforme al mercato possono essere
 
 utilizzati unicamente se:
@@ -5194,7 +4875,7 @@ garanzie implicite ed esplicite; al riguardo va osservato:
 1. le opzioni finanziarie devono essere valutate secondo metodi attuariali
 riconosciuti, tenendo conto delle peculiarità delle opzioni quali la durata o il comportamento dell’assicurato.
 
-75
+71
 
 961.011
 2.
@@ -5222,7 +4903,7 @@ devono essere adeguatamente considerate.
 In caso di danni di cui non si conosce ancora l’entità deve essere costituita
 una riserva che ammonta al valore atteso del danno. Per danni già sopravvenuti ma non ancora annunciati (IBNyR) bisogna costituire una riserva adeguata.
 
-76
+72
 
 b.
 
@@ -5239,4 +4920,4 @@ Attualità: la valutazione avviene in base alle informazioni più recenti dispon
 d.
 
 Trasparenza: i modelli, i parametri e gli scostamenti da basi riconosciute
-devono essere spiegati esplicitamente e presentati all’autorità di vigilanza.
+devono essere spiegati esplicitamente e presentati alla FINMA.
