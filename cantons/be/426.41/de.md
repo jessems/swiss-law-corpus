@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.41"
 title: "Gesetz über die Denkmalpflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117187/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21329"
 format: "pdf"
 ---
@@ -433,7 +433,8 @@ und der Gemeinden.
 2 Auf Gesuch hin kann die Erziehungsdirektion Gemeinden mit einer eigenen, geeigneten Fachstelle für
 
 Denkmalpflege Aufgaben und Befugnisse aus diesem Gesetz mit Ausnahme der Befugnisse gemäss
-Artikel 15 übertragen. Diese Verfügung unterliegt der Verwaltungsbeschwerde an den Regierungsrat.
+Artikel 15 übertragen. Diese Verfügung unterliegt der Beschwerde [Fassung vom 29. 10. 2008] an den
+Regierungsrat.
 3 Der Regierungsrat kann durch Verordnung beratende Kommissionen einsetzen.
 
 Art. 37
@@ -446,7 +447,8 @@ Rechtspflege
 
 a
 
-Personen, die in schutzwürdigen Interessen betroffen sind,
+Personen, die besonders berührt und in schutzwürdigen Interessen betroffen sind, [Fassung vom
+10. 4. 2008]
 
 b
 
@@ -469,6 +471,7 @@ Inventar der Kunstaltertümer
 
 und Urkunden in das Inventar der Kunstaltertümer aufgenommen worden sind, gelten als unter Schutz
 gestellt nach den Vorschriften dieses Gesetzes.
+
 2 Im Bewilligungsverfahren für die Veränderung eines Objektes nach Absatz 1 findet das
 
 Koordinationsgesetz keine Anwendung.
@@ -500,6 +503,10 @@ genehmigt
 Anhang
 8.9.1999 G
 BAG 00–123, in Kraft am 1. 1. 2001
-Änderung
+Änderungen
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
