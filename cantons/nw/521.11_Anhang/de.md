@@ -3,15 +3,18 @@ jurisdiction: "NW"
 number: "521.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 1)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/182284/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/182285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32208"
 format: "pdf"
 ---
 
-521.11_Anhang_1 Anhang zur Steuerverordnung
+521.11_Anhang_1
+Steuerverordnung
 1
 1 .1
+
+Anhang zur
 
 Bewertung von Naturalbezügen
 Naturaleinkünfte von Unselbstständigerwerbenden 6
@@ -45,26 +48,25 @@ Berufsunkosten
 
 3 .1
 
-Fahrkosten
+Fahrkosten 9
 
 1.
 
-Fahrräder, Motorfahrräder,
-Kleinmotorräder (bis 50 cm³ Hubraum)
+Fahrräder, Motorfahrräder und Motorräder
+mit gelbem Kontrollschild
 
 Fr.
 
-700.
+Motorräder mit weissem Kontrollschild
 
-je Jahr
+Fr.
 
 2.
 
-Motorräder (über 50 cm³ Hubraum)
+700.
+je Jahr
 
-Fr.
-
-0.40
+.40
 
 je km
 
@@ -74,7 +76,7 @@ Autos für die ersten 10 000 km
 
 Fr.
 
-0.65
+.70
 
 je km
 
@@ -82,7 +84,7 @@ für die nächsten 10 000 km
 
 Fr.
 
-0.40
+.50
 
 je km
 
@@ -90,7 +92,7 @@ für jeden weiteren km
 
 Fr.
 
-0.30
+.40
 
 je km
 
@@ -104,25 +106,39 @@ Bei auswärtiger Verpflegung beziehungsweise Schicht- oder Nachtarbeit:
 
 a)
 
-voller Abzug je Hauptmahlzeit bzw. Tag
+b)
+
+2.
+
+voller Abzug
+
+halber Abzug
+
+je Hauptmahlzeit bzw. Tag
 
 Fr.
 
 15.
 
+im Jahr
+
 Fr.
 
 3200.
+
+je Hauptmahlzeit bzw. Tag
 
 Fr.
 
 7.50
 
+im Jahr
+
 Fr.
 
 1600.
 
-voller Abzug im Tag
+im Tag
 
 Fr.
 
@@ -146,24 +162,15 @@ Fr.
 
 4800.
 
-im Jahr
-
-b)
-
-halber Abzug je Hauptmahlzeit bzw. Tag
-
-im Jahr
-
-2.
-
 Bei auswärtigem Wochenaufenthalt:
 
 a)
 
 b)
 
-gekürzter
-Abzug
+voller Abzug
+
+gekürzter Abzug
 
 Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden
 Hauptmahlzeiten nur ein halber Abzug zulässig ist.
@@ -202,20 +209,19 @@ Bei Abschreibungen auf dem Weg der Einmalerledigung sind auf dem Betrag der übe
 (Differenz zwischen vorgenommener und zulässiger Abschreibung) folgende Ausgleichszuschläge
 aufzurechnen:
 
-normaler
-Abschreibungssatz
+normaler Abschreibungssatz
 
 Ausgleichszuschlag
 
-1,5 2 %
+1,52 %
 
 50 %
 
-3 6%
+36 %
 
 45 %
 
-7 8%
+78 %
 
 40 %
 
@@ -427,12 +433,12 @@ Abzüge für Familienlasten 7
 
 Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen Fr. 5 000. für jedes Kind.
 
-9 .4
+9.4
 
-Steuerfuss 8
+Steuerfuss 9
 
-Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2007 ein
-Steuerfuss von 5,25 Einheiten zugrunde gelegt.
+Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2008 ein
+Steuerfuss von 5,19 Einheiten zugrunde gelegt.
 
 9 .5
 
@@ -457,3 +463,5 @@ Dezember 2005
 2007
 8 Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2007, A 2008, 7; in Kraft seit 1. Januar
 2008
+9 Fassung gemäss Regierungsratsbeschluss vom 25. November 2008, A 2008, 2379; in Kraft seit 1.
+Januar 2009
