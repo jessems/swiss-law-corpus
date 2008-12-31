@@ -4,15 +4,15 @@ sr: "831.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/506"
 title: "Ordinanza del 10 giugno 2005 concernente il progetto pilota «Budget di assistenza»"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20050801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 831.203
 Ordinanza
 concernente il progetto pilota «Budget di assistenza»
-del 10 giugno 2005 (Stato 26 luglio 2005)
+del 10 giugno 2005 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 vista la lettera b delle disposizioni finali della modifica del 21 marzo 2003 della legge
@@ -467,8 +467,8 @@ Art. 19
 Prestazioni complementari
 
 L’articolo 19b dell’ordinanza del 15 gennaio 197110 sulle prestazioni complementari
-all’assicurazione per la vecchiaia, i superstiti e l’invalidità e l’articolo 3 capoversi
-2–4 dell’ordinanza del 29 dicembre 199711 sul rimborso delle spese di malattia e delle
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità e l’articolo 3 capoversi 2–4
+dell’ordinanza del 29 dicembre 199711 sul rimborso delle spese di malattia e delle
 spese dovute all’invalidità in materia di prestazioni complementari si applicano per
 analogia nei casi in cui viene versata un’indennità di assistenza invece dell’assegno
 per grandi invalidi dell’AI.
@@ -492,7 +492,7 @@ designa l’ufficio AI competente.
 11
 
 RS 831.301
-RS 831.301.1
+[RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
 
 7
 
@@ -519,13 +519,21 @@ Art. 24
 
 Entrata in vigore e validità
 
-La presente ordinanza entra in vigore il 1° agosto 2005 con effetto sino al 31 dicembre
-2008.
+1 La
+
+presente ordinanza entra in vigore il 1° agosto 2005 con effetto sino al
+31 dicembre 2008.
+
+2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2009.14
 
 12
 13
+14
 
 8
 
 RS 831.201
 RS 831.232.51
+Introdotto dal n. I dell’O del 21 dic. 2007, in vigore dal 1° gen. 2009 (RU 2008 129).
