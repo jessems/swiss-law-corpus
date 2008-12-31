@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/131110/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ Schule, einer Privatschule oder durch Privatunterricht erfüllt werden. Recht au
 2 Die Schulpflicht und das Recht auf Schulbesuch gelten für alle
 (§ 3 VSG)
 Kinder, die sich im Kanton Zürich aufhalten. Sie gelten nicht für
-Kinder, deren Aufenthalt im Kanton befristet ist und höchstens zwei
-Monate dauert.
+Kinder, die sich längstens zwei Monate im Kanton Zürich aufhalten.11
 3 Die für die Einwohnerkontrolle zuständigen Behörden informieren die Schulpflegen über die Kinder, die schulpflichtig werden,
 und über Zu- und Wegzüge von schulpflichtigen Kindern.
 § 3. 1 Sofern der Entwicklungsstand eines Kindes es als angezeigt Vorzeitige
@@ -47,7 +46,7 @@ A. Gliederung
 § 4.9 1 Auf der Kindergartenstufe werden die Klassen in der Regel Kindergartenstufe (§ 5 VSG)
 altersdurchmischt gebildet.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 1
 
@@ -86,15 +85,16 @@ A ist die kognitiv anspruchsvollste.
 in den Anforderungsstufen I, II und III unterrichtet werden. Die
 Anforderungsstufe I ist die kognitiv anspruchsvollste.
 3 Anforderungsstufen sind in den Fächern Mathematik, Deutsch,
-Französisch oder Englisch möglich. Sie können in einer Abteilung
-oder abteilungsübergreifend geführt werden.
+Französisch oder Englisch möglich. Sie werden abteilungsübergreifend
+geführt.11
 4 Die Schulpflege legt in der Gemeinde einheitlich die Anzahl
 Abteilungen fest und regelt, ob und in welchen Fächern Anforderungsstufen geführt werden.
-5 Mehrklassige und kombinierte Klassen sind zulässig. Kombiniert
-sind Klassen, in denen Schülerinnen und Schüler aus verschiedenen
-Abteilungen oder Anforderungsstufen gemeinsam unterrichtet werden.
+5 Mehrklassige Klassen und Klassen, in denen die Schülerinnen
+und Schüler aus verschiedenen Abteilungen und Anforderungsstufen
+gemeinsam unterrichtet werden (kombinierte Klassen), sind zulässig.
+Die Kombination der beiden Formen ist nicht zulässig.11
 6 Der Bildungsrat kann Ausnahmen von den Regelungen gemäss
-Abs. 2 und 3 bewilligen.
+Abs. 2, 3 und 5 bewilligen.11
 
 2
 
@@ -103,12 +103,12 @@ Volksschulverordnung (VSV)
 412.101
 
 B. Schulort und Unentgeltlichkeit
-§ 7. 1 Der Wohnort der Schülerinnen und Schüler entspricht dem Wohnort
-(§ 10 VSG)
-Wohnsitz gemäss Art. 25 ZGB7.
-2 Sind sie bevormundet oder ausserhalb ihrer Familie in Obhut,
-befindet sich ihr Wohnort dort, wo sie an Wochentagen üblicherweise
-die Nacht verbringen.
+§ 7.11 1 Sind Schülerinnen oder Schüler bevormundet oder aus- Wohnort
+serhalb ihrer Familie in Obhut, befindet sich ihr Wohnort dort, wo sie (§ 10 VSG)
+an Wochentagen üblicherweise die Nacht verbringen.
+2 Hält sich eine Schülerin oder ein Schüler aufgrund eines Entscheids der Gemeinde vorübergehend in einer anderen Gemeinde auf,
+kann die aufnehmende Gemeinde von der Gemeinde, welche die
+Massnahme beschlossen hat, Schulgeld verlangen.
 § 8. 1 Die Schule ist in der Regel in der Gemeinde, in der sich der Schulort, Schulweg (§ 10 VSG)
 Wohnort befindet, zu besuchen.
 2 Auf Gesuch der Eltern kann unentgeltlich die Schule in einer
@@ -144,7 +144,7 @@ Umteilung bessern wird.
 Gemeinde erfordert die Zustimmung der aufnehmenden Gemeinde.
 Die aufnehmende Gemeinde legt das Schulgeld fest.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 3
 
@@ -241,7 +241,7 @@ Impfstatus überprüft.
 2 Lassen die Eltern die Untersuchung auf eigenen Wunsch bei einer
 Privatärztin oder einem Privatarzt durchführen, tragen sie die Kosten.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 5
 
@@ -283,7 +283,7 @@ Zusätzliche Angebote, QUIMS
 (§ 25 VSG)
 
 § 20. 1 Beträgt der Anteil fremdsprachiger Schülerinnen und
-Schüler in einer Schule mehr als 40%, legt die Gemeinde die zusätzlichen Angebote zur Sicherung der Qualität fest. Diese bestehen insbesondere aus folgenden Massnahmen:
+Schüler in einer Schule mehr als 40%, legt die Gemeinde die zusätzlichen Angebote zur Sicherung der Qualität in multikulturellen Schulen (QUIMS) fest. Diese bestehen insbesondere aus folgenden Massnahmen:11
 a. Sprachförderung, insbesondere Förderung der Deutschkenntnisse,
 b. individuelle Förderung und Beurteilung, insbesondere im Hinblick
 auf den Übertritt in die nächste Stufe,
@@ -292,7 +292,6 @@ c. soziale Integration und Zusammenarbeit mit den Eltern.
 ausserschulischen Lern- und Beratungsangeboten umgesetzt. Die Lehrpersonen werden dafür weitergebildet.
 3 Die Bildungsdirektion regelt, unter welchen Voraussetzungen
 Schülerinnen und Schüler als fremdsprachig gelten.
-
 6
 
 Volksschulverordnung (VSV)
@@ -334,7 +333,7 @@ richt
 2 Wird der Schulbetrieb bei Kurs- und Projektwochen oder aus anderem Anlass durch Personen ohne Lehrerausbildung unterstützt,
 liegt die Verantwortung bei der Klassenlehrperson und bei klassenübergreifendem Einsatz bei der Schulleitung.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 7
 
@@ -373,14 +372,12 @@ VSG)
 
 § 27. 1 Die Gemeinden erheben den Bedarf an Tagesstrukturen
 über Befragungen oder über die allgemeine Elternmitwirkung.
-2 Sie stellen dem tatsächlichen Bedarf entsprechende Angebote
-wie zum Beispiel Tagesschulen, Schülerclubs, Horte, Mittagstische
-oder Betreuungsangebote während der Randstunden zur Verfügung.
-Die Angebote müssen nicht vor 7.30 Uhr und nicht länger als bis 18
-Uhr zur Verfügung stehen.
-3 Besteht bei weniger als zehn Schülerinnen und Schülern pro
-Schule Bedarf an Betreuung, sind für den betreffenden Wochentag
-Lösungen im Einzelfall zulässig.
+2 Sie stellen in der Zeit zwischen 7.30 Uhr und 18.00 Uhr dem
+tatsächlichen Bedarf entsprechende weiter gehende Tagesstrukturen
+zur Verfügung.11
+3 Besteht für gewisse Zeiten bei weniger als zehn Schülerinnen
+oder Schülern pro Schule Bedarf an weiter gehenden Tagesstrukturen,
+sind Lösungen im Einzelfall zulässig.11
 4 Elternbeiträge gemäss § 11 Abs. 4 VSG dürfen höchstens kostendeckend sein.
 
 Absenzen
@@ -414,6 +411,8 @@ und sportlichen Anlässen,
 e. aussergewöhnlicher Förderbedarf von besonderen künstlerischen
 und sportlichen Begabungen,
 f. Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
+3 Die Dispensation von einzelnen Fächern ist nur ausnahmsweise
+und bei Vorliegen besonderer Umstände möglich.10
 § 30.8 1 Die Schülerinnen und Schüler können dem Unterricht Jokertage
 während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
 2 Die Gemeinden können bestimmen, dass
@@ -430,11 +429,9 @@ zwei öffentliche Besuchshalbtage durch. Diese können auch an Sams- und besonde
 Schulanlässe an
 tagvormittagen stattfinden.
 Samstagen
-2 Andere besondere Schulanlässe können an Samstagen durch- (§ 29 VSG)
-geführt werden, insbesondere wenn die Eltern oder die Öffentlichkeit
-mit einbezogen werden oder zur Durchführung von Klassenlagern.
+(§ 29 VSG)
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 9
 
@@ -442,6 +439,8 @@ mit einbezogen werden oder zur Durchführung von Klassenlagern.
 
 Volksschulverordnung (VSV)
 
+2 Andere besondere Schulanlässe können an Samstagen durchgeführt werden, insbesondere wenn die Eltern oder die Öffentlichkeit
+mit einbezogen werden oder zur Durchführung von Klassenlagern.
 3 Die am Samstag durchgeführten Besuchshalbtage und besonderen Schulanlässe sind für die Schülerinnen und Schüler und für die
 Lehrpersonen obligatorisch. Sie werden nicht kompensiert.
 
@@ -450,9 +449,8 @@ Ferien
 
 § 32. 1 Die Schulferien dauern für die Schülerinnen und Schüler
 13 Wochen pro Schuljahr.
-2 Darüber hinaus können die Gemeinden höchstens vier Tage pro
-Schuljahr an lokalen Feiertagen oder an einzelnen Tagen, die zwischen
-zwei schulfreien Tagen liegen, für schulfrei erklären. Solche Tage dürfen nicht zu einer zusätzlichen Ferienwoche führen.
+2 Darüber hinaus können die Gemeinden höchstens vier Tage im
+Jahr für schulfrei erklären. Solche Tage dürfen nicht zu einer zusätzlichen Ferienwoche führen.11
 3 In die Schulferien fallende Feiertage werden nicht kompensiert.
 
 C. Beurteilung und Promotion
@@ -484,7 +482,6 @@ der Kindergartenstufe
 den Entscheid, dass eine Schülerin oder ein Schüler ein drittes Jahr im
 Kindergarten bleibt, gelten die §§ 33 und 34. Lernkontrollen werden
 nicht durchgeführt.
-
 10
 
 Volksschulverordnung (VSV)
@@ -525,7 +522,7 @@ zur Entscheidung.
 Gesamtbeurteilung. Werden Anforderungsstufen geführt, erfolgt die
 Zuteilung zu einer der Anforderungsstufen nur auf Grund einer Leistungsbeurteilung im betreffenden Fach.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 11
 
@@ -585,11 +582,10 @@ Volksschulverordnung (VSV)
 412.101
 
 § 44. 1 Jede Lehrperson mit einem Mindestpensum gemäss § 8 Schulpflege
-der Lehrerpersonalverordnung6 hat Anspruch darauf, dass jährlich (§ 42 VSG)
-mindestens ein Mitglied der Schulpflege während wenigstens zweier
-Lektionen ihren Unterricht besucht. Vorbehalten bleiben die Unterrichtsbesuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege
-bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder
-einzelne Mitglieder teilnehmen.
+der Lehrpersonalverordnung6 wird mindestens einmal jährlich von (§ 42 VSG)
+einem Mitglied der Schulpflege während wenigstens einer Lektion
+besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen
+oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.11
 2 Die Schulpflege kann die in § 42 Abs. 3 VSG aufgeführten Kompetenzen nicht an ein anderes Organ delegieren. Sie kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, dem Schulsekretariat oder einer anderen von
 ihr angestellten Person übertragen.
 § 45. 1 Die der Schulleitung in § 44 Abs. 2 VSG zugewiesenen Schulleitung
@@ -605,18 +601,24 @@ Kindergartenstufe beträgt das Mindestpensum acht Stunden.
 2 Die Schulpflege regelt die Teilnahme und das Stimmrecht weiterer Mitarbeiterinnen und Mitarbeiter an den Sitzungen der Schulkonferenz.
 
 4. Abschnitt: Qualitätssicherung8
+a.
+b.
+c.
+d.
+
 § 47.8 Die Qualitätssicherung erfolgt über
 Instrumente
-a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6
+die Erhebung von Bildungsdaten an der Volksschule gemäss § 6
 des Bildungsgesetzes2 vom 1. Juli 2002,
-b. die schulinterne Qualitätssicherung,
-c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung5.
+die schulinterne Qualitätssicherung,
+die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
+die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung5.
+
 § 48.8 1 Zu Beginn oder vor Ende eines Schuljahres überprüft die Schulinterne
 QualitätsSchule, ob die vorgängige Jahresplanung eingehalten worden ist.
 sicherung
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 13
 
@@ -697,7 +699,7 @@ b. Waffen und Waffenattrappen in die Schulanlagen oder an schulische Anlässe mi
 3 Das Konsumverbot gemäss Abs. 2 lit. a gilt vom Beginn bis zum
 Ende des Unterrichts einschliesslich der Mittagspausen sowie an schulischen Anlässen auch ausserhalb der Schulanlagen.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 15
 
@@ -780,7 +782,7 @@ Zuteilung zu einer Schule oder einer Klasse, bei Weisungen im Schulalltag, bei d
 Informationen an oder können Schwierigkeiten mit einer Schülerin an Elternoder einem Schüler nicht in der Klasse gelöst werden, sind die Eltern gesprächen
 berechtigt und verpflichtet, an Gesprächen teilzunehmen.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 17
 
@@ -876,7 +878,7 @@ pflichtet, der Bildungsdirektion Einsicht in die Unterlagen zu gewähren.
 2 Bestehen Zweifel, ob eine Schule die Lernziele erreicht oder die
 Bewilligungsvoraussetzungen noch erfüllt sind, kann die Bildungsdirektion eine externe Beurteilung anordnen.
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 19
 
@@ -892,9 +894,11 @@ Privatunterricht
 (§ 69 VSG)
 a. Im Allgemeinen
 
-§ 73.8 1 Personen, die Privatunterricht erteilen, reichen der Bildungsdirektion und der Schulpflege des Schulorts gemäss § 8 vor der
-Aufnahme des Unterrichts ein Unterrichtsprogramm ein. Dieses nennt
-insbesondere Angaben über die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf den Stundenplan. Die Bildungsdirektion kann Auflagen machen oder Weisungen erteilen.
+§ 73. 1 Die Eltern reichen der Bildungsdirektion und der Schulpflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein
+Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über
+die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf
+den Stundenplan. Die Bildungsdirektion kann Auflagen machen oder
+Weisungen erteilen.11
 2 Bei gleichzeitiger Unterrichtung von höchstens drei Schülerinnen
 oder Schülern müssen mindestens die Hälfte, bei vier und fünf Schülerinnen und Schülern mindestens zwei Drittel der im kantonalen Lehrplan vorgesehenen Lektionen erteilt werden.
 3 Eine Schülerin oder ein Schüler darf während der Schulpflicht
@@ -944,13 +948,17 @@ OS 61, 224; Begründung siehe ABl 2006, 796.
 LS 410.1.
 3 LS 412.100.
 4 LS 412.111.
-5 LS 412.31.
-6 LS 412.311.
+5 LS 412.31. Heute: Lehrpersonalgesetz.
+6 LS 412.311. Heute: Lehrpersonalverordnung.
 7 SR 210.
 8 Inkrafttreten: 20. August 2007.
 9 Inkrafttreten: 18. August 2008.
+10 Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292).
+In Kraft seit 1. Januar 2009.
+11 Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In
+Kraft seit 1. Januar 2009.
 2
 
-1. 10. 06 - 54
+1. 1. 09 - 63
 
 21
