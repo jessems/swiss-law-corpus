@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20081015-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 15. Oktober 2008)
+(Stand am 1. Januar 2009)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -118,7 +118,8 @@ durch Unterzeichnung;
 
 b)
 
-durch Ratifikation, nachdem sie es unter dem Vorbehalt der Ratifikation unterzeichnet haben;
+durch Ratifikation, nachdem sie es unter dem Vorbehalt der Ratifikation
+unterzeichnet haben;
 
 c)
 
@@ -171,7 +172,8 @@ durch Verhandlungen zwischen den streitenden Parteien geregelt.
 2. Jede Meinungsverschiedenheit, die nicht durch Verhandlungen geregelt werden
 kann, wird auf Antrag einer der streitenden Vertragsparteien einem Schiedsverfahren
 unterworfen und demgemäss einem Schiedsrichter oder mehreren Schiedsrichtern
-unterbreitet, die von den streitenden Parteien in gegenseitigem Einvernehmen ausgewählt werden. Einigen sich innerhalb von drei Monaten seit dem Tage des Antrags auf Schiedsverfahren die streitenden Parteien nicht über die Wahl eines
+unterbreitet, die von den streitenden Parteien in gegenseitigem Einvernehmen ausgewählt werden. Einigen sich innerhalb von drei Monaten seit dem Tage des
+Antrags auf Schiedsverfahren die streitenden Parteien nicht über die Wahl eines
 Schiedsrichters oder der Schiedsrichter, so kann jede dieser Parteien den Generalsekretär der Vereinten Nationen ersuchen, einen einzigen Schiedsrichter zu ernennen, dem der Streitfall zur Entscheidung überwiesen wird.
 3. Die Entscheidung des nach Absatz 2 bestellten Schiedsrichters oder der nach
 Absatz 2 bestellten Schiedsrichter ist für die streitenden Vertragsparteien bindend.
@@ -184,7 +186,8 @@ Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches �
 
 Art. 12
 1. Jede Vertragspartei kann bei Unterzeichnung, Ratifikation oder Beitritt zu diesem
-Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die
+Übereinkommen erklären, dass sie sich durch Artikel 11 nicht als gebunden
+betrachtet. Die anderen Vertragsparteien sind gegenüber keiner Vertragspartei, die
 einen solchen Vorbehalt gemacht hat, durch Artikel 11 gebunden.
 2. Jede Vertragspartei, die einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 Vorbehalt jederzeit durch Mitteilung an den Generalsekretär der Vereinten Nationen
@@ -252,7 +255,8 @@ Monaten nach Ablauf der dreimonatigen Frist, während der nach Absatz 3 Einwendu
 Tagung auch Vertreter
 a)
 
-staatlicher internationaler Organisationen, die für Beförderungsfragen zuständig sind;
+staatlicher internationaler Organisationen, die für Beförderungsfragen
+zuständig sind;
 
 b)
 
@@ -301,7 +305,8 @@ die Erklärungen und Mitteilungen nach Artikel 12 Absätze 1 und 2;
 
 g)
 
-die Annahme und den Zeitpunkt des Inkrafttretens von Änderungen nach Artikel 14 Absätze 3 und 6.
+die Annahme und den Zeitpunkt des Inkrafttretens von Änderungen nach
+Artikel 14 Absätze 3 und 6.
 
 Art. 16
 1. Das Unterzeichnungsprotokoll dieses Übereinkommens hat dieselbe Wirksamkeit
@@ -331,8 +336,9 @@ Beförderung gefährlicher Güter auf der Strasse (ADR) haben die gehörig Bevol
 1.
 
 In der Erwägung, dass die Bedingungen für die Beförderung gefährlicher
-Güter zur See nach und von dem Vereinigten Königreich wesentlich von denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie in
-absehbarer Zeit dem ADR anzupassen,
+Güter zur See nach und von dem Vereinigten Königreich wesentlich von
+denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie
+in absehbarer Zeit dem ADR anzupassen,
 In Anbetracht dessen, dass das Vereinigte Königreich sich verpflichtet hat,
 zur Ergänzung der Anlage A einen besonderen Anhang vorzulegen, der Sondervorschriften für die Beförderung gefährlicher Güter auf der Strasse und
 zur See zwischen dem Festland und dem Vereinigten Königreich enthält,
@@ -345,10 +351,12 @@ gefährlicher Güter zur See entsprechen müssen;
 Kenntnis genommen von einer Erklärung des Vertreters Frankreichs, nach
 der die Regierung der Französischen Republik sich abweichend von Artikel
 4 Absatz 2 das Recht vorbehält, die im Gebiet einer anderen Vertragspartei
-im Verkehr befindlichen Fahrzeuge, und zwar ohne Rücksicht auf den Zeitpunkt ihrer Inbetriebnahme, zur Beförderung gefährlicher Güter auf französischem Gebiet nur zuzulassen, wenn sie den Bedingungen der Anlage B oder den französischen Vorschriften über die Beförderung gefährlicher Güter
-auf der Strasse entsprechen;
+im Verkehr befindlichen Fahrzeuge, und zwar ohne Rücksicht auf den Zeitpunkt ihrer Inbetriebnahme, zur Beförderung gefährlicher Güter auf französischem Gebiet nur zuzulassen, wenn sie den Bedingungen der Anlage B
+oder den französischen Vorschriften über die Beförderung gefährlicher
+Güter auf der Strasse entsprechen;
 Empfohlen, dass die Änderungsvorschläge zu diesem Übereinkommen oder
-seinen Anlagen möglichst vor der Vorlage nach Artikel 14 Absatz 1 oder Artikel 13 Absatz 2 in Tagungen von Sachverständigen der Vertragsparteien
+seinen Anlagen möglichst vor der Vorlage nach Artikel 14 Absatz 1 oder
+Artikel 13 Absatz 2 in Tagungen von Sachverständigen der Vertragsparteien
 und nötigenfalls der anderen nach Artikel 6 Absatz 1 des Übereinkommens
 in Betracht kommenden Staaten sowie der nach Artikel 14 Absatz 5 des
 Übereinkommens in Betracht kommenden internationalen Organisationen
@@ -362,9 +370,7 @@ Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches �
 
 0.741.621
 
-Anlage A5
-
-Vorschriften über die gefährlichen Stoffe und Gegenstände
+Anlagen A und B5
 
 5
 
@@ -372,7 +378,7 @@ Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und
 sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
 3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
-1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007 69).
+1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007 69, 2008 5123).
 
 9
 
@@ -380,30 +386,15 @@ sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikati
 
 Strassenverkehr
 
-Anlage B6
-
-Vorschriften über die Beförderungsmittel und die Beförderung
-
-6
-
-10
-
-Die Anlagen und ihre Änderungen werden in der AS nicht mehr veröffentlicht und finden
-sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikationen,
-3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
-1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
-1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007 69).
-
-0.741.621
-
-Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
-
-Geltungsbereich des Übereinkommens am 15. Oktober 20087
+Geltungsbereich des Übereinkommens am 15. Oktober 20086
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Albanien
 Aserbaidschan
@@ -446,183 +437,169 @@ Spanien
 Tschechische Republik*
 
 26. Januar
-28. September
-5. April
-25. August
-1. September
-12. Mai
-1. Juli
-1. Dezember
-25. Juni
-28. Februar
-2. Februar
-27. Mai
-12. Oktober
-3. Juni
-26. Juli
-23. November
-11. April
-12. Dezember
-7. Dezember
-21. Juli
-8. Mai
-11. Mai
-18. April
-14. Juli
-23. Oktober
-1. November
-5. Februar
-20. September
-6. Mai
-29. Dezember
-8. Juni
-28. April
-1. März
-20. Juni
-12. März
-28. Mai
-6. Juli
-22. November
-2. Juni
-
-7
-
-Inkrafttreten
-
 2005 B
-2000 B
+28. September 2000 B
+5. April
 1993 B
+25. August
 1960
-1993 N
+1. September 1993 N
+12. Mai
 1995 B
+1. Juli
 1981 B
-1969
+1. Dezember 1969
+25. Juni
 1996 B
+28. Februar
 1979 B
+2. Februar
 1960
+27. Mai
 1988 B
+12. Oktober
 2006 B
+3. Juni
 1963
+26. Juli
 2001 B
-1992 N
+23. November 1992 N
+11. April
 1996 B
-1994 B
-1995 B
+12. Dezember 1994 B
+7. Dezember 1995 B
+21. Juli
 1970
+8. Mai
 2007 B
+11. Mai
 2001 B
+18. April
 1997 N
+14. Juli
 1998 B
+23. Oktober
 2006 N
-1963
+1. November 1963
+5. Februar
 1976 B
-1973
+20. September 1973
+6. Mai
 1975 B
-1967 B
+29. Dezember 1967 B
+8. Juni
 1994 B
+28. April
 1994 B
+1. März
 1974 B
+20. Juni
 1972
+12. März
 2001 N
+28. Mai
 1993 N
+6. Juli
 1992 N
-1972 B
+22. November 1972 B
+2. Juni
 1993 N
 
 26. Februar
-28. Oktober
-5. Mai
-29. Januar
-6. März
-12. Juni
-1. August
-1. Januar
-25. Juli
-28. März
-29. Januar
-27. Juni
-12. November
-29. Januar
-26. August
-8. Oktober
-11. Mai
-12. Januar
-7. Januar
-21. August
-8. Juni
-11. Juni
-17. September
-14. August
-3. Juni
-29. Januar
-5. März
-20. Oktober
-6. Juni
-29. Januar
-8. Juli
-28. Mai
-1. April
-20. Juli
-27. April
-1. Januar
-25. Juni
-22. Dezember
-1. Januar
-
 2005
+28. Oktober
 2000
+5. Mai
 1993
+29. Januar
 1968
+6. März
 1992
+12. Juni
 1995
+1. August
 1981
+1. Januar
 1970
+25. Juli
 1996
+28. März
 1979
+29. Januar
 1968
+27. Juni
 1988
-2006
+12. November 2006
+29. Januar
 1968
+26. August
 2001
+8. Oktober
 1991
+11. Mai
 1996
+12. Januar
 1995
+7. Januar
 1996
+21. August
 1970
+8. Juni
 2007
+11. Juni
 2001
-1991
+17. September 1991
+14. August
 1998
+3. Juni
 2006
+29. Januar
 1968
+5. März
 1976
+20. Oktober
 1973
+6. Juni
 1975
+29. Januar
 1968
+8. Juli
 1994
+28. Mai
 1994
+1. April
 1974
+20. Juli
 1972
+27. April
 1992
+1. Januar
 1993
+25. Juni
 1991
-1972
+22. Dezember 1972
+1. Januar
 1993
+
+6
+
+10
 
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
 
-11
-
 0.741.621
 
-Strassenverkehr
+Internationale Beförderung gefährlicher Güter auf der Strasse Europäisches Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Tunesien
 Ukraine
@@ -630,24 +607,14 @@ Ungarn*
 Vereinigtes Königreich
 Zypern
 
-3. September
+3. September 2008 B
 1. Mai
-19. Juli
-29. Juni
-19. April
-
-*
-
-a
-
-12
-
-Inkrafttreten
-
-2008 B
 2000 B
+19. Juli
 1979 B
+29. Juni
 1968
+19. April
 2004 B
 
 3. Oktober
@@ -655,6 +622,10 @@ Inkrafttreten
 19. August
 29. Juli
 19. Mai
+
+*
+
+a
 
 2008
 2000
@@ -667,3 +638,11 @@ Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die fran
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich Europa.
+
+11
+
+0.741.621
+
+12
+
+Strassenverkehr
