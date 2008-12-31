@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.1"
 title: "Gerichtsgesetz"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/71238/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/71239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14101"
 format: "pdf"
 ---
@@ -59,14 +59,13 @@ Schmerikon, Rapperswil-Jona, Eschenbach, Goldingen und
 St.Gallenkappel;
 f) Gerichtskreis Obertoggenburg-Neutoggenburg für die Gemeinden
 Wildhaus, Alt St.Johann, Stein, Nesslau-Krummenau, Ebnat-Kappel,
-Wattwil, Lichtensteig, Oberhelfenschwil, Brunnadern, Hemberg,
-St.Peterzell, Krinau;
+Wattwil, Lichtensteig, Oberhelfenschwil, Neckertal, Hemberg undKrinau;
 g) Gerichtskreis Alttoggenburg-Wil für die Gemeinden Bütschwil, Lütisburg,
 Mosnang, Kirchberg, Wil, Bronschhofen, Zuzwil, Oberbüren,
 Niederbüren und Niederhelfenschwil;
-h) Gerichtskreis Untertoggenburg-Gossau für die Gemeinden Mogelsberg,
-Ganterschwil, Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim, Gossau,
-Andwil, Waldkirch und Gaiserwald.
+h) Gerichtskreis Untertoggenburg-Gossau für die Gemeinden Ganterschwil,
+Jonschwil, Oberuzwil, Uzwil, Flawil, Degersheim, Gossau, Andwil,
+Waldkirch und Gaiserwald.
 
 B. Organisation
 I. Richter
@@ -1270,7 +1269,8 @@ die Vereinigung der politischen Gemeinden Rapperswil und Jona vom
 24. Januar 2006, nGS 41-24 (sGS 151.32); Abschnitt II Ziff. 22 des III.
 Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1);
 Abschnitt II Ziff. 26 des V. Nachtrags zur VRP vom 23. Januar 2007, nGS
-42-55 (sGS 951.1).
+42-55 (sGS 951.1); Abschnitt Ibis des III. Nachtrags zum GG vom 15. April
+2008, nGS 43-145 (sGS 151.2).
 2 ABl 1986, 861.
 3 ABl 1986, 1944.
 4 nGS 25-61 (sGS 111.1).
@@ -1285,8 +1285,7 @@ Rekurskommission des Interkantonalen Technikums Rapperswil
 (Ingenieurschule), sGS 234.221.
 8 Geändert durch III. Nachtrag zum ZPG.
 9 SR 272.
-10 Geändert durch G über die Vereinigung der politischen Gemeinden
-Rapperswil und Jona.
+10 Geändert durch III. Nachtrag zum GG.
 11 Fassung gemäss III. Nachtrag.
 12 Fassung gemäss III. Nachtrag.
 13 Fassung gemäss III. Nachtrag.
@@ -1335,7 +1334,11 @@ Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
 52 Vgl. Art. 78 f. dieses Erlasses.
 53 Fassung gemäss NG.
 54 Fassung gemäss NG.
-55 Fassung gemäss NG.
+55 Fassung gemäss NG. Geändert durch IV. Nachtrag zum Gerichtsgesetz
+vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745 ff. Die ab
+1. Januar 2009 angewendete Änderung ist aus publikationstechnischen
+Gründen in der elektronischen Fassung der Gesetzessammlung noch nicht
+nachgeführt!
 56 Vgl. FHV, sGS 831.1.
 57 Fassung gemäss III. Nachtrag.
 58 Siehe Art. 35 Abs. 1 dieses Erlasses.
@@ -1391,11 +1394,11 @@ Konkurs.
 100 sGS 515.1.
 101 sGS 941.1.
 102 nGS 22-56 (sGS 961.1).
+
 103 nGS 13-82 (sGS 613.1).
 104 sGS 911.1.
 105 sGS 951.1.
 106 sGS 941.1.
-
 107 BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR
 221.213.2.
 108 sGS 941.1.
