@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.15"
 title: "Verordnung über Versuche mit neuen Strukturen der Jugendhilfe"
 lang: "de"
-version: "2007-07-01"
-source: "https://zh.odat.ch/cc/852.15-058.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/852.15-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22759"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,9 +20,9 @@ gestützt auf § 3 a des Jugendhilfegesetzes vom 14. Juni 1981[^3],
 
 beschliesst:
 
-###### § 1[^1] Jugendhilferegionen
+###### § 1 Jugendhilferegionen
 
-<sup>1</sup> Für Versuche mit neuen Strukturen der Jugendhilfe bilden die Bezirke Hinwil, Pfäffikon und Uster die Jugendhilferegion Ost, die Bezirke Affoltern, Dietikon und Horgen die Jugendhilferegion Süd.
+<sup>1</sup> Für Versuche mit neuen Strukturen der Jugendhilfe bilden die Bezirke Hinwil, Pfäffikon und Uster die Jugendhilferegion Ost, die Bezirke Affoltern, Dietikon und Horgen die Jugendhilferegion Süd, die Bezirke Bülach und Dielsdorf die Jugendhilferegion West.[^4]
 
 <sup>2</sup> Der Regierungsrat kann Gemeinden dieser Bezirke aus wichtigen Gründen einer angrenzenden Jugendhilferegion zuweisen.
 
@@ -63,8 +63,8 @@ Für die Sitzungen und die Entschädigung der regionalen Jugendkommissionen und 
 - c. gewährleistet die Zusammenarbeit zwischen der Regionalstelle und Organisationen sowie den Behörden in den Gemeinden und den Bezirken,
 - d. [^1] führt regelmässig Zusammenkünfte mit Vertretungen der Gemeinden und der Jugendhilferegion über Fach- und Finanzfragen durch,
 - e. kann weitere Aufgaben im Bereich der Jugendhilfe erfüllen,
-- f. [^4] unterbreitet dem Amt für Jugend und Berufsberatung den Voranschlag der Regionalstelle zur Genehmigung,
-- g. [^4] beschliesst über die Abnahme der Jahresrechnungen und leitet diese mit dem Revisorenbericht an das Amt für Jugend und Berufsberatung weiter.
+- f. [^5] unterbreitet dem Amt für Jugend und Berufsberatung den Voranschlag der Regionalstelle zur Genehmigung,
+- g. [^5] beschliesst über die Abnahme der Jahresrechnungen und leitet diese mit dem Revisorenbericht an das Amt für Jugend und Berufsberatung weiter.
 
 ###### § 7[^1] Regionalstelle – a. Grundsatz
 
@@ -100,7 +100,7 @@ Die Beratungsstellen der Regionalstelle
 
 <sup>3</sup> Die Regionalleiterin oder der Regionalleiter ist für die Einhaltung des Gesamtstellenplans der Jugendhilferegion verantwortlich. Sie oder er ist für die Planung und den Einsatz des Personals der Regionalstelle zuständig.
 
-<sup>4</sup> Aus wichtigen Gründen kann die regionale Jugendkommission mit Zustimmung der Bildungsdirektion für die Dauer von höchstens sechs Monaten die Anstellung von Personal der Regionalstelle ausserhalb des Stellenplans vornehmen.[^4]
+<sup>4</sup> Aus wichtigen Gründen kann die regionale Jugendkommission mit Zustimmung der Bildungsdirektion für die Dauer von höchstens sechs Monaten die Anstellung von Personal der Regionalstelle ausserhalb des Stellenplans vornehmen.[^5]
 
 ###### § 12 f. Räumlichkeiten
 
@@ -120,11 +120,12 @@ Die regionale Jugendkommission schliesst Mietverträge über Büroräumlichkeite
 
 Die Regionalstelle meldet den beteiligten Gemeinden der Jugendhilferegion bis Ende Juli die voraussichtlichen Kostenanteile für das folgende Jahr.
 
-###### § 15[^1] Inkrafttreten und Geltungsdauer
+###### § 15[^4] Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. August 2005 in Kraft; sie gilt bis 31. Dezember 2009.
+Diese Verordnung tritt am 1. August 2005 in Kraft; sie gilt bis 31. Dezember 2011.
 
 [^1]: Fassung gemäss RRB vom 4. Juli 2007 (OS 62, 226; ABl 2007, 1174). In Kraft seit 1. Juli 2007.
 [^2]: OS 60, 279; Begründung siehe ABl 2005, 896.
 [^3]: LS 852.1.
-[^4]: Eingefügt durch RRB vom 4. Juli 2007 (OS 62, 226; ABl 2007, 1174). In Kraft seit 1. Juli 2007.
+[^4]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 619; ABl 2008, 2190). In Kraft seit 1. Januar 2009.
+[^5]: Eingefügt durch RRB vom 4. Juli 2007 (OS 62, 226; ABl 2007, 1174). In Kraft seit 1. Juli 2007.
