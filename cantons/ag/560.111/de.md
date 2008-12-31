@@ -3,264 +3,389 @@ jurisdiction: "AG"
 number: "560.111"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/3184/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/986"
 format: "pdf"
 ---
 
 560.111
 
-Vollziehungsverordnung
-zur Bundesgesetzgebung über Waffen,
-Waffenzubehör und Munition
-Vom 25. November 1998
+Vollziehungsverordnung zur Bundesgesetzgebung über
+Waffen, Waffenzubehör und Munition
+Vom 25. November 1998 (Stand 1. Januar 2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 38 des Bundesgesetzes über Waffen, Waffenzubehör und
-Munition (Waffengesetz, WG) vom 20. Juni 1997 1), § 91 Abs. 2 der
-Kantonsverfassung sowie § 2 des Dekrets über die durch den Staat zu
-beziehenden Gebühren vom 23. November 1977 2),
+gestützt auf Art. 38 des Bundesgesetzes über Waffen, Waffenzubehör und Munition
+(Waffengesetz, WG) vom 20. Juni 1997 1) sowie § 91 Abs. 2bis lit. a der Kantonsverfassung, *
 beschliesst:
 
-A. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 § 1
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über Waffen, Gegenstand
-Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997
-sowie der Verordnung des Bundesrates über Waffen, Waffenzubehör und
-Munition (Waffenverordnung, WV) vom 21. September 1998 3).
-§ 2
+Gegenstand
 1
+Diese Verordnung regelt den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997 sowie der Verordnung
+des Bundesrates über Waffen, Waffenzubehör und Munition (Waffenverordnung,
+WV) vom 2. Juli 2008 2) 3).
+§ 2
 Zuständigkeit
+1
 Das Polizeikommando ist kantonale Vollzugs- und Meldestelle.
 2
-Für die Durchführung des praktischen Teils der Waffentragprüfung und
-der Waffenhandelsprüfung kann das Departement Volkswirtschaft und
-Inneres Sachverständige ernennen. 4)
+Für die Durchführung des praktischen Teils der Waffentragprüfung und der Waffenhandelsprüfung kann das Departement Volkswirtschaft und Inneres Sachverständige ernennen. *
 
-1) SR 514.54
-2) SAR 661.110
-3) SR 514.541
-4) Fassung
+1)
+2)
+3)
 
-gemäss Ziff. 71 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 419).
+SR 514.54
+SR 514.541
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+
+* Änderungstabellen am Schluss des Erlasses
+AGS 1998 S. 333
 
 1
 
 560.111
-
-Formulare und
-Gesuche
-
-Anerkennung
-von Prüfungen
-
-Waffenrecht
-
 § 3
+Formulare und Gesuche
 1
-Die Formulare für ein Gesuch um Erteilung einer Bewilligung nach
-Waffengesetz oder einer kantonalen Ausnahmebewilligung können beim
-Polizeikommando und bei den Kantonspolizeiposten bezogen werden.
+Die Formulare für ein Gesuch um Erteilung einer Bewilligung nach Waffengesetz
+oder einer kantonalen Ausnahmebewilligung können beim Polizeikommando und
+bei den Kantonspolizeiposten bezogen werden.
 2
 Die Gesuche sind mit den erforderlichen Beilagen dem Polizeikommando einzureichen.
 § 4
+Anerkennung von Prüfungen
 Ausweise anderer Kantone über eine bestandene Waffentrag- oder Waffenhandelsprüfung werden anerkannt.
-
-B. Waffenerwerbsschein
-
-Erteilung und
-Verlängerung
-
-§ 5
-Das Polizeikommando entscheidet über die Erteilung und die Verlängerung des Waffenerwerbsscheins.
-
-C. Waffentragbewilligung
-
-Bedürfnisnachweis
-
-Prüfung
-
-Bewilligung
-
-2
-
-§ 6
 1
-Das Bedürfnis, eine Waffe zu tragen (Art. 27 Abs. 2 lit. b WG), kann
-insbesondere gegeben sein bei Personen, die auf Grund ihrer beruflichen
-Stellung einer tatsächlichen Gefährdung ausgesetzt sind.
+
+2. Waffenerwerbsschein
+§ 5
+Erteilung und Verlängerung
+1
+Das Polizeikommando entscheidet über die Erteilung und die Verlängerung des
+Waffenerwerbsscheins.
+
+3. Waffentragbewilligung
+§ 6
+Bedürfnisnachweis
+1
+Das Bedürfnis, eine Waffe zu tragen (Art. 27 Abs. 2 lit. b WG), kann insbesondere
+gegeben sein bei Personen, die auf Grund ihrer beruflichen Stellung einer tatsächlichen Gefährdung ausgesetzt sind.
 2
 Dazu gehören namentlich
-a) Personen, die im Sicherheitsdienst tätig sind;
-b) Personen, die im Schmuck- oder Pelzwarenhandel tätig sind;
-c) Begleitpersonen von Geld- und Wertsachentransporten.
+a)
+Personen, die im Sicherheitsdienst tätig sind;
+b)
+Personen, die im Schmuck- oder Pelzwarenhandel tätig sind;
+c)
+Begleitpersonen von Geld- und Wertsachentransporten.
 § 7
-Zur Prüfung für die Waffentragbewilligung wird zugelassen, wer die
-Voraussetzungen gemäss Art. 27 Abs. 2 lit. a und b des Waffengesetzes
-erfüllt.
+Prüfung
+Zur Prüfung für die Waffentragbewilligung wird zugelassen, wer die Voraussetzungen gemäss Art. 27 Abs. 2 lit. a und b des Waffengesetzes erfüllt.
+
+1
+
 § 8
-Das Polizeikommando entscheidet über die Erteilung der Waffentragbewilligung, nachdem der Bewerber oder die Bewerberin den Nachweis
-über die bestandene Prüfung erbracht hat.
+Bewilligung
+Das Polizeikommando entscheidet über die Erteilung der Waffentragbewilligung,
+nachdem der Bewerber oder die Bewerberin den Nachweis über die bestandene Prüfung erbracht hat.
 
-Waffenrecht
+1
+
+2
 
 560.111
-
-D. Waffenhandelsbewilligung
+4. Waffenhandelsbewilligung
 § 9
-Zur Prüfung für die Waffenhandelsbewilligung wird zugelassen, wer die Prüfung
-Voraussetzungen für die Erteilung eines Waffenerwerbsscheins (Art. 8
-Abs. 2 WG) erfüllt.
-§ 10
-Das Polizeikommando entscheidet über die Erteilung der Waffen- Bewilligung
-handelsbewilligung, nachdem der Bewerber oder die Bewerberin den
-Nachweis über die bestandene Prüfung sowie über die Voraussetzungen
-gemäss Art. 17 Abs. 2 lit. b, d und e des Waffengesetzes erbracht hat.
-
-E. Nichtgewerbsmässige Ein-, Aus- und Durchfuhr
-§ 11
-Das Polizeikommando unterbreitet ein Gesuch für unbekannte Waffen, Bewilligung
-Waffenbestandteile oder Munition vor dem Entscheid der Zentralstelle
-des Bundes zur Stellungnahme und entscheidet anschliessend über die
-Erteilung der Bewilligung.
-
-F. Ausnahmebewilligungen
-I. Verbotene Handlungen mit Waffen und Waffenzubehör
-§ 12
+Prüfung
 1
-Das Polizeikommando kann die Einfuhr und den Erwerb einer Waffe im Einfuhr und
-Sinne von Art. 5 Abs. 1 lit. a–d des Waffengesetzes zu Sammelzwecken Erwerb
-bewilligen, wenn die Voraussetzungen für den Erwerb von Waffen
-gemäss Art. 8 Abs. 2 des Waffengesetzes erfüllt sind und Gewähr für
-einen sorgsamen Umgang mit der Waffe besteht.
+Zur Prüfung für die Waffenhandelsbewilligung wird zugelassen, wer die Voraussetzungen für die Erteilung eines Waffenerwerbsscheins (Art. 8 Abs. 2 WG) erfüllt.
+§ 10
+Bewilligung
+Das Polizeikommando entscheidet über die Erteilung der Waffenhandelsbewilligung, nachdem der Bewerber oder die Bewerberin den Nachweis über
+die bestandene Prüfung sowie über die Voraussetzungen gemäss Art. 17 Abs. 2
+lit. b, d und e des Waffengesetzes erbracht hat.
+
+1
+
+5. Nichtgewerbsmässige Ein-, Aus- und Durchfuhr
+§ 11
+Unbekannte Waffen, Waffenbestandteile und Munition *
+1
+Das Polizeikommando unterbreitet ein Gesuch für unbekannte Waffen, Waffenbestandteile oder Munition vor dem Entscheid der Zentralstelle des Bundes zur Stellungnahme und entscheidet anschliessend über die Erteilung der Bewilligung.
+§ 11a * Europäischer Feuerwaffenpass
+Das Polizeikommando entscheidet über die Erteilung und die Verlängerung des
+Europäischen Feuerwaffenpasses gemäss Art. 25b des Waffengesetzes.
+
+1
+
+6. Ausnahmebewilligungen
+6.1. Verbotene Handlungen mit Waffen und Waffenzubehör
+§ 12
+Einfuhr und Erwerb
+1
+Das Polizeikommando kann die Einfuhr und den Erwerb einer Waffe im Sinne von
+Art. 5 Abs. 1 lit. a–d des Waffengesetzes zu Sammelzwecken bewilligen, wenn die
+Voraussetzungen für den Erwerb von Waffen gemäss Art. 6b und Art. 8 Abs. 2 des
+Waffengesetzes erfüllt sind und Gewähr für einen sorgsamen Umgang mit der Waffe
+besteht. *
 2
-Die Bewilligung kann auch erteilt werden, wenn die Voraussetzungen
-für den Erwerb von Waffen gemäss Art. 8 Abs. 2 des Waffengesetzes
-erfüllt sind und die Waffe zur Ausübung des Berufes oder eines Gewerbes
-zwingend benötigt wird.
-3
-Die Einfuhr und der Erwerb von Waffenzubehör können insbesondere
-bewilligt werden
-a) als Ergänzung zu einer bewilligten Waffe;
-b) zur Verwendung auf bewilligten Schiessplätzen zur Lärmreduktion.
+Die Bewilligung kann auch erteilt werden, wenn die Voraussetzungen für den Erwerb von Waffen gemäss Art. 6b und Art. 8 Abs. 2 des Waffengesetzes erfüllt sind
+und die Waffe zur Ausübung des Berufes oder eines Gewerbes zwingend benötigt
+wird. *
+
 3
 
 560.111
+3
 
-Vermitteln
-
-Tragen
-
-Schiessen mit
-Seriefeuerwaffen
-
-Waffenrecht
-
+Die Einfuhr und der Erwerb von Waffenzubehör können insbesondere bewilligt
+werden
+a)
+als Ergänzung zu einer bewilligten Waffe;
+b)
+zur Verwendung auf bewilligten Schiessplätzen zur Lärmreduktion.
+4
+Als Erwerb im Sinne dieser Bestimmung gilt auch der Erwerb durch Erbgang
+(Art. 6a WG). *
 § 13
-Das Polizeikommando kann das Vermitteln einer Waffe oder von Waffenzubehör im Sinne von Art. 5 Abs. 1 des Waffengesetzes in begründeten Fällen bewilligen, insbesondere bei der Verwertung eines Nachlasses
-oder einer Konkursmasse.
-§ 14
-Das Polizeikommando kann das Tragen einer Waffe im Sinne von Art. 5
-Abs. 1 lit. a–d des Waffengesetzes bewilligen, wenn die Voraussetzungen
-für den Erwerb von Waffen gemäss Art. 8 Abs. 2 des Waffengesetzes
-erfüllt sind und das Tragen der Waffe für die Ausübung des Berufes oder
-eines Gewerbes zwingend erforderlich ist.
-§ 15
+Vermitteln
+Das Polizeikommando kann das Vermitteln einer Waffe oder von Waffenzubehör
+im Sinne von Art. 5 Abs. 1 des Waffengesetzes in begründeten Fällen bewilligen,
+insbesondere bei der Verwertung eines Nachlasses oder einer Konkursmasse.
 1
-Eine Bewilligung für das Schiessen mit Seriefeuerwaffen kann erteilt
-werden an Herstellerfirmen, Importeure oder Vertretungen zu Testzwecken und Vorführungen sowie für Schiessdemonstrationen in Schiessvereinen. Vorbehalten bleiben die Bestimmungen des Bundes über das
-ausserdienstliche Schiesswesen.
+
+§ 14
+Tragen
+1
+Das Polizeikommando kann das Tragen einer Waffe im Sinne von Art. 5 Abs. 1
+lit. a–d des Waffengesetzes bewilligen, wenn die Voraussetzungen für den Erwerb
+von Waffen gemäss Art. 8 Abs. 2 des Waffengesetzes erfüllt sind und das Tragen
+der Waffe für die Ausübung des Berufes oder eines Gewerbes zwingend erforderlich
+ist.
+§ 15
+Schiessen mit Seriefeuerwaffen
+1
+Eine Bewilligung für das Schiessen mit Seriefeuerwaffen kann erteilt werden an
+Herstellerfirmen, Importeure oder Vertretungen zu Testzwecken und Vorführungen
+sowie für Schiessdemonstrationen in Schiessvereinen. Vorbehalten bleiben die Bestimmungen des Bundes über das ausserdienstliche Schiesswesen.
 2
-Die Schussabgabe ist ausschliesslich zulässig auf bewilligten Schiessplätzen oder in bewilligten Schiesskellern und unter der Aufsicht eines
-Schiessinstruktors oder einer Schiessinstruktorin.
+Die Schussabgabe ist ausschliesslich zulässig auf bewilligten Schiessplätzen oder
+in bewilligten Schiesskellern und unter der Aufsicht eines Schiessinstruktors oder
+einer Schiessinstruktorin.
 
-II. Weitere Ausnahmebewilligungen
-
-Herstellung
-und Umbau
-
+6.2. Weitere Ausnahmebewilligungen
+§ 16
+Herstellung und Umbau
+1
+Ausgebildeten Fachpersonen sowie Sportschützen oder Sportschützinnen kann für
+den Eigengebrauch die nichtgewerbsmässige Herstellung von Waffen, wesentlichen
+Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen sowie
+der nichtgewerbsmässige Umbau von Waffen zu verbotenen Waffen bewilligt werden.
+§ 17
 Abänderungen
+Die Bewilligung für den Umbau einer halbautomatischen Feuerwaffe zu einer Seriefeuerwaffe setzt eine Bewilligung für den Erwerb der Seriefeuerwaffe voraus. *
+
+1
 
 4
 
-§ 16
-Ausgebildeten Fachpersonen sowie Sportschützen oder Sportschützinnen
-kann für den Eigengebrauch die nichtgewerbsmässige Herstellung von
-Waffen, wesentlichen Waffenbestandteilen, Waffenzubehör, Munition
-und Munitionsbestandteilen sowie der nichtgewerbsmässige Umbau von
-Waffen zu verbotenen Waffen bewilligt werden.
-§ 17
-1
-Die Bewilligung für den Umbau einer halbautomatischen Hand- oder
-Faustfeuerwaffe zu einer Seriefeuerwaffe setzt eine Bewilligung für den
-Erwerb einer Seriefeuerwaffe voraus.
-2
-Das Abändern von Waffennummern und das Verkürzen von Handfeuerwaffen kann in begründeten Fällen, insbesondere zu Reparatur- und
-Sammelzwecken, bewilligt werden.
-
-Waffenrecht
-
 560.111
+2
 
-G. Verfahren und Rechtsschutz
+Das Abändern von Waffennummern und das Verkürzen von Handfeuerwaffen
+kann in begründeten Fällen, insbesondere zu Reparatur- und Sammelzwecken, bewilligt werden.
+
+7. Verfahren und Rechtsschutz
 § 18
+Anwendbares Recht
 1
-Für das Verfahren und den Rechtsschutz gelten die Bestimmungen des Anwendbares
-Recht
-Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968 1).
+Für das Verfahren und den Rechtsschutz gelten die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege. *
 2
-Die Bestimmungen des Bundes und des Kantons über die Beschaffung
-und Bearbeitung von Personendaten bleiben vorbehalten.
+Die Bestimmungen des Bundes und des Kantons über die Beschaffung und Bearbeitung von Personendaten bleiben vorbehalten.
 
-H. Abgaben
+8. Abgaben
 § 19
+Gebühren und Auslagen
 1
-Für die Abnahme von Prüfungen, die Erteilung von Bewilligungen und Gebühren und
-die Beschlagnahme sowie das Aufbewahren von Waffen werden Gebüh- Auslagen
-ren gemäss den Ansätzen des Bundesrechts (Art. 35 WV) erhoben.
+Für die Abnahme von Prüfungen, die Erteilung von Bewilligungen und die Beschlagnahme sowie das Aufbewahren von Waffen werden Gebühren gemäss den
+Ansätzen des Bundesrechts (Art. 55 WV 1)) erhoben.
 2
-Bei abgelehnten Gesuchen wird jene Gebühr erhoben, welche für die
-nachgesuchte Bewilligung berechnet wird.
+Bei abgelehnten Gesuchen wird jene Gebühr erhoben, welche für die nachgesuchte
+Bewilligung berechnet wird.
 3
-Besondere Aufwendungen und Auslagen werden zusätzlich in Rechnung
-gestellt.
+Besondere Aufwendungen und Auslagen werden zusätzlich in Rechnung gestellt.
 
-I. Schluss- und Übergangsbestimmungen
+9. Schluss- und Übergangsbestimmungen
 § 20
-Aufhebung
+Aufhebung geltenden Rechts
+1
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-geltenden Rechts
-a) die Vollziehungsverordnung zum Konkordat über den Handel mit
-Waffen und Munition vom 29. November 1946 2);
-b) § 1 Abs. 1 lit. a und b der Verordnung über die Gebühren der
-Bezirksämter vom 19. März 1984 3);
-c) § 1 der Verordnung über die von der Kantonspolizei zu beziehenden
-Gebühren vom 24. April 1996 4).
-§ 21
-Gesuche nach Art. 42 des Waffengesetzes sind innerhalb eines Jahres Übergangsnach Inkrafttreten des Waffengesetzes 1) dem Polizeikommando einzurei- bestimmung
-chen.
+a)
+die Vollziehungsverordnung zum Konkordat über den Handel mit Waffen und
+Munition vom 29. November 1946 2);
+b)
+§ 1 Abs. 1 lit. a und b der Verordnung über die Gebühren der Bezirksämter
+vom 19. März 1984 3);
+c)
+§ 1 der Verordnung über die von der Kantonspolizei zu beziehenden Gebühren vom 24. April 1996 4).
 
-1) SAR 271.100
-2) AGS Bd. 3 S. 489 (SAR 561.111)
-3) AGS Bd. 11 S. 170; 1996 S. 386 (SAR 661.132)
-4) AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
+1)
+
+2)
+3)
+4)
+
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+AGS Bd. 3 S. 489
+AGS Bd. 11 S. 170; 1996 S. 386 (SAR 661.132)
+AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
 
 5
 
 560.111
-
-Publikation und
-Inkrafttreten
-
-Waffenrecht
-
+§ 21
+Übergangsbestimmung
+1
+Gesuche nach Art. 42 des Waffengesetzes sind innerhalb eines Jahres nach Inkrafttreten des Waffengesetzes 1) dem Polizeikommando einzureichen.
 § 22
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. Januar 1999 in Kraft.
+Publikation und Inkrafttreten
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1999 in Kraft.
 
-1) Inkrafttreten: 1. Januar 1999 (AS 1999 2547)
+Aarau, 25. November 1998
+
+Regierungsrat Aargau
+Landammann
+SIEGRIST
+Staatsschreiber
+PFIRTER
+
+1)
 
 6
+
+Inkrafttreten: 1. Januar 1999 (AS 1999 2547)
+
+560.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.08.2005
+14.03.2007
+14.03.2007
+14.03.2007
+14.03.2007
+14.03.2007
+14.03.2007
+14.03.2007
+21.05.2008
+
+Inkrafttreten
+01.09.2005
+12.12.2008
+12.12.2008
+12.12.2008
+12.12.2008
+12.12.2008
+12.12.2008
+12.12.2008
+01.01.2009
+
+Element
+§ 2 Abs. 2
+Ingress
+§ 11
+§ 11a
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 4
+§ 17 Abs. 1
+§ 18 Abs. 1
+
+Änderung
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2005 S. 419
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2008 S. 466
+
+7
+
+560.111
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§ 2 Abs. 2
+§ 11
+§ 11a
+§ 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 4
+§ 17 Abs. 1
+§ 18 Abs. 1
+
+8
+
+Beschluss
+14.03.2007
+10.08.2005
+14.03.2007
+14.03.2007
+14.03.2007
+14.03.2007
+14.03.2007
+14.03.2007
+21.05.2008
+
+Inkrafttreten
+12.12.2008
+01.09.2005
+12.12.2008
+12.12.2008
+12.12.2008
+12.12.2008
+12.12.2008
+12.12.2008
+01.01.2009
+
+Änderung
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2009 S. 1
+AGS 2005 S. 419
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2009 S. 1
+AGS 2008 S. 466
