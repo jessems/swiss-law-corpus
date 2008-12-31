@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/94007/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Loi
 sur l'utilisation des forces hydrauliques
 du 28 mars 1990
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais
 vu les articles 30, 37 et 44 de la Constitution cantonale;
@@ -146,7 +147,7 @@ Concession de droits d’eau
 Les communautés qui disposent de la force peuvent concéder le droit d'utiliser
 les forces hydrauliques d'un cours d'eau du domaine public à un tiers par
 l'octroi d'une concession de droits d'eau.
-Art. 8
+Art. 83
 Prospections
 1
 Celui qui veut établir un projet d'utilisation d'un cours d'eau en vue d'obtenir
@@ -162,8 +163,8 @@ Le bénéficiaire de l'autorisation est tenu d'aviser le propriétaire foncier h
 jours avant de pénétrer sur son fonds, il doit pleine indemnité pour les
 dommages et inconvénients causés.
 4
-A défaut d'entente, l'indemnité est fixée par des experts selon la procédure
-instituée par la loi cantonale sur les expropriations.
+A défaut d’entente, l’indemnité est fixée par une commission d’estimation
+selon la procédure prévue par la loi sur les expropriations.
 Art. 9
 Autorités concédantes
 1
@@ -423,7 +424,7 @@ f) sur les tarifs et la cession de l'énergie électrique produite, sur l'énerg
 électrique cédée à titre gratuit ou à prix préférentiels, ainsi que sur
 l'alimentation d'un territoire déterminé en énergie électrique;
 g) sur les quantités d'eaux réservées à l'irrigation ou à d'autres usages;
-h) sur la protection des ni térêts économiques du canton (main-d’œuvre,
+h) sur la protection des intérêts économiques du canton (main-d’œuvre,
 entreprises, artisanat, commerce, etc.);
 i) sur le siège administratif et technique du concessionnaire;
 k) sur l'immatriculation au Registre foncier comme droits distincts et
@@ -474,7 +475,7 @@ mention de la date à partir de laquelle le droit de retour pourra être exercé
 B. Utilisation de la concession
 Art. 31
 
-Dépôt public et approbation des plans d’exécution
+Dépôt public et approbation des plans d’exé cution
 1. Aménagement nouveau
 1
 Avant d'entreprendre les travaux et en vue d'obtenir une autorisation de
@@ -492,7 +493,7 @@ Art. 32
 sans modifications techniques
 L'approbation des plans peut être accordée dans la même procédure que
 l'octroi de la concession de droits d'eau, lorsque pour un aménagement de
-forces hydrauliques existant l'exp loitation est continuée par le futur
+forces hydrauliques existant l'exploitation est continuée par le futur
 concessionnaire sans que les installations techniques ne soient notablement
 modifiées.
 Art. 33
@@ -701,7 +702,7 @@ La durée d'une concession de droits d'eau octroyée pour un aménagement de
 forces hydrauliques existant commence à courir, en règle générale, dès le jour
 d'échéance de l'ancienne concession. Fait exception à la règle le cas où, avant
 que ne soit octroyée une concession de droits d'eau, la communauté qui
-dispose de la force exploite elle-même l'aménagement de forces hydrauliques.
+dispose de la force exploite elle-même l'aménage ment de forces hydrauliques.
 Art. 50
 3. Expiration de la concession de droits d’eau sans droit de retour
 1
@@ -1060,7 +1061,7 @@ l'impôt cantonal spécial sur les forces hydrauliques du canton.
 5
 Pendant la période autorisée de construction, aucune taxe de pompageturbinage ne peut être prélevée.
 6
-Aussi longtemps que l'exp loitant ou le promoteur d'une installation apporte
+Aussi longtemps que l'exploitant ou le promoteur d'une installation apporte
 la preuve que la taxe de pompage-turbinage entrave de façon prépondérante la
 rentabilité de l'exploitation ou de la mise en œuvre d'une telle installation, le
 Conseil d'Etat peut reporter la perception de cette taxe.
@@ -1152,7 +1153,7 @@ modernisation ne ressortissant pas à l'obligation d'entretien courant sont
 effectués dans le but d'améliorer la qualité ou la quantité d'énergie produite
 dans l'installation de forces hydrauliques, le canton peut, sur demande
 expresse du concessionnaire, prélever durant la période de construction
-l'impôt spécial calculé sur la force hydraulique réellement utilisée.
+l'impôt sp écial calculé sur la force hydraulique réellement utilisée.
 Art. 74
 Règlement d’exécution cantonal
 Le Conseil d'Etat édicte dans un règlement d'exécution les dispositions
@@ -1532,17 +1533,16 @@ Ainsi adoptée en seconds débats en séance du Grand Conseil à Sion, le
 Le président du Grand Conseil: Gérald Jordan
 Les secrétaires: Jean-Dominique Cipolla, Hermann Fux
 Intitulé et modifications
-
-Publication
-
-Entrée
-en vigueur
-
 L sur l’utilisation des forces hydrauliques du 28
 mars 1990
 1
 L sur les subventions du 13 novembre 1995: n.:
 art 2bis
+
+Publication
+
+Entrée
+en vigueur
 
 RO/VS 1990,11
 
@@ -1552,13 +1552,17 @@ RO/VS 1996, 54
 
 1.5.1996
 
-BO No 2/2005
+RO/VS 2005, 50
+BO No 23/2008
 
 1.6.2005
+1.1.2009
 
 2
 
 L sur les Forces Motrices Valaisannes du 15
 décembre 2004: a.: art. 87 à 93; n.t.: art. 70, 71,
 93bis
+3
+modification du 8 mai 2008: n.t.: art. 8
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
