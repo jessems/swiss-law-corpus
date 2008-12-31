@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "340.01"
 title: "LOI sur l'exécution des condamnations pénales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/92082/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/92089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18439"
 format: "pdf"
 ---
 
-Adopté le 04.07.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 04.07.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'exécution des condamnations pénales
@@ -21,8 +21,8 @@ du 4 juillet 2006
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la partie générale, les articles 365 et suivants, 372 et suivants, 388 et 391 du Code pénal suisse du 13 décembre 2002
-(CP) A
+vu la partie générale, les articles 365 et suivants, 372 et suivants, 388 et 391 du Code pénal suisse
+du 13 décembre 2002 (CP) A
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -334,20 +334,32 @@ De l'exécution des peines en milieu fermé
 1
 S'agissant de l'exécution de peines privatives de liberté en milieu fermé, l'Office d'exécution des peines est compétent
 notamment pour :
-a. convoquer le condamné en vue de l'exécution de sa peine;
-b. autoriser le condamné à exécuter sa peine sous le régime de la semi-détention (art. 77b CP A) ou sous la forme
-de journées séparées (art. 79 CP);
-c. désigner l'établissement dans lequel le condamné sera incarcéré (art. 76 CP);
-d. ordonner le placement d'un condamné dans un établissement autre qu'un établissement d'exécution des peines
-(art. 80 CP);
-e. définir, mettre en oeuvre et corriger le plan d'exécution de peine (art. 75, al. 3 CP);
-f. accorder des congés (art. 84, al. 6 CP);
-g. ordonner une détention cellulaire de sûreté (art. 78, let. b) CP);
-h. ordonner le transfert du détenu dans un établissement ouvert (art. 77a CP);
-i. autoriser le détenu à exécuter le solde de sa peine sous la forme de travail externe ou sous la forme de travail et
-de logement externe (art. 77a CP);
-j. mettre en oeuvre les règles de conduite imposées dans le cadre de la libération conditionnelle et assurer le
-contr¿le du respect desdites règles de conduite (art. 95 CP).
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+
+convoquer le condamné en vue de l'exécution de sa peine ;
+autoriser le condamné à exécuter sa peine sous le régime de la semi-détention (art. 77b CP A) ou sous la
+forme de journées séparées (art. 79 CP) ;
+désigner l'établissement dans lequel le condamné sera incarcéré (art. 76 CP) ;
+ordonner le placement d'un condamné dans un établissement autre qu'un établissement d'exécution des peines
+(art. 80 CP) ;
+définir, mettre en oeuvre et corriger le plan d'exécution de peine (art. 75, al. 3 CP) ;
+accorder des congés (art. 84, al. 6 CP) ;
+ordonner une détention cellulaire de sûreté (art. 78, let. b) CP) ;
+ordonner le transfert du détenu dans un établissement ouvert (art. 77a CP) ;
+autoriser le détenu à exécuter le solde de sa peine sous la forme de travail externe ou sous la forme de travail et
+de logement externe (art. 77a CP) ;
+mettre en oeuvre les règles de conduite imposées dans le cadre de la libération conditionnelle et assurer le
+contrôle du respect desdites règles de conduite (art. 95 CP).
+
 2
 
 Dans les cas visés notamment aux lettres c), e), f) et i) de l'alinéa 1 du présent article, l'Office d'exécution des peines
@@ -836,13 +848,14 @@ Les décisions rendues par l'Office d'exécution des peines et les établissemen
 recours par le Service pénitentiaire en matière de sanctions disciplinaires au-delà de vingt jours peuvent faire l'objet d'un
 recours auprès du juge d'application des peines.
 Art. 37
-Des règles de procédure
+Des règles de procédure 1
 1
-Le recours s'exerce par écrit dans les vingt jours dès la notification de la décision attaquée.
+Le recours s'exerce par écrit dans les trente jours dès la notification de la décision attaquée.
 2
 
-Les articles 28 à 35, 37, 39, 40, 43 à 46, 48 et 52 à 56 de la loi sur la juridiction et la procédure administratives A sont
-applicables par analogie.
+Les articles 3, 9 à 12, 18, 19, 20, alinéa 1, 21, 26, 27, alinéa 3, 29, 30, 34, 47, alinéas 2 et 3, 49, alinéa 1, 51, 55, 56,
+alinéa 2, 57, 63, 74, 75, 78, 79, alinéa 1, 80, 81, 86 et 89 à 91 de la loi sur la procédure administrative Asont applicables par
+analogie.
 3
 
 Le juge d'application des peines statue en tant que dernière instance cantonale.
@@ -889,16 +902,16 @@ Tableau des modifications ( LEP )
 340.01
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur l'exécution des condamnations pénales (LEP)
+(RA/FAO 25.07.2006)
+
 du 04.07.2006
 EMPL :
 20.06.2006 am 1266
 
 340.01-01
-
-(RA/FAO 25.07.2006)
 
 ev le 01.01.2007
 
@@ -908,25 +921,42 @@ ev le 01.01.2007
 2ème débat :
 20.06.2006 am 1629 pm 1733, 27.06.2006 pm 1922 04.07.2006 pm 2278
 
+(RA/FAO 11.11.2008)
+
 modif. en
 
-(RA/FAO 11.11.2008)
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
 Art.
 37
 
+340.01-02
+
 Alinéa(s)
 1-2
 
 En vigueur le
-Inconnue
 
 Etat
 Modification
 
-historique article
+historique
+
+modif. en
+bloc le 19.05.2009
+Actes liés
+
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 Tableau des commentaires (LEP)
 
@@ -1072,5 +1102,4 @@ Art. 37
 
 lien vers article
 
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
 Comm. A : Loi fédérale du 20.12.1968 sur la procédure administrative (RS 172.021)
