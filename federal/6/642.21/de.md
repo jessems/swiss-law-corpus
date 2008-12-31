@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG)"
 short: "VStG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 642.21
 
 (VStG)1
-vom 13. Oktober 1965 (Stand am 1. Januar 2008)
+vom 13. Oktober 1965 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 41bis Absatz 1 Buchstaben a und b und Absätze 2 und 3
@@ -149,8 +149,8 @@ Art. 4a12
 
 eine Gesellschaft oder eine Genossenschaft gestützt auf
 einen Beschluss über die Herabsetzung des Kapitals oder im Hinblick
-auf eine Herabsetzung ihres Kapitals eigene Beteiligungsrechte (Aktien, Stammanteile von Gesellschaften mit beschränkter Haftung, Anteilscheine, Partizipationsscheine oder Genussscheine), so unterliegt
-die Differenz zwischen dem Erwerbspreis und dem einbezahlten
+auf eine Herabsetzung ihres Kapitals eigene Beteiligungsrechte (Aktien, Stammanteile von Gesellschaften mit beschränkter Haftung,
+Anteilscheine, Partizipationsscheine oder Genussscheine), so unterliegt die Differenz zwischen dem Erwerbspreis und dem einbezahlten
 Nennwert dieser Beteiligungsrechte der Verrechnungssteuer. Dasselbe
 gilt, soweit der Erwerb eigener Beteiligungsrechte den Rahmen der
 Artikel 659 oder 783 des Obligationenrechts13 überschreitet.14
@@ -165,7 +165,14 @@ Beteiligungsrechte nicht innerhalb von sechs Jahren wieder veräussert.15
 aus Anlass von Verpflichtungen erworben, die auf einer Wandelanleihe, einer Optionsanleihe oder einem Mitarbeiterbeteiligungsplan
 beruhen, so steht die Frist zur Wiederveräusserung nach Absatz 2 bis
 zum Erlöschen der betreffenden Verpflichtungen, im Falle des Mitarbeiterbeteiligungsplans jedoch längstens sechs Jahre, still.
+Art. 5
+2. Ausnahmen
 
+1 Von der Steuer sind ausgenommen:
+
+a.16 die Reserven und Gewinne einer Kapitalgesellschaft gemäss
+Artikel 49 Absatz 1 Buchstabe a des Bundesgesetzes vom
+14. Dezember 199017 über die direkte Bundessteuer (DBG)
 11
 12
 
@@ -173,6 +180,9 @@ zum Erlöschen der betreffenden Verpflichtungen, im Falle des Mitarbeiterbeteili
 14
 
 15
+
+16
+17
 
 Fassung gemäss Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (SR 951.31).
@@ -186,6 +196,9 @@ seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 Fassung gemäss Anhang Ziff. 9 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
 Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
 seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+Fassung gemäss Anhang Ziff. 9 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (SR 221.301).
+SR 642.11
 
 3
 
@@ -193,15 +206,9 @@ seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
 Steuern
 
-Art. 5
-2. Ausnahmen
-
-1 Von der Steuer sind ausgenommen:
-
-a.16 die Reserven und Gewinne einer Kapitalgesellschaft gemäss
-Artikel 49 Absatz 1 Buchstabe a des Bundesgesetzes vom
-14. Dezember 199017 über die direkte Bundessteuer (DBG)
-oder Genossenschaft, die bei einer Umstrukturierung nach Artikel 61 DBG in die Reserven einer aufnehmenden oder umgewandelten inländischen Kapitalgesellschaft oder Genossenschaft übergehen;
+oder Genossenschaft, die bei einer Umstrukturierung nach
+Artikel 61 DBG in die Reserven einer aufnehmenden oder
+umgewandelten inländischen Kapitalgesellschaft oder Genossenschaft übergehen;
 b.18 die in einer kollektiven Kapitalanlage gemäss KAG19 erzielten
 Kapitalgewinne und Erträge aus direktem Grundbesitz sowie
 die durch die Anleger geleisteten Kapitaleinzahlungen, sofern
@@ -221,13 +228,20 @@ Kassen und sonstigen Einrichtungen, die der Alters-, Invaliditäts- oder Hinterl
 e.20 die Reservevermögen eines Unternehmens, die bei der Übertragung von Arbeitsbeschaffungsreserven nach Artikel 12 des
 Bundesgesetzes vom 20. Dezember 198521 über die Bildung
 steuerbegünstigter Arbeitsbeschaffungsreserven auf eine andere, mit ihm unter einheitlicher Leitung stehende inländische
-Aktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft übergehen;
-f.22 die freiwilligen Leistungen einer Aktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer Genossenschaft, sofern diese Leistungen gestützt auf Artikel 59 Absatz 1 Buchstabe c des Bundesgesetzes vom 14. Dezember
+Aktiengesellschaft, Gesellschaft mit beschränkter Haftung
+oder Genossenschaft übergehen;
+f.22 die freiwilligen Leistungen einer Aktiengesellschaft, einer
+Gesellschaft mit beschränkter Haftung oder einer Genossenschaft, sofern diese Leistungen gestützt auf Artikel 59
+Absatz 1 Buchstabe c des Bundesgesetzes vom 14. Dezember
 1990 über die direkte Bundessteuer geschäftsmässig begründet
 sind.
+2 Die Verordnung kann allgemein vorschreiben, dass Zinsen verschie-
 
-16
-17
+dener, von einem Gläubiger oder Verfügungsberechtigten bei der
+gleichen Bank oder Sparkasse unterhaltener Spar-, Einlage- oder
+Depositenhefte und Spareinlagen zusammenzurechnen sind; bei offenbarem Missbrauch kann die Eidgenössische Steuerverwaltung eine
+solche Zusammenrechnung im Einzelfall anordnen.
+
 18
 19
 20
@@ -236,9 +250,6 @@ sind.
 
 4
 
-Fassung gemäss Anhang Ziff. 9 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (SR 221.301).
-SR 642.11
 Fassung gemäss Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (SR 951.31).
 SR 951.31
@@ -252,12 +263,6 @@ Verrechnungssteuer – BG
 
 642.21
 
-2 Die Verordnung kann allgemein vorschreiben, dass Zinsen verschie-
-
-dener, von einem Gläubiger oder Verfügungsberechtigten bei der
-gleichen Bank oder Sparkasse unterhaltener Spar-, Einlage- oder
-Depositenhefte und Spareinlagen zusammenzurechnen sind; bei offenbarem Missbrauch kann die Eidgenössische Steuerverwaltung eine
-solche Zusammenrechnung im Einzelfall anordnen.
 Art. 6
 II. Lotteriegewinne
 
@@ -303,11 +308,15 @@ Renten und Pensionen, wenn ihr Betrag einschliesslich Zulagen im Jahr 500 Franke
 
 c.
 
-Leistungen auf Grund der Bundesgesetze über die Altersund Hinterlassenenversicherung23 und die Invalidenversicherung24.
+Leistungen auf Grund der Bundesgesetze über die Alters- und
+Hinterlassenenversicherung23 und die Invalidenversicherung24.
 
 2 Die Verordnung kann allgemein vorschreiben, dass Kapitalleistun-
 
 gen oder Renten und Pensionen, die beim gleichen Versicherer auf
+dasselbe Leben gestellt sind, zusammenzurechnen sind; bei offenbarem Missbrauch kann die Eidgenössische Steuerverwaltung eine
+solche Zusammenrechnung im Einzelfall anordnen.
+
 23
 24
 
@@ -320,8 +329,6 @@ SR 831.20
 
 Steuern
 
-dasselbe Leben gestellt sind, zusammenzurechnen sind; bei offenbarem Missbrauch kann die Eidgenössische Steuerverwaltung eine
-solche Zusammenrechnung im Einzelfall anordnen.
 Art. 9
 IV. Begriffsbestimmungen
 
@@ -358,6 +365,9 @@ Gesellschafter einer Kommanditgesellschaft für kollektive Kapitalanlagen ihren 
 unbeschränkt haftenden Gesellschaftern um juristische Personen, an
 denen eine Mehrheit von Personen mit Wohnsitz oder Sitz im Ausland
 beteiligt sind, haftet die Depotbank der Kommanditgesellschaft solidarisch für die Steuer auf den ausbezahlten Erträgen.28
+Art. 11
+II. Art der
+Erfüllung
 
 25
 26
@@ -365,6 +375,11 @@ beteiligt sind, haftet die Depotbank der Kommanditgesellschaft solidarisch für 
 28
 
 6
+
+1 Die Steuerpflicht wird gemäss den folgenden Bestimmungen entwe-
+
+der durch Entrichtung der Steuer (Art. 12 ff.) oder durch Meldung der
+steuerbaren Leistung (Art. 19 und 20) erfüllt.
 
 SR 951.31
 Fassung gemäss Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006,
@@ -377,18 +392,11 @@ Verrechnungssteuer – BG
 
 642.21
 
-Art. 11
-II. Art der
-Erfüllung
-
-1 Die Steuerpflicht wird gemäss den folgenden Bestimmungen entwe-
-
-der durch Entrichtung der Steuer (Art. 12 ff.) oder durch Meldung der
-steuerbaren Leistung (Art. 19 und 20) erfüllt.
 2 Die Verordnung umschreibt die Voraussetzungen, unter denen gegen
 
 Domizilerklärung (Affidavit) die Verrechnungssteuer auf Erträgen
-von Anteilen an kollektiven Kapitalanlagen gemäss KAG29 nicht erhoben wird.30
+von Anteilen an kollektiven Kapitalanlagen gemäss KAG29 nicht
+erhoben wird.30
 Art. 12
 III. Steuerentrichtung
 1. Entstehung
@@ -429,6 +437,15 @@ steuerbaren Leistung;
 32
 33
 
+b.
+
+auf Leibrenten und Pensionen: 15 Prozent der steuerbaren
+Leistung;
+
+c.
+
+auf sonstigen Versicherungsleistungen: 8 Prozent der steuerbaren Leistung.
+
 SR 951.31
 Fassung gemäss Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (SR 951.31).
@@ -443,15 +460,6 @@ Fassung gemäss Ziff. I des BG vom 15. Dez. 1978, in Kraft seit 1. Jan. 1980
 642.21
 
 Steuern
-
-b.
-
-auf Leibrenten und Pensionen: 15 Prozent der steuerbaren
-Leistung;
-
-c.
-
-auf sonstigen Versicherungsleistungen: 8 Prozent der steuerbaren Leistung.
 
 2 Der Bundesrat kann den in Absatz 1 Buchstabe a festgesetzten Steu-
 
@@ -525,8 +533,7 @@ gewordenen Zinsen;
 
 b.
 
-auf Erträgen von Genossenschaftsanteilen: an dem durch die
-Verordnung zu bezeichnenden Zeitpunkt;
+…36
 
 c.
 
@@ -534,11 +541,13 @@ auf den übrigen Kapitalerträgen und auf den Lotteriegewinnen: 30 Tage nach Ent
 
 d.
 
-auf Versicherungsleistungen: 30 Tage nach Ablauf jedes Monats für die in diesem Monat erbrachten Leistungen.
+auf Versicherungsleistungen: 30 Tage nach Ablauf jedes
+Monats für die in diesem Monat erbrachten Leistungen.
 
 2 Auf Steuerbeträgen, die nach Ablauf der in Absatz 1 geregelten Fäl-
 
-ligkeitstermine ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der Zinssatz wird vom Eidgenössischen Finanzdepartement bestimmt.36
+ligkeitstermine ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der Zinssatz wird vom Eidgenössischen Finanzdepartement
+bestimmt.37
 3 Wird über den Steuerpflichtigen der Konkurs eröffnet oder verlegt er
 
 seinen Wohnsitz oder Aufenthalt ins Ausland, so bewirkt dies die Fälligkeit der Steuer.
@@ -566,9 +575,16 @@ der Unterbrechung beginnt die Verjährung von neuem.
 und Unterbrechung wirken gegenüber allen Zahlungs-
 
 pflichtigen.
+Art. 18
+b. Erlass
 
 36
+37
 
+Die Steuerforderung, die bei der Aufwertung sanierungshalber abgeschriebener Beteiligungsrechte oder bei der Einlösung anlässlich einer
+Sanierung ausgegebener Genussscheine entstanden ist, kann erlassen
+
+Aufgehoben durch Ziff. II 4 des BG vom 23. März 2007 (Unternehmenssteuerreformgesetz II), mit Wirkung seit 1. Jan. 2009 (AS 2008 2893 2902; BBl 2005 4733).
 Fassung gemäss Ziff. I 4 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669 677; BBl 1997 II 1164).
 
 9
@@ -577,21 +593,15 @@ Fassung gemäss Ziff. I 4 des BG vom 10. Okt. 1997 über die Reform der Unterneh
 
 Steuern
 
-Art. 18
-b. Erlass
-
-Die Steuerforderung, die bei der Aufwertung sanierungshalber abgeschriebener Beteiligungsrechte oder bei der Einlösung anlässlich einer
-Sanierung ausgegebener Genussscheine entstanden ist, kann erlassen
 werden, soweit der Steuerbezug eine offenbare Härte gegen den
 Empfänger der steuerbaren Leistung bedeuten würde.
-
+Art. 19
 IV. Meldung
 statt Steuerentrichtung
 1. Bei Versicherungsleistungen
 
 1 Der Versicherer hat seine Steuerpflicht durch Meldung der steuer-
 
-Art. 19
 baren Versicherungsleistung zu erfüllen, sofern nicht vor Ausrichtung
 der Leistung der Versicherungsnehmer oder ein Anspruchsberechtigter bei ihm schriftlich Einspruch gegen die Meldung erhoben hat.
 2 übersteigt die infolge des Einspruchs zu entrichtende Steuer die noch
@@ -609,8 +619,8 @@ denen dieses Verfahren zulässig ist.
 
 Zweiter Abschnitt: Steuerrückerstattung
 Art. 21
-1 Ein nach den Artikeln 22–28 Berechtigter hat Anspruch auf RückerA. Rückerstattung der
-stattung der ihm vom Schuldner abgezogenen Verrechnungssteuer:
+1 Ein nach den Artikeln 22–28 Berechtigter hat Anspruch auf RückA. Rückerstattung der
+erstattung der ihm vom Schuldner abgezogenen Verrechnungssteuer:
 Steuer auf
 Kapitalerträgen
 a. auf Kapitalerträgen: wenn er bei Fälligkeit der steuerbaren
@@ -691,17 +701,18 @@ Körperschaften und Anstalten ohne Erwerbszweck
 haben Anspruch auf Rückerstattung der Verrechnungssteuer, die von
 Einkünften aus Vermögen abgezogen wurde, das ausschliesslich Kultus-, Unterrichts- oder andern gemeinnützigen Zwecken des Auslandschweizertums dient.
 
+5 Die Verordnung regelt den Rückerstattungsanspruch von Stockwer-
+
+keigentümergemeinschaften sowie von anderen Personenvereinigungen und Vermögensmassen, die das Recht der Persönlichkeit nicht
+
 11
 
 642.21
 
 Steuern
 
-5 Die Verordnung regelt den Rückerstattungsanspruch von Stockwer-
-
-keigentümergemeinschaften sowie von anderen Personenvereinigungen und Vermögensmassen, die das Recht der Persönlichkeit nicht
 erlangt haben, aber über eine eigene Organisation verfügen und im
-Inland tätig sind oder verwaltet werden.37
+Inland tätig sind oder verwaltet werden.38
 Art. 25
 b. Verwirkung
 
@@ -716,15 +727,15 @@ Verrechnungssteuer.
 
 kann die Verordnung Ausnahmen von dem in Absatz 1 aufgestellten
 Erfordernis der Verbuchung als Ertrag zulassen.
-Art. 2638
+Art. 2639
 3. Kollektive
 Kapitalanlagen
 
 Die kollektive Kapitalanlage, welche die Verrechnungssteuer auf den
 Erträgen von Anteilen an einer kollektiven Kapitalanlage gemäss
-KAG39 entrichtet (Art. 10 Abs. 2), hat für Rechnung der kollektiven
+KAG40 entrichtet (Art. 10 Abs. 2), hat für Rechnung der kollektiven
 Kapitalanlage Anspruch auf Rückerstattung der zu ihren Lasten abgezogenen Verrechnungssteuer; Artikel 25 findet sinngemässe Anwendung.
-Art. 2740
+Art. 2741
 
 4. Ausländische
 Inhaber von
@@ -732,19 +743,34 @@ Anteilen an
 kollektiven
 Kapitalanlagen
 
-37
+Ausländische Inhaber von Anteilen an einer kollektiven Kapitalanlage
+gemäss KAG42 haben Anspruch auf Rückerstattung der von den
+Erträgen dieser Anteile abgezogenen Verrechnungssteuer, sofern diese
+Erträge zu mindestens 80 Prozent von ausländischen Quellen entstammen.
+
+5. Ausländische
+Staaten,
+internationale
+Organisationen,
+Diplomaten
+u. dgl.
+
+1 Ausländische Staaten haben Anspruch auf Rückerstattung der Ver-
+
+Art. 28
 
 38
+
 39
 40
 41
+42
 
 12
 
-Ausländische Inhaber von Anteilen an einer kollektiven Kapitalanlage
-gemäss KAG41 haben Anspruch auf Rückerstattung der von den
-Erträgen dieser Anteile abgezogenen Verrechnungssteuer, sofern diese
-Erträge zu mindestens 80 Prozent von ausländischen Quellen entstammen.
+rechnungssteuer, soweit diese auf Zinsen von Guthaben abgezogen
+wurde, die sie ausschliesslich für die Bedürfnisse ihrer diplomatischen
+und konsularischen Vertretungen bei inländischen Banken unterhalten.
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2741; BBl 2000 634 4903). Sie findet erstmals Anwendung auf die
@@ -761,21 +787,8 @@ Verrechnungssteuer – BG
 
 642.21
 
-Art. 28
-5. Ausländische
-Staaten,
-internationale
-Organisationen,
-Diplomaten
-u. dgl.
-
-1 Ausländische Staaten haben Anspruch auf Rückerstattung der Ver-
-
-rechnungssteuer, soweit diese auf Zinsen von Guthaben abgezogen
-wurde, die sie ausschliesslich für die Bedürfnisse ihrer diplomatischen
-und konsularischen Vertretungen bei inländischen Banken unterhalten.
-2 Die gemäss dem Gaststaatgesetz vom 22. Juni 200742 von der Steuerpflicht ausgenommenen Begünstigten haben Anspruch auf Rückerstattung der Verrechnungssteuer, wenn sie bei Fälligkeit der steuerbaren Leistung nach gesetzlicher Vorschrift, Vertragsrecht oder Übung
-von der Entrichtung kantonaler Steuern auf Wertpapieren und Bankguthaben sowie auf dem Ertrag solcher Werte befreit waren.43
+2 Die gemäss dem Gaststaatgesetz vom 22. Juni 200743 von der Steuerpflicht ausgenommenen Begünstigten haben Anspruch auf Rückerstattung der Verrechnungssteuer, wenn sie bei Fälligkeit der steuerbaren Leistung nach gesetzlicher Vorschrift, Vertragsrecht oder Übung
+von der Entrichtung kantonaler Steuern auf Wertpapieren und Bankguthaben sowie auf dem Ertrag solcher Werte befreit waren.44
 3 Hält ein ausländischer Staat nicht Gegenrecht, so wird ihm sowie
 
 den Angehörigen seiner diplomatischen oder konsularischen Vertretungen die Rückerstattung versagt.
@@ -808,14 +821,17 @@ Behörden
 
 Steuerbehörde desjenigen Kantons einzureichen, in dem sie am Ende
 des Kalenderjahres, in dem die steuerbare Leistung fällig wurde,
-Wohnsitz hatten.44
+Wohnsitz hatten.45
 2 Juristische Personen, Handelsgesellschaften ohne juristische Persön-
 
 lichkeit und alle sonstigen in Absatz 1 nicht genannten Anspruchsberechtigten haben ihren Antrag bei der Eidgenössischen Steuerverwaltung einzureichen.
+3 Wo die Verhältnisse es rechtfertigen, kann der Bundesrat die Zustän-
 
-42
+digkeit abweichend ordnen.
+
 43
 44
+45
 
 SR 192.12
 Fassung gemäss Anhang Ziff. II 9 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
@@ -830,9 +846,6 @@ der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältn
 
 Steuern
 
-3 Wo die Verhältnisse es rechtfertigen, kann der Bundesrat die Zustän-
-
-digkeit abweichend ordnen.
 Art. 31
 IV. Befriedigung
 des Anspruchs
@@ -928,22 +941,26 @@ kommission.
 len, denen die Rückerstattung der Verrechnungssteuer obliegt (Verrechnungssteuerämter).
 4 Die kantonalen Vollzugsvorschriften zu diesem Gesetze sind dem
 
-Bund45 zur Genehmigung zu unterbreiten.
+Bund46 zur Genehmigung zu unterbreiten.
 Art. 36
 II. Amtshilfe
 
 1 Die Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden
 
 und die Eidgenössische Steuerverwaltung unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe; sie haben sich kostenlos die zweckdienlichen Meldungen zu erstatten, die benötigten Auskünfte zu erteilen und in amtliche Akten Einsicht zu gewähren.
-2 Die Verwaltungsbehörden des Bundes und die andern als die in Ab-
+2 Die
 
-satz 1 genannten Behörden der Kantone, Bezirke, Kreise und Gemeinden sind gegenüber der Eidgenössischen Steuerverwaltung auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses
-Gesetzes von Bedeutung sein können. Eine Auskunft darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insbesondere die innere oder äussere Sicherheit des Bundes oder der Kantone
-entgegenstehen, oder die Auskunft die angegangene Behörde in der
-Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde. Das
-Post-, Telefon- und Telegrafengeheimnis ist zu wahren.
+Verwaltungsbehörden des Bundes und die andern als die in
+Absatz 1 genannten Behörden der Kantone, Bezirke, Kreise und
+Gemeinden sind gegenüber der Eidgenössischen Steuerverwaltung
+auskunftspflichtig, sofern die verlangten Auskünfte für die Durchführung dieses Gesetzes von Bedeutung sein können. Eine Auskunft darf
+nur verweigert werden, soweit ihr wesentliche öffentliche Interessen,
+insbesondere die innere oder äussere Sicherheit des Bundes oder der
+Kantone entgegenstehen, oder die Auskunft die angegangene Behörde
+in der Durchführung ihrer Aufgabe wesentlich beeinträchtigen würde.
+Das Post-, Telefon- und Telegrafengeheimnis ist zu wahren.
 
-45
+46
 
 Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
@@ -960,13 +977,13 @@ Bundes entscheidet der Bundesrat, Anstände über die Auskunftspflicht
 von Behörden der Kantone, Bezirke, Kreise und Gemeinden, sofern
 die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das
 Bundesgericht (Art. 110 ff. des Bundesrechtspflegegesetzes vom
-16. Dez. 194346).
+16. Dez. 194347).
 4 Die
 
 mit öffentlich-rechtlichen Aufgaben betrauten Organisationen
 sind im Rahmen dieser Aufgaben gleich den Behörden zur Auskunft
 verpflichtet; Absatz 3 findet sinngemässe Anwendung.
-Art. 36a47
+Art. 36a48
 
 IIa. Datenbearbeitung
 
@@ -992,9 +1009,9 @@ zugänglich gemacht werden. Diese Amtshilfe ist kostenlos.
 
 tungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören
 sowie vor Diebstahl zu schützen.
-46
-
 47
+
+48
 
 16
 
@@ -1045,7 +1062,8 @@ Erfüllung einer Pflicht zur Anzeige strafbarer Handlungen;
 b.
 
 gegenüber Organen der Rechtspflege und der Verwaltung, die
-vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement48 im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
+vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement49 im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten
+Behörden ermächtigt worden sind.
 
 Art. 38
 B. Verfahren
@@ -1063,11 +1081,13 @@ Fälligkeit der Steuer (Art. 16) unaufgefordert die vorgeschriebene
 Abrechnung mit den Belegen einzureichen und gleichzeitig die Steuer
 zu entrichten oder die an ihre Stelle tretende Meldung (Art. 19 und 20)
 zu erstatten.
-3 Die Steuer auf Erträgen von Genossenschaftsanteilen wird durch die
+3 …50
 
-Eidgenössische Steuerverwaltung veranlagt und bezogen; die Verordnung regelt das Verfahren.
 Art. 39
 2. Auskunftspflicht
+
+49
+50
 
 1 Der Steuerpflichtige hat der Eidgenössischen Steuerverwaltung über
 
@@ -1075,22 +1095,21 @@ alle Tatsachen, die für die Steuerpflicht oder für die Steuerbemessung
 von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere:
 a.
 
-48
-
 Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und genau auszufüllen;
 
+b.
+
+seine Geschäftsbücher ordnungsgemäss zu führen und sie, die
+Belege und andere Urkunden auf Verlangen beizubringen.
+
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Aufgehoben durch Ziff. II 4 des BG vom 23. März 2007 (Unternehmenssteuerreformgesetz II), mit Wirkung seit 1. Jan. 2009 (AS 2008 2893 2902; BBl 2005 4733).
 
 17
 
 642.21
 
 Steuern
-
-b.
-
-seine Geschäftsbücher ordnungsgemäss zu führen und sie, die
-Belege und andere Urkunden auf Verlangen beizubringen.
 
 2 Die Bestreitung der Pflicht, die Verrechnungssteuer zu entrichten
 
@@ -1099,7 +1118,7 @@ von der Auskunftspflicht.
 3 Wird
 
 die Auskunftspflicht bestritten, so trifft die Eidgenössische
-Steuerverwaltung eine Verfügung.49
+Steuerverwaltung eine Verfügung.51
 
 Art. 40
 3. Überprüfung
@@ -1121,15 +1140,15 @@ Steuerverwaltung einen Entscheid.
 5 Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank
 
 oder Sparkasse im Sinne des Bankengesetzes vom 8. November
-193450, bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die
+193452, bei der Schweizerischen Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen ausschliesslich für die
 Durchführung der Verrechnungssteuer verwendet werden. Das Bankgeheimnis ist zu wahren.
 Art. 41
 4. Entscheide der
 Eidgenössischen
 Steuerverwaltung
 
-49
-50
+51
+52
 
 18
 
@@ -1158,7 +1177,7 @@ Verrechnungssteuer – BG
 642.21
 
 Art. 42
-5. Einsprache51
+5. Einsprache53
 
 1 Verfügungen und Entscheide der Eidgenössischen Steuerverwaltung
 
@@ -1178,8 +1197,8 @@ der Entscheid dem Gesetz nicht entspricht.
 5 Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittel-
 
 belehrung zu enthalten.
-Art. 42a52
-Art. 4353
+Art. 42a54
+Art. 4355
 Art. 44
 6. Kosten
 
@@ -1203,10 +1222,10 @@ Eingabe in einem Konkurs.
 sie bestritten, so unterbleibt ihre endgültige Kollokation, bis ein
 rechtskräftiger Steuerentscheid vorliegt.
 
-51
-52
-
 53
+54
+
+55
 
 Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
@@ -1224,14 +1243,14 @@ Steuern
 
 Art. 46
 b. Übergang der
-Rückgriffsansprüche54
+Rückgriffsansprüche56
 
 1 Fällt der Steuerpflichtige in Konkurs oder wird in einer gegen ihn
 
 gerichteten Betreibung das Pfändungsbegehren gestellt, bevor er seiner Pflicht zur Steuerüberwälzung nachgekommen ist, so gehen die
 ihm zustehenden Rückgriffsansprüche bis zur Höhe der noch nicht
 bezahlten Steuer auf den Bund über.
-2 ...55
+2 …57
 
 Art. 47
 c. Sicherstellung
@@ -1259,22 +1278,22 @@ ist oder wiederholt in Verzug war.
 2 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstel-
 
 lung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund
-von Absatz 1 Buchstabe a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs56; die Einsprache
-gegen den Arrestbefehl ist ausgeschlossen.57
+von Absatz 1 Buchstabe a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs58; die Einsprache
+gegen den Arrestbefehl ist ausgeschlossen.59
 3 Gegen Sicherstellungsverfügungen der Eidgenössischen Steuerver-
 
 waltung kann beim Bundesverwaltungsgericht Beschwerde geführt
-werden.58
+werden.60
 4 Beschwerden
 
-gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.59
+gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.61
 
-54
-55
 56
 57
 58
 59
+60
+61
 
 20
 
@@ -1295,7 +1314,7 @@ Verrechnungssteuer – BG
 
 642.21
 
-5 ...60
+5 …62
 
 Art. 48
 II. Steuerrückerstattung
@@ -1306,7 +1325,8 @@ Antragstellers
 
 1 Wer Rückerstattung der Verrechnungssteuer verlangt, hat der zu-
 
-ständigen Behörde über alle Tatsachen, die für den Rückerstattungsanspruch von Bedeutung sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere:
+ständigen Behörde über alle Tatsachen, die für den Rückerstattungsanspruch von Bedeutung sein können, nach bestem Wissen und
+Gewissen Auskunft zu erteilen; er hat insbesondere:
 a.
 
 die Antragsformulare und Fragebogen vollständig und genau
@@ -1315,7 +1335,8 @@ auszufüllen;
 b.
 
 auf Verlangen Steuerabzugsbescheinigungen (Art. 14 Abs. 2)
-zu beschaffen und Geschäftsbücher, Belege und andere Urkunden beizubringen.
+zu beschaffen und Geschäftsbücher, Belege und andere
+Urkunden beizubringen.
 
 2 Kommt der Antragsteller seinen Auskunftspflichten nicht nach und
 
@@ -1352,7 +1373,7 @@ Absatz 5 findet Anwendung.
 3 Die kantonalen Behörden können im Übrigen von den ihnen als Ver-
 
 anlagungsbehörde eingeräumten Befugnissen Gebrauch machen.
-60
+62
 
 Eingefügt durch Anhang Ziff. 28 des BG vom 4. Okt. 1991 (AS 1992 288;
 BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes
@@ -1374,7 +1395,9 @@ oder nur teilweise, und lässt sich der Anstand nicht auf andere Weise
 erledigen, so trifft sie einen Entscheid.
 2 Die nicht auf einem Entscheid nach Absatz 1 beruhende Rückerstat-
 
-tung steht unter dem Vorbehalt einer späteren Nachprüfung des Anspruchs; nach Ablauf von drei Jahren seit Gewährung der Rückerstattung ist die Nachprüfung nur noch in Verbindung mit einem Strafverfahren zulässig.
+tung steht unter dem Vorbehalt einer späteren Nachprüfung des
+Anspruchs; nach Ablauf von drei Jahren seit Gewährung der Rückerstattung ist die Nachprüfung nur noch in Verbindung mit einem
+Strafverfahren zulässig.
 3 Ergibt die Nachprüfung, dass die Rückerstattung zu Unrecht gewährt
 
 worden ist, und verweigern der Antragsteller, seine Erben oder die
@@ -1433,8 +1456,10 @@ Rekurskommission
 1 Gegen den Einspracheentscheid des kantonalen Verrechnungssteuer-
 
 amtes kann innert 30 Tagen nach der Eröffnung bei der kantonalen
-Rekurskommission schriftlich Beschwerde erhoben werden; die Beschwerde hat einen bestimmten Antrag zu enthalten und die zu seiner
-Begründung dienenden Tatsachen anzugeben. Vorbehalten bleibt Artikel 55.
+Rekurskommission schriftlich Beschwerde erhoben werden; die
+Beschwerde hat einen bestimmten Antrag zu enthalten und die zu
+seiner Begründung dienenden Tatsachen anzugeben. Vorbehalten
+bleibt Artikel 55.
 2 Die Rekurskommission trifft die erforderlichen Untersuchungsmass-
 
 nahmen; die Artikel 48–50 finden sinngemässe Anwendung.
@@ -1460,19 +1485,21 @@ d. Ergänzendes
 kantonales Recht
 
 Der Kanton kann in seinen Vollzugsvorschriften bestimmen, dass sich
-das Einspracheverfahren und das Verfahren vor der kantonalen Rekurskommission nach den für die Anfechtung und Überprüfung der
+das Einspracheverfahren und das Verfahren vor der kantonalen
+Rekurskommission nach den für die Anfechtung und Überprüfung der
 Steuerveranlagung massgebenden kantonalen Verfahrensvorschriften
 (einschliesslich der Fristen) richtet, wenn der Entscheid über den
 Rückerstattungsanspruch mit einer Veranlagungsverfügung verbunden
 worden ist.
-Art. 5661
+Art. 5663
 
 e. Beschwerde
 an das Bundesgericht
 
-61
+63
 
-Der Entscheid der kantonalen Rekurskommission kann durch Beschwerde beim Bundesgericht angefochten werden.
+Der Entscheid der kantonalen Rekurskommission kann durch
+Beschwerde beim Bundesgericht angefochten werden.
 
 Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
@@ -1497,12 +1524,13 @@ erstatteten Verrechnungssteuern.
 
 der Kantone; sie kann dabei in alle massgebenden Unterlagen der
 Kantone, Bezirke, Kreise und Gemeinden Einsicht nehmen, im Einzelfalle weitere Untersuchungsmassnahmen anordnen oder von den
-Untersuchungsbefugnissen eines Verrechnungssteueramtes selber Gebrauch machen.
-3 Ergibt die Überprüfung, dass die vom Verrechnungssteueramt ge-
+Untersuchungsbefugnissen eines Verrechnungssteueramtes selber
+Gebrauch machen.
+3 Ergibt
 
-währte Rückerstattung zu Unrecht erfolgt ist, so ordnet die Eidgenössische Steuerverwaltung vorsorglich eine entsprechende Kürzung des
-Betrages an, den der Kanton mit einer der nächsten Abrechnungen
-beansprucht.
+die Überprüfung, dass die vom Verrechnungssteueramt
+gewährte Rückerstattung zu Unrecht erfolgt ist, so ordnet die Eidgenössische Steuerverwaltung vorsorglich eine entsprechende Kürzung des Betrages an, den der Kanton mit einer der nächsten Abrechnungen beansprucht.
+
 4 Nach Ablauf von drei Jahren seit Ende des Kalenderjahres, in dem
 
 der Entscheid des Verrechnungssteueramtes über die Rückerstattung
@@ -1519,7 +1547,8 @@ deren Rückleistung verlangen; der Rückleistungsanspruch des Kantons erlischt, 
 vorsorglichen Kürzung durch Entscheid geltend gemacht wird.
 2 Gegen den Entscheid über die Rückleistungspflicht kann der Betrof-
 
-fene innert 30 Tagen seit der Eröffnung bei der kantonalen Rekurskommission Beschwerde erheben; die Artikel 54 und 56 finden Anwendung.
+fene innert 30 Tagen seit der Eröffnung bei der kantonalen Rekurskommission Beschwerde erheben; die Artikel 54 und 56 finden
+Anwendung.
 3 Stellt der Beschwerdeentscheid fest, dass keine Rückleistungspflicht
 
 besteht, so fällt die vorsorgliche Kürzung dahin; schützt er den Rückleistungsanspruch ganz oder zum Teil, so wird die Kürzung in diesem
@@ -1537,23 +1566,23 @@ sischen Steuerverwaltung die Rückleistung nicht geltend oder hat es
 sie in seinem rechtskräftig gewordenen Entscheid nicht in der vollen
 Höhe geltend gemacht, so wird die vorsorgliche Kürzung endgültig,
 sofern sie der Kanton nicht innert neun Monaten nach ihrer Eröffnung
-durch Klage beim Bundesgericht anficht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 200562).63
+durch Klage beim Bundesgericht anficht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 200564).65
 5 Der rechtskräftige Rückleistungsentscheid des kantonalen Verrech-
 
 nungssteueramtes oder der kantonalen Rekurskommission steht einem
-vollstreckbaren Gerichtsurteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes64 gleich.
+vollstreckbaren Gerichtsurteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes66 gleich.
 Art. 59
 D. Revision und
 Erläuterung von
-Entscheiden65
+Entscheiden67
 
 1 Auf
 
 die Revision und die Erläuterung von Entscheiden der Eidgenössischen Steuerverwaltung und der kantonalen Behörden werden
-die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196866 sinngemäss angewandt.67
+die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom 20. Dezember 196868 sinngemäss angewandt.69
 
-2 ...68
-3 ...69
+2 …70
+3 …71
 
 Art. 60
 E. Berichtigung
@@ -1562,11 +1591,12 @@ Abrechnungen
 
 1 Rechnungsfehler und Schreibversehen in der Abrechnung der Kanto-
 
-ne gemäss Artikel 57 können innert drei Jahren seit der Rechnungsstellung berichtigt werden.70
-2 Lässt sich der Anstand nicht erledigen, so trifft die zuständige Behörde einen Entscheid, der mit Einsprache und Beschwerde angefochten werden kann.
+ne gemäss Artikel 57 können innert drei Jahren seit der Rechnungsstellung berichtigt werden.72
+2 Lässt
 
-62
-63
+sich der Anstand nicht erledigen, so trifft die zuständige
+Behörde einen Entscheid, der mit Einsprache und Beschwerde angefochten werden kann.
+
 64
 65
 66
@@ -1574,6 +1604,8 @@ ne gemäss Artikel 57 können innert drei Jahren seit der Rechnungsstellung beri
 68
 69
 70
+71
+72
 
 SR 173.110
 Fassung gemäss Anhang Ziff. 60 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -1598,7 +1630,7 @@ Fassung gemäss Art. 52 des BG vom 27. Juni 1973 über die Stempelabgaben, in Kr
 Steuern
 
 Vierter Abschnitt: Strafbestimmungen
-Art. 6171
+Art. 6173
 A. Widerhandlungen
 I. Hinterziehung
 
@@ -1618,14 +1650,15 @@ c.
 eine ungerechtfertigte Rückerstattung der Verrechnungssteuer
 oder einen andern unrechtmässigen Steuervorteil erwirkt,
 
-wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 197472 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Steuer oder
+wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 197474 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Steuer oder
 des unrechtmässigen Vorteils bestraft.
 Art. 62
 II. Steuergefährdung
 
-1 Wer die gesetzmässige Durchführung der Verrechnungssteuer ge-
+1 Wer
 
-fährdet, indem er vorsätzlich oder fahrlässig:
+die gesetzmässige Durchführung der Verrechnungssteuer
+gefährdet, indem er vorsätzlich oder fahrlässig:
 a.
 
 im Steuererhebungsverfahren der Pflicht zur Anmeldung als
@@ -1635,7 +1668,8 @@ nachkommt;
 
 b.
 
-als Steuerpflichtiger oder an seiner Stelle eine unrichtige Abzugsbescheinigung aushändigt (Art. 14 Abs. 2);
+als Steuerpflichtiger oder an seiner Stelle eine unrichtige
+Abzugsbescheinigung aushändigt (Art. 14 Abs. 2);
 
 c.
 
@@ -1644,13 +1678,13 @@ einem Affidavit (Art. 11), in einem Antrag auf Rückerstattung
 der Steuer, in einem Gesuch um Steuererlass oder -befreiung
 unwahre Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt;
 
-d.73 als Steuerpflichtiger, Antragsteller oder auskunftspflichtiger
+d.75 als Steuerpflichtiger, Antragsteller oder auskunftspflichtiger
 Dritter unrichtige Auskünfte erteilt;
 e.
 
-71
-72
 73
+74
+75
 
 26
 
@@ -1674,11 +1708,11 @@ die ordnungsgemässe Durchführung einer Buchprüfung oder
 andern amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
 
 wird, sofern nicht eine der Strafbestimmungen der Artikel 14–16 des
-Verwaltungsstrafrechtsgesetzes vom 22. März 197474 zutrifft, mit
-Busse bis zu 20 000 Franken bestraft.75
+Verwaltungsstrafrechtsgesetzes vom 22. März 197476 zutrifft, mit
+Busse bis zu 20 000 Franken bestraft.77
 2 Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe g bleibt
 
-die Strafverfolgung nach Artikel 285 des Strafgesetzbuches76 vorbehalten.
+die Strafverfolgung nach Artikel 285 des Strafgesetzbuches78 vorbehalten.
 Art. 63
 III. Verletzung
 der Überwälzungsvorschrift
@@ -1688,10 +1722,11 @@ Wer vorsätzlich oder fahrlässig die Überwälzung der Verrechnungssteuer unter
 
 IV. Ordnungswidrigkeiten
 
-1 Wer eine Bedingung, an welche eine besondere Bewilligung ge-
+1 Wer
 
 Art. 64
-knüpft wurde, nicht einhält,
+eine Bedingung, an welche eine besondere Bewilligung
+geknüpft wurde, nicht einhält,
 wer einer Vorschrift dieses Gesetzes, einer Ausführungsverordnung
 oder einer auf Grund solcher Vorschriften erlassenen allgemeinen
 Weisung oder unter Hinweis auf die Strafdrohung dieses Artikels an
@@ -1699,12 +1734,12 @@ ihn gerichteten Einzelverfügung zuwiderhandelt,
 wird mit Busse bis zu 5000 Franken bestraft.
 2 Strafbar ist auch die fahrlässige Begehung.
 
-Art. 65–6677
+Art. 65–6679
 
-74
-75
 76
 77
+78
+79
 
 SR 313.0
 Fassung des letzten Satzes gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit
@@ -1725,12 +1760,14 @@ Verwaltungsstrafrecht;
 Besonderheiten
 für Widerhandlungen im
 kantonalen
-Verfahren78
+Verfahren80
 
-1 Das Verwaltungsstrafrechtsgesetz vom 22. März 197479 findet An-
+1 Das
 
-wendung; verfolgende und urteilende Verwaltungsbehörde im Sinne
-jenes Gesetzes ist die Eidgenössische Steuerverwaltung.80
+Verwaltungsstrafrechtsgesetz vom 22. März 197481 findet
+Anwendung; verfolgende und urteilende Verwaltungsbehörde im
+Sinne jenes Gesetzes ist die Eidgenössische Steuerverwaltung.82
+
 2 Wird die Widerhandlung im Verfahren vor einer kantonalen Behörde
 
 begangen, so ist diese zur Anzeige an die Eidgenössische Steuerverwaltung verpflichtet.
@@ -1748,9 +1785,9 @@ bisherigen
 Rechts
 I. Stempelgesetz
 
-Das Bundesgesetz vom 4. Oktober 191781 über die Stempelabgaben
+Das Bundesgesetz vom 4. Oktober 191783 über die Stempelabgaben
 wird wie folgt geändert:
-...
+…
 II
 
 II. Bundesgesetz
@@ -1758,24 +1795,24 @@ II. Bundesgesetz
 und Abänderung
 der Stempelgesetzgebung
 
-Das Bundesgesetz vom 24. Juni 193782 über Ergänzung und Abänderung der eidgenössischen Stempelgesetzgebung wird wie folgt geändert:
-...
+Das Bundesgesetz vom 24. Juni 193784 über Ergänzung und Abänderung der eidgenössischen Stempelgesetzgebung wird wie folgt geändert:
+…
 III
 
 III. Schuldbetreibungs- und
 Konkursgesetz
 
-78
-79
 80
 81
 82
 83
+84
+85
 
 28
 
-Das Schuldbetreibungs- und Konkursgesetz83 wird wie folgt geändert:
-...
+Das Schuldbetreibungs- und Konkursgesetz85 wird wie folgt geändert:
+…
 
 Fassung gemäss Ziff. 10 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 SR 313.0
@@ -1798,21 +1835,21 @@ I. Für Ausländer
 öffentlich-rechtlichen Körperschaft vor dem 10. Oktober 1921 mit
 dem Versprechen ausgegeben worden sind, dass die Zinsen ohne
 jeden Steuerabzug ausbezahlt werden, haben Anspruch auf Rückerstattung der von diesen Zinsen abgezogenen Verrechnungssteuer.
-2 ...84
+2 …86
 
-Art. 7085
-II. ...
+Art. 7087
+II. …
 
-Art. 70a86
+Art. 70a88
 III. Übergangsbestimmung zur
 Änderung vom
 10. Oktober
-199787
+199789
 
 Die Artikel 4a, 12 Absatz 1bis und 16 Absatz 2 sind auch auf Tatbestände anwendbar, welche vor Inkrafttreten dieser Bestimmungen
 eingetreten sind, es sei denn, die Steuerforderung sei verjährt oder
 bereits rechtskräftig festgesetzt.
-Art. 70b88
+Art. 70b90
 
 IV. Übergangsbestimmung zur
 Änderung vom
@@ -1838,15 +1875,12 @@ Bestimmungen der Bundesgesetzgebung treten ausser Kraft.
 Abgabeforderungen, Tatsachen und Rechtsverhältnisse, die vor dem
 Inkrafttreten dieses Gesetzes entstanden oder eingetreten sind, auch
 nach diesem Zeitpunkt anwendbar.
-3 Ist die Abgabe auf Coupons ausländischer Wertpapiere durch einma-
 
-lige Pauschalzahlung entrichtet worden, so wird für Coupons, die nach
-
-84
-85
 86
 87
 88
+89
+90
 
 Aufgehoben durch Anhang Ziff. II 8 des Kollektivanlagengesetzes vom 23. Juni 2006,
 mit Wirkung seit 1. Jan. 2007 (SR 951.31).
@@ -1864,9 +1898,12 @@ der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältn
 
 Steuern
 
+3 Ist die Abgabe auf Coupons ausländischer Wertpapiere durch einma-
+
+lige Pauschalzahlung entrichtet worden, so wird für Coupons, die nach
 dem Inkrafttreten dieses Gesetzes fällig werden, kein anteilmässiger
 Betrag zurückerstattet.
-4 Die Coupons im Sinne des Bundesgesetzes vom 25. Juni 192189
+4 Die Coupons im Sinne des Bundesgesetzes vom 25. Juni 192191
 betreffend die Stempelabgabe auf Coupons und die ihnen durch die
 eidgenössische Stempelgesetzgebung gleichgestellten Urkunden dürfen von den Kantonen nicht mit Stempelabgaben oder Registrierungsgebühren belegt werden.
 
@@ -1879,21 +1916,22 @@ Rechts
 
 a.
 
-der Bundesratsbeschluss vom 1. September 194390 über die
+der Bundesratsbeschluss vom 1. September 194392 über die
 Verrechnungssteuer;
 
 b.
 
-der Bundesratsbeschluss vom 13. Februar 194591 über die Sicherung der Steueransprüche bei Versicherungen;
+der Bundesratsbeschluss vom 13. Februar 194593 über die
+Sicherung der Steueransprüche bei Versicherungen;
 
 c.
 
-die Artikel 34–40 und 48 des Bundesbeschlusses vom 22. Dezember 193892 über die Durchführung der Übergangsordnung
+die Artikel 34–40 und 48 des Bundesbeschlusses vom 22. Dezember 193894 über die Durchführung der Übergangsordnung
 des Finanzhaushaltes.
 
 2 Die Artikel 35–40 und 48 des Bundesbeschlusses vom 22. Dezember
 
-193893 über die Durchführung der Übergangsordnung des Finanzhaushaltes bleiben anwendbar auf alle während ihrer Gültigkeitsdauer eingetretenen Tatsachen.
+193895 über die Durchführung der Übergangsordnung des Finanzhaushaltes bleiben anwendbar auf alle während ihrer Gültigkeitsdauer eingetretenen Tatsachen.
 Art. 73
 E. Vollzug
 
@@ -1903,18 +1941,12 @@ vorschriften.
 2 Kann ein Kanton die Vollzugsvorschriften nicht rechtzeitig erlassen,
 
 so trifft der Bundesrat vorläufig die erforderlichen Massnahmen.
-Art. 74
-F. Inkrafttreten
 
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Januar 196794
-
-89
-90
 91
 92
 93
 94
+95
 
 30
 
@@ -1927,4 +1959,26 @@ Datum des Inkrafttretens: 1. Januar 196794
 1954 1314 Art. 2]
 [BS 6 38 40; AS 1949 II 1801 Art. 1 Bst. A, 1950 II 1463 Art. 2 ad Art. 1,
 1954 1314 Art. 2]
+
+Verrechnungssteuer – BG
+
+642.21
+
+Art. 74
+F. Inkrafttreten
+
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
+Gesetzes.
+Datum des Inkrafttretens: 1. Januar 196796
+
+96
+
 BRB vom 28. Jan. 1966 (AS 1966 400)
+
+31
+
+642.21
+
+32
+
+Steuern
