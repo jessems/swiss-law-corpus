@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "270.1"
 title: "Zivilprozessordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18706/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4362"
 format: "pdf"
 ---
@@ -70,11 +70,16 @@ anordnen.
 3 Er würdigt, sofern keine gesetzlichen Vorschriften entgegenstehen, die
 Beweise frei.
 Art. 6
+
 5. Rechtsanwendung
+
 1 Der Richter wendet von Amtes wegen das Recht an.
-2 Das ausländische Recht wird gemäss den Bestimmungen des
+2
+
+Das ausländische Recht wird gemäss den Bestimmungen des
 Bundesgesetzes über das Internationale Privatrecht festgestellt.
 3 ...
+
 Art. 7
 6. Anspruch auf rechtliches Gehör
 1 Der Richter darf kein Urteil fällen, noch eine Verfügung treffen, ohne
@@ -231,14 +236,15 @@ Gerichtspräsidenten durch die Gerichtsschreiberei.
 Bestimmungen.
 3 Der Gerichtspräsident kann jedoch ausnahmsweise die Zustellung durch
 den Weibel oder nötigenfalls durch den Landjäger anordnen.
-
 Art. 20
 2. Zustellung durch die Post
-1 Die Zustellung durch die Post erfolgt im Allgemeinen durch
+Die Zustellung durch die Post erfolgt im Allgemeinen durch
 eingeschriebenen Brief mit Empfangsbescheinigung des Empfängers.
 2
 Die Empfangsbescheinigung wird dem beim Richter verbleibenden
 Doppel beigeheftet.
+1
+
 5
 
 Zivilprozessordnung
@@ -260,10 +266,9 @@ A. Zuständigkeit
 stattfinden soll.
 2 Der Weibel des Kantonsgerichts ist zuständig für die Zustellungen in
 Fällen, die vor diese Behörde gebracht wurden.
-
 Art. 22
 B. Form
-1 Die Zustellung erfolgt durch Aushändigung eines Exemplars des
+Die Zustellung erfolgt durch Aushändigung eines Exemplars des
 Schriftstückes an die Person, an welche es adressiert ist.
 2 Wenn der Adressat nicht erreichbar ist, kann das Schriftstück einer
 erwachsenen Person seines Haushaltes mit der Verpflichtung zur Abgabe
@@ -274,6 +279,8 @@ muss das Schriftstück in verschlossenem Brief abgegeben werden.
 Verzug der Person, für die es bestimmt ist; verlängert sich deren
 Abwesenheit, so setzt jener unverzüglich den Gerichtspräsidenten davon in
 Kenntnis.
+1
+
 Art. 23
 C. Zustellungsbescheinigung
 Der Weibel vermerkt die Zustellung auf jedem Exemplar des
@@ -447,19 +454,17 @@ Art. 40
 nächstfolgenden Werktag.
 2 ...
 Art. 40a VIbis. Stillstand
-1 Gesetzliche und richterliche Fristen stehen still :
-a) vom Gründonnerstag bis und mit dem Sonntag nach Ostern ;
-b) vom 15. Juli bis und mit dem 15. August ;
-c) vom 24. Dezember bis und mit dem 5. Januar.
+1 Gesetzliche und richterliche Fristen stehen still:
+a) vom siebenten Tag vor Ostern bis und mit dem siebenten Tag nach
+Ostern;
+b) vom 15. Juli bis und mit dem 15. August;
+c) vom 18. Dezember bis und mit dem 2. Januar.
 2 Diese Vorschrift gilt nicht in Fällen vorsorglicher Massnahmen und im
 summarischen Verfahren.
 Art. 41
-
 VII. Gerichtsferien
-
 1 Die Gerichtsferien sind im Gesetz über die Gerichtsorganisation geregelt.
 2 Während der Gerichtsferien tagen die Gerichte nur in dringlichen Fällen
-
 und in den Fällen nach Artikel 40a Abs. 2. Die übrigen Prozesshandlungen
 können vorgenommen werden.
 3 ...
@@ -600,11 +605,17 @@ auch über die andere befinden, wenn die beiden Klagen sich ausschliessen.
 Folge, so wird die ganze Prozesssache, wie sie ist, zur Beurteilung an den
 zuständigen Richter überwiesen; die Kosten bleiben vorbehalten.
 Art. 57
+
 II. Örtliche Zuständigkeit
+
 1 Die örtliche Zuständigkeit wird durch die Bundesgesetzgebung und die
+
 internationalen Übereinkommen festgelegt.
+
 2 Besteht kein besonderer Gerichtsstand, so ist die Klage gegen den Staat
+
 beim Richter der Hauptstadt anzubringen.
+
 13
 
 Zivilprozessordnung
@@ -641,12 +652,12 @@ dem sie sich befindet.
 die Kosten.
 Art. 77
 3. Rekurs
-1
 Gegen den Entscheid eines unteren Gerichts über die
 Unzuständigkeitseinrede kann Berufung eingelegt werden.
 2 Die Unzuständigkeit kann in einem Rekurs gegen ein Endurteil nicht
 mehr geltend gemacht werden, mit Ausnahme des in Artikel 75 Abs. 3
 vorgesehenen Falles.
+1
 
 14
 
@@ -663,8 +674,11 @@ ist, auf dem ganzen Gebiete des Kantons seines Amtes walten.
 2 Die Richter des Kantons sind verpflichtet, sich gegenseitig Hilfe zu
 leisten.
 Art. 79
+
 II. Begehren schweizerischer und ausländischer Gerichte
+
 1 Die Begehren um Rechtshilfe seitens schweizerischer Gerichte sind an
+
 den Präsidenten des Bezirksgerichts zu richten, in dessen Sprengel die vom
 Begehren betroffene Person ihren Wohnsitz hat.
 2 Die Begehren um Rechtshilfe von Seiten ausländischer Gerichte sind an
@@ -716,10 +730,12 @@ II. Parteiwechsel
 Stelle.
 2 Der Prozess bleibt solange eingestellt, als die Erben die Erbschaft
 ausschlagen können; dringliche Fälle bleiben vorbehalten.
-
 Art. 85
+
 2. Durch Rechtsgeschäft unter Lebenden
+
 1 Folgt ein Dritter durch Rechtsgeschäft unter Lebenden im Verlaufe des
+
 Prozesses in die Rechte und Pflichten der einen Partei nach, so muss die
 andere den Parteiwechsel nur annehmen, wenn eine durch den angerufenen
 Richter als genügend erachtete Sicherheit geleistet wird, um durch sie den
@@ -777,9 +793,12 @@ hängige Prozess zu Gunsten der einen entschieden werde, kann sich dieser
 in jedem Stadium des Rechtsstreites anschliessen.
 Art. 92
 2. Form der Intervention
-1 Die Intervention wird in der Verhandlung zu Protokoll erklärt oder
+Die Intervention wird in der Verhandlung zu Protokoll erklärt oder
 erfolgt durch Einreichung einer Rechtsschrift beim Richter, der für deren
 Zustellung an beide Parteien sorgt.
+
+1
+
 17
 
 Zivilprozessordnung
@@ -814,17 +833,24 @@ unabhängig.
 welcher er beigetreten ist.
 Art. 95
 5. Prozessführung durch den Intervenienten
-1 Der Intervenient kann sich von der Partei, der er beigetreten ist,
+Der Intervenient kann sich von der Partei, der er beigetreten ist,
 ermächtigen lassen, den Prozess in seinem eigenen Namen zu übernehmen.
 2 Die Gegenpartei muss jedoch dem Parteiwechsel nur zustimmen, wenn
 eine vom angerufenen Richter als genügend erachtete Sicherheit für den
 Vollzug des Urteils in Haupt- und Nebensachen geleistet wird.
+1
+
 Art. 96
+
 II. Intervention im öffentlichen Interesse
+
 1 In Rechtsstreitigkeiten von öffentlichem Interesse kann der Staat durch
+
 die Staatsanwaltschaft eingreifen.
-2 Die Intervention der Staatsanwaltschaft erfolgt in den für die
+Die Intervention der Staatsanwaltschaft erfolgt in den für die
 Nebenintervention vorgesehenen Formen.
+
+2
 
 18
 
@@ -844,7 +870,7 @@ IV. KAPITEL
 Streitverkündung
 Art. 97
 I. Im Allgemeinen
-1 Glaubt eine Partei, im Falle des Unterliegens eine Klage auf
+Glaubt eine Partei, im Falle des Unterliegens eine Klage auf
 Gewährleistung oder auf Schadenersatz gegen einen Dritten zu haben, oder
 befürchtet sie, gegenüber einem Dritten für den Prozessausgang haften zu
 müssen, so kann sie ihm den Streit verkünden.
@@ -852,15 +878,22 @@ müssen, so kann sie ihm den Streit verkünden.
 Dritten den Streit verkünden und so fort.
 3 Der Denunziant muss kein rechtliches Interesse an der Streitverkündung
 geltend machen.
+1
+
 Art. 98
+
 II. Verfahren
+
 1 Die Streitverkündung kann in jedem Zeitpunkt des Verfahrens erfolgen.
 2 Sie wird dem Dritten auf Ansuchen des Denunzianten durch den Richter
+
 mitgeteilt und von ihm der Gegenpartei zur Kenntnis gebracht.
+
 3 In der Streitverkündung sind die Gründe anzugeben.
+
 Art. 99
 III. Beteiligung des Dritten
-1 Der Denunziat kann am Prozess dadurch teilnehmen, dass er dem
+Der Denunziat kann am Prozess dadurch teilnehmen, dass er dem
 Denunzianten als Intervenient beisteht oder ihm jegliche Angriffs- oder
 Verteidigungsmittel liefert.
 2 Der Denunziat kann mit Einwilligung des Denunzianten dessen Stelle im
@@ -868,6 +901,7 @@ Prozess einnehmen; die Gegenpartei ist jedoch nur dann gehalten den
 Parteiwechsel anzunehmen, wenn eine durch den angerufenen Richter als
 genügend erachtete Sicherheit für den Vollzug des Urteils in Haupt- und
 Nebensachen geleistet wird.
+1
 
 19
 
@@ -902,8 +936,12 @@ eine Vollmacht einreichen.
 3 Wird dieser Verpflichtung nicht nachgekommen, so erklärt der Richter
 die ohne Vollmacht vorgenommenen Prozesshandlungen als nichtig und
 verurteilt den Anwalt zu den Kosten.
-Art. 103 2. Umfang der Vollmacht
+Art. 103
+
+2. Umfang der Vollmacht
+
 1 Die Vollmacht ermächtigt den Vertreter zu allen Handlungen, welche die
+
 Erledigung des Prozesses auf dem Rechtswege oder durch Vollzug des
 Urteils bezwecken.
 2 Er kann ohne ausdrückliche Vollmacht weder einen Vergleich oder
@@ -921,10 +959,16 @@ Art. 105 4. Widerruf oder Niederlegung
 Gegenpartei davon in Kenntnis.
 2 Der Vertreter, der seine Vollmacht niederlegt, benachrichtigt seinen
 Klienten, den Richter und die Gegenpartei.
-Art. 106 III. Persönliches Erscheinen
+Art. 106
+
+III. Persönliches Erscheinen
+
 1 Die Parteien haben in den Prozessen, die den Personenstand betreffen,
+
 und jedesmal, wenn es der Richter anordnet, persönlich zu erscheinen.
+
 2 Ist indessen eine Partei aus wichtigen Gründen verhindert, oder ist deren
+
 Erscheinen nicht unerlässlich, so kann der Richter vom persönlichen
 Erscheinen für eine oder mehrere Verhandlungen dispensieren.
 IV. TITEL
@@ -1010,12 +1054,14 @@ missbräuchlich oder wird ihr nahezu das zugesprochen, was die
 Gegenpartei ihr im Hinblick auf einen Vergleich angeboten hatte, so kann
 sie zu den Gesamtkosten oder zu einem Teil derselben verurteilt werden.
 Art. 112 2. Streitgenossen, Intervenient
-1 Werden Streitgenossen zu den Kosten verurteilt, so tragen sie in der
+Werden Streitgenossen zu den Kosten verurteilt, so tragen sie in der
 Regel die Kosten solidarisch ; der Richter kann sie jedoch zu gleichen
 Teilen oder entsprechend ihrem Interesse am Rechtsstreit verteilen.
 2 Der Richter entscheidet, ob Intervenienten zu den Kosten der
 Gegenpartei verurteilt werden können oder ob sie von dieser Kostenersatz
 erhalten können.
+1
+
 Art. 113 II. Kostenentscheid, Rechtsmittel
 1 Bestimmt das Gesetz nichts anderes, so wird über die Parteikosten im
 Endurteil befunden.
@@ -1043,8 +1089,12 @@ Honorar und Auslagen.
 2 Einzelheiten ordnet der Gebührentarif.
 III. KAPITEL
 Sicherheiten
-Art. 117 I. Pflicht zur Sicherheitsleistung
+Art. 117
+
+I. Pflicht zur Sicherheitsleistung
+
 1 Der Kläger ist auf Begehren der Gegenpartei hin verpflichtet, ihr für die
+
 voraussichtlichen Prozesskosten Sicherheit zu leisten:
 a) wenn er in der Schweiz keinen Wohnsitz hat oder ihn während des
 Prozesses ins Ausland verlegt;
@@ -1058,14 +1108,23 @@ vorgesehenen Klagen erhebt.
 so wird die geleistete Sicherheit nur frei, wenn er hier Eigentümer von
 Grundstücken ist, die hinreichend Gewähr bieten.
 3 Internationale Übereinkünfte bleiben vorbehalten.
-Art. 118 II. Art der Sicherheiten
+Art. 118
+
+II. Art der Sicherheiten
+
 1 Die Sicherheit wird durch Hinterlegung von Geld oder durch Bürgschaft
+
 geleistet.
+
 2 Der Richter kann eine andere Sicherheitsleistungsart bestimmen.
+
 Art. 119 III. Begehren
-1 Das Begehren auf Sicherstellung ist kurz begründet und mit
+Das Begehren auf Sicherstellung ist kurz begründet und mit
 Beweisurkunden versehen schriftlich vor jeglicher Einlassung auf die
 Klage an das Gericht zu richten, ausser in den Fällen, in welchen die
+
+1
+
 24
 
 Zivilprozessordnung
@@ -1075,8 +1134,12 @@ Zivilprozessordnung
 Tatsache, die das Begehren rechtfertigt, erst im Verlaufe des Verfahrens
 bekannt geworden ist.
 2 Der Gerichtspräsident setzt dem Kläger eine Frist zur Stellungnahme.
-Art. 120 IV. Entscheid
+Art. 120
+
+IV. Entscheid
+
 1 Bestreitet der Kläger seine Pflicht zur Sicherheitsleistung nicht, so setzt
+
 der Gerichtspräsident deren Höhe fest und eröffnet seine Verfügung den
 Parteien schriftlich.
 2 Wird die Verpflichtung bestritten, so entscheidet das Gericht und
@@ -1084,18 +1147,25 @@ bestimmt, wenn es die Verpflichtung bejaht, die Höhe der zu leistenden
 Sicherheit.
 3 In beiden Fällen entscheidet der Richter in summarischem Verfahren; die
 Parteien können ihre Gründe mündlich vorbringen.
-Art. 121 V. Frist zur Sicherheitsleistung
+Art. 121
+
+V. Frist zur Sicherheitsleistung
+
 1 Der Richter setzt eine Frist zur Sicherheitsleistung.
 2 Erfolgt sie nicht innerhalb der bestimmten Frist, die verlängert werden
+
 kann, so wird auf die Klage nicht eingetreten und der Kläger zu den
 Gerichts- und Parteikosten verurteilt.
+
 Art. 122 VI. Erhöhung der Sicherheit
-1 Erweist sich im Verlaufe des Verfahrens die Sicherheitsleistung als
+Erweist sich im Verlaufe des Verfahrens die Sicherheitsleistung als
 ungenügend, so kann das Gericht auf Ersuchen hin und unter den gleichen
 Bedingungen dem Kläger deren Erhöhung vorschreiben.
 2 Wird die erhöhte Sicherheit nicht geleistet, so wird der Prozess
 abgeschrieben; das Gericht befindet über die Prozess- und Parteikosten
 gemäss Artikel 290.
+1
+
 Art. 123 VII. Befreiung
 Es muss keine Sicherheit geleistet werden:
 a) in Prozesssachen, die den Personenstand betreffen;
@@ -1162,14 +1232,18 @@ nicht, im Rahmen des Artikels 131 Rechtsbegehren zu stellen.
 3 Die Rechtshängigkeit bewirkt nicht die Festlegung des Sachverhaltes auf
 
 den Zeitpunkt der Klageerhebung.
+Art. 127
 
-Art. 127 3. Klagerückzug
+3. Klagerückzug
+
 1 Der Kläger kann bis zur Einreichung der Klageantwort beim Richter,
+
 oder, wenn die Antwort unterblieb, bis zur Stellungnahme des Beklagten
 zur Verhandlung seine Klage zurückziehen; später kann er dies nur noch
 mit Zustimmung des Beklagten tun.
 2 Bei Klagerückzug fällt die Rechtshängigkeit mit rückwirkender Kraft
 dahin und die Gerichts- und Parteikosten gehen zu Lasten des Klägers.
+
 Art. 128 4. Rückwirkung der Rechtshängigkeit
 Hat der Kläger seine Klage infolge eines Formmangels zurückgezogen,
 oder wurde diese infolge sachlicher Unzuständigkeit des Richters als
@@ -1182,8 +1256,12 @@ Wenn die Klage zwischen den gleichen Parteien und um den gleichen
 Streitgegenstand bereits bei einem ausländischen Richter hängig ist,
 gelangen der Artikel 9 des Bundesgesetzes über das Internationale
 Privatrecht und die internationalen Übereinkommen zur Anwendung.
-Art. 130 II. Vorbringen der Angriffs- und Verteidigungsmittel
+Art. 130
+
+II. Vorbringen der Angriffs- und Verteidigungsmittel
+
 1 Die Parteien bringen bei Strafe der Verwirkung alle ihre Angriffs- und
+
 Verteidigungsmittel auf einmal vor; vorbehalten bleiben die
 Bestimmungen der Artikel 162, 166, 173, 301 Abs. 4.
 2 Die Tatsachenbehauptungen und die Beweismittel können noch ergänzt
@@ -1261,8 +1339,12 @@ Art. 136 V. Feststellungsklage
 Das Bestehen oder Nichtbestehen eines Rechtsverhältnisses kann
 Gegenstand einer Klage sein, wenn der Kläger ein schutzwürdiges
 Interesse an einer sofortigen Feststellung hat.
-Art. 137 VI. Prozessvoraussetzungen
+Art. 137
+
+VI. Prozessvoraussetzungen
+
 1 Der Richter erkennt in der Hauptsache über eine Klage oder Widerklage
+
 nur, wenn sie zulässig ist. Vorbehalten bleiben die Fälle, in denen die
 Unzulässigkeit durch Parteieinrede geltend gemacht werden muss.
 2 Die Prozessvoraussetzungen beziehen sich namentlich auf:
@@ -1373,7 +1455,10 @@ gestellt werden; in diesem Falle gibt die Vorladung den Streitgegenstand
 an.
 3 Die Parteien können auch von sich aus vor dem Friedensrichter
 erscheinen.
-Art. 146 C. Verhandlung
+Art. 146
+
+C. Verhandlung
+
 1 Das Versöhnungsverfahren ist mündlich.
 2 Die Parteianträge werden von Amtes wegen protokolliert.
 3 Der Gerichtsschreiber muss am Versöhnungsversuch nicht teilnehmen.
@@ -1406,18 +1491,20 @@ werden.
 3 Der im Protokoll eingetragene Vergleich hat die Wirkung eines
 vollstreckbaren Urteils.
 Art. 150 B. Misserfolg
-1 Kommt keine Einigung zustande, so vermerkt dies der Richter im
+Kommt keine Einigung zustande, so vermerkt dies der Richter im
 Protokoll.
 2 Der Protokolleintrag bildet den Weiterziehungsschein. Den Parteien wird
 eine Abschrift ausgehändigt.
 3 Die Kosten der Vorladung und der Verhandlung werden vom Kläger
 bezahlt und gelten als Parteikosten.
-Art. 151 C. Angebote
 1
+
+Art. 151 C. Angebote
 Keine Partei kann später der anderen die anlässlich des
 Versöhnungsversuches abgegebenen Erklärungen entgegenhalten.
 2 Die Partei jedoch, die Angebote aufrecht erhält und sie ins Protokoll
 aufnehmen lässt, kann sich später darauf berufen.
+1
 
 32
 
@@ -1504,18 +1591,11 @@ Kläger steht es frei, die Klageschrift zurückzuziehen, oder ihre Zustellung
 zu verlangen.
 1
 
-Art. 160
-
-D. Zustellung der Klageschrift
-
+Art. 160 D. Zustellung der Klageschrift
 1 Der Präsident lässt die Klageschrift dem Beklagten zustellen und setzt
-
 ihm eine Frist zur Klagebeantwortung.
-Erfolgt ein Begehren auf Sicherheitsleistung, so wird die Frist zur
+2 Erfolgt ein Begehren auf Sicherheitsleistung, so wird die Frist zur
 Klagebeantwortung hinfällig. Der Präsident setzt eine neue Frist an, wenn
-
-2
-
 34
 
 Zivilprozessordnung
@@ -1550,8 +1630,12 @@ Der Gerichtspräsident kann von Amtes wegen oder auf ein während der
 Antwortfrist eingereichtes Gesuch des Beklagten hin anordnen, dass die
 Klageantwort auf Einwendungen gegen die Zulässigkeit der Klage
 beschränkt wird.
-Art. 163 C. Zustellung
+Art. 163
+
+C. Zustellung
+
 1 Die Klageantwort wird dem Kläger zugestellt. Artikel 159 Abs. 2 ist
+
 sinngemäss anwendbar.
 2 Hat der Beklagte eine Widerklage erhoben, so prüft sie der
 Gerichtspräsident gemäss Artikel 159 Abs. 2 und 3 und setzt dem
@@ -1619,12 +1703,14 @@ ergänzen.
 5 In jedem Falle sucht er mit den Parteien den Streit gütlich beizulegen; er
 kann nacheinander mit jeder Partei in Abwesenheit der andern verhandeln.
 Art. 168 B. Abwesenheit
-1 Erscheint eine Partei nicht zur Vorverhandlung, so bespricht der
+Erscheint eine Partei nicht zur Vorverhandlung, so bespricht der
 Gerichtspräsident die Streitsache mit der anwesenden Partei und trifft die
 Vorkehrungen für die Hauptverhandlung auf Grund des Ergebnisses der
 Vorverhandlung.
 2 Erscheint keine Partei, so kann er je nach den Umständen sie nochmals
 vorladen oder unverzüglich die Hauptverhandlung festsetzen.
+1
+
 Art. 169
 
 III. Hauptverhandlung
@@ -1682,13 +1768,16 @@ vorbereitet, so geht er gemäss Artikel 167 vor.
 4 Hat keine Vorverhandlung stattgefunden, so prüft der Präsident mit den
 Parteien die Möglichkeit einer gütlichen Erledigung des Streitfalles (Art.
 167 Abs. 5).
-
 Art. 173 B. Beschränkung der Verhandlungen
 Auch wenn der Präsident nicht so entschieden hat, kann das Gericht
 verfügen, dass die Verhandlungen vorerst nur über eine oder mehrere
 Fragen geführt werden, deren Lösung den Rechtsstreit beenden könnte.
-Art. 174 C. Streitigkeiten der Instruktion
+Art. 174
+
+C. Streitigkeiten der Instruktion
+
 1 Mit Ausnahme der Fragen bezüglich der Zulässigkeit der Klage oder der
+
 Widerklage wird über die Streitfragen der Instruktion im summarischen
 Verfahren verhandelt.
 2 Die Parteien können sich kurz äussern.
@@ -1715,13 +1804,20 @@ der Verhandlungen sind.
 statt.
 1
 
-Art. 176 E. Parteivorträge
+Art. 176
+
+E. Parteivorträge
+
 1 Nach Abschluss des Beweisverfahrens hört das Gericht die Parteivorträge
+
 an.
+
 2 Jede Partei kann das Wort zweimal ergreifen.
 3 Die Parteien können auf ihre Parteivorträge verzichten.
 4 Der Präsident kann deren Dauer beschränken.
-5 Die Parteien können dem Gericht eine schriftliche Zusammenfassung
+5
+
+Die Parteien können dem Gericht eine schriftliche Zusammenfassung
 ihrer Argumente übergeben.
 Art. 177 F. Urteil
 Das Urteil wird sofort, oder, wenn dies nicht möglich ist, innert 30 Tagen
@@ -1764,8 +1860,12 @@ c) wenn der Richter weiss, dass die abwesende Partei oder ihr Vertreter
 aus ernsthaften Gründen, wie Krankheit, Tod eines nahen Verwandten,
 Militärdienst, Ausübung eines politischen Amtes, am Erscheinen
 verhindert ist.
-Art. 186 B. Abwesenheit des Klägers
+Art. 186
+
+B. Abwesenheit des Klägers
+
 1 Erscheint der Kläger zur ersten Verhandlung nicht, so kann der Beklagte
+
 die Abschreibung des Prozesses unter Kostenfolge zu Lasten des Klägers
 verlangen.
 2 In den zehn Tagen nach der Zustellung der Verfügung auf Abschreibung
@@ -1773,8 +1873,12 @@ des Streitfalles kann der Kläger wieder eingesetzt werden, sofern er
 beweist, dass er oder sein Vertreter ohne ihr Verschulden am Erscheinen
 verhindert waren. Das Gericht entscheidet in summarischem Verfahren
 und ohne Verhandlungen.
-Art. 187 C. Instruktion
+Art. 187
+
+C. Instruktion
+
 1 Findet die Verhandlung statt, so bleiben die Rechtsbegehren, Vorbringen,
+
 Bestreitungen, Beweisanträge und die anderen Rechtsbehelfe, die bis dahin
 von der fehlenden Partei vorgebracht wurden, weiterhin bestehen.
 2 Der Beweis über Tatsachen, die von der anwesenden Partei behauptet
@@ -1801,14 +1905,21 @@ Art. 189 E. Zustellung des Protokolls an die säumige Partei
 abwesenden Partei zustellen.
 2 Eine Zustellung erfolgt nicht, wenn sie gemäss Artikel 29 durch
 Veröffentlichung zu geschehen hat.
-Art. 190 F. Fortsetzung der Verhandlung
+Art. 190
+
+F. Fortsetzung der Verhandlung
+
 1 Wird die Verhandlung nicht in einer Tagfahrt abgeschlossen, so kann die
+
 abwesende Partei zur folgenden Sitzung erscheinen.
-2 Sie kann verlangen, dass bei dieser Verhandlung Beweise in ihrer
+Sie kann verlangen, dass bei dieser Verhandlung Beweise in ihrer
 Gegenwart erneut abgenommen werden, wenn sie oder ihr Vertreter innert
 zehn Tagen seit Zustellung der Protokollabschrift ein diesbezügliches
 Gesuch beim Gerichtspräsidenten einreicht und die entsprechenden
 Gerichts- und Parteikosten bezahlt.
+
+2
+
 Art. 191 2. Nichterscheinen beider Parteien
 1 Fehlen bei einer Verhandlung beide Parteien, so setzt ihnen der
 Gerichtspräsident eine Frist, um sich schriftlich auszusprechen.
@@ -1849,7 +1960,6 @@ II. Zu beweisende Tatsachen
 3 Er wird nur über bestrittene Tatsachen geführt, soweit nicht der
 Sachverhalt von Amtes wegen zu erforschen ist oder ein Fall nach Artikel
 187 Abs. 3 vorliegt.
-
 Art. 194
 
 2. Geständnis
@@ -1887,8 +1997,12 @@ Art. 197 B. Aussergerichtliches Geständnis
 Der Richter würdigt den Wert des aussergerichtlichen Geständnisses nach
 freiem Ermessen und entscheidet, inwieweit der Beweis dadurch unnötig
 wird.
-Art. 198 III. Beweismittel
+Art. 198
+
+III. Beweismittel
+
 1 Der Beweis wird erbracht durch:
+
 a) das Parteiverhör;
 b) die Zeugenaussage;
 c) die Urkunden;
@@ -1919,9 +2033,12 @@ Zivilprozessordnung
 
 das von ihrer Gegenpartei angemeldet wurde, selbst wenn sie es
 zurückgezogen hat.
+Art. 200
 
-Art. 200 2. Befugnisse des Richters
+2. Befugnisse des Richters
+
 1 Der Richter ist nicht an die Beweisanträge der Parteien gebunden. Er tritt
+
 auf Beweismittel nicht ein, die er nach Einsicht in die Akten und auf
 Grund seiner Kenntnis des Rechtsstreites ohne Bedenken für überflüssig
 hält, selbst wenn sie angerufen werden, um erhebliche Tatsachen zu
@@ -1929,12 +2046,8 @@ beweisen.
 2 Er kann auch von den Parteien nicht angebotene Beweismittel beiziehen,
 sofern nicht beide Parteien in Angelegenheiten, welche das öffentliche
 Interesse nicht berühren, sich formell dagegen aussprechen.
-Art. 201
-
-3. Streitigkeiten bezüglich der Beweismittel
-
+Art. 201 3. Streitigkeiten bezüglich der Beweismittel
 1 Über Streitigkeiten bezüglich der Zulässigkeit eines Beweismittels oder
-
 der Art der Beweisführung wird zu Beginn des Beweisverfahrens
 entschieden, oder, wenn der Einspruch später ordnungsgemäss erfolgt, im
 Zeitpunkt, da der Beweis angetreten wird.
@@ -1973,8 +2086,12 @@ ergeben und wägt mit das Verhalten der Parteien im Prozesse, wie das
 Nichtbefolgen einer persönlichen Vorladung, das Verweigern der
 Beantwortung richterlicher Fragen, das Ablegen eines Eides oder
 Handgelübdes und das Vorenthalten angeforderter Beweismittel.
-Art. 204 VII. Übersetzer
+Art. 204
+
+VII. Übersetzer
+
 1 Der Richter kann einen Übersetzer beiziehen, um die Erklärungen der
+
 Parteien, Zeugen und Experten, die in einer anderen als der Prozesssprache
 gehalten sind, übersetzen zu lassen.
 2 Der Gerichtspräsident kann anordnen, dass der Übersetzer, der nicht
@@ -1998,10 +2115,14 @@ Parteien Kenntnis haben können, so verhört er beide.
 Richter Erklärungen abgeben.
 3 Der Richter kann die Parteien selbst über Tatsachen befragen, welche erst
 die Einvernahme an den Tag bringt.
+Art. 206
 
-Art. 206 2. Verfahren
+2. Verfahren
+
 1 Vor dem Parteiverhör ermahnt der Richter die Parteien, die Wahrheit zu
+
 sagen und macht sie darauf aufmerksam, dass sie verpflichtet werden
+
 45
 
 Zivilprozessordnung
@@ -2015,8 +2136,12 @@ nachher nötigenfalls konfrontiert zu werden.
 3 Nach der Einvernahme durch den Präsidenten können die Richter durch
 seine Vermittlung Fragen stellen und die Parteien sich gegenseitig
 befragen lassen.
-Art. 207 3. Verhinderung am Erscheinen
+Art. 207
+
+3. Verhinderung am Erscheinen
+
 1 Ist eine Partei, die im Kanton Freiburg ihren Wohnsitz hat, infolge Alters,
+
 Krankheit oder aus andern ernsthaften Gründen am Erscheinen verhindert,
 so wird die Einvernahme durch den Präsidenten oder eine Delegation des
 Gerichts, unter Beizug des Gerichtsschreibers an ihrem Wohnorte
@@ -2024,8 +2149,12 @@ vorgenommen.
 2 Wohnt eine Partei fern vom Gerichtsort, so kann die Einvernahme auch
 auf dem Weg eines Rechtshilfegesuchs erfolgen, gemäss nachstehendem
 Artikel.
-Art. 208 4. Partei ausserhalb des Kantons
+Art. 208
+
+4. Partei ausserhalb des Kantons
+
 1 Hält sich die Partei nicht im Kanton auf, so kann der Richter nach seiner
+
 Wahl, ausser bei begründeter Verhinderung, ihr persönliches Erscheinen
 anordnen oder sie durch den Richter an ihrem Aufenthaltsorte
 einvernehmen lassen.
@@ -2034,8 +2163,12 @@ der die Tatsachen, über welche die Partei befragt werden soll, genau
 angibt; er unterbreitet diesen Fragebogen vorgängig den Parteien unter
 Ansetzung einer kurzen Frist, um nötigenfalls ergänzende Fragen zu
 beantragen.
-Art. 209 5. Einzuvernehmende Personen
+Art. 209
+
+5. Einzuvernehmende Personen
+
 1 Die Partei, die den Prozess durch einen gesetzlichen Vertreter führt, wird
+
 persönlich einvernommen, wenn sie urteilsfähig ist und wenn sie die
 Tatsache selbst festgestellt hat; sonst hört der Richter den Vertreter an.
 2 Ist die Partei eine juristische Person, so bezeichnet der Richter jenes
@@ -2096,7 +2229,6 @@ Zivilprozessordnung
 
 Eidesleistung angehalten werden; die für einen widerspenstigen Zeugen
 vorgesehenen Zwangsmassnahmen sind auf sie nicht anwendbar.
-
 Art. 213
 
 II. Zeugnispflicht
@@ -2104,8 +2236,12 @@ II. Zeugnispflicht
 Jede nicht am Rechtsstreit beteiligte Person ist verpflichtet,
 wahrheitsgemäss auf die Fragen, die ihr vor Gericht gestellt werden, zu
 antworten.
-Art. 214 2. Zeugnisverweigerung
+Art. 214
+
+2. Zeugnisverweigerung
+
 1 Das Zeugnis können verweigern:
+
 a) die Ehegatten oder die eingetragenen Partner der Parteien und ihre
 Verwandten und Verschwägerten in gerader Linie und in der
 Seitenlinie bis zum vierten Grad;
@@ -2151,14 +2287,21 @@ Appellationshof überprüft werde . In diesem Falle werden die Akten ohne
 Verzug diesem Gericht zugestellt, mit dem begründeten Entscheid und
 gegebenenfalls mit den Bemerkungen des Zeugen bezüglich der
 Zeugnispflicht. Der Rekurs hat aufschiebende Wirkung.
+Art. 216
 
-Art. 216 III. Vorladung
+III. Vorladung
+
 1 Die Vorladung gibt nötigenfalls summarisch die Tatsachen an, über die
+
 der Zeuge verhört wird; das Recht des Zeugen auf Entschädigung und die
 Folgen ungerechtfertigter Abwesenheit sind zu erwähnen.
 2 Das Erscheinen des Zeugen heilt die mangelhafte Vorladung.
-Art. 217 IV. Ausbleiben des Zeugen, Zeugnisverweigerung
+Art. 217
+
+IV. Ausbleiben des Zeugen, Zeugnisverweigerung
+
 1 Will sich ein Zeuge auf ein Zeugnisverweigerungsrecht berufen, so ist er
+
 trotzdem gehalten, der Vorladung Folge zu geben, sofern diese nicht
 ausdrücklich widerrufen wurde.
 2 Der im Kanton ansässige Zeuge, der ohne Entschuldigung nicht
@@ -2198,10 +2341,14 @@ Zeugnisverweigerungsrecht aufmerksam, verweist auf die Straffolgen des
 Artikels 307 des Schweizerischen Strafgesetzbuches bezüglich falsche
 Zeugenaussage, und erinnert ihn daran, dass er aufgefordert werden kann,
 seine Erklärungen mit einem Eid oder einem Handgelübde zu bekräftigen.
+Art. 219
 
-Art. 219 2. Zeugenverhör
+2. Zeugenverhör
+
 1 Der Gerichtspräsident nimmt die Zeugeneinvernahme selber vor.
-2 Die Parteien haben die Möglichkeit, bei ihm fünf Tage vor der
+2
+
+Die Parteien haben die Möglichkeit, bei ihm fünf Tage vor der
 Verhandlung einen Fragebogen einzureichen.
 3 Nach Beendigung der Einvernahme durch den Präsidenten können die
 Richter und die Parteien durch Vermittlung des Präsidenten ergänzende
@@ -2209,15 +2356,23 @@ Fragen stellen.
 4 Nach Abschluss des Verhörs fragt der Präsident den Zeugen, ob er
 Erklärungen über erhebliche Tatsachen abzugeben habe, über die er nicht
 befragt wurde.
-Art. 220 3. Wiederholung der Zeugenaussage und Konfrontation
+Art. 220
+
+3. Wiederholung der Zeugenaussage und Konfrontation
+
 1 Ein Zeuge kann von neuem über die gleichen Tatsachen einvernommen
+
 werden, wenn seine Aussagen nicht mit den Beweisen übereinstimmen, die
 anderweitig erbracht werden.
 2 Wenn die Erklärungen eines Zeugen im Widerspruch stehen mit
 denjenigen anderer Zeugen oder einer Partei, so kann der Zeuge mit ihnen
 konfrontiert werden.
-Art. 221 4. Einvernahme am Wohnort
+Art. 221
+
+4. Einvernahme am Wohnort
+
 1 Wenn ein im Kanton ansässiger Zeuge infolge Alter, Krankheit oder aus
+
 andern berechtigten Gründen am Erscheinen verhindert ist, so kann er an
 seinem Wohnort durch den Präsidenten oder eine Delegation des Gerichts,
 begleitet vom Gerichtsschreiber, oder, sofern unerlässlich, durch das
@@ -2245,8 +2400,12 @@ aufmerksam, und lässt ihm durch den Gerichtsschreiber das Protokoll über
 seine Aussagen nochmals vorlesen.
 3 Die Bestimmungen des Artikels 2l0 Abs. 4 und 6 sind auf den Eid oder
 das Handgelübde der Zeugen anwendbar.
-Art. 223 6. Entschädigung der Zeugen
+Art. 223
+
+6. Entschädigung der Zeugen
+
 1 Der Gerichtspräsident setzt die dem Zeugen geschuldete Entschädigung
+
 fest.
 2 Dieser hat Anspruch auf die Rückvergütung seiner Reisekosten.
 3 Wenn das Erscheinen vor Gericht für ihn einen Verdienstausfall
@@ -2267,7 +2426,6 @@ der die Tatsachen, über die der Zeuge befragt werden soll, genau angibt; er
 unterbreitet diesen Fragebogen vorgängig den Parteien, unter Ansetzung
 einer kurzen Frist, damit sie nötigenfalls ergänzende Fragen beantragen
 können.
-
 Art. 225 VII. Schriftliche Auskünfte
 Der Richter kann bei Behörden und ausnahmsweise bei Privatpersonen
 schriftliche Auskünfte einziehen; er eröffnet diese den Parteien und
@@ -2298,24 +2456,30 @@ aus einer amtlichen Bescheinigung hervorgeht, dass sie im
 Errichtungslande als solche betrachtet wird und durch die zuständigen
 Stellen nach den geltenden Gesetzen ausgestellt wurde.
 Art. 228 2. Privaturkunde
-1 Die Privaturkunde hat bis zum Beweis der Unrichtigkeit Beweiskraft
+Die Privaturkunde hat bis zum Beweis der Unrichtigkeit Beweiskraft
 gegen den Aussteller und seine Rechtsnachfolger bezüglich der Tatsachen,
 die sie feststellt.
 2 Die von einer Partei einem Dritten ausgehändigten unterzeichneten
 Schriftstücke bleiben dem Ermessen des Richters überlassen.
+1
+
 Art. 229 3. Andere Schriften
-1 Der Richter würdigt nach freiem Ermessen die Beweiskraft nicht
+Der Richter würdigt nach freiem Ermessen die Beweiskraft nicht
 unterzeichneter Schriftstücke.
 2 Bei Haushaltungsbüchern, Geschäftsbüchern, Buchhaltungsbelegen
 berücksichtigt er insbesondere die Art ihrer Führung und ihre Klarheit.
+1
+
 Art. 230 4. Ausfertigungen, Doppel, Auszüge, Photokopien
-1 Ausfertigungen, Auszüge, Doppel und Photokopien, die von einer
+Ausfertigungen, Auszüge, Doppel und Photokopien, die von einer
 Behörde, einem Beamten oder einer öffentlichen Urkundsperson als gleich
 lautend beglaubigt sind, oder deren Übereinstimmung mit der
 Originalurkunde von der Gegenpartei nicht bestritten wird, haben die
 gleiche Beweiskraft wie das Original.
 2 Bei Abweichungen gilt das Original, sofern dessen Echtheit nicht
 bestritten ist (Art. 237 ff).
+1
+
 52
 
 Zivilprozessordnung
@@ -2337,7 +2501,7 @@ gemacht, oder lehnt sie es ab, über deren Verbleib Auskunft zu geben, oder
 diesbezüglich einen Eid oder ein Handgelübde abzulegen, so würdigt der
 Richter dieses Verhalten gemäss Artikel 203.
 Art. 232 2. Drittpersonen
-1 Dritte sind verpflichtet, die in ihren Händen befindlichen Urkunden
+Dritte sind verpflichtet, die in ihren Händen befindlichen Urkunden
 vorzulegen.
 2 Sie sind dieser Verpflichtung enthoben, wenn die Urkunden sich auf
 Tatsachen beziehen, über die sie als Zeugen die Aussage verweigern
@@ -2350,6 +2514,8 @@ Verbleib als Zeuge einvernommen werden.
 4 Der Dritte, der sich ohne stichhaltigen Grund weigert, die in seinem
 Besitz befindliche Urkunde vorzulegen, kann mit den gegen den
 widerspenstigen Zeugen vorgesehenen Strafen belegt werden.
+1
+
 Art. 233
 
 3. Öffentliche Verwaltungen
@@ -2380,7 +2546,7 @@ Ausfertigungen, Auszüge, Abschriften oder Photokopien.
 2 Der Richter kann in jedem Stand des Prozesses die Vorlegung der
 Originalurkunde verlangen.
 Art. 235 2. Wahrung von Geschäftsgeheimnissen
-1 Die Einsichtnahme in die Originalschriftstücke erstreckt sich nur auf
+Die Einsichtnahme in die Originalschriftstücke erstreckt sich nur auf
 Tatsachen
 des
 Rechtsstreites
@@ -2392,8 +2558,14 @@ Geschäftsgeheimnisses desjenigen, der die Urkunde vorlegt.
 2 Zu diesem Zwecke kann der Richter, unbeschadet des Artikels 202 Abs.
 4, Teile, die nicht dem Beweise dienen, durch Versiegelung oder auf
 andere Weise dem Einblick des Richters und der Parteien entziehen.
-Art. 236 3. Einsichtnahme an Ort und Stelle oder durch Rechtshilfe
+1
+
+Art. 236
+
+3. Einsichtnahme an Ort und Stelle oder durch Rechtshilfe
+
 1 Der Präsident oder eine Delegation des Gerichtes können die Urkunden,
+
 deren Vorlegung vor Gericht infolge ihrer Beschaffenheit sehr schwierig
 wäre oder wenn sie berechtigte Interessen verletzen würde, an Ort und
 Stelle einsehen.
@@ -2433,12 +2605,8 @@ Urkunde oder eines öffentlichen Registers obliegt der Partei, gegen welche
 diese Urkunden oder Register geltend gemacht werden.
 2 Der Beweis der Echtheit einer Privaturkunde obliegt jenem, der sich auf
 sie beruft.
-Art. 239
-
-3. Strafrechtliche Verfolgung
-
+Art. 239 3. Strafrechtliche Verfolgung
 1 Ist die Nachahmung oder die Fälschung einer Urkunde Gegenstand einer
-
 strafrechtlichen Verfolgung, so kann der Richter den Prozess bis zu deren
 Beendigung einstellen.
 2 Der Zivilrichter ist nicht an den Entscheid des Strafrichters gebunden.
@@ -2454,9 +2622,12 @@ II. Verpflichtung zur Duldung des Augenscheins
 1 Jede Partei ist verpflichtet, in ihrem Besitze befindliche Sachen für den
 Augenschein vorzuweisen.
 2 Der Richter würdigt die Weigerung einer Partei gemäss Artikel 203.
+Art. 242
 
-Art. 242 2. Dritte
+2. Dritte
+
 1 Dritte sind verpflichtet, die Vornahme des Augenscheins von in ihrem
+
 Besitze befindlichen Sachen zu dulden, sofern sie nicht berechtigt sind,
 sich auf Grund der analog anwendbaren Bestimmungen über das
 Zeugnisverweigerungsrecht zu widersetzen.
@@ -2498,10 +2669,12 @@ wird sie wie eine Urkunde vorgewiesen.
 3 Der Richter kann die Wiederherstellung eines Ereignisses, künstliche
 Nachbildungen und Experimente anordnen.
 Art. 245 2. Teilnahme der Parteien, der Zeugen und Experten
-1 Sofern nicht die Wahrung von Geschäftsgeheimnissen entgegensteht,
+Sofern nicht die Wahrung von Geschäftsgeheimnissen entgegensteht,
 wohnen die Parteien dem Augenschein bei (Art. 202 Abs. 4).
 2 Das Gericht kann die Zeugen während des Augenscheins anhören.
 3 Es kann den Augenschein auch in Gegenwart des Experten vornehmen.
+1
+
 Art. 246
 
 3. Protokoll
@@ -2520,7 +2693,6 @@ Zivilprozessordnung
 
 Schlussfolgerungen sofort dem Gerichtsschreiber diktieren oder sein
 Gutachten dem Protokoll beifügen.
-
 Art. 247
 
 4. Augenschein durch den Experten
@@ -2559,7 +2731,6 @@ II. Experten
 Experten anvertraut.
 2 Der Richter kann zwei oder mehrere Experten beiziehen, wenn es die
 Bedeutung des Prozesses oder die Schwierigkeit der Aufgabe rechtfertigt.
-
 Art. 251 2. Ernennung
 Der Gerichtspräsident ernennt die Experten, wobei er so weit als möglich
 die Vorschläge der Parteien und ihre Einsprüche berücksichtigt; er kann
@@ -2595,8 +2766,12 @@ gemacht.
 Disziplinarstrafe von fünfzig bis fünfhundert Franken verurteilt werden.
 1
 
-Art. 255 6. Vereidigung des Experten
+Art. 255
+
+6. Vereidigung des Experten
+
 1 Der Gerichtspräsident kann die vorgängige Vereidigung eines Experten
+
 anordnen, der keinen Amtseid abgelegt hat; der Eid kann aus
 Gewissensgründen durch ein Handgelübde ersetzt werden.
 2 Der Präsident lässt den Experten gemäss nachstehender Formel den Eid
@@ -2622,12 +2797,20 @@ zu äussern und Abänderungen oder Zusätze zu beantragen.
 2 Der Experte beteiligt sich an der Prozessinstruktion, soweit es der
 Gerichtspräsident vorschreibt; er wird wie ein Zeuge und unter Androhung
 der gleichen Straffolgen zur Verhandlung geladen.
-Art. 257 2. Pflicht, die Expertise zu dulden
+Art. 257
+
+2. Pflicht, die Expertise zu dulden
+
 1 Die Pflicht der Parteien und Dritter, die Expertise zu dulden, fällt unter
+
 die Bestimmungen über den Augenschein (Art. 241 bis 243).
+
 2 Eine Partei ist verpflichtet, eine Leibesvisitation durch einen Experten zu
+
 dulden.
+
 3 Wenn der Experte zur Erfüllung seines Auftrags Räumlichkeiten betreten
+
 muss, zu denen ihm der Zutritt verweigert wird, so erstattet er dem
 Gerichtspräsidenten Bericht, der alsdann die gewaltsame Öffnung gemäss
 Artikel 243 anordnen kann.
@@ -2644,10 +2827,12 @@ verschiedene Berichte ab.
 so werden die Parteien von seiner Einreichung unterrichtet; sie können
 eine Abschrift verlangen.
 Art. 259 4. Ergänzung und neue Expertise
-1 Es steht den Parteien frei, den Experten um Erläuterungen und
+Es steht den Parteien frei, den Experten um Erläuterungen und
 Ergänzungen des Gutachtens zu ersuchen; zu diesem Zwecke ladet der
 Gerichtspräsident den Experten zur Verhandlung oder fordert ihn auf,
 einen ergänzenden Bericht einzureichen.
+
+1
 
 59
 
@@ -2666,7 +2851,7 @@ den Gerichtspräsidenten festzusetzendes Honorar.
 VII. KAPITEL
 Vorsorgliche Beweisführung
 Art. 261 I. Zulässigkeit
-1 Eine Partei kann zur vorsorglichen Beweisführung jederzeit eine
+Eine Partei kann zur vorsorglichen Beweisführung jederzeit eine
 Expertise verlangen über Tatsachen, die sie in einem schon hängigen oder
 allfälligen späteren Prozess anrufen will.
 2 Sie kann jederzeit eine andere vorsorgliche Beweisführung über
@@ -2674,6 +2859,8 @@ Tatsachen verlangen, die sie in einem schon hängigen oder allfälligen
 späteren Prozess anrufen will, um dadurch dem Verlust eines
 Beweismittels oder allzu grossen Schwierigkeiten in der Beweisführung
 zuvorzukommen.
+1
+
 Art. 262 II. Zuständigkeit
 1 Wird die vorsorgliche Beweisführung nach Eintritt der Rechtshängigkeit
 beantragt, so ist der Präsident der Gerichtsbehörde, die sich mit dem
@@ -2801,12 +2988,14 @@ eingeschriebenem Brief gegen Empfangsbestätigung zu. In allen
 Streitsachen, bei denen sie Anrecht auf Intervention hat (Art. 96), wird das
 Urteil auch der Staatsanwaltschaft mitgeteilt.
 Art. 272 4. Ausfertigungen
-1 Die Parteien und ihre Rechtsnachfolger können sich gegen Gebühr
+Die Parteien und ihre Rechtsnachfolger können sich gegen Gebühr
 Urteile ausfertigen lassen, die mit der Unterschrift des Präsidenten und des
 Gerichtsschreibers und Gerichtssiegel versehen sind.
 2 Dritten, die berechtigtes Interesse nachweisen, können mit ausdrücklicher
 Ermächtigung des Gerichtspräsidenten Urteilsabschriften oder Auszüge
 aus Urteilen ausgehändigt werden.
+1
+
 Art. 273
 
 IV. Wirkung des Urteils
@@ -2840,12 +3029,20 @@ haben; in diesen Fällen sind sie auf den Tag der Zustellung rückwirkend.
 3 Ebenso verhält es sich mit dem Urteil, das der Berufung an das
 Bundesgericht unterliegt, vorbehaltlich der Bestimmungen des
 Bundesgesetzes über die Organisation der Bundesrechtspflege.
-Art. 275 B. Wirkung der Gesuche um Revision oder Interpretation
+Art. 275
+
+B. Wirkung der Gesuche um Revision oder Interpretation
+
 1 Die Gesuche um Revision oder Interpretation heben die Rechtskraft eines
+
 Urteils nur auf, soweit es revidiert oder interpretiert wurde.
 2 Die Bestimmungen über den Aufschub des Vollzugs bleiben vorbehalten.
-Art. 276 3. Materielle Rechtskraft
+Art. 276
+
+3. Materielle Rechtskraft
+
 1 Das rechtskräftige Urteil schafft im Rahmen des Klagebegehrens Recht
+
 zwischen den Prozessparteien; Gestaltungsurteile wirken auch gegenüber
 Dritten.
 2 Die Rechtskraft erstreckt sich auf die Entscheidung über das Bestehen
@@ -2853,8 +3050,12 @@ oder Nichtbestehen der einredeweise geltend gemachten Gegenforderung
 bis zur Höhe des Betrages, mit dem verrechnet werden soll.
 II. KAPITEL
 Säumnisurteil
-Art. 277 I. Im Allgemeinen
+Art. 277
+
+I. Im Allgemeinen
+
 1 Bleibt eine Partei der Verhandlung fern, und ist die Sache spruchreif, so
+
 fällt das Gericht auf Antrag der erschienenen Partei auf Grund der
 bisherigen Parteivorbringen und Beweisergebnisse (Art. 187, 188) ein
 Säumnisurteil.
@@ -2870,7 +3071,6 @@ Zivilprozessordnung
 Alle Bestimmungen über das Urteil sind auf das Säumnisurteil
 anwendbar, soweit die nachstehenden Artikel nicht etwas anderes
 vorsehen.
-
 Art. 278
 ...
 
@@ -2943,13 +3143,14 @@ Art. 285 5. Rechtsmittel
 Gegen den von einem unteren Gericht gefällten Entscheid über die
 Wiedereinsetzung kann Berufung eingelegt werden.
 Art. 286 IV. Wirkungen des Säumnisurteils
-1 Gegen ein Säumnisurteil sind die gleichen Rechtsmittel zulässig wie
+Gegen ein Säumnisurteil sind die gleichen Rechtsmittel zulässig wie
 gegen ein kontradiktorisches Urteil.
 2 Die Frist für das Gesuch um Ausfertigung des Urteils beginnt erst nach
 Ablauf der Frist zur Einreichung des Wiedereinsetzungsbegehrens zu
 laufen ; sie wird durch Einreichung eines Wiedereinsetzungsbegehrens
 gehemmt bis zum Entscheid hierüber.
 3 ...
+1
 
 66
 
@@ -2966,10 +3167,16 @@ oder der Beklagte die Klage anerkennt, beendet den Prozess.
 Verhandlung oder durch eine Rechtsschrift an den Richter, der für ihre
 Zustellung sorgt.
 3 Der Streitabstand wird einem Urteil gleichgestellt.
-Art. 288 II. Vergleich
+Art. 288
+
+II. Vergleich
+
 1 Der vor dem Richter erklärte oder dem Richter zur Verurkundung im
+
 Protokoll eingereichte Vergleich der Parteien beendet den Rechtsstreit.
+
 2 In den gerichtlichen Vergleich können ausserhalb des Prozesses liegende
+
 Streitfragen zwischen den Parteien und einer Partei mit Dritten einbezogen
 werden, sofern es der Beschleunigung des Prozesses dient.
 3 Der gerichtliche Vergleich wird einem Urteil gleichgestellt.
@@ -2977,8 +3184,12 @@ Art. 289 III. Gegenstandslos gewordener Prozess
 Wird ein Prozess gegenstandslos oder fällt er mangels rechtlichen
 Interesses dahin, so erklärt der Richter nach Vernehmlassung der Parteien
 die Angelegenheit als erledigt.
-Art. 290 IV. Abschreibung und Kostenverteilung
+Art. 290
+
+IV. Abschreibung und Kostenverteilung
+
 1 Wird der Prozess aus einem in den vorstehenden Artikeln aufgeführten
+
 Grund beendet, so schreibt der Gerichtspräsident den Prozess ab.
 2 Nehmen die Parteien die Verteilung der Parteikosten nicht selbst vor, so
 entscheidet der Gerichtspräsident darüber im summarischen Verfahren,
@@ -3070,11 +3281,13 @@ Berufungskläger zugestellt.
 Die Anschlussberufung wird hinfällig, wenn die Berufung
 zurückgezogen oder als unzulässig erklärt wird.
 Art. 297 4. Antwort
-1 Innert dreissig Tagen nach Zustellung der Berufungsschrift kann der
+Innert dreissig Tagen nach Zustellung der Berufungsschrift kann der
 Berufungsbeklagte auch eine Antwort einreichen; der Artikel 294 ist
 sinngemäss anwendbar.
 2 Reicht der Berufungsbeklagte Anschlussberufung ein, so antwortet er in
 derselben Rechtsschrift auf die Anträge des Berufungsklägers.
+1
+
 69
 
 Zivilprozessordnung
@@ -3088,13 +3301,16 @@ seiner Antwort.
 4
 Ein weiterer Schriftenwechsel über die Berufung oder die
 Anschlussberufung findet nur ausnahmsweise statt.
-
 Art. 298 IV. Devolutiveffekt der Berufung
 Der Devolutiveffekt der Berufung ist auf den Teil des Urteils beschränkt,
 den der Berufungskläger oder der sich anschliessende Berufungsbeklagte
 anficht.
-Art. 299 V. Suspensiveffekt Vorläufiger Vollzug
+Art. 299
+
+V. Suspensiveffekt Vorläufiger Vollzug
+
 1 Solange sie nicht als unzulässig erklärt wurden, hemmen die Berufung
+
 oder die Anschlussberufung nach Massgabe der gestellten Anträge den
 Vollzug des Urteils, sofern nicht der Richter der ersten Instanz, ungeachtet
 der Berufung, nötigenfalls gegen Sicherstellung, dessen einstweiligen
@@ -3156,7 +3372,6 @@ entscheidet der Appellationshof ohne Verhandlung ; er kann die Parteien
 ausnahmsweise vorladen.
 Art. 301a Iter. Vorverhandlung – Versöhnungsversuch
 1 Erachtet der Präsident des Appellationshofes oder der Instruktionsrichter
-
 die Streitsache als durch den Schriftenwechsel nicht genügend vorbereitet,
 so lädt er die Parteien zu einer Vorverhandlung vor, um mit ihnen den
 Streitgegenstand frei zu besprechen.
@@ -3199,11 +3414,17 @@ wenn die Prozesssache genügend instruiert ist, oder wenn sie leicht vor den
 Berufungsrichtern abgeklärt werden kann, ohne das Berufungsverfahren
 bedeutend zu verlängern.
 Art. 306 2. Urteilseröffnung
-1 Das Urteil wird sofort nach den Verhandlungen oder, wenn dies
+Das Urteil wird sofort nach den Verhandlungen oder, wenn dies
 unmöglich ist, innert dreissig Tagen gefällt.
 2 Artikel 268 gilt für die Urteilseröffnung.
-Art. 307 3. Zustellung des begründeten Urteils
+1
+
+Art. 307
+
+3. Zustellung des begründeten Urteils
+
 1 Die Kantonsgerichtsschreiberei stellt den Parteien das begründete Urteil
+
 grundsätzlich innert sechzig Tagen seit der Ausfällung zu.
 
 72
@@ -3217,7 +3438,6 @@ Zivilprozessordnung
 Gerichtsschreiberei vermerkt dieses am Rande der Urschrift des
 vorinstanzlichen Urteils; gleich wird beim Rückzug der Berufung
 verfahren.
-
 Art. 308
 
 IX. Säumnis bei der Berufung
@@ -3230,11 +3450,16 @@ Parteikosten des Berufungsverfahrens verurteilt.
 Teilen.
 4 Der Berufungskläger kann die Wiedereinsetzung verlangen; der Artikel
 186 Abs. 2 ist sinngemäss anwendbar.
+Art. 309
 
-Art. 309 2. Säumnis der Berufungsbeklagten
+2. Säumnis der Berufungsbeklagten
+
 1 Bleibt der Berufungsbeklagte aus, so wird in seiner Abwesenheit über die
+
 Berufung verhandelt.
+
 2 Der Appellationshof trägt den im Urteil festgehaltenen Tatsachen und den
+
 durch den Berufungsbeklagten bei der Berufung vorgebrachten
 Verteidigungsmitteln Rechnung.
 3
@@ -3312,25 +3537,38 @@ b) den angerufenen Revisionsgrund und den Nachweis über die
 Einhaltung der Frist;
 c) die Anträge auf Abänderung des Urteils und Wiederherstellung in
 bezug sowohl auf die Hauptsache als auch auf die Kosten.
-Art. 326 B. Antwort
+Art. 326
+
+B. Antwort
+
 1 Der Gerichtspräsident lässt das Gesuch der Gegenpartei zustellen und
+
 setzt ihr eine Antwortfrist.
-2 Ein weiterer Schriftenwechsel findet nur ausnahmsweise statt; der
+Ein weiterer Schriftenwechsel findet nur ausnahmsweise statt; der
 Gerichtspräsident entscheidet endgültig.
+
+2
+
 Art. 327 4. Wirkungen des Gesuches
 Das Revisionsgesuch hemmt den Vollzug des Urteils nicht; das Gericht
 oder dessen Präsident kann jedoch, nötigenfalls gegen Sicherheitsleistung,
 den Vollzug aufschieben oder vorsorgliche Massnahmen anordnen.
 Art. 328 5. Instruktion und Urteil
-1 Das Revisionsgesuch wird wie jede andere Hauptklage instruiert und
+Das Revisionsgesuch wird wie jede andere Hauptklage instruiert und
 beurteilt.
 2 Tritt das Gericht auf das Revisionsgesuch ein, urteilt es von neuem; es
 entscheidet gleichzeitig über die Wiederherstellung in Bezug auf die
 Hauptsache wie auf die Kosten.
 3 Die Gerichtsschreiberei vermerkt das revidierte Urteil auf der Urschrift
 des früheren Urteils.
-Art. 329 6. Rekurs, neues Gesuch
+1
+
+Art. 329
+
+6. Rekurs, neues Gesuch
+
 1 Die vom Gesetze vorgesehenen Rechtsmittel können gegen das Urteil
+
 über das Revisionsgesuch ergriffen werden.
 
 75
@@ -3342,7 +3580,6 @@ Zivilprozessordnung
 2 Wurde ein Revisionsgesuch abgewiesen, so kann die unterliegende Partei
 
 ein zweites nur stellen, wenn sie es auf andere Gründe stützt.
-
 Art. 330
 
 II. Interpretation
@@ -3350,20 +3587,32 @@ II. Interpretation
 Die Interpretation eines Urteils erfolgt, wenn das Dispositiv unklar,
 unvollständig oder doppelsinnig ist, oder wenn Teile des Dispositivs sich
 selbst oder der Begründung widersprechen.
-Art. 331 2. Verfahren
+Art. 331
+
+2. Verfahren
+
 1 Das Gesuch um Interpretation wird bei dem Gericht eingereicht, das das
+
 Urteil gefällt hat, und zwar innert dreissig Tagen nach der Zustellung des
 Urteils.
 2 Es führt die Stellen an, deren Interpretation verlangt wird.
 Art. 332 3. Antwort und Wirkungen des Gesuches
 Die Artikel 326 und 327 sind sinngemäss auf die Antwort und die
 Wirkungen des Interpretationsgesuches anwendbar.
-Art. 333 4. Instruktion und Urteil
+Art. 333
+
+4. Instruktion und Urteil
+
 1 Das Gericht entscheidet auf Grund der Akten; ausnahmsweise kann es
+
 eine Verhandlung anordnen und die Parteien vorladen.
+
 2 Tritt das Gericht auf das Gesuch ein, so gibt es die Interpretation des
+
 Urteils bekannt, ohne dessen materiellen Inhalt abzuändern.
+
 3 Die Zustellung des interpretierten Urteils gilt als neue Zustellung des
+
 ursprünglichen Urteils und lässt die Rechtsmittelfristen dagegen erneut
 laufen.
 4 Die Gerichtsschreiberei vermerkt den Interpretationsentscheid auf der
@@ -3462,8 +3711,12 @@ betreffend die Voraussetzungen für die Anerkennung und die
 Vollstreckung ausländischer Urteile anwendbar.
 3 Wird das Exequatur erteilt, ist das ausländische Urteil wie ein Urteil der
 freiburgischen Gerichte vollstreckbar.
-Art. 347 2. Verfahren für das Exequatur
+Art. 347
+
+2. Verfahren für das Exequatur
+
 1 Die gemäss Artikel 346 Abs. 1 zuständige Behörde entscheidet aufgrund
+
 der Akten, ohne öffentliche Verhandlungen, nach Einholung der
 78
 
@@ -3482,11 +3735,8 @@ verlangt hat, Sicherungsmassnahmen erlangen; die Artikel 367 ff. ZPO
 sind ausserdem anwendbar.
 Art. 347a 3. Rechtsmittel
 1 Gegen die in Anwendung von Artikel 346 Abs. 1 gefällten Entscheide
-
 kann Berufung eingelegt werden.
-
 2 In den dem Übereinkommen von Lugano unterstellten Fällen sind die
-
 dort festgesetzten Beschwerdefristen anwendbar. Die Beschwerdefrist
 beträgt dreissig Tage, wenn die Partei, gegen die die Vollstreckung
 beantragt wird, in der Schweiz Wohnsitz hat, und sechzig Tage, wenn sie
@@ -3536,10 +3786,15 @@ lange zulässig, als die Vollstreckung noch nicht vollzogen ist.
 2 Der Richter schiebt den Vollzug nur auf, wenn ihm die Einsprache
 begründet erscheint und wenn der Einsprecher hinreichende Sicherheit
 leistet.
-Art. 351 B. Entscheid über die Einsprache
+Art. 351
+
+B. Entscheid über die Einsprache
+
 1 Schützt der Richter die Einsprache, so verweigert er die Vollstreckung.
 2 Weist er die Einsprache ab, so sorgt er für die Vollstreckung und setzt
+
 den Schadenersatz fest, auf welchen der Vollzugskläger Anrecht hat.
+
 Art. 352 III. Rechtsmittel
 In Vollzugssachen von Urteilen kann nur Berufung eingelegt werden,
 wenn Einsprache gegen den Vollzug erhoben wurde.
@@ -3581,7 +3836,7 @@ Wiederherstellung, so wendet der Richter die Bestimmungen über den
 Vollzug betreffend die Vornahme einer Handlung an.
 
 Art. 355 2. Urteile auf Tun
-1 Verpflichtet das Urteil zu einem Tun, so fordert der Richter auf
+Verpflichtet das Urteil zu einem Tun, so fordert der Richter auf
 Verlangen des Berechtigten die verurteilte Partei innert angemessener Frist
 zur Vornahme der Handlung auf.
 2 Kann die Handlung ihrer Natur nach nicht von einem Dritten
@@ -3601,6 +3856,8 @@ zu leisten. Der Richter weist nötigenfalls die Polizei an, dem Dritten ihre
 Unterstützung zu leihen.
 5 Die durch den Richter, gegebenenfalls nach einem Gutachten,
 festgesetzten Vollstreckungskosten fallen zu Lasten der verurteilten Partei.
+1
+
 Art. 356 3. Willenserklärung
 Ist eine Partei zur Abgabe einer Willenserklärung verurteilt, so ersetzt das
 Urteil die Erklärung. Ist sie von einer Bedingung oder einer Gegenleistung
@@ -3666,15 +3923,21 @@ Gefahr im Verzug, so gibt der Richter den Beteiligten die Möglichkeit,
 mündlich oder schriftlich innert einer kurzen Frist dazu Stellung zu
 nehmen.
 Art. 364 V. Instruktion
-1 Der Richter kann die Parteien vorladen oder ohne Verhandlungen
+Der Richter kann die Parteien vorladen oder ohne Verhandlungen
 entscheiden.
 2 Werden die Parteien vorgeladen, so erkennt der Richter trotz
 Nichterscheinens der einen oder beider Parteien; der Artikel 186 ist nicht
 anwendbar.
 3 Der Richter nimmt von Amtes wegen die nötigen Erhebungen vor, auch
 dann, wenn die Parteien nicht anwesend sind.
-Art. 365 VI. Entscheid
+1
+
+Art. 365
+
+VI. Entscheid
+
 1 Der Richter fällt seinen Entscheid ohne Verzug ; er stellt den Parteien den
+
 ausgefertigten Entscheid oder nur sein Dispositiv innert zehn Tagen zu.
 Der Artikel 269 gilt sinngemäss, wenn nur das Dispositiv eröffnet wurde ;
 die Fristen nach Artikel 269 Abs. 1 und 3 betragen jedoch zehn Tage.
@@ -3739,7 +4002,6 @@ Zivilprozessordnung
 worden sind, hinlängliche Sicherheiten, so kann der Richter, je nach den
 Umständen, von der Anordnung vorsorglicher Massnahmen absehen oder
 diese widerrufen.
-
 Art. 369
 
 II. Verfahren
@@ -3765,7 +4027,7 @@ Die Vorschriften über das summarische Verfahren sind, unter Vorbehalt
 der folgenden Bestimmungen, auf die vorsorglichen Massnahmen
 anwendbar.
 Art. 371 3. Begehren und Verhandlung
-1 Das Begehren um vorsorgliche Massnahmen ist schriftlich beim
+Das Begehren um vorsorgliche Massnahmen ist schriftlich beim
 zuständigen Richter einzureichen oder mündlich bei der Verhandlung
 vorzubringen.
 2 Der Gesuchsteller muss die Tatsachen glaubhaft machen, welche die
@@ -3774,6 +4036,8 @@ legt die in seinem Besitz befindlichen Schriftstücke vor und gibt
 gegebenenfalls seine anderen Beweise an.
 3 Das schriftliche Gesuch ist unverzüglich der Gegenpartei zuzustellen,
 und der Richter lädt die Parteien innert kürzester Frist vor.
+1
+
 85
 
 Zivilprozessordnung
@@ -3846,8 +4110,12 @@ zulässig.
 werden sie unter Aufsicht von dessen Präsidenten vollzogen.
 1
 
-Art. 380 V. Abänderung und Ende der vorsorglichen Massnahmen
+Art. 380
+
+V. Abänderung und Ende der vorsorglichen Massnahmen
+
 1 Der für die Anordnung vorsorglicher Massnahmen zuständige Richter
+
 kann diese von sich aus oder auf Ersuchen abändern, einschränken oder
 durch eine neue Verfügung ersetzen, wenn die Umstände sich geändert
 haben.
@@ -3856,11 +4124,13 @@ nachträglich als ungerechtfertigt erweist.
 3 Die vorsorglichen Massnahmen verlieren ihre Wirkung, sobald in der
 Hauptsache ein rechtskräftiges Urteil gefällt worden ist.
 Art. 381 VI. Schadenersatz
-1 Die Partei, gegen welche vorsorgliche Massnahmen oder dringliche
+Die Partei, gegen welche vorsorgliche Massnahmen oder dringliche
 Verfügungen vollzogen wurden, kann auf dem ordentlichen Prozesswege
 vom Gesuchsteller Ersatz für den dadurch erlittenen Schaden verlangen,
 wenn der Anspruch, für den sie bewilligt wurden, nicht zu Recht bestand
 oder nicht fällig war.
+
+1
 
 87
 
@@ -3873,9 +4143,9 @@ Zivilprozessordnung
 Bestellte Sicherheiten sind erst freizugeben, wenn feststeht, dass eine
 Schadenersatzklage nicht erhoben wird; bei Ungewissheit setzt der Richter
 eine Frist zur Klage.
-
 III. KAPITEL
 Beschleunigtes Verfahren
+
 Art. 382 I. Anwendungsfall
 1 Sofern die Gesetzgebung nichts anderes vorsieht, wird das beschleunigte
 Verfahren in den Fällen angewendet, in denen das Bundesrecht ein
@@ -3897,12 +4167,14 @@ Art. 385 IV. Vertagung der Verhandlung und Fristerstreckung
 Der Richter kann nur einmal die gleiche Verhandlung vertagen oder die
 gleiche Frist erstrecken.
 Art. 386 V. Einrede der Unzuständigkeit
-1 Über die Einrede der Unzuständigkeit entscheidet der Richter
+Über die Einrede der Unzuständigkeit entscheidet der Richter
 unverzüglich oder innert kurzer Frist.
 2 Bejaht er seine Zuständigkeit, so hat er sofort und ungeachtet eines
 allfälligen Rekurses vorzugehen.
 3 Die Frist zur Einreichung einer Berufung und der Berufungsantwort
 beträgt zehn Tage.
+1
+
 88
 
 Zivilprozessordnung
@@ -3957,8 +4229,12 @@ Zivilprozessordnung
 durch zweimalige Bekanntmachung im Amtsblatt und je nach Umständen
 in anderen Zeitungen.
 2 Der Hinterleger kann vom Richter einen Empfangsschein verlangen.
-Art. 412 III. Anfbewahrung
+Art. 412
+
+III. Anfbewahrung
+
 1 Handelt es sich um eine Geldsumme, so lässt sie der Richter auf einem
+
 dem Bundesgesetz über die Banken und Sparkassen unterstellten Institut
 hinterlegen, das seinen Sitz, eine Filiale oder eine Agentur im Kanton hat;
 er schreibt dem Berechtigten den vergüteten Zins gut.
@@ -3991,9 +4267,12 @@ Rückerstattungsklage gegen den Staat bleibt vorbehalten.
 2 Bei Zwangshinterlegung werden die Geldsumme oder die hinterlegten
 Sachen auf Anordnung des Richters, der die Hinterlegung verfügt hat, an
 die durch ihn bezeichnete Person herausgegeben.
+Art. 415
 
-Art. 415 2. Verkauf von hinterlegten Gegenständen
+2. Verkauf von hinterlegten Gegenständen
+
 1 Nimmt der Berechtigte nach Aufforderung mit eingeschriebenem Brief
+
 oder, wenn er unbekannten Aufenthaltes ist, nach zweimaliger Publikation
 im Amtsblatt und je nach den Umständen in anderen Zeitungen, die
 hinterlegten Gegenstände nicht innert einer zweckdienlichen Frist in
@@ -4014,9 +4293,12 @@ hinterlegt; Artikel 412 Abs. 1 ist anwendbar.
 
 nach Umständen gleichzeitig mit der in Artikel 411 vorgesehenen
 Mitteilung erfolgen.
+Art. 416
 
-Art. 416 3. Kosten
+3. Kosten
+
 1 Bei freiwilliger Hinterlegung trägt die Person, der die Geldsumme oder
+
 die hinterlegten Sachen ausgehändigt werden, die Kosten; bei
 Zwangshinterlegung entscheidet der Richter, der sie verfügt hat, über die
 Kostentragung.
@@ -4041,9 +4323,14 @@ I. Gemeinsame Bestimmungen
 In den vom Gesetz vorgesehenen Fällen schreitet der Friedensrichter von
 Amtes wegen oder auf Antrag zur Siegelung, Entsiegelung und
 Inventaraufnahme.
-Art. 419 2. Anwesenheit der Beteiligten; Zeugen
+Art. 419
+
+2. Anwesenheit der Beteiligten; Zeugen
+
 1 Der Richter fordert wenn möglich die Beteiligten oder ihre Vertreter auf,
+
 der Amtshandlung beizuwohnen.
+
 2 Bei Nichterscheinen zieht er einen oder mehrere Zeugen bei.
 
 91
@@ -4057,12 +4344,19 @@ Art. 420 3. Protokoll
 Inventaraufnahme.
 2 Das Protokoll wird vom Richter, Gerichtsschreiber und von den
 beigezogenen Personen unterzeichnet.
-Art. 421 4. Einsprache, Widerstand
+Art. 421
+
+4. Einsprache, Widerstand
+
 1 Der Richter nimmt die Siegelung und die Inventaraufnahme ungeachtet
+
 jeglicher Einsprache vor.
-2 Sind die Räumlichkeiten geschlossen oder stösst der Richter auf
+Sind die Räumlichkeiten geschlossen oder stösst der Richter auf
 Widerstand, so ergreift er von sich aus die notwendigen Massnahmen, um
 seines Amtes zu walten.
+
+2
+
 Art. 422 5. Delegation
 Wenn sich Vermögenswerte in einem anderen Amtsbezirk des Kantons
 Freiburg befinden, so beauftragt der Richter den Friedensrichter des Ortes;
@@ -4078,16 +4372,19 @@ solche Massnahme eignen; er lässt sie in Räume oder Behältnisse, die er
 versiegelt, einschliessen.
 2 Er verwahrt bis zur Entsiegelung die Schlüssel zu den versiegelten
 Schlössern; dies wird protokolliert.
-
 Art. 424 2. Ansprüche
-1 Der Richter würdigt vorläufig die Ansprüche und trägt seinen
+Der Richter würdigt vorläufig die Ansprüche und trägt seinen
 diesbezüglichen Entscheid ins Protokoll ein.
 2 Je nach den Umständen händigt er den Beteiligten die beanspruchten
 Sachen aus, nötigenfalls gegen Sicherheitsleistung.
+1
+
 Art. 425 3. Entsiegelung
-1 Der Richter entfernt sobald als möglich die Siegel, nachdem er ihre
+Der Richter entfernt sobald als möglich die Siegel, nachdem er ihre
 Unversehrtheit festgestellt hat. Über diese Amtshandlung wird Protokoll
 geführt.
+
+1
 
 92
 
@@ -4101,7 +4398,6 @@ Ist das Siegel gebrochen oder sind Anzeichen für dessen Umgehung
 vorhanden, so wird dies im Protokoll vermerkt und der Richter nimmt auf
 der Stelle die nötigen Erhebungen vor; die gemachten Feststellungen
 werden der zuständigen Behörde verzeigt.
-
 Art. 426
 
 III. Inventaraufnahme
@@ -4114,7 +4410,6 @@ stückweise verkauft werden können, sind gesamthaft unter einer Nummer
 aufzuführen.
 4 Ähnliche und gleichartige Gegenstände müssen soweit als möglich
 gruppiert aufgeführt werden.
-
 Art. 427
 
 2. In der Hand Dritter befindliche und beanspruchte
@@ -4123,7 +4418,6 @@ Gegenstände
 werden müssen, werden im Inventar aufgeführt.
 2 Gegenstände, die von Dritten beansprucht werden, werden eingeschätzt
 und ins Inventar aufgenommen; die Ansprache wird am Rande vermerkt.
-
 Art. 428 3. Grundstücke
 Grundstücke werden mit ihrer Grundbuchbezeichnung ins Inventar
 aufgenommen, mit Angabe der Fläche und gegebenenfalls der Ernten.
