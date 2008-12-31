@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "923.97.1.1"
 title: "RÈGLEMENT sur l'exercice de la pêche dans le lac de Morat en 2007, 2008 et 2009"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96251/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/96257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18986"
 format: "pdf"
 ---
 
-Adopté le 28.04.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 28.04.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 sur l'exercice de la pêche dans le lac de Morat en 2007, 2008 et 2009
@@ -18,8 +18,9 @@ sur l'exercice de la pêche dans le lac de Morat en 2007, 2008 et 2009
 923.97.1.1
 
 du 28 avril 2006
-vu la loi fédérale du 21 juin 1991 sur la pêcheA
-vu l'article 48 du concordat du 19 mai 2003 sur la pêche dans le lac de MoratB
+
+vu la loi fédérale du 21 juin 1991 sur la pêche{A}
+vu l'article 48 du concordat du 19 mai 2003 sur la pêche dans le lac de Morat{B}
 édicte les dispositions suivantes
 
 Chapitre I
@@ -180,25 +181,49 @@ Lignes : généralités
 Les lignes autres que la ligne traînante et la gambe sont munies chacune d'un seul appât comprenant des hameçons
 simples, doubles ou triples, munis au maximum de 9 branches au total.
 Art. 16
-Hameçons et appâts
+Hameçons et appâts 1
 1
+L'utilisation des poissons d'appât vivants pour la pêche de poissons carnassiers est permise uniquement aux pêcheurs
+professionnels et aux détenteurs d'une attestation de compétence.
+
+Conventions (pêche)
+
+923.97.1.1
+
+2
+
 L'usage de poissons d'appât vivants n'est autorisé que pour la pêche au moyen du fil ainsi que pour la pêche à la ligne
 flottante, plongeante et dormante pratiquée depuis une embarcation non mue volontairement. Il n'est autorisé qu'à l'intérieur
 d'une bande de zone riveraine de 300 mètres de large.
-
-Conventions (pêche)
-2
-
-Les poissons d'appât vivants ne peuvent être fixés à l'hameçon que par la bouche.
-
 3
 
-Il est interdit d'utiliser comme appâts :
-a. des poissons et des écrevisses appartenant à des espèces étrangères au lac de Morat;
-b. des poissons et des écrevisses partiellement ou entièrement protégés selon l'article 26;
-c. des oeufs de poissons et de batraciens.
+Les poissons d'appât vivants doivent être fixés à l'hameçon uniquement par la bouche.
 
-923.97.1.1
+4
+
+Il est interdit d'utiliser comme appâts :
+a.
+b.
+c.
+
+des poissons et des écrevisses appartenant à des espèces étrangères au lac de Morat ;
+des poissons et des écrevisses partiellement ou entièrement protégés selon l'article 26 ;
+des œufs de poissons et de batraciens.
+
+Art. 16a
+Hameçons munis d'un ardillon 1
+1
+L'utilisation d'hameçons munis d'un ardillon est interdite seuls les pêcheurs professionnels et les pêcheurs titulaires d'une
+attestation de compétence peuvent utiliser des hameçons munis d'ardillon pour :
+–
+–
+–
+–
+
+la pêche à la gambe ;
+la pêche à la ligne traînante ;
+la pêche à la ligne dormante ;
+la pêche au fil dormant, flottant et au torchon.
 
 Art. 17
 Gambe
@@ -229,10 +254,12 @@ Les pêcheurs à la traîne sont autorisés à avoir sur leur embarcation des li
 
 5
 
-Conformément à l'article 53, alinéa 2 de l'ordonnance fédérale du 8 novembre 1978 sur la navigation dans les eaux
-suissesA, les titulaires d'un permis de pêche C ont le droit de naviguer parallèlement à la rive dans la zone riveraine
-intérieure et avec une embarcation portant la signalisation prescrite, cela dans le cadre de la pratique de la pêche à la traîne
-uniquement. La vitesse maximale est limitée à 10 km/h.
+Conformément à l'article 53, alinéa 2 de l'ordonnance fédérale du 8 novembre 1978 sur la navigation dans les eaux suisses
+, les titulaires d'un permis de pêche C ont le droit de naviguer parallèlement à la rive dans la zone riveraine intérieure et
+avec une embarcation portant la signalisation prescrite, cela dans le cadre de la pratique de la pêche à la traîne uniquement.
+La vitesse maximale est limitée à 10 km/h.
+A
+
 Art. 19
 Autres lignes
 1
@@ -267,7 +294,11 @@ Art. 23
 Balance à écrevisses
 1
 Chaque titulaire d'un permis de pêche a le droit d'utiliser 10 balances à écrevisses.
+
+923.97.1.1
 2
+
+R.pêche dans le lac de Morat
 
 L'usage de la balance à écrevisses est soumis aux restrictions suivantes :
 a. son diamètre ne doit pas dépasser 30 centimètres;
@@ -282,10 +313,6 @@ qu'une nasse, tendu ou posé à moins de 20 mètres de profondeur dans la pério
 2
 
 En cas de mauvais temps prolongé, les gardes-pêche peuvent autoriser des dérogations à l'alinéa 1.
-
-923.97.1.1
-
-R.pêche dans le lac de Morat
 
 Art. 25
 Signalisation des engins de pêche
@@ -309,7 +336,7 @@ Chapitre III
 Mesures de protection des poissons et écrevisses
 
 Art. 26
-Longueurs minimales et périodes de protection
+Longueurs minimales et périodes de protection 1
 1
 Aucun poisson ne peut être pêché pendant la période de sa protection ou s'il n'atteint pas la longueur minimale suivante,
 mesurée du bout du museau à l'extrémité de la nageoire caudale normalement déployée :
@@ -356,9 +383,10 @@ La capture de la bouvière et des écrevisses, à l'exception de l'écrevisse am
 pattes grêles (Astacus leptodactylus), est interdite.
 4
 
-Les poissons protégés ou qui n'atteignent pas la taille prescrite à l'alinéa 1 doivent être immédiatement et soigneusement
-remis à l'eau, à l'exception des corégones et des perches capturés au moyen de filets ou de nasses qui peuvent être
-conservés.
+Les poissons protégés ou qui n'atteignent pas la taille prescrite à l'alinéa 1, qui sont jugés non viables par le pêcheur,
+doivent être immédiatement mis à mort et remis à l'eau. S'ils sont jugés viables, ils ne doivent pas être mis à mort et doivent
+être remis immédiatement à l'eau, à l'exception des corégones et des perches capturés au moyen de filets ou de nasses qui
+peuvent être conservés.
 5
 
 Les écrevisses pêchées dans le lac de Morat ne peuvent pas être transportées vivantes hors du plan d'eau.
@@ -381,20 +409,54 @@ poisson.
 
 Il est interdit de tendre ou de poser des engins de pêche le jour qui précède leur période d'interdiction et de les lever le
 jour qui suit une telle période.
+
+923.97.1.1
+
+Conventions (pêche)
+
 Art. 28
-Contrôle du poisson pêché
+Contrôle du poisson pêché 1
 1
+La capture des poissons et des écrevisses doit être effectuée avec ménagement.
+2
+
+Les poissons destinés à la consommation doivent être mis à mort sans tarder. Toutefois, les pêcheurs professionnels et les
+pêcheurs titulaires d'une attestation de compétence, au sens de l'article 5a OLFP A, peuvent stocker pour une courte durée
+des poissons vivants ces poissons ne doivent pas souffrir du fait du stockage.
+3
+
+Par courte durée, on entend, en principe, jusqu'à la fin de la journée de pêche. Des exceptions sont possibles pour les
+poissons qui sentent la vase (carpe et autres cyprinidés en été).
+4
+
+Les poissons blessés ne doivent pas être détenus vivants.
+
+5
+
+Les poissons capturés par les pêcheurs professionnels, dont la mise à mort immédiate n'est pas possible en raison des
+conditions météorologiques défavorables ou de la masse de poissons capturés, peuvent être transportés sur de la glace et
+doivent être mis à mort dès que possible mais au plus tard après le retour dans l'entreprise.
+6
+
 Les poissons capturés à partir d'une embarcation ne doivent pas, tant et aussi longtemps qu'ils s'y trouvent, être mutilés
 d'une manière ne permettant plus de déterminer leur taille ou leur nombre.
+7
+
+Il est interdit de remettre à l'eau un poisson qui a été stocké.
+
+8
+
+Les prescriptions des alinéas 2 à 4 ne sont pas applicables pour les poissons d'appât vivants.
+
+9
+
+La mise à mort des poissons et des écrevisses doit être effectuée conformément aux exigences de l'OPAn B(art. 177ss).
+
 Art. 29
 Nombre maximal de poissons capturés
 1
 Le titulaire du permis de pêche de loisir, ainsi que la personne pratiquant un mode de pêche non soumis au régime des
 permis, ne peut capturer plus de 80 perches par jour et 1500 perches par année civile.
-
-923.97.1.1
-
-Conventions (pêche)
 2
 
 Le titulaire du permis de pêche de loisir, ainsi que la personne pratiquant un mode de pêche non soumis au régime des
@@ -450,28 +512,171 @@ Art. 32
 Abrogation
 1
 Le règlement du 19 mai 2003 sur l'exercice de la pêche dans le lac de Morat en 2004, 2005 et 2006 est abrogé.
+
+923.97.1.1
+
+R.pêche dans le lac de Morat
+
 Art. 33
 Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er janvier 2007 et prend effet jusqu'au 31 décembre 2009.
 
-923.97.1.1
+ANNEXE 1
+
+Mesure de la hauteur des filets de pêche (art. 1 al. 5)
+
+Hauteur du filet en pêche HP = 2 m
+Maille (mm)
+
+Nombre de mailles
+
+Hauteur du filet
+mailles fermées (m)
+
+23
+26
+28
+30
+32
+33
+34
+35
+36
+38
+40
+45
+50
+60
+
+50
+44
+41
+38
+36
+35
+34
+33
+32
+30
+29
+26
+23
+19
+
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+2.3
+
+Hauteur du filet en pêche HP = 5 m
+Maille (mm)
+
+Nombre de mailles
+
+Hauteur du filet
+mailles fermées (m)
+
+26
+28
+30
+32
+34
+36
+45
+50
+60
+
+110
+103
+95
+90
+85
+80
+64
+57
+48
+
+5.0
+5.0
+4.9
+4.9
+5.0
+5.0
+5.0
+4.9
+5.0
+
+1
 
 Tableau des modifications ( Rpêche-Morat )
 
+923.97.1.1
+
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Règlement sur l'exercice de la pêche dans le lac de Morat en 2007,
 2008 et 2009 (Rpêche-Morat)
 du 28.04.2006
-Ce règlement prend effet juqu'au 31 décembre 2009
 
 (RA/FAO 01.09.2006)
 
 ev le 01.01.2007
 
 (RA/FAO 01.09.2006)
+
+(RA/FAO 23.12.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 23.12.2008)
+
+Ce règlement prend effet juqu'au 31 décembre 2009
+
+923.97.1.1-01
+
+modif. en
+bloc le 17.12.2008
+
+Actes liés
+Art.
+16
+16a
+26
+28
+28
+
+Alinéa(s)
+
+4
+1
+2-9
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+Modification
+Modification
+Introduction
+
+historique
+historique
+historique
+historique
+historique
 
 923.97.1.1
 
@@ -481,15 +686,12 @@ en vigueur
 
 lien vers acte en vigueur
 
-Règlement sur l'exercice de la pêche dans le lac de Morat en 2007, 2008 et
-2009 (Rpêche-Morat)
+Règlement sur l'exercice de la pêche dans le lac de Morat en 2007,
+2008 et 2009 (Rpêche-Morat)
 du 28.04.2006
-Préambule
-Comm. A :
-Comm. B :
+Art. 18 lien vers article
+Comm. A : Ordonnance du 08.11.1978 sur la navigation dans les eaux suisses (RS 747.201.1)
 
-Art. 18
-
-lien vers article
-
-Comm. A :
+Art. 28 lien vers article
+Comm. A : Ordonnance du 24.11.1993 relative à la loi fédérale sur la pêche (RS 923.01)
+Comm. B : Ordonnance du 16.01.1991 sur la protection de la nature et du paysage (RS 451.1)
