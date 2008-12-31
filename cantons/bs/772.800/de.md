@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.800"
 title: "Verordnung betreffend die Abgabe von Trinkwasser"
 lang: "de"
-version: "1996-03-21"
-source: "https://www.lexfind.ch/tolv/18220/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4257"
 format: "pdf"
 ---
@@ -101,7 +101,7 @@ V. Hausinstallationen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 9
 
 1
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -179,7 +179,7 @@ IX. Rechnungsstellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 X. Öffentliche Brunnen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. In der Stadt Basel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2. In den Landgemeinden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. In den Gemeinden Bettingen und Riehen . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 15
 15
@@ -252,7 +252,7 @@ melden.
 SG 772.300.
 
 3
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -335,7 +335,7 @@ bis und mit der Übergabestelle bezeichnet. Diese besteht aus dem
 Hauptabsperrorgan, das unmittelbar nach der Hauseinführung montiert wird.
 
 5
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -424,7 +424,7 @@ als notwendig erachteten baulichen Massnahmen zu seinen Lasten auszuführen.
 § 22 Abs. 1: Vorangehender Satz beigefügt durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
 
 7
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -513,7 +513,7 @@ stellen.
 § 30 Abs. 2 beigefügt durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
 
 9
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -594,7 +594,7 @@ Treten in einer Hausinstallation Wasserverluste auf, so hat der Benützer keinen
 registrierten Wasserverbrauches.
 
 11
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -682,7 +682,7 @@ der Lieferung von Trinkwasser erwächst.
 § 53 in der Fassung des RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
 
 13
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -740,12 +740,13 @@ sind Eigentum des Kantons.
 Die IWB erheben auf ihre Gebühren für den Bezug von Trinkwasser
 einen Zuschlag, der die Aufwendungen der öffentlichen Brunnen
 deckt.7)
-2. In den Landgemeinden
-§ 61. Die beiden Landgemeinden sind für ihre öffentlichen Brunnen
-selbst verantwortlich.
+2. In den Gemeinden Bettingen und Riehen8)
+§ 61.8) Die beiden Gemeinden Bettingen und Riehen sind für ihre öffentlichen Brunnen selbst verantwortlich.
 2
-Die Landgemeinden erhalten entsprechend dem Trinkwasserverbrauch in ihrem Gebiet den von den IWB gemäss § 60 Abs. 4 erhobenen Gebührenzuschlag zurück. Die Einzelheiten werden zwischen dem
-Kanton, vertreten durch das Baudepartement, und den Landgemeinden bilateral geregelt.8)
+Die Gemeinden Bettingen und Riehen erhalten entsprechend dem
+Trinkwasserverbrauch in ihrem Gebiet den von den IWB gemäss § 60
+Abs. 4 erhobenen Gebührenzuschlag zurück. Die Einzelheiten werden
+zwischen dem Kanton, vertreten durch das Departement für Wirtschaft, Soziales und Umwelt, und den Gemeinden Bettingen und Riehen bilateral geregelt.
 
 xi. installationsbewilligungen
 1. Erteilung einer Installationsbewilligung
@@ -762,13 +763,14 @@ oder eine gleichwertige Ausbildung nach den Richtlinien des Bundesamtes für Ind
 7)
 
 § 60 Abs. 4 in der Fassung des RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
-§ 61 Abs. 2 beigefügt durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
+§ 61 samt Titel geändert durch § 3 Ziff. 88 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 9)
 § 62 Abs. 1 geändert durch RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
 8)
 
 15
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
@@ -828,14 +830,14 @@ Wasserverbrauchseinrichtungen vom 18. August 1936.
 Diese Verordnung ist zu publizieren; sie wird am 1. Oktober 1989
 wirksam.
 
+Anhang (§§ 22ff. und § 30)12)
 17
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.800
 
 Energie- und Wasserversorgung
 
-Anhang (§§ 22ff. und § 30)12)
 1. Anschlussgebühren (§§ 22ff.)
 (pauschale Kostenanteile für Anschlussleitungen)
 1.1. Fälle ohne Bauarbeiten
@@ -914,102 +916,69 @@ einem Durchmesser von DN 40.
 
 Anhang in der Fassung des RRB vom 18. 10. 1994 (wirksam seit 27. 10. 1994).
 
-1. 10. 2008 80
+a) bis nominaler Rohrinnendurchmesser DN 40 der Hauseinführung
+Rohrleitungslänge
+bis und mit
+Hauseinführung
 
-1450
-1700
-1950
-2200
-2450
-2700
-2950
-3200
-3450
-3700
-180
+1m .............
+2m .............
+3m .............
+4m .............
+5m .............
+6m .............
+7m .............
+8m .............
+9m .............
+10 m . . . . . . . . . . . . . .
+jeder weitere Meter .
 
-Fr.
+Rohrleitungslänge nach der Hauseinführung
+0m
+
+1m
 
 2m
 
-1500
-1750
-2000
-2250
-2500
-2750
-3000
-3250
-3500
-3750
-180
-
-Fr.
-
 3m
-
-1550
-1800
-2050
-2300
-2550
-2800
-3050
-3300
-3550
-3800
-180
-
-Fr.
 
 4m
 
-1600
-1850
-2100
-2350
-2600
-2850
-3100
-3350
-3600
-3850
-180
-
-Fr.
-
 5m
-
-1650
-1900
-2150
-2400
-2650
-2900
-3150
-3400
-3650
-3900
-180
-
-Fr.
 
 6m
 
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
-Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
+7m
 
-1400
-1650
-1900
-2150
-2400
-2650
-2900
-3150
-3400
-3650
-180
+8m
+
+9m
+
+10 m
+
+Jeder
+weitere
+Meter
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
 
 Fr.
 
@@ -1027,11 +996,77 @@ Fr.
 3600
 180
 
-1m
+1400
+1650
+1900
+2150
+2400
+2650
+2900
+3150
+3400
+3650
+180
 
-0m
+1450
+1700
+1950
+2200
+2450
+2700
+2950
+3200
+3450
+3700
+180
 
-Rohrleitungslänge nach der Hauseinführung
+1500
+1750
+2000
+2250
+2500
+2750
+3000
+3250
+3500
+3750
+180
+
+1550
+1800
+2050
+2300
+2550
+2800
+3050
+3300
+3550
+3800
+180
+
+1600
+1850
+2100
+2350
+2600
+2850
+3100
+3350
+3600
+3850
+180
+
+1650
+1900
+2150
+2400
+2650
+2900
+3150
+3400
+3650
+3900
+180
 
 1700
 1950
@@ -1045,10 +1080,6 @@ Rohrleitungslänge nach der Hauseinführung
 3950
 180
 
-Fr.
-
-7m
-
 1750
 2000
 2250
@@ -1060,10 +1091,6 @@ Fr.
 3750
 4000
 180
-
-Fr.
-
-8m
 
 1800
 2050
@@ -1077,10 +1104,6 @@ Fr.
 4050
 180
 
-Fr.
-
-9m
-
 1850
 2100
 2350
@@ -1093,10 +1116,6 @@ Fr.
 4100
 180
 
-Fr.
-
-10 m
-
 30
 30
 30
@@ -1108,136 +1127,71 @@ Fr.
 30
 30
 
-Fr.
-
-Jeder
-weitere
-Meter
+Abgabe von Trinkwasser: V
 
 tab
 
-1m .............
-2m .............
-3m .............
-4m .............
-5m .............
-6m .............
-7m .............
-8m .............
-9m .............
-10 m . . . . . . . . . . . . . .
-jeder weitere Meter .
-
-Rohrleitungslänge
-bis und mit
-Hauseinführung
-
-a) bis nominaler Rohrinnendurchmesser DN 40 der Hauseinführung
+1. 1. 2009 81
 
 1.2. Fälle mit Bauarbeiten im normalen Baugrund mit Erd- oder Asphaltoberfläche
 
-Abgabe von Trinkwasser: V
+Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
+Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
 
 772.800
 
 19
 
-20
+Rohrleitungslänge
+bis und mit
+Hauseinführung
 
-1745
-2010
-2275
-2540
-2805
-3070
-3335
-3600
-3865
-4130
-195
+Rohrleitungslänge nach der Hauseinführung
+0m
 
-Fr.
+1m
 
 2m
 
-1810
-2075
-2340
-2605
-2870
-3135
-3400
-3665
-3930
-4195
-195
-
-Fr.
-
 3m
-
-1875
-2140
-2405
-2670
-2935
-3200
-3465
-3730
-3995
-4260
-195
-
-Fr.
 
 4m
 
-1940
-2205
-2470
-2735
-3000
-3265
-3530
-3795
-4060
-4325
-195
-
-Fr.
-
 5m
-
-2005
-2270
-2535
-2800
-3065
-3330
-3595
-3860
-4125
-4390
-195
-
-Fr.
 
 6m
 
-Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
-Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
+7m
 
-1680
-1945
-2210
-2475
-2740
-3005
-3270
-3535
-3800
-4065
-195
+8m
+
+9m
+
+10 m
+
+Jeder
+weitere
+Meter
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
 
 Fr.
 
@@ -1255,11 +1209,77 @@ Fr.
 4000
 195
 
-1m
+1680
+1945
+2210
+2475
+2740
+3005
+3270
+3535
+3800
+4065
+195
 
-0m
+1745
+2010
+2275
+2540
+2805
+3070
+3335
+3600
+3865
+4130
+195
 
-Rohrleitungslänge nach der Hauseinführung
+1810
+2075
+2340
+2605
+2870
+3135
+3400
+3665
+3930
+4195
+195
+
+1875
+2140
+2405
+2670
+2935
+3200
+3465
+3730
+3995
+4260
+195
+
+1940
+2205
+2470
+2735
+3000
+3265
+3530
+3795
+4060
+4325
+195
+
+2005
+2270
+2535
+2800
+3065
+3330
+3595
+3860
+4125
+4390
+195
 
 2070
 2335
@@ -1273,10 +1293,6 @@ Rohrleitungslänge nach der Hauseinführung
 4455
 195
 
-Fr.
-
-7m
-
 2135
 2400
 2665
@@ -1288,10 +1304,6 @@ Fr.
 4255
 4520
 195
-
-Fr.
-
-8m
 
 2200
 2465
@@ -1305,10 +1317,6 @@ Fr.
 4585
 195
 
-Fr.
-
-9m
-
 2265
 2530
 2795
@@ -1321,10 +1329,6 @@ Fr.
 4650
 195
 
-Fr.
-
-10 m
-
 45
 45
 45
@@ -1336,13 +1340,10 @@ Fr.
 45
 45
 
-Fr.
+Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
+Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
 
-Jeder
-weitere
-Meter
-
-tab
+Energie- und Wasserversorgung
 
 1m .............
 2m .............
@@ -1356,28 +1357,76 @@ tab
 10 m . . . . . . . . . . . . . .
 jeder weitere Meter .
 
+772.800
+
+tab
+
+20
+
+b) bis nominaler Rohrinnendurchmesser DN 50 der Hauseinführung
+
 Rohrleitungslänge
 bis und mit
 Hauseinführung
 
-b) bis nominaler Rohrinnendurchmesser DN 50 der Hauseinführung
+1m .............
+2m .............
+3m .............
+4m .............
+5m .............
+6m .............
+7m .............
+8m .............
+9m .............
+10 m . . . . . . . . . . . . . .
+jeder weitere Meter .
 
-772.800
-Energie- und Wasserversorgung
+Rohrleitungslänge nach der Hauseinführung
+0m
 
-1. 10. 2008 80
+1m
 
-1960
-2240
-2520
-2800
-3080
-3360
-3640
-3920
-4200
-4480
-205
+2m
+
+3m
+
+4m
+
+5m
+
+6m
+
+7m
+
+8m
+
+9m
+
+10 m
+
+Jeder
+weitere
+Meter
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
+
+Fr.
 
 Fr.
 
@@ -1395,9 +1444,17 @@ Fr.
 4400
 205
 
-1m
-
-0m
+1960
+2240
+2520
+2800
+3080
+3360
+3640
+3920
+4200
+4480
+205
 
 2040
 2320
@@ -1411,10 +1468,6 @@ Fr.
 4560
 205
 
-Fr.
-
-2m
-
 2120
 2400
 2680
@@ -1426,10 +1479,6 @@ Fr.
 4360
 4640
 205
-
-Fr.
-
-3m
 
 2200
 2480
@@ -1443,12 +1492,6 @@ Fr.
 4720
 205
 
-Fr.
-
-4m
-
-Rohrleitungslänge nach der Hauseinführung
-
 2280
 2560
 2840
@@ -1460,10 +1503,6 @@ Rohrleitungslänge nach der Hauseinführung
 4520
 4800
 205
-
-Fr.
-
-5m
 
 2360
 2640
@@ -1477,10 +1516,6 @@ Fr.
 4880
 205
 
-Fr.
-
-6m
-
 2440
 2720
 3000
@@ -1492,10 +1527,6 @@ Fr.
 4680
 4960
 205
-
-Fr.
-
-7m
 
 2520
 2800
@@ -1509,10 +1540,6 @@ Fr.
 5040
 205
 
-Fr.
-
-8m
-
 2600
 2880
 3160
@@ -1524,10 +1551,6 @@ Fr.
 4840
 5120
 205
-
-Fr.
-
-9m
 
 2680
 2960
@@ -1541,10 +1564,6 @@ Fr.
 5200
 205
 
-Fr.
-
-10 m
-
 55
 55
 55
@@ -1556,36 +1575,16 @@ Fr.
 55
 55
 
-Fr.
+Abgabe von Trinkwasser: V
 
-Jeder
-weitere
-Meter
+1. 1. 2009 81
+
+c) bis nominaler Rohrinnendurchmesser DN 65 der Hauseinführung
 
 Die Anschlussleitungslängen werden jeweils auf einen Meter aufgerundet.
 Für grössere Rohrdurchmesser als DN 65 werden die pauschalen Kostenbeiträge jeweils aufgrund der verbindlichen Projektunterlagen
 kalkuliert.
 Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 26.
-
-1m .............
-2m .............
-3m .............
-4m .............
-5m .............
-6m .............
-7m .............
-8m .............
-9m .............
-10 m . . . . . . . . . . . . . .
-jeder weitere Meter .
-
-Rohrleitungslänge
-bis und mit
-Hauseinführung
-
-c) bis nominaler Rohrinnendurchmesser DN 65 der Hauseinführung
-
-Abgabe von Trinkwasser: V
 
 772.800
 
