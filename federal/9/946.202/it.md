@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Legge federale del 13 dicembre 1996 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Legge sul controllo dei beni a duplice impiego, LBDI)"
 short: "LBDI"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20070501-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e militari e sui beni militari speciali
 946.202
 
 (Legge sul controllo dei beni a duplice impiego, LBDI)
-del 13 dicembre 1996 (Stato 1° maggio 2007)
+del 13 dicembre 1996 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 vista la competenza della Confederazione in materia di affari esteri1,
@@ -248,10 +248,11 @@ Attribuzioni degli organi di controllo
 
 ro e senza preavviso, nei locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a prendere atto di tutti i fascicoli e documenti utili. Sequestrano il materiale a carico. Sono fatte salve le prescrizioni più severe che si applicano
 se vi è sospetto di reato.
-2 Per i controlli, essi possono farsi assistere dalle polizie cantonali e comunali, dagli
+2 Per i controlli, essi possono farsi assistere dalle polizie cantonali e comunali,
 
-organi d’inchiesta dell’Amministrazione delle dogane. Se vi sono indizi di infrazioni
-alla presente legge, possono fare intervenire gli organi di polizia federali competenti.
+nonché dagli organi d’inchiesta dell’Amministrazione delle dogane. Se vi sono
+indizi di infrazioni alla presente legge, possono fare intervenire il Servizio di analisi
+e prevenzione e gli organi di polizia federali competenti.11
 3 Gli organi di controllo possono, nel quadro degli obiettivi della presente legge,
 trattare dati personali. Tra i dati personali degni di particolare protezione, possono
 essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrative o
@@ -267,34 +268,32 @@ Art. 11
 Competenza e procedura
 
 Il Consiglio federale designa i servizi competenti e disciplina i dettagli della procedura. Il controllo alla frontiera compete agli organi di dogana.
-Art. 1211
-
-Rimedi giuridici
-
-La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle
-disposizioni generali della procedura amministrativa federale.
 
 11
 
 4
 
-Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
-FF 2000 2971).
+Nuovo testo giusta il n. I 8 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
 L sul controllo dei beni a duplice impiego
 
-Art. 13
+Art. 1212
 
 946.202
+
+Rimedi giuridici
+
+La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle
+disposizioni generali della procedura amministrativa federale.
+Art. 13
 
 Rapporto
 
 Il Consiglio federale informa l’Assemblea federale sull’applicazione della presente
 legge nei rapporti sulla politica economica esterna.
 
-Sezione 5: Disposizioni penali
+Sezione 5: Disposizioni penali13
 Art. 14
 
 Crimini e delitti
@@ -318,7 +317,7 @@ c.
 in una domanda, fornisce indicazioni inesatte o incomplete, determinanti per
 il rilascio di un’autorizzazione, oppure fa uso di una siffatta domanda allestita da un terzo;
 
-d.12 non dichiara o non dichiara correttamente merci per l’importazione, l’esportazione o il transito oppure merci destinate alla mediazione;
+d.14 non dichiara o non dichiara correttamente merci per l’importazione, l’esportazione o il transito oppure merci destinate alla mediazione;
 e.
 
 esercita o fa esercitare la mediazione di beni, li fornisce o li fa fornire, li trasferisce o li fa trasferire a un destinatario finale o verso un luogo di destinazione diverso da quello che figura nell’autorizzazione;
@@ -332,6 +331,29 @@ potrebbero essere forniti,
 è punito con la detenzione o con la multa sino a un milione di franchi.
 2 Nei casi gravi, la pena è della reclusione fino a dieci anni. In via accessoria può
 essere pronunciata la multa fino a cinque milioni di franchi.
+
+12
+
+13
+
+14
+
+Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. 21 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+5
+
+946.202
+
+Commercio con l’estero
+
 3 Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o
 
 della multa fino a 100 000 franchi.
@@ -343,20 +365,10 @@ Contravvenzioni
 
 a.
 
-12
-
 rifiuta di fornire informazioni, documenti o l’accesso ai locali commerciali
 secondo gli articoli 9 e 10 capoverso 1 o fornisce false indicazioni in merito;
 
-Nuovo testo giusta il n. 21 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-
-5
-
-946.202
 b.
-
-Commercio con l’estero
 
 contravviene in altro modo a una disposizione della presente legge o a una
 disposizione esecutiva o a una decisione emanata sotto la comminatoria
@@ -369,7 +381,7 @@ punibile secondo un’altra fattispecie penale,
 4 L’azione penale si prescrive in cinque anni. In caso d’interruzione, il termine ordi-
 
 nario della prescrizione non può essere superato di più della metà.
-Art. 15a13
+Art. 15a15
 
 Inosservanza di prescrizioni d’ordine
 
@@ -392,22 +404,17 @@ Art. 16
 Infrazioni commesse nell’ambito della conduzione aziendale
 
 Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile
-l’articolo 6 della legge federale sul diritto penale amministrativo14.
-Art. 1715
+l’articolo 6 della legge federale del 22 marzo 197416 sul diritto penale amministrativo.
+Art. 1717
 
 Confisca di materiale
 
 Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca
 del materiale in causa se e nella misura in cui non è data la garanzia di un ulteriore
-impiego conforme al diritto. Il materiale confiscato nonché l’eventuale ricavo della
-realizzazione sono devoluti alla Confederazione fatta salva l’applicazione della
-legge federale del 19 marzo 200416 sulla ripartizione dei valori patrimoniali confiscati.
-
-13
-
-14
 15
+
 16
+17
 
 6
 
@@ -418,21 +425,24 @@ FF 2000 2971).
 RS 313.0
 Nuovo testo giusta il n. 6 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
 patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
-RS 312.4
 
 L sul controllo dei beni a duplice impiego
 
-Art. 18
-
 946.202
+
+impiego conforme al diritto. Il materiale confiscato nonché l’eventuale ricavo della
+realizzazione sono devoluti alla Confederazione fatta salva l’applicazione della
+legge federale del 19 marzo 200418 sulla ripartizione dei valori patrimoniali confiscati.
+Art. 18
 
 Giurisdizione, obbligo di denuncia
 
 1 Il perseguimento e il giudizio delle infrazioni ai sensi degli articoli 14 e 15 sotto-
 
-stanno alla giurisdizione penale federale.17
+stanno alla giurisdizione penale federale.19
 1bis Le infrazioni di cui all’articolo 15a sono perseguite e giudicate secondo la legge
-federale del 22 marzo 197418 sul diritto penale amministrativo.19
+
+federale del 22 marzo 197420 sul diritto penale amministrativo.21
 2 Le autorità preposte al rilascio delle autorizzazioni e al controllo, gli organi di
 
 polizia cantonali e comunali nonché le autorità doganali sono tenuti a denunciare al
@@ -456,6 +466,13 @@ Assistenza amministrativa tra autorità svizzere ed estere
 zione dei reati e di perseguimento penale possono collaborare con le autorità estere
 competenti nonché con organizzazioni o consessi internazionali e coordinare le
 indagini qualora:
+
+18
+19
+
+20
+21
+
 a.
 
 sia necessario all’applicazione della presente legge o di prescrizioni straniere
@@ -467,20 +484,7 @@ le autorità estere o le organizzazioni e consessi internazionali siano tenuti a
 segreto d’ufficio o a un equivalente dovere di discrezione e garantiscano nel
 loro ambito un’adeguata tutela dallo spionaggio industriale.
 
-2 Possono segnatamente chiedere alle autorità estere nonché a organizzazioni e con-
-
-sessi internazionali la comunicazione dei dati necessari. A tale scopo, esse possono
-fornire loro dati concernenti:
-a.
-
-17
-
-18
-19
-
-la natura, la quantità, il luogo di destinazione e d’utilizzazione, l’impiego
-nonché il destinatario dei beni;
-
+RS 312.4
 Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
 della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
@@ -496,6 +500,15 @@ FF 2000 2971).
 946.202
 
 Commercio con l’estero
+
+2 Possono segnatamente chiedere alle autorità estere nonché a organizzazioni e con-
+
+sessi internazionali la comunicazione dei dati necessari. A tale scopo, esse possono
+fornire loro dati concernenti:
+a.
+
+la natura, la quantità, il luogo di destinazione e d’utilizzazione, l’impiego
+nonché il destinatario dei beni;
 
 b.
 
@@ -525,7 +538,7 @@ capoverso 3; in tal caso si può tuttavia rinunciare al requisito della reciproc
 salve le disposizioni sull’assistenza giudiziaria internazionale in materia
 
 penale.
-Art. 2120
+Art. 2122
 
 Servizio d’informazione
 
@@ -538,23 +551,14 @@ Art. 22
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 Il Dipartimento federale dell’economia21 può tenere a giorno gli elenchi stabiliti
+2 Il Dipartimento federale dell’economia23 può tenere a giorno gli elenchi stabiliti
 
 dal Consiglio federale in applicazione degli articoli 2 capoversi 1 e 2 e 8 capoverso 2
 lettera b.
-Art. 23
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° ottobre 199722
-
-20
-
-21
 22
+
+23
 
 8
 
@@ -563,4 +567,28 @@ della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
 FF 2000 2971).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+L sul controllo dei beni a duplice impiego
+
+Art. 23
+
+946.202
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° ottobre 199724
+
+24
+
 DCF del 25 giu. 1997 (RU 1997 1703).
+
+9
+
+946.202
+
+10
+
+Commercio con l’estero
