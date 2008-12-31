@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.11"
 title: "Geschäftsordnung des Verwaltungsgerichtes"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103649/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19962"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1
 2)
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 162.11
 §2
@@ -98,7 +98,6 @@ Dreierkammer werden in erster Linie die weiteren Mitglieder der Kammer
 beigezogen. Dabei sind die §§ 10 und 12 sinngemäss anwendbar.1)
 3
 … 2)
-
 §5
 5. Kammern
 a) Verwaltungsrechtliche Kammer
@@ -114,7 +113,8 @@ b) Abgaberechtliche Kammer
 Die abgaberechtliche Kammer beurteilt:
 1. die Steuerstreitigkeiten (§ 74 und § 75 des Verwaltungsrechtspflegegesetzes);
 2. die Verwaltungsgerichtsbeschwerden, die ausschliesslich Gebühren und
-Abgaben betreffen.
+Abgaben betreffen;
+3. Rekurse gegen Steuererlasse durch einen Einzelrichter / eine Einzelrichterin.5)
 §7
 c) Sozialversicherungsrechtliche Kammer
 Die sozialversicherungsrechtliche Kammer beurteilt:
@@ -122,18 +122,21 @@ Die sozialversicherungsrechtliche Kammer beurteilt:
 gemäss § 76 Ziffer 1 des Verwaltungsrechtspflegegesetzes;
 2. die Beschwerden aus dem Gebiet der eidgenössischen Sozialversicherung, für die das Bundesrecht eine kantonale Rechtsmittelinstanz vorsieht
 (§ 77 des Verwaltungsrechtspflegegesetzes);
+
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1996.
 Aufgehoben durch Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1996.
 3)
 Fassung gemäss Änderung vom 7. Nov. 1991 (GS 24, 21).
 4)
-Ziff. 3 a.F. aufgehoben durch Änderung vom 31. Okt. 1966 (GS 25, 451); Ziff. 4 a.F. wird neu zu Ziff. 3
-(GS 25, 451).
+Ziff. 3 a.F. aufgeh. durch Änd. vom 31. Okt. 1966 (GS 25, 451); Ziff. 4 a.F. wird neu zu Ziff. 3 (GS 25, 451).
+5)
+Fassung gemäss Änderung vom 31. Okt. 2008 (GS 30, 57); vom KR genehmigt am 29. Jan. 2009; in Kraft
+am 1. Jan. 2009.
 1)
 2)
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 162.11
 3. als Versicherungsgericht die Klagen aus dem Gebiet der eidgenössischen
@@ -216,7 +219,7 @@ Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1
 Fassung gemäss Änderung vom 7. Nov. 1991 (GS 24, 21).
 
 5
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 162.11
 2
@@ -301,7 +304,7 @@ Fehlende Ausfertigungen werden nachverlangt oder auf Kosten der Partei erstellt.
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 451); in Kraft am 28. Nov. 1996.
 
 7
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 162.11
 § 23
@@ -393,7 +396,7 @@ Offenkundige Versehen, wie Schreibfehler, Rechnungsirrtümer und irrige
 Bezeichnung der Parteien, werden vom Gerichtsschreiber im Einverständnis
 mit dem Präsidenten und unter Mitteilung an die Parteien berichtigt.
 9
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 162.11
 § 33
