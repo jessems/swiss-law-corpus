@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 28 novembre 2003 (Stato 1° gennaio 2008)
+del 28 novembre 2003 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -40,7 +40,7 @@ la designazione e il numero della formazione;
 
 b.
 
-il genere di formazione;
+...3
 
 c.
 
@@ -74,12 +74,14 @@ Art. 4
 Esecuzione
 
 Il capo dell’esercito è incaricato dell’esecuzione della presente ordinanza.
-
 RU 2003 4737
 1
 RS 513.1
 2
 RS 513.11
+3
+Abrogata dal n. I dell'O del DDPS del 1° dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6451).
 
 1
 
@@ -93,11 +95,11 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del DDPS del 19 dicembre 19943 sull’organizzazione dell’esercito;
+l’ordinanza del DDPS del 19 dicembre 19944 sull’organizzazione dell’esercito;
 
 b.
 
-l’ordinanza del DDPS del 9 dicembre 19944 sullo stato maggiore dell’esercito.
+l’ordinanza del DDPS del 9 dicembre 19945 sullo stato maggiore dell’esercito.
 
 Art. 6
 
@@ -105,8 +107,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-3
 4
+5
 
 2
 
@@ -117,13 +119,13 @@ Non pubblicata nella RU.
 Ordinanza del DDPS
 
 513.111
-Appendici 1e 25
+Appendici 1e 26
 (art. 1, 2)
 
-5
+6
 
 Le appendici, e le loro modifiche, non sono pubblicate nella RU
-(vedi RU 2004 5385, 2005 5445, 2007 81 5255).
+(vedi RU 2004 5385, 2005 5445, 2007 81 5255, 2008 6451).
 
 3
 
@@ -131,10 +133,10 @@ Le appendici, e le loro modifiche, non sono pubblicate nella RU
 
 Organizzazione dell'esercito
 
-Appendice 36
+Appendice 37
 (art. 3)
 
-6
+7
 
 4
 
