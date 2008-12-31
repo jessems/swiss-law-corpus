@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20038/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "pdf"
 ---
@@ -413,8 +413,7 @@ inadaptés.
 locaux sont soumises à l'approbation du Conseil d'Etat.
 6 Les décisions de la Commission sont communiquées à la commune ;
 celle-ci peut former une réclamation auprès de la Commission, laquelle
-statue sous réserve de recours au Conseil d’Etat. La décision du Conseil
-d’Etat est définitive.
+statue sous réserve de recours au Conseil d’Etat.
 7 Sont réservées les prescriptions fédérales concernant les noms des lieux,
 des communes et des gares.
 Art. 26
@@ -426,6 +425,7 @@ Communes fusionnées
 et de numérisation, les documents cadastraux des communes fusionnées
 sont adaptés à la nouvelle entité communale ; les frais y relatifs sont
 intégrés dans les frais de l’entreprise.
+
 9
 
 Mensuration officielle – L
