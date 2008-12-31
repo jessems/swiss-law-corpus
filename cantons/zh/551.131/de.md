@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.131"
 title: "Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/121273/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21932"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ b. Fr. 583.15
 d. Fr. 420.40
 f. Fr. 257.65
 
-1. 7. 06 - 53
+1. 1. 09 - 63
 
 Ansätze
 
@@ -64,7 +64,7 @@ zwei weitere Monate ungekürzt ausgerichtet, sofern nachher der angestammte Arbe
 C. Funktionszulage
 Voraussetzungen
 
-§ 6. 1 Angehörigen des Polizeikorps und der Flughafen-Sicherheitspolizei kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:
+§ 6. 1 Angehörigen des Polizeikorps kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:4
 a. Die betreffende Person bekleidet mindestens den Grad eines
 Korporals.
 b. Ihr ist eine Aufgabe zugeteilt, für die im Stellenwertstufenplan des
@@ -96,6 +96,7 @@ Zuständigkeit
 § 9. 1 Die Direktion ist für die Zusprechung der Funktionszulage
 zuständig.
 2 Sie kann ihre Zuständigkeit an das Polizeikommando delegieren.
+
 2
 
 Zulagen und Entschädigungen bei der Kantonspolizei – Reglement 551.131
@@ -131,7 +132,7 @@ Fr. 95.—
 mit Sozius
 Fr. 150.—
 3 Die Direktion kann den Bezug der Entschädigung gemäss Abs. 2
-weiteren Korpsangehörigen sowie Angehörigen der Flughafen-Sicherheitspolizei in Spezialformationen bewilligen.
+weiteren Korpsangehörigen bewilligen.4
 4 Schäden an den für Dienstfahrten verwendeten Privatfahrzeugen
 werden nach den Bestimmungen der staatlichen Kaskoversicherung
 gedeckt. Ist ein Schaden im Verlauf einer polizeilichen Intervention
@@ -143,7 +144,7 @@ entfallen die Entschädigungen für das betreffende Kalenderjahr.
 rungsprämien können die Ansätze gemäss § 11 durch die Direktion im der Ansätze
 Einvernehmen mit dem Personalamt angepasst werden.
 
-1. 7. 06 - 53
+1. 1. 09 - 63
 
 3
 
@@ -151,8 +152,9 @@ Einvernehmen mit dem Personalamt angepasst werden.
 E. Entschädigung für das Halten eines Diensthundes
 Voraussetzungen
 
-§ 13. Anspruch auf Entschädigung haben Angehörige des Polizeikorps und der Flughafen-Sicherheitspolizei, die im Einverständnis mit
-dem Polizeikommando einen tauglichen eigenen Diensthund halten.
+§ 13.4 Anspruch auf Entschädigung haben Angehörige des
+Polizeikorps, die im Einverständnis mit dem Polizeikommando einen
+tauglichen eigenen Diensthund halten.
 
 Höhe der
 Entschädigung
@@ -210,8 +212,10 @@ OS 58, 110.
 LS 551.11.
 3 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+4 Fassung gemäss RRB vom 5. November 2008 (OS 63, 600; ABl 2008, 1958). In
+Kraft seit 1. Januar 2009.
 2
 
-1. 7. 06 - 53
+1. 1. 09 - 63
 
 5
