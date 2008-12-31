@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.1"
 title: "Gesetz über die Ausübung des Handels"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/21479/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4905"
 format: "pdf"
 ---
@@ -103,8 +103,11 @@ entgegenzunehmen oder Dienstleistungen zu erbringen.
 2 Die Bestimmungen des Bundesrechts und der Spezialgesetzgebung
 bleiben vorbehalten.
 Art. 7
+
 Öffnungszeiten
+
 1 Die Geschäfte dürfen von Montag bis Freitag von 6 bis 19 Uhr und am
+
 Samstag von 6 bis 16 Uhr geöffnet werden. Geschäfte, die einer Käserei
 angegliedert sind, können insbesondere während der Milchlieferungszeit
 auch an Samstagen bis 19 Uhr geöffnet werden.
@@ -211,10 +214,10 @@ festgesetzt.
 
 Art. 15
 Aufsicht und Kontrollen
-1
 Die Direktion wird mit der Aufsicht und den
 Bundesgesetzgebung geforderten Kontrollen beauftragt.
 2 Sie bezeichnet für jeden Kreis einen amtlichen Eichmeister.
+1
 
 von
 
@@ -249,10 +252,7 @@ Patent
 a) Grundsatz
 Wer Handel mit alkoholhaltigen Getränken betreibt, muss im Besitz einer
 Bewilligung sein. Diese hat die Form eines Patentes.
-Art. 24b
-
-b) Persönliche Anforderungen
-
+Art. 24b b) Persönliche Anforderungen
 1 Das Patent ist persönlich und nicht übertragbar.
 2 Es kann einer juristischen oder einer natürlichen Person erteilt werden.
 Die natürliche Person muss das 18. Altersjahr vollendet haben und durch
@@ -283,11 +283,13 @@ das
 
 Art. 25
 Verkaufslokal
-1 Das Patent wird dem Händler erteilt, der über ein eigens für
+Das Patent wird dem Händler erteilt, der über ein eigens für
 alkoholhaltige Getränke oder unter anderem für den Handel mit
 Lebensmitteln bestimmtes, dauerhaft angelegtes Verkaufslokal verfügt.
 2 Wer über mehrere Verkaufslokale verfügt, muss für jedes einzelne ein
 Patent beantragen.
+1
+
 Art. 26
 Pflichten des Verkäufers
 Dem Verkäufer ist es untersagt:
@@ -315,8 +317,11 @@ Gruppen und Vereine können gelegenheitsmässigen Handel mit
 alkoholhaltigen Getränken frei und unentgeltlich ausüben, sofern sie
 soziale, kulturelle oder sportliche Ziele verfolgen.
 Art. 28
+
 Betriebsabgabe
+
 1 Für das Patent ist eine Betriebsabgabe zu bezahlen. Diese beträgt 1 % des
+
 mittleren Umsatzes, der in den zwei vergangenen Jahren mit dem Verkauf
 alkoholhaltiger Getränke erzielt wurde.
 2 Die Abgabe wird jährlich erhoben; sie beträgt pro Jahr mindestens
@@ -335,7 +340,9 @@ Konsumkredit einer Bewilligungspflicht unterstellt.
 1
 
 Art. 31
-…
+Tabakverkauf
+Der Verkauf von Tabak und Tabakerzeugnissen an Personen unter 16
+Jahren ist verboten.
 Art. 32
 Gewerbe der Reisenden
 Das Gewerbe der Reisenden ist in der Bundesgesetzgebung geregelt. Die
@@ -378,19 +385,18 @@ Mit einer Busse bis zu 20 000 Franken, bei Rückfall innert zweier Jahre
 seit der letzten Widerhandlung bis zu 50 000 Franken, wird bestraft, wer:
 a) eine Tätigkeit nach Artikel 2 Abs. 2 Bst. d dieses Gesetzes ausübt,
 ohne im Besitz der erforderlichen Bewilligung zu sein;
-b) eine Pflicht nach den Artikeln 26, 27, 30 Abs. 1 und 35 dieses Gesetzes
-nicht erfüllt;
+b) gegen die Pflichten nach den Artikeln 26, 27, 30 Abs. 1, 31 und 35
+dieses Gesetzes verstösst;
 c) gegen die Bestimmungen des Kapitels 2 dieses Gesetzes über die
 Öffnungszeiten für Geschäfte oder eines Gemeindereglementes
 verstösst.
 Art. 37
 Verfahren
-Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
+1 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
 verhängt.
 2 In den Fällen nach den Artikeln 33 und 36 Bst. c ist jedoch der
 Gemeinderat Strafbehörde; er entscheidet gemäss dem Gesetz über die
 Gemeinden.
-1
 
 9
 
