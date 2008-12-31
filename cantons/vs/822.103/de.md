@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.103"
 title: "Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/97981/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/97983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19219"
 format: "pdf"
 ---
@@ -13,60 +13,56 @@ format: "pdf"
 -1-
 
 Beschluss
-betreffend die Entschädigungen
-an die Mitglieder des Arbeitsgerichtes
-vom 13. August 1996
-
+betreffend die Entschädigungen an die Mitglieder
+des Arbeitsgerichtes
+vom 18. Februar 2009
+_______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 33 des kantonalen Arbeitsgesetzes vom 16. November
-1966, abgeändert am 14. Februar 1995;
-auf Antrag des Volkswirtschaftsdepartementes,
+1966;
+auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
 beschliesst:
 Art. 1
 1
 Die Sitzungsgelder der Mitglieder des Arbeitsgerichtes werden wie folgt
 festgesetzt:
+Pro Tag (max. 8
+Pro Halbtag (max.
+Pro Stunde
+Stunden Sitzung)
+4 Stunden)
 a) Präsident
-pro Tag
-350.–
-pro Halbtag
-200.–
-pro Stunde
-50.–
-b) Beisitzer
-pro Tag
-350.–
-pro Halbtag
-200.–
-pro Stunde
-50.–
-2
-Die Entschädigung für die Vorbereitung der Dossier und das Aktenstudium,
-berechnet pro Vorbereitungstag für den Präsidenten und die Mitglieder, sowie
-für Korrektur und Unterschrift der Judikata und der Entscheide, wird wie folgt
-festgesetzt
+500.250.100.b) Beisitzer
+350.200.50.2
+Die Mitglieder des Arbeitsgerichts werden zusätzlich für die Vorbereitung
+und das Studium der Dossiers sowie der Präsident für Korrektur und Unterschrift der Entscheide wie folgt entschädigt:
+Pro Tag
+Pro Halbtag
 a) Präsident
-pro Sitzungstag 250.–
-b) Beisitzer
-pro Sitzungstag 150.–
-Art. 2
+400.200.b) Beisitzer
+150.100.Art. 2
 1
 Die Entschädigung für die Mahlzeit beträgt 25 Franken.
 2
-Die Mitglieder haben in der Regel Anspruch auf die Vergütung von Transportauslagen (SBB-Fahrkarte 2. Klasse oder PTT-Fahrkarte einheimisch);
-ausserhalb des Kantons: SBB-Fahrkarte 1. Klasse.
+Die Mitglieder haben in der Regel Anspruch auf die Vergütung von Transportauslagen (SBB-Fahrkarte 2. Klasse oder PTT-Fahrkarte einheimisch).
 3
-Wenn die Umstände die Benützung des Privatfahrzeuges rechtfertigen, wird
-eine Kilometer-Entschädigung von 0.65 Franken gewährt.
+Wenn die Umstände die Benützung des Privatfahrzeugs rechtfertigen, wird
+eine Kilometer-Entschädigung von 0.65 Franken bezahlt.
 4
 Es werden nur die effektiven Kosten vergütet.
 Art. 3
-Die Entschädigungen werden, nach einer von der Dienststelle für Arbeitnehmerschutz und Dienstverhältnissen erstellten Abrechnung, pro Trimester ausbezahlt.
+Die anderen Spesen (Porti, Telefon, Kopien etc.) werden gemäss effektiven
+Kosten vergütet.
 
 822.103
 -2Art. 4
-Dieser Beschluss wird im Amtsblatt veröffentlicht und tritt am 1. Januar 1997
-in Kraft.
-So beschlossen im Staatsrat zu Sitten, den 13. August 1996.
-Der Präsident des Staatsrates: Serge Sierrro
+Die Entschädigungen werden pro Trimester nach einer von der Dienststelle
+für Arbeitnehmerschutz und Arbeitsverhältnisse erstellten Abrechnung ausbezahlt.
+Art. 5
+Der Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes vom 13. August 1996 wird aufgehoben.
+Art. 6
+Der vorliegende Beschluss wird im Amtsblatt publiziert, um am 1. Januar
+2009 in Kraft zu treten.
+So beschlossen im Staatsrat zu Sitten, den 18. Februar 2009.
+Der Präsident des Staatsrates: Jean-Michel Cina
 Der Staatskanzler: Henri v. Roten
