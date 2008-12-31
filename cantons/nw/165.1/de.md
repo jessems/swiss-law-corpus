@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/67881/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/67883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
@@ -928,7 +928,7 @@ Art. 72
 1 Mitarbeiterinnen und Mitarbeiter haben das Recht, ab erfülltem 60. Altersjahr auf jedes Monatsende nach
 vorangegangener sechsmonatiger schriftlicher Voranzeige in den Ruhestand zu treten. Die Arbeitgeberin oder der
 Arbeitgeber bezahlt in diesem Falle bis zur Erreichung des ordentlichen AHV-Alters eine Übergangsrente im Umfang von
-70% des Höchstbetrages der einfachen AHV-Altersrente und allfälliger AHV-Kinderrenten.
+70 % des Höchstbetrages der AHV-Altersrente und allfälliger AHV-Kinderrenten. 16
 2 Übergangsrenten werden an Mitarbeiterinnen und Mitarbeiter ausbezahlt, wenn sie bisher gemäss der
 Pensionskassengesetzgebung versichert waren. Bei Teilzeit-Mitarbeiterinnen und -Mitarbeitern werden sie anteilsmässig
 ausbezahlt, wobei das durchschnittliche Arbeitspensum der letzten fünf Jahre massgebend ist. 13
@@ -1209,7 +1209,7 @@ Fassung gemäss Landratsbeschluss vom 13. März 2002, A 2002, 391, 1178; in Kraf
 
 12
 
-NG 762.1
+NG 762.1, SR 836.2
 
 13
 
@@ -1222,3 +1222,7 @@ Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraf
 15
 
 Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kraft seit 1. Juni 2008
+
+16
+
+Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1369, 1845, in Kraft seit 1. Januar 2009
