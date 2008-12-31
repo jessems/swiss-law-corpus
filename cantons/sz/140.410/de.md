@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.410"
 title: "Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/81783/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/81786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16595"
 format: "pdf-layout"
 ---
@@ -130,14 +130,14 @@ Im Sinne dieses Gesetzes sind:
 
 <sup>2</sup> Ist die Information der betroffenen Person unmöglich, erfordert sie einen unverhältnismässigen Aufwand oder ist die Datenbearbeitung durch ein Gesetz ausdrücklich vorgesehen, kann auf die Information verzichtet werden.
 
-###### § 12 3. Bekanntgabe von Personendaten – a) Grundsätze
+###### § 12[^5] 3. Bekanntgabe von Personendaten – a) Grundsätze
 
 <sup>1</sup> Andern öffentlichen Organen und Privaten dürfen bekannt gegeben werden:
 
 - a) Name, Vorname, Adresse und Geburtsdatum einer Person;
 - b) Daten, welche die betroffene Person allgemein zugänglich gemacht hat.
 
-<sup>2</sup> Die Einwohnerkontrolle kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten Heimatort bzw. Staatsangehörigkeit, Beruf, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben, wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
+<sup>2</sup> Das Einwohneramt kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben, wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
 
 <sup>3</sup> Systematisch geordnet dürfen Daten im Sinne von Abs. 1 und 2 nur bekannt gegeben werden, wenn sich der Empfänger der Daten ausdrücklich dazu verpflichtet, sie ausschliesslich für schützenswerte ideelle Zwecke zu verwenden und sie nicht an Dritte weiterzugeben.
 
@@ -335,11 +335,11 @@ Ansprüche nach diesem Gesetz können mündlich oder schriftlich beim zuständig
 
 <sup>1</sup> Das Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und Datenschutz ist formlos.
 
-<sup>2</sup> Im Übrigen richten sich Verfahren und Rechtsschutz nach der Verordnung über die Verwaltungsrechtspflege.[^5]
+<sup>2</sup> Im Übrigen richten sich Verfahren und Rechtsschutz nach der Verordnung über die Verwaltungsrechtspflege.[^6]
 
 ###### § 37 5. Gebühren und Entgelte
 
-<sup>1</sup> Für die Bearbeitung von Gesuchen Privater wird eine Gebühr nach Massgabe der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^6] erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
+<sup>1</sup> Für die Bearbeitung von Gesuchen Privater wird eine Gebühr nach Massgabe der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^7] erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
 
 <sup>2</sup> Keine Gebühr wird erhoben:
 
@@ -366,19 +366,19 @@ Die Bestimmungen über das Öffentlichkeitsprinzip, namentlich §§ 5 – 7, sin
 
 ###### § 40 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 1992[^7] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 1992[^8] aufgehoben.
 
 ###### § 41 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^8]
+- a) Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^9]
 
 § 14 Die Einwohnerkontrolle darf Dritten Personendaten nach Massgabe von § 12 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz bekannt geben.
 
 Abs. 2 und 3 werden aufgehoben.
 
-- b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 1987[^9]
+- b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 1987[^10]
 
 § 1 Abs. 1
 
@@ -410,7 +410,7 @@ Für rechtsetzende Erlasse ist die Veröffentlichung im Amtsblatt rechtswirksam 
 
 Abschnittstitel B und § 8 werden aufgehoben
 
-- c) Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^10]
+- c) Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^11]
 
 § 14 Abs. 3 (neu)
 
@@ -421,7 +421,7 @@ Anhang: Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 Rechts- und Justizkommission (erster Spiegelstrich)
 
 - − Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz
-- d) Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März 2000[^11]
+- d) Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März 2000[^12]
 
 § 4 Abs. 1 und 5
 
@@ -435,17 +435,18 @@ Rechts- und Justizkommission (erster Spiegelstrich)
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^12] und erlässt die erforderlichen Vollzugsbestimmungen.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^13] und erlässt die erforderlichen Vollzugsbestimmungen.
 
-[^1]: GS 21-153.
+[^1]: GS 21-153 mit Änderung vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b).
 [^2]: Angenommen an der Volksabstimmung vom 24. Februar 2008 mit 24 781 Ja gegen 9011 Nein.
 [^3]: SRSZ 210.100.
 [^4]: SRSZ 451.100.
-[^5]: SRSZ 234.110.
-[^6]: SRSZ 173.111.
-[^7]: SRSZ 140.410; GS 18-215.
-[^8]: SRSZ 111.110; GS 17-659.
-[^9]: SRSZ 140.200; GS 17-681.
-[^10]: SRSZ 142.110; GS 16-841.
-[^11]: SRSZ 520.110; GS 19-572.
-[^12]: 1. November 2008 (Abl 2008 2245).
+[^5]: Abs. 2 in der Fassung vom 17. Dezember 2008
+[^6]: SRSZ 234.110.
+[^7]: SRSZ 173.111.
+[^8]: SRSZ 140.410; GS 18-215.
+[^9]: SRSZ 111.110; GS 17-659.
+[^10]: SRSZ 140.200; GS 17-681.
+[^11]: SRSZ 142.110; GS 16-841.
+[^12]: SRSZ 520.110; GS 19-572.
+[^13]: Inkrafttreten am 1. November 2008 (Abl 2008 2245); Änderung vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307).
