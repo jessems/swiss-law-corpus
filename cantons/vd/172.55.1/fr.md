@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2007-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3b2af9c6-34c7-4daa-94c6-10d6ec9dbd23/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/55360926-2324-4bed-b666-ddf28d5d5f23/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -173,12 +173,10 @@ arrête
 
 <sup>1</sup> Le Département des institutions et des relations extérieures perçoit les émoluments suivants :
 
-| A. | Décisions du Conseil d'Etat |  |  |  |
-|---|---|---|---|---|
-| 1. | Autorisation d'acquérir des immeubles ou des droits réels immobiliers accordés à des personnes morales étrangères au canton ou à des fondations ayant leur siège hors du canton | Fr. 65.- | à | Fr. 1500.- |
-
-| B. | Décisions, déclarations et autorisations délivrées par le département |  |  |  |  |  |
+| A. | Décisions du Conseil d'Etat |  |  |  |  |  |
 |---|---|---|---|---|---|---|
+| 1. | Autorisation d'acquérir des immeubles ou des droits réels immobiliers accordés à des personnes morales étrangères au canton ou à des fondations ayant leur siège hors du canton |  |  | Fr. 65.- | à | Fr. 1500.- |
+| B. | Décisions, déclarations et autorisations délivrées par le département |  |  |  |  |  |
 | 1. | Suspension ou révocation d'un arrêté d'expulsion |  |  | Fr. 35.- | à | Fr. 190.- |
 | 2. | Sauf-conduit délivré à une personne expulsée |  |  | Fr. 20.- | à | Fr. 150.- |
 | 3. | Démarches en vue de libération des liens d'allégeance à l'égard d'un pays étranger |  |  | Fr. 40.- | à | Fr. 230.- |
@@ -231,6 +229,22 @@ arrête
 | 33. | Etablissement de déclaration relative aux données personnelles |  |  | Fr. 25.- | à | Fr. 50.- |
 | 34. | Décision statuant sur les plans d'aménagement du territoire et sur les autres documents de référence d'aménagement du territoire |  |  |  |  |  |
 |  | Notification des décisions communales statuant sur les oppositions dirigées contre les décisions du législatif communal selon les frais effectifs |  |  | Fr. 250.- | à | Fr. 1500.- |
+| 35. | En matière de surveillance des fondations : |  |  |  |  |  |
+|  | a) | Emolument annuel de surveillance (en fonction du total du bilan) |  | Fr. 330.- | à | Fr. 5500.- |
+|  | b) | Mise sous surveillance, approbation et modifications de statuts, transfert de siège, transfert de surveillance, y compris examen de projet de règlement |  | Fr. 330.- | à | Fr. 5500.- |
+|  | c) | Examen de règlements, de modification de règlements, de contrats, de conventions, approbation de règlement de liquidation partielle |  | Fr. 330.- | à | Fr. 5500.- |
+|  | d) | Liquidation totale (y compris examen du plan de répartition), dissolution, fusion, transfert de patrimoine (en fonction des fonds libres transférés ou concernés) |  | Fr. 330.- | à | Fr. 5500.- |
+|  | e) | Inscription, modification ou radiation d'une mention au registre de la prévoyance professionnelle |  | Fr. 330.- | à | Fr. 1000.- |
+|  | f) | Mesures propres à éliminer les insuffisances constatées et les frais qui lui sont liés |  | Fr. 1'000.- | à | Fr. 4000.- |
+|  | g) | Décisions diverses, décisions sur plainte |  | Fr. 330.- | à | Fr. 5500.- |
+|  | h) | Demande de délai pour la remise des états financiers annuels, rapports de l'organe de révision, rapports d'activité ou d'autres documents |  | Fr. 50.- | à | Fr. 500.- |
+|  | i) | Dispense de l'obligation de désigner un organe de révision |  | Fr. 500.- | à | Fr. 1000.- |
+|  | j) | Frais de rappel concernant les états financiers annuels, rapports de l'organe de révision, rapports d'activité ou d'autres documents |  | Fr. 300.- | à | Fr. 500.- |
+|  | k) | Sommation concernant la remise des états financiers annuels, rapports de l'organe de révision, rapports d'activité ou d'autres documents (avec commination d'amende) |  | Fr. 500.- | à | Fr. 1000.- |
+|  | l) | Condamnation au versement d'amendes en cas de non-présentation des états financiers annuels, rapports de l'organe de révision, rapport d'activité ou d'autres documents |  | Fr. 330.- | à | Fr. 4000.- |
+|  | m) | Travaux administratifs (selon le temps requis) |  | Fr. 100.- | à | Fr. 350.-/H |
+|  | n) | Autres mesures relevant du droit de la surveillance (selon le temps requis) |  | Fr. 100.- | à | Fr. 350.-/H |
+|  | o) | Frais liés à des demandes de renseignements, de liste de fondations ou de copies de pièces |  | Fr. 50.- | à | Fr. 500.- |
 
 # Chapitre IV Département de la santé et de l'action sociale
 
@@ -420,16 +434,7 @@ arrête
 | 5. | Frais occasionnés par le contrôle des comptes effectués par l'autorité fiscale au sens de l'article 253 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI <sup>[^25]</sup> ) |  | Fr. 250.- | à | Fr. 5000.- |
 | 6. | Autres études faites pour les contribuables ou les mandataires et conseils |  |  |  | Fr. 200.- par heure |
 | 7. | Décision sur recours en matière de Registre foncier |  | Fr. 90.- | à | Fr. 900.- |
-| 8. | En matière de surveillance des fondations : |  |  |  |  |
-|  | a) | Emolument annuel de surveillance (en fonction de la fortune) | Fr. 300.- | à | Fr. 5000.- |
-|  | b) | Mise sous surveillance, modification de statuts, dispense d'organe de révision, liquidation totale, dissolution, fusion, reprise de patrimoine | Fr. 300.- | à | Fr. 4000.- |
-|  | c) | Examen de règlement, de modification de règlement, de contrats, de conventions et de plans de répartition | Fr. 300.- | à | Fr. 4000.- |
-|  | d) | Inscription, modification ou radiation d'une mention au registre de la prévoyance professionnelle | Fr. 300.- | à | Fr. 2000.- |
-|  | e) | Décision sur plainte ou tout autre acte | Fr. 300.- | à | Fr. 5000.- |
-|  | f) | Mesures propres à éliminer les insuffisances constatées | Fr. 1000.- | à | Fr. 5000.- |
-|  | g) | Frais liés à des demandes de renseignements, de liste des fondations ou de copie de pièces | Fr. 50.- | à | Fr. 500.- |
-|  | h) | Demandes telles que prolongation de délai, dispense, etc. | Fr. 100.- | à | Fr. 500.- |
-|  | i) | Frais de rappel et de sommation | Fr. 200.- | à | Fr. 500.- |
+| 8. | ... |  |  |  |  |
 
 # Chapitre VIII Dispositions en matière de contentieux administratif
 
@@ -550,7 +555,7 @@ Ces émoluments sont perçus par le Département des infrastructures.
 [^21]: Loi du 11.12.1989 concernant l'aliénation d'appartements loués (BLV 840.13)
 [^22]: Historique: Modif. 12 du 10.08.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.09.2005) / Modif. 17 du 30.11.2005 (Modification Al. 1 ch.1,2,8,9,10; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.19,20; entrée en vigueur au 01.01.2006) / Modif. 20 du 21.12.2005 (Modification Al. 1 ch.18; entrée en vigueur au 01.02.2006) / Modif. 28 du 16.06.2010 (Abrogation Al. 1 ch.18; entrée en vigueur au 25.06.2010) / Modif. 30 du 16.03.2011 (Introduction Al. 1 ch.21; entrée en vigueur au 01.04.2011)
 [^23]: Historique: Modif. 35 du 18.05.2016 (Modification ; entrée en vigueur au 01.01.2017)
-[^24]: Historique: Modif. 3 du 05.02.2003 (Modification Art. 7; entrée en vigueur au 01.03.2003) / Modif. 7 du 23.06.2004 (Introduction Al. 1 ch.8; entrée en vigueur au 01.07.2004) / Modif. 11 du 22.06.2005 (Modification Al. 1 ch.8; entrée en vigueur au 01.07.2005) / Modif. 25 du 20.12.2006 (Modification Al. 1 a-h; entrée en vigueur au 01.03.2007; Introduction Al. 1 i; entrée en vigueur au 01.03.2007) / Modif. 26 du 05.11.2008 (Introduction Art. 3, Al. 1 ch.35; entrée en vigueur au 01.01.2009; Abrogation Al. 1 ch.8; entrée en vigueur au 01.01.2009) / Modif. 35 du 18.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2017)
+[^24]: Historique: Modif. 3 du 05.02.2003 (Modification Art. 7; entrée en vigueur au 01.03.2003) / Modif. 7 du 23.06.2004 (Introduction Al. 1 ch.8; entrée en vigueur au 01.07.2004) / Modif. 11 du 22.06.2005 (Modification Al. 1 ch.8; entrée en vigueur au 01.07.2005) / Modif. 25 du 20.12.2006 (Modification Al. 1 a-h; entrée en vigueur au 01.03.2007; Introduction Al. 1 i; entrée en vigueur au 01.03.2007) / Modif. 26 du 05.11.2008 (Abrogation Al. 1 ch.8; entrée en vigueur au 01.01.2009) / Modif. 35 du 18.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2017)
 [^25]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^26]: Règlement du 22.10.1997 fixant la procédure de recours devant les autorités administratives inférieures ( BLV 172.53.1). Abrogé par arrêté du 24.03.2010 épurant la législation vaudoise à fin 2009
 [^27]: Historique: Modif. 15 du 09.11.2005 (Modification Al. 1, 4; entrée en vigueur au 01.12.2005; Abrogation Al. 2, 3; entrée en vigueur au 01.12.2005)
