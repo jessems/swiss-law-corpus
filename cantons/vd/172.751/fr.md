@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VD"
 number: "172.751"
-title: "DÉCRET créant un fonds de roulement: «Véhicules à moteur de l'administration cantonale»"
+title: "DÉCRET créant un fonds de roulement \"Véhicules à moteur de l'administration cantonale\""
 lang: "fr"
-version: "1993-01-29"
-source: "https://www.lexfind.ch/tolv/96503/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/96511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19028"
 format: "pdf"
 ---
 
-Adopté le 24.05.1954, entrée en vigueur le 16.07.1954 - Etat au 01.04.2004 (en vigueur)
+Adopté le 24.05.1954, entrée en vigueur le 16.07.1954 - Etat au 01.01.2009 (en vigueur)
 
 DÉCRET
 172.751
-créant un fonds de roulement: «Véhicules à moteur de l'administration cantonale»
+créant un fonds de roulement "Véhicules à moteur de l'administration cantonale"
 (DF-VMA)
 du 24 mai 1954
 
@@ -28,36 +28,42 @@ Art. 1
 Un compte spécial est ouvert dans la comptabilité de l'Etat pour l'achat de tous les véhicules à moteur.
 
 Art. 2
+
+5
+
 1
 
-Des amortissements suffisants seront prévus chaque année au budget des départements intéressés pour les achats des
-véhicules à moteur mis à leur disposition.
+Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes pour l'ensemble des
+achats des véhicules à moteur mis à la disposition des départements.
 2
 
 Le produit de la vente des véhicules usagés sera porté au crédit de ce compte.
 
-Art. 3 1, 2, 3, 4
+Art. 3
+
+1, 2, 3, 4, 5
+
 1
 
-Le Conseil d'Etat autorise, sur préavis du département intéressé et du Département de la justice, de la police et des affaires
-militairesA, les acquisitions prévues par le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour
-une somme excédant 2 750 000 francs sans une nouvelle décision du Grand Conseil.
+Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les
+acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une
+somme excédant 2'750'000 francs sans une nouvelle décision du Grand Conseil.
 Art. 4
 1
 
 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 27, chiffre 3,
 de la constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 16.07.1954.
+Entrée en vigueur : 16.07.1954.
 
 Tableau des modifications ( DF-VMA )
 
 172.751
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2009
 
-Décret créant un fonds de roulement: «Véhicules à moteur de
-l'administration cantonale» (DF-VMA)
+Décret créant un fonds de roulement "Véhicules à moteur de
+l'administration cantonale" (DF-VMA)
 du 24.05.1954
 
 (RA/FAO 1954 106)
@@ -129,7 +135,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 ev le 17.11.1978
 
@@ -162,7 +168,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 ev le 29.07.1986
 
@@ -195,7 +201,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 ev le 29.01.1993
 
@@ -205,7 +211,34 @@ bloc le 16.11.1992
 
 Alinéa(s)
 
-historique article
+172.751-05
+
+modif. en
+
+(RA/FAO 30.12.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+
+bloc le 17.12.2008
+Art.
+2
+3
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+historique
+historique
 
 172.751
 
@@ -215,11 +248,6 @@ en vigueur
 
 lien vers acte en vigueur
 
-Décret créant un fonds de roulement: «Véhicules à moteur de l'administration
-cantonale» (DF-VMA)
+Décret créant un fonds de roulement "Véhicules à moteur de l'administration
+cantonale" (DF-VMA)
 du 24.05.1954
-Art. 3
-
-lien vers article
-
-Comm. A :
