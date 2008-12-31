@@ -3,169 +3,132 @@ jurisdiction: "ZG"
 number: "414.131"
 title: "Promotionsordnung für das Kantonale Gymnasium Menzingen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/105402/de"
+version: "2009-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.131/versions/151/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.131
 
-Promotionsordnung
-für das Kantonale Gymnasium Menzingen
-vom 26. Juni 20021)
-Die Schulkommission der Kantonsschule Zug und
-des Kantonalen Gymnasiums Menzingen,
-gestützt auf § 5 Abs. 3 des Gesetzes über die kantonalen Schulen vom 27. September 19902),
+Promotionsordnung für das Kantonale Gymnasium Menzingen
+
+Vom 26. Juni 2002 (Stand 1. Januar 2009)
+
+Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
+
+gestützt auf § 5 Abs. 3 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^1],
+
 beschliessen:
 
-§1
-Zeugnis
-1
-Schülerinnen und Schülern wird Ende jeden Semesters ein Zeugnis ausgestellt.
-2
-Das Zeugnis enthält den Promotionsentscheid, Angaben über die Leistungen in den einzelnen Fächern, bestätigt den Besuch des Unterrichts in weiteren Fächern und vermerkt die Absenzen für das abgelaufene Semester.
-3
-In der Rubrik Bemerkungen werden längere Absenzen begründet sowie
-Ein- und Austritte während des Semesters eingetragen. Bemerkungen allgemeiner Art wie Charaktereigenschaften, Arbeitshaltung usw. sind im Zeugnis
-zu unterlassen oder, wenn nötig, in einem Begleitschreiben zu erwähnen.
-4
-Für die Leistungen werden folgende ganze und dazwischenliegende halbe Noten erteilt:
-6 = sehr gut
-3 = ungenügend
-5 = gut
-2 = schwach
-4 = genügend
-1 = sehr schwach
+###### § 1 Zeugnis
 
-1)
-2)
+<sup>1</sup> Schülerinnen und Schülern wird Ende jeden Semesters ein Zeugnis ausgestellt.
+
+<sup>2</sup> Das Zeugnis enthält den Promotionsentscheid, Angaben über die Leistungen in den einzelnen Fächern, bestätigt den Besuch des Unterrichts in weiteren Fächern und vermerkt die Absenzen für das abgelaufene Semester.
+
+<sup>3</sup> In der Rubrik Bemerkungen werden längere Absenzen begründet sowie Ein- und Austritte während des Semesters eingetragen. Bemerkungen allgemeiner Art wie Charaktereigenschaften, Arbeitshaltung usw. sind im Zeugnis zu unterlassen oder, wenn nötig, in einem Begleitschreiben zu erwähnen.
+
+<sup>4</sup> Für die Leistungen werden folgende ganze und dazwischenliegende halbe Noten erteilt:
+
+- a) 6 = sehr gut
+- b) 5 = gut
+- c) 4 = genügend
+- d) 3 = ungenügend
+- e) 2 = schwach
+- f) 1 = sehr schwach
+
+###### § 2 Zwischenberichte
+
+<sup>1</sup> In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer Klasse. In einem Zwischenbericht orientiert sie die provisorisch promovierten oder gefährdeten Schülerinnen und Schüler sowie im Regelfall deren Eltern.
+
+<sup>2</sup> Die Termine für den Zwischenbericht werden zu Beginn des Schuljahres von der Schulleitung festgelegt.
+
+###### § 3 Promotionsfächer
+
+<sup>1</sup> Promotionsfächer sind:
+
+- a) \* 1. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Latein oder Italienisch), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach
+- b) \* 2. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach
+- c) \* 3. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach
+- d) \* 4. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein), Geistes- und Sozialwissenschaften, Mathematik, Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach, Maturaarbeit (1. Semester)
+
+###### § 4 Provisorische Promotion
+
+<sup>1</sup> Schülerinnen und Schüler werden nur provisorisch promoviert,
+
+- a) wenn in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
+- b) \* wenn mehr als vier Noten unter 4,00 erteilt wurden.
+
+###### § 5 Rückversetzung
+
+<sup>1</sup> Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen für eine provisorische Promotion innerhalb dreier aufeinanderfolgender Semester zweimal erfüllt sind. Die Aufnahme in die nächsttiefere Klasse erfolgt provisorisch.
+
+<sup>2</sup> Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion beginnt neu. Dies gilt nur, wenn der Antrag auf freiwillige Repetition im Anschluss an eine gültige Promotion vor Unterrichtsaufnahme im neuen Semester gestellt wird. Bei Antrag auf freiwillige Repetition während des Semesters entscheidet die Rektorin bzw. der Rektor über die Art der Aufnahme in die neue Klasse.
+
+<sup>3</sup> Im Semester, in welchem die Maturitätsprüfung abgelegt wird, darf eine Schülerin bzw. ein Schüler nicht zurückversetzt werden.
+
+<sup>4</sup> Bei Rückversetzung oder freiwilliger Repetition besteht kein Anspruch auf die Neuführung eines bisher besuchten Faches.
+
+###### § 6 Wegweisung von der Schule
+
+<sup>1</sup> Schülerinnen und Schüler müssen die Schule verlassen, wenn die Bedingungen für eine Rückversetzung ein zweites Mal erfüllt sind. Dies gilt auch bei freiwilliger Repetition.
+
+<sup>2</sup> Zudem müssen Schülerinnen und Schüler die Schule verlassen,
+
+- a) \* wenn sie am Ende des 2. Semesters der 1. Klasse nur provisorisch promoviert werden können;
+- b) wenn sie bei einer Rückversetzung oder bei freiwilliger Repetition mit provisorischer Aufnahme die Promotionsbedingungen im ersten oder zweiten Semester nach dem Eintritt in die neue Klasse nicht erfüllen.
+
+<sup>3</sup> Bei Nichtbestehen der Maturitätsprüfung kann die oberste Klasse einmal wiederholt werden, auch wenn früher bereits einmal eine Rückversetzung erfolgt ist.
+
+<sup>4</sup> Eine Wegweisung von der Schule ist auch aus disziplinarischen Gründen möglich. Näheres wird in der Disziplinarordnung geregelt.
+
+###### § 7 Promotionskonferenz
+
+<sup>1</sup> Die Promotionskonferenz entscheidet über die definitive oder provisorische Promotion, über die Rückversetzung und über die Wegweisung von der Schule aufgrund der Bestimmungen dieses Reglementes.
+
+<sup>2</sup> In ausserordentlichen Fällen kann die Promotionskonferenz Entscheide fällen, die von den Bestimmungen der Paragraphen 4–6 abweichen. In diesen Fällen ist für die betreffenden Schülerinnen und Schüler die Promotionskonferenz wenn möglich gesondert und vor der Notenkonferenz durchzuführen. Der Beschluss ist in der Notenkonferenz bekannt zu geben.
+
+<sup>3</sup> Stimmrecht in der Promotionskonferenz haben die Rektorin bzw. der Rektor, die Klassenlehrerin bzw. der Klassenlehrer und jene Lehrpersonen, die die Schülerin oder den Schüler in obligatorischen Fächern unterrichten. Für Entscheide gilt das einfache Mehr der Anwesenden. Bei Stimmengleichheit liegt der Stichentscheid bei der Klassenlehrerin bzw. beim Klassenlehrer.
+
+<sup>4</sup> In der Regel werden die Promotionskonferenzen der Klassen zur Notenkonferenz der Schule zusammengefasst.
+
+<sup>5</sup> Promotions- und Notenkonferenz werden von der Rektorin bzw. vom Rektor geleitet.
+
+###### § 8 \* …
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 2002 in Kraft.
+
+<sup>2</sup> Die Bestimmungen von § 3 und § 4 Bst. b) gelten erstmals für Schülerinnen und Schüler, die im Schuljahr 2008/2009 in die erste Klasse des kantonalen Gymnasiums Menzingen eingetreten sind.
 
 GS 27, 451
-BGS 414.11
 
-1
-2. A. – 1. 8. 2008 – 5
+# Änderungstabelle - Nach Beschluss
 
-414.131
-§2
-Zwischenberichte
-1
-In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit den Fachlehrpersonen den Stand der Leistungen ihrer Klasse.
-In einem Zwischenbericht orientiert sie die provisorisch promovierten oder
-gefährdeten Schülerinnen und Schüler sowie im Regelfall deren Eltern.
-2
-Die Termine für den Zwischenbericht werden zu Beginn des Schuljahres
-von der Schulleitung festgelegt.
-§ 31)
-Promotionsfächer
-Promotionsfächer sind:
-1. Klasse:
-Deutsch, Französisch, dritte Sprache (Englisch, Latein oder Italienisch),
-Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches
-Gestalten oder Musik, Schwerpunktfach
-2. Klasse
-Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein),
-Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie,
-Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach
-3. Klasse
-Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein),
-Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches
-Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach
-4. Klasse
-Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein),
-Geistes- und Sozialwissenschaften, Mathematik, Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach, Maturaarbeit (1. Semester)
-§4
-Provisorische Promotion
-Schülerinnen und Schüler werden nur provisorisch promoviert,
-a) wenn in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
-b) wenn mehr als vier Noten unter 4,00 erteilt wurden.1)
-1)
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.06.2002 | 01.08.2002 | Erlass | Erstfassung | GS 27, 451 |
+| 13.01.2003 | 01.01.2003 | § 6 Abs. 2, a) | geändert | GS 27, 623 |
+| 12.06.2008 | 01.08.2008 | § 3 Abs. 1, a) | geändert | GS 29, 789 |
+| 12.06.2008 | 01.08.2008 | § 3 Abs. 1, b) | geändert | GS 29, 789 |
+| 12.06.2008 | 01.08.2008 | § 3 Abs. 1, c) | geändert | GS 29, 789 |
+| 12.06.2008 | 01.08.2008 | § 3 Abs. 1, d) | geändert | GS 29, 789 |
+| 12.06.2008 | 01.08.2008 | § 4 Abs. 1, b) | geändert | GS 29, 789 |
+| 22.12.2008 | 01.01.2009 | § 8 | aufgehoben | GS 29, 1063 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Fassung gemäss Änderung vom 12. Juni 2008 (GS 29, 789); in Kraft am 1. Aug. 2008.
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.06.2002 | 01.08.2002 | Erstfassung | GS 27, 451 |
+| § 3 Abs. 1, a) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
+| § 3 Abs. 1, b) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
+| § 3 Abs. 1, c) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
+| § 3 Abs. 1, d) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
+| § 4 Abs. 1, b) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
+| § 6 Abs. 2, a) | 13.01.2003 | 01.01.2003 | geändert | GS 27, 623 |
+| § 8 | 22.12.2008 | 01.01.2009 | aufgehoben | GS 29, 1063 |
 
-414.131
-§5
-Rückversetzung
-1
-Schülerinnen und Schüler werden zurückversetzt, sobald die Bedingungen für eine provisorische Promotion innerhalb dreier aufeinanderfolgender
-Semester zweimal erfüllt sind. Die Aufnahme in die nächsttiefere Klasse erfolgt provisorisch.
-2
-Bei einer freiwilligen Repetition erfolgt die Aufnahme in die nächsttiefere Klasse definitiv und die Zählung der provisorischen Promotion beginnt neu.
-Dies gilt nur, wenn der Antrag auf freiwillige Repetition im Anschluss an eine
-gültige Promotion vor Unterrichtsaufnahme im neuen Semester gestellt wird.
-Bei Antrag auf freiwillige Repetition während des Semesters entscheidet die
-Rektorin bzw. der Rektor über die Art der Aufnahme in die neue Klasse.
-3
-Im Semester, in welchem die Maturitätsprüfung abgelegt wird, darf eine
-Schülerin bzw. ein Schüler nicht zurückversetzt werden.
-4
-Bei Rückversetzung oder freiwilliger Repetition besteht kein Anspruch
-auf die Neuführung eines bisher besuchten Faches.
-§6
-Wegweisung von der Schule
-1
-Schülerinnen und Schüler müssen die Schule verlassen, wenn die Bedingungen für eine Rückversetzung ein zweites Mal erfüllt sind. Dies gilt
-auch bei freiwilliger Repetition.
-2
-Zudem müssen Schülerinnen und Schüler die Schule verlassen,
-a) wenn sie am Ende des 2. Semesters der 1. Klasse nur provisorisch promoviert werden können;1)
-b) wenn sie bei einer Rückversetzung oder bei freiwilliger Repetition mit
-provisorischer Aufnahme die Promotionsbedingungen im ersten oder
-zweiten Semester nach dem Eintritt in die neue Klasse nicht erfüllen.
-3
-Bei Nichtbestehen der Maturitätsprüfung kann die oberste Klasse einmal
-wiederholt werden, auch wenn früher bereits einmal eine Rückversetzung erfolgt ist.
-4
-Eine Wegweisung von der Schule ist auch aus disziplinarischen Gründen
-möglich. Näheres wird in der Disziplinarordnung geregelt.
-§7
-Promotionskonferenz
-1
-Die Promotionskonferenz entscheidet über die definitive oder provisorische Promotion, über die Rückversetzung und über die Wegweisung von der
-Schule aufgrund der Bestimmungen dieses Reglementes.
-1)
-
-Fassung gemäss Änderung vom 13. Jan. 2003 (GS 27, 623); in Kraft am 1. Jan. 2003.
-
-3
-2. A. – 1. 8. 2008 – 5
-
-414.131
-2
-In ausserordentlichen Fällen kann die Promotionskonferenz Entscheide
-fällen, die von den Bestimmungen der Paragraphen 4–6 abweichen. In diesen
-Fällen ist für die betreffenden Schülerinnen und Schüler die Promotionskonferenz wenn möglich gesondert und vor der Notenkonferenz durchzuführen.
-Der Beschluss ist in der Notenkonferenz bekannt zu geben.
-3
-Stimmrecht in der Promotionskonferenz haben die Rektorin bzw. der
-Rektor, die Klassenlehrerin bzw. der Klassenlehrer und jene Lehrpersonen,
-die die Schülerin oder den Schüler in obligatorischen Fächern unterrichten.
-Für Entscheide gilt das einfache Mehr der Anwesenden. Bei Stimmengleichheit liegt der Stichentscheid bei der Klassenlehrerin bzw. beim Klassenlehrer.
-4
-In der Regel werden die Promotionskonferenzen der Klassen zur Notenkonferenz der Schule zusammengefasst.
-5
-Promotions- und Notenkonferenz werden von der Rektorin bzw. vom
-Rektor geleitet.
-
-§8
-Rechtsmittel
-1
-Gegen einzelne Bewertungen im Semesterzeugnis kann gemäss § 84
-Bst. b des Schulgesetzes1) innert 20 Tagen seit der Mitteilung bei der Schulkommission Einsprache erhoben werden. Der Entscheid ist endgültig, wenn
-die angefochtene Bewertung keinen Einfluss auf die Promotion hat.
-2
-Gegen nicht endgültige Einspracheentscheide der Schulkommission
-kann gemäss § 85 Abs. 1 Bst. c des Schulgesetzes1) innert 20 Tagen seit der
-Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
-§9
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2002 in Kraft.
-
-1)
-
-4
-
-BGS 412.11
+[^1]: BGS 414.11
