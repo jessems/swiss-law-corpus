@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/16519/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/16520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -13,73 +13,79 @@ Strassenverkehr: V
 
 952.200
 
-Verordnung über den Strassenverkehr
+Verordnung über den Strassenverkehr1)
 Vom 7. Dezember 1964
-Der Regierungsrat des Kantons Basel-Stadt, in Vollziehung des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 19581) und
+Der Regierungsrat des Kantons Basel-Stadt, in Vollziehung des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 19582) und
 gestützt auf § 2 des Polizeistrafgesetzes für den Kanton Basel-Stadt
-vom 23. September 18722), in der Fassung vom 12. Dezember 1941,
+vom 23. September 18723), in der Fassung vom 12. Dezember 1941,
 sowie gestützt auf das Gesetz über die Verwaltungsgebühren vom
-31. März 19213), erlässt folgende Verordnung über den Strassenverkehr:
+31. März 19214), erlässt folgende Verordnung über den Strassenverkehr:
 
 I. Zuständigkeit
 Aufsicht und Vollzug
-§ 1. Das Sicherheitsdepartement4) ist zuständig zur Aufsicht über den
-Strassenverkehr und für den Vollzug der entsprechenden Vorschriften,
-soweit im folgenden nichts anderes bestimmt wird.
+§ 1. Das Justiz- und Sicherheitsdepartement ist zuständig zur Aufsicht über den Strassenverkehr und für den Vollzug der entsprechenden Vorschriften, soweit im folgenden nichts anderes bestimmt wird.
 Die Verkehrsabteilung der Kantonspolizei
-§ 2. Das Sicherheitsdepartement5) kann den Vollzug von Bestimmungen über den Strassenverkehr der Verkehrsabteilung der Kantonspolizei übertragen.
+§ 2. Das Justiz- und Sicherheitsdepartement kann den Vollzug von
+Bestimmungen über den Strassenverkehr der Verkehrsabteilung der
+Kantonspolizei übertragen.
 Erlass von Verkehrsanordnungen
-§ 3. Die im Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 in Art. 3 vorgesehenen Fahrverbote, Verkehrsbeschränkungen, Verkehrsanordnungen und Massnahmen, durch welche örtlich
+§ 3.5) Die im Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 in Art. 3 vorgesehenen Fahrverbote, Verkehrsbeschränkungen, Verkehrsanordnungen und Massnahmen, durch welche örtlich
 oder zeitlich begrenzte Regelungen des Strassenverkehrs getroffen
 werden, erlässt für das Stadtgebiet und für die Kantonsstrassen in den
-Landgemeinden das Sicherheitsdepartement6). In den Landgemeinden
-ist für die Gemeindestrassen die Gemeinde zu solchen Anordnungen
-befugt; sie bedürfen der Genehmigung des Sicherheitsdepartements.6)
+Gemeinden Bettingen und Riehen unter Vorbehalt der temporären
+Anordnungen gemäss § 7 Abs. 2 das Bau- und Verkehrsdepartement.
+Das Justiz- und Sicherheitsdepartement ist vorgängig anzuhören. In
+den Gemeinden Bettingen und Riehen ist für die Gemeindestrassen
 
 1)
 
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 125 (wirksam seit 1. 1. 2009, publiziert am
+18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1; 2; 4; 10; 11 Abs. 1 und 2; 15 Abs.
+1; 16 Abs. 2; 17 Abs. 1; 18; 36 Abs. 2 sowie Titel zu § 38).
+2)
 Titel jetzt: Strassenverkehrsgesetz (SVG, SR 741.01).
+3)
 Das Polizeistrafgesetz von 1872 ist aufgehoben; eine – der alten Regelung nicht
 mehr entsprechende – Bestimmung über das Verordnungsrecht des RR findet
 sich in § 2 des Kantonalen Übertretungsstrafgesetzes vom 15. 6. 1978.
-3)
-Jetzt gilt das G über die Verwaltungsgebühren vom 9. 3. 1972.
 4)
-§§ 1, 2, 3 Abs. 1, 4, 6, 9, 10, 15 Abs. 1, 18, 20 Abs. 1, 36 Abs. 2 sowie Ziff. IV:
-Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in
-«Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom 14. 9. 2004
-(wirksam seit 1. 1. 2005).
+Jetzt gilt das G über die Verwaltungsgebühren vom 9. 3. 1972.
 5)
-§ 2: Siehe Fussnote 4.
-6)
-§ 3 Abs. 1 in der Fassung des RRB vom 9. 1. 1996 (wirksam seit 1. 1. 1996, publiziert am 17. 1. 1996). Siehe auch Fussnote 4.
-2)
+§ 3 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
 Strassenverkehr
 
+die Gemeinde zu solchen Anordnungen befugt; sie bedürfen der Genehmigung des Bau- und Verkehrsdepartements und des Justiz- und
+Sicherheitsdepartements.
 2
-
-In den Landgemeinden sind folgende Strassenzüge Kantonsstrassen:
+In den Gemeinden Bettingen und Riehen sind folgende Strassenzüge
+Kantonsstrassen:
 In Riehen:
-Äussere Baselstrasse Bettingerstrasse
+
+Äussere Baselstrasse
 Baselstrasse
-Rauracherstrasse
 Lörracherstrasse
-Hörnliallee
 Weilstrasse
-Grenzacherstrasse
 Inzlingerstrasse
-In Bettingen: Hauptstrasse Chrischonarain Hohe Strasse
+In Bettingen: Hauptstrasse
+Chrischonarain
+
+Bettingerstrasse
+Rauracherstrasse
+Hörnliallee
+Grenzacherstrasse
+Hohe Strasse
+
 Polizeiliche Bewilligungen
 § 4. Für die Erteilung von polizeilichen Bewilligungen, die sich auf
 den Strassenverkehr beziehen und von allgemeiner Art oder längerer
-Dauer sind, ist für das ganze Kantonsgebiet das Sicherheitsdepartement7) unter dem Vorbehalt der Vorschriften über die Aufsicht und die
-Benützung der Allmend zuständig.
+Dauer sind, ist für das ganze Kantonsgebiet das Justiz- und Sicherheitsdepartement unter dem Vorbehalt der Vorschriften über die Aufsicht
+und die Benützung der Allmend zuständig.
 Polizeiliche Anordnungen
 § 5. Zu kurzfristigen polizeilichen Anordnungen im Strassenverkehr
 ist jeder Angehörige des Polizeikorps befugt. Als solche Anordnungen
@@ -89,74 +95,62 @@ für die Strassenbenützer verständliche Zeichen gibt.
 Die Angehörigen des Polizeikorps sind befugt, in Ausnahmefällen
 von den Verkehrsregeln abweichende Anordnungen zu treffen, falls
 Verkehrsabwicklung oder Verkehrssicherheit dies erfordern (SVG
-Art. 27, SSV Art. 488)).
+Art. 27, SSV Art. 486)).
 Allmendbewilligungen
-§ 6. Die Bewilligungen zur vorübergehenden Benützung der Allmend gemäss § 14 des Allmendgesetzes und § 133 des Polizeistrafgesetzes9) werden vom Baudepartement erteilt (§ 19 Ziff. 9 des G betreffend
-die Organisation des Baudepartementes10)), soweit nicht Vorschriften
-über die Märkte und Messen das Sicherheitsdepartement11) als zuständig bezeichnen. Die Organe des Baudepartementes haben, bevor sie
-Bewilligungen erteilen, welche eine Beeinträchtigung des Strassenverkehrs bewirken können, die Zustimmung der Verkehrsabteilung der
-Kantonspolizei einzuholen. Die Zustimmung kann für gewisse Fälle
-allgemein erteilt werden.
+§ 6.7) Die Bewilligungen zur vorübergehenden Benützung der Allmend gemäss § 14 des Allmendgesetzes und § 56 des Kantonalen Übertretungsstrafgesetzes werden vom Bau- und Verkehrsdepartement erteilt, soweit nicht Vorschriften über die Märkte und Messen das Präsidialdepartement als zuständig bezeichnen. Die Organe des Bau- und Verkehrsdepartements haben, bevor sie Bewilligungen erteilen, welche
+eine Beeinträchtigung des Strassenverkehrs bewirken können, die Zustimmung der Verkehrsabteilung der Kantonspolizei einzuholen. Die
+Zustimmung kann für gewisse Fälle allgemein erteilt werden.
 
+6)
 7)
 
-§ 4: Siehe Fussnote 4.
-Jetzt: Art. 67 der Signalisationsverordnung vom 5. 9. 1979.
-§ 6: Das Polizeistrafgesetz ist aufgehoben; siehe jetzt § 56 des Kantonalen
-Übertretungsstrafgesetzes vom 15. 6. 1978.
-10)
-§ 6: Dieses G ist aufgehoben worden durch das Organisationsgesetz vom 22. 4.
-1976 (§ 53 Ziff. 4).
-11)
-§ 6: Siehe Fussnote 4.
-8)
-9)
-
 2
+
+Jetzt: Art. 67 der Signalisationsverordnung vom 5. 9. 1979.
+§ 6 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 Strassenverkehr: V
 
 952.200
 
 Zuständigkeit für die Anordnung von Verkehrseinrichtungen
-§ 7. Für die Anordnung von Signalen, Markierungen, Schranken und
-Leiteinrichtungen (SVG Art. 5, SSV) im Bereiche öffentlicher Strassen
-sowie für die Planung und den Betrieb von Lichtsignalanlagen ist die
-Verkehrsabteilung der Kantonspolizei zuständig. Die Beschaffung und
-Ausführung dieser Einrichtungen, mit Ausnahme der Lichtsignalanlagen, besorgt das Baudepartement.
+§ 7.8) Für die permanente Anordnung von Signalen, Markierungen,
+Schranken und Leiteinrichtungen (SVG Art. 5, SSV) im Bereiche öffentlicher Strassen sowie für die Planung und den Betrieb von Lichtsignalanlagen ist das Amt für Mobilität des Bau- und Verkehrsdepartements zuständig.
 2
-Mobile Einrichtungen zur Signalisation und Abschrankung dürfen
-im Bereiche öffentlicher Strassen nur verwendet werden, wenn sie die
-Anschrift des Eigentümers tragen.12)
+Für die temporäre Anordnung von Signalen, Markierungen, Schranken und Leiteinrichtungen (SVG Art. 5, SSV) im Zusammenhang mit
+Baustellen oder Veranstaltungen im Bereiche öffentlicher Strassen ist
+die Abteilung Verkehr der Kantonspolizei zuständig. Die Beschaffung
+und Ausführung dieser Einrichtungen besorgt das Bau- und Verkehrsdepartement.
 3
 Die Verkehrsabteilung der Kantonspolizei hat die Aufsicht über die
-Verkehrseinrichtungen (SSV Art. 7813)).
+Verkehrseinrichtungen (SSV Art. 789)).
 4
-Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsmassnahmen nach sich ziehen, ist die Verkehrsabteilung der Kantonspolizei anzuhören (SSV Art. 82 Abs. 214)).
+Das Amt für Mobilität des Bau- und Verkehrsdepartements hat
+unter Mitwirkung der Abteilung Verkehr der Kantonspolizei die Aufsicht über die Verkehrseinrichtungen (SSV Art. 78).
+5
+Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsmassnahmen nach sich ziehen, ist die Verkehrsabteilung der Kantonspolizei und das Amt für Mobilität des Bau- und Verkehrsdepartements anzuhören (SSV Art. 82 Abs. 210)).
 Anordnung der Blutprobe
 § 8. Offiziere, Kommissäre und Wachtmeister des Polizeikorps sind
 ermächtigt, bei Anzeichen von Angetrunkenheit die Blutprobe an
 Fahrzeugführern und an Unfällen beteiligten Strassenbenützern anzuordnen (SVG Art. 55).
 Rekurs an den Regierungsrat
-§ 9.15) Gegen Entscheide der Verkehrsabteilung der Kantonspolizei
-kann an das Sicherheitsdepartement16) rekurriert werden. Im übrigen
-gelten die Bestimmungen von § 41ff. des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt vom 22. April 1976.
+§ 9.11) Gegen Entscheide der Verkehrsabteilung der Kantonspolizei
+kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Rekurse gegen Entscheide des Amts für Mobilität sind ans Bau- und Verkehrsdepartement zu richten. Im Übrigen gelten die Bestimmungen
+von § 41ff. des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel- Stadt vom 22. April 1976.
 
-12)
+8)
 
-§ 7 Abs. 2 eingefügt durch V vom 19. 12. 1972; dadurch wurden die bisherigen
-Abs. 2 und 3 zu Abs. 3 und 4.
+§ 7: Abs. 1 und 2 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110); Abs. 4 eingefügt durch dieselbe V; dadurch wurde der bisherige Abs. 4 zu Abs. 5.
+9)
 Jetzt: Art. 105 der Signalisationsverordnung vom 5. 9. 1979.
-14)
+10)
 Jetzt: Art. 107 Abs. 6 der Signalisationsverordnung vom 5. 9. 1979.
-15)
-§ 9 in der Fassung der V vom 20. 9. 1977.
-16)
-§ 9: Siehe Fussnote 4.
-13)
+11)
+§ 9 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 3
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
@@ -165,17 +159,18 @@ Strassenverkehr
 II. Strassenverkehrsvorschriften
 vorschriften für das parkieren von transportmitteln
 Parkieren
-§ 10. Das Sicherheitsdepartement17) kann unter dem Vorbehalt der
-Bestimmungen über die Benützung der Allmend Vorschriften für das
-Parkieren mit Parkuhren, mit Parkscheiben und dergleichen erlassen.
+§ 10. Das Bau- und Verkehrsdepartement kann unter dem Vorbehalt
+der Bestimmungen über die Benützung der Allmend Vorschriften für
+das Parkieren mit Parkuhren, mit Parkscheiben und dergleichen erlassen.
 Parkieren in besonderen Fällen
-§ 11.18) Die Bewilligung, Motorfahrzeuge und Anhänger ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen kurzfristig abzustellen (VRV Art. 20), kann durch die Verkehrsabteilung der Kantonspolizei erteilt werden. Das Abstellen für länger als 3 Tage bedarf
-einer Bewilligung des Baudepartements.
+§ 11.12) Die Bewilligung, Motorfahrzeuge und Anhänger ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen kurzfristig abzustellen (VRV Art. 20), kann durch die Verkehrsabteilung der Kantonspolizei erteilt werden. Das Abstellen für länger als 3 Tage bedarf
+einer Bewilligung des Bau- und Verkehrsdepartements.
 2
 Das Parkieren von Motorfahrzeugen mit mehr als 1200 kg Nutzlast
 sowie von Anhängern aller Art über Nacht auf der Allmend ist ausserhalb von dafür besonders gekennzeichneten Parkplätzen verboten. In
 begründeten Fällen kann die Verkehrsabteilung der Kantonspolizei im
-Einvernehmen mit dem Baudepartement Ausnahmen gestatten.
+Einvernehmen mit dem Bau- und Verkehrsdepartement Ausnahmen
+gestatten.
 3
 Das Reservieren von Parkraum ist nur mit Bewilligung der Verkehrsabteilung der Kantonspolizei gestattet. Mit dem Aufstellen der erforderlichen Signale kann der Bewilligungsinhaber beauftragt werden.
 Das erforderliche Signalisationsmaterial für kurzfristige Anordnungen
@@ -189,12 +184,10 @@ durch die Polizeiorgane wegzuschaffen und unterzubringen; dem Halter ist die erf
 2
 Für die Wegschaffung und Unterbringung ist eine Gebühr zu erheben.
 
-17)
-18)
+12)
 
 4
 
-§ 10: Siehe Fussnote 4.
 § 11 erhielt durch V vom 19. 12. 1972 eine neue Fassung; Abs. 2 wurde durch V
 vom 10. 12. 1974 erneut abgeändert.
 
@@ -212,11 +205,11 @@ können, ist das Fahrzeug wegzuschleppen.
 
 vorschriften in bezug auf besondere strassenbenützer
 Umzüge
-§ 15.19) Zur Durchführung von öffentlichen Umzügen mit mehr als
+§ 15.13) Zur Durchführung von öffentlichen Umzügen mit mehr als
 60 Zugteilnehmern oder mit einer Zuglänge von über 30 m und zur Abhaltung anderer Veranstaltungen (Versammlungen, Kundgebungen
 usw.) auf öffentlichen Strassen und Plätzen bedarf es einer Bewilligung
-des Sicherheitsdepartements20). Vorbehalten bleibt § 23 Abs. 2 dieser
-Verordnung.
+des Justiz- und Sicherheitsdepartements. Vorbehalten bleibt § 23 Abs. 2
+dieser Verordnung.
 2
 Gesuche sind, abgesehen von unvorhergesehenen Fällen, mindestens eine Woche vor der Veranstaltung unter Angabe der Zeit, des
 Ortes und der zu benützenden Strassen einzureichen, bei Umzügen
@@ -232,32 +225,31 @@ Verkehrsabteilung der Kantonspolizei einzuholen (SVG Art. 52, VRV
 Art. 94 und 95).
 2
 Besondere bauliche Einrichtungen auf der Allmend bedürfen einer
-Allmendbewilligung des Baudepartementes.
+Allmendbewilligung des Bau- und Verkehrsdepartementes.
 3
 Die Bewilligung für nichtmotor- oder radsportliche Veranstaltungen
 kann vom Nachweis einer Haftpflichtversicherung abhängig gemacht
 werden.
+Reklamewagen
+§ 17. Reklamewagen bedürfen einer Bewilligung der Verkehrsabteilung der Kantonspolizei. Mit der Bewilligung können besondere Auflagen verbunden werden; insbesondere kann für das Aufstellen von Reklamewagen auf der Allmend eine Allmendbewilligung des Bau- und
+Verkehrsdepartementes verlangt werden.
+2
+Für diese Bewilligungen ist eine Gebühr zu erheben.
 
-19)
-20)
+13)
 
 § 15 Abs. 1 und 2 in der Fassung der V vom 19. 12. 1972.
-§ 15 Abs. 1: Siehe Fussnote 4.
 
 5
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
 Strassenverkehr
 
-Reklamewagen
-§ 17. Reklamewagen bedürfen einer Bewilligung der Verkehrsabteilung der Kantonspolizei. Mit der Bewilligung können besondere Auflagen verbunden werden; insbesondere kann für das Aufstellen von Reklamewagen auf der Allmend eine Allmendbewilligung des Baudepartementes verlangt werden.
-2
-Für diese Bewilligungen ist eine Gebühr zu erheben.
 Hausierwagen
 § 18. Das Umherfahren und Aufstellen von Hausierwagen kann für
-gewisse Strassen durch das Sicherheitsdepartement21) verboten werden.
+gewisse Strassen durch das Justiz- und Sicherheitsdepartement verboten werden.
 
 vorschriften für fussgänger
 Störung des Verkehrs durch Fussgänger
@@ -266,31 +258,28 @@ Allmend verboten. Die Polizeiorgane können Veranstaltungen und
 Ankündigungen, welche Ansammlungen hervorrufen, verbieten.
 Umhertragen von Reklametafeln und Verteilen von Drucksachen
 § 20. Das Umhertragen von Reklametafeln und dergleichen auf Allmend bedarf einer Bewilligung. Sie ist mit den nötigen Auflagen zu verbinden und wird gegen Entrichten einer Gebühr von der Abteilung
-Administrative Dienste des Sicherheitsdepartements22) im Einvernehmen mit der Verkehrsabteilung der Kantonspolizei erteilt.23)
+Administrative Dienste des Sicherheitsdepartements im Einvernehmen mit der Verkehrsabteilung der Kantonspolizei erteilt.14)
 2
 Das Verteilen von Drucksachen auf Allmend ist verboten; ausgenommen hiervon sind Drucksachen, mit denen ausschliesslich gemeinnützige, wohltätige, wissenschaftliche, politische oder religiöse Zwecke
 verfolgt werden.
 3
-Das Anstecken von Drucksachen an Fahrzeugen bedarf einer Bewilligung der Verkehrsabteilung der Kantonspolizei.24)
+Das Anstecken von Drucksachen an Fahrzeugen bedarf einer Bewilligung der Verkehrsabteilung der Kantonspolizei.15)
 Reservate für Fussgänger
 § 21. Es ist verboten, auf Trottoiren, Schutzinseln, Schutzzonen,
 Fusswegen, Promenaden zu reiten, zu fahren oder Vieh zu treiben.
 2
 Müssen aus zwingenden Gründen Trottoirs, Schutzinseln oder
 Schutzzonen beansprucht werden, so dass Fussgänger die Fahrbahn begehen müssen, sind zu ihrem Schutze entsprechende Massnahmen zu
-treffen.25)
-21)
+treffen.16)
 
-§ 18: Siehe Fussnote 4.
-§ 20 Abs. 1: Siehe Fussnote 4.
+14)
+
 § 20 Abs. 1 in der Fassung des RRB vom 15. 10. 1985 (wirksam seit 24. 10.
 1985).
-24)
+15)
 § 20 Abs. 3 in der Fassung der V vom 19. 12. 1972.
-25)
+16)
 § 21 Abs. 2 in der Fassung der V vom 19. 12. 1972.
-22)
-23)
 
 6
 
@@ -303,7 +292,7 @@ Strassenverkehr: V
 Fahrzeugen nur dann überquert und zu diesem Zwecke Auffahrten und
 Überfahrten angelegt werden, wenn der Verkehr durch die Überquerung nicht gehindert, gestört oder gefährdet wird (§ 44 Abs. 2 des G
 über die Anlegung und Korrektion von Strassen vom 14. Januar
-193726)). Radfahrer haben bei jedem Überqueren abzusteigen.
+193717)). Radfahrer haben bei jedem Überqueren abzusteigen.
 2
 Unzulässig sind Trottoirüberfahrten zu Tankstellen, Servicestationen, Garagen und anderen verkehrsintensiven Betrieben, deren Lage
 und Gestaltung den verkehrstechnischen Anforderungen nicht entsprechen; namentlich dürfen derartige Überfahrten nicht im Bereiche
@@ -334,12 +323,12 @@ müssen mit einer deutlichen und unverwischbaren Aufschrift versehen
 sein, die den Namen und den Wohnort des Halters angibt. Hat der Eigentümer oder Halter mehrere derartige Fahrzeuge im Betrieb, so sind
 sie überdies fortlaufend zu numerieren.
 
-26)
+17)
 
 § 22 Abs. 1: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
 
 7
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
@@ -393,7 +382,7 @@ III. Fahrräder und gleichgestellte Fahrzeuge
 VVV Art. 37)
 Gültigkeit und Erneuerung der Kennzeichen
 § 32. Die Kennzeichen sind vom 1. Januar bis 31. Mai des folgenden
-Jahres gültig (VVV Art. 34).27)
+Jahres gültig (VVV Art. 34).18)
 2
 Für die jährliche Erneuerung der Kennzeichen und Ausweise ist eine
 Gebühr zu erheben; Nichtprivatversicherte haben überdies eine Prämie für die Kollektivhaftpflichtversicherung zu entrichten.
@@ -401,7 +390,7 @@ Ausserkantonale Kennzeichen und Ausweise
 § 33. Die Kennzeichen und Ausweise von ausserkantonalen Haltern,
 die in Basel Wohnsitz oder Aufenthalt nehmen, gelten bis zum Ablauf
 ihrer Gültigkeit (SVG Art. 105 Abs. 3).
-§ 34.28)
+§ 34.19)
 Befestigung der Kennzeichen
 § 35. Die Kennzeichen sind wie folgt anzubringen:
 1. An Velos und Motorfahrrädern senkrecht und von hinten gut
@@ -413,29 +402,26 @@ Versicherung
 § 36. Die im Kanton Basel-Stadt wohnhaften Halter müssen den
 Nachweis erbringen, dass sie bei einer anerkannten Versicherungsgesellschaft eine Haftpflichtversicherung gemäss SVG Art. 70 abgeschlossen haben.
 2
-Das Sicherheitsdepartement29) ist ermächtigt, eine Kollektivhaftpflichtversicherung gemäss VVV Art. 35 für Radfahrer abzuschliessen,
-die ihre Versicherungspflicht nicht anderweitig erfüllen.
+Das Justiz- und Sicherheitsdepartement ist ermächtigt, eine Kollektivhaftpflichtversicherung gemäss VVV Art. 35 für Radfahrer abzuschliessen, die ihre Versicherungspflicht nicht anderweitig erfüllen.
 Ersatz verlorener Kennzeichen und Ausweise
 § 37. Bei Verlust von Kennzeichen müssen neue gelöst werden. Verlorengegangene Ausweise werden kostenlos ersetzt.
 
-27)
+18)
+19)
 
 § 32 Abs. 1 in der Fassung der V vom 19. 12. 1972.
 § 34 gestrichen durch RRB vom 18. 12. 1984 (wirksam seit 1. 1. 1985).
-29)
-§ 36 Abs. 2: Siehe Fussnote 4.
-28)
 
 9
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
 Strassenverkehr
 
 IV. Gebühren
-Das Sicherheitsdepartement30) erhebt folgende Gebühren:
-§ 38.31)
+Das Justiz- und Sicherheitsdepartement erhebt folgende Gebühren:
+§ 38.20)
 A. Fahrzeugausweise
 1. Alle Fahrzeugkategorien . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Ersatzfahrzeugausweise: . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -480,8 +466,7 @@ C. Lernfahrausweise
 5. Ärztliche, psychologische und andere Untersuchungen
 gehen zu Lasten des Ausweisbewerbers oder -inhabers.
 
-30)
-31)
+20)
 
 10
 
@@ -490,7 +475,6 @@ gehen zu Lasten des Ausweisbewerbers oder -inhabers.
 40.–
 30.–
 
-Ziff. IV: Siehe Fussnote 4.
 §§ 38 und 39 in der Fassung des RRB vom 12. 8. 2003 (wirksam seit 1. 4. 2003,
 publiziert am 16. 8. 2003).
 
@@ -509,9 +493,9 @@ Ergänzungen) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 25.–
 20.–
 
-32)
+21)
 
-§ 39.32)
+§ 39.21)
 
 Einzelbewilligung
 
@@ -597,15 +581,15 @@ b) Beim Überschreiten der zulässigen Achslast gemäss Art. 67 Abs. 3 VRV, pro 
 lit. a genannten Gewichtsgebühr.
 c) Dauerbewilligungen für Ausnahmefahrzeuge, Arbeitsmotorwagen, Arbeitsanhänger und Arbeitsmaschinentransporte
 auf Sachentransportanhängern . . . . . . . .
-32)
+21)
 
 10facher Betrag der
 Einzelbewilligung
 
-§ 39: Siehe Fussnote 31.
+§ 39: Siehe Fussnote 20.
 
 11
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
@@ -713,7 +697,7 @@ Nachprüfung gemäss Art. 33 VTS) . . .
 50.–
 
 13
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
@@ -741,7 +725,7 @@ VVV und Art. 6 SDR pro Beförderungseinheit oder Anhänger . . . . . . . . . . .
 50.– bis 300.–
 12. Bewilligungs-Duplikate und -Änderungen . .
 20.–
-§ 40.33)
+§ 40.22)
 A. Besondere administrative Gebühren
 1. Zuschläge beim Zahlungsverkehr:
 a) für Bank- oder Postüberweisungen
@@ -750,7 +734,7 @@ a) für Bank- oder Postüberweisungen
 b) Bezüglich Verzugszins und Mahngebühren
 gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
 
-33)
+22)
 
 14
 
@@ -828,7 +812,7 @@ dem Ansatz gemäss § 39 Ziff. 7 lit. c erhoben.
 2.–
 
 15
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 9. Überführen, Abschleppen und Sicherstellen von
@@ -965,7 +949,7 @@ ab 200.–
 60.–
 
 17
-1. 5. 2007 76
+1. 1. 2009 81
 
 952.200
 
@@ -982,7 +966,7 @@ e) von Versicherungsgesellschaften können den
 Ansätzen gemäss lit. a–d approximativ entsprechende Jahrespauschalen erhoben werden.
 11. Spruchgebühr für Verfügungen gemäss §§ 21 und
 132 StPO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100.–
-§ 40a.34)
+§ 40a.23)
 Parkierungsgebühren
 1. Ist auf öffentlichen Strassen und Plätzen das Parkieren generell oder zu gewissen Zeiten nur gegen
 Entrichtung einer Gebühr erlaubt, so beträgt diese
@@ -1001,7 +985,7 @@ und Parkierungsinfrastruktur):
 a) mit Transport . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) ohne Transport . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-34)
+23)
 
 18
 
@@ -1020,9 +1004,9 @@ Strassenverkehr: V
 
 V. Straf- und Schlussbestimmungen
 Strafbestimmungen
-§ 41.35) Zuwiderhandlungen gegen die Vorschriften dieser Verordnung werden nach den einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches, des Bundesgesetzes über den Strassenverkehr und des Polizeistrafgesetzes36) geahndet.
+§ 41.24) Zuwiderhandlungen gegen die Vorschriften dieser Verordnung werden nach den einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches, des Bundesgesetzes über den Strassenverkehr und des Polizeistrafgesetzes25) geahndet.
 Schlussbestimmungen
-§ 42.37) Durch diese Verordnung werden aufgehoben:
+§ 42.26) Durch diese Verordnung werden aufgehoben:
 – die Verordnung über den Strassenverkehr vom 17. September 1929,
 mit Ausnahme der §§ 173–183,
 – die Verordnung vom 28. Dezember 1932 betreffend die Ausführung
@@ -1035,13 +1019,13 @@ dem geltenden Strassenverkehrsrecht widersprechen.
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 1965 in
 Wirksamkeit.
 
-35)
+24)
 
-§§ 41 und 42 entsprechen den §§ 39 und 40 des ursprünglichen Textes; die Paragraphenverschiebung wurde herbeigeführt durch V vom 19. 12. 1972.
+§§ 41 und 42 entsprechen den §§ 39 und 40 des ursprünglichen Textes; die Paragraphenverschieung wurde herbeigeführt durch V vvom 19. 12. 1972.
 Anstelle des aufgehobenen Polizeistrafgesetzes von 1872 gilt jetzt das Kantonale Übertretungsstrafgesetz vom 15. 6. 1978.
-37)
-§ 42: Siehe Fussnote 35.
-36)
+26)
+§ 42: Siehe Fussnote 24.p1
+25)
 
 19
-1. 5. 2007 76
+1. 1. 2009 81
