@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Ordinanza del 15 giugno 2001 sugli addetti alla sicurezza per il trasporto di merci pericolose su strada, per ferrovia e per via navigabile (Ordinanza sugli addetti alla sicurezza, OSAS)"
 short: "OSAS"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sugli addetti alla sicurezza per il trasporto di merci
 pericolose su strada, per ferrovia e per via navigabile
 (Ordinanza sugli addetti alla sicurezza, OSAS)
-del 15 giugno 2001 (Stato 19 dicembre 2006)
+del 15 giugno 2001 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 capoverso 1 e 106 capoverso 1 della legge
@@ -39,13 +39,10 @@ Campo di applicazione
 
 1 La presente ordinanza si applica alle imprese che trasportano merci pericolose su
 
-strada, per ferrovia o per via navigabile o che, in questo contesto, effettuano operazioni di imballaggio, riempimento, spedizione, carico o scarico; alle funicolari si
-applica il capoverso 1bis.3
+strada, per ferrovia o per via navigabile o che, in questo contesto, effettuano operazioni di imballaggio, riempimento, spedizione, carico o scarico.3
 1bis L’autorità esecutiva può, in singoli casi, sottoporre alla presente ordinanza gli
 impianti di trasporto a fune in base al loro potenziale di pericolo.4
-2 Le disposizioni della presente ordinanza non si applicano alla navigazione sul
-
-Reno.
+2 Le disposizioni della presente ordinanza non si applicano alla navigazione sul Reno.
 
 RU 2001 1712
 1
@@ -53,7 +50,8 @@ RS 741.01
 2
 RS 742.40
 3
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005 (RU 2005 2513).
+Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5089).
 4
 Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2513).
 
@@ -72,10 +70,10 @@ a.
 impresa: ogni persona fisica o giuridica, ogni associazione di persone senza
 personalità giuridica e ogni istituzione statale con o senza personalità giuridica propria;
 
-b.5 merci pericolose: sostanze o oggetti designati come tali nell’ordinanza del 29
-novembre 20026 concernente il trasporto di merci pericolose su strada (SDR)
-e nell’ordinanza del 3 dicembre 1996 7 concernente il trasporto di merci
-pericolose per ferrovia.
+b.5 merci pericolose: sostanze o oggetti designati come tali nell’ordinanza del
+29 novembre 2002 6 concernente il trasporto di merci pericolose su strada
+(SDR) e nell’ordinanza del 3 dicembre 1996 7 concernente il trasporto di
+merci pericolose per ferrovia.
 
 Sezione 2: Doveri dell’impresa
 Art. 4
@@ -101,9 +99,9 @@ nell’allegato alla presente ordinanza. Il Dipartimento federale dell’ambient
 trasporti, dell’energia e delle comunicazioni può adeguare l’allegato all’evoluzione
 del diritto nazionale e internazionale.8
 
-2 I corpi d’armata e le unità subordinate dell’esercito non devono designare, in si-
+2 I corpi d’armata e le unità subordinate dell’esercito non devono designare, in
 
-tuazioni particolari o straordinarie, alcun addetto alla sicurezza.
+situazioni particolari o straordinarie, alcun addetto alla sicurezza.
 3 L’autorità
 
 esecutiva può autorizzare ulteriori deroghe all’obbligo di designare
@@ -144,9 +142,9 @@ Art. 7
 
 Notificazione alle autorità
 
-Le imprese devono comunicare all’autorità esecutiva, spontaneamente ed entro 30
-giorni dalla designazione, i nomi degli addetti alla sicurezza e i settori specificati nel
-documento comprovante l’istruzione.
+Le imprese devono comunicare all’autorità esecutiva, spontaneamente ed entro
+30 giorni dalla designazione, i nomi degli addetti alla sicurezza e i settori specificati
+nel documento comprovante l’istruzione.
 Art. 8
 
 Statuto degli addetti alla sicurezza nell’azienda
@@ -165,7 +163,8 @@ Art. 9
 
 Comunicazione interna all’azienda
 
-Le imprese devono curarsi di comunicare al personale dell’azienda i nomi degli addetti alla sicurezza, come pure i loro compiti e le loro funzioni.
+Le imprese devono curarsi di comunicare al personale dell’azienda i nomi degli
+addetti alla sicurezza, come pure i loro compiti e le loro funzioni.
 Art. 10
 
 Controlli
@@ -240,7 +239,8 @@ operazioni di imballaggio, riempimento, spedizione, carico, trasporto o scarico 
 
 g.
 
-se sono introdotte misure appropriate per evitare il ripetersi di incidenti, eventi particolari o infrazioni gravi;
+se sono introdotte misure appropriate per evitare il ripetersi di incidenti,
+eventi particolari o infrazioni gravi;
 
 h.
 
@@ -284,9 +284,9 @@ concernente il trasporto internazionale per ferrovia delle merci pericolose
 
 Introdotta dal n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
 RS 0.741.621
-Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
-stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
-Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
+Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
+Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
 
 Addetti alla sicurezza per il trasporto di merci pericolose
 
@@ -333,12 +333,6 @@ sui compiti di cui agli articoli 11 e 12.
 2 Essa può limitarsi a uno o due mezzi di trasporto e a uno o più dei seguenti settori
 
 composti delle classi definite nell’ADR13 e nel RID14, come segue:15
-
-13
-14
-
-15
-
 a.
 
 classe 1;
@@ -355,15 +349,22 @@ d.
 
 classi 3, 4.1, 4.2, 4.3, 5.1, 5.2, 6.1, 6.2, 8, 9;
 
-e.
+e.16 classe 3 numeri ONU 1202, 1203, 1223, 3475 e carburante avio classificato ai
+numeri ONU 1268 e 1863.
 
-classe 3 numeri ONU 1202, 1203, 1223 (prodotti di oli minerali).
+13
+14
+
+15
+16
 
 RS 0.741.621
-Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
-stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
-Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
+Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
+Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
 Nuovo testo giusta il n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
+Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5089).
 
 5
 
@@ -432,19 +433,19 @@ Art. 18
 Presupposti per l’esame
 
 1 Chi dispone di un attestato di formazione valido può sostenere un esame.
-2 Un permesso secondo gli articoli 51 e 52 dell’ordinanza del 27 novembre 200016
+2 Un permesso secondo gli articoli 51 e 52 dell’ordinanza del 27 novembre 200017
 
 sugli esplosivi vale quale attestato di formazione per la classe 1 (art. 14 cpv. 2).
 3 Un certificato della categoria professionale 11.2 della tabella 3 B di cui all’allegato 3
 
-dell’ordinanza del 15 settembre 1998 17 concernente le formazioni e le attività
-permesse in materia di radioprotezione vale quale attestato di formazione per la classe
-7 (art. 14 cpv. 2).
+dell’ordinanza del 15 settembre 1998 18 concernente le formazioni e le attività
+permesse in materia di radioprotezione vale quale attestato di formazione per la
+classe 7 (art. 14 cpv. 2).
 4 Per sostenere l’esame volto a prolungare il documento comprovante l’istruzione non
 
 è necessario un attestato di formazione.
-16
 17
+18
 
 6
 
@@ -461,14 +462,14 @@ Esame
 
 1 L’esame può riguardare soltanto i campi menzionati nella formazione.
 1bis Per il trasporto di merci pericolose della classe 7 deve essere sostenuto un esame
-speciale.18
+speciale.19
 2 Al momento dell’esame i candidati devono provare di possedere le conoscenze
 
 necessarie in merito alle misure generali concernenti la prevenzione dei rischi e alle
 misure di sicurezza, nonché alle disposizioni concernenti i mezzi di trasporto contenute in atti normativi nazionali e internazionali.
-3 Le materie d’esame sono definite conformemente al numero 1.8.3.11 ADR19 e al
+3 Le materie d’esame sono definite conformemente al numero 1.8.3.11 ADR20 e al
 
-numero 1.8.3.11 RID20.
+numero 1.8.3.11 RID21.
 4 All’inizio di ogni anno, gli organi preposti agli esami comunicano alle autorità
 
 d’esecuzione le date degli stessi.
@@ -506,7 +507,7 @@ f.
 
 poter eseguire l’esame in italiano, francese e tedesco.
 
-3 L’organo preposto agli esami non può essere un organizzatore di formazioni.21
+3 L’organo preposto agli esami non può essere un organizzatore di formazioni.22
 
 Art. 21
 
@@ -519,11 +520,11 @@ documento comprovante l’istruzione.
 3 Esso è prolungato di volta in volta di cinque anni se, durante l’anno che precede la
 sua scadenza, il titolare supera nuovamente l’esame.
 
-18
 19
 20
-
 21
+
+22
 
 Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2513).
 RS 0.741.621
@@ -540,7 +541,7 @@ Circolazione stradale
 
 4 Contenuto e forma del documento comprovante l’istruzione devono corrispondere al
 
-modello di cui al numero 1.8.3.11 ADR 22 oppure al numero 1.8.3.11 RID23 ; nel
+modello di cui al numero 1.8.3.11 ADR 23 oppure al numero 1.8.3.11 RID24 ; nel
 documento comprovante l’istruzione dev’essere inoltre indicato il settore di validità
 secondo l’articolo 14 capoverso 2.
 5 Gli
@@ -551,26 +552,26 @@ Art. 22
 
 Documenti esteri comprovanti l’istruzione
 
-Sono riconosciuti come equivalenti i documenti esteri comprovanti l’istruzione rilasciati in applicazione della direttiva 96/35/CE del Consiglio, del 3 giugno 199624,
+Sono riconosciuti come equivalenti i documenti esteri comprovanti l’istruzione rilasciati in applicazione della direttiva 96/35/CE del Consiglio, del 3 giugno 199625,
 relativa alla designazione e alla qualificazione professionale dei consulenti per la
 sicurezza dei trasporti su strada, per ferrovia o per via navigabile di merci pericolose,
-del numero 1.8.3 ADR25 o del numero 1.8.3 RID26.
+del numero 1.8.3 ADR26 o del numero 1.8.3 RID27.
 
 Sezione 5: Disposizioni penali per il settore delle strade
 Art. 23
 
 Dirigenti di imprese
 
-È punito con la multa chi, in qualità di dirigente di impresa:27
+È punito con la multa chi, in qualità di dirigente di impresa:28
 
-22
 23
-
 24
+
 25
 26
-
 27
+
+28
 
 8
 
@@ -616,7 +617,7 @@ Addetti alla sicurezza per il trasporto di merci pericolose
 
 741.622
 
-Art. 2428
+Art. 2429
 È punito con la multa chi, in qualità di addetto alla sicurezza, non adempie i compiti di
 cui agli articoli 11 e 12.
 
@@ -652,15 +653,24 @@ Disposizioni transitorie
 
 anni precedenti l’entrata in vigore della presente ordinanza, vale quale documento
 comprovante l’istruzione per cinque anni dopo il superamento dell’esame.
+Art. 26a30
+
+Disposizioni transitorie della modifica del 22 ottobre 2008
+
+Gli attestati di formazione e i documenti comprovanti l’istruzione per la classe 3
+numeri ONU 1202, 1203 e 1223 rilasciati prima del 1° gennaio 2009 valgono anche
+per il numero ONU 3475 e il carburante avio classificato ai numeri ONU 1268 e 1863.
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2001.
 
-28
+29
+30
 
 Nuovo testo giusta il n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
+Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5089).
 
 9
 
@@ -668,37 +678,38 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 2006 (RU 2006 5365).
 
 Circolazione stradale
 
-Allegato29
+Allegato31
 (art. 5 cpv. 1)
 
 Deroghe
 Sono esenti dall’obbligo di designare addetti alla sicurezza:
 
-29
-30
 31
 
 32
+33
+
+34
 
 10
 
 1.
 
-le imprese, le cui attività non superano le quantità limitate per unità di trasporto o vagone, stabilite dai valori limite di cui al capoverso 2.2.7.1.2,
-ai capitoli 3.3 e 3.4 oppure, per i trasporti in colli, al numero 1.1.3.6
-ADR30/RID31.
+le imprese, le cui attività non superano le quantità limitate per unità di trasporto o vagone, stabilite dai valori limite di cui al numero 1.7.1.4, ai capitoli
+3.3–3.5 oppure, per i trasporti in colli, al numero 1.1.3.6 ADR32/RID33.
 
 2.
 
 le imprese, le cui attività si limitano a:
-a. contenitori-cisterna di cantiere secondo il numero 1.1.3.6.3.b SDR32;
+a. contenitori-cisterna di cantiere secondo il numero 1.1.3.6.3.b SDR34;
 b. 2 unità di irradiazione n. ONU 2916 con un’attività al massimo 10 volte
 superiore al valore A2 (o al valore A1 in caso di particolari fonti radioattive) o 2 sonde isotopiche n. ONU 3332 per unità di trasporto.
 
-Nuovo testo giusta il n. II dell’O del 10 giu. 2005 (RU 2005 2513). Aggiornato dal n. II
-dell’O dell’8 dic. 2006 (RU 2006 5365).
+Nuovo testo giusta il n. II dell’O del 10 giu. 2005 (RU 2005 2513). Aggiornato dai n. II
+delle O dell’8 dic. 2006 (RU 2006 5365) e del 22 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5089).
 RS 0.741.621
-Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
-stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
-Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
+Il RID (All. I al CIM – RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
+Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
 RS 741.621
