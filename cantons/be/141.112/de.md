@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128877/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -529,10 +529,10 @@ Regierungsrat Bericht über die Abstimmungs- oder Wahlergebnisse.
 6. Erwahrung und Veröffentlichung der Ergebnisse
 Art. 45
 Erwahrung
-1 Die unangefochtenen bereinigten Ergebnisse kantonaler Volksabstimmungen und -wahlen werden nach
+1 Die Ergebnisse kantonaler Volksabstimmungen und -wahlen werden vom Regierungsrat amtlich
 
-Ablauf der Beschwerdefrist vom Regierungsrat verbindlich festgestellt (erwahrt). Die Staatskanzlei erwahrt
-die Ergebnisse der Wahl des Bernjurassischen Rats (Art. 41a Abs. 3 GPR). [Fassung vom 2. 11. 2005]
+festgestellt (erwahrt). Die Ergebnisse der Wahlen für den Bernjurassischen Rat werden von der
+Staatskanzlei erwahrt. [Fassung vom 29. 10. 2008]
 2 Der Regierungsrat teilt mit:
 
 a
@@ -731,3 +731,5 @@ BAG 04–69, in Kraft am 1. 1. 2005
 BAG 05–108, in Kraft am 1. 1. 2006
 2.11.2005 V
 Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
