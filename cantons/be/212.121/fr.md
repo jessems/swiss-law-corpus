@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.121"
 title: "Verordnung über das Zivilstandswesen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/122004/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22030"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Ordonnance
 sur le service de l'état civil (Ordonnance sur l'état civil, OCEC)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 19 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS [RSB 211.1]) et
-l'ordonnance fédérale du 28 avril 2004 sur l'état civil (OEC [RS 211.112.2]),
+vu l'article 19 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1] et
+l'ordonnance fédérale du 28 avril 2004 sur l'état civil (OEC) [RS 211.112.2],
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 1. Organisation
@@ -34,7 +34,7 @@ Offices de l'état civil
 1 Le canton dirige un office de l'état civil dans chaque arrondissement de l'état civil. L'office est raccordé à
 
 la banque de données centrale (registre informatisé de l'état civil "Infostar") exploitée par la Confédération
-au sens de l'article 45a du Code civil suisse du 10 décembre 1907 (CC [RS 210]). Il dispose en particulier
+au sens de l'article 45a du Code civil suisse du 10 décembre 1907 (CC) [RS 210]. Il dispose en particulier
 d'un équipement moderne, comportant les machines de bureau requises et les moyens de
 télécommunication nécessaires.
 2 2 Le canton met à disposition, au siège de l'office, un local constituant un cadre convenable pour les
@@ -65,7 +65,7 @@ versement d'une indemnité. Le montant de cette indemnité doit être annoncée 
 circonstances le permettent. Il n’existe pas de droit à ce type de célébration.
 5 L'office de l'état civil compétent pour le territoire où se trouve le local règle les détails. En cas de litige,
 
-l'OPM statue définitivement.
+l'OPM statue. [Teneur du 29. 10. 2008]
 
 2. Officiers et officières de l'état civil
 Art. 5
@@ -360,28 +360,28 @@ Entrée en vigueur
 2 Les articles 7 et 8 de la présente ordonnance entrent en vigueur en même temps que les articles 22 et
 
 43, alinéas 1 à 3 de l'ordonnance fédérale du 28 avril 2004 sur l'état civil.
-Bern, le 27 octobre 2004
+Berne, le 27 octobre 2004
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
 Approuvée par le Département fédéral de justice et police le 6 décembre 2004.
-Annexe I
+Annexe
 Arrondissements de l'état civil et sièges des offices (art. 1, al. 3 et art. 2)
 No
 
-Nom de l'arrondissement
+Nom de l'arrondissement Etendue de
+l'arrondissement
 
-Etendue de l'arrondissement Etendue de l'arrondissement
+Etendue de
+l'arrondissement
 
 1.
 
 Aarberg-Erlach
 
-toutes les communes des
+toutes les communes des Aarberg
 districts d'Aarberg et de
 Cerlier
-
-Aarberg
 
 2.
 
@@ -405,11 +405,9 @@ Bern
 
 Biel/Bienne-Nidau
 
-toutes les communes des
+toutes les communes des Bienne
 districts de Bienne et de
 Nidau
-
-Bienne
 
 5.
 
@@ -505,10 +503,8 @@ La Neuveville
 
 Niedersimmental
 
-toutes les communes du
+toutes les communes du Wimmis
 district du Bas-Simmental
-
-Wimmis
 
 16.
 
@@ -524,7 +520,7 @@ Meiringen
 Obersimmental
 
 toutes les communes du
-district du Haut-Simmental
+district du HautSimmental
 
 Zweisimmen
 
@@ -542,7 +538,8 @@ Saanen
 Schwarzenburg
 
 toutes les communes du
-district de Schwarzenbourg
+district de
+Schwarzenbourg
 
 Schwarzenburg
 
@@ -594,3 +591,7 @@ Wangen an der Aare
 Appendice
 27.10.2004 O
 ROB 04–90; en vigueur dès le 1. 1. 2005 à l'exception des articles 7 et 8
+Modification
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
