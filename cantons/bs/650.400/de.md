@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "650.400"
 title: "Gesetz betreffend die Erhebung einer Gasttaxe"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/10355/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2806"
 format: "pdf"
 ---
@@ -59,14 +59,14 @@ den ihm zufliessenden Mitteln auch private Vereinigungen zu unterstützen.
 2)
 
 1
-1. 1. 1999 51
+1. 1. 2009 81
 
 650.400
 
 Spezielle Steuern und Abgaben
 
-§ 5.6) Verstösse gegen die Vorschriften betreffend die Gasttaxe werden vom Wirtschafts- und Sozialdepartement mit einer Ordnungsbusse
-von Fr. 5.– bis Fr. 100.– bestraft.
+§ 5.6) Verstösse gegen die Vorschriften betreffend die Gasttaxe werden vom zuständigen Departement mit einer Ordnungsbusse von CHF
+5.00 bis CHF 100.00 bestraft.
 § 6.7) Über Streitigkeiten, die sich aus diesem Gesetz und den dazu
 gehörigen Vollziehungsvorschriften ergeben, entscheidet der zuständige Departementsvorsteher, vorbehältlich Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen sowie strafrechtliche Anklagen im Sinne von Art. 6 Abs. 1 Satz 1 EMRK, endgültig.
 § 7. Der Regierungsrat wird mit dem Erlass der Vollziehungsvorschriften beauftragt.
@@ -76,13 +76,12 @@ Dieses Gesetz tritt sofort in Kraft und Wirksamkeit; es ist zu publizieren und u
 
 6)
 
-§ 5 Abs. 2 (beigefügt durch § 53 Ziff. 23 des Organisationsgesetzes vom 22. 4.
-1976) aufgehoben durch Abschn. II des GRB vom 20. 11. 1996 (Änderung des
-Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
-7)
+§ 5 in der Fassung von Abschn. II. 12. des GRB vom 10. 12. 2008 (wirksam seit
+1. 1. 2009; Ratschlag Nr. 08.1209.01).
 § 6 in der Fassung von Abschn. II des GRB vom 20. 11. 1996 (Änderung des
 Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
 8)
 § 7 Abs. 2 beigefügt durch GRB vom 9. 3. 1994 (wirksam seit 1. 1. 1995).
+7)
 
 2
