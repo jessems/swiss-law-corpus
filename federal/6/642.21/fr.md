@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Loi fédérale du 13 octobre 1965 sur l'impôt anticipé (LIA)"
 short: "LIA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur l’impôt anticipé (LIA1)
 
 642.21
 
-du 13 octobre 1965 (Etat le 1er janvier 2008)
+du 13 octobre 1965 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 41bis, al. 1, let. a et b, et al. 2 et 3 de la constitution2,3
@@ -115,14 +115,6 @@ domiciliée à l’étranger conjointement avec une personne
 domiciliée en Suisse;
 d.
 
-des avoirs de clients auprès de banques et de caisses d’épargne
-suisses.
-
-2 Le transfert du siège d’une société anonyme, d’une société à respon-
-
-sabilité limitée ou d’une société coopérative à l’étranger est assimilé à
-une liquidation du point de vue fiscal; la présente disposition est
-
 6
 7
 8
@@ -131,6 +123,9 @@ une liquidation du point de vue fiscal; la présente disposition est
 11
 
 2
+
+des avoirs de clients auprès de banques et de caisses d’épargne
+suisses.
 
 RS 173.110
 Nouvelle teneur selon le ch. 60 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
@@ -146,6 +141,10 @@ Impôt anticipé – LF
 
 642.21
 
+2 Le transfert du siège d’une société anonyme, d’une société à respon-
+
+sabilité limitée ou d’une société coopérative à l’étranger est assimilé à
+une liquidation du point de vue fiscal; la présente disposition est
 applicable par analogie aux placements collectifs au sens de la
 LPCC.12
 Art. 4a13
@@ -180,9 +179,6 @@ Art. 5
 a.17 les réserves et bénéfices d’une société de capitaux au sens de
 l’art. 49, al. 1, let. a, de la loi du 14 décembre 1990 sur l’impôt
 fédéral direct18 ou d’une société coopérative qui, lors d’une
-restructuration au sens de l’art. 61 de la loi précitée, passent
-dans les réserves d’une société de capitaux ou d’une société
-coopérative suisse reprenante ou nouvelle;
 12
 13
 14
@@ -216,6 +212,9 @@ RS 642.11
 
 Impôts
 
+restructuration au sens de l’art. 61 de la loi précitée, passent
+dans les réserves d’une société de capitaux ou d’une société
+coopérative suisse reprenante ou nouvelle;
 b.19 les bénéfices en capital réalisés dans un placement collectif de
 capitaux au sens de la LPCC20 et le rendement de ses immeubles détenus en propriété directe, ainsi que les capitaux versés
 par les investisseurs, si la distribution est faite au moyen d’un
@@ -249,18 +248,7 @@ seule et même personne ayant droit d’en disposer, possède dans la
 même banque ou caisse d’épargne; l’Administration fédérale des
 contributions peut imposer une telle addition, s’il y a abus manifeste,
 dans un cas particulier.
-Art. 6
 
-II. Gains faits
-dans les loteries
-
-1 L’impôt anticipé sur les gains faits dans les loteries a pour objet les
-
-lots en espèces effectivement payés dépassant le montant de 50 francs
-et provenant de loteries organisées en Suisse.
-2 Sont assimilés aux loteries les paris professionnels et autres opéra-
-
-tions analogues aux loteries (sport-toto, etc.).
 19
 20
 21
@@ -282,6 +270,17 @@ depuis le 1er janv. 2006 (RO 2005 4545 4549; FF 2003 7425 7463).
 
 Impôt anticipé – LF
 
+Art. 6
+II. Gains faits
+dans les loteries
+
+1 L’impôt anticipé sur les gains faits dans les loteries a pour objet les
+
+lots en espèces effectivement payés dépassant le montant de 50 francs
+et provenant de loteries organisées en Suisse.
+2 Sont assimilés aux loteries les paris professionnels et autres opéra-
+
+tions analogues aux loteries (sport-toto, etc.).
 Art. 7
 III. Prestations
 d’assurances
@@ -328,16 +327,6 @@ les prestations prévues par les lois fédérales du 20 décembre
 tions en capital ou les rentes et pensions d’un même assureur sur une
 même tête soient additionnées; l’Administration fédérale des contributions peut imposer une telle addition, s’il y a abus manifeste, dans
 un cas particulier.
-Art. 9
-IV. Définitions
-
-1 L’expression «domicilié en Suisse» s’applique à quiconque possède
-
-son domicile en Suisse, y réside d’une manière durable, y a son siège
-statutaire ou y est inscrit comme entreprise au registre du commerce;
-sont également considérées comme domiciliées en Suisse au sens de
-l’art. 4 les personnes morales ou sociétés commerciales sans personnalité juridique dont le siège statutaire se trouve à l’étranger, mais qui
-sont effectivement dirigées en Suisse et y exercent une activité.
 
 24
 25
@@ -351,6 +340,16 @@ RS 831.20
 
 Impôts
 
+Art. 9
+IV. Définitions
+
+1 L’expression «domicilié en Suisse» s’applique à quiconque possède
+
+son domicile en Suisse, y réside d’une manière durable, y a son siège
+statutaire ou y est inscrit comme entreprise au registre du commerce;
+sont également considérées comme domiciliées en Suisse au sens de
+l’art. 4 les personnes morales ou sociétés commerciales sans personnalité juridique dont le siège statutaire se trouve à l’étranger, mais qui
+sont effectivement dirigées en Suisse et y exercent une activité.
 2 L’expression «banque ou caisse d’épargne» s’applique à quiconque
 
 s’offre publiquement à recevoir des fonds portant intérêt ou accepte de
@@ -379,31 +378,15 @@ domicile à l’étranger ou si les associés indéfiniment responsables sont
 des personnes morales dans lesquelles participent une majorité de
 personnes dont le domicile ou le siège se trouvent à l’étranger, la
 banque dépositaire de la société en commandite de placements collectifs est solidairement responsable pour l’impôt sur les rendements
-versés. 29
-Art. 11
-II. Forme de
-l’exécution
-
-1 L’obligation fiscale est exécutée, conformément aux dispositions sui-
-
-vantes, soit par le paiement de l’impôt (art. 12 ss), soit par la déclaration de la prestation imposable (art. 19 et 20).
-2 L’ordonnance fixe les conditions de la non-perception de l’impôt
-
-anticipé sur les rendements de parts de placements collectifs au sens de
-la LPCC30 contre remise d’une déclaration bancaire (affidavit).31
+versés.29
 
 26
 27
 28
 29
-30
-31
 
 6
 
-RS 951.31
-Nouvelle teneur selon le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 RS 951.31
 Nouvelle teneur selon le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
@@ -415,6 +398,17 @@ collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 Impôt anticipé – LF
 
+Art. 11
+II. Forme de
+l’exécution
+
+1 L’obligation fiscale est exécutée, conformément aux dispositions sui-
+
+vantes, soit par le paiement de l’impôt (art. 12 ss), soit par la déclaration de la prestation imposable (art. 19 et 20).
+2 L’ordonnance fixe les conditions de la non-perception de l’impôt
+
+anticipé sur les rendements de parts de placements collectifs au sens de
+la LPCC30 contre remise d’une déclaration bancaire (affidavit).31
 Art. 12
 1 Pour les revenus de capitaux mobiliers et les gains faits dans les loteI. Paiement de
 l’impôt
@@ -444,6 +438,29 @@ Art. 13
 a.34 pour les revenus de capitaux mobiliers et les gains faits dans
 les loteries:
 à 35 % de la prestation imposable;
+
+30
+31
+32
+33
+34
+
+RS 951.31
+Nouvelle teneur selon le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+Introduit par le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
+sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
+Introduit par le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements collectifs,
+en vigueur depuis le 1er janv. 2007 (RS 951.31).
+Nouvelle teneur selon le ch. I de la LF du 15 déc. 1978, en vigueur depuis le 1er janv. 1980
+(RO 1979 499 500; FF 1978 I 840).
+
+7
+
+642.21
+
+Impôts
+
 b.
 
 pour les rentes viagères et les pensions:
@@ -458,28 +475,6 @@ pour les autres prestations d’assurances:
 
 pôt fixé à l’al. 1, let. a à 30 %, lorsque la situation monétaire ou le
 marché des capitaux l’exige.35
-
-32
-33
-34
-35
-
-Introduit par le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des
-sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677; FF 1997 II 1058).
-Introduit par le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements collectifs,
-en vigueur depuis le 1er janv. 2007 (RS 951.31).
-Nouvelle teneur selon le ch. I de la LF du 15 déc. 1978, en vigueur depuis le 1er janv. 1980
-(RO 1979 499 500; FF 1978 I 840).
-Introduit par le ch. I de la LF du 31 janv. 1975 (RO 1975 932; FF 1975 I 336). Nouvelle
-teneur selon le ch. I de la LF du 15 déc. 1978, en vigueur depuis le 1er janv. 1980
-(RO 1979 499 500; FF 1978 I 840).
-
-7
-
-642.21
-
-Impôts
-
 Art. 14
 3. Transfert
 
@@ -508,7 +503,7 @@ b.
 pour l’impôt anticipé dû par une personne morale ou un placement collectif de capitaux qui transfère son siège à l’étranger: les organes de cette personne ou, dans le cas de la société
 en commandite de placements collectifs, la banque dépositaire
 jusqu’à concurrence de la fortune nette de la personne morale
-et du placement collectif. 36
+et du placement collectif.36
 
 2 Les personnes désignées à l’al. 1 ne répondent que des créances
 
@@ -520,14 +515,26 @@ d’elles pour déterminer et exécuter la créance fiscale.
 
 personne solidairement responsable a, dans la procédure, les
 mêmes droits et devoirs que le contribuable.
-Art. 16
 
-5. Echéance;
-intérêt moratoire
+35
 
 36
 
 8
+
+Introduit par le ch. I de la LF du 31 janv. 1975 (RO 1975 932; FF 1975 I 336). Nouvelle
+teneur selon le ch. I de la LF du 15 déc. 1978, en vigueur depuis le 1er janv. 1980
+(RO 1979 499 500; FF 1978 I 840).
+Nouvelle teneur selon le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+
+642.21
+
+Impôt anticipé – LF
+
+Art. 16
+5. Echéance;
+intérêt moratoire
 
 1 L’impôt anticipé échoit:
 
@@ -540,15 +547,7 @@ intérêts échus pendant ce trimestre;
 
 b.
 
-sur les rendements de parts sociales de sociétés coopératives: à
-un moment qui sera fixé dans l’ordonnance;
-
-Nouvelle teneur selon le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements
-collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
-
-Impôt anticipé – LF
-
-642.21
+…37
 
 c.
 
@@ -566,7 +565,7 @@ mois.
 
 intérêt moratoire est dû, sans sommation, sur les montants
 d’impôt dès que les délais fixés à l’al. 1 sont échus. Le Département
-fédéral des finances fixe le taux de l’intérêt.37.
+fédéral des finances fixe le taux de l’intérêt.38.
 
 3 L’ouverture de la faillite du débiteur ou le transfert à l’étranger de
 
@@ -592,14 +591,14 @@ Art. 18
 b. Remise
 
 37
+38
 
 La créance fiscale qui a pris naissance à la suite de la revalorisation de
 droits de participation amortis aux fins d’assainissement, ou lors du
 rachat de bons de jouissance émis à l’occasion d’un assainissement,
-peut faire l’objet d’une remise, dans la mesure où le recouvrement de
-l’impôt aurait des conséquences manifestement rigoureuses pour le
-bénéficiaire de la prestation imposable.
 
+Abrogée par le ch. II 4 de la loi du 23 mars 2007 (Réforme de l’imposition des entreprises
+II), avec effet au 1er janv. 2009 (RO 2008 2893 2901; FF 2005 4469).
 Nouvelle teneur selon le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de
 l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669 677;
 FF 1997 II 1058).
@@ -610,6 +609,9 @@ FF 1997 II 1058).
 
 Impôts
 
+peut faire l’objet d’une remise, dans la mesure où le recouvrement de
+l’impôt aurait des conséquences manifestement rigoureuses pour le
+bénéficiaire de la prestation imposable.
 Art. 19
 IV. Déclaration
 remplaçant le
@@ -679,6 +681,13 @@ permettre d’éluder un impôt.
 3 Lorsque des circonstances spéciales le justifient (opérations boursiè-
 
 res, etc.), l’ordonnance peut régler le droit au remboursement en dérogeant à l’al. 1.
+
+10
+
+Impôt anticipé – LF
+
+642.21
+
 Art. 22
 II. Ayants droit
 1. Personnes
@@ -686,16 +695,10 @@ physiques
 a. Droit au
 remboursement
 
-10
-
 1 Les
 
 personnes physiques ont droit au remboursement de l’impôt
 anticipé si elles étaient domiciliées en Suisse à l’échéance de la prestation imposable.
-
-Impôt anticipé – LF
-
-642.21
 
 2 L’ordonnance règle le droit au remboursement des personnes physi-
 
@@ -747,15 +750,6 @@ Suisses résidant à l’étranger.
 
 copropriétaires par étages ainsi que d’autres groupements de personnes
 et masses de biens qui n’ont pas la personnalité juridique, mais qui
-possèdent leur propre organisation et exercent leur activité en Suisse
-ou y sont administrés.38
-
-38
-
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2741; FF 2000 576 4535). Cette modification s’applique au remboursement de
-l’impôt anticipé sur les prestations imposables échues après le 31 déc. 2000 (ch. II de
-ladite modification).
 
 11
 
@@ -763,6 +757,8 @@ ladite modification).
 
 Impôts
 
+possèdent leur propre organisation et exercent leur activité en Suisse
+ou y sont administrés.39
 Art. 25
 b. Déchéance
 du droit
@@ -777,23 +773,23 @@ au remboursement de l’impôt déduit de ce revenu.
 
 etc.), l’ordonnance peut permettre des exceptions à la condition, posée
 à l’al. 1, que le revenu grevé soit comptabilisé comme rendement.
-Art. 2639
+Art. 2640
 3. Placements
 collectifs de
 capitaux
 
 Le placement collectif qui acquitte l’impôt anticipé sur les rendements
-de parts d’un placement collectif au sens de la LPCC40 (art. 10, al. 2) a
+de parts d’un placement collectif au sens de la LPCC41 (art. 10, al. 2) a
 droit, pour son compte, au remboursement de l’impôt anticipé retenu à
 la charge de ce placement; l’art. 25 est applicable par analogie.
-Art. 2741
+Art. 2742
 
 4. Porteurs
 étrangers de
 parts de placements collectifs
 de capitaux
 
-Les porteurs de parts d’un placement collectif au sens de la LPCC42
+Les porteurs de parts d’un placement collectif au sens de la LPCC43
 qui sont domiciliés à l’étranger ont droit au remboursement de l’impôt
 anticipé déduit du rendement de ces parts, à condition qu’au moins
 80 % de ce rendement provienne de sources étrangères.
@@ -811,15 +807,10 @@ en tant qu’il a été déduit des intérêts d’avoirs placés par eux dans d
 banques suisses à l’usage exclusif de leurs représentations diplomatiques et consulaires.
 2 Les bénéficiaires d’exemptions fiscales en vertu de la loi du 22 juin
 
-2007 sur l’Etat hôte43 ont droit au remboursement de l’impôt anticipé
+2007 sur l’Etat hôte44 ont droit au remboursement de l’impôt anticipé
 si, à l’échéance de la prestation imposable, les dispositions légales, les
-conventions ou l’usage les exonèrent du paiement d’impôts cantonaux
-sur les titres et avoirs en banque et sur le rendement de ces valeurs.44
-3 Si un Etat étranger n’accorde pas la réciprocité, le remboursement lui
-
-est refusé, ainsi qu’aux membres de ses représentations diplomatiques
-et consulaires.
 39
+
 40
 41
 42
@@ -828,6 +819,10 @@ et consulaires.
 
 12
 
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2741; FF 2000 576 4535). Cette modification s’applique au remboursement de
+l’impôt anticipé sur les prestations imposables échues après le 31 déc. 2000
+(ch. II de ladite modification).
 Nouvelle teneur selon le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les placements
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 RS 951.31
@@ -835,13 +830,17 @@ Nouvelle teneur selon le ch. II 8 de l’annexe à loi du 23 juin 2006 sur les p
 collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 RS 951.31
 RS 192.12
-Nouvelle teneur selon le ch. II 9 de l'annexe à la loi du 22 juin 2007 sur l'Etat hôte,
-en vigueur depuis le 1er janv. 2008 (RS 192.12).
 
 Impôt anticipé – LF
 
 642.21
 
+conventions ou l’usage les exonèrent du paiement d’impôts cantonaux
+sur les titres et avoirs en banque et sur le rendement de ces valeurs.45
+3 Si un Etat étranger n’accorde pas la réciprocité, le remboursement lui
+
+est refusé, ainsi qu’aux membres de ses représentations diplomatiques
+et consulaires.
 Art. 29
 III. Exercice du
 droit au
@@ -873,7 +872,7 @@ compétentes
 
 boursement auprès des autorités fiscales du canton où elles étaient
 domiciliées à l’expiration de l’année civile au cours de laquelle la
-prestation imposable est échue.45
+prestation imposable est échue.46
 2 Les personnes morales, les sociétés commerciales sans personnalité
 
 juridique et tous les autres ayants droit qui ne sont pas mentionnées à
@@ -886,18 +885,17 @@ Art. 31
 IV. Forme du
 remboursement
 
+45
+46
+
 1 Les cantons remboursent l’impôt anticipé, en règle générale, sous
 
 forme d’imputation sur les impôts cantonaux et communaux que doit
 payer le requérant, le surplus étant versé en espèces; ils peuvent prévoir, dans leurs dispositions d’exécution, le remboursement total de
 l’impôt en espèces.
-2 Les impôts cantonaux et communaux sur lesquels l’impôt anticipé est
 
-imputé, conformément à l’al. 1, seront désignés dans les dispositions
-cantonales d’exécution.
-
-45
-
+Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte,
+en vigueur depuis le 1er janv. 2008 (RS 192.12).
 Nouvelle teneur selon le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la
 simplification des procédures de taxation des impôts directs dans les rapports
 intercantonaux (RO 2001 1050; FF 2000 3587).
@@ -908,6 +906,10 @@ intercantonaux (RO 2001 1050; FF 2000 3587).
 
 Impôts
 
+2 Les impôts cantonaux et communaux sur lesquels l’impôt anticipé est
+
+imputé, conformément à l’al. 1, seront désignés dans les dispositions
+cantonales d’exécution.
 3 Lorsque la demande en remboursement est adressée en même temps
 
 que la déclaration d’impôt cantonale ou, s’il n’y a pas de déclaration à
@@ -966,22 +968,22 @@ I. Organisation
 1. Administration fédérale des
 contributions
 
+14
+
 1 Pour la perception et le remboursement de l’impôt anticipé, l’Admi-
 
 nistration fédérale des contributions arrête toutes les instructions et
 prend toutes les décisions qui ne sont pas réservées expressément à
 une autre autorité.
-2 Dans la mesure où les cantons sont chargés du remboursement de
-
-l’impôt anticipé, l’Administration fédérale des contributions veille à
-l’application uniforme des prescriptions fédérales.
-
-14
 
 Impôt anticipé – LF
 
 642.21
 
+2 Dans la mesure où les cantons sont chargés du remboursement de
+
+l’impôt anticipé, l’Administration fédérale des contributions veille à
+l’application uniforme des prescriptions fédérales.
 Art. 35
 2. Autorités
 cantonales
@@ -999,7 +1001,7 @@ offices auxquels incombe le remboursement de l’impôt anticipé (offices canto
 
 4 Les dispositions cantonales d’exécution de la présente loi doivent
 
-être soumises à l’approbation de la Confédération46.
+être soumises à l’approbation de la Confédération47.
 Art. 36
 II. Assistance
 administrative
@@ -1023,7 +1025,7 @@ fédéral; les différends relatifs à l’obligation des autorités des cantons
 districts, cercles et communes en matière de renseignements sont jugés
 par le Tribunal fédéral, si le gouvernement cantonal a rejeté la
 
-46
+47
 
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
@@ -1036,13 +1038,13 @@ FF 1988 II 1293).
 Impôts
 
 demande de renseignements (art. 110 ss de l’Organisation judiciaire du
-16 déc. 194347).
+16 déc. 194348).
 4 Les organisations auxquelles ont été confiées des tâches relevant de
 
 l’administration publique sont, dans les limites de ces tâches, astreintes
 en matière de renseignements aux mêmes obligations que les autorités.
 L’al. 3 est applicable par analogie.
-Art. 36a48
+Art. 36a49
 IIa. Traitement
 des données
 
@@ -1071,9 +1073,9 @@ supports de données, les programmes informatiques et la documentation concernan
 notamment sur l’organisation et la gestion du système d’information,
 les catégories de données à saisir, l’accès aux données ainsi que les
 
-47
-
 48
+
+49
 
 16
 
@@ -1119,7 +1121,7 @@ b.
 
 à l’égard des organes judiciaires ou administratifs qui ont été
 autorisés, par le Conseil fédéral d’une manière générale ou par
-le Département fédéral des finances49 dans un cas particulier, à
+le Département fédéral des finances50 dans un cas particulier, à
 demander des renseignements officiels aux autorités chargées
 de l’exécution de la présente loi.
 
@@ -1141,15 +1143,16 @@ loi, est tenu de s’inscrire auprès de l’Administration fédérale des contr
 l’Administration fédérale des contributions, sans attendre d’y être
 invité, le relevé prescrit accompagné des pièces justificatives, et en
 même temps payer l’impôt ou faire la déclaration remplaçant le paiement (art. 19 et 20).
-3 L’impôt sur le rendement des parts sociales de sociétés coopératives
+3 …51
 
-est fixé et perçu par l’Administration fédérale des contributions; l’ordonnance règle la procédure.
 Art. 39
 2. Obligation de
 donner des
 renseignements
 
-49
+50
+
+51
 
 1 Le contribuable doit renseigner en conscience l’Administration fédé-
 
@@ -1166,6 +1169,8 @@ tenir ses livres avec soin et les produire, à la requête de l’autorité, ave
 Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
 offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
+Abrogé par le ch. II 4 de la loi du 23 mars 2007 (Réforme de l’imposition des entreprises
+II), avec effet au 1er janv. 2009 (RO 2008 2893 2901; FF 2005 4469).
 
 17
 
@@ -1180,7 +1185,7 @@ donner des renseignements.
 3 Si
 
 l’obligation de donner des renseignements est contestée,
-l’Administration fédérale des contributions rend une décision.50
+l’Administration fédérale des contributions rend une décision.52
 
 Art. 40
 3. Contrôle
@@ -1202,7 +1207,7 @@ constatés.
 tributions rend une décision.
 5 Les constatations faites à l’occasion d’un contrôle selon l’al. 1 ou
 
-l’al. 2 auprès d’une banque ou caisse d’épargne au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne51,
+l’al. 2 auprès d’une banque ou caisse d’épargne au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne53,
 auprès de la Banque nationale suisse ou auprès d’une centrale des lettres de gage ne doivent être utilisées que pour l’application de l’impôt
 anticipé. Le secret bancaire doit être respecté.
 Art. 41
@@ -1211,8 +1216,8 @@ l’Administration
 fédérale des
 contributions
 
-50
-51
+52
+53
 
 18
 
@@ -1242,7 +1247,7 @@ Impôt anticipé – LF
 642.21
 
 Art. 42
-5. Réclamation52
+5. Réclamation54
 
 1 Les décisions de l’Administration fédérale des contributions peuvent
 
@@ -1261,8 +1266,8 @@ conforme à la loi.
 5 La décision sur réclamation doit être motivée et indiquer la voie de
 
 recours.
-Art. 42a53
-Art. 4354
+Art. 42a55
+Art. 4356
 Art. 44
 6. Frais
 
@@ -1286,10 +1291,10 @@ faillite est réservée.
 force et qu’elle soit contestée, sa collocation définitive n’a pas lieu tant
 qu’une décision passée en force fait défaut.
 
-52
-53
-
 54
+55
+
+56
 
 Nouvelle teneur selon le ch. 60 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -1308,7 +1313,7 @@ Impôts
 Art. 46
 b. Transfert des
 droits de
-recours55
+recours57
 
 1 Si un contribuable qui n’a pas encore exécuté son obligation de met-
 
@@ -1316,7 +1321,7 @@ tre l’impôt à la charge du bénéficiaire est déclaré en faillite ou si, d
 une poursuite engagée contre lui, la saisie est requise, ses droits de
 recours passent à la Confédération jusqu’à concurrence de l’impôt non
 encore payé.
-2 ...56
+2 …58
 
 Art. 47
 c. Sûretés
@@ -1344,22 +1349,22 @@ demeure à plusieurs reprises pour le paiement.
 
 le montant à garantir, ainsi que l’office qui reçoit les sûretés. Si la
 demande de sûretés se fonde sur l’al. 1, let. a ou b, elle vaut ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril
-1889 sur la poursuite pour dettes et la faillite57; l’opposition à
-l’ordonnance de séquestre est exclue.58
+1889 sur la poursuite pour dettes et la faillite59; l’opposition à
+l’ordonnance de séquestre est exclue.60
 3 Les demandes de sûretés de l’Administration fédérale des contribu-
 
-tions peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.59
-4 Le recours contre de telles décisions n’a pas d’effet suspensif.60
-5 ...61
+tions peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.61
+4 Le recours contre de telles décisions n’a pas d’effet suspensif.62
+5 …63
 
-55
-56
 57
 58
 59
 60
-
 61
+62
+
+63
 
 20
 
@@ -1545,7 +1550,7 @@ la procédure de réclamation et la procédure de recours à la commission
 cantonale de recours (y compris les délais) se règlent d’après les prescriptions de la procédure cantonale en matière de contestation et de
 contrôle de la taxation, lorsque la décision de remboursement a été liée
 à une décision de taxation.
-Art. 5662
+Art. 5664
 
 e. Recours
 au Tribunal
@@ -1575,7 +1580,7 @@ l’office cantonal de l’impôt anticipé, l’Administration fédérale des
 contributions ordonne, à titre provisoire, une réduction correspondante
 du montant réclamé par le canton dans un de ses prochains relevés.
 
-62
+64
 
 Nouvelle teneur selon le ch. 60 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -1616,31 +1621,31 @@ contributions, l’office cantonal de l’impôt anticipé ne demande pas la
 restitution, ou lorsque, dans sa décision entrée en force, il ne l’a pas
 demandée pour la totalité du montant, la réduction provisoire devient
 définitive, à moins que le canton n’intente une action devant le Tribunal fédéral dans les neuf mois qui suivent sa notification (art. 120 de la
-loi du 17 juin 2005 sur le Tribunal fédéral63).64
+loi du 17 juin 2005 sur le Tribunal fédéral65).66
 
 5 La décision de restitution rendue par l’office cantonal de l’impôt
 
 anticipé ou la commission cantonale de recours est assimilée à un
 jugement exécutoire au sens de l’art. 80 de la loi fédérale du 11 avril
-1889 sur la poursuite pour dettes et la faillite65.
+1889 sur la poursuite pour dettes et la faillite67.
 Art. 59
 D. Revision et
 interprétation de
-décisions66
+décisions68
 
-63
-64
 65
 66
 67
 68
+69
+70
 
 24
 
 1 Les art. 66 à 69 de la loi fédérale du 20 décembre 1968 sur la procé-
 
-dure administrative67 sont applicables par analogie à la revision et à
-l’interprétation des décisions de l’Administration fédérale des contributions et des autorités cantonales.68
+dure administrative69 sont applicables par analogie à la revision et à
+l’interprétation des décisions de l’Administration fédérale des contributions et des autorités cantonales.70
 
 RS 173.110
 Nouvelle teneur selon le ch. 60 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
@@ -1656,18 +1661,18 @@ en vigueur depuis le 1er juillet 1974 (RS 641.10).
 
 Impôt anticipé – LF
 
-2 ...69
-3 ...70
+2 …71
+3 …72
 
 Art. 60
 E. Rectification
 des relevés
-cantonaux71
+cantonaux73
 
 1 Les erreurs de calcul et d’écriture dans les relevés des cantons selon
 
 l’art. 57 peuvent être corrigées dans les trois ans depuis l’envoi du
-relevé.72
+relevé.74
 2 Si le différend ne peut être vidé, l’autorité compétente rend une
 
 décision qui peut être attaquée par la voie de la réclamation et du
@@ -1677,7 +1682,7 @@ Chapitre 4
 
 Dispositions pénales
 
-Art. 6173
+Art. 6175
 A. Infractions
 I. Soustraction
 d’impôt
@@ -1700,17 +1705,17 @@ quelque autre avantage fiscal illicite,
 encourt, pour soustraction d’impôt, une amende jusqu’à concurrence
 de 30 000 francs ou, s’il en résulte un montant supérieur, jusqu’au
 triple de l’impôt soustrait, à moins que l’art. 14 de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif74 ne soit applicable.
+22 mars 1974 sur le droit pénal administratif76 ne soit applicable.
 Art. 62
 II. Mise en péril
 de l’impôt
 
-69
-70
 71
 72
 73
 74
+75
+76
 
 1 Celui qui, intentionnellement ou par négligence, aura mis en péril
 
@@ -1751,7 +1756,7 @@ affidavit (art. 11), dans une demande de remboursement, de
 remise ou d’exonération d’impôt, ou en présentant des pièces
 justificatives inexactes à l’appui de faits importants;
 
-d.75 en donnant des renseignements inexacts en qualité de contribuable, de requérant ou de tiers astreint à donner des renseignements;
+d.77 en donnant des renseignements inexacts en qualité de contribuable, de requérant ou de tiers astreint à donner des renseignements;
 e.
 
 en faisant valoir un droit au remboursement qui ne lui appartient pas ou qui a déjà été satisfait;
@@ -1767,10 +1772,10 @@ contrôles officiels,
 
 encourt une amende pouvant aller jusqu’à 20 000 francs, à moins que
 l’une des dispositions pénales des art. 14 à 16 de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif76 ne soit applicable.77
+22 mars 1974 sur le droit pénal administratif78 ne soit applicable.79
 2 Lorsqu’il s’agit d’une infraction au sens de l’al. 1, let. g, la poursuite
 
-pénale selon l’art. 285 du code pénal suisse78 est réservée.
+pénale selon l’art. 285 du code pénal suisse80 est réservée.
 Art. 63
 III. Violation de
 l’obligation du
@@ -1783,10 +1788,10 @@ Art. 64
 
 IV. Inobservation de prescriptions d’ordre
 
-75
-76
 77
 78
+79
+80
 
 26
 
@@ -1812,19 +1817,19 @@ de la peine prévue au présent art.,
 encourt une amende pouvant aller jusqu’à 5000 francs.
 2 Est aussi punissable celui qui aura agi par négligence.
 
-Art. 65 et 6679
+Art. 65 et 6681
 Art. 67
 B. Rapport avec
 la loi sur le droit
 pénal administratif; particularités pour les
 infractions dans
 la procédure
-cantonale80
+cantonale82
 
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif81 est
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif83 est
 
 applicable; l’Administration fédérale des contributions est l’autorité
-administrative compétente pour poursuivre et juger.82
+administrative compétente pour poursuivre et juger.84
 2 Si l’infraction a été commise dans une procédure ouverte devant une
 
 autorité cantonale, cette dernière est tenue de dénoncer l’infraction à
@@ -1847,14 +1852,14 @@ I. Loi sur les
 droits
 de timbre
 
-79
-80
 81
 82
 83
+84
+85
 
-La loi fédérale du 4 octobre 1917 sur les droits de timbre83 est modifiée comme il suit:
-...
+La loi fédérale du 4 octobre 1917 sur les droits de timbre85 est modifiée comme il suit:
+…
 
 Abrogés par le ch. 10 de l’annexe au DPA (RS 313.0).
 Nouvelle teneur selon le ch. 10 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
@@ -1871,23 +1876,24 @@ Nouvelle teneur selon le ch. 10 de l’annexe au DPA, en vigueur depuis le 1er j
 Impôts
 
 II
-II. Loi complétant
+II. Loi
+complétant
 et modifiant la
 législation sur
 les droits de
 timbre
 
 La loi fédérale du 24 juin 1937 complétant et modifiant la législation
-fédérale sur les droits de timbre84 est modifiée comme il suit:
-...
+fédérale sur les droits de timbre86 est modifiée comme il suit:
+…
 
 III
 III. Loi sur la
 poursuite et la
 faillite
 
-La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite85 est modifiée comme il suit:
-...
+La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite87 est modifiée comme il suit:
+…
 Art. 69
 
 B. Droit
@@ -1899,25 +1905,25 @@ I. Pour les
 
 10 octobre 1921 par une collectivité de droit public suisse, avec la promesse que les intérêts en seront versés sans aucune déduction d’impôt,
 ont droit au remboursement de l’impôt anticipé déduit de ces intérêts.
-2 ... 86
+2 …88
 
-Art. 7087
-II. ...
+Art. 7089
+II. …
 
-Art. 70a88
+Art. 70a90
 III. Disposition
 transitoire
 relative à la
 modification du
 10 octobre
-199789
+199791
 
-84
-85
 86
 87
 88
 89
+90
+91
 
 28
 
@@ -1940,13 +1946,13 @@ RO 1998 669
 
 Impôt anticipé – LF
 
-Art. 70b90
+Art. 70b92
 IV. Disposition
 transitoire
 relative à la
 modification du
 15 décembre
-200091
+200093
 
 Les personnes physiques doivent faire valoir leur demande en remboursement de l’impôt anticipé sur les prestations imposables échues
 avant le ler janvier 2001 auprès des autorités fiscales du canton où elles
@@ -1973,35 +1979,35 @@ paiement global unique, aucun montant proportionnel n’est remboursé
 pour les coupons échus après l’entrée en vigueur de la présente loi.
 4 Les coupons au sens de la loi fédérale du 25 juin 1921 concernant le
 
-droit de timbre sur les coupons92 et les documents qui leur sont assimilés d’après la législation fédérale sur les droits de timbre ne peuvent
+droit de timbre sur les coupons94 et les documents qui leur sont assimilés d’après la législation fédérale sur les droits de timbre ne peuvent
 être frappés par les cantons d’un droit de timbre ou d’enregistrement.
 Art. 72
 D. Abrogation
 du droit ancien
 
-90
-
-91
 92
+
 93
 94
 95
+96
+97
 
 1 Sont abrogés, dès l’entrée en vigueur de la présente loi:
 
 a.
 
 l’arrêté du Conseil fédéral du 1er septembre 1943 instituant un
-impôt anticipé93;
+impôt anticipé95;
 
 b.
 
-l’arrêté du Conseil fédéral du 13 février 1945 tendant à garantir les droits du fisc en matière d’assurances94;
+l’arrêté du Conseil fédéral du 13 février 1945 tendant à garantir les droits du fisc en matière d’assurances96;
 
 c.
 
 les art. 34 à 40 et 48 de l’arrêté fédéral du 22 décembre 1938
-assurant l’application du régime transitoire des finances fédérales95.
+assurant l’application du régime transitoire des finances fédérales97.
 
 Introduit par le ch. I 3 de la LF du 15 déc. 2000 sur la coordination et la simplification des
 procédures de taxation des impôts directs dans les rapports intercantonaux (RO 2001 1050;
@@ -2022,7 +2028,7 @@ Impôts
 
 2 Les art. 35 à 40 et 48 de l’arrêté fédéral du 22 décembre 1938 assu-
 
-rant l’application du régime transitoire des finances fédérales96 restent
+rant l’application du régime transitoire des finances fédérales98 restent
 applicables à tous les faits qui se sont produits pendant la durée de
 validité de ces dispositions.
 Art. 73
@@ -2039,10 +2045,10 @@ F. Entrée en
 vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-Date de l’entrée en vigueur: 1er janvier 196797
+Date de l’entrée en vigueur: 1er janvier 196799
 
-96
-97
+98
+99
 
 30
 
