@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119518/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -177,7 +177,7 @@ B
 Loi sur l’introduction du Code
 pénal suisse
 
-4.
+4. [Teneur du 5. 11. 2008]
 
 Légers cas de tapage nocturne
 et de conduite inconvenante (art.
@@ -200,9 +200,9 @@ avec tapage nocturne
 
 CHF
 
-30.30.-
+90.90.-
 
-60.-
+180.-
 
 C
 
@@ -532,3 +532,5 @@ ROB 06–64; en vigueur dès le 1. 8. 2006
 ROB 06–66 (II.); O cantonale sur la circulation routière (OCCR); en vigueur dès le 1. 8. 2006
 17.10.2007 O
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
+5.11.2008 O
+ROB 08–126; en vigueur dès le 1. 1. 2009
