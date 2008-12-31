@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/128244/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -59,9 +59,16 @@ d'entente avec la Chancellerie d'Etat au plus tard lors de la procédure de cora
 4 Les projets d'actes législatifs sont soumis dans les deux langues officielles à l'Office des services
 
 linguistiques et juridiques pour contrôle de la traduction au plus tard lors de la procédure de corapport.
+Art. 3a [Introduit le 22. 10. 2008]
+Coordination avec l’autorité de surveillance de la protection des données
+Les projets d’actes législatifs et d’autres mesures au sens de l’article 34, alinéa 1, lettre k de la loi du 19
+février 1986 sur la protection des données (LCPD) [RSB 152.04], qui concernent le traitement de données
+personnelles et la protection des données sont soumis à l’autorité de surveillance de la protection des
+données.
 2. Procédure de consultation en procédure préliminaire
 2.1 Procédure de consultation
 2.1.1 Généralités
+
 Art. 4 [Teneur du 17. 5. 2006]
 Principe
 1 La procédure de consultation requiert l’avis des autorités cantonales, des communes, des Eglises
@@ -147,6 +154,7 @@ Art. 8
 Langue
 Les documents soumis à la consultation sont rédigés en allemand et en français et en principe adressés à
 tous les destinataires dans les deux langues.
+
 Art. 9
 Délai
 1 Le délai de consultation est en principe de trois mois. Il est notamment fonction de la nature et de
@@ -155,7 +163,6 @@ l'ampleur du projet. Les vacances et les jours fériés sont pris en considérat
 2 Des délais plus courts peuvent être fixés en cas d'urgence.
 
 Art. 10
-
 Forme
 1 L’avis est formulé par écrit. Il peut être déposé par voie électronique ou sur support papier. [Teneur du
 
@@ -218,6 +225,7 @@ Principe de la publicité
 1 Les documents soumis à la consultation, les avis émis, les procès-verbaux des consultations menées
 
 par voie de conférence et les rapports d’évaluation sont accessibles au public. [Teneur du 17. 5. 2006]
+
 2 Il incombe à la Chancellerie d’Etat de publier les documents soumis à la consultation dès l’adoption de
 
 l’arrêté du Conseil-exécutif sur l’ouverture de la procédure de consultation. [Teneur du 17. 5. 2006]
@@ -228,7 +236,6 @@ verbaux des consultations menées par voie de conférence et des rapports d’é
 4 Lorsqu'il s'agit d'un projet de grande envergure, l'Office de la communication [Teneur du 2. 7. 2008]
 
 diffuse une information sur les résultats de la consultation. [Ancien alinéa 2]
-
 2.1.4 Destinataires
 Art. 16
 Liste des destinataires
@@ -313,7 +320,6 @@ Accès gratuit [Teneur du 17. 5. 2006]
 Les documents soumis à la consultation sont accessibles gratuitement sur Internet.
 Art. 19 [Teneur du 17. 5. 2006]
 Remise des documents contre paiement
-
 Les documents soumis à la consultation peuvent être obtenus sur support papier auprès du service
 compétent contre paiement d’un émolument (art. 25 de l’ordonnance du 22 février 1995 fixant les
 émoluments de l’administration cantonale, OEmo) [RSB 154.21].
@@ -373,6 +379,7 @@ Forme
 2 Elle peut se dérouler sur support papier ou par voie électronique concernant les actes législatifs.
 
 Art. 24
+
 Délai
 1 Le délai de réponse est d'au moins trois semaines.
 2 Il est possible de fixer un délai plus court
@@ -387,7 +394,6 @@ lorsque les Directions et la Chancellerie d'Etat ont déjà été consultées du
 préliminaire.
 
 Art. 25
-
 Résultat
 Le rapport soumis au Conseil-exécutif présente le résultat de la procédure de corapport. Il indique les
 modifications apportées au projet suite au corapport ainsi que les opinions divergentes.
@@ -427,9 +433,12 @@ Annexe à l'ordonnance sur les procédures de consultation et de corapport [Abro
 Appendice
 26.6.1996 O
 ROB 96–49; en vigueur dès le 1. 8. 1996
+
 Modifications
 17.5.2006 O
 ROB 06–63; en vigueur dès le 1. 8. 2006
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
 CHA); en vigueur dès le 1. 8. 2008
+22.10.2008 O
+ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
