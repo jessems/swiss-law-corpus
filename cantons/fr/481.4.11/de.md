@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27340/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
@@ -51,7 +51,6 @@ Konservatorium – V
 2 Sie oder er bereitet die Geschäfte vor, die von der Kommission behandelt
 
 werden.
-
 3 Die Direktorin oder der Direktor wird von der Direktion für Erziehung,
 
 Kultur und Sport (die Direktion) angestellt und untersteht dem Amt für
@@ -240,6 +239,7 @@ Ausbildungsstufen
 Die MS erteilt Musikunterricht auf den folgenden Stufen:
 a) Unterstufe;
 b) Mittelstufe;
+
 5
 
 Konservatorium – V
@@ -323,12 +323,10 @@ c) Unterrichtsorte
 1 Die Direktorin oder der Direktor legt zu Beginn jedes Schuljahrs die
 
 Unterrichtsorte der Dozentinnen und Dozenten fest.
-
 2 Die Dozentinnen und Dozenten sind auf Verlangen der Direktorin oder
 
 des Direktors verpflichtet, Lektionen an einem dezentralen Unterrichtsort
 zu erteilen.
-
 Art. 23
 Sitz der Musikschule
 Die MS erteilt ihre Kurse am Sitz des Konservatoriums in Granges-Paccot,
@@ -369,12 +367,10 @@ b) Örtliche Verantwortliche
 1 Die oder der örtliche Verantwortliche ist in Zusammenarbeit mit der MS
 
 für die administrative Organisation eines Unterrichtsorts veantwortlich.
-
 2 Sie oder er nimmt an den Informations- und Koordinationssitzungen teil,
 
 die von der Direktorin oder vom Direktor einberufen werden.
 3. Schülerinnen und Schüler
-
 Art. 26
 Einschreibung
 Neue Schülerinnen und Schüler schreiben sich innerhalb der von der MS
@@ -410,7 +406,6 @@ Konservatorium – V
 
 Dozenten sowie die betreffenden Schülerinnen und Schüler oder, wenn
 diese minderjährig sind, ihre Eltern an.
-
 Art. 29
 Disziplinarstrafen
 Bei Verstössen gegen die Ordnung der MS kann die Direktorin oder der
@@ -453,7 +448,6 @@ Fahrt zum Arbeitsort
 1 Die Dozentinnen und Dozenten werden für die Fahrten an die dezentralen
 
 Unterrichtsorte entschädigt.
-
 9
 
 Konservatorium – V
@@ -696,7 +690,6 @@ ausschliessen.
 2 Vor dem Entscheid hört sie oder er die zuständigen Dozentinnen und
 Dozenten sowie die betreffenden Schülerinnen und Schüler oder, wenn
 diese minderjährig sind, ihre Eltern an.
-
 Art. 53
 Disziplinarstrafen
 Bei Verstössen gegen die Ordnung der MHS kann die Direktorin oder der
@@ -896,8 +889,7 @@ vermag, können die Eltern und die Schülerin oder der Schüler innert zehn
 Tagen schriftlich bei der Direktorin oder beim Direktor Einsprache
 erheben. Minderjährige Schülerinnen und Schüler können nur mit dem
 Einverständnis ihrer Eltern Einsprache erheben.
-2 Die Beurteilung der Arbeit, des Verhaltens oder der Fähigkeiten einer
-Schülerin oder eines Schülers kann nur auf Willkür überprüft werden.
+2…
 3 Die Einsprache muss eine kurze Darstellung des Sachverhalts und eine
 Begründung sowie Rechtsbegehren enthalten.
 
@@ -965,7 +957,6 @@ Konservatorium – V
 
 Beschwerde führen, mit dem die Klage für unzulässig oder unbegründet
 erklärt oder Verfahrenskosten auferlegt werden.
-
 Art. 72
 b) Klageverfahren
 Die Klage muss schriftlich bei der zuständigen Behörde eingereicht
