@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115190/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/115213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -148,7 +148,7 @@ Art. 8
 Massnahmen
 Der Kanton kann nach Anhörung der betroffenen Organisationen der Arbeitswelt und Institutionen
 Massnahmen zur Erhaltung und zur Schaffung von Ausbildungsplätzen in beruflicher Praxis ergreifen,
-wenn sichein Ungleichgewicht auf dem Markt für berufliche Grundbildung abzeichnet.
+wenn sich ein Ungleichgewicht auf dem Markt für berufliche Grundbildung abzeichnet.
 2.1.2 Brückenangebote
 Art. 9
 
@@ -595,15 +595,13 @@ abzuschliessen.
 
 Art. 55
 Verwaltungsrechtspflege
-1 Gegen Verfügungen, die aufgrund dieses Gesetzes erlassen werden, kann Verwaltungsbeschwerde bei
+1 Gegen Verfügungen, die aufgrund dieses Gesetzes erlassen werden, kann Beschwerde [Fassung vom
 
-der Erziehungsdirektion geführt werden.
+29. 10. 2008] bei der Erziehungsdirektion geführt werden.
 2 Verfügungen und Beschwerdeentscheide der Erziehungsdirektion können nach den Bestimmungen des
 
 Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21] angefochten werden.
-3 Gegen Verfügungen der Erziehungsdirektion über Kantonsbeiträge, auf deren Gewährung ein
-
-Rechtsanspruch besteht, kann Einsprache bei der Erziehungsdirektion erhoben werden.
+3 ... [Aufgehoben am 10. 4. 2008]
 4 Beschwerden gegen Zeugnisnoten und Prüfungsergebnisse werden nur auf Rechtsverletzungen hin
 
 überprüft.
@@ -732,3 +730,8 @@ BAG 05–142, in Kraft am 1. 1. 2006
 Änderungen
 27.3.2007 G
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
+
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
