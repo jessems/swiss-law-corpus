@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "541.320"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85349/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/85352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17334"
 format: "pdf-layout"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 
 # I. Zuständigkeit
 
-###### § 1[^4] Sicherheitsdepartement
+###### § 1[^4] Polizeidepartement
 
-Das Sicherheitsdepartement ist zuständig für:
+Das Polizeidepartement ist zuständig für:
 
 - a) die Erteilung von Verkaufsbewilligungen für Sprengmittel und für pyrotechnische Gegenstände zu landwirtschaftlichen und forstwirtschaftlichen, technischen und gewerblichen Zwecken (Art. 10 des Sprengstoffgesetzes; Art. 35 und 36 der Sprengstoffverordnung);
 - b) den Erlass von administrativen Verfügungen (Art. 35 des Sprengstoffgesetzes);
@@ -77,7 +77,7 @@ Die Gebühren für Bewilligungen und besondere Kontrollen werden im Rahmen von A
 
 ###### § 8[^10] Beschwerde
 
-<sup>1</sup> Verfügungen über Spreng- und andere Verwendungsausweise unterliegen der Beschwerde an das Staatssekretariat für Wirtschaft und anschliessend an die Rekurskommission EVD; diese entscheidet endgültig.
+<sup>1</sup> Verfügungen über Spreng- und andere Verwendungsausweise unterliegen der Beschwerde an das zuständige Bundesamt.
 
 <sup>2</sup> Gegen alle andern Verfügungen, die auf Grund dieser Verordnung ergehen, ist die Verwaltungsbeschwerde an den Regierungsrat gemäss der Verordnung über die Verwaltungsrechtspflege zulässig.
 
@@ -93,15 +93,15 @@ Die Gebühren für Bewilligungen und besondere Kontrollen werden im Rahmen von A
 
 Mit dem Inkrafttreten dieser Verordnung treten alle ihr widersprechenden Vorschriften, insbesondere der Regierungsratsbeschluss Nr. 1229 vom 25. April 1962 betreffend das Abbrennen von Mörsern und Sprengpatronen bei bürgerlichen oder kirchlichen Festen,[^12] ausser Kraft.
 
-[^1]: GS 17-326 mit Änderungen vom 5. Februar 2002 (GS 20-207) und vom 17. Juni 2008 (GS 22-22v).
+[^1]: GS 17-326 mit Änderungen vom 5. Februar 2002 (GS 20-207) und vom 24. Oktober 2007 (VRP, GS 21-148f).
 [^2]: Vom Bundesrat genehmigt am 12. Februar 1982.
 [^3]: SR 941.41.
-[^4]: Überschrift und Einleitung in der Fassung vom 17. Juni 2008; Bst. a und c in der Fassung vom 5. Februar 2002.
+[^4]: Bst. a und c in der Fassung vom 5. Februar 2002.
 [^5]: Bst. a, b, d und e in der Fassung vom 5. Februar 2002.
 [^6]: Bst. a in der Fassung vom 5. Februar 2002.
 [^7]: Fassung vom 5. Februar 2002.
 [^8]: Fassung vom 5. Februar 2002.
 [^9]: Fassung vom 5. Februar 2002.
-[^10]: Abs. 1 in der Fassung vom 5. Februar 2002.
-[^11]: Änderungen vom 5. Februar 2002 sind am 15. Februar 2002 (Abl 2002 301) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^10]: Abs. 1 in der Fassung vom 24. Oktober 2007.
+[^11]: Änderungen vom 5. Februar 2002 sind am 15. Februar 2002 (Abl 2002 301) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
 [^12]: Veröffentlicht in den Abl 1962 375 und 388.
