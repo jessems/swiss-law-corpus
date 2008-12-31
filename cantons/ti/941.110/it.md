@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento d’applicazione della legge sul turismo"
 lang: "it"
-version: "2004-11-19"
-source: "https://www.lexfind.ch/tolv/121367/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121380/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
+
+7.5.1.1.1: R d'applicazione della legge sul turismo - 4 luglio 2000
 
 7.5.1.1.1
 Regolamento
@@ -20,11 +22,13 @@ d e c r e t a :
 TITOLO I
 Enti competenti
 Competenze
-(Ltur art. 3 lett. e e l, art. 19 cpv. 3 e art. 37) 1)
+[1]
+(Ltur art. 3 lett. e e l, art. 19 cpv. 3 e art. 37)
+[2]
 1
-Art. 12)
+Art. 1
 Le seguenti competenze sono delegate alla Sezione della promozione economica (in seguito:
-3)
+[3]
 Sezione):
 a) la concessione degli aiuti finanziari previsti dalla legge;
 b) la vigilanza sulla riscossione e sull’impiego delle tasse per il turismo da parte degli enti turistici;
@@ -35,7 +39,8 @@ d) la procedura per le contravvenzioni.
 2
 Per la concessione degli aiuti ﬁnanziari previsti dalla legge la Sezione è competente ﬁno ad un importo
 massimo di fr. 500'000.-- per singolo aiuto ﬁnanziario; per importi superiori la competenza è del Consiglio di
-Stato.4)
+[4]
+Stato.
 Competenze ETT (Ltur art. 4, cpv. 2, lett. a)
 Art. 2
 L’Ente ticinese per il turismo (ETT) provvede in particolare all’aggiornamento annuale, in sede di
@@ -71,11 +76,12 @@ entro il 10 di ogni mese per gli stabilimenti gestiti a titolo professionale, qu
 simili;
 b)
 almeno una volta l’anno, secondo le modalità stabilite dagli ETL, per gli stabilimenti aﬃttati
-privatamente, quali residenze e appartamenti di vacanza e simili.
-2
-I datori d’alloggio sono tenuti a permettere alle persone designate dagli ETL di procedere ad eventuali
 
+privatamente, quali residenze e appartamenti di vacanza e simili.
+I datori d’alloggio sono tenuti a permettere alle persone designate dagli ETL di procedere ad eventuali
 controlli riguardanti la registrazione dei pernottamenti.
+2
+
 Obblighi per gli ETL
 Art. 6
 Gli ETL sono tenuti a:
@@ -122,12 +128,15 @@ Obblighi per gli ETL
 (Ltur art. 5 lett. f, art. 11 lett. b e art. 13 cpv. 2)
 Art. 10
 Gli ETL sono tenuti a riversare mensilmente all’ETT l’80% della tassa di promozione incassata.
-Esercizi pubblici (Ltur art. 19 cpv. 2)
+Esercizi pubblici
+(Ltur art. 19 cpv. 2)
+[5]
 Art. 11
-L’uﬃcio dei permessi competente per il prelevamento delle tasse annue di patente sugli esercizi
-pubblici ne riversa il 50% all’ETT in 2 rate: la prima entro ﬁne giugno e la seconda entro ﬁne dicembre di
-ogni anno.
-Beneficiari di sussidi (Ltur art. 19 cpv. 3)
+L’uﬃcio dei permessi competente per il prelevamento delle tasse annue di patente sugli
+esercizi pubblici ne riversa il 45% all’ETT in 2 rate: la prima entro ﬁne giugno e la seconda entro ﬁne
+dicembre di ogni anno.
+Beneficiari di sussidi
+(Ltur art. 19 cpv. 3)
 1
 Art. 12
 Il beneﬁciario di un sussidio cantonale non altrimenti assoggettato alla tassa di promozione è
@@ -135,15 +144,18 @@ tenuto al pagamento annuale di un importo pari all’1o/oo del sussidio, ritenut
 massimo di fr. 3000.--, fino al raggiungimento del 3% del sussidio ricevuto.
 2
 L’ETT provvede all’incasso della tassa.
-Case da gioco (Ltur art. 19 cpv. 4)
+Case da gioco
+
+[6]
+(Ltur art. 11 cpv. 1 lett. d)
+[7]
 1
 Art. 13
-Dalla tassa cantonale sulle case da gioco viene riversato all’ETT, a titolo di tasse di promozione,
-un importo pari al 1% del prodotto lordo dei giochi.
+Dalla tassa cantonale sulle case da gioco viene riversato all’ETT, a titolo di tasse di
+promozione, un importo pari allo 0,9% del prodotto lordo dei giochi.
 2
 Il versamento è eﬀettuato in 2 rate: la prima entro ﬁne giugno e la seconda entro ﬁne dicembre di ogni
 anno.
-
 Capitolo terzo
 Contributo comunale
 Contributo comunale (Ltur art. 20)
@@ -160,7 +172,8 @@ Sussidi cantonali
 Richiesta di sussidio (Ltur art. 33)
 Art. 15
 Chi intende beneﬁciare dei sussidi nelle forme previste dalla legge è tenuto a presentare alla
-Sezione una richiesta motivata e corredata dalla seguente documentazione di base:5)
+[8]
+Sezione una richiesta motivata e corredata dalla seguente documentazione di base:
 a) descrizione del progetto con piano d’attuazione;
 b) forma della proprietà e modalità di gestione del progetto;
 c) preventivo dettagliato dei costi;
@@ -168,8 +181,9 @@ d) piano di finanziamento;
 e) previsioni sulla gestione;
 f) preavviso dell’ETL.
 Decisione (Ltur art. 24 ss.)
+[9]
 1
-Art. 166)
+Art. 16
 I sussidi vengono concessi mediante decisione della Sezione che, nei limiti delle proprie
 competenze, ne stabilisce l’importo, la forma, le condizioni e gli eventuali oneri, garanzie e contropartite
 richieste al beneficiario.
@@ -184,8 +198,8 @@ l’inizio anticipato della realizzazione del progetto, impregiudicata la decisi
 pubblici. Restano impregiudicate le decisioni di altre istanze chiamate a decidere in questioni di loro
 competenza.
 Versamento (Ltur art. 24 e ss.)
-1
-Art. 177)
+[10] 1
+Art. 17
 Il sussidio viene versato dopo l’approvazione dei consuntivi di spesa da parte della Sezione e
 dell’istanza preposta al collaudo.
 2
@@ -194,28 +208,31 @@ ad un ammontare massimo pari all’80% dell’importo del sussidio concesso.
 3
 Il diritto al versamento del sussidio si prescrive in 5 anni dalla data della decisione della Sezione.
 Obbligo d’informazione (Ltur art. 33)
-Art. 188)
+[11]
+Art. 18
 I beneﬁciari dei sussidi sono tenuti ad informare immediatamente la Sezione di ogni eventuale
 cambiamento del progetto e a trasmetterle tutte le informazioni richieste.
 Garanzia di restituzione (Ltur art. 28 e 34)
 1
 Art. 19
 I beneﬁciari di mutui agevolati sono tenuti a trasmettere alla Sezione un titolo al portatore, a
-garanzia esclusiva del rimborso del mutuo concesso.9)
+[12]
+garanzia esclusiva del rimborso del mutuo concesso.
 2
 Di regola, questo titolo, che potrà essere iscritto a registro fondiario, deve essere coperto dal valore di
 reddito del progetto sussidiato.
+
 Capitolo secondo
 Contributi alla fusione tra ETL
 Contributo alla fusione (Ltur art. 36)
 1
 Art. 20
 La Sezione può concedere un sussidio che varia da un minimo del 10% ad un massimo del
-30% dei costi computabili preventivati dell’operazione di fusione.10)
+[13]
+30% dei costi computabili preventivati dell’operazione di fusione.
 2
 La richiesta di aiuto pubblico, corredata dal preventivo, deve essere inoltrata prima dell’inizio
 dell’operazione di fusione.
-
 TITOLO VI
 Norma transitoria
 Statuti degli enti (Ltur art. 6)
@@ -224,55 +241,46 @@ L’ETT e gli ETL sono tenuti a presentare, a norma dell’art. 6 della legge, i
 il 31 dicembre 2000.
 TITOLO VII
 Disposizioni abrogative e finali
+Art. 22
+
 1
 
-Art. 22
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del
-Cantone Ticino ed entra immediatamente in vigore.11)
+[14]
+Cantone Ticino ed entra immediatamente in vigore.
 2
 Esso abroga il regolamento d’applicazione della legge sul turismo del 27 marzo 1979.
 
 Pubblicato nel BU 2000, 231.
 
-Note:
-1)
-Nota marginale modiﬁcata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400;
-precedente modifica: BU 2003, 231.
-2)
+[1]
 
-Art. modificato dal R 10.7.2003; in vigore dal 15.7.2003 - BU 2003, 231.
-
-3)
-
-Frase modificata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-
-4)
-
-Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-
-5)
-
-Frase modificata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-
-6)
-Art. modiﬁcato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400; precedente modiﬁca:
+Nota marginale modiﬁcata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400; precedente modiﬁca:
 BU 2003, 231.
-7)
-
-Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-
-8)
-
-Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-
-9)
-
+[2]
+Art. modificato dal R 10.7.2003; in vigore dal 15.7.2003 - BU 2003, 231.
+[3]
+Frase modificata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[4]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-
-10)
-
+[5]
+Art. modificato dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
+[6]
+Nota marginale modificata dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
+[7]
+Art. modificato dal R 9.12.2008; in vigore dal 1.1.2009 - BU 2008, 695.
+[8]
+Frase modificata dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[9]
+Art. modiﬁcato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400; precedente modiﬁca: BU 2003,
+231.
+[10]
+Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[11]
+Art. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[12]
 Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
-
-11)
-
+[13]
+Cpv. modificato dal R 17.11.2004; in vigore dal 19.11.2004 - BU 2004, 400.
+[14]
 Entrata in vigore: 7 luglio 2000 - BU 2000, 231.
