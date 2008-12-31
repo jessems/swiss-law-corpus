@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.07"
 title: "LOI sur l'exécution de la détention avant jugement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/13ccf913-303a-4bc1-b744-b49237dcd80a/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/100f703d-2b9c-4e60-84b9-8b14be381182/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24138"
 format: "portal-html"
 ---
@@ -181,9 +181,9 @@ décrète
 
 <sup>1</sup> Pour autant qu'elles concernent une sanction disciplinaire d'une durée supérieure à vingt jours, les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un recours auprès du juge d'application des peines.
 
-<sup>2</sup> Le recours auprès du juge d'application des peines s'exerce par écrit dans les vingt jours dès la notification de la décision attaquée.
+<sup>2</sup> Le recours auprès du juge d'application des peines s'exerce par écrit dans les trente jours dès la notification de la décision attaquée.
 
-<sup>3</sup> Les articles 28 à 35, 37, 39, 40, 43 à 46, 48 et 52 à 56 de la loi sur la juridiction et la procédure administratives sont applicables par analogie.
+<sup>3</sup> Les articles 3, 9 à 12, 18, 19, 20, alinéa 1, 21, 26, 27, alinéa 3, 29, 30, 34, 47, alinéas 2 et 3, 49, alinéa 1, 51, 55, 56, alinéa 2, 57, 63, 74, 75, 78, 79, alinéa 1, 80, 81, 86 et 89 à 91 de la loi sur la procédure administrative sont applicables par analogie.
 
 <sup>4</sup> Le juge d'application des peines statue en tant que dernière instance cantonale.
 
