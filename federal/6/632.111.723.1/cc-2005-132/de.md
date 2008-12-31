@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081201-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Dezember 2008)
+vom 27. Januar 2005 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -114,7 +114,7 @@ Butter (BUT)
 0.01
 
 2. Zur Berechnung der Ausfuhrbeitragsansätze gelten folgende Preisunterschiede
-und Inlandbeihilfen6:
+und Inlandbeihilfen:
 
 (c )
 
@@ -130,7 +130,7 @@ Kurzbezeichnung
 
 Preisunterschied
 Schweiz – EU
-Fr./100 kg7
+Fr./100 kg6
 
 Preisunterschied
 Schweiz –
@@ -165,34 +165,31 @@ BUT
 361.25
 701.70
 
-0.00
-30.00
-60.00
-
 167.05
-225.95
-603.20
+195.95
+543.20
 
 260.60
-391.25
-761.70
+361.25
+701.70
 
 EU
+
+0.00
+0.00
+0.00
 
 ?
 
 4
 5
 6
-7
 
 2
 
-Bereinigt gemäss Ziff. I der V des EFD vom 31. Juli 2008 (AS 2008 4149) und
-13. Jan. 2009, in Kraft seit 1. Dez. 2008 (AS 2009 377).
+Bereinigt gemäss Ziff. I der V des EFD vom 31. Juli 2008 (AS 2008 4149), 13. Jan. 2009
+(AS 2009 377) und 13. Jan. 2009, in Kraft seit 1. Jan. 2009 (AS 2009 381).
 SR 632.10 Anhang
-Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
-Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom 22. Juli 1972 (SR 0.632.401.2).
 
 632.111.723.1
@@ -230,11 +227,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-403.30
+286.80
 
 =
 
-484.30
+485.50
 
 Andere Ausfuhren
 
@@ -264,11 +261,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-779.80
+663.30
 
 =
 
-754.00
+755.20
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -301,11 +298,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-733.90
+661.30
 
 =
 
-140.50
+96.10
 
 Andere Ausfuhren
 
@@ -333,11 +330,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-921.50
+848.90
 
 =
 
-606.60
+562.20
 
 3
 
