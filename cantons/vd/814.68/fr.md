@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.68"
 title: "LOI sur l'assainissement des sites pollués"
 lang: "fr"
-version: "2006-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/36f99d18-48fc-46b0-91e2-a2e115833d32/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/75f2c42b-9c81-4dc2-847f-c8046714d753/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24003"
 format: "portal-html"
 ---
@@ -65,7 +65,7 @@ décrète
 
 <sup>2</sup> La fixation d'un délai n'est pas nécessaire en cas d'urgence.
 
-<sup>3</sup> Les frais de l'intervention font l'objet d'une décision de recouvrement auprès du responsable ; l'autorité en fixe dans chaque cas le montant et le communique au responsable, avec indication des voies de recours.
+<sup>3</sup> Les frais de l'intervention sont arrêtés par l'autorité compétente.
 
 <sup>4</sup> Une fois définitive, la décision vaut titre exécutoire selon l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^6] .
 
@@ -199,7 +199,7 @@ décrète
 
 ###### Art. 26 Décision définitive[^19]
 
-<sup>1</sup> A l'achèvement des mesures d'investigation et d'assainissement, le département arrête définitivement le montant de l'aide accordée à la commune.
+<sup>1</sup> A l'achèvement des mesures d'investigation et d'assainissement, le département arrête le montant de l'aide accordée à la commune.
 
 <sup>2</sup> La décision comporte un décompte final, qui intègre le cas échéant la répartition des frais selon l'article 32d LPE[^1] .
 
@@ -223,15 +223,15 @@ décrète
 
 # Chapitre V Dispositions transitoires et finales
 
-###### Art. 31 Voies de recours[^20]
+###### Art. 31 Procédure[^20]
 
-<sup>1</sup> Le recours contre les décisions du département s'exerce conformément à la loi sur la juridiction et la procédure administratives.
+<sup>1</sup> La loi sur la procédure administrative[^21] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 ###### Art. 32 Infractions
 
 <sup>1</sup> Toute infraction à la présente loi ou à ses dispositions ou décisions d'exécution est passible d'une amende jusqu'à Fr. 50'000.-.
 
-<sup>2</sup> La poursuite s'exerce conformément à la loi sur les contraventions[^21] .
+<sup>2</sup> La poursuite s'exerce conformément à la loi sur les contraventions[^22] .
 
 <sup>3</sup> Les dispositions pénales du droit fédéral et d'autres lois cantonales demeurent réservées.
 
@@ -259,9 +259,9 @@ décrète
 [^18]: Historique: Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
 [^19]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 3 du 28.08.2012 (Introduction Art. 18a; entrée en vigueur au 01.11.2012; Introduction Art. 18b; entrée en vigueur au 01.11.2012; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2012; Modification Al. t,2; entrée en vigueur au 01.11.2012; Abrogation Al. 1; entrée en vigueur au 01.11.2012)
 [^20]: Historique: Modif. 1 du 28.10.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
-[^21]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^22]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^23]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^24]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^22]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^23]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^24]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [^25]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
 [^26]: Voir l'organigramme de l'Etat de Vaud
