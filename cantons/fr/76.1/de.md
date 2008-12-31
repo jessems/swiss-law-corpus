@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.1"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23406/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5324"
 format: "pdf"
 ---
@@ -518,16 +518,18 @@ aufzuführen.
 3 Die Mitteilung über Handlungen, die sich auf Begehungen beschränken,
 erfolgt im Amtsblatt und, wenn möglich, im Informationsblatt der
 Gemeinde.
-4 Der Präsident der Kommission entscheidet endgültig über Streitigkeiten,
-die sich auf vorbereitende Handlungen beziehen.
+4 Der Präsident der Kommission trifft bei Streitigkeiten über die
+Durchführung von vorbereitenden Handlungen einen Zwischenentscheid.
 Art. 34
 II. Schadenersatz
-1 Personen, die durch die vorbereitenden Handlungen zu Schaden
+Personen, die durch die vorbereitenden Handlungen zu Schaden
 gekommen sind, können innert sechs Monaten seit Abschluss der auf dem
 betreffenden Grundstück vorgenommenen Handlungen Schadenersatz,
 insbesondere die Wiederherstellung des ursprünglichen Zustandes,
 verlangen.
 2 Der Präsident der Kommission entscheidet darüber.
+1
+
 III. KAPITEL
 Eröffnung des Verfahrens
 Art. 35
@@ -571,7 +573,6 @@ können, Profile aufzustellen.
 3 Im abgekürzten Verfahren (Art. 41) und im besonderen Verfahren
 (Art. 51) sind Aussteckungen und Profile nur obligatorisch, wenn sie vom
 Präsidenten der Kommission angeordnet werden.
-
 Art. 37
 III. Prüfung durch den Präsidenten
 Die Pläne und Tabellen sind dem Präsidenten der Kommission
@@ -579,8 +580,9 @@ einzureichen. Er prüft, ob sie den Vorschriften der Artikel 35 und 36
 entsprechen, und ordnet nötigenfalls die erforderlichen Vorkehrungen an.
 2 Hat der Präsident der Kommission festgestellt, dass die obenerwähnten
 Vorschriften eingehalten wurden, so leitet er die Pläne und Tabellen an die
-betroffenen Gemeinden weiter. Er erteilt gegebenenfalls die Bewilligung
-zur Durchführung des abgekürzten Verfahrens.
+betroffenen Gemeinden weiter. Gegebenenfalls trifft er einen
+Zwischenentscheid, der die Durchführung des abgekürzten Verfahrens
+bewilligt.
 1
 
 Art. 38
@@ -593,7 +595,6 @@ Gemeindeschreiberei zur Einsicht aufliegen und dass innert dieser Frist die
 Einsprachen (Art. 48) und Forderungen (Art. 49 und 50) schriftlich und
 mit Begründung bei ihr einzureichen sind, ansonsten tritt die Verwirkung
 ein.
-
 12
 
 Enteignung – G
@@ -884,7 +885,6 @@ Art. 57
 1 Die Vorladung geschieht durch Bekanntmachung und verweist auf die in
 
 Artikel 60 Abs. 2 vorgesehenen Säumnisfolgen.
-
 2 Der Enteigner, die Enteigneten und die anderen Urheber von Eingaben
 
 werden zudem durch eine persönliche Anzeige benachrichtigt; sind sie
@@ -903,7 +903,6 @@ Enteignung – G
 (Art. 54) genügen persönliche Anzeigen; die Grundpfand-, Grundlast- und
 Nutzniessungsberechtigten sind alsdann durch eine persönliche Anzeige
 auf die Säumnisfolgen des Artikels 60 Abs. 2 aufmerksam zu machen.
-
 Art. 58
 II. Befugnisse des Präsidenten
 Der Präsident der Kommission versucht eine Verständigung der
@@ -1051,9 +1050,8 @@ I. Eröffnung des Verfahrens
 1 Kommt eine Einigung über die Entschädigungen nicht zustande, so wird
 das Schätzungsverfahren eingeleitet.
 2 Der Präsident der Kommission kann jedoch bis zum Entscheid über die
-Einsprachen und, falls eine staatsrechtliche Beschwerde an das
-Bundesgericht eingereicht wurde, bis zu deren Erledigung das Verfahren
-aussetzen.
+Einsprachen und, falls eine Beschwerde an das Bundesgericht eingereicht
+wurde, bis zu deren Erledigung das Verfahren aussetzen.
 3 Der Präsident der Kommission kann von Amtes wegen oder auf
 Begehren des Enteigneten oder des Enteigners das Schätzungsverfahren
 bis nach Fertigstellung des Werkes verschieben.
@@ -1089,6 +1087,7 @@ Entschädigung erheblichen Tatsachen fest.
 2 Die Kommission schreitet zur Einvernahme der Erscheinenden und
 nimmt in der Regel einen Augenschein vor; sie kann ausserdem dem
 Enteigner und den Entschädigungsberechtigten Beweise auferlegen,
+
 22
 
 Enteignung – G
@@ -1550,7 +1549,6 @@ V. Wiederherstellung des Rechtes
 1 Das enteignete Recht ist in dem Zustand zurückzugeben, in dem es sich
 
 bei der Rückforderung befindet.
-
 2 Der Enteigner kann jedoch von ihm angebrachte Einrichtungen entfernen,
 
 soweit dies ohne Nachteil für das zurückzugebende Recht möglich ist.
@@ -1806,7 +1804,6 @@ I. Eröffnung des Verfahrens
 1 Wer eine Entschädigung wegen materieller Enteignung beansprucht, hat
 
 sein Begehren an die Kommission zu richten.
-
 2 Der Präsident der Kommission leitet eine Kopie des Begehrens an das
 
 belangte Gemeinwesen weiter und lädt die Parteien zu einer
@@ -1970,6 +1967,7 @@ Kohlenwasserstoffen wird wie folgt geändert:
 Art. 145 2. Gesetz über das Verfahren bei Verwaltungsbeschwerden
 Das Gesetz vom 24. Mai 1961 über das Verfahren bei
 Verwaltungsbeschwerden wird wie folgt geändert:
+
 40
 
 Enteignung – G
