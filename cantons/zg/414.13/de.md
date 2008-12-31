@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.13"
 title: "Promotionsordnung für die Kantonsschule Zug"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/114075/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21027"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ In der Mitte des Semesters beurteilt die Klassenlehrperson in Zusammenarbeit mit
 BGS 414.11
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2009 – 6
 
 414.13
 In einem Zwischenbericht orientiert sie die provisorisch promovierten oder
@@ -124,7 +124,7 @@ in Kraft am 1. Aug. 2007.
 2)
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2009 – 6
 
 414.13
 wird. Bei Antrag auf freiwillige Repetition während des Semesters entscheidet die zuständige Rektorin bzw. der zuständige Rektor über die Art der Aufnahme in die neue Klasse.
@@ -194,16 +194,7 @@ In der Regel werden die Promotionskonferenzen der Klassen zur Notenkonferenz der
 5
 Promotions- und Notenkonferenz werden von der Rektorin bzw. vom
 Rektor geleitet.
-§8
-Rechtsmittel
-1
-Gegen einzelne Bewertungen im Semesterzeugnis kann gemäss § 84
-Bst. b des Schulgesetzes1) innert 20 Tagen seit der Mitteilung bei der Schulkommission Einsprache erhoben werden. Der Entscheid ist endgültig, wenn
-die angefochtene Bewertung keinen Einfluss auf die Promotion hat.
-2
-Gegen nicht endgültige Einspracheentscheide der Schulkommission
-kann gemäss § 85 Abs. 1 Bst. c des Schulgesetzes innert 20 Tagen seit der
-Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
+§ 8 …1)
 §9
 Inkrafttreten
 1
@@ -211,27 +202,19 @@ Diese Verordnung gilt erstmals für die Schülerinnen und Schüler der
 1.–5. Klassen des Gymnasiums (inkl. Übergangskurs) und für die Handelsmittelschule im Schuljahr 1999/2000. Für jene Schülerinnen und Schüler des
 Gymnasiums, die sich im Schuljahr 1999/2000 in den 6.–7. Klassen befinden,
 gilt weiterhin die Promotionsordnung vom 17. Juni 1986 (inkl. alle Änderungen).
-1)
-
-BGS 412.11
-
-5
-2. A. – 1. 8. 2007 – 2
-
-414.13
 2
 Wechselt eine Schülerin bzw. ein Schüler aufgrund einer Repetition oder
 eines Austauschjahres von der siebenjährigen in die sechsjährige Ausbildung,
 so gelten grundsätzlich die geänderten Bestimmungen. Ergeben sich daraus
 im Einzelfall Unklarheiten, so sind diese vom zuständigen Rektorat in Zusammenarbeit mit der Direktion für Bildung und Kultur zu lösen.
 3
-Die Promotionsordnung für die Kantonsschule vom 17. März 19971) ist
+Die Promotionsordnung für die Kantonsschule vom 17. März 19972) ist
 auf den 1. August 1999 aufgehoben.
-
-Vom Erziehungsrat genehmigt am 10. März 1999
-
 1)
+2)
 
-6
-
+Aufgehoben durch Änderung vom 22. Dez. 2008 (GS 29, 1063); in Kraft am 1. Jan. 2009.
 GS 25, 647
+
+5
+2. A. – 1. 1. 2009 – 6
