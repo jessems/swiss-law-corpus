@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/121"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 18 dicembre 2002 sulla prevenzione del riciclaggio di denaro e del finanziamento del terrorismo nel settore delle banche, dei commercianti di valori mobiliari e degli investimenti collettivi (Ordinanza 1 FINMA sul riciclaggio di denaro, ORD-FINMA 1)"
 short: "ORD-FINMA"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20080701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-della Commissione federale delle banche
-relativa alla lotta contro il riciclaggio di denaro
-e il finanziamento del terrorismo
-
 955.022
 
-(Ordinanza CFB sul riciclaggio di denaro, ORD-CFB)1
-del 18 dicembre 2002 (Stato 1° luglio 2008)
+Ordinanza
 
-La Commissione federale delle banche,
-visti gli articoli 16 capoverso 1 e 41 della legge del 10 ottobre 19972 sul riciclaggio
-di denaro (LRD),
+dell’Autorità federale di vigilanza sui mercati
+finanziari sulla prevenzione del riciclaggio di denaro e del
+finanziamento del terrorismo nel settore delle banche, dei
+commercianti di valori mobiliari e degli investimenti collettivi
+(Ordinanza 1 FINMA sul riciclaggio di denaro, ORD-FINMA 1)1
+del 18 dicembre 2002 (Stato 1° gennaio 2009)
+
+L’Autorità federale di vigilanza sui mercati finanziari (FINMA), 2
+visto l’articolo 17 della legge del 10 ottobre 19973 sul riciclaggio di denaro (LRD),4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -48,30 +48,38 @@ vendita e acquisto di biglietti di banca una cifra d’affari o un reddito impor
 
 c.
 
-organizzazioni terroristiche: organizzazioni criminali ai sensi dell’articolo 260ter del Codice penale3;
-
-d.
-
-società del gruppo: società che, secondo i termini delle disposizioni sui fondi
-propri, sono comprese nel perimetro di consolidazione di un intermediario
-finanziario ai sensi dell’articolo 2 capoverso 1.
+organizzazioni terroristiche: organizzazioni criminali ai sensi dell’articolo 260ter del Codice penale5;
 
 RU 2003 554
 1
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
+Nuovo testo giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
 2
-RS 955.0
+Nuovo testo giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
 3
+RS 955.0
+4
+Nuovo testo giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+5
 RS 311.0
 
 1
 
 955.022
-Art. 24
+d.
+
+Art. 26
 
 Riciclaggio di denaro
 
+società del gruppo: società che, secondo i termini delle disposizioni sui fondi
+propri, sono comprese nel perimetro di consolidazione di un intermediario
+finanziario ai sensi dell’articolo 2 capoverso 1.
 Campo d’applicazione
 
 1 La presente ordinanza si applica agli intermediari finanziari secondo l’articolo 2
@@ -79,14 +87,14 @@ Campo d’applicazione
 capoverso 2 lettere a, b, bbis e d LRD.
 2 Nell’applicare l’ordinanza, e in particolare nel caso degli intermediari finanziari
 
-secondo l’articolo 2 capoverso 2 lettere b e bbis LRD, la Commissione federale delle
-banche (Commissione delle banche) tiene conto delle specificità dell’attività esercitata.
-3 La Commissione delle banche rende pubblica la propria prassi.
+secondo l’articolo 2 capoverso 2 lettere b e bbis LRD, la FINMA7 tiene conto delle
+specificità dell’attività esercitata.
+3 La FINMA rende pubblica la propria prassi.
 4 Una società svizzera del gruppo comprendente un intermediario finanziario ai sensi
 
 del capoverso 1 può, su sua richiesta, essere assoggettata alla sorveglianza della
-Commissione delle banche per quel che concerne l’osservazione degli obblighi
-derivanti dalla presente ordinanza, nella misura in cui:
+FINMA per quel che concerne l’osservazione degli obblighi derivanti dalla presente
+ordinanza, nella misura in cui:
 a.
 
 essa esercita un’attività finanziaria ai sensi dell’articolo 2 capoverso 3 LRD;
@@ -97,8 +105,8 @@ essa adempie alle condizioni previste all’articolo 14 capoverso 2 LRD;
 
 c.
 
-essa riconosce che la Commissione delle banche è abilitata a pronunciare nei
-suoi confronti le misure previste agli articoli 19 e 20 LRD;
+essa riconosce che la FINMA è abilitata a pronunciare nei suoi confronti le
+misure previste agli articoli 19 e 20 LRD;
 
 d.
 
@@ -107,14 +115,43 @@ provvederà all’applicazione di quest’ultima;
 
 e.
 
-il gruppo assicura che darà mandato al revisore esterno di controllare il
-rispetto della presente ordinanza e di prendere posizione in merito nel rapporto di revisione del gruppo, individualmente per ognuna delle società del
+il gruppo assicura che darà mandato alla società di audit8 di controllare il
+rispetto della presente ordinanza e di prendere posizione in merito nel rapporto di audit9 del gruppo, individualmente per ognuna delle società del
 gruppo interessate.
 
-5 La Commissione delle banche pubblica un elenco delle società del gruppo per le
+5 La FINMA pubblica un elenco delle società del gruppo per le quali essa assicura la
 
-quali essa assicura la sorveglianza conformemente al capoverso 2.
+sorveglianza conformemente al capoverso 2.
+
+6
+7
+
+8
+
+9
+
+2
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuova espressione giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto
+il presente testo.
+Nuova espressione giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto
+il presente testo.
+Nuova espressione giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto
+il presente testo.
+
+Ordinanza 1 FINMA sul riciclaggio di denaro
+
 Art. 3
+
+955.022
 
 Succursali e società del gruppo all’estero
 
@@ -122,11 +159,6 @@ Succursali e società del gruppo all’estero
 
 società estere del suo gruppo attive nel settore finanziario si conformino ai seguenti
 principi della legge sul riciclaggio di denaro e della presente ordinanza:
-
-4
-
-2
-
 a.
 
 il divieto di accettazione di valori patrimoniali provenienti da crimini o
@@ -149,22 +181,15 @@ e.
 
 la determinazione dell’avente economicamente diritto;
 
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-Ordinanza CFB sul riciclaggio di denaro
-
 f.
 
 l’applicazione di un approccio basato sul rischio;
 
 g.
 
-gli obblighi di accertamento particolari in caso di rischi superiori.5
+gli obblighi di accertamento particolari in caso di rischi superiori.10
 
-955.022
-
-2 Egli informa la Commissione federale delle banche quando:
+2 Egli informa la FINMA quando:
 
 a.
 
@@ -196,7 +221,18 @@ dall’infedeltà nella gestione pubblica.
 3 L’accettazione per negligenza di valori patrimoniali provenienti da un crimine può
 
 mettere in questione la garanzia di un’attività irreprensibile richiesta all’intermediario finanziario.
-Art. 56
+
+10
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+3
+
+955.022
+Art. 511
+
+Riciclaggio di denaro
 
 Divieto di finanziamento del terrorismo e di relazioni d’affari con
 organizzazioni criminali
@@ -205,30 +241,14 @@ L’intermediario finanziario non può intrattenere relazioni d’affari con imp
 persone di cui sa o deve presumere che finanziano il terrorismo o costituiscono
 un’organizzazione criminale, che sono membri di un’organizzazione di questo tipo o
 la sostengono.
-Art. 5bis 7
+Art. 5bis 12
 
 Divieto di relazioni d’affari con banche fittizie
 
 L’intermediario finanziario non può intrattenere relazioni d’affari con banche che
 non hanno una presenza fisica nello Stato secondo il diritto del quale sono organizzate (banche fittizie), a meno che facciano parte di un gruppo finanziario che è
 oggetto di una sorveglianza consolidata adeguata.
-5
-6
-7
-
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-3
-
-955.022
 Art. 6
-
-Riciclaggio di denaro
 
 Relazioni con banche corrispondenti
 
@@ -238,7 +258,7 @@ banche corrispondenti.
 2 Un intermediario finanziario che effettua operazioni quale banca corrispondente
 
 per conto di un intermediario finanziario estero si accerta in modo appropriato che
-questi non possa avviare relazioni d’affari con banche fittizie.8
+questi non possa avviare relazioni d’affari con banche fittizie.13
 
 Sezione 3: Misure di organizzazione
 Art. 7
@@ -253,6 +273,13 @@ d’affari che comportano rischi giuridici e rischi di reputazione superiori.
 2 In funzione dell’attività dell’intermediario finanziario entrano in considerazione
 
 segnatamente i criteri seguenti:
+
+11
+12
+13
+
+4
+
 a.
 
 sede o domicilio della controparte e dell’avente economicamente diritto
@@ -273,6 +300,14 @@ il tipo di prestazioni o di prodotti richiesti;
 e.
 
 l’ammontare dei valori patrimoniali depositati;
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza 1 FINMA sul riciclaggio di denaro
 
 f.
 
@@ -282,10 +317,12 @@ g.
 
 il Paese di origine o di destinazione di pagamenti frequenti.
 
+955.022
+
 3 Le relazioni d’affari con persone politicamente esposte e quelle con intermediari
 
 finanziari esteri per i quali un intermediario finanziario svizzero effettua operazioni
-quale banca corrispondente sono considerate in ogni caso a rischio superiore.9
+quale banca corrispondente sono considerate in ogni caso a rischio superiore.14
 4 L’intermediario
 
 finanziario determina le relazioni d’affari che comportano un
@@ -298,21 +335,6 @@ Transazioni che comportano un rischio superiore
 1 L’intermediario finanziario stabilisce criteri per il riconoscimento di transazioni
 
 che comportano rischi giuridici e rischi di reputazione superiori.
-
-8
-9
-
-4
-
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-Ordinanza CFB sul riciclaggio di denaro
-
-955.022
-
 2 In funzione dell’attività dell’intermediario finanziario entrano in considerazione
 
 segnatamente i criteri seguenti:
@@ -357,41 +379,46 @@ riciclaggio di denaro e al finanziamento del terrorismo.
 
 a.
 
-gli organi di sorveglianza interni e il revisore esterno del gruppo dispongono, in caso di bisogno, di un accesso alle informazioni concernenti le relazioni d’affari individuali di tutte le società del gruppo. Non è obbligatoria né
-la costituzione di una banca dati centralizzata delle controparti e degli aventi
+14
+
+gli organi di sorveglianza interni e la società di audit del gruppo dispongono,
+in caso di bisogno, di un accesso alle informazioni concernenti le relazioni
+d’affari individuali di tutte le società del gruppo. Non è obbligatoria né la
+costituzione di una banca dati centralizzata delle controparti e degli aventi
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+5
+
+955.022
+
+Riciclaggio di denaro
+
 economicamente diritto a livello del gruppo, né l’accesso centralizzato degli
 organi di sorveglianza interni del gruppo alle banche dati locali;
-
 b.
 
 le società del gruppo mettono a disposizione degli organi competenti del
 gruppo le informazioni necessarie alla sorveglianza globale dei rischi giuridici e dei rischi di reputazione.
 
-3 L’intermediario
+3 L’intermediario finanziario deve informare immediatamente la FINMA quando
 
-finanziario deve informare immediatamente la Commissione
-federale delle banche quando constata che l’accesso alle informazioni relative alle
-controparti o agli aventi economicamente diritto è, in certi Paesi, esclusa o seriamente limitata per motivi di ordine giuridico o pratico.
-
+constata che l’accesso alle informazioni relative alle controparti o agli aventi economicamente diritto è, in certi Paesi, esclusa o seriamente limitata per motivi di
+ordine giuridico o pratico.
 4 L’intermediario finanziario che fa parte di un gruppo finanziario svizzero o estero
-garantisce agli organi di sorveglianza interni o al revisore esterno del gruppo
+garantisce agli organi di sorveglianza interni o alla società di audit del gruppo
 l’accesso, in caso di bisogno, alle informazioni concernenti determinate relazioni
 d’affari, nella misura necessaria alla sorveglianza globale dei rischi giuridici e dei
 rischi di reputazione.
 
-5
-
-955.022
 Art. 10
-
-Riciclaggio di denaro
 
 Direttive interne sulla lotta contro il riciclaggio di denaro
 
 1 L’intermediario finanziario emana direttive interne sulla lotta contro il riciclaggio
 
 di denaro e il finanziamento del terrorismo e le comunica ai consulenti alla clientela
-e a tutti gli altri collaboratori interessati.10
+e a tutti gli altri collaboratori interessati.15
 2 Disciplina segnatamente:
 
 a.
@@ -437,14 +464,26 @@ all’articolo 8 capoverso 2 lettera a.
 3 Le direttive sono emanate dal consiglio di amministrazione o dalla direzione gene-
 
 rale.
-Art. 1111
+
+15
+
+6
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza 1 FINMA sul riciclaggio di denaro
+
+Art. 1116
+
+955.022
 
 Integrità e formazione del personale
 
 La lotta contro il riciclaggio di denaro e il finanziamento del terrorismo esige personale integro e adeguatamente formato. L’intermediario finanziario seleziona accuratamente il personale e si preoccupa della formazione regolare dei consulenti alla
 clientela e di tutti gli altri collaboratori interessati sugli aspetti per loro essenziali
 della lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
-Art. 11bis12
+Art. 11bis17
 
 Nuove tecnologie
 
@@ -452,25 +491,7 @@ L’intermediario finanziario si accerta, in special modo nel caso di operazioni
 contatto personale con la controparte, che i pericoli legati all’utilizzazione di nuove
 tecnologie siano adeguatamente rilevati, limitati e controllati nell’ambito della
 gestione dei rischi.
-
-10
-11
-12
-
-6
-
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-Ordinanza CFB sul riciclaggio di denaro
-
 Art. 12
-
-955.022
 
 Sistemi di sorveglianza delle transazioni
 
@@ -484,8 +505,8 @@ congruo termine. Se necessario devono essere espletate le chiarificazioni supple
 
 camente diritto o quelli che effettuano un numero limitato di transazioni possono
 rinunciare all’uso di un sistema di sorveglianza informatico, nella misura in cui
-incaricano il loro revisore esterno di eseguire un controllo annuale approfondito
-sulla loro sorveglianza delle transazioni.
+incaricano la loro societä di audit di eseguire un controllo annuale approfondito sulla
+loro sorveglianza delle transazioni.
 Art. 13
 
 Servizio interno di lotta contro il riciclaggio di denaro
@@ -497,17 +518,30 @@ sostegno e i consigli necessari al responsabile di linea e alla direzione nell�
 responsabilità.
 2 Il servizio interno di lotta contro il riciclaggio di denaro:
 
-a.13 prepara le direttive interne sulla lotta contro il riciclaggio di denaro e il
+a.18 prepara le direttive interne sulla lotta contro il riciclaggio di denaro e il
 finanziamento del terrorismo;
-b.14 sorveglia, in accordo con l’organo di revisione interno, il revisore esterno e i
+
+16
+17
+18
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+7
+
+955.022
+
+Riciclaggio di denaro
+
+b.19 sorveglia, in accordo con l’organo di revisione interno, la società di audit e i
 responsabili di linea, l’applicazione delle direttive interne sulla lotta contro il
 riciclaggio di denaro e il finanziamento del terrorismo;
-c.15 pianifica e sorveglia la formazione interna in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo;
-
-13
-14
-15
-
+c.20 pianifica e sorveglia la formazione interna in materia di lotta contro il riciclaggio di denaro e il finanziamento del terrorismo;
 d.
 
 definisce i parametri del sistema di sorveglianza delle transazioni di cui
@@ -528,19 +562,6 @@ g.
 si assicura che l’organo della direzione competente per decidere l’ammissione o il proseguimento di relazioni d’affari conformemente all’articolo 22
 capoverso 1 riceva le informazioni necessarie per la sua decisione.
 
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-7
-
-955.022
-
-Riciclaggio di denaro
-
 3 L’intermediario finanziario può, sotto la sua responsabilità, incaricare specialisti
 esterni dei compiti del servizio interno di lotta contro il riciclaggio di denaro, se:
 
@@ -554,7 +575,7 @@ b.
 l’istituzione di un tale servizio non appare appropriata.
 
 Sezione 4: Obblighi generali di diligenza
-Art. 1416
+Art. 1421
 
 Identificazione della controparte e determinazione dell’avente
 economicamente diritto
@@ -565,13 +586,32 @@ all’obbligo di diligenza delle banche» (CDB 2008), conclusa tra le banche e
 l’Associazione svizzera dei banchieri, sono applicabili a tutti gli intermediari finanziari.
 2
 
-La Commissione delle banche può consentire agli intermediari finanziari ai sensi
-dell’articolo 2 capoverso 2 lettere b, bbis e d LRD di applicare, in luogo e vece della
-CDB 2008, altre norme d’autoregolamentazione da essa riconosciute come equivalenti.
+La FINMA può consentire agli intermediari finanziari ai sensi dell’articolo 2
+capoverso 2 lettere b, bbis e d LRD di applicare, in luogo e vece della CDB 2008,
+altre norme d’autoregolamentazione da essa riconosciute come equivalenti.
 3 La violazione della CDB 2008 o di altre norme d’autoregolamentazione equivalen-
 
 ti può mettere in questione la garanzia di un’attività irreprensibile richiesta all’intermediario finanziario.
-Art. 1517
+19
+
+20
+21
+
+8
+
+Nuovo testo giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza 1 FINMA sul riciclaggio di denaro
+
+Art. 1522
+
+955.022
 
 Indicazioni sull’ordinante negli ordini di bonifico
 
@@ -591,21 +631,6 @@ del beneficiario nel lasso di tempo di tre giorni lavorativi.
 3 L’intermediario finanziario informa i propri clienti in modo adeguato circa la
 
 comunicazione di indicazioni relative all’ordinante nel traffico dei pagamenti.
-
-16
-17
-
-8
-
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-Ordinanza CFB sul riciclaggio di denaro
-
-955.022
-
 4
 
 L’intermediario finanziario disciplina la procedura in caso di ordini con indicazioni
@@ -630,8 +655,19 @@ in modo continuo.
 emana direttive a questo scopo; di regola tali direttive sono adottate dalla direzione
 generale.
 
+22
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+9
+
+955.022
+
+Riciclaggio di denaro
+
 Sezione 5: Obblighi di diligenza particolari
-Art. 1718
+Art. 1723
 
 Chiarificazioni complementari in caso di rischi superiori
 
@@ -640,8 +676,6 @@ Chiarificazioni complementari in caso di rischi superiori
 chiarificazioni complementari riguardanti le relazioni d’affari o le transazioni che
 presentano rischi superiori.
 2 Secondo le circostanze, occorre chiarire segnatamente:
-
-18
 
 a.
 
@@ -672,15 +706,6 @@ dall’avente economicamente diritto;
 g.
 
 se la controparte o l’avente economicamente diritto sono politicamente esposti;
-
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-9
-
-955.022
-
-Riciclaggio di denaro
 
 h.
 
@@ -722,6 +747,17 @@ in caso di necessità, informazioni presso persone degne di fiducia.
 2 Le chiarificazioni sono effettuate nel rispetto della sfera privata delle persone
 
 interessate.
+23
+
+10
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza 1 FINMA sul riciclaggio di denaro
+
+955.022
+
 3 L’intermediario finanziario verifica la plausibilità dei risultati delle chiarificazioni
 
 e li documenta.
@@ -759,13 +795,7 @@ Art. 20
 Momento delle chiarificazioni complementari
 
 Non appena i rischi superiori di una relazione d’affari diventano visibili, l’intermediario finanziario intraprende le chiarificazioni complementari e le porta a termine al più presto.
-10
-
-Ordinanza CFB sul riciclaggio di denaro
-
 Art. 21
-
-955.022
 
 Ammissione di relazioni d’affari che presentano rischi superiori
 
@@ -792,14 +822,17 @@ le relazioni d’affari che comportano rischi superiori.
 te e strutture con numerosi livelli gerarchici possono delegare questa responsabilità
 alla direzione di un’unità d’affari.
 
+11
+
+955.022
+
+Riciclaggio di denaro
+
 Sezione 6: Obblighi di documentazione
-Art. 2319
+Art. 2324
 L’intermediario finanziario organizza la propria documentazione in modo da essere
 in grado di fornire alle autorità di perseguimento penale o ad altre autorità autorizzate, entro un congruo termine, le informazioni e i documenti necessari a stabilire
 chi è l’ordinante di un ordine di pagamento in uscita e se un’impresa o una persona:
-
-19
-
 a.
 
 è controparte o avente economicamente diritto;
@@ -813,19 +846,10 @@ c.
 
 è al beneficio di una procura duratura su un conto o un deposito, nella misura in cui questa non risulti già da un documento ufficiale.
 
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-11
-
-955.022
-
-Riciclaggio di denaro
-
 Sezione 7:
 Comportamento da osservare in caso di sospetto di riciclaggio di
-denaro o finanziamento del terrorismo20
-Art. 24 e 2521
+denaro o finanziamento del terrorismo25
+Art. 24 e 2526
 Art. 26
 
 Comportamento in assenza di una decisione delle autorità
@@ -843,7 +867,30 @@ Relazioni d’affari dubbiose e diritto di comunicazione
 finanziamento del terrorismo, ma le sue osservazioni gli permettono di concludere
 che determinati valori patrimoniali provengono da un crimine o che capitali legali
 vengono destinati a un fine criminale, egli può fare uso del diritto di comunicazione
-di cui all’articolo 305ter capoverso 2 del Codice penale22 e comunicare le sue osservazioni all’autorità di perseguimento penale e all’Ufficio di comunicazione in materia di riciclaggio di denaro.23
+di cui all’articolo 305ter capoverso 2 del Codice penale27 e comunicare le sue osservazioni all’autorità di perseguimento penale e all’Ufficio di comunicazione in materia di riciclaggio di denaro.28
+
+24
+25
+26
+27
+28
+
+12
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Abrogati da l n. I dell’O della CFB del 20 dic. 2007, con effetto dal 1° lug. 2008
+(RU 2008 2017).
+RS 311.0
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+
+Ordinanza 1 FINMA sul riciclaggio di denaro
+
+955.022
+
 2 L’intermediario finanziario esamina l’esercizio del suo diritto di comunicazione
 
 segnatamente per le relazioni d’affari che concernono importanti valori patrimoniali
@@ -857,35 +904,12 @@ Interruzione delle relazioni d’affari dubbiose
 effettuare una comunicazione per mancanza di un sospetto fondato di riciclaggio di
 denaro o finanziamento del terrorismo, egli può autorizzare il prelievo di importanti
 valori patrimoniali unicamente in una maniera che, se necessario, permette alle
-autorità di perseguimento penale di seguirne la traccia («paper trail»).24
+autorità di perseguimento penale di seguirne la traccia («paper trail»).29
 2 L’intermediario finanziario non può interrompere una relazione d’affari dubbiosa o
 
 autorizzare il prelievo di importanti valori patrimoniali se vi sono segni concreti di
 imminenti misure di sicurezza da parte di un’autorità.
-
-20
-21
-22
-23
-24
-
-12
-
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Abrogati da l n. I dell’O della CFB del 20 dic. 2007, con effetto dal 1° lug. 2008
-(RU 2008 2017).
-RS 311.0
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
-(RU 2008 2017).
-
-Ordinanza CFB sul riciclaggio di denaro
-
 Art. 29
-
-955.022
 
 Mantenimento delle relazioni d’affari dubbiose
 
@@ -894,20 +918,36 @@ deve sorvegliarla in modo particolare ed esaminarla sotto il profilo degli indiz
 riciclaggio di denaro (Allegato).
 Art. 30
 
-Informazione della Commissione federale delle banche
+Informazione della FINMA
 
-L’intermediario finanziario informa la Commissione federale delle banche delle
-comunicazioni effettuate all’Ufficio di comunicazione in materia di riciclaggio di
-denaro riguardanti relazioni d’affari che concernono importanti valori patrimoniali o
-quando risulta verosimile, considerate le circostanze, che la vicenda che ha portato
-alla comunicazione si ripercuoterà sulla reputazione dell’intermediario finanziario o
-su quella della piazza finanziaria.
+L’intermediario finanziario informa la FINMA delle comunicazioni effettuate
+all’Ufficio di comunicazione in materia di riciclaggio di denaro riguardanti relazioni
+d’affari che concernono importanti valori patrimoniali o quando risulta verosimile,
+considerate le circostanze, che la vicenda che ha portato alla comunicazione si
+ripercuoterà sulla reputazione dell’intermediario finanziario o su quella della piazza
+finanziaria.
 
-Sezione 8: Revisione
+Sezione 8: Audit30
 Art. 31
 I revisori esterni degli intermediari finanziari, nonché quelli delle società del gruppo
-assoggettate alla sorveglianza della Commissione federale delle banche conformemente all’articolo 2 capoverso 2, controllano il rispetto delle disposizioni della
-presente ordinanza e prendono posizione in merito nel loro rapporto di revisione.
+assoggettate alla sorveglianza della FINMA conformemente all’articolo 2 capoverso
+2, controllano il rispetto delle disposizioni della presente ordinanza e prendono
+posizione in merito nel loro rapporto di audit.
+
+29
+30
+
+Nuovo testo giusta il n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
+(RU 2008 2017).
+Nuova espressione giusta il n. I 4 dell'O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613).
+
+13
+
+955.022
+
+Riciclaggio di denaro
 
 Sezione 9: Disposizioni finali
 Art. 32
@@ -916,8 +956,8 @@ Disposizioni transitorie
 
 1 Gli intermediari finanziari devono conformarsi alle esigenze di cui agli articoli 3,
 
-6–13, 15 e 17–22 entro il 30 giugno 2004. La Commissione federale delle banche
-può prorogare questo termine su richiesta motivata.
+6–13, 15 e 17–22 entro il 30 giugno 2004. La FINMA può prorogare questo termine
+su richiesta motivata.
 2 Gli intermediari finanziari devono determinare le relazioni d’affari che presentano
 rischi superiori e designarle ad uso interno entro il 30 giugno 2004. A tale scopo
 possono di regola basarsi sui dati attuali e rinunciare a un’analisi retroattiva delle
@@ -926,32 +966,25 @@ transazioni.
 transazioni effettuate dopo il 30 giugno 2004.
 4 Gli intermediari finanziari fanno esaminare i provvedimenti e lo scadenziario per
 l’applicazione della presente ordinanza dai loro revisori esterni e presentano in
-merito un rapporto alla Commissione federale delle banche entro il 30 settembre
-2003.
+merito un rapporto alla FINMA entro il 30 settembre 2003.
 5 Nei rapporti di revisione per l’esercizio 2004, i revisori esterni devono:
 
 a.
 
 presentare le misure con cui la presente ordinanza è stata applicata dagli
 intermediari finanziari;
-13
 
-955.022
 b.
-
-Riciclaggio di denaro
 
 indicare se tramite queste misure gli intermediari finanziari rispettano le esigenze della presente ordinanza.
 
 6 Le società del gruppo che, al momento dell’entrata in vigore della presente ordinanza, esercitano un’attività di cui all’articolo 2 capoverso 3 LRD e che desiderano
-essere assoggettate alla sorveglianza della Commissione federale delle banche
-conformemente all’articolo 2 capoverso 2 della presente ordinanza o lo sono già in
-applicazione della Circolare 98/1 della Commissione federale delle banche devono
-inoltrare una richiesta motivata presso la Commissione federale delle banche entro il
-30 settembre 2003. Le richieste possono essere inoltrate dal gruppo finanziario in
+essere assoggettate alla sorveglianza della FINMA conformemente all’articolo 2
+capoverso 2 della presente ordinanza o lo sono già in applicazione della Circolare 98/1 della FINMA devono inoltrare una richiesta motivata presso la FINMA entro
+il 30 settembre 2003. Le richieste possono essere inoltrate dal gruppo finanziario in
 modo centralizzato.
 
-Art. 32a25
+Art. 32a31
 
 Disposizione transitoria della modifica del 20 dicembre 2007
 
@@ -963,14 +996,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2003
 
-25
+31
 
 14
 
 Introdotto da l n. I dell’O della CFB del 20 dic. 2007, in vigore dal 1° lug. 2008
 (RU 2008 2017).
 
-Ordinanza CFB sul riciclaggio di denaro
+Ordinanza 1 FINMA sul riciclaggio di denaro
 
 955.022
 Allegato
@@ -1044,7 +1077,7 @@ Acquisto di titoli al portatore mediante consegna fisica.
 
 16
 
-Ordinanza CFB sul riciclaggio di denaro
+Ordinanza 1 FINMA sul riciclaggio di denaro
 
 955.022
 
@@ -1124,7 +1157,7 @@ da un conto «Nostro» dell’intermediario finanziario o da un conto «Diversi�
 
 18
 
-Ordinanza CFB sul riciclaggio di denaro
+Ordinanza 1 FINMA sul riciclaggio di denaro
 
 955.022
 
