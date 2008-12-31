@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Legge del 17 giugno 2005 sul Tribunale federale (LTF)"
 short: "LTF"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale federale
 173.110
 
 (LTF)
-del 17 giugno 2005 (Stato 1° agosto 2008)
+del 17 giugno 2005 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 188–191c della Costituzione federale1;
@@ -1668,8 +1668,13 @@ t.
 
 le decisioni concernenti l’esito di esami e di altre valutazioni della capacità,
 segnatamente nei settori della scuola, del perfezionamento e dell’esercizio
-della professione.
+della professione;
 
+u.25 le decisioni in materia di offerte pubbliche di acquisto (art. 22 segg. della L
+del 24 mar. 199526 sulle borse);
+v. 27 le decisioni del Tribunale amministrativo federale concernenti divergenze
+d’opinione tra autorità in materia di assistenza amministrativa o giudiziaria a
+livello nazionale.
 Art. 84
 
 Assistenza internazionale in materia penale
@@ -1683,7 +1688,32 @@ sfera segreta e si tratti di un caso particolarmente importante.
 
 ritenere che sono stati violati elementari principi procedurali o che il procedimento
 all’estero presenta gravi lacune.
+
+21
+22
+23
+24
+25
+26
+27
+
+Nuovo testo giusta l’art. 106 n. 3 della LF del 24 mar. 2006 sulla radiotelevisione,
+in vigore dal 1° apr. 2007 (RS 784.40).
+RS 784.10
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+RS 173.32
+Introdotta dal n. 3 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+RS 954.1
+Introdotta dal n. 3 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+
+25
+
+173.110
 Art. 85
+
+Autorità giudiziarie federali
 
 Valore litigioso minimo
 
@@ -1703,23 +1733,7 @@ inferiore a 15 000 franchi.
 il ricorso è nondimeno ammissibile se si pone una questione di diritto di importanza
 fondamentale.
 
-21
-22
-23
-24
-
-Nuovo testo giusta l’art. 106 n. 3 della LF del 24 mar. 2006 sulla radiotelevisione,
-in vigore dal 1° apr. 2007 (RS 784.40).
-RS 784.10
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-RS 173.32
-
-25
-
-173.110
 Art. 86
-
-Autorità giudiziarie federali
 
 Autorità inferiori in generale
 
@@ -1768,6 +1782,9 @@ Autorità inferiori in materia di diritti politici
 1 I ricorsi concernenti il diritto di voto dei cittadini nonché le elezioni e votazioni
 
 popolari sono ammissibili:
+
+26
+
 a.
 
 in materia cantonale, contro gli atti delle autorità cantonali di ultima istanza;
@@ -1777,6 +1794,10 @@ b.
 in materia federale, contro le decisioni della Cancelleria federale e dei
 Governi cantonali.
 
+Tribunale federale
+
+173.110
+
 2 I Cantoni prevedono un rimedio giuridico contro gli atti delle autorità che possono
 
 violare i diritti politici dei cittadini in materia cantonale. Quest’obbligo non si estende agli atti del Parlamento e del Governo.
@@ -1785,8 +1806,6 @@ Art. 89
 Diritto di ricorso
 
 1 Ha diritto di interporre ricorso in materia di diritto pubblico chi:
-
-26
 
 a.
 
@@ -1801,10 +1820,6 @@ c.
 
 ha un interesse degno di protezione all’annullamento o alla modifica degli
 stessi.
-
-Tribunale federale
-
-173.110
 
 2 Hanno inoltre diritto di ricorrere:
 
@@ -1853,7 +1868,12 @@ b.
 
 pone fine al procedimento soltanto per una parte dei litisconsorti.
 
+27
+
+173.110
 Art. 92
+
+Autorità giudiziarie federali
 
 Decisioni pregiudiziali e incidentali sulla competenza
 e la ricusazione
@@ -1877,11 +1897,6 @@ b.
 
 l’accoglimento del ricorso comporterebbe immediatamente una decisione
 finale consentendo di evitare una procedura probatoria defatigante o dispendiosa.
-27
-
-173.110
-
-Autorità giudiziarie federali
 
 2 Le decisioni pregiudiziali e incidentali nel campo dell’assistenza giudiziaria inter-
 
@@ -1905,6 +1920,9 @@ Art. 95
 Diritto svizzero
 
 Il ricorrente può far valere la violazione:
+
+28
+
 a.
 
 del diritto federale;
@@ -1925,7 +1943,11 @@ e.
 
 del diritto intercantonale.
 
+Tribunale federale
+
 Art. 96
+
+173.110
 
 Diritto estero
 
@@ -1947,17 +1969,10 @@ Accertamento inesatto dei fatti
 
 modo manifestamente inesatto o in violazione del diritto ai sensi dell’articolo 95 e
 l’eliminazione del vizio può essere determinante per l’esito del procedimento.
-
-28
-
-Tribunale federale
-
-173.110
-
 2 Se il ricorso è diretto contro una decisione d’assegnazione o rifiuto di prestazioni
 
 pecuniarie dell’assicurazione militare o dell’assicurazione contro gli infortuni, può
-essere censurato qualsiasi accertamento inesatto o incompleto dei fatti giuridicamente rilevanti.25
+essere censurato qualsiasi accertamento inesatto o incompleto dei fatti giuridicamente rilevanti.28
 Art. 98
 
 Limitazione dei motivi di ricorso
@@ -1982,6 +1997,8 @@ Ricorso contro decisioni
 entro 30 giorni dalla notificazione del testo integrale della decisione.
 2 Il termine è di dieci giorni per i ricorsi contro le decisioni:
 
+28
+
 a.
 
 delle autorità cantonali di vigilanza in materia di esecuzione e fallimento;
@@ -1990,10 +2007,18 @@ b.
 
 nel campo dell’assistenza giudiziaria internazionale in materia penale;
 
+Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
+(RU 2006 2003; FF 2005 2751).
+
+29
+
+173.110
 c.
 
+Autorità giudiziarie federali
+
 in materia di ritorno di un minore secondo la Convenzione del 25 ottobre
-198026 sugli aspetti civili del rapimento internazionale di minori.
+198029 sugli aspetti civili del rapimento internazionale di minori.
 
 3 Il termine è di cinque giorni per i ricorsi contro le decisioni:
 
@@ -2013,19 +2038,6 @@ ricorsi concernenti le elezioni al Consiglio nazionale.
 
 al più tardi dal giorno in cui in ciascun Cantone sono state pronunciate decisioni
 impugnabili mediante ricorso al Tribunale federale.
-25
-26
-
-Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
-(RU 2006 2003; FF 2005 2751).
-RS 0.211.230.02
-
-29
-
-173.110
-
-Autorità giudiziarie federali
-
 6 Se la decisione di un tribunale superiore cantonale è impugnata dinanzi a
 un’ulteriore autorità giudiziaria cantonale mediante un rimedio giuridico che consente di sollevare soltanto parte delle censure di cui agli articoli 95–98, il termine di
 ricorso decorre dalla notificazione della decisione di tale autorità.
@@ -2055,6 +2067,10 @@ Effetto sospensivo
 1 Di regola il ricorso non ha effetto sospensivo.
 2 Nei limiti delle conclusioni presentate, il ricorso ha effetto sospensivo:
 
+29
+
+30
+
 a.
 
 in materia civile, se è diretto contro una sentenza costitutiva;
@@ -2064,7 +2080,13 @@ b.
 in materia penale, se è diretto contro una decisione che infligge una pena
 detentiva senza sospensione condizionale o una misura privativa della libertà; l’effetto sospensivo non si estende alla decisione sulle pretese civili;
 
+RS 0.211.230.02
+
+Tribunale federale
+
 c.
+
+173.110
 
 nei procedimenti nel campo dell’assistenza giudiziaria internazionale in
 materia penale, se è diretto contro una decisione di chiusura o contro qualsiasi altra decisione che autorizza la comunicazione di informazioni inerenti
@@ -2078,14 +2100,7 @@ Art. 104
 Altre misure cautelari
 
 Il giudice dell’istruzione può, d’ufficio o ad istanza di parte, ordinare misure cautelari al fine di conservare lo stato di fatto o tutelare provvisoriamente interessi minacciati.
-
-30
-
-Tribunale federale
-
 Art. 105
-
-173.110
 
 Fatti determinanti
 
@@ -2098,7 +2113,7 @@ dell’articolo 95.
 
 pecuniarie dell’assicurazione militare o dell’assicurazione contro gli infortuni, il
 Tribunale federale non è vincolato dall’accertamento dei fatti operato dall’autorità
-inferiore.27
+inferiore.30
 Art. 106
 
 Applicazione del diritto
@@ -2120,6 +2135,17 @@ all’autorità che ha deciso in prima istanza.
 
 internazionale in materia penale, il Tribunale federale prende la decisione di non di
 entrare nel merito entro 15 giorni dalla chiusura di un eventuale scambio di scritti.
+
+30
+
+Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
+(RU 2006 2003; FF 2005 2751).
+
+31
+
+173.110
+
+Autorità giudiziarie federali
 
 Sezione 6: Procedura semplificata
 Art. 108
@@ -2146,18 +2172,7 @@ la non entrata nel merito su ricorsi querulomani o abusivi.
 
 motivazione della decisione si limita a una breve indicazione del motivo
 d’inammissibilità.
-
-27
-
-Nuovo testo giusta il n. IV 1 della LF del 16 dic. 2005, in vigore dal 1° gen. 2007
-(RU 2006 2003; FF 2005 2751).
-
-31
-
-173.110
 Art. 109
-
-Autorità giudiziarie federali
 
 Corti trimembri
 
@@ -2196,6 +2211,13 @@ Unità procedurale
 1 Chi ha diritto di ricorrere al Tribunale federale deve poter essere parte nei proce-
 
 dimenti dinanzi a tutte le autorità cantonali inferiori.
+
+32
+
+Tribunale federale
+
+173.110
+
 2 Le autorità federali che hanno diritto di ricorrere al Tribunale federale possono
 
 avvalersi dei rimedi giuridici previsti dal diritto cantonale e, in quanto ne facciano
@@ -2211,9 +2233,6 @@ Notificazione delle decisioni
 1 Le decisioni impugnabili mediante ricorso al Tribunale federale sono notificate per
 
 scritto alle parti. Contengono:
-
-32
-
 a.
 
 le conclusioni, i motivi, le allegazioni probatorie e le dichiarazioni processuali delle parti, in quanto non risultino dagli atti;
@@ -2227,11 +2246,7 @@ c.
 
 il dispositivo;
 
-Tribunale federale
-
 d.
-
-173.110
 
 l’indicazione dei rimedi giuridici, con menzione del valore litigioso nei casi
 in cui la presente legge prevede un valore litigioso minimo.
@@ -2267,6 +2282,12 @@ Art. 115
 Diritto di ricorso
 
 È legittimato al ricorso in materia costituzionale chiunque:
+33
+
+173.110
+
+Autorità giudiziarie federali
+
 a.
 
 ha partecipato alla procedura dinanzi all’autorità inferiore o non gliene è stata data la possibilità; e
@@ -2288,13 +2309,7 @@ Procedura di ricorso
 
 Alla procedura di ricorso in materia costituzionale si applicano per analogia gli
 articoli 90–94, 99, 100, 102, 103 capoversi 1 e 3, 104, 106 capoverso 2 e 107–112.
-
-33
-
-173.110
 Art. 118
-
-Autorità giudiziarie federali
 
 Fatti determinanti
 
@@ -2319,6 +2334,10 @@ Capitolo 6: Azione
 Art. 120
 1 Il Tribunale federale giudica su azione come giurisdizione unica:
 
+31
+
+34
+
 a.
 
 i conflitti di competenza tra autorità federali, da una parte, e autorità cantonali, dall’altra;
@@ -2332,25 +2351,18 @@ c.
 
 le pretese di risarcimento del danno o di indennità a titolo di riparazione
 morale risultanti dall’attività ufficiale delle persone di cui all’articolo 1
-capoverso 1 lettere a–c della legge del 14 marzo 195828 sulla responsabilità.
+capoverso 1 lettere a–c della legge del 14 marzo 195831 sulla responsabilità.
+RS 170.32
+
+Tribunale federale
+
+173.110
 
 2 L’azione è inammissibile se un’altra legge federale abilita un’altra autorità a pro-
 
 nunciare su tali controversie. La decisione di questa autorità è impugnabile in ultima
 istanza con ricorso al Tribunale federale.
-3 La procedura in sede di azione è retta dalla PC29.
-
-28
-29
-
-34
-
-RS 170.32
-RS 273
-
-Tribunale federale
-
-173.110
+3 La procedura in sede di azione è retta dalla PC32.
 
 Capitolo 7: Revisione, interpretazione e rettifica
 Sezione 1: Revisione
@@ -2383,7 +2395,7 @@ Art. 122
 
 Violazione della Convenzione europea dei diritti dell’uomo
 
-La revisione di una sentenza del Tribunale federale per violazione della Convenzione del 4 novembre 195030 per la salvaguardia dei diritti dell’uomo e delle libertà
+La revisione di una sentenza del Tribunale federale per violazione della Convenzione del 4 novembre 195033 per la salvaguardia dei diritti dell’uomo e delle libertà
 fondamentali (CEDU) può essere domandata se:
 a.
 
@@ -2406,10 +2418,20 @@ Altri motivi
 dimostrato che un crimine o un delitto ha influito sulla sentenza a pregiudizio
 dell’instante, anche se non è stata pronunciata una condanna. Se il procedimento
 penale non è possibile, la prova può essere addotta in altro modo.
-2 La revisione può inoltre essere domandata:
 
-30
-31
+32
+33
+
+RS 273
+RS 0.101
+
+35
+
+173.110
+
+Autorità giudiziarie federali
+
+2 La revisione può inoltre essere domandata:
 
 a.
 
@@ -2420,18 +2442,10 @@ mezzi di prova posteriori alla sentenza;
 b.
 
 in materia penale, se sono adempiute le condizioni di cui all’articolo 229
-numeri 1 o 2 della legge federale del 15 giugno 193431 sulla procedura
+numeri 1 o 2 della legge federale del 15 giugno 193434 sulla procedura
 penale.
 
-RS 0.101
-RS 312.0
-
-35
-
-173.110
 Art. 124
-
-Autorità giudiziarie federali
 
 Termine
 
@@ -2449,7 +2463,7 @@ del testo integrale della sentenza;
 
 c.
 
-per violazione della CEDU32, entro 90 giorni da quello in cui la sentenza
+per violazione della CEDU35, entro 90 giorni da quello in cui la sentenza
 della Corte europea dei diritti dell’uomo diviene definitiva ai sensi
 dell’articolo 44 CEDU;
 
@@ -2484,7 +2498,20 @@ Misure cautelari
 Dopo la ricezione della domanda di revisione, il giudice dell’istruzione può,
 d’ufficio o ad istanza di parte, sospendere l’esecuzione della sentenza impugnata o
 ordinare altre misure cautelari.
+
+34
+35
+
+36
+
+RS 312.0
+RS 0.101
+
+Tribunale federale
+
 Art. 127
+
+173.110
 
 Scambio di scritti
 
@@ -2498,23 +2525,12 @@ Sentenza
 1 Se ammette il motivo di revisione invocato dall’instante, il Tribunale federale
 
 annulla la sentenza precedente e ne pronuncia una nuova.
-
-32
-
-36
-
-RS 0.101
-
-Tribunale federale
-
-173.110
-
 2 Se annulla una sentenza di rinvio della causa all’autorità inferiore, il Tribunale
 federale determina gli effetti di tale annullamento nei riguardi della nuova decisione
 eventualmente già pronunciata dall’autorità inferiore.
 3 Se pronuncia una nuova sentenza in una causa penale, si applica per analogia
 
-l’articolo 237 della legge federale del 15 giugno 193433 sulla procedura penale.
+l’articolo 237 della legge federale del 15 giugno 193436 sulla procedura penale.
 
 Sezione 2: Interpretazione e rettifica
 Art. 129
@@ -2531,7 +2547,7 @@ soltanto se l’autorità inferiore non ha ancora pronunciato la nuova decisione
 3 Si applicano per analogia gli articoli 126 e 127.
 
 Capitolo 8: Disposizioni finali
-Art. 13034
+Art. 13037
 
 Disposizioni cantonali di esecuzione
 
@@ -2541,17 +2557,9 @@ Cantoni emanano le disposizioni di esecuzione concernenti la competenza, l’org
 articoli 80 capoverso 2 e 111 capoverso 3, incluse le disposizioni necessarie alla
 garanzia della via giudiziaria di cui all’articolo 29a della Costituzione federale. Se il
 diritto processuale penale unificato non è ancora vigente sei anni dopo l’entrata in
-vigore della presente legge, il Consiglio federale, previa consultazione dei Cantoni,
-stabilisce il termine per l’emanazione delle disposizioni di esecuzione.
-2 Con effetto dall’entrata in vigore del diritto processuale civile svizzero unificato, i
 
-Cantoni emanano le disposizioni di esecuzione concernenti la competenza, l’organizzazione e la procedura delle autorità inferiori in materia civile ai sensi degli articoli 75 capoverso 2 e 111 capoverso 3, incluse le disposizioni necessarie alla garanzia della via giudiziaria di cui all’articolo 29a della Costituzione federale. Se il
-diritto processuale civile unificato non è ancora vigente sei anni dopo l’entrata in
-vigore della presente legge, il Consiglio federale, previa consultazione dei Cantoni,
-stabilisce il termine per l’emanazione delle disposizioni di esecuzione.
-
-33
-34
+36
+37
 
 RS 312.0
 Nuovo testo giusta il n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione
@@ -2564,6 +2572,14 @@ FF 2006 2849).
 
 Autorità giudiziarie federali
 
+vigore della presente legge, il Consiglio federale, previa consultazione dei Cantoni,
+stabilisce il termine per l’emanazione delle disposizioni di esecuzione.
+2 Con effetto dall’entrata in vigore del diritto processuale civile svizzero unificato, i
+
+Cantoni emanano le disposizioni di esecuzione concernenti la competenza, l’organizzazione e la procedura delle autorità inferiori in materia civile ai sensi degli articoli 75 capoverso 2 e 111 capoverso 3, incluse le disposizioni necessarie alla garanzia della via giudiziaria di cui all’articolo 29a della Costituzione federale. Se il
+diritto processuale civile unificato non è ancora vigente sei anni dopo l’entrata in
+vigore della presente legge, il Consiglio federale, previa consultazione dei Cantoni,
+stabilisce il termine per l’emanazione delle disposizioni di esecuzione.
 3 Entro due anni dall’entrata in vigore della presente legge, i Cantoni emanano le
 
 disposizioni di esecuzione concernenti la competenza, l’organizzazione e la procedura delle giurisdizioni inferiori nelle cause di diritto pubblico ai sensi degli articoli 86 capoversi 2 e 3 e 88 capoverso 2, incluse le disposizioni necessarie alla garanzia della via giudiziaria di cui all’articolo 29a della Costituzione federale.
@@ -2576,7 +2592,7 @@ Art. 131
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge federale del 16 dicembre 194335 sull’organizzazione giudiziaria è abro-
+1 La legge federale del 16 dicembre 194338 sull’organizzazione giudiziaria è abro-
 
 gata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -2592,17 +2608,8 @@ Disposizioni transitorie
 
 dopo la sua entrata in vigore; ai procedimenti su ricorso si applica soltanto se la
 decisione impugnata è stata pronunciata dopo la sua entrata in vigore.
-2 In deroga all’articolo 86 capoverso 1, le decisioni di approvazione dei piani pro-
 
-nunciate dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni per quanto concerne la seconda fase della realizzazione della NFTA
-(art. 10bis cpv. 1 lett. b del DF del 4 ott. 199136 concernente la costruzione di una
-ferrovia transalpina) sono direttamente impugnabili mediante ricorso al Tribunale
-federale. In tali casi, il Tribunale federale può esaminare liberamente i fatti.
-
-35
-
-36
+38
 
 38
 
@@ -2618,19 +2625,25 @@ n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2
 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543
 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
 all. n. 7].
-RS 742.104
 
 Tribunale federale
 
 173.110
 
+2 In deroga all’articolo 86 capoverso 1, le decisioni di approvazione dei piani pro-
+
+nunciate dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
+comunicazioni per quanto concerne la seconda fase della realizzazione della NFTA
+(art. 10bis cpv. 1 lett. b del DF del 4 ott. 199139 concernente la costruzione di una
+ferrovia transalpina) sono direttamente impugnabili mediante ricorso al Tribunale
+federale. In tali casi, il Tribunale federale può esaminare liberamente i fatti.
 3 I giudici ordinari e i giudici supplenti eletti in base alla legge del 16 dicembre
 
-194337 sull’organizzazione giudiziaria o al decreto federale del 23 marzo 198438
+194340 sull’organizzazione giudiziaria o al decreto federale del 23 marzo 198441
 concernente l’aumento del numero dei giudici supplenti del Tribunale federale e
-quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.39
+quelli eletti nel 2007 e nel 2008 restano in carica fino al 31 dicembre 2008.42
 4 La limitazione del numero dei giudici supplenti secondo l’articolo 1 capoverso 4 si
-applica dal 2009.40
+applica dal 2009.43
 
 Art. 133
 
@@ -2639,16 +2652,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200741
+Data dell’entrata in vigore: 1° gennaio 200744
 
-37
-38
 39
-
 40
-
 41
+42
 
+43
+
+44
+
+RS 742.104
 CS 3 499
 RU 1984 748, 1992 339, 1993 879
 Introdotto dal n. I 1 della LF del 23 giu. 2006 che integra e attualizza la revisione totale
@@ -2671,14 +2686,14 @@ Allegato
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
 
-1. Legge federale del 24 marzo 1995 42 sulla parità dei sessi
+1. Legge federale del 24 marzo 1995 45 sulla parità dei sessi
 Art. 12 cpv. 2
 …
 Art. 13 cpv. 4 e 5, secondo periodo
 4 Abrogato
 5…
 
-2. Legge federale del 17 dicembre 1976 43 sui diritti politici
+2. Legge federale del 17 dicembre 1976 46 sui diritti politici
 Art. 15 cpv. 1
 …
 Art. 80
@@ -2688,8 +2703,8 @@ Abrogati
 Art. 86
 …
 
-42
-43
+45
+46
 
 40
 
@@ -2700,18 +2715,18 @@ Tribunale federale
 
 173.110
 
-3. Legge federale del 6 ottobre 198944 concernente la retribuzione e
+3. Legge federale del 6 ottobre 198947 concernente la retribuzione e
 la previdenza professionale dei magistrati
 Art. 1 cpv. 1
 …
 Art. 2a
 …
 
-4. Legge del 4 ottobre 200245 sul Tribunale penale federale
+4. Legge del 4 ottobre 200248 sul Tribunale penale federale
 Art. 31 cpv. 1
 …
 
-5. Legge del 4 dicembre 1947 46 di procedura civile federale
+5. Legge del 4 dicembre 1947 49 di procedura civile federale
 Art. 1
 .
 
@@ -2727,9 +2742,9 @@ Art. 28 cpv. 2, primo periodo
 Art. 31 cpv. 1, primo periodo
 …
 
-44
-45
-46
+47
+48
+49
 
 RS 172.121. Le modifiche qui appresso sono state inserite nella LF menzionata.
 RS 173.71. La modifica qui appresso è stata inserita nella LF menzionata.
@@ -2750,7 +2765,7 @@ Art. 59 cpv. 2
 Art. 69 cpv. 1
 …
 
-6. Legge federale dell’11 aprile 1889 47 sull’esecuzione e sul fallimento
+6. Legge federale dell’11 aprile 1889 50 sull’esecuzione e sul fallimento
 Art. 15
 1…
 2–4 Concerne soltanto il testo tedesco.
@@ -2766,12 +2781,12 @@ Art. 20a, titolo marginale, cpv. 1 e 2, frase introduttiva e n. 5
 1 Abrogato
 2…
 
-Disposizione finale della modifica del 17 giugno 200548
+Disposizione finale della modifica del 17 giugno 200551
 Le ordinanze di esecuzione del Tribunale federale che non derogano materialmente
 al nuovo diritto rimangono in vigore sino a quando il Consiglio federale non disponga altrimenti.
 
-47
-48
+50
+51
 
 42
 
@@ -2782,7 +2797,7 @@ Tribunale federale
 
 173.110
 
-7. Legge federale del 4 dicembre 1947 49 sull’esecuzione per debiti
+7. Legge federale del 4 dicembre 1947 52 sull’esecuzione per debiti
 contro i Comuni e altri enti di diritto pubblico cantonale
 Sostituzione di un termine (art. 6 cpv. 2, 15 cpv. 1, 17 cpv. 1, 20 cpv. 2 e 3, 21 cpv.
 2, 23 cpv. 1, 24 cpv. 1, 2 e 3, 25 cpv. 1 e 27 cpv. 1 e 2)
@@ -2808,7 +2823,7 @@ Disposizione finale della modifica del 17 giugno 2005
 Le ordinanze di esecuzione del Tribunale federale che non derogano materialmente
 al nuovo diritto rimangono in vigore sino a quando il Consiglio federale non disponga altrimenti.
 
-49
+52
 
 RS 282.11. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -2818,16 +2833,16 @@ RS 282.11. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Autorità giudiziarie federali
 
-8. Legge federale del 18 dicembre 1987 50 sul diritto internazionale
+8. Legge federale del 18 dicembre 1987 53 sul diritto internazionale
 privato
 Art. 191
 …
 
-9. Codice penale svizzero51
-Art. 365 cpv. 252
+9. Codice penale svizzero54
+Art. 365 cpv. 255
 …
 
-10. Legge federale del 15 giugno 193453 sulla procedura penale
+10. Legge federale del 15 giugno 193456 sulla procedura penale
 Art. 1 cpv. 1 n. 2 e 5
 2.
 
@@ -2848,10 +2863,10 @@ Art. 213
 Art. 245
 …
 
-50
-51
-52
 53
+54
+55
+56
 
 44
 
@@ -2868,28 +2883,28 @@ Tribunale federale
 Numero V. (art. 268–278bis)
 Abrogato
 
-11. Legge federale del 22 marzo 197454 sul diritto penale
+11. Legge federale del 22 marzo 197457 sul diritto penale
 amministrativo
 Art. 25 cpv. 4
 …
 
-12. Legge federale del 14 dicembre 1990 55 sull’imposta federale diretta
+12. Legge federale del 14 dicembre 1990 58 sull’imposta federale diretta
 Art. 188 cpv. 3
 …
 
-13. Legge federale del 14 dicembre 1990 56 sull’armonizzazione
+13. Legge federale del 14 dicembre 1990 59 sull’armonizzazione
 delle imposte dirette dei Cantoni e dei Comuni
 Art. 61, secondo periodo
 …
 
-14. Legge del 20 giugno 1933 57 sul controllo dei metalli preziosi
+14. Legge del 20 giugno 1933 60 sul controllo dei metalli preziosi
 Art. 54 cpv. 3, secondo periodo
 …
 
-54
-55
-56
 57
+58
+59
+60
 
 RS 313.0. La modifica qui appresso è stata inserita nella LF menzionata.
 RS 642.11. La modifica qui appresso è stata inserita nella LF menzionata.
