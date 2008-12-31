@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/836"
 title: "Ordinanza del DEFR del 16 novembre 2007 sulla messa in commercio di concimi (Ordinanza DEFR sul libro dei concimi, OLCon)"
 short: "OLCon"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla messa in commercio di concimi
 916.171.1
 
 (Ordinanza DFE sul libro dei concimi, OLCon)
-del 16 novembre 2007 (Stato 1° gennaio 2008)
+del 16 novembre 2007 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 4 capoverso 1, 7 capoverso 3, 14 capoverso 3, 19 capoverso 2,
@@ -994,22 +994,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 13
 
-111 Nitrato di calcio e di
-magnesio (nitrato di
-calce e di magnesio)
-*
-
-1.
-Concimi azotati
-110 Nitrato di calcio
-(nitrato di calce)
-*
-
-Denominazione del tipo
-
-N.
-
-Concimi minerali semplici
+6
 
 13 % N
 5 % MgO
@@ -1048,6 +1033,25 @@ di magnesio
 Valutazione;
 altre prescrizioni
 
+Aggiornato dal n. I dell'O del DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
+
+111 Nitrato di calcio e di
+magnesio (nitrato di
+calce e di magnesio)
+*
+
+1.
+Concimi azotati
+110 Nitrato di calcio
+(nitrato di calce)
+*
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali semplici
+
 Nitrato di calcio,
 nitrato di magnesio
 
@@ -1079,7 +1083,7 @@ Disposizioni particolari
 
 Allegato 1, parte 1
 
-Allegato 1, parte 1
+Allegato 1, parte 16
 (art. 1–12)
 
 916.171.1
@@ -1235,69 +1239,48 @@ Allegato 1, parte 1
 
 >28 % N
 
-20 % N
-
-140 Nitrato ammonico
-(nitrato ammonico
-calcareo)
-*
-
-3
-
-20 % N
-
-2
-
-1
-
-Tenori minimi
-(percentuale in
-massa)
-
-130 Solfato ammonico
-*
-
-Denominazione del tipo
-
-N.
-
-Concimi minerali semplici
-
-Ordinanza DFE sul libro dei concimi
-
 Azoto valutato come azoto
-ammoniacale
+ammoniacale, massimo 2,2 % N
+come nitrato
 
 5
 
 Valutazione;
 altre prescrizioni
 
-Solfato ammonico
+Principalmente solfato
+ammonico, con
+l’aggiunta di al
+massimo 15 % di nitrati
+di calcio
+Nitrato ammonico,
+anche carbonati e
+solfati di calcio e di
+magnesio
 
 6
 
 Composizione;
 modo di preparazione
 
-Allegato 1, parte 1
-
 Il concime può essere
 designato come «solfato di
-ammoniaca».
+ammoniaca». Indicazione
+dell’azoto totale se è stato
+aggiunto nitrato di calcio.
 
 7
 
 Disposizioni particolari
 
+Allegato 1, parte 1
+
+916.171.1
+
 Azoto valutato come azoto
-Nitrato ammonico,
 ammoniacale e azoto nitrico;
-anche carbonati e
 ciascuna forma d’azoto deve
-solfati di calcio e di
 rappresentare circa la metà
-magnesio
 dell’azoto presente
 La denominazione «nitrato ammonico calcareo» può venir impiegata soltanto per concimi che oltre al nitrato ammonico contengono esclusivamente carbonato di calcio (roccia calcarea) o roccia dolomitica. Il tenore minimo di questi
 carbonati deve essere del 20 % ed il loro grado di purezza non deve risultare inferiore al 90 %.
@@ -1318,37 +1301,50 @@ Azoto totale,
 azoto ammoniacale,
 azoto nitrico
 
-Azoto ammoniacale
+20 % N
+
+140 Nitrato ammonico
+(nitrato ammonico
+calcareo)
+*
 
 4
+
+Azoto ammoniacale
+
+3
 
 Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-916.171.1
+20 % N
 
-19 % N
-5 % MgO
+2
 
-19 % N
-5 % MgO
+1
 
-150 Solfonitrato di
-magnesio
-*
+Tenori minimi
+(percentuale in
+massa)
 
-151 Nitrato ammonico di
-magnesio
-*
+130 Solfato ammonico*
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali semplici
+
+Ordinanza DFE sul libro dei concimi
 
 16
 
-24 % N
+20 % N
 
 142 Solfonitrato
 d’ammonio,
-ricoperto
+ricoperto o parzialmente ricoperto
 
 3
 
@@ -1410,39 +1406,19 @@ Azoto valutato come azoto
 Nitrato ammonico,
 azoto ammoniacale,
 ammoniacale e azoto nitrico.
-solfato ammonico
+solfato ammonico.
 azoto nitrico
 Tenore minimo di azoto nitrico:
-5 % N. Almeno il 70 % di
-granelli ricoperti con materiale
-plastico.
-Azoto totale,
-Azoto valutato come azoto
-Nitrato ammonico,
-azoto ammoniacale,
-ammoniacale e azoto nitrico.
-solfato ammonico,
-azoto nitrico,
-Tenore minimo di azoto nitrico:
-solfato di magnesio
-ossido di magnesio
-6 % N. Magnesio in forma di sali
-solubile in acqua
-solubili in acqua espresso come
-ossido di magnesio
-Azoto totale,
-Azoto valutato come azoto
-Nitrati, composti di
-Il tenore di ossido di magneazoto ammoniacale,
-ammoniacale e azoto nitrico.
-ammonio e di magnesio sio solubile in acqua deve
-azoto nitrico
-Tenore minimo di azoto nitrico:
-(roccia dolomitica,
-essere dichiarato.
-6 % N. Magnesio valutato come carbonato di magnesio
-ossido di magnesio totale
-o solfato di magnesio)
+Rivestimento con
+5 %N
+sostanze di ricopertura
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % del solfonitrato
+d’ammonio.
 
 4
 
@@ -1452,11 +1428,127 @@ elementi nutritivi
 
 916.171.1
 
+19 % N
+5 % MgO
+
+151 Nitrato ammonico di
+magnesio
+*
+
+17
+
+19 % N
+5 % MgO
+
+150 Solfonitrato di
+magnesio
+*
+
+3
+
+18 % N
+
+2
+
+1
+
+Tenori minimi
+(percentuale in
+massa)
+
+143 Nitrato ammonico,
+ricoperto o parzialmente ricoperto
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali semplici
+
+Ordinanza DFE sul libro dei concimi
+
+Azoto totale,
+azoto ammoniacale,
+azoto nitrico
+
+Azoto totale,
+azoto ammoniacale,
+azoto nitrico,
+ossido di magnesio
+solubile in acqua
+
+Azoto totale,
+azoto ammoniacale,
+azoto nitrico
+
+4
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Azoto valutato come azoto
+ammoniacale e azoto nitrico.
+Tenore minimo di azoto nitrico:
+6 % N. Magnesio in forma di sali
+solubili in acqua espresso come
+ossido di magnesio
+Azoto valutato come azoto
+ammoniacale e azoto nitrico.
+Tenore minimo di azoto nitrico:
+6 % N. Magnesio valutato come
+ossido di magnesio totale
+
+Azoto valutato come azoto
+ammoniacale e azoto nitrico;
+ciascuna forma d’azoto deve
+rappresentare circa la metà
+dell’azoto presente
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Allegato 1, parte 1
+
+7
+
+Disposizioni particolari
+
+Nitrati, composti di
+Il tenore di ossido di magneammonio e di magnesio sio solubile in acqua deve
+(roccia dolomitica,
+essere dichiarato.
+carbonato di magnesio
+o solfato di magnesio)
+
+Nitrato ammonico,
+anche carbonati e
+solfati di calcio e di
+magnesio. Rivestimento con sostanze di
+ricopertura non
+dannose per la salute.
+La percentuale ricoperta non deve essere
+inferiore al 50 %
+rispettivamente al 25 %
+del nitrato ammonico
+Nitrato ammonico,
+solfato ammonico,
+solfato di magnesio
+
+6
+
+Composizione;
+modo di preparazione
+
+916.171.1
+
 Azoto totale,
 20 % N
 8 % CaCO3 azoto ureico, azoto
-12 % SO3
 ammoniacale, carbonato
+12 % SO3
 di calcio, anidride
 solforica solubile in
 acqua
@@ -1465,7 +1557,7 @@ acqua
 con carbonato di calcio
 di alghe marine
 
-17
+18
 
 30 % N
 12 % SO3
@@ -1522,7 +1614,7 @@ N.
 
 Concimi minerali semplici
 
-Ordinanza DFE sul libro dei concimi
+Agricoltura
 
 Azoto valutato come azoto totale,
 azoto ammoniacale e azoto
@@ -1580,22 +1672,42 @@ Allegato 1, parte 1
 
 916.171.1
 
-38 % N
+28 % N
 
-174 Ureaformaldeide-urea
-
-18
-
-Azoto totale,
-ureaformaldeide
-
-36 % N
-
-173 Ureaformaldeide
+171 Isobutilidendiurea
 *
 
-Azoto totale,
-azoto ureico
+19
+
+172 Urea-isobutilidendiurea 32 % N
+
+28 % N
+
+170 Crotonilidendiurea
+*
+
+3
+
+30 % N
+
+2
+
+1
+
+Tenori minimi
+(percentuale in
+massa)
+
+165 Urea
+ricoperta o parzialmente ricoperta
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali semplici
+
+Ordinanza DFE sul libro dei concimi
 
 Azoto totale,
 azoto ureico
@@ -1606,94 +1718,54 @@ isobutilidendiurea
 Azoto totale,
 crotonilidendiurea
 
+Azoto totale,
+azoto ureico
+(carbamidico)
+
 4
 
 Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
-
-172 Urea-isobutilidendiurea 32 % N
-
-28 % N
-
-171 Isobutilidendiurea
-*
-
-3
-
-28 % N
-
-2
-
-1
-
-Tenori minimi
-(percentuale in
-massa)
-
-170 Crotonilidendiurea
-*
-
-Denominazione del tipo
-
-N.
-
-Concimi minerali semplici
-
-Agricoltura
-
-Azoto valutato come azoto totale.
-Almeno il 25 % deve provenire
-dalla crotonilidendiurea.
-Tenore massimo di azoto
-ureico: 3 % N
-Azoto valutato come azoto totale.
-Almeno il 25 % deve provenire
-dall’isobutilidendiurea.
-Tenore massimo di azoto
-ureico: 3 % N
-Azoto valutato come azoto totale.
-Almeno il 70 % dell’azoto totale
-dichiarato deve provenire
-dall’isobutilidendiurea
-Azoto valutato come azoto totale,
-di cui almeno il 60 % solubile in
-acqua calda.
-Tenore minimo di ureaformaldeide: 31 % N. Tenore massimo
-di azoto ureico: 5 % N
-Azoto valutato come azoto totale.
-Almeno il 60 % dell’azoto totale
-dichiarato deve provenire
-dall’ureaformaldeide, di cui
-almeno il 60 % solubile in acqua
-calda
-
-5
-
-Valutazione;
-altre prescrizioni
-
-Ureaformaldeide,
-carbamide
-
-Ureaformaldeide
-
-Isobutilidendiurea,
-carbamide
-
-Isobutilidendiurea
-
-Crotonilidendiurea,
-anche nitrato
-
 6
 
 Composizione;
 modo di preparazione
 
-L’azoto ureico deve essere
-dichiarato, se il suo tenore
-raggiunge l’1 %.
+Carbamide,
+Rivestimento con
+sostanze di ricopertura
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % dell’urea
+Azoto valutato come azoto totale. Crotonilidendiurea,
+Almeno il 25 % deve provenire
+anche nitrato
+dalla crotonilidendiurea.
+Tenore massimo di azoto
+ureico: 3 % N
+Azoto valutato come azoto totale. Isobutilidendiurea
+Almeno il 25 % deve provenire
+dall’isobutilidendiurea.
+Tenore massimo di azoto
+ureico: 3 % N
+Azoto valutato come azoto totale. Isobutilidendiurea,
+Almeno il 70 % dell’azoto totale carbamide
+dichiarato deve provenire
+dall’isobutilidendiurea
+
+Azoto valutato come azoto totale
+espresso come azoto ureico.
+Tenore massimo di biureto:
+1,2 %
+
+5
+
+Valutazione;
+altre prescrizioni
 
 L’azoto ureico deve essere
 dichiarato, se il suo tenore
@@ -1713,18 +1785,130 @@ Allegato 1, parte 1
 
 18 % N
 
-177 Concime azotato
+175 Concime azotato
 contenente
-ureaformaldeide
+crotonilidendiurea
 *
 
-19
+20
+
+38 % N
+
+174 Ureaformaldeide-urea
+
+3
+
+36 % N
+
+2
+
+1
+
+Tenori minimi
+(percentuale in
+massa)
+
+173 Ureaformaldeide
+*
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali semplici
+
+Agricoltura
+
+Azoto totale,
+azoto ammoniacale,
+azoto nitrico,
+azoto ureico,
+crotonilidendiurea
+
+Azoto totale,
+azoto ureico
+
+Azoto totale,
+ureaformaldeide
+
+4
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Azoto valutato come azoto totale,
+di cui almeno il 60 % solubile in
+acqua calda.
+Tenore minimo di ureaformaldeide: 31 % N. Tenore massimo
+di azoto ureico: 5 % N
+Azoto valutato come azoto totale.
+Almeno il 60 % dell’azoto totale
+dichiarato deve provenire
+dall’ureaformaldeide, di cui
+almeno il 60 % solubile in acqua
+calda
+Azoto valutato come azoto totale.
+Almeno ⅓ dell’azoto totale
+dichiarato deve provenire dalla
+crotonilidendiurea.
+Almeno 3 % N di azoto in forma
+ammoniacale o nitrica o ureica.
+Tenore massimo di biureto:
+(N ureico + N della crotonilidendiurea) × 0,026
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Crotonilidendiurea,
+anche nitrato
+
+Ureaformaldeide,
+carbamide
+
+Ureaformaldeide
+
+6
+
+Composizione;
+modo di preparazione
+
+Azoto totale, il tenore di
+azoto nitrico può essere
+dichiarato. Per ogni forma
+che raggiunge almeno l’1 %
+– azoto nitrico
+– azoto ammoniacale
+– azoto ureico
+azoto della clotonilidendiurea.
+
+L’azoto ureico deve essere
+dichiarato, se il suo tenore
+raggiunge l’1 %.
+
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 1
+
+916.171.1
 
 18 % N
 
-176 Concime azotato
+178 Soluzione di concime
+azotato con ureaformaldeide
+*
+
+21
+
+18 % N
+
+177 Concime azotato
 contenente
-isobutilidendiurea
+ureaformaldeide
 *
 
 3
@@ -1739,9 +1923,9 @@ Tenori minimi
 (percentuale in
 massa)
 
-175 Concime azotato
+176 Concime azotato
 contenente
-crotonilidendiurea
+isobutilidendiurea
 *
 
 Denominazione del tipo
@@ -1759,15 +1943,14 @@ ureico, ureaformaldeide
 
 Azoto totale,
 azoto ammoniacale,
-azoto nitrico,
-azoto ureico,
-isobutilidendiurea
+azoto nitrico, azoto
+ureico, ureaformaldeide
 
 Azoto totale,
 azoto ammoniacale,
 azoto nitrico,
 azoto ureico,
-crotonilidendiurea
+isobutilidendiurea
 
 4
 
@@ -1777,20 +1960,19 @@ elementi nutritivi
 
 Azoto valutato come azoto totale.
 Almeno ⅓ dell’azoto totale
-dichiarato deve provenire dalla
-crotonilidendiurea.
-Almeno 3 % N di azoto in forma
-ammoniacale o nitrica o ureica.
-Tenore massimo di biureto:
-(N ureico + N della crotonilidendiurea) × 0,026
-Azoto valutato come azoto totale.
-Almeno ⅓ dell’azoto totale
 dichiarato deve provenire
 dall’isobutilidendiurea.
 Almeno 3 % N di azoto in forma
 ammoniacale o nitrica o ureica.
 Tenore massimo di biureto:
 (N ureico + N dell’isobutilidendiurea) × 0,026
+Azoto valutato come azoto totale.
+Almeno ⅓ dell’azoto totale
+dichiarato deve provenire
+dall’ureaformaldeide. Almeno
+3 % N di azoto in forma ammoniacale o nitrica o ureica. Tenore
+massimo di biureto: (N ureico +
+N dell’ureaformaldeide) × 0,026
 Azoto valutato come azoto totale.
 Almeno ⅓ dell’azoto totale
 dichiarato deve provenire
@@ -1807,10 +1989,10 @@ altre prescrizioni
 Ureaformaldeide,
 anche nitrato
 
-Isobutilidendiurea,
+Ureaformaldeide,
 anche nitrato
 
-Crotonilidendiurea,
+Isobutilidendiurea,
 anche nitrato
 
 6
@@ -1818,14 +2000,6 @@ anche nitrato
 Composizione;
 modo di preparazione
 
-Azoto totale, il tenore di
-azoto nitrico può essere
-dichiarato. Per ogni forma
-che raggiunge almeno l’1 %
-– azoto nitrico
-– azoto ammoniacale
-– azoto ureico
-azoto della clotonilidendiurea.
 Azoto totale, il tenore di
 azoto nitrico può essere
 dichiarato. Per ogni forma
@@ -1843,6 +2017,14 @@ che raggiunge almeno l’1 %
 – azoto ammoniacale
 – azoto ureico
 azoto dell’ureaformaldeide.
+Azoto totale, il tenore di
+azoto nitrico può essere
+dichiarato. Per ogni forma
+che raggiunge almeno l’1 %
+– azoto nitrico
+– azoto ammoniacale
+– azoto ureico
+azoto dell’ureaformaldeide.
 
 7
 
@@ -1852,19 +2034,12 @@ Allegato 1, parte 1
 
 916.171.1
 
+22
+
 30 % N
 30 % SO3
 
 180 Urea-ammonio solfato
-
-20
-
-18 % N
-
-179 Sospensione di
-concime azotato
-con ureaformaldeide
-*
 
 3
 
@@ -1878,8 +2053,9 @@ Tenori minimi
 (percentuale in
 massa)
 
-178 Soluzione di concime
-azotato con ureaformaldeide
+179 Sospensione di
+concime azotato
+con ureaformaldeide
 *
 
 Denominazione del tipo
@@ -1890,16 +2066,39 @@ Concimi minerali semplici
 
 Agricoltura
 
+Carbamide, solfato
+d’ammonio
+
+Azoto valutato come azoto
+ammoniacale e azoto ureico.
+Tenore minimo di azoto ammoniacale: 4 %. Tenore minimo di
+zolfo in forma di anidride solforica: 12 %. Tenore massimo di
+biureto: 0,9 %
+
 Azoto totale,
 azoto ureico, azoto
 ammoniacale, anidride
 solforica solubile in
 acqua
 
-Azoto totale,
-azoto ammoniacale,
-azoto nitrico, azoto
-ureico, ureaformaldeide
+6
+
+Composizione;
+modo di preparazione
+
+Azoto valutato come azoto totale. Ureaformaldeide,
+Almeno ⅓ dell’azoto totale
+anche nitrato
+dichiarato deve provenire
+dall’ureaformaldeide. Almeno
+3 % N di azoto in forma ammoniacale o nitrica o ureica. Tenore
+massimo di biureto: (N ureico +
+N dell’ureaformaldeide) × 0,026
+
+5
+
+Valutazione;
+altre prescrizioni
 
 Azoto totale,
 azoto ammoniacale,
@@ -1912,54 +2111,6 @@ Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-Azoto valutato come azoto
-ammoniacale e azoto ureico.
-Tenore minimo di azoto ammoniacale: 4 %. Tenore minimo di
-zolfo in forma di anidride solforica: 12 %. Tenore massimo di
-biureto: 0,9 %
-
-Azoto valutato come azoto totale.
-Almeno ⅓ dell’azoto totale
-dichiarato deve provenire
-dall’ureaformaldeide. Almeno
-3 % N di azoto in forma ammoniacale o nitrica o ureica. Tenore
-massimo di biureto: (N ureico +
-N dell’ureaformaldeide) × 0,026
-Azoto valutato come azoto totale.
-Almeno ⅓ dell’azoto totale
-dichiarato deve provenire
-dall’ureaformaldeide. Almeno
-3 % N di azoto in forma ammoniacale o nitrica o ureica. Tenore
-massimo di biureto: (N ureico +
-N dell’ureaformaldeide) × 0,026
-
-5
-
-Valutazione;
-altre prescrizioni
-
-Carbamide, solfato
-d’ammonio
-
-Ureaformaldeide,
-anche nitrato
-
-Ureaformaldeide,
-anche nitrato
-
-6
-
-Composizione;
-modo di preparazione
-
-Azoto totale, il tenore di
-azoto nitrico può essere
-dichiarato. Per ogni forma
-che raggiunge almeno l’1 %
-– azoto nitrico
-– azoto ammoniacale
-– azoto ureico
-azoto dell’ureaformaldeide.
 Azoto totale, il tenore di
 azoto nitrico può essere
 dichiarato. Per ogni forma
@@ -1987,7 +2138,7 @@ Allegato 1, parte 1
 183 Sospensione di nitrato
 di calcio-urea
 
-21
+23
 
 10 % N
 
@@ -2107,7 +2258,7 @@ magnesio
 
 188 Acqua ammoniacale
 
-22
+24
 
 9%N
 4 % K2O
@@ -2267,7 +2418,7 @@ Ammoniaca
 Composizione;
 modo di preparazione
 
-23
+25
 
 Allegato 1, parte 1
 
@@ -2346,7 +2497,7 @@ minerali, fosfato solubile in acqua
 parzialmente solubile
 *
 
-24
+26
 
 Fosfato solubile in
 citrato ammonico
@@ -2355,8 +2506,7 @@ in acqua
 
 38 % P2O5
 
-222 Perfosfato triplo
-*
+222 Perfosfato triplo*
 
 4
 
@@ -2393,8 +2543,9 @@ Agricoltura
 
 Fosfato valutato come P2O5
 solubile in citrato ammonico
-neutro, di cui almeno il 93 % del
-tenore dichiarato di P2O5 solubile in acqua
+neutro, di cui almeno l’85 % del
+tenore dichiarato di P2O5
+solubile in acqua
 Pesata: 3 g
 Fosfato valutato come P2O5
 solubile in acidi minerali, di cui
@@ -2455,7 +2606,7 @@ Allegato 1, parte 1
 
 1
 
-25
+27
 
 Fosfato solubile in
 citrato ammonico
@@ -2587,7 +2738,7 @@ alcalino
 alluminocalcico
 *
 
-26
+28
 
 Fosfato solubile
 in acidi minerali,
@@ -2693,7 +2844,7 @@ Allegato 1, parte 1
 
 916.171.1
 
-27
+29
 
 Fosfato solubile
 in acidi minerali,
@@ -2805,7 +2956,7 @@ Allegato 1, parte 1
 
 1
 
-28
+30
 
 280 Fosfato naturale con
 carbonato di calcio
@@ -2921,7 +3072,7 @@ Allegato 1, parte 1
 
 1
 
-29
+31
 
 281 Fosfato naturale con
 carbonato di calcio di
@@ -3016,7 +3167,7 @@ Allegato 1, parte 1
 
 1
 
-30
+32
 
 282 Fosfato naturale con
 carbonato di magnesio
@@ -3107,7 +3258,7 @@ Allegato 1, parte 1
 
 1
 
-31
+33
 
 47 % K2O
 Ossido di potassio
@@ -3238,9 +3389,10 @@ Allegato 1, parte 1
 
 1
 
-32
+34
 
-340 Scorie potassiche
+335 Solfato di potassio
+ricoperto o parzialmente ricoperto
 
 333 Soluzione di solfato
 di potassio
@@ -3264,7 +3416,7 @@ Agricoltura
 Ossido di potassio
 solubile in acqua
 
-20 % K2O
+35 % K2O
 
 15 % SO3
 
@@ -3308,7 +3460,7 @@ massa)
 
 Potassio valutato come K2O
 solubile in acqua.
-Tenore massimo di cloro: 3 % Cl
+Tenore massimo di cloro: 3 %
 
 Potassio valutato come K2O
 solubile in acqua.
@@ -3330,10 +3482,15 @@ Tenore massimo di cloro: 3 % Cl
 Valutazione;
 altre prescrizioni
 
-Sali di potassio. Scorie
-della produzione
-industriale contenenti
-potassio
+Solfato di potassio.
+Rivestimento con
+sostanze di ricopertura
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al 50 %
+rispettivamente al 25 %
+del solfato di potassio
 
 Solfato di magnesio
 monoidrato, solfato di
@@ -3359,13 +3516,6 @@ in commercio unicamente in
 contenitori chiusi provvisti
 di indicazioni inerenti ai
 settori d’applicazione.
-Il tipo di scorie potassiche va
-dichiarato.
-Il concime deve essere
-provvisto di un’indicazione
-inerente alla dose
-d’applicazione per unità di
-superficie.
 
 7
 
@@ -3375,44 +3525,15 @@ Allegato 1, parte 1
 
 916.171.1
 
-12 % CaO
-
-411 Soluzione di cloruro
-di calcio
-*
-
-33
-
-15 % Ca
-
-410 Cloruro di calcio
-
-Potassio valutato come K2O
-solubile in acqua.
-Tenore massimo di cloro: 3 %
-
-Potassio valutato come K2O
+Ossido di potassio
 solubile in acqua
 
-5
+20 % K2O
 
-Valutazione;
-altre prescrizioni
+342 Sospensione di scorie
+potassiche
 
-Calcio valutato come CaO.
-Zolfo valutato come S (14 %)
-o SO3.
-Finezza di macinazione:
-passaggio di almeno il 99 % al
-setaccio a maglia di 10 mm,
-passaggio di almeno l’80 % al
-setaccio a maglia di 2 mm
-Calcio
-Calcio valutato come Ca
-solubile in acqua
-Ossido di calcio solubile Calcio valutato come CaO
-in acqua
-solubile in acqua
+35
 
 4.
 Concimi a base di calcio, magnesio e zolfo
@@ -3426,10 +3547,10 @@ Anidride solforica
 Ossido di potassio
 solubile in acqua
 
-20 % K2O
+27 % K2O
 
-342 Sospensione di scorie
-potassiche
+341 Soluzione di idrossido
+di potassio
 
 4
 
@@ -3442,7 +3563,7 @@ Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-27 % K2O
+20 % K2O
 
 2
 
@@ -3452,8 +3573,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-341 Soluzione di idrossido
-di potassio
+340 Scorie potassiche
 
 Denominazione del tipo
 
@@ -3463,9 +3583,30 @@ Concimi minerali semplici
 
 Ordinanza DFE sul libro dei concimi
 
-Cloruro di calcio
+Calcio valutato come CaO.
+Zolfo valutato come S (14 %)
+o SO3.
+Finezza di macinazione:
+passaggio di almeno il 99 % al
+setaccio a maglia di 10 mm,
+passaggio di almeno l’80 % al
+setaccio a maglia di 2 mm
 
-Cloruro di calcio
+Potassio valutato come K2O
+solubile in acqua.
+Tenore massimo di cloro: 3 %
+
+Potassio valutato come K2O
+solubile in acqua
+
+Potassio valutato come K2O
+solubile in acqua.
+Tenore massimo di cloro: 3 % Cl
+
+5
+
+Valutazione;
+altre prescrizioni
 
 Prodotto d’origine
 naturale od industriale
@@ -3480,15 +3621,23 @@ Prodotto ottenuto per
 via chimica o per
 dissoluzione in acqua
 
+Sali di potassio. Scorie
+della produzione
+industriale contenenti
+potassio
+
 6
 
 Composizione;
 modo di preparazione
 
-Può essere aggiunta
-un’indicazione concernente
-la polverizzazione su piante.
-
+Il tipo di scorie potassiche va
+dichiarato.
+Il concime deve essere
+provvisto di un’indicazione
+inerente alla dose
+d’applicazione per unità di
+superficie.
 Il concime può essere messo
 in commercio unicamente in
 contenitori chiusi provvisti
@@ -3503,32 +3652,18 @@ Allegato 1, parte 1
 
 916.171.1
 
-2
-
-1
-
 24 % MgO
 
 423 Sospensione di idrossido di magnesio
 *
 
-34
+36
 
 60 % MgO
 
 10 % SO3
 
 5 % MgO
-
-28 % SO3
-
-15 % MgO
-
-3
-
-Tenori minimi
-(percentuale in
-massa)
 
 422 Idrossido di magnesio
 *
@@ -3537,8 +3672,31 @@ massa)
 di magnesio
 *
 
+28 % SO3
+
+15 % MgO
+
+12 % CaO
+
+411 Soluzione di cloruro
+di calcio
+*
 420 Solfato di magnesio
 *
+
+3
+
+15 % Ca
+
+2
+
+1
+
+Tenori minimi
+(percentuale in
+massa)
+
+410 Cloruro di calcio
 
 Denominazione del tipo
 
@@ -3548,9 +3706,25 @@ Concimi minerali semplici
 
 Agricoltura
 
+5
+
+Valutazione;
+altre prescrizioni
+
 Ossido di magnesio
 totale
 
+Ossido di magnesio
+totale
+
+Ossido di magnesio
+solubile in acqua,
+anidride solforica
+solubile in acqua
+Ossido di magnesio
+solubile in acqua,
+anidride solforica
+solubile in acqua
 Magnesio valutato come ossido
 di magnesio totale.
 Finezza di macinazione:
@@ -3571,34 +3745,19 @@ solubile in acqua.
 Zolfo valutato come S (4 %)
 o SO3 solubile in acqua
 
-Ossido di magnesio
-solubile in acqua,
-anidride solforica
+Calcio valutato come Ca
 solubile in acqua
-Ossido di magnesio
-solubile in acqua,
-anidride solforica
+Ossido di calcio solubile Calcio valutato come CaO
+in acqua
 solubile in acqua
-Ossido di magnesio
-totale
 
-5
-
-Valutazione;
-altre prescrizioni
+Calcio
 
 4
 
 Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
-
-Allegato 1, parte 1
-
-Il tenore di zolfo o di anidride solforica può essere
-dichiarato.
-Il tenore di zolfo o di anidride solforica può essere
-dichiarato.
 
 Solfato di magnesio
 (× 7 H2O)
@@ -3612,17 +3771,32 @@ essenziale idrossido di
 magnesio
 Idrossido di magnesio
 
-7
-
-Disposizioni particolari
-
 Solfato di magnesio
 (× 7 H2O)
+
+Cloruro di calcio
+
+Cloruro di calcio
 
 6
 
 Composizione;
 modo di preparazione
+
+Il tenore di zolfo o di anidride solforica può essere
+dichiarato.
+
+Può essere aggiunta
+un’indicazione concernente
+la polverizzazione su piante.
+Il tenore di zolfo o di anidride solforica può essere
+dichiarato.
+
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 1
 
 916.171.1
 
@@ -3632,7 +3806,7 @@ totale 20 %
 
 8 % MgO
 
-35
+37
 
 427 Kieserite con carbonato 20 % MgO
 di magnesio
@@ -3774,7 +3948,7 @@ Zolfo
 
 80 % S
 
-36
+38
 
 Zolfo
 
@@ -3864,7 +4038,7 @@ Allegato 1, parte 1
 
 916.171.1
 
-37
+39
 
 55 % S
 
@@ -3958,26 +4132,11 @@ Allegato 1, parte 1
 
 1
 
-38
+40
 
-611 Concime NPK
-
-610 Concime NPK*
-
-Denominazione del tipo
-
-N.
-
-Concimi minerali composti
+7
 
 totale 20 %
-
-5 % K2O
-
-5 % P2O5
-
-totale 20 %
-3%N
 
 5 % K2O
 
@@ -3990,18 +4149,6 @@ totale 20 %
 Tenori minimi
 (percentuale in
 massa)
-
-Concimi senza obbligo di notifica
-Concimi minerali composti
-Esigenze per i singoli tipi di concime
-
-Azoto nelle forme
-d’azoto da 1 a 4 e da 6 a
-9 (art. 8)
-Fosfato con solubilità
-da 1 a 3, 8 e 9 (art. 9)
-Ossido di potassio
-solubile in acqua
 
 Azoto nelle forme
 d’azoto da 1 a 5 (art. 8)
@@ -4024,15 +4171,25 @@ l’articolo 9
 Valutazione;
 altre prescrizioni
 
+Aggiornato dal n. I dell'O del DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
+
+610 Concime NPK*
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali composti
+
+Concimi senza obbligo di notifica
+Concimi minerali composti
+Esigenze per i singoli tipi di concime
+
 I tipi di concime contrassegnati con l’asterisco (*) possono essere designati come concimi CE
 
 Disposizioni generali
 
 Agricoltura
-
-Prodotto ottenuto per
-via chimica o per
-miscela
 
 Prodotto ottenuto per
 via chimica o per
@@ -4049,7 +4206,7 @@ Disposizioni particolari
 
 Allegato 1, parte 2
 
-Allegato 1, parte 2
+Allegato 1, parte 27
 
 916.171.1
 
@@ -4057,17 +4214,14 @@ Allegato 1, parte 2
 
 1
 
-39
-
-621 Concime NPK, parzialmente ricoperto
-
-620 Concime NPK,
-ricoperto
+41
 
 612 Concime NPK con
 crotonilidendiurea,
 isobutilidendiurea o
 ureaformaldeide*
+
+611 Concime NPK
 
 Denominazione del tipo
 
@@ -4082,20 +4236,13 @@ totale 20 %
 5 % P2O5
 
 totale 20 %
-3%N
-
-5 % K2O
-
-5 % P2O5
-
-totale 20 %
-3%N
-
-5 % K2O
-
-5 % P2O5
-
 5%N
+
+5 % K2O
+
+5 % P2O5
+
+3%N
 
 3
 
@@ -4105,40 +4252,27 @@ massa)
 
 Ordinanza DFE sul libro dei concimi
 
-Prodotto ottenuto per
-via chimica o per
-miscela. Granulazione
-e rivestimento dei
-granelli con sostanze di
-ricopertura non dannose per la salute. La
-percentuale ricoperta
-non deve essere inferiore al 25 %
-
 Azoto nelle forme
-d’azoto da 1 a 9 (art. 8)
-Fosfato con solubilità da
-1 a 3 (art. 9)
+d’azoto da 1 a 4 e da 6 a
+8 (art. 8)
+Fosfato con solubilità
+da 1 a 3, 8 e 9 (art. 9)
 Ossido di potassio
 solubile in acqua
 
-Prodotto ottenuto per
-via chimica
+Azoto nelle forme
+d’azoto da 1 a 4 e da 6 a
+9 (art. 8)
+Fosfato con solubilità
+da 1 a 3, 8 e 9 (art. 9)
+Ossido di potassio
+solubile in acqua
 
-6
+4
 
-Composizione;
-modo di preparazione
-
-Prodotto ottenuto per
-via chimica o per
-miscela. Granulazione
-e rivestimento dei
-granelli con sostanze
-non dannose per la
-salute
-Le forme d’azoto da 6 a 8
-possono essere presenti unicamente nella percentuale di
-prodotto non ricoperta
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
 
 Almeno il 25 % dell’azoto deve
 essere presente nelle forme
@@ -4152,26 +4286,17 @@ calda
 Valutazione;
 altre prescrizioni
 
-Azoto nelle forme
-d’azoto da 1 a 5 (art. 8)
-Fosfato con solubilità da
-1 a 3 (art. 9)
-Ossido di potassio
-solubile in acqua
+Prodotto ottenuto per
+via chimica
 
-Azoto nelle forme
-d’azoto da 1 a 4 e da 6 a
-8 (art. 8)
-Fosfato con solubilità
-da 1 a 3, 8 e 9 (art. 9)
-Ossido di potassio
-solubile in acqua
+Prodotto ottenuto per
+via chimica o per
+miscela
 
-4
+6
 
-Componenti che determinano
-il tipo, forma e solubilità degli
-elementi nutritivi
+Composizione;
+modo di preparazione
 
 Per la forma d’azoto 7
 devono essere dichiarati il
@@ -4192,16 +4317,15 @@ Allegato 1, parte 2
 
 1
 
-40
+42
 
-640 Soluzione di concime
-NPK*
+621 ...
+622 Concime NPK,
+con azoto ricoperto o
+parzialmente ricoperto
 
-630 Concime NPK,
-incapsulato
-
-622 Concime NPK, con
-azoto ricoperto
+620 Concime NPK,
+ricoperto o parzialmente ricoperto
 
 Denominazione del tipo
 
@@ -4211,14 +4335,7 @@ Concimi minerali composti
 
 Agricoltura
 
-totale 15 %
-
-3 % K2O
-
-3 % P2O5
-
 totale 20 %
-2%N
 
 5 % K2O
 
@@ -4240,56 +4357,15 @@ Tenori minimi
 (percentuale in
 massa)
 
-Prodotto ottenuto per
-via chimica o per
-dissoluzione in acqua,
-sotto forma stabile a
-pressione atmosferica
-
 Azoto nelle forme
-d’azoto da 1 a 5 (art. 8)
+d’azoto da 2 a 5 (art. 8)
 Fosfato con solubilità da
 1 a 3 (art. 9)
 Ossido di potassio
 solubile in acqua
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8)
-Fosfato con solubilità 1
-(art. 9)
-Ossido di potassio
-solubile in acqua
-
-6
-
-Composizione;
-modo di preparazione
-
-Prodotto ottenuto per
-via chimica o per
-miscela. Granulazione
-e rivestimento
-dell’azoto con sostanze
-non dannose per la
-salute. La percentuale
-ricoperta non deve
-essere inferiore al 50 %
-Prodotto ottenuto per
-via chimica o per
-miscela. Dissoluzione
-in acqua dei rispettivi
-sali, incaspulamento
-con sostanze non
-dannose per la salute
-Tenore massimo di biureto:
-N ureico × 0,026
-
-5
-
-Valutazione;
-altre prescrizioni
 
 Azoto nelle forme
-d’azoto da 1 a 5 (art. 8)
+d’azoto da 2 a 5 (art. 8)
 Fosfato con solubilità da
 1 a 3 (art. 9)
 Ossido di potassio
@@ -4300,17 +4376,42 @@ solubile in acqua
 Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
+5
 
-Il concime deve essere
-messo in commercio
-unicamente in contenitori
-chiusi provvisti di indicazioni inerenti ai settori
-d’applicazione.
+Valutazione;
+altre prescrizioni
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento
+dell’azoto con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al 50 %
+rispettivamente al 25 %
+dell’azoto
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento dei
+granelli con sostanze di
+ricopertura non dannose per la salute. La
+percentuale ricoperta
+non deve essere inferiore al 50 % rispettivamente al 25 % del
+prodotto
+
+6
+
+Composizione;
+modo di preparazione
 
 Per l’azoto ricoperto
 devono essere dichiarati i
 tenori delle forme d’azoto
-da 2 a 4.
+da 2 a 5.
 
 7
 
@@ -4324,17 +4425,16 @@ Allegato 1, parte 2
 
 1
 
-41
-
-651 Sospensione di
-concime NPK con
-ureaformaldeide
-
-650 Sospensione di
-concime NPK*
+43
 
 641 Soluzione di concime
 NPK con ureaformaldeide
+
+640 Soluzione di concime
+NPK*
+
+630 Concime NPK,
+incapsulato o parzialmente incapsulato
 
 Denominazione del tipo
 
@@ -4348,8 +4448,142 @@ totale 15 %
 
 3 % P2O5
 
-totale 20 %
+totale 15 %
 2%N
+
+3 % K2O
+
+3 % P2O5
+
+2%N
+
+totale 20 %
+
+5 % K2O
+
+5 % P2O5
+
+3%N
+
+3
+
+Tenori minimi
+(percentuale in
+massa)
+
+Ordinanza DFE sul libro dei concimi
+
+Azoto nelle forme
+d’azoto da 1 a 4 e 7
+(art. 8)
+Fosfato solubile in
+acqua
+Ossido di potassio
+solubile in acqua
+
+Azoto nelle forme
+d’azoto da 1 a 4 (art. 8)
+Fosfato con solubilità 1
+(art. 9)
+Ossido di potassio
+solubile in acqua
+
+Azoto nelle forme
+d’azoto da 2 a 5 (art. 8)
+Fosfato con solubilità da
+1 a 3 (art. 9)
+Ossido di potassio
+solubile in acqua
+
+4
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Almeno il 25 % dell’azoto deve
+provenire dalla forma d’azoto 7.
+Tenore massimo di biureto:
+(N ureico + N dell’ureaformaldeide) × 0,026
+
+Tenore massimo di biureto:
+N ureico × 0,026
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Prodotto ottenuto per
+via chimica per dissoluzione in acqua, sotto
+forma stabile a pressione atmosferica
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Dissoluzione
+in acqua dei rispettivi
+sali, incapsulamento
+con sostanze non
+dannose per la salute.
+La percentuale incapsulata non deve essere
+inferiore al 50 %
+rispettivamente al 25 %
+del prodotto
+Prodotto ottenuto per
+via chimica o per
+dissoluzione in acqua,
+sotto forma stabile a
+pressione atmosferica
+
+6
+
+Composizione;
+modo di preparazione
+
+Il concime deve essere
+messo in commercio
+unicamente in contenitori
+chiusi provvisti di indicazioni inerenti al campo
+d’applicazione.
+
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 2
+
+916.171.1
+
+2
+
+1
+
+44
+
+660 Sospensione di
+concime NPK con
+carbonato di
+magnesio
+
+651 Sospensione di
+concime NPK con
+ureaformaldeide
+
+650 Sospensione di
+concime NPK*
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali composti
+
+Agricoltura
+
+10 % CaCO3
+totale 35 %
+
+2 % MgO
 
 4 % K2O
 
@@ -4362,7 +4596,14 @@ totale 15 %
 
 3 % P2O5
 
+totale 20 %
 2%N
+
+4 % K2O
+
+4 % P2O5
+
+3%N
 
 3
 
@@ -4370,7 +4611,15 @@ Tenori minimi
 (percentuale in
 massa)
 
-Ordinanza DFE sul libro dei concimi
+Azoto nelle forme
+d’azoto da 1 a 4 (art. 8)
+Fosfato con solubilità 1
+(art. 9)
+Ossido di potassio
+solubile in acqua
+Ossido di magnesio
+totale
+Carbonato di calcio
 
 Azoto nelle forme
 d’azoto da 1 a 4 e 7
@@ -4387,19 +4636,16 @@ Fosfato con solubilità 1
 Ossido di potassio
 solubile in acqua
 
-Azoto nelle forme
-d’azoto da 1 a 4 e 7
-(art. 8)
-Fosfato solubile in
-acqua
-Ossido di potassio
-solubile in acqua
-
 4
 
 Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
+
+Tenore massimo di biureto:
+N ureico × 0,026.
+Indicazioni relative al tenore e
+altri requisiti all’articolo 9
 
 Almeno il 25 % dell’azoto deve
 provenire dalla forma d’azoto 7.
@@ -4409,15 +4655,15 @@ Tenore massimo di biureto:
 Tenore massimo di biureto: N
 ureico × 0,026
 
-Almeno il 25 % dell’azoto deve
-provenire dalla forma d’azoto 7.
-Tenore massimo di biureto:
-(N ureico + N dell’ureaformaldeide) × 0,026
-
 5
 
 Valutazione;
 altre prescrizioni
+
+Prodotto ottenuto per
+sospensione in acqua,
+con aggiunta di carbonato di magnesio, sotto
+forma stabile a pressione atmosferica
 
 Prodotto ottenuto per
 via chimica e per
@@ -4429,403 +4675,10 @@ Prodotto ottenuto per
 via chimica e per
 sospensione in acqua
 
-Prodotto ottenuto per
-via chimica per dissoluzione in acqua, sotto
-forma stabile a pressione atmosferica
-
 6
 
 Composizione;
 modo di preparazione
-7
-
-Disposizioni particolari
-
-Allegato 1, parte 2
-
-916.171.1
-
-2
-
-1
-
-42
-
-711 Concime NP con
-crotonilidendiurea,
-isobutilidendiurea o
-ureaformaldeide*
-
-710 Concime NP
-*
-
-660 Sospensione di
-concime NPK con
-carbonato di
-magnesio
-
-Denominazione del tipo
-
-N.
-
-Concimi minerali composti
-
-Agricoltura
-
-totale 18 %
-
-5 % P2O5
-
-totale 18 %
-3%N
-
-5 % P2O5
-
-10 % CaCO3
-totale 35 %
-3%N
-
-2 % MgO
-
-4 % K2O
-
-4 % P2O5
-
-3%N
-
-3
-
-Tenori minimi
-(percentuale in
-massa)
-
-Azoto nelle forme
-d’azoto da 1 a 4 e da 6
-a 8 (art. 8)
-Fosfato con solubilità
-da 1 a 3 (art. 9)
-
-Almeno il 25 % dell’azoto deve
-essere presente nelle forme
-d’azoto da 6 a 8. Almeno il 60 %
-del tenore della forma d’azoto 7
-deve risultare solubile in acqua
-calda
-
-Finezza di macinazione secondo
-l’articolo 9
-
-Tenore massimo di biureto:
-N ureico × 0,026.
-Indicazioni relative al tenore e
-altri requisiti all’articolo 9
-
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8)
-Fosfato con solubilità 1
-(art. 9)
-Ossido di potassio
-solubile in acqua
-Ossido di magnesio
-totale
-Carbonato di calcio
-Azoto nelle forme
-d’azoto da 1 a 5 (art. 8)
-Fosfato con solubilità
-da 1 a 8 (art. 9)
-
-5
-
-Valutazione;
-altre prescrizioni
-
-4
-
-Componenti che determinano
-il tipo, forma e solubilità degli
-elementi nutritivi
-
-Prodotto ottenuto per
-via chimica o per
-miscela
-
-Prodotto ottenuto per
-via chimica e per
-miscela
-
-Prodotto ottenuto per
-sospensione in acqua,
-con aggiunta di carbonato di magnesio, sotto
-forma stabile a pressione atmosferica
-
-6
-
-Composizione;
-modo di preparazione
-
-Per la forma d’azoto 7
-devono essere dichiarati il
-tenore di azoto solubile in
-acqua fredda e il tenore di
-azoto solubile in acqua
-calda.
-
-7
-
-Disposizioni particolari
-
-Allegato 1, parte 2
-
-916.171.1
-
-2
-
-1
-
-43
-
-740 Sospensione di
-concime NP
-*
-
-731 Soluzione di concime
-NP con ureaformaldeide
-
-730 Soluzione di concime
-NP
-*
-
-720 Concime NP
-
-Denominazione del tipo
-
-N.
-
-Concimi minerali composti
-
-totale 18 %
-
-5 % P2O5
-
-totale 18 %
-3%N
-
-5 % P2O5
-
-totale 18 %
-5%N
-
-5 % P2O5
-
-totale 18 %
-3%N
-
-5 % P2O5
-
-3%N
-
-3
-
-Tenori minimi
-(percentuale in
-massa)
-
-Ordinanza DFE sul libro dei concimi
-
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8)
-Fosfato con solubilità
-da 1 a 3 (art. 9)
-
-Azoto nelle forme
-d’azoto da 1 a 4 e 7
-(art. 8)
-Fosfato solubile in
-acqua
-
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8)
-Fosfato solubile in
-acqua
-
-Azoto nelle forme
-d’azoto da 1 a 9 (art. 8)
-Fosfato con solubilità
-da 1 a 3 (art. 9)
-
-4
-
-Componenti che determinano
-il tipo, forma e solubilità degli
-elementi nutritivi
-
-Tenore massimo di biureto:
-N ureico × 0,026
-
-Almeno il 60 % del tenore della
-forma d’azoto 7 deve risultare
-solubile in acqua calda
-
-Tenore massimo di biureto:
-N ureico × 0,026
-
-Per le forme d’azoto da 2 a 9, i
-tenori possono essere dichiarati
-soltanto se raggiungono l’1 %
-
-5
-
-Valutazione;
-altre prescrizioni
-
-Prodotto ottenuto per
-via chimica e per
-sospensione in acqua,
-sotto forma stabile a
-pressione atmosferica
-
-Prodotto ottenuto per
-via chimica e per
-dissoluzione in acqua,
-sotto forma stabile a
-pressione atmosferica
-
-Prodotto ottenuto per
-via chimica e per
-dissoluzione in acqua,
-sotto forma stabile a
-pressione atmosferica
-
-Prodotto ottenuto per
-via chimica o per
-miscela
-
-6
-
-Composizione;
-modo di preparazione
-
-Per la forma d’azoto 7
-devono essere dichiarati il
-tenore di azoto solubile in
-acqua fredda e il tenore di
-azoto solubile in acqua
-calda.
-
-7
-
-Disposizioni particolari
-
-Allegato 1, parte 2
-
-916.171.1
-
-2
-
-1
-
-44
-
-752 Concime NK,
-ricoperto
-
-751 Soluzione di concime
-NK con crotonilidendiurea, isobutilidendiurea o ureaformaldeide
-
-750 Concime NK
-*
-
-Denominazione del tipo
-
-N.
-
-Concimi minerali composti
-
-Agricoltura
-
-totale 18 %
-
-5 % K2O
-
-3%N
-
-totale 18 %
-
-5 % K2O
-
-totale 18 %
-5%N
-
-5 % K2O
-
-3%N
-
-3
-
-Tenori minimi
-(percentuale in
-massa)
-
-Azoto nelle forme
-d’azoto da 1 a 5 (art. 8)
-ossido di potassio
-solubile in acqua
-
-Azoto nelle forme
-d’azoto da 1 a 4 e da 6
-a 8 (art. 8)
-Ossido di potassio
-solubile in acqua
-
-Azoto nelle forme
-d’azoto da 1 a 5 (art. 8)
-Ossido di potassio
-solubile in acqua
-
-4
-
-Componenti che determinano
-il tipo, forma e solubilità degli
-elementi nutritivi
-
-Almeno il 60 % del tenore della
-forma d’azoto 7 deve risultare
-solubile in acqua calda
-
-5
-
-Valutazione;
-altre prescrizioni
-
-Prodotto ottenuto per
-via chimica o per
-miscela. Granulazione
-e rivestimento
-dell’azoto con sostanze
-non dannose per la
-salute. La percentuale
-ricoperta non deve
-essere inferiore al
-25 %.
-Prodotto ottenuto per
-via chimica o per
-miscela. Granulazione
-e rivestimento
-dell’azoto con sostanze
-non dannose per la
-salute.
-
-Prodotto ottenuto per
-via chimica e per
-miscela
-
-6
-
-Composizione;
-modo di preparazione
-
-.
-
 7
 
 Disposizioni particolari
@@ -4840,17 +4693,279 @@ Allegato 1, parte 2
 
 45
 
-780 Soluzione di concime
-con ureaformaldeide
+725 Concime NP
+ricoperto o parzialmente ricoperto
 
-770 Soluzione di concime
-NK
+totale 18 %
+3%N
+
+720 Concime NP
+
+totale 18 %
+
+5 % P2O5
+
+totale 18 %
+3%N
+
+5 % P2O5
+
+5 % P2O5
+
+totale 18 %
+3%N
+
+5 % P2O5
+
+3%N
+
+3
+
+Tenori minimi
+(percentuale in
+massa)
+
+711 Concime NP con
+crotonilidendiurea,
+isobutilidendiurea o
+ureaformaldeide*
+
+710 Concime NP
 *
 
-760 Concime NK contenente magnesio
+Denominazione del tipo
 
-755 Soluzione di concime
-NK con crotonilidendiurea, isobutilidendiurea o ureaformaldeide
+N.
+
+Concimi minerali composti
+
+Ordinanza DFE sul libro dei concimi
+
+Azoto nelle forme
+d’azoto da 2 a 5 (art. 8)
+Fosfato con solubilità da
+1 a 3 (art. 9)
+
+Azoto nelle forme
+d’azoto da 1 a 9 (art. 8)
+Fosfato con solubilità da
+1 a 3 (art. 9)
+
+Azoto nelle forme
+d’azoto da 1 a 4 e da 6
+a 8 (art. 8)
+Fosfato con solubilità
+da 1 a 3 (art. 9)
+
+Azoto nelle forme
+d’azoto da 1 a 5 (art. 8)
+Fosfato con solubilità
+da 1 a 8 (art. 9)
+
+4
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Almeno il 25 % dell’azoto deve
+essere presente nelle forme
+d’azoto da 6 a 8. Almeno il 60 %
+del tenore della forma d’azoto 7
+deve risultare solubile in acqua
+calda
+
+Finezza di macinazione secondo
+l’articolo 9
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento dei
+granelli con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % del prodotto
+
+Prodotto ottenuto per
+via chimica o per
+miscela
+
+Prodotto ottenuto per
+via chimica o per
+miscela
+
+Prodotto ottenuto per
+via chimica e per
+miscela
+
+6
+
+Composizione;
+modo di preparazione
+
+Per la forma d’azoto 7
+devono essere dichiarati il
+tenore di azoto solubile in
+acqua fredda e il tenore di
+azoto solubile in acqua
+calda.
+
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 2
+
+916.171.1
+
+2
+
+1
+
+46
+
+731 Soluzione di concime
+NP con ureaformaldeide
+
+730 Soluzione di concime
+NP
+*
+
+726 Concime NP
+con azoto ricoperto o
+parzialmente ricoperto
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali composti
+
+Agricoltura
+
+totale 18 %
+
+5 % P2O5
+
+totale 18 %
+5%N
+
+5 % P2O5
+
+3%N
+
+totale 18 %
+
+5 % P2O5
+
+3%N
+
+3
+
+Tenori minimi
+(percentuale in
+massa)
+
+Azoto nelle forme
+d’azoto da 1 a 4 e 7
+(art. 8)
+Fosfato solubile in
+acqua
+
+Azoto nelle forme
+d’azoto da 1 a 4 (art. 8)
+Fosfato solubile in
+acqua
+
+Azoto nelle forme
+d’azoto da 2 a 5 (art. 8)
+Fosfato con solubilità da
+1 a 3 (art. 9)
+
+4
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Almeno il 60 % del tenore della
+forma d’azoto 7 deve risultare
+solubile in acqua calda
+
+Tenore massimo di biureto:
+N ureico × 0,026
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Prodotto ottenuto per
+via chimica e per
+dissoluzione in acqua,
+sotto forma stabile a
+pressione atmosferica
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento
+dell’azoto con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % dell’azoto
+Prodotto ottenuto per
+via chimica e per
+dissoluzione in acqua,
+sotto forma stabile a
+pressione atmosferica
+
+6
+
+Composizione;
+modo di preparazione
+
+Per la forma d’azoto 7
+devono essere dichiarati il
+tenore di azoto solubile in
+acqua fredda e il tenore di
+azoto solubile in acqua
+calda.
+
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 2
+
+916.171.1
+
+2
+
+1
+
+47
+
+751 Concime NK
+ricoperto o parzialmente ricoperto
+
+750 Concime NK
+*
+
+740 Sospensione di
+concime NP
 *
 
 Denominazione del tipo
@@ -4863,13 +4978,114 @@ totale 18 %
 
 5 % K2O
 
-totale 15 %
-5%N
+totale 18 %
+3%N
 
 5 % K2O
 
-totale 20 %
+totale 18 %
 3%N
+
+5 % P2O5
+
+3%N
+
+3
+
+Tenori minimi
+(percentuale in
+massa)
+
+Ordinanza DFE sul libro dei concimi
+
+Azoto nelle forme
+d’azoto da 2 a 5 (art. 8)
+Ossido di potassio
+solubile in acqua
+
+Azoto nelle forme
+d’azoto da 1 a 5 (art. 8)
+Ossido di potassio
+solubile in acqua
+
+Azoto nelle forme
+d’azoto da 1 a 4 (art. 8)
+Fosfato con solubilità
+da 1 a 3 (art. 9)
+
+4
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Tenore massimo di biureto:
+N ureico × 0,026
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento dei
+granelli con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % del prodotto
+
+Prodotto ottenuto per
+via chimica e per
+miscela
+
+Prodotto ottenuto per
+via chimica e per
+sospensione in acqua,
+sotto forma stabile a
+pressione atmosferica
+
+6
+
+Composizione;
+modo di preparazione
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 2
+
+916.171.1
+
+2
+
+1
+
+48
+
+760 Concime NK contenente magnesio
+
+755 Soluzione di concime
+NK con crotonilidendiurea, isobutilidendiurea o ureaformaldeide
+*
+
+752 Concime NK
+con azoto ricoperto o
+parzialmente ricoperto
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali composti
+
+Agricoltura
+
+totale 20 %
 
 2 % MgO
 
@@ -4882,24 +5098,17 @@ totale18 %
 
 5%N
 
+totale 18 %
+
+5 % K2O
+
+3%N
+
 3
 
 Tenori minimi
 (percentuale in
 massa)
-
-Ordinanza DFE sul libro dei concimi
-
-Azoto nelle forme
-d’azoto da 1 a 4 e 7
-(art. 8)
-Ossido di potassio
-solubile in acqua
-
-Azoto nelle forme
-d’azoto da 1 a 4 (art. 8)
-Ossido di potassio
-solubile in acqua
 
 Azoto nelle forme
 d’azoto da 1 a 9 (art. 8)
@@ -4913,17 +5122,16 @@ d’azoto da 1 a 4 (art. 8),
 ossido di potassio
 solubile in acqua
 
+Azoto nelle forme
+d’azoto da 2 a 5 (art. 8)
+Ossido di potassio
+solubile in acqua
+
 4
 
 Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
-
-Tenore massimo di biureto:
-(N ureico + N dell’ureaformaldeide) × 0,026
-
-Tenore massimo di biureto:
-N ureico × 0,026
 
 Almeno il 60 % del tenore della
 forma d’azoto 7 deve risultare
@@ -4935,19 +5143,20 @@ Valutazione;
 altre prescrizioni
 
 Prodotto ottenuto per
-via chimica e per
-sospensione in acqua
-
-Prodotto ottenuto per
-via chimica e per
-dissoluzione in acqua,
-sotto forma stabile a
-pressione atmosferica
-
-Prodotto ottenuto per
 via chimica o per
 miscela
 
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento
+dell’azoto con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % dell’azoto
 Prodotto ottenuto per
 via chimica
 
@@ -4967,6 +5176,11 @@ il tenore di calcio, valutato
 come CaO, se questo
 raggiunge almeno il 10 %.
 
+Per l’azoto ricoperto
+devono essere dichiarati i
+tenori delle forme d’azoto
+da 2 a 5.
+
 7
 
 Disposizioni particolari
@@ -4979,22 +5193,18 @@ Allegato 1, parte 2
 
 1
 
-46
-
-840 Soluzione di concime
-PK
-*
-
-831 Concime PK con calce
-di convertitore o
-metallurgica
-
-830 Concime PK con
-carbonato di calcio
+49
 
 820 Concime PK
 
 810 Concime PK
+*
+
+780 Soluzione di concime
+con ureaformaldeide
+
+770 Soluzione di concime
+NK
 *
 
 Denominazione del tipo
@@ -5003,13 +5213,127 @@ N.
 
 Concimi minerali composti
 
-Agricoltura
-
 totale 18 %
 
 5 % K2O
 
+totale 18 %
 5 % P2O5
+
+5 % K2O
+
+totale 18 %
+5 % P2O5
+
+5 % K2O
+
+totale 15 %
+5%N
+
+5 % K2O
+
+3%N
+
+3
+
+Tenori minimi
+(percentuale in
+massa)
+
+Ordinanza DFE sul libro dei concimi
+
+Tenore massimo di biureto:
+(N ureico + N dell’ureaformaldeide) × 0,026
+
+Tenore massimo di biureto:
+N ureico × 0,026
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Fosfato con solubilità
+da 1 a 10 (art. 9)
+Ossido di potassio
+solubile in acqua
+
+Fosfato con solubilità da Finezza di macinazione secondo
+1 a 8 (art. 9)
+l’articolo 9
+Ossido di potassio
+solubile in acqua
+
+Azoto nelle forme
+d’azoto da 1 a 4 e 7
+(art. 8)
+Ossido di potassio
+solubile in acqua
+
+Azoto nelle forme
+d’azoto da 1 a 4 (art. 8)
+Ossido di potassio
+solubile in acqua
+
+4
+
+Componenti che determinano
+il tipo, forma e solubilità degli
+elementi nutritivi
+
+Prodotto ottenuto per
+via chimica o per
+miscela
+
+Prodotto ottenuto per
+via chimica o per
+miscela
+
+Prodotto ottenuto per
+via chimica e per
+sospensione in acqua
+
+Prodotto ottenuto per
+via chimica e per
+dissoluzione in acqua,
+sotto forma stabile a
+pressione atmosferica
+
+6
+
+Composizione;
+modo di preparazione
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 2
+
+916.171.1
+
+2
+
+1
+
+50
+
+831 Concime PK con calce
+di convertitore o
+metallurgica
+
+830 Concime PK con
+carbonato di calcio
+
+825 Concime PK,
+ricoperto o parzialmente ricoperto
+
+Denominazione del tipo
+
+N.
+
+Concimi minerali composti
+
+Agricoltura
 
 10 % CaO
 P2O5 e K2O
@@ -5022,32 +5346,19 @@ totale 18 %
 
 10 % K2O
 
-totale 18 %
 10 % P2O5
 
-5 % K2O
+totale 18%
 
-totale 18 %
-5 % P2O5
+5% K2O
 
-5 % K2O
-
-5 % P2O5
+5% P2O5
 
 3
 
 Tenori minimi
 (percentuale in
 massa)
-5
-
-Valutazione;
-altre prescrizioni
-
-Fosfato con solubilità 1
-(art. 9)
-Ossido di potassio
-solubile in acqua
 
 Fosfato con solubilità 8
 (art. 9)
@@ -5060,46 +5371,8 @@ Ossido di potassio
 solubile in acqua
 Ossido di calcio
 
-Fosfato con solubilità
-da 1 a 10 (art. 9)
-Ossido di potassio
-solubile in acqua
-
-Prodotto ottenuto per
-miscela, con aggiunta
-di carbonato di calcio,
-anche di alghe marine
-Prodotto ottenuto per
-miscela, con aggiunta
-di calce di convertitore
-o metallurgica, anche
-aggiunta di calce di
-convertitore con fosfato
-o metallurgica contenente fosfato
-Prodotto ottenuto per
-via chimica e per
-dissoluzione in acqua
-
-Calce valutata come CaO
-
-Prodotto ottenuto per
-via chimica o per
-miscela
-
-Prodotto ottenuto per
-via chimica o per
-miscela
-
-6
-
-Composizione;
-modo di preparazione
-
-Calce valutata come CaCO3
-
-Fosfato con solubilità da Finezza di macinazione secondo
-1 a 8 (art. 9)
-l’articolo 9
+Fosfato con solubilità da
+1 a 10 (art. 9)
 Ossido di potassio
 solubile in acqua
 
@@ -5108,6 +5381,44 @@ solubile in acqua
 Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
+
+Calce valutata come CaO
+
+Calce valutata come CaCO3
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Prodotto ottenuto per
+miscela, con aggiunta
+di calce di convertitore
+o metallurgica, anche
+aggiunta di calce di
+convertitore con fosfato
+o metallurgica contenente fosfato
+
+Prodotto ottenuto per
+via chimica o per
+miscela. Granulazione
+e rivestimento dei
+granelli con sostanze
+non dannose per la
+salute. La percentuale
+ricoperta non deve
+essere inferiore al
+50 %, rispettivamente
+al 25 % del prodotto
+Prodotto ottenuto per
+miscela, con aggiunta
+di carbonato di calcio,
+anche di alghe marine
+
+6
+
+Composizione;
+modo di preparazione
 7
 
 Disposizioni particolari
@@ -5120,7 +5431,7 @@ Allegato 1, parte 2
 
 1
 
-47
+51
 
 851 Sospensione di
 concime PK con
@@ -5129,6 +5440,10 @@ magnesio
 
 850 Sospensione di
 concime PK
+*
+
+840 Soluzione di concime
+PK
 *
 
 Denominazione del tipo
@@ -5141,6 +5456,11 @@ Concimi minerali composti
 totale 18 %
 
 2 % MgO
+
+5 % K2O
+
+totale 18 %
+5 % P2O5
 
 5 % K2O
 
@@ -5172,6 +5492,11 @@ da 1 a 3 (art. 9)
 Ossido di potassio
 solubile in acqua
 
+Fosfato con solubilità 1
+(art. 9)
+Ossido di potassio
+solubile in acqua
+
 4
 
 Componenti che determinano
@@ -5196,6 +5521,10 @@ sospensione in acqua
 Prodotto ottenuto per
 via chimica e per
 sospensione in acqua
+
+Prodotto ottenuto per
+via chimica e per
+dissoluzione in acqua
 
 6
 
@@ -5224,7 +5553,24 @@ Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-48
+52
+
+8
+
+Azoto valutato come azoto
+totale
+
+Se viene aggiunto azoto nelle
+forme di azoto da 6 a 8, esso
+deve costituire almeno ⅓
+dell’azoto totale
+
+5
+
+Valutazione;
+altre prescrizioni
+
+Aggiornato dal n. I dell'O del DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
 
 1.
 Concimi organici e organo-minerali semplici
@@ -5271,19 +5617,6 @@ Esigenze per i singoli tipi di concime
 
 Agricoltura
 
-Azoto valutato come azoto
-totale
-
-Se viene aggiunto azoto nelle
-forme di azoto da 6 a 8, esso
-deve costituire almeno ⅓
-dell’azoto totale
-
-5
-
-Valutazione;
-altre prescrizioni
-
 Peptidi e amminoacidi.
 Idrolisi delle proteine
 animali o vegetali,
@@ -5305,7 +5638,7 @@ Disposizioni particolari
 
 Allegato 1, parte 3
 
-Allegato 1, parte 3
+Allegato 1, parte 38
 
 916.171.1
 
@@ -5335,7 +5668,7 @@ potassico
 organico azotato con
 peptidi e amminoacidi
 
-49
+53
 
 10 % SO
 3%No
@@ -5462,7 +5795,7 @@ Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-50
+54
 
 2.
 Concimi organici e organo-minerali composti
@@ -5563,7 +5896,7 @@ Allegato 1, parte 3
 
 1
 
-51
+55
 
 954 Soluzione di concime
 organo-minerale
@@ -5695,7 +6028,7 @@ nutritivi principali:
 azoto, fosforo o
 potassio
 
-52
+56
 
 10 % SO
 3%N
@@ -5785,7 +6118,7 @@ Allegato 1, parte 3
 
 916.171.1
 
-53
+57
 
 7%N
 9 % P2O5
@@ -5864,7 +6197,11 @@ Allegato 1, parte 3
 
 916.171.1
 
-54
+Aggiornato dal n. I dell'O del DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
+
+9
+
+58
 
 Concimi CE.
 
@@ -5923,11 +6260,11 @@ C18H20O12S2 + n*
 C21H26O6N2
 C6H9O6N
 
-Allegato 1, parte 4
+Allegato 1, parte 49
 
 916.171.1
 
-55
+59
 
 2
 
@@ -5957,48 +6294,47 @@ Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-56
+60
 
 Concimi minerali semplici e composti
 Aggiunta di microelementi ai tipi di concime elencati nelle parti 1 e 2
 1010 La denominazione del
-a) Per colture o
+a. Per colture o
 tipo di concime va
 pascoli
 completata con la
-0,01 %
-B
-dicitura «con microe0,002 % Co
-lementi» o con la
-0,01 %
-Cu
+0,01 % B
+Boro
+dicitura «con micro0,002 % Co
+Cobalto
+elementi» o con la
+0,01 % Cu
+Rame
 preposizione «con»,
-0,5 %
-Fe
+0,5 % Fe
+Ferro
 seguita dai nomi dei
-0,1 %
-Mn
+0,1 % Mn
+Manganese
 microelementi presenti
 0,001 % Mo, o
-odal loro simbolo
-0,01 %
-Zn
+Molibdeno
+o dal loro simbolo
+0,01 % Zn
+Zinco
 chimico secondo
-b) Per uso orticolo o
+b. Per uso orticolo o
 l’ordine stabilito nella
 nebulizzazione sul
 colonna 3
 fogliame
 *
-0,01 %
-B
+0,01 % B
 0,002 % Co
 0,002 % Cu
-0,02 %
-Fe
-0,01 %
-Mn
-0,001 % Mo, o
+0,02 % Fe
+0,01 % Mn
+0,001 % Mo
 0,002 % Zn
 
 2
@@ -6038,7 +6374,7 @@ modo di preparazione
 
 Va indicato il campo d’applicazione
 secondo quanto specificato nella
-colonna 2. I microelementi che
+colonna 3. I microelementi che
 costituiscono gli ingredienti normali
 del concime possono essere dichiarati
 purché siano presenti nelle quantità
@@ -6047,10 +6383,12 @@ tenore va dichiarato come segue:
 a) per gli elementi nutritivi non
 completamente solubili in acqua,
 il tenore totale e, qualora almeno
-la metà del tenore totale sia solubile in acqua, il tenore solubile in
-acqua;
-b) per gli elementi nutritivi completamente solubili in acqua, soltanto
-il tenore solubile in acqua.
+la metà del tenore totale sia
+solubile in acqua, il tenore
+solubile in acqua;
+b) per gli elementi nutritivi completamente solubili in acqua,
+soltanto il tenore solubile in
+acqua.
 
 7
 
@@ -6070,7 +6408,7 @@ Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-57
+61
 
 Concimi organici e organo-minerali
 Aggiunta di microelementi ai tipi di concime elencati nella parte 3
@@ -6139,7 +6477,7 @@ Allegato 1, parte 4
 
 1
 
-58
+62
 
 10 % B
 
@@ -6253,7 +6591,7 @@ Allegato 1, parte 4
 
 1
 
-59
+63
 
 1120 Sale di cobalto
 *
@@ -6387,7 +6725,7 @@ Rame
 1240 Idrossido di rame
 *
 
-60
+64
 
 Rame solubile in acqua
 
@@ -6503,7 +6841,7 @@ Disposizioni particolari
 
 916.171.1
 
-61
+65
 
 3 % Cu
 
@@ -6619,7 +6957,7 @@ Disposizioni particolari
 Tenori minimi
 (percentuale in massa)
 
-62
+66
 
 Manganese solubile in
 acqua
@@ -6748,7 +7086,7 @@ Concime a base di molibdeno
 molibdeno
 *
 
-63
+67
 
 Manganese solubile in
 acqua
@@ -6863,7 +7201,7 @@ Disposizioni particolari
 
 916.171.1
 
-64
+68
 
 1620 Sale di zinco
 *
@@ -6995,7 +7333,7 @@ Disposizioni particolari
 
 916.171.1
 
-65
+69
 
 3 % Zn
 
@@ -7090,64 +7428,50 @@ Componenti che determinano
 il tipo, forma e solubilità degli
 elementi nutritivi
 
-66
+70
 
 8.
 Concime con microelementi ottenuto da miscelazione
 1660 La denominazione del
 Microelementi
-tipo «concime con
-a) esclusivamente in
-microelementi ottenuto
-forma minerale
-da miscelazione»
-0,2 %
-B
+tipo di «miscela di
+a. esclusivamente in
+microelementi» (soluforma minerale
+zione di miscela di
 Boro
-(soluzione di concime
-0,02 %
-Co
+0,2 % B
+microelementi) va
 Cobalto
-con microelementi
-0,5 %
-Cu
+0,02 % Co
+completata con la
 Rame
-ottenuto da miscela2%
+0,5 % Cu
+dicitura «con microFerro
+2%
 Fe
-Ferro
-zione) va completata
-0,5 %
-Mn
+elementi» o con la
 Manganese
-con la dicitura «con
-0,02 %
-Mo
+0,5 % Mn
+preposizione «con»,
 Molibdeno
-microelementi» o con
-0,5 %
-Zn
-Zinco
-la preposizione «con», b) in forma chelata o
+0,02 % Mo, o
 seguita dai nomi dei
-complessa
-microelementi presenti
-0,2 %
-B
+Zinco
+0,5 % Zn
+microelementi presenti b. in forma chelata o
 e dal loro simbolo
-0,02 %
-Co
+complessa
 chimico secondo
-0,1 %
-Cu
+0,2 % B
 l’ordine stabilito nella
-0,3 %
-Fe
+0,02 % Co
 colonna 3
-0,1 %
-Mn
+0,1 % Cu
 *
-0,1 %
-Zn
+0,3 % Fe
+0,1 % Mn
+0,1 % Mo
+0,1 % Zn
 totale minimo: in
 forma solida 5 %, in
 soluzione 2 %
@@ -7185,20 +7509,21 @@ modo di preparazione
 Allegato 1, parte 4
 
 In base alla qualità il tipo di concime
-va designato come «concime con
-microelementi ottenuto da miscelazione» o «soluzione di concime con
-microelementi ottenuto da miscelazione». Il concime deve contenere
-almeno due dei microelementi
-elencati nella colonna 3. Vanno
-indicati i tenori in forma chelata e gli
-agenti chelanti. Il tenore va dichiarato come segue:
+va designato come «miscela di
+microelementi » o «soluzione di
+miscela di microelementi». Il concime deve contenere almeno due dei
+microelementi elencati nella colonna
+3. Vanno indicati i tenori in forma
+chelata e gli agenti chelanti. Il tenore
+va dichiarato come segue:
 a) per gli elementi nutritivi non
 completamente solubili in acqua,
 il tenore totale e, qualora almeno
-la metà del tenore totale sia solubile in acqua, il tenore solubile in
-acqua;
-b) per gli elementi nutritivi completamente solubili in acqua, soltanto
-il tenore solubile in acqua.
+la metà del tenore totale sia
+solubile in acqua, il tenore solubile in acqua;
+b) per gli elementi nutritivi completamente solubili in acqua,
+soltanto il tenore solubile in
+acqua.
 
 7
 
@@ -7221,7 +7546,7 @@ Componenti che determinano il tipo, forma e
 solubilità degli elementi
 nutritivi
 
-67
+71
 
 1.
 Ammendanti minerali
@@ -7312,7 +7637,7 @@ Componenti che determinano il tipo, forma e
 solubilità degli elementi
 nutritivi
 
-68
+72
 
 1712 Carbonato di calcio
 di alghe marine
@@ -7405,7 +7730,7 @@ Agricoltura
 
 1
 
-69
+73
 
 1713 Calce con fosfato
 naturale tenero (carbonato di magnesio con
@@ -7510,7 +7835,7 @@ Componenti che determinano il tipo, forma e
 solubilità degli elementi
 nutritivi
 
-70
+74
 
 1714 Carbonato di calcio con 65 % CaCO3 Carbonato di calcio,
 anidride fosforica
@@ -7609,7 +7934,7 @@ Tenori minimi
 (percentuale in
 massa)
 
-71
+75
 
 1715 Carbonato di calcio con 50 % CaCO3
 fosfato e potassio
@@ -7710,7 +8035,7 @@ Componenti che determinano il tipo, forma e
 solubilità degli elementi
 nutritivi
 
-72
+76
 
 1716 Carbonato di calcio con 65 % CaCO3 Carbonato di calcio,
 2%S
@@ -7809,7 +8134,7 @@ Agricoltura
 
 1
 
-73
+77
 
 1720 Calce viva (calce viva
 granulata) (calce
@@ -7895,7 +8220,7 @@ Allegato 1, parte 5
 
 3
 
-74
+78
 
 1721 Calce viva con zolfo
 60 % CaO
@@ -7990,7 +8315,7 @@ N.
 
 Agricoltura
 
-75
+79
 
 60 % CaO
 
@@ -8099,7 +8424,7 @@ altre prescrizioni
 (calce metallurgica
 granulata)
 
-76
+80
 
 55 % CaO
 
@@ -8208,7 +8533,7 @@ Agricoltura
 
 1
 
-77
+81
 
 1741 Calce metallurgica con
 fosfato naturale tenero
@@ -8287,7 +8612,7 @@ Allegato 1, parte 5
 
 916.171.1
 
-78
+82
 
 1742 Calce metallurgica con
 fosfato e potassio
@@ -8408,7 +8733,7 @@ Agricoltura
 
 1
 
-79
+83
 
 1743 Calce di convertitore
 
@@ -8504,7 +8829,7 @@ Allegato 1, parte 5
 
 916.171.1
 
-80
+84
 
 30 % CaO
 3 % P2O5
@@ -8656,7 +8981,7 @@ Agricoltura
 
 1
 
-81
+85
 
 1750 Calce di escrementi di
 volatili
@@ -8742,7 +9067,7 @@ Allegato 1, parte 5
 
 1752 Calce residuale
 
-82
+86
 
 65 % CaO
 10 % K2O
@@ -8842,7 +9167,7 @@ Agricoltura
 
 1
 
-83
+87
 
 1771 Vermiculite
 
@@ -8926,7 +9251,7 @@ Ammendanti organo-minerali
 1910 Ammendanti organo10 % SO
 minerali
 
-84
+88
 
 Sostanza organica
 
@@ -9030,38 +9355,21 @@ N.
 
 Agricoltura
 
-2
+89
 
-1
+10
 
-85
+5
+
+Valutazione;
+altre prescrizioni
+
+Aggiornato dal n. I dell'O del DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5847).
 
 2020 Fanghi di depurazione
 
-2011 Letame essiccato
-
-2010 Concimi aziendali
-
-Denominazione del tipo
-
-N.
-
 40 % SO
 
-3
-
-Tenori minimi
-(percentuale in
-massa)
-
-Concime aziendale e concime ottenuto dal riciclaggio
-
-Azoto totale
-Fosfato totale
-Potassio totale
-Sostanza organica
-Tenore di sostanza
-secca
 Azoto totale
 Fosfato totale
 Potassio totale
@@ -9071,12 +9379,35 @@ secca
 
 4
 
+2011 Letame essiccato
+
+3
+
 Componenti che determinano il tipo, forma e solubilità
 degli elementi nutritivi
-5
 
-Valutazione;
-altre prescrizioni
+Azoto totale
+Fosfato totale
+Potassio totale
+Sostanza organica
+Tenore di sostanza
+secca
+
+2
+
+1
+
+Tenori minimi
+(percentuale in
+massa)
+
+2010 Concimi aziendali
+
+Denominazione del tipo
+
+N.
+
+Concime aziendale e concime ottenuto dal riciclaggio
 
 Concimi con obbligo di notifica
 Concimi aziendali e concimi ottenuti dal riciclaggio nonché altri prodotti
@@ -9084,7 +9415,27 @@ Esigenze per i singoli tipi di concime
 
 Ordinanza DFE sul libro dei concimi
 
-Allegato 1, parte 6
+Trattati o no, la preparazione o l’impiego dei
+concimi aziendali deve
+garantire che non
+vengano propagati
+organismi indesiderati,
+come organismi patogeni o semi di neofite.
+Essiccazione e,
+all’occasione, condizionamento di letame o
+escrementi animali in
+granulati o cubetti
+
+6
+
+Composizione;
+modo di preparazione
+
+Esigenze ai sensi
+dell’ORRPChim.(RS 814.81)
+
+Va indicata la specie animale
+da cui proviene il letame.
 
 Va indicata la specie animale
 da cui provengono i concimi
@@ -9095,24 +9446,9 @@ modo di preparazione.
 
 Disposizioni particolari
 
-Esigenze ai sensi
-dell’ORRPChim.(RS 814.81)
-
-Essiccazione e,
-Va indicata la specie animale
-all’occasione, condida cui proviene il letame.
-zionamento di letame o
-escrementi animali in
-granulati o cubetti
-
-Trattati o no
-
-6
-
-Composizione;
-modo di preparazione
-
 Allegato 1, parte 6
+
+Allegato 1, parte 610
 
 916.171.1
 
@@ -9120,9 +9456,9 @@ Allegato 1, parte 6
 
 1
 
-86
+90
 
-2070 Additivi per concimi
+2070 Additivo per concimi
 aziendali
 
 2060 Lana e polvere di lana
@@ -9130,7 +9466,7 @@ aziendali
 2040 Digestato, solido o
 liquido
 
-2030 Composta
+2030 Compost
 
 Denominazione del tipo
 
@@ -9181,25 +9517,47 @@ organico
 Valutazione;
 altre prescrizioni
 
-Allegato 1, parte 6
-
-7
-
-Disposizioni particolari
-
 Scarti ricchi di azoto
-Va indicata la provenienza.
 provenienti dalla
-Va dichiarato il tenore di
-lavorazione della lana e azoto organico.
+lavorazione della lana e
 dei relativi materiali
-Additivi per liquame o
-letame.
+Minerali, materiale
+contenente carbonio di
+origine animale,
+vegetale o microbica e
+loro miscele
+
+La fabbricazione o
+l’impiego deve garantire che non vengano
+propagati organismi
+indesiderati, come
+organismi patogeni o
+semi di neofite
+
+La fabbricazione o
+l’impiego deve garantire che non vengano
+propagati organismi
+indesiderati, come
+organismi patogeni o
+semi di neofite.
 
 6
 
 Composizione;
 modo di preparazione
+
+Additivo per liquame e
+letame.
+
+Va indicata la provenienza.
+Va dichiarato il tenore di
+azoto organico.
+
+7
+
+Disposizioni particolari
+
+Allegato 1, parte 6
 
 916.171.1
 
@@ -9207,9 +9565,9 @@ modo di preparazione
 
 1
 
-87
+91
 
-2080 Miscele dei prodotti
+2080 Miscela dei prodotti
 2010, 2011 e
 2030–2070
 
@@ -9240,8 +9598,8 @@ altre prescrizioni
 Composizione;
 modo di preparazione
 
-Vanno indicate le componenti e le disposizioni speciali
-applicabili
+Vanno indicate le componenti e le disposizioni
+speciali applicabili.
 
 7
 
@@ -9311,7 +9669,7 @@ Urea-ammonio solfato
 Soluzione di concime azotato
 Soluzione di nitrato ammonico ed urea
 
-88
+92
 
 0,4
 0,4
@@ -9427,7 +9785,7 @@ Concimi binari
 Concimi ternari
 1,9
 
-89
+93
 
 916.171.1
 
@@ -9504,7 +9862,7 @@ K2O
 b. Scarto negativo rispetto al tenore dichiarato
 complessivamente al massimo
 
-90
+94
 
 0,2
 0,2
@@ -9518,19 +9876,19 @@ Allegato 3
 (art. 17)
 
 Modifica del diritto vigente
-L’ordinanza del DFE del 22 settembre 19976 sull’agricoltura biologica è modificata
+L’ordinanza del DFE del 22 settembre 199711 sull’agricoltura biologica è modificata
 come segue:
 Allegato 2 titolo, periodo introduttivo e numeri 2.2–5
 ...
 
-6
+11
 
 RS 910.181. Le modifiche qui appresso sono inserite nel testo menzionato.
 
-91
+95
 
 916.171.1
 
-92
+96
 
 Agricoltura
