@@ -3,400 +3,244 @@ jurisdiction: "LU"
 number: "539f"
 title: "Habilitationsordnung der Universität Luzern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/52708/de"
+version: "2009-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539f/versions/2320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9903"
-format: "pdf"
+format: "lexwork"
 ---
 
-Habilitationsordnung
-der Universität Luzern
-vom 25. Juni 2003 *
+539f
+
+Habilitationsordnung<br>der Universität Luzern
+
+vom 25.06.2003 (Stand 01.01.2009)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1 ,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
 
 beschliesst:
 
-I. Allgemeines
-§1
+# 1 Allgemeines
 
-Förderung der Habilitation
+###### § 1 Förderung der Habilitation
 
-1 Die Universität Luzern ermöglicht und fördert Habilitationen.
+<sup>1</sup> Die Universität Luzern ermöglicht und fördert Habilitationen.
 
-2 Sie bezweckt damit die Förderung des wissenschaftlichen Nachwuchses im Hinblick auf dessen
+<sup>2</sup> Sie bezweckt damit die Förderung des wissenschaftlichen Nachwuchses im Hinblick auf dessen Qualifikation für Professuren an Fakultäten des In- und Auslands. Besondere Bedeutung hat die Frauenförderung.
 
-Qualifikation für Professuren an Fakultäten des In- und Auslands. Besondere Bedeutung hat die
-Frauenförderung.
+<sup>3</sup> Sie ermöglicht und fördert Habilitationen, solange die Habilitation Voraussetzung für die Berufung auf Professuren ist oder die Berufungsfähigkeit wesentlich begünstigt.
 
-3 Sie ermöglicht und fördert Habilitationen, solange die Habilitation Voraussetzung für die Berufung auf
+<sup>4</sup> Als Habilitandinnen und Habilitanden werden Personen gefördert, die bisher hervorragende wissenschaftliche Arbeit in Forschung und Lehre geleistet haben und von denen zu erwarten ist, dass sie dies auch in Zukunft tun werden sowie dass sie das Potenzial haben, um später auf Professuren berufen zu werden.
 
-Professuren ist oder die Berufungsfähigkeit wesentlich begünstigt.
+###### § 2 Habilitationsarten
 
-4 Als Habilitandinnen und Habilitanden werden Personen gefördert, die bisher hervorragende
+<sup>1</sup> Die Habilitation erfolgt grundsätzlich zur Erlangung einer bestimmten Lehrbefugnis (Venia Legendi) und führt zum Titel Privatdozentin oder Privatdozent (PD).
 
-wissenschaftliche Arbeit in Forschung und Lehre geleistet haben und von denen zu erwarten ist, dass sie dies
-auch in Zukunft tun werden sowie dass sie das Potenzial haben, um später auf Professuren berufen zu
-werden.
-§2
+<sup>2</sup> Die Fakultäten können vorsehen, dass sich die Habilitation lediglich auf die entsprechende wissenschaftliche Qualifikation erstreckt; eine solche Habilitation führt zum Titel der habilitierten Doktorin oder des habilitierten Doktors (Dr. habil.). Die nachfolgenden Bestimmungen gelten für diese Habilitationsart sinngemäss.
 
-Habilitationsarten
+# 2 Voraussetzungen und Anforderungen
 
-1 Die Habilitation erfolgt grundsätzlich zur Erlangung einer bestimmten Lehrbefugnis (Venia Legendi) und
+###### § 3 Voraussetzungen im Allgemeinen
 
-führt zum Titel Privatdozentin oder Privatdozent (PD).
+<sup>1</sup> Voraussetzungen für die Zulassung zur Habilitation sind ein mit «magna cum laude» beziehungsweise, wo ein solches Prädikat besteht, mit «insigni cum laude» oder «summa cum laude» erworbenes Doktorat sowie die für Lehre und Forschung wesentlichen didaktischen und wissenschaftlichen Fähigkeiten.
 
-2 Die Fakultäten können vorsehen, dass sich die Habilitation lediglich auf die entsprechende
+<sup>2</sup> Die Fakultäten können vorsehen, dass in begründeten Ausnahmefällen auch Personen zur Habilitation zugelassen werden können, die das Doktorat nicht mit «magna cum laude» beziehungsweise «insigni cum laude» oder «summa cum laude» erworben haben.
 
-wissenschaftliche Qualifikation erstreckt; eine solche Habilitation führt zum Titel der habilitierten Doktorin
-oder des habilitierten Doktors (Dr. habil.). Die nachfolgenden Bestimmungen gelten für diese
-Habilitationsart sinngemäss.
+<sup>3</sup> Sofern die Habilitation im Sinn von § 2 Absatz 1 erfolgen soll, sind auch persönliche Qualitäten, wie namentlich Teamfähigkeit und Sozialkompetenz, Voraussetzung für die Zulassung zur Habilitation.
 
-II. Voraussetzungen und Anforderungen
-§3
+###### § 4 Inhaltliche Voraussetzungen
 
-Voraussetzungen im Allgemeinen
+<sup>1</sup> Die Habilitation setzt voraus:
 
-1 Voraussetzungen für die Zulassung zur Habilitation sind ein mit «magna cum laude» beziehungsweise, wo
+- a. eine Habilitationsschrift; die Fakultäten können vorsehen, dass an die Stelle der Habilitationsschrift eine grössere Zahl von Aufsätzen in anerkannten Fachzeitschriften treten kann;
+- b. nach Möglichkeit Lehrerfahrung im Umfang mindestens einer Lehrveranstaltung sowie die Evaluation einer Lehrveranstaltung oder einer Kursveranstaltung;
+- c. eine Probevorlesung mit Kolloquium.
 
-ein solches Prädikat besteht, mit «insigni cum laude» oder «summa cum laude» erworbenes Doktorat sowie
-die für Lehre und Forschung wesentlichen didaktischen und wissenschaftlichen Fähigkeiten.
+###### § 5 Anforderungen an die schriftliche Habilitationsleistung sowie an die Probevorlesung und das Kolloquium
 
-2 Die Fakultäten können vorsehen, dass in begründeten Ausnahmefällen auch Personen zur Habilitation
+<sup>1</sup> Die Habilitationsschrift beziehungsweise ein wesentlicher Teil der Aufsätze müssen:
 
-zugelassen werden können, die das Doktorat nicht mit «magna cum laude» beziehungsweise «insigni cum
-laude» oder «summa cum laude» erworben haben.
+- a. sich thematisch deutlich von der Dissertation unterscheiden;
+- b. ein Thema oder Themen aus dem Lehrgebiet zum Gegenstand haben, für welches die Lehrbefugnis («Venia Legendi») beantragt wird;
+- c. von der Bewerberin oder vom Bewerber selbständig und in wissenschaftlich einwandfreier Form verfasst sein;
+- d. den Forschungsstand auf dem Gebiet des behandelten Gegenstands erheblich fördern und dem internationalen Vergleich standhalten.
 
-3 Sofern die Habilitation im Sinn von § 2 Absatz 1 erfolgen soll, sind auch persönliche Qualitäten, wie
+<sup>2</sup> Die Probevorlesung soll vor allem Einblick in die didaktischen Fähigkeiten der Bewerberin oder des Bewerbers geben.
 
-namentlich Teamfähigkeit und Sozialkompetenz, Voraussetzung für die Zulassung zur Habilitation.
-§4
+<sup>3</sup> Das Kolloquium ist eine Diskussion über die Thematik der Probevorlesung. Es soll vor allem Einblick in die Fähigkeit zur wissenschaftlichen Argumentation der Bewerberin oder des Bewerbers geben.
 
-Inhaltliche Voraussetzungen
+# 3 Eröffnung des Habilitationsverfahrens
 
-Die Habilitation setzt voraus:
-a. eine Habilitationsschrift; die Fakultäten können vorsehen, dass an die Stelle der Habilitationsschrift eine
-grössere Zahl von Aufsätzen in anerkannten Fachzeitschriften treten kann;
-b. nach Möglichkeit Lehrerfahrung im Umfang mindestens einer Lehrveranstaltung sowie die Evaluation
-einer Lehrveranstaltung oder einer Kursveranstaltung;
-c.
-§5
+###### § 6 Betreuung
 
-eine Probevorlesung mit Kolloquium.
-Anforderungen an die schriftliche Habilitationsleistung sowie an die Probevorlesung und das Kolloquium
+<sup>1</sup> Die Eröffnung des Habilitationsverfahrens setzt die Betreuung durch mindestens eine Professorin oder einen Professor oder durch ein habilitiertes Mitglied der Fakultät oder ein habilitationsberechtigtes Mitglied einer anderen Fakultät voraus.
 
-1 Die Habilitationsschrift beziehungsweise ein wesentlicher Teil der Aufsätze müssen:
+<sup>2</sup> Es ist Sache der Habilitandin oder des Habilitanden, eine Betreuerin oder einen Betreuer zu finden.
 
-a.
+<sup>3</sup> Im Fall der Emeritierung kann ein Fakultätsmitglied die Betreuung noch während dreier Jahre weiterführen.
 
-sich thematisch deutlich von der Dissertation unterscheiden;
+###### § 7 Vorprüfungsverfahren
 
-b. ein Thema oder Themen aus dem Lehrgebiet zum Gegenstand haben, für welches die Lehrbefugnis
-(«Venia Legendi») beantragt wird;
-c. von der Bewerberin oder vom Bewerber selbständig und in wissenschaftlich einwandfreier Form verfasst
-sein;
-d. den Forschungsstand auf dem Gebiet des behandelten Gegenstands erheblich fördern und dem
-internationalen Vergleich standhalten.
+<sup>1</sup> Das Vorprüfungsverfahren wird durch ein Gesuch der habilitationswilligen Person bei der Dekanin oder beim Dekan eingeleitet. Darin sind allfällige Habilitationsverfahren an anderen Fakultäten anzugeben.
 
-2 Die Probevorlesung soll vor allem Einblick in die didaktischen Fähigkeiten der Bewerberin oder des
+<sup>2</sup> Die Dekanin oder der Dekan prüft, ob die allgemeinen Voraussetzungen für die Habilitation (§ 3) erfüllt sind. Vor dem Entscheid holt sie oder er die Stellungnahme der im Gesuch genannten Betreuerin oder des darin genannten Betreuers ein.
 
-Bewerbers geben.
+<sup>3</sup> Erachtet die Dekanin oder der Dekan die allgemeinen Voraussetzungen als erfüllt, unterbreitet sie oder er das Gesuch um Eröffnung des Habilitationsverfahrens der Fakultätsversammlung.
 
-3 Das Kolloquium ist eine Diskussion über die Thematik der Probevorlesung. Es soll vor allem Einblick in
+<sup>4</sup> Mit der Traktandierung lädt die Dekanin oder der Dekan die Gesuchstellerin oder den Gesuchsteller ein, sich der Fakultätsversammlung mit dem Habilitationsprojekt vorzustellen.
 
-die Fähigkeit zur wissenschaftlichen Argumentation der Bewerberin oder des Bewerbers geben.
+<sup>5</sup> In begründeten Ausnahmefällen kann auch eine bereits fortgeschrittene oder gedruckte Schrift vorgestellt werden.
 
-III. Eröffnung des Habilitationsverfahrens
-§6
+###### § 8 Entscheid der Fakultätsversammlung
 
-Betreuung
+<sup>1</sup> Die Fakultätsversammlung heisst das Gesuch um Eröffnung des Habilitationsverfahrens gut, falls sie aufgrund der persönlichen Vorstellung und der Unterlagen zur Überzeugung gelangt, dass der Gesuchsteller oder die Gesuchstellerin das persönliche, didaktische und wissenschaftliche Potenzial für eine erfolgreiche Habilitation hat.
 
-1 Die Eröffnung des Habilitationsverfahrens setzt die Betreuung durch mindestens eine Professorin oder
+<sup>2</sup> Mit der Gutheissung des Zulassungsgesuchs ist das Vorprüfungsverfahren abgeschlossen und das Habilitationsverfahren eröffnet.
 
-einen Professor oder durch ein habilitiertes Mitglied der Fakultät oder ein habilitationsberechtigtes Mitglied
-einer anderen Fakultät voraus.
+# 4 Durchführung des Habilitationsverfahrens
 
-2 Es ist Sache der Habilitandin oder des Habilitanden, eine Betreuerin oder einen Betreuer zu finden.
+###### § 9 Gesuch um Erteilung der Lehrbefugnis
 
-3 Im Fall der Emeritierung kann ein Fakultätsmitglied die Betreuung noch während dreier Jahre weiterführen.
+<sup>1</sup> Die Habilitandin oder der Habilitand stellt bei der Dekanin oder beim Dekan zuhanden der Fakultätsversammlung das Gesuch um Erteilung der Lehrbefugnis.
 
-§7
+<sup>2</sup> Sie oder er bezeichnet das Lehrgebiet, für das die Lehrbefugnis beantragt wird, und legt dem Gesuch die Habilitationsschrift beziehungsweise die Aufsätze bei.
 
-Vorprüfungsverfahren
+<sup>3</sup> Das bezeichnete Lehrgebiet muss innerhalb des Fächerkanons der Fakultät liegen.
 
-1 Das Vorprüfungsverfahren wird durch ein Gesuch der habilitationswilligen Person bei der Dekanin oder
+###### § 10 Begutachtung
 
-beim Dekan eingeleitet. Darin sind allfällige Habilitationsverfahren an anderen Fakultäten anzugeben.
+<sup>1</sup> Die Habilitationsschrift beziehungsweise die Aufsätze werden begutachtet.
 
-2 Die Dekanin oder der Dekan prüft, ob die allgemeinen Voraussetzungen für die Habilitation (§ 3) erfüllt
+<sup>2</sup> Als Gutachterinnen oder Gutachter bestimmt die Fakultätsversammlung auf Antrag der Dekanin oder des Dekans in der Regel das Fakultätsmitglied, das die Habilitation betreut, sowie mindestens eine weitere Professorin oder einen weiteren Professor oder ein weiteres habilitiertes Mitglied, ausserdem in der Regel mindestens ein Mitglied einer anderen Fakultät oder Universität. Im Fall fachübergreifender Thematiken kann auch eine Gutachterin oder ein Gutachter aus einer anderen Fakultät hinzugezogen werden.
 
-sind. Vor dem Entscheid holt sie oder er die Stellungnahme der im Gesuch genannten Betreuerin oder des
-darin genannten Betreuers ein.
+<sup>3</sup> Die Gutachterinnen oder Gutachter erstatten binnen sechs Monaten ihre Gutachten. Diese äussern sich darüber, ob die Habilitationsschrift beziehungsweise die Aufsätze als Habilitationsleistung anzuerkennen sind oder nicht.
 
-3 Erachtet die Dekanin oder der Dekan die allgemeinen Voraussetzungen als erfüllt, unterbreitet sie oder er
+<sup>4</sup> Lauten die Gutachten nicht übereinstimmend auf Anerkennung als Habilitationsleistung, kann die Dekanin oder der Dekan weitere Gutachten einholen.
 
-das Gesuch um Eröffnung des Habilitationsverfahrens der Fakultätsversammlung.
+###### § 11 Entscheid der Fakultätsversammlung
 
-4 Mit der Traktandierung lädt die Dekanin oder der Dekan die Gesuchstellerin oder den Gesuchsteller ein,
+<sup>1</sup> Gestützt auf die Gutachten entscheidet die Fakultätsversammlung über die Fortsetzung, die Sistierung oder die Einstellung des Habilitationsverfahrens.
 
-sich der Fakultätsversammlung mit dem Habilitationsprojekt vorzustellen.
+<sup>2</sup> Im Fall der Fortsetzung des Verfahrens lädt die Dekanin oder der Dekan die Gesuchstellerin oder den Gesuchsteller zur Probevorlesung und zum Kolloquium (§ 5 Abs. 2 und 3) ein. Dabei gibt sie oder er an, ob die Probevorlesung öffentlich oder geschlossen ist.
 
-5 In begründeten Ausnahmefällen kann auch eine bereits fortgeschrittene oder gedruckte Schrift vorgestellt
+<sup>3</sup> Die Probevorlesung ist zum Thema zu halten, das die Fakultätsversammlung aus drei von der Habilitandin oder vom Habilitanden zu nennenden Vorschlägen auswählt. Die Themenvorschläge müssen sich deutlich vom Thema der Habilitationsschrift unterscheiden.
 
-werden.
-§8
+<sup>4</sup> Die Fakultätsversammlung entscheidet nach der Probevorlesung über Annahme, Sistierung oder Ablehnung des Habilitationsgesuchs und bestimmt gegebenenfalls die Lehrbefugnis.
 
-Entscheid der Fakultätsversammlung
+###### § 12 Antrag an den Senat
 
-1 Die Fakultätsversammlung heisst das Gesuch um Eröffnung des Habilitationsverfahrens gut, falls sie
+<sup>1</sup> Entscheidet die Fakultätsversammlung auf Erteilung der Lehrbefugnis, stellt die Dekanin oder der Dekan den entsprechenden Antrag an den Senat.
 
-aufgrund der persönlichen Vorstellung und der Unterlagen zur Überzeugung gelangt, dass der Gesuchsteller
-oder die Gesuchstellerin das persönliche, didaktische und wissenschaftliche Potenzial für eine erfolgreiche
-Habilitation hat.
+# 5 Status der habilitierenden Person
 
-2 Mit der Gutheissung des Zulassungsgesuchs ist das Vorprüfungsverfahren abgeschlossen und das
+###### § 13
 
-Habilitationsverfahren eröffnet.
+<sup>1</sup> Mit der Eröffnung des Habilitationsverfahrens erhält die Gesuchstellerin oder der Gesuchsteller den Status der Habilitandin oder des Habilitanden der Fakultät.
 
-IV. Durchführung des Habilitationsverfahrens
-§9
+<sup>2</sup> Die Fakultät erteilt der Habilitandin oder dem Habilitanden im Hinblick auf die Erfüllung der Voraussetzungen (§ 4 Unterabs. b) nach Möglichkeit mindestens für die Dauer eines Semesters einen Lehrauftrag, ohne dass daraus finanzielle Ansprüche entstehen.
 
-Gesuch um Erteilung der Lehrbefugnis
+<sup>3</sup> Im Fall einer Anstellung an der Fakultät erhält die Habilitandin oder der Habilitand zusätzlich den Status der Oberassistentin oder des Oberassistenten. Die Fakultäten können vorsehen, dass dieser Status auf Antrag auch ohne formelle Anstellung verliehen werden kann, insbesondere in Verbindung mit der Durchführung eines Forschungsprojekts, das durch Drittmittel finanziert wird.
 
-1 Die Habilitandin oder der Habilitand stellt bei der Dekanin oder beim Dekan zuhanden der
+# 6 Status der habilitierten Person
 
-Fakultätsversammlung das Gesuch um Erteilung der Lehrbefugnis.
+###### § 14
 
-2 Sie oder er bezeichnet das Lehrgebiet, für das die Lehrbefugnis beantragt wird, und legt dem Gesuch die
+<sup>1</sup> Die habilitierte Person erhält den Titel der Privatdozentin oder des Privatdozenten (PD) sowie die Lehrbefugnis für das umschriebene Gebiet an der Fakultät. In den Fällen von § 2 Absatz 2 erhält die habilitierte Person stattdessen den Titel der habilitierten Doktorin oder des habilitierten Doktors (Dr. habil.).
 
-Habilitationsschrift beziehungsweise die Aufsätze bei.
+<sup>2</sup> Die Lehrbefugnis verleiht der habilitierten Person den Anspruch auf die Einräumung eines unbezahlten Lehrauftrags von zwei Jahreswochenstunden.
 
-3 Das bezeichnete Lehrgebiet muss innerhalb des Fächerkanons der Fakultät liegen.
+<sup>3</sup> Mit der Lehrbefugnis ist grundsätzlich eine Lehrverpflichtung im Umfang einer Jahreswochenstunde verbunden. Bei Vorliegen triftiger Gründe kann die Dekanin oder der Dekan die habilitierte Person für eine bestimmte Dauer von ihrer Lehrverpflichtung entbinden.
 
-§ 10
+<sup>4</sup> Die Fakultät integriert die habilitierte Person nach Möglichkeit mit bezahlten Lehraufträgen in den ordentlichen Lehrbetrieb.
 
-Begutachtung
+# 7 Entzug der Lehrbefugnis
 
-1 Die Habilitationsschrift beziehungsweise die Aufsätze werden begutachtet.
+###### § 15
 
-2 Als Gutachterinnen oder Gutachter bestimmt die Fakultätsversammlung auf Antrag der Dekanin oder des
+<sup>1</sup> Wird die Habilitation durch Plagiate erschlichen, entzieht die Rektorin oder der Rektor der fehlbaren Person auf Antrag der Fakultät die Lehrbefugnis.
 
-Dekans in der Regel das Fakultätsmitglied, das die Habilitation betreut, sowie mindestens eine weitere
-Professorin oder einen weiteren Professor oder ein weiteres habilitiertes Mitglied, ausserdem in der Regel
-mindestens ein Mitglied einer anderen Fakultät oder Universität. Im Fall fachübergreifender Thematiken
-kann auch eine Gutachterin oder ein Gutachter aus einer anderen Fakultät hinzugezogen werden.
+# 8 Einsichtsrecht und Rechtsschutz
 
-3 Die Gutachterinnen oder Gutachter erstatten binnen sechs Monaten ihre Gutachten. Diese äussern sich
+###### § 16 Einsichtsrecht
 
-darüber, ob die Habilitationsschrift beziehungsweise die Aufsätze als Habilitationsleistung anzuerkennen
-sind oder nicht.
+<sup>1</sup> Die Habilitandin oder der Habilitand kann nach dem Entscheid der Fakultätsversammlung über das Habilitationsgesuch Einsicht in die Gutachten verlangen.
 
-4 Lauten die Gutachten nicht übereinstimmend auf Anerkennung als Habilitationsleistung, kann die Dekanin
+###### § 17 Rechtsschutz
 
-oder der Dekan weitere Gutachten einholen.
-§ 11
+<sup>1</sup> Gegen Verfügungen nach dieser Ordnung kann nach den Bestimmungen des Universitätsgesetzes[^2] und des Gesetzes über die Verwaltungsrechtspflege[^3] Beschwerde geführt werden.
 
-Entscheid der Fakultätsversammlung
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage. \*
 
-1 Gestützt auf die Gutachten entscheidet die Fakultätsversammlung über die Fortsetzung, die Sistierung oder
+# 9 Umhabilitation \*
 
-die Einstellung des Habilitationsverfahrens.
+###### § 17a \* Allgemeines
 
-2 Im Fall der Fortsetzung des Verfahrens lädt die Dekanin oder der Dekan die Gesuchstellerin oder den
+<sup>1</sup> Die Fakultäten können Umhabilitationen in einem vereinfachten Verfahren vornehmen.
 
-Gesuchsteller zur Probevorlesung und zum Kolloquium (§ 5 Abs. 2 und 3) ein. Dabei gibt sie oder er an, ob
-die Probevorlesung öffentlich oder geschlossen ist.
+<sup>2</sup> Voraussetzungen für eine Umhabilitation sind, dass
 
-3 Die Probevorlesung ist zum Thema zu halten, das die Fakultätsversammlung aus drei von der Habilitandin
+- a. sich die Bewerberin oder der Bewerber an einer anderen Universität in einem gleichwertigen Verfahren für dasselbe Fach oder dieselben Fächer habilitiert hat,
+- b. die Bewerberin oder der Bewerber im Falle einer erfolgreichen Umhabilitation die Bereitschaft erklärt, auf ihre oder seine bisherige Venia legendi und Privatdozentur zu verzichten und
+- c. ein Bedarf nach Erweiterung des Lehrangebots in dem Fach oder den Fächern, für das oder die eine Umhabilitation angestrebt wird, besteht.
 
-oder vom Habilitanden zu nennenden Vorschlägen auswählt. Die Themenvorschläge müssen sich deutlich
-vom Thema der Habilitationsschrift unterscheiden.
+<sup>3</sup> Die §§ 14 bis 18 gelten sinngemäss.
 
-4 Die Fakultätsversammlung entscheidet nach der Probevorlesung über Annahme, Sistierung oder Ablehnung
+###### § 17b \* Vereinfachtes Verfahren
 
-des Habilitationsgesuchs und bestimmt gegebenenfalls die Lehrbefugnis.
-§ 12
+<sup>1</sup> Die Bewerberin oder der Bewerber stellt bei der Dekanin oder beim Dekan zuhanden der Fakultätsversammlung ein Gesuch im Sinn von § 9.
 
-Antrag an den Senat
+<sup>2</sup> Als Gutachterin oder Gutachter bestimmt die Fakultätsversammlung auf Antrag der Dekanin oder des Dekans zwei habilitierte Fakultätsmitglieder.
 
-Entscheidet die Fakultätsversammlung auf Erteilung der Lehrbefugnis, stellt die Dekanin oder der Dekan den
-entsprechenden Antrag an den Senat.
+<sup>3</sup> Die Begutachtung beschränkt sich auf die Überprüfung der Gleichwertigkeit des auswärtigen Habilitationsverfahrens.
 
-V. Status der habilitierenden Person
-§ 13
-1 Mit der Eröffnung des Habilitationsverfahrens erhält die Gesuchstellerin oder der Gesuchsteller den Status
+<sup>4</sup> Falls sie die Gleichwertigkeit verneinen, beantragen die Begutachtenden kompensatorische Leistungen.
 
-der Habilitandin oder des Habilitanden der Fakultät.
+<sup>5</sup> Im Übrigen richtet sich das vereinfachte Verfahren nach den §§ 11 und 12. Allfällige kompensatorische Leistungen sind vor der Probevorlesung zu erbringen.
 
-2 Die Fakultät erteilt der Habilitandin oder dem Habilitanden im Hinblick auf die Erfüllung der
+# 10 Schlussbestimmungen
 
-Voraussetzungen (§ 4 Unterabs. b) nach Möglichkeit mindestens für die Dauer eines Semesters einen
-Lehrauftrag, ohne dass daraus finanzielle Ansprüche entstehen.
+###### § 18 Konkretisierung durch die Fakultäten
 
-3 Im Fall einer Anstellung an der Fakultät erhält die Habilitandin oder der Habilitand zusätzlich den Status
+<sup>1</sup> Die Fakultäten können diese Habilitationsordnung durch eine Wegleitung weiter konkretisieren.
 
-der Oberassistentin oder des Oberassistenten. Die Fakultäten können vorsehen, dass dieser Status auf Antrag
-auch ohne formelle Anstellung verliehen werden kann, insbesondere in Verbindung mit der Durchführung
-eines Forschungsprojekts, das durch Drittmittel finanziert wird.
+###### § 19 Übergangsbestimmung
 
-VI. Status der habilitierten Person
-§ 14
-1 Die habilitierte Person erhält den Titel der Privatdozentin oder des Privatdozenten (PD) sowie die
+<sup>1</sup> Für habilitierende Personen, die im Zeitpunkt des Inkrafttretens dieser Ordnung seit weniger als zwei Jahren unter der Betreuung eines habilitierten Fakultätsmitglieds stehen, wird das Vorprüfungsverfahren nach den §§ 7 und 8 nachgeholt, sofern nicht schon ein äquivalentes Verfahren durchgeführt worden ist.
 
-Lehrbefugnis für das umschriebene Gebiet an der Fakultät. In den Fällen von § 2 Absatz 2 erhält die
-habilitierte Person stattdessen den Titel der habilitierten Doktorin oder des habilitierten Doktors (Dr. habil.).
+###### § 20 Aufhebung bisherigen Rechts
 
-2 Die Lehrbefugnis verleiht der habilitierten Person den Anspruch auf die Einräumung eines unbezahlten
+<sup>1</sup> Die Habilitationsordnung der Theologischen Fakultät vom 21. Februar 1984[^4] wird aufgehoben.
 
-Lehrauftrags von zwei Jahreswochenstunden.
+###### § 21 Inkrafttreten
 
-3 Mit der Lehrbefugnis ist grundsätzlich eine Lehrverpflichtung im Umfang einer Jahreswochenstunde
+<sup>1</sup> Die Ordnung tritt am 1. Oktober 2003 in Kraft. Sie ist zu veröffentlichen.
 
-verbunden. Bei Vorliegen triftiger Gründe kann die Dekanin oder der Dekan die habilitierte Person für eine
-bestimmte Dauer von ihrer Lehrverpflichtung entbinden.
+G 2003 245
 
-4 Die Fakultät integriert die habilitierte Person nach Möglichkeit mit bezahlten Lehraufträgen in den
+# Änderungstabelle - nach Paragraf
 
-ordentlichen Lehrbetrieb.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 25.06.2003 | 01.10.2003 | Erstfassung | G 2003 245 |
+| § 17 Abs. 2 | 29.04.2009 | 01.01.2009 | geändert | G 2009 154 |
+| Titel 9 | 05.12.2007 | 01.01.2008 | eingefügt | G 2007 639 |
+| § 17a | 05.12.2007 | 01.01.2008 | eingefügt | G 2007 639 |
+| § 17b | 05.12.2007 | 01.01.2008 | eingefügt | G 2007 639 |
 
-VII. Entzug der Lehrbefugnis
-§ 15
-Wird die Habilitation durch Plagiate erschlichen, entzieht die Rektorin oder der Rektor der fehlbaren Person
-auf Antrag der Fakultät die Lehrbefugnis.
+# Änderungstabelle - nach Beschlussdatum
 
-VIII. Einsichtsrecht und Rechtsschutz
-§ 16
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 25.06.2003 | 01.10.2003 | Erlass | Erstfassung | G 2003 245 |
+| 05.12.2007 | 01.01.2008 | Titel 9 | eingefügt | G 2007 639 |
+| 05.12.2007 | 01.01.2008 | § 17a | eingefügt | G 2007 639 |
+| 05.12.2007 | 01.01.2008 | § 17b | eingefügt | G 2007 639 |
+| 29.04.2009 | 01.01.2009 | § 17 Abs. 2 | geändert | G 2009 154 |
 
-Einsichtsrecht
-
-Die Habilitandin oder der Habilitand kann nach dem Entscheid der Fakultätsversammlung über das
-Habilitationsgesuch Einsicht in die Gutachten verlangen.
-§ 17
-
-Rechtsschutz
-
-1 Gegen Verfügungen nach dieser Ordnung kann nach den Bestimmungen des Universitätsgesetzes 2 und des
-
-Gesetzes über die Verwaltungsrechtspflege 3 Beschwerde geführt werden.
-
-2 Die Beschwerdefrist beträgt 20 Tage.
-
-IX. Umhabilitation 4
-§ 17a 5
-
-Allgemeines
-
-1 Die Fakultäten können Umhabilitationen in einem vereinfachten Verfahren vornehmen.
-
-2 Voraussetzungen für eine Umhabilitation sind, dass
-
-a. sich die Bewerberin oder der Bewerber an einer anderen Universität in einem gleichwertigen Verfahren
-für dasselbe Fach oder dieselben Fächer habilitiert hat,
-b. die Bewerberin oder der Bewerber im Falle einer erfolgreichen Umhabilitation die Bereitschaft erklärt,
-auf ihre oder seine bisherige Venia legendi und Privatdozentur zu verzichten und
-c. ein Bedarf nach Erweiterung des Lehrangebots in dem Fach oder den Fächern, für das oder die eine
-Umhabilitation angestrebt wird, besteht.
-
-3 Die §§ 14 bis 18 gelten sinngemäss.
-
-§ 17b 6
-
-Vereinfachtes Verfahren
-
-1 Die Bewerberin oder der Bewerber stellt bei der Dekanin oder beim Dekan zuhanden der
-
-Fakultätsversammlung ein Gesuch im Sinn von § 9.
-
-2 Als Gutachterin oder Gutachter bestimmt die Fakultätsversammlung auf Antrag der Dekanin oder des
-
-Dekans zwei habilitierte Fakultätsmitglieder.
-
-3 Die Begutachtung beschränkt sich auf die Überprüfung der Gleichwertigkeit des auswärtigen
-
-Habilitationsverfahrens.
-
-4 Falls sie die Gleichwertigkeit verneinen, beantragen die Begutachtenden kompensatorische Leistungen.
-
-5 Im Übrigen richtet sich das vereinfachte Verfahren nach den §§ 11 und 12. Allfällige kompensatorische
-
-Leistungen sind vor der Probevorlesung zu erbringen.
-
-X. Schlussbestimmungen
-§ 18
-
-Konkretisierung durch die Fakultäten
-
-Die Fakultäten können diese Habilitationsordnung durch eine Wegleitung weiter konkretisieren.
-§ 19
-
-Übergangsbestimmung
-
-Für habilitierende Personen, die im Zeitpunkt des Inkrafttretens dieser Ordnung seit weniger als zwei Jahren
-unter der Betreuung eines habilitierten Fakultätsmitglieds stehen, wird das Vorprüfungsverfahren nach den
-§§ 7 und 8 nachgeholt, sofern nicht schon ein äquivalentes Verfahren durchgeführt worden ist.
-§ 20
-
-Aufhebung bisherigen Rechts
-
-Die Habilitationsordnung der Theologischen Fakultät vom 21. Februar 1984 7 wird aufgehoben.
-§ 21
-
-Inkrafttreten
-
-Die Ordnung tritt am 1. Oktober 2003 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 25. Juni 2003
-
-Im Namen des Universitätsrates
-Der Präsident: Dr. Ulrich Fässler
-
-Der Rektor: Prof. Dr. Markus Ries
-
-* G 2003 245
-1 SRL Nr. 539
-2 SRL Nr. 539
-3 SRL Nr. 40
-4 Eingefügt durch Änderung vom 5. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 639).
-5 Eingefügt durch Änderung vom 5. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 639).
-6 Eingefügt durch Änderung vom 5. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 639).
-7 Dieser Erlass wurde weder im Luzerner Kantonsblatt noch in der Gesetzessammlung des Kantons Luzern publiziert.
-
-Tabelle der Änderungen der Habilitationsordnung der Universität Luzern vom 25. Juni 2003 (G
-2003 245)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-5. 12. 07
-
-—
-
-G 2007 639
-
-Titel vor § 17, §§ 17a, 17b
-
-eingefügt
-
-1
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 539
+[^3]: SRL Nr. 40
+[^4]: Dieser Erlass wurde weder im Luzerner Kantonsblatt noch in der Gesetzessammlung des Kantons Luzern publiziert.
