@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/746"
 title: "Verordnung vom 17. November 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV)"
 short: "PublV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20060101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Bundesblatt
 170.512.1
 
 (Publikationsverordnung, PublV)
-vom 17. November 2004 (Stand am 13. Dezember 2005)
+vom 17. November 2004 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Publikationsgesetz vom 18. Juni 20041 (PublG),
@@ -321,11 +321,9 @@ Art. 14
 
 Nachführung
 
-1 Die
+1 Die gedruckte Fassung der SR sowie der elektronische Datenträger (Art. 29 Abs. 2)
 
-gedruckte Fassung der SR sowie der elektronische Datenträger (Art. 29
-Abs. 2) werden bis zu viermal jährlich nachgeführt.
-
+werden bis zu viermal jährlich nachgeführt.
 2 Die Online-Fassung der SR wird laufend nachgeführt.
 
 Art. 15
@@ -368,6 +366,12 @@ wurden.
 auf Grund von Organisationsentscheiden des Bundesrates, der Departemente und der
 Ämter nach Artikel 8 Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19975, so passt die Bundeskanzlei die Bezeichnungen in der SR
 formlos an. Die Departemente melden neue Bezeichnungen der Bundeskanzlei.
+Art. 16a6
+
+Veröffentlichungen in englischer Sprache
+
+Texte der SR des Landesrechts von besonderer Tragweite oder internationalem
+Interesse werden in englischer Sprache online an zentraler Stelle veröffentlicht.
 
 3. Kapitel: Bundesblatt
 1. Abschnitt: Inhalte
@@ -389,6 +393,12 @@ Mitteilungen
 Beschlüsse, Weisungen und Mitteilungen nach Artikel 13 Absatz 2 PublG werden
 veröffentlicht, wenn sie erhebliche Aussenwirkungen entfalten oder von erheblicher
 allgemeiner Bedeutung sind. Dies gilt namentlich für:
+
+5
+6
+
+6
+
 a.
 
 in Erlassform gekleidete Weisungen des Bundesrates;
@@ -401,24 +411,21 @@ strategische Ziele für Stellen nach Artikel 2 Buchstabe e PublG;
 c.
 
 wichtige Verwaltungsvereinbarungen.
+SR 172.010
+Eingefügt durch Anhang Ziff. 1 der Organisationsverordnung für die Bundeskanzlei vom
+29. Okt. 2008, in Kraft seit 1. Jan. 2009 (SR 172.210.10).
+
+Publikationsverordnung
 
 Art. 19
+
+170.512.1
 
 Im Bundesblatt nicht veröffentlichte Botschaften
 
 Die Botschaften zum Voranschlag und zu dessen Nachträgen sowie die Botschaft
 zur Staatsrechnung der Schweizerischen Eidgenossenschaft werden nach Artikel 13
 Absatz 3 PublG nur mit Titel und Bezugsquelle im Bundesblatt veröffentlicht.
-
-5
-
-6
-
-SR 172.010
-
-Publikationsverordnung
-
-170.512.1
 
 2. Abschnitt: Hinweise
 Art. 20
@@ -470,6 +477,13 @@ veröffentlichten Rechtstexte in chronologischer Anordnung.
 2 Die Daten werden periodisch bereinigt und in Form einer allgemein zugänglichen
 
 Datenbank elektronisch herausgegeben.
+
+7
+
+170.512.1
+
+Amtliche Veröffentlichungen
+
 3 Bei nachgewiesenem Bedarf wird das Register auch in gedruckter Form erstellt.
 
 Artikel 39 Absatz 2 gilt sinngemäss.
@@ -478,13 +492,7 @@ Art. 24
 Inhaltsverzeichnis Bundesblatt
 
 Die Bundeskanzlei veröffentlicht periodisch ein Inhaltsverzeichnis zum Bundesblatt.
-
-7
-
-170.512.1
 Art. 25
-
-Amtliche Veröffentlichungen
 
 Register sektorielle Abkommen Schweiz–EG
 
@@ -516,9 +524,8 @@ Art. 28
 Zuständigkeit der Bundeskanzlei
 für Ausnahmen von der Veröffentlichung in den Amtssprachen
 
-Über das Vorliegen der Voraussetzungen nach Artikel 14 Absatz 2 PublG bei
-Texten, die nicht vom Bundesrat behandelt werden, entscheidet die Bundeskanzlei
-im Einvernehmen mit dem sachlich zuständigen Departement.
+Über das Vorliegen der Voraussetzungen nach Artikel 14 Absatz 2 PublG bei Texten, die nicht vom Bundesrat behandelt werden, entscheidet die Bundeskanzlei im
+Einvernehmen mit dem sachlich zuständigen Departement.
 
 2. Abschnitt: Formen der elektronischen Veröffentlichung
 Art. 29
@@ -534,6 +541,10 @@ herausgegeben werden.
 Publikationsverordnung
 
 170.512.1
+
+3 In der elektronischen Fassung der SR kann der Stand des Rechts zu einem beliebi-
+
+gen Datum eingesehen werden.7
 
 3. Abschnitt:
 Massnahmen zur Sicherstellung der rechtzeitigen Veröffentlichung
@@ -557,7 +568,7 @@ in der Originalsprache sowie in elektronischer Form in den erforderlichen Amtssp
 
 4 Ist die rechtzeitige Veröffentlichung von Botschaften und Berichten nach Arti-
 
-kel 149 des Parlamentsgesetzes vom 13. Dezember 20026 nicht möglich, so ist die
+kel 149 des Parlamentsgesetzes vom 13. Dezember 20028 nicht möglich, so ist die
 sachlich zuständige Stelle für die Zustellung dieser Texte an die Parlamentsdienste
 verantwortlich.
 Art. 31
@@ -567,11 +578,14 @@ Texte des Landesrechts
 1 Zur Sicherstellung der rechtzeitigen Veröffentlichung von Erlassen, Botschaften
 
 und Berichten müssen vorliegen:
+
+7
+8
+9
+
 a.
 
-Erlassentwürfe, zu denen eine Vernehmlassung durchgeführt oder eine
-Botschaft ausgearbeitet wird, im Zeitpunkt der Ämterkonsultation (Art. 4
-Regierungs- und Verwaltungsorganisationsverordnung vom 25. Nov. 19987,
+Erlassentwürfe, zu denen eine Vernehmlassung durchgeführt oder eine Botschaft ausgearbeitet wird, im Zeitpunkt der Ämterkonsultation (Art. 4 Regierungs- und Verwaltungsorganisationsverordnung vom 25. Nov. 19989,
 RVOV) in deutscher und französischer Sprache;
 
 b.
@@ -584,22 +598,21 @@ c.
 die italienische Fassung der Texte am Tag der Beschlussfassung durch den
 Bundesrat.
 
-2 Zur Sicherstellung der rechtzeitigen Veröffentlichung von Texten nach Artikel 2
-
-Buchstabe e PublG müssen diese drei Wochen vor ihrem Inkrafttreten in den Amtssprachen vorliegen.
-
-6
-7
-
+Eingefügt durch Anhang Ziff. 1 der Organisationsverordnung für die Bundeskanzlei vom
+29. Okt. 2008, in Kraft seit 1. Jan. 2009 (SR 172.210.10).
 SR 171.10
 SR 172.010.1
 
 9
 
 170.512.1
-Art. 32
 
 Amtliche Veröffentlichungen
+
+2 Zur Sicherstellung der rechtzeitigen Veröffentlichung von Texten nach Artikel 2
+
+Buchstabe e PublG müssen diese drei Wochen vor ihrem Inkrafttreten in den Amtssprachen vorliegen.
+Art. 32
 
 Völkerrechtliche Verträge und Beschlüsse des internationalen Rechts
 
@@ -613,7 +626,7 @@ chen vorliegen:
 a.
 
 Texte von völkerrechtlichen Verträgen und Beschlüssen des internationalen
-Rechts, die in der selbstständigen Abschlusskompetenz des Bundesrates liegen oder die vorläufig angewendet werden sollen, im Zeitpunkt der Eröffnung des Mitberichtsverfahrens (Art. 5 RVOV8) zur Genehmigung des Vertrages oder des Beschlusses;
+Rechts, die in der selbstständigen Abschlusskompetenz des Bundesrates liegen oder die vorläufig angewendet werden sollen, im Zeitpunkt der Eröffnung des Mitberichtsverfahrens (Art. 5 RVOV10) zur Genehmigung des Vertrages oder des Beschlusses;
 
 b.
 
@@ -647,11 +660,8 @@ schiedung in der AS veröffentlicht.
 
 werden nach dem Beschluss über ihre vorläufige Anwendbarkeit so bald als möglich
 in der AS veröffentlicht.
-7 Ein einfacher Bundesbeschluss wird zur gleichen Zeit im Bundesblatt veröffent-
 
-licht wie der seine Rechtsgrundlage bildende Erlass in der AS.
-
-8
+10
 
 10
 
@@ -660,6 +670,10 @@ SR 172.010.1
 Publikationsverordnung
 
 170.512.1
+
+7 Ein einfacher Bundesbeschluss wird zur gleichen Zeit im Bundesblatt veröffent-
+
+licht wie der seine Rechtsgrundlage bildende Erlass in der AS.
 
 5. Abschnitt:
 Staatliche Grundversorgung und Verwertung durch Dritte
@@ -685,7 +699,7 @@ Bezug von Daten zu Verwertungszwecken
 Texte (Daten) verwerten will, kann sich diese Daten in elektronisch aufbereiteter
 und strukturierter Form von der Bundeskanzlei gegen Gebühr liefern lassen. Die
 Gebührenerhebung richtet sich nach der Gebührenverordnung Publikationen vom
-23. November 20059.10 Auf eine Aufbereitung der Daten für besondere Bedürfnisse
+23. November 200511.12 Auf eine Aufbereitung der Daten für besondere Bedürfnisse
 besteht kein Anspruch.
 2 Das Herunterladen von Daten zu Verwertungszwecken im Online-Verfahren ist
 
@@ -698,8 +712,8 @@ Auflagen für die Verwertung von Daten
 
 gen:
 
-9
-10
+11
+12
 
 a.
 
@@ -714,11 +728,6 @@ c.
 
 Sie sind mit folgendem Hinweis zu versehen: «Dies ist keine amtliche Veröffentlichung. Massgebend ist allein die Veröffentlichung durch die Bundeskanzlei.»
 
-d.
-
-Angaben, welche die Bundeskanzlei zur Qualität der gelieferten Daten
-macht, sind ebenfalls zu veröffentlichen.
-
 SR 172.041.11
 Fassung des Satzes gemäss Art. 8 Abs. 2 der Gebührenverordnung Publikationen vom
 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 172.041.11).
@@ -726,9 +735,15 @@ Fassung des Satzes gemäss Art. 8 Abs. 2 der Gebührenverordnung Publikationen v
 11
 
 170.512.1
-e.
 
 Amtliche Veröffentlichungen
+
+d.
+
+Angaben, welche die Bundeskanzlei zur Qualität der gelieferten Daten
+macht, sind ebenfalls zu veröffentlichen.
+
+e.
 
 Weder in der Werbung noch auf der Verpackung, dem Datenträger oder dem
 elektronischen Medium darf der Eindruck erweckt werden, es handle sich
@@ -803,7 +818,7 @@ Art. 41
 Gebühren
 
 Für die Abonnementsgebühren der gedruckten Ausgabe von AS, SR und Bundesblatt sowie für den Verkauf von Einzelausgaben gilt die Gebührenverordnung
-EDMZ vom 21. Dezember 199411.
+EDMZ vom 21. Dezember 199413.
 Art. 42
 
 Gratisabgabe
@@ -873,7 +888,7 @@ und stückweise unentgeltlich abgeben.
 
 Absätzen 1–3.
 
-11
+13
 
 [AS 1995 153. AS 2005 5433 Art. 8 Abs. 1 Bst. a]. Siehe heute die Gebührenverordnung
 Publikationen vom 23 Nov. 2005 (SR 172.041.11).
@@ -945,33 +960,36 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 15. Juni 199812 über die amtlichen Veröffentlichungen;
+Verordnung vom 15. Juni 199814 über die amtlichen Veröffentlichungen;
 
 2.
 
-Verordnung vom 8. April 199813 über die elektronische Publikation von
+Verordnung vom 8. April 199815 über die elektronische Publikation von
 Rechtsdaten.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Handelsregisterverordnung vom 7. Juni 193714
+1. Handelsregisterverordnung vom 7. Juni 193716
 Art. 119
-...
+…
 
-2. Verordnung vom 3. Dezember 195415
+2. Verordnung vom 3. Dezember 195417
 über die Gebühren für das Handelsregister
 Art. 15 Abs. 1 Ziff. 6 und 7 sowie Abs. 3
-...
+…
 
-12
-13
 14
 15
+16
+
+17
 
 [AS 1998 1526, 2000 1294]
 [AS 1998 1492]
-SR 221.411. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 53 577, 1970 733, 1971 1839, 1982 558, 1989 2380, 1992 1213, 1996 2243
+Ziff. I 36, 1997 2230, 2004 433 Anhang Ziff. 4 2669 4937 Anhang Ziff. II 1, 2005 4557,
+2006 4705 Ziff. II 22 5787 Anhang 3 Ziff. II 1. AS 2007 5851 Anhang Ziff. I]
 SR 221.411.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 15
