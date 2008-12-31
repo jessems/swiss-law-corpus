@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordinanza del 14 novembre 2007 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080601-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’allevamento di animali
 916.310
 
 (OAlle)
-del 14 novembre 2007 (Stato 1° giugno 2008)
+del 14 novembre 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 144 capoverso 2, 146 e 177 della legge federale del
@@ -58,12 +58,16 @@ risorse zoogenetiche nell’ambito della ricerca agraria.
 
 nizzazioni d’allevamento riconosciute per provvedimenti di salvaguardia della salute
 degli effettivi.2
+4 Non sono versati contributi alle imprese di allevamento private che tengono o
+istituiscono registri per suini da allevamento ibridi.3
 
 RU 2007 6411
 1
 RS 910.1
 2
-Introdotto dal n. II 1 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
+Introdotto dal n. II 1 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
+3
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
 
 1
 
@@ -71,8 +75,9 @@ Introdotto dal n. II 1 dell'O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 
 
 Agricoltura
 
-Sezione 2: Riconoscimento delle organizzazioni di allevamento
-Art. 2
+Sezione 2: Riconoscimento delle organizzazioni di allevamento e delle
+imprese di allevamento private4
+Art. 25
 
 Condizioni
 
@@ -90,13 +95,15 @@ ha personalità giuridica propria e sede in Svizzera;
 
 c.
 
-dispone di statuti giuridicamente validi, in base ai quali ogni allevatore può
-diventare membro dell’organizzazione se soddisfa le condizioni previste
-dagli statuti;
+dispone di statuti giuridicamente validi secondo cui può diventare membro
+dell’organizzazione, alle condizioni previste dagli statuti:
+1. ogni allevatore, se sono previsti membri individuali,
+2. ogni associazione di allevamento o consorzio di allevamento, se sono
+previsti membri collettivi;
 
 d.
 
-ha obiettivi chiari concernenti la selezione di almeno una razza o una popolazione zootecnica, documentati da corrispondenti programmi di allevamento o di conservazione della razza;
+ha obiettivi chiari concernenti la selezione di almeno una razza o una popolazione zootecnica, documentati da un programma di allevamento;
 
 e.
 
@@ -104,30 +111,147 @@ tiene un libro genealogico che soddisfa i requisiti di cui all’articolo 3;
 
 f.
 
-esegue esami funzionali e stime dei valori genetici che soddisfano i requisiti
-di cui agli articoli 4 e 5;
+esegue esami funzionali che soddisfano i requisiti di cui all’articolo 4;
 
 g.
 
-dispone di un effettivo di animali abbastanza importante da garantire la realizzazione di un programma volto al miglioramento o alla conservazione della razza;
+esegue stime dei valori genetici che soddisfano i requisiti di cui all’articolo 5;
 
 h.
 
-offre garanzia di un lavoro razionale a livello di personale, tecnica, organizzazione e finanze nei settori di promozione;
+dispone di un effettivo di animali di una o più razze abbastanza importante
+per realizzare un programma di miglioramento della razza o delle razze o per
+garantire la loro conservazione;
 
 i.
 
-esercita le attività di allevamento di cui all’articolo 1 in maniera neutrale e
-conformemente alle norme internazionali generalmente riconosciute.
+offre garanzia di un lavoro razionale a livello personale, tecnico, organizzativo e finanziario nei settori di promozione;
 
-2 L’UFAG riconosce un’organizzazione o un ente promotore di progetti per la con-
+j.
 
-servazione delle razze svizzere se questi soddisfano i requisiti di cui al capoverso 1
-lettere b, c e h.
+esercita le attività zootecniche di cui all’articolo 1 in maniera neutrale e conformemente alle norme internazionali generalmente riconosciute;
+
+k.
+
+rispetta i principi stabiliti dall’organizzazione che tiene il libro genealogico
+sull’origine della razza.
+
+2 Se l’effettivo di una razza o di una popolazione zootecnica non è sufficiente e
+
+secondo i vigenti principi zootecnici una stima dei valori genetici non è sostenibile
+dal punto di vista scientifico, si può eseguire, invece della stima dei valori genetici,
+una valutazione genetica secondo l’articolo 5a.
+3 Se nei principi del programma di allevamento l’organizzazione di allevamento che
+
+tiene il libro genealogico sull’origine della razza non prescrive per tale razza una
+4
+5
+
+2
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+
+Allevamento di animali
+
+916.310
+
+stima dei valori genetici né una valutazione genetica, non è necessario eseguire una
+stima dei valori genetici né una valutazione genetica.
+4 L’UFAG rifiuta il primo riconoscimento a un’organizzazione di allevamento se per
+
+la razza in questione vi sono già una o più organizzazioni riconosciute e il riconoscimento di un’ulteriore organizzazione rischia di compromettere la conservazione
+di tale razza o il buon funzionamento del programma di allevamento di
+un’organizzazione esistente.
+5 L’UFAG riconosce un’organizzazione per la realizzazione di progetti per la con-
+
+servazione delle razze svizzere se essa soddisfa i requisiti di cui al capoverso 1
+lettere b, c e i.
+6 Le domande di riconoscimento vanno presentate all’UFAG con la documentazione
+
+necessaria.
+7 Il riconoscimento ha una durata di dieci anni.
+8 Qualsiasi cambiamento che abbia un’incidenza sull’adempimento dei requisiti per
+
+il riconoscimento va notificato all’UFAG nell’arco di un mese.
+Art. 2a6
+
+Condizioni relative alle organizzazioni di allevamento e alle imprese
+di allevamento private con registri per suini da allevamento ibridi
+
+1 L’UFAG riconosce un’organizzazione di allevamento o un’impresa di allevamento
+
+privata con registri per suini da allevamento ibridi se questa:
+a.
+
+ha personalità giuridica propria e sede in Svizzera;
+
+b.
+
+dispone di statuti giuridicamente validi;
+
+c.
+
+ha obiettivi chiari concernenti l’allevamento, documentati da un programma
+di allevamento;
+
+d.
+
+tiene o istituisce un registro per suini da allevamento ibridi ed è in grado di
+eseguire i controlli richiesti;
+
+e.
+
+esegue esami funzionali che soddisfano i requisiti di cui all’articolo 4;
+
+f.
+
+esegue stime dei valori genetici che soddisfano i requisiti di cui
+all’articolo 5;
+
+g.
+
+dispone di un effettivo di animali abbastanza importante per realizzare un
+programma di miglioramento;
+
+h.
+
+offre garanzia di un lavoro razionale a livello personale, tecnico, organizzativo e finanziario;
+
+i.
+
+esercita le attività zootecniche di cui all’articolo 1 in maniera neutrale e conformemente alle norme internazionali generalmente riconosciute.
+
+2 L’organizzazione
+
+di allevamento deve disporre di statuti giuridicamente validi
+secondo cui può diventare membro dell’organizzazione, alle condizioni previste
+dagli statuti:
+
+6
+
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
+
+3
+
+916.310
+
+Agricoltura
+
+a.
+
+ogni allevatore, se sono previsti membri individuali;
+
+b.
+
+ogni associazione di allevamento o consorzio di allevamento, se sono previsti membri collettivi.
+
 3 Le domande di riconoscimento vanno presentate all’UFAG con la documentazione
 
 necessaria.
-4 Il riconoscimento ha una durata di 10 anni.
+4 Il riconoscimento ha una durata di dieci anni.
 5 Qualsiasi cambiamento che abbia un’incidenza sull’adempimento dei requisiti per
 
 il riconoscimento va notificato all’UFAG nell’arco di un mese.
@@ -139,13 +263,6 @@ Tenuta del libro genealogico
 
 sull’identificazione, sulle prestazioni, sulla qualità e sulla conformazione degli
 animali da allevamento di una razza o di una popolazione zootecnica.
-
-2
-
-Allevamento di animali
-
-916.310
-
 2 Oltre agli animali di razza pura e conformi alla razza, in rubriche o sezioni separate
 
 del libro genealogico possono essere iscritti anche incroci e animali di ascendenza
@@ -203,12 +320,20 @@ Esami funzionali
 1 Gli esami funzionali e l’apprezzamento della conformazione hanno lo scopo di
 
 determinare ed evidenziare le prestazioni, lo stato di salute e la morfologia degli
+
+4
+
+Allevamento di animali
+
+916.310
+
 animali, nella misura in cui questi elementi sono importanti sotto il profilo zootecnico, dell’economia aziendale, della tecnica di tenuta e di foraggiamento.
 2 Gli esami funzionali devono essere eseguiti secondo metodi riconosciuti scientifi-
 
 camente e internazionalmente.
-3 Le organizzazioni di allevamento devono stabilire in un regolamento:
+3 Le organizzazioni di allevamento e le imprese di allevamento private con registri
 
+per suini da allevamento ibridi devono stabilire in un regolamento:7
 a.
 
 il genere e la portata dell’esame funzionale;
@@ -236,11 +361,6 @@ il periodo d’esame o la data dell’esame;
 g.
 
 il metodo scelto per l’esame dei prodotti in caso di programmi di incrocio;
-3
-
-916.310
-
-Agricoltura
 
 h.
 
@@ -257,9 +377,9 @@ Stima dei valori genetici
 1 La stima dei valori genetici degli animali deve essere eseguita secondo metodi
 
 riconosciuti scientificamente e internazionalmente.
-2 Sentite le stazioni di inseminazione dedite alla produzione in Svizzera, le organiz-
+2 Le organizzazioni di allevamento e le imprese di allevamento private con registri
 
-zazioni di allevamento devono stabilire in un regolamento:
+per suini da allevamento ibridi devono stabilire in un regolamento:8
 a.
 
 il genere e la portata della stima dei valori genetici;
@@ -293,6 +413,59 @@ il finanziamento delle stime dei valori genetici.
 regolamenti delle organizzazioni di allevamento di bovini devono garantire
 l’esame di un numero ottimale di torelli nati in Svizzera nonché la competitività sul
 piano internazionale.
+
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+
+5
+
+916.310
+Art. 5a9
+
+Agricoltura
+
+Valutazioni genetiche
+
+1 Le valutazioni genetiche degli animali devono essere sostenibili dal punto di vista
+
+scientifico secondo i vigenti principi zootecnici.
+2 La predisposizione genetica degli animali da allevamento esaminati è espressa
+
+come scarto da una media comparativa.
+3 Le organizzazioni di allevamento devono stabilire in un regolamento:
+
+a.
+
+il genere e la portata della valutazione genetica;
+
+b.
+
+la descrizione della procedura di valutazione genetica;
+
+c.
+
+i dati su cui si basa la valutazione e lo scambio di dati;
+
+d.
+
+le date della valutazione;
+
+e.
+
+i provvedimenti di assicurazione della qualità;
+
+f.
+
+le condizioni di pubblicazione;
+
+g.
+
+il finanziamento della valutazione genetica.
 
 Sezione 3: Contributi per l’allevamento
 Art. 6
@@ -335,21 +508,24 @@ f.
 
 versato per ogni vacca appartenente a un’azienda che tiene il libro genealogico e per
 ogni periodo di lattazione.
-
-4
-
-Allevamento di animali
-
-916.310
-
 4 Nei seguenti casi è versata al massimo la metà del contributo per campione di latte:
 
 a.
 
+9
+
+6
+
 per gli animali non iscritti nel libro genealogico facenti parte di effettivi che
 vi sono iscritti; o
 
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
+
+Allevamento di animali
+
 b.
+
+916.310
 
 se l’esame dell’attitudine lattifera è effettuato senza rilevazione della composizione.
 
@@ -383,6 +559,10 @@ d.
 
 200 franchi per ogni esame dello stallone nell’azienda.
 
+3 Se l’organizzazione di allevamento riconosciuta non esegue una stima dei valori
+
+genetici, per ogni puledro identificato e registrato è versata al massimo la metà del
+contributo di cui al capoverso 2.10
 Art. 8
 
 Contributi per l’allevamento di suini
@@ -420,19 +600,23 @@ franchi.
 2 Il contributo ammonta al massimo a 25 franchi per ogni animale iscritto nel libro
 
 genealogico.
+
+10
+
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
+
+7
+
+916.310
 Art. 10
+
+Agricoltura
 
 Contributi per l’allevamento di caprini e di pecore da latte
 
 1 L’importo annuo massimo destinato all’allevamento di caprini e di pecore da latte
 
 ammonta a 1 800 000 franchi.
-5
-
-916.310
-
-Agricoltura
-
 2 I contributi massimi sono i seguenti:
 
 a.
@@ -502,8 +686,7 @@ Disposizioni comuni
 zazione di allevamento riconosciuta non sono versati. Fanno eccezione i contributi
 alle organizzazioni di allevamento di razze svizzere. Se un’organizzazione o un’impresa fornisce prestazioni di natura zootecnica su incarico di una o più organizzazioni di allevamento riconosciute, la soglia dei 30 000 franchi si applica a ogni singola
 organizzazione di allevamento riconosciuta.
-
-6
+8
 
 Allevamento di animali
 
@@ -513,13 +696,17 @@ Allevamento di animali
 
 sono sufficienti a coprire i contributi massimi previsti, i contributi sono ridotti proporzionalmente dall’UFAG. L’UFAG precisa i criteri per la riduzione dei contributi.
 3 L’UFAG precisa in un’ordinanza le condizioni che danno diritto ai contributi.
+4 In vista dei contributi di cui agli articoli 6–12, le organizzazioni di allevamento
 
-Art. 14
+riconosciute comunicano all’UFAG, entro il 31 ottobre dell’anno che precede quello
+di contribuzione, il numero preventivato di animali iscritti nel libro genealogico e di
+esami funzionali come anche di puledri identificati e registrati.11
+Art. 1412
 
-Domande
+Domanda
 
-Le domande di contributi di cui agli articoli 6–12 devono essere presentate
-all’UFAG entro il 31 ottobre dell’anno che precede quello di contribuzione.
+L’UFAG stabilisce in un’ordinanza le scadenze per la presentazione delle domande
+per i contributi di cui agli articoli 6–12.
 
 Sezione 4: Contributi per la conservazione delle razze svizzere
 Art. 15
@@ -532,23 +719,53 @@ delle Franches Montagnes
 Montagnes, a complemento dell’articolo 16, ammonta a 1 160 000 franchi.
 2 Il contributo ammonta al massimo a 400 franchi per giumenta accompagnata dal
 
-puledro. Se l’importo annuo massimo di 1 160 000 franchi non è sufficiente,
-l’UFAG riduce proporzionalmente il contributo per ogni giumenta accompagnata dal
-puledro.
+puledro. Se l’importo annuo massimo di 1 160 000 franchi non è sufficiente, la
+Federazione svizzera d’allevamento della razza delle Franches Montagnes riduce
+proporzionalmente il contributo per ogni giumenta accompagnata dal puledro.13
 3 Danno diritto ai contributi le giumente identificate e iscritte nel libro genealogico,
 
 accompagnate da un puledro registrato nell’anno di contribuzione che discende da
 uno stallone iscritto nel libro genealogico della razza delle Franches Montagnes.
-Non sono versati contributi se gli animali sono legati.
-4 La data d’identificazione del puledro in occasione della mostra equina è determi-
+Non sono versati contributi se gli animali sono legati.14
+4 La data d’identificazione del puledro è determinante per il diritto ai contributi.15
+5 La
 
-nante per il diritto ai contributi.
-5 Il contributo è versato, su domanda, alla Federazione svizzera d’allevamento della
+Federazione svizzera d’allevamento della razza delle Franches Montagnes
+decide del diritto ai contributi e li versa su domanda dell’allevatore. Per i controlli
+può far capo ai Cantoni o alle organizzazioni designate dai Cantoni; in tal caso il
 
-razza delle Franches Montagnes a favore dell’allevatore avente diritto ai contributi.
-6 Le domande di contributi devono essere presentate all’UFAG entro il 31 ottobre
+11
+12
+13
+14
+15
 
-dell’anno che precede quello di contribuzione.
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo del per. giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+
+9
+
+916.310
+
+Agricoltura
+
+controllo è retto dall’ordinanza del 14 novembre 200716 sul coordinamento dei
+controlli.17
+6 La
+
+Federazione svizzera d’allevamento della razza delle Franches Montagnes
+comunica all’UFAG, entro il 31 ottobre dell’anno che precede quello di contribuzione, il numero preventivato di giumente che danno diritto ai contributi.18
+
+7 L’UFAG stabilisce in un’ordinanza le scadenze per la presentazione delle domande
+
+per i contributi.19
 Art. 16
 
 Contributi per progetti di conservazione delle razze svizzere
@@ -558,20 +775,20 @@ Contributi per progetti di conservazione delle razze svizzere
 annuo massimo destinato alla conservazione delle razze svizzere
 ammonta a 900 000 franchi. A tale importo possono aggiungersi i fondi non utilizzati ai sensi dell’articolo 17.
 
-2 Per razza svizzera si intende una razza che ha la sua origine in Svizzera o il cui
+2 Per razza svizzera si intende una razza:
 
-allevamento è documentato in Svizzera da almeno 50 anni.
-3 Su domanda, le organizzazioni di allevamento riconosciute e altri enti o organizza-
+a.
 
-zioni riconosciuti che realizzano progetti per la conservazione di razze svizzere,
-possono ricevere contributi limitati nel tempo.
+che ha la sua origine in Svizzera; o
 
-7
+b.
 
-916.310
+per la quale è tenuto un libro genealogico in Svizzera almeno dal 1949.20
 
-Agricoltura
+3 Su domanda, le organizzazioni di allevamento riconosciute e le organizzazioni
 
+riconosciute che realizzano progetti per la conservazione di razze svizzere, possono
+ricevere contributi limitati nel tempo.21
 4 In particolare, sono sostenute le seguenti misure di conservazione:
 
 a.
@@ -598,6 +815,29 @@ Sezione 5: Contributi per progetti di ricerca
 Art. 17
 L’importo annuo massimo destinato ai progetti riguardanti risorse zoogenetiche
 nell’ambito della ricerca agraria internazionale ammonta a 100 000 franchi.
+16
+17
+18
+19
+20
+21
+
+10
+
+RS 910.15
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+
+Allevamento di animali
+
+916.310
 
 Capitolo 2: Istituto federale di allevamento equino
 Art. 18
@@ -605,9 +845,6 @@ Art. 18
 2 L’Istituto federale di allevamento equino è al servizio di una selezione mirata delle
 
 razze e completa come segue le misure in favore della tenuta di cavalli nell’agricoltura:
-
-8
-
 a.
 
 seleziona e acquista stalloni pregiati, segnatamente della razza delle Franches Montagnes, o tiene depositi di sperma, mettendoli a disposizione degli
@@ -637,13 +874,9 @@ f.
 mette a disposizione le sue installazioni per l’addestramento, gli esami funzionali e la promozione delle vendite dei cavalli indigeni, segnatamente della
 razza delle Franches Montagnes.
 
-Allevamento di animali
-
-916.310
-
 3 Per le prestazioni che fornisce e le relative spese riscuote tasse stabilite in base
 
-all’ordinanza del 16 giugno 20063 sulle tasse UFAG.
+all’ordinanza del 16 giugno 200622 sulle tasse UFAG.
 
 Capitolo 3:
 Immissione in commercio di animali da allevamento, sperma, ovuli non
@@ -656,7 +889,17 @@ Esigenza del certificato di ascendenza e genealogico
 Gli animali da allevamento delle specie bovina, suina, ovina, caprina ed equina,
 come anche il loro sperma, gli ovuli non fecondati e gli embrioni, devono essere
 accompagnati da un certificato di ascendenza e genealogico al momento dell’immissione in commercio.
+
+22
+
+RS 910.11
+
+11
+
+916.310
 Art. 20
+
+Agricoltura
 
 Certificato di ascendenza e genealogico per gli animali
 da allevamento
@@ -714,9 +957,6 @@ ascendenza: numeri del libro genealogico dei genitori e dei nonni;
 
 m. risultati degli esami funzionali con indicazione dell’organo che ha effettuato
 l’esame, nonché i valori zootecnici dell’animale, dei genitori e dei nonni;
-
-3
-
 n.
 
 nel caso di animali gravidi, data dell’inseminazione o della monta, oltre ai
@@ -725,14 +965,6 @@ dati relativi al padre;
 o.
 
 data del rilascio;
-
-RS 910.11
-
-9
-
-916.310
-
-Agricoltura
 
 p.
 
@@ -746,6 +978,9 @@ di animali da allevamento
 
 Il certificato di ascendenza e genealogico per lo sperma e gli ovuli non fecondati di
 animali da allevamento contiene i seguenti dati:
+
+12
+
 a.
 
 i dati aggiornati, elencati all’articolo 20, relativi ai donatori di sperma e di
@@ -757,7 +992,11 @@ le informazioni sull’identificazione dello sperma e degli ovuli, ed eventualme
 data del prelievo, il nome e l’indirizzo della stazione di inseminazione o del
 centro di trasferimento degli embrioni nonché dell’acquirente.
 
+Allevamento di animali
+
 Art. 22
+
+916.310
 
 Certificato di ascendenza e genealogico per gli embrioni di animali
 da allevamento
@@ -793,12 +1032,6 @@ Art. 24
 Per l’inseminazione artificiale dei bovini può essere immesso in commercio e trapiantato soltanto sperma di tori iscritti nel libro genealogico di un’organizzazione di
 allevamento svizzera o estera.
 
-10
-
-Allevamento di animali
-
-916.310
-
 Sezione 3:
 Importazione di animali da allevamento e di sperma di toro nell’ambito
 dei contingenti doganali
@@ -816,6 +1049,13 @@ Attribuzione di quote del contingente doganale
 
 attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.
 2 Il contingente doganale parziale per animali della specie bovina è messo all’asta.
+
+13
+
+916.310
+
+Agricoltura
+
 3 Le quote del contingente doganale di sperma di toro possono essere attribuite
 
 soltanto a stazioni di inseminazione che producono in Svizzera e che soddisfano le
@@ -867,12 +1107,6 @@ e.
 
 per la creazione di effettivi di razze finora non detenute in Svizzera.
 
-11
-
-916.310
-
-Agricoltura
-
 2I
 
 capretti e gli agnelli accompagnati dalla madre possono essere importati
@@ -891,6 +1125,12 @@ contingentamento, il 30 per cento durante il primo semestre di tale periodo.
 importati all’aliquota di dazio del contingente fino a sei mesi d’età senza essere
 computati nel contingente doganale, se è provato che discendono dalla madre importata.
 
+14
+
+Allevamento di animali
+
+916.310
+
 Capitolo 4: Esportazione di animali da allevamento
 Art. 29
 
@@ -899,7 +1139,10 @@ Contributi all’esportazione
 1 Nel quadro dei crediti autorizzati, fino al 31 dicembre 2009 possono essere versati
 
 contributi all’esportazione di animali d’allevamento di tutte le specie con ascendenza
-attestata come anche di animali da reddito della specie bovina.
+attestata come anche di animali da reddito della specie bovina. Nel quadro dei crediti
+autorizzati, fino al 31 dicembre 2009 possono essere versati contributi
+all’esportazione di animali d’allevamento di tutte le specie con ascendenza attestata
+come anche di animali da reddito della specie bovina.23
 2 Il
 
 Dipartimento federale dell’economia (Dipartimento) fissa periodicamente
@@ -930,23 +1173,27 @@ informato.
 5 Per coprire i loro costi, le organizzazioni di allevamento possono, per ogni animale
 
 esportato, riscuotere tasse; queste necessitano dell’approvazione da parte del Dipartimento.
-
-12
-
-Allevamento di animali
-
-916.310
-
 6 L’UFAG sorveglia l’attività delle organizzazioni di allevamento ed esegue ispe-
 
 zioni per campionatura al confine.
 
+23
+
+Per. introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
+
+15
+
+916.310
+
+Agricoltura
+
 Capitolo 5: Disposizioni finali
-Art. 31
+Art. 3124
 
 Esecuzione
 
-L’UFAG è incaricato dell’esecuzione.
+L’UFAG è incaricato dell’esecuzione, sempre che la presente ordinanza non disponga altrimenti.
 Art. 32
 
 Vigilanza sulle organizzazioni
@@ -959,7 +1206,7 @@ Art. 33
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 19984 concernente l’allevamento di animali è abrogata.
+L’ordinanza del 7 dicembre 199825 concernente l’allevamento di animali è abrogata.
 Art. 34
 
 Disposizione transitoria relativa alle organizzazioni di allevamento
@@ -985,14 +1232,11 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2008.
 2 L’articolo 13 capoverso 1 entra in vigore il 1° gennaio 2009.
 
-4
+24
+25
 
+16
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5871).
 [RU 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 n. III 4861]
-
-13
-
-916.310
-
-14
-
-Agricoltura

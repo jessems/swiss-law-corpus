@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Verordnung vom 14. November 2007 über die Tierzucht (Tierzuchtverordnung, TZV)"
 short: "TZV"
 lang: "de"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080601-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.310
 
 (Tierzuchtverordnung, TZV)
-vom 14. November 2007 (Stand am 1. Juni 2008)
+vom 14. November 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 144 Absatz 2, 146 und 177 des Landwirtschaftsgesetzes
@@ -60,6 +60,9 @@ Bereich der tiergenetischen Ressourcen unterstützt werden.
 
 für Massnahmen zur Gesunderhaltung von Tierbeständen mit Beiträgen unterstützt
 werden.2
+4 Keine Beiträge erhalten private Zuchtunternehmen, die Register für hybride Zucht-
+
+schweine führen oder einrichten.3
 
 AS 2007 6411
 1
@@ -67,6 +70,9 @@ SR 910.1
 2
 Eingefügt durch Ziff. II 1 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
 (AS 2008 2275).
+3
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
 
 1
 
@@ -75,7 +81,8 @@ Eingefügt durch Ziff. II 1 der V vom 14. Mai 2008, in Kraft seit 1. Juni 2008
 Landwirtschaft
 
 2. Abschnitt: Anerkennung von Zuchtorganisationen
-Art. 2
+und privaten Zuchtunternehmen4
+Art. 25
 
 Voraussetzungen
 
@@ -93,14 +100,17 @@ eine eigene Rechtspersönlichkeit besitzt und Sitz in der Schweiz hat;
 
 c.
 
-über rechtsgültige Statuten verfügt, nach denen jede Züchterin und jeder
-Züchter die Mitgliedschaft erlangen kann, sofern sie die statutarischen
-Bedingungen erfüllen;
+über rechtsgültige Statuten verfügt, nach denen, sofern die statutarischen
+Bedingungen erfüllt sind, die Mitgliedschaft erlangen kann:
+1. wenn Einzelmitgliedschaften vorgesehen sind: jede Züchterin und jeder
+Züchter,
+2. wenn Kollektivmitgliedschaften vorgesehen sind: jeder Zuchtverein
+und jede Zuchtgenossenschaft;
 
 d.
 
-eine klare Zielsetzung zur züchterischen Bearbeitung zumindest einer Rasse
-oder einer Zuchtpopulation hat und diese mit einem entsprechend vorgelegten Zucht- oder Rassenerhaltungsprogramm belegt;
+eine klare Zielsetzung zur züchterischen Bearbeitung mindestens einer Rasse
+oder einer Zuchtpopulation hat und dies mit einem Zuchtprogramm belegt;
 
 e.
 
@@ -108,27 +118,145 @@ ein Herdebuch führt, welches die Anforderungen nach Artikel 3 erfüllt;
 
 f.
 
-Leistungsprüfungen und Zuchtwertschätzungen durchführt, welche die
-Anforderungen nach den Artikeln 4 und 5 erfüllen.
+Leistungsprüfungen durchführt, welche die Anforderungen nach Artikel 4
+erfüllen;
 
 g.
+
+Zuchtwertschätzungen durchführt, welche die Anforderungen nach Artikel 5
+erfüllen;
+
+h.
 
 einen ausreichend grossen Tierbestand einer oder mehrerer Rassen aufweist,
 um ein Programm zur Verbesserung der Rasse oder der Rassen durchzuführen oder um die Erhaltung der Rasse oder der Rassen zu gewährleisten;
 
-h.
+i.
 
 in personeller, technischer, organisatorischer und finanzieller Hinsicht
 Gewähr für eine rationelle Tätigkeit in den geförderten Bereichen bietet;
 
+j.
+
+ihre züchterische Tätigkeiten nach Artikel 1 neutral und gemäss den allgemeinen internationalen Regeln ausübt;
+
+k.
+
+die Grundsätze einhält, die von der Organisation aufgestellt werden, die das
+Herdebuch über den Ursprung der Rasse führt.
+
+2 Ist der Bestand einer Rasse oder einer Zuchtpopulation nicht gross genug und ist
+
+eine Zuchtwertschätzung nach geltenden Regeln der Tierzucht wissenschaftlich
+nicht vertretbar, so können anstelle von Zuchtwertschätzungen genetische Bewertungen nach den Anforderungen in Artikel 5a durchgeführt werden.
+
+4
+5
+
+2
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+
+Tierzuchtverordnung
+
+916.310
+
+3 Hat die Zuchtorganisation, welche das Herdebuch über den Ursprung einer Rasse
+
+führt, in den Grundsätzen des Zuchtprogrammes für diese Rasse weder Zuchtwertschätzungen noch genetische Bewertungen vorgeschrieben, so müssen weder Zuchtwertschätzungen noch genetische Bewertungen durchgeführt werden.
+4 Das BLW lehnt die erstmalige Anerkennung einer Zuchtorganisation ab, wenn für
+
+eine Rasse bereits eine oder mehrere Organisationen anerkannt sind und eine Anerkennung die Erhaltung der Rasse oder das Funktionieren des Zuchtprogramms einer
+bestehenden Organisation gefährden würde.
+5 Das BLW anerkennt eine Organisation zur Durchführung von Projekten zur Erhal-
+
+tung von Schweizer Rassen, wenn sie die Voraussetzungen nach Absatz 1 Buchstaben b, c und i erfüllt.
+6 Gesuche
+
+um Anerkennung sind mit allen notwendigen Unterlagen dem BLW
+einzureichen.
+
+7 Die Anerkennung ist auf zehn Jahre befristet.
+8 Änderungen in Bezug auf die Anerkennungsvoraussetzungen müssen dem BLW
+
+innerhalb eines Monats gemeldet werden.
+Art. 2a6
+
+Voraussetzungen für Zuchtorganisationen und
+private Zuchtunternehmen mit Registern für hybride Zuchtschweine
+
+1 Das BLW anerkennt eine Zuchtorganisation und ein privates Zuchtunternehmen
+mit Registern für hybride Zuchtschweine, wenn sie oder es:
+
+6
+
+a.
+
+eine eigene Rechtspersönlichkeit besitzt und Sitz in der Schweiz hat;
+
+b.
+
+über rechtsgültige Statuten verfügt;
+
+c.
+
+eine klare Definition der Zuchtziele hat und diese mit einem Zuchtprogramm
+belegt;
+
+d.
+
+ein Register für hybride Zuchtschweine führt oder einrichtet und in der Lage
+ist, die erforderlichen Kontrollen durchzuführen;
+
+e.
+
+Leistungsprüfungen durchführt, welche die Anforderungen nach Artikel 4
+erfüllen;
+
+f.
+
+Zuchtwertschätzungen durchführt, welche die Anforderungen nach Artikel 5
+erfüllen;
+
+g.
+
+einen ausreichend grossen Tierbestand aufweist, um ein Programm zur Verbesserung durchzuführen;
+
+h.
+
+in personeller, technischer, organisatorischer und finanzieller Hinsicht
+Gewähr für eine rationelle Tätigkeit bietet;
+
 i.
 
-ihre züchterische Tätigkeiten nach Artikel 1 neutral und gemäss den allgemeinen internationalen Regeln ausübt.
+die züchterischen Tätigkeiten nach Artikel 1 neutral und gemäss den allgemeinen internationalen Regeln ausübt.
 
-2 Das BLW anerkennt eine Organisation oder Trägerschaft zur Durchführung von
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
 
-Projekten zur Erhaltung von Schweizer Rassen, wenn sie Absatz 1 Buchstabe b, c
-und h erfüllt.
+3
+
+916.310
+
+Landwirtschaft
+
+2 Die
+
+Zuchtorganisation muss über rechtsgültige Statuten verfügen, nach denen,
+sofern die statutarischen Bedingungen erfüllt sind, die Mitgliedschaft erlangen kann:
+a.
+
+wenn Einzelmitgliedschaften vorgesehen sind: jede Züchterin und jeder
+Züchter;
+
+b.
+
+wenn Kollektivmitgliedschaften vorgesehen sind: jeder Zuchtverein und jede
+Zuchtgenossenschaft.
+
 3 Gesuche
 
 um Anerkennung sind mit allen notwendigen Unterlagen dem BLW
@@ -146,13 +274,6 @@ Herdebuchführung
 
 kation, Leistungs- und Qualitätsmerkmale sowie Körperform der Zuchttiere einer
 Rasse oder Zuchtpopulation einzutragen.
-
-2
-
-Tierzuchtverordnung
-
-916.310
-
 2 Im Herdebuch können neben reinrassigen und rassenkonformen Tieren in getrenn-
 
 ten Abteilungen oder Sektionen auch Kreuzungen sowie Tiere unbekannter
@@ -165,6 +286,9 @@ getrennt werden.
 5 Die Bestimmungen über die Herdebuchführung sind in Reglementen festzulegen
 
 und müssen mindestens umfassen:
+
+4
+
 a.
 
 Definition der Rassenmerkmale;
@@ -198,7 +322,11 @@ h.
 
 Veröffentlichung der züchterisch wichtigen Daten.
 
+Tierzuchtverordnung
+
 Art. 4
+
+916.310
 
 Leistungsprüfungen
 
@@ -209,8 +337,10 @@ züchterisch, betriebswirtschaftlich, haltungs- und fütterungstechnisch von Bed
 2 Die Leistungsprüfungen müssen nach wissenschaftlich und international anerkann-
 
 ten Methoden durchgeführt werden.
-3 Die Zuchtorganisationen haben in Reglementen festzulegen:
+3 Die
 
+Zuchtorganisationen und die privaten Zuchtunternehmen, die Register für
+hybride Zuchtschweine führen, haben in Reglementen festzulegen:7
 a.
 
 die Art und den Umfang der Leistungsprüfung;
@@ -235,12 +365,6 @@ f.
 
 den Prüfzeitraum bzw. den Prüftermin;
 
-3
-
-916.310
-
-Landwirtschaft
-
 g.
 
 das Vorgehen bei der Produktprüfung im Falle von Kreuzungsprogrammen;
@@ -264,8 +388,12 @@ anerkannten Methoden zu erfolgen.
 
 2 Die
 
-Zuchtorganisationen haben nach Anhören der im Inland produzierenden
-Besamungsstationen in Reglementen festzulegen:
+Zuchtorganisationen und die privaten Zuchtunternehmen, die Register für
+hybride Zuchtschweine führen, haben in Reglementen festzulegen:8
+
+7
+8
+
 a.
 
 die Art und den Umfang der Zuchtwertschätzung;
@@ -294,10 +422,60 @@ g.
 
 die Finanzierung der Zuchtwertschätzung.
 
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+
+5
+
+916.310
+
+Landwirtschaft
+
 3 Die Reglemente der Zuchtorganisationen von Rindern sind so auszugestalten, dass
 
 die Prüfung einer optimalen Anzahl von im Inland geborenen Jungstieren sowie die
 internationale Wettbewerbsfähigkeit gewährleistet sind.
+Art. 5a9
+
+Genetische Bewertungen
+
+1 Die genetischen Bewertungen der Tiere müssen nach geltenden Regeln der Tier-
+
+zucht wissenschaftlich vertretbar sein.
+2 Die genetische Veranlagung der geprüften Zuchttiere ist als Abweichung zu einem
+
+Vergleichsdurchschnitt auszudrücken.
+3 Die Zuchtorganisationen haben in Reglementen festzulegen:
+
+a.
+
+die Art und den Umfang der genetischen Bewertung;
+
+b.
+
+die Beschreibung des Verfahrens der genetischen Bewertung;
+
+c.
+
+die Datengrundlage und den Datenaustausch;
+
+d.
+
+die Auswertungstermine;
+
+e.
+
+die Qualitätssicherungsmassnahmen;
+
+f.
+
+die Publikationsbedingungen;
+
+g.
+
+die Finanzierung der genetischen Bewertung.
 
 3. Abschnitt: Beiträge für die Tierzucht
 Art. 6
@@ -313,19 +491,19 @@ a.
 
 Herdebuchtier
 
-10 Franken
+10.00 Franken
 
 b.
 
 Exterieurbeurteilung
 
-8 Franken
+8.00 Franken
 
 c.
 
 Milchprobe nach ICAR-Methode A4
 
-5 Franken
+5.00 Franken
 
 d.
 
@@ -343,19 +521,23 @@ f.
 
 Fleischleistungsprüfung
 
-26 Franken
+26.00 Franken
 
 3 Der Beitrag je Milchprobe im Rahmen der Milchleistungsprüfung wird für jede in
 
 Herdebuchbetrieben stehende Kuh und Laktation ausgerichtet.
+4 Höchstens der halbe Beitrag je Milchprobe wird ausgerichtet:
 
-4
+9
+
+6
+
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
 
 916.310
 
 Tierzuchtverordnung
-
-4 Höchstens der halbe Beitrag je Milchprobe wird ausgerichtet:
 
 a.
 
@@ -404,6 +586,9 @@ Hengstprüfung im Felde
 
 200 Franken
 
+3 Je identifiziertes und registriertes Fohlen wird höchstens die Hälfte des Beitrags
+
+nach Absatz 2 ausgerichtet, wenn die anerkannte Zuchtorganisation keine Zuchtwertschätzung durchführt.10
 Art. 8
 
 Beiträge an die Schweinezucht
@@ -442,7 +627,17 @@ Beiträge an die Schafzucht (ohne Milchschafzucht)
 Franken pro Jahr ausgerichtet.
 2 Der Beitrag beträgt höchstens 25 Franken je Herdebuchtier.
 
+10
+
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+
+7
+
+916.310
 Art. 10
+
+Landwirtschaft
 
 Beiträge an die Ziegen- und Milchschafzucht
 
@@ -450,12 +645,6 @@ Beiträge an die Ziegen- und Milchschafzucht
 
 die Ziegen- und Milchschafzucht werden insgesamt höchstens 1 800 000
 Franken pro Jahr ausgerichtet.
-
-5
-
-916.310
-
-Landwirtschaft
 
 2 Der Beitrag beträgt höchstens je:
 
@@ -535,22 +724,25 @@ Franken für jede einzelne, anerkannte Zuchtorganisation.
 
 Höchstansätze auszurichten, so werden die Beiträge vom BLW entsprechend
 gekürzt. Das BLW präzisiert die Kriterien für die Kürzung.
-3 Das BLW präzisiert in einer Verordnung die Bedingungen für die Beitragsberech-
-
-tigung.
-
-6
+8
 
 Tierzuchtverordnung
 
-Art. 14
-
 916.310
+
+3 Das BLW präzisiert in einer Verordnung die Bedingungen für die Beitragsberech-
+
+tigung.
+4 Die anerkannten Zuchtorganisationen melden dem BLW bis zum 31. Oktober des
+
+dem Beitragsjahr vorangehenden Jahres die geschätzte Anzahl Herdebuchtiere,
+Leistungsprüfungen und identifizierter und registrierter Fohlen für die Beiträge nach
+den Artikeln 6–12.11
+Art. 1412
 
 Gesuchseinreichung
 
-Gesuche um Beiträge nach den Artikeln 6–12 sind dem BLW bis zum 31. Oktober
-des dem Beitragsjahr vorangehenden Jahres einzureichen.
+Das BLW legt die Fristen zur Einreichung der Gesuche um Beiträge nach den Artikeln 6–12 in einer Verordnung fest.
 
 4. Abschnitt: Beiträge für die Erhaltung der Schweizer Rassen
 Art. 15
@@ -562,20 +754,53 @@ Beiträge zur Erhaltung der Freibergerrasse
 1 160 000 Franken pro Jahr ausgerichtet.
 2 Der Beitrag beträgt höchstens 400 Franken je Stute mit Fohlen bei Fuss. Genügt
 
-der Höchstbetrag von 1 160 000 Franken pro Jahr nicht, so wird der Beitrag je Stute
-mit Fohlen bei Fuss vom BLW entsprechend gekürzt.
+der Höchstbeitrag von 1 160 000 Franken pro Jahr nicht, so wird der Beitrag je Stute
+mit Fohlen bei Fuss vom Schweizerischen Freibergerzuchtverband entsprechend
+gekürzt.13
 3 Zu Beiträgen berechtigen im Herdebuch eingetragene, identifizierte Stuten mit
 
 einem im Beitragsjahr registrierten Fohlen, das von einem im Herdebuch der Freibergerrasse eingetragenen Hengst abstammt. Keine Beiträge werden für Tiere ausgerichtet, die angebunden gehalten werden.
 4 Massgebend für die Beitragsberechtigung ist der Zeitpunkt der Identifizierung des
 
-Fohlens anlässlich der Pferdeschau.
-5 Der Beitrag wird an den Schweizerischen Freibergerzuchtverband zu Gunsten des
+Fohlens.14
+5 Der
 
-beitragsberechtigten Pferdezüchters auf Gesuch hin ausbezahlt.
-6 Das Gesuch um Beiträge ist dem BLW bis zum 31. Oktober des dem Beitragsjahr
+Schweizerische Freibergerzuchtverband entscheidet auf Gesuch über die
+Beitragsberechtigung und richtet die Beiträge an den Züchter oder an die Züchterin
+aus. Er kann für die Kontrolle die Kantone oder die von diesen beigezogenen Organisationen beiziehen; dann richtet sich die Kontrolle nach der Inspektionskoordinationsverordnung vom 14. November 200715.16
 
-vorangehenden Jahres einzureichen.
+11
+12
+13
+14
+15
+16
+
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5871).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+SR 910.15
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+
+9
+
+916.310
+
+Landwirtschaft
+
+6 Der Schweizerische Freibergerzuchtverband meldet dem BLW bis zum 31. Okto-
+
+ber des dem Beitragsjahr vorangehenden Jahres die geschätzte Anzahl Stuten, für die
+Beiträge ausgerichtet werden sollen.17
+7 Das BLW legt die Frist zur Einreichung der Gesuche um Beiträge in einer Verord-
+
+nung fest.18
 Art. 16
 
 Beiträge für Projekte zur Erhaltung von Schweizer Rassen
@@ -584,38 +809,20 @@ Beiträge für Projekte zur Erhaltung von Schweizer Rassen
 
 Franken pro Jahr ausgerichtet. Zusätzlich können dafür nicht ausgeschöpfte Mittel
 nach Artikel 17 verwendet werden.
-2 Als Schweizer Rasse gilt eine Rasse, die ihren Ursprung in der Schweiz hat oder
-nachgewiesenermassen seit mindestens 50 Jahren in der Schweiz gezüchtet wird.
-3 An anerkannte Zuchtorganisationen und anerkannte Organisationen oder Träger-
-
-schaften, die Projekte zur Erhaltung von Schweizer Rassen durchführen, können auf
-Gesuch hin zeitlich befristet Beiträge ausgerichtet werden.
-4 Folgende Erhaltungsmassnahmen können insbesondere unterstützt werden:
+2 Als Schweizer Rasse gilt eine Rasse:
 
 a.
 
-Inventarisierung der Schweizer Rassen;
+die in der Schweiz ihren Ursprung hat; oder
 
 b.
 
-Monitoring;
+für die mindestens seit 1949 ein Herdebuch in der Schweiz geführt wird.19
 
-c.
+3 Beiträge an anerkannte Zuchtorganisationen und anerkannte Organisationen, die
 
-Herdebuchführung;
-
-d.
-
-Aufbau von Sperma- und Embryonenbanken;
-
-e.
-
-in situ und ex situ Erhaltungsprogramme sowie wissenschaftliche Untersuchungen.
-7
-
-916.310
-
-Landwirtschaft
+Projekte zur Erhaltung von Schweizer Rassen durchführen, können auf Gesuch hin
+und zeitlich befristet ausgerichtet werden.20
 
 5. Abschnitt: Beiträge für Forschungsprojekte
 Art. 17
@@ -630,8 +837,27 @@ Art. 18
 für die landwirtschaftliche Pferdehaltung, indem es:
 a.
 
+17
+18
+19
+20
+
+10
+
 selber wertvolle Zuchthengste, insbesondere der Freibergerrasse, selektioniert, ankauft oder Samenlager anlegt und den Züchterinnen und Züchtern
 zur Verfügung stellt;
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+
+Tierzuchtverordnung
+
+916.310
 
 b.
 
@@ -661,18 +887,8 @@ seine Einrichtungen für die Ausbildung, Leistungsprüfungen und Verkaufsförder
 
 3 Für seine Dienstleistungen und Auslagen erhebt das Gestüt Gebühren; diese richten
 
-sich nach der Verordnung vom 16. Juni 20063 über Gebühren des Bundesamtes für
+sich nach der Verordnung vom 16. Juni 200621 über Gebühren des Bundesamtes für
 Landwirtschaft.
-
-3
-
-8
-
-SR 910.11
-
-Tierzuchtverordnung
-
-916.310
 
 3. Kapitel:
 Inverkehrbringen von Zuchttieren sowie von deren Samen,
@@ -690,6 +906,9 @@ Abstammungs- und Zuchtbescheinigung für Zuchttiere
 
 Eine Abstammungs- und Zuchtbescheinigung für Zuchttiere muss folgende Angaben
 enthalten:
+
+21
+
 a.
 
 Name und Adresse der für die Führung des Ursprungsherdebuches zuständigen Stelle;
@@ -709,6 +928,13 @@ evtl. Name des Tieres;
 e.
 
 Art der Kennzeichnung;
+SR 910.11
+
+11
+
+916.310
+
+Landwirtschaft
 
 f.
 
@@ -760,12 +986,6 @@ Abstammungs- und Zuchtbescheinigung für Samen bzw. Eizellen
 von Zuchttieren
 
 Eine Abstammungs- und Zuchtbescheinigung für Samen bzw. unbefruchtete Eizellen von Zuchttieren muss folgende Angaben enthalten:
-9
-
-916.310
-
-Landwirtschaft
-
 a.
 
 die auf den letzten Stand gebrachten Angaben nach Artikel 20 über die
@@ -799,7 +1019,13 @@ ET-Zentrums sowie der Abnehmerin und des Abnehmers.
 2 Befinden sich mehrere Embryonen im selben Behälter, so muss dies klar aus der
 Bescheinigung hervorgehen. Ferner müssen alle Embryonen von denselben Elterntieren stammen.
 
+12
+
+Tierzuchtverordnung
+
 Art. 23
+
+916.310
 
 Ausnahmen
 
@@ -820,13 +1046,7 @@ Art. 25
 Ausnahmen von der Generaleinfuhrbewilligung
 
 Tiere aus Übersiedlungs-, Ausstattungs- und Erbschaftsgut können ohne Generaleinfuhrbewilligung eingeführt werden.
-10
-
-Tierzuchtverordnung
-
 Art. 26
-
-916.310
 
 Zuteilung von Zollkontingentsanteilen
 
@@ -858,7 +1078,13 @@ verkaufen.
 Besamungsstation werden Zollkontingentsanteile für Samen von Stieren
 höchstens in der Höhe von 50 Prozent des zu erwartenden Besamungsumfangs des
 betreffenden Jahres zugeteilt.
+
+13
+
+916.310
 Art. 27
+
+Landwirtschaft
 
 Besondere Bedingungen bei der Zuteilung
 von Zollkontingentsanteilen für Rinder, Schweine,
@@ -900,13 +1126,6 @@ von Zollkontingentsanteilen für Tiere der Rindviehgattung
 1 70 Prozent der Zollkontingentsanteile werden vor Beginn der Kontingentsperiode
 
 und 30 Prozent im ersten Halbjahr der Kontingentsperiode versteigert.
-
-11
-
-916.310
-
-Landwirtschaft
-
 2 Kälber der Fleischrinderrassen bei Fuss können bis zum Alter von sechs Monaten
 
 ohne Anrechung an das Zollkontingent zum Kontingentszollansatz eingeführt werden, wenn sie nachweislich vom importierten Muttertier abstammen.
@@ -918,14 +1137,27 @@ Ausfuhrbeiträge
 
 1 Im Rahmen der bewilligten Kredite können an die Ausfuhr von Zuchttieren aller
 
-Gattungen mit ausgewiesener Abstammung sowie von Nutztieren der Rindviehgattung bis zum 31. Dezember 2009 Beiträge geleistet werden.
+Gattungen mit ausgewiesener Abstammung sowie von Nutztieren der Rindviehgattung bis zum 31. Dezember 2009 Beiträge geleistet werden. Die Beitragsgesuche
+können bis zum 10. Januar 2010 eingereicht werden.22
 2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) legt die maxima-
 
 len Ausfuhrbeiträge nach der Marktlage im Inland und nach den im Ausland erzielbaren Preisen periodisch fest.
 3 Der Ausfuhrbeitrag wird vom BLW pauschal je Tier oder nach Gattung, Rasse,
 
 Geschlecht, Kategorie, Qualität, Alter, Trächtigkeit, Destinationsland und Haltedauer im Berggebiet abgestuft festgelegt. Das BLW bestimmt die Qualitätsanforderungen und die Beitragsperioden für die einzelnen Gattungen.
+
+22
+
+14
+
+Zweiter Satz eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+
+Tierzuchtverordnung
+
 Art. 30
+
+916.310
 
 Ausrichtung der Ausfuhrbeiträge und Kontrolle
 
@@ -946,19 +1178,13 @@ Tier Gebühren erheben; diese müssen durch das Departement genehmigt werden.
 weise Inspektionen an der Grenze durch.
 
 5. Kapitel: Schlussbestimmungen
-Art. 31
+Art. 3123
 
 Vollzug
 
-Das BLW ist mit dem Vollzug beauftragt.
-
-12
-
-Tierzuchtverordnung
-
+Das BLW ist mit dem Vollzug beauftragt, soweit diese Verordnung nichts anderes
+vorsieht.
 Art. 32
-
-916.310
 
 Aufsicht über die Organisationen
 
@@ -970,7 +1196,7 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19984 über die Tierzucht wird aufgehoben.
+Die Verordnung vom 7. Dezember 199824 über die Tierzucht wird aufgehoben.
 Art. 34
 
 Übergangsbestimmung für anerkannte Zuchtorganisationen
@@ -984,6 +1210,20 @@ Art. 35
 1 Für Milchproben von noch nicht abgerechneten Laktationen aus dem Jahre 2007
 
 können 2008 Beiträge ausgerichtet werden.
+
+23
+24
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+[AS 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 Ziff. III 4861]
+
+15
+
+916.310
+
+Landwirtschaft
+
 2 Für Milchproben im Jahre 2008, die in bereits 2007 abgerechneten Laktationen
 
 enthalten sind, werden keine Beiträge ausgerichtet.
@@ -994,14 +1234,4 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2008 in Kraft.
 2 Artikel 13 Absatz 1 tritt am 1. Januar 2009 in Kraft.
 
-4
-
-[AS 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 Ziff. III 4861]
-
-13
-
-916.310
-
-14
-
-Landwirtschaft
+16

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordonnance du 14 novembre 2007 sur l'élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20080601-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’élevage
 916.310
 
 (OE)
-du 14 novembre 2007 (Etat le 1er juin 2008)
+du 14 novembre 2007 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 144, al. 2, 146 et 177 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -40,7 +40,7 @@ gestion du herd-book;
 
 b.
 
-épreuves de productivité;
+épreuves de performance2;
 
 c.
 
@@ -59,14 +59,24 @@ amélioration de la qualité des produits de l’économie animale.
 recherche agronomique dans le domaine des ressources zoogénétiques.
 3 Dans le cadre des crédits autorisés, les organisations d’élevage reconnues peuvent
 
-bénéficier de contributions pour les mesures destinées à préserver la santé des troupeaux.2
+bénéficier de contributions pour les mesures destinées à préserver la santé des troupeaux.3
+4 Aucune contribution n’est versée aux entreprises privées d’élevage qui gèrent ou
+
+établissent un registre pour des reproducteurs porcins hybrides.4
 
 RO 2007 6411
 1
 RS 910.1
 2
+Nouvelle expression selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5871). Il a été tenu compte de cette modification dans tout le
+présent texte.
+3
 Introduit par le ch. II 1 de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
 (RO 2008 2275).
+4
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
 
 1
 
@@ -75,34 +85,35 @@ Introduit par le ch. II 1 de l’O du 14 mai 2008, en vigueur depuis le 1er juin
 Agriculture
 
 Section 2
-
-Reconnaissance des organisations d’élevage
-
-Art. 2
+Reconnaissance des organisations d’élevage et des entreprises privées
+d'élevage5
+Art. 26
 
 Conditions
 
 1 L’Office fédéral de l’agriculture (OFAG) reconnaît une organisation d’élevage de
 
-bovins, de porcins, d’ovins ou de caprins, d’équidés, de lapins, de volaille, d’abeilles
-mellifères ou de camélidés du Nouveau-monde lorsqu’elle:
+bovins, de porcins, d’ovins ou de caprins ainsi que d’équidés, de lapins, de volaille,
+d’abeilles mellifères ou de camélidés du Nouveau-monde lorsqu’elle:
 a.
 
-est conçue comme une organisation d’entraide et se compose d’éleveurs
-actifs;
+est conçue comme une organisation d’entraide et se compose d’éleveurs actifs;
 
 b.
 
-a la personnalité juridique et son siège en Suisse;
+est dotée d’une personnalité juridique propre et a son siège en Suisse;
 
 c.
 
-dispose de statuts juridiquement valables permettant à chaque éleveur de
-devenir membre de l’organisation lorsqu´il remplit les conditions statutaires;
+dispose de statuts juridiquement valables permettant, lorsque les conditions
+statutaires sont remplies, l’affiliation de:
+1. membres individuels, en l’occurrence tout éleveur,
+2. membres collectifs, en l’occurrence toute association d’élevage et tout
+syndicat d’élevage;
 
 d.
 
-a des objectifs précis quant à la sélection d’au moins une race ou une population, justifiés par un programme de sélection ou de préservation de la race;
+a des objectifs précis quant à la sélection d’au moins une race ou une population, justifiés par un programme d’élevage;
 
 e.
 
@@ -110,28 +121,144 @@ gère un herd-book conformément aux exigences prévues à l’art. 3;
 
 f.
 
-met sur pied des épreuves de productivité et réalise des estimations de la
-valeur d’élevage conformément aux dispositions des art. 4 et 5;
+met sur pied des épreuves de performance conformément aux dispositions de
+l’art. 4;
 
 g.
+
+réalise des estimations de la valeur d’élevage conformément aux dispositions
+de l’art. 5;
+
+h.
 
 dispose d’un cheptel suffisamment important d’une ou de plusieurs races
 pour réaliser un programme d’amélioration de la race ou des races ou garantir un travail de sauvegarde de celles-ci;
 
-h.
+i.
 
 garantit sur les plans du personnel, de la technique, de l’organisation et des
 finances un travail rationnel dans les domaines donnant droit à des contributions;
 
-i.
+j.
 
 exerce ses activités zootechniques selon l’art. 1 de manière neutre et en vertu
 des règles généralement reconnues au plan international;
 
-2 L’OFAG reconnaît une organisation ou un organisme pour la réalisation de projets
+k.
 
-de sauvegarde des races suisses lorsqu’ils répondent aux exigences de l’al. 1, let. b,
-c et h.
+respecte les principes établis par l’organisation qui gère le herd-book d’origine de la race.
+
+2 Lorsque l’effectif d’une race ou d’une population n’est pas suffisamment important
+
+et qu’une estimation de la valeur d’élevage n’est pas scientifiquement justifiable
+selon les règles zootechniques en vigueur, des appréciations génétiques conformément à l’art. 5a peuvent être réalisées au lieu des estimations de la valeur d’élevage.
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+916.310
+
+O sur l’élevage
+
+3 Lorsque l’organisation d’élevage qui gère le herd-book d’origine d’une race ne
+prévoit ni estimations de la valeur d’élevage ni appréciations génétiques dans les
+principes du programme d’élevage, il n’est pas nécessaire de réaliser des estimations
+de la valeur d’élevage ou des appréciations génétiques pour cette race.
+4 L’OFAG refuse d’octroyer une première reconnaissance à une organisation d’éle-
+
+vage si une ou plusieurs organisations sont déjà reconnues pour une race et qu’une
+reconnaissance est susceptible de mettre en danger la préservation de cette race ou le
+fonctionnement du programme d’élevage d’une organisation existante.
+5 L’OFAG reconnaît une organisation pour la réalisation de projets de sauvegarde
+
+des races suisses lorsqu’elle répond aux exigences de l’al. 1, let. b, c et i.
+6 Les demandes de reconnaissance sont adressées à l’OFAG, accompagnées des
+
+documents nécessaires.
+7 La reconnaissance est limitée à dix ans.
+8 Tout changement relatif aux conditions ayant justifié la reconnaissance doit être
+
+communiqué à l’OFAG dans le délai d’un mois.
+Art. 2a7
+
+Conditions pour les organisations d’élevage et
+les entreprises privées d’élevage tenant des registres pour des
+reproducteurs porcins hybrides
+
+1 L’OFAG reconnaît une organisation d’élevage et une entreprise privée d’élevage
+
+tenant des registres pour des reproducteurs porcins hybrides lorsqu’elle:
+
+7
+
+a.
+
+est dotée d’une personnalité juridique propre et a son siège en Suisse;
+
+b.
+
+dispose de statuts juridiquement valables;
+
+c.
+
+a des objectifs d’élevage précis, justifiés par un programme d’élevage;
+
+d.
+
+tient ou établit un registre pour les reproducteurs porcins hybrides et est en
+mesure d’effectuer les contrôles requis;
+
+e.
+
+met sur pied des épreuves de performance conformément aux dispositions de
+l’art. 4;
+
+f.
+
+réalise des estimations de la valeur d’élevage conformément aux dispositions
+de l’art. 5;
+
+g.
+
+dispose d’un cheptel suffisamment important pour réaliser un programme
+d’amélioration;
+
+h.
+
+garantit un travail rationnel sur les plans du personnel, de la technique, de
+l’organisation et des finances;
+
+i.
+
+exerce une activité zootechnique selon l’art. 1 de manière neutre et en vertu
+des règles généralement reconnues au plan international.
+
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+3
+
+916.310
+
+Agriculture
+
+2 L’organisation d’élevage doit disposer de statuts juridiquement valables permet-
+
+tant, lorsque les conditions statutaires sont remplies, l’affiliation de:
+a.
+
+membres individuels, en l’occurrence tout éleveur;
+
+b.
+
+membres collectifs, en l’occurrence toute association d’élevage et tout syndicat d’élevage.
+
 3 Les demandes de reconnaissance sont adressées à l’OFAG, accompagnées des
 
 documents nécessaires.
@@ -150,12 +277,6 @@ performances quantitatives et qualitatives et à la conformation des animaux rep
 
 dans des sections ou chapitres distincts, les animaux hybrides ou d’ascendance
 inconnue qui possèdent des signes distinctifs de la race concernée.
-2
-
-916.310
-
-O sur l’élevage
-
 3 A l’intérieur d’une section ou d’un chapitre, les animaux peuvent être inscrits
 
 séparément selon les classes de qualité, compte tenu de leur ascendance, de leur
@@ -164,6 +285,9 @@ identification et de leurs performances.
 5 La gestion du herd-book fait l’objet de règlements comprenant au moins les points
 
 suivants:
+
+4
+
 a.
 
 définition des caractéristiques des races;
@@ -198,24 +322,29 @@ h.
 
 publication des principales données zootechniques.
 
+916.310
+
+O sur l’élevage
+
 Art. 4
 
-Epreuves de productivité
+Epreuves de performance
 
-1 Les épreuves de productivité et l’appréciation de la conformation servent à enregis-
+1 Les épreuves de performance et l’appréciation de la conformation servent à enre-
 
-trer et à mettre en relief les performances d’un animal, son état sanitaire et ses caractéristiques morphologiques, dans la mesure où ces éléments ont leur importance dans
-l’évaluation du sujet sur les plans de la sélection, de l’économie d’entreprise, de la
-garde et de l’alimentation.
-2 Les épreuves de productivité prennent en compte les méthodes scientifiques recon-
+gistrer et à mettre en relief les performances d’un animal, son état sanitaire et ses
+caractéristiques morphologiques, dans la mesure où ces éléments ont leur importance dans l’évaluation du sujet sur les plans de la sélection, de l’économie
+d’entreprise, de la garde et de l’alimentation.
+2 Les épreuves de performance prennent en compte les méthodes scientifiques re-
 
-nues au plan international.
-3 Les organisations d’élevage édictent des règlements comprenant les points sui-
+connues au plan international.
+3 Les organisations d’élevage et les entreprises privées d’élevage tenant des registres
 
-vants:
+pour des reproducteurs porcins hybrides édictent des règlements comprenant les
+points suivants:8
 a.
 
-genre et ampleur de l’épreuve de productivité;
+genre et ampleur de l’épreuve de performance;
 
 b.
 
@@ -242,12 +371,6 @@ g.
 procédure à suivre lorsque l’épreuve concerne le produit d’un programme de
 croisement;
 
-3
-
-916.310
-
-Agriculture
-
 h.
 
 contrôles en relation avec l’épreuve;
@@ -263,9 +386,14 @@ Estimation de la valeur d’élevage
 1 La valeur d’élevage d’un animal est estimée par des méthodes scientifiques recon-
 
 nues au plan international.
-2 Après consultation des centres d’insémination qui produisent dans le pays, les
+2 Les organisations d’élevage et les entreprises privées d’élevage tenant des registres
 
-organisations d’élevage édictent des règlements comprenant les points suivants:
+pour des reproducteurs porcins hybrides édictent des règlements comprenant les
+points suivants: 9
+
+8
+9
+
 a.
 
 genre et ampleur de l’estimation de la valeur d’élevage;
@@ -289,14 +417,63 @@ mesures d’assurance de la qualité;
 f.
 
 conditions de publication;
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
 
+5
+
+916.310
 g.
+
+Agriculture
 
 financement de l’estimation de la valeur d’élevage.
 
 3 Les règlements des organisations d’élevage de bovins doivent garantir le testage
 
 d’un nombre optimal de jeunes taureaux nés dans le pays de même que la compétitivité internationale.
+Art. 5a10
+
+Appréciations génétiques
+
+1 Les appréciations génétiques des animaux doivent être scientifiquement justifiables
+
+selon les règles zootechniques en vigueur.
+2 La qualité génétique des animaux d’élevage appréciés doit être exprimée comme
+
+écart par rapport à une moyenne de comparaison.
+3 Les organisations d’élevage édictent des règlements comprenant les points sui-
+
+vants:
+a.
+
+genre et ampleur de l’appréciation génétique;
+
+b.
+
+description de la procédure d’appréciation génétique;
+
+c.
+
+données servant à l’estimation et échange des données;
+
+d.
+
+dates des évaluations;
+
+e.
+
+mesures d’assurance de la qualité;
+
+f.
+
+conditions de publication;
+
+g.
+
+financement de l’appréciation génétique.
 
 Section 3
 
@@ -339,8 +516,12 @@ f.
 
 octroyée pour chaque vache gardée dans une exploitation affiliée au herd-book et par
 période de lactation.
+10
 
-4
+6
+
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
 
 916.310
 
@@ -385,6 +566,12 @@ d.
 
 200 francs par testage d’étalon sur le terrain.
 
+3 Si
+
+l’organisation d’élevage reconnue ne réalise pas d’estimation de la valeur
+d’élevage, seule la moitié au maximum de la contribution visée à l’al. 2 peut être
+versée pour chaque poulain identifié et enregistré. 11
+
 Art. 8
 
 Contributions pour l’élevage porcin
@@ -418,20 +605,23 @@ Contributions pour l’élevage ovin (sans brebis laitières)
 2 300 000 francs par an.
 2 La contribution s’élève à 25 francs au plus par animal inscrit au herd-book.
 
+11
+
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+7
+
+916.310
 Art. 10
+
+Agriculture
 
 Contributions pour l’élevage caprin et l’élevage de brebis laitières
 
 1 Le montant maximum alloué à l’élevage de caprins et de brebis laitières s’élève
 
 à 1 800 000 francs par an.
-
-5
-
-916.310
-
-Agriculture
-
 2 La contribution s’élève au maximum à:
 
 a.
@@ -501,22 +691,27 @@ s’applique individuellement à chaque organisation d’élevage reconnue.
 
 pas à verser les contributions calculées aux taux maximaux, celles-ci sont réduites
 par l’OFAG. L’OFAG précise les critères de réduction.
-3 L’OFAG précise dans une ordonnance les conditions régissant le droit à la contri-
 
-bution.
-
-6
+8
 
 916.310
 
 O sur l’élevage
 
-Art. 14
+3 L’OFAG précise dans une ordonnance les conditions régissant le droit à la contri-
+
+bution.
+4 En vue des contributions visées aux art. 6 à 12, les organisations d’élevage recon-
+
+nues communiquent à l’OFAG, avant le 31 octobre de l’année précédant l’exercice
+en question, le nombre estimé d’animaux inscrits au herd-book, d’épreuves de
+performance et de poulains identifiés et enregistrés. 12
+Art. 1413
 
 Demande
 
-Les demandes de contributions selon les art. 6 à 12 doivent être soumises l’OFAG
-jusqu’au 31 octobre de l’année précédant l’exercice en question
+L’OFAG fixe, dans une ordonnance, les délais dans lesquels doivent être adressées
+les demandes de contributions visées aux art. 6 à 12.
 
 Section 4
 
@@ -531,24 +726,59 @@ des Franches-Montagnes
 race des Franches-Montagnes s’élève à 1 160 000 francs par an.
 2 La contribution s’élève à 400 francs au maximum par jument suitée. Si le montant
 
-maximum de 1 160 000 francs par an ne suffit pas, l’OFAG réduit proportionnellement la contribution par jument suitée.
+maximum de 1 160 000 francs par an ne suffit pas, la Fédération suisse d’élevage du
+cheval de la race des Franches-Montagnes réduit proportionnellement la contribution
+par jument suitée. 14
 3 Toute jument identifiée, inscrite au herd-book, qui a un poulain enregistré durant
 
 l’exercice en question, donne droit à la contribution si le poulain descend d’un étalon
 figurant au herd-book de la race des Franches-Montagnes. Les animaux gardés à
 l’attache ne donnent pas droit à la contribution.
-La date de l’identification du poulain lors du concours est déterminante pour le
-droit à la contribution.
+4 La date de l’identification du poulain est déterminante pour le droit à la contribu-
 
-4
+tion. 15
+5 La
 
-5 La contribution est allouée, sur demande, à la Fédération Suisse d’élevage du
+Fédération suisse d’élevage du cheval de la race des Franches-Montagnes
+décide du droit aux contributions et verse les contributions sur demande de l’éleveur.
+Elle peut associer au contrôle les cantons ou les organisations désignées par les
+cantons; le contrôle est ensuite effectué conformément à l’ordonnance du
+14 novembre 2007 sur la coordination des inspections16.17
 
-cheval de la race des Franches-Montagnes, chargée de la reverser aux éleveurs qui y
-ont droit.
-6 La demande de contributions doit être soumise à l’OFAG jusqu’au 31 octobre de
+12
+13
+14
+15
+16
+17
 
-l’année précédant l’exercice en question.
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Nouvelle teneur de la phrase selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er
+janv. 2009 (RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+RS 910.15
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+9
+
+916.310
+
+Agriculture
+
+6 La
+
+Fédération suisse d’élevage du cheval de la race des Franches-Montagnes
+communique à l’OFAG, au plus tard le 31 octobre de l’année précédant l’exercice en
+question, le nombre estimé de juments donnant droit à des contributions. 18
+
+7 L’OFAG fixe, dans une ordonnance, le délai dans lequel les demandes de contribu-
+
+tions doivent être adressées. 19
 Art. 16
 
 Contributions à des projets de préservation des races suisses
@@ -559,13 +789,20 @@ montant maximum alloué pour la préservation des races suisses s’élève à
 900 000 francs par an. De plus, les fonds non utilisés selon l’art. 17 peuvent être
 affectés à cette fin.
 
-2 Par race suisse, on entend une race qui a son origine en Suisse ou dont l’élevage est
+2 Par race suisse, on entend une race:
 
-attesté dans notre pays depuis au moins 50 ans.
-3 Les organisations d’élevage reconnues, les organisations ou organismes reconnus
+a.
 
-qui mettent sur pied des projets de préservation des races suisses peuvent recevoir,
-sur demande, des contributions pour une durée limitée.
+qui a son origine en Suisse; ou
+
+b.
+
+qui est attestée par un herd-book tenu en Suisse depuis au moins 1949. 20
+
+3 Sur demande, des contributions peuvent être versées pour une durée limitée aux
+
+organisations d’élevage reconnues et aux organisations reconnues qui mettent sur
+pied des projets de préservation des races suisses. 21
 4 Sont notamment soutenues les mesures de préservation suivantes:
 
 a.
@@ -579,12 +816,6 @@ monitoring;
 c.
 
 gestion du herd-book;
-
-7
-
-916.310
-
-Agriculture
 
 d.
 
@@ -600,6 +831,26 @@ Contributions aux projets de recherche
 
 Art. 17
 Le montant maximum alloué pour les projets de recherche sur les ressources zoogénétiques est de 100 000 francs par an.
+
+18
+19
+20
+21
+
+10
+
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Introduit par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+916.310
+
+O sur l’élevage
 
 Chapitre 2
 
@@ -621,10 +872,9 @@ remet, entremet ou vend, pendant la période de saillie, des étalons à des él
 
 c.
 
-élabore les bases nécessaires aux techniques de reproduction du cheval,
-notamment dans l’insémination artificielle, transfère dans la pratique les
-résultats obtenus par la recherche fondamentale en matière de zootechnie et,
-en collaboration avec les hautes écoles, acquiert et transmet des connaissances sur la sélection, la reproduction, la garde, la formation et l’élevage;
+élabore les bases nécessaires aux techniques de reproduction du cheval, notamment dans l’insémination artificielle, transfère dans la pratique les résultats obtenus par la recherche fondamentale en matière de zootechnie et, en
+collaboration avec les hautes écoles, acquiert et transmet des connaissances
+sur la sélection, la reproduction, la garde, la formation et l’élevage;
 
 d.
 
@@ -632,8 +882,7 @@ transmet à la population ses connaissances en matière d’élevage et de séle
 
 e.
 
-participe à des manifestations zootechniques et à d’autres manifestations
-importantes pour l’élevage d’équidés;
+participe à des manifestations zootechniques et à d’autres manifestations importantes pour l’élevage d’équidés;
 
 f.
 
@@ -644,17 +893,7 @@ Franches-Montagnes.
 3 Pour ses services et ses débours, le haras prélève des émoluments conformément à
 
 l’ordonnance du 16 juin 2006 relative aux émoluments perçus par l’Office fédéral de
-l’agriculture3.
-
-3
-
-8
-
-RS 910.11
-
-916.310
-
-O sur l’élevage
+l’agriculture22.
 
 Chapitre 3
 Mise dans le commerce d’animaux d’élevage, de leur semence,
@@ -667,6 +906,17 @@ Exigence de certificats d’ascendance et d’élevage
 
 Les animaux d’élevage des espèces bovine, porcine, ovine, caprine et équine, de
 même que leur semence, ovules non fécondés ou embryons, doivent être accompagnés d’un certificat d’ascendance et d’élevage lorsqu’ils sont mis dans le commerce.
+
+22
+
+RS 910.11
+
+11
+
+916.310
+
+Agriculture
+
 Art. 20
 
 Certificat d’ascendance et d’élevage pour les animaux reproducteurs
@@ -722,7 +972,7 @@ l.
 
 ascendance: numéros de herd-book des parents et des grands-parents;
 
-m. résultats des épreuves de productivité avec indication du service compétent,
+m. résultats des épreuves de performance avec indication du service compétent,
 valeur d’élevage de l’animal, de ses parents et de ses grands-parents;
 n.
 
@@ -738,24 +988,27 @@ nom du service chargé de la délivrance en caractères d’imprimerie et signat
 
 Art. 21
 
-Certificats d’ascendance et de productivité pour la semence ou
+Certificats d’ascendance et de performance pour la semence ou
 les ovules d’animaux reproducteurs
 
-Le certificat d’ascendance et de productivité comporte les indications suivantes:
+Le certificat d’ascendance et de performance comporte les indications suivantes:
+
+12
+
 a.
 
 indications selon l’art. 20, mises à jour, concernant le donneur de semence
 ou la donneuse d’ovules;
-9
 
-916.310
 b.
-
-Agriculture
 
 informations sur la désignation de la semence et des ovules, éventuellement
 aussi du récipient, sur le nombre de doses ou de paillettes, la date du prélèvement, les nom et adresse du centre d’insémination ou de transfert
 d’embryons et sur l’acheteur.
+
+916.310
+
+O sur l’élevage
 
 Art. 22
 
@@ -806,13 +1059,6 @@ Art. 25
 Exceptions au permis général d’importation
 
 Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire peuvent être importés sans permis général d’importation.
-
-10
-
-916.310
-
-O sur l’élevage
-
 Art. 26
 
 Attribution de parts de contingent tarifaire
@@ -824,6 +1070,12 @@ du fur et à mesure).
 2 Le contingent tarifaire partiel des animaux de l’espèce bovine est attribué par
 
 adjudication.
+13
+
+916.310
+
+Agriculture
+
 3 Ont droit aux parts de contingent tarifaire de semence de taureaux les centres
 
 d’insémination produisant dans le pays, lorsqu’ils:
@@ -833,10 +1085,7 @@ testent régulièrement des taureaux nés en Suisse, et
 
 b.
 
-ont vendu, durant la période allant du 30e mois (juillet) au 7e mois (juin)
-inclus précédant la période contingentaire, au moins 50 % de semence de
-taureaux indigènes. Ce pourcentage doit être attesté par des enregistrements
-relatifs à la production, à l’achat et à la vente de semence, répartis par race et
+ont vendu, durant la période allant du 30e mois (juillet) au 7e mois (juin) inclus précédant la période contingentaire, au moins 50 % de semence de taureaux indigènes. Ce pourcentage doit être attesté par des enregistrements relatifs à la production, à l’achat et à la vente de semence, répartis par race et
 par catégorie de taureaux.
 
 4 Des parts de contingent tarifaire peuvent être attribuées aux nouveaux centres
@@ -886,17 +1135,16 @@ Conditions particulières régissant l’attribution des parts de contingent tar
 1 70 % des parts de contingent tarifaire sont attribués par adjudication avant le début
 
 de la période contingentaire, 30 % au cours du premier semestre de ladite période.
-
-11
-
-916.310
-
-Agriculture
-
 2 Les veaux des races à viande qui n’ont pas plus de six mois sont importés au taux
 
 du contingent sans être imputés au contingent s’ils descendent de la mère à importer,
 preuves à l’appui.
+
+14
+
+916.310
+
+O sur l’élevage
 
 Chapitre 4
 
@@ -909,7 +1157,9 @@ Contributions à l’exportation
 1 Dans les limites des crédits autorisés, l’exportation d’animaux d’élevage de toutes les
 
 espèces dont l’ascendance est attestée et l’exportation d’animaux de rente de l’espèce
-bovine peuvent donner droit à des contributions jusqu’au 31 décembre 2009.
+bovine peuvent donner droit à des contributions jusqu’au 31 décembre 2009. Les
+demandes de contributions doivent être adressées au plus tard d’ici le 10 janvier
+2010. 23
 2 Le Département fédéral de l’économie (département) fixe périodiquement le mon-
 
 tant maximum des contributions, compte tenu de la situation régnant sur le marché
@@ -943,22 +1193,27 @@ par animal exporté; son montant doit être approuvé par le département.
 
 par sondages à la frontière.
 
+23
+
+Phrase introduite par le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
+
+15
+
+916.310
+
+Agriculture
+
 Chapitre 5
 
 Dispositions finales
 
-Art. 31
+Art. 3124
 
 Exécution
 
-L’OFAG est chargé de l’exécution.
-
-12
-
-916.310
-
-O sur l’élevage
-
+L’OFAG est chargé de l’exécution, sous réserve de dispositions contraires de la
+présente ordonnance.
 Art. 32
 
 Surveillance des organisations
@@ -970,7 +1225,7 @@ Art. 33
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur l’élevage4 est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’élevage25 est abrogée.
 Art. 34
 
 Disposition transitoire concernant les organisations
@@ -995,14 +1250,11 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2008, sous réserve de l’al. 2.
 2 L’art. 13, al. 1, entre en vigueur le 1er janvier 2009.
 
-4
+24
+25
 
+16
+
+Nouvelle teneur selon le ch. I de l'O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5871).
 [RO 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 ch. III 4861]
-
-13
-
-916.310
-
-14
-
-Agriculture
