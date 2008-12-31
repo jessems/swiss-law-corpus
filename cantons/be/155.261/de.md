@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.261"
 title: "Dekret über die Gebühren des Verwaltungsgerichts und verwaltungsunabhängiger Verwaltungsjustizbehörden"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/124123/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/124131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22308"
 format: "pdf"
 ---
@@ -263,10 +263,7 @@ Anhang V
 Gebührentarif für das kantonale Schiedsgericht KVG/UVG/ MVG
 Die Pauschalgebühren für das Vermittlungsverfahren und für die Beurteilung von Klagen durch das
 kantonale Schiedsgericht KVG/UVG/MVG betragen 100 bis 8000 Taxpunkte.
-Anhang VI
-Gebührentarif für die Rekurskommission der Gebäudeversicherung des Kantons Bern
-Die Pauschalgebühren für die Beurteilung von Beschwerden durch die Rekurskommission der
-Gebäudeversicherung des Kantons Bern betragen 100 bis 8000 Taxpunkte.
+Anhang VI... [Aufgehoben am 10. 4. 2008]
 Anhang VII
 Gebührentarif für die kantonale Bodenverbesserungskommission
 Die Pauschalgebühren für die Beurteilung von Einsprachen, Klagen und Beschwerden durch die kantonale
@@ -277,9 +274,9 @@ Die Pauschalgebühren für die Beurteilung von Beschwerden durch die Rekurskommi
 bis 1000 Taxpunkte.
 Anhang IX
 17.11.1997 D
-
 BAG 97–143, in Kraft am 1. 1. 1998
 Änderungen
+
 20.11.2002 D
 BAG 03–52, in Kraft am 1. 8. 2003
 14.12.2004 D
@@ -291,3 +288,5 @@ November 1996 betreffend die Gebühren in Strafsachen, von Artikel 8 des Dekrete
 1997 über die Gebühren des Verwaltungsgerichts und verwaltungsunabhängiger
 Verwaltungsjustizbehörden (GebD VJB) sowie Artikel 8 des Dekretes vom 7. November 1996 über die
 Gebühren der Zivilgerichte (GebDZiv) tritt am 1. September 2006 in Kraft.
+10.4.2008 D
+BAG 08–46, in Kraft am 1. 1. 2009

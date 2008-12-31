@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.261"
 title: "Dekret über die Gebühren des Verwaltungsgerichts und verwaltungsunabhängiger Verwaltungsjustizbehörden"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/124123/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/124131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22308"
 format: "pdf"
 ---
@@ -275,15 +275,12 @@ Annexe V
 Tarif des émoluments du Tribunal arbitral cantonal LAMal/ LAA/LAM
 Les émoluments forfaitaires pour la procédure de conciliation et pour le jugement d'actions par le Tribunal
 arbitral cantonal LAMal/LAA/LAM sont calculés sur la base d'une valeur de 100 à 8000 points.
-Annexe VI
-Tarif des émoluments de la Commission des recours de l'Assurance immobilière du canton de Berne
-DLes émoluments forfaitaires pour le jugement de recours par la Commission des recours de l'Assurance
-immobilière du canton de Berne sont calculés sur la base d'une valeur de 100 à 8000 points.
+Annexe VI [Abrogée le 10. 4. 2008]
 Annexe VII
-
 Tarif des émoluments de la Commission cantonale des améliorations foncières
 Les émoluments forfaitaires pour le jugement d'oppositions, d'actions ou de recours par la Commission
 cantonale des améliorations foncières sont calculés sur la base d'une valeur de 500 à 4000 points.
+
 Annexe VIII
 Tarif des émoluments de la Commission des recours de la Caisse des épizooties
 Les émoluments forfaitaires pour le jugement de recours par la Commission des recours de la Caisse des
@@ -302,3 +299,6 @@ novembre 1996 fixant les émoluments en matière pénale, de l’article 8 du d�
 1997 fixant les émoluments du Tribunal administratif et des autorités de justice administrative
 indépendantes de l’administration (Demo TAJA) ainsi que de l’article 8 du décret du 7 novembre
 1996 sur les émoluments des tribunaux civils (DEmoCiv) entre en vigueur le 1er septembre 2006.
+10.4.2008 D
+ROB 08–46; D sur l’adaptation à la loi sur le Tribunal fédéral de décrets et du règlement du Grand Conseil;
+en vigueur dès le 1. 1. 2009
