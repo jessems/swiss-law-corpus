@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "494.800"
 title: "Verordnung über die Verwendung des Kunstkredits"
 lang: "de"
-version: "1991-10-01"
-source: "https://www.lexfind.ch/tolv/18611/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4343"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Kunstkredit: V
 
 494.800
 
-Verordnung über die Verwendung des Kunstkredits
+Verordnung über die Verwendung des Kunstkredits1)
 Vom 11. Juni 1991
 Der Regierungsrat des Kantons Basel-Stadt beschliesst:
 Aufgaben und Zielsetzungen des Kunstkredits
@@ -26,13 +26,12 @@ Kunstkreditkommission (Kommission)
 die Kommission gemäss den Vorschriften dieser Verordnung.
 Zusammensetzung und Wahl der Kommission
 § 3. Die Kommission besteht aus elf Mitgliedern. Sie wird – unter
-Vorbehalt von Abs. 2 – auf Antrag des Erziehungsdepartementes vom
-Regierungsrat gewählt.
+Vorbehalt von Abs. 2 – auf Antrag des Präsidialdepartementes vom Regierungsrat gewählt.
 2
 Der Kommission gehören von Amtes wegen an:
-– der Vorsteher oder die Vorsteherin des Erziehungsdepartementes
-(als Präsident oder Präsidentin),
-– ein Vertreter oder eine Vertreterin des Baudepartementes.
+– der Vorsteher oder die Vorsteherin des Präsidialdepartementes (als
+Präsident oder Präsidentin),
+– ein Vertreter oder eine Vertreterin des Bau- und Verkehrsdepartementes.
 3
 Im übrigen setzt sich die Kommission zusammen aus:
 – 4 Kunstsachverständigen,
@@ -44,9 +43,24 @@ Interessengruppen angemessen zu berücksichtigen.
 Organisationen und Kommissionen, die sich mit bildender Kunst in
 der Region beschäftigen, sowie Künstlerinnen und Künstler, die nach
 § 8 berechtigt sind, am Kunstkreditprogramm teilzunehmen, können
-dem Erziehungsdepartement Wahlvorschläge unterbreiten.
+dem Präsidialdepartement Wahlvorschläge unterbreiten.
+
+1)
+
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 49 (wirksam seit 1. 1. 2009, publiziert am
+18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 3 Abs. 1, 2 al. 1 und al. 2, 5 und 6;
+6 Abs. 1; 7 Abs. 3).
+
+1
+1. 1. 2009 81
+
+494.800
+
+Förderung von Forschung und Kunst
+
 6
-Die Kommission hat bei der Ausarbeitung der Wahlanträge des Erziehungsdepartementes beratende Funktion.
+
+Die Kommission hat bei der Ausarbeitung der Wahlanträge des Präsidialdepartementes beratende Funktion.
 7
 Die Amtsdauer der Künstlermitglieder beträgt zwei Jahre und kann
 um weitere zwei Jahre verlängert werden. Die Amtsdauer der übrigen
@@ -58,16 +72,6 @@ der Kommission nicht wieder wählbar.
 Das Mandat als Kommissionsmitglied ist persönlich auszuüben. Die
 von Amtes wegen bestimmten Mitglieder können sich ausnahmsweise
 vertreten lassen.
-
-1
-1. 5. 1998
-
-49
-
-494.800
-
-Förderung von Forschung und Kunst
-
 Programm der Kommission
 § 4. Die Kommission stellt ein Jahresprogramm auf, in welchem sie
 die Bedingungen der einzelnen Aufgaben (Aufträge, Wettbewerbe,
@@ -82,12 +86,12 @@ Kantons stehen oder ihm zur Benutzung überlassen sind, verwendet
 werden.
 2
 Im Rahmen des Jahresprogramms können auch Gebäude, Plätze und
-Anlagen anderer öffentlich-rechtlicher oder privater Institutionen berücksichtigt werden. Dabei müssen sich die Institutionen im voraus
-verpflichten, das festgelegte Verfahren und den Entscheid der Kommission zu akzeptieren.
+Anlagen anderer öffentlich-rechtlicher oder privater Institutionen berücksichtigt werden. Dabei müssen sich die Institutionen im voraus verpflichten, das festgelegte Verfahren und den Entscheid der Kommission zu akzeptieren.
 3
 Die Kommission arbeitet nach Möglichkeit mit der Fachgruppe für bildende Kunst des Kulturrates des Kantons Basel-Landschaft zusammen.
 Organisation und Verfahren
-§ 6. Die Kommission untersteht dem Erziehungsdepartement. Dieses führt das Sekretariat des Kunstkredits.
+§ 6. Die Kommission untersteht dem Präsidialdepartement. Dieses
+führt das Sekretariat des Kunstkredits.
 2
 Sitzungen der Kommission finden nach Bedarf oder auf Verlangen
 von drei Mitgliedern statt.
@@ -97,6 +101,13 @@ Die Kommission ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend si
 Die Kommission entscheidet mit dem relativen Mehr. Bei Stimmengleichheit hat der Präsident oder die Präsidentin durch doppelte Zählung seiner oder ihrer Stimme den Stichentscheid.
 5
 Für die Beurteilung von Aufträgen und Wettbewerben sowie bei Ankäufen kann die Kommission auf ihren Antrag hin durch den Regierungsrat ergänzt werden. Die Kommission kann auch bestimmte Aufgaben einem Ausschuss übertragen.
+
+2
+
+Kunstkredit: V
+
+494.800
+
 Ausführung von Entwürfen
 § 7. Über die Ausführung der von der Kommission ausgewählten Arbeiten, die mit staatlichen Mitteln finanziert werden, entscheidet der
 Regierungsrat.
@@ -105,16 +116,9 @@ Die Kommission, die den Wettbewerb juriert oder den Auftrag erteilt
 hat, bleibt zuständig für künstlerische Fragen der Ausführung. Sie entscheidet insbesondere über Änderungen des Werkes bei der Ausführung.
 3
 Erfolgt die Ausführung eines Werkes zu Lasten des Baukredits, so
-betreut das Baudepartement die damit verbundenen technischen und
-administrativen Arbeiten.
-2
-
-Kunstkredit: V
-
-494.800
-
+betreut das Bau- und Verkehrsdepartement die damit verbundenen
+technischen und administrativen Arbeiten.
 4
-
 Das vollendete Werk wird von der Kommission abgenommen. Hält
 sich der Künstler oder die Künstlerin an den von der Kommission gutgeheissenen und zur Ausführung bestimmten Entwurf, so ist die Kommission verpflichtet, das Werk abzunehmen.
 Teilnahmeberechtigung
@@ -141,12 +145,17 @@ eine Einigung zu erzielen.
 2
 Falls dies nicht möglich ist, unterbreitet die Kommission den Fall dem
 Regierungsrat, der endgültig entscheidet.
+
+3
+1. 1. 2009 81
+
+494.800
+
+Förderung von Forschung und Kunst
+
 Rechenschaftsablegung
 § 11. Die Kommission legt im Rahmen der Juryberichte Rechenschaft ab über die Verwendung des Kredits. Die Berichte sind dem Regierungsrat zu unterbreiten und der Öffentlichkeit zugänglich zu machen.
 Diese Verordnung ist zu publizieren; sie wird am 1. Oktober 1991
 wirksam und ersetzt das Reglement über die Verwendung des Kunstkredites vom 23. Dezember 1968.
 
-3
-1. 5. 1998
-
-49
+4
