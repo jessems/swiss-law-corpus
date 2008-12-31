@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "817.1"
 title: "Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "1996-09-01"
-source: "https://www.lexfind.ch/tolv/98515/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/98520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19300"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 betreffend die Anwendung des Bundesgesetzes
 über Lebensmittel und Gebrauchsgegenstände
 vom 21. Mai 1996
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
 vom 9. Oktober 1992 (LMG);
@@ -28,59 +28,65 @@ auf Antrag des Staatsrates,
 verordnet:
 
 1. Kapitel: Zweck und Geltungsbereich
-Art. 1
+Art. 11
 Zweck
-Dieses Gesetz bestimmt im Kanton die Anwendungsmodalitäten der Bundesgesetzgebung über die Kontrolle der Lebensmittel und Gebrauchsgegenstände
-und des Milchwirtschaftsbeschlusses betreffend der Qualitätskontrolle der
-Produktion und Verarbeitung von Milch und Milchprodukten.
+Das vorliegende Gesetz bestimmt die Anwendungsmodalitäten des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992.
 
 2. Kapitel: Organisation
-Art. 2
+Art. 21
 Staatsrat
 1
 Der Staatsrat ergreift die notwendigen Massnahmen zur Ausführung dieses
 Gesetzes sowie diejenigen, die das Bundesgesetz den Kantonen überträgt.
+1bis
+Er ernennt einen Kantonschemiker, einen Kantonstierarzt sowie die notwendige Anzahl Lebensmittelinspektoren und -kontrolleure, amtlicher Tierärzte und amtlicher Fachassistenten.
 2
-Er regelt die Zusammenarbeit zwischen den Dienststellen des Kantonschemikers, des Kantonstierarztes und dem milchwirtschaftlichen Inspektions- und
-Beratungsdienst (MIBD).
+Er regelt die Zusammenarbeit zwischen dem Kantonschemiker, dem Kantonstierarzt und der mit der Landwirtschaft beauftragten Dienststelle.
 3
 Er übt die Oberaufsicht, unter Vorbehalt des Bundesrechtes, aus.
+Art. 2bis1 Statut
+Das Statut des Kantonschemikers, des Kantonstierarztes, der Lebensmittelinspektoren und -kontrolleure sowie der amtlichen Tierärzte und amtlichen
+Fachassistenten wird durch das Gesetz betreffend das Dienstverhältnis der
+Beamten und Angestellten des Staates Wallis geregelt.
+
+817.1
+-21
+
 Art. 3
 Kantonschemiker
 1
-Der Kantonschemiker leitet die Kontrolle der Lebensmittel, unter Vorbehalt
-der Kompetenzen des Kantonstierarztes und des MIBD.
+Der Kantonschemiker leitet, unter Vorbehalt der Kompetenzen des Kantonstierarztes, die Kontrolle der Lebensmittel.
+2
 Er versieht insbesondere folgende Aufgaben:
-a) Er leitet das kantonale Laboratorium und koordiniert die Tätigkeit der Lebensmittelinspektoren und Lebensmittelkontrolleure.
-
-817.1
--2b) Er führt Kontrollen durch (Inspektionen, Probenerhebungen, Untersuchungen und Beanstandungen) im Sinne von Artikel 24ff LMG.
-c) Er trifft die in den Artikel 28-31 LMG vorgeschriebenen Massnahmen.
-d) Er sorgt für die Ausbildung der Lebensmittelinspektoren und Lebensmittelkontrolleure und organisiert die Prüfungen zum Erwerb von Bescheinigungen und Fähigkeitsausweisen.
-e) Er informiert die Öffentlichkeit und empfiehlt der Bevölkerung, wie sie
+a) er leitet das kantonale Laboratorium und koordiniert die Tätigkeit der Lebensmittelinspektoren und Lebensmittelkontrolleure;
+b) er führt Kontrollen durch (Inspektionen, Probenerhebungen, Untersuchungen und Beanstandungen) im Sinne von Artikel 24 ff. LMG;
+c) er trifft die in den Artikeln 28 bis 31 LMG vorgeschriebenen Massnahmen;
+d) er sorgt für die Ausbildung der Lebensmittelinspektoren und Lebensmittelkontrolleure und organisiert die Prüfungen zum Erwerb von Bescheinigungen und Fähigkeitsausweisen;
+e) er informiert die Öffentlichkeit und empfiehlt der Bevölkerung, wie sie
 sich verhalten soll, wenn die Gesundheit einer unbestimmten Zahl von
-Konsumenten gefährdet ist.
-f) Er kann mittels kantonalem Laboratorium Analysen auf Anfrage des Kantonstierarztes, der öffentlichen Hand oder Dritter durchführen.
-Art. 4
+Konsumenten gefährdet ist;
+f) er kann mittels dem kantonalem Laboratorium Analysen auf Anfrage des
+Kantonstierarztes, der öffentlichen Hand oder Dritter durchführen.
+Art. 41
 Kantonstierarzt
 1
-Der Kantonstierarzt kontrolliert die Haltung, den Transport und die Schlachtung der Tiere sowie das Fleisch, das für den Export bestimmt ist.
+Der Kantonstierarzt leitet die Kontrolle im Bereich der Haltung und Schlachtung der Tiere.
 2
 Wenn die Schlachtung und die Fleischverarbeitung in denselben Gebäulichkeiten vorgenommen werden, obliegt die Kontrolle der Fleischverarbeitung
 dem Kantonstierarzt.
 3
-Er versieht in seinem Tätigkeitsbereich die Aufgaben von Artikel 3, Absatz
-3.
+Er versieht in seinem Tätigkeitsbereich die Aufgaben von Artikel 3 Absatz 3.
 4
-Er genehmigt die Bau- oder Umbaupläne für kleine Schlachtanlagen und
-erteilt die Bewilligung zum Betrieb von Schlachtanlagen.
+Er versieht die in Artikel 54 der Bundesverordnung über das Schlachten und
+die Fleischkontrolle vom 23. November 2005 (VSFK) vorgeschriebenen Aufgaben.
 5
-In der Funktion als Fleischinspektor leitet er die Aufgaben, wie sie im Artikel 48 der eidgenössischen Fleischhygieneverordnung (FHyV) enthalten sind.
-Art. 5
-Inspektoren
+Er koordiniert die Tätigkeit der amtlichen Tierärzte und amtlichen Fachassistenten.
+Art. 51
+Inspektoren und Kontrolleure
 1
-Die Lebensmittelinspektoren und Fleischkontrolleure führen die Kontrollaufgaben aus, die ihnen vom Kantonschemiker bzw. vom Kantonstierarzt
-anvertraut werden.
+Die Lebensmittelinspektoren und -kontrolleure, die amtlichen Tierärzte und
+amtlichen Fachassistenten führen die Kontrollaufgaben aus, die ihnen vom
+Kantonschemiker bzw. vom Kantonstierarzt übertragen werden.
 2
 Sie treffen die von den Artikeln 28-30 LMG vorgeschriebenen Massnahmen
 und teilen ihre Entscheide unverzüglich dem Kantonschemiker bzw. dem
@@ -89,43 +95,19 @@ Kantonstierarzt mit.
 In der Ausübung ihrer Funktion haben die Ausführungsorgane der Kontrolle
 der Lebensmittel und Gebrauchsgegenstände die Eigenschaft von Beamten der
 gerichtlichen Polizei.
-Art. 6
+Art. 61
 Gemeinden
 1
-Die Gemeinden setzen im Prinzip auf Antrag des Kantonschemikers oder des
-Kantonstierarztes die notwendigen Kontrolleure ein, die es zum Vollzug des
-LMG auf ihrem Gebiet braucht. Wenn nötig, arbeiten sie gemäss Gesetz über
-die Gemeindeordnung zusammen. Die Gemeinden können die Lebensmittelkontrolle dem Staat anvertrauen.
-2
-Die Kontrolleure sind in wissenschaftlichen und technischen Belangen dem
-Kantonschemiker oder dem Kantonstierarzt unterstellt.
-3
-Die Zahl der Kontrolleure nach Absatz l wird so festgesetzt, dass eine regelmässige und gründliche Kontrolle der kontrollpflichtigen Unternehmen gewährleistet ist.
+Die Gemeinden können einen amtlichen Pilzkontrolleur ernennen.
+Absätze 2 bis 5: Aufgehoben
 
 817.1
--34
+-36
 
-Die Gemeinden können einen amtlichen Pilzkontrolleur ernennen.
-Sie aktualisieren das Verzeichnis der kontrollpflichtigen Unternehmen und
-Betriebe auf Gemeindegebiet und übermitteln es dem Kantonschemiker.
-6
 Die öffentliche Ausschreibung von neuen Betrieben sowie die baulichen
 Veränderungen müssen ohne Verzug dem Kantonschemiker gemeldet werden.
-5
-
-Art. 7
-Milchwirtschaftlicher Kontroll- und Beratungsdienst
-1
-Die Qualitätskontrolle der Produktion und Verarbeitung von Milch und
-Milchprodukten kann ganz oder teilweise durch den MIBD ausgeführt werden. Die Modalitäten der Kontrolle bilden Gegenstand einer staatsrätlichen
-Verordnung.
-2
-Wenn der MIBD Verstösse gegen das Lebensmittelrecht feststellt, informiert
-er umgehend den Kantonschemiker oder den Kantonstierarzt.
-3
-Das zuständige Departement kann Vereinbarungen mit den Nachbarkantonen
-abschliessen, welche sich auf den gemeinsamen Vollzug von bestimmten
-MIBD-Aufgaben beziehen.
+Art. 71
+Aufgehoben
 Art. 8
 Koordination
 1
@@ -157,32 +139,25 @@ Die Organisation der Bildungskurse erfolgt zu Lasten des Staates. Er kann
 gemeinsam Kurse mit anderen Kantonen oder Organisationen durchführen.
 
 4. Kapitel: Finanzierung
-Art. 11
+Art. 111
 Kostenverteilung
 1
-Unter Vorbehalt von Absatz 3 trägt der Staat die Kosten, welche durch die
-Kontrolle des kantonalen Laboratoriums oder der kantonalen Dienststelle für
-
-817.1
--4Veterinärwesen von Lebensmittel, Gebrauchsgegenstände und Fleisch verursacht werden.
-2
-Die Gemeinden, welche eine örtliche Inspektion der Lebensmittelgeschäfte
-eingeführt haben, sowie die Gemeinden, welche Fleischkontrolleure ernannt
-haben, tragen die Kosten alleine.
-3
-Die Gemeinden, welche eine solche Inspektion nicht eingeführt haben, bezahlen dem Staat einen Beitrag an den Kontrollkosten prorata ihrer Bevölkerung und der kontrollpflichtigen Unternehmen und Betriebe, der vom Staatsrat
-festgelegt wird.
-4
-Die Fleischkontrolleure werden durch die Gemeinden entschädigt. Sie fordern diese Beträge von den Verursachern ein.
-Art. 12
+Die Kontrollkosten werden den Gemeinden pro rata ihrer Bevölkerung und
+der kontrollpflichtigen Unternehmen und Betriebe in Rechnung gestellt. Der
+Betrag wird vom Staatsrat durch Beschluss festgelegt .
+Absätze 2 bis 4: Aufgehoben
+Art. 121
 Gebühren
 1
 Für Inspektionen, Kontrollen, Dienstleistungen und Bewilligungen gemäss
 Artikel 45 Absatz 2 LMG sowie für Untersuchungen auf Anfrage Dritter werden Gebühren erhoben.
 2
 Die Gebühren werden fakturiert gemäss den für die amtliche Lebensmittelkontrolle festgelegten Tarif des Verbandes der Kantonschemiker der Schweiz.
-3
-Der Staatsrat legt die Gebühren für Fleischuntersuchungen gemäss dem vorgegebenen Rahmen von Artikel 58 FHyV fest.
+
+817.1
+-43
+
+Der Staatsrat legt die Gebühren für die Schlachttier- und Fleischuntersuchung gemäss dem vorgegebenen Rahmen von Artikel 63 VSFK fest.
 
 5. Kapitel: Rechtsmittel
 Art. 13
@@ -190,7 +165,7 @@ Einsprache
 1
 Gegen Verfügungen betreffend Beanstandung einer Ware (Art. 28 LMG),
 andere Beanstandungen (Art. 29 LMG) oder Anordnung von vorsorglichen
-Massnahmen (Art. 30 LMG) kann schriftlich Einsprache bei der Verfügungsinstanz erhoben werden.
+M assnahmen (Art. 30 LMG) kann schriftlich Einsprache bei der Verfügungsinstanz erhoben werden.
 2
 Die Einsprachefrist beträgt fünf Tage.
 3
@@ -212,10 +187,7 @@ Aufschiebende Wirkung
 1
 Grundsätzlich hat die Einsprache und die Beschwerde gegen Verfügungen in
 Anwendung des LMG keine aufschiebende Wirkung zur Folge.
-
-817.1
--52
-
+2
 Falls die Verfügungs- oder Beschwerdeinstanz der Beschwerde aufschiebende Wirkung erteilt, kann sie von Amtes wegen vorsorgliche Massnahmen
 ergreifen.
 
@@ -231,7 +203,10 @@ Sofortige Schliessung von Betrieben
 Der Kantonschemiker ist zuständig für die sofortige Schliessung von Geschäften und Unternehmen im Bereiche Lebensmittel und Gebrauchsgegenstände sowie den Gastwirtschaftsbetrieben, wenn Bedingungen vorherrschen,
 die eine unmittelbare und grosse Gefährdung der öffentlichen Gesundheit
 darstellen.
-2
+
+817.1
+-52
+
 Der Kantonstierarzt ist zuständig für die sofortige Schliessung von Schlachtanlagen, falls die Bedingungen gemäss Absatz 1 erfüllt sind.
 Art. 18
 Strafanzeige
@@ -254,11 +229,25 @@ Inkraftsetzung
 Das vorliegende Gesetz wird zum Vollzug des Bundesrechts erlassen und
 unterliegt nicht der Volksabstimmung.
 2
-Dieses Gesetz tritt mit Veröffentlichung im Amtsblatt in Kraft 1.
+Dieses Gesetz tritt mit Veröffentlichung im Amtsblatt in Kraft.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 21. Mai
 1996.
 Der Präsident des Grossen Rates: Hermann Fux
 Die Schriftführer: Herbert Marty, Florian Boisset
-1
+Titel und Änderungen
 
-Inkrafttreten am 1. September 1996.
+Publikation
+
+G betreffend die Anwendung des BG über Lebensmittel und Gebrauchsgegenstände vom 21.
+Mai 1996
+GS/VS 1996, 189
+1
+Änderung vom 13. November 2008: a.: Art. 7; n.:
+Art. 2bis; n.W.: Art. 1-6, 11, 12
+Abl. Nr. 50/2008
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+In Kraft
+
+1.9.1996
+1.1.2009
