@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177256/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/177257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 30 décembre 1958
 (Entrée en vigueur : 1 er avril 1959)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 15 de la loi générale sur les contributions publiques (ci-après : LCP),
+vu l’article 15 de la loi générale sur les contributions publiques, du 9 novembre 1887 (ci-après : la loi),
 arrête :
 
 1re partie Impôts cantonaux
@@ -35,7 +35,7 @@ Chapitre III(196)
 
 Chapitre IV(11) Contrôle de l’impôt
 Art. 10(11) Attributions et compétences
-1 En application notamment des articles 333 à 337 LCP, les contrôleurs de l’impôt :
+1 En application notamment des articles 333 à 337 de la loi, les contrôleurs de l’impôt :
 a) procèdent au contrôle des déclarations d’impôt qui leur sont transmises à cet effet;
 b) demandent directement et sous leur signature tous renseignements et documents utiles à leur mission;
 c) se mettent en communication directement avec les contribuables, leurs ayants droit, leur mandataire ou représentant légal, soit verbalement, soit par écrit; convoquent
@@ -291,28 +291,28 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(212) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2008 :
+Art. 11C(215) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2009 :
 1.
 
-79% 24.
+80% 24.
 
 2.
 
-54%
+55%
 
 20% 25.
 Anières
 
 3.
 
-73%
+68%
 Hermance
 
 80% 26.
 Avully
 
-68%
+71%
 Jussy
 
 4.
@@ -320,20 +320,20 @@ Jussy
 80% 27.
 Avusy
 
-80%
+77%
 Laconnex
 
 5.
 
-74% 28.
+77% 28.
 Bardonnex
 
 6.
 
-66%
+63%
 Lancy
 
-65% 29.
+68% 29.
 Bellevue
 
 7.
@@ -344,7 +344,7 @@ Meinier
 78% 30.
 Bernex
 
-37%
+38%
 Meyrin
 
 8.
@@ -357,15 +357,15 @@ Carouge
 80%
 Onex
 
-59% 32.
+58% 32.
 Cartigny
 
 10.
 
-64%
+63%
 Perly-Certoux
 
-25% 33.
+20% 33.
 Céligny
 
 11.
@@ -378,7 +378,7 @@ Chancy
 
 12.
 
-27%
+26%
 Pregny-Chambésy
 
 27% 35.
@@ -389,15 +389,15 @@ Chêne-Bougeries
 28%
 Presinge
 
-68% 36.
+70% 36.
 Chêne-Bourg
 
 14.
 
-77%
+74%
 Puplinge
 
-61% 37.
+57% 37.
 Choulex
 
 15.
@@ -405,7 +405,7 @@ Choulex
 80%
 Russin
 
-80% 38.
+79% 38.
 Collex-Bossy
 
 16.
@@ -418,7 +418,7 @@ Collonge-Bellerive
 
 17.
 
-73%
+75%
 Soral
 
 20% 40.
@@ -426,7 +426,7 @@ Cologny
 
 18.
 
-50%
+56%
 Thônex
 
 80% 41.
@@ -434,7 +434,7 @@ Confignon
 
 19.
 
-45%
+43%
 Troinex
 
 28% 42.
@@ -445,7 +445,7 @@ Vandoeuvres
 
 20.
 
-75% 43.
+73% 43.
 Dardagny
 
 21.
@@ -466,14 +466,14 @@ Genthod
 
 23.
 
-53%
+54%
 Veyrier
 
-33%
+44%
 Grand-Saconnex
 
-Art. 12(212) Péréquation centimes additionnels 2008
-Le nombre de centimes additionnels à percevoir en 2008 au profit du fonds de péréquation financière intercommunale est de 45. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(215) Péréquation centimes additionnels 2009
+Le nombre de centimes additionnels à percevoir en 2009 au profit du fonds de péréquation financière intercommunale est de 44,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -823,12 +823,12 @@ b) fabrication et gros
 
 87. Ingénieurs, agents de brevets, bureaux techniques et géologues
 
-1,2(201)
+0,9(216)
 
 88. (114)
 89. Instituts d’éducation physique, saunas
 
-2,3(191)
+1,7(216)
 
 90. Jeux automatiques, salons de jeux
 
@@ -891,17 +891,18 @@ b) conseil, analyse et programmation
 
 0,8(205)
 
-104. Musique (instruments, disques, partitions, accordage et enregistrement)
+104. Musique (instruments, partitions, accordage et studio d’enregistrement)
 105. Nettoyage, imprégnation de sols et désinfection
 
-0,8(191)
-1,3(201)
+1,0(216)
+1,0(216)
 
 106. (107)
 107. (213)
+
 108. Antiquaires, galeries de tableaux et d’objets d’art
 
-0,8(213)
+0,5(216)
 
 109. (213)
 110. Oiselleries
@@ -945,7 +946,7 @@ b) conseil, analyse et programmation
 121. (114)
 122. Pharmacies
 
-1,1(191)
+1,0(216)
 
 123. Photographie
 a) appareils et fournitures (détail et gros)
@@ -1016,40 +1017,40 @@ c) dessinateurs, graphistes, maquettistes
 1,6(205)
 
 137. (114)
-138. Radios, appareils audiovisuels
+138. Appareils et supports audio et visuels
 
-0,6(191)
+0,9(216)
 
 139. Ramoneurs
 
-5,0(186)
+5,6(216)
 
-140. Gérances d’immeubles
+140. Régies et agences immobilières (s/commissions de régie et honoraires)
 
-1,4(191)
+1,9(216)
 
 141. (107)
 142. (114)
 143. Renseignements, conseils commerciaux
 et autres services
 
-3,1(210)
+1,6(216)
 
-144. Représentants, import-export
+144. Achats et ventes à l’étranger
 
-0,4(180)
+0,3(216)
 
-145. Sables et graviers
+145. Sables et graviers (en gros)
 
-1,2(191)
+1,7(216)
 
 146. Salons de coiffure et instituts de beauté
 
-1,5(201)
+1,0(216)
 
 147. Serrureries et constructions métalliques
 
-1,3(180)
+1,2(216)
 
 148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
 
@@ -1060,7 +1061,7 @@ et autres services
 
 a) sociétés de service, bureaux de liaison
 
-4,5(180)
+3,0(216)
 
 b) société de base
 
@@ -1068,7 +1069,7 @@ b) société de base
 
 151. Sport (articles de sport)
 
-0,6(191)
+0,5(216)
 
 152. (114)
 153.
@@ -1080,7 +1081,7 @@ Tabac (grossistes et manufactures)
 
 0,8(210)
 0,8(210)
-0,8(180)
+0,7(216)
 
 156. Tapis
 
@@ -1120,18 +1121,18 @@ c) transporteurs divers
 
 164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
 
-0,9(201)
+0,8(216)
 
 165. Treillageurs, stores et clôtures
 
-0,7(186)
+1,0(216)
 
 166. (107)
 167. (114)
 168. (213)
 169. Vitrerie, miroiterie et encadrements
 
-2,5(180)
+1,4(216)
 
 2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰ sous réserve d’un taux différent fixé pour un groupe professionnel
 particulier.(107)
@@ -1143,7 +1144,7 @@ production, cette part est taxée au taux des ventes au détail si un tel taux e
 Art. 12B(119) Intensité de rendement
 Lors de la détermination de l’intensité de rendement au sens de l’article 307B, alinéa 4, de la loi, les principes suivants sont appliqués :
 a) les charges fiscales directes et indirectes, les charges financières, sauf celles des entreprises à caractère financier, les amortissements et la constitution de provisions non
-justifiées par l’usage commercial, ne sont pas des charges retenues pour la détermination du résultat net d’exploitation;
+justifiés par l’usage commercial, ne sont pas des charges retenues pour la détermination du résultat net d’exploitation;(216)
 b) les produits financiers, sauf ceux des entreprises à caractère financier, et les produits provenant de la dissolution de réserves ou de provisions non justifiées par l’usage
 commercial, ne sont pas des produits retenus pour la détermination du résultat net d’exploitation;
 c) les disparités comptables propres à la forme juridique particulière de chaque entreprise sont rectifiées. Il est notamment tenu compte d’une charge forfaitaire correspondant à la
@@ -1167,8 +1168,8 @@ f) 3 représentants des milieux économiques.
 Art. 13A(119)
 Les membres de la commission reçoivent pour les séances auxquelles ils ont assisté une indemnité dont le montant est fixé par le Conseil d’Etat.
 
-3e partie(64) Perception et recours
-Chapitre I(64) Perception des frais
+3e partie(64) Perception(217)
+Chapitre I(217)
 Art. 14(166) Frais, émoluments, prix des documents
 Les frais, les émoluments et le prix des documents perçus par l’administration fiscale cantonale sont fixés comme suit :
 1. Frais
@@ -1189,7 +1190,7 @@ b) support informatique pour déclaration
 
 30 F
 
-c) rappel recommandé (art. 331 LCP) :
+c) rappel recommandé (art. 331 de la loi) :
 1° pour déclaration
 
 30 F
@@ -1295,41 +1296,8 @@ g)
 
 formules éditées par l’administration fédérale des contributions, selon les tarifs fixés par l’administration fédérale
 
-Chapitre II Recours
-Art. 15 Commission cantonale de recours en matière d’impôts cantonaux et communaux
-Organisation
-
-1 La commission cantonale de recours en matière d’impôts, instituée par les articles 351 à 358 de la LCP, se constitue en trois sous-commissions chargées d’examiner respectivement
-les recours formés par les personnes morales, les recours formés par les personnes physiques et les recours en matière de taxe professionnelle communale.(26)
-2 La commission désigne son président et son vice-président, en application de l’article 354, alinéa 1, LCP. Elle leur confère à chacun la présidence d’une sous-commission et désigne
-le président de la troisième sous-commission.
-Art. 16
-La commission et les sous-commissions sont convoquées à la demande de leurs présidents respectifs ou, à défaut, par le secrétaire de la commission.
-Art. 17
-1 En cas d’absence d’un commissaire, le président d’une sous-commission peut faire appel à un suppléant pris parmi les membres des autres sous-commissions.
-2 Aucune séance ne peut être tenue sans la présence de deux membres réguliers au moins de la sous-commission.
-Art. 18 Procédure
-Instruction préparatoire
-
-1 Les sous-commissions sont compétentes pour toutes les mesures d’instruction. (24)
-2 Leurs préavis sont soumis à la commission de recours qui rend sa décision.
-Art. 19
-1 Dès l’arrivée d’un recours, le secrétaire en accuse réception au recourant, en fait l’inscription au rôle et en donne connaissance au président de la sous-commission compétente qui
-fixe le délai accordé au département des finances (167) ou à l’administration communale pour la préparation de son rapport.
-2 Le département est tenu de joindre à son rapport toute la documentation nécessaire et l’autorité communale doit annexer à son rapport le dossier de l’affaire et un tableau comparatif
-comprenant les autres contribuables de la même catégorie ainsi que les éléments de taxation.
-3 Sur demande motivée du département ou de l’autorité communale, les sous-commissions peuvent accorder des prolongations de délai.
-Art. 20
-Dans chaque sous-commission et pour chaque cas de recours, le président désigne un commissaire chargé de rapporter et auquel le dossier est remis en principe huit jours avant la
-séance de délibération de la sous-commission.
-Art. 21 Délibérations de la commission et de sous-commissions
-Les sous-commissions instruisent les recours et procèdent aux auditions. (24)
-Art. 22(24)
-Lorsqu’un complément d’instruction est nécessaire, une sous-commission peut déléguer à l’un de ses membres le soin d’y pourvoir.
-Art. 23 Décisions
-1 Le secrétaire de la commission est chargé de la rédaction de la décision. (24)
-2 La décision est signée par le président et le secrétaire de la commission.
-3 Elle est signifiée en copie certifiée conforme, par lettre recommandée avec accusé de réception.
+Chapitre II(217)
+[Art. 15, 16, 17, 18, 19, 20, 21, 22, 23] (217)
 Art. 24(28)
 Art. 25(194)
 
@@ -1337,8 +1305,7 @@ Art. 25(194)
 Chapitre I Taxe personnelle
 Art. 26(10) Désignation des institutions d’assistance privée
 Les personnes régulièrement assistées par les institutions de bienfaisance privées genevoises, confédérées ou étrangères, domiciliées à Genève, qui ont pour but l’assistance des
-
-indigents, sont exemptées de la taxe personnelle conformément à l’article 377, lettre d, LCP.
+indigents, sont exemptées de la taxe personnelle conformément à l’article 377, lettre d, de la loi.
 Art. 27 Chômeurs
 1 Les contribuables qui ont chômé plus de six mois dans une année et qui n’ont pas d’autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
 demander l’exonération de la taxe personnelle pour ladite année.
@@ -1368,6 +1335,7 @@ Art. 29A(211) Identification du chien
 Tout chien doit être porteur, pour être identifié, outre de la puce électronique prévue par la loi, d'une médaille avec le nom, l’adresse et le numéro de téléphone de son propriétaire.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
+
 Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
@@ -1378,14 +1346,14 @@ Le département des institutions (208), soit pour lui l’office cantonal des au
 moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
-a) pour les voitures de tourisme (art. 415 LCP) : 0,045 kW/cm 3
-b) pour les motocycles, tricycles et quadricycles (art. 418 LCP) : 0,055 kW/cm 3
+a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3
+b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 kW/cm 3
 2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d’obtenir les kW fiscalement imposables.
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur
 détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département des institutions(208).
-2 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422 al.1
-LCP), s’ils sont utilisés exclusivement pour l’activité foraine.
+2 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422,
+al. 1, de la loi), s’ils sont utilisés exclusivement pour l’activité foraine.
 3 Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice
 d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département des
 institutions(208) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
@@ -1401,7 +1369,7 @@ Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau
 [Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
-2 Pour bénéficier du tarif prévu à l’article 421 de la LCP, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des automobiles et de la navigation (214) une
+2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des automobiles et de la navigation (214) une
 attestation signée du médecin cantonal, établissant qu’après examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de confort que
 l’on peut exiger d’une ambulance.
 Art. 37(193) Plaques professionnelles et plaques d’essai
@@ -1415,10 +1383,9 @@ e) 130 F pour les remorques et semi-remorques.
 a) 50 F pour les motocycles, y compris les motocycles légers;
 b) 25 F pour les motocycles légers seulement;
 c) 50 F pour les tracteurs agricoles et les véhicules agricoles;
-
 d) 200 F pour les autres véhicules à moteur;
 e) 50 F pour les remorques et semi-remorques.
-3 Les articles 413, 423, 424, 425, 429, 430 et 430A LCP sont applicables aux impôts prévus par le présent article.
+3 Les articles 413, 423, 424, 425, 429, 430 et 430A de la loi sont applicables aux impôts prévus par le présent article.
 Art. 38(46)
 Art. 39(2) Barème applicable
 Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
@@ -1445,13 +1412,14 @@ contrôle.(136)
 Art. 43(193) Non-paiement de l’impôt
 1 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
+
 Art. 44(90) Changement de domicile
 Les détenteurs de bateaux ont l’obligation d’annoncer au département des institutions (208) dans un délai de 15 jours, tout changement de domicile ou de lieu de stationnement du
 bateau.
 Art. 45(90) Modification du bateau
 Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, au département des institutions. (208)
 Art. 45A(193) Délégation de compétence
-Toutes les opérations qui incombent au département des institutions (208) en vertu des articles 432 à 437C LCP ainsi qu’en vertu des articles 40 à 45 du présent règlement sont
+Toutes les opérations qui incombent au département des institutions (208) en vertu des articles 432 à 437C de la loi ainsi qu’en vertu des articles 40 à 45 du présent règlement sont
 effectuées par l’office cantonal des automobiles et de la navigation(214).
 
 Chapitre IV(125)
@@ -1462,7 +1430,7 @@ Art. 58(9) Taux de la taxation
 Le taux de la taxation annuelle du capital assuré par les compagnies d’assurance contre l’incendie qui opèrent dans le canton, à titre de contribution aux frais nécessités par le service
 de sûreté contre l’incendie, est fixé à 0,05‰; soit 5 centimes par mille francs.
 
-Chapitre VI Dispositions finales
+Chapitre VI Dispositions finales et transitoires
 Art. 59 Clause abrogatoire
 Sont abrogés les arrêtés et règlements suivants dont le texte est incorporé dans le présent règlement :
 1° règlement concernant la taxe imposée aux personnes domiciliées à l’étranger et travaillant sur le territoire genevois, du 22 novembre 1955;
@@ -2161,6 +2129,9 @@ n.t. : 28, 29
 n.t. : 12A/1 (n° 3, 5, 7, 8, 9, 11, 12, 14, 15, 16, 31, 34, 42, 44, 47, 63, 66, 68, 70, 80, 85, 108, 117), 13/a;
 a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129, 130, 168)
 214. n.t. : rectification selon 7C/1, B 2 05 (30, 32/7a, 32/7b, 32/7c, 36/2, 45A)
+215. n.t. : 11C, 12
+216. n.t. : 12A/1 (n° 87, 89, 104, 105, 108, 122, 138, 139, 140, 143, 144, 145, 146, 147, 150/a, 151, 155, 164, 165, 169), 12B/a
+217. n.t. : 3 e partie (note);
 
 07.04.1993
 15.09.1993
@@ -2291,5 +2262,13 @@ a. : 12A/1 (n° 2, 4, 6, 23, 24, 25, 30, 45, 72, 82, 83, 92, 107, 109, 127, 129,
 01.01.2008
 
 11.11.2008
+08.12.2008
+15.12.2008
+15.12.2008
 
 11.11.2008
+01.01.2009
+01.01.2009
+01.01.2009
+
+a. : chap. I de la 3 e partie, chap. II de la 3 e partie, 15, 16, 17, 18, 19, 20, 21, 22, 23
