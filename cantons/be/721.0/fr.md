@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/107925/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -382,11 +382,12 @@ communales.
 2 Les distances à la limite à respecter par rapport à d'autres constructions et installations ou à des biens-
 
 fonds voisins sont fixées dans les prescriptions communales.
-3 Les distances par rapport aux routes sont régies par la loi sur la construction et l'entretien des routes
+3 Les distances par rapport aux routes sont régies par la loi du 4 juin 2008 sur les routes (LR) [RSB
 
-[RSB 732.11] et par les prescriptions communales s'y rapportant; les distances par rapport aux lacs et
-rivières sont régies par la loi sur l'aménagement des eaux [RSB 751.11; teneur du 14. 2. 1989] et celles par
-rapport à la forêt, par la législation sur les forêts.
+732.11] [Teneur du 4. 6. 2008] et par les prescriptions communales s'y rapportant; les distances par rapport
+aux lacs et rivières sont régies par la loi sur l'aménagement des eaux [RSB 751.11; teneur du 14. 2. 1989] et
+
+celles par rapport à la forêt, par la législation sur les forêts.
 4 Les dispositions particulières relatives aux distances à la limite figurant dans les lois fédérales et
 
 d'autres lois cantonales ainsi que dans les plans d'alignement (art. 90 et 91) sont réservées.
@@ -695,8 +696,8 @@ lorsqu'aucun intérêt public ou lié aux rapports de voisinage ne s'y oppose;
 
 c
 
-dans le cas de constructions placées au bord des routes, des eaux ou des forêts, lorsque
-l'autorité compétente a donné son accord.
+dans le cas de constructions placées au bord des eaux ou des forêts, lorsque l’autorité
+compétente a donné son accord. [Teneur du 4. 6. 2008]
 
 2 L'autorisation peut être révoquée en tout temps sans dédommagement.
 3 Les articles 81 à 84 s'appliquent aux dérogations accordées pour de petites constructions hors de la
@@ -819,17 +820,15 @@ examiner les projets de construction qui, selon le décret concernant la procéd
 construire, ne nécessitent que peu de coordination.
 3 Sur demande, le service compétent de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques [Teneur du 29. 10. 1997] accorde la pleine compétence d'octroi du permis de construire aux
-communes de moins de 10 000 habitants qui disposent d'une administration appropriée en matière de
-construction. Sa décision est susceptible de recours administratif devant le Conseil-exécutif. Aux
-communes dotées de cette compétence entière s'appliquent les prescriptions valables pour les grandes
-communes.
+ecclésiastiques accorde la pleine compétence d’octroi du permis de construire aux communes de moins
+de 10 000 habitants qui disposent d’une administration appropriée en matière de construction. Les
+prescriptions valables pour les grandes communes s’appliquent aux communes dotées de cette pleine
+compétence. [Teneur du 10. 4. 2008]
 4 Au sein de la commune, l'octroi du permis de construire relève de la compétence du conseil communal
 
 ou de l'autorité désignée dans le règlement communal.
 Art. 33a [Introduit le 22. 3. 1994]
 3. Connaissances techniques
-
 1 Les communes veillent à acquérir les connaissances techniques nécessaires en matière de droit de la
 
 construction.
@@ -905,6 +904,7 @@ publique au moment où la demande a été déposée. [Teneur du 22. 3. 1994]
 
 prescriptions sont examinées en vertu de ces derniers une fois qu'ils ont été approuvés, pour autant que le
 permis de construire ne puisse pas être octroyé de manière anticipée (art. 37). [Teneur du 22. 3. 1994]
+
 4 Les dispositions régissant la zone réservée (art. 62 s.) sont réservées.
 
 Art. 37 [Teneur du 22. 3. 1994]
@@ -987,18 +987,16 @@ l'autorité communale compétente ont qualité pour recourir.
 3 Les recours en matière de construction sont traités sans retard par la Direction des travaux publics, des
 
 transports et de l'énergie. Elle examine librement le projet de construction et peut, après avoir entendu les
-
 parties, modifier d'office la décision attaquée si celle-ci est entachée de vices importants. [Teneur du 22. 3.
 1994]
-4 La Direction des travaux publics, des transports et de l'énergie statue en dernière instance sur les
 
-recours formulés contre l'octroi d'un petit permis de construire. Les autres décisions rendues sur recours
-en matière de construction peuvent être attaquées par voie de recours au Tribunal administratif. Le 2e
-alinéa s'applique par analogie quant à la qualité pour recourir. [Teneur du 22. 3. 1994]
-5 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21] sont
+4 ... [Abrogé le 10. 4. 2008]
+5 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
-applicables, notamment celles qui concernent la forme et les motifs du recours, la réponse à ce dernier
-devant toutefois être remise dans un délai de 30 jours. [Teneur du 22. 3. 1994]
+(LPJA) [RSB 155.21] sont applicables. La réponse au recours doit être remise dans un délai de trente
+jours. L’alinéa 2 s’applique par analogie à la qualité pour recourir devant le Tribunal administratif. [Teneur
+du 10. 4. 2008]
+
 Art. 41
 ... [Abrogé le 22. 3. 1994]
 Art. 42
@@ -1050,15 +1048,16 @@ travaux, à moins qu'il ne soit déterminant pour la décision sur le permis de 
 de l'autorité communale compétente, à l'intention de l'autorité d'octroi du permis, et comprendre toutes les
 indications nécessaires ainsi que les plans des installations. L'autorité d'octroi du permis statue sans autre
 forme de procès. L'article 38, 1er et 3e alinéas, est applicable par analogie.
-3 La décision peut faire l'objet d'un recours déposé par le requérant auprès de la Direction cantonale
+3 La décision de l’autorité d’octroi du permis peut, dans les trente jours à compter de sa notification, faire
 
-compétente dans les 30 jours à compter de la notification. La Direction statue souverainement.
+l’objet d’un recours déposé par le requérant auprès de la Direction cantonale compétente. [Teneur du 10.
+4. 2008]
 4 Les dispositions divergentes de la législation spéciale sont réservées.
 
 7. Police des constructions
-
 Art. 45
 1. Compétence, tâches
+
 1 L'autorité communale compétente exerce la police des constructions sous la surveillance du préfet.
 
 [Teneur du 25. 11. 2004]
@@ -1139,10 +1138,10 @@ exécuter par des tiers aux frais de l'obligé.
 
 droits de gage déjà inscrits. La collectivité peut faire mentionner l'hypothèque dans le registre foncier.
 Art. 48
-
 4. Décisions de l'autorité cantonale de surveillance
 Si une autorité communale manque à ses obligations en matière de police des constructions et que des
 intérêts publics s'en trouvent menacés, il incombe au préfet d'ordonner à sa place les mesures
+
 nécessaires. [Teneur du 25. 11. 2004]
 Art. 49
 5. Voies de recours
@@ -1290,6 +1289,7 @@ projets.
 informer suffisamment tôt les organes chargés de l'aménagement et les services publics (PTT, entreprises
 de transports publics, services industriels, voirie) des projets de construction d'une certaine ampleur.
 Art. 57
+
 5. Plans
 1 Les plans directeurs des communes, des régions d'aménagement ou des conférences régionales
 
@@ -1362,6 +1362,7 @@ quartier doivent faire l'objet d'un dépôt public pendant au moins 30 jours.
 
 et 35a sont applicables par analogie. Des pourparlers de conciliation doivent être tenus avant la décision
 et, dans les communes où le projet est discuté par le conseil général ou le conseil de ville, avant les
+
 délibérations. [Teneur du 18. 6. 1997]
 3 Si des plans ou prescriptions ayant fait l'objet d'un dépôt public sont modifiés avant ou durant la prise de
 
@@ -1404,10 +1405,9 @@ commune, la région d'aménagement ou la conférence régionale en lui indiquant
 
 Art. 61a [Introduit le 23. 6. 1993]
 6. Voies de droit [Teneur du 22.3. 1994]
-1 L'arrêté d'approbation est susceptible de recours devant la Direction de la justice, des affaires
+1 L’arrêté d’approbation est susceptible de recours devant la Direction de la justice, des affaires
 
-communales et des affaires ecclésiastiques. Celle-ci statue en dernier ressort sous réserve de recours
-devant le Tribunal administratif.
+communales et des affaires ecclésiastiques. [Teneur du 10. 4. 2008]
 2 Ont qualité pour recourir [Alinéa 2 selon teneur du 25. 11. 2004]
 
 a
@@ -1423,24 +1423,9 @@ c
 
 les communes s'agissant des plans et prescriptions régionaux qui les concernent.
 
-3 La voie du recours de droit administratif contre les décisions sur recours de la Direction de la justice, des
+3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques statue en qualité de
 
-affaires communales et des affaires ecclésiastiques est ouverte [Teneur du 22. 3. 1994]
-a
-
-dans la mesure où la Convention européenne de sauvegarde des droits de l'homme et des
-libertés fondamentales exige un jugement rendu par un tribunal indépendant, notamment en cas
-de litige portant sur le droit d'expropriation;
-
-b
-
-si la décision cantonale rendue en dernier ressort est susceptible de recours de droit administratif
-au Tribunal fédéral;
-
-c
-
-si le plan de quartier a valeur de permis de construire. [Introduit le 22. 3. 1994]
-
+dernière instance cantonale sur l’approbation de plans directeurs. [Teneur du 10. 4. 2008]
 4 ... [Abrogé le 22. 3. 1994]
 
 1.3 Zone réservée
@@ -1508,14 +1493,15 @@ désigner le territoire concerné et le but poursuivi par la création de la zon
 la zone réservée ou sa durée de validité est sans raison d'être ou bien que le but poursuivi, figurant dans
 la publication, est inopportun. L'opposition doit être motivée. L'article 35, 2e alinéa, s'applique pour ce qui
 est de la qualité pour former opposition.
-3 La détermination de zones réservées cantonales est susceptible de recours administratif au Conseil-
+3 La détermination d’une zone réservée cantonale est susceptible de recours devant la Direction dont
 
-exécutif. [Teneur du 23. 6. 1993]
+dépend le service qui a rendu la décision portant création d’une telle zone. [Teneur du 10. 4. 2008]
 4 L'article 61a s'applique par analogie à la contestation de zones réservées communales ainsi qu'aux
 
 autres voies de droit. [Introduit le 23. 6. 1993]
 2. Aménagement local
 2.1 Tâches et organisation
+
 Art. 64
 1. Tâches
 1.1 Généralités [Teneur du 22. 3. 1994]
@@ -1692,6 +1678,7 @@ les redevances.
 2 Dans les limites des dispositions légales, les communes peuvent notamment régler de façon plus
 
 détaillée
+
 a
 
 la nature et le degré de l'affectation en matière de construction (art. 4);
@@ -1806,6 +1793,7 @@ Art. 71
 1 Le plan de zones délimite la zone à bâtir et ses subdivisions, la zone agricole, la zone de fermes, la
 
 zone de hameaux ou la zone de maintien de l'habitat rural ainsi que les autres zones d'affectation. Il
+
 désigne en outre les zones à protéger, les zones de danger et les zones de nuisances. [Teneur du 4. 4.
 2001]
 2 En accord avec la Direction cantonale compétente, le plan de zones peut comporter les éléments
@@ -1859,7 +1847,6 @@ affectées à la construction que si leur raccordement à un moyen de transports
 
 Art. 75
 4.4 Liberté de conception lors de projets communs
-
 1 En cas d'élaboration en commun de projets en vue de la construction de plusieurs bâtiments sur un
 
 terrain, les distances à la limite et aux autres bâtiments, l'ordre de construction et la longueur et la largeur
@@ -1953,7 +1940,6 @@ ces moyens de transport.
 2 La réglementation fondamentale détermine la destination et les principes généraux de construction et de
 
 l'aménagement de la zone affectée à des besoins publics.
-
 3 La collectivité compétente décide quels sont les bâtiments et installations qui, dans l'intérêt public,
 
 doivent être construits sur les espaces d'utilité publique qu'elle a délimités en fonction de ses propres
@@ -1967,6 +1953,7 @@ activités de loisirs peuvent être déclarés zones destinées aux installation
 
 usagers, vestiaires, douches, toilettes, dépôts de matériel, abris contre le mauvais temps peuvent être
 construits.
+
 3 Les communes peuvent prévoir dans leur réglementation fondamentale la construction de bâtiments tels
 
 que foyers pour les organisations de jeunesse, halles de sport, etc. Pour ces bâtiments, elles doivent
@@ -2038,6 +2025,7 @@ Art. 80c [Introduit le 4. 4. 2001]
 La commune n'est pas tenue d'assumer les coûts engendrés par la construction, l'exploitation et
 l'entretien d'installations d'équipement supplémentaires destinées à des constructions et à des installations
 au sens de l'article 80a.
+
 Art. 81
 10. Exceptions en vertu de l'article 24 LAT [Teneur du 4. 4. 2001]
 1 Des dérogations aux prescriptions régissant l'affectation peuvent être accordées hors de la zone à bâtir
@@ -2096,7 +2084,6 @@ cantonale. [Teneur du 25. 11. 2004]
 4 Les décisions dérogatoires peuvent être attaquées en même temps que la décision en matière de
 
 construction par le biais d'un recours adressé à la Direction des travaux publics, des transports et de
-
 l'énergie; l'article 40 est applicable.
 Art. 85
 13. Zones de fermes
@@ -2112,6 +2099,7 @@ exploitation agricole conventionnelle et s'ils ne nuisent pas notablement à l'h
 3 Il est autorisé de supprimer une zone de fermes avant l'échéance d'un délai de 15 ans uniquement si les
 
 moyens d'existence de l'entreprise agricole ne suffisent plus ou si la modification des besoins en matière
+
 d'aménagement local l'exige d'urgence.
 4 En cas de suppression anticipée, des redevances restent dues pour l'équipement technique et les
 
@@ -2240,15 +2228,13 @@ en matière de distances à la limite.
 2 Les communes déterminent si et dans quelle mesure certains éléments de construction, des
 
 installations mobiles apposées sur le bâtiment ou des installations souterraines peuvent dépasser
-l'alignement prescrit. Lorsque de telles dispositions font défaut, les prescriptions de la loi sur la
-construction et l'entretien des routes [RSB 732.11] se rapportant à l'utilisation de la zone d'interdiction de
-construire s'appliquent en matière de distance par rapport aux routes publiques; la distance par rapport
-aux biens-fonds voisins est régie par les dispositions de la loi [RSB 211.1] sur l'introduction du Code civil
-suisse [RS 210].
+l'alignement prescrit. Lorsque de telles dispositions font défaut, les prescriptions de la loi sur les routes
+[RSB 732.11] [Teneur du 4. 6. 2008] se rapportant à l'utilisation de la zone d'interdiction de construire
+s'appliquent en matière de distance par rapport aux routes publiques; la distance par rapport aux biensfonds voisins est régie par les dispositions de la loi [RSB 211.1] sur l'introduction du Code civil suisse [RS
+210].
 3 S'il s'avère utile lors de la construction ou de l'aménagement d'une installation de communication, de
 
 déplacer ou d'élargir l'espace réservé à la voie publique, il n'est pas nécessaire de modifier le plan de
-
 quartier, à condition que l'alignement de part et d'autre ne soit pas dépassé. Il faut dans la mesure du
 possible tenir compte des intérêts des riverains.
 4 L'alignement qui définit également la distance par rapport aux forêts (distance à la forêt) ne peut fixer
@@ -2317,7 +2303,6 @@ construire selon un plan de quartier.
 
 projetée s'intègre judicieusement dans l'aménagement général de cette même zone.
 Art. 94 [Teneur du 22. 3. 1994]
-
 3. Procédure [Teneur du 22. 3. 1994]
 1 Le conseil communal introduit la procédure relative au plan de quartier à la demande écrite des
 
@@ -2333,6 +2318,7 @@ d'opposition. L'approbation est régie par l'article 61.
 
 présenter le projet de plan de quartier qu'ils ont élaboré à leurs frais et ont le droit d'exiger qu'il fasse
 immédiatement l'objet d'une procédure d'examen préalable, de mise à l'enquête publique et d'approbation.
+
 5 A la demande des propriétaires fonciers, le conseil communal peut leur confier d'emblée l'élaboration du
 
 plan de quartier.
@@ -2383,7 +2369,6 @@ la justice, des affaires communales et des affaires ecclésiastiques, le Conseil
 territoire d'une commune à une région d'aménagement existante en vue de la planification directrice
 régionale. La commune concernée et les régions d'aménagement entrant en ligne de compte sont
 entendues au préalable. [Introduit le 25. 11. 2004]
-
 4 La commune dont le territoire a été rattaché à une région d'aménagement est tenue de s'acquitter de la
 
 part des frais de la planification directrice régionale qu'elle occasionne. [Introduit le 25. 11. 2004]
@@ -2397,6 +2382,7 @@ harmoniser l'urbanisation et les transports.
 
 planification directrice régionale ne concerne qu'une partie de son périmètre, la conférence régionale peut
 déléguer cette tâche à une sous-conférence dans son règlement d'organisation.
+
 3 Pendant trois ans au plus à compter de l'introduction de la conférence régionale, le canton peut
 
 continuer de subventionner les régions d'aménagement existantes dans la même mesure que
@@ -2457,7 +2443,6 @@ application de l'article 61.
 5 Dans les régions non dotées d'une conférence régionale, le Conseil-exécutif veille à l'élaboration des
 
 CRTU en collaboration avec les conférences régionales des transports et les régions d'aménagement
-
 concernées.
 6 Le Conseil-exécutif édicte la CRTU si elle n'a pas été élaborée dans les délais ou qu'elle ne respecte
 
@@ -2471,6 +2456,7 @@ régionaux.
 3 Les articles 58 ss s'appliquent par analogie à la procédure. La votation populaire facultative est réservée
 
 (art. 150 et 152 LCo [RSB 170.11]).
+
 4. Aménagement cantonal
 Art. 99
 1. Organisation et tâches
@@ -2544,6 +2530,7 @@ contributions fédérales et les frais totaux.
 5 La législation spéciale régit la planification, le financement et la prise de décisions ainsi que les
 
 compétences en vue de la réalisation des différents projets d’infrastructures de transport.
+
 Art. 102
 4. Plan de quartier cantonal
 1 Afin de sauvegarder des intérêts cantonaux ou, s'ils sont menacés, des intérêts régionaux, la Direction
@@ -2582,9 +2569,7 @@ le plan directeur cantonal. [Introduite le 25. 11. 2004]
 [Teneur du 25. 11. 2004]
 3 La décision de la Direction de la justice, des affaires communales et des affaires ecclésiastiques est
 
-susceptible de recours devant le Conseil-exécutif. Celui-ci statue en dernier ressort, sous réserve de
-recours devant le Tribunal administratif dans les cas prévus à l'article 61a, alinéa 3, lettres a à c. [Teneur
-du 25. 11. 2004]
+susceptible de recours devant le Conseil-exécutif. [Teneur du 10. 4. 2008]
 4 Ont qualité pour recourir les opposants dans le cadre des griefs qu'ils avaient invoqués dans leur
 
 opposition ainsi que les communes et les régions d'aménagement ou les conférences régionales [Teneur
@@ -2622,6 +2607,7 @@ des cantons voisins (art. 11, 2e al., LAT [RS 700]).
 Art. 105
 ... [Abrogé le 25. 11. 2004]
 III. Mesures et financement
+
 1. Equipement technique de la zone à bâtir
 Art. 106
 1. Définition; but
@@ -2686,7 +2672,6 @@ d'organes particuliers responsables de l'équipement technique ou si la mise en 
 2 La zone à bâtir doit être équipée dans les 15 ans qui suivent la date de son entrée en vigueur. [Teneur
 
 du 22. 3. 1994]
-
 3 Le conseil communal établit un programme d'équipement indiquant le mode, le moment et les coûts
 
 totaux de l'équipement, de son extension ou de son remplacement au cours des diverses étapes. [Teneur
@@ -2699,12 +2684,12 @@ l'article 108a. [Introduit le 22. 3. 1994]
 
 d'équipement, la commune peut entreprendre elle-même la construction de l'installation aux frais de
 l'organe responsable, après une sommation infructueuse. Les décisions rendues en matière d'exécution
-par substitution sont susceptibles de recours administratif à la Direction spécialisée compétente. Les
-décisions sur recours de cette dernière peuvent être attaquées devant le Tribunal administratif. [Ancien
-alinéa 3]
-
+par substitution sont susceptibles de recours [Teneur du 29. 10. 2008] à la Direction spécialisée
+compétente. Les décisions sur recours de cette dernière peuvent être attaquées devant le Tribunal
+administratif. [Ancien alinéa 3]
 Art. 108a [Introduit le 22. 3. 1994]
 4. Droit à l'équipement technique
+
 1 S'il existe un plan de quartier ou qu'il n'est pas nécessaire, les dispositions suivantes sont applicables:
 
 a
@@ -2770,7 +2755,6 @@ déneigement, du déglacement des trottoirs, des escaliers et des voies de commu
 incomberait à un organe particulier chargé de l'équipement technique. Cet organe agit en accord avec la
 commune.
 Art. 110
-
 5.2 Frais [Teneur du 22. 3. 1994]
 1 Les propriétaires qui construisent sont tenus d'avancer les montants nécessaires pour couvrir la totalité
 
@@ -2795,6 +2779,7 @@ au plus tard, toutefois, 15 ans après l'achèvement des travaux.
 
 fonds est affecté à la construction, mais au plus tard dans le délai défini au 2e alinéa.
 Art. 111
+
 6. Contributions d'équipement des propriétaires fonciers [Teneur du 22. 3. 1994]
 1 Les propriétaires fonciers doivent verser les contributions d'équipement suivantes:
 
@@ -2851,15 +2836,14 @@ Art. 113
 1 Dans sa décision d'octroi du crédit, l'organe communal compétent fixe la part des frais incombant aux
 
 propriétaires fonciers (art. 112, 1er al.). [Teneur du 22. 3. 1994]
-2 La décision concernant la participation financière est rendue publique. Elle peut être portée devant le
+2 La décision concernant la participation financière est rendue publique. Elle est susceptible de recours
 
-préfet par voie de plainte en matière communale. La qualification de la route (équipement général ou
-équipement de détail) sur laquelle est fondée la décision peut être contestée par voie de plainte dans la
+devant le préfet. La qualification de la route (équipement général ou équipement de détail) sur laquelle est
+fondée la décision peut être contestée par voie de recours dans la mesure où elle ne fait pas encore l’objet
+d’une décision exécutoire. [Teneur du 10. 4. 2008]
+3 La décision sur recours du préfet est susceptible de recours devant le Tribunal administratif. [Teneur du
 
-mesure où elle ne fait pas encore l'objet d'une décision exécutoire.
-3 La décision sur plainte peut faire l'objet d'un recours devant le Conseil-exécutif; ce dernier statue
-
-souverainement.
+10. 4. 2008]
 4 La décision exécutoire concernant la participation financière des propriétaires fonciers ne peut plus être
 
 attaquée dans le cadre de la procédure prévue à l'article 114. [Teneur du 22. 3. 1994]
@@ -2868,9 +2852,9 @@ Art. 114
 1 La participation financière de chaque propriétaire foncier (art. 112, 2e al.) est fixée par la commune dans
 
 un plan des contributions et notifiée aux propriétaires, un délai d'opposition de 30 jours étant imparti. Le
-conseil communal statue sur les oppositions. Ses décisions peuvent faire l'objet d'un recours administratif
-devant le préfet, dont les décisions peuvent être portées par voie de recours devant le Tribunal
-administratif.
+conseil communal statue sur les oppositions. Ses décisions peuvent faire l'objet d'un recours [Teneur du
+29. 10. 2008] devant le préfet, dont les décisions peuvent être portées par voie de recours devant le
+Tribunal administratif.
 2 Les frais d'équipement extraordinaires (art. 112, 3e al.) sont mis à la charge des propriétaires débiteurs
 
 en vertu de la décision rendue à cet égard par le conseil communal. Le 1er alinéa est applicable en
@@ -2926,7 +2910,6 @@ Art. 117
 
 [Teneur du 10. 11. 1993] , les services cantonaux compétents et les communes, la région d'aménagement
 ou la conférence régionale [Teneur du 17. 6. 2007] élabore les conceptions et les plans sectoriels
-
 nécessaires à l'équipement et à la mise en valeur des zones réservées à la détente.
 2 Les propriétaires fonciers, les organisations se consacrant à la protection de la nature et du patrimoine,
 
@@ -2938,18 +2921,22 @@ fondamentale en matière de construction des communes ainsi que dans les plans d
 les communes, les régions ou le canton. [Teneur du 17. 6. 2007]
 Art. 118
 3. Exécution; entretien
-1 Les communes veillent à la réalisation conforme aux plans des installations et mesures prévues, y
+1 Les communes veillent à l’exécution conforme aux plans des installations et mesures prévues, y compris
 
-compris le marquage. A cet effet, elles collaborent avec les organisations privées mentionnées à l'article
-117, 2e alinéa et, pour les installations en forêt, avec les organes forestiers.
+le marquage, pour autant que celle-ci n’incombe pas au canton. Elles collaborent à cet effet avec les
+organisations mentionnées à l’article 117, alinéa 2 et, s’agissant d’installations en forêt, avec les organes
+forestiers. [Teneur du 4. 6. 2008]
+
 2 Elles entretiennent les chemins et les installations, à moins qu'en vertu de prescriptions ou de
 
 conventions particulières, l'entretien n'en incombe aux propriétaires ou à des tiers.
-3 Si l'aménagement des chemins ou installations conformément aux plans ou leur entretien approprié sont
+3 Si l’aménagement conforme aux plans des chemins et installations ou leur entretien conforme aux
 
-remis en question, et si des intérêts publics s'en trouvent considérablement atteints, la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] peut, après
-d'infructueuses sommations, ordonner l'exécution par substitution aux frais des intéressés.
+règles de l’art est remis en cause et si de ce fait, des intérêts publics s’en trouvent considérablement
+atteints, la Direction de la justice, des affaires communales et des affaires ecclésiastiques peut, après
+sommation restée sans effet, ordonner l’exécution par substitution aux frais des assujettis. Pour les pistes
+cyclables, les chemins pour piétons et les chemins de randonnée pédestre, la compétence appartient à la
+Direction des travaux publics, des transports et de l’énergie. [Teneur du 4. 6. 2008]
 3. Remaniement parcellaire de terrains à bâtir, rectification de limites, libération de servitudes
 Art. 119
 1. Remaniement parcellaire de terrains à bâtir
@@ -2958,7 +2945,7 @@ Art. 119
 
 d'affectation (art. 57, 2e al.) l'exige, ainsi que lorsque la répartition des biens-fonds est désavantageuse, en
 cas de rénovation de vieilles villes ou de quartiers (art. 128, 1er al., lit. d) et en cas d'acquisition de terrains
-lors des constructions de route (art. 20 de la loi sur la construction et l'entretien des routes [RSB 732.11]).
+lors des constructions de route (art. 19 à 21 LR [RSB 732.11]) [Teneur du 4. 6. 2008] .
 2 Le remaniement parcellaire de terrains à bâtir consiste en une nouvelle répartition des biens-fonds de la
 
 zone à bâtir ainsi qu'en une redistribution de la propriété et des autres droits réels qui y sont liés.
@@ -2997,7 +2984,6 @@ gré à gré.
 Art. 121
 1.3 Remaniement de gré à gré
 Si tous les intéressés ont donné leur accord au remaniement prévu, ils peuvent procéder à un
-
 remaniement de gré à gré, conformément aux dispositions du décret, sans qu'il soit nécessaire de
 constituer un syndicat de remaniement.
 Art. 122
@@ -3011,8 +2997,8 @@ comme ayant donné leur accord s'ils n'ont pas préalablement refusé par écrit
 compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29. 10. 1997] .
 3 Les décisions de l'assemblée constitutive ou les décisions prises par d'autres assemblées du syndicat
 
-sont susceptibles de recours administratif au service compétent de la Direction des travaux publics, des
-transports et de l'énergie [Teneur du 29. 10. 1997] . [Teneur du 17. 9. 1992]
+sont susceptibles de recours [Teneur du 29. 10. 2008] au service compétent de la Direction des travaux
+publics, des transports et de l'énergie [Teneur du 29. 10. 1997] . [Teneur du 17. 9. 1992]
 4 Les décisions sur recours et les décisions d'approbation du service compétent de la Direction des
 
 travaux publics, des transports et de l'énergie [Teneur du 29. 10. 1997] peuvent être attaquées
@@ -3023,8 +3009,8 @@ conformément aux dispositions de la loi sur la procédure et la juridiction adm
 redistribution et le montant d'éventuelles indemnités de compensation de même que contre la clé de
 répartition des frais du remaniement. La commission de remaniement constituée par le syndicat examine
 les oppositions, cherche à concilier les parties, et vide les oppositions encore pendantes. Ses décisions
-sur opposition sont susceptibles de recours administratif devant le préfet. Les décisions sur recours du
-préfet peuvent être attaquées devant le Tribunal administratif. [Introduit le 17. 9. 1992]
+sur opposition sont susceptibles de recours [Teneur du 29. 10. 2008] devant le préfet. Les décisions sur
+recours du préfet peuvent être attaquées devant le Tribunal administratif. [Introduit le 17. 9. 1992]
 Art. 123
 1.5 Remaniement d'office
 1 Le conseil communal peut ordonner d'office un remaniement parcellaire si la décision d'introduction
@@ -3054,17 +3040,15 @@ Art. 125
 1 La rectification des limites a pour but de redéfinir les limites séparant des biens-fonds afin de permettre
 
 un lotissement judicieux.
-2 La rectification des limites est entreprise sur demande de l'un des propriétaires intéressés ou d'office,
+2 Le préfet introduit et conduit la procédure de rectification des limites à la demande de la commune ou
 
-par ordre du conseil communal.
-3 Il appartient au préfet compétent de procéder à la rectification des limites. Sa décision peut être portée
+d’un propriétaire foncier intéressé. [Teneur du 10. 4. 2008]
+3 La décision préfectorale est susceptible de recours devant la Direction des travaux publics, des
 
-par voie de recours devant la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3.
-1993], qui statue souverainement.
-4 Lorsque la décision est définitive, le transfert des droits de propriété s'opère de plein droit. Il doit être
+transports et de l’énergie. [Teneur du 10. 4. 2008]
+4 Lorsque le plan de rectification des limites est définitif, la redistribution s’opère de plein droit. Elle doit
 
-porté au registre foncier.
-
+être inscrite au registre foncier. [Teneur du 10. 4. 2008]
 Art. 126
 3. Libération de servitudes
 1 En application par analogie de la loi sur l'expropriation [RSB 711.0] , les servitudes suivantes peuvent
@@ -3083,8 +3067,9 @@ intérêt suffisant du propriétaire du fonds dominant le justifie.
 2 La procédure est introduite par une décision de libération ou de transfert rendue par le conseil
 
 communal après qu'il a entendu les propriétaires fonciers intéressés. La décision est susceptible de
-recours administratif devant le préfet. La décision sur recours rendue par ce dernier peut être attaquée
-devant le Tribunal administratif. [Teneur du 17. 9. 1992]
+
+recours [Teneur du 29. 10. 2008] devant le préfet. La décision sur recours rendue par ce dernier peut être
+attaquée devant le Tribunal administratif. [Teneur du 17. 9. 1992]
 3 Le propriétaire du fonds dominant doit être indemnisé selon les principes de la législation en matière
 
 d'expropriation. Le propriétaire du fonds servant doit verser une contribution correspondant à l'avantage
@@ -3141,7 +3126,6 @@ Art. 130
 
 affectée à des besoins publics, dans une zone de verdure ou dans une zone à protéger confèrent au
 propriétaire foncier le droit à une indemnité lorsque, par leur effet, ces restrictions équivalent à une
-
 expropriation.
 2 L'indemnité est due
 
@@ -3163,6 +3147,7 @@ par la commune dans les autres cas.
 
 mesure restrictive ordonnée. Ce dernier doit être entendu dans la procédure devant le juge compétent en
 matière d'expropriation.
+
 Art. 131
 3.2 Installations d'équipement
 1 L'intégration d'une installation d'équipement dans un plan de quartier n'entraîne en principe aucun droit
@@ -3221,7 +3206,6 @@ est assimilée à une dépense liée de la collectivité débitrice. Il en est d
 nouveau par le juge sur demande de l'ayant droit (2e al., lit. d).
 Art. 134
 5. Prescription du droit à l'indemnité
-
 1 Le droit à l'indemnité au titre de l'expropriation se prescrit par 10 ans à compter de la date où le titulaire
 
 en a eu ou pouvait en avoir connaissance, dans tous les cas par 20 ans à compter de la naissance de ce
@@ -3282,8 +3266,8 @@ Art. 137
 7.2 Litiges
 1 Les litiges concernant l'existence ou l'étendue du droit d'utiliser une propriété privée, défini à l'article
 
-136, ainsi que la manière dont il est fait usage de ce droit sont soumis au préfet qui statue
-souverainement.
+136, ainsi que la manière dont il est fait usage de ce droit sont soumis au préfet qui statue par voie de
+décision [Teneur du 10. 4. 2008] .
 2 Il appartient au président de la commission d'estimation en matière d'expropriation de statuer sur les
 
 litiges concernant les indemnités, sous réserve d'appel au président de la cour du Tribunal administratif
@@ -3300,7 +3284,6 @@ d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] et les co
 3 Le canton [Teneur du 25. 11. 2004] assume les dépenses engagées pour l'aménagement cantonal, y
 
 compris les frais des régions d'aménagement ou des conférences régionales [Teneur du 17. 6. 2007] pour
-
 leur collaboration à l'élaboration du plan directeur au sens de la loi sur l'aménagement du territoire.
 4 Les modalités de détail sont réglées par voie d'ordonnance. [Teneur du 18. 6. 1997]
 
@@ -3380,7 +3363,6 @@ notamment en cas d'autorisation de bâtiments et d'installations particuliers ou
 importantes, peuvent s'engager par voie contractuelle à mettre une part convenable de la plus-value
 résultant de l'aménagement à disposition pour certains buts d'intérêt public.
 IV. Dispositions transitoires et finales
-
 1. Exécution
 Art. 143
 1. Décrets
@@ -3489,13 +3471,13 @@ d
 prestations cantonales au sens de l'article 139. [Introduite le 18. 6. 1997]
 
 2. Entrée en vigueur; abrogation et adaptation de dispositions légales
-
 Art. 145
 1. Entrée en vigueur; abrogation de dispositions légales
 1 Le Conseil-exécutif fixe la date de l'entrée en vigueur [1. 1. 1986] de la présente loi.
 2 L'entrée en vigueur entraîne l'abrogation de la loi du 7 juin 1970 sur les constructions.
 
 Art. 146
+
 2. Adaptation de plans et de prescriptions communaux et régionaux [Teneur du 17. 6. 2007]
 1 Les plans et prescriptions des communes et des régions d'aménagement ou des conférences régionales
 
@@ -3567,6 +3549,7 @@ vigueur.
 nouveau relatives à la procédure et aux compétences. Les procédures en cours sont terminées sous le
 régime de l'ancien droit.
 Art. 150
+
 2.2 Zones régies par des prescriptions spéciales [Teneur du 18. 6. 1997]
 1 Lorsque la construction d'une zone présuppose l'édiction d'un plan de quartier selon la loi du 7 juin 1970
 
@@ -3627,7 +3610,6 @@ par la commune.
 par des plans ou des prescriptions (art. 64a), ils sont déterminés dans le cadre de la procédure d'octroi du
 permis de construire; pour les monuments sis en zone à bâtir, cette disposition ne vaut que pendant le
 délai de transition conformément au 1er alinéa.
-
 3 Le Conseil-exécutif règle la procédure de reconnaissance des listes et inventaires existants à titre de
 
 recensements architecturaux selon l'article 10d ainsi que des plans et prescriptions communaux désignant
@@ -3637,6 +3619,7 @@ Art. 153 [Introduit le 22. 3. 1994]
 1 Les zones à bâtir existantes doivent être viabilisées dans les 15 ans qui suivent l'entrée en vigueur de la
 
 présente disposition.
+
 2 La commune édicte un programme d'équipement (art. 108, 3e al.) dans un délai de trois ans.
 
 Berne, 12 septembre 1984
@@ -3678,7 +3661,6 @@ ROB 01–65; en vigueur dès le 1. 11. 2001
 ROB 02–67 (II.); L sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP); en vigueur dès le 1.
 1. 2003
 25.11.2004 L
-
 ROB 05–49; en vigueur dès le 1. 8. 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
@@ -3687,4 +3669,12 @@ ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 28.11.2006 L
 ROB 07–87; en vigueur dès le 1. 1. 2008
 17.6.2007 L
+
 ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+4.6.2008 L
+ROB 08–131 (art. 96); L sur les routes (LR); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
