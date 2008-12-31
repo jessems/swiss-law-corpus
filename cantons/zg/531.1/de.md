@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "531.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107167/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20308"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Siehe VV vom 20. Sept. 1965 zu den Vorschriften über den Zivilschutz (BGS 531.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 531.1
 §2
@@ -118,34 +118,54 @@ III. Rechtsmittel
 § 72)
 Grundsatz
 Die Rechtspflege richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)3).
-§ 82)
-Entscheide über die persönliche Dienstpflicht
+§ 84)
+Entscheide betreffend persönliche Dienstpflicht
 1
-Gegen Entscheide über die Einteilung, die vorzeitige Entlassung und den
-Ausschluss kann Einsprache erhoben werden.
-2
-Der Regierungsrat befindet endgültig über Verwaltungsbeschwerden gegen Einspracheentscheide.
+Gegen Entscheide betreffend
+a) die freiwillige Aufnahme in die Schutzdienstpflicht und die Entlassung
+daraus;
+b) die Einteilung in eine Formation und die Zuteilung in die Reserve;
 Fassung gemäss Änderung vom 29. Aug. 1996 (GS 25, 397); in Kraft am 1. Jan. 1997.
 Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002.
 3)
 BGS 162.1
+4)
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 28, 933); in Kraft am 1. Jan. 2009.
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 531.1
+c) die vorzeitige Entlassung zugunsten einer Partnerorganisation;
+d) den Ausschluss aus der Zivilschutzdienstpflicht,
+kann bei der verfügenden Instanz Einsprache erhoben werden.
+2
+Einspracheentscheide können innert 20 Tagen nach Mitteilung mit
+Beschwerde bei der Sicherheitsdirektion angefochten werden.
+3
+Beschwerdeentscheide der Sicherheitsdirektion können innert 30 Tagen
+nach Mitteilung mit Beschwerde beim Bundesverwaltungsgericht angefochten werden.
 § 91)
-Entscheide über Ersatzbeitragsleistungen
-Gegen Entscheide über Ersatzbeitragsleistungen kann bei der Sicherheitsdirektion Einsprache erhoben werden.
+Entscheide über die Schutzraumbau- und -unterhaltspflicht
+resp. über Ersatzbeitragsleistungen
+Gegen Entscheide über die Schutzraumbau- und -unterhaltspflicht resp.
+über Ersatzbeitragsleistungen kann bei der verfügenden Instanz Einsprache
+erhoben werden.
 § 101)
-Entscheidinstanz über vermögensrechtliche Ansprüche
-Die Sicherheitsdirektion entscheidet erstinstanzlich über Schadenersatzansprüche und Rückgriffsforderungen für Schäden, die während kantonalen
-oder kommunalen Dienstleistungen entstanden sind.
+Entscheid über Schadenersatzansprüche
+und Rückforderungen
+1
+Die Sicherheitsdirektion entscheidet über Schadenersatzansprüche und
+Rückforderungen für Schäden, die während kantonalen oder kommunalen
+Dienstleistungen entstanden sind.
+2
+Ihr Entscheid kann bei der für den Zivilschutz zuständigen Stelle des
+Bundes angefochten werden.
 
 IV. Übergangs- und Schlussbestimmungen
-§ 111)
+§ 112)
 Übergangsbestimmungen
 1
 Die eingenommenen und verfügbaren Ersatzbeiträge werden innerhalb
@@ -155,25 +175,33 @@ für Zivilschutzaufwendungen überwiesen.
 § 4 Abs. 1 gilt längstens bis zum 31. Dezember 2003.
 3
 § 4bis Abs. 1 und 2 gelten längstens bis zum 31. Dezember 2003.
-§ 122)
+1)
+2)
+
+4
+
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
+Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002.
+
+531.1
+§ 121)
 Vollziehungsverordnung
 Der Regierungsrat erlässt die zur Vollziehung der beiden Bundesgesetze
-sowie des vorliegenden Gesetzes erforderliche Verordnung3).
-§ 132)
+sowie des vorliegenden Gesetzes erforderliche Verordnung2).
+§ 131)
 Inkrafttreten
 1
 Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung sofort in Kraft.
 2
 Auf denselben Zeitpunkt wird das Gesetz über die Tragung der Kosten
-des baulichen Luftschutzes vom 31. März 19524) aufgehoben.
+des baulichen Luftschutzes vom 31. März 19523) aufgehoben.
+
 Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002.
-Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002; Nummerierung der
-§§ 7 und 8 a.F.
-3)
 BGS 531.11
-4)
+3)
 GS 16, 575
 1)
 2)
 
-4
+5
+2. A. – 1. 1. 2009 – 6
