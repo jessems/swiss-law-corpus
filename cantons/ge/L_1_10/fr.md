@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2008-04-08"
-source: "https://www.lexfind.ch/tolv/172638/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/172639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -559,13 +559,12 @@ Section 4 Voies de recours
 Art. 92(22) Principe
 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22
 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
-Art. 93(22) Commission de recours
-1 La commission cantonale de recours en matière de constructions connaît en première instance des recours contre les décisions prises en application des articles 7, 12, alinéas 2 et 3,
-et de l’article 39 de la présente loi.
+Art. 93(22) Autorité de recours (31)
+1 La commission cantonale de recours en matière administrative connaît en première instance des recours contre les décisions prises en application de la présente loi ou de ses
+dispositions d’application, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.(31)
 2 Les communes et les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives
 à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
-Art. 94(22) Décisions du Conseil d’Etat
-Les décisions du Conseil d’Etat prises en vertu de la présente loi ou de ses dispositions d’application sont définitives, à l’exception de celles prises en application de l’article 57, alinéa 2.
+Art. 94(31)
 Art. 95(1)
 
 Chapitre VI Dispositions finales et transitoires
@@ -585,7 +584,6 @@ Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
 b) les articles 30 et 32 de la loi, du 9 mars 1929, sur l’extension des voies de communication et l’aménagement des quartiers ou localités;
 c) la loi du 26 octobre 1954 concernant la classification des routes communales principales;
-
 d) les annexes à la loi sur les routes. (7)
 
 RSG
@@ -623,9 +621,6 @@ Entrée en vigueur
 06.08.1977
 
 24.06.1977
-
-06.08.1977
-
 13.11.1980
 07.05.1981
 21.04.1983
@@ -635,6 +630,7 @@ Entrée en vigueur
 17.09.1987
 17.06.1988
 
+06.08.1977
 25.12.1980
 01.01.1982
 18.06.1983
@@ -676,24 +672,23 @@ Entrée en vigueur
 01.01.2008
 08.04.2008
 
+18.09.2008
+
+01.01.2009
+
 Modifications et commentaires :
 1. a. : 93-95
 2. n.t. : 92 (note), 92 in fine
 3. n. : 34/3
-4. n. : (d. : 22/2
+4. n. : (d. : 22/2 >> 22/3) 22/2, 23/2-5;
 n.t. : 18, 20;
 a. : 2/2c, 19/3, 21/3-4, 60/2
 5. n.t. : 39/1
 6. n.t. : 85/1 phr. 1
-
-22/3) 22/2, 23/2-5;
-
-7. n. : (d. : 96/2
-96/3) 96/2, 99/d;
+7. n. : (d. : 96/2 >> 96/3) 96/2, 99/d;
 n.t. : 2/2, 3, 11/2, 15/2, 18/2, 21/1
 b. ad 96/2 : pour consultation, s’adresser au département de l’aménagement, de l’équipement et du logement
-8. n.t. : 20; a. : 22/2 (d. : 22/3
-22/2), 23/2-5
+8. n.t. : 20; a. : 22/2 (d. : 22/3 >> 22/2), 23/2-5
 9. n. : 8A; n.t. : 7/2, 8
 10. n.t. : 97/1
 11. n.t. : 85/1 phr. 1
@@ -715,10 +710,10 @@ a. ad 2/2b : pour consultation, s’adresser au département de l’aménagement
 24. n.t. : 56/2-3, 59/5, paragraphe 2 de la section 2 du chapitre IV
 25. n.t. : 30
 26. n. : 7/5-8; n.t. : 7/2-3, 8; a. : 8A
-27. n. : section 2A du chapitre I, 3A-3C, section 2B du chapitre I, ( d.: 4
-4A) 4 ;
+27. n. : section 2A du chapitre I, 3A-3C, section 2B du chapitre I, ( d.: 4 >> 4A) 4 ;
 n.t. : section 2 du chapitre I, 2, 3, 15/2
 28. n.t. : rectification selon 7C/1, B 2 05 (5, 75, 90)
 29. n.t. : 28
 30. n.t. : 4/2, 15, 96/2
 c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructions et des technologies de l’information
+31. n.t. : 93 (note), 93/1; a. : 94
