@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/23082/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -130,6 +130,7 @@ b) les collaborateurs et collaboratrices désignés par la Direction ou
 l’établissement, sur le préavis du Service du personnel et
 d’organisation ; cette désignation est soumise à l’approbation du
 Conseil d’Etat.
+
 3
 
 Personnel de l'Etat – R
@@ -235,7 +236,6 @@ Personnel de l'Etat – R
 2 Une copie des décisions est communiquée au Service du personnel et
 
 d’organisation.
-
 3 La convention passée en vertu de l’article 6, notamment avec une entité
 
 de gestion dépendant d’un établissement, peut prévoir une délégation
@@ -490,7 +490,6 @@ d’organisation.
 contrat est conclu dès l’échange des consentements. En règle générale,
 l’autorité d’engagement confirme par écrit le contrat dans les jours qui
 suivent sa conclusion.
-
 Art. 24
 Contenu du contrat écrit (art. 30 LPers)
 Le contrat écrit mentionne notamment :
@@ -616,6 +615,7 @@ décision. Celle-ci peut consister :
 a) dans une résiliation trois mois d’avance pour la fin d’un mois,
 conformément à l’article 37 LPers ;
 b) dans un transfert au sens de l’article 34 al. 1 let. d LPers ;
+
 13
 
 Personnel de l'Etat – R
@@ -661,6 +661,7 @@ la suite de la procédure se déroule conformément à l’article 29 al. 3 à 5
 3 Lorsque le motif supposé est particulièrement grave et de nature à porter
 atteinte définitivement aux liens de confiance, l’autorité d’engagement
 procède directement selon l’article 29 al. 4 et 5.
+
 14
 
 Personnel de l'Etat – R
@@ -819,11 +820,9 @@ Personnel de l'Etat – R
 4 Les prestations de l’Etat peuvent être réduites ou supprimées quand la
 
 mise à la retraite est consécutive à un défaut de comportement.
-
 5 En cas de mise à la retraite consécutive à une suppression de poste, les
 
 prestations de l’Etat remplacent l’indemnité prévue à l’article 34.
-
 6 Dans tous les cas, les prestations de l’Etat sont proratisées en cas de
 
 retraite partielle.
@@ -834,7 +833,6 @@ c) Encouragement à la retraite (art. 55 LPers)
 1 La mesure d’encouragement à la retraite peut être introduite pour tout le
 
 personnel ou pour des catégories spécifiques.
-
 2 La mesure consiste dans l’octroi, jusqu’à l’âge donnant droit à l’AVS,
 
 d’un pont pré-AVS égal au maximum de la rente AVS.
@@ -880,7 +878,6 @@ Semaine de cinq jours (art. 58 LPers)
 2 Sont réservées les dispositions spéciales relatives à certaines catégories
 
 de personnel.
-
 Art. 42
 Congé hebdomadaire (art. 58 LPers)
 1 Les jours de congé hebdomadaire sont le samedi et le dimanche.
@@ -991,7 +988,6 @@ Limites (art. 59 LPers)
 1 Le collaborateur ou la collaboratrice ne peut être tenu-e d’accomplir plus
 
 de cent vingt heures supplémentaires par année civile.
-
 2 Le travail supplémentaire ne peut être étendu à la nuit, au dimanche ou à
 
 un jour chômé qu’avec le consentement du collaborateur ou de la
@@ -1067,7 +1063,6 @@ Limites
 1 Le collaborateur ou la collaboratrice ne peut être tenu-e d’accomplir plus
 
 de huit jours ou nuits consécutifs de service de piquet.
-
 2 Le collaborateur ou la collaboratrice ne peut être tenu-e d’accomplir plus
 
 de deux jours ou deux nuits consécutifs de service de garde. Il ou elle ne
@@ -1136,21 +1131,24 @@ Personnel de l'Etat – R
 
 122.70.11
 
-a) de quatre semaines (vingt jours de travail) jusqu’à la fin de l’année
-civile dans laquelle il ou elle a 49 ans révolus ;
-b) de cinq semaines (vingt-cinq jours de travail) à partir du début de
+a) de vingt-cinq jours (cinq semaines) jusqu’à l’âge de 49 ans révolus ;
+b) de vingt-huit jours (cinq semaines et trois jours) à partir du début de
 l’année civile dans laquelle il ou elle a 50 ans révolus ;
-c) de six semaines (trente jours de travail) à partir du début de l’année
-civile dans laquelle il ou elle a 60 ans révolus.
-2 Le collaborateur ou la collaboratrice âgé-e de moins de 20 ans révolus a
-droit, chaque année civile, à cinq semaines de vacances (vingt-cinq jours
-ouvrables).
+c) de trente jours (six semaines) à partir du début de l’année civile dans
+laquelle il ou elle a 58 ans révolus.
+2 Toutefois, la durée prescrite à l’alinéa 1 sera atteinte progressivement de
+la manière suivante :
+a) dès le 1er janvier 2009, la durée sera de vingt-trois jours de vacances
+pour le personnel âgé de 20 à 49 ans révolus et de vingt-huit jours dès
+le début de l’année civile au cours de laquelle le personnel atteint l’âge
+de 50 ans jusqu’à 59 ans révolus ;
+b) dès le 1er janvier 2011, la durée sera de vingt-cinq jours de vacances
+pour le personnel âgé de 20 à 49 ans révolus et de trente jours dès le
+début de l’année civile au cours de laquelle le personnel atteint l’âge de
+58 ans révolus.
 Art. 61
-
 b) Année incomplète
-
 1 Lorsqu’un collaborateur ou une collaboratrice entre au service de l’Etat
-
 ou le quitte en cours d’année, la durée des vacances est proportionnée à la
 durée d’activité.
 2 Elle se calcule selon le barème figurant en annexe I du présent règlement.
@@ -1161,9 +1159,7 @@ c) Modalités
 1 Pour les collaborateurs et les collaboratrices qui se trouvent en vacances,
 
 les jours et les après-midi chômés selon l’article 43 ne sont pas comptés
-comme jours ou demi-journées de vacances. En revanche, les après-midi
-où le travail se termine à 16 heures (veilles des jours fériés) comptent pour
-ces collaborateurs ou collaboratrices comme demi-journées de vacances.
+comme jours ou demi-journées de vacances.
 2 Les vacances interrompues plus de trois jours pour cause de maladie ou
 d’accident attesté par un certificat médical sont suspendues. Le
 collaborateur ou la collaboratrice en avise immédiatement le chef ou la
@@ -1180,18 +1176,17 @@ au total. Dans ce cas, les deux premiers mois d’absence ne sont pas pris en
 considération pour le calcul de la réduction.
 2 Toutefois, en cas d’absence due à un accident ou à une maladie
 professionnels, ou à l’accomplissement de service militaire obligatoire, y
-compris de service d’avancement effectué en accord avec l’autorité
-d’engagement, la réduction de la durée des vacances n’a lieu qu’après trois
-mois. Dans ce cas, les trois premiers mois d’absence ne sont pas pris en
-considération pour le calcul de la réduction.
 24
 
 Personnel de l'Etat – R
 
 122.70.11
 
+compris de service d’avancement effectué en accord avec l’autorité
+d’engagement, la réduction de la durée des vacances n’a lieu qu’après trois
+mois. Dans ce cas, les trois premiers mois d’absence ne sont pas pris en
+considération pour le calcul de la réduction.
 3 En cas d’absence due à un congé de maternité, la réduction de la durée
-
 des vacances n’a lieu qu’après seize semaines, celles-ci n’étant pas prises
 en considération pour le calcul de la réduction.
 4 La réduction de la durée des vacances s’opère proportionnellement à
@@ -1208,10 +1203,12 @@ tenu des nécessités du service et des désirs du collaborateur ou de la
 collaboratrice, en particulier de ceux qui sont motivés par sa situation
 familiale. Un plan des dates de vacances est établi au début de l’année.
 2 Les vacances peuvent être fractionnées mais doivent comprendre au
-moins deux semaines consécutives.
+moins deux semaines consécutives. En outre, elles peuvent partiellement
+être prises sous forme d’heures, conformément au règlement sur le temps
+de travail du personnel de l’Etat.
 3 Le collaborateur ou la collaboratrice peut, avec l’autorisation du chef ou
 de la cheffe de service, reporter à l’année suivante la moitié au plus de ses
-vacances annuelles. Dans tous les cas, le report ne peut excéder trois
+vacances annuelles. Dans tous les cas, le report ne peut excéder quatre
 semaines.
 4 Exceptionnellement, l’autorité d’engagement peut autoriser une année un
 report au-delà de la moitié des vacances dans des situations d’urgence et de
@@ -1221,6 +1218,8 @@ remplacement en argent au terme des rapports de service, conformément à
 l’article 65.
 5 L’autorisation de report au-delà de la moitié des vacances doit être
 préalable et donnée par écrit, sur le préavis de l’entité de gestion.
+6 Les conventions de flexibilisation du temps de travail restent réservées en
+ce qui concerne l’application des alinéas 3, 4 et 5.
 Art. 65
 
 Remplacement en argent
@@ -1229,18 +1228,17 @@ Remplacement en argent
 
 remplacées par des prestations en argent ou d’autres avantages.
 
-2 Lorsque ces rapports cessent en cours d’année, les vacances qui n’ont pas
-
-été prises sont compensées par un supplément de traitement correspondant
-à la durée de ces vacances ; celles qui ont été prises au-delà de la durée
-réglementaire donnent lieu à une réduction correspondante de traitement.
-
 25
 
 Personnel de l'Etat – R
 
 122.70.11
 
+2 Lorsque ces rapports cessent en cours d’année, les vacances qui n’ont pas
+
+été prises sont compensées par un supplément de traitement correspondant
+à la durée de ces vacances ; celles qui ont été prises au-delà de la durée
+réglementaire donnent lieu à une réduction correspondante de traitement.
 6. Congés
 Art. 66
 Principe
@@ -1282,12 +1280,6 @@ nécessité de la présence du collaborateur ou de la
 collaboratrice, maladie d’un enfant du collaborateur ou
 de la collaboratrice
 jusqu’à 5 jours par an
-i) maladie grave d’un membre du ménage du
-collaborateur ou de la collaboratrice, manquant
-subitement de l’assistance nécessaire
-jusqu’à 3 jours par an
-j) déménagement
-1 jour
 
 26
 
@@ -1295,6 +1287,12 @@ Personnel de l'Etat – R
 
 122.70.11
 
+i) maladie grave d’un membre du ménage du
+collaborateur ou de la collaboratrice, manquant
+subitement de l’assistance nécessaire
+jusqu’à 3 jours par an
+j) déménagement
+1 jour
 si le changement de domicile est imposé par l’Etat ou
 s’il est dû à un transfert au sens de l’article 34 al. 1 let.
 b LPers
@@ -1341,9 +1339,6 @@ Congés payés de longue durée (art. 118 LPers)
 
 quinze jours appartient aux Directions et établissements, sur le préavis du
 Service du personnel et d’organisation.
-2 L’octroi du congé est subordonné à une convention passée entre le
-collaborateur ou la collaboratrice et la Direction ou l’établissement.
-3 La convention mentionne :
 
 27
 
@@ -1351,6 +1346,11 @@ Personnel de l'Etat – R
 
 122.70.11
 
+2
+
+L’octroi du congé est subordonné à une convention passée entre le
+collaborateur ou la collaboratrice et la Direction ou l’établissement.
+3 La convention mentionne :
 a) un descriptif de la formation ou des tâches que le collaborateur ou la
 collaboratrice va accomplir pendant le congé payé ;
 b) l’obligation de fournir un rapport périodique sur les activités déployées
@@ -1383,8 +1383,6 @@ préavis de l’entité de gestion.
 2 Le Service du personnel et d’organisation dresse une liste des fonctions
 considérées comme charges publiques et édicte des directives sur la durée
 des congés payés. Dans tous les cas, elle ne peut dépasser quinze jours par
-année civile pour l’ensemble des charges assumées par un collaborateur ou
-une collaboratrice.
 1
 
 28
@@ -1393,6 +1391,8 @@ Personnel de l'Etat – R
 
 122.70.11
 
+année civile pour l’ensemble des charges assumées par un collaborateur ou
+une collaboratrice.
 Art. 73
 Absence supplémentaire
 1 Les jours d’absence dépassant la durée du congé payé doivent être
@@ -1426,9 +1426,6 @@ a) En cas d’absence
 collaborateur ou la collaboratrice fait parvenir, dès le quatrième jour
 d’absence, un certificat médical au chef ou à la cheffe de service, qui peut
 le soumettre à l’appréciation du médecin-conseil de l’Etat.
-2 Lors d’une absence de longue durée, ou en cas d’absences répétées de
-courte durée, la Direction, l’établissement ou le Service du personnel et
-d’organisation peuvent en tout temps exiger un certificat médical ou
 
 29
 
@@ -1436,6 +1433,10 @@ Personnel de l'Etat – R
 
 122.70.11
 
+2 Lors d’une absence de longue durée, ou en cas d’absences répétées de
+
+courte durée, la Direction, l’établissement ou le Service du personnel et
+d’organisation peuvent en tout temps exiger un certificat médical ou
 demander que le collaborateur ou la collaboratrice soit examiné-e par le
 médecin-conseil de l’Etat.
 3 Le versement du traitement est suspendu si, malgré un rappel, le certificat
@@ -1473,17 +1474,16 @@ b) le médecin traitant ou l’établissement hospitalier ;
 c) les responsables et les assurances intéressés.
 1
 
-Art. 80
-Garantie de la rémunération
-Le droit à la rémunération et la gestion des absences pour cause de maladie
-ou d’accident sont réglés conformément à l’ordonnance du 16 septembre
-
 30
 
 Personnel de l'Etat – R
 
 122.70.11
 
+Art. 80
+Garantie de la rémunération
+Le droit à la rémunération et la gestion des absences pour cause de maladie
+ou d’accident sont réglés conformément à l’ordonnance du 16 septembre
 2003 sur la garantie de la rémunération en cas de maladie ou d’accident du
 personnel de l’Etat.
 2. Grossesse et maternité (art. 112 à 116 LPers)
@@ -1520,15 +1520,16 @@ suivent l’accouchement.
 durant la première année de service est maintenue si, au terme du congé
 payé de douze semaines, la collaboratrice prend un congé non payé d’une
 durée supérieure à six mois.
-4 Lorsque, en raison de sa grossesse, une collaboratrice ne paraît plus apte
-à remplir sa fonction, le chef ou la cheffe de service peut, en accord avec
-l’entité de gestion, l’obliger à prendre jusqu’à six semaines du congé payé
 31
 
 Personnel de l'Etat – R
 
 122.70.11
 
+4 Lorsque, en raison de sa grossesse, une collaboratrice ne paraît plus apte
+
+à remplir sa fonction, le chef ou la cheffe de service peut, en accord avec
+l’entité de gestion, l’obliger à prendre jusqu’à six semaines du congé payé
 de maternité avant la date présumée de l’accouchement. Si la collaboratrice
 conteste son inaptitude, elle est soumise à un examen du médecin-conseil
 de l’Etat.
@@ -1570,7 +1571,6 @@ nouveau taux d’activité. Si la requête est refusée, pour des motifs liés a
 fonctionnement du service, soit la collaboratrice reprend son activité au
 taux d’activité initialement prévu, soit elle démissionne. Dans tous les cas,
 la collaboratrice n’a pas un droit à une modification de son taux d’activité.
-
 32
 
 Personnel de l'Etat – R
@@ -1630,11 +1630,9 @@ Adaptation au renchérissement (art. 81 LPers )
 1 Le Conseil d’Etat rend chaque année une décision relative à l’adaptation
 
 des échelles et des barèmes particuliers au renchérissement.
-
 2 Pour calculer le renchérissement, le Conseil d’Etat se fonde sur l’indice
 
 suisse des prix à la consommation du mois de novembre.
-
 3 La première fois avec effet au 1er janvier 2007, le Conseil d’Etat procède
 
 obligatoirement à une adaptation des échelles et des barèmes particuliers,
@@ -1710,6 +1708,7 @@ collaboratrice ;
 b) le collaborateur ou la collaboratrice possède des compétences
 particulières qui sont nécessaires à l’accomplissement des tâches qui
 lui seront ou sont confiées.
+
 35
 
 Personnel de l'Etat – R
@@ -1761,6 +1760,7 @@ préavis du Service du personnel et d’organisation.
 salariales, le Service du personnel et d’organisation propose
 périodiquement au Conseil d’Etat le maintien, la réduction ou la
 suppression de la prestation.
+
 36
 
 Personnel de l'Etat – R
@@ -1794,7 +1794,6 @@ Montant et date d’octroi (art. 88 LPers)
 1 L’augmentation annuelle déterminante pour les traitements classés dans
 
 les échelles de traitements est égale à la valeur d’un palier.
-
 2 L’augmentation annuelle est octroyée chaque année, au début de l’année
 
 civile. Toutefois, la première augmentation annuelle est octroyée au terme
@@ -2091,6 +2090,7 @@ a) Conditions générales
 1 L’utilisation d’un véhicule privé peut être autorisée, d’une manière
 générale ou de cas en cas, lorsque :
 a) une économie notable de temps ou de frais peut être réalisée ;
+
 43
 
 Personnel de l'Etat – R
@@ -2159,7 +2159,6 @@ kilomètres accomplis, conformément à l’annexe II du règlement.
 4 Le contrat d’engagement fixe les conditions d’assurance et les conditions
 de remboursement de l’indemnité forfaitaire en cas de démission ou
 d’absence de longue durée.
-
 Art. 127 c) Déplacements dommageables
 La Direction ou l’établissement concerné règle, en accord avec le Service
 du personnel et d’organisation, l’octroi d’une indemnité supplémentaire au
@@ -2167,7 +2166,7 @@ collaborateur ou à la collaboratrice qui utilise régulièrement son véhicule
 pour des transports de matériel ou sur des chemins difficiles.
 C. Indemnité de subsistance et de logement
 Art. 128 Droit à l’indemnité
-1 Donne droit à l’indemnité de subsistance et de logement tout
+Donne droit à l’indemnité de subsistance et de logement tout
 déplacement de service qui empêche le collaborateur ou la collaboratrice
 de prendre ses repas ou de loger au lieu habituel.
 2 Est considéré comme un empêchement de prendre son repas à son
@@ -2176,6 +2175,8 @@ entièrement au moins l’une des plages horaires suivantes :
 a) de 6 heures à 9 heures ;
 b) de 11 h 30 à 14 heures ;
 c) de 18 h 30 à 21 heures.
+1
+
 Art. 129
 
 Montant de l’indemnité
@@ -2183,7 +2184,6 @@ Montant de l’indemnité
 1 L’indemnité de subsistance est constituée de montants forfaitaires qui
 
 figurent en annexe III du présent règlement.
-
 2 Si l’indemnité forfaitaire ne suffit pas à couvrir les frais effectifs pour des
 
 motifs justifiés reconnus par la Direction ou l’établissement, un montant
@@ -2313,6 +2313,7 @@ janvier 1992 reçoivent une indemnité de service forfaitaire mensuelle dont
 le montant est fixé dans l’annexe III du présent règlement. Les indemnités
 ponctuelles prévues à l’article 48 pour le travail accompli, dans le cadre de
 l’horaire ordinaire, la nuit, le dimanche ou un jour chômé ne sont versées à
+
 48
 
 Personnel de l'Etat – R
@@ -2510,6 +2511,7 @@ er
 2003
 Art. 149
 1 Le décompte des années de service accomplies par le personnel soumis à
+
 la LStP avant le 1er janvier 2003 se fait conformément à la LStP, sous
 réserve de l’alinéa 3.
 2 Le décompte des années de service du personnel non soumis à la LStP est
@@ -2548,7 +2550,6 @@ Personnel de l'Etat – R
 2 Le collaborateur ou la collaboratrice est soumis-e à l’examen médical
 
 prévu aux articles 25 et suivants.
-
 3 Le collaborateur ou la collaboratrice soumis-e à une obligation de rachat
 
 en vertu de l’article 42 de la loi sur la Caisse de prévoyance du personnel
@@ -2624,7 +2625,6 @@ Prime de fidélité (art. 137 LPers)
 1 Le montant de la prime de fidélité dû au 31 décembre 2003 est gelé à son
 
 niveau acquis par le collaborateur ou la collaboratrice.
-
 2 Ce montant est versé chaque année au mois de décembre, en fonction du
 
 taux moyen d’activité sur l’année.
@@ -2662,67 +2662,51 @@ articles 36 et 76 à 157 qui entrent en vigueur le 1er janvier 2004.
 
 ANNEXE I
 Barème pour le calcul de la durée des vacances
+Nombre
+de jours de travail
+par semaine
+
+Semaine
+de 5 jours
+
 Nombre de jours de vacances
-Nombre de jours
-de travail par semaine
-semaine de 5 jours
-
-semaine de 5½ jours
-
 par an
 
 par mois
 
 par semaine
 
-par jour
-ouvrable
+par jour ouvrable
 
-20 (4 semaines)
+23
 
-1,67
+1,9167
 
-0,3846
+0,4423
 
-0,0769
+0,0885
 
-25 (5 semaines)
+25
 
-2,08
+2,0833
 
 0,4808
 
 0,0962
 
-30 (6 semaines)
+28
 
-2,5
+2,3333
+
+0,5385
+
+0,1077
+
+30
+
+2,5000
 
 0,5769
-
-0,1154
-
-22 (4 semaines)
-
-1,833
-
-0,4231
-
-0,0769
-
-27½ (5 semaines)
-
-2,292
-
-0,5288
-
-0,0962
-
-33 (6 semaines)
-
-2,750
-
-0,6346
 
 0,1154
 
@@ -2902,11 +2886,11 @@ enregistré ou assumant,
 en vertu d’obligations
 légales, l’entretien de
 personnes vivant dans
-son ménage
 1350 francs
+son ménage
 – pour tout autre
-collaborateur ou toute
 338 francs
+collaborateur ou toute
 autre collaboratrice
 Indemnité de subsistance (art. 129)
 – pour le petit déjeuner
@@ -2955,8 +2939,8 @@ prisons (art. 136)
 – pour les agents et agentes
 engagés jusqu’au 1er
 janvier 1992,
-par mois
 473 francs
+par mois
 indice de novembre 2007
 Indemnité de service des gardes-faune (art. 137)
 – par mois
