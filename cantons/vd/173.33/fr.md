@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.33"
 title: "LOI sur la rémunération et les pensions des juges cantonaux"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/39006ef1-aadb-4331-b238-b266bd4d0e6a/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d54dbe9a-7e0a-4239-a616-c9269a660224/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19250"
 format: "portal-html"
 ---
@@ -37,7 +37,7 @@ décrète
 
 ###### Art. 2[^3]
 
-<sup>1</sup> Le président du Tribunal cantonal reçoit une indemnité annuelle de deux mille francs.
+<sup>1</sup> Le président du Tribunal cantonal reçoit une indemnité annuelle de cinq mille francs.
 
 ###### Art. 2a Prévoyance professionnelle[^4]
 
