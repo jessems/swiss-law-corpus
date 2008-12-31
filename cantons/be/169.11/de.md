@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.11"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/123118/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22166"
 format: "pdf"
 ---
@@ -97,6 +97,14 @@ weg, so kann es wieder erteilt werden.
 7 Ist die Notarin oder der Notar infolge Krankheit, Unfalls oder Alters nicht mehr handlungsfähig, so ist ihr
 
 oder ihm das Notariatspatent in der Regel zu belassen.
+Art. 5a [Eingefügt am 10. 4. 2008]
+Rechtspflege im Prüfungswesen
+1 Gegen Verfügungen der Notariatsprüfungskommission und gegen Verfügungen ihrer Präsidentin oder
+
+ihres Präsidenten kann bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde geführt werden.
+2 Mit Beschwerde gegen Prüfungsergebnisse können nur Rechtsfehler gerügt werden.
+3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
+
 1.2 Notariatsregister
 Art. 6
 Grundsatz
@@ -138,6 +146,7 @@ Art. 8
 Eintragung
 Die Aufsichtsbehörde trägt Notarinnen und Notare auf Gesuch hin im Notariatsregister ein. Sie prüft, ob
 die Voraussetzungen erfüllt sind, und eröffnet der Gesuchstellerin oder dem Gesuchsteller den Entscheid
+
 mit Verfügung.
 Art. 9
 Voraussetzungen
@@ -154,8 +163,9 @@ handlungsfähig und gesundheitlich in der Lage ist, den Beruf auszuüben,
 c
 
 Gewähr für eine einwandfreie Berufsausübung bietet, insbesondere nicht strafrechtlich verurteilt
-worden ist wegen Handlungen, die mit dem Notariatsberuf nicht zu vereinbaren sind, soweit der
-Eintrag im Strafregister nicht gelöscht ist,
+worden ist wegen Handlungen, die mit dem Notariatsberuf nicht zu vereinbaren sind, es sei denn,
+die Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen [Fassung vom
+10. 4. 2008],
 
 d
 
@@ -226,6 +236,7 @@ ist oder ob eine Suspendierung vermerkt ist.
 
 Art. 14
 Veröffentlichung
+
 1 Eintragung und Löschung einer Notarin oder eines Notars im Notariatsregister werden veröffentlicht.
 2 Namen und Geschäftsadressen der im Notariatsregister eingetragenen Notarinnen und Notare können
 
@@ -235,7 +246,6 @@ veröffentlicht werden.
 Geschäftsadressen der im Notariatsregister eingetragenen Notarinnen und Notare im Abrufverfahren
 gestatten.
 1.3 Notariatsbüro
-
 Art. 15
 Notariatsbüro
 1 Die Notarin oder der Notar führt ein eigenes Notariatsbüro mit den für die Berufsausübung geeigneten
@@ -289,6 +299,7 @@ Erledigung dieser Geschäfte.
 der Ausübung des Berufs verhindert ist.
 2. Öffentliche Beurkundung
 Art. 20
+
 Hauptberufliche Tätigkeit
 1 Die öffentliche Beurkundung obliegt den im Notariatsregister eingetragenen Notarinnen und Notaren.
 2 Die hauptberufliche Tätigkeit der Notarin oder des Notars umfasst diejenigen Verrichtungen, für welche
@@ -296,7 +307,6 @@ Hauptberufliche Tätigkeit
 die Notarin oder der Notar ausschliesslich zuständig ist.
 Art. 21
 Sachliche Zuständigkeit
-
 1 Die Notarin oder der Notar ist ausschliesslich zuständig zur Vornahme von Handlungen der freiwilligen
 
 Gerichtsbarkeit, soweit diese nicht durch die Gesetzgebung andern Organen zugewiesen sind.
@@ -369,7 +379,6 @@ Urschriftenregister
 1 Soweit die Gesetzgebung nichts anderes bestimmt, hat die Notarin oder der Notar die von ihr oder ihm
 
 errichteten Urschriften zu registrieren.
-
 2 Die Urschriftenregister sind öffentliche Urkunden.
 
 Art. 28
@@ -516,7 +525,6 @@ werden können, fallen nicht unter die Geheimhaltungspflicht. Können nur bestim
 ein öffentliches Register nehmen, so entfällt die Geheimhaltungspflicht nur ihnen gegenüber.
 3.6 Interessenwahrung
 Art. 37
-
 1 Die Notarin oder der Notar hat die Interessen der Beteiligten nach bestem Wissen und Gewissen
 
 gleichmässig und unparteiisch zu wahren.
@@ -563,26 +571,10 @@ Verfahren
 Soweit dieses Gesetz nichts anderes bestimmt, werden die Aufsichtsverfahren nach den Vorschriften des
 Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) geführt.
 Art. 40
-Rechtspflege
-1 Die Notarin oder der Notar kann gegen Verfügungen der Aufsichtsbehörde in folgenden Fällen
+Rechtspflege bei der Aufsicht [Fassung vom 10. 4. 2008]
+1 Gegen Verfügungen der Aufsichtsbehörde kann die Notarin oder der Notar Beschwerde beim
 
-Beschwerde beim Verwaltungsgericht einreichen:
-a
-
-Entzug und Verweigerung der Wiedererteilung des Notariatspatents,
-
-b
-
-Verweigerung der Eintragung oder Löschung im Notariatsregister,
-
-c
-
-Suspendierung des Eintrags im Notariatsregister,
-
-d
-
-Anordnung von Disziplinarmassnahmen.
-
+Verwaltungsgericht führen. [Fassung vom 10. 4. 2008]
 2 Die Notarin oder der Notar sowie die Empfängerin oder der Empfänger der Rechnung können gegen
 
 Verfügungen der Aufsichtsbehörde betreffend die amtliche Festsetzung von Gebühren und Auslagen
@@ -591,13 +583,13 @@ Beschwerde beim Verwaltungsgericht einreichen.
 
 Berufsverband der bernischen Notarinnen und Notare ein Beschwerderecht zu. Der Verbandsbeschwerde
 kommt keine aufschiebende Wirkung zu.
-4 In allen übrigen Fällen verfügt die Aufsichtsbehörde endgültig.
+4 ... [Aufgehoben am 10. 4. 2008]
 
 Art. 41
 Geheimhaltungspflicht der Aufsichtsbehörde und der Revisionsorgane
 Die Aufsichtsbehörde und die Revisionsorgane haben über Tatsachen, welche sie bei der Ausübung der
-Aufsicht wahrnehmen und die unter das Berufsgeheimnis fallen, Stillschweigen zu bewahren wie die
 
+Aufsicht wahrnehmen und die unter das Berufsgeheimnis fallen, Stillschweigen zu bewahren wie die
 Notarin oder der Notar.
 4.2 Revision der Notariatsbüros
 Art. 42
@@ -656,6 +648,7 @@ Notarin oder der Notar den Beruf künftig einwandfrei ausüben wird.
 Art. 46
 Eröffnung des Verfahrens
 1 Die Aufsichtsbehörde eröffnet ein Disziplinarverfahren auf Anzeige hin oder von Amtes wegen.
+
 2 Hat die Notarin oder der Notar die Urkundspflicht verletzt, so wird ein Disziplinarverfahren nur auf
 
 Anzeige einer beteiligten Person hin eröffnet.
@@ -805,9 +798,9 @@ verlangen.
 Aufstellung der Aufsichtsbehörde einzureichen. Dem Gesuch sind die Rechnung und die Aufstellung
 beizulegen.
 Art. 56
+
 Zuständigkeit der Zivilgerichte
 Über eine bestrittene Schuldpflicht bezüglich Gebühren und Auslagen entscheidet das Zivilgericht.
-
 6. Vermögensrechtliche Verantwortlichkeit
 Art. 57
 Haftung aus hauptberuflicher Tätigkeit
@@ -872,9 +865,9 @@ wird mit Busse bis zu 10 000 Franken bestraft.
 2 Ist gleichzeitig ein Tatbestand erfüllt, für welchen das Bundesrecht eine schwerere Strafe vorsieht, so
 
 wird ausschliesslich dieses angewendet.
+
 8. Übergangs- und Schlussbestimmungen
 8.1 Übergangsbestimmung
-
 Art. 62
 1 Notarinnen und Notare, die eine Berufsausübungsbewilligung nach bisherigem Recht besitzen, haben
 
@@ -887,11 +880,14 @@ ausüben.
 Art. 63
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter (RstG
-[BSG 152.321]):
+1. Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter (RstG)
+[Aufgehoben durch G vom 28. 3. 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter;
+BSG 152.321]:
+
 2. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]):
 3. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
-(GOG [BSG 161.1]):
+(GOG [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1]):
 4. Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
 ZGB [BSG 211.1]):
 5. Gesetz vom 18. März 1992 betreffend die Handänderungs- und Pfandrechtssteuern (HPG [BSG
@@ -918,4 +914,8 @@ Inkraftsetzung auf den 1. Juli 2006
 Vom eidgenössischen Justiz- und Polizeidepartement genehmigt am 18. April 2006
 Anhang
 22.11.2005 G
+
 BAG 06–40, in Kraft am 1. 7. 2006
+Änderungen
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009

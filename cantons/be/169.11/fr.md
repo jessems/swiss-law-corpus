@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.11"
 title: "Notariatsgesetz"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/123118/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22166"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Loi sur le notariat (LN)
 Le Grand Conseil du canton de Berne,
-vu l’article 55 du titre final du Code civil suisse du 10 décembre 1907 (CCS) [RS 210],
+vu l'article 55 du titre final du Code civil suisse du 10 décembre 1907 (CCS) [RS 210],
 sur proposition du Conseil-exécutif,
 arrête:
 1. Organisation du notariat
@@ -72,6 +72,9 @@ posséder une licence ou un diplôme de master en droit d’une université suis
 équivalent délivré par une université de l’un des Etats qui ont conclu avec la Suisse un accord de
 reconnaissance mutuelle des diplômes et qui assurent la réciprocité pour l’admission à l’examen
 de notaire;
+
+b
+
 avoir suivi une formation pratique dans le canton de Berne.
 
 3 Le ou la titulaire d’un diplôme délivré par une université de l’un des Etats qui ont conclu avec la Suisse
@@ -90,6 +93,16 @@ Si le motif du retrait n’existe plus, le brevet peut être restitué.
 7 Si, pour raison de maladie, d’accident ou d’âge, le ou la notaire n’a plus l’exercice des droits civils, le
 
 brevet de notaire ne doit pas lui être retiré en règle générale.
+Art. 5a [Introduit le 10. 4. 2008]
+Voies de droit en matière d’examens
+1 Les décisions de la commission des examens de notaire ainsi que celles de son président ou de sa
+
+présidente peuvent faire l’objet d’un recours devant la Direction de la justice, des affaires communales et
+des affaires ecclésiastiques.
+2 Il ne peut être formé recours contre les résultats des examens que pour violation du droit.
+3 Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
+
+est applicable.
 1.2 Registre des notaires
 Art. 6
 Principe
@@ -130,6 +143,7 @@ Art. 8
 Inscription
 L’autorité de surveillance inscrit au registre des notaires les notaires qui en font la demande. Elle vérifie si
 les conditions nécessaires sont remplies et notifie sa décision au requérant ou à la requérante.
+
 Art. 9
 Conditions
 1 L’inscription au registre des notaires peut avoir lieu si la personne requérante
@@ -146,7 +160,8 @@ c
 
 offre les garanties nécessaires à l’exercice irréprochable de la profession, dans la mesure où elle
 n’a pas fait l’objet d’une condamnation pénale pour des faits incompatibles avec l’exercice de la
-profession pour autant que l’inscription n’ait pas été radiée du casier judiciaire;
+profession à moins que cette condamnation ne figure plus sur l’extrait privé du casier judiciaire
+[Teneur du 10. 4. 2008] ;
 
 d
 
@@ -219,6 +234,7 @@ est fait mention d’une suspension à son égard.
 
 Art. 14
 Publication
+
 1 L’inscription d’un ou d’une notaire au registre des notaires et sa radiation sont publiées.
 2 Les noms et les adresses commerciales des notaires inscrits au registre des notaires peuvent être
 
@@ -229,7 +245,6 @@ aux noms et aux adresses commerciales des notaires inscrits au registre des nota
 1.3 Etude de notaire
 Art. 15
 Etude de notaire
-
 1 Le ou la notaire a sa propre étude installée dans des locaux se prêtant à l’exercice de la profession.
 2 Il ou elle peut ouvrir des études annexes.
 3 Le Conseil-exécutif fixe les exigences que l’étude de notaire doit remplir.
@@ -280,6 +295,7 @@ d’exercer sa fonction pendant une longue période.
 Art. 20
 Activité principale
 1 Il incombe aux notaires inscrits au registre des notaires de procéder à l’authentification des actes.
+
 2 L’activité principale du ou de la notaire comprend les tâches qu’il ou elle est seule à avoir le droit
 
 d’effectuer.
@@ -351,6 +367,7 @@ aux instructions de l’autorité de surveillance. Celle-ci peut autoriser la pe
 minutes d’établir des expéditions.
 Art. 27
 Répertoire des minutes
+
 1 Sauf dispositions contraires de la législation, le ou la notaire doit répertorier les minutes qui sont de sa
 
 main.
@@ -361,7 +378,6 @@ Ordonnance
 Le Conseil-exécutif règle par voie d’ordonnance les procédures d’authentification des actes,
 l’établissement d’expéditions ainsi que l’inscription dans les répertoires et la garde des minutes.
 Art. 29
-
 Activité accessoire
 1 En dehors de son activité principale, et sous réserve des dispositions sur l’incompatibilité, le ou la
 
@@ -370,7 +386,7 @@ d’autres opérations semblables.
 2 L’activité accessoire relève du droit privé.
 
 3. Devoirs professionnels du ou de la notaire
-3.1 Obligation d’instrumenter
+3.1 Obligation d'instrumenter
 Art. 30
 Principe
 Le ou la notaire est tenue de donner suite à une demande de réquisition d’authentification dont l’objet
@@ -446,7 +462,6 @@ acte authentique de constatation pour un tiers.
 4 En outre, le ou la notaire n’est pas inapte à instrumenter s’il ou elle est chargée d’autres affaires dans le
 
 cadre de ses activités principales ou accessoires qui sont en relation avec l’acte.
-
 5 Les experts et les expertes, les traducteurs et les traductrices ainsi que les personnes chargées de
 
 l’estimation, qui collaborent à l’instrumentation, sont soumis à l’obligation de se récuser aux mêmes
@@ -503,6 +518,7 @@ il ou elle est expressément contrainte par la législation de communiquer les f
 4 Les faits qui sont de notoriété publique ou dont chacun peut prendre connaissance en consultant un
 
 registre public, ne sont pas soumis au secret. Si certaines personnes seulement peuvent consulter un
+
 registre public, le ou la notaire n’est pas tenue au secret professionnel à leur égard.
 3.6 Sauvegarde des intérêts
 Art. 37
@@ -513,7 +529,6 @@ cause.
 3 Il ou elle conserve, conformément aux prescriptions, les fonds, les titres et autres objets qui lui sont
 
 confiés.
-
 4. Surveillance
 4.1 Organisation, procédure, voies de droit
 Art. 38
@@ -554,26 +569,10 @@ Sauf dispositions contraires de la présente loi, les procédures de surveillanc
 aux prescriptions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
 155.21].
 Art. 40
-Voies de droit
+Voies de droit en matière de surveillance [Teneur du 10. 4. 2008]
 1 Le ou la notaire peut recourir devant le Tribunal administratif contre les décisions rendues par l’autorité
 
-de surveillance dans les cas suivants:
-a
-
-retrait du brevet de notaire ou refus de le restituer,
-
-b
-
-refus de procéder à l’inscription au registre des notaires ou radiation de celui-ci,
-
-c
-
-suspension de l’inscription au registre des notaires,
-
-d
-
-prise de mesures disciplinaires.
-
+de surveillance. [Teneur du 10. 4. 2008]
 2 Le ou la notaire ainsi que son débiteur ou sa débitrice peuvent recourir devant le Tribunal administratif
 
 contre les décisions de taxation officielle des émoluments et débours de l’autorité de surveillance.
@@ -581,13 +580,14 @@ contre les décisions de taxation officielle des émoluments et débours de l’
 
 l’inscription d’un ou d’une notaire au registre des notaires. Le recours de l’association n’a pas d’effet
 suspensif.
-4 Dans tous les autres cas, l’autorité de surveillance statue définitivement.
+4 ... [Abrogé le 10. 4. 2008]
 
 Art. 41
 Secret professionnel de l’autorité de surveillance et des organes d’inspection
 Au même titre que le ou la notaire, l’autorité de surveillance et les organes d’inspection sont tenus de taire
 les faits dont ils ont eu connaissance dans l’exercice de leur fonction et qui tombent sous le coup du secret
 professionnel.
+
 4.2 Inspection des études de notaires
 Art. 42
 1 Le respect des prescriptions professionnelles doit faire l’objet d’un examen régulier, généralement sous
@@ -648,12 +648,12 @@ Ouverture de la procédure
 2 Si le ou la notaire a manqué à l’obligation d’instrumenter, une procédure disciplinaire n’est introduite que
 
 sur dénonciation d’une personne intéressée.
+
 3 Les autorités judiciaires et administratives cantonales annoncent sans retard à l’autorité de surveillance
 
 les faits concernant les conditions d’inscription au registre des notaires ou ceux qui sont susceptibles de
 constituer une violation des règles professionnelles.
 Art. 47
-
 Mesures disciplinaires
 1 Les mesures disciplinaires sont les suivantes:
 
@@ -798,6 +798,7 @@ Compétence des tribunaux civils
 En cas de contestation au sujet des émoluments et des débours, le tribunal civil se prononce sur la qualité
 de débiteur du client.
 6. Responsabilité civile
+
 Art. 57
 Responsabilité dans l’exercice de l’activité principale
 1 Le ou la notaire est responsable envers les intéressés des dommages qu’il ou elle a occasionnés par
@@ -865,19 +866,23 @@ Art. 62
 1 Les notaires qui disposent, au sens de l’ancien droit, d’une autorisation d’exercer le notariat ont le droit
 
 de s’inscrire au registre des notaires.
+
 2 L’autorité de surveillance les inscrit d’office au registre des notaires dans les six mois qui suivent l’entrée
 
 en vigueur de la présente loi. Ils sont autorisés à exercer des activités principales même avant leur
 inscription.
-
 8.2 Dispositions finales
 Art. 63
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 16 mars 1995 sur les préfets et les préfètes (LPr): [RSB 152.321]
+1. Loi du 16 mars 1995 sur les préfets et les préfètes (LPr): [Abrogée par L du 28. 3. 2006 sur les
+préfets et les préfètes (LPr); RSB 152.321]
+
 2. Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA): [RSB 155.21]
-3. Loi du 14 mars 1995 sur l’organisation des juridictions civile et pénale (LOJ): [RSB 161.1]
-4. Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS): [RSB 211.1]
+3. Loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale (LOJ): [Abrogée par L du
+11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1]
+
+4. Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS): [RSB 211.1]
 5. Loi du 18 mars 1992 concernant les impôts sur les mutations et sur la constitution de gages
 (LIMG): [RSB 215.326.2]
 6. Loi du 16 septembre 1992 sur les subventions cantonales (LCSu): [RSB 641.1]
@@ -904,3 +909,6 @@ Approuvée par le Département fédéral de justice et police le 18 avril 2006
 Appendice
 22.11.2005 L
 ROB 06–40; en vigueur dès le 1. 7. 2006
+Modification
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
