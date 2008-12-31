@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.11"
 title: "Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten"
 lang: "de"
-version: "1999-10-30"
-source: "https://www.lexfind.ch/tolv/111972/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20790"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ GS 21, 451
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 154.11
 §3
@@ -123,7 +123,7 @@ das den Beamten gewählt oder ernannt hat.
 Rückgriffsansprüche des einen Gemeinwesens gegen das andere bleiben
 vorbehalten.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 154.11
 § 11
@@ -174,9 +174,9 @@ verrechnet werden, soweit sie nicht der Zwangsvollstreckung entzogen sind.
 Der Beamte kann auch nach Auflösung des Dienstverhältnisses oder
 nach einer Nichtwiederwahl belangt werden.
 
-§ 16
+§ 161)
 5. Geltendmachung
-Schadenersatz- und Rückgriffsansprüche gegen Mitglieder des Kantonsrates, des Regierungsrates und der Gerichte werden auf Beschluss des Kantonsrates geltend gemacht, in den andern Fällen auf Beschluss der zuständigen Disziplinarbehörde.
+Schadenersatz- und Rückgriffsansprüche gegen Mitglieder des Kantonsrates, des Regierungsrates und der Gerichte werden auf Beschluss des Kantonsrates geltend gemacht, in den andern Fällen auf Beschluss der zuständigen Aufsichtsbehörde.
 § 17
 6. Verwirkung
 Die Haftung des Beamten gegenüber dem Staat erlischt, wenn dieser den
@@ -186,22 +186,28 @@ oder der gerichtlichen Feststellung seiner Schadenersatzpflicht beim zuständige
 
 3. Abschnitt
 Zuständigkeit und Verfahren
-§ 18
+§ 181)
 1. Zuständigkeit
 1
-Kantonsgericht und Obergericht entscheiden über Ansprüche Geschädigter gegen den Staat, soweit nicht das Bundesgericht zuständig ist.
+Kantonsgericht und Obergericht entscheiden unter Vorbehalt von Abs. 2
+über Ansprüche Geschädigter gegen den Staat sowie über Ansprüche des
+Staates im Sinne der §§ 12 und 13 gegen Beamte und Richter des Verwaltungsgerichts.
 2
-Das Verwaltungsgericht beurteilt als einzige Instanz unter Vorbehalt von
-Absatz 3 Ansprüche des Staates gegen Beamte im Sinne der §§ 12 und 13 sowie Rückgriffsansprüche im Sinne von § 10.
+Das Verwaltungsgericht entscheidet über Ansprüche Geschädigter gegen
+den Staat, die aus Amtshandlungen der Staatsanwaltschaft, des Strafgerichts,
+des Kantons- oder des Obergerichts abgeleitet werden. Es beurteilt unter
+Vorbehalt von Abs. 1 auch die Ansprüche des Staates gegen Beamte im Sinne
+der §§ 12 und 13 sowie Rückgriffsansprüche im Sinne von § 10.
 3
-Das Bundesgericht beurteilt Verantwortlichkeitsansprüche Geschädigter
-gegen den Staat, die aus Amtshandlungen des Kantonsrates, des Regierungsrates oder der Gerichte abgeleitet werden sowie Regressansprüche des Staates gegen Beamte des Verwaltungsgerichts.1)
+… 2)
 1)
+2)
 
-Von den eidgenössischen Räten genehmigt am 7. bzw. 9. Okt.1980 (GS 21, 563).
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
+Aufgehoben durch Änderung vom 28. Aug. 2008.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 154.11
 § 19
@@ -281,7 +287,7 @@ In Kraft seit 1. Jan. 1981 (RRB betr. Inkraftsetzung der neuen Verantwortlichkei
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 154.11
 § 34
