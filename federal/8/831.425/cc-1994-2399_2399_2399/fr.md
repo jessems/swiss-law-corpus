@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnelle vieillesse, survivants et invalidité
 831.425
 
 (Ordonnance sur le libre passage, OLP)
-du 3 octobre 1994 (Etat le 1er janvier 2008)
+du 3 octobre 1994 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 17 décembre 1993 sur le libre passage (LFLP)1,
@@ -314,34 +314,39 @@ a.
 
 pour la police de libre passage, à la réserve mathématique;
 
-b.
-
-pour le compte de libre passage, à la prestation de libre passage apportée par
-l’assuré, augmentée des intérêts; les frais résultant de la couverture des risques peuvent être déduits. Il en va de même des frais administratifs si cela a
-été conclu par écrit.
-
-Art. 14
-
-Paiement en espèces
-
-L’art. 5 LFLP s’applique par analogie au paiement en espèces.
+b.23 pour le compte de libre passage sous forme d’épargne pure, à la prestation
+de sortie apportée, majorée des intérêts;
+c.24 pour le compte de libre passage sous forme d’épargne liée à des placements
+(épargne-titres), à la valeur des placements, les frais administratifs pouvant
+être déduits si cela a été convenu par écrit.
 19
 20
 21
 22
+23
+24
 
 RS 220
 Nouvelle teneur selon le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3086).
 RS 831.40
 RS 220
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4651).
+Introduite par le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4651).
 
 5
 
 831.425
-Art. 15
+Art. 14
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+Paiement en espèces
+
+L’art. 5 LFLP s’applique par analogie au paiement en espèces.
+Art. 15
 
 Bénéficiaires
 
@@ -352,42 +357,39 @@ a.
 
 en cas de survie, les assurés;
 
-b.23
-
-en cas de décès, les personnes ci-après dans l’ordre suivant:
-1.24 les survivants au sens des art. 19, 19a et 20 LPP25,
+b.25 en cas de décès, les personnes ci-après dans l’ordre suivant:
+1.26 les survivants au sens des art. 19, 19a et 20 LPP27,
 2. les personnes à l’entretien desquelles l’assuré subvenait de façon substantielle, ou la personne qui avait formé avec lui une communauté de
 vie ininterrompue d’au moins cinq ans immédiatement avant le décès
 ou qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs,
 3. les enfants du défunt qui ne remplissent pas les conditions de l’art. 20
 LPP, les parents ou les frères et sœurs,
 4. les autres héritiers légaux, à l’exclusion des collectivités publiques.
-
 2 L’assuré peut préciser dans le contrat les droits de chacun des bénéficiaires et
 
 inclure dans le cercle des personnes défini à l’al. 1, let. b, ch. 1, celles qui sont
-mentionnées au ch. 2.26
-Art. 1627
+mentionnées au ch. 2.28
+Art. 1629
 
 Paiement des prestations de vieillesse
 
 1 Les prestations de vieillesse dues en vertu des polices et des comptes de libre
 
 passage peuvent être versées au plus tôt cinq ans avant que l’assuré n’atteigne l’âge
-ordinaire de la retraite visé à l’art. 13, al. 1, LPP28 et au plus tard cinq ans après.29
+ordinaire de la retraite visé à l’art. 13, al. 1, LPP30 et au plus tard cinq ans après.31
 2 Si l’assuré perçoit une rente entière d’invalidité de l’assurance fédérale et si le ris-
 
 que d’invalidité n’est pas assuré à titre complémentaire au sens de l’art. 10, al. 2 et
 3, deuxième phrase, la prestation de vieillesse lui est versée plus tôt, sur sa demande.
 
-23
-24
-
 25
 26
+
 27
 28
 29
+30
+31
 
 6
 
@@ -406,14 +408,14 @@ Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueu
 
 Ordonnance sur le libre passage
 
-Art. 1730
+Art. 1732
 
 831.425
 
 Cession et mise en gage
 
 Le capital de prévoyance et le droit aux prestations non exigibles ne peuvent être ni
-cédés ni mis en gage. Les art. 22 et 22d LFLP, 30b LPP31 et 331d CO32 sont réservés.
+cédés ni mis en gage. Les art. 22 et 22d LFLP, 30b LPP33 et 331d CO34 sont réservés.
 Art. 18
 
 Financement
@@ -427,16 +429,48 @@ Art. 19
 Dispositions en matière de placement pour les fondations
 de libre passage
 
-1 L’art. 71, al. 1, LPP33 , et les art. 49 à 60 OPP 234 s’appliquent au placement des
+1 Les fonds d’une fondation de libre passage doivent être placés sous forme de
 
-fonds provenant des fondations de libre passage. Ces fonds ne peuvent être placés
-qu’auprès ou par l’intermédiaire d’une banque régie par la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne35 (loi sur les banques).
+dépôts d’épargne (compte) auprès d’une banque soumise à la loi du 8 novembre
+1934 sur les banques35 ou, en cas d’épargne-titres, dans un placement collectif
+soumis à une autorité de surveillance suisse.36
 2 Les placements effectués par une fondation en son nom auprès d’une banque sont
 
-considérés comme des dépôts d’épargne de chacun des assurés, au sens de la loi sur
-les banques.
+considérés comme des dépôts d’épargne de chacun des assurés, au sens de la loi
+8 novembre 1934 sur les banques.
+3 Les art. 71, al. 1, LPP37 et 49 à 58 OPP 238 s’appliquent par analogie au placement
+de la fortune sous forme d’épargne-titres.39
 
-Section 2a36 Centrale du 2e pilier
+32
+
+33
+34
+35
+36
+37
+38
+39
+
+Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
+18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
+invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+RS 831.40
+RS 220
+RS 952.0
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4651).
+RS 831.40
+RS 831.441.1
+Introduit par le ch. 1 de l’annexe à l’O du 19 sept. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4651).
+
+7
+
+831.425
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
+Section 2a40 Centrale du 2e pilier
 Art. 19a
 
 Registre des avoirs oubliés
@@ -459,31 +493,6 @@ les données de tous les assurés visés à de l’art. 24b, al. 3, LFLP.
 
 veille en particulier à l’observation des dispositions sur la protection des données et
 à la sécurité des données.
-30
-
-31
-32
-33
-34
-35
-36
-
-Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
-18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
-invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-RS 831.40
-RS 220
-RS 831.40
-RS 831.441.1
-RS 952.0
-Introduite par le ch. I de l’O du 19 avril 1999 (RO 1999 1773).
-
-7
-
-831.425
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 3 Le registre doit contenir:
 
 a.
@@ -530,7 +539,18 @@ pourraient détenir des avoirs de prévoyance, des comptes ou des polices de lib
 2 En cas de décès de l’assuré, la même obligation d’informer vaut à l’égard des
 
 bénéficiaires.
+
+40
+
+8
+
+Introduite par le ch. I de l’O du 19 avril 1999 (RO 1999 1773).
+
+Ordonnance sur le libre passage
+
 Art. 19e
+
+831.425
 
 Rapport
 
@@ -544,75 +564,76 @@ Financement
 1 Le fonds de garantie couvre les coûts engendrés par la Centrale du 2e pilier au
 
 moyen des cotisations visées à l’art. 16 de l’ordonnance du 22 juin 1998 sur le
-«fonds de garantie LPP»37; ces coûts sont comptabilisés séparément.
+«fonds de garantie LPP»41; ces coûts sont comptabilisés séparément.
 2 Le fonds de garantie peut, à la fin de l’année civile, prélever auprès des institutions
 qui gèrent des comptes ou des polices de libre passage une cotisation couvrant les
 coûts qui résultent pour lui de la transmission de cas.
 
-37
-
-8
-
-RS 831.432.1
-
-Ordonnance sur le libre passage
-
 Section 3
-
-831.425
 
 Dispositions finales
 
-Art. 2038
+Art. 2042
 Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 novembre 198639 sur le maintien de la prévoyance et le libre
+L’ordonnance du 12 novembre 198643 sur le maintien de la prévoyance et le libre
 passage est abrogée.
 Art. 22
 
 Modification du droit en vigueur
 
 1. L’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité (OPP 2)40 est modifiée comme il suit:
+survivants et invalidité (OPP 2)44 est modifiée comme il suit:
 Art. 11, al. 3, let. a
-...
+…
 2. L’ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour
-les cotisations versées à des formes reconnues de prévoyance (OPP 3)41 est modifiée
+les cotisations versées à des formes reconnues de prévoyance (OPP 3)45 est modifiée
 comme il suit:
 Art. 3, al. 2, let. d
-...
-Art. 2342
-Art. 23a43
+…
+
+41
+42
+43
+44
+45
+
+RS 831.432.1
+Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[RO 1986 2008]
+RS 831.441.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 831.461.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+9
+
+831.425
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
+Art. 2346
+Art. 23a47
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-38
-39
-40
-41
-42
-43
+Dispositions transitoires de la modification du 19 septembre 200848
+Le placement des fonds des institutions de libre passage doit être adapté à la présente modification avant le 1er janvier 2011.
 
-Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[RO 1986 2008]
-RS 831.441.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 831.461.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+46
+47
+
+48
+
+10
+
 Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de
 l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
 1er janv. 2008 (RO 2007 4477).
-
-9
-
-831.425
-
-10
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
+RO 2008 4651

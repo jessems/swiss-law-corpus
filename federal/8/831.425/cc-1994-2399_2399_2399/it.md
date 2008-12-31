@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.425
 
 (Ordinanza sul libero passaggio, OLP)
-del 3 ottobre 1994 (Stato 1° gennaio 2008)
+del 3 ottobre 1994 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge del 17 dicembre 19931 sul libero passaggio (LFLP);
@@ -310,21 +310,18 @@ a.
 
 per la polizza di libero passaggio, alla riserva matematica;
 
-b.
+b.23
 
-per il conto di libero passaggio, alla prestazione d’uscita apportata, unitamente agli interessi; le spese per la copertura dei rischi, come pure i costi di
-gestione se determinati per scritto, possono essere dedotti.
+per il conto di libero passaggio sotto forma di risparmio puro, alla prestazione
+d’uscita apportata, unitamente agli interessi;
 
+c.24 per il conto di libero passaggio sotto forma di risparmio vincolato a investimenti (risparmio in titoli): al valore corrente dell’investimento; se convenuto
+per scritto, possono essere dedotte le spese amministrative.
 Art. 14
 
 Pagamento in contanti
 
 Per il pagamento in contanti si applica per analogia l’articolo 5 LFLP.
-Art. 15
-
-Beneficiari
-
-1 Sono considerati beneficiari per il mantenimento della previdenza:
 
 20
 21
@@ -332,86 +329,81 @@ Beneficiari
 23
 24
 
-25
+Nuovo testo gisuta il n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3086).
+RS 831.40
+RS 220
+Nuovo testo giusta il n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+Introdotta dal n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+
+5
+
+831.425
+Art. 15
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+Beneficiari
+
+1 Sono considerati beneficiari per il mantenimento della previdenza:
 
 a.
 
 in caso di sopravvivenza, gli assicurati;
 
-b.23
+b.25 in caso di decesso, nel seguente ordine:
+1.26 i superstiti ai sensi degli articoli 19, 19a e 20 LPP27;
+2. le persone fisiche al cui sostentamento la persona assicurata ha provveduto in modo considerevole oppure la persona che ha convissuto ininterrottamente con quest’ultima durante i cinque anni precedenti il
+decesso o deve provvedere al sostentamento di uno o più figli comuni;
+3. i figli del defunto che non adempiono le condizioni di cui all’articolo 20
+LPP, i genitori o i fratelli e le sorelle;
+4. gli altri eredi legali, ad esclusione dell’ente pubblico.
+2 Gli assicurati possono specificare nel contratto i diritti dei singoli beneficiari e
 
-in caso di decesso, nel seguente ordine:
-1.24 i superstiti ai sensi degli articoli 19, 19a e 20 LPP25;
+includere nella cerchia delle persone previste dal capoverso 1 lettera b numero 1 anche
+quelle del numero 2.28
+Art. 1629
 
-Nuovo testo gisuta il n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3086).
-RS 831.40
-RS 220
+Pagamento delle prestazioni di vecchiaia
+
+1 Le prestazioni di vecchiaia per polizze e conti di libero passaggio possono essere
+
+versate il più presto cinque anni prima e il più tardi cinque anni dopo il raggiungimento dell’età dell’AVS secondo l’articolo 13 capoverso 1 LPP30.
+2 Se gli assicurati percepiscono una rendita completa d’invalidità dell’assicurazione
+
+federale invalidità e il rischio d’invalidità non è coperto a titolo complementare
+secondo l’articolo 10 capoversi 2 e 3 secondo periodo, la prestazione di vecchiaia è
+versata anticipatamente su domanda dell’assicurato.
+Art. 1731
+
+Cessione, costituzione in pegno
+
+Il capitale di previdenza o il diritto alle prestazioni non ancora esigibili non può essere
+ceduto né costituito in pegno. Sono fatti salvi gli articoli 22 e 22d LFLP, l’articoli 30b
+LPP32 e l’articolo 331d CO33.
+
+25
+26
+
+27
+28
+29
+30
+31
+
+32
+33
+
+6
+
 Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
 RS 831.40
-
-5
-
-831.425
-2.
-
-3.
-4.
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
-le persone fisiche al cui sostentamento la persona assicurata ha provveduto in modo considerevole oppure la persona che ha convissuto ininterrottamente con quest’ultima durante i cinque anni precedenti il
-decesso o deve provvedere al sostentamento di uno o più figli comuni;
-i figli del defunto che non adempiono le condizioni di cui all’articolo 20
-LPP, i genitori o i fratelli e le sorelle;
-gli altri eredi legali, ad esclusione dell’ente pubblico.
-
-2 Gli assicurati possono specificare nel contratto i diritti dei singoli beneficiari e
-
-includere nella cerchia delle persone previste dal capoverso 1 lettera b numero 1 anche
-quelle del numero 2.26
-Art. 1627
-
-Pagamento delle prestazioni di vecchiaia
-
-1 Le prestazioni di vecchiaia per polizze e conti di libero passaggio possono essere
-
-versate il più presto cinque anni prima e il più tardi cinque anni dopo il raggiungimento dell’età dell’AVS secondo l’articolo 13 capoverso 1 LPP28.
-2 Se gli assicurati percepiscono una rendita completa d’invalidità dell’assicurazione
-
-federale invalidità e il rischio d’invalidità non è coperto a titolo complementare
-secondo l’articolo 10 capoversi 2 e 3 secondo periodo, la prestazione di vecchiaia è
-versata anticipatamente su domanda dell’assicurato.
-Art. 1729
-
-Cessione, costituzione in pegno
-
-Il capitale di previdenza o il diritto alle prestazioni non ancora esigibili non può essere
-ceduto né costituito in pegno. Sono fatti salvi gli articoli 22 e 22d LFLP, l’articoli 30b
-LPP30 e l’articolo 331d CO31.
-Art. 18
-
-Finanziamento
-
-1 Le prestazioni sono finanziate mediante la prestazione d’uscita apportata.
-2 Le spese di copertura supplementare dei rischi morte e invalidità possono essere
-
-prelevate dal capitale di previdenza o finanziate con premi supplementari.
-
-26
-27
-28
-29
-
-30
-31
-
-6
-
 Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3450).
@@ -424,24 +416,33 @@ RS 220
 
 Libero passaggio – O
 
-Art. 19
+Art. 18
 
 831.425
+
+Finanziamento
+
+1 Le prestazioni sono finanziate mediante la prestazione d’uscita apportata.
+2 Le spese di copertura supplementare dei rischi morte e invalidità possono essere
+
+prelevate dal capitale di previdenza o finanziate con premi supplementari.
+Art. 19
 
 Norme destinate alle fondazioni di libero passaggio in materia
 di investimenti
 
-1 I fondi provenienti da fondazioni di libero passaggio possono essere investiti solo
+1 I fondi provenienti da fondazioni di libero passaggio possono essere investiti sotto
 
-presso o tramite una banca sottoposta alla legge federale dell’8 novembre 195432 sulle
-banche e le casse di risparmio (legge sulle banche), conformemente all’articolo 71
-capoverso 1 LPP33 e agli articoli 49–60 dell’OPP 234.
+forma di depositi a risparmio (conti) presso una banca sottoposta alla legge
+dell’8 novembre 193434 sulle banche oppure, nel caso di risparmio in titoli, in un
+investimento collettivo sottoposto a un’autorità di vigilanza svizzera.35
 2 I fondi investiti da una fondazione a nome proprio presso una banca sono conside-
 
-rati, ai sensi della legge sulle banche, come depositi a risparmio di ogni singolo
-assicurato.
+rati, ai sensi della legge dell’8 novembre 1934 sulle banche, come depositi a risparmio
+di ogni singolo assicurato.
+3 Gli articoli 71 capoverso 1 LPP36 e 49–58 OPP 237 si applicano per analogia all’investimento del patrimonio sotto forma di risparmio in titoli.38
 
-Sezione 2a:35 Ufficio centrale del 2° pilastro
+Sezione 2a:39 Ufficio centrale del 2° pilastro
 Art. 19a
 
 Registro degli averi dimenticati
@@ -468,6 +469,13 @@ stro. Provvede segnatamente all’osservanza delle disposizioni della legislazio
 protezione dei dati e alla sicurezza dei dati.
 3 Nel registro sono iscritti i seguenti dati:
 
+34
+35
+36
+37
+38
+39
+
 a.
 
 cognome e nome, data di nascita e numero AVS degli assicurati, nonché
@@ -477,17 +485,25 @@ b.
 il nome degli istituti di previdenza o degli istituti che gestiscono conti o
 polizze di libero passaggio per gli assicurati interessati.
 
+RS 952.0
+Nuovo testo giusta il n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+RS 831.40
+RS 831.441.1
+Introdotto dal n. 1 dell'all. all'O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773).
+
+7
+
+831.425
 Art. 19b
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Consultazione del registro
 
 Il registro può essere consultato:
-
-32
-33
-34
-35
-
 a.
 
 dall’Ufficio federale delle assicurazioni sociali (UFAS);
@@ -496,17 +512,7 @@ b.
 
 dalle autorità cantonali di sorveglianza.
 
-RS 952.0
-RS 831.40
-RS 831.441.1
-Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773).
-
-7
-
-831.425
 Art. 19c
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Obbligo di annuncio
 
@@ -543,61 +549,66 @@ Finanziamento
 1 Il Fondo di garanzia copre i costi dell’Ufficio centrale del 2° pilastro, da contabi-
 
 lizzare separatamente nel rendiconto annuale, per mezzo dei contributi di cui
-all’articolo 16 dell’ordinanza del 22 giugno 199836 sul Fondo di garanzia LPP.
+all’articolo 16 dell’ordinanza del 22 giugno 199840 sul Fondo di garanzia LPP.
 2 Il Fondo di garanzia può riscuotere dagli istituti che gestiscono conti o polizze di
 
 libero passaggio, alla fine di ogni anno civile, un contributo destinato a coprire le
 spese risultanti dai casi trasmessi.
 
-Sezione 3: Disposizioni finali
-Art. 2037
-Art. 21
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 12 novembre 198638 sul mantenimento della previdenza e del libero
-passaggio è abrogata.
-36
-37
-38
+40
 
 8
 
 RS 831.432.1
-Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[RU 1986 2008]
 
 Libero passaggio – O
 
-Art. 22
-
 831.425
+
+Sezione 3: Disposizioni finali
+Art. 2041
+Art. 21
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 12 novembre 198642 sul mantenimento della previdenza e del libero
+passaggio è abrogata.
+Art. 22
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 18 aprile 198439 sulla previdenza professionale
+1. L’ordinanza del 18 aprile 198443 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità (OPP 2) è modificata come segue:
 Art. 11 cpv. 3 lett. a
-...
-2. L’ordinanza del 13 novembre 198540 sulla legittimazione alle deduzioni fiscali per
+…
+2. L’ordinanza del 13 novembre 198544 sulla legittimazione alle deduzioni fiscali per
 i contributi a forme di previdenza riconosciute (OPP 3)
 è modificata come segue:
 Art. 3 cpv. 2 lett. d
-...
-Art. 2341
-Art. 23a42
+…
+Art. 2345
+Art. 23a46
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-39
-40
+Disposizione finale della modifica del 19 settembre 200847
+L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato alla
+presente modifica entro il 1° gennaio 2011.
 41
 42
+43
+44
+45
+46
 
+47
+
+Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[RU 1986 2008]
 RS 831.441.1. Testo inserito nell’O menzionata.
 RS 831.461.3. Testo inserito nell’O menzionata.
 Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
@@ -605,6 +616,7 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773). Abrogato dal n. IV 48 dell’O del
 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal
 1° gen. 2008 (RU 2007 4477).
+RU 2008 4651
 
 9
 
