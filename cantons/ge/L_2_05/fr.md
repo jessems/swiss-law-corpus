@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/177995/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/177996/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -693,10 +693,11 @@ visé par le conseiller d’Etat chargé du département.
 6 Pour les participations aux travaux, l’inscription d’une hypothèque légale peut être requise dès l’approbation du projet définitif par le Conseil d’Etat.
 
 Chapitre IV Voies de recours
-Section 1 Recours à la commission
-Art. 130 (18) Recours
-A l’exception des cas où la loi prévoit une procédure d’opposition, toute décision ou sanction prise par le département ou une commune en application de la présente loi ou de ses
-règlements d’exécution peut faire l’objet d’un recours à la commission cantonale de recours en matière de constructions.
+Section 1 Recours à la commission cantonale de recours en matière administrative (27)
+Art. 130 (27) Recours
+A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le département ou une commune en application de la présente loi ou de ses
+règlements d'exécution peut faire l'objet d'un recours à la commission cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les
+constructions et les installations diverses, du 14 avril 1988.
 [Art. 131, 132] (2)
 Art. 133 (18)
 [Art. 134, 135] (2)
@@ -761,21 +762,95 @@ RSG
 
 Intitulé
 
-Date
-Entrée en
-d'adoption vigueur
+Date d'adoption Entrée en vigueur
 
 L 2 05
 
 L sur les eaux
 
-05.07.1961 18.08.1961
+05.07.1961
+
+18.08.1961
+
+19.04.1963
+06.12.1968
+09.10.1969
+
+31.05.1963
+01.03.1969
+22.11.1969
+
+29.05.1970
+
+21.06.1971
+
+11.01.1974
+12.12.1975
+04.06.1976
+24.06.1977
+06.12.1979
+21.04.1983
+05.06.1987
+14.04.1988
+17.06.1988
+
+23.02.1974
+24.01.1976
+01.01.1977
+06.08.1977
+19.01.1980
+18.06.1983
+01.08.1987
+11.06.1988
+13.08.1988
+
+25.01.1990
+12.03.1993
+
+24.03.1990
+01.01.1994
+
+28.04.1994
+25.04.1997
+
+25.06.1994
+21.06.1997
+
+11.06.1999
+23.03.2001
+
+01.01.2000
+19.05.2001
+
+04.10.2001
+
+01.01.2003
+
+15.11.2002
+
+11.01.2003
+
+05.12.2003
+17.03.2006
+30.05.2006
+25.01.2007
+
+31.01.2004
+16.05.2006
+30.05.2006
+01.01.2008
+
+23.03.2007
+18.09.2008
+
+01.01.2008
+01.01.2009
 
 a. approuvée par le Conseil fédéral
 le 08.01.1962
 Modifications :
 1. n.t. : 8/2 phr. 1; 108/2 phr. 2
-2. a. : 131-132, 133/1-2 (d. : 133/3
+2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 134-135, 138-142, 144-147
 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 149;
 a. : 150
 4. n.t. : section 2 du chap. IV du titre V, 137/1;
@@ -783,11 +858,7 @@ a. : 137/3, section 3 du chap IV du titre V, 143, 148
 5. n.t. : 78, 114; a. : 80
 6. n.t. : 26
 7. n.t. : 122/1 phr. 1
-
-133), 134-135, 138-142, 144-147
-
-8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4
-71/2-3)
+8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 >> 71/2-3)
 9. n.t. : 49/2, 59/2, 60
 10. n.t. : 122/1 phr. 1, 122/2
 11. n.t. : 25
@@ -799,12 +870,10 @@ a. : 39, titre III, 52, 107/2
 15. n.t. : section 3 du chap. II du titre IV,
 §1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du
 chap. II du titre IV, 92, section 4 du
-chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, ( d. : 84-97
-93-106);
+chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, ( d. : 84-97 >> 93-106);
 a. : 107-114
 16. n.t. : dénomination du département (3/2-3, 49/2, 59/2, 60/1)
-17. n. : 6/2, 22/3, ( d. : 26/5
-26/6) 26/5,
+17. n. : 6/2, 22/3, ( d. : 26/5 >> 26/6) 26/5,
 titre IVA (107-113)
 18. n.t. : 130, 137; a. : 133, 136
 19. n. : chap. IV du titre IV
@@ -813,11 +882,8 @@ a. : 79-83, section 4 du chap. II du titre IV, 93-106
 20. n. : chap. V du titre IV, 93-98;
 n.t. : 57, 60/1
 21. n. : 1°-3°con., section 1-2 du chap. III du titre II, titre III, 39 , chap. I A, 121A-121B, 154A-154B, 157/e;
-n.t. : titre I, 1-9, titre II, chap. I du titre II, 10-15, chap. II du titre II, 16-18, chap. III du titre II, 19-25, 26, 27-38, 40-42, titre IV, § 1-2 du titre IV , (d. : 107
-(d. : 109-113
-44-48), (d. : titre IV
-titre V), (d. : titre V
-titre VI);
+n.t. : titre I, 1-9, titre II, chap. I du titre II, 10-15, chap. II du titre II, 16-18, chap. III du titre II, 19-25, 26, 27-38, 40-42, titre IV, § 1-2 du titre IV , (d. : 107 >> 43),
+(d. : 109-113 >> 44-48), ( d. : titre IV >> titre V), ( d. : titre V >> titre VI);
 a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149
 22. n.t. : 44/1
 23. a. : 155/b
@@ -826,36 +892,4 @@ a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149
 n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a
 a. : 34/5, 55/3f, 85, 86, 87, 96, 98
 26. n. : 11A; n.t. : 47/b
-
-19.04.1963 31.05.1963
-06.12.1968 01.03.1969
-09.10.1969 22.11.1969
-29.05.1970 21.06.1971
-11.01.1974 23.02.1974
-12.12.1975 24.01.1976
-04.06.1976 01.01.1977
-24.06.1977 06.08.1977
-06.12.1979 19.01.1980
-21.04.1983 18.06.1983
-05.06.1987 01.08.1987
-14.04.1988 11.06.1988
-17.06.1988 13.08.1988
-
-25.01.1990 24.03.1990
-12.03.1993 01.01.1994
-
-28.04.1994 25.06.1994
-25.04.1997 21.06.1997
-11.06.1999 01.01.2000
-23.03.2001 19.05.2001
-
-04.10.2001 01.01.2003
-15.11.2002 11.01.2003
-43),
-
-05.12.2003 31.01.2004
-17.03.2006 16.05.2006
-30.05.2006 30.05.2006
-25.01.2007 01.01.2008
-
-23.03.2007 01.01.2008
+27. n.t. : section 1 du chap. IV du titre VI, 130
