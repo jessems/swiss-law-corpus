@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/100354/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/100363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.07.2008 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 organique du Tribunal cantonal
@@ -106,17 +106,20 @@ En cas d'empêchement, un membre de la Cour administrative est remplacé par le 
 juge, dans l'ordre d'élection.
 
 173.31.1
+
+R. organique du Tribunal cantonal
+
 Art. 6
-Attributions juridictionnelles
+Attributions juridictionnelles 2
 1
 La Cour administrative statue :
 a.
 b.
 c.
 
-sur les récusations (art. 42ss CPC A, 22 et 47 LVLP B, 29ss CPP C, 43 LJPA et 4 LTAs) ;
-sur la récusation du président de la Chambre des avocats (art. 13 LPAv) ;
-sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg).
+sur les récusations (art. 42ss CPC A, 22 et 47 LVLP B, 29ss CPP C, 9ss LPA-VD D) ;
+sur la récusation du président de la Chambre des avocats (art. 13 LPAv E) ;
+sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg F).
 
 SECTION III
 
@@ -208,12 +211,11 @@ cause importante ou de principe.
 
 Sont réservés les articles 27 et suivants.
 
-Art. 13
-
-Cursus
+Cursus 2
 a) Présidents et vice-présidents de cour ou de section
 1
 Les membres de chaque cour ou section nomment leurs président et vice-président.
+Art. 13
 
 Tribunal cantonal et Tribunal administratif
 2
@@ -232,8 +234,8 @@ Après avoir terminé sa présidence, le juge qui l'a assumée reprend place dan
 
 5
 
-La présente disposition ne s'applique pas à la présidence et aux vice-présidences du Tribunal des assurances
-(art. 37 et 38).
+…
+
 b) Composition des cours et sections
 Art. 14
 1
@@ -326,6 +328,9 @@ Par son président, elle sert d'intermédiaire pour les communications entre les
 l'étranger.
 
 173.31.1
+
+R. organique du Tribunal cantonal
+
 Art. 23
 Cour civile
 1
@@ -356,9 +361,9 @@ Le Tribunal d'accusation a les attributions que désigne l'article 80 LOJV A.
 Il statue également sur les demandes de distraction de for en matière pénale (art. 22 CPP B).
 
 Art. 27
-Cour de droit administratif et public
+Cour de droit administratif et public 2
 1
-La Cour de droit administratif et public connaît des causes qui lui sont attribuées par l'article 4 LJPA.
+La Cour de droit administratif et public connaît des causes qui lui sont attribuées par l'article 92 LPA-VD A.
 2
 
 Elle est subdivisée en trois sections.
@@ -466,21 +471,39 @@ qu'avec l'accord du juge concerné.
 
 Dans les causes qui lui sont déléguées et sous la direction du juge, le greffier conduit l'instruction, sous réserve des
 audiences et des inspections locales. Il prépare les projets de décisions et d'arrêts et met au net l'arrêt adopté par la section.
-Art. 36
-Tribunal des assurances, Tribunal arbitral des assurances
+Cour des assurance sociales, Tribunal arbitral des assurances 2
+a) Attributions
 1
-Le Tribunal des assurances et le Tribunal arbitral des assurances ont les attributions que définit la loi sur le Tribunal des
-assurances.
+La Cour des assurances sociales connaît des causes qui lui sont attribuées par les articles 93 et 110 LPA-VD A.
+Art. 36
+
+2
+
+Le Tribunal arbitral des assurances, dont les attributions sont prévues par le droit fédéral (cf. art. 113 LPA-VD), est
+rattaché à la Cour des assurances sociales.
+b) Composition 2
 Art. 37
 1
+La Cour des assurances sociales statue à trois juges, à deux juges et un assesseur, ou à un juge et deux assesseurs, en
+fonction de la nécessité de connaissances techniques ou scientifiques, du degré de complexité de l'affaire ou de l'importance
+des questions juridiques à résoudre.
+2
 
-Le président et les deux vice-présidents du Tribunal des assurances sont des juges cantonaux siégeant aussi dans d'autres
-sections.
+Un juge de la Cour des assurances sociales statue en tant que juge unique dans les causes mentionnées aux articles 94,
+alinéa 1 et 111, alinéa 1 LPA-VD A.
+3
+
+Les mesures d'instruction sont déléguées à un juge de la cour.
+
+4
+
+La Cour des assurances sociales statue à trois juges sur les recours contre des décisions incidentes notifiées séparément,
+dans les cas prévus à l'article 74, alinéa 4 LPA-VD, applicable par renvoi de l'article 99 LPA-VD.
+c) Coordination 2
 Art. 38
 1
-
-Le Tribunal arbitral des assurances est présidé par le président ou l'un des vice-présidents du Tribunal des assurances.
-
+Les questions juridiques de principe et les changements de jurisprudence sont discutés entre tous les juges de la cour. La
+solution adoptée par la majorité des juges de la cour lie tous les juges et assesseurs.
 Art. 39
 Chambre des révisions civiles et pénales
 1
@@ -512,7 +535,10 @@ préposés des offices de poursuites et faillites.
 
 Ils peuvent se faire remplacer par un autre juge cantonal de la même section.
 
+173.31.1
 SECTION VI
+
+R. organique du Tribunal cantonal
 
 GREFFE
 
@@ -530,8 +556,6 @@ Art. 43
 
 Le premier greffier est chef d'office au sens du règlement d'administration de l'ordre judiciaire A. Il assume la direction du
 greffe.
-
-173.31.1
 2
 
 En accord avec le président, il assure le recrutement, la formation et la gestion des emplois des greffiers et des autres
@@ -615,6 +639,10 @@ cause principale ou incidente.
 
 Toutefois, la cour peut accorder la parole une seconde fois.
 
+Tribunal cantonal et Tribunal administratif
+
+173.31.1
+
 3
 
 Le président peut, s'il le juge convenable et sauf opposition de la cour, déclarer la cause instruite et interrompre la
@@ -629,11 +657,7 @@ Art. 54
 
 Les discussions et délibérations à huis clos sont tenues secrètes.
 
-Tribunal cantonal et Tribunal administratif
-
 SECTION III
-
-173.31.1
 
 COUR PLÉNIÈRE
 
@@ -705,15 +729,17 @@ Mode de nomination
 1
 Les nominations ont lieu au scrutin secret et à la majorité absolue des suffrages.
 2
+3
 
 Pour déterminer la majorité absolue, les bulletins blancs sont comptés.
-
-3
 
 Si, après deux tours de scrutin, il n'y a pas de majorité absolue, la Cour plénière surseoit à la nomination et procède selon
 l'article 25, alinéa 2 LOJV A.
 
+173.31.1
 SECTION IV
+
+R. organique du Tribunal cantonal
 
 COURS ET SECTIONS
 
@@ -730,17 +756,14 @@ Art. 68
 Cour de cassation pénale
 1
 La Cour de cassation pénale siège et délibère en audience publique sauf dans les cas :
-–
-
 de recours manifestement mal fondés (art. 431 CPP A) ;
-
-173.31.1
 de recours contre des jugements du Tribunal des mineurs ou de ses présidents (art. 88 LJPM B), sous réserve
 des exceptions prévues à l'article 39, alinéa 2 DPMIN C ;
 – de recours en matière de frais (art. 11 à 13 du tarif du 7 octobre 2003 des frais judiciaires pénaux D) ;
 – de demande de réhabilitation (art. 500 CPP).
 2
 Elle délibère en outre à huis clos lorsqu'elle a ordonné des mesures d'instruction (art. 438a CPP).
+–
 –
 
 Art. 69
@@ -798,10 +821,10 @@ Cour civile
 1
 La Cour civile siège en audience publique et délibère à huis clos.
 Art. 77
-Cour de droit administratif et public
+Cour de droit administratif et public et Cour des assurances sociales 2
 1
-La Cour de droit administratif et public siège en audience publique si le juge instructeur a fixé des débats (art. 49 LJPA).
-Elle délibère à huis clos.
+La Cour de droit administratif et public et la Cour des assurances sociales siègent en audience publique si le juge
+instructeur a fixé des débats (art. 97 LPA-VD A). Elles délibèrent à huis clos.
 
 SECTION V
 
@@ -812,6 +835,7 @@ Art. 78
 
 Les jugements ou arrêts sont rédigés en règle générale par un greffier.
 
+Tribunal cantonal et Tribunal administratif
 2
 
 Ils mentionnent en tête la composition de la cour ou de la section.
@@ -819,6 +843,8 @@ Ils mentionnent en tête la composition de la cour ou de la section.
 3
 
 Après approbation de leur rédaction, ils sont signés par le président et le cas échéant par le greffier.
+
+173.31.1
 
 4
 
@@ -835,31 +861,17 @@ LOJV Asont réservés.
 
 En outre, le dispositif des arrêts rendus en audience publique est notifié ou communiqué aussitôt par écrit aux intéressés.
 
-Tribunal cantonal et Tribunal administratif
-
-173.31.1
-
 Art. 80
 1
 
 Les procès-verbaux et jugements ou arrêts sont classés en onglets ou registres.
 
 Chapitre III
+Art. 81 2
 
 Disposition transitoire
 
-Art. 81
-1
-
-Au 1er janvier 2008, la Cour de droit administratif et public est composée des membres de l'ancien Tribunal administratif
-qui sont répartis entre les trois sections. Chaque juge à plein temps est affecté à deux sections au moins.
-2
-
-Les autres cours et sections du Tribunal cantonal sont composées des membres du Tribunal cantonal en fonction à cette
-date dans ces cours ou sections.
-3
-
-Dès cette date ou en cas de vacance, les changements de cours ou sections seront régis par l'article 14.
+…
 
 Chapitre IV
 
@@ -879,7 +891,7 @@ Tableau des modifications ( ROTC )
 173.31.1
 
 en vigueur
-Etat au 01.07.2008
+Etat au 01.01.2009
 
 Règlement organique du Tribunal cantonal (ROTC )
 
@@ -939,10 +951,15 @@ Art.
 81
 
 Alinéa(s)
+
+En vigueur le
+
 5
 1
 
-En vigueur le
+173.31.1-03
+
+modif. en
 
 Etat
 Modification
@@ -954,6 +971,8 @@ Modification
 Modification
 Abrogation
 
+(RA/FAO 24.03.2009)
+
 historique article
 historique article
 historique article
@@ -961,6 +980,25 @@ historique article
 historique article
 historique article
 historique article
+historique article
+
+ev le 01.04.2009
+
+(RA/FAO 24.03.2009)
+
+bloc le 10.03.2009
+Actes liés
+Art.
+20
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
 historique article
 
 173.31.1
