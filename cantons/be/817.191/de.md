@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.191"
 title: "Fleischkontrollverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/104866/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20085"
 format: "pdf"
 ---
@@ -142,9 +142,9 @@ Rechtsschutz
 1 Entscheide der Fleischkontrolleurinnen und Fleischkontrolleure können innert fünf Tagen beim
 
 Kantonalen Veterinärdienst mit Einsprache angefochten werden.
-2 Einspracheentscheide des Kantonalen Veterinärdienstes können mit Verwaltungsbeschwerde bei der
+2 Einspracheentscheide des Kantonalen Veterinärdienstes können mit Beschwerde [Fassung vom 29. 10.
 
-Volkswirtschaftsdirektion angefochten werden.
+2008] bei der Volkswirtschaftsdirektion angefochten werden.
 3 Für Beschwerden gegen Massnahmen nach Artikel 29 LMG [SR 817.0]beträgt die Beschwerdefrist zehn
 
 Tage; für Beschwerden im Rahmen der Schlachttier- und Fleischuntersuchung (Art. 26, 28 und 30 LMG)
@@ -173,8 +173,8 @@ Folgende Erlasse werden geändert:
 2. Verordnung vom 25. November 1981 über den Vollzug der Bundesgesetzgebung über die
 Tierseuchenbekämpfung [Aufgehoben durch Kantonale Tierseuchenverordnung vom 3. 11. 1999;
 BSG 916.51]:
-3. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung [BSG
-916.812]:
+3. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung
+[Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812] :
 4. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]:
 Art. 16
 Aufhebung eines Erlasses
@@ -191,6 +191,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 23.10.1996 V
 BAG 96–96, in Kraft am 1. 1. 1997
-Änderung
+Änderungen
 22.10.2003 V
 BAG 03–97, in Kraft am 1. 1. 2004
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
