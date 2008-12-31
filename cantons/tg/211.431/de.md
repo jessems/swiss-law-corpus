@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.431"
 title: "Verordnung des Regierungsrates über das Grundbuch- und Notariatswesen"
 lang: "de"
-version: "2006-02-04"
-source: "https://www.lexfind.ch/tolv/91473/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/91476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18380"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Grundbuchamt
 
 2001.
 
-2/2006
+2/2011
 
 1
 
@@ -106,7 +106,7 @@ gemäss RRV vom 6. Dezember 2005, vom Bund genehmigt am
 
 2
 
-2/2006
+2/2011
 
 Grundbuch- und Notariatswesen - RRV
 
@@ -152,7 +152,7 @@ verfasste Urkunde vorlegen. Die Urkundsperson sorgt nötigenfalls für
 Klarstellungen und Ergänzungen.
 1
 
-2/2006
+2/2011
 
 Urteilsfähigkeit
 
@@ -210,11 +210,11 @@ des Beurkundungsaktes
 Sind beim Beurkundungsakt gemäss § 29 EG ZGB 1) nicht alle Parteien
 gleichzeitig anwesend, ist dies in der Beurkundungserklärung festzuhalten.
 
-1) 210
+1) 210.1
 
 4
 
-2/2006
+2/2011
 
 Grundbuch- und Notariatswesen - RRV
 
@@ -259,7 +259,7 @@ und Führung des kantonalen Grundbuches die Regelung für das eidgenössische Gr
 § 22
 Übersichtspläne nicht vermessener Gebiete sind nur Hilfsmittel der kantonalen Grundbucheinrichtung.
 
-2/2006
+2/2011
 
 Anwendung
 eidgenössischen
@@ -287,36 +287,24 @@ Datenzugriff
 Informatik,
 Miteigentum
 
-Informatik,
-Dienstbarkeiten
-
 § 24 1)
 Neben den in der eidgenössischen Grundbuchverordnung 2) für die Anmeldungsbelege verlangten Daten der Personen, denen Rechte an Grundstücken zustehen, können noch weitere für die Geschäftstätigkeit nötigen
 Daten, wie Beruf, Wohnadresse und Güterstand aufgenommen werden.
 § 24a 3)
-1
-Das Departement entscheidet über den Datenzugriff im Abrufverfahren
-und schliesst mit den Benutzern Vereinbarungen ab. Die Verwaltung der
-Zugriffsrechte der Benutzer obliegt dem Inspektorat.
+4)1 Das Departement entscheidet über den Zugriff auf Daten des informatisierten Grundbuchs im Abrufverfahren. Es schliesst mit den Benutzern
+Vereinbarungen ab oder ermächtigt damit eine andere Verwaltungsbehörde. Die Verwaltung der Zugriffsrechte der Benutzer obliegt dem Inspektorat.
 2
 Die Daten können unter Einhaltung der bundesrechtlichen Vorschriften
-auch in öffentlichen Datennetzen zur Verfügung gestellt werden. Das
-Departement erlässt ergänzende Weisungen.
-§ 24b 4)
+auch in öffentlichen Datennetzen zur Verfügung gestellt werden. Das Departement erlässt ergänzende Weisungen.
+4)3 Der Datenzugriff ist kostenlos für die Benutzer des Kantons, der Gemeinden und weiteren Institutionen, die öffentliche Aufgaben erfüllen.
+§ 24b 5)
 3)1 Grundstücke, die im Miteigentum von Ehegatten stehen, Autoabstellplätze und dergleichen können ohne Verselbständigung der Anteile im
 Grundbuch aufgenommen werden, auch wenn ein Anteil mit einem
 Grundpfandrecht belastet wird.
 2
 Eine Verselbständigung der Miteigentumsanteile ist nicht nötig, wenn
 diese in absehbarer Zeit in Stockwerkeigentum umgewandelt werden.
-§ 24c 3)
-1
-Bei der Übernahme der Daten von Dienstbarkeiten ins informatisierte
-Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen
-Datenverarbeitung angepasst.
-2
-Bei der Führung des Grundbuchs mittels Informatik ist für alle neuen
-Dienstbarkeiten ein Servitutenprotokoll zu führen.
+
 1) Fassung gemäss RRV vom 24. Oktober 1995, vom Bund genehmigt am 11. De-
 
 zember 1995.
@@ -326,15 +314,28 @@ zember 1995.
 
 RRV vom 6. Dezember 2005, vom Bund genehmigt am
 27. Januar 2006, in Kraft getreten am 4. Februar 2006.
-4) Eingefügt durch RRV vom 24. Oktober 1995, vom Bund genehmigt am 11. Dezember 1995.
+4) Fassung gemäss RRV vom 19. August 2008, vom Bund genehmigt am 28. Oktober 2008, in Kraft gesetzt auf den 1. Januar 2009.
+5) Eingefügt durch RRV vom 24. Oktober 1995, vom Bund genehmigt am 11. Dezember 1995.
 
 6
 
-2/2006
+2/2011
 
 Grundbuch- und Notariatswesen - RRV
 
+§ 24c 1)
+1
+Bei der Übernahme der Daten von Dienstbarkeiten ins informatisierte
+Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen
+Datenverarbeitung angepasst.
+2
+Bei der Führung des Grundbuchs mittels Informatik ist für alle neuen
+Dienstbarkeiten ein Servitutenprotokoll zu führen.
+
 211.431
+
+Informatik,
+Dienstbarkeiten
 
 § 25 1)
 § 26 1)
@@ -371,14 +372,6 @@ Pfandurkunden
 1
 Betrifft ein Rechtsgeschäft Grundstücke in verschiedenen Kreisen, gilt
 zur Entgegennahme der Grundbuchanmeldung die Regelung gemäss § 4.
-2
-Das für den Haupteintrag zuständige Amt erstellt für die mitbeteiligten
-Ämter die nötigen Abschriften und ersucht sie um Miteintragung. Der
-Miteintrag ist schriftlich zu bestätigen.
-1)3 Das für den Haupteintrag zuständige Amt bezieht die Gebühren und
-Steuern, besorgt die Ausfertigung der Pfandurkunden und erlässt die
-vorgeschriebenen Mitteilungen. Die Mutationsmeldungen sind von jedem
-mitbeteiligten Amt zu erlassen.
 
 Miteintrag
 
@@ -388,41 +381,46 @@ gemäss RRV vom 6. Dezember 2005, vom Bund genehmigt am
 27. Januar 2006, in Kraft getreten am 4. Februar 2006.
 2) Aufgehoben durch RRV vom 9. November 1993, vom Bund genehmigt am
 21. Dezember 1993.
-3) 210
+3) 210.1
 
-2/2006
+2/2011
 
 7
 
 211.431
 
+Grundbuch- und Notariatswesen - RRV
+
+Das für den Haupteintrag zuständige Amt erstellt für die mitbeteiligten
+Ämter die nötigen Abschriften und ersucht sie um Miteintragung. Der
+Miteintrag ist schriftlich zu bestätigen.
+1)3 Das für den Haupteintrag zuständige Amt bezieht die Gebühren und
+Steuern, besorgt die Ausfertigung der Pfandurkunden und erlässt die
+vorgeschriebenen Mitteilungen. Die Mutationsmeldungen sind von jedem
+mitbeteiligten Amt zu erlassen.
+2
+
 Anteilsrechte
 
-Öffentliche
-Versteigerung
-von
+Öffentliche Versteigerung von
 Grundstücken
 
 Datensicherung,
 Datenschutz
 
-Veröffentlichungen
-
-Grundbuch- und Notariatswesen - RRV
-
 § 32
-Übertragbare und vererbliche Anteilsrechte an privatrechtlichen Körperschaften (§ 41 EG ZGB 1)) können im Grundbuch als Grundstücke aufgenommen werden. Für sie sind eigene Grundbuchblätter anzulegen. Die
+Übertragbare und vererbliche Anteilsrechte an privatrechtlichen Körperschaften (§ 41 EG ZGB 2)) können im Grundbuch als Grundstücke aufgenommen werden. Für sie sind eigene Grundbuchblätter anzulegen. Die
 Vorschriften über die Miteigentumsanteile an Grundstücken finden sinngemäss Anwendung.
 § 33
 Den Ausweis über den Rechtsgrund für die Eigentumsübertragung
 zufolge freiwilliger öffentlicher Versteigerung von Grundstücken bildet
-das Protokoll gemäss § 81 EG ZGB 1), welches von den Mitwirkenden zu
+das Protokoll gemäss § 81 EG ZGB 2), welches von den Mitwirkenden zu
 unterzeichnen ist.
-2)2 Der Vertreter oder die Vertreterin der Gemeinde übernimmt die Leitung
+3)2 Der Vertreter oder die Vertreterin der Gemeinde übernimmt die Leitung
 der Versteigerung, der Grundbuchverwalter oder die Grundbuchverwalterin führt das Protokoll.
 1
 
-§ 34 3)
+§ 34 1)
 1
 Die Grundbücher sind mit ihren Bestandteilen vor Zerstörung und
 unberechtigtem Zugriff zu schützen. Die Belege können vollständig
@@ -432,38 +430,34 @@ gesichert werden.
 Bei der Grundbuchführung mittels Informatik ist das Amt für Informatik
 für das technische System und die Programmpflege unter Wahrung des
 Datenschutzes, der Datensicherheit und der bundesrechtlichen Vorschriften verantwortlich. Es kann Weisungen erteilen.
-§ 34a 4)
+
+1) Fassung
+
+gemäss RRV vom 6. Dezember 2005, vom Bund genehmigt am
+27. Januar 2006, in Kraft getreten am 4. Februar 2006.
+2) 210.1
+3) Fassung gemäss RRV vom 23. Januar 2001, vom Bund genehmigt am 5. März
+2001.
+
+8
+
+2/2011
+
+Grundbuch- und Notariatswesen - RRV
+
+§ 34a 1)
 Die folgenden Eigentumsübertragungen von Grundstücken sind nicht zu
 veröffentlichen:
 1. kleine Flächen bis zu 200 m2 ohne Gebäude;
 2. Mit- oder Gesamteigentumsanteile von höchstens 20 Prozent;
-
-1) 210
-2) Fassung gemäss RRV vom 23. Januar 2001, vom Bund genehmigt am 5. März
-
-2001.
-
-3) Fassung
-
-gemäss RRV vom 6. Dezember 2005, vom Bund genehmigt am
-27. Januar 2006, in Kraft getreten am 4. Februar 2006.
-4) Eingefügt durch RRV vom 9. November 1993, vom Bund genehmigt am
-21. Dezember 1993.
-
-8
-
-2/2006
-
-Grundbuch- und Notariatswesen - RRV
+3. kleine Einheiten im Stockwerkeigentum, wie Garageboxen, Abstellplätze, Bastelräume und ähnliches sowie geringfügige Wertquotenänderungen;
+4. Landabtretungen für Strassenkorrektion ohne Gebäude;
+5. Landumlegungen.
+6. 2) Handänderungen infolge Güter- und Erbrecht.
 
 211.431
 
-3.
-
-kleine Einheiten im Stockwerkeigentum, wie Garageboxen, Abstellplätze, Bastelräume und ähnliches sowie geringfügige Wertquotenänderungen;
-4. Landabtretungen für Strassenkorrektion ohne Gebäude;
-5. Landumlegungen.
-6. 1) Handänderungen infolge Güter- und Erbrecht.
+Veröffentlichungen
 
 B. Einführung des eidgenössischen Grundbuches
 § 35
@@ -481,9 +475,35 @@ kommt keine Rechtswirkung zu.
 Der Grundbucheintrag der im Bereinigungsverfahren vereinbarten
 Rechtsverhältnisse wird durch deren Aufnahme im eidgenössischen
 Grundbuch hergestellt.
+
+Grundsatz
+
+1) Eingefügt
+
+durch RRV vom 9. November 1993, vom Bund genehmigt am
+21. Dezember 1993.
+2) Fassung gemäss RRV vom 6. Dezember 2005, vom Bund genehmigt am
+27. Januar 2006, in Kraft getreten am 4. Februar 2006.
+
+2/2011
+
+9
+
+211.431
+
+Aufruf
+
+Anmeldung
+
+Verfahren
+
+Servitutenprotokoll
+
+Grundbuch- und Notariatswesen - RRV
+
 § 36
 1
-Nach Anordnung der Grundbucheinführung (§ 73 EG ZGB 2)) und
+Nach Anordnung der Grundbucheinführung (§ 73 EG ZGB 1)) und
 Erstellung allfälliger Güterzettel erlässt das Grundbuchamt einen öffentlichen Aufruf, mit dem die Grundeigentümer aufgefordert werden, nicht
 eingetragene Rechtsverhältnisse an Grundstücken sowie Änderungen und
 Löschungen eingetragener Rechte und Lasten beim Grundbuchamt
@@ -492,41 +512,6 @@ Monate.
 2
 Der Aufruf wird im kantonalen Amtsblatt und in den amtlichen Publikationsorganen der Gemeinde veröffentlicht. Er ist vor Ablauf eines
 Monats zu wiederholen. Vom erstmaligen Aufruf ist den Grundeigentümern oder ihren Vertretern ein Separatabdruck zuzustellen.
-
-Grundsatz
-
-Aufruf
-
-1) Fassung
-
-gemäss RRV vom 6. Dezember 2005, vom Bund genehmigt am
-27. Januar 2006, in Kraft getreten am 4. Februar 2006.
-2) 210
-
-2/2006
-
-9
-
-211.431
-
-Anmeldung
-
-Verfahren
-
-Servitutenprotokoll
-
-Altrechtliche
-Verhältnisse
-
-Ausserbuchliche
-Erwerbsfälle
-
-Löschungen
-
-10
-
-Grundbuch- und Notariatswesen - RRV
-
 § 37
 Die Anmeldung hat zu enthalten:
 1. die Umschreibung des Anspruchs;
@@ -542,6 +527,15 @@ Angemeldete Rechtsverhältnisse, die zu bereinigen sind und der vertraglichen Re
 Das Grundbuchamt bereitet die erforderlichen Belege vor.
 § 39
 Sofern Güterzettel bestehen, sind die im Bereinigungsverfahren begründeten Dienstbarkeiten und Grundlasten in ein besonderes Servitutenprotokoll aufzunehmen.
+
+1) 210.1
+
+10
+
+2/2011
+
+Grundbuch- und Notariatswesen - RRV
+
 § 40
 Nicht eintragungsfähige Rechtsverhältnisse des alten Rechts können aufgrund von Vereinbarungen unter den Beteiligten im Grundbuch angemerkt
 werden, sofern sie sich nicht ablösen oder in eine eintragungsfähige Form
@@ -554,16 +548,7 @@ Eigentumseintrages zu verlangen.
 Im kantonalen Grundbuch sind von Amtes wegen zu löschen:
 1. befristete Dienstbarkeiten und Grundlasten zufolge Zeitablaufes;
 2. Nutzniessungen und Wohnrechte zufolge Ablebens des Berechtigten;
-
-2/2006
-
-Grundbuch- und Notariatswesen - RRV
-
-211.431
-
-3.
-
-Vormerkungen gemäss den Vorschriften der eidgenössischen Verordnung betreffend das Grundbuch (Artikel 72 und 76) 1).
+3. Vormerkungen gemäss den Vorschriften der eidgenössischen Verordnung betreffend das Grundbuch (Artikel 72 und 76) 1).
 2
 Im Verfahren ist darauf hinzuwirken, dass Eintragungen, die offensichtlich überflüssig sind oder jede rechtliche Bedeutung verloren haben,
 gelöscht werden.
@@ -578,9 +563,38 @@ Verfahrens auf Kraftloserklärung zu veranlassen.
 3
 Urkunden über Grundpfandverschreibungen sind nur auf Verlangen der
 Begünstigten nachzuführen.
+
+211.431
+
+Altrechtliche
+Verhältnisse
+
+Ausserbuchliche
+Erwerbsfälle
+
+Löschungen
+
+Grundpfandrechte
+
+1) SR 211.432.1
+
+2/2011
+
+11
+
+211.431
+
+Publikation
+
+Grundbuchanlage
+
+Inkraftsetzung
+
+Grundbuch- und Notariatswesen - RRV
+
 § 44
 Die öffentliche Bekanntmachung des Abschlusses der Vorarbeiten (§ 76
-EG ZGB 2)) erfolgt im kantonalen Amtsblatt und in den Publikationsorganen, in denen der Aufruf vor Beginn der Bereinigungsarbeiten
+EG ZGB 1)) erfolgt im kantonalen Amtsblatt und in den Publikationsorganen, in denen der Aufruf vor Beginn der Bereinigungsarbeiten
 veröffentlicht worden ist.
 § 45
 Nach der Publikation und Erledigung allfälliger Einsprachen legt das
@@ -595,28 +609,9 @@ Abschluss der Bereinigung und die Anlage des Grundbuches.
 § 46
 1
 Die Inkraftsetzung des eidgenössischen Grundbuches durch den Regierungsrat ist im Amtsblatt zu publizieren mit dem Hinweis auf die
-Verwirkungsfolgen gemäss § 78 Absatz 3 EG ZGB 2).
+Verwirkungsfolgen gemäss § 78 Absatz 3 EG ZGB 1).
 2
 Mit dem Inkrafttreten des eidgenössischen Grundbuches ist das kantonale Grundbuch zu schliessen und zu archivieren.
-
-Grundpfandrechte
-
-Publikation
-
-Grundbuchanlage
-
-Inkraftsetzung
-
-1) SR 211.432.1
-2) 210
-
-2/2006
-
-11
-
-211.431
-
-Grundbuch- und Notariatswesen - RRV
 
 IV. Notariatswesen
 A. Einzelne Beurkundungsfälle
@@ -624,64 +619,86 @@ A. Einzelne Beurkundungsfälle
 
 Stiftungen
 
-Grundstücke
-als Stiftungsvermögen
-
-Eheverträge
-
 § 47
 1
-Die Errichtung einer Stiftung (Artikel 80 folgende und 335 ZGB 1))
+Die Errichtung einer Stiftung (Artikel 80 folgende und 335 ZGB 2))
 bedarf der Beurkundung als Willenserklärung.
-2
+
+1) 210.1
+2) SR 210
+
+12
+
+2/2011
+
+Grundbuch- und Notariatswesen - RRV
+
+211.431
+
 In der Stiftungsurkunde sind Art und Umfang des Vermögens anzugeben
 und der Stiftungszweck ist zu umschreiben. Über die Organisation sind in
 der Urkunde mindestens die wesentlichen Grundsätze festzulegen.
 Nötigenfalls ist auf die Eintragungspflicht der Stiftung im Handelsregister
 hinzuweisen.
+2
+
 § 48
 Werden der Stiftung Grundstücke gewidmet, bildet in der Regel die Stiftungsurkunde den Rechtstitel für die Grundeigentumsübertragung. Ist die
 Zuständigkeit zur grundstückbezogenen Beurkundung nicht gegeben, ist
 in der Stiftungsurkunde darauf aufmerksam zu machen, dass für die
 Grundeigentumsübertragung eine besondere Beurkundung durch die örtlich zuständige Urkundsperson stattzufinden hat.
 § 49
-1
-Der Ehevertrag (Artikel 182 folgende ZGB 1)) ist als Willenserklärung zu
-beurkunden.
+1)1 Der Ehevertrag (Artikel 182 ff. ZGB 2)) und der Vermögensvertrag
+(Artikel 25 Partnerschaftsgesetz 3)) sind als Willenserklärungen zu beurkunden.
 2
 Die Beteiligten haben bei der Beurkundung persönlich anwesend zu
-sein; sie können sich nicht durch Vollmacht vertreten lassen. Bei der
-gesetzlichen Vertretung muss der Vertreter nebst der vertretenen Person
-mitwirken.
+sein; sie können sich nicht durch Vollmacht vertreten lassen. Bei der gesetzlichen Vertretung muss der Vertreter nebst der vertretenen Person mitwirken.
 
-1) SR 210
+Grundstücke
+als Stiftungsvermögen
 
-12
-
-2/2006
-
-Grundbuch- und Notariatswesen - RRV
-
-211.431
+Eheverträge, Vermögensverträge
 
 2. Güterrechtliches Inventar, Gemeinderschaften
 § 50
-1
-Die Beurkundung eines Inventars über die Vermögenswerte der Ehegatten (Artikel 195a ZGB 1)) erfolgt auch dann als Willenserklärung, wenn
-die Urkundsperson das Inventar selber aufnimmt.
+1)1 Die Beurkundung eines Inventars über die Vermögenswerte der Ehegatten (Artikel 195a ZGB 2)) oder der Partnerinnen oder Partner in eingetragener Partnerschaft (Artikel 20 Partnerschaftsgesetz 3)) erfolgt auch
+dann als Willenserklärung, wenn die Urkundsperson das Inventar selber
+aufnimmt.
 2
 Die Urkundsperson hat darauf hinzuwirken, dass die Vermögenswerte in
-der Regel nach Zahl, Art und Wert der Gegenstände aufgenommen
-werden.
+der Regel nach Zahl, Art und Wert der Gegenstände aufgenommen werden.
+
+Inventar
+
+1) Fassung gemäss RRV vom 19. August 2008, vom Bund genehmigt, in Kraft
+
+gesetzt auf den 1. Januar 2009.
+
+2) SR 210
+3) SR 211.231
+
+2/2011
+
+13
+
+211.431
+
+Gemeinderschaften
+
+Grundbuch- und Notariatswesen - RRV
+
 § 51
 Der Vertrag über die Begründung einer Gemeinderschaft (Artikel 337
 ZGB 1)) ist als Willenserklärung zu beurkunden.
 
-Inventar
-
-Gemeinderschaften
-
 3. Öffentliche letztwillige Verfügungen, Erbverträge
+
+Mitwirkung
+
+Zeugen
+
+Aufbewahrung
+
 § 52
 Die verfügende Person muss persönlich mitwirken. Stellvertretung ist
 nicht zulässig. Allfällige interessierte Personen, denen keine Parteistellung
@@ -702,35 +719,23 @@ Ein Zeuge kann auch als Übersetzer tätig sein.
 Die verfügende Person ist darauf hinzuweisen, dass das Original der
 öffentlichen Urkunde beim Notariat zur Aufbewahrung hinterlegt werden
 kann.
-
-Mitwirkung
-
-Zeugen
-
-Aufbewahrung
-
-1) SR 210
-
-2/2006
-
-13
-
-211.431
-
-Grundbuch- und Notariatswesen - RRV
-
 2
 Wird auf die notarielle Aufbewahrung verzichtet, ist der verfügenden
 Person zu eröffnen, dass sie das Verlustrisiko trägt und selbst Vorkehren
 zu treffen hat, damit im Todesfalle die Urkunde zur amtlichen Eröffnung
 (Artikel 557 ZGB 1)) gelangt.
 
+1) SR 210
+
+14
+
+2/2011
+
+Grundbuch- und Notariatswesen - RRV
+
+211.431
+
 4. Rechtsgeschäfte über Grundstücke
-
-Form
-
-Erwerbsgeschäfte
-
 § 55
 Die Beurkundung von Rechtsgeschäften über dingliche Rechte an Grundstücken und über vormerkbare persönliche Rechte ist als Willenserklärung
 vorzunehmen.
@@ -745,77 +750,28 @@ Sind vom Erwerbsgeschäft Grundstücke betroffen, für welche das eidgenössisch
 die Möglichkeit des Bestehens nicht eingetragener dinglicher Rechte und
 Lasten hingewiesen werden.
 
+Form
+
+Erwerbsgeschäfte
+
 5. Bürgschaften
+§ 57
+Die Bürgschaftserklärung natürlicher Personen (Artikel 493 Absatz 2
+OR 1)) ist als Willenserklärung zu beurkunden.
+§ 58 2)
+Der Ehegatte oder der Partner oder die Partnerin in eingetragener
+Partnerschaft haben gleichzeitig bei der Beurkundung der Bürgschaft zuzustimmen oder vorher eine schriftliche Zustimmungserklärung abzugeben. In der Urkunde ist darauf hinzuweisen.
 
 Form
 
-Bürgschaft
-verheirateter
-Personen
+Zustimmung
 
-§ 57
-Die Bürgschaftserklärung natürlicher Personen (Artikel 493 Absatz 2
-OR 2)) ist als Willenserklärung zu beurkunden.
-§ 58 3)
-Der Ehegatte hat gleichzeitig bei der Beurkundung der Bürgschaft
-zuzustimmen oder vorher eine schriftliche Zustimmungserklärung abzugeben. In der Urkunde ist darauf hinzuweisen.
+1) SR 220
+2) Fassung gemäss RRV vom 19. August 2008, vom Bund genehmigt, in Kraft
 
-1) SR 210
-2) SR 220
-3) Fassung
+gesetzt auf den 1. Januar 2009.
 
-gemäss RRV vom 6. Dezember 2005, vom Bund genehmigt am
-27. Januar 2006, in Kraft getreten am 4. Februar 2006.
-
-14
-
-2/2006
-
-Grundbuch- und Notariatswesen - RRV
-
-211.431
-
-6. Gesellschaftsrecht
-§ 59 1)
-Bei der Gründung einer Aktiengesellschaft, einer Kommanditaktiengesellschaft oder einer Gesellschaft mit beschränkter Haftung (Artikel 629, 764
-Absatz 2, 779 OR 2)) ist die Willenserklärung der Gründer gemäss § 7
-folgende zu beurkunden.
-
-Gründung
-
-§ 60 1)
-§ 61
-Werden Grundstücke in die neu gegründete Gesellschaft eingebracht,
-nimmt der Notar in der Regel auch die Beurkundung des Sacheinlagevertrages als Rechtstitel für die Grundeigentumsübertragung vor. Ist seine
-örtliche Zuständigkeit zur grundstückbezogenen Beurkundung nicht gegeben, hat er die Gesellschaftsgründung erst zu beurkunden, wenn ihm
-der vom zuständigen Amt öffentlich beurkundete Sacheinlagevertrag
-vorliegt.
-§ 62 1)
-Bei allen der Gesellschaftsgründung nachfolgenden Veränderungen
-(Statutenänderungen, Auflösungsbeschlüsse) oder bei der Feststellung
-gesellschaftsrechtlicher Vorgänge (Erhöhung oder Herabsetzung des
-Aktienkapitals, Herabsetzung des Stammkapitals) beruht die
-Beurkundung nicht auf Willenserklärungen der Beteiligten, sondern auf
-Gesellschaftsbeschlüssen und Wahrnehmungen, die gemäss § 19 zu
-beurkunden sind.
-2
-Die Beurkundung hat sich auf die Durchführung der Gesellschaftsversammlung und ihre Beschlussfassung zu beziehen. Die Urkundsperson
-hat in diesem Falle die Identität und die Handlungsfähigkeit der an der
-Versammlung teilnehmenden Personen sowie die Echtheit von Unterschriften auf Vollmachten nicht zu überprüfen.
-1
-
-Grundstücke
-als Sacheinlage
-
-Gesellschaftsbeschlüsse
-
-1) Fassung gemäss RRV vom 23. Januar 2001, vom Bund genehmigt am 5. März
-
-2001.
-
-2) SR 220
-
-2/2006
+2/2011
 
 15
 
@@ -823,21 +779,58 @@ Gesellschaftsbeschlüsse
 
 Grundbuch- und Notariatswesen - RRV
 
+6. Gesellschaftsrecht
+
+Gründung
+
+§ 59 1)
+Bei der Gründung einer Aktiengesellschaft, einer Kommanditaktiengesellschaft oder einer Gesellschaft mit beschränkter Haftung (Artikel 629, 764
+Absatz 2, 779 OR 2)) ist die Willenserklärung der Gründer gemäss § 7
+folgende zu beurkunden.
+§ 60 1)
+
+Grundstücke
+als Sacheinlage
+
+Gesellschaftsbeschlüsse
+
 Handelsregister
 
+§ 61
+Werden Grundstücke in die neu gegründete Gesellschaft eingebracht,
+nimmt der Notar in der Regel auch die Beurkundung des Sacheinlagevertrages als Rechtstitel für die Grundeigentumsübertragung vor. Ist seine
+örtliche Zuständigkeit zur grundstückbezogenen Beurkundung nicht gegeben, hat er die Gesellschaftsgründung erst zu beurkunden, wenn ihm
+der vom zuständigen Amt öffentlich beurkundete Sacheinlagevertrag
+vorliegt.
+§ 62 1)
+1
+Bei allen der Gesellschaftsgründung nachfolgenden Veränderungen
+(Statutenänderungen, Auflösungsbeschlüsse) oder bei der Feststellung
+gesellschaftsrechtlicher Vorgänge (Erhöhung oder Herabsetzung des
+Aktienkapitals, Herabsetzung des Stammkapitals) beruht die Beurkundung nicht auf Willenserklärungen der Beteiligten, sondern auf
+Gesellschaftsbeschlüssen und Wahrnehmungen, die gemäss § 19 zu beurkunden sind.
+2
+Die Beurkundung hat sich auf die Durchführung der Gesellschaftsversammlung und ihre Beschlussfassung zu beziehen. Die Urkundsperson
+hat in diesem Falle die Identität und die Handlungsfähigkeit der an der
+Versammlung teilnehmenden Personen sowie die Echtheit von Unterschriften auf Vollmachten nicht zu überprüfen.
 § 63
 Eine Ausfertigung der Urkunde mit allen vorgeschriebenen Belegen ist
 den Beteiligten für das Handelsregisteramt zur Verfügung zu stellen.
+1) Fassung gemäss RRV vom 23. Januar 2001, vom Bund genehmigt am 5. März
+
+2001.
+
+2) SR 220
+
+16
+
+2/2011
+
+Grundbuch- und Notariatswesen - RRV
+
+211.431
 
 B. Wechselproteste
-Telefonische
-Aufforderung
-
-Verspätetes
-Begehren
-
-Domizilwechsel
-
 § 64
 Machen besondere Verhältnisse eine telefonische Aufforderung notwendig, sind diese in der Protesturkunde anzugeben.
 § 65
@@ -847,11 +840,15 @@ Die Zahlungsaufforderung ist auch bei verspätetem Eingang des Protestbegehrens 
 Beim Domizilwechsel hat sich der Protestbeamte an den Domiziliaten zu
 halten und dessen Erklärung entgegenzunehmen.
 
+Telefonische
+Aufforderung
+
+Verspätetes
+Begehren
+
+Domizilwechsel
+
 C. Beglaubigung
-Identitätsnachweis
-
-Beglaubigungsvermerk
-
 § 67
 Bei der Beglaubigung einer Unterschrift oder eines Handzeichens haben
 sich Personen, die dem Beglaubigungsbeamten nicht bekannt sind, über
@@ -860,60 +857,22 @@ ihre Identität auszuweisen. § 9 findet sinngemäss Anwendung. Der Identitätsn
 Im Beglaubigungsvermerk ist anzugeben, ob die Unterschrift in Gegenwart des Beglaubigungsbeamten gezeichnet oder vom Unterzeichner als
 die seinige erklärt worden ist.
 
-1) SR 220
+Identitätsnachweis
 
-16
-
-2/2006
-
-Grundbuch- und Notariatswesen - RRV
-
-211.431
+Beglaubigungsvermerk
 
 D. Aufbewahrung der Verfügungen von Todes wegen
 § 69
 1
 Beim Notariat können aufbewahrt werden:
-1. öffentliche letztwillige Verfügungen (Artikel 499 folgende ZGB 1));
-2. eigenhändige letztwillige Verfügungen (Artikel 505 ZGB 2));
-3. vom Bezirksgerichtspräsidenten entgegengenommene mündliche
-Verfügungen (Artikel 506, 507 ZGB 2));
-4. Erbverträge (Artikel 512 folgende ZGB 2)).
-2
-Wird dem Amt eine eigenhändige letztwillige Verfügung zur Aufbewahrung übergeben, hat der Notar im Einvernehmen mit dem Verfügenden zu prüfen, ob die gesetzlich vorgeschriebenen Formvorschriften
-erfüllt sind.
-3
-Alle aufzubewahrenden Verfügungen sind zu registrieren, und dem
-Verfügenden ist die Aufbewahrung zu bescheinigen.
+1. öffentliche letztwillige Verfügungen (Artikel 499 folgende ZGB 2));
 
 Arten
 
-§ 70
-Verfügungen sind in der Regel beim Notariat des Wohnortes des Verfügenden aufzubewahren.
-
-Ort
-
-§ 71
-Dritten ist die Einsicht nur mit Zustimmung des Hinterlegers zu gewähren.
-
-Einsichtsrecht
-
-§ 72
-Zu Lebzeiten des Hinterlegers darf die Verfügung nur ihm oder einem
-ausgewiesenen Vertreter gegen Empfangsbestätigung herausgegeben
-werden.
-2
-Ist das Amt, bei dem die Verfügung hinterlegt ist, zur Eröffnung nicht
-befugt, überweist es die Verfügung bei Bekanntwerden des Todesfalles an
-die zuständige Eröffnungsbehörde.
-1
-
-Herausgabe
-
-1) SR 210
+1) SR 220
 2) SR 210
 
-2/2006
+2/2011
 
 17
 
@@ -921,19 +880,57 @@ Herausgabe
 
 Grundbuch- und Notariatswesen - RRV
 
+eigenhändige letztwillige Verfügungen (Artikel 505 ZGB 1));
+vom Bezirksgerichtspräsidenten entgegengenommene mündliche
+Verfügungen (Artikel 506, 507 ZGB 1));
+4. Erbverträge (Artikel 512 folgende ZGB 1)).
+2
+Wird dem Amt eine eigenhändige letztwillige Verfügung zur Aufbewahrung übergeben, hat der Notar im Einvernehmen mit dem Verfügenden zu prüfen, ob die gesetzlich vorgeschriebenen Formvorschriften
+erfüllt sind.
+3
+Alle aufzubewahrenden Verfügungen sind zu registrieren, und dem
+Verfügenden ist die Aufbewahrung zu bescheinigen.
+2.
+3.
+
+Ort
+
+§ 70
+Verfügungen sind in der Regel beim Notariat des Wohnortes des Verfügenden aufzubewahren.
+
+Einsichtsrecht
+
+§ 71
+Dritten ist die Einsicht nur mit Zustimmung des Hinterlegers zu gewähren.
+
+Herausgabe
+
+§ 72
+1
+Zu Lebzeiten des Hinterlegers darf die Verfügung nur ihm oder einem
+ausgewiesenen Vertreter gegen Empfangsbestätigung herausgegeben
+werden.
+2
+Ist das Amt, bei dem die Verfügung hinterlegt ist, zur Eröffnung nicht
+befugt, überweist es die Verfügung bei Bekanntwerden des Todesfalles an
+die zuständige Eröffnungsbehörde.
+
 E. Eröffnung der Verfügungen von Todes wegen, Erbenruf
 Eröffnung des
 Erbvertrages
 
-Erbenermittlung,
-Mitteilung
-
-Eröffnung,
-Protokoll
-
 § 73
 Neben der letztwilligen Verfügung ist auch der Erbvertrag als eröffnungsbedürftige Verfügung zu behandeln, sofern die Parteien nicht ausdrücklich
 den Verzicht auf die Eröffnung vereinbart haben.
+
+1) SR 210
+
+18
+
+2/2011
+
+Grundbuch- und Notariatswesen - RRV
+
 § 74
 Die gesetzlichen Erben des Erblassers sind aufgrund der Ausweise aus
 dem Zivilstandsregister zu ermitteln. Diesen sowie bekannten
@@ -964,52 +961,40 @@ Nichtanerkennung der eröffneten Verfügung.
 Das Protokoll ist vom Notar und den anwesenden Erben oder Vertretern
 zu unterzeichnen. Letzteren ist eine beglaubigte Kopie der Verfügung und
 des Protokolls zu übergeben.
-
-1) SR 210
-
-18
-
-2/2006
-
-Grundbuch- und Notariatswesen - RRV
-
-211.431
-
+4
 Können sich anwesende Erben bei der Eröffnung nicht sogleich für die
 Anerkennung oder Nichtanerkennung der Verfügung entscheiden, ist § 76
 Absatz 2 analog anzuwenden.
-4
-
 § 76
 1
 Den nicht anwesenden Erben ist sofort nach Eröffnung eine beglaubigte
 Kopie der Verfügung und des Protokolls zuzustellen.
-2
-Den Erben ist Gelegenheit zu geben, innert 30 Tagen seit der Zustellung
-beim Notariat schriftlich die Anerkennung oder Nichtanerkennung der
-Verfügung zu erklären. Unterbleibt die Erklärung, wird für die Ausstellung der Erbenbescheinigung von der Anerkennung ausgegangen.
-§ 77
-An Vermächtnisnehmer erfolgt die Mitteilung der Verfügung auszugsweise.
-§ 78
-Bei Erben oder Bedachten mit unbekanntem Aufenthalt erfolgt die Mitteilung durch öffentliche Bekanntmachung (§ 36 EG ZGB 1)). Der Vormundschaftsbehörde am letzten Wohnsitz des Erblassers ist die eröffnete
-Verfügung mitzuteilen.
-2
-Bei minderjährigen Erben hat an deren Wohnsitz eine Mitteilung an die
-Vormundschaftsbehörde zu erfolgen.
-1
 
-§ 79
-Ist in der Verfügung ein Willensvollstrecker bezeichnet, ist ihm nach der
-Eröffnung eine beglaubigte Kopie der Verfügung und des Protokolls zuzustellen, verbunden mit der Aufforderung, die Annahme oder Ablehnung
-des Auftrages gemäss Artikel 517 Absatz 2 ZGB 2) zu erklären. Bei
-Annahme des Auftrages ist dem Willensvollstrecker auf Verlangen ein
-Zeugnis auszustellen.
-§ 80
-Bei unbekannten Erben erlässt das Notariat den Erbenruf gemäss Artikel
-555 ZGB 2).
+211.431
+
+Erbenermittlung,
+Mitteilung
+
+Eröffnung,
+Protokoll
 
 Abwesende
 Erben
+
+1) SR 210
+
+2/2011
+
+19
+
+211.431
+
+Grundbuch- und Notariatswesen - RRV
+
+Den Erben ist Gelegenheit zu geben, innert 30 Tagen seit der Zustellung
+beim Notariat schriftlich die Anerkennung oder Nichtanerkennung der
+Verfügung zu erklären. Unterbleibt die Erklärung, wird für die Ausstellung der Erbenbescheinigung von der Anerkennung ausgegangen.
+2
 
 Mitteilung an
 Vermächtnisnehmer
@@ -1022,28 +1007,42 @@ an den Willensvollstrecker
 
 Erbenruf
 
-1) 210
+§ 77
+An Vermächtnisnehmer erfolgt die Mitteilung der Verfügung auszugsweise.
+§ 78
+1
+Bei Erben oder Bedachten mit unbekanntem Aufenthalt erfolgt die Mitteilung durch öffentliche Bekanntmachung (§ 36 EG ZGB 1)). Der Vormundschaftsbehörde am letzten Wohnsitz des Erblassers ist die eröffnete
+Verfügung mitzuteilen.
+2
+Bei minderjährigen Erben hat an deren Wohnsitz eine Mitteilung an die
+Vormundschaftsbehörde zu erfolgen.
+§ 79
+Ist in der Verfügung ein Willensvollstrecker bezeichnet, ist ihm nach der
+Eröffnung eine beglaubigte Kopie der Verfügung und des Protokolls zuzustellen, verbunden mit der Aufforderung, die Annahme oder Ablehnung
+des Auftrages gemäss Artikel 517 Absatz 2 ZGB 2) zu erklären. Bei
+Annahme des Auftrages ist dem Willensvollstrecker auf Verlangen ein
+Zeugnis auszustellen.
+§ 80
+Bei unbekannten Erben erlässt das Notariat den Erbenruf gemäss Artikel
+555 ZGB 2).
+
+1) 210.1
 2) SR 210
 
-2/2006
+20
 
-19
-
-211.431
+2/2011
 
 Grundbuch- und Notariatswesen - RRV
 
+211.431
+
 F. Erbenbescheinigungen
-Zweck
-
-Hinderungsgründe
-
 § 81
 Die Erbenbescheinigung erbringt den notariellen Nachweis über die
 Erbeneigenschaft einer oder mehrerer Personen. Sie kann bei der Erbeneinsetzung (Artikel 559 ZGB 1)) sowie bei der gesetzlichen Erbfolge von
 jedem Erben oder Erbenvertreter verlangt werden.
 § 82
-1
 Die Erbenbescheinigung darf nicht ausgestellt werden, solange mit der
 Ausschlagung der Erbschaft (Artikel 566 folgende ZGB 1)) gerechnet
 werden muss oder die Erbfolge ungewiss ist, insbesondere während der
@@ -1064,20 +1063,32 @@ Erbenbescheinigung ausgeschlossen.
 Erbenbescheinigungen aufgrund nicht eröffneter Erbverträge dürfen nur
 ausgestellt werden, wenn diese von allen Beteiligten anerkannt worden
 sind.
+1
+
+Zweck
+
+Hinderungsgründe
 
 G. Aufbewahrung von Geld und Wertsachen
-Voraussetzung
-
 § 83
 Barschaft, Wertpapiere und andere Wertsachen oder Schriftstücke können
 dem Notariat zur Aufbewahrung übergeben werden, wenn die Übergabe
 mit der Besorgung eines Notariatsgeschäfts zusammenhängt oder gerichtlich angeordnet ist.
 
+Voraussetzung
+
 1) SR 210
 
-20
+2/2011
 
-2/2006
+21
+
+211.431
+
+Verwahrung,
+Verwaltung
+
+Rückgabe
 
 Grundbuch- und Notariatswesen - RRV
 
@@ -1097,24 +1108,25 @@ Die Rückgabe darf nur an die nach dem Notariatsgeschäft ausgewiesenen
 und berechtigten Personen oder deren Vertreter gegen Empfangsschein
 erfolgen.
 
-211.431
-
-Verwahrung,
-Verwaltung
-
-Rückgabe
-
 H. Sicherungsmassregeln
 1. Grundsatz
+
+Anordnung,
+Mitteilung
+
 § 86
 Werden Sicherungsmassregeln verlangt oder von der Behörde als notwendig erachtet, sind sie schriftlich und begründet anzuordnen und den
 Erben mitzuteilen. Bei der Siegelung kann die Mitteilung auch nach deren
 Durchführung erfolgen.
 
-Anordnung,
-Mitteilung
-
 2. Siegelung
+
+Zweck
+
+Protokoll
+
+22
+
 § 87
 Die Siegelung besteht darin, dass Gegenstände, Behältnisse oder Räume
 des Nachlasses unter Siegel gelegt werden, um die Verfügung zu verunmöglichen oder zu erschweren. Die Barschaft, Wertpapiere oder andere
@@ -1124,26 +1136,18 @@ werden.
 1
 Über die Siegelung ist ein Protokoll zu erstellen.
 
-2/2006
-
-Zweck
-
-Protokoll
-
-21
-
-211.431
+2/2011
 
 Grundbuch- und Notariatswesen - RRV
 
-2
+211.431
+
 Von der Massnahme ausgenommene Gegenstände sind im Protokoll ihrer
 Gattung nach summarisch anzugeben.
 3
 Gegenstände, die von Personen benötigt werden, welche mit dem Erblasser im gemeinsamen Haushalt gelebt haben, sind diesen zum Gebrauch
 zu überlassen. Solche Gegenstände sind im Protokoll zu verzeichnen.
-
-Aufhebung
+2
 
 § 89
 1
@@ -1156,23 +1160,19 @@ Verwahrung gehaltenen Nachlassgegenstände aufzunehmen.
 Sind Siegel beschädigt oder aufgebrochen worden, ist dies im Protokoll
 festzuhalten.
 
+Aufhebung
+
 3. Erbschaftsinventar
-
-Aufnahme
-
 § 90
 Das Inventar in Erbschaftssachen (§ 64 EG ZGB 1)) ist in der Regel innert
 zwei Monaten seit Eintritt des Aufnahmegrundes zu erstellen.
 
-Mitteilung
+Aufnahme
 
 § 91
 Der Zeitpunkt der Inventaraufnahme ist den Erben mitzuteilen. Die Teilnahme ist freiwillig.
 
-Inventar des erstversterbenden
-Ehegatten
-
-Abschluss
+Mitteilung
 
 § 92
 Ist der erstversterbende Ehegatte Erblasser, hat das Inventar das gesamte
@@ -1185,17 +1185,30 @@ Nach Abschluss des Inventars ist den Erben eine beglaubigte Kopie zuzustellen.
 Erben, welche das Inventar nicht bereits bei dessen Aufnahme anerkannt
 haben, ist eine Frist von 30 Tagen einzuräumen, innert der sie die Anerkennung oder Ablehnung des Inventars schriftlich erklären können. Bei
 Stillschweigen wird die Anerkennung vermutet.
-1) 210
 
-22
+Inventar des erstversterbenden
+Ehegatten
 
-2/2006
+Abschluss
 
-Grundbuch- und Notariatswesen - RRV
+1) 210.1
+
+2/2011
+
+23
 
 211.431
 
+Grundbuch- und Notariatswesen - RRV
+
 4. Erbschaftsverwaltung
+
+Grundlage
+
+Durchführung
+
+Beendigung
+
 § 94
 Das zu erstellende Inventar bildet die Grundlage der Erbschaftsverwaltung. Ein allenfalls bereits vorhandenes Inventar ist nötigenfalls den
 veränderten Verhältnissen anzupassen.
@@ -1213,13 +1226,15 @@ erst dahin, wenn die anordnende Behörde die Beendigung verfügt hat.
 3
 Die Auslieferung erfolgt aufgrund einer Abrechnung.
 
-Grundlage
-
-Durchführung
-
-Beendigung
-
 I. Amtliche Liquidation
+Inventar,
+Rechnungsruf
+
+Beschränkung
+der Liquidationstätigkeit
+
+24
+
 § 97
 1
 Für die Inventaraufnahme, den Rechnungsruf, die Feststellung der Vermögenswerte und Schulden der Erbschaft sowie die Auflage und den
@@ -1234,22 +1249,7 @@ konkursamtliche Liquidation durchzuführen ist, dürfen grundsätzlich nur
 die nach den gegebenen Verhältnissen gebotenen Verwaltungshandlungen
 getätigt werden.
 
-2/2006
-
-Inventar,
-Rechnungsruf
-
-Beschränkung
-der Liquidationstätigkeit
-
-23
-
-211.431
-
-Überschuldung
-
-Protokoll,
-Schlussrechnung
+2/2011
 
 Grundbuch- und Notariatswesen - RRV
 
@@ -1260,15 +1260,14 @@ zu erfolgen (Artikel 597 ZGB 1)), ist das Inventar mit sämtlichen Unterlagen de
 Über den Gang der Liquidationshandlungen ist ein Protokoll zu führen.
 Die vollzogene Liquidation ist mit der Schlussrechnung auszuweisen.
 
+211.431
+
+Überschuldung
+
+Protokoll,
+Schlussrechnung
+
 K. Amtliche Mitwirkung bei der Teilung
-Anordnung
-
-Einfache
-Mitwirkung
-
-Erweiterte
-Mitwirkung
-
 § 101 2)
 Das Notariat hat seine Mitwirkung bei der Teilung den Erben zu eröffnen.
 § 102 2)
@@ -1287,14 +1286,26 @@ festzuhalten. Diese ist von allen Erben entweder zu unterzeichnen oder in
 schriftlichen Erklärungen anerkennen zu lassen. Die unterzeichnete oder
 schriftlich anerkannte Teilungsurkunde entspricht dem schriftlichen Teilungsvertrag, und sie bildet die Grundlage für den Vollzug der Teilung.
 
+Anordnung
+
+Einfache
+Mitwirkung
+
+Erweiterte
+Mitwirkung
+
 1) SR 210
 2) Fassung gemäss RRV vom 23. Januar 2001, vom Bund genehmigt am 5. März
 
 2001.
 
-24
+2/2011
 
-2/2006
+25
+
+211.431
+
+Teilungsverhandlungen
 
 Grundbuch- und Notariatswesen - RRV
 
@@ -1307,23 +1318,19 @@ Fällen mindestens zu einer Teilungsverhandlung einzuladen.
 Fragen, welche durch amtliche Vermittlung nicht beigelegt werden
 können, sind festzuhalten und den Erben bekanntzugeben.
 
-211.431
-
-Teilungsverhandlungen
-
 V. Schlussbestimmungen
+Tagebuch
+
 § 105a 2)
 Bis das eidgenössische Grundbuch eingeführt ist, müssen Tagebuch und
 Belege für das eidgenössische und kantonale Grundbuch getrennt geführt
 werden.
 
-Tagebuch
+Inkrafttreten
 
 § 106
 Diese Verordnung tritt nach der Genehmigung durch den Bund auf den
 1. Juni 1992 in Kraft.
-
-Inkrafttreten
 
 1) Fassung gemäss RRV vom 23. Januar 2001, vom Bund genehmigt am 5. März
 
@@ -1333,6 +1340,6 @@ Inkrafttreten
 
 RRV vom 24. Oktober 1995, vom Bund genehmigt am 11. Dezember 1995.
 
-2/2006
+26
 
-25
+2/2011
