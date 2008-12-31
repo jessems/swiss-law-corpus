@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.41"
 title: "LOI sur la protection des mineurs"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/127437/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22756"
 format: "pdf"
 ---
 
-Adopté le 04.05.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2008 (en vigueur)
+Adopté le 04.05.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la protection des mineurs
@@ -21,12 +21,12 @@ du 4 mai 2004
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la Convention des Nations Unies du 20 novembre 1989 relative aux droits de l'enfantA
+vu la Convention des Nations Unies du 20 novembre 1989 relative aux droits de l'enfant A
 vu la Convention de La Haye du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption
-internationaleB
-vu les articles 316 et 317 du Code civil suisseC
-vu l'ordonnance fédérale du 19 octobre 1977 réglant le placement d'enfants à des fins d'entretien et en vue d'adoptionD
-vu la Constitution du canton de Vaud du 14 avril 2003E
+internationale B
+vu les articles 316 et 317 du Code civil suisse C
+vu l'ordonnance fédérale du 19 octobre 1977 réglant le placement d'enfants à des fins d'entretien et en vue d'adoption D
+vu la Constitution du canton de Vaud du 14 avril 2003 E
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -293,17 +293,17 @@ Code civil (CC) A;
 b. en vue de faire des propositions relatives à l'attribution de l'autorité parentale, la garde et/ou l'exercice des
 relations personnelles.
 2
-3
 
 Le département peut accepter les mandats sous lettre b ci-dessus d'une autorité administrative fédérale ou cantonale.
-
-Dans le cadre de la procédure en divorce, les frais découlant des mesures prises en application de l'alinéa 1, lettre b sont
-mis à la charge des parents; le Conseil d'Etat fixe les modalités d'application dans un règlement B.
 
 850.41
 
 L. protection des mineurs
 
+3
+
+Dans le cadre de la procédure en divorce, les frais découlant des mesures prises en application de l'alinéa 1, lettre b sont
+mis à la charge des parents; le Conseil d'Etat fixe les modalités d'application dans un règlement B.
 4
 
 Dans le cadre de ces mandats d'évaluation, l'autorité judiciaire ou tutélaire peut également charger le département
@@ -395,22 +395,21 @@ difficultés ou le danger encouru par le mineur. Il en informe les parents ou le
 ou de présomption d'atteinte à l'intégrité physique, psychique et sexuelle. Les compétences des autorités judiciaires sont
 réservées.
 3
+4
 
 Lorsqu'il est impossible d'évaluer la situation ou s'il y a lieu, le département peut saisir l'autorité tutélaire.
 
-4
-
 Lorsque le département a connaissance d'une infraction se poursuivant d'office dans le domaine de la protection de
 l'enfant, il la dénonce à l'autorité pénale compétente.
-5
-
-En cas de saisie de l'autorité tutélaire, il en informe par écrit les parents du mineur et, le cas échéant, son représentant
-légal.
 
 Protection et aide à la jeunesse
 
 850.41
 
+5
+
+En cas de saisie de l'autorité tutélaire, il en informe par écrit les parents du mineur et, le cas échéant, son représentant
+légal.
 Art. 28
 Clause d'urgence 1
 1
@@ -501,15 +500,15 @@ Dispense d'autorisation 2
 1
 Celui qui accueille un proche parent mineur (petit-fils ou petite-fille, frère ou soeur, neveu ou nièce), un beau-fils ou une
 belle-fille ou un enfant de son partenaire enregistré est dispensé de requérir les autorisations prévues à l'article 36.
-2
-
-Toutefois, si les conditions de placement ne sont pas satisfaisantes, le département peut intervenir. Si un avertissement
-demeure sans effet, l'interdiction d'accueillir des mineurs peut être prononcée pour une durée indéterminée ou déterminée.
 
 850.41
 
 L. protection des mineurs
 
+2
+
+Toutefois, si les conditions de placement ne sont pas satisfaisantes, le département peut intervenir. Si un avertissement
+demeure sans effet, l'interdiction d'accueillir des mineurs peut être prononcée pour une durée indéterminée ou déterminée.
 Art. 38
 Accompagnement et formation
 1
@@ -607,15 +606,15 @@ Autorisation de pratiquer
 1
 Toute personne souhaitant pratiquer une profession liée à l'enfance dans une association éducative en milieu ouvert doit y
 être préalablement autorisée par le département; ce dernier peut déléguer cette compétence.
+
+Protection et aide à la jeunesse
 2
+
+850.41
 
 Un règlement Aprécise les conditions et la procédure d'octroi et de retrait de cette autorisation.
 
-Protection et aide à la jeunesse
-
 TITRE IV
-
-850.41
 
 CONTRIBUTION FINANCIÈRE DES PARENTS
 
@@ -665,7 +664,7 @@ financière des parents, à leur requête ou d'office. Tout changement dans leur
 connaissance du département.
 4
 
-L'engagement écrit des parents vaut reconnaissance de dette au sens de l'article 82 de la loi féd¿rale du 11 avril 1889 sur
+L'engagement écrit des parents vaut reconnaissance de dette au sens de l'article 82 de la loi fédérale du 11 avril 1889 sur
 la poursuite pour dettes et la faillite A(ci-après : LP).
 5
 
@@ -704,15 +703,15 @@ Art. 53
 Prescription
 1
 L'obligation de remboursement se prescrit par 10 ans à compter du jour où la dernière prestation a été versée.
-2
-
-Si une personne tenue au remboursement a induit en erreur le département sur sa situation financière, le délai de
-prescription court dès que l'erreur a été découverte.
 
 850.41
 
 L. protection des mineurs
 
+2
+
+Si une personne tenue au remboursement a induit en erreur le département sur sa situation financière, le délai de
+prescription court dès que l'erreur a été découverte.
 Art. 54
 Obligation des mineurs
 1
@@ -794,20 +793,22 @@ Le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse
 Langland-Aubert sont des fonds hors bilan, gérés administrativement par le département. Leur comptabilité est distincte de
 celle de l'Etat.
 2
+3
 
 Le Conseil d'Etat peut décider un prélèvement sur le capital, en respectant leur destination.
 
-3
-
 Le Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée est alimenté par la
 cinquième partie du montant des taxes perçues par l'Etat sur les loteries, tombolas et lotos A.
+
+Protection et aide à la jeunesse
+
+850.41
+
 Art. 60
 Participation des communes
 1
 La répartition des dépenses et revenus entre Etat et communes, engagés en vertu de la présente loi, s'effectue selon les
 principes établis dans la loi sur l'organisation et le financement de la politique sociale A.
-
-Protection et aide à la jeunesse
 
 TITRE VI
 Art. 61
@@ -818,10 +819,8 @@ a.
 b.
 c.
 
-850.41
-
 RECOURS ET SANCTIONS PÉNALES
-Recours contre les décisions du département 3
+Recours contre les décisions du département 3, 5
 Un recours est ouvert auprès des autorités tutélaires au mineur capable de discernement ainsi qu'à tout
 intéressé, contre les décisions prises par le département en tant que surveillant, curateur ou gardien, en
 application des articles 21, 22 et 23 de la présente loi. L'article 109 LVCC Aest applicable par analogie. Le
@@ -830,8 +829,8 @@ de surveillance émane de ce magistrat.
 Un recours est ouvert au mineur capable de discernement ou à son représentant légal auprès du Tribunal des
 mineurs, en tant qu'autorité d'exécution, contre les décisions prises par le département dans le cadre des
 mandats qui lui sont confiés, conformément à la loi sur la juridiction pénale des mineurs B.
-Un recours est ouvert auprès de la Cour de droit administratif et public pour toutes les autres décisions prises
-par le département, conformément à la loi sur la juridiction et la procédure administratives C.
+Un recours est ouvert auprès du Tribunal cantonal pour toutes les autres décisions prises par le département,
+conformément à la loi sur la juridiction et la procédure administratives C.
 
 1
 
@@ -902,6 +901,11 @@ est abrogée.
 
 Le Conseil d'Etat Aest habilité à abroger les dispositions légales mentionnées à l'alinéa premier au fur et à mesure de
 l'adoption et l'entrée en vigueur des dispositions légales portant sur ces objets.
+
+850.41
+
+L. protection des mineurs
+
 Art. 67
 Entrée en vigueur
 1
@@ -914,30 +918,29 @@ Tableau des modifications ( LProMin )
 850.41
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Loi sur la protection des mineurs (LProMin)
 du 04.05.2004
+EMPL :
+02.03.2004 pm 7952
 
 (RA/FAO 2004 291)
 
 ev le 01.01.2005
 
-(RA/FAO 2004 291)
-
-EMPL :
-02.03.2004 pm 7952
-
 1er débat :
 2ème débat :
+2.3.2004 8158,9.3 8245,8274,16.3 8336,8355,8372 27.04.2004 pm 9351,
+9377, 9401
+
+(RA/FAO 2004 291)
+
 3ème débat :
-2.3.2004 8158,9.3
-27.04.2004 pm 9351, 9377, 04.05.2004 pm 106, 108
-8245,8274,16.3
-9401
-8336,8355,8372
-Cette loi abroge et remplace la loi du 29.11.1978 sur la protection de la jeunesse, à l'exception des articles 2, al. 2, 18, 20, al. 1, 21, al. 1 et 27 (art. 66
-de la loi).
+04.05.2004 pm 106, 108
+
+Cette loi abroge la loi du 29 novembre 1978 sur la protection de la jeunesse, à l'exception des articles 2, alinéa 2, 18, 20, alinéa 1, 21, alinéa 1 et 27,
+qui ont été abrogés par arrêté du 13 décembre 2006, entré en vigueur le 1er décembre 2006.
 
 850.41-01
 
@@ -952,11 +955,6 @@ ev le 01.01.2007
 bloc le 24.10.2006
 EMPL :
 12.09.2006 am 3010
-
-1er débat :
-2ème débat :
-12.09.2006 am 3186, 19.09.2006 pm 3313 03.10.2006 am 4445
-
 Art.
 25
 25
@@ -971,22 +969,23 @@ Art.
 58a
 62
 
-En vigueur le
-
 Alinéa(s)
 1
 2
 1
 2
 2
+
+1er débat :
+2ème débat :
+12.09.2006 am 3186, 19.09.2006 pm 3313 03.10.2006 am 4445,
+24.10.2006 pm 4527
+En vigueur le
+
 1,6
 2
 
 1
-
-850.41-02
-
-modif. en
 
 Etat
 Modification
@@ -1004,48 +1003,63 @@ Modification
 
 (RA/FAO 26.12.2006)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+850.41-02
+
+modif. en
+
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
+Art.
+37
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
-Art.
-37
 
 Alinéa(s)
 1
 
 850.41-03
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
 
 (RA/FAO 29.06.2007)
 
-historique article
+historique
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
 
 bloc le 12.06.2007
+Actes liés
 Art.
 61
 
@@ -1063,274 +1077,355 @@ Modification
 
 (RA/FAO 25.12.2007)
 
-historique article
+historique
 
 ev le 01.01.2008
 
 (RA/FAO 22.02.2008)
 
 bloc le 12.12.2007
+Actes liés
 Art.
 59
 
 Alinéa(s)
 2
 
+850.41-05
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 20.05.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+
+bloc le 06.05.2008
+Actes liés
+Art.
+61
+
+Alinéa(s)
+1
+
 En vigueur le
 
 Etat
 Modification
 
-historique article
+historique
+
+850.41-06
+
+modif. en
+
+(RA/FAO 23.06.2009)
+
+ev le 01.01.2010
+
+(RA/FAO 18.08.2009)
+
+bloc le 02.06.2009
+Actes liés
+Art.
+60
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Abrogation
+
+historique
+
+Tableau des commentaires (LProMin)
 
 850.41
 
-Tableau des commentaires (LProMin)
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur la protection des mineurs (LProMin)
 du 04.05.2004
 Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
+Comm. A : Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
+Comm. B : Convention du 29.05.1993 sur la protection des enfants et la coopération en matière d'adoption
+internationale (RS 0.211.221.311)
+Comm. C : Code civil suisse 10.12.1907 (RS 210)
+Comm. D : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
+Comm. E : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
+RSV 850.41.1)
 
 Art. 9
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. B : Art.7 et ss du règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection
+des mineurs ( RSV 850.41.1)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Art.9 et ss du règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection
+des mineurs ( RSV 850.41.1)
 
 Art. 18
 
 lien vers article
 
-Comm. A :
+Comm. A : Art.20 et ss du règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection
+des mineurs ( RSV 850.41.1)
 
 Art. 20
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. B : Art. 22 et ss du règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection
+des mineurs ( RSV 850.41.1)
 
 Art. 21
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 22
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. B : Art.24 et ss du règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection
+des mineurs ( RSV 850.41.1)
 
 Art. 23
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 25
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement art. 105 et ss de la loi du 31.10.2006 sur la juridiction pénale des mineurs ( RSV
+312.05)
 
 Art. 30
 
 lien vers article
 
-en vigueur
-
-Comm. A :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 31
 
 lien vers article
 
-Comm. A :
+Comm. A : Convention du 29.05.1993 sur la protection des enfants et la coopération en matière d'adoption
+internationale (RS 0.211.221.311)
 
 Art. 32
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Voir art.41 et ss du règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la
+protection des mineurs ( RSV 850.41.1)
+Comm. B : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
 
 Art. 33
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 177.55.1)
 
 Art. 34
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
+Comm. B : Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
+RSV 850.41.1)
 
 Art. 36
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
+Comm. B : Voir Titre III du règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la protection
+des mineurs ( RSV 850.41.1)
 
 Art. 39
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
+RSV 850.41.1)
 
 Art. 40
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
+
+Comm. B : Règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
+RSV 850.41.1)
 
 Art. 42
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 43
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. B : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
 
 Art. 44
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
+Comm. B : Voir art.80 et ss du règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la
+protection des mineurs ( RSV 850.41.1)
 
 Art. 45
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Ordonnance fédérale du 19.10.1977 réglant le placement d'enfants à des ﬁns d'entretien et en
+vue d'adoption (RS 211.222.338)
+Comm. B : Art.86 et ss du règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la protection
+des mineurs ( RSV 850.41.1)
 
 Art. 46
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
+RSV 850.41.1)
 
 Art. 49
 
 lien vers article
 
-Comm. A :
-
+Comm. A : Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
 Art. 50
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 50a
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse 10.12.1907 (RS 210)
 
 Art. 52
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 54
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 55
 
 lien vers article
 
-Comm. A :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 56a
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires ( RSV 850.36)
+Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 58a
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
+RSV 850.41.1)
 
 Art. 59
 
 lien vers article
 
-Comm. A :
+Comm. A : En vertu du décret du 20.12.2005 permettant la limitaiton à un million de francs, pendant
+l'année 2006, de l'alimentation du fonds pour la protection de la jeunesse et en faveur de
+l'enfance malheureuse et abandonnée (FAO 27.12.2005), ce fonds est alimenté pour l'année
+2006 jusqu'à concurrence de un million de francs prélevés sur le montant des taxes perçues
+par l'Etat sur les loteries, tomboloas et lotos
 
 Art. 60
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 61
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. B : Loi du 31.10.2006 sur la juridiction pénale des mineurs ( RSV 312.05)
+Comm. C : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 62
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
 
 Art. 63
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 65
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
 Art. 66
 
 lien vers article
 
-Comm. A :
+Comm. A : Arrêté du 13.12.2006 abrogeant les articles 2 alinéa 2, 18, 20 alinéa 1, 21 alinéa 1 et 27 de la
+loi du 29.11.1978 sur la protection de la jeunesse (FAO 22.12.2006)
