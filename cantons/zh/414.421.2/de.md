@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.421.2"
 title: "Diplomreglement zum Master of Advanced Studies (MAS) Pädagogische Hochschule Zürich (PHZH) in Bildungsinnovation"
 lang: "de"
-version: "2007-10-01"
-source: "https://zh.odat.ch/cc/414.421.2-060.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/414.421.2-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23536"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,21 +28,21 @@ Dieses Diplomreglement bildet den Anhang zur Rahmenstudienordnung für Nachdiplo
 
 # B. Studiengang
 
-###### § 2 Umfang
+###### § 2[^3] Umfang
 
 <sup>1</sup> Die Weiterbildung zum Erwerb des «Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation» umfasst 60 Kreditpunkte (Kp) nach dem Europäischen Kreditpunktesystem (ECTS). Voraussetzung für den Erwerb von Kreditpunkten ist das Erbringen von als genügend bewerteten Leistungsnachweisen. Ein Kreditpunkt entspricht einer Arbeitsleistung von 30 Stunden.
 
-<sup>2</sup> Der MAS-Studiengang setzt sich aus drei Zertifikatslehrgängen (ZLG) und dem Diplomstudium zusammen. Die ZLG können in beliebiger Reihenfolge besucht werden. Einer der drei ZLG ist der Pflicht-ZLG des jeweiligen Studienganges.
+<sup>2</sup> Der MAS-Studiengang setzt sich aus drei Zertifikatslehrgängen / Certificate of Advanced Studies (ZLG/CAS) und dem Diplomstudium zusammen. Die ZLG/CAS können in beliebiger Reihenfolge besucht werden. Einer der drei ZLG/CAS ist der Pflicht-ZLG/CAS des jeweiligen Studienganges.
 
-<sup>3</sup> Die Arbeitsleistung in den ersten beiden ZLG beträgt jeweils 450 Stunden. Diese sind in der Regel aufgeteilt auf sechs Basismodule und drei Wahlmodule mit Leistungsnachweisen. Jeder der beiden ZLG ist mit jeweils 15 Kp dotiert.
+<sup>3</sup> Die Arbeitsleistung in den ersten beiden ZLG/CAS beträgt jeweils 450 Stunden. Diese sind in der Regel aufgeteilt auf sechs Basismodule und drei Wahlmodule mit Leistungsnachweisen. Jeder der beiden ZLG/ CAS ist mit jeweils 15 Kp dotiert.
 
-<sup>4</sup> Die Arbeitsleistung im dritten ZLG beträgt insgesamt 360 Stunden (12 Kp). Diese sind in der Regel auf sechs Basismodule und zwei Wahlmodule mit Leistungsnachweisen verteilt.
+<sup>4</sup> Die Arbeitsleistung im dritten ZLG/CAS beträgt insgesamt 360 Stunden (12 Kp). Diese sind in der Regel auf sechs Basismodule und zwei Wahlmodule mit Leistungsnachweisen verteilt.
 
 <sup>5</sup> Das Diplomstudium umfasst zwei Diplommodule, die Masterarbeit und das Prüfungskolloquium. Die Arbeitsleistung für das Diplomstudium zum «Master of Advanced Studies» beträgt 540 Stunden und ist mit 18 Kp dotiert (1,5 Kp für jedes Diplommodul, 15 Kp für die Masterarbeit).
 
 ###### § 3 Dauer
 
-<sup>1</sup> Der Beginn des MAS-Studiengangs fällt auf das Datum des Zertifikats, das als Abschluss des ersten ZLG im Rahmen einer Weiterbildung an der PHZH oder einer anderen gemäss Studienordnung anerkannten Institution erworben wurde. Zwischen diesem Datum und dem Datum des ersten Diplommoduls dürfen nicht mehr als sechs Jahre liegen.
+<sup>1</sup> Der Beginn des MAS-Studiengangs fällt auf das Datum des Zertifikats, das als Abschluss des ersten ZLG/CAS im Rahmen einer Weiterbildung an der PHZH oder einer anderen gemäss Studienordnung anerkannten Institution erworben wurde. Zwischen diesem Datum und dem Datum des ersten Diplommoduls dürfen nicht mehr als sechs Jahre liegen.[^3]
 
 <sup>2</sup> Die Dauer des gesamten MAS-Studiengangs ist auf maximal sieben Jahre beschränkt. Die Departementsleitung Weiterbildung und Nachdiplomstudien kann auf Gesuch hin eine Verlängerung aus triftigen und belegbaren Gründen zulassen.
 
@@ -50,13 +50,13 @@ Dieses Diplomreglement bildet den Anhang zur Rahmenstudienordnung für Nachdiplo
 
 Das Studium wird mit dem Titel «Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation» abgeschlossen. Der Titel bescheinigt den erfolgreichen Abschluss einer berufsbezogenen und spezialisierenden Weiterbildung.
 
-###### § 5 Kursgelder und Gebühren
+###### § 5[^3] Kursgelder und Gebühren
 
-<sup>1</sup> Das Kursgeld wird für jeden ZLG gesondert erhoben. Die Ausschreibung des jeweiligen ZLG nennt das Kursgeld.
+<sup>1</sup> Das Kursgeld wird für jeden ZLG/CAS gesondert erhoben. Die Ausschreibung des jeweiligen ZLG/CAS nennt das Kursgeld.
 
-<sup>2</sup> Neben dem Kursgeld für die ZLG entrichten die Bewerberinnen/ Bewerber eine Diplomierungsgebühr in der Höhe von Fr. 1200 für Zürcherinnen/Zürcher und Fr. 1800 für Ausserkantonale. Die Gebühr wird bei der Immatrikulation in Rechnung gestellt.
+<sup>2</sup> Neben dem Kursgeld für die ZLG/CAS entrichten die Bewerberinnen/Bewerber eine Diplomierungsgebühr in der Höhe von Fr. 4500 für Personen mit Wohn- oder Arbeitsort im Kanton Zürich und Fr. 5500 für Ausserkantonale. Die Gebühr wird bei der Immatrikulation in Rechnung gestellt.
 
-<sup>3</sup> Die Nichtbezahlung des Kursgeldes und/oder der Diplomierungsgebühr hat den Ausschluss aus dem ZLG bzw. dem Diplomstudium zur Folge.
+<sup>3</sup> Die Nichtbezahlung des Kursgeldes und/oder der Diplomierungsgebühr hat den Ausschluss aus dem ZLG/CAS bzw. dem Diplomstudium zur Folge.
 
 ###### § 6 Studienordnung
 
@@ -80,17 +80,17 @@ Das Departement Weiterbildung und Nachdiplomstudien erlässt die Studienordnung.
 
 ###### § 9 Zeitpunkt der Immatrikulation
 
-<sup>1</sup> Die Immatrikulation zum Diplomstudium erfolgt jeweils per Ende November während oder nach Abschluss des dritten ZLG. Sie bedeutet gleichzeitig die Anmeldung zum MAS-Studiengang.
+<sup>1</sup> Die Immatrikulation zum Diplomstudium erfolgt jeweils per Ende November während oder nach Abschluss des dritten ZLG/ CAS. Sie bedeutet gleichzeitig die Anmeldung zum MAS-Studiengang.[^3]
 
 <sup>2</sup> Auf begründetes Gesuch hin ist eine Immatrikulation zu einem späteren Zeitpunkt möglich. Der Entscheid liegt bei der Departementsleitung Weiterbildung und Nachdiplomstudien.
 
 <sup>3</sup> Die Immatrikulation ist erfolgt, sobald sie die PHZH schriftlich bestätigt hat.
 
-###### § 10 Voraussetzungen für die Immatrikulation
+###### § 10[^3] Voraussetzungen für die Immatrikulation
 
-<sup>1</sup> Für die Immatrikulation zum Diplomstudium müssen die Zertifikate aus zwei ZLG vorliegen. Einer der beiden ZLG muss an der PHZH absolviert worden sein.
+<sup>1</sup> Für die Immatrikulation zum Diplomstudium müssen die Zertifikate aus zwei ZLG/CAS vorliegen. Einer der beiden ZLG/CAS muss an der PHZH absolviert worden sein.
 
-<sup>2</sup> Ein Zertifikat, das an einer anderen Institution erworben wurde, muss von der Studienleitung als gleichwertig zu einem ZLG der PHZH anerkannt werden.
+<sup>2</sup> Ein Zertifikat, das an einer anderen Institution erworben wurde, muss von der Studienleitung als gleichwertig zu einem ZLG/CAS der PHZH anerkannt werden.
 
 ###### § 11 Anrechnung von Leistungen
 
@@ -104,21 +104,21 @@ Der Bezug von Leistungen der PHZH in Zusammenhang mit dem Diplomstudium setzt di
 
 ###### § 13 An- und Abmeldungen
 
-<sup>1</sup> Für jeden ZLG, jedes Wahlmodul und die Diplommodule ist eine Anmeldung erforderlich. Diese enthält auch die Anmeldung für die Leistungsnachweise.
+<sup>1</sup> Für jeden ZLG/CAS, jedes Wahlmodul und die Diplommodule ist eine Anmeldung erforderlich. Diese enthält auch die Anmeldung für die Leistungsnachweise.[^3]
 
 <sup>2</sup> Die Frist für die An- und Abmeldung ist der Ausschreibung der jeweiligen Weiterbildungsveranstaltung zu entnehmen.
 
-<sup>3</sup> Das Departement Weiterbildung und Nachdiplomstudien kann bei Vorliegen triftiger und belegbarer Gründe, insbesondere auf Grund eines ärztlichen Zeugnisses, eine bereits erfolgte Anmeldung nachträglich annullieren. Der Antrag ist unmittelbar nach Kenntnis des Verhinderungsgrundes oder in der Regel spätestens innert 10 Tagen nach dem Termin für die Veranstaltung oder die Abgabe eines Leistungsnachweises einzureichen.
+<sup>3</sup> Das Departement Weiterbildung und Nachdiplomstudien kann bei Vorliegen triftiger und belegbarer Gründe, insbesondere aufgrund eines ärztlichen Zeugnisses, eine bereits erfolgte Anmeldung nachträglich annullieren. Der Antrag ist unmittelbar nach Kenntnis des Verhinderungsgrundes oder in der Regel spätestens innert 10 Tagen nach dem Termin für die Veranstaltung oder die Abgabe eines Leistungsnachweises einzureichen.
 
-###### § 14 Leistungsnachweise
+###### § 14[^3] Leistungsnachweise
 
-<sup>1</sup> Wer die Präsenzpflicht oder die Kriterien für die Leistungsnachweise eines ZLG oder eines Wahlmoduls nicht erfüllt, insbesondere wegen Fernbleibens, Nichtabgabe oder Abbruchs, hat den für das Zertifikat oder die Modulbestätigung erforderlichen Leistungsnachweis nicht erbracht.
+<sup>1</sup> Wer die Präsenzpflicht oder die Kriterien für die Leistungsnachweise eines ZLG/CAS oder eines Wahlmoduls nicht erfüllt, insbesondere wegen Fernbleibens, Nichtabgabe oder Abbruchs, hat den für das Zertifikat oder die Modulbestätigung erforderlichen Leistungsnachweis nicht erbracht.
 
-<sup>2</sup> Leistungsnachweise eines ZLG oder eines Wahlmoduls können einmal wiederholt oder überarbeitet werden. Ist ein Wahlmodul nicht erfüllt worden, so kann es einmal durch ein anderes Wahlmodul substituiert werden.
+<sup>2</sup> Leistungsnachweise eines ZLG/CAS oder eines Wahlmoduls können einmal wiederholt oder überarbeitet werden. Ist ein Wahlmodul nicht erfüllt worden, so kann es einmal durch ein anderes Wahlmodul substituiert werden.
 
-###### § 15 Kreditpunkte für gleiche oder ähnliche Module
+###### § 15[^3] Kreditpunkte für gleiche oder ähnliche Module
 
-Wurde ein ZLG oder ein Wahlmodul erfolgreich absolviert, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet werden. In Zweifelsfällen entscheidet die Studienleitung.
+Wurde ein ZLG/CAS oder ein Wahlmodul erfolgreich absolviert, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet werden. In Zweifelsfällen entscheidet die Studienleitung.
 
 ###### § 16 Vergabe von Kreditpunkten
 
@@ -128,7 +128,7 @@ Die für den Erwerb von Kreditpunkten zu erbringenden Leistungen werden mit der 
 
 <sup>1</sup> Bei unlauterem Verhalten, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich des Plagiats schuldig macht oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt das Departement Weiterbildung und Nachdiplomstudien den Leistungsnachweis als nicht bestanden oder den ausgestellten Ausweis als ungültig.
 
-<sup>2</sup> Wurde der Titel bereits verliehen, so wird dieser auf Grund eines Beschlusses der Schulleitung aberkannt; allfällige Urkunden werden eingezogen.
+<sup>2</sup> Wurde der Titel bereits verliehen, so wird dieser aufgrund eines Beschlusses der Hochschulleitung aberkannt; allfällige Urkunden werden eingezogen.[^3]
 
 # F. Diplomprüfung
 
@@ -183,14 +183,12 @@ Die Diplomurkunde enthält die folgenden Angaben:
 - c. den Titel «Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation»,
 - d. die ZLG und Diplommodule, für die sie ausgestellt ist, den Titel der Masterarbeit sowie die für die Masterarbeit und das Prüfungskolloquium erzielten Noten,
 - e. die Unterschrift der Rektorin / des Rektors sowie der Prorektorin / des Prorektors Weiterbildung und Forschung der Pädagogischen Hochschule Zürich,
-- f. den Ort und das Datum der Erstellung der Urkunde;
-- g. den Vermerk[^1]: «Das Diplom ist schweizerisch anerkannt (Beschluss der schweizerischen Konferenz der kantonalen Erziehungsdirektoren)».
+- f. den Ort und das Datum der Erstellung der Urkunde,
+- g. [^3] den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss der schweizerischen Konferenz der kantonalen Erziehungsdirektoren)».
 
 ###### § 25 Diploma Supplement
 
 <sup>1</sup> Der Diplomzusatz enthält eine standardisierte Beschreibung von Art, Stufe, Kontext und Status des abgeschlossenen Nachdiplomstudiums und wird zusammen mit dem Diplomausweis abgegeben. Er wird in deutscher und englischer Sprache ausgestellt.
-
-<sup>1</sup> Vorbehältlich der Anerkennung durch die Schweizerische Konferenz der kantonalen Erziehungsdirektoren.
 
 <sup>2</sup> Status und Funktion des Departements Weiterbildung und Nachdiplomstudien der PHZH wird mit folgendem Text erklärt: «Das Departement Weiterbildung und Nachdiplomstudien gehört zum Prorektorat Weiterbildung und Forschung der Pädagogischen Hochschule Zürich (Zürcher Fachhochschule). Es ist verantwortlich für die Konzeption und Durchführung von Weiterbildungsstudiengängen und -kursen. Diese richten sich an Lehrpersonen, Behörden und andere Personen, die beruflich mit der Gestaltung von Lehren und Lernen, Bildung sowie der Führung und Gestaltung von Bildungsinstitutionen befasst sind. Das Departement Weiterbildung und Nachdiplomstudien ist zuständig für die Ausarbeitung des Reglements der Weiterbildungsstudiengänge der Pädagogischen Hochschule Zürich. Der Rektor / die Rektorin der Pädagogischen Hochschule Zürich ist die oberste Leitung des Departements Weiterbildung und Nachdiplomstudien.»
 
@@ -202,3 +200,4 @@ Dieses Reglement tritt nach der Genehmigung durch den Fachhochschulrat auf den 1
 
 [^1]: OS 63, 89. Vom Schulrat der PHZH genehmigt am 5. April 2007, vom Fachhochschulrat genehmigt am 25. September 2007.
 [^2]: LS 414.41.
+[^3]: Fassung gemäss B vom 23. November 2009 (OS 65, 50). In Kraft seit 1. Januar 2009.
