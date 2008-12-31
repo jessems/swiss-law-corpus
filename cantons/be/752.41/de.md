@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.41"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106796/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20276"
 format: "pdf"
 ---
@@ -604,11 +604,14 @@ stützen, gilt die kantonale Gesetzgebung über die Enteignung.
 2 Ist der Grosse Rat Konzessionsbehörde, entscheidet dieser über das Enteignungsrecht. In den übrigen
 
 Fällen ist der Regierungsrat zuständig.
-Art. 46
+Art. 46 [Fassung vom 10. 4. 2008]
 Rechtsweg
-Gestützt auf dieses Gesetz erlassene Verfügungen können nach den Bestimmungen des
+1 Gestützt auf dieses Gesetz erlassene Verfügungen können nach den Bestimmungen des
+
 Koordinationsgesetzes, der Baugesetzgebung und des Verwaltungsrechtspflegegesetzes angefochten
 werden.
+2 Gegen Verfügungen des Grossen Rates ist die Verwaltungsgerichtsbeschwerde zulässig.
+
 X. Übergangs- und Schlussbestimmungen
 Art. 47
 Übergangsbestimmung
@@ -625,6 +628,7 @@ Folgende Gesetze werden geändert:
 Art. 49
 Aufhebung von Erlassen
 Die folgenden Erlasse werden aufgehoben:
+
 a
 
 das Gesetz vom 3. Dezember 1950 über die Nutzung des Wassers,
@@ -653,3 +657,5 @@ II.
 Artikel 36a Absatz 2 tritt rückwirkend auf den 1. 1. 2001 in Kraft
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
