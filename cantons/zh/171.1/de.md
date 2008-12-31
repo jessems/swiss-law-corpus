@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/171.1-062.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/171.1-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -126,7 +126,7 @@ Ein Mitglied des Kantonsrates oder des Regierungsrates kann wegen Äusserungen i
 Verhandlungsgegenstände des Kantonsrates sind:
 
 - a. Wahlen, die ihm gemäss Verfassung und Gesetz zustehen,
-- b. [^10] Berichte und Anträge des Regierungsrates, des Kassationsgerichts, des Obergerichts, des Sozialversicherungsgerichts, des Verwaltungsgerichts, des Landwirtschaftsgerichts, der von der Verfassung anerkannten kantonalen kirchlichen Körperschaften, der von der Verfassung anerkannten jüdischen Gemeinden, der Ombudsperson sowie der Organe der antragsberechtigten selbstständigen Anstalten,
+- b. [^10] Berichte und Anträge des Regierungsrates, des Kassationsgerichts, des Obergerichts, des Sozialversicherungsgerichts, des Verwaltungsgerichts, des Landwirtschaftsgerichts, der von der Verfassung anerkannten kantonalen kirchlichen Körperschaften, der von der Verfassung anerkannten jüdischen Gemeinden, der Ombudsperson, der Finanzkontrolle sowie der Organe der antragsberechtigten selbstständigen Anstalten,
 - c. [^3] Erwahrung des Ergebnisses der Kantonsratswahl,
 - d. Volksinitiativen, Einzelinitiativen und Behördeninitiativen,
 - e. Parlamentarische Vorstösse (Motionen und Postulate, Parlamentarische Initiativen und Interpellationen),
@@ -601,9 +601,9 @@ Der Regierungsrat stellt an den Sitzungen des Rates den Weibeldienst sicher.
 
 <sup>5</sup> Der Kantonsrat kann das Präsidium und die Mitglieder der ständigen Kommissionen im Laufe der Amtsdauer aus wichtigen Gründen absetzen.
 
-###### § 49a[^14] Finanzkommission
+###### § 49a Finanzkommission
 
-<sup>1</sup> Die Finanzkommission überwacht die Haushaltsführung der staatlichen Verwaltung und der Justizverwaltung nach Massgabe des Gesetzes über Controlling und Rechnungslegung. Sie prüft in Koordination mit den zuständigen Kommissionen die Auswirkungen der mittelfristigen Planung, Budget, Nachtragskredite, Jahresrechnung und konsolidierte Rechnung, die Vorlage zur Festsetzung des Staatssteuerfusses sowie weitere ihr zugewiesene Geschäfte.
+<sup>1</sup> Die Finanzkommission überwacht die Haushaltsführung der staatlichen Verwaltung und der Justizverwaltung nach Massgabe des Gesetzes über Controlling und Rechnungslegung. Sie prüft in Koordination mit den zuständigen Kommissionen die Auswirkungen der mittelfristigen Planung, das Budget, die Nachtragskredite, die Jahresrechnung und konsolidierte Rechnung, die Vorlage zur Festsetzung des Staatssteuerfusses, den Tätigkeitsbericht der Finanzkontrolle sowie weitere ihr zugewiesene Geschäfte.[^10]
 
 <sup>2</sup> Jede Kommission, die ein Geschäft mit erheblichen finanziellen Auswirkungen oder ein Globalbudget berät, informiert die Finanzkommission über das Ergebnis ihrer Beratungen.
 
@@ -718,7 +718,7 @@ Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werde
 [^7]: Fassung gemäss G vom 27. September 1998 (OS 54, 793). In Kraft seit 1. Januar 1999 (OS 54, 904).
 [^8]: Eingefügt durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai 1999 (OS 55, 179).
 [^9]: LS 171.13.
-[^10]: Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
+[^10]: Fassung gemäss Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
 [^11]: Eingefügt durch G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit 1. September 2007 (OS 62, 272).
 [^12]: LS 171.11.
 [^13]: Fassung gemäss G vom 19. Mai 2003 (OS 58, 195). In Kraft seit 1. August 2003.
@@ -747,3 +747,4 @@ Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werde
 [^36]: LS 170.1.
 [^37]: Text siehe OS 48, 158.
 [^38]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
+[^39]: Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
