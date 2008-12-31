@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.900"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/18154/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4246"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ i. geltungsbereich
 Auf kirchliche Stiftungen und Familienstiftungen findet sie keine Anwendung. Für Personalfürsorgestiftungen, welche im Bereich der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gilt
 die Verordnung über die berufliche Vorsorge vom 13. September 1983.
 3
-Zuständig für die direkte Aufsichtsführung ist das Justizdepartement, Aufsichtsbehörde BVG und Stiftungsaufsicht. Vorbehalten
-bleibt § 17 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches.
+Zuständig für die direkte Aufsichtsführung ist das Justiz- und Sicherheitsdepartement, Aufsichtsbehörde BVG und Stiftungsaufsicht. Vorbehalten bleibt § 17 des Gesetzes betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches.2)
 
 ii. aufsicht
 Aufsichtsübernahme
@@ -39,11 +39,14 @@ die ernannte Willensvollstreckerin oder der ernannte Willensvollstrecker für di
 rechtsgültige Stiftungsurkunde vor, muss sie oder er die Errichtung zuerst beurkunden lassen. Für die Aufsichtsübernahme gilt Abs. 1.
 
 1)
+2)
 
 SG 211.100.
+§ 1 Abs. 3 geändert durch § 3 Ziff. 20 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 5. 2006 73
+1. 1. 2009 81
 
 212.900
 
@@ -66,7 +69,7 @@ Die Aufsichtsbehörde genehmigt Urkundenänderungen von untergeordneter Bedeutun
 Die Aufsichtsbehörde hebt Stiftungen auf Antrag oder von Amtes
 wegen auf, wenn diese ihren Zweck nachweislich nicht mehr erfüllen
 können. Vorbehalten bleibt die richterliche Aufhebung nach Art. 88
-Abs. 2 des Schweizerischen Zivilgesetzbuches.2)
+Abs. 2 des Schweizerischen Zivilgesetzbuches.3)
 Aufsichtsmittel
 § 4. Zur Durchführung der Aufsicht ergreift die Aufsichtsbehörde
 alle erforderlichen Massnahmen. Sie kann insbesondere
@@ -76,15 +79,15 @@ c) Ersatzvornahmen anordnen
 d) Stiftungsorgane ermahnen, verwarnen oder abberufen
 e) Kommissarische Verwaltungen einsetzen
 f) eine Revisionsstelle bei einer Stiftung ernennen
-g) eine besonders befähigte Revisionsstelle nach Art. 2 der Verordnung über die Revisionsstelle von Stiftungen ernennen.3)
+g) eine besonders befähigte Revisionsstelle nach Art. 2 der Verordnung über die Revisionsstelle von Stiftungen ernennen.4)
 2
 Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe von sachdienlichen Unterlagen verlangen.
 3
 Die Kosten für aufsichtsrechtliche Massnahmen gehen zulasten der
 betroffenen Stiftung.
 
-2)
 3)
+4)
 
 2
 
@@ -107,7 +110,7 @@ Daten der betreffenden Stiftung nicht an Dritte herausgegeben werden. Der Antrag
 
 iii. aufgaben des stiftungsrates
 Rechnungsablage
-§ 6.4) Der Stiftungsrat reicht der Aufsichtsbehörde jährlich innert
+§ 6.5) Der Stiftungsrat reicht der Aufsichtsbehörde jährlich innert
 längstens sechs Monaten nach Abschluss des Rechnungsjahres die Berichterstattung ein. Diese umfasst:
 a) die vom Stiftungsrat genehmigte Bilanz und die Betriebsrechnung
 mit den Vorjahreszahlen und den Anhang
@@ -138,20 +141,20 @@ c) das Vermögen dem Zweck entsprechend verwendet worden ist
 und
 d) die Voraussetzungen für die Befreiung weiterhin gegeben sind.
 
-4)
+5)
 
 § 6: Abs. 1 lit. a und b in der Fassung des RRB vom 11. 4. 2006 (wirksam seit 1. 5.
 2006); Abs. 4–6 beigefügt durch denselben RRB.
 
 3
-1. 5. 2006 73
+1. 1. 2009 81
 
 212.900
 
 Personen- und Familienrecht
 
 Urkundenänderungen
-§ 7.5) Sofern die Voraussetzungen für eine Urkundenänderung vorliegen, kann der Stiftungsrat eine Urkundenänderung beschliessen. Die
+§ 7.6) Sofern die Voraussetzungen für eine Urkundenänderung vorliegen, kann der Stiftungsrat eine Urkundenänderung beschliessen. Die
 Urkundenänderung ist der Aufsichtsbehörde mit einem entsprechenden Gesuch zur Genehmigung einzureichen.
 2
 Das Gesuch umfasst
@@ -175,7 +178,7 @@ Die Unterlagen können im Entwurf zur Vorprüfung bei der Aufsichtsbehörde eing
 Für Urkundenänderungen nach Art. 85 und 86 des Schweizerischen
 Zivilgesetzbuches ist der Regierungsrat zuständig. Das Verfahren richtet sich nach § 19 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch sowie nach Abs. 1–4 hiervor. In diesen Fällen teilt der Regierungsrat dem Handelsregister die Genehmigung der Urkundenänderung mit.
 Mitteilungspflichten
-§ 8.6) Vom Stiftungsrat erlassene Reglemente und deren allfällige Änderungen sind der Aufsichtsbehörde umgehend zur Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden.
+§ 8.7) Vom Stiftungsrat erlassene Reglemente und deren allfällige Änderungen sind der Aufsichtsbehörde umgehend zur Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden.
 2
 Alle Stiftungsrätinnen und Stiftungsräte sowie die Revisionsstelle
 sind im Handelsregister einzutragen.
@@ -184,11 +187,11 @@ sind im Handelsregister einzutragen.
 Diese Änderungen sind unabhängig von der Eintragungspflicht im
 Handelsregister umgehend der Aufsichtsbehörde mitzuteilen.
 
-5)
+6)
 
 § 7: Abs. 4 und 5 in der Fassung des RRB vom 11. 4. 2006 (wirksam seit 1. 5.
 2006); Abs. 6 beigefügt durch denselben RRB.
-6)
+7)
 § 8: Abs. 2 in der Fassung des RRB vom 11. 4. 2006 (wirksam seit 1. 5. 2006);
 Abs. 3 beigefügt durch denselben RRB.
 
@@ -205,37 +208,37 @@ Die Höhe der Gebühren richtet sich nach dem Arbeitsaufwand und
 dem Stiftungsvermögen.
 3
 In begründeten Fällen kann die Stiftung einen Antrag auf Reduktion
-der Gebühren auf die Mindestgebühr von Fr. 50.– stellen.
+der Gebühren auf die Mindestgebühr von CHF 50.– stellen.
 4
 Die Prüfgebühr für die jährliche Prüfung der Berichterstattungen
 beträgt bei einem Stiftungskapital (Bruttovermögen/einschliesslich
 Fremdkapital)
-bis 50 000.– . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 50.–
-50 001.– bis 100 000.– . . . . . . . . . . . . . . . . . . . Fr. 80.–
-100 001.– bis 200 000.– . . . . . . . . . . . . . . . . . . Fr. 100.–
-200 001.– bis 300 000.– . . . . . . . . . . . . . . . . . . Fr. 120.–
-300 001.– bis 400 000.– . . . . . . . . . . . . . . . . . . Fr. 150.–
-400 001.– bis 500 000.– . . . . . . . . . . . . . . . . . . Fr. 180.–
-500 001.– bis 750 000.– . . . . . . . . . . . . . . . . . . Fr. 220.–
-750 001.– bis 1 Million . . . . . . . . . . . . . . . . . . . Fr. 250.–
-1 Mio. bis 1,5 Mio. . . . . . . . . . . . . . . . . . . . . . . Fr. 300.–
-über 1,5 Mio. bis 2 Mio. . . . . . . . . . . . . . . . . . . Fr. 350.–
-über 2 Mio. bis 2,5 Mio. . . . . . . . . . . . . . . . . . . Fr. 400.–
-über 2,5 Mio. bis 3,5 Mio. . . . . . . . . . . . . . . . . Fr. 450.–
-über 3,5 Mio. bis 5 Mio. . . . . . . . . . . . . . . . . . . Fr. 550.–
-über 5 Mio. bis 7,5 Mio. . . . . . . . . . . . . . . . . . . Fr. 650.–
-über 7,5 Mio. bis 10 Mio. . . . . . . . . . . . . . . . . . Fr. 750.–
-über 10 Mio. bis 15 Mio. . . . . . . . . . . . . . . . . . Fr. 1000.–
-über 15 Mio. bis 20 Mio. . . . . . . . . . . . . . . . . . Fr. 1250.–
-über 20 Mio. bis 25 Mio. . . . . . . . . . . . . . . . . . Fr. 1500.–
-über 25 Mio. bis 35 Mio. . . . . . . . . . . . . . . . . . Fr. 2000.–
-über 35 Mio. bis 45 Mio. . . . . . . . . . . . . . . . . . Fr. 2500.–
-über 45 Mio. bis 55 Mio. . . . . . . . . . . . . . . . . . Fr. 3000.–
-über 55 Mio. bis 65 Mio. . . . . . . . . . . . . . . . . . Fr. 3500.–
-mehr als 65 Mio. . . . . . . . . . . . . . . . . . . . . . . . . Fr. 4000.–
+bis 50 000.– . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 50.–
+50 001.– bis 100 000.– . . . . . . . . . . . . . . . . . . . CHF 80.–
+100 001.– bis 200 000.– . . . . . . . . . . . . . . . . . . CHF 100.–
+200 001.– bis 300 000.– . . . . . . . . . . . . . . . . . . CHF 120.–
+300 001.– bis 400 000.– . . . . . . . . . . . . . . . . . . CHF 150.–
+400 001.– bis 500 000.– . . . . . . . . . . . . . . . . . . CHF 180.–
+500 001.– bis 750 000.– . . . . . . . . . . . . . . . . . . CHF 220.–
+750 001.– bis 1 Million . . . . . . . . . . . . . . . . . . . CHF 250.–
+1 Mio. bis 1,5 Mio. . . . . . . . . . . . . . . . . . . . . . . CHF 300.–
+über 1,5 Mio. bis 2 Mio. . . . . . . . . . . . . . . . . . . CHF 350.–
+über 2 Mio. bis 2,5 Mio. . . . . . . . . . . . . . . . . . . CHF 400.–
+über 2,5 Mio. bis 3,5 Mio. . . . . . . . . . . . . . . . . CHF 450.–
+über 3,5 Mio. bis 5 Mio. . . . . . . . . . . . . . . . . . . CHF 550.–
+über 5 Mio. bis 7,5 Mio. . . . . . . . . . . . . . . . . . . CHF 650.–
+über 7,5 Mio. bis 10 Mio. . . . . . . . . . . . . . . . . . CHF 750.–
+über 10 Mio. bis 15 Mio. . . . . . . . . . . . . . . . . . CHF 1000.–
+über 15 Mio. bis 20 Mio. . . . . . . . . . . . . . . . . . CHF 1250.–
+über 20 Mio. bis 25 Mio. . . . . . . . . . . . . . . . . . CHF 1500.–
+über 25 Mio. bis 35 Mio. . . . . . . . . . . . . . . . . . CHF 2000.–
+über 35 Mio. bis 45 Mio. . . . . . . . . . . . . . . . . . CHF 2500.–
+über 45 Mio. bis 55 Mio. . . . . . . . . . . . . . . . . . CHF 3000.–
+über 55 Mio. bis 65 Mio. . . . . . . . . . . . . . . . . . CHF 3500.–
+mehr als 65 Mio. . . . . . . . . . . . . . . . . . . . . . . . . CHF 4000.–
 
 5
-1. 5. 2006 73
+1. 1. 2009 81
 
 212.900
 
@@ -244,24 +247,25 @@ Personen- und Familienrecht
 5
 
 Die Gebühren für die weitere Tätigkeit der Aufsichtsbehörde betragen:
-a) Übernahme der Aufsicht . . . . . . . . . . . Fr. 300.–
-b) Sitzverlegungen/Entlassung aus der
-Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.–
-c) Liquidationen . . . . . . . . . . . . . . . . . . . . Fr. 500.–
-d) Fusionen . . . . . . . . . . . . . . . . . . . . . . . . Fr. 1000.– bis Fr. 3000.–
-e) Aufhebungen mit oder ohne formelle
-Liquidation . . . . . . . . . . . . . . . . . . . . . . Fr. 500.– bis Fr. 2500.–
-f) Genehmigung von Urkundenänderungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.– bis Fr. 500.–
-g) Reglementsprüfungen . . . . . . . . . . . . . Fr. 80.–
-h) Abgabe eines Registerauszuges . . . . . Fr. 50.–
-i) Anordnung von Massnahmen nach § 4 Fr. 500.– bis Fr. 5000.–
-j) Mahnung für Berichterstattung pro
-Mahnung . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
-k) Beratung und Begutachtung von Stiftungsangelegenheiten . . . . . . . . . . . . . . nach Zeitaufwand
-l) Einsichtnahme ins Stiftungsverzeichnis Fr. 50.– bis Fr. 500.–
-m) Bearbeitung von Aufsichtsbeschwerden Fr. 500.– bis Fr. 2000.–
-n) Bearbeitung von Befreiungsgesuchen
-betreffend die Revisionsstelle . . . . . . . Fr. 300.– bis Fr. 1000.–7)
+a) Übernahme der Aufsicht . . . . . . . CHF 300.–
+b) Sitzverlegungen/Entlassung
+aus
+der Aufsicht . . . . . . . . . . . . . . . . . . CHF 300.–
+c) Liquidationen . . . . . . . . . . . . . . . . CHF 500.–
+d) Fusionen . . . . . . . . . . . . . . . . . . . . . CHF 1000.– bis CHF 3000.–
+e) Aufhebungen mit oder ohne formelle Liquidation . . . . . . . . . . . . . CHF 500.– bis CHF 2500.–
+f) Genehmigung von Urkundenänderungen . . . . . . . . . . . . . . . . . . . . . CHF 300.– bis CHF 500.–
+g) Reglementsprüfungen . . . . . . . . . CHF 80.–
+h) Abgabe eines Registerauszuges . . CHF 50.–
+i) Anordnung von Massnahmen nach
+§ 4 . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 500.– bis CHF 5000.–
+j) Mahnung für Berichterstattung
+pro Mahnung . . . . . . . . . . . . . . . . . CHF 30.–
+k) Beratung und Begutachtung von
+Stiftungsangelegenheiten . . . . . . . nach Zeitaufwand
+l) Einsichtnahme ins Stiftungsverzeichnis . . . . . . . . . . . . . . . . . . . . . . CHF 50.– bis CHF 500.–
+m) Bearbeitung von Aufsichtsbeschwerden . . . . . . . . . . . . . . . . . . . . CHF 500.– bis CHF 2000.–
+n) Bearbeitung von Befreiungsgesuchen betreffend die Revisionsstelle CHF 300.– bis CHF 1000.–8)
 Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die
 Amtshandlung veranlasst. Wer eine Amtshandlung veranlasst, kann
 zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei
@@ -274,17 +278,16 @@ verdoppelt werden.
 v . schlussbestimmungen
 Änderung bisherigen Rechts
 § 10. § 38 II Ziffer 2 der Verordnung zum Einführungsgesetz zum
-Schweizerischen Zivilgesetzbuch vom 9. Dezember 19118) wird aufgehoben.
+Schweizerischen Zivilgesetzbuch vom 9. Dezember 19119) wird aufgehoben.
 Publikation, Wirksamkeit
 § 11. Diese Verordnung ist zu publizieren; sie wird am 1. Februar
-2004 wirksam.9)
-
-7)
+2004 wirksam.10)
+8)
 
 § 9 Abs. 5 lit. n beigefügt durch RRB vom 11. 4. 2006 (wirksam seit 1. 5. 2006).
 SG 211.110.
-9)
+10)
 Publiziert am 7. 2. 2004.
-8)
+9)
 
 6
