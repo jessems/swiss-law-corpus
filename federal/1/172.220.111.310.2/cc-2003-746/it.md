@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordinanza del DDPS del 9 dicembre 2003 concernente il personale militare (OPers mil)"
 short: "OPers mil"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il personale militare
 172.220.111.310.2
 
 (OPers mil)
-del 9 dicembre 2003 (Stato 1° gennaio 2008)
+del 9 dicembre 2003 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (DDPS),
@@ -446,7 +446,8 @@ suddivise in gruppi d’impiego.
 6
 
 RS 512.271
-[RU 1997 553. RU 2005 2505 art. 11]. Vedi ora l’O del DDPS del 23 giu. 2005 concernente la Scuola per sottufficiali di professione dell’esercito (RS 512.413).
+[RU 1997 553. RU 2005 2505 art. 11]. Vedi ora l’O del DDPS del 23 giu. 2005
+concernente la Scuola per sottufficiali di professione dell’esercito (RS 512.413).
 Introdotto dal n. I dell’O del DDPS del 5 lug. 2005 (RU 2005 2693).
 
 Personale militare
@@ -722,9 +723,7 @@ che il servizio lo richieda e vi siano posti disponibili.
 l’alloggio in caserme o in altri edifici della Confederazione è versata
 un’indennità conformemente all’allegato 1.
 
-2bis Gli ufficiali e i sottufficiali di professione specialisti nonché i soldati di professi-
-
-one in servizio comandato in scuole, corsi o corsi di formazione presso il luogo di
+2bis Gli ufficiali e i sottufficiali di professione specialisti nonché i soldati di professione in servizio comandato in scuole, corsi o corsi di formazione presso il luogo di
 lavoro prima delle ore 05.30 o dopo le 20.30, hanno diritto all’indennità per pasti
 conformemente all’allegato 1. Durante l’istruzione di base non sussiste alcun diritto
 a detta indennità.23
@@ -1050,7 +1049,7 @@ forfetario di
 750.–
 
 L’indennità per l’alloggio in caserme o altri edifici
-della Confederazione secondo gli articoli 23 e 27 ammonta a
+della Confederazione secondo gli articoli 23 e 27 ammonta a:
 
 15.50
 
@@ -1082,19 +1081,20 @@ articoli 24a, 27 capoverso 2bis e 28 capoverso 3bis:
 
 4
 
-12.50
-25.—
+L’indennità per l’utilizzazione, per ragioni di servizio, di veicoli a
+motore privati secondo l’articolo 26 ammonta a un importo annuale
+forfetario di:
 
-L’indennità per l’utilizzazione di veicoli a motore privati da parte di
-piloti militari di professione, operatori di bordo di professione,
-operatori FLIR di professione e fotografi di bordo di professione
-secondo l’articolo 26 ammonta a un importo annuale forfetario di
-4800.–
+14.—
+27.50
+
+5040.—
 
 Per le spese rimanenti sono applicabili gli articoli 41 e seguenti dell’ordinanza del
 DFF del 6 dicembre 200133 concernente l’ordinanza sul personale federale (OOPers), segnatamente:
 
 32
+
 33
 
 –
@@ -1109,8 +1109,9 @@ il rimborso dei pernottamenti secondo l’articolo 44;
 
 il rimborso in caso di trasloco per motivi di servizio secondo l’articolo 49.
 
-Aggiornato dal n. II dell’O del DDPS del 6 dic. 2007 (RU 2007 6631) e dal n. I dell'O del
-DDPS del 15 ott. 2008, in vigore dal 1° gen. 2008 (RU 2008 4957).
+Aggiornato dal n. II dell’O del DDPS del 6 dic. 2007 (RU 2007 6631) e dai n. I delle O
+del DDPS del 15 ott. 2008 (RU 2008 4957) e del 23 set. 2009, in vigore dal 1° gen. 2009
+(RU 2009 5171).
 RS 172.220.111.31
 
 17
