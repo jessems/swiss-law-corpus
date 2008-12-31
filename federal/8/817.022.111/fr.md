@@ -4,8 +4,8 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades)"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20080401-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ infusions, café, jus, sirops, limonades)
 
 817.022.111
 
-du 23 novembre 2005 (Etat le 1er avril 2008)
+du 23 novembre 2005 (Etat le 1er janvier 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -318,7 +318,7 @@ Définition
 
 partir de jus de fruits, de jus de fruits concentré, de purée de fruits, de purée de fruits
 concentrée ou d’un mélange de ces produits, diluée dans de l’eau potable et additionnée de sucres.
-2 Les traitements et substances énumérés à l'annexe 1 sont autorisés pour la fabrica-
+2 Les traitements et substances énumérés à l’annexe 1 sont autorisés pour la fabrica-
 
 tion.12
 Art. 8
@@ -1585,8 +1585,8 @@ Chapitre 14
 
 Modification de l’annexe
 
-Art. 84
-L’Office fédéral de la santé publique adapte régulièrement l’annexe de la présente
+Art. 8442
+L’Office fédéral de la santé publique adapte régulièrement les annexes de la présente
 ordonnance selon l’évolution des connaissances scientifiques et techniques ainsi que
 des législations des principaux partenaires commerciaux de la Suisse.
 
@@ -1600,6 +1600,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 39
 40
 41
+42
 
 24
 
@@ -1607,24 +1608,26 @@ Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er
 (RO 2006 4975).
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1021).
+Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6043).
 
 Boissons sans alcool
 
 817.022.111
 
-Disposition finale de la modification du 15 novembre 200642
+Disposition finale de la modification du 15 novembre 200643
 Les denrées alimentaires concernées par les modifications visées au ch. I peuvent
 encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-Disposition transitoire de la modification du 7 mars 200843
+Disposition transitoire de la modification du 7 mars 200844
 Les denrées alimentaires concernées par la modification du 7 mars 2008 de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien
 droit jusqu’au 31 mars 2009. Elles peuvent être remises au consommateur jusqu’à
 épuisement des stocks.
 
-42
 43
+44
 
 RO 2006 4975
 RO 2008 1021
@@ -1635,7 +1638,7 @@ RO 2008 1021
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 144
+Annexe 145
 (art. 3a)
 
 Traitements et substances autorisés
@@ -1664,8 +1667,8 @@ que la quantité totale de SO2 présente dans le produit fini n’excède pas
 
 B. Substances
 
-44
 45
+46
 
 26
 
@@ -1708,11 +1711,11 @@ adjuvants de filtration et adjuvants de précipitation chimiquement inertes
 polyvinylpyrrolidone, polystyrène) conformes au Règlement (CE)
 no 1935/2004 du 27 octobre 2004 concernant les matériaux et objets destinés
 à entrer en contact avec des denrées alimentaires (Règlement CE
-no 1935/2004)45,
+no 1935/2004)46,
 
 Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1021).
 JO L 338/4 du 13.11.2004, p. 4. Le texte de ce règlement peut être consulté ou commandé
-contre facture auprès de l'Office fédéral de la santé publique, 3003 Berne.
+contre facture auprès de l’Office fédéral de la santé publique, 3003 Berne.
 
 Boissons sans alcool
 
@@ -1729,7 +1732,7 @@ minéraux.
 
 Denrées alimentaires et divers objets usuels
 
-Annexe 246
+Annexe 247
 (art. 8, al. 1 et 3)
 
 Teneurs minimales en jus de fruits ou en purée de fruits
@@ -1740,65 +1743,71 @@ Fruits dont le jus acide n’est pas comestible en l’état:
 % masse (rapporté au produit fini)
 
 Fruits de la passion (Passiflora edulis)
-25
 Morelles de Quito (Solanum quitoense)
-25
 Cassis (Ribes nigrum)
-25
 Groseilles blanches (Ribes rubrum)
-25
 Groseilles rouges (Ribes rubrum)
-25
 Groseilles à maquereau (Ribes uva-crispa)
-30
-Fruits de l’argousier (Hippophae elaeguacae, 25
+Fruits de l’argousier (Hippophae elaeguacae,
 Hippophae rhamnoides)
 Prunelles (Prunus spinosa)
-30
 Prunes (Prunus domestica)
-30
 Quetsches (Prunus domestica)
-30
-Fruits du sorbes (Sorbus aucuparia)
-30
+Sorbes (Sorbus aucuparia)
 Cynorhodons (fruits de rosa sp.)
-40
 Griottes (Prunus cerasus)
-35
 Autres cerises
-40
 Myrtilles (Vaccinium myrtillus,
-40
 Vaccinium corymbosum,
 Vaccinium angustifolium)
+Canneberges (Vaccinium macrocarpon,
+Vaccinium oxycoccos)
+Airelles rouges (Vaccinium vitis-idaea)
 Baies de sureau (Sambucus nigra,
-50
 Sambucus canadensis)
-Framboises (Rubus idaeus, Rubus strigosus) 40
+Framboises (Rubus idaeus, Rubus strigosus)
 Abricots (Prunus armeniaca)
-40
 Fraises (Fragaria x ananassa,
-40
 Fragaria chiloensis x Fragaria virginiana)
 Mûres (Rubus sect. Rubus)
-40
-Airelles rouges(Vaccinium macrocarpon,
-30
-Vaccinium oxycoccos)
 Coings (Cydonnia oblonga)
-50
-Citrons (Citrus limon, Citrus limonum) et
-25
-limettes (Citrus aurantifolia)
+Citrons (Citrus limon, Citrus limonum)
+et limettes (Citrus aurantifolia)
 Autres fruits de cette catégorie
-25
 
-46
+47
 
 28
 
+25
+25
+25
+25
+25
+30
+25
+30
+30
+30
+30
+40
+35
+40
+40
+30
+25
+50
+40
+40
+40
+40
+50
+25
+25
+
 Anciennement annexe. Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du
-7 mars 2008 (RO 2008 1021).
+7 mars 2008 (RO 2008 1021). Mise à jour selon le ch. II de l'O du 26 nov. 2008,
+en vigueur depuis le 1er janv. 2009 (RO 2008 6043).
 
 817.022.111
 
