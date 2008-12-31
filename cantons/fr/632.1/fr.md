@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18504/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -49,9 +49,9 @@ Impôts communaux – L
 
 3
 
-La Banque cantonale de Fribourg est assujettie à la contribution
-immobilière conformément à l’article 13, aussi pour ses immeubles
-affectés à son administration.
+La Banque cantonale et les caisses d’épargne communales sont
+assujetties à la contribution immobilière conformément à l’article 13, aussi
+pour leurs immeubles affectés à leur administration.
 4 Les institutions de prévoyance professionnelle sont assujetties à la
 contribution immobilière conformément à l’article 13.
 5 Les personnes morales qui poursuivent des buts de service public ou de
@@ -105,7 +105,6 @@ b) de l’impôt sur le bénéfice et sur le capital
 1 Le coefficient de l’impôt sur le bénéfice et sur le capital est fixé dans les
 
 limites de l’article 4 al. 1.
-
 2 Les coefficients de l’impôt sur le bénéfice et sur le capital ne peuvent être
 
 différents.
@@ -181,30 +180,19 @@ fiscale.
 4 L’Etat est exempté de toute contribution sur les immeubles forestiers dont
 il est propriétaire sur le territoire de la commune.
 Art. 14
+…
+
 Impôt personnel
-1 Les communes peuvent prélever un impôt personnel atteignant tous les
-contribuables (personnes physiques et morales) domiciliés ou en séjour
-depuis plus de trois mois dans la commune.
+
 4
 
 Impôts communaux – L
 
 632.1
 
-2 Cet impôt peut être fixé de 5 à 50 francs.
-3 Sont exemptés de l’impôt personnel :
-
-a) les personnes qui n’ont pas atteint l’âge de 20 ans révolus ;
-b) les femmes mariées ;
-c) les apprentis et étudiants sans revenus imposables ;
-d) les personnes notoirement indigentes.
-4 Il n’y a pas de répartition intercommunale de l’impôt personnel.
 Art. 15
-
 Impôt sur les successions et les donations
-
 1 Les communes peuvent décider le prélèvement de centimes additionnels
-
 à l’impôt sur les successions et les donations perçu sur les libéralités entre
 vifs ou pour cause de mort, jusqu’à concurrence du taux fixé par la loi sur
 l’impôt sur les successions et les donations.
@@ -231,13 +219,6 @@ spécial cantonal sur les immeubles appartenant aux sociétés, associations
 et fondations.
 2 Le taux de cet impôt est au maximum de 50 centimes par franc payé à
 l’Etat.
-
-5
-
-Impôts communaux – L
-
-632.1
-
 Art. 18
 Impôts sur les gains immobiliers
 Les communes perçoivent des centimes additionnels à l’impôt sur les gains
@@ -246,9 +227,20 @@ Art. 19 et 20
 ...
 Art. 21
 Taxe d’exemption du service de sapeurs-pompiers
-1 Les communes peuvent prélever une taxe annuelle d’exemption du
+Les communes peuvent prélever une taxe annuelle d’exemption du
 service de sapeurs-pompiers, conformément à la loi sur la police du feu.
-2 Cette taxe peut être perçue aussi longtemps que dure l’obligation du
+
+1
+
+5
+
+Impôts communaux – L
+
+632.1
+
+2
+
+Cette taxe peut être perçue aussi longtemps que dure l’obligation du
 service personnel.
 Art. 22
 ...
@@ -268,7 +260,7 @@ e) un impôt sur les chiens.
 2 Le Conseil d’Etat peut les autoriser à prélever d’autres taxes.
 Art. 24
 Règlements communaux
-Les impôts et taxes prévus aux articles 14 et 23 font l’objet d’un règlement
+Les impôts et taxes prévus à l’article 23 font l’objet d’un règlement
 communal soumis à l’approbation de la Direction en charge des
 communes 1).
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
@@ -278,21 +270,20 @@ Contribution temporaire
 1 Les communes peuvent percevoir une contribution temporaire pour
 couvrir les frais d’exécution de travaux, tels que voies de communication,
 endiguements, assainissements, adduction d’eau.
+2 Cette contribution atteint les propriétaires, en proportion des avantages
+que chacun retire des travaux exécutés.
+Art. 26
+Corvées
+Les communes peuvent requérir des corvées générales. Elles peuvent
+exiger une prestation équivalente en argent des personnes qui ne
+voudraient ou ne pourraient pas exécuter les travaux requis.
+
 6
 
 Impôts communaux – L
 
 632.1
 
-2 Cette contribution atteint les propriétaires, en proportion des avantages
-
-que chacun retire des travaux exécutés.
-
-Art. 26
-Corvées
-Les communes peuvent requérir des corvées générales. Elles peuvent
-exiger une prestation équivalente en argent des personnes qui ne
-voudraient ou ne pourraient pas exécuter les travaux requis.
 CHAPITRE IV
 Impôts de paroisses
 Art. 27 à 33a
@@ -301,7 +292,7 @@ CHAPITRE V
 Impôts scolaires
 Art. 34
 Assiette et taux
-Les communes et les cercles scolaires publics peuvent prélever des
+1 Les communes et les cercles scolaires publics peuvent prélever des
 impôts, dans la forme prévue aux articles 27, 28 et 29 pour subvenir :
 a) à l’établissement, à la reconstruction ou à l’entretien des bâtiments
 scolaires ;
@@ -310,17 +301,8 @@ b) au paiement du traitement des instituteurs et institutrices.
 3 Toutes les autres dépenses scolaires non couvertes par les revenus de
 fondations spéciales sont prélevées sur la caisse communale et ne peuvent,
 en aucun cas, faire l’objet d’un impôt spécial.
-1
-
 Art. 35 à 37
 ...
-
-7
-
-Impôts communaux – L
-
-632.1
-
 CHAPITRE VI
 Dispositions communes
 Art. 38
@@ -333,6 +315,13 @@ d’imposition.
 3 La décision de l’assemblée ou du conseil général est prise pour une durée
 indéterminée.
 4 Le référendum prévu à l’article 52 de la loi sur les communes est réservé.
+
+7
+
+Impôts communaux – L
+
+632.1
+
 Art. 39
 Communication au Service des communes
 Les décisions des assemblées ou du conseil général relatives aux impôts
@@ -343,11 +332,8 @@ Si une commune ou un cercle scolaire refusent de recourir à l’imposition
 qu’exige leur situation financière, le Conseil d’Etat peut les y contraindre
 et, au besoin, décider quels impôts devront être perçus et à quels taux.
 Art. 41
-
 Taxation et perception
-
 1 Les communes et les cercles scolaires peuvent procéder à la taxation pour
-
 leurs impôts spéciaux. Les communes fixent la valeur fiscale des
 immeubles, exonérés selon la loi sur les impôts cantonaux, mais qui sont
 imposables en vertu de la présente loi.
@@ -359,16 +345,12 @@ intéressées.
 4 La taxation et la perception des centimes additionnels aux droits de
 mutation pour les transferts immobiliers et aux droits de succession et de
 donation sont régies par la législation spéciale.
-
-8
-
-Impôts communaux – L
-
-632.1
-
 Art. 42
+
 Voies de droit
+
 1 Sous réserve de l’alinéa 1bis, le contribuable peut, dans les trente jours
+
 dès la notification de la taxation ou du bordereau, interjeter une
 réclamation auprès de l’autorité communale.
 1bis En cas de perception des impôts communaux par le Service cantonal
@@ -380,6 +362,13 @@ loi sur les impôts cantonaux relatives aux voies de droit et, pour le surplus,
 par le code de procédure et de juridiction administrative.
 4 Les décisions concernant les droits d’enregistrement sont attaquables
 conformément à la loi sur les droits d’enregistrement.
+
+8
+
+Impôts communaux – L
+
+632.1
+
 Art. 43
 Conflits de souveraineté
 Le Tribunal cantonal connaît des conflits de souveraineté fiscale qui
@@ -407,19 +396,15 @@ Force exécutoire
 Les décisions définitives des autorités de perception, de réclamation et de
 recours sont assimilées aux jugements exécutoires au sens de l’article 80
 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
-9
-
-Impôts communaux – L
-
-632.1
-
 Art. 47
 Hypothèque légale
-1 Les immeubles imposables sont grevés d’une hypothèque légale
+Les immeubles imposables sont grevés d’une hypothèque légale
 correspondant à celle des impôts cantonaux de même nature.
 2 Le paiement de la contribution immobilière est garanti pour les deux
 dernières années et pour l’année courante par une hypothèque légale au
 sens de l’article 324 LACC.
+1
+
 Art. 47a
 
 Dispositions transitoires
@@ -427,6 +412,13 @@ a) Passage à la taxation annuelle
 La valeur fiscale déterminante pour la perception de la contribution
 immobilière de l’année 2001 due par les personnes physiques correspond à
 celle qui a été fixée pour la période fiscale 1999/2000.
+
+9
+
+Impôts communaux – L
+
+632.1
+
 Art. 47b b) Perception de l’impôt
 Le conseil communal peut décider que les règles concernant la perception
 des impôts ordinaires en vigueur avant le 1er janvier 2001 restent
@@ -452,16 +444,9 @@ Art. 49
 
 présente loi ; il fixera la date de son entrée en vigueur. 1)
 2 L’entrée en vigueur peut être munie d’effet rétroactif.
-
-10
-
-Impôts communaux – L
-
-632.1
-
 1) Date d’entrée en vigueur : 1er janvier 1964, à l’exception des articles 1 à 11
 et 34 à 37 qui sont entrés en vigueur le 1er janvier 1963 (ACE 26.7.1963);
 
 pour l’article 4 al. 3, date reportée au 1.1.1964 (ACE 18.10.1963).
 
-11
+10
