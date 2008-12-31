@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211.1"
 title: "Geschäftsordnung für den Grossen Rat"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/128666/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22922"
 format: "pdf"
 ---
@@ -35,12 +35,9 @@ Présidence
 
 l'élection et l'assermentation du président ou de la présidente du Grand Conseil (ci-après le président ou la
 présidente).
-Art. 3
+Art. 3 [Teneur du 10. 4. 2008]
 Vérification des pouvoirs
-1 Le Grand Conseil valide les résultats du renouvellement général.
-2 Le député ou la députée concernés par un recours en matière électorale se retirent durant la discussion
-
-et le vote en commission et au Grand Conseil.
+Le Grand Conseil valide les résultats du renouvellement général.
 Art. 4
 Désignation des organes du Grand Conseil
 Le Grand Conseil désigne ses organes.
@@ -57,7 +54,6 @@ Art. 6 [Teneur du 9. 2. 2004]
 Obligation de signaler les intérêts
 En entrant au Grand Conseil et en cas de changement, chaque député ou députée indique à la
 Chancellerie d’Etat
-
 a
 
 son activité professionnelle,
@@ -1665,3 +1661,6 @@ les articles 9, 12, alinéa 3, 27, 33, 34, 65, 66, 69 et 94a, alinéa 2.
 
 13.6.2005 R
 ROB 05–138; en vigueur dès le 1. 6. 2006
+10.4.2008 D
+ROB 08–46; D sur l’adaptation à la loi sur le Tribunal fédéral de décrets et du règlement du Grand Conseil;
+en vigueur dès le 1. 1. 2009

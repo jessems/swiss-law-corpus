@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211.1"
 title: "Geschäftsordnung für den Grossen Rat"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/128666/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22922"
 format: "pdf"
 ---
@@ -36,12 +36,9 @@ Leitung
 
 Vereidigung der neugewählten Ratspräsidentin oder des neugewählten Ratspräsidenten die mit der
 Konstituierung zusammenhängenden Präsidialaufgaben.
-Art. 3
+Art. 3 [Fassung vom 10. 4. 2008]
 Wahlprüfung
-1 Der Grosse Rat erwahrt das Ergebnis der Gesamterneuerung.
-2 Wer von einer Wahlbeschwerde betroffen ist, tritt bei deren Behandlung und Beschlussfassung in der
-
-Kommission und im Grossen Rat in den Ausstand.
+Der Grosse Rat erwahrt das Ergebnis der Gesamterneuerung.
 Art. 4
 Bestellung der Ratsorgane
 Der Grosse Rat bestellt seine Organe.
@@ -135,8 +132,8 @@ Finanzbuchhaltung im Sinne von Artikel 8 bis 17 FLG und aus einer Anlagenbuchhal
 Art. 10b [Eingefügt am 9. 2. 2004]
 Voranschlag
 In der Besonderen Rechnung werden im Voranschlag und in der Jahresrechnung die dreistelligen
-
 Kontengruppen ausgewiesen und vom Grossen Rat beschlossen.
+
 Art. 10c [Eingefügt am 9. 2. 2004]
 Nachkredite
 1 Übersteigt der Aufwand einer dreistelligen Kontengruppe voraussichtlich den im Voranschlag bewilligten
@@ -203,8 +200,8 @@ Sitzungsgeld
 
 parlamentarischen Organe, der Ausschüsse, der Delegationen für Aussenbeziehungen und der Fraktionen
 ein Sitzungsgeld von 170 Franken für einfache, 270 Franken für Doppel- und 370 Franken für
-
 Dreifachsitzungen. [Fassung vom 13. 6. 2005]
+
 2 Bei Abordnungen durch den Grossen Rat beziehen Ratsmitglieder nach den gleichen Grundsätzen ein
 
 Sitzungsgeld.
@@ -1691,3 +1688,5 @@ die Artikel 9, 12 Absatz 3, 27, 33, 34, 65, 66, 69 und 94a Absatz 2.
 
 13.6.2005 GO
 BAG 05–138, in Kraft am 1. 6. 2006
+10.4.2008 D
+BAG 08–46, in Kraft am 1. 1. 2009
