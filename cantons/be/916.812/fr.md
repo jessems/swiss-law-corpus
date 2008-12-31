@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Einführungsverordnung zur eidgenössischen Tierschutzgesetzgebung (befristet)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/100690/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/100699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -351,13 +351,9 @@ choses, ainsi qu'au paiement de frais administratifs qui ne sont pas couverts d'
 Art. 18
 ... [Abrogé le 22. 2. 1995]
 VI. Voies de recours
-Art. 19
-1 Les décisions du Service vétérinaire [Teneur du 30. 6. 1993] sont susceptibles de recours devant la
-
-Direction de l'économie publique [Teneur du 30. 6. 1993] . Les décisions de cette dernière peuvent faire
-
-l'objet d'un recours devant le Conseil-exécutif.
-2 ... [Abrogé le 18. 10. 1995]
+Art. 19 [Teneur du 29. 10. 2008]
+Les décisions du Service vétérinaire sont susceptibles de recours devant la Direction de l’économie
+publique.
 
 VII. Dispositions finales
 Art. 20
@@ -398,3 +394,6 @@ ROB 96–96 (art. 15); O sur le contrôle des viandes; en vigueur dès le 1. 1. 
 ROB 07–68; en vigueur dès le 1. 8. 2007
 17.10.2007 O
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009

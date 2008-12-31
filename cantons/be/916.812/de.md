@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Einführungsverordnung zur eidgenössischen Tierschutzgesetzgebung (befristet)"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/100690/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/100699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -327,12 +327,9 @@ bezahlt, die nicht anderweitig gedeckt sind.
 Art. 18
 ... [Aufgehoben am 22. 2. 1995]
 VI. Rechtspflege
-Art. 19
-1 Verfügungen des Veterinärdienstes unterliegen der Beschwerde an die Volkswirtschaftsdirektion. Deren
-
-Entscheide sind beim Regierungsrat anfechtbar.
-2 ... [Aufgehoben am 18. 10. 1995]
-
+Art. 19 [Fassung vom 29. 10. 2008]
+Gegen Verfügungen des Veterinärdienstes kann bei der Volkswirtschaftsdirektion Beschwerde geführt
+werden.
 VII. Schlussbestimmungen
 Art. 20
 Inkrafttreten, Befristung und Aufhebung eines Erlasses
@@ -372,3 +369,5 @@ Fleischkontrollverordnung, BAG 96–96 (Art. 15), in Kraft am 1. 1. 1997
 BAG 07–68, in Kraft am 1. 8. 2007
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
+29.10.2008 EV
+BAG 08–122, in Kraft am 1. 1. 2009
