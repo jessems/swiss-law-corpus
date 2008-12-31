@@ -1,15 +1,15 @@
 ---
 jurisdiction: "VD"
 number: "642.11.3"
-title: "RÈGLEMENT remplaçant provisoirement le règlement du 11 décembre 2000 sur l'imposition de la famille"
+title: "RÈGLEMENT remplaçant provisoirement le règlement du 11 décembre 2000 sur l'imposition de la famille --> 642.11.3.0"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/189513/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/189516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32767"
 format: "pdf"
 ---
 
-Adopté le 11.01.2006, entrée en vigueur le 01.01.2006 - Etat au 01.01.2008 (en vigueur)
+Adopté le 11.01.2006, entrée en vigueur le 01.01.2006 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 642.11.3
@@ -265,18 +265,18 @@ ils assurent l'entretien complet, la part de quotient de 1,8 est octroyée au pa
 
 R.imposition de la famille
 
-Art. 23 1
+Art. 23 1, 2
 1
 
-Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006. Il
-remplace le règlement du 11 décembre 2000 sur l'imposition de la famille jusqu'au 31 décembre 2008 A.
+Le Département des finances et des relations extérieures est chargé de l'exécution du présent règlement qui entre en
+vigueur le 1er janvier 2006 et échoit le 31 décembre 2010.
 
 Tableau des modifications ( RIFam )
 
 642.11.3
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Règlement remplaçant provisoirement le règlement
 du 11 décembre 2000 sur l'imposition de la famille (RIFam)
@@ -300,17 +300,43 @@ ev le 01.01.2008
 (RA/FAO 30.11.2007)
 
 bloc le 21.11.2007
+Actes liés
 Art.
 23
 
 Alinéa(s)
+
+642.11.3-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 06.03.2009)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 06.03.2009)
+
+bloc le 25.02.2009
+Actes liés
+Art.
+23
+
+Alinéa(s)
+1
 
 En vigueur le
 
 Etat
 Modification
 
-historique article
+historique
 
 642.11.3
 
@@ -324,102 +350,99 @@ Règlement remplaçant provisoirement le règlement du 11 décembre 2000 sur
 l'imposition de la famille (RIFam)
 du 11.01.2006
 Préambule
-Comm. A :
-Comm. B :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. B : FAO 27.12.2005, modiﬁcation provisoire de la loi du 04.07.2000 sur les impôts directs
+cantonaux, intégré dans la loi
 
 Art. 1
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. B : FAO 27.12.2005, modiﬁcation provisoire de la loi du 04.07.2000 sur les impôts directs
+cantonaux, intégré dans la loi
 
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. B : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 6
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 7
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
-
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 Art. 9
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+
 Art. 14
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 16
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 17
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 18
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 19
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 21
 
 lien vers article
 
-Comm. A :
-
-Art. 23
-
-lien vers article
-
-Comm. A :
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
