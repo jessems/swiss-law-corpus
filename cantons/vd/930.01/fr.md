@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110242/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "pdf"
 ---
 
-Adopté le 31.05.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2008 (en vigueur)
+Adopté le 31.05.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'exercice des activités économiques
@@ -161,7 +161,7 @@ Procédure d'autorisation
 Art. 12
 Procédure
 1
-La demande d'autorisation est adress¿e à l'autorité compétente, au moins 30 jours avant le début de l'activité.
+La demande d'autorisation est adressée à l'autorité compétente, au moins 30 jours avant le début de l'activité.
 2
 
 Toute modification essentielle des conditions d'exploitation liées à l'autorisation doit être annoncée dans les 7 jours à
@@ -182,13 +182,13 @@ commerciale, sa durée ainsi que l'emplacement et le genre des installations uti
 
 Pour les personnes morales l'autorisation est délivrée à la personne morale elle-même, sauf si l'autorisation dépend
 d'aptitudes et de capacités d'ordre personnel, auquel cas elle est délivrée au responsable.
-3
-
-La durée de la validité de l'autorisation est fixée par le règlement d'exécution A.
 
 Police du commerce en général
+3
 
 930.01
+
+La durée de la validité de l'autorisation est fixée par le règlement d'exécution A.
 
 Art. 15
 Nature de l'autorisation
@@ -1014,17 +1014,16 @@ Les communes peuvent percevoir selon leurs règlements des émoluments permettan
 au travail administratif engendré par la surveillance, le contrôle, les avertissements, les rapports et les dénonciations
 concernant les activité régies par la loi.
 Art. 92
-Recours 1
+Recours 1, 2
 1
 Les décisions communales peuvent faire l'objet d'un recours administratif auprès du département.
 2
 
-Les décisions de la préfecture et du département peuvent faire l'objet d'un recours à la Cour de droit administratif et
-public.
+…
+
 3
 
-Le règlement fixant la procédure de recours devant les autorités administratives inférieures Aet la loi sur la juridiction et la
-procédure administratives Bsont applicables.
+La loi sur la procédure administrative Aest applicable.
 
 SECTION II
 
@@ -1170,7 +1169,7 @@ Tableau des modifications ( LEAE )
 930.01
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Loi sur l'exercice des activités économiques (LEAE)
 du 31.05.2005
@@ -1201,6 +1200,7 @@ ev le 01.01.2008
 (RA/FAO 21.08.2007)
 
 bloc le 12.06.2007
+Actes liés
 Art.
 92
 
@@ -1216,9 +1216,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1230,16 +1234,66 @@ Alinéa(s)
 2
 3
 
+930.01-03
+
 En vigueur le
-Inconnue
-Inconnue
+
+modif. en
 
 Etat
 Abrogation
 Modification
 
-historique article
-historique article
+(RA/FAO 16.06.2009)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+96
+98
+
+Alinéa(s)
+
+930.01-04
+
+En vigueur le
+
+modif. en
+
+Etat
+Abrogation
+Abrogation
+
+(RA/FAO 26.01.2010)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+38
+
+Alinéa(s)
+2
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (LEAE)
 
@@ -1301,7 +1355,7 @@ Comm. A : Actuellement loi du 18.12.2007 d'application dans le Canton de Vaud de
 sur les étrangers (RSV 142.11)
 Comm. B : Règlement d'application du 08.11.1989 de la loi fédérale du 07.10.1983 sur la protection de
 l'environnement ( RSV 814.01.1)
-Comm. C : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.51)
+Comm. C : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 
 Art. 14
 
@@ -1464,7 +1518,7 @@ Art. 71
 
 lien vers article
 
-Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.51)
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 
 Comm. B : Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
 Comm. C : Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
@@ -1499,7 +1553,7 @@ Art. 89
 
 lien vers article
 
-Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons (935.31)
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 
 Art. 91
 
@@ -1512,9 +1566,7 @@ Art. 92
 
 lien vers article
 
-Comm. A : Règlement du 22.10.1997 ﬁxant la procédure de recours devant les autorités administratives
-inférieures ( RSV 172.53.1)
-Comm. B : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 97
 
