@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "450.11"
 title: "LOI sur la protection de la nature, des monuments et des sites"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/129338/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "pdf"
 ---
 
-Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.07.2005 (en vigueur)
+Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la protection de la nature, des monuments et des sites
@@ -264,35 +264,27 @@ municipal de la commune sur le territoire de laquelle se trouve l'objet à class
 L'article 73 LATC Aest applicable par analogie.
 
 450.11
+Art. 25 7, 9
 
 L. protection de la nature, des monuments et des sites
-
-Art. 25 7, 9
 
 …
 
 Art. 26
-Procédure de décision 7, 9, 10
+Procédure de décision 7, 9, 10, 13
 1
 Le Département de la sécurité et de l'environnement rend la décision de classement et la publie.
 2
 
-Il informe par avis recommandé les propriétaires et les communes de sa décision. Il procède de même pour les opposants
-sous réserve des alinéas 3 et 4 ci-après.
+Il informe par avis recommandé les propriétaires, les opposants et les communes de sa décision.
+
 3
 
-En cas d'observations ou d'oppositions collectives, le département notifie sa décision au représentant commun désigné par
-les intervenants. Les intervenants élisent domicile auprès de ce représentant et l'habilitent à participer en leur nom et pour
-leur compte à tous les actes de la procédure. A défaut de représentant commun désigné, le premier signataire le remplace.
-On entend par opposition collective un acte unique muni de signatures multiples.
+Pour le surplus, la loi sur la procédure administrative Aest applicable à la décision.
+
 4
 
-Le département peut notifier les décisions sur opposition par publication dans la Feuille des Avis Officiels lorsque :
-a.
-b.
-
-l'affaire met en cause un grand nombre de parties ;
-l'identification de toutes les parties exigerait des efforts disproportionnés et occasionnerait des frais excessifs.
+…
 
 Art. 27
 Classement 10
@@ -314,7 +306,7 @@ SECTION III
 ENTRETIEN DES OBJETS CLASSÉS
 
 Art. 29
-Obligations du propriétaire 8
+Obligations du propriétaire 8, 13
 1
 Sous réserve des dispositions découlant des articles 32 à 34 ci-après, l'entretien d'un objet classé incombe à son
 propriétaire.
@@ -324,9 +316,9 @@ Si besoin est, Département de la sécurité et de l'environnement A, respective
 fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
 3
 
-Si le propriétaire ne s'exécute pas, le département effectue les travaux aux frais de ce dernier.
+…
 
-Art. 30 8
+Art. 30 8, 13
 1
 
 Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir dans son état
@@ -334,7 +326,7 @@ antérieur Département de la sécurité et de l'environnement A, respectivement
 délai convenable à cet effet.
 2
 
-Si le propriétaire ne s'exécute pas, le département effectue les travaux aux frais de ce dernier.
+…
 
 Art. 31 8
 1
@@ -365,10 +357,6 @@ définis à l'article premier.
 
 Il peut accorder des subventions pour couvrir les frais découlant de cette tâche.
 
-Protection de la nature, du paysage, des monuments et des sites
-
-450.11
-
 Art. 35
 Participation de l'Etat
 1
@@ -378,7 +366,11 @@ Dispositions spéciales
 1
 Les dispositions spéciales pouvant figurer à la décision de classement sont réservées.
 
+Protection de la nature, du paysage, des monuments et des sites
+
 SECTION IV
+
+450.11
 
 FONDS CANTONAL POUR LA PROTECTION DE LA NATURE
 
@@ -538,13 +530,13 @@ SECTION III
 ENTRETIEN ET CONSERVATION DES OBJETS CLASSÉS
 
 Art. 55
-Dispositions générales 11
+Dispositions générales 11, 13
 1
 Sous réserve des dispositions de l'article 56 ci-après, les monuments historiques et les antiquités classés doivent être
 entretenus par leur propriétaire.
 2
 
-Les articles 29, alinéas 2 et 3, 30 et 31 sont au surplus applicables, sous réserve de l'autorité compétente.
+Les articles 29, alinéa 2, 30 et 31 sont au surplus applicables, sous réserve de l'autorité compétente.
 
 Art. 56
 Participation financière de l'Etat
@@ -990,14 +982,14 @@ Art. 2
 Les modifications liées à la procédure d'adoption des décisions et plans de classement ne sont pas applicables aux
 décisions et plans sur lesquels le Département de la sécurité et de l'environnement et le Département des infrastructures se
 sont déjà prononcés au moment de l'entrée en vigueur de la présente loi.
-Entrée en vigueur: 01.01.1970.
+Entrée en vigueur : 01.01.1970.
 
 Tableau des modifications ( LPNMS )
 
 450.11
 
 en vigueur
-Etat au 01.07.2005
+Etat au 01.01.2009
 
 Loi sur la protection de la nature, des monuments et des
 sites (LPNMS)
@@ -1595,9 +1587,13 @@ Alinéa(s)
 
 modif. en
 
+(RA/FAO 11.11.2008)
+
 historique article
 
-(RA/FAO 11.11.2008)
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1615,12 +1611,11 @@ Alinéa(s)
 2
 2
 
+450.11-14
+
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
+
+modif. en
 
 Etat
 Modification
@@ -1629,6 +1624,61 @@ Abrogation
 Abrogation
 Modification
 
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 30.12.2008)
+
+bloc le 17.12.2008
+Actes liés
+Art.
+1
+4a
+7a
+12
+45a
+45b
+49
+78
+87
+
+Alinéa(s)
+2bis
+1bis
+
+1bis
+1ch.6
+5
+
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+Inconnue
+
+Etat
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
 historique article
 historique article
 historique article
@@ -1679,6 +1729,10 @@ Comm. A :
 
 Art. 24 lien vers article
 Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+
+Art. 26 lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
 Art. 29 lien vers article
 Comm. A :
