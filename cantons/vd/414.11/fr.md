@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "414.11"
 title: "LOI sur l'Université de Lausanne"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/98586/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/98594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19311"
 format: "pdf"
 ---
 
-Adopté le 06.07.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2005 (en vigueur)
+Adopté le 06.07.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'Université de Lausanne
@@ -509,7 +509,7 @@ Le Conseil d'Etat adopte un règlement sur la gestion financière et les normes 
 organe de révision indépendant.
 6
 
-Pour le surplus, les dispositions de la loi sur les finances de l'Etat As'appliquent.
+Pour le surplus, les dispositions de la loi sur les finances Ade l'Etat s'appliquent.
 
 Art. 41
 Fonds de réserve et d'innovation
@@ -582,7 +582,7 @@ réserve des dispositions particulières de la présente loi et du RALUL B, à l
 extérieurs à l'Etat, qui est soumis au Code des obligations C.
 2
 
-Les assistants sont soumis aux dispositions réglementaires du Conseil d'Etat D.
+Les assistants sont soumis aux dispositions réglementaires du Conseil d'Etat.
 
 Art. 49
 Dérogations
@@ -635,7 +635,7 @@ Les procédures et conditions d'engagement, de renouvellement et de cessation de
 fixées par le RALUL A.
 2
 
-Sont réservées la législation ecclésiastique Bet la législation sur l'organisation sanitaire C.
+Sont réservées la législation ecclésiastique B et la législation sur l'organisation sanitaire C.
 
 Art. 54
 Niveau de fonction et rémunération
@@ -771,13 +771,13 @@ Evaluation
 1
 Le renouvellement périodique des contrats d'engagement des membres du corps enseignant est précédé d'une évaluation
 de l'activité de ces derniers. Le RI en définit les modalités.
-2
-
-La Direction peut en tout temps demander une évaluation d'un membre du corps enseignant.
 
 414.11
 
 Université
+2
+
+La Direction peut en tout temps demander une évaluation d'un membre du corps enseignant.
 
 Art. 68
 Mandats de recherche
@@ -866,6 +866,11 @@ l'immatriculation, pour autant qu'elles remplissent les conditions spécifiques 
 
 Pour le surplus, les conditions d'immatriculation, d'exmatriculation, d'inscription et d'élimination des étudiants et auditeurs
 sont fixées par le RALUL.
+
+414.11
+
+L. Université de Lausanne
+
 Art. 76
 Taxes d'inscription
 1
@@ -873,10 +878,6 @@ L'étudiant inscrit s'acquitte de taxes dont le montant est fixé par le Conseil
 2
 
 Les taxes d'inscription ne doivent pas constituer un obstacle à l'accès aux études.
-
-414.11
-
-L. Université de Lausanne
 
 Art. 77
 Sanctions disciplinaires
@@ -932,20 +933,20 @@ La Direction institue une instance indépendante chargée de la médiation, dont
 traitement des conflits, confidentiel et volontaire, visant au maitien ou au rétablissement de relations de travail ou d'études
 acceptables pour tous.
 Art. 83
-Recours
+Recours 1
 1
-Les décisions des facultés peuvent faire l'objet d'un recours auprès de la Direction, celles prises par la Direction d'un
-recours à la Commission de recours.
+Dans les 10 jours dès leur notification, les décisions des facultés peuvent faire l'objet d'un recours auprès de la Direction,
+celles prises par la Direction d'un recours à la Commission de recours.
 2
 
-Le recours s'exerce par écrit, dans les dix jours qui suivent la communication de la décision.
+…
 
 3
 
 Sont réservées les compétences du Tribunal de Prud'hommes de l'Administration cantonale.
 
 Art. 84
-Commission de recours
+Commission de recours 1
 1
 La Commission de recours est indépendante de l'Université.
 2
@@ -954,8 +955,7 @@ Elle est composée de quatre à six membres et d'un président, désignés par l
 
 3
 
-Les dispositions de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives Asont applicables par
-analogie à la procédure devant la Commission de recours.
+La loi sur la procédure administrative Aest applicable à la procédure devant la Commission de recours.
 
 TITRE VIII
 
@@ -965,6 +965,11 @@ Art. 85
 Entrée en fonction et attributions des organes de l'Université et des facultés
 1
 Les organes de l'Université et des facultés sont en fonction au 1er septembre 2006 au plus tard.
+
+Université
+
+414.11
+
 2
 
 Dès leur entrée en fonction, la Direction de l'Université et le Conseil de l'Université exercent les attributions prévues par
@@ -972,10 +977,6 @@ la présente loi.
 3
 
 Dès leur entrée en fonction, les Décanats et les Conseils de facultés exercent les attributions prévues par la présente loi.
-
-Université
-
-414.11
 
 Art. 86
 Election du Conseil de l'Université
@@ -1051,7 +1052,7 @@ Mise en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi, excepté l'article 24, alinéa 3 dont l'entrée en vigueur sera
 fixée séparément par le Conseil d'Etat. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la
-Constitution cantonale et en fixera, par voie d'arrêté A, la date d'entrée en vigueur.
+Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2005
 
 Tableau des modifications ( LUL )
@@ -1059,19 +1060,18 @@ Tableau des modifications ( LUL )
 414.11
 
 en vigueur
-Etat au 01.01.2005
+Etat au 01.01.2009
 
 Loi sur l'Université de Lausanne (LUL)
 du 06.07.2004
+EMPL :
+01.06.2004 pm 855
 
 (RA/FAO 2004 501)
 
 ev le 01.01.2005
 
 (RA/FAO 2004 501)
-
-EMPL :
-01.06.2004 pm 855
 
 1er débat :
 2ème débat :
@@ -1080,10 +1080,10 @@ EMPL :
 22.06.2004 pm 2031,
 06.07.2004 am 2319, 2322, 2331
 1120,8.6am1233,pm1277,15.6pm1315 29.06.2004 pm 2226, 2245
-Remplace la loi du 06.12.1977 sur l'Université de Lausanne.Le Conseil d'Etat a ﬁxé, par arrêté du 09.12.2004, au 01.01.2005 l'entrée en vigueur de la
-loi en précisant d'une part, que l¿année académique 2004-2005 se termine sous l¿empire de l¿ancienne loi, et que d'autre part, la Commission de
-recours prévue aux articles 83 et 84 de la présente loi entre toutefois en fonction le 1er janvier 2005. L'entrée en vigueur de l'article 24, alinéa 3 sera
-fixée ultérieurement par un arrêté du Conseil d'Etat (art. 93 de la loi). (RA 2004 501)
+
+Le Conseil d'Etat a ﬁxé, par arrêté du 09.12.2004, au 01.01.2005 l'entrée en vigueur de la loi en précisant d'une part, que l'année académique 20042005 se termine sous l'empire de l'ancienne loi, et que d'autre part, la Commission de recours prévue aux articles 83 et 84 de la présente loi entre
+toutefois en fonction le 1er janvier 2005. L'entrée en vigueur de l'article 24, alinéa 3 sera ﬁxée ultérieurement par un arrêté du Conseil d'Etat
+(art. 93 de la loi). (RA 2004 501)
 
 414.11-00
 Art.
@@ -1112,9 +1112,14 @@ ev le 01.01.2005
 
 (RA/FAO 2004 501)
 
-historique article
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
+Actes liés
 Art.
 83
 83
@@ -1126,18 +1131,15 @@ Alinéa(s)
 3
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
 Abrogation
 Modification
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 414.11
 
@@ -1168,13 +1170,12 @@ Art. 27 lien vers article
 Comm. A : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
 
 Art. 40 lien vers article
-Comm. A :
+Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
 
 Art. 48 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
 Comm. B : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
 Comm. C : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-Comm. D :
 
 Art. 51 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
@@ -1185,8 +1186,9 @@ Comm. A : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'U
 Art. 53 lien vers article
 Comm. A : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
 
-Comm. B : Loi du 09.01.2007 sur l'Eglise évangélique réformée du Canton de Vaud ( RSV 180.11)
-Comm. C :
+Comm. B : Loi du 09.01.2007 sur l'Eglise évangélique réformée du Canton de Vaud ( RSV 180.11) et
+l'ensemble de la section 180
+Comm. C : Voir loi du 29.05.1985 sur la santé publique ( RSV 800.01) et l'ensemble de la section RSV 800
 
 Art. 55 lien vers article
 Comm. A : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
@@ -1201,16 +1203,14 @@ Art. 64 lien vers article
 Comm. A : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
 
 Art. 71 lien vers article
-Comm. A :
+Comm. A : Règlement du 25.02.2009 sur la valorisation des résultats de recherche au sein de l'Université de
+Lausanne et des Hospices cantonaux ( RSV 414.11.2)
 
 Art. 75 lien vers article
 Comm. A : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
 
 Art. 84 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 86 lien vers article
-Comm. A :
-
-Art. 93 lien vers article
-Comm. A :
+Comm. A : Règlement du 06.04.2005 d'application de la loi du 06.07.2004 sur l'Université ( RSV 414.11.1)
