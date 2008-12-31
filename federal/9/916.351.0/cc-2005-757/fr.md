@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Ordonnance du 23 novembre 2005 sur la qualité du lait (OQL)"
 short: "OQL"
 lang: "fr"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080301-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la qualité du lait
 916.351.0
 
 (OQL)
-du 23 novembre 2005 (Etat le 1er mars 2008)
+du 23 novembre 2005 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -267,9 +267,10 @@ si les règles relatives à l’administration de médicaments sont respectées.
 3 S’il existe un soupçon qu’il ne remplisse pas les conditions sanitaires ou les exi-
 
 gences relatives aux médicaments, l’animal devra être examiné par un vétérinaire.
-4 La fréquence des inspections est fixée conformément à l’ordonnance du 14 no-
+4 Le vétérinaire officiel transmet les résultats des examens vétérinaires à l’office
 
-vembre 2007 sur la coordination des inspections10.11
+vétérinaire cantonal pour saisie dans le système d’information central au sens de
+l’art. 65a de l’ordonnance du 27 juin 1995 sur les épizooties10.11
 
 9
 10
@@ -278,8 +279,9 @@ vembre 2007 sur la coordination des inspections10.11
 4
 
 RS 946.512
-RS 910.15
-Introduit par le ch. 2 de l’annexe à l’O du 14 nov. 2007 sur la coordination des inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
+RS 916.401
+Introduit par le ch. 5 de l’annexe à l’O du 15 nov. 2006, en vigueur depuis le
+1er janv. 2009 (RO 2006 5217, 2008 5587 al. 1 let. b).
 
 916.351.0
 
@@ -290,6 +292,9 @@ Qualité du lait
 ment à la norme ISO/IEC 1702012 «Critères généraux pour le fonctionnement de
 différents types d’organismes procédant à l’inspection»et à l’ordonnance du 17 juin
 1996 sur l’accréditation et la désignation13.14
+6 La fréquence des inspections est fixée conformément à l'ordonnance du 14 novem-
+
+bre 2007 sur la coordination des inspections15.16
 
 Section 5
 
@@ -315,10 +320,10 @@ Interdiction de livrer du lait, critères
 1 L’autorité d’exécution cantonale compétente décide l’interdiction de livrer le lait
 
 contre un producteur:
-a.15 à la cinquième contestation concernant le nombre de germes en l’espace de
+a.17 à la cinquième contestation concernant le nombre de germes en l’espace de
 cinq mois d’analyses; un échantillon présentant un nombre de germes de
 300 000 ou plus dans du lait de vache équivaut à deux contestations;
-b. 16 à la cinquième contestation concernant les cellules somatiques dans du lait
+b. 18 à la cinquième contestation concernant les cellules somatiques dans du lait
 de vache en l’espace de cinq mois d’analyses;
 c.
 
@@ -327,9 +332,6 @@ c.
 2 Le DFE fixe les critères et les exigences auxquels doit satisfaire le contrôle de la
 
 qualité.
-3 Les frais d’analyse et de procédure sont supportés entièrement ou en partie par les
-
-exploitations fautives.
 
 12
 
@@ -337,21 +339,29 @@ exploitations fautives.
 14
 15
 16
+17
+18
 
 Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
-fax: 052 224 54 74, courriel: verkauf@snv.ch..
+fax: 052 224 54 74, courriel: verkauf@snv.ch
 RS 946.512
 Introduit par le ch. 2 de l’annexe à l’O du 14 nov. 2007 sur la coordination des inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
-Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 565).
-Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 565).
+RS 910.15
+Anciennement al. 4. Introduit par le ch. 2 de l’annexe à l’O du 14 nov. 2007 sur la coordination des inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15; RO 2009 559).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 565).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 565).
 
 5
 
 916.351.0
-Art. 15
 
 Agriculture
+
+3 Les frais d’analyse et de procédure sont supportés entièrement ou en partie par les
+exploitations fautives.
+
+Art. 15
 
 Voies de droit
 
@@ -371,14 +381,14 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur la qualité du lait17 est abrogée.
+L’ordonnance du 7 décembre 1998 sur la qualité du lait19 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-17
+19
 
 6
 

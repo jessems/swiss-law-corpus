@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Ordinanza del 23 novembre 2005 concernente la qualità del latte (OQL)"
 short: "OQL"
 lang: "it"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080301-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la qualità del latte
 916.351.0
 
 (OQL)
-del 23 novembre 2005 (Stato 1° marzo 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 9 ottobre 19921 sulle derrate alimentari;
@@ -255,14 +255,15 @@ le prescrizioni riguardanti i medicamenti sono rispettate.
 3 Se vi è il sospetto che un animale non soddisfi le condizioni sanitarie o le esigenze
 
 riguardanti i medicamenti, esso deve essere sottoposto a una visita veterinaria.
-4 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200710
+4 Il veterinario ufficiale presenta i risultati dei controlli all’Ufficio cantonale di
 
-sul coordinamento dei controlli.11
+veterinaria ai fini della registrazione del sistema d’informazione centrale di cui
+all’articolo 65a dell’ordinanza del 27 giugno 199510 sulle epizoozie degli animali.11
 5 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
 
 do la norma europea ISO/IEC 1702012 «Criteri generali per il funzionamento dei
 vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
-17 giugno 199613 sull’accreditamento e sulla designazione. 14
+17 giugno 199613 sull’accreditamento e sulla designazione.14
 
 9
 10
@@ -275,9 +276,9 @@ vari tipi di organismi che effettuano attività di ispezione» e secondo l’ord
 4
 
 RS 946.512
-RS 910.15
-Introdotto dal n. 2 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli, in
-vigore dal 1° gen. 2008 (RS 910.15).
+RS 916.401
+Introdotto dal n. 5 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2009
+(RU 2006 5217, 2008 5587 cpv. 1 lett. b).
 Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
 (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
 fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
@@ -288,6 +289,10 @@ vigore dal 1° gen. 2008 (RS 910.15).
 916.351.0
 
 Qualità del latte
+
+6 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200715
+
+sul coordinamento dei controlli.16
 
 Sezione 5: Consulenza e formazione continua
 Art. 13
@@ -307,10 +312,10 @@ Sospensione della fornitura di latte, criteri
 1 L’autorità d’esecuzione cantonale competente dispone la sospensione della forni-
 
 tura di latte contro un produttore:
-a.15 alla quinta contestazione del numero di germi nell’arco di cinque mesi di
+a.17 alla quinta contestazione del numero di germi nell’arco di cinque mesi di
 analisi; un campione con un numero di germi di 300 000 o maggiore nel
 latte vaccino equivale a due contestazioni;
-b.16 alla quinta contestazione di cellule somatiche nel latte vaccino nell’arco di
+b.18 alla quinta contestazione di cellule somatiche nel latte vaccino nell’arco di
 cinque mesi di analisi;
 c.
 
@@ -329,6 +334,23 @@ Protezione giuridica
 In materia di protezione giuridica si applicano le disposizioni degli articoli 166 a 168
 della legge del 29 aprile 1998 sull’agricoltura.
 
+15
+16
+17
+18
+
+RS 910.15
+Originario cpv. 4. Introdotto dal n. 2 dell’all. all’O del 14 nov. 2007 sul coordinamento
+dei controlli, in vigore dal 1° gen. 2008 (RS 910.15; RU 2009 559).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 565).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 565).
+
+5
+
+916.351.0
+
+Agricoltura
+
 Sezione 7: Disposizioni finali
 Art. 16
 
@@ -336,30 +358,18 @@ Esecuzione
 
 Salvo disposizioni contrarie, l’esecuzione della presente ordinanza spetta all’Ufficio
 federale.
-
-15
-16
-
-Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 565).
-Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 565).
-
-5
-
-916.351.0
 Art. 17
-
-Agricoltura
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199817 sulla qualità del latte è abrogata.
+L’ordinanza del 7 dicembre 199819 sulla qualità del latte è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-17
+19
 
 6
 
