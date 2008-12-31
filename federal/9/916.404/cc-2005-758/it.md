@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Ordinanza del 23 novembre 2005 concernente la banca dati sul traffico di animali (Ordinanza BDTA)"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la banca dati sul traffico di animali
 916.404
 
 (Ordinanza BDTA)
-del 23 novembre 2005 (Stato 1° agosto 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15a capoverso 4 e 53 capoverso 1 della legge del 1° luglio 19661
@@ -67,10 +67,10 @@ RS 916.40
 2
 RS 910.1
 3
-Nuovo testo giusta il n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3579).
 4
-Nuovo testo giusta il n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3579).
 
 1
@@ -149,10 +149,10 @@ numero del Comune giusta l’ordinanza del 30 dicembre 19708 concernente i
 nomi dei luoghi, dei Comuni e delle stazioni;
 
 RS 916.401
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 RS 916.401
 [RU 1970 1655, 1971 212, 1991 370 allegato n. 3, 1997 2779 n. II 28, 1999 704 n. II 14.
-RU 2008 2861 Art. 38]. Vedi ora l'O del 21 mag. 2008 sui nomi geografici (RS 510.625).
+RU 2008 2861 Art. 38]. Vedi ora l’O del 21 mag. 2008 sui nomi geografici (RS 510.625).
 
 Ordinanza BDTA
 
@@ -271,7 +271,7 @@ all’esportazione di un animale:
 4. data d’esportazione,
 5. data della notifica;
 
-gbis.13al primo parto, all’importazione e all’entrata di un animale, nonché al cambiamento del tipo di utilizzazione di una madre:
+gbis.13 al primo parto, all’importazione e all’entrata di un animale, nonché al cambiamento del tipo di utilizzazione di una madre:
 1. numero dell’azienda detentrice dell’animale,
 2. numero d’identificazione della madre,
 3. tipo di utilizzazione della madre; sono considerati tipi di utilizzazione:
@@ -284,13 +284,13 @@ gbis.13al primo parto, all’importazione e all’entrata di un animale, nonché
 
 4
 
-Introdotta dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 
 Ordinanza BDTA
 
 916.404
 
-gter.14tipo di utilizzazione dell’azienda detentrice di animali;
+gter.14 tipo di utilizzazione dell’azienda detentrice di animali;
 h.
 
 numero di telefono e lingua per la corrispondenza del detentore di animali;
@@ -345,9 +345,6 @@ Rettifica di dati
 1 Il detentore di animali può richiedere in qualsiasi momento al gestore della banca
 
 dati la rettifica dei dati che ha notificato.
-2 Se occorre prendere in considerazione una rettifica dei dati per i pagamenti diretti,
-
-il detentore di animali deve richiedere tale rettifica al gestore della banca dati entro
 
 14
 15
@@ -357,13 +354,13 @@ il detentore di animali deve richiedere tale rettifica al gestore della banca da
 19
 20
 
-Introdotta dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3579).
+Introdotta dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3579).
 RS 910.13
 RS 919.117.71
 RS 910.133
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 
 5
 
@@ -371,6 +368,9 @@ Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 200
 
 Agricoltura
 
+2 Se occorre prendere in considerazione una rettifica dei dati per i pagamenti diretti,
+
+il detentore di animali deve richiedere tale rettifica al gestore della banca dati entro
 20 giorni dal ricevimento della notifica di cui all’articolo 12a capoverso 1, motivandola per scritto.
 3 Le richieste di rettifica di dati di cui all’articolo 4 capoverso 1 lettere c–e devono
 
@@ -384,7 +384,8 @@ Limitazione dell’obbligo di notifica
 l’articolo 4 capoverso 1 lettere a–g.
 2 Per animali della specie bovina, non vanno notificati i dati giusta l’articolo 4
 
-capoverso 1 lettera d all’uscita dalle aziende d’estivazione e dalle aziende con pascoli comunitari, sempre che gli animali siano trasferiti in un’azienda detentrice di
+capoverso 1 lettera d all’uscita dalle aziende d’estivazione e dalle aziende con
+pascoli comunitari, sempre che gli animali siano trasferiti in un’azienda detentrice di
 animali situata sul territorio doganale svizzero.22
 3 Per animali della specie bovina, non va notificato il tipo di utilizzazione di una
 
@@ -413,7 +414,6 @@ Servizi pubblici
 vigionamento economico del Paese nonché l’Ufficio del consumo e Swissmedic
 possono acquisire presso il gestore e utilizzare25 i dati giusta gli articoli 3 e 4 di cui
 necessitano per svolgere i loro compiti.
-
 21
 22
 23
@@ -423,12 +423,12 @@ necessitano per svolgere i loro compiti.
 6
 
 RS 916.401
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 Nuovo testo giusta il n. II 2 dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008
 (RU 2008 2275).
-Nuova espr. giusta il n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008
-3579). Di detta modifica è stato tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3579). Di detta modifica è stato tenuto conto in tutto il presente testo.
 
 Ordinanza BDTA
 
@@ -498,7 +498,7 @@ utilizzarli illimitatamente e gratuitamente.
 
 26
 
-Nuovo testo giusta il n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3579).
 
 7
@@ -556,7 +556,7 @@ singole aziende detentrici di animali, alle organizzazioni di allevamento, di pr
 
 8
 
-Nuovo testo giusta il n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3579).
 
 Ordinanza BDTA
@@ -637,7 +637,7 @@ f.
 
 classificazione della qualità delle carcasse di animali.
 
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3579).
 
 9
 
@@ -735,7 +735,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 Abrogati dal n. IV 75 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell'O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° ago. 2008 (RU 2008 3579).
 
 11
 
