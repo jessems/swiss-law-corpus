@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/29"
 title: "Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20081001-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/29/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-29-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.13
 
 (Direktzahlungsverordnung, DZV)
-vom 7. Dezember 1998 (Stand am 1. Oktober 2008)
+vom 7. Dezember 1998 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absätze 5 und 6, 73 Absätze 4 und 5, 74 Absätze 4 und 5,
@@ -66,7 +66,7 @@ Beiträge für den biologischen Landbau;
 
 d.
 
-…
+…4
 
 AS 1999 229
 1
@@ -76,6 +76,9 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
 3
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+4
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5321).
 
 1
@@ -92,7 +95,7 @@ Beiträge für besonders tierfreundliche Stallhaltungssysteme;
 
 b.
 
-Beiträge für regelmässigen Auslauf im Freien.4
+Beiträge für regelmässigen Auslauf im Freien.5
 
 2. Kapitel: Beitragsberechtigung
 Art. 2
@@ -112,9 +115,9 @@ ihren zivilrechtlichen Wohnsitz in der Schweiz haben; und
 c.
 
 über eine berufliche Grundbildung mit einem Eidgenössischen Berufsattest
-nach Artikel 37 oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom 13. Dezember 20025 (BBG) als
+nach Artikel 37 oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom 13. Dezember 20026 (BBG) als
 Landwirt/Landwirtin, als Bäuerin mit Fachausweis nach Artikel 42 BBG
-oder eine gleichwertige Ausbildung in einem landwirtschaftlichen Spezialberuf verfügen.6
+oder eine gleichwertige Ausbildung in einem landwirtschaftlichen Spezialberuf verfügen.7
 
 1bis Der beruflichen Grundbildung nach Absatz 1 Buchstabe c gleichgestellt ist eine
 andere berufliche Grundbildung mit einem Eidgenössischen Berufsattest nach Artikel 37 oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG, ergänzt
@@ -129,22 +132,22 @@ b.
 
 einer während mindestens drei Jahren ausgewiesenen praktischen Tätigkeit
 als Bewirtschafter, Bewirtschafterin, Mitbewirtschafter, Mitbewirtschafterin,
-Angestellter oder Angestellte auf einem Landwirtschaftsbetrieb.7
+Angestellter oder Angestellte auf einem Landwirtschaftsbetrieb.8
 
 1ter Bewirtschafter
 
 und Bewirtschafterinnen von Betrieben im Berggebiet, deren
 Bewirtschaftung weniger als 0.5 Standardarbeitskräfte (SAK) erfordert, sind von den
-Anforderungen nach Absatz 1 Buchstabe c ausgenommen.8
+Anforderungen nach Absatz 1 Buchstabe c ausgenommen.9
 
 1quater Der Erbe, die Erbin oder die Erbengemeinschaft ist während höchstens drei
 Jahren nach dem Tod des bisherigen Bewirtschafters oder der Bewirtschafterin von
 den Voraussetzungen nach Absatz 1 Buchstabe c ausgenommen, wenn:
-4
 5
 6
 7
 8
+9
 
 2
 
@@ -170,7 +173,7 @@ und
 b.
 
 der verstorbene Bewirtschafter oder die verstorbene Bewirtschafterin die
-Anforderungen erfüllte.9
+Anforderungen erfüllte.10
 
 2 Keine Direktzahlungen erhalten:
 
@@ -185,12 +188,12 @@ Bund, Kantone und Gemeinden;
 c.
 
 Bewirtschafter oder Bewirtschafterinnen, deren Tierbestände die Grenzen
-der Höchstbestandesverordnung vom 7. Dezember 199810 überschreiten.
+der Höchstbestandesverordnung vom 7. Dezember 199811 überschreiten.
 
 3 Beitragsberechtigt ist die natürliche Person oder die Personengesellschaft, die den
 
 Betrieb einer AG oder GmbH bewirtschaftet, sofern:
-a.11 sie bei der AG mittels Namenaktien über eine direkte Beteiligung von mindestens zwei Dritteln am Aktienkapital und an den Stimmrechten, bei der
+a.12 sie bei der AG mittels Namenaktien über eine direkte Beteiligung von mindestens zwei Dritteln am Aktienkapital und an den Stimmrechten, bei der
 GmbH über eine direkte Beteiligung von mindestens drei Vierteln am
 Stammkapital und an den Stimmrechten verfügt;
 b.
@@ -206,25 +209,23 @@ gleichen Teilen und gemeinsam getragen wird; und
 
 d.
 
-der Buchwert des Pächtervermögens und, sofern die AG oder die GmbH
-Eigentümerin ist, der Buchwert des Gewerbes oder der Gewerbe, mindestens
-zwei Drittel der Aktiven der AG oder der GmbH ausmacht.12
+der Buchwert des Pächtervermögens und, sofern die AG oder die GmbH Eigentümerin ist, der Buchwert des Gewerbes oder der Gewerbe, mindestens
+zwei Drittel der Aktiven der AG oder der GmbH ausmacht.13
 
 4 Nicht beitragsberechtigt ist die natürliche Person oder die Personengesellschaft, die
 
 den Betrieb einer AG oder GmbH bewirtschaftet, sofern die AG oder GmbH diesen
 Betrieb:
 
-9
 10
 11
 12
+13
 
 a.
 
 von einer nicht beitragsberechtigten Person oder von einer Person, deren
-Beiträge nach Artikel 19, 22 oder 23 gekürzt oder verweigert würden,
-gepachtet hat, die oder deren Vertreter:
+Beiträge nach Artikel 19, 22 oder 23 gekürzt oder verweigert würden, gepachtet hat, die oder deren Vertreter:
 1. in der AG oder GmbH in leitender Funktion tätig ist, oder
 2. mehr als 50 Prozent des Gesamtkapitals in der AG oder GmbH trägt;
 
@@ -252,14 +253,14 @@ Landwirtschaft
 2.
 
 in leitender Funktion tätig ist, oder
-über eine Beteiligung von mehr als 30 Prozent am Aktien-, Stammoder Grundkapital oder an den Stimmrechten verfügt.13
+über eine Beteiligung von mehr als 30 Prozent am Aktien-, Stammoder Grundkapital oder an den Stimmrechten verfügt.14
 
 5 Nicht beitragsberechtigt ist die natürliche Person oder die Personengesellschaft, die
 
 den Betrieb von einer juristischen Person gepachtet hat, und:
 1. in leitender Funktion für die juristische Person tätig ist, oder
 2. über eine Beteiligung von mehr als 30 Prozent am Aktien-, Stammoder Grundkapital oder an den Stimmrechten der juristischen Person
-verfügt.14
+verfügt.15
 Art. 3
 
 Hirtenbetrieb
@@ -274,13 +275,12 @@ Zu Direktzahlungen berechtigende Flächen
 1 Zu Direktzahlungen berechtigt die landwirtschaftliche Nutzfläche mit Ausnahme
 
 der Flächen, die mit Baumschulen, Forstpflanzen, Zierpflanzen, Gewächshäusern
-mit festem Fundament und Hanf belegt sind.15
-1bis Für Flächen mit Hanf werden die Direktzahlungen ausgerichtet, wenn der
-Bewirtschafter oder die Bewirtschafterin nachweist, dass:
+mit festem Fundament und Hanf belegt sind.16
+1bis Für Flächen mit Hanf werden die Direktzahlungen ausgerichtet, wenn der Bewirtschafter oder die Bewirtschafterin nachweist, dass:
 
 a.
 
-er oder sie Saatgut verwendet von Sorten nach Anhang 4 der SortenkatalogVerordnung vom 7. Dezember 199816 oder nach dem gemeinsamen Sortenkatalog der Europäischen Gemeinschaft17;
+er oder sie Saatgut verwendet von Sorten nach Anhang 4 der SortenkatalogVerordnung vom 7. Dezember 199817 oder nach dem gemeinsamen Sortenkatalog der Europäischen Gemeinschaft18;
 
 b.
 
@@ -288,19 +288,19 @@ er oder sie nur zertifiziertes Saatgut verwendet; und
 
 c.
 
-der Hanf nicht einem vorschriftswidrigen oder unerlaubten Verwendungszweck zugeführt wird.18
+der Hanf nicht einem vorschriftswidrigen oder unerlaubten Verwendungszweck zugeführt wird.19
 
 2 Für angestammte Flächen in der ausländischen Wirtschaftszone werden nur Flä-
 
 chenbeiträge, Beiträge für den biologischen Landbau und Beiträge für die extensive
 Produktion von Getreide und Raps ausgerichtet. Die Beitragssätze betragen 75 Prozent der Ansätze für das Inland.
 
-13
 14
 15
 16
 17
 18
+19
 
 4
 
@@ -332,9 +332,9 @@ richtet.
 in den Jahren ohne Nutzung die Ökobeiträge sowie zwei Drittel der Flächenbeiträge
 ausgerichtet. Für Flächen nach Artikel 45 Absatz 3bis, auf denen ein Altgrasstreifen
 von maximal 10 Prozent der Fläche stehen gelassen wird, werden die Direktzahlungen nicht gekürzt. Diese Bestimmungen gelten nicht für Flächen, die nach Artikel 16
-der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199819 (LBV) von
-der landwirtschaftlichen Nutzfläche (LN) ausgeschlossen sind.20
-Art. 4a21
+der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199820 (LBV) von
+der landwirtschaftlichen Nutzfläche (LN) ausgeschlossen sind.21
+Art. 4a22
 
 Berücksichtigung ausländischer Direktzahlungen
 
@@ -366,9 +366,9 @@ Stickstoff ausgebracht wird.
 
 bedarf und dem betrieblichen Bewirtschaftungspotential.
 
-19
 20
 21
+22
 
 SR 910.91
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Fassung gemäss Ziff. I
@@ -390,11 +390,9 @@ Angemessener Anteil an ökologischen Ausgleichsflächen
 
 zialkulturen belegten landwirtschaftlichen Nutzfläche und 7 Prozent der übrigen
 landwirtschaftlichen Nutzfläche des Betriebs betragen.
-2 Anrechenbar
+2 Anrechenbar sind die ökologischen Ausgleichsflächen nach Ziffer 3.1 des An-
 
-sind die ökologischen Ausgleichsflächen nach Ziffer 3.1 des
-
-Anhangs, die:
+hangs, die:
 a.
 
 sich auf der Betriebsfläche sowie in einer maximalen Fahrdistanz von 15 km
@@ -402,12 +400,12 @@ zum Betriebszentrum oder zu einer Produktionsstätte befinden; und
 
 b.
 
-im Eigentum oder auf dem Pachtland des Bewirtschafters oder der Bewirtschafterin sind.22
+im Eigentum oder auf dem Pachtland des Bewirtschafters oder der Bewirtschafterin sind.23
 
 3 Bäume nach Artikel 54 und den Ziffern 3.1.2.3 und 3.1.2.4 des Anhangs werden
 
 mit einer Are angerechnet, jedoch höchstens 100 Bäume pro Hektare bestockte
-Fläche.23
+Fläche.24
 4 Der ökologische Ausgleich nach Absatz 1 darf höchstens zur Hälfte durch die
 
 Anrechnung von Bäumen nach Absatz 3 erbracht werden.
@@ -415,19 +413,15 @@ Anrechnung von Bäumen nach Absatz 3 erbracht werden.
 
 a.
 
-entlang von Hecken, Feldgehölzen, Waldrändern und Ufergehölzen ein
-extensiver Grün- oder Streueflächenstreifen von mindestens 3 Metern Breite.
-Auf dem Streifen dürfen weder Dünger noch Pflanzenschutzmittel ausgebracht werden. Einzelstockbehandlungen von Problempflanzen sind zulässig, sofern sie nicht mit einem angemessenen Aufwand mechanisch
-bekämpft werden können.
+entlang von Hecken, Feldgehölzen, Waldrändern und Ufergehölzen ein extensiver Grün- oder Streueflächenstreifen von mindestens 3 Metern Breite.
+Auf dem Streifen dürfen weder Dünger noch Pflanzenschutzmittel ausgebracht werden. Einzelstockbehandlungen von Problempflanzen sind zulässig, sofern sie nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.
 
 b.
 
 entlang von Oberflächengewässern ein Grün- oder Streueflächenstreifen
 oder ein Ufergehölz von mindestens 6 Metern Breite; auf den ersten
 3 Metern dürfen weder Dünger noch Pflanzenschutzmittel ausgebracht werden. Ab dem dritten Meter dürfen keine Pflanzenschutzmittel ausgebracht
-werden. Einzelstockbehandlungen von Problempflanzen sind zulässig,
-sofern sie nicht mit einem angemessenen Aufwand mechanisch bekämpft
-werden können.24
+werden. Einzelstockbehandlungen von Problempflanzen sind zulässig, sofern sie nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.25
 
 Art. 8
 
@@ -437,9 +431,9 @@ Geregelte Fruchtfolge
 
 beugt wird.
 
-22
 23
 24
+25
 
 6
 
@@ -457,14 +451,14 @@ Direktzahlungsverordnung
 2 Die Kulturanteile und die Fruchtfolgen sind so anzulegen, dass Erosion, Boden-
 
 verdichtung und Bodenschwund sowie Versickerung und Abschwemmung von
-Düngern und von Pflanzenschutzmittel25 möglichst vermieden werden.
+Düngern und von Pflanzenschutzmittel26 möglichst vermieden werden.
 Art. 9
 
 Geeigneter Bodenschutz
 
-1 Zum geeigneten Bodenschutz gehören insbesondere das Vermeiden von Erosion
+1 Zum geeigneten Bodenschutz gehört insbesondere das Vermeiden von Erosion und
 
-und von chemischen Bodenbelastungen.
+von chemischen Bodenbelastungen.
 2 Der
 
 Bodenschutz wird gefördert durch eine optimale Bodenbedeckung, durch
@@ -483,23 +477,23 @@ Empfehlungen von Prognose- und Warndiensten berücksichtigt werden. Bei der
 Auswahl der Pflanzenschutzmittel sind Entscheidungshilfen, welche auf Risikoprofilen beruhen, zu berücksichtigen.
 3 Die
 
-vorgeschriebenen Pflanzenschutzmethoden und die verbotenen Pflanzenschutzmittel sind in Ziffer 6 des Anhangs festgelegt.26
+vorgeschriebenen Pflanzenschutzmethoden und die verbotenen Pflanzenschutzmittel sind in Ziffer 6 des Anhangs festgelegt.27
 
 4 Pflanzenschutzmittel, die nach der Pflanzenschutzmittelverordnung vom 18. Mai
 
-200527 in Verkehr gebracht worden sind, dürfen verwendet werden. Vorbehalten
+200528 in Verkehr gebracht worden sind, dürfen verwendet werden. Vorbehalten
 bleibt die Einschränkung der Verwendung von wenig spezifischen beziehungsweise
-in Bezug auf Nützlinge und andere Nutzorganismen wenig selektiven Pflanzenschutzmitteln.28
+in Bezug auf Nützlinge und andere Nutzorganismen wenig selektiven Pflanzenschutzmitteln.29
 5 Das
 
 Bundesamt für Landwirtschaft (Bundesamt) kann die Liste der Pflanzenschutzmittel für den Acker- und Futterbau nach Ziffer 6.5 des Anhangs, die einer
-Sonderbewilligung bedürfen, ändern.29
+Sonderbewilligung bedürfen, ändern.30
 
-25
 26
 27
 28
 29
+30
 
 Ausdruck gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117). Die Anpassung wurde im ganzen Text vorgenommen.
@@ -517,7 +511,7 @@ Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaft
 
-Art. 1130
+Art. 1131
 
 Ökologischer Leistungsnachweis im biologischen Landbau
 
@@ -525,7 +519,7 @@ Der ökologische Leistungsnachweis ist im biologischen Landbau erbracht, wenn:
 a.
 
 die Vorschriften der Artikel 3, 6–16, 38 und 39 der Bio-Verordnung vom
-22. September 199731 eingehalten sind;
+22. September 199732 eingehalten sind;
 
 b.
 
@@ -533,8 +527,7 @@ die Anforderungen an den ökologischen Ausgleich nach Artikel 7 und Ziffer 3 des
 
 c.
 
-die Anforderungen an die ausgeglichene Düngerbilanz nach Ziffer 2 des
-Anhangs erfüllt werden.
+die Anforderungen an die ausgeglichene Düngerbilanz nach Ziffer 2 des Anhangs erfüllt werden.
 
 Art. 12
 
@@ -563,7 +556,7 @@ Technische Regeln
 1 Die technischen Regeln des ökologischen Leistungsnachweises sind im Anhang
 
 aufgeführt.
-2 …32
+2 …33
 
 Art. 15
 
@@ -572,12 +565,12 @@ Ausnahmen
 1 Nebenkulturen auf Flächen von insgesamt weniger als 20 Aren dürfen anders als
 
 nach den Regeln des ökologischen Leistungsnachweises bewirtschaftet werden.
-2–4 …33
+2–4 …34
 
-30
 31
 32
 33
+34
 
 8
 
@@ -594,33 +587,36 @@ Direktzahlungsverordnung
 910.13
 
 2. Abschnitt: Nachweis
-Art. 1634
+Art. 1635
 1 Bewirtschafter oder Bewirtschafterinnen, welche Direktzahlungen beantragen,
 müssen der kantonalen Behörde den Nachweis erbringen, dass sie den gesamten
 Betrieb nach den Anforderungen des ökologischen Leistungsnachweises bewirtschaften.
-2 Die Bestätigung einer nach der europäischen Norm ISO/IEC 1702035 «Allgemeine
-Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durch
-
-führen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199636 akkreditierten Inspektionsstelle mit dem entsprechenden akkreditierten
-Geltungsbereich gilt als Nachweis.
+2 Die Bestätigung einer nach der europäischen Norm ISO/IEC 1702036 «Allgemeine
+Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+199637 akkreditierten Inspektionsstelle mit dem entsprechenden akkreditierten Geltungsbereich gilt als Nachweis.
 
 4. Kapitel:
 Grenzwerte für die Direktzahlungen sowie deren Begrenzung und
 Abstufung
-Art. 1737
+Art. 1738
 Art. 18
 
 Erforderlicher Mindest-Arbeitsbedarf
 
 1 Direktzahlungen werden nur ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf
 
-für mindestens 0,25 SAK nach Artikel 3 Absatz 2 LBV38 besteht.39
-2 Für die Berechnung der Standard-Arbeitskräfte nach Artikel 3 der LBV40 werden
+für mindestens 0,25 SAK nach Artikel 3 Absatz 2 LBV39 besteht.40
+2 Für die Berechnung der Standard-Arbeitskräfte nach Artikel 3 der LBV41 werden
 
 berücksichtigt:
+a.
 
-34
+die nach Artikel 4 zu Direktzahlungen berechtigenden Flächen;
+
+b.42 die Raufutter verzehrenden Nutztiere nach den Artikeln 28, 29 und 29a sowie die übrigen Nutztiere, die auf dem Betrieb während der zwölf Monate
+vor dem Stichtag im Durchschnitt gehalten wurden;
+c.
+
 35
 36
 37
@@ -628,20 +624,10 @@ berücksichtigt:
 39
 40
 41
+42
+43
 
-a.
-
-die nach Artikel 4 zu Direktzahlungen berechtigenden Flächen;
-
-b.
-
-die Raufutter verzehrenden Nutztiere nach den Artikeln 28 und 29 sowie die
-übrigen Nutztiere, die auf dem Betrieb während der zwölf Monate vor dem
-Stichtag im Durchschnitt gehalten wurden;
-
-c.
-
-die Flächen und Bäume, die nach den Artikeln 35, 54 und 57 zu Direktzahlungen berechtigen.41
+die Flächen und Bäume, die nach den Artikeln 35, 54 und 57 zu Direktzahlungen berechtigen.43
 
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
@@ -653,6 +639,8 @@ SR 910.91
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
 SR 910.91
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
 
 9
@@ -670,7 +658,7 @@ Altersgrenze
 dem 1. Januar des Beitragsjahres das 65. Altersjahr erreicht haben.
 2 Wird ein Betrieb von einer Personengesellschaft bewirtschaftet, so ist das Alter des
 
-jüngsten Bewirtschafters oder der jüngsten Bewirtschafterin massgebend.42
+jüngsten Bewirtschafters oder der jüngsten Bewirtschafterin massgebend.44
 3 Absatz 2 gilt nur, wenn die Gesellschafter oder Gesellschafterinnen:
 
 a.
@@ -680,14 +668,14 @@ wahrnehmen; und
 
 b.
 
-nicht mehr als 75 Prozent ausserhalb des Betriebes arbeiten.43
+nicht mehr als 75 Prozent ausserhalb des Betriebes arbeiten.45
 
 4 Für
 
 Erbengemeinschaften kommt während drei Jahren nach ihrer Entstehung
-Absatz 3 nicht zur Anwendung.44
+Absatz 3 nicht zur Anwendung.46
 
-Art. 2045
+Art. 2047
 
 Abstufung der Beiträge nach Fläche oder Tierzahl
 
@@ -702,28 +690,32 @@ berechtigende Fläche
 Zu Direktzahlungen
 berechtigender Tierbestand
 
-Kürzung des
-Beitragssatzes
-
 1
 2
 3
 4
+5
 
-bis 30 ha
-über 30 bis 60 ha
-über 60 bis 90 ha
-über 90 ha
+bis 40 ha
+über 40−70 ha
+über 70−100 ha
+über 100−130 ha
+über 130 ha
 
-bis 45 GVE
-über 45 bis 90 GVE
-über 90 bis 135 GVE
-über 135 GVE
+bis 55 GVE
+über 55−100 GVE
+über 100−145 GVE
+über 145−190 GVE
+über 190 GVE
+
+Kürzung des
+Beitragssatzes
 
 0%
 25 %
 50 %
-100 %
+75 %
+100 %48
 
 2 Als Beitragsarten gelten die Flächenbeiträge, die Beiträge für die Haltung Rau-
 
@@ -733,10 +725,11 @@ Produktion von Getreide und Raps, die Beiträge für den biologischen Landbau, d
 Beiträge für besonders tierfreundliche Stallhaltungssysteme sowie die Beiträge für
 den regelmässigen Auslauf im Freien.
 
-42
-43
 44
 45
+46
+47
+48
 
 10
 
@@ -748,19 +741,21 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 
 Direktzahlungsverordnung
 
-Art. 2146
+Art. 2149
 
 910.13
 
-Begrenzung der Direktzahlungen pro Standard-Arbeitskraft
+Begrenzung der Direktzahlungen pro Standardarbeitskraft
 
-1 Pro Standardarbeitskraft werden maximal 65 000 Franken ausgerichtet.47
-2 Die Standard-Arbeitskräfte werden nach Artikel 18 Absatz 2 berechnet.
+1 Pro Standardarbeitskraft werden maximal 70 000 Franken ausgerichtet.
+2 Die Standardarbeitskräfte werden nach Artikel 18 Absatz 2 berechnet.
 
-Art. 2248
+Art. 2250
 
 Begrenzung der Direktzahlungen auf Grund des massgeblichen
 Einkommens
@@ -768,8 +763,8 @@ Einkommens
 1 Die Summe der Direktzahlungen wird ab einem massgebenden Einkommen von
 
 80 000 Franken gekürzt. Massgebend ist das steuerbare Einkommen nach dem
-Bundesgesetz vom 14. Dezember 199049 über die direkte Bundessteuer, vermindert
-um 40 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.50
+Bundesgesetz vom 14. Dezember 199051 über die direkte Bundessteuer, vermindert
+um 50 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.52
 2 Die Kürzung beträgt einen Zehntel der Differenz zwischen dem massgeblichen
 
 Einkommen des Bewirtschafters oder der Bewirtschafterin und dem Betrag von
@@ -779,7 +774,7 @@ Einkommen des Bewirtschafters oder der Bewirtschafterin und dem Betrag von
 
 Berechnung der Einkommensgrenze das massgebende Einkommen der einzelnen
 Bewirtschafter oder Bewirtschafterinnen zu addieren und anschliessend durch deren
-Anzahl zu dividieren.51
+Anzahl zu dividieren.53
 4bis Absatz 4 gilt nur, wenn die Gesellschafter oder Gesellschafterinnen:
 
 a.
@@ -789,12 +784,12 @@ wahrnehmen; und
 
 b.
 
-nicht mehr als 75 Prozent ausserhalb des Betriebes arbeiten.52
+nicht mehr als 75 Prozent ausserhalb des Betriebes arbeiten.54
 
 4ter Für
 
 Erbengemeinschaften kommt während drei Jahren nach ihrer Entstehung
-Absatz 4bis nicht zur Anwendung.53
+Absatz 4bis nicht zur Anwendung.55
 
 5 Als massgebliches Einkommen des Bewirtschafters oder der Bewirtschafterin im
 
@@ -802,22 +797,20 @@ Sinne von Artikel 2 Absatz 3 gelten das massgebliche Einkommen nach Absatz 1
 und der im Verhältnis seiner oder ihrer Beteiligung berechnete Reingewinn der
 Kapitalgesellschaft abzüglich seiner oder ihrer Dividende.
 
-46
-47
-48
 49
 50
 51
 52
 53
+54
+55
 
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
 SR 642.11
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -836,24 +829,19 @@ Art. 23
 Begrenzung der Direktzahlungen auf Grund des massgeblichen
 Vermögens
 
-1 Das massgebende Vermögen ist das steuerbare Vermögen, vermindert um 240 000
+1 Das massgebende Vermögen ist das steuerbare Vermögen, vermindert um 270 000
 
-Franken pro Standardarbeitskraft und um 300 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.54
+Franken pro Standardarbeitskraft und um 340 000 Franken für verheiratete Bewirtschafter oder Bewirtschafterinnen.56
 2 Die Summe der Direktzahlungen wird ab einem massgeblichen Vermögen von
 
 800 000 Franken bis zu einem massgeblichen Vermögen von 1 Million Franken
 gekürzt. Die Kürzung beträgt einen Zehntel der Differenz zwischen dem massgeblichen Vermögen des Bewirtschafters oder der Bewirtschafterin und dem Betrag von
 800 000 Franken.
-3 Übersteigt
-
-das massgebliche Vermögen 1 Million Franken, so werden keine
-Direktzahlungen ausgerichtet.
-
+3 Übersteigt das massgebliche Vermögen 1 Million Franken, so werden keine Direktzahlungen ausgerichtet.
 4 Wird ein Betrieb durch eine Personengesellschaft bewirtschaftet, so ist für die
 
-Berechnung der Vermögensgrenze das massgebende Vermögen der einzelnen
-Bewirtschafter oder Bewirtschafterinnen zu addieren und anschliessend durch deren
-Anzahl zu dividieren.55
+Berechnung der Vermögensgrenze das massgebende Vermögen der einzelnen Bewirtschafter oder Bewirtschafterinnen zu addieren und anschliessend durch deren
+Anzahl zu dividieren.57
 4bis Absatz 4 gilt nur, wenn die Gesellschafter oder Gesellschafterinnen:
 
 a.
@@ -863,18 +851,16 @@ wahrnehmen; und
 
 b.
 
-nicht mehr als 75 Prozent ausserhalb des Betriebes arbeiten.56
+nicht mehr als 75 Prozent ausserhalb des Betriebes arbeiten.58
 
-4ter Für
+4ter Für Erbengemeinschaften kommt während drei Jahren nach ihrer Entstehung
 
-Erbengemeinschaften kommt während drei Jahren nach ihrer Entstehung
-Absatz 4bis nicht zur Anwendung.57
-
+Absatz 4bis nicht zur Anwendung.59
 5 Als massgebliches Vermögen des Bewirtschafters oder der Bewirtschafterin im
 
 Sinne von Artikel 2 Absatz 3 gelten das massgebliche Vermögen nach Absatz 1 und
-das im Verhältnis seiner oder ihrer Beteiligung berechnete Eigenkapital der Kapitalgesellschaft vermindert um das Grund- beziehungsweise Stammkapital.58
-Art. 2459
+das im Verhältnis seiner oder ihrer Beteiligung berechnete Eigenkapital der Kapitalgesellschaft vermindert um das Grund- beziehungsweise Stammkapital.60
+Art. 2461
 
 Veranlagung
 
@@ -882,17 +868,17 @@ Massgebend sind die Werte der letzten zwei Steuerjahre, die bis zum Ende des Bei
 zurück, ist auf die provisorische Veranlagung abzustellen. Ist diese rechtskräftig
 geworden, wird der Direktzahlungsbetrag überprüft. Für den Abzug für verheiratete
 Bewirtschafterinnen oder Bewirtschafter ist der Zivilstand der betreffenden Steuerjahre massgebend.
-54
-55
 56
 57
 58
 59
+60
+61
 
 12
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -919,14 +905,14 @@ betriebe berechnet. Flächen und Tiere werden gleichmässig auf die Mitgliedsbet
 oder Bewirtschafterin die Altersgrenze erreicht hat.
 3 Die Beiträge für den Mitgliedsbetrieb werden gekürzt oder gestrichen, wenn:
 
-a.60 das massgebliche Einkommen des Bewirtschafters oder der Bewirtschafterin
+a.62 das massgebliche Einkommen des Bewirtschafters oder der Bewirtschafterin
 die Einkommensgrenze übersteigt; oder
 b.
 
 das massgebliche Vermögen des Bewirtschafters oder der Bewirtschafterin
 die Vermögensgrenze übersteigt.
 
-Art. 2661
+Art. 2663
 
 Betriebseigene Arbeitskräfte
 
@@ -936,15 +922,15 @@ Eidgenössischen Forschungsanstalt für Agrarwirtschaft und Landtechnik Tänikon
 
 2. Titel: Allgemeine Direktzahlungen
 1. Kapitel: Flächenbeitrag
-Art. 2762
+Art. 2764
 
 Flächenbeiträge
 
-1 Der Flächenbeitrag beträgt pro Hektare und Jahr 1080 Franken.63
+1 Der Flächenbeitrag beträgt pro Hektare und Jahr 1040 Franken.
 2 Für
 
 das offene Ackerland und die Dauerkulturen wird ein Zusatzbeitrag von
-450 Franken pro Hektare und Jahr ausgerichtet.
+620 Franken pro Hektare und Jahr ausgerichtet.
 
 2. Kapitel: Beiträge für die Haltung Raufutter verzehrender Nutztiere
 Art. 28
@@ -956,17 +942,19 @@ Beitragsberechtigung
 ist, wer mindestens eine Raufuttergrossvieheinheit (RGVE)
 Raufutter verzehrende Nutztiere auf seinem Betrieb hält.
 
-60
-61
+2 …65
+
 62
 63
+64
+65
 
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4827).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 3777).
 
 13
 
@@ -974,67 +962,103 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaft
 
-2 Beiträge werden für Raufutter verzehrende Nutztiere ausgerichtet, die während der
+Art. 2966
 
-Winterfütterung auf dem Betrieb gehalten werden.
-Art. 2964
+Massgebender Tierbestand und Beitragsanspruch bei Tieren
+der Rindergattung und Wasserbüffeln
 
-Beitragsanspruch und massgebender Tierbestand
+1 Die Nutztierhalter und Nutztierhalterinnen haben Anspruch auf Beiträge für Tiere
 
-1 Der Nutztierhalter hat Anspruch auf Beiträge für die Raufutter verzehrenden Nutz-
-
-tiere (RGVE), die er bei der Ermittlung des Nutztierbestandes am Stichtag seit
-mindestens dem 1. Januar des Beitragsjahres ununterbrochen auf seinem Betrieb
-gehalten hat. Die Anforderung an die Haltedauer gilt nicht für:
+der Rindergattung und Wasserbüffel, die:
 a.
 
-zugekaufte Kälber und Jungtiere, die auf dem Betrieb geboren sind;
+zwischen dem 1. Mai des Vorjahres und dem 30. April des Beitragsjahres
+(Referenzzeit) auf dem Betrieb gehalten wurden;
 
 b.
 
-Tiere, die nachweislich als Ersatz für solche, die zwischen dem 1. Januar und
-dem Stichtag verkauft oder notgeschlachtet wurden, eingestallt worden sind.
-
-2 Der massgebende RGVE-Bestand eines Betriebes wird wie folgt festgesetzt:
-
-a.
-
-Ist der gesamte RGVE-Bestand vom 1. Januar grösser als der RGVEBestand ohne die bis zu vier Monate alten Aufzuchtkälber und Kälber zur
-Grossviehmast am Stichtag, so ist für jede Tierkategorie der RGVE-Bestand
-vom Stichtag massgebend.
-
-b.
-
-Ist der gesamte RGVE-Bestand vom 1. Januar kleiner oder gleich hoch wie
-der RGVE-Bestand ohne die bis zu vier Monate alten Aufzuchtkälber und
-Kälber zur Grossviehmast am Stichtag, so ist bei den Kälbern von Mutterund Ammenkühen sowie bei den Mastkälbern der RGVE-Bestand vom
-Stichtag massgebend. Bei den anderen Tierkategorien ist der RGVE-Bestand
-vom 1. Januar massgebend. Bei den bis zu vier Monate alten Aufzuchtkälbern und Kälbern zur Grossviehmast wird der RGVE-Bestand vom Stichtag
-zum RGVE-Bestand vom 1. Januar addiert.
+innerhalb der Referenzzeit vom Betrieb auf anerkannte Sömmerungs-, Gemeinschaftsweide- und Hirtenbetriebe zur Sömmerung im Inland verstellt
+wurden;
 
 c.
 
-Tiere, die am Stichtag auf den Betrieb kommen, werden nicht berücksichtigt.
+vom Betrieb innerhalb der Referenzzeit auf Sömmerungsbetriebe in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom 18. März
+200567 zur Sömmerung verstellt wurden, sofern:
+1. die Tiere nach der Sömmerung wieder auf den Betrieb zurückgekommen sind, und
+2. der Betrieb mindestens seit dem 1. Januar 1999 jedes Jahr Tiere auf einen Sömmerungsbetrieb verstellt, der die Voraussetzungen nach Absatz
+5 erfüllt.
 
-3 Mastkälber werden für die Berechnung der Beiträge für die Haltung Raufutter
+2 Für
 
-verzehrender Nutztiere und für die Tierhaltung unter erschwerenden Produktionsbedingungen nur berücksichtigt, wenn auf dem Betrieb Kühe gehalten werden. Für
-eine nach Absatz 2 anrechenbare gemolkene Kuh werden höchstens vier Mastkälber
-angerechnet.
-Art. 30
+die Berechnung des massgebenden Tierbestandes nach Absatz 1 wird die
+Anzahl Tiertage pro Tierkategorie durch die Anzahl Tage der Referenzzeit dividiert
+und mit dem GVE-Faktor der jeweiligen Tierkategorie multipliziert. Die Sömmerung wird höchstens mit 180 Tagen angerechnet.
+
+3 Die Tierbestände nach Absatz 1 Buchstaben a, b und c werden separat berechnet
+
+und ausgewiesen.
+4 Der für den Beitragsanspruch massgebende Tierbestand wird anhand der Daten der
+
+Tierverkehr-Datenbank berechnet. Es werden nur Tiertage berücksichtigt, an denen
+während der Referenzzeit und während der Sömmerung eine eindeutige Standortzuordnung der Tiere möglich ist. Tiere ohne gültige Geburtsmeldung werden nicht
+berücksichtigt.
+5 Die Kantone führen ein Verzeichnis mit den während der Sömmerungszeit bewirt-
+
+schafteten Betrieben in der ausländischen Grenzzone, auf denen mindestens seit dem
+1. Januar 1999 jedes Jahr Tiere der Rindergattung von Betrieben in der Schweiz
+gesömmert wurden.
+Art. 29a68
+
+Massgebender Tierbestand und Beitragsanspruch bei Tieren
+der Pferdegattung, Schafen, Ziegen, Bisons, Hirschen, Lamas und
+Alpakas
+
+1 Die Nutztierhalter und Nutztierhalterinnen haben Anspruch auf Beiträge für Tiere
+der Pferdegattung, Schafe, Ziegen, Bisons, Hirsche, Lamas und Alpakas, die wäh66
+67
+68
+
+14
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+SR 631.0
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+910.13
+
+Direktzahlungsverordnung
+
+rend der Winterfütterung ununterbrochen auf dem Betrieb gehalten wurden. Der
+Beitragsanspruch besteht auch für Tiere, die auf dem Betrieb geboren sind, oder die
+nachweislich als Ersatz für Tiere, die während der Winterfütterungszeit verkauft
+oder notgeschlachtet wurden, eingestallt worden sind.
+2 Für die Festsetzung des massgebenden Bestandes gilt:
+
+a.
+
+Ist der gesamte Bestand am 1. Januar gleich hoch oder höher als am Stichtag, so ist für jede Tierkategorie der Bestand am Stichtag nach Artikel 67
+Absatz 2 in GVE massgebend.
+
+b.
+
+Ist der gesamte Bestand am 1. Januar tiefer als am Stichtag, so ist für jede
+Tierkategorie der Bestand am 1. Januar in GVE massgebend.
+
+3 Tiere, die am Stichtag auf den Betrieb kommen, werden bei der Berechnung nach
+
+Absatz 2 nicht berücksichtigt.
+Art. 3069
 
 Beitragsbegrenzung
 
 1 Die Beiträge werden höchstens für folgenden Tierbesatz pro Hektare Grünfläche
 
 gewährt:
+a.
 
-64
-65
-
-14
-
-a.65 in der Talzone
+in der Talzone
 
 2,0 RGVE
 
@@ -1049,15 +1073,6 @@ c.
 in der Bergzone I
 
 1,4 RGVE
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-910.13
-
-Direktzahlungsverordnung
 
 d.
 
@@ -1077,13 +1092,18 @@ in der Bergzone IV
 
 0,8 RGVE
 
-g.
+2 Für Flächen mit Mais und Futterrüben erhöht sich der Tierbestand, bis zu dem
 
-…66
+Beiträge ausgerichtet werden, pro Hektare um die Hälfte des Tierbesatzes je Zone
+nach Absatz 1.
+3 Werden Tiere im Inland gesömmert, so erhöht sich der Tierbestand, bis zu dem
+Beiträge ausgerichtet werden, um den Sömmerungszuschlag.
+4 Bei Tieren der Rindergattung und Wasserbüffeln wird der Sömmerungszuschlag
 
-2 Werden Tiere gesömmert, so erhöht sich der Tierbestand, bis zu dem Beiträge aus-
+nach Artikel 29 Absatz 1 Buchstabe b und Artikel 29 Absatz 2 berechnet.
+5 Bei Tieren der Pferdegattung, Schafen, Ziegen, Lamas und Alpakas beträgt der
 
-gerichtet werden, um den Sömmerungszuschlag. Der Sömmerungszuschlag in Prozent des gesömmerten Tierbestandes in RGVE beträgt:
+Sömmerungszuschlag, in Prozent des gesömmerten Tierbestandes in GVE:
 a.
 
 bei 60–90 Tagen Sömmerung
@@ -1102,86 +1122,69 @@ bei über 120 Tagen Sömmerung
 
 35 Prozent
 
-3 Betriebszweiggemeinschaften zur Umgehung der Beitragsbegrenzung werden nicht
+6 Betriebszweiggemeinschaften zur Umgehung der Beitragsbegrenzung werden nicht
 
-berücksichtigt.67
-Art. 31
-
-Abzug für vermarktete Milch
-
-1 Die Anzahl RGVE nach den Artikeln 29 und 30 vermindert sich bei Betrieben mit
-
-Milchproduktion um eine RGVE pro 4400 kg vermarktete Milch.68
-2 Massgebend für die Milchmenge ist das abgelaufene Milchjahr. Wurde die Milch-
-
-produktion zwischen dem 1. Januar und dem Stichtag des Beitragsjahres eingestellt,
-so gilt ein Drittel der im abgelaufenen Milchjahr vermarkteten Milch als massgebende Milchmenge. Der Abzug für vermarktete Milch unterbleibt, wenn die
-Milchproduktion vor dem 1. Januar des Beitragsjahres eingestellt wurde. Erfolgt vor
-dem Stichtag eine Neu- oder Wiederaufnahme der Milchproduktion, so wird anteilsmässig auf das Milchkontingent des laufenden Milchjahres abgestellt.69
-3 Betriebszweiggemeinschaften
-
-zur Umgehung dieses Abzuges werden nicht
-
-berücksichtigt.70
-Art. 32
-
-Beiträge
-
-1 Die Beiträge betragen pro RGVE und Jahr:
-
-a.71 für Tiere der Rinder- und Pferdegattung, Bisons, Milchziegen und Milchschafe
-
-66
-67
-68
+berücksichtigt.
 69
-70
-71
 
-860 Franken
-
-Aufgehoben durch Ziff. I der V vom 21. Sept. 2001 (AS 2001 3539).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2002
-(AS 2002 1139).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
 
 15
 
 910.13
 
+Landwirtschaft
+
+Art. 31
+
+Abzug für vermarktete Milch
+
+1 Die Anzahl RGVE nach den Artikeln 29, 29a und 30 vermindert sich bei Betrieben
+
+mit Milchproduktion um eine RGVE pro 4400 kg vermarktete Milch.70
+2 Massgebend ist die vom Betrieb vom 1. Mai des Vorjahres bis zum 30. April des
+
+Beitragsjahres vermarktete Milch.71
+3 Betriebszweiggemeinschaften
+
+zur Umgehung dieses Abzuges werden nicht be-
+
+rücksichtigt.72
+Art. 32
+
+Beiträge
+
+1 Die Beiträge betragen je RGVE und Jahr:
+
+a.
 b.
 c.
 
-Landwirtschaft
+für Tiere der Rindergattung und Wasserbüffel, Bisons,
+Tiere der Pferdegattung, Milchziegen und Milchschafe
+
+690 Franken
 
 für die übrigen Ziegen und Schafe sowie Hirsche, Lamas
 und Alpakas
 
-400 Franken
+520 Franken
 
 für RGVE, um die der Tierbestand gemäss Artikel 31
-Absatz 1 vermindert wird.
+Absatz 1 vermindert wird
 
-200 Franken.72
+450 Franken73
 
 2 Für die Berechnung des Beitrags werden zuerst die RGVE nach Absatz 1 Buch-
 
 stabe a berücksichtigt.
-3 Galtkühe werden für die Berechnung der Beiträge nur berücksichtigt, wenn sie
-
-während der Galtzeit und der Laktation auf dem Betrieb mit Verkehrsmilchproduktion gehalten werden. Für die auf Drittbetriebe oder von Drittbetrieben verstellten
-Galtkühe werden keine Beiträge ausgerichtet.73
+3 …74
 
 3. Kapitel:
 Beiträge für die Tierhaltung unter erschwerenden
 Produktionsbedingungen
-Art. 33
+Art. 3375
 
 Beitragsberechtigung
 
@@ -1189,16 +1192,42 @@ Beitragsberechtigung
 
 a.
 
-mindestens 1 ha zu Direktzahlungen berechtigende Fläche im Berggebiet
-oder in der Hügelzone bewirtschaftet; und
+70
+71
+72
+73
+74
+75
+
+16
+
+mindestens eine Hektare zu Direktzahlungen berechtigende Fläche im Berggebiet oder in der Hügelzone bewirtschaftet; und
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5819).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Aufgehoben durch
+Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+910.13
+
+Direktzahlungsverordnung
 
 b.
 
-mindestens eine RGVE nach Artikel 28 Absatz 2 auf seinem Betrieb hält.
+mindestens eine RGVE nach den Artikeln 29 und 29a auf seinem Betrieb
+hält.
 
-2 Massgebend für die Beitragsberechnung ist der Tierbestand nach Artikel 29.
-3 Die Beiträge werden für höchstens 20 RGVE je Betrieb ausgerichtet.74
+2 Massgebend für die Beitragsberechnung ist der Tierbestand nach den Artikeln 29
 
+und 29a sowie die Beitragsbegrenzung nach Artikel 30.
 Art. 34
 
 Beiträge
@@ -1209,51 +1238,35 @@ a.
 
 in der Hügelzone
 
-260 Franken
+300 Franken
 
 b.
 
 in der Bergzone I
 
-440 Franken
+480 Franken
 
 c.
 
 in der Bergzone II
 
-690 Franken
+730 Franken
 
 d.
 
 in der Bergzone III
 
-930 Franken
+970 Franken
 
 e.
 
 in der Bergzone IV
 
-1190 Franken.
+1230 Franken76
 
 2 Ist die zu Direktzahlungen berechtigende Fläche auf mehrere Zonen verteilt, so
 
 wird der Beitragssatz nach dem Verhältnis der Flächenanteile in den Zonen berechnet.
-72
-73
-74
-
-16
-
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Fassung gemäss Ziff. I
-der V vom 1. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 883).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Jan. 2002
-(AS 2002 1139).
-
-910.13
-
-Direktzahlungsverordnung
 
 4. Kapitel: Hangbeiträge
 1. Abschnitt: Allgemeine Hangbeiträge
@@ -1278,10 +1291,24 @@ c.
 
 Rebflächen.
 
-3 Die allgemeinen Hangbeiträge werden nur ausgerichtet, wenn die berechtigte Flä-
+3 Die allgemeinen Hangbeiträge werden nur ausgerichtet, wenn die beitragsberech-
 
-che pro Betrieb mehr als 50 Aren und pro Parzelle mehr als 5 Aren misst.
+tigte Fläche pro Betrieb mindestens 50 Aren misst.77
+
+76
+77
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+17
+
+910.13
 Art. 36
+
+Landwirtschaft
 
 Höhe der Beiträge
 
@@ -1322,21 +1349,12 @@ c.
 Die Höhe der Stützmauern beträgt mindestens 1 m. Konventionelle Betonmauern werden nicht angerechnet.
 
 3 Das Bundesamt legt die Kriterien für die Ausscheidung der Terrassenlagen fest.
-4 Sind
+4 Sind innerhalb eines Perimeters Teilflächen nicht bepflanzt oder schwächer ge-
 
-innerhalb eines Perimeters Teilflächen nicht bepflanzt oder schwächer
-geneigt, so werden für höchstens 10 Prozent davon jedoch maximal für 1000 m2
-Beiträge ausgerichtet.
+neigt, so werden für höchstens 10 Prozent davon jedoch maximal für 1000 m2 Beiträge ausgerichtet.
 5 Die Beiträge werden nur ausgerichtet, wenn die bewirtschaftete Rebfläche, für die
 
-Beiträge beansprucht werden können, pro Betrieb mehr als 10 Aren und pro Parzelle
-mehr als 2 Aren misst.
-17
-
-910.13
-
-Landwirtschaft
-
+Beiträge beansprucht werden können, pro Betrieb mindestens 10 Aren misst.78
 Art. 38
 
 Höhe der Beiträge
@@ -1344,18 +1362,20 @@ Höhe der Beiträge
 1 Der Hangbeitrag beträgt pro Hektare und Jahr:
 
 a.
-b.
-c.
 
 für Rebflächen in Steillagen mit 30–50 Prozent
 Neigung
 
 1500 Franken
 
+b.
+
 für Rebflächen in Steillagen mit mehr als 50 Prozent
 Neigung
 
 3000 Franken
+
+c.
 
 für Rebflächen in Terrassenlagen mit 30 und mehr
 Prozent Neigung
@@ -1363,6 +1383,17 @@ Prozent Neigung
 5000 Franken.
 
 2 Die Beiträge für Steil- und Terrassenlagen sind nicht kumulierbar.
+
+78
+
+18
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+
+Direktzahlungsverordnung
+
+910.13
 
 3. Abschnitt: Bestimmung der Flächen für die Hangbeiträge
 Art. 39
@@ -1385,9 +1416,6 @@ Grundsatz
 
 für den ökologischen Ausgleich werden auf der landwirtschaftlichen
 Nutzfläche gewährt für:
-
-18
-
 a.
 
 extensiv genutzte Wiesen;
@@ -1416,12 +1444,8 @@ g.
 
 Ackerschonstreifen;
 
-Direktzahlungsverordnung
-
-910.13
-
-h.75 Saum auf Ackerfläche;
-i.76 Hochstamm-Feldobstbäume.
+h.79 Saum auf Ackerfläche;
+i.80 Hochstamm-Feldobstbäume.
 2 Beiträge können gewährt werden für Untersuchungen und Versuche, die zum Ziel
 
 haben, die Qualität von ökologischen Ausgleichsflächen zu verbessern.
@@ -1430,18 +1454,32 @@ haben, die Qualität von ökologischen Ausgleichsflächen zu verbessern.
 lich, dass sämtliche ökologischen Ausgleichsflächen seines Betriebes auf einem
 Übersichtsplan oder auf einer Karte eingezeichnet sind. Hochstamm-Feldobstbäume
 müssen nicht eingezeichnet werden.
+
+79
+80
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+19
+
+910.13
 Art. 41
+
+Landwirtschaft
 
 Abgrenzung zum Natur- und Heimatschutzgesetz
 
 1 Das Verhältnis der Beiträge nach diesem Kapitel zu den Abgeltungen nach den
 
-Artikeln 17 und 18 der Verordnung vom 16. Januar 199177 über den Natur- und
-Heimatschutz (NHV) ist in Artikel 19 NHV geregelt.78
+Artikeln 17 und 18 der Verordnung vom 16. Januar 199181 über den Natur- und
+Heimatschutz (NHV) ist in Artikel 19 NHV geregelt.82
 2 Kein Beitrag nach diesem Kapitel wird für Flächen ausgerichtet, für die nach den
 
 Artikeln 18a, 18b, 23c und 23d des Bundesgesetzes vom 1. Juli 1966 über den
-Natur- und Heimatschutz (NHG)79 naturschützerische Auflagen bestehen, ohne dass
+Natur- und Heimatschutz (NHG)83 naturschützerische Auflagen bestehen, ohne dass
 mit den Bewirtschaftern oder Bewirtschafterinnen oder Grundeigentümern oder
 Grundeigentümerinnen eine Vereinbarung über die angemessene Abgeltung dieser
 Auflagen abgeschlossen wurde.
@@ -1450,43 +1488,17 @@ Art. 42
 Beitragsausschluss
 
 Kein Beitrag wird ausgerichtet für:
-a.80 Flächen oder Teilflächen mit einem hohen Besatz an Problempflanzen (zum
-Beispiel Blacken, Ackerkratzdisteln, Flughafer, Quecken oder invasive
-Neophyten);
-
-75
-76
-77
-78
-79
-80
-
+a.84 Flächen oder Teilflächen mit einem hohen Besatz an Problempflanzen (zum
+Beispiel Blacken, Ackerkratzdisteln, Flughafer, Quecken oder invasive Neophyten);
 b.
 
 Hochstamm-Feldobstbäume, die weder auf der eigenen noch auf der gepachteten landwirtschaftlichen Nutzfläche stehen;
 
 c.
 
-Flächen, die durch unsachgemässe Bewirtschaftung oder durch vorübergehende nicht landwirtschaftliche Nutzung in ihrer Qualität beeinträchtigt
-werden.
+Flächen, die durch unsachgemässe Bewirtschaftung oder durch vorübergehende nicht landwirtschaftliche Nutzung in ihrer Qualität beeinträchtigt werden.
 
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-SR 451.1
-Fassung gemäss Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
-(SR 910.14).
-SR 451
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-19
-
-910.13
 Art. 43
-
-Landwirtschaft
 
 Zusätzlich beitragsberechtigte Bewirtschafter oder
 Bewirtschafterinnen
@@ -1494,13 +1506,34 @@ Bewirtschafterinnen
 1 Bewirtschafter und Bewirtschafterinnen, die nach Artikel 2 Absätze 1 Buchstabe c,
 
 2, 4 oder 5 von den Direktzahlungen ausgeschlossen sind, erhalten die Beiträge für
-den ökologischen Ausgleich.81
+den ökologischen Ausgleich.85
 2 Bewirtschafter oder Bewirtschafterinnen, die nach Artikel 22 oder 23 von den
 
 Direktzahlungen ausgeschlossen werden, oder deren Direktzahlungen nach Artikel 22 und 23 gekürzt werden, erhalten mindestens die Beiträge für den ökologischen Ausgleich.
 3 Beiträge für den ökologischen Ausgleich werden für höchstens 50 Prozent der
 
 landwirtschaftlichen Nutzfläche dieser Betriebe ausgerichtet.
+
+81
+82
+83
+84
+85
+
+20
+
+SR 451.1
+Fassung gemäss Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
+(SR 910.14).
+SR 451
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+Direktzahlungsverordnung
+
+910.13
 
 2. Abschnitt:
 Extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen,
@@ -1509,7 +1542,7 @@ Art. 44
 
 Allgemeine Voraussetzungen
 
-1 ...82
+1 …86
 2 Die Flächen müssen nach der Anmeldung während mindestens sechs Jahren ent-
 
 sprechend bewirtschaftet werden.
@@ -1529,26 +1562,9 @@ mit der Neuanlage die Biodiversität oder der Ressourcenschutz besser gefördert
 4 Schnittgut ist abzuführen. Ast- und Streuehaufen dürfen jedoch angelegt werden,
 
 wenn es aus Gründen des Naturschutzes geboten ist.
-5 Mulchen ist verboten.83
-
-81
-82
-83
-
-20
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-Direktzahlungsverordnung
+5 Mulchen ist verboten.87
 
 Art. 45
-
-910.13
 
 Besondere Voraussetzungen und Auflagen für extensiv genutzte
 Wiesen
@@ -1559,7 +1575,7 @@ stockbehandlungen von Problempflanzen sind zulässig, sofern diese nicht mit ein
 angemessenen Aufwand mechanisch bekämpft werden können.
 2 Die Flächen müssen jährlich mindestens einmal gemäht werden. Der erste Schnitt
 
-darf vorgenommen werden:84
+darf vorgenommen werden:88
 a.
 
 im Talgebiet nicht vor dem 15. Juni;
@@ -1574,16 +1590,36 @@ in den Bergzonen III und IV nicht vor dem 15. Juli.
 
 2bis Der Kanton kann in Absprache mit der Fachstelle für Naturschutz in Gebieten
 
-der Alpensüdseite mit einer besonders frühen Vegetationsentwicklung den Schnittzeitpunkt um maximal zwei Wochen vorverlegen.85
+der Alpensüdseite mit einer besonders frühen Vegetationsentwicklung den Schnittzeitpunkt um maximal zwei Wochen vorverlegen.89
+
+86
+87
+88
+89
+
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
+(SR 910.14).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
+
+21
+
+910.13
+
+Landwirtschaft
+
 3 Die Flächen dürfen nur gemäht werden; der letzte Aufwuchs kann jedoch bei
 
 günstigen Bodenverhältnissen und sofern nichts anderes vereinbart ist, längstens bis
 zum 30. November beweidet werden. Die Herbstweide beginnt nicht vor dem
-1. September.86
+1. September.90
 3bis Für Flächen, für die Beiträge nach der Öko-Qualitätsverordnung vom 4. April
-200187 oder nach dem Natur- und Heimatschutzgesetz vom 1. Juli 196688 ausgerichtet werden, können Nutzungsvorschriften festgelegt werden, die von den Absätzen 2
-und 3 abweichen. Die kantonale Fachstelle für Naturschutz muss die Abweichung
-von den Nutzungsvorschriften mittels einer schriftlichen Vereinbarung festhalten.89
+200191 oder nach dem NHG92 ausgerichtet werden, können Nutzungsvorschriften
+festgelegt werden, die von den Absätzen 2 und 3 abweichen. Die kantonale Fachstelle für Naturschutz muss die Abweichung von den Nutzungsvorschriften mittels einer
+schriftlichen Vereinbarung festhalten.93
 4 Auf Flächen mit unbefriedigender botanischer Zusammensetzung kann die kanto-
 
 nale Behörde nach Rücksprache mit der kantonalen Fachstelle für Naturschutz die
@@ -1592,31 +1628,7 @@ mechanische oder chemische Entfernung der Vegetation zum Zweck einer Neuansaat b
 
 fohlene Gras- und Kräutermischung mit Wiesenblumenzusatz oder eine geeignete
 Heugrassaat verwendet werden.
-
-84
-85
-86
-87
-88
-89
-
-Fassung gemäss Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
-(SR 910.14).
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-SR 910.14
-SR 451
-Eingefügt durch Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
-(SR 910.14). Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 6117).
-
-21
-
-910.13
 Art. 46
-
-Landwirtschaft
 
 Besondere Voraussetzungen und Auflagen für wenig intensiv
 genutzte Wiesen
@@ -1629,15 +1641,44 @@ dürfen keine Pflanzenschutzmittel ausgebracht werden. Einzelstockbehandlungen v
 
 dem gesamten Betrieb nur Vollgüllesysteme vorhanden, so ist verdünnte Vollgülle
 in kleiner Gabe (maximal 15 kg N pro ha und Gabe) zulässig, jedoch nicht vor dem
-ersten Schnitt.90 Pro Hektare und Jahr ist eine Düngung mit maximal 30 kg verfügbarem Stickstoff zugelassen.
+ersten Schnitt.94 Pro Hektare und Jahr ist eine Düngung mit maximal 30 kg verfügbarem Stickstoff zugelassen.
 2bis Für Flächen, für die Beiträge nach der Öko-Qualitätsverordnung vom 4. April
-200191 oder nach dem Natur- und Heimatschutzgesetz vom 1. Juli 196692 ausgerichtet werden, können Düngungsvorschriften festgelegt werden, die von Absatz 2
-abweichen. Die kantonale Fachstelle für Naturschutz muss die Abweichung von den
-Nutzungsvorschriften mittels einer schriftlichen Vereinbarung festhalten.93
-3 Im
+200195 oder nach dem NHG96 ausgerichtet werden, können Düngungsvorschriften
+festgelegt werden, die von Absatz 2 abweichen. Die kantonale Fachstelle für Naturschutz muss die Abweichung von den Nutzungsvorschriften mittels einer schriftlichen Vereinbarung festhalten.97
 
-Übrigen gelten die Voraussetzungen und Auflagen nach dem Artikel 45
-Absätze 2–5.
+90
+91
+92
+93
+
+94
+95
+96
+97
+
+22
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+SR 910.14
+SR 451
+Eingefügt durch Art. 22 Ziff. 1 der Öko-Qualitätsverordnung vom 4. April 2001
+(SR 910.14). Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 6117).
+Fassung zweiter Satz gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 5321).
+SR 910.14
+SR 451
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6117).
+
+910.13
+
+Direktzahlungsverordnung
+
+3 Im Übrigen gelten die Voraussetzungen und Auflagen nach dem Artikel 45 Ab-
+
+sätze 2–5.
 Art. 47
 
 Besondere Voraussetzungen und Auflagen für Streueflächen
@@ -1652,33 +1693,11 @@ Art. 48
 Besondere Voraussetzungen und Auflagen für Hecken, Feld- und
 Ufergehölze
 
-1 Hecken,
+1 Hecken, Feld- und Ufergehölze müssen beidseitig einen Grün- oder Streueflächen-
 
-Feld- und Ufergehölze müssen beidseitig einen Grün- oder Streueflächenstreifen von mindestens 3 Metern Breite aufweisen. Ein beidseitiger Streifen
-wird nicht vorausgesetzt, wenn eine Seite nicht auf der eigenen oder der gepachteten
-landwirtschaftlichen Nutzfläche liegt oder wenn die Hecke, das Feld- oder Ufergehölz an eine Strasse, einen Weg, eine Mauer oder einen Wasserlauf grenzt.94
-
-90
-91
-92
-93
-94
-
-22
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 5321).
-SR 910.14
-SR 451
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 5321). Fassung gemäss Ziff. I
-der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-910.13
-
-Direktzahlungsverordnung
-
+streifen von mindestens 3 Metern Breite aufweisen. Ein beidseitiger Streifen wird
+nicht vorausgesetzt, wenn eine Seite nicht auf der eigenen oder der gepachteten
+landwirtschaftlichen Nutzfläche liegt oder wenn die Hecke, das Feld- oder Ufergehölz an eine Strasse, einen Weg, eine Mauer oder einen Wasserlauf grenzt.98
 2 Der Grün- oder Streueflächenstreifen muss gemäss den Schnittzeitpunkten von
 
 Artikel 45 Absatz 2 mindestens alle drei Jahre gemäht und darf gemäss den Terminen von Artikel 45 Absatz 3 beweidet werden. Grenzt er an Weiden, so darf er
@@ -1698,15 +1717,19 @@ Beiträge
 1 Der Beitrag beträgt für extensiv genutzte Wiesen, Streueflächen, Hecken, Feld-
 
 und Ufergehölze je Hektare und Jahr:
-a.95 in der Talzone
+
+98
+99
+
+a.99 in der Talzone
 
 1500 Franken
 
 b.
 
-in der Hügelzone
-
 1200 Franken
+
+in der Hügelzone
 
 c.
 
@@ -1720,42 +1743,8 @@ in den Bergzonen III und IV
 
 450 Franken.
 
-2 Der
-
-Beitrag beträgt für wenig intensiv genutzte Wiesen je Hektare und Jahr
-300 Franken.96
-
-3 ...97
-
-3. Abschnitt:
-Buntbrachen, Rotationsbrachen, Ackerschonstreifen und Säume
-auf Ackerfläche98
-Art. 50
-
-Voraussetzungen und Auflagen für Buntbrachen
-
-1 Als Buntbrachen gelten Flächen, die:
-
-95
-96
-97
-98
-
-a.
-
-mit einer von den Eidgenössischen Forschungsanstalten empfohlenen Saatmischung einheimischer Wildkräuter angesät werden;
-
-b.
-
-vor der Aussaat als Ackerflächen genutzt oder mit Dauerkulturen belegt
-waren;
-
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Aufgehoben durch Art. 20 Ziff. 2 der Sömmerungsbeitragsverordnung vom
-29. März 2000 (SR 910.133).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
 
@@ -1764,6 +1753,30 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 910.13
 
 Landwirtschaft
+
+2 Der
+
+Beitrag beträgt für wenig intensiv genutzte Wiesen je Hektare und Jahr
+300 Franken.100
+
+3 …101
+
+3. Abschnitt:
+Buntbrachen, Rotationsbrachen, Ackerschonstreifen und Säume
+auf Ackerfläche102
+Art. 50
+
+Voraussetzungen und Auflagen für Buntbrachen
+
+1 Als Buntbrachen gelten Flächen, die:
+
+a.
+
+mit einer von den Eidgenössischen Forschungsanstalten empfohlenen Saatmischung einheimischer Wildkräuter angesät werden;
+
+b.
+
+vor der Aussaat als Ackerflächen genutzt oder mit Dauerkulturen belegt waren;
 
 c.
 
@@ -1775,21 +1788,46 @@ mindestens 3 m breit sind.
 
 2 Es dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden. Die Nester-
 
-behandlung von Problempflanzen ist zulässig, sofern diese nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.99
+behandlung von Problempflanzen ist zulässig, sofern diese nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.103
 3 Die Buntbrache muss mindestens zwei Jahre und darf maximal sechs Jahre am
 
 gleichen Standort bestehen bleiben. Sie muss bis mindestens zum 15. Februar des
-dem Beitragsjahr folgenden Jahres bestehen bleiben.100
-3bis Die gleiche Parzelle darf nach einer Buntbrache frühestens in der vierten Vegetationsperiode wieder mit einer Buntbrache belegt werden. An geeigneten Standorten
-kann die kantonale Stelle für Naturschutz eine Neuansaat oder eine Verlängerung
-der Buntbrache am gleichen Standort bewilligen.101
+dem Beitragsjahr folgenden Jahres bestehen bleiben.104
+3bis Die gleiche Parzelle darf nach einer Buntbrache frühestens in der vierten Vegetationsperiode wieder mit einer Buntbrache belegt werden. An geeigneten Standorten kann die kantonale Stelle für Naturschutz eine Neuansaat oder eine Verlängerung der Buntbrache am gleichen Standort bewilligen.105
+
+100
+101
+102
+103
+104
+105
+
+24
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Aufgehoben durch Art. 20 Ziff. 2 der Sömmerungsbeitragsverordnung vom
+29. März 2000 [AS 2000 1105].
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+Direktzahlungsverordnung
+
+910.13
+
 4 Die Buntbrachefläche darf ab dem zweiten Standjahr nur zwischen dem 1. Oktober
 
 und dem 15. März und nur zur Hälfte geschnitten werden. Auf der geschnittenen
-Fläche ist eine oberflächliche Bodenbearbeitung zulässig. Bei grossem Unkrautdruck kann im ersten Jahr ein Reinigungsschnitt vorgenommen werden.102
+Fläche ist eine oberflächliche Bodenbearbeitung zulässig. Bei grossem Unkrautdruck kann im ersten Jahr ein Reinigungsschnitt vorgenommen werden.106
 5 Auf geeigneten Flächen können die kantonalen Behörden nach Rücksprache mit
 
-der kantonalen Fachstelle für Naturschutz eine Spontanbegrünung bewilligen.103
+der kantonalen Fachstelle für Naturschutz eine Spontanbegrünung bewilligen.107
 Art. 51
 
 Voraussetzungen und Auflagen für Rotationsbrachen
@@ -1802,8 +1840,7 @@ mit einer von den Eidgenössischen Forschungsanstalten für Rotationsbrachen emp
 
 b.
 
-vor der Aussaat als offene Ackerflächen genutzt oder mit Dauerkulturen
-belegt waren;
+vor der Aussaat als offene Ackerflächen genutzt oder mit Dauerkulturen belegt waren;
 
 c.
 
@@ -1816,32 +1853,8 @@ mindestens 6 m breit sind und mindestens 20 Aren umfassen.
 2 Die Flächen müssen zwischen dem 1. September und dem 30. April angesät wer-
 
 den und bis zum 15. Februar des dem Beitragsjahr folgenden Jahres bestehen bleiben (einjährige Rotationsbrache) oder bis zum 15. September des zweiten Beitragsjahres bestehen bleiben (zweijährige Rotationsbrache). Sowohl die ein- als auch die
-
-99
-100
-101
-102
-103
-
-24
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-Direktzahlungsverordnung
-
-910.13
-
 zweijährige Rotationsbrache kann um maximal eine Vegetationsperiode verlängert
-werden.104
+werden.108
 3 Auf geeigneten Flächen können die kantonalen Behörden nach Rücksprache mit
 
 der kantonalen Fachstelle für Naturschutz eine Spontanbegrünung oder eine Ansaat
@@ -1851,12 +1864,34 @@ mit einer Spezialmischung bewilligen.
 Vegetationsperiode wieder mit einer Rotationsbrache belegt werden.
 5 Es dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden. Die Nester-
 
-behandlung von Problempflanzen ist zulässig, sofern sie nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.105
-6 Die
+behandlung von Problempflanzen ist zulässig, sofern sie nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können.109
+6 Die Rotationsbrache darf nur zwischen dem 1. Oktober und dem 15. März ge-
 
-Rotationsbrache darf nur zwischen dem 1. Oktober und dem 15. März
-geschnitten werden. Bei Flächen im Zuströmbereich Z nach Artikel 29 der Gewässerschutzverordnung vom 28. Oktober 1998106 kann der Kanton einen zusätzlichen
+schnitten werden. Bei Flächen im Zuströmbereich Z nach Artikel 29 der Gewässerschutzverordnung vom 28. Oktober 1998110 kann der Kanton einen zusätzlichen
 Schnitt nach dem 1. Juli bewilligen.
+
+106
+107
+108
+109
+110
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+SR 814.201
+
+25
+
+910.13
+
+Landwirtschaft
+
 Art. 52
 
 Voraussetzungen und Auflagen für Ackerschonstreifen
@@ -1866,7 +1901,7 @@ Voraussetzungen und Auflagen für Ackerschonstreifen
 kulturen, die:
 a.
 
-…107
+…111
 
 b.
 
@@ -1894,23 +1929,7 @@ der folgenden Hauptkulturen angelegt werden.
 6 Die auf Ackerschonstreifen angelegten Kulturen müssen in reifem Zustand gedro-
 
 schen werden.
-104
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-105 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-106 SR 814.201
-107 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5321).
-
-25
-
-910.13
-
-Landwirtschaft
-
-Art. 52a108
+Art. 52a112
 
 Voraussetzungen und Auflagen für Saum auf Ackerfläche
 
@@ -1923,8 +1942,7 @@ werden;
 
 b.
 
-vor der Aussaat als Ackerflächen genutzt oder mit Dauerkulturen belegt
-waren;
+vor der Aussaat als Ackerflächen genutzt oder mit Dauerkulturen belegt waren;
 
 c.
 
@@ -1938,37 +1956,53 @@ mindestens 3 Meter und maximal 12 Meter breit sind.
 
 behandlung von Problempflanzen ist zulässig, sofern diese nicht mit einem angemessenen Aufwand mechanisch bekämpft werden können. Bei grossem Unkrautdruck können im ersten Jahr Reinigungsschnitte vorgenommen werden.
 3 Der Saum muss mindestens zwei Vegetationsperioden am gleichen Standort bestehen bleiben.
+111
+
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5321).
+112 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+26
+
+910.13
+
+Direktzahlungsverordnung
+
 4 Die Hälfte des Saums muss alternierend einmal jährlich geschnitten werden. Das
 
 Schnittgut ist abzuführen.
-5 Auf
+5 Auf geeigneten Flächen kann die kantonale Fachstelle für Naturschutz eine Um-
 
-geeigneten Flächen kann die kantonale Fachstelle für Naturschutz eine
-Umwandlung von Buntbrachen in einen Saum auf Ackerfläche oder eine Spontanbegrünung bewilligen.
-Art. 53
+wandlung von Buntbrachen in einen Saum auf Ackerfläche oder eine Spontanbegrünung bewilligen.
+Art. 53113
 
 Beiträge
 
-Die Beiträge betragen pro Hektare und Jahr:
+Die Beiträge betragen pro Hektare und Jahr für:
 a.
 
-für Buntbrachen
+Buntbrachen
 
-3000 Franken
+2800 Franken
 
 b.
 
-für Rotationsbrachen
+Rotationsbrachen
 
-2500 Franken
+2300 Franken
 
-c.109 für Ackerschonstreifen
+c.
 
-1500 Franken
+Ackerschonstreifen
 
-d.110 für Saum auf Ackerfläche
+1300 Franken
 
-2500 Franken
+d.
+
+Saum auf Ackerfläche
+
+2300 Franken
 
 4. Abschnitt: Hochstamm-Feldobstbäume
 Art. 54
@@ -1976,31 +2010,17 @@ Art. 54
 
 a.
 
-108
-
 Kernobstbäume- und Steinobstbäume, deren Anzahl pro Hektare geringer ist
 als diejenige einer Obstanlage;
 
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-109 Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-110 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-26
-
-Direktzahlungsverordnung
-
 b.
 
-910.13
-
 Kirschenbäume, deren Anzahl pro Hektare geringer ist als diejenige einer
-Obstanlage sowie Kastanien-, und Nussbäume in gepflegten Selven.111
+Obstanlage sowie Kastanien-, und Nussbäume in gepflegten Selven.114
 
 1bis Die einzelnen Bäume müssen in einer Distanz angepflanzt sein, die eine normale
 
-Entwicklung und Ertragsfähigkeit der Bäume gewährleistet. Phytosanitäre Massnahmen sind gemäss Anordnung der Kantone umzusetzen.112
+Entwicklung und Ertragsfähigkeit der Bäume gewährleistet. Phytosanitäre Massnahmen sind gemäss Anordnung der Kantone umzusetzen.115
 2 Die Stammhöhe muss bei Steinobstbäumen mindestens 1,2 m, bei den übrigen
 
 Bäumen mindestens 1,6 m betragen.
@@ -2012,11 +2032,26 @@ nommen bei jungen Bäumen von weniger als fünf Jahren.
 ein Beitrag beansprucht werden kann, müssen je Betrieb mindestens
 20 Bäume vorhanden sein, welche zu Beiträgen berechtigen.
 
+113
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
+(AS 2008 3777).
+114 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+115 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+27
+
+910.13
+
+Landwirtschaft
+
 5 Der Beitrag wird für Bäume nach Absatz 1 Buchstabe a für höchstens 160 Bäume
 
 je Hektare und für Bäume nach Absatz 1 Buchstabe b für höchstens 100 Bäume je
-Hektare gewährt.113
-6 Er beträgt je Baum und Jahr 15 Franken.114
+Hektare gewährt.116
+6 Er beträgt je Baum und Jahr 15 Franken.117
 
 2. Kapitel: Extensive Produktion von Getreide und Raps
 Art. 55
@@ -2040,39 +2075,13 @@ chemisch-synthetischen Stimulatoren der natürlichen Abwehrkräfte; und
 
 d.
 
-Insektiziden.115
+Insektiziden.118
 
 2 Die Anforderungen der extensiven Produktion sind auf dem Betrieb gesamthaft zu
 
 erfüllen für:
-a.116 Weizen ohne Futterweizen, Roggen, Hirse, Dinkel, Emmer und Einkorn
-sowie Mischel dieser Getreidearten;
-
-111
-112
-113
-114
-115
-116
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-
-27
-
-910.13
+a.119 Weizen ohne Futterweizen, Roggen, Hirse, Dinkel, Emmer und Einkorn sowie Mischel dieser Getreidearten;
 b.
-
-Landwirtschaft
 
 Hafer, Gerste und Triticale sowie Mischel dieser Getreidearten oder Mischel
 von Getreidearten nach den Buchstaben a, b und c;
@@ -2083,14 +2092,44 @@ Futterweizen; oder
 
 d.
 
-Raps.117
+Raps.120
 
 2bis Als Futterweizen gelten Weizensorten, die in der «empfohlene Sortenliste» der
-swiss granum118 für das entsprechende Erntejahr als Futterweizen aufgeführt werden.119
+swiss granum121 für das entsprechende Erntejahr als Futterweizen aufgeführt werden.122
 2ter Betriebsleiter, die auf dem Betrieb Weizen und Futterweizen anbauen und nur
 
 Weizen oder nur Futterweizen für die extensive Produktion anmelden, müssen die
-entsprechende Parzelle am Rand mit einer Tafel kennzeichnen.120
+entsprechende Parzelle am Rand mit einer Tafel kennzeichnen.123
+116
+117
+118
+119
+120
+121
+122
+123
+
+28
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+swiss granum, Kapellenstrasse 5, 3011 Bern
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+910.13
+
+Direktzahlungsverordnung
+
 3 Die Kulturen müssen in reifem Zustand zur Körnergewinnung geerntet werden.
 4 Die
 
@@ -2109,26 +2148,16 @@ Grundsatz
 
 1 Der Bund gewährt Beiträge an Bewirtschafter oder Bewirtschafterinnen, die nach
 
-den Artikeln 3, 6–16 und 38–39 der Bio-Verordnung vom 22. September 1997121
+den Artikeln 3, 6–16 und 38–39 der Bio-Verordnung vom 22. September 1997124
 wirtschaften.
 2 Wer den biologischen Landbau aufgibt, kann in den beiden folgenden Jahren die
 
 entsprechenden Beiträge nicht beanspruchen.
-Art. 58122
+Art. 58125
 
 Beiträge
 
 Die Beiträge betragen je Hektare und Jahr:
-
-117
-118
-119
-120
-121
-122
-
-28
-
 a.
 
 für die Spezialkulturen
@@ -2147,21 +2176,7 @@ für die übrige landwirtschaftliche Nutzfläche
 
 200 Franken
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-swiss granum, Kapellenstrasse 5, 3011 Bern
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-SR 910.18
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-
-Direktzahlungsverordnung
-
-910.13
-
-3a. Titel: Ethobeiträge123
+3a. Titel: Ethobeiträge126
 Art. 59
 
 Grundsatz
@@ -2176,6 +2191,22 @@ meldeten Tierkategorien mindestens 1 Grossvieheinheit umfassen.
 
 det, so sind alle zu diesen Kategorien gehörenden Tiere nach den entsprechenden
 Regeln zu halten.
+
+124
+125
+126
+
+SR 910.18
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
+Ursprünglich 4. Kap. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 5321).
+
+29
+
+910.13
+
+Landwirtschaft
+
 4 Das Eidgenössische Volkswirtschaftsdepartement (EVD) definiert die Tierkatego-
 
 rien, wobei es die in der Praxis übliche Bildung von Tiergruppen berücksichtigt.
@@ -2183,17 +2214,16 @@ Art. 60
 
 Besonders tierfreundliche Stallhaltungssysteme
 
-1 Als besonders tierfreundliche Stallhaltungssysteme gelten Mehrflächen-Haltungs-
+1 Als
 
-systeme:
+besonders tierfreundliche Stallhaltungssysteme (BTS) gelten MehrflächenHaltungssysteme:127
 a.
 
 in welchen die Tiere frei in Gruppen gehalten werden;
 
 b.
 
-in welchen den Tieren ihrem natürlichen Verhalten angepasste Ruhe-,
-Bewegungs- und Beschäftigungsmöglichkeiten zur Verfügung stehen; und
+in welchen den Tieren ihrem natürlichen Verhalten angepasste Ruhe-, Bewegungs- und Beschäftigungsmöglichkeiten zur Verfügung stehen; und
 
 c.
 
@@ -2203,8 +2233,6 @@ die über genügend natürliches Tageslicht verfügen.
 
 einzelnen Tierkategorien fest.
 3 Es kann:
-
-123
 
 a.
 
@@ -2225,15 +2253,6 @@ d.
 die Kantone ermächtigen, in Einzelfällen unter bestimmten Voraussetzungen
 Abweichungen von Mindestmassen zuzulassen.
 
-Ursprünglich 4. Kap. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 5321).
-
-29
-
-910.13
-
-Landwirtschaft
-
 Art. 61
 
 Regelmässiger Auslauf im Freien
@@ -2250,7 +2269,7 @@ ins Freie gelassen werden;
 b.
 
 den Schweinen, den Kaninchen sowie dem Nutzgeflügel täglich Auslauf
-gewährt wird.124
+gewährt wird.128
 
 2 Weide, Laufhof, Aussenklimabereich und Stall entsprechen den Bedürfnissen der
 
@@ -2259,6 +2278,20 @@ Tiere.
 4 Es legt die Anforderungen an Weide, Laufhof, Aussenklimabereich und Stall sowie
 
 an die Haltung der einzelnen Tierkategorien fest.
+
+127
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+128 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 3777).
+
+30
+
+Direktzahlungsverordnung
+
+910.13
+
 5 Es kann:
 
 a.
@@ -2277,92 +2310,77 @@ Abweichungen von den Auslaufvorschriften zu bewilligen oder abweichende Mindestm
 
 6 Es legt fest, wie der Auslauf zu dokumentieren ist.
 
-Art. 62
+Art. 62129
 
 Beiträge
 
-1 Die Beiträge für besonders tierfreundliche Stallhaltungssysteme betragen je Gross-
+1 Die Beiträge für BTS betragen je Grossvieheinheit und Jahr für:
 
-vieheinheit und Jahr für:
-a.125 Tiere der Rindergattung ab 4 Monate alt, Ziegen und
-Kaninchen
+a.
+
+über 120 Tage alte Tiere der Rindergattung und Wasserbüffel, über 30 Monate alte Tiere der Pferdegattung,
+über ein Jahr alte Ziegen und Kaninchen
 
 90 Franken
 
-b.126 Schweine
+b.
+
+Schweine ohne Saugferkel
 
 155 Franken
 
-c.127 Legehennen, Junghennen, Zuchthennen und Zuchthähne (Lege- und Mastlinien), Junghähne und Küken
-(ohne Mastpoulets)
-d.128 Mastpoulets und Truten
+c.
 
-124
-125
-126
-127
-128
-
-30
+Zuchthennen und Zuchthähne (Lege- und Mastlinien),
+Legehennen, Junghennen, Junghähne und Küken,
+Mastpoulets und Truten
 
 280 Franken
-280 Franken
 
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 3777).
-Fassung gemäss Ziff. I der V vom 1. Jan. 2005 (AS 2005 735).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. II der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2513).
-Eingefügt durch Ziff. II der V vom 21. Sept. 2001 (AS 2001 2513). Fassung gemäss Ziff.
-I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6117).
+2 Die Beiträge für RAUS betragen je Grossvieheinheit und Jahr für:
 
-910.13
+a.
 
-Direktzahlungsverordnung
-
-2 Die Beiträge für den regelmässigen Auslauf im Freien betragen je Grossvieheinheit
-
-und Jahr für:
-a.129 Tiere der Rinder- und Pferdegattung, Bisons, Schafe,
-Ziegen, Dam- und Rothirsche sowie Kaninchen
+Tiere der Rindergattung und Wasserbüffel, Tiere der
+Pferdegattung, über ein Jahr alte Schafe und Ziegen sowie
+Kaninchen
 
 180 Franken
 
-b.130 Schweine
+b.
+
+nicht säugende Zuchtsauen
+
+360 Franken
+
+c.
+
+übrige Schweine ohne Saugferkel
 
 155 Franken
 
-c.131 Legehennen, Junghennen, Zuchthennen und Zuchthähne (Lege- und Mastlinien), Junghähne und Küken
-(ohne Mastpoulets)
+d.
+
+Zuchthennen und Zuchthähne (Lege- und Mastlinien),
+Legehennen, Junghennen, Junghähne und Küken,
+Mastpoulets und Truten
 
 280 Franken
 
-d.132 Mastpoulets und Truten
+Art. 62a130
 
-280 Franken
+129
 
-Art. 62a133
-1 Die
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+130 Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft vom 1. Jan. bis 31. Dez. 2007
+(AS 2006 4827).
 
-Ausgleich von geringeren Ethobeiträgen im Jahr 2006
+31
 
-Ethobeiträge des Jahres 2006 für Mastpoulets und Truten werden erhöht,
+910.13
 
-wenn:
-a.
-
-in den 12 Monaten vor dem Stichtag 2006 Mastpoulets und/oder Truten
-gehalten wurden, die zu Ethobeiträgen berechtigen; und
-
-b.
-
-der für Ethobeiträge massgebende Bestand an Mastpoulets und/oder Truten
-2006 mehr als 2 Grossvieheinheiten geringer war als 2005.
-
-2 Die Erhöhung entspricht der Differenz zwischen den Ethobeiträgen des Jahres
-
-2006 und den Ethobeiträgen des Jahres 2005.
+Landwirtschaft
 
 4. Titel: Verfahren
 1. Kapitel: Gesuch, Fristen, Angaben und Kontrollen
@@ -2378,28 +2396,7 @@ Angaben
 
 1 Ergänzend zu den Betriebsstrukturdaten nach der Landwirtschaftlichen Datenver-
 
-ordnung vom 7. Dezember 1998134 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde insbesondere:
-
-129
-130
-131
-
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 232).
-Fassung gemäss Ziff. II der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2513).
-132 Eingefügt durch Ziff. II der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2513).
-133 Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft vom 1. Jan. bis 31. Dez. 2007
-(AS 2006 4827).
-134 SR 919.117.71
-
-31
-
-910.13
-
-Landwirtschaft
-
+ordnung vom 7. Dezember 1998131 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde insbesondere:
 a.
 
 die Direktzahlungsarten nach Artikel 1, die er oder sie beansprucht;
@@ -2410,7 +2407,7 @@ den ökologischen Leistungsnachweis nach dem 1. Titel 3. Kapitel;
 
 c.
 
-die Flächen, für die er oder sie Beiträge nach dem NHG135 beansprucht;
+die Flächen, für die er oder sie Beiträge nach dem NHG132 beansprucht;
 
 d.
 
@@ -2422,18 +2419,39 @@ e.
 die Bestätigung durch den Gesuchsteller oder die Gesuchstellerin und die
 Kontrollstelle, dass die Angaben richtig sind;
 
-f.136 die für angestammte Flächen im Ausland für das Vorjahr bezogenen EUDirektzahlungen.
+f.133 die für angestammte Flächen im Ausland für das Vorjahr bezogenen EUDirektzahlungen.
 1bis Bewirtschafter oder Bewirtschafterinnen von Betrieben mit angestammten Flächen in der ausländischen Wirtschaftszone haben auf Verlangen dem Kanton eine
 Bestätigung der mit der Auszahlung beauftragten ausländischen Amtsstelle über die
-ausgerichteten EU-Direktzahlungen einzureichen.137
+ausgerichteten EU-Direktzahlungen einzureichen.134
 2 Der Kanton erstellt Sammellisten der Direktzahlungen für das gesamte Kantonsgebiet. Das Bundesamt erlässt dafür Richtlinien.
 3 Der Kanton stellt jährlich die Auszahlungslisten dem Bundesamt auf elektroni-
 
 schen Datenträgern zu. Das Bundesamt legt zusammen mit den Kantonen die technische und organisatorische Ausgestaltung der Datenübernahme fest.
-4 Der Kanton meldet dem Bundesamt jährlich die landwirtschaftlichen Weiterbil-
+4 Der Kanton meldet dem Bundesamt jährlich die landwirtschaftlichen Weiterbildun-
 
-dungen, welche nach Artikel 2 Absatz 1bis Buchstabe a zum Bezug der Direktzahlungen berechtigen. Das Bundesamt veröffentlicht eine gesamtschweizerische Liste.138
+gen, welche nach Artikel 2 Absatz 1bis Buchstabe a zum Bezug der Direktzahlungen
+berechtigen. Das Bundesamt veröffentlicht eine gesamtschweizerische Liste.135
+
+131
+132
+133
+
+SR 919.117.71
+SR 451
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+134 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+135 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+
+32
+
+Direktzahlungsverordnung
+
 Art. 65
+
+910.13
 
 Gesuchs- und Anmeldetermin
 
@@ -2449,25 +2467,7 @@ legen.
 
 liche Haltung landwirtschaftlicher Nutztiere und der ökologische Leistungsnachweis
 sind bis zum 31. August des Jahres anzumelden, das dem Beitragsjahr vorausgeht.
-
-135
-136
-
-SR 451
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-137 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-138 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-
-32
-
-Direktzahlungsverordnung
-
 Art. 66
-
-910.13
 
 Kontrollen
 
@@ -2476,12 +2476,12 @@ Kontrollen
 Kontrolle Gewähr bieten, zum Vollzug beiziehen; die Kontrolltätigkeit beigezogener
 oder akkreditierter Organisationen wird vom Kanton stichprobenweise überprüft.
 Die Kantone sind zu diesem Zwecke befugt, für die Ausführung der Kontrollen
-Weisungen zu erlassen.139
+Weisungen zu erlassen.136
 1bis Die Kontrolle der Programme extensive Produktion, biologischer Landbau,
 Ethobeiträge und ökologischer Leistungsnachweis erfolgt zwischen dem 1. Oktober
-des Jahres, das dem Beitragsjahr vorausgeht und dem 30. September des Beitragsjahres.140
+des Jahres, das dem Beitragsjahr vorausgeht und dem 30. September des Beitragsjahres.137
 2 Bewirtschafter oder Bewirtschafterinnen, die Beiträge für den biologischen Landbau nach dem 3. Titel 3. Kapitel beanspruchen, müssen von einer akkreditierten
-Zertifizierungsstelle nach Artikel 28 oder 29 der Bio-Verordnung vom 22. September 1997141 kontrolliert werden. Die Kantone überwachen die Kontrolle. Die Zertifizierungsstellen stellen den Kantonen die für den Beitragsentscheid notwendigen
+Zertifizierungsstelle nach Artikel 28 oder 29 der Bio-Verordnung vom 22. September 1997138 kontrolliert werden. Die Kantone überwachen die Kontrolle. Die Zertifizierungsstellen stellen den Kantonen die für den Beitragsentscheid notwendigen
 Unterlagen zur Verfügung.
 3 Der
 
@@ -2490,28 +2490,17 @@ Bewirtschafterin eingereichten Angaben, die Einhaltung der Bedingungen und Aufla
 
 4 Die Kantone veranlassen, dass:
 
-a.142 Inspektionsfrequenzen und Koordination der Inspektionen sich nach der
-Inspektionskoordinationsverordnung vom 14. November 2007143 richten.
+a.139 Inspektionsfrequenzen und Koordination der Inspektionen sich nach der Inspektionskoordinationsverordnung vom 14. November 2007140 richten.
 b.
 
-die Kontrollen, insbesondere bei der Tierhaltung, teilweise ohne Voranmeldung durchgeführt werden.144
-
-5 Der Kanton oder die Organisation teilt bei der Kontrolle festgestellte Mängel oder
-
-falsche Angaben dem Bewirtschafter oder der Bewirtschafterin unverzüglich mit.
-Bestreitet der Bewirtschafter oder die Bewirtschafterin die Ergebnisse der Kontrolle,
-so kann er oder sie innerhalb der drei folgenden Werktage verlangen, dass der Kanton oder die Organisation innerhalb von 48 Stunden eine weitere Betriebskontrolle
-durchführt.
-6 Die Kantone erstellen jährlich nach Vorgabe des Bundesamtes einen Bericht über
-
-ihre Kontrolltätigkeit und über die verfügten Sanktionen.
-
+136
+137
+138
 139
 140
 141
-142
-143
-144
+
+die Kontrollen, insbesondere bei der Tierhaltung, teilweise ohne Voranmeldung durchgeführt werden.141
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5321).
@@ -2530,31 +2519,73 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaft
 
+5 Der Kanton oder die Organisation teilt bei der Kontrolle festgestellte Mängel oder
+
+falsche Angaben dem Bewirtschafter oder der Bewirtschafterin unverzüglich mit.
+Bestreitet der Bewirtschafter oder die Bewirtschafterin die Ergebnisse der Kontrolle,
+so kann er oder sie innerhalb der drei folgenden Werktage verlangen, dass der Kanton oder die Organisation innerhalb von 48 Stunden eine weitere Betriebskontrolle
+durchführt.
+6 Die Kantone erstellen jährlich nach Vorgabe des Bundesamtes einen Bericht über
+
+ihre Kontrolltätigkeit und über die verfügten Sanktionen.
+
 2. Kapitel: Beitrag, Abrechnung und Auszahlung
 Art. 67
 
 Beitrag und Abrechnung
 
-1 Der Kanton stellt die Beitragsberechtigung des Gesuchstellers oder der Gesuchstel-
+1 Der Kanton stellt die Beitragsberechtigung des Gesuchstellers oder der Gesuch-
 
-lerin fest und setzt die Beiträge aufgrund der Verhältnisse am Stichtag fest. Für
+stellerin fest und setzt die Beiträge aufgrund der Verhältnisse am Stichtag fest. Für
 Raufutter verzehrende Nutztiere werden die Beiträge aufgrund des massgebenden
-Bestandes nach Artikel 29 festgesetzt. Bei den übrigen Nutztieren ist die Anzahl
-Tiere massgebend, die auf dem Betrieb während der letzten zwölf Monate vor dem
-Stichtag im Durchschnitt gehalten wurden.145
+Bestandes nach den Artikeln 29 und 29a festgesetzt. Bei den übrigen Nutztieren
+ist die Anzahl Tiere massgebend, die auf dem Betrieb während der letzten zwölf
+Monate vor dem Stichtag im Durchschnitt gehalten wurden.142
+1bis Der Kanton kann den massgebenden Bestand nach den Artikeln 29 und 29a in
+begründeten Fällen erhöhen oder herabsetzen. Ein begründeter Fall liegt namentlich
+vor, wenn:
+
+a.
+
+die Aufteilung der Bestände auf die an einer Betriebszweiggemeinschaft beteiligten Betriebe nicht korrekt ist;
+
+b.
+
+die betroffenen Tierhalter und Tierhalterinnen schriftlich und mit Unterschrift darlegen, dass der Bestand nach Artikel 29 trotz der Datenberichtigung nach Artikel 4b Absatz 2 der TVD-Verordnung vom 23. November
+2005143 nicht dem tatsächlichen Bestand entspricht.144
+
 2 Der Stichtag ist das Erhebungsdatum nach der Landwirtschaftlichen Datenverord-
 
-nung vom 7. Dezember 1998146.
+nung vom 7. Dezember 1998145.
 3 Der Beitrag pro Beitragsart wird entsprechend den Grössenklassen in Artikel 20
 
-berechnet.147
+berechnet.146
 4 Zur Berechnung des Gesamtbetrages, der dem Bewirtschafter oder der Bewirt-
 
 schafterin ausbezahlt wird, ist die folgende Reihenfolge zu beachten:
-a.
 
-Begrenzung auf Grund der Standard-Arbeitskraft;
+142
+143
+144
+145
+146
 
+34
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+SR 916.404
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+SR 919.117.71
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6117).
+
+Direktzahlungsverordnung
+
+910.13
+
+a.147 Begrenzung aufgrund der Standardarbeitskraft;
 b.
 
 Kürzung auf Grund des massgebenden Einkommens und des massgebenden
@@ -2585,28 +2616,6 @@ und den entsprechenden Vorschuss vom Bundesamt verlangen.
 des Beitragsjahres und die Schlussabrechnung mit den Auszahlungslisten über alle
 Direktzahlungsarten jeweils bis zum 1. März des folgenden Jahres ein.
 
-145
-146
-147
-148
-149
-
-34
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-SR 919.117.71
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 883).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-Direktzahlungsverordnung
-
-910.13
-
 3. Kapitel:
 Rückzug des Gesuchs, Verwaltungssanktionen und Eröffnung von
 Verfügungen
@@ -2623,7 +2632,24 @@ Kürzung und Verweigerung der Beiträge
 
 1 Die Kantone kürzen oder verweigern die Beiträge gemäss der Richtlinie der Land-
 
-wirtschaftsdirektorenkonferenz vom 27. Januar 2005 zur Kürzung der Direktzahlungen, wenn der Gesuchsteller oder die Gesuchstellerin:150
+wirtschaftsdirektorenkonferenz vom 27. Januar 2005 (Fassung vom 12. September 2008) zur Kürzung der Direktzahlungen, wenn der Gesuchsteller oder die Gesuchstellerin:150
+147
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+148 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 883).
+149 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+150 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5819).
+
+35
+
+910.13
+
+Landwirtschaft
+
 a.
 
 vorsätzlich oder fahrlässig falsche Angaben macht;
@@ -2643,15 +2669,17 @@ ihr auferlegt wurden, nicht einhält;
 
 e.
 
-landwirtschaftsrelevante Vorschriften des Gewässerschutz-, des Umweltschutz- oder des Natur- und Heimatschutzgesetzes nicht einhält.
+landwirtschaftsrelevante Vorschriften des Gewässerschutz-, des Umweltschutz- oder des Natur- und Heimatschutzgesetzes nicht einhält;
 
+f.151 die Daten nach Artikel 4 Absatz 1 der TVD-Verordnung vom 23. November
+2005152 nicht oder nicht korrekt meldet oder die Dokumente über den Tierverkehr nicht vorschriftsgemäss führt.
 2 Die Nichteinhaltung von Vorschriften nach Absatz 1 Buchstabe e muss mit einem
 
 rechtskräftigen Entscheid festgestellt werden.
 3 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen bis höchstens fünf Jahre verweigern.
-Art. 70a151
+Art. 70a153
 
 Höhere Gewalt
 
@@ -2660,6 +2688,8 @@ Höhere Gewalt
 nachweises sowie der Öko- und Ethobeiträge nicht erfüllt, so kann der Kanton auf
 die Kürzung oder Verweigerung der Beiträge verzichten.
 2 Als höhere Gewalt gelten insbesondere:
+
+151
 
 a.
 
@@ -2672,19 +2702,6 @@ die Enteignung eines grösseren Teils der Betriebsfläche, wenn die Enteignung b
 c.
 
 die Zerstörung von Stallgebäuden des Betriebs;
-
-150
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6117).
-151 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-35
-
-910.13
-
-Landwirtschaft
 
 d.
 
@@ -2705,10 +2722,22 @@ g.
 ausserordentliche meteorologische Vorkommnisse wie Starkniederschläge,
 Dürre, Frost, Hagelschläge oder wesentliche Abweichungen von langjährigen Mittelwerten.
 
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+152 SR 916.404
+153 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+
+36
+
+Direktzahlungsverordnung
+
+910.13
+
 3 Der Bewirtschafter oder die Bewirtschafterin muss Fälle höherer Gewalt innerhalb
 
 von zehn Tagen nach Bekannt werden der zuständigen kantonalen Behörde schriftlich melden und der Meldung die entsprechenden Beweise beilegen.
-Art. 70b152
+Art. 70b154
 
 Seuchenpolizeiliche Vorschriften
 
@@ -2732,57 +2761,48 @@ tragt sind.
 3 Es beaufsichtigt den Vollzug in den Kantonen.
 4 Es kann Vorgaben zur Ausgestaltung der Kontrolldokumente und Aufzeichnungen
 
-machen.153
+machen.155
+Art. 73156
+Art. 73a157
 
-152
+Übergangsbestimmungen zur Änderung vom 26. November 2003158
 
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4827).
-153 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-
-36
-
-Direktzahlungsverordnung
-
-910.13
-
-Art. 73154
-Art. 73a155
-
-Übergangsbestimmungen zur Änderung vom 26. November 2003156
-
-1 Für das Anbaujahr 2003–2004 gelten die Bestimmungen im Anhang des bisherigen
-
-Rechts.
+1 …159
 2 Bei Bewirtschaftern und Bewirtschafterinnen, die im letzten Jahr vor dem Inkraft-
 
 treten von Artikel 2 Absatz 1 Buchstabe c Direktzahlungen erhalten haben, ist die
 Anforderung nach Artikel 2 Absatz 1 Buchstabe c erfüllt.
-3 Bis zum 1. Januar 2007 gilt die Bestätigung einer vom Kanton beigezogenen
 
-Organisation oder einer vom Bundesamt für Metrologie und Akkreditierung nach
-EN 45004 bzw. ISO/IEC 17020 akkreditierten Inspektionsstelle mit dem entsprechenden akkreditierten Geltungsbereich als Nachweis nach Artikel 16 Absatz 2.
-4 Bei Betrieben, deren Arbeitsbedarf nach Artikel 18 Absatz 2 im Jahr 2004 weniger
+154
+155
+156
+157
+158
+159
 
-als 0,25 SAK beträgt, erhalten die Bewirtschafter und Bewirtschafterinnen die
-Direktzahlung noch bis am 31. Dezember 2004, wenn:
-a.
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4827).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5321).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5321).
+AS 2003 5321
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 3777).
 
-der Betrieb im Jahr 2003 einen Arbeitsbedarf von mindestens 0,3 SAK ausgewiesen hat;
+37
 
-b.
+910.13
 
-der Betrieb im Jahr 2004 einen Arbeitsbedarf von mindestens 0,2 SAK ausweist; und
+Landwirtschaft
 
-c.
+3 und 4 …160
 
-der Bewirtschafter oder die Bewirtschafterin des Betriebes im Jahr 2003 Direktzahlungen erhalten hat und im Jahr 2004 die übrigen Voraussetzungen
-zur Ausrichtung der Direktzahlungen erfüllt.
+Art. 73b161
 
-Art. 73b157
-
-Übergangsbestimmungen zur Änderung vom 14. November 2007158
+Übergangsbestimmungen zur Änderung vom 14. November 2007162
 
 1 Bei Dauerkulturen, die am 1. Januar 2008 bereits bestehen, muss die minimale
 
@@ -2791,34 +2811,73 @@ ordentlichen Nutzungsdauer erhöht werden.
 2 Für das Anbaujahr 2007–2008 sind die Bestimmungen zum ökologischen Leis-
 
 tungsnachweis nach bisherigem Recht anwendbar.
+Art. 73c163
+
+Übergangsbestimmung zur Änderung vom 25. Juni 2008
+
+1 Bewirtschafter und Bewirtschafterinnen erhalten bis Ende 2011 den Beitrag für die
+
+Tierhaltung unter erschwerenden Produktionsbedingungen, den sie im Jahr 2008
+erhalten haben, wenn:
+a.
+
+ihre Beiträge für die Tierhaltung unter erschwerenden Produktionsbedingungen infolge Umstellung auf die Beitragsbegrenzung nach Artikel 30 trotz erhöhter Ansätze tiefer sind als im Jahr 2008;
+
+b.
+
+sie alle Voraussetzungen zur Ausrichtung der Beiträge erfüllen;
+
+c.
+
+ihre Direktzahlungen nicht nach Artikel 22 oder 23 gekürzt werden; oder
+
+d.
+
+ihre Direktzahlungen nicht um mehr als 3000 Franken nach Artikel 70 gekürzt werden.
+
+2 Bei einer wesentlichen Änderung der Betriebsverhältnisse gilt das neue Recht. Als
+
+wesentliche Änderungen gelten insbesondere:
+a.
+
+die Erhöhung oder die Reduktion der landwirtschaftlichen Nutzfläche um
+mehr als 5 ha;
+
+b.
+
+die Erhöhung oder die Reduktion des Bestandes an Raufutter verzehrenden
+Nutztieren um mehr als 5 RGVE.
+
+Art. 73d164
 Art. 74
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-154
-155
-156
-157
-158
+160
+161
+162
+163
+164
 
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5321).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5321).
-AS 2003 5321
+38
+
+Aufgehoben durch Ziff. I der V vom 25. Juni 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 3777).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
 AS 2007 6117
-
-37
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3777).
+Eingefügt durch Ziff. I der V vom 25. Juni 2008 (AS 2008 3777). Aufgehoben durch
+Ziff. I der V vom 6. Mai 2009, mit Wirkung seit 1. Jan. 2009 (AS 2009 2575).
 
 910.13
 
-Landwirtschaft
+Direktzahlungsverordnung
 
-Anhang159
+Anhang165
 (1. Tit., 3. Kap.)
 
 Ökologischer Leistungsnachweis: technische Regeln
@@ -2844,9 +2903,7 @@ Betriebsfläche, landwirtschaftliche Nutzfläche, Parzellenplan, Parzellenverzei
 
 b.
 
-Angaben über die Kulturen, die Fruchtfolge, die Bodenbearbeitung, die
-Düngung, den Pflanzenschutz und bei Ackerkulturen die Erntedaten und
--erträge;
+Angaben über die Kulturen, die Fruchtfolge, die Bodenbearbeitung, die Düngung, den Pflanzenschutz und bei Ackerkulturen die Erntedaten und -erträge;
 
 c.
 
@@ -2865,7 +2922,7 @@ Nährstoffbilanz
 1 Mittels der Nährstoffbilanz ist zu zeigen, dass kein überschüssiger Stickstoff oder
 
 Phosphor verwendet wird. Für die Bilanzierung gilt die Methode «Suisse-Bilanz»
-des Bundesamts für Landwirtschaft und der AGRIDEA oder eine gleichwertige
+des Bundesamts für Landwirtschaft und der AGRIDEA166 oder eine gleichwertige
 Berechnungsmethode.
 2 Werden bewilligungspflichtige Bauten, die eine Ausdehnung des Nutztierbestandes
 
@@ -2873,16 +2930,18 @@ je Hektare düngbare Fläche zur Folge haben, erstellt, so muss nachgewiesen wer
 dass mit dem neuen Nutztierbestand und nach Einbezug von technischen Massnahmen und Abnahmeverträgen für Hofdünger eine ausgeglichene Phosphorbilanz ohne
 Fehlerbereich erreicht wird.
 
-159
-
-38
+165
 
 Fassung gemäss Ziff. II der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6117).
+166 Schweizerische Vereinigung für die Entwicklung der Landwirtschaft und des ländlichen
+Raums
 
-Direktzahlungsverordnung
+39
 
 910.13
+
+Landwirtschaft
 
 3 Die
 
@@ -2893,7 +2952,7 @@ Wiesen dürfen dabei nicht aufgedüngt werden. Vorbehalten bleibt Absatz 4.
 
 4 Betriebe, die sich in einem vom Kanton nach Artikel 29 Absatz 1 Buchstabe d der
 
-Gewässerschutzverordnung vom 28. Oktober 1998160 im Hinblick auf die Phosphorproblematik ausgeschiedenen Zuströmbereiche (Zo) befinden und einen Phosphoreigenversorgungsgrad (Quotient aus Nährstoffanfall vor Hofdüngerabgabe und
+Gewässerschutzverordnung vom 28. Oktober 1998167 im Hinblick auf die Phosphorproblematik ausgeschiedenen Zuströmbereiche (Zo) befinden und einen Phosphoreigenversorgungsgrad (Quotient aus Nährstoffanfall vor Hofdüngerabgabe und
 Nährstoffbedarf der Kulturen) grösser als 100 Prozent gemäss «Suisse-Bilanz» ausweisen, dürfen maximal 80 Prozent des Phosphorbedarfs ausbringen. Weist der
 Betrieb mittels durch die zuständige Kontrollbehörde entnommenen Bodenproben
 nach, dass sich keine Bewirtschaftungsparzelle in den Bodenversorgungsklassen D
@@ -2924,17 +2983,17 @@ Bergzone I; 1,1 DGVE/ha in der Bergzone II; 0,9 DGVE/ha in der Bergzone III und
 Betrieben mit Spezialkulturen und bodenunabhängiger Tierhaltung, auch beim
 Unterschreiten der obigen Grenzen eine Nährstoffbilanz verlangen.
 
-160
+167
+
+40
 
 SR 814.201
 
-39
-
-910.13
+Direktzahlungsverordnung
 
 2.2
 
-Landwirtschaft
+910.13
 
 Bodenanalysen
 
@@ -2981,16 +3040,15 @@ schafter oder Bewirtschafterinnen sind die verschiedenen Elemente von der zustä
 
 sen. Auf diesen dürfen keine Dünger und keine Pflanzenschutzmittel ausgebracht
 werden.
-
-40
-
-Direktzahlungsverordnung
-
-910.13
-
 4 Der Kanton kann bewilligen, dass entlang von Hecken, Feld- und Ufergehölzen
 
 kein Grün- oder Streueflächenstreifen gemäss Artikel 7 Absatz 5 Buchstabe a angelegt wird, wenn:
+41
+
+910.13
+
+Landwirtschaft
+
 a.
 
 besondere arbeitstechnische Umstände dies verlangen (z.B. geringe Feldbreite zwischen zwei Hecken); oder
@@ -3009,7 +3067,7 @@ Anrechenbare ökologische Ausgleichsflächen
 
 Die nachfolgend beschriebenen ökologischen Ausgleichsflächen sind an den ökologischen Ausgleich nach Artikel 7 Absatz 1 anrechenbar, wenn die entsprechenden
 Bedingungen und Auflagen eingehalten werden. Nicht anrechenbar sind Flächen, die
-nach Artikel 16 LBV161 von der landwirtschaftlichen Nutzfläche ausgeschlossen
+nach Artikel 16 LBV168 von der landwirtschaftlichen Nutzfläche ausgeschlossen
 sind oder nach Artikel 42 von der Beitragsberechtigung ausgeschlossen sind.
 
 3.1.1
@@ -3029,9 +3087,12 @@ Extensiv genutzte Weiden
 
 Mageres Weideland
 Bedingungen und Auflagen:
-–
 
-161
+168
+
+42
+
+–
 
 Keine Düngung (ausser durch die Weidetiere), keine Zufütterung auf der
 Weide.
@@ -3051,18 +3112,16 @@ Pflanzenschutzmittel (PSM): höchstens Einzelstockbehandlung (angemessener Pflan
 –
 
 Ausgeschlossen werden breitflächig artenarme, auf eine nicht extensive Nutzung hinweisende Bestände. Intensive Wiesenpflanzen wie ital. Raigras,
-engl. Raigras, Wiesenfuchsschwanz, Knaulgras, Wiesen- und gemeines RisSR 910.91
-
-41
-
-910.13
-
-Landwirtschaft
-
-pengras, scharfer und kriechender Hahnenfuss sowie Weissklee dominieren
+engl. Raigras, Wiesenfuchsschwanz, Knaulgras, Wiesen- und gemeines Rispengras, scharfer und kriechender Hahnenfuss sowie Weissklee dominieren
 max. 20 Prozent der Fläche. Zeigerpflanzen für Übernutzung oder Lägerflächen (wie Blacken, guter Heinrich, Brennnesseln und Disteln) dominieren
 max. 10 Prozent der Fläche.
+SR 910.91
+
+Direktzahlungsverordnung
+
 –
+
+910.13
 
 Die Flächen müssen nach der Anmeldung während mindestens sechs Jahren
 entsprechend bewirtschaftet werden.
@@ -3080,13 +3139,12 @@ Keine Düngung mit stickstoffhaltigen Mineraldüngern.
 
 –
 
-Hofdünger, Kompost und nicht stickstoffhaltige Mineraldünger nur mit
-Bewilligung der für die Forstwirtschaft zuständigen kantonalen Stellen.
+Hofdünger, Kompost und nicht stickstoffhaltige Mineraldünger nur mit Bewilligung der für die Forstwirtschaft zuständigen kantonalen Stellen.
 
 –
 
 PSM nur mit Bewilligung der für die Forstwirtschaft zuständigen kantonalen
-Stellen (Waldverordnung, vom 30. Nov. 1992162).
+Stellen (Waldverordnung, vom 30. Nov. 1992169).
 
 –
 
@@ -3109,11 +3167,6 @@ Hochstamm-Feldobstbäume
 Kernobst-, Steinobst- und Nussbäume
 Bedingungen und Auflagen:
 Es gelten die Vorschriften nach Artikel 54 mit folgenden Ausnahmen:
-
-162
-
-42
-
 –
 
 Die Mindestzahl von 20 Bäumen pro Betrieb wird nicht vorausgesetzt.
@@ -3122,19 +3175,16 @@ Die Mindestzahl von 20 Bäumen pro Betrieb wird nicht vorausgesetzt.
 
 Hochstamm-Feldobstbäume, die in Obstanlagen stehen, sind an den ökologischen Ausgleich nach Artikel 7 Absatz 1 anrechenbar.
 
-SR 921.01
-
-Direktzahlungsverordnung
-
 3.1.2.4
-
-910.13
 
 Einheimische standortgerechte Einzelbäume und Alleen
 
 Eichen, Ulmen, Linden, Obstbäume, Weiden, Nadelbäume und
 andere einheimische Bäume
 Bedingungen und Auflagen:
+
+169
+
 –
 
 Abstand zwischen zwei anrechenbaren Bäumen: mindestens 10 m.
@@ -3147,8 +3197,15 @@ Keine Düngung auf der Fläche unter den Bäumen im Radius von mindestens
 –
 
 Umrechnung in ökologische Ausgleichsfläche: 1 Are pro Baum.
+SR 921.01
+
+43
+
+910.13
 
 3.1.2.5
+
+Landwirtschaft
 
 Wassergraben, Tümpel, Teich
 
@@ -3203,12 +3260,6 @@ Bedingungen und Auflagen:
 
 Keine Düngung und keine landwirtschaftliche Nutzung.
 
-43
-
-910.13
-
-Landwirtschaft
-
 –
 
 Keine PSM.
@@ -3225,7 +3276,13 @@ Breite: Grundsätzlich Standardbreite von 3 m; für Trockenmauern auf der Grenze
 der Betriebsfläche oder für solche mit nur einem Grün- oder Streueflächenstreifen:
 1,5 m.
 
+44
+
+Direktzahlungsverordnung
+
 3.1.2.8
+
+910.13
 
 Rebflächen mit natürlicher Artenvielfalt
 
@@ -3250,19 +3307,20 @@ Bodenbearbeitung in den Fahrgassen: oberflächliches Einarbeiten des organischen
 
 –
 
-Pflanzenschutzmittel: nur Blattherbizide im Unterstockbereich und für Einzelstockbehandlungen bei Problemunkräutern. Nur biologische und biotechnische Methoden gegen Insekten, Milben und Pilzkrankheiten oder chemisch-synthetische Produkte der Klasse N (schonend für Raubmilben,
+Pflanzenschutzmittel: nur Blattherbizide im Unterstockbereich und für Einzelstockbehandlungen bei Problemunkräutern. Nur biologische und biotechnische Methoden gegen Insekten, Milben und Pilzkrankheiten oder
+chemisch-synthetische Produkte der Klasse N (schonend für Raubmilben,
 Bienen und Parasitoide) zulässig.
 
 –
 
-Die ordentliche Bewirtschaftung der Reben hinsichtlich Stockpflege,
-Bodenunterhalt, Pflanzenschutz, Traubenbehang und Ernte muss gewährleistet sein.
+Die ordentliche Bewirtschaftung der Reben hinsichtlich Stockpflege, Bodenunterhalt, Pflanzenschutz, Traubenbehang und Ernte muss gewährleistet
+sein.
 
 –
 
-Wendezonen und private Zufahrtswege (Böschungen, an Rebflächen
-angrenzende bewachsene Flächen): Bodenbedeckung mit natürlicher Vegetation. Ein jährlicher Schnitt kurz vor der Weinernte erlaubt. Es dürfen keine
-Dünger und Pflanzenschutzmittel ausgebracht werden, Einzelstockbehandlungen von Problempflanzen sind zulässig.
+Wendezonen und private Zufahrtswege (Böschungen, an Rebflächen angrenzende bewachsene Flächen): Bodenbedeckung mit natürlicher Vegetation.
+Ein jährlicher Schnitt kurz vor der Weinernte erlaubt. Es dürfen keine Dünger und Pflanzenschutzmittel ausgebracht werden, Einzelstockbehandlungen
+von Problempflanzen sind zulässig.
 
 Ausschlusskriterien:
 Rebflächen mit natürlicher Artenvielfalt (Rebfläche und Wendezonen) sind nicht
@@ -3276,18 +3334,22 @@ Gesamtanteil an Fettwiesengräsern (vor allem Lolium perenne, Poa pratensis, Fes
 Anteil invasiver Neophyten von mehr als 5 Prozent der Gesamtfläche.
 
 Teilflächen können ausgeschlossen werden.
-44
-
-Direktzahlungsverordnung
-
-910.13
-
 Ausnahmen
 Flächen, welche die Qualitätskriterien der Öko-Qualitätsverordnung vom
-4. April 2001163 erfüllen, können von der Anforderung der Bodenbedeckung und der
+4. April 2001170 erfüllen, können von der Anforderung der Bodenbedeckung und der
 Bodenbearbeitung abweichen, sofern alle anderen Bedingungen erfüllt sind. Im
 Einvernehmen mit dem kantonalen Naturschutzamt kann der Kanton zur Förderung
 besonderer Arten weitere Ausnahmen von den obgenannten Grundsätzen bewilligen.
+
+170
+
+SR 910.14
+
+45
+
+910.13
+
+Landwirtschaft
 
 3.1.2.9
 
@@ -3325,7 +3387,7 @@ Maximaler Anteil der Hauptkulturen
 Betriebe mit mehr als 3 ha offener Ackerfläche wie folgt beschränkt:
 in Prozent
 
-163
+46
 
 a.
 
@@ -3344,16 +3406,6 @@ c.
 Mais
 
 40
-
-SR 910.14
-
-45
-
-910.13
-
-Landwirtschaft
-
-in Prozent
 
 d.
 
@@ -3396,6 +3448,12 @@ j.
 Sojabohnen
 
 25
+
+Direktzahlungsverordnung
+
+910.13
+
+in Prozent
 
 k.
 
@@ -3445,14 +3503,8 @@ werden.
 
 liegen.
 
-46
-
-Direktzahlungsverordnung
-
 5
 5.1
-
-910.13
 
 Geeigneter Bodenschutz
 Bodenbedeckung
@@ -3471,15 +3523,20 @@ Ansaat von Zwischenfutter oder Gründüngung vor dem 15. September bzw.
 werden. Das Zwischenfutter oder die Gründüngung müssen bis mindestens
 am 15. November erhalten bleiben.
 
+47
+
+910.13
+
 5.2
+
+Landwirtschaft
 
 Erosionsschutz
 
 1 Es dürfen keine wiederholten Bodenabträge auf der landwirtschaftlichen Nutzflä-
 
 che des Betriebes auftreten, wo angepasste Massnahmen zur Erosionsbekämpfung
-fehlen. Als angepasste Massnahmen gilt die Bewirtschaftung nach einem mehrjährigen Plan zur Verhinderung der Erosion. Der Plan wird von einer vom Kanton
-bezeichneten Stelle gemeinsam mit dem Bewirtschafter erstellt. Er beinhaltet eine
+fehlen. Als angepasste Massnahmen gilt die Bewirtschaftung nach einem mehrjährigen Plan zur Verhinderung der Erosion. Der Plan wird von einer vom Kanton bezeichneten Stelle gemeinsam mit dem Bewirtschafter erstellt. Er beinhaltet eine
 Situationsanalyse (Identifikation der Erosionsprobleme, Fruchtfolge, Bodenbearbeitung, Neigung und Bodenstruktur der Parzellen etc.) und einen Umsetzungsplan.
 2 Obst-, Beeren- und Rebbau: Die vom Bundesamt anerkannten kulturspezifischen
 
@@ -3503,13 +3560,6 @@ ausgeschlossen sind, Sonderbewilligungen nach Ziffer 6.4 erteilen.
 3 Von Einschränkungen nach den Ziffern 6.2 und 6.3 ausgenommen sind Flächen
 
 mit Versuchen. Die schriftliche Vereinbarung zwischen Gesuchsteller oder Gesuchstellerin und Bewirtschafter oder Bewirtschafterin ist zusammen mit dem Versuchsbeschrieb der kantonalen Fachstelle für Pflanzenschutz zuzustellen.
-
-47
-
-910.13
-
-Landwirtschaft
-
 4 Für den Pflanzenschutz ab 2011 eingesetzte zapfwellenangetriebene oder selbstfah-
 
 rende Geräte mit einem Behälter von mehr als 350 Liter Inhalt müssen mit einem
@@ -3529,6 +3579,13 @@ unbehandeltes Kontrollfenster anzulegen.
 3 Der Einsatz von Herbiziden im Vorauflauf-Verfahren oder im Grünland und von
 
 insektiziden Spritzmitteln ist in den in der Tabelle aufgeführten Fällen gestattet.
+
+48
+
+910.13
+
+Direktzahlungsverordnung
+
 Kultur
 
 Vorauflauf-Herbizide
@@ -3577,10 +3634,12 @@ Nur mit Produkten, die unter Ziffer
 5. Rüben
 
 5.1
+Bandbehandlung, oder breitflächige Anwendung nur nach
+Auflaufen der Unkräuter
+
 5.2
-Bandbehandlung.oder breitflächige Nach Erreichen der Schadschwelle
-Anwendung nur nach Auflaufen der gegen Blattläuse: nur mit Produkten,
-Unkräuter
+Nach Erreichen der Schadschwelle
+gegen Blattläuse: nur mit Produkten,
 die unter Ziffer 6.5 aufgelistet sind.
 
 6. Eiweisserbsen, 6.1
@@ -3589,7 +3648,7 @@ Bandbehandlung, teil- oder breitSoja, Sonnenflächige Anwendung
 blumen, Tabak
 7. Grünfläche
 
-48
+6.3
 
 6.2
 Nach Erreichen der Schadschwelle
@@ -3602,12 +3661,6 @@ In Kunstwiesen: Flächenbehandlung mit selektiven Herbiziden erlaubt.
 In Dauergrünland: Flächenbehandlung mit selektiven Herbiziden bei mehr
 als 20 Prozent der Dauergrünfläche (pro Jahr und Betrieb; exklusiv ökol.
 Ausgleichsflächen) nur mit Sonderbewilligung.
-
-Direktzahlungsverordnung
-
-6.3
-
-910.13
 
 Vorschriften für die Spezialkulturen
 
@@ -3622,6 +3675,12 @@ Sonderbewilligungen
 
 Weisungen, herausgegeben von der Konferenz der kantonalen Pflanzenschutzdienste, erteilt werden. Diese werden in Form von Einzelbewilligungen oder in
 epidemischen Fällen als Bewilligungen für räumlich begrenzte Gebiete erteilt. Sie
+49
+
+910.13
+
+Landwirtschaft
+
 müssen schriftlich ausgestellt und zeitlich befristet werden und beinhalten Angaben
 zur Anlage unbehandelter Kontrollfenster. Einzelbewilligungen sind in der Regel
 mit einer Beratung der zuständigen Fachstelle zu verbinden.
@@ -3640,13 +3699,15 @@ Pflanzenschutzmittel für den Acker- und Futterbau
 
 1 Im Rahmen des ökologischen Leistungsnachweises können Pflanzenschutzmittel,
 
-die nach der Pflanzenschutzmittelverordnung vom 18. Mai 2005164 bewilligt sind
+die nach der Pflanzenschutzmittelverordnung vom 18. Mai 2005171 bewilligt sind
 und nicht unter Absatz 2 erwähnt werden, unter Berücksichtigung der Verwendungsvorschriften frei eingesetzt werden.
 2 Die Verwendung der folgenden Pflanzenschutzmittel für die betreffenden Indika-
 
 tionen bedarf im Rahmen des ökologischen Leistungsnachweises einer Sonderbewilligung nach Ziffer 6.4:
 
-164
+171
+
+50
 
 a.
 
@@ -3663,20 +3724,16 @@ Insektizide:
 1. Getreidehähnchen: sämtliche Pflanzenschutzmittel mit Ausnahme derjenigen auf der Basis von Diflubenzuron und Teflubenzuron,
 2. Kartoffelkäfer: sämtliche Pflanzenschutzmittel mit Ausnahme derjenigen auf der Basis von Novaluron, Teflubenzuron, Hexaflumuron, und
 Spinosad oder auf der Basis von Bacillus thuringiensis,
-SR 916.161
-
-49
-
-910.13
-
-Landwirtschaft
-
-3.
-
-Blattläuse auf Leguminosen, Tabak, Rüben und Sonnenblumen: sämtliche Pflanzenschutzmittel mit Ausnahme derjenigen auf der Basis von
+3. Blattläuse auf Leguminosen, Tabak, Rüben und Sonnenblumen: sämtliche Pflanzenschutzmittel mit Ausnahme derjenigen auf der Basis von
 Primicarb, Pymetrozin und Triazamat.
 
+SR 916.161
+
+Direktzahlungsverordnung
+
 7
+
+910.13
 
 Ausnahmen für die Produktion von Saat- und Pflanzgut
 
@@ -3689,7 +3746,7 @@ Maximal zwei Anbaujahre hintereinander.
 
 – Pflanzenschutz
 
-CCC ist für Vermehrungssaatgut auf den Stufen Prebasis,
+CCC172 ist für Vermehrungssaatgut auf den Stufen Prebasis,
 Basis und Z1 gemäss den Sortenempfehlungen erlaubt.
 
 2. Saatkartoffeln
@@ -3732,4 +3789,14 @@ kürzen. Die Flächen bleiben an den für den ökologischen
 Leistungsnachweis obligatorischen ökologischen Ausgleich
 anrechenbar.
 
-50
+172
+
+Chlorcholinchlorid
+
+51
+
+910.13
+
+52
+
+Landwirtschaft
