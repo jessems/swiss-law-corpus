@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.113"
 title: "Verordnung über das Rechnungswesen und die übrige Führungsunterstützung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/2300/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/800"
 format: "pdf"
 ---
@@ -407,14 +407,13 @@ kantonalen Gesetz über Wildschutz, Vogelschutz und Jagd (Jagdverordnung) vom 28
 1) AGS Bd. 14 S. 423; 1995 S. 193; 1997 S. 236, 395; 1998 S. 314; 2000 S. 23;
 
 2001 S. 41; 2003 S. 244; (SAR 611.111)
-2) AGS Bd. 7 S. 109, 351; Bd. 8 S. 380; Bd. 9 S. 655; Bd. 13 S. 159 (SAR
-
-271.161)
+Bd. 7 S. 109, 351; Bd. 8 S. 380; Bd. 9 S. 655; Bd. 13 S. 159
+(SAR 271.161)
 3) AGS Bd. 3 S. 282; Bd. 7 S. 444 (SAR 396.151)
 4) AGS Bd. 6 S. 278; Bd. 11 S. 125; 2001 S. 21 (SAR 231.111)
 5) AGS Bd. 7 S. 326; Bd. 8 S. 718; Bd. 10 S. 421, 451, 516; Bd. 11 S. 533; Bd. 12
-
 S. 219, 641; 2001 S. 22; 2004 S. 46 (SAR 933.111)
+2) AGS
 
 8
 
@@ -525,11 +524,11 @@ Verweisung publiziert. Sie kann beim Departement Finanzen und
 Ressourcen oder der Staatskanzlei eingesehen beziehungsweise bezogen
 werden.
 
-1) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+1) Fassung gemäss Verordnung vom 5. November 2008, in Kraft seit 1. Januar
 
-2008 (AGS 2007 S. 528).
-2) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+2009 (AGS 2008 S. 504).
+2) Fassung gemäss Verordnung vom 5. November 2008, in Kraft seit 1. Januar
 
-2008 (AGS 2007 S. 528).
+2009 (AGS 2008 S. 504).
 
 11
