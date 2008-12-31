@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.11"
 title: "Dekret über die politischen Rechte"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128994/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22981"
 format: "pdf"
 ---
@@ -440,7 +440,8 @@ Montag) vor dem Wahltag bei der Staatskanzlei eingetroffen sein.
 2 Die neu für ein Amt kandidierenden Personen müssen der Bewerbung schriftlich zustimmen.
 3 Für die Anmeldung gelten sinngemäss Artikel 2 Absatz 4 und Artikel 3; jeder Wahlvorschlag muss
 
-jedoch von mindestens zehn im Amtsbezirk wohnhaften Stimmberechtigten unterzeichnet sein.
+jedoch von mindestens zehn im Verwaltungskreis [Fassung vom 28. 3. 2006] wohnhaften
+Stimmberechtigten unterzeichnet sein.
 Art. 28
 2. Bereinigung [Fassung vom 1. 9. 1998]
 Die Staatskanzlei prüft und bereinigt die eingelangten Anmeldungen. Die Absätze 1 und 2 von Artikel 6
@@ -455,11 +456,11 @@ nur eine gültige Anmeldung vorliegt.
 gültig Angemeldeten als gewählt erklärt; für die Besetzung der restlichen Stellen gilt Artikel 30.
 Art. 30
 Fehlen von Anmeldungen
-Werden in einem Amtsbezirk für eine Wahl keine Kandidaten form- und fristgerecht angemeldet oder
-enthalten die bereinigten Anmeldungen weniger Kandidaten, als Stellen zu besetzen oder Sitze zu
-vergeben sind, so wird für die noch zu besetzenden Stellen oder Sitze das Verfahren gemäss den Artikeln
-27–29 wiederholt. Der Wahltag wird jedoch erst festgesetzt, wenn Aussicht auf eine Anmeldung wählbarer
-Kandidaten besteht.
+Werden in einem Verwaltungskreis [Fassung vom 28. 3. 2006] für eine Wahl keine Kandidaten form- und
+fristgerecht angemeldet oder enthalten die bereinigten Anmeldungen weniger Kandidaten, als Stellen zu
+besetzen oder Sitze zu vergeben sind, so wird für die noch zu besetzenden Stellen oder Sitze das
+Verfahren gemäss den Artikeln 27–29 wiederholt. Der Wahltag wird jedoch erst festgesetzt, wenn Aussicht
+auf eine Anmeldung wählbarer Kandidaten besteht.
 
 Art. 30a [Eingefügt am 3. 2. 1987]
 Rückzug von Anmeldungen
@@ -496,7 +497,8 @@ Art. 32c [Eingefügt am 1. 9. 1998]
 müssen spätestens am Freitag nach dem ersten Wahlgang bei der Staatskanzlei eingetroffen sein.
 2 Für die Anmeldung gelten sinngemäss Artikel 2 Absatz 4 und Artikel 3; jeder Wahlvorschlag muss
 
-jedoch von mindestens zehn im Amtsbezirk wohnhaften Stimmberechtigten unterzeichnet sein.
+jedoch von mindestens zehn im Verwaltungskreis [Fassung vom 28. 3. 2006] wohnhaften
+Stimmberechtigten unterzeichnet sein.
 Art. 32d [Eingefügt am 1. 9. 1998]
 4. Stille Wahl
 Der Regierungsrat erklärt die angemeldeten Kandidierenden als gewählt, wenn für jede zu besetzende
@@ -513,8 +515,8 @@ Anordnung des Wahltages
 1 Die Gesamterneuerungswahlen werden durch den Regierungsrat gemäss Artikel 45 des Gesetzes über
 
 die politischen Rechte angeordnet.
-2 Der Regierungsstatthalter ordnet die Ersatzwahlen an.
 
+2 Der Regierungsstatthalter ordnet die Ersatzwahlen an.
 3 Der Wahltag wird zusammen mit den massgebenden Vorschriften im Amtsblatt sowie in den
 
 Amtsanzeigern oder auf ortsübliche Weise bekanntgegeben.
@@ -563,9 +565,9 @@ Vorgeschlagener auf sämtlichen Vorschlägen gestrichen.
 
 Teilzeitstelle oder für mehrere Teilzeitstellen mit verschiedenen Beschäftigungsgraden vorgeschlagen
 werden, fordert der Regierungsstatthalter unverzüglich auf, bis zum 58. Tag vor dem Wahltag zu erklären,
-für welche Stelle die Anmmeldung gelten soll. Ist eine Erklärung innert der angesetzten Frist nicht
-erhältlich, so sind die Anmeldungen ungültig [Durch die Redaktionskommission am 8. Dezember 2000 in
-Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]. [Eingefügt am 6. 6. 2000]
+für welche Stelle die Anmeldung gelten soll. Ist eine Erklärung innert der angesetzten Frist nicht erhältlich,
+so sind die Anmeldungen ungültig [Durch die Redaktionskommission am 8. Dezember 2000 in Anwendung von
+Artikel 25 des Publikationsgesetzes berichtigt.]. [Eingefügt am 6. 6. 2000]
 Art. 36a [Eingefügt am 16. 3. 1995]
 Stille Wahlen
 1 Wenn für jede zu besetzende Stelle nur je eine gültige Anmeldung vorliegt, so finden stille Wahlen statt.
@@ -704,3 +706,5 @@ BAG 04–11, in Kraft am 1. 1. 2006
 BAG 05–44, in Kraft am 1. 1. 2006
 18.4.2005 D
 BAG 05–75, in Kraft am 1. 1. 2006
+28.3.2006 D
+BAG 08–135, in Kraft am 1. 1. 2009

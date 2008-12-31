@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.11"
 title: "Dekret über die politischen Rechte"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128994/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22981"
 format: "pdf"
 ---
@@ -439,8 +439,8 @@ deuxième jour (le neuvième lundi) précédant le scrutin.
 des candidats sortants.
 3 L'article 2, 4e alinéa et l'article 3 s'appliquent par analogie au dépôt des candidatures; chaque acte de
 
-candidature doit toutefois porter la signature d'au moins dix électeurs ou électrices domiciliés dans le
-district.
+candidature doit toutefois porter la signature d'au moins dix électeurs ou électrices domiciliés dans
+l'arrondissement administratif [Teneur du 28. 3. 2006] .
 Art. 28
 2. Mise au point [Teneur du 1. 9. 1998]
 La Chancellerie d'Etat examine et met au point les candidatures déposées. Les 1er et 2e alinéas de
@@ -455,12 +455,12 @@ exécutif déclare les candidats élus.
 déclarées élues; les postes restants sont pourvus en application de l'article 30.
 Art. 30
 Manque de candidatures
-Si, dans un district, il n'y a pas de candidat qui remplisse les conditions de forme ou de délai pour se
+Si, dans un arrondissement administratif [Teneur du 28. 3. 2006] , il n'y a pas de candidat qui remplisse les
 
-présenter à une élection, ou si, après la mise au point des candidatures, il y a moins de candidats que de
-sièges ou de charges à repourvoir, la procédure des articles 27 à 29 est renouvelée pour les sièges ou
-charges demeurés vacants. Cependant la date du scrutin n'est fixée que si l'on peut prévoir que des
-candidats éligibles se présentent.
+conditions de forme ou de délai pour se présenter à une élection, ou si, après la mise au point des
+candidatures, il y a moins de candidats que de sièges ou de charges à repourvoir, la procédure des
+articles 27 à 29 est renouvelée pour les sièges ou charges demeurés vacants. Cependant la date du
+scrutin n'est fixée que si l'on peut prévoir que des candidats éligibles se présentent.
 Art. 30a [Introduit le 3. 2. 1987]
 Retrait de candidatures
 1 Les retraits de candidatures doivent avoir été annoncés à la Chancellerie d'Etat au plus tard le
@@ -503,8 +503,8 @@ Art. 32c [Introduit le 1. 9. 1998]
 déposées à la Chancellerie d'Etat au plus tard le vendredi qui suit le premier tour de scrutin.
 2 L'article 2, 4e alinéa et l'article 3 s'appliquent par analogie au dépôt des candidatures; chaque acte de
 
-candidature doit toutefois porter la signature d'au moins dix électeurs ou électrices domiciliés dans le
-district.
+candidature doit toutefois porter la signature d'au moins dix électeurs ou électrices domiciliés dans
+l'arrondissement administratif [Teneur du 28. 3. 2006] .
 Art. 32d [Introduit le 1. 9. 1998]
 4. Election tacite
 Lorsqu'une seule candidature valable a été déposée pour chacun des mandats à pourvoir, le Conseilexécutif déclare les candidats élus.
@@ -695,8 +695,8 @@ BL 1981/158; en vigueur dès le 1. 1. 1982
 BL 1987/65; en vigueur dès le 1. 7. 1987
 22.6.1993 D
 BL 1993/431; en vigueur dès le 1. 1. 1994
-
 16.3.1995 D
+
 ROB 95–68 (art. 29); D sur l'organisation des autorités judiciaires et du Ministère public; en vigueur dès le
 1. 1. 1997 [ACE no2348 du 6. 9. 1995]
 1.9.1998 D
@@ -710,3 +710,5 @@ ROB 04–11; en vigueur dès le 1. 1. 2006
 ROB 05–44; en vigueur dès le 1. 1. 2006
 18.4.2005 D
 ROB 05–75; en vigueur dès le 1. 1. 2006
+28.3.2006 D
+ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2009
