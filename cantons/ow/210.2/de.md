@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.2"
 title: "Gesetz betreffend Ergänzung des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "1914-04-26"
-source: "https://www.lexfind.ch/tolv/65495/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12684"
 format: "pdf"
 ---
@@ -35,38 +35,32 @@ Art. 1
 
 Die Tilgung der Übergriffe von Altgülten ist gleichzeitig mit der
 Grundbuchbereinigung durchzuführen.
-
 2
 
 In der Bereinigungspublikation ist der Tatsache, dass Gültübergriffe zu
 tilgen sind, Erwähnung zu tun.
-
 3
 
 Soweit die Grundbuchbereinigung schon stattgefunden hat, ohne dass die
 bestehenden Übergriffe getilgt worden sind, ist das Tilgungsverfahren innert
 zwei Jahren nach Inkrafttreten dieses Gesetzes nachzuholen.
-
 4
-
 Sollen Schuldbriefe oder Gülten auf einem Grundstück errichtet werden,
-das mit Übergriffen von Altgülten belastet ist, so sind diese Übergriffe vor
-der Ausstellung der Pfandtitel zu tilgen.
-Art. 2
+das mit Übergriffen von Altgülten belastet ist, so sind diese Übergriffe vor der
+Ausstellung der Pfandtitel zu tilgen.
 
+Art. 2
 1
 
 Alle Übergriffe von Altgülten werden, soweit deren Betrag die Hälfte des
 wahren Wertes des zinsenden Unterpfandes nicht überschreitet, als
 materiell wertlos, grundsätzlich als erloschen erklärt und getilgt.
-
 2
 
 Grundlegend für die Wertbestimmung dieser Unterpfänder ist die letzte
 innert dem Zeitraume von zehn Jahren vollzogene amtliche Schatzung des
 Grundstückes, sofern nicht seit jener Zeit eine wesentliche Veränderung des
 Wertes desselben eingetreten ist.
-
 3
 
 Wenn der Betrag der Altgülten das zinsende Grundstück nach der
@@ -74,7 +68,8 @@ Würdigung der Grundbuchkommission nicht höher als auf die Hälfte
 belastet, so muss keine Schatzung angeordnet werden, sofern eine solche
 nicht von einem Interessenten verlangt wird.
 
-G betreffend Ergänzung des EG zum ZGB
+Gesetz betreffend Ergänzung des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch
 
 210.2
 
@@ -95,15 +90,12 @@ Art. 5
 
 Für die Ablösung sind die Besitzer des zinsenden und der durch Übergriffe
 belasteten Grundstücke zu gleichen Teilen solidarisch haftbar.
-
 2
-
 Jeder derselben kann sich von der Mithaftbarkeit befreien, indem er
 entweder die ganze Gült zum Nennwert übernimmt oder die Versteigerung
 derselben verlangt, in welchem Falle eine allfällige Differenz zwischen Erlös
 und Nennwert vom Gültinhaber und von den Besitzern aller belasteten
 Liegenschaften zu tragen ist.
-
 3
 
 Die Kantonalbank wird, soweit notwendig und soweit Sicherheit geboten
@@ -116,7 +108,6 @@ Auszuge beim Grundbuchführer, auf dessen Aufforderung hin, gegen
 Quittung zu deponieren. Wird dieser Aufforderung innert 14 Tagen nicht
 Folge geleistet, so gilt dies als Verzicht auf die Übergriffsrechte.
 Art. 7
-
 1
 
 Der Besitzer des der Grundbuchbereinigung unterzogenen Grundstückes
@@ -124,16 +115,14 @@ hat die mutmasslichen Kosten des Verfahrens vorzuschiessen, ist dann aber
 berechtigt, die Eigentümer der Grundstücke, welche von Übergriffen befreit
 werden, im Verhältnis zu den in Betracht kommenden Summen zur
 Rückvergütung anzuhalten.
-
 2
 
 Die Kosten der nach Art. 3 verlangten amtlichen Schatzung sind von
 demjenigen Interessenten vorzuschiessen, welcher sie verlangt.
-
 3
 
-Entstehen über die Kostendeckung Anstände, so entscheidet darüber
-endgültig die Grundbuchkommission.
+Entstehen über die Kostendeckung Anstände, so entscheidet darüber die
+Grundbuchkommission.2
 
 II. Zusammenlegung der Altgültposten
 Art. 8
@@ -141,7 +130,8 @@ Altgültposten und Auszüge aus Altgülten von Beträgen unter Fr. 100.– sind,
 wo und soweit die Grundbuchkommission dies im Interesse der Ordnung
 oder der Hebung des Gültkredites nützlich erachtet, anlässlich der
 
-G betreffend Ergänzung des EG zum ZGB
+Gesetz betreffend Ergänzung des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch
 
 210.2
 
@@ -158,7 +148,6 @@ Der Kantonalbank ist vorbehalten, nach Möglichkeit durch Gewährung von
 vorübergehenden Darlehen zu einem Zinsfusse, welcher für den Schuldner
 und Gläubiger Verluste vermeidet, die Zusammenlegung der Gülten zu
 unterstützen.
-
 2
 
 Auf jeden Fall sind zu diesem Zwecke gewährte Darlehen mit Annuitäten
@@ -172,7 +161,7 @@ Es dürfen keine Auszüge aus Altgülten von Beträgen unter Fr. 200.–
 ausgefertigt werden.
 
 III. Revision von Art. 174 des Einführungsgesetzes zum
-Zivilgesetzbuch2
+Zivilgesetzbuch3
 Art. 13
 Die fatalen Fristen für alle für die Grundbuchbereinigung notwendigen
 Eingaben an das Grundbuchamt werden vom Grundbuchführer angesetzt.
@@ -185,16 +174,26 @@ Art. 14
 
 Dieses Gesetz tritt sofort in Kraft und der Regierungsrat wird mit dessen
 Veröffentlichung beauftragt.
-
 2
-
 Der Kantonsrat erhält Vollmacht, die notwendigen Vollziehungsbestimmungen zu erlassen.
 
 Durch Schlussnahme vom 19. Mai 1914 hat der schweizerische Bundesrat
 dem vorstehenden Gesetz die Genehmigung erteilt.
 
 1
-2
 
-LB V, 224
+LB V, 224; geändert durch die Ausführungsbestimmungen über die Umsetzung der
+Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung
+von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
+
+Gesetz betreffend Ergänzung des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch
+
+2
+3
+
+210.2
+
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 6.)
 LB V, 17
