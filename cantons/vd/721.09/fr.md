@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "721.09"
 title: "LOI sur le marchepied le long des lacs et sur les plans riverains"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/99462/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19460"
 format: "pdf"
 ---
 
-Adopté le 10.05.1926, entrée en vigueur le 01.07.1926 - Etat au 01.04.2004 (en vigueur)
+Adopté le 10.05.1926, entrée en vigueur le 01.07.1926 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur le marchepied le long des lacs et sur les plans riverains
@@ -41,7 +41,9 @@ Lorsqu'il y a une grève le long du fonds riverain, la distance de 2 mètres ser
 grève.
 3
 
-Est réservé, pour le lac de Bret, le régime de la concession du 17 novembre 1915 A, ce pour la durée de celle-ci.
+A
+
+Est réservé, pour le lac de Bret, le régime de la concession du 17 novembre 1915 , ce pour la durée de celle-ci.
 
 4
 
@@ -75,28 +77,35 @@ Si, par l'érosion, la totalité du fonds riverain assujetti au marchepied est e
 s'exercer le long de la nouvelle rive formée par l'érosion, sur le fonds devenu par là riverain et sur l'espace de 2 mètres de
 largeur qui devra y être affecté.
 
+721.09
 Chapitre II
+Art. 6
+
+L. marchepied
 
 Plans riverains
 
-Art. 6 6
+6
+
 1
 
 Il sera établi, par les soins du Service des eaux, sols et assainissement, pour chaque commune riveraine de l'un des lacs
 visés à l'article premier, un plan figurant:
-1. à titre d'indication, les chemins et passages publics existant sur les rives et la zone asservie au marchepied;
-2. les limites extrêmes des constructions et clôtures sur les terrains riverains.
-Art. 7 4
+ à titre d'indication, les chemins et passages publics existant sur les rives et la zone asservie au marchepied;
+ les limites extrêmes des constructions et clôtures sur les terrains riverains.
+Art. 7
+
+4
+
 1
 
 Ce plan est soumis à une enquête publique de trente jours dans la ou les communes territoriales intéressées. Les articles 73
-et 74 LATC Asont applicables par analogie.
+A
+et 74 LATC sont applicables par analogie.
+Art. 8
 
-721.09
+5, 6
 
-L. marchepied
-
-Art. 8 5, 6
 1
 
 L'approbation du plan par le Département de la sécurité et de l'environnement, ci-après : le département emporte la
@@ -111,7 +120,7 @@ Art. 9
 
 Dispositions diverses
 
-6
+6, 7
 
 1
 
@@ -124,13 +133,19 @@ si le projet n'empiète pas sur l'espace réservé audit article et ne dépasse 
 Si, lors de la communication par la municipalité au département d'un projet de construction ou de reconstruction, le plan
 riverain de la commune n'est pas encore établi et approuvé, le département le fera dresser et déposer à l'enquête dans
 les 30 jours, et l'examen du projet de construction ou de reconstruction par le département sera différé jusqu'après
-l'approbation du plan riverain par le Conseil d'Etat.
-Art. 10 6
+l'approbation du plan riverain.
+Art. 10
+
+6
+
 1
 
 L'établissement de clôtures le long des lacs visés à l'article premier est de même subordonné à l'autorisation préalable du
 département, qui veillera à ce que les prescriptions des articles 1er, 6 alinéa 2, 8 alinéa 1 et 13, soient observées.
-Art. 11 3
+Art. 11
+
+3
+
 1
 
 Les constructions ou clôtures qui, depuis l'entrée en vigueur de la présente loi, seraient élevées en contravention aux
@@ -163,10 +178,16 @@ système de clôture dangereux.
 
 Sont aussi interdites les clôtures qui, par leur hauteur ou leur aspect, dépareraient le paysage.
 
+721.09
+
+Police des eaux, utilisation des eaux publiques
+
 Art. 14
 1
 
-En application de la loi sur l'expropriation A, le Conseil d'Etat est autorisé à conférer le droit d'expropriation à une ou
+A
+
+En application de la loi sur l'expropriation , le Conseil d'Etat est autorisé à conférer le droit d'expropriation à une ou
 plusieurs communes, à un ou plusieurs villages ou hameaux ayant une organisation autonome, pour l'établissement d'un
 chemin public sur la zone riveraine visée à l'article premier ou pour assurer au public, à titre de servitude, l'utilisation du
 passage sur cette zone.
@@ -179,17 +200,13 @@ par l'acquisition du fonds, soit en asservissant la propriété privée à l'obl
 naturel.
 Art. 16
 1
-2
 
 Il ne sera plus accordé de concession de grève pour des constructions.
 
+2
+
 Des concessions pourront toutefois être octroyées pour l'établissement de ports, de jetées ou d'ouvrages de défense contre
 l'érosion, moyennant qu'un passage public soit réservé le long de la rive, et que la vue dès ce passage soit sauvegardée.
-
-Police des eaux, utilisation des eaux publiques
-
-721.09
-
 3
 
 La règle posée au premier alinéa ne s'applique pas aux constructions pour des oeuvres d'utilité publique (quais publics,
@@ -202,8 +219,11 @@ Art. 17
 1
 
 La prohibition découlant de l'article 8 ne porte pas atteinte aux droits des communes d'établir et de faire approuver des
-plans d'alignement pour voies publiques, en conformité du titre II de la loi sur la police des constructions A.
-Art. 18 2
+A
+plans d'alignement pour voies publiques, en conformité du titre II de la loi sur la police des constructions .
+Art. 18
+
+2
 
 …
 
@@ -213,18 +233,21 @@ Art. 19
 L'Etat peut subventionner les communes ou fractions de communes pour les expropriations prévues aux articles 14, 15 et
 18.
 2
-
-Ces subventions sont fixées en tenant compte de la situation financière de la commune ou fraction de commune.
-
 3
 
-Les dispositions de la loi sur les routes Aconcernant la participation de l'Etat sont au surplus applicables à ces subventions.
+Ces subventions sont fixées en tenant compte de la situation financière de la commune ou fraction de commune.
+A
 
-Art. 20 1
+Les dispositions de la loi sur les routes concernant la participation de l'Etat sont au surplus applicables à ces subventions.
+
+Art. 20
+
+1
+
 1
 
 La créance de la commune territoriale pour les frais prévus à l'article 11 est garantie par une hypothèque légale grevant les
-fonds riverains, conformément aux articles 188 à 190 de la loi d'introduction du Code civil A.
+fonds riverains, conformément aux articles 188 à 190 de la loi d'introduction du Code civil.
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de la municipalité
@@ -250,6 +273,11 @@ dépasseraient les limites extrêmes fixées par ce plan (art. 6, chiffre 2).
 
 Le passage prévu à l'article premier ne pourra s'exercer sur les fonds clôturés aussi longtemps que la clôture n'aura pas fait
 l'objet de la procédure d'expropriation fixée au premier alinéa du présent article.
+
+721.09
+
+L. marchepied
+
 Art. 22
 1
 
@@ -263,9 +291,11 @@ Les contraventions aux dispositions de la présente loi sont, indépendamment de
 municipalités des communes territoriales, punies d'une amende qui ne peut dépasser 500 francs.
 2
 
-Ces contraventions sont poursuivies conformément à la loi sur la répression des contraventions par voie administrative A.
+Ces contraventions sont poursuivies conformément à la loi sur la répression des contraventions par voie administrative.
 
-Art. 24 3
+Art. 24
+
+3
 
 …
 
@@ -277,6 +307,8 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 Chapitre V
 
 Dispositions transitoires de la loi du 11 février 2003
+
+6
 
 Art. 3
 1
@@ -290,7 +322,7 @@ Tableau des modifications ( LML )
 721.09
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2009
 
 Loi sur le marchepied le long des lacs et sur les plans
 riverains (LML)
@@ -344,7 +376,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 20
 
 721.09-02
@@ -402,7 +434,7 @@ Etat
 Abrogation
 Abrogation
 
-historique article
+historique
 
 ev le 01.07.1991
 
@@ -419,8 +451,8 @@ modif. en
 
 (RA/FAO 1994 37)
 
-historique article
-historique article
+historique
+historique
 
 ev le 09.02.1994
 
@@ -434,7 +466,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 7
 
 721.09-05
@@ -474,7 +506,7 @@ bloc le 11.02.2003
 
 (RA/FAO 2003 107)
 
-historique article
+historique
 
 ev le 01.01.2004
 
@@ -495,19 +527,22 @@ Art.
 Alinéa(s)
 En vigueur le
 Etat
+Introduction
+historique
+C5
 Modification
-historique article
+historique
 6
 1,2
 Modification
-historique article
+historique
 8
 1,2
 Modification
-historique article
+historique
 9
 Modification
-historique article
+historique
 10
 
 721.09-07
@@ -528,12 +563,62 @@ Art.
 Alinéa(s)
 2
 
+721.09-08
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 16.06.2009)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+23
+
+Alinéa(s)
+2
+
+721.09-09
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 26.01.2010)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+20
+
+Alinéa(s)
+1
+
 En vigueur le
 
 Etat
 Modification
 
-historique article
+historique
 
 721.09
 
@@ -562,7 +647,7 @@ Art. 19 lien vers article
 Comm. A : Loi du 10.12.1991 sur les routes ( RSV 725.01)
 
 Art. 20 lien vers article
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 23 lien vers article
-Comm. A : Actuellement loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
