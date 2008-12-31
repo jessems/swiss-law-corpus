@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20081205-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der inneren Sicherheit
 120
 
 (BWIS)
-vom 21. März 1997 (Stand am 5. Dezember 2008)
+vom 21. März 1997 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 54 Absatz 1 und 57 Absatz 2 der Bundesverfassung1
@@ -76,8 +76,7 @@ Sicherheit der Eidgenossenschaft
 
 a.
 
-die periodische Beurteilung der Bedrohungslage durch die politischen
-Behörden und die Auftragserteilung an die Organe der inneren Sicherheit
+die periodische Beurteilung der Bedrohungslage durch die politischen Behörden und die Auftragserteilung an die Organe der inneren Sicherheit
 (Sicherheitsorgane);
 
 b.
@@ -90,9 +89,7 @@ die Personensicherheitsprüfungen;
 
 d.
 
-die Massnahmen zum Schutz der Bundesbehörden, der völkerrechtlich
-geschützten Personen sowie der ständigen diplomatischen Missionen, der
-konsularischen Posten und der internationalen Organisationen;
+die Massnahmen zum Schutz der Bundesbehörden, der völkerrechtlich geschützten Personen sowie der ständigen diplomatischen Missionen, der konsularischen Posten und der internationalen Organisationen;
 
 e.5 die Sicherstellung, Beschlagnahme und Einziehung von Propagandamaterial
 mit zu Gewalt aufrufendem Inhalt;
@@ -159,64 +156,79 @@ periodisch die Bedrohungslage beurteilt, die Informationsrechte und
 -pflichten festlegt und die Aufträge gegebenenfalls anpasst;
 
 b.7 ein Leitbild der Massnahmen zum Schutz der Bundesbehörden, der völkerrechtlich geschützten Personen und der nach Artikel 2 des Gaststaatgesetzes
-vom 22. Juni 20078 mit Vorrechten, Immunitäten und Erleichterungen
-Begünstigten erlässt;
+vom 22. Juni 20078 mit Vorrechten, Immunitäten und Erleichterungen Begünstigten erlässt;
 c.
 
 bei besonderen Bedrohungssituationen konkrete Massnahmen anordnet.
 
-2 Er regelt die Aufgabenteilung zwischen dem Bundesamt für Polizei (Bundesamt)
+2 Er regelt die Aufgabenteilung zwischen dem Dienst für Analyse und Prävention
 
-und den Organen der militärischen Sicherheit während eines Assistenzdienstes oder
-eines Aktivdienstes.9
-3 Das Bundesamt erfüllt die Aufgaben des Bundes nach diesem Gesetz, welche nicht
+(DAP) und dem Bundesamt für Polizei (fedpol) sowie zwischen diesen und den
+Organen der militärischen Sicherheit während eines Assistenzdienstes oder eines
+Aktivdienstes.9
+3 Der DAP und fedpol erfüllen die Aufgaben des Bundes nach diesem Gesetz, wel-
 
-einem andern Organ übertragen sind.
+che nicht einem andern Organ übertragen sind.10
 Art. 6
 
 Aufgabenerfüllung durch die Kantone
 
 1 Jeder Kanton bestimmt die Behörde, die beim Vollzug dieses Gesetzes mit dem
 
-Bundesamt zusammenarbeitet. Er legt den Dienstweg so fest, dass dringliche Einzelaufträge des Bundes ohne Verzug durchgeführt werden.
+DAP und fedpol zusammenarbeitet. Er legt den Dienstweg so fest, dass dringliche
+Einzelaufträge des Bundes ohne Verzug durchgeführt werden.11
 2 Hat ein Kanton sicherheitspolizeiliche Aufgaben bestimmten Gemeinden übertra-
 
 gen, so arbeiten diese wie ein Kanton direkt mit den Bundesbehörden zusammen.
-3 Personen, die von den Kantonen mit Aufgaben nach diesem Gesetz betraut sind,
-
-unterstehen dem kantonalen Dienstrecht und der kantonalen Dienstaufsicht.
-
 7
 8
 9
 
+10
+
+11
+
 Fassung gemäss Anhang Ziff. II 1 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
 1. Jan. 2008 (SR 192.12).
 SR 192.12
-Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3703 3709; BBl 2005 5613).
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 
 3
 
 120
-Art. 7
 
 Sicherheit der Eidgenossenschaft
 
+3 Personen, die von den Kantonen mit Aufgaben nach diesem Gesetz betraut sind,
+
+unterstehen dem kantonalen Dienstrecht und der kantonalen Dienstaufsicht.
+Art. 7
+
 Zusammenarbeit zwischen Bund und Kantonen
 
-1 Das Eidgenössische Justiz- und Polizeidepartement (Departement) verkehrt mit
+1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
-den Kantonsregierungen und arbeitet mit den interkantonalen Regierungskonferenzen zusammen.
+(VBS) verkehrt mit den Kantonsregierungen und arbeitet mit den interkantonalen
+Regierungskonferenzen zusammen.12
 2 Die Kantone erfüllen die Aufträge nach diesem Gesetz in der Regel selbständig.
 
-Müssen mehrere Kantone mitwirken oder ist Gefahr im Verzug, so kann das Bundesamt die Leitung übernehmen.
-3 Die Kantone stellen dem Bundesamt Antrag, wenn nach ihren Erkenntnissen Per-
+Müssen mehrere Kantone mitwirken oder ist Gefahr im Verzug, so kann der DAP13
+die Leitung übernehmen.
+3 Die Kantone stellen dem DAP Antrag, wenn nach ihren Erkenntnissen Personen
 
-sonen und Organisationen in die Informationsbeschaffung einzubeziehen oder daraus zu entlassen sind.
-4 Das Bundesamt erteilt die einzelnen Aufträge schriftlich; in dringenden Fällen
+und Organisationen in die Informationsbeschaffung einzubeziehen oder daraus zu
+entlassen sind.
+4 Der DAP erteilt die einzelnen Aufträge schriftlich; in dringenden Fällen kann es
 
-kann es den Auftrag mündlich erteilen und nachträglich schriftlich bestätigen.
+den Auftrag mündlich erteilen und nachträglich schriftlich bestätigen.
 Art. 8
 
 Verkehr mit dem Ausland
@@ -227,37 +239,39 @@ Sache des Bundes.
 2 Die Kantone können für Sicherheitsfragen im Grenzgebiet mit den dafür zuständi-
 
 gen ausländischen Polizeibehörden zusammenarbeiten.
-Art. 9
+Art. 914
 
-Konsultative Sicherheitskommission
+12
 
-1 Der Bundesrat setzt eine konsultative Sicherheitskommission aus Vertretern der
+13
 
-interessierten Departemente und der Kantone sowie aus aussenstehenden Persönlichkeiten ein. Das Departement erlässt die Geschäftsordnung.
-2 Die Kommission berät den Bundesrat und das Departement in Fragen der Wahrung
-
-der inneren Sicherheit. Sie nimmt periodische Lagebeurteilungen vor.
-3 Die Kommission beurteilt die Risiken für die innere Sicherheit. Sie berücksichtigt
-
-die Entwicklungen im Ausland, soweit sich diese auf die Schweiz auswirken könnten. Sie wertet insbesondere die terroristischen und extremistischen Aktivitäten, die
-Einsätze von politischen, militärischen und wirtschaftlichen Nachrichtendiensten,
-die gewalttätigen politischen Auseinandersetzungen und die Tätigkeiten des organisierten Verbrechens aus.
-
-3. Abschnitt: Informationsbearbeitung
-Art. 10
-
-Informationspflichten des Bundesamtes
-
-Das Bundesamt informiert die andern Sicherheitsorgane des Bundes und die Kantone sowie die an sicherheitspolizeilichen Aufgaben mitwirkenden Bundesorgane
-über alle Vorgänge, welche die innere Sicherheit in ihrem Aufgabenbereich beeinträchtigen können.
+14
 
 4
 
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Ausdruck gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+Aufgehoben durch Anhang Ziff. II 1 des BG vom 20. März 2008 (Neuordnung der
+ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009
+(AS 2008 5941 5944; BBl 2007 6641).
+
 Massnahmen zur Wahrung der inneren Sicherheit
 
-Art. 11
-
 120
+
+3. Abschnitt: Informationsbearbeitung
+Art. 1015
+
+Informationspflichten des DAP und von fedpol
+
+Der DAP und fedpol informieren die andern Sicherheitsorgane des Bundes und die
+Kantone sowie die an sicherheitspolizeilichen Aufgaben mitwirkenden Bundesorgane über alle Vorgänge, welche die innere Sicherheit in ihrem Aufgabenbereich
+beeinträchtigen können.
+Art. 11
 
 Allgemeine Informationsaufträge
 
@@ -265,35 +279,39 @@ Allgemeine Informationsaufträge
 
 die Kantone und die in Artikel 13 genannten Behörden und Amtsstellen unaufgefordert melden müssen. Er umschreibt den Umfang der Informationspflicht und das
 Verfahren der Auskunftserteilung.
-2 Das Departement hält in einer vertraulichen Liste fest:
+2 Das VBS16 hält in einer vertraulichen Liste fest:
 
 a.
 
-die Vorgänge, die dem Bundesamt zu melden sind, jedoch aus Geheimhaltungsgründen nicht veröffentlicht werden dürfen;
+die Vorgänge, die dem DAP zu melden sind, jedoch aus Geheimhaltungsgründen nicht veröffentlicht werden dürfen;
 
 b.
 
-die Organisationen und Gruppierungen, über deren Tätigkeit und deren
-Exponenten alle Wahrnehmungen zu melden sind, weil der konkrete Verdacht besteht, dass sie die innere oder die äussere Sicherheit gefährden.
+die Organisationen und Gruppierungen, über deren Tätigkeit und deren Exponenten alle Wahrnehmungen zu melden sind, weil der konkrete Verdacht
+besteht, dass sie die innere oder die äussere Sicherheit gefährden.
 
-3 Das Departement unterbreitet die Liste jährlich dem Bundesrat zur Genehmigung
+3 Das VBS unterbreitet die Liste jährlich dem Bundesrat zur Genehmigung und
 
-und anschliessend der Geschäftsprüfungsdelegation zur Kenntnisnahme.
+anschliessend der Geschäftsprüfungsdelegation zur Kenntnisnahme.
 Art. 12
 
 Informationspflichten der Kantone
 
-Die Kantone erstatten dem Bundesamt unaufgefordert Meldung, wenn sie konkrete
-Gefährdungen der inneren oder der äusseren Sicherheit feststellen. Sie beschaffen
+Die Kantone erstatten dem DAP unaufgefordert Meldung, wenn sie konkrete Gefährdungen der inneren oder der äusseren Sicherheit feststellen. Sie beschaffen
 zudem die Informationen, die sie aufgrund der allgemeinen Informationsaufträge
 (Art. 11) oder aufgrund von Aufträgen des Bundesamtes melden müssen.
 Art. 13
 
 Meldungen und Auskünfte von Amtsstellen
 
-1 Die folgenden Behörden und Amtsstellen sind zu Auskünften an das Bundesamt
+1 Die folgenden Behörden und Amtsstellen sind zu Auskünften an den DAP oder an
 
-oder an die Kantone zuhanden des Bundesamtes verpflichtet:
+die Kantone zuhanden des DAP verpflichtet:
+
+15
+
+16
+
 a.
 
 Strafverfolgungsorgane, Polizeistellen, Grenzwacht- und Zollorgane;
@@ -302,6 +320,19 @@ b.
 
 Organe der militärischen Sicherheit, des militärischen Nachrichtendienstes
 und des militärischen Kontrollwesens;
+
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Ausdruck gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+
+5
+
+120
+
+Sicherheit der Eidgenossenschaft
 
 c.
 
@@ -325,27 +356,19 @@ g.
 
 für die Bewilligung des Verkehrs mit bestimmten Gütern zuständige Behörden.
 
-2 Sie erstatten unaufgefordert dem Bundesamt Meldung, wenn sie konkrete Gefähr-
+2 Sie erstatten unaufgefordert dem DAP Meldung, wenn sie konkrete Gefährdungen
 
-dungen der inneren oder der äusseren Sicherheit feststellen. Weitere Meldungen
-erstatten sie aufgrund der allgemeinen Informationsaufträge (Art. 11) oder aufgrund
-von Aufträgen im Einzelfall.
-
-5
-
-120
-
-Sicherheit der Eidgenossenschaft
-
+der inneren oder der äusseren Sicherheit feststellen. Weitere Meldungen erstatten sie
+aufgrund der allgemeinen Informationsaufträge (Art. 11) oder aufgrund von Aufträgen im Einzelfall.
 3 Der Bundesrat kann für begrenzte Zeit weitere Behörden, Amtsstellen und Organi-
 
-sationen, die öffentliche Aufgaben erfüllen, zu denjenigen Meldungen und Auskünften verpflichten, die zum Erkennen und Abwehren einer konkreten Gefahr für
-die innere oder die äussere Sicherheit der Schweiz notwendig sind.
+sationen, die öffentliche Aufgaben erfüllen, zu denjenigen Meldungen und Auskünften verpflichten, die zum Erkennen und Abwehren einer konkreten Gefahr für die
+innere oder die äussere Sicherheit der Schweiz notwendig sind.
 4 Anstände innerhalb der Bundesverwaltung entscheidet das zuständige Departement
 
 oder der Bundesrat, Anstände zwischen Organen des Bundes und der Kantone die
-Beschwerdekammer des Bundesstrafgerichts.10
-Art. 13a11
+Beschwerdekammer des Bundesstrafgerichts.17
+Art. 13a18
 
 Sicherstellung, Beschlagnahme und Einziehung
 von Propagandamaterial
@@ -354,20 +377,44 @@ von Propagandamaterial
 
 und Art, Material sicher, das Propagandazwecken dienen kann und dessen Inhalt
 konkret und ernsthaft zur Gewalttätigkeit gegen Menschen oder Sachen aufruft.
-2 Sie
+2 Sie übermitteln das Material dem DAP. Über die Beschlagnahme und die Ein-
 
-übermitteln das Material dem Bundesamt. Dieses entscheidet über die
-Beschlagnahme und die Einziehung. Das Bundesgesetz vom 20. Dezember 196812
-über das Verwaltungsverfahren ist anwendbar.
-3 Stossen die zuständigen Mitarbeiterinnen und Mitarbeiter des Bundesamtes auf
+ziehung entscheidet fedpol nach Anhörung des DAP. Das Bundesgesetz vom
+20. Dezember 196819 über das Verwaltungsverfahren ist anwendbar.20
+3 Stossen die zuständigen Mitarbeiterinnen und Mitarbeiter des DAP oder von fedpol
 
-entsprechendes Material, so können sie es auch direkt sicherstellen.
+auf entsprechendes Material, so können sie es auch direkt sicherstellen.21
 4 Liegt ein Verdacht auf eine strafbare Handlung vor, so übermittelt die sicherstel-
 
 lende Behörde das Material der zuständigen Strafbehörde.
-5 Bei Verbreitung von Propagandamaterial nach Absatz 1 über das Internet kann das
+17
+18
+19
+20
 
-Bundesamt:
+21
+
+6
+
+Fassung gemäss Anhang Ziff. 1 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. April 2004 (SR 173.71).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3703 3709; BBl 2005 5613).
+SR 172.021
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
+120
+
+5 Bei Verbreitung von Propagandamaterial nach Absatz 1 über das Internet kann
+
+fedpol nach Anhörung des DAP:
 a.
 
 die Löschung der betroffenen Website verfügen, wenn das Propagandamaterial auf einem schweizerischen Rechner liegt;
@@ -375,7 +422,7 @@ die Löschung der betroffenen Website verfügen, wenn das Propagandamaterial auf
 b.
 
 eine Sperrempfehlung an die schweizerischen Provider erlassen, wenn das
-Propagandamaterial nicht auf einem schweizerischen Rechner liegt.
+Propagandamaterial nicht auf einem schweizerischen Rechner liegt.22
 
 Art. 14
 
@@ -386,12 +433,6 @@ Informationsbeschaffung
 welche zur Erfüllung der Aufgaben nach diesem Gesetz notwendig sind. Sie können
 diese Daten beschaffen, selbst wenn dies für die betroffenen Personen nicht erkennbar ist.
 2 Personendaten können beschafft werden durch:
-
-10
-11
-12
-
-6
 
 a.
 
@@ -404,15 +445,6 @@ Einholen von Auskünften;
 c.
 
 Einsicht in amtliche Akten;
-Fassung gemäss Anhang Ziff. 1 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3703 3709; BBl 2005 5613).
-SR 172.021
-
-Massnahmen zur Wahrung der inneren Sicherheit
-
-120
 
 d.
 
@@ -424,18 +456,15 @@ Nachforschen nach der Identität oder dem Aufenthalt von Personen;
 
 f.
 
-Beobachten von Vorgängen an öffentlichen und allgemein zugänglichen
-Orten, auch mittels Bild- und Tonaufzeichnungen;
+Beobachten von Vorgängen an öffentlichen und allgemein zugänglichen Orten, auch mittels Bild- und Tonaufzeichnungen;
 
 g.
 
 Feststellen der Bewegungen und der Kontakte von Personen.
 
-3 Der
+3 Der Einsatz strafprozessualer Zwangsmassnahmen ist nur im Rahmen eines ge-
 
-Einsatz strafprozessualer Zwangsmassnahmen ist nur im Rahmen eines
-gerichtspolizeilichen Ermittlungsverfahrens oder einer Voruntersuchung zulässig.
-Dasselbe gilt für das Beobachten von Vorgängen in privaten Räumen.
+richtspolizeilichen Ermittlungsverfahrens oder einer Voruntersuchung zulässig. Dasselbe gilt für das Beobachten von Vorgängen in privaten Räumen.
 Art. 15
 
 Bearbeiten von Personendaten
@@ -447,39 +476,15 @@ Informationen von andern Sicherheitsorganen gemeldet worden, so werden diese
 benachrichtigt.
 2 Die Sicherheitsorgane dürfen besonders schützenswerte Personendaten und Per-
 
-sönlichkeitsprofile nur im Rahmen der Verordnung bearbeiten; der Bundesrat
-berücksichtigt insbesondere die Art eines Verdachts sowie die Risiken, die eine
-Bearbeitung für die betroffene Person mit sich bringt.
-3 Das Bundesamt bearbeitet die Daten, welche jederzeit rasch greifbar sein müssen,
+sönlichkeitsprofile nur im Rahmen der Verordnung bearbeiten; der Bundesrat berücksichtigt insbesondere die Art eines Verdachts sowie die Risiken, die eine Bearbeitung für die betroffene Person mit sich bringt.
+3 Der DAP bearbeitet die Daten, welche jederzeit rasch greifbar sein müssen, mit
 
-mit einem elektronischen Informationssystem. Dieses steht nur den mit Aufgaben
-nach diesem Gesetz betrauten Personen des Bundesamtes, den anderen Polizei- und
-Strafverfolgungsbehörden des Bundes sowie den Sicherheitsorganen der Kantone
-über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für
-den Anschluss der kantonalen Sicherheitsorgane im Einzelnen fest. Das Departement regelt die Zugriffsrechte.
-4 Das Informationssystem wird getrennt von den übrigen Informationssystemen der
+einem elektronischen Informationssystem. Dieses steht nur den mit Aufgaben nach
+diesem Gesetz betrauten Personen des DAP, den Polizei- und Strafverfolgungsbe22
 
-Polizei und der Verwaltung betrieben.13
-5 Der Bundesrat bezeichnet die verschiedenen Datenkategorien, setzt die maximalen
-
-Aufbewahrungsdauern der Daten fest und sorgt insbesondere dafür, dass ungesicherte Daten periodisch daraufhin überprüft werden, ob sie für die Erfüllung der
-Aufgaben nach diesem Gesetz noch notwendig sind. Andernfalls werden sie im
-Informationssystem gelöscht. Eine interne Datenschutzkontrolle muss Gewähr für
-die Qualität und Relevanz der Daten bieten.
-6 Die Bundeskriminalpolizei meldet dem Dienst für Analyse und Prävention im
-
-Einzelfall, unter gleichzeitiger Benachrichtigung der zuständigen Strafbehörde,
-folgende Daten aus gerichtspolizeilichen Verfahren, die im Informationssystem
-bearbeitet werden können:
-a.
-
-13
-
-Daten über beschuldigte Personen, wenn Anhaltspunkte bestehen, dass sie
-Aufschluss über Gefährdungen der inneren und der äusseren Sicherheit
-geben können;
-Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen
-Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 
 7
 
@@ -487,18 +492,35 @@ Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
 
 Sicherheit der Eidgenossenschaft
 
+hörden des Bundes sowie den Sicherheitsorganen der Kantone über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für den Anschluss der
+kantonalen Sicherheitsorgane im Einzelnen fest. Das VBS regelt die Zugriffsrechte.23
+4 Das Informationssystem wird getrennt von den übrigen Informationssystemen der
+
+Polizei und der Verwaltung betrieben.24
+5 Der Bundesrat bezeichnet die verschiedenen Datenkategorien, setzt die maximalen
+
+Aufbewahrungsdauern der Daten fest und sorgt insbesondere dafür, dass ungesicherte Daten periodisch daraufhin überprüft werden, ob sie für die Erfüllung der
+Aufgaben nach diesem Gesetz noch notwendig sind. Andernfalls werden sie im
+Informationssystem gelöscht. Eine interne Datenschutzkontrolle muss Gewähr für
+die Qualität und Relevanz der Daten bieten.
+6 Die Bundeskriminalpolizei meldet dem DAP im Einzelfall, unter gleichzeitiger
+
+Benachrichtigung der zuständigen Strafbehörde, folgende Daten aus gerichtspolizeilichen Verfahren, die im Informationssystem bearbeitet werden können:
+a.
+
+Daten über beschuldigte Personen, wenn Anhaltspunkte bestehen, dass sie
+Aufschluss über Gefährdungen der inneren und der äusseren Sicherheit geben können;
+
 b.
 
-Daten über nicht beschuldigte Personen, wenn gesicherte Anhaltspunkte
-bestehen, dass sie mit Mitgliedern einer terroristischen Organisation, einer
-Gewalt anwendenden extremistischen Organisation, einer nachrichtendienstlichen Organisation oder einer kriminellen Organisation im Sinne von
-Artikel 260ter des Strafgesetzbuchs14 in Kontakt stehen, unabhängig davon,
-ob ihnen diese Zugehörigkeit bekannt ist;
+Daten über nicht beschuldigte Personen, wenn gesicherte Anhaltspunkte bestehen, dass sie mit Mitgliedern einer terroristischen Organisation, einer
+Gewalt anwendenden extremistischen Organisation, einer nachrichtendienstlichen Organisation oder einer kriminellen Organisation im Sinne von Artikel 260ter des Strafgesetzbuchs25 in Kontakt stehen, unabhängig davon, ob
+ihnen diese Zugehörigkeit bekannt ist;
 
 c.
 
 Daten, die für betroffene Personen in erkennbarer Weise erhoben worden
-sind.15
+sind.26
 
 Art. 16
 
@@ -511,8 +533,29 @@ Daten auf.
 2 Soweit
 
 die kantonalen Sicherheitsorgane eigene automatisierte Informationssysteme führen, gelten die Bestimmungen für das Informationssystem des Bundes
-sinngemäss. Die Betriebsordnung des kantonalen Systems muss vom Departement
-genehmigt werden.
+sinngemäss. Die Betriebsordnung des kantonalen Systems muss vom VBS genehmigt werden.
+
+23
+
+24
+25
+26
+
+8
+
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen
+Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
+SR 311.0
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
+120
 
 3 Soweit kantonale Sicherheitsorgane Daten nach diesem Gesetz bearbeiten, unter-
 
@@ -523,16 +566,11 @@ Weitergabe von Personendaten
 
 1 Der Bundesrat regelt durch Verordnung, an welche Empfänger in der Schweiz, die
 
-öffentliche Aufgaben erfüllen, das Bundesamt im Einzelfall Personendaten weitergeben kann, soweit es zur Wahrung der inneren oder der äusseren Sicherheit oder
-zur Kontrolle seiner Aufgabenerfüllung notwendig ist. Wenn die gewonnenen
-Erkenntnisse andern Behörden zur Strafverfolgung oder zur Bekämpfung des organisierten Verbrechens dienen können, werden sie diesen ohne Verzug zur Verfügung
+öffentliche Aufgaben erfüllen, der DAP im Einzelfall Personendaten weitergeben
+kann, soweit es zur Wahrung der inneren oder der äusseren Sicherheit oder zur
+Kontrolle seiner Aufgabenerfüllung notwendig ist. Wenn die gewonnenen Erkenntnisse andern Behörden zur Strafverfolgung oder zur Bekämpfung des organisierten Verbrechens dienen können, werden sie diesen ohne Verzug zur Verfügung
 gestellt.
 2 Eine Bekanntgabe von Personendaten an Privatpersonen ist nur zulässig, wenn:
-
-14
-15
-
-8
 
 a.
 
@@ -547,18 +585,12 @@ c.
 
 die Bekanntgabe notwendig ist, um ein Auskunftsgesuch zu begründen.
 
-SR 311.0
-Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen
-Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
+3 Der
 
-Massnahmen zur Wahrung der inneren Sicherheit
-
-120
-
-3 Das Bundesamt kann im Einzelfall Personendaten an Sicherheitsorgane von Staaten weitergeben, mit denen die Schweiz diplomatische Beziehungen pflegt, wenn ein
+DAP kann im Einzelfall Personendaten an Sicherheitsorgane von Staaten
+weitergeben, mit denen die Schweiz diplomatische Beziehungen pflegt, wenn ein
 Gesetz oder eine genehmigte zwischenstaatliche Vereinbarung es vorsieht oder
 wenn:
-
 a.
 
 die Information benötigt wird, um ein auch in der Schweiz strafbares Verbrechen oder Vergehen zu verhindern oder aufzuklären;
@@ -582,7 +614,7 @@ Empfängerstaates unerlässlich ist.
 
 die Datenübermittlung der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile
 für Leib, Leben oder Freiheit im Sinne der Europäischen Menschenrechtskonvention
-vom 4. November 195016 ausgesetzt werden könnte.
+vom 4. November 195027 ausgesetzt werden könnte.
 5 Werden die Personendaten in einem Verfahren benötigt, so gelten die massgeben-
 
 den Bestimmungen über die Rechtshilfe.
@@ -590,6 +622,16 @@ den Bestimmungen über die Rechtshilfe.
 
 nur an andere kantonale Stellen und nur nach den vom Bundesrat erlassenen
 Grundsätzen weitergeben.
+27
+
+SR 0.101
+
+9
+
+120
+
+Sicherheit der Eidgenossenschaft
+
 7 Im Verkehr mit dem Ausland muss der Quellenschutz in jedem Fall gewährleistet
 
 werden.
@@ -602,50 +644,56 @@ Auskunftsrecht
 tragten verlangen, dass er prüfe, ob im Informationssystem des Bundesamtes rechtmässig Daten über sie bearbeitet werden. Der Datenschutz- und Öffentlichkeitsbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort
 mit, dass in Bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden
 oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine
-Empfehlung zu deren Behebung an das Bundesamt gerichtet habe.17
+Empfehlung zu deren Behebung an den DAP gerichtet habe.28
 2 Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person
 
 kann verlangen, dass der Präsident oder die Präsidentin der auf dem Gebiet des
 Datenschutzes zuständigen Abteilung des Bundesverwaltungsgerichts die Mitteilung
-des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten18 oder den Vollzug der von ihm abgegebenen Empfehlung überprüft. Der Präsident oder die Präsi-
-
-16
-17
-18
-
-SR 0.101
-Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
-in Kraft seit 1. Juli 2006 (SR 152.3).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-9
-
-120
-
-Sicherheit der Eidgenossenschaft
-
-dentin teilt der Person in einer stets gleich lautenden Antwort mit, dass die Prüfung
-im begehrten Sinn durchgeführt wurde.19
+des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten29 oder den Vollzug der von ihm abgegebenen Empfehlung überprüft. Der Präsident oder die Präsidentin teilt der Person in einer stets gleich lautenden Antwort mit, dass die Prüfung
+im begehrten Sinn durchgeführt wurde.30
 3 Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte kann ausnahms-
 
-weise nach den Bestimmungen des Bundesgesetzes vom 19. Juni 199220 über den
+weise nach den Bestimmungen des Bundesgesetzes vom 19. Juni 199231 über den
 Datenschutz (DSG) der gesuchstellenden Person in angemessener Weise Auskunft
 erteilen, wenn damit keine Gefährdung der inneren oder der äusseren Sicherheit
 verbunden ist und wenn der gesuchstellenden Person sonst ein erheblicher, nicht
-wieder gut zu machender Schaden erwächst.21
+wieder gut zu machender Schaden erwächst.32
 4 Die Kantone überweisen Gesuche, die sich auf Akten des Bundes beziehen, an den
 
-Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten.22
-5 Im Anschluss an das Auskunftsgesuch überprüft das Bundesamt unabhängig von
+Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten.33
+5 Im Anschluss an das Auskunftsgesuch überprüft der DAP unabhängig von den
 
-den festgelegten Laufzeiten, ob die vorhandenen Daten noch benötigt werden. Alle
-nicht mehr benötigten Daten werden im Informationssystem gelöscht.
+festgelegten Laufzeiten, ob die vorhandenen Daten noch benötigt werden. Alle nicht
+mehr benötigten Daten werden im Informationssystem gelöscht.
 6 Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahin-
 
 fallen der Geheimhaltungsinteressen zur Wahrung der inneren Sicherheit, spätestens
 bei Ablauf der Aufbewahrungsdauer, nach Massgabe des DSG Auskunft erteilt,
 sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
+
+28
+29
+30
+31
+32
+33
+
+10
+
+Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung des zweiten und dritten Satzes gemäss Anhang Ziff. 1 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 235.1
+Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
+120
 
 4. Abschnitt: Personensicherheitsprüfungen
 Art. 19
@@ -656,14 +704,6 @@ Personenkreis
 
 Angehörige der Armee und Dritte, die an klassifizierten Projekten im Bereich der
 inneren oder der äusseren Sicherheit mitwirken, wenn sie bei ihrer Tätigkeit:
-
-19
-20
-21
-22
-
-10
-
 a.
 
 regelmässigen und weit reichenden Einblick in die Regierungstätigkeit oder
@@ -682,27 +722,16 @@ d.
 als Vertragspartner oder deren Mitarbeiter an klassifizierten Projekten des
 Bundes mitwirken oder aufgrund von Geheimschutzvereinbarungen überprüft werden müssen;
 
-Fassung des zweiten und dritten Satzes gemäss Anhang Ziff. 1 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
-SR 235.1
-Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
-in Kraft seit 1. Juli 2006 (SR 152.3).
-Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
-in Kraft seit 1. Juli 2006 (SR 152.3).
-
-Massnahmen zur Wahrung der inneren Sicherheit
-
 e.
-
-120
 
 regelmässig Zugang zu besonders schützenswerten Personendaten haben,
 deren Offenbarung die Persönlichkeitsrechte der Betroffenen schwerwiegend
 beeinträchtigen könnte.
 
-2 Die Kantone können für ihre Bediensteten, die unmittelbar bei Aufgaben des Bun-
+2 Die Kantone können für ihre Bediensteten, die unmittelbar bei Aufgaben des DAP
 
-des nach diesem Gesetz mitwirken, ebenfalls eine Sicherheitsprüfung durchführen.
-Sie können die Mitwirkung des Bundesamtes beanspruchen.
+nach diesem Gesetz mitwirken, ebenfalls eine Sicherheitsprüfung durchführen. Sie
+können die Mitwirkung des Bundesamtes beanspruchen.
 3 Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion über-
 
 tragen oder der Auftrag erteilt wird. Die zu prüfende Person muss der Durchführung
@@ -724,11 +753,18 @@ Beziehungen und familiären Verhältnisse, ihre finanzielle Lage, ihre Beziehung
 zum Ausland und Aktivitäten, welche die innere oder die äussere Sicherheit in
 rechtswidriger Weise gefährden können. Über die Ausübung verfassungsmässiger
 Rechte werden keine Daten erhoben.
+
+11
+
+120
+
+Sicherheit der Eidgenossenschaft
+
 2 Die Daten können erhoben werden:
 
 a.
 
-über das Bundesamt aus den Registern der Sicherheits- und der Strafverfolgungsorgane von Bund und Kantonen sowie aus dem Strafregister;
+über den DAP aus den Registern der Sicherheits- und der Strafverfolgungsorgane von Bund und Kantonen sowie aus dem Strafregister;
 
 b.
 
@@ -760,23 +796,17 @@ Durchführung der Prüfung
 1 Der
 
 Bundesrat bezeichnet eine Fachstelle, welche die Sicherheitsprüfungen in
-Zusammenarbeit mit dem Bundesamt durchführt.
-
-11
-
-120
-
-Sicherheit der Eidgenossenschaft
+Zusammenarbeit mit dem DAP durchführt.
 
 2 Die Fachstelle teilt der geprüften Person das Ergebnis der Abklärungen und ihre
 
 Beurteilung des Sicherheitsrisikos mit. Diese kann innert zehn Tagen Einsicht in die
 Prüfungsunterlagen nehmen und die Berichtigung falscher Daten verlangen sowie
 bei Akten des Bundes die Entfernung überholter Daten verlangen oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9
-DSG23.
+DSG34.
 3 Wird die Sicherheitserklärung nicht erteilt oder mit Vorbehalten versehen, so kann
 
-die betroffene Person Beschwerde beim Bundesverwaltungsgericht führen.24
+die betroffene Person Beschwerde beim Bundesverwaltungsgericht führen.35
 4 Die Fachstelle unterbreitet ihre Beurteilung des Sicherheitsrisikos schriftlich der
 
 Behörde, die für die Wahl oder die Übertragung der Funktion zuständig ist. Die
@@ -784,46 +814,14 @@ Behörde ist an die Beurteilung der Fachstelle nicht gebunden. Der Bundesrat reg
 die Zuständigkeiten bei den Sicherheitsprüfungen nach Artikel 19 Absatz 1 Buchstabe d.
 5 Der Bundesrat regelt die Einzelheiten der Sicherheitsprüfung, insbesondere die
 
-Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten.25
+Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten.36
 
-5. Abschnitt: Aufgaben zum Schutz von Personen und Gebäuden
-Art. 22
-
-Grundsätze
-
-1 Das Bundesamt sorgt in Zusammenarbeit mit den kantonalen Behörden für den
-
-Schutz der Behörden und der Gebäude des Bundes sowie der Personen und Gebäude, für welche der Bund völkerrechtliche Schutzpflichten erfüllen muss.
-2 Der Bundesrat kann für diese Aufgaben staatliche oder private Schutzdienste ein-
-
-setzen.
-3 Er
-
-kann andere geeignete Bedienstete für Schutzaufgaben einsetzen oder bei
-besonderem Bedarf oder bei erhöhter Bedrohung nach Absprache mit den kantonalen Regierungen den zuständigen kantonalen Behörden zur Verfügung stellen.
-Art. 23
-
-Schutz der Bundesbehörden
-
-1 Der Bundesrat bestimmt:
-
-23
-24
-25
+34
+35
+36
 
 12
 
-a.
-
-die Personen, zu deren Gunsten Schutzmassnahmen getroffen werden;
-
-b.
-
-die Gebäude des Bundes, in denen zum Schutz der Personen und Einrichtungen das Personal des Bundesamtes eingesetzt wird;
-
-c.
-
-die Gebäude und Anlässe, bei denen andere Schutzdienste eingesetzt werden.
 SR 235.1
 Fassung gemäss Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
@@ -835,67 +833,112 @@ Massnahmen zur Wahrung der inneren Sicherheit
 
 120
 
+5. Abschnitt: Aufgaben zum Schutz von Personen und Gebäuden
+Art. 22
+
+Grundsätze
+
+1 Fedpol37 sorgt in Zusammenarbeit mit den kantonalen Behörden für den Schutz der
+
+Behörden und der Gebäude des Bundes sowie der Personen und Gebäude, für welche der Bund völkerrechtliche Schutzpflichten erfüllen muss.
+2 Der Bundesrat kann für diese Aufgaben staatliche oder private Schutzdienste ein-
+
+setzen.
+3 Er kann andere geeignete Bedienstete für Schutzaufgaben einsetzen oder bei be-
+
+sonderem Bedarf oder bei erhöhter Bedrohung nach Absprache mit den kantonalen
+Regierungen den zuständigen kantonalen Behörden zur Verfügung stellen.
+4 Das
+
+nach diesem Gesetz zum Schutz von Personen, Behörden und Gebäuden
+eingesetzte Personal darf zur Erfüllung seines Auftrags und, soweit die zu schützenden Rechtsgüter es rechtfertigen, polizeilichen Zwang und polizeiliche Massnahmen
+anwenden. Das Zwangsanwendungsgesetz vom 20. März 200838 ist anwendbar.39
+
+Art. 23
+
+Schutz der Bundesbehörden
+
+1 Der Bundesrat bestimmt:
+
+a.
+
+die Personen, zu deren Gunsten Schutzmassnahmen getroffen werden;
+
+b.
+
+die Gebäude des Bundes, in denen zum Schutz der Personen und Einrichtungen das Personal von fedpol eingesetzt wird;
+
+c.
+
+die Gebäude und Anlässe, bei denen andere Schutzdienste eingesetzt werden.
+
 2 Für alle Gebäude, in denen Bundesbehörden untergebracht sind, wird das Haus-
 
-recht (Art. 14 des BG vom 26. März 193426 über die politischen und polizeilichen
+recht (Art. 14 des BG vom 26. März 193440 über die politischen und polizeilichen
 Garantien zugunsten der Eidgenossenschaft, GarG) von den Vorstehern der untergebrachten Departemente, Gruppen, Ämter oder andern Bundesbehörden ausgeübt.
-Sie treffen die geeigneten Schutzmassnahmen in Absprache mit dem Bundesamt.
+Sie treffen die geeigneten Schutzmassnahmen in Absprache mit fedpol.
 3 Die Kantone gewährleisten den Schutz des übrigen Eigentums des Bundes nach
 
 Massgabe von Artikel 11 GarG.
-4 Die Baubehörden des Bundes legen im Einvernehmen mit dem Bundesamt und den
+4 Die Baubehörden des Bundes legen im Einvernehmen mit fedpol und den unter-
 
-untergebrachten Departementen, Gruppen und Ämtern und andern Bundesbehörden
-die baulichen und technischen Schutzmassnahmen fest.
-5 Das Departement setzt einen Koordinationsausschuss ein, der das Leitbild nach
+gebrachten Departementen, Gruppen und Ämtern und andern Bundesbehörden die
+baulichen und technischen Schutzmassnahmen fest.
 
-Artikel 5 Absatz 1 Buchstabe b entwirft, wichtige Massnahmen koordiniert und das
-Bundesamt bei seinen Aufgaben unterstützt.
-Art. 24
+37
 
-Erfüllung der völkerrechtlichen Schutzpflichten
+38
+39
+40
 
-Die Kantone treffen in Absprache mit dem Bundesamt die Massnahmen auf ihrem
-Gebiet, die für die Erfüllung der völkerrechtlichen Schutzpflichten der Schweiz
-notwendig sind; wenn nötig arbeiten sie mit den Sicherheitsdiensten der auf ihrem
-Gebiet niedergelassenen internationalen oder diplomatischen Vertretungen sowie
-den ausländischen Polizeibehörden zusammen, die für die Sicherheitsfragen im
-Grenzgebiet zuständig sind.
-
-Abschnitt 5a:27
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
-Art. 24a
-
-Informationen über Gewalttätigkeiten anlässlich
-von Sportveranstaltungen
-
-1 Das Bundesamt betreibt ein elektronisches Informationssystem, in das Daten über
-
-Personen aufgenommen werden, die sich anlässlich von Sportveranstaltungen im
-In- und Ausland gewalttätig verhalten haben.
-2 In das Informationssystem dürfen Informationen über Personen, gegen die Mass-
-
-nahmen wie Stadionverbote oder Massnahmen nach den Artikeln 24b–24e verhängt
-worden sind, aufgenommen werden, wenn:
-a.
-
-26
-
-27
-
-die Massnahme von einer richterlichen Behörde ausgesprochen oder bestätigt worden ist;
-
+Ausdruck gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+SR 364
+Eingefügt durch Anhang Ziff. 1 des Zwangsanwendungsgesetzes vom 20. März 2008,
+in Kraft seit 1. Jan. 2009 (SR 364).
 [BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273
 Anhang Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1].
-Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
-Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3703 3709; BBl 2005 5613).
+Siehe heute: das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 
 13
 
 120
 
 Sicherheit der Eidgenossenschaft
+
+5 Das Eidgenössische Justiz- und Polizeidepartement setzt einen Koordinationsaus-
+
+schuss ein, der das Leitbild nach Artikel 5 Absatz 1 Buchstabe b entwirft, wichtige
+Massnahmen koordiniert und fedpol bei seinen Aufgaben unterstützt.41
+Art. 24
+
+Erfüllung der völkerrechtlichen Schutzpflichten
+
+Die Kantone treffen in Absprache mit fedpol die Massnahmen auf ihrem Gebiet, die
+für die Erfüllung der völkerrechtlichen Schutzpflichten der Schweiz notwendig sind;
+wenn nötig arbeiten sie mit den Sicherheitsdiensten der auf ihrem Gebiet niedergelassenen internationalen oder diplomatischen Vertretungen sowie den ausländischen
+Polizeibehörden zusammen, die für die Sicherheitsfragen im Grenzgebiet zuständig
+sind.
+
+Abschnitt 5a:42
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+Art. 24a
+
+Informationen über Gewalttätigkeiten anlässlich
+von Sportveranstaltungen
+
+1 Fedpol betreibt ein elektronisches Informationssystem, in das Daten über Personen
+
+aufgenommen werden, die sich anlässlich von Sportveranstaltungen im In- und
+Ausland gewalttätig verhalten haben.
+2 In das Informationssystem dürfen Informationen über Personen, gegen die Mass-
+
+nahmen wie Stadionverbote oder Massnahmen nach den Artikeln 24b–24e verhängt
+worden sind, aufgenommen werden, wenn:
+a.
+
+die Massnahme von einer richterlichen Behörde ausgesprochen oder bestätigt worden ist;
 
 b.
 
@@ -911,67 +954,85 @@ Massnahme begründet ist.
 
 Vorname; Geburtsdatum; Geburtsort; Heimatort; Wohnadresse; Art der Massnahme
 und Grund der Massnahme wie Verurteilung, Strafuntersuchung, Meldungen der
-Polizei, Videoaufnahmen; verfügende Behörde; Verstösse gegen Massnahmen;
-Organisationen; Ereignisse.
+Polizei, Videoaufnahmen; verfügende Behörde; Verstösse gegen Massnahmen; Organisationen; Ereignisse.
 4 Die
 
 Behörden und Amtsstellen nach Artikel 13, die über Informationen nach
-Absatz 1 verfügen, sind zu deren Weitergabe an das Bundesamt verpflichtet.
+Absatz 1 verfügen, sind zu deren Weitergabe an fedpol verpflichtet.
+
+41
+
+42
+
+14
+
+Fassung gemäss Ziff. I 1 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3703 3709; BBl 2005 5613).
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
+120
 
 5 Die Vollzugsbehörden können besonders schützenswerte Personendaten bearbei-
 
 ten, soweit es die Durchführung ihrer Aufgaben erfordert.
-6 Das Bundesamt prüft, ob die Informationen, die ihm übermittelt werden, richtig
+6 Fedpol prüft, ob die Informationen, die ihm übermittelt werden, richtig und erheb-
 
-und erheblich im Sinne von Absatz 2 sind. Es vernichtet unrichtige oder unerhebliche Informationen und benachrichtigt darüber den Absender.
+lich im Sinne von Absatz 2 sind. Es vernichtet unrichtige oder unerhebliche Informationen und benachrichtigt darüber den Absender.
 7 Das Informationssystem steht den für den Vollzug dieses Gesetzes zuständigen
 
-Stellen des Bundesamtes sowie den Polizeibehörden der Kantone, der Schweizerischen Zentralstelle für Hooliganismus (Zentralstelle) und den Zollbehörden über ein
-Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für die
-Aufbewahrung und Löschung der Daten fest. Er bestimmt den Anschluss der kantonalen Sicherheitsorgane im Einzelnen und regelt die Zugriffsrechte.
+Stellen von fedpol sowie den Polizeibehörden der Kantone, der Schweizerischen
+Zentralstelle für Hooliganismus (Zentralstelle) und den Zollbehörden über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für die Aufbewahrung und Löschung der Daten fest. Er bestimmt den Anschluss der kantonalen
+Sicherheitsorgane im Einzelnen und regelt die Zugriffsrechte.
 8 Die Vollzugsbehörden können Personendaten nach Absatz 1 an Organisatoren von
 
 Sportveranstaltungen in der Schweiz weitergeben, wenn die Daten für die Anordnung von Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich bestimmter Veranstaltungen nötig sind. Die Empfänger der Daten dürfen diese nur im Rahmen des Vollzuges der Massnahmen an Dritte weitergeben. Der Bundesrat regelt,
 wie die Daten durch die Empfänger und durch Dritte bearbeitet werden.
-9 Das Bundesamt und die Zentralstelle können Personendaten an ausländische Poli-
+9 Fedpol
 
-zeibehörden und Sicherheitsorgane weitergeben. Die Weitergabe richtet sich nach
-den Voraussetzungen von Artikel 17 Absätze 3–5. Die Daten dürfen nur weitergegeben werden, wenn der Empfänger garantiert, dass sie ausschliesslich der
-Anordnung von Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich
-von Sportveranstaltungen dienen. Der Quellenschutz ist zu wahren.
+und die Zentralstelle können Personendaten an ausländische Polizeibehörden und Sicherheitsorgane weitergeben. Die Weitergabe richtet sich nach den
+Voraussetzungen von Artikel 17 Absätze 3–5. Die Daten dürfen nur weitergegeben
+werden, wenn der Empfänger garantiert, dass sie ausschliesslich der Anordnung von
+Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich von Sportveranstaltungen dienen. Der Quellenschutz ist zu wahren.
+
 10 Das Recht, Auskünfte über die Daten im Informationssystem zu bekommen, und
 das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8
-des Bundesgesetzes vom 19. Juni 199228 über den Datenschutz. Das Bundesamt teilt
-der betroffenen Person die Erfassung und Löschung ihrer Daten im Informationssystem mit.
+des Bundesgesetzes vom 19. Juni 199243 über den Datenschutz. Fedpol teilt der
+betroffenen Person die Erfassung und Löschung ihrer Daten im Informationssystem
+mit.
 
-28
-
-14
-
-SR 235.1; BBl 2006 3547
-
-Massnahmen zur Wahrung der inneren Sicherheit
-
-Art. 24b29
-
-120
+Art. 24b44
 
 Rayonverbot
 
-1 Einer
+1 Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Ge-
 
-Person, die sich anlässlich von Sportveranstaltungen nachweislich an
-Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in
+walttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in
 einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon)
 zu bestimmten Zeiten verboten werden. Die zuständige kantonale Behörde bestimmt
 den Umfang der einzelnen Rayons.
-
 2 Das Rayonverbot kann längstens für die Dauer eines Jahres verfügt werden.
-3 Das Verbot kann von den Behörden des Kantons verfügt werden, in dem die
+3 Das Verbot kann von den Behörden des Kantons verfügt werden, in dem die be-
 
-betroffene Person wohnt oder in dem sie an der Gewalttätigkeit beteiligt war. Die
+troffene Person wohnt oder in dem sie an der Gewalttätigkeit beteiligt war. Die
 Behörde des Kantons, in dem die Gewalttätigkeit geschah, hat dabei Vorrang. Die
 Zentralstelle kann den Erlass von Rayonverboten beantragen.
+
+43
+44
+
+SR 235.1
+Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
+
+15
+
+120
+
+Sicherheit der Eidgenossenschaft
+
 Art. 24c
 
 Ausreisebeschränkung
@@ -995,33 +1056,20 @@ begründen, dass sie sich im Bestimmungsland an Gewalttätigkeiten beteiligen we
 3 Die Ausreisebeschränkung gilt frühestens drei Tage vor der Sportveranstaltung und
 
 dauert längstens bis einen Tag nach deren Ende.
-4 Während der Dauer der Beschränkung ist jede Ausreise verboten, mit der ein
+4 Während der Dauer der Beschränkung ist jede Ausreise verboten, mit der ein Auf-
 
-Aufenthalt im Bestimmungsland angestrebt wird. Ausnahmen können vom Bundesamt bewilligt werden, wenn die betreffende Person wichtige Gründe für den Aufenthalt im Bestimmungsland geltend macht.
-5 Das Bundesamt verfügt die Ausreisebeschränkung. Die Kantone und die Zentral-
+enthalt im Bestimmungsland angestrebt wird. Ausnahmen können von fedpol bewilligt werden, wenn die betreffende Person wichtige Gründe für den Aufenthalt im
+Bestimmungsland geltend macht.
+5 Fedpol
 
-stelle können Ausreisebeschränkungen beantragen.
+verfügt die Ausreisebeschränkung. Die Kantone und die Zentralstelle
+können Ausreisebeschränkungen beantragen.
+
 6 Die
 
 Ausreisebeschränkung wird im automatisierten Polizeifahndungssystem
-(RIPOL; Art. 15 des BG vom 13. Juni 200830 über die polizeilichen Informationssysteme des Bundes) ausgeschrieben.31
-
-29
-30
-31
-
-Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
-SR 361
-Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen
-Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
-
-15
-
-120
-
-Sicherheit der Eidgenossenschaft
-
-Art. 24d32
+(RIPOL; Art. 15 des BG vom 13. Juni 200845 über die polizeilichen Informationssysteme des Bundes) ausgeschrieben.46
+Art. 24d47
 
 Meldeauflage
 
@@ -1049,10 +1097,25 @@ milder erscheint.
 den bezeichneten Zeiten zu melden. Grundsätzlich ist dies eine Polizeistelle am
 Wohnort. Die verfügende Behörde berücksichtigt bei der Bestimmung von Meldeort
 und Meldezeiten die persönlichen Umstände der betroffenen Person.
+45
+46
+47
+
+16
+
+SR 361
+Fassung gemäss Anhang 1 Ziff. 1 des BG vom 13. Juni 2008 über die polizeilichen
+Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
+Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
+120
+
 3 Die Behörde des Kantons, in dem die betroffene Person wohnt, verfügt die Melde-
 
 auflage. Die Zentralstelle kann den Erlass von Meldeauflagen beantragen.
-Art. 24e33
+Art. 24e48
 
 Polizeigewahrsam
 
@@ -1060,8 +1123,8 @@ Polizeigewahrsam
 
 a.
 
-konkrete und aktuelle Hinweise dafür vorliegen, dass sie sich anlässlich
-einer nationalen oder internationalen Sportveranstaltung an schwerwiegenden Gewalttätigkeiten gegen Personen oder Sachen beteiligen wird; und
+konkrete und aktuelle Hinweise dafür vorliegen, dass sie sich anlässlich einer nationalen oder internationalen Sportveranstaltung an schwerwiegenden
+Gewalttätigkeiten gegen Personen oder Sachen beteiligen wird; und
 
 b.
 
@@ -1084,20 +1147,7 @@ richterlich zu überprüfen.
 
 dem die betroffene Person wohnt, oder von den Behörden des Kantons, in dem die
 Gewalttätigkeit befürchtet wird. Die Behörde des Kantons, in dem die Gewalttätigkeit befürchtet wird, hat dabei Vorrang.
-
-32
-33
-
-16
-
-Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
-Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
-
-Massnahmen zur Wahrung der inneren Sicherheit
-
 Art. 24f
-
-120
 
 Untere Altersgrenze
 
@@ -1118,11 +1168,22 @@ Zuständigkeit und Verfahren
 1 Die Kantone bezeichnen die zuständige Behörde für die Massnahmen nach den
 
 Artikeln 24b, 24d und 24e.
+
+48
+
+Dieser Art. ist bis zum 31. Dez. 2009 anwendbar.
+
+17
+
+120
+
+Sicherheit der Eidgenossenschaft
+
 2 Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen
 
-nach diesem Abschnitt auf die Strafdrohung von Artikel 292 des Strafgesetzbuches34
+nach diesem Abschnitt auf die Strafdrohung von Artikel 292 des Strafgesetzbuches49
 hin.
-3 Die Kantone melden dem Bundesamt:
+3 Die Kantone melden fedpol:
 
 a.
 
@@ -1144,28 +1205,16 @@ Art. 25
 Parlamentarische Kontrolle
 
 Die parlamentarische Kontrolle wird von der Geschäftsprüfungsdelegation nach
-Massgabe des Geschäftsverkehrsgesetzes vom 23. März 196235 wahrgenommen.
+Massgabe des Geschäftsverkehrsgesetzes vom 23. März 196250 wahrgenommen.
 Art. 26
 
 Verwaltungskontrolle
 
-1 Der Bundesrat sorgt dafür, dass die Tätigkeit des Bundesamtes auf Rechtmässig-
+1 Der
 
-keit, Zweckmässigkeit und Wirksamkeit überprüft wird. Das Departement erlässt
-jährlich einen Kontrollplan, der mit den parlamentarischen Kontrollen abgestimmt
-wird.
-
-34
-35
-
-SR 311.0
-SR 171.11. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
-
-17
-
-120
-
-Sicherheit der Eidgenossenschaft
+Bundesrat sorgt dafür, dass die Tätigkeit des DAP auf Rechtmässigkeit,
+Zweckmässigkeit und Wirksamkeit überprüft wird. Das VBS erlässt jährlich einen
+Kontrollplan, der mit den parlamentarischen Kontrollen abgestimmt wird.
 
 2 Der
 
@@ -1184,15 +1233,28 @@ Berichterstattung
 
 lichkeit jährlich oder nach Bedarf über seine Beurteilung der Bedrohungslage und
 über die Tätigkeiten der Sicherheitsorgane des Bundes.
-2 Das
+2 Das VBS orientiert die Kantonsregierungen über die Entwicklung der Bedrohungs-
 
-Departement orientiert die Kantonsregierungen über die Entwicklung der
-Bedrohungslage.
+lage.
+3 Der DAP orientiert die Polizeidirektoren und Sicherheitsorgane laufend über die
 
-3 Das Bundesamt orientiert die Polizeidirektoren und Sicherheitsorgane laufend über
+getroffenen und geplanten Massnahmen nach diesem Gesetz.
 
-die getroffenen und geplanten Massnahmen nach diesem Gesetz.
+49
+50
+
+18
+
+SR 311.0
+[ AS 1962 773, 1984 768, 1989 257, 1985 452, 1987 600 Art. 16 Ziff. 3, 1990 1642,
+1992 2344, 2000 273. AS 2003 3543 Anhang Ziff. I 3]. Siehe heute: das Parlamentsgesetz
+vom 13. Dez. 2002 (SR 171.10).
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
 Art. 28
+
+120
 
 Finanzielle Leistungen an die Kantone
 
@@ -1220,18 +1282,11 @@ Art. 30
 Vollzug
 
 Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
-
-18
-
-Massnahmen zur Wahrung der inneren Sicherheit
-
 Art. 31
-
-120
 
 Änderung bisherigen Rechts
 
-Das Bundesgesetz vom 19. Juni 199236 über den Datenschutz wird wie folgt
+Das Bundesgesetz vom 19. Juni 199251 über den Datenschutz wird wie folgt
 geändert:
 Art. 24
 Aufgehoben
@@ -1242,12 +1297,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:37
+Datum des Inkrafttretens:52
 4. Abschnitt: 1. Januar 1999
 alle übrigen Bestimmungen: 1. Juli 1998
 
-36
-37
+51
+52
 
 SR 235.1
 BRB vom 15. Juni 1998 (AS 1998 1558).
