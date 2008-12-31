@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "415.0"
 title: "Kirchensteuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117857/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21424"
 format: "pdf"
 ---
@@ -151,11 +151,12 @@ Anfechtung der Kirchensteuerpflicht
 1 Die Unterstellung unter die Kirchensteuerpflicht kann mit Einsprache beim Kirchgemeinderat
 
 angefochten werden.
-2 Die neue Verfügung des Kirchgemeinderates kann mit Beschwerde bei der Justiz-, Gemeinde- und
+2 Gegen die neue Verfügung des Kirchgemeinderates kann Beschwerde bei der Justiz-, Gemeinde- und
 
-Kirchendirektion angefochten werden, welche endgültig entscheidet.
-3 Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege.
+Kirchendirektion geführt werden. [Fassung vom 10. 4. 2008]
+3 Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
+(VRPG [BSG 155.21]). [Fassung vom 10. 4. 2008]
 Art. 16
 Anfechtung der Steuerberechnung
 1 Die Bemessungsgrundlage, die Anwendung der Tarife und die Steuerberechnung können
@@ -185,6 +186,7 @@ Steueransprüche
 1 Die Kirchensteuer einer juristischen Person wird auf die Kirchgemeinden, die nach Artikel 7
 
 anspruchsberechtigt sind, aufgeteilt.
+
 2 Der Anteil der Kirchgemeinden bemisst sich nach der Zahl ihrer Konfessionsangehörigen in der Sitz-
 
 oder Ansprechergemeinde im Verhältnis zur Zahl der Konfessionsangehörigen der anspruchsberechtigten
@@ -200,12 +202,12 @@ die Verteilung der Kirchensteuer die gleichen Grundsätze wie für die Teilung d
 2 Das Verfahren richtet sich nach dem Steuergesetz. [Fassung vom 21. 5. 2000]
 3 ... [Aufgehoben am 21. 5. 2000]
 
-Art. 21
+Art. 21 [Fassung vom 10. 4. 2008]
 Steuererlass
-1 Ein von der zuständigen Behörde bewilligter Erlass der Kantonssteuer [Fassung vom 21. 5. 2000] gilt im
+1 Ein von der zuständigen Behörde gefällter Erlassentscheid betreffend die Kantonssteuer gilt im gleichen
 
-gleichen Verhältnis auch für die Kirchensteuer.
-2 Über Gesuche um Erlass der Kirchensteuer entscheidet der Kirchgemeinderat endgültig.
+Verhältnis auch für die Kirchensteuer.
+2 Über Erlassgesuche, die einzig die Kirchensteuern betreffen, entscheidet der Kirchgemeinderat.
 
 Art. 22
 Erbenhaftung
@@ -237,8 +239,8 @@ Bern, 16. März 1994
 Im Namen des Grossen Rates
 Der Präsident: Bieri
 Der Vizestaatsschreiber: Krähenbühl
-Anhang
 
+Anhang
 16.3.1994 G
 BAG 94–80, in Kraft am 1. 1. 1995
 Änderungen
@@ -246,3 +248,5 @@ BAG 94–80, in Kraft am 1. 1. 1995
 Steuergesetz, BAG 00–124 (Art. 290), in Kraft am 1. 1. 2001
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
