@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.2.5"
 title: "RÈGLEMENT sur les conditions d'occupation des logements à loyers modérés"
 lang: "fr"
-version: "2007-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5a80174d-3e5a-4e5e-8e5d-bffb9b13fcc1/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7f21fd68-23a9-46e1-ac5b-9e58d57bf6d0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24152"
 format: "portal-html"
 ---
@@ -198,7 +198,7 @@ arrête
 
 <sup>2</sup> L'autorité compétente transmet au bailleur la décision sur la suppression des aides et la résiliation de bail au sens de l'alinéa 1.
 
-<sup>3</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la suppression des aides. La hausse de loyer prend effet dans les 3 mois dès la notification de la hausse de loyer et pour la fin d'un mois.
+<sup>3</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la suppression des aides. Cette hausse de loyer prend effet le 1er jour du cinquième mois suivant la décision de l'autorité.
 
 <sup>4</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la formule officielle de résiliation de bail agréée par le canton. La résiliation doit parvenir au locataire avant le début du délai légal de congé de 3 mois pour les termes usuels cantonaux.
 
@@ -210,23 +210,17 @@ arrête
 
 <sup>3</sup> L'autorité compétente transmet au bailleur la décision sur la suppression des aides et la résiliation de bail au sens de l'alinéa 2.
 
-<sup>4</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la suppression des aides. La hausse de loyer prend effet dans les 3 mois dès la notification de la hausse de loyer et pour la fin d'un mois.
+<sup>4</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la suppression des aides. Cette hausse de loyer prend effet le 1er jour du cinquième mois suivant la décision de l'autorité.
 
 <sup>5</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la formule officielle de résiliation de bail agréée par le canton. La résiliation doit parvenir au locataire avant le début du délai légal de congé de 3 mois pour les termes usuels cantonaux.
 
 ## Section II Dérogations en cours de bail
 
-###### Art. 23 Prolongation de bail[^21]
-
-<sup>1</sup> Le locataire dont le bail a été résilié en application des articles 21 et 22 peut, dans les 30 jours dès la notification de la résiliation et par une requête motivée, demander à l'autorité compétente de conserver temporairement son logement, notamment si la situation du marché du logement ne lui permet pas de trouver à temps un autre logement.
-
-<sup>2</sup> L'autorité compétente peut autoriser la prolongation de bail pour une année.
-
-<sup>3</sup> Les dispositions du Code des obligations en matière de prolongation de bail sont réservées.
+###### Art. 23 …[^21]
 
 ###### Art. 24 Maintien des aides[^22]
 
-<sup>1</sup> Lorsque le contrat de bail a été résilié en vertu de l'article 22 et que le locataire a déposé une requête de prolongation au sens de l'article 23, l'autorité compétente contrôle le respect des limites de revenu et de fortune et statue sur le maintien des aides pour une année au plus.
+<sup>1</sup> Lorsque le contrat de bail a été résilié en vertu de l'article 22, que le locataire respecte les limites de revenu et de fortune et qu'il a déposé une requête de prolongation de bail, l'autorité compétente peut, sur requête du locataire, maintenir les aides pour une année au plus.
 
 ###### Art. 25 Sous-location
 
