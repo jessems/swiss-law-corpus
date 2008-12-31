@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83529/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/83531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf-layout"
 ---
@@ -381,13 +381,13 @@ Die kantonale Gewässerschutzfachstelle kann gegen Verfügungen und Entscheide d
 
 <sup>2</sup> Aufwendungen für Massnahmen zum Schutze der Gewässer werden durch den Verursacher getragen.
 
-###### § 46 8. Ersatzvornahme
+###### § 46[^11] 8. Ersatzvornahme
 
 <sup>1</sup> Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch.
 
 <sup>2</sup> Vernachlässigt ein Gemeinwesen die ihm auferlegten Verpflichtungen, verfügt oder erlässt das zuständige Departement nach erfolgloser Mahnung und gleichzeitiger Androhung der Ersatzvornahme die notwendigen Massnahmen. Die Kosten trägt das säumige Gemeinwesen.
 
-<sup>3</sup> Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement kann das betroffene Gemeinwesen nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben. Dieser entscheidet endgültig.
+<sup>3</sup> Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement kann das betroffene Gemeinwesen nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben.
 
 # VII. Straf-, Übergangs- und Schlussbestimmungen
 
@@ -431,9 +431,9 @@ Abwasserreglemente, die Bestimmungen dieser Verordnung, insbesondere dem Verursa
 
 ###### § 53 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^11] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^12] aufgehoben.
 
-<sup>2</sup> Das Wasserrechtsgesetz[^12] wird wie folgt geändert:
+<sup>2</sup> Das Wasserrechtsgesetz[^13] wird wie folgt geändert:
 
 § 9 Abs. 3 wird aufgehoben
 
@@ -463,9 +463,9 @@ Der bisherige Absatz wird zu Absatz 2.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^13]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^14]
 
-[^1]: GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h) und vom 19. September 2007 (PBG, GS 21-146c).
+[^1]: GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h), vom 19. September 2007 (PBG, GS 21-146c) und vom 24. Oktober 2007 (VRP, GS 21-148i).
 [^2]: SR 814.20.
 [^3]: SRSZ 100.000.
 [^4]: Abs. 2 in der Fassung vom 28. März 2007.
@@ -475,6 +475,7 @@ Der bisherige Absatz wird zu Absatz 2.
 [^8]: SRSZ 513.111.
 [^9]: Abs. 3 in der Fassung vom 19. September 2007.
 [^10]: Abs. 1 in der Fassung vom 19. September 2007.
-[^11]: GS 16-347.
-[^12]: SRSZ 451.100.
-[^13]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
+[^11]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+[^12]: GS 16-347.
+[^13]: SRSZ 451.100.
+[^14]: 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
