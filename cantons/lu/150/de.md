@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "150"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/56815/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/56821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10760"
 format: "pdf"
 ---
@@ -1897,7 +1897,7 @@ Der Staatsschreiber: Viktor Baumeler
 * K 2004 1205 und G 2004 381
 1 GR 2004 403
 2 Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256).
-3a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
+2a Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
 3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 3a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 4 SRL Nr. 400a
@@ -1995,21 +1995,20 @@ Eich
 Geuensee
 Grosswangen
 
-Gunzwil
 Hildisrieden
 Knutwil
 Mauensee
 Neudorf
 Neuenkirch
-
 Nottwil
+
 Oberkirch
 Pfeffikon
 Rickenbach
 Ruswil
 Schenkon
-
 Schlierbach
+
 Sempach
 Sursee
 Triengen
@@ -2060,7 +2059,7 @@ Werthenstein
 
 1
 
-Fassung gemäss Änderung vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
+Fassung gemäss Änderung vom 3. Dezember 2007, in Kraft seit dem 1. Januar 2009 (G 2008 101).
 
 Tabelle der Änderungen des Gemeindegesetzes vom 4. Mai 2004 (G 2004 381)
 Nr. der
@@ -2103,6 +2102,11 @@ Hohenrain und Lieli
 Änderung
 19. 3. 07
 K 2007 740
+G über die
+3. 12. 07
+K 2007 3408
+Vereinigung der Einwohnergemeinden
+Beromünster und Gunzwil
 Änderung
 28. 4. 08
 K 2008 1145
@@ -2122,7 +2126,9 @@ K 2008 1187
 
 7.
 8.
+
 9.
+10.
 
 Datum
 
@@ -2178,15 +2184,21 @@ Anhang
 geändert
 
 G 2007 108
+G 2008 101
+
+§§ 17, 101
+Anhang
+
+geändert
+geändert
+
 G 2008 256
 G 2008 294
 
-§§ 17, 101
 Ingress
 § 112
 §2
 
-geändert
 geändert
 aufgehoben
 geändert
