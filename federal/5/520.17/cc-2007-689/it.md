@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/689"
 title: "Ordinanza del 17 ottobre 2007 concernente l'organizzazione d'intervento in caso di aumento della radioattività (OROIR)"
 short: "OROIR"
 lang: "it"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/689/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-689-20071101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/689/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-689-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in caso di aumento della radioattività
 520.17
 
 (OROIR)
-del 17 ottobre 2007 (Stato 1° novembre 2007)
+del 17 ottobre 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -111,16 +111,15 @@ a.
 in qualunque tipo d’evento, dalla Centrale d’informazione della Cancelleria
 federale (cen info);
 
-b.
-
-in presenza di pericolo in seguito ad incidenti nelle centrali nucleari, sia in
-Svizzera che all’estero, anche dalla Divisione principale per la sicurezza degli impianti nucleari (DSN) dell’Ufficio federale dell’energia (UFE).
-
+b.5 in presenza di pericolo in seguito ad incidenti nelle centrali nucleari, sia in
+Svizzera che all’estero, anche dall’Ispettorato federale della sicurezza nucleare (IFSN).
 Art. 6
 
 CODRA
 
 1 Fanno parte del CODRA:
+
+5
 
 2
 
@@ -154,6 +153,11 @@ g.
 
 il capo dello Stato maggiore di condotta dell’esercito (SMCOEs);
 
+Nuovo testo giusta il n. 11 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+
+Organizzazione d’intervento in caso di aumento della radioattività
+
 h.
 
 il direttore generale delle dogane;
@@ -161,8 +165,6 @@ il direttore generale delle dogane;
 i.
 
 il direttore dell’Ufficio federale dell’agricoltura (UFAG);
-
-Organizzazione d’intervento in caso di aumento della radioattività
 
 k.
 
@@ -182,8 +184,9 @@ il portavoce del Consiglio federale;
 o.
 
 se ritenuto necessario, altri direttori di uffici federali designati dal capo del
-CODRA.
+CODRA;
 
+p.6 il direttore dell’Ispettorato federale della sicurezza nucleare.
 2 Nei casi in cui la supplenza non è definita nel capoverso 1, ogni membro del
 
 CODRA designa un sostituto; i direttori degli Uffici designano quale sostituto un
@@ -214,10 +217,7 @@ b.
 la Commissione federale della radioprotezione e della sorveglianza della
 radioattività (CFR);
 
-c.
-
-la Commissione federale della sicurezza degli impianti nucleari (CSI).
-
+c.7 la Commissione federale per la sicurezza nucleare (CSN).
 6 I membri e gli esperti di tali commissioni sono convocati dal capo del CODRA,
 
 d’intesa con i rispettivi presidenti.
@@ -229,7 +229,21 @@ volta, il capo responsabile.
 
 l’assegnazione di personale supplementare e l’attribuzione di altri mezzi civili e
 militari.
+
+6
+7
+
+Introdotta dal n. 11 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della sicurezza
+nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+Nuovo testo giusta il n. 11 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+
+3
+
+520.17
 Art. 7
+
+Protezione della popolazione e protezione civile
 
 CENAL
 
@@ -239,11 +253,8 @@ a.
 
 il personale della CENAL designato a tale scopo;
 
-b.
-
-altri specialisti provenienti dai settori della scienza e dell’economia e da altri
-organi amministrativi, come pure dalle commissioni ComNBC, CFR e CSI;
-
+b.8 altri specialisti provenienti dai settori della scienza e dell’economia e da altri
+organi amministrativi, come pure dalle commissioni ComNBC, CFR e CSN;
 c.
 
 il personale sussidiario.
@@ -251,13 +262,6 @@ il personale sussidiario.
 2 Gli specialisti e il personale sussidiario sono di regola incorporati nello Stato
 
 maggiore del Consiglio federale CENAL (art. 19).
-
-3
-
-520.17
-
-Protezione della popolazione e protezione civile
-
 Art. 8
 
 Organi e mezzi supplementari
@@ -320,25 +324,30 @@ particolare di derrate alimentari, foraggi, acqua potabile e per l’abbeverata.
 3 Il Dipartimento federale dell’interno (DFI) e il DDPS provvedono, in collaborazio-
 
 ne con i Cantoni, affinché l’organizzazione cantonale di prelievo, i laboratori cantonali e privati di misurazione e le loro organizzazioni di misurazione siano pronti
+
+8
+
+4
+
+Nuovo testo giusta il n. 11 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+
+Organizzazione d’intervento in caso di aumento della radioattività
+
+520.17
+
 all’impiego; i laboratori federali sono a disposizione dell’OIR secondo una regolamentazione speciale.
 4 In caso d’evento, l’organizzazione di prelievo e di misurazione è impiegata dalla
 
 CENAL.
-Art. 10
+Art. 109
 
 Informazione
 
 Specialisti, in particolare degli uffici federali rappresentati in seno al CODRA e
-delle commissioni ComNBC, CFR e CSI, sono a disposizione della cen info per la
+delle commissioni ComNBC, CFR e CSN, sono a disposizione della cen info per la
 consulenza tecnica in materia di informazione.
-
-4
-
-Organizzazione d’intervento in caso di aumento della radioattività
-
 Art. 11
-
-520.17
 
 Sedi d’intervento
 
@@ -359,8 +368,8 @@ fa in modo di assicurare la sua disponibilità d’intervento. Informa il Consig
 3 Il capo dell’OIR provvede affinché l’idoneità funzionale dell’OIR, o di settori della
 
 stessa, venga controllata per mezzo di esercitazioni. Se del caso e d’intesa con i
-servizi competenti, può a questo scopo coinvolgere anche la cen info, la DSN e altri
-servizi.
+servizi competenti, può a questo scopo coinvolgere anche la cen info, l’IFSN e altri
+servizi.10
 Art. 13
 
 CODRA
@@ -372,6 +381,20 @@ analisi della stessa.
 2 Il CODRA discute e coordina le misure da sottoporre per decisione al Consiglio
 federale. Tali proposte sono elaborate dai dipartimenti competenti.
 3 Il CODRA sorveglia l’esecuzione delle misure decise.
+
+9
+10
+
+Nuovo testo giusta il n. 11 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+Nuovo testo giusta il n. 11 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+
+5
+
+520.17
+
+Protezione della popolazione e protezione civile
 
 Art. 14
 
@@ -392,12 +415,6 @@ c.
 
 informare tempestivamente gli uffici federali interessati da un evento.
 
-5
-
-520.17
-
-Protezione della popolazione e protezione civile
-
 Art. 15
 
 CENAL
@@ -405,7 +422,7 @@ CENAL
 1 La CENAL garantisce in permanenza la propria disponibilità d’intervento.
 2 Essa agisce di propria competenza fino a che il CODRA sia pronto a intervenire e
 
-ordina, nei casi di estrema urgenza, misure immediate per la protezione della popolazione (art. 2 cpv. 1 dell’O del 17 ott. 20075 sulla Centrale nazionale d’allarme
+ordina, nei casi di estrema urgenza, misure immediate per la protezione della popolazione (art. 2 cpv. 1 dell’O del 17 ott. 200711 sulla Centrale nazionale d’allarme
 [OCENAL]).
 3 In caso d’evento, alla CENAL incombono, in particolare, i compiti seguenti:
 
@@ -446,7 +463,18 @@ l’articolo 15 capoverso 3 lettera c.
 sono disciplinate dalla Cancelleria federale d’intesa con i servizi federali interessati.
 La Cancelleria federale può stipulare accordi con i Cantoni interessati e con gli
 esercenti delle centrali nucleari.
+
+11
+
+6
+
+RS 520.18
+
+Organizzazione d’intervento in caso di aumento della radioattività
+
 Art. 17
+
+520.17
 
 Uffici federali
 
@@ -460,40 +488,36 @@ attribuzioni.
 4 Collaborano, nell’ambito della OIR, ai preparativi, alla formazione e alle esercita-
 
 zioni.
-5
+Art. 1812
 
-6
+IFSN
 
-RS 520.18
+1
 
-Organizzazione d’intervento in caso di aumento della radioattività
-
-Art. 18
-
-520.17
-
-DSN
-
-1 La DSN si incarica, in applicazione dell’ordinanza del 28 novembre 19836 sulla
-
+L’IFSN si incarica, in applicazione dell’ordinanza del 28 novembre 198313 sulla
 protezione d’emergenza in prossimità degli impianti nucleari, di informare rapidamente la CENAL circa gli incidenti negli impianti nucleari svizzeri che potrebbero
 mettere in pericolo l’ambiente circostante a causa della radioattività.
-2 La DSN fa previsioni sull’evoluzione di avarie negli impianti, la possibile diffu-
 
-sione della radioattività nell’ambiente circostante e le relative conseguenze. Analizza l’efficacia dei provvedimenti adottati dall’esercente dell’impianto nucleare per
+2
+
+L’IFSN fa previsioni sull’evoluzione di avarie negli impianti, la possibile diffusione della radioattività nell’ambiente circostante e le relative conseguenze. Analizza l’efficacia dei provvedimenti adottati dall’esercente dell’impianto nucleare per
 proteggere il personale e l’ambiente.
-3 La DSN consiglia la CENAL in merito alla disposizione di misure per la prote-
 
-zione della popolazione.
-4 La DSN intrattiene un proprio servizio di picchetto e garantisce un’organizzazione
+3
 
+L’IFSN consiglia la CENAL in merito alla disposizione di misure per la protezione
+della popolazione.
+
+4
+
+L’IFSN intrattiene un proprio servizio di picchetto e garantisce un’organizzazione
 interna per i casi d’emergenza.
 Art. 19
 
 Stato maggiore del Consiglio federale CENAL
 
 In caso d’evento la CENAL è rinforzata dallo Stato maggiore del Consiglio federale
-CENAL conformemente all’OCENAL7.
+CENAL conformemente all’OCENAL14.
 
 Sezione 4: Disposizioni finali
 Art. 20
@@ -501,11 +525,26 @@ Art. 20
 Esecuzione
 
 I dipartimenti e gli uffici federali partecipanti all’OIR emanano le istruzioni necessarie per la preparazione e l’intervento.
+
+12
+13
+14
+
+Nuovo testo giusta il n. 11 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+RS 732.33
+RS 520.18
+
+7
+
+520.17
 Art. 21
+
+Protezione della popolazione e protezione civile
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 19918 concernente l’organizzazione di intervento in caso
+L’ordinanza del 26 giugno 199115 concernente l’organizzazione di intervento in caso
 di aumento della radioattività è abrogata.
 Art. 22
 
@@ -513,19 +552,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2007.
 
-6
-7
+15
+
 8
 
-RS 732.33
-RS 520.18
 [RU 1991 1459, 1996 3027 art. 18 n. 2, 1997 2779 II n. 42, 1999 704 II n. 18]
-
-7
 
 520.17
 
-Protezione della popolazione e protezione civile
+Organizzazione d’intervento in caso di aumento della radioattività
 
 Allegato
 (art. 3 cpv. 1)
@@ -573,13 +608,12 @@ provvedimento, soprattutto della dose che quest’ultimo consente di risparmiare
 Le misure di protezione sono giustificate unicamente se la loro utilità è
 superiore al danno.
 
-8
+9
 
 520.17
-
-Organizzazione d’intervento in caso di aumento della radioattività
-
 4.
+
+Protezione della popolazione e protezione civile
 
 Le fasce dosimetriche sono le seguenti:
 Misura di protezione
@@ -646,10 +680,4 @@ della verifica delle dosi in seno alla popolazione. Quando subentra un evento, i
 profilo dell’efficacia, correlate con i più recenti bilanci dosimetrici nel quadro della SPD e, per quanto necessario e ragionevole, adattate alle nuove
 circostanze.
 
-9
-
-520.17
-
 10
-
-Protezione della popolazione e protezione civile
