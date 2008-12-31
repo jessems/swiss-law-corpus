@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "961.1"
 title: "Loi sur la Caisse cantonale d'assurance populaire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55681/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/55682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10491"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la Caisse cantonale d'assurance populaire
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -124,6 +124,7 @@ l'autorité communale peuvent demander à l'autorité tutélaire les mesures
 nécessaires pour la conservation du capital ou son emploi judicieux.
 Art. 12 1Les droits et obligations qui découlent de l'assurance sont constatés
 par une police et éventuellement ses avenants.
+
 2
 
 961.1
@@ -211,14 +212,20 @@ d'examiner et d'approuver les bases techniques des tarifs de la caisse
 cantonale, de contrôler en fin d'exercice et avant l'établissement des comptes
 annuels les réserves mathématiques à porter au bilan, de présenter un rapport
 à ce sujet.
-Art. 24 1Le conseil d'administration, autorité arbitrale, a compétence pour
-prononcer définitivement et souverainement sur toutes les réclamations
-élevées par les preneurs d'assurance, assurés ou ayants-droit.
+Art. 245) 1Le Conseil d'administration est compétent pour statuer sur toutes
+les réclamations soulevées par les preneurs d'assurance, assurés ou ayants
+droit.
 2
-Toutefois, les contestations qui pourraient surgir au sujet de l'obligation pour
-la caisse cantonale de payer le montant total ou partiel de l'assurance seront
-portées directement devant le Tribunal cantonal qui, sans frais, prononcera sur
-mémoire des parties.
+
+Les décisions sur réclamation peuvent faire l'objet d'un recours auprès du
+Tribunal administratif, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19796).
+3
+
+Toutefois, le Tribunal administratif connaît en instance unique des
+contestations relevant de la prévoyance professionnelle et qui opposent la
+caisse cantonale, employeurs et ayants droit. Les dispositions de la LPJA
+relatives à l'action de droit administratif sont applicables.
 Art. 25 1Au début de chaque période législative, le Conseil d'Etat désigne une
 commission de trois membres chargée de contrôler la gestion, les opérations
 de la caisse cantonale, l'emploi et le placement des fonds.
@@ -235,6 +242,16 @@ CHAPITRE 5
 Comptes, réserves, emploi des excédents
 Art. 27 Les comptes de la caisse cantonale sont arrêtés au 31 décembre de
 chaque année.
+
+5)
+6)
+
+4
+
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
+RSN 152.130
+
+961.1
 Art. 28 Les réserves mathématiques doivent être calculées chaque année et
 inscrites au passif du bilan.
 Art. 29
@@ -245,9 +262,6 @@ La caisse cantonale dispose:
 
 a) d'un fonds de garantie;
 b) d'un fonds de répartition aux assurés;
-4
-
-961.1
 c) d'un fonds de secours en faveur des assurés.
 2
 
@@ -291,6 +305,9 @@ répartition aux assurés;
 3. le solde est laissé à disposition du conseil d'administration; il peut être
 reporté à compte nouveau, en tout ou partie.
 
+5
+
+961.1
 CHAPITRE 6
 Dispositions transitoires et finales
 Art. 34 Les assurés à la date du 10 juillet 1906 demeurent au bénéfice des
@@ -300,23 +317,19 @@ Art. 35 Le Conseil d'Etat est chargé de déterminer, dans un règlement, toutes
 les mesures propres à assurer l'exécution de la présente loi.
 Art. 36 La loi sur la Caisse cantonale d'assurance populaire, du 15 mai 1906,
 modifiée les 21 février 1927, 19 novembre 1929 et 5 juillet 1937, est abrogée.
-
-5
-
-961.1
 Art. 37 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution de la présente loi.
 
 Loi promulguée par le Conseil d'Etat le 19 juillet 1949, avec effet au 1er juillet
 1949.
 
-Disposition transitoire à la modification du 21 novembre 19845)
+Disposition transitoire à la modification du 21 novembre 19847)
 Pour 1985, les subventions versées à la caisse cantonale d'assurance
-populaire, en application des articles 13 et 14 de la loi du 21 avril 19496), sont
+populaire, en application des articles 13 et 14 de la loi du 21 avril 19498), sont
 réduites de 50%.
 
-5)
-6)
+7)
+8)
 
 6
 
