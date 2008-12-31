@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.41"
 title: "Gesetz über die Denkmalpflege"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117187/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21329"
 format: "pdf"
 ---
@@ -433,7 +433,7 @@ du patrimoine
 
 service de protection du patrimoine des tâches et des attributions prévues par la présente loi, à l'exception
 de celles visées à l'article 15, pour autant que ledit service dispose des capacités nécessaires. Sa décision
-peut faire l'objet d'un recours administratif auprès du Conseil-exécutif.
+peut faire l'objet d'un recours [Teneur du 29. 10. 2008] auprès du Conseil-exécutif.
 3 Le Conseil-exécutif peut instituer des commissions consultatives par voie d'ordonnance.
 
 Art. 37
@@ -446,7 +446,8 @@ Voies de droit
 
 a
 
-les personnes touchées dans leurs intérêts dignes de protection;
+les personnes particulièrement atteintes et touchées [Teneur du 10. 4. 2008] dans leurs intérêts
+dignes de protection;
 
 b
 
@@ -465,6 +466,7 @@ Confédération, dans la mesure où des intérêts publics de leur compétence s
 VIII. Dispositions transitoires et finales
 Art. 39
 Inventaire des antiquités
+
 1 Tous les objets qui, en vertu de la loi du 16 mars 1902 sur la conservation des objets d'art et
 
 monuments historiques, figurent dans l'inventaire des antiquités ont valeur de biens classés selon les
@@ -500,6 +502,11 @@ entrée en vigueur le 1er janvier 2001
 Appendice
 8.9.1999 L
 ROB 00–123; en vigueur dès le 1. 1. 2001
-Modification
+Modifications
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
