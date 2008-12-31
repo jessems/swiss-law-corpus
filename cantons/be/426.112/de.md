@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.112"
 title: "Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/117345/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21354"
 format: "pdf"
 ---
@@ -21,9 +21,10 @@ beschliesst:
 1. Allgemeines
 Art. 1
 Zweck und Gegenstand
-1 Diese Verordnung bezweckt die Erhaltung der Trockenstandorte und Feuchtgebiete im Sinne der Artikel
+1 Diese Verordnung bezweckt die Erhaltung und Förderung der Trockenstandorte und Feuchtgebiete im
 
-22 ff. Naturschutzgesetz.
+Sinne der Artikel 22 ff. des Naturschutzgesetzes sowie der lokalen Biotope in Moorlandschaften von
+besonderer Schönheit und von nationaler Bedeutung. [Fassung vom 16. 9. 2009]
 2 Sie regelt die Erstellung der Inventare und die Ausrichtung der Bewirtschaftungsbeiträge.
 
 Art. 2
@@ -60,19 +61,19 @@ Art. 4
 1 Mit den Beiträgen nach dieser Verordnung wird die besondere ökologische Leistung der
 
 Bewirtschafterinnen und Bewirtschafter für den Erhalt der biologischen Qualität der Trockenstandorte und
-Feuchtgebiete abgegolten.
+Feuchtgebiete und der zu deren Erhalt notwendigen Pufferzonen [Fassung vom 16. 9. 2009] abgegolten.
 2 Diese Beiträge werden zusätzlich zu den Ökobeiträgen nach den Artikeln 40 ff. der eidgenössischen
 
 Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft
-(Direktzahlungsverordnung, DZV [SR 910.13] ) ausgerichtet. Gemäss DZV nicht beitragsberechtigte
+(Direktzahlungsverordnung, DZV [SR 910.13]) ausgerichtet. Gemäss DZV nicht beitragsberechtigte
 Bewirtschaftende erhalten einen besonderen Grundbeitrag.
 3 In den Beiträgen nach den Artikeln 8 ff. enthalten sind der Betrag der vom Bund ausgerichteten
 
 Finanzhilfen zur Unterstützung der besonderen biologischen Qualität nach der eidgenössischen
 Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von
 ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung; ÖQV [SR 910.14]) sowie
-der Betrag für den Schutz der einheimischen Tier- und Pflanzenwelt nach dem Bundesgesetz vom 1. Juli
 
+der Betrag für den Schutz der einheimischen Tier- und Pflanzenwelt nach dem Bundesgesetz vom 1. Juli
 1966 über den Natur- und Heimatschutz (NHG [SR 451]). [Fassung vom 12. 3. 2008]
 Art. 5
 3. Einmalige Beiträge
@@ -113,15 +114,15 @@ artenreicher Straussgras-Rotschwingelrasen (Agrostio-Festucetum).
 :
 2 Gemähte Flächen und Weideland von unter 10 Aren sowie Sömmerungsweiden mit einer Fläche von
 
-unter 100 Aren werden nicht inventarisiert.
-3 Es werden nur Flächen bis zu einer Höhe von 1'800 Metern über Meer in das Inventar aufgenommen.
+unter 100 Aren werden nicht inventarisiert. Bei Biotopen von lokaler Bedeutung werden gemähte Flächen
+unter 5 Aren und Weideland unter 20 Aren nicht inventarisiert. [Fassung vom 16. 9. 2009]
+3 ... [Aufgehoben am 16. 9. 2009]
 
-Wildheuflächen werden aufgenommen, auch wenn sie höher gelegen sind
 Art. 7
 Inventar der Feuchtgebiete
-1 In das kantonale Inventar der Feuchtgebiete werden Flächen mit den folgenden Pflanzengesellschaften
+1 In das Inventar der Feuchtgebiete werden Flächen mit den folgenden Pflanzengesellschaften
 
-aufgenommen:
+aufgenommen: [Einleitungssatz Fassung vom 16. 9. 2009]
 a
 
 Schilfröhricht (Phragmition),
@@ -152,17 +153,23 @@ Spierstaudenried (Filipendulion),
 
 h
 
-Pfeifengraswiese (Molinion coeruleae).
+Pfeifengraswiese (Molinion coeruleae),
 
-2 Gemähte Flächen unter 10 Aren und Weideland mit einer Fläche unter 20 Aren werden nicht
+i
 
-inventarisiert.
+Übergangs- und Zwischenmoore (Scheuchzerietalia). [Eingefügt am 16. 9. 2009]
+
+2 Gemähte Flächen unter 10 Aren und Weideland mit einer Fläche von unter 20 Aren werden nicht
+
+inventarisiert. Bei Biotopen von lokaler Bedeutung werden gemähte Flächen unter 5 Aren und Weideland
+unter 20 Aren nicht inventarisiert. [Fassung vom 16. 9. 2009]
 3. Ordentliche Beiträge
 Art. 8
 Zusammensetzung
 1 Der ordentliche Bewirtschaftungsbeitrag für Trockenstandorte und Feuchtgebiete besteht aus dem
 
 Grundbeitrag und den Zuschlägen.
+
 2 Zuschläge für Trockenstandorte werden ausgerichtet für
 
 a
@@ -197,64 +204,22 @@ Pflegeschnitt mit Abtransport des Schnittgutes (bei Weiden).
 
 Art. 9
 Grundbeitrag
-1 Der Grundbeitrag pro Hektare beträgt für DZV-Berechtigte
+1 Der Grundbeitrag pro Hektare beträgt in allen Fällen [Absatz 1 Fassung vom 16. 9. 2009]
 
 Fr.
 a
 
-für gemähte Flächen (ohne
-Sumpfdotterblumenwiesen)
-
-1000.-
-
-b
-
-für Weideland (ohne
-Sumpfdotterblumenweiden)
-
-400.-
-
-c
-
-für Sumpfdotterblumenwiesen
-
-700.-
-
-d
-
-für Sumpfdotterblumenweiden
-
-200.-
-
-2 Für Personen, welche nach der DZV nicht beitragsberechtigt sind, beträgt der Grundbeitrag pro Hektare
-
-Fr.
-a
-
-für gemähte Flächen (ohne
-Sumpfdotterblumenwiesen)
+für gemähte Flächen
 
 1200.-
 
 b
 
-für Weideland (ohne
-Sumpfdotterblumenweiden)
+für Weideland
 
-400.-
+500.-
 
-c
-
-für Sumpfdotterblumenwiesen
-
-900.-
-
-d
-
-für Sumpfdotterblumenweiden
-
-200.-
-
+2 ... [Aufgehoben am 16. 9. 2009]
 3 Bei Feuchtgebieten (Mähflächen und Weiden) mit mittleren Entwässerungseingriffen wird der
 
 Grundbeitrag um 150 Franken pro Hektare herabgesetzt. Als mittlerer Entwässerungseingriff gilt der
@@ -338,7 +303,6 @@ diese höher sind als die bisherigen.
 Art. 19
 Aufhebung eines Erlasses
 Die Verordnung vom 17. Mai 1989 über Beiträge an Trockenstandorte und Feuchtgebiete (VTF) wird
-
 aufgehoben.
 Art. 20
 Inkrafttreten
@@ -348,6 +312,7 @@ Im Namen des Regierungsrats
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 Anhang
+
 12.9.2001 V
 BAG 01–68, in Kraft am 1. 5. 2001
 Änderungen
@@ -356,3 +321,5 @@ BAG 01–68, in Kraft am 1. 5. 2001
 2003
 12.3.2008 V
 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft, BAG 08–39 (II.), in Kraft am 1. 6. 2008
+16.9.2009 V
+BAG 09–105, in Kraft am 1. 1. 2009
