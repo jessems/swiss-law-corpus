@@ -1,273 +1,294 @@
 ---
 jurisdiction: "ZH"
 number: "923.12"
-title: "Verfügung über die Fischerei"
+title: "Fischereireglement"
 lang: "de"
-version: "1999-01-01"
-source: "https://zh.odat.ch/cc/923.12-023.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/923.12-064.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22355"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verfügung über die Fischerei (Fischereiverfügung)
+Fischereireglement
 
-(vom 16. Februar 1995)[^1]
+(vom 22. September 2008)[^1]
 
-Die Finanzdirektion,
+Die Baudirektion,
 
-gestützt auf § 11 und § 28 des Gesetzes über die Fischerei vom 5. Dezember 1976[^2] sowie § 35 der Fischereiverordnung vom 15. Februar 1995[^3],
+gestützt auf § 12 der Fischereiverordnung vom 18. Juni 2008[^2] und auf § 11 der Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 13. Juli 2007[^3],
 
 verfügt:
 
-# A. Fliessende Gewässer
+# 1. Abschnitt: Fischereiberechtigungen
 
-## I. Fischereiberechtigung
+###### § 1 Sachkundenachweis
 
-*Fischereikarten*
+<sup>1</sup> Fischereiberechtigungen mit einer Gültigkeitsdauer von mindestens einem Monat dürfen nur an Personen mit einem Sachkundeausweis ausgegeben werden.
 
-- 1. Auf Antrag der Pachtgesellschaft werden gemäss Pachtvertrag folgende Fischereikarten als Fischereiberechtigungen verliehen: Netzfischerkarten, Anglerkarten, Gästekarten, Jugendkarten, Tageskarten, Krebsfangkarten, Planktonfangkarten.
+<sup>2</sup> An Fischgewässern mit privaten Sonderrechten müssen Inhaber von Jahres- oder Monatsbewilligungen den Sachkundeausweis auf sich tragen.
 
-*Netzfischerkarte*
+<sup>3</sup> Personen, die in den Jahren 2004 bis 2008 nachweislich mindestens eine Fischereibewilligung mit der Gültigkeitsdauer von mindestens einem Monat gelöst haben, werden als sachkundig anerkannt.
 
-- 2. Die Netzfischerkarte berechtigt den Inhaber zur Ausübung der Fischerei mit den in der Karte angeführten Netzgerätschaften.
+<sup>4</sup> Die Einzelheiten zur Anerkennung von Sachkundekursen und Sachkundeausweisen werden durch das Amt für Landschaft und Natur (ALN) geregelt.
 
-*Anglerkarte*
+###### § 2 Fischereiberechtigungen für staatliche Pachtgewässer
 
-- 3. Die Anglerkarte berechtigt den Inhaber zur Ausübung der Fischerei mit der Rute.
+Die Fischereiausübung ist nur mit einer gültigen Fischereikarte erlaubt. Auf Antrag der Pachtgesellschaft werden gemäss Pachtvertrag folgende Fischereikarten als Fischereiberechtigungen verliehen:
 
-*Gästekarte*
+- a. Netzfischerkarte; sie berechtigt die Inhaberin oder den Inhaber zur Ausübung der Fischerei mit den in der Karte angeführten Netzgerätschaften.
+- b. Anglerkarte; sie berechtigt die Inhaberin oder den Inhaber zur Ausübung der Fischerei mit der Rute.
+- c. Gästekarte; die Pächter sind zur Abgabe von Gästekarten von beschränkter Dauer berechtigt. Pro Revier darf mindestens eine Gästekarte bezogen werden. Bei Revieren mit vorgeschriebenen Mindestkartenzahlen dürfen Gästekarten nicht mehr als ein Fünftel aller Anglerkarten ausmachen.
+- d. Jugendkarte; sie darf an Jugendliche vom Kalenderjahr an, in dem das 10. Altersjahr vollendet wird, bis zum Ende des Kalenderjahrs, in dem das 18. Altersjahr vollendet wird, abgegeben werden.
+- e. Tageskarte; die Pächter sind zur Abgabe von Tageskarten verpflichtet, sofern dies im Pachtvertrag festgehalten ist und wenn gegen die Bewerber keine Ausschlussgründe gemäss § 7 des Fischereigesetzes[^4] vorliegen. Die Tageskarte kostet Fr. 25. Patentausgabestellen können eine Patentausstell-Gebühr von Fr. 5 erheben. Die oder der Revierbevollmächtigte gibt der Fischerei- und Jagdverwaltung (FJV) die mit der Kartenausgabe betraute Stelle bekannt.
 
-- 4. Die Pächter sind zur Abgabe von Gästekarten von beschränkter Dauer berechtigt. Es darf höchstens ein Fünftel der Anglerkarten als Gästekarten abgegeben werden.
+###### § 3 Angelfischereiberechtigungen für Patentgewässer
 
-*Jugendfischerei in Revieren*
+<sup>1</sup> Die in nachstehender Tabelle aufgeführten Patentkategorien und -preise gelten für den zürcherischen Teil des Zürichsees, den Greifensee und den Pfäffikersee. Im Dreiseen-Jahrespatent ist das Zürichsee+-Zusatzpatent inbegriffen, das zur Fischerei im sanktgallischen und schwyzerischen Teil des Zürichsees berechtigt.
 
-- 5. An Jugendliche dürfen vom 1. Januar des Jahres an, in welchem sie das 10. Altersjahr vollenden, Anglerkarten abgegeben werden. Der Fischfang darf jedoch nur in Begleitung einer im gleichen Revier angelberechtigten Person ausgeübt werden. Diese Karten werden bei der Kartenabgabe nicht mitgezählt.
-
-*Tageskarte*
-
-- 6. Die Pächter sind zur Abgabe von Tageskarten gemäss Pachtvertrag verpflichtet, sofern gegen die Bewerber keine Ausschlussgründe gemäss § 7 des Gesetzes[^2] vorliegen. Die Tageskarte kostet Fr. 25. Pro abgegebene Karte dürfen täglich nicht mehr als vier Salmoniden gefangen werden. Die Tageskarte berechtigt zu folgender Fischereiausübung: Zur Flug-, Spinn- und Grundfischerei mit einer Angelrute vom Ufer aus mit bis zu fünf einfachen Angeln oder mit einem Köderfisch mit höchstens einem Einfachangel oder einem Löffel bzw. Spinner mit höchstens einem Dreiangel ohne Widerhaken. Der Inhaber der Tageskarte hat sich über die Reviergrenzen sowie über weitere Bestimmungen betreffend die Fischereiausübung zu informieren. Der Bevollmächtigte gibt der Fischerei- und Jagdverwaltung die mit der Ausgabe betraute Stelle bekannt. Diese erstellt jährlich ein entsprechendes Verzeichnis. Dieselbe Person darf pro Revier in einem Jahr maximal 15 Tageskarten beziehen.
-
-*Mithilfe*
-
-- 7. Zur Mithilfe bei der Angelfischerei ohne zusätzliche Geräte dürfen nur Personen unter 14 Jahren zugezogen werden.
-
-*Krebsfangkarte*
-
-- 8. Die Krebsfangkarte berechtigt den Inhaber zur Ausübung des Krebsfangs mit der Krebsreuse.
-
-*Planktonfangkarte*
-
-- 9. Die Planktonfangkarte berechtigt den Inhaber zur Ausübung des Planktonfanges mit speziellen Planktonnetzen.
-
-## II. Fanggeräte und Fangausübung
-
-*Gewässer mit gemischten Fischbeständen*
-
-- 10. Gewässer mit gemischten Fischbeständen sind: Rhein, Thur, Glatt, Limmat, Schanzengraben, Sihl vom ehemaligen Sihlwaldwehr an abwärts, Lorze und weitere von der Finanzdirektion im Pachtvertrag bezeichnete Gewässer. Im Pachtvertrag und in den Revierausschreibungen sind die Gewässer mit gemischtem Fischbestand mit der Abkürzung G, die Flüsse mit F und die Bäche mit B bezeichnet.
-
-*Schongebiete*
-
-- 11. Die Umgebung künstlicher Fischpässe ist Schongebiet. Die Schongebietsgrenzen werden in den Pachtbeschreibungen bekanntgegeben. Sind Fischpässe wegen anhaltender Verunreinigung unwirksam, können die betreffenden Schongebiete vorübergehend aufgehoben werden.
-
-*Spinnfischerei*
-
-- 12. Die Spinnfischerei ist während der Forellenschonzeit untersagt, ausgenommen in den Revieren, die auf Hecht als Hauptfischart bewirtschaftet werden und für die das Spinnfischereiverbot während der Hechtschonzeit Gültigkeit hat.
-
-*Schonzeiten*
-
-- 13. Die Schonzeiten werden wie folgt festgelegt:
-
-|  | Gewässer mit gemischten Fischbeständen | Übrige Flüsse und Bäche |
-|---|---|---|
-| Bach-/Flussforelle | 1. Okt.–Ende Febr. | 1. Okt.–Ende Febr. |
-| Äsche | 1. Febr.–30. April | 1. Febr.–30. April |
-| Felchen | 15. Nov.–31. Dez. |  |
-| Hecht | 1. März–30. April |  |
-| Zander | 1. April–31. Mai |  |
-| Einheimische Krebse |  |  |
-| männl. | 1. Okt.–30. Juni | 1. Okt.–30. Juni |
-| weibl. | 1. Okt.–31. Juli | 1. Okt.–31. Juli |
-
-*Mindestmasse*
-
-- 14. Es werden folgende Mindestmasse, gemessen von der Kopfspitze bis zu den Spitzen der normal ausgebreiteten Schwanzflosse, beim Krebs vom Stirnschnabel bis zum Schwanzende, festgelegt:
-
-|  | Gewässer mit gemischten Fischbeständen (G) cm | Übrige Flüsse (F) cm | Bäche (B) cm |
+|  | Nur ein See |  | Alle drei Seen 1 Jahr |
 |---|---|---|---|
-| Bach-/Flussforelle | 28 | 25 | 22 |
-| Äsche | 30 | 30 |  |
-| Felchen | 25 | 25 |  |
-| Hecht | 45 |  |  |
-| Zander | 40 |  |  |
-| Flussbarsch (Egli) | 18 |  |  |
-| Barbe | 30 (nur für Rheinreviere) |  |  |
-| Schleie | 25 |  |  |
-| Aal | 50 | 50 | 50 |
-| Edelkrebs | 12 | 12 | 12 |
-| Steinkrebs | 9 | 9 | 9 |
+| 1 Jahr | 1 Tag |  |  |
+| Kategorie | Fr. | Fr. | Fr. |
+| Boot (Personen über 16 Jahre<sup>1</sup>) | 230 | 25 | 300 |
+| Boot (Personen von 10 bis 16 Jahren<sup>1, 2</sup>) | 70 | 10 | 140 |
+| Bootsgast-Zusatzpatent<sup>3</sup> | 50 |  | 50 |
+| Ufer (Personen über 16 Jahre) | 90 |  | 140 |
+| Ufer (Personen von 10 bis 16 Jahren<sup>2</sup>) | 30 |  | 50 |
 
-Die Finanzdirektion behält sich vor, für einzelne Gewässer abweichende Mindestmasse zu erlassen oder sie aufzuheben.
+<sup>1</sup> Bootspatente berechtigen auch zur patentpflichtigen Uferfischerei.
 
-*Reusen*
+<sup>2</sup> Patente zum reduzierten Tarif können vom Kalenderjahr an, in dem das 10.Alterjahr vollendet wird, bis zum Ende des Kalenderjahrs, in dem das 16. Altersjahr vollendet wird, bezogen werden.
 
-- 15. Die Reusen müssen täglich gehoben und geleert werden.
+<sup>3</sup> Mit dem Bootsgast-Zusatzpatent können Bootspatentinhaber ohne Verwendung von zusätzlichen Gerätschaften und bei gleich bleibenden Tagesfanglimiten eine Gastperson im Boot mitfischen lassen. Alle gefangenen Fische müssen in die Fangstatistik des Patentinhabers eingetragen werden.
 
-*Angelfischerei*
+<sup>2</sup> Patentausgabestellen können eine Patentausstell-Gebühr von Fr. 5 erheben.
 
-- 16. Die Angelfischerei in Pachtrevieren berechtigt zur Ausübung der Flug-, Spinn- und Grundfischerei mit einer einzigen Angelrute vom Ufer oder vom Boot aus entweder mit fünf einfachen Angeln oder mit einem künstlichen Köderfisch mit einer Einfachangel oder einem Löffel bzw. einem Spinner mit höchstens einem Dreiangel. In den gemäss Revierverzeichnis ausgeschiedenen Bach- und Flussrevieren ist die Verwendung von Widerhaken verboten. In Revieren mit gemischten Fischbeständen ist die Verwendung von natürlichen (lebenden oder toten) Köderfischen mit einer Einfachangel mit Widerhaken zugelassen.
+<sup>3</sup> Die FJV kann an Personen, welche die Fischereiaufsicht ausüben, unentgeltlich ein Fischerei-Jahrespatent abgeben.
 
-*Hegene*
+###### § 4 Pauschalbewilligungen für die Angelfischerei
 
-- 17. Die Pachtgesellschaften sind berechtigt, die Hegenenfischerei vom stehenden Boot aus zu gestatten mit oder ohne Angelrute und einer Leitschnur, an der sich höchstens fünf Seitenschnüre mit je einer einfachen Angel mit oder ohne Widerhaken befinden. Diese Bewilligung muss auf der Karte aufgeführt werden. Die Angeln dürfen nur mit künstlichen oder natürlichen Insekten, deren Larven oder mit Schlüchli bespickt werden. Die Leitschnur der Hegene darf auch mit der Rute nur senkrecht ausgelegt bzw. gezogen werden. Insbesondere ist die Wurffischerei untersagt.
+<sup>1</sup> Die FJV kann für besondere Anlässe, insbesondere für Instruktionskurse und Vereinsanlässe, auf begründetes Gesuch hin pauschale Fischereibewilligungen für eine bestimmte Personengruppe ausstellen. Für staatliche Pachtreviere braucht es dazu einen Antrag der bevollmächtigten Pächter.
 
-*Schleppangel*
+<sup>2</sup> Die Gebühr für eine Pauschalbewilligung beträgt Fr. 100, für Jungfischeranlässe Fr. 30.
 
-- 18. Die Pacht berechtigt zum Fischfang vom fahrenden Boot aus mit einem Köder (Löffel, Spinner, künstlicher oder toter natürlicher Köderfisch) an einer Schnur mit höchstens drei Dreiangeln oder einem Wurm mit einer einzigen einfachen Angel. Für die Führung der Schnur sind Rolle oder Angelrute zulässig. Die Benützung von Draht ohne Beschwerung ist gestattet.
+###### § 5 Duplikate
 
-*Anordnung der Pächter*
+Die Gebühr für Duplikate von verloren gegangenen Patenten, Karten und Fangstatistiken beträgt Fr. 20.
 
-- 19. Die Pächter sind ermächtigt, mit Zustimmung der Finanzdirektion einschränkende Bestimmungen für die Fangausübung zu erlassen.
+###### § 6 Krebsfang
 
-*Umfang der Fischereiausübung*
+<sup>1</sup> Der Krebsfang in den staatlichen Pachtgewässern ist den Pächtern vorbehalten. Dazu dürfen Reusen verwendet werden.
 
-- 20. In den Karten der Fischereiberechtigten sind die vom Pächter zugelassenen Ausübungsmöglichkeiten anzuführen.
+<sup>2</sup> In Gewässern mit Sonderrechten können die Fischereirechtsinhaber Krebsfangbewilligungen für die Reusenfischerei erteilen.
 
-*Netzgerätschaften*
+<sup>3</sup> In den Patentgewässern ist der Krebsfang nur mit Bewilligung der FJV erlaubt.
 
-- 21. Im Revierverzeichnis sind jene Gewässer bezeichnet, in welchen die Verwendung von Netzgerätschaften gemäss Pachtbedingungen zugelassen ist. Während der Forellen- und Hechtschonzeiten ist die Verwendung von Netzgerätschaften nur mit besonderer Bewilligung der Finanzdirektion zulässig.
+<sup>4</sup> In Gewässern mit Beständen von exotischen Krebsarten (Roter Sumpfkrebs, Signal-, Kamber- und Galizierkrebs u.a.) ist der Krebsfang in Abweichung von Abs. 1 und 2 nur mit Bewilligung der FJV erlaubt.
 
-# B. Greifensee, Pfäffikersee, Türlersee, Katzensee, Hüttnersee und Egelsee sowie die Seen mit Sonderrechten:
+###### § 7 Planktonfang
 
-Lützelsee, Bichelsee, Mettmenhaslisee, Husermersee sowie die übrigen Kleinseen der Gemeinde Ossingen
+<sup>1</sup> Die FJV kann Bewilligungen für den Planktonfang in Patent- und Pachtgewässern ausgeben. In der Bewilligung werden die erlaubten Gerätschaften und der genaue Fangort aufgeführt.
 
-## I. Fischereiberechtigung
+<sup>2</sup> Die Gebühr für eine Jahresbewilligung beträgt pro Fangort/ Gewässer Fr. 100.
 
-*Pachtjahr*
+###### § 8 MithilfeRegelung
 
-- 22. Das Pachtjahr für den Türlersee, Katzensee, Hüttnersee und Egelsee dauert vom 1. März bis Ende Februar.
+<sup>1</sup> Zur Mithilfe bei der Angelfischerei ohne besondere Gastkarte, ohne zusätzliche Geräte und unter Beibehaltung der Tagesfanglimite des Bewilligungsinhabers dürfen nur Personen unter 14 Jahren zugezogen werden. Diese Mithilferegelung gilt nur für die Pachtgewässer sowie für die Bootsfischerei auf den Patentgewässern. Für Revierpächter gilt zusätzlich die Regelung nach § 16 des Fischereigesetzes[^4].
 
-*Abgabe von Karten in Seen*
+<sup>2</sup> Von der Hilfsperson gefangene Fische müssen in der Fangstatistik des Bewilligungsinhabers eingetragen werden.
 
-- 23. Für den Türlersee, Katzensee, Hüttnersee und Egelsee dürfen die in Ziffer 1–6 umschriebenen Fischereikarten abgegeben werden.
+# 2. Abschnitt: Fanggeräte und Fangausübung für die Angelfischerei
 
-*Jugendfischerei*
+## A. Allgemeine Bestimmungen für alle Gewässer
 
-- 24. Für die verpachteten Kleinseen können Jugendkarten gemäss Ziffer 5 abgegeben werden.
+###### § 9 Allgemeine Vorschriften zum Angelgerät
 
-*Freiangelfischerei*
+Es sind folgende Geräte und Hilfsmittel erlaubt (gilt nicht für den Zürichsee):
 
-- 25. Das Freiangelrecht im Greifensee, Pfäffikersee und Türlersee berechtigt jedermann zur Ausübung der Flug- und Grundfischerei vom Ufer aus. Dabei darf eine Angelrute mit einem einzigen einfachen Angel ohne Köderfisch verwendet werden (Twister ist verboten).
+- a. ein Köder pro Schnur/Zügel oder Rute (Ausnahme: Hegene),
+- b. die Hegene mit höchstens fünf Ködern (ohne natürliche Köderfische) mit Einfachhaken,
+- c. höchstens drei Einzel-, Zwillings- oder Drillingshaken pro Köder,
+- d. Angelhaken ohne Widerhaken; § 19 bleibt vorbehalten,
+- e. Feumer (Kescher),
+- f. Fischortungsgeräte (Echolote),
+- g. Downrigger, Tiefseerollen, Seehunde und ähnliche Systeme für die Schleppfischerei,
+- h. Geräte für den Köderfischfang gemäss § 12.
 
-*Mithilfe*
+###### § 10 Abstand von ausgelegten Netzen
 
-- 26. Die Inhaber einer Berufsfischerpacht sind berechtigt, zur Mithilfe bei der Fangausübung, im Einvernehmen mit der Finanzdirektion, eine Person zuzuziehen. Zur Mithilfe bei der Angelfischerei ohne zusätzliche Geräte dürfen nur Jugendliche unter 14 Jahren zugezogen werden.
+Angelfischer haben von ausgelegten Netzen einen Mindestabstand von 50 Metern einzuhalten.
 
-## II. Fanggeräte und Fangausübung
+###### § 11 Bootsfischerei
 
-*Schonzeiten*
+Die Bootsfischerei ist nur von immatrikulierten Booten aus erlaubt.
 
-| 27. Die Schonzeiten werden wie folgt festgelegt: |  |
+###### § 12 Köderfische
+
+<sup>1</sup> Es dürfen nur tote Köderfische verwendet werden.
+
+<sup>2</sup> Im Greifen-, Pfäffiker- und Türlersee sowie in vom ALN besonders bezeichneten Kleingewässern mit einer Fläche bis 30 ha dürfen an der Mundregion befestigte lebende Köderfische verwendet werden. Im Greifen-, Pfäffiker- und Türlersee dürfen lebende Köderfische nur in der Uferregion bis zur 7-Meter-Tiefenlinie verwendet werden.
+
+<sup>3</sup> Die Schleppfischerei mit lebenden Köderfischen ist nicht erlaubt.
+
+<sup>4</sup> Im Gewässer, für das eine Fischereibewilligung vorliegt, dürfen Bewilligungsinhaber Köderfische für den Eigenbedarf zusätzlich zur Rute auch von Hand, mit einem Aquarienkescher, einer Köderfischflasche, einer Köderfischreuse oder einem Senknetz mit höchstens 1 m² Netzfläche fangen.
+
+###### § 13 Fischfangstatistik
+
+<sup>1</sup> Die Fischereiberechtigten sind verpflichtet, die Fischfangstatistik entsprechend den Weisungen wahrheitsgetreu zu führen und termingerecht abzugeben. Bei Pacht- und Privatrevieren werden die Statistiken durch die Pächter bzw. durch die Fischereirechtsinhaber gesammelt und ausgewertet. Die so zusammengezogenen Fangzahlen sind an die FJV zu übermitteln.
+
+<sup>2</sup> Ohne Abgabe der Fischfangstatistiken werden keine neuen Bewilligungen für die Patent- und Pachtgewässer ausgestellt.
+
+<sup>3</sup> Für verspätet eingereichte Fangstatistiken wird eine Umtriebsgebühr von Fr. 30 verrechnet.
+
+###### § 14 Geschützte Fischarten
+
+In allen Gewässern des Kantons sind die Fischarten Nase, Bitterling sowie das Bachneunauge ganzjährig geschont. Bei einem allfälligen Fang sind diese Fischarten sofort sorgfältig zurückzusetzen.
+
+## B. Besondere Bestimmungen für die Patentgewässer Greifensee und Pfäffikersee, die Pacht- und Privatgewässer Türlersee, Katzensee, Hüttnersee, Egelsee, Lützelsee, Bichelsee, Mettmenhaslisee, Husemersee sowie die Kleingewässer der Gemeinde Ossingen
+
+###### § 15 Freiangelrecht
+
+<sup>1</sup> Das Freiangelrecht im Greifen-, Pfäffiker- und Türlersee berechtigt alle Personen zur Fischereiausübung ohne Patent mit einer einzigen Rute oder Schnur vom trockenen Ufer aus.
+
+<sup>2</sup> Es darf ein Köder mit einfachem Haken ohne Widerhaken verwendet werden.
+
+<sup>3</sup> Erlaubt sind natürliche Köder, Lebensmittel und künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen nur kleine Haken bis Hakengrösse 8 aufweisen.
+
+###### § 16 Bewilligungspflichtige Angelfischerei vom Ufer aus
+
+<sup>1</sup> Für die Angelfischerei vom Ufer aus dürfen höchstens zwei Ruten oder Handschnüre verwendet werden (keine zusätzliche Freiangel in den Seen mit Freiangelrecht).
+
+<sup>2</sup> Die Uferfischerei darf nur vom trockenen Ufer aus betrieben werden. Die Landung von gehakten Fischen darf auch im Wasser stehend erfolgen.
+
+###### § 17 Fischerei vom stehenden Boot aus
+
+Für die Fischerei vom stehenden Boot aus dürfen in Greifen-, Pfäffiker-, Türler-, Katzensee und Egelsee pro Person höchstens drei Ruten oder Handschnüre verwendet werden. In den anderen Kleinseen sind zwei Ruten erlaubt.
+
+###### § 18 Schleppangelfischerei
+
+Bei der Schleppangelfischerei dürfen in Greifen-, Pfäffiker- und Türlersee pro Person höchstens sechs Köder geschleppt werden. In den anderen Kleinseen sind zwei Köder erlaubt.
+
+###### § 19 Widerhaken
+
+Patent- und Karteninhaber mit Sachkundeausweis dürfen Einzelhaken mit Widerhaken verwenden.
+
+###### § 20 Tagesfanglimiten
+
+Pro Person und Tag darf höchstens folgende Anzahl Fische behändigt werden:
+
+| Forellen | 4 |
 |---|---|
-| Forelle | 15. September bis 31. Dezember |
-| Felchen | 20. November bis 31. Dezember |
-| Hecht | 1. März bis 30. April |
-| Zander | 1. April bis 31. Mai |
-| Einheimische Krebse |  |
-| männlich | 1. Oktober bis 30. Juni |
-| weiblich | 1. Oktober bis 31. Juli |
+| Felchen | 10 |
+| Hechte | 5 |
+| Egli | 50 |
 
-*Mindestmasse*
+###### § 21 Fangmindestmasse und Schonzeiten
 
-- 28. Es werden folgende Mindestmasse, gemessen von der Kopfspitze bis zu den Spitzen der normal ausgebreiteten Schwanzflosse, beim Krebs vom Stirnschnabel bis zum Schwanzende, festgelegt:
+Es gelten folgende Fangmindestmasse, von der Kopf- bis zur Schwanzspitze gemessen, und Schonzeiten:
 
-| Forelle | 35 cm |
+| Bach-/Seeforelle | 40 cm | 1. Oktober bis 25. Dezember |
+|---|---|---|
+| Felchen | 25 cm | 20. November bis 31. Dezember |
+| Hecht | 45 cm | 1. März bis 30. April |
+| Edelkrebs | 12 cm | 1. Oktober bis 15. Juli |
+| Steinkrebs | 9 cm | 1. Oktober bis 31. Juli |
+
+## C. Besondere Bestimmungen für alle anderen Pachtgewässer und Gewässer mit Sonderrechten
+
+###### § 22 Reviere mit gemischten Fischbeständen
+
+Gewässer mit gemischten Fischbeständen (Reviere G) sind: Rhein, Thur, Glatt, Limmat, Schanzengraben, Sihl von Sihlbrugg an abwärts, Lorze sowie weitere vom ALN im Pachtvertrag und Revierverzeichnis bezeichnete Gewässer.
+
+###### § 23 Angelfischerei
+
+<sup>1</sup> Die Angelfischerei darf mit einer einzigen Angelrute und einem Köder vom Ufer oder vom Boot ausgeübt werden, sofern nicht andere Vorschriften das Befahren des Gewässers mit Booten verbieten. In Fliessgewässern ist das Waten erlaubt.
+
+<sup>2</sup> In Rhein und Limmat ist die Fischerei mit zwei Ruten und je einem Köder gestattet.
+
+###### § 24 Fangausübung in Forellengewässern
+
+In Gewässern mit vorwiegendem Forellenbestand (Bachreviere B und Flussreviere F gemäss Pachtbedingungen und Fischereirevierverzeichnis) ist der Fischfang nur während der Forellenfangsaison erlaubt.
+
+###### § 25 Fangverbot in Fischaufstiegshilfen
+
+Künstliche Fischaufstiegshilfen (Umgehungsgewässer und Fischpässe) sind Schongebiet. Sie dürfen nicht befischt werden.
+
+###### § 26 Schonzeiten
+
+Es gelten folgende Schonzeiten
+
+| Forellen | 1. Oktober bis Ende Februar |
 |---|---|
-| Felchen | 28 cm |
-| Hecht | 50 cm |
-| Zander | 40 cm |
-| Flussbarsch (Egli) | 18 cm |
-| Schleie | 25 cm |
-| Aal | 50 cm |
-| Edelkrebs | 12 cm |
-| Steinkrebs | 9 cm |
+| Äsche | 1. Februar bis 30. April |
+| Felchen | 20. November bis 31. Dezember (Rhein: 15. November bis 31. Dezember) |
+| Hecht | 1. März bis 30. April (gilt nur für G-Reviere, einschliesslich Rhein) |
+| Zander | 1. April bis 31. Mai (gilt nur für Rhein-Reviere) |
+| Edelkrebs | 1. Oktober bis 15. Juli |
+| Steinkrebs | 1. Oktober bis 31. Juli |
 
-*Pachtfischerei vom Boot aus*
+###### § 27 Fangmindestmasse
 
-- 29. Für die Fischerei vom Boot aus in den Pachtgewässern Türlersee, Katzensee und Egelsee gelten die gleichen Vorschriften wie für den Greifensee und Pfäffikersee gemäss §§ 23 und 24 der Fischereiverordnung[^3].
-- 30. [^4]
+Je nach Revierkategorie gelten folgende Fangmindestmasse (in cm), von der Kopf- bis zur Schwanzspitze, bei Krebsen vom Stirnschnabel bis zum Schwanzende gemessen:
 
-*Zulässige Geräte für Pachtgewässer*
+|  | G-Reviere | F-Reviere | B-Reviere | Rhein |
+|---|---|---|---|---|
+| Forellen | 28 | 25 | 22 | 28 |
+| Äsche | 35 | 35 | 35 | 30 |
+| Felchen | 25 | 25 | 25 | 25 |
+| Hecht | 45 |  |  | 45 |
+| Zander |  |  |  | 40 |
+| Egli |  |  |  | 15 |
+| Barbe |  |  |  | 30 |
+| Schleie |  |  |  | 25 |
+| Aal |  |  |  | 35 |
+| Edelkrebs | 12 | 12 | 12 | 12 |
+| Steinkrebs | 9 | 9 | 9 | 9 |
 
-- 31. Die für die Ausübung der Pachtfischerei zulässigen Garn- und Netzgeräte werden in den Pachtbedingungen umschrieben. Während der Hechtschonzeit ist die Verwendung von Netzgerätschaften – ausgenommen im Greifensee – nur mit spezieller Bewilligung der Finanzdirektion zulässig.
+###### § 28 Verschärfung der Vorschriften
 
-*Markierung der Netze*
+Die Pächter und privaten Fischereirechtsinhaber dürfen mit Zustimmung der FJV einschränkende Bestimmungen für die Fangausübung und die Schonbestimmungen erlassen.
 
-- 32. Die Netze sind gemäss den geltenden Schiffahrtsvorschriften zu markieren. Die Schwimmer sind mit den Anfangsbuchstaben des Fischers zu versehen.
+## D. Besondere Bestimmungen für den Zürichsee
 
-*Grundnetz*
+###### § 29 Vorbehalt der Konkordatsbestimmungen
 
-- 33. In den Grundnetzsatz dürfen einzelne, weniger beschwerte Grundnetze oder Schwebnetze unter Verwendung von Schwimmern mit höchstens zwei Meter langen Schnüren eingefügt werden. Während der Hechtschonzeit ist die Verwendung der Grundnetze nur unter Vermeidung jeder Berührung der Halde und der Unterwasserflora zum Felchenfang erlaubt.
+Für den Zürichsee gelten die besonderen Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 13. Juli 2007[^3].
 
-*Schwebnetz*
+# 3. Abschnitt: Fanggeräte für die Netzfischerei
 
-- 34. Im Greifensee muss der Schwebnetzsatz am Anfang und am Ende mit einer weissen Kanne versehen sein. Während der Felchenschonzeit ist der Gebrauch des Schwebnetzes nur mit besonderer Bewilligung der Finanzdirektion gestattet. Während der Hechtschonzeit ist der Gebrauch des Schwebnetzes unter Vermeidung jeder Berührung der Halde und der gesamten Wasserflora zum Felchenfang erlaubt.
+###### § 30 Netz- und Reusenfischerei
 
-*Zeitliche Beschränkung*
+<sup>1</sup> Es dürfen nur durch die Fischereiaufsicht plombierte Netze und Reusen eingesetzt werden. Davon ausgenommen sind die erlaubten Gerätschaften für den Köderfischfang. Die Maschen- und Öffnungsweiten bestimmen sich bei Netzen über die Seiten des Quadrates von Knotenmitte zu Knotenmitte, bei Metall- und Kunststoffreusen durch den kleinsten Abstand zweier gegenüberliegender Seiten oder durch den kleinsten Durchmesser.
 
-- 35. Im Greifensee sind die Grundnetze vom 1. Juni bis 31. August bis spätestens 8.00 Uhr und vom 1. September bis 19. November bis 9.00 Uhr aus dem See zu entfernen. Vom 1. Juni bis 31. August dürfen sie nicht vor 18.00 Uhr und vom 1. September bis 19. November nicht vor 17.00 Uhr gesetzt werden. Diese gesetzlichen Beschränkungen gelten am Dienstag, Donnerstag und Freitag im Netzgebiet gemäss Ziffer 30 nicht.
+<sup>2</sup> Netze werden in nassem Zustand gemessen. Bei der Messung werden sie bis zur Streckung angespannt, dürfen dabei aber nicht gedehnt werden.
 
-*Rechtzeitiges Heben der Netze*
+<sup>3</sup> Die Maschenweiten fabrikneuer Kunstfasernetze bis 0,30 mm Faden oder 800 dtex (= g/10 000 m Garn) Garnstärke dürfen nach mindestens 24-stündiger Wässerung die Mindestmasse nicht unterschreiten, wenn senkrecht fünf Maschen und seitlich, je nach Fadenstärke, die nachstehende Anzahl von Maschen mit einem Zuggewicht von 300 g angespannt werden:
 
-- 36. Wenn Grundnetze wegen ungünstiger Witterung im Greifensee nicht rechtzeitig gehoben werden können, ist das Heben bei Eintritt besserer Verhältnisse unverzüglich nachzuholen.
+| Fadenstärke | Anzahl der seitlich einzuspannenden Maschen |
+|---|---|
+| 0,10 mm | 22 |
+| 0,125 mm | 14 |
+| 0,15 mm | 10 |
+| 0,175 mm | 8 |
+| 0,20 mm | 6 |
+| 0,25 mm | 4 |
+| 0,30 mm | 2 |
+| Garnstärke bis 800 dtex | 2 |
 
-*Treibnetz*
+<sup>4</sup> Das Mass wird aus dem Mittel von zehn gemessenen Maschen- oder Öffnungsweiten bestimmt.
 
-- 37. Die Treibnetzfischerei ist im Greifensee gestattet: vom 1. Dezember bis 14. April ohne Einschränkungen, vom 1. Juni bis 19. November nur seewärts der geschlossenen Bestände von Uferpflanzen und, soweit solche fehlen, von der Uferlinie bis zur Halde.
+# 4. Abschnitt: Schlussbestimmungen
 
-*Reuse*
+###### § 31 Inkrafttreten, Aufhebung bisherigen Rechts
 
-- 38. Die Reusen müssen täglich gehoben und geleert werden. Der Gebrauch der Reuse ist vom 1. März bis 31. Mai untersagt.
+Dieses Reglement tritt nach der Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK auf den 1. Januar 2009 in Kraft. Auf diesen Zeitpunkt wird die Verfügung über die Fischerei vom 16. Februar 1995 aufgehoben.
 
-*Krebsfang*
+###### § 32 Veröffentlichung
 
-- 39. Die Berechtigung zum Krebsfang umfasst den Fang von Krebsen vom Boot aus unter Anwendung von höchstens zehn Krebsreusen.
+Veröffentlichung in der Gesetzessammlung.
 
-# C. Zürichsee
-
-## I. Fanggeräte und Fangausübung
-
-*Vorbehalt der Konkordatsbestimmungen*
-
-- 40. Für den Zürichsee gelten die Ausführungsbestimmungen über die Fischerei vom 5. November 1994[^5] im Zürichsee und Obersee, soweit nachfolgend nicht etwas anderes bestimmt wird.
-
-*Freiangelfischerei*
-
-- 41. Das Freiangelrecht im Zürichsee berechtigt jedermann zur Ausübung der Flug- und Grundfischerei vom Ufer aus. Dabei darf nur eine Angelrute mit einer einzigen einfachen Angel ohne Köderfisch verwendet werden (Twister ist verboten).
-
-*Mithilfe*
-
-- 42. Die Inhaber einer Berufsfischerpacht sind berechtigt, zur Mithilfe bei der Fangausübung im Einvernehmen mit der Finanzdirektion eine Person zuzuziehen. Zur Mithilfe bei der Angelfischerei ohne zusätzliche Geräte dürfen nur Jugendliche unter 14 Jahren zugezogen werden.
-
-# D. Schlussbestimmungen
-
-- 43. Diese Verfügung tritt nach der Genehmigung durch das Eidgenössische Departement des Innern[^6]
-
-*Inkrafttreten*
-
-auf den 1. März 1995 in Kraft.
-
-- 44. Die Verfügung der Finanzdirektion über die Fischerei vom 16. September 1977 wird auf den gleichen Zeitpunkt aufgehoben.
-
-*Aufhebung bisherigen Rechts*
-
-- 45. Veröffentlichung im Amtsblatt und in der Gesetzessammlung.
-
-*Veröffentlichung*
-
-[^1]: OS 53, 75.
-[^2]: 923.1.
-[^3]: 923.11.
-[^4]: Aufgehoben durch Verfügung vom 9. Dezember 1998 (OS 54, 911). In Kraft seit 1. Januar 1999.
-[^5]: 923.721.
-[^6]: Vom Eidgenössischen Departement des Innern genehmigt am 21. März 1995.
+[^1]: OS 64, 57. Vom UVEK genehmigt am 3. Dezember 2008.
+[^2]: LS 923.11.
+[^3]: LS 923.721.
+[^4]: LS 923.1.
