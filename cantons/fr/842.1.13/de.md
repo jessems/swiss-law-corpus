@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23892/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
 
 842.1.13
 Verordnung
-vom 15. Januar 2008
+vom 16. Dezember 2008
 
 über die Versicherten mit Anspruch auf Verbilligung der
 Krankenkassenprämien
@@ -68,12 +68,12 @@ Zwanzigstels des steuerbaren Vermögens.
 Art. 2
 Anspruch auf Prämienverbilligung haben Versicherte und Familien,
 deren anrechenbares Einkommen folgende Grenzen nicht erreicht:
-– 38 000 Franken für alleinstehende Personen;
+– 38 500 Franken für alleinstehende Personen;
 – 45 900 Franken für alleinstehende Personen mit unterhaltsberechtigten
 Kindern;
 – 55 400 Franken für Ehepaare.
 2
-Diese Einkommensgrenzen werden um 10 800 Franken je
+Diese Einkommensgrenzen werden um 11 000 Franken je
 unterhaltsberechtigtes Kind erhöht.
 1
 
@@ -82,7 +82,7 @@ Versicherte und Familien, deren Bruttoeinkommen 150 000 Franken oder
 deren Bruttovermögenswerte 1 Million Franken übersteigen (Code 3.91),
 haben keinen Anspruch auf Prämienverbilligung.
 Art. 4
-1 Die Ansätze der Prämienverbilligung für das Jahr 2008 werden wie folgt
+1 Die Ansätze der Prämienverbilligung für das Jahr 2009 werden wie folgt
 
 festgesetzt:
 – 23 % der regionalen Durchschnittsprämie bei Versicherten und
@@ -113,7 +113,7 @@ beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen
 Durchschnittsprämie.
 3 Der massgebende Betrag der Durchschnittsprämie entspricht demjenigen,
 der vom Eidgenössischen Departement des Innern in der Verordnung vom
-24. Oktober 2007 für die Berechnung der Ergänzungsleistungen zur AHV
+31. Oktober 2008 für die Berechnung der Ergänzungsleistungen zur AHV
 und IV festgelegt wurde.
 4 Die Prämienverbilligung darf nicht höher sein als die volle Nettoprämie
 für die obligatorische Krankenpflegeversicherung des Versicherten.
@@ -131,11 +131,10 @@ dieser Durchschnittsprämie.
 1
 
 Art. 6
-Die Verordnung vom 9. Januar 2007 über die Versicherten mit Anspruch
+Die Verordnung vom 15. Januar 2008 über die Versicherten mit Anspruch
 auf Verbilligung der Krankenkassenprämien (SGF 842.1.13) wird
 aufgehoben.
 Art. 7
-Diese Verordnung wird rückwirkend auf den 1. Januar 2008 in Kraft
-gesetzt.
+Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 3
