@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/5554/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/5555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
@@ -61,9 +61,9 @@ Art. 3
 Schulstunden, welche infolge einer Fortbildungsveranstaltung von einer Lehrperson
 nicht gehalten werden können, sollen wenn immer möglich von einer anderen Lehrperson übernommen werden, worauf ein Stundenabtausch zu erfolgen hat.
 
-1 Mit Revisionen vom 22. August 2007, 28. November 2007 und 27. August 2008.
+1 Mit Revisionen vom 22. August 2007, 28. November 2007, 27. August 2008 und 17. Dezember 2008.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
@@ -185,7 +185,7 @@ b) Aussage über das Erreichen der Ziele des Urlaubes;
 c) zu erwartende Auswirkungen auf die eigene Schulpraxis;
 d) allfällige Lehren und Konsequenzen für Urlaube weiterer Lehrpersonen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
@@ -242,8 +242,8 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
-Art. 14
-Der Anmeldung sind das Sekundarschulzeugnis und eine schriftliche Stellungnahme der Klassenlehrperson beizulegen.
+Art. 141
+Der Anmeldung sind die Zeugnisse der letzten drei Schulsemester und eine schriftliche Stellungnahme der Klassenlehrperson beizulegen.
 Art. 15
 Die Anmeldung hat bis anfangs Februar an die Schulleitung zu erfolgen.
 Art. 16
@@ -258,14 +258,18 @@ in diesem Fach abzulegen.
 3
 
 Die Schulleitung legt die erforderlichen Bedingungen fest.
-Art. 171
+Art. 172
 
 1
 
-Die Aufnahmekommissionen entscheiden über die Aufnahme von Schülern aus
-dem Kanton Appenzell I.Rh., welche sich nach Art. 13 Abs. 1 zur Aufnahme in die 3.
-Gymnasialklasse angemeldet haben.
+Die Aufnahmekommission Appenzell entscheidet über die Aufnahme von Schülern
+aus dem Kanton Appenzell I.Rh., welche sich nach Art. 13 Abs. 1 zur Aufnahme in
+die 3. Gymnasialklasse angemeldet haben.
 2
+
+Die Landesschulkommission erlässt Weisungen über die Aufnahmekriterien.
+
+3
 
 Die Aufnahme in die 3. Gymnasialklasse erfolgt in der Regel für ein Jahr. Bei mangelndem Schulerfolg kann die Promotionskonferenz den Eltern empfehlen, den
 Schüler eine Klasse tiefer einzustufen oder zum Zeitpunkt der Herbstferien an die
@@ -280,19 +284,21 @@ Art. 19
 Schüler aus anderen Schulen haben sich einem Eignungstest in den Fächern
 Deutsch, Latein (für den Übertritt in die 2. Gymnasialklasse), Französisch, Englisch,
 Mathematik und in einem Schwerpunkt- resp. Ergänzungsfach zu unterziehen.
-2
 
-Dabei stellen die Fachlehrpersonen fest, ob der Schüler über genügend Kenntnisse
-verfügt, um dem Unterricht und der entsprechenden Stufe zu folgen.
+1 Abgeändert durch LdsKB vom 17. Dezember 2008 (Inkrafttreten: 1. Januar 2009).
+2 Abgeändert durch LdsKB vom 28. November 2007. Abgeändert durch LdsKB vom 17. Dezember
+2008 (Inkrafttreten: 1. Januar 2009).
 
-1 Abgeändert durch LdsKB vom 28. November 2007.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
 6
 
+2
+
+Dabei stellen die Fachlehrpersonen fest, ob der Schüler über genügend Kenntnisse
+verfügt, um dem Unterricht und der entsprechenden Stufe zu folgen.
 3
 
 Aufgrund der Testergebnisse und nach Rücksprache mit den Lehrpersonen, die
@@ -395,7 +401,7 @@ Die Klassenlehrperson kontrolliert die Absenzen und Entschuldigungen regelmässi
 2
 Die erfolgte Kontrolle ist mit Datum und Visum zu bestätigen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
@@ -508,7 +514,7 @@ promoviert werden kann, wird in der Regel nicht promoviert.
 1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 2 Abgeändert (Abs. 1) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
@@ -625,7 +631,7 @@ sind der schweizerischen Maturitätskommission zu melden.
 
 1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
@@ -725,7 +731,7 @@ Als Ergänzungsfächer können jene Fächer gewählt werden, welche gemäss Besc
 2 Abs. 2 und 3 abgeändert, Abs. 5 und 6 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten:
 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
@@ -844,7 +850,7 @@ Für die Nachprüfung ist in jedem Fall die volle Prüfungsgebühr zu entrichten
 3 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 4 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 412.012
 
