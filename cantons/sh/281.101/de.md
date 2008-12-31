@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SH"
 number: "281.101"
-title: "Verordnung über die Einteilung der Betreibungskreise"
+title: "Verordnung über die Betreibungskreise"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/70858/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/70860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14033"
 format: "pdf"
 ---
@@ -22,14 +22,13 @@ Betreibungskreise
 1 Der Kanton Schaffhausen besteht aus den Betreibungskreisen Schaffhausen, Stein, Reiat, Klettgau und Schleitheim.
 2 Die Gemeinden werden den Betreibungskreisen wie folgt zugeteilt:
 
-1. Betreibungskreis Schaffhausen mit Schaffhausen als Hauptort sowie Bargen, Beringen, Buchberg, Hemmental, Merishausen, Neuhausen am
-Rheinfall und Rüdlingen;
+1.
+
+Betreibungskreis Schaffhausen mit Schaffhausen als Hauptort sowie Bargen, Beringen, Buchberg, Merishausen, Neuhausen am Rheinfall
+und Rüdlingen; 7)
+
 2. Betreibungskreis Stein am Rhein mit Stein am Rhein als Hauptort sowie Buch, Hemishofen und Ramsen;
-3.
-
-Betreibungskreis Reiat mit Thayngen als Hauptort sowie Altdorf, Bibern, Büttenhardt, Dörflingen, Hofen, Lohn, Opfertshofen und Stetten;
-5)
-
+3. Betreibungskreis Reiat mit Thayngen als Hauptort sowie Büttenhardt, Dörflingen, Lohn und Stetten. 7)
 4.
 
 Betreibungskreis Klettgau mit Neunkirch als Hauptort sowie Gächlingen, Guntmadingen. Hallau, Löhningen, Oberhallau, Trasadingen und
@@ -50,7 +49,7 @@ Amtsblatt 1996, S. 1869
 2) SHR 281.100.
 3) Amtsblatt 1996, S. 1171 und 1868.
 4) Amtsblatt 1996, S. 1869.
-5) Fassung gemäss RRB vom 16. Dezember 2003, in Kraft getreten am 1. Januar
-2004 (Amtsblatt 2003, S. 1807).
 6) Fassung gemäss RRB vom 7. Dezember 2004, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2004, S. 1787).
+7) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am 1. Januar
+2009 (Amtsblatt 2008, 1783).
