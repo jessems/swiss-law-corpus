@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.100"
 title: "Feuerwehrgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/487/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/106"
 format: "pdf"
 ---
@@ -145,7 +145,7 @@ gedeckt werden durch:
 
 1) Aufgehoben
 
-durch Ziff. II. 2. des Gesetzes über die Gebäudeversicherung
+durch Ziff. II./2. des Gesetzes über die Gebäudeversicherung
 (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
 1. Januar 2008 (AGS 2007 S. 173).
 2) Fassung gemäss Ziff. II./2. des Gesetzes über die Gebäudeversicherung
@@ -257,7 +257,7 @@ ersatzes befreit.
 2
 Ebenso wird vom Pflichtersatz befreit, wer gestützt auf § 9 lit. b dieses
 Gesetzes keinen aktiven Feuerwehrdienst leistet. 3)
-1) Eingefügt durch Ziff. I. / 8. des Gesetzes über die Anpassungen der kantonalen
+1) Eingefügt durch Ziff. I./8. des Gesetzes über die Anpassungen der kantonalen
 
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 328).
@@ -315,7 +315,7 @@ Die Aargauische Gebäudeversicherung 5) versichert auf ihre Kosten
 gegen Unfall die nichtdienstpflichtigen Personen, welche bei Brandfällen,
 Elementarereignissen und Feuerwehrübungen Hilfe leisten.
 
-1) Fassung gemäss Ziff. I. / 8. des Gesetzes über die Anpassungen der kantonalen
+1) Fassung gemäss Ziff. I./8. des Gesetzes über die Anpassungen der kantonalen
 
 Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
 2008 (AGS 2007 S. 328).
@@ -733,7 +733,7 @@ Motorfahrzeuge anzuschaffen, wenn die Gemeinde nicht durch die Feuerwehrgeräten
 
 1) Aufgehoben
 
-durch Ziff. II. 2. des Gesetzes über die Gebäudeversicherung
+durch Ziff. II./2. des Gesetzes über die Gebäudeversicherung
 (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
 1. Januar 2008 (AGS 2007 S. 173).
 2) Fassung gemäss Ziff. II./2. des Gesetzes über die Gebäudeversicherung
@@ -767,11 +767,11 @@ Beschwerdeweg
 Verfügungen und Entscheide der mit dem Vollzug dieses Gesetzes betrauten Behörden und Amtsstellen können mit Beschwerde angefochten
 werden.
 2
-Die Beschwerden sind innert 20 Tagen, von der Zustellung an gerechnet,
-einzureichen, und zwar gegen Verfügungen und Entscheide:
+Die Beschwerden sind innert 30 Tagen, von der Zustellung an gerechnet,
+einzureichen, und zwar gegen Verfügungen und Entscheide: 2)
 a) der Feuerwehrkommission beim Gemeinderat,
-b) des Gemeinderates bei der Aargauischen Gebäudeversicherung 2),
-c) der Aargauischen Gebäudeversicherung 3) beim Regierungsrat.
+b) des Gemeinderates beim Amt,
+c) des Amtes beim Regierungsrat.
 
 IV. Straf- und Vollzugsbestimmungen
 
@@ -789,18 +789,17 @@ begangen, so finden die Strafbestimmungen auf die juristischen Personen
 oder Handelsgesellschaften Anwendung. Die Mitglieder der Verwaltung
 einer juristischen Person und die geschäftsführenden Teilhaber einer
 Handelsgesellschaft ohne juristische Persönlichkeit haften solidarisch mit
+der juristischen Person oder Handelsgesellschaft für die Bussen und
+Kosten.
 
 1) Fassung
 
 gemäss Ziff. II./2. des Gesetzes über die Gebäudeversicherung
 (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
 1. Januar 2008 (AGS 2007 S. S. 173).
-2) Fassung gemäss Ziff. II./2. des Gesetzes über die Gebäudeversicherung
-(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
-1. Januar 2008 (AGS 2007 S. S. 173).
-3) Fassung gemäss Ziff. II./2. des Gesetzes über die Gebäudeversicherung
-(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
-1. Januar 2008 (AGS 2007 S. S. 173).
+2) Fassung gemäss Ziff. II./20. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 367).
 
 14
 
@@ -808,18 +807,18 @@ Feuerwehrgesetz
 
 581.100
 
-der juristischen Person oder Handelsgesellschaft für die Bussen und
-Kosten.
 3
 Für die Zuständigkeit und das Verfahren bei der Untersuchung und
 Aburteilung sind die Vorschriften des Gesetzes über die Strafrechtspflege
 (Strafprozessordnung, StPO) 1) massgebend.
+
 § 39
 Durch dieses Gesetz sind das Gesetz über das Feuerwehrwesen vom 28. Aufhebung
 Februar 1905 2), die Vollziehungsverordnung vom 5. Januar 1907 3) zum bestehender
 Vorschriften
 Gesetz über das Feuerwehrwesen, die Vollziehungsverordnung vom 31.
-August 1923 4) zu § 16 des Gesetzes über das Feuerwehrwesen sowie alle
+4)
+August 1923 zu § 16 des Gesetzes über das Feuerwehrwesen sowie alle
 weitern widersprechenden Vorschriften aufgehoben.
 § 40
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Inkrafttreten
