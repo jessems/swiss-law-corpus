@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "361.111"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1731/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/677"
 format: "pdf"
 ---
@@ -20,8 +20,9 @@ Vom 21. Juni 1995 1)
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 39 ff. des Bundesgesetzes über Lebensmittel und
 Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 9. Oktober
-1992 2), §§ 16 und 48 des Gesundheitsgesetzes des Kantons Aargau
-(GesG) vom 10. November 1987 3),
+1992 2), § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 3) und §§ 16
+und 48 des Gesundheitsgesetzes des Kantons Aargau (GesG) vom
+10. November 1987 4), 5)
 beschliesst:
 
 A. Allgemeines
@@ -35,7 +36,12 @@ Zerlegebetriebe, die einer Schlachtanlage angegliedert sind.
 
 1) Berichtigung: AGS 1995 S. 166
 2) SR 817.0
-3) SAR 301.100
+3) SAR 271.200
+4) SAR 301.100
+5) Fassung gemäss Ziff. 19. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 460).
 
 1
 
@@ -83,13 +89,13 @@ die der Lebensmittelkontrolle unterstehen (Art. 6, 27 Abs. 4 LMG);
 gemäss Ziff. 46 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 398).
-2) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+2) Fassung gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 751).
-3) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+3) Fassung gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 751).
-4) Fassung des Einleitungssatzes gemäss Ziffer 12 der Verordnung 2 über die
+4) Fassung des Einleitungssatzes gemäss Ziff. 12 der Verordnung 2 über die
 Umsetzung der Regierungsreform vom 23. November 2005, in Kraft seit 1.
 Januar 2006 (AGS 2005 S. 751).
 5) Fassung gemäss Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
@@ -129,12 +135,12 @@ Anwendung.
 
 1) Fassung
 
-gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 751).
 2) Eingefügt durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
 (AGS 2002 S. 415).
-3) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+3) Fassung gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 751).
 4) Fassung gemäss Verordnung vom 25. September 2002, in Kraft seit 1. Juli 2003
@@ -179,10 +185,10 @@ die Gebühren für die Lebensmittelkontrolle (VGLek) vom 1. März
 
 1) Fassung
 
-gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 751).
-2) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+2) Fassung gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 752).
 3) Aufgehoben durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli
@@ -209,20 +215,20 @@ Gegen die gestützt auf die Lebensmittelgesetzgebung ergangenen Verfügungen kan
 erhoben werden (Art. 52, 55 Abs. 1 LMG). 2)
 3
 Gegen Einspracheentscheide des Amts für Verbraucherschutz kann
-Beschwerde beim Departement Gesundheit und Soziales erhoben werden,
-soweit dessen Entscheid nach § 52 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 3)
-beim Verwaltungsgericht angefochten werden kann. Die Beschwerdefrist
-beträgt 10 Tage (Art. 55 Abs. 2 LMG). 4)
+innert 30 Tagen Beschwerde beim Departement Gesundheit und Soziales
+erhoben werden. Art. 55 Abs. 2 LMG bleibt vorbehalten. Der Entscheid
+des Departements Gesundheit und Soziales ist an das Verwaltungsgericht
+weiterziehbar. 3)
 4
 Soweit die Lebensmittelgesetzgebung nichts anderes bestimmt, sind die
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli
-1968 5) anwendbar.
+Vorschriften der Gesetzgebung über die Verwaltungsrechtspflege
+anwendbar. 4)
 5
-Gegen Entscheide der Prüfungskommission gemäss § 5 dieser Verordnung kann innert 20 Tagen Beschwerde an das Departement Gesundheit
-und Soziales erhoben werden, das abschliessend entscheidet. 6)
+Gegen Entscheide der Prüfungskommission gemäss § 5 dieser Verordnung kann innert 30 Tagen Beschwerde an das Departement Gesundheit
+und Soziales erhoben werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar. 5)
 1
 
-§ 12 7)
+§ 12 6)
 Von allen Urteilen oder Einstellungsbeschlüssen, welche auf Grund der Mitteilung von
 Strafbestimmungen in den Art. 47 ff. LMG erlassen werden, haben die Gerichtsurteilen
 zuständigen Justizorgane eine Ausfertigung dem Amt für Verbraucherschutz zu übersenden.
@@ -230,18 +236,19 @@ zuständigen Justizorgane eine Ausfertigung dem Amt für Verbraucherschutz zu ü
 1) Aufgehoben durch Verordnung vom 25. September 2002, in Kraft seit 1. Juli
 
 2003 (AGS 2002 S. 415).
-gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 752).
-3) SAR 271.100
-4) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 752).
-5) SAR 271.100
-6) Fassung gemäss Ziff. 46 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 398).
-7) Fassung gemäss Ziffer 12 der Verordnung 2 über die Umsetzung der
+3) Fassung gemäss Ziff. 19. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 460).
+4) Fassung gemäss Ziff. 19. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 460).
+5) Fassung gemäss Ziff. 19. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 460).
+6) Fassung gemäss Ziff. 12 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 752).
 2) Fassung
