@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la viticoltura e l’importazione di vino
 916.140
 
 (Ordinanza sul vino)
-del 14 novembre 2007 (Stato 1° gennaio 2008)
+del 14 novembre 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 4, 63 capoversi 2, 4 e 5, 64 capoversi 1, 2 e 4, 170
@@ -1035,53 +1035,38 @@ Art. 36
 
 Organo di controllo
 
-1 L’esecuzione del controllo è affidata alla direzione (organo di controllo federale)
+1 L’esecuzione
 
-della Commissione federale per il controllo del commercio dei vini (Commissione).
+del controllo è affidata alla fondazione «Controllo svizzero del
+commercio di vino» (organo di controllo federale).9
+
+1bis L’organo di controllo federale agisce conformemente all’accordo di prestazione
+dell’Ufficio federale. L’accordo definisce segnatamente gli obblighi dell’organo di
+controllo federale, la sorveglianza e la protezione dei dati.10
 2 Per i produttori che trasformano e vendono solo i loro prodotti, che non acquistano
 
 più di 20 hl all’anno in provenienza dalla stessa regione di produzione, un controllo
 equivalente sotto la responsabilità del Cantone può essere riconosciuto dall’Ufficio
 federale. Gli organi di controllo designati dai Cantoni sono sottoposti agli obblighi
+9
+10
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5843).
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5843).
+
+13
+
+916.140
+
+Agricoltura
+
 di cui all’articolo 35. L’Ufficio federale statuisce sul riconoscimento dell’equivalenza dei controlli su domanda dei Cantoni. Esso può revocare il riconoscimento in
 caso di mancato rispetto degli obblighi.
 3 Ogni impresa che risponde ai requisiti di cui al capoverso 2 può chiedere di essere
 
 sottoposta al controllo dell’organo federale di controllo.
-
-13
-
-916.140
-Art. 37
-
-Agricoltura
-
-Composizione e attribuzioni della Commissione
-
-1 La Commissione si compone di dieci membri e di nove supplenti al massimo. Essi
-
-sono nominati dal Dipartimento federale dell’economia (Dipartimento) per un periodo di un anno. Il Dipartimento designa il presidente.
-2 I membri come pure i loro supplenti appartengono alle cerchie interessate dell’eco-
-
-nomia vinicola. Il presidente non deve necessariamente appartenervi.
-3 Un rappresentante dell’Ufficio federale, un rappresentante dell’Ufficio federale
-
-della sanità pubblica e un rappresentante delle autorità cantonali incaricati del controllo delle derrate alimentari partecipano d’ufficio alle sedute della Commissione a
-titolo consultivo. La Commissione può ricorrere ad altri esperti.
-4 La Commissione ha segnatamente le seguenti attribuzioni:
-
-a.
-
-nominare il direttore e gli ispettori della direzione;
-
-b.
-
-consigliare la direzione per quanto riguarda l’esecuzione della presente ordinanza;
-
-c.
-
-sorvegliare la direzione nell’esecuzione della presente ordinanza.
-
+Art. 3711
 Art. 38
 
 Spese di controllo ed emolumenti
@@ -1109,23 +1094,12 @@ può essere controllata in ogni momento.
 2 Le
 
 imprese sottoposte al controllo secondo le disposizioni dell’ordinanza del
-22 settembre 19979 sull’agricoltura biologica possono chiedere al rispettivo organo
+22 settembre 199712 sull’agricoltura biologica possono chiedere al rispettivo organo
 di controllo che il controllo del commercio dei vini sia effettuato dall’organismo di
 certificazione, a condizione che i requisiti enunciati nell’articolo 35 siano rispettati.
 L’organo di certificazione trasmette il risultato del suo controllo al rispettivo organo
 di controllo.
-
-9
-
-14
-
-RS 910.18
-
-Ordinanza sul vino
-
 Art. 40
-
-916.140
 
 Cooperazione con le autorità
 
@@ -1140,14 +1114,26 @@ o a quella sulle derrate alimentari osservata nell’ambito della loro attività
 
 rale i dati relativi allo sdoganamento necessari ai fini dell’esecuzione della presente
 ordinanza.
+11
+12
+
+14
+
+Abrogato dal n. I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5843).
+RS 910.18
+
+Ordinanza sul vino
+
+916.140
+
 4 Su domanda, i servizi federali e cantonali trasmettono agli organi di controllo ogni
 
 informazione utile alla loro attività.
-Art. 41
+Art. 4113
 
 Sorveglianza
 
-La Commissione è sottoposta alla sorveglianza del Dipartimento.
+L’organo di controllo federale è sottoposto alla sorveglianza del Dipartimento.
 
 Sezione 6: Certificazione della qualità per l’esportazione
 Art. 42
@@ -1178,12 +1164,7 @@ c.
 importazioni di vini dolci, di specialità e di mistelle della voce di tariffa
 2204.2150, escluso il Porto importato nell’ambito del contingente preferenziale n. 115.
 
-15
-
-916.140
 Art. 44
-
-Agricoltura
 
 Condizioni speciali per l’assegnazione di quote del contingente
 doganale
@@ -1203,9 +1184,19 @@ adempiono gli obblighi descritti nell’articolo 34.
 
 a.
 
+13
+
 importano i vini in recipienti con una capacità superiore a 2 l; e
 
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5843).
+
+15
+
+916.140
 b.
+
+Agricoltura
 
 forniscono i vini solo alla loro clientela privata (compresi albergatori e ristoratori), che acquista i vini per il proprio fabbisogno personale o per la mescita nel proprio ristorante o albergo, escludendo ogni tipo di commercio.
 
@@ -1222,7 +1213,7 @@ base all’ordine di accettazione delle dichiarazioni doganali d’importazione.
 d’uva.
 3 Le quote del «contingent particulier» sono assegnate ogni anno per un volume di
 
-10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 196510 concernente
+10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 196514 concernente
 l’amministrazione di vini francesi destinati alla clientela particolare svizzera. Le
 importazioni non sono computate nel contingente doganale.
 Art. 46
@@ -1245,16 +1236,6 @@ competente.
 
 2 Le importazioni non sono computate nel contingente doganale.
 
-10
-
-16
-
-RS 0.946.293.492.1
-
-Ordinanza sul vino
-
-916.140
-
 Sezione 8: Disposizioni finali
 Art. 47
 
@@ -1273,6 +1254,17 @@ Disposizioni transitorie
 1 I vini svizzeri prodotti con uve della vendemmia 2007 sono sottoposti al diritto
 
 previgente.
+
+14
+
+16
+
+RS 0.946.293.492.1
+
+Ordinanza sul vino
+
+916.140
+
 2 I vini svizzeri a denominazione di origine controllata prodotti con uve della ven-
 
 demmia 2008 possono essere lavorati conformemente alle esigenze fissate dai Cantoni secondo il diritto federale previgente.
@@ -1283,16 +1275,16 @@ Art. 49
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 28 maggio 199711 sul controllo del commercio dei vini e
-l’ordinanza del 7 dicembre 199812 sul vino sono abrogate.
+L’ordinanza del 28 maggio 199715 sul controllo del commercio dei vini e
+l’ordinanza del 7 dicembre 199816 sul vino sono abrogate.
 Art. 50
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-11
-12
+15
+16
 
 [RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
 n. II 102]
@@ -1724,20 +1716,30 @@ Temperatura di riferimento: 20 °C
 
 20
 
+916.140
+
 Ordinanza sul vino
 
-916.140
-Allegato 3
+Allegato 317
 (art. 23 cpv. 1 lett. b)
 
 Denominazioni tradizionali
 Le denominazioni tradizionali sono:
 Dôle (VS)
 Dorin (VD)
+Ermitage du Valais o Hermitage du Valais (VS)
 Fendant (VS)
 Goron (VS)
+Johannisberg du Valais (VS)
+Malvoisie du Valais (VS)
 Nostrano (TI)
 Salvagnin (VD)
+Païen o Heida (VS)
+
+17
+
+Nuovo testo giusta il n. II dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5843).
 
 21
 
