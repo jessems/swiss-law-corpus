@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2007/2008"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2009/2010"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68625/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/68627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Regierungsratsbeschluss
 über die Förderungsorte und die Verteilung der
 Bewilligungen betreffend den Erwerb von
 Grundstücken durch Personen im Ausland für die
-Jahre 2007/2008
-vom 14. November 20061
+Jahre 2009/2010
+vom 4. November 20081
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 5 Absatz 2 der Vollziehungsverordnung zum
@@ -33,9 +33,10 @@ Erwerb von Grundstücken durch Personen im Ausland3 bezeichnet:
 a. Sarnen,
 b. Kerns,
 c. Sachseln,
-d. Giswil,
-e. Lungern,
-f. Engelberg.
+d. Alpnach,
+e. Giswil,
+f. Lungern,
+g. Engelberg.
 Art. 2
 
 Kontingentsverteilung
@@ -48,14 +49,22 @@ Art. 3
 
 Gültigkeitsdauer
 
-Dieser Beschluss gilt ab 1. Januar 2007 bis 31. Dezember 2008.
+1
+
+Dieser Beschluss gilt ab 1. Januar 2009 bis 31. Dezember 2010.
+
+2
+
+Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen5.
 
 1
 2
 3
 4
+5
 
-ABl 2006, 1683
+ABl 2008, 1841
 GDB 213.81
 SR 211.412.41
 SR 211.412.41
+Art. 36 Abs. 3 BewG (SR 211.412.41)
