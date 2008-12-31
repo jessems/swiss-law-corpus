@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)"
 short: "LADI"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.0
 
 (Legge sull’assicurazione contro la disoccupazione, LADI1)
-del 25 giugno 1982 (Stato 1° agosto 2008)
+del 25 giugno 1982 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34ter capoverso 1 lettere a e c nonché 34novies della Costituzione
@@ -271,7 +271,7 @@ indennità di disoccupazione;
 
 b.
 
-...28
+…28
 
 c.
 
@@ -431,9 +431,9 @@ genitori e per un solo figlio.
 5 Le indennità giornaliere non possono superare complessivamente il numero mas-
 
 simo fissato nell’articolo 27.
-6 Il Consiglio federale disciplina le condizioni alle quali il prolungamento dei termi-
+6 Il Consiglio federale disciplina le condizioni alle quali il prolungamento dei ter-
 
-ni quadro di cui ai capoversi 1 e 2 è applicabile anche in caso di collocamento di
+mini quadro di cui ai capoversi 1 e 2 è applicabile anche in caso di collocamento di
 fanciulli in vista dell’adozione.
 
 32
@@ -484,7 +484,7 @@ Perdita di lavoro computabile
 1 La perdita di lavoro è computabile se provoca una perdita di guadagno e dura
 
 almeno due giorni lavorativi interi consecutivi.
-2 ...35
+2 …35
 3 Non è computabile la perdita di lavoro per la quale il disoccupato ha diritto al
 
 salario o a risarcimenti a cagione dello scioglimento anticipato del rapporto di lavoro.
@@ -584,7 +584,7 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 
 LADI
 
-2bis e 2ter...45
+2bis e 2ter…45
 3 Per impedire la riscossione ingiustificata e simultanea di prestazioni di vecchiaia
 
 della previdenza professionale e di indennità di disoccupazione, il Consiglio federale
@@ -669,8 +669,8 @@ domicilio non è scaduto. Il Consiglio federale stabilisce inoltre a quali condi
 stranieri il cui permesso di domicilio non è scaduto e che non sono cittadini di uno
 Stato membro della Comunità europea o dell’AELS e il cui permesso di domicilio
 non è scaduto, sono esentati dall’adempimento del periodo di contribuzione se rientrano in Svizzera dopo un soggiorno all’estero di oltre un anno.54
-4 ...55
-5 e 5bis ...56
+4 …55
+5 e 5bis …56
 
 Art. 15
 
@@ -871,8 +871,8 @@ generale fissato nel capoverso 1.67
 un’attività in una professione in cui sono usuali frequenti cambiamenti di posto di
 lavoro o rapporti d’impiego di durata limitata, la perdita di lavoro non è computata
 durante un periodo di attesa stabilito dal Consiglio federale.68
-4 ...69
-5 ...70
+4 …69
+5 …70
 
 Art. 18a71
 
@@ -950,7 +950,7 @@ l’attestato, su domanda, entro una settimana.
 
 controllo, cui si riferisce. Le indennità che non sono state riscosse decadono tre anni
 dopo la fine del periodo di controllo.
-4 ... 75
+4 …75
 
 Art. 21
 
@@ -963,10 +963,19 @@ Importo dell’indennità giornaliera
 
 1 L’indennità giornaliera intera ammonta all’80 per cento del guadagno assicurato.
 
-L’assicurato riceve inoltre un supplemento corrispondente agli assegni legali per i
-figli e per la loro formazione, convertiti in un importo giornaliero, ai quali avrebbe
-diritto se si trovasse in un rapporto di lavoro. Il supplemento è pagato soltanto se
-durante la disoccupazione non sono versati gli assegni per i figli.76
+L’assicurato riceve inoltre un supplemento che corrisponde agli assegni legali per i
+figli e agli assegni legali di formazione convertiti in un importo giornaliero cui
+avrebbe diritto nell’ambito di un rapporto di lavoro. Questo supplemento è pagato
+soltanto se:
+a.
+
+gli assegni per i figli non sono versati all’assicurato durante la disoccupazione; e
+
+b.
+
+per lo stesso figlio non sussiste alcun diritto di una persona che eserciti
+un’attività lucrativa.76
+
 2 Ricevono un’indennità giornaliera pari al 70 per cento del guadagno assicurato gli
 
 assicurati che:
@@ -980,8 +989,8 @@ assicurati che:
 Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
 Abrogato dal n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992
-(RU 1991 2125 2131; FF 1989 III 325).
+Nuovo testo giusta il n. 3 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
 
 837.0
 
@@ -997,7 +1006,7 @@ c.78 non sono invalidi (art. 8 LPGA79).80
 3 Il Consiglio federale adegua l’aliquota minima di cui al capoverso 2 lettera b di
 
 regola ogni due anni all’inizio dell’anno civile, secondo i principi dell’AVS.81
-4 a 5 ...82
+4 a 5 …82
 
 Art. 22a83
 
@@ -1134,7 +1143,7 @@ Computo del guadagno intermedio
 dipendente o indipendente che il disoccupato ottiene entro un periodo di controllo.
 L’assicurato ha diritto alla compensazione della perdita di guadagno. Il tasso d’indennità è determinato secondo l’articolo 22. Il Consiglio federale determina in che
 modo deve essere calcolato il reddito proveniente da un’attività lucrativa indipendente.96
-2 ...97
+2 …97
 3 È considerata perdita di guadagno la differenza tra il guadagno intermedio ottenuto
 
 nel periodo di controllo, ma corrispondente almeno all’aliquota usuale per la professione ed il luogo, e il guadagno assicurato. Un guadagno accessorio (art. 23 cpv. 3)
@@ -1251,7 +1260,7 @@ LADI
 trollo hanno diritto all’intera indennità giornaliera purché soddisfino gli altri presupposti. Questo diritto dura al massimo sino al 30° giorno dopo l’inizio dell’incapacità
 totale o parziale al lavoro ed è limitato a 44 indennità giornaliere entro il termine
 quadro.105
-1bis ...106
+1bis …106
 2 Le indennità giornaliere dell’assicurazione contro le malattie o gli infortuni, se
 
 compensative della perdita di guadagno, sono dedotte dall’indennità di disoccupazione.107
@@ -1386,9 +1395,9 @@ LADI
 
 posti per il diritto all’indennità. Il numero dei giorni di sospensione è computato nel
 numero massimo di indennità giornaliere giusta l’articolo 27. La durata della sospensione è determinata in base alla gravità della colpa e ammonta, per ogni motivo di
-sospensione, a 60 giorni al massimo o, nel caso di cui al capoverso 1 lettera g, a 25
-giorni al massimo.117 L’esecuzione della sospensione decade sei mesi dopo l’inizio
-del termine di sospensione.118
+sospensione, a 60 giorni al massimo o, nel caso di cui al capoverso 1 lettera g, a
+25 giorni al massimo.117 L’esecuzione della sospensione decade sei mesi dopo
+l’inizio del termine di sospensione.118
 3bis Il Consiglio federale può prescrivere una durata minima di sospensione.119
 4 Se una cassa non sospende un disoccupato dal diritto all’indennità, pur esistendone
 
@@ -1820,7 +1829,7 @@ termine di attesa di tre giorni al massimo fissato dal Consiglio federale.139
 4 È considerato periodo di conteggio un periodo di un mese o di quattro settimane
 
 consecutive.
-5 ...140
+5 …140
 
 Art. 43a141
 
@@ -1890,7 +1899,7 @@ Art. 45
 Annuncio e verifica della perdita di lavoro
 
 1 Il Consiglio federale disciplina la procedura di annuncio.144
-2 e 3 ...145
+2 e 3 …145
 4 Il servizio cantonale, se ha dubbi sulla computabilità della perdita di lavoro, procede agli adeguati chiarimenti. Se non considera computabile la perdita di lavoro o
 se l’annuncio è tardivo, si oppone mediante decisione al pagamento dell’indennità
 per intemperie. Esso informa, in ogni caso, il datore di lavoro e la cassa da questo
@@ -2300,8 +2309,8 @@ sono assunti per l’80 per cento dall’assicurazione e per il 20 per cento dai
 34
 
 Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo
-giusta il n. 6 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen.
-2008 (RU 2007 5129 5148; FF 2005 3989).
+giusta il n. 6 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
 
 837.0
 
@@ -2449,10 +2458,11 @@ Assegni per il periodo d’introduzione175
 Agli assicurati difficilmente collocabili, che assolvono un periodo d’introduzione in
 un’azienda e ricevono un salario ridotto, possono essere concessi assegni per il
 periodo d’introduzione se:176
-a.177 ...
+a.177 …
 b.
 
-il salario ridotto corrisponde almeno alla prestazione lavorativa fornita durante questo periodo e
+il salario ridotto corrisponde almeno alla prestazione lavorativa fornita
+durante questo periodo e
 
 c.
 
@@ -2521,7 +2531,7 @@ Assegni di formazione184
 di tre anni ai disoccupati che:
 a.
 
-...185
+…185
 
 b.
 
@@ -2597,7 +2607,7 @@ contributi dell’assicurazione sociale e deduce al lavoratore la quota a suo ca
 ta.192
 Art. 67193
 
-...194
+…194
 Art. 68195
 
 Sussidi per gli assicurati pendolari e soggiornanti settimanali;
@@ -2626,19 +2636,13 @@ Sussidio per gli assicurati pendolari
 
 Il sussidio per gli assicurati pendolari copre le spese di viaggio necessarie e comprovate degli assicurati che giornalmente rientrano dal nuovo luogo di lavoro al luogo
 di domicilio.
-Art. 70197
 
-Sussidio per gli assicurati soggiornanti settimanali
-
-Il sussidio per gli assicurati soggiornanti settimanali copre le spese che gli assicurati
-devono sopportare in quanto non possono rientrare giornalmente al domicilio. Esso
 191
 192
 193
 194
 195
 196
-197
 
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728 1755; FF 2001 1967).
@@ -2646,8 +2650,6 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 (RU 2003 1728 1755; FF 2001 1967).
 Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
 Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728 1755; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
 (RU 2003 1728 1755; FF 2001 1967).
 Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
@@ -2657,14 +2659,20 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 200
 
 837.0
 
+Art. 70197
+
 Assicurazione contro la disoccupazione
 
+Sussidio per gli assicurati soggiornanti settimanali
+
+Il sussidio per gli assicurati soggiornanti settimanali copre le spese che gli assicurati
+devono sopportare in quanto non possono rientrare giornalmente al domicilio. Esso
 si compone di un’indennità globale per l’alloggio infrasettimanale e per le spese
 supplementari di vitto, come anche del rimborso delle spese necessarie e comprovate
 per un viaggio settimanale dal luogo di domicilio al luogo di lavoro e viceversa.
 Art. 71198
 
-...199
+…199
 Art. 71a200
 
 Sostegno ai fini del promovimento dell’attività lucrativa
@@ -2686,9 +2694,8 @@ Presupposti del diritto
 1 Gli assicurati possono pretendere il sostegno previsto nell’articolo 71a capoverso 1
 
 se:
-a.206 senza colpa propria, sono disoccupati;
-b.
 
+197
 198
 199
 200
@@ -2698,21 +2705,11 @@ b.
 204
 
 205
-206
-207
 
 40
 
-...207
-
-c.
-
-hanno almeno 20 anni e
-
-d.
-
-presentano un progetto schematico di attività lucrativa indipendente, economicamente sostenibile e duratura.
-
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728 1755; FF 2001 1967).
 Abrogato dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
 Introdotto dal n. I della LF del 23 giu. 1995 (RU 1996 273 294; FF 1994 I 312). Abrogato
 dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
@@ -2728,13 +2725,23 @@ organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigor
 15 lug. 2007 (RS 951.25).
 Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1996 273 294; FF 1994 I 312).
-Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728 1755; FF 2001 1967).
-Abrogata dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
 
 837.0
 
 LADI
+
+a.206 senza colpa propria, sono disoccupati;
+b.
+
+…207
+
+c.
+
+hanno almeno 20 anni e
+
+d.
+
+presentano un progetto schematico di attività lucrativa indipendente, economicamente sostenibile e duratura.
 
 2 Gli assicurati che adempiono le condizioni di cui al capoverso 1 lettere a e c e che,
 entro un termine di nove mesi di disoccupazione controllata, presentano, a un’organizzazione riconosciuta ai sensi dell’articolo 3 della legge federale del 6 ottobre
@@ -2755,13 +2762,9 @@ indennità giornaliera, l’assicurato deve informare il servizio competente se 
 all’organizzazione riconosciuta ai sensi dell’articolo 3 della legge federale del
 6 ottobre 2006213 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese, se l’assicurato le ha sottoposto un progetto per
 valutazione.214
-2 Se
 
-l’assicurato intraprende un’attività lucrativa indipendente, per l’eventuale
-versamento di altre indennità giornaliere si applica un termine quadro di quattro
-anni. Le indennità giornaliere non possono superare complessivamente il numero
-massimo fissato nell’articolo 27.
-
+206
+207
 208
 209
 
@@ -2773,6 +2776,9 @@ massimo fissato nell’articolo 27.
 213
 214
 
+Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728 1755; FF 2001 1967).
+Abrogata dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967).
 RS 951.25
 Nuovo testo giusta l’art. 13 cpv. 2 n. 2 della LF del 6 ott. 2006 sugli aiuti finanziari alle
 organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigore dal
@@ -2796,7 +2802,14 @@ organizzazioni che concedono fideiussioni alle piccole e medie imprese, in vigor
 
 Assicurazione contro la disoccupazione
 
-...215
+2 Se
+
+l’assicurato intraprende un’attività lucrativa indipendente, per l’eventuale
+versamento di altre indennità giornaliere si applica un termine quadro di quattro
+anni. Le indennità giornaliere non possono superare complessivamente il numero
+massimo fissato nell’articolo 27.
+
+…215
 Art. 72216
 Art. 72a a 72c217
 
@@ -2964,7 +2977,7 @@ lavoro ridotto e per intemperie a tutti i lavoratori colpiti, indipendentemente 
 domicilio. Essa è competente per il pagamento dell’indennità per insolvenza (art. 53
 cpv. 1).
 2 Il Cantone è il titolare della cassa.
-3 ...227
+3 …227
 4 Più Cantoni possono, con il consenso dell’Ufficio federale dell’industria, delle arti
 e mestieri e del lavoro (UFIAML)228, gestire una cassa pubblica in comune per i loro
 territori.
@@ -3443,7 +3456,7 @@ della commissione di sorveglianza, sulle loro decisioni nel settore dei provvedi
 k.273 rendono periodicamente conto alla commissione di sorveglianza, secondo le
 istruzioni dell’ufficio di compensazione, delle spese amministrative del servizio cantonale, degli uffici regionali di collocamento e dei servizi logistici
 per l’approntamento di provvedimenti inerenti al mercato del lavoro.
-2 ...274
+2 …274
 
 Art. 85a275
 Art. 85b276
@@ -4115,8 +4128,9 @@ cui all’articolo 55.
 
 riceve per lo stesso periodo rendite o indennità giornaliere dell’assicurazione invalidità, della previdenza professionale, dell’ordinamento delle indennità di perdita di
 guadagno per gli obbligati al servizio militare, al servizio civile e alla protezione
-civile, dell’assicurazione militare, dell’assicurazione obbligatoria contro gli infortuni, dell’assicurazione contro le malattie o assegni familiari legali è tenuto al rimborso delle indennità giornaliere versate per lo stesso periodo dall’assicurazione contro
-la disoccupazione. In deroga all’articolo 25 capoverso 1 LPGA, l’importo da restituire è limitato alla somma delle prestazioni versate per lo stesso periodo dalle
+civile, dell’assicurazione militare, dell’assicurazione obbligatoria contro gli infortuni, dell’assicurazione contro le malattie o assegni familiari legali è tenuto al rimborso delle indennità giornaliere versate per lo stesso periodo dall’assicurazione
+contro la disoccupazione. In deroga all’articolo 25 capoverso 1 LPGA, l’importo da
+restituire è limitato alla somma delle prestazioni versate per lo stesso periodo dalle
 istituzioni summenzionate.323
 1ter La cassa che ha versato prestazioni finanziarie per provvedimenti di riqualifica-
 
@@ -4135,6 +4149,7 @@ Utilizzazione del numero d’assicurato dell’AVS
 
 Per adempiere i loro compiti legali, i servizi incaricati di eseguire la presente legge
 sono autorizzati a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della LAVS326.
+Art. 96a327
 
 322
 323
@@ -4142,6 +4157,7 @@ sono autorizzati a utilizzare sistematicamente il numero d’assicurato dell’A
 325
 
 326
+327
 
 Nuovo testo giusta il n. 16 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
@@ -4154,6 +4170,8 @@ assicurazioni sociali (RS 830.1). Nuovo testo giusta il n. 14 dell’all. alla L
 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007
 (RU 2007 5259 5263; FF 2006 471).
 RS 831.10
+Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato dal
+n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
 
 61
 
@@ -4161,7 +4179,6 @@ RS 831.10
 
 Assicurazione contro la disoccupazione
 
-Art. 96a327
 Art. 96b328
 
 Trattamento di dati personali
@@ -4217,15 +4234,6 @@ Procedura di richiamo
 
 dere, mediante procedura di richiamo, al sistema d’informazione gestito dall’Ufficio
 di compensazione (art. 83 cpv. 1 lett. i):
-
-327
-328
-329
-330
-331
-
-62
-
 a.
 
 l’Ufficio di compensazione dell’assicurazione contro la disoccupazione;
@@ -4246,25 +4254,28 @@ gli uffici di collocamento regionali;
 e.
 
 i servizi di logistica per provvedimenti relativi al mercato del lavoro.
-Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato dal
-n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772;
-FF 2000 205).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
-Introdotta dal n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2772; FF 2000 205).
-
-837.0
-
-LADI
 
 2 Essi possono accedere a dati personali, compresi quelli degni di particolare prote-
 
 zione e profili della personalità, di cui necessitano per adempiere i seguenti compiti
 conferiti loro dalla presente legge:
+328
+
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2772;
+FF 2000 205).
+329 Nuovo testo giusta il n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+330 Introdotta dal n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+331 Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2772; FF 2000 205).
+
+62
+
+837.0
+
+LADI
+
 a.
 
 sorveglianza e controllo dell’esecuzione della presente legge;
@@ -4318,13 +4329,6 @@ Comunicazione di dati
 
 di applicare la presente legge o di controllarne o sorvegliarne l’esecuzione possono
 comunicare i dati, in deroga all’articolo 33 LPGA335:336
-
-332
-333
-334
-335
-336
-
 a.
 
 ad altri organi incaricati di applicare la presente legge, nonché di controllarne o sorvegliarne l’esecuzione, qualora ne necessitino per adempiere i compiti conferiti loro dalla presente legge;
@@ -4334,6 +4338,14 @@ b.
 agli organi di altre assicurazioni sociali, qualora, in deroga all’articolo 32
 capoverso 2 LPGA, l’obbligo di comunicazione sia sancito da una legge
 federale;
+
+bbis.337 agli organi di un’altra assicurazione sociale per assegnare o verificare il
+numero d’assicurato dell’AVS;
+332
+333
+334
+335
+336
 
 Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2772; FF 2000 205). Abrogato dal
 n. I dell’O dell’AF del 21 giu. 2002 (RU 2002 3453; FF 2002 715).
@@ -4351,8 +4363,6 @@ dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
 
 Assicurazione contro la disoccupazione
 
-bbis.337 agli organi di un’altra assicurazione sociale per assegnare o verificare il
-numero d’assicurato dell’AVS;
 c.
 
 alle autorità competenti per la riscossione dell’imposta alla fonte, conformemente agli articoli 88 e 100 della legge federale del 14 dicembre 1990338
@@ -4391,6 +4401,7 @@ dev’essere garantito.344
 4 Negli altri casi, in deroga all’articolo 33 LPGA, i dati possono essere comunicati a
 
 terzi alle condizioni seguenti:345
+a.
 
 337
 338
@@ -4404,6 +4415,9 @@ terzi alle condizioni seguenti:345
 345
 
 64
+
+per i dati non personali: se la comunicazione è giustificata da un interesse
+preponderante;
 
 Introdotta dal n. 14 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
 dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
@@ -4424,11 +4438,6 @@ Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1�
 LADI
 
 837.0
-
-a.
-
-per i dati non personali: se la comunicazione è giustificata da un interesse
-preponderante;
 
 b.
 
@@ -4465,7 +4474,8 @@ Principi
 1 Nei casi di cui agli articoli 36 capoverso 4, 45 capoverso 4, 59c nonché nei casi
 
 particolari di domande di risarcimento va emanata una formale decisione.351 Per il
-resto si applica, in deroga all’articolo 49 capoverso 1 LPGA352, la procedura sempli-
+resto si applica, in deroga all’articolo 49 capoverso 1 LPGA352, la procedura semplificata di cui all’articolo 51 LPGA, ad esclusione dei casi in cui la domanda
+dell’interessato non è stata accolta o lo è stata solo parzialmente.
 
 346
 347
@@ -4494,8 +4504,6 @@ RS 830.1
 
 Assicurazione contro la disoccupazione
 
-ficata di cui all’articolo 51 LPGA, ad esclusione dei casi in cui la domanda
-dell’interessato non è stata accolta o lo è stata solo parzialmente.
 2 In deroga all’articolo 52 capoverso 1 LPGA, i Cantoni possono dichiarare compe-
 
 tente per trattare l’opposizione un servizio diverso da quello che ha notificato la
@@ -4597,7 +4605,7 @@ all’articolo 105.
 361
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459).
 362 RS 311.0
 363 Nuovo testo del cma giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
@@ -4680,7 +4688,7 @@ d.373 istituiscono commissioni tripartite secondo l’articolo 85c;
 e.374 emanano le prescrizioni procedurali;
 f.375 provvedono per una collaborazione efficace tra i servizi competenti per l’assicurazione contro la disoccupazione e per il collocamento;
 g.376 designano cinque giorni festivi in cui sussiste il diritto all’indennità di disoccupazione secondo l’articolo 19.
-3 ...377
+3 …377
 
 Capitolo 2: Modificazioni, abrogazioni e proroga
 Sezione 1: Modificazioni
@@ -4726,9 +4734,9 @@ Legge federale sul contratto d’assicurazione
 La legge federale del 2 aprile 1908379 sul contratto d’assicurazione è modificata
 come segue:
 Art. 9
-...
+…
 Art. 100 cpv. 2
-...
+…
 Art. 116380
 Art. 117
 
@@ -4736,7 +4744,7 @@ Codice delle obbligazioni
 
 Il Codice delle obbligazioni381 è modificato come segue:
 Art. 329b cpv. 1
-...
+…
 Art. 117a382
 
 Legge federale sulla previdenza professionale per la vecchiaia,
@@ -4744,15 +4752,15 @@ i superstiti e l’invalidità
 
 La legge federale del 25 giugno 1982383 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità è modificata come segue:
 Art. 2 titolo e cpv. 1bis
-...
+…
 Art. 10 cpv. 1 e 2 primo periodo e cpv. 3 secondo periodo
-...
+…
 Art. 26 cpv. 3 secondo periodo
-...
+…
 Art. 47
-...
+…
 Art. 60 cpv. 2 lett. e
-...
+…
 
 379
 380
@@ -4864,14 +4872,6 @@ comprese nel campo d’applicazione della presente legge, sono applicabili anche
 
 a.
 
-l’Accordo del 21 giugno 1999396 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004397
-relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72398 nella loro
-versione aggiornata;
-
-b.399 la Convenzione del 4 gennaio 1960400 istitutiva dell’Associazione europea
-di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emen-
-
 392
 393
 
@@ -4883,10 +4883,13 @@ di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emen-
 397
 398
 
-399
-400
-
 72
+
+l’Accordo del 21 giugno 1999396 tra la Confederazione Svizzera, da una
+parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone, nella versione del Protocollo del 26 ottobre
+2004397 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72398
+nella loro versione aggiornata;
 
 Introdotto dal n. I 5 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
 dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
@@ -4910,14 +4913,14 @@ di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera
 circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-RS 0.632.31
-
-837.0
 
 LADI
 
-da la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+837.0
+
+b.399 la Convenzione del 4 gennaio 1960400 istitutiva dell’Associazione europea di
+libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
+la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
@@ -4933,12 +4936,16 @@ Disposizioni rimanenti: 1° gennaio 1984404
 
 Disposizione transitoria della modifica del 22 marzo 2002405
 
+399
+400
 401
 402
 403
 404
 405
 
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+RS 0.632.31
 Originario capitolo 4.
 Originario art. 121.
 DCF del 6 dic. 1982 (RU 1982 2223).

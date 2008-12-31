@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.0
 
 (Loi sur l’assurance-chômage, LACI)
-du 25 juin 1982 (Etat le 1er août 2008)
+du 25 juin 1982 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, al. 1, let. a et e, et 34novies de la constitution1,2
@@ -283,7 +283,7 @@ l’indemnité de chômage;
 
 b.
 
-...28
+…28
 
 c.
 
@@ -499,7 +499,7 @@ Perte de travail à prendre en considération
 1 Il y a lieu de prendre en considération la perte de travail lorsqu’elle se traduit par
 
 un manque à gagner et dure au moins deux journées de travail consécutives.
-2 ...35
+2 …35
 3 N’est pas prise en considération la perte de travail pour laquelle le chômeur a droit
 
 au salaire ou à une indemnité pour cause de résiliation anticipée des rapports de travail.
@@ -603,7 +603,7 @@ d.44 a interrompu son travail pour cause de maternité (art. 5 LPGA) dans la
 mesure où ces absences sont prescrites par les dispositions de protection des
 travailleurs ou sont conformes aux clauses des conventions collectives de
 travail.
-2bis et 2ter ...45
+2bis et 2ter …45
 3 Afin d’empêcher le cumul injustifié de prestations de vieillesse de la prévoyance
 
 professionnelle et de l’indemnité de chômage, le Conseil fédéral peut déroger aux
@@ -686,8 +686,8 @@ européenne ou de l’AELE dont l’autorisation d’établissement n’est pas 
 Conseil fédéral détermine en outre à quelles conditions les étrangers non-ressortissants d’un Etat membre de la Communauté européenne ou de l’AELE dont
 l’autorisation d’établissement n’est pas échue sont libérés des conditions relatives à
 la période de cotisation après un séjour à l’étranger de plus d’un an.54
-4 ...55
-5 et 5bis ...56
+4 …55
+5 et 5bis …56
 
 Art. 15
 
@@ -891,8 +891,8 @@ durée maximale de douze mois, s’ajoute au délai d’attente général fixé 
 
 l’exercice d’une profession dans laquelle les changements d’employeurs ou les contrats de durée limitée sont usuels, la perte de travail n’est pas prise en considération
 pendant un délai d’attente fixé par le Conseil fédéral.69
-4 ...70
-5 ...71
+4 …70
+5 …71
 
 Art. 18a72
 
@@ -972,7 +972,7 @@ remettre, sur sa demande, dans le délai d’une semaine.
 3 Le droit s’éteint s’il n’est pas exercé dans les trois mois suivant la fin de la période
 de contrôle à laquelle il se rapporte. Les indemnités qui n’ont pas été perçues sont
 périmées trois ans après la fin de ladite période.
-4 ...76
+4 …76
 
 Art. 21
 
@@ -1006,9 +1006,18 @@ Montant de l’indemnité journalière
 
 1 L’indemnité journalière pleine et entière s’élève à 80 % du gain assuré. L’assuré
 
-touche en outre un supplément qui correspond au montant, calculé par jour, des allocations légales pour enfants et formation professionnelle auxquelles il aurait droit
-s’il avait un emploi. Le supplément n’est versé que dans la mesure où les allocations
-pour enfants ne sont pas servies durant la période du chômage.77
+perçoit en outre un supplément qui correspond au montant, calculé par jour, de
+l’allocation pour enfant et l’allocation de formation professionnelle légales auxquelles il aurait droit s’il avait un emploi. Ce supplément n’est versé qu’aux conditions
+suivantes:
+a.
+
+les allocations ne sont pas versées à l’assuré durant la période de chômage;
+
+b.
+
+aucune personne exerçant une activité lucrative ne peut faire valoir de droit
+aux allocations pour ce même enfant.77
+
 2 Une indemnité journalière s’élevant à 70 % du gain assuré est octroyée aux assurés
 
 qui:
@@ -1016,14 +1025,17 @@ a.
 
 n’ont pas d’obligation d’entretien envers des enfants;
 
-b.78 Bénéficient d’une indemnité journalière entière dont le montant dépasse
+b.78
+
+bénéficient d’une indemnité journalière entière dont le montant dépasse
 140 francs;
+
 c.79 ne sont pas invalides (art. 8 LPGA80).81
 3 Le Conseil fédéral adapte le taux minimum fixé à l’al. 2, let. b, en règle générale
 
 tous les deux ans avec effet au début de l’année civile, conformément aux principes
 qui régissent l’AVS.82
-4 et 5 ...83
+4 et 5 …83
 
 Art. 22a84
 
@@ -1035,9 +1047,6 @@ Cotisations versées aux assurances sociales
 leur et la verse à la caisse de compensation AVS compétente avec la part patronale
 dont elle doit s’acquitter. Le Conseil fédéral peut régler la procédure en dérogeant
 aux dispositions de la LAVS.
-3 De même, la caisse déduit du montant de l’indemnité la part des cotisations à la
-prévoyance professionnelle, afin de garantir la couverture d’assurance en cas d’invalidité ou de décès de l’assuré, et la verse à l’institution supplétive de prévoyance pro-
-
 77
 78
 79
@@ -1051,8 +1060,8 @@ prévoyance professionnelle, afin de garantir la couverture d’assurance en cas
 85
 86
 
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
+Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RS 836.2).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
@@ -1077,7 +1086,8 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 
 Assurance-chômage
 
-fessionnelle avec la part patronale dont elle doit s’acquitter87. Le Conseil fédéral fixe
+3 De même, la caisse déduit du montant de l’indemnité la part des cotisations à la
+prévoyance professionnelle, afin de garantir la couverture d’assurance en cas d’invalidité ou de décès de l’assuré, et la verse à l’institution supplétive de prévoyance professionnelle avec la part patronale dont elle doit s’acquitter87. Le Conseil fédéral fixe
 le montant des cotisations en se référant aux principes de la technique des assurances, ainsi que la procédure.
 4 De même, la caisse déduit du montant de l’indemnité deux tiers au maximum des
 
@@ -1107,9 +1117,6 @@ cotisation (art. 14).92
 ont exercé une activité soumise à cotisation pendant douze mois au moins dans les
 limites du délai-cadre de cotisation, le gain assuré est calculé en fonction du salaire
 touché et du montant forfaitaire réduit en proportion du taux d’occupation.93
-3 Un gain accessoire n’est pas assuré. Est réputé accessoire tout gain que l’assuré
-retire d’une activité dépendante exercée en dehors de la durée normale de son travail
-ou d’une activité qui sort du cadre ordinaire d’une activité lucrative indépendante.
 
 87
 88
@@ -1140,6 +1147,9 @@ Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juille
 
 LACI
 
+3 Un gain accessoire n’est pas assuré. Est réputé accessoire tout gain que l’assuré
+retire d’une activité dépendante exercée en dehors de la durée normale de son travail
+ou d’une activité qui sort du cadre ordinaire d’une activité lucrative indépendante.
 4 Lorsque le calcul du gain assuré est basé sur un gain intermédiaire que l’assuré a
 
 réalisé durant le délai-cadre de cotisation (art. 9, al. 3), les indemnités compensatoires (art. 24) sont prises en considération dans le calcul du gain assuré comme si elles
@@ -1156,7 +1166,7 @@ Prise en considération du gain intermédiaire
 indépendante durant une période de contrôle. L’assuré qui perçoit un gain intermédiaire a droit à la compensation de la perte de gain. Le taux d’indemnisation est
 déterminé selon l’art. 22. Le Conseil fédéral fixe le mode de calcul du gain retiré
 d’une activité indépendante.97
-2 ...98
+2 …98
 3 Est réputée perte de gain la différence entre le gain assuré et le gain intermédiaire,
 
 ce dernier devant être conforme, pour le travail effectué, aux usages professionnels
@@ -1167,11 +1177,6 @@ les mêmes parties reprennent les rapports de travail dans le délai d’un an o
 
 de l’activité visée à l’al. 1, et à deux ans pour les assurés qui ont des obligations
 d’entretien envers des enfants ou qui sont âgés de plus de 45 ans.100
-5 Si l’assuré, afin d’éviter d’être au chômage, accepte d’exercer pendant au moins
-
-une période de contrôle une activité à plein temps pendant laquelle il touche une
-rémunération inférieure aux indemnités auxquels il aurait droit, l’art. 11, al. 1, n’est
-pas applicable durant les délais fixés à l’al. 4.101
 
 94
 
@@ -1194,8 +1199,6 @@ Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juille
 (RO 2003 1728 1755; FF 2001 2123).
 100 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-101 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
 
 17
 
@@ -1203,6 +1206,11 @@ Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juille
 
 Assurance-chômage
 
+5 Si l’assuré, afin d’éviter d’être au chômage, accepte d’exercer pendant au moins
+
+une période de contrôle une activité à plein temps pendant laquelle il touche une
+rémunération inférieure aux indemnités auxquels il aurait droit, l’art. 11, al. 1, n’est
+pas applicable durant les délais fixés à l’al. 4.101
 Art. 25102
 Art. 26103
 
@@ -1244,19 +1252,13 @@ c.
 l’âge donnant droit à une rente AVS et dont le placement est impossible ou très difficile, de manière générale ou pour des motifs inhérents au marché du travail, le
 Conseil fédéral peut augmenter le nombre des indemnités journalières de 120 au
 maximum et prolonger le délai-cadre de deux ans au maximum.
-4 Les personnes libérées des conditions relatives à la période de cotisation ont droit à
-260 indemnités journalières au plus.
-5 Le Conseil fédéral peut augmenter temporairement de 120 et pendant six mois au
 
-plus à chaque fois le nombre d’indemnités journalières fixé à l’al. 2, let. a, dans les
-cantons touchés par un fort taux de chômage s’ils le demandent et qu’ils participent
-aux coûts à raison de 20 %. Cette mesure peut aussi être accordée pour une partie
-importante d’un canton.
-102
-103
+101
 
-Abrogé par le ch. I de la LF du 5 oct. 1990 (RO 1991 2125; FF 1989 III 369).
-Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+102 Abrogé par le ch. I de la LF du 5 oct. 1990 (RO 1991 2125; FF 1989 III 369).
+103 Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 6 oct. 1995 sur le service civil,
 en vigueur depuis le 1er oct. 1996 (RS 824.0).
 104 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
@@ -1267,6 +1269,14 @@ en vigueur depuis le 1er oct. 1996 (RS 824.0).
 
 LACI
 
+4 Les personnes libérées des conditions relatives à la période de cotisation ont droit à
+260 indemnités journalières au plus.
+5 Le Conseil fédéral peut augmenter temporairement de 120 et pendant six mois au
+
+plus à chaque fois le nombre d’indemnités journalières fixé à l’al. 2, let. a, dans les
+cantons touchés par un fort taux de chômage s’ils le demandent et qu’ils participent
+aux coûts à raison de 20 %. Cette mesure peut aussi être accordée pour une partie
+importante d’un canton.
 Art. 28
 
 Indemnité journalière en cas d’incapacité passagère de travail,
@@ -1278,11 +1288,11 @@ sont que partiellement en raison d’une maladie (art. 3 LPGA105), d’un accide
 autres conditions dont dépend le droit à l’indemnité. Leur droit persiste au plus
 jusqu’au 30e jour suivant le début de l’incapacité totale ou partielle de travail et se
 limite à 44 indemnités journalières durant le délai-cadre.106
-1bis ...107
+1bis …107
 2 Les indemnités journalières de l’assurance-maladie ou de l’assurance-accidents qui
 
 représentent une compensation de la perte de gain sont déduites de l’indemnité de
-chômage. 108
+chômage.108
 3 Le Conseil fédéral règle les détails. Il fixe en particulier le délai dans lequel l’as-
 
 suré doit faire valoir le droit à l’indemnité et les effets qu’exerce l’inobservation de
@@ -1296,15 +1306,6 @@ raison de 50 % au moins.
 
 en produisant un certificat médical. L’autorité cantonale ou la caisse peut toujours
 ordonner, aux frais de l’assurance, un examen médical par un médecin-conseil.
-Art. 29
-
-Doutes quant aux droits découlant du contrat de travail
-
-1 Si la caisse a de sérieux doutes que l’assuré ait droit, pour la durée de la perte de
-
-travail, au versement par son ancien employeur d’un salaire ou d’une indemnité au
-sens de l’art. 11, al. 3, ou que ces prétentions soient satisfaites, elle verse l’indemnité
-de chômage.109
 
 105
 106
@@ -1317,8 +1318,6 @@ Abrogé par le ch. 5 de l’annexe à la LF du 3 oct. 2003, avec effet au
 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 108 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-109 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 
 19
 
@@ -1326,6 +1325,15 @@ Abrogé par le ch. 5 de l’annexe à la LF du 3 oct. 2003, avec effet au
 
 Assurance-chômage
 
+Art. 29
+
+Doutes quant aux droits découlant du contrat de travail
+
+1 Si la caisse a de sérieux doutes que l’assuré ait droit, pour la durée de la perte de
+
+travail, au versement par son ancien employeur d’un salaire ou d’une indemnité au
+sens de l’art. 11, al. 3, ou que ces prétentions soient satisfaites, elle verse l’indemnité
+de chômage.109
 2 En opérant le versement, la caisse se subroge à l’assuré dans tous ses droits, y com-
 
 pris le privilège légal, jusqu’à concurrence de l’indemnité journalière versée par la
@@ -1363,8 +1371,9 @@ ne fait pas tout ce qu’on peut raisonnablement exiger de lui pour trouver un
 travail convenable;
 
 d.116 n’observe pas les prescriptions de contrôle du chômage ou les instructions de
-l’autorité compétente, notamment refuse un travail convenable, ne se présente pas à une mesure de marché du travail ou l’interrompt sans motif valable, ou encore compromet ou empêche, par son comportement, le déroulement de la mesure ou la réalisation de son but;
+l’autorité compétente, notamment refuse un travail convenable, ne se présente pas à une mesure de marché du travail ou l’interrompt sans motif vala-
 
+109
 110
 111
 112
@@ -1375,16 +1384,8 @@ l’autorité compétente, notamment refuse un travail convenable, ne se présen
 
 20
 
-e.
-
-a donné des indications fausses ou incomplètes ou a enfreint, de quelque
-autre manière, l’obligation de fournir des renseignements spontanément ou
-sur demande et d’aviser, ou
-
-f.
-
-a obtenu ou tenté d’obtenir indûment l’indemnité de chômage;
-
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
 1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
 RS 281.1
@@ -1402,6 +1403,17 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 837.0
 
 LACI
+
+ble, ou encore compromet ou empêche, par son comportement, le déroulement de la mesure ou la réalisation de son but;
+e.
+
+a donné des indications fausses ou incomplètes ou a enfreint, de quelque
+autre manière, l’obligation de fournir des renseignements spontanément ou
+sur demande et d’aviser, ou
+
+f.
+
+a obtenu ou tenté d’obtenir indûment l’indemnité de chômage;
 
 g.117 a touché des indemnités journalières durant la phase d’élaboration d’un projet (art. 71a, al. 1) et n’entreprend pas, par sa propre faute, d’activité indépendante à l’issue de cette phase d’élaboration.
 2 L’autorité cantonale prononce les suspensions au sens de l’al. 1, let. c, d et g, de
@@ -1422,18 +1434,6 @@ bien qu’il y ait motif de prendre cette mesure, l’autorité cantonale est te
 faire à sa place.
 Art. 30a122
 
-Chapitre 3
-
-Indemnité en cas de réduction de l’horaire de travail
-
-Art. 31
-
-Droit à l’indemnité
-
-1 Les travailleurs dont la durée normale du travail est réduite ou l’activité suspendue
-
-ont droit à l’indemnité en cas de réduction de l’horaire de travail (ci-après l’indemnité) lorsque:123
-
 117
 
 118
@@ -1441,7 +1441,6 @@ ont droit à l’indemnité en cas de réduction de l’horaire de travail (ci-a
 120
 121
 122
-123
 
 Introduite par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
 teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
@@ -1456,8 +1455,6 @@ Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 
 (RO 1996 273 294; FF 1994 I 340).
 Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
 le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
 
 21
 
@@ -1465,6 +1462,17 @@ Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er
 
 Assurance-chômage
 
+Chapitre 3
+
+Indemnité en cas de réduction de l’horaire de travail
+
+Art. 31
+
+Droit à l’indemnité
+
+1 Les travailleurs dont la durée normale du travail est réduite ou l’activité suspendue
+
+ont droit à l’indemnité en cas de réduction de l’horaire de travail (ci-après l’indemnité) lorsque:123
 a.124 ils sont tenus de cotiser à l’assurance ou qu’ils n’ont pas encore atteint l’âge
 minimum de l’assujettissement aux cotisations AVS;
 b.
@@ -1495,6 +1503,8 @@ pour les travailleurs dont l’horaire de travail est variable dans des limites 
 
 3 N’ont pas droit à l’indemnité:
 
+123
+
 a.
 
 les travailleurs dont la réduction de l’horaire de travail ne peut être déterminée ou dont l’horaire de travail n’est pas suffisamment contrôlable;
@@ -1510,6 +1520,21 @@ les influencer considérablement – en qualité d’associé, de membre d’un
 organe dirigeant de l’entreprise ou encore de détenteur d’une participation
 financière à l’entreprise; il en va de même des conjoints de ces personnes,
 qui sont occupés dans l’entreprise.
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+124 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+125 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+126 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+
+22
+
+837.0
+
+LACI
 
 Art. 32
 
@@ -1529,24 +1554,6 @@ par les travailleurs de l’entreprise.
 2 Pour chaque période de décompte, un délai d’attente de trois jours au plus, fixé par
 
 le Conseil fédéral, est déduit de la perte de travail à prendre en considération.127
-
-124
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-125 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-126 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-127 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-
-22
-
-837.0
-
-LACI
-
 3 Pour les cas de rigueur, le Conseil fédéral règle la prise en considération de pertes
 de travail consécutives à des mesures prises par les autorités, à des pertes de clientèle dues aux conditions météorologiques où à d’autres circonstances non imputables
 à l’employeur. Il peut prévoir en l’occurrence des délais d’attente plus longs, dérogeant à la disposition de l’al. 2, et arrêter que la perte de travail ne peut être prise en
@@ -1591,6 +1598,19 @@ lorsqu’elle touche des personnes qui ont un emploi d’une durée déterminée
 sont en apprentissage ou au service d’une organisation de travail temporaire,
 ou
 
+127
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+128 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+
+23
+
+837.0
+
+Assurance-chômage
+
 f.
 
 lorsque la réduction de la durée du travail est causée par un conflit collectif
@@ -1601,20 +1621,7 @@ de travail au sein de l’exploitation dans laquelle travaille l’assuré.
 de travail n’est pas prise en considération.
 3 Le Conseil fédéral définit la notion de fluctuation saisonnière de l’emploi.129
 
-128
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-129 Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-
-23
-
-837.0
-
 Art. 34
-
-Assurance-chômage
 
 Calcul de l’indemnité
 
@@ -1644,6 +1651,24 @@ excéder quatre périodes de décompte.132
 2 En cas de chômage prononcé et persistant, le Conseil fédéral peut, de manière
 
 générale ou pour certaines régions ou branches économiques particulièrement touchées, prolonger de six périodes de décompte au plus la durée maximum de l’indemnisation.
+
+129
+
+Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+130 Nouvelle teneur de la 2e phrase selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le
+1er janv. 1992 (RO 1991 2125 2131; FF 1989 III 369).
+131 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+132 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+
+24
+
+837.0
+
+LACI
+
 Art. 36
 
 Préavis de réduction de l’horaire de travail et examen des conditions
@@ -1658,23 +1683,8 @@ la réduction de l’horaire de travail dure plus de six mois.
 
 a.
 
-130
-
 le nombre des travailleurs occupés dans l’entreprise et celui des travailleurs
 touchés par la réduction de l’horaire de travail;
-
-Nouvelle teneur de la 2e phrase selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 2125 2131; FF 1989 III 369).
-131 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-132 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-
-24
-
-LACI
-
-837.0
 
 b.
 
@@ -1715,6 +1725,20 @@ Exercice du droit à l’indemnité
 1 Dans le délai de trois mois à compter de l’expiration de chaque période de décomp-
 
 te, l’employeur fait valoir auprès de la caisse qu’il a désignée l’ensemble des prétentions à indemnité pour les travailleurs de son entreprise.
+
+133
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+134 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+
+25
+
+837.0
+
+Assurance-chômage
+
 2 Dans la période de deux ans prévue à l’art. 35, al. 1, le droit à l’indemnité concer-
 
 nant une entreprise sera exercé auprès de la même caisse. Le Conseil fédéral peut
@@ -1736,20 +1760,7 @@ une attestation certifiant qu’il continue à payer les cotisations des assuran
 sociales (art. 37, let. c).
 
 La caisse peut, au besoin, exiger d’autres documents.
-133
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-134 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-
-25
-
-837.0
-
 Art. 39
-
-Assurance-chômage
 
 Remboursement de l’indemnité
 
@@ -1774,6 +1785,19 @@ Prescriptions de contrôle
 tion de l’horaire de travail.
 2 L’autorité cantonale peut toutefois ordonner un contrôle par timbrage.
 
+135
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+136 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+
+26
+
+837.0
+
+LACI
+
 Art. 41
 
 Occupation provisoire
@@ -1793,22 +1817,6 @@ réduit. L’employeur en informe la caisse.
 
 de l’occupation provisoire est pris en compte pour le calcul de la perte de gain à
 prendre en considération.
-
-135
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-136 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-137 Nouvelle teneur de la dernière phrase selon le ch. I de la LF du 5 oct. 1990, en vigueur
-depuis le 1er janv. 1992 (RO 1991 2125 2131; FF 1989 III 369).
-
-26
-
-837.0
-
-LACI
-
 5 Lorsque le travailleur refuse l’occupation provisoire convenable qui lui a été assi-
 
 gnée, qu’il ne s’efforce pas suffisamment d’en rechercher une ou qu’il l’abandonne
@@ -1838,6 +1846,21 @@ ils subissent une perte de travail à prendre en considération (art. 43).
 versée.
 3 N’ont pas droit à l’indemnité, les personnes énumérées à l’art. 31, al. 3.
 
+137
+
+Nouvelle teneur de la dernière phrase selon le ch. I de la LF du 5 oct. 1990, en vigueur
+depuis le 1er janv. 1992 (RO 1991 2125 2131; FF 1989 III 369).
+138 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+139 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+
+27
+
+837.0
+
+Assurance-chômage
+
 Art. 43
 
 Perte de travail à prendre en considération
@@ -1859,34 +1882,10 @@ elle soit annoncée par l’employeur conformément aux règles prescrites.141
 3 Pour chaque période de décompte, un délai d’attente de trois jours au maximum,
 
 fixé par le Conseil fédéral, est déduit de la durée de la perte de travail.142
-
-138
-139
-140
-141
-142
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-27
-
-837.0
-
-Assurance-chômage
-
 4 Est réputé période de décompte, un laps de temps d’un mois ou de quatre semaines
 
 consécutives.
-5 ...143
+5 …143
 
 Art. 43a144
 
@@ -1916,6 +1915,32 @@ Art. 44145
 Calcul de l’indemnité
 
 Le calcul de l’indemnité est régi par les dispositions de l’art. 34.
+
+140
+141
+142
+143
+144
+145
+
+28
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Abrogé par le ch. I de la LF du 5 oct. 1990 (RO 1991 2125; FF 1989 III 369).
+Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+
+837.0
+
+LACI
+
 Art. 44a146
 
 Durée de versement
@@ -1932,36 +1957,12 @@ Art. 45
 Avis de l’interruption de travail et examen du cas
 
 1 Le Conseil fédéral règle la procédure d’avis.147
-2 et 3 ...148
+2 et 3 …148
 4 Lorsque l’autorité cantonale doute que la perte de travail puisse être prise en consi-
 
 dération, elle examine le cas de façon appropriée. Si elle estime que la perte de travail ne peut être prise en considération ou si celle-ci a été annoncée trop tard, elle
 s’oppose par décision au versement de l’indemnité. Dans chaque cas, elle informe
 l’employeur et la caisse qu’il a désignée.
-143
-144
-145
-146
-147
-148
-
-28
-
-Abrogé par le ch. I de la LF du 5 oct. 1990 (RO 1991 2125; FF 1989 III 369).
-Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Abrogés par le ch. I de la LF du 5 oct. 1990 (RO 1991 2125; FF 1989 III 369).
-
-837.0
-
-LACI
-
 Art. 46
 
 Obligations de l’employeur
@@ -1997,6 +1998,21 @@ Remboursement de l’indemnité
 1 La caisse examine si les conditions dont dépend le versement de l’indemnité sont
 
 réunies (art. 42 et 43).
+
+146
+
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+147 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+148 Abrogés par le ch. I de la LF du 5 oct. 1990 (RO 1991 2125; FF 1989 III 369).
+
+29
+
+837.0
+
+Assurance-chômage
+
 2 Lorsque toutes les conditions sont remplies et que l’autorité cantonale n’a soulevé
 
 aucune objection, la caisse rembourse à l’employeur, en règle générale dans le délai
@@ -2021,18 +2037,6 @@ Art. 50
 Occupation provisoire
 
 L’art. 41 s’applique par analogie.
-149
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-150 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-
-29
-
-837.0
-
-Assurance-chômage
 
 Chapitre 5
 
@@ -2055,6 +2059,29 @@ créancier n’est prêt, à cause de l’endettement notoire de l’employeur, 
 l’avance des frais ou
 c.153 ils ont présenté une demande de saisie pour créance de salaire envers leur
 employeur.
+
+149
+150
+151
+152
+153
+
+30
+
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Anciennement let. b.
+
+837.0
+
+LACI
+
 2 N’ont pas droit à l’indemnité les personnes qui fixent les décisions que prend l’em-
 
 ployeur – ou peuvent les influencer considérablement – en qualité d’associé, de
@@ -2073,29 +2100,6 @@ l’art. 3, al. 2. Les allocations dues aux travailleurs font partie intégrante
 2 Les cotisations légales aux assurances sociales doivent être prélevées sur l’indem-
 
 nité. La caisse est tenue d’établir, avec les organes compétents, le décompte des cotisations prescrites et de prélever la part des cotisations, due par les travailleurs.
-
-151
-152
-153
-154
-155
-
-30
-
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Anciennement let. b.
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-837.0
-
-LACI
-
 Art. 53
 
 Exercice du droit à l’indemnité
@@ -2126,7 +2130,22 @@ valoir sa créance lorsqu’il s’agit de poursuivre l’employeur à l’étra
 3 Si l’assuré a déjà obtenu un acte de défaut de biens, il est tenu de le céder à la
 
 caisse.
+
+154
+
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+155 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+156 RS 281.1
+
+31
+
+837.0
+
 Art. 55
+
+Assurance-chômage
 
 Obligations de l’assuré
 
@@ -2147,22 +2166,6 @@ Obligation de renseigner
 
 L’employeur ainsi que l’office des poursuites ou des faillites sont tenus de fournir à
 la caisse tous les renseignements qui lui sont nécessaires pour apprécier si le travailleur a droit à l’indemnité en cas d’insolvabilité et en fixer le montant.
-
-156
-157
-158
-
-RS 281.1
-RS 830.1
-Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-31
-
-837.0
-
-Assurance-chômage
-
 Art. 57
 
 Financement
@@ -2188,6 +2191,32 @@ Principes
 1 L’assurance alloue des prestations financières au titre des mesures relatives au
 
 marché du travail en faveur des assurés et des personnes menacées de chômage.
+
+157
+158
+159
+160
+161
+162
+
+32
+
+RS 830.1
+Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+837.0
+
+LACI
+
 2 Les mesures relatives au marché du travail visent à favoriser l’intégration profes-
 
 sionnelle des assurés dont le placement est difficile pour des raisons inhérentes au
@@ -2225,24 +2254,6 @@ les conditions spécifiques liées à la mesure.
 4 Les autorités compétentes et les organes de l’assurance-invalidité collaborent aux
 
 fins d’assurer la réinsertion des chômeurs invalides.
-
-159
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-160 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-161 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-162 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-32
-
-837.0
-
-LACI
-
 Art. 59a163
 
 Evaluation des besoins et des expériences164
@@ -2259,6 +2270,30 @@ préparation et la mise en œuvre de nouvelles mesures;
 c.167 les expériences faites en Suisse et à l’étranger fassent l’objet d’évaluations
 sur la base desquelles des mesures concrètes seront recommandées aux autorités responsables de la mise en œuvre, l’accent devant être mis sur les mesures en faveur des jeunes et des femmes au chômage ainsi que des assurés au
 chômage depuis longtemps.
+
+163
+164
+165
+166
+167
+
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+33
+
+837.0
+
+Assurance-chômage
+
 Art. 59b168
 
 Prestations en cas de participation à des mesures relatives au marché
@@ -2273,13 +2308,6 @@ d’une activité indépendante en vertu de l’art. 71a.
 participent aux mesures d’emploi prévues à l’art. 64a, al. 1, let. a ou b, qui comportent une part de formation de 40 % au maximum. Si le degré d’occupation est inférieur à 100 %, l’indemnité journalière minimale est réduite proportionnellement.
 3 L’assurance accorde en outre:
 
-163
-164
-165
-166
-167
-168
-
 a.
 
 des allocations d’initiation au travail (art. 65);
@@ -2292,27 +2320,7 @@ c.
 
 des contributions aux frais de déplacement quotidien et aux frais de déplacement et de séjour hebdomadaires (art. 68).
 
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
-teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-
-33
-
-837.0
-
 Art. 59c169
-
-Assurance-chômage
 
 Compétence et procédure
 
@@ -2335,6 +2343,21 @@ demande de subvention doit être adressée directement à l’organe de compensa
 tence de statuer sur les demandes de subventionnement des mesures collectives de
 formation ou d’emploi jusqu’à un montant maximum qu’il fixe lui-même. A cet
 effet, il peut édicter des directives sur le contrôle de qualité des mesures de formation.
+
+168
+
+Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
+teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+169 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+
+34
+
+837.0
+
+LACI
+
 Art. 59d170
 
 Prestations destinées aux personnes qui ne remplissent
@@ -2357,20 +2380,6 @@ droit qu’elles aient ou non rempli les conditions relatives à la période de 
 3 Les coûts des mesures de formation et d’emploi visées aux al. 1 et 2 sont répartis
 
 entre l’assurance et les cantons à raison de respectivement 80 % et 20 %.
-
-169
-
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-170 Introduit par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Nouvelle teneur selon le ch. 6 de de l’annexe à la LF du 6 oct. 2006 (5e révision AI),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
-
-34
-
-837.0
-
-LACI
 
 Section 2
 
@@ -2401,6 +2410,23 @@ l’autorité compétente, assez tôt avant le début du cours, une demande dûm
 4 Si la participation à un cours l’exige, la personne concernée n’est pas tenue d’être
 
 apte au placement pendant la durée dudit cours.
+
+170
+
+Introduit par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Nouvelle teneur selon le ch. 6 de de l’annexe à la LF du 6 oct. 2006 (5e révision AI),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
+171 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+172 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+35
+
+837.0
+
+Assurance-chômage
+
 5 Les mesures de formation au sens de la présente loi sont choisies et mises en place
 
 autant que possible selon les principes de la loi fédérale du 13 décembre 2002 sur la
@@ -2424,22 +2450,6 @@ sont organisées conformément aux buts visés et animées par des spécialistes
 b.
 
 sont ouvertes à toutes les personnes ayant l’âge et la formation requis.
-
-171
-
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-172 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-173 RS 412.10
-174 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-35
-
-837.0
-
-Assurance-chômage
 
 Art. 62175
 
@@ -2465,6 +2475,25 @@ semestres de motivation
 1 Sont réputés mesures d’emploi notamment les emplois temporaires qui entrent
 
 dans le cadre de:
+
+173
+174
+
+RS 412.10
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+175 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+176 Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+177 Introduite par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+
+36
+
+LACI
+
+837.0
+
 a.
 
 programmes organisés par des institutions publiques ou privées à but non
@@ -2492,25 +2521,10 @@ Art. 64b
 
 Etendue des prestations
 
-1 L’assurance
+1 L’assurance rembourse aux organisateurs les frais attestés indispensables à l’orga-
 
-rembourse aux organisateurs les frais attestés indispensables à
-l’organisation de la mesure d’emploi. Elle peut moduler ce remboursement en fonction des résultats. Le Conseil fédéral règle les modalités.
-
-175
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-176 Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-177 Introduite par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-
-36
-
-837.0
-
-LACI
-
+nisation de la mesure d’emploi. Elle peut moduler ce remboursement en fonction des
+résultats. Le Conseil fédéral règle les modalités.
 2 Le Conseil fédéral peut édicter des prescriptions minimales relatives à la participa-
 
 tion financière de l’employeur aux emplois temporaires lorsque ceux-ci prennent la
@@ -2528,7 +2542,7 @@ Les assurés dont le placement est difficile et qui, accomplissant une initiatio
 d’allocations d’initiation au travail lorsque:180
 a.
 
-... 181
+…181
 
 b.
 
@@ -2540,6 +2554,22 @@ c.
 qu’au terme de cette période, l’assuré peut escompter un engagement aux
 conditions usuelles dans la branche et la région, compte tenu, le cas échéant,
 d’une capacité de travail durablement restreinte.
+
+178
+
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+179 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+180 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+181 Abrogée par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+
+37
+
+837.0
+
+Assurance-chômage
 
 Art. 65a182
 Art. 66
@@ -2558,37 +2588,6 @@ Conseil fédéral règle les détails.184
 
 après chaque tiers de la durée de la mise au courant prévue, mais au plus tôt après
 deux mois.185
-178
-179
-180
-181
-182
-183
-184
-185
-
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-Abrogée par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
-le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-
-37
-
-837.0
-
-Assurance-chômage
-
 4 Les allocations sont versées par l’intermédiaire de l’employeur, en complément du
 
 salaire convenu. L’employeur doit payer les cotisations usuelles aux assurances
@@ -2601,7 +2600,7 @@ Allocations de formation188
 
 a.
 
-...189
+…189
 
 b.
 
@@ -2617,6 +2616,40 @@ l’al. 1 concernant la durée de formation et la limite d’âge.190
 3 Ne peuvent bénéficier des allocations de formation les assurés qui possèdent un
 
 diplôme d’une haute école ou d’une haute école spécialisée ou qui ont suivi une formation de trois ans au moins, sans diplôme, à l’un de ces établissements.
+182
+183
+184
+185
+186
+187
+188
+189
+190
+
+38
+
+Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
+le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
+(RO 1991 2125 2131; FF 1989 III 369).
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Abrogée par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+837.0
+
+LACI
+
 4 L’allocation n’est octroyée que si l’assuré a conclu avec l’employeur un contrat de
 
 formation qui prévoit un programme sanctionné par un certificat.191
@@ -2629,41 +2662,6 @@ Montant et durée des allocations de formation
 
 prenti correspondant et qui tient compte de façon appropriée de son expérience professionnelle. Il paie les cotisations sociales afférentes au salaire et déduit de la
 somme versée au travailleur la part à la charge de ce dernier.194
-
-186
-187
-188
-189
-190
-191
-192
-193
-194
-
-38
-
-Introduit par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 2125 2131; FF 1989 III 369).
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Abrogée par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
-le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Phrase introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-
-837.0
-
-LACI
-
 2 Les allocations de formation correspondent à la différence entre le salaire effectif
 et un montant maximum fixé par le Conseil fédéral.
 3 La caisse verse les allocations de formation directement au travailleur, paie les
@@ -2675,7 +2673,7 @@ la charge de ce dernier.195
 laquelle l’allocation a été octroyée.196
 Art. 67197
 
-...198
+…198
 Art. 68199
 
 Contribution aux frais de déplacement quotidien et aux frais de
@@ -2684,6 +2682,40 @@ déplacement et de séjour hebdomadaires. Droit à la contribution
 1 L’assurance verse à l’assuré une contribution aux frais de déplacement quotidien
 
 ou aux frais de déplacement et de séjour hebdomadaires aux conditions suivantes:
+
+191
+192
+193
+194
+195
+196
+197
+198
+199
+
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
+le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+Phrase introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+39
+
+837.0
+
+Assurance-chômage
+
 a.
 
 aucun travail convenable n’a pu lui être attribué dans la région de son domicile;
@@ -2706,29 +2738,7 @@ Contribution aux frais de déplacement quotidien
 La contribution aux frais de déplacement quotidien couvre les frais de déplacement
 attestés que les assurés doivent supporter pour se rendre quotidiennement au lieu de
 leur nouvel emploi et revenir à leur domicile.
-
-195
-196
-197
-198
-199
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-39
-
-837.0
-
 Art. 70
-
-Assurance-chômage
 
 Contribution aux frais de déplacement et de séjour hebdomadaires
 
@@ -2738,7 +2748,7 @@ pour le logement pris à l’extérieur et pour les frais supplémentaires de su
 ainsi que le remboursement des frais de voyage indispensables et attestés qui résultent de l’aller et retour hebdomadaire entre le lieu de travail et celui de domicile.
 Art. 71200
 
-...201
+…201
 Art. 71a202
 
 Soutien aux assurés qui entreprennent une activité indépendante203
@@ -2752,10 +2762,29 @@ d’élaboration du projet.204
 peut assumer, pour cette catégorie d’assurés, 20 % des risques de perte
 concernant les cautionnements accordés dans les limites de la loi fédérale du
 6 octobre 2006 sur les aides financières aux organisations de cautionnement en
+
+200
+201
+
+Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
+le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+202 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+203 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+204 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+40
+
+837.0
+
+LACI
+
 faveur des petites et moyennes entreprises205. Le montant versé par le fonds de
 compensation en cas de perte est imputé sur le droit de l’assuré aux indemnités
 journalières.206
-
 Art. 71b207
 
 Droit aux prestations
@@ -2763,47 +2792,9 @@ Droit aux prestations
 1 L’assuré peut prétendre à un soutien en vertu de l’art. 71a, al. 1:208
 
 a.209 s’il est au chômage sans faute de sa part;
-200
-201
-202
-203
-204
-205
-206
-
-207
-208
-209
-
-40
-
-Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
-le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-RS 951.25
-Nouvelle teneur selon l’art. 13 al. 2 ch. 2 de la LF du 6 oct. 2006 sur les aides financières
-aux organisations de cautionnement en faveur des petites et moyennes entreprises,
-en vigueur depuis le 15 juillet 2007 (RS 951.25).
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-837.0
-
-LACI
-
 b.
 
-...210
+…210
 
 c.
 
@@ -2826,7 +2817,47 @@ l’art. 71a, al. 2.212
 l’art. 17 et n’est pas tenu d’être apte au placement.213
 
 Art. 71c214
+
+205
+206
+
+207
+208
+209
+210
+211
+212
+
+213
+214
+
+RS 951.25
+Nouvelle teneur selon l’art. 13 al. 2 ch. 2 de la LF du 6 oct. 2006 sur les aides financières
+aux organisations de cautionnement en faveur des petites et moyennes entreprises,
+en vigueur depuis le 15 juillet 2007 (RS 951.25).
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Abrogée par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+RS 951.25
+Nouvelle teneur selon l’art. 13 al. 2 ch. 2 de la LF du 6 oct. 2006 sur les aides financières
+aux organisations de cautionnement en faveur des petites et moyennes entreprises,
+en vigueur depuis le 15 juillet 2007 (RS 951.25).
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
+le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+
+41
+
+837.0
+
 Art. 71d215
+
+Assurance-chômage
 
 Issue de la phase d’élaboration du projet
 
@@ -2842,41 +2873,7 @@ rieur d’éventuelles indemnités journalières est étendu à quatre ans. L’
 toucher au total plus que le nombre maximum d’indemnités journalières fixé à
 l’art. 27.
 
-210
-211
-212
-
-213
-214
-215
-
-216
-217
-
-Abrogée par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-RS 951.25
-Nouvelle teneur selon l’art. 13 al. 2 ch. 2 de la LF du 6 oct. 2006 sur les aides financières
-aux organisations de cautionnement en faveur des petites et moyennes entreprises,
-en vigueur depuis le 15 juillet 2007 (RS 951.25).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogé par
-le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
-teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-RS 951.25
-Nouvelle teneur selon l’art. 13 al. 2 ch. 2 de la LF du 6 oct. 2006 sur les aides financières
-aux organisations de cautionnement en faveur des petites et moyennes entreprises,
-en vigueur depuis le 15 juillet 2007 (RS 951.25).
-
-41
-
-837.0
-
-Assurance-chômage
-
-...218
+…218
 Art. 72219
 Art. 72a à 72c220
 
@@ -2897,6 +2894,40 @@ de l’emploi.
 
 de ces subventions représente de 20 à 50 % des frais pouvant être pris en compte. Le
 Conseil fédéral détermine les frais à prendre en compte.222
+
+215
+
+216
+217
+
+218
+219
+220
+221
+222
+
+42
+
+Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
+teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+RS 951.25
+Nouvelle teneur selon l’art. 13 al. 2 ch. 2 de la LF du 6 oct. 2006 sur les aides financières
+aux organisations de cautionnement en faveur des petites et moyennes entreprises,
+en vigueur depuis le 15 juillet 2007 (RS 951.25).
+Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Introduits par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogés
+par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+837.0
+
+LACI
+
 3 L’organe de compensation peut délivrer lui-même des mandats de recherche avec
 
 l’accord de la commission de surveillance. En pareil cas, il prend les frais entièrement à sa charge, à moins que la participation d’autres organes n’ait été prévue.223
@@ -2906,34 +2937,6 @@ Evaluation
 
 L’organe de compensation veille, après consultation de la commission de surveillance, à ce que l’efficacité des mesures relevant de l’assurance-chômage soit contrôlée. Les résultats principaux de ces évaluations sont communiqués au Conseil fédéral
 et publiés.
-
-218
-219
-220
-221
-222
-223
-224
-
-42
-
-Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduits par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogés
-par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-
-837.0
-
-LACI
-
 Art. 74 et 75225
 Art. 75a226
 
@@ -2970,6 +2973,28 @@ Introduction de nouvelles mesures relatives au marché du travail
 Le Conseil fédéral peut introduire, pour une durée maximale de quatre ans, les nouvelles mesures relatives au marché du travail qui se sont révélées concluantes lors
 des essais-pilotes visés à l’art. 75a.
 
+223
+224
+225
+226
+227
+
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+
+43
+
+837.0
+
+Assurance-chômage
+
 Titre 4
 Chapitre 1
 
@@ -2988,23 +3013,6 @@ b.
 
 l’organe de compensation de l’assurance-chômage, y compris le fonds de
 compensation (art. 83 et 84);
-
-225
-226
-
-Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-227 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-228 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-43
-
-837.0
-
-Assurance-chômage
 
 c.
 
@@ -3052,7 +3060,22 @@ Cette caisse est en outre à la disposition des entreprises sises dans le canton
 verser à l’intention de tous les travailleurs touchés, quel que soit leur lieu de domicile, les indemnités en cas de réduction d’horaire de travail et les indemnités en cas
 d’intempéries. Elle est seule compétente pour verser les indemnités en cas d’insolvabilité (art. 53, al. 1).
 2 Le canton est le fondateur de la caisse.
-3 ...230
+3 …230
+
+228
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+229 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+230 Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+
+44
+
+837.0
+
+LACI
+
 4 Plusieurs cantons peuvent, avec l’assentiment de l’Office fédéral de l’industrie, des
 
 arts et métiers et du travail231 (OFIAMT), gérer une caisse publique commune à
@@ -3065,24 +3088,6 @@ Caisses de chômage privées
 
 ou cantonale peuvent instituer séparément ou en commun des caisses de chômage
 privées. Celles-ci doivent être agréées par l’organe de compensation. Une caisse est
-
-229
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-230 Abrogé par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-231 Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
-l’organisation du Département fédéral de l’économie – RS 172.216.1)
-(voir RO 2000 187 art. 8).
-232 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-44
-
-837.0
-
-LACI
-
 agréée lorsque son fondateur offre toute garantie d’une gestion correcte et rationnelle.
 2 Les caisses de chômage privées peuvent restreindre leur champ d’activité à une
 
@@ -3112,6 +3117,34 @@ Annulation de l’agrément
 
 compensation.236 Sous réserve de circonstances spéciales, la renonciation prend effet
 à la fin de l’année civile, mais au plus tôt à l’expiration d’un délai de six mois.
+
+231
+
+232
+233
+234
+235
+236
+
+Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
+l’organisation du Département fédéral de l’économie – RS 172.216.1)
+(voir RO 2000 187 art. 8).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+RS 281.1
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+45
+
+837.0
+
+Assurance-chômage
+
 2 L’organe de compensation peut retirer l’agrément aux caisses privées lorsque:237
 
 a.
@@ -3132,29 +3165,7 @@ de responsabilité.
 
 3 La fin de l’agrément entraîne la dissolution de la caisse et sa liquidation.
 
-233
-234
-235
-236
-237
-
-Nouvelle teneur de la phrase selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-RS 281.1
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-45
-
-837.0
-
 Art. 81
-
-Assurance-chômage
 
 Tâches des caisses
 
@@ -3200,24 +3211,17 @@ Responsabilité des fondateurs envers la Confédération240
 
 intentionnellement ou par négligence dans l’exécution de ses tâches.241
 2 Lorsqu’une caisse a plusieurs fondateurs, ceux-ci sont responsables solidairement.
-3 L’organe de compensation fixe, par décision, les dommages-intérêts qui sont dus.
 
-Il peut renoncer à faire valoir ses droits en cas de faute légère.242
-4 Les paiements effectués par le fondateur sont bonifiés au fonds de compensation.
-5 Le fonds de compensation indemnise équitablement le fondateur pour le risque de
-
-responsabilité. Il peut conclure pour lui une assurance-risque. Le Conseil fédéral fixe
-chaque année les taux de l’indemnité pour risque de responsabilité.243
-
+237
 238
 239
 240
 241
-242
-243
 
 46
 
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
@@ -3226,16 +3230,19 @@ Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vig
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
-Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 3093; FF 2000 1588). Nouvelle
-teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
 
 837.0
 
 LACI
 
+3 L’organe de compensation fixe, par décision, les dommages-intérêts qui sont dus.
+
+Il peut renoncer à faire valoir ses droits en cas de faute légère.242
+4 Les paiements effectués par le fondateur sont bonifiés au fonds de compensation.
+5 Le fonds de compensation indemnise équitablement le fondateur pour le risque de
+
+responsabilité. Il peut conclure pour lui une assurance-risque. Le Conseil fédéral fixe
+chaque année les taux de l’indemnité pour risque de responsabilité.243
 6 La responsabilité s’éteint lorsque l’organe de compensation ne rend aucune déci-
 
 sion dans le délai d’un an à compter de la date à laquelle il a eu connaissance du
@@ -3274,24 +3281,20 @@ c.247 contrôle périodiquement la gestion des caisses et des autorités cantona
 peut confier le contrôle des caisses, en tout ou partie, aux cantons ou à des
 tiers;
 cbis.248 contrôle l’exécution des tâches confiées aux caisses et aux autorités cantonales;
-d.
-
-révise les paiements des caisses ou confie cette tâche, en tout ou partie, aux
-cantons ou à un autre organe;
-
-e.249 donne des instructions aux fondateurs des caisses et aux autorités cantonales;
-f.250 statue sur les demandes en réparation de la Confédération dirigées contre le
-fondateur, le canton, l’employeur ou la caisse de compensation AVS (art. 82,
-85d, 88 et 89a);
+242
+243
 
 244
 245
 246
 247
 248
-249
-250
 
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
+Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 3093; FF 2000 1588). Nouvelle
+teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
 Introduit par le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
@@ -3301,10 +3304,6 @@ Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
 Introduite par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3093 3096; FF 2000 1588).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
-Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 
 47
 
@@ -3312,6 +3311,15 @@ du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1)
 
 Assurance-chômage
 
+d.
+
+révise les paiements des caisses ou confie cette tâche, en tout ou partie, aux
+cantons ou à un autre organe;
+
+e.249 donne des instructions aux fondateurs des caisses et aux autorités cantonales;
+f.250 statue sur les demandes en réparation de la Confédération dirigées contre le
+fondateur, le canton, l’employeur ou la caisse de compensation AVS (art. 82,
+85d, 88 et 89a);
 g.
 
 attribue aux caisses les ressources nécessaires tirées du fonds de compensation en vertu des prescriptions de la présente loi et de l’ordonnance;
@@ -3337,12 +3345,9 @@ nbis.255 assure avec les cantons la coordination au sein du réseau EURES (Europ
 du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la
 Communauté européenne et ses Etats membres sur la libre circulation des
 personnes (accord sur la libre circulation des personnes)256 dans la version
-du protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE257.
-o.258 gère le centre informatique des caisses;
-p.259 coordonne l’exécution des mesures relatives au marché du travail et peut en
-préparer la conception;
 
+249
+250
 251
 252
 253
@@ -3350,12 +3355,13 @@ préparer la conception;
 255
 
 256
-257
-258
-259
 
 48
 
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
+Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
 1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
@@ -3372,16 +3378,16 @@ d’accompagnement concernant la libre circulation des personnes, en vigueur dep
 1er avril 2006
 (RO 2006 979 994; FF 2004 5523 6187).
 RS 0.142.112.681
-RO 2006 995
-Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
-Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 273 294; FF 1994 I 340).
 
 837.0
 
 LACI
 
+du protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre
+circulation des personnes aux nouveaux Etats membres de la CE257.
+o.258 gère le centre informatique des caisses;
+p.259 coordonne l’exécution des mesures relatives au marché du travail et peut en
+préparer la conception;
 q.260 prend des mesures pour appliquer l’art. 59a;
 r.261 tranche, en dérogation à l’art. 35 LPGA262, les litiges en matière de compétence territoriale des autorités cantonales;
 s.263 statue sur les cas visés à l’art. 31, al. 1bis, que lui soumettent les autorités
@@ -3405,17 +3411,9 @@ marché de l’emploi (art. 73);
 e.266 les rapports exigés à l’art. 59c, al. 3;
 f.267 le budget et les comptes du centre informatique.
 3 L’organe de compensation est administré par l’OFIAMT268.
-
-Art. 83a269
-
-Révisions et contrôles auprès des employeurs
-
-1 Lorsque l’organe de compensation constate que les prescriptions légales ne sont
-
-pas appliquées ou ne le sont pas correctement, il donne à la caisse ou à l’autorité
-compétente les instructions nécessaires.
-2 Les décisions prises en application des art. 82, al. 3, et 85g, al. 2, sont réservées.
-
+257
+258
+259
 260
 261
 262
@@ -3426,8 +3424,11 @@ compétente les instructions nécessaires.
 267
 268
 
-269
-
+RO 2006 995
+Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
+Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1996 273 294; FF 1994 I 340).
 Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 273 294; FF 1994 I 340).
 Introduite par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
@@ -3446,8 +3447,6 @@ Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv.
 Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
 l’organisation du Département fédéral de l’économie – RS 172.216.1)
 (voir RO 2000 187 art. 8).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
 
 49
 
@@ -3455,6 +3454,15 @@ Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juille
 
 Assurance-chômage
 
+Art. 83a269
+
+Révisions et contrôles auprès des employeurs
+
+1 Lorsque l’organe de compensation constate que les prescriptions légales ne sont
+
+pas appliquées ou ne le sont pas correctement, il donne à la caisse ou à l’autorité
+compétente les instructions nécessaires.
+2 Les décisions prises en application des art. 82, al. 3, et 85g, al. 2, sont réservées.
 3 En matière de contrôles auprès des employeurs, l’organe de compensation prend
 
 les dispositions nécessaires par voie de décision. La caisse est chargée de l’encaissement.
@@ -3485,6 +3493,9 @@ a.271 conseillent les chômeurs et s’efforcent de les placer, le cas échéant
 collaboration des institutions paritaires de placement, des institutions de placement gérées par les organisations fondatrices ou des services de placement
 privés; elles veillent à ce que les possibilités de réinsertion de chaque assuré
 soient clarifiées avec soin durant le premier mois de chômage contrôlé;
+
+269
+
 b.
 
 établissent le droit aux prestations dans la mesure où cette tâche leur
@@ -3500,11 +3511,21 @@ d.
 
 vérifient l’aptitude des chômeurs à être placés;
 
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+270 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+271 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+
+50
+
+837.0
+
+LACI
+
 e.272 statuent sur les cas qui leur sont soumis par les caisses en vertu des art. 81,
 al. 2, et 95, al. 3;
-
-270
-
 f.
 
 exécutent les prescriptions de contrôle édictées par le Conseil fédéral;
@@ -3513,19 +3534,6 @@ g.
 
 suspendent l’exercice du droit à l’indemnité dans les cas prévus à l’art. 30,
 al. 2 et 4, et restreignent le droit à l’indemnité en cas de réduction de l’horaire de travail ou à l’indemnité en cas d’intempéries (art. 41, al. 5 et 50);
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-271 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-272 Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-
-50
-
-837.0
-
-LACI
 
 h.273 se prononcent sur les demandes de subvention concernant les mesures relatives au marché travail (art. 59c, al. 3) et veillent à ce que l’offre en la matière
 soit suffisante et en adéquation avec les besoins;
@@ -3536,7 +3544,7 @@ commission de surveillance, sur leurs décisions en matière de mesures relative
 k.276 présentent périodiquement à l’organe de compensation, conformément aux
 directives de celui-ci et à l’intention de la commission de surveillance, le
 compte des frais d’administration de l’autorité cantonale, des offices régionaux de placement et du service de logistique des mesures relatives au marché du travail.
-2 ...277
+2 …277
 
 Art. 85a278
 Art. 85b279
@@ -3547,14 +3555,8 @@ Offices régionaux de placement
 
 tâches relevant de l’autorité cantonale. Ils peuvent leur confier la procédure
 d’inscription en vue du placement prévue à l’art. 17, al. 2.280
-2 Les offices régionaux de placement peuvent remplir leurs tâches avec l’aide d’organismes privés.
-3 Les cantons annoncent à l’organe de compensation les tâches et compétences attri-
 
-buées à l’office régional de placement.
-4 Le Conseil fédéral fixe les exigences professionnelles auxquelles doit répondre la
-
-personne responsable du service public de l’emploi.281
-
+272
 273
 274
 275
@@ -3564,8 +3566,9 @@ personne responsable du service public de l’emploi.281
 
 279
 280
-281
 
+Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
@@ -3582,16 +3585,21 @@ Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 
 (RO 1996 273 294; FF 1994 I 340).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
 
 51
 
 837.0
 
-Art. 85c282
-
 Assurance-chômage
+
+2 Les offices régionaux de placement peuvent remplir leurs tâches avec l’aide d’organismes privés.
+3 Les cantons annoncent à l’organe de compensation les tâches et compétences attri-
+
+buées à l’office régional de placement.
+4 Le Conseil fédéral fixe les exigences professionnelles auxquelles doit répondre la
+
+personne responsable du service public de l’emploi.281
+Art. 85c282
 
 Services de logistique des mesures relatives au marché du travail
 
@@ -3619,6 +3627,24 @@ sions tripartites des tâches prévues à l’art. 85.
 5 Les représentants des partenaires sociaux dans les commissions tripartites incitent
 
 leur organisation à favoriser la mise en place d’une offre suffisante de mesures relatives au marché du travail.
+
+281
+
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+282 Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
+teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+283 Introduit par le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+52
+
+837.0
+
+LACI
+
 Art. 85e284
 
 Encouragement de la collaboration intercantonale
@@ -3632,25 +3658,6 @@ travail.
 
 tions en matière de gestion et de finances propres à encourager la collaboration
 intercantonale.
-
-282
-
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
-teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-283 Introduit par le ch. I de l’O de l’Ass.féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-284 Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales (RS 830.1). Nouvelle teneur selon le ch. I de la LF du
-22 mars 2002, en vigueur depuis le 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-52
-
-837.0
-
-LACI
-
 Art. 85f285
 
 Encouragement de la collaboration interinstitutionnelle
@@ -3709,6 +3716,23 @@ l’organe concerné accorde la réciprocité aux organes d’exécution de l’
 
 invalidité sont mutuellement libérés de l’obligation de garder le secret (art. 33
 LPGA) dans la mesure où:
+
+284
+
+Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales (RS 830.1). Nouvelle teneur selon le ch. I de la LF du
+22 mars 2002, en vigueur depuis le 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+285 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+286 RS 830.1
+287 RS 823.11
+
+53
+
+837.0
+
+Assurance-chômage
+
 a.
 
 aucun intérêt privé prépondérant ne s’y oppose;
@@ -3726,20 +3750,6 @@ frais à sa charge:
 de données au sens de l’al. 3 peut se faire sans l’assentiment de
 l’intéressé et selon les cas, par oral, en dérogation à l’art. 32 LPGA. Il y a lieu
 d’informer l’intéressé subséquemment de l’échange de données et de son contenu.
-
-285
-
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-286 RS 830.1
-287 RS 823.11
-
-53
-
-837.0
-
-Assurance-chômage
-
 Art. 85g288
 
 Responsabilité des cantons à l’égard de la Confédération
@@ -3773,31 +3783,8 @@ LPGA290 à l’autorité cantonale compétente, qui statue par voie de décision
 
 dans le délai d’un an après avoir eu connaissance du dommage, mais au plus tard dix
 ans après l’acte dommageable.
-Art. 86
-
-Caisses de compensation de l’AVS
-
-Les caisses de compensation de l’AVS perçoivent les cotisations et en transfèrent le
-montant à la centrale de compensation de l’AVS.
-Art. 87
-
-Centrale de compensation de l’AVS
-
-1 La centrale de compensation de l’AVS:
 
 288
-
-a.
-
-contrôle les décomptes des caisses de compensation de l’AVS;
-
-b.
-
-transfère les cotisations encaissées au fonds de compensation de l’assurancechômage;
-
-c.
-
-établit un compte annuel à l’intention de l’organe de compensation de l’assurance-chômage.
 
 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
 (RO 2003 1728 1755; FF 2001 2123).
@@ -3810,6 +3797,30 @@ Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juille
 837.0
 
 LACI
+
+Art. 86
+
+Caisses de compensation de l’AVS
+
+Les caisses de compensation de l’AVS perçoivent les cotisations et en transfèrent le
+montant à la centrale de compensation de l’AVS.
+Art. 87
+
+Centrale de compensation de l’AVS
+
+1 La centrale de compensation de l’AVS:
+
+a.
+
+contrôle les décomptes des caisses de compensation de l’AVS;
+
+b.
+
+transfère les cotisations encaissées au fonds de compensation de l’assurancechômage;
+
+c.
+
+établit un compte annuel à l’intention de l’organe de compensation de l’assurance-chômage.
 
 2 Le Conseil fédéral règle la collaboration entre la centrale de compensation de
 
@@ -3846,23 +3857,11 @@ du contrôle des employeurs, ces frais sont à la charge de ceux-ci.293
 
 de travail ou l’indemnité en cas d’intempéries, l’organe de compensation peut décider, en dérogation à l’art. 25, al. 1, LPGA294, de lui faire payer un montant pouvant
 aller jusqu’au double des prestations perçues. La caisse est chargée de l’encaissement.295
-3 Le droit à réparation se prescrit deux ans après que l’organe de compensation a eu
-
-connaissance du dommage, dans tous les cas cinq ans après la survenance du dommage. Ces délais peuvent être suspendus. L’employeur peut renoncer à l’exception
-de la prescription.296
-4 Lorsque la demande en réparation se fonde sur un acte punissable pour lequel le
-
-droit pénal prévoit un délai de prescription plus long, ce délai est applicable.297
-5 La responsabilité prévue à l’art. 78 LPGA est exclue.298
-
 291
 292
 293
 294
 295
-296
-297
-298
 
 Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
@@ -3873,20 +3872,23 @@ Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juille
 RS 830.1
 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
 (RO 2003 1728 1755; FF 2001 2123).
-Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 
 55
 
 837.0
 
-Art. 89
-
 Assurance-chômage
+
+3 Le droit à réparation se prescrit deux ans après que l’organe de compensation a eu
+
+connaissance du dommage, dans tous les cas cinq ans après la survenance du dommage. Ces délais peuvent être suspendus. L’employeur peut renoncer à l’exception
+de la prescription.296
+4 Lorsque la demande en réparation se fonde sur un acte punissable pour lequel le
+
+droit pénal prévoit un délai de prescription plus long, ce délai est applicable.297
+5 La responsabilité prévue à l’art. 78 LPGA est exclue.298
+
+Art. 89
 
 Commission de surveillance
 
@@ -3914,6 +3916,38 @@ des frais d’administration des cantons et des caisses, ainsi que de
 l’organe de compensation (art. 92), elle est compétente pour l’approbation du budget
 et des comptes.303
 
+296
+297
+298
+299
+300
+301
+302
+303
+
+56
+
+Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
+
+837.0
+
+LACI
+
 6 La commission comprend sept représentants des employeurs, sept des travailleurs
 
 ainsi que sept de la Confédération, des cantons et des milieux scientifiques.
@@ -3929,35 +3963,6 @@ de compensation
 demandes en réparation des assurés ou des tiers dirigés conformément à
 l’art. 78 LPGA305 contre l’organe de compensation, le fonds de compensation, les
 caisses de compensation de l’AVS, la centrale de compensation de l’AVS ou la
-
-299
-300
-301
-302
-303
-304
-305
-
-56
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 273 294; FF 1994 I 340).
-Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
-Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-RS 830.1
-
-837.0
-
-LACI
-
 commission de surveillance sont présentées à l’organe compétent, qui statue par
 décision.
 2 L’art. 70 LAVS306 s’applique par analogie à la responsabilité des caisses de com-
@@ -3993,41 +3998,37 @@ Participation de la Confédération
 
 La participation visée à l’art. 90, let. b, s’élève à 0,15 % de la somme des salaires
 soumis à cotisations.309
-Art. 90b310
 
-Equilibre annuel des comptes
-
-Si les moyens prévus à l’art. 90 ne suffisent pas pour couvrir les dépenses de
-l’assurance, la Confédération accorde des prêts de trésorerie aux conditions du marché conformément à l’art. 36 de la loi du 6 octobre 1989 sur les finances de la Confédération311.
-
+304
+305
 306
 307
 308
 309
-310
-311
 
+Introduit par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+RS 830.1
 RS 831.10
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
 (RO 2003 1728 1755; FF 2001 2123).
 Voir toutefois l’art. 120a ci-après.
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice ch.
-11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
-2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la
-loi du 7 oct. 2005 (RS 611.0).
 
 57
 
 837.0
 
-Art. 90c312
+Art. 90b310
 
 Assurance-chômage
+
+Equilibre annuel des comptes
+
+Si les moyens prévus à l’art. 90 ne suffisent pas pour couvrir les dépenses de
+l’assurance, la Confédération accorde des prêts de trésorerie aux conditions du marché conformément à l’art. 36 de la loi du 6 octobre 1989 sur les finances de la Confédération311.
+Art. 90c312
 
 Risque conjoncturel
 
@@ -4059,6 +4060,26 @@ d’un fonds de roulement, prélevé sur le fonds de compensation et adapté aux
 de la caisse. Celle-ci gère son fonds de roulement à titre fiduciaire.
 2 Au besoin, les caisses peuvent demander des avances à l’organe de compensation.
 
+310
+
+Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+311 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
+ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
+2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la
+loi du 7 oct. 2005 (RS 611.0).
+312 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+313 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 al. 1 LREC –
+[RO 1974 1051]).
+
+58
+
+837.0
+
+LACI
+
 Art. 92
 
 Frais d’administration
@@ -4072,22 +4093,6 @@ surance-chômage sont couverts par le fonds de compensation de celle-ci.
 3 Les frais d’administration causés à l’organe de compensation par la mise en œuvre
 
 de l’assurance-chômage sont à la charge du fonds de compensation.314
-
-312
-
-Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-313 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 al. 1 LREC –
-[RO 1974 1051]).
-314 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
-
-58
-
-LACI
-
-837.0
-
 4 Les autres frais d’administration de l’organe de compensation, tels que les dépen-
 
 ses pour travaux de gestion et d’état-major sont couverts par les recettes générales de
@@ -4112,22 +4117,15 @@ proposition de la commission de surveillance, le Conseil fédéral fixe les frai
 prendre en compte. Il prend en compte, de façon équitable, les frais fixes permettant
 de faire face aux fluctuations du marché du travail, le risque de responsabilité
 (art. 85g) et les frais additionnels temporaires générés par la collaboration intercantonale (art. 85e) et interinstitutionnelle (art. 85f). Les frais à prendre en compte sont
-remboursés en fonction des résultats des prestations fournies. Le DFE peut conclure
-des accords de prestations avec les cantons.319
-7bis Les cantons participent aux coûts du service de l’emploi et des mesures relatives
-au marché du travail à raison de 0,05 % de la somme des salaires soumis à cotisation. Le Conseil fédéral fixe la part à la charge de chaque canton au moyen d’une clé
-de répartition en tenant compte du nombre annuel de jours de chômage contrôlé.320
-
+314
 315
 316
 317
 
 318
 
-319
-
-320
-
+Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 3093 3096; FF 2000 1588).
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
@@ -4141,12 +4139,6 @@ la CE et ses Etats membres, d’autre part, sur la libre circulation des personn
 nouveaux Etats membres de la CE et portant approbation de la révision des mesures
 d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
-Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
-teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
-(RO 2003 1728 1755; FF 2001 2123).
-Nouvelle teneur de la phrase selon le ch. II 28 de la LF du 6 oct. 2006 sur la réforme de la
-péréquation financière et de la répartition des tâches entre la Confédération et les cantons
-(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 59
 
@@ -4154,6 +4146,11 @@ péréquation financière et de la répartition des tâches entre la Confédéra
 
 Assurance-chômage
 
+remboursés en fonction des résultats des prestations fournies. Le DFE peut conclure
+des accords de prestations avec les cantons.319
+7bis Les cantons participent aux coûts du service de l’emploi et des mesures relatives
+au marché du travail à raison de 0,05 % de la somme des salaires soumis à cotisation. Le Conseil fédéral fixe la part à la charge de chaque canton au moyen d’une clé
+de répartition en tenant compte du nombre annuel de jours de chômage contrôlé.320
 Le montant dû par un canton au titre de sa participation est déduit du montant qui lui
 est remboursé en vertu de l’al. 7.321
 8 Les frais d’administration du centre informatique sont à la charge du fonds de com-
@@ -4187,12 +4184,9 @@ Compensation
 pensées les unes par les autres ainsi que par des restitutions et des rentes ou indemnités journalières dues au titre de l’AVS, de l’assurance-invalidité, de la prévoyance
 professionnelle, du régime des allocations pour perte de gain en faveur de personnes
 astreintes au service militaire, au service civil ou à la protection civile, de
-l’assurance-militaire, de l’assurance-accidents obligatoire, de l’assurance-maladie,
-ainsi que des prestations complémentaires de l’AVS/AI et des allocations familiales
-légales.
-2 Si une caisse a annoncé la compensation à une autre assurance sociale, cette der-
+319
 
-nière ne peut plus se libérer en versant la prestation à l’assuré. Cette règle vaut également dans le cas inverse.
+320
 
 321
 322
@@ -4202,6 +4196,12 @@ nière ne peut plus se libérer en versant la prestation à l’assuré. Cette r
 
 60
 
+Introduit par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Nouvelle
+teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
+(RO 2003 1728 1755; FF 2001 2123).
+Nouvelle teneur de la phrase selon le ch. II 28 de la LF du 6 oct. 2006 sur la réforme de la
+péréquation financière et de la répartition des tâches entre la Confédération et les cantons
+(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
 (RO 2003 1728 1755; FF 2001 2123).
 Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
@@ -4216,6 +4216,12 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 
 LACI
 
+l’assurance-militaire, de l’assurance-accidents obligatoire, de l’assurance-maladie,
+ainsi que des prestations complémentaires de l’AVS/AI et des allocations familiales
+légales.
+2 Si une caisse a annoncé la compensation à une autre assurance sociale, cette der-
+
+nière ne peut plus se libérer en versant la prestation à l’assuré. Cette règle vaut également dans le cas inverse.
 Art. 95326
 
 Restitution de prestations
@@ -4248,7 +4254,6 @@ Utilisation du numéro d’assuré AVS
 
 Les organes chargés d’appliquer la présente loi sont habilités à utiliser systématiquement le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales,
 conformément aux dispositions de la LAVS331.
-
 326
 327
 328
@@ -4439,6 +4444,8 @@ b.
 aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32,
 al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
 
+bbis.341 à des organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
+
 337
 
 Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2772; FF 2000 219). Abrogé par
@@ -4455,7 +4462,6 @@ assurances sociales (RS 830.1).
 
 Assurance-chômage
 
-bbis.341 à des organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
 c.
 
 aux autorités compétentes en matière d’impôt à la source, conformément aux
@@ -4492,6 +4498,10 @@ noir346.347
 
 l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit
 être garanti.348
+4 Dans les autres cas, des données peuvent être communiquées à des tiers, en déro-
+
+gation à l’art. 33 LPGA:349
+a.
 
 341
 342
@@ -4502,8 +4512,12 @@ l’application de la présente loi peuvent être publiées. L’anonymat des as
 347
 
 348
+349
 
 64
+
+s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le
+justifie;
 
 Introduite par le ch. 14 de l’annexe à la LF du 23 juin 2006 ((Nouveau numéro d’assuré
 AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
@@ -4518,18 +4532,12 @@ Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le tr
 en vigueur depuis le 1er janv. 2008 (RS 822.41).
 Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-
-837.0
+Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
 
 LACI
 
-4 Dans les autres cas, des données peuvent être communiquées à des tiers, en déro-
-
-gation à l’art. 33 LPGA:349
-a.
-
-s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le
-justifie;
+837.0
 
 b.
 
@@ -4557,28 +4565,6 @@ prévues par la loi fédérale du 19 juin 1992352 sur l’assurance militaire, l
 en principe donnée aux prestations de l’assurance militaire.
 Art. 99353
 
-349
-350
-351
-352
-353
-
-Nouvelle teneur selon le ch. I de l’O de l’Ass.féd. du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
-Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Introduit par le ch. 8 de l’annexe à la LF du 19 juin 1992 sur l’assurance militaire,
-en vigueur depuis le 1er janv. 1994 (RS 833.1).
-RS 833.1
-Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-
-65
-
-837.0
-
-Assurance-chômage
-
 Titre 7354
 
 Particularités de la procédure et des voies de droit
@@ -4595,6 +4581,36 @@ LPGA est applicable, sauf si la demande a été entièrement ou partiellement re
 2 Les cantons peuvent, en dérogation à l’art. 52, al. 1, LPGA, conférer la compétence
 
 de traiter l’opposition à une autorité autre que celle qui a pris la décision.357
+350
+351
+352
+353
+354
+355
+356
+357
+
+Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Introduit par le ch. 8 de l’annexe à la LF du 19 juin 1992 sur l’assurance militaire,
+en vigueur depuis le 1er janv. 1994 (RS 833.1).
+RS 833.1
+Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
+du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+RS 830.1
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3475 3478; FF 2002 763).
+
+65
+
+837.0
+
+Assurance-chômage
+
 3 Le Conseil fédéral peut régler la compétence à raison du lieu du tribunal cantonal
 des assurances autrement qu’à l’art. 58, al. 1 et 2, LPGA.358
 4 Les oppositions et les recours contre les décisions prises en vertu des art. 15 et 30
@@ -4615,11 +4631,13 @@ Qualité pour recourir
 
 des assurances contre les décisions des autorités cantonales, des offices régionaux de
 placement et des caisses.
+2 L’OFIAMT365, les autorités cantonales et les caisses ont en outre qualité pour
+recourir devant le Tribunal fédéral des assurances contre les décisions des tribunaux
+cantonaux des assurances.
 
-354
-355
-356
-357
+Art. 103 et 104
+Abrogés
+
 358
 359
 
@@ -4629,15 +4647,10 @@ placement et des caisses.
 363
 364
 
+365
+
 66
 
-Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
-du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-RS 830.1
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3475 3478; FF 2002 763).
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3475 3478; FF 2002 763).
 Introduit par le ch. I de la LF du 22 mars 2002, (RO 2003 1728; FF 2001 2123). Nouvelle
@@ -4652,17 +4665,13 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
 l’organisation du Département fédéral de l’économie – RS 172.216.1)
 (voir RO 2000 187 art. 8).
+Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
+l’organisation du Département fédéral de l’économie – RS 172.216.1)
+(voir RO 2000 187 art. 8).
 
 837.0
 
 LACI
-
-2 L’OFIAMT365, les autorités cantonales et les caisses ont en outre qualité pour
-recourir devant le Tribunal fédéral des assurances contre les décisions des tribunaux
-cantonaux des assurances.
-
-Art. 103 et 104
-Abrogés
 
 Titre 8
 
@@ -4693,24 +4702,6 @@ celui qui aura violé son obligation d’aviser,
 celui qui se sera opposé à un contrôle ordonné par l’autorité compétente ou qui
 l’aura rendu impossible de toute autre manière,
 celui qui aura refusé de remplir les formules prescrites ou les aura remplies contrairement à la vérité,
-365
-
-Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur
-l’organisation du Département fédéral de l’économie – RS 172.216.1)
-(voir RO 2000 187 art. 8).
-366 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-367 RS 311.0
-368 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
-
-67
-
-837.0
-
-Assurance-chômage
-
 celui qui, en qualité d’employé d’une caisse ou d’un organe d’exécution cantonal,
 aura intentionnellement présenté de manière fausse ou incomplète les comptes de
 ladite caisse ou d’autres documents, ou369
@@ -4718,7 +4709,25 @@ celui qui, en qualité de fondateur d’une caisse d’association, n’aura pas
 compte séparé pour les mouvements de paiements ou aura utilisé un tel compte à
 d’autres fins,
 sera puni d’une amende de 5000 francs au plus, à moins que l’art. 105 ne soit applicable.
+
+366
+
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+367 RS 311.0
+368 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+369 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
+
+67
+
+837.0
+
 Art. 107
+
+Assurance-chômage
 
 Délits et contraventions dans la gestion d’une entreprise
 
@@ -4749,30 +4758,31 @@ Surveillance
 Les autorités de surveillance (art. 76 LPGA373) veillent notamment à assurer une
 application uniforme du droit. Elles peuvent donner des instructions aux organes
 d’exécution.
+Art. 110a et 110b374
+Art. 111 et 112375
 
-369
 370
 371
 372
 373
+374
+375
 
 68
 
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728 1755; FF 2001 2123).
 RS 313.0
 Abrogé par le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
 assurances sociales (RS 830.1).
 Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 830.1
+Introduits par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogés
+par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
+Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
 
 837.0
 
 LACI
-
-Art. 110a et 110b374
-Art. 111 et 112375
 
 Section 2
 
@@ -4802,8 +4812,6 @@ g.381 désignent cinq jours fériés donnant droit à l’indemnité de chômage
 l’art. 19.
 3 ...382
 
-374
-375
 376
 
 377
@@ -4813,9 +4821,6 @@ l’art. 19.
 381
 382
 
-Introduits par le ch. I de la LF du 23 juin 1995 (RO 1996 273; FF 1994 I 340). Abrogés
-par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
-Abrogés par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123).
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
 FF 1988 II 1293).
@@ -4849,9 +4854,9 @@ Loi fédérale sur le contrat d’assurance
 La loi fédérale du 2 avril 1908 sur le contrat d’assurance384 est modifiée comme il
 suit:
 Art. 9
-...
+…
 Art. 100, al. 2
-...
+…
 Art. 116385
 Art. 117
 
@@ -4859,7 +4864,7 @@ Code des obligations
 
 Le code des obligations386 est modifié comme il suit:
 Art. 329b, al. 1
-...
+…
 Art. 117a387
 
 Loi fédérale sur la prévoyance professionnelle vieillesse, survivants
@@ -4867,9 +4872,9 @@ et invalidité
 
 La loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité388 est modifiée comme il suit:
 Art. 2, titre médian et al. 1bis
-...
+…
 Art. 10, al. 1 et 2, 1re phrase, et al. 3, 2e phrase
-...
+…
 
 383
 384
@@ -4895,11 +4900,11 @@ RS 831.40. Les modifications mentionnées ci-dessous sont insérées dans ladite
 LACI
 
 Art. 26, al. 3, 2e phrase
-...
+…
 Art. 47
-...
+…
 Art. 60, al. 2, let. e
-...
+…
 
 Section 2
 
@@ -4926,31 +4931,25 @@ d.392 l’arrêté fédéral du 19 mars 1993 sur les mesures en matière d’ass
 
 avant l’entrée en vigueur de la présente loi.
 
-...
-Art. 119394
-
 389
 390
-391
-392
-393
-394
 
 [RO 1977 208, 1982 166 1894]
 [RO 1951 1167, 1959 559, 1965 325 art. 61, 1967 25, 1968 90, 1973 1535,
 1975 1078 ch. I, II, VI, 1977 208 art. 38 al. 1 let. a, 1982 1209]
-[RO 1975 1078, 1977 208 art. 37]
-Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+391 [RO 1975 1078, 1977 208 art. 37]
+392 Introduite par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 273 294; FF 1994 I 340).
-[RO 1993 1066]
-Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+393 [RO 1993 1066]
 
 71
 
 837.0
 
 Assurance-chômage
+
+…
+Art. 119394
 
 Chapitre 3
 
@@ -4982,6 +4981,23 @@ let. b, s’élève à 0,12 % de la somme des salaires soumis à cotisations pou
 
 le 2,5 % de la somme des salaires soumis à cotisations, la réduction de la participation de la Confédération ne sera pas poursuivie.
 
+394
+
+Abrogé par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+395 Nouvelle teneur selon le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement
+budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+396 Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
+2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+397 Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
+2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+
+72
+
+837.0
+
+LACI
+
 Chapitre 4398 Relation avec le droit européen
 Art. 121399
 1 Sont
@@ -4989,43 +5005,6 @@ Art. 121399
 également applicables aux personnes visées à l’art. 2 du règlement
 no 1408/71400 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-
-395
-396
-397
-398
-
-399
-
-400
-
-72
-
-Nouvelle teneur selon le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement
-budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
-Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
-2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
-Introduit par le ch. I 5 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
-2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
-Introduit par le ch. I 12 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
-la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon l’art. 2 ch. 15 de l’AF du 17 déc. 2004 portant approbation et mise
-en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
-nouveaux Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
-1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
-Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
-membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’accord sur la libre circulations des personnes
-(RS 0.831.109.268.1) et la Convention AELE révisée.
-
-LACI
-
-837.0
-
 a.
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
@@ -5043,6 +5022,50 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 Communauté européenne» figurant dans des dispositions de cette loi désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
+398
+
+399
+
+400
+
+401
+402
+403
+
+404
+405
+
+Introduit par le ch. I 12 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon l’art. 2 ch. 15 de l’AF du 17 déc. 2004 portant approbation et mise
+en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulations des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
+RS 0.142.112.681
+RO 2006 995
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.11) et la Convention AELE révisée.
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+RS 0.632.31
+
+73
+
+837.0
+
+Assurance-chômage
+
 Chapitre 5406 Référendum et entrée en vigueur
 Art. 122407
 1 La présente loi est soumise au référendum facultatif.
@@ -5054,28 +5077,14 @@ Toutes les autres dispositions: 1er janvier 1984409
 
 Dispositions transitoires de la modification du 22 mars 2002410
 
-401
-402
-403
-
-404
-405
 406
 407
 408
 409
 410
 
-RS 0.142.112.681
-RO 2006 995
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
-d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
-sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
-famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
-vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.11) et la Convention AELE révisée.
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 0.632.31
+74
+
 Anciennement Chap. 4.
 Anciennement art. 121.
 ACF du 6 déc. 1982. (RO 1982 2224)
@@ -5083,11 +5092,3 @@ O du 31 août 1983 [RO 1983 1204]
 RO 2003 1728. Abrogées par le ch. II 46 de la LF du 20 mars 2008 relative à la mise
 à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452;
 FF 2007 5789).
-
-73
-
-837.0
-
-74
-
-Assurance-chômage
