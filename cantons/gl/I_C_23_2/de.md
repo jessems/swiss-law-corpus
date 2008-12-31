@@ -1,206 +1,265 @@
 ---
 jurisdiction: "GL"
 number: "I C/23/2"
-title: "Vollziehungsgesetz zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer"
+title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/32722/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/32729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6710"
 format: "pdf"
 ---
 
-Kanton Glarus
-1995
-
 I C/23/2
-
-Vollziehungsgesetz zum Bundesgesetz über Aufenthalt
-und Niederlassung der Ausländer
-(Vom 7. Mai 1995)
+Einführungsgesetz zum Bundesgesetz über die
+Ausländerinnen und Ausländer und zum Asylgesetz
+Vom 4. Mai 2008 (Stand 1. Januar 2009)
 
 Die Landsgemeinde,
-gestützt auf Artikel 25 Absatz 3 des Bundesgesetzes vom 26. März 1931
-über Aufenthalt und Niederlassung der Ausländer,
+gestützt auf die Artikel 98 Absatz 3 und 124 Absatz 2 des Bundesgesetzes
+vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und die Artikel 46 und 103 des Asylgesetzes vom 26. Juni 1998,
 beschliesst:
 
-I. Zweck und Gegenstand
+1. Zweck und Gegenstand
 Art. 1
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über Aufenthalt und
-Niederlassung der Ausländer (ANAG) und der gestützt darauf erlassenen
-Verordnungen.
+1
 
-II. Zuständigkeiten und Obliegenheiten
-Art. 2 *
+Dieses Gesetz regelt die Zuständigkeiten und den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz AuG), des
+Asylgesetzes (AsylG) und der gestützt darauf erlassenen Verordnungen. Vorbehalten bleibt abweichendes kantonales Recht.
+
+2. Zuständigkeiten und Kompetenzen
+Art. 2
+
 Zuständiges Departement
-Das vom Regierungsrat bezeichnete Departement beaufsichtigt den Vollzug
-der Bundesgesetzgebung über Aufenthalt und Niederlassung der Ausländer.
-Art. 3 *
-Kantonale Fremdenpolizeibehörde
-1 Der Regierungsrat bezeichnet die kantonale Fremdenpolizeibehörde (Fremdenpolizei) im Sinne des Bundesrechts. Sie erledigt alle fremdenpolizeilichen
-Aufgaben, die keiner andern Behörde übertragen sind.
-2 Sie arbeitet bei der Behandlung von Gesuchen ausländischer Staatsangehöriger mit der zuständigen Arbeitsmarktbehörde zusammen.
 
+1
+
+Die vom Regierungsrat bezeichneten Departemente beaufsichtigen den
+Vollzug des Ausländer- und des Asylgesetzes.
+Art. 3
+
+Migrationsbehörde
+
+1
+
+Der Regierungsrat bezeichnet die zuständige kantonale Behörde im Sinne
+von Artikel 98 Absatz 3 AuG. Sie versieht die ausländerrechtlichen Aufgaben, die sich aus dem Vollzug der Bundesgesetzgebung und der Staatsverträge über Einreise (inkl. das Ausstellen und Verlängern von Visa), Aufenthalt, Niederlassung, Ausschaffung und Wegweisung sowie Asyl für den
+Kanton Glarus ergeben, soweit sie nicht einer andern kantonalen Behörde
+übertragen sind. Sie bestimmt das Haftlokal bei der Anordnung von ausländerrechtlichen Zwangsmassnahmen.
+2
+Die zuständige kantonale Behörde arbeitet bei der Behandlung von Gesuchen ausländischer Staatsangehöriger mit der zuständigen kantonalen Arbeitsmarktbehörde und anderen Behörden zusammen.
+3
+Sie stellt namens des Kantons Antrag auf vorläufige Aufnahme von Ausländerinnen und Ausländern (Art. 83 Abs. 6 AuG) sowie auf Erteilung von Härtefallbewilligungen (Art. 84 Abs. 5 AuG, Art. 14 Abs. 2 f. AsylG).
+
+SBE X/7 474
+
+1
+
+I C/23/2
 Art. 4
+
 Kantonspolizei
-1 Die Kantonspolizei vollzieht im Auftrag der Fremdenpolizei und des Kantonsgerichtspräsidenten die im Zusammenhang mit fremdenpolizeilichen
-Weg- und Ausweisungen erforderlichen Verhaftungen (Vorbereitungs- und
-Ausschaffungshaft) und Ausschaffungen gemäss den Artikeln 13a, 13b und
-14 ANAG.
-2
-Sie orientiert die Fremdenpolizei über alle Tatsachen, die den fremdenpolizeilichen Vorschriften zuwiderlaufen.
-
-7. 5. 2006 – 30/31
 
 1
 
-I C/23/2
-
-Aufenthalt und Niederlassung der Ausländer – VG zum BG
-
+Die Kantonspolizei vollzieht im Auftrag der Migrationsbehörde und des
+Verwaltungsgerichtspräsidenten die im Zusammenhang mit ausländerrechtlichen Weg- und Ausweisungen sowie Zwangsmassnahmen erforderlichen
+Verhaftungen. Sie kann bei Dringlichkeit und gemäss den Weisungen der
+kantonalen Migrationsbehörde die kurzfristige Festhaltung (Art. 73 AuG) selber anordnen.
+2
+Sie unterstützt die Migrationsbehörde im Rahmen der Vollzugsunterstützung und Amtshilfe bei der Erfüllung ihrer Aufgaben, namentlich bei der
+Durchführung von Kontrollen und bei Ausschaffungen.
+3
+Sie orientiert die Migrationsbehörde über alle Wahrnehmungen, die den
+ausländerrechtlichen Vorschriften zuwiderlaufen könnten.
+4
+Sie ist Adressatin der Meldungen der gewerbsmässigen Beherberger
+(Art. 16 AuG).
 Art. 5
-Kantonale Strafbehörden
-Die kantonalen Strafbehörden orientieren die Fremdenpolizei über rechtskräftige Strafmandate und Strafurteile gegen erwachsene Ausländer.
-Art. 6
-Kantonsgerichtspräsident
-1 Der Kantonsgerichtspräsident ist die zuständige richterliche Behörde
-gemäss den Artikeln 13 b Absatz 2 (Verlängerungen der Ausschaffungshaft),
-13 c Absatz 2 (Überprüfungen der Vorbereitungs- und Ausschaffungshaft),
-13 c Absatz 4 (Haftentlassungsgesuche), 13 e Absatz 3 (Beschwerden gegen
-Ein- und Ausgrenzungen) und 14 Absatz 4 ANAG (Anordnung von Hausdurchsuchungen).
-2 Er entscheidet zudem über Beschwerden gegen die von der Fremdenpolizei angeordnete Vorbereitungs- oder Ausschaffungshaft von weniger als 96
-Stunden (Haftbeschwerden).
-3 Für die Stellvertretung gelten sinngemäss die Bestimmungen des
-Gerichtsorganisationsgesetzes1).
 
-Art. 7
-Einwohnerkontrollen der Ortsgemeinden
+Kantonale Strafbehörden
+
 1
 
-Die Einwohnerkontrollen wirken beim Vollzug der fremdenpolizeilichen
-Angelegenheiten mit.
+Die kantonalen Strafbehörden orientieren die Migrationsbehörde gemäss
+den einschlägigen Vorschriften des Bundesrechts insbesondere über
+rechtskräftige Strafmandate und Strafurteile gegen ausländische Personen.
+Art. 6
+
+Verwaltungsgerichtspräsident
+
+1
+
+Der Verwaltungsgerichtspräsident ist die zuständige richterliche Behörde
+im Sinne des Ausländergesetzes. Er überprüft namentlich die Rechtmässigkeit der kurzfristigen Festhaltung (Art. 73 Abs. 5 AuG) sowie der Anordnung
+der Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft (Art. 78 Abs. 4,
+80 Abs. 2 AuG). Er entscheidet über die Zustimmung zur Verlängerung der
+Ausschaffungs- und Durchsetzungshaft (Art. 76 Abs. 3, 78 Abs. 2 AuG), über
+Haftentlassungsgesuche (Art. 80 Abs. 5 AuG) und über die Anordnung einer
+Hausdurchsuchung (Art. 70 Abs. 2 AuG).
 2
-Sie melden der Fremdenpolizei und dem Zentralen Ausländerregister laufend sämtliche Bestandesveränderungen.
-3 Sie unterstützen die Fremdenpolizei durch nötige Abklärungen und bringen Zuwiderhandlungen gegen Vorschriften des ANAG zur Anzeige.
-Art. 8 *
-Arbeitsmarktbehörde
-1 Die vom Regierungsrat bezeichnete kantonale Verwaltungsbehörde trifft
-die im Bundesrecht vorgesehenen Entscheide betreffend Arbeitsbewilligung
-und Zuteilung von Kontingenten.
-2 Die zuständige Arbeitsmarktbehörde orientiert die Fremdenpolizei über
-ihre Entscheide.
+Er entscheidet zudem über Beschwerden betreffend Ein- und Ausgrenzungen (Art. 74 Abs. 3 AuG) sowie über Beschwerden gegen Haftanordnungen
+von weniger als 96 Stunden (Haftbeschwerden). Die Beschwerdefrist beträgt
+zehn Tage.
+Art. 7
+1
 
-1)
+Einwohnerkontrollen der Gemeinden
+
+Die Einwohnerkontrollen wirken beim Vollzug der ausländerrechtlichen Vorschriften mit, namentlich mittels Stellungnahmen im Einzelfall zu Gesuchen
+um Einreise, Aufenthalt oder Niederlassung.
+2
+Sie melden der Migrationsbehörde und dem zentralen Informationssystem
+des Bundes über Ausländerinnen und Ausländer laufend sämtliche Bestandesveränderungen.
 
 2
-
-GS III A/2
-
-Aufenthalt und Niederlassung der Ausländer – VG zum BG
 
 I C/23/2
+3
 
-III. Verfahrensvorschriften
-Art. 9 *
-Gesuche
+Sie unterstützen die Migrationsbehörde durch Abklärungen oder Kontrollen
+und melden ihr Zuwiderhandlungen gegen Vorschriften des Ausländerrechts.
+Art. 8
+
+Arbeitsmarktbehörde
+
 1
-Gesuche von Ausländern um Erteilung einer Aufenthaltsbewilligung sind
-der Fremdenpolizei einzureichen.
+
+Der Regierungsrat bezeichnet die kantonale Arbeitsmarktbehörde.
+Die zuständige Arbeitsmarktbehörde trifft die im Bundesrecht vorgesehenen Entscheide, namentlich betreffend Arbeitsbewilligungen und Zuteilung
+von Kontingenten. Sie orientiert die Migrationsbehörde über ihre Entscheide.
 2
-Soweit nötig ist vorgängig bei der zuständigen Arbeitsmarktbehörde um
-Zuteilung von Einheiten der kantonalen Kontingente nachzusuchen.
 
-Art. 10 *
-Anwendbares Recht
+Art. 9
+
+Integration von ausländischen Personen
+
 1
-Das Verfahren richtet sich unter Vorbehalt des Bundesrechts und der
-nachfolgenden Bestimmungen nach dem Verwaltungsrechtspflegegesetz1).
-2 Die Fremdenpolizei berücksichtigt bei ihren Entscheiden die Stellungnahmen und Entscheide der zuständigen Arbeitsmarktbehörde und holt bei
-Gesuchen um Familiennachzug und Einladungsbegehren nach Bedarf eine
-Stellungnahme der zuständigen Einwohnerkontrolle ein.
 
+Der Regierungsrat bezeichnet eine Fachstelle für Integration.
+2
+Die ausländischen Personen haben sich an den Kosten für individuelle Integrationsmassnahmen angemessen zu beteiligen.
+Art. 10
+
+Betreuung von Personen im Asylverfahren
+
+1
+
+Die Zuständigkeiten und Ansprüche für den Bereich der Betreuung und
+Unterstützung von ausländischen Personen im Asylverfahren richten sich
+nach dem kantonalen Sozialhilferecht 1).
+
+3. Verfahrensvorschriften
 Art. 11
-Gebühren
+
+Gesuche, Abmeldung
+
 1
-Die Fremdenpolizei bezieht die Gebühren nach der Gebührenverordnung
-ANAG, nach dem Kantonalen Gebührentarif zum ANAG 2) und nach der
-Kostenverordnung im Verwaltungsverfahren3).
+
+Gesuche um Erteilung einer Aufenthaltsbewilligung und Abmeldungen von
+Ausländerinnen und Ausländern sind in der Regel bei der Einwohnerkontrolle der Ortsgemeinde zuhanden der Migrationsbehörde einzureichen.
+Art. 12
+
+Anmeldewesen
+
+1
+
+Die Anmeldefrist bei Orts- oder Wohnungswechsel innerhalb des Kantons
+oder der Ortsgemeinde beträgt 14 Tage.
+2
+Die Arbeitgeberin oder der Arbeitgeber meldet der Migrationsbehörde unverzüglich, wenn eine ausländische Person, welche zulasten eines Kontingents zugelassen wurde, nicht einreist oder auf die Stelle verzichtet.
+Art. 13
+
+Anwendbares Verfahrensrecht
+
+1
+
+Das Verfahren richtet sich unter Vorbehalt des Bundesrechts und der nachfolgenden Bestimmungen nach dem Verwaltungsrechtspflegegesetz 2).
+1)
+2)
+
+GS VIII E/21
+GS III G/1
+
+3
+
+I C/23/2
+2
+
+Die Migrationsbehörde berücksichtigt bei ihren Entscheiden die Stellungnahmen und Entscheide der zuständigen Arbeitsmarktbehörde und kann
+insbesondere bei Gesuchen um Familiennachzug und bei Einladungsbegehren nach Bedarf weitere sachdienliche Auskünfte bei andern Behörden einholen, soweit diesen aufgrund der einschlägigen Bestimmungen des Bundesrechts keine Meldepflicht zukommt.
+Art. 14
+
+Zwangsmassnahmen
+
+1
+
+Die Anordnung von Zwangsmassnahmen im Sinne der Artikel 73 ff. AuG erfolgt durch die Migrationsbehörde mittels schriftlichem und begründetem
+Entscheid.
+Art. 15
+
+Gebühren
+
+1
+
+Die Migrationsbehörde bezieht Gebühren gemäss der Gebührenverordnung zum Ausländergesetz, dem kantonalen Gebührentarif zum Ausländergesetz1) und nach der Kostenverordnung im Verwaltungsverfahren 2).
 2
 In Härtefällen kann auf die Erhebung von Gebühren verzichtet werden.
 3
-Rechtmässig geforderte Gebühren werden nicht zurückerstattet, auch
-wenn von der Bewilligung nicht Gebrauch gemacht wird, die Aufenthaltsdauer abgekürzt und die Bewilligung widerrufen oder entzogen worden ist.
+Rechtmässig einverlangte Gebühren werden nicht zurückerstattet, auch
+wenn von einer Bewilligung nicht Gebrauch gemacht wird, die Aufenthaltsdauer abgekürzt oder die Bewilligung widerrufen oder entzogen wird.
 4
-Die Fremdenpolizei kann von Ausländern ohne anerkannte und gültige
+Die Migrationsbehörde kann von Ausländern ohne anerkannte und gültige
 heimatliche Ausweispapiere für alle öffentlich-rechtlichen Ansprüche und für
 die Erfüllung der auferlegten Bedingungen Sicherheit verlangen.
+Art. 16
 
-Art. 12
-Zwangsmassnahmen
-1 Die
-
-Anordnung von Vorbereitungs- und Ausschaffungshaft gemäss den
-Artikeln 13 a und 13 b ANAG sowie von Ein- und Ausgrenzungen gemäss Artikel 13 e ANAG erfolgt durch die Fremdenpolizei mittels schriftlichem und
-begründetem Entscheid.
-2
-Das Verfahren bei den Entscheiden des Kantonsgerichtspräsidenten
-gemäss Artikel 6 richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
-1)
-
-GS III G/1
-
-2) GS VI C/4/2
-3) GS III G/2
-
-7. 5. 2006 – 30/31
-
-3
-
-I C/23/2
-
-Aufenthalt und Niederlassung der Ausländer – VG zum BG
-
-Art. 13 *
 Rechtsschutz
-1 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Absätze
 
-nach dem Verwaltungsrechtspflegegesetz.
-2 Gegen Verfügungen der Fremdenpolizei kann unter Vorbehalt von Absatz 3
-beim Regierungsrat Beschwerde erhoben werden.
-3 Der Rechtsschutz gegenüber Zwangsmassnahmen richtet sich nach den
-Artikeln 6 und 12. Die Frist für Beschwerden gegen Ein- und Ausgrenzungen
-sowie für Haftbeschwerden gemäss Artikel 6 Absatz 2 beträgt zehn Tage,
-bei Haftbeschwerden ab dem Tag nach der Haftentlassung gerechnet.
-Gegen die Entscheide des Kantonsgerichtspräsidenten besteht kein kantonales Rechtsmittel.
-
-IV. Schlussbestimmungen
-Art. 14
-Anpassung bestehender Gesetze
-Das Gesetz vom 4. Mai 1986 über die Verwaltungsrechtspflege wird wie folgt
-geändert:
-Art. 106 Abs. 1
-(Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen Entscheide über:)
-Buchstaben a – i: unverändert.
-Buchstabe k (neu): Bewilligungen auf dem Gebiete der Fremdenpolizei, auf
-die das Bundesrecht keinen Anspruch einräumt.
-Art. 15
-Vollzugsvorschriften; Gebührenverordnung
 1
 
-Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften.
+Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
+2
+Gegenüber Zwangsmassnahmen richtet sich der Rechtsschutz nach Artikel 6 dieses Gesetzes.
 
-2 Er erlässt eine Verordnung über die Erhebung von Gebühren für Dienst-
+4. Schlussbestimmungen
+Art. 17
 
-leistungen auf dem Gebiet des ANAG.
-Art. 16
-Inkrafttreten
-Dieses Gesetz tritt sofort in Kraft.
-Änderungen des Gesetzes:
-LG 2. Mai 2004
-(SBE 9. Bd. Heft 2 S. 97)
-Art. (3 Abs. 3), (8 Abs. 2), (9 Abs. 2), (10 Abs. 2) in Kraft ab 1. Januar
-2005
-LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
-Art. 2, 3, 8, 9 Abs. 2, 10 Abs. 2, 13 in Kraft ab sofort (RVO)
+Vollzugsvorschriften; Gebührenverordnung
+
+1
+
+Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften, insbesondere über die Erhebung von Gebühren für Dienstleistungen der kantonalen Behörden.
+Art. 18
+1
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Gesetze werden wie folgt geändert:3)
+
+1)
+2)
+3)
 
 4
+
+GS I C/23/3
+GS III G/2
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+
+I C/23/2
+Art. 19
+
+Inkrafttreten und Aufhebung bestehenden Rechts
+
+1
+
+Dieses Gesetz tritt auf den 1. Juli 2008 in Kraft, mit Ausnahme der Artikel 6
+und 16, deren Inkraftsetzung auf den 1. Januar 2009 erfolgt.
+2
+Das Vollziehungsgesetz vom 7. Mai 1995 zum Bundesgesetz über Aufenthalt und Niederlassung wird auf den 1. Juli 2008 aufgehoben, mit Ausnahme
+der Artikel 6, 12 und 13, deren Aufhebung auf den 1. Januar 2009 erfolgt.
+3
+Für im Zeitpunkt des Inkrafttretens beim Regierungsrat anhängig gemachte
+Verfahren bleibt dieser weiterhin zuständig.
+
+5
