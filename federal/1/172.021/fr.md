@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/737_757_755"
 title: "Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)"
 short: "PA"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la procédure administrative
 
 172.021
 
-du 20 décembre 1968 (Etat le 1er août 2008)
+du 20 décembre 1968 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 103 de la constitution1,2
@@ -472,11 +472,10 @@ l’Office fédéral de la justice30 du Département fédéral de justice et pol
 c.31 le Tribunal administratif fédéral;
 d.32 les autorités en matière de concurrence au sens de la loi sur les
 cartels;
-2 Les
+e.33 l’Autorité fédérale de surveillance des marchés financiers.
+2 Les autorités mentionnées à l’al. 1, let. a, b, d et e, chargent de
 
-autorités mentionnées à l’al. 1, let. a, b et d, chargent de
-l’audition des témoins un fonctionnaire qualifié pour cette tâche.33
-
+l’audition des témoins un fonctionnaire qualifié pour cette tâche.34
 3 Les
 
 autorités mentionnées à l’al. 1, let. a, peuvent autoriser des
@@ -487,32 +486,23 @@ Art. 15
 2. Obligation
 de témoigner
 
-Chacun est tenu de témoigner.
-
-3. Droit de
-refuser le
-témoignage
-
-1 Le droit de refuser le témoignage est régi par l’art. 42, al. 1 et 3, de la
-
-Art. 16
-
 30
 31
 32
 33
 34
 
-loi fédérale de procédure civile fédérale du 4 décembre 194734 (Procédure civile fédérale).
+Chacun est tenu de témoigner.
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduite par le ch. 2 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis
 le 1er juillet 1996 (RS 251).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 6 oct. 1995 sur les cartels,
-en vigueur depuis le 1er juillet 1996 (RS 251).
-RS 273
+Introduite par le ch. 2 de l'annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Nouvelle teneur selon le ch. 2 de l'annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 7
 
@@ -520,12 +510,20 @@ RS 273
 
 Procédure administrative
 
+Art. 16
+3. Droit de
+refuser le
+témoignage
+
+1 Le droit de refuser le témoignage est régi par l’art. 42, al. 1 et 3, de la
+
+loi fédérale de procédure civile fédérale du 4 décembre 194735 (Procédure civile fédérale).
 1bis Le médiateur peut refuser de témoigner sur des faits dont il a eu
 connaissance dans le cadre de l’activité qui lui est confiée en vertu de
-l’art. 33b.35
+l’art. 33b.36
 2 Le détenteur d’un secret professionnel ou d’affaires au sens de
 l’art. 42, al. 2, de la procédure civile fédérale peut refuser son témoignage s’il n’est pas tenu de témoigner en vertu d’une autre loi fédérale.
-3…36
+3…37
 
 Art. 17
 4. Autres
@@ -555,10 +553,28 @@ Art. 19
 IV. Dispositions
 complémentaires
 
+35
+36
+37
+38
+
+8
+
 Sont en outre applicables par analogie à la procédure probatoire les
-art. 37, 39 à 41 et 43 à 61 de la procédure civile fédérale37; les sanctions pénales prévues par ladite loi envers les parties ou les tierces
+art. 37, 39 à 41 et 43 à 61 de la procédure civile fédérale38; les sanctions pénales prévues par ladite loi envers les parties ou les tierces
 personnes défaillantes sont remplacées par celles qui sont mentionnées
 à l’art. 60 de la présente loi.
+
+RS 273
+Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. I 1 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale
+à la garantie du secret de rédaction (RO 2001 118; FF 1999 7145).
+RS 273
+
+Loi fédérale
+
+172.021
 
 E. Délais
 I. Supputation
@@ -570,41 +586,25 @@ commence à courir le lendemain de la communication.
 2 S’il ne doit pas être communiqué aux parties, il commence à courir le
 
 lendemain de l’événement qui le déclenche.
-
-35
-36
-37
-
-8
-
-Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. I 1 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale
-à la garantie du secret de rédaction (RO 2001 118; FF 1999 7145).
-RS 273
-
-172.021
-
-Loi fédérale
-
 2bis Une communication qui n’est remise que contre la signature du
+
 destinataire ou d’un tiers habilité est réputée reçue au plus tard sept
-jours après la première tentative infructueuse de distribution.38
+jours après la première tentative infructueuse de distribution.39
 3 Lorsque le délai échoit un samedi, un dimanche ou un jour férié
 
 selon le droit fédéral ou cantonal, son terme est reporté au premier jour
 ouvrable qui suit. Le droit cantonal déterminant est celui du canton où
-la partie ou son mandataire a son domicile ou son siège.39
+la partie ou son mandataire a son domicile ou son siège.40
 Art. 21
 II. Observation
-1. En général40
+1. En général41
 
 1 Les écrits sont remis à l’autorité ou, à son adresse, à un bureau de
 
-poste suisse41 ou à une représentation diplomatique ou consulaire
+poste suisse42 ou à une représentation diplomatique ou consulaire
 suisse le dernier jour du délai au plus tard.
-1bis Les écrits adressés à l’Institut fédéral de la propriété intellectuelle42
-ne peuvent pas être remis valablement à une représentation diplomatique ou consulaire suisse.43
+1bis Les écrits adressés à l’Institut fédéral de la propriété intellectuelle43
+ne peuvent pas être remis valablement à une représentation diplomatique ou consulaire suisse.44
 2 Lorsque la partie s’adresse en temps utile à une autorité incompé-
 
 tente, le délai est réputé observé.
@@ -612,23 +612,13 @@ tente, le délai est réputé observé.
 
 délai pour le versement d’avances est observé si, avant son
 échéance, la somme due est versée à La Poste Suisse ou débitée en
-Suisse d’un compte postal ou bancaire en faveur de l’autorité.44
-Art. 21a45
+Suisse d’un compte postal ou bancaire en faveur de l’autorité.45
+Art. 21a46
 
 2. En cas de
 communication
 électronique
 
-1 Les écrits peuvent être communiqués à l’autorité par voie électroni-
-
-que dans le format déterminé par le Conseil fédéral.
-2 Le document contenant l’ensemble des écrits doit être certifié par la
-
-signature électronique reconnue de la partie ou de son mandataire; un
-écrit particulier doit également comporter cette signature lorsque le
-droit fédéral exige qu’il soit signé.
-
-38
 39
 40
 41
@@ -636,6 +626,11 @@ droit fédéral exige qu’il soit signé.
 43
 44
 45
+46
+
+1 Les écrits peuvent être communiqués à l’autorité par voie électroni-
+
+que dans le format déterminé par le Conseil fédéral.
 
 Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -659,6 +654,11 @@ fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Procédure administrative
 
+2 Le document contenant l’ensemble des écrits doit être certifié par la
+
+signature électronique reconnue de la partie ou de son mandataire; un
+écrit particulier doit également comporter cette signature lorsque le
+droit fédéral exige qu’il soit signé.
 3 Le délai est observé si, avant son échéance, le système informatique
 
 correspondant à l’adresse électronique de l’autorité confirme la réception des écrits.
@@ -669,7 +669,7 @@ III. Prolongation
 2 Le délai imparti par l’autorité peut être prolongé pour des motifs suf-
 
 fisants si la partie en fait la demande avant son expiration.
-Art. 22a46
+Art. 22a47
 IIIa. Féries
 
 1 Les délais fixés en jours par la loi ou par l’autorité ne courent pas:
@@ -682,10 +682,10 @@ b.
 
 du 15 juillet au 15 août inclusivement;
 
-c.47 du 18 décembre au 2 janvier inclusivement.
+c.48 du 18 décembre au 2 janvier inclusivement.
 2 L’al. 1 n’est pas applicable dans les procédures concernant l’octroi de
 
-l’effet suspensif et d’autres mesures provisionnelles.48
+l’effet suspensif et d’autres mesures provisionnelles.49
 Art. 23
 IV. Conséquences de
 l’inobservation
@@ -701,12 +701,8 @@ Art. 24
 dans le délai fixé, celui-ci est restitué pour autant que, dans les trente
 jours à compter de celui où l’empêchement a cessé, le requérant ou son
 mandataire ait déposé une demande motivée de restitution et ait
-accompli l’acte omis; l’art. 32, al. 2, est réservé.49
-2 L’al. 1 ne s’applique pas aux délais qui doivent être observés en
+accompli l’acte omis; l’art. 32, al. 2, est réservé.50
 
-matière de brevets envers l’Institut fédéral de la propriété intellectuelle.50
-
-46
 47
 48
 49
@@ -722,19 +718,20 @@ Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal 
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Introduit par le ch. II de la LF du 17 déc. 1976 modifiant la LF sur les brevets d’invention,
-en vigueur depuis le 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-
-Loi fédérale
 
 172.021
 
+Loi fédérale
+
+2 L’al. 1 ne s’applique pas aux délais qui doivent être observés en
+
+matière de brevets envers l’Institut fédéral de la propriété intellectuelle.51
+Art. 25
 F. Procédure
 en constatation
 
 1 L’autorité compétente sur le fond a qualité pour constater par une
 
-Art. 25
 décision, d’office ou sur demande, l’existence, l’inexistence ou l’étendue de droits ou d’obligations fondés sur le droit public.
 2 Elle
 
@@ -744,7 +741,7 @@ prouve qu’il a un intérêt digne de protection.
 3 Aucun désavantage ne peut résulter pour la partie du fait qu’elle a agi
 
 en se fondant légitimement sur une décision de constatation.
-Art. 25a51
+Art. 25a52
 Fbis. Décision
 relative à des
 actes matériels
@@ -790,15 +787,14 @@ la copie de décisions notifiées.
 
 1bis Avec l’accord de la partie ou de son mandataire, l’autorité peut lui
 
-communiquer les pièces à consulter par voie électronique.52
-2 L’autorité appelée à statuer peut percevoir un émolument pour la
-
-consultation des pièces d’une affaire liquidée: le Conseil fédéral fixe le
-tarif des émoluments.
+communiquer les pièces à consulter par voie électronique.53
 
 51
 52
+53
 
+Introduit par le ch. II de la LF du 17 déc. 1976 modifiant la LF sur les brevets d’invention,
+en vigueur depuis le 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
@@ -810,6 +806,10 @@ fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Procédure administrative
 
+2 L’autorité appelée à statuer peut percevoir un émolument pour la
+
+consultation des pièces d’une affaire liquidée: le Conseil fédéral fixe le
+tarif des émoluments.
 Art. 27
 II. Exceptions
 
@@ -855,13 +855,13 @@ Les parties ont le droit d’être entendues.
 
 II. Audition
 préalable
-1. En général53
+1. En général54
 
 1 L’autorité entend les parties avant de prendre une décision.
 
 Art. 30
 
-53
+54
 
 12
 
@@ -875,6 +875,13 @@ b.
 
 des décisions susceptibles d’être frappées d’opposition;
 
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+15 fév. 1992 (RO 1992 288 337 art. 2 al 1 let. b; FF 1991 II 461).
+
+172.021
+
+Loi fédérale
+
 c.
 
 des décisions dans lesquelles elle fait entièrement droit aux
@@ -884,13 +891,6 @@ d.
 
 des mesures d’exécution;
 
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-15 fév. 1992 (RO 1992 288 337 art. 2 al 1 let. b; FF 1991 II 461).
-
-172.021
-
-Loi fédérale
-
 e.
 
 d’autres décisions dans une procédure de première instance
@@ -898,7 +898,7 @@ lorsqu’il y a péril en la demeure, que le recours est ouvert aux
 parties et qu’aucune disposition du droit fédéral ne leur
 accorde le droit d’être entendues préalablement.
 
-Art. 30a54
+Art. 30a55
 2. Procédure
 spéciale
 
@@ -940,19 +940,12 @@ Art. 33
 V. Offres
 de preuves
 
+55
+
 1 L’autorité admet les
 
 moyens de preuve offerts par la partie s’ils
 paraissent propres à élucider les faits.
-
-2 Si l’administration de preuves entraîne des frais relativement élevés
-
-et si la partie doit les supporter au cas où elle succomberait, l’autorité
-peut subordonner l’admission des preuves à la condition que la partie
-avance dans le délai qui lui est imparti les frais pouvant être exigés
-d’elle: si elle est indigente, elle est dispensée de l’avance des frais.
-
-54
 
 Introduit par le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 15 fév. 1992
 (RO 1992 288 337 art. 2 al. 1 let. b; FF 1991 II 461).
@@ -963,7 +956,13 @@ Introduit par le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis 
 
 Procédure administrative
 
-Art. 33a55
+2 Si l’administration de preuves entraîne des frais relativement élevés
+
+et si la partie doit les supporter au cas où elle succomberait, l’autorité
+peut subordonner l’admission des preuves à la condition que la partie
+avance dans le délai qui lui est imparti les frais pouvant être exigés
+d’elle: si elle est indigente, elle est dispensée de l’avance des frais.
+Art. 33a56
 Hbis. Langue
 de la procédure
 
@@ -980,7 +979,7 @@ une langue officielle, l’autorité peut, avec l’accord des autres parties,
 renoncer à en exiger la traduction.
 4 Si nécessaire, l’autorité ordonne une traduction.
 
-Art. 33b56
+Art. 33b57
 Hter. Accord
 amiable et
 médiation
@@ -1010,9 +1009,8 @@ intérêts en cause le justifient.
 6 Chaque partie peut en tout temps demander la reprise de la procédu-
 
 re.
-
-55
 56
+57
 
 14
 
@@ -1034,12 +1032,12 @@ I. Par écrit
 1bis La notification peut être faite par voie électronique aux parties qui
 ont accepté cette forme de communication. La décision comporte une
 signature électronique reconnue. Le Conseil fédéral règle les modalités
-de la notification électronique.57
+de la notification électronique.58
 2 L’autorité peut notifier oralement aux parties présentes les décisions
 
 incidentes, mais doit les confirmer par écrit si une partie le requiert
 séance tenante; dans ce cas, le délai pour utiliser un moyen de droit ne
-commence à courir qu’à partir de la confirmation écrite.58
+commence à courir qu’à partir de la confirmation écrite.59
 Art. 35
 2. Motifs et
 indication
@@ -1064,22 +1062,22 @@ II. Publication
 officielle
 
 L’autorité peut notifier ses décisions par publication dans une feuille
-officielle:59
+officielle:60
 a.
 
 à une partie dont le lieu de séjour est inconnu et qui n’a pas de
 mandataire qui puisse être atteint;
 
-b.60 à une partie qui séjourne à l’étranger et qui n’a pas de mandataire atteignable, lorsque la notification ne peut se faire à son
+b.61 à une partie qui séjourne à l’étranger et qui n’a pas de mandataire atteignable, lorsque la notification ne peut se faire à son
 lieu de séjour ou que, en violation de l’art. 11b, al. 1, la partie
 n’a pas élu de domicile de notification en Suisse;
-c.61 lorsque l’affaire met en cause un grand nombre de parties;
+c.62 lorsque l’affaire met en cause un grand nombre de parties;
 
-57
 58
 59
 60
 61
+62
 
 Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -1098,9 +1096,9 @@ Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur
 
 Procédure administrative
 
-d.62 lorsque l’identification de toutes les parties exigerait des
+d.63 lorsque l’identification de toutes les parties exigerait des
 efforts disproportionnés et occasionnerait des frais excessifs.
-Art. 3763
+Art. 3764
 III. …
 
 Art. 38
@@ -1127,7 +1125,7 @@ c.
 
 l’effet suspensif attribué à un moyen de droit a été retiré.
 
-Art. 4064
+Art. 4065
 II. Moyens
 de contrainte
 1. Poursuite
@@ -1135,17 +1133,17 @@ pour dettes
 
 Les décisions portant condamnation à payer une somme d’argent ou à
 fournir des sûretés sont exécutées par la voie de la poursuite conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes
-et la faillite65.
+et la faillite66.
 Art. 41
 
 2. Autres
 moyens
 de contrainte
 
-62
 63
 64
 65
+66
 
 16
 
@@ -1181,7 +1179,7 @@ Loi fédérale
 d.
 
 la poursuite pénale pour insoumission au sens de l’art. 292 du
-code pénal suisse66 si aucune autre disposition pénale n’est
+code pénal suisse67 si aucune autre disposition pénale n’est
 applicable.
 
 2 Avant de recourir à un moyen de contrainte, l’autorité en menace
@@ -1203,10 +1201,10 @@ Les cantons assistent les autorités fédérales dans les mesures d’exécution
 
 Chapitre III La procédure de recours en général
 Art. 44
-A. Principe67
+A. Principe68
 
 La décision est sujette à recours.
-Art. 4568
+Art. 4569
 
 B. Recours
 contre les
@@ -1223,15 +1221,15 @@ sur la compétence ou sur une demande de récusation peuvent faire
 l’objet d’un recours.
 2 Ces décisions ne peuvent plus être attaquées ultérieurement.
 
-Art. 4669
+Art. 4670
 II. Autres
 décisions
 incidentes
 
-66
 67
 68
 69
+70
 
 1 Les autres décisions incidentes notifiées séparément peuvent faire
 
@@ -1266,7 +1264,7 @@ longue et coûteuse.
 été utilisé, les décisions incidentes en question peuvent être attaquées
 avec la décision finale dans la mesure où elles influent sur le contenu
 de celle-ci.
-Art. 46a70
+Art. 46a71
 Bbis. Déni de
 justice et retard
 injustifié
@@ -1284,30 +1282,30 @@ a.
 
 le Conseil fédéral, selon les art. 72 et suivants;
 
-b.71
+b.72
 
 le Tribunal administratif fédéral conformément aux art. 31 à 34
-de la loi du 17 juin 2005 sur le Tribunal administratif fédéral72;
+de la loi du 17 juin 2005 sur le Tribunal administratif fédéral73;
 
-c.73 les autres autorités désignées comme autorités de recours par
+c.74 les autres autorités désignées comme autorités de recours par
 d’autres lois fédérales;
-d.74 l’autorité de surveillance, si le recours au Tribunal administratif fédéral n’est pas ouvert et que le droit fédéral ne désigne
+d.75 l’autorité de surveillance, si le recours au Tribunal administratif fédéral n’est pas ouvert et que le droit fédéral ne désigne
 aucune autre autorité de recours.
 2 Lorsqu’une autorité de recours qui ne statuerait pas définitivement a,
 
 dans un cas d’espèce, prescrit à une autorité inférieure de prendre une
 décision ou lui a donné des instructions sur le contenu de cette décision, celle-ci doit être déférée directement à l’autorité de recours
 immédiatement supérieure; son attention doit être attirée sur ce point
-dans l’indication des voies de droit.75
-3 …76
+dans l’indication des voies de droit.76
+3 …77
 
-70
 71
 72
 73
 74
 75
 76
+77
 
 18
 
@@ -1332,8 +1330,8 @@ Loi fédérale
 4 Les instructions données par une autorité de recours lorsque celle-ci
 
 statue sur l’affaire et la renvoie à l’autorité inférieure ne sont pas assimilables à des instructions au sens de l’al. 2.
-Art. 47a77
-Art. 4878
+Art. 47a78
+Art. 4879
 D. Qualité
 pour recourir
 
@@ -1372,7 +1370,7 @@ c.
 
 l’inopportunité: ce grief ne peut être invoqué lorsqu’une autorité cantonale a statué comme autorité de recours.
 
-Art. 5079
+Art. 5080
 F. Délai
 de recours
 
@@ -1383,10 +1381,10 @@ tion de la décision.
 
 tout temps.
 
-77
-
 78
+
 79
+80
 
 Introduit par le ch. 1 de l’annexe à la loi du 21 mars 1997 sur l’organisation du
 gouvernement et de l’administration (RS 172.010). Abrogé par le ch. 10 de l’annexe à la
@@ -1403,7 +1401,7 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Procédure administrative
 
-Art. 5180
+Art. 5181
 G. Mémoire
 de recours
 I. …
@@ -1453,10 +1451,10 @@ provisionnelles
 
 une prestation pécuniaire, l’autorité
 inférieure peut y prévoir qu’un recours éventuel n’aura pas d’effet
-suspensif; après le dépôt du recours, l’autorité de recours, son président ou le juge instructeur a la même compétence.81
+suspensif; après le dépôt du recours, l’autorité de recours, son président ou le juge instructeur a la même compétence.82
 
-80
 81
+82
 
 20
 
@@ -1472,7 +1470,7 @@ Loi fédérale
 3 L’autorité de recours, son président ou le juge instructeur peut restituer
 
 l’effet suspensif à un recours auquel l’autorité inférieure l’avait retiré; la
-demande de restitution de l’effet suspensif est traitée sans délai.82
+demande de restitution de l’effet suspensif est traitée sans délai.83
 4 Si l’effet suspensif est arbitrairement retiré ou si une demande de
 
 restitution de l’effet suspensif est arbitrairement rejetée ou accordée
@@ -1481,9 +1479,9 @@ l’autorité a statué répond du dommage qui en résulte.
 5 Sont
 
 réservées les dispositions d’autres lois fédérales prévoyant
-qu’un recours n’a pas d’effet suspensif.83
+qu’un recours n’a pas d’effet suspensif.84
 
-Art. 5684
+Art. 5685
 2. Autres
 mesures
 
@@ -1502,7 +1500,7 @@ recours en donne connaissance sans délai à l’autorité qui a pris la
 décision attaquée et, le cas échéant, aux parties adverses du recourant
 ou à d’autres intéressés, en leur impartissant un délai pour présenter
 leur réponse; elle invite en même temps l’autorité inférieure à produire
-son dossier.85
+son dossier.86
 2 L’autorité de recours peut, à n’importe quel stade de la procédure,
 
 inviter les parties à un échange ultérieur d’écritures ou procéder à un
@@ -1517,14 +1515,11 @@ un nouvel examen de la décision attaquée.
 2 Elle notifie sans délai une nouvelle décision aux parties et en donne
 
 connaissance à l’autorité de recours.
-3 L’autorité de recours continue à traiter le recours, dans la mesure où
 
-la nouvelle décision de l’autorité inférieure ne l’a pas rendu sans objet;
-l’art. 57 est applicable lorsque la nouvelle décision repose sur un état
-82
 83
 84
 85
+86
 
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -1541,6 +1536,10 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Procédure administrative
 
+3 L’autorité de recours continue à traiter le recours, dans la mesure où
+
+la nouvelle décision de l’autorité inférieure ne l’a pas rendu sans objet;
+l’art. 57 est applicable lorsque la nouvelle décision repose sur un état
 de fait notablement modifié ou crée une situation juridique sensiblement différente.
 Art. 59
 V. Récusation
@@ -1549,7 +1548,7 @@ L’autorité de recours ne peut pas confier l’instruction du recours à
 l’autorité inférieure ni à quiconque a participé à l’élaboration de la
 décision attaquée; en outre, l’art. 47, al. 2 à 4, est applicable, lorsque la
 décision attaquée repose sur des instructions de l’autorité de recours.
-Art. 6086
+Art. 6087
 
 VI. Discipline
 
@@ -1590,11 +1589,7 @@ d’une partie.
 
 lorsque celle-ci viole le droit fédéral ou repose sur une constatation
 inexacte ou incomplète des faits: pour inopportunité, la décision attaquée ne peut être modifiée au détriment d’une partie, sauf si la modification profite à la partie adverse.
-3 Si l’autorité de recours envisage de modifier, au détriment d’une
-
-partie, la décision attaquée, elle l’informe de son intention et lui donne
-l’occasion de s’exprimer.
-86
+87
 
 22
 
@@ -1605,6 +1600,10 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Loi fédérale
 
+3 Si l’autorité de recours envisage de modifier, au détriment d’une
+
+partie, la décision attaquée, elle l’informe de son intention et lui donne
+l’occasion de s’exprimer.
 4 Les motifs invoqués à l’appui du recours ne lient en aucun cas l’auto-
 
 rité de recours.
@@ -1633,10 +1632,13 @@ procédure.
 recourant une avance de frais équivalant aux frais de procédure présumés. Elle lui impartit pour le versement de cette créance un délai
 raisonnable en l’avertissant qu’à défaut de paiement elle n’entrera pas
 en matière. Si des motifs particuliers le justifient, elle peut renoncer à
-percevoir la totalité ou une partie de l’avance de frais.87
+percevoir la totalité ou une partie de l’avance de frais.88
 4bis L’émolument d’arrêté est calculé en fonction de l’ampleur et de la
 difficulté de la cause, de la manière de procéder des parties et de leur
 situation financière. Son montant est fixé:
+
+88
+89
 
 a.
 
@@ -1644,32 +1646,12 @@ entre 100 et 5000 francs dans les contestations non pécuniaires;
 
 b.
 
-entre 100 et 50 000 francs dans les autres contestations.88
-
-5 Le Conseil fédéral établit un tarif des émoluments. L’art. 16, al. 1,
-
-let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral89 et
-l’art. 15, al. 1, let. a, de la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral90 sont réservés.91 92
-
-87
-88
-89
-90
-91
-
-92
+entre 100 et 50 000 francs dans les autres contestations.89
 
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 173.32
-RS 173.71
-Nouvelle teneur de la phrase selon le ch. II 7 de la LF du 20 mars 2008 relative à la mise à
-jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
-FF 2007 5789).
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 23
 
@@ -1677,6 +1659,10 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Procédure administrative
 
+5 Le Conseil fédéral établit un tarif des émoluments. L’art. 16, al. 1,
+
+let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral90 et
+l’art. 15, al. 1, let. a, de la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral91 sont réservés.92 93
 Art. 64
 IV. Dépens
 
@@ -1699,30 +1685,15 @@ inférieure a statué répond des dépens mis à la charge de la partie
 adverse déboutée en tant qu’ils se révéleraient irrécouvrables.
 5 Le Conseil fédéral établit un tarif des dépens. L’art. 16, al. 1, let. a,
 
-de la loi du 17 juin 2005 sur le Tribunal administratif fédéral93 est
-réservé.94
+de la loi du 17 juin 2005 sur le Tribunal administratif fédéral94 est
+réservé.95
 Art. 65
 V. Assistance
 judiciaire
 
-1 Après le dépôt du recours, la partie qui ne dispose pas de ressources
-
-suffisantes et dont les conclusions ne paraissent pas d’emblée vouées à
-l’échec est, à sa demande, dispensée par l’autorité de recours, son
-président ou le juge instructeur de payer les frais de procédure.95
-2 L’autorité de recours, son président ou le juge instructeur attribue en
-
-outre un avocat à cette partie si la sauvegarde de ses droits le
-requiert.96
-3 Les
-
-frais et honoraires d’avocat sont supportés conformément à
-l’art. 64, al. 2 à 4.
-
-4 Si la partie indigente revient à meilleure fortune, elle est tenue de
-
-rembourser les honoraires et les frais d’avocat à la collectivité ou à
-l’établissement autonome qui les a payés.
+90
+91
+92
 
 93
 94
@@ -1731,9 +1702,20 @@ l’établissement autonome qui les a payés.
 
 24
 
+1 Après le dépôt du recours, la partie qui ne dispose pas de ressources
+
+suffisantes et dont les conclusions ne paraissent pas d’emblée vouées à
+l’échec est, à sa demande, dispensée par l’autorité de recours, son
+président ou le juge instructeur de payer les frais de procédure.96
+
 RS 173.32
+RS 173.71
+Nouvelle teneur de la phrase selon le ch. II 7 de la LF du 20 mars 2008 relative à la mise à
+jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 173.32
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
@@ -1743,12 +1725,25 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Loi fédérale
 
+2 L’autorité de recours, son président ou le juge instructeur attribue en
+
+outre un avocat à cette partie si la sauvegarde de ses droits le
+requiert.97
+3 Les
+
+frais et honoraires d’avocat sont supportés conformément à
+l’art. 64, al. 2 à 4.
+
+4 Si la partie indigente revient à meilleure fortune, elle est tenue de
+
+rembourser les honoraires et les frais d’avocat à la collectivité ou à
+l’établissement autonome qui les a payés.
 5 Le
 
 Conseil fédéral établit un tarif des honoraires et des frais.
-L’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral97 est réservé.98
+L’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral98 est réservé.99
 
-Art. 6699
+Art. 66100
 K. Révision
 I. Motifs
 
@@ -1779,35 +1774,26 @@ d.
 
 si la Cour européenne des droits de l’homme a constaté, dans
 un arrêt définitif, une violation de la Convention de sauvegarde
-des droits de l’homme et des libertés fondamentales du 4 novembre 1950100 ou de ses protocoles101, pour autant qu’une
+des droits de l’homme et des libertés fondamentales du 4 novembre 1950101 ou de ses protocoles102, pour autant qu’une
 indemnité ne soit pas de nature à remédier aux effets de la violation et que la révision soit nécessaire pour y remédier.
 
 3 Les motifs mentionnés à l’al. 2, let. a à c, n’ouvrent pas la révision
 
 s’ils pouvaient être invoqués dans la procédure précédant la décision
 sur recours ou par la voie du recours contre cette décision.
-Art. 67
-II. Demande
-
-1 La demande doit être adressée par écrit à l’autorité de recours dans
-
-les 90 jours qui suivent la découverte du motif de révision, mais au
-plus tard dix ans après la notification de la décision sur recours.102
-1bis Dans le cas visé à l’art. 66, al. 2, let. d, la demande de révision doit
-être déposée au plus tard 90 jours après que l’arrêt de la Cour européenne des droits de l’homme est devenu définitif au sens de l’art. 44
 97
-98
 
-RS 173.32
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+98
+RS 173.32
 99
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-100 RS 0.101
-101 RS 0.101.06/.093
-102 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+100 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+101 RS 0.101
+102 RS 0.101.06/.093
 
 25
 
@@ -1815,8 +1801,17 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Procédure administrative
 
+Art. 67
+II. Demande
+
+1 La demande doit être adressée par écrit à l’autorité de recours dans
+
+les 90 jours qui suivent la découverte du motif de révision, mais au
+plus tard dix ans après la notification de la décision sur recours.103
+1bis Dans le cas visé à l’art. 66, al. 2, let. d, la demande de révision doit
+être déposée au plus tard 90 jours après que l’arrêt de la Cour européenne des droits de l’homme est devenu définitif au sens de l’art. 44
 de la Convention de sauvegarde des droits de l’homme et des libertés
-fondamentales du 4 novembre 1950103.104
+fondamentales du 4 novembre 1950104.105
 2 Après dix ans, la révision ne peut être demandée qu’en vertu de
 
 l’art. 66, al. 1.
@@ -1846,39 +1841,41 @@ dispositif ou entre le dispositif et les motifs.
 
 tion, fautes de calcul ou autres inadvertances qui n’ont pas d’influence
 sur le dispositif ni sur le contenu essentiel des considérants.
-Art. 70105
+Art. 70106
 M. Cas
 particuliers
 I. …
 
-Art. 71
-II. Dénonciation
-
-1 Chacun peut dénoncer en tout temps à l’autorité de surveillance les
-faits qui appellent dans l’intérêt public une intervention d’office contre
-une autorité.
-2 Le dénonciateur n’a aucun des droits reconnus à la partie.
-
 103
-104
 
-RS 0.101
-Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+104 RS 0.101
+105 Introduit par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-105 Abrogé par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+106 Abrogé par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 26
 
-172.021
-
 Loi fédérale
 
-Chapitre IV Autorités spéciales106
-Art. 71a et 71d107
+172.021
+
+II. Dénonciation
+
+1 Chacun peut dénoncer en tout temps à l’autorité de surveillance les
+
+Art. 71
+faits qui appellent dans l’intérêt public une intervention d’office contre
+une autorité.
+2 Le dénonciateur n’a aucun des droits reconnus à la partie.
+
+Chapitre IV Autorités spéciales107
+Art. 71a et 71d108
 A. …
 
-Art. 72108
+Art. 72109
 B. Conseil
 fédéral
 I. Comme
@@ -1902,7 +1899,7 @@ b.
 
 les décisions rendues en première instance relatives à la composante «prestation» du salaire du personnel de la Confédération.
 
-Art. 73109
+Art. 73110
 b. Autorités
 inférieures
 
@@ -1919,34 +1916,19 @@ c.
 
 des autorités cantonales de dernière instance.
 
-Art. 74110
-c. Subsidiarité du
-recours
-
-106
 107
-
-108
-109
-
-110
-
-Le recours au Conseil fédéral n’est pas recevable contre les décisions
-qui peuvent faire l’objet d’un recours devant une autre autorité fédérale ou d’une opposition.
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
-Introduits par le ch. 3 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+108 Introduits par le ch. 3 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
 Abrogés par le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+109 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. I 1 de la LF du 8 oct. 1999 sur les adaptations de lois de procédure à la
+110 Abrogé par le ch. I 1 de la LF du 8 oct. 1999 sur les adaptations de lois de procédure à la
 nouvelle Constitution fédérale (RO 2000 416; FF 1999 7145). Nouvelle teneur selon le
 ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur
 depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 27
 
@@ -1954,9 +1936,16 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Procédure administrative
 
+Art. 74111
+c. Subsidiarité du
+recours
+
+Le recours au Conseil fédéral n’est pas recevable contre les décisions
+qui peuvent faire l’objet d’un recours devant une autre autorité fédérale ou d’une opposition.
 Art. 75
+
 2. Instruction
-du recours111
+du recours112
 
 1 Le Département fédéral de justice et police instruit l’affaire introduite
 
@@ -1968,8 +1957,8 @@ police.
 3 Le département chargé de l’instruction soumet ses propositions au
 
 Conseil fédéral et exerce, jusqu’à droit connu sur le recours, les pouvoirs du Conseil fédéral en sa qualité d’autorité de recours.
-Art. 76112
-3. Récusation113
+Art. 76113
+3. Récusation114
 
 1 Le membre du Conseil fédéral dont le département a pris la décision
 
@@ -1978,7 +1967,7 @@ attaquée se récuse lorsque le Conseil fédéral statue.
 
 procédure devant le Conseil fédéral et peut en outre prendre part à la
 procédure de consultation prévue à l’art. 54 de la loi du 19 septembre
-1978 sur l’organisation de l’administration114.
+1978 sur l’organisation de l’administration115.
 3 Si de nouveaux éléments de fait ou de droit sont invoqués lors de la
 
 procédure de consultation, le recourant, d’éventuelles parties adverses
@@ -1986,33 +1975,21 @@ ou d’autres intéressés doivent être invités à se prononcer à leur sujet.
 Art. 77
 4. Dispositions
 complémentaires
-de procédure115
-
-Au surplus, les art. 45 à 70 sont applicables.
-
-II. Comme
-juridiction
-unique ou
-de première
-instance116
-
-1 Lorsque le Conseil fédéral statue en instance unique ou en première
-
-Art. 78
-
+de procédure116
 111
 112
 113
 114
-
 115
+
 116
 
 28
 
-instance, le département compétent en la matière lui soumet un projet
-de décision.
+Au surplus, les art. 45 à 70 sont applicables.
 
+Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
@@ -2027,13 +2004,22 @@ Voir actuellement «la LF du 21 mars 1997sur l’organisation du gouvernement et
 l’administration» (RS 172.010).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
 
 172.021
 
 Loi fédérale
 
+Art. 78
+II. Comme
+juridiction
+unique ou
+de première
+instance117
+
+1 Lorsque le Conseil fédéral statue en instance unique ou en première
+
+instance, le département compétent en la matière lui soumet un projet
+de décision.
 2 Ce département exerce jusqu’à la décision les pouvoirs du Conseil
 
 fédéral.
@@ -2041,11 +2027,11 @@ fédéral.
 
 Art. 79
 C. Assemblée
-fédérale117
+fédérale118
 
 1 Le recours à l’Assemblée fédérale est recevable contre les décisions
 
-sur recours et contre d’autres décisions lorsqu’une loi fédérale le prévoit.118
+sur recours et contre d’autres décisions lorsqu’une loi fédérale le prévoit.119
 2 Le recours doit être adressé à l’Assemblée fédérale dans les trente
 
 jours dès la notification de l’arrêté sur recours ou de la décision.
@@ -2059,31 +2045,33 @@ A. Abrogation
 et adaptation
 de dispositions
 
+117
+118
+119
+
+120
+121
+
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 a.
 
 l’art. 23bis de la loi fédérale du 26 mars 1914 sur l’organisation
-de l’administration fédérale119;
+de l’administration fédérale120;
 
 b.
 
 les art. 124 à 134, 158 et 164 de l’Organisation judiciaire du
-16 décembre 1943120;
-
-c.
-
-les dispositions contraires du droit fédéral; sont réservées les
-dispositions complémentaires au sens de l’art. 4.
-
-117
+16 décembre 1943121;
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
-118 Nouvelle teneur selon le ch. I 1 de la LF du 8 oct. 1999 sur les adaptations de lois de
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. I 1 de la LF du 8 oct. 1999 sur les adaptations de lois de
 procédure à la nouvelle Constitution fédérale, en vigueur depuis le 1er mars 2000
 (RO 2000 416 418; FF 1999 7145).
-119 [RS 1 243. RO 1979 114 art. 72 let. a]
-120 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 787, 1977 237 ch. II 3
+[RS 1 243. RO 1979 114 art. 72 let. a]
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 787, 1977 237 ch. II 3
 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718
 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926
 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33
@@ -2102,6 +2090,11 @@ ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
 
 Procédure administrative
 
+c.
+
+les dispositions contraires du droit fédéral; sont réservées les
+dispositions complémentaires au sens de l’art. 4.
+
 Art. 81
 B. Disposition
 transitoire
@@ -2118,20 +2111,20 @@ en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1er octobre 1969121.
+Date de l’entrée en vigueur: 1er octobre 1969122.
 
-Disposition finale de la modification du 18 mars 1994122
+Disposition finale de la modification du 18 mars 1994123
 Le nouveau droit s’applique à tous les recours adressés à l’autorité de
 recours après l’entrée en vigueur de la modification du 18 mars 1994.
 
-Disposition finale de la modification du 17 juin 2005123
+Disposition finale de la modification du 17 juin 2005124
 Durant les dix ans qui suivent l’entrée en vigueur de la présente modification, le Conseil fédéral peut restreindre la possibilité de déposer
 des écrits par voie électronique aux procédures se déroulant devant
 certaines autorités.
 
-121
 122
 123
+124
 
 30
 
