@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "630.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/65781/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12750"
 format: "pdf"
 ---
@@ -25,7 +25,12 @@ Steuerkraft
 1
 
 Die Steuerkraft einer Einwohnergemeinde bemisst sich nach den
-gesamthaft abgerechneten Staatssteuern, eingeschlossen die Nebensteuern, wie Grundstückgewinn-, Handänderungs-, Erbschafts- und
+gesamthaft
+abgerechneten
+Staatssteuern,
+eingeschlossen
+die
+Nebensteuern, wie Grundstückgewinn-, Handänderungs-, Erbschafts- und
 Schenkungssteuern sowie Steuerbussen, geteilt durch die Einwohnerzahl.
 2
 
@@ -94,10 +99,10 @@ Verteilung
 
 Der Ressourcenausgleich wird wie folgt verteilt:5
 a. als Steuerkraftausgleich ein Vorausanteil an jene Einwohnergemeinden,
-die 80 Prozent des Steuerkraft-Mittels aller Einwohnergemeinden aus
+die 85 Prozent des Steuerkraft-Mittels aller Einwohnergemeinden aus
 den zwei Vorjahren nicht erreichen; dabei darf dieser Vorausanteil an
-eine einzelne Einwohnergemeinde höchstens ¼ des gesamten zur
-Verfügung stehenden Finanzausgleichsbeitrages ausmachen;
+eine einzelne Einwohnergemeinde höchstens ein Drittel des gesamten
+zur Verfügung stehenden Finanzausgleichsbeitrags ausmachen;6
 b. der verbleibende Restbetrag:
 ½ nach der unterdurchschnittlichen Steuerkraft, wobei der Vorausanteil
 zum Steuerkraftausgleich voll angerechnet wird,
@@ -106,9 +111,9 @@ zum Steuerkraftausgleich voll angerechnet wird,
 Massgebend für die Verteilung des Lastenausgleichs ist die Differenz
 zwischen Normaufwand- und Normsteuerertrag je Gemeinde. Der
 festgesetzte Betrag wird im Verhältnis dieser Differenz auf die
-beitragsberechtigten Gemeinden verteilt.6
+beitragsberechtigten Gemeinden verteilt.7
 
-Art. 67
+Art. 68
 
 Rechnungswesen
 
@@ -132,7 +137,7 @@ Beitragskürzungen
 
 Der Regierungsrat kann Finanzausgleichsbeiträge kürzen, wenn gegen die
 einheitliche Rechnungsführung bzw. die Abschreibungsvorschriften
-verstossen wird.8
+verstossen wird.9
 2
 
 Der Regierungsrat hat die Finanzausgleichsbeiträge zu kürzen an
@@ -144,10 +149,10 @@ Gemeinden offensichtlich wirtschaftlicher erfüllt werden können;
 c. Ausgaben, Beteiligungen und Beiträge beschliessen, die ausserhalb
 ihres Aufgabenbereichs liegen.
 3
-
 Ein durch Kürzung oder Rückforderung frei werdender Anteil ist nach den
 Finanzausgleichskriterien des betreffenden Verteiljahres auf die übrigen
 Einwohnergemeinden zu verteilen.
+
 Art. 8
 
 Zuständigkeiten
@@ -159,7 +164,7 @@ zustehenden Finanzausgleichsbeiträge fest. Er verfügt allfällige Kürzungen
 nach Art. 7 dieser Verordnung.
 2
 
-Die kantonale Finanzkontrolle überwacht die einheitliche Rechnungsführung der Einwohnergemeinden.9
+Die kantonale Finanzkontrolle überwacht die einheitliche Rechnungsführung der Einwohnergemeinden.10
 
 Finanzausgleichsverordnung
 
@@ -169,7 +174,7 @@ Art. 9
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über die Finanzausgleichsbeiträge an die Einwohnergemeinden (Finanzausgleichsverordnung) vom 13. November 198710 wird
+Die Verordnung über die Finanzausgleichsbeiträge an die Einwohnergemeinden (Finanzausgleichsverordnung) vom 13. November 198711 wird
 aufgehoben.
 Art. 10
 
@@ -194,17 +199,21 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 8
 9
 10
+11
 
 LB XXII, 342; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
 und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), das
 Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006 (ABl 2006, Anhang
-[Abstimmungsvorlage vom 21. Mai 2006, S. 37] und 806)
+[Abstimmungsvorlage vom 21. Mai 2006, S. 73] und 806), und Nachtrag vom
+10. September 2009, in Kraft rückwirkend seit 1. Januar 2009 (ABl 2009, 1548)
 GDB 630.1
 Eingefügt durch Art. 131 Bst. a des Bildungsgesetzes vom 16. März 2006
 Fassung gemäss Art. 27 des Gesetzes über die Aufgabenteilung zwischen Kanton und
 Gemeinden (Finanzpaket) vom 20. September 2001
-Geändert durch Art. 131 Bst. b des Bildungsgesetzes vom 16. März 2006
+Einleitungssatz geändert durch Art. 131 Bst. b des Bildungsgesetzes vom 16. März
+2006
+Geändert durch Nachtrag vom 10. September 2009
 Geändert durch Art. 131 Bst. c des Bildungsgesetzes vom 16. März 2006
 Fassung gemäss Art. 131 Bst. d des Bildungsgesetzes vom 16. März 2006
 Geändert durch Art. 131 Bst. e des Bildungsgesetzes vom 16. März 2006
