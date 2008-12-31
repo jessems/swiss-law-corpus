@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/746"
 title: "Ordonnance du 17 novembre 2004 sur les recueils du droit fédéral et la Feuille fédérale (Ordonnance sur les publications officielles, OPubl)"
 short: "OPubl"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20060101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/746/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-746-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et la Feuille fédérale
 170.512.1
 
 (Ordonnance sur les publications officielles, OPubl)
-du 17 novembre 2004 (Etat le 13 décembre 2005)
+du 17 novembre 2004 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la loi du 18 juin 2004 sur les publications officielles (LPubl)1,
@@ -238,8 +238,9 @@ En cas de publication sous la forme d’un renvoi au sens de l’art. 5 LPubl, l
 compétent quant au fond doit:
 a.
 
-veiller à ce que les textes auxquels on renvoie soient disponibles à tout moment dans les langues officielles requises à compter de la date de la publication dans le RO et à ce qu’une éventuelle version en ligne soit accessible
-gratuitement;
+veiller à ce que les textes auxquels on renvoie soient disponibles à tout
+moment dans les langues officielles requises à compter de la date de la
+publication dans le RO et à ce qu’une éventuelle version en ligne soit accessible gratuitement;
 
 b.
 
@@ -388,6 +389,12 @@ Publications officielles
 publiés dans le RS, les dénominations des unités administratives qui ont été modifiées à la suite de décisions de nature organisationnelle prises par le Conseil fédéral,
 les départements et les offices en vertu de l’art. 8, al. 1, de la loi du 21 mars 1997 sur
 l’organisation du gouvernement et de l’administration5. Les départements communiquent les nouvelles dénominations à la Chancellerie fédérale.
+Art. 16a6
+
+Publication en langue anglaise
+
+Des textes du RS du droit interne de portée majeure ou d’intérêt international sont
+publiés en anglais sous forme électronique et de manière centralisée.
 
 Chapitre 3
 Section 1
@@ -435,10 +442,13 @@ conformément à l’art. 13, al. 3, LPubl, à savoir sous la forme de l’indic
 titre et de l’organisme auprès duquel ils peuvent être obtenus.
 
 5
+6
 
 6
 
 RS 172.010
+Introduit par le ch. 1 de l’annexe à l’O du 29 oct. 2008 sur l’organisation de la
+Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RS 172.210.10).
 
 170.512.1
 
@@ -567,8 +577,16 @@ ligne.
 2 Le RS peut en outre être édité sous la forme d’un support électronique de données
 
 idoine.
+3 La version électronique du RS permet de consulter le droit en vigueur à une date
+
+donnée.7
+
+7
 
 8
+
+Introduit par le ch. 1 de l’annexe à l’O du 29 oct. 2008 sur l’organisation de la
+Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RS 172.210.10).
 
 170.512.1
 
@@ -594,7 +612,7 @@ les langues officielles requises et dans une version finalisée.
 outre être fournis à temps, avant leur entrée en vigueur, à la Direction du droit international public du Département fédéral des affaires étrangères, dans la langue originale et, sous forme électronique, dans les langues officielles requises.
 4 Dans les cas où il n’est pas possible de publier à temps les messages et les rapports
 
-visés à l’art. 149 de la loi du 13 décembre 2002 sur le Parlement6, le service compétent quant au fond est chargé de l’envoi de ces textes aux Services du Parlement.
+visés à l’art. 149 de la loi du 13 décembre 2002 sur le Parlement8, le service compétent quant au fond est chargé de l’envoi de ces textes aux Services du Parlement.
 Art. 31
 
 Textes du droit interne
@@ -605,7 +623,7 @@ vent être disponibles:
 a.
 
 au début de la consultation des offices (art. 4 de l’O du 25 nov. 1998 sur
-l’organisation du gouvernement et de l’administration, OLOGA7), en allemand et en français: les projets d’actes qui font l’objet d’une consultation ou
+l’organisation du gouvernement et de l’administration, OLOGA9), en allemand et en français: les projets d’actes qui font l’objet d’une consultation ou
 à l’appui desquels un message est rédigé;
 
 b.
@@ -630,8 +648,8 @@ Traités internationaux et décisions relevant du droit international
 qu’une version authentique des traités internationaux et des décisions relevant du
 droit international soit rédigée dans une langue officielle.
 
-6
-7
+8
+9
 
 RS 171.10
 RS 172.010.1
@@ -647,7 +665,7 @@ Publications officielles
 langues officielles:
 a.
 
-à l’ouverture de la procédure de co-rapport (art. 5 OLOGA8), dans la perspective de l’approbation des traités ou des décisions concernés: les textes des
+à l’ouverture de la procédure de co-rapport (art. 5 OLOGA10), dans la perspective de l’approbation des traités ou des décisions concernés: les textes des
 traités internationaux et des décisions relevant du droit international que le
 Conseil fédéral a la compétence de conclure seul ou qui doivent être appliqués à titre provisoire;
 
@@ -687,7 +705,7 @@ l’application provisoire est tombée.
 
 l’acte constituant sa base juridique l’est dans le RO.
 
-8
+10
 
 10
 
@@ -703,7 +721,10 @@ Art. 34
 
 Desserte de base
 
-La desserte de base visée à l’art. 17 LPubl porte sur les textes qui doivent être publiés en vertu de la LPubl et sur les outils de recherche essentiels comme les répertoires, les tables des matières, les index et les systèmes de recherche en texte intégral.
+La desserte de base visée à l’art. 17 LPubl porte sur les textes qui doivent être
+publiés en vertu de la LPubl et sur les outils de recherche essentiels comme les
+répertoires, les tables des matières, les index et les systèmes de recherche en texte
+intégral.
 Art. 35
 
 Obtention de données pour un usage personnel
@@ -719,7 +740,7 @@ Obtention de données à des fins d’exploitation
 
 dans la Feuille fédérale (données) peut se faire fournir les données en question par la
 Chancellerie fédérale, contre le paiement d’un émolument, sous une forme électronique structurée. La perception des émoluments est régie par l’ordonnance du
-23 novembre 2005 sur les émoluments des publications9.10 Nul n’a le droit d’exiger
+23 novembre 2005 sur les émoluments des publications11.12 Nul n’a le droit d’exiger
 une mise en forme des données conforme à ses besoins.
 2 Le téléchargement de données en ligne à des fins d’exploitation est gratuit.
 
@@ -731,8 +752,8 @@ Exigences relatives à l’exploitation de données
 
 ces suivantes:
 
-9
-10
+11
+12
 
 a.
 
@@ -746,7 +767,8 @@ distinguent clairement des commentaires ou des adjonctions analogues;
 c.
 
 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
-une publication officielle. Seule la publication opérée par la Chancellerie fédérale fait foi»;
+une publication officielle. Seule la publication opérée par la Chancellerie
+fédérale fait foi»;
 
 d.
 
@@ -754,7 +776,8 @@ les indications données par la Chancellerie fédérale au sujet de la qualité 
 données fournies doivent aussi être publiées;
 
 RS 172.041.11
-Nouvelle teneur de la phrase selon l’art. 8 al. 2 de l’O du 23 nov. 2005 sur les émoluments des publications, en vigueur le 1er janv. 2006 ( RS 172.041.11).
+Nouvelle teneur de la phrase selon l’art. 8 al. 2 de l’O du 23 nov. 2005 sur les
+émoluments des publications, en vigueur le 1er janv. 2006 ( RS 172.041.11).
 
 11
 
@@ -841,7 +864,7 @@ Emoluments
 
 La perception des émoluments pour les abonnements à l’édition imprimée du RO, du
 RS et de la Feuille fédérale ainsi que pour la vente de tirés à part est régie par
-l’ordonnance du 21 décembre 1994 sur les émoluments de l’OCFIM11.
+l’ordonnance du 21 décembre 1994 sur les émoluments de l’OCFIM13.
 Art. 42
 
 Remise gratuite
@@ -861,7 +884,8 @@ Confédération en accord avec la Chancellerie fédérale;
 
 c.
 
-les services de l’administration du Parlement désignés en accord avec la direction des Services du Parlement;
+les services de l’administration du Parlement désignés en accord avec la
+direction des Services du Parlement;
 
 d.
 
@@ -898,7 +922,8 @@ Confédération en accord avec la Chancellerie fédérale;
 
 d.
 
-les services de l’administration du Parlement désignés en accord avec la direction des Services du Parlement;
+les services de l’administration du Parlement désignés en accord avec la
+direction des Services du Parlement;
 
 e.
 
@@ -912,7 +937,7 @@ les tirés à part qu’un par un et que dans des cas précis.
 
 les circonstances le justifient.
 
-11
+13
 
 [RO 1995 153. RO 2005 5433 art. 8 al. 1 let. a]. Voir actuellement l’O du 23 nov. 2005
 sur les émoluments des publications (RS 172.041.11).
@@ -988,33 +1013,36 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 15 juin 1998 sur les publications officielles12;
+l’ordonnance du 15 juin 1998 sur les publications officielles14;
 
 2.
 
 l’ordonnance du 8 avril 1998 concernant la publication électronique de
-données juridiques13.
+données juridiques15.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 7 juin 1937 sur le registre du commerce14
+1. Ordonnance du 7 juin 1937 sur le registre du commerce16
 Art. 119
-...
+…
 
 2. Ordonnance du 3 décembre 1954 sur les émoluments en matière
-de registre du commerce15
+de registre du commerce17
 Art. 15, al. 1, ch. 6 et 7, et al. 3
-...
+…
 
-12
-13
 14
 15
+16
+
+17
 
 [RO 1998 1526, 2000 1294]
 [RO 1998 1492]
-RS 221.411. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 53 573, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 ch. I 36,
+1997 2230, 2004 433 annexe ch. 4 2669 4937 annexe ch. II 1, 2005 4557, 2006 4705
+ch. II 22 5787 annexe 3 ch. II 1. RO 2007 4851 annexe ch. I]
 RS 221.411.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 15
