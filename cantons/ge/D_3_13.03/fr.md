@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 13.03"
 title: "Règlement relatif à l'adaptation au renchérissement des déductions sociales sur la fortune des personnes physiques"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/177666/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/177667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31624"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ Tableau historique
 du 18 mai 2005
 (Entrée en vigueur : 1 er janvier 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 15, alinéas 1 et 3, de la loi sur l'imposition des personnes physiques - Impôt sur la fortune (LIPP-III), du 22 septembre 2000;
-vu l'article 19, alinéa 2, de la loi sur l'imposition des personnes physiques - Détermination du revenu net - Calcul de l'impôt et rabais d'impôt - Compensation des effets de la
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l'article 15, alinéas 1 et 3, de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP-III), du 22 septembre 2000;
+vu l'article 19, alinéa 2, de la loi sur l'imposition des personnes physiques – Détermination du revenu net – Calcul de l'impôt et rabais d'impôt – Compensation des effets de la
 progression à froid (LIPP-V), du 22 septembre 2000,
 arrête :
 
@@ -35,17 +35,17 @@ LIPP-V.
 3 L'année t est celle correspondant à la fréquence d'adaptation fixée à l'article 19, alinéa 2, LIPP-V.
 
 Chapitre II Adaptation quadriennale
-Art. 2 Adaptation 2005
-1 Les déductions sociales prévues à l'article 15, alinéa 1, LIPP-III sont indexées pour l'année fiscale 2005.
+Art. 2 (1) Adaptation 2009
+1 Les déductions sociales prévues à l’article 15, alinéa 1, LIPP-III sont indexées pour l’année fiscale 2009.
 2 Sont applicables, dès cette même année, les montants adaptés comme suit :
-a) 52 000 F pour chaque contribuable marié, célibataire, veuf, séparé ou divorcé; 104 000 F pour les contribuables tenant ménage indépendant avec leur(s) enfant(s) mineur(s)
-considéré(s) comme charge(s) de famille au sens des dispositions qui traitent de l'impôt sur le revenu des personnes physiques;
-b) 26 000 F pour chaque charge de famille au sens des dispositions qui traitent de l'impôt sur le revenu des personnes physiques, la fortune personnelle de l'apprenti ou de
-l'étudiant étant cependant soustraite de cette somme de 26 000 F;
-c) 156 000 F pour les époux dès que l'un des deux conjoints est en âge de bénéficier d'une rente de vieillesse, au sens de la législation fédérale sur l'AVS, ou incapable de
-gagner sa vie pour cause d'invalidité, au sens de la législation fédérale sur l'AI;
-d) 156 000 F pour le contribuable célibataire, veuf, séparé ou divorcé en âge de bénéficier d'une rente vieillesse, au sens de la législation fédérale sur l'AVS, ou incapable de
-gagner sa vie pour cause d'invalidité, au sens de la législation fédérale sur l'AI.
+a) 54 800 F pour chaque contribuable marié, célibataire, veuf, séparé ou divorcé; 109 600 F pour les contribuables tenant ménage indépendant avec leur(s) enfant(s) mineur(s)
+considéré(s) comme charge(s) de famille au sens des dispositions qui traitent de l’impôt sur le revenu des personnes physiques;
+b) 27 400 F pour chaque charge de famille au sens des dispositions qui traitent de l’impôt sur le revenu des personnes physiques, la fortune personnelle de l’apprenti ou de
+l’étudiant étant cependant soustraite de cette somme de 27 400 F;
+c) 164 400 F pour les époux dès que l’un des deux conjoints est en âge de bénéficier d’une rente de vieillesse, au sens de la législation fédérale sur l’AVS, ou incapable de
+gagner sa vie pour cause d’invalidité, au sens de la législation fédérale sur l’AI;
+d) 164 400 F pour le contribuable célibataire, veuf, séparé ou divorcé en âge de bénéficier d’une rente vieillesse, au sens de la législation fédérale sur l’AVS, ou incapable de
+gagner sa vie pour cause d’invalidité, au sens de la législation fédérale sur l’AI.
 
 Chapitre III Dispositions finales et transitoires
 Art. 3 Entrée en vigueur
@@ -64,7 +64,13 @@ physiques
 
 18.05.2005
 
-Modification : néant
+01.01.2005
 
 Entrée en vigueur
-01.01.2005
+
+05.11.2008
+
+01.01.2009
+
+Modification :
+1. n.t. : 2
