@@ -3,92 +3,131 @@ jurisdiction: "FR"
 number: "813.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19679/fr"
+version: "2009-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.11/versions/5456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4553"
-format: "pdf"
+format: "lexwork"
 ---
 
 813.11
-Arrêté
-du 23 juin 1992
 
-d’exécution de dispositions fédérales sur la protection de
-l’air
+Arrêté d'exécution de dispositions fédérales sur la protection de l'air
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 7 octobre 1983 sur la protection de l’environnement
-(LPE), notamment ses articles 11 à 18 et 36 ;
-Vu l’ordonnance fédérale du 16 décembre 1985 sur la protection de l’air
-(OPair) ;
-Vu l’ordonnance fédérale du 25 avril 1990 concernant les contributions
-aux frais des mesures nécessitées par le trafic routier et prises en vertu de
-l’ordonnance sur la protection de l’air ;
-Vu l’ordonnance fédérale du 12 novembre 1997 sur la taxe d’incitation sur
-les composés organiques volatils (OCOV) ;
+du 23.06.1992 (version entrée en vigueur le 01.01.2009)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE), notamment ses articles 11 à 18 et 36;
+
+Vu l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air (OPair);
+
+Vu l'ordonnance fédérale du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV);
+
 Sur la proposition de la Direction des travaux publics,
 
-Arrête :
-Art. 1
-1 Les autorités d’exécution des dispositions fédérales sur la protection de
-l’air sont :
-a) le Conseil d’Etat,
-b) la Direction de l’aménagement, de l’environnement et des
-constructions (ci-après : la Direction),
-c) le Service de l’environnement (ci-après : le Service),
-d) les communes.
-2 Sont réservées les compétences des organes d’exécution prévues par
-l’arrêté concernant le contrôle obligatoire de certaines installations de
-chauffage et de préparation d’eau chaude.
+Arrête:
 
-1
+###### Art. 1
 
-Protection de l'air – A
+<sup>1</sup> Les autorités d'exécution des dispositions fédérales sur la protection de l'air sont:
 
-813.11
+- a) le Conseil d'Etat,
+- b) la Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction),
+- c) le Service de l'environnement (ci-après: le Service),
+- c<sup>bis</sup> ) le Service des forêts et de la faune,
+- c<sup>ter</sup> ) l'Institut agricole de l´Etat de Fribourg (IAG),
+- d) les communes.
 
-Art. 2
-Le Conseil d’Etat est l’autorité d’exécution des mesures contre les
-immissions excessives (art. 31 à 34 OPair).
-Art. 3
-1 La Direction est l’autorité compétente en matière de limitation des
-émissions des installations stationnaires existantes (art. 7 à 11 OPair).
-2 Elle exécute en outre les tâches dévolues aux cantons par l’ordonnance
-fédérale concernant les contributions aux frais des mesures nécessitées par
-le trafic routier et prises en vertu de l’ordonnance sur la protection de l’air.
-3 Elle décide sur préavis des organes administratifs concernés, notamment
-du Service.
-Art. 4
-Le Service exécute toutes les tâches qui ne sont pas expressément confiées
-à un autre organe. Il prépare notamment les décisions d’assainissement et
-conseille les communes dans l’exécution de leurs tâches.
-Art. 4a
-1 Les communes traitent les plaintes relatives à des atteintes nuisibles ou
-incommodantes ; elles procèdent par voie de conciliation. Si une décision
-d’assainissement s’avère nécessaire, elles transmettent le dossier à la
-Direction.
-2 Elles contrôlent le respect de l’article 26a OPair ; le Service leur prête
-son concours en cas de besoin.
-Art. 5
-Les mesures d’application de l’OPair pour les nouvelles installations
-stationnaires et les infrastructures destinées aux transports sont prises dans
-le cadre de la procédure d’autorisation ou d’approbation de ces
-installations.
-Art. 6
-Les décisions prises en application du présent arrêté sont sujettes à recours,
-conformément au code de procédure et de juridiction administrative.
-Art. 7
-...
+<sup>2</sup> Sont réservées les compétences des organes d'exécution prévues par l'arrêté concernant le contrôle obligatoire de certaines installations de chauffage et de préparation d'eau chaude.
 
-2
+###### Art. 2
 
-Protection de l'air – A
+<sup>1</sup> Le Conseil d'Etat est l'autorité d'exécution des mesures contre les immissions excessives (art. 31 à 34 OPair).
 
-813.11
+###### Art. 3
 
-Art. 8
-1 Cet arrêté entre en vigueur le 1er juillet 1992.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+<sup>1</sup> La Direction est l'autorité compétente en matière de limitation des émissions des installations stationnaires existantes (art. 7 à 11 OPair).
 
-3
+<sup>2</sup> Elle est compétente, conformément à l'ordonnance sur le smog hivernal, pour interdire à certaines périodes l'incinération hors installation de déchets naturels au sens de l'article 26b al. 3 OPair.
+
+<sup>3</sup> Elle décide sur préavis des organes administratifs concernés, notamment du Service.
+
+###### Art. 4
+
+<sup>1</sup> Le Service exécute toutes les tâches qui ne sont pas expressément confiées à un autre organe. Il prépare notamment les décisions d'assainissement et conseille les communes dans l'exécution de leurs tâches.
+
+###### Art. 4a
+
+<sup>1</sup> Les communes traitent les plaintes relatives à des atteintes nuisibles ou incommodantes; elles procèdent par voie de conciliation. Si une décision d'assainissement s'avère nécessaire, elles transmettent le dossier à la Direction.
+
+<sup>2</sup> Elles contrôlent le respect des articles 26a et 26b al. 1 OPair pour ce qui a trait à l'incinération de déchets naturels provenant des champs et jardins.
+
+<sup>3</sup> Elles sont compétentes, conformément à l'article 10 al. 1 let. d de la loi du 13 novembre 1996 sur la gestion des déchets (LGD) et à l'article 26b al. 3 OPair, pour limiter ou interdire à certains endroits l'incinération hors installation de déchets naturels provenant des champs et jardins, si des immissions excessives sont à craindre.
+
+###### Art. 4b
+
+<sup>1</sup> Le Service des forêts et de la faune est compétent pour ce qui a trait à l'incinération de déchets naturels provenant des forêts. Il en assure le contrôle et peut délivrer des autorisations au sens de l'article 26b OPair.
+
+<sup>2</sup> L'IAG, qui fait office de service phytosanitaire cantonal au sens de la législation fédérale, ordonne l'incinération de déchets naturels provenant des champs et jardins lorsque aucun autre mode d'élimination n'est admissible d'un point de vue phytosanitaire (art. 26b al. 2 OPair).
+
+###### Art. 5
+
+<sup>1</sup> Les mesures d'application de l'OPair pour les nouvelles installations stationnaires et les infrastructures destinées aux transports sont prises dans le cadre de la procédure d'autorisation ou d'approbation de ces installations.
+
+###### Art. 6
+
+<sup>1</sup> Les décisions prises en application du présent arrêté sont sujettes à recours, conformément au code de procédure et de juridiction administrative.
+
+###### Art. 7 …
+
+###### Art. 8
+
+<sup>1</sup> Cet arrêté entre en vigueur le 1<sup>er</sup> juillet 1992.
+
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+
+**Approbation**
+
+La modification du 30.09.2008 relative aux articles 3 al. 2, 4a al. 2 et 3 et 4b a été approuvée par le Département fédéral de l'environnement, des transports, de l'énergie et de la communication le 20.02.2009.
+
+BL/AGS 1992 f 263 / d 263
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 23.06.1992 | Acte | acte de base | 01.07.1992 | BL/AGS 1992 f 263 / d 263 |
+| 28.04.1998 | Préambule | modifié | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| 28.04.1998 | Art. 1 | modifié | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| 28.04.1998 | Art. 4 | modifié | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| 28.04.1998 | Art. 4a | introduit | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| 28.04.1998 | Art. 7 | abrogé | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4a | modifié | 01.01.2003 | 2002_120 |
+| 30.09.2008 | Préambule | modifié | 01.01.2009 | 2008_104 |
+| 30.09.2008 | Art. 1 | modifié | 01.01.2009 | 2008_104 |
+| 30.09.2008 | Art. 3 | modifié | 01.01.2009 | 2008_104 |
+| 30.09.2008 | Art. 4a | modifié | 01.01.2009 | 2008_104 |
+| 30.09.2008 | Art. 4b | introduit | 01.01.2009 | 2008_104 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 23.06.1992 | 01.07.1992 | BL/AGS 1992 f 263 / d 263 |
+| Préambule | modifié | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| Préambule | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 1 | modifié | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 4 | modifié | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4a | introduit | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
+| Art. 4a | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4a | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 4b | introduit | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 7 | abrogé | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
