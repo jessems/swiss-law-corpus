@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/133572/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/133599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
 format: "pdf"
 ---
 
-Adopté le 07.03.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2008 (en vigueur)
+Adopté le 07.03.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers
@@ -193,13 +193,14 @@ Art. 13
 Organe de révision
 1
 L'organe de révision de l'établissement est nommé par le Conseil d'Etat.
-2
-
-Il doit être particulièrement qualifié, conformément à la législation fédérale.
 
 142.21
 
 Réfugiés, asile
+2
+
+Il doit être particulièrement qualifié, conformément à la législation fédérale.
+
 3
 
 Il est rémunéré par l'établissement.
@@ -255,7 +256,7 @@ Règlement de l'établissement
 L'établissement pourvoit à sa propre organisation.
 2
 
-Il adopte pour ce faire un ou plusieurs règlements internes, approuvés par le Conseil d'Etat.
+Il adopte pour ce faire un ou plusieurs règlements internes A, approuvés par le Conseil d'Etat.
 
 TITRE III
 
@@ -300,15 +301,15 @@ changement de leur situation pouvant entraîner la réduction ou la suppression 
 
 Les autorités administratives communales et cantonales, les employeurs et les organismes s'occupant des bénéficiaires
 fournissent gratuitement à l'établissement les renseignements et pièces nécessaires à la détermination de l'assistance.
-Art. 23
-Subsidiarité
-1
-L'assistance aux demandeurs d'asile est accordée à titre subsidiaire.
 
 142.21
 
 L.aide aux requérants d'asile
 
+Art. 23
+Subsidiarité
+1
+L'assistance aux demandeurs d'asile est accordée à titre subsidiaire.
 2
 
 Dès que le bénéficiaire des prestations acquiert un revenu ou perçoit des prestations d'assurances sociales ou de tiers, il lui
@@ -396,6 +397,11 @@ l'hébergement jusqu'à trois mois.
 
 L'établissement peut expulser les personnes qui demeurent dans ses locaux malgré la fin de la relation d'hébergement. Il
 peut faire appel à la force publique si nécessaire.
+
+142.21
+
+Réfugiés, asile
+
 Art. 32
 Contrôle
 1
@@ -405,10 +411,6 @@ d'hébergement. A cet effet, il est habilité à effectuer des contrôles.
 2
 
 Des visites non annoncées des locaux sont possibles.
-
-142.21
-
-Réfugiés, asile
 
 Art. 33
 Surveillance
@@ -505,16 +507,17 @@ d'assistance fixées par le Conseil d'Etat.
 
 Ces prestations comprennent notamment la fourniture de vêtements ou de meubles aux personnes concernées.
 
+142.21
+
+L.aide aux requérants d'asile
+
 Art. 41
 Restitution
 1
 Lorsque l'assistance prend fin, l'établissement peut exiger la restitution de certaines prestations en nature qu'elle a
 fournies.
 
-142.21
 Chapitre III
-
-L.aide aux requérants d'asile
 
 Prestations financières
 
@@ -599,15 +602,14 @@ Le département exécute les mesures d'aide au retour décidées par la Conféd�
 
 Il peut en outre mettre sur pied des programmes cantonaux ou participer au nom du canton à des programmes
 intercantonaux dans ce domaine.
-3
-
-Dans l'exécution de ces tâches, il peut collaborer avec des organisations internationales, gouvernementales ou non
-gouvernementales.
 
 142.21
 
 Réfugiés, asile
+3
 
+Dans l'exécution de ces tâches, il peut collaborer avec des organisations internationales, gouvernementales ou non
+gouvernementales.
 Art. 53
 Bénéficiaires
 1
@@ -700,6 +702,11 @@ des personnes auxquelles l'établissement a prodigué l'assistance ou l'aide d'u
 
 Sur cette base, le département verse périodiquement à l'établissement le montant lui permettant de couvrir les frais
 mentionnés à l'article 56.
+
+142.21
+
+L.aide aux requérants d'asile
+
 Art. 61
 Adaptation de la subvention en cours d'année
 1
@@ -708,10 +715,6 @@ de la subvention, cette dernière peut être adaptée en cours d'année.
 2
 
 L'adaptation a lieu immédiatement pour les frais visés à l'article 56, 1er tiret.
-
-142.21
-
-L.aide aux requérants d'asile
 
 3
 
@@ -740,9 +743,9 @@ Le déficit du fonds est supporté par l'Etat, en sus de la subvention annuelle.
 Art. 63
 Participation des communes
 1
-La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu du présent titre ainsi que des articles
-7 et 34 à 37 de la présente loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la
-politique sociale A.
+La répartition entre l'Etat et les communes des dépenses et revenus engagés en vertu du présent titre ainsi que des
+articles 7 et 34 à 37 de la présente loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de
+la politique sociale A.
 
 TITRE VIII
 
@@ -798,6 +801,10 @@ Les données transmises à l'établissement en vertu de l'article 67 sont trait�
 Pour le surplus, la loi sur les fichiers informatiques et la protection des données personnelles Aest applicable au traitement
 des données transmises à l'établissement.
 
+142.21
+
+Réfugiés, asile
+
 TITRE X
 
 SANCTIONS ET VOIES DE DROIT
@@ -819,15 +826,10 @@ Art. 70
 Compétence
 1
 L'établissement est compétent pour prononcer les sanctions prévues à l'article précédent.
-
-142.21
-
-Réfugiés, asile
-
 Art. 71
 Contravention
 1
-Celui qui contrevient aux dispositions de la présente loi ou de ses dispositions d'ex¿cution est passible d'une amende de
+Celui qui contrevient aux dispositions de la présente loi ou de ses dispositions d'exécution est passible d'une amende de
 dix mille francs au plus.
 2
 
@@ -851,18 +853,18 @@ L'opposition doit être formée par écrit dans les dix jours dès notification 
 Le directeur statue à bref délai sur l'opposition.
 
 Art. 73
-Recours au département
+Recours au département 2
 1
 Les décisions sur opposition rendues par le directeur de l'établissement peuvent faire l'objet d'un recours au département.
 2
 
-Le recours doit être formé par écrit dans les vingt jours dès notification de la décision sur opposition. Il doit être motivé.
+…
 
 Art. 74
-Recours de droit administratif 1
+Procédure 1, 2
 1
-Les décisions rendues par le département en application de la présente loi, en première instance ou sur recours, peuvent
-faire l'objet d'un recours à la Cour de droit administratif et public.
+Au surplus, la loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi
+qu'aux recours contre dites décisions.
 
 TITRE XI
 
@@ -910,7 +912,7 @@ du 07.03.2006
 ev le 01.09.2006
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 Actes liés
 
 (RA/FAO 15.08.2006)
@@ -970,14 +972,14 @@ modif. en
 
 (RA/FAO 31.10.2006)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.01.2008
 
@@ -1000,9 +1002,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1013,20 +1019,45 @@ Art.
 Alinéa(s)
 2
 
+142.21-03
+
 En vigueur le
-Inconnue
-Inconnue
+
+modif. en
 
 Etat
 Abrogation
 Modification
 
-historique article
-historique article
+(RA/FAO 22.06.2010)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 17.08.2010)
+
+bloc le 15.06.2010
+Actes liés
+Art.
+63
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (LARA)
 
 142.21
+
+en vigueur
+
 lien vers acte en vigueur
 
 Loi sur l'aide aux requérants d'asile et à certaines catégories
@@ -1063,6 +1094,14 @@ lien vers article
 
 Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
+Art. 18
+
+lien vers article
+
+Comm. A : Il s'agit d'un règlement du 7 janvier 2010 d'organisation de l'Etablissement vaudois d'accueil
+des migrants, approuvé par le Conseil d'Etat dans sa séance du 17 mars 2010 et disponiible
+auprès du Service de la population.
+
 Art. 19
 
 lien vers article
@@ -1079,7 +1118,8 @@ Art. 26
 
 lien vers article
 
-Comm. A : L'art. 26 a été annulé par arrêté du 14.09.2006 (FAO 19.09.2006)
+Comm. A : L'art. 26 a été annulé par arrêt de la Cour constitutionnellle du 14.09.2006 (FAO 22.09.2006 ;
+CCST.2006.004).
 
 Art. 32
 
@@ -1092,8 +1132,6 @@ Art. 34
 lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-en vigueur
 
 Art. 48
 
@@ -1123,8 +1161,7 @@ Art. 68
 
 lien vers article
 
-Comm. A : Loi du 25.05.1981 sur les ﬁchiers informatiques et la protection des données personnelles (
-RSV 172.65)
+Comm. A : Loi du 11.09.2007 sur la protection des données personnelles ( RSV 172.65)
 
 Art. 69
 
@@ -1137,3 +1174,9 @@ Art. 71
 lien vers article
 
 Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+
+Art. 74
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
