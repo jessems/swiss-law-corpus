@@ -4,215 +4,126 @@ sr: "741.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731"
 title: "Legge federale del 25 giugno 1976 concernente un contributo alla prevenzione degli infortuni nella circolazione stradale (Legge sul contributo alla prevenzione degli infortuni)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20070101-it-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2731_2731_2731/20090101/it/xml/fedlex-data-admin-ch-eli-cc-1976-2731_2731_2731-20090101-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-concernente un contributo alla prevenzione
-degli infortuni nella circolazione stradale
-
 741.81
+
+Legge federale <br>concernente un contributo alla prevenzione degli infortuni nella circolazione stradale
 
 (Legge sul contributo alla prevenzione degli infortuni)
-del 25 giugno 1976 (Stato 13 giugno 2006)
+
+del 25 giugno 1976 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 37bis della Costituzione federale1;
-visto il messaggio del Consiglio federale del 18 febbraio 19762,
+
+visto l’articolo 37<sup>bis</sup> della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 18 febbraio 1976[^2],
+
 decreta:
 
-Capo primo: Contributo alla prevenzione degli infortuni
-Art. 1
+# Capo primo: Contributo alla prevenzione degli infortuni
 
-Riscossione
+###### Art. 1 Riscossione
 
-1 Il detentore di un veicolo a motore deve pagare annualmente un contributo alla
+<sup>1</sup> Il detentore di un veicolo a motore deve pagare annualmente un contributo alla prevenzione degli infortuni nella circolazione stradale.
 
-prevenzione degli infortuni nella circolazione stradale.
-2 Il contributo ammonta all’1 per cento al massimo del premio netto dell’assicura-
+<sup>2</sup> Il contributo ammonta all’1 per cento al massimo del premio netto dell’assicurazione per la responsabilità civile dei veicoli a motore. È stabilito dal Consiglio federale.
 
-zione per la responsabilità civile dei veicoli a motore. È stabilito dal Consiglio federale.
-3 Gli assicuratori della responsabilità civile riscuotono il contributo unitamente al
-premio e lo versano al «Fondo nazionale per la prevenzione degli infortuni stradali».
-4 La Confederazione, le sue aziende e i suoi stabilimenti sono esonerati dall’obbligo
+<sup>3</sup> Gli assicuratori della responsabilità civile riscuotono il contributo unitamente al premio e lo versano al «Fondo nazionale per la prevenzione degli infortuni stradali».
 
-di contributo. Essi prendono, nel loro ambito, provvedimenti di prevenzione degli
-infortuni.
-Art. 2
+<sup>4</sup> La Confederazione, le sue aziende e i suoi stabilimenti sono esonerati dall’obbligo di contributo. Essi prendono, nel loro ambito, provvedimenti di prevenzione degli infortuni.
 
-Impiego
+###### Art. 2 Impiego
 
-1 I contributi sono impiegati per la prevenzione degli infortuni nella circolazione
+<sup>1</sup> I contributi sono impiegati per la prevenzione degli infortuni nella circolazione stradale.
 
-stradale.
-2 È esclusa la partecipazione alle spese delle misure concernenti l’edilizia stradale e
+<sup>2</sup> È esclusa la partecipazione alle spese delle misure concernenti l’edilizia stradale e la polizia della circolazione.
 
-la polizia della circolazione.
+# Capo secondo: Fondo per la prevenzione degli infortuni stradali
 
-RU 1976 2731
-1
-[CS 1 3]
-2
-FF 1976 I 1085
+###### Art. 3 Istituzione
 
-1
+La Confederazione istituisce, sotto la designazione di «Fondo nazionale per la prevenzione degli infortuni stradali» (detto qui di seguito «Fondo») un ente pubblico con personalità giuridica e con sede in Berna.
 
-741.81
+###### Art. 4 Compiti
 
-Circolazione stradale
+<sup>1</sup> Il Fondo promuove e coordina i provvedimenti per la prevenzione degli infortuni nella circolazione stradale. Può prenderne di moto proprio.
 
-Capo secondo: Fondo per la prevenzione degli infortuni stradali
-Art. 3
+<sup>2</sup> Esso amministra i mezzi di cui dispone, grazie alla riscossione dei contributi, e ne decide l’impiego.
 
-Istituzione
-
-La Confederazione istituisce, sotto la designazione di «Fondo nazionale per la prevenzione degli infortuni stradali» (detto qui di seguito «Fondo») un ente pubblico
-con personalità giuridica e con sede in Berna.
-Art. 4
-
-Compiti
-
-1 Il Fondo promuove e coordina i provvedimenti per la prevenzione degli infortuni
-
-nella circolazione stradale. Può prenderne di moto proprio.
-2 Esso amministra i mezzi di cui dispone, grazie alla riscossione dei contributi, e ne
-
-decide l’impiego.
-Art. 5
-
-Organi
+###### Art. 5 Organi
 
 Gli organi del Fondo sono la commissione amministrativa e la segreteria.
-Art. 6
 
-Commissione amministrativa
+###### Art. 6 Commissione amministrativa
 
-1 La commissione amministrativa è composta di 15 membri al massimo. Il Consiglio
+<sup>1</sup> La commissione amministrativa è composta di 15 membri al massimo. Il Consiglio federale nomina il presidente e gli altri membri. La Confederazione, i Cantoni, le associazioni e le organizzazioni della circolazione stradale come pure gli assicuratori vi sono equamente rappresentati.
 
-federale nomina il presidente e gli altri membri. La Confederazione, i Cantoni, le
-associazioni e le organizzazioni della circolazione stradale come pure gli assicuratori
-vi sono equamente rappresentati.
-2 La commissione amministrativa ha segnatamente le seguenti competenze:
+<sup>2</sup>
 
-a.
+La commissione amministrativa ha segnatamente le seguenti competenze:
 
-emana un regolamento d’organizzazione e un regolamento sull’impiego dei
-contributi alla prevenzione degli infortuni;
+- a. emana un regolamento d’organizzazione e un regolamento sull’impiego dei contributi alla prevenzione degli infortuni;
+- b. stabilisce il preventivo annuo delle spese amministrative;
+- c. esamina e approva i conti e il rapporto annuali;
+- d. decide sull’impiego dei mezzi nel singolo caso;
+- e. presenta al Consiglio federale una proposta per la determinazione del contributo alla prevenzione degli infortuni.
 
-b.
+###### Art. 7 Segreteria
 
-stabilisce il preventivo annuo delle spese amministrative;
+<sup>1</sup> La segreteria è l’organo esecutivo.
 
-c.
+<sup>2</sup> È tenuta dall’Ufficio federale delle strade[^3]. Il Fondo ne assume le spese.[^4]
 
-esamina e approva i conti e il rapporto annuali;
+###### Art. 8 Vigilanza
 
-d.
+<sup>1</sup> Il Fondo sottostà alla vigilanza del Consiglio federale.
 
-decide sull’impiego dei mezzi nel singolo caso;
+<sup>2</sup> Il regolamento d’organizzazione e quello sull’impiego dei contributi alla prevenzione degli infortuni come pure il rapporto e i conti annuali devono essere approvati dal Consiglio federale.
 
-e.
+# Capo terzo: Protezione giuridica, sanzioni
 
-presenta al Consiglio federale una proposta per la determinazione del contributo alla prevenzione degli infortuni.
+###### Art. 9 Protezione giuridica
 
-Art. 7
+<sup>1</sup> Contro le decisioni del Fondo è ammissibile il ricorso al Tribunale amministrativo federale.[^5]
 
-Segreteria
+<sup>2</sup> Per il resto sono applicabili le disposizioni generali sull’amministrazione della giustizia federale.
 
-1 La segreteria è l’organo esecutivo.
-2 È tenuta dall’Ufficio federale delle strade3. Il Fondo ne assume le spese.4
+###### Art. 10[^6] Sorveglianza e sanzioni
 
-3
-4
+<sup>1</sup> L’Autorità federale di vigilanza sui mercati finanziari (FINMA) sorveglia la riscossione e il versamento del contributo alla prevenzione degli infortuni secondo la legislazione sulla sorveglianza degli assicuratori.[^7]
 
-2
+<sup>2</sup> È applicabile l’articolo 86 della legge del 17 dicembre 2004[^8] sulla sorveglianza degli assicuratori.
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo testo giusta il n. I 22 della LF del 9 ott. 1992 concernente la riduzione di aiuti
-finanziari e di indennità, in vigore dal 1° gen. 1993 (RU 1993 325).
+<sup>3</sup> Nel caso di infrazione grave, la FINMA può intimare all’assicuratore di responsabilità civile di rispettare i suoi obblighi, comminandogli la revoca dell’autorizzazione. Se il termine della comminatoria decorre infruttuoso, la FINMA gli revoca l’autorizzazione a esercitare l’assicurazione di responsabilità civile per i veicoli a motore.[^9]
 
-Contributo alla prevenzione degli infortuni - LF
+# Capo quarto: Disposizioni finali
 
-Art. 8
-
-741.81
-
-Vigilanza
-
-1 Il Fondo sottostà alla vigilanza del Consiglio federale.
-2 Il regolamento d’organizzazione e quello sull’impiego dei contributi alla preven-
-
-zione degli infortuni come pure il rapporto e i conti annuali devono essere approvati
-dal Consiglio federale.
-
-Capo terzo: Protezione giuridica, sanzioni
-Art. 9
-
-Protezione giuridica
-
-1 Contro le decisioni del Fondo è ammissibile il ricorso al Tribunale amministrativo
-
-federale.5
-2 Per il resto sono applicabili le disposizioni generali sull’amministrazione della giu-
-
-stizia federale.
-Art. 106
-
-Sorveglianza e sanzioni
-
-1 L’Ufficio federale delle assicurazioni private sorveglia la riscossione e il versamen-
-
-to del contributo alla prevenzione degli infortuni conformemente alla legislazione
-sulla sorveglianza degli assicuratori.
-2 È applicabile l’articolo 86 della legge del 17 dicembre 20047 sulla sorveglianza
-degli assicuratori.
-3 Nel
-
-caso d’infrazione grave, l’Ufficio federale delle assicurazioni private può
-intimare all’assicuratore di responsabilità civile di rispettare i suoi obblighi, comminandogli la revoca dell’autorizzazione. Se il termine della comminatoria decorre
-infruttuoso, l’autorità di sorveglianza gli revoca l’autorizzazione a esercitare l’assicurazione di responsabilità civile per i veicoli a motore.
-
-Capo quarto: Disposizioni finali
-Art. 11
-
-Esecuzione
+###### Art. 11 Esecuzione
 
 Il Consiglio federale emana le disposizioni esecutive.
-Art. 12
 
-Disposizione transitoria
+###### Art. 12 Disposizione transitoria
 
-Il Consiglio federale può, fino alla designazione degli organi del Fondo, delegarne i
-compiti alla fondazione attuale «Fondo per la prevenzione degli infortuni nella circolazione stradale».
-5
-6
-7
+Il Consiglio federale può, fino alla designazione degli organi del Fondo, delegarne i compiti alla fondazione attuale «Fondo per la prevenzione degli infortuni nella circolazione stradale».
 
-Nuovo testo giusta il n. 74 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. II 2 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli
-assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
-RS 961.01
+###### Art. 13 Referendum ed entrata in vigore
 
-3
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-741.81
-Art. 13
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Circolazione stradale
+Data dell’entrata in vigore: 1° gennaio 1977[^10]
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 19778
-
-8
-
-4
-
-DCF del 13 dic. 1976 (RU 1976 2734).
+[^1]: [CS 1 3]
+[^2]: FF 1976 I 1085
+[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+[^4]: Nuovo testo giusta il n. I 22 della LF del 9 ott. 1992 concernente la riduzione di aiuti finanziari e di indennità, in vigore dal 1° gen. 1993 (RU 1993 325).
+[^5]: Nuovo testo giusta il n. 74 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+[^6]: Nuovo testo giusta il n. II 2 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
+[^7]: Nuovo testo giusta il n. 11 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+[^8]: RS 961.01
+[^9]: Nuovo testo giusta il n. 11 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+[^10]: DCF del 13 dic. 1976 (RU 1976 2734).
