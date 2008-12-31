@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.200"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/443/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/95"
 format: "pdf"
 ---
@@ -131,19 +131,24 @@ des Regierungsrats beginnt.
 Die Prüfungskommission setzt sich zusammen aus einer Oberrichterin
 oder einem Oberrichter, der Betreibungsinspektorin oder dem Betreibungsinspektor und einer Betreibungsbeamtin oder einem Betreibungsbeamten sowie zwei Ersatzmitgliedern mit entsprechender beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis.
 3
-Die Prüfungskommission entscheidet über Prüfungsentscheide endgültig.
+… 1)
 § 9
-1
 Für die von der Prüfungskommission durchgeführten Prüfungen werden d) Gebühren und
 Gebühren von Fr. 500.– bis Fr. 2'000.– erhoben. Der Regierungsrat Entschädigungen
 bestimmt innerhalb dieses Rahmens durch Verordnung die Gebühr für die
 einzelnen Prüfungen.
 2
 Der Regierungsrat regelt die Entschädigung der Kommissionsmitglieder.
+1
+
 § 10
 Sind die Betreibungsbeamtin oder der Betreibungsbeamte und die Stell- 5. Stellvertretung
 vertretung infolge Ausstands oder aus einem anderen Grund in der Ausübung des Amts verhindert, bezeichnet die Schuldbetreibungs- und Konkurskommission des Obergerichts die Betreibungsbeamtin oder den
 Betreibungsbeamten eines anderen Betreibungskreises als ausserordentliche Stellvertretung.
+1) Aufgehoben durch Ziff. II./10. des Gesetzes über die Verwaltungsrechtspflege
+
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 361).
 
 3
 
@@ -458,7 +463,7 @@ OR) vom 27. Dezember 1911 5) wird wie folgt geändert:
 3
 
 § 4bis
-Aufgehoben
+Aufgehoben.
 1) AGS Bd. 6 S. 269; Bd. 8 S. 779; Bd. 12 S. 394; 1997 S. 363; 2002 S. 387 (SAR
 
 231.100)
@@ -490,6 +495,6 @@ Vom Bund genehmigt am: 28. November 2005
 
 Inkrafttreten: 1. Januar 2006 1)
 
-1) RRB 10. August 2005 (AGS 2005 S. 564)
+1) RRB vom 10. August 2005 (AGS 2005 S. 564)
 
 10
