@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "426.32"
-title: "Reglement über die Ausbildung an der Bautechnischen Schule (BTS)"
+title: "Reglement über die Ausbildung an der Bautechnischen Schule (BTS) --> 422.12"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23239/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5292"
 format: "pdf"
 ---
@@ -50,15 +50,14 @@ Etudes à l'Ecole technique de la construction – R
 Art. 3
 Conditions d’admission
 La candidature à l’ETC est soumise aux conditions suivantes :
-a) être au bénéfice de la formation préalable requise, au sens de l’article
-4,
+a) être au bénéfice de la formation préalable requise, au sens de l’article 4,
 b) être âgé de 20 ans révolus au début de l’année civile où commence la
 formation, et
 c) avoir accompli l’école de recrues, si l’on est astreint au service
 militaire.
 Art. 4
 Formation préalable
-La formation préalable requise est, en principe, celle de maçon, de
+1 La formation préalable requise est, en principe, celle de maçon, de
 charpentier ou de constructeur de routes, sanctionnée par le certificat
 fédéral de capacité.
 2 La formation de dessinateur en bâtiment ou en génie civil peut également
@@ -71,8 +70,6 @@ le certificat fédéral de capacité peut, exceptionnellement, être prise en
 considération ; dans ce cas, le candidat doit effectuer un stage pratique
 préalable d’au moins un an, dont le programme et la durée sont fixés par la
 direction de l’Ecole d’ingénieurs.
-1
-
 Art. 5
 Décision d’admission
 L’admission à l’ETC est prononcée par la direction de l’Ecole
@@ -99,7 +96,9 @@ Durée des études
 La formation à l’ETC dure six semestres, dont quatre semestres de cours et
 deux semestres de stage pratique.
 Art. 7
+
 Plan d’études
+
 Le plan d’études est établi par la direction de l’Ecole d’ingénieurs,
 conformément aux directives fédérales et après consultation des experts et
 des enseignants de l’ETC ; il indique le nombre de périodes hebdomadaires
@@ -113,12 +112,18 @@ sous la forme d’interrogations écrites ou orales dans toutes les branches du
 plan d’études ; un bulletin de notes leur est délivré à la fin de chaque
 semestre.
 Art. 9
+
 Echelle des notes
-1 L’échelle des notes est la suivante : 6 (excellent) ; 5 (bien) ; 4
-(suffisant) ; 3 (insuffisant) ; 2 (très faible) ; 1 (nul, non exécuté).
+
+1 L’échelle des notes est la suivante : 6 (excellent) ; 5 (bien) ; 4 (suffisant) ;
+
+3 (insuffisant) ; 2 (très faible) ; 1 (nul, non exécuté).
 2 Les notes sont fractionnées en dixièmes de point.
+
 Art. 10
+
 Calcul de la moyenne
+
 La moyenne générale du semestre est calculée en affectant la note de
 chaque branche du coefficient figurant dans le plan d’études.
 Art. 11
@@ -129,12 +134,16 @@ La promotion d’un semestre au suivant fait l’objet d’une décision de la
 direction de l’Ecole d’ingénieurs prise sur la base des résultats obtenus par
 l’étudiant durant le semestre ou lors de l’examen préalable de diplôme.
 Art. 12
+
 b) Au deuxième semestre
+
+1
+
 L’étudiant qui a suivi régulièrement le premier semestre d’études est
 promu au deuxième semestre lorsque la moyenne générale des notes de
 semestre n’est pas inférieure à 4 ; une dérogation à cette règle peut être
-
-1
+accordée par la direction de l’Ecole d’ingénieurs en cas de circonstances
+particulières, par exemple la maladie ou l’accident.
 
 3
 
@@ -142,12 +151,13 @@ Etudes à l'Ecole technique de la construction – R
 
 426.32
 
-accordée par la direction de l’Ecole d’ingénieurs en cas de circonstances
-particulières, par exemple la maladie ou l’accident.
 2 L’étudiant qui n’est pas promu au deuxième semestre doit quitter l’ETC ;
+
 il peut se présenter une nouvelle fois à l’examen d’admission.
 Art. 13
+
 c) Au cinquième semestre
+
 Pour être promu au cinquième semestre, l’étudiant doit :
 a) avoir réussi l’examen préalable de diplôme au terme du deuxième
 semestre,
@@ -168,8 +178,9 @@ Art. 15
 
 b) Modalités
 
-1 L’étudiant doit chercher lui-même sa place de stage. Avant la fin du
+1
 
+L’étudiant doit chercher lui-même sa place de stage. Avant la fin du
 deuxième semestre, il doit soumettre à la direction de l’Ecole d’ingénieurs,
 pour approbation, un contrat de stage établi et signé par le maître de stage.
 2 A la fin du stage, l’étudiant doit présenter à la direction de l’Ecole
@@ -182,18 +193,19 @@ Principe
 Les examens pour l’obtention du diplôme de conducteur de travauxtechnicien ET comprennent un examen préalable et un examen final.
 2 L’examen préalable de diplôme a lieu à la fin du deuxième semestre,
 l’examen final à la fin du sixième semestre d’études.
+3 La direction de l’Ecole d’ingénieurs fixe les dates des examens.
 1
 
 4
 
 Etudes à l'Ecole technique de la construction – R
 
+Art. 17
+
 426.32
 
-3 La direction de l’Ecole d’ingénieurs fixe les dates des examens.
-
-Art. 17
 Admission
+
 Est admis aux examens l’étudiant qui a suivi régulièrement l’enseignement
 de l’ETC.
 Art. 18
@@ -233,20 +245,22 @@ douteuse l’impartialité d’un examinateur ou d’un expert, le président du
 jury décide si celui-ci peut fonctionner.
 2 Si un examinateur ou un expert se récuse ou ne peut fonctionner, le
 président du jury désigne un remplaçant.
-
-5
-
-Etudes à l'Ecole technique de la construction – R
-
-426.32
-
 Art. 20
 Devoir de discrétion
 Les membres du jury sont tenus de garder secret tout ce qui touche aux
 examens, en particulier les questions des épreuves, les notes attribuées et
 les délibérations du jury.
+
+5
+
+Etudes à l'Ecole technique de la construction – R
+
 Art. 21
+
+426.32
+
 Réunions du jury
+
 Le jury se réunit au moins deux fois par session :
 a) la première fois, un mois au moins avant la première épreuve, pour
 choisir les sujets d’examen, régler la présence des experts aux diverses
@@ -255,8 +269,11 @@ des épreuves ;
 b) la seconde fois, après la dernière épreuve, pour fixer les notes
 définitives et décider des réussites et des échecs.
 Art. 22
+
 Epreuves écrites
+
 1 Chaque examinateur présente, à la première séance du jury, un choix de
+
 questions pour l’épreuve écrite de sa branche. Le jury choisit parmi les
 sujets proposés.
 2 Le candidat reçoit par écrit les données nécessaires à l’exécution du
@@ -264,23 +281,37 @@ travail et la liste des documents qu’il doit fournir à la fin de l’épreuve
 3 L’examinateur corrige les travaux et fixe la note d’entente avec le ou les
 experts désignés pour la branche.
 Art. 23
+
 Epreuves orales
+
 1 Les questions de chaque épreuve orale sont établies par l’examinateur ; le
+
 candidat tire au sort sa question.
-2 Le candidat est interrogé par l’examinateur, en présence du ou des
-experts désignés pour la branche.
+2 Le candidat est interrogé par l’examinateur, en présence du ou des experts
+
+désignés pour la branche.
 3 L’examinateur et les experts peuvent compléter l’interrogation par des
+
 questions portant sur toute la matière d’examen.
-4 La note de l’épreuve orale est fixée d’un commun accord par
+La note de l’épreuve orale est fixée d’un commun accord par
 l’examinateur et les experts.
 5 L’examen oral donne lieu à un procès-verbal.
+4
+
 Art. 24
+
 Déroulement des examens
+
+1
+
 Le silence et l’ordre doivent régner durant toutes les épreuves ; les
 candidats ne peuvent ni communiquer entre eux ni quitter leur place sans
 l’autorisation de l’examinateur.
-
-1
+2 Avant chaque épreuve, l’examinateur précise quel matériel et quelle
+documentation le candidat peut utiliser ainsi que le temps dont il dispose
+pour exécuter le travail.
+3 Les travaux écrits sont exécutés sur des feuilles portant le sceau de
+l’Ecole d’ingénieurs ; l’emploi de tout autre papier est interdit.
 
 6
 
@@ -288,21 +319,17 @@ Etudes à l'Ecole technique de la construction – R
 
 426.32
 
-2
-
-Avant chaque épreuve, l’examinateur précise quel matériel et quelle
-documentation le candidat peut utiliser ainsi que le temps dont il dispose
-pour exécuter le travail.
-3 Les travaux écrits sont exécutés sur des feuilles portant le sceau de
-l’Ecole d’ingénieurs ; l’emploi de tout autre papier est interdit.
 4 Les procès-verbaux et travaux écrits sont conservés pendant cinq ans au
+
 moins après la fin de la session.
 Art. 25
 
 Présence aux examens
 
 1 Le candidat se présente aux examens selon l’horaire affiché.
-2 Le candidat qui, pour des raisons majeures, accident ou maladie par
+2
+
+Le candidat qui, pour des raisons majeures, accident ou maladie par
 exemple, doit se retirer avant ou en cours de session peut se présenter à la
 session ordinaire suivante. Les résultats partiels lui restent acquis durant
 une année. Dans des cas exceptionnels, laissés à l’appréciation de la
@@ -310,7 +337,6 @@ direction de l’Ecole d’ingénieurs, un examen interrompu peut être terminé
 hors session.
 3 Le refus de se présenter aux examens et l’abandon sans raison valable en
 cours de session équivalent à un échec.
-
 Art. 26
 
 Publicité des examens
@@ -333,13 +359,20 @@ a) l’annulation du résultat de certaines épreuves, avec renvoi à la session
 suivante,
 b) l’échec du candidat.
 Art. 28
+
 Notes de branche
+
+1
+
 Pour chaque branche, une note est établie sur la base de la note de
 semestre et, le cas échéant, du résultat de l’examen ; les branches prises en
 considération sont celles qui figurent au plan d’études des deux semestres
 précédant l’examen.
-
-1
+2 La note de semestre est la note obtenue dans la discipline considérée au
+terme du dernier semestre où la branche était enseignée.
+3 Pour les branches faisant l’objet d’une épreuve écrite et d’une épreuve
+orale, la note de chaque épreuve compte pour un tiers et la note de semestre
+pour un tiers.
 
 7
 
@@ -347,15 +380,8 @@ Etudes à l'Ecole technique de la construction – R
 
 426.32
 
-2 La note de semestre est la note obtenue dans la discipline considérée au
-
-terme du dernier semestre où la branche était enseignée.
-
-3 Pour les branches faisant l’objet d’une épreuve écrite et d’une épreuve
-
-orale, la note de chaque épreuve compte pour un tiers et la note de
-semestre pour un tiers.
 4 Pour les branches faisant l’objet d’une seule épreuve, orale ou écrite, la
+
 note de l’épreuve compte pour deux tiers et la note de semestre pour un
 tiers.
 5 Pour les autres branches, la note de semestre est seule prise en
@@ -382,40 +408,46 @@ Répétition de l’examen
 Le candidat qui échoue à l’examen préalable ne peut se représenter
 qu’une fois à cet examen ; il doit répéter la première année d’études et
 refaire l’examen dans son entier.
-2 Le candidat qui échoue à l’examen final ne peut se représenter qu’une
-fois à cet examen. Il doit subir une nouvelle fois les épreuves dans toutes
-les branches où il n’a pas obtenu au minimum la note 5. Le jury peut lui
+2 Le candidat qui échoue à l’examen final ne peut se représenter qu’une fois
+à cet examen. Il doit subir une nouvelle fois les épreuves dans toutes les
+branches où il n’a pas obtenu au minimum la note 5. Le jury peut lui
 recommander de répéter, partiellement ou totalement, la troisième année
 d’études.
 3 Sauf dérogation accordée par la direction de l’Ecole d’ingénieurs, la
 répétition d’un examen a lieu lors de la session suivante.
 1
 
-8
-
-Etudes à l'Ecole technique de la construction – R
-
-426.32
-
 Art. 32
 Proclamation des résultats
-1 Les résultats de l’examen final sont communiqués au candidat par la
+Les résultats de l’examen final sont communiqués au candidat par la
 direction de l’Ecole d’ingénieurs, lors de la séance officielle de clôture de
 la session.
 2 Les résultats de l’examen préalable sont communiqués par écrit au
 candidat après la fin de la session.
+1
+
+8
+
+Etudes à l'Ecole technique de la construction – R
+
 Art. 33
+
+426.32
+
 Bulletin de notes
+
+1
+
 Le candidat reçoit un bulletin, signé par le directeur de l’Ecole
 d’ingénieurs, sur lequel figurent les notes de branche, la moyenne de
 l’examen et le résultat : réussite ou échec.
 2 Le bulletin de l’examen de diplôme contient une moyenne finale de
 diplôme, établie à partir de la moyenne de l’examen final, affectée du
 coefficient 3, et de celle de l’examen préalable, affectée du coefficient 1.
-1
-
 Art. 34
+
 Diplôme
+
 Le candidat qui a réussi l’examen final a le droit de porter publiquement le
 titre de conducteur de travaux diplômé-technicien ET. Le diplôme lui est
 délivré par la Direction de l’économie et de l’emploi et il est signé par le
@@ -433,10 +465,23 @@ direction de l’Ecole d’ingénieurs.
 réclamation au jury d’examen ; la réclamation, écrite et motivée, est
 adressée au président du jury, dans les cinq jours dès la communication du
 bulletin de notes.
-3 L’évaluation du travail, du comportement ou des aptitudes d’un étudiant
-ne peut être revue que sous l’angle de l’arbitraire.
+3…
 4 A moins de circonstances spéciales, dont le réclamant doit être avisé,
 l’autorité de réclamation statue dans un délai de vingt jours.
+Art. 36
+
+Recours
+
+1 Toute décision prise sur réclamation peut, dans les dix jours, faire l’objet
+
+d’un recours de l’étudiant à la Direction de l’économie et de l’emploi.
+2 La décision de la direction peut faire l’objet d’un recours au Tribunal
+
+cantonal.
+Art. 37
+Indication des voies de droit
+Toute décision écrite affectant ou pouvant affecter le statut d’un étudiant
+doit indiquer la voie et le délai de réclamation ou de recours.
 
 9
 
@@ -444,16 +489,6 @@ Etudes à l'Ecole technique de la construction – R
 
 426.32
 
-Art. 36
-Recours
-1 Toute décision prise sur réclamation peut, dans les dix jours, faire l’objet
-d’un recours de l’étudiant à la Direction de l’économie et de l’emploi.
-2 La décision de la direction peut faire l’objet d’un recours au Tribunal
-cantonal.
-Art. 37
-Indication des voies de droit
-Toute décision écrite affectant ou pouvant affecter le statut d’un étudiant
-doit indiquer la voie et le délai de réclamation ou de recours.
 6. Dispositions finales
 Art. 38
 Abrogation
