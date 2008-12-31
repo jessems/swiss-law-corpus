@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der dem Lotteriefonds zufliessenden Erträge"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1166/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "pdf"
 ---
@@ -23,32 +23,24 @@ erlässt nachfolgende Verordnung: 3)
 
 A. Beiträge
 Ziff. 1
-1
 Allgemeines
-Lotteriegelder sind wirtschaftlich einzusetzen.
-2
+Die Mittel aus dem Lotteriefonds sind wirtschaftlich einzusetzen. 4)
 Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus
 dem Lotteriefonds.
-Ziff. 2
 1
-Die Verwendung von Lotteriegeldern zur Erfüllung öffentlich-rechtli- Verwendungszweck der
-cher gesetzlicher Verpflichtungen ist ausgeschlossen.
-Lotteriegelder 4)
 2
-Beiträge können ausgerichtet werden zur Realisierung von Projekten, die
-gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können
-Lotteriegelder verwendet werden für
-a) die Durchführung von Produktionen und kulturellen Anlässen;
+
 1) Fassung
 
 gemäss § 20 Abs. 2 der Verordnung über die Verwaltung des
-Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 344).
+Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 344).
 2) SAR 612.110
 3) Fassung gemäss § 20 Abs. 2 der Verordnung über die Verwaltung des
-Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 344).
-4) Vgl. auch Art. 5 des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 (SR 935.51).
+Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 344).
+4) Fassung gemäss Verordnung vom 27. August 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 489).
 
 1
 
@@ -56,24 +48,27 @@ Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005 (AGS
 
 V Lotteriefonds
 
-b)
-c)
-d)
-e)
-f)
+Ziff. 2
+1
+VerwendungsDie Verwendung von Mitteln aus dem Lotteriefonds zur Erfüllung
+zweck der Mittel
+öffentlich-rechtlicher gesetzlicher Verpflichtungen ist ausgeschlossen. 3)
+aus dem
+Lotteriefonds 1) 2) 2 Beiträge können ausgerichtet werden zur Realisierung von Projekten, die
+gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können
+Mittel aus dem Lotteriefonds verwendet werden für 4)
+a) die Durchführung von Produktionen und kulturellen Anlässen;
+b) kulturelle Einrichtungen und Publikationen;
+c) die Denkmalpflege, Archäologie und den Ortsbildschutz;
+d) den Natur- und Umweltschutz;
+e) die Katastrophenhilfe, die humanitäre Hilfe und Projekte der Entwicklungszusammenarbeit;
+f) wissenschaftliche und soziale Projekte von allgemeinem Interesse.
 
 Grundsätze für
 die Ausrichtung
 von Beiträgen
 
-kulturelle Einrichtungen und Publikationen;
-die Denkmalpflege, Archäologie und den Ortsbildschutz;
-den Natur- und Umweltschutz;
-die Katastrophenhilfe, die humanitäre Hilfe und Projekte der Entwicklungszusammenarbeit;
-wissenschaftliche und soziale Projekte von allgemeinem Interesse.
-
 Ziff. 3
-1
 Beiträge aus dem Lotteriefonds werden in der Regel nur ausgerichtet
 a) an Vorhaben im Kanton Aargau mit regionaler oder gesamtkantonaler Bedeutung;
 b) an Vorhaben ausserhalb des Kantonsgebietes, wenn sie für den Kanton Aargau oder gesamtschweizerisch von erheblicher Bedeutung
@@ -91,27 +86,38 @@ wiederkehrende Leistungen werden nicht gewährt.
 4
 Beiträge können auch in Form von zinslosen oder verzinslichen Darlehen gewährt werden. Die Verzinsung richtet sich nach den Bestimmungen
 des Finanzhaushaltsrechts.
+1
 
-B. Verfahren
+1) Vgl. auch Art. 5 des Bundesgesetzes betreffend die Lotterien und die gewerbs-
 
-Beitragsgesuch
+mässigen Wetten vom 8. Juni 1923 (SR 935.51).
+2) Fassung gemäss Verordnung vom 27. August 2008, in Kraft seit 1. Januar 2009
+
+(AGS 2008 S. 489).
+3) Fassung gemäss Verordnung vom 27. August 2008, in Kraft seit 1. Januar 2009
+
+(AGS 2008 S. 489).
+4) Fassung des Einleitungssatzes gemäss Verordnung vom 27. August 2008, in
+
+Kraft seit 1. Januar 2009 (AGS 2008 S. 489).
 
 2
 
+V Lotteriefonds
+
+611.115
+
+B. Verfahren
 Ziff. 4
 1
-Das Gesuch um einen Beitrag aus dem Lotteriefonds ist dem Regierungsrat oder dem zuständigen Departement einzureichen.
+Das Gesuch um einen Beitrag aus dem Lotteriefonds ist dem Regie- Beitragsgesuch
+rungsrat oder dem zuständigen Departement einzureichen.
 2
 Dem Gesuch sind alle sachdienlichen Unterlagen, mindestens aber ein
 Kostenvoranschlag und ein Finanzierungsplan beizulegen. Es ist anzugeben, an welche Stellen ebenfalls Beitragsgesuche gerichtet wurden.
 3
 Das zuständige Departement prüft die Unterlagen auf Vollständigkeit
 und kann die Vorlage weiterer Unterlagen wie Statuten, Jahresrechnungen, Pläne, Verträge usw. verlangen.
-
-V Lotteriefonds
-
-611.115
-
 Ziff. 5
 Auf Gesuche, die gestellt werden, nachdem das zu unterstützende Vor- Nachträgliche
 Gesuche
@@ -143,57 +149,73 @@ Nach Abschluss der Veranstaltung ist dem in der Beitragszusicherung
 genannten zuständigen Departement eine Abrechnung vorzulegen. Die
 definitive Festlegung des Beitrags erfolgt gestützt auf die Abrechnung
 und allfällige weitere Abklärungen durch das Departement.
-Ziff. 8
-Das zuständige Departement überprüft die Einhaltung allfälliger Bedin- Auszahlung
-gungen und Auflagen und beauftragt anschliessend die zuständige Zen- der Beiträge
-trale Rechnungsstelle mit der Beitragsauszahlung.
-Ziff. 9
-1
-Das zuständige Departement sorgt für die Überprüfung einer zweckmäs- Kontrolle
-sigen Verwendung der gewährten Beiträge.
-2
-Es ist zur Überprüfung aller subventionierten Objekte und Veranstaltungen befugt und kann die Vorlage aller zweckdienlichen Unterlagen verlangen.
-3
-Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
+
 3
 
 611.115
 
 V Lotteriefonds
 
+Auszahlung
+der Beiträge
+
+Ziff. 8
+Das zuständige Departement überprüft die Einhaltung allfälliger Bedingungen und Auflagen und beauftragt anschliessend die zuständige Zentrale Rechnungsstelle mit der Beitragsauszahlung.
+
+Kontrolle
+
+Ziff. 9
+1
+Das zuständige Departement sorgt für die Überprüfung einer zweckmässigen Verwendung der gewährten Beiträge.
+2
+Es ist zur Überprüfung aller subventionierten Objekte und Veranstaltungen befugt und kann die Vorlage aller zweckdienlichen Unterlagen verlangen.
+3
+Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
+
 C. Organisation
 
 Zuständigkeiten
-des
-Regierungsrates
-
-Zuständigkeiten
-der
-Departemente,
-der Staatskanzlei
-oder des
-Obergerichts
+des Regierungsrates
 
 Ziff. 10
 Der Regierungsrat
 a) befindet über alle Beitragsgesuche;
-b) genehmigt die Finanzplanung mit den Jahresschwerpunkten und legt
+b) 1) genehmigt die Finanzplanung mit den Jahresschwerpunkten und legt
 das jährliche Rahmenbudget für einzelne Bereiche fest, insbesondere
 für
-– Kunst,
-– Erziehung und Kultur,
-– Theater, Film und Musik,
-– Denkmalpflege und Archäologie,
-– Natur, Umwelt und Landschaft,
-– Entwicklungszusammenarbeit und humanitäre Hilfe,
-– Soziale Wohlfahrt und Gesundheit;
+1. Kultur,
+– Kultur allgemein
+– Kunst
+– Theater, Film und Musik
+2. Denkmalpflege und Archäologie,
+3. Jugend und Erziehung,
+4. Bildung und Forschung,
+5. Umwelt und Entwicklungshilfe,
+– Natur, Umwelt und Landschaft
+– Entwicklungszusammenarbeit und humanitäre Hilfe
+6. Sozialwesen (Soziale Wohlfahrt),
+7. Gesundheit,
+8. Übrige gemeinnützige Projekte;
 c) bestimmt das für die Federführung eines Bereichs zuständige Departement;
+
+1) Fassung gemäss Verordnung vom 27. August 2008, in Kraft seit 1. Januar 2009
+
+(AGS 2008 S. 489).
+
+4
+
+V Lotteriefonds
+
+611.115
+
 d) 1) genehmigt die Jahresrechnung und orientiert den Grossen Rat zusammen mit der Vorlage des Jahresberichts in den Grundzügen über
-die Verwendung der Lotteriegelder.
+die Verwendung der Mittel aus dem Lotteriefonds.
 Ziff. 11
+Zuständigkeiten
 Die Departemente, die Staatskanzlei oder das Obergericht
-a) stellen dem Regierungsrat mittels Einzelvortrag Antrag zu Gesuchen
+der Departea) stellen dem Regierungsrat mittels Einzelvortrag Antrag zu Gesuchen mente, der Staatskanzlei oder des
 um Ausrichtung von Beiträgen über Fr. 300'000.– im Einzelfall;
+Obergerichts
 b) können dem Regierungsrat mittels Sammelvortrag, in der Regel
 höchstens viermal pro Jahr, Antrag zu Gesuchen um Ausrichtung von
 Beiträgen bis zu Fr. 300'000.– im Einzelfall stellen;
@@ -205,61 +227,66 @@ e) weisen ungenügend dokumentierte Gesuche zur Vervollständigung
 an die Gesuchstellenden zurück;
 f) können offensichtlich aussichtslose Gesuche mit entsprechender
 Begründung zurückweisen.
-
-1) Fassung
-
-gemäss § 20 Abs. 2 der Verordnung über die Verwaltung des
-Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 344).
-
-4
-
-V Lotteriefonds
-
-611.115
-
 Ziff. 12
 Das Departement Finanzen und Ressourcen verwaltet den Lotteriefonds Zuständigkeiten
-des
-und 2)
-Departementes
-a) stellt dem Regierungsrat Antrag über die Festlegung der Jahres- Finanzen und1)
-Ressourcen
+des Departeund 3)
+mentes Finanzen
+a) stellt dem Regierungsrat Antrag über die Festlegung der Jahres- und
+Ressourcen 2)
 schwerpunkte und des Rahmenbudgets;
-b) legt jeweils zum Jahresbeginn dem Regierungsrat eine Gesamtübersicht über die geplanten Einnahmen und Ausgaben sowie über
-die hängigen Verpflichtungen vor;
-c) 3) erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen
+b) 4) legt jeweils zum Jahresbeginn dem Regierungsrat eine Gesamtübersicht über die geplanten Erträge und Aufwendungen sowie über die
+hängigen Verpflichtungen vor;
+c) 1) erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen
 und unterbreitet sie dem Regierungsrat zusammen mit dem
 Jahresbericht zur Genehmigung.
 
+1) Fassung gemäss Verordnung vom 27. August 2008, in Kraft seit 1. Januar 2009
+
+(AGS 2008 S. 489).
+gemäss Ziff. 23. der Verordnung 2 über die Umsetzung der
+Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006
+(AGS 2005 S. 761).
+3) Fassung des Einleitungssatzes gemäss § 20 Abs. 2 der Verordnung über die
+Verwaltung des Vermögens (VVV) vom 29. Juni 2005, in Kraft seit
+1. September 2005 (AGS 2005 S. 345).
+4) Fassung gemäss Verordnung vom 27. August 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 489).
+2) Fassung
+
+5
+
+611.115
+
+V Lotteriefonds
+
 D. Schluss- und Übergangsbestimmungen
+
+Kürzung,
+Verweigerung
+oder Rückforderung von
+Beiträgen
+
+Übergangsbestimmung
+
+Inkrafttreten
+
 Ziff. 13
 1
-Werden Vorschriften dieser Richtlinie missachtet oder Beiträge zu Kürzung,
-Unrecht beansprucht, können Beitragsleistungen gekürzt, verweigert oder Verweigerung
-oder
+Werden Vorschriften dieser Richtlinie missachtet oder Beiträge zu
+Unrecht beansprucht, können Beitragsleistungen gekürzt, verweigert oder
 zurückverlangt werden.
-Rückforderung
-von Beiträgen
 2
 Die strafrechtliche Ahndung bleibt vorbehalten.
 Ziff. 14
-Diese Richtlinie findet Anwendung auf alle nach ihrem Inkrafttreten ein- Übergangsbestimmung
-gereichten Beitragsgesuche.
+Diese Richtlinie findet Anwendung auf alle nach ihrem Inkrafttreten eingereichten Beitragsgesuche.
 Ziff. 15
-Diese Richtlinie ist in der Gesetzessammlung zu publizieren. Sie tritt am Inkrafttreten
+Diese Richtlinie ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 2000 in Kraft.
 
 1) Fassung
 
-gemäss Ziffer 23 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 761).
-2) Fassung des Einleitungssatzes gemäss § 20 Abs. 2 der Verordnung über die
-Verwaltung des Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1.
-September 2005 (AGS 2005 S. 345).
-3) Fassung gemäss § 20 Abs. 2 der Verordnung über die Verwaltung des
-Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 345).
+gemäss § 20 Abs. 2 der Verordnung über die Verwaltung des
+Vermögens (VVV) vom 29. Juni 2005, in Kraft seit 1. September 2005
+(AGS 2005 S. 345).
 
-5
+6
