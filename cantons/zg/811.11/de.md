@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.11"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110062/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20611"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Verfassung des Kantons Zug vom 31. Jan. 1894 (BGS 111.1; KV).
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.11
 2. Abschnitt
@@ -137,7 +137,7 @@ Art. 17 Abs. 1 StFV
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.11
 4. Abschnitt
@@ -231,7 +231,7 @@ Art. 4 Schall- und Laserverordnung
 2)
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.11
 7. Abschnitt
@@ -239,8 +239,7 @@ Umweltgefährdende Stoffe1)
 § 10
 Besondere Bewilligungen und Massnahmen
 1
-Fachbewilligungen für die Verwendung von Holzschutz- und Pflanzenbehandlungsmitteln werden vom Amt für Lebensmittelkontrolle2) unter Mitteilung an das Amt für Umweltschutz und die kantonale Zentralstelle für
-Pflanzenschutz ausgestellt3).
+Fachbewilligungen für die Verwendung von Holzschutz- und Pflanzenbehandlungsmitteln werden vom Amt für Verbraucherschutz2) unter Mitteilung an das Amt für Umweltschutz und die kantonale Zentralstelle für Pflanzenschutz ausgestellt3).
 2
 Fachbewilligungen für die Verwendung von Pflanzenbehandlungsmitteln in der Landwirtschaft werden von der kantonalen Zentralstelle für Pflanzenschutz ausgestellt4). Die gleiche Stelle ist Prüfungsstelle und dementsprechend für die Organisation, Durchführung und Koordination der Prüfungen
 zuständig.
@@ -254,10 +253,11 @@ Abnahmeverträge über die Verwertung von Hofdünger bedürfen der Zustimmung de
 8. Abschnitt
 Getränkeverpackungen 9)
 § 11
-Aufgabe des Amtes für Lebensmittelkontrolle2)
-Das Amt für Lebensmittelkontrolle2) überwacht den Vollzug der Verordnung über Getränkeverpackungen.
+Aufgabe des Amtes für Verbraucherschutz2)
+Das Amt für Verbraucherschutz2) überwacht den Vollzug der Verordnung
+über Getränkeverpackungen.
 Verordnung über umweltgefährdende Stoffe vom 9. Juni 1986 (SR 814.013; StoV); § 15 EG USG.
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
 3)
 Art. 45 StoV
 4)
@@ -327,7 +327,7 @@ Art. 9 TVA; § 19 EG USG
 1)
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.11
 a) unverschmutztes Aushub- und Abraummaterial;
@@ -414,7 +414,7 @@ Art. 29 TVA
 2)
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.11
 § 21
