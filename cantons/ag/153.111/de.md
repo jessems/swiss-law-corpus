@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/3742/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "pdf"
 ---
@@ -118,20 +118,19 @@ Genehmigung der Vereinigung und Auflösung von Familienausgleichskassen,
 Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden
 AG und der Psychiatrischen Dienste Aargau AG; 2)
 
-f)
-
-an das Departement Bau, Verkehr und Umwelt: 3)
+f) 3) an das Departement Bau, Verkehr und Umwelt:
 Erwerb und Veräusserung von Liegenschaften bis zum Preise von
 Fr. 20'000.–,
 Genehmigung von Abrechnungen über Strassenbauten,
-… 4)
-… 5)
-… 6)
 Genehmigung der kommunalen Abwasserpläne,
-Genehmigung von Reglementen und Vorschriften der Gemeinden
-betreffend Wasserversorgung,
-Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 7),
+Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 4),
 Entscheid über Einsprachen und bereinigte Bauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 100'000.–,
+Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den
+Natur- und Landschaftsschutz vom 26. Februar 1985 5),
+Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum
+Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977 6), § 10 des Dekrets über
+den Schutz der Reuss und ihrer Ufer vom 17. März 1966 7), § 11 des
+Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilersee-
 
 1) Fassung
 
@@ -140,16 +139,13 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 353).
 2) Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS
 2007 S. 22).
-3) Fassung gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 743).
-4) Aufgehoben durch Ziff. II./3. der Wassernutzungsverordnung (WnV) vom 23.
-April 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 239).
-5) Aufgehoben durch Ziff. II./3. der Wassernutzungsverordnung (WnV) vom 23.
-April 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 239).
-6) Aufgehoben durch Ziff. II./3. der Wassernutzungsverordnung (WnV) vom 23.
-April 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 239).
-7) SAR 761.600
+3) Fassung gemäss Ziff. 2. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 448).
+4) SAR 761.600
+5) SAR 785.110
+6) SAR 787.320
+7) SAR 761.520
 
 3
 
@@ -157,13 +153,8 @@ April 2008, in Kraft seit 1. September 2008 (AGS 2008 S. 239).
 
 Kompetenzdelegationen des Regierungsrates
 
-Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den
-Natur- und Landschaftsschutz vom 26. Februar 1985 1),
-Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum
-Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977 2), § 10 des Dekrets über
-den Schutz der Reuss und ihrer Ufer vom 17. März 1966 3), § 11 des
-Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 4) und § 13 des Dekrets über den
-Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989 5) bis zu einer Höhe von
+schutzdekret) vom 13. Mai 1986 1) und § 13 des Dekrets über den
+Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989 2) bis zu einer Höhe von
 Fr. 10'000.–,
 Beschluss über Ausgaben für Einzelmassnahmen technischer Natur
 zu Gunsten des öffentlichen Verkehrs bis zum Betrag von
@@ -172,7 +163,7 @@ Bestimmung der Präsidentin oder des Präsidenten der Kommission
 für Landschafts- und Ortsbildschutz,
 Bewilligung von Globalkrediten bis 3 Mio. Franken für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und
 Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des
-Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 6),
+Gesetzes für die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 3),
 Rodungsbewilligungen,
 Bewilligung zu zweckentfremdenden Entnahmen aus der Forstreserve,
 Entscheid über Einlagen und Entnahmen betreffend den kantonalen
@@ -180,21 +171,27 @@ Aufforstungsfonds,
 Bewilligung der Veräusserung von Gemeinde-, Gerechtigkeits- und
 Genossenschaftswaldungen,
 Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG, der Axpo Holding AG und der
-BDWM Transport AG; 7)
+BDWM Transport AG;
 g)
 
 an das zuständige Departement, unter Vorbehalt der Zustimmung
 der Finanzverwaltung:
 
-1) SAR 785.110
-2) SAR 787.320
-3) SAR 761.520
-4) SAR 787.350
-5) SAR 761.530
-6) SAR 751.100
-7) Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS
+Bewilligung von unbezahltem Urlaub an Beamte und Lehrer, Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
+Besoldungsbezug während Krankheit und Unfall;
+... 4)
+5)
+h) an das zuständige Departement:
 
-2007 S. 22).
+1) SAR 787.350
+2) SAR 761.530
+3) SAR 751.100
+4) Aufgehoben durch § 17 Abs. 1 der Verordnung über Spesen, Sitzungsgelder
+
+und übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001
+(AGS 2001 S. 20).
+5) Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+2009 (AGS 2008 S. 523).
 
 4
 
@@ -202,42 +199,49 @@ Kompetenzdelegationen des Regierungsrates
 
 153.111
 
-Bewilligung von unbezahltem Urlaub an Beamte und Lehrer, Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
-Besoldungsbezug während Krankheit und Unfall;
-... 1)
-h) 2) an das zuständige Departement:
 Wahl von Mitgliedern in bestehende regierungsrätliche Kommissionen mit beratender Funktion,
-Einsetzung von Kommissionen im Sinne von § 34 Abs. 3 des Organisationsgesetzes,
-Ermächtigungen im Sinne von § 31 Abs. 1 des Organisationsgesetzes.
+Einsetzung von Kommissionen gemäss § 34 Abs. 3 des Organisationsgesetzes;
+i) 1) an die Staatskanzlei:
+Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des
+Gesetzes über die politischen Rechte (GPR) vom 10. März 1992 2).
 2
-Die gestützt auf die vorstehende Kompetenzdelegation getroffenen
-Verfügungen sind mittels Verwaltungsbeschwerde innert 20 Tagen seit
+Die gestützt auf die vorstehende Kompetenzdelegation getroffenen Verfügungen sind mittels Verwaltungsbeschwerde innert 30 Tagen seit
 Zustellung an den Regierungsrat weiterziehbar, sofern nicht nachfolgend
-in § 2 eine Ausnahme statuiert wird.
+in § 2 eine Ausnahme statuiert wird. 3)
 3
 Können sich die Departemente bei den zustimmungsbedürftigen
-Geschäften nicht einigen, entscheidet der Regierungsrat. 3)
+Geschäften nicht einigen, entscheidet der Regierungsrat. 4)
 § 2
-Gemäss § 47 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 4) und § 13 Abs. 2 des
-Organisationsgesetzes (Gesetz über die Organisation des Regierungsrates
-und der kantonalen Verwaltung) vom 26. März 1985 5) delegiert der
-Regierungsrat seine Kompetenz zur Beurteilung von Beschwerden in den
-nachfolgenden Fällen an die Departemente; wo die angefochtenen Verfügungen und Entscheide auf verbindlichen Weisungen oder Teilverfügungen von Organen des betreffenden Departementes beruhen, bleibt es bei
-der Zuständigkeit des Regierungsrates. 6) Soweit die Departemente erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz.
+Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 5) und
+§ 13 Abs. 2 des Organisationsgesetzes delegiert der Regierungsrat seine
+Kompetenz zur Beurteilung von Beschwerden in den nachfolgenden
+Fällen an die Departemente; wo die angefochtenen Verfügungen und
+Entscheide auf verbindlichen Weisungen oder Teilverfügungen von Organen des betreffenden Departements beruhen, bleibt es bei der Zuständigkeit des Regierungsrats. Soweit die Departemente erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als
+Beschwerdeinstanz. 6)
 1
 
-1) Aufgehoben durch § 17 Abs. 1 der Verordnung über Spesen, Sitzungsgelder
+a)
 
-und übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001
-(AGS 2001 S. 20).
-2) Eingefügt durch Verordnung vom 26. Februar 2003, in Kraft seit 1. April 2003
-(AGS 2003 S. 69).
-3) Eingefügt durch Verordnung vom 29. April 1998, in Kraft seit 1. Mai 1998
+Departement Volkswirtschaft und Inneres:
+Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden
+(Gemeindegesetz) vom 19. Dezember 1978 7),
+
+1) Eingefügt durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 523).
+2) SAR 131.100
+3) Fassung gemäss Ziff. 2. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 448).
+4) Eingefügt durch Verordnung vom 29. April 1998, in Kraft seit 1. Mai 1998
 (AGS 1998 S. 161).
-4) SAR 271.100
-5) SAR 153.100
-6) Fassung von Satz 1 gemäss Verordnung vom 31. März 1999, in Kraft seit 1. Mai
-1999 (AGS 1999 S. 77).
+5) SAR 271.200
+6) Fassung gemäss Ziff. 2. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 448).
+7) SAR 171.100
 
 5
 
@@ -245,48 +249,52 @@ und übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001
 
 Kompetenzdelegationen des Regierungsrates
 
-a)
-
-Departement Volkswirtschaft und Inneres: 1)
+Beschwerden gegen die von den Gemeinden festgelegten Gebühren
+gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der
+Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober
+1975 1),
+Beschwerden gegen die Kostenverfügung des Vermessungsamts und
+des Nachführungsgeometers gemäss § 33 Abs. 2 des Dekrets über die
+Grundbuchvermessung vom 5. März 1915 2),
 Beschwerden gegen Verfügungen der Grundbuchämter,
 Verfügungen betreffend Entlassung und Rückversetzung im Strafund Massnahmenvollzug,
-Verfügungen betreffend Kosten des Straf- und Massnahmenvollzuges,
-Beschwerden gegen Verfügungen des Strassenverkehrsamtes über:
-–
-
-Administrativmassnahmen gemäss Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 2),
+Verfügungen betreffend Kosten des Straf- und Massnahmenvollzugs,
+Beschwerden gegen Verfügungen des Strassenverkehrsamts über:
+– Administrativmassnahmen gemäss Bundesgesetzgebung über
+den Strassenverkehr,
 – Festsetzung von Verkehrssteuern und Gebühren,
-– Nichterteilung und Entzug von Fahrzeugausweisen und Bewilligungen,
+– Nichterteilung und Entzug von Fahrzeugausweisen und
+Bewilligungen,
 – Zulassung zu Führerprüfungen,
 – Fahrzeugprüfungen,
-Beschwerden aus dem Bereiche der Energieversorgung,
-Beschwerden gegen Verfügungen und Entscheide betreffend Immissionen, soweit weder das Departement Gesundheit und Soziales noch
-das Departement Bau, Verkehr und Umwelt zuständig sind,
-Beschwerden gegen Verfügungen des Gemeinderates betreffend die
-Verlängerung der Öffnungszeiten eines Gastgewerbebetriebes für einen bestimmten Anlass,
-Beschwerden gegen Verfügungen der Zivilstandsämter und der Bezirksämter in Zivilstandssachen;
-b) 3)
+Beschwerden aus dem Bereich der Energieversorgung,
+Beschwerden gegen Verfügungen und Entscheide betreffend
+Immissionen, soweit weder das Departement Gesundheit und Soziales noch das Departement Bau, Verkehr und Umwelt zuständig sind,
+Beschwerden gegen Verfügungen des Gemeinderats betreffend die
+Verlängerung der Öffnungszeiten eines Gastgewerbebetriebs für
+einen bestimmten Anlass;
+b)
+
+Departement Bildung, Kultur und Sport:
+Beschwerden gegen Disziplinar- und Promotionsentscheide nach
+§ 23 des Dekrets über die Organisation der Mittelschulen
+(Mittelschuldekret) vom 20. August 1991 3);
+
 c)
 
-Departement Gesundheit und Soziales: 4)
-Festsetzung von Gebühren auf dem Gebiet des Gesundheitswesens,
-Beschwerden gegen gesundheitspolizeiliche Verfügungen betreffend
-Immissionen,
-Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes
-betreffend Kosten der Sozialhilfe,
+Departement Gesundheit und Soziales:
+Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Bezirksärztinnen und -ärzte und Bezirkstierärztinnen und
+-ärzte gemäss § 64 Abs. 2 des Gesundheitsgesetzes (GesG) vom
+10. November 1987 4);
 
-1) Fassung
+d)
 
-gemäss Ziff. 10 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 355).
-2) SR 741.01
-3) Aufgehoben durch Ziffer 1 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 744).
-4) Fassung gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 744).
+Departement Bau, Verkehr und Umwelt:
+
+1) SAR 661.710
+2) SAR 723.110
+3) SAR 423.110
+4) SAR 301.100
 
 6
 
@@ -294,50 +302,42 @@ Kompetenzdelegationen des Regierungsrates
 
 153.111
 
-Beschwerden gegen Einspracheentscheide des Amtes für Verbraucherschutz in Anwendung der Lebensmittelgesetzgebung, soweit sie
-ihrem Gegenstand nach unter § 52 VRPG fallen,
-Beschwerden gegen Verfügungen und Entscheide von Kontrollorganen gestützt auf die Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände im Bereich der
-Tierhaltung und Tierschlachtung (Fleischkontrollverordnung, FKV)
-vom 26. Februar 1997 1), soweit sie ihrem Gegenstand nach unter
-§ 52 VRPG fallen,
-Beschwerden gegen Einspracheentscheide des Amtes für Verbraucherschutz in Anwendung der Verordnung über die öffentlichen
-Bäder (Bäderverordnung, BäV) vom 21. März 2001 2), soweit sie
-ihrem Gegenstand nach unter § 52 VRPG fallen;
-d)
-
-Departement Bau, Verkehr und Umwelt: 3)
-Beschwerden gegen Verfügungen der Gemeinderäte
-–
-
-in Anwendung der Baugesetzgebung einschliesslich der
+Beschwerden gegen Verfügungen der Gemeinderäte:
+– in Anwendung der Baugesetzgebung einschliesslich der
 Gemeindebauvorschriften und der Vorschriften aus dem Bereich
-der Wasserversorgung, soweit sie ihrem Gegenstand nach unter
-§ 52 VRPG fallen,
+der Wasserversorgung,
 – in Anwendung der Gewässerschutzgesetzgebung,
 – über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über
-den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 4),
-– in Anwendung energierechtlicher Vorschriften.
+den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 1),
 – über Verkehrsbeschränkungen und -anordnungen.
 Entscheid über Einsprachen und bereinigte Wasserbauprojekte mit
 Baukosten bis zu Fr. 1'000'000.–,
 Beschwerden gegen forstpolizeiliche Verfügungen der Kreisforstämter über:
-–
-
-Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer Bewilligung,
-–
-Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
+– Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer Bewilligung,
+– Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung,
+Beschwerden gegen Verfügungen von Bezirksämtern oder Gemeinderäten nach § 52 Abs. 1 des Gesetzes über Wildschutz, Vogelschutz
+und Jagd (Jagdgesetz) vom 25. Februar 1969 2).
 2
-Verfügungen und Entscheide der Departemente gemäss Absatz 1 können
-innert 20 Tagen seit Zustellung durch Verwaltungsgerichtsbeschwerde an
-das Verwaltungsgericht weitergezogen werden.
-1) SAR 363.111
-2) SAR 325.211
-3) Fassung
 
-gemäss Ziffer 1 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 745).
-4) SAR 991.100
+… 3)
+
+§ 2a 4)
+1
+Die Departemente instruieren die Einsprachen sowie die Beschwerden
+gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
+2
+Der Rechtsdienst des Regierungsrats und die Departemente sind in Fällen, wo sie Einsprachen oder Beschwerden für den Regierungsrat instruieren, befugt, bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs den Entscheid zu fällen und
+die Verfahrens- und Parteikosten zu verlegen.
+
+1) SAR 991.100
+2) SAR 933.100
+3) Aufgehoben durch Ziff. 2. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 448).
+4) Eingefügt durch Ziff. 2. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 448).
 
 7
 
