@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "852.100"
 title: "Legge di applicazione alla legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità del 25 giugno 1982"
 lang: "it"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/124221/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/124232/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22320"
 format: "pdf"
 ---
+
+6.4.8.1: L di applicazione alla legge federale sulla previdenza professionale per la vecchiaia, i superstiti e
+l'invalidità del 25 giugno 1982 (LALPP) - 4 ottobre 1999
 
 6.4.8.1
 Legge
@@ -44,15 +47,46 @@ Gli istituti di previdenza devono trasmettere ogni anno all’Autorità cantonal
 sei mesi dall’anno contabile, il proprio rendiconto annuale corredato dai rapporti e documenti prescritti.
 2
 L’Autorità cantonale di vigilanza può prescrivere che il rendiconto venga allestito su un modulo speciale.
+[1]
 Art. 4
 L’Autorità cantonale di vigilanza riscuote per il controllo dei rendiconti annuali le seguenti tasse
-calcolate sul patrimonio lordo (non compresi i valori di riscatto delle assicurazioni):
-1.
-da fr. 0
-a fr. 100’000.-fr. 100.-da fr. 100’001.-a fr. 500’000.-fr. 300.-da fr. 500’001.-a fr. 1’000’000.-fr. 400.-da fr. 1’000’001.-a fr. 5’000’000.-fr. 500.-da fr. 5’000’001.-e oltre
-fr. 700.-2.
-Le suddette tasse sono maggiorate di un supplemento per i premi d’assicurazione che l’istituto di
-previdenza paga a favore dei destinatari in ragione di fr. 200.-- per premi annui lordi sino a fr. 100’000.- e di fr. 300.-- per premi superiori.
+calcolate sul patrimonio lordo:
+fino a fr. 500’000.–
+fr. 300.–
+da fr.
+500’001.–
+a fr. 2’000’000.–
+fr. 400.–
+da fr. 2’000’001.–
+a fr. 4’000’000.–
+fr. 500.–
+da fr. 4’000’001.–
+a fr. 5’000’000.–
+fr. 1’000.–
+da fr. 5’000’001.–
+a fr. 10’000’000.–
+fr. 1’500.–
+da fr. 10’000’001.–
+a fr. 20’000’000.–
+fr. 2’000.–
+da fr. 20’000’001.–
+a fr. 30’000’000.–
+fr. 2’500.–
+da fr. 30’000’001.–
+a fr. 40’000’000.–
+fr. 3’000.–
+da fr. 40’000’001.–
+a fr. 60’000’000.–
+fr. 3’500.–
+da fr. 60’000’001.–
+a fr. 80’000’000.–
+fr. 4’000.–
+da fr. 80’000’001.–
+a fr. 100’000’000.–
+fr. 4’500.–
+da fr. 100’000’001.–
+illimitato
+fr. 5’000.–
 Art. 5
 Per i seguenti provvedimenti ordinari è riscossa una tassa unica proporzionata al tempo dedicato
 al lavoro:
@@ -72,13 +106,14 @@ Rilascio di un estratto del registro
 Approvazione del rapporto finale di un
 istituto radiato dal registro della previdenza
 professionale
+
+f)
+g)
+
 Spese per datori di lavoro non affiliati
 Adozione di provvedimenti intesi a
 eliminare i difetti accertati (giusta l’art. 62
 cpv. 1 lett. d LPP)
-
-f)
-g)
 
 fr. 200.-fr. 200.--
 
@@ -88,9 +123,13 @@ fr. 50.-fr. 30.--
 
 a fr.
 
-fr. 200.-fr. 50.--
+fr. 200.--
 
-a fr. 2’000.-a fr. 500.--
+a fr. 2’000.--
+
+fr. 50.--
+
+a fr.
 
 fr. 200.--
 
@@ -98,24 +137,26 @@ a fr. 2’000.--
 
 200.--
 
+500.--
+
 Art. 6
 Se occorre procedere ad una revisione, ad un controllo o ad un accertamento straordinari,
 cagionati dall’istituto di previdenza, quest’ultimo deve pagare una tassa commisurata alla portata del lavoro
 richiesto.
+
 Art. 7
 Per gli istituti di previdenza con veste giuridica di fondazione, vale inoltre il regolamento circa la
 sorveglianza delle fondazioni del 4 marzo 1997, fatta eccezione per le norme in contrasto con la
 legislazione cantonale e federale in materia di previdenza professionale.
-Art. 81)
-
+[2]
 1
-
+Art. 8
 Le controversie tra istituti di previdenza professionale, datori di lavoro e aventi diritto sono
-
 decise dal Tribunale cantonale delle assicurazioni quale istanza unica.
 2
 Il Tribunale cantonale delle assicurazioni è pure competente per:
-a) le controversie con gli istituti che garantiscono il mantenimento della previdenza ai sensi degli art. 4
+a)
+le controversie con gli istituti che garantiscono il mantenimento della previdenza ai sensi degli art. 4
 cpv. 1 e 26 cpv. 1 della legge federale sul libero passaggio nella previdenza professionale per la
 vecchiaia, i superstiti e l’invalidità;
 b) le controversie con istituti, risultanti dall’applicazione dell’art. 82 cpv. 2 LPP;
@@ -128,16 +169,16 @@ Valgono le norme della legge di procedura per le cause davanti al Tribunale cant
 Art. 9
 Trascorsi i termini per l’esercizio del referendum, la presente legge è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+[3]
 2
-Il Consiglio di Stato ne stabilisce la data di entrata in vigore. 2)
+Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
 
 Pubblicata nel BU 1999, 303.
 
-Note:
-1)
+[1]
+[2]
+[3]
 
+Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 78.
 Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 518.
-
-2)
-
 Entrata in vigore: 1° gennaio 2000 - BU 1999, 304.
