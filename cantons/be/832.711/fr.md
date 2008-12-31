@@ -1,398 +1,340 @@
 ---
 jurisdiction: "BE"
 number: "832.711"
-title: "Kinderzulagenverordnung"
+title: "Verordnung über die Familienzulagen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104004/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19996"
 format: "pdf"
 ---
 
 832.711
-28 avril 1961
+17 septembre 2008
 
-Ordonnance
-sur les allocations pour enfants (OAPE) [Teneur du 27. 10. 1993]
+Ordonnance cantonale
+sur les allocations familiales (OCAFam)
 Le Conseil-exécutif du canton de Berne,
-vu les articles premier, 4e alinéa et 35, 2e alinéa de la loi du 5 mars 1961 sur les allocations pour enfants
-aux personnes salariées [RSB 832.71], [Teneur du 27. 10. 1993]
-sur proposition de la Direction de la justice,
+vu les articles 7, alinéa 2, 8, alinéa 2, 10, alinéa 5, 16, alinéa 1, 29 et 31, alinéa 4 de la loi cantonale du 11
+juin 2008 sur les allocations familiales (LCAFam) [RSB 832.71],
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-I. Champ d'application
-1. Assujettissement et appartenance à une caisse
-Article premier
-Entreprise
-Une entreprise au sens de l'article 3 de la loi est un établissement où est exercée, quelle que soit sa
-durée, une activité artisanale, commerciale ou industrielle.
+1. Dispositions générales
+1.1 Allocations familiales
+Art. 1
+Exercice du droit aux allocations
+1 Les salariés dont l'employeur est tenu de payer des cotisations selon l'assurance-vieillesse et survivants
+
+(AVS) doivent faire valoir leur droit aux allocations familiales auprès de leur employeur ou de la caisse de
+compensation pour allocations familiales à laquelle leur employeur est affilié.
+2 Les personnes indépendantes doivent faire valoir leur droit aux allocations familiales auprès de la caisse
+
+de compensation pour allocations familiales à laquelle elles sont affiliées.
+3 Les salariés dont l'employeur n'est pas tenu de payer des cotisations selon l'assurance-vieillesse et
+
+survivants (AVS) et les personnes sans activité lucrative doivent faire valoir leur droit aux allocations
+familiales auprès de la Caisse d'allocations familiales du canton de Berne ou de l'agence AVS de leur lieu
+de domicile.
 Art. 2
-... [Abrogé le 27. 10. 1993]
+Décompte avec la caisse de compensation pour allocations familiales et avec les salariés
+1 Les employeurs, les personnes indépendantes et les salariés dont l'employeur n'est pas tenu de payer
+
+des cotisations selon l'assurance-vieillesse et survivants (AVS) procèdent périodiquement au décompte
+des allocations familiales avec la caisse de compensation pour allocations familiales à laquelle ils sont
+affiliés.
+2 Les employeurs procèdent mensuellement avec leurs salariés au décompte des cotisations que ces
+
+derniers versent le cas échéant pour des prestations facultatives (art. 16, al. 3, lit. d LCAFam).
+1.2 Obligation de s'affilier à une caisse de compensation pour allocations familiales
 Art. 3
-Compétence à raison du lieu et obligation de s'affilier
-1 Les employeurs mentionnés à l'article 3 de la loi doivent, dans les trois mois suivant le début de leur
+1 Les employeurs et les personnes indépendantes doivent, dans les trois mois suivant leur
 
-obligation de cotiser, s'annoncer à l'agence AVS [Teneur du 27. 3. 2002] de leur lieu de domicile ou du
-siège de leur entreprise et prouver, à l'intention de la Caisse cantonale d'allocations familiales:
-a
+assujettissement au régime des allocations du canton de Berne, s'affilier à une caisse de compensation
+pour allocations familiales au sens de l'article 14, lettres a ou c de la loi fédérale du 24 mars 2006 sur les
+allocations familiales (LAFam) [RS 836.2] ou s'annoncer à la Caisse d'allocations familiales du canton de
+Berne ou à l'agence AVS du lieu de leur siège commercial, de leur succursale ou de leur établissement
+stable.
+2 Les salariés dont l'employeur n'est pas tenu de payer des cotisations selon l'assurance-vieillesse et
 
-qu'ils sont libérés de l'obligation d'adhérer à une caisse d'allocations familiales en vertu des
-articles 5 et 6 de la loi ou
+survivants (AVS) doivent, dans les trois mois suivant leur assujettissement au régime des allocations du
+canton de Berne, s'annoncer à la Caisse d'allocations familiales du canton de Berne ou à l'agence AVS de
+leur lieu de domicile.
+3 Si aucune annonce au sens des alinéas 1 ou 2 ou de l'article 12, alinéa 2, lettre b n'est effectuée,
 
-b
+l'employeur ou la personne assujettie au régime des allocations est affiliée à la Caisse d'allocations
+familiales du canton de Berne rétroactivement à la date à partir de laquelle il ou elle est assujettie au
+régime des allocations du canton de Berne.
+2. Caisses de compensation pour allocations familiales
 
-qu'ils sont membres d'une caisse privée d'allocations familiales reconnue (art. 17 de la loi) ou
-
-c
-
-que leurs employés et ouvriers ont droit aux allocations familiales sur la base de la législation
-d'un autre canton.
-
-2 Les organisations professionnelles ou les caisses privées d'allocations familiales peuvent annoncer
-
-ensemble leurs affiliés selon lettres a et b ci-avant à la Caisse cantonale d'allocations familiales.
-3 Les employeurs qui ne pourront apporter la preuve précitée seront, en conformité de l'article 11 de la loi,
-
-affiliés à la Caisse cantonale d'allocations familiales.
-4 ... [Abrogé le 21. 9. 2005]
-5 Les employeurs sont tenus d'annoncer à l'agence AVS [Teneur du 27. 3. 2002] compétent à raison du
-
-lieu tout changement de domicile ou du siège de l'entreprise, de l'appartenance à une caisse, le retrait de
-la dispense de l'affiliation, etc.
-2. La dispense de l'obligation de s'affilier
+2.1 Caisses de compensation pour allocations familiales au sens de l'article 14, lettres a et c
+LAFam
 Art. 4
-Entreprises semi-publiques et autres entreprises importantes
-1 Les entreprises semi-publiques au sens de l'article 5 de la loi sont des exploitations et des
+Règlement
+1 Les caisses de compensation pour allocations familiales au sens de l'article 14, lettres a et c LAFam
 
-établissements qui remplissent des tâches importantes d'intérêt public et auxquels les pouvoirs publics
-sont intéressés parce qu'ils leur versent une contribution financière importante ou qu'ils sont représentés
-dans leur administration.
-2 Une entreprise importante au sens de l'article 5 de la loi existe si elle applique une réglementation
-
-complète et de portée générale des salaires rédigée en collaboration avec le personnel et remise à celui-
-
-ci, et à la condition
+doivent inscrire dans leur règlement
 a
 
-qu'elle occupe au moins 500 salariés dans le canton de Berne au cours d'un exercice ou
+leur siège,
 
 b
 
-qu'elle prouve avoir versé dans le canton de Berne un total de salaires soumis à cotisation AVS
-d'au moins de 10 000 000 francs [Teneur du 27. 10. 1993] au cours d'un exercice.
-
-3 Une entreprise occupant un certain nombre de salariés peut aussi être reconnue comme importante,
-
-même sans remplir les conditions posées sous lettres a et b ci-avant, si elle possède une réglementation
-des salaires pour plusieurs entreprises applicable à toute une branche d'activité professionnelle comptant
-au moins 2000 salariés dans le canton de Berne.
-Art. 5
-Contrat collectif de travail et conventions collectives similaires
-1 Les contrats collectifs de travail sont des conventions entre des employeurs ou des associations
-
-d'employeurs et une ou plusieurs associations de salariés réglant les conditions de travail au sens de
-l'article 356 du Code des obligations [RS 220] dans sa teneur du 25 juin 1971 [Teneur du 27. 10. 1993] et
-auxquels doit participer du côté du salariat une organisation visant plusieurs entreprises.
-2 Une convention collective du même genre concernant les conditions de travail peut être assimilée à un
-
-contrat collectif de travail si, de part et d'autre, des organisations concernant plusieurs entreprises sont les
-parties contractantes faisant le nécessaire pour assumer l'observation de la convention.
-Art. 6
-Demande de dispense
-1 La dispense de l'obligation de s'affilier à une caisse d'allocations familiales est accordée conformément
-
-aux article 5 et 6 de la loi sur demande présentée par écrit et dûment motivée, en règle générale, au début
-de l'année civile.
-2 Les demandes doivent être remises à l'Office des assurances sociales et de la surveillance des
-
-fondations [Teneur du 27. 10. 1993] , au plus tard jusqu'à la fin de septembre de l'année précédente,
-a
-
-par l'employeur, dans les entreprises avec réglementation complète des salaires (art. 5 de la loi)
-et
-
-b
-
-en commun par les parties contractantes en cas de contrats collectifs de travail ou d'autres
-conventions collectives du même genre (art. 6 de la loi).
-
-3 Les requérants sont tenus de prouver l'existence des conditions requises pour une dispense. Les pièces
-
-déterminantes y relatives seront déposées à l'Office des assurances sociales et de la surveillance des
-fondations [Teneur du 27. 10. 1993] .
-4 Pour obtenir aussi une dispense dans les conditions de travail mentionnées à l'article 6, 5e alinéa, de la
-
-loi, les requérants doivent:
-a
-
-conclure une convention supplémentaire prévoyant l'insertion de ces conditions de travail dans la
-réglementation du contrat collectif de travail ou dans la convention collective, ou
-
-b
-
-produire une déclaration écrite de l'employeur et du salarié selon laquelle ceux-ci adhèrent au
-contrat collectif de travail ou à la convention collective avec l'assentiment des parties en ce qui
-concerne les allocations pour enfants (art. 356b CO [RS 220]) [Teneur du 27. 10. 1993] , ou
+leur organisation,
 
 c
 
-produire une déclaration écrite de l'employeur selon laquelle celui-ci verse aussi aux salariés en
-cause les allocations pour enfants prévues par le contrat collectif de travail ou par la convention
-collective.
-
-Art. 7
-Obligations d'annoncer et de renseigner
-1 Tout changement des conditions à la base d'une dispense d'affiliation d'un employeur doit être
-
-immédiatement communiqué à l'Office des assurances sociales et de la surveillance des fondations
-[Teneur du 27. 10. 1993] par cet employeur (art. 5 de la loi) ou par les parties qui ont signé la demande de
-dispense (art. 6 de la loi).
-2 En outre, tous les employeurs libérés de l'obligation de s'affilier sont tenus, à la demande de l'Office des
-
-assurances sociales et de la surveillance des fondations [Teneur du 27. 10. 1993] , de renseigner sur la
-réglementation des allocations pour enfants dans leur entreprise.
-
-Art. 8
-Renonciation à la dispense
-L'employeur peut renoncer à la dispense de l'obligation de s'affilier décidée en vertu des articles 5 et 6
-LAE [RSB 832.71] pour la fin de l'année civile, s'il en fait la demande par écrit, jusqu'au 30 septembre, à
-l'Office des assurances sociales et de la surveillance des fondations. [Teneur du 27. 3. 2002]
-Art. 9
-... [Abrogé le 27. 10. 1993]
-II. Les allocations pour enfants
-Art. 10
-Présentation de la demande
-1 Le salarié demandera les allocations pour enfants, en règle générale, au moyen d'une formule dûment
-
-remplie qu'il remettra à son employeur ou à la caisse d'allocations familiales dont celui-ci est membre.
-2 Si le salarié ne revendique pas lui-même les allocations, la demande peut être présentée par le conjoint,
-
-le représentant légal, par la personne ou l'institution de prévoyance qui subvient à l'entretien de l'enfant.
-Art. 11
-Obligation de renseigner du salarié
-Quiconque revendique des allocations pour enfants doit renseigner de façon véridique l'employeur ou les
-organes compétents de la caisse sur toutes conditions déterminantes dont dépend l'octroi des allocations,
-communiquer sans délai tout changement survenu et fournir, sur demande, les pièces justifiant son droit
-aux allocations.
-Art. 12
-Obligation de renseigner de l'employeur
-1 L'employeur a l'obligation de donner à ses employés et ouvriers toutes les informations nécessaires sur
-
-la caisse d'allocations familiales à laquelle il est rattaché, ainsi que sur la réglementation des allocations
-familiales et la procédure en vue de demander celles-ci.
-2 Il est tenu aussi de communiquer à la caisse d'allocations familiales compétente tous les
-
-renseignements nécessaires à l'application de la loi et d'établir les attestations requises sur les conditions
-d'engagement du salarié qui revendique des allocations pour enfants.
-Art. 12a [Introduit le 27. 10. 1993]
-Montant de l'allocation [Teneur du 25. 10. 2000]
-1 L'allocation pour enfants s'élève à 160 francs par mois pour les enfants de moins de 12 ans et à 190
-
-francs par mois pour les enfants de plus de 12 ans. [Teneur du 25. 10. 2000]
-2 Le droit à une allocation majorée prend naissance le premier jour du mois où l'enfant atteint douze ans
-
-révolus.
-Art. 13 [Teneur du 27. 10. 1993]
-Travail à temps partiel en général [Teneur du 27. 10. 1993]
-1 Les personnes salariées dont l'horaire de travail est d'au moins 80 heures par mois et qui touchent un
-
-salaire conforme aux usages de leur branche ont droit à la totalité de l'allocation pour enfants.
-2 Si l'horaire de travail est inférieur à 80 heures par mois, le montant de l'allocation pour enfants est
-
-calculé en fonction du taux horaire. Le taux horaire représente le huitantième de la totalité de l'allocation.
-Art. 13a [Introduit le 27. 10. 1993]
-Travail à temps partiel des salariés à la tête d'une famille monoparentale
-1 Les personnes à la tête d'une famille monoparentale dont l'horaire de travail est d'au moins 40 heures
-
-par mois et qui touchent un salaire conforme aux usages de leur branche ont droit à la totalité de
-l'allocation pour enfants.
-2 Sont réputées personnes à la tête d'une famille monoparentale
-
-a
-
-les personnes veuves,
-
-b
-
-les personnes divorcées,
-
-c
-
-les personnes vivant séparées de leur conjoint suite à une décision judiciaire,
+le genre des allocations versées et les principes de leur calcul,
 
 d
 
-les personnes célibataires,
+les principes à la base de la perception des cotisations,
 
 e
 
-les personnes dont le conjoint est invalide.
+la révision de la caisse,
 
-3 Si l'horaire de travail est inférieur à 40 heures par mois, le montant de l'allocation pour enfants est
+f
 
-calculé en fonction du taux horaire. Le taux horaire représente le quarantième de la totalité de l'allocation.
-Art. 13b [Introduit le 27. 10. 1993]
-Chômage partiel
-Les salariés au chômage partiel ont droit à l'allocation pour enfants à laquelle ils pourraient prétendre si le
-chômage partiel ne leur avait pas été imposé.
-Art. 14
-Paiement des allocations pour enfants
-1 Les caisses d'allocations familiales sont compétentes pour décider si les allocations seront versées par
+le contrôle des employeurs.
 
-elles-mêmes ou par l'intermédiaire des employeurs. En cas de paiement par l'employeur, celui-ci remettra,
-sur demande, à la caisse de compensation les quittances correspondantes signées par les salariés.
-2 L'allocation pour enfant est payable à la fin du mois, à moins qu'elle n'ait été versée auparavant avec le
+2 Les caisses de compensation pour allocations familiales au sens de l'article 14, lettre a LAFam font en
 
-salaire.
-3 Lorsque l'allocation est versée avec le salaire, son montant sera indiqué séparément. En cas de
+outre figurer leur forme juridique dans leur règlement.
+Art. 5
+Reconnaissance
+1 La caisse de compensation pour allocations familiales d'une organisation professionnelle ou
 
-versement séparé, l'allocation sera payée, en règle générale, mensuellement et sans frais, par la poste ou
-personnellement, à l'ayant droit.
-III. Les caisses d'allocations familiales
-Art. 15
-Décompte avec la caisse d'allocations familiales
-Les employeurs non dispensés de l'obligation de s'affilier doivent décompter périodiquement les
-cotisations dues et les allocations pour enfants versées avec la caisse d'allocations familiales compétente.
-Art. 16
-Changement de caisse
-1 Les transferts entre membres de caisses d'allocations familiales sont admis annuellement, au 1er
+interprofessionnelle qui souhaite être reconnue dans le canton de Berne en tant que caisse de
+compensation pour allocations familiales au sens de l'article 14, lettre a LAFam doit remplir les conditions
+énoncées à l'article 8, alinéa 1 LCAFam. En outre, les employeurs affiliés à la caisse de compensation
+pour allocations familiales doivent occuper au moins 500 salariés dans le canton de Berne.
+2 La demande écrite de reconnaissance doit être remise à l'Office des assurances sociales et de la
 
-janvier; ces transferts doivent toujours être annoncés jusqu'au 30 septembre. L'ancienne caisse les
-communique, dans le délai d'un mois, à la nouvelle caisse et à la Caisse d'allocations familiales du canton
-de Berne.
-2 La Caisse d'allocations familiales du canton de Berne est autorisée à donner des instructions
+surveillance des fondations, accompagnée des documents suivants:
+a
 
-obligatoires concernant le service des communications des caisses d'allocations familiales reconnues.
-1. Caisse cantonale d'allocations familiales
-Art. 17 [Teneur du 27. 3. 2002]
-Organisme de liaison
-1 L'organisme de liaison répond aux demandes de renseignements provenant de l'Union européenne
+le règlement,
 
-(UE) et des Etats membres de l'Association européenne de libre-échange (AELE) et exige la restitution
-des allocations pour enfants touchées indûment. [Teneur du 23. 10. 2002]
-2 L'organisme de liaison du canton de Berne est l'Office des assurances sociales et de la surveillance des
+b
 
-fondations.
-Art. 17a [Introduit le 27. 3. 2002]
+la preuve que les conditions de l'alinéa 1 et de l'article 8, alinéa 1, lettre a LCAFam sont
+remplies.
+
+3 La demande de reconnaissance doit être présentée à l'Office des assurances sociales et de la
+
+surveillance des fondations jusqu'au 31 août de l'année précédente.
+Art. 6
+Annonce
+1 Les caisses de compensation pour allocations familiales au sens de l'article 14, lettre c LAFam doivent
+
+accompagner leur annonce à l'Office des assurances sociales et de la surveillance des fondations des
+documents suivants:
+a
+
+le règlement,
+
+b
+
+l'autorisation de la Confédération d'exécuter le régime d'allocations familiales en tant que tâche
+transférée.
+
+2 L'annonce doit être adressée à l'Office des assurances sociales et de la surveillance des fondations
+
+jusqu'au 31 août de l'année précédente.
+Art. 7
+Date de la reconnaissance et de l'autorisation
+La reconnaissance des caisses de compensation pour allocations familiales au sens de l'article 14, lettre a
+LAFam et l'autorisation d'exécution du régime des allocations dans le canton de Berne pour les caisses de
+compensation pour allocations familiales au sens de l'article 14, lettre c LAFam ont lieu au début d'une
+année civile.
+Art. 8
+Renonciation à la reconnaissance et à l'autorisation
+
+1 Les caisses de compensation pour allocations familiales au sens de l'article 14, lettres a et c LAFam ne
+
+peuvent renoncer à la reconnaissance ou à l'autorisation d'exécution du régime des allocations dans le
+canton de Berne qu'à la fin d'une année civile.
+2 La renonciation doit être communiquée à l'Office des assurances sociales et de la surveillance des
+
+fondations jusqu'au 31 août.
+Art. 9
+Fusion ou dissolution de caisses
+1 Dans le cas où une caisse de compensation pour allocations familiales doit être dissoute, l'Office des
+
+assurances sociales et de la surveillance des fondations exige de la part des organes responsables de
+cette caisse une déclaration de garantie écrite ou, de la part de la caisse elle-même, l'assurance qu'une
+partie appropriée de ses réserves pourra couvrir, le cas échéant, les créances en matière d'allocations
+familiales jusqu'à ce que les prétentions à des allocations familiales soient prescrites.
+2 Si la caisse de compensation pour allocations familiales qui reprend les obligations financières ainsi que
+
+les employeurs et les personnes indépendantes affiliés à la caisse devant être dissoute fournit une
+déclaration de garantie écrite, il est possible de renoncer aux mesures prévues à l'alinéa 1.
+3 Une caisse de compensation pour allocations familiales est en règle générale dissoute par l'Office des
+
+assurances sociales et de la surveillance des fondations à la fin d'une année civile.
+4 Si une partie appropriée des réserves visant à couvrir, le cas échéant, des créances en matière
+
+d'allocations familiales au sens de l'alinéa 1 a été garantie, la caisse de compensation pour allocations
+familiales est dissoute par l'Office des assurances sociales et de la surveillance des fondations lorsque les
+prétentions à des allocations familiales sont prescrites.
+5 L'éventuel excédent de liquidation revient aux caisses de compensation pour allocations familiales
+
+auxquelles s'affilient les employeurs et les personnes indépendantes affiliés jusqu'alors aux caisses de
+compensation qui ont été dissoutes.
+2.2 Caisse d'allocations familiales du canton de Berne
+Art. 10
 Agences AVS
-Les agences AVS participent à l'exécution de la loi sur les allocations pour enfants aux personnes
-salariées. Leur collaboration est régie par la législation portant introduction de la loi fédérale du 20
+1 La participation des agences AVS est régie par analogie par la législation portant introduction de la loi
 
-décembre 1946 sur l'assurance-vieillesse et survivants [RS 831.10]applicable par analogie. La Caisse de
-compensation du canton de Berne prend les dispositions requises et donne aux communes et aux
-agences AVS les instructions nécessaires.
-Art. 18
-Organes de la Caisse cantonale d'allocations familiales
-Les organes de la Caisse de compensation du canton de Berne fonctionnent en qualité d'organes et au
-nom de la Caisse cantonale d'allocations familiales dans l'exécution des tâches spécifiées par la loi sur les
-allocations pour enfants aux personnes salariées [RSB 832.71]. [Teneur du 27. 10. 1993]
-Art. 19
-Comptabilité
-Exercice
-La Caisse cantonale d'allocations familiales a sa comptabilité propre établie sur la base d'une même
-période de décompte annuelle que celle de la Caisse de compensation de l'assurance fédérale vieillesse
-et survivants.
-Art. 20
-Bonification des frais
-1 La Caisse cantonale d'allocations familiales versera à la Caisse de compensation du canton de Berne,
+fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants et par l'ordonnance du 4 novembre
+1998 sur la Caisse de compensation du canton de Berne et ses agences (OCCB) [RSB 841.111].
+2 La Caisse de compensation du canton de Berne donne aux communes et aux agences AVS les
 
-dans la mesure où celle-ci a été mise à contribution pour lui gérer ses affaires, la bonification
-correspondante. [Teneur du 27. 10. 1993]
-2 Le Conseil-exécutif fixe, sur la proposition de la Direction de la justice, des affaires communales et des
-
-affaires ecclésiastiques [Teneur du 27. 10. 1993] , le montant de la bonification.
-2. Caisses privées d'allocations familiales
-Art. 21
-Demande de reconnaissance
-1 Les employeurs ou les organisations d'employeurs qui veulent instituer une caisse privée d'allocations
-
-familiales et les caisses d'allocations familiales existant déjà avant l'entrée en vigueur de la loi qui
-sollicitent la reconnaissance de leurs caisses doivent en faire la demande par écrit à l'Office des
-assurances sociales et de la surveillance des fondations [Teneur du 27. 10. 1993] et apporter la preuve que
-les conditions stipulées en particulier aux articles 17, 18 et 20 de la loi sont remplies. Les pièces
-justificatives déterminantes seront déposées auprès de l'Office des assurances sociales et de la
-surveillance des fondations [Teneur du 27. 10. 1993] .
-2 Si une caisse d'allocations familiales a son siège hors du canton de Berne, elle joindra à sa demande
-
-une déclaration écrite selon laquelle elle se soumet expressément à la loi bernoise sur les allocations pour
-enfants aux personnes salariées [RSB 832.71] et à l'ordonnance d'exécution y relative et qu'elle reconnaît
-la compétence des autorités administratives et judiciaires bernoises. En outre, cette caisse désignera son
-domicile élu dans le canton de Berne en vue de l'envoi des communications et citations (art. 20, lit. b) de la
-loi.
-3 La reconnaissance a lieu au début d'une année civile. Les demandes s'y rapportant doivent être
-
-présentées jusqu'au 30 septembre de l'année précédente.
-Art. 22
-Renonciation à la reconnaissance
-1 Une caisse d'allocations familiales ne peut renoncer à la reconnaissance qu'à la fin d'une année civile.
-
-Le renonciation sera communiquée à l'Office des assurances sociales et de la surveillance des fondations
-[Teneur du 27. 10. 1993] jusqu'au 30 septembre.
-2 La caisse ne peut pas être dissoute avant la suppression de la reconnaissance.
-
-Art. 23
-Retrait de la reconnaissance
-La reconnaissance sera retirée pour de justes motifs à une caisse d'allocations familiales lorsque les
-conditions dans lesquelles elle a eu lieu ne sont plus remplies ou si la caisse n'a pas remédié, après
-avertissement, aux déficiences constatées.
-
-Art. 24
-... [Abrogé le 27. 10. 1993]
-Art. 25
-Responsabilité
-En reconnaissant une caisse privée d'allocations familiales, l'Etat de Berne n'assume aucune garantie
-quant à la gestion et aux engagements de cette caisse.
-Art. 26
-Obligation d'annoncer
-Les caisses d'allocations familiales doivent communiquer par écrit dans le délai d'un mois à l'Office des
-assurances sociales et de la surveillance des fondations [Teneur du 27. 10. 1993] tout changement des
-conditions sur la base desquelles la reconnaissance a été accordée.
-Art. 27
+instructions nécessaires.
+Art. 11
+Remboursement des frais
+La Caisse d'allocations familiales du canton de Berne verse à la Caisse de compensation du canton de
+Berne la somme correspondant aux frais administratifs engendrés par l'exécution du régime des
+allocations.
+2.3 Dispositions communes
+Art. 12
 Registre des membres
-1 Les caisses d'allocations familiales tiennent un registre des employeurs qui leur sont affiliés, soumis à la
+1 Les caisses de compensation pour allocations familiales tiennent un registre des employeurs et des
 
-loi sur les allocations pour enfants aux personnes salariées [RSB 832.71]. [Teneur du 27. 10. 1993]
-2 Elles ont l'obligation d'annoncer, sur formule officielle, dans le délais d'un mois dès le début de leur
+personnes indépendantes qui leur sont affiliés.
+2 Les caisses de compensation pour allocations familiales au sens de l'article 14, lettres a et c LAFam
 
-activité, à la Caisse cantonale d'allocations familiales ceux de leurs membres qui sont assujettis à la loi sur
-les allocations pour enfants aux personnes salariées et de communiquer dans le délai d'un mois aussi
-toutes les mutations survenues ultérieurement avec dates d'entrée et de sortie des membres.
-Art. 28
-... [Abrogé le 27. 10. 1993]
-V. Dispositions finales
-Art. 29
+annoncent à la Caisse d'allocations familiales du canton de Berne
+a
+
+les employeurs et les personnes indépendantes qui leur sont affiliés dans les 30 jours suivant le
+début de leur activité commerciale;
+
+b
+
+toutes les mutations, avec indication de la date d'entrée et, le cas échéant, de sortie des
+membres dans les 30 jours suivant la réception de la communication de l'employeur ou de la
+personne indépendante.
+
+3 La Caisse d'allocations familiales du canton de Berne peut édicter des instructions sur la procédure
+
+d'annonce qui doit être suivie par les caisses de compensation pour allocations familiales (al. 2).
+Art. 13
+Rapports
+1 Les caisses de compensation pour allocations familiales présentent de manière distincte les cotisations
+
+encaissées ainsi que les allocations familiales versées dans le canton de Berne pour les prestations
+obligatoires d'une part et pour les prestations facultatives d'autre part.
+2 Les caisses de compensation pour allocations familiales qui sont actives dans plusieurs cantons
+
+peuvent présenter les données demandées à l'alinéa 1 même sans tenir de comptabilité particulière. Les
+autres recettes et dépenses ainsi que la réserve de couverture des risques de fluctuation doivent être
+attribuées au canton de Berne proportionnellement à l'ensemble des allocations familiales versées.
+3 Les caisses de compensation pour allocations familiales remettent à l'Office des assurances sociales et
+
+de la surveillance des fondations la preuve que les comptes annuels ont été approuvés par l'organe
+compétent en la matière dans les 60 jours suivant l'approbation.
+4 Le catalogue de données «Données statistiques sur les allocations familiales en dehors de l'agriculture»
+
+de l'Office fédéral des assurances sociales doit être remis, une fois complété, à l'Office des assurances
+sociales et de la surveillance des fondations à titre d'annexe statistique (art. 18, lit. a LCAFam).
+Art. 14
+Changement de caisse
+1 Le changement de caisse est admis annuellement, au 1er janvier.
+2 La caisse de compensation pour allocations familiales qui reprend un membre d'une autre caisse doit
+
+annoncer à cette dernière ce transfert jusqu'au 31 août de l'année précédente.
+3 La Caisse d'allocations familiales du canton de Berne peut édicter des instructions sur la procédure
+
+d'annonce qui doit être suivie par les caisses de compensation pour allocations familiales (al. 2).
+3. Exécution
+Art. 15
+Commission des allocations familiales
+1 La commission des allocations familiales se réunit à l'invitation de l'Office des assurances sociales et de
+
+la surveillance des fondations ou lorsque la moitié de ses membres au moins demande la convocation
+d'une séance.
+2 Un représentant ou une représentante de l'Office des assurances sociales et de la surveillance des
+
+fondations participe d'office aux séances de la commission avec voix consultative.
+3 Le secrétariat est assuré par l'Office des assurances sociales et de la surveillance des fondations.
+4 Pour le surplus, la commission se constitue elle-même.
+
+4. Dispositions transitoires
+Art. 16
+Affiliation à une caisse de compensation pour allocations familiales
+1 Les employeurs qui étaient dispensés de l'obligation de s'affilier à une caisse d'allocations familiales
+
+jusqu'au 31 décembre 2008 ou qui n'étaient pas assujettis au régime des allocations pour enfants, de
+même que les personnes indépendantes, doivent s'affilier jusqu'au 31 mars 2009 à une caisse de
+compensation pour allocations familiales au sens de l'article 14, lettres a ou c LAFam rétroactivement au
+1er janvier 2009 ou s'annoncer jusqu'au 31 mars 2009 à la Caisse d'allocations familiales du canton de
+Berne ou à l'agence AVS du lieu de leur siège commercial, de leur succursale ou de leur établissement
+stable.
+2 Les employeurs et les personnes indépendantes qui ne se sont pas conformés à l'obligation prévue à
+
+l'alinéa 1 seront affiliés à la Caisse d'allocations familiales du canton de Berne rétroactivement au 1er
+janvier 2009.
+Art. 17
+Caisses de compensation pour allocations familiales existantes
+
+Les caisses de compensation pour allocations familiales au sens de l'article 14, lettre a LAFam existant
+sous le régime de l'ancien droit conservent leur reconnaissance. Les caisses de compensation pour
+allocations familiales au sens de l'article 14, lettre c LAFam sont autorisées à poursuivre l'exécution du
+régime des allocations dans le canton de Berne si elles satisfont aux exigences de l'article 8, alinéa 1
+LCAFam et qu'elles remettent les modifications de leur règlement qu'exige la nouvelle législation jusqu'au
+30 juin 2009 à l'Office des assurances sociales et de la surveillance des fondations.
+Art. 18
+Nouvelles caisses de compensation pour allocations familiales
+Une caisse de compensation pour allocations familiales au sens de l'article 14, lettre a ou c LAFam qui
+veut commencer son activité au 1er janvier 2009 doit adresser sa demande de reconnaissance (art. 5) ou
+son annonce (art. 6) à l'Office des assurances sociales et de la surveillance des fondations jusqu'au 31
+janvier 2009.
+Art. 19
+Rapports
+Les caisses de compensation pour allocations familiales existant sous le régime de l'ancien droit doivent
+adresser à l'Office des assurances sociales et de la surveillance des fondations pour l'exercice 2008 le
+rapport annuel, le compte annuel, le rapport de révision et la feuille de statistiques propre à l'Office des
+assurances sociales et de la surveillance des fondations.
+5. Dispositions finales
+Art. 20
+Modification d'actes législatifs
+Les actes législatifs suivants sont modifiés:
+1. Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la justice, des
+affaires communales et des affaires ecclésiastiques (ordonnance d'organisation JCE; OO JCE):
+[RSB 152.221.131]
+
+2. Ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (Ordonnance
+sur les émoluments; OEmo): [RSB 154.21]
+3. Ordonnance du 10 septembre 1980 sur l'aide au recouvrement et les avances de contributions
+d'entretien pour enfants: [RSB 213.221]
+4. Contrat-type de travail du 24 octobre 2007 pour l'agriculture (CTT agriculture): [RSB 222.153.21]
+5. Contrat-type de travail du 25 avril 2007 pour l'économie domestique (CTT économie
+domestique): [RSB 222.153.22]
+6. Contrat-type de travail du 15 novembre 2006 pour le commerce de détail (CTT commerce de
+détail): [RSB 222.153.23]
+7. Ordonnance du 7 juin 1995 sur les rapports de service des stagiaires de l'Eglise réformée
+évangélique: [RSB 414.312]
+8. Ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE): [RSB 430.251.0]
+9. Ordonnance du 4 juin 1997 sur les conditions d'engagement et de rémunération dans les écoles
+de musique (OERM): [RSB 430.255.1]
+10. Ordonnance du 4 mai 2005 sur les prestations d'insertion sociale (OPIS): [RSB 860.113]
+Art. 21
+Abrogation d'actes législatifs
+Les actes législatifs suivants sont abrogés:
+1. ordonnance du 28 avril 1961 sur les allocations pour enfants (OAPE) (RSB 832.711),
+2. ordonnance du 22 septembre 1982 sur les allocations pour enfants vivant à l'étranger aux
+personnes salariées de nationalité étrangère (OAPEE) (RSB 832.721).
+Art. 22
+
 Entrée en vigueur
-1 La loi du 5 mars 1961 sur les allocations pour enfants aux salariés et la présente ordonnance
-
-d'exécution entreront en vigueur le 1er octobre 1961. Dès cette date, il sera procédé à la perception des
-cotisations selon l'article 12, 2e alinéa, de la loi.
-2 Le droit des salariés aux allocations pour enfants prendra naissance le 1er janvier 1962.
-
-Art. 30
-Disposition transitoire
-Les demandes de dispense de l'obligation légale de s'affilier à une caisse d'allocations familiales et les
-demandes de reconnaissance des caisses d'allocations familiales doivent parvenir à l'Office cantonal des
-assurances jusqu'au 31 août 1961.
-Berne, 28 avril 1961
+La présente ordonnance entre en vigueur en même temps que la loi cantonale sur les allocations
+familiales.
+Berne, le 17 septembre 2008
 Au nom du Conseil-exécutif,
-le président: Moser
-le chancelier: Schneider
+la présidente: Egger-Jenzer
+le chancelier: Nuspliger
+Le Département fédéral de l'intérieur a pris acte de la présente ordonnance le ...
 Appendice
-28.4.1961 O
-BL 1961/97; en vigueur dès le 1. 10. 1961
-Modifications
-27.10.1993 O
-BL 1993/655; en vigueur dès le 1. 1. 1994
-25.10.2000 O
-
-ROB 00–111; en vigueur dès le 1. 1. 2001
-27.3.2002 O
-ROB 02–25; en vigueur dès le 1. 6. 2002
-23.10.2002 O
-ROB 02–83; en vigueur dès le 1. 1. 2003
-21.9.2005 O
-ROB 05–111; en vigueur dès le 1. 1. 2006
-Dispositions transitoires
-Les succursales et les branches de l’entreprise d’un employeur qui, au 31 décembre 2005, sont affiliées à
-la caisse d’allocations familiales d’un autre canton en raison d’une convention intercantonale, doivent être
-affiliées dès le 1er janvier 2007 à une caisse d’allocations familiales privée reconnue ou à la Caisse
-cantonale d’allocations familiales.
+17.9.2008 O
+ROB 08–107; en vigueur dès le 1. 1. 2009
