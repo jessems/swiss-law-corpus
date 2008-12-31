@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20081205-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul Registro nazionale di polizia
 
 361.4
 
-del 15 ottobre 2008 (Stato 5 dicembre 2008)
+del 15 ottobre 2008 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 17 capoverso 8 lettera a e 19 della legge federale del
@@ -447,7 +447,7 @@ La presente ordinanza entra in vigore il 5 dicembre 2008.
 
 Registro nazionale di polizia
 
-Allegato
+Allegato19
 (art. 5 cpv. 3)
 
 Diritti d’accesso al Registro nazionale di polizia
@@ -474,6 +474,34 @@ competente
 Fonte
 d’informazione
 
+Consulente per la protezione dei
+dati
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Servizio giuridico
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ufficio di comunicazione in
+materia di riciclaggio di denaro
+
 X
 
 X
@@ -498,18 +526,6 @@ competente
 
 Fonte
 d’informazione
-
-Centrale operativa
-
-X
-
-X
-
-X
-
-X
-
-X
 
 Centrale operativa Com I
 
@@ -612,6 +628,36 @@ X
 
 X
 
+Polizia giudiziaria federale
+
+Ministero pubblico della Confederazione
+
+19
+
+Nuovo testo giusta il n. 24 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+
+7
+
+361.4
+
+Coordinamento e prestazioni di servizio della polizia
+
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
 CC AGCI
 
 X
@@ -647,34 +693,6 @@ X
 X
 
 X
-
-Consulente per la protezione dei
-dati
-
-Polizia giudiziaria federale
-
-Ministero pubblico della Confederazione
-
-7
-
-361.4
-
-Coordinamento e prestazioni di servizio della polizia
-
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
 
 Sede distaccata Lugano
 
@@ -714,6 +732,561 @@ X
 
 X
 
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+Divisione Interventi e ricerche
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Divisione Cooperazione operativa
+di polizia
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+Settore Analisi dei rischi
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Divisione Sicurezza delle persone
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Commissariato Sicurezza dei
+magistrati e delle rappresentanze
+estere
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Commissariato Sicurezza dei
+visitatori stranieri
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Divisione Sicurezza degli edifici
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Sezione Protezione degli immobili
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Cooperazione internazionale di polizia
+
+Servizio federale di sicurezza
+
+8
+
+361.4
+
+Registro nazionale di polizia
+
+Servizi
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+Divisione Sistemi nazionali di
+polizia
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ufficio centrale Armi
+Ufficio centrale Esplosivi e
+pirotecnica
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Settore Tifoseria violenta
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+Ambito direzionale Assistenza
+giudiziaria internazionale, Settore
+Estradizioni
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ambito direzionale Assistenza
+giudiziaria internazionale, Settore
+Assistenza giudiziaria
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+Sezione Operazioni, Cdo Cgcf
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Centrali di impiego, Cdo reg Cgcf
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Pianificazione e impiego, Cdo reg
+Cgcf
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Uffici di collegamento/CCPD, Cgcf
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Responsabili dell’applicazione e dei
+processi, Cdo Cgcf
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ufficio centrale antifrode doganale,
+DGD
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Sezione antifrode doganale, Direzione di circondario delle dogane
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ufficio federale di giustizia
+
+Corpo delle guardie di confine
+
+9
+
+361.4
+
+Coordinamento e prestazioni di servizio della polizia
+
+Autorità della giustizia militare
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+Cancellerie dei Tribunali militari
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Cancellerie dei Tribunali militari
+d’appello
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Cancelleria del Tribunale militare
+di cassazione
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ufficio dell’uditore in capo,
+Servizio giuridico
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+Coordinatori della centrale di
+analisi della situazione e della
+centrale d’impiego
+(Stato maggiore Sic mil)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Impiego sottoufficiali delle centrali
+d’impiego (regioni PM)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Ufficiali e sottoufficiali di polizia
+giudiziaria delle centrali d’impiego
+(regioni PM)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Polizia militare della circolazione,
+sottoufficiali delle centrali
+d’impiego (regioni PM)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+S spec PM Sic mil: Servizio
+controinformazioni e Stato
+maggiore
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Postazioni della PM ter
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Sicurezza militare
+
+Stato maggiore del capo dell’esercito
+
+Protezione delle informazioni
+delle opere, Servizio
+per i controlli di sicurezza
+alle persone
+
+10
+
+361.4
+
+Registro nazionale di polizia
+
+Servizio di analisi e prevenzione
 Identificazione delle
 persone
 
@@ -925,489 +1498,6 @@ X
 
 X
 
-Servizio di analisi e prevenzione
-
-8
-
-361.4
-
-Registro nazionale di polizia
-
-Servizio federale di sicurezza
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
-
-Settore Analisi dei rischi
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Divisione Sicurezza delle persone
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Commissariato Sicurezza dei
-magistrati e delle rappresentanze
-estere
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Commissariato Sicurezza dei
-visitatori stranieri
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Divisione Sicurezza degli edifici
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sezione Protezione degli immobili
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
-
-Ufficio di comunicazione in materia
-di riciclaggio di denaro
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Servizio incaricato della gestione
-del sistema di ricerca
-informatizzato di polizia (RIPOL)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sezione Ricerche RIPOL
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
-
-Ambito direzionale Assistenza
-giudiziaria internazionale, Settore
-Estradizioni
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Ambito direzionale Assistenza
-giudiziaria internazionale, Settore
-Assistenza giudiziaria
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Servizi
-
-Ufficio federale di giustizia
-
-9
-
-361.4
-
-Coordinamento e prestazioni di servizio della polizia
-
-Corpo delle guardie di Confine e servizi antifrode doganale
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
-
-Sezione Operazioni, Cdo Cgcf
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Centrali di impiego, Cdo reg Cgcf
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Pianificazione e impiego, Cdo reg
-Cgcf
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Uffici di collegamento/CCPD, Cgcf
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Responsabili dell’applicazione e dei
-processi, Cdo Cgcf
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Ufficio centrale antifrode doganale,
-DGD
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Sezione antifrode doganale,
-Direzione di circondario delle
-dogane
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
-
-Cancellerie dei Tribunali militari
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Cancellerie dei Tribunali militari
-d’appello
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Cancelleria del Tribunale militare
-di cassazione
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Ufficio dell’uditore in capo,
-Servizio giuridico
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Autorità della giustizia militare
-
-10
-
-361.4
-
-Registro nazionale di polizia
-
-Sicurezza militare
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
-
-Coordinatori della centrale di
-analisi della situazione e della
-centrale d’impiego (Stato maggiore
-Sic mil)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Impiego sottoufficiali delle centrali
-d’impiego (regioni PM)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Ufficiali e sottoufficiali di polizia
-giudiziaria delle centrali d’impiego
-(regioni PM)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Polizia militare della circolazione,
-sottoufficiali delle centrali
-d’impiego (regioni PM)
-
-X
-
-X
-
-X
-
-X
-
-X
-
-S spec PM Sic mil: Servizio
-controinformazioni e Stato
-maggiore
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Postazioni della PM ter
-
-X
-
-X
-
-X
-
-X
-
-X
-
 Identificazione delle
 persone
 
@@ -1432,38 +1522,6 @@ X
 X
 
 X
-
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Stato maggiore del capo dell’esercito
-
-Protezione delle informazioni e
-delle opere, Servizio specializzato
-per i controlli di sicurezza relativi
-alle persone
 
 Fornitori di servizi informatici
 
