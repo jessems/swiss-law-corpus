@@ -5,877 +5,281 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/101"
 title: "Verordnung vom 14. Februar 2007 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK)"
 short: "VVK"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-101-20071201-de-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/101/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2007-101-20090101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Versichertenkarte für die
-obligatorische Krankenpflegeversicherung
-
 832.105
+
+Verordnung <br>über die Versichertenkarte für die <br>obligatorische Krankenpflegeversicherung
 
 (VVK)
-vom 14. Februar 2007 (Stand am 1. Dezember 2007)
+
+vom 14. Februar 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 42a des Bundesgesetzes vom 18. März 19941 über
-die Krankenversicherung (KVG),
+
+gestützt auf Artikel 42*a* des Bundesgesetzes vom 18. März 1994[^1] über <br>die Krankenversicherung (KVG),
+
 verordnet:
 
-1. Abschnitt: Grundsatz
-Art. 1
-1 Die Versicherer müssen allen nach der Verordnung vom 27. Juni 19952 über die
+# 1. Abschnitt: Grundsatz
 
-Krankenversicherung (KVV) versicherungspflichtigen Personen eine Versichertenkarte ausstellen.
-2 Personen, die nach Artikel 1 Absatz 2 Buchstaben d und e KVV in der Schweiz
+###### Art. 1
 
-versicherungspflichtig sind, aber ausser über die internationale Leistungsaushilfe
-keine Leistungen zulasten der obligatorischen Krankenpflegeversicherung im Gebiet
-der Schweiz beziehen können, wird keine Versichertenkarte ausgestellt.
+<sup>1</sup> Die Versicherer müssen allen nach der Verordnung vom 27. Juni 1995[^2] über die Krankenversicherung (KVV) versicherungspflichtigen Personen eine Versichertenkarte ausstellen.
 
-2. Abschnitt: Technische Anforderungen
-Art. 2
-1 Die Versichertenkarte muss einen Mikroprozessor enthalten, der folgende Anwen-
+<sup>2</sup> Personen, die nach Artikel 1 Absatz 2 Buchstaben d und e KVV in der Schweiz versicherungspflichtig sind, aber ausser über die internationale Leistungsaushilfe keine Leistungen zulasten der obligatorischen Krankenpflegeversicherung im Gebiet der Schweiz beziehen können, wird keine Versichertenkarte ausgestellt.
 
-dungen unterstützt:
-a.
+# 2. Abschnitt: Technische Anforderungen
 
-Bearbeitung von Personendaten;
+###### Art. 2
 
-b.
+<sup>1</sup>
 
-Überprüfen der Berechtigung für den Datenzugriff;
+Die Versichertenkarte muss einen Mikroprozessor enthalten, der folgende Anwendungen unterstützt:
 
-c.
+- a. Bearbeitung von Personendaten;
+- b. Überprüfen der Berechtigung für den Datenzugriff;
+- c. Sperren von Daten mit einem persönlichen Geheimcode (PIN-Code);
+- d. weitere Anwendungen für kantonale Modellversuche.
 
-Sperren von Daten mit einem persönlichen Geheimcode (PIN-Code);
+<sup>2</sup> Die von den Versicherern herausgegebenen Karten müssen untereinander kompatibel sein.
 
-d.
+# 3. Abschnitt: Daten für die Rechnungstellung
 
-weitere Anwendungen für kantonale Modellversuche.
+###### Art. 3 Aufgedruckte Daten
 
-2 Die von den Versicherern herausgegebenen Karten müssen untereinander kompa-
+<sup>1</sup>
 
-tibel sein.
+Der Versicherer muss auf der Versichertenkarte folgende Daten aufdrucken:
 
-AS 2007 497
-1
-SR 832.10
-2
-SR 832.102
+- a. Name und Vorname der versicherten Person;
+- b. Versichertennummer der Alters- und Hinterlassenenversicherung (AHV);
+- c. Geburtsdatum der versicherten Person;
+- d. Geschlecht der versicherten Person;
+- e. Name und Kennnummer des Versicherers (BAG-Nummer);
+- f. Kennnummer der Versichertenkarte;
+- g. Ablaufdatum der Versichertenkarte.
 
-1
+<sup>2</sup> Auf der Rückseite der Versichertenkarte können zusätzlich die Daten der Europäischen Krankenversicherungskarte aufgedruckt sein. In diesem Fall muss die Kennnummer der Versichertenkarte mit der Kennnummer der Europäischen Krankenversicherungskarte identisch sein.
 
-832.105
+<sup>3</sup> Das Eidgenössische Departement des Inneren legt die Anforderungen an die grafische Gestaltung fest.
 
-Krankenversicherung
+###### Art. 4 Elektronische Daten
 
-3. Abschnitt: Daten für die Rechnungstellung
-Art. 3
+<sup>1</sup> Der Versicherer muss die Daten nach Artikel 3 Absatz 1 elektronisch auf der Versichertenkarte abspeichern.
 
-Aufgedruckte Daten
+<sup>2</sup>
 
-1 Der Versicherer muss auf der Versichertenkarte folgende Daten aufdrucken:
+Er kann zusätzlich folgende Angaben elektronisch auf der Versichertenkarte abspeichern:
 
-a.
+- a. Zustelladresse der versicherten Person;
+- b. Rechnungsadresse des Versicherers;
+- c. besondere Versicherungsformen nach Artikel 62 KVG;
+- d. Angabe, ob die Unfalldeckung nach Artikel 8 KVG sistiert ist;
+- e. Angaben über Zusatzversicherungen, sofern die versicherte Person damit einverstanden ist;
+- f. Daten der Europäischen Krankenversicherungskarte.
 
-Name und Vorname der versicherten Person;
+<sup>3</sup> Der Versicherer darf den Entscheid der versicherten Person über die Aufnahme oder die Nichtaufnahme von Angaben über Zusatzversicherungen nach Absatz 2 Buchstabe e weder mit Vorteilen noch mit Nachteilen beeinflussen.
 
-b.
+###### Art. 5 Versichertennummer der AHV[^3]
 
-Versichertennummer der Alters- und Hinterlassenenversicherung (AHV);
+<sup>1</sup> Vor der Ausstellung der Versichertenkarte muss der Versicherer die Versichertennummer der AHV bei der zuständigen Stelle verifizieren und nötigenfalls deren Zuweisung veranlassen.
 
-c.
+<sup>2</sup> Er muss zum Schutz der Versichertennummer die sichernden Massnahmen nach Artikel 50*g* des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung treffen.
 
-Geburtsdatum der versicherten Person;
+<sup>3</sup> Die Leistungserbringer melden der Zentralen Ausgleichsstelle der AHV die systematische Verwendung der Versichertennummer gemäss Artikel 134<sup>ter</sup> der Verordnung vom 31. Oktober 1947[^5] über die Alters- und Hinterlassenenversicherung. Sie können eine Stelle bezeichnen, welche diese Aufgabe als Sammelmeldung ausführt.[^6]
 
-d.
+# 4. Abschnitt: Daten nach Artikel 42a Absatz 4 KVG
 
-Geschlecht der versicherten Person;
+###### Art. 6 Umfang der Daten
 
-e.
+<sup>1</sup>
 
-Name und Kennnummer des Versicherers (BAG-Nummer);
+Die Personen nach dem Anhang können zur Verbesserung der Effizienz, der Sicherheit und der Qualität der medizinischen Behandlung folgende Daten in elektronischer Form auf der Versichertenkarte abspeichern, sofern die versicherte Person damit einverstanden ist:
 
-f.
+- a. Blutgruppen- und Transfusionsdaten;
+- b. Immunisierungsdaten;
+- c. Transplantationsdaten;
+- d. Allergien;
+- e. Krankheiten und Unfallfolgen;
+- f. in medizinisch begründeten Fällen einen zusätzlichen Eintrag;
+- g. Medikation;
+- h. eine oder mehrere Kontaktadressen für den Notfall;
+- i. Hinweis auf bestehende Patientenverfügungen.
 
-Kennnummer der Versichertenkarte;
+<sup>2</sup> Sie müssen die Daten nach Absatz 1 Buchstaben a–g mit ihrer EAN-Nummer (European Article Numbering) und dem Datum des Eintrages versehen.
 
-g.
+<sup>3</sup> Sie sind nicht verpflichtet, die Daten nach Absatz 1 aufzunehmen.
 
-Ablaufdatum der Versichertenkarte.
+<sup>4</sup> Der Versicherer darf den Entscheid der versicherten Person über die Aufnahme oder die Nichtaufnahme von Daten nach Absatz 1 weder mit Vorteilen noch mit Nachteilen beeinflussen.
 
-2 Auf der Rückseite der Versichertenkarte können zusätzlich die Daten der Europäi-
+###### Art. 7 Zugriff auf die Daten nach Artikel 6
 
-schen Krankenversicherungskarte aufgedruckt sein. In diesem Fall muss die Kennnummer der Versichertenkarte mit der Kennnummer der Europäischen Krankenversicherungskarte identisch sein.
-3 Das Eidgenössische Departement des Inneren legt die Anforderungen an die grafi-
+<sup>1</sup> Die Personen nach dem Anhang haben Zugriff auf die Daten nach Artikel 6. Der Umfang der Bearbeitung richtet sich nach dem Anhang.
 
-sche Gestaltung fest.
-Art. 4
+<sup>2</sup> Der Zugriff erfolgt mit einem elektronischen Leistungserbringernachweis.
 
-Elektronische Daten
+<sup>3</sup> Die Personen nach dem Anhang dürfen die Daten nach Artikel 6 nur mit Einwilligung der versicherten Person bearbeiten.
 
-1 Der Versicherer muss die Daten nach Artikel 3 Absatz 1 elektronisch auf der
+<sup>4</sup> Die versicherte Person kann die Daten nach Artikel 6 Absatz 1 Buchstaben a–g mit einem PIN-Code sperren.
 
-Versichertenkarte abspeichern.
-2 Er
+<sup>5</sup> Ist es für die Versorgung im Notfall erforderlich und kann die versicherte Person ihre Einwilligung nicht erteilen, so dürfen die Personen nach dem Anhang ohne Einwilligung der versicherten Person auf die Daten nach Artikel 6 zugreifen.
 
-kann zusätzlich folgende Angaben elektronisch auf der Versichertenkarte
-abspeichern:
-a.
+###### Art. 8 Elektronischer Leistungserbringernachweis
 
-Zustelladresse der versicherten Person;
+<sup>1</sup> Der elektronische Leistungserbringernachweis muss eine Authentifizierung der zugriffsberechtigten Person ermöglichen.
 
-b.
+<sup>2</sup> Für die Ausgabe der elektronischen Leistungserbringernachweise sind die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassenen Leistungserbringer zuständig. Sie können diese Aufgabe auch Dritten übertragen.
 
-Rechnungsadresse des Versicherers;
+<sup>3</sup> Die Leistungserbringer müssen sicherstellen, dass der elektronische Leistungserbringernachweis nur den Personen nach dem Anhang ausgestellt wird, die über eine nach den Vorschriften des Bundes oder der Kantone anerkannte Ausbildung verfügen.
 
-c.
+# 5. Abschnitt: Rechte und Pflichten
 
-besondere Versicherungsformen nach Artikel 62 KVG;
+###### Art. 9 Rechte der versicherten Person
 
-d.
+<sup>1</sup> Die versicherte Person hat das Recht, über die auf der Versichertenkarte enthaltenen Daten informiert zu werden und sie nötigenfalls berichtigen zu lassen. Freiwillig aufgenommene Daten kann sie jederzeit löschen lassen. Diese Rechte kann sie für die Daten nach den Artikeln 3 und 4 beim Versicherer und für die Daten nach Artikel 6 bei den Personen nach dem Anhang geltend machen.
 
-Angabe, ob die Unfalldeckung nach Artikel 8 KVG sistiert ist;
+<sup>2</sup> Sie kann die Offenlegung der Daten nach Artikel 6 ohne Angabe von Gründen verweigern.
 
-e.
+###### Art. 10 Pflichten der versicherten Person
 
-Angaben über Zusatzversicherungen, sofern die versicherte Person damit
-einverstanden ist;
+<sup>1</sup> Die versicherte Person muss dem Leistungserbringer die Versichertenkarte beim Bezug von Leistungen vorweisen.
 
-f.
+<sup>2</sup> Weist die versicherte Person die Versichertenkarte nicht vor und verursacht sie dadurch zusätzliche Aufwendungen bei der Vergütung von Leistungen, so kann der Versicherer eine angemessene Gebühr erheben.
 
-Daten der Europäischen Krankenversicherungskarte.
+<sup>3</sup> Nach Beendigung des Versicherungsverhältnisses und nach Ablauf der Gültigkeitsdauer muss die versicherte Person die Versichertenkarte dem Versicherer auf Verlangen zurückgeben.
 
-3 Der Versicherer darf den Entscheid der versicherten Person über die Aufnahme
+###### Art. 11 Rechte des Versicherers
 
-oder die Nichtaufnahme von Angaben über Zusatzversicherungen nach Absatz 2
-Buchstabe e weder mit Vorteilen noch mit Nachteilen beeinflussen.
+<sup>1</sup> Das Eigentum an der Versichertenkarte bleibt beim Versicherer, der sie ausgestellt hat.
 
-2
+<sup>2</sup> Der Versicherer kann die Gültigkeit der Versichertenkarte befristen.
 
-Versichertenkarte für die obligatorische Krankenpflegeversicherung
+###### Art. 12 Pflichten des Versicherers
 
-Art. 5
+Bei Abgabe der Versichertenkarte muss der Versicherer die versicherte Person schriftlich, ausführlich und verständlich über die ihr zustehenden Rechte und Pflichten informieren. Diese Information muss insbesondere umfassen:
 
-832.105
+- a. die Pflicht zur Verwendung der Karte beim Bezug von Leistungen;
+- b. die Aufklärung über die Rechte nach Artikel 9;
+- c. die Aufklärung darüber, wer berechtigt ist, Daten von der Versichertenkarte abzurufen und zu welchen Zwecken diese bearbeitet werden;
+- d. den Hinweis, die Daten nach Artikel 6 vor der Rückgabe der Versichertenkarte an den Versicherer löschen zu lassen.
 
-Versichertennummer der AHV3
+###### Art. 13 Pflichten der Personen nach dem Anhang
 
-1 Vor der Ausstellung der Versichertenkarte muss der Versicherer die Versichertennummer der AHV bei der zuständigen Stelle verifizieren und nötigenfalls deren
-Zuweisung veranlassen.
-2 Er muss zum Schutz der Versichertennummer die sichernden Massnahmen nach
+Personen nach dem Anhang, die Daten nach Artikel 6 auf der Versichertenkarte abspeichern, sind verpflichtet, die versicherte Person über ihre Rechte aufzuklären. Diese Information muss insbesondere umfassen:
 
-Artikel 50g des Bundesgesetzes vom 20. Dezember 19464 über die Alters- und
-Hinterlassenenversicherung treffen.
-3 Die Leistungserbringer melden der Zentralen Ausgleichsstelle der AHV die syste-
+- a. die Aufklärung über die Rechte nach Artikel 9;
+- b. die Aufklärung darüber, wer die Daten zu welchen Zwecken bearbeiten kann;
+- c. den Hinweis auf die Möglichkeit, die Daten mittels PIN-Code zu sperren sowie die Vor- und Nachteile einer solchen Sperrung;
+- d. den Hinweis, die Daten nach Artikel 6 vor Rückgabe der Versichertenkarte an den Versicherer löschen zu lassen.
 
-matische Verwendung der Versichertennummer gemäss Artikel 134ter der Verordnung vom 31. Oktober 19475 über die Alters- und Hinterlassenenversicherung. Sie
-können eine Stelle bezeichnen, welche diese Aufgabe als Sammelmeldung ausführt.6
+# 6. Abschnitt: Rechnungstellung
 
-4. Abschnitt: Daten nach Artikel 42a Absatz 4 KVG
-Art. 6
+###### Art. 14 Übernahme der Daten für die Rechnungstellung
 
-Umfang der Daten
+Der Leistungserbringer muss die für die Rechnungstellung erforderlichen Daten von der Versichertenkarte übernehmen. Er kann die Daten auch über ein Online-Verfahren abfragen.
 
-1 Die
+###### Art. 15 Online-Verfahren
 
-Personen nach dem Anhang können zur Verbesserung der Effizienz, der
-Sicherheit und der Qualität der medizinischen Behandlung folgende Daten in elektronischer Form auf der Versichertenkarte abspeichern, sofern die versicherte Person
-damit einverstanden ist:
-a.
+<sup>1</sup>
 
-Blutgruppen- und Transfusionsdaten;
+Der Versicherer muss ein Online-Verfahren anbieten. Er muss dem Leistungserbringer folgende Informationen zur Verfügung stellen:
 
-b.
+- a. Angaben darüber, ob ein Versicherungsverhältnis besteht;
+- b. Gültigkeit der Versichertenkarte;
+- c. Daten nach Artikel 3 Absatz 1.
 
-Immunisierungsdaten;
+<sup>2</sup> Bei der Abfrage im Online-Verfahren kann der Versicherer dem Leistungserbringer zusätzlich die Informationen nach Artikel 4 Absatz 2 zur Verfügung stellen.
 
-c.
+<sup>3</sup> Die Abfrage im Online-Verfahren darf nur im Einverständnis der versicherten Person erfolgen.
 
-Transplantationsdaten;
+<sup>4</sup> Der Versicherer muss das Online-Verfahren so einrichten, dass die Abfrage nur mittels der Kennnummer der Versichertenkarte erfolgen kann.
 
-d.
+<sup>5</sup> Der Versicherer und der Leistungserbringer müssen durch angemessene technische Vorkehren eine sichere Datenübermittlung gewährleisten.
 
-Allergien;
+# 7. Abschnitt: Kantonale Modellversuche
 
-e.
+###### Art. 16
 
-Krankheiten und Unfallfolgen;
+<sup>1</sup> Im Rahmen von kantonalen Modellversuchen im Gesundheitsbereich ist die erweiterte Nutzung der Versichertenkarte über den Zweck von Artikel 42*a* Absatz 2 KVG und über die Nutzungsmöglichkeiten nach Artikel 42*a* Absatz 4 KVG hinaus möglich, sofern dies im kantonalen Recht vorgesehen ist. Die Funktion der Versichertenkarte nach Artikel 42*a* Absätze 1–3 KVG muss gewährleistet bleiben.
 
-f.
+<sup>2</sup>
 
-in medizinisch begründeten Fällen einen zusätzlichen Eintrag;
+Das kantonale Recht muss:
 
-g.
+- a. den Rahmen und den Zweck des Versuchs festlegen;
+- b. eine zeitliche Befristung des Versuchs festlegen;
+- c. das zuständige kantonale Organ bezeichnen;
+- d. die Freiwilligkeit der Teilnahme der Versicherten und der Leistungserbringer gewährleisten;
+- e. die im Rahmen des Versuchs bearbeiteten Personendaten festlegen;
+- f. die Zugriffsrechte auf Personendaten regeln.
 
-Medikation;
+<sup>3</sup> Der Modellversuch ist durch eine Evaluation des Kantons zu begleiten. Der Kanton erstattet dem Bundesamt für Gesundheit über den Modellversuch Bericht.
 
-h.
+# 8. Abschnitt: Technische Standards
 
-eine oder mehrere Kontaktadressen für den Notfall;
+###### Art. 17
 
-i.
+Das Eidgenössische Departement des Inneren legt unter Einbezug der interessierten Kreise die technischen Standards für die Versichertenkarte und das Online-Verfahren fest. Bei der Festlegung der technischen Standards ist die internationale Normung zu berücksichtigen.
 
-Hinweis auf bestehende Patientenverfügungen.
+# 9. Abschnitt: Schlussbestimmungen
 
-2 Sie müssen die Daten nach Absatz 1 Buchstaben a–g mit ihrer EAN-Nummer
+###### Art. 18 Änderung bisherigen Rechts
 
-(European Article Numbering) und dem Datum des Eintrages versehen.
-3 Sie sind nicht verpflichtet, die Daten nach Absatz 1 aufzunehmen.
-4 Der Versicherer darf den Entscheid der versicherten Person über die Aufnahme
+Die Verordnung vom 27. Juni 1995[^7] über die Krankenversicherung wird wie folgt geändert:
 
-oder die Nichtaufnahme von Daten nach Absatz 1 weder mit Vorteilen noch mit
-Nachteilen beeinflussen.
+### Art. 59 Abs. 1 Bst. d und e
 
-3
-4
-5
-6
+...
 
-Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
-SR 831.10
-SR 831.101
-Eingefügt durch Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
+###### Art. 19[^8]
 
-3
+###### Art. 19a[^9] Übergangsbestimmungen zur Änderung vom 26. November 2008
 
-832.105
-Art. 7
+<sup>1</sup> Die Versicherer müssen die Versichertenkarte bis zum 1. Januar 2010 ausstellen.
 
-Krankenversicherung
+<sup>2</sup> Sie müssen das Online-Verfahren nach Artikel 15 bis zum 1. Januar 2010 einrichten.
 
-Zugriff auf die Daten nach Artikel 6
+<sup>3</sup> Die Versicherer und die Leistungserbringer müssen die sichere Datenübermittlung nach Artikel 15 Absatz 5 ab dem 1. Januar 2010 gewährleisten.
 
-1 Die Personen nach dem Anhang haben Zugriff auf die Daten nach Artikel 6. Der
+###### Art. 20 Inkrafttreten
 
-Umfang der Bearbeitung richtet sich nach dem Anhang.
-2 Der Zugriff erfolgt mit einem elektronischen Leistungserbringernachweis.
-3 Die Personen nach dem Anhang dürfen die Daten nach Artikel 6 nur mit Einwilli-
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. März 2007 in Kraft.
 
-gung der versicherten Person bearbeiten.
-4 Die versicherte Person kann die Daten nach Artikel 6 Absatz 1 Buchstaben a–g mit
+<sup>2</sup> Artikel 5 tritt zusammen mit der Änderung vom 23. Juni 2006[^10] des Bundesgesetzes über die Alters- und Hinterlassenenversicherung («Neue AHV-Versichertennummer») in Kraft.
 
-einem PIN-Code sperren.
-5 Ist es für die Versorgung im Notfall erforderlich und kann die versicherte Person
-
-ihre Einwilligung nicht erteilen, so dürfen die Personen nach dem Anhang ohne
-Einwilligung der versicherten Person auf die Daten nach Artikel 6 zugreifen.
-Art. 8
-
-Elektronischer Leistungserbringernachweis
-
-1 Der
-
-elektronische Leistungserbringernachweis muss eine Authentifizierung der
-zugriffsberechtigten Person ermöglichen.
-
-2 Für
-
-die Ausgabe der elektronischen Leistungserbringernachweise sind die zur
-Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassenen
-Leistungserbringer zuständig. Sie können diese Aufgabe auch Dritten übertragen.
-
-3 Die
-
-Leistungserbringer müssen sicherstellen, dass der elektronische Leistungserbringernachweis nur den Personen nach dem Anhang ausgestellt wird, die über
-eine nach den Vorschriften des Bundes oder der Kantone anerkannte Ausbildung
-verfügen.
-
-5. Abschnitt: Rechte und Pflichten
-Art. 9
-
-Rechte der versicherten Person
-
-1 Die versicherte Person hat das Recht, über die auf der Versichertenkarte enthalte-
-
-nen Daten informiert zu werden und sie nötigenfalls berichtigen zu lassen. Freiwillig
-aufgenommene Daten kann sie jederzeit löschen lassen. Diese Rechte kann sie für
-die Daten nach den Artikeln 3 und 4 beim Versicherer und für die Daten nach Artikel 6 bei den Personen nach dem Anhang geltend machen.
-2 Sie kann die Offenlegung der Daten nach Artikel 6 ohne Angabe von Gründen
-
-verweigern.
-Art. 10
-
-Pflichten der versicherten Person
-
-1 Die versicherte Person muss dem Leistungserbringer die Versichertenkarte beim
-
-Bezug von Leistungen vorweisen.
-2 Weist die versicherte Person die Versichertenkarte nicht vor und verursacht sie
-
-dadurch zusätzliche Aufwendungen bei der Vergütung von Leistungen, so kann der
-Versicherer eine angemessene Gebühr erheben.
-4
-
-Versichertenkarte für die obligatorische Krankenpflegeversicherung
-
-832.105
-
-3 Nach Beendigung des Versicherungsverhältnisses und nach Ablauf der Gültig-
-
-keitsdauer muss die versicherte Person die Versichertenkarte dem Versicherer auf
-Verlangen zurückgeben.
-Art. 11
-
-Rechte des Versicherers
-
-1 Das Eigentum an der Versichertenkarte bleibt beim Versicherer, der sie ausgestellt
-
-hat.
-2 Der Versicherer kann die Gültigkeit der Versichertenkarte befristen.
-
-Art. 12
-
-Pflichten des Versicherers
-
-Bei Abgabe der Versichertenkarte muss der Versicherer die versicherte Person
-schriftlich, ausführlich und verständlich über die ihr zustehenden Rechte und Pflichten informieren. Diese Information muss insbesondere umfassen:
-a.
-
-die Pflicht zur Verwendung der Karte beim Bezug von Leistungen;
-
-b.
-
-die Aufklärung über die Rechte nach Artikel 9;
-
-c.
-
-die Aufklärung darüber, wer berechtigt ist, Daten von der Versichertenkarte
-abzurufen und zu welchen Zwecken diese bearbeitet werden;
-
-d.
-
-den Hinweis, die Daten nach Artikel 6 vor der Rückgabe der Versichertenkarte an den Versicherer löschen zu lassen.
-
-Art. 13
-
-Pflichten der Personen nach dem Anhang
-
-Personen nach dem Anhang, die Daten nach Artikel 6 auf der Versichertenkarte
-abspeichern, sind verpflichtet, die versicherte Person über ihre Rechte aufzuklären.
-Diese Information muss insbesondere umfassen:
-a.
-
-die Aufklärung über die Rechte nach Artikel 9;
-
-b.
-
-die Aufklärung darüber, wer die Daten zu welchen Zwecken bearbeiten
-kann;
-
-c.
-
-den Hinweis auf die Möglichkeit, die Daten mittels PIN-Code zu sperren
-sowie die Vor- und Nachteile einer solchen Sperrung;
-
-d.
-
-den Hinweis, die Daten nach Artikel 6 vor Rückgabe der Versichertenkarte
-an den Versicherer löschen zu lassen.
-
-6. Abschnitt: Rechnungstellung
-Art. 14
-
-Übernahme der Daten für die Rechnungstellung
-
-Der Leistungserbringer muss die für die Rechnungstellung erforderlichen Daten von
-der Versichertenkarte übernehmen. Er kann die Daten auch über ein Online-Verfahren abfragen.
-
-5
-
-832.105
-Art. 15
-
-Krankenversicherung
-
-Online-Verfahren
-
-1 Der Versicherer muss ein Online-Verfahren anbieten. Er muss dem Leistungs-
-
-erbringer folgende Informationen zur Verfügung stellen:
-a.
-
-Angaben darüber, ob ein Versicherungsverhältnis besteht;
-
-b.
-
-Gültigkeit der Versichertenkarte;
-
-c.
-
-Daten nach Artikel 3 Absatz 1.
-
-2 Bei der Abfrage im Online-Verfahren kann der Versicherer dem Leistungserbrin-
-
-ger zusätzlich die Informationen nach Artikel 4 Absatz 2 zur Verfügung stellen.
-3 Die Abfrage im Online-Verfahren darf nur im Einverständnis der versicherten
-
-Person erfolgen.
-4 Der Versicherer muss das Online-Verfahren so einrichten, dass die Abfrage nur
-
-mittels der Kennnummer der Versichertenkarte erfolgen kann.
-5 Der Versicherer und der Leistungserbringer müssen durch angemessene technische
-
-Vorkehren eine sichere Datenübermittlung gewährleisten.
-
-7. Abschnitt: Kantonale Modellversuche
-Art. 16
-1 Im Rahmen von kantonalen Modellversuchen im Gesundheitsbereich ist die erwei-
-
-terte Nutzung der Versichertenkarte über den Zweck von Artikel 42a Absatz 2 KVG
-und über die Nutzungsmöglichkeiten nach Artikel 42a Absatz 4 KVG hinaus möglich, sofern dies im kantonalen Recht vorgesehen ist. Die Funktion der Versichertenkarte nach Artikel 42a Absätze 1–3 KVG muss gewährleistet bleiben.
-2 Das kantonale Recht muss:
-
-a.
-
-den Rahmen und den Zweck des Versuchs festlegen;
-
-b.
-
-eine zeitliche Befristung des Versuchs festlegen;
-
-c.
-
-das zuständige kantonale Organ bezeichnen;
-
-d.
-
-die Freiwilligkeit der Teilnahme der Versicherten und der Leistungserbringer gewährleisten;
-
-e.
-
-die im Rahmen des Versuchs bearbeiteten Personendaten festlegen;
-
-f.
-
-die Zugriffsrechte auf Personendaten regeln.
-
-3 Der Modellversuch ist durch eine Evaluation des Kantons zu begleiten. Der Kan-
-
-ton erstattet dem Bundesamt für Gesundheit über den Modellversuch Bericht.
-
-6
-
-Versichertenkarte für die obligatorische Krankenpflegeversicherung
-
-832.105
-
-8. Abschnitt: Technische Standards
-Art. 17
-Das Eidgenössische Departement des Inneren legt unter Einbezug der interessierten
-Kreise die technischen Standards für die Versichertenkarte und das OnlineVerfahren fest. Bei der Festlegung der technischen Standards ist die internationale
-Normung zu berücksichtigen.
-
-9. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Änderung bisherigen Rechts
-
-Die Verordnung vom 27. Juni 19957 über die Krankenversicherung wird wie folgt
-geändert:
-Art. 59 Abs. 1 Bst. d und e
-Die Leistungserbringer haben in ihren Rechnungen folgende Angaben zu machen:
-d.
-
-Kennnummer der Versichertenkarte nach Artikel 3 Absatz 1 Buchstabe f der
-Verordnung vom 14. Februar 20078 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung;
-
-e.
-
-Versichertennummer nach dem Bundesgesetz vom 20. Dezember 19469 über
-die Alters- und Hinterlassenenversicherung.
-
-Art. 19
-
-Übergangsbestimmungen
-
-1 Die Versicherer müssen die Versichertenkarte bis zum 1. Januar 2009 ausstellen.
-2 Sie müssen das Online-Verfahren nach Artikel 15 bis zum 1. Januar 2009 ein-
-
-richten.
-3 Die Versicherer und die Leistungserbringer müssen die sichere Datenübermittlung
-
-nach Artikel 15 Absatz 5 ab dem 1. Januar 2009 gewährleisten.
-Art. 20
-
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt der Absätze 2 und 3 am 1. März 2007 in
-
-Kraft.
-2 Artikel 5 tritt zusammen mit der Änderung vom 23. Juni 200610 des Bundesgeset-
-
-zes über die Alters- und Hinterlassenenversicherung («Neue AHV-Versichertennummer») in Kraft.
-3 Artikel 18 tritt am 1. Januar 2009 in Kraft.
-
-7
-8
-9
-10
-
-SR 832.102
-SR 832.105
-SR 831.10
-AS 2007 5259
-
-7
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Lesen
-
-Lesen
-
-Zahnärzte und Zahnärztinnen
-
-Physiotherapeuten
-und Physiotherapeutinnen
-
-Ergotherapeuten
-und Ergotherapeutinnen
-
-8
-
-Hebammen
-
-Chiropraktoren
-und Chiropraktorinnen
-
-Apotheker
-und Apothekerinnen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Ärzte und Ärztinnen
-
-Blutgruppenund
-Transfusionsdaten
-(Art. 6 Abs. 1
-Bst. a)
-
-Lesen
-
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Immunisierungsdaten
-(Art. 6 Abs. 1
-Bst. b)
-
-Zugriff auf die Daten nach Artikel 6
-
-Krankenversicherung
-
-Lesen
-
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Transplantationsdaten
-(Art. 6 Abs. 1
-Bst. c)
-
-Lesen
-
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Allergien
-(Art. 6 Abs. 1
-Bst. d)
-
-Lesen
-
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Krankheiten u.
-Unfallfolgen
-(Art. 6 Abs. 1
-Bst. e)
-
-Lesen
-
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Lesen
-
-Lesen
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-
-Zusätzlicher
-Medikation
-Eintrag
-(Art. 6 Abs. 1
-in med. begrün- Bst. g)
-deten Fällen
-(Art. 6 Abs. 1
-Bst. f)
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-
-Kontaktadressen für
-den Notfall
-(Art. 6 Abs. 1
-Bst. h)
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-
-Hinweis auf
-best. Patientenverfügungen
-(Art. 6 Abs. 1
-Bst. i)
+<sup>3</sup> Artikel 18 tritt am 1. Januar 2010 in Kraft.[^11]
 
 Anhang
+
 (Art. 7)
 
-832.105
+# Zugriff auf die Daten nach Artikel 6
 
-Lesen
+|  | Blutgruppen- <br>und<br>Transfusionsdaten<br>(Art. 6 Abs. 1 Bst. a) | Immunisierungsdaten<br>(Art. 6 Abs. 1 Bst. b) | Transplanta-tionsdaten<br>(Art. 6 Abs. 1 Bst. c) | Allergien<br>(Art. 6 Abs. 1 Bst. d) | Krankheiten u. Unfallfolgen<br>(Art. 6 Abs. 1 Bst. e) | Zusätzlicher Eintrag<br>in med. begründeten Fällen<br>(Art. 6 Abs. 1 Bst. f) | Medikation<br>(Art. 6 Abs. 1 Bst. g) | Kontakt-<br>adressen für<br>den Notfall<br>(Art. 6 Abs. 1 Bst. h) | Hinweis auf <br>best. Patientenverfügungen<br>(Art. 6 Abs. 1 Bst. i) |
+|---|---|---|---|---|---|---|---|---|---|
+| Ärzte und Ärztinnen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Apotheker <br>und Apothekerinnen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Zahnärzte und Zahnärztinnen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Chiropraktoren <br>und Chiropraktorinnen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Hebammen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Physiotherapeuten <br>und Physiotherapeutinnen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Ergotherapeuten <br>und Ergotherapeutinnen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Pflegefachmänner <br>und Pflegefachfrauen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Logopäden und Logopädinnen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
+| Ernährungsberater <br>und Ernährungsberaterinnen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen | Lesen<br>Schreiben<br>Löschen | Lesen<br>Schreiben<br>Löschen |
 
-Lesen
-
-Logopäden und Logopädinnen
-
-Ernährungsberater
-und Ernährungsberaterinnen
-
-9
-
-Lesen
-
-Pflegefachmänner
-und Pflegefachfrauen
-
-Blutgruppenund
-Transfusionsdaten
-(Art. 6 Abs. 1
-Bst. a)
-
-Lesen
-
-Lesen
-
-Lesen
-
-Immunisierungsdaten
-(Art. 6 Abs. 1
-Bst. b)
-
-Lesen
-
-Lesen
-
-Lesen
-
-Transplantationsdaten
-(Art. 6 Abs. 1
-Bst. c)
-
-Versichertenkarte für die obligatorische Krankenpflegeversicherung
-
-Lesen
-
-Lesen
-
-Lesen
-
-Allergien
-(Art. 6 Abs. 1
-Bst. d)
-
-Lesen
-
-Lesen
-
-Lesen
-
-Krankheiten u.
-Unfallfolgen
-(Art. 6 Abs. 1
-Bst. e)
-
-Lesen
-
-Lesen
-
-Lesen
-
-Lesen
-
-Lesen
-
-Lesen
-
-Medikation
-Zusätzlicher
-Eintrag
-(Art. 6 Abs. 1
-in med. begrün- Bst. g)
-deten Fällen
-(Art. 6 Abs. 1
-Bst. f)
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-
-Kontaktadressen für
-den Notfall
-(Art. 6 Abs. 1
-Bst. h)
-
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-Lesen
-Schreiben
-Löschen
-
-Hinweis auf
-best. Patientenverfügungen
-(Art. 6 Abs. 1
-Bst. i)
-
-832.105
-
-832.105
-
-10
-
-Krankenversicherung
+[^1]: SR 832.10
+[^2]: SR 832.102
+[^3]: Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
+[^4]: SR 831.10
+[^5]: SR 831.101
+[^6]: Eingefügt durch Anhang Ziff. 2 der V vom 7. Nov. 2007 (AS 2007 5271).
+[^7]: SR 832.102. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[^8]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6145).
+[^9]: Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6145).
+[^10]: AS 2007 5259
+[^11]: Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6145).
