@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/41082/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/41088/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -136,9 +136,11 @@ la forma, la topografia, l'estensione e la configurazione del terreno.
 2 Per la valutazione è determinante lo stato degli oggetti al momento della stima.
 
 II.
-Art.
 
 Organizzazione
+
+Art.
+
 5
 
 Circondari di stima
@@ -147,19 +149,18 @@ Circondari di stima
 Il Cantone viene suddiviso nei seguenti circondari di stima:
 Circondario di stima 1:
 
-Circoli di Coira, Rhäzüns, Schanfigg, Trins, Comuni di
-Praden e Tschiertschen;
+Circoli di Coira, Rhäzüns, Schanfigg, Trins, Comuni di Praden e
+Tschiertschen;
 
 Circondario di stima 2:
 
-Circoli di Fünf Dörfer, Jenaz, Klosters, Küblis, Luzein,
-Maienfeld, Schiers, Seewis;
+Circoli di Fünf Dörfer, Jenaz, Klosters, Küblis, Luzein, Maienfeld,
+Schiers, Seewis;
 
 Circondario di stima 3:
 
-Circoli di Alvaschein, Belfort, Bergün, Churwalden
-(senza i Comuni di Praden e Tschiertschen), Davos,
-Surses;
+Circoli di Alvaschein, Belfort, Bergün, Churwalden (senza i Comuni di
+Praden e Tschiertschen), Davos, Surses;
 
 Circondario di stima 4:
 
@@ -167,20 +168,18 @@ Circoli di Disentis, Ilanz, Lugnez, Ruis, Safien;
 
 Circondario di stima 5:
 
-Circoli di Bregaglia, Brusio, Engadina Alta, (senza i
-Comuni di La Punt-Chamues-ch, Madulain, S-chanf e
-Zuoz), Poschiavo;
+Circoli di Bregaglia, Brusio, Engadina Alta, (senza i Comuni di La
+Punt-Chamues-ch, Madulain, S-chanf e Zuoz), Poschiavo;
 
 Circondario di stima 6:
 
-Circoli di Ramosch, Suot Tasna, Sur Tasna, Val Müstair,
-Comuni di La Punt-Chamues-ch, Madulain, S-chanf e
-Zuoz;
+Circoli di Ramosch, Suot Tasna, Sur Tasna, Val Müstair, Comuni di
+La Punt-Chamues-ch, Madulain, S-chanf e Zuoz;
 
 Circondario di stima 7:
 
-Circoli di Avers, Calanca, Domleschg, Mesocco,
-Rheinwald, Roveredo, Schams, Thusis.
+Circoli di Avers, Calanca, Domleschg, Mesocco, Rheinwald,
+Roveredo, Schams, Thusis.
 
 Art.
 
@@ -193,6 +192,9 @@ Art.
 di trasporto e gli impianti idroelettrici.
 2 Se un oggetto è situato in diversi circondari di stima, l'Ufficio stabilisce il circondario di stima competente.
 3 L'Ufficio può incaricare gli organi di stima di eseguire stime anche in altri circondari.
+4
+
+4 L'Ufficio stabilisce l'ordine delle stime di revisione da effettuare per comune.
 
 Art.
 
@@ -228,7 +230,7 @@ Esecuzione della stima
 
 Introduzione
 
-1 I proprietari, l'Assicurazione fabbricati 4 e le autorità fiscali cantonali possono richiedere in ogni momento, per iscritto e
+1 I proprietari, l'Assicurazione fabbricati 5 e le autorità fiscali cantonali possono richiedere in ogni momento, per iscritto e
 
 a proprie spese, una nuova stima del fondo al competente circondario di stima.
 2 Se i proprietari omettono di richiedere per il loro fabbricato la stima entro sei mesi dall'ultimazione di lavori edilizi
@@ -563,6 +565,7 @@ Reddito locativo netto di oggetti gestiti in proprio
 1 In caso di oggetti artigianali e industriali gestiti in proprio, per il calcolo del reddito locativo netto si deve tenere conto in
 
 modo particolare dell'andamento degli affari, della rendita, del grado di occupazione, della riserva di terreno e delle
+
 prospettive future.
 2 Se mancano possibilità di confronto, il reddito locativo netto deve essere calcolato in base alla cifra d'affari degli ultimi
 
@@ -814,7 +817,7 @@ Tasse per la procedura di stima
 
 1 I proprietari o i richiedenti devono versare le seguenti tasse:
 
-5 per la prima stima di fondi, nonché per nuove costruzioni, incluse parti costitutive e accessori: 1,2 per mille del
+6 per la prima stima di fondi, nonché per nuove costruzioni, incluse parti costitutive e accessori: 1,2 per mille del
 
 a)
 
@@ -831,7 +834,7 @@ per le nuove stime se dall'ultima stima il fondo non ha subito alcuna modifica: 
 
 d)
 
-6 per le stime di revisione e le nuove stime se dall'ultima stima sono state eseguite trasformazioni o ristrutturazioni
+7 per le stime di revisione e le nuove stime se dall'ultima stima sono state eseguite trasformazioni o ristrutturazioni
 
 del fondo: 1,2 per mille dell'importo impiegato; la tassa non può però superare l'importo per una prima stima;
 e)
@@ -854,15 +857,15 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
 1.
 
-Disposizioni di attuazione dell'ordinanza sulle stime ufficiali del 25 settembre 2001 7 ;
+Disposizioni di attuazione dell'ordinanza sulle stime ufficiali del 25 settembre 2001 8 ;
 
 2.
 
-Regolamento per le stime del 25 settembre 2001 8 ;
+Regolamento per le stime del 25 settembre 2001 9 ;
 
 3.
 
-Tariffa delle spese e tasse delle stime ufficiali del 29 novembre 1999 9 .
+Tariffa delle spese e tasse delle stime ufficiali del 29 novembre 1999 10 .
 
 Art.
 
@@ -870,7 +873,7 @@ Art.
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore insieme alla legge sulle stime ufficiali 10 .
+La presente ordinanza entra in vigore insieme alla legge sulle stime ufficiali 11 .
 Note finali
 1
 
@@ -886,11 +889,12 @@ RS 211.412.110
 
 4
 
-Ora Assicurazione fabbricati dei Grigioni
+Testo giusta art. 1 n. 20 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC170.340;
+entrato in vigore il 1° gennaio 2009
 
 5
 
-Testo giusta DG del 3 dic. 2007; entra in vigore il 1° gen. 2008
+Ora Assicurazione fabbricati dei Grigioni
 
 6
 
@@ -898,16 +902,20 @@ Testo giusta DG del 3 dic. 2007; entra in vigore il 1° gen. 2008
 
 7
 
-AGS 2001, FUC 2001_4191 e AGS 2004, FUC 2004_2186
+Testo giusta DG del 3 dic. 2007; entra in vigore il 1° gen. 2008
 
 8
 
-AGS 2001, FUC 2001_4180; AGS 2002, FUC 2002_3050 e AGS 2003, FUC_2003_3842
+AGS 2001, FUC 2001_4191 e AGS 2004, FUC 2004_2186
 
 9
 
-AGS 1999, 4559; AGS 2003, FUC 2003_3843 e AGS 2003, FUC 2003_3970
+AGS 2001, FUC 2001_4180; AGS 2002, FUC 2002_3050 e AGS 2003, FUC_2003_3842
 
 10
+
+AGS 1999, 4559; AGS 2003, FUC 2003_3843 e AGS 2003, FUC 2003_3970
+
+11
 
 1° gennaio 2007

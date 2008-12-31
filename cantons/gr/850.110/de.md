@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/41082/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/41088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -136,9 +136,11 @@ Form, Topographie, Umfang und Beschaffenheit des Bodens.
 2 Für die Bewertung ist der Zustand der Schätzungsobjekte im Zeitpunkt der Schätzung massgebend.
 
 II.
-Art.
 
 Organisation
+
+Art.
+
 5
 
 Schätzungsbezirke
@@ -147,13 +149,13 @@ Schätzungsbezirke
 Der Kanton wird in folgende Schätzungsbezirke eingeteilt:
 Schätzungsbezirk 1:
 
-Kreise Chur, Rhäzüns, Schanfigg, Trins, Gemeinden
-Praden und Tschiertschen;
+Kreise Chur, Rhäzüns, Schanfigg, Trins, Gemeinden Praden
+und Tschiertschen;
 
 Schätzungsbezirk 2:
 
-Kreise Fünf Dörfer, Jenaz, Klosters, Küblis, Luzein,
-Maienfeld, Schiers, Seewis;
+Kreise Fünf Dörfer, Jenaz, Klosters, Küblis, Luzein, Maienfeld,
+Schiers, Seewis;
 
 Schätzungsbezirk 3:
 
@@ -166,20 +168,19 @@ Kreise Disentis, Ilanz, Lugnez, Ruis, Safien;
 
 Schätzungsbezirk 5:
 
-Kreise Bregaglia, Brusio, Oberengadin (ohne
-Gemeinden La Punt - Chamues-ch, Madulain, S-chanf
-und Zuoz), Poschiavo;
+Kreise Bregaglia, Brusio, Oberengadin (ohne Gemeinden La
+Punt - Chamues-ch, Madulain, S-chanf und Zuoz), Poschiavo;
 
 Schätzungsbezirk 6:
 
 Kreise Ramosch, Suot Tasna, Sur Tasna, Val Müstair,
-Gemeinden La Punt - Chamues-ch, Madulain, S-chanf
-und Zuoz;
+Gemeinden La Punt - Chamues-ch, Madulain, S-chanf und
+Zuoz;
 
 Schätzungsbezirk 7:
 
-Kreise Avers, Calanca, Domleschg, Mesocco,
-Rheinwald, Roveredo, Schams, Thusis.
+Kreise Avers, Calanca, Domleschg, Mesocco, Rheinwald,
+Roveredo, Schams, Thusis.
 
 Art.
 
@@ -192,6 +193,9 @@ Art.
 Bezirken gelegenen Objekte zuständig.
 2 Liegt ein Objekt in verschiedenen Schätzungsbezirken, bestimmt das Amt den zuständigen Schätzungsbezirk.
 3 Das Amt kann die Schätzungsorgane auch mit Schätzungen in anderen Bezirken beauftragen.
+4
+
+4 Das Amt bestimmt die Reihenfolge der gemeindeweise vorzunehmenden Revisionsschätzungen.
 
 Art.
 
@@ -228,10 +232,9 @@ Durchführung der Schätzung
 
 Einleitung
 
-1 Eigentümer und Eigentümerinnen, die Gebäudeversicherungsanstalt 4 und die kantonalen Steuerbehörden können
+1 Eigentümer und Eigentümerinnen, die Gebäudeversicherungsanstalt 5 und die kantonalen Steuerbehörden können
 
 jederzeit auf eigene Kosten beim zuständigen Schätzungsbezirk schriftlich eine Neuschätzung des Grundstückes
-
 beantragen.
 2 Unterlassen es die Eigentümer oder Eigentümerinnen, für ihr Gebäude innert sechs Monaten nach Abschluss von
 
@@ -330,6 +333,7 @@ REALWERT
 Begriff
 
 1 Der Realwert (Substanzwert) dient als Hilfswert für die Schätzung des Verkehrswertes.
+
 2 Er setzt sich zusammen aus:
 
 a)
@@ -438,6 +442,7 @@ Kantonal- oder Leitbank am Ort der gelegenen Sache.
 2 Er variiert je nach Objektart und wird unabhängig von den individuellen Möglichkeiten der Eigentümer oder der
 
 Eigentümerinnen angewendet.
+
 3 Das zuständige Amt gibt die anzuwendenden Kapitalzinssätze den Schätzungsorganen bekannt.
 
 Art.
@@ -558,11 +563,9 @@ V.
 Besondere Schätzungsobjekte
 
 1.
-
-GEWERBE UND INDUSTRIE IM ALLGEMEINEN
-
 Art.
 
+GEWERBE UND INDUSTRIE IM ALLGEMEINEN
 28
 
 Nettomietertrag selbstbetriebenerObjekte
@@ -762,7 +765,7 @@ Abschreibungen auf Kaufsinventar.
 
 5.
 
-GRUBEN, STEINBRÜCHE, KIES- UND SCHOTTER-WERKE
+GRUBEN, STEINBRÜCHE, KIES- UND SCHOTTERWERKE
 
 Art.
 
@@ -823,7 +826,7 @@ Gebühren für Schätzungsverfahren
 
 1 Eigentümer und Eigentümerinnen oder Antragstellende haben folgende Gebühren zu entrichten:
 
-5 für die erstmalige Schätzung von Grundstücken sowie bei Neubauten, einschliesslich Bestandteile und Zugehör
+6 für die erstmalige Schätzung von Grundstücken sowie bei Neubauten, einschliesslich Bestandteile und Zugehör
 
 a)
 
@@ -842,7 +845,7 @@ des Verkehrswertes;
 
 d)
 
-6 für Revisions- und Neuschätzungen, wenn am Grundstück seit der letzten Schätzung Umbauten oder
+7 für Revisions- und Neuschätzungen, wenn am Grundstück seit der letzten Schätzung Umbauten oder
 
 Renovationen vorgenommen wurden, 1,2 Promille des aufgewendeten Betrages, wobei die Gebühr nicht den
 Betrag für eine erstmalige Schätzung übersteigen darf;
@@ -866,15 +869,15 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden mit dem Inkrafttreten dieser Verordnung aufgehoben:
 1.
 
-Ausführungsbestimmungen zur Verordnung über die amtlichen Schätzungen vom 25. September 2001 7 ;
+Ausführungsbestimmungen zur Verordnung über die amtlichen Schätzungen vom 25. September 2001 8 ;
 
 2.
 
-Schätzungsreglement vom 25. September 2001 8 ;
+Schätzungsreglement vom 25. September 2001 9 ;
 
 3.
 
-Kosten- und Gebührentarif für die amtlichen Schätzungen vom 29. November 1999 9 .
+Kosten- und Gebührentarif für die amtlichen Schätzungen vom 29. November 1999 10 .
 
 Art.
 
@@ -882,7 +885,7 @@ Art.
 
 Inkrafttreten
 
-Diese Verordnung tritt gleichzeitig mit dem Gesetz über die amtlichen Schätzungen in Kraft 10 .
+Diese Verordnung tritt gleichzeitig mit dem Gesetz über die amtlichen Schätzungen in Kraft 11 .
 Endnoten
 1
 
@@ -898,11 +901,12 @@ SR 211.412.110
 
 4
 
-Nunmehr Gebäudeversicherung Graubünden
+Fassung gemäss Art. 1 Ziff. 20 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 5
 
-Fassung gemäss RB vom 3. Dezember 2007; tritt am 1. Januar 2008 in Kraft.
+Nunmehr Gebäudeversicherung Graubünden
 
 6
 
@@ -910,16 +914,20 @@ Fassung gemäss RB vom 3. Dezember 2007; tritt am 1. Januar 2008 in Kraft.
 
 7
 
-AGS 2001, KA 2001_4191 und AGS 2004, KA 2004_2186
+Fassung gemäss RB vom 3. Dezember 2007; tritt am 1. Januar 2008 in Kraft.
 
 8
 
-AGS 2001, KA 2001_4180; AGS 2002, KA 2002_3050 und AGS 2003, KA_2003_3842
+AGS 2001, KA 2001_4191 und AGS 2004, KA 2004_2186
 
 9
 
-AGS 1999, 4559; AGS 2003, KA 2003_3843 und AGS 2003, KA 2003_3970
+AGS 2001, KA 2001_4180; AGS 2002, KA 2002_3050 und AGS 2003, KA_2003_3842
 
 10
+
+AGS 1999, 4559; AGS 2003, KA 2003_3843 und AGS 2003, KA 2003_3970
+
+11
 
 1. Januar 2007
