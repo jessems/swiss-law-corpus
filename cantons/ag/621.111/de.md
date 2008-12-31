@@ -3,293 +3,226 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/1/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
-format: "pdf"
+format: "lexwork"
 ---
 
 621.111
 
-Verordnung
-zum Bundesgesetz über die direkte Bundessteuer
-Vom 7. Dezember 1994
+Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
+
+Vom 07.12.1994 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG)
-vom 14. Dezember 1990 1) sowie gestützt auf § 2 des Dekretes über die
-durch den Staat zu beziehenden Gebühren vom 23. November 1977 2), 3)
+
+in Ausführung des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^1] sowie gestützt auf § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
+
 beschliesst:
 
-A. Behörden
-§ 1
-Das Kantonale Steueramt versieht alle Obliegenheiten der kantonalen Kantonale
-Verwaltung für die direkte Bundessteuer im Sinne des Bundesgesetzes Verwaltung
-für die direkte
-über die direkte Bundessteuer vom 14. Dezember 1990 (DBG).
-Bundessteuer
-§ 2
-Der Vollzug des Bundesgesetzes über die direkte Bundessteuer vom Vollzug des
-Bundesgesetzes
-14. Dezember 1990 wird den folgenden Organen übertragen:
-über die direkte
-Bundessteuer
-a) dem Kantonalen Steueramt;
-b) den Steuerkommissionen der Gemeinden;
-c) dem Steuerrekursgericht;
-d) dem Verwaltungsgericht;
-e) den Gemeinderäten.
+# 1. Behörden
 
-1) SR 642.11
-2) SAR 661.110
-3) Fassung gemäss Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+###### § 1 Kantonale Verwaltung für die direkte Bundessteuer
 
-1999 (AGS 1998 S. 315).
+<sup>1</sup> Das Kantonale Steueramt versieht alle Obliegenheiten der kantonalen Verwaltung für die direkte Bundessteuer im Sinne des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 (DBG).
 
-1
+###### § 2 Vollzug des Bundesgesetzes über die direkte Bundessteuer
 
-621.111
+<sup>1</sup> Der Vollzug des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 wird den folgenden Organen übertragen:
 
-V Direkte Bundessteuer
+- a) dem Kantonalen Steueramt;
+- b) den Steuerkommissionen der Gemeinden;
+- c) dem Steuerrekursgericht;
+- d) dem Verwaltungsgericht;
+- e) den Gemeinderäten.
 
-B. Ordentliches Veranlagungsverfahren
+# 2. Ordentliches Veranlagungsverfahren
 
-Zeitliche
-Bemessung bei
-den natürlichen
-Personen
+###### § 2a \* Zeitliche Bemessung bei den natürlichen Personen
 
-Veranlagung
-der natürlichen
-Personen
+<sup>1</sup> Die direkte Bundessteuer wird ab der Steuerperiode 2001 in Anwendung von Art. 41 und 208 ff. DBG veranlagt und erhoben.
 
-Veranlagung
-der juristischen
-Personen
+<sup>2</sup> Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden von den für die Steuerperiode 1999/2000 zu Grunde gelegten steuerbaren Einkommen abgezogen. Bereits rechtskräftige Veranlagungen werden zu Gunsten der steuerpflichtigen Person revidiert.
 
-Einspracheverfahren
+###### § 3 Veranlagung der natürlichen Personen
 
-§ 2a 1)
-1
-Die direkte Bundessteuer wird ab der Steuerperiode 2001 in Anwendung
-von Art. 41 und 208 ff. DBG veranlagt und erhoben.
-2
-Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden
-von den für die Steuerperiode 1999/2000 zu Grunde gelegten steuerbaren
-Einkommen abgezogen. Bereits rechtskräftige Veranlagungen werden zu
-Gunsten der steuerpflichtigen Person revidiert.
-§ 3
-Die natürlichen Personen werden von den Steuerkommissionen der
-Gemeinden veranlagt.
-§ 4
-Die juristischen Personen, die Anlagefonds und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit werden vom Kantonalen
-Steueramt veranlagt.
-§ 5
-1
-Die Zustimmung des Einsprechers oder der Einsprecherin und der
-übrigen Antragsteller gemäss Art. 132 Abs. 2 DBG hat schriftlich zu
-erfolgen.
-2
-Die Einsprache ist zusammen mit den Zustimmungserklärungen von der
-Veranlagungsbehörde an das Steuerrekursgericht weiterzuleiten.
-3
-Die Veranlagungsbehörde hat die Einsprache in eine Kontrolle einzutragen und den Eingang dem Kantonalen Steueramt zu melden.
+<sup>1</sup> Die natürlichen Personen werden von den Steuerkommissionen der Gemeinden veranlagt.
 
-C. Beschwerdeverfahren
+###### § 4 Veranlagung der juristischen Personen
 
-Steuerrekursgericht als untere
-Beschwerdeinstanz
+<sup>1</sup> Die juristischen Personen, die Anlagefonds und die ausländischen Personengesamtheiten ohne juristische Persönlichkeit werden vom Kantonalen Steueramt veranlagt.
 
-§ 6
-Das Steuerrekursgericht ist untere kantonale Beschwerdeinstanz.
+###### § 5 Einspracheverfahren
 
-1) Eingefügt durch Verordnung vom 28. Juni 2000, in Kraft seit 1. Januar 2001
+<sup>1</sup> Die Zustimmung des Einsprechers oder der Einsprecherin und der übrigen Antragsteller gemäss Art. 132 Abs. 2 DBG hat schriftlich zu erfolgen.
 
-(AGS 2000 S. 157).
+<sup>2</sup> Die Einsprache ist zusammen mit den Zustimmungserklärungen von der Veranlagungsbehörde an das Steuerrekursgericht weiterzuleiten.
 
-2
+<sup>3</sup> Die Veranlagungsbehörde hat die Einsprache in eine Kontrolle einzutragen und den Eingang dem Kantonalen Steueramt zu melden.
 
-V Direkte Bundessteuer
+# 3. Beschwerdeverfahren
 
-621.111
+###### § 6 Steuerrekursgericht als untere Beschwerdeinstanz
 
-§ 7
-Beschwerdeentscheide des Steuerrekursgerichtes können nach § 54 des Verwaltungsals obere
-Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968 1) an das gericht
-kantonale
-Beschwerdekantonale Verwaltungsgericht weitergezogen werden.
-instanz
+<sup>1</sup> Das Steuerrekursgericht ist untere kantonale Beschwerdeinstanz.
 
-§ 8
-Soweit das Bundesgesetz über die direkte Bundessteuer vom 14. De- Organisation
-zember 1990 keine Bestimmungen enthält, gelten für das Verfahren die der Gerichte
-Bestimmungen des kantonalen Rechts.
-§ 9
-Die Kosten des Verfahrens vor dem Steuerrekursgericht und dem Ver- Kosten
-waltungsgericht bestimmen sich nach dem Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987 2).
+###### § 7 \* Verwaltungsgericht als obere kantonale Beschwerdeinstanz
 
-D. Quellensteuer
-§ 10
-Das Veranlagungs- und Rechtsmittelverfahren richtet sich nach den für Verfahren
-die kantonalrechtlichen Quellensteuern massgebenden Verfahrensvorschriften.
-§ 11
-Das Kantonale Steueramt erstellt die Abrechnung über die an der Quelle Abrechnung
-erhobene direkte Bundessteuer.
+<sup>1</sup> Beschwerdeentscheide des Steuerrekursgerichts können an das kantonale Verwaltungsgericht weitergezogen werden.
 
-E. Eröffnung der Veranlagung
-§ 12
-Die Veranlagungen werden durch das Kantonale Steueramt eröffnet.
+###### § 8 Organisation der Gerichte
 
-Eröffnung
+<sup>1</sup> Soweit das Bundesgesetz über die direkte Bundessteuer vom 14. Dezember 1990 keine Bestimmungen enthält, gelten für das Verfahren die Bestimmungen des kantonalen Rechts.
 
-F. Bezug und Erlass
-§ 13
-Die direkte Bundessteuer wird vom Kantonalen Steueramt bezogen.
+###### § 9 Kosten
 
-Bezugsbehörde
+<sup>1</sup> Die Kosten des Verfahrens vor dem Steuerrekursgericht und dem Verwaltungsgericht bestimmen sich nach dem Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^3].
 
-1) SAR 271.100
-2) SAR 221.150
+# 4. Quellensteuer
 
-3
+###### § 10 Verfahren
 
-621.111
+<sup>1</sup> Das Veranlagungs- und Rechtsmittelverfahren richtet sich nach den für die kantonalrechtlichen Quellensteuern massgebenden Verfahrensvorschriften.
 
-V Direkte Bundessteuer
+###### § 11 Abrechnung
 
-Steuerbezug
+<sup>1</sup> Das Kantonale Steueramt erstellt die Abrechnung über die an der Quelle erhobene direkte Bundessteuer.
 
-§ 14
-Die Steuern der natürlichen und juristischen Personen werden jährlich
-bezogen.
+# 5. Eröffnung der Veranlagung
 
-Fälligkeit
+###### § 12 Eröffnung
 
-Einzahlungsstellen
+<sup>1</sup> Die Veranlagungen werden durch das Kantonale Steueramt eröffnet.
 
-Vertretung in der
-Eidgenössischen
-Erlasskommission
+# 6. Bezug und Erlass
 
-Kantonale
-Erlassbehörde
+###### § 13 Bezugsbehörde
 
-Löschung im
-Handelsregister
-(Art. 171 DBG)
+<sup>1</sup> Die direkte Bundessteuer wird vom Kantonalen Steueramt bezogen.
 
-Eintrag im
-Grundbuch
-(Art. 172 DBG)
+###### § 14 Steuerbezug
 
-4
+<sup>1</sup> Die Steuern der natürlichen und juristischen Personen werden jährlich bezogen.
 
-§ 15
-Das Kantonale Steueramt gibt die allgemeinen Fälligkeits- und
-Zahlungstermine durch Publikation im Amtsblatt und in aargauischen
-Tageszeitungen bekannt.
-§ 16
-Kantonale Einzahlungsstellen sind sämtliche Poststellen.
-§ 17
-Das Kantonale Steueramt bezeichnet den Vertreter oder die Vertreterin
-des Kantons in der Eidgenössischen Erlasskommission von Fall zu Fall.
-§ 18
-Für die Behandlung von Erlassgesuchen für Steuern bis zu der vom Eidgenössischen Finanzdepartement festgelegten Höhe ist das Kantonale
-Steueramt zuständig.
-§ 19
-Das Handelsregisteramt gibt dem Kantonalen Steueramt von jeder
-Anmeldung der Löschung einer juristischen Person Kenntnis.
-§ 20
-Dem Kantonalen Steueramt sind der öffentlich beurkundete Kaufvertrag
-und eine Berechnung des steuerbaren Gewinnes einzureichen.
-2
-Im Ausland ansässige natürliche oder juristische Personen, die nicht
-ausschliesslich nach Art. 4 Abs. 1 Bst. c oder Art. 51 Abs. 1 Bst. c DBG
-steuerpflichtig sind, haben dafür eine Bescheinigung der zuständigen
-schweizerischen Veranlagungsbehörde beizubringen.
-3
-Die freiwillige Sicherstellung hat in einer gemäss Art. 169 Abs. 2 DBG
-vorgesehenen Form zu erfolgen.
-1
+###### § 15 Fälligkeit
 
-V Direkte Bundessteuer
+<sup>1</sup> Das Kantonale Steueramt gibt die allgemeinen Fälligkeits- und Zahlungstermine durch Publikation im Amtsblatt und in aargauischen Tageszeitungen bekannt.
 
-621.111
+###### § 16 Einzahlungsstellen
 
-§ 20a 1)
-1
-Für die Behandlung von Gesuchen um Zustimmung zum Eintrag im Gebühren
-Grundbuch nach Art. 172 DBG erhebt das Kantonale Steueramt, je nach
-Aufwand, Gebühren zwischen Fr. 50.– und Fr. 200.–.
-2
-Rechtskräftige Verfügungen über Gebühren sind vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über
-Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889 2) gleichgestellt.
-§ 21
-Haftungsverfügungen sind von der für die Veranlagung zuständigen Haftungsverfügungen
-Behörde zu erlassen.
-§ 22
-1
-Alle Behörden, denen bekannt wird, dass Steuerpflichtige wegziehen Amtshilfe
-oder dass eine Gefährdung der Forderung besteht, haben dies unverzüglich dem Kantonalen Steueramt anzuzeigen.
-2
-Die Fremdenpolizeiorgane haben vor Herausgabe der Ausweisschriften
-an Ausländer und Ausländerinnen festzustellen, ob die Bezahlung der
-direkten Bundessteuer erfolgt ist. Trifft dies nicht zu, so ist der Fall dem
-Kantonalen Steueramt zu melden, das für die Entrichtung der Abgabe vor
-Aushändigung der Schriften zu sorgen hat.
+<sup>1</sup> Kantonale Einzahlungsstellen sind sämtliche Poststellen.
 
-G. Inventar und Siegelung
-§ 23
-1
-Eine Abordnung des Gemeinderates oder eine vom Gemeinderat Zuständigkeit
-bezeichnete Amtsstelle nimmt das Inventar auf.
-2
-Die gleiche Behörde ist für die Siegelung zuständig.
+###### § 17 Vertretung in der Eidgenössischen Erlasskommission
 
-1) Eingefügt durch Verordnung vom 18. November 1998, in Kraft seit 1. Januar
+<sup>1</sup> Das Kantonale Steueramt bezeichnet den Vertreter oder die Vertreterin des Kantons in der Eidgenössischen Erlasskommission von Fall zu Fall.
 
-1999 (AGS 1998 S. 315).
-2) SR 281.1
+###### § 18 Kantonale Erlassbehörde
 
-5
+<sup>1</sup> Für die Behandlung von Erlassgesuchen für Steuern bis zu der vom Eidgenössischen Finanzdepartement festgelegten Höhe ist das Kantonale Steueramt zuständig.
 
-621.111
+###### § 18a \* Beschwerdeverfahren
 
-V Direkte Bundessteuer
+<sup>1</sup> Soweit das Bundesrecht keine abweichenden Vorschriften kennt, richtet sich der Rechtsschutz gegen Entscheide des Kantonalen Steueramts nach den gleichen Bestimmungen wie für Erlassentscheide betreffend Kantons- und Gemeindesteuern (§ 231 Abs. 2–4 des Steuergesetzes vom 15. Dezember 1998[^4]).
 
-H. Steuerwiderhandlungen
+###### § 19 Löschung im Handelsregister (Art. 171 DBG)
 
-Verfahrenspflichten und
-Steuerhinterziehung
+<sup>1</sup> Das Handelsregisteramt gibt dem Kantonalen Steueramt von jeder Anmeldung der Löschung einer juristischen Person Kenntnis.
 
-Steuervergehen
+###### § 20 Eintrag im Grundbuch (Art. 172 DBG)
 
-§ 24
-Zur Verfolgung von Steuerhinterziehungen und von Verletzungen von
-Verfahrenspflichten ist das Kantonale Steueramt zuständig.
-§ 25
-Für die Verfolgung von Steuervergehen (Art. 186 und 187 DBG) sind die
-in der kantonalen Strafprozessordnung 1) bezeichneten Behörden zuständig.
+<sup>1</sup> Dem Kantonalen Steueramt sind der öffentlich beurkundete Kaufvertrag und eine Berechnung des steuerbaren Gewinnes einzureichen.
 
-I. Schlussbestimmungen/Inkrafttreten
+<sup>2</sup> Im Ausland ansässige natürliche oder juristische Personen, die nicht ausschliesslich nach Art. 4 Abs. 1 Bst. c oder Art. 51 Abs. 1 Bst. c DBG steuerpflichtig sind, haben dafür eine Bescheinigung der zuständigen schweizerischen Veranlagungsbehörde beizubringen.
 
-Bisheriges Recht
+<sup>3</sup> Die freiwillige Sicherstellung hat in einer gemäss Art. 169 Abs. 2 DBG vorgesehenen Form zu erfolgen.
 
-Inkrafttreten
+###### § 20a \* Gebühren
 
-§ 26
-1
-Die Verordnung zum Bundesratsbeschluss über die Erhebung einer
-direkten Bundessteuer (BdBSt) vom 14. November 1983 2) wird aufgehoben.
-2
-Die Verordnung zum Bundesratsbeschluss über die Erhebung einer
-direkten Bundessteuer (BdBSt) vom 14. November 1983 bleibt anwendbar, soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung der direkten Bundessteuer vom 9. Dezember 1940 mit seitherigen
-Änderungen anwendbar bleiben.
-§ 27
-Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt
-am 1. Januar 1995 in Kraft. Sie gilt ab Steuerjahr 1995.
+<sup>1</sup> Für die Behandlung von Gesuchen um Zustimmung zum Eintrag im Grundbuch nach Art. 172 DBG erhebt das Kantonale Steueramt, je nach Aufwand, Gebühren zwischen Fr. 50.– und Fr. 200.–.
 
-1) SAR 251.100
-2) AGS Bd. 11 S. 89
+<sup>2</sup> Rechtskräftige Verfügungen über Gebühren sind vollstreckbaren gerichtlichen Urteilen im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^5] gleichgestellt.
 
-6
+###### § 21 Haftungsverfügungen
+
+<sup>1</sup> Haftungsverfügungen sind von der für die Veranlagung zuständigen Behörde zu erlassen.
+
+###### § 22 Amtshilfe
+
+<sup>1</sup> Alle Behörden, denen bekannt wird, dass Steuerpflichtige wegziehen oder dass eine Gefährdung der Forderung besteht, haben dies unverzüglich dem Kantonalen Steueramt anzuzeigen.
+
+<sup>2</sup> Die Fremdenpolizeiorgane haben vor Herausgabe der Ausweisschriften an Ausländer und Ausländerinnen festzustellen, ob die Bezahlung der direkten Bundessteuer erfolgt ist. Trifft dies nicht zu, so ist der Fall dem Kantonalen Steueramt zu melden, das für die Entrichtung der Abgabe vor Aushändigung der Schriften zu sorgen hat.
+
+# 7. Inventar und Siegelung
+
+###### § 23 Zuständigkeit
+
+<sup>1</sup> Eine Abordnung des Gemeinderates oder eine vom Gemeinderat bezeichnete Amtsstelle nimmt das Inventar auf.
+
+<sup>2</sup> Die gleiche Behörde ist für die Siegelung zuständig.
+
+# 8. Steuerwiderhandlungen
+
+###### § 24 Verfahrenspflichten und Steuerhinterziehung
+
+<sup>1</sup> Zur Verfolgung von Steuerhinterziehungen und von Verletzungen von Verfahrenspflichten ist das Kantonale Steueramt zuständig.
+
+###### § 25 Steuervergehen
+
+<sup>1</sup> Für die Verfolgung von Steuervergehen (Art. 186 und 187 DBG) sind die in der kantonalen Strafprozessordnung[^6] bezeichneten Behörden zuständig.
+
+# 9. Schlussbestimmungen und Inkrafttreten
+
+###### § 26 Bisheriges Recht
+
+<sup>1</sup> Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983[^7] wird aufgehoben.
+
+<sup>2</sup> Die Verordnung zum Bundesratsbeschluss über die Erhebung einer direkten Bundessteuer (BdBSt) vom 14. November 1983 bleibt anwendbar, soweit die Bestimmungen des Bundesratsbeschlusses über die Erhebung der direkten Bundessteuer vom 9. Dezember 1940 mit seitherigen Änderungen anwendbar bleiben.
+
+###### § 27 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am 1. Januar 1995 in Kraft. Sie gilt ab Steuerjahr 1995.
+
+Aarau, den 7. Dezember 1994
+
+Regierungsrat Aargau
+
+Landammann
+
+Pfisterer
+
+Staatsschreiber
+
+Gut
+
+Bd. 14 S. 721
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 07.12.1994 | 01.01.1995 | Erlass | Erstfassung | Bd. 14 S. 721 |
+| 18.11.1998 | 01.01.1999 | Ingress | geändert | 1998 S.315 |
+| 18.11.1998 | 01.01.1999 | § 20a | eingefügt | 1998 S. 315 |
+| 28.06.2000 | 01.01.2001 | § 2a | eingefügt | 2000 S.157 |
+| 21.05.2008 | 01.01.2009 | § 7 | totalrevidiert | 2008 S. 467 |
+| 12.11.2008 | 01.01.2009 | § 18a | eingefügt | 2008 S. 515 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.12.1994 | 01.01.1995 | Erstfassung | Bd. 14 S. 721 |
+| Ingress | 18.11.1998 | 01.01.1999 | geändert | 1998 S.315 |
+| § 2a | 28.06.2000 | 01.01.2001 | eingefügt | 2000 S.157 |
+| § 7 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 467 |
+| § 18a | 12.11.2008 | 01.01.2009 | eingefügt | 2008 S. 515 |
+| § 20a | 18.11.1998 | 01.01.1999 | eingefügt | 1998 S. 315 |
+
+[^1]: SR 642.11
+[^2]: SAR 661.110
+[^3]: SAR 221.150
+[^4]: SAR 651.100
+[^5]: SR 281.1
+[^6]: SAR 251.100
+[^7]: AGS Bd. 11 S. 89
