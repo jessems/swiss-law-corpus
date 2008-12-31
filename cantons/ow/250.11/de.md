@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "250.11"
 title: "Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65313/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12639"
 format: "pdf"
 ---
@@ -66,8 +66,7 @@ Art. 510
 Der Kanton schliesst für die Betreibungs- und Konkursämter eine
 einheitliche Haftpflichtversicherung ab.
 
-Vollziehungsverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs
+VV zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 250.11
 
@@ -140,11 +139,9 @@ eidgenössischen und kantonalen Ausführungsverordnungen Vollzug
 verliehen werde.
 5
 
-Ordnungsstrafen, welche die Aufsichtsbehörde nach Massgabe von Art. 14
-des Bundesgesetzes ausfällt, unterliegen keinem Weiterzug an die Gerichte.
+...14
 
-Vollziehungsverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs
+VV zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 250.11
 
@@ -154,7 +151,7 @@ Art. 9
 Wo nichts Besonderes vorgesehen ist, gelten bezüglich des Instanzenzuges
 und des Verfahrens die Vorschriften der Kantonsverfassung und der
 Zivilprozessordnung.
-Art. 10 bis 1814
+Art. 10 bis 1815
 f. Öffentliches Inventar
 Art. 19
 1
@@ -210,14 +207,13 @@ Persönlichkeiten (Art. 27 des Bundesgesetzes).
 
 Die Beamten und Angestellten des Konkursamtes und der
 Betreibungsämter dürfen nicht zugleich den Beruf gewerbsmässiger
-Vertreter der Gläubiger ausüben.15
+Vertreter der Gläubiger ausüben.16
 4
 
 Der Kantonsrat behält sich vor, die Gebühren für die Geschäftsagenten
 durch den Regierungsrat bestimmen zu lassen oder selber festzusetzen.
 
-Vollziehungsverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs
+VV zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 250.11
 
@@ -235,7 +231,7 @@ Die Verweigerung oder der Entzug des Patentes bedarf keiner nähern
 Begründung.
 4
 
-...16
+...17
 
 5
 
@@ -262,11 +258,11 @@ Gläubigers vorsieht, jeweilen spätestens zehn Tage nach deren
 Statthaftigkeit erfolgen.
 Art. 27
 Bezüglich der unterpfändlichen Versicherung der Korrektions- und
-Wuhrlasten sind die Bestimmungen von Art. 25 des Wasserbaugesetzes17
-massgebend.18
+Wuhrlasten sind die Bestimmungen von Art. 25 des Wasserbaugesetzes18
+massgebend.19
 
 Gebühren
-Art. 2819
+Art. 2820
 1
 
 Den nebenamtlichen Betreibungsbeamten und Konkursbeamten sowie
@@ -282,8 +278,7 @@ bis zu Fr. 500.– bewilligen, die vom Kanton getragen wird.
 Die Betreibungsbeamten erhalten für jede Betreibung eine Zulage von
 Fr. 20.–, die vom Staat und von den Einwohnergemeinden je zur Hälfte
 
-Vollziehungsverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs
+VV zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 250.11
 
@@ -291,11 +286,11 @@ getragen wird. Der Betrag wird auf Rechnungstellung durch die
 Betreibungsbeamten in halbjährlichen Raten von der Staatskasse
 ausbezahlt, die ihrerseits den Einwohnergemeinden Rechnung stellt. Die
 Zulagen der Gemeinden für die Betreibungen, die vom kantonalen
-Betreibungsamt durchgeführt werden, fallen in die Staatskasse.20
+Betreibungsamt durchgeführt werden, fallen in die Staatskasse.21
 4
 Der Regierungsrat kann die Entschädigung der Konkurs- und
 Betreibungsbeamten sowie ihrer Stellvertreter im Einzelfall oder generell
-abweichend regeln.21
+abweichend regeln.22
 
 Art. 29
 Wo die Gebühren für die Gerichte nicht durch den bundesrätlichen Tarif
@@ -338,26 +333,25 @@ Art. 33
 1
 
 Diese Verordnung tritt nach Genehmigung durch den Bundesrat sofort in
-Kraft.22
+Kraft.23
 2
 
 Mit Inkrafttreten derselben tritt die Vollziehungsverordnung vom 23. April
-189123, mit Ausnahme Titel III, Strafrechtliche Bestimmungen, soweit dessen
+189124, mit Ausnahme Titel III, Strafrechtliche Bestimmungen, soweit dessen
 Vorschriften nicht durch den Landsgemeindebeschluss vom 26. April 1908
-über teilweise Abänderung des Strafrechtes24 modifiziert sind, sowie das
-Vollziehungsdekret zum eidgenössischen Gebührentarif für Schuldbetreibung und Konkurs vom 16. Februar 189225 ausser Kraft.
+über teilweise Abänderung des Strafrechtes25 modifiziert sind, sowie das
+Vollziehungsdekret zum eidgenössischen Gebührentarif für Schuldbetreibung und Konkurs vom 16. Februar 189226 ausser Kraft.
 
 1
 
-LB V, 179; geändert durch Nachtrag vom 5. Juli 1969 (LB XII, 142); das Gesetz über
+LB V, 179; geändert durch Nachtrag vom 5. Juli 1969 (LB XII, 142), das Gesetz über
 die Gerichtsorganisation (GOG) vom 4. März 1973, in Kraft seit 1. Januar 1974
-(LB XIII, 61); Nachtrag vom 22. November 1974, in Kraft seit 1. Januar 1975 (Art. 28
-rückwirkend ab 1. Januar 1974) (LB XV, 99); die Gebührenordnung für die
+(LB XIII, 61), Nachtrag vom 22. November 1974, in Kraft seit 1. Januar 1975, Art. 28
+rückwirkend ab 1. Januar 1974 (LB XV, 99), die Gebührenordnung für die
 Staatsverwaltung (GebOStV) vom 26. Januar 1979, in Kraft seit 1. April 1979 (LB XVII,
-8); Nachtrag vom 3. Juli 1981, in Kraft seit 1. Juli 1981 (LB XVIII, 55); Nachtrag vom
+8), Nachtrag vom 3. Juli 1981, in Kraft seit 1. Juli 1981 (LB XVIII, 55), Nachtrag vom
 
-Vollziehungsverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs
+VV zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 2
 3
@@ -383,13 +377,17 @@ Schuldbetreibung und Konkurs
 23
 24
 25
+26
 
 250.11
 
-15. Dezember 1988, in Kraft seit 1. Januar 1989 (LB XX, 278); die Personalverordnung
-vom 29. Januar 1998, in Kraft seit 1. Januar 1999 (LB XXV, 5), und das Gesetz über
-die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+15. Dezember 1988, in Kraft seit 1. Januar 1989 (LB XX, 278), die Personalverordnung
+vom 29. Januar 1998, in Kraft seit 1. Januar 1999 (LB XXV, 5), das Gesetz über die
+Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
+2007, in Kraft seit 1. August 2007 (ABl 2007, 420), und die Ausführungsbestimmungen
+über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege
+(Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit
+1. Januar 2009 (ABl 2008, 1987)
 LB III, 153
 Fassung gemäss Nachtrag vom 22. November 1974
 Fassung gemäss Nachtrag vom 22. November 1974
@@ -402,6 +400,8 @@ Fassung gemäss Nachtrag vom 22. November 1974
 Geändert durch Nachtrag vom 22. November 1974
 Aufgehoben durch Art. 77 Bst. m GOG vom 4. März 1973
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 13.)
+Aufgehoben durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 5.)
 Aufgehoben durch Art. 77 Bst. m GOG vom 4. März 1973
 Ergänzung vom 5. Juli 1969 mit Nachtrag vom 22. November 1974 wieder aufgehoben
 Aufgehoben durch Art. 34 Bst. d GebOStV vom 26. Januar 1979
