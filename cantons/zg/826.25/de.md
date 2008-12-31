@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.25"
 title: "Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/110111/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20615"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ BGS 111.1
 Fassung gemäss § 9 EG EntsendeG vom 26. Juni 2003 (GS 27, 811); in Kraft rückwirkend am 1. Juni 2002.
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2009 – 6
 
 826.25
 2. Abschnitt
@@ -69,17 +69,17 @@ der Beitrag entsprechend anzupassen.
 Lebensbedarf
 1
 Der Lebensbedarf wird wie folgt ermittelt:
-a) Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1512.–
-sowie für ein Ehepaar pro Monat Fr. 2267.–.3)
+a) Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat Fr. 1560.–
+sowie für ein Ehepaar pro Monat Fr. 2340.–.3)
 b) Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von
-Fr. 322.– berechnet.3)
+Fr. 333.– berechnet.3)
 2
 Zusätzlich werden folgende ausgewiesene Kosten im Zeitpunkt der Antragstellung aufgerechnet:
 a) die Miete inkl. Nebenkosten gemäss Mietvertrag, soweit sie angemessen
 erscheint. Die Situation auf dem Wohnungsmarkt ist gebührend zu berücksichtigen.
 b) Prämien für Kranken- und Unfallversicherungen, höchstens jedoch
-Fr. 254.– pro Monat für eine erwachsene Person, für junge Erwachsene
-Fr. 202.– und Fr. 63.– pro Monat und Kind;3)
+Fr. 264.– pro Monat für eine erwachsene Person, für junge Erwachsene
+Fr. 213.– und Fr. 65.– pro Monat und Kind;3)
 c) ambulante Krankheits- und Hilfsmittelkosten während der Bezugszeit der
 Beiträge.
 §6
@@ -91,7 +91,7 @@ Ermittlung des anrechenbaren Einkommens vollumfänglich berücksichtigt.
 Fassung gemäss Ziff. XIII. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 17. Febr. 1998 (GS 26, 9); in Kraft am 1. März 1998.
 3)
-Fassung gemäss Änderung vom 27. Nov. 2006 (GS 29, 9); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 14. Nov. 2008 (GS 29, 975); in Kraft am 1. Jan. 2009.
 1)
 2)
 
@@ -107,7 +107,7 @@ bei Ehepaaren oder eingetragenen Partnerschaften Fr. 30 000.– übersteigt.1)
 
 §7
 Vermögensgrenze
-Bei einem Vermögen von mehr als Fr. 82 246.– besteht kein Anspruch auf
+Bei einem Vermögen von mehr als Fr. 84 878.– besteht kein Anspruch auf
 Mutterschaftsbeiträge.2)
 §8
 Anpassung an die Preisentwicklung
@@ -127,7 +127,7 @@ Gemeindekanzleien und bei weiteren, von der Volkswirtschaftsdirektion bezeichnet
 3
 Einkommensänderungen während der Bezugsdauer sind der Volkswirtschaftsdirektion unverzüglich zu melden.
 Fassung gemäss Ziff. XIII. PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
-Fassung gemäss Änderung vom 27. Nov. 2006 (GS 29, 9); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 14. Nov. 2008 (GS 29, 975); in Kraft am 1. Jan. 2009.
 3)
 Fassung gemäss § 6 Bst. a DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 4)
@@ -138,7 +138,7 @@ Fassung gemäss Änderung vom 19. Dez. 1996 (GS 25, 525); in Kraft am 1. April 1
 2)
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 1. 1. 2009 – 6
 
 826.25
 § 10
