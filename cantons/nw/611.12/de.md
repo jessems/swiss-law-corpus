@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.12"
 title: "Verordnung über die Aussen- und Strassenreklame"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65328/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12644"
 format: "pdf"
 ---
@@ -328,11 +328,12 @@ Tagen nach Durchführung der Veranstaltung zu entfernen; bei Säumnis findet Abs
 
 § 31
 
-Baureklamen
+Baureklamen 13
 
-1 Unbeleuchtete Baureklamen sind für die Dauer der eigentlichen Bauarbeiten zulässig. Sie sind in der Regel auf einer
-Tafel zusammenzufassen. Die Grösse der Tafel richtet sich nach den örtlichen Verhältnissen.
-2 Angaben über Verkauf oder Vermietung dürfen ausserhalb der Bauphase höchstens während zwölf Monaten
+1 Baureklamen sind für die Dauer der eigentlichen Bauarbeiten zulässig. Sie sind in der Regel auf einer Tafel
+zusammenzufassen. Die Grösse der Tafel richtet sich nach den örtlichen Verhältnissen.
+2 Baureklamen sind als Leuchtreklamen nicht zulässig.
+3 Angaben über Verkauf oder Vermietung dürfen ausserhalb der Bauphase höchstens während zwölf Monaten
 angebracht sein. Die Grösse solcher Tafeln darf 2 m2 nicht übersteigen.
 
 V.
@@ -343,8 +344,8 @@ Zweck
 
 1 Reklamen, Markenzeichen und Beleuchtungsanlagen bei Tankstellen und Garagen haben den Zweck, die
 Fahrzeuglenker auf eine derartige Anlage hinzuweisen, damit die erforderlichen Fahrmanöver rechtzeitig eingeleitet
-werden können.
 
+werden können.
 2 Zu vermeiden sind Verwechslungen mit Strassensignalen, eine erhebliche Ablenkung der Aufmerksamkeit der
 Fahrzeugführer von der Fahrbahn sowie jede Blendwirkung.
 
@@ -434,8 +435,8 @@ sind zulässig.
 1.
 
 Leuchten mit lichtstreuender Abdeckung oder mit Rasterabdeckung, allenfalls unterstützt durch bauseitige
-
 Abschirmungen in Richtung des fliessenden Verkehrs;
+
 2.
 
 Reflektorleuchten, die bei Öffnungswinkeln von mehr als 120° zusätzlich mit Rastern versehen sein müssen.
@@ -506,13 +507,14 @@ nach der Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Gebührenvero
 3 Gebühren und Abgaben für die Beanspruchung öffentlichen Grundes bleiben vorbehalten.
 
 VIII.
-§ 45
 
 AUFSICHT
+
+§ 45
+
 Zuständigkeit
 
 Die Aufsicht über die Reklamen obliegt innerhalb des Gemeindegebietes dem Gemeinderat.
-
 § 46
 
 Unterhalt der Reklamen
@@ -537,9 +539,10 @@ angepasst oder unterhalten, droht der Gemeinderat auf Kosten des Säumigen Ersat
 IX.
 
 RECHTSPFLEGE
-Beschwerde 11
 
 § 48
+
+Beschwerde 11
 
 1 Verfügungen des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
 Regierungsrat angefochten werden.
@@ -551,6 +554,7 @@ Verwaltungsgericht angefochten werden.
 Beschwerdebefugnis 11
 
 1 Das Verfahren und die Beschwerdebefugnis richten sich nach den Bestimmungen der
+
 Verwaltungsrechtspflegeverordnung 5 .
 2 Die Beschwerdebefugnis richtet sich im Weiteren nach Art. 46 des Denkmalschutzgesetzes 10 .
 
@@ -591,11 +595,10 @@ Bewilligungsverfahren durchgeführt werden.
 Rechtskraft
 
 1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-
 2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 7 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Paragraphen 8-10 der
-Verordnung vom 16. Dezember 1961 über den Heimatschutz 8 .
+3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Paragraphen 8–10 der
 
+Verordnung vom 16. Dezember 1961 über den Heimatschutz 8 .
 Endnoten
 1
 
@@ -603,7 +606,7 @@ A 1989, 631, 985
 
 2
 
-NG 661.1
+NG 611.1
 
 3
 
@@ -644,3 +647,7 @@ Fassung gemäss Landratsbeschluss vom 21. September 2005, A 2005, 1440, 1855; in
 12
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+13
+
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2087, A 2009, 2; in Kraft seit 1. Januar 2009
