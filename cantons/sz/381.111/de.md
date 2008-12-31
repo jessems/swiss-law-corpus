@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "381.111"
 title: "Vollzugsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/82531/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/82533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16737"
 format: "pdf-layout"
 ---
@@ -13,40 +13,42 @@ format: "pdf-layout"
 
 (Vom 12. August 1998)
 
-Der Regierungsrat des Kantons Schwyz,
+Der Regierungsrat des Kantons Schwyz,[^2]
 
-gestützt auf § 46 der Kantonsverfassung vom 23. Oktober 1898[^2] und § 13 des Gesetzes über die Sozialhilfe vom 18. Mai 1983,[^3] in Ausführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten vom 4. Oktober 1991 (OHG),[^4]
+gestützt auf § 46 der Kantonsverfassung vom 23. Oktober 1898[^3] und § 13 des Gesetzes über die Sozialhilfe vom 18. Mai 1983,[^4] in Ausführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 23. März 2007[^5] sowie der Verordnung über die Hilfe an Opfer von Straftaten (Opferhilfeverordnung, OHV) vom 27. Februar 2008,[^6]
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1[^7] Geltungsbereich
 
 <sup>1</sup> Der Kanton gewährleistet Opfern von Straftaten im Sinne des Opferhilfegesetzes wirksame Hilfe.
 
-<sup>2</sup> Diese Verordnung regelt die Hilfe in den Bereichen Beratung sowie Entschädigung und Genugtuung. Die Empfehlungen der Konferenz der Kantonalen Justiz- und Polizeidirektoren und der Kantonalen Sozialdirektoren haben wegleitenden Charakter.
+<sup>2</sup> Diese Verordnung regelt die Hilfe in den Bereichen Beratung, Soforthilfe und längerfristige Hilfe sowie Entschädigung und Genugtuung. Die Empfehlungen der schweizerischen Verbindungsstellen-Konferenz OHG (SVK-OHG) sowie der Leitfaden Opferhilfe Kanton Schwyz haben wegleitenden Charakter.
 
-<sup>3</sup> Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Strafprozessordnung.[^5]
+<sup>3</sup> Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Strafprozessordnung.[^8]
 
-###### § 2 Zuständigkeit; Regierungsrat
+###### § 2[^9] Zuständigkeit; Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht über die Opferhilfe im Kanton Schwyz aus, soweit sie in dieser Verordnung geregelt ist.
 
 <sup>2</sup> Er ist zuständig:
 
-- a) eigene Beratungsstellen einzurichten, solche mit andern Kantonen gemeinsam zu führen oder diese Aufgabe öffentlichen oder privaten Institutionen zu übertragen (Art. 3 Abs. 1 OHG),
+- a) eigene Beratungsstellen einzurichten, solche mit andern Kantonen gemeinsam zu führen oder diese Aufgabe öffentlichen oder privaten Institutionen zu übertragen (Art. 9 OHG),
 - b) den Beratungsstellen oder deren Trägern konkrete Leistungsaufträge zu erteilen und die Abgeltung dafür festzulegen,
-- c) Entschädigung und Genugtuung zuzusprechen (Art. 11-13 OHG).
+- c) Entschädigung und/oder Genugtuung von über Fr. 10 000.-- im Einzelfall zuzusprechen (Art. 19 und 22 OHG).
 
-###### § 3 Departement des Innern
+###### § 3[^10] Departement des Innern
 
-- a) die direkte Aufsicht über die Beratungsstellen auszuüben,
-- b) Vorschuss zu gewähren und dessen Rückerstattung zu verfügen (Art. 15 OHG),
-- c) die Ausbildungs- und Finanzhilfe des Bundes geltend zu machen sowie über deren Verwendung Bericht zu erstatten (Art. 18 OHG),
+Das Departement des Innern ist zuständig:
+
+- a) Vorschuss zu gewähren und dessen Rückerstattung zu verfügen (Art. 21 OHG, Art. 7 OHV),
+- b) Ausbildungs- und Finanzhilfe des Bundes geltend zu machen (Art. 31 und 32 Abs. 1 OHG),
+- c) Entschädigung und/oder Genugtuung bis zum Betrag von Fr. 10 000.-- im Einzelfall zuzusprechen (Art. 19 und 22 OHG),
 - d) unrechtmässig bezogene Leistungen durch Verfügung zurückzufordern.
 
-###### § 4 Amt für Gesundheit und Soziales
+###### § 4[^11] Amt für Gesundheit und Soziales
 
 <sup>1</sup> Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig erklären, ist das Amt für Gesundheit und Soziales zuständig.
 
@@ -54,56 +56,60 @@ beschliesst:
 
 - a) die Öffentlichkeit über die Opferhilfe zu informieren,
 - b) auf Einsprache hin über die Anspruchsberechtigung des Opfers sowie Art, Umfang oder Weiterführung der Beratung oder Hilfeleistung zu entscheiden,
-- c) Kostengutsprachen für Soforthilfe über Fr. 5000.-- und für weitere Hilfe zu erteilen (Art. 3 Abs. 4 OHG) sowie weitere Kosten definitiv zu übernehmen,
-- d) Rückgriffs- und Regressansprüche gegenüber dem Täter und Dritten durch Verfügung oder im Strafverfahren geltend zu machen und durchzusetzen (Art. 14 Abs. 2 und 3 OHG).
+- c) über Kostenbeiträge für Soforthilfe über Fr. 5 000.-- und für längerfristige Hilfe Dritter (Art. 16 OHG) zu entscheiden,
+- d) Rückgriffs- und Regressansprüche gegenüber dem Täter und Dritten durch Verfügung oder im Strafverfahren geltend zu machen und durchzusetzen (Art. 7 OHG),
+- e) Abgeltungen für Leistungen an Personen mit Wohnsitz in einem anderen Kanton geltend zu machen (Art. 18 OHG),
+- f) die direkte Aufsicht über die Beratungsstellen auszuüben.
 
-###### § 5 Beratungsstellen
+###### § 5[^12] Beratungsstellen
 
-<sup>1</sup> Die Beratungsstellen erfüllen die im Opferhilfegesetz und in dieser Verordnung genannten Aufgaben (Art. 3 OHG). Sie sind zur Beratung und Hilfeleistung verpflichtet.
+<sup>1</sup> Die Beratungsstellen erfüllen die im Opferhilfegesetz und in der Verordnung genannten Aufgaben (Art. 12 - 14 OHG). Sie sind zur Beratung und Hilfeleistung verpflichtet (Art. 12 Abs. 2 OHG).
 
 <sup>2</sup> Sie stellen insbesondere die Anspruchsberechtigung des Opfers sowie Art, Umfang oder Weiterführung der Beratung oder Hilfeleistung fest, sofern Beratungsstelle und Opfer sich nicht einigen.
 
-<sup>3</sup> Die Beratungsstellen erstatten dem Departement des Innern Bericht über ihre Tätigkeit.
+<sup>3</sup> Sie melden dem Amt für Gesundheit und Soziales Beratungen und Leistungen zugunsten von Personen mit Wohnsitz in einem anderen Kanton.
 
-###### § 6 Verfahren und Rechtsschutz
+<sup>4</sup> Die Beratungsstellen erstatten dem Departement des Innern Bericht über ihre Tätigkeit.
 
-<sup>1</sup> Das Verfahren richtet sich, soweit es nicht im Opferhilfegesetz geregelt ist (Art. 16 OHG), nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege.[^6]
+###### § 6[^13] Verfahren und Rechtsschutz
+
+<sup>1</sup> Das Verfahren richtet sich, soweit es nicht im Opferhilfegesetz geregelt ist, nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege.[^14]
 
 <sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen der zuständigen Stellen gemäss dieser Verordnung.
 
-# II. Beratung
+# II. Hilfeleistung[^15]
 
-###### § 7 Beratung
+###### § 7[^16] Hilfeleistung
 
-<sup>1</sup> Die Beratung besteht in Beratung im engeren Sinne, Leistung von Soforthilfe und Vermittlung weiterer Hilfe.
+<sup>1</sup> Die Hilfeleistung umfasst die persönliche Beratung, Leistung und Vermittlung von Soforthilfe und von längerfristiger Hilfe (Art. 12 – 14 OHG).
 
-<sup>2</sup> Die Beratungsstellen klären ab, ob die ratsuchende Person Opfer im Sinne des Opferhilfegesetzes ist (Art. 2 OHG). Verneint die Beratungsstelle die Anspruchsberechtigung, so stellt sie dies auf Begehren des Opfers in einer Verfügung fest. Dagegen kann innert 20 Tagen Einsprache beim Amt für Gesundheit und Soziales erhoben werden.
+<sup>2</sup> Die Beratungsstellen klären ab, ob die Voraussetzungen für Leistungen im Sinne des Opferhilfegesetzes (Art. 1 OHG) erfüllt werden. Verneint die Beratungsstelle die Anspruchsberechtigung, so stellt sie dies auf Begehren der gesuchstellenden Person oder deren Vertreters in einer Verfügung fest. Dagegen kann innert 20 Tagen Einsprache beim Amt für Gesundheit und Soziales erhoben werden.
 
 <sup>3</sup> Können sich die Beratungsstelle und das Opfer über Art, Umfang oder Weiterführung der Beratung oder Hilfeleistung nicht einigen, so gilt das Verfahren gemäss Absatz 2.
 
-###### § 8 Soforthilfe
+###### § 8[^17] Soforthilfe
 
-Den Beratungsstellen steht für die Soforthilfe Dritter ein Betrag bis zu Fr. 5000.-- pro Fall zur Verfügung. Weitergehende Soforthilfe wird nur auf Kostengutsprache des Amtes für Gesundheit und Soziales hin übernommen.
+Den Beratungsstellen steht für Soforthilfe Dritter ein Betrag bis zu Fr. 5 000.-- pro Fall zur Verfügung. Über weitergehende Soforthilfe entscheidet das Amt für Gesundheit und Soziales.
 
-###### § 9 Weitere Hilfe
+###### § 9[^18] Längerfristige Hilfe
 
-<sup>1</sup> Die Beratungsstellen vermitteln weitere Hilfe, soweit dies nach den Umständen, namentlich den persönlichen und finanziellen Verhältnissen des Opfers, nötig ist.
+<sup>1</sup> Die Beratungsstellen erbringen und vermitteln längerfristige Hilfe. Das Amt für Gesundheit und Soziales gewährt Kostenbeiträge für längerfristige Hilfe Dritter, soweit diese Hilfe angemessen und als Folge der Straftat notwendig geworden ist (Art. 13, 14, 16 OHG).
 
-<sup>2</sup> Die Kosten weiterer Hilfe werden nur übernommen, wenn das Amt für Gesundheit und Soziales zuvor Kostengutsprache erteilt hat.
+<sup>2</sup> Die Kosten für längerfristige Hilfe werden nur übernommen, wenn das Amt für Gesundheit und Soziales zuvor Kostengutsprache erteilt hat.
 
 # III. Entschädigung und Genugtuung
 
-###### § 10 Gesuchsverfahren
+###### § 10[^19] Gesuchsverfahren
 
-<sup>1</sup> Gesuche um Kostengutsprache, Vorschuss, Entschädigung oder Genugtuung sind dem Amt für Gesundheit und Soziales schriftlich einzureichen. Das Opfer kann sich zuvor von einer Beratungsstelle beraten lassen.
+<sup>1</sup> Gesuche um Kostengutsprache, Kostenbeiträge, Vorschuss, Entschädigung und Genugtuung sind dem Amt für Gesundheit und Soziales schriftlich einzureichen. Das Opfer kann sich zuvor von einer Beratungsstelle beraten lassen.
 
 <sup>2</sup> Das Opfer ist verpflichtet, alle zur Beurteilung seines Gesuches erforderlichen Informationen bekanntzugeben und sämtliche Unterlagen, soweit verfügbar, seinem Gesuch beizulegen.
 
 <sup>3</sup> Das Amt für Gesundheit und Soziales ist befugt, polizeiliche, untersuchungsrichterliche und gerichtliche Akten einzusehen. Ebenso steht ihm das Recht auf Einsicht in die Steuerakten zu.
 
-###### § 11 Fristen
+###### § 11[^20] Fristen
 
-<sup>1</sup> Gesuche um Kostengutsprache oder Vorschuss sind in der Regel innert einem Monat nach Einreichung des Begehrens zu beurteilen.
+<sup>1</sup> Gesuche um Kostengutsprache, Kostenbeiträge und Vorschuss sind in der Regel innert einem Monat nach Einreichung des Begehrens und der nötigen Unterlagen zu beurteilen.
 
 <sup>2</sup> Gesuche um Entschädigung und Genugtuung sind innert drei Monaten nach Eingang der vollständigen und für den Entscheid erforderlichen Unterlagen zu entscheiden.
 
@@ -127,15 +133,35 @@ Der Kanton trägt die Kosten der Opferhilfe, soweit sie nicht durch Beiträge de
 
 <sup>2</sup> Im Zeitpunkt des Inkrafttretens hängige Gesuche werden nach dieser Verordnung beurteilt.
 
+###### § 14a[^21] Übergangsbestimmung zur Änderung vom 10. Dezember 2008
+
+Im Zeitpunkt des Inkrafttretens hängige Gesuche werden nach der neuen Zuständigkeitsregelung beurteilt.
+
 ###### § 15 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1999 in Kraft.
+<sup>2</sup> Sie tritt am 1. Januar 1999 in Kraft.[^22]
 
-[^1]: AbI 1998 1191.
-[^2]: SRSZ 100.000.
-[^3]: SRSZ 380.100.
-[^4]: SR 312.5.
-[^5]: SRSZ 233.110.
-[^6]: SRSZ 234.110.
+[^1]: GS 19-312 mit Änderung vom 10. Dezember 2008 (GS 22-51).
+[^2]: Ingress in der Fassung vom 10. Dezember 2008.
+[^3]: SRSZ 100.000.
+[^4]: SRSZ 380.100.
+[^5]: SR 312.5.
+[^6]: SR 312.51.
+[^7]: Abs. 2 in der Fassung vom 10. Dezember 2008.
+[^8]: SRSZ 233.110.
+[^9]: Abs. 2 Bst. a und c in der Fassung vom 10. Dezember 2008.
+[^10]: Bst. a, b und c in der Fassung vom 10. Dezember 2008.
+[^11]: Abs. 2 Bst. c und d in der Fassung vom und Bst. e und f neu eingefügt am 10. Dezember 2008.
+[^12]: Abs. 1 und 3 (neu) in der Fassung vom 10. Dezember 2008. Der bisherige Abs. 3 wird neu zu Abs. 4.
+[^13]: Abs. 1 in der Fassung vom 10. Dezember 2008.
+[^14]: SRSZ 234.110.
+[^15]: Fassung vom 10. Dezember 2008.
+[^16]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
+[^17]: Fassung vom 10. Dezember 2008.
+[^18]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 10. Dezember 2008.
+[^19]: Abs. 1 in der Fassung vom 10. Dezember 2008.
+[^20]: Abs. 1 in der Fassung vom 10. Dezember 2008.
+[^21]: Neu eingefügt am 10. Dezember 2008.
+[^22]: Änderung vom 10. Dezember 2008 ist am 1. Januar 2009 (Abl 2008 2631) in Kraft getreten.
