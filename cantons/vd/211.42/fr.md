@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.42"
 title: "LOI d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/135256/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/135261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24195"
 format: "pdf"
 ---
 
-Adopté le 13.09.1993, entrée en vigueur le 01.01.1994 - Etat au 01.01.2008 (en vigueur)
+Adopté le 13.09.1993, entrée en vigueur le 01.01.1994 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural
@@ -88,6 +88,10 @@ f. décision en constatation (art. 84 LDFR);
 g. morcellement des immeubles agricoles constituant des exploitations d'estivage selon l'article 4 de la présente
 loi.
 
+211.42
+
+L. d'applic. LDFR
+
 Art. 6
 1
 
@@ -95,10 +99,6 @@ La commission est également l'autorité compétente pour:
 a. accorder l'autorisation prévue à l'article 76, alinéa 2, LDFR A, pour les prêts permettant de dépasser la charge
 maximale;
 b. estimer ou approuver la valeur de rendement (art. 87 LDFR).
-
-211.42
-
-L. d'applic. LDFR
 
 Art. 7
 Composition
@@ -116,16 +116,15 @@ Le Département de l'agriculture, de l'industrie et du commerce Aest l'autorité
 la LDFR B; il peut interjeter recours auprès de l'autorité cantonale de recours contre l'octroi d'autorisation par la commission
 relevant de la procédure d'autorisation (art. 83, al. 3, LDFR) et en vertu des articles 5 et 6, lettre a, de la présente loi.
 Art. 9
-Autorités de recours 2
+Autorités de recours 2, 3
 1
-Les décisions de la commission peuvent faire l'objet d'un recours à la Cour de droit administratif et public ; le recours
-contre les décisions prises par le conservateur du registre foncier est régi par la loi cantonale du 23 mai 1972 sur le registre
-foncier A.
+Le recours contre les décisions prises par le conservateur du registre foncier est régi par la loi cantonale
+du 23 mai 1972 sur le registre foncier A, le cadastre et le système d'information sur le territoire.
 Art. 10
 Registre foncier
 1
-Le Conseil d'Etat, par voie de règlement A, désigne l'autorité compétente pour requérir les mentions prévues à l'article 86
-LDFR Bet définit la procédure de réquisition.
+Le Conseil d'Etat, par voie de règlement A, désigne l'autorité compétente pour requérir les mentions prévues à
+l'article 86 LDFR B et définit la procédure de réquisition.
 Art. 11
 Président du tribunal
 1
@@ -162,14 +161,15 @@ du registre foncier et à l'autorité de surveillance.
 Les titulaires du droits d'emption, du droit de préemption et du droit à l'attribution qui sont domiciliés à l'étranger et ne se
 sont pas annoncés auprès du conservateur du registre foncier ne reçoivent aucune notification.
 Art. 13
-Recours
 1
-Le recours contre une décision de la commission doit être interjeté par acte écrit dans les trente jours suivant la
-notification de la décision.
+…
+
+Notification de la décision sur recours 3
+
 2
 
-L'acte de recours contient un exposé des faits et les motifs de recours; il indique les conclusions du recourant et les
-mesures complémentaires d'instruction requises.
+…
+
 3
 
 L'autorité de recours notifie sa décision aux parties contractantes, au fermier et aux titulaires du droit d'emption, du droit
@@ -178,14 +178,18 @@ conservateur du registre foncier, à l'autorité inférieure, à l'autorité de 
 police. L'article 12, alinéa 5, de la présente loi est applicable.
 4
 
-La procédure de recours est régie pour le surplus par la loi cantonale du 18 décembre 1989 sur la juridiction et la
-procédure administratives B.
+La loi sur la procédure administrative Best applicable.
+
 Art. 14
 Devant l'autorité judiciaire 1
 1
 Le président du tribunal d'arrondissement Ainstruit en la forme de la procédure accélérée prévue aux articles 336 ss. CPC
 B
 . Il a la faculté, par une décision prise à l'audience préliminaire, de s'adjoindre des experts faisant office d'arbitres.
+
+211.42
+
+Droit foncier rural
 2
 
 Si le propriétaire ne peut obtenir le consentement du conjoint ou du partenaire enregistré (art. 40, al. 2, LDFR C) ou si ce
@@ -193,10 +197,6 @@ consentement lui est refusé, il saisit le président selon la procédure sommai
 3
 
 Les règles sur le partage successoral et sur le partage des biens non successoraux sont réservées.
-
-211.42
-
-Droit foncier rural
 
 Chapitre VI
 
@@ -237,7 +237,7 @@ Tableau des modifications ( LVLDFR )
 211.42
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Loi d'application de la loi fédérale du 4 octobre 1991 sur le droit
 foncier rural (LVLDFR)
@@ -260,6 +260,23 @@ modif. en
 
 (RA/FAO 29.12.2006)
 
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
+Art.
+14
+
+En vigueur le
+
+Etat
+Modification
+
 ev le 01.01.1994
 
 (RA/FAO 1993 313)
@@ -269,24 +286,17 @@ ev le 01.01.2007
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
-Art.
-14
 
 Alinéa(s)
 2
 
 211.42-02
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
 
 (RA/FAO 29.06.2007)
 
-historique article
+historique
 
 ev le 01.01.2008
 
@@ -309,9 +319,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -325,18 +339,15 @@ Alinéa(s)
 1-2
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 Tableau des commentaires (LVLDFR)
 
@@ -436,7 +447,7 @@ lien vers article
 
 Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire
 ( RSV 211.61)
-Comm. B : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 14
 
@@ -445,4 +456,4 @@ lien vers article
 Comm. A : Modiﬁé par loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise ensuite
 de la réforme de l'organisation judiciaire (R 1999, p.159)
 Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. C : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. C : Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
