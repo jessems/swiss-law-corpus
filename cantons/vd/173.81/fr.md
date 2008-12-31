@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.81"
 title: "LOI sur l'assistance judiciaire en matière civile"
 lang: "fr"
-version: "2003-05-20"
-source: "https://www.lexfind.ch/tolv/118327/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21488"
 format: "pdf"
 ---
 
-Adopté le 24.11.1981, entrée en vigueur le 01.02.1982 - Etat au 01.04.2004 (en vigueur)
+Adopté le 24.11.1981, entrée en vigueur le 01.02.1982 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur l'assistance judiciaire en matière civile
@@ -33,18 +33,18 @@ assurances sociales sans entamer la part de ses biens qui est nécessaire à son
 2
 
 L'assistance judiciaire est refusée:
-a. si le requérant ne se trouve pas dans la situation décrite au premier alinéa;
-b. s'il apparaît clairement que les prétentions ou les moyens de défense du requérant sont mal fondés;
-c. s'il apparaît clairement que le procès ne serait pas engagé ou soutenu par un plaideur raisonnable plaidant à ses
+ si le requérant ne se trouve pas dans la situation décrite au premier alinéa;
+ s'il apparaît clairement que les prétentions ou les moyens de défense du requérant sont mal fondés;
+ s'il apparaît clairement que le procès ne serait pas engagé ou soutenu par un plaideur raisonnable plaidant à ses
 propres frais.
 
 Art. 2
 1
 
 L'assistance judiciaire peut en outre être accordée à titre exceptionnel:
-a. pour un procès devant la juridiction arbitrale, pour autant que celle-ci ne soit pas notablement plus onéreuse
-que la juridiction civile ordinaire;
-b. pour une expertise hors procès, s'il apparaît que, selon toute vraisemblance, cette mesure permettra d'éviter
+ pour un procès devant la juridiction arbitrale, pour autant que celle-ci ne soit pas notablement plus onéreuse que
+la juridiction civile ordinaire;
+ pour une expertise hors procès, s'il apparaît que, selon toute vraisemblance, cette mesure permettra d'éviter
 l'ouverture d'un procès.
 
 Art. 3
@@ -61,53 +61,61 @@ d'effet rétroactif.
 
 La décision accordant l'assistance judiciaire est caduque si elle n'est pas utilisée dans le délai d'un an.
 
-Art. 5 1
+Art. 5
 1
+
+1, 4
 
 Le Bureau de l'assistance judiciaire et son secrétariat sont les autorités compétentes pour statuer sur la requête.
 
 2
 
-Le Conseil d'Etat réglemente la procédure et les attributions de ces autorités A.
+A
+
+Le Conseil d'Etat réglemente la procédure et les attributions de ces autorités .
 
 3
 
-Le Bureau statue définitivement.
+…
 
 Art. 6
 1
 
-Le Bureau est présidé par le chef du Département de la justice, de la police et des affaires militaires A ; il comprend en
+A
+
+Le Bureau est présidé par le chef du Département de la justice, de la police et des affaires militaires ; il comprend en
 outre un juge au Tribunal cantonal, le procureur général ou l'un de ses substituts et un avocat désigné par l'Ordre des
 avocats ou, pour les procès dans la compétence du juge de paix, d'un agent d'affaires breveté désigné par l'Association des
 agents d'affaires brevetés.
 2
-
-Le président a voix prépondérante.
-
 3
 
-Le secrétariat du Bureau est assuré par le Service de justice et législation B.
+Le président a voix prépondérante.
+B
+
+Le secrétariat du Bureau est assuré par le Service de justice et législation .
+
+173.81
+
+L. assistance judiciaire en matière civile
 
 Art. 7
 1
 
-La requête est adressée au Bureau de l'assistance judiciaire, Service de justice et législation A. Elle doit être motivée et
-renfermer les renseignements nécessaires sur la situation financière du requérant et sur les faits à la base de la cause.
+A
 
-173.81
+La requête est adressée au Bureau de l'assistance judiciaire, Service de justice et législation . Elle doit être motivée et
+renfermer les renseignements nécessaires sur la situation financière du requérant et sur les faits à la base de la cause.
 2
 
-L. assistance judiciaire en matière civile
-
 Le requérant joint à sa demande:
-1. une déclaration de l'autorité communale de son domicile mentionnant les circonstances de fortune, de revenus
+ une déclaration de l'autorité communale de son domicile mentionnant les circonstances de fortune, de revenus
 et d'existence du requérant et de sa famille; si le requérant, domicilié à l'étranger, ne peut obtenir ladite
 déclaration, il peut y être suppléé par la production d'autres pièces probantes;
-2. les pièces établissant son gain pour les six derniers mois, notamment les prestations éventuelles d'entretien et de
+ les pièces établissant son gain pour les six derniers mois, notamment les prestations éventuelles d'entretien et de
 logement, les allocations ainsi que tous autres avantages pécuniaires, s'il n'est pas établi à son compte, le
 requérant peut produire une déclaration de son employeur;
-3. toutes pièces permettant d'établir le bien-fondé de sa cause.
+ toutes pièces permettant d'établir le bien-fondé de sa cause.
 
 Art. 8
 1
@@ -137,13 +145,13 @@ Art. 9
 1
 
 L'assistance judiciaire comporte notamment, suivant les circonstances:
-1. l'avance de tout ou partie des émoluments de justice et l'avance de la totalité des débours du greffe;
-2. l'assistance d'office d'un avocat ou d'un agent d'affaires breveté;
-3. l'avance de tout ou partie des frais d'expertise;
-4. l'avance de tout ou partie des frais d'inspection locale;
-5. l'avance de tout ou partie des frais d'assignation et de comparution de témoins;
-6. l'avance de tout ou partie des frais d'indemnisation de l'interprète;
-7. l'avance de tout ou partie des frais de traduction incombant à la partie.
+ l'avance de tout ou partie des émoluments de justice et l'avance de la totalité des débours du greffe;
+ l'assistance d'office d'un avocat ou d'un agent d'affaires breveté;
+ l'avance de tout ou partie des frais d'expertise;
+ l'avance de tout ou partie des frais d'inspection locale;
+ l'avance de tout ou partie des frais d'assignation et de comparution de témoins;
+ l'avance de tout ou partie des frais d'indemnisation de l'interprète;
+ l'avance de tout ou partie des frais de traduction incombant à la partie.
 
 2
 
@@ -160,13 +168,22 @@ cantonale.
 5
 
 Lorsque les prétentions du requérant sont fondées sur la loi fédérale du 13 juin 1911 sur l'assurance en cas de maladie et
-d'accidents A, l'article 121 de cette loi est applicable.
+A
+d'accidents , l'article 121 de cette loi est applicable.
 Art. 10
 1
 
 Le Bureau prend d'office tous les renseignements nécessaires, tant sur la situation économique du requérant que sur le
 mérite de sa cause. Il peut à cet effet provoquer les explications des parties.
-Art. 11 2
+
+Assistance judiciaire
+
+Art. 11
+
+173.81
+
+2
+
 1
 
 Exceptionnellement, un avocat d'office peut être désigné à celui qui se constitue partie civile dans un procès pénal.
@@ -175,7 +192,8 @@ du tribunal, auquel le requérant fournit tous renseignements sur sa situation �
 2
 
 Il y a recours contre cette décision au tribunal d'accusation, conformément aux articles 301 et suivants du Code de
-procédure pénale A.
+A
+procédure pénale .
 3
 
 L'avocat désigné d'office à la partie civile reçoit une indemnité identique à celle octroyée au défenseur d'office. Cette
@@ -184,14 +202,10 @@ Art. 12
 1
 
 Celui qui, en vue d'obtenir l'assistance judiciaire, a donné sciemment de faux renseignements est passible d'une amende de
-500 francs au plus. L'amende est prononcée, conformément à la loi sur les contraventions A, sur dénonciation du Bureau,
+A
+500 francs au plus. L'amende est prononcée, conformément à la loi sur les contraventions , sur dénonciation du Bureau,
 par le préfet du domicile de l'intéressé ou par le préfet du district de Lausanne lorsque l'intéressé est domicilié hors du
 canton.
-
-Assistance judiciaire
-
-173.81
-
 Art. 13
 1
 
@@ -229,13 +243,17 @@ Art. 17
 
 Les avocats et les agents d'affaires brevetés, désignés d'office, ainsi que les fonctionnaires judiciaires ne recevant pas de
 traitement fixe, ont droit au remboursement de leurs débours et à des indemnités qui sont fixés par un règlement du Conseil
-d'Etat A.
+A
+d'Etat .
 2
 
 Les débours et l'indemnité ne sont pas dus si l'avocat ou l'agent d'affaires breveté, désigné d'office, obtient paiement par la
 partie condamnée aux dépens de la somme allouée par le jugement à ce titre, et dans la mesure où ces dépens sont
 supérieurs ou égaux aux débours et indemnités. S'ils sont inférieurs, leur montant est imputé sur l'indemnité.
-Art. 17a 2, 3
+Art. 17a
+
+2, 3
+
 1
 
 Les indemnités sont fixées par le juge à l'issue de la procédure ou, hors procès, par le président du Bureau de l'assistance
@@ -249,10 +267,16 @@ motivation dans un délai de 10 jours dès sa communication.
 
 Si la motivation est requise, la décision est brièvement motivée et notifiée au bénéficiaire de l'assistance judiciaire et à son
 conseil d'office.
+
+173.81
+
+L. assistance judiciaire en matière civile
+
 4
 
 Il y a recours au Tribunal cantonal contre la décision motivée fixant les indemnités et les débours. Les articles 21 et 23 à
-25 du Tarif des frais judiciaires en matière civile Asont applicables par analogie. Le président du Tribunal cantonal statue
+A
+25 du Tarif des frais judiciaires en matière civile sont applicables par analogie. Le président du Tribunal cantonal statue
 définitivement.
 Art. 18
 1
@@ -265,8 +289,8 @@ Le droit de l'Etat se prescrit par cinq ans dès le jugement définitif ou dès 
 
 3
 
-Dans les procès plaidés en application de la loi fédérale du 13 juin 1911 sur l'assistance en cas de maladie et d'accidents,
-le plaideur qui bénéficie de l'assistance judiciaire est libéré entièrement et définitivement de tous frais et dépens du procès,
+Dans les procès plaidés en application de la loi fédérale du 13 juin 1911 sur l'assistance en cas de maladie et d'accidents, le
+plaideur qui bénéficie de l'assistance judiciaire est libéré entièrement et définitivement de tous frais et dépens du procès,
 sauf le cas où il serait établi, postérieurement, qu'il y a eu dol du requérant, c'est-à-dire fausses déclarations sur sa situation
 économique.
 Art. 19
@@ -274,12 +298,8 @@ Art. 19
 
 Lorsque le bénéficiaire de l'assistance judiciaire obtient l'allocation de tout ou partie de ses dépens, l'Etat peut récupérer
 ses avances directement de la partie condamnée. Les listes de frais visées par le secrétariat du Bureau valent dans ce cas
-titre exécutoire en faveur de l'Etat, au sens de l'article 80 LP A, contre la partie condamnée aux dépens.
-
-173.81
-
-L. assistance judiciaire en matière civile
-
+A
+titre exécutoire en faveur de l'Etat, au sens de l'article 80 LP , contre la partie condamnée aux dépens.
 Art. 20
 1
 
@@ -306,7 +326,8 @@ Art. 21
 
 Lorsqu'un procès où une partie plaide au bénéfice de l'assistance judiciaire est terminé par une transaction, un exemplaire
 de cette transaction, signé par les parties ou leurs mandataires, doit être déposé au greffe ou au secrétariat du Bureau de
-l'assistance judiciaire. La déclaration de transaction mentionnée à l'article 159 du Code de procédure civile Ane suffit pas.
+A
+l'assistance judiciaire. La déclaration de transaction mentionnée à l'article 159 du Code de procédure civile ne suffit pas.
 Art. 22
 1
 
@@ -317,22 +338,22 @@ Art. 23
 
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.02.1982.
+Entrée en vigueur : 01.02.1982.
 
 Tableau des modifications ( LAJ )
 
 173.81
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2011
 
 Loi sur l'assistance judiciaire en matière civile (LAJ)
+EMPL :
+16.11.1981 pm 173
+
 du 24.11.1981
 
 (RA/FAO 1981 296)
-
-EMPL :
-16.11.1981 pm 173
 
 1er débat :
 16.11.1981 pm 192
@@ -340,11 +361,21 @@ EMPL :
 2ème débat :
 24.11.1981 am 555
 
+ev le 01.02.1982
+
+(RA/FAO 1981 296)
+
+ev le 01.09.1993
+
+(RA/FAO 1993 223)
+
+Abrogé par Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
+
+(RA/FAO 1993 223)
+
 173.81-01
 
 modif. en
-
-(RA/FAO 1993 223)
 
 EMPL :
 14.06.1993 pm 664
@@ -362,14 +393,6 @@ En vigueur le
 
 Etat
 Modification
-
-ev le 01.02.1982
-
-(RA/FAO 1981 296)
-
-ev le 01.09.1993
-
-(RA/FAO 1993 223)
 
 bloc le 21.06.1993
 
@@ -400,7 +423,7 @@ Etat
 Introduction
 Introduction
 
-historique article
+historique
 
 ev le 24.11.1998
 
@@ -436,8 +459,8 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
+historique
+historique
 
 ev le 20.05.2003
 
@@ -451,12 +474,12 @@ Alinéa(s)
 
 173.81-04
 
-modif. en
-
 (RA/FAO 20.05.2008)
 
-historique article
-historique article
+modif. en
+
+historique
+historique
 
 ev le 01.01.2009
 
@@ -467,6 +490,8 @@ Actes liés
 Art.
 5
 
+173.81-99
+
 Alinéa(s)
 3
 
@@ -475,7 +500,24 @@ En vigueur le
 Etat
 Abrogation
 
-historique article
+(RA/FAO 26.01.2010)
+
+acte
+
+historique
+
+ev le 01.01.2011
+
+abrogé le 12.01.2010
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+(RA/FAO 27.04.2010)
 
 173.81
 
@@ -512,7 +554,7 @@ Art. 9
 lien vers article
 
 Comm. A : Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10) et loi fédérale du
-20.03.1981 sur l'assurance-accidents (RS 832.20)
+20.03.1981 sur l’assurance-accidents (RS 832.20)
 
 Art. 11 lien vers article
 Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
