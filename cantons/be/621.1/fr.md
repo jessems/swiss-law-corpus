@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/111049/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -477,9 +477,9 @@ Biens-fonds
 3 L'Office des ponts et chaussées tient l'inventaire des routes et des routes nationales appartenant au canton et de leurs centres
 
 d'entretien ainsi que celui des constructions situées sur les rives des eaux appartenant au canton.
-4 L’Office de l’économie hydraulique [Teneur du 26. 10. 2005] tient l’inventaire des biens-fonds résultant de la correction des
+4 L’Office des eaux et des déchets [Teneur du 29. 10. 2008] tient l’inventaire des biens-fonds résultant de la correction des eaux
 
-eaux du Jura appartenant au canton.
+du Jura appartenant au canton.
 Art. 63
 
 Instructions
@@ -2024,15 +2024,13 @@ pour des mesures visant à renforcer l’efficience et l’efficacité de la fou
 
 c
 
-pour le développement du personnel, notamment pour la formation et le perfectionnement au sens des articles 64 et
-65 de l’ordonnance du 12 mai 1993 sur le statut général de la fonction publique (ordonnance sur le personnel, OPers)
-[Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01; actuellement O du 18. 5. 2005 sur le personnel (OPers);
-RSB 153.011.1],
+pour le développement du personnel, notamment pour la formation et le perfectionnement au sens de l'article 170 de
+l’ordonnance du 18 mai 2005 sur le personnel [Teneur du 15. 10. 2008] ,
 
 d
 
-pour des mesures de formation ou de perfectionnement externe d’agents ou d’agentes publics (art. 67 OPers), dans la
-mesure où elles servent essentiellement les intérêts de l’exploitation,
+pour des mesures de formation ou de perfectionnement externe d’agents ou d’agentes publics (art. 172 OPers)
+[Teneur du 15. 10. 2008] , dans la mesure où elles servent essentiellement les intérêts de l’exploitation,
 
 e
 
@@ -2112,8 +2110,8 @@ Art. 199
 Entrée en vigueur
 La présente ordonnance entre en vigueur [1. 1. 2005] en même temps que la loi du 26 mars 2002 sur le pilotage des finances et
 des prestations [RSB 620.0].
-
 Berne, le 3 décembre 2003
+
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
@@ -2137,3 +2135,8 @@ d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 21.12.2005 O
 
 ROB 06–15; en vigueur dès le 1. 1. 2006
+15.10.2008 O
+ROB 08-114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08-125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O
+d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
