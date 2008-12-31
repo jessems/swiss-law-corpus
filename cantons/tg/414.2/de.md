@@ -3,272 +3,195 @@ jurisdiction: "TG"
 number: "414.2"
 title: "Gesetz über die tertiäre Bildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/88051/de"
+version: "2009-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.2/versions/780/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17844"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.2
 
 Gesetz über die tertiäre Bildung
+
 (Tertiärbildungsgesetz)
-vom 24. Oktober 2001 1)
 
-I. Allgemeines
-§ 1
-Der Regierungsrat sorgt für den freien Zugang zu Hoch- und Fachschulen.
-Er schliesst dazu Verträge mit anderen Kantonen, mit Staaten oder
-privaten Trägern ab.
-§ 2
-1
-Der Kanton kann Hoch- und Fachschulen führen.
-2
-Er kann auf Beschluss des Regierungsrates Hochschulinstitute sowie
-Zweigstellen von Hoch- und Fachschulen anderer Träger einrichten.
-§ 3
-Der Regierungsrat beschliesst über Beteiligungen und andere Formen der
-Zusammenarbeit im tertiären Bildungsbereich.
-§ 4
-Der Kanton fördert die Forschung, die wissenschaftliche Weiterbildung
-sowie den Wissens- und Technologietransfer. Er kann dazu auf Beschluss
-des Regierungsrates Institutionen selber führen, unterstützen oder sich an
-solchen beteiligen.
-§ 5
-An einer staatlichen oder staatlich anerkannten Institution der tertiären
-Bildung erworbene Titel sind geschützt. Der Regierungsrat regelt die
-Einzelheiten.
+vom 24.10.2001 (Stand 01.01.2009)
 
-Gewährleistung
-der tertiären
-Bildung
+# 1. Allgemeines
 
-Führen eigener
-Hoch- und
-Fachschulen
+###### § 1 Gewährleistung der tertiären Bildung
 
-Beteiligungen
-und Zusammenarbeit
+<sup>1</sup> Der Regierungsrat sorgt für den freien Zugang zu Hoch- und Fachschulen. Er schliesst dazu Verträge mit anderen Kantonen, mit Staaten oder privaten Trägern ab.
 
-Forschung,
-Wissens- und
-TechnologieTransfer
+###### § 2 Führen eigener Hoch- und Fachschulen
 
-Titelschutz
+<sup>1</sup> Der Kanton kann Hoch- und Fachschulen führen.
 
-1) In Kraft gesetzt auf den 1. März 2002 (§ 21 auf den 1. August 2003).
+<sup>2</sup> Er kann auf Beschluss des Regierungsrates Hochschulinstitute sowie Zweigstellen von Hoch- und Fachschulen anderer Träger einrichten.
 
-1/2008
+###### § 3 Beteiligungen und Zusammenarbeit
 
-1
+<sup>1</sup> Der Regierungsrat beschliesst über Beteiligungen und andere Formen der Zusammenarbeit im tertiären Bildungsbereich.
 
-414.2
+###### § 4 Forschung, Wissens- und Technologie-Transfer
 
-Tertiärbildungsgesetz
+<sup>1</sup> Der Kanton fördert die Forschung, die wissenschaftliche Weiterbildung sowie den Wissens- und Technologietransfer. Er kann dazu auf Beschluss des Regierungsrates Institutionen selber führen, unterstützen oder sich an solchen beteiligen.
 
-II. Pädagogische Hochschule
-A. Stellung und Auftrag
-Trägerschaft und
-Zusammenarbeit
+###### § 5 Titelschutz
 
-Stellung
+<sup>1</sup> An einer staatlichen oder staatlich anerkannten Institution der tertiären Bildung erworbene Titel sind geschützt. Der Regierungsrat regelt die Einzelheiten.
 
-Auftrag
+# 2. Pädagogische Hochschule
 
-Ausbildungsdauer
+## 2.1. Stellung und Auftrag
 
-§ 6
-1
-Der Kanton führt eine Pädagogische Hochschule.
-2
-Der Regierungsrat kann mit anderen Kantonen, mit Staaten oder Privaten
-Verträge über eine Mitträgerschaft oder andere Formen der Beteiligung
-und der Zusammenarbeit abschliessen.
-3
-Die Pädagogische Hochschule kann mit in- und ausländischen Ausbildungs- und Forschungseinrichtungen zusammenarbeiten und dazu
-Verträge abschliessen.
-§ 7
-Die Pädagogische Hochschule ist eine öffentlich-rechtliche Anstalt mit
-eigener Rechtspersönlichkeit.
-§ 8
-1
-Die Pädagogische Hochschule bereitet durch praxisorientierte Ausbildungsgänge auf Tätigkeiten im Bildungs- und Erziehungsbereich vor,
-insbesondere auf Lehrtätigkeiten auf Vorschul- und Primarschulstufe.
-2
-Sie erbringt Leistungen im Bereich der Berufseinführung für Lehrkräfte
-sowie der Weiterbildung. Sie bietet Studiengänge als Ergänzung oder
-Erweiterung einer Grundausbildung an.
-3
-Sie betreibt Forschung, leistet Entwicklungsarbeiten und erbringt Dienstleistungen.
-§ 9
-Die Ausbildung zur Lehrkraft dauert im Vollzeitstudium mindestens drei
-Jahre. Vorleistungen werden angemessen angerechnet.
+###### § 6 Trägerschaft und Zusammenarbeit
 
-B. Organisation und Finanzierung
-Aufsicht
+<sup>1</sup> Der Kanton führt eine Pädagogische Hochschule.
 
-2
+<sup>2</sup> Der Regierungsrat kann mit anderen Kantonen, mit Staaten oder Privaten Verträge über eine Mitträgerschaft oder andere Formen der Beteiligung und der Zusammenarbeit abschliessen.
 
-§ 10
-Die Pädagogische Hochschule untersteht der Aufsicht des Regierungsrates. Der Grosse Rat genehmigt den jährlichen Geschäftsbericht.
+<sup>3</sup> Die Pädagogische Hochschule kann mit in- und ausländischen Ausbildungs- und Forschungseinrichtungen zusammenarbeiten und dazu Verträge abschliessen.
 
-1/2008
+###### § 7 Stellung
 
-Tertiärbildungsgesetz
+<sup>1</sup> Die Pädagogische Hochschule ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
 
-414.2
+###### § 8 Auftrag
 
-§ 11
-Der Regierungsrat erlässt einen Leistungsauftrag, der jährlich überprüft
-wird.
+<sup>1</sup> Die Pädagogische Hochschule bereitet durch praxisorientierte Ausbildungsgänge auf Tätigkeiten im Bildungs- und Erziehungsbereich vor, insbesondere auf Lehrtätigkeiten auf Vorschul- und Primarschulstufe.
 
-Leistungsauftrag
+<sup>2</sup> Sie erbringt Leistungen im Bereich der Berufseinführung für Lehrkräfte sowie der Weiterbildung. Sie bietet Studiengänge als Ergänzung oder Erweiterung einer Grundausbildung an.
 
-§ 12
-Der Regierungsrat ernennt einen Schulrat von mindestens fünf Mitgliedern und bestimmt den Vorsitz.
+<sup>3</sup> Sie betreibt Forschung, leistet Entwicklungsarbeiten und erbringt Dienstleistungen.
 
-Schulrat
+###### § 9 Ausbildungsdauer
 
-§ 13
-1
-Der Schulrat ist das oberste Organ. Er hat folgende Aufgaben und
-Befugnisse:
-01. Ernennung und Entlassung der Mitglieder der Schulleitung;
-02. Regelung der Organisation sowie der Aufgaben und Befugnisse der
-Schulleitung und des Konventes;
-03. Regelung der Anstellungsbedingungen;
-04. Regelung der Studiengänge und Erlass der Studienpläne;
-05. Erlass von Reglementen, insbesondere der Aufnahme-, Promotionsund Prüfungsreglemente;
-06. Regelung des Disziplinarrechtes;
-07. Verabschiedung von Budget, Rechnung und Geschäftsbericht;
-08. Erlass der Gebührenordnung;
-09. Überwachung der Erfüllung des Leistungsauftrages und des Mitteleinsatzes;
-10. Abschluss von Verträgen gemäss § 6 Absatz 3.
-2
-Der Regierungsrat kann dem Schulrat weitere Aufgaben und Befugnisse
-übertragen.
-3
-Der Schulrat kann Ausschüsse einsetzen und Fachleute beiziehen.
-§ 14
-Beschlüsse gemäss § 13 Absatz 1 Ziffern 2 bis 5 und 8 sind vom Regierungsrat zu genehmigen.
-§ 15
-1
-Die Schulleitung führt die Pädagogische Hochschule. Sie hat alle Befugnisse, die nicht ausdrücklich dem Schulrat oder einem anderen Organ
-zugewiesen sind.
-2
-Die Schulleitung sorgt insbesondere für die Erfüllung des Leistungsauftrages und für eine wirtschaftliche Verwendung der bewilligten Mittel.
-3
-Die Schulleitung ist dem Schulrat gegenüber verantwortlich.
+<sup>1</sup> Die Ausbildung zur Lehrkraft dauert im Vollzeitstudium mindestens drei Jahre. Vorleistungen werden angemessen angerechnet.
 
-1/2008
+## 2.2. Organisation und Finanzierung
 
-Stellung und
-Aufgaben des
-Schulrates
+###### § 10 Aufsicht
 
-Genehmigungspflichtige
-Beschlüsse
+<sup>1</sup> Die Pädagogische Hochschule untersteht der Aufsicht des Regierungsrates. Der Grosse Rat genehmigt den jährlichen Geschäftsbericht.
 
-Schulleitung
+###### § 11 Leistungsauftrag
 
-3
+<sup>1</sup> Der Regierungsrat erlässt einen Leistungsauftrag, der jährlich überprüft wird.
 
-414.2
+###### § 12 Schulrat
 
-Tertiärbildungsgesetz
+<sup>1</sup> Der Regierungsrat ernennt einen Schulrat von mindestens fünf Mitgliedern und bestimmt den Vorsitz.
 
-Rauchverbot
+###### § 13 Stellung und Aufgaben des Schulrates
 
-§ 15a 1)
-In Schulgebäuden gilt ein generelles Rauchverbot.
+<sup>1</sup> Der Schulrat ist das oberste Organ. Er hat folgende Aufgaben und Befugnisse:
 
-Finanzierung
+- 1. Ernennung und Entlassung der Mitglieder der Schulleitung;
+- 2. Regelung der Organisation sowie der Aufgaben und Befugnisse der Schulleitung und des Konventes;
+- 3. Regelung der Anstellungsbedingungen;
+- 4. Regelung der Studiengänge und Erlass der Studienpläne;
+- 5. Erlass von Reglementen, insbesondere der Aufnahme-, Promotions- und Prüfungsreglemente;
+- 6. Regelung des Disziplinarrechtes;
+- 7. Verabschiedung von Budget, Rechnung und Geschäftsbericht;
+- 8. Erlass der Gebührenordnung;
+- 9. Überwachung der Erfüllung des Leistungsauftrages und des Mitteleinsatzes;
+- 10. Abschluss von Verträgen gemäss § 6 Absatz 3.
 
-Rechnungsrevision
+<sup>2</sup> Der Regierungsrat kann dem Schulrat weitere Aufgaben und Befugnisse übertragen.
 
-§ 16
-Die Finanzierung wird sichergestellt durch:
-1. Beiträge des Kantons;
-2. Beiträge von Mitträgern, Vereinbarungsparteien und Dritten;
-3. Schulgelder und Gebühren;
-4. Einnahmen aus Dienstleistungen.
-§ 17
-Die kantonale Finanzkontrolle ist Revisionsstelle.
+<sup>3</sup> Der Schulrat kann Ausschüsse einsetzen und Fachleute beiziehen.
 
-C. Zulassung
-Generelle
-Zulassung
+###### § 14 Genehmigungspflichtige Beschlüsse
 
-Spezielle
-Zulassung
+<sup>1</sup> Beschlüsse gemäss § 13 Absatz 1 Ziffern 2 bis 5 und 8 sind vom Regierungsrat zu genehmigen.
 
-§ 18
-2)1 Wer über eine gymnasiale Matura verfügt, wird zum Studium zugelassen.
-2)2 Zur Ausbildung für die Lehrtätigkeit auf der Vorschulstufe wird auch
-zugelassen, wer über ein Diplom einer dreijährigen Diplom- oder Fachmittelschule verfügt.
-3
-Der Regierungsrat entscheidet über weitere generelle Zulassungsvoraussetzungen.
-§ 19
-2)1 Wer über eine der folgenden Vorbildungen verfügt, wird zu einem
-Aufnahmeverfahren zugelassen:
-1. Diplom einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
-2. Berufsmatura;
-3. mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
-2
-Die Aufnahme kann an Bedingungen und Auflagen geknüpft werden.
+###### § 15 Schulleitung
 
-1) Fassung gemäss G über die Berufsbildung und die Mittelschulen (Sekundarstufe
+<sup>1</sup> Die Schulleitung führt die Pädagogische Hochschule. Sie hat alle Befugnisse, die nicht ausdrücklich dem Schulrat oder einem anderen Organ zugewiesen sind.
 
-II) vom 29. August 2007, in Kraft gesetzt auf den 1. Januar 2008.
+<sup>2</sup> Die Schulleitung sorgt insbesondere für die Erfüllung des Leistungsauftrages und für eine wirtschaftliche Verwendung der bewilligten Mittel.
 
-2) Fassung gemäss G vom 22. November 2006, in Kraft gesetzt auf den 17. März
+<sup>3</sup> Die Schulleitung ist dem Schulrat gegenüber verantwortlich.
 
-2007.
+###### § 15a \* Rauchverbot
 
-4
+<sup>1</sup> In Schulgebäuden gilt ein generelles Rauchverbot.
 
-1/2008
+###### § 16 Finanzierung
 
-Tertiärbildungsgesetz
+<sup>1</sup> Die Finanzierung wird sichergestellt durch:
 
-§ 19a 1)
-Der Regierungsrat kann Inhaberinnen und Inhaber weiterer Ausbildungsabschlüsse zum Studium zulassen, wenn die gesamtschweizerische Anerkennung des Diploms der Pädagogischen Hochschule sichergestellt ist.
+- 1. Beiträge des Kantons;
+- 2. Beiträge von Mitträgern, Vereinbarungsparteien und Dritten;
+- 3. Schulgelder und Gebühren;
+- 4. Einnahmen aus Dienstleistungen.
 
-414.2
+###### § 17 Rechnungsrevision
 
-Zulassung
-weiterer
-Ausbildungsabschlüsse
+<sup>1</sup> Die kantonale Finanzkontrolle ist Revisionsstelle.
 
-D. Rechtsmittel
-§ 20
-1
-Entscheide der Schulleitung können mit Rekurs beim zuständigen
-Departement angefochten werden.
-2
-Rekursentscheide des Departementes betreffend Aufnahme, Beförderung
-oder Versetzung von Studentinnen oder Studenten sind endgültig.
-3
-Der Weiterzug von Entscheiden des Schulrates richtet sich nach § 54 und
-§ 55 des Gesetzes über die Verwaltungsrechtspflege 2).
+## 2.3. Zulassung
 
-Rechtsmittel
+###### § 18 Generelle Zulassung
 
-III. Schlussbestimmungen
-§ 21 3)
-§ 22
-Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
-Zeitpunkt in Kraft.
+<sup>1</sup> Wer über eine gymnasiale Matura verfügt, wird zum Studium zugelassen. \*
 
-Inkrafttreten
+<sup>2</sup> Zur Ausbildung für die Lehrtätigkeit auf der Vorschulstufe wird auch zugelassen, wer über ein Diplom einer dreijährigen Diplom- oder Fachmittelschule verfügt. \*
 
-1) Fassung gemäss G vom 22. November 2006, in Kraft gesetzt auf den 17. März
+<sup>3</sup> Der Regierungsrat entscheidet über weitere generelle Zulassungsvoraussetzungen.
 
-2007.
+###### § 19 Spezielle Zulassung
 
-2) 170.1
-3) Änderung bisherigen Rechtes, ABl. 2001, Seite 2302 f.
+<sup>1</sup> Wer über eine der folgenden Vorbildungen verfügt, wird zu einem Aufnahmeverfahren zugelassen: \*
 
-1/2008
+- 1. Diplom einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
+- 2. Berufsmatura;
+- 3. mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
 
-5
+<sup>2</sup> Die Aufnahme kann an Bedingungen und Auflagen geknüpft werden.
+
+###### § 19a \* Zulassung weiterer Ausbildungsabschlüsse
+
+<sup>1</sup> Der Regierungsrat kann Inhaberinnen und Inhaber weiterer Ausbildungsabschlüsse zum Studium zulassen, wenn die gesamtschweizerische Anerkennung des Diploms der Pädagogischen Hochschule sichergestellt ist.
+
+## 2.4. Rechtsmittel
+
+###### § 20 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide von Schulleitungsmitgliedern kann innert 10 Tagen bei der Schulleitung Einsprache geführt werden. \*
+
+<sup>2</sup> Entscheide der Schulleitung können mit Rekurs beim zuständigen Departement angefochten werden, unter Vorbehalt der Zuständigkeit der Personalrekurskommission. \*
+
+<sup>3</sup> Rekursentscheide des Departementes betreffend Aufnahme und Leistungsnachweisen von Studentinnen oder Studenten sind endgültig. \*
+
+<sup>4</sup> Der Weiterzug von Entscheiden des Schulrates richtet sich nach den §§ 42 und 54 des Gesetzes über die Verwaltungsrechtspflege[^1]. \*
+
+# 3. Schlussbestimmungen
+
+###### § 21 ...[^2]
+
+###### § 22 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^3].
+
+ABl. 43/2001 und ABl. 7/2002
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 24.10.2001 | 01.03.2002 | Erstfassung | ABl. 43/2001 und ABl. 7/2002 |
+| § 15a | 29.08.2007 | 01.01.2008 | eingefügt | 36/2007 |
+| § 18 Abs. 1 | 22.11.2006 | 17.03.2007 | geändert | 48/2006 |
+| § 18 Abs. 2 | 22.11.2006 | 17.03.2007 | geändert | 48/2006 |
+| § 19 Abs. 1 | 22.11.2006 | 17.03.2007 | geändert | 48/2006 |
+| § 19a | 22.11.2006 | 17.03.2007 | eingefügt | 48/2006 |
+| § 20 Abs. 1 | 10.09.2008 | 01.01.2009 | geändert | 38/2008 |
+| § 20 Abs. 2 | 10.09.2008 | 01.01.2009 | geändert | 38/2008 |
+| § 20 Abs. 3 | 10.09.2008 | 01.01.2009 | geändert | 38/2008 |
+| § 20 Abs. 4 | 10.09.2008 | 01.01.2009 | eingefügt | 38/2008 |
+
+[^1]: 170.1
+[^2]: Änderung bisherigen Rechtes, ABl. 2001, Seite 2302 f.
+[^3]: In Kraft getreten auf den 1. März 2002. (§ 21 auf den 1. August 2003).
