@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.310"
 title: "Loi sur le Centre neuchâtelois de psychiatrie"
 lang: "fr"
-version: "2008-01-29"
-source: "https://www.lexfind.ch/tolv/54114/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/54117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10174"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Loi
 sur le Centre neuchâtelois de psychiatrie (LCNP)
+
+Etat au
+er
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre e, 13 et 34, alinéa 1, lettre d, de la Constitution
@@ -138,7 +142,6 @@ l'Etat;
 b) approuve les options stratégiques s'inscrivant dans le cadre de la
 planification sanitaire prises par le CNP, notamment l'ouverture ou la
 fermeture d'un site;
-
 3)
 
 2
@@ -231,7 +234,6 @@ Limite d'âge
 Art. 18 L'âge limite des membres du Conseil d'administration est fixée à 70
 ans.
 
-Rémunération
 Compétences
 1. Généralités
 
@@ -488,10 +490,12 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 45 Les principes généraux suivants doivent prévaloir dans le cadre des
+Art. 455) Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par le CNP sur la base de la
-convention collective de travail CCT Santé 21 de droit public;
+convention collective de travail CCT Santé 21 de droit public, l'article 44 de
+la loi sur le statut de la fonction publique (LSt), du 28 juin 19956), n'étant pas
+applicable à cette reprise;
 b) le personnel des institutions repris doit être affilié à une Caisse de pensions
 publique; celle-ci est déterminée par le Conseil d'Etat qui définit et gère les
 modalités de transfert;
@@ -500,19 +504,24 @@ psychiatriques ambulatoires ou hospitaliers des institutions sont seuls loués
 ou vendus, en toute propriété ou en droit de superficie, au CNP;
 d) les valeurs des biens vendus au CNP ne doivent pas excéder leur valeur au
 bilan;
+
+5)
+6)
+
+Teneur selon L du 1er octobre 2008 (FO 2008 N° 48) avec effet au 1er janvier 2009
+RSN 152.510
+
+7
+
+802.310
 e) les institutions gardent la propriété de l'ensemble de leur patrimoine
 extrahospitalier.
-
 Durée des
 négociations et
 conciliation
 
 Art. 46 1Les négociations doivent avoir abouti au plus tard six mois après
 l’entrée en vigueur de la présente loi.
-
-7
-
-802.310
 2
 
 En cas de divergences, les parties aux négociations ou l'une d'entre elles
@@ -528,8 +537,7 @@ Les transferts immobiliers résultant de l'intégration des sites au CNP
 sont exonérés des lods et des émoluments du registre foncier.
 
 NonArt. 48 1Si les négociations n'aboutissent pas avec l'une ou l'autre des
-aboutissement des
-institutions, elles conservent leur statut et leur mode de financement actuels
+aboutissement des institutions, elles conservent leur statut et leur mode de financement actuels
 négociations
 
 jusqu'au 31 décembre 2008.
@@ -556,13 +564,22 @@ Section 3: Modification du droit antérieur
 Loi de santé
 
 Art. 50 La loi de santé (LS), du 6 février 1995, est modifiée comme suit:
-Art. 9, al. 2, let. g5)
-Art. 83, al. 4 (nouveau)6)
+Art. 9, al. 2, let. g7)
+Art. 83, al. 4 (nouveau)8)
 Art. 97, al. 1, let. c
 Abrogée
 Art. 98, let. c
 Abrogée
 
+7)
+8)
+
+8
+
+Texte inséré dans ladite L
+Texte inséré dans ladite L
+
+802.310
 Loi sur l’Hôpital
 psychiatrique
 cantonal de
@@ -570,30 +587,19 @@ Perreux sur
 Boudry
 
 Art. 51 La loi sur l’Hôpital psychiatrique cantonal de Perreux sur Boudry, du
-14 mars 19787), est abrogée.
+14 mars 19789), est abrogée.
 
 Référendum
 facultatif
 
 Art. 52 La présente loi est soumise au référendum facultatif.
 
-Section 4: Dispositions finales
-
-5)
-6)
-7)
-
-8
-
-Texte inséré dans ladite L
-Texte inséré dans ladite L
-RLN VI 893
-
-802.310
 Promulgation et
 entrée en vigueur
 
 Art. 53
+
+Section 4: Dispositions finales
 
 1
 
@@ -605,5 +611,9 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 5 mars 2008.
 L'entrée en vigueur est immédiate.
+
+9)
+
+RLN VI 893
 
 9
