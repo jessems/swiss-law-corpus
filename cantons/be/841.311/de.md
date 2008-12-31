@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103501/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Ergänzungsleistungen massgebend.
 
 zu übertragen, der von der Ausgleichskasse des Kantons Bern (AKB) anerkannt ist. Diese Angaben sind
 durch eine Ärztin oder einen Arzt sowie durch die Heimleitung auf dem Tarifausweis zu bestätigen.
-Art. 3
+Art. 3 [Fassung vom 10. 12. 2008]
 2. Höchstmögliche Heimkosten für Heime der Spital- und Pflegeheimliste
 Für Personen, die dauernd oder längere Zeit in einem Heim leben, das auf der Spital- und Pflegeheimliste
 aufgeführt ist (Art. 39 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung [KVG [SR
@@ -73,9 +73,9 @@ einen VollpauschalenVertrag abgeschlossen
 haben
 CHF
 
-115.–
+118.20
 
-115.–
+118.20
 
 b
 
@@ -83,9 +83,9 @@ Pflegestufe
 
 1
 
-145.50
+149.65
 
-149.50
+153.65
 
 c
 
@@ -93,9 +93,9 @@ Pflegestufe
 
 2
 
-176.–
+181.10
 
-184.–
+189.10
 
 d
 
@@ -103,9 +103,9 @@ Pflegestufe
 
 3
 
-206.50
+212.55
 
-218.50
+224.55
 
 e
 
@@ -113,9 +113,9 @@ Pflegestufe
 
 4
 
-237.–
+244.00
 
-253.–
+260.00
 
 f
 
@@ -123,9 +123,9 @@ Pflegestufe
 
 5
 
-267.50
+275.45
 
-287.50
+295.45
 
 g
 
@@ -133,9 +133,9 @@ Pflegestufe
 
 6
 
-298.–
+306.90
 
-322.–
+330.90
 
 h
 
@@ -143,9 +143,9 @@ Pflegestufe
 
 7
 
-328.50
+338.35
 
-356.50
+366.35
 
 i
 
@@ -153,9 +153,9 @@ Pflegestufe
 
 8
 
-359.–
+369.80
 
-391.–
+401.80
 
 k
 
@@ -163,9 +163,9 @@ Pflegestufe
 
 9
 
-389.50
+401.25
 
-425.50
+437.25
 
 l
 
@@ -173,9 +173,9 @@ Pflegestufe
 
 10
 
-420.–
+432.70
 
-460.–
+472.70
 
 Art. 4
 3. Höchst mögliche Heimkosten für übrige Heime
@@ -275,7 +275,7 @@ Aufenthalt in einem Heim ausserhalb des Kantons Bern
 Für Personen, die dauernd oder längere Zeit in einem Heim ausserhalb des Kantons Bern leben, wird als
 täglicher Höchstbetrag 115 Franken anerkannt. Die Krankenkassenleistungen und eine allfällige
 Hilflosenentschädigung stehen vollumfänglich zur Deckung der Pflegekosten zur Verfügung.
-Art. 6
+Art. 6 [Fassung vom 19. 11. 2008]
 Persönliche Auslagen
 Für Personen, die dauernd oder längere Zeit in einem Heim gemäss Artikel 3, 4 oder 5 leben, werden
 monatlich folgende Beträge für persönliche Auslagen anerkannt:
@@ -286,7 +286,7 @@ Pflegestufe
 
 0–4
 
-356.–
+367.–
 
 b
 
@@ -294,7 +294,7 @@ Pflegestufe
 
 5–10
 
-287.–
+296.–
 
 Art. 7
 Vermögensverzehr
@@ -506,3 +506,10 @@ RUC, SE3
 Anhang 2
 20.6.2007 EV
 BAG 07–76, in Kraft am 1. 1. 2008
+Änderungen
+5.11.2008 EV
+BAG 08–127, in Kraft am 1. 1. 2009
+19.11.2008 EV
+BAG 08–129, in Kraft am 1. 1. 2009
+10.12.2008 EV
+BAG 09–3, in Kraft am 1. 1. 2009
