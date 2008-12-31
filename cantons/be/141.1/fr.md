@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/129119/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -212,13 +212,10 @@ Détermination et validation des résultats
 1 Les résultats du scrutin sont déterminés par les bureaux électoraux, les préfectures et la Chancellerie
 
 d'Etat selon les dispositions de l'ordonnance prévue à l'article 78, lettre a.
-2 Les résultats mis au point des votations cantonales sont constatés officiellement (validés) par le Conseil-
+2 Le Conseil-exécutif constate officiellement les résultats des votations cantonales sur la base d’un
 
-exécutif sur la base d'un rapport de la Chancellerie d'Etat, une fois le délai de recours échu, si personne
-n'a interjeté recours. Le Conseil-exécutif communique les résultats au Grand Conseil.
-3 Lorsque le résultat d'une votation cantonale est contesté par voie de recours, le résultat est validé par
-
-décision du Grand Conseil (art. 93, 2e al.).
+rapport de la Chancellerie d’Etat (validation). [Teneur du 10. 4. 2008]
+3 ... [Abrogé le 10. 4. 2008]
 4 Les résultats validés des votations sont publiés dans la Feuille officielle.
 
 2. Dispositions spéciales pour les votations cantonales
@@ -254,8 +251,8 @@ Jura bernois au moins trois semaines avant la date du scrutin pour autant qu'ils
 publiés conformément à l'article 54.
 IV. Elections
 1. Elections selon le mode proportionnel
-
 1.1 Election du Conseil national
+
 Art. 21
 Candidatures
 1 La Chancellerie d'Etat annonce l'élection au moins trois mois au préalable par publication dans la Feuille
@@ -311,9 +308,9 @@ Le territoire cantonal est découpé en cercles électoraux comme suit:
 districts de Frutigen, de Gessenay, d'Interlaken, de l'Oberhasli, du Bas-Simmental et du HautSimmental;
 2. cercle électoral de Thoune:
 district de Thoune;
-
 3. cercle électoral du Mittelland:
 districts de Berne (sans la commune de Berne), de Laupen, de Schwarzenbourg et de Seftigen;
+
 4. cercle électoral de Berne:
 commune de Berne;
 5. cercle électoral de l'Emmental:
@@ -378,6 +375,7 @@ de candidature et indique le délai utile ainsi que les prescriptions qui s'appl
 
 la mise au point et la publication des candidatures ainsi que sur les apparentements. Dans la mesure du
 possible, ces prescriptions doivent correspondre à celles valant pour l'élection du Conseil national.
+
 Art. 28
 Elections tacites
 1 Lorsque, dans un cercle électoral, il ressort de la mise au point des candidatures qu'il n'y a pas plus de
@@ -508,10 +506,10 @@ obtenu le plus grand nombre de suffrages. Les articles 39a à 39c et 40a sont r�
 procéder à un tirage au sort (art. 39).
 Art. 38
 Sièges en surnombre [Teneur du 22. 9. 2002]
-
 Lorsqu'une liste obtient plus de sièges qu'elle n'a présenté de candidats, une élection complémentaire est
 organisée en vue de repourvoir les sièges restants (art. 40d [Teneur du 22. 9. 2002] ).
 Art. 39
+
 Tirage au sort [Teneur du 22. 9. 2002]
 Le préfet procède au tirage au sort (art. 29, 1er al., art. 35, 3e al. et 37, 3e al.) en présence des
 mandataires des listes.
@@ -619,15 +617,15 @@ Art. 41a [Introduit le 13. 9. 2004]
 1 Les dispositions sur l’élection du Grand Conseil s’appliquent par analogie à l’élection du Conseil du Jura
 
 bernois à l’exception des articles 24b à 25, 39a à 40b et 40c, alinéa 3 et sous réserve des dispositions ciaprès.
-
 2 En cas d’élection tacite au sens de l’article 28, alinéa 1, d’élection de viennent-ensuite selon l’article 40c,
 
 alinéas 1 et 2 ou d’élection complémentaire selon l’article 40d, alinéas 1 et 2, la proclamation des
 personnes élues incombe à la Chancellerie d’Etat en lieu et place du Conseil-exécutif.
+
 3 La validation des résultats de l’élection au sens de l’article 18 incombe à la Chancellerie d’Etat qui la
 
 communique au Conseil-exécutif.
-4 La validation des résultats incombe au Conseil-exécutif en cas de recours électoral (art. 93, al. 3).
+4 ... [Abrogé le 10. 4. 2008]
 
 2. Election selon le mode majoritaire
 2.1 Election du Conseil-exécutif et élection des représentants du canton de Berne au Conseil des
@@ -640,9 +638,7 @@ des représentants du canton de Berne au Conseil des Etats.
 
 conformément aux prescriptions de la Constitution cantonale [RSB 101.1] et aux dispositions
 complémentaire du décret [RSB 141.11]. [Teneur du 18. 1. 1994]
-2.2 Election des autorités d'arrondissement et des autorités de district [Titre selon teneur du 10. 3.
-1997]
-
+2.2 Election des autorités d'arrondissement [Teneur du 28. 3. 2006]
 Art. 43
 Champ d'application
 Les règles qui suivent s'appliquent à l'élection
@@ -664,7 +660,7 @@ d
 
 Art. 43a [Introduit le 14. 3. 1995]
 Cercles électoraux
-1 Les préfets sont élus dans les districts.
+1 Les préfets sont élus dans les arrondissements administratifs [Teneur du 28. 3. 2006] .
 2 Les présidents de tribunal, les juges et les membres-suppléants des tribunaux d'arrondissement sont
 
 élus dans les arrondissements judiciaires.
@@ -722,7 +718,7 @@ survenance de motifs d'incompatibilité et d'exclusion.
 Art. 50
 Elections complémentaires
 1. Démission
-1 Les membres des autorités et les fonctionnaires qui ont été élus en vertu des articles 42 à 45a de la
+1 Les membres des autorités [Teneur du 2. 4. 2008] qui ont été élus en vertu des articles 42 à 45a de la
 
 présente loi et qui veulent démissionner avant le terme de leur mandat doivent donner leur démission par
 écrit à l'autorité compétente. [Teneur du 26. 11. 1998]
@@ -735,14 +731,14 @@ le président du Conseil-exécutif;
 
 b
 
-pour les représentants du canton de Berne au Conseil des Etats, pour les préfets et pour les
-présidents de Tribunal:
-le Conseil-exécutif;
+pour les représentants du canton de Berne au Conseil des Etats et pour les préfets: [Teneur du 2.
+4. 2008]
 
+le Conseil-exécutif;
 c
 
-pour les autres personnes élues en vertu de la présente loi:
-le préfet.
+pour les autres membres d'autorité élus en vertu de la présente loi: l'autorité de surveillance.
+[Teneur du 2. 4. 2008]
 
 Art. 51
 2. Elections
@@ -755,6 +751,7 @@ l'élection complémentaire. [Teneur du 5. 11. 1990]
 Conseil-exécutif ne compte plus de représentant du Jura bernois, il faut d'emblée que le siège garanti au
 Jura bernois soit occupé lors des élections complémentaires. [Teneur du 18. 1. 1994]
 V. Référendum et initiative populaire
+
 1. En matière fédérale
 Art. 52
 Pour les référendums et les initiatives en matière fédérale l'attestation de la qualité d'électeur sur les listes
@@ -824,7 +821,6 @@ carte.
 2 L'électeur doit apposer de sa main et lisiblement son nom sur la liste de signatures. Il y adjoint sa
 
 signature. [Teneur du 10. 3. 1997]
-
 3 Il doit donner en outre toutes les indications permettant de vérifier son identité, telles que prénoms,
 
 année de naissance et adresse.
@@ -832,6 +828,7 @@ année de naissance et adresse.
 
 dernier adjoint sa signature au nom de l'électeur incapable d'écrire et il tait les instructions qu'il a reçues
 de lui. [Teneur du 10. 3. 1997]
+
 5 La même demande de référendum ne peut être signée qu'une fois. [Introduit le 10. 3. 1997]
 
 Art. 57
@@ -887,12 +884,12 @@ Principe, contenu
 3 Les articles 53 à 59 s'appliquent par analogie. Les prescriptions particulières ci-après sont réservées.
 
 Art. 59b [Introduit le 18. 1. 1994]
-
 Traduction
 Lorsque le projet populaire est présenté dans les deux langues nationales, il y a lieu, avant de
 commencer la récolte de signatures, de soumettre ces textes à la Chancellerie d'Etat qui en vérifie la
 concordance linguistique.
 Art. 59c [Introduit le 18. 1. 1994]
+
 Conséquences juridiques
 1 Le Conseil-exécutif statue sur l'aboutissement ou le non-aboutissement du projet populaire.
 2 Si le projet populaire a abouti, le Conseil-exécutif le soumet sans retard au Grand Conseil qui statue sur
@@ -948,7 +945,6 @@ entre eux.
 
 de retirer la proposition (clause de retrait).
 Art. 61
-
 Listes et cartes de signatures
 1. Forme
 Celui qui veut déposer une initiative doit signer une liste ou une carte qui comporte les indications
@@ -1031,6 +1027,7 @@ de 12 mois. Au cas où il présente un contre-projet, ce délai sera porté à 1
 Art. 65a [Teneur du 18. 1. 1994]
 Publication
 L'arrêté du Conseil-exécutif constatant l'aboutissement ou le non-aboutissement ainsi que celui du Grand
+
 Conseil statuant sur la validité de l'initiative sont publiés.
 Art. 65b
 ... [Abrogé le 18. 1. 1994]
@@ -1050,10 +1047,10 @@ Conseil-exécutif
 1 Le Conseil-exécutif exerce la haute surveillance sur le déroulement des votations et élections
 
 cantonales et fédérales.
-2 Il édicte les ordonnances et les directives nécessaires à l'exécution de la présente loi, il fixe la date des
+2 Il édicte les ordonnances et les directives nécessaires à l’exécution de la présente loi, il fixe la date des
 
-votations et élections, il valide les résultats des votations et élections et juge des recours en matière de
-votations et d'élections, pour autant qu'aucune autre autorité ne soit compétente en la matière.
+votations et élections et il valide les résultats des votations et élections pour autant qu’aucune autre
+autorité ne soit compétente en la matière. [Teneur du 10. 4. 2008]
 Art. 68
 Chancellerie d'Etat
 1 La Chancellerie d'Etat remet en temps utile aux préfectures les documents nécessaires à l'exercice des
@@ -1084,11 +1081,11 @@ organes des communes les renseignements juridiques et les directives utiles.
 4 Il reçoit les démissions et il indique à la Chancellerie d'Etat les élections complémentaires nécessaires.
 
 Art. 70
-
 Conseil communal
 1 Dans chaque commune municipale ou commune mixte, le Conseil communal remplit les tâches
 
 suivantes:
+
 a
 
 il tient à jour le registre des électeurs;
@@ -1168,7 +1165,6 @@ procédure est régie par la loi sur les communes [RSB 170 .11]. [Alinéas 3 et 
 2. Organisation
 Art. 74
 Circonscriptions électorales
-
 1 Chaque commune municipale ou mixte forme, pour toute votation ou élection, une circonscription
 
 électorale.
@@ -1248,11 +1244,11 @@ de légitimation soit envoyée aux électeurs et que le bulletin de vote ou le b
 donné à ces derniers dans le local de vote contre remise de la carte de légitimation. Dans ce cas, l'emploi
 des bulletins électoraux non officiels n'est pas autorisé. [Ancien alinéa 3]
 Art. 77a [Teneur du 18. 1. 1994]
-
 Matériel de vote non officiel [Teneur du 18. 1. 1994]
 1 Les bulletins électoraux non officiels dans les élections au mode majoritaire et les bulletins électoraux
 
 supplémentaires préimprimés dans les élections au mode proportionnel sont envoyés conjointement avec
+
 les documents de propagande électorale (art. 77c).
 2 Lorsqu'il n'est pas envoyé de documents de propagande électorale, le matériel de vote non officiel est
 
@@ -1343,13 +1339,13 @@ destinées à la collecte de signatures.
 
 Art. 77d [Ancien article 77c]
 3. Financement
-
 1 Les communes supportent les frais d'envoi des documents de propagande électorale lors des élections
 
 citées à l'article 77 b.
 2 Le canton [Teneur du 14. 12. 2004] verse aux communes des subventions pour les frais causés par les
 
 élections énumérées à l'article 77b, 1er alinéa, lettres a à d. [Teneur du 10. 3. 1997]
+
 3 Le Conseil-exécutif fixe les modalités de détail.
 
 Art. 78
@@ -1408,7 +1404,6 @@ VII. Procédure et dispositions pénales
 1. Enquête officielle
 Art. 83
 Sur requête
-
 1 Tout membre d'un bureau électoral ou trois électeurs peuvent demander au plus tard trois jours après le
 
 scrutin le réexamen des bulletins de vote ou des bulletins électoraux de leur circonscription, en adressant
@@ -1416,6 +1411,7 @@ une requête motivée au Conseil-exécutif.
 2 S'il se révèle que la demande de réexamen est justifiée, la Chancellerie d'Etat y procède; ce réexamen
 
 est alors concluant pour la détermination du résultat de l'élection ou de la votation dans la circonscription
+
 électorale concernée, et il est communiqué aux requérants.
 Art. 84
 D'office
@@ -1487,19 +1483,20 @@ détermination des résultats d'un scrutin.
 
 accepter son mandat ou ne peut plus continuer à l'exercer pour cause d'incompatibilité. [Introduit le 5. 11.
 1990]
-
 3 Celui qui est concerné par la décision constatant l'incompatibilité a également qualité pour former
 
 recours en matière électorale. [Introduit le 5. 11. 1990]
 Art. 89
+
 Droit d'interjeter recours; délai
-1 Quiconque est concerné par une décision relative à une élection ou votation et a un intérêt digne de
+1 Quiconque est particulièrement atteint [Teneur du 10. 4. 2008] par une décision relative à une élection ou
 
-protection à ce qu'elle soit abrogée ou modifiée, est habilité à interjeter recours en matière de droit de
-vote. Tout électeur peut déposer un recours relatif à une votation ou élection.
-2 Le recours doit être porté devant le Conseil-exécutif dans les trois jours qui suivent la découverte du
+votation et a un intérêt digne de protection à ce qu'elle soit abrogée ou modifiée, est habilité à interjeter
+recours en matière de droit de vote. Tout électeur peut déposer un recours relatif à une votation ou
+élection.
+2 Le recours doit être formé [Teneur du 10. 4. 2008] dans les trois jours qui suivent la découverte du motif
 
-motif du recours, et au plus tard trois jours après la publication des résultats de la votation ou de l'élection.
+du recours, et au plus tard trois jours après la publication des résultats de la votation ou de l'élection.
 [Teneur du 5. 11. 1990]
 
 Art. 90 [Teneur du 5. 11. 1990]
@@ -1508,59 +1505,56 @@ L'état de fait sera brièvement décrit dans le mémoire de recours. En cas de 
 votation ou en matière électorale au sens des articles 87 et 88, 1er alinéa, il faut rendre en outre plausible
 que les irrégularités alléguées, en raison de leur nature et de leur ampleur, ont influé de manière
 déterminante sur le résultat du scrutin.
-Art. 91
-Instruction
-La Chancellerie d'Etat instruit l'affaire et formule une proposition à l'intention du Conseil-exécutif.
+Art. 91 [Teneur du 10. 4. 2008]
+Instruction du recours [Teneur du 10. 4. 2008]
+Si le Conseil-exécutif est instance de recours, l’instruction du recours incombe à la Chancellerie d’Etat. Si
+des opérations de la Chancellerie d’Etat sont attaquées ou que cette dernière paraisse prévenue en raison
+d’une autre forme de collaboration, l’instruction du recours incombe à la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques.
 Art. 92
 Décision
 1. Recours en matière de droit de vote
-1 En cas de recours en matière de droit de vote, le Conseil-exécutif tranche
+1 En cas de recours en matière de droit de vote, [Alinéa 1 selon teneur du 10. 4. 2008]
 
 a
 
-souverainement lorsque la contestation porte exclusivement sur le droit de vote en matière
-cantonale, et
+le Tribunal administratif tranche lorsque la contestation porte sur le droit de vote en matière
+cantonale seulement, et
 
 b
 
-sous réserve du recours de droit administratif auprès du Tribunal fédéral lorsque la contestation
+le Conseil-exécutif tranche en qualité de dernière instance cantonale lorsque la contestation
 porte sur le droit de vote en matière fédérale.
 
-2 La décision est rendue dans les dix jours dès la réception du recours. Lorsque le recours est interjeté
+2 Lorsque le recours en matière de droit de vote est formé avant le jour du scrutin, la décision doit être
 
-avant le jour du scrutin, la décision doit être rendue aussi vite que faire se peut afin de déployer ses effets
-lors du scrutin.
-3 Le Conseil-exécutif prend les décisions nécessaires à l'élimination des vices qui ont donné lieu à la
+rendue à temps pour déployer ses effets lors du scrutin. Si la contestation porte sur le droit de vote en
+matière fédérale, le Conseil-exécutif rend sa décision dans les dix jours à compter de la réception du
+recours. [Teneur du 10. 4. 2008]
+3 Le Tribunal administratif ou le Conseil-exécutif [Teneur du 10. 4. 2008] prend les décisions nécessaires à
 
-procédure de recours.
+l'élimination des vices qui ont donné lieu à la procédure de recours.
 Art. 93
 2. Recours en matière de votation et d'élection
 2.1 Concernant les votations et élections cantonales
-1 Le Conseil-exécutif tranche souverainement les recours en matière de votation et d'élection lorsque
+1 Le Tribunal administratif tranche les recours en matière de votation et d’élection lorsque la préparation,
 
-seule la préparation ou le déroulement du scrutin cantonal est en cause mais non lorsque son résultat est
-contesté.
-2 Lorsque le résultat d'un scrutin cantonal est contesté ou que des motifs d'incompatibilité sont invoqués
+le déroulement ou le résultat du scrutin cantonal sont en cause, ou que des motifs d’incompatibilité sont
+invoqués lors d’une élection cantonale. [Teneur du 10. 4. 2008]
+2 Le recours en matière de votation ou d’élection est irrecevable contre des actes (opérations et
 
-lors d'une élection cantonale, le Grand Conseil décide sur proposition du Conseil-exécutif. Le 3e alinéa est
-réservé. [Teneur du 5. 11. 1990]
-3 Lorsqu’il s’agit des résultats de l’élection du Conseil du Jura bernois ou qu’un motif d’incompatibilité est
+décisions) du Grand Conseil et du Conseil-exécutif. [Teneur du 10. 4. 2008]
+3 ... [Abrogé le 10. 4. 2008]
 
-invoqué dans ce contexte, le Conseil-exécutif statue définitivement. [Teneur du 13. 9. 2004]
 Art. 94
 2.2 Concernant les votations et élections fédérales
-1 Le Conseil-exécutif tranche dans les dix jours lorsque la préparation, le déroulement ou les résultats
+1 Le Conseil-exécutif tranche dans les dix jours à compter de la réception du recours lorsque la
 
-d'une votation fédérale, ou d'une élection au Conseil national sont contestés.
-2 Recours peut être interjeté contre une telle décision dans les cinq jours:
+préparation, le déroulement ou les résultats d’une votation fédérale ou d’une élection au Conseil national
+sont contestés. Il statue en qualité de dernière instance cantonale. [Teneur du 10. 4. 2008]
+2 Le recours en matière de votation et d’élection est irrecevable contre des actes (opérations et décisions)
 
-a
-
-auprès du Conseil fédéral, lorsqu'il s'agit d'un recours en matière de votation;
-
-b
-
-auprès du Conseil national lorsqu'il s'agit d'un recours en matière d'élection au Conseil national.
+du Grand Conseil et du Conseil-exécutif. [Teneur du 10. 4. 2008]
 
 3 Le Conseil-exécutif notifie sa décision conformément aux dispositions de la loi fédérale sur la procédure
 
@@ -1574,15 +1568,11 @@ administratives [RSB 155.21] sont applicables aux procédures. [Teneur du 18. 1.
 
 cantonal n'est applicable que pour autant qu'aucune disposition fédérale ne prime (art. 83 de la loi fédérale
 sur les droits politiques [RS 161.1]).
-3 Les prescriptions de la loi sur la procédure et la juridiction administratives [RSB 155.21] sont applicables
+3 ... [Abrogé le 10. 4. 2008]
+4 La procédure de recours est gratuite. Lorsqu'il s'agit de recours dilatoires ou contraires à la bonne foi
 
-aux procédures selon l'article 93, 2e alinéa jusqu'au stade de la proposition du Conseil-exécutif ainsi qu'à
-la notification de la décision. Les dispositions de la législation sur le Grand Conseil sont applicables aux
-délibérations du Grand Conseil et de ses organes. [Teneur du 18. 1. 1994]
-4 La procédure de recours est gratuite. Lorsqu'il s'agit de recours non fondés, les frais peuvent être mis à
-
-la charge du recourant. [Ancien 3e alinéa]
-5 L'article 85, 2e alinéa, s'applique également aux frais de la procédure de recours. [Ancien 4e alinéa]
+[Teneur du 10. 4. 2008] , les frais peuvent être mis à la charge du recourant. [Ancien alinéa 3]
+5 L'article 85, 2e alinéa, s'applique également aux frais de la procédure de recours. [Ancien alinéa 4]
 
 3. Dispositions pénales
 Art. 96
@@ -1615,11 +1605,11 @@ des juridictions civile et pénale; RSB 161.1.];
 170.11];
 3. Loi du 3 décembre 1971 sur les œuvres sociales [Abrogée par L du 11. 6. 2001 sur l'aide sociale
 (LASoc); RSB 860.1].
-
 Art. 100
 Abrogation du droit en vigueur
 Les textes qui suivent sont abrogés:
 1. loi du 30 janvier 1921 concernant les votations et élections populaires;
+
 2. loi du 28 février 1932 sur la simplification de certaines élections de fonctionnaires;
 3. décret du 10 mai 1921 concernant le mode de procéder aux votations et élections populaires;
 4. décret du 16 février 1970 concernant l'exercice des droits populaires prévus par la Constitution
@@ -1661,12 +1651,12 @@ ROB 95–78 (II); L sur le statut général de la fonction publique; en vigueur 
 14.3.1995 L
 ROB 95–64 (art. 111); L sur l'organisation des juridictions civile et pénale; en vigueur dès le 1. 1. 1996 ou
 le 1. 1. 1997 [ACE No 2348 du 6. 9. 1995]
-
 10.3.1997 L
 ROB 97–122; en vigueur dès le 1. 1. 1998
 16.3.1998 L
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 26.11.1998 L
+
 ROB 99–60 (II.); L sur l'introduction du Code civil suisse; en vigueur dès le 1. 1. 2000
 6.6.2000 L
 ROB 00–121; L sur l'introduction de postes de juge et de procureur ou de procureure à temps partiel; en
@@ -1682,5 +1672,11 @@ bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1.
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 18.4.2005 L
 ROB 05–113; en vigueur dès le 1. 1. 2006
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2009
 19.11.2007 L
 ROB 08–47; en vigueur dès le 1. 5. 2008
+2.4.2008 L
+ROB 08–108 (II.) L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
+10.4.2008 L
+ROB 08–109 (II.) L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009

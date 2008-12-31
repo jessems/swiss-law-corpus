@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/129119/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -214,13 +214,10 @@ Ermittlung und Erwahrung der Abstimmungsergebnisse
 1 Die Abstimmungsergebnisse werden durch die Stimmausschüsse, die Regierungsstatthalterämter und
 
 die Staatskanzlei gemäss den Vorschriften der in Artikel 78, Buchstabe a, genannten Verordnung ermittelt.
-2 Die bereinigten Ergebnisse kantonaler Abstimmungen werden nach Ablauf der Beschwerdefrist auf
+2 Der Regierungsrat stellt aufgrund eines Berichts der Staatskanzlei die Ergebnisse kantonaler
 
-Grund eines Berichtes der Staatskanzlei vom Regierungsrat verbindlich festgestellt (erwahrt), sofern
-dagegen keine Beschwerden erhoben wurden. Der Regierungsrat teilt sie dem Grossen Rat mit.
-3 Ist eine kantonale Abstimmung durch Beschwerde angefochten, so wird das Ergebnis im Entscheid des
-
-Grossen Rates (Art. 93 Abs. 2) erwahrt.
+Abstimmungen amtlich fest (Erwahrung). [Fassung vom 10. 4. 2008]
+3 ... [Aufgehoben am 10. 4. 2008]
 4 Die erwahrten Abstimmungsergebnisse werden im kantonalen Amtsblatt veröffentlicht.
 
 2. Besondere Bestimmungen für kantonale Abstimmungen
@@ -258,8 +255,8 @@ Erlasse und Beschlüsse, die Gegenstand einer kantonalen Abstimmung bilden, werd
 Wochen vor dem Abstimmungstermin im Amtsblatt veröffentlicht, sofern sie nicht bereits gemäss Artikel 54
 veröffentlicht worden sind.
 IV. Wahlen
-
 1. Verhältniswahlen
+
 1.1 Wahl des Nationalrates
 Art. 21
 Wahlvorschläge
@@ -316,9 +313,9 @@ Wahlkreise
 Das Kantonsgebiet wird in die folgenden Wahlkreise eingeteilt:
 1. Wahlkreis Oberland:
 Amtsbezirke Frutigen, Interlaken, Niedersimmental, Oberhasli, Obersimmental, Saanen;
-
 2. WahlkreisThun:
 Amtsbezirk Thun;
+
 3. Wahlkreis Mittelland:
 Amtsbezirke Bern (ohne Einwohnergemeinde Bern), Laupen, Schwarzenburg, Seftigen;
 4. Wahlkreis Bern:
@@ -380,10 +377,10 @@ Wahlvorschläge und Listenverbindungen
 
 oder auf ortsübliche Weise bekannt; sie fordert dabei zur Einreichung von Wahlvorschlägen auf und nennt
 hierfür den Termin sowie die massgebenden Vorschriften.
-
 2 Der Grosse Rat erlässt in einem Dekret die nötigen Vorschriften über Inhalt, Unterzeichnung,
 
 Einreichung, Bereinigung und Bekanntmachung der Wahlvorschläge sowie über die Listenverbindungen.
+
 Die Vorschriften sollen mit den für die Nationalratswahlen geltenden nach Möglichkeit übereinstimmen.
 Art. 28
 Stille Wahl
@@ -459,6 +456,7 @@ ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten.
 3 Bei brieflicher Stimmabgabe bleiben ausserdem die hiefür geltenden besonderen Ungültigkeitsgründe
 
 vorbehalten.
+
 Art. 33
 3. Zusatzstimmen
 Enthält ein Wahlzettel weniger gültige Kandidatenstimmen, als dem Wahlkreis Sitze zustehen, so gelten
@@ -512,9 +510,9 @@ Art. 38 [Fassung vom 22. 9. 2002]
 Werden einer Liste mehr Sitze zugeteilt, als sie Kandidaten aufführt, so findet für die überzähligen Sitze
 eine Ergänzungswahl statt (Art. 40 d).
 Art. 39
-
 Losziehung [Fassung vom 22. 9. 2002]
 Die Losziehung (Art. 29 Abs. 1, 35 Abs. 3 und 37 Abs. 3) erfolgt durch den Regierungsstatthalter in
+
 Anwesenheit der Listenvertreter.
 Art. 39a [Eingefügt am 22. 9. 2002]
 Garantiesitze für die französischsprachige Bevölkerung im Wahlkreis Biel-Seeland
@@ -573,8 +571,8 @@ fallen die Garantiesitze vorab den Personen zu, die im gesamten Wahlkreis die h�
 erhalten haben. Für die Zuteilung der Garantiesitze in den verbleibenden Amtsbezirken kommen die
 Personen von anderen Listen zum Zug, wobei die im gesamten Wahlkreis abgegebenen Stimmen
 massgebend sind.
-
 Art. 40c [Fassung vom 22. 9. 2002]
+
 Nachrücken
 1 Lehnt eine gewählte Person ihre Wahl ab oder scheidet ein Mitglied des Grossen Rates vor Ablauf der
 
@@ -626,12 +624,11 @@ sowie unter Vorbehalt der nachstehenden Bestimmungen.
 Ergänzungswahlen gemäss Artikel 40d Absatz 1 und 2 werden die Vorgeschlagenen durch die
 Staatskanzlei anstatt durch den Regierungsrat als gewählt erklärt.
 3 Die Staatskanzlei erwahrt die Wahlergebnisse gemäss Artikel 18 und teilt sie dem Regierungsrat mit.
-4 Bei Wahlbeschwerden erfolgt die Erwahrung der Wahlergebnisse durch den Regierungsrat (Art. 93 Abs.
-
-3).
+4 ... [Aufgehoben am 10. 4. 2008]
 
 2. Mehrheitswahlen
 2.1 Wahl des Regierungsrates und der bernischen Mitglieder des Ständerates
+
 Art. 42
 1 Für die Wahl des Regierungsrates und der bernischen Mitglieder des Ständerates bildet der Kanton
 
@@ -639,7 +636,7 @@ einen einzigen Wahlkreis.
 2 Die Gesamterneuerungs- und Ersatzwahlen erfolgen nach den Vorschriften der Verfassung [BSG 101.1]
 
 sowie den ergänzenden Bestimmungen des Dekretes [BSG 141.11]. [Fassung vom 18. 1. 1994]
-2.2 Wahl von Kreis- und Bezirksbehörden [Titel Fassung vom 10. 3. 1997]
+2.2 Wahl der Kreisbehörden [Titel Fassung vom 28. 3. 2006]
 Art. 43
 Geltungsbereich
 Dieser Abschnitt findet Anwendung auf die Wahl
@@ -661,7 +658,7 @@ d
 
 Art. 43a [Eingefügt am 14. 3. 1995]
 Wahlkreise
-1 Die Wahl der Regierungsstatthalter erfolgt in den Amtsbezirken.
+1 Die Wahl der Regierungsstatthalter erfolgt in den Verwaltungskreisen [Fassung vom 28. 3. 2006] .
 2 Die Wahl der Gerichtspräsidenten, der Kreisrichter sowie der Ersatzmitglieder der Kreisgerichte erfolgt
 
 in den Gerichtskreisen.
@@ -701,14 +698,15 @@ zu den nächsten Gesamterneuerungswahlen verzichtet.
 4 Die Mindestgarantie auf einen Sitz für einen Gerichtspräsidenten gilt auch mit der Besetzung einer
 
 Teilzeitstelle als erfüllt. [Eingefügt am 6. 6. 2000]
+
 2.3 ... [Aufgehoben am 26. 11. 1998]
 Art. 46
 ... [Aufgehoben am 26. 11. 1998]
 2.4 Gemeinsame Vorschriften für die Mehrheitswahlen
 Art. 47
 Ermittlungsverfahren
-Das Verfahren für die Ermittlung der Wahlergebnisse wird durch die in Artikel 78, Buchstabe
-a,vorgesehene Verordnung geregelt.
+Das Verfahren für die Ermittlung der Wahlergebnisse wird durch die in Artikel 78, Buchstabe a,
+vorgesehene Verordnung geregelt.
 Art. 48 [Fassung vom 13. 9. 2004]
 Erwahrung
 Für die Erwahrung der in Artikel 42 und 43 genannten Wahlen gilt sinngemäss Artikel 18.
@@ -718,10 +716,10 @@ Der Grosse Rat erlässt in einem Dekret Vorschriften über das Vorgehen bei Eint
 Art. 50
 Ersatzwahlen
 1. Rücktrittserklärung
-1 Behördemitglieder und Beamte, die gemäss Artikel 42–45a dieses Gesetzes gewählt worden sind und
+1 Behördemitglieder [Fassung vom 2. 4. 2008] , die gemäss Artikel 42–45a dieses Gesetzes gewählt
 
-vor Ablauf der Amtsdauer von ihrem Amt zurücktreten wollen, erklären ihren Rücktritt schriftlich bei der
-zuständigen Behörde. [Fassung vom 26. 11. 1998]
+worden sind und vor Ablauf der Amtsdauer von ihrem Amt zurücktreten wollen, erklären ihren Rücktritt
+schriftlich bei der zuständigen Behörde. [Fassung vom 26. 11. 1998]
 2 Zuständige Behörde ist
 
 a
@@ -730,13 +728,13 @@ für die Mitglieder des Regierungsrates: der Regierungspräsident;
 
 b
 
-für die bernischen Mitglieder des Ständerates, die Regierungsstatthalter und die
-Gerichtspräsidenten: der Regierungsrat;
+für die bernischen Mitglieder des Ständerates und die Regierungsstatthalter [Fassung vom 2. 4.
+2008]: der Regierungsrat;
 
 c
 
-für die übrigen gemäss diesem Gesetz gewählten Behördemitglieder und Beamten: der
-Regierungsstatthalter.
+für die übrigen gemäss diesem Gesetz gewählten Behördenmitglieder: die Aufsichtsbehörde.
+[Fassung vom 2. 4. 2008]
 
 Art. 51
 2. Wahlanordnung
@@ -755,9 +753,9 @@ Für Referenden und Initiativen in eidgenössischen Angelegenheiten muss die Sti
 auf Unterschriftenbogen und -karten rechtzeitig vor dem Ablauf der Referendumsfrist beziehungsweise der
 Frist für die Einreichung der Initiative eingeholt und ausgestellt werden. Auch ist zu prüfen und zu
 bescheinigen, ob die Unterzeichner im Zeitpunkt der Einholung der Bescheinigung in eidgenössischen
-
 Angelegenheiten stimmberechtigt waren.
 2. In kantonalen Angelegenheiten
+
 2.1 Referendum
 Art. 53 [Fassung vom 18. 1. 1994]
 Gegenstand des Referendums [Fassung vom 18. 1. 1994]
@@ -833,7 +831,6 @@ der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweis
 5 Das gleiche Abstimmungsbegehren darf nur einmal unterzeichnet werden. [Eingefügt am 10. 3. 1997]
 
 Art. 57
-
 Stimmrechtsbescheinigung
 1 Die Unterschriftenbogen und -karten müssen spätestens drei Monate nach der Veröffentlichung des
 
@@ -893,10 +890,10 @@ vorzulegen.
 Art. 59c [Eingefügt am 18. 1. 1994]
 Rechtsfolgen
 1 Der Regierungsrat stellt das Zustandekommen oder Nichtzustandekommen des Volksvorschlages fest.
-
 2 Ist der Volksvorschlag zustandegekommen, so unterbreitet er diesen ohne Verzug dem Grossen Rat,
 
 der in der nächstmöglichen Session über die Gültigkeit entscheidet. Dabei finden die Vorschriften über die
+
 Prüfung der Gültigkeit von Initiativen Anwendung.
 3 Der Beschluss des Regierungsrates über das Zustandekommen oder Nichtzustandekommen sowie der
 
@@ -1031,9 +1028,9 @@ Monaten dem Grossen Rat. Falls er einen Gegenentwurf vorlegt, verlängert sich d
 Monate.
 Art. 65a [Fassung vom 18. 1. 1994]
 Veröffentlichung
-
 Der Beschluss des Regierungsrates über das Zustandekommen oder Nichtzustandekommen sowie der
 Beschluss des Grossen Rates über die Gültigkeit der Initiative sind zu veröffentlichen.
+
 Art. 65b
 ... [Aufgehoben am 18. 1. 1994]
 Art. 65c
@@ -1054,9 +1051,8 @@ Regierungsrat
 Wahlen aus.
 2 Er erlässt die zum Vollzug dieses Gesetzes erforderlichen Verordnungen und Weisungen, setzt die
 
-Abstimmungs- und Wahltage fest, erwahrt die Ergebnisse der Abstimmungen und Wahlen und beurteilt
-Beschwerden in Abstimmungs- und Wahlangelegenheiten, soweit hierfür nicht andere Behörden zuständig
-sind.
+Abstimmungs- und Wahltage fest und erwahrt die Ergebnisse der Abstimmungen und Wahlen, soweit
+hierfür nicht andere Behörden zuständig sind. [Fassung vom 10. 4. 2008]
 Art. 68
 Staatskanzlei
 1 Die Staatskanzlei versorgt die Regierungsstatthalterämter zuhanden der Gemeindeorgane und der
@@ -1090,7 +1086,6 @@ Amtsbezirk und erteilt den Gemeindeorganen Rechtsauskünfte und Weisungen.
 nötig werden.
 Art. 70
 Gemeinderat
-
 1 In jeder Einwohner- und jeder gemischten Gemeinde sorgt der Gemeinderat
 
 a
@@ -1177,10 +1172,10 @@ Abstimmungskreise
 1 Für die Abstimmungen und Wahlen bildet jede Einwohner- und jede gemischte Gemeinde einen
 
 Abstimmungskreis.
-
 2 Der Regierungsrat kann durch Verordnung Gemeinden in mehrere Abstimmungskreise aufteilen oder
 
 einem anderen Abstimmungskreis zuteilen. Die in Frage kommenden Gemeinden sind vorher anzuhören.
+
 [Fassung vom 19. 11. 2007]
 3 Artikel 76 bleibt vorbehalten.
 4 Absatz 1 gilt zwingend für regionale Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel 149 des
@@ -1255,10 +1250,10 @@ Abstimmungsraum gegen Abgabe der Ausweiskarte ausgehändigt wird. Die Verwendung
 Wahlzettel ist in diesem Fall nicht gestattet. [Entspricht dem bisherigen Absatz 3]
 Art. 77a [Fassung vom 18. 1. 1994]
 Ausseramtliches Wahlmaterial [Fassung vom 18. 1. 1994]
-
 1 Die ausseramtlichen Wahlzettel bei Mehrheitswahlen und die zusätzlichen Wahlzettel mit Vordruck bei
 
 Verhältniswahlen werden zusammen mit dem Werbematerial versandt (Art. 77c).
+
 2 Wird kein Werbematerial versandt, so ist das ausseramtliche Wahlmaterial zum amtlichen Stimm- und
 
 Wahlmaterial zu legen.
@@ -1354,6 +1349,7 @@ Buchstaben a–d. [Fassung vom 10. 3. 1997]
 3 Der Regierungsrat regelt die Einzelheiten.
 
 Art. 78
+
 Verordnungen
 Der Regierungsrat erlässt Verordnungen über
 a
@@ -1417,8 +1413,8 @@ stellen, die Stimm- oder Wahlzettel ihres Abstimmungskreises nachzuprüfen.
 vorgenommen; das Ergebnis ist für die Ermittlung des Abstimmungs- oder Wahlergebnisses des
 Abstimmungs- oder Wahlkreises massgebend und wird den Gesuchstellern mitgeteilt.
 Art. 84
-
 Von Amtes wegen
+
 1 Der Regierungsrat ordnet von sich aus eine amtliche Untersuchung an, wenn ihm Unregelmässigkeiten
 
 bei einer Abstimmung oder Wahl oder einem Volksbegehren zur Kenntnis gelangen.
@@ -1494,98 +1490,92 @@ Unvereinbarkeit ihr Mandat nicht annehmen oder nicht weiter ausüben darf. [Eing
 betroffen ist. [Eingefügt am 5. 11. 1990]
 Art. 89
 Beschwerdebefugnis, Frist
-1 Wer in Abstimmungs- oder Wahlsachen durch eine Verfügung betroffen ist und ein schutzwürdiges
+1 Wer in Abstimmungs- oder Wahlsachen durch eine Verfügung besonders berührt [Fassung vom 10. 4.
 
-Interesse an deren Aufhebung oder Änderung hat, ist befugt, Stimmrechtsbeschwerde zu erheben.
-Abstimmungs- und Wahlbeschwerde kann jeder Stimmberechtigte führen.
+2008] ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat, ist befugt,
 
+Stimmrechtsbeschwerde zu erheben. Abstimmungs- und Wahlbeschwerde kann jeder Stimmberechtigte
+führen.
 2 Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens aber
 
-drei Tage nach der Veröffentlichung der Ergebnisse einer Abstimmung oder Wahl, beim Regierungsrat
-einzureichen. [Fassung vom 5. 11. 1990]
+drei Tage nach der Veröffentlichung der Ergebnisse einer Abstimmung oder Wahl, einzureichen. [Fassung
+vom 10. 4. 2008]
+
 Art. 90 [Fassung vom 5. 11. 1990]
 Beschwerdeschrift
 In der Beschwerdeschrift ist der Sachverhalt kurz darzustellen. In Abstimmungs- und Wahlbeschwerden
 gemäss Artikel 87 und Artikel 88 Absatz 1 ist ausserdem glaubhaft zu machen, dass die behaupteten
 Unregelmässigkeiten nach Art und Umfang geeignet waren, das Abstimmungs- oder Wahlergebnis
 wesentlich zu beeinflussen.
-Art. 91
-Untersuchung
-Die Staatskanzlei führt die Untersuchung durch und stellt dem Regierungsrat Antrag.
+Art. 91 [Fassung vom 10. 4. 2008]
+Beschwerdeinstruktion
+Ist der Regierungsrat Beschwerdeinstanz, obliegt die Beschwerdeinstruktion der Staatskanzlei. Sind
+Handlungen der Staatskanzlei angefochten oder erscheint sie durch anderes Mitwirken befangen, obliegt
+die Beschwerdeinstruktion der Justiz-, Gemeinde- und Kirchendirektion.
 Art. 92
 Entscheid
 1. Stimmrechtsbeschwerden
-1 Über Stimmrechtsbeschwerden entscheidet der Regierungsrat, und zwar
+1 Über Stimmrechtsbeschwerden entscheidet [Absatz 1 Fassung vom 10. 4. 2008]
 
 a
 
-endgültig, wenn nur das Stimmrecht in kantonalen Angelegenheiten bestritten ist, und
+das Verwaltungsgericht, wenn das Stimmrecht einzig in kantonalen Angelegenheiten bestritten
+ist,
 
 b
 
-unter Vorbehalt der Verwaltungsgerichtsbeschwerde an das Bundesgericht, wenn das
-Stimmrecht in eidgenössischen Angelegenheiten bestritten ist.
+der Regierungsrat, wenn das Stimmrecht in eidgenössischen Angelegenheiten bestritten ist,
+wobei in diesen Fällen der Regierungsrat kantonal letztinstanzlich entscheidet.
 
-2 Der Entscheid ist innert zehn Tagen nach Eingang der Beschwerde zu treffen. Ist die Beschwerde vor
+2 Ist die Stimmrechtsbeschwerde vor einem Abstimmungs- oder Wahltag eingelangt, soll der Entscheid so
 
-einem Abstimmungs- oder Wahltag eingelangt, so soll der Entscheid womöglich so rasch ergehen, dass er
-für die Abstimmung oder Wahl noch wirksam werden kann.
-3 Der Regierungsrat trifft die nötigen Anordnungen zur Behebung von Mängeln, die das
+rasch ergehen, dass er für die Abstimmung oder Wahl noch wirksam werden kann. Wenn das Stimmrecht
+in eidgenössischen Angelegenheiten bestritten ist, entscheidet der Regierungsrat innert zehn Tagen nach
+Eingang der Beschwerde. [Fassung vom 10. 4. 2008]
+3 Das Verwaltungsgericht oder der Regierungsrat [Fassung vom 10. 4. 2008] trifft die nötigen Anordnungen
 
-Beschwerdeverfahren ergeben hat.
+zur Behebung von Mängeln, die das Beschwerdeverfahren ergeben hat.
 Art. 93
 2. Abstimmungs- und Wahlbeschwerden
 2.1 betreffend kantonale Abstimmungen und Wahlen
-1 Über Abstimmungs- und Wahlbeschwerden, mit denen nur die Vorbereitung oder Durchführung einer
+1 Über Abstimmungs- und Wahlbeschwerden, mit denen die Vorbereitung, Durchführung oder die
 
-kantonalen Abstimmung oder Wahl, nicht aber deren Ergebnisse angefochten werden, entscheidet
-endgültig der Regierungsrat.
-2 Werden die Ergebnisse einer kantonalen Abstimmung oder Wahl angefochten oder bei kantonalen
+Ergebnisse einer kantonalen Abstimmung oder Wahl angefochten oder bei kantonalen Wahlen
+Unvereinbarkeitsgründe geltend gemacht werden, entscheidet das Verwaltungsgericht. [Fassung vom 10.
+4. 2008]
+2 Die Abstimmungs- und die Wahlbeschwerde sind unzulässig gegen Akte (Handlungen und Beschlüsse)
 
-Wahlen Unvereinbarkeitsgründe geltend gemacht, so entscheidet der Grosse Rat auf Antrag des
-Regierungsrates. Absatz 3 bleibt vorbehalten. [Fassung vom 5. 11. 1990]
-3 Der Regierungsrat entscheidet endgültig, wenn es um die Wahlergebnisse des Bernjurassischen Rats
-
-geht oder wenn in diesem Zusammenhang Unvereinbarkeitsgründe geltend gemacht werden. [Fassung
-vom 13. 9. 2004]
+des Grossen Rates und des Regierungsrates. [Fassung vom 10. 4. 2008]
+3 ... [Aufgehoben am 10. 4. 2008]
 
 Art. 94
 2.2 betreffend eidgenössische Abstimmungen und Wahlen
-1 Über Abstimmungs- und Wahlbeschwerden, mit denen die Vorbereitung, die Durchführung oder die
+1 Über Abstimmungs- und Wahlbeschwerden, mit denen die Vorbereitung, Durchführung oder die
 
 Ergebnisse einer eidgenössischen Abstimmung oder einer Nationalratswahl angefochten werden,
-entscheidet der Regierungsrat innert zehn Tagen.
-2 Gegen seinen Entscheid kann innert fünf Tagen rekurriert werden
+entscheidet der Regierungsrat innert zehn Tagen nach Eingang der Beschwerde. Der Entscheid ist
+kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
+2 Die Abstimmungs- und Wahlbeschwerde ist unzulässig gegen Akte (Handlungen und Beschlüsse) des
 
-a
-
-an den Bundesrat, wenn es sich um eine Abstimmungsbeschwerde,
-
-b
-
-an den Nationalrat, wenn es sich um eine Beschwerde betreffend eine Nationalratswahl handelt.
-
+Grossen Rates und des Regierungsrates. [Fassung vom 10. 4. 2008]
 3 Der Regierungsrat eröffnet seinen Entscheid gemäss den Vorschriften des Bundesgesetzes über das
 
 Verwaltungsverfahren [SR 172.021] und teilt ihn auch der Bundeskanzlei mit.
 Art. 95
-
 Weitere Verfahrensvorschriften; Kosten
+
 1 Auf die Verfahren finden vorbehältlich der nachfolgenden Bestimmungen die Vorschriften des Gesetzes
 
 über die Verwaltungsrechtspflege [BSG 155.21] Anwendung. [Fassung vom 18. 1. 1994]
-2 Für Verfahren vor dem Regierungsrat gemäss Artikel 92 Absatz 1 Buchstabe bund Artikel 94 gilt
+2 Für Verfahren vor dem Regierungsrat gemäss Artikel 92 Absatz 1 Buchstabe b und Artikel 94 gilt
 
 kantonales Recht nur insoweit, als keine bundesrechtlichen Bestimmungen vorgehen (Art. 83 des
 Bundesgesetzes über die politischen Rechte [SR 161.1]).
-3 Auf Verfahren gemäss Artikel 93 Absatz 2 finden die Vorschriften des Gesetzes über die
+3 ... [Aufgehoben am 10. 4. 2008]
+4 Beschwerdeverfahren sind kostenlos. Bei trölerischen oder gegen den guten Glauben verstossenden
 
-Verwaltungsrechtspflege [BSG 155.21] nur bis und mit Antragstellung durch den Regierungsrat und für die
-Eröffnung Anwendung. Für die Beratung durch den Grossen Rat und seine Organe gelten die
-Bestimmungen der Grossratsgesetzgebung.
-4 Beschwerdeverfahren sind kostenlos. Bei mutwilligen Beschwerden können die Kosten dem
-
-Beschwerdeführer überbunden werden. [Entspricht dem bisherigen Absatz 3]
+[Fassung vom 10. 4. 2008] Beschwerden können die Kosten dem Beschwerdeführer überbunden werden.
+[Entspricht dem bisherigen Absatz 3]
 5 Artikel 85 Absatz 2 gilt auch für die Kosten des Beschwerdeverfahrens. [Entspricht dem bisherigen Absatz
 
 4]
@@ -1626,9 +1616,9 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 30. Januar 1921 über die Volksabstimmungen und Wahlen,
 2. Gesetz vom 28. Februar 1932 über die Vereinfachung von Beamtenwahlen,
-
 3. Dekret vom 10. Mai 1921 über das Verfahren bei Volksabstimmungen und Wahlen,
 4. Dekret vom 16. Februar 1970 über die verfassungsmässigen Volksbegehren,
+
 5. Dekret vom 17. Februar 1970 über die briefliche Stimmabgabe,
 6. Dekret vom 2. März 1870 betreffend die Begehren für Revision der Staatsverfassung oder für
 ausserordentliche Gesamterneuerung des Grossen Rates,
@@ -1673,10 +1663,10 @@ BAG 97–122, in Kraft am 1. 1. 1998 [RRB Nr. 2019 vom 3. 9. 1997]
 16.3.1998 G
 Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
 26.11.1998 G
-
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 99–60 (II.), in Kraft am 1. 1. 2000
 6.6.2000 G
 BAG 00–121, in Kraft am 1. 1. 2001
+
 20.11.2002 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 03–42 (II.), in Kraft am 1. 8. 2003
 22.9.2002 G
@@ -1687,5 +1677,12 @@ Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 18.4.2005 G
 BAG 05–113, in Kraft am 1. 1. 2006
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2009
 19.11.2007 G
 BAG 08–47, in Kraft am 1. 5. 2008
+2.4.2008 G
+Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
