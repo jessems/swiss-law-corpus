@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "831.11"
 title: "LOI sur l'organisation de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/130204/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130227/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23147"
 format: "pdf"
 ---
 
-Adopté le 26.05.1965, entrée en vigueur le 01.01.1965 - Etat au 01.07.2006 (en vigueur)
+Adopté le 26.05.1965, entrée en vigueur le 01.01.1965 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'organisation de la Caisse cantonale de compensation
@@ -74,29 +74,31 @@ c) directeur
 Art. 5
 1
 Le directeur de la Caisse, ou le remplaçant qu'il désigne, assiste avec voix consultative aux séances du conseil.
+d) compétences 3
+Art. 6
+1
+Le conseil d'administration :
+a.
+b.
+c.
+d.
+e.
+
+donne son préavis au Conseil d'Etat sur les projets de décision et règles d'application fondés sur les
+articles 2 et 10, alinéa 2, de la présente loi ;
+détermine les indemnités dues annuellement à la Caisse par les institutions en gérance, compte tenu des
+prescriptions arrêtées par l'autorité fédérale ;
+engage, à tous les emplois, sauf à celui de directeur, dont la désignation, le statut et la fixation du salaire sont
+de la compétence du Conseil d'Etat ;
+fixe les conditions d'engagement, le statut et la rétribution du personnel, la loi sur le personnel de l'Etat de Vaud
+A étant applicable par analogie ;
+établit à l'intention du Conseil d'Etat, chaque année, un rapport général de gestion, auquel sont joints les
+rapports spéciaux concernant les diverses tâches de la Caisse.
 
 831.11
 
 L. Caisse cantonale de compensation
 
-d) compétences 3
-Art. 6
-1
-Le conseil d'administration:
-a. donne son préavis au Conseil d'Etat sur les projets de décision et règles d'application fondés sur les articles 2 et
-10, alinéa 2, de la présente loi;
-b. détermine les indemnités dues annuellement à la Caisse par les institutions en gérance, compte tenu des
-prescriptions arrêtées par l'autorité fédérale;
-c. nomme, à tous les emplois, sauf à celui de directeur, dont la désignation, le statut et la fixation du traitement
-sont de la compétence du Conseil d'Etat;
-d. engage, à tous les emplois, sauf à celui de directeur, dont la désignation, le statut et la fixation du salaire sont
-de la compétence du Conseil d'Etat;
-e. fixe les conditions d'engagement, le statut et la rétribution du personnel, la loi sur le statut général des fonctions
-publiques cantonales étant applicable par analogie;
-f. fixe les conditions d'engagement, le statut et la rétribution du personnel, la loi sur le personnel de l'Etat de Vaud
-étant applicable par analogie;
-g. établit à l'intention du Conseil d'Etat, chaque année, un rapport général de gestion, auquel sont joints les
-rapports spéciaux concernant les diverses tâches de la Caisse.
 e) désignation de l'organe de révision et décharge
 Art. 7
 1
@@ -138,13 +140,13 @@ réprimées, selon leur nature ou leur gravité, par l'autorité préfectorale o
 La loi sur la répression des contraventions Aou le Code de procédure pénale Bsont applicables.
 
 Art. 13
-Amendes d'ordre
+Amendes d'ordre 5
 1
 En cas d'infractions aux prescriptions d'ordre et de contrôle, les amendes sont prononcées par la Caisse, conformément à
 l'article 91 LAVS A.
 2
 
-Les prononcés de la Caisse peuvent faire, dans les trente jours, l'objet d'un recours au Tribunal cantonal des assurances.
+Les prononcés de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 Art. 14
 Droit transitoire
@@ -167,7 +169,7 @@ Tableau des modifications ( LOCC )
 831.11
 
 en vigueur
-Etat au 01.07.2006
+Etat au 01.01.2009
 
 Loi sur l'organisation de la Caisse cantonale de
 compensation (LOCC)
@@ -227,12 +229,12 @@ Alinéa(s)
 
 831.11-02
 
-modif. en
-
 (RA/FAO 1984 255)
 
-historique article
-historique article
+modif. en
+
+historique
+historique
 
 ev le 01.01.1985
 
@@ -258,12 +260,19 @@ Modification
 
 Alinéa(s)
 
-(RA/FAO 01.03.2005)
-
 831.11-03
+
+(RA/FAO 01.03.2005)
 
 modif. en
 
+historique
+
+ev le 01.05.2005
+
+(RA/FAO 26.04.2005)
+
+bloc le 18.01.2005
 EMPL :
 08.12.2004 pm 5996
 
@@ -280,14 +289,6 @@ En vigueur le
 
 Etat
 Modification
-
-historique article
-
-ev le 01.05.2005
-
-(RA/FAO 26.04.2005)
-
-bloc le 18.01.2005
 
 Alinéa(s)
 1 c-d
@@ -315,7 +316,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 ev le 01.07.2006
 
@@ -328,11 +329,11 @@ Alinéa(s)
 
 831.11-05
 
-modif. en
-
 (RA/FAO 20.05.2008)
 
-historique article
+modif. en
+
+historique
 
 ev le 01.01.2009
 
@@ -343,6 +344,8 @@ Actes liés
 Art.
 13
 
+831.11-06
+
 Alinéa(s)
 2
 
@@ -351,7 +354,21 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
+
+(RA/FAO 16.06.2009)
+
+modif. en
+bloc le 19.05.2009
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 Tableau des commentaires (LOCC)
 
@@ -383,6 +400,12 @@ Art. 4
 lien vers article
 
 Comm. A : Actuellement Département de la santé et de l'action sociale
+
+Art. 6
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
 
 Art. 7
 
