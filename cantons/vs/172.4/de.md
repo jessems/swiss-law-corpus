@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97044/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/97045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "pdf"
 ---
@@ -31,8 +31,7 @@ Das vorliegende Gesetz setzt, unter Vorbehalt von Sonderbestimmungen, die
 Besoldung aller Beamten und Angestellten (im nachfolgenden Beamte genannt) fest, die Inhaber einer im Ämterverzeichnis der kantonalen Verwaltung, der staatlichen Anstalten oder der Gerichtskanzleien aufgeführt sind.
 
 2. Kapitel: Besoldung der Beamten
-Art. 22,4
-Anspruch
+Art. 22,4,6 Anspruch
 1
 Der Beamte hat Anspruch auf eine Besoldung. Diese wird, ausgenommen
 der dreizehnte Monatslohn, am Monatsende ausbezahlt und setzt sich zusammen aus:
@@ -40,7 +39,7 @@ der dreizehnte Monatslohn, am Monatsende ausbezahlt und setzt sich zusammen aus:
 2. Individuelle Erhöhung aufgrund der Leistung
 3. Dreizehnter M onatslohn
 4. Leistungsprämie
-5. Familienzulagen
+5. Sozialzulagen
 6. Spesenentschädigung und andere Zulagen.
 2
 Der teilzeitbeschäftigte Beamte erhält eine seinem Beschäftigungsgrad entsprechende Besoldung.
@@ -226,7 +225,7 @@ usw.), sowie die Entschädigungen, die dem Beamten während der Arbeitsunfähigk
 Art. 141
 Besoldung bei Mutterschaft und Adoption
 1
-Bei Mutterschaft besteht Anspruch auf Besoldung während der Dauer von
+Bei Mut terschaft besteht Anspruch auf Besoldung während der Dauer von
 sechzehn Wochen Arbeitsunterbruch, sofern das Arbeitsverhältnis nach der
 Niederkunft noch während mindestens sechs Monaten weitergeführt wird.
 2
@@ -278,10 +277,10 @@ Besoldungsnachgenuss
 Stirbt ein Beamter im Staatsdienst, so erhält seine Familie, sofern er deren
 Versorger war, einen Besoldungsnachgenuss während dreier Monaten, unter
 Abzug der Leistungen der Vorsorgekasse.
-Art. 19bis4 Teuerung
+Art. 19bis4,6 Teuerung
 1
-Die Lohnbestandteile mit Ausnahme der Familienzulagen und der Entschädigungen werden einmal pro Jahr am 1. Januar aufgrund des Landesindexes
-der Konsumentenpreise des vorherigen Monats Dezember der Teuerung angepasst.
+Die Lohnbestandteile mit Ausnahme der Sozialzulagen und der Entschädigungen werden einmal pro Jahr am 1. Januar aufgrund des Landesindexes der
+Konsumentenpreise des vorherigen Monats Dezember der Teuerung angepasst.
 2
 Sofern es die Finanzlage des Staates erfordert, kann der Staatsrat beschliessen, die Teuerungszulage ausnahmsweise ganz oder teilweise nicht auszubezahlen.
 3
@@ -292,25 +291,16 @@ werden.
 -7-
 
 3. Kapitel: Sozialzulagen
-Art. 204
-Aufgehoben
-Art. 214
-Familienzulage
+Art. 204,6 Familienzulagen
+Die Familienzulagen werden durch die Spezialgesetzgebung des Bundes und
+des Kantons geregelt.
+Art. 214,6 Sozialzulage für erwerbsunfähige Kinder
 1
-Der Beamte mit Familienlasten erhält gemäss Anhang 2:
-a) eine Kinderzulage bis zum achtzehnten Altersjahr, die für das dritte Kind
-und die folgenden Kinder erhöht wird;
-b) eine monatliche Zulage für die berufliche Ausbildung für Kinder zwischen
-dem 16. und dem vollendeten 25. Altersjahr, die sich im Studium oder in
-einer Berufslehre befinden;
-c) eine Geburts- oder Aufnahmezulage.
+Der Beamte erhält eine Sozialzulage für Kinder ab dem erfüllten 20. Altersjahr, die Anrecht auf den Abzug für unterstützungsbedürftige Personen im
+Sinne von Artikel 213 Absatz 1 Buchstabe b des Bundesgesetzes vom
+14. Dezember 1990 über die direkte Bundessteuer geben.
 2
-Die Kinderzulage wird für kranke oder invalide Kinder ohne Rücksicht auf
-deren Alter für die Dauer der Invalidität ausgerichtet, sofern der Invaliditätsgrad 50% erreicht.
-3
-Im übrigen sind die Bestimmungen der kantonalen Gesetzgebung über die
-Familienzulagen an die Arbeitnehmer anwendbar, insbesondere betreffend die
-Anpassung an die Teuerung.
+Der Betrag dieser Zulage entspricht jener der Kinderzulage gemäss der kantonalen Gesetzgebung über die Familienzulagen.
 Art. 22 bis 244
 Aufgehoben.
 
@@ -335,51 +325,64 @@ Art. 27
 Arbeitszeit
 Die wöchentliche Arbeitszeit beträgt 43¾ Stunden. Der Staatsrat ist befugt,
 diese Arbeitszeit bis auf 42 Stunden pro Woche herabzusetzen, insoweit es die
-allgemeine Wirtschaftslage und die kantonalen Finanzen erlauben, sowie un-
-
-172.4
--8ter Vorbehalt der Bewilligung der entsprechenden Kredite durch den Grossen
+allgemeine Wirtschaftslage und die kantonalen Finanzen erlauben, sowie unter Vorbehalt der Bewilligung der entsprechenden Kredite durch den Grossen
 Rat, für die hieraus resultierenden Personaleinheiten.
 Art. 27bis4 Herabsetzung des Beschäftigungsgrades
 1
 Der Staatsrat kann auf dem Verordnungswege für den Beamten auf sein Gesuch hin die Möglichkeit vorsehen, seinen Beschäftigungsgrad in den letzten
 fünf Jahren vor Erreichung der statutarischen Alterslimite um höchstens 20%
-herabzusetzen.
+
+172.4
+-8herabzusetzen.
 2
+
 Diese Herabsetzung hat eine entsprechende Verminderung der Besoldung
 zur Folge.
 3
+
 Der Staat übernimmt für den Teil des herabgesetzten Beschäftigungsgrades
 mindestens die Bezahlung der Arbeitgeberbeiträge an die berufliche Vorsorge,
 um das versicherte Gehalt auf dem früheren Stand beizubehalten.
 
 6. Kapitel: Ferien
 Art. 28
+
 Ferienanspruch
+
 Der Beamte hat alljährlich wie folgt Anspruch auf bezahlte Ferien.
 a) vier Wochen: bis zum 44. Altersjahr.
 b) fünf Wochen: ab dem 45. Altersjahr.
 Art. 294
+
 Arbeitsfreie Tage
+
 1
+
 Neben den kantonalen Feiertagen gelten als arbeitsfreie Tage:
 Karfreitag, Ostermontag, 1. Mai (½ Tag), Pfingstmontag, 1. August, 24. Dezember (½ Tag), 26. Dezember oder der nächstfolgende Arbeitstag nach
 Weihnachten sowie der 31. Dezember (½ Tag).
 2
+
 Der Staatsrat erlässt Vorschriften über Sonderurlaube.
+
 3
+
 Der Staatsrat kann den Beamten bis zu vier zusätzliche arbeitsfreie Tage
 gewähren. Diese Massnahme kann mit Auswirkungen in der Besoldung verbunden werden.
 
 7. Kapitel: Übergangs- und Schlussbestimmungen
 Art. 304
+
 Aufhebung bisherigen Rechts
+
 1
+
 Mit dem Inkrafttreten dieses Gesetzes werden alle diesem widersprechenden
 kantonalen Bestimmungen aufgehoben, insbesondere jene des Reglementes
 vom 19. April 1968 betreffend das Dienstverhältnis der Beamten, Angestellten und Arbeiter des Staates Wallis, mit all seinen Änderungen und Ausführungsbestimmungen, sowie das Reglement vom 19. Mai 1976 betreffend die
 Besoldung der Beamten.
 2
+
 Das Gesetz vom 11. Mai 1983 betreffend das Dienstverhältnis der Beamten
 und Angestellten des Staates Wallis wird wie folgt abgeändert:
 Art. 9
@@ -423,6 +426,9 @@ Angestellten des Staates Wallis vom 12. Nove mber 1982
 27bis, 30bis; a.: Art. 4, 9bis, 20, 22 bis 24
 5
 Änderung vom 12. Oktober 2006: a.: Art. 17
+6
+Änderung vom 11. September 2008: a.: Beilage 2;
+n.W.: Art. 2, 19bis, 20, 21
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -438,14 +444,23 @@ GS/VS 1988, 103
 1.1.1989
 
 GS/VS 1990, 58
+GS/VS 1993, 38
 
 1.9.1990
+1.1.1994
 
-GS/VS 1993, 38 1.1.1994
-GS/VS 1995, 36 1.1.19961.1.1999
-Abl. Nr. 43/2006
+GS/VS 1995, 36
+GS/VS 2007, 54
 
-Beilage 1
+1.1.19961.1.1999
+1.1.2007
+
+Abl. Nr. 39/2008
+
+1.1.2009
+
+172.4
+- 10 Beilage 1
 Besoldungstabelle der kantonalen Verwaltung
 Jahresbesoldung Index 118,4 Punkte (Stand am 1.1.1990)
 Klassen Minimum Maximum
@@ -455,110 +470,88 @@ Klassen Minimum Maximum
 92 528.– 129 539.–
 1c
 90 715.– 127 001.–
-
-1.1.2007
-
-172.4
-- 10 1d
+1d
+88 936.– 124 510.–
 1
+87 192.– 122 069.–
 2
+84 324.– 118 054.–
 3
+81 551.– 114 171.–
 4
+78 871.– 110 419.–
 5
+76 277.– 106 788.–
 6
+73 769.– 103 277.–
 7
-8
-9
-10
-10,5
-11
-12
-12,5
-13
-13,5
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-
-88 936.–
-87 192.–
-84 324.–
-81 551.–
-78 871.–
-76 277.–
-73 769.–
 71 343.–
-68 998.–
-66 729.–
-63 611.–
-62 125.–
-60 640.–
-57 808.–
-56 457.–
-55 107.–
-53 820.–
-52 533.–
-50 079.–
-47 739.–
-45 510.–
-43 384.–
-41 357.–
-39 425.–
-37 584.–
-35 828.–
-34 154.–
-32 559.–
-31 039.–
-29 5089.–
-
-124 510.–
-122 069.–
-118 054.–
-114 171.–
-110 419.–
-106 788.–
-103 277.–
 99 880.–
+8
+68 998.–
 96 597.–
+9
+66 729.–
 93 421.–
+10
+63 611.–
 89 055.–
+10,5
+62 125.–
 86 975.–
+11
+60 640.–
 84 896.–
+12
+57 808.–
 80 931.–
+12,5
+56 457.–
 79 040.–
+13
+55 107.–
 77 150.–
+13,5
+53 820.–
 75 348.–
+14
+52 533.–
 73 546.–
+15
+50 079.–
 70 111.–
+16
+47 739.–
 66 835.–
+17
+45 510.–
 63 714.–
+18
+43 384.–
 60 738.–
+19
+41 357.–
 57 900.–
+20
+39 425.–
 55 195.–
+21
+37 584.–
 52 618.–
+22
+35 828.–
 50 159.–
+23
+34 154.–
 47 816.–
+24
+32 559.–
 45 583.–
+25
+31 039.–
 43 455.–
-41 425.–
-
-Beilage 2
+26
+29 5089.– 41 425.–
+Beilage 26
 Familienzulagen
-Index: 135,7 Punkte (Stand am 1.1.1993)
-Art. 21
-Monatliche Kinderzulage*
-– erstes und zweites Kind Fr. 200.– pro Kind
-– ab dem dritten Kind Fr. 80.– zusätzlich.
-Zusätzliche monatliche Zulage für die berufliche Ausbildung Fr. 80.–
-Geburtszulage* Fr. 1300.–.
-*Vorbehalten bleiben die periodischen Anpassungen gemäss der einschlägigen kantonalen Gesetzgebung.
+Aufgehoben
