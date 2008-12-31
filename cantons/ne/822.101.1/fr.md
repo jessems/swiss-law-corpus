@@ -3,67 +3,50 @@ jurisdiction: "NE"
 number: "822.101.1"
 title: "Arrêté fixant les montants des allocations familiales"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/59320/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/59321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11225"
 format: "pdf"
 ---
 
 822.101.1
-24
-octobre
-2007
+19
+novembre
+2008
 
 Arrêté
 fixant les montants des allocations familiales
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les allocations familiales (LAF), du 24 mars 19971);
-vu le règlement d’exécution de la loi sur les allocations familiales et de
-maternité, du 10 décembre 19972);
+vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
+vu la loi d’introduction de la loi fédérale sur les allocations familiales
+(LILAFam), du 3 septembre 20082);
+vu le règlement d’exécution de la loi d’introduction de la loi fédérale sur les
+allocations familiales (RELILAFam), du 15 décembre 20083);
 sur la proposition du conseiller d'Etat, chef du Département de l’économie,
 arrête:
 
 Allocation de
-naissance
+naissance et
+d’adoption
 
-Article premier L’allocation unique de naissance s’élève à 1200 francs.
+Article premier L’allocation unique de naissance et d’adoption s’élève à
+1200 francs.
 
 Allocation pour
 enfant
 
-Art. 2 Le montant minimum de l’allocation pour enfants (AE) par mois de
-travail payé et par enfant est fixé comme il suit:
-– pour le premier enfant
+Art. 2 Le montant minimum de l’allocation pour enfants par mois de travail
+payé et par enfant est fixé comme il suit:
+–
 
-AE
-
-=
-
-Fr. 180.–
-
-– pour le deuxième enfant
-
-AE + Fr. 20.–
-
-=
+pour le premier et le deuxième enfant .......................................
 
 Fr. 200.–
 
-– pour le troisième enfant
+–
 
-AE + Fr. 20.–
-
-=
-
-Fr. 200.–
-
-– pour le quatrième enfant
-et les suivants
-
-AE + Fr. 70.–
-
-=
+pour le troisième enfant et les suivants .....................................
 
 Fr. 250.–
 
@@ -77,8 +60,8 @@ augmentée d’un supplément de formation de 80 francs.
 
 Abrogation
 
-Art. 4 L’arrêté fixant les montants des allocations familiales, du 18 octobre
-20063), est abrogé.
+Art. 4 L’arrêté fixant les montants des allocations familiales, du 24 octobre
+20074), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -87,19 +70,21 @@ Art. 5
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2008.
+Le présent arrêté entre en vigueur le 1er janvier 2009.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2007 No 81
+FO 2008 No 53
 1)
-RSN 822.10
+RS 836.2
 2)
-RSN 822.101
+RSN 822.10
 3)
-FO 2006 N° 80
+RSN 822.101
+4)
+FO 2007 No 81
 
 1
