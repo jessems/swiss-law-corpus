@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.1"
 title: "Gesetz über den Tourismus"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21737/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4961"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ d) d’assumer en matière de réseaux de randonnée officiels les tâches,
 responsabilités et charges qui leur sont attribuées par la présente loi.
 Art. 5
 d) Organismes touristiques officiels
-Les organismes touristiques officiels actifs au niveau du canton, des
+1 Les organismes touristiques officiels actifs au niveau du canton, des
 régions touristiques et des communes ont pour tâches le marketing,
 l’information et l’accueil touristique ; celles-ci peuvent s’exercer dans le
 cadre de collaborations internes ou externes au canton.
@@ -104,8 +104,6 @@ cadre de collaborations internes ou externes au canton.
 économiquement organisés autour d’un ou de plusieurs pôles touristiques
 cantonaux, au sens du plan directeur cantonal. Le règlement d’exécution
 fixe les modalités d’approbation de leur périmètre.
-1
-
 CHAPITRE 2
 Organismes touristiques officiels
 1. En général
@@ -123,9 +121,10 @@ des tâches liées au tourisme ou propres à favoriser leur mission.
 2. Union fribourgeoise du tourisme
 Art. 7
 Statut
-1 L’UFT est une association de droit privé d’utilité publique, dont les
+L’UFT est une association de droit privé d’utilité publique, dont les
 statuts sont soumis à l’approbation du Conseil d’Etat.
 2 L’Etat est représenté d’office au sein des instances dirigeantes de l’UFT.
+1
 
 3
 
@@ -174,9 +173,9 @@ b) le produit de la taxe cantonale de séjour ;
 c) les cotisations, dons et autres ressources propres.
 4
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 3. Organisations touristiques régionales
 Art. 10
@@ -187,8 +186,11 @@ développement reconnues de leur rayon d’activité.
 2 Il peut s’agir d’associations ayant pour tâche la promotion générale de la
 région.
 Art. 11
+
 Reconnaissance
+
 1 Pour obtenir leur reconnaissance officielle par l’UFT, les organisations
+
 touristiques régionales doivent :
 a) réunir dans leur sphère de compétence les valeurs touristiques
 essentielles de la région ;
@@ -247,12 +249,14 @@ développement du pôle cantonal concerné.
 4. Sociétés de développement
 Art. 16
 Statut
-1 Les sociétés de développement sont des associations de droit privé
+Les sociétés de développement sont des associations de droit privé
 d’utilité publique.
 2 Une société de développement exerce ses activités en principe sur le plan
 communal. Elle peut toutefois les étendre à plusieurs communes en
 principe contiguës ; les autorités communales intéressées sont dans ce cas
 consultées au préalable.
+1
+
 Art. 17
 
 Reconnaissance
@@ -264,9 +268,9 @@ directeur cantonal, ou, à défaut, se référer à des réalités et activités
 touristiques minimales ;
 6
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 b) adhérer à l’organisme touristique régional et appuyer son action
 touristique ;
@@ -278,8 +282,11 @@ communes concernées.
 2 Le règlement d’exécution fixe les minima requis, les dispositions
 statutaires obligatoires ainsi que les formalités administratives.
 Art. 18
+
 b) Validité et effets
+
 1 Sous réserve de l’article 22, la reconnaissance officielle d’une société de
+
 développement a une validité de cinq ans. A l’échéance, son
 renouvellement est soumis à examen, sur la base des conditions générales
 d’octroi.
@@ -301,16 +308,19 @@ d) l’organisation de l’animation d’intérêt touristique ;
 e) la participation à la promotion et à l’information touristiques assurées
 au niveau de la région.
 Art. 20
+
 Information touristique
+
 1 Les tâches d’information touristique relative à l’offre de la région sont
+
 assumées de manière centralisée par la société de développement du pôle
 touristique cantonal concerné.
 
 7
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 2 En accord avec l’UFT et d’entente entre les organismes régionaux et
 
@@ -343,18 +353,23 @@ Le Fonds de marketing est alimenté notamment :
 a) par une contribution annuelle de l’Etat, fixée par voie budgétaire ;
 b) par les dons et les legs.
 Art. 25
+
 Gestion
+
 1 Le Fonds de marketing est géré par l’UFT, qui en assume le secrétariat et
+
 en tient la comptabilité.
 2 Le taux de contribution aux projets selon l’article 23 est au maximum de
+
 50 % des dépenses.
 3 Le règlement d’exécution fixe les dépenses prises en considération, les
+
 conditions d’affectation ainsi que les dispositions de fonctionnement.
 8
 
-951.1
-
 Tourisme – L
+
+951.1
 
 CHAPITRE 4
 Taxes de séjour
@@ -373,11 +388,8 @@ Taxe locale
 Une taxe locale de séjour peut être perçue dans le rayon d’activité de
 chaque société de développement reconnue.
 Art. 29
-
 Affectation
-
 1 Le produit des taxes de séjour cantonale, régionale et locale est utilisé
-
 dans l’intérêt des hôtes.
 2 Il contribue notamment à financer les prestations d’accueil, d’information
 et d’animation ainsi que les équipements touristiques d’intérêt général.
@@ -431,33 +443,42 @@ Mode de perception
 La taxe de séjour est perçue par nuitée, par mois ou par forfait.
 Art. 34
 Tarif des taxes
-1 Le Conseil d’Etat établit le tarif des taxes locales de séjour après
+Le Conseil d’Etat établit le tarif des taxes locales de séjour après
 consultation des sociétés de développement, sur la base de leur
 classification et en fonction des catégories d’hébergement.
 2 Les sociétés de développement font l’objet d’une classification établie
 par le Conseil d’Etat sur le préavis de l’UFT, tenant compte des prestations
 et des services mis à la disposition des hôtes de la région.
+1
 
 10
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 3 Les taxes cantonale et régionale de séjour sont fixées par le règlement
 
 d’exécution.
 Art. 35
+
 Limites de la taxe à la nuitée
+
 1 La taxe cantonale de séjour est au maximum de 1 fr. 50 par nuitée et par
+
 personne.
 2 La taxe régionale de séjour est au maximum de 0 fr. 50 par nuitée et par
+
 personne.
 3 La taxe locale de séjour est au maximum de 2 francs par nuitée et par
+
 personne.
 Art. 36
+
 Taxe mensuelle
+
 1 La taxe de séjour est perçue par mois ou fraction de mois excédant dix
+
 jours pour les personnes en séjour en institut, pensionnat, université,
 appartement et chambre pour étudiants ou tout autre établissement
 similaire, pour autant que la durée du séjour soit supérieure à trente jours.
@@ -471,7 +492,8 @@ Taxe forfaitaire
 a) Cas
 1 Sont soumises au paiement par forfait de la taxe de séjour les catégories
 de personnes suivantes :
-a) les propriétaires de résidences secondaires immobilières ou mobilières ;
+a) les propriétaires de résidences secondaires immobilières ou
+mobilières ;
 b) les locataires de résidences secondaires au bénéfice d’un contrat de
 location dont la durée est supérieure à soixante jours ;
 c) les locataires de places de camping pour une durée supérieure à
@@ -572,9 +594,9 @@ taxe.
 
 13
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 CHAPITRE 6
 Fonds d’équipement touristique
@@ -590,8 +612,11 @@ touristique ou qui complètent l’offre touristique cantonale de manière
 importante.
 3 L’article 55 al. 1 est réservé.
 Art. 48
+
 Ressources
+
 1 Le Fonds est alimenté par une contribution annuelle de l’Etat, fixée par
+
 voie budgétaire, de 500 000 francs au minimum, par une partie du produit
 des patentes conformément à la législation relative aux établissements
 publics et par les intérêts du capital.
@@ -601,23 +626,26 @@ général pour l’économie touristique cantonale.
 Art. 49
 Comité de gestion
 1 Le Fonds est géré par un comité de gestion (ci-après : le comité de
-gestion) de neuf à onze membres nommés par le Conseil d’Etat, présidé par
-le conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice en charge
-du tourisme.
+gestion) de neuf à onze membres nommés par le Conseil d’Etat, présidé
+par le conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice en
+charge du tourisme.
 2 Le Conseil d’Etat édicte les dispositions concernant l’organisation et le
 fonctionnement du comité de gestion.
 3 Le comité de gestion peut soumettre ses décisions d’aide à des conditions
 d’octroi spécifiques à chaque dossier ou type d’équipement.
 Art. 50
+
 Conditions générales de l’aide
+
 1 L’aide du Fonds est possible à condition que :
+
 a) le projet ne ressortisse pas aux tâches ordinaires des collectivités
 publiques ;
 14
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 b) le projet tienne compte du contexte de l’économie régionale ;
 c) la ou les collectivités régionales et communes intéressées accordent, en
@@ -630,8 +658,11 @@ la procédure de demande.
 4 Il n’y a pas un droit à obtenir l’aide du Fonds.
 2. Aide ordinaire
 Art. 51
+
 Principe et modalités
+
 1 Une aide en mode ordinaire peut être accordée en faveur de nouveaux
+
 équipements touristiques ou lorsque des travaux de rénovation affectent
 directement l’offre d’équipements existants.
 2 L’aide en mode ordinaire consiste en la prise en charge d’une partie de
@@ -639,8 +670,11 @@ l’intérêt dû sur le montant de référence selon l'article 52.
 3 L’intérêt pouvant être pris en charge est de 3 % au maximum, et la durée
 de l’aide ne peut excéder huit ans.
 Art. 52
+
 Montant de référence
+
 1 Le montant de référence maximal correspond :
+
 a) à 80 % des fonds étrangers assujettis à intérêts, dans le cas de projets
 privés ;
 b) à 100 % des fonds étrangers assujettis à intérêts, dans le cas
@@ -653,9 +687,9 @@ financement.
 
 15
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 Art. 53
 Mise en chantier
@@ -669,20 +703,25 @@ l’accord du comité de gestion.
 3. Aide extraordinaire
 Art. 54
 Equipements concernés
-1 Lorsqu’un équipement d’intérêt général et d’importance cantonale ne
+Lorsqu’un équipement d’intérêt général et d’importance cantonale ne
 peut être maintenu financièrement et que sa disparition est de nature à
 mettre en péril l’économie touristique de la région concernée, le comité de
 gestion peut accorder au propriétaire de cet équipement une aide
 extraordinaire.
 2 Les équipements d’enneigement technique sont exclus du champ
 d’application de l’aide extraordinaire.
+1
+
 Art. 55
+
 Conditions de base
+
 1 L’aide extraordinaire est exclusivement possible en faveur d’équipements
+
 implantés dans le périmètre d’un pôle touristique cantonal et inscrits au
 plan directeur cantonal. L’article 47 al. 2 est réservé. Exceptionnellement,
-cette aide peut être octroyée à des équipements à renouveler ou à remplacer
-qui se situent en dehors des pôles touristiques cantonaux.
+cette aide peut être octroyée à des équipements à renouveler ou à
+remplacer qui se situent en dehors des pôles touristiques cantonaux.
 2 La participation financière de la ou des collectivités régionales et
 communes intéressées est requise.
 3 Un équipement déterminé ne peut bénéficier d’une aide extraordinaire
@@ -690,10 +729,11 @@ qu’une seule fois par période de quinze ans.
 4 Le règlement d’exécution fixe les autres conditions préalables.
 Art. 56
 Modalités d’octroi
-1 Le comité de gestion peut accorder aux propriétaires d’équipements
+Le comité de gestion peut accorder aux propriétaires d’équipements
 répondant aux exigences des articles 54 et 55 un prêt sans intérêts,
 conditionnellement remboursable.
 2 Le règlement d’exécution fixe les détails.
+1
 
 16
 
@@ -740,18 +780,20 @@ communales sont adaptées en conséquence.
 
 17
 
-Tourisme – L
-
 951.1
 
-4
+Tourisme – L
 
-Lorsqu’après sommation une commune ne remplit pas les obligations
+4 Lorsqu’après sommation une commune ne remplit pas les obligations
+
 auxquelles elle est astreinte en matière de réseaux de randonnée officiels,
 l’Etat y pourvoit aux frais de celle-ci.
 Art. 60
+
 b) Communes
+
 1 Les communes ont notamment pour tâches :
+
 a) l’entretien des sols, ouvrages et infrastructures des secteurs des réseaux
 de randonnée officiels de leur territoire, à l’exception des réseaux
 touristiques de montagne balisés comme tels ;
@@ -787,24 +829,31 @@ spécialisées reconnues.
 
 18
 
-Tourisme – L
-
 951.1
+
+Tourisme – L
 
 3 Le règlement d’exécution désigne les organisations privées spécialisées
 
 reconnues et fixe les conditions relatives à l’octroi et au contenu des
 mandats.
 Art. 64
+
 b) Sociétés de développement
+
 1 Les sociétés de développement assurent la mise en valeur touristique des
+
 réseaux de randonnée officiels de leur rayon d’activité.
 2 Elles financent à 50 % le matériel de balisage des réseaux de leur rayon
+
 d’activité.
 2. Réseaux et règles de balisage
 Art. 65
+
 Réseaux
+
 1 Les réseaux de randonnée officiels groupent l’ensemble des itinéraires
+
 approuvés et balisés, favorisant la pratique des types courants de
 randonnée. La législation sur les forêts est réservée.
 2 Sont prioritairement concernés par les présentes dispositions les réseaux
@@ -813,21 +862,27 @@ de randonnée pédestre et cyclotouristique.
 l’approbation d’autres réseaux destinés à d’autres types de randonnée peut
 être décidée.
 Art. 66
+
 Classification
+
 1 Les réseaux de randonnée officiels se subdivisent en réseaux principaux
+
 et réseaux secondaires.
-2 Les réseaux principaux incluent notamment les itinéraires nationaux,
+Les réseaux principaux incluent notamment les itinéraires nationaux,
 cantonaux et interrégionaux ; ils desservent les pôles touristiques
 cantonaux et régionaux, les sites paysagers, touristiques et culturels
 majeurs ainsi que les installations touristiques importantes.
 3 Les réseaux secondaires comprennent les autres liaisons d’importance
 régionale et locale.
+2
+
 Art. 67
 Planification
-1 La planification des réseaux de randonnée se fait conformément à la
+La planification des réseaux de randonnée se fait conformément à la
 législation sur l’aménagement du territoire, en particulier les articles 16
 al. 2 let. d et f, 44 et 87 LATEC.
 2 Les parcours de cyclotourisme sont régis par la législation sur les routes.
+1
 
 19
 
@@ -861,16 +916,20 @@ atteintes particulières aux sols et infrastructures d’un réseau, les usagers
 usagères concernés peuvent être financièrement mis à contribution.
 Art. 71
 Nouveau réseau ou secteur
-1 Quiconque entend créer un nouveau réseau ou secteur de réseau de
+Quiconque entend créer un nouveau réseau ou secteur de réseau de
 randonnée assume l’entier des charges financières relatives à son projet,
 coûts de conception, d’aménagement et de balisage initial compris.
 2 L’instance d’approbation peut exiger la fourniture de garanties.
+1
+
 CHAPITRE 8
 Disposition pénale et voies de droit
 Art. 72
 Infractions pénales
-1 Quiconque fournit des indications fausses ou incomplètes, fait
+Quiconque fournit des indications fausses ou incomplètes, fait
 obstruction de manière intentionnelle aux procédures en vigueur ou refuse
+
+1
 
 20
 
@@ -885,11 +944,12 @@ de procédure pénale.
 3 Le paiement de l’amende ne dispense pas des taxes éludées.
 Art. 73
 Recours
-1 Les décisions prises en application de la présente loi sont sujettes à
+Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
-2 Toutefois, seul l’arbitraire peut être invoqué comme motif de recours à
-l’encontre des décisions du comité de gestion.
+2…
+1
+
 CHAPITRE 9
 Dispositions transitoires et finales
 Art. 74
@@ -917,17 +977,18 @@ disposent d’un délai de trente jours dès l’entrée en vigueur de la prése
 loi pour notifier à l’UFT leur décision de demeurer actives ou de renoncer
 à leurs attributions en faveur de la société de développement du pôle
 cantonal concerné.
-21
 
-Tourisme – L
+21
 
 951.1
 
+Tourisme – L
 2
 
 Les nouveaux organismes touristiques régionaux concernés disposent
 ensuite d’un délai de six mois pour adapter leurs statuts et requérir leur
 reconnaissance officielle selon le nouveau droit.
+
 Art. 77
 b) Sociétés de développement (art. 17 et 18)
 Les sociétés de développement reconnues selon l’ancien droit disposent
@@ -938,8 +999,11 @@ Fonds de marketing (art. 25 al. 2)
 Le taux de contribution est relevé à 60 % pour la première année d’activité
 du Fonds et à 55 % pour la deuxième année.
 Art. 79
+
 Taxes régionales et locales de séjour (art. 27 et 28)
+
 1 A compter de la date d’entrée en vigueur de la présente loi, les taxes
+
 locales de séjour perçues précédemment sont diminuées du montant de la
 nouvelle taxe régionale.
 2 Les sociétés de développement peuvent toutefois demander un
@@ -950,10 +1014,14 @@ Fonds d’équipement touristique (art. 47ss)
 Les aides ordinaires accordées avant l’entrée en vigueur de la présente loi
 demeurent régies par l’ancien droit.
 Art. 81
+
 Réseaux de randonnée officiels existants (art. 65)
+
 1 Les réseaux existants sont approuvés en l’état, jusqu’à établissement des
+
 nouveaux inventaires périodiques et des classifications subséquentes.
 2 Servent de bases à ces approbations initiales les documents établis et
+
 tenus à jour par le service chargé de l’aménagement du territoire 1) et par
 l’UFT.
 1) Actuellement : Service des constructions et de l’aménagement.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.1"
 title: "Gesetz über den Tourismus"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21737/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4961"
 format: "pdf"
 ---
@@ -101,7 +101,7 @@ Verantwortlichkeiten und Arbeiten zu übernehmen, die ihnen durch
 dieses Gesetz übertragen werden.
 Art. 5
 d) Offizielle Tourismusträger
-1 Die offiziellen Tourismusträger, die auf der Ebene des Kantons, der
+Die offiziellen Tourismusträger, die auf der Ebene des Kantons, der
 Tourismusregionen und der Gemeinden tätig sind, sind für das Marketing,
 die Information und den Empfang der Gäste zuständig; für diese
 Aktivitäten können sie innerhalb und ausserhalb des Kantons miteinander
@@ -111,11 +111,14 @@ wirtschaftlich zum Einzugsgebiet eines oder mehrerer kantonaler
 touristischer Entwicklungsschwerpunkte im Sinne des kantonalen
 Richtplans gehören. Das Ausführungsreglement nennt die Bedingungen für
 die Festlegung ihrer Grenzen.
+1
+
 2. KAPITEL
 Offizielle Tourismusträger
 1. Im Allgemeinen
 Art. 6
 1 Die offiziellen Tourismusträger sind:
+
 a) der Freiburger Tourismusverband (FTV);
 b) die regionalen Tourismusorganisationen;
 c) die lokalen Tourismusorganisationen.
@@ -201,7 +204,7 @@ Tourismusorganisationen ihres Einflussgebiets zusammengeschlossen sind.
 Standortwerbung der Region beauftragt sind.
 Art. 11
 Anerkennung
-1 Damit die regionalen Tourismusorganisationen vom FTV offiziell
+Damit die regionalen Tourismusorganisationen vom FTV offiziell
 anerkannt werden können, müssen sie:
 a) in ihrem Zuständigkeitsbereich die wichtigsten touristischen Werte der
 Region vertreten;
@@ -221,6 +224,7 @@ ihres Auftrags verfügen.
 obligatorischen statutarischen Bestimmungen für die regionalen
 Tourismusorganisationen sowie die Mindestanforderungen an ihren
 Aufbau fest.
+1
 
 5
 
@@ -242,13 +246,15 @@ Gastfreundlichkeit gründet und sowohl die Wünsche der Gäste als auch
 die Bedürfnisse der Bevölkerung berücksichtigt.
 Art. 13
 Marketing
-1 Als Marketing gelten alle Aktionen im Bereich von Werbung,
+Als Marketing gelten alle Aktionen im Bereich von Werbung,
 Kommunikation, Vermarktung, Verkaufsförderung und Werbevertretung
 sowie alle ähnlichen Aktivitäten, die es gestatten, den Bekanntheitsgrad
 des regionalen Tourismusangebots zu verbessern und die touristische
 Nachfrage von ausserhalb der Region zu wecken und anzuregen.
 2 Nicht als Marketing gelten Empfangstätigkeiten, die in den alleinigen
 Zuständigkeitsbereich der lokalen Tourismusorganisationen fallen.
+1
+
 Art. 14
 Entzug der Anerkennung
 Der FTV entzieht die offizielle Anerkennung, wenn eine regionale
@@ -256,8 +262,11 @@ Tourismusorganisation die Anforderungen nach den Artikeln 11 ff. nicht
 mehr erfüllt oder keine ihrem Auftrag entsprechende Tätigkeit nachweisen
 kann.
 Art. 15
+
 Stellvertretung
+
 1 Fehlt eine anerkannte regionale Tourismusorganisation, so werden die im
+
 Gesetz
 definierten
 Aufgaben
@@ -280,12 +289,17 @@ Tourismus – G
 4. Lokale Tourismusorganisationen
 Art. 16
 Stellung
-1 Die lokalen Tourismusorganisationen sind gemeinnützige privatrechtliche
-Vereinigungen.
+1
+Die
+lokalen
+Tourismusorganisationen
+sind
+gemeinnützige
+privatrechtliche Vereinigungen.
 2 Grundsätzlich ist eine lokale Tourismusorganisation auf Gemeindeebene
 tätig. Sie kann jedoch ihre Tätigkeit auf mehrere, in der Regel benachbarte
-Gemeinden ausdehnen; die betreffenden Gemeindebehörden sind in diesem
-Fall vorher anzuhören.
+Gemeinden ausdehnen; die betreffenden Gemeindebehörden sind in
+diesem Fall vorher anzuhören.
 Art. 17
 
 Anerkennung
@@ -307,7 +321,7 @@ obligatorischen statutarischen Bestimmungen und die administrativen
 Einzelheiten fest.
 Art. 18
 b) Gültigkeit und Wirkung
-1 Unter Vorbehalt von Artikel 22 ist die offizielle Anerkennung einer
+Unter Vorbehalt von Artikel 22 ist die offizielle Anerkennung einer
 lokalen Tourismusorganisation während fünf Jahren gültig. Nach Ablauf
 dieser Frist wird ihre Erneuerung gestützt auf die allgemeinen
 Bedingungen für die Anerkennung geprüft.
@@ -316,6 +330,7 @@ als Tourismusträger im Sinne des Artikels 6, die befähigt sind, ihre
 Empfangstätigkeit über die lokale Aufenthaltstaxe zu finanzieren.
 3 Wird eine offizielle Anerkennung nicht erneuert, so verliert sie ihre
 Gültigkeit spätestens am 31. Dezember des laufenden Jahres.
+1
 
 7
 
@@ -337,8 +352,11 @@ durchzuführen;
 e) sich an touristischen Werbe- und Informationskampagnen auf
 regionaler Ebene zu beteiligen.
 Art. 20
+
 Tourismusinformation
+
 1 Für die Information der Gäste über das regionale Angebot ist die lokale
+
 Tourismusorganisation des betroffenen kantonalen touristischen
 Entwicklungsschwerpunkts zuständig.
 2 Mit der Zustimmung des FTV und im Einvernehmen mit den betroffenen
@@ -430,8 +448,8 @@ Art. 31
 Ausnahmen
 1 Die Aufenthaltstaxe müssen nicht bezahlen:
 a) Personen, die ihren Wohnsitz in der taxpflichtigen Gemeinde haben;
-b) Personen, die sich regelmässig beruflich in der Gemeinde aufhalten, für
-die Unterkunft, über die sie vertraglich hierzu verfügen;
+b) Personen, die sich regelmässig beruflich in der Gemeinde aufhalten,
+für die Unterkunft, über die sie vertraglich hierzu verfügen;
 c) die Angehörigen der Armee, des Zivilschutzes und der Feuerwehr,
 solange sie befohlenen Dienst leisten;
 d) Patientinnen und Patienten sowie Pensionärinnen und Pensionäre von
@@ -474,12 +492,14 @@ die den Gästen der Region angeboten werden.
 Ausführungsreglement festgelegt.
 Art. 35
 Höchstbeträge
-1 Die kantonale Aufenthaltstaxe beträgt höchstens 1.50 Franken pro
+Die kantonale Aufenthaltstaxe beträgt höchstens 1.50 Franken pro
 Übernachtung und Person.
 2 Die regionale Aufenthaltstaxe beträgt höchstens 0.50 Franken pro
 Übernachtung und Person.
 3 Die lokale Aufenthaltstaxe beträgt höchstens 2 Franken pro
 Übernachtung und Person.
+1
+
 Art. 36
 
 Monatliche Taxen
@@ -531,8 +551,8 @@ c) 60 Übernachtungen pro Jahr für bewohnbare Schiffe.
 Art. 39
 Erhebung
 1 Die kantonalen, regionalen und lokalen Aufenthaltstaxen werden von der
-Freiburger Zentralkasse für die Aufenthaltstaxe (die Zentralkasse), die vom
-FTV betrieben wird, oder von den lokalen Tourismusorganisationen
+Freiburger Zentralkasse für die Aufenthaltstaxe (die Zentralkasse), die
+vom FTV betrieben wird, oder von den lokalen Tourismusorganisationen
 erhoben.
 
 12
@@ -551,7 +571,7 @@ Informationen weiter und unterstützen sie, damit sie die Taxe
 ordnungsgemäss und vollständig erheben kann.
 Art. 40
 Inkasso
-1 Personen, die ein Hotel oder einen Parahotelleriebetrieb, einen
+Personen, die ein Hotel oder einen Parahotelleriebetrieb, einen
 Campingplatz oder einen anderen Beherbergungsbetrieb betreiben, sind für
 das Einkassieren der von den Gästen geschuldeten Aufenthaltstaxe
 verantwortlich.
@@ -566,9 +586,14 @@ sowie eine Verzugsgebühr gemäss Ausführungsreglement erhoben.
 Für jede Mahnung, Zahlungsaufforderung oder Stufe des
 Zwangsvollstreckungsverfahrens wird eine Gebühr von 20 bis 100 Franken
 erhoben.
+1
+
 Art. 41
+
 Einschätzung von Amtes wegen
+
 1 Wer Aufenthaltstaxen schuldet oder für das Einkassieren verantwortlich
+
 ist und falsche oder unvollständige Angaben macht oder die verlangten
 Angaben verweigert, wird nach einer erfolglosen Aufforderung von Amtes
 wegen eingeschätzt.
@@ -640,7 +665,6 @@ Objekte, die von grosser Bedeutung und von allgemeinem Interesse für die
 kantonale Tourismusbranche sind, zu finanzieren.
 Art. 49
 Verwaltungsausschuss
-1
 Der Fonds wird von einem Fondsverwaltungsausschuss (der
 Verwaltungsausschuss) von neun bis elf Mitgliedern verwaltet, die vom
 Staatsrat ernannt werden. Die Vorsteherin oder der Vorsteher der Direktion
@@ -649,6 +673,8 @@ hat den Vorsitz.
 Verwaltungsausschusses.
 3 Der Verwaltungsausschuss kann die Bewilligung von Beiträgen je nach
 Dossier oder Art der Anlage an spezielle Bedingungen knüpfen.
+1
+
 Art. 50
 
 Allgemeine Bedingungen für Beiträge
@@ -685,11 +711,8 @@ auf dem Referenzbetrag nach Artikel 52.
 3 Zinskosten können höchstens im Umfang von 3 % und für eine Dauer
 von längstens acht Jahren übernommen werden.
 Art. 52
-
 Referenzbetrag
-
 1 Der maximale Referenzbetrag entspricht:
-
 a) 80 % des verzinsbaren Fremdkapitals im Falle von privaten Projekten;
 b) 100 % des verzinsbaren Fremdkapitals im Falle von Anlagen, die
 gemeinnützig und von allgemeinem Interesse sind.
@@ -698,7 +721,7 @@ Aktivitäten einen deutlichen Einfluss auf die regionale Wirtschaft haben
 und sich die betroffenen Gemeinden an der Finanzierung beteiligen.
 Art. 53
 Beginn der Bauarbeiten
-1 Die Arbeiten für ein Projekt, für das ein Beitragsgesuch eingereicht
+Die Arbeiten für ein Projekt, für das ein Beitragsgesuch eingereicht
 wurde,
 können
 erst
@@ -713,12 +736,15 @@ Bewilligung zum Baubeginn erteilt hat, ist er nicht verpflichtet, die
 beantragte Hilfe zu gewähren.
 3 Für Projekte, bei denen ohne Bewilligung des Verwaltungsausschusses
 mit den Bauarbeiten begonnen wird, kann keine Hilfe gewährt werden.
+1
+
 3. Ausserordentliche Hilfe
 Art. 54
 Betroffene Anlagen
-1 Kann eine Anlage von allgemeinem Interesse und von kantonaler
+Kann eine Anlage von allgemeinem Interesse und von kantonaler
 Bedeutung finanziell nicht mehr überleben und wird dadurch die
 Tourismusbranche der betroffenen Region gefährdet, so kann der
+1
 
 16
 
@@ -731,8 +757,11 @@ eine ausserordentliche Hilfe gewähren.
 2 Für künstliche Beschneiungsanlagen kann keine ausserordentliche Hilfe
 gewährt werden.
 Art. 55
+
 Voraussetzungen
+
 1 Die ausserordentliche Hilfe kann nur für Anlagen gewährt werden, die im
+
 Umkreis eines kantonalen touristischen Entwicklungsschwerpunkts liegen
 und im kantonalen Richtplan aufgeführt sind. Der Artikel 47 Abs. 2 bleibt
 vorbehalten. Ausnahmsweise kann die ausserordentliche Hilfe für Anlagen
@@ -745,14 +774,20 @@ finanziell beteiligen.
 Genuss einer ausserordentlichen Hilfe gelangen.
 4 Das Ausführungsreglement legt die übrigen Voraussetzungen fest.
 Art. 56
+
 Art der Hilfe
+
 1 Der Verwaltungsausschuss kann den Eigentümerinnen und Eigentümern
+
 von Anlagen, die die Anforderungen der Artikel 54 und 55 erfüllen,
 bedingt rückzahlbare zinslose Darlehen gewähren.
 2 Das Ausführungsreglement legt die Einzelheiten fest.
 Art. 57
+
 Eigentum und Pacht
+
 1 Anlagen, für die eine ausserordentliche Hilfe gewährt wird, gehen in das
+
 Eigentum einer gemischtwirtschaftlichen Gesellschaft über und werden der
 Betreiberin oder dem Betreiber verpachtet.
 2 Der Fonds beteiligt sich am Kapital der gemischtwirtschaftlichen
@@ -852,8 +887,11 @@ ihm übertragen wurden.
 Fachorganisationen und legt die Regeln für die Gewährung und den Inhalt
 der Aufträge fest.
 Art. 64
+
 b) Lokale Tourismusorganisationen
+
 1 Die lokalen Tourismusorganisationen sorgen dafür dass, die offiziellen
+
 Freizeitwegnetze auf ihrem Tätigkeitsgebiet in das touristische Angebot
 eingebunden werden.
 
@@ -868,9 +906,10 @@ Tourismus – G
 Sie finanzieren zu 50 % das Material für die Markierung der
 Netzabschnitte auf ihrem Tätigkeitsgebiet.
 2. Wegnetze und Markierungsregeln
+
 Art. 65
 Wegnetze
-1 Die offiziellen Freizeitwegnetze umfassen alle genehmigten und
+Die offiziellen Freizeitwegnetze umfassen alle genehmigten und
 markierten Wege, die sich für alle üblichen der Erholung dienenden
 Fortbewegungsarten eignen. Die Gesetzgebung über den Wald bleibt
 vorbehalten.
@@ -879,10 +918,16 @@ Radwanderwegnetze.
 3 Je nach Entwicklung der touristischen und sozialen Bedürfnisse können
 weitere Wegnetze für andere Fortbewegungsarten ebenfalls als offizielle
 Freizeitwegnetze anerkannt werden.
+1
+
 Art. 66
+
 Einteilung
+
 1 Die offiziellen Wegnetze sind in Haupt- und Nebennetze eingeteilt.
-2 Die Hauptnetze umfassen namentlich die nationalen, kantonalen und
+2
+
+Die Hauptnetze umfassen namentlich die nationalen, kantonalen und
 überregionalen Wege. Sie erschliessen die kantonalen und regionalen
 touristischen Entwicklungsschwerpunkte, bedeutende Landschaften,
 wichtige touristische und kulturelle Sehenswürdigkeiten sowie wichtige
@@ -900,11 +945,12 @@ und f, 44 und 87 RPBG.
 geregelt.
 Art. 68
 Genehmigung der offiziellen Freizeitwegnetze
-1 Das Gesuch um Genehmigung eines Freizeitwegnetzes oder eines
+Das Gesuch um Genehmigung eines Freizeitwegnetzes oder eines
 Netzabschnitts ist an die Direktion zu richten.
 2
 Die Direktion holt die Stellungnahme der Gemeinden, der
 Tourismusträger und der betroffenen Organisationen und Dienststellen,
+1
 
 20
 
@@ -962,8 +1008,7 @@ Beschwerde
 1 Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit
 Beschwerde nach dem Gesetz über die Verwaltungsrechtspflege
 angefochten werden.
-2 Die Entscheide des Verwaltungsausschusses können jedoch nur auf
-Willkür überprüft werden.
+2…
 9. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 74
@@ -1000,6 +1045,7 @@ Entwicklungsschwerpunkts auf ihre Befugnisse verzichten möchten.
 2 Die betroffenen neuen regionalen Tourismusorganisationen verfügen
 danach über eine Frist von 6 Monaten, um ihre Statuten anzupassen und
 die offizielle Anerkennung nach neuem Recht zu beantragen.
+
 22
 
 Tourismus – G
@@ -1017,21 +1063,22 @@ Im ersten Tätigkeitsjahr des Fonds beträgt der Beitragssatz 60% der
 Projektkosten und im zweiten Jahr 55%.
 Art. 79
 Regionale und lokale Aufenthaltstaxen (Art. 27 und 28)
-Ab Inkrafttreten des Gesetzes werden die bisher erhobenen lokalen
+1 Ab Inkrafttreten des Gesetzes werden die bisher erhobenen lokalen
 Aufenthaltstaxen um den Betrag der neuen regionalen Aufenthaltstaxe
 gekürzt.
 2 Die lokalen Tourismusorganisationen können eine gleichzeitige
 Erhöhung ihrer lokalen Aufenthaltstaxe beantragen. Diese dürfen die Höhe
 der bisherigen Taxen nicht überschreiten.
-1
-
 Art. 80
 Tourismusförderungsfonds (Art. 47 ff.)
 Die vor Inkrafttreten dieses Gesetzes gewährten ordentlichen Hilfen
 bleiben dem bisherigen Recht unterstellt.
 Art. 81
+
 Bestehende offizielle Freizeitwegnetze (Art. 65)
+
 1 Die bestehenden Netze werden in ihrer aktuellen Ausdehnung bis zur
+
 nächsten periodischen Nachführung der Verzeichnisse und der daraus
 folgenden Einteilung genehmigt.
 2 Als Grundlage für diese erste Genehmigung dienen die von dem für die
