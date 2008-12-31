@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23354/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Lits longs séjours
 1.2 EMS La Providence, 1700 Fribourg
 1.3 Résidence des Chênes, 1700 Fribourg
 1.4 Home bourgeoisial des Bonnesfontaines, 1700 Fribourg
-1.5 Foyer Jean-Paul II, 1752 Villars-sur-Glâne
+1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
 
 110
 88
@@ -71,12 +71,15 @@ Liste des établissements médico-sociaux – O
 48
 55
 55
-23
+25
 
 Lits courts séjours
+1.5 Foyer La Rose d’Automne, 1752 Villars-sur-Glâne
+(anciennement Foyer Jean-Paul II)
 1.6 Résidence Les Martinets, 1752 Villars-sur-Glâne
 1.11 Villa Beausite, 1700 Fribourg
 
+3
 3
 5
 
@@ -112,27 +115,32 @@ Lits courts séjours
 2.2 Pflegeheim Sonnmatt, 3185 Schmitten
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 2.4 Alters- und Pflegeheim Region Aergera, 1735 Giffers
-2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
-2.7 Pflegeheim Auried, 3175 Flamatt
 
 3
 1
 1
-1
-3
 1
 2
 
 Liste des établissements médico-sociaux – O
 
+834.2.41
+
+2.6 Alters- und Pflegeheim St. Martin, 1712 Tafers
+2.7 Pflegeheim Auried, 3175 Flamatt
+
+3
+1
+
 Places en foyer de jour
 2.3 Pflegeheim Wolfacker, 3186 Düdingen
 (Tagesheim St. Wolfgang, 3186 Düdingen)
 2.8 La Famille au Jardin, 1717 St. Ursen
-3
 
 4
 10
+
+3
 
 GRUYÈRE
 
@@ -154,20 +162,18 @@ Lits courts séjours
 3.10 Foyer Saint-Joseph, 1625 Sâles
 4
 
-834.2.41
-
 33
 85
 48
 44
 46
-42
+47
 44
-34
-28
+38
+30
 31
 6
-15
+20
 
 3
 
@@ -177,26 +183,37 @@ Lits longs séjours
 4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Morat
 4.2 Pflegeheim Jeuss, 1793 Jeuss
 4.3 Home médicalisé Saint-François, 1784 Courtepin
-4.4 Home pour personnes âgées du Vully, 1786 Sugiez
-4.5 Alters- und Pflegeheim Kerzers, 3210 Kerzers
-4.6 Altersheim Ulmiz, 3214 Ulmiz
 
 65
 46
 44
-32
-32
-10
 3
 
 Liste des établissements médico-sociaux – O
 
+4.4
+4.5
+4.6
+4.7
+
 834.2.41
+
+Home pour personnes âgées du Vully, 1786 Sugiez
+Alters- und Pflegeheim Kerzers, 3210 Kerzers
+Altersheim Ulmiz, 3214 Ulmiz
+Résidence Beaulieu, 3280 Morat
+
+32
+34
+15
+10
 
 Lits courts séjours
 4.1 Medizinisches Pflegeheim des Seebezirks, 3280 Morat
+4.2 Pflegeheim Jeuss, 1793 Jeuss
 
 3
+1
 
 Places en foyer de jour
 4.2 Pflegeheim Jeuss, 1793 Jeuss
@@ -211,11 +228,9 @@ GLÂNE
 Lits longs séjours
 5.1 Home médicalisé du district de la Glâne, 1681 Billens
 5.2 Foyer de Notre-Dame Auxiliatrice, 1678 Siviriez
-5.3 Foyer Sainte-Marguerite, 1687 Vuisternens-devant-Romont
+5.3 Foyer Sainte-Marguerite,1687 Vuisternens-devantRomont
 
-89
-55
-37
+42
 
 Lits courts séjours
 5.3 Foyer Sainte-Marguerite, 1687 Vuisternens-devant-Romont
@@ -223,6 +238,9 @@ Lits courts séjours
 3
 
 6
+
+89
+55
 
 BROYE
 
@@ -243,20 +261,18 @@ Lits courts séjours
 
 4
 5
-
-Places en foyer de jour
-6.1 Résidence Les Mouettes, 1470 Estavayer-le-Lac
-(Foyer de jour Les Mouettes, 1470 Estavayer-le-Lac)
-
-8
-
 4
 
 Liste des établissements médico-sociaux – O
 
+Places en foyer de jour
+6.1 Résidence Les Mouettes, 1470 Estavayer-le-Lac
+(Foyer de jour Les Mouettes, 1470 Estavayer-le-Lac)
 7
 
 834.2.41
+
+8
 
 VEVEYSE
 
