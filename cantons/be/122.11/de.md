@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.11"
 title: "Gesetz über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/129587/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23060"
 format: "pdf"
 ---
@@ -151,8 +151,9 @@ vom 8. 9. 2005]
 
 Art. 15
 Beschwerde
-[Fassung vom 17. 9. 1992] Gegen Verfügungen der Gemeindeorgane kann nach den Bestimmungen des
-Gemeindegesetzes [BSG 170.11] Verwaltungsbeschwerde erhoben werden.
+Gegen Verfügungen der Gemeindeorgane kann nach den Bestimmungen des Gesetzes vom 23. Mai
+1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) Beschwerde erhoben werden. [Fassung vom
+29. 10. 2008]
 
 Art. 16
 Strafen
@@ -191,3 +192,5 @@ Polizeigesetz, BAG 97–135 (Art. 65), in Kraft am 1. 1. 1998
 BAG 06–39, in Kraft am 1. 1. 2007
 28.11.2006 G
 über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
