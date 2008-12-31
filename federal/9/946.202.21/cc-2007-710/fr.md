@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh)"
 short: "OCPCh"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le contrôle des produits chimiques utilisables
 946.202.21
 
 (Ordonnance sur le contrôle des produits chimiques, OCPCh)
-du 17 octobre 2007 (Etat le 1er janvier 2008)
+du 17 octobre 2007 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 11 et 22 de la loi du 13 décembre 1996 sur le contrôle des biens1,
@@ -130,10 +130,9 @@ Régime du permis concernant les produits chimiques du tableau 1
 ques du tableau 1 nécessitent un permis. Une quantité inférieure à 100 g/an, utilisée
 à des fins médicales, pharmaceutiques ou de recherche, ne tombe pas sous le coup
 de cette disposition.
-2 La
+2 La fabrication, le traitement ou la consommation de produits chimiques du ta-
 
-fabrication, le traitement ou la consommation de produits chimiques du
-tableau 1 en quantité supérieure à 10 kg/an ne peuvent avoir lieu que dans une seule
+bleau 1 en quantité supérieure à 10 kg/an ne peuvent avoir lieu que dans une seule
 unité de fabrication de petite dimension, agréée par la Confédération, sauf:
 a.
 
@@ -210,10 +209,9 @@ Art. 7
 Déclarations obligatoires concernant les produits chimiques
 du tableau 2
 
-1 La
+1 La fabrication, le traitement et la consommation de produits chimiques du ta-
 
-fabrication, le traitement et la consommation de produits chimiques du
-tableau 2 doivent faire l’objet d’une déclaration annuelle si, pendant l’une des trois
+bleau 2 doivent faire l’objet d’une déclaration annuelle si, pendant l’une des trois
 années civiles écoulées, les quantités suivantes ont été dépassées dans une usine, ou
 s’il est à prévoir qu’elles seront dépassées au cours de l’année suivante:
 a.
@@ -383,8 +381,7 @@ des produits chimiques organiques
 civile écoulée:
 a.
 
-plus de 200 t de produits chimiques organiques non mentionnés dans les
-tableaux y aient été fabriquées, ou que
+plus de 200 t de produits chimiques organiques non mentionnés dans les tableaux y aient été fabriquées, ou que
 
 b.
 
@@ -661,12 +658,11 @@ Art. 23
 
 Transit
 
-1 Les
+1 Les organes de douane sont habilités à retenir des produits chimiques des ta-
 
-organes de douane sont habilités à retenir des produits chimiques des
-tableaux 1 à 3 en transit aux fins d’élucidation.
-
+bleaux 1 à 3 en transit aux fins d’élucidation.
 2 Si le pays d’origine limite l’exportation de produits chimiques des tableaux 1 à 3,
+
 leur transit est interdit, sauf s’il peut être attesté que les produits chimiques sont
 expédiés vers le nouveau pays de destination conformément aux prescriptions juridiques du pays d’origine.
 3 La preuve de l’expédition juridiquement conforme vers le nouveau pays de desti-
@@ -704,8 +700,8 @@ Service habilité à délivrer les permis
 2 Pour les demandes d’importance majeure, en particulier celles qui ont une dimen-
 
 sion politique, le SECO décide en accord avec les services compétents du Département fédéral des affaires étrangères et du Département fédéral de la défense, la
-protection de la population et des sports (DDPS), après avoir consulté le service
-compétent du Département fédéral de justice et police.
+protection de la population et des sports (DDPS), après avoir consulté les services du
+renseignement civil.7
 3 En cas de désaccord, le Conseil fédéral tranche, sur proposition du DFE.
 
 Art. 25
@@ -717,13 +713,13 @@ Recours à des experts
 raux, notamment au Laboratoire Spiez (LS), à la Société suisse de l’industrie chimique (SSIC), à d’autres organisations spécialisées ou à des experts.
 2 Le personnel de ces organisations et les experts sont tenus de respecter le secret de
 
-fonction au sens de l’art. 320 du code pénal7.
+fonction au sens de l’art. 320 du code pénal8.
 Art. 26
 
 Service habilité à collecter les déclarations
 
 Le LS est le service technique qui, sur mandat du SECO, est chargé de collecter, de
-vérifier et de classer les déclarations conformément à la CAC8.
+vérifier et de classer les déclarations conformément à la CAC9.
 Art. 27
 
 Exigences en matière de demandes de permis et de déclarations
@@ -747,9 +743,12 @@ Le permis peut être assorti de conditions et de charges.
 
 7
 8
+9
 
 10
 
+Nouvelle teneur selon le ch. 22 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 RS 311.0
 RS 0.515.08
 
@@ -761,14 +760,13 @@ Art. 29
 
 Refus du permis
 
-1 Le permis est refusé si l’activité envisagée est contraire à la CAC9.
+1 Le permis est refusé si l’activité envisagée est contraire à la CAC10.
 2 Le permis de fabrication, de traitement, de consommation ou de stockage de pro-
 
 duits chimiques du tableau 1 est refusé notamment si:
 a.
 
-l’activité prévue ne vise pas des fins médicales, pharmaceutiques ou de
-recherche;
+l’activité prévue ne vise pas des fins médicales, pharmaceutiques ou de recherche;
 
 b.
 
@@ -829,7 +827,7 @@ telle manière que les conditions d’un refus au sens de l’art. 29 sont rempl
 
 pas respectées.
 
-9
+10
 
 RS 0.515.08
 
@@ -845,7 +843,7 @@ Licence générale d’exportation
 Le SECO peut octroyer une licence générale d’exportation (LGE) pour l’exportation
 de produits chimiques des tableaux 2 et 3 de l’annexe si ces produits chimiques sont
 destinés à des utilisateurs finals ayant leur siège ou leur domicile dans un des Etats
-partie à la CAC10.
+partie à la CAC11.
 Art. 33
 
 Conditions régissant l’octroi de la licence générale d’exportation
@@ -855,7 +853,7 @@ Conditions régissant l’octroi de la licence générale d’exportation
 registre du commerce en Suisse ou au Liechtenstein qui peut démontrer:
 a.
 
-que les activités de l’utilisateur final sont compatibles avec la CAC11;
+que les activités de l’utilisateur final sont compatibles avec la CAC12;
 
 b.
 
@@ -876,8 +874,8 @@ a.
 b.
 
 aux dispositions en matière d’exportation, d’importation ou de transit de la
-loi fédérale du 13 décembre 1996 sur le matériel de guerre12, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures13 ou de la loi
-du 21 mars 2003 sur l’énergie atomique14.
+loi fédérale du 13 décembre 1996 sur le matériel de guerre13, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures14 ou de la loi
+du 21 mars 2003 sur l’énergie atomique15.
 
 Art. 34
 
@@ -890,11 +888,11 @@ accordée» ou «licence d’exportation non nécessaire» sur la déclaration e
 sont suffisantes.
 2 Le détenteur d’une LGE doit en outre:
 
-10
 11
 12
 13
 14
+15
 
 12
 
@@ -1012,14 +1010,13 @@ l’inspection, de la composition de l’équipe d’inspection ainsi que des no
 personnes qui forment l’équipe d’accompagnement.
 2 Les assujettis doivent permettre les inspections et y coopérer. Ils doivent notamment:
 
-15
+16
 
 14
 
 a.
 
-désigner une personne autorisée à donner toutes les instructions internes
-nécessaires au bon déroulement de l’inspection et à prendre des décisions au
+désigner une personne autorisée à donner toutes les instructions internes nécessaires au bon déroulement de l’inspection et à prendre des décisions au
 nom de l’assujetti;
 
 b.
@@ -1049,13 +1046,12 @@ f.
 
 procéder, sur demande de l’équipe d’inspection, en sa présence, ou l’aider à
 procéder, à des analyses, pour autant que celles-ci soient nécessaires à la
-conduite de l’inspection et qu’aucune considération de sécurité ne s’y
-oppose;
+conduite de l’inspection et qu’aucune considération de sécurité ne s’y oppose;
 
 g.
 
 rassembler, sur demande de l’équipe d’accompagnement, lors d’inspections
-conduites dans le cadre de l’art. IX de la CAC15, les données concernant
+conduites dans le cadre de l’art. IX de la CAC16, les données concernant
 toute sortie de véhicule, que ce soit par voie terrestre, ou par la voie des eaux
 ou des airs, ou assister l’équipe d’accompagnement dans cette tâche;
 
@@ -1093,11 +1089,11 @@ Art. 41
 
 Compétences en matière d’inspection
 
-1 Si le déroulement des inspections prévues aux art. VI et IX de la CAC16 l’exige,
+1 Si le déroulement des inspections prévues aux art. VI et IX de la CAC17 l’exige,
 
 l’équipe d’inspection est autorisée notamment:
 
-16
+17
 
 a.
 
@@ -1118,8 +1114,7 @@ d.
 
 e.
 
-à effectuer des prélèvements, avec le consentement de l’assujetti ou de la
-direction de l’équipe d’accompagnement;
+à effectuer des prélèvements, avec le consentement de l’assujetti ou de la direction de l’équipe d’accompagnement;
 
 f.
 
@@ -1128,9 +1123,8 @@ matériel agréé, ou à les faire analyser à l’extérieur du site, par des l
 
 g.
 
-à installer des instruments de surveillance continue dans les unités de fabrication autorisées à fabriquer des produits chimiques du tableau 1, pour
-autant que le fonctionnement de ces unités n’en soit pas entravé, ainsi que
-des coffres où déposer des photographies, plans et autres documents.
+à installer des instruments de surveillance continue dans les unités de fabrication autorisées à fabriquer des produits chimiques du tableau 1, pour autant que le fonctionnement de ces unités n’en soit pas entravé, ainsi que des
+coffres où déposer des photographies, plans et autres documents.
 
 RS 0.515.08
 
@@ -1207,9 +1201,9 @@ fournir une copie à l’assujetti.
 2 La responsabilité pour dommages imputables au comportement illégal des repré-
 
 sentants de la Confédération qui constituent l’équipe d’accompagnement est régie
-par la loi du 14 mars 1958 sur la responsabilité17.
+par la loi du 14 mars 1958 sur la responsabilité18.
 
-17
+18
 
 16
 
@@ -1247,12 +1241,12 @@ Abrogation du droit en vigueur
 Les actes mentionnés ci-après sont abrogés:
 1.
 
-l’ordonnance du 3 septembre 1997 sur le contrôle des produits chimiques18;
+l’ordonnance du 3 septembre 1997 sur le contrôle des produits chimiques19;
 
 2.
 
 l’ordonnance du DFE du 12 septembre 1997 sur le contrôle des produits
-chimiques19;
+chimiques20;
 
 Art. 45
 
@@ -1265,8 +1259,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-18
 19
+20
 
 [RO 1997 2090, 2000 187 art. 21 ch. 12, 2001 316, 2007 1469 annexe 4 ch. 64]
 RO 1997 2103, 1999 3058]
@@ -1280,8 +1274,8 @@ Commerce extérieur
 Annexe
 (art. 3)
 
-Tableaux de produits chimiques20
-(voir aussi ch. 1C350 de l’O du 25 juin 1997 sur le contrôle des biens21)
+Tableaux de produits chimiques21
+(voir aussi ch. 1C350 de l’O du 25 juin 1997 sur le contrôle des biens22)
 Tableau 1A
 
 1.
@@ -1294,9 +1288,9 @@ Tableau 1A
 
 5.
 
-20
-
 21
+
+22
 
 18
 
@@ -1455,7 +1449,7 @@ PFIB: 1,1,3,3,3-pentafluoro-2-(trifluorométhyl) propène
 
 3.
 
-BZ: benzilate de 3-quinuclidinyle (*)22
+BZ: benzilate de 3-quinuclidinyle (*)23
 
 6581-06-2
 
@@ -1529,7 +1523,7 @@ les sels protonés correspondants
 
 464-07-3
 
-22
+23
 
 20
 
