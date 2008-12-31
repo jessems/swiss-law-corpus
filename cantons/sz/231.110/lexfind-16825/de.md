@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Gerichtsordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83094/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/83095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf"
 ---
@@ -992,7 +992,6 @@ bewilligt wurde.
 
 Verfahren der Rechtshilfe
 
-1
 Die Rechtshilfe wird unter Anwendung des schwyzerischen Rechts von den
 Behörden nach Massgabe ihrer Zuständigkeit gewährt. Auf Verlangen der ersuchenden Behörde und mit dem Einverständnis des Betroffenen kann auch ein
 anderes Verfahren eingehalten werden.
@@ -1004,14 +1003,15 @@ Strafgesetzbuches.
 Zwischenstaatliche Vereinbarungen und das Konkordat über die Rechtshilfe
 und die interkantonale Zusammenarbeit in Strafsachen63 bleiben vorbehalten.
 Soweit nichts anderes bestimmt ist, wird der Verkehr mit ausländischen Behörden durch die Bundesbehörden vermittelt.
+1
 
 § 76
 
 Unterstützung privater Rechtsverfolgung
 
-1
 Der Einzelrichter nimmt einem Gesuchsteller den Eid oder eine eidesstattliche
 Erklärung ab, die zur Rechtsverfolgung ausserhalb des Kantons notwendig ist.
+1
 
 SRSZ 1.2.2009
 
@@ -1596,13 +1596,15 @@ laufender Fristen werden mitgezählt.
 26
 
 231.110
-§ 124
+§ 124 77
 
 Fristwahrung
 
 1
-Eine Handlung ist rechtzeitig erfolgt, wenn sie vor Ablauf der Frist vorgenommen wird. Schriftliche Eingaben und Zahlungen müssen spätestens am letzten
-Tag der Frist an die Bestimmungsstelle gelangen oder für sie der Schweizerischen Post übergeben sein.
+Eine Handlung ist rechtzeitig erfolgt, wenn sie vor Ablauf der Frist vorgenommen wird. Schriftliche Eingaben müssen spätestens am letzten Tag der Frist an
+die Bestimmungsstelle gelangen oder für sie der Schweizerischen Post übergeben sein. Zahlungen müssen spätestens am letzten Tag der Frist zugunsten der
+Bestimmungsstelle der Schweizerischen Post übergeben oder einem Post- oder
+Bankkonto in der Schweiz belastet worden sein.
 2
 Aus einer falschen Fristangabe darf einer Partei kein Nachteil erwachsen.
 3
@@ -1615,24 +1617,24 @@ Die Weiterbeförderung an die zuständige Stelle erfolgt von Amtes wegen.
 
 Erstreckungs- und Verschiebungsgesuche
 
-1
 Die Verschiebung einer Verhandlung oder die Erstreckung einer richterlichen
 Frist wird nur aus zureichenden Gründen bewilligt.
 2
 Fristerstreckungsgesuchen wird nur entsprochen, wenn sie vor Ablauf der Frist
 gestellt werden. Verschiebungsgesuche können abgelehnt werden, wenn sie
 nicht sofort nach Kenntnis der Verhinderung gestellt werden.
+1
 
 § 126
 
 Androhung der Säumnisfolgen
 
-1
 Wo das Gesetz die Folgen der Säumnis einer Frist oder Verhandlung nicht
 festsetzt, bestimmt sie das Gericht.
 2
 Die Androhung darf nicht weitergehen, als der ordnungsgemässe Fortgang des
 Prozesses es erfordert.
+1
 
 § 127
 
@@ -1657,20 +1659,20 @@ mit Ordnungsbusse bestraft werden, wenn er sich innert Frist nicht genügend zu
 entschuldigen vermag.
 1
 
-§ 129
-
-Wiederherstellung
-
-Das Gericht kann auf Antrag der säumigen Partei eine Frist wiederherstellen,
-eine Verhandlung neu ansetzen und einen Endentscheid aufheben, bei grobem
-Verschulden der Partei oder ihres Vertreters aber nur mit Einwilligung der Gegenpartei.
-1
-
 SRSZ 1.2.2009
 
 27
 
 231.110
+§ 129
+
+Wiederherstellung
+
+1
+Das Gericht kann auf Antrag der säumigen Partei eine Frist wiederherstellen,
+eine Verhandlung neu ansetzen und einen Endentscheid aufheben, bei grobem
+Verschulden der Partei oder ihres Vertreters aber nur mit Einwilligung der Gegenpartei.
+2
 Grobes Verschulden einer Hilfsperson der Partei oder ihres Vertreters wird der
 Partei zugerechnet, wenn nicht gehörige Sorgfalt bei der Wahl und Instruktion
 der Hilfsperson nachgewiesen wird.
@@ -1680,10 +1682,9 @@ Hindernisses zu stellen.
 4
 Ist das Verfahren bei einer oberen Instanz rechtshängig, so entscheidet diese
 über die Wiederherstellung und Aufhebung.
-2
 
 F. Form und Inhalt der Entscheide
-§ 130 77
+§ 130 78
 
 Benennung
 
@@ -1704,7 +1705,7 @@ Die Urteile werden vom Gerichtsvorsitzenden oder Einzelrichter und vom Gerichtss
 2
 Andere gerichtliche Entscheide unterschreibt der Vorsitzende oder der Gerichtsschreiber.
 
-§ 132 78
+§ 132 79
 
 Zivilentscheide
 
@@ -1719,15 +1720,15 @@ und Beruf;
 4. Name und Adresse der Parteivertreter und der gesetzlichen Vertreter;
 5. die Benennung der Prozesssache;
 6. die Rechtsbegehren;
+28
+
+231.110
 b) als Begründung:
 1. eine gedrängte Darstellung des Streitverhältnisses;
 2. im Verfahren vermögensrechtlicher Natur die Angabe des Streitwertes,
 falls keine bestimmte Geldsumme gefordert wird;
 3. die Entscheidungsgründe unter Hinweis auf das angewandte Recht, ferner die Begründung für die Kosten- und Entschädigungsfolgen, welche
 von der gesetzlichen Regel abweichen;
-28
-
-231.110
 c) als Dispositiv:
 1. den Entscheid in der Sache selbst, die Festsetzung der Gebühren sowie
 den Entscheid über die Tragung der Kosten und der Entschädigung;
@@ -1741,7 +1742,7 @@ Prozessleitende Entscheide
 
 Prozessleitende Entscheide in Zivilsachen bedürfen der Begründung nur, wenn
 sie durch Rekurs anfechtbar sind.
-§ 134 79
+§ 134 80
 
 Strafentscheide
 
@@ -1760,10 +1761,18 @@ g) die Bezeichnung der angewandten Gesetzesstellen;
 h) den Entscheid über die Schuldfrage und die daraus sich ergebenden Folgen
 sowie den Entscheid über Schadenersatz, Kosten und Entschädigungen;
 i) die Rechtsmittelbelehrung gemäss § 132 Buchstabe c Ziff. 3 dieser Verordnung sowie gegebenenfalls die Nichtigkeitsbeschwerde.
-§ 135 80
+§ 135 81
 Die Gerichte können auf die Begründung des Endentscheides verzichten und
 ihn nur im Dispositiv mitteilen. Statt einer Rechtsmittelbelehrung wird den
 Parteien angezeigt, dass sie innert 20 Tagen seit dieser Mitteilung schriftlich
+
+1
+
+SRSZ 1.2.2009
+
+29
+
+231.110
 eine Begründung verlangen können, ansonsten der Entscheid in Rechtskraft
 erwachse. Strafentscheide erster Instanz sind zu begründen, sofern der Angeklagte nicht ausdrücklich verzichtet.
 2
@@ -1773,13 +1782,6 @@ Wird eine Begründung ausgefertigt, beginnt die Rechtsmittelfrist mit der Zustel
 4
 Beschwerdeentscheide über Haftsachen und fürsorgerischen Freiheitsentzug
 können mündlich begründet und schriftlich auf das Dispositiv beschränkt werden, sofern die Parteien zustimmen.
-1
-
-SRSZ 1.2.2009
-
-29
-
-231.110
 § 136
 
 Begründung bei Rechtsmittelentscheiden
@@ -1802,19 +1804,18 @@ Doppel zuzustellen.
 
 Zivilentscheide
 
-1
 Endentscheide und dem Rekurs unterliegende Zwischenentscheide werden den
 Parteien und unteren Instanzen auch nach mündlicher Eröffnung schriftlich
 mitgeteilt.
 2
 Der Entscheid in der Sache ist den Parteien auf Verlangen im Dispositiv sofort
 nach der Urteilsfällung zuzustellen.
+1
 
-§ 139 81
+§ 139 82
 
 Strafentscheide
 
-1
 Dem Angeklagten oder zu seinen Handen dem Verteidiger, dem Straf- oder
 Zivilkläger, der Anklagebehörde, dem Staatsanwalt, soweit nötig der Vollzugsbehörde und bei Anordnung einer Massnahme auch der zuständigen Vormundschaftsbehörde wird der Urteilsspruch in Strafsachen unverzüglich schriftlich
 mitgeteilt.
@@ -1827,7 +1828,11 @@ sofern und soweit er unmittelbar betroffen ist.
 4
 Ist die Anzeige von einer Behörde erstattet worden, so wird ihr der Entscheid
 auf Verlangen zugestellt. Die Polizei ist davon ausgenommen.
+1
 
+30
+
+231.110
 § 140
 
 Zustellung
@@ -1840,16 +1845,11 @@ auf die Angabe der Prozessparteien, des Prozessgegenstandes, der Art des Entsche
 Entscheid bei der Gerichtskanzlei zu beziehen sei.
 1
 
-30
-
-231.110
-
 H. Erläuterung und Berichtigung
 § 141
 
 Erläuterung
 
-1
 Ist ein Entscheid unklar oder enthält er Widersprüche, so wird er vom Gericht,
 das ihn gefällt hat, auf Antrag oder von Amtes wegen erläutert.
 2
@@ -1859,6 +1859,7 @@ und die verlangte Fassung sind wörtlich anzugeben.
 Das Gesuch wird der Gegenpartei zur freigestellten Beantwortung mitgeteilt.
 4
 Wird ein Entscheid auf das Erläuterungsbegehren hin anders gefasst, so werden die Rechtsmittelfristen den Parteien neu eröffnet.
+1
 
 § 142
 
@@ -1867,7 +1868,7 @@ Berichtigung
 Offenkundige Versehen, wie Schreibfehler, Rechnungsirrtümer und irrige Bezeichnung der Parteien, werden vom Gerichtsschreiber im Einverständnis mit
 dem Präsidenten und unter Mitteilung an die Parteien berichtigt.
 VI. Kosten
-§ 143 82
+§ 143 83
 
 Bestandteile
 
@@ -1884,6 +1885,11 @@ Gebühr und Auslagen dürfen nicht auferlegt werden:
 a) dem Kanton Schwyz, den Gemeinden, Bezirken, öffentlichrechtlichen Körperschaften und Anstalten, wenn es sich um Ansprüche handelt, die nicht in
 ihren finanziellen Interessen liegen;
 b) Personen, über deren Ausstand zu entscheiden ist.
+SRSZ 1.2.2009
+
+31
+
+231.110
 § 145
 
 Unnötige Kosten
@@ -1897,11 +1903,6 @@ Gerichtes entstanden sind, trägt diese Gerichtskasse.
 3
 Dritten, wie Zeugen, können die Kosten auferlegt werden, welche sie schuldhaft verursacht haben.
 
-SRSZ 1.2.2009
-
-31
-
-231.110
 § 146
 
 Kostenbezug
@@ -1915,7 +1916,7 @@ Der Regierungsrat kann auf Antrag des Kantons- oder des Verwaltungsgerichtes
 das Rechnungs- und Kassawesen von Gerichts- und Verwaltungsstellen zusammenlegen.
 1
 
-§ 147 83
+§ 147 84
 
 Verjährung
 
@@ -1938,7 +1939,7 @@ Entschädigung der Vermittler
 Die Vermittler werden von den Gemeinden besoldet.
 Die von den Parteien bezahlten Gebühren fallen in die Gemeindekasse.
 
-§ 150 84
+§ 150 85
 
 Besoldungen und Gebühren
 
@@ -1957,8 +1958,11 @@ gemäss Gebührenordnung gehen, sind einem Gerichtsurteil im Sinne von Art. 80
 Abs. 2 SchKG gleichgestellt.
 1
 
+32
+
+231.110
 VII. Übergangsbestimmungen
-§ 151 85
+§ 151 86
 
 Übergangsbestimmung zur Änderung vom 16. Oktober 2002
 
@@ -1966,34 +1970,31 @@ Für die beim Inkrafttreten dieser Verordnung hängigen Verfahren richtet sich d
 Zuständigkeit nach der bisherigen Gerichtsordnung. Hingegen bestimmt sich für
 Verfügungen, Beschlüsse und Urteile, welche nach Inkrafttreten der revidierten
 Verordnung entschieden werden, die Weiterziehbarkeit nach neuem Recht.
-32
-
-231.110
-§ 152 86
+§ 152 87
 
 Aufhebung bisherigen Rechts
 
-Auf den Zeitpunkt des Inkrafttretens dieser Verordnung wird der Kantonsratsbeschluss vom 29. Januar 1935 über die Wahl der eidgenössischen Geschworenen87 aufgehoben.
-§ 153 88
+Auf den Zeitpunkt des Inkrafttretens dieser Verordnung wird der Kantonsratsbeschluss vom 29. Januar 1935 über die Wahl der eidgenössischen Geschworenen88 aufgehoben.
+§ 153 89
 
 Übergangsbestimmung zur Änderung vom 27. November 2003
 
 Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richtet
 sich die Zuständigkeit nach der bisherigen Gerichtsordnung. Im Übrigen findet
 nach Inkrafttreten der revidierten Verordnung neues Recht Anwendung.
-§ 154 89
+§ 154 90
 
 Übergangsbestimmung zur Änderung vom 15. Februar 2006
 
+1
 Die laufenden Amtsperioden der Untersuchungsbeamten für Kinderstrafsachen
 enden mit dem Inkrafttreten dieses Beschlusses.
 2
 Für hängige Verfahren richtet sich die Zuständigkeit nach der bisherigen Gerichtsordnung. Davon ausgenommen sind die Verfahren vor den Untersuchungsbeamten für Kinderstrafsachen. Sie werden von der Jugendanwaltschaft übernommen.
 3
 Im Übrigen gilt neues Recht.
-1
 
-§ 155 90
+§ 155 91
 
 Übergangsbestimmung zur Änderung vom 24. Oktober 2007
 
@@ -2005,25 +2006,24 @@ kantonale Strafgericht auf neun, für das Kantonsgericht auf zwölf und für das
 Verwaltungsgericht auf acht Mitglieder festgelegt.
 1
 
-§§ 156 – 157 91
-VIII. Schlussbestimmungen
-§ 158
-
-Inkrafttreten
-
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
-2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.92
-1
-
+§§ 156 – 157 92
 SRSZ 1.2.2009
 
 33
 
 231.110
+VIII. Schlussbestimmungen
+§ 158
+
+Inkrafttreten
+
+1
+Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
+Kantonsverfassung unterstellt.
+2
+Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.93
 
 Übergangsbestimmung zur Änderung vom 14. Dezember 1995
 Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden
@@ -2036,7 +2036,7 @@ März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (S
 vom 16. August 2004 (Berichtigung; GS 20-580), vom 16. März 2005 (GBZ; GS 21-18) vom
 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61a), vom 22. November 2006 (Umsetzung
 Partnerschaftsgesetz, GS 21-98c), vom 19. September 2007 (PBG, GS 21-146a) und vom 24.
-Oktober 2007 (GS 21-147).
+Oktober 2007 (GS 21-147 und VRP, GS 21-148d).
 2
 SRSZ 100.000.
 3
@@ -2080,9 +2080,13 @@ Fassung vom 24. Oktober 2007; bisheriger Abs. 3 aufgehoben.
 Fassung vom 24. Oktober 2007; Abs. 2 und 3 neu.
 22
 Fassung vom 15. Februar 2006; Bst. c neu und bisheriger Abs. 2 aufgehoben.
+
+34
+
+231.110
 23
+
 Fassung vom 15. Februar 2006; bisheriger Abs. 2 aufgehoben.
-24
 Abs. 1 und 2 Bst. a und b in der Fassung vom 1. Dezember 1988; Abs. 2 Bst. c neu eingefügt
 am 16. Oktober 2002.
 25
@@ -2103,13 +2107,9 @@ Fassung vom 24. Oktober 2007; bisherige Abs. 2 und 3 aufgehoben.
 Fassung vom 24. Oktober 2007.
 33
 Fassung vom 24. Oktober 2007.
-
 34
-
-231.110
-34
-
 Fassung vom 14. Dezember 1995.
+35
 Abs. 2 neu eingefügt am 1. Dezember 1988, Abs. 3 am 14. Dezember 1995 und Abs. 4 am
 24. Oktober 2007.
 36
@@ -2173,9 +2173,16 @@ Fassung vom 1. Dezember 1988 und Abs. 2 Bst. d neu eingefügt am 16. Oktober 200
 Abs. 1 in der Fassung vom 1. Dezember 1988, Abs. 2 in der Fassung vom 15. Februar 2006
 und Abs. 3 Satz 2 in der Fassung vom 27. Oktober 1993 und Satz 1 in der Fassung vom 23.
 März 1994.
+24
+
+SRSZ 1.2.2009
+
+35
+
+231.110
 63
+
 AS 1993 2876 ff.
-64
 Abs. 3 in der Fassung vom 1. Dezember 1988.
 65
 Fassung vom 1. Dezember 1988.
@@ -2197,50 +2204,46 @@ Abs. 3 in der Fassung vom 1. Dezember 1988 und Abs. 4 neu eingefügt am 15. Febr
 2006.
 73
 Fassung vom 1. Dezember 1988.
-SRSZ 1.2.2009
-35
-35
-
-231.110
-
 74
-
 Fassung vom 1. Dezember 1988.
+75
 Fassung vom 1. Dezember 1988.
 76
 Abs. 1 in der Fassung vom 1. Dezember 1988.
 77
-Abs. 2 in der Fassung vom 1. Dezember 1988.
+Abs. 1 in der Fassung vom 24. Oktober 2007.
 78
-Bst. c Ziffer 3 in der Fassung vom 27. November 2003.
+Abs. 2 in der Fassung vom 1. Dezember 1988.
 79
-Bst. i in der Fassung vom 1. Dezember 1988.
+Bst. c Ziffer 3 in der Fassung vom 27. November 2003.
 80
-Fassung vom 27. November 2003.
+Bst. i in der Fassung vom 1. Dezember 1988.
 81
-Abs. 1, 3 und 4 (neu) in der Fassung vom 1. Dezember 1988.
+Fassung vom 27. November 2003.
 82
-Bst. d neu eingefügt am 16. Oktober 2002.
+Abs. 1, 3 und 4 (neu) in der Fassung vom 1. Dezember 1988.
 83
-Fassung vom 1. Dezember 1988.
+Bst. d neu eingefügt am 16. Oktober 2002.
 84
+Fassung vom 1. Dezember 1988.
+85
 Abs. 3 neu eingefügt mit § 240 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-601);
 Abs. 4 neu eingefügt am 1. Dezember 1988.
-85
-Fassung vom 16. Oktober 2002.
 86
-Fassung vom 1. Dezember 1988.
+Fassung vom 16. Oktober 2002.
 87
-GS 11-280.
+Fassung vom 1. Dezember 1988.
 88
-Neu eingefügt am 27. November 2003.
+GS 11-280.
 89
-Neu eingefügt am 15. Februar 2006.
+Neu eingefügt am 27. November 2003.
 90
-Neu eingefügt am 24. Oktober 2007.
+Neu eingefügt am 15. Februar 2006.
 91
-Aufgehoben am 1. Dezember 1988.
+Neu eingefügt am 24. Oktober 2007.
 92
+Aufgehoben am 1. Dezember 1988.
+93
 Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1.
 Januar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom
 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS
@@ -2250,7 +2253,8 @@ am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2
 Januar 2006 (Abl 2005 2011), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090),
 vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 19. September 2007 am 1.
 Juli 2008 (Abl 2008 1314) und vom 24. November 2007 am 1. April 2008 ausgenommen § 2
-am 1. Mai 2008 und § 35 Abs. 4 am 1. Juli 2008 (Abl 2008 659).
-75
+am 1. Mai 2008, § 35 Abs. 4 am 1. Juli 2008 (Abl 2008 659) und § 124 Abs. 1 am 1. Januar
+2009 (Abl 2008 2697).
+64
 
 36
