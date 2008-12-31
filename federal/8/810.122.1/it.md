@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordinanza del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU)"
 short: "OEGU"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20070401-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli esami genetici sull’essere umano
 810.122.1
 
 (OEGU)
-del 14 febbraio 2007 (Stato 1° aprile 2007)
+del 14 febbraio 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoversi 2 e 3 lettera b, 12 capoverso 4 e 35 capoverso 1 della
@@ -180,11 +180,9 @@ d.
 una formazione completa di una scuola universitaria svizzera in chimica,
 biochimica, microbiologia o biologia; oppure
 
-e.
-
-una formazione completa di una scuola universitaria in medicina umana,
-medicina dentaria, medicina veterinaria o farmacia ai sensi della legge federale del 19 dicembre 18773 sulla libera circolazione del personale medico.
-
+e.3 una formazione completa di una scuola universitaria in medicina umana,
+medicina dentaria, medicina veterinaria o farmacia ai sensi della legge del
+23 giugno 20064 sulle professioni mediche.
 2 Una formazione equivalente può essere riconosciuta al posto delle formazioni di
 
 cui al capoverso 1. Il Dipartimento decide sull’equipollenza.
@@ -207,6 +205,7 @@ deve essere presentata all’Ufficio federale.
 
 2
 3
+4
 
 a.
 
@@ -225,6 +224,8 @@ d.
 un elenco degli esami previsti e delle procedure utilizzate a tal fine.
 
 RS 412.10
+Nuovo testo giusta il n. 1 dell' all. 2 all'O del 26 nov. 2008 sugli esami LPMed,
+in vigore dal 1° gen. 2009 (RS 811.113.3).
 RS 811.11
 
 3
@@ -272,14 +273,14 @@ Laboratori accreditati
 
 1 Se un laboratorio autorizzato in virtù dell’articolo 8 capoverso 1 LEGU è accredi-
 
-tato conformemente all’ordinanza del 17 giugno 19964 sull’accreditamento e sulla
+tato conformemente all’ordinanza del 17 giugno 19965 sull’accreditamento e sulla
 designazione, i controlli successivi del Servizio d’accreditamento svizzero sostituiscono nel settore accreditato le ispezioni periodiche di cui all’articolo 12 capoverso 1.
 2 Il Servizio d’accreditamento svizzero informa costantemente l’Ufficio federale sul
 
 rilascio, il rinnovo, la revoca o la sospensione di un accreditamento nel settore della
 genetica medica.
 
-4
+5
 
 4
 
@@ -407,9 +408,9 @@ un laboratorio estero soltanto se ne è garantita la conformità con lo stato de
 quale laboratorio estero affida il mandato.
 3 Per la trasmissione di dati relativi ai pazienti a un laboratorio estero si applicano le
 
-condizioni di cui all’articolo 6 della legge federale del 19 giugno 19925 sulla protezione dei dati.
+condizioni di cui all’articolo 6 della legge federale del 19 giugno 19926 sulla protezione dei dati.
 
-5
+6
 
 6
 
@@ -557,11 +558,11 @@ ispezione (per mezza giornata e ispettore)
 
 2 Per le decisioni e le prestazioni di cui all’articolo 5 capoverso 3 dell’ordinanza
 
-generale dell’8 settembre 20046 sugli emolumenti (OgeEm) può essere riscosso un
+generale dell’8 settembre 20047 sugli emolumenti (OgeEm) può essere riscosso un
 supplemento fino al 50 per cento della tariffa ordinaria.
 3 Per il rimanente, si applicano le disposizioni dell’OgeEm.
 
-6
+7
 
 8
 
@@ -638,27 +639,26 @@ Rapporto
 
 La Commissione di esperti presenta ogni anno un rapporto d’attività al Consiglio
 federale.
-Art. 34
-
-Finanziamento
-
-1 Le attività della Commissione di esperti sono finanziate dal Dipartimento.
 
 9
 
 810.122.1
+Art. 34
 
 Medicina e dignità umana
 
+Finanziamento
+
+1 Le attività della Commissione di esperti sono finanziate dal Dipartimento.
 2I
 
 membri della Commissione di esperti sono indennizzati conformemente
-all’ordinanza del 12 dicembre 19967 sulle diarie e indennità dei membri delle commissioni extraparlamentari.
+all’ordinanza del 12 dicembre 19968 sulle diarie e indennità dei membri delle commissioni extraparlamentari.
 Art. 35
 
 Diritto applicabile
 
-Per il rimanente, si applicano le disposizioni dell’ordinanza del 3 giugno 19968 sulle
+Per il rimanente, si applicano le disposizioni dell’ordinanza del 3 giugno 19969 sulle
 commissioni.
 
 Capitolo 7: Disposizioni finali
@@ -673,26 +673,20 @@ Art. 37
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-1. Ordinanza del 4 dicembre 20009 sulla Commissione nazionale d’etica in materia
+1. Ordinanza del 4 dicembre 200010 sulla Commissione nazionale d’etica in materia
 di medicina umana
 Art. 2 cpv. 2 lett. d
 ...
-2. Ordinanza del 27 giugno 199510 sull’assicurazione malattie
+2. Ordinanza del 27 giugno 199511 sull’assicurazione malattie
 Art. 53 lett. ebis
 ...
 Art. 134 cpv. 3
 ...
-Art. 38
 
-Disposizione transitoria
-
-L’Ufficio federale può rilasciare un’autorizzazione per tre anni al massimo ai laboratori che hanno effettuato esami genetici prima dell’entrata in vigore della presente
-ordinanza e che non adempiono i requisiti di cui all’articolo 6 capoversi 1–3 e
-all’articolo 7, a condizione che soddisfino le altre condizioni richieste per l’autorizzazione.
-7
 8
 9
 10
+11
 
 10
 
@@ -703,9 +697,16 @@ RS 832.102. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Esami genetici sull’essere umano – O
 
-Art. 39
+Art. 38
 
 810.122.1
+
+Disposizione transitoria
+
+L’Ufficio federale può rilasciare un’autorizzazione per tre anni al massimo ai laboratori che hanno effettuato esami genetici prima dell’entrata in vigore della presente
+ordinanza e che non adempiono i requisiti di cui all’articolo 6 capoversi 1–3 e
+all’articolo 7, a condizione che soddisfino le altre condizioni richieste per l’autorizzazione.
+Art. 39
 
 Entrata in vigore
 
@@ -723,9 +724,9 @@ Allegato 1
 Sistema di gestione della qualità
 La norma europea EN ISO/CEI 17025 (2005) (Requisiti generali per la competenza
 dei laboratori di prova e di taratura) o EN ISO/CEI 15189 (2003) (Laboratori medici
-– Requisiti particolari riguardanti la qualità e la competenza).11
+– Requisiti particolari riguardanti la qualità e la competenza).12
 
-11
+12
 
 12
 
@@ -741,9 +742,9 @@ Allegato 2
 
 Controllo esterno della qualità
 Concetto per l’assicurazione della qualità nei laboratori di analisi mediche
-(QUALAB, versione 1.1.1999).12
+(QUALAB, versione 1.1.1999).13
 
-12
+13
 
 Il testo del concetto è ottenibile presso la segreteria della Commissione svizzera per
 l’assicurazione di qualità nel laboratorio medico (QUALAB), Casella postale 44,
