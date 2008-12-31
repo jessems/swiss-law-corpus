@@ -1,225 +1,45 @@
 ---
 jurisdiction: "VD"
 number: "172.751"
-title: "DÉCRET créant un fonds de roulement: «Véhicules à moteur de l'administration cantonale»"
+title: "DÉCRET créant un fonds de roulement \"Véhicules à moteur de l'administration cantonale\""
 lang: "fr"
-version: "1993-01-29"
-source: "https://www.lexfind.ch/tolv/96503/fr"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/297a420d-5b96-4061-b443-d47ee2f2984a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19028"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 24.05.1954, entrée en vigueur le 16.07.1954 - Etat au 01.04.2004 (en vigueur)
-
 DÉCRET
-172.751
-créant un fonds de roulement: «Véhicules à moteur de l'administration cantonale»
+
+créant un fonds de roulement "Véhicules à moteur de l'administration cantonale"
+
 (DF-VMA)
+
 du 24 mai 1954
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu le projet de décret présenté par le Conseil d'Etat
+
 décrète
 
-Art. 1
-1
+###### Art. 1
 
-Un compte spécial est ouvert dans la comptabilité de l'Etat pour l'achat de tous les véhicules à moteur.
+<sup>1</sup> Un compte spécial est ouvert dans la comptabilité de l'Etat pour l'achat de tous les véhicules à moteur.
 
-Art. 2
-1
+###### Art. 2[^1]
 
-Des amortissements suffisants seront prévus chaque année au budget des départements intéressés pour les achats des
-véhicules à moteur mis à leur disposition.
-2
+<sup>1</sup> Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes pour l'ensemble des achats des véhicules à moteur mis à la disposition des départements.
 
-Le produit de la vente des véhicules usagés sera porté au crédit de ce compte.
+<sup>2</sup> Le produit de la vente des véhicules usagés sera porté au crédit de ce compte.
 
-Art. 3 1, 2, 3, 4
-1
+###### Art. 3[^2]
 
-Le Conseil d'Etat autorise, sur préavis du département intéressé et du Département de la justice, de la police et des affaires
-militairesA, les acquisitions prévues par le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour
-une somme excédant 2 750 000 francs sans une nouvelle décision du Grand Conseil.
-Art. 4
-1
+<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant 2'750'000 francs sans une nouvelle décision du Grand Conseil.
 
-Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 27, chiffre 3,
-de la constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 16.07.1954.
+###### Art. 4
 
-Tableau des modifications ( DF-VMA )
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 27, chiffre 3, de la constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-172.751
-
-en vigueur
-Etat au 01.04.2004
-
-Décret créant un fonds de roulement: «Véhicules à moteur de
-l'administration cantonale» (DF-VMA)
-du 24.05.1954
-
-(RA/FAO 1954 106)
-
-EMPL :
-18.05.1954 pm 638
-
-1er débat :
-18.05.1954 pm 642
-
-2ème débat :
-24.05.1954 pm 782
-
-172.751-01
-
-modif. en
-
-(RA/FAO 1967 307)
-
-EMPL :
-13.11.1967 pm 75
-
-1er débat :
-13.11.1967 pm 80
-
-2ème débat :
-21.11.1967 am 234
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-ev le 16.07.1954
-
-(RA/FAO 1954 106)
-
-ev le 16.01.1968
-
-(RA/FAO 1967 307)
-
-bloc le 21.11.1967
-
-Alinéa(s)
-
-(RA/FAO 1978 269)
-
-172.751-02
-
-modif. en
-
-EMPL :
-13.09.1978 am 1451
-
-1er débat :
-13.09.1978 am 1455
-
-2ème débat :
-19.09.1978 am 1696
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique article
-
-ev le 17.11.1978
-
-(RA/FAO 1978 269)
-
-bloc le 19.09.1978
-
-Alinéa(s)
-
-(RA/FAO 1986 197)
-
-172.751-03
-
-modif. en
-
-EMPL :
-21.05.1986 pm 926
-
-1er débat :
-21.05.1986 pm 931
-
-2ème débat :
-26.05.1986 pm 986
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique article
-
-ev le 29.07.1986
-
-(RA/FAO 1986 197)
-
-bloc le 26.05.1986
-
-Alinéa(s)
-
-(RA/FAO 1992 403)
-
-172.751-04
-
-modif. en
-
-EMPL :
-09.11.1992 pm 1708
-
-1er débat :
-09.11.1992 pm 1716
-
-2ème débat :
-16.11.1992 pm 2085
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique article
-
-ev le 29.01.1993
-
-(RA/FAO 1992 403)
-
-bloc le 16.11.1992
-
-Alinéa(s)
-
-historique article
-
-172.751
-
-Tableau des commentaires (DF-VMA)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Décret créant un fonds de roulement: «Véhicules à moteur de l'administration
-cantonale» (DF-VMA)
-du 24.05.1954
-Art. 3
-
-lien vers article
-
-Comm. A :
+[^1]: Historique: Modif. 5 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 8 du 10.03.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026)
+[^2]: Historique: Modif. 1 du 21.11.1967 (Modification Art. 3; entrée en vigueur au 16.01.1968) / Modif. 2 du 19.09.1978 (Modification Art. 3; entrée en vigueur au 17.11.1978) / Modif. 3 du 26.05.1986 (Modification Art. 3; entrée en vigueur au 29.07.1986) / Modif. 4 du 16.11.1992 (Modification Art. 3; entrée en vigueur au 29.01.1993) / Modif. 5 du 17.12.2008 (Modification Art. 3; entrée en vigueur au 01.01.2009) / Modif. 6 du 15.03.2011 (Modification Art. 3; entrée en vigueur au 29.03.2011) / Modif. 7 du 29.04.2014 (Modification Al. 1; entrée en vigueur au 13.05.2014) / Modif. 8 du 10.03.2026 (Modification Al. 1; entrée en vigueur au 01.06.2026)
