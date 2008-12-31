@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/116591/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/116622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -449,18 +449,12 @@ entière de pratique supplémentaire à son actif.
 3.4 Versement du traitement en cas de maladie ou d’accident
 Art. 33
 Poursuite du versement du traitement
-1 Pour le corps enseignant engagé pour une durée indéterminée, le versement du traitement en cas de
+1 Pour le corps enseignant engagé à durée déterminée ou indéterminée, le versement du traitement en
 
-maladie ou d’accident est régi par l’article 52 de l’ordonnance du 18 mai 2005 sur le personnel (OPers)
-[RSB 153.011.1] .
-2 Le corps enseignant engagé pour une durée déterminée et ayant moins de cinq années de service à
-
-son actif perçoit l’intégralité de son traitement pendant douze mois au plus, mais au plus tard jusqu’à la fin
-de son engagement.
-3 A partir de la sixième année de service, le versement du traitement en cas de maladie ou d’accident du
-
-corps enseignant engagé pour une durée déterminée est régi par l’article 52 OPers. Sont déterminantes
-les années passées au service de l’école bernoise.
+cas de maladie ou d’accident est régi par l’article 52 de l’ordonnance du 18 mai 2005 sur le personnel
+(OPers) [RSB 153.011.1] . [Teneur du 15. 10. 2008]
+2 ... [Abrogé le 15. 10. 2008]
+3 ... [Abrogé le 15. 10. 2008]
 4 Les remplaçants et les remplaçantes dont l’engagement a été contracté pour plus de trois mois
 
 perçoivent l’intégralité de leur traitement pendant six mois au plus, mais au plus tard jusqu’à la fin de leur
@@ -479,7 +473,6 @@ d’accident ou de maternité. Les activités prescrites par le médecin à des 
 réservées; si elles donnent lieu à une rétribution, cette rétribution est déduite du traitement.
 Art. 35
 Gestion des absences
-
 1 Si l’enseignant ou l’enseignante est absente pendant plus de cinq jours pour cause de maladie ou
 
 d’accident, un certificat médical indiquant la durée présumée de l’absence doit être envoyé à la direction
@@ -520,8 +513,9 @@ correspondant au degré d’occupation en vigueur à la date où le droit prend 
 partielle intervient proportionnellement au 1/24 des leçons annuelles.
 Art. 38
 Droit supplétif
-Les dispositions de la législation sur le personnel sont applicables aux allocations pour enfants, aux
-allocations d’entretien et aux primes de fidélité.
+Les dispositions de la législation sur le personnel sont applicables aux allocations familiales [Teneur du 17.
+9. 2008], aux allocations d’entretien et aux primes de fidélité.
+
 4.2 Indemnisation de frais de déplacement et autres indemnités
 Art. 39
 La Direction de l’instruction publique règle l’indemnité de déplacement et d’autres indemnités par voie
@@ -534,9 +528,9 @@ nombre de leçons dispensées ainsi que du temps consacré aux autres volets du 
 enseignant.
 5.2 Degré d’occupation
 Art. 41
-
 Principe de versement du traitement
 Le traitement est versé en fonction du degré d’occupation.
+
 Art. 42
 Fixation du degré d’occupation
 1. Généralités
@@ -597,12 +591,12 @@ par une leçon hebdomadaire.
 des écoles supérieures.
 Art. 45a [Introduit le 19. 9. 2007]
 Indemnisation du corps enseignant
-
 1 Tout membre du corps enseignant de l’école obligatoire ou de l’école enfantine qui, en raison de
 
 mesures pédagogiques particulières selon l’ordonnance du 19 septembre 2007 régissant les mesures
 pédagogiques particulières à l’école enfantine et à l’école obligatoire (OMPP) [RSB 432.271.1] , voit sa
 charge de travail augmenter considérablement parce qu’il doit s’entretenir avec des spécialistes ou se
+
 déplacer d’un lieu de travail à l’autre, est indemnisé à raison de deux leçons par semaine au maximum.
 2 Les inspecteurs et inspectrices scolaires décident de la charge de travail exceptionnelle et du montant
 
@@ -666,7 +660,6 @@ jours ouvrés par année scolaire en fonction du degré d’occupation.
 3 En plus du maximum de congés payés visé à l’alinéa 2, la direction d’école peut accorder d’autres
 
 congés payés dans les cas suivants:
-
 a
 
 participation à une journée cantonale d’enseignants et d’enseignantes: un jour ouvré;
@@ -738,7 +731,6 @@ l’analyse, aux bilans de situation, à la promotion de l’apprentissage et à
 4 Ils collaborent dans le cadre de leur mandat aux examens de diplôme dans leur établissement ainsi
 
 qu’aux procédures d’admission et de passage.
-
 5 Ils sont tenus de participer à l’organisation de manifestations scolaires particulières.
 
 Art. 54
@@ -862,11 +854,11 @@ consignés par écrit. Chacun des interlocuteurs ou interlocutrices en prend con
 signature, et les documents sont versés au dossier personnel du collaborateur ou de la collaboratrice.
 Art. 66
 Procédure en cas de désaccord
-
 1 Les membres du corps enseignant et les directeurs ou directrices d’école qui considèrent les résultats
 
 de l’entretien comme inexacts ou contraires à la réalité peuvent, dans les dix jours suivant l’entretien, en
 demander la révision. Cette révision est réalisée dans le cadre d’un entretien dont le résultat est consigné
+
 par écrit.
 2 La révision au sens de l’alinéa 1 est menée par
 
@@ -928,9 +920,9 @@ assistent à des manifestations déclarées obligatoires.
 3 Il prend en principe à sa charge les frais de remplacement éventuels des membres du corps enseignant
 
 qui animent des manifestations de formation continue déclarées obligatoires. Si ces derniers perçoivent un
-
 honoraire, ils participent aux frais de remplacement en rétrocédant au plus la moitié de leurs honoraires.
 Art. 72
+
 Autres cours de formation continue
 1 Le canton peut, selon l’intérêt du service, prendre à sa charge l’intégralité ou une partie des coûts des
 
@@ -996,12 +988,12 @@ Admission ou rejet des demandes
 l’enseignement supérieur l’admission ou le rejet des demandes de congé de formation des enseignants et
 des enseignantes de l’école obligatoire et des jardins d’enfants qui exercent dans la partie germanophone
 du canton.
-
 2 La section compétente de l’Office de l’enseignement secondaire du 2e degré et de la formation
 
 professionnelle statue sur l’admission ou le rejet des demandes de congé de formation des enseignants et
 des enseignantes du cycle secondaire II et des écoles supérieures qui exercent dans la partie
 germanophone du canton.
+
 3 La commission des congés de formation pour la partie francophone du canton propose à l’Office de
 
 l’enseignement supérieur ou à la section compétente de l’Office de l’enseignement secondaire du 2e degré
@@ -1142,11 +1134,11 @@ porte préjudice à l’accomplissement soigneux et réglé de leur mandat.
 
 contribution durablement et considérablement. Sont également proscrites les activités annexes qui sont
 incompatibles avec l’activité d’enseignement.
-
 3 Les membres du corps enseignant sont tenus d’aviser l’autorité d’engagement de toutes les activités
 
 annexes rémunérées et de tous les faits pouvant nécessiter une autorisation. Les données
 particulièrement dignes de protection ou soumises au secret de fonction ne doivent pas être
+
 communiquées.
 Art. 86
 Autorisation obligatoire
@@ -1308,6 +1300,7 @@ par l’Office de l’enseignement secondaire du 2e degré et de la formation pr
 cycle secondaire II et les écoles supérieures.
 
 9.3 Traitement
+
 Art. 95
 1 L’annexe 2 définit les classes de traitement dans lesquelles sont rangées les fonctions de direction
 
@@ -1364,6 +1357,7 @@ retraite d’une décharge horaire selon l’ancienne réglementation.
 2 Au surplus, l’article 48, alinéas 2, 3, 4 et 5, est applicable.
 
 Art. 101
+
 Transfert dans le nouveau système de rémunération
 1 Les membres du corps enseignant qui, à l’entrée en vigueur de la présente ordonnance, doivent être
 
@@ -1404,12 +1398,14 @@ Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la Direction de l’instruction
 publique (OO INS) [RSB 152.221.181]:
 2. Ordonnance du 30 janvier 1985 sur les jardins d’enfants (OJE) [RSB 432.111]:
-3. Ordonnance du 4 août 1993 sur l’école obligatoire (OEO) [RSB 432.211.1] :
-4. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) [RSB 433.111]:
+3. Ordonnance du 4 août 1993 sur l’école obligatoire (OEO) Abrogée par O du 28. 5. 2008 sur l’école
+obligatoire (OEO); [RSB 432.211.1]:
+4. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) Abrogée par O du 7. 11.
+2007 sur les écoles moyennes (OEM); [RSB 433.121]:
 5. Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et
 l’orientation professionnelle (OFOP) [RSB 435.111]:
-6. Ordonnance du 5 avril 2005 sur les écoles cantonales de maturité spécialisée (OEMSp) [RSB
-433.515]:
+6. Ordonnance du 5 avril 2005 sur les écoles cantonales de maturité spécialisée (OEMSp) Abrogée
+par O du 7. 11. 2007 sur les écoles moyennes (OEM); [RSB 433.121]:
 Art. 105
 Abrogation d’un acte législatif
 L’ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE; RSB 430.251.0) est
@@ -1446,10 +1442,10 @@ aux articles 90 à 93
 1. Pool de direction
 1.1 La commune définit quelles sont les classes et unités d’enseignement qui doivent être dirigées à
 l’aide d’un pool de direction.
-
 1.2 La direction de l’école est tenue d’accomplir, à l’aide des ressources du pool de direction, ses
 tâches individuelles dans les domaines relevant de ses responsabilités ; ces tâches sont définies
 en détail par la commission scolaire dans un descriptif de poste.
+
 1.3 Le pool de direction est exprimé en pourcentages de degré d’occupation. Sa dimension est
 calculée à l’aide de la formule suivante :
 pool de direction en pourcentages de degré d’occupation
@@ -1475,7 +1471,8 @@ d’enseignantes selon la
 communication des programmes par
 école (à l’excl. des enseignants et
 des enseignantes spécialisés).
-Les chiffres rapportés au 1er juin pour le 1er août suivant sont déterminants pour le calcul du
+er
+Les chiffres rapportés au 1 juin pour le 1er août suivant sont déterminants pour le calcul du
 volume du pool de direction.
 La formule porte sur 39 semaines d’école par an. L’Office de l’enseignement préscolaire et
 obligatoire, du conseil et de l’orientation fixe le facteur de conversion à appliquer pour calculer le
@@ -1574,3 +1571,7 @@ obligatoire (OMPP); en vigueur dès le 1. 1. 2008
 ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 28.5.2008 O
 ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
+17.9.2008 O
+ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
+15.10.2008 O
+ROB 08–114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
