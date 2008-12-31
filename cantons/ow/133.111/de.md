@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/65657/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -181,9 +181,9 @@ AB über die Aufgaben und Gliederung der Departemente
 133.111
 
 – Zivilschutz,
-– Feuerwehr, Feuerpolizei (ohne baulicher Brandschutz), Feuerwehrkasse, Kaminfeger;
-d. ...24
-e. ...25
+– Feuerwehr, Feuerpolizei (Massnahmen bei erhöhter Brandgefahr), Feuerwehrkasse;24
+d. ...25
+e. ...26
 f. Sozialamt:
 1. Sozialhilfe mit:
 – Koordination privater und öffentlicher sozialer Tätigkeiten,
@@ -193,7 +193,7 @@ f. Sozialamt:
 2. Beratungen mit:
 – Suchtberatung,
 – Jugend- und Elternberatung,
-– Opferhilfe (Anlaufstelle),26
+– Opferhilfe (Anlaufstelle),27
 – Ehe- und Lebensberatung,
 – Beratung Betagter, Behinderter und psychisch Kranker,
 3. Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekinderaufsicht,
@@ -202,17 +202,17 @@ f. Sozialamt:
 6. Betreuung für Asylsuchende und Flüchtlinge.
 2
 
-Dem Sicherheits- und Justizdepartement sind zugewiesen:27
+Dem Sicherheits- und Justizdepartement sind zugewiesen:28
 a. Verhöramt:
 1. Staatsanwaltschaft, Jugendanwaltschaft,
 2. Strafuntersuchung, Opferhilfe (Entschädigung und Genugtuung),
 3. Administrativmassnahmen im Strassenverkehr;
-b. kantonaler Führungsstab;28
-c. Verkehrssicherheitszentrum Obwalden/Nidwalden:29
+b. kantonaler Führungsstab;29
+c. Verkehrssicherheitszentrum Obwalden/Nidwalden:30
 1. Zulassung von Personen und Fahrzeugen zum Strassenverkehr und
 zur Schifffahrt,
 2. Erhebung der Fahrzeug- und der Schiffssteuer.
-Art. 430
+Art. 431
 
 Volkswirtschaftsdepartement
 
@@ -227,8 +227,8 @@ a. Departementssekretariat:
 – Regierungskonferenz der Gebirgskantone (RKGK),
 – Europa,
 2. Wirtschaftsförderung,
-3. wirtschaftliche Landesversorgung,31
-4. Sekretariat der Kommission für strategische Planung und Aussenbeziehungen (KSPA);32
+3. wirtschaftliche Landesversorgung,32
+4. Sekretariat der Kommission für strategische Planung und Aussenbeziehungen (KSPA);33
 b. Volkswirtschaftsamt:
 1. Regionalpolitik, Investitionshilfe für das Berggebiet,
 2. Binnenmarkt (mit GATT/WTO [Welthandelsabkommen]), Submissionsvorschriften,
@@ -239,12 +239,12 @@ AB über die Aufgaben und Gliederung der Departemente
 133.111
 
 4. Wohnbau- und Eigentumsförderung,
-5. ...33
+5. ...34
 6. Statistik,
-7. Handelsregister, Stiftungsaufsicht, Amtsnotariat,34
-8. Grundstückerwerb durch Personen im Ausland,35
-9. Grundbuch und Vermessung,36
-10. GIS-Koordination, Landinformationssystem.37
+7. Handelsregister, Stiftungsaufsicht, Amtsnotariat,35
+8. Grundstückerwerb durch Personen im Ausland,36
+9. Grundbuch und Vermessung,37
+10. GIS-Koordination, Landinformationssystem.38
 c. Amt für Arbeit:
 1. Arbeitsrecht, Arbeitsmarkt,
 2. Arbeitsvermittlung, Arbeitslosenversicherung, Zivildiensteinsätze,
@@ -257,7 +257,8 @@ Fahrende,
 – Spielbanken und Spiellokale;
 6. Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze,
 7. Arbeitsinspektorat, Heimarbeit,
-8. baulicher Brandschutz,
+8. vorbeugender Brandschutz (ausgenommen Massnahmen bei
+erhöhter Brandgefahr),39
 9. Sonntagsruhe, Ladenöffnung,
 10. Eich- und Messwesen,
 11. Preiskontrolle,
@@ -269,7 +270,7 @@ d. Amt für Landwirtschaft und Umwelt:
 – Tierhaltung,
 – Milchwirtschaft,
 – Alpwirtschaft,
-– Pflanzenbau, Weinbau,38
+– Pflanzenbau, Weinbau,40
 – Ökologie,
 – Tier- und Gewässerschutz in der Landwirtschaft,
 – Bodenschutz in der Landwirtschaft,
@@ -277,9 +278,9 @@ d. Amt für Landwirtschaft und Umwelt:
 3. Strukturverbesserungen und Fördermassnahmen mit:
 – Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen,
 Umschulungsbeiträge, Wohnungsbau im ländlichen Raum,
-landwirtschaftliche Betriebsleiterwohnungen im Berggebiet),39
-– Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,40
-4. ...41
+landwirtschaftliche Betriebsleiterwohnungen im Berggebiet),41
+– Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,42
+4. ...43
 5. Bodenrecht und Pachtrecht,
 6. Allgemeine und ökologische Direktzahlungen mit:
 – Agrardatenerhebung,
@@ -288,12 +289,12 @@ landwirtschaftliche Betriebsleiterwohnungen im Berggebiet),39
 – Lärmschutz,
 – Störfallvorsorge, nichtionisierende Strahlen,
 – Abfallbewirtschaftung, Sonderabfälle,
-– wassergefährdende Flüssigkeiten,
 
 AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
+– wassergefährdende Flüssigkeiten,
 – qualitativer und quantitativer Gewässerschutz,
 – Bodenschutz,
 – umweltgefährdende Stoffe, Organismen,
@@ -305,7 +306,7 @@ Dem Volkswirtschaftsdepartement ist zugewiesen:
 a. Ausgleichskasse:
 Sozialversicherung (AHV, IV, EO, eingeschlossen Ergänzungsleistungen
 und Familienausgleichskasse);
-b. ...42
+b. ...44
 Art. 5
 
 Bildungs- und Kulturdepartement
@@ -316,7 +317,7 @@ a. Departementssekretariat:
 2. Ausbildungsbeiträge (Stipendien und Darlehen),
 3. kirchliche Angelegenheiten;
 b. Kulturabteilung:
-1. Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,43
+1. Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,45
 2. Kantonsbibliothek,
 3. Medienfragen;
 c. Sportabteilung:
@@ -336,15 +337,15 @@ e. Amt für Berufsbildung:
 2. berufliche Grundausbildung, Berufsmaturität,
 3. berufsorientierte und allgemeine Weiterbildung,
 4. Berufs- und Weiterbildungsberatung.
-Art. 644
+Art. 646
 
 Bau- und Raumentwicklungsdepartement
 
 Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende
 Aufgabenbereiche zugeteilt:
-a. Departementssekretariat:45
+a. Departementssekretariat:47
 1. departementaler Rechtsdienst,
-2. Baukoordination;46
+2. Baukoordination;48
 
 AB über die Aufgaben und Gliederung der Departemente
 
@@ -385,7 +386,7 @@ Gewässerrevitalisierung);
 12. Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und
 Erschliessungsreglementen),
 13. Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
-14. ...47
+14. ...49
 15. Verkehrsplanung mit:
 – Leistungsangebot im öffentlichen und privaten Verkehr (Schiene
 und Strasse),
@@ -413,7 +414,7 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Aufgaben und Gliederung der
-Departemente vom 15. September 199848 werden aufgehoben.
+Departemente vom 15. September 199850 werden aufgehoben.
 Art. 9
 
 Inkrafttreten
@@ -469,14 +470,18 @@ Diese Ausführungsbestimmungen treten auf den 1. Juli 2002 in Kraft.
 46
 47
 48
+49
+50
 
 ABl 2002, 859; geändert durch Nachtrag vom 16. Juni 2003, in Kraft rückwirkend seit
 1. Juni 2003 (ABl 2003, 719), Nachtrag vom 16. Dezember 2003, in Kraft seit 1. Januar
 2004 (ABl 2003, 1526), Nachtrag vom 21. September 2004, in Kraft seit 1. Januar
 2005, Art. 2 Abs. 1 Bst. a seit 1. Juli 2004 (ABl 2004, 1199), Nachtrag vom 18. Oktober
 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1358), Nachtrag vom 10. Juni 2008, in
-Kraft seit 1. Juli 2008 (ABl 2008, 1018), und Nachtrag vom 12. August 2008, in Kraft
-seit 1. November 2008 (ABl 2008, 1539)
+Kraft seit 1. Juli 2008 (ABl 2008, 1018), Nachtrag vom 12. August 2008, in Kraft seit
+1. November 2008 (ABl 2008, 1539), und die Ausführungsbestimmungen zum
+Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 2004
+/ Anhang 2013)
 GDB 133.11
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
@@ -499,6 +504,7 @@ Geändert durch Nachtrag vom 21. September 2004
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 21. September 2004
 Fassung von Ziff. 2 gemäss Nachtrag vom 10. Juni 2008
+Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 1)
 Aufgehoben durch Nachtrag vom 16. Juni 2003
 Aufgehoben durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 21. September 2004
@@ -513,6 +519,7 @@ Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 18. Oktober 2005
 Eingefügt durch Nachtrag vom 18. Oktober 2005
 Eingefügt durch Nachtrag vom 18. Oktober 2005
+Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 1)
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
 Eingefügt durch Nachtrag vom 10. Juni 2008
