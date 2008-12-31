@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/128717/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -31,9 +31,9 @@ Konstituierende Sitzung
 
 Sitzung eingeladen.
 2 Der Regierungsrat erstattet Bericht über den Verlauf und die Ergebnisse der Gesamterneuerung.
-3 Der Grosse Rat entscheidet sofort auf Antrag der bisherigen Justizkommission [Fassung vom 9. 2. 2004]
+3 Der Grosse Rat erwahrt auf Antrag der bisherigen Justizkommission die Ergebnisse der
 
-über die Gültigkeit von angefochtenen Wahlen.
+Grossratswahlen. [Fassung vom 10. 4. 2008]
 Art. 3
 Vereidigung
 1 Jedes Ratsmitglied legt den Eid oder das Gelübde ab.
@@ -613,9 +613,7 @@ erweitert, die nicht in der Justizkommission vertreten sind (Art. 20 Abs. 2). [F
 
 Ämter der Mitglieder dieser Behörden. Sie orientiert den Grossen Rat über die Bewilligungen. [Eingefügt
 am 1. 11. 1993]
-6 Sie behandelt Beschwerden gegen die Ergebnisse kantonaler Wahlen und Abstimmungen und stellt
-
-dem Grossen Rat Antrag. [Eingefügt am 17. 6. 1996]
+6 ... [Aufgehoben am 10. 4. 2008]
 7 Sie beschliesst, vorbehältlich des Zugrechts des Grossen Rates, über die Bildung, Aufhebung oder
 
 Gebietsveränderung von Gemeinden nach den Vorschriften der Gemeindegesetzgebung. [Eingefügt am
@@ -644,7 +642,6 @@ Umsetzung der Empfehlungen.
 2.4 Parlamentarische Untersuchungskommission
 Art. 25
 Einsetzung
-
 1 Bedürfen Vorkommnisse von grosser Tragweite in der Kantonsverwaltung [Fassung vom 9. 2. 2004] der
 
 besonderen Klärung durch den Grossen Rat, kann zur Ermittlung der Sachverhalte, zur Beschaffung
@@ -1421,3 +1418,5 @@ Gemeindegesetz, BAG 05–14 (II.), in Kraft am 1. 5. 2005
 Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
 13.6.2005 G
 BAG 05–137, in Kraft am 1. 6. 2006
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009

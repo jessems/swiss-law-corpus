@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/128717/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -31,9 +31,9 @@ constitutive.
 2 Le Conseil-exécutif présente un rapport sur le déroulement et sur les résultats du renouvellement
 
 général.
-3 Le Grand Conseil statue immédiatement sur la validité des élections contestées, sur proposition de la
+3 Le Grand Conseil valide les résultats de son élection sur proposition de la Commission de justice
 
-Commission de justice [Teneur du 9. 2. 2004] sortante.
+sortante. [Teneur du 10. 4. 2008]
 Art. 3
 Assermentation
 1 Tous les députés prêtent serment ou font la promesse.
@@ -610,9 +610,7 @@ chacun des groupes parlementaires qui ne sont pas représentés au sein de la Co
 
 charges publiques sur proposition desdits tribunaux. Elle informe le Grand Conseil de ces autorisations.
 [Introduit le 1. 11. 1993]
-6 Elle traite les recours formés contre les résultats des élections et votations cantonales et présente une
-
-proposition au Grand Conseil. [Introduit le 17. 6. 1996]
+6 ... [Abrogé le 10. 4. 2008]
 7 Elle décide, sous réserve du droit d'évocation du Grand Conseil, de la création, de la suppression et de
 
 la modification du territoire de communes selon les prescriptions de la législation sur les communes.
@@ -1038,6 +1036,7 @@ Les membres du Grand Conseil, les commissions et les groupes parlementaires peuv
 mandats et déposer des interventions et des initiatives parlementaires.
 2. Mandat, motion et postulat [Teneur du 26. 3. 2002]
 Art. 52b [Introduit le 26. 3. 2002]
+Mandat
 1 Le Grand Conseil peut donner au Conseil-exécutif des mandats portant sur la conception et le contenu
 
 du budget, du plan intégré «mission-financement» et du rapport de gestion.
@@ -1404,3 +1403,5 @@ ROB 05–43 (art. 71); L sur le statut particulier du Jura bernois et sur la min
 bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1. 2006
 13.6.2005 L
 ROB 05–137, en vigueur dès le 1. 6. 2006
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
