@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18504/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -50,8 +50,9 @@ Gemeindesteuern – G
 
 3
 
-Die Freiburger Kantonalbank entrichtet die Liegenschaftssteuer nach
-Artikel 13; dies gilt auch für die Bankliegenschaften.
+Die Kantonalbank und die Gemeindesparkassen entrichten die
+Liegenschaftssteuer nach Artikel 13; dies gilt auch für die
+Bankliegenschaften.
 4
 Einrichtungen
 der
@@ -105,7 +106,6 @@ Steuerfüsse
 a) der Einkommens- und Vermögenssteuer
 1 Der Steuerfuss der Einkommens- und Vermögenssteuer darf 100 % der
 einfachen Kantonssteuer nicht übersteigen.
-
 2
 
 Gemeindesteuern – G
@@ -127,11 +127,9 @@ b) der Gewinn- und Kapitalsteuer
 1 Der Steuerfuss der Gewinn- und Kapitalsteuer wird in den Grenzen des
 
 Artikels 4 Abs. 1 festgesetzt.
-
 2 Die Steuerfüsse der Gewinn- und Kapitalsteuer dürfen nicht verschieden
 
 sein.
-
 Art. 6–8
 ...
 Art. 9
@@ -211,27 +209,16 @@ Staat von der Liegenschaftssteuer befreit.
 
 Gemeindesteuern – G
 
+Art. 14
+…
+
 632.1
 
-Art. 14
 Personalsteuer
-1 Die Gemeinden können eine auf sämtliche Steuerpflichtigen (natürliche
-oder juristische Personen), die in der Gemeinde wohnhaft sind oder sich
-hier seit mehr als drei Monaten aufhalten, anwendbare Personalsteuer
-erheben.
-2 Diese Steuer kann auf 5 Franken bis 50 Franken festgesetzt werden.
-3 Von der Personalsteuer sind befreit:
-a) Personen, die das 20. Altersjahr noch nicht zurückgelegt haben;
-b) verheiratete Frauen;
-c) Lehrlinge und Studenten ohne steuerbares Einkommen;
-d) offensichtlich unbemittelte Personen.
-4 Es findet keine interkommunale Verteilung der Personalsteuer statt.
+
 Art. 15
-
 Erbschafts- und Schenkungssteuer
-
 1 Die Gemeinden können auf der Erbschafts- und Schenkungssteuer für
-
 unentgeltliche Zuwendungen unter Lebenden oder von Todes wegen eine
 Zusatzabgabe erheben bis zur Höhe des Satzes nach dem Gesetz über die
 Erbschafts- und Schenkungssteuer.
@@ -252,19 +239,14 @@ Die Gemeinden können Zusatzabgaben auf den Handänderungssteuern für
 Übertragungen von in ihrem Gebiet gelegenen Grundstücken erheben, und
 zwar bis zur Höhe des Satzes, der im Gesetz über die Handänderungs- und
 Grundpfandrechtssteuern festgesetzt ist.
-
-5
-
-Gemeindesteuern – G
-
-632.1
-
 Art. 17
 Sondersteuer auf Liegenschaften
-1 Die Gemeinden können Zuschläge zur kantonalen Sondersteuer auf
+Die Gemeinden können Zuschläge zur kantonalen Sondersteuer auf
 Liegenschaften von Gesellschaften, Vereinen und Stiftungen erheben.
 2 Der Steuerfuss dieser Steuer darf höchstens 50 Rappen pro Franken
 Staatssteuer betragen.
+1
+
 Art. 18
 Grundstückgewinnsteuer
 Die
@@ -278,16 +260,17 @@ Grundstückgewinnsteuer von 60 Rappen pro Franken der vom Staat
 erhobenen Steuer.
 Art. 19 und 20
 ...
+5
+
+Gemeindesteuern – G
+
+632.1
+
 Art. 21
-
 Feuerwehrpflichtersatz
-
 1 Die Gemeinden können eine jährliche Feuerwehrpflichtersatzabgabe nach
-
 Massgabe der Bestimmungen des Gesetzes über die Feuerpolizei erheben.
-
 2 Diese Abgabe kann so lange erhoben werden, als die Feuerwehrpflicht
-
 besteht.
 Art. 22
 ...
@@ -309,18 +292,11 @@ d) eine Steuer auf dem Wander- oder zeitweiligen Gewerbe;
 e) eine Hundesteuer.
 2 Der Staatsrat kann ihnen die Befugnis zur Erhebung weiterer Abgaben
 erteilen.
-
-6
-
-Gemeindesteuern – G
-
-632.1
-
 Art. 24
 Gemeindereglemente
-Die in den Artikeln 14 und 23 vorgesehenen Steuern und Taxen bilden
-Gegenstand eines Gemeindereglementes, das der für die Gemeinden
-zuständigen Direktion 1) zur Genehmigung zu unterbreiten ist.
+Die in Artikel 23 vorgesehenen Steuern und Taxen bilden Gegenstand
+eines Gemeindereglements, das der für die Gemeinden zuständigen
+Direktion 1) zur Genehmigung unterbreitet werden muss.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Art. 25
@@ -331,6 +307,13 @@ Gewässerverbauungen, Sanierungen, Wasserversorgungen können die
 Gemeinden eine zeitweilige Abgabe erheben.
 2 Diese Abgabe trifft die Grundeigentümer im Verhältnis zu dem von
 jedem einzelnen aus den ausgeführten Arbeiten erzielten Nutzen.
+
+6
+
+Gemeindesteuern – G
+
+632.1
+
 Art. 26
 Frondienste
 Die Gemeinden können allgemeine Frondienste verordnen. Sie können von
@@ -352,12 +335,6 @@ b) für die Besoldung der Lehrer und Lehrerinnen.
 2…
 3 Alle übrigen Schulauslagen, die nicht durch Erträge besonderer
 Stiftungen gedeckt werden, sind aus der Gemeindekasse zu bestreiten und
-7
-
-Gemeindesteuern – G
-
-632.1
-
 dürfen unter keinen Umständen Gegenstand einer besonderen Steuer
 bilden.
 Art. 35–37
@@ -374,6 +351,13 @@ oder
 Steuersatzes
 sind
 die
+
+7
+
+Gemeindesteuern – G
+
+632.1
+
 Gemeindeversammlung oder der Generalrat und die Versammlung des
 Schulkreises zuständig.
 2 Die Einberufung der Versammlung oder des Generalrates enthält den
@@ -399,31 +383,28 @@ besonderen Steuern selbst vornehmen . Die Gemeinden bestimmen den
 Steuerwert von Liegenschaften, die in Anwendung des Gesetzes über die
 Kantonssteuern von den Steuern befreit, jedoch aufgrund des vorliegenden
 Gesetzes der Steuerpflicht unterstellt sind.
-
-8
-
-Gemeindesteuern – G
-
-632.1
-
 2 Sie erstellen alljährlich das Bezugsrodel und stellen den Steuerpflichtigen
-
 die Steuerrechnung zu.
-Die Gemeindesteuern können auf Grund einer Vereinbarung mit den
+3 Die Gemeindesteuern können auf Grund einer Vereinbarung mit den
 interessierten Gemeinden von der Kantonalen Steuerverwaltung bezogen
 werden.
 4 Die Veranlagung und die Erhebung der Zusatzabgaben auf den
 Handänderungssteuern für Grundstückübertragungen und auf den
 Erbschafts- und Schenkungssteuern werden durch die Spezialgesetzgebung
 geregelt.
-3
-
 Art. 42
 Rechtsmittel
 1 Unter Vorbehalt von Absatz 1bis kann die steuerpflichtige Person innert
 30 Tagen seit Eröffnung der Veranlagung oder der Steuerrechnung bei der
 Gemeindebehörde Einsprache erheben.
+8
+
+Gemeindesteuern – G
+
+632.1
+
 1bis Werden die Gemeindesteuern durch die Kantonale Steuerverwaltung
+
 bezogen, so sind die Rechtsmittel anwendbar, die für die entsprechenden
 Kantonssteuern gelten.
 2 Der Einspracheentscheid ist durch Beschwerde an das Kantonsgericht
@@ -448,13 +429,6 @@ fest, ausser der Bezug erfolgt durch die Kantonale Steuerverwaltung.
 Bezug ausschliesslich die Bestimmungen für die entsprechenden
 Kantonssteuern anwendbar.
 3 Im Übrigen gelten die Vorschriften für die Kantonssteuer sinngemäss.
-
-9
-
-Gemeindesteuern – G
-
-632.1
-
 Art. 45
 b) Ausnahme
 Für den Bezug der ausschliesslich der Gemeinde zustehenden Steuern setzt
@@ -471,10 +445,20 @@ Beschwerdebehörden sind vollstreckbaren Urteilen im Sinne von Artikel
 80 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und
 Konkurs gleichgestellt.
 Art. 47
+
 Gesetzliches Pfandrecht
+
 1 Auf den der Steuer unterliegenden Grundstücken besteht ein gesetzliches
+
 Grundpfandrecht gleich wie bei den entsprechenden Kantonssteuern.
+9
+
+Gemeindesteuern – G
+
+632.1
+
 2 Die Bezahlung der Liegenschaftssteuer wird für die 2 vorangehenden und
+
 für das laufende Steuerjahr durch ein gesetzliches Pfandrecht gemäss
 Artikel 324 EGZGB sichergestellt.
 Art. 47a
@@ -499,29 +483,24 @@ abgeändert durch Gesetz vom 7. Mai 1926;
 – das Gesetz vom 8. Mai 1930 zur Revision des Artikels 14 des
 revidierten Gesetzes vom 2. Mai 1922 über die Gemeinde- und
 Pfarreisteuern;
-10
-
-Gemeindesteuern – G
-
-–
-–
-–
-–
-
-632.1
-
-das Gesetz vom 8. Mai 1945 zur Abänderung der Artikel 5 und 20 des
+– das Gesetz vom 8. Mai 1945 zur Abänderung der Artikel 5 und 20 des
 Gesetzes vom 7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
-das Gesetz vom 9. Mai 1946 betreffend Ergänzung des Gesetzes vom
+– das Gesetz vom 9. Mai 1946 betreffend Ergänzung des Gesetzes vom
 7. Mai 1926 über die Gemeinde- und Pfarreisteuern;
-der Artikel 93 des Gesetzes vom 11. Mai 1950 über die Staatssteuern;
-der Artikel 9 Abs. 3 und 4 des Tarifs über die
+– der Artikel 93 des Gesetzes vom 11. Mai 1950 über die Staatssteuern;
+– der Artikel 9 Abs. 3 und 4 des Tarifs über die
 Einregistrierungsgebühren vom 4. Mai 1934.
-
 Art. 49
 1 Der Staatsrat ist mit der Veröffentlichung und der Promulgierung dieses
 Gesetzes beauftragt. 1)
 2 Das Gesetz kann rückwirkend in Kraft gesetzt werden.
+
+10
+
+Gemeindesteuern – G
+
+632.1
+
 1) Datum des Inkrafttretens: 1. Januar 1964; ausgenommen sind die Artikel 1 bis
 
 11 und 34 bis 37, die am 1. Januar 1963 in Kraft getreten sind (StRB
