@@ -3,50 +3,63 @@ jurisdiction: "BS"
 number: "812.810"
 title: "Verordnung zum Bundesgesetz über die Sicherheit von technischen Einrichtungen und Geräten"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/16672/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.810/versions/4138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3856"
-format: "pdf"
+format: "lexwork"
 ---
-
-Sicherheit von technischen Einrichtungen: V zum BG
 
 812.810
 
-Verordnung zum Bundesgesetz über die Sicherheit
-von technischen Einrichtungen und Geräten
-Vom 31. Juli 1990
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 6 des
-Bundesgesetzes über die Sicherheit von technischen Einrichtungen
-und Geräten vom 19. März 19761) sowie auf § 2 des Organisationsgesetzes vom 22. April 19762), beschliesst:
-Zuständigkeit
-§ 1.3) Der Vollzug des Bundesgesetzes über die Sicherheit von technischen Einrichtungen und Geräten vom 19. März 1976 (STEG) obliegt
-unter der Oberaufsicht des Wirtschafts- und Sozialdepartementes folgenden Amtsstellen:
-a) generell dem Amt für Wirtschaft und Arbeit (AWA);
-b) der Kantonspolizei für Meldungen gemäss Art. 10 der Verordnung
-des Bundesrates über die Sicherheit von technischen Einrichtungen und Geräten (STEV) vom 21. Dezember 1977.
-2
-Das Amt für Wirtschaft und Arbeit (AWA) kann andere Verwaltungsstellen des Kantons für bestimmte Vollzugsaufgaben beiziehen.
-3
-Die gemäss Art. 10 STEV zu erstattenden Meldungen sowie entsprechende Gerichtsurteile sind dem Amt für Wirtschaft und Arbeit
-(AWA) in Kopie zur Kenntnis zu bringen.
-Rechtsmittel
-§ 2.4) Gegen in Anwendung dieser Verordnung ergangene Verfügungen des Amtes für Wirtschaft und Arbeit (AWA) kann nach den Bestimmungen der §§ 41ff. des Organisationsgesetzes rekurriert werden.
-Schlussbestimmung
-§ 3. Diese Verordnung ist zu publizieren; sie wird mit dem Datum der
-Publikation wirksam.5)
+Verordnung zum Bundesgesetz über die Sicherheit von technischen Einrichtungen und Geräten
 
-1)
-2)
-3)
+Vom 31. Juli 1990 (Stand 1. Januar 2009)
 
-SR 819.1.
-SG 153.100.
-§§ 1 und 2: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)»
-eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche
-Bezeichnung: «Gewerbe-Inspektorat». Dieser Name geändert durch RRB
-vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit
-(KIGA)».
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 1. 2006 72
+gestützt auf Art. 6 des Bundesgesetzes über die Sicherheit von technischen Einrichtungen und Geräten vom 19. März 1976[^1] sowie auf § 2 des Organisationsgesetzes vom 22. April 1976[^2],
+
+beschliesst:
+
+###### § 1 Zuständigkeit
+
+<sup>1</sup> Der Vollzug des Bundesgesetzes über die Sicherheit von technischen Einrichtungen und Geräten vom 19. März 1976 (STEG) obliegt unter der Oberaufsicht des Departements für Wirtschaft, Soziales und Umwelt folgenden Amtsstellen: \*
+
+- a) generell dem Amt für Wirtschaft und Arbeit (AWA)[^3];
+- b) der Kantonspolizei für Meldungen gemäss Art. 10 der Verordnung des Bundesrates über die Sicherheit von technischen Einrichtungen und Geräten (STEV) vom 21. Dezember 1977.
+
+<sup>2</sup> Das Amt für Wirtschaft und Arbeit (AWA)[^4] kann andere Verwaltungsstellen des Kantons für bestimmte Vollzugsaufgaben beiziehen.
+
+<sup>3</sup> Die gemäss Art. 10 STEV zu erstattenden Meldungen sowie entsprechende Gerichtsurteile sind dem Amt für Wirtschaft und Arbeit (AWA)[^5] in Kopie zur Kenntnis zu bringen.
+
+###### § 2 Rechtsmittel
+
+<sup>1</sup> Gegen in Anwendung dieser Verordnung ergangene Verfügungen des Amtes für Wirtschaft und Arbeit (AWA)[^6] kann nach den Bestimmungen der §§ 41ff. des Organisationsgesetzes rekurriert werden.
+
+###### § 3 Schlussbestimmung
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird mit dem Datum der Publikation wirksam.[^7]
+
+KB 08.08.1990
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 31.07.1990 | 08.08.1990 | Erlass | Erstfassung | KB 08.08.1990 |
+| 09.12.2008 | 01.01.2009 | § 1 Abs. 1 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.07.1990 | 08.08.1990 | Erstfassung | KB 08.08.1990 |
+| § 1 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+
+[^1]: Dieses Bundesgesetz wurde aufgehoben. Neu gilt jetzt das Bundesgesetz über die Produktesicherheit (PrSG) vom 12. Juni 2009, SR 930.11.
+[^2]: SG 153.100.
+[^3]: § 1 Abs. 1: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung: «Gewerbe-Inspektorat». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
+[^4]: § 1 Abs. 2: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung: «Gewerbe-Inspektorat». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
+[^5]: § 1 Abs. 3: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung: «Gewerbe-Inspektorat». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
+[^6]: § 2: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingeführt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung: «Gewerbe-Inspektorat». Dieser Name geändert durch RRB vom 13. 1. 1998 in «Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)».
+[^7]: Wirksam seit 8. 8. 1990.
