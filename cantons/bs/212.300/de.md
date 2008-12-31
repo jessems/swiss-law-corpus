@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.300"
 title: "Verordnung in Ausführung von § 98 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "1929-04-30"
-source: "https://www.lexfind.ch/tolv/17458/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/17459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4028"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ Der Regierungsrat des Kantons Basel-Stadt, in Ausführung von § 98
 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, verordnet, was folgt:
 § 1. Die von der Vormundschaftsbehörde nach § 96 des Einführungsgesetzes in Verwahrung genommenen oder in sichere Dritthand übergebenen Wertbestände und die Buchführung über diese Wertbestände
 sind alljährlich nach Massgabe dieser Verordnung zu revidieren.
-§ 2. Die Revision erfolgt durch ein oder mehrere Mitglieder der Justizkommission oder im Auftrag des Departements durch einen andern
-Sachverständigen, zu dessen Bestellung die Justizkommission ihre Zustimmung zu erteilen hat.
+§ 2.2) Die Revision erfolgt im Auftrag des Departements für Wirtschaft, Soziales und Umwelt durch eine oder einen Sachverständigen.
 § 3. Die Revision hat sich auf das Vorhandensein der sämtlichen
 Wertsachen zu erstrecken, sei es, dass diese Wertsachen in Werttiteln,
 sei es, dass sie in andern Wertgegenständen bestehen.
@@ -34,17 +33,18 @@ Schirmladenbuch und die von den Vormündern und Beiständen unterzeichneten oder
 übergeben worden sind.
 § 6. Bei der Revision ist jeweils auch zu prüfen, ob die vorhandenen
 Mündelgeldanlagen den gesetzlichen Vorschriften entsprechen.
-§ 7. Über das Ergebnis der Revision ist der Justizkommission ein
-schriftlicher Bericht zu erstatten. Enthält der Bericht Beanstandungen,
-so wird das Justizdepartement nach Anhörung der Vormundschaftsbehörde aufgrund der Beratungen der Justizkommission die erforderlichen Weisungen erteilen.
+§ 7.3) Über das Ergebnis der Revision ist dem Departement für Wirtschaft, Soziales und Umwelt ein schriftlicher Bericht zu erstatten. Enthält der Bericht Beanstandungen, so wird das Departement für Wirtschaft, Soziales und Umwelt nach Anhörung der Vormundschaftsbehörde die erforderlichen Weisungen erteilen.
 Diese Verordnung ist zu publizieren; sie tritt sofort in Kraft und
 Wirksamkeit.
 
 1)
 
 Vom BR genehmigt am 21. 5. 1929.
+§§ 2 und 7 in der Fassung von § 3 Ziff. 17 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+3)
+§ 7: Siehe Fussnote 2.
+2)
 
 1
-1. 5. 1998
-
-49
+1. 1. 2009 81
