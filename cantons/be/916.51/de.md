@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.51"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2006-08-15"
-source: "https://www.lexfind.ch/tolv/100773/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/100784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19650"
 format: "pdf"
 ---
@@ -195,9 +195,9 @@ Bieneninspektorinnen und -inspektoren vorgenommen werden.
 
 Durchführung der Reinigung und der Desinfektion ohne Anspruch auf Entschädigung durch die
 Tierseuchenkasse mitzuarbeiten.
-3 Flüssige und feste Abgänge aus verseuchten Betrieben sind im Einvernehmen mit dem Amt für
+3 Flüssige und feste Abgänge aus verseuchten Betrieben sind im Einvernehmen mit dem Amt für Wasser
 
-Gewässerschutz und Abfallwirtschaft zu beseitigen.
+und Abfall (AWA) [Fassung vom 29. 10. 2008] zu beseitigen.
 Art. 20
 Kosten für Bekämpfungsmassnahmen
 Soweit die Kosten für Bekämpfungsmassnahmen vom Staat zu tragen sind, gehen sie zulasten der
@@ -336,8 +336,8 @@ VII. Rechtspflege
 Art. 32
 1 Verfügungen des Kantonalen Veterinärdienstes und der ihm nachgeordneten tierseuchenpolizeilichen
 
-Organe können innert 30 Tagen mit Verwaltungsbeschwerde bei der Volkswirtschaftsdirektion
-angefochten werden.
+Organe können innert 30 Tagen mit Beschwerde [Fassung vom 29. 10. 2008] bei der
+Volkswirtschaftsdirektion angefochten werden.
 2 Das Verfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
 
 Verwaltungsrechtspflege [BSG 155.21].
@@ -366,3 +366,8 @@ BAG 03–97, in Kraft am 1. 1. 2004
 Abfallverordnung, BAG 04–21 (Art. 40), in Kraft am 1. 6. 2004
 31.5.2006 V
 BAG 06–73, in Kraft am 15. 8. 2006
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
+Kraft am 1. 1. 2009
