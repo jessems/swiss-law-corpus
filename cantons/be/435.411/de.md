@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/114521/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -562,9 +562,9 @@ Erziehungsdirektion,
 
 l
 
-ernennt die Rektorin oder den Rektor,
+stellt die Rektorin oder den Rektor an, [Fassung vom 2. 4. 2008]
 
-m ernennt die Departementsleiterinnen und -leiter,
+m stellt die Departementsleiterinnen und -leiter an, [Fassung vom 2. 4. 2008]
 n
 
 erlässt die Studien- und Prüfungsreglemente,
@@ -899,10 +899,9 @@ Beschwerde bei der Erziehungsdirektion erhoben werden.
 2 Gegen andere Verfügungen, die in Anwendung dieses Gesetzes ergehen, kann Beschwerde bei der
 
 Rekurskommission der Berner Fachhochschule erhoben werden.
-3 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde bei der Erziehungsdirektion
+3 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde beim Verwaltungsgericht
 
-erhoben werden. Diese entscheidet endgültig, soweit nicht nach den Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege die Verwaltungsgerichtsbeschwerde zulässig ist.
+geführt werden. [Fassung vom 10. 4. 2008]
 4 Bei Beschwerden gegen Ergebnisse von Prüfungen ist die Rüge der Unangemessenheit unzulässig.
 5 Der Regierungsrat erlässt Bestimmungen über die Organisation der Rekurskommission und die Wahl
 
@@ -1040,3 +1039,7 @@ BAG 03–114; in Kraft am 1. 1. 2004
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 27.3.2007 G
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
+2.4.2008 G
+Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
