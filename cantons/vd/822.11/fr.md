@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11"
 title: "LOI sur l'emploi"
 lang: "fr"
-version: "2008-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ec2db4f8-1e8c-45a3-9076-5dfbb46c304b/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6904c290-5938-4005-abae-ee5c8e8828b1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20296"
 format: "portal-html"
 ---
@@ -743,31 +743,31 @@ décrète
 
 ###### Art. 83 Procédure en matière d'assurances sociales[^80]
 
-<sup>1</sup> Les décisions rendues par les ORP en application de la LACI[^2] peuvent faire l'objet d'une opposition auprès du Service dans les 30 jours dès notification.
+<sup>1</sup> Les décisions rendues par les ORP en application de la LACI[^2] peuvent faire l'objet d'une opposition auprès du Service.
 
-<sup>2</sup> Les décisions rendues par le Service en application de la LAA[^5] peuvent faire l'objet d'une opposition auprès du Service dans les 30 jours dès notification.
+<sup>2</sup> Les décisions rendues par le Service en application de la LAA[^5] peuvent faire l'objet d'une opposition.
 
-<sup>3</sup> Les décisions sur opposition peuvent faire l'objet d'un recours au Tribunal des assurances.
+<sup>3</sup> …
 
-###### Art. 84 Recours internes[^81]
+###### Art. 84 Recours administratifs[^81]
 
-<sup>1</sup> Les décisions rendues en application du titre II, chapitre 3, de la présente loi peuvent faire l'objet d'un recours auprès du Service dans les 30 jours dès notification.
+<sup>1</sup> Les décisions rendues en application du titre II, chapitre 3, de la présente loi peuvent faire l'objet d'un recours auprès du Service.
 
-<sup>2</sup> Les décisions rendues en application du titre III, chapitre 1, article 46 de la loi peuvent faire l'objet d'un recours auprès du Département dans les 30 jours dès notification.
+<sup>2</sup> Les décisions rendues en application du titre III, chapitre 1, article 46 de la loi peuvent faire l'objet d'un recours auprès du Département.
 
-<sup>3</sup> La loi vaudoise sur la juridiction et la procédure administratives (LJPA) est applicable pour le surplus.
+<sup>3</sup> La loi sur la procédure administrative[^82] est applicable.
 
-###### Art. 85 Recours externes[^82]
+###### Art. 85 Recours externes[^83]
 
-<sup>1</sup> Les décisions rendues en application de la LSE, de la LTr, de la LTrD, de la LTN, de la LEtr et des dispositions fédérales applicables en matière de mesures d'accompagnement (art. 67), ainsi que les décisions rendues sur recours par le Service en application du titre II, chapitre 3, de la présente loi, peuvent faire l'objet d'un recours auprès de la Cour de droit administratif et public du canton dans les 30 jours dès notification.
+<sup>1</sup> La loi sur la procédure administrative[^82] est applicable aux décisions rendues en application de la LSE[^1] , de la LTr[^84] , de la LTrD[^9] , de la LTN[^64] , de la LEtr et des dispositions fédérales applicables en matière de mesures d'accompagnement (art. 67), à la procédure de recours auprès du Service en application du titre II, chapitre 3, ainsi qu'aux recours contre lesdites décisions.
 
-<sup>2</sup> La loi vaudoise sur la juridiction et la procédure administratives (LJPA) est applicable pour le surplus. Sont en outre réservées les législations spéciales applicables au domaine considéré, lorsqu'elles contiennent des dispositions spécifiques de procédure de recours devant l'autorité judiciaire.
+<sup>2</sup> …
 
 # Titre VII Disposition pénale
 
-###### Art. 86 Disposition pénale[^83]
+###### Art. 86 Disposition pénale[^85]
 
-<sup>1</sup> Les infractions aux dispositions de la présente loi relatives au RI (Revenu d'insertion - Insertion professionnelle) et au logement sont passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément à la loi cantonale sur les contraventions (LContr)[^84] .
+<sup>1</sup> Les infractions aux dispositions de la présente loi relatives au RI (Revenu d'insertion - Insertion professionnelle) et au logement sont passibles d'une amende de vingt mille francs au plus. Elles sont réprimées conformément à la loi cantonale sur les contraventions (LContr)[^86] .
 
 <sup>2</sup> Demeurent réservées les sanctions prévues par les législations spécifiques.
 
@@ -865,11 +865,11 @@ décrète
 [^79]: Historique: Modif. 7 du 28.10.2008 (Abrogation Art. 82; entrée en vigueur au 01.01.2009)
 [^80]: Historique: Modif. 3 du 12.06.2007 (Modification Al. t; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 5 du 06.05.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009) / Modif. 7 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009)
 [^81]: Historique: Modif. 7 du 28.10.2008 (Modification Art. 84; entrée en vigueur au 01.01.2009)
-[^82]: Historique: Modif. 4 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 01.07.2008 (Modification Art. 85; entrée en vigueur au 01.11.2008) / Modif. 7 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^83]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008) / Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^84]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^85]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[^86]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^82]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^83]: Historique: Modif. 4 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 6 du 01.07.2008 (Modification Art. 85; entrée en vigueur au 01.11.2008) / Modif. 7 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^84]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[^85]: Historique: Modif. 6 du 01.07.2008 (Modification Al. 1; entrée en vigueur au 01.11.2008) / Modif. 9 du 01.11.2011 (Introduction Art. 1, Al. 1 bbis; entrée en vigueur au 01.04.2012; Introduction Art. 19a; entrée en vigueur au 01.04.2012; Introduction Art. 19b; entrée en vigueur au 01.04.2012; Introduction Art. 19c; entrée en vigueur au 01.04.2012; Introduction Art. 19d; entrée en vigueur au 01.04.2012; Introduction Art. 19e; entrée en vigueur au 01.04.2012; Introduction Art. 19g; entrée en vigueur au 01.04.2012; Introduction Art. 19h; entrée en vigueur au 01.04.2012; Introduction Art. 19i; entrée en vigueur au 01.04.2012; Introduction Art. 19j; entrée en vigueur au 01.04.2012; Introduction Art. 19k; entrée en vigueur au 01.04.2012; Introduction Art. 19l; entrée en vigueur au 01.04.2012; Introduction Art. 19m; entrée en vigueur au 01.04.2012; Introduction Art. 19n; entrée en vigueur au 01.04.2012; Introduction Art. 19o; entrée en vigueur au 01.04.2012; Introduction Art. 19p; entrée en vigueur au 01.04.2012; Introduction Art. 19q; entrée en vigueur au 01.04.2012; Introduction Art. 19r; entrée en vigueur au 01.04.2012; Introduction Art. 19s; entrée en vigueur au 01.04.2012; Introduction Art. 34, Al. 2h; entrée en vigueur au 01.01.2012; Introduction Art. 39a; entrée en vigueur au 01.01.2012; Introduction Art. 83a; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^86]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 [^87]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
 [^88]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^89]: Code des obligations du 30 mars 1911, RS 220
