@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD)"
 short: "OD"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.01
 
 (OD)
-du 1er novembre 2006 (Etat le 1er janvier 2008)
+du 1er novembre 2006 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 8, al. 2, 9, 11, al. 4, 12, al. 4, 13, al. 3 et 4, 15, al. 2, 16, al. 1, 34,
@@ -4296,19 +4296,18 @@ Cautionnement général et cautionnement individuel
 
 58
 
+Ordonnance sur les douanes
+
+631.01
+
 a.
 
-une banque sous surveillance de la Commission fédérale des banques ayant
-son siège en Suisse, ou
+une banque sous surveillance de l'Autorité fédérale de surveillance des marchés financiers29 ayant son siège en Suisse, ou
 
 b.
 
 une compagnie d’assurances sous surveillance de la Confédération ayant son
 siège en Suisse.
-
-Ordonnance sur les douanes
-
-631.01
 
 2 L’administration des douanes peut reconnaître comme caution individuelle une
 
@@ -4370,6 +4369,17 @@ caution n’est pas en mesure de satisfaire aux engagements financiers pris.
 3 Elle peut exiger du débiteur de la dette douanière le relèvement du montant du
 
 cautionnement:
+29
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+59
+
+631.01
+
+Régime général
+
 a.
 
 si ce dernier ne couvre par la totalité des créances visées à l’art. 200, ou
@@ -4384,12 +4394,6 @@ dette douanière peut fournir une autre sûreté admise.
 5 Le compte PCD peut être bloqué jusqu’au relèvement du montant du cautionne-
 
 ment ou jusqu’à la fourniture de la sûreté.
-59
-
-631.01
-
-Régime général
-
 Art. 202
 
 Récépissé
@@ -4442,15 +4446,19 @@ Résiliation du cautionnement général
 Quand un cautionnement général est résilié, l’administration des douanes en informe
 le débiteur de la dette douanière et exige de lui qu’il fournisse une nouvelle sûreté
 dans un délai déterminé.
+
+60
+
+Ordonnance sur les douanes
+
 Art. 206
+
+631.01
 
 Fin du cautionnement individuel
 (art. 79, al. 1, LD)
 
 Un cautionnement individuel prend fin par:
-
-60
-
 a.
 
 le paiement intégral de la créance;
@@ -4471,11 +4479,7 @@ e.
 
 la prescription de la créance.
 
-Ordonnance sur les douanes
-
 Art. 207
-
-631.01
 
 Annulation d’un cautionnement
 (art. 79, al. 3, LD)
@@ -4527,6 +4531,12 @@ encore connu dans son intégralité.
 
 2 Le paiement de la créance paraît également menacé s’il n’existe pas de gage douanier ou si celui-ci est insuffisant.
 
+61
+
+631.01
+
+Régime général
+
 Art. 209
 
 Contenu
@@ -4559,12 +4569,6 @@ f.
 
 la désignation exacte des objets mis sous séquestre et du lieu où ils se trouvent (lieu du séquestre);
 
-61
-
-631.01
-
-Régime général
-
 g.
 
 le délai pour fournir la sûreté;
@@ -4577,7 +4581,7 @@ i.
 
 l’indication que les conditions d’assujettissement de l’administration des
 douanes au versement de dommages-intérêts sont régies par les dispositions
-de la loi du 14 mars 1958 sur la responsabilité29;
+de la loi du 14 mars 1958 sur la responsabilité30;
 
 j.
 
@@ -4605,11 +4609,24 @@ séquestre au lieu du séquestre.
 poursuites du lieu du séquestre dans les dix jours suivant la notification de l’ordonnance de séquestre.
 4 Les dispositions pertinentes de la loi fédérale du 11 avril 1889 sur la poursuite pour
 
-dettes et la faillite30 sont applicables.
+dettes et la faillite31 sont applicables.
 5 Dans des cas particuliers, il peut être renoncé au séquestre de biens. Les al. 1,
 
 let. b, 3 et 4 ainsi que l’art. 209, let. f et i, ne sont pas applicables dans ces cas.
+
+30
+31
+
+62
+
+RS 170.32
+RS 281.1
+
+Ordonnance sur les douanes
+
 Art. 211
+
+631.01
 
 Abrogation de la décision de réquisition de sûretés et clôture
 de la procédure
@@ -4633,18 +4650,6 @@ But
 1 Le gage douanier sert à garantir le recouvrement des créances mentionnées à
 
 l’art. 200.
-29
-30
-
-62
-
-RS 170.32
-RS 281.1
-
-Ordonnance sur les douanes
-
-631.01
-
 2 Il sert en outre de moyen de conservation des preuves dans une procédure pénale
 
 ou dans une procédure pénale administrative.
@@ -4687,7 +4692,13 @@ Décision de séquestre
 
 L’administration des douanes dresse un procès-verbal du séquestre d’un gage douanier et rend une décision en la matière. Un recours contre ce séquestre n’a pas
 d’effet suspensif.
+
+63
+
+631.01
 Art. 216
+
+Régime général
 
 Destinataire de la décision
 (art. 83, al. 2, LD)
@@ -4708,13 +4719,6 @@ l’ayant droit.
 
 contient une invitation de l’ayant droit à faire valoir ses droits légaux dans un délai
 déterminé.
-
-63
-
-631.01
-
-Régime général
-
 4 La charge constituée par la recherche de l’ayant droit doit être en proportion rai-
 
 sonnable avec la valeur de la marchandise. On peut renoncer à la recherche de
@@ -4750,7 +4754,14 @@ recherche ou de la publication de l’avis officiel.
 6 Il doit acquitter le montant des droits dus sur la marchandise et assumer les frais du
 
 séquestre, de la recherche, de la publication de l’avis officiel et de la conservation.
+
+64
+
+Ordonnance sur les douanes
+
 Art. 219
+
+631.01
 
 Conséquences de la restitution
 (art. 84 LD)
@@ -4761,12 +4772,6 @@ taire de la décision de séquestre. En cas de litige, la procédure se déroule
 2 Si un recours contre le séquestre est pendant, l’administration des douanes fait part
 
 à l’autorité de recours de la restitution de la marchandise ou de la chose.
-
-64
-
-Ordonnance sur les douanes
-
-631.01
 
 Chapitre 3
 Remise de droits de douane en cas de destruction des marchandises
@@ -4814,6 +4819,13 @@ Fouille de véhicules et de contenants
 Pour accomplir les tâches qui lui sont confiées, le personnel de l’administration des
 douanes peut fouiller des véhicules et des contenants dans le cadre des contrôles
 qu’il exécute.
+
+65
+
+631.01
+
+Régime général
+
 Art. 223
 
 Mise en sûreté
@@ -4831,11 +4843,6 @@ sont probablement de provenance illégale, ou
 c.
 
 ont été utilisés ou sont probablement utilisés pour commettre des actes illicites.
-65
-
-631.01
-
-Régime général
 
 Art. 224
 
@@ -4893,6 +4900,13 @@ Contrôle et établissement de l’identité
 
 caractéristiques décrites ou enregistrées dans des documents d’identité tels que des
 passeports et des cartes d’identité ou dans d’autres documents reconnus.
+
+66
+
+Ordonnance sur les douanes
+
+631.01
+
 2 Elle peut constater l’identité de la personne en se fondant sur la physionomie, la
 
 couleur des yeux, la taille, la couleur des cheveux, l’empreinte des deux doigts et
@@ -4908,26 +4922,20 @@ si les tâches confiées à l’administration des douanes le requièrent.
 3 Elle peut consigner ou compléter les données relatives à l’identité d’une personne
 
 en recueillant des données biométriques:
-
-66
-
-Ordonnance sur les douanes
-
-631.01
-
 a.
 
 dans les cas visés à l’art. 103, al. 1, let. a et b, LD, au moyen des empreintes
 digitales et des empreintes palmaires: le traitement des données est régi par
-l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques31;
+l’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques32;
 
 b.
 
 dans les cas visés à l’art. 103, al. 1, let. a, LD, au moyen:
 1. d’un profil d’ADN: le traitement des données est régi par la loi du
-20 juin 2003 sur les profils d’ADN32,
-2.33 d’images du visage: le traitement des données est régi par l’ordonnance
-du 4 avril 2007 sur le traitement des données AFD34.
+20 juin 2003 sur les profils d’ADN33,
+34
+2. d’images du visage: le traitement des données est régi par l’ordonnance
+du 4 avril 2007 sur le traitement des données AFD35.
 
 4 Elle doit effacer les données recueillies:
 
@@ -4962,7 +4970,29 @@ les substances irritantes;
 
 c.
 
-les armes à feu.
+les armes à feu;
+
+d.36 Les dispositifs incapacitants n’ayant pas d’effet létal.
+
+32
+33
+34
+35
+36
+
+RS 361.3
+RS 363
+Nouvelle teneur selon l’art. 14 de l’O du 4 avril 2007 sur le traitement des données AFD
+(RS 631.061).
+RS 631.061
+Introduite par le ch. 2 de l'annexe à l'O du 12 nov. 2008 sur l'usage de la contrainte, en
+vigueur depuis le 1er janv. 2009 (RS 364.3).
+
+67
+
+631.01
+
+Régime général
 
 2 Peuvent notamment être utilisés comme moyens d’autodéfense ou de contrainte:
 
@@ -4989,24 +5019,6 @@ les chiens de service.
 3 Le DFF règle l’utilisation d’autres moyens d’autodéfense ou de contrainte compa-
 
 rables.
-
-31
-32
-33
-34
-
-RS 361.3
-RS 363
-Nouvelle teneur selon l’art. 14 de l’O du 4 avril 2007 sur le traitement des données AFD
-(RS 631.061).
-RS 631.64
-
-67
-
-631.01
-
-Régime général
-
 Art. 228
 
 Personnel de l’administration des douanes autre que celui du Corps
@@ -5056,7 +5068,14 @@ Premiers secours
 Si des personnes sont blessées lors de l’usage de la contrainte directe, il faut leur
 prêter immédiatement assistance et leur procurer une aide médicale, pour autant que
 cela soit nécessaire et que les circonstances ne l’excluent pas.
+
+68
+
+Ordonnance sur les douanes
+
 Art. 231
+
+631.01
 
 Conditions régissant l’usage de la contrainte
 (art. 106, al. 2, let. b, LD)
@@ -5064,9 +5083,6 @@ Conditions régissant l’usage de la contrainte
 Le Corps des gardes-frontière et le personnel visé à l’art. 228 sont autorisés à faire
 usage de la contrainte pour accomplir leurs tâches et pour maintenir ou établir un
 état conforme au droit, notamment:
-
-68
-
 a.
 
 pour contrôler des personnes;
@@ -5091,10 +5107,6 @@ f.
 
 pour se défendre d’un danger, notamment lorsque la personne concernée résiste avec violence ou profère à l’égard de personnes présentes des menaces
 dont l’exécution immédiate est à craindre;
-
-Ordonnance sur les douanes
-
-631.01
 
 g.
 
@@ -5148,6 +5160,12 @@ titre professionnel
 
 1 Dispose des aptitudes requises quiconque:
 
+69
+
+631.01
+
+Régime général
+
 a.
 
 a 18 ans révolus;
@@ -5174,12 +5192,7 @@ Assistance administrative internationale
 
 Si une personne sur laquelle porte une demande d’assistance administrative présentée par une autorité étrangère refuse de coopérer, l’administration des douanes rend
 une décision sur l’obligation de coopérer et de produire des données et des documents au sens de l’art. 115, al. 4, LD.
-69
-
-631.01
 Art. 235
-
-Régime général
 
 Formation professionnelle supérieure
 (art. 130 LD et art. 37, al. 3, LPers)
@@ -5188,7 +5201,7 @@ Formation professionnelle supérieure
 
 ce qui concerne la formation professionnelle supérieure du personnel de
 l’administration des douanes, la Direction générale des douanes est réputée organisation du monde du travail au sens de l’art. 28, al. 2, de la loi du 13 décembre 2002 sur
-la formation professionnelle35.
+la formation professionnelle37.
 
 2 Elle est compétente pour l’édiction des dispositions correspondantes et elle définit
 
@@ -5204,6 +5217,16 @@ Il est interdit de photographier ou de filmer sans autorisation le personnel de
 l’administration des douanes pendant l’exercice de ses activités. Le non-respect de
 cette interdiction constitue une inobservation des prescriptions d’ordre au sens de
 l’art. 127, al. 2, LD.
+
+37
+
+70
+
+RS 412.10
+
+Ordonnance sur les douanes
+
+631.01
 
 Titre 5
 
@@ -5227,32 +5250,19 @@ Décision d’assujettissement à la prestation
 douanières (art. 90 LD) n’ont pas déjà été fixés lors du placement sous un régime
 douanier du fait d’une infraction, une décision d’assujettissement à la prestation est
 rendue conformément aux art. 12, al. 1 et 2, et 63 de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif (DPA)36.
+sur le droit pénal administratif (DPA)38.
 2 En
 
 règle générale, la décision d’assujettissement à la prestation est notifiée à
 l’inculpé en même temps que le procès-verbal final.
-
-35
-36
-
-70
-
-RS 412.10
-RS 313.0
-
-Ordonnance sur les douanes
-
 Art. 239
-
-631.01
 
 Décision de constatation
 (art. 117 LD)
 
 1 Si l’inculpé n’a pas été déclaré assujetti à la prestation au sens de l’art. 12, al. 1 et
 
-2, DPA37, ou si, en cas de trafic prohibé ou d’inobservation de prescriptions d’ordre,
+2, DPA39, ou si, en cas de trafic prohibé ou d’inobservation de prescriptions d’ordre,
 il n’admet pas le classement tarifaire, la quantité ou la valeur mentionnés dans le
 procès-verbal final, il peut demander une décision de constatation dans le délai
 prévu à l’art. 61, al. 3, DPA.
@@ -5270,54 +5280,93 @@ Si le trafic prohibé est constaté après le placement de la marchandise sous u
 douanier et si cette dernière est refoulée ou détruite sur ordre de l’autorité, les droits
 de douane déjà payés sont remboursés.
 
+38
+39
+
+RS 313.0
+RS 313.0
+
+71
+
+631.01
+
+Régime général
+
 Titre 6
 Art. 241
 
 Dispositions finales
 Modification d’annexes et d’appendices de traités internationaux
-(art. 48a, al. 1, LOGA38)
+(art. 48a, al. 1, LOGA40)
 
 Le DFF est habilité à approuver les modifications des annexes et des appendices des
 traités internationaux suivants:
+1.
 
-37
-38
-39
+Convention internationale du 21 octobre 1982 sur l’harmonisation des
+contrôles des marchandises aux frontières41;
+
+2.
+
+Convention internationale du 18 mai 1973 pour la simplification et
+l’harmonisation des régimes douaniers42;
+
+3.
+
+Convention du 26 juin 1990 relative à l’admission temporaire43;
+
+4.
+
+Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour
+l’admission temporaire de marchandises44;
+
+5.
+
+Convention douanière du 2 décembre 1972 relative aux conteneurs 197245;
+
+6.
+
+Convention douanière du 4 juin 1954 relative à l’importation temporaire de
+véhicules routiers privés46;
+
+7.
+
+Convention douanière du 18 mai 1956 relative à l’importation temporaire
+pour usage privé des embarcations de plaisance et des aéronefs47;
+
+8.
+
+Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR48;
+
+9.
+
+Convention douanière du 18 mai 1956 relative à l’importation temporaire de
+véhicules routiers commerciaux49;
+
+10. Protocole d’amendement du 6 juin 1999 à la Convention internationale du
+18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers50.
+Art. 242
+
+Approbation d’arrangements relatifs à des bureaux à contrôles nationaux juxtaposés
+(art. 48a, al. 1, LOGA51)
+
+Le DFF est habilité à approuver des arrangements relatifs à des bureaux à contrôles
+nationaux juxtaposés en se fondant sur les traités internationaux suivants:
 40
 41
 42
 43
 44
+45
+46
+47
+48
+49
+50
+51
 
-1.
+72
 
-Convention internationale du 21 octobre 1982 sur l’harmonisation des
-contrôles des marchandises aux frontières39;
-
-2.
-
-Convention internationale du 18 mai 1973 pour la simplification et
-l’harmonisation des régimes douaniers40;
-
-3.
-
-Convention du 26 juin 1990 relative à l’admission temporaire41;
-
-4.
-
-Convention douanière du 6 décembre 1961 sur le carnet A.T.A. pour
-l’admission temporaire de marchandises42;
-
-5.
-
-Convention douanière du 2 décembre 1972 relative aux conteneurs 197243;
-
-6.
-
-Convention douanière du 4 juin 1954 relative à l’importation temporaire de
-véhicules routiers privés44;
-
-RS 313.0
 Loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration
 (RS 172.010).
 RS 0.631.122
@@ -5326,57 +5375,37 @@ RS 0.631.24
 RS 0.631.244.57
 RS 0.631.250.112
 RS 0.631.251.4
+RS 0.631.251.7
+RS 0.631.252.512
+RS 0.631.252.52
+RS 0.631.20. Pas encore publié au RO.
+RS 172.010
 
-71
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
-7.
-
-Convention douanière du 18 mai 1956 relative à l’importation temporaire
-pour usage privé des embarcations de plaisance et des aéronefs45;
-
-8.
-
-Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR46;
-
-9.
-
-Convention douanière du 18 mai 1956 relative à l’importation temporaire de
-véhicules routiers commerciaux47;
-
-10. Protocole d’amendement du 6 juin 1999 à la Convention internationale du
-18 mai 1973 pour la simplification et l’harmonisation des régimes douaniers48.
-Art. 242
-
-Approbation d’arrangements relatifs à des bureaux à contrôles nationaux juxtaposés
-(art. 48a, al. 1, LOGA49)
-
-Le DFF est habilité à approuver des arrangements relatifs à des bureaux à contrôles
-nationaux juxtaposés en se fondant sur les traités internationaux suivants:
 1.
 
 Convention du 1er juin 1961 entre la Confédération suisse et la République
 fédérale d’Allemagne relative à la création de bureaux à contrôles nationaux
-juxtaposés et aux contrôles dans les véhicules en cours de route50;
+juxtaposés et aux contrôles dans les véhicules en cours de route52;
 
 2.
 
-Convention du 2 septembre 1963 entre la Confédération suisse et la République d’Autriche relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route51;
+Convention du 2 septembre 1963 entre la Confédération suisse et la République d’Autriche relative à la création de bureaux à contrôles nationaux juxtaposés et aux contrôles dans les véhicules en cours de route53;
 
 3.
 
 Convention du 28 septembre 1960 entre la Suisse et la France relative aux
 bureaux à contrôles nationaux juxtaposés et aux contrôles en cours de
-route52;
+route54;
 
 4.
 
 Convention du 11 mars 1961 entre la Confédération suisse et la République
 italienne relative aux bureaux à contrôles nationaux juxtaposés et au contrôle
-en cours de route53.
+en cours de route55.
 
 Art. 243
 
@@ -5387,33 +5416,7 @@ Lorsque des produits agricoles pour lesquels des taux du contingent tarifaire so
 fixés ont été importés de manière illicite au taux du contingent tarifaire ou à un taux
 réduit, l’Office fédéral de l’agriculture peut facturer la différence de droits sur mandat de l’administration des douanes. Il informe l’administration des douanes à ce
 sujet.
-45
-46
-47
-48
-49
-50
-51
-52
-53
-
-72
-
-RS 0.631.251.7
-RS 0.631.252.512
-RS 0.631.252.52
-RS 0.631.20. Pas encore publié au RO.
-RS 172.010
-RS 0.631.252.913.690
-RS 0.631.252.916.320
-RS 0.631.252.934.95
-RS 0.631.252.945.460
-
-Ordonnance sur les douanes
-
 Art. 244
-
-631.01
 
 Abrogation et modification du droit en vigueur
 
@@ -5429,42 +5432,57 @@ de produits agricoles et de produits agricoles de base
 1 Sont réputées produits agricoles et produits agricoles de base au sens de l’art. 132,
 
 al. 7, LD les denrées se prêtant à la consommation et à la transformation et provenant de la culture de végétaux et de la garde d’animaux de rente, au sens de l’art. 3,
-al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture54, qui sont produites sur le
+al. 1, let. a, de la loi du 29 avril 1998 sur l’agriculture56, qui sont produites sur le
 territoire douanier.
 2 La Direction générale des douanes soumet pour avis une demande d’octroi d’une
 autorisation aux organisations et aux services fédéraux concernés si cela est nécessaire pour juger si les conditions visées à l’art. 132, al. 7, LD ou à l’art. 46, al. 2, de
 la présente ordonnance sont remplies.
 
+52
+53
+54
+55
+56
+
+RS 0.631.252.913.690
+RS 0.631.252.916.320
+RS 0.631.252.934.95
+RS 0.631.252.945.460
+RS 910.1
+
+73
+
+631.01
 Art. 246
+
+Régime général
 
 Disposition transitoire pour la Poste suisse
 
 En dérogation aux art. 145 à 150, les art. 2 à 19 de l’ordonnance douanière du
-2 février 1972 réglant le trafic postal55 s’appliquent jusqu’au 31 décembre 2008 au
-plus tard aux envois postaux réservés et non réservés, au sens des art. 3 et 4 LPO56,
+2 février 1972 réglant le trafic postal57 s’appliquent jusqu’au 31 décembre 2008 au
+plus tard aux envois postaux réservés et non réservés, au sens des art. 3 et 4 LPO58,
 transportés par la Poste suisse dans le cadre du service universel.
 Art. 247
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur en même temps que la loi du 18 mars 2005
-sur les douanes57.
+sur les douanes59.
 
-54
-55
-56
 57
+58
+59
 
-RS 910.1
+74
+
 [RO 1972 341, 1981 621, 1997 2779 ch. II 36, 2002 1366]
 RS 783.0
 En vigueur depuis le 1er mai 2007.
 
-73
-
 631.01
 
-Régime général
+Ordonnance sur les douanes
 
 Annexe 1
 (art. 63, al. 1)
@@ -5530,21 +5548,21 @@ kayaks (même importés collectivement par des équipes);
 21. les équipements de camping de tout genre tels que les tentes, les parasols, les
 cuisinières, les réfrigérateurs, la vaisselle, les tables, les chaises, la literie et
 les bonbonnes de gaz butane;
-74
-
-Ordonnance sur les douanes
-
-631.01
-
-22. deux armes de chasse ou de sport ou une arme de chasse et une arme de
-sport, avec les munitions y afférentes;
-23. d’autres objets de nature manifestement personnelle.
-
 75
 
 631.01
 
 Régime général
+
+22. deux armes de chasse ou de sport ou une arme de chasse et une arme de
+sport, avec les munitions y afférentes;
+23. d’autres objets de nature manifestement personnelle.
+
+76
+
+631.01
+
+Ordonnance sur les douanes
 
 Annexe 2
 (art. 182, al. 2)
@@ -5552,41 +5570,39 @@ Annexe 2
 Marchandises sensibles
 Sont réputés marchandises sensibles:
 
-58
-59
 60
 61
+
 62
 63
 64
-
-76
+65
 
 1.
 
 les marchandises, indépendamment de leur quantité, présentant des risques
 de fraude accrus, qui sont énumérées à l’annexe I de la Convention du
-20 mai 1987 relative à un régime de transit commun58;
+20 mai 1987 relative à un régime de transit commun60;
 
 2.
 
 les animaux, les plantes et les marchandises visés à l’art. 1, al. 1 et 2, de
-l’ordonnance du 19 août 1981 sur la conservation des espèces59;
+l’ordonnance du 19 août 1981 sur la conservation des espèces61;
 
 3.
 
 le matériel de guerre défini à l’art. 5 de la loi fédérale du 13 décembre 1996
-sur le matériel de guerre60;
+sur le matériel de guerre62;
 
 4.
 
 les armes, les accessoires d’armes et les munitions définis à l’art. 4 de la loi
-fédérale du 20 juin 1997 sur les armes61;
+fédérale du 20 juin 1997 sur les armes63;
 
 5.
 
 les marchandises ci-après au sens de la loi fédérale du 9 octobre 1986 sur le
-tarif des douanes62:
+tarif des douanes64:
 – les billets de banque et les titres du numéro 4907 du tarif,
 – les monnaies du numéro 7118 du tarif,
 – les perles, les diamants, les pierres gemmes, les métaux précieux et les
@@ -5608,50 +5624,56 @@ les marchandises taxées à l’exportation au sens de l’art. 65, al. 2, LD;
 7.
 
 les articles nucléaires et les déchets radioactifs définis à l’art. 3, let. h et i, de
-la loi du 21 mars 2003 sur l’énergie nucléaire63;
+la loi du 21 mars 2003 sur l’énergie nucléaire65;
 
 8.
 
-les stupéfiants énumérés à l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants64;
+les stupéfiants énumérés à l’art. 1 de la loi du 3 octobre 1951 sur les stupéfiants66;
 
 RS 0.631.242.04
-RS 453
+[RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635,
+1998 708 ch. II 1822 art. 27, 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33.
+RO 2007 2661 art. 42]. Voir actuellement l'O du 18 avril 2007 (RS 453).
 RS 514.51
 RS 514.54
 RS 632.10
 RS 732.1
-RS 812.121
 
-Ordonnance sur les douanes
-
-9.
+77
 
 631.01
+9.
+
+Régime général
 
 les précurseurs et les autres produits chimiques au sens des art. 1 et 2 de
-l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs65;
+l’ordonnance de Swissmedic du 8 novembre 1996 sur les précurseurs67;
 
 10. les médicaments définis à l’art. 4, al. 1, let. a, de la loi du 15 décembre 2000
-sur les produits thérapeutiques66;
+sur les produits thérapeutiques68;
 11. les explosifs, les moyens d’allumage, les engins pyrotechniques et la poudre
 de guerre au sens des art. 5, 6, 7 et 7a de la loi du 25 mars 1977 sur les
-explosifs67;
+explosifs69;
 12. les biens visés à l’art. 3 de l’ordonnance du 25 juin 1997 sur le contrôle des
-biens68;
+biens70;
 13. les marchandises pour lesquelles le Conseil fédéral a édicté des mesures de
-coercition conformément à l’art. 184, al. 3, de la Constitution69 et à l’art. 2
-de la loi du 22 mars 2002 sur les embargos 70;
+coercition conformément à l’art. 184, al. 3, de la Constitution71 et à l’art. 2
+de la loi du 22 mars 2002 sur les embargos 72;
 14. les biens culturels définis à l’art. 2, al. 1, de la loi fédérale du 20 juin 2003
-sur le transfert des biens culturels71.
+sur le transfert des biens culturels73.
 
-65
 66
 67
 68
 69
 70
 71
+72
+73
 
+78
+
+RS 812.121
 RS 812.121.31
 RS 812.21
 RS 941.41
@@ -5660,11 +5682,9 @@ RS 101
 RS 946.231
 RS 444.1
 
-77
-
 631.01
 
-Régime général
+Ordonnance sur les douanes
 
 Annexe 3
 (art. 244, al. 1)
@@ -5673,56 +5693,54 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes72;
+l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes74;
 
 2.
 
 l’ordonnance du 3 février 1999 relative au dédouanement par transmission
-électronique des données73;
+électronique des données75;
 
 3.
 
-les arrêtés du Conseil fédéral des 29 avril 189274, 15 juin 189275 et 3 mars
-191176 relatifs à l’exclusion de Samnaun et de Sampuoir de la ligne des
+les arrêtés du Conseil fédéral des 29 avril 189276, 15 juin 189277 et 3 mars
+191178 relatifs à l’exclusion de Samnaun et de Sampuoir de la ligne des
 douanes;
 
 4.
 
 l’arrêté du Conseil fédéral du 21 juillet 1942 déléguant au Département fédéral des finances et des douanes le droit d’assigner à certaines marchandises
-des taux différentiels77;
+des taux différentiels79;
 
 5.
 
 l’ordonnance du 13 janvier 1993 relative à la procédure douanière applicable
-aux expéditeurs et aux destinataires agréés78;
+aux expéditeurs et aux destinataires agréés80;
 
 6.
 
 l’ordonnance du 17 mai 1995 relative à la procédure douanière applicable
-aux entrepôts douaniers ouverts79;
+aux entrepôts douaniers ouverts81;
 
 7.
 
 l’ordonnance du 30 janvier 2002 concernant les allégements en matière de
-redevances dans le trafic des voyageurs80;
+redevances dans le trafic des voyageurs82;
 
 8.
 
 l’ordonnance du 19 juillet 1960 concernant le dédouanement intérimaire de
-véhicules routiers81;
+véhicules routiers83;
 
 9.
 
 l’ordonnance douanière du 6 décembre 1926 pour le trafic des chemins de
-fer82;
+fer84;
 
-10. l’ordonnance douanière du 1er novembre 1940 sur le trafic par eau83;
-11. l’ordonnance douanière du 7 juillet 1950 sur la navigation aérienne84;
+10. l’ordonnance douanière du 1er novembre 1940 sur le trafic par eau85;
+11. l’ordonnance douanière du 7 juillet 1950 sur la navigation aérienne86;
 
-72
-
-73
 74
+
 75
 76
 77
@@ -5733,8 +5751,8 @@ fer82;
 82
 83
 84
-
-78
+85
+86
 
 [RS 6 517; RO 1957 1016, 1960 272, 1961 1200, 1965 923, 1972 160, 1973 650,
 1974 1949, 1976 2086, 1993 1054, 1995 1818, 1997 1630 2779 ch. II 35, 1999 704 ch. II
@@ -5752,32 +5770,36 @@ Non publié dans le RO.
 [RS 6 684; RO 1951 970 art. 3, 4, 1965 1260]
 [RO 1950 647, 1951 970 art. 3, 1961 332, 1990 1645, 1998 1533]
 
-Ordonnance sur les douanes
+79
 
 631.01
 
-12. l’ordonnance douanière du 2 février 1972 réglant le trafic postal85;
+Régime général
+
+12. l’ordonnance douanière du 2 février 1972 réglant le trafic postal87;
 13. l’arrêté du Conseil fédéral du 28 septembre 1962 instituant des allégements
-douaniers en faveur du lait frais provenant de la zone limitrophe étrangère86;
+douaniers en faveur du lait frais provenant de la zone limitrophe étrangère88;
 14. l’arrêté du Conseil fédéral du 26 août 1958 concernant l’importation de gaz
-d’éclairage dans la zone limitrophe suisse87;
+d’éclairage dans la zone limitrophe suisse89;
 15. l’arrêté du Conseil fédéral du 21 février 1968 concernant l’entreposage en
-transit, exempt d’intérêt, de marchandises dans les entrepôts des ports rhénans88;
-16. l’ordonnance du 9 mai 1990 instituant des simplifications dans les opérations douanières89;
+transit, exempt d’intérêt, de marchandises dans les entrepôts des ports rhénans90;
+16. l’ordonnance du 9 mai 1990 instituant des simplifications dans les opérations douanières91;
 17. l’ordonnance du 18 mai 2005 sur la compétence de la Direction générale des
 douanes dans le domaine de la formation professionnelle supérieure pour le
-personnel de l’administration des douanes90;
+personnel de l’administration des douanes92;
 18. l’arrêté du Conseil fédéral du 31 mai 1966 concernant l’exonération des
 droits d’entrée grevant les carburants pour les aéronefs qui exécutent des
-vols non professionnels à destination de l’étranger91.
+vols non professionnels à destination de l’étranger93.
 
-85
-86
 87
 88
 89
 90
 91
+92
+93
+
+80
 
 [RO 1972 341, 1981 621, 1997 2779 ch. II 36, 2002 1366]
 [RO 1962 1153]
@@ -5787,11 +5809,9 @@ vols non professionnels à destination de l’étranger91.
 [RO 2005 2205]
 [RO 1966 781, 1987 2367]
 
-79
-
 631.01
 
-Régime général
+Ordonnance sur les douanes
 
 Annexe 4
 (art. 244, al. 2)
@@ -5799,47 +5819,47 @@ Annexe 4
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance du 26 avril 1993 sur le droit d’auteur92
+1. Ordonnance du 26 avril 1993 sur le droit d’auteur94
 Art. 18
 ...
 Art. 19, al. 1 et 20, al. 1
 Ne concerne que le texte allemand.
 
-2. Ordonnance du 26 avril 1993 sur les topographies93
+2. Ordonnance du 26 avril 1993 sur les topographies95
 Art. 16
 ...
 
-3. Ordonnance du 23 décembre 1992 sur la protection des marques94
+3. Ordonnance du 23 décembre 1992 sur la protection des marques96
 Art. 54
 ...
 Art. 55, al. 1, et 56, al. 1
 Ne concerne que le texte allemand.
 
-4. Ordonnance du 8 mars 2002 sur la protection des designs95
+4. Ordonnance du 8 mars 2002 sur la protection des designs97
 Art. 37, let. b
 ...
 
-92
-93
 94
 95
-
-80
+96
+97
 
 RS 231.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 231.21. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 232.111. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 232.121. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
-Ordonnance sur les douanes
+81
 
 631.01
+
+Régime général
 
 Art. 38, al. 1 et 39, al. 1
 Ne concerne que le texte allemand.
 
 5. Ordonnance du 6 mars 2000 relative au système d’information de
-l’Administration fédérale des douanes en matière d’affaires pénales96
+l’Administration fédérale des douanes en matière d’affaires pénales98
 Préambule
 ...
 Art. 2, let. e
@@ -5849,38 +5869,37 @@ Art. 3, al. 1, let. f
 Art. 5, titre et phrase introductive
 ...
 
-6. Ordonnance du 17 octobre 2001 sur les contrôles antidopage97
+6. Ordonnance du 17 octobre 2001 sur les contrôles antidopage99
 Art. 8, al. 3
 ...
 
-7. Ordonnance du 13 avril 2005 sur le transfert des biens culturels98
+7. Ordonnance du 13 avril 2005 sur le transfert des biens culturels100
 Titre précédant l’art. 23
 Ne concerne que les textes allemand et italien.
 Art. 23
 ...
 
-96
-97
 98
 
 RS 313.041. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
+99
 RS 415.052.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 444.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
+100 RS 444.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-81
+82
+
+Ordonnance sur les douanes
 
 631.01
-
-Régime général
 
 Art. 25, titre, al. 1, phrase introductive, et al. 2
 ...
 Art. 26, titre et al. 1
 ...
 
-8. Ordonnance du 19 août 1981 sur la conservation des espèces99
+8. Ordonnance du 19 août 1981 sur la conservation des espèces101
 Art. 1, al. 1, phrase introductive
 ...
 Art. 3, al. 3
@@ -5899,16 +5918,17 @@ Art. 11, al. 1, 2 et 2ter
 ...
 Art. 12
 ...
+101
 
-99
+[RO 1981 1248 2072, 1987 1480, 1988 517 art. 20 ch. 1, 1990 867, 1991 1635,
+1998 708 ch. II 1822 art. 27, 2000 312, 2001 1191 art. 51 ch. 1, 2006 4705 ch. II 33.
+RO 2007 2661 art. 42]
 
-82
-
-RS 453. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-
-Ordonnance sur les douanes
+83
 
 631.01
+
+Régime général
 
 Art. 13, titre et al. 2
 ...
@@ -5922,11 +5942,11 @@ Art. 23, al. 1
 ...
 
 9. Ordonnance du 26 mars 2003 sur l’exonération de droits de douane
-et d’impôts en faveur de troupes dans le cadre du SOFA du PPP100
+et d’impôts en faveur de troupes dans le cadre du SOFA du PPP102
 Préambule
 ...
 
-10. Ordonnance du 25 février 1998 sur le matériel de guerre101
+10. Ordonnance du 25 février 1998 sur le matériel de guerre103
 Art. 1, al. 2
 ...
 Art. 9e, al. 3
@@ -5935,20 +5955,20 @@ Art. 11, al. 2
 ...
 Art. 16
 ...
-100
-101
+102
+103
+
+84
 
 RS 510.81. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 514.511. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-83
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
-11. Ordonnance du 21 septembre 1998 sur les armes102
+11. Ordonnance du 21 septembre 1998 sur les armes104
 Art. 21
 ...
 Art. 27, titre et phrase introductive
@@ -5957,7 +5977,7 @@ Art. 46, al. 1
 ...
 
 12. Ordonnance du 25 avril 2001 sur le stockage obligatoire
-de céréales103
+de céréales105
 Art. 2, al. 3, let. b
 ...
 Art. 5, al. 4
@@ -5965,28 +5985,25 @@ Art. 5, al. 4
 
 13. Ordonnance du 23 août 1989 concernant les privilèges douaniers
 des missions diplomatiques à Berne et des postes consulaires en
-Suisse104
+Suisse106
 Préambule
 ...
 Art. 1, al. 2
 ...
 Art. 3
 ...
-102
+104
 
-RS 514.541. Les modifications mentionnées ci-dessous sont insérées dans ladite
+[RO 1998 2549, 2001 1009, 2002 319 2671, 2003 5143, 2005 2695 ch. II 4, 2007 1469
+annexe 4 ch. 11. RO 2008 5525 annexe 4 ch. I 1].
+105 RS 531.215.17. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-103 RS 531.215.17. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-104 RS 631.144.0. Les modifications mentionnées ci-dessous sont insérées dans ladite
+106 RS 631.144.0. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-84
-
-Ordonnance sur les douanes
+85
 
 631.01
-
 Art. 4
 Abrogé
 Art. 5
@@ -6014,9 +6031,14 @@ Art. 17, al. 3
 Art. 18
 ...
 
-85
+86
+
+Régime général
+
+Ordonnance sur les douanes
 
 631.01
+
 Art. 19, titre et al. 1, phrase introductive et let. a et b
 ...
 Art. 24, al. 3 et 4
@@ -6040,18 +6062,16 @@ Art. 34
 Art. 45
 ...
 
-86
-
-Régime général
-
-Ordonnance sur les douanes
+87
 
 631.01
+
+Régime général
 
 14. Ordonnance du 13 novembre 1985 concernant les privilèges
 douaniers des organisations internationales, des Etats dans leurs
 relations avec ces organisations et des Missions spéciales d’Etats
-étrangers105
+étrangers107
 Préambule
 ...
 Art. 1, al. 2
@@ -6075,14 +6095,17 @@ Art. 11, al. 1 et 2
 Art. 14, al. 1 et 2
 ...
 
-105
+107
+
+88
 
 RS 631.145.0. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-87
+Ordonnance sur les douanes
 
 631.01
+
 Art. 19
 ...
 Art. 22, al. 3 et 4
@@ -6108,54 +6131,52 @@ Art. 43, al. 1, phrase introductive et let. b à d
 Art. 45
 ...
 
-88
-
-Régime général
-
-Ordonnance sur les douanes
+89
 
 631.01
 
+Régime général
+
 15. Ordonnance du 4 novembre 1987 mettant en vigueur la loi
-sur le tarif des douanes106
+sur le tarif des douanes108
 Art. 2
 ...
 
 16. Ordonnance du 22 décembre 2004 sur les contributions à
-l’exportation107
+l’exportation109
 Art. 10, al. 2
 ...
 Art. 12
 ...
 
 17. Ordonnance du 17 février 1982 sur l’importation en franchise
-douanière de tissus produits sur des métiers à main108
+douanière de tissus produits sur des métiers à main110
 Art. 2, al. 1, phrase introductive et let. a
 ...
 
-18. Ordonnance du 4 novembre 1987 sur la tare109
+18. Ordonnance du 4 novembre 1987 sur la tare111
 Art. 2, titre et al. 1
 ...
 Art. 3, al. 2, phrase introductive
 ...
 Art. 4, titre et phrase introductive
 ...
-106
-107
+108
+109
 
-RS 632.101. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1987 2309. RO 2007 4477 ch. I 51]
 RS 632.111.723. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-108 RS 632.115.01. La modification mentionnée ci-dessous est insérée dans ladite
+110 RS 632.115.01. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
-109 RS 632.13. Les modifications mentionnées ci-dessous sont insérées dans ladite
+111 RS 632.13. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-89
+90
+
+Ordonnance sur les douanes
 
 631.01
-
-Régime général
 
 Art. 5
 ...
@@ -6163,7 +6184,7 @@ Annexe, note de base page 11
 ...
 
 19. Ordonnance du 5 décembre 1988 sur la statistique du commerce
-extérieur110
+extérieur112
 Préambule
 ...
 Art. 1, al. 2
@@ -6182,48 +6203,9 @@ Art. 13
 Ne concerne que les textes allemand et italien.
 Art. 15, al. 2, let. a, b et ebis
 ...
-110
-
-90
+112
 
 RS 632.14. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur les douanes
-
-631.01
-
-20. Ordonnance du 27 juin 1995 sur les droits de douane applicables
-aux marchandises dans le trafic avec les Etats ayant conclu des accords
-de libre-échange (excepté la CE et l’AELE)111
-Art. 1a, al. 2 et 3
-...
-Art. 4a
-...
-
-21. Ordonnance du 28 mai 1997 sur l’établissement des preuves
-d’origine112
-Préambule
-...
-Art. 5, al. 1
-...
-
-22. Ordonnance du 8 mars 2002 sur le libre-échange113
-Art. 3, al. 2 et 3
-...
-Art. 4, al. 1
-Ne concerne que les textes allemand et italien.
-Art. 5, titre et al. 4
-...
-Art. 5a
-...
-111
-
-RS 632.319. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-112 RS 632.411.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-113 RS 632.421.0. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
 91
@@ -6232,11 +6214,50 @@ ordonnance.
 
 Régime général
 
-23. Ordonnance du 29 janvier 1997 sur les préférences tarifaires114
+20. Ordonnance du 27 juin 1995 sur les droits de douane applicables
+aux marchandises dans le trafic avec les Etats ayant conclu des accords
+de libre-échange (excepté la CE et l’AELE)113
+Art. 1a, al. 2 et 3
+...
+Art. 4a
+...
+
+21. Ordonnance du 28 mai 1997 sur l’établissement des preuves
+d’origine114
+Préambule
+...
+Art. 5, al. 1
+...
+
+22. Ordonnance du 8 mars 2002 sur le libre-échange115
+Art. 3, al. 2 et 3
+...
+Art. 4, al. 1
+Ne concerne que les textes allemand et italien.
+Art. 5, titre et al. 4
+...
+Art. 5a
+...
+113
+
+RS 632.319. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+114 RS 632.411.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+115 [RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
+ch. II 8 4659, 2007 2273 3417. RO 2008 3519 art. 7]
+
+92
+
+Ordonnance sur les douanes
+
+631.01
+
+23. Ordonnance du 29 janvier 1997 sur les préférences tarifaires116
 Art. 5
 ...
 
-24. Ordonnance du 29 mars 2000 relative à la loi sur la TVA115
+24. Ordonnance du 29 mars 2000 relative à la loi sur la TVA117
 Titre précédant l’art. 19a
 ...
 Art. 19a
@@ -6252,20 +6273,20 @@ Art. 19e
 Art. 19f
 ...
 
-114
+116
 
 [RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2,
 2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe ch. II 9 5751]
-115 RS 641.201. Les modifications mentionnées ci-dessous sont insérées dans ladite
+117 RS 641.201. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-92
-
-Ordonnance sur les douanes
+93
 
 631.01
 
-25. Ordonnance du 15 décembre 1969 sur l’imposition du tabac116
+Régime général
+
+25. Ordonnance du 15 décembre 1969 sur l’imposition du tabac118
 Art. 9, al. 2
 Ne concerne que les textes allemand et italien.
 Art. 10, al. 2
@@ -6282,29 +6303,28 @@ Art. 24, al. 2
 ...
 
 26. Arrêté du Conseil fédéral du 4 août 1934 concernant un impôt
-fédéral sur les boissons117
+fédéral sur les boissons119
 Art. 4, al. 2
 ...
 Art. 7, al. 2
 ...
 Art. 9, al. 4
 ...
-116
+118
 
 RS 641.311. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-117 RS 641.411. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+119 [RS 6 280. RO 2007 2893 ch. I 1]
 
-93
+94
+
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
 27. Règlement d’exécution du 27 novembre 1934 de l’arrêté du
 Conseil fédéral du 4 août 1934 concernant un impôt fédéral sur
-les boissons118
+les boissons120
 Art. 9, al. 1
 ...
 Art. 11
@@ -6329,16 +6349,15 @@ Art. 39
 Art. 40, al. 1
 ...
 
-118
+120
 
-94
+[RS 6 285; RO 1974 1955. RO 2007 2909 art. 23 ch. 1]
 
-RS 641.411.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur les douanes
+95
 
 631.01
+
+Régime général
 
 Art. 62
 ...
@@ -6354,25 +6373,25 @@ Art. 83, al. 3
 Ne concerne que le texte allemand.
 
 28. Ordonnance du 20 novembre 1996 sur l’imposition des véhicules
-automobiles119
+automobiles121
 Art. 1, al. 2
 ...
 Art. 6, al. 1 et 2
 ...
 
-119
+121
+
+96
 
 RS 641.511. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-95
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
 29. Ordonnance du 20 novembre 1996 sur l’imposition des huiles
-minérales120
+minérales122
 Art. 33, al. 1, phrase introductive
 ...
 Art. 38, al. 1 et 44, al. 1
@@ -6384,39 +6403,39 @@ Ne concerne que le texte allemand.
 Art. 104
 ...
 
-30. Ordonnance du 12 mai 1999 sur l’alcool121
+30. Ordonnance du 12 mai 1999 sur l’alcool123
 Art. 18, let. d
 ...
 Art. 31, al. 3 et 4
 ...
 4 Abrogé
 
-31. Ordonnance du 10 décembre 2004 sur l’énergie nucléaire122
+31. Ordonnance du 10 décembre 2004 sur l’énergie nucléaire124
 Art. 17
 ...
 
-120
+122
 
 RS 641.611. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-121 RS 680.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
+123 RS 680.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-122 RS 732.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+124 RS 732.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
-96
-
-Ordonnance sur les douanes
+97
 
 631.01
 
-32. Ordonnance du 18 août 2004 sur l’application de garanties123
+Régime général
+
+32. Ordonnance du 18 août 2004 sur l’application de garanties125
 Art. 3, al. 2
 ...
 Art. 19
 ...
 
 33. Ordonnance du 13 novembre 1962 sur les règles de la circulation
-routière124
+routière126
 Art. 16, al. 1
 ...
 Art. 45, al. 2
@@ -6425,29 +6444,29 @@ Art. 56, al. 3
 ...
 
 34. Ordonnance du 19 juin 1995 concernant les exigences techniques
-requises pour les véhicules routiers125
+requises pour les véhicules routiers127
 Art. 110, al. 3, let. a
 ...
 Art. 141, al. 2, let. a
 ...
 
-123
+125
 
 RS 732.12. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-124 RS 741.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
+126 RS 741.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-125 RS 741.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
+127 RS 741.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-97
+98
+
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
 35. Ordonnance du 27 octobre 1976 réglant l’admission à la circulation
-routière126
+routière128
 Art. 71, al. 1, let. d
 ...
 Art. 74, al. 1, let. b, ch. 2
@@ -6463,26 +6482,26 @@ Art. 93, al. 1 et 2
 Art. 122
 ...
 
-36. Ordonnance du 14 novembre 1973 sur l’aviation127
+36. Ordonnance du 14 novembre 1973 sur l’aviation129
 Art. 11, al. 1, let. b, 2e tiret
 ...
 Art. 18, al. 1, let. d
 ...
 
-126
+128
 
 RS 741.51. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-127 RS 748.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
+129 RS 748.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-98
-
-Ordonnance sur les douanes
+99
 
 631.01
 
-37. Ordonnance du 8 novembre 1978 sur la navigation intérieure128
+Régime général
+
+37. Ordonnance du 8 novembre 1978 sur la navigation intérieure130
 Art. 93, al. 1, let. b, et 2, phrase introductive
 ...
 Art. 95, al. 3
@@ -6502,22 +6521,22 @@ Ch. 2.3
 Modèle 1, titre
 ...
 
-38. Ordonnance du 29 mai 1996 sur les stupéfiants129
+38. Ordonnance du 29 mai 1996 sur les stupéfiants131
 Art. 29
 Ne concerne que le texte allemand.
 
-128
+130
 
 RS 747.201.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-129 RS 812.121.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
+131 RS 812.121.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-99
+100
+
+Ordonnance sur les douanes
 
 631.01
-
-Régime général
 
 Art. 30, titre et al. 1 et 2
 ...
@@ -6536,7 +6555,7 @@ Art. 54, titre et al. 1
 Art. 68, al. 7
 ...
 
-39. Ordonnance du 29 mai 1996 sur les précurseurs130
+39. Ordonnance du 29 mai 1996 sur les précurseurs132
 Art. 3, remplacement de définitions
 ...
 Transit
@@ -6548,16 +6567,16 @@ Titre précédant l’art. 13
 Art. 19
 ...
 
-130
-
-100
+132
 
 RS 812.121.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-Ordonnance sur les douanes
+101
 
 631.01
+
+Régime général
 
 Art. 20
 ...
@@ -6567,7 +6586,7 @@ Art. 27, al. 8
 ...
 
 40. Ordonnance du 17 octobre 2001 sur les autorisations
-dans le domaine des médicaments131
+dans le domaine des médicaments133
 Art. 34, al. 3 et 4
 3 Ne concerne que le texte allemand.
 
@@ -6577,33 +6596,33 @@ Ne concerne que le texte allemand.
 Art. 46, al. 1
 ...
 
-41. Ordonnance du 18 mai 2005 sur les produits chimiques132
+41. Ordonnance du 18 mai 2005 sur les produits chimiques134
 Art. 97, al. 1 et 3
 Ne concerne que le texte allemand.
 
-42. Ordonnance du 18 mai 2005 sur les produits biocides133
+42. Ordonnance du 18 mai 2005 sur les produits biocides135
 Art. 56, al. 1
 Ne concerne que le texte allemand.
 
-131
+133
 
 RS 812.212.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-132 RS 813.11
-133 RS 813.12
+134 RS 813.11
+135 RS 813.12
 
-101
+102
+
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
 43. Ordonnance du 12 novembre 1997 sur la taxe d’incitation
-sur les composés organiques volatils134
+sur les composés organiques volatils136
 Art. 22a
 ...
 
-44. Ordonnance du 22 juin 1994 sur la radioprotection135
+44. Ordonnance du 22 juin 1994 sur la radioprotection137
 Art. 78
 ...
 Art. 138, al. 2 et 3
@@ -6617,27 +6636,27 @@ Définitions
 …
 
 45. Ordonnance du 18 mai 2005 sur la réduction des risques liés
-aux produits chimiques136
+aux produits chimiques138
 Art. 1, al. 3, let. b et 17, al. 1
 Ne concerne que les textes allemand et italien.
 Annexe 1.4
 Ch. 1, al. 4 et 5
 ...
 
-134
-135
+136
+137
 
 RS 814.018. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 814.501. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-136 RS 814.81. Les modifications mentionnées ci-dessous sont insérées dans ladite
+138 RS 814.81. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-102
-
-Ordonnance sur les douanes
+103
 
 631.01
+
+Régime général
 
 Ch. 3.1.3.1, al. 4 à 6
 ...
@@ -6646,14 +6665,14 @@ Ch. 4.3.1, al. 5 et 6
 Ch. 5, al. 3
 ...
 
-46. Ordonnance PIC du 10 novembre 2004137
+46. Ordonnance PIC du 10 novembre 2004139
 Art. 9, al. 3
 ...
 Art. 17
 ...
 
 47. Ordonnance du 23 novembre 2005 sur les denrées alimentaires et
-les objets usuels138
+les objets usuels140
 Art. 67, titre et al. 2 à 4
 ...
 3 et 4 Ne concerne que le texte allemand.
@@ -6663,26 +6682,26 @@ Art. 68, al. 2 à 4
 Art. 70
 ...
 
-137
+139
 
 RS 814.82. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-138 RS 817.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
+140 RS 817.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-103
+104
+
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
 48. Ordonnance du 17 juin 1974 sur le transport et la sépulture de
 cadavres présentant un danger de contagion ainsi que le transport des
-cadavres en provenance ou à destination de l’étranger139
+cadavres en provenance ou à destination de l’étranger141
 Art. 15, al. 4
 ...
 
-49. Ordonnance du 7 décembre 1998 sur les importations agricoles140
+49. Ordonnance du 7 décembre 1998 sur les importations agricoles142
 Préambule
 ...
 Art. 1, al. 4
@@ -6702,18 +6721,18 @@ Art. 26
 Art. 29
 ...
 
-139
-140
-
-104
+141
+142
 
 RS 818.61. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 916.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-Ordonnance sur les douanes
+105
 
 631.01
+
+Régime général
 
 Annexe 7
 Remplacement de termes:
@@ -6721,12 +6740,12 @@ les termes «dédouané» et «dédouanement» sont remplacés par «taxé» et 
 dans toute l’annexe.
 Les adaptations grammaticales qui en découlent doivent être effectuées.
 
-50. Ordonnance du 7 décembre 1998 sur la terminologie agricole141
+50. Ordonnance du 7 décembre 1998 sur la terminologie agricole143
 Art. 17
 ...
 
 51. Ordonnance du 7 décembre 1998 sur l’importation et l’exportation
-de légumes, de fruits et de plantes horticoles142
+de légumes, de fruits et de plantes horticoles144
 Préambule
 ...
 Art. 7
@@ -6738,21 +6757,21 @@ Ne concerne que les textes allemand et italien.
 Art. 23
 ...
 
-141
-142
+143
+144
+
+106
 
 RS 910.91. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 916.121.10. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-105
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
-
 52. Ordonnance du 7 décembre 1998 sur l’importation de céréales et de
-matières fourragères143
+matières fourragères145
 Préambule
 ...
 Art. 1, al. 1, phrase introductive, let. a, et 2
@@ -6764,31 +6783,33 @@ Art. 4, al. 1
 Art. 5
 ...
 
-53. Ordonnance du 7 décembre 1998 sur le vin144
+53. Ordonnance du 7 décembre 1998 sur le vin146
 Art. 21, al. 1
 Ne concerne que les textes allemand et italien.
 
-54. Ordonnance du 18 mai 2005 sur les produits phytosanitaires145
+54. Ordonnance du 18 mai 2005 sur les produits phytosanitaires147
 Art 61, al. 4
 ...
 Art. 62
 ...
 
-143
+145
 
-RS 916.112.211. Les modifications mentionnées ci-dessous sont insérées dans ladite
+[RO 1998 3211, 1999 1724, 2001 326 2091 annexe ch. 15, 2002 4060, 2003 2167 annexe
+ch. 11, 2004 3531, 2005 503 annexe ch. 6, 2006 867 annexe ch. 6 2521 2995 annexe 4 ch.
+II 12, 2007 4975. RO 2007 6225 ch. II 2]
+146 [RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53.
+RO 2007 6267 art. 49].
+147 RS 916.161. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-144 RS 916.140
-145 RS 916.161. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
 
-106
-
-Ordonnance sur les douanes
+107
 
 631.01
 
-55. Ordonnance du 28 février 2001 sur la protection des végétaux146
+Régime général
+
+55. Ordonnance du 28 février 2001 sur la protection des végétaux148
 Art. 5, al. 6, let. a
 ...
 Art. 8, al. 3
@@ -6806,27 +6827,27 @@ Ne concerne que le texte allemand.
 Art. 48, al. 4
 Ne concerne que le texte allemand.
 
-56. Ordonnance du 7 décembre 1998 sur l’importation de chevaux147
+56. Ordonnance du 7 décembre 1998 sur l’importation de chevaux149
 Art. 3, al. 2, let. a
 ...
 
-57. Ordonnance du 7 décembre 1998 sur le soutien du prix du lait148
-Art. 15, al. 4
-...
-146
+148
 
 RS 916.20. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-147 RS 916.322.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-148 RS 916.350.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+149 [RO 1999 107, 2001 313 2511, 2006 2535, 2007 1469. RO 2007 6225 ch. II 1]
 
-107
+108
+
+Ordonnance sur les douanes
 
 631.01
 
-Régime général
+57. Ordonnance du 7 décembre 1998 sur le soutien du prix du lait150
+Art. 15, al. 4
+...
 
-58. Ordonnance du 26 novembre 2003 sur les œufs149
+58. Ordonnance du 26 novembre 2003 sur les œufs151
 Art. 2, al. 1
 Ne concerne que les textes allemand et italien.
 Art. 4, titre et al. 1
@@ -6836,12 +6857,26 @@ Art. 5
 Art. 6, al. 3
 ...
 
-59. Ordonnance du 27 juin 1995 sur les épizooties150
+59. Ordonnance du 27 juin 1995 sur les épizooties152
 Art. 24, al. 1
 Ne concerne que le texte allemand.
 
+150
+
+[RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
+2007 1469 annexe 4 ch. 57. RO 2008 3839 art. 15 ch. 1].
+151 RS 916.371. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+152 RS 916.401. Modification sans objet, l’art. 24 est abrogé.
+
+109
+
+631.01
+
+Régime général
+
 60. Ordonnance du 20 avril 1988 concernant l’importation, le transit et
-l’exportation d’animaux et de produits animaux151
+l’exportation d’animaux et de produits animaux153
 Art. 6, titre et al. 1, 2 et 3
 ...
 Art. 9, al. 1
@@ -6850,20 +6885,6 @@ Art. 15
 ...
 Art. 16, al. 1
 ...
-149
-
-RS 916.371. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-150 RS 916.401. Modification sans objet, l’art. 24 est abrogé.
-151 RS 916.443.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-108
-
-Ordonnance sur les douanes
-
-631.01
-
 Art. 17, al. 3 et 4
 ...
 Art. 18
@@ -6878,6 +6899,21 @@ Art. 21, al. 2 et 3
 ...
 Art. 22, al. 2 et 3
 ...
+
+153
+
+110
+
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
+3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
+2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
+2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60.
+RO 2007 1847 art. 50]
+
+Ordonnance sur les douanes
+
+631.01
+
 Art. 23, al. 2
 ...
 Art. 24
@@ -6890,13 +6926,6 @@ Art. 35
 ...
 Art. 37, al. 1, let. d à f
 ...
-
-109
-
-631.01
-
-Régime général
-
 Art. 41
 ...
 Art. 48a, al. 1
@@ -6909,11 +6938,18 @@ Art. 67, al. 1
 Ne concerne que le texte allemand.
 Art. 84, al. 1
 ...
+
+111
+
+631.01
+
+Régime général
+
 Titre de l’annexe
 ...
 
 61. Ordonnance du 30 octobre 1985 concernant les émoluments perçus
-par l’Office vétérinaire fédéral152
+par l’Office vétérinaire fédéral154
 Art. 9, al. 2
 Ne concerne que le texte allemand.
 Art. 10, al. 2
@@ -6921,17 +6957,7 @@ Art. 10, al. 2
 Art. 13, al. 2
 Ne concerne que le texte allemand.
 
-152
-
-110
-
-RS 916.472. Modification sans objet, les art. 9, 10 et 13 sont abrogés.
-
-Ordonnance sur les douanes
-
-631.01
-
-62. Ordonnance du 8 mai 1934 sur le contrôle des métaux précieux153
+62. Ordonnance du 8 mai 1934 sur le contrôle des métaux précieux155
 Art. 82, al. 4
 Ne concerne que le texte allemand.
 Art. 128, let. e
@@ -6944,31 +6970,29 @@ Art. 141, al. 1
 ...
 Art. 155, al. 4
 4 Ne concerne que le texte allemand.
+154
+155
+
+112
+
+RS 916.472. Modification sans objet, les art. 9, 10 et 13 sont abrogés.
+RS 941.311. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+Ordonnance sur les douanes
+
+631.01
 
 Art. 180, titre marginal et al. 3
 3 Ne concerne que le texte allemand.
 
-63. Ordonnance du 25 juin 1997 sur le contrôle des biens154
+63. Ordonnance du 25 juin 1997 sur le contrôle des biens156
 Art. 1, al. 4
 ...
 Art. 10, al. 1bis
 ...
 Art. 15
 ...
-
-153
-
-RS 941.311. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-154 RS 946.202.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-111
-
-631.01
-
-Régime général
-
 Art. 19
 Ne concerne que les textes allemand et italien.
 Art. 20
@@ -6982,8 +7006,19 @@ Art. 23, al. 2
 Art. 25, al. 5
 ...
 
+156
+
+RS 946.202.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+113
+
+631.01
+
+Régime général
+
 64. Ordonnance du 3 septembre 1997 sur le contrôle des produits
-chimiques155
+chimiques157
 Art. 16
 1 Ne concerne que les textes allemand et italien.
 
@@ -6992,58 +7027,57 @@ Art. 17, al. 5
 ...
 
 65. Ordonnance du 22 décembre 1993 sur l’exportation et le transit
-de produits156
+de produits158
 Art. 2c, al. 2 et 3
 2 Ne concerne que les textes allemand et italien.
 
 ...
-
-155
-
-RS 946.202.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-156 RS 946.221. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-112
-
-Ordonnance sur les douanes
-
-631.01
-
 Art. 3, al. 3
 ...
 Art. 6
 ...
 
-66. Ordonnance du 29 novembre 2002 sur les diamants157
+66. Ordonnance du 29 novembre 2002 sur les diamants159
 Art. 1
 ...
 Art. 6
 ...
 Art. 7
 ...
+157
+158
+159
+
+114
+
+[RO 1997 2090, 2000 187 art. 21 ch. 12, 2001 316. RO 2007 5057 art. 44 ch. 1]
+[RO 1994 426 2806, 1995 5651, 1997 1704, 2000 187. RO 2007 4477 ch. I 107].
+RS 946.231.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+Ordonnance sur les douanes
+
+631.01
+
 Art. 8
 ...
 Art. 9
 ...
 
 67. Ordonnance du 19 janvier 2005 instituant des mesures à l’encontre
-du Libéria158
+du Libéria160
 Art. 4
 ...
 
-157
+160
 
-RS 946.231.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-158 RS 946.231.16. La modification mentionnée ci-dessous est insérée dans ladite
+RS 946.231.16. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
 
-113
+115
 
 631.01
 
-114
+116
 
 Régime général
