@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.200"
 title: "Reglement für die Verleihung des Basler Sozialpreises"
 lang: "de"
-version: "2006-07-23"
-source: "https://www.lexfind.ch/tolv/18386/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4301"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ mit eingeschränkter Leistungsfähigkeit mit Wohnsitz im Kanton BaselStadt förd
 § 2 letzter Satz beigefügt durch RRB vom 11. 7. 2006 (wirksam seit 23. 7. 2006).
 
 1
-1. 10. 2006 74
+1. 1. 2009 81
 
 890.200
 
@@ -46,9 +46,8 @@ Sozialhilfe/Sozialbeiträge
 
 § 4.2) Der Preis wird vom Regierungsrat auf Vorschlag der Jury zuerkannt.
 2
-Die Jury besteht aus je einer Vertretung des Wirtschafts- und Sozialdepartements, des Erziehungsdepartements, der Sozialversicherungen,
-der Arbeitgebenden und der Arbeitnehmenden, der Betroffenen
-sowie von Expertinnen und Experten. Sie umfasst maximal 9 Mitglieder.
+Die Jury besteht aus je einer Vertretung des Departements für Wirtschaft, Soziales und Umwelt, des Erziehungsdepartements, der Sozialversicherungen, der Arbeitgebenden und der Arbeitnehmenden, der
+Betroffenen sowie von Expertinnen und Experten. Sie umfasst maximal 9 Mitglieder.
 3
 Die Jury wird vom Regierungsrat jeweils für die vier Jahre seiner
 Amtsdauer gewählt. Wiederwahl ist möglich.
@@ -73,10 +72,11 @@ werden können.
 wirksam.
 
 2)
+
+§ 4 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 23. 7. 2006); Abs. 2 geändert durch § 3 Ziff. 117 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit
+1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 3)
-
-2
-
-§ 4 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 23. 7. 2006).
 § 5 Abs. 1 und 2 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 23. 7.
 2006).
+
+2
