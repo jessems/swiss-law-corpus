@@ -3,450 +3,211 @@ jurisdiction: "VD"
 number: "413.03"
 title: "LOI sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/116721/fr"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/413.03?id=aec6188b-95c1-4e7b-9beb-2fab7d04c355"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21273"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 24.11.2003, entrée en vigueur le 01.01.2004 - Etat au 01.01.2008 (en vigueur)
-
 LOI
-413.03
-sur la Fondation pour la formation et le perfectionnement professionnels des métiers
-machines, électrotechnique et métallurgie
+
+sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie
+
 (LMEM)
+
 du 24 novembre 2003
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu le projet de loi présenté par le Conseil d'Etat
-vu la loi fédérale du 19 avril 1978 sur la formation professionnelle A
-vu la loi du 19 septembre 1990 sur la formation professionnelle B
+
+vu la loi fédérale du 19 avril 1978 sur la formation professionnelle[^1]
+
+vu la loi du 19 septembre 1990 sur la formation professionnelle[^2]
+
 décrète
 
-Chapitre I
+# Chapitre I But et prestations
 
-But et prestations
+###### Art. 1 Constitution
 
-Art. 1
-Constitution
-1
-Sous le nom de "Fondation pour la formation et le perfectionnement professionnels des métiers machines,
-électrotechnique et métallurgie (MEM)" (ci-après : la Fondation), il est créé une fondation de droit public, dont les buts
-sont d'utilité publique, dotée de la personnalité morale et placée sous la surveillance de l'Etat.
-2
+<sup>1</sup> Sous le nom de "Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie (MEM)" (ci-après : la Fondation), il est créé une fondation de droit public, dont les buts sont d'utilité publique, dotée de la personnalité morale et placée sous la surveillance de l'Etat.
 
-Le fonctionnement de la Fondation est fixé par le Conseil d'Etat par voie de règlement A. Sa fortune est indépendante de
-celle de l'Etat.
-Art. 2
-Buts de la Fondation
-1
-La Fondation fournit une aide financière aux entreprises pour leurs initiatives ne bénéficiant pas du soutien financier de
-l'Etat conformément aux articles 81 et suivants de la loi sur la formation professionnelle A. Elle a notamment pour buts de :
-a. valoriser et développer la formation et le perfectionnement professionnels de façon à assurer l'expansion de la
-place industrielle vaudoise;
-b. fournir un soutien financier aux centres interprofessionnels et interentreprises de formation professionnelle et
-de formation continue;
-c. promouvoir la formation continue;
-d. répartir la charge liée à la formation d'apprentis entre toutes les entreprises;
-e. promouvoir et soutenir la formation duale;
-f. encourager les entreprises qui forment des apprentis;
-g. encourager les actions novatrices dans le domaine de la formation et du perfectionnement professionnels;
-h. encourager la collaboration entre les entreprises et les écoles professionnelles.
-Art. 3
-Prestations de la Fondation
-1
-La Fondation peut notamment :
-a. prendre en charge tout ou partie des frais liés aux cours d'introduction et de formation longue pour les
-apprentis, dispensés dans un centre de formation vaudois, privé, interentreprises et interprofessionnel, gérés par
-une association patronale ou syndicale;
-b. participer aux frais liés aux actions de coordination entre les formations;
-c. participer aux frais de matériel pour les examens de fin d'apprentissage;
-d. participer aux frais de perfectionnement des experts aux examens;
-e. participer aux frais d'organisation des cours de préparation à l'examen des personnes sans formation;
-f. participer aux frais de formation des commissaires d'apprentissage;
-g. participer aux frais de cours pour maîtres d'apprentissage;
-h. participer à la promotion et au développement de la formation professionnelle;
-i. soutenir les actions documentaires en matière d'orientation professionnelle;
-j. soutenir des actions collectives et spécifiques de perfectionnement ou de formation professionnels;
-k. allouer une indemnité forfaitaire lors de l'engagement de chaque apprenti.
+<sup>2</sup> Le fonctionnement de la Fondation est fixé par le Conseil d'Etat par voie de règlement[^3] . Sa fortune est indépendante de celle de l'Etat.
 
-Chapitre II
+###### Art. 2 Buts de la Fondation
 
-Ressources
+<sup>1</sup> La Fondation fournit une aide financière aux entreprises pour leurs initiatives ne bénéficiant pas du soutien financier de l'Etat conformément aux articles 81 et suivants de la loi sur la formation professionnelle[^2] . Elle a notamment pour buts de :
 
-Art. 4
-Capital de dotation et ressources
-1
-Le capital de dotation de la Fondation est constitué d'un versement de Fr. 20'000.- du Fonds paritaire de la métallurgie
-vaudoise. Ce capital est aliénable aux fins des objectifs de la Fondation.
-2
+- a. valoriser et développer la formation et le perfectionnement professionnels de façon à assurer l'expansion de la place industrielle vaudoise;
+- b. fournir un soutien financier aux centres interprofessionnels et interentreprises de formation professionnelle et de formation continue;
+- c. promouvoir la formation continue;
+- d. répartir la charge liée à la formation d'apprentis entre toutes les entreprises;
+- e. promouvoir et soutenir la formation duale;
+- f. encourager les entreprises qui forment des apprentis;
+- g. encourager les actions novatrices dans le domaine de la formation et du perfectionnement professionnels;
+- h. encourager la collaboration entre les entreprises et les écoles professionnelles.
 
-La Fondation est alimentée par une contribution versée par les entreprises assujetties conformément à l'article 5, par les
-intérêts du capital, par des dons, legs et subsides.
+###### Art. 3 Prestations de la Fondation
 
-413.03
+<sup>1</sup> La Fondation peut notamment :
 
-L. formation métiers machines
+- a. prendre en charge tout ou partie des frais liés aux cours d'introduction et de formation longue pour les apprentis, dispensés dans un centre de formation vaudois, privé, interentreprises et interprofessionnel, gérés par une association patronale ou syndicale;
+- b. participer aux frais liés aux actions de coordination entre les formations;
+- c. participer aux frais de matériel pour les examens de fin d'apprentissage;
+- d. participer aux frais de perfectionnement des experts aux examens;
+- e. participer aux frais d'organisation des cours de préparation à l'examen des personnes sans formation;
+- f. participer aux frais de formation des commissaires d'apprentissage;
+- g. participer aux frais de cours pour maîtres d'apprentissage;
+- h. participer à la promotion et au développement de la formation professionnelle;
+- i. soutenir les actions documentaires en matière d'orientation professionnelle;
+- j. soutenir des actions collectives et spécifiques de perfectionnement ou de formation professionnels;
+- k. allouer une indemnité forfaitaire lors de l'engagement de chaque apprenti.
 
-Art. 5
-Entreprises assujetties de manière obligatoire
-1
-Sont assujetties les entreprises ayant leur siège dans le Canton de Vaud, ainsi que les succursales vaudoises d'entreprises
-ayant leur siège hors du canton, occupant du personnel et dont l'activité principale s'exerce dans les secteurs industriels
-suivants : fabrication d'articles en caoutchouc et matières plastiques (NOGA 25), métallurgie (NOGA 27), travail des
-métaux (NOGA 28), fabrication de machines et d'équipements (NOGA 29), fabrication de machines de bureau, ordinateurs
-et autres équipements informatiques (NOGA 30) fabrication de machines et d'appareils électriques (NOGA 31), fabrication
-d'équipements de radio-télévisions de com-munication (NOGA 32), fabrication d'instruments médicaux et d'instruments de
-précision et d'optique (NOGA 33).
-2
+# Chapitre II Ressources
 
-Les entreprises assujetties exerçant une partie importante de leur activité, représentant au moins 40% du chiffre d'affaires
-annuel en dehors des secteurs précités peuvent soustraire le pourcentage correspondant de la masse salariale totale.
-Art. 6
-Entreprises assujetties de manière facultative
-1
-Sur demande des entreprises dont l'activité principale s'exerce hors des secteurs cités à l'article 5, le Conseil de fondation
-peut soumettre tout ou partie de leur masse salariale à la contribution prévue à l'article 4, alinéa 2, si elles emploient du
-personnel formé dans les métiers MEM et moyennant l'accord préalable des employés concernés ou des commissions du
-personnel. La demande peut être refusée par le Conseil de fondation lorsque les contributions réciproques des parties ne
-sont pas jugées équilibrées.
-2
+###### Art. 4 Capital de dotation et ressources
 
-Le montant de la contribution est supporté en partie par les employeurs et en partie par les employés, conformément aux
-modalités fixées par le Conseil d'Etat par voie de règlement A.
-Art. 7
-Montant de la contribution
-1
-Le montant de la contribution est fixé chaque année par le Conseil d'Etat en pour cent de la masse salariale AVS de
-chaque entreprise assujettie. Le montant ainsi arrêté ne doit pas dépasser le 5? de la masse salariale annuelle de chaque
-entreprise.
-Art. 8
-Obligation de renseigner de l'employeur
-1
-L'employeur doit fournir tous les renseignements nécessaires à l'assujettissement, à la fixation et à la perception de la
-contribution.
-Art. 9
-Organe de perception
-1
-La contribution est perçue par l'administrateur de la Fondation, qui peut solliciter les caisses de compensation pour les
-allocations familiales, au sens de la loi sur les allocations familiales, pour obtenir tout renseignement permettant de
-déterminer la masse salariale des entreprises. Les caisses ont l'obligation de renseigner.
-2
+<sup>1</sup> Le capital de dotation de la Fondation est constitué d'un versement de Fr. 20'000.- du Fonds paritaire de la métallurgie vaudoise. Ce capital est aliénable aux fins des objectifs de la Fondation.
 
-A défaut de caisse compétente dans le canton, l'employeur est tenu de donner une procuration à sa caisse AVS en vue de
-l'autoriser à renseigner la Fondation.
-3
+<sup>2</sup> La Fondation est alimentée par une contribution versée par les entreprises assujetties conformément à l'article 5, par les intérêts du capital, par des dons, legs et subsides.
 
-Les modalités de la perception et du transfert des montants prélevés sur le capital de la Fondation sont fixées dans le
-règlement A.
-Art. 10
-Exemption et restitution
-1
-Les conditions d'exemption et de restitution sont fixées par le Conseil d'Etat par voie de règlement A.
-Art. 11
-Couverture des frais de perception
-1
-Les frais administratifs liés à la perception de la taxe sont inclus dans la contribution. Le règlement fixe les modalités A.
+###### Art. 5 Entreprises assujetties de manière obligatoire
 
-Chapitre III
+<sup>1</sup> Sont assujetties les entreprises ayant leur siège dans le Canton de Vaud, ainsi que les succursales vaudoises d'entreprises ayant leur siège hors du canton, occupant du personnel et dont l'activité principale s'exerce dans les secteurs industriels suivants : fabrication d'articles en caoutchouc et matières plastiques (NOGA 25), métallurgie (NOGA 27), travail des métaux (NOGA 28), fabrication de machines et d'équipements (NOGA 29), fabrication de machines de bureau, ordinateurs et autres équipements informatiques (NOGA 30) fabrication de machines et d'appareils électriques (NOGA 31), fabrication d'équipements de radio-télévisions de com-munication (NOGA 32), fabrication d'instruments médicaux et d'instruments de précision et d'optique (NOGA 33).
 
-Organisation
+<sup>2</sup> Les entreprises assujetties exerçant une partie importante de leur activité, représentant au moins 40% du chiffre d'affaires annuel en dehors des secteurs précités peuvent soustraire le pourcentage correspondant de la masse salariale totale.
 
-Art. 12
-Organes
-1
-Les organes de la Fondation sont :
-a. le Conseil de fondation;
-b. l'administrateur;
-c. l'organe de révision externe.
-Art. 13
-Conseil de fondation
-1
-Le Conseil de fondation est l'organe paritaire de décision et de gestion de la Fondation. Il est nommé pour 5 ans par le
-Conseil d'Etat, sur proposition des associations patronales et syndicales représentatives des secteurs industriels concernés.
-Art. 14
-Administrateur
-1
-L'administrateur est l'organe chargé de la gestion administrative et financière de la Fondation. Il est désigné par le Conseil
-de fondation.
+###### Art. 6 Entreprises assujetties de manière facultative
 
-Formation professionnelle
+<sup>1</sup> Sur demande des entreprises dont l'activité principale s'exerce hors des secteurs cités à l'article 5, le Conseil de fondation peut soumettre tout ou partie de leur masse salariale à la contribution prévue à l'article 4, alinéa 2, si elles emploient du personnel formé dans les métiers MEM et moyennant l'accord préalable des employés concernés ou des commissions du personnel. La demande peut être refusée par le Conseil de fondation lorsque les contributions réciproques des parties ne sont pas jugées équilibrées.
 
-413.03
+<sup>2</sup> Le montant de la contribution est supporté en partie par les employeurs et en partie par les employés, conformément aux modalités fixées par le Conseil d'Etat par voie de règlement[^3] .
 
-Art. 15
-Organe de révision externe
-1
-L'organe de révision externe est nommé par le Conseil d'Etat. Le rapport de cet organe, les comptes annuels d'exploitation
-et le bilan de la Fondation sont présentés annuellement au Conseil d'Etat.
-Art. 16
+###### Art. 7 Montant de la contribution
 
-Compétences
-a) Conseil de fondation
-1
-Le Conseil de fondation est compétent pour :
-a. décider de l'assujettissement des entreprises, conformément aux articles 5 et 6;
-b. statuer sur les demandes de soutien financier au sens de l'article 20;
-c. ratifier le budget de la Fondation;
-d. proposer au Conseil d'Etat le montant de la contribution versée conformément à l'article 7;
-e. s'assurer de l'affectation correcte des sommes allouées, en application de l'article 21;
-f. remettre, à la fin de chaque exercice, son rapport de gestion, les comptes avec pièces justificatives et le rapport
-de l'organe de révision au Service de la formation professionnelle;
-g. édicter des directives d'application sur les objets relevant de sa compétence exclusive;
-h. statuer sur les demandes d'exemption et de restitution conformément à l'article 10;
-i. décider, le cas échéant, du versement et du montant de l'allocation forfaitaire à l'engagement d'un apprenti;
-j. rendre les décisions de taxation d'office lorsqu'un employeur tenu de payer la contribution néglige, après
-sommation, de fournir les indications nécessaires à son calcul;
-k. ouvrir action à l'encontre d'une entreprise ne respectant pas la présente loi ou son règlement d'exécution.
-b) administrateur
-Art. 17
-1
-L'administrateur est compétent pour :
-a. procéder à l'encaissement de la contribution;
-b. solliciter de la part des caisses d'allocations familiales et des caisses AVS les renseignements nécessaires à
-l'application de la loi;
-c. adresser les sommations aux employeurs qui ne remplissent pas les obligations prescrites;
-d. procéder au recouvrement des créances.
-Art. 18
-Voie de droit et force exécutoire 1
-1
-Les décisions du Conseil de fondation rendues en application de l'article 16, lettres a, b, h, i et j peuvent faire l'objet d'un
-recours dans les 20 jours dès leur communication par écrit et motivé auprès du Département de la formation et de la
-jeunesse.
-2
+<sup>1</sup> Le montant de la contribution est fixé chaque année par le Conseil d'Etat en pour cent de la masse salariale AVS de chaque entreprise assujettie. Le montant ainsi arrêté ne doit pas dépasser le 5‰ de la masse salariale annuelle de chaque entreprise.
 
-Le règlement fixant la procédure de recours devant les autorités administratives inférieures Aest applicable.
+###### Art. 8 Obligation de renseigner de l'employeur
 
-3
+<sup>1</sup> L'employeur doit fournir tous les renseignements nécessaires à l'assujettissement, à la fixation et à la perception de la contribution.
 
-Les décisions du Conseil de fondation sont assimilées à un jugement exécutoire au sens de l'article 80, alinéa 2 de la loi
-fédérale sur la poursuite pour dettes et faillite B.
-4
+###### Art. 9 Organe de perception
 
-Les décisions rendues en première instance par le Chef du département peuvent faire l'objet d'un recours auprès de la Cour
-de droit administratif et public, conformément aux dispositions de la loi sur la juridiction et la procédure administrative
-(LJPA) C.
+<sup>1</sup> La contribution est perçue par l'administrateur de la Fondation, qui peut solliciter les caisses de compensation pour les allocations familiales, au sens de la loi sur les allocations familiales[^4], pour obtenir tout renseignement permettant de déterminer la masse salariale des entreprises. Les caisses ont l'obligation de renseigner.
 
-Chapitre IV
+<sup>2</sup> A défaut de caisse compétente dans le canton, l'employeur est tenu de donner une procuration à sa caisse AVS en vue de l'autoriser à renseigner la Fondation.
 
-Soutien financier
+<sup>3</sup> Les modalités de la perception et du transfert des montants prélevés sur le capital de la Fondation sont fixées dans le règlement[^3] .
 
-Art. 19
-Bénéficiaires potentiels
-1
-Les associations, groupements d'entreprises, commissions paritaires, groupes d'intérêt constitués en vue d'actions
-spécifiques dans le domaine de la formation professionnelle ou de la formation continue, peuvent solliciter le soutien de la
-Fondation.
-2
+###### Art. 10 Exemption et restitution
 
-La Fondation peut aussi soutenir financièrement des mesures prises par des entreprises individuelles.
+<sup>1</sup> Les conditions d'exemption et de restitution sont fixées par le Conseil d'Etat par voie de règlement[^3] .
 
-Art. 20
-Examen et traitement des demandes
-1
-Les demandes de soutien financier sont adressées au Conseil de fondation qui statue à leur sujet et communique sa
-décision par écrit.
-Art. 21
-Conditions d'octroi du soutien financier
-1
-Les conditions d'octroi du soutien financier sont fixées par le Conseil d'Etat par voie de règlement A.
+###### Art. 11 Couverture des frais de perception
 
-Chapitre V
+<sup>1</sup> Les frais administratifs liés à la perception de la taxe sont inclus dans la contribution. Le règlement fixe les modalités[^3] .
 
-Dispositions finales
+# Chapitre III Organisation
 
-Art. 22
-Disposition pénale
-1
-L'entreprise qui contrevient à la présente loi ou à ses dispositions d'exécution A, soit notamment :
-a. celle qui élude ou tente d'éluder le paiement de ses contributions;
-b. celle qui fournit sciemment des renseignements faux ou incomplets ou refuse d'en fournir;
+###### Art. 12 Organes
+
+<sup>1</sup> Les organes de la Fondation sont :
+
+- a. le Conseil de fondation;
+- b. l'administrateur;
+- c. l'organe de révision externe.
+
+###### Art. 13 Conseil de fondation
+
+<sup>1</sup> Le Conseil de fondation est l'organe paritaire de décision et de gestion de la Fondation. Il est nommé pour 5 ans par le Conseil d'Etat, sur proposition des associations patronales et syndicales représentatives des secteurs industriels concernés.
+
+###### Art. 14 Administrateur
+
+<sup>1</sup> L'administrateur est l'organe chargé de la gestion administrative et financière de la Fondation. Il est désigné par le Conseil de fondation.
+
+###### Art. 15 Organe de révision externe
+
+<sup>1</sup> L'organe de révision externe est nommé par le Conseil d'Etat. Le rapport de cet organe, les comptes annuels d'exploitation et le bilan de la Fondation sont présentés annuellement au Conseil d'Etat.
+
+###### Art. 16 Compétences – a) Conseil de fondation
+
+<sup>1</sup> Le Conseil de fondation est compétent pour :
+
+- a. décider de l'assujettissement des entreprises, conformément aux articles 5 et 6;
+- b. statuer sur les demandes de soutien financier au sens de l'article 20;
+- c. ratifier le budget de la Fondation;
+- d. proposer au Conseil d'Etat le montant de la contribution versée conformément à l'article 7;
+- e. s'assurer de l'affectation correcte des sommes allouées, en application de l'article 21;
+- f. remettre, à la fin de chaque exercice, son rapport de gestion, les comptes avec pièces justificatives et le rapport de l'organe de révision au Service de la formation professionnelle;
+- g. édicter des directives d'application sur les objets relevant de sa compétence exclusive;
+- h. statuer sur les demandes d'exemption et de restitution conformément à l'article 10;
+- i. décider, le cas échéant, du versement et du montant de l'allocation forfaitaire à l'engagement d'un apprenti;
+- j. rendre les décisions de taxation d'office lorsqu'un employeur tenu de payer la contribution néglige, après sommation, de fournir les indications nécessaires à son calcul;
+- k. ouvrir action à l'encontre d'une entreprise ne respectant pas la présente loi ou son règlement d'exécution[^3].
+
+###### Art. 17 b) administrateur
+
+<sup>1</sup> L'administrateur est compétent pour :
+
+- a. procéder à l'encaissement de la contribution;
+- b. solliciter de la part des caisses d'allocations familiales et des caisses AVS les renseignements nécessaires à l'application de la loi;
+- c. adresser les sommations aux employeurs qui ne remplissent pas les obligations prescrites;
+- d. procéder au recouvrement des créances.
+
+###### Art. 18 Voie de droit et force exécutoire[^5]
+
+<sup>1</sup> Les décisions du Conseil de fondation rendues en application de l'article 16, lettres a), b), h), i) et j) peuvent faire l'objet d'un recours au département en charge de la formation[^6].
+
+<sup>2</sup> La loi sur la procédure administrative[^7] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+
+<sup>3</sup> …
+
+<sup>4</sup> …
+
+# Chapitre IV Soutien financier
+
+###### Art. 19 Bénéficiaires potentiels
+
+<sup>1</sup> Les associations, groupements d'entreprises, commissions paritaires, groupes d'intérêt constitués en vue d'actions spécifiques dans le domaine de la formation professionnelle ou de la formation continue, peuvent solliciter le soutien de la Fondation.
+
+<sup>2</sup> La Fondation peut aussi soutenir financièrement des mesures prises par des entreprises individuelles.
+
+###### Art. 20 Examen et traitement des demandes
+
+<sup>1</sup> Les demandes de soutien financier sont adressées au Conseil de fondation qui statue à leur sujet et communique sa décision par écrit.
+
+###### Art. 21 Conditions d'octroi du soutien financier
+
+<sup>1</sup> Les conditions d'octroi du soutien financier sont fixées par le Conseil d'Etat par voie de règlement[^3] .
+
+# Chapitre V Dispositions finales
+
+###### Art. 22 Disposition pénale
+
+<sup>1</sup> L'entreprise qui contrevient à la présente loi ou à ses dispositions d'exécution[^3] , soit notamment :
+
+celle qui élude ou tente d'éluder le paiement de ses contributions;
+
+celle qui fournit sciemment des renseignements faux ou incomplets ou refuse d'en fournir;
+
 est passible d'amende, jusqu'à concurrence du double du montant de la contribution due.
 
-413.03
-2
+<sup>2</sup> Les critères qui déterminent le montant de l'amende sont fixés par le Conseil d'Etat par voie de règlement.
 
-L. formation métiers machines
+###### Art. 23 En cas de dissolution de la Fondation
 
-Les critères qui déterminent le montant de l'amende sont fixés par le Conseil d'Etat par voie de règlement.
+<sup>1</sup> En cas de dissolution de la Fondation, l'avoir de la Fondation sera affecté à une institution poursuivant des buts analogues ou compatibles avec ceux fixés dans la présente loi.
 
-Art. 23
-En cas de dissolution de la Fondation
-1
-En cas de dissolution de la Fondation, l'avoir de la Fondation sera affecté à une institution poursuivant des buts analogues
-ou compatibles avec ceux fixés dans la présente loi.
-Art. 24
-Exécution de la loi
-1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
-lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.01.2004.
+###### Art. 24 Exécution de la loi
 
-Tableau des modifications ( LMEM )
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-413.03
-
-en vigueur
-Etat au 01.01.2008
-
-Loi sur la Fondation pour la formation et le perfectionnement
-professionnels des métiers machines, électrotechnique et
-métallurgie (LMEM)
-du 24.11.2003
-
-(RA/FAO 2003 756)
-
-EMPL :
-18.11.2003 pm 4767
-
-1er débat :
-18.11.2003 pm 4808, 4809
-
-2ème débat :
-24.11.2003 pm 5005
-
-413.03-01
-
-modif. en
-
-(RA/FAO 29.06.2007)
-
-ev le 01.01.2004
-
-(RA/FAO 2003 756)
-
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-
-bloc le 12.06.2007
-Art.
-18
-
-Alinéa(s)
-4
-
-413.03-02
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-
-(RA/FAO 11.11.2008)
-
-historique article
-
-ev le 01.01.2009
-
-bloc le 28.10.2008
-Actes liés
-Art.
-18
-18
-
-Alinéa(s)
-1-2
-3-4
-
-En vigueur le
-Inconnue
-Inconnue
-
-Etat
-Modification
-Abrogation
-
-historique article
-historique article
-
-Tableau des commentaires (LMEM)
-
-413.03
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur la Fondation pour la formation et le perfectionnement professionnels
-des métiers machines, électrotechnique et métallurgie (LMEM)
-du 24.11.2003
-Préambule
-Comm. A : Actuellement loi fédérale du 13.12.2002 sur la formation profesionnelle (RS 412.10)
-Comm. B : Loi du 19.09.1990 sur la formation professionnelle ( RSV 413.01)
-
-Art. 1
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 19.09.1990 sur la formation professionnelle ( RSV 413.01)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
-
-Art. 10
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
-
-Art. 18
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
-Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. C : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 172.36)
-
-Art. 21
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
-
-Art. 22
-
-lien vers article
-
-Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
-formation et le perfectionnement professionnels des métiers machines, électrotechnique et
-métallurgie ( RSV 413.03.1)
+[^1]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^2]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^3]: Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie (BLV 413.03.1)
+[^4]: Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[^5]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 4; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009; Abrogation Al. 3-4; entrée en vigueur au 01.01.2009)
+[^6]: Voir l'organigramme de l'Etat de Vaud
+[^7]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^8]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
