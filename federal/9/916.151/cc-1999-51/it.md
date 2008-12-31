@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (Ordinanza sul materiale di moltiplicazione)"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20081001-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del materiale vegetale di moltiplicazione
 916.151
 
 (Ordinanza sulle sementi)
-del 7 dicembre 1998 (Stato 1° ottobre 2008)
+del 7 dicembre 1998 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 148a capoverso 3, 159a, 160 capoversi 1–5, 161, 162, 164 e 177
@@ -365,10 +365,10 @@ Nuovo testo giusta il n. I dell’O del 5 giu. 2000 (RU 2000 1646).
 Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° nov. 1999 [RU 1999 2748].
 RS 814.911
-Nuovo testo giusta il n. 10 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-Nuovo testo giusta il n. 10 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 
 5
 
@@ -591,10 +591,10 @@ la varietà in questione è destinata soltanto alla fabbricazione di materia pri
 
 Introdotto dal n. I dell’O del 5 giu. 2000 (RU 2000 1646).
 RS 814.911
-Nuovo testo giusta il n. 10 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-Nuovo testo giusta il n. 10 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
+nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 RS 817.02
 RS 916.307
 
@@ -734,38 +734,9 @@ Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2
 
 O sulle sementi
 
-Sezione 4: Aiuti finanziari per la produzione di sementi30
-Art. 18
-
-Aiuti finanziari per il mais e le piante foraggere31
-
-1 Al fine di garantire una produzione svizzera adeguata di sementi di mais e piante
-
-foraggere, l’Ufficio federale concede aiuti finanziari a organizzazioni idonee.32
-2 Esso decide, su domanda, in merito alla ripartizione degli aiuti finanziari fra le
-
-organizzazioni interessate, con le quali conclude un contratto che verte sulle prestazioni, le condizioni e gli oneri relativi all’aiuto finanziario.
-3 Gli aiuti finanziari ammontano al massimo l’anno a:
-
-a.
-
-1 milione di franchi per il mais;
-
-b.
-
-300 000 franchi per le piante foraggere.33
-
-Art. 18a34
-
-Aiuti finanziari per le sementi di soia
-
-1 Al fine di garantire una produzione svizzera adeguata di sementi di soia, possono
-
-essere concessi aiuti finanziari a organizzazioni idonee.
-2 L’Ufficio federale decide, su domanda, in merito alla ripartizione degli aiuti finan-
-
-ziari fra le organizzazioni interessate, con le quali conclude un contratto che verte
-sulle prestazioni, le condizioni e gli oneri relativi all’aiuto finanziario.
+Sezione 4: …
+Art. 1830
+Art. 18a31
 
 Sezione 5: Statistica e procedura di opposizione
 Art. 19
@@ -779,29 +750,6 @@ Procedura di opposizione
 
 Per i controlli relativi all’esecuzione della presente ordinanza e delle disposizioni
 emanate in virtù della stessa, il Dipartimento può stabilire una procedura di opposizione contro le decisioni di prima istanza.
-
-30
-31
-32
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001
-(RU 2001 333).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001
-(RU 2001 333).
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001
-(RU 2001 333).
-Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
-relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
-(RU 2003 4793).
-
-11
-
-916.151
-
-Agricoltura
 
 Sezione 6: Disposizioni finali
 Art. 21
@@ -827,22 +775,37 @@ assisterlo nei suoi compiti di controllo.
 3 Esso può nominare comitati tecnici composti di rappresentanti delle cerchie inte-
 
 ressate che lo consigliano nell’esecuzione della presente ordinanza e delle disposizioni emanate in virtù della stessa.
+
+30
+31
+
+Abrogato dal n. II dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
+Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
+relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II dell’O
+del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
+
+11
+
+916.151
+
+Agricoltura
+
 4 Esso può prelevare, far prelevare o esigere campioni e analizzarli o farli analizzare
 
 a spese delle aziende che fanno certificare, producono o commercializzano il materiale.
 5 Esso può delegare determinati compiti di sua competenza ad organi indipendenti di
 
 controllo. Questi possono riscuotere tasse adeguate che coprano le loro spese.
-Art. 2335
-Art. 23a36
+Art. 2332
+Art. 23a33
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-35
-36
+32
+33
 
 12
 
@@ -850,5 +813,5 @@ Abrogato dal n. IV 68 dell’O del 22 ago. 2007 concernente l’aggiornamento fo
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
 relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. IV 68
-dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con
-effetto dal 1° gen. 2008 (RU 2007 4477).
+dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale,
+con effetto dal 1° gen. 2008 (RU 2007 4477).
