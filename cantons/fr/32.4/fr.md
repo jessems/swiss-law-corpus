@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.4"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23929/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5395"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ d’application de la législation fédérale sur l’aide aux
 victimes d’infractions
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 4 octobre 1991 sur l’aide aux victimes d’infractions
+Vu la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions
 (LAVI) ;
-Vu l’ordonnance fédérale du 18 novembre 1992 sur l’aide aux victimes
-d’infractions (OAVI) ;
+Vu l'ordonnance fédérale du 27 février 2008 sur l'aide aux victimes
+d'infractions (OAVI) ;
 Vu le message du Conseil d’Etat du 10 juillet 1992 ;
 Sur la proposition de cette autorité,
 
@@ -50,18 +50,17 @@ Aide aux victimes d'infractions – L
 d) il peut conclure avec d’autres cantons des accords en vue de confier à
 des institutions communes certaines tâches découlant de la législation
 fédérale ;
-e) il rend compte au Conseil fédéral de l’utilisation de l’aide financière de
-la Confédération (art. 18 LAVI) ;
+e) …
 f) il fixe le tarif des équitables indemnités allouées par l’Etat aux avocats
-conformément à l’article 3 al. 4 LAVI.
+conformément à l'article 14 al. 1 LAVI.
 Art. 2
 Direction
 1 La Direction compétente 1) est l’autorité cantonale chargée de l’exécution
 de la législation en matière d’aide aux victimes d’infractions.
 2 Elle a les attributions suivantes :
 a) elle veille à ce qu’il y ait des centres de consultation destinés à fournir
-l’aide immédiate et l’aide à plus long terme prévues à l’article 3 al. 2
-let. a et al. 3 LAVI ;
+l’aide immédiate et l’aide à plus long terme prévues aux articles 12 et
+suivants LAVI ;
 b) elle surveille les institutions privées auxquelles l’Etat a délégué des
 tâches en matière d’aide aux victimes d’infractions ;
 c) elle prend les décisions et les mesures qui ne sont pas expressément
@@ -75,14 +74,16 @@ Le Service de l’action sociale a les attributions suivantes :
 a) il donne des informations au sujet de l’aide aux victimes d’infractions ;
 b) il veille à la formation spécifique des personnes chargées de l’aide aux
 victimes d’infractions ;
-c) il décide du remboursement des frais de l’aide fournie par des tiers au
-sens de l’article 3 al. 4 LAVI ;
+c) il fixe la contribution aux frais de l'aide fournie par des tiers au sens de
+l'article 16 LAVI ;
 d) il verse les contributions de l’Etat prévues à l’article 6 de la présente
 loi ;
 e) il procède à la répartition des frais prévue à l’article 9 al. 2 de la
 présente loi ;
 f) il prend les décisions en matière d’indemnisation et de réparation
-morale (art. 11 à 17 LAVI).
+morale (art. 19 à 23 LAVI) ;
+g) il procède à la répartition des frais d'aide immédiate et à plus long
+terme avec les autres cantons au sens de l'article 18 LAVI.
 
 2
 
@@ -92,7 +93,7 @@ Aide aux victimes d'infractions – L
 
 Art. 4
 Police cantonale
-1 La Police cantonale exerce les tâches qui lui sont dévolues par l’article 6
+1 La Police cantonale exerce les tâches qui lui sont dévolues par l'article 8
 LAVI.
 2 Elle pourvoit à la formation spécifique des agentes et des agents qui
 s’occupent des victimes d’infractions.
@@ -110,26 +111,31 @@ b) Contributions de l’Etat
 
 des institutions auxquelles il délègue des tâches.
 2 Il rembourse à ces institutions les frais des prestations qu’elles ont pris en
-charge conformément à l’article 3 al. 4 LAVI.
-3 La procédure d’indemnisation prévue aux articles 11 à 17 LAVI ainsi que
-les dispositions en matière d’assistance judiciaire demeurent réservées.
+charge conformément à l'article 16 LAVI.
+3 Les articles 19 à 23 LAVI (procédure d'indemnisation) et l'article 30
+LAVI (exemption des frais de procédure) demeurent réservés.
 CHAPITRE II
 Indemnisation et réparation morale
 Art. 7
-Requête
+
+Demande
+
 1 La victime doit déposer sa demande d’indemnisation et/ou de réparation
+
 morale auprès du Service de l’action sociale.
-2 Cette requête doit être motivée et contenir :
-a) les éléments prouvant la qualité de victime au sens de l’article 2
+2 Cette demande doit être motivée et contenir :
+
+a) les éléments prouvant la qualité de victime au sens de l’article 1
 LAVI ;
 b) l’évaluation chiffrée du dommage et/ou du tort moral subis ;
 c) le cas échéant, la mention des prestations déjà reçues à titre de
 réparation du dommage et/ou du tort moral subis ;
-d) le cas échéant, une demande de provision au sens de l’article 15 LAVI.
-3 La victime joint à sa requête, sur une formule prévue à cet effet, les
-éléments nécessaires au calcul du revenu conformément à l’article 12 al. 1
+d) le cas échéant, une demande de provision au sens de l’article 21 LAVI.
+3 La victime joint à sa demande, sur une formule prévue à cet effet, les
+éléments nécessaires au calcul du revenu conformément à l'article 20 al. 2
 LAVI.
 4 Les demandes de provision doivent être traitées à bref délai.
+
 3
 
 Aide aux victimes d'infractions – L
@@ -138,11 +144,11 @@ Aide aux victimes d'infractions – L
 
 Art. 8
 Obligation de renseigner
-1 Celui qui introduit une demande d’indemnisation et/ou de réparation
-morale doit fournir à l’autorité tous les renseignements et pièces
-justificatives nécessaires à l’examen de la demande. Il est tenu de signaler
-immédiatement toute modification intervenue dans sa situation personnelle
-et économique.
+1 Celui qui introduit une demande d'indemnisation et/ou de réparation
+morale ou qui requiert une aide à plus long terme doit fournir à l'autorité
+tous les renseignements et toutes les pièces justificatives nécessaires à
+l'examen de la demande. Il est tenu de signaler immédiatement toute
+modification intervenue dans sa situation personnelle et économique.
 2 Les autorités judiciaires fournissent à l’autorité compétente, sous une
 forme appropriée, tous les renseignements et documents nécessaires au
 traitement de la requête. Si besoin, elles entendent préalablement les
@@ -157,9 +163,9 @@ consultation ainsi que les frais d’indemnisation et de réparation morale
 sont pris en charge par l’Etat.
 2 Les frais de l’aide immédiate et de l’aide à plus long terme fournies aux
 victimes sont pris en charge à raison de 45 % par l’Etat et de 55 % par les
-communes. La répartition des frais entre les communes s’effectue
-annuellement selon leur indice de capacité financière arrêté par le Conseil
-d’Etat.
+communes. La répartition des frais entre les communes s'effectue
+annuellement selon leur indice de capacité financière pondéré par la
+population dite légale, tous deux arrêtés par le Conseil d'Etat.
 1
 
 CHAPITRE IV
@@ -172,8 +178,8 @@ administrative, sous réserve des dispositions suivantes.
 2 Les décisions en matière d’indemnisation et/ou de réparation morale sont
 sujettes à un recours direct au Tribunal cantonal. Le motif d’inopportunité
 peut être invoqué.
-3 Les décisions concernant le remboursement des frais de l’aide fournie par
-des avocats au sens de l’article 3 al. 4 LAVI et les décisions relatives à la
+3 Les décisions concernant l'aide immédiate et la contribution aux frais de
+l'aide fournie par des tiers au sens des articles 13 et 16 LAVI et les
 1
 
 4
@@ -182,12 +188,12 @@ Aide aux victimes d'infractions – L
 
 32.4
 
-répartition des frais prévue à l’article 9 al. 2 de la présente loi sont sujettes
-à réclamation préalable, dans les trente jours, auprès du Service de l’action
-sociale.
+décisions relatives à la répartition des frais prévue à l'article 9 al. 2 de la
+présente loi sont sujettes à réclamation préalable, dans les trente jours,
+auprès du Service de l'action sociale.
 Art. 11
 Répression pénale
-1 La compétence pour juger de l’infraction à l’article 4 LAVI est
+1 La compétence pour juger de l’infraction à l’article 11 LAVI est
 déterminée par la loi d’organisation judiciaire.
 2 Les règles du code de procédure pénale sont applicables à la poursuite de
 cette infraction.
