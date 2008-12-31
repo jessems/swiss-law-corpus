@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/120711/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -180,7 +180,7 @@ geometern und den Grundbuchämtern nach den Weisungen der Justiz-, Gemeinde- und
 sowie der Bau-, Verkehrs- und Energiedirektion.
 4 Über Streitigkeiten zwischen den Nachführungsgeometerinnen bzw. -geometern und den
 
-Grundbuchämtern entscheidet der Regierungsrat endgültig.
+Grundbuchämtern entscheidet der Regierungsrat kantonal letztinstanzlich [Fassung vom 29. 10. 2008] .
 Art. 12a [Eingefügt am 9. 8. 2000]
 Anmeldung und Aufhebung von projektierten Geschäften
 1 Projektierte Geschäfte der Informationsebene "Liegenschaften" sind innerhalb eines Jahres seit
@@ -3695,3 +3695,5 @@ der Arbeiten zu orientieren.
 BAG 01–73, in Kraft am 1. 1. 2002
 26.1.2005 V
 Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
