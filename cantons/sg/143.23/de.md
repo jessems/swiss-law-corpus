@@ -1,20 +1,20 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2008"
+title: "Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2009"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78115/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/78116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
 
 143.23
 
-Regierungsbeschluss über die Besoldungsansätze für das
-Staatspersonal im Jahr 2008
-vom 4. Dezember 2007 1
-Die Regierung des Kanstons St.Gallen
+Regierungsbeschluss
+über die Besoldungsansätze für das Staatspersonal im Jahr 2009
+vom 9. Dezember 2008 1
+Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 21 Abs. 2 der Besoldungsverordnung vom
 27. Februar 19962
@@ -23,29 +23,75 @@ als Beschluss:
 Art. 1.
 1 Die Jahresbesoldungen gemäss Besoldungsverordnung sowie
 Entschädigungen und Zulagen nach Art. 10 der Besoldungsverordnung
-werden um 1,6 Prozent erhöht.3
+werden um 3,0 Prozent erhöht.3
 Art. 2.
-1 Die Ansätze der Geburts- und Familienzulage bleiben unverändert. Die
-Kinder- und Ausbildungszulagen werden auf 1. Januar 2008 angepasst.
+1 Die Inkonvenienzzulagen, die Ansätze der Kinder- und Ausbildungszulagen
+sowie die Geburts- und Familienzulage bleiben unverändert.
 Art. 3.
 1 Der Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal
-im Jahr 2007 vom 5. Dezember 20064 wird aufgehoben.
+im Jahr 2008 vom 4. Dezember 20074 wird aufgehoben.
 Art. 4.
-1 Dieser Regierungsbeschluss wird ab 1. Januar 2008 angewendet.
+1 Dieser Regierungsbeschluss wird ab 1. Januar 2009 angewendet.
 Die Präsidentin der Regierung:
-lic. phil. Kathrin Hilber
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+Heidi Hanselmann
+Der Leiter der Staatskanzlei a.i.:
+Rolf Vorburger
 Anhang
 
-Besoldungstabelle für das Jahr 2008
+Besoldungstabelle für das Jahr 2009
 nach Art. 2 ff. der Besoldungsverordnung5 sowie in Anwendung des
 Regierungsbeschlusses über die Besoldungsansätze für das Staatspersonal im
-Jahr 2008 vom 4. Dezember 2007.
+Jahr 2009 vom 9. Dezember 2008.
 
 1.Ansätze der Besoldungsklassen
 Grundbesoldung
-(ohne 13. Monatsgehalt)
+(ohne 13. Monatsgehalt
+
+Jahresbesoldung
+(mit 13. Monatsgehalt)
+
+29 827.20 bis
+32 010.00 bis
+34 197.60 bis
+36 326.40 bis
+38 457.60 bis
+40 844.40 bis
+43 238.40 bis
+45 633.60 bis
+48 025.20 bis
+50 725.20 bis
+53 690.40 bis
+56 392.80 bis
+59 046.00 bis
+61 194.00 bis
+63 865.20 bis
+66 530.40 bis
+69 724.80 bis
+73 183.20 bis
+76 654.80 bis
+80 119.20 bis
+
+32 312.80 bis
+34 677.50 bis
+37 047.40 bis
+39 353.60 bis
+41 662.40 bis
+44 248.10 bis
+46 841.60 bis
+49 436.40 bis
+52 027.30 bis
+54 952.30 bis
+58 164.60 bis
+61 092.20 bis
+63 966.50 bis
+66 293.50 bis
+69 187.30 bis
+72 074.60 bis
+75 535.20 bis
+79 281.80 bis
+83 042.70 bis
+86 795.80 bis
+
 Klasse
 
 1
@@ -69,99 +115,57 @@ Klasse
 19
 20
 
-Jahresbesoldung
-(mit 13. Monatsgehalt)
+36 682.80
+39 370.80
+42 061.20
+44 680.80
+47 301.60
+50 238.00
+53 185.20
+56 128.80
+59 065.20
+62 391.60
+66 037.20
+69 364.80
+72 626.40
+75 268.80
+78 552.00
+81 830.40
+85 764.00
+90 015.60
+94 285.20
+98 546.40
 
-Fr.
-
-28 957.20
-31 076.40
-33 200.40
-35 266.80
-37 336.80
-39 654.41 978.40
-44 302.80
-46 624.80
-49 246.80
-52 125.60
-54 748.80
-57 325.20
-59 410.80
-62 004.64 591.20
-67 693.20
-71 050.80
-74 421.60
-77 784.-
-
-bis 35 613.60
-bis 38 222.40
-bis 40 834.80
-bis 43 378.80
-bis 45 922.80
-bis 48 774.bis 51 634.80
-bis 54 493.20
-bis 57 343.20
-bis 60 573.60
-bis 64 112.40
-bis 67 342.80
-bis 70 509.60
-bis 73 075.20
-bis 76 262.40
-bis 79 446.bis 83 264.40
-bis 87 392.40
-bis 91 538.40
-bis 95 674.80
-
-Fr.
-
-31 370.30
-33 666.10
-35 967.10
-38 205.70
-40 448.20
-42 958.50
-45 476.60
-47 994.70
-50 510.20
-53 350.70
-56 469.40
-59 311.20
-62 102.30
-64 361.70
-67 171.69 973.80
-73 334.30
-76 971.70
-80 623.40
-84 266.-
-
-bis 38 581.40
-bis 41 407.60
-bis 44 237.70
-bis 46 993.70
-bis 49 749.70
-bis 52 838.50
-bis 55 937.70
-bis 59 034.30
-bis 62 121.80
-bis 65 621.40
-bis 69 455.10
-bis 72 954.70
-bi9s 76 385.40
-bis 79 164.80
-bis 82 617.60
-bis 86 066.50
-bis 90 203.10
-bis 94 675.10
-bis 99 166.60
-bis 103 647.70
+39 739.70
+42 651.70
+45 566.30
+48 404.20
+51 243.40
+54 424.50
+57 617.30
+60 806.20
+63 987.30
+67 590.90
+71 540.30
+75 145.20
+78 678.60
+81 541.20
+85 098.00
+88 649.60
+92 911.00
+97 516.90
+102 142.30
+106 758.60
 
 21
 
-81 403.20
+83 846.40 bis
 
-bis 100 125.60 88 186.80
+103 130.40
 
-bis 108 469.40
+90 833.60 bis
+
+111 724.60
 
 22
 23
@@ -180,57 +184,61 @@ bis 108 469.40
 36
 37
 
-85 027.20
-88 911.60
-92 788.80
-96 672.101 065.20
-105 728.40
-110 646.115 554.120 730.80
-125 906.40
-164 404.80
-173 950.80
-183 501.60
-193 046.40
-202 586.40
-212 138.40
+87 579.60 bis
+91 580.40 bis
+95 574.00 bis
+99 573.60 bis
+104 098.80 bis
+108 901.20 bis
+113 966.40 bis
+119 022.00 bis
+124 353.60 bis
+129 685.20 bis
+169 338.00
+179 170.80
+189 007.20
+198 838.80
+208 665.60
+218 503.20
 
-bis 104 582.40
-bis 109 358.40
-bis 114 128.40
-bis 118 905.60
-bis 124 310.40
-bis 130 042.80
-bis 136 095.60
-bis 142 132.80
-bis 148 497.60
-bis 154 862.40
+107 721.60
+112 640.40
+117 553.20
+122 474.40
+128 041.20
+133 945.20
+140 179.20
+146 397.60
+152 953.20
+159 510.00
 
-bis 113 297.60
-bis 118 471.60
-bis 123 639.10
-bis 128 814.40
-bis 134 669.60
-bis 140 879.70
-bis 147 436.90
-bis 153 977.20
-bis 160 872.40
-bis 167 767.60
+94 877.90 bis
+99 212.10 bis
+103 538.50 bis
+107 871.40 bis
+112 773.70 bis
+117 976.30 bis
+123 463.60 bis
+128 940.50 bis
+134 716.40 bis
+140 492.30 bis
+183 449.50
+194 101.70
+204 757.80
+215 408.70
+226 054.40
+236 711.80
 
-92 112.80
-96 320.90
-100 521.20
-104 728.109 487.30
-114 539.10
-119 866.50
-125 183.50
-130 791.70
-136 398.60
-178 105.20
-188 446.70
-198 793.40
-209 133.60
-219 468.60
-229 816.60
+116 698.40
+122 027.10
+127 349.30
+132 680.60
+138 711.30
+145 107.30
+151 860.80
+158 597.40
+165 699.30
+172 802.50
 
 2.Sozialzulagen
 Fr.
@@ -238,36 +246,32 @@ Fr.
 Jährliche Familienzulage (Härtefallregelung)
 Jährliche Kinderzulage für in der Schweiz wohnhafte Kinder6
 
-2520.-
+2520.00
 
-für das erste und das zweite Kind je
-für das dritte und jedes weitere Kind je
+- für das erste und das zweite Kind je
+- für das dritte und jedes weitere Kind je
 Jährliche Ausbildungszulage für in der Schweiz wohnhafte Kinder7
 
-2400.2816.40
+2400.00
+2816.40
 
-für jedes Kind je
+- für jedes Kind je
 Geburtszulage
 
-3000.1360.-
+3000.00
+1360.00
 
-1 In Vollzug ab 1. Januar 2008.
-2 sGS 143.2.
-3 Ausgeglichener Indexstand 102,9 Punkte (Basis Dezember 2005 = 100
+1 In Vollzug ab 1. Januar 2009.
+2 sGS 143.2..
+3 Ausgeglichener Indexstand 106,0 Punkte (Basis Dezember 2005 = 100
 Indexpunkte).
-4 nGS 41-67 (sGS 143.23).
+4 nGS 31-113 (sGS 143.23).
 5 sGS 143.2.
-6 Sonderregelung für Kinderzulagen für Kinder im Ausland gemäss KZG;
-Ausbildungszulagen für Kinder mit Wohnsitz im Ausland werden
-ausgerichtet, wenn sie in einem Staat wohnen, der Mitglied der Europäischen
-Freihandelsassoziation ist, oder in einem Staat wohnen, für den das
-Abkommen der Schweizerischen Eidgenossenschaft einerseits und der
-Europäischen Gemeinschaft sowie ihren Mitgliedstaaten anderseits über die
-Freizügigkeit gilt.
-7 Sonderregelung für Kinderzulagen für Kinder im Ausland gemäss KZG;
-Ausbildungszulagen für Kinder mit Wohnsitz im Ausland werden
-ausgerichtet, wenn sie in einem Staat wohnen, der Mitglied der Europäischen
-Freihandelsassoziation ist, oder in einem Staat wohnen, für den das
-Abkommen der Schweizerischen Eidgenossenschaft einerseits und der
-Europäischen Gemeinschaft sowie ihren Mitgliedstaaten anderseits über die
-Freizügigkeit gilt.
+6 Regelung für Kinderzulagen für Kinder im Ausland nach Art. 4 Abs. 3 des
+Bundesgesetzes über die Familienzulagen (SR 836.2; abgekürzt FamZG) und
+Art. 7 Abs. 1 der Verordnung über die Familienzulagen (SR 836.21;
+abgekürzt FamZV).
+7 Regelung für Kinderzulagen für Kinder im Ausland nach Art. 4 Abs. 3 des
+Bundesgesetzes über die Familienzulagen (SR 836.2; abgekürzt FamZG) und
+Art. 7 Abs. 1 der Verordnung über die Familienzulagen (SR 836.21;
+abgekürzt FamZV).
