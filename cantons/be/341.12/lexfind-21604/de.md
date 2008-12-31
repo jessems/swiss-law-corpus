@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119208/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -265,11 +265,11 @@ Betreuung verfügt unter Berücksichtigung der finanziellen Verhältnisse auf An
 den Erlass einer teilweisen oder ganzen Kostenbeteiligung. [Fassung vom 18. 12. 2002]
 4 Die übrigen Kosten des Vollzugs trägt die Polizei- und Militärdirektion.
 
-Art. 16
+Art. 16 [Fassung vom 29. 10. 2008]
 Rechtsschutz
 Gegen Verfügungen gestützt auf diese Verordnung kann bei der Polizei- und Militärdirektion des Kantons
-Bern Verwaltungsbeschwerde erhoben werden. Das Verfahren richtet sich nach den Vorschriften des
-Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
+Bern Beschwerde erhoben werden. Das Verfahren richtet sich nach den Vorschriften des Gesetzes vom
+23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 Art. 17
 Inkrafttreten, Geltungsdauer
 1 Diese Verordnung tritt auf den 1. September 1999 in Kraft und gilt bis zum Ablauf des vom
@@ -312,3 +312,5 @@ deren Inkrafttreten ausgesprochen worden und noch nicht oder nicht ganz vollzoge
 2. Beim Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring gemäss Artikel 2 Absatz
 1 Buchstabe a, die vor dem 31. Dezember 2006 ausgesprochen worden sind, kann ein Teil der
 Strafverbüssung von maximal 360 Stunden in der Form der gemeinnützigen Arbeit erfolgen.
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
