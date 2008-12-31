@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "282.111"
 title: "Verordnung über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120098/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21743"
 format: "pdf"
 ---
@@ -451,7 +451,7 @@ Walliswil b. Niederbipp
 Wangen
 Wangenried
 
-4. Kreis: [Fassung vom 24. 10. 2007]
+4. Kreis: [Fassung vom 15. 10. 2008]
 
 Berken
 Bettenhausen
@@ -461,9 +461,7 @@ Heimenhausen
 Herzogenbuchsee
 Inkwil
 Niederönz
-Röthenbach bei Herzogenbuchsee
 Thörigen
-Wanzwil
 
 5. Kreis:
 
@@ -530,6 +528,7 @@ Linden
 Oberdiessbach
 
 C. Laupen
+
 1. Kreis:
 
 Ferenbalm südwestlich der Bahnlinie BN/STB
@@ -582,10 +581,9 @@ Wald (BE)
 Rüeggisberg (ohne Hasli und Territorium
 Nünenenberg)
 
-4. Kreis:
+4. Kreis: [Fassung vom 15. 10. 2008]
 
-Riggisberg (mit Hasli)
-Rüti (mit Nünenenberg)
+Riggisberg (mit Hasli und Nünenenberg)
 
 5. Kreis:
 
@@ -812,8 +810,8 @@ Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Justiz- und Polizeidepartement am 12. November 1996 genehmigt
 Anhang
 9.10.1996 V
-
 BAG 96–87, in Kraft am 1. 1. 1997
+
 Änderungen
 14.1.2004 V
 BAG 04–6, in Kraft am 1. 1. 2004
@@ -821,3 +819,5 @@ BAG 04–6, in Kraft am 1. 1. 2004
 BAG 06–127, in Kraft am 1. 1. 2007
 24.10.2007 V
 BAG 07–131, in Kraft am 1. 1. 2008
+15.10.2008 V
+BAG 08–115, in Kraft am 1. 1. 2009
