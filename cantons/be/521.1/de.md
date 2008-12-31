@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/111999/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/112009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -675,9 +675,10 @@ angehört.
 eigenen Zivilschutzorganisation oder auf Ersuchen hin über die Zuteilung zur Dienstleistung in einer
 
 benachbarten Zivilschutzorganisation bzw. über die direkte Einteilung in die Reserve.
-3 Der Entscheid der Zivilschutzorganisation kann beim zuständigen Gemeindeorgan angefochten werden.
+3 Gegen den Entscheid der Zivilschutzorganisation kann beim zuständigen Gemeindeorgan und gegen
 
-Dieses entscheidet endgültig.
+dessen Entscheid bei der Polizei- und Militärdirektion Beschwerde geführt werden. Diese entscheidet
+kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
 4 Der Kanton entscheidet über die Einteilung in die kantonalen Formationen.
 5 Der Kanton und die Gemeinden führen die Kontrolle über die ihnen zugeteilten Schutzdienstpflichtigen.
 
@@ -744,7 +745,6 @@ Buchstaben b und c zusätzlich bis zu vier Tagen aufgeboten werden.
 4 Auf freiwilliger Basis und in Absprache mit der Arbeitgeberin oder dem Arbeitgeber sind länger dauernde
 
 Dienstleistungen möglich.
-
 3.4 Ausbildung
 Art. 56
 Grundsatz
@@ -807,8 +807,8 @@ Kantonales Material
 2 Er unterhält das Material der Formationen und das nach seinem Entscheid zentral gelagerte
 
 standardisierte Material des Bundes.
-Art. 63
 
+Art. 63
 Gemeindeeigenes Material
 Die Gemeinden lagern und unterhalten das ihnen vom Kanton zugeteilte standardisierte Material des
 Bundes.
@@ -870,9 +870,9 @@ Erneuerung der kantonseigenen Anlagen.
 
 Unterhalt und die Erneuerung der Führungsstandorte und Bereitstellungsanlagen.
 Art. 70
+
 Aufhebung von Schutzanlagen
 Werden Schutzanlagen nach Artikel 55 BZG aufgehoben, so sind die Kantonsbeiträge zurückzuerstatten.
-
 Erfolgt die Aufhebung aufgrund von Reformen oder neuen Organisationsstrukturen, so sind keine
 Kantonsbeiträge zurückzuerstatten.
 4. Finanzierung
@@ -918,9 +918,9 @@ ihres Stiftungsauftrages Verfügungskompetenz zukommt.
 2 Die Gemeinden sind zu Beitragsleistungen verpflichtet.
 3 Der Regierungsrat ernennt eine dreiköpfige Rekurskommission für Angelegenheiten der
 
-Einsatzkostenversicherung als Rekursinstanz, deren Entscheide endgültig sind. Für das Verfahren ist das
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) sinngemäss
-anwendbar.
+Einsatzkostenversicherung als Rekursinstanz, deren Entscheide kantonal letztinstanzlich [Fassung vom 10.
+4. 2008] sind. Für das Verfahren ist das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
+(VRPG [BSG 155.21]) sinngemäss anwendbar.
 4 Der Kanton trägt seine Einsatzkosten und kann Beiträge an die Räumung und Instandstellung leisten.
 
 Art. 74
@@ -930,10 +930,10 @@ Instandstellung von der Verursacherin oder dem Verursacher einfordern, wenn die 
 Haftungsvoraussetzungen erfüllt sind.
 Art. 75
 Koordinierter Sanitätsdienst
+
 1 Der Kanton trägt die Kosten für Organisation, Ausbildung und Einsatz der Funktionsträgerinnen und
 
 Funktionsträger im Koordinierten Sanitätsdienst.
-
 2 Der Regierungsrat regelt Versicherung und Entschädigung der gemäss Artikel 31 Absatz 1 Buchstabe c
 
 zu Dienstleistungen verpflichteten Personen.
@@ -961,7 +961,7 @@ Rechtspflege
 dieses Gesetz die Vorschriften des VRPG.
 2 Auf dem Gebiet der wirtschaftlichen Landesversorgung entscheidet die erste Beschwerdeinstanz
 
-endgültig. Die Rechtsmittelfrist beträgt zehn Tage.
+kantonal letztinstanzlich [Fassung vom 10. 4. 2008] . Die Rechtsmittelfrist beträgt zehn Tage.
 Art. 80
 Schadenersatz und Rückgriff
 1 Die zuständige Stelle des Kantons bzw. der Gemeinde entscheidet über Schadenersatzansprüche und
@@ -985,9 +985,9 @@ Art. 82
 
 1. Gesetz von 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG) [BSG 152.01]:
+
 2. Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter (RstG)
 [BSG 152.321]:
-
 3. Feuerschutz und Feuerwehrgesetz (FFG) vom 20. Januar 1994 [871.11]:
 Art. 83
 Aufhebung eines Erlasses
@@ -1021,3 +1021,5 @@ BAG 04–100, in Kraft am 1. 1. 2005
 Änderungen
 11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
