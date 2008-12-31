@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "512.1"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/181104/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/181106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32124"
 format: "pdf"
 ---
@@ -98,6 +98,11 @@ den gewichteten Steuerfuss gemäss Art. 12 Abs. 3;
 Leistungen des Kantons an die Gemeinden im Zusammenhang mit der Steuerstrategie 2008 (Teilrevision vom 27.
 Juni 2007 des Steuergesetzes) 9 geteilt durch den entsprechenden Steuerfuss für das Jahr 2007. 8
 
+3. 10
+
+Leistungen des Kantons an die Gemeinden im Zusammenhang mit der Steuergesetzrevision 2009 (Teilrevision
+vom 28. Mai 2008 des Steuergesetzes 11 ) geteilt durch den entsprechenden Steuerfuss für das Jahr 2008.
+
 3 Erhalten mehrere Gemeinden solche Sondererträge gemäss Abs. 2 Ziffer 1, werden diese den betreffenden
 Gemeinden unter Berücksichtigung der Einwohnerzahlen angerechnet, wobei der Freibetrag je Einwohnerin und
 Einwohner bei allen betroffenen Gemeinden gleich hoch ist; die Anrechnung erfolgt zu höchstens 50 Prozent. 8
@@ -108,7 +113,6 @@ Art. 5
 3. Finanzkraftfaktor und –index
 
 1 Der Finanzkraftfaktor der Gemeinde ergibt sich aus der Teilung der Steuererträge und Abgeltungen gemäss Art. 4
-
 durch die Anzahl der Einwohnerinnen und Einwohner.
 2 Das gewogene kantonale Mittel des Finanzkraftfaktors ergibt sich aus der Teilung der Erträge aller Gemeinden
 gemäss Art. 4 durch die Einwohnerzahl des Kantons.
@@ -208,7 +212,6 @@ ab 181 Indexpunkten
 55.2200 7
 
 2 ... 7
-
 3 Der Regierungsrat wird ermächtigt, die Prozentsätze gemäss Abs. 1 um höchstens 10 Prozent zu erhöhen oder zu
 reduzieren. Er kann eine Erhöhung beschliessen, wenn die Finanzkraftausgleichsbeiträge nicht ausreichen, die
 Finanzkraft der bezugsberechtigten Gemeinden auf mindestens 75 Indexpunkte anzuheben; eine Reduktion kann er
@@ -262,8 +265,8 @@ den Finanzkraftindex von 82 Punkten des gewogenen kantonalen Mittels nicht errei
 2 Der Finanzkraftausgleich wird den ausgleichsberechtigten Gemeinden unter Berücksichtigung der Einwohnerzahl
 ausgerichtet, höchstens jedoch bis zur durchschnittlichen Einwohnerzahl aller Gemeinden.
 3 Der Finanzkraftausgleich wird auf der Basis des gewichteten Steuerfusses der Gemeinden entrichtet. Dieser
-Steuerfuss wird berechnet unter Berücksichtigung des Nettosteuerertrages der Gemeinden gemäss Art. 4 Abs. 1 und der
-Sondererträge gemäss Art. 4 Abs. 2 Ziff. 2. 8
+Steuerfuss wird berechnet unter Berücksichtigung des Nettosteuerertrages der Gemeinden gemäss Art. 4 Abs.1 und der
+Sondererträge gemäss Art. 4 Abs. 2. 10
 4 Der Finanzkraftausgleich wird entrichtet, bis höchstens 82 Indexpunkte erreicht sind. Reichen die Mittel nicht aus,
 wird der Finanzkraftausgleich bis zu einem einheitlichen Indexpunkt entrichtet.
 
@@ -391,6 +394,7 @@ Orientierung
 
 Die zuständige Direktion teilt den Gemeinden rechtzeitig zuhanden der Erstellung des Voranschlages mit, welche
 Leistungen für den Finanzausgleich beziehungsweise welche Finanzausgleichsbeiträge zu erwarten sind.
+
 Art. 23
 
 Festsetzung
@@ -492,8 +496,8 @@ im Jahr 2005 um 25 Prozent.
 
 2 Diese Mittel werden gemäss Abs. 3 jenen Gemeinden (Politische Gemeinde und Schulgemeinde) entrichtet, die nach
 den neuen Bestimmungen über den direkten Finanzausgleich weniger Mittel erhalten, als sie für das Jahr 2002 erhalten
-haben.
 
+haben.
 3 Die Gemeinden gemäss Abs. 2 erhalten im Rahmen der verfügbaren Mittel folgende zusätzliche
 Ausgleichsleistungen:
 
@@ -522,7 +526,7 @@ Art. 30
 
 2. Wasserrechtsverordnung
 
-Die Paragrafen 47-47h der Vollziehungsverordnung vom 6. Juli 1968 zum Gesetz über die Rechte am Wasser
+Die Paragrafen 47–47h der Vollziehungsverordnung vom 6. Juli 1968 zum Gesetz über die Rechte am Wasser
 (Wasserrechtsverordnung) 4 werden aufgehoben.
 Art. 31
 
@@ -579,3 +583,11 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2007, A 2007, 1134, 1580; in Kraf
 9
 
 A 2007, 1134; NG 521.1
+
+10
+
+Fassung gemäss Landratsbeschluss vom 28. Mai 2008, A 2008, 1033, 1845; in Kraft seit 1. Januar 2009
+
+11
+
+A 2008, 1033; NG 521.1
