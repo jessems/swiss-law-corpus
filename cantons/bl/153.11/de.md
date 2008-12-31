@@ -3,35 +3,49 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/11931/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/11933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
 
-153.11
-
-1
+Erlasstitel
 
 Verordnung
 zur Arbeitszeit
 
+1
+
+SGS-Nr.
+
 153.11
 
-2
+GS-Nr.
 
-entsprechend dem vertraglich vereinbarten Beschäftigungsgrad.
-Die Netto-Sollarbeitszeit ist die zu erbringende Sollarbeitszeit.
-6
-Der Regierungsrat bestimmt jährlich die pro Monat zu erbringende Sollarbeitszeit.
+33.1033
 
-5
+Verordnung
+zur Arbeitszeit
+
+Erlass-Datum
+
+4. Januar 2000
+
+In Kraft seit
+
+1. Januar 2000
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2009
+
+153.11
 
 Vom 4. Januar 2000
-§ 2a 1
 
 GS 33.1033
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 39 Absatz 2 des
 Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des
 Kantons Basel-Landschaft (Personalgesetz) vom 25. September 1997 1 und § 4
@@ -51,19 +65,61 @@ anderen Verordnungen.
 
 1
 
+§2
+Sollarbeitszeit
+1
+Die jährlich zu erbringende Brutto-Sollarbeitszeit beträgt 2'192,4 Stunden (261
+Arbeitstage zu je 8,4 Stunden bzw. 8 Stunden 24 Minuten).
+2
+In Schaltjahren erhöht sich die Brutto-Sollarbeitszeit um einen Arbeitstag.
+3
+Die jährliche Netto-Sollarbeitszeit ergibt sich aus der Brutto-Sollarbeitszeit
+abzüglich
+a. der gesetzlichen Feiertage (Neujahrstag, Karfreitag, Ostermontag, 1. Mai,
+Auffahrtstag, Pfingstmontag, 1. August, W eihnachtstag und Stephanstag),
+sofern sie nicht auf einen Samstag oder Sonntag fallen und
+b. der jährlich durch den Regierungsrat nach Anhörung der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände festgesetzten weiteren
+bezahlten arbeitsfreien Tage oder Halbtage.
+4
+
+Für Teilzeitarbeitende reduzieren sich Brutto- und Netto-Sollarbeitszeiten
+entsprechend dem vertraglich vereinbarten Beschäftigungsgrad.
+1
+2
+3
+
+GS 32.1008, SGS 150
+GS 33.0017, SGS 150.1
+Fassung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
+
+82 - 1.1.2009
+
+2
+
+153.11
+
+5
+
+Die Netto-Sollarbeitszeit ist die zu erbringende Sollarbeitszeit.
+Der Regierungsrat bestimmt jährlich die pro Monat zu erbringende Sollarbeitszeit.
+
+6
+
+§ 2a 1
+
 Sollarbeitszeit der Ärztinnen und Ärzte in den Kantonsspitälern
 und den Kantonalen Psychiatrischen Diensten
 In Abweichung zu § 2 Absatz 1 beträgt die jährliche Brutto-Sollarbeitszeit:
 a. für Assistenzärztinnen und Assistenzärzte ohne FMH-Titel 2'610 Stunden
 (261 Arbeitstage zu je in der Regel 10 Stunden). Inbegriffen sind darin 4
-Stunden pro Woche oder maximal 180 Stunden pro Jahr für die strukturierte
-Weiterbildung zur Erreichung des ersten Facharzttitels;
+Stunden pro W oche oder maximal 180 Stunden pro Jahr für die strukturierte
+W eiterbildung zur Erreichung des ersten Facharzttitels;
 b. für Assistenzärztinnen und Assistenzärzte mit FMH-Titel 2'610 Stunden (261
 Arbeitstage zu je in der Regel 10 Stunden). Inbegriffen sind darin 2 Stunden
-pro Woche oder maximal 90 Stunden pro Jahr für die strukturierte Fortbildung
+pro W oche oder maximal 90 Stunden pro Jahr für die strukturierte Fortbildung
 für die Erhaltung des Facharzttitels.
 c. für Oberärztinnen und Oberärzte 2'610 Stunden (261 Arbeitstage zu je in der
-Regel 10 Stunden). Inbegriffen ist darin 1 Stunde pro Woche oder maximal 45
+Regel 10 Stunden). Inbegriffen ist darin 1 Stunde pro W oche oder maximal 45
 Stunden pro Jahr für die strukturierte Fortbildung für die Erhaltung des Facharzttitels.
 d. für Chefärztinnen und Chefärzte sowie Leitende Ärztinnen und Leitende Ärzte
 mindestens 2'610 Stunden (261 Arbeitstage zu durchschnittlich 10 Stunden).
@@ -76,37 +132,7 @@ c. nach dem Gruppenarbeitszeitmodell.
 
 1
 
-§2
-Sollarbeitszeit
-1
-Die jährlich zu erbringende Brutto-Sollarbeitszeit beträgt 2'192,4 Stunden (261
-Arbeitstage zu je 8,4 Stunden bzw. 8 Stunden 24 Minuten).
 2
-In Schaltjahren erhöht sich die Brutto-Sollarbeitszeit um einen Arbeitstag.
-3
-Die jährliche Netto-Sollarbeitszeit ergibt sich aus der Brutto-Sollarbeitszeit
-abzüglich
-a. der gesetzlichen Feiertage (Neujahrstag, Karfreitag, Ostermontag, 1. Mai,
-Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag),
-sofern sie nicht auf einen Samstag oder Sonntag fallen und
-b. der jährlich durch den Regierungsrat nach Anhörung der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände festgesetzten weiteren
-bezahlten arbeitsfreien Tage oder Halbtage.
-4
-
-Für Teilzeitarbeitende reduzieren sich Brutto- und Netto-Sollarbeitszeiten
-
-1
-2
-3
-
-GS 32.1008, SGS 150
-GS 33.0017, SGS 150.1
-Fassung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
-
-79 - 1.9.2007
-
-2
-
 Die Anstellungsbehörde entscheidet nach Anhörung der Mitarbeiterinnen und
 Mitarbeiter, welches Modell für die einzelnen Organisationseinheiten Geltung hat.
 3
@@ -114,25 +140,17 @@ Das Personalamt ist zu informieren, für welches Modell sich die Anstellungsbeh�
 
 §4
 Fixzeitenmodell
+1
 Die Sollarbeitszeit wird auf Grund von Einsatzplänen oder regelmässig zu fixen
 Zeiten erbracht.
 2
 Sie beträgt in der Regel 8,4 Stunden pro Arbeitstag.
 
-1
-
-1
-
-Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
+3
 
 153.11
 
-3
-
-§5
-Blockzeitenmodell
-1
-Der Beginn und das Ende der täglichen Arbeitszeit können von den Mitarbeiterinnen und Mitarbeitern innerhalb folgender Gleitzeiten gewählt werden:
+rinnen und Mitarbeitern innerhalb folgender Gleitzeiten gewählt werden:
 a. Arbeitsbeginn: zwischen 06.00 Uhr und 09.00 Uhr;
 b. Mittagspause: zwischen 11.30 Uhr und 14.00 Uhr;
 c. Arbeitsende: zwischen 16.00 Uhr und 20.00 Uhr.
@@ -171,28 +189,41 @@ Sitzungen, Besprechungen und Ähnliches zur Verfügung zu halten.
 6
 Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das
 Arbeitsende gemäss Absatz 1 auf 22 Uhr verschieben.2
+
+§5
+Blockzeitenmodell
+1
+Der Beginn und das Ende der täglichen Arbeitszeit können von den Mitarbeite-
+
 §7
 Zeitkonto
-1
 Mit Blockzeiten- oder Gruppenarbeitszeitmodell beschäftigte Mitarbeiterinnen
 und Mitarbeiter verfügen über ein Zeitkonto, das jeweils per Monatsende zu
-1
-2
-
-Ergänzung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
-Ergänzung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
-
-79 - 1.9.2007
-
-153.11
-
-4
-
 saldieren ist.
 2
 Die aufgelaufene Differenz zwischen effektiv geleisteter Arbeitszeit und der
 Sollarbeitszeit gemäss § 2 Absatz 5 ergibt den Zeitsaldo.
-3
+
+1
+
+1
+2
+
+Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
+
+1
+
+Ergänzung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
+Ergänzung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
+
+82 - 1.1.2009
+
+4
+
+153.11
+
+5
+
 Der monatliche Zeitsaldo darf unabhängig vom Beschäftigungsgrad um maximal
 80 Plusstunden oder 20 Minusstunden von der Sollarbeitszeit abweichen. Die
 Anstellungsbehörde kann das Zeitkonto für einzelne Organisationseinheiten oder
@@ -214,9 +245,14 @@ Die Anstellungsbehörden regeln die Kompetenz für die Bewilligung der Freitage.
 7
 Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen.
 Ein verbleibender negativer Zeitsaldo wird mit dem letzten Lohn verrechnet.
+
+B.
+
+3
+
 §8
 Arbeitstage
-Mitarbeiterinnen und Mitarbeiter haben grundsätzlich Anspruch auf die FünfTage-Woche.
+Mitarbeiterinnen und Mitarbeiter haben grundsätzlich Anspruch auf die FünfTage-W oche.
 2
 Die wöchentliche Arbeitszeit wird in der Regel von Montag bis Freitag erbracht.
 3
@@ -228,44 +264,9 @@ Sonntagen und gesetzlichen Feiertagen gelten auch diese als Arbeitstage.
 5
 Mitarbeiterinnen und Mitarbeiter der Organisationseinheiten gemäss Absatz 4
 dürfen maximal an sieben aufeinanderfolgenden Arbeitstagen eingesetzt werden.
-1
-
-§9
-Angeordnete Kompensationstage
-Der Regierungsrat kann nach Anhörung der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände die Schliessung der Büros der Verwaltung an
-bestimmten Arbeitstagen anordnen.1
-
-1
-
-1
-
-Fassung vom 10. Juli 2001 (GS 34.228), in Kraft seit 1. Januar 2002.
 
 153.11
-
-5
-2
-
-Diese Tage bewirken keine Reduktion der Sollarbeitszeit. Die an diesen Tagen
-nicht erbrachte Sollarbeitszeit ist zu kompensieren.
-
-B.
-
-Tages-, Wochenarbeitszeiten und Feiertage
-
-153.11
-
-6
-
-§ 14
-Wöchentliche Höchstarbeitszeit
-Die wöchentliche Höchstarbeitszeit beträgt 60 Stunden.
-2
-Sie darf nur in Ausnahmefällen bzw. Notfällen überschritten werden.
-3
-Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende Ärzte
-besteht keine wöchentliche Höchstarbeitszeit.1
-1
+Tages-, W ochenarbeitszeiten und Feiertage
 
 § 10
 Tägliche Höchstarbeitszeit
@@ -280,6 +281,75 @@ nicht vollendet haben, beträgt die tägliche Höchstarbeitszeit neun Stunden.
 4
 Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende Ärzte
 besteht keine tägliche Höchstarbeitszeit.1
+§ 11
+Bezahlte Pausen
+1
+Es werden die folgenden Pausen gewährt:
+a. ab einer Tagesarbeitszeit von 4 Stunden: 10 Minuten pro Tag;
+b. ab einer Tagesarbeitszeit von 8 Stunden: 20 Minuten pro Tag.
+2
+
+Die bezahlten Pausen bleiben bei der Arbeitszeiterfassung unberücksichtigt. Sie
+dürfen insbesondere nicht zur Gutschrift von Sollarbeitszeit zu Beginn oder bei
+Beendigung der täglichen Arbeit verwendet werden.
+
+1
+
+§9
+Angeordnete Kompensationstage
+1
+Der Regierungsrat kann nach Anhörung der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände die Schliessung der Büros der Verwaltung an
+bestimmten Arbeitstagen anordnen.1
+2
+Diese Tage bewirken keine Reduktion der Sollarbeitszeit. Die an diesen Tagen
+nicht erbrachte Sollarbeitszeit ist zu kompensieren.
+
+1
+
+Fassung vom 10. Juli 2001 (GS 34.228), in Kraft seit 1. Januar 2002.
+
+§ 12
+Unbezahlte Verpflegungspause
+Bei einer mehr als siebenstündigen Tagesarbeitszeit muss eine unbezahlte
+Verpflegungspause von mindestens 30 Minuten Dauer eingehalten werden.
+2
+W enn der Arbeitsplatz aus betrieblichen Gründen nicht verlassen werden kann,
+wird auf Anordnung der Anstellungsbehörde die Verpflegungspause als Arbeitszeit angerechnet.
+
+1
+
+§ 13
+Nachtdienst
+Mitarbeiterinnen und Mitarbeiter, die nicht ausschliesslich als Dauernachtdienstleistende beschäftigt werden, dürfen während maximal zehn aufeinanderfolgenden Nächten zur Arbeit zwischen 20.00 Uhr und 07.00 Uhr aufgeboten werden.
+2
+Nachtdienstleistende haben grundsätzlich Anspruch auf eine tägliche Ruhezeit
+von mindestens zwölf Stunden Dauer. Diese darf nur in Ausnahmefällen bzw.
+Notfällen unterschritten werden.
+
+1
+
+§ 14
+Wöchentliche Höchstarbeitszeit
+1
+Die wöchentliche Höchstarbeitszeit beträgt 60 Stunden.
+2
+Sie darf nur in Ausnahmefällen bzw. Notfällen überschritten werden.
+3
+Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende Ärzte
+besteht keine wöchentliche Höchstarbeitszeit.2
+1
+2
+
+Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
+Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
+
+82 - 1.1.2009
+
+6
+
+153.11
+
+7
 
 § 15
 Urlaub, Unfall, Krankheit, Öffentliche Dienstleistung
@@ -287,33 +357,13 @@ Die in die Zeit von bezahltem oder unbezahltem Urlaub, von öffentlicher Dienstl
 Krankheit fallenden Feiertage gemäss § 2 Absatz 3 können nicht nachbezogen
 werden.
 
-§ 11
-Bezahlte Pausen
-Es werden die folgenden Pausen gewährt:
-a. ab einer Tagesarbeitszeit von 4 Stunden: 10 Minuten pro Tag;
-b. ab einer Tagesarbeitszeit von 8 Stunden: 20 Minuten pro Tag.
-
-§ 16
-
-1
-
-2
-
-Die bezahlten Pausen bleiben bei der Arbeitszeiterfassung unberücksichtigt. Sie
-dürfen insbesondere nicht zur Gutschrift von Sollarbeitszeit zu Beginn oder bei
-Beendigung der täglichen Arbeit verwendet werden.
-§ 12
-Unbezahlte Verpflegungspause
-1
-Bei einer mehr als siebenstündigen Tagesarbeitszeit muss eine unbezahlte
-Verpflegungspause von mindestens 30 Minuten Dauer eingehalten werden.
-2
-Wenn der Arbeitsplatz aus betrieblichen Gründen nicht verlassen werden kann,
-wird auf Anordnung der Anstellungsbehörde die Verpflegungspause als Arbeitszeit angerechnet.
+3
 
 C.
 
 Absenzen
+
+§ 16
 
 Absenzen infolge Krankheit, Unfall, Ferien, öffentlicher
 Dienstleistung oder bezahlten Urlaubs
@@ -334,17 +384,43 @@ Ferien, bezahlten Urlaub, öffentliche Dienstleistung sowie für die Geltungsdau
 des Einsatzplanes übersteigende Krankheits- und Unfallabsenzen wird die ihrem
 Beschäftigungsgrad prozentual entsprechende Sollarbeitszeit angerechnet.
 
-§ 13
-Nachtdienst
-1
-Mitarbeiterinnen und Mitarbeiter, die nicht ausschliesslich als Dauernachtdienstleistende beschäftigt werden, dürfen während maximal zehn aufeinanderfolgenden Nächten zur Arbeit zwischen 20.00 Uhr und 07.00 Uhr aufgeboten werden.
+153.11
+
+Teilzeitarbeitenden wird bei nicht angeordneter, aber bewilligter Fort- oder
+W eiterbildung die ihrem vertraglichen Beschäftigungsgrad entsprechende Arbeitszeit an die Sollarbeitszeit angerechnet.
+4
+Über Ausnahmen entscheidet die Anstellungsbehörde.
+§ 19
+Betrieblich bedingte Abwesenheit
+Bei betrieblich bedingter Abwesenheit vom Arbeitsplatz kann der tatsächliche
+Zeitaufwand bis zu maximal zwölf Stunden pro Tag zu Lasten der Sollarbeitszeit
+angerechnet werden.
+§ 20
+Absenzen infolge höherer Gewalt
+Entsteht bei mit dem Fixzeiten- oder Blockzeitenmodell Beschäftigten aufgrund
+höherer Gewalt eine Verspätung auf dem Arbeitsweg, die eine Arbeitsaufnahme
+zur festgesetzten Zeit oder zu Beginn der Blockzeit verunmöglicht, geht eine
+Viertelstunde zu Lasten der Mitarbeiterin bzw. des Mitarbeiters. Die übrige
+Verspätung kann als Arbeitszeit angerechnet werden.
 2
-Nachtdienstleistende haben grundsätzlich Anspruch auf eine tägliche Ruhezeit
-von mindestens zwölf Stunden Dauer. Diese darf nur in Ausnahmefällen bzw.
-Notfällen unterschritten werden.
+Bei verspäteter Rückkehr aus den Ferien trägt die Mitarbeiterin oder der Mitarbeiter das Risiko der höheren Gewalt. Bei verspäteter Rückkehr von einer
+betrieblich bedingten Abwesenheit trägt der Arbeitgeber das Risiko.
+3
+Über Ausnahmen entscheidet die Anstellungsbehörde.
+1
+
+§ 21
+Unbezahlte Kurzabsenzen
+Nach Absprache mit dem bzw. der Vorgesetzten können mit dem Fixzeitenmodell Beschäftigte während der Arbeitszeit und mit dem Blockzeitenmodell Beschäftigte während den Blockzeiten unaufschiebbare private Verpflichtungen
+erledigen.
+2
+Die benötigte Arbeitszeit ist zu kompensieren.
+
+1
 
 § 17
 Arztbesuche, Therapien
+1
 Arzt- und Zahnarztkonsultationen sowie ärztlich angeordnete Therapiesitzungen
 sind so zu planen, dass – wenn immer möglich – keine Arbeitszeit beansprucht
 wird.
@@ -353,30 +429,13 @@ Im Fixzeitenmodell Beschäftigte können für die in Absatz 1 genannten Zwecke
 soweit notwendig Sollarbeitszeit gemäss Einsatzplan beanspruchen.
 3
 Im Blockzeiten- oder Gruppenarbeitszeitmodell Beschäftigten wird die effektiv
-aufgewendete Zeit, maximal jedoch eine Stunde pro Arzt- oder Zahnarztkonsultation oder pro ärztlich angeordnete Therapiesitzung, an die Sollarbeitszeit ange-
-
-1
-
-1
-
-Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
-
-79 - 1.9.2007
-
-1
-
-Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
-
-153.11
-
-7
-rechnet.
+aufgewendete Zeit, maximal jedoch eine Stunde pro Arzt- oder Zahnarztkonsultation oder pro ärztlich angeordnete Therapiesitzung, an die Sollarbeitszeit angerechnet.
 4
 Die Vorgesetzten sind ausser in Notfällen vorgängig zu informieren.
 
-153.11
+D.
 
-8
+Zeiterfassung
 
 § 22
 Erfassen der Arbeitszeit
@@ -388,12 +447,7 @@ eine zusätzliche Zeiterfassung verzichtet werden.
 Die Mitarbeiterinnen und Mitarbeiter haben den Arbeitsbeginn und das Arbeitsende unmittelbar vor Arbeitsbeginn bzw. Arbeitsende am Arbeitsplatz oder am
 Einsatzort persönlich zu erfassen.
 4
-Besteht zwischen dem Erfassen der Arbeitszeit und der tatsächlichen Arbeitsaufnahme eine Zeitdifferenz infolge Umkleidens, werden jeweils zehn Minuten
-in Abzug gebracht. Dasselbe gilt sinngemäss bei Arbeitsende.
-5
-Die Anstellungsbehörde bestimmt, wer für die Kontrolle der Arbeitszeiterfassung
-zuständig ist.
-1
+Besteht zwischen dem Erfassen der Arbeitszeit und der tatsächlichen Arbeit1
 
 § 18
 Absenzen infolge von Fort- und Weiterbildung
@@ -401,44 +455,19 @@ Absenzen infolge von Fort- und Weiterbildung
 Angeordnete Fortbildung gilt als Arbeitszeit. Sowohl Voll- als auch Teilzeitarbeitenden wird der effektive Zeitaufwand bis maximal zur Höhe der Sollarbeitszeit von 8, 4 Stunden pro Tag angerechnet. Die Anrechnung erfolgt unabhängig
 vom Zeitmodell und somit ohne Zeitzuschläge.
 2
-Bei nicht angeordneter, aber bewilligter Fort- oder Weiterbildung gilt für Vollzeitbeschäftigte Absatz 1 sinngemäss.
-3
-Teilzeitarbeitenden wird bei nicht angeordneter, aber bewilligter Fort- oder
-Weiterbildung die ihrem vertraglichen Beschäftigungsgrad entsprechende Arbeitszeit an die Sollarbeitszeit angerechnet.
-4
-Über Ausnahmen entscheidet die Anstellungsbehörde.
-§ 19
-Betrieblich bedingte Abwesenheit
-Bei betrieblich bedingter Abwesenheit vom Arbeitsplatz kann der tatsächliche
-Zeitaufwand bis zu maximal zwölf Stunden pro Tag zu Lasten der Sollarbeitszeit
-angerechnet werden.
-§ 20
-Absenzen infolge höherer Gewalt
-1
-Entsteht bei mit dem Fixzeiten- oder Blockzeitenmodell Beschäftigten aufgrund
-höherer Gewalt eine Verspätung auf dem Arbeitsweg, die eine Arbeitsaufnahme
-zur festgesetzten Zeit oder zu Beginn der Blockzeit verunmöglicht, geht eine
-Viertelstunde zu Lasten der Mitarbeiterin bzw. des Mitarbeiters. Die übrige
-Verspätung kann als Arbeitszeit angerechnet werden.
-2
-Bei verspäteter Rückkehr aus den Ferien trägt die Mitarbeiterin oder der Mitarbeiter das Risiko der höheren Gewalt. Bei verspäteter Rückkehr von einer
-betrieblich bedingten Abwesenheit trägt der Arbeitgeber das Risiko.
-3
-Über Ausnahmen entscheidet die Anstellungsbehörde.
-§ 21
-Unbezahlte Kurzabsenzen
-1
-Nach Absprache mit dem bzw. der Vorgesetzten können mit dem Fixzeitenmodell Beschäftigte während der Arbeitszeit und mit dem Blockzeitenmodell Beschäftigte während den Blockzeiten unaufschiebbare private Verpflichtungen
-erledigen.
-2
-Die benötigte Arbeitszeit ist zu kompensieren.
+Bei nicht angeordneter, aber bewilligter Fort- oder W eiterbildung gilt für Vollzeitbeschäftigte Absatz 1 sinngemäss.
 
-D.
+82 - 1.1.2009
 
-Zeiterfassung
+8
 
-79 - 1.9.2007
+153.11
 
+saufnahme eine Zeitdifferenz infolge Umkleidens, werden jeweils zehn Minuten
+in Abzug gebracht. Dasselbe gilt sinngemäss bei Arbeitsende.
+5
+Die Anstellungsbehörde bestimmt, wer für die Kontrolle der Arbeitszeiterfassung
+zuständig ist.
 § 23
 Eintragungen
 1
@@ -457,7 +486,7 @@ spätestens am folgenden Arbeitstag nachzuholen.
 § 24
 Falsche Eintragungen
 Vorsätzlich falsche Eintragungen des Beginnes oder des Endes der Arbeitszeit
-oder die wahrheitswidrige Begründung von Absenzen können im Wiederholungsfall Grund zur fristlosen Auflösung des Arbeitsverhältnisses gemäss § 20 des
+oder die wahrheitswidrige Begründung von Absenzen können im W iederholungsfall Grund zur fristlosen Auflösung des Arbeitsverhältnisses gemäss § 20 des
 Personalgesetzes sein.
 
 E.
@@ -466,22 +495,25 @@ E.
 
 § 25
 Definition
-1
 Überzeit ist bei Beschäftigten
 a. im Fixzeitenmodell: Die zusätzlich zur Sollarbeitszeit gemäss Einsatzplan
 angeordnete Arbeitszeit;
-
-153.11
-
-9
-
 b.1 im Blockzeiten- und Gruppenarbeitszeitmodell: Die über den nicht übertragbaren Zeitsaldo hinaus angeordnete Arbeitszeit sowie die an Samstagen,
 Sonntagen und gesetzlichen Feiertagen und an den übrigen Tagen zwischen
 20.00 Uhr und 07.00 Uhr angeordnete Arbeitszeit; vorbehalten bleiben § 5
 Absatz 5 und § 6 Absatz 6.
+
+1
+
 2
 In Ausnahmefällen und für eine befristete Dauer kann die Anstellungsbehörde
 bei Beschäftigten im Blockzeiten- und Gruppenarbeitszeitmodell den übertragbaren Zeitsaldo als Überzeit bezeichnen.
+
+1
+
+9
+
+153.11
 
 § 26
 Höchstdauer
@@ -498,34 +530,24 @@ Die Überzeit ist in der Regel durch Freizeit innerhalb von zwölf Monaten zu
 kompensieren.
 § 29
 Barvergütung
+1
 Die Barvergütung ist die Ausnahme.
 2
 Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 3
 In den Lohnklassen 10 – 1 eingereihte Beschäftigte haben keinen Anspruch auf
 Barvergütung.
-1
-
 § 30
 Überzeitzuschläge
 1
 Die Barvergütung und die Kompensation durch Freizeit erfolgt für Beschäftigte,
-die in den Lohnklassen 28 bis und mit 11 eingereiht sind und in Organisationseinheiten, in denen in der Regel an Werktagen (Montag bis Freitag) gearbeitet wird,
+die in den Lohnklassen 28 bis und mit 11 eingereiht sind und in Organisationseinheiten, in denen in der Regel an W erktagen (Montag bis Freitag) gearbeitet wird,
 mit nachstehenden Zuschlägen:
 a. für an Samstagen zwischen 07.00 Uhr und 20.00 Uhr geleistete Überzeit:
 25% Zuschlag;
-b. für an Werktagen zwischen 20.00 Uhr und 07.00 Uhr sowie an Sonntagen
+b. für an W erktagen zwischen 20.00 Uhr und 07.00 Uhr sowie an Sonntagen
 und gesetzlichen Feiertagen von 20.00 Uhr des Vortages bis 07.00 Uhr des
-folgenden Werktages geleistete Überzeit: 50% Zuschlag.
-1
-
-Fassung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
-
-79 - 1.9.2007
-
-153.11
-
-10
+folgenden W erktages geleistete Überzeit: 50% Zuschlag.
 2
 
 Berechnungsgrundlage für die Barvergütung bildet der aus dem Jahreslohn
@@ -539,9 +561,22 @@ Zeiteinheit ersetzt werden. Letztere darf die Höhe der in Absatz 1 erwähnten
 Ansätze pro Einsatz nicht übertreffen.
 5
 Die Anstellungsbehörde kann für besondere Arbeitseinsätze, wo eine verschobene Arbeitszeit von in Gruppen- oder Blockzeitenmodell Beschäftigten
+
+Fassung vom 25. November 2003 (GS 34.1284), in Kraft seit 1. Januar 2004.
+
+82 - 1.1.2009
+
+10
+
+153.11
+
+11
+
 betriebsbedingt zur Anwendung kommt, eine Zulage gemäss § 33 zusprechen.
 6
 Eine Kumulation der Ansprüche gemäss § 30 und § 33 ist nicht zulässig.
+
+G.
 
 F.
 
@@ -558,11 +593,13 @@ auf einen gesetzlichen Feiertag fallen, von 07.00 Uhr bis 20.00 Uhr geleistete
 Arbeit.
 3
 Als Sonntagsarbeit gilt die gemäss Einsatzplan usw. an Sonn- und gesetzlichen
-Feiertagen von 20.00 Uhr des Vortages bis 07.00 Uhr des folgenden Werktages
+Feiertagen von 20.00 Uhr des Vortages bis 07.00 Uhr des folgenden W erktages
 geleistete Arbeit.
+
 § 32
 Zuständigkeit
 Die von der Anstellungsbehörde bezeichnete Stelle ordnet die Nacht-, Samstags, Sonntags- sowie Feiertagsarbeit schriftlich an.
+
 § 33
 Zulage
 Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Beschäftigten für Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde 3.50 Fr. Zusätzlich wird eine Schichtbonus-Zulage von 5 Fr. je Stunde ausgerichtet.
@@ -574,20 +611,21 @@ Nacht-, Samstags- und Sonntagsarbeitszulagen können nicht kumuliert werden.
 4
 Eine Indexierung der Zulagen gemäss § 39 des Personaldekretes findet nicht
 statt.
-1
-
-153.11
-
-11
 5
-
 Für die Ausübung bestimmter Funktionen kann von der Ausrichtung der Zulage
 abgesehen oder diese durch eine pauschale Abgeltung pro Zeiteinheit ersetzt
 werden. Letztere darf die Höhe des in Absatz 1 erwähnten Ansatzes pro Einsatz
 nicht übertreffen.
+6
+Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem ersten Tag.1
 
-G.
+1
 
+1
+
+Ergänzung vom 4. November 2008 (GS 36.796), in Kraft seit 1. Januar 2009.
+
+153.11
 Pikettdienst
 
 § 34
@@ -609,30 +647,53 @@ sinngemäss.
 Bereitschaftsdienst in den Kantonsspitälern und den
 Kantonalen Psychiatrischen Diensten
 1
-Wenn entsprechend dem Personaleinsatzplan/Dienstplan die Anwesenheit im
+W enn entsprechend dem Personaleinsatzplan/Dienstplan die Anwesenheit im
 Spital zwingend erforderlich ist, gilt die gesamte Anwesenheitszeit als Arbeitszeit.
 2
 Falls die Anwesenheit im Spital aufgrund dienstfremder Gründe erfolgt, z.B.
 ferner Wohnort etc., gilt dies nicht als Arbeitszeit sondern wird gleichbehandelt
 wie der Pikettdienst von zu Hause aus.
-
+§ 35
+Zuständigkeit
+Die von der Anstellungsbehörde bezeichnete Stelle ordnet den Pikettdienst
+schriftlich an.
+§ 36
+Höhe der Zulage
+1
+Die Pikettentschädigung beträgt für die in den Lohnklassen 28 bis und mit 11
+Beschäftigten pro Stunde 2 Fr.
+2
+Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
+3
+Im Falle eines Einsatzes wird die effektive Arbeitszeit zuzüglich insgesamt 30
 Minuten Weganteil ab Zeiterfassung am Arbeitsort angerechnet. Ist der Arbeitseinsatz nicht am üblichen Arbeitsort zu leisten, ist auch der Arbeitsweg zum
 Einsatzort anrechenbar.
 § 37
 Auszahlung
 Die Abrechnung hat mindestens einmal jährlich zu erfolgen. Die Anstellungsbehörde kann abweichende Regelungen bewilligen.
+1
+
+Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
+
+82 - 1.1.2009
+
+12
+
+153.11
+
 § 38
 Arbeitszeit während des Pikettdienstes
+1
 Bei im Blockzeiten- oder Gruppenarbeitszeitmodell Beschäftigten ist innerhalb
-des Pikettdienstes aber ausserhalb der Arbeitszeit geleistete Arbeit dem Zeitkonto gutzuschreiben, wenn sie an Werktagen (Montag bis Freitag) zwischen
-07.00 Uhr und 20.00 Uhr geleistet wird. Wird sie an Samstagen, Sonntagen,
+des Pikettdienstes aber ausserhalb der Arbeitszeit geleistete Arbeit dem Zeitkonto gutzuschreiben, wenn sie an W erktagen (Montag bis Freitag) zwischen
+07.00 Uhr und 20.00 Uhr geleistet wird. W ird sie an Samstagen, Sonntagen,
 gesetzlichen Feiertagen oder zwischen 20.00 Uhr und 07.00 Uhr geleistet, gilt sie
 als angeordnete Überzeit gemäss § 25 Absatz 1 Buchstabe b. und berechtigt zu
 den Zuschlägen gemäss § 30 Absatz 1.
 2
 Bei im Fixzeitenmodell Beschäftigten gilt innerhalb des Pikettdienstes aber
 ausserhalb der Arbeitszeit geleistete Arbeit immer als angeordnete Überzeit
-gemäss § 25 Absatz 1 Buchstabe a. Wird sie an Samstagen, Sonntagen, gesetzlichen Feiertagen oder zwischen 20.00 Uhr und 07.00 Uhr geleistet, sind die
+gemäss § 25 Absatz 1 Buchstabe a. W ird sie an Samstagen, Sonntagen, gesetzlichen Feiertagen oder zwischen 20.00 Uhr und 07.00 Uhr geleistet, sind die
 Zulagen gemäss § 33 geschuldet.
 3
 Ist der Arbeitseinsatz nicht am üblichen Arbeitsort zu leisten, wird der effektive
@@ -641,38 +702,13 @@ Zeitaufwand für den Arbeitsweg als Arbeitszeit angerechnet.
 Ist der Arbeitseinsatz am üblichen Arbeitsort zu leisten, wird der effektive
 Zeitaufwand für den Arbeitsweg, im Maximum jedoch insgesamt 30 Minuten, als
 Arbeitszeit angerechnet.
-1
-
 H.
-§ 35
-Zuständigkeit
-Die von der Anstellungsbehörde bezeichnete Stelle ordnet den Pikettdienst
-schriftlich an.
-§ 36
-Höhe der Zulage
-Die Pikettentschädigung beträgt für die in den Lohnklassen 28 bis und mit 11
-Beschäftigten pro Stunde 2 Fr.
-2
-Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
-3
-Im Falle eines Einsatzes wird die effektive Arbeitszeit zuzüglich insgesamt 30
-
-1
-
-1
-
-Ergänzung vom 3. April 2007 (GS 36.94), rückwirkend in Kraft seit 1. Januar 2007.
-
-79 - 1.9.2007
-
-153.11
-
-12
 
 Übergangs- und Schlussbestimmungen
 
 § 39
 Übergangsbestimmungen
+1
 Die Verordnung ist bis spätestens 30. Juni 2000 umzusetzen.
 2
 Erfolgt die Umstellung ganz oder teilweise erst per 30. Juni 2000 gelten die
@@ -680,30 +716,16 @@ bisherigen Bestimmungen sinngemäss bis zu diesem Zeitpunkt weiter. Entsprechend
 3
 Bis zum 31. Dezember 2001 ist die 170 Stunden übersteigende Arbeitszeit
 gemäss § 26 anzupassen.
-1
-
 § 40
 Aufhebung bisherigen Rechts
 Durch diese Verordnung werden unter Vorbehalt von § 39 Absatz 2 aufgehoben:
-
-13
-
-153.11
-
-a.
-b.
-
-Verordnung vom 22. Januar 1980 1 über die Einteilung der Arbeitszeit;
-Verordnung vom 21. Dezember 19732 über die Zulagen für unregelmässige
+a. Verordnung vom 22. Januar 1980 1 über die Einteilung der Arbeitszeit;
+b. Verordnung vom 21. Dezember 1973 2 über die Zulagen für unregelmässige
 Arbeitszeit;
-Verordnung vom 27. Januar 1970 3 über die arbeitsfreien Tage des Staatspersonals.
-
-c.
-
+c. Verordnung vom 27. Januar 1970 3 über die arbeitsfreien Tage des Staatspersonals.
 § 41
 Inkrafttreten
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
-
 1
 2
 3
@@ -711,5 +733,3 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 GS 27.360, SGS 153.11
 GS 25.348, SGS 157.91
 GS 24.223, SGS 153.12
-
-79 - 1.9.2007
