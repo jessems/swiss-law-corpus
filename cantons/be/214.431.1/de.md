@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "214.431.1"
 title: "Verordnung über die Errichtung des Inventars"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/121462/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21955"
 format: "pdf"
 ---
@@ -63,9 +63,9 @@ b
 wenn die verstorbene Person seit mindestens 10 Jahren verbeiständet war und eine das
 gesamte Vermögen umfassende Beistandschafts-Schlussrechnung vorliegt.
 
-3 Das Rohvermögen gemäss Absatz 2 Buchstabe a setzt sich zusammen aus sämtlichen Aktiven der
+3 Das Rohvermögen gemäss Absatz 2 Buchstabe a setzt sich zusammen aus sämtlichen Aktiven ohne
 
-verstorbenen Person, wobei die Passiven unberücksichtigt bleiben.
+Abzug der Passiven. [Fassung vom 29. 10. 2008]
 4 Wird auf die Aufnahme eines Inventars verzichtet, so gibt die Regierungsstatthalterin oder der
 
 Regierungsstatthalter den erbberechtigten Personen unverzüglich davon Kenntnis und teilt ihnen mit, dass
@@ -126,11 +126,11 @@ Einführungsgesetzes zum Zivilgesetzbuch [BSG 211.1].
 2 Die Massaverwalterin oder der Massaverwalter steht unter der Aufsicht der Regierungsstatthalterin oder
 
 des Regierungsstatthalters. Über Beschwerden gegen die Massaverwalterin oder den Massaverwalter
-entscheidet die Regierungsstatthalterin oder der Regierungstatthalter.
-3 Gegen den Entscheid kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
+entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter.
+3 Gegen den Entscheid kann nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
 
-[BSG 155.21] Verwaltungsbeschwerde erhoben werden.
-
+Verwaltungsrechtspflege (VRPG [BSG 155.21]) und des Einführungsgesetzes zum Zivilgesetzbuch
+Beschwerde erhoben werden. [Fassung vom 29. 10. 2008]
 Art. 7
 Fristen
 1 Die Urkundsperson hat ein Steuerinventar oder ein Erbschaftsinventar innert sechs Monaten, seitdem es
@@ -153,8 +153,8 @@ soweit tunlich in vorläufige Verwahrung nehmen.
 3 Auf das Anlegen von amtlichen Siegeln kann verzichtet werden, wenn die Vermögensverhältnisse
 
 übersichtlich sind und wenn das Vermögen gegen unrechtmässige Veränderungen oder Verschleierungen
-anderweitig gesichert werden kann.
 
+anderweitig gesichert werden kann.
 4 Jede voraussichtlich erbberechtigte Person kann das Anlegen von Siegeln ausdrücklich verlangen.
 
 Art. 9
@@ -312,8 +312,8 @@ Gemeinde zuhanden der Regierungsstatthalterin oder des Regierungsstatthalters zu
 2 Die Gemeinde leitet das Protokoll mit den Angaben aus dem Steuerregister ohne Verzug an die
 
 Regierungsstatthalterin oder den Regierungsstatthalter weiter.
-Art. 18
 
+Art. 18
 Siegelungsregister
 Die Gemeindeverwaltung führt ein Register über die Siegelungen. Das Register muss das Datum des
 Todestages, der Siegelung und der Versendung des Protokolls enthalten.
@@ -355,11 +355,12 @@ Urkundsperson sind die Akten, insbesondere das Siegelungsprotokoll zuzustellen.
 
 Regierungsstatthalter der Urkundsperson den Namen der Massaverwalterin oder des Massaverwalters
 mit.
-3 Gegen die Verfügung der Regierungsstatthalterin, des Regierungsstatthalters oder der Gemeinde kann
+3 Der Rechtsschutz gegen die Verfügung der Regierungsstatthalterin, des Regierungsstatthalters oder der
 
-nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21]
-Verwaltungsbeschwerde erhoben werden. Die Beschwerdebefugnis steht auch der kantonalen
-Steuerverwaltung zu.
+Gemeinde richtet sich nach den Bestimmungen des VRPG und des Einführungsgesetzes zum
+Zivilgesetzbuch. Die Rechtsmittelbefugnis steht auch der kantonalen Steuerverwaltung zu. [Fassung vom
+29. 10. 2008]
+
 Art. 21
 3. Bestimmung von Ort und Zeit
 1 Die Urkundsperson hat das Inventar ohne Verzögerung aufzunehmen.
@@ -374,6 +375,7 @@ ohne ihre Teilnahme errichtet werden.
 aufgenommen, wo die Vermögensgegenstände an Ort und Stelle ermittelt werden können.
 Art. 22
 Auskunftspflicht, Rechtsbelehrung
+
 1. Grundsatz
 1 Bei Beginn der Inventaraufnahme macht die Urkundsperson die anwesenden erbberechtigten Personen
 
@@ -401,10 +403,10 @@ lassen.
 3 Die Regierungsstatthalterin oder der Regierungsstatthalter trifft die erforderlichen Massnahmen, damit
 
 das Inventar den tatsächlichen Verhältnissen entsprechend errichtet werden kann.
-4 Gegen die Verfügung der Regierungsstatthalterin oder des Regierungsstatthalters kann nach den
+4 Der Rechtsschutz gegen die Verfügung der Regierungsstatthalterin, des Regierungsstatthalters oder der
 
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] Verwaltungsbeschwerde
-erhoben werden.
+Gemeinde richtet sich nach den Bestimmungen des VRPG und des Einführungsgesetzes zum
+Zivilgesetzbuch. [Fassung vom 29. 10. 2008]
 Art. 24
 Entsiegelung
 1 Das Siegelungsorgan nimmt vorerst die Siegel ab. Sie stellt darüber eine Bescheinigung aus, in der
@@ -437,10 +439,10 @@ Die Grundstücke werden nach den Angaben des Grundbuches und mit dem amtlichen W
 aufgenommen.
 Art. 27
 Hausrat, besondere Vermögenswerte
+
 1 Der übliche Hausrat ist mit dem Verkehrswert im Inventar aufzunehmen. Ausserdem ist im Vorbericht
 
 der Versicherungswert anzugeben.
-
 2 Antiquitäten, Sammlungen, wie Briefmarken-, Bilder-, Münzensammlungen, sowie besonders wertvolle
 
 Gegenstände sind zum Verkehrswert in das Inventar aufzunehmen. Ergeben sich bei der Schätzung
@@ -505,10 +507,10 @@ Anteile an Gesellschaften und Gemeinschaften
 
 Kommanditgesellschaft werden anhand der Bilanz, des Gesellschaftsvertrages und der ergänzenden
 Vereinbarungen festgestellt.
+
 2 Anteile der verstorbenen Person oder der von ihr in der Steuerpflicht vertretenen Personen, der
 
 überlebenden Ehegattin oder des überlebenden Ehegatten an Gemeinschaften sind auszuscheiden und
-
 im Inventar mit ihrem Betrag aufzuführen.
 Art. 34
 Schenkungen und Vorempfänge
@@ -563,10 +565,10 @@ Anordnung abzuschliessen.
 erforderlichen Massnahmen zu treffen.
 Art. 40
 Errichtung des Inventars
+
 1 Die Urkundsperson hat zur Aufnahme eines vormundschaftlichen öffentlichen Inventars die
 
 Vormundschaftsbehörde, die mit der Vormundschaft, Beiratschaft oder Beistandschaft betraute Person
-
 und das Mündel, sofern es urteilsfähig und mindestens 16 Jahre alt ist, einzuladen.
 2 Zur Aufnahme des erbrechtlichen öffentlichen Inventars hat die Urkundsperson die Massaverwalterin
 
@@ -629,9 +631,9 @@ Personen angeordnet, so trägt die Gemeinde die Kosten.
 
 Reicht diese nicht aus, tragen die erbberechtigten Personen, die das Inventar verlangt haben, die Kosten.
 Art. 45
+
 Siegelungskosten
 Die Gemeinde erhebt für die Siegelung eine Gebühr nach Massgabe ihres Gebührenreglementes.
-
 Art. 46
 Übrige Gebühren
 Die Regierungsstatthalterin oder der Regierungsstatthalter erhebt für die Tätigkeit Gebühren.
@@ -659,6 +661,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 18. 10. 2000 V
 BAG 00–89, in Kraft am 1. 1. 2001
-Änderung
+Änderungen
 27.10.2004 V
 über das Zivilstandswesen, BAG 04–90 (Art. 25), in Kraft am 1. 1. 2005
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
