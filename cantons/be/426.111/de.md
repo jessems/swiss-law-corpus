@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/117300/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -199,9 +199,9 @@ an besonderen Orientierungsversammlungen diese Unterlagen zur Diskussion gestell
 
 3 Im Rahmen der Mitwirkung können Einwendungen erhoben und Anregungen unterbreitet werden. Sie
 
-sind dem Regierungsrat in Form des Gesprächs-, des Versammlungsprotokolls oder eines
-zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen. Die Gesprächsprotokolle sind nicht
-öffentlich.
+sind der Volkswirtschaftsdirektion [Fassung vom 29. 10. 2008] in Form des Gesprächs-, des
+Versammlungsprotokolls oder eines zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen.
+Die Gesprächsprotokolle sind nicht öffentlich.
 4 Vorbehalten bleiben die Verhandlungen über die Zustimmung zur Unterschutzstellung oder einen
 
 Vertragsabschluss sowie über allfällige Entschädigungen und Abgeltungen.
@@ -296,9 +296,9 @@ gesetzt werden, der gleiche Abschnitt jedoch frühestens wieder nach fünf Jahre
 so lange wie möglich zu erhalten.
 Art. 17
 Pflege der Ufervegetation
-Für die Pflege der uferbegleitenden Gehölze gelten sinngemäss die Vorschriften für die Pflege von Hecken
-und Feldgehölzen. Die übrige Ufervegetation einschliesslich Auen sind so zu pflegen, dass sie als Biotope
-erhalten bleiben und ihren Artenreichtum beibehalten.
+Für die Pflege der uferbegleitenden Gehölze gelten sinngemäss die Vorschriften für die Pflege von
+Hecken und Feldgehölzen. Die übrige Ufervegetation einschliesslich Auen sind so zu pflegen, dass sie als
+Biotope erhalten bleiben und ihren Artenreichtum beibehalten.
 Art. 18
 Abbrennen
 Das Abbrennen von Böschungen, Feldrainen und Weiden ist verboten.
@@ -584,26 +584,23 @@ Der Staatsschreiber: Nuspliger
 Anhang I
 Geschützte Blüten- und Farnpflanzen
 1.1 Im ganzen Kanton unbedingt geschützte Arten (Art. 19, Abs. 1)
-Die mit *
-bezeichneten
-Arten sind in
-der ganzen
-Schweiz
+Die mit * bezeichneten
+Arten sind in der
+ganzen Schweiz
 bundesrechtlich
-geschützt
-(Verordnung
-vom 16. 1. 1991
-über den Naturund
-HeimatschutzSR
-451.1, Art. 20,
-Abs. 1)
+geschützt (Verordnung
+vom 16. 1. 1991 über
+den Natur- und
+HeimatschutzSR 451.1,
+Art. 20, Abs. 1)
 Anhang
 
 Nr.
 
 Deutscher Name
 
-Wissenschaftlicher Name
+Wissenschaftlicher
+Name
 
 1.1
 
@@ -625,7 +622,8 @@ Nymphaea alba *
 
 3
 
-Gelbe Seerose, Teichrose
+Gelbe Seerose,
+Teichrose
 
 Nuphar lutea *
 
@@ -659,8 +657,8 @@ Delphinium elatum *
 
 Westlicher Alpenmohn
 
-Papaver occidentale * (P.
-alpinum ssp.)
+Papaver occidentale *
+(P. alpinum ssp.)
 
 1.1
 
@@ -749,9 +747,7 @@ Trientalis europaea
 
 18
 
-Alpenveilchen, Zyklamen
-
-Cyclamen purpurascens
+Alpenveilchen, Zyklamen Cyclamen purpurascens
 
 1.1
 
@@ -767,8 +763,8 @@ Hottonia palustris
 
 Grenobler Nelke
 
-Dianthus gratianopolitanus
-*
+Dianthus
+gratianopolitanus *
 
 1.1
 
@@ -776,7 +772,8 @@ Dianthus gratianopolitanus
 
 Kartäuser-Nelke
 
-Dianthus carthusianorum
+Dianthus
+carthusianorum
 
 1.1
 
@@ -818,7 +815,8 @@ Gentiana punctata
 
 Lungen-Enzian
 
-Gentiana pneumonanthe *
+Gentiana pneumonanthe
+*
 
 1.1
 
@@ -957,7 +955,10 @@ Fritillaria meleagris *
 
 43
 
-Schopfige Bisamhyazinthe Muscari comosum
+Schopfige
+Bisamhyazinthe
+
+Muscari comosum
 
 1.1
 
@@ -997,8 +998,11 @@ Iris sibirica *
 48
 
 Orchideen
-Orchidaceae *, alle Arten
-(Knabenkräuter), alle Arten
+(Knabenkräuter), alle
+Arten
+
+Orchidaceae *, alle
+Arten
 
 1.1
 
@@ -1009,21 +1013,18 @@ Federgras
 Stipa pennata
 
 1.2 Bedingt geschützte Arten (Art. 20)
-Pflücken von
-5 Stück
-gestattet,
-sofern die Art
-im
-betreffenden
-Gebiet häufig
-ist
+Pflücken von 5 Stück
+gestattet, sofern die
+Art im betreffenden
+Gebiet häufig ist
 Anhang
 
 Nr.
 
 Deutscher Name
 
-Wissenschaftlicher Name
+Wissenschaftlicher
+Name
 
 1.2
 
@@ -1045,7 +1046,10 @@ Aquilegia atrata
 
 52
 
-Narzissenblütige Anemone Anemone narcissiflora
+Narzissenblütige
+Anemone
+
+Anemone narcissiflora
 
 1.2
 
@@ -1069,10 +1073,9 @@ Pulsatilla alpina
 55
 
 Frühlings-Anemone,
+Pulsatilla vernalis
 Frühlings- Küchenschelle,
 Pelz-Anemone
-
-Pulsatilla vernalis
 
 1.2
 
@@ -1143,16 +1146,10 @@ Swertia perennis
 
 64
 
-Enzian, alle Arten ausser
-Gelber Enzian und soweit
-nicht unbedingt geschützt
-
-Gentiana, alle Arten ausser
-Gentiana lutea und soweit
-nicht unbedingt geschützt
-
-[Fassung vom 24. 1. 1996]
-
+Enzian, alle Arten ausser Gentiana, alle Arten
+Gelber Enzian und soweit ausser Gentiana lutea
+nicht unbedingt geschützt und soweit nicht
+[Fassung vom 24. 1. 1996] unbedingt geschützt
 [Fassung vom 24. 1. 1996]
 
 1.2
@@ -1216,11 +1213,10 @@ Anthericum ramosum
 72
 
 Bisamhyazinthen,
-ausgenommen Schopfige
+Muscari, alle Arten
+ausgenommen Schopfige ausser Muscari
 Bisamhyazinthe
-
-Muscari, alle Arten ausser
-Muscari comosum
+comosum
 
 1.2
 
@@ -1261,9 +1257,11 @@ Galanthus nivalis
 77
 
 Märzenglöckchen,
-Leucojum vernum
-Grosses Schneeglöckchen
+Grosses
+Schneeglöckchen
 (wildwachsend)
+
+Leucojum vernum
 
 1.2
 
@@ -1303,8 +1301,8 @@ B. Wirbellose Tiere
 1. Insekten
 Rote Waldameise * (Artengruppe)
 
-Formica (rufa, aquilonia, lugubris, polyctena,
-pratensis, truncorum)
+Formica (rufa, aquilonia, lugubris,
+polyctena, pratensis, truncorum)
 
 Hirschkäfer *
 
@@ -1430,100 +1428,60 @@ Grosser Feuerfalter *
 
 Lycaena dispar
 
-Lepidoptera, folgende Arten:
-
 Segelfalter *
-
-Parnassius apollo
-
 Aurorafalter *
-
-Parnassius mnemosyne
-
 Landkärtchen *
 
+Lepidoptera, folgende Arten:
+Parnassius apollo
+Parnassius mnemosyne
 Papilio machaon
+
 Hochmoorgelbling *
-
-Iphiclides podalirius
-
 Grosser Schillerfalter *
-
-Anthocharis cardamines
-
 Kleiner Eisvogel *
-
-Araschnia levana
-
 Kaisermantel *
-
-Colias palaeno
-
 C-Falter *
-
-Apatura iris
-
 Sudetischer Mohrenfalter *
-
-Limenitis camilla
-
 Trauermantel *
-
-Argynnis paphia
-
 Grosser Fuchs *
-
-Polygonia c-album
-
 Hochmoor-Perlmutterfalter *
-
-Erebia sudetica
-
 Moorwiesenvögelchen *
-
-Nymphalis antiopa
-
 Waldwiesenvögelchen *
-
-Nymphalis polychloros
-
 Felsenfalter *
-
-Boloria aquilonaris
-
 Kurzschwänziger Bläuling *
-
-Coenonympha oedippus
-
 Kleiner Moorbläuling *
-
-Coenonympha hero
-
 Schwarzgefleckter Bläuling *
-
-Chazara briseis
-
 Grosser Moorbläuling *
-
-Everes argiades
-
 Dunkler Moorbläuling *
-
-Maculinea alcon
-
 Skabiosenscheckenfalter *
-
-Maculinea arion
-
 Grosser Feuerfalter *
 
+Iphiclides podalirius
+Anthocharis cardamines
+Araschnia levana
+Colias palaeno
+Apatura iris
+Limenitis camilla
+Argynnis paphia
+Polygonia c-album
+Erebia sudetica
+Nymphalis antiopa
+Nymphalis polychloros
+Boloria aquilonaris
+Coenonympha oedippus
+Coenonympha hero
+Chazara briseis
+Everes argiades
+Maculinea alcon
+Maculinea arion
 Maculinea teleius
 Maculinea nausithous
-Eurodryas aurinia
 
 2. Weichtiere
 Weinbergschnecke
 
+Eurodryas aurinia
 Lycaena dispar
 Helix pomatia
 
@@ -1545,8 +1503,8 @@ Feldgehölz:
 Flächige Bestockung mit einheimischen Sträuchern, allenfalls mit Krautsaum und Bäumen. (Art. 28, Abs. 2
 des Gesetzes)
 Feuchtgebiet:
-Extensiv genutztes Grünland mit besonders schutzwürdigen Pflanzenbeständen auf feuchten bis nassen
 
+Extensiv genutztes Grünland mit besonders schutzwürdigen Pflanzenbeständen auf feuchten bis nassen
 Böden. (Art. 23, Abs. 2 des Gesetzes)
 Flachmoor:
 Moor im Einflussbereich von Grundwasser. (Vgl. Hochmoor)
@@ -1606,8 +1564,8 @@ dann gegeben, wenn die zerstörten Biotope gleichartig/gleichwertig/in ähnliche
 desselben Biotoptyps; z. B. Ersatz einer Hecke durch eine Heckenneupflanzung) und in derselben
 Geländekammer/Gemeinde/Gegend erfolgt. Wo die Neuschaffung desselben Biotoptyps nicht möglich ist,
 kann der Ersatz in Form eines Biotoptyps mit ähnlicher Funktion im Naturhaushalt erfolgen.
-Pflege von Biotopen:
 
+Pflege von Biotopen:
 Massnahmen zur Erhaltung von Biotopen, die ihre Entstehung und ihren Artenreichtum menschlicher,
 meist land- oder forstwirtschaftlicher Tätigkeit verdanken; im Idealfall die Weiterführung der bisherigen
 Nutzung.
@@ -1662,4 +1620,7 @@ BAG 97–94, in Kraft am 1. 1. 1998
 26.2.2003 V
 Jagdverordnung, BAG 03–29 (Art. 38), in Kraft am 1. 5. 2003
 22.10.2003 V
+
 BAG 03–97, in Kraft am 1. 1. 2004
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
