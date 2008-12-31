@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/181023/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/181025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -120,7 +120,7 @@ B.
 § 7
 
 Einkommenssteuer
-Bewertung der Naturaleinkünfte von Unselbstständig-erwerbenden
+Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
 
 1 Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in
 der Regel nach den für die eidgenössischen Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -480,7 +480,7 @@ Schuldzinsen
 
 1 Bei der Festsetzung des steuerbaren Einkommens entspricht der höchstens zulässige Schuldzinsenabzug den
 steuerbaren Erträgen aus Privatvermögen gemäss Art. 23 und 24 des Steuergesetzes zuzüglich eines Grundbetrages
-von Fr. 50 000.-. Dieser Grundbetrag gilt sowohl für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter
+von Fr. 50 000.–. Dieser Grundbetrag gilt sowohl für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, als auch für die übrigen steuerpflichtigen Personen.
 2 Die Erträge aus beweglichem und unbeweglichem Vermögen gemäss Art. 23 und 24 des Steuergesetzes im Sinne
 von Abs. 1 bemessen sich im Umfang der gesamten steuerbaren Einkünfte vor Abzug der darauf entfallenden
@@ -611,7 +611,7 @@ a) nichtlandwirtschaftliche Grundstücke
 Schweizerischen Schätzerhandbuches vom 15. April 2005 der Schweizerischen Vereinigung kantonaler
 Grundstückbewertungsexperten, der Schweizerischen Schätzungsexperten-Kammer sowie des Schweizerischen
 Verbandes der Immobilien-Treuhänder. 18
-2 Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht über-schritten wird, dürfen vereinfachte Verfahren
+2 Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht überschritten wird, dürfen vereinfachte Verfahren
 angewendet werden.
 
 § 44
@@ -623,7 +623,7 @@ b) landwirtschaftliche Grundstücke
 Schätzung des landwirtschaftlichen Ertragswertes 8 .
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
-3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirt-schaftlichen Grundstücken zu bewerten, wenn
+3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirtschaftlichen Grundstücken zu bewerten, wenn
 die Bewirtschaftung des landwirtschaftlichen Grundstückes oder Gewerbes weniger als 100 Standardarbeitstage
 erfordert.
 4 Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone, die eine Fläche von weniger als 2 500 m²
@@ -731,7 +731,7 @@ Strafsteuer Anwendung.
 Steuererleichterungen
 
 Steuererleichterungen können nur Unternehmen gewährt werden, die der ordentlichen Besteuerung unterliegen. Im
-Übrigen findet § 6 sinnge-mäss Anwendung.
+Übrigen findet § 6 sinngemäss Anwendung.
 § 53
 
 Geschäftsmässig begründeter Aufwand
@@ -748,15 +748,16 @@ Umstrukturierungen
 5 Bei einer Überführung einer juristischen Person in eine Holding- oder Verwaltungsgesellschaft sowie beim Wechsel in
 den Status einer Holding- oder Verwaltungsgesellschaft werden die stillen Reserven im Zeitpunkt des Übertrags
 festgehalten. Die steuerpflichtige Gesellschaft hat zu diesem Zweck eine Steuerbilanz zu erstellen.
-6 Eine allfällige spätere Besteuerung beschränkt sich auf den festge-haltenen Bestand an stillen Reserven, soweit sie
-im Zeitpunkt der Reali-sierung noch vorhanden sind.
+6 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
+im Zeitpunkt der Realisierung noch vorhanden sind.
 7 ... 19
 
 § 55
 
 Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen
 
-In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen finden die Paragrafen 2325 und 27 sinngemäss Anwendung.
+In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen finden die Paragrafen 23–
+25 und 27 sinngemäss Anwendung.
 § 56
 
 Verluste
@@ -818,7 +819,7 @@ doppelverdienende verheiratete Personen (Tarif C);
 4.
 
 steuerpflichtige Personen mit Nebenerwerb (Tarif D).
-2 Die Steuersätze gemäss Abs. 1 Ziff. 1-3 werden im Anhang festgesetzt.
+2 Die Steuersätze gemäss Abs. 1 Ziff. 1–3 werden im Anhang festgesetzt.
 
 3 Der Steuersatz gemäss Abs. 1 Ziff. 4 beträgt pauschal 10 Prozent, einschliesslich des Anteils an der direkten
 Bundessteuer.
@@ -835,12 +836,12 @@ Die in den Steuertarifen berücksichtigten Abzüge für Berufsauslagen und Sozia
 Ergänzende ordentliche Veranlagung
 
 Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden sämtliche Abzüge nur gewährt, soweit sie nicht
-bereits im Quellen-steuertarif berücksichtigt wurden.
+bereits im Quellensteuertarif berücksichtigt wurden.
 § 62
 
 Nachträgliche ordentliche Veranlagung
 
-1 Die nachträgliche ordentliche Veranlagung wird durchgeführt, wenn die steuerbaren Einkünfte Fr. 120 000.- im
+1 Die nachträgliche ordentliche Veranlagung wird durchgeführt, wenn die steuerbaren Einkünfte Fr. 120 000.– im
 Kalenderjahr übersteigen. Bereits bezogene Quellensteuern werden angerechnet.
 2 Unterliegen beide Ehegatten der Quellenbesteuerung, erfolgt nur dann eine nachträgliche ordentliche Veranlagung,
 wenn ein Ehegatte für sich allein die Voraussetzungen gemäss Abs. 1 erfüllt. Erfüllt ein Ehegatte die Voraussetzungen
@@ -890,11 +891,13 @@ Die Bezugsprovision beträgt 4 Prozent. Sie kann von der Schuldnerin oder vom Sc
 der Einzahlung direkt abgezogen werden.
 § 65a
 
-Meldepflicht der Arbeitgeberinnen und Arbeitgeber 13
+Meldepflicht der Arbeitgeberinnen und Arbeitgeber 23
 
-Arbeitgeberinnen und Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten der
-Europäischen Gemeinschaft und der Europäischen Freihandelsassoziation dem Kantonalen Steueramt binnen acht
-Tagen ab dem Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
+1 Arbeitgeberinnen und Arbeitgeber haben die Beschäftigung von Personen, die gemäss Art. 111 oder 120 des
+Steuergesetzes quellensteuerpflichtig sind, dem Kantonalen Steueramt binnen acht Tagen ab Stellenantritt auf dem
+hierfür vorgesehenen Formular zu melden.
+2 Diese Meldung kann auch in elektronischer Form erfolgen.
+
 § 66
 
 Internationale Verhältnisse
@@ -910,8 +913,8 @@ binnen dreier Jahre seit deren Fälligkeit ein entsprechendes Gesuch einreicht;
 2.
 
 nachweist, dass die Kapitalleistung gegenüber der zuständigen Steuerbehörde des Wohnsitzstaates deklariert
-
 wurde.
+
 § 67
 
 2. Verzicht auf Steuerabzug
@@ -932,7 +935,7 @@ Anwendbares Recht 20
 1 Sofern sich aus Art. 42a des Steuergesetzes sowie aus Abs. 2 nichts anderes ergibt, gelten die Bestimmungen des
 Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten
 Abrechnung.
-2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b-d der Verordnung über die Quellensteuer bei der
+2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b–d der Verordnung über die Quellensteuer bei der
 direkten Bundessteuer (Quellensteuerverordnung) 21 .
 
 IV.
@@ -986,9 +989,9 @@ Ziff. 4 des Steuergesetzes).
 2 Unter der Voraussetzung, dass die Widmung eines Vermögens beziehungsweise die Zuwendung an eine Stiftung
 ausschliesslich und unwiderruflich zugunsten einer genau umschriebenen Personengruppe erfolgt, kann bei der
 Festlegung des Steuersatzes auf das Verhältnis zwischen Destinatärin oder Destinatär und Stifterin oder Stifter
-abgestellt werden. Sind verschiedene Verhältnisse im Sinne von Art. 164 Abs. 1 Ziff. 1-4 des Steuergesetzes gegeben,
-erfolgt die Besteuerung zum höchstmöglichen Steuersatz.
+abgestellt werden. Sind verschiedene Verhältnisse im Sinne von Art. 164 Abs. 1 Ziff. 1–4 des Steuergesetzes gegeben,
 
+erfolgt die Besteuerung zum höchstmöglichen Steuersatz.
 3 Bei späteren Anpassungen des Stiftungszweckes, welche eine Änderung des Destinatärkreises zur Folge haben, die
 bei der Errichtung der Stiftung zu einem höheren Steuersatz geführt hätte, wird eine entsprechende Nachsteuer
 erhoben.
@@ -1031,7 +1034,7 @@ beziehungsweise seine Stellvertreterin oder seinen Stellvertreter wahrgenommen.
 Zusätzliche Schätzerinnen und Schätzer 19
 
 Die vom Regierungsrat als Schätzerinnen und Schätzer zusätzlich ernannten Personen sind für die Schatzungen
-gemäss Art. 172 Abs. 2 Ziff. 1-5 des Steuergesetzes zuständig. Sie führen auch den für die amtliche Güterschatzung in
+gemäss Art. 172 Abs. 2 Ziff. 1–5 des Steuergesetzes zuständig. Sie führen auch den für die amtliche Güterschatzung in
 der Regel erforderlichen vorgängigen Augenschein durch.
 § 75
 
@@ -1086,11 +1089,10 @@ das Grundbuchamt: jede Handänderung an das kantonale Steueramt;
 das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das kantonale Steueramt;
 
 4. 22
+5.
 
 das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
 kantonale Steueramt;
-
-5.
 
 das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und Kantonsbeiträgen an Landwirtschaftsbetriebe und
 Einzelpersonen an das kantonale Steueramt;
@@ -1149,8 +1151,9 @@ Nachsteuerverfahren.
 
 Bemessung der Steuerfaktoren
 
-1 Für das steuerbare Einkommen beziehungsweise den steuerbaren Reingewinn werden Restbeträge unter Fr. 100.nicht berücksichtigt.
-2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1 000.- nicht
+1 Für das steuerbare Einkommen beziehungsweise den steuerbaren Reingewinn werden Restbeträge unter Fr. 100.–
+nicht berücksichtigt.
+2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1 000.– nicht
 berücksichtigt.
 
 D.
@@ -1236,6 +1239,14 @@ Verrechnung
 
 Es können sämtliche Forderungen und Guthaben unabhängig von Steuerperiode und Steuerart miteinander verrechnet
 werden. Die Gesetzgebung über die Verrechnungssteuer 9 bleibt vorbehalten.
+§ 86a
+
+Steuererlass 23
+
+Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende der Steuerpflicht in einem Heim
+wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche Sozialhilfe beziehen und ein
+Reinvermögen von weniger als Fr. 25 000.– (Alleinstehende) beziehungsweise Fr. 40 000.– (Verheiratete) besitzen,
+haben Anspruch auf vollständigen Erlass der laufenden Steuern. Das steuerbare Einkommen wird mit Null veranlagt.
 VII.
 § 87
 
@@ -1296,7 +1307,7 @@ dritte Verletzung von Verfahrenspflichten: 20 Prozent des mutmasslichen Steuerbe
 4.
 
 bei jeder weiteren Verletzung von Verfahrenspflichten ist das Strafmass angemessen zu erhöhen, bis der
-Höchstbetrag von Fr. 10 000.- erreicht ist.
+Höchstbetrag von Fr. 10 000.– erreicht ist.
 
 VIII.
 
@@ -1313,7 +1324,7 @@ gewillkürten Geschäftsvermögen erklärt werden.
 Bilanzierung von Rauhfuttervorräten
 
 Bei der erstmaligen Bilanzierung in der Steuerperiode 2001 von selbstproduzierten Vorräten, die für den Verbrauch auf
-dem eigenen Betrieb bestimmt sind, sind für die Steuerperiode 2001 Fr. 700.- je rauhfutterverzehrende GrossviehEinheit zu bilanzieren.
+dem eigenen Betrieb bestimmt sind, sind für die Steuerperiode 2001 Fr. 700.– je rauhfutterverzehrende GrossviehEinheit zu bilanzieren.
 § 91
 
 Zuständigkeit
@@ -1432,3 +1443,7 @@ SR 642.118.2
 22
 
 Fassung gemäss Regierungsratsbeschluss vom 2. September 2008, A 2008, 1835; in Kraft seit 1. Oktober 2008
+
+23
+
+Fassung gemäss Regierungsratsbeschluss vom 25. November 2008, A 2008, 2379; in Kraft seit 1. Januar 2009
