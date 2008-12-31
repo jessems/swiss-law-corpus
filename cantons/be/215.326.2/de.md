@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/120877/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -325,11 +325,11 @@ Erlass und Stundung
 Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] erlässt oder stundet auf Gesuch
 hin die Steuer ganz oder teilweise, wenn deren Bezahlung für die betreffende Person eine offenbare Härte
 bedeutet oder sie in ihrer wirtschaftlichen Existenz gefährdet.
-Art. 24 [Fassung vom 26. 1. 1999]
+Art. 24
 2. Durch den Regierungsrat
 Der Regierungsrat kann auf Gesuch hin die Steuer ganz oder teilweise erlassen, wenn bedeutende
 Interessen der bernischen Volkswirtschaft, namentlich die Förderung der Wirtschaft, den Erlass
-rechtfertigen.
+rechtfertigen. Sein Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
 Art. 25
 3. Gemeinsame Bestimmungen
 a Gesuchseinreichung
@@ -354,15 +354,15 @@ Art. 27
 
 Rechtsweg
 1 Gegen die Veranlagung durch das Grundbuchamt kann Einsprache erhoben werden.
-2 Gegen die Einspracheverfügung kann bei der Justiz-, Gemeinde- und Kirchendirektion
+2 Gegen die Einspracheverfügung kann bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde
 
-Verwaltungsbeschwerde erhoben werden.
+[Fassung vom 29. 10. 2008] erhoben werden.
 3 Gegen den Entscheid der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] kann
 
 beim Verwaltungsgericht Beschwerde geführt werden.
 4 Gegen die Erlass- oder Stundungsverfügung der Justiz-, Gemeinde- und Kirchendirektion kann beim
 
-Regierungsrat Beschwerde geführt werden.
+Verwaltungsgericht [Fassung vom 10. 4. 2008] Beschwerde geführt werden.
 VII. Widerhandlungen und Nachsteuer
 Art. 28 [Fassung vom 21. 5. 2000]
 1 Die Bestimmungen des Steuergesetzes über Widerhandlungen und Nachsteuer sind sinngemäss
@@ -420,3 +420,7 @@ Steuergesetz, BAG 05–27 (II.), in Kraft am 1. 1. 2005
 BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
