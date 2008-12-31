@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "668.61"
 title: "Verordnung betreffend den Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/109039/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20515"
 format: "pdf"
 ---
@@ -75,10 +75,14 @@ relatifs à l'impôt fédéral direct et à l'impôt cantonal des assujettis. El
 
 données nécessaires à la taxation et à la perception de la taxe, selon une procédure d'appel; la livraison,
 sur support de données, est mensuelle.
-Art. 7
+Art. 7 [Teneur du 4. 6. 2008]
 Sursis et remise
-L'autorité de la taxe d'exemption est compétente pour l'octroi du sursis et pour la remise de la taxe
-d'exemption. Elle statue définitivement.
+1 L'autorité de la taxe d'exemption est compétente pour l'octroi du sursis et pour la remise de la taxe
+
+d'exemption.
+2 Les décisions de remise peuvent être contestées par un recours devant la Commission des recours en
+
+matière fiscale du canton de Berne.
 Art. 8
 Emolument
 Le dernier avertissement au sens des articles 33, alinéa 2, LTEO [RS 661] et 47, alinéa 2 de l'ordonnance
@@ -111,3 +115,6 @@ le chancelier: Nuspliger
 Appendice
 28. 1. 2004 O
 ROB 04–13; en vigueur dès le 1. 4. 2004
+Modification
+4.6.2008 O
+ROB 08–76; en vigueur dès le 1. 1. 2009
