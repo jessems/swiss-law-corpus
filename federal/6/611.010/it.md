@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Legge federale del 4 ottobre 1974 a sostegno di provvedimenti per migliorare le finanze federali"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20060101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per migliorare le finanze federali
 
 611.010
 
-del 4 ottobre 1974 (Stato 13 dicembre 2005)
+del 4 ottobre 1974 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 42bis della Costituzione federale1,2
@@ -28,7 +28,7 @@ Principio4
 1 Per il miglioramento delle finanze federali, la Confederazione limita le spese allo
 
 stretto necessario e le adegua alle sue possibilità finanziarie.
-2 a 4 ...5
+2 a 4 …5
 
 Art. 26
 Art. 2a7
@@ -512,7 +512,10 @@ delle basi giuridiche concernenti l’organizzazione, l’impiego e l’istruzio
 3ter Il taglio di cui al capoverso 1bis numero 12 va attuato includendovi gli adegua-
 
 menti delle basi giuridiche esistenti.15
-4 ...16
+4 …16
+4bis Il limite di spesa per l’esercito negli anni 2009–2011 ammonta a 12,285 miliardi
+
+di franchi.17
 5 È fatta salva la competenza dell’Assemblea federale di stabilire i crediti di paga-
 
 mento nel preventivo e nelle sue aggiunte.
@@ -526,14 +529,16 @@ Entrata in vigore
 14
 15
 16
+17
 
 Intrototto dal n. I 3 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
 dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
 Intrototto dal n. I 3 della LF del 17 giu. 2005 sul programma di sgravio 2004, in vigore
 dal 1° gen. 2006 (RU 2005 5427 5431; FF 2005 659).
-Abrogato dal n. II della LF del 17 giu. 2005 che modifica il decreto federale
-concernente il progetto FERROVIA 2000, con effetto dal 1° gen. 2005
-(RU 2005 4773; FF 2004 4695).
+Abrogato dal n. II della LF del 17 giu. 2005 che modifica il DF concernente il progetto
+FERROVIA 2000, con effetto dal 1° gen. 2005 (RU 2005 4773; FF 2004 4695).
+Introdotto dal n. I della LF del 23 mar. 2007, in vigore dal 1° gen. 2009
+(RU 2008 2117 2118; FF 2006 5695).
 
 5
 

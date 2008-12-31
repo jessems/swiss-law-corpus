@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20060101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -28,7 +28,7 @@ Grundsatz4
 1 Zur Verbesserung des Bundeshaushaltes sind die Bundesausgaben auf das unbe-
 
 dingt Notwendige zu beschränken und auf die finanziellen Möglichkeiten des Bundes auszurichten.
-2–4 ...5
+2–4 …5
 
 Art. 26
 Art. 2a7
@@ -449,7 +449,9 @@ Massnahmen zur Verbesserung des Bundeshaushaltes
 3ter Die Kürzung nach Absatz 1bis Ziffer 12, ist unter Einschluss von Anpassungen in
 
 den bestehenden Rechtsgrundlagen vorzunehmen.15
-4 ...16
+4 …16
+4bis Der Ausgabenplafond für die Armee in den Jahren 2009–2011 beträgt
+12,285 Milliarden Franken.17
 5 Die Zuständigkeit der Bundesversammlung zur Festlegung der Zahlungskredite im
 
 Voranschlag und seinen Nachträgen bleibt vorbehalten.
@@ -463,11 +465,15 @@ Inkrafttreten
 15
 16
 
+17
+
 Eingefügt durch Ziff. I 3 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
 in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
 Aufgehoben durch Ziff. II des BG vom 17. Juni 2005 über die Änderung des
 Bundesbeschlusses betreffend das Konzept BAHN 2000, mit Wirkung seit 1. Jan. 2005
 (AS 2005 4773; BBl 2004 5313).
+Eingefügt durch Ziff. I des BG vom 23. März 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 2118; BBl 2006 6197).
 
 5
 
