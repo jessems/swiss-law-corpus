@@ -1,101 +1,87 @@
 ---
 jurisdiction: "UR"
 number: "30.2122"
-title: "REGLEMENT für den Kantonsarzt"
+title: "Reglement über die amtlichen Medizinalpersonen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/86394/de"
+version: "2009-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/30.2122/versions/864/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17572"
-format: "pdf"
+format: "lexwork"
 ---
 
 30.2122
-REGLEMENT
-für den Kantonsarzt
-(vom 3. Juli 19891; Stand am 1. Januar 2007)
+
+Reglement<br>über die amtlichen Medizinalpersonen
+
+Vom 23.06.2009 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 5 Absatz 2 des Gesetzes über das Gesundheitswesen
-vom 27. September 19702,
+
+gestützt auf Artikel 12 Absatz 2 des Gesundheitsgesetzes (GG, RB 30.2111),
+
 beschliesst:
-Artikel 1
 
-Kantonsarzt
+###### Artikel 1 Gegenstand
 
-1 Der Kantonsarzt berät und unterstützt die Gesundheitsbehörden in allen
+<sup>1</sup> Dieses Reglement bestimmt die Aufgaben und die Anstellungsbedingungen der amtlichen Medizinalpersonen. Dazu zählen die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker.
 
-Fragen des Gesundheitswesens. Er übt seine Amtstätigkeit im Nebenamt
-aus.
-2 Er hat namentlich:
-a) die Gesundheitsbehörden in medizinischen Fragen über die kantonale
-Gesundheits- und Spitalgesetzgebung zu beraten;
-b) die gesetzlich vorgeschriebenen Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten anzuordnen, zu leiten und zu überwachen;
-c) den Desinfektionsdienst zu leiten;
-d) das Impfwesen und die Schirmbilduntersuchungen zu überwachen;
-e) die Tätigkeit der Medizinalpersonen und des medizinischen Hilfspersonals zu beaufsichtigen sowie deren Zulassung zu prüfen;
-f) die Berufstätigkeit der Hebammen zu kontrollieren;
-g) bei Inspektionen der Krankenanstalten und der Pflegeheime mitzuwirken;
-h) die Schulärzte zu beaufsichtigen und ihre Tätigkeit im Einvernehmen mit
-der Erziehungsdirektion zu koordinieren;
-i) die Militärdirektion in Fragen des Sanitätsdienstes im Zivilschutz, der
-Notorganisation und des Koordinierten Sanitätsdienstes zu beraten;
-k) in der Arbeitsgruppe Koordinierter Sanitätsdienst (KSD), in der Sektion
-KSD im Kantonalen Führungsstab und in der ZS-UC-Kommission mitzuarbeiten;
-l) an Sitzungen, die seine Aufgabe berühren, teilzunehmen;
-___________
-1
-2
+###### Artikel 2 Gemeinsame Aufgaben
 
-AB vom 14. Juli 1989.
-RB 30.2111
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker beraten und unterstützen den Regierungsrat und die Direktionen in allen Fragen des Gesundheitswesens. Sie erfüllen die durch die eidgenössische oder kantonale Gesetzgebung übertragenen Aufgaben und vertreten den Kanton in den entsprechenden Fachgremien. Zudem erstatten sie der Gesundheits-, Sozial- und Umweltdirektion jährlich Bericht über ihre Tätigkeiten.
 
-1
+###### Artikel 3 Kantonsärztin oder Kantonsarzt
 
-30.2122
-m) über die kantonsärztliche Tätigkeit und über den Einsatz der Schulärzte
-Bericht zu erstatten; die medizinische Statistik zu bearbeiten und die
-Meldungen betreffend übertragbarer Krankheiten an das Bundesamt für
-Gesundheitswesen weiterzuleiten;
-n) die Meldungen von Amtsstellen, Ärzten und Apotheken über festgestellte
-Fälle von Betäubungsmittelmissbrauch entgegenzunehmen;
-o) die Massnahmen für den Grenzsanitätsdienst und für Asylbewerber zu
-überwachen und anzuordnen;
-p) die Meldungen über Zwangseinweisungen in Anstalten entgegenzunehmen;
-q) für die Kantonale Pensionskasse dem Regierungsrat als Vertrauensarzt
-zur Verfügung zu stehen;
-r) für die Strafuntersuchungs- und Gerichtsbehörden die Fachbegutachtung vorzunehmen.
-Artikel 2
+<sup>1</sup> Neben den Aufgaben in Artikel 2 hat die Kantonsärztin oder der Kantonsarzt namentlich:
 
-Kantonsarzt-Stellvertreter
+- a) Aufgaben im Bereich der übertragbaren Krankheiten, des Betäubungsmittelswesens und der ausserkantonalen Hospitalisationen wahrzunehmen
+- b) bei der gesundheitspolizeilichen Aufsicht und den entsprechenden Inspektionen mitzuwirken
+- c) die Schulärztinnen und Schulärzte zu beaufsichtigen und ihre Tätigkeit im Einvernehmen mit der Bildungs- und Kulturdirektion zu koordinieren
+- d) im Koordinierten Sanitätsdienst (KSD) mitzuwirken und fachtechnische Aufgaben im Bereich des Rettungs- und Notfalldienstes wahrzunehmen
+- e) für Strafuntersuchungs- und Gerichtsbehörden Fachbegutachtungen vorzunehmen
 
-Der Kantonsarzt kann im Einverständnis mit der Gesundheits- und Fürsorgedirektion einzelne der ihm übertragenen Arbeiten dem Kantonsarzt-Stellvertreter zuweisen.
-Artikel 33
+###### Artikel 4 Kantonszahnärztin oder Kantonszahnarzt
 
-Entschädigung
+<sup>1</sup> Neben den Aufgaben in Artikel 2 hat die Kantonszahnärztin oder der Kantonszahnarzt namentlich:
 
-Die Entschädigung richtet sich nach der Nebenamtsverordnung4.
-Artikel 4
+- a) die fachliche Beurteilung von zahnärztlichen Behandlungsvorschlägen im Sozialbereich und im Asylwesen vorzunehmen
+- b) die Schulzahnärztinnen und Schulzahnärzte zu beaufsichtigen und ihre Tätigkeit im Einvernehmen mit der Bildungs- und Kulturdirektion zu koordinieren
 
-Aufhebung bisherigen Rechts
+###### Artikel 5 Kantonsapothekerin oder Kantonsapotheker
 
-Das Reglement für den Amtsarzt vom 29. November 19415 wird aufgehoben.
-Artikel 5
+<sup>1</sup> Neben den Aufgaben in Artikel 2 hat die Kantonsapothekerin oder der Kantonsapotheker namentlich:
 
-Inkrafttreten
+- a) die Kontrolle aller Betriebe, die Heilmittel herstellen, lagern, vertreiben oder abgeben, soweit der Kanton dafür zuständig ist, durchzuführen
+- b) die Überwachung der im Heilmittelbereich tätigen Personen und des gesamten Heilmittelverkehrs (Werbung, Anzeigen, Publikationen etc.) auf dem Kantonsgebiet in Zusammenarbeit mit dem Schweizerischen Heilmittelinstitut (Swissmedic) und weiteren Behörden auszuüben
+- c) die Kontrolle über den Betäubungsmittelverkehr durchzuführen
 
-Dieses Reglement tritt am 1. Juli 1989 in Kraft.
-Im Namen des Regierungsrates
-Der Landammann: Carlo Dittli
-Der Kanzleidirektor: Dr. Peter Huber
+###### Artikel 6 Stellvertretung
 
-___________
-3
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker weisen ihrer Stellvertretung die Aufgaben mit dem Einverständnis der Gesundheits-, Sozial und Umweltdirektion zu.
 
-Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 24. Dezember 1999).
-4
-RB 2.2251
-5
-RB 30.2122
+###### Artikel 7 Anstellungsbedingungen
 
-2
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt, die Kantonszahnärztin oder der Kantonszahnarzt und die Kantonsapothekerin oder der Kantonsapotheker sowie deren allfällige Stellvertretung sind nebenamtlich beauftragt.
+
+<sup>2</sup> Die Entschädigung richtet sich nach der Nebenamtsverordnung (RB 2.2251). Abweichende Vereinbarungen im Rahmen der Zusammenarbeit mit anderen Kantonen oder Dritten sind vorbehalten.
+
+###### Artikel 8 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Reglement vom 3. Juli 1989 für den Kantonsarzt wird aufgehoben.
+
+###### Artikel 9 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt rückwirkend auf den 1. Januar 2009 in Kraft.
+
+AB 03.07.2009
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 23.06.2009 | 01.01.2009 | Erlass | Erstfassung | AB 03.07.2009 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.06.2009 | 01.01.2009 | Erstfassung | AB 03.07.2009 |
