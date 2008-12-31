@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/680"
 title: "Ordonnance du 19 novembre 2003 concernant les obligations militaires (OOMi)"
 short: "OOMi"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les obligations militaires
 512.21
 
 (OOMi)
-du 19 novembre 2003 (Etat le 1er janvier 2008)
+du 19 novembre 2003 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire1
@@ -87,7 +87,6 @@ RS 513.1
 Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
 4
 Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
-2007-0076
 
 1
 
@@ -275,7 +274,7 @@ adjudant sous-officier: 620 jours;
 g.7 adjudant d’état-major: 630 jours;
 h.8 adjudant-major et adjudant-chef: 730 jours.
 4 Les officiers subalternes accomplissent 600 jours de service d’instruction.
-5 ...9
+5 …9
 6 La durée totale des services d’instruction des capitaines et des officiers supérieurs
 
 dépend de la durée de la conduite d’un commandement ou de l’exercice d’une fonction selon l’art. 50.
@@ -651,11 +650,10 @@ Obligations militaires
 
 512.21
 
-2 Les
+2 Les militaires astreints sont convoqués au service de leur formation d’incorpo-
 
-militaires astreints sont convoqués au service de leur formation
-d’incorporation par la mise sur pied publique de l’armée, qui sert également à renseigner les employeurs sur les absences des employés en raison du service militaire.
-
+ration par la mise sur pied publique de l’armée, qui sert également à renseigner les
+employeurs sur les absences des employés en raison du service militaire.
 3 Elle impose aux militaires d’inclure leurs activités militaires dans la planification
 
 de leurs activités civiles.
@@ -779,16 +777,10 @@ militaires qui accomplissent les services d’assistance à l’instruction sont
 convoqués pour le même nombre de jours de service qu’ils auraient à effectuer au
 sein de leur formation.22
 
-4 Les services d’instruction peuvent être accomplis en plusieurs parties:
-
-a.
-
 21
 22
 
 10
-
-s’il existe un besoin de service, ou
 
 Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5099).
@@ -797,9 +789,15 @@ Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er
 
 Obligations militaires
 
-b.
-
 512.21
+
+4 Les services d’instruction peuvent être accomplis en plusieurs parties:
+
+a.
+
+s’il existe un besoin de service, ou
+
+b.
 
 si les intérêts privés des militaires astreints ou de leurs employeurs
 l’emportent sur l’intérêt public.
@@ -1004,7 +1002,6 @@ d’incorporation.27
 
 relatifs à l’accomplissement du service pratique d’entente avec les services responsables de l’instruction.
 5 Seuls les militaires ayant accompli le service pratique comme lieutenant peuvent
-
 être convoqués aux stages de formation d’état-major et aux stages de formation de
 commandement I.
 6 Seuls les sous-officiers et les officiers ayant accompli le stage de formation technique peuvent être convoqués aux stages de formation d’état-major I et II; le commandement de la Formation supérieure des cadres de l’armée décide des exceptions.28
@@ -1085,7 +1082,7 @@ d’instruction.29
 
 invoqués par le requérant peuvent être satisfaits par l’octroi d’un congé personnel,
 par l’interruption du service ou par l’accomplissement d’un service fractionné.
-4 ...30
+4 …30
 
 29
 30
@@ -1329,7 +1326,8 @@ a.
 les participants à des services d’instruction de base ayant accompli au moins
 12 jours de service imputables;
 
-b.40 les cadres qui, en une année, ont accompli au moins 19 jours de service imputables, dont cinq jours consécutifs au minimum, dans des services
+b.40 les cadres qui, en une année, ont accompli au moins 19 jours de service
+imputables, dont cinq jours consécutifs au minimum, dans des services
 d’instruction des formations;
 c.
 
@@ -1575,12 +1573,9 @@ de la fonction peut être prolongée.
 
 sous-officiers de carrière exercent une fonction de milice jusqu’à la fin de l’année au
 cours de laquelle ils atteignent l’âge de:
-a.
 
 45
 46
-
-32 ans pour les adjudants;
 
 Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
@@ -1592,6 +1587,10 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1e
 512.21
 
 Instruction
+
+a.
+
+32 ans pour les adjudants;
 
 b.
 
@@ -1617,16 +1616,18 @@ Art. 51
 
 Conditions
 
-1 Les fonctions ouvertes aux officiers spécialistes sont mentionnées dans les ta-
+1 Les
 
-bleaux des effectifs réglementaires.
+fonctions ouvertes aux officiers spécialistes sont mentionnées dans les
+tableaux des effectifs réglementaires.
+
 2 Si les tableaux des effectifs réglementaires prévoient plusieurs grades d’officier,
-
 c’est le grade d’officier le plus bas (au minimum premier-lieutenant) qui détermine
 les droits et les devoirs en qualité d’officier spécialiste.
 3 La nomination peut avoir lieu uniquement si la personne concernée est jugée parti-
 
-culièrement compétente pour l’exercice de la fonction en raison de sa formation civile ou de son activité professionnelle, et que le besoin de l’armée est prouvé.
+culièrement compétente pour l’exercice de la fonction en raison de sa formation
+civile ou de son activité professionnelle, et que le besoin de l’armée est prouvé.
 Art. 52
 
 Introduction dans la fonction d’officier
@@ -1644,6 +1645,11 @@ Retrait de la fonction d’officier
 Si un officier spécialiste n’exerce plus la fonction d’officier, la nomination au rang
 d’officier spécialiste ne demeure pas acquise s’il a été promu sur la base d’une
 activité professionnelle qu’il n’exerce plus et:
+
+47
+
+22
+
 a.
 
 qu’il a exercé la fonction d’officier pendant moins de six ans, ou
@@ -1651,6 +1657,11 @@ qu’il a exercé la fonction d’officier pendant moins de six ans, ou
 b.
 
 qu’il renonce volontairement à la fonction d’officier.
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6751).
+
+Obligations militaires
 
 Section 3
 
@@ -1660,19 +1671,10 @@ Art. 54
 
 Conditions
 
-Outre l’aptitude au service militaire, l’accomplissement d’au moins 47 jours
-d’instruction de base au sein d’une école de recrues et un besoin de l’armée avéré,
-47
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6751).
-
-Obligations militaires
-
 512.21
 
+Outre l’aptitude au service militaire, l’accomplissement d’au moins 47 jours
+d’instruction de base au sein d’une école de recrues et un besoin de l’armée avéré,
 les conditions suivantes doivent être remplies pour la nomination à la fonction
 d’aumônier:48
 a.
@@ -1716,9 +1718,6 @@ du service probatoire.
 3 Si le service probatoire confirme l’incapacité, ou si l’intérêt de la troupe impose
 une relève immédiate de la fonction, le militaire concerné est incorporé au même
 grade dans une fonction correspondant à ses capacités.
-4 Si une telle fonction n’est pas disponible, le service compétent requiert l’exclusion
-
-du service militaire pour cause d’incapacité selon l’art. 69.
 
 48
 
@@ -1730,6 +1729,10 @@ Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er
 512.21
 
 Instruction
+
+4 Si une telle fonction n’est pas disponible, le service compétent requiert l’exclusion
+
+du service militaire pour cause d’incapacité selon l’art. 69.
 
 Chapitre 3
 
@@ -1783,6 +1786,24 @@ promus au grade d’appointé.
 2 Dans les services d’instruction des formations, les soldats ou appointés exerçant les
 
 fonctions suivantes et dont les qualifications sont très bonnes ou excellentes, peuvent être promus au grade d’appointé-chef:
+
+49
+50
+51
+
+24
+
+Introduite par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5099).
+Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319). Nouvelle teneur selon le
+ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6751).
+Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5099).
+
+Obligations militaires
+
+512.21
+
 a.
 
 spécialiste à l’échelon de l’unité (chef du matériel, des munitions, etc.);
@@ -1794,31 +1815,13 @@ remplaçant du chef de groupe.
 3 Les proportions suivantes doivent être respectées:
 
 a.
-49
-50
-51
-
-24
 
 pour les appointés:
-Introduite par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5099).
-Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319). Nouvelle teneur selon le
-ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6751).
-Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5099).
-
-Obligations militaires
-
-1.
-2.
-b.
-
-512.21
-
-services d’instruction de base: 5 % de l’effectif réel des soldats;
-dans les services d’instruction des formations: 10 % de l’effectif réel
+1. services d’instruction de base: 5 % de l’effectif réel des soldats;
+2. dans les services d’instruction des formations: 10 % de l’effectif réel
 des soldats.
+
+b.
 
 pour les appointés-chefs: leur nombre doit correspondre à celui de l’effectif
 réel des sergents incorporés.
@@ -1848,7 +1851,7 @@ sous-officier
 
 d’adjudant sous-officier après avoir accompli le stage d’instruction de base de
 l’école des sous-officiers de carrière de l’armée.
-2 ...53
+2 …53
 
 Art. 6154
 
@@ -1864,12 +1867,6 @@ moins.
 3 La promotion au grade de lieutenant-colonel comme commandant n’est possible
 
 qu’après l’âge de 35 ans révolus.
-4 La promotion au grade de lieutenant-colonel comme aide de commandement n’est
-
-possible qu’après l’âge de 38 ans révolus.
-5 La promotion au grade de colonel n’est possible qu’après l’âge de 42 ans révolus.
-6 Le chef du DDPS décide des exceptions dûment motivées.
-
 52
 53
 54
@@ -1885,6 +1882,12 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1e
 512.21
 
 Instruction
+
+4 La promotion au grade de lieutenant-colonel comme aide de commandement n’est
+
+possible qu’après l’âge de 38 ans révolus.
+5 La promotion au grade de colonel n’est possible qu’après l’âge de 42 ans révolus.
+6 Le chef du DDPS décide des exceptions dûment motivées.
 
 Art. 62
 
@@ -1937,9 +1940,6 @@ Procédure de promotion
 1 Le grade d’officier général ne peut être attribué qu’avec l’approbation du chef du
 
 DDPS.
-2 Le chef de l’armée édicte des directives concernant les détails administratifs de la
-
-procédure de promotion.
 
 55
 56
@@ -1956,9 +1956,13 @@ Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er
 
 Obligations militaires
 
-Chapitre 4
-
 512.21
+
+2 Le chef de l’armée édicte des directives concernant les détails administratifs de la
+
+procédure de promotion.
+
+Chapitre 4
 
 Mutation illicite
 
@@ -2037,11 +2041,6 @@ d.
 
 une faillite en cours;
 
-e.
-
-autres circonstances remettant en question l’aptitude du militaire concerné à
-revêtir sa fonction actuelle ou une autre fonction prévue.
-
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -2050,8 +2049,12 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1e
 27
 
 512.21
+e.
 
 Instruction
+
+autres circonstances remettant en question l’aptitude du militaire concerné à
+revêtir sa fonction actuelle ou une autre fonction prévue.
 
 4 L’état-major de conduite de l’armée est autorisé à rechercher des compléments
 
@@ -2107,11 +2110,9 @@ réadmission conformément aux art. 21 à 24 de la LAAM
 3 La procédure est définie par la loi fédérale du 20 décembre 1968 sur la procédure
 
 administrative64.
-
 61
 62
 63
-64
 
 28
 
@@ -2120,7 +2121,6 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1e
 RS 311.0
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
-RS 172.021
 
 Obligations militaires
 
@@ -2175,8 +2175,10 @@ Les membres de l’Assemblée fédérale astreints au service militaire qui n’
 ou à une séance l’annoncent par écrit, le plus tôt possible, à l’état-major de conduite
 de l’armée.
 
+64
 65
 
+RS 172.021
 RS 172.021
 
 29
@@ -2430,6 +2432,11 @@ d’incorporation est atteint.
 
 2 Ne sont pas disponibles:
 
+72
+73
+74
+75
+
 a.
 
 les personnes astreintes au service qui sont dispensées du service d’appui et
@@ -2439,17 +2446,6 @@ dans des opérations en faveur du maintien de la paix;
 b.
 
 les membres du personnel militaire.
-
-Art. 82
-
-Conditions
-
-Sont considérés comme cadres et comme spécialistes au sens de l’art. 61 LAAM:
-
-72
-73
-74
-75
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
@@ -2463,6 +2459,11 @@ Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5319).
 
 Instruction
 
+Art. 82
+
+Conditions
+
+Sont considérés comme cadres et comme spécialistes au sens de l’art. 61 LAAM:
 a.
 
 dans la protection civile: les personnes astreintes à la protection civile selon
@@ -2677,7 +2678,7 @@ Modification du droit en vigueur
 L’ordonnance du 18 octobre 1995 sur la dispense et la mise en congé du service
 d’appui et du service actif82 est modifiée de la manière suivante:
 Art. 2, al. 2
-...
+…
 
 78
 79
@@ -2842,7 +2843,7 @@ général III à une date ultérieure;
 
 k.
 
-...89
+…89
 
 l.
 
@@ -2907,12 +2908,10 @@ en question durent au moins 5 jours; le chef de l’armée veille à une exécut
 5 Le chef de l’armée veille à une application homogène des propositions émises
 
 selon l’ancien droit par le biais de directives.
-6 ...90
+6 …90
 
 Art. 88a91
-
 Expérience professionnelle pour les militaires de carrière
-
 La condition d’avoir accompli un engagement de promotion de la paix (art. 66
 LAAM) ou un service d’appui à l’étranger (art. 69 LAAM) d’au moins 180 jours en
 tout pour l’admission aux fonctions d’officier de carrière du groupe d’engagement
@@ -2933,7 +2932,6 @@ Entrée en vigueur
 Art. 90
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-(ch. II)
 90
 91
 
@@ -2946,7 +2944,6 @@ Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 
 Obligations militaires
 
 512.21
-
 Appendice 192
 (art. 3)
 
@@ -3101,15 +3098,15 @@ futures chefs de section et leurs remplaçants,
 des commandants d’unité et des aides de
 commandement.
 
-Ecole d’aspirants officiers (ECO)
-
-Service d’instruction de base pour former et
-
 42
 
 Obligations militaires
 
 512.21
+
+Ecole d’aspirants officiers (ECO)
+
+Service d’instruction de base pour former et
 sélectionner les aspirants officiers par la
 transmission des connaissances et aptitudes
 générales d’une part, et spécifiques à la troupe
@@ -3185,18 +3182,18 @@ Militaire en service long
 
 Militaire accomplissant volontairement ses
 services d’instruction sans interruption.
-
-Nomination
-
-Transmission de fonctions d’officier à des
 43
 
 512.21
 
 Instruction
 
+Nomination
+
+Transmission de fonctions d’officier à des
 militaires avec grades de la troupe et à des
 sous-officiers.
+
 Nouvelle incorporation
 
 Changement d’incorporation d’un militaire au
@@ -3263,17 +3260,17 @@ d’instruction des formations (SIF), les services
 spéciaux (S spéc) et les services d’instruction
 complémentaire (SIC).
 
-Service de promotion de la paix
-(SPP)
-
-Type d’engagement ordonné sur la base d’un
-mandat délivré par l’ONU ou l’OSCE. Le
-
 44
 
 Obligations militaires
 
 512.21
+
+Service de promotion de la paix
+(SPP)
+
+Type d’engagement ordonné sur la base d’un
+mandat délivré par l’ONU ou l’OSCE. Le
 service de promotion de la paix est un service
 volontaire. Les conditions d’engagement des
 volontaires sont déterminées par l’ordonnance
@@ -3341,18 +3338,19 @@ Sous-officiers supérieurs (adjudant EM,
 adjudant-major et adjudant-chef) incorporés
 dans des états-majors.
 
-Stage
-
-Partie de l’instruction de base permettant au
-futur sous-officier, sous-officier supérieur ou
-officier subalterne de consolider et d’appro45
+45
 
 512.21
 
 Instruction
 
-fondir dans la pratique, avant le service pratique (instruction en formation), le savoir-faire
+Stage
+
+Partie de l’instruction de base permettant au
+futur sous-officier, sous-officier supérieur ou
+officier subalterne de consolider et d’approfondir dans la pratique, avant le service pratique (instruction en formation), le savoir-faire
 qu’il a acquis en matière de commandement.
+
 Stage de formation d’état-major
 (SFEM)
 
@@ -3456,11 +3454,9 @@ dans des formations de l’aide au commandement afin d’assurer la surveillance
 c.
 
 les personnes de MétéoSuisse, de l’Institut suisse pour l’étude de la neige et
-des avalanches, du Service séismologique suisse, de l’Institut de
-l’atmosphère et du climat (IACEPF), de la Centrale nationale d’alarme, de la
-Division principale pour la sécurité des installations nucléaires, de la RUAG
-et de Skyguide, qui sont incorporées dans des formations assumant, en
-période de service actif, des tâches des organisations et des institutions susmentionnées;
+des avalanches, du Service séismologique suisse, de l’Institut de l’atmosphère et du climat (IACEPF), de la Centrale nationale d’alarme, de l’Inspection fédérale de la sécurité nucléaire, de la RUAG et de Skyguide, qui sont
+incorporées dans des formations assumant, en période de service actif, des
+tâches des organisations et des institutions susmentionnées;
 
 d.
 
@@ -3493,8 +3489,9 @@ services auxiliaires,
 4. comme pilotes, opérateurs de bord, opérateurs drones ou éclaireurs
 parachutistes,
 
-Nouvelle teneur selon le ch. II de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5099).
+Nouvelle teneur selon le ch. II de l’O du 9 nov. 2005 (RO 2005 5099). Mise à jour selon
+le ch. 9 de l'annexe à l'O du 12 nov. 2008 sur l'Inspection fédérale de la sécurité nucléaire,
+en vigueur depuis le 1er janv. 2009 (RS 732.21).
 
 47
 
@@ -5474,7 +5471,7 @@ Obligations militaires
 
 Appendice 5
 
-RO 2003
+512.21
 
 78
 
@@ -5564,18 +5561,6 @@ Genre de service
 
 Colonne n
 
-Obligations militaires
-
-RO 2003
-
-Obligations militaires
-
-512.21
-
-79
-
-512.21
-
-80
-
 Instruction
+
+512.21
