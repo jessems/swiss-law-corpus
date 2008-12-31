@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d’application de la loi sur l’encouragement aux études"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/176333/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/176334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 3 juin 1991
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi sur l’encouragement aux études, du 4 octobre 1989 (ci-après : la loi);
-vu les articles 2, 5A, 8, 26 et 27 de la loi sur l’enseignement professionnel supérieur, du 19 mars 1998, (6)
+vu la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, (12)
 arrête :
 
 1re partie Principes et définitions
@@ -114,15 +114,11 @@ Enseignement privé à Genève
 3 Les dispositions de l’article 27, alinéa 1, lettre b, de la loi sont réservées.
 4 Sont exclues de la liste dressée à l’alinéa 1, les sections professionnelles des établissements scolaires qui dispensent l’enseignement professionnel obligatoire destiné aux personnes
 au bénéfice d’un contrat d’apprentissage ou d’un contrat de formation enregistré par l’office pour l’orientation, la formation professionnelle et continue.(8)
-Art. 7A (6) Etablissements d’enseignement professionnel supérieur
+Art. 7A Etablissements d’enseignement HES (12)
 Haute école spécialisée de Suisse occidentale
-Ecoles genevoises de la haute école spécialisée de Suisse occidentale
 
-1 Les écoles genevoises de la haute école spécialisée de Suisse occidentale sont :
-a) l’école d’ingénieurs HES de l’école d’ingénieurs de Genève;
-b) l’école d’ingénieurs agronomes HES du centre de Lullier;
-c) la haute école de gestion et d’information documentaire;
-d) la haute école d’arts appliqués de l’école des arts décoratifs.
+1 Les écoles genevoises de formation HES de la Haute école spécialisée de Suisse occidentale sont celles définies à l’article 1A de la loi cantonale sur les hautes écoles spécialisées,
+du 19 mars 1998, et rattachées à la Haute école de Genève.(12)
 Autres écoles de la haute école spécialisée de Suisse occidentale
 
 2 Le département établit la liste des autres écoles partenaires de la haute école spécialisée de Suisse occidentale.
@@ -143,7 +139,7 @@ professionnel supérieur.
 Art. 8 Etablissements d’enseignement universitaire
 Université de Genève
 
-L’université de Genève ainsi que les écoles qui lui sont rattachées et les instituts universitaires qui sont en relation avec elle comportent les subdivisions suivantes :
+L’Université de Genève ainsi que les écoles qui lui sont rattachées et les instituts universitaires qui sont en relation avec elle comportent les subdivisions suivantes :
 a) facultés :
 1° la faculté des sciences,
 2° la faculté de médecine,
@@ -151,7 +147,7 @@ a) facultés :
 4° la faculté des sciences économiques et sociales,
 5° la faculté de droit,
 6° la faculté de psychologie et des sciences de l’éducation,
-7° La faculté autonome de théologie protestante;
+7° la faculté autonome de théologie protestante;
 b) écoles :
 1° l’école d’architecture,
 2° l’école de traduction et d’interprétation,
@@ -164,21 +160,20 @@ c) centres d’études :
 4° le centre universitaire d’écologie humaine et des sciences de l’environnement,
 5° le centre universitaire d’étude des problèmes de l’énergie,
 6° le centre universitaire d’étude des problèmes d’écologie du travail,
-7° institut européen de l’université de Genève; (2)
+7° l’institut européen de l’Université de Genève; (2)
 d) instituts :
-1° l’institut universitaire de hautes études internationales,
+1° l’Institut universitaire de hautes études internationales,
 2° (2)
-3° l’institut oecuménique de Bossey,
-4° l’institut universitaire d’études du développement.
+3° l’Institut oecuménique de Bossey,
+4° l’Institut universitaire d’études du développement.
 Art. 9 Etablissements d’enseignement universitaire
 Formations dans les instituts à Genève
 
-Les formations prises en considération, dispensées par les instituts universitaires en relation avec l’université de Genève, sont les suivantes :
+Les formations prises en considération, dispensées par les instituts universitaires en relation avec l’Université de Genève, sont les suivantes :
 a) à l’Institut universitaire des hautes études internationales :
 1° la formation préparant à la licence en relations internationales,
 2° la préparation au diplôme d’études supérieures en relations internationales;
-2
-b)
+b) (2)
 c) à l’Institut universitaire d’études du développement : la formation préparant au diplôme en études du développement;
 d) à l’Institut oecuménique de Bossey : la formation préparant au certificat du « cycle universitaire d’études oecuméniques ».
 Art. 10 Etablissements d’enseignement universitaire
@@ -187,17 +182,17 @@ En Suisse
 1 Sont considérés comme établissements universitaires sans équivalent à Genève, au sens de la loi, les établissements suisses suivants :
 a) à Berne :
 1° l’Institut de médecine vétérinaire,
-2° la Faculté de théologie vieille catholique (catholique chrétienne);
+2° la faculté de théologie vieille catholique (catholique chrétienne);
 b) à Fribourg :
-1° la Faculté de théologie,
-2° la Faculté des lettres (philosophie thomiste et psychologie pédagogique);
+1° la faculté de théologie,
+2° la faculté des lettres (philosophie thomiste et psychologie pédagogique);
 c) à Lausanne :
 1° l’Ecole polytechnique fédérale : école d’architecture et école d’ingénieurs (toutes les sections),
 2° l’université : faculté des sciences sociales et politiques (psychologie scolaire et professionnelle), faculté de droit (institut de police scientifique et de criminologie), (2)
 3° l’Institut de hautes études en administration publique;
 d) à Neuchâtel :
-1° la Faculté des sciences : ingénieur horloger et biologie A (sciences naturelles),
-2° la Faculté de droit et des sciences économiques (psychologie du travail);
+1° la faculté des sciences : ingénieur horloger et biologie A (sciences naturelles),
+2° la faculté de droit et des sciences économiques (psychologie du travail);
 e) à Saint-Gall :
 l’Ecole des hautes études économiques et sociales (Hochschule für Wirtschafts-, Rechts- und Sozialwissenschaften);
 f) à Zurich :
@@ -210,10 +205,10 @@ A l’étranger
 
 1 Dans le domaine de l’enseignement universitaire à l’étranger, sont considérés comme des établissements relevant de l’instruction publique :
 a) les établissements publics;
-
 b) les établissements à but non lucratif lorsqu’ils sont reconnus et soutenus financièrement, en partie au moins, par les pouvoirs publics du pays d’études.
 2 Ces établissements doivent en outre :
 a) d’une part, fixer les mêmes conditions d’admission que les universités suisses, à savoir l’exigence d’un titre de fin de scolarité secondaire supérieure tel qu’un certificat fédéral
+
 de maturité ou un titre assimilé;
 b) d’autre part, appliquer un dispositif permettant de suivre l’exécution des programmes d’études et d’en apprécier les résultats selon les critères communément retenus dans les
 universités suisses.
@@ -313,9 +308,9 @@ Université de Genève
 travaux prévus par son programme d’études.
 2 Est assimilée à l’étudiant de l’université la personne qui suit un enseignement de formation continue en préparant un certificat ou un diplôme de formation continue, au sens de l’article
 29, alinéa 1, du règlement de l’université.
-
 3 Possède la qualité d’étudiant la personne qui prépare un mémoire de licence ou de diplôme sans avoir à fréquenter des cours, ceci durant une période n’excédant pas 2 semestres.
 Art. 19 Etudiant
+
 Etudes universitaires hors de Genève
 
 1 Lors d’études accomplies hors de Genève, en Suisse ou à l’étranger, l’article 18 du présent règlement est applicable par analogie.
@@ -340,12 +335,12 @@ b) l’apprentissage d’une autre langue nationale;
 c) la possibilité de suivre, dans le cadre d’une formation, les cours d’une discipline qui n’est pas enseignée à Genève.
 2 Lorsqu’il y a pénurie de personnes qualifiées dans un secteur d’activité professionnelle à Genève, des formations hors du canton peuvent être prises en considération même s’il existe
 à Genève un établissement dispensant une formation équivalente. La commission des allocations spéciales statue sur préavis du service des allocations d’études et
-d’apprentissage(12).
+d’apprentissage(13).
 Art. 21A(6) Etudiant – Mobilité
 Mobilité des étudiants de la haute école spécialisée de Suisse occidentale
 
 1 L’étudiant qui fréquente une école appartenant à la haute école spécialisée de Suisse occidentale, située hors de Genève, pour y suivre tout ou partie de ses études conformément au
-concordat intercantonal créant une haute école spécialisée de Suisse occidentale, est considéré comme étudiant inscrit à Genève.
+concordat intercantonal créant une haute école spécialisée de Suisse occidentale, du 9 janvier 1997, est considéré comme étudiant inscrit à Genève.
 Mobilité des étudiants liés par un accord particulier de mobilité à la haute école spécialisée de Suisse occidentale
 
 2 Il en va de même pour un étudiant qui suit des études dans une haute école spécialisée liée par un accord particulier de mobilité à la haute école spécialisée de Suisse occidentale.
@@ -409,7 +404,7 @@ telle que définie à l’article 32, alinéa 3, de la loi.
 Art. 30 Exonération et remboursement de taxes
 Procédure
 
-Pour mettre les étudiants au bénéfice de la gratuité au sens des articles 1, alinéa 2, et 11, alinéa 1, de la loi, le service des allocations d’études et d’apprentissage (12) procède, selon
+Pour mettre les étudiants au bénéfice de la gratuité au sens des articles 1, alinéa 2, et 11, alinéa 1, de la loi, le service des allocations d’études et d’apprentissage (13) procède, selon
 l’établissement considéré, à l’exonération ou au remboursement des taxes définies à l’article 9 de la loi.
 Art. 31 Exonération et remboursement de taxes
 Etablissements d’enseignement public à Genève
@@ -417,6 +412,7 @@ Etablissements d’enseignement public à Genève
 1 Pour bénéficier de l’exonération ou du remboursement de taxes dans un établissement d’enseignement public à Genève, l’étudiant doit remplir les conditions cumulatives suivantes :
 a) entreprendre une formation de base, supérieure ou approfondie, ou une deuxième formation de base;
 b) suivre un enseignement durant 12 heures au minimum par semaine, conformément à l’article 1, alinéa 2, du présent règlement.
+
 Etablissements appartenant à la haute école spécialisée de Suisse occidentale situés hors de Genève
 
 2 Il en est de même pour l’étudiant qui satisfait aux conditions cumulatives prévues à l’alinéa 1, lettres a et b et qui fréquente l’un des établissements appartenant à la haute école
@@ -449,12 +445,12 @@ Art. 34 Exonération et remboursement de taxes
 Modalités d’exonération
 
 1 Pour bénéficier de l’exonération des taxes, les étudiants doivent, au moment de leur inscription, justifier de leur droit.
-2 A cet effet, l’étudiant ou, s’il est mineur, son répondant complète à l’intention du service des allocations d’études et d’apprentissage (12) un questionnaire individuel.
-3 A défaut de ce dernier, le service des allocations d’études et d’apprentissage (12) peut refuser l’exonération des taxes.
+2 A cet effet, l’étudiant ou, s’il est mineur, son répondant complète à l’intention du service des allocations d’études et d’apprentissage (13) un questionnaire individuel.
+3 A défaut de ce dernier, le service des allocations d’études et d’apprentissage (13) peut refuser l’exonération des taxes.
 Art. 35 Exonération et remboursement de taxes
 Modalités de remboursement
 
-Le remboursement des taxes visées à l’article 9 de la loi est effectué par le service des allocations d’études et d’apprentissage (12) sur demande de l’étudiant, ou de son répondant, qui
+Le remboursement des taxes visées à l’article 9 de la loi est effectué par le service des allocations d’études et d’apprentissage (13) sur demande de l’étudiant, ou de son répondant, qui
 doit justifier de son droit à cette prestation en fournissant notamment les 3 pièces suivantes :
 a) un questionnaire individuel, dûment complété;
 b) la facture de l’établissement d’enseignement avec le détail de l’affectation des montants constituant l’écolage;
@@ -483,7 +479,7 @@ Formation continue
 
 1 Pour répondre à la notion de formation continue au sens de l’article 12 de la loi, les formations doivent être accomplies conformément tant aux dispositions de l’article 4 du présent
 règlement qu’à celles des articles 5 de la loi sur l’université, 17 et 29 du règlement sur l’université.
-2 Dans les établissements d’enseignement universitaire, les formation ouvrant droit à l’exonération ou au remboursement de taxes sont notamment les suivantes : (6)
+2 Dans les établissements d’enseignement universitaire, les formations ouvrant droit à l’exonération ou au remboursement de taxes sont notamment les suivantes : (6)
 a) le certificat de spécialisation en information documentaire;
 b) le diplôme en management et administration des affaires;
 c) le certificat de formation continue en développement et planification des systèmes de formation;
@@ -516,7 +512,6 @@ Formation en cours d’emploi
 
 5 Lorsque le règlement de la formation suivie exige des étudiants qu’ils l’accomplissent en cours d’emploi, c’est-à-dire en exerçant une activité professionnelle relative à l’enseignement
 théorique de cette formation, les dispositions de l’alinéa 4 s’appliquent aussi aux étudiants âgés de moins de 25 ans.
-
 Art. 41 Exonération et remboursement de taxes
 Modalités
 
@@ -543,8 +538,8 @@ Seuls les étudiants majeurs peuvent prétendre à l’octroi d’un prêt.
 Art. 45 Conditions générales
 Etudiante ou étudiant genevois
 
-1 L’étudiante ou l’étudiant genevois ne peut pas prétendre à l’octroi d’allocations d’études et d’apprentissage (12) si son répondant, domicilié et contribuable dans un autre canton, est
-soumis à la législation de ce dernier en matière d’encouragement aux études. Les dispositions de l’article 19 de la loi restent réservées.(2)
+1 L’étudiante ou l’étudiant genevois ne peut pas prétendre à l’octroi d’allocations d’études si son répondant, domicilié et contribuable dans un autre canton, est soumis à la législation de
+ce dernier en matière d’encouragement aux études. Les dispositions de l’article 19 de la loi restent réservées. (2)
 2 S’agissant de prêts, les dispositions de l’article 31 de la loi sont applicables.
 Art. 46 Conditions générales
 Revenu déterminant du groupe familial
@@ -567,13 +562,13 @@ L’article 46 du présent règlement est applicable par analogie aux revenus br
 Art. 48 Conditions générales
 Activité rémunérée pendant la formation
 
-1 L’étudiant doit déclarer au service des allocations d’études et d’apprentissage (12) s’il exerce une activité rémunérée au cours de l’année scolaire ou universitaire. Le cas échéant, il
+1 L’étudiant doit déclarer au service des allocations d’études et d’apprentissage (13) s’il exerce une activité rémunérée au cours de l’année scolaire ou universitaire. Le cas échéant, il
 doit produire une attestation d’engagement justifiant l’origine de ses revenus, ses montants et la durée de l’engagement.
 2 Si, au terme de l’année scolaire ou universitaire, ses revenus dépassent les limites fixées dans la loi, respectivement à :
 a) l’article 17, lettre b, pour l’étudiant dépendant;
 b) l’article 21 pour l’étudiant indépendant;
 c) l’article 24 pour l’étudiant marié ou lié par un partenariat enregistré (11)
-il doit en informer le service des allocations d’études et d’apprentissage (12) qui effectue la correction du montant de l’allocation.
+il doit en informer le service des allocations d’études et d’apprentissage (13) qui effectue la correction du montant de l’allocation.
 
 Chapitre II Conditions relatives à l’étudiant dépendant
 Art. 49 Conditions relatives à l’étudiant dépendant
@@ -621,9 +616,10 @@ Prêt de remplacement
 
 1 Si, en application de l’article 22 de la loi, un étudiant indépendant majeur ne peut pas bénéficier de l’allocation calculée d’après son revenu propre déterminant selon l’article 21 de la
 loi, le montant du prêt qui remplace cette allocation ne peut pas être supérieur à cette dernière.
-2 L’octroi de ce prêt est de la compétence du service des allocations d’études et d’apprentissage (12).
+2 L’octroi de ce prêt est de la compétence du service des allocations d’études et d’apprentissage (13).
+
 3 Lorsque le revenu déterminant du répondant de l’étudiant indépendant majeur dépasse le triple de la limite établie selon l’article 18 de la loi pour l’octroi d’une allocation complète, le
-service des allocations d’études et d’apprentissage(12) statue sur préavis de la commission des allocations spéciales.
+service des allocations d’études et d’apprentissage(13) statue sur préavis de la commission des allocations spéciales.
 4 Les dispositions de l’article 31 de la loi restent réservées.
 
 Chapitre IV Conditions relatives à l’étudiant marié
@@ -631,7 +627,7 @@ Art. 57(11) Conditions relatives à l’étudiant marié
 En cas de mariage ou de conclusion d’un partenariat enregistré avant ou durant la formation
 
 L’étudiant qui se marie ou qui se lie par un partenariat enregistré et qui, de ce fait, entend bénéficier d’une aide financière au titre de la loi doit informer le service des allocations
-d’études et d’apprentissage(12) de son changement d’état civil. Il est tenu de présenter toute attestation ou document justificatif utile concernant la situation financière (revenu et
+d’études et d’apprentissage(13) de son changement d’état civil. Il est tenu de présenter toute attestation ou document justificatif utile concernant la situation financière (revenu et
 fortune) de son ménage. Il communique également toutes les informations nécessaires à l’application de la loi, ainsi que tout changement intervenant dans sa situation familiale qui est
 de nature à modifier le calcul de son allocation.
 Art. 58(11) Conditions relatives à l’étudiant marié
@@ -663,8 +659,8 @@ Taxation d’office
 1 Le contribuable taxé d’office qui prétend à une allocation spéciale ou à un prêt de substitution doit accomplir les formalités suivantes :
 a) remplir ou compléter sa déclaration fiscale;
 b) l’envoyer ensuite à l’administration fiscale en joignant le document d’accompagnement qu’il devra au préalable solliciter du service des allocations d’études et
-d’apprentissage(12).
-2 Dès que l’administration fiscale a pu déterminer la situation financière réelle du contribuable, elle transmet au service des allocations d’études et d’apprentissage (12) le document
+d’apprentissage(13).
+2 Dès que l’administration fiscale a pu déterminer la situation financière réelle du contribuable, elle transmet au service des allocations d’études et d’apprentissage (13) le document
 d’accompagnement qui contient les renseignements nécessaires à l’examen de la demande par la commission des allocations spéciales.
 Art. 62 Allocation spéciale ou prêt de substitution
 Formation en cours d’emploi
@@ -677,13 +673,13 @@ Art. 63 Allocation spéciale ou prêt de substitution
 Candidats au doctorat
 
 1 Pour bénéficier des prestations de la loi, les candidats au doctorat doivent être immatriculés à l’université de Genève ou dans une université suisse.
-2 L’étudiant doit renseigner le service des allocations d’études et d’apprentissage (12) sur l’avancement de ses études. Les renseignements doivent être confirmés par son directeur de
+2 L’étudiant doit renseigner le service des allocations d’études et d’apprentissage (13) sur l’avancement de ses études. Les renseignements doivent être confirmés par son directeur de
 thèse.
 Art. 64 Allocation spéciale ou prêt de substitution
 Limites de revenu dépassées
 
 Selon l’article 27, alinéa 2, de la loi, une demande n’a pas à être transmise à la commission des allocations spéciales si les limites de revenu pour l’octroi d’une allocation sont
-dépassées.(2) Dès lors, le service des allocations d’études et d’apprentissage (12) :
+dépassées.(2) Dès lors, le service des allocations d’études et d’apprentissage (13) :
 a) notifie à l’étudiant une décision de refus;
 b) et l’informe qu’il peut demander à la commission des allocations spéciales un prêt spécial conformément à l’article 31 de la loi.
 Art. 65 Prêt de substitution
@@ -696,8 +692,8 @@ comme équivalente.
 Art. 66 Octroi conditionnel ou différé, refus d’allocations spéciales
 Champ d’application
 
-1 Pour les dossiers relevant initialement de la compétence du service des allocations d’études et d’apprentissage (12), celui-ci opère une préqualification relative aux critères fixés par
-l’article 28 de la loi. Dans la mesure où ces conditions sont applicables, le service des allocations d’études et d’apprentissage(12) transmet les dossiers pour décision à la commission
+1 Pour les dossiers relevant initialement de la compétence du service des allocations d’études et d’apprentissage (13), celui-ci opère une préqualification relative aux critères fixés par
+l’article 28 de la loi. Dans la mesure où ces conditions sont applicables, le service des allocations d’études et d’apprentissage(13) transmet les dossiers pour décision à la commission
 des allocations spéciales.
 2 Pour les dossiers relevant de la compétence de la commission des allocations spéciales, celle-ci se détermine en fonction des critères fixés à l’article 28 de la loi.
 Art. 67 Octroi conditionnel ou différé, refus d’allocations spéciales
@@ -713,13 +709,13 @@ Art. 68 Majorations pour charges de famille
 Référence fiscale
 
 1 La notion de charges de famille est celle qui est définie à l’article 31 de la loi générale sur les contributions publiques.
-2 Le service des allocations d’études et d’apprentissage (12) admet comme charges de famille celles qui ont été reconnues par l’administration fiscale cantonale.
+2 Le service des allocations d’études et d’apprentissage (13) admet comme charges de famille celles qui ont été reconnues par l’administration fiscale cantonale.
 Art. 69 Majorations pour charges de famille
-
 Ressources insuffisantes
 
 1 L’allocataire indépendant, marié ou lié par un partenariat enregistré ne peut être considéré comme disposant de ressources insuffisantes que si son revenu propre déterminant
 n’atteint pas, en raison de circonstances indépendantes de sa volonté, la limite fixée respectivement aux articles 21 et 24 de la loi pour l’octroi d’une allocation complète. (11)
+
 Prestations
 
 2 Dans l’hypothèse énoncée à l’alinéa 1, il bénéficie des prestations prévues à l’article 29, alinéa 2, de la loi.
@@ -759,10 +755,10 @@ Référence aux normes du barème d’octroi
 
 3 Selon que l’intéressé peut être assimilé à un étudiant dépendant, indépendant, marié ou lié par un partenariat enregistré, le calcul du montant du prêt est effectué conformément aux
 conditions d’octroi des allocations, définies dans la 3e partie de la loi et pro rata temporis. L’attribution de ce prêt est du ressort du service des allocations d’études et
-d’apprentissage(12).(11)
+d’apprentissage(13).(11)
 Transformation en allocation
 
-4 Le prêt est transformé en allocation, lorsque l’étudiant fournit au service des allocations d’études et d’apprentissage (12) la preuve qu’il a subi les examens visés à l’alinéa 1.
+4 Le prêt est transformé en allocation, lorsque l’étudiant fournit au service des allocations d’études et d’apprentissage (13) la preuve qu’il a subi les examens visés à l’alinéa 1.
 Art. 73 Prêts spéciaux
 Octroi
 
@@ -785,9 +781,9 @@ b) le prêt conditionnel (art. 28 de la loi).
 Prêts convertibles
 
 3 Le prêt prévu à l’article 30 de la loi et à l’article 71 du présent règlement est transformé en allocation d’études après réussite des examens, par décision du service des allocations
-d’études et d’apprentissage(12).
+d’études et d’apprentissage(13).
 4 Le prêt prévu à l’article 30 de la loi et à l’article 72 du présent règlement est transformé en allocation d’études si l’étudiant a subi les examens de maturité ou de diplôme. La décision
-incombe au service des allocations d’études et d’apprentissage (12).
+incombe au service des allocations d’études et d’apprentissage (13).
 Art. 75 Remboursement des prêts
 Modalités
 
@@ -806,7 +802,7 @@ b) 1 /5 du prêt pendant chacune des 3 années qui suivent.
 Art. 76 Remboursement des prêts
 Aménagement
 
-1 Lorsque le remboursement occasionne des difficultés financières à l’intéressé, le service des allocations d’études et d’apprentissage (12) peut échelonner le remboursement en
+1 Lorsque le remboursement occasionne des difficultés financières à l’intéressé, le service des allocations d’études et d’apprentissage (13) peut échelonner le remboursement en
 l’adaptant aux possibilités financières du débiteur.
 Cas de rigueur
 
@@ -824,7 +820,6 @@ Enseignement hors de Genève
 2 L’étudiant qui poursuit sa formation dans un établissement appartenant à la haute école spécialisée de Suisse occidentale, reçoit l’allocation à laquelle il a droit, augmentée de 20% si
 l’établissement est situé hors de Genève et pour autant qu’il n’existe pas à Genève une formation équivalente. Dans ce cas, l’allocation est de 30% s’il peut justifier qu’il a pris un
 logement sur le lieu de ses études.
-
 Art. 77 Montant des allocations
 Allocations pour le perfectionnement professionnel
 
@@ -850,7 +845,7 @@ L’article 78, alinéa 2, du présent règlement est applicable par analogie.
 Art. 80 Augmentation des allocations
 Justification relative au logement séparé
 
-L’étudiant visé à l’article 35, alinéas 1 à 3, de la loi doit justifier qu’il a pris un logement séparé en présentant au service des allocations d’études et d’apprentissage (12) une attestation
+L’étudiant visé à l’article 35, alinéas 1 à 3, de la loi doit justifier qu’il a pris un logement séparé en présentant au service des allocations d’études et d’apprentissage (13) une attestation
 de son logeur, indiquant le montant de son loyer et la durée de la location, ou un bail d’une régie d’immeubles.
 
 Titre III Modalités d’octroi des allocations et des prêts
@@ -859,11 +854,11 @@ Art. 81 Procédure d’examen
 Revenu du groupe familial
 
 1 Conformément à l’article 347, alinéa 2, 1 re phrase, de la loi générale sur les contributions publiques, l’administration fiscale cantonale communique au service des allocations d’études
-et d’apprentissage (12) les renseignements nécessaires à l’application des dispositions de l’article 38, alinéa 1, lettre a, et alinéa 3, de la loi concernant tant la situation financière de
+et d’apprentissage (13) les renseignements nécessaires à l’application des dispositions de l’article 38, alinéa 1, lettre a, et alinéa 3, de la loi concernant tant la situation financière de
 l’étudiant que celle de son répondant au sens de l’article 8 de la loi.
 Renseignements complémentaires
 
-2 Le service des allocations d’études et d’apprentissage (12) peut solliciter tout renseignement utile de services sociaux, officiels ou privés.
+2 Le service des allocations d’études et d’apprentissage (13) peut solliciter tout renseignement utile de services sociaux, officiels ou privés.
 Art. 82 Procédure d’examen
 Poursuite normale des études dans l’enseignement secondaire
 
@@ -904,9 +899,9 @@ Modalités de la procédure d’office
 
 Pour les étudiants inscrits dans l’un des établissements visés à l’article 6, alinéa 1, lettres a, b et c, de la loi, le droit à l’octroi automatique des allocations implique la procédure
 suivante : (6)
-a) au début de l’année scolaire ou académique, le service des allocations d’études et d’apprentissage (12) adresse, directement ou par l’entremise des établissements
+a) au début de l’année scolaire ou académique, le service des allocations d’études et d’apprentissage (13) adresse, directement ou par l’entremise des établissements
 d’enseignement, un questionnaire au répondant de l’étudiant, ou à celui-ci s’il est majeur;
-b) ce questionnaire, qui rappelle les conditions légales d’octroi, doit être retourné dûment complété au service des allocations d’études et d’apprentissage (12);
+b) ce questionnaire, qui rappelle les conditions légales d’octroi, doit être retourné dûment complété au service des allocations d’études et d’apprentissage (13);
 c) ce dernier contrôle si les conditions légales d’octroi sont réalisées. A cette fin, il prend notamment connaissance de la situation fiscale du répondant et de l’étudiant majeur,
 pour le calcul du montant de l’allocation;
 d) un avis de versement est adressé à l’étudiant ou à son répondant s’ils remplissent les conditions fixées à l’article 38, alinéa 1, de la loi;
@@ -917,20 +912,20 @@ Allocation sur demande
 
 1 Les étudiants inscrits dans l’un des établissements visés à l’article 6, alinéa 1, lettres d à f, ainsi qu’aux alinéas 2 et 3 de la loi, présentent par écrit une demande accompagnée de
 toutes les pièces justificatives. (6)
-2 Dans la règle et si la demande est de son ressort, le service des allocations d’études et d’apprentissage (12) notifie par écrit sa décision dans le mois qui suit la réception de toutes les
+2 Dans la règle et si la demande est de son ressort, le service des allocations d’études et d’apprentissage (13) notifie par écrit sa décision dans le mois qui suit la réception de toutes les
 pièces nécessaires à la détermination du droit aux prestations.
 
 Chapitre II Examen par la commission des allocations spéciales
 Art. 87 Examen par la commission des allocations spéciales
 1 Pour les demandes relevant de sa compétence, la commission des allocations spéciales prend sa décision sur la base du rapport établi à son intention par le service des allocations
-
-d’études et d’apprentissage(12). Ce rapport contient tous les éléments nécessaires à l’appréciation du cas.
+d’études et d’apprentissage(13). Ce rapport contient tous les éléments nécessaires à l’appréciation du cas.
 2 La commission des allocations spéciales se prononce, dans la règle, au plus tard dans le mois qui suit la réception du rapport du service des allocations d’études et
-d’apprentissage(12); elle n’est pas liée par les conclusions de la demande.
+
+d’apprentissage(13); elle n’est pas liée par les conclusions de la demande.
 3 Elle peut également exiger un rapport complémentaire.
 Notification des décisions
 
-4 Le service des allocations d’études et d’apprentissage (12) notifie, par écrit, à l’étudiant ou à son répondant toute décision que la commission des allocations spéciales prend en
+4 Le service des allocations d’études et d’apprentissage (13) notifie, par écrit, à l’étudiant ou à son répondant toute décision que la commission des allocations spéciales prend en
 application de la loi et du présent règlement.
 Art. 87A(3) Aides financières en matière d’apprentissage et de perfectionnement professionnel
 1 La commission des allocations spéciales peut donner un préavis au service concernant certaines demandes d’aides financières adressées en application de la troisième partie, titre I,
@@ -938,29 +933,16 @@ chapitre II, sections 4, 5 et 5A de la loi sur l’orientation, la formation pro
 2 Lors de l’examen des demandes mentionnées à l’alinéa 1, un représentant de l’office pour l’orientation, la formation professionnelle et continue, désigné par le Conseil d’Etat sur
 proposition du département, participe aux séances de la 3e sous-commission de la commission des allocations spéciales avec voix consultative. (8)
 
-Titre IV(4) Financement de l’allocation d’encouragement à la formation
+Titre IV(4) Commission des allocations d’études(14)
 Art. 87B(6) Commission des allocations d’études
 La troisième sous-commission est composée des membres énumérés à l’article 42, alinéa 1 de la loi, et des représentants suivants :
-a) 2 représentants des écoles genevoises de la haute école spécialisée de Suisse occidentale;
+a) 2 représentants des écoles genevoises de la Haute école spécialisée de Suisse occidentale;
 b) 1 représentant de l’institut d’études sociales ;
-c) 1 représentant de la direction du conservatoire de musique ou de l’institut Jaques-Dalcroze;
+c) 1 représentant de la direction du Conservatoire de musique ou de l’Institut Jaques-Dalcroze;
 d) 1 représentant du centre de formation professionnelle santé-social; (9)
 e) 1 assistant social;
 f) 2 représentants des étudiants.
-Art. 87C(6) Détermination des dépenses globales
-1 Les services compétents du département de l’instruction publique déterminent à la fin de chaque année les dépenses globales entraînées par le paiement des allocations
-d’encouragement à la formation prévues à l’article 36A de la loi et déterminent la part incombant au budget de l’Etat, conformément à l’article 36A, alinéa 3, lettre b, de ladite loi.
-2 Ils communiquent ces renseignements aux services financiers du département de la solidarité et de l’emploi (10) avant le 30 juin.
-Art. 87D(6) Détermination des dépenses à charge des caisses d’allocations familiales
-1 Les services financiers du département de la solidarité et de l’emploi (10) fixent la part des dépenses supportée par les caisses d’allocations familiales mentionnées à l’article 36A,
-alinéa 3, lettre b, de la loi et, le cas échéant, celle qui est à la charge des caisses visées à l’article 36A, alinéa 3, lettre c, de ladite loi. Ils reçoivent du Conseil d’Etat toute information
-nécessaire pour déterminer ces parts ainsi que les caisses concernées.
-2 Les caisses d’allocations familiales concernées sont informées, par écrit, du montant à leur charge et de son calcul avant le 30 septembre.
-3 Les montants dus doivent être versés, en trois fois au plus, jusqu’au 31 décembre aux services financiers du département de la solidarité et de l’emploi (10) qui les transfèrent sans
-délai au département de l’instruction publique.
-Art. 87E (6) Information des caisses d’allocations familiales
-Régulièrement, mais au moins une fois par an, le service des allocations d’études et d’apprentissage (12) fournit aux caisses d’allocations familiales les renseignements concernant les
-conditions d’octroi de l’allocation d’encouragement à la formation.
+[Art. 87C, 87D, 87E] (14)
 
 4e partie Organes d’exécution
 Titre I Service des allocations d’études et d’apprentissage(3)
@@ -999,16 +981,15 @@ tribunaux, conformément à l’article 80 de la loi fédérale sur la poursuite
 Art. 92 Coordination des sous-commissions des allocations spéciales
 1 Une instance de coordination est instituée afin d’assurer la cohérence de la pratique telle que présentée par l’article 43, alinéa 2, de la loi.
 2 Cette instance est constituée des trois présidents des sous-commissions des allocations spéciales prévues par la loi, ainsi que du directeur du service des allocations d’études et
-d’apprentissage(12).
+d’apprentissage(13).
 
 5e partie Dispositions diverses et finales
 Titre I Dispositions diverses
 Art. 93 Changement de situation
 Les faits nouveaux concernent notamment l’état civil, la nationalité ou le droit de cité, le domicile ou la situation de revenu et de fortune de l’étudiant allocataire et de son répondant
 légal, de même que le nombre des charges de famille et l’arrêt ou l’interruption des études. Ils doivent être sans retard déclarés par écrit au service des allocations d’études et
-d’apprentissage(12) qui calcule l’allocation selon la situation nouvelle (revenus, fortune, groupe familial notamment).
+d’apprentissage(13) qui calcule l’allocation selon la situation nouvelle (revenus, fortune, groupe familial notamment).
 Art. 93A(7) Voies de droit
-
 Réclamation
 
 1 L'étudiant ou l'étudiante qui conteste la décision prise à son égard doit, dans le délai de 30 jours dès la réception de cette décision, adresser une réclamation par écrit au service, avec
@@ -1073,13 +1054,16 @@ n.t. : 37/2, titre I de la quatrième partie, 88/1, 88/3, 90/1
 (d. : 87B-87D >> 87C-87E) 87B;
 n.t. : 2/1, 3, 4/3, 4/5, 7, 12/2, 14-15,
 21/1 phr. 1, 33/1, 37/2-3, 38/2 phr. 1, 59/1, 67/2, 74/1a, titre II de la troisième partie, 85, 86/1, 90
-7. n. : 16A, 93A; n.t. : 5/2, 5/4; a. : 19/3b
+7. 16A, 93A; n.t. : 5/2, 5/4; a. : 19/3b
 8. n.t. : 7/4, 14/2, 87A/2
 9. n.t. : 7/1j, 37/2c, 87B/d; a. : 7/1k, 7/2
 10. n.t. : rectification selon 7C/1, B 2 05 (87C, 87D)
 11. n.t. : 28, 46/1, 48/2c, 57, 58, 69/1, 69/3, 72/3, 74/1a, 74/1b, 78/2c, 90/3b
-12. n.t. : rectification selon 7C/1, B 2 05 (21/2, 30, 34/2, 34/3, 35, 45/1, 48/1, 48/2, 56/2, 56/3, 57, 61/1b, 61/2, 63/2, 64, 66/1, 68/2, 72/3, 72/4, 74/3, 74/4, 76/1, 80,
-81/1, 81/2, 85/a, 85/b, 86/2, 87/1, 87/2, 87/4, 87E, 92/2, 93)
+12. n.t. : 2°cons., 7A (note), 7A/1
+13. n.t. : rectification selon 7C/1, B 2 05 (21/2, 30, 34/2, 34/3, 35, 48/1, 48/2, 56/2, 56/3, 57, 61/1b, 61/2, 63/2, 64, 66/1, 68/2, 72/3, 72/4, 74/3, 74/4, 76/1, 80, 81/1,
+81/2, 85/a, 85/b, 86/2, 87/1, 87/2, 87/4, 87E, 92/2, 93)
+14. n.t. : titre IV de la 3 e partie;
+a. : 87C, 87D, 87E
 
 10.04.2002
 18.04.2002
@@ -1090,5 +1074,10 @@ n.t. : 2/1, 3, 4/3, 4/5, 7, 12/2, 14-15,
 28.02.200628.02.2006
 01.11.2006
 01.01.2007
+27.08.2008
+01.01.2009
 11.11.2008
 11.11.2008
+19.11.2008
+
+01.01.2009
