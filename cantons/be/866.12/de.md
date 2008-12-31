@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.12"
 title: "Verordnung über Zuschüsse für minderbemittelte Personen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101700/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19793"
 format: "pdf"
 ---
@@ -35,26 +35,26 @@ Ehepaare
 
 28 410 Franken
 
-Art. 2 [Fassung vom 29. 11. 2006]
+Art. 2 [Fassung vom 25. 2. 2009]
 Kinderzuschlag
 Der Kinderzuschlag gemäss Artikel 5 Absatz 1 des Zuschussdekrets [BSG 866.1] beträgt für
 a
 
 die ersten zwei Kinder je
 
-9 480 Franken
+9 780 Franken
 
 b
 
 zwei weitere Kinder je
 
-6 320 Franken
+6 520 Franken
 
 c
 
 die übrigen Kinder je
 
-3 160 Franken
+3 260 Franken
 
 Art. 3
 Vermögensfreibeträge
@@ -109,3 +109,5 @@ BAG 03–10, in Kraft am 1. 1. 2003
 BAG 04–88, in Kraft am 1. 1. 2005
 29.11.2006 V
 BAG 07–16, in Kraft am 1. 1. 2007
+25.2.2009 V
+BAG 09–30, in Kraft am 1. 1. 2009
