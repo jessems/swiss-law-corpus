@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "836.1"
-title: "Gesetz über die Familienzulagen an die selbständigerwerbenden Landwirte"
+title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/95643/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "pdf"
 ---
@@ -12,328 +12,745 @@ format: "pdf"
 836.1
 -1-
 
-Gesetz
-über die Familienzulagen an die
-selbständigerwerbenden Landwirte (FZSG)
-vom 6. Februar 1958
+Ausführungsgesetz
+zum Bundesgesetz über die Familienzul agen
+(AGFamZG)
+vom 11. September 2008
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
-willens, die Familie zu schützen, ihre Gründung, ihren Bestand und ihre Entwicklung zu fördern;
-erwägend, dass die Familienzulagen geeignet sind, die wirtschaftliche Sicherstellung der Familien der landwirtschaftlichen Selbständigerwerbenden zu
-gewährleisten und die moralische und geistige Erziehung sowie die berufliche
-Bildung ihrer Kinder zu fördern;
+eingesehen die Artikel 31 Absatz 3 und 42 Absatz 2 der Kantonsverfassung;
+eingesehen das Bundesgesetz über die Familienzulagen vom 24. März 2006
+(FamZG);
+eingesehen die Verordnung über die Familienzulagen vom 31. Oktober 2007
+(FamZV);
 auf Antrag des Staatsrates,
-beschliesst:
+verordnet:1
 
-1. Unterstellung
+1. Kapitel: Allgemeine Bestimmungen
+1. Abschnitt: Anwendungsbereich
 Art. 1
-Unterstellte Personen
+Zweck
+1
+Das vorliegende Gesetz regelt in Anwendung der Bundesgesetzgebung den
+Anspruch auf Leistungen in Form von Familienzulagen, für jedes Kind, für
+dessen Unterhalt eine dem Gesetz unterstehende Person aufkommen muss.
+2
+Die Bestimmungen des FamZG und des Allgemeinen Teils des Sozialversicherungsgesetzes (ATSG) sind anwendbar.
+Art. 2
+Unterstellung
+Diesem Gesetz unterstehen:
+a) die bei der AHV beitragspflichtigen Arbeitgeber;
+b) die Arbeitnehmer, deren Arbeitgeber nicht verpflichtet ist, AHV-Beiträge
+zu bezahlen;
+c) auf freiwilliger Grundlage die selbständigerwerbenden Personen nichtlandwirtschaftlicher Berufe, die verpflichtet sind, sich einer AHVAusgleichskasse anzuschliessen;
+d) die in der Landwirtschaft selbständigerwerbend tätigen Personen, die verpflichtet sind, sich einer AHV-Ausgleichskasse anzuschliessen;
+e) die nichterwerbstätigen Personen, die als solche in der AHV obligatorisch
+versichert sind.
+1
+
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gl eicher Weise für Mann oder Frau
+
+836.1
+-2-
+
+2. Abschnitt: Anspruchsberechtigte
+Art. 3
+Anspruchsberechtigte
+1
+Die dem Gesetz unterstellten Personen kommen in den Genuss der im vorliegenden Gesetz vorgesehenen Familienzulagen, sofern das Recht auf die
+Leistungen durch Artikel 4 FamZG begründet ist.
+2
+Das vorliegende Gesetz enthält zum Teil Bestimmungen, die weitergehende
+Leistungen ermöglichen als im FamZG vorgesehen.
+
+3. Abschnitt: Familienzulagen
+Art. 4
+Begriff, Zweck und Arten von Zulagen
+1
+Familienzulagen sind einmalige oder periodische Geldleistungen, die ausgerichtet werden, um die finanzielle Belastung durch ein oder mehrere Kinder
+teilweise auszugleichen.
+2
+Die Familienzulagen nach diesem Gesetz umfassen:
+a) die Geburtszulage;
+b) die Adoptionszulage;
+c) die Kinderzulage;
+d) die Ausbildungszulage;
+e) die Zusatzleistung ab dem dritten Kind;
+f) die Haushaltszulage des kantonalen Familienfonds.
+Art. 5
+Geburtszulage
+1
+Die Geburtszulage ist eine einmalige Leistung, die für jedes Kind gemäss
+den Bedingungen von Artikel 2 FamZV ausgerichtet wird.
+2
+Die Geburtszulage beträgt 2’000 Franken. Bei Mehrlingsgeburten beträgt
+diese Zulage pro Kind 3'000 Franken.
+Art. 6
+Adoptionszulage
+1
+Die Adoptionszulage ist eine einmalige Leistung, die für jedes minderjährige
+Kind unter den Bedingungen von Artikel 3 FamZV ausgerichtet wird, das zur
+späteren Adoption aufgenommen wird.
+2
+Die Adoptionszulage beträgt 2’000 Franken. Bei Mehrlingsadoptionen beträgt diese Zulage pro Kind 3'000 Franken.
+Art. 7
+Kinderzulage
+1
+Die Kinderzulage ist eine monatliche Geldleistung, die ab dem Geburtsmonat des Kindes bis zum Ende des Monat ausgerichtet wird, in dem das Kind
+das 16. Altersjahr vollendet; ist das Kind erwerbsunfähig, wird die Zulage bis
+zum vollendeten 20. Altersjahr ausgerichtet.
+2
+Die Kinderzulage beträgt 275 Franken pro Monat.
+Art. 8
+Ausbildungszulage
+1
+Die Ausbildungszulage ist eine monatliche Leistung, die ab dem Ende des
+Monats, in dem das Kind das 16. Altersjahr vollendet, bis zum Abschluss der
+
+836.1
+-3Ausbildung ausgerichtet wird, längstens jedoch bis zum Ende des Monats, in
+dem es das 25. Altersjahr vollendet.
+2
+Die Ausbildungszulage ist ebenfalls zu entrichten, wenn die Ausbildung vor
+dem 16. Altersjahr beginnt.
+3
+Die Ausbildungszulage beträgt 425 Franken pro Monat.
+Art. 9
+Zusatzleistung ab dem dritten Kind
+1
+Die Zusatzleistung zur Kinderzulage und/oder Ausbildungszulage ab dem
+dritten bezugsberechtigten Kind ist für die kinderreichen Familien bestimmt.
+Sie ist in die Kinderzulage oder in die Ausbildungszulage unter Berücksichtigung der Rangfolge des Kindes integriert.
+2
+Die Zusatzleistung ab dem dritten bezugsberechtigten Kind beträgt 100
+Franken pro Monat.
+Art. 10
+Haushaltszulage des kantonalen Familienfonds
+1
+Die Haushaltszulage des kantonalen Familienfonds ist eine jährliche Leistung, die im Monat Dezember an die Familien mit niedrigem Einkommen und
+Kinderlasten ausgerichtet wird, die ihren Wohnsitz im Kanton haben.
+2
+Die Haushaltszulage beträgt 1'350 Franken.
+Art. 11
+Ergänzende kommunale Zulage
+Die Gemeinden können auf dem Reglementsweg eine ergänzende Leistung
+zugunsten der Familien vorsehen.
+Art. 12
+Anpassung an die Teuerung
+Der Staatsrat passt die Beträge der in Artikel 4 Absatz 2 vorgesehenen Familienzulagen auf den gleichen Zeitpunkt und zum selben Prozentsatz an, wie es
+für den Bundesrat in Artikel 5 Absatz 3 FamZG vorgesehen ist.
+Art. 13
+Doppelbezug, Anspruchskonkurrenz, Unterhaltsbeitrag
+Die entsprechenden Artikel des FamZG sind anwendbar.
+Art. 14
+Vorausbezahlung der Familienzulagen
+1
+In schwierigen familiären Situationen wie Trennung oder Scheidung schiesst
+die Kasse desjenigen Elternteils, dessen Lohn der höhere ist, die Zulagen
+demjenigen Elternteil vor, bei dem die Kinder leben.
+2
+Die Kasse, die den Vorschuss leistet, klärt ab, welche Kasse zuständig ist
+und fordert gegebenenfalls den vorgeschossenen Betrag von ihr zurück.
+3
+Das kantonale Amt für Familienzulagen erteilt den Bezugsberechtigten sämtliche zur Bestimmung der zuständigen Kasse notwendigen Auskünfte.
+4
+Die Kasse kann die Familienzulagen einem geeigneten Dritten oder einer
+Behörde ausbezahlen, der oder die der berechtigten Person gegenüber gesetzlich oder sittlich unterstützungspflichtig ist oder diese dauernd fürsorgerisch
+betreut, sofern die berechtigte Person die Leistungen nicht für den eigenen
+Unterhalt oder für den Unterhalt von Personen, für die sie zu sorgen hat, verwendet oder dazu nachweisbar nicht im Stande ist.
+
+836.1
+-4-
+
+2. Kapitel: Familienzulageordnungen
+1. Abschnitt: Arbeitnehmer nichtlandwirtschaftlicher Berufe
+Art. 15
+Organisation
+1
+Die im Kanton tätigen Familienzulagekassen sind:
+a) die vom Staatsrat anerkannten Familienzulagekassen, die ihren Sitz im
+Kanton Wallis haben;
+b) die von AHV-Ausgleichskassen geführten Familienzulagekassen, die sich
+angemeldet haben;
+c) die vom Kanton errichtete Kantonale Familienzulagekasse.
+2
+Damit sie im Kanton tätig sein dürfen, haben die Kassen die nachfolgenden
+allgemeinen Bedingungen zu erfüllen:
+a) ihre Verwaltung hat vollkommen unabhängig von den Gründerverbänden
+sowie von den andern ihnen anvertrauten Aufgaben zu erfolgen;
+b) sie leisten die Zulagen und erheben die Beiträge, die im vorliegenden Gesetz vorgeschrieben sind;
+c) sie beteiligen sich an der Finanzierung des kantonalen Familienfonds;
+d) sie erheben den Beitrag an den Berufsbildungsfonds;
+e) sie beteiligen sich am Ausgleichsfonds;
+f) sie führen eine separate, vom Revisionsorgan als richtig bestätigte Buchhaltung über die gemäss der Walliser Gesetzgebung ausbezahlten Zulagen;
+g) sie verfügen über genügend gesetzliche Reserven, um die Auszahlung der
+Zulagen gemäss der Walliser Gesetzgebung zu gewährleisten;
+h) sie erstellen den Jahresbericht und die Statistiken gemäss den Weisungen
+des kantonalen Amtes für Familienzulagen.
+Art. 16
+
+Anerkennung der beruflichen und zwischenberuflichen
+Familienzulage kassen
+Die beruflichen und zwischenberuflichen Familienzulagekassen werden von
+Berufsverbänden für bestimmte Berufe oder von Arbeitgebern einer Berufsgruppe errichtet.
+2
+In der Regel kann für denselben Beruf nur eine einzige berufliche oder zwischenberufliche Kasse anerkannt werden.
+3
+Der Staatsrat kann jedoch in jedem Sprachgebiet des Kantons eine denselben
+Beruf betreffende Kasse anerkennen.
+4
+Die Familienzulagekassen haben eine getreue Geschäftsführung zu gewährleisten, die von einem Verwaltungsrat wahrgenommen wird, in welchem die
+Arbeitgeber und die Arbeitnehmer in angemessener Weise vertreten sind.
+5
+Die Anerkennung ist zudem an die Bedingung geknüpft, dass die Kassen die
+Auszahlung von Zulagen für mindestens 400 Kinder wahrnehmen.
+6
+Die anerkannten Familienzulagekassen stehen den Arbeitgebern des entsprechenden Berufs offen; es besteht für die Arbeitgeber keine Verpflichtung,
+Mitglieder der Gründerverbände zu werden.
+1
+
+Art. 17
+Anerkennungsantrag für die Familienzulagekassen
+1
+Die Familienzulagekassen, die anerkannt werden wollen, richten vor dem 1.
+September für das nachfolgende Jahr ein schriftliches Gesuch an den Staats-
+
+836.1
+-5rat. Dem Gesuch sind die Statuten und die notwendigen sachdienlichen Unterlagen gemäss den Artikeln 15 und 16 beizulegen.
+2
+Der Staatsrat erlässt einen Anerkennungsentscheid, der solange gilt, als die
+erforderlichen Bedingungen erfüllt sind.
+Art. 18
+Entzug der Anerkennung
+1
+Der Staatsrat kann den anerkannten Kassen eine angemessene Frist erteilen,
+um sich den Erfordernissen des vorliegenden Gesetzes anzupassen. Werden
+die Bedingungen nicht eingehalten, kann er den betroffenen Kassen die Anerkennung entziehen und die Auflösung der auf kantonaler Ebene errichteten
+Kassen anordnen, dies unter Vorbehalt der Straffolgen.
+2
+Die gesetzlichen Reserven gehen an die neuen Kassen oder, bei Fehlen von
+solchen, an die kantonale Familienzulagekasse.
+Art. 19
+
+Bewilligung der Tätigkeit der von AHV-Kassen geführten
+Familienzulagekassen
+1
+Die von AHV-Kassen geführten Familienzulagekassen melden sich vor dem
+1. September für das nachfolgende Jahr unter Einreichung eines schriftlichen
+Gesuchs, der Statuten und einer formellen Erklärung, wonach sie allen in Artikel 15 Absatz 2 festgelegten Anforderungen entsprechen, an.
+2
+Der Staatsrat erlässt einen Entscheid auf Grund der Feststellung, dass die
+Kasse sich angemeldet hat, um eine Tätigkeit im Kanton auszuüben. Dieser
+Entscheid gilt solange als die Situation unverändert bleibt.
+3
+Die von AHV-Kassen geführten Familienzulagekassen stehen nur Arbeitgebern offen, welche der AHV angeschlossen sind.
+Art. 20
+Entzug der Bewilligung
+1
+Der Staatsrat kann den im Kanton tätigen Kassen eine angemessene Frist
+erteilen, um sich den Erfordernissen des vorliegenden Gesetzes anzupassen.
+Werden die Bedingungen nicht eingehalten, kann er den betroffenen Kassen
+die Bewilligung entziehen und ihre Mitglieder einer anderen im Kanton zugelassenen Kasse zuweisen, dies unter Vorbehalt der Straffolgen.
+2
+Die nicht mehr zugelassenen Kassen überweisen ihre gesetzlichen Reserven
+an die neue Kasse.
+Art. 21
+Kantonale Familienzulagekasse
+1
+Es wird eine kantonale Familienzulagekasse in Form einer juristischen Person des öffentlichen Rechts errichtet. Sie wird von der Ausgleichskasse des
+Kantons Wallis verwaltet.
+2
+Die kantonale Kasse muss ihre Statuten vom Staatsrat genehmigen lassen
+und hat sämtlichen Anforderungen von Artikel 15 Absatz 2 zu entsprechen.
+Sie muss eine getreue Geschäftsführung gewährleisten, die von einem
+Verwaltungsrat wahrgenommen wird, in welchem die Arbeitgeber und die
+Arbeitnehmer paritätisch vertreten sind, und präsidiert durch einen Vertreter
+der Arbeitgeber.
+3
+Die kantonale Ausgleichskasse hat eine Auffangfunktion. Sie schliesst vorrangig die kantonale Verwaltung und die kantonalen Institutionen öffentlichen
+
+836.1
+-6Rechts an, sowie die Mitglieder, die keiner anerkannten, von einem beruflichen oder zwischenberuflichen Verband gegründeten Familienzulagekasse
+angeschlossen werden können.
+4
+Der Kanton Wallis hat der Kasse bei Bedarf das für den Betrieb notwendige
+Kapital zur Verfügung zu stellen, welches spätestens nach 15 Jahren rückzahlbar ist.
+Art. 22
+Zusammenschluss und Auflösung von Kassen
+Alle von den zuständigen Organen der Kassen gefällten Entscheide über einen
+Zusammenschluss oder eine Auflösung von Kassen sind unverzüglich dem
+Staatsrat zu melden.
+Art. 23
+Kassenzugehörigkeit
+1
+Jeder Arbeitgeber ist verpflichtet, sich für Familienzulagen einer Kasse anzuschliessen, sei es:
+a) an die anerkannte Familienzulagekasse seines Tätigkeitsbereiches;
+b) an die von seiner AHV-Kasse geführte Familienzulagekasse;
+c) an die kantonale Familienausgleichskasse als Auffangkasse wenn die unter
+den Buchstaben a und b aufgezählten Möglichkeiten nicht bestehen.
+2
+Die Kassen sind verpflichtet, dem kantonalen Amt für Familienzulagen in
+geeigneter Weise die Liste ihrer Mitglieder sowie alle nachfolgenden Veränderungen mitzuteilen.
+3
+Jeder Arbeitgeber, der keiner Kasse angeschlossen ist oder dessen Anschluss
+vom kantonalen Amt für Familienzulagen nicht anerkannt wird, hat sich innerhalb der festgesetzten Frist einer Kasse gemäss Absatz 1 anz uschliessen.
+4
+Bei Nichtbefolgung dieser Pflicht kann das kantonale Amt für Familienzulagen von Amtes wegen den Anschluss an eine geeignete Kasse anordnen.
+Art. 24
+Wechsel der Kasse
+1
+Kassenwechsel können ab Beitritt nur nach Ablauf einer Frist von zwei Jahren auf das Ende eines Kalenderjahres erfolgen.
+2
+Das Mitglied einer anerkannten Familienzulagekasse kann zu der von seiner
+AHV-Kasse geführten Familienzulagekasse wechseln.
+3
+Das Mitglied einer von seiner AHV-Kasse geführten Familienzulagekasse
+kann zu der für seinen Beruf anerkannten Familienzulagekasse, oder zu einer
+anderen von seiner neuen AHV-Kasse geführten Familienzulagekasse wechseln.
+4
+Das Mitglied der kantonalen Familienausgleichskasse kann zu der für seinen
+Beruf anerkannten Familienzulagekasse oder zu der von seiner AHV-Kasse
+geführten Familienzulagekasse wechseln.
+Art. 25
+Beiträge
+1
+Die Beiträge werden von den Kassen in Prozenten der der AHV unterstellten
+Löhne festgesetzt und erhoben.
+2
+Die Beiträge werden so festgesetzt, dass sie ausschliesslich die Familienzulagen, die Deckung der Verwaltungskosten der Kasse, den Ausgleichsfonds
+und die Schaffung eines gesetzlichen Reservefonds finanzieren.
+
+836.1
+-73
+
+Die Arbeitnehmer beteiligen sich an der Finanzierung der Familienzulagen
+mit einem Beitrag von 0.3 Prozent der Löhne.
+4
+Die Beitragsansätze der Arbeitgeber sind von der Finanzstruktur der Kassen
+abhängig, d.h. von der Summe der ausgerichteten Zulagen im Verhältnis zum
+Total der Löhne. Sie müssen zwischen 2.5 und 4.5 Prozent der Löhne festgesetzt werden.
+5
+Jede Beitragserhöhung aufgrund von Anpassungen, die entweder nicht vorgesehen waren oder über den vom Bund vorgesehenen Minimalbeträgen liegen, wird von Arbeitgebern und -nehmern paritätisch übernommen.
+6
+Die Verwaltungskosten der Kassen, welche im Beitragssatz enthalten sind,
+dürfen 0.4 Prozent der Löhne nicht übersteigen.
+7
+Der Beitrag an den Familienfonds wird zusätzlich zu den Beiträgen von Absatz 2 erhoben.
+8
+Die Kassen sind befugt, bei den Arbeitgebern zusätzlich den
+Ausbildungsbeitrag für den kantonalen Berufsbildungsfonds zu erheben.
+9
+Die Familienzulagekassen können zugunsten ihrer Berufsverbände weitere
+Beiträge erheben.
+Art. 26
+Arbeitnehmer nicht beitrags pflichtiger Arbeitgeber
+1
+Die Arbeitnehmer, deren Arbeitgeber nicht verpflichtet ist, Beiträge gemäss
+AHVG zu bezahlen, werden der kantonalen Familienzulagekasse angeschlossen.
+2
+Die Arbeitnehmer nicht beitragspflichtiger Arbeitgeber bezahlen den Beitrag
+des Arbeitgebers und denjenigen des Arbeitnehmers.
+Art. 27
+Reservefonds
+1
+Der gesetzliche Reservefonds muss den in der FamZV festgesetzten Normen
+entsprechen.
+2
+Wenn der gesetzliche Reservefonds das in der FamZV vorgesehene Maximum übersteigt, müssen die Kassen den Beitragsansatz der Arbeitgeber senken.
+3
+Die Reserven sind so anzulegen, dass die Kassen im erforderlichen Zeitpunkt
+die geschuldeten Familienzulagen auszahlen können.
+4
+Die statutarischen Reserven der Kassen dürfen nicht durch Beiträge finanziert werden.
+5
+Die Familienzulagekassen, die ihren Sitz ausserhalb des Kantons haben,
+müssen in ihrer Buchhaltung die Reserven, die für die Auszahlung der Familienzulagen im Kanton notwendig sind, separat ausweisen.
+Art. 28
+Arbeitgeberkontrolle
+1
+Die Kassen führen, mindestens gemäss den Erfordernissen der für die AHV
+anwendbaren Weisungen, regelmässig Kontrollen über die von ihren Mitgliedern vorgelegten Abrechnungen durch.
+2
+Die anerkannten Familienzulagekassen können von den AHV-Kassen gegen
+Entschädigung deren Berichte zu den Arbeitgeberkontrollen erhalten.
+
+836.1
+-8Art. 29
+Revision der Kassen
+1
+Jede Kasse wird jährlich durch ein gemäss den Weisungen des kantonalen
+Amtes für Familienzulagen zugelassenes Revisionsorgan revidiert. Dem Amt
+ist ein ausführlicher Bericht zu liefern.
+2
+Die Revision umfasst auch eine Prüfung der Anwendung der Walliser Gesetzgebung sowie die Richtigkeit der statistischen Angaben, welche die Familienzulagekassen zu liefern haben.
+
+2. Abschnitt:
+
+Selbständigerwerbende nichtlandwirtschaftlicher
+Berufe
+
+Art. 30
+Kassenzugehörigkeit
+Die Familienzulagekassen müssen in ihren Statuten die Möglichkeit vorsehen,
+selbständigerwerbende Personen in nichtlandwirtschaftlichen Berufen anzuschliessen und dazu die entsprechenden Bestimmungen festlegen.
+Art. 31
+Beiträge - Zulagen
+1
+Die Statuten der Kassen, denen selbständigerwerbende Personen angeschlossen sind, legen die Bestimmungen betreffend die zu leistenden Beiträge fest.
+2
+Der auf dem AHV-pflichtigen Einkommen aus selbständiger Erwerbstätigkeit berechnete Beitragssatz wird in den Grenzen des Artikels 25 Absatz 4
+festgesetzt.
+3
+Die Artikel 4 bis 14 kommen für die Zulagen zur Anwendung. Die Zulagen
+werden subsidiär zur Zulageordnung für die Arbeitnehmer ausbezahlt.
+
+3. Abschnitt: Landwirtschaftliche Arbeitnehmer
+Art. 32
+Ergänzende Zulagen
+1
+Die landwirtschaftlichen Arbeitnehmer haben Anrecht auf die Familienzulagen gemäss dem Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG).
+2
+Der Kanton entrichtet den landwirtschaftlichen Arbeitnehmern:
+a) eine ergänzende Zulage mit dem Zweck, den Unterschied zwischen den in
+Artikel 7 und 8 festgelegten Zulagen und denjenigen nach Bundesrecht
+auszugleichen, unter Berücksichtigung der Haushaltszulage und des Zuschlags für Berggebiete;
+b) eine Geburtszulage oder eine Adoptionszulage entsprechend den Artikeln 5
+und 6 dieses Gesetzes.
+Art. 33
+Finanzierung
+Die finanzielle Deckung und die Verwaltungskosten werden vom Kanton
+übernommen.
+Art. 34
+Verwaltung
+Die Auszahlung der ergänzenden Leistungen an die landwirtschaftlichen Ar-
+
+836.1
+-9beitnehmer wird der Ausgleichskasse des Kantons Wallis übertragen. Sie wird
+für diese Aufgabe entschädigt.
+
+4. Abschnitt: Selbständigerwerbende Landwirte
+Art. 35
+Selbständigerwerbende Landwirte
 1
 Dem vorliegenden Gesetz sind unterstellt:
 a) die im Wallis wohnhaften Selbständigerwerbenden, welche im Kanton ihre
 Haupttätigkeit der Landwirtschaft widmen;
 b) die im Wallis wohnhaften Arbeitnehmer, die nebenberuflich im Kanton
-einen nennenswerte, selbständige Tätigkeit in der Landwirtschaft ausüben.
+eine nennenswerte selbständige Tätigkeit in der Landwirtschaft ausüben.
 2
-Die Begriffsbestimmungen: landwirtschaftliche Betriebsleiter, hauptberufliche und selbständige Tätigkeit werden in der Vollzugsverordnung näher umschrieben.
-
-2. Familienzulagen
-Art. 2
-Bezugsberechtigte
-Die Personen, welche dem vorliegenden Gesetz unterstellt sind, haben während der Dauer ihrer Tätigkeit als Selbständigerwerbende Anspruch auf Familienzulagen.
-Art. 32,4
-Anspruchsberechtigte Kinder
+Die Begriffe landwirtschaftliche Betriebsleiter, hauptberufliche und selbständige Tätigkeit werden in der Verordnung näher umschrieben.
+Art. 36
+Ergänzende Zulagen
 1
-Anspruch auf Familienzulagen geben:
-a) Kinder verheirateter Eltern;
-b) Kinder unverheirateter Eltern sowie Stief- und Adoptivkinder;
+Die selbständigerwerbenden Landwirte haben Anrecht auf die Familienzulagen gemäss dem Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG).
+2
+Die selbständigerwerbenden Landwirte erhalten:
+a) eine ergänzende Zulage mit dem Zweck, den Unterschied zwischen den in
+Artikel 7 und 8 festgelegten Zulagen und denjenigen nach Bundesrecht
+auszugleichen, unter Berücksichtigung des Zuschlags für die Berggebiete;
+b) eine Geburtszulage oder eine Adoptionszulage entsprechend den Artikeln 5
+und 6 dieses Gesetzes.
+Art. 37
+Finanzierung
+Die finanzielle Deckung inklusive Verwaltungskosten erfolgt durch:
+a) die Beiträge der unterstellten Personen, die höchstens 25 Prozent des geschuldeten AHV-Beitrags betragen;
+b) die Subvention des Kantons, die bezweckt, die von den Beiträgen der unterstellten Personen nicht gedeckten Ausgaben zu decken;
+c) die Erträge aus dem Vermögen der Kasse.
+Art. 38
+Vorbehalt des Subventionsgesetzes
+Die Vorschriften des kantonalen Subventionsgesetzes sind für die im vorliegenden Gesetz vorgesehenen Subventionen anwendbar, sofern dieses nicht
+ausdrücklich abweicht.
+Art. 39
+Familienzulagekasse für die selbständigerwerbenden Landwirte
+1
+Die Familienzulagekasse für die selbständigerwerbenden Landwirte (FZSKasse) ist eine selbständige öffentliche Anstalt. Sie ist eine juristische Person
+und verfügt über ihr eigenes Vermögen.
+2
+Die Verwaltung der FZS-Kasse ist der AHV-Ausgleichskasse des Kantons
+Wallis anvertraut.
+3
+Die Organisation, die Aufsicht und die Verantwortlichkeit ist durch das Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversi-
 
 836.1
--2c) Pflegekinder des Bezugsberechtigten, die dieser unentgeltlich zur dauernden Pflege und Erziehung zu sich genommen hat;
-d) Geschwister des Bezugsberechtigten, für deren Unterhalt er in überwiegendem Masse aufzukommen hat.
-2
-Die Zulagen werden für Kinder bis zum vollendeten 16. Altersjahr ausgerichtet, gleichgültig, ob sie mit Bezugsberechtigten in Hausgemeinschaft leben
-oder nicht. Der Anspruch auf Zulagen dauert für Kinder, die infolge einer
-Krankheit oder eines Gebrechens erwerbsunfähig sind, bis zum vollendeten
-20. Altersjahr, und für Kinder, die in Ausbildung begriffen sind, bis zum vollendeten 25. Altersjahr.
-Art. 42,3,4,6 Art der Zulagen
-1
-Die Familienzulagen an die selbständigerwerbenden Landwirte umfassen:
-– eine Kinderzulage (KZ), die für das dritte und die folgenden Kinder erhöht
-ist;
-– eine Zulage für berufliche Ausbildung (ZBA) für Kinder ab Beginn ihres
-16. Altersjahres bis zum erfüllten 25. Altersjahr, die ab Ende ihrer obligatorischen Schulpflicht ein Studium absolvieren oder sich in einer Berufslehre
-befinden;
-– eine Geburts- oder Aufnahmezulage.
-2
-Der Mindestbetrag der Kinderzulage (KZ) wird pro Kind und Monat ab
-1. Januar 2002 auf 130 Franken festgesetzt.
-Für die ersten zwei Kinder: KZ
-130 Franken
-Ab dem dritten Kind:
-KZ + Erhöhung = Total
-130 + 84
-= 214 Franken
-3
-Der Mindestbetrag der Zulage für berufliche Ausbildung (ZBA) wird pro
-Kind und Monat ab 1. Januar 2002 auf 230 Franken festgesetzt.
-Für die ersten zwei Kinder : ZBA
-230 Franken
-Ab dem dritten Kind :
-ZBA + Erhöhung = Total
-230 + 84
-= 314 Franken
+- 10 cherung sowie durch das Reglement betreffend die Ausgleichskasse des Kantons Wallis und die AHV-Zweigstellen geregelt.
 4
-Für die Erhöhung werden nur die bezugsberechtigten Kinder in Betracht
-gezogen.
-5
-Bei der Geburt eines Kindes oder bei der Aufnahme eines Kindes zum Zwecke der Adoption, das sein 18. Altersjahr noch nicht erfüllt hat, wird eine Zulage (GZ) von mindestens 1500 Franken ab 1. Januar 2002 ausgerichtet. Diese
-Zulage wird pro Kind bei Mehrgeburten oder bei Aufnahme mehrerer Kinder
-um 50 Prozent erhöht.
-6
-Die Zulagen müssen gleichzeitig und in der gleichen Proportion angepasst
-werden, wie die für die Arbeitnehmer vorgesehenen Zulagen gemäss Artikel 8
-Absatz 7 FZAG.
-Die Änderung über die Anpassung der Zulagen wird ab Beginn eines Kalenderjahres in Kraft treten.
-7
-Die unter den obigen Absätzen 2 und 3 festgesetzten Zulagen werden nur in
-jenem Umfang gewährt, als sie zusammen mit den Bundeszulagen die in Anwendung des FZAG ausgerichteten Zulagen nicht übersteigen.
-
-836.1
--3Art. 5
-Begriff der Familienzulage
-1
-Die Familienzulage ist eine Sozialleistung, die unabtretbar und unpfändbar
-ist. Die Berechnung der Familienzulage und die Zahlungsart werden in der
-Vollzugsverordnung festgelegt.
-2
-Die Kasse wird dafür besorgt sein, dass die Familienzulage für den Unterhalt
-des anspruchsberechtigten Kindes verwendet wird.
-Art. 6
-Doppelbezug
-Die Familienzulage wird kraft des vorliegenden Gesetzes nur dann geschuldet,
-wenn das Kind auf Grundlage des kantonalen Familienzulagegesetzes vom
-20. Mai 1949 oder der Bundesgesetzgebung betreffend die Arbeitnehmer nicht
-bereits eine solche in mindestens gleich hohem Betrag bezieht.
-
-3. Finanzierung
-Art. 7
-Einnahmen
-Die Aufwendungen, die sich durch das vorliegende Gesetz ergeben, werden
-gedeckt:
-a) durch die Beiträge der unterstellten Personen;
-b) durch die Beiträge der juristischen Personen;
-c) durch die Zuschüsse des Staates.
-Art. 8
-Beiträge der Unterstellten
-1
-Die dem vorliegenden Gesetz unterstellten Personen sind verpflichtet, einen
-Beitrag zu entrichten; dieser wird in Prozenten des aus selbständiger Erwerbstätigkeit erzielten und gemäss Gesetz über die Alters- und Hinterbliebenenversicherung (AHV) massgebenden Einkommens berechnet.
-2
-Ist der Unterstellte nicht AHV-beitragspflichtig, so wird das in der Vollzugsverordnung für solche Fälle vorgesehene Einkommen berücksichtigt. Der
-Beitrag wird auf einer ähnlichen Grundlage berechnet wie jener, der im ersten
-Absatz vorgesehen ist.
-3
-Die Beitragspflicht beginnt für die unterstellten Personen am ersten Tage des
-Jahres, welches der Vollendung ihres 20. Altersjahres folgt. Sie besteht solange als die Interessenten gemäss AHV-Ordnung beitragspflichtig sind.
-Art. 9
-Zahlung der Beiträge, Erlass
-Das Verfahren der Beitragserhebung wird in der Vollzugsverordnung bestimmt. In ihm sind die Bedingungen festgehalten, welche für den Erlass der
-Beiträge insbesondere an Personen die schwere Familienlasten haben oder
-hatten, massgebend sind.
-Art. 102
-Beitrag der juristischen Personen
-1
-Die juristischen Personen des Privatrechts, die im Wallis einen Landwirtschaftsbetrieb führen, sind verpflichtet, einen Beitrag zu leisten; er wird im
-Verhältnis zu den bewirtschafteten Oberflächen und zu dem im
-
-836.1
--4Jahresdurchschnitt gehaltenen Viehbestand berechnet. Für die Schätzung des
-landwirtschaftlichen Einkommens ist Artikel 28 des Finanzgesetzes vom
-6. Februar 1960 anwendbar.
-2
-Der Beitrag, den die juristischen Personen auf das landwirtschaftliche Einkommen zu leisten haben, wird innert der Grenzen des Beitrages festgesetzt,
-den die natürlichen, dem vorliegenden Gesetze unterstellten Personen, schulden.
-Art. 116
-Beitragsansatz
-1
-Der Beitragsansatz zu Lasten der natürlichen Personen beträgt 25 Prozent
-des AHV-Beitrages ab 1. Januar 2002.
-2
-Aufgrund der Entwicklung der Leistungskosten kann der Staatsrat den Beitragsansatz anpassen.
-Art. 122
-Beitrag des Staates
-Der Grosse Rat bewilligt jedes Jahr den für die Finanzierung erforderlichen
-Betrag. Er kann zu diesem Zwecke die Erhebung eines Zusatzrappens zur
-Kantonssteuer vorsehen, welcher die in Artikel 3, Absatz 2 des Finanzgesetzes
-vom 6. Februar 1960 vorgesehenen Höchstbeträge nur um höchstens 10%
-überschreiten darf.
-Art. 12bis5 Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind
-auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben
-nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes
-nicht entgegenstehen.
-
-4. Verwaltung
-Art. 13
-Kantonale Familienausgleichskasse: a) Aufgaben
-1
-Der Bezug der Beiträge und die Zahlung der Familienzulagen werden durch
-die kantonale Familienausgleichskasse besorgt.
-2
-Die erhobenen Beiträge und die Staatszuschüsse sind ausschliesslich zu verwenden für die Zahlung der Familienzulagen, die Deckung der Verwaltungskosten der Kasse und die Errichtung eines Reservefonds.
-Art. 14
-b) Rechtsnatur
-Die kantonale Familienausgleichskasse ist eine juristische Person des öffentlichen Rechts. Sie ist selbständig und ihre Organisation wird durch ein vom
-Staatsrat erstelltes Reglement bestimmt.
-Art. 15
-Rechtskraft
-Die Kassenverfügungen, die innert 30 Tagen nach ihrer Zustellung nicht Gegenstand einer Beschwerde bilden, werden vollstreckbaren, gerichtlichen Urteilen im Sinne von Artikel 80, Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
-
-836.1
--5Art. 163
-Verrechnung - Verjährung
-1
-Die Kasse kann Familienzulagen und geschuldete Beiträge verrechnen.
-2
-Der Anspruch auf Bezahlung der einzelnen Zulagen verjährt nach zwei Jahren. Die Beitragsforderungen verjähren in fünf Jahren.
-Art. 17
+Die FZS-Kasse muss die Beiträge einkassieren und die Zulagen den selbständigerwerbenden Landwirten zahlen.
+Art. 40
 Reservefonds
 1
-Die Kasse wird einen Reservefonds schaffen, der durch die Aktivsaldi der
-Jahresrechnungen durch Schenkungen und Vermächtnisse gespiesen wird.
+Der gesetzliche Reservefonds muss den in der FamZV festgesetzten Normen
+entsprechen.
 2
-In der Regel darf der Reservefonds den durchschnittlichen Jahresbetrag der
-während der letzten zwei Jahre bezahlten Familienzulagen nicht überschreiten.
+Wenn der gesetzliche Reservefonds das in der FamZV vorgesehene Maximum übersteigt, wird vorerst die kantonale Subvention reduziert und nachher
+die Beiträge der unterstellten Personen.
 3
-Der Reservefonds dient zur Deckung allfälliger Defizite und zur Verbesserung der Kassenleistungen.
+Der Staatsrat passt die Beiträge der unterstellten Personen so an, dass die in
+Absatz 1 vorgegebenen Ziele innerhalb von zehn Jahren nach Inkrafttreten des
+Gesetzes erreicht werden.
+4
+Die Reserven sind so anzulegen, dass die Kassen jederzeit die geschuldeten
+Familienzulagen auszahlen können.
 
-4.bis Kantonaler Familienfonds
-Art. 17bis4 Familienfonds
-Die kantonale FZS-Kasse beteiligt sich an der Finanzierung des «Kantonalen
-Familienfonds». Ihr Beitrag darf die 0,2 Prozent der an die AHV entrichteten
-landwirtschaftlichen Löhne nicht übersteigen.
+5. Abschnitt:
 
-5. Rekursbehörde
-Art. 181,3 Rekursbehörde
+Nichterwerbstätige und Personen mit geringer
+Erwerbstätigkeit
+
+Art. 41
+Zulagen
 1
-Die von der Kasse in Anwendung des vorliegenden Gesetzes erlassenen Verfügungen können innert dreissig Tagen seit ihrer Zustellung Gegenstand einer
-Beschwerde an das kantonale Versicherungsgericht sein.
+Das FamZG regelt das Recht auf Familienzulagen der nichterwerbstätigen
+Personen, die als solche obligatorisch bei der AHV versichert sind.
 2
-Das kantonale Versicherungsgericht wird das Verfahren gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung regeln.
-Art. 191
-Rechtskraft
-Entscheide des kantonalen Versicherungsgerichtes werden vollstreckbaren
-gerichtlichen Urteilen im Sinne von Artikel 80, Absatz 2, des Bundesgesetzes
-über Schuldbetreibung und Konkurs gleichgestellt.
+Die erwerbstätigen Personen, die keinen Anspruch auf Familienzulagen auf
+Grund von Artikel 13 Absatz 3 FamZG haben, können sie als Nichterwerbstätige im Sinne des Artikels 19 FamZG beziehen.
+3
+Dadurch haben diese Personen, insofern sie ihren Wohnsitz im Kanton haben, Anrecht auf die in Artikel 5 bis 10 vorgesehenen Familienzulagen.
+Art. 42
+Finanzierung
+Die Beträge der an nichterwerbstätige Personen ausbezahlten Familienzulagen
+und die Verwaltungskosten werden gemäss dem Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale
+und berufliche Eingliederung zwischen dem Kanton und den Gemeinden aufgeteilt.
+Art. 43
+Verwaltung
+Die Verwaltung der Zulagen an die nichterwerbstätigen Personen ist der Ausgleichskasse des Kantons Wallis übertragen. Sie wird für diese Aufgabe entschädigt.
 
-6. Strafbestimmungen
-Art. 201
-Ordnungsbusse
+3. Kapitel: Kantonaler Familienfonds
+Art. 44
+Zweck
 1
-Die Kasse kann mit einer Ordnungsbusse bis höchstens Fr. 50.— belegen
-denjenigen, der sich weigert, die für die Beitragsfestsetzung erforderlichen
-Auskünfte zu erteilen oder denjenigen welcher der Rückerstattung unrechtmässig bezogener Leistungen böswillig nicht nachkommt.
-2
-Die Kassenverfügung wird rechtskräftig, sofern sie innert der gesetzlichen
-Frist nicht Gegenstand einer Beschwerde an das kantonale Versicherungsgericht war.
+Unter der Bezeichnung „Kantonaler Familienfonds“ besteht ein Spezial-
 
 836.1
--6Art. 21
-Übertretungen
-1
-Wer durch unwahre oder unvollständige Angaben für sich oder einen andern
-eine Familienzulage erwirkt, die ihm nicht zukommt, oder wer die Beitragspflicht ganz oder teilweise umgeht, wird mit einer Busse von Fr. 10.– bis
-Fr. 500.– bestraft.
+- 11 fonds. Dieser Fonds untersteht der Aufsicht des Kantons und bildet Gegenstand der Verordnung.
 2
-Wer in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder diese
-verweigert, sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht, wird mit einer Busse bis
-zu höchstens Fr. 100.— bestraft.
+Der Fonds bezweckt, alleinstehenden Personen oder Ehepaaren mit bescheidenem Einkommen und Kinderlasten, die ihren Wohnsitz im Kanton haben,
+eine Sozialhilfe in Form einer Haushaltszulage zu gewähren.
+Art. 45
+Anspruchsberechtigte
+1
+Zulagen aus dem Fonds können an alleinstehende Personen oder an Ehepaare
+mit Kinderlasten ausgerichtet werden, die ihren Wohnsitz im Kanton haben
+und deren Einkommen die vom Staatsrat festgelegten Grenzen nicht übersteigt.
+2
+Die Berechnung des massgeblichen Einkommens erfolgt auf gleiche Weise
+wie für die individuelle Verbilligung der Krankenkassenprämien der Grundversicherung.
 3
-Wird die Widerhandlung im Verwaltungsbetrieb einer juristischen Person
-oder einer Kollektiv- oder Kommanditgesellschaft begangen, so finden die
-Strafbestimmungen auf die Personen Anwendung, welche für sie gehandelt
-haben oder hätten handeln sollen.
-4
-Im Rückfall kann der Höchstbetrag der Busse verdoppelt werden.
-Art. 22
-Zuständige Behörde
-Für die Verfolgung und die Beurteilung der Übertretungen ist der Vorsteher
-des Departementes zuständig, dem die kantonale Familienausgleichskasse
-unterstellt ist. Der Rekurs an den Staatsrat bleibt vorbehalten.
+Die vom Staatsrat festgelegten Grenzen entsprechen einem Prozentsatz derjenigen die bei der individuellen Verbilligung dieser Krankenkassenprämien
+der Grundversicherung angewendet werden.
+Art. 46
+Finanzierung
+1
+Der kantonale Familienfonds wird finanziert durch:
+a) die jährlichen Beiträge der vom Kanton zugelassenen Familienzulagekassen, berechnet in Prozenten der von ihren angeschlossenen Mitgliedern deklarierten AHV-Löhne;
+b) ein jährlicher Beitrag der kantonalen Familienzulagekasse für die selbständigerwerbenden Landwirte, berechnet in Prozenten der AHV-pflichtigen
+landwirtschaftlichen Löhne;
+c) die Erträge aus dem Vermögen;
+d) Schenkungen und Vermächtnisse.
+2
+Der jährlich vom Staatsrat festgelegte Beitragssatz darf 0.2 Prozent der deklarierten AHV-Löhne nicht übersteigen.
+Art. 47
+Reservefonds
+Der gesetzliche Reservefonds muss den in der FamZV festgesetzten Normen
+entsprechen.
+Art. 48
+Verwaltung
+Die Verwaltung des Fonds wird der Ausgleichskasse des Kantons Wallis
+übertragen. Sie wird für diese Aufgabe entschädigt.
 
-7. Schluss- und Übergangsbestimmungen
-Art. 23
-Kostenlose Auskunftserteilung
-Die Familienausgleichskassen, die Verwaltungsabteilungen des Staates und
-der Gemeinden, sowie die dem Gesetze unterstellten Personen sind verpflichtet, alle für die Anwendung des vorliegenden Gesetzes erforderlichen Auskünfte unentgeltlich zu erteilen.
-Art. 24
-Vollzug und Kontrolle
+4. Kapitel: Ausgleichsfonds
+Art. 49
+Ausgleich
 1
-Der Staatsrat wird mit dem Vollzug des vorliegenden Gesetzes betraut. Er
-erlässt eine Vollzugsverordnung, die dem Grossen Rate zur Genehmigung zu
-unterbreiten ist.
+Zwischen den vom Kanton zugelassenen Familienzulagekassen werden die
+Ausgaben in Zusammenhang mit der Leistung von Familienzulagen ausgeglichen.
 2
-Der Staatsrat überwacht die Tätigkeit der kantonalen Familienausgleichskasse.
-Art. 25
-Inkrafttreten
-1
-Der Anspruch auf Familienzulagen, die auf Grund des vorliegenden Gesetzes
-zu zahlen sind, entsteht spätestens sechs Monate nach dessen Inkrafttreten.
-2
-Das vorliegende Gesetz ist der Volksabstimmung zu unterbreiten. Der
-Staatsrat wird dessen Inkrafttreten auf spätestens sechs Monate nach der Annahme festsetzen.
-Also angenommen in zweiter Lesung, in der Sitzung des Grossen Rates zu
-Sitten, den 6. Februar 1958.
-Der Präsident des Grossen Rates: P. de Courten
-Die Schriftführer: A. Imsand, A. Luisier
+Der Ausgleich basiert auf dem Finanzierungssatz, welcher dem Betrag der
 
 836.1
--7Titel und Änderungen
-G über die Familienzulagen an die selbständigerwerbenden Landwirte vom 6. Februar 1958
-1
-G betreffend die Einsetzung des kant. Versicherungsgerichtes als Rekursbehörde auf dem Gebiete
-der Familienzulagen vom 13. Mai 1960: n.W.: Art.
-18-20
-2
-Änderung vom 14. November 1969: n.W.: Art. 3,
-4, 10, 12
+- 12 während des Jahres auf Grund des Gesetzes ausbezahlten Familienzulagen,
+dividiert durch die Summe der AHV-beitragspflichtigen Löhne, entspricht.
 3
-Änderung vom 27. Juni 1986: n.W.: Art. 4, 16, 18
+Wenn ihr Finanzierungssatz höher ist als der durchschnittliche Satz aller
+Kassen, hat die Kasse Anspruch auf Subventionen; andernfalls muss sie einen
+Beitrag in den Ausgleichsfonds einzahlen.
 4
-Änderung vom 31. Januar 1992: n.: Art. 17bis ;
-n.W.: art. 3, 4
+Der Finanzierungssatz, der für eine Kasse bei der Berechnung des Ausgleichs berücksichtigt wird, beträgt höchstens 150 Prozent des durchschnittlichen Finanzierungssatzes aller Kassen.
 5
-Subventionsgesetz vom 13. November 1995: n.:
-Art. 12bis
+Der Ausgleichsbetrag einer Kasse entspricht 80 Prozent der Differenz zwischen ihrem Finanzierungssatz und dem durchschnittlichen Finanzierungssatz
+aller Kassen, multipliziert mit dem eigenen Gesamtbetrag der Löhne.
 6
-Änderung vom 6. Februar 2001: n.W.: Art. 4, 11
-a.: aufgehoben; n .: neu; n.W .: neuer Wortlaut
+Der Staatsrat bestimmt die weiteren Einzelheiten in der Verordnung.
+Art. 50
+Verwaltung
+Die Verwaltung des Fonds wird der Ausgleichskasse des Kantons Wallis
+übertragen. Sie wird für diese Aufgabe entschädigt.
 
-Publikation
+5. Kapitel: Kantonales Amt für Familienzulagen
+Art. 51
+Aufgaben
+Das kantonale Amt für Familienzulagen übernimmt die folgenden Aufgaben:
+a) es überprüft, ob sämtliche dem Gesetz unterstehenden Personen oder Arbeitgeber bei einer Familienzulagekasse angeschlossen sind;
+b) es regelt Fragen der Kassenzugehörigkeit zwischen den Familienzulagekassen;
+c) es nimmt die Anschlüsse von Amtes wegen an eine Kasse vor;
+d) es informiert die Familienzulagekassen regelmässig über die Entwicklung
+der Gesetzgebung und der Rechtsprechung;
+e) es erlässt die Weisungen über die Arbeitgeberkontrollen, die Rechnungsprüfung, den Verwaltungsbericht und die von den Familienzulagekassen zu
+liefernden Statistiken;
+f) es prüft die von den Familienzulagekassen angeforderten Unterlagen und
+entscheidet über festgestellte Mängel oder Probleme;
+g) es erstellt die Vormeinungen zu den Beschlüssen des Staatsrats betreffend
+die Anerkennung oder die Zulassung von Familienzulagekassen;
+h) es erstellt die Dossiers zuhanden des Staatsrats zur Entwicklung der Gesetzgebung und zur Anpassung der Beträge der Familienzulagen;
+i) es bereitet die Unterlagen und die Antworten des Staatsrats auf Interventionen im Bereich der Familienzulagen vor.
+Art. 52
+Verwaltung
+Die Verwaltung des kantonalen Amtes für Familienzulagen wird der Ausgleichskasse des Kantons Wallis übertragen. Sie wird für diese Aufgabe entschädigt.
 
-In Kraft
+836.1
+- 13 -
 
-GS/VS 1958,18
+6. Kapitel: Verschiedene Bestimmungen
+Art. 53
+Aufsichtsrat
+1
+Ein vom Staatsrat ernannter Aufsichtsrat nimmt die Aufsicht über die Ausführung sämtlicher vom Kanton an die Ausgleichskasse des Kantons Wallis
+im Sinne des vorliegenden Gesetzes übertragenen Aufgaben wahr.
+2
+Der Aufsichtsrat besteht aus vier Vertretern der Arbeitnehmer, vier Vertretern der Arbeitgeber und einem Vertreter des Kantons. Letzterer übt im Rat
+den Vorsitz aus.
+Art. 54
+Verjährung
+1
+Der Anspruch auf ausstehende Leistungen oder Beiträge erlischt gemäss den
+im ATSG festgesetzten Verjährungsfristen.
+2
+Die Rückerstattung unrechtmässig bezogener Leistungen und die Rückzahlung zuviel bezahlter Beiträge unterliegen den Verjährungsfristen des ATSG.
+Art. 55
+Rechtspflege
+1
+Die Einspracheentscheide der Zulagekassen gegenüber ihren Versicherten
+unterstehen der Beschwerde an das Kantonsgericht.
+2
+Die Einspracheentscheide des Amtes für Familienzulagen zu Streitfragen
+betreffend die Kassenzugehörigkeit oder zu Streitfragen zwischen Kassen
+unterstehen der Beschwerde an das Kantonsgericht.
+Art. 56
+Schadenersatz
+Die Familienzulagekassen können gegen die Arbeitgeber gemäss FamZG
+Schadenersatzansprüche im Sinne des AHVG geltend machen.
+Art. 57
+Steuerfreiheit
+Die Familienzulagekassen und die vom Gesetz errichteten Fonds sind von
+sämtlichen direkten Kantons- und Gemeindesteuern befreit.
 
-1.1.1959
+7. Kapitel: Übergangs- und Schlussbestimmungen
+Art. 58
+Aufhebung
+Das Gesetz über die Familienzulagen an die Arbeitnehmer und über den kantonalen Familienfonds vom 20. Mai 1949 sowie das Gesetz über die Familienzulagen an die selbständigerwerbenden Landwirte vom 6. Februar 1958 werden aufgehoben.
+Art. 59
+Übergangsbestimmungen
+1
+Die vor dem Inkrafttreten des neuen Gesetzes bei einer Familienausgleichskasse angeschlossenen Arbeitgeber können dort bleiben, sofern diese Kasse
+im Kanton tätig ist.
+2
+Kassenwechsel können erst nach einer Frist von zwei Jahren nach dem Inkrafttreten des vorliegenden Gesetzes erfolgen.
+3
+Die Verordnung kann Bestimmungen vorsehen, die während einer Über-
 
-GS/VS 1960, 191
+836.1
+- 14 gangsperiode den Besitzstand zwischen der alten und der neuen Gesetzgebung
+gewährleisten.
+Art. 60
+Änderungen
+1
+Das Gesetz betreffend die Bezüge der Magistraten der vollziehenden Behörde vom 13. Mai 1981 wird wie folgt geändert:
+Art. 4
+Die Besoldung der Staatsräte und des Präsidenten des Staatsrates sowie des
+Staatskanzlers sind den gleichen Bestimmungen betreffend die Teuerung unterworfen wie jene der kantonalen Beamten. Das gleiche gilt für die Sozialzulagen.
+2
+Das Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten
+des Staates Wallis vom 11. Mai 1983 wird wie folgt geändert:
+Art. 23 Abs. 2
+Anspruch auf Besoldung
+Das Gesetz bestimmt das Minimum und das Maximum der Grundbesoldung
+im Rahmen einer Besoldungstabelle und erlässt die Bestimmungen betreffend die personenbezogenen Lohnbestandteile sowie die Sozial-, Teuerungsund andere Zulagen.
+3
+Das Gesetz betreffend die Besoldung der Beamten und Angestellten des
+Staates Wallis vom 12. November 1982 wird wie folgt geändert:
+Art. 2 Abs. 1 Ziff. 5 Anspruch
+5. Sozialzulagen.
+Art. 19bis Abs. 1 Teuerung
+Die Lohnbestandteile mit Ausnahme der Sozialzulagen und der Entschädigungen werden einmal pro Jahr am 1. Januar aufgrund des Landesindexes
+der Konsumentenpreise des vorherigen Monats Dezember der Teuerung angepasst.
+Art. 20
+Familienzulagen
+Die Familienzulagen werden durch die Spezialgesetzgebung des Bundes und
+des Kantons geregelt.
+Art. 21
+Sozialzulage für erwerbsunfähige Kinder
+1
+Der Beamte erhält eine Sozialzulage für Kinder ab dem erfüllten 20. Altersjahr, die Anrecht auf den Abzug für unterstützungsbedürftige Personen
+im Sinne von Artikel 213 Absatz 1 Buchstabe b des Bundesgesetzes vom
+14. Dezember 1990 über die direkte Bundessteuer geben.
+2
+Der Betrag dieser Zulage entspricht jener der Kinderzulage gemäss der
+kantonalen Gesetzgebung über die Familienzulagen.
+Beilage 2
+Aufgehoben.
+4
+Das Gesetz betreffend das Gehalt der Gerichtsbehörden vom 28. Mai 1980
+wird wie folgt geändert:
+Art. 13 Abs. 7
+Verschiedene Bestimmungen
+Die Mitglieder der Gerichtsbehörden erhalten zusätzlich zum Grundgehalt
+die Sozial- und Teuerungszulagen sowie die Gehaltsansprüche im Krankheitsfall entsprechend den für die Beamten und Angestellten des Staates geltenden Bestimmungen.
 
-1.1.1961
+836.1
+- 15 5
 
-GS/VS 1970, 266
-GS/VS 1986, 14
+Das Gesetz über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen vom 12. November 1982 wird wie folgt geändert:
+Art. 4 Ziff. 4
+Anspruch
+4. Sozialzulagen.
+Art. 7
+Sozialzulagen
+1
+Das Lehrpersonal erhält dieselben Sozialzulagen wie das Personal der kantonalen Verwaltung.
+2-5
+Aufgehoben.
+Art. 8
+Teuerung
+1
+Aufgehoben.
+2
+Die verschiedenen Besoldungsbestandteile werden der Teuerung entsprechend den für das Personal der kantonalen Verwaltung geltenden Bestimmungen angepasst.
+6
+Das Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine
+höhere berufliche Ausbildung vom 17. November 1988 wird wie folgt geändert:
+Art. 2 Ziff. 4
+Anspruch
+4. Sozialzulagen.
+Art. 3b Abs. 1
+Verschiedene Zulagen
+Das Personal erhält zusätzlich zu seiner Grundbesoldung die Sozial- und
+Teuerungszulagen, sowie das Gehalt bei Krankheit und Unfall entsprechend
+den Bestimmungen über die Besoldung der Beamten und Angestellten des
+Staates Wallis sowie des Personals mit privatrechtlichem Anstellungsverhältnis.
+Art. 61
+Schlussbestimmungen
+1
+Der Staatsrat erlässt die Ausführungsbestimmungen zum vorliegenden Gesetz.
+2
+Das vorliegende Gesetz untersteht dem fakultativen Referendum.
+3
+Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.2
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 11. September 2008.
+Der Präsident des Grossen Rates: Paul-André Roux
+Der Chef des Parlamentsdienstes: Claude Bumann
 
-1.4.1970
-1.1.1987
+2
 
-GS/VS 1992, 101
-
-1.1.1993
-
-GS/VS 1996, 55
-Abl. Nr. 11/2001
-
-1.5.1996
-1.1.2002
+Inkrafttreten am 1. Januar 2009
