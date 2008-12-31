@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4112/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/4116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "pdf"
 ---
@@ -434,10 +434,8 @@ Ferienanspruch
 Der jährliche Ferienanspruch beträgt: 2)
 a) 25 Tage bis und mit dem Kalenderjahr, in dem der 20. Geburtstag
 begangen wird,
-b) 20 Tage vom Beginn des Kalenderjahres an, in dem der
+b) 3) 22 Tage vom Beginn des Kalenderjahres an, in dem der
 21. Geburtstag begangen wird,
-c) 25 Tage vom Beginn des Kalenderjahres an, in dem der
-50. Geburtstag begangen wird,
 1
 
 1) Fassung gemäss Verordnung vom 27. Februar 2002, in Kraft seit 1. April 2002
@@ -446,6 +444,9 @@ c) 25 Tage vom Beginn des Kalenderjahres an, in dem der
 2) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 
 (AGS 2006 S. 166).
+3) Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 570).
 
 8
 
@@ -453,9 +454,11 @@ Personal- und Lohnverordnung
 
 165.111
 
-d)
-
-30 Tage vom Beginn des Kalenderjahres an, in dem der
+c) 1) 25 Tage vom Beginn des Kalenderjahres an, in dem der
+40. Geburtstag begangen wird,
+d) 2) 27 Tage vom Beginn des Kalenderjahres an, in dem der
+50. Geburtstag begangen wird,
+e) 3) 30 Tage vom Beginn des Kalenderjahres an, in dem der
 60. Geburtstag begangen wird.
 2
 Vorbehalten bleiben zusätzliche Ferientage auf Grund des von der Mitarbeiterin oder dem Mitarbeiter ausgewählten Arbeitszeitmodells.
@@ -467,7 +470,7 @@ der Ferien
 2
 Im Eintritts- und Austrittsjahr berechnet sich der Anspruch nach Massgabe der Dauer des Arbeitsverhältnisses, aufgerundet auf einen halben
 Tag.
-§ 30 1)
+§ 30 4)
 1
 Die Ferien sind in der Regel im Laufe des Kalenderjahres zu beziehen; Bezug
 der Ferien
@@ -486,27 +489,25 @@ ein Zwölftel gekürzt.
 2
 Bei bezahlter Abwesenheit, welche länger als 4 Monate dauert, erfolgt
 eine Kürzung der Ferien gemäss Absatz 1.
-§ 32 2)
-1
-Feiertage sind den Wochenendtagen gleichgestellt. Als Feiertage gelten Feiertage
-Karfreitag, Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr,
-Berchtoldstag, Weihnachten, Stephanstag, der Bundesfeiertag und der
-Nachmittag des 1. Mai.
-2
-Der Maienzug Aarau, der Rutenzug Brugg, das Jugendfest Lenzburg,
-das Kinderfest Zofingen sowie der Verenatag Zurzach gelten ebenfalls als
-Feiertage. An den anderen Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen freien Tag beziehen.
 
-1) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
+1) Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 570).
+2) Fassung gemäss Verordnung vom 26. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 570).
+3) Eingefügt durch Verordnung vom 26. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 570).
+4) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 
 (AGS 2006 S. 166).
-2) Fassung gemäss Verordnung vom 23. Oktober 2002, in Kraft seit 1. Januar 2003
-
-(AGS 2002 S. 434).
 
 9
 
 165.111
+
+Feiertage
 
 Bezahlter und
 unbezahlter
@@ -514,18 +515,31 @@ Kurzurlaub
 
 Personal- und Lohnverordnung
 
-§ 33
+§ 32 1)
 1
+Feiertage sind den Wochenendtagen gleichgestellt. Als Feiertage gelten
+Karfreitag, Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr,
+Berchtoldstag, Weihnachten, Stephanstag, der Bundesfeiertag und der
+Nachmittag des 1. Mai.
+2
+Der Maienzug Aarau, der Rutenzug Brugg, das Jugendfest Lenzburg,
+das Kinderfest Zofingen sowie der Verenatag Zurzach gelten ebenfalls als
+Feiertage. An den anderen Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen freien Tag beziehen.
+§ 33
 Die Mitarbeiterinnen und Mitarbeiter erhalten bezahlten Kurzurlaub für:
-a) 1) Eigene Heirat oder Eintragung der
+
+1
+
+a) 2) Eigene Heirat oder Eintragung der
 eigenen Partnerschaft
 3 Tage
-b) 2) Heirat oder Eintragung der Partnerschaft
+3)
+b) Heirat oder Eintragung der Partnerschaft
 in der eigenen Familie
 1 Tag
-c) 3) Geburt eigener Kinder, für den Vater
+c) 4) Geburt eigener Kinder, für den Vater
 3 Tage
-d) 4) Beim Tod der Ehe- oder Lebenspartnerin
+d) 5) Beim Tod der Ehe- oder Lebenspartnerin
 oder des Ehe- oder Lebenspartners sowie
 der eingetragenen Partnerin oder des
 eingetragenen Partners, von Kindern,
@@ -536,24 +550,20 @@ sowie Verwandten und nahen Bekannten
 1 Tag
 f) in allen andern Fällen
 Teilnahme an der Bestattung
-g) 5) Militärische Rekrutierung
-gemäss VREK 6)
-h) Umzug des eigenen Haushaltes
+g) 6) Militärische Rekrutierung
+gemäss VREK 7)
+h)
+i)
+
+Umzug des eigenen Haushaltes
+Gerichtliche Vorladung als Zeuge oder Partei
+
 1 Tag
-i) Gerichtliche Vorladung als Zeuge oder Partei
 Teilnahme
-2
-Die Vorgesetzten sind rechtzeitig zu informieren.
-3
-Die Anstellungsbehörde kann bei Vorliegen wichtiger persönlicher
-Gründe weiteren bezahlten Urlaub bis maximal 5 Tage pro Jahr bewilligen.
-4
-Mitarbeitende bis zum 30. Altersjahr haben für ausserschulische, unentgeltliche Jugendarbeit Anspruch auf einen unbezahlten Urlaub bis maximal 5 Tage pro Jahr. Der gewünschte Zeitpunkt des Jugendurlaubes ist
-der Anstellungsbehörde mindestens drei Monate im Voraus mitzuteilen. 7)
 
-1) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
+1) Fassung gemäss Verordnung vom 23. Oktober 2002, in Kraft seit 1. Januar 2003
 
-(AGS 2006 S. 166).
+(AGS 2002 S. 434).
 2) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 
 (AGS 2006 S. 166).
@@ -566,16 +576,25 @@ der Anstellungsbehörde mindestens drei Monate im Voraus mitzuteilen. 7)
 5) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 
 (AGS 2006 S. 166).
-6) Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.111).
-7) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
+6) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 
 (AGS 2006 S. 166).
+7) Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.111).
 
 10
 
 Personal- und Lohnverordnung
 
 165.111
+
+Die Vorgesetzten sind rechtzeitig zu informieren.
+Die Anstellungsbehörde kann bei Vorliegen wichtiger persönlicher
+Gründe weiteren bezahlten Urlaub bis maximal 5 Tage pro Jahr bewilligen.
+4
+Mitarbeitende bis zum 30. Altersjahr haben für ausserschulische, unentgeltliche Jugendarbeit Anspruch auf einen unbezahlten Urlaub bis maximal 5 Tage pro Jahr. Der gewünschte Zeitpunkt des Jugendurlaubes ist
+der Anstellungsbehörde mindestens drei Monate im Voraus mitzuteilen. 1)
+2
+3
 
 § 34
 1
@@ -592,37 +611,27 @@ Bei den Beamtinnen und Beamten der Justizbehörden entscheidet das
 Obergericht, bei den übrigen Beamtinnen und Beamten das zuständige
 Departement über die Urlaubsgewährung gemäss § 33 Abs. 3 und 4 sowie
 § 34 Abs. 1 und 2.
-§ 34a 1)
+§ 34a 2)
 1
 Mindestens 14 Wochen des bezahlten Schwangerschafts- und Mutter- Bezug des
 Schwangerschaftsurlaubes sind ab der Niederkunft zu beziehen.
 schafts- und
 2
 Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschä- Mutterschaftsurlaubes
-digung gemäss Art. 16c Abs. 2 EOG 2) zufolge längeren Spitalaufenthaltes
+digung gemäss Art. 16c Abs. 2 EOG 3) zufolge längeren Spitalaufenthaltes
 des Neugeborenen auf, wird der bezahlte Urlaub unterbrochen. Für die
 betreffende Zeit sind Überstunden zu kompensieren, Ferien zu beziehen,
 positive Gleitzeitsaldi abzubauen, oder es ist unbezahlter Urlaub zu beziehen.
 
-VII. Lohn 3)
-§ 35
-1
-Festlegung
-Der Anfangslohn der Angestellten wird durch Verfügung festgelegt.
-des Lohns
-2
-Für die Beamtinnen und Beamten, die gemäss Anhang II zum Lohn- a) Anfangslohn
-dekret entlöhnt werden, legt das zuständige Departement den Anfangslohn fest. Bei den Justizbehörden ist diese Aufgabe dem Obergericht
-übertragen.
-3
-Die Festlegung des Leistungsanteils und des Erfahrungsanteils erfolgt
-unter Berücksichtigung der Erfahrungen in früheren Stellen, ausgewiesener Fähigkeiten und der besonderen Eignung für die neue Stelle. Lebens1) Eingefügt durch Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
+1) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 
 (AGS 2006 S. 166).
-2) Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft
+2) Eingefügt durch Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
+
+(AGS 2006 S. 166).
+3) Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft
 
 (Erwerbsersatzgesetz, EOG) vom 25. September 1952 (SR 834.1)
-3) Inkrafttreten: 1. November 2000
 
 11
 
@@ -630,11 +639,27 @@ unter Berücksichtigung der Erfahrungen in früheren Stellen, ausgewiesener Fäh
 
 Personal- und Lohnverordnung
 
-erfahrung sowie Erfahrungen in Haus-, Erziehungs- und Betreuungsarbeit
-werden angemessen einbezogen.
+VII. Lohn 1)
+
+Festlegung
+des Lohns
+a) Anfangslohn
 
 b) Lohnanpassungen
 
+Eröffnung
+des Lohns
+
+§ 35
+1
+Der Anfangslohn der Angestellten wird durch Verfügung festgelegt.
+2
+Für die Beamtinnen und Beamten, die gemäss Anhang II zum Lohndekret entlöhnt werden, legt das zuständige Departement den Anfangslohn fest. Bei den Justizbehörden ist diese Aufgabe dem Obergericht
+übertragen.
+3
+Die Festlegung des Leistungsanteils und des Erfahrungsanteils erfolgt
+unter Berücksichtigung der Erfahrungen in früheren Stellen, ausgewiesener Fähigkeiten und der besonderen Eignung für die neue Stelle. Lebenserfahrung sowie Erfahrungen in Haus-, Erziehungs- und Betreuungsarbeit
+werden angemessen einbezogen.
 § 36
 1
 Massgebend für die Lohnentwicklung innerhalb des Leistungsanteils
@@ -659,24 +684,19 @@ mitzuteilen.
 3
 Nach der Mitteilung des neuen Lohns kann die Mitarbeiterin oder der
 Mitarbeiter eine begründete Verfügung verlangen.
-
-Eröffnung
-des Lohns
-
 1
 
-Funktionszulagen
-
-1
-
-Dienstaltersgeschenke
-
-1
+1) Inkrafttreten: 1. November 2000
 
 12
 
+Personal- und Lohnverordnung
+
+165.111
+
 § 38
-Übernimmt eine Mitarbeiterin oder ein Mitarbeiter für länger als 3
+1
+Übernimmt eine Mitarbeiterin oder ein Mitarbeiter für länger als 3 Funktionszulagen
 Monate eine zusätzliche Funktion, so kann die Anstellungsbehörde für die
 Dauer der Mehrbelastung eine Funktionszulage gewähren.
 2
@@ -687,12 +707,10 @@ vorübergehend übernommenen Funktion.
 Die Funktionszulage kann auf mehrere Personen aufgeteilt werden,
 wenn diese die zusätzliche Funktion gemeinsam übernehmen.
 § 39
-Die Berechnung der Dienstjahre erfolgt unabhängig vom Beschäftigungsgrad. Bei Arbeitsunterbruch werden frühere Anstellungsjahre inklusive Lehrjahre angerechnet. Unbezahlter Urlaub wird abgezogen.
-
-Personal- und Lohnverordnung
-
-165.111
-
+1
+Die Berechnung der Dienstjahre erfolgt unabhängig vom Beschäfti- Dienstaltersgungsgrad. Bei Arbeitsunterbruch werden frühere Anstellungsjahre inklu- geschenke
+sive Lehrjahre angerechnet. Unbezahlter Urlaub wird abgezogen.
+2
 Die Höhe des Dienstaltersgeschenks bemisst sich nach dem aktuellen
 Lohn. Bei wechselnden Arbeitspensen wird das Dienstaltersgeschenk auf
 Grund des durchschnittlichen Lohns der vorangegangenen 12 Monate
@@ -706,8 +724,6 @@ falls das Arbeitsverhältnis im Zeitpunkt der Fälligkeit gekündigt ist.
 4
 Die Anstellungsbehörde entscheidet, ob das Dienstaltersgeschenk wegen
 ungenügenden Leistungen nicht gewährt wird.
-2
-
 § 40
 1
 Die Anstellungsbehörde entscheidet auf Antrag der Vorgesetzten im Einmalige
@@ -719,14 +735,35 @@ Es werden zwei Arten von Prämien ausgerichtet:
 a) Spontanprämien im Wert bis Fr. 300.– als Naturalgeschenke,
 b) Prämien im Wert von Fr. 300.– bis Fr. 5'000.– als Naturalgeschenke,
 in bar oder in Form von bezahltem Urlaub bis maximal 5 Tage.
-3
+2bis
+Der Regierungsrat kann dem obersten Kader in besonderen Fällen
+Prämien im Wert bis Fr. 10'000.– in bar ausrichten. 1)
+
+1) Eingefügt durch Verordnung vom 17. Dezember 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2009 S. 33).
+
+13
+
+165.111
+
+Personal- und Lohnverordnung
+
 In Spezialfonds vorgesehene Prämien zugunsten bestimmter Personalgruppen oder einzelner Personen dürfen mit Prämien gemäss Absatz 1
 und 2 kumuliert werden, sofern sie sich nicht auf dieselben ausserordentlichen Leistungen oder speziellen Arbeiten beziehen. 1)
-§ 41
-Eine neue Arbeitsplatzbewertung wird vorgenommen bei einer wesent- Funktionslichen und dauernden Veränderung der Funktion während der Dauer des änderung
+3
+
+Funktionsänderung
 und neue
-Arbeitsverhältnisses oder bei einer wesentlichen Veränderung der Funk- Arbeitsplatzbewertung
-tion im Rahmen einer Neubesetzung der Stelle.
+Arbeitsplatzbewertung
+
+Arbeitsmarktzulage
+
+Naturalleistungen
+
+§ 41
+Eine neue Arbeitsplatzbewertung wird vorgenommen bei einer wesentlichen und dauernden Veränderung der Funktion während der Dauer des
+Arbeitsverhältnisses oder bei einer wesentlichen Veränderung der Funktion im Rahmen einer Neubesetzung der Stelle.
 2
 Die Arbeitsplatzbewertung wird auf Antrag der Departemente, der
 Staatskanzlei, der Justizbehörden oder der Direktionen der unselbstständigen Anstalten durch die Bewertungskommission durchgeführt.
@@ -736,24 +773,6 @@ Direktionen der unselbstständigen Anstalten mit einem Entscheid der
 Bewertungskommission nicht einverstanden, entscheidet der Regierungsrat.
 1
 
-1) Eingefügt durch Verordnung vom 27. Februar 2002, in Kraft seit 1. April 2002
-
-(AGS 2002 S. 82).
-
-13
-
-165.111
-
-Arbeitsmarktzulage
-
-Naturalleistungen
-
-Lohnfortzahlung
-bei Krankheit
-und Unfall
-
-Personal- und Lohnverordnung
-
 § 42
 1
 Auf Antrag der Departemente, der Staatskanzlei und der Justizbehörden
@@ -762,38 +781,22 @@ für die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen
 gegeben sind.
 2
 Der Regierungsrat entscheidet auf Antrag des Departements Finanzen
-und Ressourcen über die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen und legt die Zeitdauer und die Höhe der Arbeitsmarktzulage fest. 1)
+und Ressourcen über die Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen und legt die Zeitdauer und die Höhe der Arbeitsmarktzulage fest. 2)
 § 43
 1
 Die Departemente, die Staatskanzlei, die Justizbehörden sowie die
 Direktionen der unselbstständigen Anstalten entscheiden, ob für Mahlzeiten, die am Arbeitsort eingenommen werden müssen und zu Lasten des
 Arbeitgebers gehen, Abzüge vom Lohn vorgenommen werden. Die Höhe
 der Abzüge bestimmt sich nach den Vorschriften der Sozialversicherungsgesetzgebung.
-2
-Der Mietzins für Dienstwohnungen wird durch das Departement
-Finanzen und Ressourcen festgelegt, soweit dieses die Kompetenz nicht
-an andere Stellen übertragen hat; allfällige Inkonvenienzen durch die
-Verpflichtung, eine bestimmte Wohnung zu benutzen, können in
-Absprache mit den für die Anstellung zuständigen Stellen durch einen
-Mietzinsabzug gemäss den Richtlinien des Regierungsrates berücksichtigt
-werden. 2)
-3
-Die Lohnabzüge werden im Anstellungsvertrag festgelegt.
-§ 44
-Bei Arbeitsunfähigkeit infolge von Krankheit oder Unfall endet die
-Lohnfortzahlung im ersten und zweiten Anstellungsjahr nach 6 Monaten,
-ab dem dritten Anstellungsjahr nach 12 Monaten seit Beginn der Arbeitsunfähigkeit. Arbeitsverhinderungen im selben Anstellungsjahr als Folge
-derselben oder anderer Krankheiten oder Unfälle werden bei der Ermittlung des Anspruchs auf Lohnfortzahlung zusammengerechnet.
-1
 
-1) Fassung
+1) Eingefügt durch Verordnung vom 27. Februar 2002, in Kraft seit 1. April 2002
 
+(AGS 2002 S. 82).
 gemäss Ziff. 11 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 356).
-2) Fassung gemäss § 23 Abs. 8 der Verordnung über das Rechnungswesen und die
-übrige Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1.
-September 2005 (AGS 2005 S. 336).
+
+2) Fassung
 
 14
 
@@ -801,11 +804,29 @@ Personal- und Lohnverordnung
 
 165.111
 
+Der Mietzins für Dienstwohnungen wird durch das Departement
+Finanzen und Ressourcen festgelegt, soweit dieses die Kompetenz nicht
+an andere Stellen übertragen hat; allfällige Inkonvenienzen durch die
+Verpflichtung, eine bestimmte Wohnung zu benutzen, können in
+Absprache mit den für die Anstellung zuständigen Stellen durch einen
+Mietzinsabzug gemäss den Richtlinien des Regierungsrates berücksichtigt
+werden. 1)
+3
+Die Lohnabzüge werden im Anstellungsvertrag festgelegt.
+2
+
+§ 44
+1
+Bei Arbeitsunfähigkeit infolge von Krankheit oder Unfall endet die Lohnfortzahlung
+Krankheit
+Lohnfortzahlung im ersten und zweiten Anstellungsjahr nach 6 Monaten, bei
+und Unfall
+ab dem dritten Anstellungsjahr nach 12 Monaten seit Beginn der Arbeitsunfähigkeit. Arbeitsverhinderungen im selben Anstellungsjahr als Folge
+derselben oder anderer Krankheiten oder Unfälle werden bei der Ermittlung des Anspruchs auf Lohnfortzahlung zusammengerechnet.
 2
 Wird die Arbeit nach der Beendigung der Lohnfortzahlung für mindestens 3 Monate wieder aufgenommen, so wird ein neuer Anspruch begründet.
 3
 Dauert die Arbeitsunfähigkeit länger als 3 Tage, so können die Vorgesetzten ein Arztzeugnis verlangen.
-
 § 45
 Der Lohn, welcher für die Zeit des Militär-, Zivilschutz-, Feuerwehr- und Lohnfortzahlung
 Militär-,
@@ -823,29 +844,11 @@ der Abteilung
 temente, die Staatskanzlei, die Justizbehörden sowie für die unselbststän- Personal und
 digen Anstalten. Sie formuliert die Grundlagen der Personalentwicklung Organisation
 und organisiert Bildungsveranstaltungen. Sie sorgt für einen einheitlichen
-Vollzug der personal- und lohnrechtlichen Bestimmungen und ist zuständig für ein entsprechendes Controlling.
-§ 47
-1
-Die Departemente, die Staatskanzlei und die Justizbehörden bezeichnen Aufgaben und
-Kompetenzen
-ihre Personalverantwortlichen.
-der Personal2
-Die Personalverantwortlichen sind im Rahmen der personalpolitischen verantwortlichen
-und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die Belange des Personalwesens.
 
-IX. Rechtsschutz 1)
-§ 48
-1
-In der Form der Verfügung werden erlassen:
-a) Einreihung in die Lohnstufe,
-b) Festsetzung des Lohns und der Lohnzulagen,
+1) Fassung gemäss § 23 Abs. 8 der Verordnung über das Rechnungswesen und die
 
-Verfügungen
-und Entscheide
-vertraglicher
-Natur
-
-1) Inkrafttreten: 1. November 2000
+übrige Führungsunterstützung (VRF) vom 29. Juni 2005, in Kraft seit 1.
+September 2005 (AGS 2005 S. 336).
 
 15
 
@@ -853,15 +856,26 @@ Natur
 
 Personal- und Lohnverordnung
 
-c)
+Vollzug der personal- und lohnrechtlichen Bestimmungen und ist zuständig für ein entsprechendes Controlling.
 
-Bewilligung für die Ausübung von Nebenbeschäftigungen und die
-Übernahme von öffentlichen Ämtern,
-d) Disziplinarmassnahmen,
-e) Auflösung des Beamtenverhältnisses aus wichtigen Gründen,
-f) Entscheid über die Nichtgewährung von Dienstaltersgeschenken.
+Aufgaben und
+Kompetenzen
+der Personalverantwortlichen
+
+§ 47
+1
+Die Departemente, die Staatskanzlei und die Justizbehörden bezeichnen
+ihre Personalverantwortlichen.
 2
-Alle anderen personalrechtlichen Belange sind vertraglich zu regeln.
+Die Personalverantwortlichen sind im Rahmen der personalpolitischen
+und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die Belange des Personalwesens.
+
+IX. Rechtsschutz 1)
+
+Verfügungen
+und Entscheide
+vertraglicher
+Natur
 
 Schlichtungskommission
 a) Wahl
@@ -870,10 +884,18 @@ b) Sekretariat
 
 c) Ausstand
 
-d) Entschädigung
-
-e) Besetzung
-
+§ 48
+1
+In der Form der Verfügung werden erlassen:
+a) Einreihung in die Lohnstufe,
+b) Festsetzung des Lohns und der Lohnzulagen,
+c) Bewilligung für die Ausübung von Nebenbeschäftigungen und die
+Übernahme von öffentlichen Ämtern,
+d) Disziplinarmassnahmen,
+e) Auflösung des Beamtenverhältnisses aus wichtigen Gründen,
+f) Entscheid über die Nichtgewährung von Dienstaltersgeschenken.
+2
+Alle anderen personalrechtlichen Belange sind vertraglich zu regeln.
 § 49
 Der Regierungsrat wählt die Präsidentin beziehungsweise den Präsidenten, die Mitglieder und Ersatzpersonen der Schlichtungskommission auf
 4 Jahre.
@@ -881,28 +903,13 @@ Der Regierungsrat wählt die Präsidentin beziehungsweise den Präsidenten, die 
 Die Staatskanzlei führt das Sekretariat der Schlichtungskommission.
 § 51
 Für den Ausstand der Mitglieder der Schlichtungskommission gelten die
-§§ 2–6 der Zivilprozessordnung 1) sinngemäss.
+§§ 2–6 der Zivilprozessordnung 2) sinngemäss.
 2
 Über den Ausstand entscheidet die Aufsichtsbehörde.
 1
 
-§ 52
-1
-Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret 2).
-2
-Die Entschädigung der übrigen Mitglieder der Schlichtungskommission
-richtet sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss
-Dekret über die Entschädigung der nebenamtlichen Richter vom 12. Dezember 1989 3).
-§ 53
-Die Schlichtungskommission setzt sich für die Behandlung von Streitfällen aus der Präsidentin oder dem Präsidenten und 2 von ihnen bezeichneten Mitgliedern zusammen.
-2
-Ist die Präsidentin oder der Präsident verhindert, übernimmt ein Mitglied
-der Schlichtungskommission den Vorsitz.
-1
-
-1) SAR 221.100
-2) SAR 165.130
-3) SAR 155.550
+1) Inkrafttreten: 1. November 2000
+2) SAR 221.100
 
 16
 
@@ -910,6 +917,21 @@ Personal- und Lohnverordnung
 
 165.111
 
+§ 52
+1
+Die Entschädigung der Präsidentin oder des Präsidenten der Schlich- d) Entschädigung
+tungskommission richtet sich nach Anhang II zum Lohndekret 1).
+2
+Die Entschädigung der übrigen Mitglieder der Schlichtungskommission
+richtet sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss
+Dekret über die Entschädigung der nebenamtlichen Richter vom 12. Dezember 1989 2).
+§ 53
+1
+Die Schlichtungskommission setzt sich für die Behandlung von Streit- e) Besetzung
+fällen aus der Präsidentin oder dem Präsidenten und 2 von ihnen bezeichneten Mitgliedern zusammen.
+2
+Ist die Präsidentin oder der Präsident verhindert, übernimmt ein Mitglied
+der Schlichtungskommission den Vorsitz.
 § 54
 Das Begehren um Durchführung des Schlichtungsverfahrens ist schriftlich Schlichtungseinzureichen. Die Eingabe muss den Sachverhalt darlegen sowie einen verfahren
 a) Einleitung
@@ -934,25 +956,8 @@ b) Besetzung der Schlichtungskommission,
 c) Parteien,
 d) Anträge und Begründung,
 e) Erwägungen der Schlichtungskommission,
-f) Ergebnis,
-g) Bezeichnung der den Parteien zur Verfügung stehenden Rechtsmittel,
-h) Unterschrift der Präsidentin oder des Präsidenten.
-
-X. Schluss- und Übergangsbestimmungen
-§ 57
-Aufhebung
-Es werden aufgehoben:
-geltenden Rechts
-a) die Verordnung zum Dekret über das Dienstverhältnis und die Besol1)
-dung der Staatsbeamten (Besoldungsdekret) vom 19. Juni 1972 ;
-b) die Verordnung über das Dienstverhältnis und die Besoldungen der
-Angestellten in staatlichen Anstalten (Angestelltenverordnung) vom
-12. Januar 1972 1);
-
-1) AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S.
-
-7, 241; Bd. 13 S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
-(SAR 161.111)
+1) SAR 165.130
+2) SAR 155.550
 
 17
 
@@ -960,60 +965,56 @@ Angestellten in staatlichen Anstalten (Angestelltenverordnung) vom
 
 Personal- und Lohnverordnung
 
-c)
+f)
+g)
+h)
 
-die Verordnung über das Dienstverhältnis und die Besoldung der
-Aushilfen vom 7. März 1969 2);
-3)
-d) die Verordnung über das Dienstverhältnis und die Besoldung der
-Handwerker, Chauffeure und Arbeiter sowie der Strassenwärter des
-Baudepartementes (Personalverordnung Regiebetriebe) vom 5. März
-1973 4), mit Ausnahme von § 11 Einleitungssatz und Ziff. 1 sowie
-§ 13 Abs. 4;
-e) die Verordnung über das Dienstverhältnis und die Besoldungen der
-Abwarte in den staatlichen Gebäuden vom 18. Dezember 1969 5);
-f) die Verordnung über das Dienstverhältnis der Staatsförster, Forstwarte und Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom 13. Januar 1975 6).
+Ergebnis,
+Bezeichnung der den Parteien zur Verfügung stehenden Rechtsmittel,
+Unterschrift der Präsidentin oder des Präsidenten.
+
+X. Schluss- und Übergangsbestimmungen
+
+Aufhebung
+geltenden Rechts
 
 Änderung
 geltenden Rechts
 
-§ 58 7)
+§ 57
+Es werden aufgehoben:
+a) die Verordnung zum Dekret über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 19. Juni 1972 1);
+b) die Verordnung über das Dienstverhältnis und die Besoldungen der
+Angestellten in staatlichen Anstalten (Angestelltenverordnung) vom
+12. Januar 1972 2);
+c) die Verordnung über das Dienstverhältnis und die Besoldung der
+Aushilfen vom 7. März 1969 3);
+d) 4) die Verordnung über das Dienstverhältnis und die Besoldung der
+Handwerker, Chauffeure und Arbeiter sowie der Strassenwärter des
+Baudepartementes (Personalverordnung Regiebetriebe) vom 5. März
+1973 5), mit Ausnahme von § 11 Einleitungssatz und Ziff. 1 sowie
+§ 13 Abs. 4;
+e) die Verordnung über das Dienstverhältnis und die Besoldungen der
+Abwarte in den staatlichen Gebäuden vom 18. Dezember 1969 6);
+f) die Verordnung über das Dienstverhältnis der Staatsförster, Forstwarte und Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom 13. Januar 1975 7).
+§ 58 8)
 Die Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung
-von Frau und Mann vom 3. Juli 1996 8) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+von Frau und Mann vom 3. Juli 1996 1) wird wie folgt geändert:
+1) AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S.
 
-Publikation von
-Änderungen
-
-Publikation und
-Inkrafttreten
-
-§ 58a 9)
-Änderungen, welche eine Verschlechterung der Stellung der Mitarbeiterinnen und Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem
-Inkrafttreten zu publizieren.
-§ 59
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. April 2001 in Kraft.
-2
-Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58
-treten gestützt auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die
-1
-
-1) AGS Bd. 8 S. 20; Bd. 9 S. 251, 274, 410, 617; Bd. 10 S. 27, 164; Bd. 11 S. 199;
-
+7, 241; Bd. 13 S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
+(SAR 161.111)
+2) AGS Bd. 8 S. 20; Bd. 9 S. 251, 274, 410, 617; Bd. 10 S. 27, 164; Bd. 11 S. 199;
 Bd. 12 S. 9, 173; Bd. 13 S. 469; Bd. 14 S. 14, 459, 618; 1995 S. 215; 1998 S.
 225; 1999 S. 407 (SAR 161.121)
-2) AGS Bd. 7 S. 178; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407 (SAR 161.131)
-3) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
+3) AGS Bd. 7 S. 178; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407 (SAR 161.131)
+4) Fassung gemäss Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
 (AGS 2001 S. 37).
-4) AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12
+5) AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12
 S. 181, 533; Bd. 13 S. 471 (SAR 161.161)
-5) AGS Bd. 7 S. 395; 1999 S. 407 (SAR 161.311)
-6) AGS. Bd. 9 S. 1 (SAR 161.315)
-7) Inkrafttreten: 1. November 2000
-8) AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
-9) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
-(AGS 2001 S. 37).
+6) AGS Bd. 7 S. 395; 1999 S. 407 (SAR 161.311)
+7) AGS. Bd. 9 S. 1 (SAR 161.315)
+8) Inkrafttreten: 1. November 2000
 
 18
 
@@ -1021,8 +1022,25 @@ Personal- und Lohnverordnung
 
 165.111
 
-Löhne des kantonalen Personals vom 30. November 1999 1) am 1. November 2000 in Kraft.
+Text im betreffenden Erlass eingefügt.
+§ 58a 2)
+Änderungen, welche eine Verschlechterung der Stellung der Mitarbeite- Publikation von
+rinnen und Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem Änderungen
+Inkrafttreten zu publizieren.
+§ 59
+1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
+Inkrafttreten
+am 1. April 2001 in Kraft.
+2
+Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58
+treten gestützt auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die
+Löhne des kantonalen Personals vom 30. November 1999 3) am 1. November 2000 in Kraft.
 
-1) SAR 165.130
+1) AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
+2) Eingefügt durch Verordnung vom 21. Februar 2001, in Kraft seit 1. April 2001
+
+(AGS 2001 S. 37).
+3) SAR 165.130
 
 19
