@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2007-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b14fdccf-f201-4bb9-9166-a2527c9279d1/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1bd96336-847b-485f-beeb-8c8a70f4d99e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "portal-html"
 ---
@@ -631,11 +631,11 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les finances[^16] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
 
-<sup>2</sup> Les dispositions de la loi sur la juridiction et la procédure administratives (LJPA) relatives à la récusation, aux mesures provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
+<sup>2</sup> Les dispositions de la loi sur la procédure administrative[^31] relatives à la récusation, aux mesures provisionnelles et à l'administration des preuves sont applicables par analogie, et complétées par les dispositions particulières ci-après.
 
 <sup>3</sup> Il est tenu procès-verbal des opérations conduites par la commission, sous la responsabilité de son président.
 
-###### Art. 72 Moyens[^31]
+###### Art. 72 Moyens[^32]
 
 <sup>1</sup> Dans le cadre de son mandat, la commission d'enquête peut :
 
@@ -657,7 +657,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Sont cependant exclus les documents et les informations se rapportant à une procédure judiciaire ou à une enquête administrative ou disciplinaire en cours décidée par l'autorité compétente.
 
-###### Art. 74 Dispense de témoigner[^32]
+###### Art. 74 Dispense de témoigner[^33]
 
 <sup>1</sup> Le droit de refuser de témoigner est régi par les articles 196, 197 à l'exception du chiffre 3, 198 et 201 du Code de procédure civile vaudois.
 
@@ -669,7 +669,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des documents encourra les sanctions prévues à l'article 292 du Code pénal suisse.
 
-###### Art. 76 Secret de fonction[^33]
+###### Art. 76 Secret de fonction[^34]
 
 <sup>1</sup> Les conseillers d'Etat ainsi que les collaborateurs et collaboratrices de l'Etat concernés par les articles précédents sont libérés du secret de fonction pour les faits en rapport avec l'enquête menée.
 
@@ -712,7 +712,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> En outre, il se réunit en séances extraordinaires si trente de ses membres ou le Conseil d'Etat le demandent, en indiquant l'objet de la convocation.
 
-###### Art. 82 Convocation, liste des matières[^34]
+###### Art. 82 Convocation, liste des matières[^35]
 
 <sup>1</sup> Le Bureau convoque le Grand Conseil par voie officielle.
 
@@ -736,7 +736,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> A l'heure fixée dans la convocation, le président ouvre la séance. Il fait référence au serment. Il peut invoquer au nom du Grand Conseil la bénédiction divine sur les travaux de l'assemblée.
 
-###### Art. 86 Liste de présence[^35]
+###### Art. 86 Liste de présence[^36]
 
 <sup>1</sup> Une liste de présence des députés est établie.
 
@@ -770,7 +770,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Par voie règlementaire, d'autres dispositions générales peuvent être prévues dans la stricte mesure nécessaire au bon déroulement et à l'efficacité des travaux de l'assemblée.
 
-###### Art. 91 Motion d'ordre[^36]
+###### Art. 91 Motion d'ordre[^37]
 
 <sup>1</sup> Toute opération du Grand Conseil peut être interrompue par une motion d'ordre qui intéresse le débat sans toucher à son fond même.
 
@@ -834,7 +834,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Si le nombre des bulletins recueillis est supérieur à celui des bulletins délivrés, le vote est nul.
 
-###### Art. 100 Deuxième débat[^37]
+###### Art. 100 Deuxième débat[^38]
 
 <sup>1</sup> Tout projet de révision constitutionnelle, de loi ou de décret doit faire l'objet de deux débats au moins.
 
@@ -844,7 +844,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Sauf décision contraire de l'assemblée, le président peut, le cas échéant, faire voter par chapitre.
 
-###### Art. 101 Troisième débat[^38]
+###### Art. 101 Troisième débat[^39]
 
 <sup>1</sup> Un troisième débat, qui ne peut avoir lieu dans la même séance sauf décision contraire prise à une majorité des deux tiers présents, est nécessaire lorsque des amendements ou des sous-amendements ont été présentés et admis en second débat.
 
@@ -893,7 +893,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Le dépôt et le traitement d'une pétition n'a pas en soi d'effet suspensif sur les éventuelles procédures judiciaires ou administratives connexes en cours.
 
-###### Art. 106 Annonce et examen préalable[^39]
+###### Art. 106 Annonce et examen préalable[^40]
 
 <sup>1</sup> Tout dépôt d'une pétition est annoncé lors de la prochaine séance du Grand Conseil. Dès cette annonce, les pétitions sont tenues à la disposition des députés au Secrétariat général du Grand Conseil.
 
@@ -969,11 +969,11 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section III Simple question
 
-###### Art. 113 Objet et forme de la question[^40]
+###### Art. 113 Objet et forme de la question[^41]
 
 <sup>1</sup> La simple question consiste en une demande de renseignement écrite sur un objet déterminé du Gouvernement ou de son administration.
 
-###### Art. 114 Réponse du Conseil d'Etat[^41]
+###### Art. 114 Réponse du Conseil d'Etat[^42]
 
 <sup>1</sup> Le Conseil d'Etat répond par écrit, dans le mois suivant la réception de la question.
 
@@ -1009,7 +1009,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> Le postulat charge le Conseil d'Etat d'étudier l'opportunité de prendre une mesure ou de légiférer dans un domaine particulier, et de dresser un rapport. Un rapport peut aussi être demandé sur toute autre question.
 
-###### Art. 119 Forme et effet[^42]
+###### Art. 119 Forme et effet[^43]
 
 <sup>1</sup> Motivé, le postulat expose la mesure souhaitée ou l'objet du rapport demandé.
 
@@ -1019,7 +1019,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VI Motion
 
-###### Art. 120 Forme et procédure[^43]
+###### Art. 120 Forme et procédure[^44]
 
 <sup>1</sup> La motion est une proposition soumise au Grand Conseil chargeant le Conseil d'Etat de présenter un projet de loi ou de décret. Elle est motivée et expose le sens de la législation souhaitée.
 
@@ -1029,13 +1029,13 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Au terme de la discussion, le Grand Conseil décide soit de la prise en considération immédiate et du renvoi au Conseil d'Etat, éventuellement assorti d'un délai, soit du classement de la motion. Si, lors du vote conduisant au classement, vingt députés au moins ont soutenu la prise en considération, la motion est transmise à l'examen d'une commission.
 
-###### Art. 121 Renvoi immédiat à une commission[^44]
+###### Art. 121 Renvoi immédiat à une commission[^45]
 
 <sup>1</sup> Si l'auteur de la motion le demande expressément dans son développement écrit et moyennant que celui-ci soit signé par au moins vingt députés, la motion est renvoyée directement à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi au Conseil d'Etat.
 
 <sup>2</sup> La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette motion est communiquée à tous les députés.
 
-###### Art. 122 Commission[^45]
+###### Art. 122 Commission[^46]
 
 <sup>1</sup> L'auteur de la motion fait partie de droit de la commission, sauf si la motion est renvoyée à l'examen d'une commission thématique dont il n'est pas membre ; dans ce dernier cas, il est invité aux travaux de la commission avec voix consultative.
 
@@ -1045,7 +1045,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 - à la non-prise en considération ;
 - à la transformation de la motion en postulat.
 
-###### Art. 123 Transformation en postulat[^46]
+###### Art. 123 Transformation en postulat[^47]
 
 <sup>1</sup> Sur proposition d'un député, de la commission ou du Conseil d'Etat, le Grand Conseil peut, jusqu'à sa prise en considération, transformer une motion en un postulat.
 
@@ -1057,7 +1057,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>1</sup> L'auteur de la motion peut la retirer jusqu'au moment où le Grand Conseil prend sa décision sur sa prise en considération.
 
-###### Art. 125 Prise en considération[^47]
+###### Art. 125 Prise en considération[^48]
 
 <sup>1</sup> Lorsqu'il statue sur la prise en considération, le Grand Conseil peut :
 
@@ -1067,7 +1067,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>2</sup> Dans tous les cas, l'article 110 de la présente loi est réservé.
 
-###### Art. 126 Effet d'une motion renvoyée au Conseil d'Etat[^48]
+###### Art. 126 Effet d'une motion renvoyée au Conseil d'Etat[^49]
 
 <sup>1</sup> Une fois acceptée, la motion est impérative pour le Conseil d'Etat, qui doit présenter un projet de loi ou de décret dans le sens demandé.
 
@@ -1075,36 +1075,36 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VII Initiative
 
-###### Art. 127 Objet[^49]
+###### Art. 127 Objet[^50]
 
 <sup>1</sup> L'initiative consiste à proposer un projet de loi, de décret ou de révision constitutionnelle partielle en vertu des articles 101, 111 et 174 de la Constitution.
 
-###### Art. 128 Procédure[^50]
+###### Art. 128 Procédure[^51]
 
 <sup>1</sup> Dans son développement écrit, adressé au président, l'auteur de l'initiative indique expressément s'il demande que l'objet soit traité selon la procédure applicable à la motion ou par le Grand Conseil conformément à l'article 111, alinéa 2 de la Constitution.
 
 <sup>2</sup> L'initiative est adressée aux députés avant d'être mise à l'ordre du jour d'une prochaine séance. Au terme de la discussion, le Grand Conseil statue sur sa prise en considération ou décide s'il la renvoie à l'examen préalable d'une commission.
 
-###### Art. 129[^51]
+###### Art. 129[^52]
 
 <sup>1</sup> Si l'auteur de l'initiative le demande expressément dans son développement écrit et moyennant que celui-ci soit signé par au moins dix députés, l'initiative est renvoyée directement à l'examen d'une commission chargée de préaviser sur la prise en considération et le renvoi au Conseil d'Etat ou à une commission.
 
 <sup>2</sup> La décision par laquelle le Bureau charge une commission de l'examen et du préavis de cette initiative est communiquée à tous les députés.
 
-###### Art. 130 Commission chargée de l'examen préalable de la prise en considération[^52]
+###### Art. 130 Commission chargée de l'examen préalable de la prise en considération[^53]
 
 <sup>1</sup> L'article 122 règle le mode de procéder de la commission.
 
 <sup>2</sup> L'initiative ne peut être transformée en postulat.
 
-###### Art. 131 Prise en considération[^53]
+###### Art. 131 Prise en considération[^54]
 
 <sup>1</sup> S'il prend en considération totalement ou partiellement l'initiative, le Grand Conseil décide entre les deux voies suivantes :
 
 - renvoyer l'objet au Conseil d'Etat ;
 - traiter l'objet conformément à l'article 111, alinéa 2 de la Constitution et le transmettre à une commission.
 
-###### Art. 132 Effet du renvoi au Conseil d'Etat[^54]
+###### Art. 132 Effet du renvoi au Conseil d'Etat[^55]
 
 <sup>1</sup> Lorsque l'initiative prise en considération est renvoyée au Conseil d'Etat, celui-ci en est saisi pour préavis dans le délai que fixe le Grand Conseil. Le projet ne peut cependant pas être transformé en postulat.
 
@@ -1116,7 +1116,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> L'auteur de l'initiative peut toujours le retirer jusqu'à son acceptation définitive. Un autre député, une commission ou un groupe peut déclarer le reprendre, auquel cas la procédure se poursuit purement et simplement.
 
-###### Art. 133 Effet du renvoi à une commission[^55]
+###### Art. 133 Effet du renvoi à une commission[^56]
 
 <sup>1</sup> Lorsque l'initiative prise en considération est renvoyée à une commission, le Bureau du Grand Conseil met en oeuvre cette dernière.
 
@@ -1126,7 +1126,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>4</sup> Au terme de ses travaux, la commission transmet au Grand Conseil un rapport et un projet de loi ou de décret. Le Grand Conseil est également nanti de l'avis formel du Conseil d'Etat. Le cas échéant, ce dernier peut adresser au Grand Conseil, en vue des débats, ses déterminations complémentaires.
 
-###### Art. 134 Autres applications[^56]
+###### Art. 134 Autres applications[^57]
 
 <sup>1</sup> La procédure prévue à l'article 132, alinéas 1 et 3 est applicable à l'exercice des droits attribués au Grand Conseil par l'article 109, alinéa 2 de la Constitution[^1] , sous réserve des dispositions ci-après.
 
@@ -1142,7 +1142,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section VIII Résolution
 
-###### Art. 136 Objet et procédure[^57]
+###### Art. 136 Objet et procédure[^58]
 
 <sup>1</sup> Chaque député, chaque commission ou chaque groupe peut proposer au Grand Conseil de formuler une déclaration ou un voeu sous la forme d'une résolution, si vingt députés au moins les soutiennent. Elle est en relation avec un objet traité ou avec l'actualité et n'a pas d'effet contraignant pour son destinataire.
 
@@ -1200,7 +1200,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>3</sup> Les prises de vues et de son ou leurs retransmissions par les journalistes accrédités sont en principe autorisées. Elles ne doivent pas perturber le déroulement des débats parlementaires, ni porter atteinte à des intérêts importants ou à la protection de la personnalité.
 
-###### Art. 143 Huis clos[^58]
+###### Art. 143 Huis clos[^59]
 
 <sup>1</sup> L'assemblée peut, sur proposition du président, d'un député ou du Conseil d'Etat, décider le huis clos pour la délibération d'une affaire, si la protection d'intérêts majeurs de l'Etat ou des motifs inhérents à la protection de la personnalité l'exigent. Pour les élections des membres de la Commission de présentation, des juges et juges suppléants du Tribunal cantonal, des membres de la Cour des comptes, il y a, d'office, huis clos.
 
@@ -1280,7 +1280,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section I Elections judiciaires
 
-###### Art. 154 Juges cantonaux[^59]
+###### Art. 154 Juges cantonaux[^60]
 
 <sup>1</sup> Au début de la législature, le Grand Conseil élit pour cinq ans les juges et les juges suppléants au Tribunal cantonal, sur préavis de la Commission de présentation.
 
@@ -1292,7 +1292,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
 
-###### Art. 155 Election complémentaire[^60]
+###### Art. 155 Election complémentaire[^61]
 
 <sup>1</sup> Lorsque le siège d'un juge ou d'un juge suppléant devient vacant en cours de législature, le Grand Conseil procède à une élection complémentaire sur préavis de la Commission de présentation.
 
@@ -1306,7 +1306,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>6</sup> Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut avoir lieu à mains levées.
 
-###### Art. 156 Publicité de l'élection et inscription[^61]
+###### Art. 156 Publicité de l'élection et inscription[^62]
 
 <sup>1</sup> L'élection complémentaire est annoncée par au moins une publication dans la Feuille des avis officiels.
 
@@ -1318,7 +1318,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section II Election des membres de la Cour des comptes
 
-###### Art. 157 Membres de la Cour des comptes[^62]
+###### Art. 157 Membres de la Cour des comptes[^63]
 
 <sup>1</sup> Le Grand Conseil élit pour six ans les membres de la Cour des comptes, sur préavis de la Commission de présentation.
 
@@ -1330,7 +1330,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
 
-###### Art. 158 Election complémentaire[^63]
+###### Art. 158 Election complémentaire[^64]
 
 <sup>1</sup> Une élection complémentaire a lieu lorsque le siège d'un membre devient vacant.
 
@@ -1342,7 +1342,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de l'assemblée, l'élection peut avoir lieu à mains levées.
 
-###### Art. 159[^64]
+###### Art. 159[^65]
 
 <sup>1</sup> L'élection est annoncée par au moins une publication dans la Feuille des avis officiels.
 
@@ -1354,7 +1354,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 ## Section III Commission de présentation
 
-###### Art. 160 Nomination[^65]
+###### Art. 160 Nomination[^66]
 
 <sup>1</sup> La Commission de présentation est composée de neuf députés et quatre experts indépendants. Les experts ne sont pas les mêmes selon qu'il s'agisse de l'élection des juges cantonaux ou des membres de la Cour des comptes.
 
@@ -1369,15 +1369,15 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 <sup>5</sup> Le choix des experts indépendants repose sur leurs qualifications, qui doivent être propres à assurer que les juges et juges suppléants du Tribunal cantonal, d'une part, et les membres de la Cour des comptes, d'autre part, remplissent les conditions posées par la loi.
 
-###### Art. 161 Audition des candidats[^66] – a) à une élection
+###### Art. 161 Audition des candidats[^67] – a) à une élection
 
-<sup>1</sup> La Commission de présentation peut convoquer les candidats ou requérir des compléments d'informations, aux fins de vérifier si les conditions posées par la présente loi ou la loi sur la Cour des comptes[^67] sont remplies.
+<sup>1</sup> La Commission de présentation peut convoquer les candidats ou requérir des compléments d'informations, aux fins de vérifier si les conditions posées par la présente loi ou la loi sur la Cour des comptes[^68] sont remplies.
 
-###### Art. 162 b) à une réélection[^68]
+###### Art. 162 b) à une réélection[^69]
 
 <sup>1</sup> Au cas où la Commission de présentation envisagerait de donner un préavis négatif à une réélection, elle entend le candidat concerné.
 
-###### Art. 163 Préavis[^69]
+###### Art. 163 Préavis[^70]
 
 <sup>1</sup> La Commission de présentation remet son préavis motivé au Grand Conseil, par l'intermédiaire de son Bureau, une semaine au plus tard avant la date de l'élection.
 
@@ -1435,54 +1435,54 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 [^28]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 23, Al. 4bis; entrée en vigueur au 01.01.2011; Modification Al. 3; entrée en vigueur au 01.01.2011; Introduction Art. 156a; entrée en vigueur au 01.01.2011)
 [^29]: Historique: Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. 2; entrée en vigueur au 01.07.2017)
 [^30]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^31]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 23, Al. 4bis; entrée en vigueur au 01.01.2011; Modification Al. 1 c; entrée en vigueur au 01.01.2011; Introduction Art. 156a; entrée en vigueur au 01.01.2011)
-[^32]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^33]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1-3; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^34]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^35]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Art. 86; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^36]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1-5; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^37]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^38]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^39]: Historique: Modif. 16 du 07.02.2017 (Modification Al. 2; entrée en vigueur au 01.07.2017)
-[^40]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^31]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^32]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 23, Al. 4bis; entrée en vigueur au 01.01.2011; Modification Al. 1 c; entrée en vigueur au 01.01.2011; Introduction Art. 156a; entrée en vigueur au 01.01.2011)
+[^33]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^34]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1-3; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^35]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^36]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Art. 86; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^37]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1-5; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^38]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^39]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^40]: Historique: Modif. 16 du 07.02.2017 (Modification Al. 2; entrée en vigueur au 01.07.2017)
 [^41]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^42]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^43]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Modification Al. t,1; entrée en vigueur au 01.07.2011; Abrogation Al. 2-4; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^44]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^45]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^46]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^42]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^43]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^44]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Modification Al. t,1; entrée en vigueur au 01.07.2011; Abrogation Al. 2-4; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^45]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^46]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
 [^47]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
 [^48]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^49]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^50]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Modification Al. 1-2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^51]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 129; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^52]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 130; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^53]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 131; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^54]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. t,1,3,5; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^55]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 133; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^56]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. t,2; entrée en vigueur au 01.07.2011; Abrogation Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^57]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^58]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 23, Al. 4bis; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Art. 156a; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^59]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^60]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 15 du 17.01.2017 (Modification Al. 1; entrée en vigueur au 01.05.2017; Introduction Al. 1bis; entrée en vigueur au 01.05.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,1bis; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^61]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Modification Al. 2-3; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^62]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Abrogation Al. 3-5; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^63]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Abrogation Art. 158; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^64]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Abrogation Art. 159; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
-[^65]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 23, Al. 4bis; entrée en vigueur au 01.01.2011; Introduction Art. 156a; entrée en vigueur au 01.01.2011; Modification Al. 1,4,5; entrée en vigueur au 01.01.2011) / Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. 2; entrée en vigueur au 01.07.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023; Abrogation Al. 4, a-b; entrée en vigueur au 01.01.2023; Modification Al. 5; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^66]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^67]: Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
-[^68]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^69]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
-[^70]: Voir l'organigramme de l'Etat de Vaud
-[^71]: Décret du 29.05.2012 arrêtant la liste des commissions thématiques pour la législature 2012-2017 (BLV 171.013)
-[^72]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^73]: Décret du 05.05.2009 fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2013-2017 (BLV 171.015)
-[^74]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (BLV 171.01.1)
-[^75]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^76]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
-[^77]: Code de procédure civile suisse du 19.12.2008 (RS 272)
-[^78]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^49]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^50]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^51]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Modification Al. 1-2; entrée en vigueur au 01.07.2011; Introduction Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^52]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 129; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^53]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 130; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^54]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 131; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^55]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. t,1,3,5; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^56]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Abrogation Art. 133; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^57]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. t,2; entrée en vigueur au 01.07.2011; Abrogation Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^58]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^59]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 23, Al. 4bis; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Art. 156a; entrée en vigueur au 01.01.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^60]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^61]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Introduction Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 15 du 17.01.2017 (Modification Al. 1; entrée en vigueur au 01.05.2017; Introduction Al. 1bis; entrée en vigueur au 01.05.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,1bis; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^62]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Modification Al. 2-3; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^63]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Modification Al. 2; entrée en vigueur au 01.07.2011; Abrogation Al. 3-5; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^64]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Abrogation Art. 158; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^65]: Historique: Modif. 7 du 05.04.2011 (Introduction Art. 10, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 12, Al. 2bis; entrée en vigueur au 01.07.2011; Introduction Art. 13, Al. 3bis; entrée en vigueur au 01.07.2011; Introduction Art. 39, Al. 2-6; entrée en vigueur au 01.07.2011; Introduction Art. 49a; entrée en vigueur au 01.07.2011; Introduction Art. 49b; entrée en vigueur au 01.07.2011; Introduction Art. 119, Al. 4-5; entrée en vigueur au 01.07.2011; Introduction Art. 120a; entrée en vigueur au 01.07.2011; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.07.2011; Introduction Art. 122, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 126a; entrée en vigueur au 01.07.2011; Introduction Art. 128, Al. 3; entrée en vigueur au 01.07.2011; Introduction Art. 155, Al. 2bis-2quater; entrée en vigueur au 01.07.2011; Abrogation Art. 159; entrée en vigueur au 01.07.2011; Introduction Art. 159a; entrée en vigueur au 01.07.2011)
+[^66]: Historique: Modif. 3 du 19.05.2009 (Introduction Art. 23, Al. 4bis; entrée en vigueur au 01.01.2011; Introduction Art. 156a; entrée en vigueur au 01.01.2011; Modification Al. 1,4,5; entrée en vigueur au 01.01.2011) / Modif. 13 du 24.03.2015 (Introduction Art. 32, Al. 4; entrée en vigueur au 01.07.2017; Introduction Art. 32a; entrée en vigueur au 01.07.2017; Modification Al. 2; entrée en vigueur au 01.07.2017) / Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023; Abrogation Al. 4, a-b; entrée en vigueur au 01.01.2023; Modification Al. 5; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^67]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^68]: Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
+[^69]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 163, Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^70]: Historique: Modif. 20 du 24.05.2022 (Introduction Art. 59a; entrée en vigueur au 01.01.2023; Introduction Art. 59b; entrée en vigueur au 01.01.2023; Introduction Art. 59c; entrée en vigueur au 01.01.2023; Introduction Art. 160a; entrée en vigueur au 01.01.2023; Introduction Al. 2; entrée en vigueur au 01.01.2023; Introduction Art. 167a; entrée en vigueur au 01.01.2023)
+[^71]: Voir l'organigramme de l'Etat de Vaud
+[^72]: Décret du 29.05.2012 arrêtant la liste des commissions thématiques pour la législature 2012-2017 (BLV 171.013)
+[^73]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^74]: Décret du 05.05.2009 fixant la rémunération du secrétaire général du Grand Conseil pour la législature 2013-2017 (BLV 171.015)
+[^75]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (BLV 171.01.1)
+[^76]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^77]: Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
+[^78]: Code de procédure civile suisse du 19.12.2008 (RS 272)
 [^79]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 [^80]: Code pénal suisse du 21.12.1937, RS 311.0
 [^81]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
