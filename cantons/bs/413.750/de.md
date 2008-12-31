@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.750"
 title: "Verordnung über die Bestehensnormen des Eidgenössischen Fähigkeitszeugnisses und der kaufmännischen Berufsmaturität an der Informatikmittelschule Basel"
 lang: "de"
-version: "2007-08-13"
-source: "https://www.lexfind.ch/tolv/10102/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2771"
 format: "pdf"
 ---
@@ -31,24 +31,29 @@ Leistungsfähigkeit im Sinne der massgebenden bundesrechtlichen Vorschriften fes
 
 ii. eidgenössisches fähigkeitszeugnis
 Prüfungsleitung, Prüfende, Expertinnen und Experten
-§ 2. Die Prüfungsleitung für die Modulprüfungen obliegt dem Rektorat. Es ist für die Durchführung der Prüfungen zuständig. Für die Fachnote Abschlussarbeit ist die Prüfungskommission der Lehrabschlussprüfungen Gewerbe, Industrie, Dienstleistungen Basel-Stadt zuständig. Die Abgabe des Fähigkeitszeugnisses erfolgt durch das Amt für die
-Berufsbildung und Berufsberatung.2)
+§ 2. Die Prüfungsleitung für die Modulprüfungen obliegt dem Rektorat. Es ist für die Durchführung der Prüfungen zuständig. Für die Fachnote Abschlussarbeit ist die Prüfungskommission der Lehrabschlussprüfungen Gewerbe, Industrie, Dienstleistungen Basel-Stadt zuständig. Die Abgabe des Fähigkeitszeugnisses erfolgt durch die Abteilung
+Berufsberatung, Berufs- und Erwachsenenbildung.2)
 2
 Für die Durchführung der Modulprüfungen sind die im Fach Informatik unterrichtenden Lehrpersonen verantwortlich. Für jede Schülerin bzw. jeden Schüler wird ein Notenportfolio geführt. Die kantonalen
 Prüfungsexpertinnen und -experten LAP haben eine Kontrollfunktion
 und können die Durchführung von Modulprüfungen überwachen. Die
-übrigen Expertinnen und Experten werden auf Vorschlag der Schulleitung von der Inspektion ernannt.
+übrigen Expertinnen und Experten werden auf Vorschlag der Schulleitung von der Inspektion2a) ernannt.
 
 1)
-2)
 
 SG 410.100.
 § 2 Abs. 1 in der Fassung des RRB vom 19. 6. 2007 (wirksam seit 13. 8. 2007).
 Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Wer seine
-Ausbildung vor dem Schuljahr 2005/2006 begonnen hat, schliesst sie nach bisherigem Recht ab.
+Ausbildung vor dem Schuljahr 2005/2006 begonnen hat, schliesst sie nach
+bisherigem Recht ab. Abs. 1 zudem geändert durch § 3 Ziff. 43 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
+2a)
+§ 2 Abs. 2: Mit der Änderung des Schulgesetzes vom 14. 1. 2009 ist der Begriff
+«Inspektion» geändert worden in «Schulkommission».
+2)
 
 1
-1. 10. 2007 77
+1. 7. 2009 82
 
 413.750
 
@@ -124,7 +129,7 @@ Berufsmaturität
 2007); dadurch wurde der bisherige Abs. 2 zu Abs. 3. Betreffend Übergangsbestimmung: Siehe Fussnote 2.
 
 3
-1. 10. 2007 77
+1. 7. 2009 82
 
 413.750
 
@@ -202,7 +207,7 @@ Berufsmaturitätsnoten der nicht geprüften Fächer
 Note aufgerundet.
 
 5
-1. 10. 2007 77
+1. 7. 2009 82
 
 413.750
 
@@ -258,4 +263,4 @@ des Schuljahres 2004/2005 wirksam.9)
 Wirksam seit 9. 8. 2004.
 
 7
-1. 10. 2007 77
+1. 7. 2009 82
