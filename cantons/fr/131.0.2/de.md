@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.2"
 title: "Gesetz über die Wahl der Richterinnen und Richter und die Aufsicht über sie"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/30082/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/30086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6274"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ Gesetz
 vom 11. Mai 2007
 
 über die Wahl der Richterinnen und Richter und die
-Aufsicht über sie (RWAG) 1)
-1) Für das Inkrafttreten der Artikel dieses Gesetzes: siehe Art. 22.
+Aufsicht über sie (RWAG)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 86, 121, 125, 127 und 128 der Verfassung des
@@ -41,15 +40,14 @@ b) die Mitglieder der besonderen Verwaltungsjustizbehörden sowie deren
 Stellvertreterinnen und Stellvertreter, mit Ausnahme der Mitglieder des
 Staatsrates und der Mitglieder der als Beschwerdeinstanz urteilenden
 Verwaltungsbehörden;
-
+c) die Generalstaatsanwältin oder der Generalstaatsanwalt und die
+Substitutinnen und Substituten der Staatsanwaltschaft;
 1
 
 Wahl und Aufsicht der Richterinnen und Richter – G
 
 131.0.2
 
-c) die Generalstaatsanwältin oder der Generalstaatsanwalt und die
-Substitutinnen und Substituten der Staatsanwaltschaft;
 d) die Beisitzerinnen und Beisitzer der Gerichte, der Friedensgerichte und
 der
 besonderen
@@ -60,6 +58,11 @@ Stellvertreterinnen und Stellvertreter.
 2 Als Berufsrichterinnen und -richter im Sinne dieses Gesetzes gelten die
 Richterinnen und Richter, die ihr Amt als Beruf ausüben, unabhängig
 davon, ob es sich um ein Vollpensum oder ein Teilpensum handelt.
+Art. 2a
+Natur der Entscheide
+Die Wahlen und die Entscheide des Grossen Rates und des Justizrats im
+Zusammenhang mit der Aufsicht über die Richterinnen und Richter
+werden in letzter kantonaler Instanz getroffen.
 2. KAPITEL
 Wahl
 Art. 3
@@ -78,18 +81,13 @@ Jahren Wohnsitz im Kanton haben.
 vorgesehenen Unvereinbarkeiten bleiben vorbehalten.
 Art. 4
 b) Ausbildung
-1 Die Berufsrichterinnen und -richter müssen im Besitz eines
+Die Berufsrichterinnen und -richter müssen im Besitz eines
 Anwaltspatentes oder eines Lizentiates oder Masters der Rechte sein und
 sich über genügende praktische Kenntnisse zur Ausübung des
 vorgesehenen Amtes ausweisen können.
 2 Diese Anforderungen gelten nicht für die Friedensrichterinnen und
 -richter.
-Art. 5
-
-Verfahren
-a) Grundsätze
-1 Die Richterinnen und Richter werden auf Stellungnahme des Justizrates
-vom Grossen Rat gewählt.
+1
 
 2
 
@@ -97,23 +95,34 @@ Wahl und Aufsicht der Richterinnen und Richter – G
 
 131.0.2
 
-2 Die Stellen müssen vorgängig ausgeschrieben werden.
+Art. 5
 
+Verfahren
+a) Grundsätze
+1 Die Richterinnen und Richter werden auf Stellungnahme des Justizrates
+vom Grossen Rat gewählt.
+2 Die Stellen müssen vorgängig ausgeschrieben werden.
 Art. 6
 b) Aufgaben des Justizrates
-1
 Der Justizrat organisiert die Ausschreibung, überprüft die
 Wählbarkeitsvoraussetzungen und beurteilt die Bewerbungen.
 2 Er leitet die Bewerbungsunterlagen an den Grossen Rat weiter; dieser
 unterbreitet sie der Justizkommission zur Stellungnahme.
+1
+
 Art. 7
 c) Verfahren vor dem Grossen Rat
-1 Die Richterinnen und Richter werden aus den Bewerberinnen und
+Die Richterinnen und Richter werden aus den Bewerberinnen und
 Bewerbern in Einzelwahl gewählt.
 2 Die Wahlen werden von der Justizkommission vorbereitet.
+1
+
 Art. 8
+
 Eid oder feierliches Versprechen
+
 1 Vor Amtsantritt leisten die Richterinnen und Richter vor dem Grossen
+
 Rat den Eid oder geben vor ihm das feierliche Versprechen ab, ihr Amt
 getreu auszuüben.
 2 Die Wahl wird hinfällig, wenn die gewählte Person den Eid nicht leisten
@@ -125,27 +134,30 @@ Die Richterinnen und Richter müssen im Kanton Wohnsitz haben.
 Aufsicht
 Art. 10
 Grundsätze
-1 Die Richterinnen und Richter unterstehen der Aufsicht durch den
+Die Richterinnen und Richter unterstehen der Aufsicht durch den
 Justizrat.
 2 Der Justizrat übt seine Aufsicht von Amtes wegen aus; er stützt sich
 dabei auf die von ihm gesammelten Informationen, auf Beschwerden und
 Anzeigen.
-3 Liegt ein Sachverhalt vor, der nach Ansicht des Justizrats Anlass zu einer
-Disziplinarmassnahme oder einer anderen Massnahme geben könnte, so
-eröffnet er ein Verfahren. Er informiert das Kantonsgericht.
+1
 
 3
 
 Wahl und Aufsicht der Richterinnen und Richter – G
 
-Art. 11
-
 131.0.2
+
+3 Liegt ein Sachverhalt vor, der nach Ansicht des Justizrats Anlass zu einer
+
+Disziplinarmassnahme oder einer anderen Massnahme geben könnte, so
+eröffnet er ein Verfahren. Er informiert das Kantonsgericht.
+Art. 11
 
 Disziplinarrecht
 a) Massnahmen
 
 1 Gegen die Richterinnen und Richter, die ihre Dienstpflichten absichtlich
+
 oder fahrlässig verletzen oder deren Verhalten mit der Würde ihres Amtes
 unvereinbar ist, können folgende Disziplinarmassnahmen ergriffen
 werden:
@@ -153,7 +165,6 @@ a) der Ordnungsruf;
 b) der Verweis;
 c) die disziplinarische Abberufung.
 2 Zusammen mit dem Verweis kann die Abberufung angedroht werden.
-
 Art. 12
 b) Verfahren
 Die Disziplinarmassnahmen können nur nach einer vom Justizrat
@@ -172,26 +183,30 @@ c) Zuständigkeit
 
 1 Der Ordnungsruf und der Verweis werden vom Justizrat ausgesprochen.
 2 Gelangt der Justizrat nach Abschluss der Untersuchung zur Auffassung,
-
 der Sachverhalt könnte eine Abberufung rechtfertigen, so überweist er die
 Akten dem Grossen Rat; dieser unterbreitet sie der Justizkommission zur
 Stellungnahme.
 3 Er informiert das Kantonsgericht.
+
 Art. 14
+
 d) Verjährung
+
 1 Das Recht, Disziplinarmassnahmen auszusprechen, verjährt zwei Jahre
+
 nach Kenntnis des Vorfalles.
 2 Diese Frist steht während der Dauer eines Strafverfahrens und während
 eines Beschwerdeverfahrens gegen den Disziplinarentscheid still.
-3 In jedem Fall verjährt das Recht, eine Disziplinarmassnahme
-auszusprechen, sieben Jahre nach der Begehung des Verschuldens.
-
 4
 
 Wahl und Aufsicht der Richterinnen und Richter – G
 
 131.0.2
 
+3
+
+In jedem Fall verjährt das Recht, eine Disziplinarmassnahme
+auszusprechen, sieben Jahre nach der Begehung des Verschuldens.
 Art. 15
 
 Abberufung
@@ -204,20 +219,29 @@ Belassung im Amt verunmöglicht.
 2 Wenn die Umstände es erlauben, werden sie vor der Abberufung
 schriftlich verwarnt.
 Art. 16
+
 b) Aufgaben des Justizrates
+
 1 Das Abberufungsverfahren wird vom Justizrat eröffnet. Im Übrigen ist
+
 Artikel 12 anwendbar.
-2 Der Justizrat kann gemäss den Bestimmungen des Gesetzes über das
+Der Justizrat kann gemäss den Bestimmungen des Gesetzes über das
 Staatspersonal, die sinngemäss gelten, die betroffene Person vorläufig in
 ihrer Tätigkeit suspendieren und die Gehaltszahlungen einstellen.
 3 Nach Abschluss der Untersuchung überweist er die Akten dem Grossen
 Rat; dieser unterbreitet sie der Justizkommission.
+2
+
 Art. 17
+
 c) Verfahren vor dem Grossen Rat
+
 1 Die Justizkommission prüft die Akten, hört die betroffene Person an und
+
 stellt dem Plenum Antrag.
 2 Die Beratungen und die Abstimmung sind geheim.
 3 Der Entscheid wird dem Justizrat mitgeteilt. Er ist endgültig.
+
 4. KAPITEL
 Schlussbestimmungen
 Art. 18
@@ -229,23 +253,25 @@ bisherigem Recht ernannt oder gewählt worden sind, werden gemäss
 neuem Recht wiedergewählt. Das Wahlverfahren wird jedoch ohne
 Ausschreibung durchgeführt, sofern der Justizrat nicht etwas anderes
 beschliesst.
-2 Sie werden auf das Ende ihrer Amtszeit wiedergewählt.
-
 5
 
 Wahl und Aufsicht der Richterinnen und Richter – G
 
 131.0.2
 
+2 Sie werden auf das Ende ihrer Amtszeit wiedergewählt.
 3 Die Friedensrichterinnen und -richter werden gemäss neuem Recht auf
 
 den 1. Januar 2008 gewählt.
-
 Art. 19
+
 b) Entschädigungen im Falle einer Nichtwiederwahl
+
 1 Werden Berufsrichterinnen und -richter nicht wiedergewählt, so haben
+
 sie Anspruch auf eine Entschädigung in der Höhe eines Jahresgehalts.
 2 Die Entschädigung wird jedoch nicht geschuldet, wenn sie aus einem
+
 vom Justizrat gebührend festgestellten Abberufungsgrund nicht
 wiedergewählt werden.
 3 Absatz 1 gilt nicht für die Richterinnen und Richter, die den
@@ -275,7 +301,6 @@ Bestandteil dieses Gesetzes ist, geändert:
 (SGF 132.1);
 7. Gesetz vom 18. Mai 1989 über die Mietgerichtsbarkeit (MGG) (SGF
 132.2);
-
 6
 
 Wahl und Aufsicht der Richterinnen und Richter – G
@@ -306,16 +331,11 @@ Gesetz vom 30. Mai 1990 über die Bodenverbesserungen (SGF
 917.1).
 
 Art. 22
-
 Inkrafttreten und Referendum
-
 1 Dieses Gesetz tritt am 1. Januar 2008 in Kraft.
 2 Die Bestimmungen betreffend die Wahl der Richterinnen und Richter
-
 (Art. 3–9) treten jedoch am 1. Juli 2007 in Kraft.
-
 3 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
-
 dem Finanzreferendum.
 
 ANHANG

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.2"
 title: "Gesetz über die Wahl der Richterinnen und Richter und die Aufsicht über sie"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/30082/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/30086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6274"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 Loi
 du 11 mai 2007
 
-sur l’élection et la surveillance des juges (LESJ) 1)
-1) Pour l’entrée en vigueur des dispositions de cette loi, cf. art. 22.
+sur l’élection et la surveillance des juges (LESJ)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 86, 121, 125, 127 et 128 de la Constitution du canton de
@@ -40,22 +39,27 @@ ainsi que leurs suppléants, à l’exception des membres du Conseil
 d’Etat et des membres des autorités administratives statuant sur
 recours ;
 c) le procureur général et les substituts du Ministère public ;
-
+d) les assesseurs des tribunaux et des justices de paix et les assesseurs des
+autorités spéciales de la juridiction administrative, ainsi que leurs
+suppléants.
 1
 
 Election et surveillance des juges – L
 
 131.0.2
 
-d) les assesseurs des tribunaux et des justices de paix et les assesseurs des
-autorités spéciales de la juridiction administrative, ainsi que leurs
-suppléants.
 2 Par juges professionnels, au sens de la présente loi, l’on entend les juges
+
 exerçant leur fonction à titre professionnel, à plein temps ou à temps
 partiel.
 * Dans le présent article, le masculin générique a dû être utilisé pour des
 raisons de lisibilité et désigne donc aussi les personnes de sexe féminin.
 
+Art. 2a
+Nature des décisions
+Les élections et les décisions du Grand Conseil et du Conseil de la
+magistrature relatives à la surveillance des juges sont prises en dernière
+instance cantonale.
 CHAPITRE 2
 Election
 Art. 3
@@ -73,8 +77,11 @@ dans le canton depuis au moins cinq ans.
 3 Les incompatibilités prévues par la Constitution et la loi d’organisation
 judiciaire sont réservées.
 Art. 4
+
 b) Formation
+
 1 Les juges professionnels doivent être titulaires du brevet d’avocat ou être
+
 titulaires d’une licence ou d’un master en droit et avoir fait preuve de
 connaissances pratiques suffisantes pour l’exercice de la fonction
 envisagée.
@@ -85,27 +92,39 @@ Procédure
 a) Principes
 1 Les juges sont élus par le Grand Conseil, sur le préavis du Conseil de la
 magistrature.
-2 Ils le sont à la suite d’une mise au concours.
 2
 
 Election et surveillance des juges – L
 
 131.0.2
 
+2 Ils le sont à la suite d’une mise au concours.
+
 Art. 6
+
 b) Rôle du Conseil de la magistrature
+
 1 Le Conseil de la magistrature organise la mise au concours, vérifie les
+
 conditions d’éligibilité et procède à l’évaluation des candidatures.
 2 Il transmet les dossiers au Grand Conseil qui les remet à la Commission
+
 de justice pour préavis.
 Art. 7
+
 c) Procédure devant le Grand Conseil
+
 1 Les juges sont élus au scrutin uninominal, parmi les personnes qui ont
+
 fait acte de candidature.
 2 Les élections sont préparées par la Commission de justice.
+
 Art. 8
+
 Serment ou promesse solennelle
+
 1 Avant d’entrer en fonction, les juges prêtent serment devant le Grand
+
 Conseil ou font devant lui la promesse solennelle de remplir fidèlement
 leurs fonctions.
 2 L’élection devient caduque lorsque la personne élue refuse de prêter
@@ -116,13 +135,24 @@ Les juges doivent être domiciliés dans le canton.
 CHAPITRE 3
 Surveillance
 Art. 10
+
 Principes
+
 1 Les juges sont soumis à la surveillance du Conseil de la magistrature.
 2 Celui-ci exerce sa surveillance d’office, sur la base des informations qu’il
+
 recueille, de plaintes ou de dénonciations.
 3 Lorsqu’il estime que des faits peuvent donner lieu à une sanction ou à
+
 une autre mesure, il ouvre une procédure. Il en informe le Tribunal
 cantonal.
+
+3
+
+Election et surveillance des juges – L
+
+131.0.2
+
 Art. 11
 
 Droit disciplinaire
@@ -130,12 +160,6 @@ a) Sanctions
 1 Le ou la juge qui enfreint ses devoirs de fonction, soit intentionnellement
 soit par négligence, ou qui a une conduite incompatible avec la dignité de
 sa fonction est passible des sanctions disciplinaires suivantes :
-3
-
-Election et surveillance des juges – L
-
-131.0.2
-
 a) le rappel à l’ordre ;
 b) le blâme ;
 c) la révocation disciplinaire.
@@ -151,21 +175,37 @@ d’enquête.
 3 Les dispositions du code de procédure et de juridiction administrative
 s’appliquent pour le surplus.
 Art. 13
+
 c) Compétence
+
 1 Le Conseil de la magistrature est compétent pour prononcer le rappel à
+
 l’ordre et le blâme.
 2 Lorsqu’il estime, au terme de l’enquête, que les faits peuvent justifier une
+
 révocation, il transmet le dossier au Grand Conseil qui le remet à la
 Commission de justice pour préavis.
 3 Il informe le Tribunal cantonal.
 Art. 14
+
 d) Prescription
+
 1 Le droit de prononcer une sanction disciplinaire se prescrit par deux ans
+
 dès la connaissance des faits.
 2 Ce délai est suspendu pendant la durée d’une procédure pénale ainsi que
+
 pendant celle d’une procédure de recours contre le prononcé disciplinaire.
 3 Dans tous les cas, le droit de prononcer une sanction disciplinaire se
+
 prescrit par sept ans dès que la faute a été commise.
+
+4
+
+Election et surveillance des juges – L
+
+131.0.2
+
 Art. 15
 
 Révocation
@@ -174,17 +214,8 @@ a) Motifs
 a) si une condition d'éligibilité n'est plus remplie ;
 b) en cas d’incapacité ou pour tout autre motif ne permettant pas son
 maintien en fonction.
-4
-
-Election et surveillance des juges – L
-
-131.0.2
-
-2
-
-Si les circonstances le permettent, la révocation est précédée d’un
+2 Si les circonstances le permettent, la révocation est précédée d’un
 avertissement écrit.
-
 Art. 16
 
 b) Rôle du Conseil de la magistrature
@@ -192,7 +223,6 @@ b) Rôle du Conseil de la magistrature
 1 La procédure de révocation est ouverte par le Conseil de la magistrature.
 
 Les dispositions de l’article 12 s’appliquent pour le surplus.
-
 2 Le Conseil de la magistrature peut prononcer la suspension provisoire de
 
 l’activité et du traitement de la personne concernée, conformément aux
@@ -201,11 +231,13 @@ dispositions de la loi sur le personnel de l’Etat, applicables par analogie.
 remet à la Commission de justice.
 Art. 17
 c) Procédure devant le Grand Conseil
-1 La Commission de justice examine le dossier, entend la personne
+La Commission de justice examine le dossier, entend la personne
 concernée et fait une proposition au plenum.
 2 Les débats ont lieu à huis clos et le vote, au bulletin secret.
 3 La décision est communiquée au Conseil de la magistrature. Cette
 décision est définitive.
+1
+
 CHAPITRE 4
 Dispositions finales
 Art. 18
@@ -219,26 +251,21 @@ réélection ne comprend pas de mise au concours.
 2 La réélection a lieu avec effet à la date d’expiration de la fonction.
 3 Les juges de paix sont élus conformément au nouveau droit, avec effet au
 1er janvier 2008.
-Art. 19
-b) Indemnités en cas de non-réélection
-En cas de non-réélection, les juges professionnels ont droit à une
-indemnité dont le montant correspond à celui d’un traitement annuel.
-2 Toutefois, l’indemnité n’est pas due si la non-réélection est fondée sur un
-motif de révocation dûment constaté par le Conseil de la magistrature.
-1
-
 5
 
 Election et surveillance des juges – L
 
 131.0.2
 
-3
-
-L’alinéa 1 n’est pas applicable aux juges qui sont au bénéfice des
+Art. 19
+b) Indemnités en cas de non-réélection
+1 En cas de non-réélection, les juges professionnels ont droit à une
+indemnité dont le montant correspond à celui d’un traitement annuel.
+2 Toutefois, l’indemnité n’est pas due si la non-réélection est fondée sur un
+motif de révocation dûment constaté par le Conseil de la magistrature.
+3 L’alinéa 1 n’est pas applicable aux juges qui sont au bénéfice des
 dispositions transitoires de la loi relative au traitement et à la prévoyance
 professionnelle des conseillers d’Etat, des préfets et des juges cantonaux.
-
 Art. 20
 Abrogations
 Sont abrogés :
@@ -266,18 +293,19 @@ dans l’annexe, qui fait partie de la présente loi :
 9. loi du 26 novembre 1998 concernant la privation de liberté à des fins
 d’assistance (RSF 212.5.5) ;
 10. loi du 18 février 1986 sur le registre foncier (RSF 214.5.1) ;
-11. loi du 7 novembre 2003 sur la mensuration officielle (LMO) (RSF
-214.6.1) ;
-12. loi du 9 mai 1996 d’application relative au bail à loyer et au bail à
-ferme non agricole (LABLF) (RSF 222.3.1) ;
-13. loi du 19 novembre 1997 sur l’Université (RSF 430.1) ;
-14. loi du 23 février 1984 sur l’expropriation (RSF 76.1) ;
+
 6
 
 Election et surveillance des juges – L
 
 131.0.2
 
+11. loi du 7 novembre 2003 sur la mensuration officielle (LMO) (RSF
+214.6.1) ;
+12. loi du 9 mai 1996 d’application relative au bail à loyer et au bail à
+ferme non agricole (LABLF) (RSF 222.3.1) ;
+13. loi du 19 novembre 1997 sur l’Université (RSF 430.1) ;
+14. loi du 23 février 1984 sur l’expropriation (RSF 76.1) ;
 15. loi du 30 mai 1990 sur les améliorations foncières (RSF 917.1).
 Art. 22
 Entrée en vigueur et referendum
