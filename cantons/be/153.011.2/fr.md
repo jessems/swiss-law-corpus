@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.2"
 title: "Stellenvermittlungsverordnung"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/126138/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22577"
 format: "pdf"
 ---
@@ -140,9 +140,9 @@ Art. 8
 Obligations de l’autorité en cas de suppressions de poste
 1 L’agent ou l’agente dont le poste doit être supprimé, en totalité ou en partie, doit être informée de ce fait
 
-le plus tôt possible par son supérieur ou sa supérieure hiérarchique dans le cadre d’un entretien, mais au
-plus tard douze mois avant la date prévue pour la suppression du poste. La date à laquelle les rapports de
-travail prendront fin doit lui être communiquée.
+le plus tôt possible par son supérieur ou sa supérieure hiérarchique dans le cadre d’un entretien,
+idéalement [Teneur du 15. 10. 2008] douze mois avant la date prévue pour la suppression du poste. La
+date à laquelle les rapports de travail prendront fin doit lui être communiquée.
 2 Dès que l’entretien prévu à l’alinéa 1 a eu lieu, l’autorité de nomination rend sans délai la décision
 
 mettant fin aux rapports de travail en cours, en respectant les délais prévus à l’article 25, alinéa 1 LPers
@@ -519,6 +519,8 @@ le chancelier: Nuspliger
 Appendice
 20.4.2005 O
 ROB 05–41; en vigueur dès le 1. 7. 2005
-Modification
+Modifications
 28.6.2006 O
 ROB 06–76 (II.); O sur l'Université (OUni); en vigueur dès le 1. 9. 2006
+15.10.2008 O
+ROB 08–114 (II.); Osur le personnel (OPers); en vigueur dès le 1. 1. 2009

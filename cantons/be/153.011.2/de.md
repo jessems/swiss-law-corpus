@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.2"
 title: "Stellenvermittlungsverordnung"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/126138/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22577"
 format: "pdf"
 ---
@@ -137,9 +137,9 @@ Art. 8
 Pflichten der Behörde bei Stellenaufhebungen
 1 Die Vorgesetzten informieren Mitarbeiterinnen und Mitarbeiter, deren Stelle ganz oder teilweise
 
-aufgehoben werden soll, in einem Gespräch so rasch als möglich, spätestens aber zwölf Monate vor der
-geplanten Stellenaufhebung. Es ist mitzuteilen, auf welchen Termin das Arbeitsverhältnis beendet werden
-soll (Endtermin).
+aufgehoben werden soll, in einem Gespräch so rasch als möglich, idealerweise [Fassung vom 15. 10. 2008]
+zwölf Monate vor der geplanten Stellenaufhebung. Es ist mitzuteilen, auf welchen Termin das
+Arbeitsverhältnis beendet werden soll (Endtermin).
 2 Die Ernennungsbehörde erlässt die Verfügung zur Beendigung des bisherigen Arbeitsverhältnisses
 
 ohne Verzug und unter Berücksichtigung der Frist nach Artikel 25 Absatz 1 PG, nachdem das Gespräch
@@ -512,6 +512,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 20.4.2005 V
 BAG 05–41, in Kraft am 1. 7. 2005
-Änderung
+Änderungen
 28.6.2006 V
 über die Universität, BAG 06–76 (II.), in Kraft am 1. 9. 2006
+15.10.2008 V
+Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
