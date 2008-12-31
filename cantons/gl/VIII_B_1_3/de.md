@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/3"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37128/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/37130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7368"
 format: "pdf"
 ---
@@ -470,7 +470,9 @@ Rechtsschutz
 1
 Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen
 Bestimmungen nach dem Verwaltungsrechtspflegegesetz1).
-2 Ist bei einem erstinstanzlichen umweltrechtlichen Entscheid die direkte
+2 Gegen Entscheide betreffend Kantonsbeiträge gemäss Artikel 36 ist die
+Beschwerde an das Verwaltungsgericht ausgeschlossen.
+3 Ist bei einem erstinstanzlichen umweltrechtlichen Entscheid die direkte
 Information der Betroffenen mit einem unverhältnismässigen Aufwand verbunden oder können die Betroffenen nicht abschliessend bezeichnet
 werden, so wird der Entscheid im Amtsblatt publiziert und mit einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Vorbehalten bleiben spezielle
 Verfahrensregelungen.
@@ -480,19 +482,18 @@ Verfahrenskoordination
 1 Umweltschutzrechtliche Bewilligungen sollen soweit möglich mit anderen
 
 notwendigen Bewilligungen koordiniert werden.
-2 Bedarf es in Zusammenhang mit einem Bauvorhaben einer umweltschutzrechtlichen Bewilligung, so übermittelt die dafür zuständige Behörde ihren
+2
+Bedarf es in Zusammenhang mit einem Bauvorhaben einer umweltschutzrechtlichen Bewilligung, so übermittelt die dafür zuständige Behörde ihren
 Entscheid samt allfälligen Auflagen im Rahmen des Vorprüfungsverfahrens
 gemäss Artikel 37 Absatz 3 des Raumplanungs- und Baugesetzes2) der
 Bewilligungsbehörde. Diese eröffnet mit ihrem Bewilligungsentscheid auch
 den umweltschutzrechtlichen Entscheid.
-3 Der Regierungsrat ist befugt, weitere für die Koordination der Verfahren
-notwendige Bestimmungen zu erlassen.
 1) GS III G/1
 2)
 
 GS VII B/1/1
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 11
 
@@ -500,12 +501,16 @@ VIII B/1/3
 
 Kantonales Umweltschutzgesetz
 
+3 Der Regierungsrat ist befugt, weitere für die Koordination der Verfahren
+
+notwendige Bestimmungen zu erlassen.
 Art. 39 *
 Gebühren
 1 Für Kontrollen und besondere Dienstleistungen nach diesem Gesetz und
-den zugehörigen Ausführungsvorschriften werden Gebühren erhoben.
-2 Der Regierungsrat erlässt eine Gebührenverordnung.
 
+den zugehörigen Ausführungsvorschriften werden Gebühren erhoben.
+2
+Der Regierungsrat erlässt eine Gebührenverordnung.
 Art. 40 *
 Strafbestimmungen
 1 Wer vorsätzlich
@@ -530,7 +535,6 @@ Art. 42
 Inkrafttreten
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 Datum des Inkrafttretens: 1. Januar 19901)
-
 1) B des RR vom 19. Dezember 1989
 
 12
@@ -548,7 +552,7 @@ Abs. 1 und 3 [n]), 16 Abs. 1, 17 Abs. 1 (+), 19 Abs. 2, (20), (21 [n]), (21)
 und (22) bisher zu (22) und (23), (22), (Titel III. [n]), (23), (24 [n]),
 23 – 25 bisher zu (25 ), (26) und 27, 25, (28 [n]), (26 – 31 bisher zu
 29 –34), (31), 33 Abs. 5 (+), (34), 35 (n), (32) und 33 bisher zu (36) und
-37, 37 Abs. 2 (n), 38 (n), 34–37 bisher zu 39 – 42, 39, 40 Abs. 1 und
+37, (37 Abs. 2 [n]), 38 (n), 34–37 bisher zu 39 – 42, 39, 40 Abs. 1 und
 (4 [n]) in Kraft ab 1. Januar 1999
 LG 2. Mai 2004
 (SBE 9. Bd. Heft 2 S. 91)
@@ -558,14 +562,20 @@ mit allen notwendigen Unterlagen vor dem 1. Mai 2004 eingereicht
 worden und das Vorhaben spätestens am 1. Januar 2006 abgeschlossen und abgerechnet ist. Nicht angerechnet wird die Dauer
 allfälliger Rechtsmittelverfahren.
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
+(SBE 10. Bd. Heft 1 S. 65)
 Art. 3, 6 Abs. 2, 11, 12 Abs. 3, 13 Abs. 3, 14, 15 Abs. 1 und 3, 19 Abs.1
 und 3, 19a (n), 19b (n), 20 Sachüberschrift, Abs. 1, 3 (+) und 4 (+), 21
 (+), Titel III., 23, 24 Abs. 2, 25, 26 Abs. 2 und 3, 27 Abs. 3, 28 Abs. 3,
 30 Abs. 2, 31 Sachüberschrift, Abs. 1, 3, 4 (+) und 5 (+), 31a (n), 32
 Sachüberschrift, Abs. 1, 2 und 4 (n), 34 Abs. 1, 2 und 5, 36 Abs. 3,
-40 Abs. 4 in Kraft ab sofort (RVO)
+40 Abs. 4 in Kraft ab sofort (RVO) (Art. 11, 19 Abs. 1 erster Satz, 19a
+Abs. 1 Bst. b und c, 19b, 20 Abs. 1, 26 Abs. 2 und 3, 30 Abs. 2, 31,
+32, 34 Abs. 1, 2 und 5 genehm. Bundeskanzlei 3. November 2006)
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 519)
+Art. 37 Abs. 2 (n), Abs. 2 bisher zu Abs. 3 in Kraft ab 1. Januar 2009
+(Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 13
