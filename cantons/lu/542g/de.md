@@ -3,193 +3,130 @@ jurisdiction: "LU"
 number: "542g"
 title: "Reglement über den Master in Advanced Studies in Public History an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/61595/de"
+version: "2009-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542g/versions/2170/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11639"
-format: "pdf"
+format: "lexwork"
 ---
 
-Reglement
-über den Master in Advanced Studies in Public History an der Fakultät II für Kultur- und
-Sozialwissenschaften der Universität Luzern
-vom 9. Mai 2007 *
+542g
+
+Reglement<br>über den Master in Advanced Studies in Public History an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
+
+vom 09.05.2007 (Stand 01.01.2009)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1f des Universitätsgesetzes vom 17. Januar 2000 1 ,
+
+gestützt auf § 16 Absatz 1f des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand
+###### § 1 Gegenstand
 
-1 Der Master in Advanced Studies in Public History (MAS Public History) befähigt zur Vermittlung von
+<sup>1</sup> Der Master in Advanced Studies in Public History (MAS Public History) befähigt zur Vermittlung von historischen Inhalten an ein nicht spezialisiertes Publikum.
 
-historischen Inhalten an ein nicht spezialisiertes Publikum.
+<sup>2</sup> Mit dem Studiengang werden Kompetenzen in Projektmanagement, Kommunikation, Unternehmensführung, mediumspezifischer Vermittlung und Produktion und in Wissenschaftlichkeit und Reflexion zu Geschichte und Öffentlichkeit erworben.
 
-2 Mit dem Studiengang werden Kompetenzen in Projektmanagement, Kommunikation,
+<sup>3</sup> Der erfolgreiche Abschluss des Studiengangs berechtigt zum Titel «Master of Advanced Studies (Universität Luzern) in Public History».
 
-Unternehmensführung, mediumspezifischer Vermittlung und Produktion und in Wissenschaftlichkeit und
-Reflexion zu Geschichte und Öffentlichkeit erworben.
+<sup>4</sup> Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die Weiterbildung an der Universität Luzern vom 6. Dezember 2006[^2].
 
-3 Der erfolgreiche Abschluss des Studiengangs berechtigt zum Titel «Master of Advanced Studies
+###### § 2 Organisation
 
-(Universität Luzern) in Public History».
+<sup>1</sup> Der MAS Public History wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften und unter der wissenschaftlichen Verantwortung der Studiengangleitung durchgeführt.
 
-4 Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die
+<sup>2</sup> Er wird in Zusammenarbeit mit Historischen Instituten anderer schweizerischer Universitäten angeboten. Diese Zusammenarbeit wird in einer separaten Vereinbarung geregelt.
 
-Weiterbildung an der Universität Luzern vom 6. Dezember 2006 2 .
-§2
+###### § 3 Umfang und Struktur
 
-Organisation
+<sup>1</sup> Der Studiengang kann in vier Semestern abgeschlossen werden und umfasst mindestens 60 ECTS-Kreditpunkte.
 
-1 Der MAS Public History wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften und unter
+<sup>2</sup> Der Studiengang umfasst die fünf Module «Unternehmen», «Projektmanagement und Kommunikation», «Schreiben und Recherchieren», «Audiovisuelle Medien und Internet» und «Erinnerungskultur, Geschichtswissenschaft, Reflexion».
 
-der wissenschaftlichen Verantwortung der Studiengangleitung durchgeführt.
+<sup>3</sup> Jedes Modul umfasst mindestens 85 Kursstunden oder 11 Kurstage. Die Module können in beliebiger Reihenfolge besucht werden.
 
-2 Er wird in Zusammenarbeit mit Historischen Instituten anderer schweizerischer Universitäten angeboten.
+<sup>4</sup> Zum Abschluss des Studiengangs findet ein Integrationstag (Teil des Moduls «Erinnerungskultur, Geschichtswissenschaft, Reflexion») statt, an dem verschiedene Themen und Inhalte der Module im Beisein mehrerer Referentinnen und Referenten zusammengeführt werden und die Masterarbeiten vorgestellt und diskutiert werden.
 
-Diese Zusammenarbeit wird in einer separaten Vereinbarung geregelt.
-§3
+###### § 4 Qualitätssicherung und Reporting
 
-Umfang und Struktur
+<sup>1</sup> Der MAS Public History wird durch systematische Rückmeldeverfahren und Auswertungen begleitet und zyklisch mit verschiedenen Schwerpunkten evaluiert.
 
-1 Der Studiengang kann in vier Semestern abgeschlossen werden und umfasst mindestens 60 ECTS-
+<sup>2</sup> Die Erkenntnisse werden bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung der Lehrpersonen berücksichtigt.
 
-Kreditpunkte.
+###### § 5 Zulassung und Durchführung
 
-2 Der Studiengang umfasst die fünf Module «Unternehmen», «Projektmanagement und Kommunikation»,
+<sup>1</sup> Zum Studiengang wird zugelassen, wer über ein Lizentiat oder einen Masterabschluss an einer Universität oder Fachhochschule im Fach Geschichte oder über eine vergleichbare Ausbildung verfügt. Die Studiengangleitung entscheidet über die Zulassung, vorbehältlich der Genehmigung durch den Prüfungsausschuss.
 
-«Schreiben und Recherchieren», «Audiovisuelle Medien und Internet» und «Erinnerungskultur,
-Geschichtswissenschaft, Reflexion».
+<sup>2</sup> Der Studiengang wird durchgeführt, wenn aufgrund der Anmeldungen die Finanzierung des Kurses gewährleistet ist. Die Studiengangleitung kann die Teilnehmendenzahl beschränken.
 
-3 Jedes Modul umfasst mindestens 85 Kursstunden oder 11 Kurstage. Die Module können in beliebiger
+<sup>3</sup> Übersteigt die Zahl der Bewerberinnen und Bewerber die verfügbaren Plätze, so entscheidet die Studiengangleitung über die Zulassung. Es besteht kein Anspruch auf Aufnahme.
 
-Reihenfolge besucht werden.
+###### § 6 Module, Leistungsnachweise und ECTS-Kreditpunkte
 
-4 Zum Abschluss des Studiengangs findet ein Integrationstag (Teil des Moduls «Erinnerungskultur,
+<sup>1</sup> Ein Modul ist erfolgreich absolviert, wenn es mindestens zu 80 Prozent besucht wurde. Absenzen über 20 Prozent der Kurszeiten müssen kompensiert werden, damit die ECTS-Kreditpunkte erreicht sind. Beim erfolgreichen Besuch eines Moduls werden 7 ECTS-Kreditpunkte erreicht.
 
-Geschichtswissenschaft, Reflexion») statt, an dem verschiedene Themen und Inhalte der Module im Beisein
-mehrerer Referentinnen und Referenten zusammengeführt werden und die Masterarbeiten vorgestellt und
-diskutiert werden.
-§4
+<sup>2</sup> Zu jedem Modul ist ein Fallbericht zu verfassen, der den Kursinhalt mit der eigenen Berufspraxis verbindet und den Wissenstransfer reflektiert. Während des ganzen Studiengangs sind sechs Fallberichte zu verfassen. Mit allen genehmigten Fallberichten werden 3 ECTS-Kreditpunkte erreicht.
 
-Qualitätssicherung und Reporting
+<sup>3</sup> Alle Studierenden haben eine Masterarbeit vorzulegen. Die genehmigte Masterarbeit entspricht einer Leistung von 18 ECTS-Kreditpunkten.
 
-1 Der MAS Public History wird durch systematische Rückmeldeverfahren und Auswertungen begleitet und
+<sup>4</sup> Die Studierenden haben acht Praxisgemeinschaften zu organisieren, die besondere Aspekte der Public History zum Gegenstand haben. Über jede Sitzung ist ein Protokoll zu verfassen. Diese Leistung entspricht 2 ECTS-Kreditpunkten.
 
-zyklisch mit verschiedenen Schwerpunkten evaluiert.
+<sup>5</sup> Die Studierenden haben einen aktiven Beitrag an einem einschlägigen Kongress zu leisten. Der genehmigte Beitrag entspricht 2 ECTS-Kreditpunkten.
 
-2 Die Erkenntnisse werden bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung der
+# 2 Zertifikate
 
-Lehrpersonen berücksichtigt.
-§5
+###### § 7 Certificate of Advanced Studies
 
-Zulassung und Durchführung
+<sup>1</sup> Die Studiengangleitung stellt den Teilnehmerinnen und Teilnehmern für den Besuch von je zwei Modulen ein Zertifikat aus, das die Bezeichnung «Certificate of Advanced Studies (Universität Luzern) in Public History» und den Namen der Module trägt.
 
-1 Zum Studiengang wird zugelassen, wer über ein Lizentiat oder einen Masterabschluss an einer Universität
+<sup>2</sup> Für ein Zertifikat müssen insgesamt 16 ECTS-Kreditpunkte erreicht werden, 14 ECTS-Kreditpunkte für das Absolvieren der zwei Module, 1 ECTS-Kreditpunkt für den Besuch von vier Praxisgemeinschaften und 1 ECTS-Kreditpunkt für zwei Fallberichte.
 
-oder Fachhochschule im Fach Geschichte oder über eine vergleichbare Ausbildung verfügt. Die
-Studiengangleitung entscheidet über die Zulassung, vorbehältlich der Genehmigung durch den
-Prüfungsausschuss.
+###### § 8 Master of Advanced Studies
 
-2 Der Studiengang wird durchgeführt, wenn aufgrund der Anmeldungen die Finanzierung des Kurses
+<sup>1</sup> Die Studiengangleitung stellt den Teilnehmerinnen und Teilnehmern ein Master-Diplom über die erfolgreiche Absolvierung des Studienganges aus, wenn alle Voraussetzungen wie folgt erfüllt sind:
 
-gewährleistet ist. Die Studiengangleitung kann die Teilnehmendenzahl beschränken.
+- a. Besuch von fünf Modulen und Erfüllung der entsprechenden Leistungsnachweise im Umfang von insgesamt 35 ECTS-Punkten,
+- b. sechs genehmigte Fallberichte (3 ECTS),
+- c. Besuch der acht selbst organisierten Praxisgemeinschaften und Mitarbeit am genehmigten Protokoll (2 ECTS),
+- d. genehmigter aktiver Beitrag an einem einschlägigen Kongress (2 ECTS),
+- e. genehmigte Masterarbeit (18 ECTS),
+- f. alle Gebühren im Zusammenhang mit dem Studiengang geleistet sind.
 
-3 Übersteigt die Zahl der Bewerberinnen und Bewerber die verfügbaren Plätze, so entscheidet die
+<sup>2</sup> Der Diplomzusatz gibt Aufschluss über Inhalt und Umfang des Studienganges und die Titel der Arbeiten.
 
-Studiengangleitung über die Zulassung. Es besteht kein Anspruch auf Aufnahme.
-§6
+# 3 Schlussbestimmungen
 
-Module, Leistungsnachweise und ECTS-Kreditpunkte
+###### § 9 Überschüsse
 
-1 Ein Modul ist erfolgreich absolviert, wenn es mindestens zu 80 Prozent besucht wurde. Absenzen über 20
+<sup>1</sup> Die Universitätsleitung definiert die Verwendung von Überschüssen.
 
-Prozent der Kurszeiten müssen kompensiert werden, damit die ECTS-Kreditpunkte erreicht sind. Beim
-erfolgreichen Besuch eines Moduls werden 7 ECTS-Kreditpunkte erreicht.
+###### § 10 \* Rechtspflege
 
-2 Zu jedem Modul ist ein Fallbericht zu verfassen, der den Kursinhalt mit der eigenen Berufspraxis verbindet
+<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann innert 30 Tagen beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Beschwerde geführt werden.
 
-und den Wissenstransfer reflektiert. Während des ganzen Studiengangs sind sechs Fallberichte zu verfassen.
-Mit allen genehmigten Fallberichten werden 3 ECTS-Kreditpunkte erreicht.
+###### § 11 Inkrafttreten
 
-3 Alle Studierenden haben eine Masterarbeit vorzulegen. Die genehmigte Masterarbeit entspricht einer
+<sup>1</sup> Das Reglement tritt am 1. September 2007 in Kraft. Es ist zu veröffentlichen.
 
-Leistung von 18 ECTS-Kreditpunkten.
+G 2007 246
 
-4 Die Studierenden haben acht Praxisgemeinschaften zu organisieren, die besondere Aspekte der Public
+# Änderungstabelle - nach Paragraf
 
-History zum Gegenstand haben. Über jede Sitzung ist ein Protokoll zu verfassen. Diese Leistung entspricht 2
-ECTS-Kreditpunkten.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 09.05.2007 | 01.09.2007 | Erstfassung | G 2007 246 |
+| § 10 | 29.04.2009 | 01.01.2009 | geändert | G 2009 154 |
 
-5 Die Studierenden haben einen aktiven Beitrag an einem einschlägigen Kongress zu leisten. Der genehmigte
+# Änderungstabelle - nach Beschlussdatum
 
-Beitrag entspricht 2 ECTS-Kreditpunkten.
-
-II. Zertifikate
-§7
-
-Certificate of Advanced Studies
-
-1 Die Studiengangleitung stellt den Teilnehmerinnen und Teilnehmern für den Besuch von je zwei Modulen
-
-ein Zertifikat aus, das die Bezeichnung «Certificate of Advanced Studies (Universität Luzern) in Public
-History» und den Namen der Module trägt.
-
-2 Für ein Zertifikat müssen insgesamt 16 ECTS-Kreditpunkte erreicht werden, 14 ECTS-Kreditpunkte für
-
-das Absolvieren der zwei Module, 1 ECTS-Kreditpunkt für den Besuch von vier Praxisgemeinschaften und 1
-ECTS-Kreditpunkt für zwei Fallberichte.
-§8
-
-Master of Advanced Studies
-
-1 Die Studiengangleitung stellt den Teilnehmerinnen und Teilnehmern ein Master-Diplom über die
-
-erfolgreiche Absolvierung des Studienganges aus, wenn alle Voraussetzungen wie folgt erfüllt sind:
-a. Besuch von fünf Modulen und Erfüllung der entsprechenden Leistungsnachweise im Umfang von
-insgesamt 35 ECTS-Punkten,
-b. sechs genehmigte Fallberichte (3 ECTS),
-c. Besuch der acht selbst organisierten Praxisgemeinschaften und Mitarbeit am genehmigten Protokoll (2
-ECTS),
-d. genehmigter aktiver Beitrag an einem einschlägigen Kongress (2 ECTS),
-e.
-
-genehmigte Masterarbeit (18 ECTS),
-
-f.
-
-alle Gebühren im Zusammenhang mit dem Studiengang geleistet sind.
-
-2 Der Diplomzusatz gibt Aufschluss über Inhalt und Umfang des Studienganges und die Titel der Arbeiten.
-
-III. Schlussbestimmungen
-§9
-
-Überschüsse
-
-Die Universitätsleitung definiert die Verwendung von Überschüssen.
-§ 10
-
-Rechtspflege
-
-Gegen Verfügungen im Zusammenhang mit diesem Reglement kann innert 20 Tagen beim Bildungs- und
-Kulturdepartement des Kantons Luzern schriftlich und begründet Beschwerde geführt werden.
-§ 11
-
-Inkrafttreten
-
-Das Reglement tritt am 1. September 2007 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 9. Mai 2007
-
-Im Namen des Universitätsrates
-Der Präsident: Dr. Anton Schwingruber
-Der Rektor: Prof. Dr. Rudolf Stichweh
-
-* G 2007 246
-1 SRL Nr. 539
-2 SRL Nr. 539i
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 09.05.2007 | 01.09.2007 | Erlass | Erstfassung | G 2007 246 |
+| 29.04.2009 | 01.01.2009 | § 10 | geändert | G 2009 154 |
+
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 539i
