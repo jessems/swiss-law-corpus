@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428"
 title: "Verordnung vom 9. August 1988 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRV)"
 short: "ABRV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20040101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Arbeitsbeschaffungsreserven
 823.331
 
 (ABRV)
-vom 9. August 1988 (Stand am 20. Juli 2004)
+vom 9. August 1988 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 des Bundesgesetzes vom 20. Dezember 19851
@@ -33,10 +33,10 @@ Berechtigte Unternehmen
 1 Als Unternehmen gelten die privatrechtlich organisierten Unternehmen, die ord-
 
 nungsgemäss Buch führen.
+2 Als
 
-2 Als Arbeitnehmer gelten Personen, die im berechtigten Unternehmen während
+Arbeitnehmer gelten Personen, die im berechtigten Unternehmen während
 mindestens der Hälfte der normalen Arbeitszeit beschäftigt sind.
-
 Art. 2
 
 Ausschluss von der Reservenbildung
@@ -86,16 +86,16 @@ Monaten nach Abschluss des Geschäftsjahres, in dem die Reserven verbucht worden
 sind, den entsprechenden Betrag dem Bund oder auf ein Sperrkonto einer Bank
 überweisen. Auf begründetes Gesuch hin kann das Staatssekretariat für Wirtschaft
 (seco)2 die Frist um höchstens sechs Monate verlängern.
-
 2 Das
 
 Eidgenössische Volkswirtschaftsdepartement (Departement) kann mit den
 Banken Vereinbarungen über die Entgegennahme von Einlagen und die Verzinsung
 von Reservevermögen abschliessen.
 
-3 Unternehmen dürfen die Einlagen nur bei den Banken vornehmen, die die Vereinbarung vom 29. Juli 1988 mit dem Bund unterzeichnet haben. Das Sperrkonto lautet
-auf den Namen des Unternehmens.
+3 Unternehmen dürfen die Einlagen nur bei den Banken vornehmen, die die Verein-
 
+barung vom 29. Juli 1988 mit dem Bund unterzeichnet haben. Das Sperrkonto lautet
+auf den Namen des Unternehmens.
 Art. 5
 
 Sperrfrist für die Bildung von Reserven
@@ -110,17 +110,15 @@ Verzinsung von Einlagen bis 31. Dezember 20033
 
 schen Mittel, auf- bzw. abgerundet auf 1/8 Prozent, aus dem Kassazinssatz für Obligationen der Eidgenossenschaft für 10 Jahre und den durchschnittlichen Zinssätzen
 für Kassenobligationen der Grossbanken.4
-
 2 Der Zinssatz wird auf Beginn jedes Vierteljahres der Zinsentwicklung angepasst.
 
 Die neuen Sätze gelten für den gesamten Reservenbestand.
-
 3 Die Schweizerische Bankiervereinigung ermittelt den Zinssatz und teilt diesen der
 
 Eidgenössischen Finanzverwaltung, dem seco und den an der Vereinbarung (Art. 4
 Abs. 3) beteiligten Banken mit.
-
 4 Das Unternehmen kann am Jahresende über die Zinsen verfügen. Sie werden nicht
+
 dem Sperrkonto gutgeschrieben und sind steuerbarer Ertrag.
 
 2
@@ -130,13 +128,13 @@ dem Sperrkonto gutgeschrieben und sind steuerbarer Ertrag.
 2
 
 Ausdruck gemäss Art. 22 Abs. 2 Ziff. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
-1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+1999 (AS 2000 187). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
 (AS 2004 3435).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
 (AS 2004 3435).
 
-Bildung steuergünstiger Arbeitsbeschaffungsreserven – V
+Bildung steuergünstiger Arbeitsbeschaffungsreserven
 
 Art. 6a5
 
@@ -180,18 +178,29 @@ Art. 9
 Verwendungsnachweis
 (Art. 13 ABRG)
 
-1 Innert zwei Jahren nach Ablauf der Frist für die Durchführung der Arbeitsbeschaf-
+1 Innert einem Jahr nach Ablauf der Frist für die Durchführung der Arbeitsbeschaf-
 
 fungsmassnahmen muss das Unternehmen nachweisen, dass diese ordnungsgemäss
-im Umfang des beanspruchten Reservevermögens durchgeführt worden sind.
-
+im Umfang des gesamten Reservevermögens durchgeführt worden sind.6
 2 Der Nachweis hat insbesondere folgende Angaben zu enthalten:
-
-5
 
 a.
 
+5
+6
+
 die Bestätigung, dass die Fristen (Art. 8) eingehalten worden sind;
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
+(AS 2004 3435).
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6479).
+
+3
+
+823.331
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 b.
 
@@ -200,18 +209,8 @@ die Zusammenstellung der Kosten für die Aufträge an Dritte sowie der Kosten f�
 c.
 
 den Kontoauszug der Eidgenössischen Finanzverwaltung oder der Bank.
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2004
-(AS 2004 3435).
 
-3
-
-823.331
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
-3 Auf begründetes Gesuch hin kann das seco die Frist für die Einreichung des Nach-
-
-weises verlängern.
+3 ...7
 
 3. Abschnitt: Steuerliche Behandlung
 Art. 10
@@ -222,7 +221,6 @@ Steuervergünstigungen der Kantone und Gemeinden
 1 Unternehmen mit ausserkantonalen Betriebsstätten gewährt der Bund die Steuer-
 
 vergünstigung ohne Einschränkung, sofern der Sitzkanton eine steuerfreie Reservenbildung zulässt.
-
 2 Bei der Verlegung des Sitzes oder einer Betriebsstätte in einen anderen Kanton
 
 unterliegen die Reserven keiner kantonalen oder kommunalen Besteuerung.
@@ -251,11 +249,8 @@ trennt vom übrigen Einkommen eine volle Jahressteuer zum Höchstsatz der direkt
 Bundessteuer. Die Verrechnung mit Verlusten aus dem laufenden oder aus früheren
 Geschäftsjahren ist ausgeschlossen. In Härtefällen kann die Jahressteuer ermässigt
 werden.
-
 3 Zuständig für die Veranlagung und den Bezug der nachträglichen Besteuerung ist
-
 der Sitzkanton des Unternehmens.
-
 4 Die nachträgliche Besteuerung durch die Kantone bleibt vorbehalten.
 
 Art. 12
@@ -266,18 +261,24 @@ Interkantonale Steuerausscheidung
 Für die interkantonale Ausscheidung der Steuervergünstigung gelten die Grundsätze
 für die Ausscheidung des steuerrechtlichen Gewinns.
 
+7
+
+4
+
+Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6479).
+
+Bildung steuergünstiger Arbeitsbeschaffungsreserven
+
+823.331
+
 4. Abschnitt: Meldepflicht
 (Art. 18 ABRG)
 
 Art. 13
 Das Unternehmen muss Änderungen von Namen, Rechtsform, Sitz und Zweck sowie Branchenzugehörigkeit innert Monatsfrist dem seco melden.
-4
 
-Bildung steuergünstiger Arbeitsbeschaffungsreserven – V
-
-823.331
-
-5. Abschnitt:6 ...
+5. Abschnitt:8 ...
 Art. 14–15
 ...
 
@@ -287,7 +288,7 @@ Art. 16
 Änderung der Verordnung über die Arbeitsbeschaffungsreserven
 (Art. 26 ABRG)
 
-Die Verordnung vom 11. März 19527 über die Arbeitsbeschaffungsreserven wird
+Die Verordnung vom 11. März 19529 über die Arbeitsbeschaffungsreserven wird
 wie folgt geändert:
 Art. 1, 2 und 6-8
 Aufgehoben
@@ -297,16 +298,9 @@ Art. 13
 Aufgehoben
 Art. 14
 ...
-Art. 18 und 19
-Aufgehoben
-Art. 17
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Oktober 1988 in Kraft.
-
-6
-7
+8
+9
 
 Aufgehoben durch Anhang 3 Ziff. 16 der V vom 3. Febr. 1993 über Organisation und
 Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
@@ -316,6 +310,29 @@ SR 823.321. Die hienach aufgeführten Änd. sind eingefügt in der genannten V.
 
 823.331
 
+Arbeitsmarkt und Arbeitsbeschaffung
+
+Art. 18 und 19
+Aufgehoben
+Art. 16a10
+
+Letztmalige allgemeine Freigabe der Arbeitsbeschaffungsreserven
+
+1 Die Arbeitsbeschaffungsreserven der privaten Wirtschaft werden zur Finanzierung
+
+von Arbeitsbeschaffungsmassnahmen gesamtschweizerisch und für alle Wirtschaftszweige letztmals freigegeben.
+2 Der gesamte Reservebestand ist zur Finanzierung von Arbeitsbeschaffungsmass-
+
+nahmen zu verwenden.
+Art. 17
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Oktober 1988 in Kraft.
+
+10
+
 6
 
-Arbeitsmarkt und Arbeitsbeschaffung
+Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6479).
