@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.15"
 title: "Verordnung über Versuche mit neuen Strukturen der Jugendhilfe"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/127398/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22759"
 format: "pdf"
 ---
@@ -19,8 +19,9 @@ Verordnung
 Der Regierungsrat,
 gestützt auf § 3 a des Jugendhilfegesetzes vom 14. Juni 19812,
 beschliesst:
-§ 1.4 1 Für Versuche mit neuen Strukturen der Jugendhilfe bilden Jugendhilfedie Bezirke Hinwil, Pfäffikon und Uster die Jugendhilferegion Ost, die regionen
-Bezirke Affoltern, Dietikon und Horgen die Jugendhilferegion Süd.
+§ 1. 1 Für Versuche mit neuen Strukturen der Jugendhilfe bilden Jugendhilfedie Bezirke Hinwil, Pfäffikon und Uster die Jugendhilferegion Ost, die regionen
+Bezirke Affoltern, Dietikon und Horgen die Jugendhilferegion Süd,
+die Bezirke Bülach und Dielsdorf die Jugendhilferegion West.5
 2 Der Regierungsrat kann Gemeinden dieser Bezirke aus wichtigen
 Gründen einer angrenzenden Jugendhilferegion zuweisen.
 § 2.4 1 Für jede Jugendhilferegion besteht eine regionale Jugend- Regionale
@@ -29,12 +30,8 @@ kommission
 2 Für die Wahl gelten die Bestimmungen über die Wahl der Bezirksa. Zusammenjugendkommissionen.
 setzung und
 Wahl
-4
 
-1
-
-§ 3.
-Die regionale Jugendkommission erlässt ein Geschäfts- b. Organisation
+§ 3.4 1 Die regionale Jugendkommission erlässt ein Geschäfts- b. Organisation
 reglement, das der Genehmigung durch die Bildungsdirektion bedarf.
 2 Sie bezeichnet zwei Revisorinnen oder Revisoren für die Jugendhilferegion.
 3 Sie konstituiert sich selbst. Sie wählt eine Präsidentin oder einen
@@ -45,9 +42,8 @@ jährliche Entschädigung von Fr. 3000.
 § 5. 1 Die regionale Jugendkommission kann Aufgaben an Aus- d. Ausschüsse
 schüsse übertragen.
 2 Ein Mitglied der regionalen Jugendkommission oder die Regionalleitung leitet die Ausschüsse. In die Ausschüsse können auch Nichtmitglieder der regionalen Jugendkommission gewählt werden.4
-§ 6. 1 Die regionale Jugendkommission leitet und koordiniert die e. Aufgaben
-Hilfe an Kinder und Jugendliche sowie an ihre Familien in der Jugendhilferegion.
-1. 10. 07 - 58
+
+1. 1. 09 - 63
 
 1
 
@@ -55,6 +51,10 @@ Hilfe an Kinder und Jugendliche sowie an ihre Familien in der Jugendhilferegion.
 
 Verordnung über Versuche mit neuen Strukturen der Jugendhilfe
 
+e. Aufgaben
+
+§ 6. 1 Die regionale Jugendkommission leitet und koordiniert die
+Hilfe an Kinder und Jugendliche sowie an ihre Familien in der Jugendhilferegion.
 2 Sie führt die Aufträge des Amtes für Jugend und Berufsberatung
 in Projekten zur Weiterentwicklung der Jugendhilfe aus.
 3 Die regionale Jugendkommission
@@ -97,20 +97,15 @@ d. informieren und beraten Behörden und Privatpersonen in allen
 Fragen der Jugend- und Familienhilfe,
 e. erfüllen weitere ihnen übertragene Aufgaben.
 
-d. Regionalleiter
-
-§ 10. 1 Die regionale Jugendkommission stellt eine Leiterin oder
-einen Leiter für die Regionalstelle an. Die Anstellung bedarf der
-Genehmigung durch die Bildungsdirektion.
-
 2
 
 Verordnung über Versuche mit neuen Strukturen der Jugendhilfe
 
 852.15
 
+§ 10. 1 Die regionale Jugendkommission stellt eine Leiterin oder d. Regionaleinen Leiter für die Regionalstelle an. Die Anstellung bedarf der leiter
+Genehmigung durch die Bildungsdirektion.
 2 Die Regionalleiterin oder der Regionalleiter nimmt an den Sitzungen der regionalen Jugendkommission mit beratender Stimme teil.
-
 § 11. 1 Die regionale Jugendkommission stellt die Mitarbeitenden e. Mitarbeitende
 der Regionalstelle im Einverständnis mit dem Amt für Jugend und
 Berufsberatung im Rahmen der bewilligten Stellenpläne und gemäss
@@ -139,8 +134,7 @@ Beratungsstellen zuständig.
 § 14.4 Die Regionalstelle meldet den beteiligten Gemeinden der Kostenanteile
 Jugendhilferegion bis Ende Juli die voraussichtlichen Kostenanteile der Gemeinden
 für das folgende Jahr.
-
-1. 10. 07 - 58
+1. 1. 09 - 63
 
 3
 
@@ -150,8 +144,8 @@ und Geltungsdauer
 
 Verordnung über Versuche mit neuen Strukturen der Jugendhilfe
 
-§ 15.4 Diese Verordnung tritt am 1. August 2005 in Kraft; sie gilt
-bis 31. Dezember 2009.
+§ 15.5 Diese Verordnung tritt am 1. August 2005 in Kraft; sie gilt
+bis 31. Dezember 2011.
 
 1
 
@@ -161,6 +155,8 @@ LS 852.1.
 seit 1. Juli 2007.
 4 Fassung gemäss RRB vom 4. Juli 2007 (OS 62, 226; ABl 2007, 1174). In Kraft
 seit 1. Juli 2007.
+5 Fassung gemäss RRB vom 26. November 2008 (OS 63, 619; ABl 2008, 2190).
+In Kraft seit 1. Januar 2009.
 2
 
 4
