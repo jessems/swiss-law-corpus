@@ -4,17 +4,19 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20080401-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-817.023.41
 Verordnung des EDI
-über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und
-Scherzartikel
+über Gegenstände für den Schleimhaut-, Hautund Haarkontakt sowie über Kerzen,
+Streichhölzer, Feuerzeuge und Scherzartikel
+
+817.023.41
+
 (Verordnung über Gegenstände für den Humankontakt)1
-vom 23. November 2005 (Stand am 1. April 2008)
+vom 23. November 2005 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 31 Absatz 5, 38–40, 41 Absatz 2, 42 Absätze 2 und 3,
@@ -83,9 +85,8 @@ Definitionen
 Einführung eines Schmuckgegenstandes bezeichnet.
 2 Als Tätowierung wird das Einbringen (Mikroimplantieren) von Farbpigmenten in
 
-die Dermis-Schicht der Haut mittels speziellen Nadeln und dafür entwickelten
-Tätowiermaschinen verstanden. Die dabei entstehenden Bilder und Ornamente
-haben Bestand für die restliche Lebensdauer der tätowierten Person.
+die Dermis-Schicht der Haut mittels speziellen Nadeln und dafür entwickelten Tätowiermaschinen verstanden. Die dabei entstehenden Bilder und Ornamente haben
+Bestand für die restliche Lebensdauer der tätowierten Person.
 3 Als Permanent-Make-up wird das Einbringen (Mikroimplantieren) von Farbpig-
 
 mente in die Dermis-Schicht der Haut verstanden; die Beständigkeit der verwendeten Farbpigmenten ist geringer als bei der Tätowierung.
@@ -440,22 +441,17 @@ Art. 16
 Geltungsbereich
 
 1 Dieser Abschnitt gilt für textile Materialien nach Artikel 42 Absatz 1 LGV.
-2 Schutzkleider, welche besonderen thermischen Beanspruchungen ausgesetzt wer-
+2 …23
 
-den, fallen nicht unter diesen Abschnitt.
-Art. 17
-
-Definitionen
-
-1 Die Flammenausbreitungsgeschwindigkeit ist der Quotient aus der Brennstrecke
-
-und der zum Durchbrennen der Brennstrecke benötigten Zeit. Sie wird in Millimetern pro Sekunde (mm/s) angegeben.
+Art. 1724
 
 18
 19
 20
 21
 22
+23
+24
 
 CAS-Nrn. 28553-12-0 und 68515-48-0; Einecs-Nrn. 249-079-5 und 271-090-9
 CAS-Nrn. 26761-40-0 und 68515-49-1; Einecs-Nrn. 247-977-1 und 271-091-4
@@ -464,87 +460,33 @@ Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 
 (AS 2006 5121). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+Aufgehoben durch Ziff. I der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6123).
+Aufgehoben durch Ziff. I der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6123).
 
 7
 
 817.023.41
+Art. 1825
 
 Lebensmittel und Gebrauchsgegenstände
 
-2 Die Nachbrennzeit ist die Zeit, die nach Wegnahme der Zündflamme bis zum
-
-Erlöschen der Flamme auf dem brennbaren Material unter festgelegten Bedingungen
-verstreicht. Sie wird in Sekunden gemessen.
-3 «surface
-
-flash» ist die schnelle Flammenausbreitung auf der Oberfläche eines
-Materials, ohne dass die Grundstruktur dieses Materials zu diesem Zeitpunkt brennt.
-
-4 Die Glimmzeit ist die Zeit, die vom Erlöschen der Flamme auf der Probe bis zur
-Beendigung des Glimmens verstreicht. Sie wird in Sekunden gemessen.
-
-Art. 18
-
 Anforderungen
 
-1 Textile Materialien dürfen nicht leicht entflammbar sein.
-2 Für die nachfolgenden textilen Materialien gelten folgende maximale Flammen-
+1 Textile Materialien dürfen nicht derart entflammbar und brennbar sein, dass von
 
-ausbreitungsgeschwindigkeiten:
-a.
+ihnen ein unverhältnismässig grosses Risiko ausgeht.
+2 Kleidungsstücke und Garne zur Herstellung von Kleidungsstücken dürfen nicht so
 
-Kleidungsstücke (inkl. Fasnachtskleider)
+beschaffen sein, dass eine schnelle Flammenausbreitung auf der Oberfläche des
+Textils möglich ist, ohne dass die Grundstruktur des Materials zu diesem Zeitpunkt
+brennt («surface flash»).
+3 Das BAG kann in Anhang 8a dieser Verordnung technische Normen bezeichnen,
 
-90 mm/s
-
-b.
-
-Vorhänge und Gardinen
-
-60 mm/s
-
-3 Kleidungsstücke und Garne zur Herstellung von Kleidungsstücken dürfen nicht so
-
-beschaffen sein, dass ein «surface flash» auftreten kann.
-4 Arbeitskleider, die einer erhöhten Brandgefahr ausgesetzt sind, müssen mindestens
-
-schwer entflammbar (Art. 19 Abs. 2) sein.
-5 Bei Perücken darf die Nachbrennzeit nicht mehr als 2 Sekunden betragen.
-6 Die Wirkung der brennbarkeitshemmenden Ausrüstungen textiler Materialien darf
-
-durch Pflegebehandlungen innerhalb der üblichen Benützungsdauer nicht wesentlich
-beeinträchtigt werden.
-Art. 19
-
-Schwer entflammbare textile Materialien
-
-1 Vorhänge und Gardinen gelten als «schwer entflammbar», wenn die Flammenaus-
-
-breitungsgeschwindigkeit 0 und die Nachbrennzeit bei 18 von 20 Proben nicht mehr
-als 5 Sekunden beträgt. Die zerstörte Strecke darf höchstens 150 mm betragen.
-2 Arbeitskleider gelten als «schwer entflammbar», wenn:
-
-a.
-
-die Flammenausbreitungsgeschwindigkeit 0 beträgt;
-
-b.
-
-die Nachbrennzeit im Neuzustand nicht mehr als 3 Sekunden und nach
-25 Pflegebehandlungen nicht mehr als 20 Sekunden dauert;
-
-c.
-
-die Glimmzeit höchstens 25 Sekunden dauert;
-
-d.
-
-die zerstörte Strecke höchstens 150 mm beträgt;
-
-e.
-
-die Proben weder schmelzen noch abtropfen.
-
+die geeignet sind, die Anforderung nach den Absätzen 1 und 2 zu konkretisieren. Es
+bezeichnet soweit möglich international harmonisierte Normen.
+Art. 1926
 Art. 20
 
 Prüfmethoden
@@ -552,16 +494,7 @@ Prüfmethoden
 1 Das Brennverhalten von Textilien nach Artikel 18 ist gemäss den technischen
 
 Normen nach Anhang 5 zu prüfen.
-
-8
-
-Verordnung über Gegenstände für den Humankontakt
-
-817.023.41
-
-2 Die Anforderungen nach Artikel 18 Absatz 2 gelten als erfüllt, wenn mindestens
-
-fünf von sechs Proben die dort aufgeführten Grenzwerte nicht überschreiten.
+2 …27
 
 6. Abschnitt:
 Chemische Stoffe in textilen Materialien und Ledererzeugnissen
@@ -586,7 +519,22 @@ Verbotene und begrenzt zulässige Stoffe
 det werden:
 a.
 
+25
+26
+27
+
+8
+
 Arsen und seine Verbindungen;
+
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6123).
+Aufgehoben durch Ziff. I der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6123).
+Aufgehoben durch Ziff. I der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6123).
+
+Verordnung über Gegenstände für den Humankontakt
 
 b.
 
@@ -596,12 +544,14 @@ c.
 
 para-Phenylendiamin.
 
+817.023.41
+
 2 Die Zulässigkeit der Verwendung von weiteren Stoffen, insbesondere von Flamm-
 
 schutzmitteln, richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 200523.
+18. Mai 200528.
 
-7. Abschnitt:24 Kordeln und Zugbänder an Kinderbekleidung
+7. Abschnitt:29 Kordeln und Zugbänder an Kinderbekleidung
 Art. 22a
 1 Kordeln
 
@@ -611,18 +561,6 @@ Strangulation oder Verletzung so gering wie möglich gehalten wird.
 
 2 Von Kordeln und Zugbändern gemäss Absatz 1, die den in Anhang 8a genannten
 Normen entsprechen, wird vermutet, dass sie die Sicherheitsanforderungen erfüllen.
-
-23
-24
-
-SR 814.81
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
-
-9
-
-817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
 
 3. Kapitel: Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel
 Art. 23
@@ -651,7 +589,19 @@ ist.
 mit den Streichhölzern unmittelbar in Berührung gelangende Verpackung
 (Schachtel, Umschlag der Abreissstreichhölzer usw.) muss aus widerstandsfähigem
 Material hergestellt sein und den nötigen Schutz der Streichhölzer vor Beschädigungen gewährleisten.
-Art. 2525
+
+28
+29
+
+SR 814.81
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
+
+9
+
+817.023.41
+Art. 2530
+
+Lebensmittel und Gebrauchsgegenstände
 
 Feuerzeuge
 
@@ -666,16 +616,10 @@ werden.
 
 ausgenommen sind nachfüllbare Feuerzeuge, die die folgenden Voraussetzungen
 erfüllen:
-
-25
-26
-
-10
-
 a.
 
 Für das Feuerzeug gilt eine Herstellergarantie von mindestens zwei Jahren
-gemäss der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 199926 zu bestimmten Aspekten des Verbrauchsgüterkaufs
+gemäss der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 199931 zu bestimmten Aspekten des Verbrauchsgüterkaufs
 und der Garantien für Verbrauchsgüter.
 
 b.
@@ -687,14 +631,8 @@ c.
 
 Teile des Feuerzeugs, die keine Verschleissteile sind, aber nach Ablauf der
 Garantie im Dauergebrauch unter Umständen verschleissen oder ausfallen,
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
-ABl. L 171 vom 7.7.1999, S. 12
-
-Verordnung über Gegenstände für den Humankontakt
-
-817.023.41
-
 müssen von einer zugelassenen oder spezialisierten Kundendiensteinrichtung mit Sitz in der Schweiz oder in der Europäischen Union ersetzt oder repariert werden können.
+
 4 Als kindergesichertes Feuerzeug gilt ein Feuerzeug, das so beschaffen ist, dass es
 
 unter den üblichen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen wegen des erforderlichen Kraftaufwands, der konstruktiven Beschaffenheit,
@@ -715,7 +653,19 @@ zusätzliche Effekte (Blinken, Töne, Bewegung usw.) produziert.
 
 6 Feuerzeuge müssen den in Anhang 9 genannten Normen entsprechen.
 
+30
+31
+
+10
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
+ABl. L 171 vom 7.7.1999, S. 12
+
+Verordnung über Gegenstände für den Humankontakt
+
 Art. 26
+
+817.023.41
 
 Scherzartikel
 
@@ -758,12 +708,6 @@ h.
 flüchtige Ester der Bromessigsäure: Methylbromacetat, Ethylbromacetat,
 Propylbromacetat, Butylbromacetat.
 
-11
-
-817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 4. Kapitel: Schlussbestimmungen
 Art. 27
 
@@ -795,40 +739,32 @@ c.
 Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel nach den Artikeln 23–26 dürfen noch bis zum 31. Dezember 2006 nach bisherigem Recht
 eingeführt, hergestellt, gekennzeichnet und an Konsumentinnen und Konsumenten abgegeben werden;
 
-d.
+11
 
-Tätowierfarben und Farben für Permanent-Make-up dürfen noch bis zum
-31. Dezember 2007 nach bisherigem Recht angewendet und an Konsumentinnen und Konsumenten abgegeben werden.
+817.023.41
+d.
 
 Art. 29
 
+Lebensmittel und Gebrauchsgegenstände
+
+Tätowierfarben und Farben für Permanent-Make-up dürfen noch bis zum
+31. Dezember 2007 nach bisherigem Recht angewendet und an Konsumentinnen und Konsumenten abgegeben werden.
 Aufhebung bisherigen Rechts
 
-Die Brennbarkeitsverordnung vom 26. Juni 199527 wird aufgehoben.
+Die Brennbarkeitsverordnung vom 26. Juni 199532 wird aufgehoben.
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Übergangsbestimmung der Änderung vom 15. November 200628
+Übergangsbestimmung der Änderung vom 15. November 200633
 Gegenstände nach den Artikeln 14, 14a und 14b dürfen noch bis zum 16. Januar
 2007 nach bisherigem Recht hergestellt und importiert werden. Sie dürfen noch bis
 zum 31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
 
-27
-28
-
-12
-
-[AS 1995 3424, 2005 3389 Ziff. II 3]
-AS 2006 5121
-
-Verordnung über Gegenstände für den Humankontakt
-
-817.023.41
-
-Übergangsbestimmungen der Änderung vom 7. März 200829
+Übergangsbestimmungen der Änderung vom 7. März 200834
 1 Kinderbekleidung darf noch bis zum 31. September 2008 nach bisherigem Recht
 
 hergestellt und eingeführt werden. Sie darf noch bis zum 31. März 2009 an Konsumentinnen und Konsumenten abgegeben werden.
@@ -836,21 +772,24 @@ hergestellt und eingeführt werden. Sie darf noch bis zum 31. März 2009 an Kons
 
 Konsumenten nach bisherigem Recht abgegeben werden.
 
-29
+32
+33
+34
 
+12
+
+[AS 1995 3424, 2005 3389 Ziff. II 3]
+AS 2006 5121
 AS 2008 1161
 
-13
+Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 130
+Anhang 135
 (Art. 2 Abs. 2)
 
 Technische Normen für mit einem Überzug versehene
-Gegenstände, die Nickel abgeben31
+Gegenstände, die Nickel abgeben36
 Nummer
 
 Titel
@@ -866,26 +805,26 @@ versehenen Gegenständen
 
 2007/C 60/02
 
-30
-31
-
-14
+35
+36
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1161).
 Die Texte dieser Normen können beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon: 052 224 54 54,
 Fax: 052 224 54 74; www.snv.ch, bezogen werden.
 
+13
+
 817.023.41
 
-Verordnung über Gegenstände für den Humankontakt
+Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1a32
+Anhang 1a37
 (Art. 5 Abs. 3 Bst. a)
 
 Liste der aromatischen Amine, welche nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CAS33-Nummer
+CAS38-Nummer
 
 Index-Nummer
 
@@ -978,8 +917,10 @@ o-Anisidin
 2,6’-Xylidin
 6-Amino-2-ethoxynaphthalin
 
-32
-33
+37
+38
+
+14
 
 612-022-00-3
 611-006-00-3
@@ -998,18 +939,16 @@ Ursprünglich Anhang 1. Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006
 Kraft seit 1. Jan. 2007 (AS 2006 5121).
 CAS = Chemical Abstract Service of the American Chemical Society
 
-15
-
 817.023.41
 
-Lebensmittel und Gebrauchsgegenstände
+Verordnung über Gegenstände für den Humankontakt
 
 Anhang 2
 (Art. 5 Abs. 3 Bst. b)
 
 Liste der Farbstoffe, die nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CI34-Name
+CI39-Name
 
 CAS-Nummer
 
@@ -1114,15 +1053,15 @@ Solvent Violet 9
 45170:1
 42555:1
 
-34
-
-16
+39
 
 CI = Colour Index
 
+15
+
 817.023.41
 
-Verordnung über Gegenstände für den Humankontakt
+Lebensmittel und Gebrauchsgegenstände
 
 CI-Name
 
@@ -1142,16 +1081,15 @@ Solvent Yellow 3
 11020
 11160
 
-17
+16
+
+Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 3
 (Art. 10, 11 Abs. 3 und 12 Abs. 1)
 
-Technische Normen für afokale kosmetische Kontaktlinsen35
+Technische Normen für afokale kosmetische Kontaktlinsen40
 Nummer
 
 Titel
@@ -1164,21 +1102,22 @@ Graphische Symbole zur Kennzeichnung von Medizinprodukten
 
 SN EN 980:2003
 
-35
-
-18
+40
 
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
-Verordnung über Gegenstände für den Humankontakt
+17
 
 817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 4
 (Art. 15)
 
 Technische Normen für Gebrauchsgegenstände für Säuglinge
-und Kleinkinder36
+und Kleinkinder41
 Nummer
 
 Titel
@@ -1217,7 +1156,9 @@ SN EN 12586:1999 mit
 Änderung AC:2002
 SN EN 14350-1:2004
 
-36
+41
+
+18
 
 2004/C 100/04
 
@@ -1229,17 +1170,14 @@ SN EN 14350-1:2004
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
-19
+Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 537
+Anhang 542
 (Art. 20 Abs. 1)
 
 Technische Normen für die Bestimmung des Brennverhaltens
-von Textilien38
+von Textilien43
 Nummer
 
 Titel
@@ -1260,19 +1198,19 @@ Verfahren zur Bestimmung des Brennverhaltens von Textilien
 
 SN EN 1103:2005
 
-37
-38
-
-20
+42
+43
 
 Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121).
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
+19
+
 817.023.41
 
-Verordnung über Gegenstände für den Humankontakt
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 6
 (Art. 21 Abs. 1)
@@ -1282,6 +1220,9 @@ Azofarbstoffe nach Artikel 21 Absatz 1 enthalten dürfen
 Folgende Textil- und Ledererzeugnisse oder gefärbte Teile davon, die mit dem
 menschlichen Körper längere Zeit in Berührung kommen können, dürfen keine
 Azofarbstoffe nach Artikel 21 Absatz 1 enthalten:
+
+20
+
 a.
 
 Kleider, Bettwäsche, Schlafsäcke, Handtücher, Haarteile, Perücken, Hüte
@@ -1300,11 +1241,9 @@ d.
 
 Garne und Gewebe, die zur Abgabe an die Konsumentinnen und Konsumenten bestimmt sind.
 
-21
-
 817.023.41
 
-Lebensmittel und Gebrauchsgegenstände
+Verordnung über Gegenstände für den Humankontakt
 
 Anhang 7
 (Art. 21 Abs. 1)
@@ -1480,17 +1419,18 @@ o-Anisidin
 
 200-453-6
 
-22
-
 612-137-00-9
 
-Verordnung über Gegenstände für den Humankontakt
+21
 
 817.023.41
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 8
 (Art. 21 Abs. 2)
 
-Technische Normen für die Bestimmung aromatischer Amine39
+Technische Normen für die Bestimmung aromatischer Amine44
 Nummer
 
 Titel
@@ -1509,21 +1449,20 @@ Textilien – Verfahren für die Bestimmung bemit Berichtigung AC:2005 stimmter 
 2004/L 57/05
 Azofarbstoffe durch Extraktion der Fasern
 
-39
+44
+
+22
 
 Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
 Telefon: 052 224 54 54, Fax: 052 224 54 74, Internet: www.snv.ch.
 
-23
+Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anhang 8a40
+Anhang 8a45
 (Art. 22a Abs. 2)
 
-Weitere technische Normen für Textilien41
+Weitere technische Normen für Textilien46
 Nummer
 
 Titel
@@ -1533,10 +1472,8 @@ SN EN 14682:2004
 Sicherheit von Kinderbekleidung – Kordeln und 2006/C 171/04
 Zugbänder an Kinderbekleidung – Anforderungen
 
-40
-41
-
-24
+45
+46
 
 Fundstelle
 EG-Amtsblatt
@@ -1546,13 +1483,16 @@ Die Texte dieser Normen können beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon: 052 224 54 54,
 Fax: 052 224 54 74; www.snv.ch, bezogen werden.
 
-Verordnung über Gegenstände für den Humankontakt
+23
 
 817.023.41
-Anhang 942
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 947
 (Art. 25 Abs. 6)
 
-Technische Normen für Feuerzeuge43
+Technische Normen für Feuerzeuge48
 Nummer
 
 Titel
@@ -1570,18 +1510,12 @@ Sicherheitsanforderungen und Prüfverfahren
 2006/C 171/04
 2006/L 198/41
 
-42
-43
+47
+48
+
+24
 
 Fassung gemäss Ziff. II Abs. 3 der V des EDI vom 7. März 2008 (AS 2008 1161).
 Die Texte dieser Normen können beim Schweizerischen Informationszentrum für
 technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon: 052 224 54 54,
 Fax: 052 224 54 74; www.snv.ch, bezogen werden.
-
-25
-
-817.023.41
-
-26
-
-Lebensmittel und Gebrauchsgegenstände
