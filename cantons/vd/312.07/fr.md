@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "312.07"
 title: "LOI sur l'exécution de la détention avant jugement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/134576/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/134584/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24138"
 format: "pdf"
 ---
 
-Adopté le 07.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 07.11.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'exécution de la détention avant jugement
@@ -103,16 +103,15 @@ Il contrôle la conformité des autres locaux de détention aux normes fixées p
 
 Il veille à ce que les prescriptions relatives à l'exécution de la détention avant jugement soient observées.
 
+312.07
+
+L.exécution de la détention avant jugement
+
 Art. 7
 Etablissements de détention avant jugement
 1
 Les établissements pénitentiaires assurent la garde, l'hébergement et le traitement des détenus qui leur sont confiés.
 L'indépendance des instances responsables du traitement médical des détenus est garantie.
-
-312.07
-
-L.exécution de la détention avant jugement
-
 2
 
 Dans le cadre de leur mission, ils veillent au respect de la dignité des détenus.
@@ -214,6 +213,11 @@ Relations avec le monde extérieur
 A moins que l'autorité dont ils dépendent n'ait prescrit des mesures particulières plus restrictives, les détenus ont accès aux
 livres, aux journaux et à d'autres moyens d'information. Les restrictions infligées à titre de sanction disciplinaire sont
 réservées.
+
+Procédure pénale en général
+
+312.07
+
 2
 
 A moins qu'après examen, l'autorité dont ils dépendent n'ait prescrit des mesures particulières plus restrictives, les détenus
@@ -225,10 +229,6 @@ d'un membre du personnel pénitentiaire ou d'un agent de police judiciaire.
 4
 
 Les alinéas 2 et 3 du présent article ne sont pas applicables aux avocats des détenus.
-
-Procédure pénale en général
-
-312.07
 
 Art. 15
 Activités
@@ -285,18 +285,19 @@ décision attaquée.
 Le dépôt du recours ne suspend pas l'exécution de la décision attaquée, sauf décision contraire prise, d'office ou sur
 requête, par le Service pénitentiaire.
 Art. 20
-Recours auprès du Juge d'application des peines
+Recours auprès du Juge d'application des peines 1
 1
 Pour autant qu'elles concernent une sanction disciplinaire d'une durée supérieure à vingt jours, les décisions rendues sur
 recours par le Service pénitentiaire peuvent faire l'objet d'un recours auprès du juge d'application des peines.
 2
 
-Le recours auprès du juge d'application des peines s'exerce par écrit dans les vingt jours dès la notification de la décision
+Le recours auprès du juge d'application des peines s'exerce par écrit dans les trente jours dès la notification de la décision
 attaquée.
 3
 
-Les articles 28 à 35, 37, 39, 40, 43 à 46, 48 et 52 à 56 de la loi sur la juridiction et la procédure administratives Asont
-applicables par analogie.
+Les articles 3, 9 à 12, 18, 19, 20, alinéa 1, 21, 26, 27, alinéa 3, 29, 30, 34, 47, alinéas 2 et 3, 49, alinéa 1, 51, 55, 56,
+alinéa 2, 57, 63, 74, 75, 78, 79, alinéa 1, 80, 81, 86 et 89 à 91 de la loi sur la procédure administrative Asont applicables par
+analogie.
 4
 
 Le juge d'application des peines statue en tant que dernière instance cantonale.
@@ -311,13 +312,17 @@ Transfert dans un établissement hospitalier
 Si l'état de santé physique ou mental des détenus justifie leur transfert dans un établissement hospitalier, le médecin attitré
 de l'établissement de détention avant jugement en informe l'autorité dont lesdits détenus dépendent par un rapport motivé.
 2
+3
 
 Ladite autorité ordonne ce transfert. Le Service pénitentiaire l'exécute en prescrivant les mesures de sécurité nécessaires.
 
-3
-
 En cas d'urgence, le médecin ordonne le transfert immédiatement et fait rapport à l'autorité concernée, qui valide ce
 transfert.
+
+312.07
+
+L.exécution de la détention avant jugement
+
 Art. 22
 Accès au régime des condamnés
 1
@@ -332,10 +337,7 @@ consultation du Service pénitentiaire.
 En tout temps, l'autorité dont les détenus dépendent peut ordonner leur réintégration dans un établissement de détention
 avant jugement.
 
-312.07
 TITRE III
-
-L.exécution de la détention avant jugement
 
 DISPOSITION FINALE
 
@@ -351,15 +353,24 @@ Tableau des modifications ( LEDJ )
 312.07
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur l'exécution de la détention avant jugement (LEDJ)
-
-312.07-01
-
 du 07.11.2006
 
 (RA/FAO 21.11.2006)
+
+EMPL :
+31.10.2006 am 4677
+
+1er débat :
+31.10.2006 am 4704,
+pm 4726
+
+2ème débat :
+07.11.2006 4825
+
+312.07-01
 
 modif. en
 
@@ -369,63 +380,76 @@ ev le 01.01.2007
 
 (RA/FAO 16.01.2007)
 
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+
 bloc le 28.10.2008
 Actes liés
 Art.
 20
 
+312.07-02
+
 Alinéa(s)
 2-3
 
 En vigueur le
-Inconnue
 
 Etat
 Modification
 
-historique article
+historique
+
+(RA/FAO 16.06.2009)
+
+modif. en
+bloc le 19.05.2009
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+312.07
 
 Tableau des commentaires (LEDJ)
 
-312.07
+en vigueur
+
 lien vers acte en vigueur
 
 Loi sur l'exécution de la détention avant jugement (LEDJ)
 du 07.11.2006
-Art. 3
+Art. 3 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 7 lien vers article
+Comm. A : Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés placés
+dans un établissement de détention avant jugement et les régimes de détention applicables (
+RSV 340.02.5)
 
-Comm. A :
-
-Art. 7
-
-lien vers article
-
-Comm. A :
-
-Art. 9
-
-Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Pas encore adopté
-
-lien vers article
-
-Comm. A :
-
-Pas encore adopté
+Art. 9 lien vers article
+Comm. A : Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés placés
+dans un établissement de détention avant jugement et les régimes de détention applicables (
+RSV 340.02.5)
 
 Art. 13 lien vers article
-Comm. A : Pas encore adopté
+Comm. A : Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés placés
+dans un établissement de détention avant jugement et les régimes de détention applicables (
+RSV 340.02.5)
 
 Art. 18 lien vers article
-Comm. A : Pas encore adopté
+Comm. A : Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés placés
+dans un établissement de détention avant jugement et les régimes de détention applicables (
+RSV 340.02.5)
 
 Art. 20 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 22 lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-
-en vigueur
