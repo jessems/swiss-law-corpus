@@ -4,23 +4,23 @@ sr: "351.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2_2_2"
 title: "Loi fédérale du 21 décembre 1995 relative à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2_2_2/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2_2_2-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Arrêté fédéral
-relatif à la coopération avec les tribunaux
+Loi fédérale
+relative à la coopération avec les tribunaux
 internationaux chargés de poursuivre les violations
-graves du droit international humanitaire
+graves du droit international humanitaire1
 
 351.20
 
-du 21 décembre 1995 (Etat le 13 juin 2006) (Etat le 13 juin 2006)
+du 21 décembre 1995 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu la compétence de la Confédération en matière d’affaires étrangères1,2
-vu le message du Conseil fédéral du 18 octobre 19953,
+vu la compétence de la Confédération en matière d’affaires étrangères2,3
+vu le message du Conseil fédéral du 18 octobre 19954,
 arrête:
 
 Chapitre 1
@@ -33,7 +33,7 @@ Art. 1
 
 Objet
 
-1 Le présent arrêté régit:
+1 Le présent arrêté5 régit:6
 
 a.
 
@@ -52,13 +52,21 @@ la Résolution 955 (1994) du Conseil de sécurité des Nations Unies et organis�
 
 RO 1996 2
 1
+Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4611; FF 2007 7099).
+2
 Cette compétence correspond à l’art. 54, al. 1, de la Constitution du 18 avril 1999
 (RS 101).
-2
+3
 Nouvelle teneur selon l’art. 59 ch. 2 de la LF du 22 juin 2001 sur la coopération avec la
 cour pénale internationale, en vigueur depuis le 1er juillet 2002 (RS 351.6).
-3
+4
 FF 1995 IV 1065
+5
+Devenu loi fédérale (art. 163, al. 1, Cst. – RS 101); valable pour l’ensemble du texte.
+6
+Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4611; FF 2007 7099).
 
 1
 
@@ -71,13 +79,13 @@ Entraide judiciaire
 coopération avec d’autres tribunaux internationaux institués par le Conseil de sécurité des Nations Unies en vue de juger les personnes présumées responsables de
 violations graves du droit international humanitaire, si ces tribunaux ont un statut et
 des compétences analogues à celles dont bénéficient les tribunaux institués par les
-Résolutions 827 et 955.4
+Résolutions 827 et 955.7
 Art. 2
 
 Rapport avec la législation sur l’entraide pénale internationale
 
-Sauf dispositions contraires du présent arrêté, la loi fédérale du 20 mars 19815 sur
-l’entraide pénale internationale en matière pénale (loi sur l’entraide pénale internationale) et l’ordonnance du 24 février 19826 sur l’entraide pénale internationale
+Sauf dispositions contraires du présent arrêté, la loi fédérale du 20 mars 1981 sur
+l’entraide pénale internationale en matière pénale8 (loi sur l’entraide pénale internationale) et l’ordonnance du 24 février 1982 sur l’entraide pénale internationale9
 s’appliquent par analogie à la coopération avec les tribunaux internationaux.
 Art. 3
 
@@ -109,14 +117,13 @@ e.
 l’exécution des peines privatives de liberté prononcées par les tribunaux
 internationaux (chap. 4).
 
-2 Les art. 1, al. 3 et 4, et 2 à 8 de la loi sur l’entraide pénale internationale7 ne sont
-
+2 Les art. 1, al. 3 et 4, et 2 à 8 de la loi sur l’entraide pénale internationale10 ne sont
 pas applicables.
 
-4
-5
-6
 7
+8
+9
+10
 
 2
 
@@ -138,16 +145,16 @@ Autorités fédérales
 
 351.20
 
-1 L’Office fédéral de la justice8 (office) reçoit les demandes des tribunaux internatio-
+1 L’Office fédéral de la justice11 (office) reçoit les demandes des tribunaux inter-
 
-naux.
+nationaux.
 2 Il traite les demandes de transfèrement de personnes poursuivies et transmet pour
 
 exécution aux autorités compétentes les demandes concernant les autres actes d’entraide et l’exécution des peines privatives de liberté; l’art. 18, al. 2, est réservé.
 3 Il peut confier l’exécution partielle ou totale d’une procédure à l’autorité fédérale
 
 qui serait compétente si l’infraction avait été commise en Suisse.
-4 L’art. 17 de la loi sur l’entraide pénale internationale9 n’est pas applicable.
+4 L’art. 17 de la loi sur l’entraide pénale internationale12 n’est pas applicable.
 
 Art. 5
 
@@ -170,23 +177,20 @@ Voies de recours
 
 1 Les décisions des autorités d’exécution de première instance peuvent directement
 
-faire l’objet d’un recours devant la cour des plaintes du Tribunal pénal fédéral.10
-2 L’office a qualité pour recourir contre la décision de l’autorité cantonale d’exé-
+faire l’objet d’un recours devant la cour des plaintes du Tribunal pénal fédéral.13
+2 L’office a qualité pour recourir contre la décision de l’autorité cantonale d’exécu-
 
-cution et contre la décision du Tribunal pénal fédéral.11
-3 L’art. 22a de la loi fédérale du 20 décembre 1968 sur la procédure administrative12
+tion et contre la décision du Tribunal pénal fédéral.14
+3 L’art. 22a de la loi fédérale du 20 décembre 1968 sur la procédure administrative15
 
-concernant les féries n’est pas applicable.13
-4 La cour des plaintes du Tribunal pénal fédéral n’est pas liée par les conclusions des
+concernant les féries n’est pas applicable.16
 
-parties.14
-8
-9
-10
 11
 12
 13
 14
+15
+16
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
@@ -198,8 +202,6 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 172.021
 Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 3
 
@@ -207,8 +209,12 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Entraide judiciaire
 
-5 Les art. 23 à 2615 de la loi sur l’entraide pénale internationale16 ne sont pas applicables.
+4 La cour des plaintes du Tribunal pénal fédéral n’est pas liée par les conclusions des
 
+parties.17
+5 Les art. 23 à 26 de la loi sur l’entraide pénale internationale18 ne sont pas appli-
+
+cables.
 Art. 7
 
 Mesures provisoires
@@ -225,7 +231,7 @@ ces mesures dès l’annonce d’une demande.
 3 Les recours formés contre les décisions prises en vertu des al. 1 et 2 n’ont pas
 
 d’effet suspensif.
-4 L’art. 18 de la loi sur l’entraide pénale internationale17 n’est pas applicable.
+4 L’art. 18 de la loi sur l’entraide pénale internationale19 n’est pas applicable.
 
 Section 3
 
@@ -260,7 +266,23 @@ Suisse.
 
 présent article ne s’applique pas aux moyens de preuve qui touchent au
 domaine personnel secret.
+
+17
+18
+19
+
+4
+
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 351.1. Actuellement «art. 25 et 26».
+RS 351.1
+
+Violations graves du droit international humanitaire. Coopération avec les tribunaux
+
 Art. 9
+
+351.20
 
 Dessaisissement en faveur des tribunaux internationaux
 
@@ -271,20 +293,6 @@ examiné la recevabilité quant à la forme.
 2 Le Tribunal militaire de cassation ou la juridiction pénale ordinaire compétente
 
 rend une décision de dessaisissement en faveur du tribunal international si:
-15
-16
-17
-
-4
-
-Actuellement «art. 25 et 26».
-RS 351.1
-RS 351.1
-
-Violations graves du droit international humanitaire. Coopération avec les tribunaux
-
-351.20
-
 a.
 
 la demande porte sur les mêmes faits que ceux qui font l’objet de la procédure pénale ouverte en Suisse, et
@@ -295,7 +303,7 @@ l’infraction relève de la compétence du tribunal international.
 
 3 Le dessaisissement a les effets prévus à l’art. 89 de la loi sur l’entraide pénale
 
-internationale18.
+internationale20.
 
 Chapitre 2
 Transfèrement de personnes poursuivies aux tribunaux internationaux
@@ -316,7 +324,7 @@ est punissable en droit suisse.
 2 Un citoyen suisse ne peut être transféré au tribunal international concerné que si ce
 
 dernier donne la garantie qu’il sera restitué à la Suisse à l’issue de la procédure.
-3 Les art. 35, al. 1, et 36 à 40 de la loi sur l’entraide pénale internationale19 ne sont
+3 Les art. 35, al. 1, et 36 à 40 de la loi sur l’entraide pénale internationale21 ne sont
 
 pas applicables.
 
@@ -331,32 +339,29 @@ Arrestation
 Toute personne peut être arrêtée aux fins de transfèrement, soit en vertu d’une
 demande d’un tribunal international, soit en vertu d’un signalement international
 dans un système de recherche.
-Art. 12
 
-Mandat d’arrêt
-
-1 L’office décerne un mandat d’arrêt aux fins de transfèrement de la personne pour-
-
-suivie au tribunal international concerné. L’art. 47, al. 1, de la loi sur l’entraide
-pénale internationale20 n’est pas applicable.
-
-18
-19
 20
+21
 
-RS 351.1
 RS 351.1
 RS 351.1
 
 5
 
 351.20
+Art. 12
 
 Entraide judiciaire
 
+Mandat d’arrêt
+
+1 L’office décerne un mandat d’arrêt aux fins de transfèrement de la personne pour-
+
+suivie au tribunal international concerné. L’art. 47, al. 1, de la loi sur l’entraide
+pénale internationale22 n’est pas applicable.
 2 Un recours peut être déposé devant la cour des plaintes du Tribunal pénal fédéral
 dans un délai de dix jours dès la notification écrite du mandat d’arrêt. Le recours n’a
-pas d’effet suspensif à moins que la cour des plaintes ou son président l’ordonne.21 22
+pas d’effet suspensif à moins que la cour des plaintes ou son président l’ordonne.23 24
 
 Art. 13
 
@@ -364,12 +369,12 @@ Décision de transfèrement
 
 1 L’office statue sur le transfèrement dès réception de la demande d’un tribunal
 
-international. Les art. 53 et 55, al. 2, de la loi sur l’entraide pénale internationale23
+international. Les art. 53 et 55, al. 2, de la loi sur l’entraide pénale internationale25
 ne sont pas applicables.
 2 La décision de l’office peut faire l’objet d’un recours devant la cour des plaintes du
 
-Tribunal pénal fédéral.24
-3 ...25
+Tribunal pénal fédéral.26
+3 …27
 
 Art. 14
 
@@ -379,24 +384,12 @@ Décision d’arrestation et de transfèrement
 
 de transfèrement, l’office décerne un mandat d’arrêt et statue sur le transfèrement
 dans une même décision. Les art. 47, al. 1, 53 et 55, al. 2, de la loi sur l’entraide
-pénale internationale26 ne sont pas applicables.
+pénale internationale28 ne sont pas applicables.
 2 La décision de l’office peut faire l’objet d’un recours devant la cour des plaintes du
 
-Tribunal pénal fédéral.27
-3 ...28
+Tribunal pénal fédéral.29
+3 …30
 
-Art. 15
-
-Frais
-
-1 La Confédération assume les frais de détention et de transfèrement au tribunal
-
-international.
-2 Les biens de la personne poursuivie peuvent être affectés à la couverture des frais
-
-visés à l’al. 1, à moins qu’ils ne doivent être remis au tribunal international concerné.
-
-21
 22
 23
 24
@@ -404,9 +397,12 @@ visés à l’al. 1, à moins qu’ils ne doivent être remis au tribunal intern
 26
 27
 28
+29
+30
 
 6
 
+RS 351.1
 Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
 Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
@@ -424,9 +420,20 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Violations graves du droit international humanitaire. Coopération avec les tribunaux
 
-Section 3
+Art. 15
 
 351.20
+
+Frais
+
+1 La Confédération assume les frais de détention et de transfèrement au tribunal
+
+international.
+2 Les biens de la personne poursuivie peuvent être affectés à la couverture des frais
+
+visés à l’al. 1, à moins qu’ils ne doivent être remis au tribunal international concerné.
+
+Section 3
 
 Transit
 
@@ -435,7 +442,7 @@ Art. 16
 
 d’un détenu sans procéder à son audition.
 2 Cette autorisation n’est pas sujette à recours.
-3 L’art. 7129 de la loi sur l’entraide pénale internationale30 n’est pas applicable.
+3 L’art. 71 de la loi sur l’entraide pénale internationale31 n’est pas applicable.
 
 Chapitre 3
 Section 1
@@ -455,7 +462,7 @@ b.
 
 est punissable en droit suisse, si les mesures demandées par un tribunal international impliquent la contrainte prévue par le droit de procédure.
 
-2 Les art. 66 et 67 de la loi sur l’entraide pénale internationale31 ne sont pas applica-
+2 Les art. 66 et 67 de la loi sur l’entraide pénale internationale32 ne sont pas applica-
 
 bles.
 
@@ -470,6 +477,19 @@ Attributions de l’office
 1 L’office examine si la demande est recevable quant à la forme, puis la transmet à
 
 l’autorité d’exécution compétente.
+
+31
+32
+
+RS 351.1. Actuellement «art. 20a».
+RS 351.1
+
+7
+
+351.20
+
+Entraide judiciaire
+
 2 Il peut statuer lui-même sur l’admissibilité de l’entraide et sur l’exécution:
 
 a.
@@ -483,25 +503,10 @@ lorsque la demande nécessite des investigations dans plusieurs cantons.
 3 Si une demande nécessite des investigations dans plusieurs cantons ou qu’elle con-
 
 cerne également une autorité fédérale, l’office peut en confier l’exécution à une
-seule autorité. Cette désignation n’est pas sujette à recours. Les art. 352 à 355 du
-code pénal32 s’appliquent par analogie.
-29
-30
-31
-32
-
-Actuellement «art. 20a».
-RS 351.1
-RS 351.1
-RS 311.0. Actuellement «art. 356 à 359».
-
-7
-
-351.20
+seule autorité. Cette désignation n’est pas sujette à recours. Les art. 356 à 359 du
+code pénal33 sont applicables par analogie.34
 Art. 19
 1 L’autorité
-
-Entraide judiciaire
 
 Attributions de l’autorité d’exécution
 d’exécution statue de manière sommaire sur la recevabilité de la
@@ -514,7 +519,7 @@ Lorsque l’autorité d’exécution estime avoir traité la demande, elle trans
 à l’office. Celui-ci examine si la demande a été exécutée de manière complète et
 dans les formes requises et retourne, au besoin, le dossier à l’autorité d’exécution
 pour qu’elle le complète.
-3 L’art. 79, al. 333, troisième phrase, de la loi sur l’entraide pénale internationale34
+3 L’art. 79, al. 335, troisième phrase, de la loi sur l’entraide pénale internationale36
 
 n’est pas applicable.
 Art. 20
@@ -525,14 +530,33 @@ Clôture de la procédure d’entraide
 
 sion sur l’octroi et l’étendue de l’entraide. Dans les cas prévus par l’art. 18, al. 2,
 cette décision appartient à l’office.
-2 L’art. 8335 de la loi sur l’entraide pénale internationale36 n’est pas applicable.
+2 L’art. 83 de la loi sur l’entraide pénale internationale37 n’est pas applicable.
 
 Art. 21
 
 Frais
 
 1 L’autorité d’exécution assume les frais de traitement de la demande d’entraide.
-2 L’art. 8437 de la loi sur l’entraide pénale internationale38 n’est pas applicable.
+2 L’art. 84 de la loi sur l’entraide pénale internationale38 n’est pas applicable.
+
+33
+34
+35
+36
+37
+38
+
+8
+
+RS 311.0
+Nouvelle teneur de la phrase selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4611; FF 2007 7099).
+Cet alinéa a actuellement une nouvelle teneur.
+RS 351.1
+RS 351.1. Actuellement «art. 80d».
+RS 351.1. Actuellement «art. 80q».
+
+Violations graves du droit international humanitaire. Coopération avec les tribunaux
 
 Section 3
 
@@ -541,6 +565,8 @@ Actes d’entraide particuliers
 Art. 22
 
 Actes d’instruction sur le territoire suisse
+
+351.20
 
 1 Aux conditions prévues à l’art. 17, le Département fédéral de justice et police peut
 
@@ -553,23 +579,6 @@ Art. 23
 Notification directe
 
 Les actes de procédure et les décisions judiciaires des tribunaux internationaux peuvent être notifiés directement par la voie postale à leur destinataire en Suisse.
-33
-34
-35
-36
-37
-38
-
-8
-
-Cet alinéa a actuellement une nouvelle teneur.
-RS 351.1
-Actuellement «art. 80d».
-RS 351.1
-Actuellement «art. 80q».
-RS 351.1
-
-Violations graves du droit international humanitaire. Coopération avec les tribunaux
 
 Section 4
 
@@ -578,8 +587,6 @@ Voies de recours
 Art. 24
 
 Décisions sujettes à recours
-
-351.20
 
 1 Peuvent faire l’objet d’un recours devant la cour des plaintes du Tribunal pénal
 
@@ -614,7 +621,22 @@ Motifs de recours
 l’abus du pouvoir d’appréciation.
 2 Les motifs de recours prévus par le droit cantonal de procédure sont réservés.
 
+39
+40
+41
+
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 351.1
+
+9
+
+351.20
 Art. 27
+
+Entraide judiciaire
 
 Délai de recours
 
@@ -631,26 +653,6 @@ autre décision qui autorise soit la transmission au tribunal international conc
 renseignements concernant le domaine secret soit le transfert d’objets ou de
 valeurs.42
 2 Les décisions incidentes sont immédiatement exécutoires.
-
-39
-40
-41
-42
-
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Nouvelle teneur selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 351.1
-Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-9
-
-351.20
-
-Entraide judiciaire
-
 3 La cour des plaintes du Tribunal pénal fédéral peut accorder un effet suspensif aux
 
 décisions visées à l’al. 2 si l’ayant droit rend vraisemblable que le préjudice est
@@ -681,6 +683,22 @@ d’un ressortissant suisse est exécutée en Suisse si le condamné le demande.
 
 internationale45 ne sont pas applicables.
 
+42
+43
+44
+45
+
+10
+
+Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Actuellement «art. 94, al. 1 et 4».
+RS 351.1
+
+Violations graves du droit international humanitaire. Coopération avec les tribunaux
+
 Section 2
 
 Procédure
@@ -688,6 +706,8 @@ Procédure
 Art. 30
 
 Décision sur la demande
+
+351.20
 
 1 L’office, après avoir consulté l’autorité d’exécution, statue sur la demande du tri-
 
@@ -703,29 +723,9 @@ Art. 31
 
 Exécution de la sanction
 
-1 La sanction, fixée au cours de la procédure d’exequatur par le juge compétent
+1 La sanction fixée au cours de la procédure d’exequatur par le juge compétent selon
 
-selon l’art. 348 du code pénal47, est exécutée conformément au droit suisse.
-
-43
-44
-45
-46
-47
-
-10
-
-Nouvelle teneur de la phrase selon le ch. 31 de l’annexe à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Actuellement «art. 94, al. 1 et 4».
-RS 351.1
-RS 351.1
-RS 311.0. Actuellement «art. 342».
-
-Violations graves du droit international humanitaire. Coopération avec les tribunaux
-
-351.20
-
+l’art. 342 du code pénal47 est exécutée conformément au droit suisse.48
 2 Sur demande du tribunal international concerné, l’office lui fournit toute informa-
 
 tion sur l’exécution de la sanction.
@@ -747,28 +747,40 @@ Dispositions finales
 
 Art. 34
 1 Le présent arrêté est de portée générale.
-2 Il est déclaré urgent conformément à l’art. 89bis, al. 1, de la constitution fédérale48
+2 Il est déclaré urgent conformément à l’art. 89bis, al. 1, de la constitution fédérale49
 
 et entre en vigueur le jour suivant son adoption.
-3 Il est sujet au référendum facultatif conformément à l’art. 89bis, al. 2, de la consti-
 
-tution fédérale49 et a effet jusqu’au 31 décembre 2003.
-4 La durée de validité du présent arrêté est prolongée jusqu’au 31 décembre 2008.50
-
+46
+47
 48
 49
-50
 
+RS 351.1
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4611; FF 2007 7099).
 [RS 1 3; RO 1949 1614]. Actuellement «art. 165 de la Constitution du 18 avril 1999»
 (RS 101).
-Actuellement «art. 141 de la Constitution du 18 avril 1999» (RS 101).
-Introduit par l’art. 59 ch. 2 de la LF du 22 juin 2001 sur la coopération avec la cour pénale
-internationale, en vigueur depuis le 1er juillet 2002 (RS 351.6).
 
 11
 
 351.20
 
+Entraide judiciaire
+
+3 Il est sujet au référendum facultatif conformément à l’art. 89bis, al. 2, de la constitution fédérale50 et a effet jusqu’au 31 décembre 2003.
+4 La durée de validité du présent arrêté est prolongée jusqu’au 31 décembre 2008.51
+5 La présente loi est prorogée jusqu’au 31 décembre 2013.52
+
+50
+51
+52
+
 12
 
-Entraide judiciaire
+Actuellement «art. 141 de la Constitution du 18 avril 1999» (RS 101).
+Introduit par l’art. 59 ch. 2 de la LF du 22 juin 2001 sur la coopération avec la cour pénale
+internationale, en vigueur depuis le 1er juillet 2002 (RS 351.6).
+Introduit par le ch. I de la LF du 13 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4611; FF 2007 7099).
