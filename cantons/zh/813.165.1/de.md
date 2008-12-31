@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/132341/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/132344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ Fr. 60 bis Fr. 120
 pro Stunde, zuzüglich
 Sachkosten
 
-1. 10. 08 - 62
+1. 4. 09 - 64
 
 1
 
@@ -191,7 +191,7 @@ g. Frühstück für Begleitperson
 h. Mittagessen für Begleitperson
 i. Abendessen für Begleitperson
 
-1. 10. 08 - 62
+1. 4. 09 - 64
 
 Fr. 320 pro Kurs
 Fr. 250 pro Kurs
@@ -299,7 +299,7 @@ d. Implantatspauschale nach § 14 dieser Verordnung,
 e. Arzneimittel, Röntgenkontrastmittel und Radionuklide, sofern die
 Kosten über Fr. 1000 pro Abgabeeinheit liegen; massgebend ist der
 Publikumspreis.
-§ 11. Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
+§ 11.3 Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
 
 Medizin
 Chirurgie
@@ -321,66 +321,65 @@ Patientinnen
 und
 Patienten
 
-3 971
-4 613
-3 956
-2 548
+4 034
+4 685
+3 918
+2 559
 
-4 344
-5 048
-4 319
-2 785
+4 407
+5 120
+4 281
+2 796
 
-4 618
-5 368
-4 586
-2 958
-
-§ 12. Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag):
-
-Medizin
-Chirurgie
-Frauenklinik
-Kinderklinik
-
-1. 10. 08 - 62
-
-Zürcherische
-Patientinnen
-und
-Patienten
-
-Schweizerische
-Patientinnen
-und
-Patienten
-
-Ausländische
-Patientinnen
-und
-Patienten
-
-395
-458
-467
-529
-
-432
-501
-510
-578
-
-459
-532
-541
-614
-
-5
+4 681
+5 440
+4 548
+2 969
 
 Teilpauschale
 mit Fallbezug
 
-Teilpauschale
+§ 12.3 Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag): Teilpauschale
+
+Medizin
+Chirurgie
+Frauenklinik
+Kinderklinik
+
+1. 4. 09 - 64
+
+Zürcherische
+Patientinnen
+und
+Patienten
+
+Schweizerische
+Patientinnen
+und
+Patienten
+
+Ausländische
+Patientinnen
+und
+Patienten
+
+396
+460
+467
+531
+
+433
+503
+510
+580
+
+460
+534
+541
+616
+
+5
+
 mit Tagesbezug
 
 813.165.1
@@ -398,7 +397,7 @@ b. Schweizerische Patientinnen und Patienten
 2 634
 c. Ausländische Patientinnen und Patienten
 2 799
-§ 14.
+§ 14.3
 Nr.
 
 1
@@ -446,8 +445,12 @@ Beschichteter Stent, pro Stück
 2 500
 8d Aortenstent alle nichtthorakalen Typen, pro Stück
 4 900
-8e Aortenstent, Aortenklappenstent, thorakal, pro Stück
+8e Aortenstent, thorakal, pro Stück/
+Transkatheterklappen, pro Stück
 14 800
+8f
+Aortenklappenstent, pro Stück
+25 000
 9
 Gammanagel/Trochanternagel (Femur)
 1 200
@@ -465,10 +468,6 @@ Gammanagel/Trochanternagel (Femur)
 2 500
 13 Schmerzpumpe
 12 100
-14 Neuroschrittmacher/Elektrode
-15 000
-15 Gehörimplantat einschliesslich Zubehör
-28 000
 
 6
 
@@ -481,22 +480,36 @@ Bezeichnung
 
 Pauschale
 
+14
+15
 16
 
+Neuroschrittmacher/Elektrode
+Gehörimplantat einschliesslich Zubehör
 Speechprozessor zu Gehörimplantat einschliesslich
 Zubehör
-10 200
 17 Blase/Pumpe
-13 000
 18a Künstliche Haut (Sheet 20×25 cm)
-5 750
 18b Künstliche Haut (10×15 cm)
-3 300
 18c Künstliche Haut (10×12,5 cm)
-2 300
 19 Seedketten für Brachytherapie
+
+15 000
+28 000
+10 200
+13 000
+5 750
+3 300
+2 300
 9 500
-2 Für Implantate, die keiner Pauschale nach Abs. 1 zugehören,
+
+System zur robotisch assistierten Operation
+
+3 300
+
+2
+
+Für Implantate, die keiner Pauschale nach Abs. 1 zugehören,
 jedoch einem der in Abs. 1 aufgeführten Implantate in Art oder Verwendungszweck entsprechen, kann das KSW eine Pauschale festlegen.
 Die Pauschale wird so angesetzt, dass sie in angemessenem Verhältnis
 zu der entsprechenden Implantatspauschale nach Abs. 1 steht und
@@ -516,6 +529,8 @@ Privatabteilung
 Teilpauschale mit Tagesbezug:
 Halbprivatabteilung
 Privatabteilung
+
+1. 4. 09 - 64
 
 Zusatztaxe
 
@@ -552,18 +567,21 @@ Patienten
 258
 521
 
-3. Bestimmungen stationär
-§ 17. Besondere diagnostische oder therapeutische Leistungen, die Zusätzliche
-im Bereich der obligatorischen Krankenpflegeversicherung im Sinne verrechenbare
-von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung Grundleistungen
-nicht in den allgemeinen Pauschalen enthalten sind (z. B. Transplantationen, Dialysen usw.), werden gesondert in Rechnung gestellt.
-1. 10. 08 - 62
-
 7
 
 813.165.1
 
 Vollzugsverordnung zur Taxordnung KSW
+
+3. Bestimmungen stationär
+Zusätzliche
+verrechenbare
+Grundleistungen
+
+§ 17. Besondere diagnostische oder therapeutische Leistungen, die
+im Bereich der obligatorischen Krankenpflegeversicherung im Sinne
+von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung
+nicht in den allgemeinen Pauschalen enthalten sind (z. B. Transplantationen, Dialysen usw.), werden gesondert in Rechnung gestellt.
 
 Interne
 Verlegung
@@ -597,9 +615,11 @@ D. Schlussbestimmungen
 Inkrafttreten
 
 1
-2
-
-8
 
 OS 63, 465.
 LS 813.165.
+3 Fassung gemäss B vom 11. Dezember 2008 (OS 64, 1). In Kraft seit 1. Januar
+2009.
+2
+
+8
