@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2008-06-08"
-source: "https://www.lexfind.ch/tolv/13134/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 20
 
 1
-1. 10. 2008 80
+1. 1. 2009 81
 
 leere Seite
 
@@ -116,7 +116,7 @@ Siehe Fussnote 3.
 2)
 
 3
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
 
@@ -261,7 +261,7 @@ RRB vom 19. 10. 2004 (wirksam seit 21. 11. 2004).
 Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
 
 5
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
 Angensteinerstrasse 32
@@ -415,7 +415,7 @@ RRB vom 27. 8. 2002 (wirksam seit 6. 10. 2002).
 35)
 
 7
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
 
@@ -600,7 +600,7 @@ Siehe Fussnote 29.
 53)
 
 9
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
 
@@ -731,13 +731,11 @@ Münsterplatz 2
 Münsterplatz 4/5
 Münsterplatz 6/7
 Münsterplatz 8
-Münsterplatz 10/11
+Münsterplatz 10/1170a)
 Münsterplatz 12
 Münsterplatz 13
 Münsterplatz 14
 Münsterplatz 15
-Münsterplatz 16
-Münsterplatz 17
 
 Singerhaus
 Reichensteinerhof (Blaues Haus)
@@ -763,13 +761,12 @@ Unter den Linden
 Lesegesellschaft
 (Unterer Gebäudeteil)
 Regisheimerhof/Falkensteinerhof
-(Baudepartement)
+(Bau- und
+Verkehrsdepartement)
 Domhof
 Sigristenwohnung
 Mentelinshof
 Schule auf Burg
-Reischacherhof
-Andlauerhof
 
 65)
 
@@ -786,12 +783,17 @@ des Erlasses).
 Siehe Fussnote 29.
 70)
 Infolge Parzellenzusammenlegung heute Münsterberg 13.
+70a)
+Geändert durch § 3 Ziff. 50 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit
+1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 66)
 
 11
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
+Münsterplatz 16
+Münsterplatz 17
 Münsterplatz 18
 Münsterplatz 19
 Münsterplatz 20
@@ -834,12 +836,12 @@ Pfeffergässlein 7/
 Schneidergasse 2874)
 Pilgerstrasse 3
 Pilgerstrasse 5
-Pilgerstrasse 13
-Pilgerstrasse 15
 71)
 
 Denkmalschutz / Archäologische Forschung
 
+Reischacherhof
+Andlauerhof
 Reinacherhof
 Kleiner Rollerhof
 Rollerhof
@@ -877,8 +879,6 @@ Zum Graben-Eck
 Zum Haupt
 (Vorderfassade und Dach)
 (Vorderfassade und Dach)
-(Vorderfassade und Dach)
-(Vorderfassade und Dach)
 
 RRB vom 21. 12. 1993 (rechtskräftig mit Appellationsgerichtsurteil vom
 15. 11. 1996).
@@ -895,6 +895,8 @@ RRB vom 13. 3. 2001 (wirksam seit 12. 4. 2001).
 
 Denkmalverzeichnis
 
+Pilgerstrasse 13
+Pilgerstrasse 15
 Pilgerstrasse 17
 Pilgerstrasse 19
 Pilgerstrasse 21
@@ -912,6 +914,8 @@ Rebgasse 38
 Reservoirstrasse 17475)
 Reverenzgässlein 276)
 
+(Vorderfassade und Dach)
+(Vorderfassade und Dach)
 (Vorderfassade und Dach)
 (Vorderfassade und Dach)
 (Vorderfassade und Dach)
@@ -967,7 +971,6 @@ Augustinerschütte
 Rheinweg Ob. 23/Rheingasse 28
 Zum Enker
 Rheinweg Ob. 65/Rheingasse 7081) Zum kleinen Sündenfall
-Rheinweg Ob. 67/Rheingasse 7282) Zum roten Schneck
 75)
 
 RRB vom 5. 12. 1995 (wirksam seit 24. 12. 1995).
@@ -984,14 +987,16 @@ Siehe Fussnote 76.
 RRB vom 13. 2. 2007 (wirksam seit 18. 2. 2007).
 81)
 Siehe Fussnote 76.
-82)
-Siehe Fussnote 76.
 76)
 
 13
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
+
+Denkmalschutz / Archäologische Forschung
+
+Rheinweg Ob. 67/Rheingasse 7282)
 Rheinweg Ob. 95/
 Theodorskirchplatz 7
 Rheinweg Unt. 24/26/
@@ -1025,10 +1030,9 @@ Schneidergasse 28/
 Pfeffergässlein 789)
 Schützenmattstrasse 4990)
 
-83)
+82)
 
-Denkmalschutz / Archäologische Forschung
-
+Zum roten Schneck
 Kartause
 Kleines Klingental
 Zum Riehenteich
@@ -1061,7 +1065,9 @@ Zum Burghof
 Zum Haupt
 (Haus einschliesslich Vorgarteneinfriedung)
 
+Siehe Fussnote 76.
 RRB vom 6. 9. 2005 (wirksam seit 2. 10. 2005).
+84)
 RRB vom 23. 8. 1983 (wirksam seit 28. 8. 1983).
 85)
 Infolge Umnummerierung gelten heute anstelle der Adresse Rittergasse 17
@@ -1077,7 +1083,7 @@ RRB vom 6. 11. 2001 (wirksam seit 18. 11. 2001).
 Siehe Fussnote 74.
 90)
 RRB vom 5. 6. 2001 (wirksam seit 24. 6. 2001).
-84)
+83)
 
 14
 
@@ -1156,7 +1162,7 @@ RRB vom 3. 6. 2008 (wirksam seit 8. 6. 2008).
 92)
 
 15
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
 
@@ -1316,7 +1322,7 @@ RRB vom 14. 8. 2007 (wirksam seit 19. 8. 2007).
 106)
 
 17
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
 
@@ -1470,7 +1476,7 @@ RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
 120)
 
 19
-1. 10. 2008 80
+1. 1. 2009 81
 
 497.300
 
