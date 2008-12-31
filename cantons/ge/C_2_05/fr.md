@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2008-04-08"
-source: "https://www.lexfind.ch/tolv/176382/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/176383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -346,12 +346,8 @@ membre du personnel enseignant.
 Art. 47 Cours pour experts et expertes aux examens
 1 L’office collabore avec la Confédération et les organisations du monde du travail à la mise en place des cours pour experts et expertes.
 2 Il incombe à la Confédération de convoquer les experts et expertes aux cours.
-Art. 48 Opposition et recours
-1 La décision relative au résultat de la procédure de qualification peut faire l’objet d’une opposition écrite auprès de l’office dans un délai de 30 jours à compter de la communication du
-
-résultat.
-2 Le recours au Tribunal administratif contre la décision de l’office n’est recevable qu’en cas d’échec à la procédure de qualification.
-3 L’opposition et le recours ne sont recevables que pour violation d’une prescription formelle de la loi ou du règlement.
+Art. 48(3) Opposition
+La décision relative au résultat de la procédure de qualification peut faire l'objet d'une opposition écrite dans un délai de 30 jours à compter de la communication du résultat.
 
 Titre VI Qualité et surveillance
 Art. 49 Développement de la qualité
@@ -432,10 +428,10 @@ d) frais de formation des membres des commissions de formation professionnelle;
 e) frais de matériel pour les procédures de qualification;
 f) mesures d’aide à la formation continue à des fins professionnelles ou à la préparation d’examens supérieurs n’étant pas pris en charge par les subventions cantonales ou
 fédérales;
-
 g) information paritaire donnée aux personnes en formation;
 h) actions de promotion pour la formation professionnelle et continue;
 i) mesures incitatives visant à une qualification professionnelle.
+
 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte
 contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la solidarité et de l'emploi. (2)
 Art. 61 Ressources du fonds
@@ -518,10 +514,10 @@ présente loi.
 3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés pour 4 ans par le Conseil d’Etat, soit :
 a) 10 personnes représentant les associations professionnelles d’employeurs et d'employeuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant des
 milieux de la formation;
-
 b) 10 personnes représentant les associations professionnelles de travailleurs et de travailleuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant
 des milieux de la formation;
 c) 10 personnes représentant l’Etat choisies au sein des départements et des établissements de droit public concernés.
+
 Art. 75 Bureau et secrétariat du conseil interprofessionnel pour la formation
 1 Le conseil interprofessionnel pour la formation désigne pour 2 ans un bureau de 9 membres, composé de :
 a) 3 personnes représentant les associations professionnelles d'employeurs et d'employeuses et une personne suppléante;
@@ -593,10 +589,9 @@ d) une personne représentant la direction de l'office qui assure la présidence
 décision. Pour le surplus, la procédure est régie par l’article 48, alinéas 2 et 3, de la présente loi.
 
 Titre IX Dispositions finales
-Chapitre I Recours et différends de droit privé
-Art. 83 Recours
-1 Les décisions de l’office peuvent faire l’objet d’un recours auprès du département, sous réserve de la voie de recours prévue à l’article 48.
-2 Le délai de recours est de 30 jours à compter de la notification de la décision.
+Chapitre I Oppositions et différends de droit privé(3)
+Art. 83(3) Opposition
+Les décisions de l'office peuvent faire l'objet d'une opposition écrite dans un délai de 30 jours à compter de leur communication.
 Art. 84 Différends de droit privé
 Sous réserve des cas dans lesquels des dispositions de droit public de la Confédération ou du canton sont applicables, les tribunaux des prud’hommes sont compétents à l’égard des
 différends de droit civil entre un employeur ou une employeuse et une personne en formation ainsi que pour les litiges conformes à l’article 342, alinéa 2, du code des obligations.
@@ -605,11 +600,11 @@ Chapitre II Dispositions pénales et disciplinaires
 Art. 85 Infractions à la loi et abus de titres
 1 Est puni de l’amende quiconque :
 a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
-
 b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
 d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente .
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées.
+
 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
 Art. 86 Compétences pénales
 1 Le Tribunal de police connaît des infractions à la loi fédérale sur la formation professionnelle, à son ordonnance d’exécution, aux dispositions de la présente loi et de son règlement
@@ -687,7 +682,6 @@ g) il encourage les institutions spécialisées pour l’éducation professionne
 h) il s’assure que tout intéressé a la possibilité de suivre des cours en vue de son perfectionnement professionnel, de son recyclage ou de sa reconversion; il facilite leur
 fréquentation en accordant des remboursements de taxes de cours, des prêts et des subsides pour l’achat d’outillage et d’ouvrages professionnels ainsi que des allocations;
 i) il participe à la gestion du fonds prévu à l’article 87, avec les associations professionnelles;
-
 j) il favorise et encourage la formation continue des adultes en octroyant des chèques annuels de formation, conformément aux articles 9, 10, 11 et 12, de la loi sur la formation
 continue des adultes, du 18 mai 2000 (ci‑après : loi sur la formation continue);
 k) il promeut les bilans de compétence et met en œuvre un système de validation et de reconnaissance des acquis.
@@ -781,11 +775,11 @@ Art. 106 Prêt
 1 Sur demande motivée de l’intéressé, le service peut accorder un prêt à un apprenti majeur.
 2 Le prêt mis à disposition de l’apprenti majeur ne peut dépasser le montant maximal d’une allocation complète.
 3 Les modalités de remboursement du prêt sont fixées par le règlement.
-
 Art. 107 Exonérations et remboursements de taxes
 1 Des exonérations et remboursements de taxes peuvent être accordés :
 a) à des apprentis pour des cours en relation directe avec leur formation pour autant que l’école professionnelle n’organise pas de cours facultatifs similaires;
 b) à des personnes désirant acquérir une formation de base au sens de l’article 41, alinéa 1, de la loi fédérale.
+
 2 Les conditions et modalités d’octroi prévues à l’article 117, alinéas 1, 2 et 4 de la présente loi, sont applicables par analogie.
 Art. 108 Procédure d’octroi
 1 Le droit à l’allocation d’apprentissage inscrit à l’article 97 fait l’objet d’une procédure d’office dont les modalités sont fixées par le règlement.
@@ -866,10 +860,10 @@ b) lorsque volontairement le bénéficiaire ne remplit pas les obligations que l
 
 Section 5A Stages en entreprises
 Art. 119A Nature et durée du stage
-
 1 En vue de permettre à des personnes de 18 ans révolus au moins de compléter ou parfaire leur formation sur le plan linguistique et professionnel par des stages en entreprise, le
 service accorde des allocations ou des prêts.
 2 Ces stages, d’une durée de 3 mois au moins et de 6 mois au plus, doivent être accomplis dans une région non francophone.
+
 Art. 119B Bénéficiaires
 1 Les allocations et les prêts peuvent être accordés :
 a) à des titulaires d’un certificat fédéral ou cantonal de capacité;
@@ -899,18 +893,6 @@ a) lorsqu’il a été induit en erreur par des déclarations incomplètes ou in
 b) lorsque le bénéficiaire ne remplit pas les obligations que lui impose son stage.
 2 Les dispositions prévues aux articles 111 et 113 sont applicables par analogie.
 
-Section 7 Encouragement à la formation
-Art. 120A Allocation d’encouragement à la formation
-1 En vue de promouvoir la formation professionnelle au sens de l’article 96, les personnes visées à l’article 97 ont droit à une allocation d’encouragement à la formation si le revenu du
-groupe familial pris en considération conformément aux articles 98 et 99 ne dépasse pas de plus de 10 000 F celui donnant droit à l’allocation minimale selon l’article 102.
-2 L’allocation d’encouragement à la formation, qui est servie dès le mois qui suit le 18 e anniversaire du bénéficiaire mais au plus tard jusqu’à ce qu’il ait atteint 25 ans, correspond au
-maximum au montant annuel de l’allocation pour enfant de plus de 15 ans prévue à l’article 8 de la loi sur les allocations familiales, du 1er mars 1996. Elle est réduite selon les critères
-fixés à l’article 102 et elle est supprimée si elle n’atteint pas 250 F.
-3 L’allocation d’encouragement à la formation est financée par :
-a) le budget de l’Etat jusqu’à concurrence des dépenses, indexées au coût de la vie, occasionnées, en 1996, par l’application de l’ancien article 104;
-b) le fonds cantonal de compensation des allocations familiales.
-4 Dans la mesure où les alinéas précédents n’y dérogent pas, les articles 96 à 119 sont applicables par analogie.
-
 RSG
 
 Intitulé
@@ -929,10 +911,16 @@ Entrée en vigueur
 
 24.01.2008
 25.01.2008
+18.09.2008
+19.09.2008
 
 01.07.2008
 08.04.2008
+01.01.2009
+01.01.2009
 
 Modifications :
-1. n.t. : 98/5a, 99/1b, 118/1
+1. n.t. : annexe : 98/5a, 99/1b, 118/1
 2. n. : 60/5
+3. n.t. : 48, chap. I du titre IX, 83
+4. a. : annexe : section 7 du chap. II du titre I de la 3 e partie, 120A
