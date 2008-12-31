@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "923.97.1"
 title: "RÈGLEMENT d'exécution du concordat du 19 mai 2003 sur la pêche dans le lac de Morat"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/115206/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/115224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21128"
 format: "pdf"
 ---
 
-Adopté le 19.05.2003, entrée en vigueur le 01.01.2004 - Etat au 01.04.2004 (en vigueur)
+Adopté le 19.05.2003, entrée en vigueur le 01.01.2004 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 d'exécution du concordat du 19 mai 2003 sur la pêche dans le lac de Morat
@@ -21,8 +21,8 @@ du 19 mai 2003
 
 LA COMMISSION INTERCANTONALE DE LA PÊCHE DANS LE LAC DE MORAT
 
-vu la loi fédérale du 21 juin 1991 sur la pêcheA
-vu l'article 48 du concordat du 19 mai 2003 sur la pêche dans le lac de MoratB
+vu la loi fédérale du 21 juin 1991 sur la pêche A
+vu l'article 48 du concordat du 19 mai 2003 sur la pêche dans le lac de Morat B
 arrête
 
 Chapitre I
@@ -56,15 +56,36 @@ lettres f à n;
 e. le permis additionnel hôte donnant au titulaire d'un permis de pêche de loisir le droit de se faire accompagner
 par un hôte, qui aura le droit de pêcher avec les engins mentionnés à l'article 12, lettres f à n. L'hôte a le droit de
 manier les lignes traînantes du titulaire de permis C qu'il accompagne.
+Art. 2a
+Attestation de compétence (SaNa) 1
+1
+Tout preneur d'un permis de pêche de loisir doit disposer des connaissances suffisantes sur les poissons et les écrevisses
+ainsi que sur le respect de la protection des animaux lors de l'exercice de la pêche, conformément aux dispositions de
+l'article 5a de l'ordonnance relative à la loi fédérale sur la pêche (OLFP).
+2
+
+La preuve de ces connaissances sera apportée au moyen d'une attestation de compétence (SaNa, Sachkundenachweis)
+délivrée au terme d'un cours de formation.
+3
+
+Les personnes pratiquant la pêche libre sont exemptées de cette attestation de compétence. La fréquentation d'un cours de
+formation est néanmoins encouragée.
 Art. 3
-Conditions pour la délivrance d'un permis additionnel hôte
+Conditions pour la délivrance d'un permis additionnel hôte 1
 1
 L'âge minimal pour le permis additionnel hôte est 18 ans. L'hôte doit exercer la pêche depuis la même embarcation que le
 titulaire d'un permis de pêche de loisir et sous le contrôle et la responsabilité de celui-ci. Les titulaires d'un permis de pêche
 de loisir (permis C et D) n'ont droit qu'à un seul permis additionnel hôte par année.
-Art. 4
+2
 
-Permis de pêche
+L'hôte est exempté de l'attestation de compétence. Toutefois, un dépliant relatif à l'exercice d'une pêche respectueuse des
+animaux sera remis au titulaire de permis additionnel "hôte".
+
+923.97.1
+
+R. d'exéc. C-Pêche-Morat
+
+Permis de pêche 1
 a) Prix
 1
 Les permis ne peuvent être délivrés que pour une seule année civile. Leur prix est le suivant :
@@ -73,23 +94,20 @@ Fr. 500.b) permis spécial de pêche professionnelle (permis B)
 Fr. 250.c) permis de pêche de loisir avec traîne (permis C)
 Fr. 120.d) permis de pêche de loisir (permis D)
 Fr. 70.e) permis additionnel hôte
-Fr. 50.2
+Fr. 50.Art. 4
+
+2
 
 Ces prix sont doublés pour les personnes qui n'ont pas leur domicile civil dans l'un des deux cantons concordataires au
 moment où la demande de permis est présentée.
 3
 
-Pour le permis de pêche de loisir, il est accordé une réduction de 50 % aux enfants de moins de 18 ans révolus à la date du
-31 décembre de l'année qui précède celle du permis.
+Pour les permis de pêche de loisir C et D, il est accordé une réduction de 50% aux personnes mineures (âgées de moins
+de 18 ans révolus à la date du 31 décembre de l'année qui précède celle du permis).
 4
 
 Une taxe supplémentaire de Fr. 100.- est prélevée par titulaire d'un permis A et de Fr. 50.- par titulaire d'un permis B.
 Cette taxe est affectée en totalité aux mesures prises en faveur de l'écoulement du poisson indigène.
-
-923.97.1
-
-R. d'exéc. C-Pêche-Morat
-
 b) Documents
 Art. 5
 1
@@ -127,14 +145,22 @@ concordataires pour d'autres lacs que celui de Morat.
 
 La participation à l'examen est subordonnée au versement d'un émolument, qui est fixé par le canton directeur, en vue de
 couvrir les frais et qui reste acquis à ce canton, quel que soit le résultat de l'examen.
-b) Branches
+b) Branches 1
 Art. 9
 1
 L'examen porte sur les branches suivantes :
-a. connaissances des principaux poissons du lac;
-b. engins et modes de pêche;
-c. pratique de la pêche;
-d. législation fédérale et cantonale sur la pêche.
+a.
+b.
+c.
+d.
+e.
+
+connaissances des principaux poissons du lac ;
+engins et modes de pêche ;
+pratique de la pêche ;
+législation fédérale et cantonale sur la pêche ;
+connaissances en matière de protection des animaux.
+
 c) Appréciation
 Art. 10
 1
@@ -153,6 +179,9 @@ seule fois pour le calcul de la moyenne générale.
 
 L'examen est réussi lorsqu'un candidat obtient une moyenne générale de 3 points et un minimum de 2 points par branche.
 
+923.97.1
+
+Conventions (pêche)
 4
 
 La décision de la commission d'examen est souveraine; elle est communiquée à la commission intercantonale.
@@ -162,10 +191,6 @@ Art. 11
 1
 En cas d'échec, le candidat peut se présenter à nouveau devant la commission d'examen, mais au maximum deux fois et au
 plus tôt à l'expiration d'un délai d'une année.
-
-923.97.1
-
-Conventions (pêche)
 
 Chapitre II
 
@@ -192,7 +217,7 @@ n. le carrelet.
 2
 
 Le nombre d'engins, leurs particularités et leur mode d'utilisation sont fixés dans le règlement sur l'exercice de la pêche
-dans le lac de MoratA.
+dans le lac de Morat A.
 Art. 13
 Définitions :
 1
@@ -272,6 +297,11 @@ Art. 16
 1
 Un ou plusieurs hameçons montés sur un fil et utilisés pour la pêche passive constituent un fil au sens du présent
 règlement.
+
+923.97.1
+
+R. d'exéc. C-Pêche-Morat
+
 2
 
 Un ou plusieurs hameçons montés sur un fil et utilisés pour la pêche active constituent une ligne au sens du présent
@@ -283,10 +313,6 @@ Le fil au sens du présent règlement est ancré ; il peut être de fond ou flot
 2
 
 Le torchon est un fil flottant dérivant, enroulé et suspendu à un support libre flottant.
-
-923.97.1
-
-R. d'exéc. C-Pêche-Morat
 
 e) Ligne
 Art. 18
@@ -382,6 +408,10 @@ administrative et pénale.
 
 Un titulaire de permis ne peut détenir plus d'un carnet de contrôle.
 
+923.97.1
+
+Conventions (pêche)
+
 Chapitre IV
 
 Pêches destinées à la pisciculture
@@ -391,10 +421,6 @@ Organisation
 1
 Les services de la pêche des cantons concordataires désignent les pêcheurs habilités à pêcher, en période de protection,
 des géniteurs pour les besoins de la pisciculture et fixent les conditions de ces pêches.
-
-923.97.1
-
-Conventions (pêche)
 
 Chapitre V
 
@@ -408,8 +434,10 @@ devenue exécutoire.
 2
 
 Le retrait du permis est prévu notamment :
-a. en cas d'utilisation d'engins de pêche ou en pêchant avec des méthodes ou des moyens non autorisés selon les
-dispositions du concordat ou des règlementsA qui en découlent ;
+a.
+
+en cas d'utilisation d'engins de pêche ou en pêchant avec des méthodes ou des moyens non autorisés selon les
+dispositions du concordat Aou des règlements Bqui en découlent ;
 b. en cas de pêche dans les zones de protection ou pendant les périodes de protection définies dans les règlements
 qui découlent du concordat ;
 c. en cas d'infraction aux dispositions des règlements qui découlent du concordat, concernant la dimension des
@@ -418,17 +446,14 @@ gobe-mouches, la nasse à écrevisse, la balance, ainsi que la filoche), les pé
 lesquelles la pêche est interdite ou limitée, les longueurs minimales des poissons ainsi que l'inscription des
 prises dans le carnet de contrôle ;
 d. en cas d'infraction aux dispositions des articles 31, alinéa 1, lettre a ou 54, alinéa 2, lettres b, c, d ou e du
-concordatB;
+concordat ;
 e. en cas d'introduction dans le lac, ses affluents ou son émissaire de nouvelles espèces de poissons ou
 d'écrevisses ou d'espèces non indigènes selon le droit fédéral ;
 f. en cas de récidive à une infraction aux dispositions des règlements découlant du concordat, concernant la
 profondeur à laquelle des engins de pêche peuvent être utilisés ou aux dispositions du présent règlement
 concernant l'obligation de relever les engins de pêche.
-
 3
-
 Le retrait du permis comporte celui du droit de pêche.
-
 4
 
 La période pour laquelle le permis et le droit de pêche professionnelle sont retirés débute une année après la date de
@@ -486,6 +511,26 @@ Faits antérieurs au règlement
 1
 Les sanctions administratives du droit de pêche et les faits constitutifs d'une infraction antérieure à l'entrée en vigueur du
 présent règlement sont pris en considération lors de l'application des articles 25 et 26.
+
+923.97.1
+Art. 28a
+
+R. d'exéc. C-Pêche-Morat
+
+Dispositions transitoires 1
+
+1
+
+–
+–
+
+Les personnes qui ont acquis de 2004 à 2008 un permis annuel sont, en vertu d'une solution transitoire,
+reconnues commepêcheurs ayant acquis les connaissances suffisantes en vertu de l'article 5a OLFP.
+Toute autre personne qui souhaite acquérir un permis et qui, pour des motifs pertinents, n'a pas pu suivre la
+formation nécessaire au jour où elle désire en faire l'acquisition doit s'engager, par écrit, à obtenir cette
+attestation de compétence dans le courant de l'année en cours. A défaut de cet engagement, elle ne pourra pas
+obtenir un permis les années suivantes.
+
 Art. 29
 Entrée en vigueur et abrogations
 1
@@ -495,15 +540,18 @@ Le présent règlement entre en vigueur le 1er janvier 2004.
 Il abroge le règlement du 26 octobre 2000 d'exécution du concordat du 14 décembre 1979 sur la pêche dans le lac de
 Morat.
 
-923.97.1
-
 Tableau des modifications ( RC-Pêche-Morat )
 
+923.97.1
+
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2009
 
 Règlement d'exécution du concordat du 19 mai 2003 sur la pêche
 dans le lac de Morat (RC-Pêche-Morat)
+
+923.97.1-01
+
 du 19.05.2003
 
 (RA/FAO 2003 332)
@@ -511,6 +559,43 @@ du 19.05.2003
 ev le 01.01.2004
 
 (RA/FAO 2003 332)
+
+modif. en
+
+(RA/FAO 23.12.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 23.12.2008)
+
+bloc le 17.12.2008
+Actes liés
+Art.
+2a
+3
+4
+9
+28a
+
+Alinéa(s)
+2
+3
+1e
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
 
 923.97.1
 
@@ -524,18 +609,20 @@ Règlement d'exécution du concordat du 19 mai 2003 sur la pêche dans le lac de
 Morat (RC-Pêche-Morat)
 du 19.05.2003
 Préambule
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+Comm. B : Concordat du 19.05.2003 sur la pêche dans le lac de Morat ( RSV 923.97)
 
 Art. 12
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 28.04.2006 sur l'exercice de la pêche dans le lac de Morat en 2007,
+2008 et 2009 ( RSV 923.97.1.1)
 
 Art. 25
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Concordat du 19.05.2003 sur la pêche dans le lac de Morat ( RSV 923.97)
+Comm. B : Règlement du 28.04.2006 sur l'exercice de la pêche dans le lac de Morat en 2007,
+2008 et 2009 ( RSV 923.97.1.1)
