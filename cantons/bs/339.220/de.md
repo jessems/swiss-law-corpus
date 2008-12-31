@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "339.220"
 title: "Verordnung über die von der Sanität Basel zu erhebenden Gebühren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/10563/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2843"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zu erhebenden Gebühren (Gebührenverordnung Sanität)
 Vom 18. Dezember 2007
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 19721), beschliesst:
 Allgemeine Bestimmungen
-§ 1. Die Leistungen der Sanität Basel werden gemäss den nachfolgenden Gebühren abgerechnet, wenn die Abgeltung nicht in Verträgen
+§ 1.2) Die Leistungen der Sanität Basel werden gemäss den nachfolgenden Gebühren abgerechnet, wenn die Abgeltung nicht in Verträgen
 mit Kranken- und Unfallversicherern oder anderen Sozialversicherern
 festgelegt ist.
 2
@@ -26,13 +26,14 @@ Insbesondere gehen dieser Gebührenverordnung vor:
 – Für die Versicherten nach dem Bundesgesetz über die Krankenversicherung (KVG): Der jeweils gültige Tarifvertrag mit santésuisse
 Basel.
 – Für die Versicherten gemäss dem Bundesgesetz über die Unfallversicherung (UVG), der Militärversicherung (MV) und der Invalidenversicherung (IV): Der jeweils gültige Tarifvertrag mit der Medizinaltarifkommission (MTK).
-Diese Verträge können beim Sicherheitsdepartement eingesehen werden.
+Diese Verträge können beim Justiz- und Sicherheitsdepartement eingesehen werden.
 3
 Besondere Bestimmungen des Regierungsrates betreffend die Pauschalabgeltung der Leistungen der Sanität bei Grossanlässen gehen
 dieser Verordnung vor.
 4
-Für Leistungen ausserhalb des Kantonsgebietes kann das Sicherheitsdepartement Vereinbarungen abschliessen, wobei die geltenden
-Tarife gemäss dieser Verordnung nicht unterschritten werden dürfen.
+Für Leistungen ausserhalb des Kantonsgebietes kann das Justiz- und
+Sicherheitsdepartement Vereinbarungen abschliessen, wobei die geltenden Tarife gemäss dieser Verordnung nicht unterschritten werden
+dürfen.
 Grundtaxen, Zuschläge, Spesen, Verbrauchsmaterial
 § 2. Wo nicht anders vermerkt, sind mit den nachstehenden Grundtaxen folgende Leistungen abgegolten:
 – Besatzung (ohne Notärztin oder Notarzt) für einen einstündigen
@@ -43,11 +44,14 @@ ohne Zeitbefristung,
 – Material, Medikamente, Reinigung, Desinfektion, Wartung und Abschreibung des Fahrzeugs.
 
 1)
+2)
 
 SG 153.800.
+§ 1 Abs. 2 und 4 geändert durch § 3 Ziff. 37 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 339.220
 
@@ -157,7 +161,7 @@ Gebühr
 CHF
 
 3
-1. 1. 2008 78
+1. 1. 2009 81
 
 339.220
 
@@ -228,9 +232,14 @@ CHF
 Für regelmässig wiederkehrende Einsätze für Private von insgesamt
 mehr als 50 Stunden Dauer kann auf die Stundentarife gemäss Tarifposition 9 hievor eine Ermässigung von maximal bis zu 10% gewährt
 werden. Zuständig für die Übernahme entsprechender Aufträge bzw.
-den Abschluss entsprechender Verträge und die Gewährung der Ermässigung ist der Leiter bzw. die Leiterin der Sanität Basel. Die Verträge unterliegen der Genehmigung des Vorstehers bzw. der Vorsteherin des Sicherheitsdepartements.
+den Abschluss entsprechender Verträge und die Gewährung der Ermässigung ist der Leiter bzw. die Leiterin der Sanität Basel. Die Verträge unterliegen der Genehmigung des Vorstehers bzw. der Vorsteherin des Justiz- und Sicherheitsdepartements.3)
+
+3)
 
 4
+
+§ 5 Abs. 2 geändert durch § 3 Ziff. 37 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 Sanität: Gebührenverordnung
 
@@ -255,4 +264,4 @@ Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2008 wirksam. Auf den
 Sanität Basel zu erhebenden Gebühren (Gebührenverordnung Sanität) vom 10. Dezember 2002 aufgehoben.
 
 5
-1. 1. 2008 78
+1. 1. 2009 81
