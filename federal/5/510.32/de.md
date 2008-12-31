@@ -5,532 +5,274 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/40_40_40"
 title: "Verordnung vom 26. Oktober 1994 über die Polizeibefugnisse der Armee (VPA)"
 short: "VPA"
 lang: "de"
-version: "1999-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/40_40_40/19990501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-40_40_40-19990501-de-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/40_40_40/20090101/de/xml/fedlex-data-admin-ch-eli-cc-1995-40_40_40-20090101-de-xml-1.xml"
+format: "akn"
 ---
 
-(Stand am 25. Mai 1999)
-
 510.32
 
-Verordnung
-über die Polizeibefugnisse der Armee
+Verordnung <br>über die Polizeibefugnisse der Armee
+
 (VPA)
-vom 26. Oktober 1994 (Stand am 25. Mai 1999)
+
+vom 26. Oktober 1994 (Stand am 1. Januar 2009) (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 92 Absatz 4 des Militärgesetzes (MG)1,2
+
+gestützt auf Artikel 92 Absatz 4 des Militärgesetzes (MG)[^1],[^2]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Diese Verordnung regelt die Befugnisse der militärischen Polizeiorgane. Vorbehal-
+<sup>1</sup> Diese Verordnung regelt die Befugnisse der militärischen Polizeiorgane. Vorbehalten bleiben weitere Befugnisse von militärischen Polizeiorganen aufgrund anderer Erlasse.
 
-ten bleiben weitere Befugnisse von militärischen Polizeiorganen aufgrund anderer
-Erlasse.
-2 Sie gilt im Ausbildungsdienst und, soweit nichts anderes verordnet ist, auch im
+<sup>2</sup> Sie gilt im Ausbildungsdienst und, soweit nichts anderes verordnet ist, auch im Assistenz- und Aktivdienst.[^3]
 
-Assistenz- und Aktivdienst.3
-3 Sie gilt auch für kantonale Aufgebote zum Ordnungsdienst; der Kanton kann ab-
+<sup>3</sup> Sie gilt auch für kantonale Aufgebote zum Ordnungsdienst; der Kanton kann abweichende Bestimmungen erlassen.[^4]
 
-weichende Bestimmungen erlassen.4
-4 Sie gilt nicht für:
+<sup>4</sup>
 
-a.
+Sie gilt nicht für:
 
-die Anwendung militärischer Gewalt gegen feindliche Militärpersonen und
-Truppenverbände;
+- a. die Anwendung militärischer Gewalt gegen feindliche Militärpersonen und Truppenverbände;
+- b. die Wahrung der Lufthoheit.[^5]
 
-b.
-
-die Wahrung der Lufthoheit.5
-
-Art. 2
-
-Militärische Polizeiorgane
+###### Art. 2 Militärische Polizeiorgane
 
 Militärische Polizeiorgane sind:
-a.
 
-die Polizeiorgane der Truppe:
-1. Wachen,
-2. Truppendetachemente und Verbände mit polizeilichen Aufgaben;
+- a.
+  die Polizeiorgane der Truppe:
+  - 1. Wachen,
+  - 2. Truppendetachemente und Verbände mit polizeilichen Aufgaben;
+- b. die Angehörigen der Militärischen Sicherheit, namentlich die Organe der Militärpolizeizonen;
+- c. das Festungswachtkorps;
+- d. Zivilpersonen mit militärischen Polizeiaufgaben.
 
-AS 1995 40
-1
-SR 510.10
-2
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-4141).
-3
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-4141).
-4
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-4141).
-5
-Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-4141).
+###### Art. 3[^6] Zweck
 
-1
+<sup>1</sup>
 
-510.32
+Im Ausbildungs-, Assistenz- und Aktivdienst dürfen polizeiliche Zwangsmassnahmen eingesetzt werden, um:
 
-Organisation und Verwaltung
+- a. Gefahren für die Sicherheit der Armee abzuwehren;
+- b. Störungen der militärischen Ordnung zu beseitigen;
+- c. bei der Verfolgung von Straftaten gegen die Armee oder ihre Angehörigen bis zum Eintreffen der zuständigen Strafverfolgungsorgane die unaufschiebbaren Massnahmen zu treffen.
 
-b.
+<sup>2</sup> Im Assistenz- und Aktivdienst dürfen polizeiliche Zwangsmassnahmen auch zur Erfüllung der jeweiligen Aufträge der Armee, ihrer Verbände und Organe eingesetzt werden, soweit der Einsatzbefehl dies ausdrücklich vorsieht.
 
-die Angehörigen der Militärischen Sicherheit, namentlich die Organe der
-Militärpolizeizonen;
+###### Art. 4[^7] Polizeiliche Zwangsmassnahmen
 
-c.
-
-das Festungswachtkorps;
-
-d.
-
-Zivilpersonen mit militärischen Polizeiaufgaben.
-
-Art. 36
-
-Zweck
-
-1 Im Ausbildungs-, Assistenz- und Aktivdienst dürfen polizeiliche Zwangsmassnah-
-
-men eingesetzt werden, um:
-a.
-
-Gefahren für die Sicherheit der Armee abzuwehren;
-
-b.
-
-Störungen der militärischen Ordnung zu beseitigen;
-
-c.
-
-bei der Verfolgung von Straftaten gegen die Armee oder ihre Angehörigen bis
-zum Eintreffen der zuständigen Strafverfolgungsorgane die unaufschiebbaren
-Massnahmen zu treffen.
-
-2 Im Assistenz- und Aktivdienst dürfen polizeiliche Zwangsmassnahmen auch zur
-
-Erfüllung der jeweiligen Aufträge der Armee, ihrer Verbände und Organe eingesetzt
-werden, soweit der Einsatzbefehl dies ausdrücklich vorsieht.
-Art. 4
-
-Polizeiliche Zwangsmassnahmen
+<sup>1</sup>
 
 Polizeiliche Zwangsmassnahmen sind:
-a.
 
-Wegweisung und Fernhaltung;
+- a. Wegweisung und Fernhaltung;
+- b. Anhaltung und Identitätsfeststellung;
+- c. Befragung;
+- d. Durchsuchung von Personen;
+- e. Kontrolle von Sachen;
+- f. Beschlagnahme;
+- g. vorläufige Festnahme;
+- h. Anwendung von körperlichem Zwang;
+- i. Waffengebrauch.
 
-b.
+<sup>2</sup>
 
-Anhaltung und Identitätsfeststellung;
+Es dürfen folgende Waffen eingesetzt werden:
 
-c.
+- a. Feuerwaffen;
+- b. Reizstoffe;
+- c. nicht tödlich wirkende Destabilisierungsgeräte (Destabilisierungsgeräte).
 
-Befragung;
+<sup>3</sup>
 
-d.
+Beim Waffengebrauch darf folgende Munition eingesetzt werden:
 
-Durchsuchung von Personen;
+- a. Vollmantelmunition;
+- b. Hilfsmunition;
+- c. Munition mit kontrollierter Expansionswirkung.
 
-e.
+<sup>4</sup> Destabilisierungsgeräte und Munition mit kontrollierter Expansionswirkung dürfen nur vom militärischen Personal und Angehörigen der militärischen Sicherheit sowie von weiteren Angehörigen der Armee, die speziell dafür ausgebildet sind, eingesetzt werden.
 
-Kontrolle von Sachen;
+###### Art. 5 Verhältnismässigkeit
 
-f.
+<sup>1</sup> Jede polizeiliche Zwangsmassnahme muss zur Wahrung oder Herstellung des rechtmässigen Zustandes geeignet sein.
 
-Beschlagnahme;
+<sup>2</sup> Sie darf nicht über das hinausgehen, was zur Erreichung des verfolgten Zweckes erforderlich ist.
 
-g.
+<sup>3</sup> Sie darf nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten Zweck steht.
 
-vorläufige Festnahme;
+###### Art. 6 Zusammenarbeit mit zivilen Polizeiorganen
 
-h.
+<sup>1</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport[^8] kann anordnen, dass für militärische Polizeiorgane und Truppen, die zur Unterstützung ziviler Behörden eingesetzt sind, anstelle der Vorschriften des zweiten Abschnittes die zivilen Vorschriften über polizeiliche Zwangsmassnahmen gelten.
 
-Anwendung von körperlichem Zwang;
+<sup>2</sup> ...[^9]
 
-i.
+# 2. Abschnitt: Die Voraussetzungen der einzelnen polizeilichen Zwangsmassnahmen
 
-Waffengebrauch.
+###### Art. 7 Grundsatz
 
-Art. 5
+Polizeiliche Zwangsmassnahmen können im Rahmen der Befugnisse nach Artikel 3 angewendet werden, soweit es zur Erfüllung des Auftrags notwendig ist.
 
-Verhältnismässigkeit
+###### Art. 8 Wegweisung und Fernhaltung
 
-1 Jede
+Personen können von bestimmten Orten weggewiesen oder ferngehalten werden, wenn:
 
-polizeiliche Zwangsmassnahme muss zur Wahrung oder Herstellung des
-rechtmässigen Zustandes geeignet sein.
-2 Sie darf nicht über das hinausgehen, was zur Erreichung des verfolgten Zweckes
+- a. sie sonst ernsthaft und unmittelbar gefährdet würden;
+- b. es für die Sicherheit der Armee, ihrer Angehörigen, ihres Materials, ihrer oder von ihr bewachter Objekte, zum Schutz wichtiger Informationen oder für die Aufrechterhaltung der militärischen Ordnung notwendig ist;
+- c. sie Einsätze behindern, die von der zuständigen Behörde zur Aufrechterhaltung oder Wiederherstellung der öffentlichen Sicherheit und Ordnung oder zur Durchsetzung vollstreckbarer Anordnungen befohlen worden sind.
 
-erforderlich ist.
+###### Art. 9 Anhaltung und Identitätsfeststellung
 
-6
+<sup>1</sup> Verdächtige Personen können angehalten, und es kann ihre Identität festgestellt werden. Die zivile Polizei kann beigezogen werden, um abzuklären, ob nach diesen Personen oder nach Sachen, die von ihnen mitgeführt werden, gefahndet wird.
 
-2
+<sup>2</sup> Personen, die Zutritt zu Truppenstandorten, militärischen oder militärisch bewachten Objekten begehren, können angehalten, und es kann ihre Identität festgestellt werden, auch wenn gegen sie kein Verdacht vorliegt.
 
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995
-4141).
+<sup>3</sup> Angehaltene Personen müssen auf Verlangen ihre Personalien angeben und mitgeführte Ausweispapiere vorweisen.
 
-Polizeibefugnisse der Armee
+<sup>4</sup> Wenn die Identität an Ort und Stelle nicht sicher oder nur mit erheblichen Schwierigkeiten festgestellt werden kann, oder wenn erhebliche Zweifel an der Richtigkeit der Angaben, an der Echtheit der Ausweispapiere oder am rechtmässigen Besitz von Sachen bestehen, so können die angehaltenen Personen zu einer militärischen Kommando- oder Dienststelle gebracht oder den zuständigen Polizei- oder Untersuchungsorganen überstellt werden.
 
-510.32
+<sup>5</sup> Angehaltene Personen sind nach der Identitätsfeststellung unverzüglich zu entlassen, wenn nicht die Voraussetzungen für andere Zwangsmassnahmen vorliegen.
 
-3 Sie darf nicht zu einem Nachteil führen, der in einem Missverhältnis zum verfolgten
+###### Art. 10 Befragung
 
-Zweck steht.
-Art. 6
+<sup>1</sup> Personen können über Sachverhalte befragt werden, deren Kenntnis zur Erfüllung des Auftrags von Bedeutung ist.
 
-Zusammenarbeit mit zivilen Polizeiorganen
+<sup>2</sup> Befragte Personen sind auf das Recht zur Verweigerung der Aussage hinzuweisen.
 
-1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport7
+###### Art. 11 Durchsuchung von Personen
 
-kann anordnen, dass für militärische Polizeiorgane und Truppen, die zur
-Unterstützung ziviler Behörden eingesetzt sind, anstelle der Vorschriften des zweiten
-Abschnittes die zivilen Vorschriften über polizeiliche Zwangsmassnahmen gelten.
-2 ...8
+<sup>1</sup>
 
-2. Abschnitt: Die Voraussetzungen der einzelnen polizeilichen Zwangsmassnahmen
-Art. 7
+Personen können durchsucht werden, wenn sie:
 
-Grundsatz
+- a. eines Verbrechens oder Vergehens dringend verdächtig sind;
+- b. Waffen oder andere gefährliche Gegenstände auf sich tragen und verdächtigt werden, diese widerrechtlich zu gebrauchen;
+- c. vorläufig festgenommen oder verhaftet worden sind;
+- d. bewusstlos oder sonst hilflos sind und die Durchsuchung zur Feststellung der Personalien erforderlich ist.
 
-Polizeiliche Zwangsmassnahmen können im Rahmen der Befugnisse nach Artikel 3
-angewendet werden, soweit es zur Erfüllung des Auftrags notwendig ist.
-Art. 8
+<sup>2</sup> Personen, die Zutritt zu Truppenstandorten, militärischen oder militärisch bewachten Objekten begehren, können durchsucht werden, ohne dass eine Voraussetzung nach Absatz 1 gegeben ist.
 
-Wegweisung und Fernhaltung
+<sup>3</sup> Weibliche Personen dürfen nur von Frauen durchsucht werden; hiervon ausgenommen ist die Durchsuchung auf Waffen. Im Aktivdienst gilt diese Bestimmung, soweit weibliches Personal verfügbar ist.
 
-Personen können von bestimmten Orten weggewiesen oder ferngehalten werden,
-wenn:
-a.
+###### Art. 12 Kontrolle von Sachen
 
-sie sonst ernsthaft und unmittelbar gefährdet würden;
+<sup>1</sup> Angehaltene Personen können verpflichtet werden, mitgeführte Sachen vorzuzeigen und Behältnisse sowie Fahrzeuge zu öffnen.
 
-b.
+<sup>2</sup> Behältnisse und Fahrzeuge können durchsucht werden, wenn der Verdacht besteht, dass sich darin Gegenstände befinden, die der Beschlagnahme unterliegen.
 
-es für die Sicherheit der Armee, ihrer Angehörigen, ihres Materials, ihrer oder
-von ihr bewachter Objekte, zum Schutz wichtiger Informationen oder für die
-Aufrechterhaltung der militärischen Ordnung notwendig ist;
+<sup>3</sup> Mitgeführte Behältnisse und Fahrzeuge von Personen, die Zutritt zu Truppenstandorten, militärischen oder militärisch bewachten Objekten begehren, können durchsucht werden, ohne dass die Voraussetzung von Absatz 2 gegeben ist.
 
-c.
+###### Art. 13 Beschlagnahme
 
-sie Einsätze behindern, die von der zuständigen Behörde zur Aufrechterhaltung oder Wiederherstellung der öffentlichen Sicherheit und Ordnung oder
-zur Durchsetzung vollstreckbarer Anordnungen befohlen worden sind.
+<sup>1</sup>
 
-Art. 9
+Gegenstände können beschlagnahmt werden, wenn:
 
-Anhaltung und Identitätsfeststellung
+- a. von ihnen eine erhebliche Gefahr ausgeht;
+- b. an oder mit ihnen eine strafbare Handlung begangen wurde;
+- c. sie zur Begehung einer strafbaren Handlung bestimmt sind oder waren;
+- d. sie durch eine strafbare Handlung hervorgebracht oder erlangt worden sind;
+- e. sie als Beweismittel von Bedeutung sein können.
 
-1 Verdächtige Personen können angehalten, und es kann ihre Identität festgestellt
+<sup>2</sup> Über jede Beschlagnahme ist ein Protokoll aufzunehmen. Das Protokoll enthält mindestens die Bezeichnung der beschlagnahmten Gegenstände, die Personalien allfälliger Auskunftspersonen sowie Grund, Ort und Zeit der Massnahme. Das Protokoll ist von den Personen, denen die Gegenstände abgenommen wurden, zu unterschreiben. Eine Verweigerung der Unterschrift ist im Protokoll zu vermerken.
 
-werden. Die zivile Polizei kann beigezogen werden, um abzuklären, ob nach diesen
-Personen oder nach Sachen, die von ihnen mitgeführt werden, gefahndet wird.
-2 Personen, die Zutritt zu Truppenstandorten, militärischen oder militärisch bewach-
+<sup>3</sup> Die beschlagnahmten Gegenstände sind den zuständigen Polizei- oder Untersuchungsorganen zu übergeben.
 
-ten Objekten begehren, können angehalten, und es kann ihre Identität festgestellt
-werden, auch wenn gegen sie kein Verdacht vorliegt.
+###### Art. 14 Vorläufige Festnahme
 
-7
-8
+<sup>1</sup>
 
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-Aufgehoben durch Art. 10 der V vom 14. April 1999 über die Ausbildung der Truppe bei
-polizeilichen Einsätzen (SR 512.26).
+Personen können vorläufig festgenommen werden, wenn:
 
-3
+- a. sie die Sicherheit der Armee, ihrer Angehörigen, ihres Materials, ihrer oder von ihr bewachter Objekte oder von wichtigen Informationen gefährden oder die militärische Ordnung stören, sofern eine Wegweisung und Fernhaltung nicht genügt;
+- b. sie eine Straftat gegen die Armee oder ihre Angehörigen begangen oder versucht haben und von einem militärischen Polizeiorgan oder der Truppe unmittelbar verfolgt werden;
+- c. sie sich oder andere ernsthaft gefährden;
+- d. sie wegen ihres Zustandes oder Verhaltens in schwerwiegender Weise öffentliches Ärgernis erregen oder die öffentliche Sicherheit und Ordnung ernsthaft stören;
+- e. nach ihnen gefahndet wird.
 
-510.32
+<sup>2</sup> Über jede Festnahme ist unverzüglich ein Protokoll aufzunehmen. Das Protokoll enthält mindestens die Personalien der festgenommenen Personen und allfälliger Auskunftspersonen sowie Grund, Ort und Zeit der Massnahme. Das Protokoll ist von den festgenommenen Personen zu unterschreiben. Eine Verweigerung der Unterschrift ist im Protokoll zu vermerken.
 
-Organisation und Verwaltung
+<sup>3</sup> Festgenommene Personen sind nach Aufnahme des Protokolls unverzüglich den zuständigen Polizei- oder Untersuchungsorganen zu übergeben. Militärpersonen können auch ihren vorgesetzten Truppenkommandanten übergeben werden.
 
-3 Angehaltene Personen müssen auf Verlangen ihre Personalien angeben und mitge-
+<sup>4</sup> Festgenommene Personen dürfen gefesselt werden, wenn sie Widerstand leisten oder wenn Gefahr besteht, dass sie fliehen, andere Personen angreifen oder sich selber verletzen.
 
-führte Ausweispapiere vorweisen.
-4 Wenn die Identität an Ort und Stelle nicht sicher oder nur mit erheblichen Schwie-
+###### Art. 15 Anwendung von körperlichem Zwang
 
-rigkeiten festgestellt werden kann, oder wenn erhebliche Zweifel an der Richtigkeit
-der Angaben, an der Echtheit der Ausweispapiere oder am rechtmässigen Besitz von
-Sachen bestehen, so können die angehaltenen Personen zu einer militärischen
-Kommando- oder Dienststelle gebracht oder den zuständigen Polizei- oder Untersuchungsorganen überstellt werden.
-5 Angehaltene Personen sind nach der Identitätsfeststellung unverzüglich zu entlassen,
+Körperlicher Zwang darf nur angewendet werden, wenn er unmittelbar geboten ist und weniger schwerwiegende Mittel sich nicht eignen.
 
-wenn nicht die Voraussetzungen für andere Zwangsmassnahmen vorliegen.
-Art. 10
+###### Art. 16 Waffengebrauch
 
-Befragung
+<sup>1</sup> Waffen sind nur als letztes Mittel einzusetzen. Jeder Waffengebrauch muss den Umständen angemessen sein.
 
-1 Personen können über Sachverhalte befragt werden, deren Kenntnis zur Erfüllung
+<sup>2</sup>
 
-des Auftrags von Bedeutung ist.
-2 Befragte Personen sind auf das Recht zur Verweigerung der Aussage hinzuweisen.
+Wenn andere verfügbare Mittel nicht ausreichen, ist in einer den Umständen angemessenen Weise von der Schusswaffe Gebrauch zu machen:
 
-Art. 11
+- a. wenn die militärischen Polizeiorgane mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
+- b. wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
+- c.
+  wenn die dienstlichen Aufgaben nicht anders als durch Schusswaffengebrauch ausgeführt werden können, insbesondere:
+  - 1. wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind, sich der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
+  - 2. wenn die militärischen Polizeiorgane aufgrund erhaltener Informationen oder aufgrund persönlicher Feststellungen annehmen dürfen oder müssen, dass Personen für andere eine unmittelbar drohende Gefahr an Leib und Leben darstellen und sich diese der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
+  - 3. zur Befreiung von Geiseln,
+  - 4. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden,
+  - 5. wenn die widerrechtliche Wegnahme von Material, das eine schwere Gefahr für die Allgemeinheit bilden kann, verhindert werden muss,
+  - 6. wenn eine militärische Anlage, die wichtig für die Auftragserfüllung der Armee oder wesentlicher Teile davon ist, unmittelbar bedroht oder gefährlich angegriffen wird,
+  - 7. wenn eine schwere Verletzung des militärischen Geheimnisses verhindert werden muss.
 
-Durchsuchung von Personen
+<sup>3</sup> Die Befugnis zum Schusswaffengebrauch kann auf einzelne der in Absatz 2 genannten Fälle beschränkt, oder es kann deren Anwendungsbereich eingeschränkt und präzisiert werden. Solche Anordnungen berücksichtigen, neben Lage und Auftrag, insbesondere den Ausbildungsstand der betroffenen Angehörigen der militärischen Polizeiorgane.
 
-1 Personen können durchsucht werden, wenn sie:
+<sup>4</sup> Im Aktivdienst kann das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport oder der General die Befugnis zum Waffengebrauch erweitern.
 
-a.
+###### Art. 17 Allgemeine Grundsätze zum Waffengebrauch
 
-eines Verbrechens oder Vergehens dringend verdächtig sind;
+<sup>1</sup> Jeder Angehörige der militärischen Polizeiorgane ist für den Einsatz seiner Waffe persönlich verantwortlich.
 
-b.
+<sup>2</sup> Dem Schusswaffengebrauch hat ein deutlicher Warnruf, wenn nötig verstärkt durch ein deutliches Zeichen, vorauszugehen, sofern der Zweck und die Umstände es zulassen. Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die Wirkung eines Warnrufes vereiteln.
 
-Waffen oder andere gefährliche Gegenstände auf sich tragen und verdächtigt
-werden, diese widerrechtlich zu gebrauchen;
+<sup>3</sup> Mit einem gezielten Schuss darf nur die Angriffsunfähigkeit beziehungsweise die Fluchtunfähigkeit angestrebt werden.
 
-c.
+<sup>4</sup> Bei unverhältnismässiger Gefährdung unbeteiligter Dritter ist auf den Schusswaffengebrauch zu verzichten.
 
-vorläufig festgenommen oder verhaftet worden sind;
+<sup>5</sup> Dem durch Waffengebrauch Verletzten ist der nötige Beistand zu leisten.
 
-d.
+<sup>6</sup> Der Angehörige der militärischen Polizeiorgane, der von der Waffe Gebrauch gemacht hat, ist zu betreuen.
 
-bewusstlos oder sonst hilflos sind und die Durchsuchung zur Feststellung der
-Personalien erforderlich ist.
+<sup>7</sup> In jedem Fall von Waffengebrauch ist dem Vorgesetzten unverzüglich Meldung zu erstatten.
 
-2 Personen, die Zutritt zu Truppenstandorten, militärischen oder militärisch bewach-
+<sup>8</sup> Zur Spurensicherung und zur Fahndung nach geflüchteten Personen ist unverzüglich die zivile oder die Militärpolizei beizuziehen. Eingesetzte Waffen sind für die Untersuchung sicherzustellen.
 
-ten Objekten begehren, können durchsucht werden, ohne dass eine Voraussetzung
-nach Absatz 1 gegeben ist.
-3 Weibliche
+# 3. Abschnitt: Schlussbestimmungen
 
-Personen dürfen nur von Frauen durchsucht werden; hiervon ausgenommen ist die Durchsuchung auf Waffen. Im Aktivdienst gilt diese Bestimmung,
-soweit weibliches Personal verfügbar ist.
-Art. 12
+###### Art. 18 Vollzug
 
-Kontrolle von Sachen
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport vollzieht diese Verordnung.
 
-1 Angehaltene Personen können verpflichtet werden, mitgeführte Sachen vorzuzeigen
+###### Art. 19 Änderung bisherigen Rechts
 
-und Behältnisse sowie Fahrzeuge zu öffnen.
-2 Behältnisse und Fahrzeuge können durchsucht werden, wenn der Verdacht besteht,
+Die Anlageschutzverordnung vom 2. Mai 1990[^10] wird wie folgt geändert:
 
-dass sich darin Gegenstände befinden, die der Beschlagnahme unterliegen.
-3 Mitgeführte
+### Art. 7
 
-Behältnisse und Fahrzeuge von Personen, die Zutritt zu Truppenstandorten, militärischen oder militärisch bewachten Objekten begehren, können
-durchsucht werden, ohne dass die Voraussetzung von Absatz 2 gegeben ist.
-
-4
-
-Polizeibefugnisse der Armee
-
-Art. 13
-
-510.32
-
-Beschlagnahme
-
-1 Gegenstände können beschlagnahmt werden, wenn:
-
-a.
-
-von ihnen eine erhebliche Gefahr ausgeht;
-
-b.
-
-an oder mit ihnen eine strafbare Handlung begangen wurde;
-
-c.
-
-sie zur Begehung einer strafbaren Handlung bestimmt sind oder waren;
-
-d.
-
-sie durch eine strafbare Handlung hervorgebracht oder erlangt worden sind;
-
-e.
-
-sie als Beweismittel von Bedeutung sein können.
-
-2 Über jede Beschlagnahme ist ein Protokoll aufzunehmen. Das Protokoll enthält
-
-mindestens die Bezeichnung der beschlagnahmten Gegenstände, die Personalien allfälliger Auskunftspersonen sowie Grund, Ort und Zeit der Massnahme. Das Protokoll
-ist von den Personen, denen die Gegenstände abgenommen wurden, zu unterschreiben. Eine Verweigerung der Unterschrift ist im Protokoll zu vermerken.
-3 Die
-
-beschlagnahmten Gegenstände sind den zuständigen Polizei- oder Untersuchungsorganen zu übergeben.
-Art. 14
-
-Vorläufige Festnahme
-
-1 Personen können vorläufig festgenommen werden, wenn:
-
-a.
-
-sie die Sicherheit der Armee, ihrer Angehörigen, ihres Materials, ihrer oder
-von ihr bewachter Objekte oder von wichtigen Informationen gefährden oder
-die militärische Ordnung stören, sofern eine Wegweisung und Fernhaltung
-nicht genügt;
-
-b.
-
-sie eine Straftat gegen die Armee oder ihre Angehörigen begangen oder versucht haben und von einem militärischen Polizeiorgan oder der Truppe unmittelbar verfolgt werden;
-
-c.
-
-sie sich oder andere ernsthaft gefährden;
-
-d.
-
-sie wegen ihres Zustandes oder Verhaltens in schwerwiegender Weise
-öffentliches Ärgernis erregen oder die öffentliche Sicherheit und Ordnung
-ernsthaft stören;
-
-e.
-
-nach ihnen gefahndet wird.
-
-2 Über jede Festnahme ist unverzüglich ein Protokoll aufzunehmen. Das Protokoll
-
-enthält mindestens die Personalien der festgenommenen Personen und allfälliger
-Auskunftspersonen sowie Grund, Ort und Zeit der Massnahme. Das Protokoll ist von
-den festgenommenen Personen zu unterschreiben. Eine Verweigerung der Unterschrift ist im Protokoll zu vermerken.
-3 Festgenommene Personen sind nach Aufnahme des Protokolls unverzüglich den
-
-zuständigen Polizei- oder Untersuchungsorganen zu übergeben. Militärpersonen
-können auch ihren vorgesetzten Truppenkommandanten übergeben werden.
-4 Festgenommene Personen dürfen gefesselt werden, wenn sie Widerstand leisten
-
-oder wenn Gefahr besteht, dass sie fliehen, andere Personen angreifen oder sich selber
-verletzen.
-5
-
-510.32
-Art. 15
-
-Organisation und Verwaltung
-
-Anwendung von körperlichem Zwang
-
-Körperlicher Zwang darf nur angewendet werden, wenn er unmittelbar geboten ist
-und weniger schwerwiegende Mittel sich nicht eignen.
-Art. 16
-
-Waffengebrauch
-
-1 Waffen sind nur als letztes Mittel einzusetzen. Jeder Waffengebrauch muss den
-
-Umständen angemessen sein.
-2 Wenn andere verfügbare Mittel nicht ausreichen, ist in einer den Umständen an-
-
-gemessenen Weise von der Schusswaffe Gebrauch zu machen:
-a.
-
-wenn die militärischen Polizeiorgane mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
-
-b.
-
-wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht
-oder gefährlich angegriffen werden;
-
-c.
-
-wenn die dienstlichen Aufgaben nicht anders als durch Schusswaffengebrauch
-ausgeführt werden können, insbesondere:
-1. wenn Personen, welche ein schweres Verbrechen oder ein schweres Vergehen begangen haben oder eines solchen dringend verdächtigt sind, sich
-der Festnahme oder einer bereits vollzogenen Verhaftung durch Flucht
-zu entziehen versuchen,
-2. wenn die militärischen Polizeiorgane aufgrund erhaltener Informationen
-oder aufgrund persönlicher Feststellungen annehmen dürfen oder
-müssen, dass Personen für andere eine unmittelbar drohende Gefahr an
-Leib und Leben darstellen und sich diese der Festnahme oder einer
-bereits vollzogenen Verhaftung durch Flucht zu entziehen versuchen,
-3. zur Befreiung von Geiseln,
-4. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens
-oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für die Allgemeinheit wegen ihrer Verletzlichkeit eine
-besondere Gefahr bilden,
-5. wenn die widerrechtliche Wegnahme von Material, das eine schwere Gefahr für die Allgemeinheit bilden kann, verhindert werden muss,
-6. wenn eine militärische Anlage, die wichtig für die Auftragserfüllung der
-Armee oder wesentlicher Teile davon ist, unmittelbar bedroht oder gefährlich angegriffen wird,
-7. wenn eine schwere Verletzung des militärischen Geheimnisses verhindert werden muss.
-
-3 Die Befugnis zum Schusswaffengebrauch kann auf einzelne der in Absatz 2 ge-
-
-nannten Fälle beschränkt, oder es kann deren Anwendungsbereich eingeschränkt und
-präzisiert werden. Solche Anordnungen berücksichtigen, neben Lage und Auftrag,
-insbesondere den Ausbildungsstand der betroffenen Angehörigen der militärischen
-Polizeiorgane.
-
-6
-
-Polizeibefugnisse der Armee
-
-510.32
-
-4 Im
-
-Aktivdienst kann das Eidgenössische Departement für Verteidigung,
-Bevölkerungsschutz und Sport oder der General die Befugnis zum Waffengebrauch
-erweitern.
-Art. 17
-
-Allgemeine Grundsätze zum Waffengebrauch
-
-1 Jeder Angehörige der militärischen Polizeiorgane ist für den Einsatz seiner Waffe
-
-persönlich verantwortlich.
-2 Dem Schusswaffengebrauch hat ein deutlicher Warnruf, wenn nötig verstärkt durch
-
-ein deutliches Zeichen, vorauszugehen, sofern der Zweck und die Umstände es
-zulassen. Ein Warnschuss darf nur abgegeben werden, sofern die Umstände die
-Wirkung eines Warnrufes vereiteln.
-3 Mit einem gezielten Schuss darf nur die Angriffsunfähigkeit beziehungsweise die
-
-Fluchtunfähigkeit angestrebt werden.
-4 Bei unverhältnismässiger Gefährdung unbeteiligter Dritter ist auf den Schusswaf-
-
-fengebrauch zu verzichten.
-5 Dem durch Waffengebrauch Verletzten ist der nötige Beistand zu leisten.
-6 Der Angehörige der militärischen Polizeiorgane, der von der Waffe Gebrauch ge-
-
-macht hat, ist zu betreuen.
-7 In jedem Fall von Waffengebrauch ist dem Vorgesetzten unverzüglich Meldung zu
-
-erstatten.
-8 Zur Spurensicherung und zur Fahndung nach geflüchteten Personen ist unverzüglich
-
-die zivile oder die Militärpolizei beizuziehen. Eingesetzte Waffen sind für die
-Untersuchung sicherzustellen.
-
-3. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Vollzug
-
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-vollzieht diese Verordnung.
-Art. 19
-
-Änderung bisherigen Rechts
-
-Die Anlageschutzverordnung vom 2. Mai 19909 wird wie folgt geändert:
-Art. 7
 ...
 
-9
-
-SR 510.518.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-7
-
-510.32
-Art. 20
-
-Organisation und Verwaltung
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-8
+[^1]: SR 510.10
+[^2]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^3]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^4]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^5]: Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^6]: Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4141).
+[^7]: Fassung gemäss Anhang Ziff. 1 der Zwangsanwendungsverordnung vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (SR 364.3).
+[^8]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^9]: Aufgehoben durch Art. 10 der V vom 14. April 1999 über die Ausbildung der Truppe bei polizeilichen Einsätzen (SR 512.26).
+[^10]: SR 510.518.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
