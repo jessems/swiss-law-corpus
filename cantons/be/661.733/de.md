@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109329/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -340,10 +340,11 @@ Art. 38
 
 Art. 39 [Fassung vom 10. 11. 2004]
 3. Verzugszinsen
-1 Über das Gesuch um Erlass von Verzugszinsen, das nicht bereits zusammen mit einer Steuerforderung
+1 Für die Beurteilung eines Gesuchs um Erlass von Verzugszinsen, das nicht bereits zusammen mit einer
 
-beurteilt wurde, entscheidet die kantonale Steuerverwaltung endgültig. Der Gemeinde wird ab einem
-Gesamtbetrag pro Steuerjahr von mehr als 20 000 Franken die Möglichkeit zur Stellungnahme gegeben.
+Steuerforderung beurteilt wurde, ist die kantonale Steuerverwaltung ungeachtet der Betragshöhe
+zuständig. Der Gemeinde wird ab einem Gesamtbetrag pro Steuerjahr von mehr als 20 000 Franken die
+Möglichkeit zur Stellungnahme gegeben. [Fassung vom 29. 10. 2008]
 2 Die kantonale Steuerverwaltung kann diese Kompetenz ganz oder teilweise an die
 
 Steuererlassbehörden delegieren.
@@ -357,8 +358,8 @@ Zahlungen nach Einreichen eines Erlassgesuches oder Zahlungen von Personen, die 
 Grund des Dekrets vom 16. Februar 1971 über Zuschüsse für minderbemittelte Personen
 (Zuschussdekret, ZuD [BSG 866.1]) erhalten, gelten als unter Vorbehalt geleistet. [Fassung vom 10. 11.
 2004]
-3 Mit dem erlassenen Steuerbetrag werden auch die darauf entfallenden Zinsen erlassen.
 
+3 Mit dem erlassenen Steuerbetrag werden auch die darauf entfallenden Zinsen erlassen.
 4 Bussen und damit zusammenhängende Nachsteuern werden nur in besonders begründeten
 
 Ausnahmefällen erlassen.
@@ -519,8 +520,8 @@ sind und ein allfälliger Rechtsvorschlag zurückgezogen wird. [Fassung vom 29. 
 2 Nach eingeleiteter Fortsetzung der Betreibung wird auf ein Erlassgesuch nicht mehr eingetreten.
 
 Art. 47
-Nachlassvertrag, Liquidation und Konkurs
 
+Nachlassvertrag, Liquidation und Konkurs
 1 Befindet sich die steuerpflichtige Person im Nachlass-, Liquidations- oder Konkursverfahren, wird ihr
 
 Steuererlassgesuch abgewiesen.
@@ -564,8 +565,8 @@ Steuerverwaltung erlässt die nötigen Weisungen.
 3 Wird das Steuererlassgesuch nur von der Gemeinde abgewiesen, so kann die steuerpflichtige Person
 
 eine schriftliche Begründung bei der Gemeinde verlangen.
-Art. 51 [Fassung vom 20. 2. 2008]
-Neubeurteilung des Erlassgesuchs [Fassung vom 20. 2. 2008]
+Art. 51 [Fassung vom 29. 10. 2008]
+Neubeurteilung des Erlassgesuchs
 Eine nachträgliche Veränderung der dem Steuererlass zu Grunde liegenden Veranlagung führt zu einer
 Neubeurteilung des Erlassgesuchs.
 7. Abschreibungen infolge Uneinbringlichkeit
@@ -651,31 +652,41 @@ Bern, 18. Oktober 2000
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 12. 12. 2007]
-Für das Steuerjahr 2008 gilt für den Verzugs- und Vergütungszins der Prozentsatz gemäss nachstehender
-Tabelle: [Die Tabelle enthält pro memoria noch immer gültige Zinssätze der früheren Steuerjahre 1997 bis 2007]
-Steuerjahr
-
-Verzugs- und
-Vergütungszinssatz
+Anhang I [Fassung vom 17. 12. 2008]
+Für das Steuerjahr 2009 gilt für den Verzugs- und Vergütungszins der Prozentsatz gemäss nachstehender
+Tabelle: [Die Tabelle enthält pro memoria noch immer die gültigen Zinssätze der früheren Steuerjahre 1997 bis
+2008]
 
 Steuerjahr
 
 Verzugs- und
 Vergütungszinssatz
 
-2008
+Steuerjahr
 
-4,0
+2009
 
-2002 [RRB vom
+3,5
+
+2002 []
+
+Verzugs- und
+Vergütungszinssatz
+
+2008 [Änderung des
+
+4
+
+Anhangs der
+Bezugsverordnung vom
+12.12.2007]
+
+2007 [Änderung des
 
 3,75
 
 19.12.2001 für das
 Steuerjahr 2002]
-
-2007 [Änderung des
 
 3,5
 
@@ -684,6 +695,8 @@ Bezugsverordnung vom
 29.11.2006]
 
 2006
+
+2002 [RRB vom
 
 2001 [RRB vom
 
@@ -701,25 +714,28 @@ Steuerjahr 2001]
 14.12.1999 für das
 Steuerjahr 2000]
 
-2005
-
-3,25
-
-1999 [RRB vom
-
-4
-
-20.12.1998 für das
-Steuerjahr 1999]
-
-2004 [Änderung
+2005 [Änderung
 
 3,25
 
 Bezugsverordnung vom
 29. Oktober 2003]
 
+2004 [Änderung
+
+4
+
+20.12.1998 für das
+Steuerjahr 1999]
+
+3,25
+
+Bezugsverordnung vom
+29.10.2003]
+
 2003 [Verordnung vom
+
+1999 [RRB vom
 
 1998 [RRB vom
 
@@ -751,6 +767,10 @@ BAG 07–114, in Kraft am 1. 1. 2008
 BAG 08–5, in Kraft am 1. 1. 2008
 20.2.2008 V
 BAG 08–30, in Kraft am 1. 1. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
+17.12.2008 V
+BAG 09–4, in Kraft am 1. 1. 2009
 
 1997 [RRB vom
 13.11.1996 für das
