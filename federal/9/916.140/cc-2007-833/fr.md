@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 14 novembre 2007 (Etat le 1er janvier 2008)
+du 14 novembre 2007 (Etat le 1er janvier 2009)
 Le Conseil fédéral suisse,
 vu les art. 60, al. 4, 63, al 2, 4 et 5, 64, al. 1, 2 et 4, 170, al. 3, et 177 de la loi du
 29 avril 1998 sur l’agriculture1,
@@ -1048,52 +1048,37 @@ Art. 36
 
 Organe de contrôle
 
-1 L’exécution du contrôle est confiée à la direction (organe de contrôle fédéral) de la
+1 L’exécution du contrôle est confiée à la fondation «Contrôle suisse du commerce
 
-Commission fédérale du contrôle du commerce des vins (commission).
+des vins» (organe de contrôle fédéral).6
+1bis L’organe de contrôle fédéral agit conformément au contrat de prestations avec
+
+l’office. Le contrat régit notamment les obligations de l’organe de contrôle fédéral,
+la surveillance et la protection des données.7
 2 Pour les producteurs qui ne transforment et ne vendent que leurs propres produits,
 
 qui n’achètent pas plus de 20 hl par an en provenance de la même région de production, un contrôle équivalent relevant de la responsabilité du canton peut être reconnu
-par l’office. Les organes de contrôle désignés par les cantons sont soumis aux obligations selon l’art. 35. L’office statue sur la reconnaissance de l’équivalence des
+par l’office. Les organes de contrôle désignés par les cantons sont soumis aux obli6
+7
+
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+
+13
+
+916.140
+
+Agriculture
+
+gations selon l’art. 35. L’office statue sur la reconnaissance de l’équivalence des
 contrôles sur demande des cantons. Il peut révoquer la reconnaissance en cas de
 non-respect des obligations.
 3 Toute entreprise répondant aux exigences de l’al. 2 peut demander à être soumise
 
 au contrôle de l’organe de contrôle fédéral.
-
-13
-
-916.140
-Art. 37
-
-Agriculture
-
-Composition et attributions de la commission
-
-1 La commission se compose de dix membres et de neuf suppléants au maximum. Ils
-
-sont nommés par le Département fédéral de l’économie (département) pour une
-période d’une année. Le département désigne le président.
-2 Les membres ainsi que leurs suppléants appartiennent aux milieux intéressés de
-
-l’économie vinicole. Le président ne doit pas nécessairement appartenir à ces milieux.
-3 Un représentant de l’office, un représentant de l’Office fédéral de la santé publique
-
-et un représentant des autorités cantonales chargées du contrôle des denrées alimentaires participent d’office aux séances de la commission à titre consultatif. La commission peut faire appel à d’autres experts.
-4 La commission a notamment les attributions suivantes:
-
-a.
-
-nommer le directeur ainsi que les inspecteurs de la direction;
-
-b.
-
-conseiller la direction en ce qui concerne l’exécution de la présente ordonnance;
-
-c.
-
-surveiller la direction dans l’exécution de la présente ordonnance.
-
+Art. 378
 Art. 38
 
 Frais de contrôle et émoluments
@@ -1122,22 +1107,11 @@ selon l’art. 34, al. 2. En cas de soupçon d’infraction, leur activité peut
 en tout temps.
 2 Les entreprises soumises au contrôle selon les dispositions de l’ordonnance du
 
-22 septembre 1997 sur l’agriculture biologique6 peuvent demander à l’organe de
+22 septembre 1997 sur l’agriculture biologique9 peuvent demander à l’organe de
 contrôle respectif que le contrôle du commerce des vins soit effectué par l’organisme de certification, sous réserve que les conditions énoncées à l’art. 35 soient
 respectées. L’organe de certification transmet le résultat de son contrôle à l’organe
 de contrôle respectif.
-
-6
-
-14
-
-RS 910.18
-
-Ordonnance sur le vin
-
 Art. 40
-
-916.140
 
 Coopération avec les autorités
 
@@ -1152,15 +1126,27 @@ cole ou à celle sur les denrées alimentaires observée dans le cadre de leur a
 
 les données relatives au dédouanement, nécessaires à l’exécution de la présente
 ordonnance.
+8
+9
+
+14
+
+Abrogé par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
+RS 910.18
+
+Ordonnance sur le vin
+
+916.140
+
 4 Sur
 
 demande, les services fédéraux et cantonaux transmettent aux organes de
 contrôle tout renseignement utile à leur activité.
-Art. 41
+Art. 4110
 
 Surveillance
 
-La commission est soumise à la surveillance du département.
+L’organe de contrôle fédéral est soumis à la surveillance du département.
 
 Section 6
 
@@ -1204,13 +1190,6 @@ tarifaire
 1 Les parts du contingent tarifaire de vin blanc et de vin rouge ainsi que du jus de
 
 raisin sont, exception faite de l’al. 2, attribuées uniquement aux personnes:
-
-15
-
-916.140
-
-Agriculture
-
 a.
 
 qui importent à titre commercial, et
@@ -1223,10 +1202,20 @@ qui remplissent les obligations décrites à l’art. 34.
 
 a.
 
+10
+
 qui importent les vins dans des récipients d’une contenance supérieure à 2
 litres, et
 
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
+
+15
+
+916.140
 b.
+
+Agriculture
 
 qui les destinent uniquement à leurs clients particuliers (hôteliers et restaurateurs inclus), qui achètent les vins pour leur propre usage ou le débit dans
 leur restaurant ou hôtel, toute autre forme de commerce étant exclue.
@@ -1243,7 +1232,7 @@ des déclarations d’importation.
 3 Les parts du «contingent particulier» sont attribuées chaque année pour un volume
 
 de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la
-gestion du contingent de vins français destinés à la clientèle particulière suisse7. Les
+gestion du contingent de vins français destinés à la clientèle particulière suisse11. Les
 importations ne sont pas imputées au contingent tarifaire.
 Art. 46
 
@@ -1279,18 +1268,7 @@ d’autres administrations n’en soient pas chargées et sous réserve de l’a
 2 Les organes cantonaux de contrôle des denrées alimentaires exécutent les art. 19 et
 
 21 à 24 en application de la législation sur les denrées alimentaires.
-
-7
-
-16
-
-RS 0.946.293.492.1
-
-Ordonnance sur le vin
-
 Art. 48
-
-916.140
 
 Dispositions transitoires
 
@@ -1301,6 +1279,16 @@ droit.
 
 2008 peuvent être élaborés conformément aux exigences fixées par les cantons selon
 l’ancien droit fédéral.
+11
+
+16
+
+RS 0.946.293.492.1
+
+Ordonnance sur le vin
+
+916.140
+
 3 Les cantons doivent adapter leurs dispositions relatives aux vins d’appellation
 
 d’origine contrôlée le 1er juin 2009 au plus tard.
@@ -1308,15 +1296,15 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins8 et l’ordonnance du 7 décembre 1998 sur le vin9 sont abrogées.
+L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins12 et l’ordonnance du 7 décembre 1998 sur le vin13 sont abrogées.
 Art. 50
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-8
-9
+12
+13
 
 [RO 1997 1182, 1999 303 ch. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
 ch. II 102]
@@ -1756,17 +1744,26 @@ Température de référence: 20 °C
 Ordonnance sur le vin
 
 916.140
-Annexe 3
+Annexe 314
 (art. 23, al. 1, let. b)
 
 Dénominations traditionnelles
 Les dénominations traditionnelles sont:
 Dôle (VS)
 Dorin (VD)
+Ermitage du Valais ou Hermitage du Valais (VS)
 Fendant (VS)
 Goron (VS)
+Johannisberg du Valais (VS)
+Malvoisie du Valais (VS)
 Nostrano (TI)
 Salvagnin (VD)
+Païen ou Heida (VS)
+
+14
+
+Nouvelle teneur selon le ch. II de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5843).
 
 21
 

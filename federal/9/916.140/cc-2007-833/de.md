@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.140
 
 (Weinverordnung)
-vom 14. November 2007 (Stand am 1. Januar 2008)
+vom 14. November 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 4, 63 Absätze 2, 4 und 5, 64 Absätze 1, 2 und 4,
@@ -63,10 +63,6 @@ d.
 
 die Bodenbeschaffenheit;
 
-e.
-
-die Bodenwasserverhältnisse;
-
 AS 2007 6267
 1
 SR 910.1
@@ -78,9 +74,14 @@ SR 0.916.026.81
 1
 
 916.140
-f.
 
 Landwirtschaft
+
+e.
+
+die Bodenwasserverhältnisse;
+
+f.
 
 die naturschützerische Bedeutung der Fläche.
 
@@ -130,6 +131,9 @@ Rebbaukataster
 1 Der Rebbaukataster verzeichnet Grundstücke mit Rebflächen und mit in Erneue-
 
 rung befindlichen Flächen. Er erfasst für jede dieser Flächen:
+
+2
+
 a.
 
 den Namen der Bewirtschafterin bzw. des Bewirtschafters oder der Eigentümerin bzw. des Eigentümers;
@@ -158,17 +162,14 @@ g.
 
 gegebenenfalls den Ausschluss der Rebfläche von der Weinerzeugung.
 
-2 Die Kantone können weitere Daten erheben.
-
-2
-
 916.140
 
 Weinverordnung
 
-3 Sie können auf das Erfassen von Rebflächen, die gemäss Artikel 2 Absatz 4
+2 Die Kantone können weitere Daten erheben.
+3 Sie können auf das Erfassen von Rebflächen, die gemäss Artikel 2 Absatz 4 ge-
 
-gepflanzt wurden, verzichten.
+pflanzt wurden, verzichten.
 4 Der Rebbaukataster ist jährlich nachzuführen.
 
 Art. 5
@@ -489,10 +490,9 @@ Neuenburg, Jura und mit der Bielerseeregion des Kantons Bern;
 
 b.
 
-die Region Deutschschweiz mit den Kantonen Basel-Landschaft und
-Basel-Stadt, Solothurn, Aargau, Schaffhausen, Thurgau, St. Gallen, Glarus,
-Zürich, Schwyz, Zug, Luzern, Obwalden, Nidwalden, Appenzell Ausserrhoden und Appenzell Innerrhoden, Uri, Graubünden und Bern mit Ausnahme
-der Bielerseeregion;
+die Region Deutschschweiz mit den Kantonen Basel-Landschaft und Basel-Stadt, Solothurn, Aargau, Schaffhausen, Thurgau, St. Gallen, Glarus, Zürich, Schwyz, Zug, Luzern, Obwalden, Nidwalden, Appenzell Ausserrhoden
+und Appenzell Innerrhoden, Uri, Graubünden und Bern mit Ausnahme der
+Bielerseeregion;
 
 c.
 
@@ -624,8 +624,7 @@ dessen Ausdehnung grösser ist als die eines Kantons, bezeichnet sind. Sie müss
 folgenden Anforderungen genügen:
 a.
 
-Die Trauben werden im geografischen Gebiet geerntet, das den Wein
-bezeichnet.
+Die Trauben werden im geografischen Gebiet geerntet, das den Wein bezeichnet.
 
 b.
 
@@ -634,8 +633,7 @@ Der erforderliche natürliche Mindestzuckergehalt beträgt nicht weniger als
 
 c.
 
-Der Flächenertrag ist für weisse Gewächse auf 1,8 kg/m2 und für rote
-Gewächse auf 1,6 kg/m2 begrenzt.
+Der Flächenertrag ist für weisse Gewächse auf 1,8 kg/m2 und für rote Gewächse auf 1,6 kg/m2 begrenzt.
 
 2 Die Rebflächen, welche die Rebbewirtschafterin bzw. der Rebbewirtschafter zur
 
@@ -731,8 +729,7 @@ Gegenstand
 
 1 Die Weinlesekontrolle erfasst die gesamte für die Weinbereitung bestimmte Trau-
 
-benernte mit Ausnahme von Produkten, die von Pflanzungen nach Artikel 2
-Absatz 4 stammen. Sie hat zum Ziel, die Einhaltung der Produktionsbestimmungen
+benernte mit Ausnahme von Produkten, die von Pflanzungen nach Artikel 2 Absatz 4 stammen. Sie hat zum Ziel, die Einhaltung der Produktionsbestimmungen
 nach den Artikeln 21–24 sicherzustellen.
 2 Die Weinlesekontrolle erfolgt nach dem Grundsatz der Eigenkontrolle und der
 
@@ -880,11 +877,9 @@ Art. 33
 
 Gegenstand
 
-1 Die
+1 Die Weinhandelskontrolle erfasst die Geschäftstätigkeit aller Personen und Betrie-
 
-Weinhandelskontrolle erfasst die Geschäftstätigkeit aller Personen und
-Betriebe (Betriebe), die im Weinhandel tätig sind.
-
+be (Betriebe), die im Weinhandel tätig sind.
 2 Als Handel mit Wein gilt der gewerbsmässige Ankauf und Verkauf von Trauben-
 
 saft, Traubenmost, weinhaltigen Erzeugnissen und Weinerzeugnissen sowie deren
@@ -999,8 +994,7 @@ das Vorhandensein von ausländischen Weinen;
 
 g.
 
-das Vorhandensein von schweizerischen oder ausländischen Weinen, die
-zugekauft oder Eigentum anderer Personen sind;
+das Vorhandensein von schweizerischen oder ausländischen Weinen, die zugekauft oder Eigentum anderer Personen sind;
 
 h.
 
@@ -1041,12 +1035,11 @@ Landwirtschaft
 
 Kontrollstelle
 
-1 Mit
+1 Mit der Durchführung der Kontrolle wird die Stiftung «Schweizer Weinhandels-
 
-der Durchführung der Kontrolle wird die Geschäftsstelle (eidgenössische
-Kontrollstelle) der Eidgenössischen Weinhandelskontrollkommission (Kommission)
-beauftragt.
-
+kontrolle» (eidgenössische Kontrollstelle) beauftragt.6
+1bis Die eidgenössische Kontrollstelle handelt gemäss Leistungsvereinbarung mit
+dem Bundesamt. Die Vereinbarung regelt insbesondere die Pflichten der eidgenössischen Kontrollstelle, die Überwachung und den Datenschutz.7
 2 Bei Produzenten, die ausschliesslich ihre eigenen Produkte verarbeiten und verkau-
 
 fen und jährlich höchstens 20 hl aus demselben Produktionsgebiet zukaufen, kann
@@ -1058,39 +1051,7 @@ Verletzung der Pflichten kann es die Anerkennung widerrufen.
 3 Jeder Betrieb, der die Auflagen nach Absatz 2 erfüllt, kann verlangen, der Kontrol-
 
 le durch die eidgenössische Kontrollstelle unterstellt zu werden.
-Art. 37
-
-Zusammensetzung und Aufgaben der Kommission
-
-1 Die
-
-Kommission besteht aus höchstens zehn Mitgliedern und höchstens neun
-Ersatzleuten. Sie werden vom Eidgenössischen Volkswirtschaftsdepartement
-(Departement) jeweils für eine Amtsdauer von einem Jahr gewählt. Das Departement bezeichnet die Präsidentin bzw. den Präsidenten.
-
-2 Die Mitglieder sowie deren Ersatzleute gehören den interessierten Kreisen der
-
-Weinwirtschaft an. Die Präsidentin bzw. der Präsident muss diesen Kreisen nicht
-angehören.
-3 Von Amtes wegen nehmen je eine Vertreterin oder ein Vertreter des Bundesamtes,
-
-des Bundesamtes für Gesundheit und der kantonalen Lebensmittelkontrollbehörden
-beratend an den Kommissionssitzungen teil. Die Kommission kann weitere Fachleute beiziehen.
-4 Die Kommission hat insbesondere die Aufgabe:
-
-a.
-
-die Geschäftsführerin bzw. den Geschäftsführer sowie die Inspektorinnen
-bzw. Inspektoren der Geschäftsstelle zu ernennen;
-
-b.
-
-die Geschäftsstelle beim Vollzug dieser Verordnung zu beraten;
-
-c.
-
-die Geschäftsstelle beim Vollzug dieser Verordnung zu beaufsichtigen.
-
+Art. 378
 Art. 38
 
 Kontrollkosten und Gebühren
@@ -1104,13 +1065,6 @@ Genehmigung durch das Departement.
 3 Wird die Kontrolle von einer kantonalen Kontrollstelle vorgenommen, regelt der
 
 Kanton die Finanzierung.
-
-14
-
-916.140
-
-Weinverordnung
-
 Art. 39
 
 Ausnahmen
@@ -1124,8 +1078,27 @@ Kellerbuch nach Artikel 34 Absatz 2 führen. Besteht Verdacht auf einen Verstoss
 kann ihre Tätigkeit jederzeit kontrolliert werden.
 2 Betriebe, die der Kontrolle nach den Bestimmungen der Bio-Verordnung vom
 
-22. September 19976 unterstellt sind, können von der entsprechenden Kontrollstelle
+22. September 19979 unterstellt sind, können von der entsprechenden Kontrollstelle
 verlangen, dass die Weinhandelskontrolle von der Zertifizierungsstelle durchgeführt
+6
+7
+8
+9
+
+14
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5843).
+Eingefügt durch Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5843).
+Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 5843).
+SR 910.18
+
+916.140
+
+Weinverordnung
+
 wird, sofern die Bedingungen nach Artikel 35 erfüllt sind. Die Zertifizierungsstelle
 übermittelt das Ergebnis ihrer Kontrolle der entsprechenden Kontrollstelle.
 Art. 40
@@ -1148,11 +1121,11 @@ Verordnung erforderlich sind.
 4 Auf Verlangen erteilen die Amtsstellen des Bundes und der Kantone den Kontroll-
 
 stellen die für ihre Tätigkeit sachdienlichen Informationen.
-Art. 41
+Art. 4110
 
 Aufsicht
 
-Die Kommission untersteht der Aufsicht des Departements.
+Die eidgenössische Kontrollstelle untersteht der Aufsicht des Departements.
 
 6. Abschnitt: Qualitätsbestätigungen für die Ausfuhr
 Art. 42
@@ -1163,22 +1136,15 @@ nen, die zur Ausfuhr bestimmt sind, ist das Bundesamt zuständig.
 
 der Weinqualität.
 
-6
-
-SR 910.18
-
-15
-
-916.140
-
-Landwirtschaft
-
 7. Abschnitt: Einfuhr
 Art. 43
 
 Ausnahmen von der Einfuhrbewilligungspflicht
 
 Keiner Generaleinfuhrbewilligung (GEB) bedürfen:
+
+10
+
 a.
 
 Einfuhren von Naturweinen der Zolltarifnummern 2204.2921, 2922, 2931
@@ -1192,8 +1158,15 @@ c.
 
 Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150, ausgenommen Portwein im Rahmen des präferenziellen
 Kontingents Nr. 115.
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5843).
 
+15
+
+916.140
 Art. 44
+
+Landwirtschaft
 
 Besondere Voraussetzungen für die Zuteilung
 von Zollkontingentsanteilen
@@ -1235,19 +1208,9 @@ Rotwein (ohne das «contingent particulier» nach Absatz 3) werden in der Reihen
 3 Zollkontingentsanteile für das «contingent particulier» im Umfang von jährlich
 
 10 000 hl werden gemäss dem französisch-schweizerischen Protokoll vom 11. Juni
-19657 betreffend die Verwaltung des für die Belieferung der schweizerischen Privatkundschaft mit französischen Weinen bestimmten Kontingents zugeteilt. Die
+196511 betreffend die Verwaltung des für die Belieferung der schweizerischen
+Privatkundschaft mit französischen Weinen bestimmten Kontingents zugeteilt. Die
 Einfuhren werden dem Zollkontingent nicht angerechnet.
-
-7
-
-16
-
-SR 0.946.293.492.1
-
-916.140
-
-Weinverordnung
-
 Art. 46
 
 Einfuhren aus eigenem Rebberg
@@ -1263,11 +1226,19 @@ die Einfuhren in Behältnissen mit einem Fassungsvermögen von mehr als
 
 b.
 
-dem Bundesamt mit dem Gesuch um Einfuhren zum KZA ein amtlich
-beglaubigter Eigentumsnachweis der zuständigen ausländischen Behörde
-eingereicht wird.
+dem Bundesamt mit dem Gesuch um Einfuhren zum KZA ein amtlich beglaubigter Eigentumsnachweis der zuständigen ausländischen Behörde eingereicht wird.
 
 2 Die Einfuhren werden dem Zollkontingent nicht angerechnet.
+
+11
+
+16
+
+SR 0.946.293.492.1
+
+916.140
+
+Weinverordnung
 
 8. Abschnitt: Schlussbestimmungen
 Art. 47
@@ -1293,24 +1264,23 @@ Weine mit kontrollierter Ursprungsbezeichnung aus im Jahr 2008
 geernteten Trauben dürfen nach den Anforderungen erzeugt werden, welche die
 Kantone nach bisherigem Bundesrecht festgelegt haben.
 
-3 Die
+3 Die Kantone müssen ihre Bestimmungen über die Weine mit kontrollierter Ur-
 
-Kantone müssen ihre Bestimmungen über die Weine mit kontrollierter
-Ursprungsbezeichnung bis spätestens zum 1. Juni 2009 anpassen.
+sprungsbezeichnung bis spätestens zum 1. Juni 2009 anpassen.
 Art. 49
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Mai 19978 über die Kontrolle des Handels mit Wein und
-die Weinverordnung vom 7. Dezember 19989 werden aufgehoben.
+Die Verordnung vom 28. Mai 199712 über die Kontrolle des Handels mit Wein und
+die Weinverordnung vom 7. Dezember 199813 werden aufgehoben.
 Art. 50
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-8
-9
+12
+13
 
 [AS 1997 1182, 1999 303 Ziff. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
 Ziff. II 102]
@@ -1437,8 +1407,7 @@ Vendange tardive/
 Vendemmia tardiva
 
 Wein mit kontrollierter Ursprungsbezeichnung aus
-Trauben, die frühestens 7 Tage nach dem für die
-Bezeichnung und die Rebsorte üblichen Erntedatum
+Trauben, die frühestens 7 Tage nach dem für die Bezeichnung und die Rebsorte üblichen Erntedatum
 gelesen und nach Qualitätskriterien der kantonalen
 Gesetzgebungen erzeugt wird. Der natürliche Zuckergehalt
 muss über dem Jahresdurchschnitt liegen.
@@ -1745,20 +1714,30 @@ Referenztemperatur: 20 °C
 
 20
 
+916.140
+
 Weinverordnung
 
-916.140
-Anhang 3
+Anhang 314
 (Art. 23 Abs. 1 Bst. b)
 
 Traditionelle Bezeichnungen
 Traditionelle Bezeichnungen sind:
 Dôle (VS)
 Dorin (VD)
+Ermitage du Valais oder Hermitage du Valais (VS)
 Fendant (VS)
 Goron (VS)
+Johannisberg du Valais (VS)
+Malvoisie du Valais (VS)
 Nostrano (TI)
 Salvagnin (VD)
+Païen oder Heida (VS)
+
+14
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5843).
 
 21
 
