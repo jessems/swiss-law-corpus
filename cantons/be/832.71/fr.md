@@ -1,532 +1,448 @@
 ---
 jurisdiction: "BE"
 number: "832.71"
-title: "Gesetz über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer"
+title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104108/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20006"
 format: "pdf"
 ---
 
 832.71
-5 mars 1961
+11 juin 2008
 
-Loi
-sur les allocations pour enfants aux personnes salariées (Loi sur les
-allocations pour enfants; LAE) [Teneur du 23. 6. 1993]
+Loi cantonale
+sur les allocations familiales (LCAFam)
 Le Grand Conseil du canton de Berne,
+vu l’article 26 de la loi fédérale du 24 mars 2006 sur les allocations familiales (loi sur les allocations
+familiales, LAFam) [RS 836.2],
 sur proposition du Conseil-exécutif,
-décrète:
-1. Champ d'application
-Article premier
-Ayants droit
-1 Tout salarié qui doit subvenir à l'entretien d'un ou de plusieurs enfants et qui travaille au service d'un
+arrête:
+1. Dispositions générales
+Art. 1
+Prestations obligatoires
+1 Les allocations familiales obligatoires comprennent les allocations pour enfants et les allocations de
 
-employeur soumis à la présente loi a droit aux allocations pour enfants, sous réserve des exceptions
-prévues ci-après.
-2 Est réputé salarié celui qui est tenu pour tel par la législation en matière d'assurance vieillesse et
+formation professionnelle.
+2 Leur montant correspond à 115 pour cent des allocations au sens de l’article 5 LAFam; il est arrondi aux
 
-survivants.
-3 Le droit aux allocations pour enfants prend naissance et fin avec le droit au salaire. En cas d'accident,
-
-de maladie, de grossesse, de service militaire ou de décès, les allocations continuent à être versées
-pendant trois mois après que ce droit a pris fin, au plus tard cependant jusqu'à l'expiration du contrat de
-travail. [Teneur du 10. 11. 1976]
-4 Les salariés travaillant à temps partiel ou se trouvant au chômage partiel ont droit à la totalité des
-
-allocations pour enfants si leur horaire de travail n'est pas inférieur au minimum fixé par le Conseilexécutif; sinon, le droit aux allocations pour enfants est proportionnel au degré d'occupation par rapport à
-ce minimum. [Teneur du 23. 6. 1993]
-5 Les salariés étrangers n'ont droit aux allocations pour enfants que s'ils sont domiciliés en Suisse avec
-
-ceux-ci. Le Conseil-exécutif a la faculté de renoncer à cette condition en faveur des ressortissants d'Etat
-déterminés et d'édicter des dispositions spéciales concernant le droit aux allocations pour enfants. [Teneur
-du 10. 2. 1963]
-
+cinq francs supérieurs.
 Art. 2
-Exceptions
-1 N'ont pas droit aux allocations les salariés qui touchent les allocations familiales agricoles en vertu des
-
-législations fédérale et cantonale. [Teneur du 23. 6. 1993]
-2 Le travail accompli pendant les loisirs ne donne pas droit non plus aux allocations pour enfants, même
-
-s'il est rétribué.
-Art. 3
-Employeurs assujettis
-Sont soumis à la présente loi tous les employeurs qui ont leur domicile, le siège de leur entreprise, une
-succursale, un établissement ou un chantier dans le canton de Berne et qui occupent des salariés en
-Suisse, à la condition que ces derniers ne soient pas au bénéfice de mêmes allocations versées par un
-autre canton et sous réserve des exceptions statuées aux articles ci-après.
-Art. 4
-Rapport de travail ne tombant pas sous la présente loi
-Ne sont pas assujettis à la présente loi
+Prestations facultatives
+Les caisses de compensation pour allocations familiales peuvent en outre
 a
 
-les représentations officielles des Etats étrangers, les institutions et organismes internationaux
-jouissant de privilèges diplomatiques et d'une exonération ou d'avantages particuliers en matière
-fiscale, ainsi que leur personnel;
+prévoir des allocations pour enfants et des allocations de formation professionnelle plus élevées;
 
 b
 
-les services de l’administration fédérale, les exploitations et établissements fédéraux, la Caisse
-nationale suisse d’assurance en cas d’accidents, la Banque nationale suisse, les autorités et
-administrations cantonales et communales avec leurs établissements et entreprises, ainsi que
-leur personnel; [Teneur du 17. 11. 2005]
+verser des allocations de naissance et des allocations d’adoption;
 
 c
 
-les exploitations agricoles avec leur personnel en tant qu'assujetties à la législation fédérale et
-cantonale sur les allocations familiales dans l'agriculture;
+offrir des prestations visant à soutenir les militaires et la protection de la famille.
 
-d
+2. Allocations familiales pour les personnes exerçant une activité lucrative
+2.1 Régimes d’allocations familiales
+Art. 3
+Ayants droit
+1 Les salariés exerçant une activité lucrative non agricole et les personnes exerçant une activité lucrative
 
-... [Abrogée le 23. 6. 1993]
+agricole ont droit à des allocations familiales conformément aux articles 11 à 18 LAFam.
+2 Les personnes indépendantes qui ont leur siège commercial, une succursale ou un établissement stable
 
+dans le canton et qui sont tenues de payer des cotisations au sens de la législation fédérale sur
+l’assurance-vieillesse et survivants (AVS) ont droit à des allocations familiales en vertu du régime
+d’allocations pour les personnes exerçant une activité lucrative.
+3 Les dispositions de la législation fédérale sur les allocations familiales s’appliquent aux allocations
+
+familiales pour les personnes indépendantes.
+Art. 4
+Compensation et restitution
+1 Les caisses de compensation pour allocations familiales peuvent compenser, pour les ayants droit de
+
+condition indépendante ainsi que pour les salariés au sens de l’article 11, alinéa 1, lettre b LAFam, les
+cotisations avec les allocations familiales.
+2 Les employeurs au sens de l’article 11, alinéa 1, lettre a LAFam qui ont compensé les cotisations avec
+
+les allocations familiales doivent les restituer à la caisse de compensation pour allocations familiales
+lorsqu’il n’existe pas de droit à celles-ci.
 Art. 5
-Entreprises avec réglementation des salaires
-Sur requête, le service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques [Teneur du 29. 10. 1997] dispense de l'obligation de s'affilier à une caisse de compensation
-les entreprises semi-publiques et d'autres entreprises importantes qui possèdent une réglementation
-complète des salaires et versent à leurs employés ou ouvriers des allocations pour enfants au moins
-égales à celles prévues par la présente loi.
+
+Présentation des allocations familiales
+Les allocations familiales doivent être présentées séparément du salaire.
+2.2 Organisation
+2.2.1 Caisses de compensation pour allocations familiales
 Art. 6
-Prise en considération des contrats collectifs de travail
-1 Sont également libérés par le service compétent de la Direction de la justice, des affaires communales
+Tâches d’exécution
+Outre les tâches prévues par l’article 15, alinéa 1 LAFam, il incombe aux caisses de compensation pour
+allocations familiales
+a
 
-et des affaires ecclésiastiques [Teneur du 29. 10. 1997] de cette obligation d'affiliation les employeurs
-parties à un contrat collectif de travail passé entre des associations professionnelles ou à une convention
-collective de même genre ou qui ont conclu avec une organisation de salariés de plusieurs entreprises un
-contrat collectif de travail (convention collective dite d'entreprise) stipulant des allocations pour enfants
-sous les mêmes conditions et aux mêmes taux que ceux mentionnés dans la loi.
-2 Cette dispense est accordée sur requête commune des parties au contrat si celles-ci rendent plausible:
+d’affilier les employeurs au sens de l’article 11, alinéa 1, lettre a LA-Fam et les personnes
+indépendantes soumises au régime d’allocations ainsi que d’annoncer sans délai au registre
+central le début et la fin de leur affiliation (art. 12, al. 1, lit. a) et
 
-–
+b
 
-que le contrôle et la procédure d'obtention de leurs allocations pour enfants sont suffisamment
-réglés pour que toute garantie soit donnée quant à leur application;
+d’assurer le contrôle des employeurs.
 
-–
+Art. 7
+Organisation, responsabilité en cas de dommages
+1 Les caisses de compensation pour allocations familiales doivent inscrire dans un règlement leur
 
-que les salariés ayant des enfants n'en subissent aucun effet défavorable sur le plan social.
+organisation et leurs tâches, leurs prestations ainsi que le financement de celles-ci. Ce règlement ainsi
+que toute modification ultérieure doivent être soumis au service compétent de la Direction de la justice,
+des affaires communales et des affaires ecclésiastiques pour approbation (art. 19, al. 2).
+2 Les caisses de compensation pour allocations familiales actives dans plusieurs cantons doivent tenir
 
+une comptabilité propre pour le régime d’allocations familiales dans le canton de Berne. Le Conseilexécutif règle les modalités de détail par voie d’ordonnance.
+3 La caisse de compensation pour allocations familiales, mais aussi, à titre subsidiaire, son organisme
+
+responsable assument la responsabilité des dommages qui ont été causés de manière illicite par un
+organe de la caisse.
+Art. 8
+Reconnaissance
+1 Pour être reconnue comme organe d’exécution au sens de l’article 14, lettre a LAFam, une caisse de
+
+compensation pour allocations familiales doit
+a
+
+disposer des ressources nécessaires à l’exécution de ses tâches et
+
+b
+
+présenter les garanties d’une gestion en bonne et due forme.
+
+2 Le Conseil-exécutif fixe par voie d’ordonnance les prescriptions détaillées sur les conditions de
+
+reconnaissance et sur la procédure.
+Art. 9
+Fusion de caisses de compensation pour allocations familiales
+La fusion de caisses de compensation pour allocations familiales est régie par analogie par la législation
+fédérale relative à l’AVS.
+Art. 10
+Retrait de la reconnaissance, exclusion de l’exécution et dissolution
+1 Une caisse de compensation pour allocations familiales au sens de l’article 14, lettre a LAFam se voit
+
+retirer la reconnaissance et une caisse de compensation pour allocations familiales au sens de l’article 14,
+lettre c LAFam est exclue de l’exécution du régime d’allocations si les conditions au sens de l’article 8,
+alinéa 1, lettres a ou b ne sont plus remplies.
+2 Une caisse de compensation pour allocations familiales au sens de l’article 14, lettre a LAFam peut se
+
+voir retirer la reconnaissance et une caisse de compensation pour allocations familiales au sens de l’article
+14, lettre c LAFam peut être exclue de l’exécution du régime d’allocations si la caisse n’a pas remédié,
+après avertissement, aux déficiences constatées.
 3 Le service compétent de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques [Teneur du 29. 10. 1997] peut exiger des requérants qu'ils donnent l'état des employeurs
-intéressés et les astreindre à notifier à la Caisse d'allocations familiales tout changement intervenu dans
-cet état.
-4 La dispense d'affiliation s'étend aux salariés qui touchent les allocations pour enfants prévues par le
+ecclésiastiques fixe la date de la dissolution des caisses de compensation pour allocations familiales au
+sens de l’article 14, lettre a LAFam, actives uniquement dans le canton de Berne, auxquelles la
+reconnaissance a été retirée.
+4 La décision prise par l’organe compétent d’une caisse de compensation pour allocations familiales de
 
-contrat collectif de travail ou par la convention collective. Les requérants doivent présenter en commun les
-pièces justificatives y relatives.
-5 Ceux dont les rapports contractuels ne sont pas soumis à un contrat collectif ou à une convention
+dissoudre celle-ci doit être communiquée sans délai au service compétent de la Direction de la justice, des
+affaires communales et des affaires ecclésiastiques. Ce dernier fixe la date de la dissolution.
+5 Le Conseil-exécutif fixe par voie d’ordonnance les prescriptions détaillées sur les conditions du retrait de
 
-collective ne peuvent être dispensés de l'obligation d'affiliation que s'ils établissent que la clause
-contractuelle relative aux allocations pour enfants leur est applicable.
-Art. 7 [Teneur du 23. 6. 1993]
-Suppression de la dispense [Teneur du 23. 6. 1993]
-La dispense est supprimée,
-a
-
-à la date du changement de situation, si les conditions y donnant droit disparaissent;
-
-b
-
-même si ces conditions persistent, lorsque l'intéressé l'exige.
-
-2. Les allocations pour enfants
-Art. 8
-Enfants donnant droit aux allocations
-1 Le droit aux allocations existe pour tout enfant âgé de moins de 16 ans. Le droit est prolongé jusqu'à 25
-
-ans si l'enfant poursuit des études ou une formation professionnelle. Le droit existe jusqu'à 20 ans si
-l'enfant a une capacité de travail réduite de moitié au moins en raison de maladie ou d'infirmité. [Teneur du
-23. 6. 1993]
-2 Sont réputés enfants donnant droit aux allocations:
-
-a
-
-les enfants de parents mariés ou non mariés; [Teneur du 23. 6. 1993]
-
-b
-
-les enfants du conjoint et les enfants adoptés;
-
-c
-
-les enfants recueillis par le salarié s'il assure gratuitement et en permanence leur entretien;
-
-d
-
-les frères et sœurs du salarié, si celui-ci assure essentiellement leur entretien.
-
-3 Le droit à l'allocation prend naissance le premier jour du mois au cours duquel l'enfant est né et s'éteint
-
-à la fin du mois où les conditions dont il dépend ne sont plus remplies.
-4 L'enfant pour lequel l'allocation est versée sur la base d'une autre réglementation ne peut donner droit
-
-aux prestations de la présente loi.
-5 ... [Abrogé le 23. 6. 1993]
-6 ... [Abrogé le 23. 6. 1993]
-
-Art. 8a [Introduit le 23. 6. 1993]
-Montant de l'allocation
-1 L'allocation pour enfants s'élève à 150 francs par mois pour les enfants de moins de 12 ans et à 30
-
-francs de plus pour les enfants de plus de 12 ans, et correspond au niveau de l'indice national des prix à la
-consommation du mois de septembre 1993.
-2 Le Conseil-exécutif peut ajuster, chaque année au début du mois de janvier, le montant de l'allocation
-
-au niveau de l'indice déterminant pour le dernier mois de septembre pris en compte, si l'augmentation qui
-en résulte est d'au moins dix francs.
-Art. 9 [Teneur du 23. 6. 1993]
-Concours de prétentions
-1 Il n'est possible de percevoir qu'une seule allocation par enfant.
-2 Si les deux parents sont salariés, le droit à l'allocation revient alors
-
-a
-
-au parent désigné en commun par les conjoints;
-
-b
-
-si les parents ne sont pas mariés ou sont séparés ou divorcés, à celui des parents à qui est
-confiée l'autorité parentale;
-
-c
-
-dans les autres cas, à celui des parents qui pourvoit en majeure partie à l'entretien de l'enfant.
-
-3 ... [Abrogé le 23. 6. 1993]
-
-3. Les obligations de l'employeur
-Art. 10
-Cotisations de l'employeur
-1 Les employeurs qui ne sont pas dispensés de l'obligation d'affiliation sont tenus de verser des
-
-cotisations, y compris des frais de gestion, à la caisse d'allocations familiales dont ils sont membres, en
-vue de l'octroi d'allocations pour enfants et, le cas échéant, de la constitution d'un fonds de réserve.
-2 La cotisation de l'employeur est calculée en pour-cent des salaires en espèces qui font règle pour
-
-l'assurance vieillesse et survivants.
-3 La caisse d'allocations familiales fixe chaque année le taux de la cotisation et en règle la perception.
-4 Les dispositions de la loi fédérale sur l'assurance vieillesse et survivants sont applicables par analogie à
-
-la prescription des créances des caisses d'allocation familiales contre les employeurs (art. 16 LAVS [RS
-831.10]).
+la reconnaissance, de l’exclusion de l’exécution du régime d’allocations et de la dissolution de caisses de
+compensation pour allocations familiales ainsi que sur la procédure
+2.2.2 Caisse d’allocations familiales du canton de Berne
 Art. 11
-Affiliation à une caisse d'allocations familiales
-1 Tous les employeurs soumis à cotisations qui ne s'affilieront pas à une caisse privée reconnue
-
-d'allocations familiales seront rattachés à la caisse cantonale d'allocations familiales dès le début de leur
-obligation de verser des cotisations.
-2 L'employeur tenu à cotisations doit s'annoncer dans un délai de trois mois, à compter du début de son
-
-assujettissement, à la caisse d'allocations familiales de son choix.
-
-4. Les caisses d'allocations familiales
-A. Généralités
-Art. 12
-Principe
-1 La Caisse cantonale d'allocations familiales et les caisses d'allocations familiales privées reconnues
-
-effectuent la compensation, sous la surveillance du service compétent de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques. [Teneur du 29. 10. 1997]
-2 Les caisses d'allocations familiales prélèvent, sous réserve de l'article 16 et dans le cadre de l'article 10,
-
-2e alinéa, de la présente loi, les cotisations nécessaires à la couverture de toutes leurs dépenses en vue
-du paiement des allocations, des frais d'administration et de l'éventuelle constitution d'un fonds de réserve.
-3 La perception des cotisations sur la base du nombre des enfants donnant droit aux allocations et du
-
-montant des allocations versées n'est pas autorisée.
-4 Le service compétent de la Direction de la justice, des affaires communales et des affaires
-
-ecclésiastiques [Teneur du 29. 10. 1997] peut donner des instructions aux caisses d'allocations familiales.
-[Teneur du 23. 6. 1993]
-5 En règle générale, le fonds de réserve sera maintenu uniquement au montant moyen des dépenses des
-
-caisses d'allocations familiales; il ne dépassera pas la somme double des dépenses annuelles.
-Art. 13
-Décisions de caisse
-Les décisions de la caisse sont communiquées aux intéressés, par écrit, avec l'indication des motifs et
-des possibilités de recours.
-B. Caisse cantonale d'allocations familiales
-Art. 14
 Création et gestion
-1 Sous la désignation de Caisse d'allocations familiales du canton de Berne (CAB), il est créé en la forme
+1 La «Caisse d’allocations familiales du canton de Berne» (CAB) est un établissement indépendant de
 
-d'un établissement indépendant de droit public une caisse cantonale d'allocations familiales dont le siège
-est à Berne.
-2 L'administration de la caisse est, au sens de l'article 63, 4e alinéa, de la loi fédérale sur l'assurance
+droit public.
+2 La gestion des affaires est confiée à la Caisse de compensation du canton de Berne (CCB).
+3 L’organisation, l’exécution et les responsabilités sont régies par la législation portant introduction de la
 
-vieillesse et survivants [RS 831.10], confiée à la caisse de compensation du canton de Berne.
-3 L'organisation, l'exécution, la responsabilité, la révision et les contrôles d'employeurs sont régis par la loi
+loi fédérale sur l’assurance-vieillesse et survivants.
+Art. 12
+Tâches particulières
+1 Outre les tâches prévues par l’article 6, la Caisse d’allocations familiales du canton de Berne se charge
 
-portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants. [Teneur du 23. 6. 1993]
-Art. 15
-Tâches
-1 Il incombe en particulier à la caisse d'allocations familiales:
-
-1. de procéder à l'assujettissement de tous les employeurs soumis à la présente loi qui ne sont pas
-membres d'une caisse privée d'allocations familiales;
-2. de percevoir les cotisations des employeurs qui lui sont affiliés;
-3. de verser les allocations pour enfants.
-2 Le Conseil-exécutif fixe le montant des cotisations et des versements au fonds de réserve.
-3 La caisse présentera au Conseil-exécutif, pour approbation, un rapport sur son activité et sur le
-
-bouclement des comptes.
-Art. 16
-Contribution des cantons et des communes
-1 La caisse cantonale d'allocations familiales est tenue, dans le cadre des prestations et cotisations
-
-prévues par la loi, de s'administrer de façon que ses recettes couvrent ses dépenses.
-2 Si cette couverture n'est pas assurée par des cotisations d'employeur de 2,5% au plus, le solde des
-
-dépenses sera supporté par l'Etat à raison des quatre cinquièmes et par les communes municipales et
-mixtes à raison d'un cinquième.
-3 Le Conseil-exécutif arrêtera par voie d'ordonnance la clef de répartition de la contribution des
-
-communes.
-C. Les caisses privées d'allocations familiales
-Art. 17
-Admission
-1 Il appartient au service compétent de la Direction de la justice, des affaires communales et des affaires
-
-ecclésiastiques [Teneur du 29. 10. 1997] de prononcer cette admission ou de la retirer.
-2 Il appartient à l'Office des assurances sociales et de la surveillance des fondations [Teneur du 23. 6.
-
-1993] de prononcer cette admission ou de la retirer.
-
-Art. 18
-Conditions
-1 Pour être reconnue, une caisse doit en particulier disposer des ressources nécessaires à l'exécution de
-
-ses obligations et présenter toute garantie d'une bonne gestion.
-2 Des prescriptions plus détaillées sur les conditions de la reconnaissance et sa révocation seront
-
-édictées dans l'ordonnance du Conseil-exécutif.
-Art. 19
-Procédure de reconnaissance
-Pour être reconnue, une caisse privée d'allocations familiales présentera une requête écrite
-accompagnée de son règlement au service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] ; elle apportera, en outre, la preuve
-que les conditions des articles 17 et 18 précités sont remplies.
-Art. 20
-Règlement de la caisse
-Les caisses privées d'allocations familiales doivent établir:
+également de
 a
 
-leur qualité de personne juridique;
+la saisie de l’affiliation à une caisse des employeurs et des personnes qui sont soumises au
+régime d’allocations pour personnes exerçant une activité lucrative et de la tenue du registre
+central;
 
 b
 
-le siège de la caisse; si la caisse a son siège hors du canton de Berne, un domicile élu doit être
-désigné dans celui-ci;
+l’affiliation des employeurs au sens de l’article 11, alinéa 1, lettre a LAFam et des personnes
+indépendantes soumises au régime d’allocations, qui ne sont rattachées à aucune caisse de
+compensation pour allocations familiales;
 
 c
 
-l'organisation interne de la caisse;
+l’affiliation de salariés au sens de l’article 11, alinéa 1, lettre b LAFam.
+
+2 Elle tient une comptabilité propre pour ces tâches et procède au décompte avec le canton des coûts que
+
+celles-ci impliquent.
+Art. 13
+Mise à disposition des données
+1 Le service compétent de la Direction des finances permet à la Caisse d’allocations familiales du canton
+
+de Berne d’accéder par une procédure d’appel aux données du registre de la gestion centrale des
+personnes (GCP) nécessaires à la mise en œuvre du régime d’allo- cations concernant les personnes
+indépendantes et les salariés au sens de l’article 11, alinéa 1, lettre b LAFam.
+2 Il doit, sur demande, mettre à la disposition des caisses de compensation pour allocations familiales
+
+auxquelles des personnes indépendantes sont affiliées les données nécessaires à la mise en œuvre du
+régime d’allocations pour les personnes indépendantes. Il est indemnisé pour cette prestation
+conformément aux dispositions de la législation sur l’AVS relatives aux communications des autorités
+fiscales.
+2.3 Financement
+Art. 14
+Principe
+1 Le financement des allocations familiales obligatoires est assuré par
+
+a
+
+les employeurs au sens de l’article 11, alinéa 1, lettre a LAFam,
+
+b
+
+les personnes indépendantes et
+
+c
+
+les salariés dont l’employeur n’est pas tenu de payer des cotisations selon l’assurance-vieillesse
+et survivants (AVS).
+
+2 Ils versent périodiquement des cotisations à la caisse de compensation pour allocations familiales à
+
+laquelle ils sont affiliés.
+3 Ces cotisations permettent à la caisse decompensation pour allocations familiales
+
+a
+
+d’assumer ses charges pour les allocations familiales obligatoires;
+
+b
+
+de constituer une réserve de couverture des risques de fluctuation et
+
+c
+
+de couvrir ses frais administratifs.
+
+Art. 15
+Taux de cotisation, base de calcul pour les personnes indépendantes
+1 La caisse de compensation pour allocations familiales doit veiller à maintenir un taux de cotisation
+
+constant durant une période relativement longue.
+2 Les cotisations des personnes indépendantes se calculent sur la base du revenu soumis à l’AVS
+
+conformément à l’article 9 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants
+(LAVS) [RS 831.10], dans la mesure où il n’excède pas la limite prévue par l’article 22 de l’ordonnance
+fédérale du 20 décembre 1982 sur l’assurance-accidents (OLAA) [RS 832.202].
+Art. 16
+Caisses de compensation pour allocations familiales versant des prestations à titre facultatif
+1 Les caisses de compensation pour allocations familiales qui versent des prestations à titre facultatif
+
+doivent tenir pour celles-ci une comptabilité propre. Le Conseil-exécutif règle les modalités de détail par
+voie d’ordonnance.
+2 Les cotisations qui sont perçues spécifiquement pour les prestations facultatives doivent permettre de
+
+payer les charges que ces prestations entraînent, de constituer une réserve de couverture des risques de
+fluctuation et de couvrir les frais administratifs engendrés.
+3 Le financement des prestations facultatives peut être assuré par les cotisations
+
+a
+
+des employeurs au sens de l’article 11, alinéa 1, lettre a LAFam;
+
+b
+
+des personnes indépendantes;
+
+c
+
+des salariés dont l’employeur n’est pas tenu de payer des cotisations selon l’assurance-vieillesse
+et survivants (AVS);
 
 d
 
-le genre et le montant des cotisations et allocations, ainsi que les principes à la base de la
-perception des cotisations;
+des salariés dont l’employeur est tenu de payer des cotisations selon l’assurance-vieillesse et
+survivants (AVS).
+
+2.4 Révision, rapports et surveillance
+Art. 17
+Révision
+1 Les caisses de compensation pour allocations familiales doivent se doter d’un organe de révision.
+2 L’organe de révision doit remplir les conditions de reconnaissance prévues par l’article 165 du règlement
+
+du Conseil fédéral du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS) [RS 831.101].
+3 La révision et les contrôles des employeurs doivent être effectués conformément à la législation fédérale
+
+relative à l’AVS.
+Art. 18
+Rapports
+Les caisses de compensation pour allocations familiales doivent présenter au service compétent de la
+Direction de la justice, des affaires communales et des affaires ecclésiastiques dans les six mois suivant la
+clôture de l’exercice les documents suivants:
+a
+
+le compte annuel (bilan et compte d’exploitation) et l’annexe statistique requise,
+
+b
+
+le rapport de l’organe de révision et
+
+c
+
+une liste des personnes composant l’organe suprême.
+
+Art. 19
+Surveillance
+1 Le service compétent de la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques surveille les caisses de compensation pour allocations familiales.
+2 Il examine et approuve les comptes annuels et les règlements qui lui sont présentés.
+3 Il dispose notamment des moyens de surveillance suivants pour accomplir sa tâche:
+
+a
+
+directives adressées aux organes et à l’organe de révision;
+
+b
+
+rappels et avertissements adressés aux organes des caisses de compensation pour allocations
+familiales;
+
+c
+
+retrait de la reconnaissance aux caisses de compensation pour allocations familiales au sens de
+l’article 14, lettre a LAFam et exclusion de l’exécution du régime d’allocations des caisses de
+compensation pour allocations familiales au sens de l’article 14, lettre c LAFam si les conditions à
+cet égard (art. 10) sont réunies.
+
+3. Allocations familiales pour les personnes sans activité lucrative
+3.1 Assujettissement et droit
+Art. 20
+Assujettissement
+Sont également assujetties au régime d’allocations pour personnes sans activité lucrative les personnes
+exerçant une activité lucrative qui, conformément à l’article 13, alinéa 3, 2e phrase LAFam, n’ont pas droit
+aux allocations familiales pour personnes exerçant une activité lucrative.
+Art. 21
+Présentation de la demande
+La personne intéressée doit faire valoir son droit aux allocations familiales auprès de la Caisse
+d’allocations familiales du canton de Berne.
+3.2 Organisation
+Art. 22
+Organe d’exécution
+1 La Caisse d’allocations familiales du canton de Berne exécute le régime d’allocations pour les
+
+personnes sans activité lucrative.
+2 L’organisation, l’exécution, la responsabilité et la révision sont régies par la législation portant
+
+introduction de la loi fédérale sur l’assurance-vieillesse et survivants.
+Art. 23
+Tâches de l’organe d’exécution
+La Caisse d’allocations familiales du canton de Berne
+a
+
+tient pour le régime d’allocations pour les personnes sans activité lucrative une comptabilité
+indépendante conformément aux prescriptions en matière de comptabilité de la législation
+relative à l’AVS;
+
+b
+
+traite les demandes d’allocations familiales pour les personnes sans activité lucrative;
+
+c
+
+fixe le montant des allocations familiales et les verse;
+
+d
+
+rend des décisions et des décisions sur opposition et les notifie;
 
 e
 
-la revision de la caisse et le contrôle des employeurs.
+procède au décompte des coûts de ces tâches avec le service compétent de la Direction de la
+justice, des affaires communales et des affaires ecclésiastiques, demande des versements par
+acomptes et établit la facture définitive.
 
-Art. 21 [Teneur du 23. 6. 1993]
-Obligation d'annoncer
-1 Les caisses d'allocations familiales privées sont tenues de communiquer au service compétent de la
-
-Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] les
-modifications survenues dans la situation déterminant leur reconnaissance.
-2 Si les conditions pour reconnaître une caisse ne sont plus remplies, la reconnaissance est supprimée à
-
-la date du changement de situation.
-Art. 22
-Responsabilité
-Les associations fondatrices répondent:
-a
-
-des dommages causés par des actes illicites commis par les organes et tout fonctionnaire ou
-employé de leur caisse, dans l'exercice de leurs fonctions;
-
-b
-
-des dommages causés par une violation intentionnelle ou due à une négligence grave des
-prescriptions par les organes ou tout fonctionnaire ou employé de leur caisse.
-
-D. Prescriptions communes
-Art. 23 [Teneur du 23. 6. 1993]
-Rapports [Teneur du 23. 6. 1993]
-Les caisses d'allocations familiales doivent adresser les rapports annuels, les comptes annuels et les
-rapports de révision au service compétent de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques [Teneur du 29. 10. 1997] .
 Art. 24
-Versement des allocations pour enfants
-1 Les caisses d'allocations familiales versent les allocations pour enfants aux ayants droit. Si toutefois ces
-
-derniers n'offrent pas toute garantie d'un emploi des allocations conforme à leur but, la caisse versera
-d'office ou sur demande de l'enfant ou de son représentant légal, l'allocation à l'enfant, respectivement à
-son représentant légal, à la personne, à l'autorité ou à l'établissement auxquels l'enfant a été confié.
-2 Les caisses d'allocations familiales sont autorisées à confier aux employeurs le soin de procéder aux
-
-versements. Ces employeurs ont l'obligation de présenter périodiquement le décompte des cotisations et
-des allocations versées, établi selon les instructions de leur caisse d'allocations familiales.
-2 La caisse opère ses versements par la poste.
-
+Mise à dispostion des données
+Le service compétent de la Direction des finances permet à la Caisse d’allocations familiales du canton de
+Berne d’accéder par une procédure d’appel aux données du registre de la gestion centrale des personnes
+(GCP) nécessaires à l’exécution du régime d’allocations pour les personnes sans activité lucrative.
+3.3 Financement
 Art. 25
-Réclamation d'allocations non touchées
-Le droit de réclamer des allocations arriérées s'éteint cinq ans après leur échéance.
+1 Les charges qu’implique le régime d’allocations pour les personnes sans activité lucrative sont
+
+assumées par le canton et les communes de manière conjointe par l’intermédiaire de la compensation des
+charges, conformément à l’article 25 de la loi du 27 novembre 2000 sur la péréquation financière et la
+compensation des charges (LPFC) [RSB 631.1].
+2 Le service compétent de la Direction des finances calcule les parts de charges que les communes
+
+doivent assumer, en application des dispositions de la loi sur la péréquation financière et la compensation
+des charges.
+3 Le service compétent de la Direction de la justice, des affaires communales et des affaires
+
+ecclésiastiques notifie aux communes au moyen d’une décision les parts de charges dont elles doivent
+s’acquitter.
+4. Voies de droit et droit complémentaire
 Art. 26
-Restitution
-1 Celui qui a touché indûment des allocations pour enfants est tenu de les restituer.
-2 On peut renoncer à la restitution lorsque l'intéressé était de bonne foi et que cette mesure constituerait
-
-un cas de rigueur.
-3 Le droit d'exiger la restitution se prescrit par une année à compter du moment où la caisse d'allocations
-
-familiales a eu connaissance du fait, mais au plus tard par cinq ans après le paiement de l'allocation. Si le
-droit d'exiger restitution naît d'un acte punissable pour lequel la loi pénale prévoit un délai de prescription
-plus long, c'est ce délai qui est déterminant.
-Art. 27
-Revision
-1 Les caisses d'allocations familiales doivent être inspectées au moins une fois par année. La revision
-
-porte sur la comptabilité et sur la gestion. Le Conseil-exécutif peut faire procéder, en cas de besoin, à des
-revisions complémentaires.
-2 Des contrôles périodiques seront effectués pour déterminer si les employeurs affiliés à une caisse
-
-d'allocations familiales observent les dispositions légales.
-3 Les organes de revision sont tenus de satisfaire aux conditions exigées par la loi fédérale sur
-
-l'assurance vieillesse et survivants concernant la revision des caisses AVS et les contrôles d'employeurs.
-Art. 28
-Obligation de garder le secret
-1 Les personnes chargées d'appliquer la présente loi, de surveiller ou contrôler cette application sont
-
-tenues de garder le secret sur leurs constatations et observations.
-2 Si aucun intérêt privé digne d'être protégé ne s'y oppose, le service compétent de la Direction de la
-
-justice, des affaires communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] peut autoriser des
-exceptions à l'obligation de garder le secret.
-Art. 28a [Introduit le 23. 6. 1993]
-
-Obligation de renseigner
-Les autorités administratives et judiciaires du canton et des communes, et les caisses d'allocations
-familiales fournissent gratuitement aux organes chargés de l'exécution de la présente loi qui les
-demandent tous renseignements et documents nécessaires pour fixer les allocations pour enfants en vertu
-de la présente loi, les modifier, ou en demander le remboursement, pour empêcher des versements
-injustifiés et pour fixer le montant et la perception des cotisations.
-Art. 29
-... [Abrogé le 21. 5. 2000]
-5. Voies de recours, dispositions pénales et finales
-Art. 30 [Teneur du 23. 6. 1993]
 Voies de droit
-1 Les décisions rendues par les caisses d'allocations familiales sont susceptibles de recours auprès du
+La procédure est régie, sous réserve des réglementations fédérales, par les dispositions de la loi du 23
+mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
+Art. 27
+Droit complémentaire
+Les dispositions de la législation fédérale sur la partie générale du droit des assurances sociales et sur
+l’AVS s’appliquent à titre complémentaire si la présente loi ne contient aucune réglementation.
+5. Exécution
+Art. 28
+Centre de contact
+Le centre de contact du canton de Berne qui répond aux demandes de renseignements provenant des
+pays de l’Union européenne (UE) et des Etats membres de l’Association européenne de libre-échange
+(AELE) et exige la restitution des allocations familiales touchées indûment dans ces pays est le service
+compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
+Art. 29
+Prescriptions d’exécution
+Le Conseil-exécutif édicte les prescriptions nécessaires à l’exécution de la présente loi.
+Art. 30
+Caractère exécutoire
+1 Les décisions entrées en force des caisses de compensation pour allocations familiales sont assimilées
 
-Tribunal administratif. Les membres du Tribunal administratif connaissent, en qualité de juges uniques (art.
-128 LPJA [RSB 155.21]), des litiges concernant les allocations pour enfants selon les articles 8ss. [Teneur
-du 6. 6. 2000]
-2 Les décisions rendues par le service compétent de la Direction de la justice, des affaires communales et
-
-des affaires ecclésiastiques [Teneur du 29. 10. 1997] sont susceptibles de recours administratif auprès de
-la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-3 Pour le surplus, la loi sur la procédure et la juridiction administratives [RSB 155.21] est applicable.
-
+à des jugements exécutoires.
 Art. 31
-Exécution
-Les décisions passées en force des caisses d'allocations familiales sont assimilées à un jugement
-exécutoire.
-Art. 32 [Teneur du 23. 6. 1993]
-Infraction aux prescriptions d'ordre et de contrôle
-1 Toute infraction aux prescriptions d'ordre et de contrôle est sanctionnée, après sommation de la caisse
+Commission des allocations familiales
+1 Le Conseil-exécutif institue une commission pour le conseiller dans l’exécution de la présente loi.
+2 Les membres de la commission sont nommés par le Conseil- exécutif pour un mandat de quatre ans.
+3 La commission est composée de trois représentants ou représentantes des employeurs et de trois
 
-d'allocations familiales, par une amende de 500 francs au plus; toute récidive dans un délai de deux ans
-entraîne une amende d'ordre de 2000 francs au plus.
-2 L'employeur qui, intentionnellement ou par négligence grave, n'observe pas des prescriptions et cause
+représentants ou représentantes des salariés ainsi que d’un représentant ou d’une représentante des
 
-ainsi un dommage à la caisse est tenu à réparation, en application par analogie de l'article 52 de la loi
-fédérale sur l'assurance-vieillesse et survivants [RS 831.10] et de l'ordonnance fédérale y relative.
+caisses de compensation pour allocations familiales privées et d’un représentant ou d’une représentante
+de la Caisse d’allocations familiales du canton de Berne.
+4 Le Conseil-exécutif règle l’organisation de la commission par voie d’ordonnance.
+
+6. Dispositions transitoires et dispositions finales
+Art. 32
+Reconnaissance des caisses de compensation pour allocations familiales existantes
+Les caisses de compensation pour allocations familiales existantes qui ne sont pas gérées par une caisse
+de compensation AVS au sens de l’article 17, alinéa 1 de la loi du 5 mars 1961 sur les allocations pour
+enfants aux personnes salariées (loi sur les allocations pour enfants, LAE) continuent à être reconnues
+pour autant qu’elles adaptent jusqu’au 30 juin 2009 leurs règlements à la nouvelle législation sur les
+allocations familiales et qu’elles remplissent les exigences de celle-ci.
 Art. 33
-Dispositions pénales
-Celui qui, intentionnellement, aura obtenu pour lui-même ou pour autrui une prestation d'une caisse
-d'allocations familiales qui ne lui revient pas;
-celui qui, en qualité d'employeur, aura contrevenu sciemment aux devoirs que lui impose la présente loi;
-celui qui aura enfreint l'obligation de garder le secret;
-sera puni de l'amende [Teneur du 14. 12. 2004] .
-Art. 34 [Teneur du 23. 6. 1993]
-Commission consultative
-1 Pour l'application de la présente loi, le Conseil-exécutif institue une commission consultative de neuf
-
-membres.
-2 Le Conseil-exécutif nomme les membres de la commission pour une période de fonctions de quatre
-
-ans.
-3 Cette commission est composée de trois représentants des employeurs et de trois représentants des
-
-salariés, d'un représentant de la Caisse d'allocations familiales du canton de Berne et d'un représentant
-des caisses d'allocations familiales privées reconnues.
-4 Le chef du service compétent de la Direction de la justice, des affaires communales et des affaires
-
-ecclésiastiques [Teneur du 29. 10. 1997] est d'office président de cette commission.
-
-Art. 35
-Entrée en vigueur et exécution
-1 La présente loi entrera en vigueur [1. 10. 1961 (cf. art. 29 de l'O du 28. 4. 1961; RSB 832.711)] , après son
-
-adoption par le peuple, à la date que fixera le Conseil-exécutif.
-2 Le Conseil-exécutif arrêtera les dispositions d'exécution nécessaires.
-
-Berne, 16 novembre 1960
+Abrogation d’un acte législatif
+La loi du 5 mars 1961 sur les allocations pour enfants aux personnes salariées (loi sur les allocations pour
+enfants; LAE) (RSB 832.71) est abrogée.
+Art. 34
+Entrée en vigueur
+La présente loi entre en vigueur le 1er janvier 2009.
+Berne, le 11 juin 2008
 Au nom du Grand Conseil,
-le président: Fr. Eggli
-le vice-chancelier: Hof
+la présidente: Loosli-Amstutz
+le chancelier: Nuspliger
+Le Département fédéral de l'intérieur a pris acte de la présente loi le ...
 Appendice
-5.3.1961 L
-BL 1961/47; en vigueur dès le 1. 10. 1961
-Modifications
-10.2.1963 L
-BL 1963/18; en vigueur dès le 1. 7. 1963
-17.4.1966 L
-BL 1966/95; en vigueur dès le 1. 4. 1966
-26.10.1969 L
-BL 1969/252; en vigueur dès le 1. 1. 1970
-7.6.1970 L
-BL 1970/218; L fixant les principes de la procédure administrative interne et portant délégation
-d'attributions administratives du Conseil-exécutif (art. 19); en vigueur dès le 1. 1. 1971
-12.9.1971 L
-BL 1971/255; L portant modification de la loi du 22 octobre 1961 sur la justice administrative (art. 2 ch. 8);
-en vigueur dès le 1. 1. 1972
-15.5.1972 D
-BL 1972/165; en vigueur dès le 1. 7. 1972
-19.11.1974 D
-BL 1974/361; en vigueur dès le 1. 1. 1975
-10.11.1976 L
-BL 1976/185; en vigueur dès le 1. 4. 1977
-5.5.1977 D
-BL 1977/84; en vigueur dès le 1. 1. 1978
-10.9.1979 D
-BL 1978/132; en vigueur dès le 1. 1. 1980
-12.11.1981 D
-BL 1981/257; en vigueur dès le 1. 1. 1982
-4.11.1987 D
-BL 1987/309; en vigueur dès le 4. 11. 1987
-20.11.1989 D
-BL 1989/453; en vigueur dès le 1. 1. 1990
-23.6.1993 L
-BL 1993/456; en vigueur dès le 1. 1. 1994
-29.10.1997 O
-ROB 97–96; en vigueur dès le 1. 1. 1998
-21.5.2000 L
-ROB 00–124 (art. 290); L sur les impôts; en vigueur dès le 1. 1. 2001
-6.6.2000 Li
-
-ROB 00–135 (art. 50); L portant introduction des lois fédérales sur l'assurance-maladie, sur l'assuranceaccidents et sur l'assurance militaire; en vigueur dès le 1. 1. 2001
-16.9.2004 L
-ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
-14.12.2004 L
-ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
-17.11.2005 L
-ROB 06–42; en vigueur dès le 1. 4. 2006
+11.6.2008 L
+ROB 08–133; en vigueur dès le 1. 1. 2009
