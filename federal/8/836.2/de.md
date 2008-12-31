@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 short: "FamZG"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20070301-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.2
 
 (Familienzulagengesetz, FamZG)
-vom 24. März 2006 (Stand am 1. März 2007)
+vom 24. März 2006 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absätze 2 und 4 der Bundesverfassung1,
@@ -121,11 +121,6 @@ deren Unterhalt in überwiegendem Mass aufkommt.
 
 den Anspruch auf Familienzulagen. Deren Höhe richtet sich nach der Kaufkraft im
 Wohnsitzstaat.
-Art. 5
-
-Höhe der Familienzulagen; Anpassung der Ansätze
-
-1 Die Kinderzulage beträgt mindestens 200 Franken pro Monat.
 
 7
 8
@@ -139,6 +134,11 @@ SR 210
 
 Bundesgesetz
 
+Art. 5
+
+Höhe der Familienzulagen; Anpassung der Ansätze
+
+1 Die Kinderzulage beträgt mindestens 200 Franken pro Monat.
 2 Die Ausbildungszulage beträgt mindestens 250 Franken pro Monat.
 3 Der Bundesrat passt die Mindestansätze auf den gleichen Zeitpunkt wie die Renten
 
@@ -180,9 +180,9 @@ e.
 
 der Person mit dem höheren AHV-pflichtigen Einkommen.
 
-2 Richten sich die Familienzulagenansprüche der erst- und der zweitanspruchsbe-
+2 Richten
 
-rechtigten Person nach den Familienzulagenordnungen von zwei verschiedenen
+sich die Familienzulagenansprüche der erst- und der zweitanspruchsberechtigten Person nach den Familienzulagenordnungen von zwei verschiedenen
 Kantonen, so hat die zweitanspruchsberechtigte Person Anspruch auf den Betrag,
 um den der gesetzliche Mindestansatz in ihrem Kanton höher ist als im anderen.
 Art. 8
@@ -200,9 +200,6 @@ Auszahlung an Dritte
 
 die sie bestimmt sind, so kann diese Person oder ihr gesetzlicher Vertreter verlangen, dass ihr die Familienzulagen in Abweichung von Artikel 20 Absatz 1 ATSG9
 auch ohne Fürsorgeabhängigkeit ausgerichtet werden.
-2 Auf begründetes Gesuch hin kann die Ausbildungszulage in Abweichung von Arti-
-
-kel 20 Absatz 1 ATSG direkt dem mündigen Kind ausgerichtet werden.
 9
 
 SR 830.1
@@ -213,6 +210,9 @@ SR 830.1
 
 Familienzulagen
 
+2 Auf begründetes Gesuch hin kann die Ausbildungszulage in Abweichung von Arti-
+
+kel 20 Absatz 1 ATSG direkt dem mündigen Kind ausgerichtet werden.
 Art. 10
 
 Ausschluss der Zwangsvollstreckung
@@ -264,9 +264,6 @@ Anspruch auf Familienzulagen
 ten Personen, die von einem diesem Gesetz unterstellten Arbeitgeber beschäftigt
 werden, haben Anspruch auf Familienzulagen. Die Leistungen richten sich nach der
 Familienzulagenordnung des Kantons gemäss Artikel 12 Absatz 2. Der Anspruch
-entsteht und erlischt mit dem Lohnanspruch. Der Bundesrat regelt den Anspruch
-nach dem Erlöschen des Lohnanspruchs.
-
 10
 
 4
@@ -277,9 +274,11 @@ SR 831.10
 
 Bundesgesetz
 
+entsteht und erlischt mit dem Lohnanspruch. Der Bundesrat regelt den Anspruch
+nach dem Erlöschen des Lohnanspruchs.
 2 Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber haben
-Anspruch auf Familienzulagen. Die Leistungen richten sich nach der Familienzulagenordnung des Kantons gemäss Artikel 12 Absatz 3. Der Anspruch entsteht und
-erlischt mit dem Lohnanspruch. Der Bundesrat regelt den Anspruch nach dem
+Anspruch auf Familienzulagen. Die Leistungen richten sich nach der Familienzulagenordnung des Kantons gemäss Artikel 12 Absatz 3. Der Anspruch entsteht
+und erlischt mit dem Lohnanspruch. Der Bundesrat regelt den Anspruch nach dem
 Erlöschen des Lohnanspruchs.
 3 Es werden nur ganze Zulagen ausgerichtet. Anspruch auf Zulagen hat, wer auf
 
@@ -499,10 +498,9 @@ im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
 a.
 
-das Abkommen vom 21. Juni 199916 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
-in der Fassung des Protokolls vom 26. Oktober 200417 über die Ausdehnung
-des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, sein
-Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/7218 in ihrer
+das Abkommen vom 21. Juni 199916 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls vom 26. Oktober 200417 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
+sein Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/7218 in ihrer
 angepassten Fassung;
 
 b.
@@ -609,10 +607,7 @@ Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt unter Vorbehalt von Absatz 3 das Inkrafttreten.
-3 Die Artikel 17 und 26 treten am ersten Tag des zweiten Monats nach dem unbe-
 
-nützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach
-Annahme des Gesetzes in der Volksabstimmung in Kraft.
 20
 21
 22
@@ -624,6 +619,13 @@ SR 830.1
 9
 
 836.2
+
+Familienzulagen
+
+3 Die Artikel 17 und 26 treten am ersten Tag des zweiten Monats nach dem unbe-
+
+nützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach
+Annahme des Gesetzes in der Volksabstimmung in Kraft.
 Datum des Inkrafttretens: 1. Januar 200923
 Art. 17 und 26: 1. März 2007
 
@@ -632,8 +634,6 @@ Art. 17 und 26: 1. März 2007
 10
 
 BRB vom 31. Okt. 2007 (AS 2008 140)
-
-Familienzulagen
 
 Bundesgesetz
 
@@ -646,173 +646,51 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 1. Bundespersonalgesetz vom 24. März 200024
 Art. 31 Abs. 1
-1 Der Bundesrat regelt die Leistungen, die den Angestellten für den Unterhalt ihrer
-Kinder in Ergänzung zu den Familienzulagen nach den Familienzulagenordnungen
-der Kantone ausgerichtet werden.
+…
 
 2. Bundesgesetz vom 20. Juni 195225 über die Familienzulagen
 in der Landwirtschaft
 Art. 1a Abs. 3
-3 Landwirtschaftliche Arbeitnehmer haben nur Anspruch auf die Haushaltungszula-
-
-ge, wenn sie sich mit ihrer Familie in der Schweiz aufhalten (Art. 13 Abs. 2
-ATSG26). Die Ausrichtung von Kinder- und Ausbildungszulagen für Kinder im
-Ausland richtet sich nach Artikel 4 Absatz 3 des Familienzulagengesetzes vom
-24. März 200627 (FamZG).
+…
 Art. 2 Sachüberschrift (Betrifft nur den französischen Text) sowie Abs. 1, 3 und 4
-1 Die Familienzulagen für landwirtschaftliche Arbeitnehmer umfassen eine Haushal-
-
-tungszulage sowie Kinder- und Ausbildungszulagen nach Artikel 3 Absatz 1
-FamZG28.
-3 Die
-
-Kinder- und Ausbildungszulagen entsprechen den Mindestansätzen nach
-Artikel 5 Absätze 1 und 2 FamZG; im Berggebiet werden die Ansätze um je
-20 Franken erhöht.
-
+…
 4 Aufgehoben
+
+Art. 4
+…
+Art. 4a
+…
+Art. 7
+…
+Art. 9
+…
 
 24
 25
-26
-27
-28
 
-SR 172.220.1
-SR 836.1
-SR 830.1
-SR 836.2
-SR 836.2
+SR 172.220.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+SR 836.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 11
 
 836.2
-
-Familienzulagen
-
-Art. 4
-
-Anspruch auf Familienzulagen
-
-Bei Arbeitskräften in Dauerstellung werden nur ganze Zulagen ausgerichtet.
-Anspruch auf Zulagen hat, wer auf einem jährlichen Erwerbseinkommen, das mindestens dem halben jährlichen Betrag der minimalen vollen Altersrente der AHV
-entspricht, AHV-Beiträge entrichtet.
-Art. 4a
-
-Bezahlung des ortsüblichen Lohnes
-
-Die Familienzulagen dürfen nur ausgerichtet werden, wenn der Arbeitgeber einen
-Lohn zahlt, der mindestens den ortsüblichen Ansätzen für landwirtschaftliche
-Arbeitnehmer entspricht.
-Art. 7
-
-Art und Höhe der Zulagen
-
-Die Familienzulagen für Kleinbauern umfassen Kinder- und Ausbildungszulagen
-nach Artikel 3 Absatz 1 FamZG29. Die Ansätze dieser Zulagen entsprechen denjenigen nach Artikel 5 Absätze 1 und 2 FamZG; im Berggebiet werden sie um je
-20 Franken erhöht.
-Art. 9
-
-Kinder- und Ausbildungszulagen
-
-1 Zum
-
-Bezug von Kinder- und Ausbildungszulagen nach Artikel 3 Absatz 1
-FamZG30 berechtigen Kinder nach dessen Artikel 4 Absatz 1.
-
-2 Die folgenden Bestimmungen des FamZG mit ihren Abweichungen vom ATSG31
-
-gelten sinngemäss:
-a.
-
-Artikel 6 (Verbot des Doppelbezugs);
-
-b.
-
-Artikel 7 (Anspruchskonkurrenz);
-
-c.
-
-Artikel 8 (Familienzulagen und Unterhaltsbeiträge);
-
-d.
-
-Artikel 9 (Auszahlung an Dritte);
-
-e.
-
-Artikel 10 (Ausschluss der Zwangsvollstreckung).
-
 Art. 10 Sachüberschrift sowie Abs. 2 und 3
-Gleichzeitige Tätigkeit als landwirtschaftlicher Arbeitnehmer und
-Kleinbauer
-2 Sind hauptberufliche Kleinbauern zeitweise als landwirtschaftliche Arbeitnehmer
-
-tätig, so können sie für diese Zeit zwischen den beiden Arten von Familienzulagen
-wählen.
-3 Nebenberufliche Kleinbauern und Älpler haben nur für die Zeit der Tätigkeit im
-
-landwirtschaftlichen Betrieb oder auf der Alp Anspruch auf Familienzulagen.
-
-29
-30
-31
-
-12
-
-SR 836.2
-SR 836.2
-SR 830.1
-
-836.2
-
-Bundesgesetz
-
+…
 Art. 14 Abs. 3
 Aufgehoben
 Art. 24
-
-Verhältnis zum kantonalen Recht
-
-Die Kantone können in Ergänzung zu diesem Gesetz höhere und andere Zulagen
-festsetzen und zu deren Finanzierung besondere Beiträge erheben.
+…
 Art. 25 Sachüberschrift und Abs. 1
-Anwendbarkeit des FamZG32 und des AHVG33
-1 Soweit dieses Gesetz und das ATSG34 den Vollzug nicht abschliessend regeln,
+…
 
-gelten die Bestimmungen des FamZG und des AHVG sinngemäss.
-
-3. Arbeitslosenversicherungsgesetz vom 25. Juni 198235
+3. Arbeitslosenversicherungsgesetz vom 25. Juni 198226
 Art. 22 Abs. 1
-1 Ein volles Taggeld beträgt 80 Prozent des versicherten Verdienstes. Der Versicher-
+…
 
-te erhält zudem einen Zuschlag, der den auf den Tag umgerechneten gesetzlichen
-Kinder- und Ausbildungszulagen entspricht, auf die er Anspruch hätte, wenn er in
-einem Arbeitsverhältnis stände. Dieser Zuschlag wird nur ausbezahlt, soweit:
+26
 
-32
-33
-34
-35
+12
 
-a.
-
-die Kinderzulagen dem Versicherten während der Arbeitslosigkeit nicht
-ausgerichtet werden; und
-
-b.
-
-für dasselbe Kind kein Anspruch einer erwerbstätigen Person besteht.
-
-SR 836.2
-SR 831.10
-SR 830.1
-SR 837.0
-
-13
-
-836.2
-
-14
+SR 837.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Familienzulagen
