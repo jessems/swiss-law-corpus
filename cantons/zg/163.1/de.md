@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "163.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/107497/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20349"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
 
 163.1
 a) Personen, die in einem kantonalen Anwaltsregister gemäss Art. 4 BGFA
@@ -117,7 +117,7 @@ absolvierte Gespräch.
 2
 Das Obergericht regelt die Einzelheiten durch Verordnung.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
 
 163.1
 §9
@@ -198,7 +198,7 @@ ihre Tätigkeit.
 4
 Die Aufsichtskommission kann einzelne administrative Aufgaben, namentlich die Eintragung im Anwaltsregister, an das Präsidium delegieren.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
 
 163.1
 § 15
@@ -250,37 +250,14 @@ Rechtsschutz und öffentliche Bekanntmachung
 § 19
 Beschwerde
 1
-Die Beschwerde an das Obergericht ist zulässig:
-a) Gegen Entscheide der Anwaltsprüfungskommission betreffend Zulassung
-zur zugerischen Anwaltsprüfung, zur Eignungsprüfung gemäss Art. 31
-BGFA sowie zum Gespräch gemäss Art. 32 BGFA,
-b) gegen Entscheide der Aufsichtskommission betreffend Bewilligung, Verweigerung oder Löschung der Eintragung in das Anwaltsregister bzw. in
-die öffentliche Liste,
-c) gegen Entscheide der Aufsichtskommission betreffend Ermächtigung zur
-öffentlichen Beurkundung,
-d) gegen Entscheide der Aufsichtskommission betreffend Entbindung vom
-Berufs- bzw. Amtsgeheimnis,
-e) gegen vorsorgliche Massnahmen der Aufsichtskommission im Sinne von
-§ 18,
-f) gegen Disziplinarentscheide der Aufsichtskommission, mit welchen eine
-Busse oder ein Verbot der Berufsausübung bzw. ein Entzug der Beurkundungsbefugnis ausgesprochen wird,
-g) selbstständig gegen Kostenentscheide der Aufsichtskommission, wenn
-die Kosten und allfällige Entschädigungen zusammen den Betrag von
-Fr. 1000.– übersteigen,
-h) gegen Entscheide der Aufsichtskommission, wenn eine Anzeige nicht an
-die Hand genommen oder ein Verfahren eingestellt wird.
+Gegen die in Anwendung dieses Gesetzes oder des BGFA ergangenen
+Entscheide kann beim Obergericht Beschwerde erhoben werden.1)
 2
 Die Beschwerdelegitimation und die Beschwerdegründe richten sich
-nach den Bestimmungen für die Verwaltungsgerichtsbeschwerde im Verwaltungsrechtspflegegesetz1), soweit sich dem vorliegenden Gesetz oder dem
-Bundesgesetz (BGFA) keine spezielle Vorschrift entnehmen lässt.
-1)
-
-BGS 162.1
-
-7
-2. A. – 1. 1. 2007 – 0
-
-163.1
+nach den Bestimmungen für die Verwaltungsgerichtsbeschwerde im Verwaltungsrechtspflegegesetz, soweit sich dem vorliegenden Gesetz oder dem
+Bundesgesetz (BGFA) keine spezielle Vorschrift entnehmen lässt. Entscheide
+über Prüfungsergebnisse werden vom Obergericht nur auf Ermessensmissbrauch und die Verletzung wesentlicher Form- oder Verfahrensvorschriften
+überprüft.1)
 3
 Die Beschwerde ist innert 20 Tagen seit der Zustellung des Entscheides
 der Anwaltsprüfungskommission bzw. der Aufsichtskommission beim Obergericht einzureichen.
@@ -296,6 +273,14 @@ Beweismittel bekannt geworden sind.
 2
 Das Gesuch um Wiederaufnahme des Verfahrens ist der zuletzt entscheidenden Behörde innert 30 Tagen nach Bekanntwerden des Revisionsgrundes, spätestens aber zehn Jahre nach dem letztinstanzlichen Entscheid,
 einzureichen.
+1)
+
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
+
+7
+2. A. – 1. 4. 2009 – 7
+
+163.1
 3
 Mit der Wiederaufnahme ist gleichzeitig zu bestimmen, in welchem Stadium das Verfahren wieder aufgenommen und in welchem Umfang die Sache
 neu beurteilt werden muss. Beschliesst das Obergericht die Wiederaufnahme,
@@ -315,13 +300,6 @@ Publikation
 Die Aufsichtskommission bzw. das Obergericht publizieren im Amtsblatt des Kantons Zug:
 a) Die Eintragung bzw. Löschung der Rechtsanwältinnen und Rechtsanwälte im Anwaltsregister des Kantons Zug,
 b) die Ermächtigung zur öffentlichen Beurkundung,
-1)
-
-8
-
-BGS 321.1
-
-163.1
 c) die Eintragung bzw. Löschung von Rechtsanwältinnen und Rechtsanwälten aus Mitgliedstaaten der EU in der öffentlichen Liste,
 d) das befristete Berufsausübungsverbot, sofern das öffentliche Interesse es
 gebietet,
@@ -330,6 +308,13 @@ f) der befristete oder dauernde Entzug der Beurkundungsbefugnis.
 2
 Das Obergericht kann den Zugang zu diesen Daten auch über elektronische Medien ermöglichen.
 
+1)
+
+8
+
+BGS 321.1
+
+163.1
 6. Abschnitt
 Kosten und Entschädigungen
 § 24
@@ -352,14 +337,6 @@ Für erhebliche Umtriebe im Moderationsverfahren ist der obsiegenden
 Partei eine angemessene Entschädigung zuzusprechen.
 1
 
-1)
-
-BGS 161.1
-
-9
-2. A. – 1. 1. 2007 – 0
-
-163.1
 § 27
 Kosten- und Entschädigungspflicht im Disziplinarverfahren
 1
@@ -373,6 +350,14 @@ Die kostenpflichtige Rechtsanwältin bzw. der Rechtsanwalt kann zur
 Zahlung einer Entschädigung an die anzeigende Person verpflichtet werden,
 die kostenpflichtige anzeigende Person zur Zahlung einer Entschädigung an
 die Rechtsanwältin bzw. den Rechtsanwalt.
+2)
+
+BGS 161.1
+
+9
+2. A. – 1. 4. 2009 – 7
+
+163.1
 § 28
 Kosten- und Entschädigungspflicht im Rechtsmittelverfahren
 Im Beschwerde- und im Wiederaufnahmeverfahren richtet sich die
@@ -394,14 +379,19 @@ Abs. 1 lit. d BGFA).
 2
 Für den Nachweis gemäss Abs. 1 genügt in der Regel eine schriftliche
 Erklärung der betroffenen Rechtsanwältin bzw. des betroffenen Rechtsanwaltes; es erfolgt eine Aufforderung mittels Publikation.
-10
-
-163.1
 § 30
 Zulassung zur Anwaltsprüfung
 Während eines Jahres nach Inkrafttreten dieses Gesetzes werden auch Bewerberinnen und Bewerber zur Anwaltsprüfung zugelassen, welche hinsichtlich des Praktikums lediglich die Voraussetzungen gemäss bisherigem Recht
 (§ 3 Abs. 1 lit. e des Gesetzes über die Ausübung des Anwaltsberufes im Kanton Zug vom 28. November 19961)) erfüllen. Massgebend ist der Zeitpunkt
 der Einreichung des Gesuches.
+
+1)
+
+GS 25, 487
+
+10
+
+163.1
 § 31
 Pendente Verfahren
 Soweit formell eröffnete Verfahren gegen Urkundspersonen im Zeitpunkt
@@ -429,4 +419,4 @@ Inkrafttreten am 1. Juni 2002
 2)
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
