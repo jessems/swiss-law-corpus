@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/181169/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/181171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -918,22 +918,24 @@ Rauchen in allgemein zugänglichen, geschlossenen Räumen
 
 40.-
 
-Gesetz über die Niederlassung der Schweizer vom 5. April
-1979122
+Verordnung über Niederlassung und Aufenthalt vom
+18. November 2008 122
 43
 43.1
 43.2
+43bis
+44123
 
-Versäumen der Meldepflicht (Art. 1 und 14):
+Versäumen der Melde-, Auskunfts-, Hinterlegungs- und
+Mitwirkungspflicht (Art. 3 bis 11):
 bis 3 Monate
 über 3 Monate
-
-44123
+Unwahre Angaben machen (Art. 3 bis 6, 8 und 9)
 
 Gesetz über Ruhetag und Ladenöffnung vom 29. Juni
 2004124
 
-50.100.60.-
+50.100.100.60.-
 
 Ruhestörung an öffentlichen Ruhetagen und Missachtung der
 Ladenöffnungszeiten in leichten Fällen
@@ -1007,7 +1009,6 @@ mehr als 4, nicht aber mehr als 10 Stunden
 Überschreiten der zulässigen Parkzeit:
 um bis 2 Stunden
 um mehr als 2, nicht aber mehr als 4 Stunden
-um mehr als 4, nicht aber mehr als 10 Stunden
 
 60.-
 
@@ -1018,10 +1019,10 @@ um mehr als 4, nicht aber mehr als 10 Stunden
 64
 65
 66
+
+120.80.40.60.100.40.60.-
+
 67
-
-120.80.40.60.100.40.60.100.-
-
 68
 
 69
@@ -1038,25 +1039,32 @@ um mehr als 4, nicht aber mehr als 10 Stunden
 74.3
 75
 
-Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz 40.für überschrittene Parkzeit
+um mehr als 4, nicht aber mehr als 10 Stunden
+100.Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz 40.für überschrittene Parkzeit
 Parkieren ausserhalb von Parkfeldern:
 bis 2 Stunden
 40.um mehr als 2, nicht aber mehr als 4 Stunden
 60.um mehr als 4, nicht aber mehr als 10 Stunden
 100.Parkieren eines nichtberechtigten Fahrzeugs:
 auf einem Gehbehindertenparkplatz bis 60 Minuten
-120.auf einem Parkfeld, das grössenmässig nicht für diese Fahrzeugart
+auf einem Parkfeld, das grössenmässig nicht für diese Fahrzeugart
 bestimmt ist:
 bis 2 Stunden
-40.um mehr als 2, nicht aber mehr als 4 Stunden
-60.um mehr als 4, nicht aber mehr als 10 Stunden
-100.auf einem Parkfeld, das aufgrund der Signalisation nicht für diese
+um mehr als 2, nicht aber mehr als 4 Stunden
+um mehr als 4, nicht aber mehr als 10 Stunden
+auf einem Parkfeld, das aufgrund der Signalisation nicht für diese
 Fahrzeugart bestimmt ist (z. B. Arzt- und Notfallplätze):
 bis 2 Stunden
-40.um mehr als 2, nicht aber mehr als 4 Stunden
-60.um mehr als 4, nicht aber mehr als 10 Stunden
-100.Missachten eines Vorschriftssignals «Fahrverbot» oder «Einfahrt
-100.verboten»
+um mehr als 2, nicht aber mehr als 4 Stunden
+um mehr als 4, nicht aber mehr als 10 Stunden
+Missachten eines Vorschriftssignals «Fahrverbot» oder «Einfahrt
+verboten»
+
+120.-
+
+40.60.100.-
+
+40.60.100.100.-
 
 Widerhandlungen gegen Gemeindereglemente
 76
@@ -1098,7 +1106,8 @@ Mulden und Spezialsammelstellen
 Nachtrag vom 12. Dezember 2006, nGS 42-32; Abschnitt II Ziff. 74 des VI.
 Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3);
 IV. Nachtrag vom 11. März 2008, nGS 43-81; V. Nachtrag vom
-30. September 2008, nGS 43-160.
+30. September 2008, nGS 43-160; VI. Nachtrag vom 18. November 2008,
+nGS 44-35.
 2 sGS 962.1
 3 Art. 7 Abs. 2 StP.
 4 Fassung gemäss III. Nachtrag.
@@ -1123,9 +1132,9 @@ Art. 56 der Fischereiverordnung, sGS 854.11.
 17 Art. 24 ff. des BG über den Natur- und Heimatschutz vom 1. Juli 1966,
 SR 451; Art. 25 der Naturschutzverordnung, sGS 671.1; Art. 132 Abs. 1
 Bst. c und Abs. 2 des Baugesetzes, sGS 731.1.
+
 18 Art. 16 ff. des BG gegen den unlauteren Wettbewerb vom 19. Dezember
 1986, SR 241; Art. 11 des BG über das Messwesen vom 9. Juni 1977,
-
 SR 941.20; eidgV über die Bekanntgabe von Preisen vom 11. Dezember
 1978, SR 942.211.
 19 sGS 552.4.
@@ -1196,9 +1205,9 @@ Menschen vom 18. Dezember 1970, SR 818.101.
 52 Geändert durch VI. Nachtrag zum GeschR.
 53 Art. 13 ff. der eidgV zum Strafgesetzbuch und zum Militärstrafgesetz
 vom 19. September 2006, SR 311.01.
+
 54 Geändert durch VI. Nachtrag zum GeschR.
 55 Geändert durch VI. Nachtrag zum GeschR.
-
 56 Eingefügt durch III. Nachtrag.
 57 Fassung gemäss III. Nachtrag.
 58 Fassung gemäss III. Nachtrag.
@@ -1266,9 +1275,9 @@ und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Vero
 108 SR 747.223.1.
 109 SR 814.01.
 110 SR 812.121.
-111 SR 921.0.
-112 sGS 651.1.
 
+111
+112
 113
 114
 115
@@ -1288,6 +1297,8 @@ und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Vero
 129
 130
 
+SR 921.0.
+sGS 651.1.
 SR 922.0.
 Eingefügt durch II. Nachtrag.
 SR 941.41.
@@ -1297,7 +1308,7 @@ Eingefügt durch II. Nachtrag.
 SR 943.1.
 SR 943.11.
 sGS 311.1.
-sGS 453.1.
+Fassung gemäss VI. Nachtrag.
 Fassung gemäss III. Nachtrag.
 sGS 552.1.
 sGS 456.1.
