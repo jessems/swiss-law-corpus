@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.61"
 title: "Dekret über Staatsleistungen an die Energieversorgung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/107118/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20301"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Dekret
 über Staatsleistungen an die Energieversorgung (DEV)
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 26 Absatz 5 des Energiegesetzes vom 14. Mai 1981 [BSG 741.1] ,
+gestützt auf Artikel 26 Absatz 5 des Energiegesetzes vom 14. Mai 1981 [BSG 741.1],
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Allgemeines
@@ -24,9 +24,10 @@ Grundsatz, Mittel
 1 Staatliche Leistungen (Beiträge und andere Finanzierungshilfen) nach Massgabe dieses Dekretes
 
 können an Anlagen und Vorkehren gewährt werden, die den Zielen des Gesetzes entsprechen.
-2 Für staatliche Leistungen werden jährlich höchstens sechs Millionen Franken bereitgestellt. Die
+2 Der Grosse Rat beschliesst die Mittel für staatliche Leistungen jährlich mit dem Voranschlag. Die
 
-Bewilligung von Leistungen erfolgt im Einzelfall nach den ordentlichen Finanzkompetenzen.
+Bewilligung von Leistungen erfolgt im Einzelfall nach den ordentlichen Finanzkompetenzen. [Fassung vom
+31. 3. 2009]
 3 Es besteht kein Rechtsanspruch auf staatliche Leistungen mit Ausnahme der Beiträge nach Artikel 9.
 
 Art. 2
@@ -57,15 +58,15 @@ Leistungszusicherung bewilligen.
 3 Für wesentliche Projektänderungen ist vorgängig die Zustimmung der zuständigen Stelle der Direktion
 
 für Bau, Verkehr und Energie [Fassung vom 29. 10. 1997] einzuholen.
-4 Planungsarbeiten sind nach Beginn möglichst ohne Unterbruch zu Ende zu führen. Die Direktion für Bau,
+4 Planungsarbeiten sind nach Beginn möglichst ohne Unterbruch zu Ende zu führen. Die Direktion für
 
-Verkehr und Energie ist periodisch über den Stand der Arbeiten zu unterrichten.
+Bau, Verkehr und Energie ist periodisch über den Stand der Arbeiten zu unterrichten.
 Art. 6
 Auszahlung
+
 1 Die Leistungen werden nach Massgabe der vorhandenen Kredite aufgrund von vollständigen und
 
 geordneten Abrechnungsunterlagen nach Abschluss der Arbeiten ausbezahlt.
-
 2 Bei umfangreichen Arbeiten kann die Direktion für Bau, Verkehr und Energie entsprechend dem Stand
 
 der Arbeiten Vorauszahlungen leisten.
@@ -74,10 +75,12 @@ Verfall
 1 Leistungszusicherungen verfallen:
 
 a
-b
 
 sofern mit den Arbeiten nicht innerhalb eines Jahres begonnen wird und sie innert zwei Jahren
 nicht beendet sind;
+
+b
+
 wenn die Abrechnung nicht innert eines Jahres nach Inbetriebnahme der Anlage oder Abschluss
 der Planungsarbeiten eingereicht wird.
 
@@ -101,12 +104,12 @@ teilweise verzichtet werden. Über den Verzicht entscheidet die Direktion für B
 II. Energiekonzepte
 Art. 9 [Fassung vom 7. 6. 2001]
 Beitragsberechtigung
-1 Staatsbeiträge werden ausgerichtet an die Kosten der Ausarbeitung von Energiekonzepten im Sinne von
+1 Staatsbeiträge werden ausgerichtet an die Kosten der Ausarbeitung von Energiekonzepten im Sinne
 
-Artikel 7 des Gesetzes.
+von Artikel 7 des Gesetzes.
 2 Als beitragsberechtigte Energiekonzepte nach Absatz 1 gelten auch Energierichtpläne im Sinne des
 
-Baugesetzes vom 9. Juni 1985 (BauG) [BSG 721.0] .
+Baugesetzes vom 9. Juni 1985 (BauG) [BSG 721.0].
 Art. 10 [Fassung vom 7. 6. 2001]
 Beitragshöhe
 Die Staatsbeiträge an kommunale und regionale Energiekonzepte betragen höchstens 30 Prozent der
@@ -118,22 +121,22 @@ Art. 11
 Beitragsberechtigung
 1 Staatsbeiträge können ausgerichtet werden für den Betrieb neutraler Auskunftsstellen für Energiefragen
 
-im Sinn von Artikel 25 Absatz 2 des Gesetzes [BSG 741.1] .
+im Sinn von Artikel 25 Absatz 2 des Gesetzes [BSG 741.1].
 2 Es fallen nur Auskunftsstellen in Betracht, an denen sich die Gemeinden finanziell beteiligen. Bei
 
 interkantonalen Fachstellen kann auf Gemeindeleistungen verzichtet werden.
 Art. 12
 Auszahlung
 Die Beiträge werden nach Abschluss des Rechnungsjahres aufgrund des Geschäftsberichtes und der
+
 vollständigen Jahresrechnung ausbezahlt. Nach Massgabe der Voranschläge kann die Direktion für Bau,
 Verkehr und Energie Vorauszahlungen bis zu 80 Prozent der zugesicherten Beiträge leisten.
-
 IV. Erneuerbare Energie und rationelle Energienutzung
 Art. 13
 Leistungsberechtigung
 1. Grundsatz
 Staatliche Leistungen können ausgerichtet werden an Anlagen und Vorkehren im Sinn von Artikel 24
-Absatz 1 und Artikel 26 Absatz 2 des Gesetzes [BSG 741.1] .
+Absatz 1 und Artikel 26 Absatz 2 des Gesetzes [BSG 741.1].
 Art. 14
 2. Anlagen und Vorkehren
 1 Staatliche Leistungen können gewährt werden für Anlagen und Vorkehren zur Energiegewinnung aus
@@ -142,23 +145,35 @@ Sonne, Wind, Biomasse (einschliesslich Holz), Umgebungs- und Erdwärme, Abfälle
 erneuerbaren, insbesondere einheimischen Energieträgern sowie im Hinblick auf die rationelle und
 umweltschonende Verwendung fossiler Brennstoffe: [Fassung vom 7. 6. 2001]
 a
-b
-c
-d
-e
-f
-g
 
 Entwicklung von neuen, erfolgversprechenden und umweltschonenden Verfahren zur
 Gewinnung, Verteilung und Anwendung der Energie;
+
+b
+
 Erforschung erneuerbarer Energiequellen wie Tiefengrundwasser und geothermische
 Untersuchungen;
+
+c
+
 Pilotanlagen zur praktischen Erprobung von Forschungsergebnissen;
+
+d
+
 Erstellung von Anlagen zur Gewinnung und Nutzung der Energie wie Deponiegasverwertung,
 Erdwärmeverwertung, Sonnenenergieanlagen, Energieholzaufbereitung;
+
+e
+
 Wärmekraft-Kopplungsanlagen;
+
+f
+
 Vorinvestitionen für Sammelheizungen und Wärmekollektive, wenn sie zum überwiegenden Teil
 erneuerbare und einheimische Energie nutzen; [Fassung vom 7. 6. 2001]
+
+g
+
 Holzenergieanlagen.
 
 2 Das Vorhaben muss von öffentlichem Interesse sein. Es soll die wirtschaftliche, vielseitige und
@@ -191,19 +206,25 @@ Zinsverbilligung auf Investitionskrediten Dritter gemäss den Artikeln 17 und 18
 Art. 16
 Empfänger
 Empfänger können natürliche oder juristische Personen sein. Sie müssen im Kanton Bern ihren Sitz oder
+
 eine Betriebsstätte haben. Für ortsfeste Anlagen ist der Standort massgebend.
 Art. 17
 Formen
-
 Leistungsformen sind:
 a
-b
-c
-d
 
 Beiträge à fonds perdu;
+
+b
+
 bedingt rückzahlbare Beiträge;
+
+c
+
 rückzahlbare Darlehen mit oder ohne Verzinsung;
+
+d
+
 Zuschüsse an die Verzinsung von Krediten Dritter.
 
 Art. 18
@@ -226,8 +247,8 @@ V. Erdgasversorgung und Fernwärmeversorgung
 Art. 20
 1. Erdgas
 1.1 Leistungsberechtigung
-Staatliche Leistungen können ausgerichtet werden an die angemessene Erweiterung des Erdgasnetzes im
-Sinn von Artikel 26 Absatz 3 des Gesetzes [BSG 741.1] .
+Staatliche Leistungen können ausgerichtet werden an die angemessene Erweiterung des Erdgasnetzes
+im Sinn von Artikel 26 Absatz 3 des Gesetzes [BSG 741.1].
 Art. 21
 1.2 Anlagen
 1 Für neue, regionale Transportleitungen und Druckreduzierstationen können rückzahlbare, unverzinsliche
@@ -241,7 +262,7 @@ Art. 22
 2.1 Leistungsberechtigung
 1 Staatliche Leistungen können ausgerichtet werden an die Erstellung neuer Fernwärmeversorgungen im
 
-Sinn von Artikel 26 Absatz 3 des Gesetzes [BSG 741.1] .
+Sinn von Artikel 26 Absatz 3 des Gesetzes [BSG 741.1].
 2 Die Fernwärmeversorgung muss von öffentlichem Interesse sein. Sie soll für die wirtschaftliche,
 
 vielseitige und umweltschonende Energieversorgung des betreffenden Gebietes wegweisend sein.
@@ -252,11 +273,11 @@ Art. 23
 Für Wärmeerzeuger und Hauptleitungen ausserhalb des Versorgungsgebietes einschliesslich der
 erforderlichen Pumpanlagen können rückzahlbare, unverzinsliche Darlehen bis zu 25 Prozent der
 anrechenbaren Bau- und Baunebenkosten gewährt werden.
+
 Art. 24
 3. Weitere Bestimmungen
 3.1 Voruntersuchungen
 Für technische und wirtschaftliche Voruntersuchungen können Staatsbeiträge bis höchstens 50 Prozent
-
 der anrechenbaren Kosten ausgerichtet werden.
 Art. 25
 3.2 Bedingungen
@@ -298,16 +319,23 @@ Art. 33
 Inkrafttreten
 Dieses Dekret tritt auf den 1. März 1987 in Kraft mit Ausnahme der Artikel 22 und 23, deren Inkrafttreten
 [RRB Nr. 2408 vom 27. Mai 1987: Inkraftsetzung der Artikel 22 und 23 auf den 1. Juli 1987] der Regierungsrat
+
 bestimmt.
 Bern, 4. Februar 1987
-
 Im Namen des Grossen Rates
 Die Präsidentin: Schläppi
 Der Vizestaatsschreiber: Lundsgaard-Hansen
 Anhang
-4. 2. 1987 V GS 1987/66, in Kraft am 1. 3. 1987, bzw. 1. 7. 1987 (Art. 22 und 23 )
+4.2.1987 V
+GS 1987/66, in Kraft am 1. 3. 1987, bzw. 1. 7. 1987 (Art. 22 und 23 )
 Änderungen
-24. 3. 1993 V GS 1993/247, in Kraft am 1. 1. 1993
-22. 3. 1993 D über das Baubewilligungsverfahren; BAG 94–77 (Art. 57), in Kraft am 1. 1. 1995
-29. 10. 1997 V BAG 97–100, in Kraft am 1. 1. 1998
-7. 6. 2001 D BAG 01–93, in Kraft am 1. 1. 2002
+24.3.1993 V
+GS 1993/247, in Kraft am 1. 1. 1993
+22.3.1993 D
+über das Baubewilligungsverfahren; BAG 94–77 (Art. 57), in Kraft am 1. 1. 1995
+29.10.1997 V
+BAG 97–100, in Kraft am 1. 1. 1998
+7.6.2001 D
+BAG 01–93, in Kraft am 1. 1. 2002
+31.3.2009 D
+BAG 09–42, in Kraft am 1. 1. 2009
