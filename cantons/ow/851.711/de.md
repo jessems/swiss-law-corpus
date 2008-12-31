@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.711"
 title: "Regierungsratsbeschluss über den Tarif für die Behandlung von stationären Akutpatientinnen und -patienten auf der allgemeinen Abteilung des Kantonsspitals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66620/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12947"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regierungsratsbeschluss
 über den Tarif für die Behandlung von stationären
 Akutpatientinnen und -patienten auf der
 allgemeinen Abteilung des Kantonsspitals
-vom 4. November 20081
+vom 12. Mai 20091
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 46 Absatz 4 des Bundesgesetzes
@@ -33,14 +33,14 @@ Genehmigung des Tarifvertrags
 Der Tarifvertrag zwischen dem Kantonsspital Obwalden und santésuisse
 für die Behandlung von stationären Akutpatientinnen und -patienten
 (Kantonseinwohner) auf der allgemeinen Abteilung des Kantonsspitals
-Obwalden (AP-DRG Vertrag) vom 26. September 2008 samt Anhängen wird
+Obwalden (AP-DRG Vertrag) vom 9. März 2009 samt Anhängen 1 bis 4 wird
 genehmigt.
 2
 
 Der Basispreis für die Behandlung von stationären Akutpatientinnen und
 -patienten (Kantonseinwohner) auf der allgemeinen Abteilung des
 Kantonsspitals Obwalden beträgt gemäss Anhang 1 des Tarifvertrags
-Fr. 3 850.–.
+Fr. 3 947.–.
 Art. 2
 
 Einsichtnahme
@@ -50,14 +50,14 @@ Art. 3
 
 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss über den vorläufigen Tarif für stationäre
-Akutpatientinnen und -patienten (Kantonseinwohner) auf der allgemeinen
-Abteilung des Kantonsspitals vom 18. Dezember 20073 wird aufgehoben.
+Der Regierungsratsbeschluss über den Tarif für die Behandlung von
+stationären Akutpatientinnen und -patienten auf der allgemeinen Abteilung
+des Kantonsspitals vom 4. November 20083 wird aufgehoben.
 Art. 4
 
 Inkrafttreten
 
-Dieser Beschluss tritt rückwirkend auf den 1. Januar 2008 in Kraft.
+Dieser Beschluss tritt rückwirkend auf den 1. Januar 2009 in Kraft.
 Art. 5
 
 Rechtsmittelbelehrung
@@ -71,7 +71,7 @@ Beschwerde beim Bundesverwaltungsgericht erhoben werden.
 3
 4
 
-ABl 2008, 1842
+ABl 2009, 816
 SR 832.10
-ABl 2008, 2 und 206
+ABl 2008, 1842
 SR 173.32
