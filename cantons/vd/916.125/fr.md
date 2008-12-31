@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "916.125"
 title: "LOI sur la viticulture"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/105998/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20194"
 format: "pdf"
 ---
 
-Adopté le 21.11.1973, entrée en vigueur le 01.01.1974 - Etat au 01.06.2004 (en vigueur)
+Adopté le 21.11.1973, entrée en vigueur le 01.01.1974 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la viticulture
@@ -21,21 +21,30 @@ du 21 novembre 1973
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale sur l'agriculture, du 3 octobre 1951 (articles 42 à 46) A
+vu la loi fédérale sur l'agriculture, du 3 octobre 1951 (articles 42 à 46)
+
+A
+
 vu le projet de la loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
+Art. 1
+1
 
 Généralités
-
-Art. 1
 Objet de la loi
-1
+
 La présente loi règle ce qui a trait à la viticulture et à l'économie vinicole.
+
 Art. 2
-Mise en oeuvre des mesures de protection et d'encouragement 6
+
+Mise en oeuvre des mesures de protection et d'encouragement
+
+6
+
 1
+
 Les mesures de protection et d'encouragement, au sens des législations fédérale et cantonale, s'appliquent aux vignes
 situées en zone du cadastre viticole (art. 3), à la condition que les règles de la présente loi soient respectées.
 2
@@ -45,12 +54,15 @@ représentants des autorités, de la Communauté interprofessionnelle du vin vau
 communaux et cantonaux chargés de l'exécution et du contrôle des mesures prises en faveur du vignoble.
 
 Chapitre II
+Art. 3
 
 Biens-fonds viticoles
+Cadastre viticole
 
-Art. 3
-Cadastre viticole 6
+6
+
 1
+
 Le cadastre viticole désigne les terrains plantés en vignes ou ceux en cours de reconstitution (à l'exception de ceux
 mentionnés aux art. 4 et 5), que les facteurs naturels rendent propres à la production de qualité.
 2
@@ -62,8 +74,13 @@ Il délimite la zone du cadastre viticole.
 Les parcelles situées en zone du cadastre viticole et plantées en vigne doivent être inscrites comme telles au registre
 foncier. L'observation de cette règle incombe au propriétaire du bien-fonds.
 Art. 4
-Exception 5, 6
+
+Exception
+
+5, 6
+
 1
+
 La plantation de nouvelles vignes en dehors de la zone du cadastre viticole est interdite. Cette interdiction ne s'applique
 pas aux propriétaires fonciers ou fermiers qui ne possèdent ni n'exploitent de vigne. Ces derniers peuvent planter une
 surface ne dépassant pas deux cents mètres carrés s'ils la cultivent pour leur propre consommation.
@@ -80,31 +97,48 @@ création.
 Elle n'est pas inscrite en nature de vigne au registre foncier.
 
 Art. 5
-Parcelles hors zone du cadastre viticole 6
+
+Parcelles hors zone du cadastre viticole
+
+6
+
 1
+
 Les parcelles qui étaient déjà plantées en vignes au 1er janvier 1957 et qui sont situées en dehors d'une zone du cadastre
 viticole :
-a.
-b.
+
+
+2
 
 peuvent y être maintenues ;
 peuvent être arrachées et replantées à condition que la replantation intervienne dans le délai prévu, pour la
-reconstitution des surfaces viticoles, par l'ordonnance fédérale sur la viticulture et l'importation de vin A.
-2
+A
+reconstitution des surfaces viticoles, par l'ordonnance fédérale sur la viticulture et l'importation de vin .
+
 Ces parcelles doivent être inscrites en nature de vigne au registre foncier, l'obligation incombant au propriétaire.
-Art. 6
-Vignes plantées illicitement 6
-1
-Les vignes plantées au mépris des règles prévues aux articles 4 et 5 ci-dessus doivent être arrachées sur décision du
-Conseil d'Etat aux frais du viticulteur (propriétaire ou fermier).
 
 916.125
+Art. 6
 
 L. viticulture
 
-Art. 7
-Admission en zone du cadastre viticole 6
+Vignes plantées illicitement
+
+6, 7
+
 1
+
+Les vignes plantées au mépris des règles prévues aux articles 4 et 5 ci-dessus doivent être arrachées sur décision du
+A
+département en charge de la viticulture (ci-après : le département) , aux frais du viticulteur (propriétaire ou fermier).
+Art. 7
+
+Admission en zone du cadastre viticole
+
+6
+
+1
+
 Le propriétaire qui entend demander l'admission d'une parcelle en zone du cadastre viticole adresse une requête écrite à la
 commission d'experts en matière de cadastre viticole (ci-après : la commission), par l'office, au plus tard dans l'année civile
 qui précède la plantation. L'office demande les préavis de la municipalité, du Service des forêts, de la faune et de la nature
@@ -112,10 +146,16 @@ et du Service des eaux, sols et assainissement.
 2
 
 Dans le cadre d'un remaniement parcellaire, la commission de classification, au sens de l'article 33 de la loi sur les
-améliorations foncières A, fait des propositions à la commission.
+A
+améliorations foncières , fait des propositions à la commission.
 Art. 7a
-Nouvelles plantations non destinées à la production vinicole 6
+
+Nouvelles plantations non destinées à la production vinicole
+
+6
+
 1
+
 Le propriétaire qui entend créer, en dehors de la zone du cadastre viticole, une nouvelle plantation non destinée à la
 production vinicole, adresse une requête écrite à la commission, par l'office, au plus tard dans l'année civile qui précède la
 plantation. L'office demande les préavis de la municipalité, du Service des forêts, de la faune et de la nature, du Service des
@@ -124,32 +164,42 @@ eaux, sols et assainissement et de la CIVV.
 
 Ces plantations ne sont pas inscrites en nature de vigne au registre foncier.
 
-Commission d'experts en matière de cadastre viticole 6
-a) Compétences
-1
-La commission a pour mission d'appliquer la législation fédérale Aet cantonale Ben matière de cadastre viticole.
 Art. 7b
-
+1
 2
-
-Elle a notamment pour tâches :
-a. d'admettre de nouvelles parcelles en zone du cadastre viticole (art. 7);
-b. d'autoriser en dehors de la zone du cadastre viticole les nouvelles plantations non destinées à la production
-vinicole (art. 7a).
 
 3
 
+A
+
+6
+
+B
+
+La commission a pour mission d'appliquer la législation fédérale et cantonale en matière de cadastre viticole.
+Elle a notamment pour tâches :
+ d'admettre de nouvelles parcelles en zone du cadastre viticole (art. 7);
+ d'autoriser en dehors de la zone du cadastre viticole les nouvelles plantations non destinées à la production
+vinicole (art. 7a).
 La commission peut dans tous les cas subordonner une autorisation à la plantation de cépages qu'elle détermine.
 
-b) Composition et secrétariat 6
 Art. 7c
 1
+
+Commission d'experts en matière de cadastre viticole
+a) Compétences
+
+b) Composition et secrétariat
+
+6, 7
+
 La commission est composée comme suit :
-a. le chef de l'office, qui la préside;
-b. un membre représentant la région du Chablais;
-c. un membre représentant la région de Lavaux;
-d. un membre représentant la région de La Côte;
-e. un membre représentant les régions des Côtes-de-l'Orbe, de Bonvillars et du Vully.
+ le chef de l'office, qui la préside;
+ un membre représentant la région du Chablais;
+ un membre représentant la région de Lavaux;
+ un membre représentant la région de La Côte;
+ un membre représentant les régions des Côtes-de-l'Orbe, de Bonvillars et du Vully.
+
 2
 
 Selon la nature des problèmes traités, la commission peut ponctuellement s'adjoindre la collaboration de spécialistes
@@ -160,50 +210,18 @@ L'office assure le secrétariat de la commission.
 
 4
 
-Les membres de la commission sont nommés pour cinq ans par le Conseil d'Etat, sur proposition du chef du Département
-de l'économie (ci-après : le département), après consultation de la CIVV.
-c) Recours 6
+Les membres de la commission sont nommés pour cinq ans par le Conseil d'Etat, sur proposition du chef du département,
+après consultation de la CIVV.
 Art. 7d
 1
-Les décisions prises par la commission peuvent faire l'objet d'un recours auprès du chef du département.
-2
 
-Le recours s'exerce dans les 20 jours à compter de la communication de la décision de la commission.
+c) Recours
 
-3
+6, 8
 
-Il fait l'objet d'un acte écrit, daté et signé par celui de qui il émane ou de son mandataire.
-
-Art. 8 6
-
-…
-
-Art. 9
-Terrasses 6
-1
-Sont réputées en terrasses, au sens de la présente loi, les vignes:
-a. dont la terre est supportée par des murs ou d'autres ouvrages et qui ne pourrait être maintenue sans ceux-ci;
-b. et dont la culture présente des difficultés particulières.
-2
-
-…
-
-Art. 9a
-Forte pente 6
-1
-Sont réputées en forte pente les vignes dont la déclivité est de 30 % ou plus.
-
-Chapitre III
-Art. 10 6
-
-Bois à greffer, plants 6
-
-…
-
-Art. 11
-Bois à greffer 2, 6
-1
-La culture de champs de pied-mère doit être notifiée au département avant le 31 décembre de l'année de sa création.
+Les décisions prises par la commission peuvent faire l'objet d'un recours auprès du chef de département. La loi sur la
+A
+procédure administrative est applicable.
 
 916.125
 
@@ -216,27 +234,91 @@ Vigne et vin
 
 …
 
-Art. 12 6
+Art. 8
+
+6
 
 …
 
-Art. 13
-Contrôle de la culture 6
+Art. 9
 1
-Le département peut contrôler les champs de pied-mère, pour s'assurer de leur état sanitaire et de l'authenticité des plants.
+
+Terrasses
+
+6
+
+Sont réputées en terrasses, au sens de la présente loi, les vignes:
+ dont la terre est supportée par des murs ou d'autres ouvrages et qui ne pourrait être maintenue sans ceux-ci;
+ et dont la culture présente des difficultés particulières.
+
 2
 
+…
+
+Art. 9a
+1
+
+Forte pente
+
+6
+
+Sont réputées en forte pente les vignes dont la déclivité est de 30 % ou plus.
+
+Chapitre III
+Art. 10
+
+6
+
+Art. 11
+1
+
+Bois à greffer, plants
+
+6
+
+…
+Bois à greffer
+
+2, 6
+
+La culture de champs de pied-mère doit être notifiée au département avant le 31 décembre de l'année de sa création.
+
+2
+
+…
+
+3
+
+…
+
+Art. 12
+Art. 13
+1
+2
+
+2
+
+…
+Contrôle de la culture
+
+6
+
+Le département peut contrôler les champs de pied-mère, pour s'assurer de leur état sanitaire et de l'authenticité des plants.
 Il ordonne l'arrachage des plants qui ne correspondent pas à la désignation ou dont l'état sanitaire est déficient.
 
 Art. 14
-Pépiniériste-viticulteur
 1
-Le métier de pépiniériste-viticulteur est soumis à autorisation et contrôle.
-2
 
-Le Conseil d'Etat règle, par voie d'arrêté A, notamment:
-– les conditions d'octroi et de retrait de l'autorisation;
-– les exigences imposées aux pépiniéristes-viticulteurs quant à leur formation professionnelle et quant à
+6
+
+Pépiniériste-viticulteur
+
+Le métier de pépiniériste-viticulteur est soumis à autorisation et contrôle.
+A
+
+Le Conseil d'Etat règle, par voie d'arrêté , notamment :
+les conditions d'octroi et de retrait de l'autorisation ;
+les exigences imposées aux pépiniéristes-viticulteurs quant à leur formation professionnelle et quant à
 l'obligation de tenir un registre des ventes et de fournir certains renseignements à l'autorité.
 
 3
@@ -244,40 +326,63 @@ l'obligation de tenir un registre des ventes et de fournir certains renseignemen
 Le département délivre les autorisations d'exercer le métier de pépiniériste-viticulteur et contrôle l'exercice du métier.
 
 Art. 15
-Exception 6
 1
+
+Exception
+
+6
+
 Celui qui greffe, sans être pépiniériste-viticulteur autorisé, ne peut le faire que pour ses propres besoins de reconstitution.
 
 Chapitre IV
+Art. 16
 
 Plantations, reconstitutions, rapports de voisinage
 
-Art. 16
-Subventionnement 2, 6
+Subventionnement
+
+2, 6
+
 1
+
 Le Conseil d'Etat peut accorder des subventions pour des reconstitutions ou des surgreffages, en particulier lorsque
 l'encépagement doit être adapté aux besoins du marché.
 2
+3
 
 Les nouvelles plantations ne peuvent bénéficier de subventions.
 
-3
-
 Celui qui procède à des reconstitutions ou plantations doit, même s'il ne bénéficie d'aucune subvention, les annoncer au
 département, par l'intermédiaire des municipalités, avant le 31 juillet de l'année de leur création.
-Art. 17 2
+
+916.125
+Art. 17
+
+L. viticulture
+
+2
 
 …
 
 Art. 18
-Durée et remboursement 6
+
+Durée et remboursement
+
+6
+
 1
+
 La vigne pour laquelle une subvention a été touchée, conformément à l'article 16 de la présente loi, doit être maintenue en
 culture pendant quinze ans au moins; à ce défaut, le propriétaire ou fermier doit rembourser la totalité de la subvention; en
 cas de vente de la parcelle, l'acheteur reste tenu de respecter cette charge de droit public.
 Art. 19
-Distance et densité 6
+
+Distance et densité
+
+6
+
 1
+
 La distance entre la limite de propriété et la première ligne de ceps doit être au minimum la moitié de la distance qu'il y a
 entre les lignes de ceps, sauf si les biens-fonds sont séparés par un mur qui dépasse d'un mètre au moins la surface plantée;
 dans ce cas, elle peut être de vingt centimètres au minimum.
@@ -293,58 +398,76 @@ dans ce cas, elle peut être de vingt centimètres au minimum.
 
 Sur préavis de la CIVV, le Conseil d'Etat peut fixer la densité par voie d'arrêté.
 
-Art. 20 6
+Art. 20
+Art. 21
+
+6
 
 …
 
-Art. 21 6
+6
 
 …
 
 Art. 22
+
 Rapports de voisinage
+
 1
-Celui qui effectue un traitement sur un bien-fonds doit choisir et utiliser les produits de manière judicieuse, afin d'éviter
-de porter préjudice aux cultures des fonds voisins.
+
+Celui qui effectue un traitement sur un bien-fonds doit choisir et utiliser les produits de manière judicieuse, afin d'éviter de
+porter préjudice aux cultures des fonds voisins.
 
 Chapitre V
+Art. 23
+1
 
 Maladies de la vigne. Grêle. Risques non assurables
+Mesures
 
-Art. 23
-Mesures 6
-1
-Le Conseil d'Etat peut fixer par voie d'arrêté Ales mesures imposées aux viticulteurs (propriétaire ou fermier) :
-– pour lutter contre les parasites et les maladies de la vigne;
-– pour remettre en état les vignes abandonnées.
+6
+A
+
+Le Conseil d'Etat peut fixer par voie d'arrêté les mesures imposées aux viticulteurs (propriétaire ou fermier) :
+pour lutter contre les parasites et les maladies de la vigne ;
+pour remettre en état les vignes abandonnées.
+
 2
 
 Les vignes dont la culture reste à l'abandon et qui peuvent porter préjudice aux cultures voisines doivent être arrachées sur
 décision et par les soins de la municipalité et aux frais du viticulteur (propriétaire ou fermier).
-
-916.125
-
-L. viticulture
-
 Art. 24
-Encouragement 1
 1
+
+1
+
 L'Etat peut encourager la lutte antigrêle.
+
 Art. 25
-Risques non assurables
 1
+
+Encouragement
+
+Risques non assurables
+
 L'Etat peut venir exceptionnellement en aide aux viticulteurs:
-– lorsque, dans tout ou partie du vignoble vaudois, la récolte ne couvre pas les frais de culture par suite de gel,
+lorsque, dans tout ou partie du vignoble vaudois, la récolte ne couvre pas les frais de culture par suite de gel,
 invasion grave et généralisée de parasites contre lesquels la lutte a été impuissante;
-– lorsque des vignes ont subi de graves dommages ensuite de chutes de rochers, glissements de terrains, ravinage
+lorsque des vignes ont subi de graves dommages ensuite de chutes de rochers, glissements de terrains, ravinage
 par des trombes, etc.
+
 2
 
 Le Conseil d'Etat décide le principe de l'action de secours et arrête le montant global qu'il entend lui affecter. Le
 département fixe le mode d'appréciation des dommages et le montant des indemnités.
 Art. 25a
-Fonds de prévoyance pour les risques non assurables 6
+
+Fonds de prévoyance pour les risques non assurables
+
+6
+
 1
+
 Le Fonds de prévoyance pour les risques non assurables et ses produits sont réservés à toutes actions visant à soutenir et
 promouvoir une économie vitivinicole saine.
 2
@@ -356,24 +479,37 @@ chef du département en application de l'article 30 de la présente loi. La CIVV
 Jusqu'à sa dissolution, le fonds sera administré par le département, ses capitaux étant gérés par le Département des
 finances.
 
+916.125
+
+Vigne et vin
+
 Chapitre VI
+Art. 26
 
 Récolte
 
-Bans de vendanges 2, 5
+Bans de vendanges
 a) définition
+
+2, 5
+
 1
+
 Les autorités communales peuvent par règlement instituer des bans de vendanges. En un tel cas elles fixent les dates de la
 mise à ban et après consultation des viticulteurs de la levée des bans.
-Art. 26
-
 2
 
 La levée des bans tient compte de la maturité et de l'état sanitaire du raisin; elle peut être différente selon les cépages et
 selon qu'il s'agit de la cueillette de raisin de table ou de raisin de cuve.
-Art. 26a 2, 5 b) portée
+Art. 26a
 1
+
+2, 5
+
+b) portée
+
 Lorsque les autorités communales font usage de l'article 26, nul ne peut vendanger avant la date fixée.
+
 2
 
 La municipalité peut accorder la permission de vendanger avant la levée des bans au propriétaire dont la récolte aurait à
@@ -388,30 +524,47 @@ Si la permission accordée entraîne des frais extraordinaires de garde ou de po
 Il est interdit de vendanger de nuit. Lors de vendanges mécanisées, il peut être dérogé à cette interdiction avec l'accord de
 l'acheteur de la vendange.
 Art. 27
-Contrôle de la vendange 2
 1
-Le Conseil d'Etat organise le contrôle qualitatif et quantitatif de la vendange par la voie d'un règlement A.
+
+Contrôle de la vendange
+
+2
+A
+
+Le Conseil d'Etat organise le contrôle qualitatif et quantitatif de la vendange par la voie d'un règlement .
 
 Chapitre VII
+Art. 28
 
 Economie
 
-Art. 28
-Division du vignoble 2, 6
+Division du vignoble
+
+2, 6
+
 1
+
 Le vignoble vaudois est divisé en six régions viticoles: Bonvillars, Chablais, La Côte, Les Côtes-de-l'Orbe, Lavaux et
 Vully.
 2
 
-Le Conseil d'Etat, par voie de règlement A, délimite les régions viticoles et leurs subdivisions qui déterminent les
-appellations des vins. Il consulte préalablement les communes et les organisations professionnelles faîtières.
-Art. 29 2
+A
 
-…
+Le Conseil d'Etat, par voie de règlement , délimite les régions viticoles et leurs subdivisions qui déterminent les
+appellations des vins. Il consulte préalablement les communes et les organisations professionnelles faîtières.
+Art. 29
+
+2
 
 Art. 30
-Coordination et encouragement 6
+
+…
+Coordination et encouragement
+
+6
+
 1
+
 Les actions individuelles ou collectives ayant pour but d'améliorer la culture, la vinification et d'assurer le placement des
 produits viticoles sont coordonnées et encouragées conformément aux dispositions ci-après.
 2
@@ -422,14 +575,14 @@ assurables.
 
 Le chef du département décide des montants alloués dans les limites des intérêts et dividendes rapportés durant l'exercice
 précédent.
-
-916.125
-
-Vigne et vin
-
 Art. 31
-Commissions consultatives 6
+
+Commissions consultatives
+
+6
+
 1
+
 Le Conseil d'Etat institue une commission consultative des actions de blocage et de financement des vins vaudois, dont les
 membres sont choisis dans les milieux intéressés; elle est présidée par le chef de l'office.
 2
@@ -437,23 +590,41 @@ membres sont choisis dans les milieux intéressés; elle est présidée par le c
 Le Conseil d'Etat peut instituer d'autres commissions consultatives.
 
 Art. 32
-Conseils et renseignements 6
 1
+
+6
+
 Le département, par l'office, est chargé :
-a. d'exécuter les tâches spécifiques à la viticulture incombant au canton selon l'ordonnance fédérale sur la
-protection des végétaux A;
-b. à leur demande ou selon les nécessités, de donner des conseils aux viticulteurs et encaveurs et de fournir des
-renseignements aux organisations professionnelles.
+
+
+
 2
+
+Conseils et renseignements
+
+d'exécuter les tâches spécifiques à la viticulture incombant au canton selon l'ordonnance fédérale sur la
+A
+protection des végétaux ;
+à leur demande ou selon les nécessités, de donner des conseils aux viticulteurs et encaveurs et de fournir des
+renseignements aux organisations professionnelles.
 
 Des émoluments couvrant les frais effectifs engendrés par les prestations fournies peuvent être perçus; ils sont toutefois
 dus pour les analyses selon un tarif fixé par le chef du département.
+
+916.125
 Art. 33
-Warrantage, blocage 3, 6
 1
+
+L. viticulture
+
+Warrantage, blocage
+
+3, 6
+
 Indépendamment des actions de droit fédéral, le Conseil d'Etat peut :
-a. faciliter le warrantage d'excédents en stocks dans les années de surproduction;
-b. mettre sur pied des actions de blocage liées à l'octroi des crédits bancaires sur les vins bloqués.
+ faciliter le warrantage d'excédents en stocks dans les années de surproduction;
+ mettre sur pied des actions de blocage liées à l'octroi des crédits bancaires sur les vins bloqués.
+
 2
 
 Le Conseil d'Etat peut demander aux souscripteurs de fournir toutes informations et pièces administratives, bancaires,
@@ -474,12 +645,16 @@ Pour garantir la créance éventuelle de l'Etat contre le propriétaire des vins
 mobilière sur le vin bloqué.
 
 Chapitre VIII
+Art. 34
 
 Office des vins vaudois
 
-Art. 34
-But et organisation 6
+But et organisation
+
+6
+
 1
+
 L'Office des vins vaudois (ci-après : l'OVV) est une institution de droit public jouissant de la personnalité morale. Son
 siège est à Lausanne.
 2
@@ -492,7 +667,9 @@ L'OVV possède un comité de direction, composé de 5 membres, nommés pour 5 an
 du chef du département et après consultation de la CIVV.
 4
 
-Les articles 54, 56 et 57 de la loi d'organisation du Conseil d'Etat Asont applicables par analogie aux membres du comité
+A
+
+Les articles 54, 56 et 57 de la loi d'organisation du Conseil d'Etat sont applicables par analogie aux membres du comité
 de direction.
 5
 
@@ -511,9 +688,14 @@ Le comité est organisé par la CIVV.
 …
 
 Art. 35
-Contrôle de l'Etat 6
 1
+
+Contrôle de l'Etat
+
+6
+
 Le Conseil d'Etat nomme l'organe de révision.
+
 2
 
 Les comptes de l'OVV et un rapport de gestion établis sous la responsabilité du réviseur sont présentés annuellement au
@@ -522,95 +704,120 @@ Conseil d'Etat pour approbation.
 
 Le Conseil d'Etat peut en tout temps demander un rapport sur les décisions prises par la CIVV concernant l'organisation et
 la gestion de l'OVV.
+Art. 36
+1
+
+Ressources
+
+6
+
+Les ressources de l'OVV sont constituées :
+ par le produit intégral des taxes prélevées auprès des propriétaires de vignes et encaveurs, conformément à
+l'article 37 de la présente loi;
+ par des contributions volontaires;
+ par des contributions fédérales;
+ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 916.125
 
-L. viticulture
-
-Art. 36
-Ressources 6
-1
-Les ressources de l'OVV sont constituées :
-a. par le produit intégral des taxes prélevées auprès des propriétaires de vignes et encaveurs, conformément à
-l'article 37 de la présente loi;
-b. par des contributions volontaires;
-c. par des contributions fédérales;
-d. le cas échéant, par un subside de l'Etat inscrit au budget.
+Vigne et vin
 
 Chapitre IX
+Art. 37
+1
 
 Taxe en faveur de l'Office des vins vaudois
 
-Art. 37
-Nature des taxes 2, 6
-1
-Les taxes prélevées annuellement sont basées :
-a. sur les surfaces viticoles plantées ou non plantées de chaque propriétaire, inscrites en nature de vigne au
-registre foncier au 1er janvier de l'année de taxation;
-b. sur le volume total de vin clair de catégorie 1 (AOC) encavé l'année qui précède celle de taxation; sa
-valorisation peut être différenciée selon les régions et/ou appellations.
+Nature des taxes
+
+2, 6
+
 2
 
+Les taxes prélevées annuellement sont basées :
+ sur les surfaces viticoles plantées ou non plantées de chaque propriétaire, inscrites en nature de vigne au
+registre foncier au 1er janvier de l'année de taxation;
+ sur le volume total de vin clair de catégorie 1 (AOC) encavé l'année qui précède celle de taxation; sa
+valorisation peut être différenciée selon les régions et/ou appellations.
 L'office communique à l'OVV les données personnelles indispensables.
 
 Art. 38
-Fixation des montants 6
 1
+
+Fixation des montants
+
+6
+
 Sur préavis de la CIVV, le chef du département fixe annuellement le montant de chacune des taxes.
+
 2
 
 Le préavis doit être adressé au chef du département avant le 1er février de l'année de taxation; à défaut, les taxes sont
 maintenues aux mêmes montants que l'année précédente.
 Art. 39
-Perception des taxes 6
 1
+
+Perception des taxes
+
+6, 8
+
 Les taxes sont prélevées par l'OVV. Elles sont exigibles le 30 juin de chaque année.
+
 2
 
 Les taxes sont communiquées aux propriétaires et encaveurs sous forme d'un bordereau, qui peut faire l'objet d'un recours
-auprès du département.
+auprès du département. La loi sur la procédure administrative est applicable.
 3
 
 Le recours s'exerce dans les 10 jours à compter de la communication du bordereau.
 
 4
 
-Il fait l'objet d'un acte écrit, daté et signé par celui de qui il émane ou de son mandataire.
+…
 
 5
 
 A défaut de recours ou après liquidation de celui-ci, le bordereau de taxe a force exécutoire au sens de l'article 80 de la loi
-fédérale sur la poursuite pour dettes et la faillites A.
-Art. 40 2
+B
+fédérale sur la poursuite pour dettes et la faillites .
+Art. 40
+
+2
 
 …
 
 Chapitre X
+Art. 41
+1
 
 Autorités et organes d'exécution
+Compétences du Conseil d'Etat
 
-Art. 41
-Compétences du Conseil d'Etat 4, 6
-1
+4, 6
+
 Le Conseil d'Etat :
-a.
+
 
-b.
-c.
-d.
+
+
+
+Art. 42
 
 fixe par voie d'arrêté les conditions d'octroi et les taux des subventions en matière :
-– de reconstitution ;
-– de surgreffage ;
-– de soutien aux vignobles en forte pente et/ou en terrasses ;
+de reconstitution ;
+de surgreffage ;
+de soutien aux vignobles en forte pente et/ou en terrasses ;
 peut octroyer, en cas de nécessité, des subventions à des institutions dont les buts sont en relation avec
 l'amélioration de la viticulture et de l'économie vinicole ;
 exécute les autres tâches qui lui sont expressément confiées par la présente loi ;
-règle enfin l'application de la législation fédérale Bdans la mesure où la présente loi ne le fait pas.
+B
+règle enfin l'application de la législation fédérale dans la mesure où la présente loi ne le fait pas.
+Contributions techniques et financières
 
-Art. 42
-Contributions techniques et financières 6
+6
+
 1
+
 Le département, par l'office, peut organiser des essais permanents ou temporaires et des démonstrations pouvant
 contribuer à l'amélioration des méthodes de culture de la vigne et d'utilisation de ses produits.
 2
@@ -618,8 +825,13 @@ contribuer à l'amélioration des méthodes de culture de la vigne et d'utilisat
 Il accorde une contribution financière à l'Ecole d'ingénieurs de Changins.
 
 Art. 43
-Délégation de tâches et de compétences 6
+
+Délégation de tâches et de compétences
+
+6
+
 1
+
 Le Conseil d'Etat peut confier des tâches et déléguer des compétences aux interprofessions et organisations de producteurs
 répondant aux critères de l'ordonnance sur les interprofessions et les organisations de producteurs.
 2
@@ -632,114 +844,145 @@ D'entente avec les parties intéressées, il détermine le montant de la rétrib
 et les compétences déléguées.
 
 916.125
-
-Vigne et vin
-
 Art. 44
-Municipalités 2, 6
 1
+
+L. viticulture
+
+Municipalités
+
+2, 6
+
 Les municipalités :
-a. reçoivent et contrôlent les déclarations de reconstitutions, de surgreffages et de plantations, pour les transmettre
+ reçoivent et contrôlent les déclarations de reconstitutions, de surgreffages et de plantations, pour les transmettre
 conformément à l'article 16, alinéa 3 de la présente loi;
-b. adressent chaque année, à l'office, pour le 31 juillet, un rapport indiquant :
-– si le cadastre viticole a été respecté (art. 3 ss);
-– si des vignes ayant bénéficié d'une subvention ont été arrachées avant le délai de quinze ans (art. 18);
-c. fournissent les renseignements administratifs et prestations requis par l'office tels que préavis en matière de
+ adressent chaque année, à l'office, pour le 31 juillet, un rapport indiquant :
+si le cadastre viticole a été respecté (art. 3 ss);
+si des vignes ayant bénéficié d'une subvention ont été arrachées avant le délai de quinze ans (art. 18);
+ fournissent les renseignements administratifs et prestations requis par l'office tels que préavis en matière de
 cadastre viticole, contrôle du registre cantonal des vignes, établissement des acquits partiels, affichage de
 communiqués au pilier public.
+
 Art. 45
-Contrôleurs viticoles 3
+
+Contrôleurs viticoles
+
+3
+
 1
+
 Des contrôleurs viticoles peuvent être désignés par le département pour exercer, dans une région ou un groupe de
 communes, les attributions suivantes :
-– observations phytosanitaires;
-– renseignements réguliers sur le développement de la vigne;
-– prélèvements pour les contrôles de maturation;
-– vérification des conditions d'octroi des subventions;
-– tous autres renseignements utiles à l'office.
+observations phytosanitaires;
+renseignements réguliers sur le développement de la vigne;
+prélèvements pour les contrôles de maturation;
+vérification des conditions d'octroi des subventions;
+tous autres renseignements utiles à l'office.
 2
 
 Le département fixe le mode de rémunération.
 
 Chapitre XI
+Art. 46
+1
+
+2
+
+2
 
 Contraventions
 
-Art. 46
-Contraventions 2, 6
-1
-Sont passibles d'amende de 500 à 10'000 francs les contraventions aux dispositions suivantes de la présente loi:
-a. articles 3, alinéa 3 et 5, alinéa 2 (omission de cadastrer), articles 4, alinéa 3 et 11 (omission de notifier);
-b. articles 11 et 12 (culture, importation ou introduction dans le canton sans permis);
-c. article 14 (exercice sans autorisation du métier de pépiniériste-viticulteur);
-d. article 15 (vente d'excédents sans autorisation);
-e. article 16, alinéa 3 (omission d'annoncer des reconstitutions ou plantations);
-f. article 19 (plantation illégale en distance ou en densité);
-g. article 23, alinéa 2 (préjudice aux cultures voisines);
-h. article 26a, alinéas premier et 4 (irrespect des bans et vendanges de nuit.)
-2
+2, 6
 
-Sont réservées les dispositions répressives de la législation fédérale en matière de viticulture A.
+Sont passibles d'amende de 500 à 10'000 francs les contraventions aux dispositions suivantes de la présente loi:
+ articles 3, alinéa 3 et 5, alinéa 2 (omission de cadastrer), articles 4, alinéa 3 et 11 (omission de notifier);
+ articles 11 et 12 (culture, importation ou introduction dans le canton sans permis);
+ article 14 (exercice sans autorisation du métier de pépiniériste-viticulteur);
+ article 15 (vente d'excédents sans autorisation);
+ article 16, alinéa 3 (omission d'annoncer des reconstitutions ou plantations);
+ article 19 (plantation illégale en distance ou en densité);
+ article 23, alinéa 2 (préjudice aux cultures voisines);
+ article 26a, alinéas premier et 4 (irrespect des bans et vendanges de nuit.)
+A
+
+Sont réservées les dispositions répressives de la législation fédérale en matière de viticulture .
 
 Art. 47
-Base légale et prescription 6
 1
-La loi sur les contraventions Aest applicable à la répression des infractions énumérées à l'article précédent.
-2
+
+Contraventions
+
+Base légale et prescription
+
+6
+
+A
+
+La loi sur les contraventions est applicable à la répression des infractions énumérées à l'article précédent.
 
 La prescription de la poursuite est de deux ans; l'action pénale est prescrite à l'expiration d'un délai de cinq ans dès la
 commission de l'infraction.
 
+916.125
+
+Vigne et vin
+
 Chapitre XII
-Art. 48 6
-
-…
-
-Art. 49 6
-
-…
-
-Art. 50 6
-
-…
-
-Art. 51 6
-
-…
-
-Dispositions transitoires, abrogatoires et finales
-
+Art. 48
+Art. 49
+Art. 50
+Art. 51
 Art. 52
+1
+
+6
+
+6
+
+…
+…
+…
 Abrogation
-1
-Les actes suivants sont abrogés:
-a. la loi du 19 novembre 1924 sur la viticulture, ainsi que les lois modificatrices des 29 août 1939, 17 décembre
-1947, 8 septembre 1954, 27 février 1963 et 15 septembre 1971;
-b. les articles 96 à 100 du Code rural, du 22 novembre 1911.
-Art. 53
+
 Entrée en vigueur
-1
+
 La présente loi entrera en vigueur le 1er janvier 1974 sous les réserves ci-après:
-a. l'article 50 de la présente loi entre en vigueur immédiatement;
-b. l'article 7 de la loi du 19 novembre 1924 sur la viticulture restera en vigueur jusqu'au 31 août 1974, le
+ l'article 50 de la présente loi entre en vigueur immédiatement;
+ l'article 7 de la loi du 19 novembre 1924 sur la viticulture restera en vigueur jusqu'au 31 août 1974, le
 département conservant jusqu'à cette date le droit d'importer des bois américains avec obligation de les
 revendre au prix coûtant aux vignerons et aux pépiniéristes autorisés.
 
-916.125
 Art. 54
-Disposition finale
 1
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
-Entrée en vigueur : 01.01.1974.
 
-L. viticulture
+6
+
+…
+
+Les actes suivants sont abrogés:
+ la loi du 19 novembre 1924 sur la viticulture, ainsi que les lois modificatrices des 29 août 1939, 17 décembre
+1947, 8 septembre 1954, 27 février 1963 et 15 septembre 1971;
+ les articles 96 à 100 du Code rural, du 22 novembre 1911.
+
+Art. 53
+1
+
+6
+
+Dispositions transitoires, abrogatoires et finales
+
+Disposition finale
+
+Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
+
+Entrée en vigueur : 01.01.1974.
 
 Tableau des modifications ( LV )
 
 916.125
 
 en vigueur
-Etat au 01.06.2004
+Etat au 01.01.2009
 
 Loi sur la viticulture (LV)
 du 21.11.1973
@@ -787,19 +1030,12 @@ Etat
 Modification
 24
 
+(RA/FAO 1984 434)
+
 916.125-02
 
 modif. en
 
-(RA/FAO 1984 434)
-
-ev le 01.01.1985
-
-historique article
-
-(RA/FAO 1984 434)
-
-bloc le 27.11.1984
 EMPL :
 20.11.1984 am 284
 
@@ -841,6 +1077,14 @@ Abrogation
 Modification
 Modification
 
+ev le 01.01.1985
+
+historique
+
+(RA/FAO 1984 434)
+
+bloc le 27.11.1984
+
 Alinéa(s)
 3
 
@@ -857,19 +1101,19 @@ modif. en
 
 (RA/FAO 1987 175)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 04.08.1987
 
@@ -902,7 +1146,7 @@ modif. en
 
 (RA/FAO 1989 688)
 
-historique article
+historique
 
 ev le 01.07.1991
 
@@ -930,8 +1174,6 @@ Abrogation
 Alinéa(s)
 1c
 
-(RA/FAO 1991 613)
-
 916.125-05
 
 modif. en
@@ -942,25 +1184,25 @@ EMPL :
 1er débat :
 13.11.1991 pm 305, 306
 
+(RA/FAO 1991 613)
+
+bloc le 18.11.1991
 2ème débat :
 18.11.1991 pm 319
 
-Art.
-
-En vigueur le
-
-Etat
-
-bloc le 18.11.1991
-
-Alinéa(s)
-
-historique article
+historique
 
 ev le 31.01.1992
 
 (RA/FAO 1991 613)
 
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 Modification
 Modification
 Modification
@@ -969,12 +1211,21 @@ Modification
 26
 26a
 
-(RA/FAO 2004 213)
-
 916.125-06
 
 modif. en
 
+(RA/FAO 2004 213)
+
+historique
+historique
+historique
+
+ev le 01.06.2004
+
+(RA/FAO 2004 213)
+
+bloc le 16.03.2004
 EMPL :
 02.03.2004 pm 7837
 
@@ -1098,18 +1349,6 @@ Abrogation
 Abrogation
 Abrogation
 
-historique article
-historique article
-historique article
-
-ev le 01.06.2004
-
-(RA/FAO 2004 213)
-
-bloc le 16.03.2004
-
-916.125-07
-
 Alinéa(s)
 
 1,3
@@ -1140,70 +1379,72 @@ t
 1 b,d
 t
 
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+916.125-07
+
 modif. en
-bloc le 06.05.2008
 
 (RA/FAO 20.05.2008)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.01.2009
 
 (RA/FAO 12.09.2008)
 
+bloc le 06.05.2008
 Actes liés
 Art.
 6
@@ -1223,10 +1464,14 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1242,11 +1487,11 @@ Alinéa(s)
 2
 4
 
+916.125-09
+
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
+
+modif. en
 
 Etat
 Modification
@@ -1254,10 +1499,39 @@ Abrogation
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 24.09.2010)
+
+historique
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 14.12.2010)
+
+bloc le 31.08.2010
+Actes liés
+Art.
+27
+39
+42
+
+Alinéa(s)
+2,3
+2,3
+2
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Abrogation
+
+historique
+historique
+historique
 
 Tableau des commentaires (LV)
 
@@ -1278,6 +1552,12 @@ lien vers article
 
 Comm. A : Actuellement ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
 
+Art. 6
+
+lien vers article
+
+Comm. A : Département de l'Economie
+
 Art. 7
 
 lien vers article
@@ -1288,45 +1568,47 @@ Art. 7b
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Actuellement ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
+Comm. B : Voir la section RSV 916
 
-Art. 10
+Art. 7d
 
 lien vers article
 
-Comm. A :
-Comm. A :
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 14
 
 lien vers article
 
-Comm. A :
+Comm. A : Arrêté du 16.03.2005 sur les pépiniéristes-viticulteurs autorisés ( RSV 916.125.8)
 
 Art. 23
 
 lien vers article
 
-Comm. A :
+Comm. A : Arrêté du 12.06.1950 relatif é la dégénérescence infectieuse de la vigne (RSV 916.125.7)
 
 Art. 27
 
 lien vers article
 
-Comm. A : Règlement du 26.03.1993 sur la qualité des vins vaudois ( RSV 916.125.3)
+Comm. A : Règlement du 26.03.1993 sur la qualité des vins vaudois ( RSV 916.125.3), abrogé par
+règlement du 27.05.2009 sur les vins vaudois (RSV 916.125.2)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 28
 
 lien vers article
 
-Comm. A : Règlement du 19.06.1985 sur les appellations d'origine des vins vaudois ( RSV 916.125.4)
+Comm. A : Règlement du 19.06.1985 sur les appellations d'origine des vins vaudois ( RSV 916.125.4),
+abrogé par règlement du 27.05.2009 sur les vins vaudois (RSV 916.125.2)
 
 Art. 32
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance du 28.02.2001 sur la protection des végétaux, modifiée le 15.04.2002 (RS 916.20)
 
 Art. 34
 
@@ -1338,7 +1620,8 @@ Art. 39
 
 lien vers article
 
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite ( RS 281.1)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 41
 
@@ -1350,7 +1633,7 @@ Art. 46
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
 
 Art. 47
 
