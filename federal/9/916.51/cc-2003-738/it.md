@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/738"
 title: "Ordinanza del 26 novembre 2003 concernente la dichiarazione di prodotti agricoli ottenuti mediante metodi vietati in Svizzera (Ordinanza sulle dichiarazioni agricole, ODAgr)"
 short: "ODAgr"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20081001-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/738/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-738-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ ottenuti mediante metodi vietati in Svizzera
 916.51
 
 (Ordinanza sulle dichiarazioni agricole, ODAgr)
-del 26 novembre 2003 (Stato 1° ottobre 2008)
+del 26 novembre 2003 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 1 e 177 delle legge federale del 29 aprile 19981
@@ -103,17 +103,13 @@ a.4 la produzione di carne ai sensi dell’articolo 1 capoverso 1 lettera a medi
 ormoni di cui all’allegato 4 dell’ordinanza del 18 agosto 20045 sui medicamenti per uso veterinario e antibiotici o altre sostanze antimicrobiche di cui
 all’articolo 160 capoverso 8 LAgr utilizzate per aumentare le prestazioni
 degli animali;
-b.
-
-la produzione di uova ai sensi dell’articolo 1 capoverso 1 lettera b, se non
-sono state adempite le esigenze di tenuta di pollame domestico di cui
-all’allegato 1 tavola 13 dell’ordinanza del 27 maggio 19816 sulla protezione
-degli animali.
-
+b.6 la produzione di uova ai sensi dell’articolo 1 capoverso 1 lettera b, se non
+sono adempite le esigenze di tenuta di pollame domestico di cui all’allegato
+1 tabella 9 dell’ordinanza del 23 aprile 20087 sulla protezione degli animali.
 4 Gli articoli 6, 7a e 8 disciplinano la prova che un prodotto o una preparazione non
 
 è stato ottenuto mediante metodi di produzione vietati in Svizzera (prova che il
-divieto di un metodo di produzione è equivalente).7
+divieto di un metodo di produzione è equivalente).8
 Art. 3
 
 Dichiarazione della carne
@@ -130,17 +126,17 @@ Le uova e le loro preparazioni devono essere dichiarate mediante la menzione «p
 4
 5
 6
-
 7
+8
 
 2
 
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6441).
 RS 812.212.27
-[RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
-2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1. RU 2008 2985 all. 6 n. I]. Vedi ora l’O del
-23 apr. 2008 (RS 455.1).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5881).
+RS 455.1
 Nuovo testo giusta l’all. 2 all’O del 27 ago. 2008 concernente l’importazione e il transito
 per via aerea di prodotti animali provenienti da Paesi terzi, in vigore dal 1° ott. 2008
 (RS 916.443.13).
@@ -156,7 +152,7 @@ Forma della dichiarazione
 1 La
 
 dichiarazione deve essere conforme alle disposizioni degli articoli 26–28
-dell’ordinanza del 23 novembre 20058 sulle derrate alimentari e gli oggetti d’uso.9
+dell’ordinanza del 23 novembre 20059 sulle derrate alimentari e gli oggetti d’uso.10
 
 2 In caso di prodotti agricoli, prodotti carnei e preparazioni preimballati, la dichiara-
 
@@ -181,8 +177,8 @@ il prodotto o la preparazione proviene da un Paese in cui esiste, secondo
 l’elenco dei Paesi ai sensi dell’articolo 7, un divieto legale equivalente del
 metodo di produzione della materia prima corrispondente; ed
 
-b.10 è possibile ricostruire completamente il flusso delle merci mediante le partite
-ai sensi degli articoli 19–21 dell’ordinanza del DFI del 23 novembre 200511
+b.11 è possibile ricostruire completamente il flusso delle merci mediante le partite
+ai sensi degli articoli 19–21 dell’ordinanza del DFI del 23 novembre 200512
 sulla caratterizzazione e la pubblicità delle derrate alimentari.
 Art. 7
 
@@ -198,10 +194,10 @@ essere allegati tutti i documenti necessari.
 
 dica nonché il tipo di divieto di metodi di produzione.
 
-8
 9
 10
 11
+12
 
 RS 817.02
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
@@ -220,7 +216,7 @@ Agricoltura
 
 nell’elenco dei Paesi. Se le condizioni non sono adempite, il Paese è stralciato
 dall’elenco.
-Art. 7a12
+Art. 7a13
 
 Prova dell’equivalenza di divieti di metodi di produzione in base
 a programmi statali per bestiame non trattato con ormoni
@@ -239,7 +235,7 @@ ogni partita di merce importata è accompagnata da un certificato riconosciuto d
 c.
 
 è possibile ricostruire completamente il flusso delle merci mediante le partite
-ai sensi degli articoli 19–21 dell’ordinanza del DFI del 23 novembre 200513
+ai sensi degli articoli 19–21 dell’ordinanza del DFI del 23 novembre 200514
 sulla caratterizzazione e la pubblicità delle derrate alimentari.
 
 Art. 8
@@ -247,16 +243,16 @@ Art. 8
 Prova dell’equivalenza di divieti di metodi di produzione
 in base alle direttive di produzione
 
-1 La prova dell’equivalenza del divieto di un metodo di produzione è fornita se:14
+1 La prova dell’equivalenza del divieto di un metodo di produzione è fornita se:15
 
-a.15 l’importatore dispone di una decisione secondo l’articolo 9 capoverso 3 passata in giudicato che riconosce l’equivalenza del divieto di un metodo di
+a.16 l’importatore dispone di una decisione secondo l’articolo 9 capoverso 3 passata in giudicato che riconosce l’equivalenza del divieto di un metodo di
 produzione;
 b.
 
 ogni spedizione di merci importate è accompagnata da un certificato rilasciato in originale dall’ente di certificazione; e
 
-c.16 è possibile ricostruire completamente il flusso delle merci mediante le partite
-ai sensi degli articoli 19–21 dell’ordinanza del DFI del 23 novembre 200517
+c.17 è possibile ricostruire completamente il flusso delle merci mediante le partite
+ai sensi degli articoli 19–21 dell’ordinanza del DFI del 23 novembre 200518
 sulla caratterizzazione e la pubblicità delle derrate alimentari.
 2 Il
 
@@ -264,17 +260,17 @@ certificato dell’ente di certificazione deve contenere in particolare il nome
 dell’azienda di produzione, di trasformazione e di commercializzazione e comprovare che è rispettato il divieto di metodi di produzione riconosciuto equivalente
 dall’Ufficio federale.
 
-12
-
 13
+
 14
 15
 16
 17
+18
 
 4
 
-Introdotto dall'all. 2 all’O del 27 ago. 2008 concernente l’importazione e il transito per
+Introdotto dall’all. 2 all’O del 27 ago. 2008 concernente l’importazione e il transito per
 via aerea di prodotti animali provenienti da Paesi terzi, in vigore dal 1° ott. 2008
 (RS 916.443.13).
 RS 817.022.21
@@ -332,7 +328,7 @@ Pubblicazione
 1 L’Ufficio federale allestisce periodicamente un elenco dei prodotti riconosciuti
 
 sulla base del riconoscimento delle direttive di produzione di diritto privato come
-equivalenti al divieto di un metodo di produzione.18
+equivalenti al divieto di un metodo di produzione.19
 2 L’elenco menziona in particolare l’importatore, il prodotto, il Paese di produzione
 
 della materia prima e l’azienda produttrice.
@@ -344,12 +340,12 @@ Enti di certificazione
 
 Per il settore specifico interessato, gli enti di certificazione devono essere:
 
-18
 19
+20
 
 a.
 
-accreditati in Svizzera in base all’ordinanza del 17 giugno 199619 sull’accreditamento e sulla designazione;
+accreditati in Svizzera in base all’ordinanza del 17 giugno 199620 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -393,8 +389,8 @@ della legislazione svizzera in materia;
 
 c.
 
-garantire che siano rispettate le disposizioni della legge federale del 19 giugno 199220 sulla protezione dei dati nonché l’ordinanza del 14 giugno
-199321 sulla protezione dei dati;
+garantire che siano rispettate le disposizioni della legge federale del 19 giugno 199221 sulla protezione dei dati nonché l’ordinanza del 14 giugno
+199322 sulla protezione dei dati;
 
 d.
 
@@ -417,12 +413,12 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 novembre 199922 concernente la dichiarazione di prodotti agricoli
+L’ordinanza del 3 novembre 199923 concernente la dichiarazione di prodotti agricoli
 ottenuti mediante metodi vietati in Svizzera è abrogata.
 
-20
 21
 22
+23
 
 6
 
@@ -434,14 +430,14 @@ Dichiarazioni agricole
 
 916.51
 
-Art. 1623
+Art. 1624
 Art. 17
 
 Entrata in vigore
 
 La presente modifica entra in vigore il 1° gennaio 2004.
 
-23
+24
 
 Abrogato dal n. IV 76 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
