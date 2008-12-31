@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/314"
 title: "Bundesgesetz vom 4. Oktober 2002 über das Bundesstrafgericht (Strafgerichtsgesetz, SGG)"
 short: "SGG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.71
 
 (Strafgerichtsgesetz, SGG)
-vom 4. Oktober 2002 (Stand am 31. Oktober 2006)
+vom 4. Oktober 2002 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a der Bundesverfassung1,
@@ -32,7 +32,8 @@ Grundsatz
 1 Das Bundesstrafgericht ist das allgemeine Strafgericht des Bundes.
 2 Es
 
-entscheidet als Vorinstanz des Bundesgerichts, soweit das Gesetz die Beschwerde an das Bundesgericht nicht ausschliesst.
+entscheidet als Vorinstanz des Bundesgerichts, soweit das Gesetz die
+Beschwerde an das Bundesgericht nicht ausschliesst.
 
 3 Es umfasst 15–35 Richterstellen.
 4 Die Bundesversammlung bestimmt die Anzahl Richterstellen in einer Verordnung.
@@ -200,11 +201,9 @@ Immunität
 die Richter und Richterinnen kann während ihrer Amtsdauer wegen
 Verbrechen und Vergehen, die nicht in Zusammenhang mit ihrer amtlichen Stellung
 oder Tätigkeit stehen, ein Strafverfahren nur eingeleitet werden mit der schriftlichen
-Zustimmung der betroffenen Richter oder Richterinnen oder auf Grund eines Beschlusses des Gesamtgerichts.7
+Zustimmung der betroffenen Richter oder Richterinnen oder auf Grund eines
+Beschlusses des Gesamtgerichts.7
 
-2 Vorbehalten bleibt die vorsorgliche Verhaftung wegen Fluchtgefahr oder im Fall
-
-des Ergreifens auf frischer Tat bei der Verübung eines Verbrechens. Für eine solche
 6
 7
 
@@ -219,6 +218,9 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Eidgenössische richterliche Behörden
 
+2 Vorbehalten bleibt die vorsorgliche Verhaftung wegen Fluchtgefahr oder im Fall
+
+des Ergreifens auf frischer Tat bei der Verübung eines Verbrechens. Für eine solche
 Verhaftung muss von der anordnenden Behörde innert vierundzwanzig Stunden
 direkt beim Gesamtgericht um Zustimmung nachgesucht werden, sofern die verhaftete Person nicht ihr schriftliches Einverständnis zur Haft gegeben hat.
 3 Ist ein Strafverfahren wegen einer in Absatz 1 genannten Straftat bei Antritt des
@@ -266,9 +268,6 @@ b.
 den Vizepräsidenten oder die Vizepräsidentin.
 
 2 Die Wahl erfolgt für zwei Jahre; einmalige Wiederwahl ist zulässig.
-3 Der Präsident oder die Präsidentin führt den Vorsitz im Gesamtgericht und in der
-
-Verwaltungskommission (Art. 16). Er oder sie vertritt das Gericht nach aussen.
 
 8
 9
@@ -284,6 +283,9 @@ Strafgerichtsgesetz
 
 173.71
 
+3 Der Präsident oder die Präsidentin führt den Vorsitz im Gesamtgericht und in der
+
+Verwaltungskommission (Art. 16). Er oder sie vertritt das Gericht nach aussen.
 4 Er oder sie wird durch den Vizepräsidenten oder die Vizepräsidentin oder, falls
 
 dieser oder diese verhindert ist, durch den Richter oder die Richterin mit dem höchsten Dienstalter vertreten; bei gleichem Dienstalter ist das höhere Lebensalter massgebend.
@@ -293,10 +295,11 @@ Gesamtgericht
 
 1 Das Gesamtgericht ist zuständig für:10
 
-a.11 den Erlass von Reglementen über die Organisation und Verwaltung des Gerichts, die Geschäftsverteilung, die Information, die Gerichtsgebühren sowie
-die Entschädigungen an Parteien, amtliche Vertreter und Vertreterinnen,
-Sachverständige sowie Zeugen und Zeuginnen;
-b.12 den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
+a.11 den Erlass von Reglementen über die Organisation und Verwaltung des
+Gerichts, die Geschäftsverteilung, die Information, die Gerichtsgebühren
+sowie die Entschädigungen an Parteien, amtliche Vertreter und Vertreterinnen, Sachverständige sowie Zeugen und Zeuginnen;
+b.12 den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten
+oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
 c.
 
 Entscheide über Veränderungen des Beschäftigungsgrades der Richter und
@@ -315,9 +318,6 @@ g.14 die Anstellung des Generalsekretärs oder der Generalsekretärin und des
 Stellvertreters oder der Stellvertreterin auf Antrag der Verwaltungskommission;
 h.15 Beschlüsse betreffend den Beitritt zu internationalen Vereinigungen;
 i.16 andere Aufgaben, die ihm durch Gesetz zugewiesen werden.
-2 Beschlüsse des Gesamtgerichts sind gültig, wenn an der Sitzung oder am Zirkula-
-
-tionsverfahren mindestens zwei Drittel aller Richter und Richterinnen teilnehmen.
 
 10
 11
@@ -348,6 +348,9 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Eidgenössische richterliche Behörden
 
+2 Beschlüsse des Gesamtgerichts sind gültig, wenn an der Sitzung oder am Zirkula-
+
+tionsverfahren mindestens zwei Drittel aller Richter und Richterinnen teilnehmen.
 3 Die für ein Teilpensum gewählten Richter und Richterinnen haben volles Stimm-
 
 recht.
@@ -380,12 +383,14 @@ gericht für zwei Jahre gewählt; einmalige Wiederwahl ist zulässig.
 Sie ist zuständig für:
 a.
 
-die Verabschiedung des Entwurfs des Voranschlags und der Rechnung zuhanden der Bundesversammlung;
+die Verabschiedung des Entwurfs des Voranschlags und der Rechnung
+zuhanden der Bundesversammlung;
 
 b.
 
 den Erlass von Verfügungen über das Arbeitsverhältnis der Richter und
-Richterinnen, soweit das Gesetz nicht eine andere Behörde als zuständig bezeichnet;
+Richterinnen, soweit das Gesetz nicht eine andere Behörde als zuständig
+bezeichnet;
 
 c.
 
@@ -418,10 +423,7 @@ Kammern
 sowie eine oder mehrere Beschwerdekammern. Es macht ihre Zusammensetzung
 öffentlich bekannt.
 2 Bei der Bestellung sind die Amtssprachen angemessen zu berücksichtigen.
-3 Die Richter und Richterinnen sind zur Aushilfe in anderen Kammern verpflichtet.
 
-Wer als Mitglied der Beschwerdekammer tätig gewesen ist, kann im gleichen Fall
-nicht als Mitglied der Strafkammer wirken.
 17
 
 6
@@ -431,9 +433,13 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 Strafgerichtsgesetz
 
-Art. 1818
-
 173.71
+
+3 Die Richter und Richterinnen sind zur Aushilfe in anderen Kammern verpflichtet.
+
+Wer als Mitglied der Beschwerdekammer tätig gewesen ist, kann im gleichen Fall
+nicht als Mitglied der Strafkammer wirken.
+Art. 1818
 
 Kammervorsitz
 
@@ -483,7 +489,6 @@ hält.
 
 Sitzung oder am Zirkulationsverfahren mindestens zwei Drittel der Richter und
 Richterinnen jeder betroffenen Kammer teilnehmen. Der Beschluss wird ohne
-Parteiverhandlung gefasst und ist für die Antrag stellende Kammer bei der Beurteilung des Streitfalles verbindlich.
 
 18
 19
@@ -496,19 +501,21 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 7
 
 173.71
-Art. 22
 
 Eidgenössische richterliche Behörden
 
+Parteiverhandlung gefasst und ist für die Antrag stellende Kammer bei der Beurteilung des Streitfalles verbindlich.
+Art. 22
+
 Gerichtsschreiber und Gerichtsschreiberinnen
 
-1 ...20
+1 …20
 2 Die Gerichtsschreiber und Gerichtsschreiberinnen wirken bei der Instruktion der
 
 Fälle und bei der Entscheidfindung mit. Sie haben beratende Stimme.
-3 Sie erarbeiten unter der Verantwortung eines Richters oder einer Richterin Refera-
+3 Sie erarbeiten unter der Verantwortung eines Richters oder einer Richterin Refe-
 
-te und redigieren die Entscheide des Bundesstrafgerichts.
+rate und redigieren die Entscheide des Bundesstrafgerichts.
 4 Sie erfüllen weitere Aufgaben, die ihnen das Reglement überträgt.
 
 Art. 23
@@ -601,34 +608,32 @@ der Bundesstrafgerichtsbarkeit unterstehen, soweit der Bundesanwalt die
 Untersuchung und Beurteilung nicht den kantonalen Behörden übertragen
 hat;
 
+b.28 Verwaltungsstrafsachen, die:
+1. gemäss einem Bundesgesetz der Bundesstrafgerichtsbarkeit unterstehen,
+2. der Bundesrat nach dem Bundesgesetz vom 22. März 197429 über das
+Verwaltungsstrafrecht dem Bundesstrafgericht überwiesen hat;
 b.
 
-Verwaltungsstrafsachen, die der Bundesrat nach dem Bundesgesetz vom
-22. März 197428 über das Verwaltungsstrafrecht dem Bundesstrafgericht überwiesen hat;
+24
+25
 
-c.
+26
+27
+28
+29
 
 Rehabilitationsgesuche, die das Urteil einer Strafgerichtsbehörde des Bundes
 betreffen.
 
-Art. 27
-
-Besetzung
-
-1 Geschäfte, die in die Zuständigkeit der Strafkammer fallen, werden beurteilt:
-
-24
-25
-26
-27
-28
-
 Fassung gemäss Anhang Ziff. 14 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
-Eingefügt durch Anhang Ziff. 14 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 3 des Öffentlichkeitsgesetzes vom 17. Dez. 2004
+(SR 152.3). Fassung gemäss Anhang Ziff. 14 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 152.3
-SR 311.0
+SR 311.0. Heute: nach den Art. 336 und 337.
+Fassung gemäss Anhang Ziff. 5 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
 SR 313.0
 
 9
@@ -636,6 +641,12 @@ SR 313.0
 173.71
 
 Eidgenössische richterliche Behörden
+
+Art. 27
+
+Besetzung
+
+1 Geschäfte, die in die Zuständigkeit der Strafkammer fallen, werden beurteilt:
 
 a.
 
@@ -648,12 +659,12 @@ b.
 in der Besetzung mit drei Richtern, wenn als Sanktion Gefängnis oder
 Zuchthaus von mehr als einem Jahr, aber höchstens zehn Jahren oder eine
 Massnahme mit Freiheitsentzug nach den Artikeln 43, 44 und 100bis des
-Strafgesetzbuches29 in Betracht kommt;
+Strafgesetzbuches30 in Betracht kommt;
 
 c.
 
 in der Besetzung mit fünf Richtern, wenn als Sanktion Zuchthaus von mehr
-als zehn Jahren oder eine Massnahme mit Freiheitsentzug nach Artikel 42
+als zehn Jahren oder eine Massnahme mit Freiheitsentzug nach Artikel 4231
 des Strafgesetzbuches in Betracht kommt.
 
 2 Stellt die Strafkammer in der ursprünglich bestimmten Besetzung fest, dass eine
@@ -681,56 +692,58 @@ Bst. a);
 
 b.
 
-Zwangsmassnahmen und damit zusammenhängende Amtshandlungen, soweit das Bundesgesetz vom 15. Juni 193430 über die Bundesstrafrechtspflege oder ein anderes Bundesgesetz es vorsieht;
+Zwangsmassnahmen und damit zusammenhängende Amtshandlungen,
+soweit das Bundesgesetz vom 15. Juni 193432 über die Bundesstrafrechtspflege oder ein anderes Bundesgesetz es vorsieht;
 
 c.
 
 streitige Ausstandsbegehren gegen den Bundesanwalt sowie gegen eidgenössische Untersuchungsrichter und ihre Gerichtsschreiber;
 
-cbis.31 die Ernennung von Ermittlern und Ermittlerinnen gemäss dem Bundesgesetz vom 20. Juni 200332 über die verdeckte Ermittlung;
-d.
+cbis.33 die Ernennung von Ermittlern und Ermittlerinnen gemäss dem Bundesgesetz vom 20. Juni 200334 über die verdeckte Ermittlung;
 
-29
 30
 31
 32
 33
+34
 
 10
 
-Beschwerden, die ihr das Bundesgesetz vom 22. März 197433 über das Verwaltungsstrafrecht zuweist;
-
-SR 311.0
+SR 311.0. Heute: nach den Art. 59−61.
+Heute: nach Art. 64.
 SR 312.0
 Eingefügt durch Anhang Ziff. 14 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 312.8
-SR 313.0
 
 Strafgerichtsgesetz
 
+d.
+
 173.71
 
-e.34 Beschwerden in internationalen Rechtshilfeangelegenheiten gemäss:
-1. dem Rechtshilfegesetz vom 20. März 198135,
-2. dem Bundesbeschluss vom 21. Dezember 199536 über die Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung von schwerwiegenden Verletzungen des humanitären Völkerrechts,
-3. dem Bundesgesetz vom 22. Juni 200137 über die Zusammenarbeit mit
+Beschwerden, die ihr das Bundesgesetz vom 22. März 197435 über das Verwaltungsstrafrecht zuweist;
+
+e.36 Beschwerden in internationalen Rechtshilfeangelegenheiten gemäss:
+1. dem Rechtshilfegesetz vom 20. März 198137,
+2. dem Bundesbeschluss vom 21. Dezember 199538 über die Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung von schwerwiegenden Verletzungen des humanitären Völkerrechts,
+3. dem Bundesgesetz vom 22. Juni 200139 über die Zusammenarbeit mit
 dem Internationalen Strafgerichtshof,
-4. dem Bundesgesetz vom 3. Oktober 197538 zum Staatsvertrag mit den
+4. dem Bundesgesetz vom 3. Oktober 197540 zum Staatsvertrag mit den
 Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in
 Strafsachen;
 f.
 
-...39
+…41
 
 g.
 
 Anstände betreffend die Zuständigkeit und die innerstaatliche Rechtshilfe,
 soweit ein Bundesgesetz es vorsieht;
 
-gbis.40 Überwachungsanordnungen und Beschwerden, die ihr das Bundesgesetz
-vom 6. Oktober 200041 betreffend die Überwachung des Post- und Fernmeldeverkehrs zuweist;
-h.42 Beschwerden gegen Verfügungen des Bundesverwaltungsgerichts über das
+gbis.42 Überwachungsanordnungen und Beschwerden, die ihr das Bundesgesetz
+vom 6. Oktober 200043 betreffend die Überwachung des Post- und Fernmeldeverkehrs zuweist;
+h.44 Beschwerden gegen Verfügungen des Bundesverwaltungsgerichts über das
 Arbeitsverhältnis seiner Richter und Richterinnen und seines Personals.
 2 Sie führt die Aufsicht über die Ermittlungen der gerichtlichen Polizei und die
 
@@ -742,7 +755,6 @@ Besetzung
 Die Beschwerdekammer entscheidet in der Besetzung mit drei Richtern oder Richterinnen, soweit das Gesetz nicht den Präsidenten oder die Präsidentin als zuständig
 bezeichnet.
 
-34
 35
 36
 37
@@ -751,7 +763,10 @@ bezeichnet.
 40
 41
 42
+43
+44
 
+SR 313.0
 Fassung gemäss Anhang Ziff. 14 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 351.1
@@ -773,19 +788,19 @@ in Kraft seit 1. Jan. 2007 (SR 173.32).
 Eidgenössische richterliche Behörden
 
 3. Abschnitt: Verfahren
-Art. 3043
+Art. 3045
 
 Grundsatz
 
 Das Verfahren vor dem Bundesstrafgericht richtet sich nach dem Bundesgesetz vom
-15. Juni 193444 über die Bundesstrafrechtspflege; ausgenommen sind Fälle von:
+15. Juni 193446 über die Bundesstrafrechtspflege; ausgenommen sind Fälle von:
 a.
 
-Artikel 26 Buchstabe b und 28 Absatz 1 Buchstabe d, in denen das Bundesgesetz vom 22. März 197445 über das Verwaltungsstrafrecht anwendbar ist;
+Artikel 26 Buchstabe b und 28 Absatz 1 Buchstabe d, in denen das Bundesgesetz vom 22. März 197447 über das Verwaltungsstrafrecht anwendbar ist;
 
 b.
 
-Artikel 28 Absatz 1 Buchstabe e, in denen das Bundesgesetz vom 20. Dezember 196846 über das Verwaltungsverfahren sowie die Bestimmungen der
+Artikel 28 Absatz 1 Buchstabe e, in denen das Bundesgesetz vom 20. Dezember 196848 über das Verwaltungsverfahren sowie die Bestimmungen der
 einschlägigen Rechtshilfeerlasse anwendbar sind.
 
 Art. 31
@@ -795,8 +810,8 @@ der Beschwerdekammer
 
 1 Für die Revision, Erläuterung und Berichtigung von Entscheiden der Beschwerde-
 
-kammer gelten die Artikel 121–129 des Bundesgerichtsgesetzes vom 17. Juni 200547
-sinngemäss.48
+kammer gelten die Artikel 121–129 des Bundesgerichtsgesetzes vom 17. Juni 200549
+sinngemäss.50
 2 Nicht als Revisionsgründe gelten Gründe, welche die Partei, die um Revision
 nachsucht, bereits mit einer Beschwerde gegen den Entscheid der Beschwerdekammer hätte geltend machen können.
 
@@ -822,12 +837,12 @@ Inkrafttreten vor dem bisherigen Bundesstrafgericht und der Anklagekammer des
 Bundesgerichts hängig sind.
 2 Hängige Verfahren werden nach neuem Recht weitergeführt.
 
-43
-44
 45
 46
 47
 48
+49
+50
 
 12
 
@@ -847,19 +862,20 @@ Strafgerichtsgesetz
 3 Bis
 
 zum Inkrafttreten der Totalrevision des Bundesrechtspflegegesetzes vom
-16. Dezember 194349 können Entscheide des Bundesstrafgerichts wie folgt angefochten werden:
+16. Dezember 194351 können Entscheide des Bundesstrafgerichts wie folgt angefochten werden:
 a.
 
 Gegen Entscheide der Beschwerdekammer über Zwangsmassnahmen kann
 innert 30 Tagen seit der Eröffnung wegen Verletzung von Bundesrecht beim
 Bundesgericht Beschwerde geführt werden. Das Verfahren richtet sich sinngemäss nach den Artikeln 214–216, 218 und 219 des Bundesgesetzes vom
-15. Juni 193450 über die Bundesstrafrechtspflege.
+15. Juni 193452 über die Bundesstrafrechtspflege.
 
 b.
 
 Gegen Entscheide der Strafkammer kann beim Kassationshof des Bundesgerichts Nichtigkeitsbeschwerde geführt werden. Das Verfahren richtet sich
 nach den Artikeln 268–278bis des Bundesgesetzes vom 15. Juni 1934 über
-die Bundesstrafrechtspflege; Artikel 269 Absatz 2 findet jedoch keine Anwendung. Der Bundesanwalt ist zur Beschwerde berechtigt.
+die Bundesstrafrechtspflege; Artikel 269 Absatz 2 findet jedoch keine
+Anwendung. Der Bundesanwalt ist zur Beschwerde berechtigt.
 
 Art. 34
 
@@ -868,15 +884,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:51
+Datum des Inkrafttretens:53
 Art. 1–14, 15 Abs. 1 Bst. a–d und Abs. 2 und 3, 16–20, 22–24, 32 und 34 sowie die Ziff. 2–6
 des Anhangs: 1. Aug. 2003 in Kraft
 Alle übrigen Bestimmungen: 1. April 2004
 
-49
-
-50
 51
+
+52
+53
 
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
@@ -907,28 +923,28 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 21. März 199752 über Massnahmen zur Wahrung
+1. Bundesgesetz vom 21. März 199754 über Massnahmen zur Wahrung
 der inneren Sicherheit
 Art. 13 Abs. 4
-...
+…
 
-2. Archivierungsgesetz vom 26. Juni 199853
+2. Archivierungsgesetz vom 26. Juni 199855
 Art. 1 Abs. 1 Bst. d
-...
+…
 Art. 4 Abs. 4
-...
+…
 
-3. Garantiegesetz vom 26. März 193454
+3. Garantiegesetz vom 26. März 193456
 Art. 4 Abs. 2
-...
+…
 Art. 5
-...
+…
 Art. 6 Abs. 2
 Betrifft nur den französischen und den italienischen Text.
 
-52
-53
 54
+55
+56
 
 14
 
@@ -944,34 +960,34 @@ Strafgerichtsgesetz
 Art. 8
 1 Betrifft nur den französischen und italienischen Text.
 2 Betrifft nur den italienischen Text.
-3 ...
+3…
 
-4. Verantwortlichkeitsgesetz vom 14. März 195855
+4. Verantwortlichkeitsgesetz vom 14. März 195857
 Art. 1 Abs. 1 Bst. c
-...
+…
 Art. 14 Abs. 5 und 6
-...
+…
 Art. 15 Abs. 1 zweiter Satz und 5bis
-...
+…
 5bis Aufgehoben
 
-5. Bundespersonalgesetz vom 24. März 200056
+5. Bundespersonalgesetz vom 24. März 200058
 Art. 2 Abs. 1 Bst. f
-...
+…
 Art. 3 Abs. 3
-...
+…
 
-6. PKB-Gesetz vom 23. Juni 200057
+6. PKB-Gesetz vom 23. Juni 200059
 Art. 1 Abs. 1 Bst. e
-...
+…
 
-55
-56
 57
+58
+59
 
 SR 170.32. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 172.220.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 172.222.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 172.220.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 2001 707, 2004 5265, 2007 2821. AS 2007 2239 Art. 27].
 
 15
 
@@ -979,7 +995,7 @@ SR 172.222.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass
 
 Eidgenössische richterliche Behörden
 
-7. Bundesrechtspflegegesetz vom 16. Dezember 194358
+7. Bundesrechtspflegegesetz vom 16. Dezember 194360
 Art. 12 Abs. 1 Bst. d, f und g sowie Abs. 2
 d.
 
@@ -994,21 +1010,21 @@ Aufgehoben
 Art. 13 Abs. 4
 Aufgehoben
 Art. 22 Abs. 1 Einleitungssatz
-...
+…
 Art. 23 Einleitungssatz
-...
+…
 Art. 26 Abs. 1
-...
+…
 Art. 27
 Aufgehoben
 
-8. Strafgesetzbuch59
+8. Strafgesetzbuch61
 Art. 340 Ziff. 3
-...
+…
 
-58
+60
 
-59
+61
 
 16
 
@@ -1032,19 +1048,19 @@ Strafgerichtsgesetz
 173.71
 
 Art. 351
-...
+…
 Art. 357
-...
+…
 Art. 372 Ziff. 1 3. Lemma
-...
+…
 Art. 381 Abs. 2
-...
+…
 Art. 394 Bst. a
-...
+…
 
-9. Bundesgesetz vom 15. Juni 193460 über die Bundesstrafrechtspflege
+9. Bundesgesetz vom 15. Juni 193462 über die Bundesstrafrechtspflege
 Ersatz von Ausdrücken
-...
+…
 Art. 1 Abs. 1 Ziff. 1 und 3–6
 3.
 
@@ -1063,9 +1079,9 @@ Aufgehoben
 Art. 7–11
 Aufgehoben
 Art. 12
-...
+…
 
-60
+62
 
 SR 312.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
@@ -1080,25 +1096,25 @@ Aufgehoben
 Art. 18 Abs. 3 zweiter Satz
 Aufgehoben
 Art. 18bis
-...
+…
 Art. 27 Abs. 6
-...
+…
 Art. 38 Abs. 1
-...
+…
 Gliederungstitel vor Art. 99
 Betrifft nur den französischen und den italienischen Text.
 Art. 99
-...
+…
 Art. 102 Abs. 2
-...
+…
 Art. 106 Abs. 1bis
-...
+…
 Gliederungstitel vor Art. 120
-...
+…
 Art. 120
-...
+…
 Art. 120bis
-...
+…
 
 18
 
@@ -1107,53 +1123,53 @@ Strafgerichtsgesetz
 173.71
 
 Art. 121 zweiter Satz
-...
+…
 Art. 122 Abs. 3
-...
+…
 Gliederungstitel vor Art. 125
 Aufgehoben
 Art. 126
-...
+…
 Art. 127
-...
+…
 Art. 128–134
 Aufgehoben
 Art. 135
 Aufgehoben
 Art. 136
-...
+…
 Art. 162
 Aufgehoben
 Art. 169 Abs. 2
-...
+…
 Art. 181
-...
+…
 Art. 212 Abs. 1
-...
+…
 
 19
 
 173.71
 Art. 213
-...
+…
 Art. 216
-...
+…
 Art. 219 Abs. 1 und 2
-...
+…
 Ziff. II (Art. 220–228)
 Aufgehoben
 Art. 229 Einleitungssatz und Ziff. 4
-...
+…
 Art. 232 Abs. 1 und 3
-...
+…
 Art. 233
-...
+…
 Art. 234
-...
+…
 Art. 236
-...
+…
 Art. 239 Abs. 1
-...
+…
 Art. 244
 Aufgehoben
 Art. 264
@@ -1169,32 +1185,32 @@ Strafgerichtsgesetz
 173.71
 
 Gliederungstitel vor Art. 279
-...
+…
 Art. 279
-...
+…
 
-10. Bundesgesetz vom 22. März 197461 über das Verwaltungsstrafrecht
+10. Bundesgesetz vom 22. März 197463 über das Verwaltungsstrafrecht
 Ersatz von Ausdrücken
-...
+…
 3 Betrifft nur den französischen und den italienischen Text.
 
 Art. 41 Abs. 2
-...
+…
 Art. 43 Abs. 2
-...
+…
 Art. 83 Abs. 2
 Aufgehoben
 Art. 93 Abs. 2
-...
+…
 
-11. Militärstrafgesetz vom 13. Juni 192762
+11. Militärstrafgesetz vom 13. Juni 192764
 Art. 223 Abs. 1 und 2
-...
+…
 Art. 232b Bst. b
-...
+…
 
-61
-62
+63
+64
 
 SR 313.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 321.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -1205,33 +1221,33 @@ SR 321.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-12. Militärstrafprozess vom 23. März 197963
+12. Militärstrafprozess vom 23. März 197965
 Art. 21
-...
+…
 Art. 136 Abs. 2
-...
+…
 
-13. Rechtshilfegesetz vom 20. März 198164
+13. Rechtshilfegesetz vom 20. März 198166
 Art. 48 Abs. 2
-...
+…
 
-14. Bundesgesetz vom 22. Juni 200165 über die Zusammenarbeit
+14. Bundesgesetz vom 22. Juni 200167 über die Zusammenarbeit
 mit dem internationalen Strafgerichtshof
 Art. 19 Abs. 4 erster Satz
-...
+…
 Art. 20 Abs. 2 vierter Satz
-...
+…
 
-15. Bundesbeschluss vom 21. Dezember 199566 über die
+15. Bundesbeschluss vom 21. Dezember 199568 über die
 Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung
 von schwerwiegenden Verletzungen des humanitären Völkerrechts
 Art. 12 Abs. 2
-...
+…
 
-63
-64
 65
 66
+67
+68
 
 22
 
@@ -1244,34 +1260,34 @@ Strafgerichtsgesetz
 
 173.71
 
-16. Bundesgesetz vom 7. Oktober 199467 über kriminalpolizeiliche
+16. Bundesgesetz vom 7. Oktober 199469 über kriminalpolizeiliche
 Zentralstellen des Bundes
 Art. 4 Abs. 2
-...
+…
 
-17. Seeschifffahrtsgesetz vom 23. September 195368
+17. Seeschifffahrtsgesetz vom 23. September 195370
 Art. 15 Abs. 1
 Betrifft nur den französischen und den italienischen Text.
 
-18. Bundesgesetz vom 6. Oktober 200069 betreffend die Überwachung
+18. Bundesgesetz vom 6. Oktober 200071 betreffend die Überwachung
 des Post- und Fernmeldeverkehrs
 Art. 7 Abs. 1 Bst. a
-...
+…
 
-19. Strahlenschutzgesetz vom 22. März 199170
+19. Strahlenschutzgesetz vom 22. März 199172
 Art. 46 Abs. 1
 Betrifft nur den französischen und den italienischen Text.
 
-20. Bundesgesetz vom 8. Juni 192371 betreffend die Lotterien und die
+20. Bundesgesetz vom 8. Juni 192373 betreffend die Lotterien und die
 gewerbsmässigen Wetten
 Art. 51
-...
+…
 
-67
-68
 69
 70
 71
+72
+73
 
 SR 360. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 747.30
@@ -1285,11 +1301,11 @@ SR 935.51. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-21. Kautionsgesetz vom 4. Februar 191972
+21. Kautionsgesetz vom 4. Februar 191974
 Art. 20 Abs. 1
 Betrifft nur den französischen und den italienischen Text.
 
-72
+74
 
 24
 
