@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordonnance du 5 avril 2006 sur les finances de la Confédération (OFC)"
 short: "OFC"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20060501-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.01
 
 (OFC)
-du 5 avril 2006 (Etat le 25 avril 2006)
+du 5 avril 2006 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 7 octobre 2005 sur les finances de la Confédération (LFC)1,
@@ -54,7 +54,11 @@ la Régie fédérale des alcools;
 
 c.
 
-le fonds pour les grands projets ferroviaires.
+le fonds pour les grands projets ferroviaires;
+
+d.3
+
+le fonds d’infrastructure.
 
 Art. 3
 
@@ -63,6 +67,22 @@ Annexe des comptes annuels
 
 L’annexe des comptes annuels contient des données complémentaires concernant
 notamment:
+
+RO 2006 1295
+1
+RS 611.0
+2
+RS 171.10
+3
+Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+1
+
+611.01
+
+Gestion financière
+
 a.
 
 les modifications des principes comptables et des principes d’évaluation ainsi que les répercussions de ces modifications;
@@ -70,18 +90,6 @@ les modifications des principes comptables et des principes d’évaluation ains
 b.
 
 les risques et la gestion des risques;
-
-RO 2006 1295
-1
-RS 611.0
-2
-RS 171.10
-
-1
-
-611.01
-
-Gestion financière
 
 c.
 
@@ -97,7 +105,10 @@ les garanties et engagements financiers;
 
 f.
 
-les participations de la Confédération à des entreprises ou à des établissements (tableau des participations).
+les participations de la Confédération à des entreprises ou à des établissements (tableau des participations);
+
+g.4 les provisions;
+h.5 les régularisations dans le temps.
 
 Chapitre 2
 Section 1
@@ -139,6 +150,12 @@ Contenu et structure des plans financiers
 1 Les plans financiers indiquent en particulier les conséquences financières présu-
 
 mées:
+
+4
+5
+
+2
+
 a.
 
 des actes, des arrêtés financiers et des engagements ayant force exécutoire;
@@ -147,7 +164,16 @@ b.
 
 des projets adoptés par le premier conseil;
 
+Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+Finances de la Confédération - O
+
 c.
+
+611.01
 
 des messages du Conseil fédéral à l’Assemblée fédérale.
 
@@ -159,8 +185,6 @@ planification financière que si leur portée financière peut être évaluée.
 mettre une comparaison avec le budget et le compte d’Etat.
 4 Ils donnent pour chaque domaine des indications sur:
 
-2
-
 a.
 
 les bases juridiques;
@@ -168,10 +192,6 @@ les bases juridiques;
 b.
 
 les buts et les stratégies;
-
-Finances de la Confédération - O
-
-611.01
 
 c.
 
@@ -217,11 +237,29 @@ Art. 7
 Plan financier de la législature
 (art. 19 LFC)
 
-La Chancellerie fédérale et l’Administration fédérale des finances (Administration
+1 La Chancellerie fédérale et l’Administration fédérale des finances (Administration
+
 des finances) assurent conjointement la coordination par objet et par échéance des
 grandes lignes de la politique gouvernementale et du plan financier de la législature
-(art. 146, al. 2, LParl3).
+(art. 146, al. 2, LParl6).
+2 En règle générale, le Conseil fédéral soumet à l’Assemblée fédérale les arrêtés
+
+financiers pluriannuels et périodiques de grande portée au plus tard six mois après le
+message sur le programme de la législature.7
+
+6
+7
+
+RS 171.10
+Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+3
+
+611.01
 Art. 8
+
+Gestion financière
 
 Scénarios prévisionnels
 (art. 19 LFC)
@@ -237,17 +275,6 @@ trois niveaux étatiques et des assurances sociales.
 3 Ils montrent les tendances prévisibles avec leurs conséquences financières ainsi
 
 que les mesures de gestion ou de correction requises.
-
-3
-
-RS 171.10
-
-3
-
-611.01
-
-Gestion financière
-
 Art. 9
 
 Plafond des dépenses
@@ -290,14 +317,19 @@ l’Assemblée fédérale, libérer des crédits d’engagement jusqu’à concu
 
 d’accorder pendant l’exercice budgétaire certaines prestations financières jusqu’à
 concurrence du crédit voté.
+
+4
+
+Finances de la Confédération - O
+
 Art. 11
+
+611.01
 
 Exception à l’obligation de requérir un crédit d’engagement
 (art. 21, al. 1, LFC)
 
 1 Il n’est pas requis de crédit d’engagement:
-
-4
 
 a.
 
@@ -312,11 +344,7 @@ b.
 
 pour l’engagement d’employés.
 
-Finances de la Confédération - O
-
 Art. 12
-
-611.01
 
 Evaluation et justification des demandes
 (art. 22 LFC)
@@ -349,7 +377,7 @@ arrêté fédéral spécial, soit dans le cadre du budget ou de ses suppléments
 2 Les demandes de crédits d’engagement pour des biens-fonds ou des constructions
 
 se fondent sur l’ordonnance de l’Assemblée fédérale du 18 juin 2004 concernant la
-soumission des demandes de crédits d’engagement destinés à l’acquisition de biensfonds ou à des constructions4.
+soumission des demandes de crédits d’engagement destinés à l’acquisition de biensfonds ou à des constructions8.
 3 En
 
 l’absence de dispositions découlant d’actes spéciaux, l’Administration des
@@ -363,6 +391,17 @@ Liste des projets, ouverture de crédits
 
 projets établie selon un schéma déterminé. L’Administration des finances détermine
 le schéma.
+
+8
+
+RS 611.051
+
+5
+
+611.01
+
+Gestion financière
+
 2 A moins que l’acte portant ouverture du crédit ne déclare expressément le Conseil
 
 fédéral compétent, les départements décident des montants à débloquer sur les crédits-cadres. Les départements peuvent déléguer cette compétence aux services qui
@@ -375,9 +414,6 @@ Contrôle des engagements
 1 Lorsqu’elle contrôle l’utilisation du crédit d’engagement, l’unité administrative
 
 établit systématiquement:
-
-4
-
 a.
 
 le solde du crédit;
@@ -386,14 +422,6 @@ b.
 
 l’état des dépenses engagées, mais non encore liquidées, et leurs échéances
 probables;
-
-RS 611.051
-
-5
-
-611.01
-
-Gestion financière
 
 c.
 
@@ -433,12 +461,16 @@ urgence qui ne permettent exceptionnellement pas d’attendre la décision de la
 requiert ultérieurement, suivant la procédure ordinaire, l’approbation de
 l’Assemblée fédérale.
 
+6
+
+Finances de la Confédération - O
+
 Section 3
-
-Budget et suppléments
-
 Art. 18
 
+611.01
+
+Budget et suppléments
 Etablissement du budget et procédure budgétaire
 (art. 29 LFC)
 
@@ -461,14 +493,7 @@ tenir compte des objectifs budgétaires de l’Assemblée fédérale.
 
 personnel) les directives techniques régissant la procédure applicable aux demandes
 budgétaires.
-
-6
-
-Finances de la Confédération - O
-
 Art. 19
-
-611.01
 
 Principes
 (art. 31 et 57, al. 4, LFC)
@@ -492,19 +517,27 @@ c.
 l’annualité: l’exercice budgétaire coïncide avec l’année civile. Les crédits
 inutilisés expirent à la fin de l’exercice budgétaire.
 
-d.
-
-la spécialité: les charges et les revenus ainsi que les dépenses d’investissement et les recettes d’investissement sont présentés par unité administrative, par groupe spécifique du plan comptable et, lorsque cela paraît indiqué,
-par mesure et selon leur affectation. L’Administration des finances décide de
-la structure des crédits dans le projet de message après avoir consulté le
-département responsable. Les crédits ouverts ne peuvent être affectés qu’aux
-dépenses pour lesquelles ils ont été autorisés.
-
+d.9 la spécialité: les charges et les revenus ainsi que les dépenses d’investissement et les recettes d’investissement sont présentés par unité administrative, par groupe spécifique du plan comptable général et, lorsque cela paraît
+indiqué, par mesure et selon leur affectation. L’Administration des finances
+décide de la structure des crédits dans le projet de message après avoir
+consulté le département responsable. Les crédits ouverts ne peuvent être
+affectés qu’aux dépenses pour lesquelles ils ont été autorisés.
 2 Si
 
 plusieurs unités administratives participent au financement d’un projet, il
 importe de désigner une unité responsable. Celle-ci est chargée de présenter le
 budget global.
+
+9
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+7
+
+611.01
+
+Gestion financière
 
 3 Les principes régissant l’établissement des comptes (art. 54) s’appliquent par ana-
 
@@ -531,13 +564,6 @@ b.
 du budget.
 3 Le crédit global est un crédit budgétaire dont l’affectation n’est définie qu’en termes généraux; il est notamment destiné à assurer l’exécution d’engagements nombreux, à financer l’acquisition de matériel par les services centraux d’achat ou à
 faciliter la gestion des crédits.
-
-7
-
-611.01
-
-Gestion financière
-
 4 La cession de crédit est l’attribution à certaines unités administratives, par le
 
 Conseil fédéral ou un service désigné par lui, de crédits partiels à faire valoir sur un
@@ -548,12 +574,21 @@ fédéral par le biais des décisions concernant le budget et ses suppléments, 
 6 Le dépassement de crédit est l’utilisation d’un crédit budgétaire ou d’un crédit
 
 supplémentaire au-delà du montant autorisé par l’Assemblée fédérale.
+7 Le report de crédit permet au Conseil fédéral de reporter à l’année suivante des
+
+crédits budgétaires ouverts par l’Assemblée fédérale qui n’ont pas été entièrement
+utilisés.10
 Art. 21
 
 Evaluation et justification des demandes budgétaires
 (art. 32 LFC)
 
 Les demandes des unités administratives doivent satisfaire aux exigences suivantes:
+
+10
+
+8
+
 a.
 
 elles doivent présenter une évaluation rigoureuse des charges et des dépenses d’investissement présumées ainsi que des revenus et des recettes
@@ -568,16 +603,23 @@ c.
 
 elles doivent indiquer les bases de calcul et les causes d’incertitude;
 
-d.
+Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
 
-elles doivent consigner l’ensemble des charges et des dépenses d’investissement attendues lorsque des projets s’étendent au-delà de l’exercice budgétaire.
+Finances de la Confédération - O
+
+d.
 
 Art. 22
 
+611.01
+
+elles doivent consigner l’ensemble des charges et des dépenses d’investissement attendues lorsque des projets s’étendent au-delà de l’exercice budgétaire.
 Examen des demandes budgétaires
 (art. 32 et 58 LFC)
 
 1 L’Administration des finances et l’Office du personnel vérifient si les demandes
+
 des unités administratives respectent les principes énoncés à l’art. 12, al. 4, LFC et
 sont conformes aux directives et aux exigences édictées aux art. 18 et 21.
 2 Ils s’emploient à éliminer les divergences autant que possible directement avec les
@@ -595,14 +637,7 @@ l’adoption du projet de budget par le Conseil fédéral.
 
 sement, mais ne disposent pas de base légale au moment de l’établissement du budget, sont indiqués dans le message concernant le budget dans une liste ad hoc en tant
 que crédits bloqués.
-
-8
-
-Finances de la Confédération - O
-
 Art. 24
-
-611.01
 
 Crédits supplémentaires
 (art. 33 et 34 LFC)
@@ -628,6 +663,13 @@ charges ou des dépenses d’investissement ne peut être ajournée jusqu’à l
 
 charges ou des dépenses d’investissement ne peut être ajournée jusqu’à la décision
 de la Délégation des finances.
+
+9
+
+611.01
+
+Gestion financière
+
 Art. 26
 
 Report de crédits
@@ -660,13 +702,6 @@ supplémentaire, un report de crédit ou un dépassement de crédit.
 
 pales bases de calcul (prix, quantité, cours de change, etc.). La demande indique
 pourquoi:
-
-9
-
-611.01
-
-Gestion financière
-
 a.
 
 la charge ou la dépense d’investissement ne pouvait être prévue à temps;
@@ -703,7 +738,13 @@ Principes
 
 a.
 
+10
+
 l’universalité: toutes les opérations financières et tous les éléments comptables doivent être enregistrés intégralement et par période;
+
+Finances de la Confédération - O
+
+611.01
 
 b.
 
@@ -731,9 +772,6 @@ Date de la comptabilisation
 (art. 38 LFC)
 
 La comptabilisation doit avoir lieu:
-
-10
-
 a.
 
 pour les livraisons de marchandises et les prestations de service: pendant la
@@ -747,16 +785,13 @@ c.
 
 pour les autres impôts: pendant la période comptable où naît l’obligation;
 
-Finances de la Confédération - O
-
 d.
-
-Art. 30
-
-611.01
 
 pour les subventions: pendant la période comptable où naît l’obligation de
 verser la subvention.
+
+Art. 30
+
 Remboursements
 (art. 38 LFC)
 
@@ -771,7 +806,13 @@ Conservation des pièces justificatives
 Les unités administratives conservent les pièces justificatives avec la comptabilité
 pendant dix ans. Les unités administratives dont les prestations sont assujetties à la
 taxe sur la valeur ajoutée conservent tous les documents relatifs aux objets immobiliers pendant vingt ans.
+
+11
+
+611.01
 Art. 32
+
+Gestion financière
 
 Tenue des comptes des unités administratives
 (art. 38 LFC)
@@ -798,12 +839,6 @@ conforme dans les grandes lignes à l’aperçu général présenté dans l’an
 L’Administration des finances en fixe les détails selon les impératifs de la gestion
 financière.
 
-11
-
-611.01
-
-Gestion financière
-
 Section 2
 
 Inventaires
@@ -816,9 +851,10 @@ Inventaires
 1 Les unités administratives tiennent un inventaire comptable et un inventaire maté-
 
 riel et les tiennent à jour.
-2 L’inventaire comptable indique les immobilisations, les réserves et les stocks ins-
+2 L’inventaire comptable indique les immobilisations et les stocks inscrits à l’actif,
 
-crits à l’actif, tandis que l’inventaire matériel contient les immobilisations, les réserves et les stocks non inscrits à l’actif.
+tandis que l’inventaire matériel contient les immobilisations et les stocks non inscrits
+à l’actif.11
 3 Un inventaire matériel est en règle générale tenu pour les collections et les objets
 
 d’art.
@@ -833,13 +869,21 @@ Immeubles
 L’inventaire matériel et l’inventaire comptable des biens immobiliers indiquent tous
 les immeubles, constructions et installations (y compris les droits distincts et permanents sur des immeubles, les mines, les parts de copropriété d’un immeuble, les
 constructions mobilières et les installations militaires).
+11
+
+12
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+Finances de la Confédération - O
 
 Section 3
-
-Contrôle interne
-
 Art. 36
 
+611.01
+
+Contrôle interne
 Système de contrôle interne
 (art. 39 LFC)
 
@@ -852,41 +896,92 @@ Contrôle des finances et après consultation des départements.
 3 Les directeurs des unités administratives sont responsables de l’introduction, de
 
 l’utilisation et de la supervision du système de contrôle dans leur domaine de compétence.
-Art. 37
+Art. 3712
 
-Signature des pièces justificatives et des mandats de paiement
+Signature des pièces justificatives
 (art. 39 LFC)
 
-1 Les pièces justificatives et les mandats de paiement adressés à la comptabilité cen-
+1 Les pièces justificatives émanant de tiers ou d’autres unités administratives sont
 
-trale en faveur de tiers ou d’unités administratives dans le cadre de la facturation des
-prestations ou de la prise en charge par un crédit budgétaire d’une autre unité sont
-visés par deux personnes.
-
-12
-
-Finances de la Confédération - O
-
-611.01
-
-2 Une seule signature suffit pour:
+visées par deux personnes; l’Administration des finances peut autoriser les représentations étrangères à munir leurs pièces justificatives d’une seule signature.
+2 Une signature suffit:
 
 a.
 
-viser les factures dont le montant est inférieur à 500 francs par transaction;
+lorsque la commande et la facturation sont gérées par un système électronique, pour autant:
+1. que la commande soit visée par deux personnes,
+2. que le système procède à l’ajustement entre la commande et la facture,
+et
+3. que les écarts de quantités et de prix ne dépassent pas les marges de
+tolérance;
 
 b.
 
-attester que la comptabilisation a eu lieu (timbre attestant la comptabilisation).
+lorsque l’acquisition d’une prestation fait l’objet d’une convention avec une
+autre unité administrative;
 
-3 La signature électronique est valable. L’Administration des finances édicte, en
+c.
 
-accord avec l’Unité de stratégie informatique de la Confédération et le Contrôle des
-finances, des directives sur les exigences techniques requises.
-4 La personne qui signe les pièces justificatives atteste ce faisant leur régularité et
+lorsque le montant total de la facture ne dépasse pas 500 francs.
+
+3 L’Administration des finances édicte, en accord avec le Contrôle des finances, des
+
+directives sur les marges de tolérance au sens de l’al. 2, let. a, ch. 3.
+4 Aucune signature n’est exigée lorsque les conditions énumérées à l’al. 2, let. a,
+
+sont remplies et que de surcroît la livraison:
+a.
+
+est vérifiée par le système qui en saisit la valeur et le volume, et
+
+b.
+
+fait partie intégrante de l’ajustement électronique entre la commande et la
+facture.
+
+5 La personne qui signe les pièces justificatives atteste ce faisant leur régularité et
 
 leur exactitude.
-5 La personne qui signe les mandats de paiement atteste ce faisant leur régularité.
+
+12
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+13
+
+611.01
+
+Gestion financière
+
+Art. 37a13
+
+Signature en cas d’autorisation d’exécuter des ordres de paiement
+et de bonification entre unités administratives
+(art. 39 LFC)
+
+1 L’autorisation donnée à la comptabilité centrale d’exécuter des mandats de paie-
+
+ment en faveur de tiers ou des ordres de bonification en faveur d’autres unités administratives requiert la double signature.
+2 Lorsque les bonifications entre unités administratives sont gérées par un système
+
+électronique, une approbation des justificatifs par le bénéficiaire de la prestation
+suffit.
+3 La personne qui signe les mandats de paiement atteste ce faisant leur régularité.
+4 La compétence d’autoriser l’exécution de mandats de paiement peut être déléguée
+
+à un centre de services de l’administration fédérale.
+Art. 37b14
+
+Approbation par voie électronique et autorisation d’exécuter
+des ordres de paiement entre unités administratives
+(art. 39 LFC)
+
+1 L’approbation et l’autorisation d’exécuter données par voie électronique pour les
+
+justificatifs, les mandats de paiement et les ordres de bonification entre unités administratives sont assimilées à la signature manuscrite.
+2 L’Administration des finances édicte, en accord avec l’Unité de stratégie informatique de la Confédération et le Contrôle des finances, des directives sur les exigences
+techniques requises.
 
 Art. 38
 
@@ -911,7 +1006,22 @@ valider et signer les mandats de paiement.
 
 signer les mandats de paiement doivent être communiqués à l’Administration des
 finances.
+
+13
+14
+
+14
+
+Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+Finances de la Confédération - O
+
 Art. 39
+
+611.01
 
 Signature et confirmation des comptes annuels
 (art. 39 LFC)
@@ -927,18 +1037,10 @@ le compte annuel de la Confédération a été établi et clôturé conformémen
 dispositions légales et qu’il fournit une présentation conforme à la réalité de l’état de
 la fortune, des finances et des revenus.
 
-13
-
-611.01
-
-Gestion financière
-
 Section 4
-
-Transparence des coûts
-
 Art. 40
 
+Transparence des coûts
 Comptabilité analytique
 (art. 40, al. 1 à 3, LFC)
 
@@ -983,7 +1085,12 @@ b.
 peuvent être attribuées à un bénéficiaire de prestations et être influencées par
 ce dernier;
 
+15
+
+611.01
 c.
+
+Gestion financière
 
 ont un caractère commercial.
 
@@ -991,12 +1098,6 @@ ont un caractère commercial.
 3 La prestation est calculée au coût complet. Pour les coûts de logement, est facturé
 
 en règle générale un loyer correspondant aux conditions du marché.
-
-14
-
-Finances de la Confédération - O
-
-611.01
 
 Section 5
 Gestion par mandat de prestations et enveloppe budgétaire
@@ -1048,19 +1149,19 @@ accord avec l’Administration des finances, une demande à l’intention de l�
 2 La constitution et l’utilisation des réserves générales ou affectées doivent être pré-
 
 sentées et justifiées dans le compte d’Etat.
+
+16
+
+Finances de la Confédération - O
+
 Art. 46
+
+611.01
 
 Annulation des réserves affectées
 (art. 46, al. 1, let. a, LFC)
 
 Le solde des réserves affectées non utilisé à l’issue du projet est annulé.
-
-15
-
-611.01
-
-Gestion financière
-
 Art. 47
 
 Utilisation des réserves générales
@@ -1079,11 +1180,9 @@ L’Administration des finances peut édicter des directives concernant la const
 l’utilisation et le plafonnement des réserves.
 
 Section 6
-
-Autres dispositions
-
 Art. 49
 
+Autres dispositions
 Sûretés
 (art. 39 LFC)
 
@@ -1104,10 +1203,7 @@ c.
 
 de garanties bancaires;
 
-d.
-
-de reconnaissances de dette ou de cédules hypothécaires;
-
+d.15 de cédules hypothécaires et d’hypothèques;
 e.
 
 de polices d’assurance sur la vie ayant une valeur de rachat;
@@ -1127,12 +1223,21 @@ Gestion des risques
 1 Les départements et la Chancellerie fédérale gèrent les risques dans leur domaine
 
 de compétence selon les directives du Conseil fédéral.
+15
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+17
+
+611.01
+
+Gestion financière
+
 2 En principe, la Confédération assume le risque pour les dommages causés à son
 
 patrimoine et supporte les conséquences de son activité.
 3 L’Administration des finances édicte des directives sur:
-
-16
 
 a.
 
@@ -1141,10 +1246,6 @@ la conclusion de contrats d’assurance dans des cas particuliers;
 b.
 
 la prise en charge contractuelle de la responsabilité civile pour les dommages à des tiers;
-
-Finances de la Confédération - O
-
-611.01
 
 c.
 
@@ -1180,9 +1281,32 @@ Leasing
 cela est nécessaire pour une utilisation économique des moyens financiers.
 2 L’Administration des finances règle les détails dans des directives.
 
+Art. 52a16
+
+Collaboration avec des partenaires privés
+(«Public Private Partnership»)
+(art. 39 et 57 LFC)
+
+1 Dans l’accomplissement des tâches, les unités administratives examinent, s’il y a
+
+lieu, la possibilité de collaborer à plus long terme, sur des bases contractuelles, avec
+des partenaires privés.
+2 L’Administration des finances règle les détails dans des directives.
+
+16
+
+18
+
+Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+Finances de la Confédération - O
+
 Chapitre 4
 Section 1
 Art. 53
+
+611.01
 
 Etablissement des comptes
 Normes et principes
@@ -1216,11 +1340,6 @@ a.
 l’importance: il convient de présenter toutes les informations nécessaires
 pour permettre une appréciation rapide et complète de l’état de la fortune,
 des finances et des revenus;
-17
-
-611.01
-
-Gestion financière
 
 b.
 
@@ -1236,11 +1355,9 @@ d.
 le produit brut: l’art. 19, al. 1, let. a, est applicable par analogie.
 
 Section 2
-
-Bilan et évaluation
-
 Art. 55
 
+Bilan et évaluation
 Principes régissant l’établissement du bilan
 (art. 49 LFC)
 
@@ -1257,6 +1374,12 @@ l’Administration des finances.
 
 des finances édicte les conditions auxquelles l’inscription à
 l’actif ou au passif peut à titre exceptionnel être effectuée de façon groupée.
+19
+
+611.01
+
+Gestion financière
+
 Art. 56
 
 Seuils déterminants pour l’inscription à l’actif ou au passif
@@ -1278,18 +1401,17 @@ c.
 pour les immobilisations incorporelles: à partir de 100 000 francs.
 
 2 Des provisions doivent être constituées à partir d’un montant de 500 000 francs.
-3 Une limitation dans le temps est fixée:
+3 Des régularisations dans le temps sont opérées:17
 
 a.
 
 dans le domaine propre de l’administration: à partir d’un montant de
 100 000 francs;
 
-b.
-
-dans le domaine des subventions: à partir d’un montant de 500 000 francs en
-accord avec l’Administration des finances.
-
+b.18 dans le domaine des subventions: à partir d’un montant d’un million de
+francs, en accord avec l’Administration des finances;
+c.19 dans le domaine des recettes fiscales: à partir d’un montant d’un million de
+francs.
 Art. 57
 
 Principes d’évaluation
@@ -1298,13 +1420,6 @@ Principes d’évaluation
 1 Les éléments de fortune et engagements de même nature sont regroupés en classes.
 
 Les mêmes principes d’évaluation sont applicables à l’intérieur d’une même classe.
-
-18
-
-Finances de la Confédération - O
-
-611.01
-
 2 Pour autant que la loi ou l’ordonnance ne comportent aucune réglementation,
 
 l’Administration des finances établit:
@@ -1316,15 +1431,36 @@ b.
 
 les paramètres applicables à l’évaluation, en particulier la durée d’utilisation.
 
-Art. 58
+Art. 5820
 
 Participations importantes
 (art. 50, al. 2, let. b, LFC)
 
 Les participations sont considérées comme importantes si elles représentent au
-moins 20 % et si les capitaux propres (valeur calculée selon la méthode de la mise
-en équivalence) s’élèvent à 100 millions de francs au moins.
+moins 20 % et si la part détenue par la Confédération dans le capital propre (valeur
+de mise en équivalence) s’élève à 100 millions de francs au moins.
+
+17
+18
+19
+20
+
+20
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+Finances de la Confédération - O
+
 Art. 59
+
+611.01
 
 Amortissements et réévaluations
 (art. 51 LFC)
@@ -1361,20 +1497,19 @@ L’Administration des finances fixe la manière dont les informations qui doive
 présentées dans l’annexe des comptes annuels sont collectées et élaborées.
 
 Section 3
-Art. 61
 
 Modes de financement spéciaux
+
+Art. 6121
+
 Fonds spéciaux
 (art. 52 LFC)
 
-Les fonds spéciaux sont inscrits au bilan sous le capital propre.
+1 En règle générale, les fonds spéciaux sont inscrits au bilan sous le capital propre.
+2 Ils sont inscrits au bilan sous les capitaux de tiers lorsque l’unité administrative
 
-19
-
-611.01
-
-Gestion financière
-
+compétente ne peut exercer aucune influence sur la façon dont les moyens financiers
+sont utilisés, ni sur la date à laquelle ils sont utilisés.
 Art. 62
 
 Financements spéciaux
@@ -1386,7 +1521,18 @@ crites au bilan sous le capital propre lorsque la loi laisse expressément une m
 manœuvre quant aux modalités et au moment de leur utilisation.
 2 Dans les autres cas, elles sont inscrites au bilan sous les capitaux de tiers.
 
-Art. 635
+21
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+21
+
+611.01
+
+Gestion financière
+
+Art. 63
 
 Fonds de tiers et cofinancements
 (art. 54 LFC)
@@ -1443,19 +1589,69 @@ aux services qui lui sont subordonnés.
 
 plus être réalisée, l’organe compétent statue sur l’utilisation des fonds.
 
-5
+Section 422
+Art. 64a
 
-20
+Compte consolidé
+Exclusion de la consolidation
+(art. 55, al. 2, let. a, LFC)
 
-Application sous réserve de l’approbation de la Délégation des finances.
+La caisse de pensions de la Confédération PUBLICA est exclue de la présentation
+consolidée des comptes.
+
+22
+
+22
+
+Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
 
 Finances de la Confédération - O
+
+Art. 64b
+
+611.01
+
+Principes régissant l’établissement du compte
+(art. 55, al. 3, LFC)
+
+Les principes fixés à l’art. 54 et les dispositions régissant l’établissement du bilan et
+l’évaluation (art. 55 à 60) s’appliquent par analogie au compte consolidé.
+Art. 64c
+
+Normes d’établissement du compte
+(art. 55, al. 3, LFC)
+
+1 L’établissement
+
+du compte consolidé obéit aux normes IPSAS (International
+Public Sector Accounting Standards).
+
+2 L’annexe 3 règle:
+
+a.
+
+les différences par rapport aux normes IPSAS;
+
+b.
+
+les normes complémentaires dans la mesure où des normes IPSAS font
+défaut.
+
+3 Les différences et normes complémentaires au sens de l’al. 2 sont justifiées en
+
+annexe du compte consolidé.
+Art. 64d
+
+Rapports
+(art. 55, al. 3, LFC)
+
+L’Administration des finances prépare, à l’intention du Conseil fédéral, le rapport
+sur le compte consolidé et règle les détails dans des directives.
 
 Chapitre 5
 Section 1
 Art. 65
-
-611.01
 
 Tâches et compétences de l’administration fédérale
 Opérations de paiement et tenue de caisses
@@ -1480,6 +1676,12 @@ Tenue de caisses
 
 fonctionnement du service le requiert. L’Administration des finances accorde les
 avances de caisse nécessaires.
+23
+
+611.01
+
+Gestion financière
+
 2 L’encaisse est limitée au strict nécessaire. Toutes les disponibilités sont conservées
 
 en lieu sûr.
@@ -1489,14 +1691,16 @@ faite des biens déposés par des associations et des commissions du personnel d
 Confédération ainsi que des biens confiés aux représentations suisses à l’étranger.
 
 Section 2
-Art. 67
 
 Encaissement et exécution forcée
+
+Art. 67
+
 Délais de paiement et mises en demeure
 (art. 57 LFC)
 
 Les délais de paiement et les mises en demeure sont régis par l’art. 12, al. 2 à 4, de
-l’ordonnance générale du 8 septembre 2004 sur les émoluments6.
+l’ordonnance générale du 8 septembre 2004 sur les émoluments23.
 Art. 68
 
 Office central d’encaissement
@@ -1507,16 +1711,6 @@ Office central d’encaissement
 de recouvrer les créances par la voie judiciaire et de réaliser les actes de défaut de
 biens. Elle peut autoriser d’autres unités administratives à accomplir ces tâches dans
 leur domaine.
-6
-
-RS 172.041.1
-
-21
-
-611.01
-
-Gestion financière
-
 2 Les tribunaux fédéraux assurent eux-mêmes l’encaissement dans leur domaine.
 3 Lorsque la mise en demeure reste sans effet, l’unité administrative charge l’Office
 
@@ -1537,12 +1731,20 @@ l’Administration des finances, elles peuvent engager des poursuites en vue de 
 
 Confédération ou contre elle incombent à l’Administration des finances.
 
+23
+
+24
+
+RS 172.041.1
+
+Finances de la Confédération - O
+
 Section 3
-
-Trésorerie
-
 Art. 70
 
+611.01
+
+Trésorerie
 Collecte et rémunération des fonds
 (art. 60 LFC)
 
@@ -1554,6 +1756,38 @@ ration.
 cés auprès de la Confédération, à moins qu’ils ne soient fixés par voie législative,
 réglementaire ou contractuelle. Elle tient compte, ce faisant, de l’état du marché
 ainsi que de la nature et de la durée des avoirs.
+Art. 70a24
+
+Risques de change
+(art. 60 LFC)
+
+1 En
+
+règle générale, lorsqu’en raison d’un crédit d’engagement, des paiements
+doivent être effectués en une monnaie étrangère, l’Administration des finances
+assure les risques de change si:
+a.
+
+la somme totale des paiements excède l’équivalent de 50 millions de francs,
+
+b.
+
+une partie au moins des paiements est imputée aux décisions de crédit des
+années suivantes, et
+
+c.
+
+le montant des paiements annuels est connu à l’avance ou peut être planifié.
+
+2 Lorsque les paiements totalisent 20 à 50 millions de francs, l’unité administrative
+
+compétente décide de l’assurance selon le principe d’économie, en accord avec
+l’Administration des finances.
+3 En règle générale, l’assurance est mise en place immédiatement après l’ouverture
+
+du crédit d’engagement par l’Assemblée fédérale.
+4 L’Administration des finances règle les détails dans des directives.
+
 Art. 71
 
 Créances périmées
@@ -1570,13 +1804,18 @@ vraisemblable sa qualité de propriétaire.
 
 dix ans, qui suivent l’échéance.
 
-22
+24
 
-Finances de la Confédération - O
+Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
 
-Art. 72
+25
 
 611.01
+
+Gestion financière
+
+Art. 72
 
 Caisse d’épargne du personnel fédéral
 (art. 60 LFC)
@@ -1625,6 +1864,8 @@ Exécution
 1 L’Administration des finances est chargée d’exécuter la présente ordonnance.
 2 Elle édicte des directives, notamment:
 
+26
+
 a.
 
 sur la procédure applicable aux demandes budgétaires (art. 18, al. 3);
@@ -1646,17 +1887,11 @@ e.
 
 sur le système de contrôle interne (art. 36, al. 2);
 
-f.
-
-sur les exigences techniques relatives à la signature électronique (art. 37,
-al. 3);
-
-23
+Finances de la Confédération - O
 
 611.01
 
-Gestion financière
-
+f.25 sur les marges de tolérance et les exigences techniques relatives à l’approbation par voie électronique et à l’autorisation d’exécuter des ordres de paiement (art. 37, al. 3, et 37b);
 g.
 
 sur les paiements entre les unités administratives (art. 41);
@@ -1675,10 +1910,8 @@ j.
 
 sur la prise en charge des risques et le règlement des sinistres (art. 50, al. 3);
 
-k.
-
-sur la conclusion de contrats de leasing (art. 52, al. 2);
-
+k.26 sur la conclusion de contrats de leasing (art. 52, al. 2) et sur la collaboration
+avec des partenaires privés (art. 52a, al. 2);
 l.
 
 sur la possibilité d’effectuer l’inscription à l’actif et au passif de façon groupée (art. 55, al. 3);
@@ -1693,37 +1926,58 @@ o.
 sur la présentation des informations dans l’annexe des comptes annuels
 (art. 60);
 
+obis.27sur les rapports relatifs au compte consolidé (art. 64d);
 p.
 
-sur l’encaissement et l’exécution forcée (art. 67 à 69).
+sur l’encaissement et l’exécution forcée (art. 67 à 69);
 
+q.28 sur l’assurance contre les risques de change (art. 70a).
 Art. 76
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération7 est abrogée.
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération29 est abrogée.
 Art. 77
 
 Modification du droit en vigueur
 
 L’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration8 est modifiée comme suit:
+l’administration30 est modifiée comme suit:
 Art. 7, al. 3
 Abrogé
+25
+26
+27
+28
+29
+30
+
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15]
+RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite
+ordonnance.
+
+27
+
+611.01
+
+Gestion financière
+
 Art. 33
 ...
 Art. 78
 
 Disposition transitoire
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération9 reste applicable:
-
-7
-8
-9
-
-24
-
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération31 reste applicable:
 a.
 
 à l’exécution du dernier budget et des ses suppléments adoptés avant l’entrée
@@ -1733,60 +1987,64 @@ b.
 
 au projet, à la diffusion et à la réception du compte d’Etat correspondant.
 
-[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
-annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15]
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
-[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
-annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15]
-
-Finances de la Confédération - O
-
 Art. 79
-
-611.01
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2006.
 
-25
+31
+
+28
+
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15]
 
 Actif
 
+29
+
+32
+
+109
+
+107
+
+104
+
+102
+
+20
+
 2
-Charges de
-personnel
+
+Capitaux de tiers
+
+Passif
+Charges de personnel
 
 30
 
-26
-
-Amortissements
-
-Charges de fonctionnement et
-autres charges
-d’exploitation
-Charges liées à
-l’armement
-
-Charges
-
 43
 
+42
+
+41
+
+40
+
+4
+50
+
+5
+
 Produits divers
+
+Compensations
 
 55
 
 54
-
-Taxes
-
-42
-
-50
-
-5
 
 Patentes et conces- 52
 sions
@@ -1795,52 +2053,46 @@ Revenus fiscaux
 
 Revenus
 
-41
+Nouvelle teneur selon le ch. II, al. 1 de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
 
-40
+Amortissements
 
-4
+Charges de biens
+et services et
+charges
+d’exploitation
+Charges liées à
+l’armement
+
+Charges
 
 Compte de résultats
 3
 
-Engagements
-courants
-Engagements finan- 31
+200 Engagements courants
+201 Engagements finan- 31
 ciers à court terme
-Comptes de régularisation passifs
-Provisions à court
+Placements financiers 204 Passifs de régularisaà court terme
+tion
+Actifs de régularisa- 205 Provisions à court
 32
+tion
 terme
-Engagements financiers à long terme
-Provisions à long
-terme
-
-Engagements
-
-Passif
-
-102 Placements financiers 204
-à court terme
-104 Comptes de régulari- 205
-sation actifs
-107 Placements financiers 206
-à long terme
-109 Créances envers des 208
-fonds affectés enregistrées sous les
+Placements financiers 206 Engagements finanà long terme
+ciers à long terme
+Créances sur des
+208 Provisions à long
+fonds affectés enreterme
+gistrés sous les
 capitaux de tiers
 209 Engagements envers 33
-des fonds affectés,
+des fonds affectés
 enregistrés sous les
 capitaux de tiers
 
-Patrimoine
-20
-financier
-100 Disponibilités et pla- 200
-cements à court terme
+Patrimoine financier
+100 Liquidités et placements à court terme
 101 Créances
-201
 
 10
 
@@ -1850,7 +2102,7 @@ Bilan
 
 Plan comptable général de la Confédération (classification par nature)
 
-Gestion financière
+Finances de la Confédération - O
 
 Participations
 
@@ -1861,7 +2113,7 @@ incorporelles
 
 Immobilisations
 corporelles et
-provisions
+stocks
 
 Dépenses
 d’investissement
@@ -1882,12 +2134,12 @@ participations
 Remboursement
 de prêts
 
-Diminution des
-immobilisations
+Aliénation
+d’immobilisations
 incorporelles
 
-Diminution des
-immobilisations
+Aliénation
+d’immobilisations
 corporelles
 
 Recettes
@@ -1895,28 +2147,38 @@ d’investissement
 
 Compte des investissements
 
-Annexe 1
+Annexe 132
 (art. 33)
 
 611.01
 
-Actif
-
-2
-
-Passif
-
-3
-
-27
-
-146 Contributions à des
-investissements
+30
 
 145 Participations
 
 144 Prêts
 
+141 Stocks
+142 Immobilisations
+incorporelles
+
+140 Immobilisations
+corporelles
+
+Capital propre
+
+Passif
+34
+
+3
+
+290 Fonds affectés
+enregistrés sous le
+capital propre
+35
+291 Fonds spéciaux
+292 Réserves provenant
+d’enveloppes budgétaires
 295 Réserves destinées à 36
 la revalorisation
 296 Réserves destinées à
@@ -1924,67 +2186,64 @@ la réévaluation
 299 Excédent/découvert 38
 du bilan
 
-Patrimoine adminis- 29 Capital propre
-34
+Patrimoine adminis- 29
 tratif
-140 Immobilisations
-290 Ressources affectées
-corporelles
-de fonds enregistrées
-sous le capital propre
-35
-141 Stock
-291 Fonds spécial
-142 Immobilisations
-292 Réserves provenant
-incorporelles
-d’enveloppes budgétaires
 
 14
 
-1
+2
+
+Actif
 
 Bilan
 
-Finances de la Confédération - O
+1
+
+Gestion financière
+
+4
 
 Charges extraordinaires
 
 48
 
-Revenus extraordinaires
-
-59
-
-Prélèvements de
-58
-fonds affectés,
-enregistrés sous les
-capitaux de tiers
-
-5
-
 Attributions à des 45
 fonds affectés
-enregistrées sous
-les capitaux de
-tiers
-Charges de
-transfert
-
-Revenus
-Produits financiers 56
-
-4
+enregistrés sous les
+capitaux de tiers
+Charges de transfert
 
 Charges financiè- 44
 res
 
 Charges
 
+5
+
+Revenus extraordinaires
+
+Prélèvements de
+58
+fonds affectés
+enregistrés sous les
+capitaux de tiers
+59
+
+Revenus financiers 56
+
+Revenus
+
 Compte de résultats
 
+68
+
+69
+
 Report au bilan
+
+66
+
+6
 
 Dépenses
 d’investissement
@@ -1996,14 +2255,6 @@ des investissements
 Dépenses
 d’investissement
 
-69
-
-68
-
-66
-
-6
-
 Report au bilan
 
 Recettes
@@ -2011,7 +2262,7 @@ d’investissement
 extraordinaires
 
 Remboursement
-des contributions à
+de contributions à
 des investissements
 
 Recettes
@@ -2023,12 +2274,13 @@ Compte des investissements
 
 611.01
 
-Gestion financière
+Finances de la Confédération - O
 
-Annexe 2
+Annexe 233
 (art. 53, al. 2)
 
-Différences par rapport aux normes IPSAS
+Compte de la Confédération:
+différences par rapport aux normes IPSAS
 N°
 
 IPSAS
@@ -2040,67 +2292,57 @@ Différence
 1
 
 Principe du fait générateur
-(comptabilité basée sur
-l’exercice).
-
 1.1
+(comptabilité basée sur l’exercice;
+accrual accounting).
 
 Les acomptes pour les marchandises, les prestations et le matériel
 d’armement sont comptabilisés au
 moment du paiement avec effet sur
-les résultats.
+les résultats (principe de la
+comptabilité de caisse; cash
+accounting).
 
-1.2.
+1.2
 
-Les recettes de l’impôt fédéral
-direct sont comptabilisées au
-moment où elles sont versées à la
-Confédération par les cantons
-(principe de la comptabilité de
-caisse).
+La rémunération au titre de la
+retenue d’impôt UE est comptabilisée au moment où elle est versée
+à la Confédération (principe de
+la comptabilité de caisse; cash
+accounting).
 
 2
 
-Le tableau des flux de trésorerie
-présente la trésorerie et les
-équivalents de trésorerie.
+Le compte de financement englobe la trésorerie et les équivalents de trésorerie.
 
 2.1
 
-Le tableau des flux de trésorerie
-présente en outre les créances et
-les engagements courants.
+Le compte de financement inclut
+en outre les créances et les engagements courants.
 
 2
 
-Présentation du compte des
-2.2
-mouvements de capitaux sur trois
-niveaux: activités opérationnelles,
-d’investissement, de financement.
+Présentation du compte de finan- 2.2
+cement sur trois niveaux: activités
+opérationnelles, d’investissement,
+de financement.
 
 Pas de séparation entre activités
-opérationnelles et
-d’investissement, présentation
-séparée des opérations extraordinaires (art. 7 LFC).
-
-3
-
-Extraordinaire signifie «résultant
-d’événements ou d’opérations
-clairement distincts des activités
-ordinaires de l’entité, dont on ne
-prévoit pas qu’ils se reproduisent
-de manière fréquente ou régulière
-et qui ne relèvent pas du contrôle
-ou de l’influence de l’entité».
-
-3
-
-Caractère extraordinaire compris
-selon les dispositions du frein à
-l’endettement (art. 13, al. 2, et 15,
+opérationnelles et d’investissement, présentation séparée des
+opérations extraordinaires (art. 7
 LFC).
+
+15
+
+Instruments financiers: présentation
+
+15
+
+Présentation nette: en cas
+d’emprunt, agios et disagios sont
+regroupés en une rubrique unique
+et comptabilisés en tant que charge
+ou réduction de charge.
 
 17
 
@@ -2116,11 +2358,16 @@ Le matériel d’armement et de
 protection civile n’est pas inscrit à
 l’actif.
 
-28
+33
+
+Nouvelle teneur selon le ch. II, al. 1 de l'O du 5 déc. 2008, en vigueur depuis le 1er janv.
+2009 (RO 2008 6455).
+
+31
 
 611.01
 
-Finances de la Confédération - O
+Gestion financière
 
 N°
 
@@ -2135,20 +2382,223 @@ Différence
 L’information sectorielle applique 18.1 Les indications relatives aux
 le principe du fait générateur
 domaines d’activité suivent une
-(comptabilité basée sur
+(comptabilité basée sur l’exercice;
 optique basée sur le financement.
-l’exercice).
+accrual accounting).
 
 18
 
 Les résultats ainsi que les actifs et 18.2 Les valeurs figurant au bilan ne
 engagements proportionnels sont
-sont pas présentées par
-présentés par secteur.
-département et par domaine
-d’activité.
+sont pas présentées par départeprésentés par secteur.
+ment et par domaine d’activité.
 
-Normes complémentaires
+23
+
+Revenus de transactions sans
+contre-prestation imputable.
+
+23.1 Les revenus de l’impôt fédéral
+direct sont comptabilisés au
+moment où ils sont versés à la
+Confédération par les cantons
+(principe de la comptabilité de
+caisse; cash accounting).
+23.2 Les revenus de la taxe
+d’exemption de l’obligation de
+servir sont comptabilisés au
+moment où ils sont versés à la
+Confédération par les cantons
+(principe de la comptabilité de
+caisse; cash accounting).
+
+25
+
+Prestations en faveur des employés.
+
+25
+
+Les engagements au titre de la
+prévoyance figurent en annexe
+sous les engagements conditionnels (renonciation à l’inscription
+au bilan).
+
+Compte de la Confédération: normes complémentaires
+Objet
+
+Norme
+
+Evaluation des instruments
+financiers en général
+
+Directives de la Commission 25 mars 2004
+fédérale des banques sur les
+dispositions des art. 23 à 27
+de l’ordonnance sur les banques régissant l’établissement
+des comptes (DEC-CFB) du
+14 décembre 1994
+
+Postes stratégiques dans
+le domaine des instruments
+financiers dérivés
+
+Ch. 23b DEC-CFB
+
+32
+
+Etat
+
+31 décembre 1996
+
+611.01
+
+Finances de la Confédération - O
+
+Objet
+
+Norme
+
+Etat
+
+Evaluation des immobilisations incorporelles
+
+Norme comptable internatio- 31 mars 2004
+nale IAS 38, Immobilisations
+incorporelles
+
+33
+
+611.01
+
+Gestion financière
+
+Annexe 334
+(art. 64c, al. 2)
+
+Compte consolidé de la Confédération:
+différences par rapport aux normes IPSAS
+N°
+
+IPSAS
+
+N°
+
+Différence
+
+1
+
+Principe du fait générateur
+1.1
+(comptabilité basée sur l’exercice;
+accrual accounting).
+
+Les acomptes pour les marchandises, les prestations et le matériel
+d’armement sont comptabilisés au
+moment du paiement avec effet sur
+les résultats (principe de la
+comptabilité de caisse; cash
+accounting).
+
+1.2
+
+La rémunération au titre de la
+retenue d’impôt UE est comptabilisée au moment où elle est versée
+à la Confédération (principe de la
+comptabilité de caisse; cash
+accounting).
+
+6
+
+Le critère du contrôle définit la
+consolidation.
+
+6
+
+La consolidation obéit aux principes définis à l’art. 55 LFC.
+
+15
+
+Instruments financiers: présentation
+
+15
+
+Présentation nette: en cas
+d’emprunt, agios et disagios sont
+regroupés en une rubrique unique
+et comptabilisés en tant que charge
+ou réduction de charge.
+
+17
+
+Condition de l’inscription à
+l’actif: utilité économique ou
+utilité potentielle pour
+l’accomplissement des tâches
+publiques (potentiel de service).
+
+17
+
+Le matériel d’armement et de
+protection civile n’est pas inscrit à
+l’actif.
+
+18
+
+Les résultats ainsi que les actifs et 18.2 Les valeurs figurant au bilan ne
+engagements proportionnels sont
+sont pas présentées.
+présentés par secteur.
+
+34
+
+Introduite par le ch. II, al. 2 de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+34
+
+611.01
+
+Finances de la Confédération - O
+
+N°
+
+IPSAS
+
+N°
+
+Différence
+
+23
+
+Revenus de transactions sans
+contre-prestation imputable.
+
+23.1 Les revenus de l’impôt fédéral
+direct sont comptabilisés au
+moment où ils sont versés à la
+Confédération par les cantons
+(principe de la comptabilité de
+caisse; cash accounting).
+23.2 Les revenus de la taxe
+d’exemption de l’obligation de
+servir sont comptabilisés au
+moment où ils sont versés à la
+Confédération par les cantons
+(principe de la comptabilité de
+caisse; cash accounting).
+
+25
+
+Prestations en faveur des employés.
+
+25
+
+Les engagements au titre de la
+prévoyance figurent en annexe
+sous les engagements conditionnels (renonciation à l’inscription
+au bilan).
+
+Compte consolidé de la Confédération: normes complémentaires
 Objet
 
 Norme
@@ -2158,45 +2608,39 @@ Etat
 Evaluation des instruments
 financiers en général
 
-Directives de la Commission
+Directives de la Commission 25 mars 2004
 fédérale des banques sur les
-dispositions des art. 23 à 27,
-de l’ordonnance du 17 mai
-1972 sur les banques, OB,10
-régissant l’établissement des
-comptes (DEC-CFB) du
+dispositions des art. 23 à 27
+de l’ordonnance sur les banques régissant l’établissement
+des comptes (DEC-CFB) du
 14 décembre 1994
-
-25 mars 2004
+Norme comptable internatio- 1er janvier 2005
+nale IAS 39, Instruments
+financiers: comptabilisation
+et évaluation
 
 Postes stratégiques dans le
 domaine des instruments
 financiers dérivés
 
 Ch. 23b DEC-CFB
+Norme comptable internationale IAS 39, Instruments
+financiers: comptabilisation
+et évaluation
 
-31 décembre 1996
-
-Evaluation des engagements Norme comptable interen matière de prévoyance et nationale IAS 19, Avantages
-d’autres prestations au
-du personnel
-personnel
 Evaluation des immobilisations incorporelles
 
-10
+Norme comptable internatio- 31 mars 2004
+nale IAS 38, Immobilisations
+incorporelles
 
-16 décembre 2004
+31 décembre 1996
+1er janvier 2005
 
-Norme comptable inter31 mars 2004
-nationale IAS 38,
-Immobilisations incorporelles
-
-RS 952.02
-
-29
+35
 
 611.01
 
-30
+36
 
 Gestion financière
