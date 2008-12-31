@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.720"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20237/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4658"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Vom Eidgenössischen Departement des Innern genehmigt am 4. Februar 2008.
 SG 832.700.
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 832.720
 
@@ -136,7 +136,7 @@ des Betrages für volle Verpflegung nach Art. 11 Abs. 2 AHVV selber zu
 tragen.
 
 3
-1. 1. 2008 78
+1. 1. 2009 81
 
 832.720
 
@@ -212,7 +212,7 @@ Abs. 1 gilt sinngemäss auch für die Vergütung der Kosten für Hilfe,
 Pflege und Betreuung in Nachtstrukturen.
 
 5
-1. 1. 2008 78
+1. 1. 2009 81
 
 832.720
 
@@ -236,11 +236,10 @@ Tages- und Nachtstrukturen nach § 17 sind den medizinischen Behandlungsorten im
 
 iii. hilfsmittel und hilfsgeräte
 Anspruch
-§ 19. Bezügerinnen und Bezüger von Ergänzungsleistungen haben
+§ 19.3) Bezügerinnen und Bezüger von Ergänzungsleistungen haben
 im Rahmen von Art. 14 Abs. 1 lit. f ELG Anspruch auf die Vergütung
-der Anschaffungskosten oder der Mietkosten der in der Liste des Wirtschafts- und Sozialdepartements aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die Hilfsmittel und
-Hilfsgeräte, für die nur die Mietkosten vergütet werden, sind in der
-Liste zu bezeichnen.
+der Anschaffungskosten oder der Mietkosten der in der Liste des Departements für Wirtschaft, Soziales und Umwelt aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die
+Hilfsmittel und Hilfsgeräte, für die nur die Mietkosten vergütet werden, sind in der Liste zu bezeichnen.
 2
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben zudem
 Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
@@ -254,15 +253,19 @@ im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die
 Hilfsmittel nicht aufgrund der Bestimmungen der AHV, der IV oder
 der Krankenversicherung abgegeben bzw. vergütet werden. Bei den
-Hilfsgeräten gemäss Liste des Wirtschafts- und Sozialdepartements
-werden die Mietkosten nur für die Hauspflege vergütet.
+Hilfsgeräten gemäss Liste des Departements für Wirtschaft, Soziales
+und Umwelt werden die Mietkosten nur für die Hauspflege vergütet.
 5
 Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung des Hilfsmittels einfach und zweckmässig ist.
 6
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und
 Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+3)
 
 6
+
+§ 19 Abs. 1 geändert durch § 3 Ziff. 110 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 Krankheits- und Behindertenkosten. V
 
@@ -286,11 +289,11 @@ Wirksamkeit
 § 21. Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit
 der Änderung des Gesetzes über die Einführung des Bundesgesetzes
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen
-(EG/ELG) vom 7. November 2007 wirksam.3)
+(EG/ELG) vom 7. November 2007 wirksam.4)
 
-3)
+4)
 
 Wirksam seit 1. 1. 2008.
 
 7
-1. 1. 2008 78
+1. 1. 2009 81
