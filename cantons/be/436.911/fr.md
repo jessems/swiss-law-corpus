@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/113459/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -178,6 +178,20 @@ règlement est porté à la connaissance de la Direction de l’instruction publ
 2 Le droit de porter le titre de professeur ou de professeure s’éteint en cas de cessation de l’activité à la
 
 Haute école pédagogique.
+Art. 10a [Introduit le 17. 12. 2008]
+Assurance collective pour indemnités journalières en cas de maladie pour les collaborateurs et
+collaboratrices rétribués par des contributions de tiers
+1 La Haute école pédagogique peut conclure une assurance collective pour indemnités journalières en
+
+cas de maladie pour les collaborateurs et collaboratrices dont le traitement est financé par des
+contributions de tiers.
+2 Si une assurance collective pour indemnités journalières en cas de maladie est conclue, les coûts
+
+doivent être financés au moyen du compte de contributions de tiers correspondant.
+3 La participation à la prime est la même pour les collaborateurs et les collaboratrices dont le traitement
+
+est financé par des contributions de tiers que pour les collaborateurs et collaboratrices dont le traitement
+est financé par des fonds publics.
 3.2 Enseignants et enseignantes
 Art. 11
 Mandat
@@ -215,6 +229,7 @@ développement. La décharge est proportionnelle au volume de leur activité dan
 mandat, s’ils travaillent à des projets de recherche ou de développement.
 Art. 12a [Introduit le 28. 6. 2006]
 Taux d’occupation des enseignants et des enseignantes pratiquant une forme d’enseignement particulière
+
 1 Les enseignants et les enseignantes pratiquant une forme d’enseignement particulière peuvent être
 
 engagés à un taux d’occupation fluctuant dans une fourchette de 20 pour cent.
@@ -230,7 +245,6 @@ relatives au taux d’occupation.
 temps de travail annuel, c’est le taux d’occupation effectif actuel à l’intérieur de la fourchette qui est
 déterminant.
 Art. 13
-
 Exigences
 Les enseignants et les enseignantes qui ne remplissent pas les conditions énoncées à l’article 21, alinéa
 1 LHEP [RSB 436.91] peuvent être engagés s’ils
@@ -289,9 +303,9 @@ l’indemnisation peut être financée par des fonds de tiers.
 
 Art. 16
 Fin de l’engagement
-1 Les enseignants et les enseignantes ainsi que l’autorité de nomination peuvent résilier par écrit
+1 Les enseignants et les enseignantes ainsi que l’autorité d'engagement [Teneur du 15. 10. 2008] peuvent
 
-l’engagement pour la fin d’un semestre, moyennant un préavis de trois mois.
+résilier par écrit l’engagement pour la fin d’un semestre, moyennant un préavis de trois mois.
 2 Les parties peuvent s’entendre sur un autre terme ou délai de préavis que ceux mentionnés à l’alinéa 1.
 
 Art. 17
@@ -299,12 +313,11 @@ Départ à la retraite
 1 Les enseignants et les enseignantes prennent en règle générale leur retraite au plus tard à la fin du
 
 semestre au cours duquel ils atteignent l’âge de 65 ans.
-2 Dans des cas motivés, l’autorité de nomination peut autoriser un enseignant ou une enseignante à
+2 Dans des cas motivés, l’autorité d'engagement [Teneur du 15. 10. 2008] peut autoriser un enseignant ou
 
-prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l’âge de 65 ans.
+une enseignante à prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l’âge de 65 ans.
 Art. 18
 Congés de recherche ou de formation
-
 1. Principe et compétence
 1 Des congés de recherche ou de formation sont accordés afin que les enseignants et les enseignantes
 
@@ -380,7 +393,6 @@ Art. 23
 1 Si un congé de recherche ou de formation doit être ajourné pour un juste motif, la durée d’attente avant
 
 le prochain congé peut être réduite en conséquence.
-
 2 Si un congé de recherche ou de formation doit être avancé pour un juste motif, la durée d’attente avant
 
 le prochain congé peut être prolongée en conséquence.
@@ -465,7 +477,6 @@ Exigences
 
 étudiante dans une haute école.
 Art. 28
-
 Mandat
 1. Maîtres assistants et maîtres assistantes, assistants et assistantes scientifiques
 1 Les maîtres assistants et maîtres assistantes ainsi que les assistants et les assistantes scientifiques
@@ -503,8 +514,8 @@ Durée de l’engagement
 des assistantes scientifiques est limitée à six ans.
 2 La durée totale des engagements en tant que maître assistant ou maître assistante et assistant ou
 
-assistante scientifique est de dix ans au plus. L’autorité de nomination peut, pour de justes motifs,
-prolonger la durée de l’engagement de deux ans au plus.
+assistante scientifique est de dix ans au plus. L’autorité d'engagement [Teneur du 15. 10. 2008] peut, pour
+de justes motifs, prolonger la durée de l’engagement de deux ans au plus.
 3 La durée de l’engagement en tant qu’assistant ou assistante auxiliaire est de trois ans au plus.
 
 Art. 31
@@ -544,7 +555,6 @@ Classement
 1 Le classement des formateurs et des formatrices en établissement avec mandat élargi est fixé
 
 conformément aux dispositions de la législation sur le personnel.
-
 2 Une indemnité de 350 francs par semaine de stage est versée aux formateurs et aux formatrices en
 
 établissement avec mandat de base qui s’occupent totalement de l’encadrement d’un étudiant ou d’une
@@ -600,6 +610,7 @@ Art. 36
 
 disciplines ayant trait à la formation ou un diplôme intermédiaire d’une haute école spécialisée dans des
 domaines dans lesquels aucune formation universitaire n’est proposée.
+
 2 Avant l’obtention du diplôme de la Haute école pédagogique germanophone, il faut avoir achevé ses
 
 études dans les disciplines spécialisées au sens de l’alinéa 1 en ayant obtenu un master ou un diplôme
@@ -617,7 +628,6 @@ deuxième spécialité en tant que branche secondaire ou minor avec au moins 60 
 2. [Introduit le 28. 6. 2006]
 Art. 37 [Teneur du 12. 3. 2008]
 3. Pédagogie curative scolaire
-
 1 Est admis aux études quiconque
 
 a
@@ -695,7 +705,6 @@ Sur proposition de la Direction d’école, le conseil de l’école édicte un 
 contenu et de l’organisation la procédure permettant de déterminer les aptitudes. Ce règlement requiert
 l’approbation de la Direction de l’instruction publique.
 5. Indemnisation des membres du conseil de l’école
-
 Art. 41
 1 L’indemnité journalière des membres du conseil de l’école qui disposent du droit de vote et ne sont pas
 
@@ -752,6 +761,7 @@ Quorum et prise de décision
 Art. 45
 Règlement
 Le conseil de l’école édicte un règlement concernant la commission de recours, qui fixe en particulier son
+
 mode de travail et qui est approuvé par la Direction de l’instruction publique.
 8. Plan de développement, financement
 8.1 Plan de développement de la Haute école pédagogique
@@ -765,7 +775,6 @@ du plan financier du canton.
 prend en considération le développement des institutions suisses de formation à ce degré, en particulier
 celui des hautes écoles pédagogiques.
 Art. 47
-
 Convention de prestations
 1 La convention de prestations entre la Direction de l’instruction publique et la Haute école pédagogique
 
@@ -810,6 +819,7 @@ Art. 51
 1 Les taxes d’examen perçues pour une filière d’études achevée sans répétition d’examen ne doivent pas
 
 excéder un montant total de 500 francs.
+
 2 Les taxes perçues pour les différents examens sont fixées dans les règlements d’études.
 3 Si un candidat ou une candidate retire à temps son inscription à l’examen, la taxe d’examen lui est
 
@@ -823,7 +833,6 @@ Cours préparatoire aux formations de base
 
 Art. 53
 Examen d'admission
-
 La taxe perçue pour l’examen d’admission s’élève à 200 francs.
 Art. 54
 Procédure servant à déterminer les aptitudes
@@ -833,9 +842,6 @@ Auditeurs et auditrices
 Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours des formations de base
 pour lesquels elles manifestent un intérêt. Ils s’acquittent de 50 francs par heure de cours hebdomadaire
 sur un semestre, mais de 600 francs par semestre au plus.
-2
-3
-
 Art. 56
 Formation continue du corps enseignant
 Le conseil de l’école fixe les taxes pour la formation continue du corps enseignant. Le règlement requiert
@@ -864,6 +870,7 @@ Taxe de mise en congé
 l’article 33, alinéa 3 LHEP [RSB 436.91].
 Art. 59
 Exemption de taxes
+
 Les étudiants et les étudiantes immatriculés dans une autre haute école et qui étudient en même temps à
 la Haute école pédagogique dans le cadre d’une convention sont exemptés des taxes d’inscription et
 d’immatriculation, de la taxe d’études et de la redevance pour les institutions sociales et culturelles.
@@ -873,7 +880,6 @@ Le conseil de l’école édicte un règlement pour chaque legs et fondation non
 59 LHEP [RSB 436.91], en le portant à la connaissance de la Direction de l’instruction publique.
 9. Dispositions transitoires et dispositions finales
 Art. 60
-
 Profil requis des enseignants et des enseignantes
 Les enseignants et les enseignantes qui étaient engagés jusqu’ici dans les instituts de formation du corps
 enseignant, à la section du «Höheres Lehramt» de l’Université de Berne ou à la «Zentralstelle für
@@ -914,6 +920,7 @@ corps enseignant et le Centre de formation continue du corps enseignant de langu
 (Zentralstelle für die Lehrerinnen- und Lehrfortbildung) (RSB 430.210.42),
 3. Ordonnance du 21 août 1985 concernant l’Ecole normale de pédagogie spécialisée pour la partie
 germanophone du canton de Berne (RSB 430.210.511),
+
 4. Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für Schulische Heilpädagogik
 (RSB 430.210.71, seulement en allemand),
 5. Ordonnance du 22 novembre 1977 sur la formation, les examens et le brevet de maître de
@@ -925,7 +932,6 @@ Abrogation d’arrêtés du Conseil-exécutif
 Les arrêtés du Conseil-exécutif suivants sont abrogés:
 1. Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität; Abteilung für das Höhere
 Lehramt, Vergütungen für Lehrpraktika,
-
 2. Regierungsratsbeschluss 2570 vom 29. August 2001 über die Genehmigung der
 Aufsichtskommission des Institutes für Lehrerinnen- und Lehrerbildung Pädagogisches
 Ausbildungszentrum NMS,
@@ -961,8 +967,13 @@ ROB 06–77; en vigueur dès le 1. 9. 2006
 12.3.2008 O
 ROB 08–37; en vigueur dès le 1. 6. 2008
 Dispositions transitoires
+
 1. Les demandes d’exercer une activité annexe soumise à autorisation, déposées par des
 enseignants ou des enseignantes avant le 1er juin 2008, relèvent de la compétence de l’Office de
 l’enseignement supérieur.
 2. Les soldes horaires antérieurs au 1er juin 2008 peuvent faire l’objet d’une indemnisation
 financière selon l’article 15a.
+15.10.2008 O
+ROB 08–114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
+17.12.2008 O
+ROB 09–12 (II.); O sur l'Université (OUni); en vigueur dès le 1. 1. 2009
