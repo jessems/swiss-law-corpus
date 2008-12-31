@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "427.11"
-title: "Reglement für die Hochschule für Wirtschaft Freiburg"
+title: "Reglement für die Hochschule für Wirtschaft Freiburg --> 432.12.53"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26407/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/26410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5772"
 format: "pdf"
 ---
@@ -36,8 +36,11 @@ auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
+
 Stellung
+
 1 Die Hochschule für Wirtschaft Freiburg (HSW) ist eine Fachhochschule,
+
 die Hochschulausbildungen in den Bereichen Wirtschaft und
 Dienstleistungen anbietet.
 2 Sie ist Teil der Fachhochschule Freiburg für Technik und Wirtschaft
@@ -49,6 +52,8 @@ Ziele der Schule
 1 Die HSW vergibt den geschützten Titel «Betriebsökonomin FH» bzw.
 
 «Betriebsökonom FH».
+2 Die Lehrpläne, Arbeitsprogramme und -methoden beruhen auf drei
+allgemeinen Zielen:
 
 1
 
@@ -56,30 +61,25 @@ Hochschule für Wirtschaft – R
 
 427.11
 
-2
-
-Die Lehrpläne, Arbeitsprogramme und -methoden beruhen auf drei
-allgemeinen Zielen:
 a) Erarbeitung wissenschaftlich fundierten und praxisorientierten
 Fachwissens;
 b) Vertiefung der Allgemeinbildung;
-c) Denkschulung und Förderung der Kreativität zum Zweck einer
-besseren und rationelleren Arbeits- und Entscheidungsplanung.
+c) Denkschulung und Förderung der Kreativität zum Zweck einer besseren
+und rationelleren Arbeits- und Entscheidungsplanung.
 2. Allgemeine Organisation der Ausbildung
 Art. 3
-
 Ausbildungswege
-
 1 Die HSW bietet zwei Ausbildungswege an:
-
 a) eine Vollzeitausbildung;
 b) eine berufsbegleitende Ausbildung.
 2 Die Ausbildungswege werden nach den Bestimmungen des Bundes und
 dieses Reglements organisiert.
 Art. 4
+
 Ausbildungsdauer
-Die Ausbildung, einschliesslich der Prüfungszeit, dauert sechs Semester
-für die Vollzeitausbildung und acht Semester für die berufsbegleitende
+
+Die Ausbildung, einschliesslich der Prüfungszeit, dauert sechs Semester für
+die Vollzeitausbildung und acht Semester für die berufsbegleitende
 Ausbildung.
 Art. 5
 Zweisprachiger Abschluss
@@ -97,22 +97,30 @@ Fächer, instrumentale Fächer, allgemeinbildende Fächer) einen Teil des
 Unterrichts in der Zweitsprache (Deutsch oder Französisch).
 2 Die Bewertung ist für alle Studierenden einheitlich, unabhängig von ihrer
 Muttersprache.
+Art. 6
+
+Lehrplan und Unterrichtsprogramm
+
+1 Der Lehrplan wird nach den Anforderungen des Bundes erstellt.
+
 2
 
 Hochschule für Wirtschaft – R
 
 427.11
 
-Art. 6
-Lehrplan und Unterrichtsprogramm
-1 Der Lehrplan wird nach den Anforderungen des Bundes erstellt.
 2 Das Unterrichtsprogramm legt die allgemeinen Ziele und die Stoffpläne
+
 der einzelnen im Lehrplan festgelegten Ausbildungsfächer fest.
 3 Der Lehrplan und das Unterrichtsprogramm werden vom Direktor der
 HSW erstellt.
 Art. 7
+
 Wahlfächer
-1 Die Studierenden sind verpflichtet, Kurse zu einzelnen Aspekten aus
+
+1 Die
+
+Studierenden sind verpflichtet, Kurse zu einzelnen Aspekten aus
 Bereichen
 wie
 Allgemeine
@@ -121,10 +129,10 @@ Unternehmensfinanzierung, Marketing, öffentliche Verwaltung oder
 Informatik zu besuchen.
 2 Diese Kurse werden als Wahlfächer angeboten.
 Art. 8
-...
 
 Prüfungen
 
+...
 3. Aufsichtsbehörden und Schulleitung
 Art. 9
 Aufsichtsbehörden
@@ -142,6 +150,13 @@ d) Er beantragt die Anstellung und Ernennung der Lehrpersonen.
 e) ...
 f) Er vertritt die HSW in den Koordinationsorganen und in der
 Berufswelt.
+Art. 11
+
+Übertragung von Kompetenzen
+
+Der Direktor kann Dozenten oder aus Dozenten gebildeten Arbeitsgruppen
+bestimmte pädagogische oder administrative Aufgaben übertragen. Bei der
+Erfüllung dieser Aufgaben können auch Studierende mitwirken.
 
 3
 
@@ -149,18 +164,13 @@ Hochschule für Wirtschaft – R
 
 427.11
 
-Art. 11
-Übertragung von Kompetenzen
-Der Direktor kann Dozenten oder aus Dozenten gebildeten Arbeitsgruppen
-bestimmte pädagogische oder administrative Aufgaben übertragen. Bei der
-Erfüllung dieser Aufgaben können auch Studierende mitwirken.
 4. Dozenten
 Art. 12
 Qualifikation
 1 Die Dozenten müssen sich über ein abgeschlossenes Universitätsstudium
-ausweisen können. Unterricht in den wirtschaftswissenschaftlichen
-Fächern kann nur von Dozenten erteilt werden, die mit der wirtschaftlichen
-oder administrativen Praxis eng vertraut sind.
+ausweisen können. Unterricht in den wirtschaftswissenschaftlichen Fächern
+kann nur von Dozenten erteilt werden, die mit der wirtschaftlichen oder
+administrativen Praxis eng vertraut sind.
 2 Für den Unterricht in bestimmten Spezialfächern können im
 Einvernehmen mit dem Bundesamt für Berufsbildung und Technologie
 auch Lehrbeauftragte ohne Hochschulabschluss beigezogen werden, wenn
@@ -179,30 +189,30 @@ Unterrichtsmittel hinterlegen und laufend ergänzen;
 d) die Arbeit der Studierenden bewerten;
 e) an den vom Direktor festgelegten Sitzungen der Dozenten teilnehmen;
 f) bei der Organisation der Examen, insbesondere bei der Vorbereitung
-der einzelnen Prüfungen sowie bei der Überwachung und Korrektur
-der Prüfungsarbeiten, mitwirken;
+der einzelnen Prüfungen sowie bei der Überwachung und Korrektur der
+Prüfungsarbeiten, mitwirken;
 g) die Absenzenkontrolle der Studierenden führen;
 h) die Schulleitung im Verhinderungsfall benachrichtigen;
 i) auf Verlangen der Schulleitung soweit als möglich Stellvertretungen
 übernehmen.
 2 Die Dozenten sorgen für einen geordneten und disziplinierten
 Unterrichtsablauf.
-
+Art. 14
+Unterrichtspensum
+1 Das normale Unterrichtspensum der Dozenten entspricht demjenigen der
+Dozenten an der Hochschule für Technik und Architektur Freiburg; es wird
+für ein ganzes Schuljahr, für ein Semester oder für eine spezielle
+Unterrichtseinheit (Modul) zugeteilt.
+2 Auf Verlangen des Direktors beteiligen sich die Dozenten an besonderen
+Ausbildungsaufgaben, die in Form von Seminaren behandelt werden.
 4
 
 Hochschule für Wirtschaft – R
 
 427.11
 
-Art. 14
-Unterrichtspensum
-1 Das normale Unterrichtspensum der Dozenten entspricht demjenigen der
-Dozenten an der Hochschule für Technik und Architektur Freiburg; es
-wird für ein ganzes Schuljahr, für ein Semester oder für eine spezielle
-Unterrichtseinheit (Modul) zugeteilt.
-2 Auf Verlangen des Direktors beteiligen sich die Dozenten an besonderen
-Ausbildungsaufgaben, die in Form von Seminaren behandelt werden.
 3 Sofern diese besonderen Unterrichtsstunden nicht im normalen Pensum
+
 inbegriffen sind, werden sie zusätzlich bezahlt.
 5. Zulassung und Unterrichtsbesuch
 A. Zulassung
@@ -219,9 +229,9 @@ Art. 25
 Schulgeld
 
 1 Für den Besuch der Schule wird jedes Semester ein Schulgeld erhoben.
-2 Bricht ein
+2 Bricht
 
-Studierender das Studium ab oder wird er von der Schule
+ein Studierender das Studium ab oder wird er von der Schule
 ausgeschlossen, so wird das Schulgeld nicht zurückerstattet.
 3 Im Schulgeld nicht inbegriffen sind Hilfsmittel des Unterrichts; der Kauf
 von didaktischem Material geht zu Lasten der Studierenden.
@@ -231,6 +241,16 @@ Prüfungsgebühr
 bezahlen eine Prüfungsgebühr.
 2 Studierende, die eine Prüfung nicht bestehen und wiederholen müssen,
 müssen die Prüfungsgebühr erneut bezahlen.
+Art. 27
+
+Höhe der Gebühren
+
+Der Staatsrat setzt die Höhe der Einschreibegebühren, des Schulgeldes und
+der Prüfungsgebühren fest.
+7. Bewertung, Promotion und Prüfungen
+A. Prüfungen und Bewertung
+Art. 28–62
+...
 
 5
 
@@ -238,14 +258,6 @@ Hochschule für Wirtschaft – R
 
 427.11
 
-Art. 27
-Höhe der Gebühren
-Der Staatsrat setzt die Höhe der Einschreibegebühren, des Schulgeldes und
-der Prüfungsgebühren fest.
-7. Bewertung, Promotion und Prüfungen
-A. Prüfungen und Bewertung
-Art. 28–62
-...
 8. Rechtsmittel
 Art. 63
 
@@ -256,12 +268,15 @@ betreffen können, kann dieser innert zehn Tagen eine schriftliche
 Einsprache an den Direktor der HSW richten.
 2 Gegen alle Entscheide über die Prüfungen kann innert fünf Tagen eine
 schriftliche Einsprache an die Prüfungskommission gerichtet werden.
-3 Die Bewertung der Arbeit, des Verhaltens oder der Fähigkeiten eines
-Studierenden kann nur auf Willkür überprüft werden.
+3…
 4 Die Einsprachebehörde entscheidet rasch.
 Art. 64
+
 b) Beschwerde
-1 Gegen die Einspracheentscheide kann innert zehn Tagen bei der
+
+1
+
+Gegen die Einspracheentscheide kann innert zehn Tagen bei der
 Volkswirtschaftsdirektion Beschwerde erhoben werden.
 2 Gegen den Entscheid der Volkswirtschaftsdirektion kann beim
 Kantonsgericht Beschwerde erhoben werden.
@@ -269,13 +284,6 @@ Art. 65
 c) Rechtsmittelbelehrung
 In jedem Entscheid, der die Stellung eines Studierenden betrifft oder
 betreffen kann, sind das Rechtsmittel und die Einsprachefrist zu erwähnen.
-
-6
-
-Hochschule für Wirtschaft – R
-
-427.11
-
 Art. 66
 Übrige Entscheide
 1 Gegen die übrigen Entscheide, die in Anwendung dieses Reglements
@@ -284,14 +292,25 @@ Beschwerde erhoben werden.
 2...
 9. Schlussbestimmungen
 Art. 67
+
 Aufhebung bisherigen Rechts
+
 Der Beschluss vom 26. Februar 1991 über die Gründung einer Höheren
 Wirtschafts- und Verwaltungsschule (SGF 427.11) wird aufgehoben.
 Art. 68
+
 Inkrafttreten
+
 1 Dieses Reglement wird rückwirkend auf den 15. August 1994 in Kraft
+
 gesetzt.
 2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.
+
+6
+
+Hochschule für Wirtschaft – R
+
+427.11
 
 7
