@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "160.01"
 title: "LOI sur l'exercice des droits politiques"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/109979/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20601"
 format: "pdf"
 ---
 
-Adopté le 16.05.1989, entrée en vigueur le 01.01.1990 - Etat au 01.09.2008 (en vigueur)
+Adopté le 16.05.1989, entrée en vigueur le 01.01.1990 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur l'exercice des droits politiques
@@ -85,9 +85,13 @@ l'intéressé n'est plus inscrit au rôle des électeurs de la commune de son pr
 3
 
 Peuvent se constituer un domicile politique à leur lieu de résidence moyennant le dépôt de la déclaration officielle prévue
-à l'alinéa 2:
-a. les personnes sous tutelle;
-b. les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants.
+à l'alinéa 2 :
+a.
+b.
+
+les personnes sous tutelle ;
+les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants.
+
 Art. 5
 Qualité d'électeur 5
 1
@@ -170,7 +174,7 @@ Calendrier
 1
 Les élections et votations populaires ont lieu aux dates fixées par la loi ou par l'autorité compétente.
 Art. 10
-Convocation 4, 10, 15
+Convocation 4, 10
 1
 Le Conseil d'Etat convoque les électeurs pour les scrutins fédéraux, cantonaux ainsi que pour les élections générales dans
 les communes.
@@ -312,15 +316,15 @@ Le droit de vote peut également être exercé par voie postale, de n'importe qu
 
 Le vote peut être exercé dès réception du matériel; l'enveloppe de transmission doit parvenir au greffe au plus tard le
 vendredi précédant le jour du scrutin.
-3
-
-Pour les élections dans les communes à conseil général, l'exercice du droit est limité au premier tour du premier scrutin en
-cours.
 
 160.01
 
 L. exercice des droits politiques
 
+3
+
+Pour les élections dans les communes à conseil général, l'exercice du droit est limité au premier tour du premier scrutin en
+cours.
 Art. 17c
 Vote anticipé 4, 5
 1
@@ -414,15 +418,15 @@ pas le visa du bureau électoral ou ne contient aucun bulletin.
 
 Si l'enveloppe est partiellement vide, les bulletins présents sont pris en compte dans le dépouillement; les bulletins
 manquants ne le sont pas.
-5
-
-Le bureau électoral transmet le matériel non pris en compte au greffe municipal, pour conservation jusqu'à l'échéance du
-délai de recours.
 
 Exercice des droits politiques
 
 160.01
 
+5
+
+Le bureau électoral transmet le matériel non pris en compte au greffe municipal, pour conservation jusqu'à l'échéance du
+délai de recours.
 Art. 21
 Dispositions d'exécution 4
 1
@@ -445,7 +449,7 @@ Pour toutes les votations, l'autorité compétente fait imprimer le matériel de
 – le bulletin de vote comportant les questions posées aux électeurs;
 – une enveloppe de vote gommée destinée à contenir les bulletins de vote (un au maximum par scrutin en cours).
 Art. 24
-Explications officielles 1, 4, 5, 15
+Explications officielles 1, 4, 5
 1
 Pour les votations cantonales, les textes soumis au peuple sont imprimés et envoyés aux électeurs, avec le matériel de
 vote, avant l'ouverture du vote par correspondance. Ils sont généralement inclus dans une brochure explicative éditée par la
@@ -480,7 +484,7 @@ Lors d'un vote sur une initiative et un contre-projet, l'électeur peut exprimer
 contre-projet dans l'hypothèse où l'un et l'autre seraient acceptés; à cet effet, il coche soit la case «initiative», soit la case
 «contre-projet».
 Art. 26
-Dépouillement 4, 5, 11, 15
+Dépouillement 4, 5, 11
 1
 Après la clôture du scrutin, le bureau électoral communal procède au dépouillement et se détermine sur la validité des
 bulletins de vote.
@@ -647,9 +651,9 @@ c. la municipalité décide de leur prise en charge pour les élections communal
 
 3
 
-Lorsqu'une liste de parti ne remplit pas les conditions de la prise en charge cantonale, le bureau met les frais d'impression
-à la charge des candidats portés sur cette liste. Sa décision est définitive et vaut titre exécutoire au sens de l'article 80 de la
-loi fédérale sur la poursuite pour dettes et la faillite A.
+Lorsqu’une liste de parti ne remplit pas les conditions de la prise en charge cantonale, le bureau met les frais d’impression
+à la charge des candidats portés sur cette liste. Sa décision vaut titre exécutoire au sens de l’article 80 de la loi fédérale sur
+la poursuite pour dettes et la faillite A.
 4
 
 …
@@ -807,10 +811,10 @@ Exercice des droits politiques
 160.01
 
 Art. 47a
-Bureau d¿arrondissement subdivisé 3, 12
+Bureau d'arrondissement subdivisé{3} 12
 1
 L'article 47, alinéa 2, s'applique par analogie. Toutefois, les données utiles sont d'abord transmises par les
-sous-arrondissements au bureau d¿arrondissement, compétent pour procéder à la répartition centrale des sièges. La
+sous-arrondissements au bureau d'arrondissement, compétent pour procéder à la répartition centrale des sièges. La
 proclamation des élus par les bureaux de sous-arrondissement intervient après réception des résultats de cette répartition.
 Art. 48
 Dépôt des listes 4, 6, 10, 12
@@ -836,7 +840,7 @@ déclaration.
 Art. 49
 Contenu des listes 12
 1
-Une liste ne peut porter plus de noms qu'il n'y a de si¿ges à pourvoir dans l'arrondissement (ou le sous-arrondissement) ni
+Une liste ne peut porter plus de noms qu'il n'y a de sièges à pourvoir dans l'arrondissement (ou le sous-arrondissement) ni
 plus d'une fois le nom d'un candidat.
 2
 
@@ -859,14 +863,14 @@ Nul ne peut être candidat sur plus d'une liste.
 En cas d'infraction à cette règle, les candidatures sont nulles.
 
 Art. 52
-Retrait/ajout d'une candidature 15
+Retrait/ajout d'une candidature
 1
 Nul ne peut retirer ou ajouter sa candidature après le dépôt de la liste.
 Art. 53
-Mise au point des listes 4, 11, 12, 15
+Mise au point des listes 4, 11, 12
 1
-Le greffe municipal du chef-lieu d'arrondissement (ou de sous-arrondissement) prend note de l'heure du dépôt des listes;
-une fois que toutes les listes ont été déposées, il leur attribue un numéro d'ordre qui est d¿terminé par tirage au sort devant
+Le greffe municipal du chef-lieu d'arrondissement (ou de sous-arrondissement) prend note de l'heure du dépôt des listes ;
+une fois que toutes les listes ont été déposées, il leur attribue un numéro d'ordre qui est déterminé par tirage au sort devant
 le bureau d'arrondissement (de sous-arrondissement).
 2
 
@@ -999,16 +1003,16 @@ Art. 61
 1
 Le bureau d'arrondissement élimine d'emblée toutes les listes qui n'ont pas recueilli 5% au moins du total des suffrages
 valables émis dans l'arrondissement (quorum).
-2
-
-Ces listes ainsi que les suffrages qu'elles ont obtenus ne sont plus pris en compte dans les opérations qui suivent.
 
 Exercice des droits politiques
+2
 
 160.01
 
+Ces listes ainsi que les suffrages qu'elles ont obtenus ne sont plus pris en compte dans les opérations qui suivent.
 b) Répartition des sièges
 ba) entre les listes et groupes de listes apparentées
+
 3
 
 Les sièges sont attribués aux listes admises à la répartition selon les règles suivantes, chaque groupe de listes apparentées
@@ -1087,13 +1091,13 @@ sièges obtenus, plus un. Les chiffres de pondération des listes du sous-arrond
 le nombre de sièges obtenus. En divisant le premier quotient par le second, on obtient pour chaque liste un nombre relatif
 (double quotient). Le transfert du siège surnuméraire s'effectue au sein d'un groupe de listes conjointes et au détriment de la
 liste qui enregistre le nombre relatif le plus élevé. En cas d'égalité des nombres relatifs, le sort décide.
-2
-
-Si plusieurs sièges doivent être transférés, les données de départ sont reconsidérées après chaque transfert.
 
 160.01
+2
 
 L. exercice des droits politiques
+
+Si plusieurs sièges doivent être transférés, les données de départ sont reconsidérées après chaque transfert.
 
 Art. 61g
 Détermination des élus 3, 12
@@ -1289,13 +1293,15 @@ jours, selon le système majoritaire à deux tours.
 L. exercice des droits politiques
 
 Chapitre IV
-Art. 79 5
+5
 
 …
 
 Art. 80 5
 
 …
+
+Art. 79
 
 Chapitre V
 
@@ -1364,7 +1370,7 @@ b. de trois électeurs dans le système majoritaire.
 Le bureau fait afficher les listes déposées au pilier public.
 
 Art. 84
-Election du syndic 4, 10, 15
+Election du syndic 4, 10
 1
 Les listes de candidats doivent être déposées au greffe municipal au plus tard le mardi de la troisième semaine précédant
 l'élection à 12 heures précises.
@@ -1399,13 +1405,13 @@ Les suppléants à élire dans les communes à conseil communal élu au système
 
 Le conseil communal peut fixer un nombre supérieur de suppléants à élire; il en décide au plus tard le 30 juin de l'année
 qui précède le renouvellement intégral des autorités communales.
-3
-
-Ces suppléants sont élus par le peuple en un seul tour, à la majorité relative.
 
 Exercice des droits politiques
+3
 
 160.01
+
+Ces suppléants sont élus par le peuple en un seul tour, à la majorité relative.
 
 4
 
@@ -1500,16 +1506,15 @@ L'électeur doit apposer de sa main et lisiblement sur la liste ses nom(s), pré
 
 Il ne peut signer qu'une fois la même initiative.
 
-Art. 92
-Dépôt des listes de signatures 8, 15
-1
-Le comité ou les signataires remettent les listes de signatures au greffe municipal pour attestation, au plus tard quatre mois
-après la publication de l'initiative dans la Feuille des avis officiels.
-
 160.01
 
 L. exercice des droits politiques
 
+Art. 92
+Dépôt des listes de signatures 8
+1
+Le comité ou les signataires remettent les listes de signatures au greffe municipal pour attestation, au plus tard quatre mois
+après la publication de l'initiative dans la Feuille des avis officiels.
 2
 
 Si le délai échoit un samedi, un dimanche ou un jour férié légal, les listes peuvent encore être déposées le premier jour
@@ -1566,7 +1571,7 @@ Transmission au Grand Conseil
 1
 Si l'initiative a abouti, elle est transmise le plus tôt possible au Grand Conseil par le Conseil d'Etat.
 Art. 97a
-Validité de l'initiative 7, 15
+Validité de l'initiative 7
 1
 Le Grand Conseil statue sur la validité des initiatives. Il constate la nullité de celles qui :
 a. sont contraires au droit supérieur ;
@@ -1604,16 +1609,17 @@ si, en cas de retrait de l'initiative, le contre-projet est soumis au vote du pe
 
 Si le contre-projet est de rang législatif, le Grand Conseil fixe dans le décret ordonnant la convocation des électeurs si, en
 cas de retrait de l'initiative, le contre-projet devient loi et est soumis au référendum facultatif, ou s'il devient caduc.
+
+Exercice des droits politiques
+
+160.01
+
 Art. 99
 Initiative tendant à la révision totale de la Constitution
 1
 Le principe de la révision totale de la Constitution fait l'objet d'une votation populaire au plus tard dix-huit mois après la
 transmission de l'initiative au Grand Conseil.
-
-Exercice des droits politiques
 2
-
-160.01
 
 Le Grand Conseil peut en recommander le rejet ou l'acceptation.
 
@@ -1860,7 +1866,7 @@ Art. 106f
 Autorisation de récolte 9
 1
 Si la demande d'initiative satisfait aux exigences des articles 106d et 106e, la municipalité prend formellement acte de son
-dépôt, autorise la r¿colte des signatures, scelle la liste et informe le comité du nombre minimum de signatures requis.
+dépôt, autorise la récolte des signatures, scelle la liste et informe le comité du nombre minimum de signatures requis.
 2
 
 Le titre et le texte de l'initiative sont affichés au pilier public.
@@ -1913,13 +1919,13 @@ Aboutissement 9
 1
 La municipalité détermine dans les quinze jours si l'initiative a recueilli dans le délai le nombre requis de signatures
 valables.
-2
-
-Elle affiche sa décision au pilier public en indiquant le nombre de signatures valables et en informe le comité d'initiative.
 
 160.01
+2
 
 L. exercice des droits politiques
+
+Elle affiche sa décision au pilier public en indiquant le nombre de signatures valables et en informe le comité d'initiative.
 
 Art. 106l
 Transmission au conseil 9
@@ -2039,10 +2045,10 @@ Les règles relatives à l'initiative générale en matière communale s'appliqu
 
 Chapitre IIIbis
 
-Initiative en matière intercommunale 15
+Initiative en matière intercommunale
 
 Art. 106u
-Principe et objet 15
+Principe et objet
 1
 Dans les associations de communes, une fraction du corps électoral peut, dans les formes et dans les limites prévues par la
 loi, déposer une demande d'initiative populaire portant sur :
@@ -2061,7 +2067,7 @@ la modification du nombre des membres du conseil intercommunal ;
 la modification du nombre des membres du comité de direction.
 
 Art. 106v
-Exceptions 15
+Exceptions
 1
 Ne peuvent pas faire l'objet d'une demande d'initiative :
 a.
@@ -2077,19 +2083,19 @@ les nominations et les élections ;
 les règlements qui concernent l'organisation et le fonctionnement du conseil intercommunal ou ses rapports
 avec le comité de direction.
 
-Art. 106w Annonce de la demande 15
+Art. 106w Annonce de la demande
 1
 L'article 114 de la présente loi est applicable par analogie.
 Art. 106x
-Attestation et transmission 15
+Attestation et transmission
 1
 L'article 115 de la présente loi est applicable.
 Art. 106y
-Renvoi 15
+Renvoi
 1
 Pour le surplus, les articles 106b, 106c, et 106e à 106p sont applicables par analogie.
 Art. 106z
-Fédérations et agglomérations 15
+Fédérations et agglomérations
 1
 Dans les fédérations de communes et les agglomérations, le droit d'initiative s'exerce aux conditions des articles 106u
 à 106y de la présente loi, applicables par analogie.
@@ -2097,7 +2103,7 @@ Dans les fédérations de communes et les agglomérations, le droit d'initiative
 Chapitre IV
 
 Référendum en matière communale
-7, 9, 15
+7, 9
 
 Art. 107
 Objet
@@ -2123,23 +2129,23 @@ h. les décisions négatives qui maintiennent l'état de choses existant.
 
 Si le conseil communal entend soumettre spontanément une décision au vote du peuple, il doit en décider séance tenante;
 l'article 109 de la présente loi est applicable par analogie.
-5
-
-Lorsque le conseil communal, à la majorité des trois quarts des votants, admet que la décision qu'il prend revêt un
-caractère d'urgence exceptionnelle et que son exécution est incompatible avec l'observation de la procédure référendaire, ou
-que la réalisation de son objet en serait compromise, le référendum ne peut pas être demandé.
 
 160.01
 
 L. exercice des droits politiques
 
+5
+
+Lorsque le conseil communal, à la majorité des trois quarts des votants, admet que la décision qu'il prend revêt un
+caractère d'urgence exceptionnelle et que son exécution est incompatible avec l'observation de la procédure référendaire, ou
+que la réalisation de son objet en serait compromise, le référendum ne peut pas être demandé.
 Art. 108
 Budget
 1
 La demande de référendum relative au budget précise les rubriques de la classification administrative qui font l'objet de
 cette demande; les électeurs se prononcent séparément sur chacune d'elles.
 Art. 109
-Affichage 15
+Affichage
 1
 La municipalité fait afficher au pilier public les objets soumis au référendum dans les trois jours qui suivent :
 a.
@@ -2152,7 +2158,7 @@ approbation cantonale ;
 la notification de leur approbation préalable s'il s'agit de plans d'affectation et de leurs règlements.
 
 Art. 110
-Annonce de la demande 9, 15
+Annonce de la demande 9
 1
 La demande de référendum doit être annoncée par écrit à la municipalité, accompagnée d'un projet de liste de signatures,
 par cinq électeurs constituant le comité.
@@ -2178,7 +2184,7 @@ texte de la demande de référendum sont affichés au pilier public.
 …
 
 Art. 110a
-Dépôt des listes de signatures 15
+Dépôt des listes de signatures
 1
 Les listes de signatures doivent être déposées au greffe municipal dans les vingt jours qui suivent la publication prévue à
 l'article 109, signée par 15% des électeurs de la commune, 10% dans les communes de plus de 50'000 électeurs.
@@ -2240,6 +2246,10 @@ qui suivent leur adoption.
 
 Chaque municipalité fait aussi afficher ces objets au pilier public communal.
 
+Exercice des droits politiques
+
+160.01
+
 Art. 114
 Annonce de la demande
 1
@@ -2248,10 +2258,6 @@ accompagnée d'un exemplaire des listes de signatures, sous la signature d'au mo
 2
 
 Le préfet en informe le comité de direction.
-
-Exercice des droits politiques
-
-160.01
 
 3
 
@@ -2291,7 +2297,7 @@ associées.
 Le préfet récapitule les résultats et les publie dans la Feuille des avis officiels.
 
 Art. 116a
-Fédérations et agglomérations 15
+Fédérations et agglomérations
 1
 Dans les fédérations de communes et les agglomérations, les décisions adoptées par le conseil de fédération,
 respectivement par le conseil d'agglomération, sont soumises au référendum.
@@ -2314,7 +2320,7 @@ RECOURS CONTRE LES ELECTIONS ET VOTATIONS 7
 Recours au Conseil d'Etat ou au Grand Conseil 7
 
 Art. 117
-Principe 7, 15
+Principe 7
 1
 Toute contestation relative à la préparation, au déroulement ou au résultat d'une élection ou d'une votation, ainsi qu'aux
 demandes d'initiative et de référendum peut faire l'objet d'un recours.
@@ -2355,6 +2361,11 @@ Le recours s'exerce par écrit et contient un exposé sommaire des faits, les mo
 
 En matière d'élection ou de votation, le recourant doit rendre vraisemblable que la nature et l'importance des irrégularités
 dont il fait état ont pu influencer de façon déterminante le résultat.
+
+160.01
+
+L. exercice des droits politiques
+
 Art. 121
 Instruction 7
 1
@@ -2367,10 +2378,6 @@ Les parties peuvent être représentées.
 3
 
 Une fois l'instruction close, le dossier est transmis à l'autorité compétente pour décision.
-
-160.01
-
-L. exercice des droits politiques
 
 4
 
@@ -2461,7 +2468,11 @@ Elle rend son arrêt dans les deux mois qui suivent le dépôt du recours.
 
 L'arrêt est notifié aux parties et fait l'objet d'une publication officielle.
 
+Exercice des droits politiques
+
 SECTION II
+
+160.01
 
 RECOURS CONTRE LES DÉCISIONS RELATIVES A LA VALIDITÉ D'UNE INITIATIVE POPULAIRE 7
 
@@ -2478,11 +2489,7 @@ Tout membre du corps électoral cantonal a qualité pour recourir à l'encontre 
 
 Tout membre du corps électoral communal a qualité pour recourir à l'encontre de la décision du conseil général ou
 communal.
-
-Exercice des droits politiques
 3
-
-160.01
 
 A en outre qualité pour recourir le comité d'initiative, s'il est constitué en personne morale.
 
@@ -2567,7 +2574,7 @@ Tableau des modifications ( LEDP )
 160.01
 
 en vigueur
-Etat au 01.09.2008
+Etat au 01.01.2013
 
 Loi sur l'exercice des droits politiques (LEDP)
 du 16.05.1989
@@ -2646,7 +2653,7 @@ Etat
 Modification
 Introduction
 
-historique article
+historique
 
 ev le 01.08.1996
 
@@ -2670,8 +2677,8 @@ EMPL :
 
 (RA/FAO 1997 70)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.11.1997
 
@@ -2687,62 +2694,64 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 T3, C2, S1
 Modification
+historique
 T3, C2, S2
 Modification
-historique article
+historique
 44
 Modification
-historique article
+historique
 45
 Introduction
-historique article
+historique
 45a
 Modification
-historique article
+historique
 46
 t
 Modification
-historique article
+historique
 47
 Introduction
-historique article
+historique
 47a
 t
 Modification
-historique article
+historique
 54
 Introduction
-historique article
+historique
 54a
 Introduction
-historique article
+historique
 54b
 1,3
 Modification
-historique article
+historique
 61
 Introduction
-historique article
+historique
 61a
 Introduction
-historique article
+historique
 61b
 Introduction
-historique article
+historique
 61c
 Introduction
-historique article
+historique
 61d
 Introduction
-historique article
+historique
 61e
 Introduction
-historique article
+historique
 61f
 Introduction
-historique article
+historique
 61g
 
 160.01-04
@@ -2767,27 +2776,132 @@ EMPL :
 Art.
 2
 6
-7
-8
 
 En vigueur le
 
 Etat
 Modification
 Introduction
-Modification
-Modification
 
 Alinéa(s)
 5
 
 (RA/FAO 2001 436)
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
 
+Modification
+
+historique
+
+30.11.0002
+
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Introduction
+
+30.11.0002
+
+Introduction
+Modification
+Introduction
+Abrogation
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+Par arrêté du 25.03.2002, le historique
+Conseil d'Etat a différé
+l'entrée en vigueur du nouvel
+art. 25, dont le texte sera le
+suivant:"L'électeur dispose
+d'un bulletin de vote sur
+lequel il exprime sa volonté
+exclusivement en cochant la
+case "oui" ou la case "non"
+correspondant à chacune des
+questions posées au moyen
+d'une croix.Lors d'un vote sur
+une initiative et un
+contreprojet, l'électeur doit au
+surplus exprimer sa volonté
+en cochant, sur le bulletin de
+vote, la case "initiative" ou la
+case "contreprojet" pour
+répondre à la question
+subsidiaire posée."
+historique
+historique
+historique
+historique
+Par arrêté du 25.03.2002, le historique
+Conseil d'Etat a différé
+l'entrée en vigueur du nouvel
+art. 28, alinéa 1, lettre c, dont
+le texte sera le
+suivant:"contiennent d'autres
+inscriptions qu'une croix, ou
+plus d'une réponse par
+question;"
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+7
+8
 10
 16
 17
@@ -2809,6 +2923,16 @@ historique article
 25
 
 2,4
+2
+
+1,2
+3
+1
+2,3
+1
+2
+
+1
 2
 
 26
@@ -2840,51 +2964,9 @@ historique article
 73
 75
 76
-81
-81a
 
 1 a,b,d
 1
-
-30.11.0002
-
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Introduction
-
-30.11.0002
-
-Introduction
-Modification
-Introduction
-Abrogation
-Introduction
-
-1,2
-3
-1
-2,3
-1
-2
-
-1
-2
 
 2
 1e
@@ -2925,90 +3007,17 @@ Modification
 Modification
 Modification
 Modification
-Modification
-Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-Par arrêté du 25.03.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 25, dont le texte sera le
-suivant:"L'électeur dispose
-d'un bulletin de vote sur
-lequel il exprime sa volonté
-exclusivement en cochant la
-case "oui" ou la case "non"
-correspondant à chacune des
-questions posées au moyen
-d'une croix.Lors d'un vote sur
-une initiative et un
-contreprojet, l'électeur doit au
-surplus exprimer sa volonté
-en cochant, sur le bulletin de
-vote, la case "initiative" ou la
-case "contreprojet" pour
-répondre à la question
-subsidiaire posée."
-historique article
-historique article
-historique article
-historique article
-Par arrêté du 25.03.2002, le historique article
-Conseil d'Etat a différé
-l'entrée en vigueur du nouvel
-art. 28, alinéa 1, lettre c, dont
-le texte sera le
-suivant:"contiennent d'autres
-inscriptions qu'une croix, ou
-plus d'une réponse par
-question;"
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+81
+81a
 84
 85
 87
 111
 116
 
+Modification
+Introduction
 Modification
 Abrogation
 Introduction
@@ -3067,12 +3076,6 @@ Modification
 2
 2-4
 
-historique article
-historique article
-historique article
-historique article
-historique article
-
 ev le 01.09.2003
 
 (RA/FAO 2003 477)
@@ -3081,7 +3084,7 @@ Entrée en vigueur fixée par
 arrêté du 26.11.2003 publié
 dans la FAO du 02.12.2003
 
-historique article
+historique
 
 Modification
 Modification
@@ -3111,12 +3114,43 @@ Abrogation
 1h
 2,3
 
-(RA/FAO 2004 667)
-
 160.01-06
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 modif. en
 
+(RA/FAO 2004 667)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2005
+
+(RA/FAO 2004 667)
+
+bloc le 15.09.2004
 EMPL :
 24.08.2004 pm 2734
 
@@ -3142,44 +3176,32 @@ Introduction
 Introduction
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.2005
-
-(RA/FAO 2004 667)
-
-bloc le 15.09.2004
-
 Alinéa(s)
 1,2
 
 2
 
-historique article
-historique article
-historique article
-historique article
-historique article
+160.01-07
+
+modif. en
+
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 2004 764)
 
 ev le 01.01.2005
+3ème débat :
+05.10.2004 am 4105
+
+(RA/FAO 2004 764)
+
+bloc le 05.10.2004
+EMPL :
+15.09.2004 pm 3645
 
 1er débat :
 22.09.2004 pm 3921, 3922
@@ -3187,21 +3209,6 @@ ev le 01.01.2005
 2ème débat :
 28.09.2004 am 3987
 
-3ème débat :
-05.10.2004 am 4105
-
-En vigueur le
-
-Etat
-Introduction
-Introduction
-
-160.01-07
-
-modif. en
-
-EMPL :
-15.09.2004 pm 3645
 Art.
 T5, C1, S1
 T5, C1, S1,
@@ -3211,68 +3218,56 @@ Ss2
 T5, C1, S2
 88
 88
-
-(RA/FAO 2004 764)
-
-bloc le 05.10.2004
-
 97a
 107
 117
 121
 121
 121a
-123
-123a
 
-Alinéa(s)
+En vigueur le
+
+Etat
+Introduction
+Introduction
+
+historique
+historique
 
 Introduction
 
-t,1
-4
-3
-1-3
-4,5
-3,4
+historique
 
 Introduction
 Modification
 Introduction
-
-historique article
-historique article
-
 Introduction
 Modification
 Modification
 Modification
 Abrogation
 Introduction
-Modification
-Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
+Alinéa(s)
 
+t,1
+4
+3
+1-3
+4,5
+
+123
+123a
 123b
 123c
 123d
@@ -3285,12 +3280,47 @@ Introduction
 123k
 123l
 
-(RA/FAO 22.04.2005)
+3,4
 
 160.01-08
 
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
 modif. en
 
+(RA/FAO 22.04.2005)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.07.2005
+
+(RA/FAO 14.06.2005)
+
+bloc le 05.04.2005
 EMPL :
 15.03.2005 pm 8345
 
@@ -3336,24 +3366,6 @@ Modification
 Introduction
 Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.07.2005
-
-(RA/FAO 14.06.2005)
-
-bloc le 05.04.2005
-
 Alinéa(s)
 2-4
 1,3
@@ -3366,25 +3378,37 @@ Alinéa(s)
 1,2,4
 2
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+160.01-09
+
+modif. en
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 29.04.2005)
 
 ev le 01.07.2005
+3ème débat :
+12.04.2005 pm 8724
+
+(RA/FAO 21.06.2005)
+
+bloc le 12.04.2005
+EMPL :
+15.03.2005 pm 8431
 
 1er débat :
 15.03.2005 pm 8486
@@ -3393,72 +3417,6 @@ ev le 01.07.2005
 2ème débat :
 12.04.2005 pm 8719
 
-3ème débat :
-12.04.2005 pm 8724
-
-En vigueur le
-
-Etat
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-160.01-09
-
-modif. en
-
-EMPL :
-15.03.2005 pm 8431
 Art.
 T4, C3, S1
 T4, C3, S2
@@ -3474,23 +3432,72 @@ T4, C3, S2
 106f
 106g
 106h
-
-(RA/FAO 21.06.2005)
-
-bloc le 12.04.2005
-
 106i
 106j
 106k
 106l
 106m
 106n
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+
 106o
 106p
 106q
 106r
-106s
-106t
 
 Alinéa(s)
 
@@ -3498,21 +3505,24 @@ Alinéa(s)
 2-3
 1c
 
+106s
+106t
 107
 110
 123g
 123h
 123h
 
-3
-1,3,6
-
+Introduction
+Introduction
 Modification
 Modification
 Modification
 Modification
 Introduction
 
+3
+1,3,6
 2
 3
 
@@ -3520,11 +3530,20 @@ Introduction
 
 modif. en
 
-historique article
-historique article
-historique article
-historique article
-historique article
+EMPL :
+19.04.2005 pm 9071
+
+1er débat :
+19.04.2005 pm 9265
+26.04.2005 pm 9502
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 24.05.2005)
 
@@ -3539,12 +3558,6 @@ ev le 01.07.2005
 (RA/FAO 08.07.2005)
 
 bloc le 03.05.2005
-EMPL :
-19.04.2005 pm 9071
-
-1er débat :
-19.04.2005 pm 9265
-26.04.2005 pm 9502
 
 Pour la législature 2006-2011, les délais au 30 juin fixés par les articles 81a et 86 ci-dessus sont prolongés au 30 septembre 2005 (art. 2 de la loi).
 Art.
@@ -3553,56 +3566,51 @@ En vigueur le
 Etat
 2,4
 Modification
-historique article
+historique
 10
 2
 Modification
-historique article
+historique
 48
 1
 Modification
-historique article
+historique
 69
 1
 Modification
-historique article
+historique
 81
 1-3
 Modification
-historique article
+historique
 81a
 1
 Modification
-historique article
+historique
 82
 1,2
 Modification
-historique article
+historique
 84
 1-3
 Modification
-historique article
+historique
 86
 4,5
 Introduction
-historique article
+historique
 86
 1
 Modification
-historique article
+historique
 87
+
+(RA/FAO 27.12.2005)
 
 160.01-11
 
 modif. en
 
-(RA/FAO 27.12.2005)
-
-ev le 15.02.2006
-
-(RA/FAO 17.02.2006)
-
-bloc le 21.12.2005
 EMPL :
 20.12.2005 pm 6491
 
@@ -3636,6 +3644,12 @@ Modification
 Modification
 Modification
 
+ev le 15.02.2006
+
+(RA/FAO 17.02.2006)
+
+bloc le 21.12.2005
+
 Alinéa(s)
 2bis
 2-4
@@ -3647,33 +3661,34 @@ Alinéa(s)
 3
 1
 
+(RA/FAO 16.06.2006)
+
 160.01-12
 
 modif. en
 
-(RA/FAO 16.06.2006)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.09.2006
-
-(RA/FAO 15.08.2006)
-
-bloc le 30.05.2006
 EMPL :
 16.05.2006 pm 305
 
 1er débat :
 16.05.2006 pm 356, 23.05.2006 am 418,
 pm 432
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.09.2006
+
+(RA/FAO 15.08.2006)
+
+bloc le 30.05.2006
 
 L'entrée en vigueur est subordonnée à celle de la loi sur le découpage territorial (RSV 132.15)
 Art.
@@ -3705,44 +3720,40 @@ Modification
 1,2
 Modification
 53
+t
+Modification
 54
+Modification
 54a
+1
+Modification
 54b
+Modification
 55
 58
+
+1b
+
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
 60
 61a
-
-t
-1
-1b
-1
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 61b
 61c
 61d
@@ -3754,8 +3765,8 @@ historique article
 106
 106
 
-1 a-b
-
+Modification
+Modification
 Modification
 Modification
 Modification
@@ -3767,6 +3778,8 @@ Modification
 Introduction
 Modification
 
+1
+1 a-b
 3
 1
 1
@@ -3780,16 +3793,18 @@ modif. en
 
 (RA/FAO 25.07.2006)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
@@ -3820,7 +3835,7 @@ Modification
 
 (RA/FAO 20.05.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -3845,7 +3860,7 @@ Modification
 
 (RA/FAO 10.06.2008)
 
-historique article
+historique
 
 ev le 01.09.2008
 
@@ -3899,7 +3914,9 @@ En vigueur le
 t
 2
 
-01.09.2010
+160.01-16
+
+modif. en
 
 Etat
 Introduction
@@ -3928,31 +3945,60 @@ Modification
 Introduction
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 26.06.2012)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 29.05.2012
+Actes liés
+Art.
+3
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+4
+
+3a
+
+Modification
+
+historique
 
 Tableau des commentaires (LEDP)
 
@@ -4059,5 +4105,5 @@ Art. 124
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 Comm. B : Voir art. 279 à 284 du Code pénal suisse du 21.12.1937 (RS 311.0)
