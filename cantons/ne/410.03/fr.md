@@ -3,16 +3,16 @@ jurisdiction: "NE"
 number: "410.03"
 title: "Arrêté temporaire sur les structures d'accueil parascolaire"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/63451/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/63452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12093"
 format: "pdf"
 ---
 
 410.03
-28
-novembre
-2007
+29
+octobre
+2008
 
 Arrêté temporaire
 sur les structures d'accueil parascolaire
@@ -62,7 +62,7 @@ Art. 4 Les subventions résultant du présent arrêté sont des indemnités au
 sens de l'article 3, alinéa 1, lettre a, de la loi sur les subventions, du 1er février
 1999.
 
-FO 2007 No 91
+FO 2008 No 50
 1)
 RS 861.1
 2)
@@ -94,12 +94,12 @@ g) elles facturent un prix de journée n'excédant pas le prix de référence de
 journée, toutes subventions forfaitaires déduites.
 2. Forfaits
 
-Art. 6 1Le forfait maximum applicable pour la période du 1er août au 31
-décembre 2008 s'élève à 515 francs par place d'accueil autorisée.
+Art. 6 1Le forfait maximum applicable pour la période du 1er janvier au 31
+décembre 2009 s'élève à 1100 francs par place d'accueil autorisée.
 2
 
 Le forfait maximum applicable à la période des vacances scolaires pour la
-période du 1er août au 31 décembre 2008 s'élève à 80 francs par place
+période du 1er janvier au 31 décembre 2009 s'élève à 200 francs par place
 d'accueil autorisée.
 3. Octroi en
 Art. 7
@@ -108,13 +108,13 @@ période scolaire
 1
 
 Durant la période scolaire, chaque place d'accueil parascolaire reçoit
-un subventionnement forfaitaire maximum, si elle remplit les conditions
+un subventionnement forfaitaire annuel maximum, si elle remplit les conditions
 suivantes:
 a) elle est occupée à 100%;
 b) elle est mise à disposition deux heures avant l'école (bloc du matin), trois
 heures à midi avec le repas (bloc de midi), 2 heures et demie après l'école
 (bloc de l'après-midi), cela 5 jours par semaine et 16 semaines durant la
-période du 1er août au 31 décembre 2008.
+période du 1er janvier au 31 décembre 2009.
 
 2
 
@@ -129,11 +129,11 @@ période de
 vacances
 
 Art. 8 1Durant la période des vacances scolaires, chaque place d'accueil
-parascolaire reçoit un subventionnement forfaitaire maximum, si elle remplit les
-conditions suivantes:
+parascolaire reçoit un subventionnement forfaitaire annuel maximum, si elle
+remplit les conditions suivantes:
 a) elle est occupée à 100%;
 b) elle est mise à disposition 11 heures par jour, cela 5 jours par semaine et 3
-semaines durant la période du 1er août au 31 décembre 2008.
+semaines durant la période du 1er janvier au 31 décembre 2009.
 2
 
 Dans les autres cas, le forfait est réduit proportionnellement.
@@ -148,12 +148,12 @@ présent arrêté.
 410.03
 5. Versement
 
-Art. 9 1Le versement des subventions forfaitaires se fait au cours du second
-semestre de l'année 2008.
+Art. 9 1Le versement des subventions forfaitaires se fait au cours du premiet
+et second semestre de l'année 2009.
 2
 
 Un décompte final par structure d'accueil parascolaire, arrêté valeur 31
-décembre 2008, est établi par l'office.
+décembre 2009, est établi par l'office.
 
 CHAPITRE 3
 Rôle du département
@@ -169,7 +169,7 @@ Détermination du
 prix effectif de la
 journée
 
-Art. 11 Durant le premier semestre 2008, l'office détermine le prix effectif de
+Art. 11 Durant le premier semestre 2009, l'office détermine le prix effectif de
 la journée de chaque structure d'accueil parascolaire sur la base de son
 budget annuel.
 
@@ -239,8 +239,11 @@ enfant
 enfant
 enfant
 enfant
-Revenu net selon
-le chiffre 6.16 de A charge
+
+Revenu
+net selon
+A charge
+le chiffre 6.16 de
 des
 la déclaration
 parents
@@ -406,7 +409,7 @@ Prix étudié au cas par cas
 
 510.00
 
-55.001- 60.000
+55.001 – 60.000
 
 28
 
@@ -732,17 +735,20 @@ La facturation se fait par bloc horaire.
 
 4
 
-Le revenu imposable correspond à celui de la taxation fiscale la plus récente.
+L'office peut accorder une dérogation relative au mode de fréquentation.
 
 5
 
-En cas d'autorité parentale conjointe et de garde commune ou alternée, le
-taux de participation est déterminé par les revenus cumulés des père et mère,
-selon le chiffre 6.16 de leur déclaration fiscale.
+Le revenu net correspond à celui de la taxation fiscale la plus récente.
 
 4
 
 410.03
+6
+
+En cas d'autorité parentale conjointe et de garde commune ou alternée, le
+taux de participation est déterminé par les revenus cumulés des père et mère,
+selon le chiffre 6.16 de leur déclaration fiscale.
 Modification du
 taux de
 participation en
@@ -784,7 +790,7 @@ part non couverte par la participation des représentants légaux.
 
 Aucune facturation supplémentaire au coût de l'accueil n'est admise.
 
-2 En particulier
+2. En particulier
 
 Art. 19 Sur demande des représentants légaux, la direction de la structure
 d'accueil parascolaire peut facturer un tarif horaire unique de 7 francs
@@ -807,7 +813,7 @@ administratives (LPJA), du 27 juin 19795).
 Entrée en vigueur
 et publication
 
-Art. 21 1Le présent règlement entre en vigueur le 1er août 2008.
+Art. 21 1Le présent règlement entre en vigueur le 1er janvier 2009.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -825,11 +831,11 @@ CALCUL DE LA SUBVENTION FORFAITAIRE POUR LES STRUCTURES
 PARASCOLAIRES: PERIODE SCOLAIRE
 
 Données de références
-1. La contribution forfaitaire pour une offre à plein temps s'élève à 515 francs par
-place et pour la période du 1er août au 31 décembre 2007.
-2. Une offre à plein temps correspond à une durée d'ouverture, du 1er août au 31
-décembre 2008, d'au moins 600 heures sur 80 jours. Pour les offres ayant des
-durées d'ouvertures plus courtes, la contribution est réduite en proportion.
+1. La contribution forfaitaire pour une offre à plein temps s'élève à 1100 francs par
+place et par an.
+2. Une offre à plein temps correspond à une durée d'ouverture annuelle d'au moins
+1462.5 heures sur 195 jours. Pour les offres ayant des durées d'ouvertures plus
+courtes, la contribution est réduite en proportion.
 3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
 pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
 suivants:
@@ -839,15 +845,14 @@ Accueil de l'après-midi: après la fin de l'école.
 
 Calcul de la subvention cantonale par place occupée
 1. Contribution forfaitaire par année (F):
-F = Nombre d'heures d'exploitation pour la période du 1er août au 31 décembre 2008
-divisé par 600 heures (offre à plein temps). Le résultat, plafonné à 1, est multiplié
-par 515 francs.
+F = Nombre d'heures d'exploitation par année divisées par 1462.5 heures (offre à
+plein temps). Le résultat, plafonné à 1, est multiplié par 1100 francs.
 2. Nombre de places si occupation à 100% (N):
-N = Places autorisées multipliées par 80 jours (période scolaire).
+N = Places autorisées multipliées par 195 jours (période scolaire).
 3. Nombre de places effectivement occupées (P):
-P = Total des places occupées durant 80 jours (période scolaire) en fonction des taux
-de fréquentation (20% pour le bloc du matin, 50% pour le bloc de midi, 30% pour
-le bloc de l'après-midi, 100% pour les 3 blocs horaires et 7 francs par heure).
+P = Total des places occupées durant 195 jours (période scolaire) en fonction des
+taux de fréquentation (20% pour le bloc du matin, 50% pour le bloc de midi, 30%
+pour le bloc de l'après-midi, 100% pour les 3 blocs horaires et 7 francs par heure).
 4. Taux d'occupation moyen sur une année (T):
 T = P/N.
 5. Montant de la subvention forfaitaire allouée à la structure d'accueil
@@ -862,11 +867,11 @@ CALCUL DE LA SUBVENTION FORFAITAIRE POUR LES STRUCTURES
 PARASCOLAIRES: VACANCES SCOLAIRES
 
 Données de références
-A. La contribution forfaitaire pour une offre à plein temps s'élève à 80 francs par place
-et pour la période du 1er août au 31 décembre 2007.
-B. Une offre à plein temps correspond à une durée d'ouverture, du 1er août au 31
-décembre 2008, d'au moins 165 heures sur 15 jours. Pour les offres ayant des
-durées d'ouvertures plus courtes, la contribution est réduite en proportion.
+A. La contribution forfaitaire pour une offre à plein temps s'élève à 200 francs par
+place et par an.
+B. Une offre à plein temps correspond à une durée d'ouverture annuelle d'au moins
+330 heures sur 30 jours. Pour les offres ayant des durées d'ouvertures plus
+courtes, la contribution est réduite en proportion.
 C. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
 pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
 suivants:
@@ -880,13 +885,12 @@ Accueil de l'après-midi: après la fin de l'école.
 
 Calcul de la subvention cantonale par place occupée
 I. Contribution forfaitaire par année (F):
-F = Nombre d'heures d'exploitation pour la période du 1er août au 31 décembre 2008
-divisé par 165 heures (offre à plein temps). Le résultat, plafonné à 1, est multiplié
-par 80 francs.
+F = Nombre d'heures d'exploitation pour la période par année divisé par 330 heures
+(offre à plein temps). Le résultat, plafonné à 1, est multiplié par 200 francs.
 II. Nombre de places si occupation à 100% (N):
-N = Places autorisées multipliées par 15 jours (vacances scolaires).
+N = Places autorisées multipliées par 30 jours (vacances scolaires).
 III. Nombre de places effectivement occupées (P):
-P =Total des places occupées durant 15 jours (vacances scolaires) en fonction des
+P = Total des places occupées durant 30 jours (vacances scolaires) en fonction des
 taux de fréquentation (20% pour le bloc du matin, 50% pour le bloc de midi, 30%
 pour le bloc de l'après-midi, 100% pour les 3 blocs horaires et 7 francs par heure).
 IV. Taux d'occupation moyen sur une année (T):
