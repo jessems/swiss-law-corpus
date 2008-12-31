@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341"
 title: "Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120831/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21866"
 format: "pdf"
 ---
@@ -260,10 +260,10 @@ Art. 27
 einer Ersterhebung legt die Gemeinde den Plan für das Grundbuch, die weiteren zum Zwecke der
 Grundbuchführung erstellten Auszüge aus dem Grunddatensatz und allenfalls den Perimeterplan für die
 Rutschgebiete während 30 Tagen öffentlich auf.
-2 Wer in seinen schutzwürdigen Interessen betroffen ist, kann sich am Verfahren beteiligen, indem er
+2 Wer besonders berührt und in schutzwürdigen Interessen [Fassung vom 10. 4. 2008] betroffen ist, kann
 
-während der Auflagefrist bei der Gemeinde schriftlich auf Fehler und Mängel der Vermessung aufmerksam
-macht.
+sich am Verfahren beteiligen, indem er während der Auflagefrist bei der Gemeinde schriftlich auf Fehler
+und Mängel der Vermessung aufmerksam macht.
 3 Die Gemeinde lädt zu einer Einigungsverhandlung vor. Nachdem sie allfällige Fehler und Mängel hat
 
 beheben lassen, überweist sie die Akten mit ihrem Bericht und Antrag der kantonalen
@@ -606,3 +606,6 @@ BAG 96–60, in Kraft am 1. 9. 1996
 Änderungen
 28.11.2006 G
 BAG 07–89, in Kraft am 1. 1. 2008
+
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
