@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 17 octobre 2006)
+du 24 novembre 2004 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -838,58 +838,58 @@ RS 831.10
 Règlement
 
 Chapitre 3
-Art. 36
 
 Dispositions communes
+
+Art. 3616
+
 Cotisations
-(art. 19a LAPG)
 
 1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,3 %. Dans les limites
 
-du barème dégressif mentionné aux art. 16 et 21 RAVS16, les cotisations sont calculées comme suit:
+du barème dégressif mentionné aux art. 16 et 21 RAVS17, les cotisations sont calculées comme suit:
 Revenu annuel provenant d’une activité lucrative
 D’au moins fr.
 
+Taux de la cotisation en pour-cent du revenu
+
 mais inférieur à fr.
 
-8 900
-15 900
-20 100
-22 300
-24 500
-26 700
-28 900
-31 100
-33 300
-35 500
-37 700
-39 900
-42 100
-44 300
-46 500
-48 700
-50 900
+9 200
+16 000
+20 300
+22 600
+24 900
+27 200
+29 500
+31 800
+34 100
+36 400
+38 700
+41 000
+43 300
+45 600
+47 900
+50 200
+52 500
 
-15 900
-20 100
-22 300
-24 500
-26 700
-28 900
-31 100
-33 300
-35 500
-37 700
-39 900
-42 100
-44 300
-46 500
-48 700
-50 900
-53 100
-
-Taux de la cotisation en pour-cent
-du revenu
+16 000
+20 300
+22 600
+24 900
+27 200
+29 500
+31 800
+34 100
+36 400
+38 700
+41 000
+43 300
+45 600
+47 900
+50 200
+52 500
+54 800
 
 0,162
 0,165
@@ -907,9 +907,9 @@ du revenu
 0,250
 0,262
 0,273
-0,285. 17
+0,285
 
-2 Les personnes sans activité lucrative acquittent une cotisation de 13 à 300 francs
+2 Les personnes sans activité lucrative acquittent une cotisation de 14 à 300 francs
 
 par an. Les art. 28 à 30 RAVS s’appliquent par analogie.
 Art. 37
@@ -929,12 +929,13 @@ l’AVS.
 tions patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au
 régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte
 ces cotisations à son crédit.
+
 16
 17
 
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4727).
 RS 831.101
-Nouvelle teneur selon le ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4161).
 
 13
 
@@ -1078,12 +1079,12 @@ Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 1. Ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)25
 Art. 110
-...
+…
 2. Ordonnance du 20 décembre 1982 sur l’assurance-accidents (OLAA)26
 Art. 7, al. 1, let. b
-...
+…
 Art. 115, al. 1, let. d
-...
+…
 Art. 46
 
 Dispositions transitoires

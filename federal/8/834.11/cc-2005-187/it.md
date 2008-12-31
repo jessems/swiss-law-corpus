@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 17 ottobre 2006)
+del 24 novembre 2004 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -817,59 +817,55 @@ capoverso 2 LAVS15.
 e 4.
 
 Capitolo 3: Disposizioni comuni
-Art. 36
+Art. 3616
 
 Contributi
 (art. 19a LIPG)
 
 1 I contributi ammontano allo 0,3 per cento del reddito dell’attività lucrativa. Nei
 
-limiti della tavola scalare di cui agli articoli 16 e 21 OAVS16, i contributi sono
+limiti della tavola scalare di cui agli articoli 16 e 21 OAVS17, i contributi sono
 calcolati come segue:
 Reddito annuo dell’attività lucrativa
 di almeno fr.
 
 ma inferiore a fr.
 
-8 900
-15 900
-20 100
-22 300
-24 500
-26 700
-28 900
-31 100
-33 300
-35 500
-37 700
-39 900
-42 100
-44 300
-46 500
+9 200
+16 000
+20 300
+22 600
+24 900
+27 200
+29 500
+31 800
+34 100
+36 400
+38 700
+41 000
+43 300
+45 600
 
-15 900
-20 100
-22 300
-24 500
-26 700
-28 900
-31 100
-33 300
-35 500
-37 700
-39 900
-42 100
-44 300
-46 500
-48 700
+16 000
+20 300
+22 600
+24 900
+27 200
+29 500
+31 800
+34 100
+36 400
+38 700
+41 000
+43 300
+45 600
+47 900
 
 15
 16
+17
 
 12
-
-RS 831.10
-RS 831.101
 
 Tasso di contributo in percentuale
 del reddito
@@ -888,7 +884,11 @@ del reddito
 0,227
 0,238
 0,250
-0,262
+
+RS 831.10
+Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4727).
+RS 831.101
 
 834.11
 
@@ -899,21 +899,24 @@ di almeno fr.
 
 ma inferiore a fr.
 
-48 700
-50 900
+47 900
+50 200
+52 500
 
-50 900
-53 100
+50 200
+52 500
+54 800
 
 Tasso di contributo in percentuale
 del reddito
 
+0,262
 0,273
-0,285 .17
+0,285
 
-2 Le persone che non esercitano un’attività lucrativa beneficiano di un’indennità
+2 Le persone che non esercitano un’attività lucrativa versano un contributo minimo
 
-compresa tra i 13 e i 300 franchi all’anno. Gli articoli 28–30 OAVS si applicano per
+compreso tra i 14 e i 300 franchi l’anno. Gli articoli 28–30 OAVS si applicano per
 analogia.
 Art. 37
 
@@ -947,12 +950,9 @@ tori salariati.
 
 da attività accessorie non è applicabile.
 
-17
 18
 19
 
-Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4161).
 RS 836.1
 RS 831.101
 
@@ -1057,15 +1057,14 @@ Art. 45
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 giugno 199525 sull’assicurazione malattie (OAMal)
+1. Ordinanza del 27 giugno 199525 sull’assicurazione malattie
 Art. 110
-...
+…
 2. Ordinanza del 20 dicembre 198226 sull’assicurazione contro gli infortuni
-(OAINF)
 Art. 7 cpv. 1 lett. b
-...
+…
 Art. 115 cpv. 1 lett. d
-...
+…
 
 23
 
