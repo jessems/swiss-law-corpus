@@ -5,372 +5,231 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l'assurance-maladie (OCP)"
 short: "OCP"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-418-20030101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-418-20090101-fr-xml-7.xml"
+format: "akn"
 ---
 
 832.104
-Ordonnance
-sur le calcul des coûts et le classement des prestations
-par les hôpitaux et les établissements médico-sociaux
-dans l’assurance-maladie
+
+Ordonnance <br>sur le calcul des coûts et le classement des prestations par les hôpitaux, les maisons de naissance et les établissements médico‑sociaux dans l’assurance-maladie[^1]
+
 (OCP)
-du 3 juillet 2002 (Etat le 17 septembre 2002)
+
+du 3 juillet 2002 (État le 1<sup>er</sup> janvier 2009)
 
 Le Conseil fédéral suisse,
-vu l’art. 49, al. 6, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (loi)1,
+
+vu l’art. 96 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (loi)[^2],[^3]
+
 arrête:
 
-Section 1
+# Section 1 Généralités
 
-Généralités
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup> La présente ordonnance règle le calcul uniforme des coûts et le classement uniforme des prestations dans les hôpitaux et les établissements médico-sociaux.
 
-Objet et champ d’application
+<sup>2</sup> Elle s’applique aux hôpitaux, aux maisons de naissance et aux établissements médico-sociaux admis au sens de l’art. 39 de la loi.[^4]
 
-1 La présente ordonnance règle le calcul uniforme des coûts et le classement uni-
+###### Art. 2 Objectifs
 
-forme des prestations dans les hôpitaux et les établissements médico-sociaux.
-2 Elle s’applique aux hôpitaux et aux établissements médico-sociaux qui sont admis
+<sup>1</sup>
 
-au sens de l’art. 39 de la loi.
-Art. 2
+Le calcul des coûts et le classement des prestations doivent être effectués de façon à fournir les bases permettant:
 
-Objectifs
+- a.[^5] d’opérer une distinction entre les prestations et les coûts générés par les traitements hospitaliers, ambulatoires et de longue durée;
+- b.[^6] de déterminer les prestations et les coûts de l’assurance obligatoire des soins, en relation avec les traitements hospitaliers à l’hôpital et dans les maisons de naissance;
+- c.[^7] *...*
+- d.[^8] de déterminer les prestations et les coûts de l’assurance obligatoire des soins en relation avec les traitements ambulatoires à l’hôpital et dans les maisons de naissance;
+- e. de déterminer les prestations et les coûts des soins ainsi que les autres prestations fournies dans les établissements médico-sociaux et lors de traitement de longue durée à l’hôpital qui sont prises en charge par l’assurance obligatoire des soins et leurs coûts;
+- f. de déterminer les prestations et les coûts des soins pour chaque niveau de soins requis dans les établissements médico-sociaux et lors de traitement de longue durée à l’hôpital;
+- g.[^9] d’exclure les prestations d’intérêt général selon l’art. 49, al. 3, de la loi et leurs coûts.
 
-1 Le calcul des coûts et le classement des prestations doivent être effectués de façon
+<sup>2</sup>
 
-à fournir les bases permettant:
-a.
+La distinction et la détermination des coûts et des prestations susmentionnés doivent permettre:
 
-d’opérer une distinction entre les prestations et les coûts générés par les
-traitements hospitaliers, semi-hospitaliers, ambulatoires et de longue durée;
+- a. d’élaborer des indicateurs;
+- b. de procéder à des comparaisons entre institutions aux niveaux régional, cantonal et supracantonal afin d’analyser les coûts et les prestations;
+- c. de calculer des tarifs;
+- d. de calculer des budgets globaux;
+- e. d’établir des planifications cantonales;
+- f. d’apprécier le caractère économique et équitable de la fourniture de prestations;
+- g. de contrôler l’évolution des coûts et leur niveau.
 
-b.
+# Section 2 Définitions
 
-de déterminer les prestations et les coûts de l’assurance obligatoire des
-soins, en relation avec les traitements hospitaliers à l’hôpital;
+###### Art. 3[^10] Traitement hospitalier
 
-c.
+Sont réputés traitements hospitaliers pour des examens, des traitements et des soins à l’hôpital ou dans une maison de naissance au sens de l’art. 49, al. 1, de la loi, les séjours:
 
-de déterminer les prestations et les coûts de l’assurance obligatoire des
-soins, en relation avec les traitements semi-hospitaliers à l’hôpital;
+- a. d’au moins 24 heures;
+- b. de moins de 24 heures au cours desquels un lit est occupé durant une nuit;
+- c. à l’hôpital, en cas de transfert dans un autre hôpital;
+- d. dans une maison de naissance en cas de transfert dans un hôpital;
+- e. en cas de décès.
 
-d.
+###### Art. 4[^11]
 
-de déterminer les prestations et les coûts de l’assurance obligatoire des
-soins, en relation avec les traitements ambulatoires à l’hôpital;
+###### Art. 5[^12] Traitement ambulatoire
 
-e.
+Sont réputés traitements ambulatoires au sens de l’art. 49, al. 6, de la loi les traitements qui ne sont pas réputés hospitaliers. Les séjours répétés dans des cliniques de jour ou de nuit sont également réputés traitement ambulatoire.
 
-de déterminer les prestations et les coûts des soins ainsi que les autres prestations fournies dans les établissements médico-sociaux et lors de traitement
-de longue durée à l’hôpital qui sont prises en charge par l’assurance obligatoire des soins et leurs coûts;
+###### Art. 6[^13] Traitement de longue durée
 
-RO 2002 2835
-1
-RS 832.10
+Sont réputés traitements de longue durée au sens des art. 49, al. 4, et 50 de la loi les séjours à l’hôpital ou dans un établissement médico-social ne nécessitant pas, selon l’indication médicale, un traitement et des soins ou une réadaptation médicale à l’hôpital.
 
-1
+###### Art. 7[^14] Coûts de formation universitaire et de recherche
 
-832.104
+<sup>1</sup>
 
-Assurance-maladie
+Sont réputés coûts de formation universitaire au sens de l’art. 49, al. 3, let. b, de la loi les moyens engagés pour:
 
-f.
+- a. la formation de base théorique et pratique des étudiants des professions médicales réglées dans la loi du 23 juin 2006 sur les professions médicales[^15] jusqu’à l’obtention du diplôme fédéral;
+- b. la formation postgrade des étudiants selon let. a jusqu’à l’obtention du titre postgrade fédéral.
 
-de déterminer les prestations et les coûts des soins pour chaque niveau de
-soins requis dans les établissements médico-sociaux et lors de traitement de
-longue durée à l’hôpital;
+<sup>2</sup> Sont réputés coûts de recherche au sens de l’art. 49, al. 3, de la loi les moyens engagés pour les travaux de création entrepris de façon systématique et le développement expérimental visant à accroître le niveau des connaissances ainsi que leur utilisation pour permettre de nouvelles applications. En font partie les projets réalisés dans le but d’accroître les connaissances scientifiques et d’améliorer la prévention, le diagnostic ou le traitement de maladies.
 
-g.
+<sup>3</sup> Sont également réputés coûts de formation universitaire et de recherche les coûts indirects, ainsi que les moyens engagés pour des activités de formation et de recherche financées par des tiers.
 
-d’exclure les coûts non imputables à l’assurance obligatoire des soins, en
-relation avec les traitements hospitaliers à l’hôpital.
+###### Art. 8[^16] Investissements
 
-2 La distinction et la détermination des coûts et des prestations susmentionnés doi-
+<sup>1</sup> Sont réputés investissements au sens de l’art. 49, al. 7, de la loi les biens meubles et immeubles ainsi que les autres immobilisations nécessaires pour remplir le mandat de prestations au sens de l’art. 39, al. 1, let. e, de la loi.
 
-vent permettre:
-a.
+<sup>2</sup> Les opérations de location et d’achat par acomptes sont traitées de la même manière que les opérations d’achat. Les coûts provenant des opérations de location et d’achat par acomptes sont justifiés séparément en tant que coûts d’utilisation des immobilisations.
 
-d’élaborer des indicateurs;
+# Section 3 Calcul des coûts et classement des prestations
 
-b.
+###### Art. 9 Exigences pour le calcul des coûts et le classement des prestations
 
-de procéder à des comparaisons entre institutions aux niveaux régional,
-cantonal et supracantonal afin d’analyser les coûts et les prestations;
+<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une comptabilité analytique dans laquelle les coûts sont justifiés de manière appropriée selon le lieu où la prestation est fournie et par rapport à la prestation.[^17]
 
-c.
+<sup>2</sup> La comptabilité analytique doit comprendre en particulier les charges par nature, les centres de coûts, les unités finales d’imputation et le classement des prestations.
 
-de calculer des tarifs;
+<sup>3</sup> La comptabilité analytique doit permettre une justification appropriée des coûts des prestations. Les coûts doivent être imputés aux prestations dans une forme adéquate.
 
-d.
+<sup>4</sup> La comptabilité analytique doit être établie de manière à ce qu’il ne soit pas possible de tirer de conclusions sur la personne traitée.
 
-de calculer des budgets globaux;
+<sup>5</sup> La comptabilité analytique doit être établie pour chaque année civile et être mise à disposition à partir du 30 avril de l’année suivante.
 
-e.
+<sup>6</sup> Le Département fédéral de l’intérieur (département) peut édicter des dispositions plus détaillées pour la mise en place de la comptabilité analytique du point de vue technique. Il consulte à ce sujet les cantons, les fournisseurs de prestations et les assureurs.
 
-d’établir des planifications cantonales;
+###### Art. 10[^18] Exigences pour les hôpitaux et les maisons de naissance
 
-f.
+<sup>1</sup> Les hôpitaux et les maisons de naissance doivent tenir une comptabilité financière.
 
-d’apprécier le caractère économique et équitable de la fourniture de prestations;
+<sup>2</sup> Les hôpitaux doivent calculer les coûts des centres de coûts en suivant la nomenclature de la statistique des hôpitaux établie selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^19].
 
-g.
+<sup>3</sup> Les hôpitaux et les maisons de naissance doivent tenir une comptabilité des salaires.
 
-de contrôler l’évolution des coûts et leur niveau.
+<sup>4</sup> La tenue d’une comptabilité des coûts et des prestations est obligatoire.
 
-Section 2
+<sup>5</sup> Pour le calcul des coûts d’utilisation des immobilisations, les hôpitaux et les maisons de naissance doivent tenir une comptabilité des immobilisations. Sont réputés investissements au sens de l’art. 8 les objets d’une valeur d’achat de 10 000 francs ou plus.
 
-Définitions
+###### Art. 10a[^20] Données des hôpitaux et des maisons de naissance
 
-Art. 3
+<sup>1</sup>
 
-Traitement hospitalier
+La comptabilité des immobilisations contient, pour chaque immobilisation, au moins les données relatives à:
 
-Sont réputés traitements hospitaliers au sens de l’art. 49, al. 1, de la loi les séjours à
-l’hôpital d’une durée d’au moins 24 heures pour des examens, des traitements et des
-soins. Les séjours à l’hôpital de moins de 24 heures, au cours desquels un lit est
-occupé durant une nuit, ainsi que les séjours à l’hôpital en cas de transferts dans un
-autre hôpital ou en cas de décès, sont également réputés traitements hospitaliers.
-Art. 4
+- a. l’année d’achat;
+- b. la durée prévue d’utilisation, en nombre d’années;
+- c. la valeur d’achat;
+- d. la valeur comptable de l’immobilisation au début de l’année;
+- e. le taux d’amortissement;
+- f. l’amortissement annuel;
+- g. la valeur comptable de l’immobilisation à la fin de l’année;
+- h. le taux d’intérêt calculatoire;
+- i. l’intérêt calculatoire annuel;
+- j. les coûts annuels d’utilisation de l’immobilisation comme somme de l’amortissement et de l’intérêt calculatoire annuels.
 
-Traitement semi-hospitalier
+<sup>2</sup> Les immobilisations nécessaires à l’exploitation et à l’accomplissement du mandat de prestation de l’institution peuvent être prises en compte au maximum à leur valeur d’achat.
 
-Sont réputés traitements semi-hospitaliers au sens de l’art. 49, al. 5, de la loi les
-séjours planifiés pour des examens, des traitements et des soins qui nécessitent une
-surveillance ou des soins immédiatement consécutifs au traitement, ainsi que
-l’utilisation d’un lit. Sont également réputés traitements semi-hospitaliers les séjours
-répétés dans des cliniques de jour ou de nuit.
-Art. 5
+<sup>3</sup> Les amortissements annuels maximum se calculent avec un amortissement linéaire à partir de la valeur d’achat sur la durée prévue d’utilisation jusqu’à la valeur résiduelle nulle.
 
-Traitement ambulatoire
+<sup>4</sup> Les intérêts calculatoires des immobilisations nécessaires pour la fourniture des prestations hospitalières sont calculés selon la méthode de la valeur moyenne. Le taux d’intérêt est de 3,7 %. Il est réexaminé périodiquement.
 
-Sont réputés traitements ambulatoires au sens de l’art. 49, al. 5, de la loi les traitements qui ne sont pas réputés hospitaliers ou semi-hospitaliers.
+###### Art. 11 Etablissements médico-sociaux
 
-2
+<sup>1</sup> Les établissements médico-sociaux doivent tenir une comptabilité financière.
 
-Calcul des coûts et classement des prestations par les hôpitaux
-et les établissements médico-sociaux
+<sup>2</sup> La tenue d’une comptabilité des investissements est obligatoire pour le calcul des coûts des investissements.
 
-Art. 6
+<sup>3</sup> La tenue d’une comptabilité des coûts et des prestations est obligatoire.
 
-832.104
+# Section 4 Justification des prestations fournies
 
-Traitement de longue durée
+###### Art. 12 Exigences pour la statistique des prestations
 
-Sont réputés traitements de longue durée au sens des art. 49, al. 3, et 50 de la loi les
-séjours à l’hôpital ou dans un établissement médico-social ne nécessitant pas, selon
-l’indication médicale, un traitement et des soins ou une réadaptation médicale à
-l’hôpital.
-Art. 7
+<sup>1</sup> Les hôpitaux, les maisons de naissance et les établissements médico-sociaux doivent tenir une statistique des prestations.[^21]
 
-Coûts de formation et de recherche
+<sup>2</sup> La statistique des prestations doit permettre une justification appropriée des prestations fournies.
 
-1 Les coûts de formation au sens de l’art. 49, al. 1, de la loi comprennent les moyens
+<sup>3</sup> La statistique des prestations doit être établie de manière à ce qu’il ne soit pas possible de tirer de conclusions sur la personne traitée.
 
-engagés pour:
-a.
+<sup>4</sup> La statistique des prestations doit être établie pour chaque année civile et être mise à disposition à partir du 30 avril de l’année suivante.
 
-la formation de base théorique et pratique des étudiants en médecine jusqu’à
-l’obtention de l’examen d’Etat;
+<sup>5</sup> Le département peut édicter des dispositions plus détaillées pour la mise en place de la statistique des prestations du point de vue technique. Il consulte à ce sujet les cantons, les fournisseurs de prestations et les assureurs.
 
-b.
+###### Art. 13[^22] Hôpitaux et maisons de naissance
 
-la formation post-graduée des médecins jusqu’à l’obtention d’un titre de
-spécialiste;
+<sup>1</sup> La statistique des prestations des hôpitaux doit être établie en coordination avec la statistique des hôpitaux et la statistique médicale des hôpitaux établies selon l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^23]. Cette disposition s’applique par analogie aux maisons de naissance.
 
-c.
+<sup>2</sup> La statistique des prestations doit comprendre notamment la description des prestations, les mouvements de patients, les journées de soins, la durée du séjour et le nombre de points effectué.
 
-la formation de base et la formation post-graduée du personnel médical académique restant;
+###### Art. 14 Etablissements médico-sociaux
 
-d.
+<sup>1</sup> La statistique des prestations des établissements médico-sociaux doit être établie en coordination avec la statistique des établissements de santé non hospitaliers établie selon l’annexe à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^24].
 
-la formation de base et la formation post-graduée théoriques et pratiques du
-personnel soignant;
+<sup>2</sup> La statistique des prestations doit comprendre notamment la description des prestations, les journées de séjour et les journées de soins par niveau de soins requis.
 
-e.
+# Section 5 Consultation des pièces
 
-la formation de base et la formation post-graduée théoriques et pratiques du
-personnel médico-technique et médico-thérapeutique.
+###### Art. 15[^25]
 
-2 Les coûts de recherche au sens de l’art. 49, al. 1, de la loi englobent les moyens
+Les hôpitaux et les établissements médico-sociaux doivent tenir à disposition, pour consultation, les pièces d’une année, dès le 1<sup>er</sup> mai de l’année suivante. Sont légitimés à les consulter les autorités d’approbation, les autorités de la Confédération compétentes en la matière ainsi que les partenaires tarifaires.
 
-engagés pour les travaux de création entrepris de façon systématique et le développement expérimental visant à accroître le niveau des connaissances ainsi que leur
-utilisation pour permettre de nouvelles applications. En font partie les projets réalisés dans le but d’accroître les connaissances scientifiques et d’améliorer la prévention, le diagnostic ou le traitement de maladies.
-3 Sont également réputés coûts de formation et de recherche les coûts indirects, ainsi
-que les moyens engagés pour des activités de formation et de recherche financées
-par des tiers.
+# Section 6 Dispositions finales
 
-Art. 8
+###### Art. 16[^26]
 
-Investissements
+###### Art. 17 Entrée en vigueur
 
-Sont réputés investissements au sens de l’art. 49, al. 1, de la loi les biens meubles et
-immeubles ainsi que les autres immobilisations nécessaires pour remplir le mandat
-de prestations au sens de l’art. 39, al. 1, let. e, de la loi. En font partie, outre les opérations d’achat, l’ensemble des opérations de location et d’achat par acomptes.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2003.
 
-3
+# Dispositions finales de la modification du 22 octobre 2008[^27]
 
-832.104
+<sup>1</sup> Les investissements effectués avant le passage à la rémunération des hôpitaux au moyen de forfaits liés aux prestations peuvent être inclus dans le calcul des coûts si, lors de ce passage, une immobilisation a été saisie dans la comptabilité des immobilisations de l’hôpital ou de la maison de naissance avec sa valeur comptable actuelle.
 
-Assurance-maladie
+<sup>2</sup> Au moment du passage, la valeur comptable selon l’al. 1 ne peut dépasser la valeur comptable qui aurait résulté d’un calcul de cette valeur sur la base de l’art. 10*a*.
 
-Section 3
+<sup>3</sup> L’amortissement s’effectue à partir de la valeur comptable avec la durée d’utilisation restante prévue. Les intérêts calculatoires sont calculés selon la méthode de la valeur moyenne, la valeur d’achat étant remplacée par la valeur comptable actuelle au moment du passage.
 
-Calcul des coûts et classement des prestations
-
-Art. 9
-
-Exigences pour le calcul des coûts et le classement des prestations
-
-1 Les hôpitaux et les établissements médico-sociaux doivent tenir une comptabilité
-
-analytique dans laquelle les coûts sont justifiés de manière appropriée selon le lieu
-où la prestation est fournie et par rapport à la prestation.
-2 La comptabilité analytique doit comprendre en particulier les charges par nature,
-
-les centres de coûts, les unités finales d’imputation et le classement des prestations.
-3 La comptabilité analytique doit permettre une justification appropriée des coûts
-
-des prestations. Les coûts doivent être imputés aux prestations dans une forme adéquate.
-4 La comptabilité analytique doit être établie de manière à ce qu’il ne soit pas pos-
-
-sible de tirer de conclusions sur la personne traitée.
-5 La comptabilité analytique doit être établie pour chaque année civile et être mise à
-
-disposition à partir du 30 avril de l’année suivante.
-6 Le Département fédéral de l’intérieur (département) peut édicter des dispositions
-
-plus détaillées pour la mise en place de la comptabilité analytique du point de vue
-technique. Il consulte à ce sujet les cantons, les fournisseurs de prestations et les
-assureurs.
-Art. 10
-
-Hôpitaux
-
-1 Les hôpitaux doivent tenir une comptabilité financière. Cette dernière se fonde sur
-
-la nomenclature du plan comptable de H+ Les Hôpitaux de Suisse (édition non
-modifiée 1999).
-2 Les hôpitaux doivent calculer les coûts des centres de coûts en suivant la nomen-
-
-clature de l’offre de prestations de la statistique des hôpitaux établie selon l’annexe
-à l’ordonnance du 30 juin 1993 sur l’exécution des relevés statistiques de la Confédération2.
-3 La tenue d’une comptabilité des investissements est obligatoire pour le calcul des
-coûts des investissements. Sont réputés investissements au sens de l’art. 8 les objets
-d’une valeur d’achat de 3000 francs ou plus.
-4 La tenue d’une comptabilité des coûts et des prestations est obligatoire.
-
-Art. 11
-
-Etablissements médico-sociaux
-
-1 Les établissements médico-sociaux doivent tenir une comptabilité financière.
-2 La tenue d’une comptabilité des investissements est obligatoire pour le calcul des
-coûts des investissements.
-3 La tenue d’une comptabilité des coûts et des prestations est obligatoire.
-
-2
-
-4
-
-RS 431.012.1
-
-Calcul des coûts et classement des prestations par les hôpitaux
-et les établissements médico-sociaux
-
-Section 4
-
-Justification des prestations fournies
-
-Art. 12
-
-Exigences pour la statistique des prestations
-
-832.104
-
-1 Les hôpitaux et les établissements médico-sociaux doivent tenir une statistique des
-
-prestations.
-2 La statistique des prestations doit permettre une justification appropriée des pres-
-
-tations fournies.
-3 La statistique des prestations doit être établie de manière à ce qu’il ne soit pas pos-
-
-sible de tirer de conclusions sur la personne traitée.
-4 La statistique des prestations doit être établie pour chaque année civile et être mise
-
-à disposition à partir du 30 avril de l’année suivante.
-5 Le département peut édicter des dispositions plus détaillées pour la mise en place
-
-de la statistique des prestations du point de vue technique. Il consulte à ce sujet les
-cantons, les fournisseurs de prestations et les assureurs.
-Art. 13
-
-Hôpitaux
-
-1 La statistique des prestations des hôpitaux doit être établie en coordination avec la
-
-statistique des hôpitaux et la statistique médicale des hôpitaux établies selon
-l’annexe à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux3.
-2 La statistique des prestations doit comprendre notamment la description des pres-
-
-tations, les mouvements de patients, les journées de soins, la durée du séjour et le
-nombre de points effectué.
-Art. 14
-
-Etablissements médico-sociaux
-
-1 La statistique des prestations des établissements médico-sociaux doit être établie
-
-en coordination avec la statistique des établissements de santé non hospitaliers établie selon l’annexe à l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux4.
-2 La statistique des prestations doit comprendre notamment la description des pres-
-
-tations, les journées de séjour et les journées de soins par niveau de soins requis.
-
-3
-4
-
-RS 431.012.1
-RS 431.012.1
-
-5
-
-832.104
-
-Section 5
-
-Assurance-maladie
-
-Consultation des pièces
-
-Art. 15
-Les hôpitaux et les établissements médico-sociaux doivent tenir à disposition, pour
-consultation, les pièces d’une année, dès le 1er mai de l’année suivante. Sont légitimés à les consulter les autorités d’approbation, les autorités de la Confédération
-compétentes en la matière ainsi que les partenaires tarifaires.
-
-Section 6
-
-Dispositions finales
-
-Art. 16
-
-Evaluation
-
-1 L’Office fédéral des assurances sociales (OFAS) procède, trois ans après l’entrée
-
-en vigueur de la présente ordonnance et en collaboration avec les fournisseurs de
-prestations, les assureurs et les cantons, à une étude pour déterminer si les objectifs
-mentionnés à l’art. 2 sont atteints.
-2 Pour réaliser cette étude, l’OFAS peut faire appel à des instituts scientifiques et
-instituer des groupes d’experts.
-
-Art. 17
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2003.
-
-6
+[^1]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^2]: RS 832.10
+[^3]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^7]: Abrogée par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^11]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^15]: RS 811.11
+[^16]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^19]: RS 431.012.1
+[^20]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105). Voir aussi les disp. fin. mod. à la fin du present texte.
+[^21]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^23]: RS 431.012.1
+[^24]: RS 431.012.1
+[^25]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5105).
+[^26]: Abrogé par le ch. I de l’O du 22 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5105).
+[^27]: RO 2008 5105
