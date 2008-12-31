@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.170"
 title: "Gebührenverordnung zum Gastgewerbegesetz"
 lang: "de"
-version: "2006-07-02"
-source: "https://www.lexfind.ch/tolv/17217/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/17218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3964"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ Gesetzes über das Gastgewerbe (Gastgewerbegesetz) vom 15. September 20041) und 
 
 i. allgemeine bestimmungen
 1. Zweck
-§ 1. Diese Verordnung setzt die Gebühren fest, welche die Bewilligungsbehörde oder eine andere Verwaltungseinheit im Bereich
-Dienste des Sicherheitsdepartements für die Amtshandlungen und
+§ 1.3) Diese Verordnung setzt die Gebühren fest, welche die Bewilligungsbehörde oder eine andere Verwaltungseinheit im Bauinspektorat des Bau- und Verkehrsdepartements für die Amtshandlungen und
 Massnahmen im Rahmen dessen Zuständigkeit für das Gastgewerbe
 erhebt.
 2
@@ -40,13 +39,16 @@ Die Stundenansätze für die nach Zeitaufwand zu berechnenden Gebühren betragen
 Für Arbeiten dringlicher Natur oder ausserhalb der üblichen Arbeitszeiten können diese Stundenansätze mit einem 50%-igen Zuschlag versehen werden.
 
 1)
-2)
 
 SG 563.100.
 SG 153.800.
+3)
+§ 1 Abs. 1 geändert durch § 3 Ziff. 58 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 2. 2009, SG 153.110).
+2)
 
 1
-1. 10. 2006 74
+1. 1. 2009 81
 
 563.170
 
@@ -54,7 +56,7 @@ Dienstleistungsgewerbe
 
 ii. gebühren
 1. Beherbergungsbetriebe
-§ 3.3) Bei Neueröffnung eines Beherbergungsbetriebs erhebt die Bewilligungsbehörde von den Bewilligungsinhaberinnen oder -inhabern
+§ 3.4) Bei Neueröffnung eines Beherbergungsbetriebs erhebt die Bewilligungsbehörde von den Bewilligungsinhaberinnen oder -inhabern
 eine Gebühr von CHF 500.
 2
 Für die bloss gelegentliche Beherbergung während zeitlich begrenzter Veranstaltungen beträgt die Gebühr pro Anlass CHF 150.
@@ -64,36 +66,36 @@ Gebühren nach Zeitaufwand berechnet werden
 4
 Die Erhebung der Gebühr für einen Restaurationsbetrieb bleibt vorbehalten.
 2. Restaurationsbetriebe, Vereins- und Klubwirtschaften sowie Quartiertreffpunkte
-§ 4.4) Bei Neueröffnung eines Betriebs erhebt die Bewilligungehörde
+§ 4.5) Bei Neueröffnung eines Betriebs erhebt die Bewilligungehörde
 von den Bewilligunginhaberinnen oder -inhabern eine Gebühr von
 CHF 500.
 2
 Für aufwendige oder besondere Abklärungen können zusätzliche
 Gebühren nach Zeitaufwand berechnet werden.
 3. Gelegenheits- und Festwirtschaften
-§ 5.5) Die Bewilligungbehörde erhebt pro Anlass eine Gebühr von
+§ 5.6) Die Bewilligungbehörde erhebt pro Anlass eine Gebühr von
 CHF 150.
 2
 Bei Anlässen und Veranstaltungen für einen gemeinnützigen oder
 wohltätigen Zweck kann die Bewilligungsbehörde die Gebühr angemessen reduzieren oder auf deren Erhebung verzichten.
 4. Änderung bestehender Bewilligungen
-§ 6.6)
+§ 6.7)
 5. Restaurationsfläche
-§ 7.7)
+§ 7.8)
 
-3)
+4)
 
 § 3: Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006);
 Abs. 2 eingefügt durch denselben RRB; dadurch wurden die bisherigen Abs. 2
 und 3 zu Abs. 3 und 4.
-4)
-§ 4 Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
 5)
-§ 5 Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+§ 4 Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
 6)
-§§ 6 und 7 aufgehoben durch RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+§ 5 Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
 7)
-§ 7: Siehe Fussnote 6.
+§§ 6 und 7 aufgehoben durch RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+8)
+§ 7: Siehe Fussnote 7.
 
 2
 
@@ -102,7 +104,7 @@ Gastgewerbe: GebührenV
 563.170
 
 6. Weitere Gebühren
-§ 8.8) Von der zuständigen Verwaltungseinheit im Bereich Dienste
+§ 8.9) Von der zuständigen Verwaltungseinheit im Bauinspektorat
 werden weitere Gebühren erhoben für:
 – Änderung der Bewilligungsinhaberin
 oder des Bewilligungsinhabers . . . . . . . . CHF 500
@@ -124,7 +126,7 @@ Gesuchs . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 100 bis CHF 50
 – Kontrollen gemäss § 38 des Gesetzes . . . CHF 300 bis CHF 1'000
 – sonstige Verfügungen . . . . . . . . . . . . . . . . CHF 150 bis CHF 1'000
 7. Allgemeine Verwaltungsgebühren
-§ 9.9) Es werden folgende Kanzleigebühren erhoben:
+§ 9.10) Es werden folgende Kanzleigebühren erhoben:
 – Für Erstellen von Fotokopien, pro Kopie . . . . . . . . . . . . . Fr. 2.–
 – Effektive Auslagen von Porti, Telefonen, Fax usw.
 – Für Vorladungen, die wegen Versäumnissen zu erlassen
@@ -136,15 +138,16 @@ Kantonsblatt werden die effektiven Kosten verrechnet.
 Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
 in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
 
-8)
 9)
 
-§ 8 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+§ 8 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006); Einleitungssatz geändert durch § 3 Ziff. 58 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+10)
 § 9 Abs. 1 Alinea 4 aufgehoben durch RRB vom 27. 6. 2006 (wirksam seit 2. 7.
 2006); Abs. 3 beigefügt durch denselben RRB.
 
 3
-1. 10. 2006 74
+1. 1. 2009 81
 
 563.170
 
