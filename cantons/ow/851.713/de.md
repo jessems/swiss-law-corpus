@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.713"
 title: "Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu TARMED für das Kantonsspital"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67242/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/67244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13104"
 format: "pdf"
 ---
@@ -29,9 +29,10 @@ Kantonsspitälern Uri, Nidwalden und Obwalden (UNO-Spitäler) und
 santésuisse vom 16. Januar 2007 mit einem Taxpunktwert von Fr. 0.87 wird
 mit Gültigkeit ab 1. Januar 2007 genehmigt.
 2
-Der Anhang A zum Vertrag über den Taxpunktwert zu TARMED zwischen
-den Kantonsspitälern Uri, Nidwalden und Obwalden (UNO-Spitäler) und
-santésuisse mit einem Taxpunktwert von Fr. 0.87 wird genehmigt.3
+Der Anhang A vom 22. August 2008 zum Vertrag über den Taxpunktwert
+zu TARMED zwischen den Kantonsspitälern Uri, Nidwalden und Obwalden
+(UNO-Spitäler) und santésuisse mit einem Taxpunktwert von Fr. 0.87 wird
+genehmigt.3
 
 Art. 2
 
@@ -58,14 +59,16 @@ das Bundesverwaltungsgericht5 innert 30 Tagen ab Eröffnung beim
 Bundesverwaltungsgericht Beschwerde erhoben werden.
 
 1
+
 2
 3
 4
 5
 
 ABl 2007, 378; geändert durch Nachtrag vom 18. Dezember 2007, in Kraft seit
-1. Januar 2008 (ABl 2007, 2109)
+1. Januar 2008 (ABl 2007, 2109), und Nachtrag vom 14. Oktober 2008, in Kraft seit
+1. Januar 2009 (ABl 2008, 1690)
 SR 832.10
-Eingefügt durch Nachtrag vom 18. Dezember 2007
+Geändert durch Nachtrag vom 14. Oktober 2008
 ABl 2006, 175
 SR 173.32
