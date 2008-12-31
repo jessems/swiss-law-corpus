@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2)"
 short: "OPP 2"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i superstiti e l’invalidità
 831.441.1
 
 (OPP 2)
-del 18 aprile 1984 (Stato 1° gennaio 2008)
+del 18 aprile 1984 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 97 capoverso 1 della legge federale del 25 giugno 19821
@@ -94,7 +94,7 @@ Pensionamento anticipato
 
 chiaia implicata dalla riscossione anticipata, il regolamento dell’istituto di previdenza può consentire agli assicurati acquisti supplementari oltre a quello di tutte le
 prestazioni regolamentari ai sensi dell’articolo 9 capoverso 2 della legge del
-17 dicembre 19933 sul libero passaggio.
+17 dicembre 19933 sul libero passaggio (LFLP).
 2 Gli istituti di previdenza che consentono acquisti per il pensionamento anticipato
 
 conformemente al capoverso 1 devono definire i loro piani di previdenza in modo
@@ -234,7 +234,7 @@ Sezione 1: Categorie di persone assicurate e salario coordinato
 Art. 1j8
 
 Salariati esenti dall’assicurazione obbligatoria
-(art. 2 cpv. 2 LPP)
+(art. 2 cpv. 2 e 4 LPP)9
 
 1 I seguenti salariati non sottostanno all’assicurazione obbligatoria:
 
@@ -242,20 +242,17 @@ a.
 
 i salariati il cui datore di lavoro non è sottoposto all’obbligo di versare contributi all’AVS;
 
-b.
-
-i salariati assunti per un periodo limitato non superiore ai tre mesi; se il rapporto di lavoro è prolungato oltre i tre mesi, il salariato è assicurato dal
-momento in cui è stato convenuto il prolungamento;
-
+b.10 i salariati assunti per un periodo limitato non superiore ai tre mesi; è fatto
+salvo l’articolo 1k;
 c.
 
 i salariati che esercitano un’attività accessoria, se sono già obbligatoriamente
 assicurati per l’attività lucrativa principale oppure se esercitano un’attività
 lucrativa indipendente a titolo principale;
 
-d.9 le persone che sono invalide almeno in misura del 70 per cento, ai sensi
+d.11 le persone che sono invalide almeno in misura del 70 per cento, ai sensi
 dell’AI;
-e.10 i seguenti membri della famiglia del conduttore di un’azienda agricola, che
+e.12 i seguenti membri della famiglia del conduttore di un’azienda agricola, che
 vi lavorano:
 1. i parenti del conduttore in linea ascendente e discendente, nonché i loro
 congiunti o partner registrati,
@@ -278,10 +275,16 @@ all’articolo 46 LPP.
 8
 9
 10
+11
+12
 
-Originario cap. 1.
+Originario Cap. 1.
 Originario art. 1.
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3551).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3551).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
 Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
@@ -291,14 +294,34 @@ la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 20
 
 831.441.1
 
-Art. 211
+Art. 1k13
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+Salariati assunti per un periodo limitato
+(art. 2 cpv. 4 LPP)
+
+I salariati assunti o impiegati per un periodo limitato sottostanno all’assicurazione
+obbligatoria, se:
+a.
+
+il rapporto di lavoro è prolungato, senza interruzione, oltre i tre mesi: in tal
+caso il salariato è assicurato dal momento in cui è stato convenuto il prolungamento;
+
+b.
+
+sono stati a più riprese assunti dallo stesso datore di lavoro, o impiegati dalla
+stessa impresa che presta il personale, per un periodo complessivamente
+superiore a tre mesi e senza interruzioni superiori a tre mesi: in tal caso il
+salariato è assicurato dall’inizio del quarto mese di lavoro; se prima dell’inizio del rapporto di lavoro è stato tuttavia convenuto che il salariato è assunto
+o impiegato per una durata complessiva superiore a tre mesi, l’assoggettamento comincia contemporaneamente al rapporto di lavoro.
+
+Art. 214
 
 Fornitura di personale a prestito
 (art. 2 cpv. 4 LPP)
 
-I lavoratori occupati in un’impresa acquisitrice nell’ambito di una fornitura di personale a prestito conformemente alla legge federale del 6 ottobre 198912 sul collocamento e il personale a prestito sono considerati impiegati dell’impresa che presta il
+I lavoratori occupati in un’impresa acquisitrice nell’ambito di una fornitura di personale a prestito conformemente alla legge federale del 6 ottobre 198915 sul collocamento e il personale a prestito sono considerati impiegati dell’impresa che presta il
 personale.
 Art. 3
 
@@ -328,45 +351,40 @@ al salario medio di ogni categoria professionale.
 coordinato basandosi sul salario versato per un determinato periodo di pagamento.
 Gli importi limite fissati negli articoli 2, 7, 8 e 46 LPP devono allora essere convertiti per il corrispondente periodo di pagamento. Se il salario diventa temporaneamente inferiore all’importo limite minimo, il salariato resta comunque sottoposto
 all’assicurazione obbligatoria.
-Art. 3a13
+13
+14
+15
+
+6
+
+Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3551).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+RS 823.11
+
+831.441.1
+
+OPP 2
+
+Art. 3a16
 
 Importo minimo del salario assicurato
 (art. 8 LPP)
 
 1 Per le persone che sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2
 
-LPP e che percepiscono da un datore di lavoro un salario determinante AVS superiore a 19 890 franchi, deve essere assicurato un importo di almeno 3315 franchi.14
+LPP e che percepiscono da un datore di lavoro un salario determinante AVS superiore a 20 520 franchi, deve essere assicurato un importo di almeno 3420 franchi.17
 2 Il salario minimo assicurato secondo il capoverso 1 vale anche per l’assicurazione
 
 obbligatoria di persone per le quali gli importi limite sono ridotti conformemente
 all’articolo 4.
-
-11
-12
-13
-14
-
-6
-
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-RS 823.11
-Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4159).
-
-831.441.1
-
-OPP 2
-
-Art. 415
+Art. 418
 
 Salario coordinato di assicurati parzialmente invalidi
 (art. 8 e 34 cpv. 1 lett. b LPP)
 
 Per le persone parzialmente invalide ai sensi della legge federale del 19 giugno
-195916 sull’assicurazione per l’invalidità, gli importi limite fissati negli articoli 2, 7,
+195919 sull’assicurazione per l’invalidità, gli importi limite fissati negli articoli 2, 7,
 8 capoverso 1 e 46 LPP sono ridotti come segue:
 Diritto alla rendita in frazioni
 di una rendita intera
@@ -381,7 +399,7 @@ Riduzione degli importi limite
 ½
 ¾
 
-Art. 517
+Art. 520
 
 Adattamento all’AVS
 (art. 9 LPP)
@@ -393,17 +411,39 @@ franchi
 Nuovi importi
 franchi
 
-19 350
-22 575
-77 400
-3 225
-
 19 890
 23 205
 79 560
 3 315
 
+20 520
+23 940
+82 080
+3 420
+
+16
+17
+18
+19
+20
+
+Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4725).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+RS 831.20
+Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4725).
+
+7
+
+831.441.1
+
 Art. 6
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Inizio dell’assicurazione
 (art. 10 cpv. 1 LPP)
@@ -424,30 +464,14 @@ l’assicurazione di tutti i salariati sottoposti alla legge presso questo istit
 2 Se il datore di lavoro vuole affiliarsi a diversi istituti di previdenza registrati, deve
 
 definire ogni gruppo d’assicurati in modo tale che tutti i salariati sottoposti alla legge
-15
-16
-17
-
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-RS 831.20
-Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4159).
-
-7
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 siano assicurati. In caso di lacune nella definizione dei gruppi d’assicurati, gli istituti
 di previdenza sono solidalmente responsabili delle prestazioni legali. Essi possono
 esercitare il regresso contro il datore di lavoro.
-Art. 818
+Art. 821
 Art. 9
 
 Verifica dell’affiliazione
-(art. 11 e 56 cpv. 1 lett. h LPP19)
+(art. 11 e 56 cpv. 1 lett. h LPP22)
 
 1 Il datore di lavoro deve fornire alla sua cassa di compensazione dell’AVS tutte le
 
@@ -458,16 +482,37 @@ sua affiliazione in conformità della LPP. Se è il solo datore di lavoro affili
 di vigilanza costituisce un’attestazione sufficiente.
 3 La cassa di compensazione dell’AVS annuncia all’istituto collettore i datori di
 
-lavoro che non adempiono il loro obbligo d’affiliazione. Essa gli trasmette l’inserto.20
+lavoro che non adempiono il loro obbligo d’affiliazione. Essa gli trasmette l’inserto.23
 4 L’Ufficio federale delle assicurazioni sociali (Ufficio federale) impartisce direttive
 alle casse di compensazione dell’AVS, in particolare sulla procedura, sul momento
-del controllo e sui documenti da presentare.21
+del controllo e sui documenti da presentare.24
+
+21
+22
+23
+24
+
+8
+
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+
+831.441.1
+
+OPP 2
+
 5 Il fondo di garanzia versa alle casse di compensazione dell’AVS un’indennità di
 
 9 franchi per ogni caso esaminato nell’ambito della verifica dell’affiliazione dei
 datori di lavoro ad esse assoggettati (art. 11 cpv. 4 LPP). Entro il 31 marzo dell’anno
 successivo, le casse di compensazione dell’AVS annunciano al fondo di garanzia i
-controlli da esse effettuati mediante il formulario prescritto dall’Ufficio federale.22
+controlli da esse effettuati mediante il formulario prescritto dall’Ufficio federale.25
 Art. 10
 
 Obbligo d’informare del datore di lavoro
@@ -478,29 +523,6 @@ all’assicurazione obbligatoria e fornire le indicazioni necessarie alla tenuta
 di vecchiaia e al calcolo dei contributi. Deve inoltre fornire all’ufficio di controllo le
 informazioni di cui quest’ultimo necessita per il disbrigo delle proprie incombenze
 (art. 35).
-
-18
-19
-20
-21
-22
-
-8
-
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-
-831.441.1
-
-OPP 2
 
 Sezione 3:
 Conti individuali di vecchiaia e prestazioni di libero passaggio
@@ -526,16 +548,30 @@ gli accrediti di vecchiaia senza interessi per l’anno civile trascorso.
 3 Se si realizza un evento assicurato o se l’assicurato lascia l’istituto di previdenza
 
 nel corso dell’anno si devono accreditare sul conto di vecchiaia:
-a.23 l’interesse previsto nel capoverso 2 lettera a calcolato proporzionalmente
+a.26 l’interesse previsto nel capoverso 2 lettera a calcolato proporzionalmente
 fino all’insorgenza dell’evento assicurato o del caso di libero passaggio
-secondo l’articolo 2 della legge del 17 dicembre 199324 sul libero passaggio
-(LFLP);
+secondo l’articolo 2 LFLP27;
 b.
 
 gli accrediti di vecchiaia senza interessi fino all’insorgenza dell’evento assicurato o fino all’uscita dell’assicurato.
 
 4 Se l’assicurato entra nell’istituto di previdenza nel corso dell’anno, alla fine
 dell’anno civile si devono accreditare sul suo conto di vecchiaia:
+
+25
+26
+27
+
+Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
+RS 831.42
+
+9
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 a.
 
@@ -550,46 +586,29 @@ c.
 
 gli accrediti di vecchiaia senza interessi per la frazione d’anno in cui l’assicurato ha fatto parte dell’istituto di previdenza.
 
-Art. 1225
+Art. 1228
 
 Saggio minimo d’interesse
 (art. 15 cpv. 2 LPP)
 
 Sull’avere di vecchiaia si corrisponde un interesse minimo:
-
-23
-24
-25
-26
-
 a.
 
 per il periodo fino al 31 dicembre 2002: del 4 per cento al minimo;
 
-b.26
+b.29
 
 per il periodo a partire dal 1° gennaio fino al 31 dicembre 2003: del 3,25 per
 cento al minimo;
 
-Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
-RS 831.42
-Nuovo testo giusta il n. I dell’O del 23 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3904).
-Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4249).
-
-9
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
-c.27 per il periodo a partire dal 1° gennaio fino al 31 dicembre 2004: del 2,25 per
+c.30 per il periodo a partire dal 1° gennaio fino al 31 dicembre 2004: del 2,25 per
 cento al minimo;
-d.28 per il periodo a partire dal 1° gennaio 2005 fino al 31 dicembre 2007: del
+d.31 per il periodo a partire dal 1° gennaio 2005 fino al 31 dicembre 2007: del
 2,5 per cento al minimo;
-e.29 per il periodo a partire dal 1° gennaio 2008: del 2,75 per cento al minimo.
-Art. 12a e 12b 30
+e.32 per il periodo a partire dal 1° gennaio 2008 fino al 31 dicembre 2008: del
+2,75 per cento al minimo;
+f.33 per il periodo a partire dal 1° gennaio 2009: del 2 per cento al minimo.
+Art. 12a e 12b 34
 Art. 13
 
 Età determinante per il calcolo degli accrediti di vecchiaia
@@ -597,10 +616,39 @@ Età determinante per il calcolo degli accrediti di vecchiaia
 
 L’età determinante il tasso applicabile al calcolo degli accrediti di vecchiaia risulta
 dalla differenza tra l’anno civile in corso e l’anno di nascita.
-Art. 1431
+
+28
+29
+30
+31
+32
+33
+34
+
+10
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3904).
+Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4249).
+Introdottta dal n. I dell’O del 10 sett.. 2003 (RU 2003 3523). Nuovo testo giusta il n. I
+dell’O del 1° set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4249).
+Introdotta dal n. I dell’O del 1° set. 2004 (RU 2004 4249). Nuovo testo giusta il n. I
+dell’O del 5 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4441).
+Introdotta dal n. I dell’O del 5 set. 2007 (RU 2007 4441). Nuovo testo giusta il n. I dell’O
+del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5189).
+Introdotta dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5189).
+Introdotti dal n. I dell’O del 23 ott. 2002 (RU 2002 3904). Abrogati dal n. I dell’O del
+18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279 4653).
+
+831.441.1
+
+OPP 2
+
+Art. 1435
 
 Conto di vecchiaia di assicurati invalidi
-(art. 15, 34 cpv. 1 lett. b LPP e 18 LFLP32)33
+(art. 15, 34 cpv. 1 lett. b LPP e 18 LFLP36)37
 
 1 Nella prospettiva di un possibile reinserimento nella vita attiva, l’istituto di previ-
 
@@ -613,7 +661,7 @@ di calcolo degli accrediti di vecchiaia durante l’invalidità.
 4 Se il diritto a una rendita d’invalidità si estingue in seguito a scomparsa dell’inva-
 
 lidità, l’assicurato ha diritto a una prestazione di libero passaggio il cui importo corrisponde al suo avere di vecchiaia.
-Art. 1534
+Art. 1538
 
 Casi d’invalidità parziale
 (art. 15 e 34 cpv. 1 lett. b LPP)
@@ -622,35 +670,6 @@ Casi d’invalidità parziale
 
 divide il suo avere di vecchiaia in una parte corrispondente al diritto alla rendita e in
 una parte attiva come segue:
-
-27
-28
-29
-30
-31
-32
-33
-34
-
-10
-
-Introdottta dal n. I dell’O del 10 sett.. 2003 (RU 2003 3523). Nuovo testo giusta il n. I
-dell’O del 1° set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4249).
-Introdotta dal n. I dell’O del 1° set. 2004 (RU 2004 4249). Nuovo testo giusta il n. I
-dell’O del 5 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4441).
-Introdotta dal n. I dell’O del 5 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4441).
-Introdotti dal n. I dell’O del 23 ott. 2002 (RU 2002 3904). Abrogati dal n. I dell’O del
-18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4279 4653).
-Vedi anche le disp. fin. della modifica del 18 ago. 2004 alla fine del presente testo.
-RS 831.42
-Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-
-831.441.1
-
-OPP 2
-
 Diritto alla rendita in frazioni
 di una rendita intera
 
@@ -674,24 +693,43 @@ su un’attività lucrativa continuata
 
 2 La parte dell’avere di vecchiaia fondata sull’invalidità parziale deve essere trattata
 secondo l’articolo 14. L’avere di vecchiaia fondato su un’attività lucrativa continuata è equiparato all’avere di vecchiaia di un assicurato che esercita un’attività lucrativa a tempo pieno ed è trattato, in caso di fine del rapporto di lavoro, secondo gli
-articoli 3–5 LFLP35.
+articoli 3–5 LFLP39.
+
+35
+36
+37
+38
+39
+
+Vedi anche le disp. fin. della modifica del 18 ago. 2004 alla fine del presente testo.
+RS 831.42
+Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+RS 831.42
+
+11
+
+831.441.1
 
 Art. 16
 
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 Determinazione della prestazione di libero passaggio secondo
 il regime obbligatorio
-(art. 15 LPP e 18 LFLP36)37
+(art. 15 LPP e 18 LFLP40)41
 
 1 Al momento del trasferimento della prestazione di libero passaggio, l’istituto di
 
 previdenza deve indicare separatamente l’avere di vecchiaia acquisito in virtù della
 LPP. Se l’assicurato ha raggiunto l’età di 50 anni, l’istituto deve indicare anche lo
-stato dell’avere di vecchiaia in questa data ...38
+stato dell’avere di vecchiaia in questa data ...42
 2 Sono considerati elementi dell’avere di vecchiaia acquisito in virtù della LPP anche
 
-gli interessi risultanti da un saggio superiore al saggio minimo fissato nell’articolo 12.39
+gli interessi risultanti da un saggio superiore al saggio minimo fissato nell’articolo 12.43
 
-Sezione 3a:40 Scioglimento dei contratti
+Sezione 3a:44 Scioglimento dei contratti
 Art. 16a
 
 Calcolo della riserva matematica
@@ -699,46 +737,50 @@ Calcolo della riserva matematica
 
 1 In caso di scioglimento dei contratti tra gli istituti di assicurazione e gli istituti di
 
-previdenza che soggiacciono alla LFLP41, la riserva matematica corrisponde
+previdenza che soggiacciono alla LFLP45, la riserva matematica corrisponde
 all’importo che l’istituto di assicurazione esigerebbe dall’istituto di previdenza per
 concludere un nuovo contratto concernente lo stesso effettivo di assicurati e di
 titolari di rendite nello stesso momento e per le stesse prestazioni. Le spese derivanti
 dalla conclusione di un nuovo contratto non sono conteggiate. Il tasso d’interesse
-tecnico corrisponde al massimo al tasso più elevato secondo l’articolo 8 dell’ordinanza del 3 ottobre 199442 sul libero passaggio.
-35
-36
-37
-38
-39
-40
-41
-42
-
-RS 831.42
-RS 831.42
-Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
-Rinvio stralciato dal n. I dell’O del 9 dic. 1996 (RU 1996 3452).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-RS 831.42
-RS 831.425
-
-11
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
+tecnico corrisponde al massimo al tasso più elevato secondo l’articolo 8 dell’ordinanza del 3 ottobre 199446 sul libero passaggio.
 2 Gli
 
 istituti di assicurazione operanti nel settore della previdenza professionale
-regolano il calcolo della riserva matematica conformemente al capoverso 1 e sottopongono il suo disciplinamento all’approvazione dell’Ufficio federale delle assicurazioni private.
+regolano il calcolo della riserva matematica conformemente al capoverso 1 e sottopongono il suo disciplinamento all’approvazione dell'Autorità federale di vigilanza
+dei mercati finanziari47.
 
 3 L’istituto di previdenza che trasferisce beneficiari di rendite a un altro istituto di
 
 previdenza comunica a quest’ultimo ogni informazione necessaria al calcolo e al
 versamento delle prestazioni.
+
+40
+41
+42
+43
+44
+45
+46
+47
+
+12
+
+RS 831.42
+Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3452).
+Rinvio stralciato dal n. I dell’O del 9 dic. 1996 (RU 1996 3452).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+RS 831.42
+RS 831.425
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo.
+
+831.441.1
+
+OPP 2
+
 Art. 16b
 
 Appartenenza dei beneficiari di rendite in caso di insolvenza
@@ -750,12 +792,12 @@ datore di lavoro, i beneficiari di rendite restano presso l’istituto di previd
 conformemente alle disposizioni regolamentari in vigore fino a quel momento.
 
 Sezione 4: Prestazioni dell’assicurazione
-Art. 1743
-Art. 1844
+Art. 1748
+Art. 1849
 
 Salario coordinato per il calcolo delle prestazioni per i superstiti
 e di quelle d’invalidità
-(art. 24 cpv. 4 e 34 cpv. 1 lett. a LPP45)
+(art. 24 cpv. 4 e 34 cpv. 1 lett. a LPP50)
 
 1 In caso di decesso o d’invalidità, il salario coordinato durante l’ultimo anno d’assi-
 
@@ -771,29 +813,32 @@ in salario annuo.
 
 ha fruito completamente della sua capacità di guadagno a causa di malattia, infortunio o per altri motivi analoghi, il salario coordinato è calcolato in base a un salario
 corrispondente a una capacità di guadagno completa.
+Art. 1951
 
-43
-44
-45
-
-12
+48
+49
+50
+51
 
 Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
 (RU 2004 4279 4653).
 Vedi anche le disp. fin. della modifica del 18 ago. 2004 alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
+
+13
 
 831.441.1
 
-OPP 2
-
-Art. 1946
 Art. 20
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Diritto del coniuge divorziato e dell’ex partner registrato
 alle prestazioni per i superstiti
-(art. 19 cpv. 3 e 19a LPP) 47
+(art. 19 cpv. 3 e 19a LPP) 52
 
 1 Dopo la morte dell’ex coniuge, il coniuge divorziato è equiparato alla vedova o al
 
@@ -805,7 +850,7 @@ il matrimonio sia durato almeno dieci anni, e
 b.
 
 in virtù della sentenza di divorzio, gli sia stata assegnata un’indennità in
-capitale invece di una rendita vitalizia.48
+capitale invece di una rendita vitalizia.53
 
 1bis In caso di morte di uno degli ex partner registrati dopo lo scioglimento giudiziale
 dell’unione domestica, l’ex partner superstite è equiparato alla vedova o al vedovo a
@@ -818,14 +863,14 @@ l’unione domestica sia durata almeno dieci anni, e
 b.
 
 gli sia stata assegnata un’indennità in capitale o una rendita vitalizia in virtù
-della sentenza di scioglimento.49
+della sentenza di scioglimento.54
 
 2 Le prestazioni dell’istituto di previdenza possono tuttavia essere ridotte nella
 misura in cui, sommate a quelle di altre assicurazioni, e particolarmente quelle
 dell’AVS e dell’AI, superino l’importo delle pretese derivanti dalla sentenza di
-divorzio o di scioglimento dell’unione domestica registrata.50
+divorzio o di scioglimento dell’unione domestica registrata.55
 
-Art. 20a51
+Art. 20a56
 
 Contributi versati dall’assicurato
 (art. 20a cpv. 1 lett. c LPP)
@@ -833,22 +878,25 @@ Contributi versati dall’assicurato
 I contributi versati dall’assicurato secondo l’articolo 20a capoverso 1 lettera c LPP
 comprendono anche le somme di acquisto da esso versate.
 
-46
-47
+Sezione 5:57 …
+Art. 21 a 23
 
-48
-49
+52
 
-50
+53
+54
 
-51
+55
 
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
+56
+57
+
+14
+
 Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
 Introdotto dal n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
@@ -856,24 +904,21 @@ la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 20
 Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
+Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
-
-13
+Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
 
 831.441.1
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
-Sezione 5:52 ...
-Art. 21 a 23
+OPP 2
 
 Sezione 6:
 Sovrindennizzo e coordinamento con altre assicurazioni sociali
 Art. 24
 
 Profitti indebiti
-(art. 34a LPP)53
+(art. 34a LPP)58
 
 1 L’istituto di previdenza può ridurre le prestazioni per i superstiti o quelle d’invali-
 
@@ -885,43 +930,21 @@ vengono versati alle persone aventi diritto sulla base dell’evento danneggiant
 le rendite o le prestazioni in capitale al loro valore di trasformazione in rendite,
 provenienti da assicurazioni sociali e da istituti di previdenza svizzeri ed esteri, ad
 eccezione degli assegni per grandi invalidi, delle indennità per menomazioni dell’integrità e di prestazioni analoghe. È inoltre conteggiato il reddito dell’attività lucrativa o il reddito sostitutivo conseguito o che può presumibilmente essere ancora
-conseguito da beneficiari di prestazioni d’invalidità.54
+conseguito da beneficiari di prestazioni d’invalidità.59
 3 I redditi dei vedovi o dei partner registrati superstiti e degli orfani sono conteggiati
 
-insieme.55
+insieme.60
 4 L’avente diritto deve fornire all’istituto di previdenza informazioni su tutti i redditi
 
 conteggiabili.
 5 L’istituto di previdenza può sempre riesaminare le condizioni e l’estensione di una
 
 riduzione e adattare le sue prestazioni se la situazione si modifica in modo importante.
-
-52
-53
-54
-55
-
-14
-
-Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3729).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-
-831.441.1
-
-OPP 2
-
-Art. 2556
+Art. 2561
 
 Coordinamento con l’assicurazione contro gli infortuni
 e l’assicurazione militare
-(art. 34a LPP)57
+(art. 34a LPP)62
 
 1 L’istituto di previdenza può ridurre il versamento di prestazioni giusta l’articolo 24
 
@@ -931,29 +954,44 @@ fornire prestazioni per lo stesso evento assicurato.
 
 stazioni dell’assicurazione contro gli infortuni o dell’assicurazione militare se queste
 assicurazioni hanno ridotto o rifiutato prestazioni fondandosi sugli articoli 21 della
-legge federale del 6 ottobre 200058 sulla parte generale del diritto delle assicurazioni
-sociali (LPGA), 37 della legge federale del 20 marzo 198159 sull’assicurazione
-contro gli infortuni (LAINF), 39 LAINF, 65 della legge federale del 19 giugno
-199260 sull’assicurazione militare (LAM) o 66 LAM.61
-3 ...62
-
-Art. 2663
-
-Indennità giornaliera di malattia in sostituzione del salario
-(art. 34a cpv. 1 e 26 cpv. 2 LPP)64
-
-L’istituto di previdenza può differire il diritto a prestazioni d’invalidità fino all’esaurimento del diritto all’indennità giornaliera se:
-
-56
-57
+legge federale del 6 ottobre 200063 sulla parte generale del diritto delle assicurazioni
 58
 59
 60
+
 61
 62
 63
-64
 
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3729).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3729).
+RS 830.1
+
+15
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+sociali (LPGA), 37 e 39 della legge federale del 20 marzo 198164 sull’assicurazione
+contro gli infortuni, o 65 e 66 della legge federale del 19 giugno 199265
+sull’assicurazione militare.66
+3 …67
+
+Art. 2668
+
+Indennità giornaliera di malattia in sostituzione del salario
+(art. 34a cpv. 1 e 26 cpv. 2 LPP)69
+
+L’istituto di previdenza può differire il diritto a prestazioni d’invalidità fino all’esaurimento del diritto all’indennità giornaliera se:
 a.
 
 l’assicurato, in sostituzione del salario intero, riceve indennità giornaliere
@@ -965,27 +1003,7 @@ b.
 se le indennità giornaliere sono state finanziate almeno per la metà dal datore
 di lavoro.
 
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3729).
-RS 830.1
-RS 832.20
-RS 833.1
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
-Originario art. 27.
-Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3729).
-
-15
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
-Sezione 7:65 Regresso
+Sezione 7:70 Regresso
 Art. 27
 
 Surrogazione
@@ -1005,6 +1023,33 @@ risarcimento.
 responsabilità civile, l’istituto di previdenza è surrogato anche nel diritto del danneggiato. Le eccezioni derivate dal contratto di assicurazione non opponibili al
 danneggiato non possono essere fatte valere neppure dall’istituto di previdenza per
 quanto riguarda il suo diritto di regresso.
+
+64
+65
+66
+67
+68
+69
+70
+
+16
+
+RS 832.20
+RS 833.1
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
+Originario art. 27.
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3729).
+Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+
+831.441.1
+
+OPP 2
+
 Art. 27a
 
 Estensione
@@ -1028,18 +1073,6 @@ dall’assicurato, dai suoi superstiti e da altri beneficiari secondo l’artico
 Se può essere recuperata unicamente una parte dell’indennità dovuta dal terzo,
 l’assicurato, i suoi superstiti e altri beneficiari secondo l’articolo 20a LPP hanno un
 diritto preferenziale su questa parte.
-
-65
-
-16
-
-Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-
-831.441.1
-
-OPP 2
-
 Art. 27b
 
 Classificazione dei diritti
@@ -1068,15 +1101,28 @@ Limitazione del diritto di regresso
 
 partner registrato dell’assicurato, i parenti dell’assicurato in linea ascendente o
 discendente o le persone che vivono in comunione domestica con l’assicurato unicamente se hanno provocato l’evento assicurato intenzionalmente o per negligenza
-grave.66
+grave.71
 2 La stessa limitazione vale per il diritto di regresso relativo a un infortunio profes-
 
 sionale contro il datore di lavoro dell’assicurato nonché contro i suoi familiari e
 salariati.
-3 La limitazione del diritto di regresso dell’istituto di previdenza vien meno se e per
 
+71
+
+Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+
+17
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+3 La limitazione del diritto di regresso dell’istituto di previdenza vien meno se e per
 quanto la persona contro cui è esercitato il regresso è assicurata obbligatoriamente
-per la responsabilità civile.67
+per la responsabilità civile.72
+
 Art. 27d
 
 Convenzioni
@@ -1084,7 +1130,7 @@ Convenzioni
 
 L’istituto di previdenza cui spetta il diritto di regresso secondo l’articolo 34b LPP
 può concludere con assicurazioni sociali cui spetta il diritto di regresso secondo gli
-articoli 72–75 LPGA68 e con altri interessati convenzioni destinate a semplificare il
+articoli 72–75 LPGA73 e con altri interessati convenzioni destinate a semplificare il
 disbrigo dei casi di regresso.
 Art. 27e
 
@@ -1093,27 +1139,7 @@ le assicurazioni sociali aventi diritto al regresso
 (art. 34b LPP)
 
 Se all’azione di regresso partecipano l’istituto di previdenza e altre assicurazioni
-sociali secondo gli articoli 34b LPP o 72 segg. LPGA69, l’istituto e le assicurazioni
-
-66
-
-67
-68
-69
-
-Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-Introdotto dal n. II 4 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-RS 830.1
-RS 830.1
-
-17
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
+sociali secondo gli articoli 34b LPP o 72 segg. LPGA74, l’istituto e le assicurazioni
 costituiscono una comunità di creditori in solido. Le assicurazioni sono tenute a
 compensare reciprocamente le prestazioni congruenti dovute da ognuna di esse.
 Art. 27f
@@ -1125,6 +1151,13 @@ di un’assicurazione per la responsabilità civile
 Se all’azione di regresso partecipano più assicuratori, essi designano un unico rappresentante nei confronti del responsabile non titolare di un’assicurazione per la
 responsabilità civile. Se non giungono a un’intesa, la rappresentanza è esercitata
 nell’ordine seguente:
+
+72
+73
+74
+
+18
+
 a.
 
 dall’assicurazione contro gli infortuni;
@@ -1141,47 +1174,36 @@ d.
 
 dall’AVS/AI.
 
-Sezione 8:70 Procedura in caso di liquidazione parziale o totale
-Art. 27g
-
-Diritto ai fondi liberi in caso di liquidazione totale o parziale
-(Art. 53d cpv. 1 LPP e art. 23 cpv. 1 LFLP)71
-
-1 In caso di liquidazione totale o parziale, sussiste un diritto individuale a una parte
-
-dei fondi liberi se l’uscita è individuale e un diritto individuale o collettivo se
-l’uscita è collettiva.72
-1bis Per il calcolo dei fondi liberi l’istituto di previdenza deve basarsi su un bilancio
-commerciale e un bilancio tecnico commentati, dai quali risulti chiaramente la
-situazione finanziaria effettiva.73
-2 In caso di modifiche importanti degli attivi o dei passivi tra il giorno determinante
-
-per la liquidazione parziale o totale e il trasferimento dei fondi, i fondi liberi da
-trasferire possono essere adeguati di conseguenza.
-3 I disavanzi tecnici sono determinati secondo l’articolo 44 OPP 2. Un’eventuale
-
-deduzione di un disavanzo tecnico si opera individualmente sulla prestazione d’uscita. Se la prestazione d’uscita è già stata versata senza diminuzioni, l’assicurato deve
-restituire l’importo corrispondente alla deduzione.
-
-70
-71
-72
-73
-
-18
-
-Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+Introdotto dal n. II 4 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+RS 830.1
+RS 830.1
 
 831.441.1
 
 OPP 2
 
+Sezione 8:75 Procedura in caso di liquidazione parziale o totale
+Art. 27g
+
+Diritto ai fondi liberi in caso di liquidazione totale o parziale
+(art. 53d cpv. 1 LPP e art. 23 cpv. 1 LFLP76)77
+
+1 In caso di liquidazione totale o parziale, sussiste un diritto individuale a una parte
+
+dei fondi liberi se l’uscita è individuale e un diritto individuale o collettivo se
+l’uscita è collettiva.78
+1bis Per il calcolo dei fondi liberi l’istituto di previdenza deve basarsi su un bilancio
+commerciale e un bilancio tecnico commentati, dai quali risulti chiaramente la
+situazione finanziaria effettiva.79
+2 In caso di modifiche importanti degli attivi o dei passivi tra il giorno determinante
+
+per la liquidazione parziale o totale e il trasferimento dei fondi, i fondi liberi da
+trasferire possono essere adeguati di conseguenza.
+3 I disavanzi tecnici sono determinati secondo l’articolo 44. Un’eventuale deduzione
+
+di un disavanzo tecnico si opera individualmente sulla prestazione d’uscita. Se la
+prestazione d’uscita è già stata versata senza diminuzioni, l’assicurato deve restituire
+l’importo corrispondente alla deduzione.
 Art. 27h
 
 Diritto collettivo ad accantonamenti e a riserve di
@@ -1192,7 +1214,7 @@ fluttuazione in caso di liquidazione parziale o totale
 
 collettiva), al diritto ai fondi liberi si aggiunge un diritto collettivo di partecipazione
 proporzionale agli accantonamenti e alle riserve di fluttuazione secondo l’articolo 48e, sempre che i rischi attuariali e legati agli investimenti siano parimenti
-trasferiti.74 In particolare occorre considerare anche la forma dei valori patrimoniali
+trasferiti.80 In particolare occorre considerare anche la forma dei valori patrimoniali
 da trasferire. Inoltre, si può tener conto anche del contributo fornito dal collettivo
 uscente alla costituzione degli accantonamenti e delle riserve di fluttuazione.
 2 In caso di uscita collettiva, l’organo paritetico o l’organo competente dell’istituto
@@ -1202,6 +1224,31 @@ fluttuazione.
 3 Il diritto collettivo su accantonamenti e riserve di fluttuazione deve essere in ogni
 
 caso trasferito collettivamente al nuovo istituto di previdenza.
+
+75
+76
+77
+78
+79
+80
+
+Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+RS 831.42
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4643).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4643).
+Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4643).
+
+19
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 4 In caso di modifiche importanti degli attivi o dei passivi tra il giorno determinante
 
 della liquidazione parziale o totale e il trasferimento dei fondi, gli accantonamenti e
@@ -1211,7 +1258,7 @@ le riserve di fluttuazione da trasferire possono essere adeguati di conseguenza.
 liquidazione parziale o totale dell’istituto di previdenza è stata causata dal gruppo
 che esce collettivamente.
 
-Sezione 9:75 Conservazione di documenti relativi alla previdenza
+Sezione 9:81 Conservazione di documenti relativi alla previdenza
 Art. 27i
 
 Obbligo di conservare i documenti relativi alla previdenza
@@ -1228,28 +1275,9 @@ b.
 
 documenti concernenti i conti o le polizze dell’assicurato;
 
-c.76 documenti concernenti tutte le situazioni determinanti durante il periodo di
+c.82 documenti concernenti tutte le situazioni determinanti durante il periodo di
 assicurazione come acquisti, pagamenti in contanti, prelievi anticipati per la
 proprietà di abitazione e prestazioni di uscita in caso di divorzio o di scioglimento dell’unione domestica registrata;
-
-74
-75
-76
-
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-
-19
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 d.
 
 contratti di affiliazione del datore di lavoro con l’istituto di previdenza;
@@ -1282,6 +1310,22 @@ prende fine l’obbligo di erogare le prestazioni.
 
 fatto valere i suoi diritti, l’obbligo di conservare i documenti dura fino al momento
 in cui l’assicurato compie o avrebbe compiuto 100 anni.
+
+81
+82
+
+20
+
+Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I 3 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+
+831.441.1
+
+OPP 2
+
 3 In caso di libero passaggio, l’obbligo per il precedente istituto di previdenza di
 
 conservare i documenti importanti relativi alla previdenza termina dieci anni dopo il
@@ -1317,13 +1361,6 @@ redditi provenienti dall’attività lucrativa dell’assicurato.
 
 nato nell’assicurazione facoltativa è determinato deducendo dal salario coordinato
 complessivo quello già coperto dall’assicurazione obbligatoria.
-
-20
-
-831.441.1
-
-OPP 2
-
 3 L’assicurato deve annunciare all’istituto di previdenza tutti i redditi dell’attività
 
 lucrativa, sia dipendente che indipendente.
@@ -1348,6 +1385,12 @@ Contributi del datore di lavoro
 
 nato. La ripartizione del salario coordinato tra i datori di lavoro è proporzionale al
 salario versato da ognuno di loro.
+21
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 2 Se il salariato è già sottoposto all’assicurazione obbligatoria per una parte del sala-
 
 rio, questo è preso in considerazione anche per la determinazione della parte di
@@ -1382,13 +1425,7 @@ d.
 
 l’importo dovuto dal datore di lavoro.
 
-21
-
-831.441.1
-
 Art. 32
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Incasso dei contributi da parte dell’istituto di previdenza
 (art. 46 cpv. 4 LPP)
@@ -1402,7 +1439,7 @@ presso il datore di lavoro e l’istituto non riesce ad ottenerli, il versamento
 
 Capitolo 3: Organizzazione
 Sezione 1: Ufficio di controllo
-Art. 3377
+Art. 3383
 
 Condizioni
 
@@ -1410,7 +1447,21 @@ Condizioni
 
 fessionale, fatto salvo il capoverso 3, le persone fisiche e le imprese di revisione che
 sono state abilitate dall’Autorità federale di sorveglianza dei revisori in quanto periti
-revisori ai sensi della legge del 16 dicembre 200578 sui revisori.
+revisori ai sensi della legge del 16 dicembre 200584 sui revisori.
+
+83
+84
+
+22
+
+Nuovo testo giusta il n. II 7 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
+1° gen. 2008 (RS 221.302.3).
+RS 221.302
+
+831.441.1
+
+OPP 2
+
 2 Alla condizione prevista dal capoverso 1, il Controllo federale delle finanze e i
 
 controlli cantonali delle finanze possono pure esercitare la funzione di ufficio di
@@ -1427,12 +1478,6 @@ Indipendenza
 
 L’ufficio di controllo secondo l’articolo 33 lettera a, c e d non può essere vincolato
 dalle direttive:
-
-77
-78
-
-22
-
 a.
 
 di persone responsabili della gestione o dell’amministrazione dell’istituto di
@@ -1452,18 +1497,10 @@ d.
 
 del fondatore, se si tratta di una fondazione.
 
-Nuovo testo giusta il n. II 7 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
-1° gen. 2008 (RS 221.302.3).
-RS 221.302
-
-831.441.1
-
-OPP 2
-
 Art. 35
 
 Compiti
-(art. 53 cpv. 1 e 4, 53a e 62 cpv. 1 LPP)79
+(art. 53 cpv. 1 e 4, 53a e 62 cpv. 1 LPP)85
 
 1 L’ufficio di controllo verifica annualmente:
 
@@ -1479,25 +1516,42 @@ del versamento di prestazioni, come anche dell’investimento;
 c.
 
 il rispetto delle prescrizioni di cui agli articoli 48f–48h e 49a capoversi 3 e
-4.80
+4.86
 
-2 ...81
+2 …87
 3 L’ufficio di controllo redige un rapporto scritto sul risultato delle sue verifiche,
 
 destinato all’organo superiore dell’istituto di previdenza. Esso propone di approvare
 i conti annuali, con o senza riserve, o di rifiutarne l’approvazione. Se al momento
 delle verifiche l’ufficio di controllo constata inosservanze della legge, dell’ordinanza, delle direttive o dei regolamenti, le annoterà nel suo rapporto.
+85
+86
+87
+
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
+
+23
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 4 Se la gestione o l’amministrazione dell’istituto di previdenza è affidata a un terzo,
 interamente o parzialmente, anche l’attività di questo terzo dev’essere sottoposta a
 un controllo conforme.
 5 L’Ufficio federale può emanare direttive sul contenuto e la forma dei controlli,
 
 destinate alle autorità di vigilanza.
-Art. 35a82
+Art. 35a88
 
 Compiti particolari in caso di copertura insufficiente di un istituto
 di previdenza
-(Art. 53 cpv. 1 LPP)
+(art. 53 cpv. 1 LPP)
 
 1 In caso di copertura insufficiente, l’ufficio di controllo chiarisce al più tardi al
 
@@ -1505,11 +1559,6 @@ momento dell’esame ordinario se sia stata effettuata la comunicazione all’au
 vigilanza in conformità con l’articolo 44. In assenza di comunicazione, l’ufficio di
 controllo fa tempestivamente rapporto all’autorità di vigilanza.
 2 Nel suo rapporto annuale, l’ufficio di controllo indica in particolare:
-
-79
-80
-81
-82
 
 a.
 
@@ -1521,23 +1570,8 @@ separatamente;
 b.
 
 se le misure volte a riassorbire l’importo scoperto siano state decise
-dall’organo competente con la collaborazione del perito in materia di pre-
+dall’organo competente con la collaborazione del perito in materia di previdenza professionale e attuate nel quadro delle disposizioni legali e del programma di misure e se siano stati rispettati gli obblighi di informazione;
 
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
-Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-
-23
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
-videnza professionale e attuate nel quadro delle disposizioni legali e del programma di misure e se siano stati rispettati gli obblighi di informazione;
 c.
 
 se sia stata controllata l’efficacia delle misure volte a riassorbire l’importo
@@ -1558,10 +1592,21 @@ Rapporti con l’autorità di vigilanza
 deve assegnare all’istituto di previdenza un termine adeguato per regolarizzare la
 situazione. In caso d’inosservanza di questo termine, l’ufficio di controllo informerà
 l’autorità di vigilanza.
+
+88
+
+24
+
+Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+
+831.441.1
+
+OPP 2
+
 3 L’ufficio di controllo è tenuto ad informare senza indugio l’autorità di vigilanza se
 
 la situazione dell’istituto di previdenza richiede un intervento rapido, se il suo mandato scade o se l’Autorità federale di sorveglianza dei revisori gli revoca
-l’abilitazione ai sensi della legge del 16 dicembre 200583 sui revisori.84
+l’abilitazione ai sensi della legge del 16 dicembre 200589 sui revisori.90
 
 Sezione 2: Periti in materia di previdenza professionale
 Art. 37
@@ -1572,25 +1617,9 @@ Riconoscimento
 1 Sono riconosciuti periti in materia di previdenza professionale i titolari di un
 
 diploma federale di periti in materia di assicurazione pensioni.
-2 ...85
+2 …91
 
-83
-84
-85
-
-24
-
-RS 221.302
-Nuovo testo giusta il n. II 7 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
-1° gen. 2008 (RS 221.302.3).
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
-
-831.441.1
-
-OPP 2
-
-Art. 3886
+Art. 3892
 Art. 39
 
 Persone giuridiche
@@ -1613,11 +1642,31 @@ Rapporti con l’autorità di vigilanza
 Esplicando il suo mandato, il perito deve conformarsi alle direttive dell’autorità di
 vigilanza. È tenuto ad informare senza indugio l’autorità di vigilanza se la situazione
 dell’istituto di previdenza richiede un intervento rapido o se il suo mandato scade.
-Art. 41a87
+
+89
+90
+91
+92
+
+RS 221.302
+Nuovo testo giusta il n. II 7 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
+1° gen. 2008 (RS 221.302.3).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
+
+25
+
+831.441.1
+
+Art. 41a93
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Compiti particolari in caso di copertura insufficiente di un istituto
 di previdenza
-(Art. 53 cpv. 2 LPP)
+(art. 53 cpv. 2 LPP)
 
 1 In caso di copertura insufficiente, il perito redige annualmente un rapporto attua-
 
@@ -1639,21 +1688,7 @@ Definizione dei rischi
 
 Sono considerati rischi secondo l’articolo 67 LPP quelli di vecchiaia, di morte e
 d’invalidità.
-
-86
-87
-
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
-Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-
-25
-
-831.441.1
-
 Art. 43
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Misure di sicurezza supplementari
 (art. 67 LPP)
@@ -1666,7 +1701,7 @@ a.
 se il perito in materia di previdenza professionale ritiene che sia necessario,
 oppure
 
-b.88 se l’istituto annovera meno di cento assicurati attivi o, per gli istituti di previdenza fondati dopo il 31 dicembre 2005, meno di trecento assicurati attivi.
+b.94 se l’istituto annovera meno di cento assicurati attivi o, per gli istituti di previdenza fondati dopo il 31 dicembre 2005, meno di trecento assicurati attivi.
 2 L’organo competente secondo le disposizioni regolamentari decide in merito al
 
 genere e all’estensione delle misure di sicurezza supplementari, dopo aver richiesto
@@ -1677,10 +1712,24 @@ plementare.
 4 Se la misura di sicurezza supplementare consiste in una riserva supplementare,
 
 questa dev’essere contabilizzata separatamente.
-Art. 4489
+
+93
+94
+
+26
+
+Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006
+(RU 2005 4279).
+
+831.441.1
+
+OPP 2
+
+Art. 4495
 
 Copertura insufficiente
-(Art. 65, 65c e 65d cpv. 4 LPP)
+(art. 65, 65c e 65d cpv. 4 LPP)
 
 1 Esiste una copertura insufficiente se, nel giorno di chiusura del bilancio, il capitale
 
@@ -1711,26 +1760,11 @@ in merito all’applicazione del programma di misure e all’efficacia delle ste
 so 4 LPP, l’istituto di previdenza deve inoltre dimostrare che le misure ai sensi
 dell’articolo 65d capoverso 3 lettere a e b LPP non bastano a riassorbire l’importo
 scoperto.
-
-88
-89
-
-26
-
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006
-(RU 2005 4279).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-
-831.441.1
-
-OPP 2
-
-Art. 44a90
+Art. 44a96
 
 Riserve di contributi del datore di lavoro con rinuncia
 all’utilizzazione in caso di copertura insufficiente
-(Art. 65e cpv. 3 LPP)
+(art. 65e cpv. 3 LPP)
 
 1 Dopo il riassorbimento completo dell’importo scoperto, la riserva di contributi del
 
@@ -1749,7 +1783,20 @@ da queste riserve fino al raggiungimento del limite summenzionato.
 4 Se esiste una RCDL con rinuncia all’utilizzazione, il perito calcola il grado di
 
 copertura con e senza l’attribuzione di questa riserva al patrimonio disponibile.
-Art. 44b91
+95
+96
+
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4643).
+Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+
+27
+
+831.441.1
+
+Art. 44b97
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Impiego delle riserve di contributi del datore di lavoro con rinuncia
 all’utilizzazione in caso di liquidazione parziale o totale
@@ -1763,32 +1810,16 @@ all’utilizzazione è sciolta a favore dell’istituto di previdenza.
 caso di liquidazione parziale dell’istituto di previdenza insufficientemente
 coperto, la RCDL con rinuncia all’utilizzazione va sciolta a favore degli aventi
 diritto nella misura in cui si riferisce al capitale previdenziale scoperto da trasferire.
-Art. 44c92
+Art. 44c98
 
 Esame periodico della situazione finanziaria degli istituti
 di previdenza
 (art. 65 cpv. 1 e 97 cpv. 1 LPP)
 
 L’Ufficio federale esamina ogni anno, sulla base dei dati forniti dalle autorità di
-vigilanza, la situazione finanziaria degli istituti di previdenza e fa rapporto al Consiglio federale. L’Ufficio federale delle assicurazioni private partecipa a tale rapporto
-fornendo i dati relativi alla situazione degli assicuratori-vita.
-
-90
-91
-92
-
-Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
-Originario art. 44a. Introdotto dal n. I dell’O del 23 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3904).
-
-27
-
-831.441.1
-
+vigilanza, la situazione finanziaria degli istituti di previdenza e fa rapporto al Consiglio federale. L'Autorità federale di vigilanza dei mercati finanziari partecipa a tale
+rapporto fornendo i dati relativi alla situazione degli assicuratori-vita.
 Art. 45
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Deroga al principio del bilancio in cassa chiusa
 (art. 69 cpv. 2 LPP)
@@ -1802,60 +1833,49 @@ se la Confederazione, un Cantone o un Comune garantisce il pagamento delle prest
 alla somma di tutti gli averi di vecchiaia e al valore attuale delle rendite in corso
 conformemente alla LPP. Se risulta un impegno di diritto pubblico in conformità del
 capoverso 1, il relativo importo deve figurare nel bilancio.
-Art. 4693
+Art. 4699
 
-Sezione 2: Contabilità e rendiconto94
-Art. 4795
+97
+98
+99
+
+28
+
+Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
+Originario art. 44a. Introdotto dal n. I dell’O del 23 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3904).
+Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4279 4653).
+
+831.441.1
+
+OPP 2
+
+Sezione 2: Contabilità e rendiconto100
+Art. 47101
 
 Regolarità
-(art. 65a cpv. 5 e 71 cpv. 1 LPP)96
+(art. 65a cpv. 5 e 71 cpv. 1 LPP)102
 
 1 Gli istituti di previdenza e gli altri istituti attivi nell’ambito della previdenza pro-
 
 fessionale quali gli istituti di libero passaggio, gli istituti per forme previdenziali
 riconosciute ai sensi dell’articolo 82 LPP, le fondazioni di investimento, l’istituto
 collettore e il fondo di garanzia, sono responsabili dell’allestimento del conto annuale. Il conto annuale si compone del bilancio, del conto d’esercizio e dell’allegato.
-Esso contiene i dati dell’esercizio precedente.97
+Esso contiene i dati dell’esercizio precedente.103
 2 Gli istituti di previdenza allestiscono e articolano il conto annuale conformemente
 
-alle raccomandazioni contabili Swiss GAAP RPC 2698 nella versione del 1° gennaio
-2004. Tali raccomandazioni si applicano per analogia agli altri istituti attivi
-nell’ambito della previdenza professionale.99
+alle raccomandazioni contabili Swiss GAAP RPC 26104 nella versione del 1° gennaio 2004. Tali raccomandazioni si applicano per analogia agli altri istituti attivi
+nell’ambito della previdenza professionale.105
 3 L’allegato contiene indicazioni e spiegazioni complementari concernenti lo stato
 
 patrimoniale, il finanziamento e singole poste del bilancio e del conto d’esercizio.
 Eventi successivi al giorno di chiusura del bilancio vanno presi in considerazione se
 incidono notevolmente sulla valutazione della situazione dell’istituto di previdenza.
-4 Si applicano inoltre gli articoli 957 a 964 del Codice delle obbligazioni100 relativi
+4 Si applicano inoltre gli articoli 957 a 964 del Codice delle obbligazioni106 relativi
 alla contabilità commerciale.
 
-93
-
-Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4279 4653).
-94
-Nuovo testo giusta il n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
-95
-Nuovo testo giusta il n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
-96
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-97
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-98
-Indirizzo per l’ordinazione: Verlag SKV, Hans Huber-Strasse 4, casella postale 687,
-8027 Zurigo, tel. 041 823 45 21, fax 041 283 45 65, e-mail: verlagskv@kvschweiz.ch,
-sito Internet: www.verlagskv.ch
-99
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-100 RS 220
-
-28
-
-831.441.1
-
-OPP 2
-
-Art. 48101
+Art. 48107
 
 Valutazione
 (art. 65a cpv. 5 e 71 cpv. 1 LPP)
@@ -1863,7 +1883,31 @@ Valutazione
 Gli attivi e i passivi sono valutati conformemente alle raccomandazioni contabili
 Swiss GAAP RPC 26. Le riserve necessarie per coprire rischi attuariali sono calcolate in base al rapporto attuale del perito in materia di previdenza professionale ai
 sensi dell’articolo 53 capoverso 2 LPP.
-Art. 48a102
+
+100
+101
+102
+103
+104
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
+Nuovo testo giusta il n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+Indirizzo per l’ordinazione: Verlag SKV, Hans Huber-Strasse 4, casella postale 687,
+8027 Zurigo, tel. 041 823 45 21, fax 041 283 45 65, e-mail: verlagskv@kvschweiz.ch,
+sito Internet: www.verlagskv.ch
+105 Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+106 RS 220
+107 Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+
+29
+
+831.441.1
+
+Art. 48a108
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Spese di amministrazione
 (art. 65 cpv. 3 LPP)
@@ -1886,7 +1930,7 @@ le spese di marketing e pubblicitarie.
 
 contabili Swiss GAAP RPC 26.
 
-Sezione 2a:103
+Sezione 2a:109
 Art. 48b
 
 Trasparenza
@@ -1900,7 +1944,7 @@ nanti per il calcolo dei contributi, della partecipazione alle eccedenze e delle
 2 Gli istituti di assicurazione sulla vita che hanno stipulato contratti con istituti
 
 collettivi forniscono a questi ultimi le informazioni necessarie sulla base del conto
-d’esercizio secondo l’articolo 6a della legge del 18 giugno 1993104 sull’assicurazione diretta sulla vita (LAssV).
+d’esercizio secondo l’articolo 6a della legge del 18 giugno 1993110 sull’assicurazione diretta sulla vita.
 3 L’istituto di previdenza fornisce in una forma adeguata alla cassa pensioni affiliata
 
 le informazioni secondo l’articolo 65a capoverso 3 LPP. Il rapporto attuale del
@@ -1912,23 +1956,6 @@ Informazione degli assicurati
 (art. 86b cpv. 2 LPP)
 
 La base dell’informazione degli assicurati da parte dell’istituto di previdenza, conformemente all’articolo 86b capoverso 2 secondo periodo LPP, è costituita dal
-101
-102
-103
-104
-
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-[RU 1993 3221, 2004 1677. RU 2005 5269 all. n. I 5]. Vedi ora la L del
-17 dic. 2004 sulla sorveglianza degli assicuratori (RS 961.01).
-
-29
-
-831.441.1
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 rapporto più recente del perito in materia di previdenza professionale ai sensi
 dell’articolo 53 capoverso 2 LPP.
 Art. 48d
@@ -1939,19 +1966,34 @@ Partecipazione alle eccedenze risultanti dai contratti d’assicurazione
 1 L’istituto di previdenza fissa nel regolamento le basi per il calcolo della partecipa-
 
 zione alle eccedenze e i principi della ripartizione.
+
+108
+109
+110
+
+30
+
+Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+Introdotta dal n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+[RU 1993 3221, 2004 1677. RU 2005 5269 all. n. I 5]. Vedi ora la L del
+17 dic. 2004 sulla sorveglianza degli assicuratori (RS 961.01).
+
+831.441.1
+
+OPP 2
+
 2 L’istituto
 
 di previdenza allestisce annualmente un conteggio comprensibile e
 commentato sul calcolo e la ripartizione della partecipazione alle eccedenze.
-
-Art. 48e105
+Art. 48e111
 
 Accantonamenti e riserve di fluttuazione
 (art. 65b LPP)
 
 L’istituto di previdenza stabilisce in un regolamento le norme per costituire accantonamenti e riserve di fluttuazione. A tal fine deve osservare il principio della continuità.
 
-Sezione 2b:106 Lealtà nella gestione del patrimonio
+Sezione 2b:112 Lealtà nella gestione del patrimonio
 Art. 48f
 
 Conflitti d’interesse e vantaggi finanziari
@@ -1981,20 +2023,6 @@ dall’istituto di previdenza («front running»).
 3 Investimenti paralleli («parallel running») sono autorizzati, sempre che non ne
 
 derivi alcuno svantaggio per l’istituto di previdenza.
-
-105
-
-Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-106 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-
-30
-
-831.441.1
-
-OPP 2
-
 Art. 48g
 
 Vantaggi finanziari personali: annuncio
@@ -2003,8 +2031,23 @@ Vantaggi finanziari personali: annuncio
 Le persone e le istituzioni incaricate di investire e amministrare il patrimonio di
 previdenza devono dichiarare ogni anno per scritto all’organo paritetico se hanno
 conseguito vantaggi patrimoniali personali in relazione all’esercizio della loro attività per l’istituto di previdenza e precisare quali. Non soggiacciono all’obbligo di
-annuncio regali di piccola entità e usuali regali di circostanza. Le persone e le istituzioni a cui si applica la legge sulle banche dell’8 novembre 1934107 non sono tenute
-a consegnare l’annuale dichiarazione scritta.108
+annuncio regali di piccola entità e usuali regali di circostanza. Le persone e le istitu-
+
+111
+
+Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+112 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4279 4653).
+
+31
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+zioni a cui si applica la legge dell’8 novembre 1934113 sulle banche non sono tenute
+a consegnare l’annuale dichiarazione scritta.114
 Art. 48h
 
 Esigenze poste agli amministratori patrimoniali
@@ -2016,61 +2059,70 @@ organizzate in modo da garantire il rispetto delle prescrizioni di cui agli arti
 48g.
 
 Sezione 3: Investimento del patrimonio
-Art. 49109
+Art. 49115
 
 Definizione di patrimonio
 (art. 71 cpv. 1 LPP)
 
-1 Il patrimonio ai sensi degli articoli 50 a 60 è costituito dalla somma degli attivi
+1 Il patrimonio ai sensi degli articoli 50–59 è costituito dalla somma degli attivi
 
 iscritti nel bilancio commerciale, senza considerare un eventuale riporto delle perdite.
-2 I valori di riscatto dei contratti d’assicurazione collettiva possono pure essere con-
+2I
 
-globati nel patrimonio. Essi sono considerati crediti ai sensi dell’articolo 53 lettera b.
-Art. 49a110
+valori di riscatto dei contratti d’assicurazione collettiva possono pure essere
+conglobati nel patrimonio. Essi sono considerati crediti ai sensi dell’articolo 53
+capoverso 1 lettera b.
+Art. 49a116
 
-Compito di gestione
-(art. 51 cpv. 1 e 2, art. 53a e 71 cpv. 1 LPP)111
+Responsabilità gestionale e compiti dell’organo superiore
+(art. 51 cpv. 1 e 2, 53a e 71 cpv. 1 LPP)
 
-1 L’istituto
+1 L’organo superiore è responsabile per la gestione degli investimenti. Esso imposta,
 
-di previdenza stabilisce chiaramente gli scopi e i principi per
-l’esecuzione e il controllo dell’investimento del patrimonio, in modo che l’organo
-paritetico possa adempiere pienamente il suo compito di gestione.
+controlla e dirige in modo trasparente la gestione del patrimonio tenendo conto dei
+fattori di redditività e di rischio.
+2 L’organo superiore ha in particolare i seguenti compiti:
 
-2 L’istituto di previdenza definisce altresì le regole che intende applicare nell’eser-
+113
+114
 
-cizio dei suoi diritti d’azionista.112
+a.
 
-107
-108
-109
-110
-111
-112
+stabilisce in un regolamento gli obiettivi e i principi, l’organizzazione e la
+procedura relativi al patrimonio investito;
+
+b.
+
+definisce le regole applicabili all’esercizio dei diritti d’azionista dell’istituto
+di previdenza;
+
+c.
+
+adotta le misure di carattere organizzativo atte a concretizzare le prescrizioni
+minime di cui agli articoli 48f–48h;
+
+d.
+
+stabilisce le esigenze che devono soddisfare le persone e le istituzioni incaricate di investire e amministrare il patrimonio dell’istituto di previdenza.
 
 RS 952.0
 Nuovo testo del per. giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006
 (RU 2005 4279).
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
-Introdotto dal n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
-Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-Introdotto dal n. I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3169).
+115 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+116 Introdotto dal n. I dell’O del 24 apr. 1996 (RU 1996 1494). Nuovo testo giusta il
+n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
 
-31
+32
 
 831.441.1
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+OPP 2
 
-3 L’istituto di previdenza adotta le misure di carattere organizzativo atte a concretizzare le prescrizioni minime di cui agli articoli 48f–48h. Esso stabilisce le esigenze
-che le persone e le istituzioni incaricate di investire e amministrare il patrimonio
-devono soddisfare.113
-4 Nell’emanare le prescrizioni secondo il capoverso 3, l’istituto di previdenza può
-riferirsi a norme e regole di organizzazioni e associazioni riconosciute.114
+3 Nell’emanare le prescrizioni di cui al capoverso 2 lettere c e d, può riferirsi a
 
-Art. 50115
+norme e regole di organizzazioni e associazioni generalmente riconosciute.
+Art. 50117
 
 Sicurezza e ripartizione dei rischi
 (art. 71 cpv. 1 LPP)
@@ -2080,18 +2132,28 @@ Sicurezza e ripartizione dei rischi
 di previdenza deve scegliere, gestire e controllare accuratamente gli
 investimenti che opera.
 
-2 All’atto
+2 All’atto dell’investimento del patrimonio, l’istituto di previdenza deve assicurarsi
 
-dell’investimento del patrimonio, l’istituto di previdenza deve badare
-anzitutto a garantire la sicurezza del conseguimento degli scopi di previdenza. La
-sicurezza deve essere valutata segnatamente tenendo conto della totalità degli attivi e
-dei passivi, della situazione finanziaria effettiva, nonché della struttura e dell’evoluzione futura prevedibile dell’effettivo degli assicurati.
-
+che la sicurezza del conseguimento degli scopi di previdenza sia garantita. La sicurezza deve essere valutata segnatamente tenendo conto della totalità degli attivi e dei
+passivi, nonché della struttura e dell’evoluzione prevedibile dell’effettivo degli
+assicurati.118
 3 All’atto dell’investimento del patrimonio, l’istituto di previdenza deve rispettare i
 
 principi di una ripartizione appropriata dei rischi; i mezzi devono, in particolare,
 essere ripartiti tra diverse categorie di investimenti, nonché tra parecchie regioni e
 settori economici.
+4 Le possibilità d’investimento secondo gli articoli 53–56, 56a capoversi 1 e 5 e 57
+
+capoversi 2 e 3 possono essere estese in base a un regolamento d’investimento che
+soddisfi le esigenze dell’articolo 49a, purché l’osservanza dei capoversi 1–3 sia
+comprovata in modo concludente nell’allegato al conto annuale.119
+5 Se le condizioni di cui al capoverso 4 per un’estensione delle possibilità di inve-
+
+stimento non sono adempiute, l’autorità di vigilanza prende misure appropriate. Può
+anche esigere di adeguare l’investimento del patrimonio.120
+6 L’osservanza degli articoli 53–57 non esime dall’obbligo di rispettare le prescri-
+
+zioni dei capoversi 1–3. Questo non si applica agli investimenti secondo l’articolo 54 capoverso 2 lettere c e d.121
 Art. 51
 
 Redditività
@@ -2105,143 +2167,190 @@ Liquidità
 (art. 71 cpv. 1 LPP)
 
 L’istituto di previdenza deve badare affinché le prestazioni d’assicurazione e di libero passaggio possano essere versate dal momento in cui sono esigibili. Esso ripartisce adeguatamente il suo patrimonio in investimenti a corto, medio e lungo termine.
-Art. 53
-
-Investimenti autorizzati
-(art. 71 cpv. 1 LPP)
-
-Il patrimonio di un istituto di previdenza può essere investito in:
-a.
-
-113
-
-contanti;
-
-Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-114 Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
-(RU 2004 4279 4653).
-115 Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
-
-32
-
-OPP 2
-
-831.441.1
-
-b.
-
-crediti espressi in importi fissi, e particolarmente averi su conti correnti
-postali o in banca, obbligazioni (comprese quelle con diritto di conversione o
-d’opzione) e altri riconoscimenti di debito, compresi o no in titoli;
-
-c.116 case d’abitazione o ad uso commerciale, compresi gli immobili in proprietà
-per piani e le costruzioni in diritto di superficie, nonché in terreni edificabili;
-d.117 partecipazioni a società che si dedicano esclusivamente all’acquisto e alla
-vendita d’immobili e alla locazione e affitto dei propri immobili (società
-immobiliari);
-e.118 azioni, buoni di partecipazione e di godimento e altri titoli e partecipazioni
-analoghi, come pure quote sociali di cooperative; è pure ammesso l’investimento sotto forma di partecipazioni a società con sede all’estero, purché
-quotate in borsa.119
-Art. 54
-
-Percentuale autorizzata
-(art. 71 cpv. 1 LPP)
-
-I limiti seguenti sono applicabili agli investimenti:
-a.120 100 per cento: crediti nei confronti di debitori con sede o domicilio in
-Svizzera, in ragione del 15 per cento al massimo per ogni debitore, a meno
-che si tratti di crediti nei confronti della Confederazione, dei Cantoni, di
-banche o istituti d’assicurazione;
-b.
-
-75 per cento: titoli ipotecari su immobili ai sensi dell’articolo 53 lettera c. Il
-valore di pegno non può tuttavia superare 1’80 per cento del valore venale.
-Le lettere di pegno svizzere sono trattate come titoli ipotecari;
-
-c.121 50 per cento: immobili situati in Svizzera giusta l’articolo 53 lettera c e partecipazioni a società immobiliari il cui patrimonio sia costituito almeno in
-ragione del 50 per cento da immobili situati in Svizzera;
-
-116
 117
 118
-119
-120
-121
 
-d.
-
-30 per cento: azioni, titoli analoghi e altre partecipazioni a società con sede
-in Svizzera, in ragione del 10 per cento al massimo per ogni società;
-
-e.
-
-30 per cento: crediti nei confronti di debitori con sede o domicilio all’estero,
-in ragione del 5 per cento al massimo per ogni debitore;
-
-f.
-
-20 per cento: valute estere o crediti convertibili in valuta estera, in ragione
-del 5 per cento al massimo per ogni debitore; sono esclusi da questa limitazione gli investimenti in valute estere destinate a coprire i diritti a prestazioni
-dell’assicurazione in valuta estera;
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2234).
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2234).
-Nuovo testo giusta il n. I dell’O del 29 mag. 1985 (RU 1985 710).
-RU 1989 1894
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2234).
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2234).
+Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+119 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+120 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+121 Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
 
 33
 
 831.441.1
 
+Art. 53122
+
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-g.122 25 per cento: azioni e titoli analoghi di una società con sede all’estero, in
-ragione del 5 per cento al massimo per ogni società;
-h.123 5 per cento: immobili situati all’estero giusta l’articolo 53 lettera c e partecipazioni a società immobiliari il cui patrimonio sia costituito in ragione di
-oltre il 50 per cento da fondi situati all’estero.
-Art. 55
-
-Limiti globali
+Investimenti autorizzati
 (art. 71 cpv. 1 LPP)
 
-Il patrimonio di un istituto di previdenza può essere investito:
+1 Il patrimonio di un istituto di previdenza può essere investito in:
+
 a.
 
-fino al 100 per cento:
-
-in contanti e in crediti espressi in importi fissi;
+contanti;
 
 b.
 
-fino al 70 per cento:
+crediti espressi in importi fissi, in particolare averi su conti correnti postali o
+conti bancari, obbligazioni (comprese quelle con diritto di conversione o
+d’opzione), titoli ipotecari, lettere di pegno e altri riconoscimenti di debito, a
+prescindere dal fatto che siano garantiti da pegno o da titoli oppure non lo
+siano;
 
-in immobili, azioni, titoli analoghi e altre
-partecipazioni;
+c.
 
-c.124 50 per cento:
-
-in investimenti secondo l’articolo 54
-lettere d e g;
+immobili in proprietà individuale o in comproprietà, comprese le costruzioni
+in diritto di superficie, nonché terreni edificabili;
 
 d.
 
-in investimenti secondo l’articolo 54
-lettere e ed f;
+azioni, buoni di partecipazione e di godimento e altri titoli e partecipazioni
+analoghi, come pure quote sociali di cooperative; è pure ammesso
+l’investimento sotto forma di partecipazioni a società, purché quotate in borsa o negoziate su un altro mercato regolamentato aperto al pubblico;
 
-fino al 30 per cento:
+e.
 
-e.125 30 per cento:
+investimenti alternativi che non contemplano l’obbligo di effettuare versamenti suppletivi, quali i fondi speculativi (hedge funds), le materie prime, le
+private equity, le insurance linked securities. Nell’ambito dell’articolo 50
+capoverso 4, non è possibile derogare al divieto di effettuare investimenti
+che contemplano l’obbligo di effettuare versamenti suppletivi.
 
-Art. 56126
+2 Gli investimenti ammessi nel capoverso 1 lettere a–d possono essere operati me-
 
-in investimenti secondo l’articolo 54
-lettere f e g.
+diante investimenti diretti, investimenti collettivi o strumenti finanziari derivati
+secondo gli articoli 56 e 56a. Gli investimenti alternativi possono essere effettuati
+soltanto mediante investimenti collettivi diversificati, certificati diversificati o prodotti strutturati diversificati.
+Art. 54123
+
+Limite d’investimento per debitore
+(art. 71 cpv. 1 LPP)
+
+1 Il 10 per cento al massimo del patrimonio totale può essere investito in crediti
+
+secondo l’articolo 53 capoverso 1 lettera b presso un unico debitore.
+2 Il
+
+limite massimo stabilito nel capoverso 1 può essere superato per i crediti
+seguenti:
+
+122
+
+a.
+
+crediti nei confronti della Confederazione;
+
+b.
+
+crediti nei confronti di istituti svizzeri di emissione di obbligazioni fondiarie;
+
+c.
+
+crediti in ragione di contratti d’assicurazione collettiva stipulati dall’istituto
+di previdenza con un istituto d’assicurazione con sede in Svizzera o nel
+Liechtenstein;
+
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+123 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+
+34
+
+OPP 2
+
+831.441.1
+
+d.
+
+crediti nei confronti di Cantoni o Comuni, qualora risultino da impegni legati
+al diritto di previdenza non integralmente finanziati, quali lacune nella
+copertura, assunzione di debito per indennità di rincaro o versamenti a posteriori in caso di aumenti di stipendio.
+
+3 I capoversi 1 e 2 si applicano anche in caso di prodotti derivati, quali prodotti
+
+strutturati o certificati.
+Art. 54a124
+
+Limite per partecipazioni a società
+(art. 71 cpv. 1 LPP)
+
+Gli investimenti in partecipazioni secondo l’articolo 53 capoverso 1 lettera d non
+possono superare, per ogni società, il 5 per cento del patrimonio totale.
+Art. 54b125
+
+Limite per investimenti in immobili e loro costituzione in pegno
+(art. 71 cpv. 1 LPP)
+
+1 Gli investimenti in immobili secondo l’articolo 53 capoverso 1 lettera c non pos-
+
+sono superare, per ogni oggetto, il 5 per cento del patrimonio totale.
+2 Se un istituto di previdenza prende temporaneamente in prestito fondi di terzi, il
+
+singolo immobile può essere costituito in pegno per il 30 per cento al massimo del
+suo valore venale.
+Art. 55126
+
+Limiti per categoria
+(art. 71 cpv. 1 LPP)
+
+Alle singole categorie d’investimento si applicano i seguenti limiti riferiti al patrimonio totale:
+
+124
+125
+126
+
+a.
+
+50 per cento:
+
+per i titoli ipotecari su immobili ai sensi dell’articolo 53
+lettera c; il valore di pegno non può tuttavia superare
+l’80 per cento del valore venale. Le lettere di pegno svizzere
+sono trattate come titoli ipotecari;
+
+b.
+
+50 per cento:
+
+per gli investimenti in azioni;
+
+c.
+
+30 per cento:
+
+per gli investimenti immobiliari, di cui al massimo un terzo
+all’estero;
+
+d.
+
+15 per cento:
+
+per gli investimenti alternativi;
+
+e.
+
+30 per cento
+
+per gli investimenti in valute estere le cui fluttuazioni di
+cambio non sono assicurate.
+
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+
+35
+
+831.441.1
+
+Art. 56127
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Investimenti collettivi
 (art. 71 cpv. 1 LPP)
@@ -2249,8 +2358,8 @@ Investimenti collettivi
 1 Gli investimenti collettivi sono investimenti
 
 di parti del patrimonio operati in
+comune da diversi investitori. Essi sono equiparati a fondi d’investimento istituzionali che servono a un unico istituto di previdenza.128
 
-comune da diversi investitori.
 2 L’istituto di previdenza può partecipare a investimenti collettivi per quanto:
 
 a.
@@ -2262,35 +2371,15 @@ b.
 l’organizzazione degli investimenti collettivi sia regolata in modo che, per
 quanto concerne la determinazione delle direttive di investimento, la ripartizione delle competenze, la determinazione delle quote nonché la vendita e il
 riscatto delle quote gli interessi degli istituti di previdenza che vi partecipano
-siano garantiti.
+siano garantiti;
 
-3 Le quote di investimenti diretti comprese negli investimenti collettivi si aggiun-
+c.129 i valori patrimoniali possano essere scorporati a favore degli investitori in
+caso di fallimento dell’investimento collettivo o della sua banca di deposito.
+3 Le quote di investimenti diretti comprese negli investimenti collettivi si aggiungo-
 
-gono agli investimenti diretti presi in considerazione per il calcolo dei limiti di investimento secondo l’articolo 54 e dei limiti globali secondo l’articolo 55. I limiti di
-
-122
-123
-124
-125
-126
-
-34
-
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2234).
-Introdotta dal n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993 (RU 1992 2234).
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2234).
-Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° gen. 1993
-(RU 1992 2234).
-Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
-
-831.441.1
-
-OPP 2
-
-investimento secondo l’articolo 54 relativi agli impegni verso debitori e società sono
-rispettati quando:
+no agli investimenti diretti presi in considerazione per il calcolo dei limiti di investimento secondo gli articoli 54, 54a, 54b capoverso 1 e 55. I limiti di investimento
+secondo gli articoli 54, 54a e 54b capoverso 1 riferiti a debitori, società e immobili
+sono rispettati quando:130
 a.
 
 gli investimenti diretti compresi negli investimenti collettivi sono diversificati in modo appropriato; oppure
@@ -2303,7 +2392,7 @@ cento del patrimonio totale dell’istituto di previdenza.
 4 Le partecipazioni a investimenti collettivi sono equiparate agli investimenti diretti
 quando esse adempiono le condizioni dei capoversi 2 e 3.
 
-Art. 56a127
+Art. 56a131
 
 Strumenti finanziari derivati
 (art. 71 cpv. 1 LPP)
@@ -2316,18 +2405,34 @@ risultanti dagli investimenti di cui all’articolo 53.
 razione tenendo conto della peculiarità del singolo strumento derivato.
 3 Tutti gli obblighi dell’istituto di previdenza che risultano da operazioni con strumenti finanziari derivati o che possono risultare dall’esercizio del diritto devono
 essere coperti.
+
+127
+128
+
+Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+129 Introdotta dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+130 Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+131 Introdotto dal n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
+
+36
+
+831.441.1
+
+OPP 2
+
 4 L’impiego di strumenti finanziari derivati non deve esercitare effetti di leva sul
 
 patrimonio globale.
-5 I limiti previsti dagli articoli 54 e 55 vanno rispettati tenendo conto degli strumenti
+5 I limiti previsti dagli articoli 54, 54a, 54b e 55 vanno rispettati tenendo conto degli
 
-finanziari derivati.
-6 Per l’osservanza dell’obbligo di copertura e dei limiti sono determinanti gli obbli-
-
-ghi che la conversione degli strumenti derivati nell’investimento di base può causare, nel caso estremo, all’istituto di previdenza.
+strumenti finanziari derivati.132
+6 Per l’osservanza dell’obbligo di copertura e dei limiti sono determinanti gli obblighi che la conversione degli strumenti derivati nell’investimento di base può causare, nel caso estremo, all’istituto di previdenza.
 7 Il conto annuale deve indicare integralmente tutti gli strumenti derivati correnti.
 
-Art. 57128
+Art. 57133
 
 Investimenti presso il datore di lavoro
 (art. 71 cpv. 1 LPP)
@@ -2339,49 +2444,62 @@ passivi, non può essere investito senza garanzia presso il datore di lavoro.
 2 Gli investimenti non garantiti e le partecipazioni presso il datore di lavoro non
 
 possono superare, insieme, il 5 per cento del patrimonio.
-3 I crediti dell’istituto di previdenza nei confronti del datore di lavoro devono essere
+3 Gli investimenti in beni immobiliari utilizzati dal datore di lavoro per scopi azien-
 
-rimunerati con un interesse conforme a quello del mercato.
+dali per oltre il 50 per cento del loro valore non possono superare il 5 per cento del
+patrimonio.134
+4 I crediti dell’istituto di previdenza nei confronti del datore di lavoro devono essere
 
-127
-128
+rimunerati con un interesse conforme a quello del mercato.135
+Art. 58136
 
-Introdotto dal n. I dell’O del 24 apr. 1996, in vigore dal 1° lug. 1996 (RU 1996 1494).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-
-35
-
-831.441.1
-
-Art. 58129
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
-Garanzia dei crediti nei confronti del datore di lavoro130
+Garanzia dei crediti nei confronti del datore di lavoro137
 (art. 71 cpv. 1 LPP)
 
 1 I diritti nei confronti del datore di lavoro devono essere garantiti in modo efficace e
 
 sufficiente.
-2 Vale come garanzia:
+2 Valgono come garanzia:138
 
 a.
 
+132
+133
+134
+135
+136
+137
+138
+139
+
 la garanzia della Confederazione, di un Cantone, di un Comune o di una
-banca assoggettata alla legge dell’8 novembre 1934131 sulle banche; la
+banca assoggettata alla legge dell’8 novembre 1934139 sulle banche; la
 garanzia è intestata a un solo istituto di previdenza ed è irrevocabile e non
 cedibile;
 
-b.
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4651).
+Nuovo testo giusta il n. I dell’O del 1° giu. 1993 (RU 1993 1881).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+RS 952.0
 
-i pegni immobiliari sino a concorrenza dei due terzi del valore venale
-dell’immobile; i pegni immobiliari su immobili del datore di lavoro adibiti a
-fini industriali, commerciali o artigianali per più del 50 per cento del loro
-valore non possono valere come garanzia.132
+37
 
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
+b.140 i pegni immobiliari sino a concorrenza dei due terzi del valore venale dell’immobile; i pegni immobiliari su immobili del datore di lavoro da
+quest’ultimo utilizzati per oltre il 50 per cento del loro valore per scopi aziendali non possono valere come garanzia.141
 3 In casi particolari, l’autorità di vigilanza può autorizzare altri tipi di garanzia.
 
-Art. 58a133
+Art. 58a142
 
 Obbligo di informare
 (art. 71 cpv. 1 LPP)
@@ -2399,47 +2517,61 @@ giustificandoli in maniera sufficiente.
 3 L’istituto di previdenza deve informare il proprio organo di controllo delle comu-
 
 nicazioni ai sensi dei capoversi 1 e 2.
-Art. 59134
+Art. 59143
 
-Estensione delle possibilità di investimento
+Applicabilità delle prescrizioni in materia d’investimenti ad altre
+istituzioni della previdenza professionale
 (art. 71 cpv. 1 LPP)
 
-1 Le possibilità di investimento secondo gli articoli 53–56 e 56a capoversi 1 e 5,
+1 Le disposizioni della presente sezione si applicano per analogia anche a:
 
-nonché 57 capoverso 2 possono essere estese in base a un regolamento di investimento fondato sull’articolo 49a, purché l’applicazione dell’articolo 50 sia comprovata in modo concludente in un rapporto annuale.135
-2 I risultati di detto rapporto devono essere registrati nell’allegato ai conti annui.
+a.
 
-129
-130
-131
-132
-133
-134
-135
+le fondazioni di finanziamento;
 
-36
+b.
 
-Nuovo testo giusta il n. I dell’O del 1° giu. 1993 (RU 1993 1881).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-RS 952.0
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
-Introdotto dal n. I dell’O del 1° giu. 1993 (RU 1993 1881).
-Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+i fondi padronali di previdenza;
 
-831.441.1
+c.
 
-OPP 2
+le fondazioni d’investimento;
 
-Art. 60136
+d.
+
+i fondi di garanzia.
+
+2 L’autorità di vigilanza può, all’occorrenza, concedere deroghe alle prescrizioni
+
+d’investimento a fondazioni d’investimento. Può vincolare le deroghe a condizioni.
+Art. 60144
 
 Mancanza delle condizioni di estensione
 (art. 71, cpv. 1 LPP)
 
 Se le condizioni di cui nell’articolo 59 per un’estensione delle possibilità di investimento non sono adempiute, l’autorità di vigilanza prende misure adeguate. Può
 anche esigere un adeguamento dell’investimento del patrimonio.
+140
+141
+142
+143
+144
 
-Capitolo 5:137 Acquisto, salario assicurabile e reddito assicurabile
+38
+
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1709).
+Introdotto dal n. I dell’O del 1° giu. 1993 (RU 1993 1881).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
+
+831.441.1
+
+OPP 2
+
+Capitolo 5:145 Acquisto, salario assicurabile e reddito assicurabile
 Art. 60a
 
 Acquisto
@@ -2452,14 +2584,13 @@ in base a principi tecnici riconosciuti, su cui si fonda il piano di previdenza 
 
 nella misura in cui questo supera la somma, compresi gli interessi, dei contributi
 massimi deducibili annualmente dal reddito a partire dai 24 anni giusta l’articolo 7
-capoverso 1 lettera a dell’ordinanza del 13 novembre 1985138 sulla legittimazione
+capoverso 1 lettera a dell’ordinanza del 13 novembre 1985146 sulla legittimazione
 alle deduzioni fiscali per i contributi a forme di previdenza riconosciute. Gli interessi
 sono calcolati in base al tasso d’interesse minimo LPP in vigore per gli anni corrispondenti.
 3 Se un assicurato dispone di un avere di libero passaggio che non doveva essere
 
-trasferito in un istituto di previdenza giusta gli articoli 3 e 4 capoverso 2bis della
-legge del 17 dicembre 1993139 sul libero passaggio, l’ammontare massimo della
-somma di acquisto è ridotto di questo importo.
+trasferito in un istituto di previdenza giusta gli articoli 3 e 4 capoverso 2bis LFLP147,
+l’ammontare massimo della somma di acquisto è ridotto di questo importo.
 Art. 60b
 
 Casi speciali
@@ -2469,27 +2600,10 @@ Per le persone provenienti dall’estero che non sono mai state affiliate a un i
 previdenza in Svizzera, durante i cinque anni seguenti la loro entrata in un istituto di
 previdenza svizzero la somma di acquisto annua non deve superare il 20 per cento
 del salario assicurato stabilito nel regolamento. Questo limite si applica anche agli
-acquisti giusta gli articoli 6 e 12 della legge del 17 dicembre 1993140 sul libero
-passaggio. Dopo la scadenza del termine di cinque anni l’istituto di previdenza deve
-permettere all’assicurato di acquistare tutte le prestazioni regolamentari.
-
-136
-137
-
-Nuovo testo giusta il n. I dell’O del 20 mar. 2000 (RU 2000 1265).
-Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2000 3086). Nuovo testo giusta il n. I
-dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
-138 RS 831.461.3
-139 RS 831.42
-140 RS 831.42
-
-37
-
-831.441.1
-
+acquisti giusta gli articoli 6 e 12 LFLP148. Dopo la scadenza del termine di cinque
+anni l’istituto di previdenza deve permettere all’assicurato di acquistare tutte le
+prestazioni regolamentari.
 Art. 60c
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Salario assicurabile e reddito assicurabile
 (art. 79c LPP)
@@ -2503,6 +2617,21 @@ più istituti di previdenza.
 soggetti all’AVS supera il decuplo dell’importo limite superiore secondo l’articolo 8
 capoverso 1 LPP, deve informare ogni istituto di previdenza su tutti i rapporti di
 previdenza esistenti e sui salari e redditi che vi sono assicurati. L’istituto di previdenza richiama l’attenzione dell’assicurato sul suo obbligo d’informare.
+
+145
+
+Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2000 3086). Nuovo testo giusta il n. I
+dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
+146 RS 831.461.3
+147 RS 831.42
+148 RS 831.42
+
+39
+
+831.441.1
+
+Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+
 3 Per gli assicurati che al 1° gennaio 2006 hanno compiuto i 50 anni, il limite del
 
 salario assicurabile o del reddito assicurabile per i rischi di decesso e d’invalidità
@@ -2518,11 +2647,11 @@ Nei casi in cui il rimborso di un prelievo anticipato per la promozione della pr
 d’abitazioni giusta l’articolo 30d capoverso 3 lettera a LPP non è più consentito, il
 regolamento dell’istituto di previdenza può permettere acquisti volontari, a condizione che questi, aggiunti ai prelievi anticipati, non superino le prestazioni previdenziali massime previste dal medesimo.
 
-Capitolo 6:141 Disposizioni speciali
-Art. 60e142
+Capitolo 6:149 Disposizioni speciali
+Art. 60e150
 1 Nei casi di cui all’articolo 86a capoverso 5 LPP, è riscosso un emolumento se la
 comunicazione di dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 1969143 sulle tasse e spese nella procedura
+14 e 16 dell’ordinanza del 10 settembre 1969151 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 86a capoverso 4 LPP è riscosso un emolu-
 
@@ -2531,11 +2660,11 @@ mento a copertura delle spese.
 
 tato o per altri gravi motivi.
 
-141
-142
-143
+149
+150
+151
 
-38
+40
 
 Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909).
 Originario art. 60b (RU 2005 5257).
@@ -2545,71 +2674,73 @@ RS 172.041.0
 
 OPP 2
 
-Capitolo 7:144 Disposizioni finali
-Sezione 1: Abrogazione e modifica del diritto vigente145
-Art. 60f 146
+Capitolo 7:152 Disposizioni finali
+Sezione 1: Abrogazione e modifica del diritto vigente153
+Art. 60f 154
 
 Diritto previgente: abrogazione
 
-1 L’ordinanza del 7 dicembre 1987147 sulle deroghe all’obbligo del segreto nella
+1 L’ordinanza del 7 dicembre 1987155 sulle deroghe all’obbligo del segreto nella
 
 previdenza professionale e sull’obbligo d’informazione degli organi dell’AVS/AI è
 abrogata.
-2 L’ordinanza del 17 febbraio 1988148 sulla costituzione in pegno di diritti degli
-istituti di previdenza è abrogata.149
+2 L’ordinanza del 17 febbraio 1988156 sulla costituzione in pegno di diritti degli
+istituti di previdenza è abrogata.157
 
 Art. 61
 
 Ordinanza sull’assicurazione per la vecchiaia e i superstiti
 
-L’ordinanza del 31 ottobre 1947150 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
+L’ordinanza del 31 ottobre 1947158 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
 Art. 70
-...
+…
 Art. 74 cpv. 1
-...
+…
 Art. 136 cpv. 2 e 3
 2 Abrogato
-3 ...
+3…
 
 Capo quinto (art. 181–199)
 Abrogato
 Art. 209 cpv. 1 e 3
-...
+…
+Art. 62159
 
-144
-145
-146
-147
-148
-149
-150
+152
+153
+154
+155
+156
+157
+158
+159
 
-Originario capitolo 5, avanti l’art. 61.
+Originario Cap. 5, avanti l’art. 61.
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2909).
 Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909).
 Originario art. 60c (RU 2005 5257).
 [RU 1988 97]
 [RU 1988 382]
-Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
+Introdotto dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
 [RU 1988 382]
+Abrogato dal n. IV 50 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-39
+41
 
 831.441.1
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-Art. 62151
-
-Sezione 1a:152
+Sezione 1a:160
 Disposizioni d’esecuzione relative alla lettera e
 delle disposizioni transitorie della 1a revisione della LPP
 Art. 62a
 1 L’età ordinaria di pensionamento delle donne nella legge federale del 20 dicembre
 
-1946153 su l’assicurazione per la vecchiaia e per i superstiti vale anche come età
+1946161 su l’assicurazione per la vecchiaia e per i superstiti vale anche come età
 ordinaria di pensionamento delle donne nella LPP (art. 13 LPP).
 2 Questa età di pensionamento è parimenti determinante per:
 
@@ -2629,7 +2760,7 @@ c.
 l’aliquota di conversione applicabile al momento di calcolare la rendita di
 invalidità secondo l’articolo 24 capoverso 2 LPP.
 
-Sezione 1b:154
+Sezione 1b:162
 Disposizioni transitorie relative alle disposizioni d’esecuzione della
 lettera e delle disposizioni transitorie della 1a revisione della LPP
 Art. 62b
@@ -2648,17 +2779,15 @@ cento.
 
 conversione della rendita è adeguata di conseguenza.
 
-151
+160
 
-Abrogato dal n. IV 50 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-152 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
+Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
-153 RS 831.10
-154 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal dal 1° gen. 2005
+161 RS 831.10
+162 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4279 4653).
 
-40
+42
 
 831.441.1
 
@@ -2711,8 +2840,8 @@ Sezione 2: Entrata in vigore
 Art. 63
 La presente ordinanza entra in vigore il 1° gennaio 1985.
 
-Disposizioni finali della modifica del 23 ottobre 2002155
-Disposizioni finali della modifica del 24 marzo 2004156
+Disposizioni finali della modifica del 23 ottobre 2002163
+Disposizioni finali della modifica del 24 marzo 2004164
 1 Gli istituti di previdenza devono adeguare entro il 31 dicembre 2004 i propri rego-
 
 lamenti e la loro organizzazione alle nuove disposizioni introdotte dalla presente
@@ -2723,20 +2852,20 @@ immobiliari ai sensi dell’articolo 58 capoverso 2 lettera b già esistenti al 
 dell’entrata in vigore della presente modifica, le nuove limitazioni si applicano a
 partire dal 1° gennaio 2006.
 
-155
+163
 
 RU 2002 3904. Abrogate dal n. IV 50 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
-156 RU 2004 1709
+164 RU 2004 1709
 
-41
+43
 
 831.441.1
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-Disposizioni finali della modifica del 18 agosto 2004157
+Disposizioni finali della modifica del 18 agosto 2004165
 a. Aliquota minima di conversione ed età ordinaria di pensionamento
 per determinate classi di età
 (lett. b delle disposizioni transitorie della 1a revisione della LPP)
@@ -2810,9 +2939,9 @@ Se il diritto a una prestazione per superstiti o d’invalidità nasce dopo il 3
 percepito prima del 1° gennaio 2005, esso è aumentato del 5,9 per cento a partire da
 questa data.
 
-157
+165
 
-42
+44
 
 RU 2004 4279 4653
 
@@ -2826,7 +2955,7 @@ d. Disposizioni regolamentari in caso di liquidazione parziale o totale
 I regolamenti e gli accordi devono essere adeguati al più tardi entro tre anni
 dall’entrata in vigore della presente modifica.
 
-Disposizioni finali della modifica del 10 giugno 2005158
+Disposizioni finali della modifica del 10 giugno 2005166
 a. Adeguamento formale
 Gli istituti di previdenza devono adeguare formalmente i loro regolamenti entro un
 termine di due anni dall’entrata in vigore della presente modifica.
@@ -2843,17 +2972,24 @@ Per le persone già assicurate presso di loro al 31 dicembre 2005, gli istituti 
 pensionamento inferiore a 58 anni durante cinque anni a contare dalla data
 dell’entrata in vigore della presente modifica.
 
-158
+Disposizione finale della modifica del 19 settembre 2008167
+Gli istituti di previdenza e le istituzioni ai sensi dell’articolo 59 devono adeguare
+l’investimento del loro patrimonio alle disposizioni della presente modifica entro il
+1° gennaio 2011.
+
+166
+167
 
 RU 2005 4279
+RU 2008 4651
 
-43
+45
 
 831.441.1
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
-Allegato159
+Allegato168
 (art. 44 cpv. 1)
 
 Calcolo dell’importo scoperto
@@ -2882,9 +3018,9 @@ dell’aumento della speranza di vita).
 
 insufficiente ai sensi dell’articolo 44 capoverso 1.
 
-159
+168
 
-44
+46
 
 Introdotto dal n. II dell’O del 21 mag. 2003 (RU 2003 1725). Nuovo testo giusta il n. II
 dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4643).
