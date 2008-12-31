@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/363"
 title: "Verordnung vom 7. Juni 2004 über das Informationssystem Ordipro des Eidgenössischen Departements für auswärtige Angelegenheiten (Ordipro-Verordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/363/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-363-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Angelegenheiten
 235.21
 
 (Ordipro-Verordnung)
-vom 7. Juni 2004 (Stand am 1. Januar 2008)
+vom 7. Juni 2004 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 20001 über die
@@ -270,7 +270,8 @@ f.
 
 die kantonale Ausgleichskasse Genf;
 
-g.13 die Ausgleichskasse Bern.
+g.13 die Ausgleichskasse Bern;
+h.14 der Dienst für Analyse und Prävention.
 3 Die Motorfahrzeugkontrollen/Strassenverkehrsämter der Kantone sind ausschliess-
 
 lich zur Kontrolle der Fahrzeuge und zur Identitätsabklärung der Fahrzeugführer und
@@ -296,12 +297,13 @@ Aufgaben regelmässig Daten bekannt gegeben:
 13
 14
 15
+16
 
 4
 
 a.
 
-dem BFM14;
+dem BFM15;
 
 b.
 
@@ -309,7 +311,7 @@ den Steuerbehörden des Bundes, der Kantone und der Gemeinden;
 
 c.
 
-dem Bundesamt für Sozialversicherung15;
+dem Bundesamt für Sozialversicherung16;
 
 d.
 
@@ -333,6 +335,8 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Anhang Ziff. 2 der Gaststaatverordnung vom 7. Dez. 2007
 (SR 192.121).
+Eingefügt durch Anhang Ziff. 11 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
@@ -342,8 +346,8 @@ Ordipro-Verordnung
 
 235.21
 
-h.16 den für die Führung der Einwohnerregister zuständigen Stellen;
-i.17 der ZAS für die Zuweisung und Bekanntgabe der AHV-Versichertennummer.
+h.17 den für die Führung der Einwohnerregister zuständigen Stellen;
+i.18 der ZAS für die Zuweisung und Bekanntgabe der AHV-Versichertennummer.
 Art. 8
 
 Bekanntgabe der Daten an Personen
@@ -374,7 +378,7 @@ Auskunftsrecht
 
 Ausweisung ihrer Identität Auskunft über die von ihr erfassten Daten verlangen.
 2 Die Auskunft erfolgt schriftlich und kostenlos.
-3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199218 über
+3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199219 über
 den Datenschutz verweigert, eingeschränkt oder aufgeschoben werden.
 
 Art. 11
@@ -392,9 +396,9 @@ Personendaten vorschriftsgemäss bearbeitet werden.
 2 Sie vergewissern sich, dass die Personendaten, die sie in das Ordipro eingeben
 
 oder die sie bekannt geben, richtig, vollständig und nachgeführt sind.
-16
 17
 18
+19
 
 Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
@@ -477,22 +481,22 @@ Anbietepflicht an das Bundesarchiv
 Das Protokoll und die Mission bieten die von ihnen bearbeiteten Personendaten vor
 ihrer Vernichtung dem Bundesarchiv an.
 
-5. Abschnitt:19 Schlussbestimmungen
+5. Abschnitt:20 Schlussbestimmungen
 Art. 17a
 
 Übergangsbestimmung zur Änderung vom 21. November 2007
 
 Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe
 der AHV-Versichertennummer in Ordipro verzeichneten Personen wird die AHVVersichertennummer erfasst. Das Verfahren richtet sich nach den Artikeln 133bis
-und 134quater der Verordnung vom 31. Oktober 194720 über die Alters- und Hinterlassenenversicherung.
+und 134quater der Verordnung vom 31. Oktober 194721 über die Alters- und Hinterlassenenversicherung.
 
-6. Abschnitt:21 Inkrafttreten
+6. Abschnitt:22 Inkrafttreten
 Art. 18
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
-19
 20
 21
+22
 
 Eingefügt durch Anhang Ziff. 3 der Registerharmonisierungsverordnung vom
 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
@@ -590,12 +594,12 @@ Schweiz (SR 0.192.122.972.11).
 
 Datenschutz
 
-Anhang 222
+Anhang 223
 (Art. 5 Abs. 4)
 
 Zugriffsmatrix
 
-22
+23
 
 10
 
