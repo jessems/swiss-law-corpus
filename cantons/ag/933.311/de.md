@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.311"
 title: "Verordnung über die Jägerprüfung"
 lang: "de"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/1156/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/394"
 format: "pdf"
 ---
@@ -32,7 +32,6 @@ Die Durchführung der Jägerprüfung obliegt der Jägerprüfungskommission.
 § 1a 2)
 In dieser Verordnung verwendete Funktions- und Personenbezeichnungen Funktionsund Personenbeziehen sich auf beide Geschlechter.
 bezeichnungen
-
 § 2
 1
 JägerprüfungsDie Jägerprüfungskommission besteht aus fünf Mitgliedern.
@@ -56,8 +55,9 @@ Wer die Prüfung nicht bestanden hat, kann innert 10 Tagen nach Eröffnung des E
 
 Jägerprüfung
 
-Gegen den Entscheid der Jägerprüfungskommission über das Nichtbestehen der Jägerprüfung kann innert 20 Tagen seit der schriftlichen
-Zustellung beim Regierungsrat Beschwerde geführt werden.
+Gegen den Entscheid der Jägerprüfungskommission über das Nichtbestehen der Jägerprüfung kann innert 30 Tagen seit der schriftlichen
+Zustellung beim Regierungsrat Beschwerde geführt werden. 1)
+
 5
 
 Vorbereitungskurse;
@@ -75,7 +75,7 @@ Das zuständige Departement kann mit jagdlichen Vereinigungen, Fachverbänden un
 Durchführung von Vorbereitungskursen und Jagdlehrgang abschliessen.
 2
 Die dabei entstehenden Kosten sind durch Erhebung von Prüfungsgebühren zu decken.
-§ 4 1)
+§ 4 2)
 1
 Personen, welche die Jagd im Kanton ausüben wollen, haben die aargauische Jägerprüfung zu absolvieren.
 2
@@ -102,8 +102,11 @@ Jagdlehrgangs innerhalb der letzten drei Jahre,
 c) Ausweis über das erfolgreiche Bestehen des praktischen Teils der
 Jägerprüfung in den letzten fünf Jahren.
 
-1) Fassung gemäss Verordnung vom 8. August 2001, in Kraft seit 1. Oktober 2001
+1) Fassung gemäss Ziff. 49. der Verordnung über die Anpassung der kantonalen
 
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 474).
+2) Fassung gemäss Verordnung vom 8. August 2001, in Kraft seit 1. Oktober 2001
 (AGS 2001 S. 217).
 
 2
