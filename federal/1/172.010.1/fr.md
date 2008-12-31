@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20080201-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er février 2008)
+du 25 novembre 1998 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
-vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration (LOGA)1,
+vu les art. 24, 43, 47 et 57f, al. 1, 2e phrase, de la loi du 21 mars 1997 sur
+l’organisation du gouvernement et de l’administration (LOGA)1,2
 arrête:
 
 Chapitre 1
@@ -55,10 +55,12 @@ fédéral en tenant compte de leur importance et de leur urgence.
 
 départements les affaires les plus importantes et les priorités pour un trimestre ou un
 semestre.
-
 RO 1999 1258
 1
 RS 172.010
+2
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5949).
 
 1
 
@@ -118,9 +120,9 @@ Procédure de co-rapport
 lui permettre de concentrer ses délibérations sur les aspects essentiels de l’affaire.
 1bis La procédure de co-rapport commence le jour où le département compétent signe
 
-sa proposition.2
+sa proposition.3
 
-2
+3
 
 2
 
@@ -135,13 +137,13 @@ Organisation du gouvernement et de l’administration – O
 
 proposition définitive en vue de l’ouverture d’une procédure de co-rapport.
 
-Chapitre 1a3
+Chapitre 1a4
 Demandes d’information de députés et de commissions parlementaires
 Art. 5a
 1 Le département compétent statue sur les demandes de renseignements présentées
 
 par les députés et les commissions parlementaires en vertu des art. 7 et 150 de la loi
-du 13 décembre 2002 sur le Parlement4. Le Conseil fédéral tranche en cas de divergence entre le requérant et le département quant à l’étendue du droit à l’information.
+du 13 décembre 2002 sur le Parlement5. Le Conseil fédéral tranche en cas de divergence entre le requérant et le département quant à l’étendue du droit à l’information.
 2 Le Conseil fédéral statue dans tous les cas:
 
 a.
@@ -163,15 +165,15 @@ Section 1
 Art. 6
 
 L’administration
-Structures de l’administration fédérale5
+Structures de l’administration fédérale6
 Composition
 (art. 2, al. 1 à 3, LOGA)
 
 1 L’administration fédérale se compose des unités administratives suivantes:
 
-3
 4
 5
+6
 
 a.
 
@@ -191,7 +193,7 @@ les offices et leurs subdivisions;
 
 Introduit par le ch. I de l’O du 19 nov. 2003 (RO 2003 4117).
 RS 171.10
-Nouvelle teneur selon le ch. I de l'O du 16 janv. 2008 (RO 2008 191).
+Nouvelle teneur selon le ch. I de l’O du 16 janv. 2008 (RO 2008 191).
 
 3
 
@@ -199,7 +201,7 @@ Nouvelle teneur selon le ch. I de l'O du 16 janv. 2008 (RO 2008 191).
 
 Organisation de l’administration fédérale
 
-e.6 les commissions à pouvoir décisionnel ainsi que d’autres unités rattachées
+e.7 les commissions à pouvoir décisionnel ainsi que d’autres unités rattachées
 administrativement;
 f.
 
@@ -208,13 +210,13 @@ les établissements et les entreprises autonomes.
 2 Sont assimilées à ces unités celles qui portent une désignation différente mais qui
 
 ont les mêmes fonctions.
-3 Les unités administratives mentionnées à l’art. 1, let. a à d, y compris les unités
+3 Les unités administratives mentionnées à l’al. 1, let. a à d, y compris les unités
 
-GMEB (art. 9 à 10c), constituent l’administration fédérale centrale, celles mentionnées à l’art. 1, let. e et f, l’administration fédérale décentralisée.7
+GMEB (art. 9 à 10c), constituent l’administration fédérale centrale, celles mentionnées à l’al. 1, let. e et f, l’administration fédérale décentralisée.8
 4 Les unités administratives de l’administration fédérale centrale (sans les subdivi-
 
 sions des offices) et les principales unités de l’administration fédérale décentralisée
-sont énumérées en annexe.8
+sont énumérées en annexe.9
 Art. 7
 
 Administration fédérale centrale
@@ -228,7 +230,7 @@ sont subordonnées.
 2 Les offices sont directement subordonnés aux départements. Ils peuvent être réunis
 
 en groupements, si la gestion d’un département en est améliorée.
-3 ...9
+3 ...10
 
 Art. 8
 
@@ -244,16 +246,16 @@ la gestion des ressources, assimilées à l’administration fédérale centrale
 
 juridique ainsi que leurs propres organes et constituent une entité comptable distincte.
 
-6
 7
 8
 9
+10
 
 4
 
 Nouvelle teneur selon le ch. IV 5 de l’O du 22 août 2007 relative à la mise à jour formelle
 du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-Nouvelle teneur selon le ch. I de l'O du 16 janv. 2008 (RO 2008 191).
+Nouvelle teneur selon le ch. I de l’O du 16 janv. 2008 (RO 2008 191).
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 2827).
 Abrogé par l’art. 77 de l’O du 5 avril 2006 sur les finances de la Confédération
@@ -263,7 +265,297 @@ Organisation du gouvernement et de l’administration – O
 
 172.010.1
 
-Section 210
+Section 1a11 Commissions extraparlementaires
+Art. 8a
+
+Commissions consultatives et commissions décisionnelles
+
+1 Les commissions extraparlementaires sont des commissions consultatives ou des
+
+commissions décisionnelles, selon les fonctions qu’elles exercent.
+2 Les commissions consultatives donnent des avis et préparent des projets.
+3 Les commissions décisionnelles disposent d’un pouvoir de décision.
+
+Art. 8b
+
+Conditions de nomination
+
+Quiconque remplit les conditions d’engagement par l’administration fédérale peut
+être nommé membre d’une commission extraparlementaire.
+Art. 8c
+
+Représentation des sexes
+
+1 Toute
+
+commission extraparlementaire doit se composer d’au moins 30 %
+d’hommes et d’au moins 30 % de femmes. L’objectif à terme est d’atteindre la
+parité.
+
+2 Si la proportion d’hommes ou de femmes est inférieure à 30 %, la Chancellerie
+
+fédérale demande au département compétent de le justifier par écrit.
+Art. 8d
+
+Dépassement du nombre maximal de membres prévu par la loi
+
+1 Tout dépassement du nombre maximal de membres d’une commission parlemen-
+
+taire prévu par la loi n’est autorisé qu’à titre exceptionnel et doit être justifié.
+2 Un dépassement se justifie notamment dans les cas suivants:
+
+a.
+
+fusion de plusieurs commissions;
+
+b.
+
+impossibilité d’atteindre une composition équilibrée sans augmenter le nombre de membres;
+
+c.
+
+nécessité d’intégrer plus largement les différents milieux intéressés du fait de
+l’importance du domaine traité par la commission.
+
+Art. 8e
+
+Institution
+
+1 Toute commission extraparlementaire est instituée par une décision du Conseil
+
+fédéral.
+2 L’acte d’institution doit notamment:
+
+11
+
+a.
+
+justifier la nécessité d’instituer la commission et définir de manière détaillée
+sa mission;
+
+b.
+
+nommer les membres de la commission en indiquant les données visées aux
+art. 8f et 8k, al. 2;
+
+Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5949).
+
+5
+
+172.010.1
+
+Organisation de l’administration fédérale
+
+c.
+
+indiquer, le cas échéant, pour quelles raisons le nombre maximal de membres prévu par la loi a été dépassé;
+
+d.
+
+nommer le président et le vice-président de la commission;
+
+e.
+
+régler l’organisation de la commission;
+
+f.
+
+fixer la manière dont la commission rendra compte de ses activités et informera le public;
+
+g.
+
+fixer les règles de confidentialité;
+
+h.
+
+définir les droits concédés à la Confédération pour l’utilisation des documents et des procédures élaborés par la commission s’ils sont protégés par le
+droit d’auteur;
+
+i.
+
+régler, le cas échéant, les rapports de la commission avec les cantons, les
+partis et d’autres organisations;
+
+j.
+
+désigner l’unité administrative chargée d’assumer le secrétariat de la commission;
+
+k.
+
+définir le cadre financier, notamment les crédits disponibles pour des mandats spécifiques et des postes de dépenses importants;
+
+l.
+
+régler l’obligation faite à l’administration de renseigner la commission.
+
+Art. 8f12
+
+Obligation de signaler les intérêts
+
+1 Les membres des commissions indiquent:
+
+a.
+
+leurs activités professionnelles;
+
+b.
+
+les fonctions qu’ils occupent au sein d’organes de direction, de surveillance,
+de conseil ou autres dans des sociétés, établissements ou fondations suisses
+ou étrangers, de droit privé ou de droit public;
+
+c.
+
+les fonctions de conseil ou d’expert qu’ils exercent pour le compte de services de la Confédération;
+
+d.
+
+les fonctions permanentes de direction ou de conseil qu’ils exercent pour le
+compte de groupes d’intérêts suisses ou étrangers;
+
+e.
+
+les fonctions qu’ils exercent au sein d’autres organes de la Confédération.
+
+2 Le secret professionnel au sens du code pénal13 est réservé.
+3 Les membres des commissions communiquent immédiatement toute modification
+de leurs liens d’intérêts survenant au cours de leur mandat au département compétent. Ce dernier adapte en conséquence l’acte d’institution de la commission et met à
+jour l’annuaire visé à l’art. 8k.
+
+12
+13
+
+6
+
+Voir aussi les disp. trans. mod. 26 nov. 2008 à la fin du présent texte.
+RS 311.0
+
+Organisation du gouvernement et de l’administration – O
+
+Art. 8g
+
+172.010.1
+
+Durée du mandat
+
+1 Les membres des commissions extraparlementaires sont nommés pour quatre ans.
+
+Le mandat doit coïncider avec la législature du Conseil national.
+2 Le mandat des membres nommés en cours de législature se termine à la fin de
+
+celle-ci.
+Art. 8h
+
+Renouvellement intégral
+
+1 Le Conseil fédéral procède au renouvellement intégral des commissions extrapar-
+
+lementaires à l’échéance de leur mandat.
+2 Ce renouvellement est coordonné par la Chancellerie fédérale. Elle édicte des
+
+directives à cet effet et les communique aux Commissions de gestion des Chambres
+fédérales.
+3 La Chancellerie fédérale fait rapport au Conseil fédéral à l’intention des Chambres
+
+fédérales sur la nouvelle composition des commissions extraparlementaires.
+Art. 8i
+
+Limitation de la durée de fonction
+
+1 La durée de fonction des membres des commissions extraparlementaires est limitée
+
+à douze ans; celle-ci prend fin au terme de l’année civile.
+2 Dans des cas dûment motivés, le Conseil fédéral peut prolonger la durée de fonc-
+
+tion à seize ans.
+3 Le mandat des employés de la Confédération sans lesquels des commissions extra-
+
+parlementaires ne peuvent remplir leur mission ou dont la qualité de membre est
+prévue d’office par un autre acte est illimité.
+
+Section 1b14
+Organes de direction des établissements de la Confédération
+et représentants de la Confédération au sein d’organisations
+de droit public ou de droit privé
+Art. 8j
+1 Le Conseil fédéral nomme:
+
+14
+15
+
+a.
+
+le conseil d’administration ou le conseil d’institut des établissements de la
+Confédération;
+
+b.
+
+les représentants de la Confédération au sein d’organisations de droit public;
+
+c.
+
+les représentants que la Confédération a le droit de déléguer au sein d’organisations de droit privé en vertu de l’art. 762 du code des obligations15 ou
+ceux que l’assemblée générale doit élire.
+Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5949).
+RS 220
+
+7
+
+172.010.1
+
+Organisation de l’administration fédérale
+
+2 Le Conseil fédéral établit pour chaque organisation un profil des compétences
+
+personnelles et techniques auxquelles les représentants doivent répondre. Il se fonde
+sur ce profil pour les nommer.
+
+Section 1c16
+Annuaire des membres des commissions extraparlementaires,
+des membres des organes de direction et des représentants
+de la Confédération
+Art. 8k
+1 La Chancellerie fédérale publie en ligne, en collaboration avec les départements,
+un annuaire des membres des commissions extraparlementaires, des membres des
+organes de direction des établissements de la Confédération et des représentants de
+la Confédération au sein d’organisations de droit public ou de droit privé.
+2 L’annuaire contient les données suivantes sur les personnes visées à l’al. 1:
+
+a.
+
+nom et prénom;
+
+b.
+
+sexe;
+
+c.
+
+langue maternelle;
+
+d.
+
+année de naissance;
+
+e.
+
+titre;
+
+f.
+
+adresse.
+
+3 Il contient en outre les liens d’intérêts des membres des commissions extraparle-
+
+mentaires.
+4 Les données sont accessibles en ligne dès que la personne est nommée membre de
+
+la commission et jusqu’à ce qu’elle quitte la commission.
+5 Un historique des données peut être établi à des fins de statistique.
+
+Section 217
 Gestion par mandat de prestations et enveloppe budgétaire (GMEB)
 Art. 9
 
@@ -275,6 +567,19 @@ GMEB, visée à l’art 44 LOGA.
 2 Une unité administrative se prête à la GMEB si, les conditions suivantes en parti-
 
 culier sont remplies:
+16
+17
+
+8
+
+Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5949).
+Nouvelle teneur selon le ch. I de l’O du 16 janv. 2008 (RO 2008 191).
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 a.
 
 la tâche ne peut pas être mieux accomplie, à moyen terme, par l’externalisation de l’unité administrative concernée, ni par une unité de l’administration fédérale centrale non gérée par mandat de prestations et enveloppe
@@ -293,8 +598,7 @@ un rythme prédéfini et relativement mesuré;
 d.
 
 Le passage de l’unité administrative à la GMEB apporte une plus-value à la
-Confédération. L’unité administrative peut, en particulier, utiliser ses
-ressources de façon plus économique et plus efficace.
+Confédération. L’unité administrative peut, en particulier, utiliser ses ressources de façon plus économique et plus efficace.
 
 Art. 10
 
@@ -315,22 +619,10 @@ Convention de prestations
 
 1 Se fondant sur le mandat de prestations du Conseil fédéral, les départements res-
 
-ponsables ou la Chancellerie fédérale concluent une convention de prestations
-annuelle avec les unités GMEB.
-2 Ils peuvent s'abstenir de à conclure une convention de prestations avec les unités
+ponsables ou la Chancellerie fédérale concluent une convention de prestations annuelle avec les unités GMEB.
+2 Ils peuvent s’abstenir de à conclure une convention de prestations avec les unités
 
 GMEB qui fournissent des prestations dans le domaine des technologies de l’information et de la communication.
-
-10
-
-Nouvelle teneur selon le ch. I de l'O du 16 janv. 2008 (RO 2008 191).
-
-5
-
-172.010.1
-
-Organisation de l’administration fédérale
-
 3 Si une partie seulement d’un office est gérée par mandat de prestations et enve-
 
 loppe budgétaire, la conclusion de la convention de prestations peut être déléguée à
@@ -346,6 +638,12 @@ convention de prestations.
 2 Un an avant la fin de la période couverte par le mandat de prestations, l’unité
 
 GMEB établit un rapport sur les résultats et les prestations.
+
+9
+
+172.010.1
+
+Organisation de l’administration fédérale
 
 Chapitre 3
 Direction de l’activité du gouvernement et de l’administration
@@ -380,8 +678,6 @@ Principes régissant la direction de l’administration
 
 1 A tous les échelons, la direction se fonde sur les principes suivants:
 
-6
-
 a.
 
 elle négocie les objectifs et les résultats à atteindre;
@@ -398,8 +694,7 @@ elle adapte à temps les procédures et l’organisation aux nouveaux besoins;
 d.
 
 elle utilise la marge d’appréciation dont elle dispose, exerce ses compétences
-décisionnelles et permet à ses collaborateurs d’en faire autant dans leur
-domaine;
+décisionnelles et permet à ses collaborateurs d’en faire autant dans leur domaine;
 
 e.
 
@@ -410,14 +705,9 @@ f.
 elle veille à ce que l’activité soit orientée sur les résultats et tienne compte de
 la dimension interdisciplinaire des affaires.
 
-Organisation du gouvernement et de l’administration – O
+2 Au surplus, la législation relative au personnel et les principes directeurs en ma-
 
-172.010.1
-
-2 Au
-
-surplus, la législation relative au personnel et les principes directeurs en
-matière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
+tière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
 Art. 13
 
 Attribution des compétences décisionnelles dans l’administration
@@ -431,6 +721,13 @@ de l’importance d’une affaire.
 
 trise politique et matérielle du domaine. Elle n’est attribuée à des unités inférieures à
 l’office que dans des cas exceptionnels, dûment motivés.
+
+10
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 3 Exceptionnellement, une affaire est soumise à l’unité supérieure pour décision ou
 
 pour l’obtention d’instructions si son importance ou sa complexité particulières
@@ -478,37 +775,33 @@ Conférence des secrétaires généraux
 
 veille à ce que l’activité de l’administration soit prospective, efficace et cohérente.
 Elle s’assure de la participation de tiers ou d’autres organes.
-7
-
-172.010.1
-
-Organisation de l’administration fédérale
-
 2 Elle participe à la planification, à la préparation et à l’exécution des affaires du
 
 Conseil fédéral, ainsi qu’à l’élimination des divergences.
 
 Section 3
-
-Planification et controlling
-
 Art. 17
 
+Planification et controlling
 Planification
 (art. 6, al. 1, 25, al. 2, let. a, 32, let. a, 36, al. 1, 51 et 52 LOGA)
 
 1 Le Conseil fédéral fixe les priorités et les objectifs de la planification, ainsi que les
-
 moyens à utiliser.
 2 Les planifications gouvernementales comprennent:
+
+11
+
+172.010.1
+
+Organisation de l’administration fédérale
 
 a.
 
 des planifications générales portant sur l’ensemble des domaines de la politique fédérale, telles que les grandes lignes de la politique gouvernementale
 selon l’art. 18 et les objectifs annuels du Conseil fédéral selon l’art. 19
-(plans matériels généraux) ainsi que les plans financiers prévus par la loi
-fédérale du 6 octobre 1989 sur les finances de la Confédération11 et par
-l’ordonnance du 11 juin 1990 sur les finances de la Confédération12;
+(plans matériels généraux) ainsi que les plans financiers prévus par la loi fédérale du 6 octobre 1989 sur les finances de la Confédération18 et par
+l’ordonnance du 11 juin 1990 sur les finances de la Confédération19;
 
 b.
 
@@ -530,12 +823,25 @@ A ces fins, elles collaborent avec les départements.
 5 Les plans établis par le Conseil fédéral ou les départements lient les unités admi-
 
 nistratives inférieures.
+Art. 18
 
-11
+Grandes lignes de la politique gouvernementale
+(art. 45bis de la loi du 23 mars 1962 sur les rapports entre les conseils, LREC20)
+
+1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politique générale de l’activité gouvernementale pendant une législature.
+2 Elles dressent un bilan de la législature précédente.
+3 Elles fixent les objectifs et les résultats à atteindre, indiquent les mesures prioritai-
+
+res, ainsi que les domaines dans lesquels l’offre de prestations de l’Etat doit faire
+l’objet d’un réexamen ou être réduite.
+
+18
+
+19
+
+20
 
 12
-
-8
 
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
@@ -545,25 +851,20 @@ loi du 7 oct. 2005 (RS 611.0).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
 RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1,
+1978 688 art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
+1987 600 art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1,
+1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868,
+1997 753 ch. II 760 art. 1 2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8,
+1999 468, 2000 273 2093,2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119.
+RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement
+(RS 171.10).
 
 Organisation du gouvernement et de l’administration – O
 
-Art. 18
+Art. 19
 
 172.010.1
-
-Grandes lignes de la politique gouvernementale
-(art. 45bis de la loi du 23 mars 1962 sur les rapports entre les conseils, LREC13)
-
-1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politi-
-
-que générale de l’activité gouvernementale pendant une législature.
-2 Elles dressent un bilan de la législature précédente.
-3 Elles fixent les objectifs et les résultats à atteindre, indiquent les mesures prioritai-
-
-res, ainsi que les domaines dans lesquels l’offre de prestations de l’Etat doit faire
-l’objet d’un réexamen ou être réduite.
-Art. 19
 
 Objectifs annuels du Conseil fédéral
 (art. 51 LOGA)
@@ -576,7 +877,7 @@ fédérales.
 
 2 Les objectifs annuels constituent la base de la planification des affaires du Conseil
 
-fédéral selon l’art. 2, du controlling selon l’art. 21, de la surveillance selon la section 5 et de la présentation du rapport de gestion annuel selon l’art. 45 LREC14.
+fédéral selon l’art. 2, du controlling selon l’art. 21, de la surveillance selon la section 5 et de la présentation du rapport de gestion annuel selon l’art. 45 LREC21.
 Art. 20
 
 Objectifs annuels des départements et de la Chancellerie fédérale
@@ -588,7 +889,7 @@ avec les planifications gouvernementales et les soumettent au Conseil fédéral 
 qu’il en prenne acte.
 2 Ils font rapport sur leur activité dans le cadre de la présentation du rapport de ges-
 
-tion annuel du Conseil fédéral, conformément à l’art. 45 LREC15.
+tion annuel du Conseil fédéral, conformément à l’art. 45 LREC22.
 Art. 21
 
 Controlling
@@ -596,29 +897,6 @@ Controlling
 1 Le controlling est un instrument de direction qui, à tous les échelons, permet de
 
 suivre le déroulement des travaux de façon à atteindre les objectifs.
-
-13
-
-14
-15
-
-[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1,
-1978 688 art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1,
-1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868,
-1997 753 ch. II 760 art. 1 2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8,
-1999 468, 2000 273 2093,2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119.
-RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement
-(RS 171.10).
-Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-
-9
-
-172.010.1
-
-Organisation de l’administration fédérale
-
 2 Pour son controlling, le Conseil fédéral est assisté par la Chancellerie fédérale et le
 
 Département fédéral des finances (DFF). A ces fins, la Chancellerie fédérale et le
@@ -640,15 +918,29 @@ administratives et techniques nécessaires à la constitution et à la gestion d
 tent les unités administratives à cet effet.
 3 L’Office
 
-fédéral de l’informatique et de la télécommunication16 coordonne
+fédéral de l’informatique et de la télécommunication23 coordonne
 l’utilisation de moyens informatiques pour la gestion des dossiers, notamment en
 matière de bureautique, et apporte son assistance à cet effet.
 4 La législation fédérale relative à l’archivage est applicable.
 
+21
+22
+23
+
+Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
+Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+13
+
+172.010.1
+
 Section 4
 
+Organisation de l’administration fédérale
+
 Information et communication
-(art. 10, 10a, 11, 34, 40 et 54 LOGA)17
+(art. 10, 10a, 11, 34, 40 et 54 LOGA)24
 
 Art. 23
 1 La Chancellerie fédérale est responsable, en collaboration avec les départements,
@@ -667,23 +959,13 @@ la communication; elle peut arrêter des instructions à cet effet.
 4 S’il y a lieu, le Conseil fédéral peut centraliser l’information et la communication
 
 auprès du président de la Confédération, de la Chancellerie fédérale, d’un département ou d’une unité administrative. L’organe désigné a le droit de donner des instructions.
-16
-17
-
-10
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Nouvelle teneur de la référence selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
-1er oct. 2002 (RO 2002 2827).
-
-Organisation du gouvernement et de l’administration – O
 
 Section 5
-Art. 24
-
-172.010.1
 
 Surveillance
+
+Art. 24
+
 Surveillance exercée sur l’administration
 (art. 8, al. 3 et 4, 36, al. 3, LOGA)
 
@@ -698,7 +980,19 @@ exercée conformément aux principes fixés aux art. 11 et 12.
 organisations et sur les personnes selon l’art. 2, al. 4, LOGA, est régie en ce qui
 concerne l’objet, l’étendue et les principes, par la législation spéciale et dépend du
 degré d’autonomie de l’organe considéré.
+
+24
+
+14
+
+Nouvelle teneur de la référence selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
+1er oct. 2002 (RO 2002 2827).
+
+Organisation du gouvernement et de l’administration – O
+
 Art. 25
+
+172.010.1
 
 Contrôle
 (art. 8, al. 3 et 4, LOGA)
@@ -717,7 +1011,7 @@ b.
 2 En règle générale, le contrôle d’une unité administrative est confié à un organe
 
 indépendant de celle-ci.
-Art. 2618
+Art. 2625
 
 Contrôle exercé par le Conseil fédéral
 (art. 8, al. 3 et 4, 25, al. 2, let. c et d, 32, let. e, LOGA)
@@ -725,7 +1019,7 @@ Contrôle exercé par le Conseil fédéral
 Dans l’exercice des tâches de contrôle prévues par la loi, le Conseil fédéral et le président de la Confédération sont assistés par la Chancellerie fédérale. S’il y a lieu
 d’approfondir une question interdépartementale, un groupe de travail selon l’art. 56
 LOGA peut être institué ou des consultants externes selon l’art. 57 LOGA sollicités.
-Art. 2719
+Art. 2726
 
 Contrôle des tâches de la Confédération
 (art. 5 LOGA)
@@ -737,21 +1031,7 @@ de la nécessité et les principes fixés aux art. 11 et 12; elles pourvoient le
 aux adaptions et aux suppressions qui s’imposent.
 2 La Conférence des secrétaires généraux assure la coordination.
 
-18
-19
-
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-
-11
-
-172.010.1
-
-Organisation de l’administration fédérale
-
-Section 620
+Section 627
 
 Enquête administrative
 
@@ -765,8 +1045,26 @@ et 26, qui vise à établir si un état de fait exige une intervention d’offic
 2 Elle n’est pas dirigée contre des personnes déterminées. Sont réservées l’enquête
 
 disciplinaire prévue par l’art. 98 de l’ordonnance du 3 juillet 2001 sur le personnel
-de la Confédération21 et les procédures pénales.
+de la Confédération28 et les procédures pénales.
+
+25
+26
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5251).
+RS 172.220.111.3
+
+15
+
+172.010.1
 Art. 27b
+
+Organisation de l’administration fédérale
 
 Procédures concomitantes
 
@@ -811,29 +1109,20 @@ l’enquête.
 3 L’organe chargé de l’enquête peut, dans les limites de son mandat, édicter des
 
 directives; il ne peut pas édicter de décision.
-4 Les dispositions sur la récusation de l’art. 10 PA22 sont applicables par analogie.
-
-20
-21
-22
-
-12
-
-Introduite par le ch. I de l’O du 10 déc. 2004 (RO 2004 5251).
-RS 172.220.111.3
-RS 172.021
-
-Organisation du gouvernement et de l’administration – O
+4 Les dispositions sur la récusation de l’art. 10 PA29 sont applicables par analogie.
 
 Art. 27e
-
-172.010.1
 
 Mandat
 
 1 L’autorité qui ordonne l’ouverture de l’enquête donne un mandat écrit. Celui-ci
 
 détermine notamment:
+
+29
+
+16
+
 a.
 
 l’objet de l’enquête;
@@ -862,6 +1151,10 @@ g.
 
 les services auxquels l’organe chargé de l’enquête peut faire appel;
 
+RS 172.021
+
+Organisation du gouvernement et de l’administration – O
+
 h.
 
 la présentation des rapports;
@@ -869,6 +1162,8 @@ la présentation des rapports;
 i.
 
 les délais à respecter.
+
+172.010.1
 
 2 Les pièces existantes doivent être fournies avec le mandat.
 
@@ -889,7 +1184,7 @@ Exécution de l’enquête
 
 1 Pour constater les faits, l’organe chargé de l’enquête procède à l’administration des
 
-preuves conformément à l’art. 12 PA23. L’audition de témoins n’est pas reconnue
+preuves conformément à l’art. 12 PA30. L’audition de témoins n’est pas reconnue
 dans les enquêtes administratives.
 2 Les autorités et les employés de la Confédération touchés par une enquête admi-
 
@@ -903,16 +1198,7 @@ chancelier de la Confédération. Dans les autres cas, l’art. 14 est applicabl
 consulter toutes les pièces qui les concernent et s’exprimer (art. 26 à 28 PA).
 5 Elles ont le droit d’être entendues (art. 29 à 33 PA).
 
-23
-
-RS 172.021
-
-13
-
-172.010.1
 Art. 27h
-
-Organisation de l’administration fédérale
 
 Interrogatoires
 
@@ -932,8 +1218,17 @@ Protection des données personnelles
 
 Tout service administratif appelé à communiquer des données personnelles à
 l’organe chargé de l’enquête doit s’assurer de lui-même que les exigences fixées
-dans la loi fédérale du 19 juin 1992 sur la protection des données24 sont remplies.
+dans la loi fédérale du 19 juin 1992 sur la protection des données31 sont remplies.
+30
+
+RS 172.021
+
+17
+
+172.010.1
 Art. 27j
+
+Organisation de l’administration fédérale
 
 Résultats
 
@@ -952,7 +1247,7 @@ sonnes touchées par l’enquête des résultats de l’enquête.
 résultats d’une enquête administrative peuvent donner lieu à l’ouverture
 d’autres procédures, prévues en particulier par le droit du personnel.
 
-Chapitre 3a25
+Chapitre 3a32
 Approbation d’actes législatifs cantonaux
 Art. 27k
 
@@ -963,20 +1258,6 @@ Remise des actes législatifs des cantons
 
 dération sont remises à la Chancellerie fédérale. La Chancellerie fédérale peut exiger
 qu’elles lui soient remises.
-
-24
-25
-
-14
-
-RS 235.1
-Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
-(RO 2006 1269).
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
-
 2 Les actes législatifs sont remis dès qu’ils ont été adoptés par l’autorité cantonale
 
 compétente. Il n’est pas nécessaire d’attendre l’expiration du délai référendaire ou la
@@ -1003,13 +1284,27 @@ Approbation en l’absence de litige
 En l’absence de litige, le département compétent donne son approbation dans les
 deux mois qui suivent la remise. Il communique son approbation au canton et à la
 Chancellerie fédérale.
+31
+32
+
+18
+
+RS 235.1
+Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
+(RO 2006 1269).
+
+Organisation du gouvernement et de l’administration – O
+
 Art. 27n
+
+172.010.1
 
 Approbation en cas de litige
 (art. 61b, al. 3, LOGA)
 
-1 Si le département arrive à la conclusion que l’acte législatif ne peut pas être
-approuvé, ou qu’il ne peut l’être que sous réserve, parce qu’il n’est pas conforme au
+1 Si le département arrive à la conclusion que l’acte législatif ne peut pas être ap-
+
+prouvé, ou qu’il ne peut l’être que sous réserve, parce qu’il n’est pas conforme au
 droit fédéral, il prend une décision provisoire dans les deux mois qui suivent la
 remise. Il transmet sa décision brièvement motivée au canton en lui fixant un délai
 pour faire part de ses observations.
@@ -1021,13 +1316,7 @@ dans les deux mois qui suivent la réception des observations du canton.
 
 lui proposant d’approuver l’acte sous réserve ou de refuser l’approbation.
 
-15
-
-172.010.1
-
-Organisation de l’administration fédérale
-
-Chapitre 3b26
+Chapitre 3b33
 Conventions des cantons entre eux ou avec l’étranger
 Art. 27o
 
@@ -1067,6 +1356,17 @@ Information des cantons tiers
 tiers) de la convention portée à sa connaissance; cette information est effectuée dans
 les 14 jours suivant la réception de la convention sous la forme d’une publication
 dans la Feuille fédérale.
+33
+
+Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
+(RO 2006 1269).
+
+19
+
+172.010.1
+
+Organisation de l’administration fédérale
+
 2 Elle
 
 mentionne dans cette publication les cantons contractants, le titre de la
@@ -1087,19 +1387,7 @@ compétent.
 
 Chancellerie fédérale désigne le département chargé du dossier et en informe les
 autres départements concernés.
-
-26
-
-16
-
-Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
-(RO 2006 1269).
-
-Organisation du gouvernement et de l’administration – O
-
 Art. 27s
-
-172.010.1
 
 Communication des conclusions de l’examen; objection
 à une convention
@@ -1140,6 +1428,12 @@ et de la Chancellerie fédérale
 
 Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque département
 et de la Chancellerie fédérale. Cette ordonnance règle notamment:
+20
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 a.
 
 les objectifs, les principes et les compétences décisionnelles du département
@@ -1156,12 +1450,7 @@ l’attribution des unités administratives décentralisées et, pour autant qu�
 ne soient pas définis dans d’autres dispositions, leurs objectifs, leurs tâches
 et leurs compétences décisionnelles.
 
-17
-
-172.010.1
 Art. 29
-
-Organisation de l’administration fédérale
 
 Règlements d’organisation des départements et
 de la Chancellerie fédérale
@@ -1184,7 +1473,7 @@ c.
 
 la délégation de signature;
 
-d.27
+d.34
 
 le recours des groupements et des offices à des consultants externes.
 
@@ -1206,11 +1495,8 @@ Chancellerie fédérale assurent le bon fonctionnement de l’administration au 
 d’instructions et de documents auxiliaires.
 2 Les instructions et les documents auxiliaires portent notamment sur:
 
-27
-28
-29
-
-18
+34
+35
 
 a.
 
@@ -1218,7 +1504,7 @@ la préparation des affaires du Conseil fédéral;
 
 b.
 
-...28
+...35
 
 c.
 
@@ -1232,10 +1518,20 @@ e.
 
 les principes de l’attribution des compétences décisionnelles au niveau adéquat;
 
+Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
+
+21
+
+172.010.1
+
+Organisation de l’administration fédérale
+
 f.
 
 la phase préliminaire de la procédure législative, pour autant qu’elle ne soit
-pas réglée dans l’ordonnance du 17 juin 1991 sur la procédure de consultation29;
+pas réglée dans l’ordonnance du 17 juin 1991 sur la procédure de consultation36;
 
 g.
 
@@ -1247,16 +1543,6 @@ h.
 la composition, la nomination, les mandats et les procédures des organes
 d’état-major, de planification et de coordination, ainsi que leurs rapports
 avec le reste de l’administration;
-
-Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
-[RO 1991 1632, 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du
-17 août 2005 sur la consultation (RS 172.061.1).
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
 
 i.
 
@@ -1278,36 +1564,34 @@ m. la coordination de l’information et de la communication.
 
 Section 2
 Autorisation de procéder à des actes pour un Etat étranger et pour
-des tribunaux internationaux30
+des tribunaux internationaux37
 Art. 31
 1 Dans leur domaine, les départements et la Chancellerie fédérale décident des auto-
 
 risations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs
-publics, prévues à l’art. 271, ch. 1, du code pénal31 (CP).
+publics, prévues à l’art. 271, ch. 1, du code pénal38 (CP).
 1bis Les autorisations selon l’art. 22 de l’arrêté fédéral du 21 décembre 1995 relatif à
 la coopération avec les tribunaux internationaux chargés de poursuivre les violations
-graves du droit international humanitaire32 sont octroyées par l’Office fédéral de la
-justice.33
+graves du droit international humanitaire39 sont octroyées par l’Office fédéral de la
+justice.40
 2 Les cas d’importance majeure, sur le plan politique ou autre, doivent être soumis
 
 au Conseil fédéral.
 3 Les décisions doivent être communiquées au Ministère public de la Confédération
 
-et aux départements concernés.34
+et aux départements concernés.41
 
-Section 335
+36
+37
+38
+39
+40
+41
 
-...
+22
 
-Art. 32
-
-30
-31
-32
-33
-34
-35
-
+[RO 1991 1632, 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du
+17 août 2005 sur la consultation (RS 172.061.1).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 433).
 RS 311.0
@@ -1316,17 +1600,20 @@ Introduit par le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depui
 (RO 2004 433).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 433).
-Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
 
-19
+Organisation du gouvernement et de l’administration – O
+
+Section 342
 
 172.010.1
 
-Section 436
+…
 
-Organisation de l’administration fédérale
+Art. 32
 
-...
+Section 443
+
+…
 
 Art. 33
 
@@ -1337,7 +1624,7 @@ Abrogation du droit en vigueur
 Art. 34
 L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départements et à
 la chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code
-pénal37 est abrogé.
+pénal44 est abrogé.
 
 Section 6
 
@@ -1349,23 +1636,37 @@ Art. 35
 1999.
 2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai
 
-1999 sur l’organisation de la chancellerie fédérale38.
+1999 sur l’organisation de la chancellerie fédérale45.
 
-36
-37
-38
+Disposition transitoire de la modification du 26 novembre 200846
+1 Jusqu’au renouvellement intégral des commissions extraparlementaires en 2011,
 
-20
+les départements procèdent au remplacement des membres des commissions qu’ils
+ont instituées avant le 1er janvier 2009.
+2 Jusqu’au renouvellement intégral des commissions extraparlementaires en 2011,
 
-Abrogée par le ch. I de l'O du 16 janv. 2008 (RO 2008 191).
+l’art. 8f ne s’applique qu’aux membres des commissions nouvellement instituées
+
+42
+43
+44
+45
+46
+
+Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
+Abrogée par le ch. I de l’O du 16 janv. 2008 (RO 2008 191).
 [RO 1971 1053]
-RS 172.210.10. Cette ordonnance entre en vigueur le 1er juin 1999.
+[RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7. RO 2008 5153
+art. 11]. Cette ordonnance est entrée en vigueur le 1er juin 1999.
+RO 2008 5949
+
+23
 
 172.010.1
 
-Organisation du gouvernement et de l’administration – O
+Organisation de l’administration fédérale
 
-Annexe39
+Annexe47
 (art. 6, al. 3)
 
 Liste des unités de l’administration fédérale
@@ -1377,44 +1678,47 @@ Chanzlia federala:
 1. Unités de l’administration fédérale centrale:
 Aucune
 2. Unités de l’administration fédérale décentralisée:
-Préposé fédéral à la protection des données et à la transparence40
+Préposé fédéral à la protection des données et à la transparence48
 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 Incaricato federale della protezione dei dati e della trasparenza
 Incumbensà federal per la protecziun da datas e per la transparenza
 
-39
+47
 
-40
+48
 
-Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du DFE
-(RS 172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du DETEC
-(RS 172.217.1), le ch. II 5 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du DFJP
-(RS 172.213.1), l’art. 19 de l’O du 23 fév. 2000 sur la météorologie et la climatologie
-(RS 429.11), le ch. II de l’O du 28 juin 2000 (RO 2000 1849), l’art. 19 ch. 3 de l’O du
-28 juin 2000 sur l’organisation du DFI (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000
-sur la promotion de l’image de la Suisse à l’étranger (RS 194.11), le ch. II de l’O du
-4 déc. 2000 (RO 2001 265), l’art. 33 ch. 1 de l’O du 11 déc. 2000 sur l’organisation du
-DFF (RS 172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisation de l’Institut
-suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 2002
-(RO 2002 1155), du 21 août 2002 (RO 2002 2827), le ch. II 1 de l’O du 25 juin 2003
-(RO 2003 2122), l’annexe à l’O du 7 mars 2003 sur l’organisation du DDPS
-(RS 172.214.1), l’art. 2 de l’O du 19 déc. 2003 (RO 2004 301), le ch. II 1 de l’annexe
-à l’O du 19 nov. 2003 sur le domaine des EPF ( RS 414.110.3), le ch. II de l’O
-du 18 août 2004 (RO 2004 4123), le ch. 7 de l’annexe à l’O du 3 nov. 2004
-(RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004 (RO 2004 5257), le ch. 2 de l’annexe
-à l’O du 27 avril 2005 (RO 2005 2885), le ch. II 1 de l’O du 26 oct. 2005
-(RO 2005 5441), le ch. III 1 de l’O du 10 mars 2006 (RO 2006 1089), le ch. II 1 de l’O du
-22 août 2007 (RO 2007 3967) et de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RS 221.302.3).
+24
+
+Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du DFE (RS
+172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du DETEC (RS
+172.217.1), le ch. II 5 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du DFJP (RS
+172.213.1), l’art. 19 de l’O du 23 fév. 2000 sur la météorologie et la climatologie [RO
+2000 1163], le ch. II de l’O du 28 juin 2000 (RO 2000 1849), l’art. 19 ch. 3 de l’O du 28
+juin 2000 sur l’organisation du DFI (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000 sur la
+promotion de l’image de la Suisse à l’étranger (RS 194.11), le ch. II de l’O du 4 déc. 2000
+(RO 2001 265), l’art. 33 ch. 1 de l’O du 11 déc. 2000 sur l’organisation du DFF (RS
+172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
+des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 2002 (RO 2002
+1155), du 21 août 2002 (RO 2002 2827), le ch. II 1 de l’O du 25 juin 2003 (RO 2003
+2122), l’annexe à l’O du 7 mars 2003 sur l’organisation du DDPS (RS 172.214.1), l’art. 2
+de l’O du 19 déc. 2003 (RO 2004 301), le ch. II 1 de l’annexe à l’O du 19 nov. 2003 sur le
+domaine des EPF ( RS 414.110.3), le ch. II de l’O du 18 août 2004 (RO 2004 4123), le ch.
+7 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004
+(RO 2004 5257), le ch. 2 de l’annexe à l’O du 27 avril 2005 (RO 2005 2885), le ch. II 1
+de l’O du 26 oct. 2005 (RO 2005 5441), le ch. III 1 de l’O du 10 mars 2006 (RO 2006
+1089), le ch. II 1 de l’O du 22 août 2007 (RO 2007 3967), de l’annexe à l’O du 22 août
+2007 sur la surveillance de la révision (RS 221.302.3), le ch. 1 de l’annexe à l’O du 15
+oct. 2008 sur les audits des marchés financiers (RS 956.161), le ch. 4 de l’annexe à l’O du
+12 nov. 2008 sur l’Inspection fédérale de la sécurité nucléaire (RS 732.21), le ch. II des O
+du 12. déc. 2008 (RO 2008 6401 6405) et l’art. 8 ch. 1 de l’O du 12 déc. 2008 sur la
+communication internationale, en vigueur depuis le 1er janv. 2009 (RS 194.11).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette modification dans tout le présent texte.
 
-21
+Organisation du gouvernement et de l’administration – O
 
 172.010.1
-
-Organisation de l’administration fédérale
 
 B. Départements:
 Die Departemente:
@@ -1440,21 +1744,20 @@ Direcziun politica
 Direction du droit international public
 Direktion für Völkerrecht
 Direzione del diritto internazionale pubblico
-Direcziun da dretg internaziunal public41
+Direcziun da dretg internaziunal public49
 Direction du développement et de la coopération
 Direktion für Entwicklung und Zusammenarbeit
 Direzione dello sviluppo e della cooperazione
-Direcziun da svilup e da cooperaziun42
+Direcziun da svilup e da cooperaziun50
 Direction des ressources et du réseau extérieur
 Direktion für Ressourcen und Aussennetz
 Direzione delle risorse e della rete esterna
-Direcziun da resursas e da la rait exteriura43
-
-41
-42
-43
-
-22
+Direcziun da resursas e da la rait exteriura51
+2. Unités de l’administration fédérale décentralisée:
+Aucune
+49
+50
+51
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
@@ -1463,16 +1766,11 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Organisation du gouvernement et de l’administration – O
+25
 
 172.010.1
 
-2. Unités de l’administration fédérale décentralisée:
-En fait notamment partie l’unité suivante:
-Présence Suisse
-Präsenz Schweiz
-Presenza Svizzera
-Preschientscha Svizra
+Organisation de l’administration fédérale
 
 Département fédéral de l’intérieur
 Eidgenössisches Departement des Innern
@@ -1491,10 +1789,10 @@ Office fédéral de la culture
 Bundesamt für Kultur
 Ufficio federale della cultura
 Uffizi federal da cultura
-Archives fédérales suisses44
+Archives fédérales suisses52
 Schweizerisches Bundesarchiv
-Archivio federale svizzero45
-Archiv federal svizzer46
+Archivio federale svizzero53
+Archiv federal svizzer54
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
@@ -1502,30 +1800,34 @@ Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Office fédéral de la santé publique
 Bundesamt für Gesundheit
 Ufficio federale della sanità pubblica
-Uffizi federal da sanadad publica47
-44
-45
-46
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-23
-
-172.010.1
-
-Organisation de l’administration fédérale
-
+Uffizi federal da sanadad publica55
 Office fédéral de la statistique
 Bundesamt für Statistik
 Ufficio federale di statistica
 Uffizi federal da statistica
+
+52
+53
+54
+55
+
+26
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 Office fédéral des assurances sociales
-Bundesamt für Sozialversicherungen48
+Bundesamt für Sozialversicherungen56
 Ufficio federale delle assicurazioni sociali
 Uffizi federal d’assicuranzas socialas
 Secrétariat d’Etat à l’éducation et à la recherche
@@ -1558,19 +1860,17 @@ Laboratoire fédéral d’essai des matériaux et de recherches (LFEM)
 Eidgenössische Materialprüfunga- und Forschungsanstalt
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
-47
-48
 
-24
+56
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Organisation du gouvernement et de l’administration – O
+27
 
 172.010.1
+
+Organisation de l’administration fédérale
 
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 (IFAEPE)
@@ -1611,11 +1911,11 @@ Bundesamt für Metrologie (METAS)
 Ufficio federale di metrologia (METAS)
 Uffizi federal da metrologia (METAS)
 
-25
+28
+
+Organisation du gouvernement et de l’administration – O
 
 172.010.1
-
-Organisation de l’administration fédérale
 
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
@@ -1651,24 +1951,28 @@ Secrétariat général
 Generalsekretariat
 Segreteria generale
 Secretariat general
-Direction de la politique de sécurité49
+Direction de la politique de sécurité57
 Direktion für Sicherheitspolitik
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-49
-
-26
+57
 
 état-major
 
-Organisation du gouvernement et de l’administration – O
+29
 
 172.010.1
 
-Direction du Renseignement stratégique50
-Direktion für Strategischen Nachrichtendienst
+Organisation de l’administration fédérale
+
+Direction du Service d’analyse et de prévention58
+Direktion Dienst für Analyse und Prävention
+Direzione del Servizio di analisi e prevenzione
+Direcziun dal servetsch d’analisa e prevenziun
+Direction du renseignement stratégique59
+Direktion Strategischer Nachrichtendienst
 Direzione del Servizio informazioni strategico
-Direcziun dal servetsch d’infurmaziuns strategic
+Direcziun dal servetsch d’infurmaziun strategic
 Office de l’auditeur en chef
 Oberauditorat
 Ufficio dell’uditore in capo
@@ -1701,33 +2005,30 @@ Base logistique de l’armée
 Logistikbasis der Armee
 Base logistica dell’esercito
 Basa da logistica da l’armada
+58
+59
+
+30
+
+Fonction d’état-major
+Fonction d’état-major
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 Base d’aide au commandement
 Führungsunterstützungsbasis
 Base d’aiuto alla condotta
 Basa d’agid al commando
-
-50
-
-état-major
-
-27
-
-172.010.1
-
-Organisation de l’administration fédérale
-
 Groupement armasuisse
 Gruppe armasuisse
 Aggruppamento armasuisse
 Gruppa armasuisse
-Office fédéral des systèmes de conduite, télématiques et d’instruction
-Bundesamt für Führungs-, Telematik- und Ausbildungssysteme
-Ufficio federale dei sistemi di condotta, telematici e d’istruzione
-Uffizi federal per sistems da cumond, da telematica e d’instrucziun
-Office fédéral des systèmes d’armes, des véhicules et du matériel
-Bundesamt für Waffensysteme, Fahrzeuge und Material
-Ufficio federale dei sistemi d’arma, dei veicoli e del materiale
-Uffizi federal per sistems d’armas, vehichels e material
+Office fédéral pour l’acquisition d’armement
+Bundesamt für Rüstungsbeschaffung
+Ufficio federale per l’acquisto di armamenti
+Uffizi federal per l’acquisiziun d’armaments
 Office fédéral de topographie (swisstopo)
 Bundesamt für Landestopografie (swisstopo)
 Ufficio federale di topografia (swisstopo)
@@ -1757,11 +2058,11 @@ Eidgenössische Finanzverwaltung
 Amministrazione federale delle finanze
 Administraziun federala da finanzas
 
-28
-
-Organisation du gouvernement et de l’administration – O
+31
 
 172.010.1
+
+Organisation de l’administration fédérale
 
 Office fédéral du personnel
 Eidgenössisches Personalamt
@@ -1783,10 +2084,6 @@ Office fédéral des constructions et de la logistique
 Bundesamt für Bauten und Logistik
 Ufficio federale delle costruzioni e della logistica
 Uffizi federal per edifizis e logistica
-Office fédéral des assurances privées
-Bundesamt für Privatversicherungen
-Ufficio federale delle assicurazioni private
-Uffizi federal d’assicuranzas privatas
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Régie fédérale des alcools
@@ -1797,20 +2094,20 @@ Contrôle fédéral des finances
 Eidgenössische Finanzkontrolle
 Controllo federale delle finanze
 Controlla federala da finanzas
-Commission fédérale des banques
-Eidgenössische Bankenkommission
-Commissione federale delle banche
-Cumissiun federala da bancas
+Autorité fédérale de surveillance des marchés financiers
+Eidgenössische Finanzmarktaufsicht
+Autorità federale di vigilanza sui mercati finanziari
+Autoritad federala per la surveglianza dals martgads da finanzas
 Caisse fédérale de pensions PUBLICA
 Pensionskasse des Bundes PUBLICA
 Cassa pensioni della Confederazione PUBLICA
 Cassa federala da pensiun PUBLICA
 
-29
+32
+
+Organisation du gouvernement et de l’administration – O
 
 172.010.1
-
-Organisation de l’administration fédérale
 
 Département fédéral de l’économie
 Eidgenössisches Volkswirtschaftsdepartement
@@ -1855,11 +2152,11 @@ Commission de la concurrence
 Wettbewerbskommission
 Commissione della concorrenza
 Cummissiun da concurrenza
-30
-
-Organisation du gouvernement et de l’administration – O
+33
 
 172.010.1
+
+Organisation de l’administration fédérale
 
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication
@@ -1902,11 +2199,11 @@ Bundesamt für Raumentwicklung
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
 
-31
+34
+
+Organisation du gouvernement et de l’administration – O
 
 172.010.1
-
-Organisation de l’administration fédérale
 
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
@@ -1933,5 +2230,15 @@ Commission d’arbitrage dans le domaine des chemins de fer
 Schiedskommission im Eisenbahnverkehr
 Commissione d’arbitrato in materia ferroviaria
 Cumissiun da cumpromiss per il traffic da viafier
+Inspection fédérale de la sécurité nucléaire
+Eidgenössisches Nuklearsicherheitsinspektorat
+Ispettorato federale della sicurezza nucleare
+Inspecturat federal per la segirezza nucleara
 
-32
+35
+
+172.010.1
+
+36
+
+Organisation de l’administration fédérale
