@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321.1"
 title: "Verordnung über die Obliegenheiten der Regierungsstatthalter"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/126456/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22617"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 über die Obliegenheiten der Regierungsstatthalter
 Der Regierungsrat des Kantons Bern,
 in Ausführung des Artikels 18 Absatz 2 des Gesetzes vom 3. September 1939 über die
-Regierungsstatthalter [Aufgehoben durch G vom 16. 3. 1995 über die Regierungsstatthalterinnen und
+Regierungsstatthalter [Aufgehoben; jetzt G vom 28. 3. 2006 über die Regierungsstatthalterinnen und
 Regierungsstatthalter; BSG 152.321] (RStG),
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -97,8 +97,8 @@ Gemeindegesetz vom 16. 3. 1998; BSG 170.11]);
 
 e
 
-bei der Beurteilung von Gemeindebeschwerden (Art. 63 ff. Gemeindegesetz [Aufgehoben, jetzt
-Gemeindegesetz vom 16. 3. 1998; BSG 170.11]).
+bei der Beurteilung von Beschwerden gemäss Artikel 63 des Gesetzes vom 23. Mai 1989 über
+die Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 29. 10. 2008]
 
 Art. 6
 Feststellung von Unregelmässigkeiten
@@ -118,36 +118,13 @@ Art. 7
 Verwaltungsverfügungen
 Der Regierungsstatthalter erlässt Verfügungen, trifft Anordnungen und erteilt Bewilligungen im Rahmen
 seiner gesetzmässigen Befugnisse.
-Art. 8
+Art. 8 [Fassung vom 29. 10. 2008]
 Verfahren
-1 Das Verfahren soll zweckmässig, einfach und rasch sein.
-2 Vor Erlass einer Verfügung (Bewilligung, Genehmigung, Verbot, Anweisung, Entzug, Unterstellung,
-
-Bestellung eines Erbenvertreters usw.) ist den Betroffenen, wenn nicht Gefahr im Verzug ist, Gelegenheit
-zur Stellungnahme zu geben.
-3 Die Verfügung ist den Beteiligten in der Regel schriftlich zu eröffnen; in den im Gesetz vorgesehenen
-
-Fällen oder, wo es zweckmässig erscheint, ist die Verfügung mit einer kurzen Begründung zu versehen.
+Für das Verfahren gelten die Bestimmungen des VRPG.
 Art. 9
-Beschwerde
-1 Wird die Verfügung durch Beschwerde angefochten (Art. 11 RStG), so ist diese einer allfälligen
-
-Gegenpartei zur Kenntnis zu bringen, unter gleichzeitiger Ansetzung einer Frist zur Vernehmlassung;
-alsdann übermittelt der Regierungsstatthalter die Akten der zuständigen Behörde.
-2 Wird aufschiebende Wirkung verlangt oder drängt sich eine solche Anordnung auf, so leitet der
-
-Regierungsstatthalter die Beschwerde mit den Akten unverzüglich an den Regierungspräsidenten weiter
-(Art. 11 Abs. 2 RStG).
-
-3 Wenn es der Abklärung des Sachverhaltes dient, fügt der Regierungsstatthalter einen eigenen Bericht
-
-bei.
+... [Aufgehoben am 29. 10. 2008]
 Art. 10
-Wiedererwägung
-Der Regierungsstatthalter kann aus triftigen Gründen seine Verfügung in Wiedererwägung ziehen;
-vorbehalten bleiben abweichende gesetzliche Bestimmungen, insbesondere ist der Widerruf von
-Verfügungen, durch die subjektive Rechte begründet wurden, nur zulässig, wenn der Berechtigte zustimmt
-oder wenn die Verfügung durch unwahre Angaben erwirkt worden ist.
+... [Aufgehoben am 29. 10. 2008]
 Art. 11
 Entmündigung
 1 Liegt das eigene Begehren einer Person auf Entmündigung vor oder stellt die Vormundschaftsbehörde
@@ -174,11 +151,9 @@ Vormundschaftsbericht und Rechnungsablage
 Der Passation durch den Regierungsstatthalter unterliegen der Bericht über die persönlichen Verhältnisse
 des Mündels und die Rechnung des Vormundes.
 IV. Verwaltungsrechtspflege
-Art. 13
+Art. 13 [Fassung vom 29. 10. 2008]
 Verfahren
-Das Verfahren in Verwaltungsrechtsstreitigkeiten richtet sich nach den Vorschriften der Gesetze (Art. 16
-ff. VRPG [Aufgehoben, jetzt G vom 23. 5. 1989 über die Verwaltungsrechtspflege; BSG 155.21] ; Art. 66
-Gemeindegesetz [Aufgehoben, jetzt Gemeindegesetz vom 16. 3. 1998; BSG 170.11] usw.).
+Für das Verfahren in Verwaltungsrechtsstreitigkeiten gelten die Bestimmungen des VRPG.
 V. Akten und Kosten
 Art. 14
 Aktenführung
@@ -196,7 +171,6 @@ Gebühren und Auslagen
 
 März 1927 betreffend die Gebühren der Regierungsstatthalterämter [Aufgehoben jetzt V vom 22. 2. 1995
 über die Gebühren der Kantonsverwaltung; BSG 154.21] und Spezialtarife).
-
 2 Die Auslagen sind dem Gebührenpflichtigen, in gebührenfreien Fällen demjenigen, der sie veranlasst
 
 hat, aufzuerlegen.
@@ -216,6 +190,7 @@ Kosteninkasso und Abschreibung
 Verbal mit kurzer Begründung in den Akten abgeschrieben werden; die Akten sind alsdann der Justiz-,
 Gemeinde- und Kirchendirektion zur Genehmigung und zum Ersatz der Auslagen zu übermitteln.
 Art. 18
+
 Rechtshilfegesuche
 1 Die Rechtshilfe für andere Verwaltungs- oder Verwaltungsjustizbehörden des Kantons erfolgt
 
@@ -255,7 +230,6 @@ Art. 20
 Art. 21
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 1956 in Kraft.
-
 2 Auf diesen Zeitpunkt wird das Kreisschreiben vom 13. Dezember 1939 betreffend die Einführung des
 
 Gesetzes über die Regierungsstatthalter aufgehoben.
@@ -272,5 +246,8 @@ GS 1993/682, in Kraft am 1. 1. 1994
 26.6.2002 V
 über die Geschäftsleitung der Regierungstatthalterinnen und Regierungsstatthalter, BAG 02–47 (Art. 18),
 in Kraft am 1. 10. 2002
+
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
