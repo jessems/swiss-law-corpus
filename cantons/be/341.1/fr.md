@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119302/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -1100,6 +1100,10 @@ la police et des affaires militaires pour la suite de la procédure.
 2 La procédure de conciliation n’est pas engagée si le recours concerne le retrait de l’effet suspensif ou le
 
 refus de l’accorder.
+Art. 81a [Introduit le 10. 4. 2008]
+Recours devant la Cour suprême
+Les décisions et décisions sur recours de la Direction de la police et des affaires militaires sont
+susceptibles de recours devant les chambres pénales de la Cour suprême.
 Art. 82
 Dispositions complémentaires
 La procédure est régie par la loi sur la procédure et la juridiction administratives.
@@ -1203,6 +1207,7 @@ Frais d’exécution des jugements des tribunaux extracantonaux
 Les établissements d’exécution perçoivent auprès des autorités de placement extracantonales
 compétentes les frais d’exécution ordinaires et extraordinaires.
 13.3 Avance et remboursement de prestations d'assurance
+
 Art. 87
 1 Le service compétent de la Direction de la police et des affaires militaires se porte garant à l’égard des
 
@@ -1249,12 +1254,12 @@ Berne, le 25 juin 2003
 Au nom du Grand Conseil,
 le président: Rychiger
 le chancelier: Nuspliger
+
 ACE no 1263 du 28 avril 2004:
 entrée en vigueur le 1er juillet 2004, hormis les dispositions des articles 5, lettres a et f, 6, alinéa 1, lettre d,
 14 et 23.
 ACE no 2062 du 22 novembre 2006: (ROB 06–132)
 Les articles 14 et 23 entrent en vigueur le 1er janvier 2007
-
 Appendice
 25.6.2003 L
 ROB 04–25; en vigueur dès le 1. 7. 2004 et le 1. 1. 2007
@@ -1263,3 +1268,5 @@ Modifications
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
