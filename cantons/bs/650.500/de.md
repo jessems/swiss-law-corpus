@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "650.500"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/10070/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2769"
 format: "pdf"
 ---
@@ -67,13 +67,14 @@ Gesetzlich zulässiges Gesamtgewicht des Sattelschleppers und -anhängers pro To
 1)
 
 Titel jetzt: Strassenverkehrsgesetz (SVG, SR 741.01).
-§§ 1, 3, 4 und 5 in der Fassung des GRB vom 15. 5. 1991 (wirksam seit 1. 1. 1992).
+§§ 1, 3, 4 Abs. 1 sowie 5 in der Fassung des GRB vom 15. 5. 1991 (wirksam seit
+1. 1. 1992).
 3)
 § 2 in der Fassung des GRB vom 10. 12. 1997, angenommen in der Volksabstimmung vom 24./26. 4. 1998 (wirksam seit 1. 1. 1999).
 2)
 
 1
-1. 1. 1999 51
+1. 1. 2009 81
 
 650.500
 
@@ -193,31 +194,33 @@ abgegeben worden sind;
 f) mit Fahrzeugausweis von einer Gültigkeitsdauer von höchstens
 einer Woche.
 2
-Über Gewährung der Steuerbefreiung entscheidet das Polizei- und
-Militärdepartement endgültig.
+Über Gewährung der Steuerbefreiung entscheidet das zuständige
+Departement endgültig.
 § 5.6) Bei Veräusserung eines Fahrzeugs ist die bereits bezahlte Steuer
 dem neuen Halter im Einverständnis mit dem Veräusserer anzurechnen.
-2
-Ferner ist die bereits bezahlte Steuer bei Übertragung eines Fahrzeugausweises von einem Fahrzeug auf ein anderes anzurechnen. Erfolgt die Übertragung von einem schwächeren auf ein stärkeres Fahrzeug, so ist die entsprechende Steuerdifferenz nachzuzahlen. Wird der
-Fahrzeugausweis von einem stärkeren auf ein schwächeres Fahrzeug
-übertragen, so wird die entsprechende Steuerdifferenz zurückvergütet.
+
 4)
 
 § 3: Siehe Fussnote 2.
-§ 4: Siehe Fussnote 2.
+§ 4: Siehe Fussnote 2. Abs. 2 in der Fassung von Abschn. II. 13. des GRB vom
+10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 6)
 § 5: Siehe Fussnote 2.
 5)
 
 3
-1. 1. 1999 51
+1. 1. 2009 81
 
 650.500
 
 Spezielle Steuern und Abgaben
 
-3
+2
 
+Ferner ist die bereits bezahlte Steuer bei Übertragung eines Fahrzeugausweises von einem Fahrzeug auf ein anderes anzurechnen. Erfolgt die Übertragung von einem schwächeren auf ein stärkeres Fahrzeug, so ist die entsprechende Steuerdifferenz nachzuzahlen. Wird der
+Fahrzeugausweis von einem stärkeren auf ein schwächeres Fahrzeug
+übertragen, so wird die entsprechende Steuerdifferenz zurückvergütet.
+3
 Wenn der Anspruch des Staates vor Ablauf des Steuerjahres durch
 einen der in § 4 dieses Gesetzes vorgesehenen Steuerbefreiungsgründe
 dahinfällt, so ist die Steuer ab diesem Zeitpunkt zurückzubezahlen.
@@ -229,9 +232,8 @@ Standortkanton erhoben wird, zurückzuerstatten.
 § 7. Bei verspäteter Rückgabe der Kontrollschilder sowie bei unberechtigter Inverkehrsetzung eines Fahrzeuges sind die entsprechenden
 Motorfahrzeugsteuern unabhängig von allfälliger Bestrafung nachzuzahlen.
 2
-Überdies ist dem fehlbaren Steuerpflichtigen vom Polizei- und Militärdepartement eine Strafsteuer bis zum fünffachen des umgangenen
-Steuerbetrages aufzuerlegen. Bei geringfügigem Verschulden kann
-von einer Strafsteuer abgesehen werden.
+Überdies ist dem fehlbaren Steuerpflichtigen vom zuständigen Departement eine Strafsteuer bis zum fünffachen des umgangenen Steuerbetrages aufzuerlegen. Bei geringfügigem Verschulden kann von
+einer Strafsteuer abgesehen werden.7)
 3
 Die Steuerschuld verjährt in fünf, festgesetzte Nachzahlungen und
 Strafsteuern verjähren in zehn Jahren.
@@ -241,4 +243,8 @@ Strafsteuern verjähren in zehn Jahren.
 zur Motorfahrzeugsteuer vom 8. April 1948.
 Dieses Gesetz tritt am 1. Januar 1967 in Wirksamkeit; es ist zu publizieren und unterliegt dem Referendum.
 
+7)
+
 4
+
+§ 7 Abs. 2 in der Fassung von Abschn. II. 13. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
