@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/104721/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -317,30 +317,37 @@ Autorité directrice
 11.1 [Abrogé le 4. 7.
 2001]
 
-11.2
-
-* Routes principales, dont Routes cantonales
-Conseil-exécutif pour
+11.2 [Teneur du 29. 10. * Routes principales, dont Routes cantonales
+Direction des travaux
+2008]
 la construction bénéficie
-Etablissement du plan de petites constructions
+Etablissement du plan publics, des transports
 de contributions de la
-de quartier cantonal (loi de routes au sens de
-Confédération (art. 12 de sur la construction des l'article 33, 3e alinéa de
+de route (art. 29 de la loi et de l’énergie
+Confédération (art. 12 de sur les routes, RSB
 la loi concernant
-routes, RSB 732.11 et la loi sur la construction
-l'utilisation du produit des loi sur les constructions, des routes: Direction
+732.11)
+l'utilisation du produit des
 droits d'entrée sur les
-RSB 721.0)
-des travaux publics, des
 carburants, RS 725.116.2)
-transports et de
-l'énergie
-
-11.3
-
-Autres routes à grand
+11.3 [Teneur du 29. 10. Autres routes à grand
+2008]
 débit et autres routes
 principales (RGD et RP)
+
+Routes communales
+Approbation du plan de
+quartier communal (art.
+43 de la loi sur les
+routes, RSB 732.11 et
+art. 88 ss de la loi sur
+les constructions, RSB
+721.0)
+
+Direction de la justice,
+des affaires
+communales et des
+affaires ecclésiastiques
 
 11.4
 
@@ -376,15 +383,6 @@ Energie
 21
 
 Production d'énergie
-
-Routes communales
-Direction de la justice,
-approbation du plan de des affaires
-quartier communal (loi communales et des
-sur la construction des affaires ecclésiastiques
-routes, RSB 732.11 et
-loi sur les constructions,
-RSB 721.0)
 
 Procédure d'octroi du
 Autorité d'octroi du
@@ -801,6 +799,17 @@ d'exploitation supérieure à
 capacité de production
 supérieure à 1000 t par an
 
+70.6
+
+Installations pour la
+transformation des
+produits chimiques, d'une
+surface d'exploitation
+supérieure à 5000 m2 ou
+d'une capacité de
+production supérieure à
+10 000 t par an
+
 Procédure d'octroi du
 Autorité d'octroi du
 permis de construire (loi permis de construire
@@ -817,17 +826,6 @@ d'installations (loi sur le
 travail, les entreprises et
 les installations, RSB
 832.01)
-
-70.6
-
-Installations pour la
-transformation des
-produits chimiques, d'une
-surface d'exploitation
-supérieure à 5000 m2 ou
-d'une capacité de
-production supérieure à
-10 000 t par an
 
 70.7
 
@@ -1137,3 +1135,5 @@ ROB 04–26; en vigueur dès le 1. 7. 2004
 26.10.2005 O
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+29.10.2008 O
+ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
