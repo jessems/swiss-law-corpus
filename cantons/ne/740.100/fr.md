@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.100"
 title: "Arrêté concernant les subventions sur l'énergie"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/59084/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/59085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les subventions sur l'énergie
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
@@ -66,9 +66,13 @@ Les installations et bâtiments de l’Etat et de la Confédération ne sont pas
 subventionnés.
 3
 
+Les subventions sont réservées aux communes, aux personnes physiques, y
+compris les PPE, et aux coopératives d’habitation.
+4
+
 Les communes n’ont droit qu’aux subventions pour les installations de
 chauffage au bois automatique avec réseaux de chaleur à distance.
-4
+5
 
 Les subventions, pour des installations de chauffage automatique au bois,
 sans réseau de chaleur à distance, pour des installations solaires et pour des
@@ -80,9 +84,6 @@ subventionnés
 Art. 35) Peuvent bénéficier de subventions:
 a) les installations de chauffage au bois à alimentation automatique assurant
 la base des besoins en chaleur avec réseau de chaleur à distance;
-b) les installations de chauffage au bois à alimentation automatique assurant
-la base des besoins en chaleur, sans réseau de chaleur à distance, dans
-des bâtiments existants;
 FO 2004 No 68
 1)
 RSN 740.1
@@ -91,21 +92,25 @@ RSN 601.8
 3)
 RSN 601.80
 4)
-Teneur selon A du 28 novembre 2005 (FO 2005 N° 93) et A du 20 décembre 2006 (FO 2006
-N° 98)
+Teneur selon A du 28 novembre 2005 (FO 2005 N° 93), A du 20 décembre 2006 (FO 2006
+N° 98) et A du 15 décembre 2008 (FO 2008 N° 57)
 5)
-Teneur selon A du 28 novembre 2005 (FO 2005 N° 93), A du 16 août 2006 (FO 2006 N° 62)
-et A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 16 août 2006 (FO 2006 N° 62), A du 20 décembre 2006 (FO 2006 N° 98)
+et A du 15 décembre 2008 (FO 2008 N° 57
 
 1
 
 740.100
+b) les installations de chauffage au bois à alimentation automatique assurant
+la base des besoins en chaleur, sans réseau de chaleur à distance, dans
+des bâtiments existants;
 c) les installations solaires thermiques destinées à la production d’eau chaude
 sanitaire et au chauffage de locaux, dans des bâtiments existants;
 d) les bâtiments neufs ou à transformer qui remplissent les critères du
 standard MINERGIE-P;
 e) les bâtiments à transformer qui remplissent les critères du standard
-MINERGIE.
+MINERGIE;
+f) les pompes à chaleur en remplacement de chauffages électriques existants.
 2
 
 Sont considérés comme bâtiments existants, ceux dont le permis de
@@ -190,6 +195,14 @@ Celle-ci peut être assortie de charges ou conditions.
 
 Si un projet ne présente pas des caractéristiques optimales en matière
 d'énergie, le service peut refuser d'accorder la subvention.
+
+6)
+
+2
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+740.100
 4
 
 Si une nouvelle installation de chauffage au bois est prévue dans une zone
@@ -199,14 +212,6 @@ particulières et peut refuser la subvention.
 
 Si une nouvelle installation de chauffage au bois ou de capteurs solaires
 thermiques est prévue dans un bâtiment existant particulièrement mal isolé, le
-
-6)
-
-2
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-
-740.100
 service peut refuser la subvention. L’indice de dépense d’énergie thermique
 mesuré du bâtiment est déterminant.
 Délais
@@ -288,14 +293,14 @@ l'Etat et peuvent être répartis sur plusieurs exercices financiers.
 
 Tant que les autorisations nécessaires n'auront pas été délivrées par les
 autorités compétentes, les versements ne seront pas effectués.
+3
+
+740.100
 Exécution
 
 Art. 11 Le Département de la gestion du territoire est chargé de l'exécution
 du présent arrêté.
 
-3
-
-740.100
 Entrée en vigueur
 et publication
 
@@ -320,140 +325,240 @@ Les demandes de subventions déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
+Disposition transitoire à la modification du 15 décembre 20089)
+Les demandes de subvention déjà enregistrées par le service, avant la date
+d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
+droit.
+
 7)
 8)
+9)
 
 4
 
 FO 2006 N° 98
 FO 2007 N° 91
+FO 2008 N° 57
 
 740.100
 ANNEXE
 PROGRAMME DE PROMOTION DU CANTON DE NEUCHÂTEL DANS LE
-DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 20089)
-SELON MODELE HARMONISE DES CANTONS
-BATIMENTS
+DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 200910)
+(SELON MODELE HARMONISE DES CANTONS)
+Domaine
+
 Critères
 d’accès
 
-Uniquement habitation
-(catégories I et II selon SIA
-380/1)
-
 Exigences
 
-Standard MINERGIE
-pour la catégorie de bâtiments
-correspondante
+Tarifs des subventions aux
+propriétaires
 
-Subventions Constructions neuves
-aux
-MINERGIE-P et bâtiments
-propriétaires existants rénovés
+Bâtiment
+MINERGIE
+
+Bâtiment
+d’habitation
+(catégorie I et II
+selon SIA 380/1)
+
+Construction neuve:
+label MINERGIE-P
 
 –
 
-Villas individuelles:
-7.000 francs (forfait)
+Villa individuelle:
+7000 francs (forfait)
+
+Construction
+existante rénovée:
+label MINERGIE et
+MINERGIE–P
 
 –
 
-Villas jumelées ou en
-chaînettes:
+Villa jumelée ou en chaînette:
 30 francs/m2 SRE
-max. 180 m2 par unité
-d'habitation
+2
+max. 180 m par unité d’habitation
 
 –
 
 Habitat collectif:
+30 francs/m2 SRE
 2
+max. 130 m par logement
+max. 800 m2 par immeuble
 
-30 francs/m SRE
-max. 130 m2 par logement
-max. 800 m2 par
-immeuble
+Les cas des lotissements sont réservés
+Emoluments d’attribution du label:
+à payer par les requérants selon les tarifs
+du règlement MINERGIE
+Après l’attribution d’un label définitif
+MINERGIE-P, l’émolument est remboursé
+Installation
+de capteurs
+solaires
+thermiques
 
-INSTALLATIONS
-Dans des bâtiments
+Sur des
+bâtiments
 existants
 
-Pour des réseaux de chaleur
-à distance
+Essai de
+performance selon
+EN 12975-1/-2
 
-Exigences sur les composants remplies
-(par ex. label de qualité Energie-bois Suisse et SPF,
-garantie de performance SuisseEnergie…)
-Chauffage central automatique au bois
-jusqu’à 70 kW
-– Nouv. inst. <20 kW: 3000 francs (forfait minimum)
-– Nouv. inst. >20 kW 700 francs + 100 francs/kW
-– Remplacement:
-280 francs + 40 francs/kW
+–
+
+Habitat individuel: 1500 francs (forfait)
+
+–
+
+Habitat collectif (le forfait est le
+minimum)
+Capteurs tubulaires: 750 francs + 150
+francs/m2
+Capteurs plats vitrés: 500 francs +
+100 francs/m2
+Capteurs plats non vitrés, sélectifs:
 2
-max. 50 W/m SRE pour bât. postérieur à 1980
-max. 70 W/m2 SRE pour bât. antérieur à 1980
-Chauffage automatique au bois de plus de 70 kW
-– Les 200 premiers MWh/a:
+500 francs + 75 francs/m
+
+Garantie de
+performance
+SuisseEnergie
+
+Max. 7m2 par unité d’habitation
+Dans des
+Installation
+bâtiments
+de
+existants
+chauffage
+central
+automatique
+au bois
+(granulés et
+plaquettes)
+
+Label de qualité
+Energie-bois Suisse
+Garantie de
+performance
+SuisseEnergie
+
+Puissance nominale jusqu’à 70 kW:
+–
+
+Nouvelle installation: 700 francs + 100
+francs/kW, au minimum 3000 francs
+
+–
+
+Remplacement: 280 francs + 40
+francs/kW
+max. 50 W/m2 SRE pour bâtiment
+postérieur à 1980
+max. 70 W/m2 SRE pour bâtiment
+antérieur à 1980
+
+Puissance nominale de plus de 70 kW:
+–
+–
+–
+–
+
+Les 200 premiers MWh/a:
 75 ou 150 francs/MWh*a
-–
+e
+Dès le 201 MWh/a, par MWh/a
+suppl.: 55 ou 70 francs/MWh*a
+Dès le 401e MWh/a, par MWh/a
+suppl.: 45 ou 55 francs/MWh*a
+Dès le 1001e MWh/a, par MWh/a
+suppl.: 5 francs/MWh*a
 
-Dès le 201e MWh/a, par MWh/a suppl.:
-55 ou 70 francs/MWh*a
+En cas de remplacement: 40% des
+valeurs
 
-–
+10)
 
-Dès le 401e MWh/a, par MWh/a suppl.:
-45 ou 55 francs/MWh*a
-
-–
-
-Dès le 1001e MWh/a, par MWh/a suppl.:
-5 francs/MWh*a
-
-En cas de remplacement: 40% des valeurs
-Les valeurs minimales s'appliquent aux installations
-qui ne respectent pas les exigences de l'OPAIR pour
-2012
-
-Les cas des lotissements sont Les valeurs maximales s'appliquent aux installations
-réservés
-qui respectent les exigences de l'OPAIR pour 2012
-Emolument d'attribution du
-label:
-A payer par les requérants
-selon les tarifs du règlement
-MINERGIE
-
-Facteurs
-cantonaux
-
-9)
-
-Réseau de chaleur à distance au bois
-– Nouveaux ou
-extensions:
-30 francs /MWh*a
-Capteurs solaires de 3 à 30 m2 de surface
-d’absorption
-– Habitat individuel: 1500 francs (forfait)
-– Habitat collectif: (le forfait est le minimum)
-Capteurs tubulaires: 750 francs + 150 francs/m2
-2
-Capteurs plats vitrés: 500 francs + 100 francs/m
-Capteurs plats non
-vitrés, sélectifs:
-500 francs + 75 francs/m2
-2
-Max. 7m par unité d'habitation
-
-Dans le cadre du modèle de promotion harmonisé des cantons, le canton de Neuchâtel
-subventionne de 10 à 20% des surcoûts par rapport à des systèmes conventionnels.
-Le 60% constitue une limite maximale ne pouvant en aucun cas être dépassée. Les
-subventions supérieures à 100.000 francs sont examinées indépendamment des tarifs
-ci-dessus.
-
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+Teneur selon A du 15 décembre 2008 (FO 2008 N° 57)
 
 5
+
+740.100
+Domaine
+
+Critères
+d’accès
+
+Exigences
+
+Tarifs des subventions aux
+propriétaires
+Les valeurs minimales s’appliquent aux
+installations qui ne respectent pas les
+exigences de l’OPAIR pour 2012
+Les valeurs maximales s’appliquent aux
+installations mises en service avant le 31
+décembre 2011, qui respectent les
+exigences de l’OPAIR 2012
+
+6
+
+Réseau de
+chaleur à
+distance
+
+Construction,
+extension ou
+densification
+
+Le réseau doit être
+alimenté tout ou
+partie par du bois
+
+Pour les propriétaires de réseaux:
+30 francs/MWh*a
+
+Pompe à
+chaleur
+
+Remplacement
+de chauffages
+électriques dans
+des bâtiments
+existants
+
+Label de qualité
+international pour
+pompes à chaleur
+
+–
+
+Pompe à chaleur air-eau:
+2000 francs (forfait)
+
+–
+
+Pompe à chaleur sol/eau et eau/eau:
+1700 francs + 70 francs/kW,
+au minimum 3000 francs
+max. 50 W/m2 SRE pour bâtiment
+postérieur à 1980
+
+Label de qualité des
+sondes
+géothermiques pour
+les entreprises de
+forage
+
+Pour les propriétaires privés de bâtiments
+existants raccordés:
+déductions fiscales
+
+max. 70 W/m2 SRE pour bâtiment
+antérieur à 1980
