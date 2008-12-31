@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/80979/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/80982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "pdf"
 ---
 
 831.1
 Sozialgesetz (SG)
-KRB Nr. RG 119/2005 vom 31. Januar 2007 (Stand 1. Januar 2008)
+KRB Nr. RG 119/2005 vom 31. Januar 2007 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99,
@@ -725,15 +725,19 @@ Bei den vom Kanton der Ausgleichskasse übertragenen Aufgaben gilt das
 1
 Verantwortlichkeitsgesetz ).
 3. Abschnitt: Familienausgleichskassen
-§ 37. Familienausgleichskassen; Aufgaben
+2
+
+§ 37. Durchführung )
 1
-Die Familienausgleichskassen haben die Kinderzulagen nach kantonalem
-Recht festzusetzen und auszuzahlen sowie die Beiträge der Arbeitgebenden zu erheben.
+Die Familienausgleichskassen haben die Kinderzulagen nach eidgenössischem und kantonalem Recht festzusetzen und auszuzahlen sowie die Beiträge der Arbeitgebenden und nichterwerbstätigen Personen zu erhe3
+ben. )
 2
 Die Familienausgleichskassen
-a) müssen die im Gesetz vorgeschriebenen minimalen Kinderzulagen ausrichten und Gewähr dafür bieten, dass sie ihre Tätigkeit geordnet und
-im Einklang mit diesem Gesetz und mit ihren eigenen Vorschriften
-ausüben;
+a) müssen mindestens die im Bundesgesetz vom 24. März 2006 über die
+Familienzulagen (FamZG) vorgeschriebenen Kinder- und Ausbildungszulagen ausrichten und gewährleisten, dass sie ihre Tätigkeit geordnet
+und im Einklang mit dem Bundesgesetz, diesem Gesetz und mit ihren
+4
+eigenen Vorschriften ausüben; )
 b) können die Auszahlung der Kinderzulagen für Arbeitnehmende den
 Arbeitgebenden übertragen.
 3
@@ -747,35 +751,68 @@ a) beschränkt sich der Tätigkeitsbereich der Familienausgleichskasse auf
 den Kanton Solothurn, so müssen ihr wenigstens 50 Arbeitgebende
 oder wenigstens 500 Arbeitnehmende angehören;
 b) erstreckt sich der Tätigkeitsbereich der Familienausgleichskasse auf
-mehrere Kantone oder auf die ganze Schweiz, so müssen ihr wenigstens 50 Arbeitgebende und 500 Arbeitnehmende oder, ohne Rücksicht
-auf die Zahl der Arbeitgebenden, wenigstens 1000 Arbeitnehmende
-angehören.
+mehrere Kantone oder auf die ganze Schweiz, so müssen ihr in mindestens zwei Kantonen wenigstens 50 Arbeitgebende und 500 Arbeitnehmende oder, ohne Rücksicht auf die Zahl der Arbeitgebenden, we5
+nigstens 1000 Arbeitnehmende angehören. )
 2
-Der Regierungsrat anerkennt selbständige und die von einer Verbandsausgleichskasse der AHV geführten Familienausgleichskassen, wenn diese
-die gesetzlichen Voraussetzungen erfüllen. Er hat die Anerkennung zu
-entziehen, wenn die Familienausgleichskasse die gesetzlichen Voraussetzungen nicht mehr erfüllt und sie trotz Aufforderung den gesetzmässigen
-Zustand nicht innert angemessener Frist wieder herstellt.
-§ 39. Kantonale Familienausgleichskasse
-1
-Der Kanton führt eine kantonale Familienausgleichskasse als selbständige
-öffentlich-rechtliche Anstalt. Er überträgt die Geschäftsführung der Ausgleichskasse des Kantons Solothurn.
-2
-Die kantonale Familienausgleichskasse
-a) kontrolliert die Beitragspflicht der ihr angeschlossenen Arbeitgebenden und Selbstständigerwerbenden;
+Für Familienausgleichskassen, welche von Verbandsausgleichskassen der
+AHV geführt werden, sind die Voraussetzungen gemäss Absatz 1 sowie die
+Absätze 3 und 4 nicht anwendbar. Diese Familienausgleichskassen melden
+6
+sich beim Regierungsrat für die Registrierung. )
+3
+Der Regierungsrat anerkennt selbstständige Familienausgleichskassen,
+7
+wenn diese die gesetzlichen Voraussetzungen erfüllen. )
+4
+Er entzieht die Anerkennung, wenn die Familienausgleichskasse die gesetzlichen Voraussetzungen nicht mehr erfüllt und sie trotz Aufforderung
 ________________
 1
 
 )
+)
+)
+4
+)
+5
+)
+6
+)
+7
+)
+2
+3
 
 14
 
 BGS 124.21.
+§ 37 Sachüberschrift Fassung vom 27. August 2008.
+§ 37 Absatz 1 Fassung vom 27. August 2008.
+§ 37 Absatz 2 Buchstabe a Fassung vom 27. August 2008.
+§ 38 Absatz 1 Buchstabe b Fassung vom 27. August 2008.
+§ 38 Absatz 2 Fassung vom 27. August 2008.
+§ 38 3 angefügt am 27. August 2008.
 
 831.1
+innert angemessener Frist den gesetzmässigen Zustand nicht wieder her1
+stellt. )
+Die Bestimmung der Begriffe Arbeitgebende und Arbeitnehmende richtet sich sinngemäss nach dem Bundesgesetz über die Alters- und Hinterlas2 3
+senenversicherung vom 20. Dezember 1946 (AHVG) ). )
+5
+
+§ 39. Kantonale Familienausgleichskasse
+Der Kanton führt eine kantonale Familienausgleichskasse als selbständige
+öffentlich-rechtliche Anstalt. Er überträgt die Geschäftsführung der Ausgleichskasse des Kantons Solothurn.
+2
+Die kantonale Familienausgleichskasse
+a) kontrolliert die Beitragspflicht der ihr angeschlossenen Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und
+4
+nichterwerbstätigen Personen; )
 b) erhebt die Beiträge für die Kinderzulagen von den beitragspflichtigen
 Unternehmen und Personen;
 c) vergütet der Ausgleichskasse die Verwaltungskosten;
 d) vollzieht das Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG) nach § 77ff.
+1
+
 § 40. Kassenzugehörigkeit
 Arbeitgebende, die Mitglieder eines Berufsverbandes mit eigener privater Familienausgleichskasse sind, haben dieser beizutreten.
 2
@@ -783,7 +820,7 @@ Beitragspflichtige, die sowohl einem Berufsverband als auch einem zwischenberufl
 3
 Der kantonalen Familienausgleichskasse haben all diejenigen beizutreten, die keiner privaten Familienausgleichskasse angehören.
 4
-1
+5
 Die Bestimmungen des AHVG ) über die Kassenzugehörigkeit und den
 Kassenwechsel sind sinngemäss anwendbar.
 1
@@ -799,7 +836,42 @@ Die Bestimmungen des AHVG über die Kassenrevisionen und die Arbeitgeberkontroll
 
 § 42. Berichterstattung und Aufsicht
 1
-Die Familienausgleichskassen haben dem Verwaltungsrat der Ausgleichskasse den Geschäftsbericht einschliesslich des Revisionsberichtes der Kontrollstellen einzureichen.
+Die Familienausgleichskassen haben dem Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (Verwaltungsrat) den Geschäftsbericht ein6
+schliesslich des Revisionsberichtes der Kontrollstelle einzureichen. )
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+§ 38 Absatz 4 angefügt am 27. August 2008.
+SR 831.10.
+§ 38 Absatz 5 angefügt am 27. August 2008.
+§ 39 Absatz 2 Buchstabe a Fassung vom 27. August 2008.
+SR 831.10.
+§ 42 Absatz 1 Fassung vom 27. August 2008.
+
+15
+
+831.1
+1bis
+
+Der Geschäftsbericht oder die zusätzliche besondere Berichterstattung
+müssen insbesondere je getrennt die Höhe der Beitragssätze und die
+Summe der Beiträge, das Total der beitragspflichtigen Lohnsummen der
+diesem Gesetz unterstellten Arbeitgebenden, das Total der Familienzulagen an deren Arbeitnehmende, das Total der Beitragseinnahmen von Seiten der nichterwerbstätigen Person sowie das Total der Familienzulagen
+an nichterwerbstätige Personen enthalten. Der Verwaltungsrat kann die
+1
+Einzelheiten der Berichterstattung näher umschreiben. )
 2
 Der Verwaltungsrat der Ausgleichskasse übt die Aufsicht aus. Er
 a) entscheidet über Streitigkeiten zwischen den Familienausgleichskassen;
@@ -816,20 +888,6 @@ kel 85 AVIG ) an die RAV und das LAM übertragen.
 3
 Für die RAV setzt der Kanton als tripartite Kommission die Kommission
 für kantonale Arbeitsmarktpolitik (KAP) ein.
-________________
-1
-
-)
-)
-
-2
-
-SR 831.10.
-SR 837.0.
-
-15
-
-831.1
 § 44. Aufgaben der Einwohnergemeinden
 1
 Jede Einwohnergemeinde führt auf ihre Kosten ein Gemeindearbeitsamt
@@ -842,9 +900,25 @@ und zum Bezug von Leistungen der Arbeitslosenversicherung zusammenhängen.
 § 45. Finanzierung
 Die Finanzierung der Verwaltungskosten der AVIG-Vollzugsstellen und der
 arbeitsmarktlichen Massnahmen richtet sich nach der Bundesgesetzgebung.
+
+________________
+1
+
+)
+)
+
+2
+
+16
+
+bis
+
+§ 42 Absatz 1 eingefügt am 27. August 2008.
+SR 837.0.
+
+831.1
 5. Abschnitt: Zusammenarbeit
 § 46. Interkantonale Zusammenarbeit und Anerkennung
-1
 Der Regierungsrat kann Verträge mit andern Kantonen abschliessen, um
 soziale Aufgaben gemeinsam zu erbringen und die Kosten gemeinsam zu
 tragen.
@@ -856,6 +930,8 @@ Kanton und Einwohnergemeinden ermöglichen den Besuch oder Aufenthalt in ausserk
 a) kantonal entsprechende Institutionen oder Plätze fehlen;
 b) die Institution besser geeignet oder erreichbar ist;
 c) andere wichtige Gründe vorliegen.
+1
+
 § 47. Innerkantonale Partnerschaft
 1
 Kanton, Einwohnergemeinden, Sozialversicherungsträger und soziale Institutionen arbeiten partnerschaftlich zusammen.
@@ -869,22 +945,21 @@ Kanton, Einwohnergemeinden und Sozialversicherungsträgerinnen errichten gemeins
 2
 Sie können dafür mit Dritten Leistungsvereinbarungen abschliessen oder
 die Aufgaben den Sozialregionen übertragen.
-
-16
-
-831.1
 § 49. Freiwilligenarbeit
 Kanton und Einwohnergemeinden können die Freiwilligenarbeit unterstützen und die Zusammenarbeit mit Freiwilligen sowie die Familien- und
 Nachbarschaftshilfe fördern.
 § 50. Fachkommissionen
+1
 Der Regierungsrat kann in einzelnen sozialen Leistungsfeldern Fachkommissionen einsetzen.
 2
 Für die interinstitutionelle Zusammenarbeit ernennt der Regierungsrat
 ein Leitungsorgan aus Vertretungen der Arbeitslosenversicherung, der
 Ausgleichskasse, der Invalidenversicherungs-Stelle und des Verbandes solothurnischer Einwohnergemeinden, das für Intake und Case-Management
 die strategischen Ziele festlegt und bei Bedarf steuernd eingreift.
-1
 
+17
+
+831.1
 4. Kapitel:
 Finanzierung durch Kanton und Einwohnergemeinden
 § 51. Leistungsvergütung durch Taxen
@@ -919,9 +994,6 @@ Schuldner oder Schuldnerin der Taxen sind grundsätzlich diejenigen Personen, we
 2
 Das Gemeinwesen oder die Sozialversicherung vergütet den anspruchsberechtigten Personen die Taxen ganz oder teilweise durch individuelle Sozialleistungen nach diesem Gesetz. Werden die Taxen durch die Sozialleistungen nicht vollständig gedeckt, muss die Differenz durch den Bezüger
 oder die Bezügerin der Leistung getragen werden.
-17
-
-831.1
 § 54. Kostentragung durch Kanton und Einwohnergemeinden
 1
 Kanton und Einwohnergemeinden kommen unter Vorbehalt von Absatz 3 in den ihnen zugeordneten Leistungsfeldern für die finanziellen
@@ -934,6 +1006,9 @@ werden als Verbundaufgabe vom Kanton und von der Gesamtheit der
 Einwohnergemeinden getragen. Der Verteilschlüssel wird vom Regierungsrat nach § 172 auf den Zeitpunkt des Inkrafttretens dieses Gesetzes erstmals festgelegt.
 4
 Der Regierungsrat überprüft alle vier Jahre die Auswirkungen der Aufteilung der Kosten zwischen Kanton und Einwohnergemeinden. Haben
+18
+
+831.1
 sich die Anteile an den Gesamtkosten zwischen Kanton und Einwohnergemeinden erheblich verändert, beantragt er dem Kantonsrat eine Änderung des Verteilschlüssels. Der Verteilschlüssel ist ebenfalls zu überprüfen,
 wenn durch Änderungen des Bundesrechts oder dieses Gesetzes die finanzielle Belastung des Kantons oder der Einwohnergemeinden wesentlich
 erhöht oder vermindert wird.
@@ -966,12 +1041,7 @@ beziehungsweise nicht eingebrachten Forderungen, einschliesslich der mit
 dem Inkasso verbundenen Betreibungs- und Prozesskosten.
 3
 Die Kosten des Sozialdienstes und der Sozialadministration trägt die jeweilige Einwohnergemeinde unter Vorbehalt von Absatz 4 selber.
-
-18
-
-831.1
 4
-
 Die Verwaltungskosten der Sozialregionen fallen in den Lastenausgleich
 unter den Einwohnergemeinden, wenn
 1. die Sozialregion die gesetzlichen Vorgaben erfüllt und die vom
@@ -987,7 +1057,10 @@ Die in den Lastenausgleich fallenden Geldleistungen und Verwaltungskosten werden
 verteilt.
 7
 Der Regierungsrat kann den Verteilschlüssel nach Absatz 6 ergänzen, um
-für die Einwohnergemeinden und die Sozialregionen Anreize für eine effizientere Organisation der dem Lastenausgleich unterliegenden Aufgaben
+für die Einwohnergemeinden und die Sozialregionen Anreize für eine effi19
+
+831.1
+zientere Organisation der dem Lastenausgleich unterliegenden Aufgaben
 zu schaffen.
 § 56. Ausgabenbewilligungen
 1
@@ -1023,10 +1096,10 @@ ________________
 
 )
 
+20
+
 § 56 Absatz 1 Buchstabe c Fassung vom 27. Juni 2007 (Gegenvorschlag des Kantonsrates zur Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien).
 BGS 615.11.
-
-19
 
 831.1
 2. Titel: Prävention
@@ -1049,7 +1122,7 @@ einer sozialen Notlage zu befreien.
 Der Regierungsrat verwendet den Alkoholzehntel im Rahmen der Zweckbestimmung des Bundes zur Bekämpfung des Suchtverhaltens sowie zur
 Finanzierung von Projekten der Prävention im Sozial- und im Gesundheitsbereich.
 
-20
+21
 
 831.1
 3. Titel:
@@ -1101,203 +1174,203 @@ ________________
 2
 3
 
+22
+
 SR 830.1.
 SR 831.40.
 SR 832.10.
 BGS 817.11.
 
-21
-
 831.1
 c) können von jeder Person in der Einwohnergemeinde einen Versicherungsnachweis verlangen; neu zuziehende Personen haben den Nachweis innert 14 Tagen nach der Anmeldung bei der Einwohnerkontrolle
 zu erbringen;
 d) weisen versicherungspflichtige Personen ohne nachgewiesenen Versicherungsschutz direkt einem Versicherer der sozialen Krankenversicherung zu.
+1
 
-2. Kapitel: Kinderzulagen nach kantonalem Recht
+2. Kapitel: Familienzulagen )
 1. Abschnitt: Grundsatz
-§ 66. Ziel und Zweck
-Die Kinderzulagen bezwecken, Familien mit einem unselbständig erwerbstätigen Elternteil sowie hauptberufliche Landwirte und Landwirtinnen mit
-Wohn- oder Geschäftssitz im Kanton Solothurn mit anspruchsberechtigten
-Kindern finanziell zu unterstützen und zu fördern.
-2. Abschnitt: Kinderzulagen unter Ausschluss der Landwirtschaft
-§ 67. Anspruch auf Kinderzulagen
-1
-Die Kinderzulagen werden Familien mit mindestens einem unselbständig
-erwerbstätigen Elternteil ausgerichtet.
 2
-1
-Der Anspruch besteht für alle Kinder, die eine Rente nach dem AHVG )
-auslösen können.
+
+§ 66. ) Ziel und Zweck
+Die Familienzulagen bezwecken, anspruchsberechtigte Familien zu unterstützen und zu fördern.
 3
-Der Anspruch von Arbeitnehmenden ist gegenüber den dem Gesetz unterstellten Arbeitgebenden geltend zu machen.
-§ 68. Voraussetzungen des Anspruchs
-1
-Der Anspruch auf Kinderzulagen entsteht und erlischt mit dem Lohnanspruch des oder der Arbeitnehmenden.
-2
-Bei unverschuldetem Arbeitsunterbruch, Arbeitslosigkeit, Krankheit, Unfall, Militärdienst, Straf- oder Massnahmenvollzug und für bezugsberechtigte Wöchnerinnen sind die Kinderzulagen noch während drei Monaten
-weiter auszurichten.
-3
-Die Kinderzulagen nach Absatz 2 werden nur ausgerichtet, sofern kein
-Anspruch auf eine besondere Versicherungsleistung besteht.
+
+2. Abschnitt: Verfahren )
 4
-Wird die Lohnzahlungspflicht bei Krankheit, Unfall oder Schwangerschaft
-von dem oder der Arbeitgebenden mit einer Taggeldversicherung abgegolten, so ist der Kinderzulagenanspruch mitzuversichern oder vom Arbeitgebenden selber zu tragen.
+
+§§ 67. - 70. ... )
+5
+
+§ 71. ) Unterstellung und Beitragspflicht nichterwerbstätiger Personen
+Nichterwerbstätige Personen gehören der Familienausgleichskasse derjenigen AHV-Ausgleichskasse an, der sie die AHV-Beiträge entrichten. Wenn
+diese in ihrem Wohnsitzkanton keine Familienausgleichskasse führt, ist die
+kantonale Familienausgleichskasse zuständig.
+6
+
+§ 72. ) Finanzierung der Familienausgleichskassen
+Die Beiträge an die Familienausgleichskassen werden in Prozenten der
+AHV-pflichtigen Lohnsumme erhoben.
+2
+Von nichterwerbstätigen Personen, deren AHV-Beitrag den Mindestbeitrag nach Artikel 10 AHVG übersteigt, werden Beiträge in Prozenten des
+AHV-Beitrags erhoben. Der Regierungsrat setzt den Prozentsatz einheitlich
+für alle Familienausgleichskassen, die das vorliegende Gesetz vollziehen,
+fest.
+3
+Die Beiträge an die kantonale Familienausgleichskasse werden vom Verwaltungsrat festgesetzt und sind für die ihr angeschlossenen Beitragspflichtigen der Gruppen Arbeitgebende und Arbeitnehmende nicht beitragspflichtiger Arbeitgebender gleich hoch.
+4
+Die Beiträge dienen dazu, die Kinderzulagen zu finanzieren, die Verwaltungskosten der Familienausgleichskassen abzugelten, eine angemessene
+1
 
 ________________
 1
 
 )
-
-22
-
-SR 831.1.
-
-831.1
-§ 69. Anspruchskonkurrenz und Drittauszahlung
-Erfüllen beide Elternteile die Voraussetzungen für den Bezug der Kinderzulagen, werden diese nur einem Elternteil gewährt. Der Anspruch steht
-zu:
-a) in der Ehe dem von der ehelichen Gemeinschaft bezeichneten Elternteil;
-b) ausserhalb der Ehe jenem Elternteil, dem die Obhut des Kindes anvertraut ist.
-2
-Ist die Obhut keinem Elternteil anvertraut, so hat jene Person Anspruch,
-die überwiegend für den Unterhalt des Kindes aufkommt.
-3
-Bietet die bezugsberechtigte Person keine Gewähr dafür, dass die Kinderzulagen zweckmässig verwendet werden, sind diese auf begründetes
-Gesuch hin dem Elternteil oder jener Person oder Stelle auszuzahlen, der
-die Obhut des Kindes anvertraut ist.
-1
-
-§ 70. Höhe der Kinderzulagen
-Die Kinderzulage beträgt 200 Franken pro Monat.
-2
-Der Regierungsrat kann die Kinderzulage entsprechend der Teuerung
-anpassen.
-3
-Die volle Kinderzulage wird ausgerichtet:
-a) bei einer Erwerbsarbeit von mindestens 60 Stunden monatlich;
-1
-b) bei Kurzarbeit im Sinne des AVIG ).
-4
-Beträgt die monatliche Arbeitszeit weniger als 60 Stunden, erfolgt eine
-entsprechende Reduktion im Verhältnis zur ganzen Kinderzulage. Der Regierungsrat kann für alleinerziehende Arbeitnehmende und für mitarbeitende Ehegatten von Arbeitgebenden im gleichen Betrieb Ausnahmen
-vorsehen.
-1
-
-§ 71. Dauer des Anspruchs
-1
-Der Anspruch auf Kinderzulage entsteht am ersten Tag des Monats, in
-welchem das Kind geboren wird.
-2
-Er erlischt am Ende des Monats,
-a) mit dem vollendeten 18. Altersjahr des Kindes;
-b) mit dem vollendeten 25. Altersjahr, falls das Kind in Ausbildung steht.
-§ 72. Anspruch bei Wohnsitz im Ausland
-1
-Für Kinder, die im Ausland wohnen
-a) besteht ein Anspruch auf Kinderzulagen bis zum vollendeten 18. Lebensjahr;
-b) passt der Regierungsrat die Kinderzulage der Kaufkraft des jeweiligen
-Aufenthaltsstaates an.
-2
-Vorbehalten bleiben besondere Staatsabkommen.
-§ 73. Unterstellung und Beitragspflicht
-Arbeitgebende mit Wohn- oder Geschäftssitz, mit Betrieben, Zweigniederlassungen oder Betriebsstätten im Kanton Solothurn sind den Bestimmungen über die Kinderzulagen in diesem Gesetz unterstellt und haben
-________________
-1
-
 )
+)
+4
+)
+5
+)
+6
+)
+2
+3
 
-SR 837.0.
+Titel 2. Kapitel Fassung vom 27. August 2008.
+§ 66 Fassung vom 27. August 2008.
+Titel 2 Abschniss Fassung vom 27. August 2008.
+§§ 67-70 aufgehoben am 27. August 2008.
+§ 71 Fassung vom 27. August 2008.
+§ 72 Fassung vom 27. August 2008.
 
 23
 
 831.1
-für die von ihnen im Kanton beschäftigten Arbeitnehmenden Beiträge an
-ihre Familienausgleichskasse zu entrichten.
-§ 74. Befreiung von der Unterstellung und Beitragspflicht
+Schwankungsreserve zu bilden und allfällige Zahlungen an die Lastenausgleiche zu finanzieren.
 1
-Von der Unterstellung unter die Bestimmungen dieses Gesetzes über die
-Kinderzulagen sind die eidgenössischen Verwaltungen und Betriebe befreit.
-2
-Der Regierungsrat kann Arbeitgebende von der Unterstellung befreien,
-wenn sie mehr als 500 Arbeitnehmende beschäftigen und ihnen auf Grund
-von Gesamtarbeitsverträgen mindestens gleichartige und den gesetzlichen
-in der Gesamtleistung gleichwertige Kinderzulagen ausrichten. Wenn
-wichtige Gründe vorliegen, ist die Befreiung zu widerrufen.
-3
-Unter gleichen Bedingungen sind Arbeitgebende ohne Geschäftssitz im
-Kanton Solothurn, die aber im Kantonsgebiet eine Zweigniederlassung
-oder Betriebsstätte führen und darin Arbeitnehmende beschäftigen, vom
-Anschluss an eine Familienausgleichskasse befreit, wenn der Hauptbetrieb
-vom entsprechenden Kanton befreit worden ist. Die Befreiung ist in diesem Falle auch gegeben, wenn der Arbeitgebende weniger als 500 Arbeitnehmende beschäftigt.
-§ 75. Höhe und Verwendung der Beiträge
+
+§ 73. ) Lastenausgleich betreffend Familienzulagen an Arbeitnehmende
+1. Durchführung
 1
-Die Beiträge an die Familienausgleichskassen werden in Prozenten der
-AHV-pflichtigen Lohnsumme erhoben.
+Unter den zugelassenen Familienausgleichskassen wird für jedes Kalenderjahr ein Lastenausgleich durchgeführt.
 2
-Die Beiträge an die kantonale Familienausgleichskasse werden vom Verwaltungsrat festgesetzt und sind für alle ihr angeschlossenen Beitragspflichtigen gleich hoch.
+Die kantonale Familienausgleichskasse führt das Lastenausgleichsverfahren durch. Die daraus entstehenden Kosten werden ihr vergütet und durch
+einen Zuschlag auf den Beitragszahlungen in den Lastenausgleich finanziert.
 3
-Die Beiträge dürfen den Arbeitnehmenden nicht überwälzt werden.
+Die Revisionsstelle der kantonalen Familienausgleichskasse erstellt zu
+Handen des Verwaltungsrats einen Bericht über die gesetzeskonforme
+Durchführung des Ausgleichsverfahrens.
+2
+
+§ 74. ) 2. Ermittlung des Lastenausgleichs- und Risikosatzes
+1
+Der Lastenausgleich basiert auf einem Lastenausgleichssatz und einem Risikosatz.
+2
+Der in Prozenten ausgedrückte Lastenausgleichssatz ergibt sich aus dem
+Verhältnis zwischen den von allen Familienaugleichskassen im gesetzlichen
+Umfang ausgerichteten Familienzulagen und der AHV-pflichtigen Lohnsumme aller Familienausgleichskassen. Die Familienzulagen nichterwerbstätiger Personen werden dabei nicht berücksichtigt. Der Risikosatz in Prozenten berechnet sich auf die gleiche Weise wie der Lastenausgleichssatz,
+bezieht sich aber auf das Verhältnis der geleisteten Familienzulagen zur
+beitragspflichtigen Lohnsumme der einzelnen Familienausgleichskasse.
+3
+Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aufgrund
+der gleichen Berechnung bezogen auf die betreffende Familienausgleichskasse.
+3
+
+§ 75. ) 3. Ausgleichsverfahren
+1
+Familienausgleichskassen, deren eigener Risikosatz unter dem Lastenausgleichssatz liegt, zahlen den entsprechenden Differenzbetrag in den Lastenausgleich ein.
+2
+Familienausgleichskassen, deren eigener Risikosatz über dem Lastenausgleichssatz liegt, erhalten einen entsprechenden Differenzbetrag aus dem
+Lastenausgleich ausbezahlt.
 4
-Die Beiträge dienen dazu, die Kinderzulagen zu finanzieren, die Verwaltungskosten der Familienausgleichskasse abzugelten und eine angemessene Schwankungsreserve zu bilden.
-5
-Die Arbeitgebenden rechnen die AHV-pflichtigen Löhne und die ausbezahlten Kinderzulagen periodisch mit der Familienausgleichskasse ab.
-§ 76. Anwendbarkeit des AHVG
-Für die Haftung der Arbeitgebenden, die Verrechnung von Zulagenansprüchen sowie für die Vergütungs- und Verzugszinsen gelten die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversiche1
-rung (AHVG) ) sinngemäss.
-3. Abschnitt: Familien- und Kinderzulagen in der Landwirtschaft
-§ 77. Landwirtschaftliche Arbeitnehmende
+
+§ 76. ) Lastenausgleich betreffend Finanzierung der Familienzulagen an
+nichterwerbstätige Personen
 1
-Landwirtschaftliche Arbeitnehmende mit anspruchsberechtigten Kindern
-haben Anspruch auf Familienzulagen nach dem Bundesgesetz über die
+Unter den Familienausgleichskassen nach den §§ 38 und 39 wird für jedes
+Kalenderjahr ein besonderer Lastenausgleich betreffend Finanzierung der
+Familienzulagen an nichterwerbstätige Personen durchgeführt.
 2
+Die kantonale Familienausgleichskasse führt das Lastenausgleichsverfahren durch. Die daraus entstehenden Kosten werden ihr aus den Lastenaus________________
+1
+
+)
+)
+)
+4
+)
 2
-Familienzulagen in der Landwirtschaft (FLG) ). Sie können keinen Anspruch auf Kinderzulagen nach diesem Gesetz erheben.
+3
+
+24
+
+§ 73 Fassung vom 27. August 2008.
+§ 74 Fassung vom 27. August 2008.
+§ 75 Fassung vom 27. August 2008.
+§ 76 Fassung vom 27. August 2008.
+
+831.1
+gleichszahlungen vergütet. Der Kanton übernimmt einen allfälligen Fehlbetrag der Durchführungskosten.
+Familienausgleichskassen, deren Beitragseinnahmen von nichterwerbstätigen Personen höher sind als die an nichterwerbstätige Personen ausgerichteten gesetzlichen Familienzulagen einschliesslich der Verwaltungskosten, zahlen den Überschuss in diesen Lastenausgleich. Familienausgleichskassen, deren Beitragseinnahmen von nichterwerbstätigen Personen tiefer
+sind als die an nichterwerbstätige Personen ausgerichteten gesetzlichen
+Familienzulagen einschliesslich der Verwaltungskosten, erhalten den Fehlbetrag aus dem Lastenausgleich.
+4
+Reichen die Überschusszahlungen in den besonderen Lastenausgleich
+nicht aus, um die Fehlbeträge zu decken, trägt der Kanton die Differenz.
+Resultiert nach den Ausgleichszahlungen ein Überschuss im besonderen
+Lastenausgleich, wird er zur Finanzierung der Ausgleichszahlungen in Folgejahren verwendet.
+3
+
+bis 1
+
+§ 76 . ) Ergänzendes Recht
+1
+Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des
+2
+Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) ) und des AHVG
+finden Anwendung, soweit das FamZG, die Verordnung über die Familien3
+zulagen (FamZV) ) das Sozialgesetz und die kantonalen Vollzugsvorschriften keine Regelung enthalten.
+2
+Insbesondere sind die Bestimmungen des AHVG und die entsprechenden
+Ausführungsbestimmungen anwendbar auf
+a) die Kassenrevision und die Kontrolle der Arbeitgebenden;
+b) die Festsetzung und den Bezug der Beiträge samt Verzugszinsen. Dies
+gilt ebenfalls für die Beiträge an die Lastenausgleiche nach den §§ 73
+bis 76.
+ter 4
+
+§ 76 . ) Verwendung der AHV-Versichertennummer
+Alle nach Sozialgesetz anerkannten Familienausgleichskassen sind berechtigt, die AHV-Versichertennummer systematisch zu verwenden, um die
+Familienzulagenregelung durchzuführen.
+3. Abschnitt
+5
+§ 77. - 80. ... )
+
 ________________
 1
 
 )
 )
-
+3
+)
+4
+)
+5
+)
 2
 
-24
+bis
 
-SR 831.10.
-SR 836.10.
+§ 76 eingefügt am 27. August 2008.
+SR 830.1.
+SR 836.21.
+ter
+§ 76 eingefügt am 27. August 2008.
+3 Abschnitt mit §§ 77-80 aufgehoben am 27. August 2008.
+
+25
 
 831.1
-§ 78. Hauptberufliche Landwirte und Landwirtinnen
-Hauptberufliche Landwirte und Landwirtinnen, welche abgestufte Kin1
-derzulagen nach FLG ) beziehen, haben Anspruch auf kantonale Ergänzungskinderzulagen bis zur Höhe der ganzen Kinderzulage nach dem
-2
-FLG ).
-2
-Hauptberufliche Landwirte und Landwirtinnen, die keinen Anspruch auf
-3
-Kinderzulagen nach FLG ) geltend machen können, haben Anspruch auf
-kantonale Kinderzulagen bis zur Höhe der ganzen Kinderzulage nach dem
-4
-FLG ).
-3
-Der Anspruch beginnt mit der Aufnahme und erlischt mit der Aufgabe
-einer hauptberuflichen landwirtschaftlichen Erwerbstätigkeit.
-1
-
-§ 79. Beitragspflicht, Beitritt
-1
-Hauptberufliche Landwirte und Landwirtinnen, die weder ganze noch
-5
-abgestufte Kinderzulagen nach FLG ) beziehen, haben Beiträge an die
-kantonale Familienausgleichskasse zu entrichten.
-2
-6
-Wenn sie eine ganze oder gekürzte abgestufte Kinderzulage nach FLG )
-beziehen, sind sie nicht beitragspflichtig.
-§ 80. Kontrolle der Unterstellung
-Die kantonale Familienausgleichskasse kontrolliert die Unterstellung der
-Landwirte und Landwirtinnen unter die Bestimmungen dieses Gesetzes
-über die Kinderzulagen.
-
 3. Kapitel: Ergänzungsleistungen
 § 81. Ziel und Zweck
 Personen mit zivilrechtlichem Wohnsitz oder gewöhnlichem Aufenthalt im
@@ -1306,41 +1379,10 @@ Ergänzungsleistungen.
 § 82. Bundesvorgaben und kantonale Bemessungsgrundlagen
 1
 Die Leistungen richten sich grundsätzlich nach den Vorgaben des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-7
+1
 Invalidenversicherung (ELG) ).
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
 2
-3
-
-SR 836.10.
-SR 836.10.
-SR 836.10.
-SR 836.10.
-SR 836.10.
-SR 836.10.
-SR 831.30.
-
-25
-
-831.1
 2
-
-1
-
 Soweit die Kantone nach ELG ) dazu ermächtigt sind, bestimmt der Regierungsrat insbesondere:
 a) die persönlichen Auslagen der Heimbewohner und Heimbewohnerinnen;
 b) die Begrenzung der Kosten, die wegen eines Aufenthalts in einem
@@ -1355,7 +1397,7 @@ werden zum Verkehrswert in die Berechnung eingesetzt.
 Anmeldungen zum Bezug einer Ergänzungsleistung sind der AHV-Zweigstelle einzureichen.
 § 84. Durchführung
 1
-Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Ab2
+Die Ausgleichskasse entscheidet über das Begehren nach Artikel 49 Ab3
 satz 1 ATSG ) in der Regel mit einer Verfügung und zahlt die Ergänzungsleistungen in der Regel monatlich aus.
 2
 Die Ausgleichskasse führt über die Aufwendungen für Ergänzungsleistungen und die ihr erwachsenen Verwaltungskosten je eine besondere
@@ -1363,24 +1405,28 @@ Rechnung, macht über das Departement die Bundes-, Kantons- und Gemeindebeiträg
 ab.
 3
 Die Bestimmungen zum Vollzug der AHV und IV (Organisation, Geschäftsführung, Aufsicht, Verantwortlichkeit sowie Revision) sind sinngemäss anzuwenden.
-§ 85. Verwaltungskosten
-Kanton und Einwohnergemeinden vergüten der Ausgleichskasse die Kosten, die ihr durch die übertragene Aufgabe erwachsen entsprechend dem
-Verteilschlüssel der Ergänzungsleistungen.
 
 ________________
 1
 
 )
 )
+)
 
 2
+3
 
 26
 
 SR 831.30.
+SR 831.30.
 SR 830.1.
 
 831.1
+§ 85. Verwaltungskosten
+Kanton und Einwohnergemeinden vergüten der Ausgleichskasse die Kosten, die ihr durch die übertragene Aufgabe erwachsen entsprechend dem
+Verteilschlüssel der Ergänzungsleistungen.
+
 4. Kapitel:
 Prämienverbilligung in der Krankenversicherung
 1. Abschnitt: Prämienverbilligung
@@ -1415,10 +1461,6 @@ Anteil des satzbestimmenden Vermögens.
 Der Regierungsrat
 a) legt die Parameter, den Anteil des steuerbaren Vermögens und den
 Prozentsatz des massgebenden Einkommens fest;
-b) kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen
-ausschliessen.
-3
-Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 
 ________________
 1
@@ -1434,6 +1476,10 @@ BGS 614.11.
 27
 
 831.1
+b) kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen
+ausschliessen.
+3
+Personen, die keine Steuererklärung einreichen, obwohl sie dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
 § 90. Sonderfälle
 1
 Der Anspruch auf Prämienverbilligung in Sonderfällen, insbesondere für
@@ -1463,10 +1509,13 @@ b) Versicherer, bei denen fällige Prämien für die obligatorische Krankenpfleg
 2
 Die Auszahlung kann nur so weit erfolgen, als Zahlungen, Vorschüsse
 oder ausstehende Prämien nachgewiesen werden.
+
+28
+
+831.1
 2. Abschnitt: Finanzierung
 93.
 Bundes- und Kantonsbeiträge
-1
 Die Prämienverbilligung wird finanziert mit:
 a) Beiträgen des Bundes;
 b) Beiträgen des Kantons.
@@ -1476,23 +1525,8 @@ Der Kantonsbeitrag entspricht 80% des Bundesbeitrags. )
 3
 Den Kantonsbeitrag legt der Kantonsrat endgültig fest. Er kann den Kan2
 tonsbeitrag um höchstens 30 Millionen Franken erhöhen. )
-________________
 1
 
-)
-
-2
-
-)
-
-28
-
-§ 93 Absatz 2 Fassung vom 27. Juni 2007 (Gegenvorschlag des Kantonsrates zur
-Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien).
-§ 93 Absatz 3 angefügt am 27. Juni 2007 (Gegenvorschlag des Kantonsrates zur
-Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien).
-
-831.1
 5. Kapitel: Alimentenbevorschussung und Inkassohilfe
 1. Abschnitt: Alimentenbevorschussung
 § 94. Ziel und Zweck
@@ -1519,6 +1553,24 @@ seit mehr als drei Monaten verfallen sind;
 b) Laufende Unterhaltsbeiträge.
 6
 Keine Vorschüsse werden gewährt, wenn sich der gewöhnliche Aufenthalt des Kindes im Ausland befindet.
+
+________________
+1
+
+)
+
+2
+
+)
+
+§ 93 Absatz 2 Fassung vom 27. Juni 2007 (Gegenvorschlag des Kantonsrates zur
+Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien).
+§ 93 Absatz 3 angefügt am 27. Juni 2007 (Gegenvorschlag des Kantonsrates zur
+Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien).
+
+29
+
+831.1
 § 96. Anspruchsgrenze
 1
 Vorschüsse werden nur geleistet, wenn das jährliche, steuerbare Einkommen
@@ -1536,18 +1588,7 @@ nach oben oder unten anpassen.
 3
 Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit der Gesuchstellerin oder des Gesuchstellers, ist auf diese
 abzustellen.
-________________
-1
-
-)
-
-BGS 614.11.
-
-29
-
-831.1
 4
-
 Keine Vorschüsse werden gewährt, wenn das Kind, der Elternteil oder die
 Familie bei der das Kind lebt, steuerbares Vermögen ausweist.
 § 97. Umfang des Vorschusses
@@ -1555,7 +1596,7 @@ Familie bei der das Kind lebt, steuerbares Vermögen ausweist.
 Der Vorschuss entspricht maximal dem gerichtlich, behördlich oder vertraglich festgelegten individuellen Unterhaltsbeitrag, höchstens aber dem
 Durchschnitt der minimalen und maximalen einfachen Waisenrente nach
 dem Bundesgesetz über die Alters- und Hinterlassenenversicherung
-1
+2
 (AHVG) ).
 2
 Regelmässige Teilzahlungen der unterhaltspflichtigen Person werden an
@@ -1574,15 +1615,31 @@ Voraussetzungen zur Ausrichtung von Vorschüssen nicht mehr erfüllt sind.
 1
 Die Bevorschussungs- und Inkassostelle treibt die bevorschussten Unterhaltsbeiträge beim Unterhaltsschuldner oder der Unterhaltsschuldnerin
 ein.
+
+________________
+1
+
+)
+)
+
 2
+
+30
+
+BGS 614.11.
+SR 831.10.
+
+831.1
+2
+
 Die Bevorschussungs- und Inkassostelle schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:
 a) Rechtshandlungen nach dem Bundesgesetz über die Schuldbetreibung
-2
+1
 und den Konkurs ) vornimmt;
 b) Lohnzessionen und Direktzahlungen geltend macht;
 c) Kinderrenten der Sozialversicherungen direkt zusprechen oder überweisen lässt;
 d) Arrestforderungen von Vorsorgeguthaben nach dem Bundesgesetz
-3
+2
 über die berufliche Vorsorge ) stellt;
 e) Sicherheitsleistungen beantragt;
 f) Strafanträge wegen Vernachlässigung der Unterstützungspflichten
@@ -1590,35 +1647,16 @@ stellt.
 3
 Nicht einbringbare Forderungen sind von den Einwohnergemeinden zu
 tragen.
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-30
-
-SR 831.10.
-SR 281.1.
-SR 831.40.
-
-831.1
 2. Abschnitt: Inkassohilfe
 § 100. Ziel und Zweck
 Die Inkassohilfe bezweckt, den Unterhaltsanspruch des Kindes und den
 Unterhaltsanspruch geschiedener Ehegatten zu vollstrecken.
 § 101. Inkassoaufträge
+1
 Auf Gesuch hin führt die Bevorschussungs- und Inkassostelle in geeigneter Weise auch das Inkasso nicht bevorschusster Kinderalimente und anderer nicht einbringbarer Unterhaltsbeiträge in der Schweiz, die einer unterhaltsberechtigten Person persönlich zustehen.
 2
 Die Bevorschussungs- und Inkassostelle bearbeitet auch Gesuche vom und
 ins Ausland. Der Regierungsrat bestimmt die kantonale Verbindungsstelle.
-1
-
 § 102. Kostentragung
 1
 Die mit dem Inkassoauftrag zusammenhängenden Vollstreckungs- und
@@ -1629,6 +1667,21 @@ eine Gebühr von 4% des Inkassoerfolges erhoben. In Härtefällen und aus
 Billigkeitsgründen kann die Gebühr erlassen werden.
 3
 Die Inkassohilfe für Kinderunterhaltsbeiträge erfolgt unentgeltlich.
+
+________________
+1
+
+)
+)
+
+2
+
+SR 281.1.
+SR 831.40.
+
+31
+
+831.1
 § 103. Einstellung des Inkassoauftrages
 1
 Der Inkassoauftrag wird eingestellt bei Rückzug des Inkassoauftrags und
@@ -1642,7 +1695,7 @@ Der Kanton gewährt im Namen der Einwohnergemeinden die Hilfeleistung.
 2
 Die mit der Hilfeleistung beauftragte kantonale Stelle hört die kommunalen oder regionalen Sozialorgane an.
 
-31
+32
 
 831.1
 4. Titel: Unterstützung und Hilfe in Lebens- und
@@ -1682,17 +1735,16 @@ Die Einwohnergemeinden können ein ausreichendes Angebot von zusätzlichen Massn
 
 )
 
-32
-
 SR 210.
+
+33
 
 831.1
 zialisierte Beratungsstellen organisieren. Der Kanton sorgt für die Koordination der Angebote.
+3
 Aufgaben und Verantwortung von Kanton und Einwohnergemeinden im
 Bereich des öffentlich-rechtlichen Kindesschutzes richten sich nach der
 Spezialgesetzgebung.
-3
-
 § 110. Pflegekinder
 1
 Der Kanton bewilligt und beaufsichtigt die Aufnahme von unmündigen
@@ -1736,9 +1788,9 @@ ________________
 
 )
 
-SR 211.222.238.
+34
 
-33
+SR 211.222.238.
 
 831.1
 b) Institutionen und Aktivitäten von Kindern und Jugendlichen zu unterstützen;
@@ -1746,7 +1798,6 @@ c) Projekte der Jugendarbeit fachlich zu begleiten;
 d) Projekte der Jugendkultur zu unterstützen;
 e) die Partizipation von Kindern und Jugendlichen zu fördern.
 § 115. Finanzierung
-1
 Die Einwohnergemeinden legen fest, in welchem Umfang Beiträge ausgerichtet und Raum und Infrastrukturen zur Verfügung gestellt werden.
 2
 Kantonale Beiträge sind subsidiär. Sofern die Voraussetzungen gegeben
@@ -1754,6 +1805,8 @@ sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
 3
 Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
 mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
+1
+
 3. Abschnitt: Alter
 § 116. Ziel und Zweck
 Kanton und Einwohnergemeinden unterstützen die spezifischen Anliegen
@@ -1784,7 +1837,7 @@ sind, richtet der Kanton aus den Erträgen staatlicher Fonds Beiträge aus.
 Die Beiträge können einseitig oder vertraglich an Bedingungen geknüpft,
 mit Auflagen oder mit einer Leistungsvereinbarung verbunden werden.
 
-34
+35
 
 831.1
 2. Kapitel:
@@ -1828,17 +1881,18 @@ d) Institutionen und Aktivitäten von und für ausländische Staatsangehörige z
 e) jegliche Formen von Diskriminierung und Fremdenfeindlichkeit zu verhindern und zu bekämpfen;
 f) auf die Einbürgerung vorzubereiten.
 
-35
+36
 
 831.1
 § 123. Verpflichtung zu Sprach- und Integrationskursen
-1
 Die Erteilung einer neuen Aufenthaltsbewilligung kann mit der Bedingung verbunden werden, dass Sprach- oder Integrationskurse besucht
 werden. Diese Bedingung gilt auch für Bewilligungsverfahren im Rahmen
 des Familiennachzuges.
 2
 Ausländische Staatsangehörige, die bereits im Kanton wohnen, können
 zu Sprach- oder Integrationskursen verpflichtet werden, wenn sie Leistungen der interinstitutionellen Zusammenarbeit oder Sozialhilfe beziehen.
+1
+
 § 124. Finanzierung
 1
 Der Kanton und die Einwohnergemeinden gewähren für die Integration
@@ -1875,10 +1929,10 @@ ________________
 
 2
 
-36
-
 SR 842.
 SR 220.
+
+37
 
 831.1
 c) Kosten für die Arbeitsvermittlung und Kosten und Entschädigungen
@@ -1930,18 +1984,19 @@ ________________
 
 )
 
-SR 312.5.
+38
 
-37
+SR 312.5.
 
 831.1
 §132. Entschädigung und Genugtuung
-1
 Kann die Täterschaft die Entschädigung und Genugtuung nicht leisten,
 setzt das Departement die Beträge oder Vorschüsse fest und richtet sie
 aus.
 2
 Ein Entschädigungsvorschuss wird an die Schlussentschädigung angerechnet.
+1
+
 § 133. Inkasso bei der Täterschaft (Regress)
 1
 Leistet der Kanton eine Entschädigung oder Genugtuung, macht das Departement die Ansprüche des Kantons gegenüber der Täterschaft geltend.
@@ -1967,15 +2022,14 @@ Menschen,
 2. flankierenden Massnahmen, insbesondere niederschwelligen Angeboten, welche Schaden und Risiken der Sucht mindern;
 b) teilstationäre und stationäre Suchthilfe angeboten wird, welche suchtkranke Menschen behandelt und therapiert.
 § 137. Kanton
+1
 Der Kanton führt eine Anlauf- und Koordinationsstelle für Suchthilfe mit
 dem Ziel
 a) Gemeinden, öffentliche und private Institutionen zu beraten;
 b) Institutionen und Aktivitäten der Suchthilfe zu unterstützen;
 c) Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
 
-1
-
-38
+39
 
 831.1
 2
@@ -2031,12 +2085,12 @@ ________________
 2
 3
 
+40
+
 SR 210; BGS 211.1.
 SR 151.3.
 BGS 413.111.
 SR 831.20.
-
-39
 
 831.1
 8. Kapitel: Pflege
@@ -2053,6 +2107,7 @@ den Bewohnern und Bewohnerinnen ein ihrer Persönlichkeit und ihrem
 Gesundheitszustand entsprechendes normales und aktives Leben zu
 ermöglichen.
 § 143. Ambulante Dienste
+1
 Zur Grundversorgung gehören folgende Basisdienste
 a) Grundpflege und Behandlungspflege;
 b) Haushilfe.
@@ -2065,8 +2120,6 @@ d) Entlastungs- und Vermittlungsdienst;
 e) weitere Dienst- und Sachleistungen.
 3
 Auf die Basisdienste hat Anspruch, wer in seiner Selbsthilfe oder Autonomie eingeschränkt ist oder medizinisch behandelt werden muss.
-1
-
 § 144. Stationäre Pflege
 1
 Die Einwohnergemeinden sichern pflegebedürftigen Personen in Ergänzung der nach § 9 vorbehaltenen Leistungen mit Betreuungszulagen den
@@ -2079,7 +2132,7 @@ pflegebedürftigen Personen, deren Pflege und Betreuung nicht von der
 Invalidenversicherung oder vom Kanton gestützt auf § 141 mitfinanziert
 werden.
 
-40
+41
 
 831.1
 9. Kapitel: Bestattung
@@ -2099,7 +2152,7 @@ b) nach dem Hinschied mindestens 48 Stunden verstrichen sind.
 3
 Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
 
-41
+42
 
 831.1
 5. Titel: Sozialhilfe
@@ -2144,7 +2197,7 @@ Sachleistungen werden entsprechend den Vorgaben des Hilfeplanes angeboten.
 Die Geldleistungen decken den Grundbedarf für den Lebensunterhalt
 und ermöglichen der hilfesuchenden Person die Teilnahme am sozialen
 Leben. Vorbehalten bleiben Kürzungen oder Einstellungen der Leistung.
-42
+43
 
 831.1
 3
@@ -2189,7 +2242,7 @@ Der Kanton prüft Ansprüche aus der Unterstützungspflicht der Verwandten und s
 Der Kanton nimmt vom Bund zugewiesene asyl- und schutzsuchende Personen in regionalen Asylzentren auf und macht sie mit den elementaren
 Grundlagen unserer Sprache, unseres Rechtssystems und unserer Lebensweise vertraut.
 
-43
+44
 
 831.1
 2
@@ -2229,9 +2282,9 @@ ________________
 
 )
 
-44
-
 SR 142.31.
+
+45
 
 831.1
 6. Titel: Rechtsschutz
@@ -2300,6 +2353,8 @@ ________________
 2
 3
 
+46
+
 BGS 125.12.
 BGS 124.11.
 SR 830.1.
@@ -2311,8 +2366,6 @@ SR 833.1.
 SR 823.11.
 SR 823.11.
 BGS 125.61.
-
-45
 
 831.1
 § 163. Vollstreckbarkeit
@@ -2365,10 +2418,10 @@ ________________
 
 2
 
-46
-
 SR 281.1.
 SR 830.1.
+
+47
 
 831.1
 3
@@ -2408,9 +2461,9 @@ ________________
 
 )
 
-SR 311.0.
+48
 
-47
+SR 311.0.
 
 831.1
 8. Titel: Schlussbestimmungen
@@ -2449,10 +2502,10 @@ ________________
 
 2
 
-48
-
 BGS 131.81.
 SR 831.10.
+
+49
 
 831.1
 § 174. Änderung bestehender Gesetze
@@ -2497,10 +2550,10 @@ ________________
 
 2
 
+50
+
 BGS 211.1.
 BGS 817.11.
-
-49
 
 831.1
 1
@@ -2568,19 +2621,18 @@ melden und die Unterlagen (Kontrollblätter, Belege) einzureichen, die üb______
 
 2
 
-50
-
 BGS 813.111.
 SR 812.121.
 
+51
+
 831.1
 rigen Medizinalpersonen und Institutionen gemäss Absatz 1 dem Kantonsapotheker oder der Kantonsapothekerin.
+3
 Betäubungsmittel müssen getrennt von allen anderen Waren unter Verschluss aufbewahrt werden. Die gelagerte Menge an Betäubungsmitteln
 muss angepasst an den aktuellen Bedarf möglichst klein gehalten werden.
 Der Kantonsapotheker oder die Kantonsapothekerin kann zusätzliche
 Weisungen erlassen.
-3
-
 § 175. Änderung von Verordnungen des Kantonsrates
 Die Verordnung des Kantonsrates über das Verfahren vor dem Versicherungsgericht und über die Organisation und das Verfahren des Schiedsge1
 richts in der Kranken- und Unfallversicherung vom 22. September 1987 )
@@ -2619,13 +2671,12 @@ ________________
 
 )
 
-BGS 125.922.
+52
 
-51
+BGS 125.922.
 
 831.1
 § 176. Aufhebung bisherigen Rechts
-1
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben,
 insbesondere
 a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und
@@ -2662,6 +2713,7 @@ Die Bestimmungen des Gesetzes über heilpädagogische Institutionen
 13
 (HIG) ) werden aufgehoben, mit Ausnahme der Bestimmungen über die
 Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
+1
 
 ________________
 1
@@ -2692,8 +2744,6 @@ ________________
 2
 3
 
-52
-
 GS 94, 473 (BGS 131.81).
 GS 93, 930 (BGS 832.13).
 GS 92, 904 (BGS 831.11).
@@ -2702,25 +2752,53 @@ GS 92, 730 (BGS 321.2).
 GS 88, 85 (BGS 833.11).
 GS 91, 388 (BGS 835.221).
 GS 91, 847 (BGS 838.11).
-GS 88, 461 (BGS212.222).
+GS 88, 461 (BGS 212.222).
 GS 92, 895 (BGS 835.41).
-GS 89, 628 (BGS 835.31)130.
+GS 89, 628 (BGS 835.31).
 GS 99, 260 (BGS 834.11).
 GS 85, 197 (BGS 837.11).
+
+53
 
 831.1
 § 177. Inkrafttreten
 Das Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
 und nach Genehmigung der einschlägigen Bestimmungen durch den Bundesrat in Kraft.
+1
+
+§ 178. ) Übergangsbestimmung zu den Änderungen vom 27. August 2008
+1
+Bisher von der Unterstellung unter die kantonale Familienzulagenregelung befreite Arbeitgebende haben sich mit Wirkung auf das Inkrafttreten
+der Änderungen vom 27. August 2008 einer Familienausgleichskasse anzuschliessen.
+2
+Der Beitritt ist dem Volkswirtschaftsdepartement bis zum 31. März nach
+dem Inkrafttreten der Änderungen vom 27. August 2008 schriftlich bekannt zu geben.
+3
+Arbeitgebende, welche die Frist nach Absatz 2 unbenutzt verstreichen
+lassen, werden durch das Volkswirtschaftsdepartement der für sie zuständigen Familienausgleichskasse angeschlossen. Beitritt oder Anschluss erfolgen rückwirkend auf den Tag des Inkrafttretens dieses Gesetzes.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 18. Mai 2007 unbenutzt abgelaufen.
 Vom Eidg. Departement des Innern am 10. Mai 2007 genehmigt.
 Vom Eidg. Volkswirtschaftsdepartement (Bestimmungen über Arbeitslosenversicherung) am 30. Mai 2007 genehmigt.
-Inkrafttreten am 1. Januar 2008.
+2
+
+Inkrafttreten am 1. Januar 2008. )
 §§ 56 Absatz 1 Buchstabe c und 93 in der Fassung vom 27. Juni 2007 (Änderung des Sozialgesetzes als Gegenvorschlag zur Gesetzesinitiative für eine wirksame Verbilligung der Krankenkassenprämien, KRB Nr. VI
 039/2007) treten am 15. Oktober 2007 in Kraft. Die Referendumsfrist ist
 am 12. Oktober 2007 unbenutzt abgelaufen.
 § 55 Absatz 4 tritt am 1. Januar 2009 in Kraft.
 Publiziert im Amtsblatt vom 19. Oktober 2007.
 
-53
+________________
+1
+
+)
+)
+
+2
+
+54
+
+§ 178 angefügt am 27. August 2008.
+Inkrafttreten der Änderungen vom:
+- 27. August 2008 am 1. Januar 2009.
