@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.311"
 title: "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81570/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/81573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16550"
 format: "pdf"
 ---
@@ -29,12 +29,12 @@ Dies gilt auch für die auf dem Zugersee liegenden Privatfischenzen.
 
 Fischereiberechtigung
 
-1
 Die Berechtigung zum Fischfang im Zugersee wird unter Vorbehalt der Freiangelfischerei durch ein Patent erworben. Dieses gilt für das im Patent bezeichnete Gebiet und ist auf der Person zu tragen.
 2
 Die Konkordatskommission kann die Zahl der Netzfischer im Interesse eines
 nachhaltigen Fischereiertrages und zwecks Verbesserung der wirtschaftlichen
 Existenz der Berufsfischerbetriebe beschränken.
+1
 
 §34
 
@@ -61,7 +61,7 @@ Verbotene oder widerrechtlich eingesetzte Fanggeräte und damit erzielte Fänge
 sind einzuziehen.
 1
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 1
 
@@ -162,6 +162,7 @@ a) der Berufsfischer
 Zulässige Netze und Bären
 
 Für die Netz- und Bärenfischerei können Gerätschaften mit folgenden Dimensionierungen bewilligt werden:
+
 1
 
 Fanggerät
@@ -231,7 +232,7 @@ Im Einzelfall können weitere Geräte (Garne, Treibnetze, usw.) bewilligt werden
 Dabei ist dem Schutz der natürlichen Artenvielfalt und des Bestandes der einheimischen Fische und Krebse sowie dem Prinzip der nachhaltigen Nutzung
 Rechnung zu tragen.
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 3
 
@@ -239,6 +240,7 @@ SRSZ 1.2.2008
 Um eine Übernutzung des Fischbestandes oder einen übermässigen Beifang
 geschonter Tiere zu verhindern, können Art und Anzahl der zulässigen Netze und
 Bären vorübergehend beschränkt werden.
+
 4
 
 § 12 9
@@ -298,11 +300,12 @@ c) die Spinnfischerei mit der Angelrute mit einem Löffel, Spinner, Blinker mit
 bis zu drei mehrendigen Haken;
 d) die Flugfischerei mit der Fliegenrute mit einem einfachen Angelhaken;
 e) die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs an der
-Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken;
+Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken, mit oder ohne Widerhaken;
 f) die Juckerfischerei mit einem mehrendigen Haken;
 g) die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund
-mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken;
-h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken.
+mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne Widerhaken;
+h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne
+Widerhaken.
 2
 Jede Patentinhaberin oder Patentinhaber darf gleichzeitig maximal zwei der
 oben beschriebenen Gerätschaften einsetzen.
@@ -310,16 +313,20 @@ oben beschriebenen Gerätschaften einsetzen.
 Erlaubt sind künstliche oder natürliche Köder, ausgenommen lebende Köderfische.
 4
 Als Hilfsgeräte dürfen nur der Feumer zur Anlandung von Fischen sowie elektronische Geräte zur Ortung von Fischen verwendet werden.
+5
+Die Verwendung von Angelhaken mit Widerhaken bei der Hegenen- und bei der
+Schleppangelfischerei ist nur Anglerinnen und Anglern erlaubt, die über einen
+Sachkundenachweis verfügen.
 § 15 12
 
 Geräte für den Fang von Köderfischen
 
-1
 Für den Fang von Köderfischen dürfen das Quadratnetz (Senknetz) mit einer
 Netzfläche von höchstens einem Quadratmeter sowie die Köderflasche verwendet werden.
 2
 Köderfische dürfen nur tagsüber für den Eigenbedarf gefangen werden. Der
 Handel mit Köderfischen ist verboten.
+1
 
 § 16 13
 
@@ -341,17 +348,18 @@ Laichfischfang
 Berufsfischer, die Gewähr für einen fachkundigen und ordnungsgemässen
 Laichfischfang bieten, können die Bewilligung erhalten, bestimmte Fischarten
 auch während der Schonzeit zu fangen.
-2
-Die Laichfischfangbewilligung verpflichtet zur Ablieferung der befruchteten
-Eier an die zugewiesene Brutanstalt. Das Verfügungsrecht über den gewonnenen
-Laich und die erbrüteten Jungtiere steht dem Konkordat zu.
+
 1
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 5
 
 772.311
+Die Laichfischfangbewilligung verpflichtet zur Ablieferung der befruchteten
+Eier an die zugewiesene Brutanstalt. Das Verfügungsrecht über den gewonnenen
+Laich und die erbrüteten Jungtiere steht dem Konkordat zu.
+3
 Bewilligungsgesuche sind im Voraus der Geschäftsstelle des Konkordates
 einzureichen. In der Bewilligung werden der Fangbeginn, die Art, Anzahl und
 Verwendung der Fanggeräte sowie weitere Bedingungen festgelegt. Die Einstellung des Fanges wird angeordnet, wenn keine ausreichende Möglichkeit zur
@@ -360,7 +368,7 @@ die Bewirtschaftung benötigte Laichmenge erreicht ist.
 4
 Für die Bewilligung der Laichfischfänge (Rötel, Felchen, Hecht) wird eine
 Gebühr von Fr. 240.- erhoben.
-3
+2
 
 § 18 15
 
@@ -372,13 +380,13 @@ Grundsätzen zu richten und bedürfen einer Bewilligung der Geschäftsstelle.
 
 Technische Eingriffe
 
-1
 Bei technischen Eingriffen oder im Rahmen spezieller Renaturierungsprojekte
 sind zur Erhaltung der natürlichen Fischfauna des Zugersees insbesondere die
 Fortpflanzungs- und Aufwuchsgebiete sowie die freie Fischwanderung zu erhalten, zu verbessern oder wiederherzustellen.
 2
 Die Erteilung der fischereirechtlichen Bewilligung für technische Eingriffe im
 Sinne von Art. 8 des Bundesgesetzes über die Fischerei ist Sache der zuständigen kantonalen Behörde.
+1
 
 § 20
 
@@ -386,6 +394,7 @@ Pflichten der Inhaber der Privatfischenzen
 
 Die Inhaber von Privatfischenzen im Zugersee haben einen jährlichen Beitrag an
 den Betrieb der Brutanstalten zu leisten. Die Beitragshöhe pro Hektare befischbare Wasserfläche wird von der Konkordatskommission festgelegt. Die Geschäftsstelle ist für den Einzug besorgt.
+
 IV. Schlussbestimmungen
 § 21
 
@@ -396,23 +405,22 @@ Eidgenössische Departement des Innern,16 durch Beschluss der Konkordatskommissi
 2
 Sie sind durch die Kantone zu veröffentlichen.
 3
-Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse 18 der Konkordatskommission aufgehoben.
+Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse18 der Konkordatskommission aufgehoben.
 1
-
-1
-
-GS 19-128 mit Änderung vom 25. Juni 2007 (GS 21-166).
-SRSZ 772.310.1.
-3
-Abs. 2 in der Fassung vom 25. Juni 2007.
-2
 
 6
 
 772.311
+1
+GS 19-128 mit Änderungen vom 25. Juni 2007 (GS 21-166) und vom 3. November 2009 (GS
+22-79).
+2
+SRSZ 772.310.1.
+3
+Abs. 2 in der Fassung vom 25. Juni 2007.
 4
-
 Abs. 3 in der Fassung vom 25. Juni 2007.
+5
 Fassung vom 25. Juni 2007; Abs. 2 aufgehoben.
 6
 Fassung vom 25. Juni 2007.
@@ -425,7 +433,8 @@ Abs. 2 und 4 in der Fassung vom 25. Juni 2007.
 10
 Neu eingefügt am 25. Juni 2007.
 11
-Fassung vom 25. Juni 2007; Abs. 3 und 4 neu.
+Abs. 1 Bst. e, g und h und Abs. 5 (neu) in der Fassung vom 3. November 2008; Abs. 3 und 4
+(neu) in der Fassung vom 25. Juni 2007.
 12
 Fassung vom 25. Juni 2007; Abs. 2 neu.
 13
@@ -437,13 +446,14 @@ Fassung vom 25. Juni 2007l.
 16
 Vom Eidgenössischen Departement des Innern genehmigt am 11. Juli 1996. Die Änderung
 vom 25. Juni 2007 ist vom Departement für Umwelt, Verkehr, Energie und Kommunikation am
-14. Dezember 2007 genehmigt worden.
+14. Dezember 2007 genehmigt worden; diejenige vom 3. November 2008 am 28. November
+2008.
 17
-Änderung vom 25. Juni 2007 ist am 1. Januar 2008 (Abl 2008 20) in Kraft getreten.
+Inkrafttreten der Änderungen: vom 25. Juni 2007 am 1. Januar 2008 (Abl 2008 20) und vom
+3. November 2008 am 1. Januar 2009 (Abl 2009 2483).
 18
 GS 17-378, 17-400, 18-52.
-5
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 7
