@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.11"
 title: "LOI sur l'organisation de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2006-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/085f2770-2184-4161-8e39-979607f076ef/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a44ac020-3cee-45c9-a9b5-7b9ed6378f5e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23147"
 format: "portal-html"
 ---
@@ -99,7 +99,7 @@ décrète
 
 <sup>1</sup> En cas d'infractions aux prescriptions d'ordre et de contrôle, les amendes sont prononcées par la Caisse, conformément à l'article 91 LAVS[^1] .
 
-<sup>2</sup> Les prononcés de la Caisse peuvent faire, dans les trente jours, l'objet d'un recours au Tribunal cantonal des assurances.
+<sup>2</sup> Les prononcés de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 ###### Art. 14 Droit transitoire
 
