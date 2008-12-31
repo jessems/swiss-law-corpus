@@ -3,577 +3,396 @@ jurisdiction: "AI"
 number: "811.002"
 title: "Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens"
 lang: "de"
-version: "2008-05-13"
-source: "https://www.lexfind.ch/tolv/5099/de"
+version: "2009-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/811.002/versions/1566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1382"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-1
-
 811.002
 
-Standeskommissionsbeschluss
-über die Ausübung der anderen Berufe
-des Gesundheitswesens
-vom 27. Juni 2000 1
+Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens \*
+
+vom 27.06.2000 (Stand 01.01.2009)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 8 des Gesundheitsgesetzes vom 26. April 1998, 2
+
+gestützt auf Art. 8 des Gesundheitsgesetzes vom 26. April 1998,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1 3
-Dieser Beschluss regelt:
-a) die bewilligungspflichtigen Tätigkeiten und Berufe des Gesundheitswesens mit
-Ausnahme der medizinischen Berufe gemäss Art. 7 des Gesundheitsgesetzes;
-b) die Voraussetzungen für die Erteilung der Berufsausübungsbewilligung;
-c) den zulässigen Tätigkeitsbereich;
-d) die allgemeinen und besonderen Berufspflichten.
+# I. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 \* Geltungsbereich
 
-Art. 2 4
-Der Bewilligungspflicht untersteht, wer sich, unabhängig von der Methodik gegen
-Entgelt oder berufsmässig, in einem der Krankenversicherungsgesetzgebung als
-Leistungsgerbringer * vorgesehenen Beruf betätigt oder eine in Kapitel II dieses Beschlusses aufgeführte Tätigkeit ausübt.
+<sup>1</sup> Dieser Beschluss regelt:
 
-Bewilligungspflichtige Tätigkeiten
+- a) die bewilligungspflichtigen Tätigkeiten und Berufe des Gesundheitswesens mit Ausnahme der medizinischen Berufe gemäss Art. 7 des Gesundheitsgesetzes;
+- b) die Voraussetzungen für die Erteilung der Berufsausübungsbewilligung;
+- c) den zulässigen Tätigkeitsbereich;
+- d) die allgemeinen und besonderen Berufspflichten.
 
-Art. 3
-1
+###### Art. 2 \* Bewilligungspflichtige Tätigkeiten
 
-Die Berufsausübung unter der fachlichen Verantwortung einer Person mit einer
-Berufsausübungsbewilligung bedarf keiner Bewilligung.
-2
+<sup>1</sup> Der Bewilligungspflicht untersteht, wer sich, unabhängig von der Methodik gegen Entgelt oder berufsmässig, in einem der Krankenversicherungsgesetzgebung als Leistungsgerbringer[^1] vorgesehenen Beruf betätigt oder eine in Kapitel II dieses Beschlusses aufgeführte Tätigkeit ausübt.
 
-Sie sind dafür verantwortlich, dass die ihnen fachlich unterstellten Personen die
-übertragenen Verrichtungen beherrschen; sie haben deren Ausführung zu überwachen.
+###### Art. 3 Bewilligungsfreie Tätigkeiten
 
-1 Mit Revision vom 16. August 2004 und 13. Mai 2008.
-2 Titel abgeändert durch StKB vom 16. August 2004.
-3 Abgeändert durch StKB vom 16. August 2004.
-4 Abgeändert durch StKB vom 16. August 2004.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter
+<sup>1</sup> Die Berufsausübung unter der fachlichen Verantwortung einer Person mit einer Berufsausübungsbewilligung bedarf keiner Bewilligung.
 
-Bewilligungfreie
-Tätigkeiten
+<sup>2</sup> Sie sind dafür verantwortlich, dass die ihnen fachlich unterstellten Personen die übertragenen Verrichtungen beherrschen; sie haben deren Ausführung zu überwachen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+###### Art. 4 Verbote und Ausnahmen
 
-811.002
+<sup>1</sup> Die in Kapitel II dieses Beschlusses aufgeführten Berufsausübenden sowie Ausübende einer anderen komplementärmedizinischen Tätigkeit oder eines komplementärmedizinischen Verfahrens dürfen keine Geschlechtskrankheiten oder andere meldepflichtigen Krankheiten behandeln und keine chirurgischen, geburtshilflichen und gynäkologischen Eingriffe sowie keine Verrichtungen zur Veränderung der Empfängnis- oder Zeugungsfähigkeit vornehmen.
 
-2
+###### Art. 5 \* Bewilligung
 
-Art. 4
-Verbote und
-Ausnahmen
+<sup>1</sup> Die Berufsausübungsbewilligung wird durch das Gesundheits- und Sozialdepartement (nachfolgend Departement genannt) erteilt.
 
-Die in Kapitel II dieses Beschlusses aufgeführten Berufsausübenden sowie Ausübende einer anderen komplementärmedizinischen Tätigkeit oder eines komplementärmedizinischen Verfahrens dürfen keine Geschlechtskrankheiten oder andere
-meldepflichtigen Krankheiten behandeln und keine chirurgischen, geburtshilflichen
-und gynäkologischen Eingriffe sowie keine Verrichtungen zur Veränderung der
-Empfängnis- oder Zeugungsfähigkeit vornehmen.
-Art. 5 1
+###### Art. 6 \* Besondere Voraussetzungen
 
-Bewilligung
+<sup>1</sup> In Ergänzung zu Art. 10 ff. des Gesundheitsgesetzes wird die Bewilligung erteilt, wenn folgende Voraussetzungen erfüllt sind:
 
-Die Berufsausübungsbewilligung wird durch das Gesundheits- und Sozialdepartement (nachfolgend Departement genannt) erteilt.
-Art. 6 2
+- a) Besitz eines anerkannten Diploms in der entsprechenden Berufsart;
+- b) physische und psychische Fähigkeit zur Ausübung des Berufes;
+- c) Nachweis der für die Ausübung des Berufes notwendigen Infrastruktur wie Räumlichkeiten, Einrichtungen und Apparate gemäss den Richtlinien der anerkannten Berufsverbände;
+- d) Nachweis einer ausreichenden Berufshaftpflichtversicherung;
 
-Besondere Voraussetzungen
+<sup>2</sup> Die berufsspezifischen Bewilligungsvoraussetzungen werden bei den einzelnen Berufen (nachstehend Kapitel II) geregelt.
 
-1
+###### Art. 6<sup>bis</sup> \* Gleichwertigkeit ausländischer Diplome
 
-In Ergänzung zu Art. 10 ff. des Gesundheitsgesetzes wird die Bewilligung erteilt,
-wenn folgende Voraussetzungen erfüllt sind:
-a) Besitz eines anerkannten Diploms in der entsprechenden Berufsart;
-b) physische und psychische Fähigkeit zur Ausübung des Berufes;
-c) Nachweis der für die Ausübung des Berufes notwendigen Infrastruktur wie
-Räumlichkeiten, Einrichtungen und Apparate gemäss den Richtlinien der anerkannten Berufsverbände;
-d) Nachweis einer ausreichenden Berufshaftpflichtversicherung;
-2
+<sup>1</sup> Der Nachweis der Gleichwertigkeit ausländischer Diplome erfolgt durch Vorweisen einer Anerkennungsbescheinigung der vom Bund oder den Kantonen dafür bezeichneten Stelle.
 
-Die berufsspezifischen Bewilligungsvoraussetzungen werden bei den einzelnen
-Berufen (nachstehend Kapitel II) geregelt.
-Art. 6bis 3
-Gleichwertigkeit
-ausländischer
-Diplome
+<sup>2</sup> Bei Berufen, für die keine solche Stelle bezeichnet ist, entscheidet das Departement über die Gleichwertigkeit.
 
-1
+###### Art. 7 \* Bewilligung eines anderen Kantons
 
-Der Nachweis der Gleichwertigkeit ausländischer Diplome erfolgt durch Vorweisen
-einer Anerkennungsbescheinigung der vom Bund oder den Kantonen dafür bezeichneten Stelle.
-2
+<sup>1</sup> Bei Personen, die für einen im Kanton Appenzell I.Rh. bewilligungspflichtigen Beruf eine Bewilligung eines anderen Kantons besitzen, erfolgt die Anerkennung in einem einfachen Verfahren.
 
-Bei Berufen, für die keine solche Stelle bezeichnet ist, entscheidet das Departement über die Gleichwertigkeit.
-Art. 7 4
-Bewilligung eines
-anderen Kantons
+###### Art. 8 Bewilligungsentzug
 
-Bei Personen, die für einen im Kanton Appenzell I.Rh. bewilligungspflichtigen Beruf
-eine Bewilligung eines anderen Kantons besitzen, erfolgt die Anerkennung in einem
-einfachen Verfahren.
+<sup>1</sup> Die Bewilligung kann entschädigungslos entzogen werden, wenn Bedingungen und Auflagen oder andere Vorschriften nicht eingehalten werden oder wenn wichtige öffentliche oder private Interessen es erfordern.
 
-1 Abgeändert durch StKB vom 16. August 2004.
-2 Abgeändert durch StKB vom 16. August 2004.
-3 Eingefügt durch StKB vom 13. Mai 2008.
-4 Abgeändert durch StKB vom 16. August 2004 und 13. Mai 2008.
+###### Art. 9 Ankündigung \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-3
+<sup>1</sup> Die Ausübung eines bewilligungspflichtigen Berufes darf nur ankündigen, wer die zur Berufsausübung erforderliche Bewilligung besitzt. Die Ankündigung hat auf den Bewilligungsinhaber zu lauten.
 
-811.002
+<sup>2</sup> Die Ankündigung muss sachlich und darf nicht aufdringlich sein. Sie darf nicht zu Täuschungen Anlass geben. Die Angaben zu Spezialgebieten ist erlaubt.
 
-Art. 8
-Die Bewilligung kann entschädigungslos entzogen werden, wenn Bedingungen und
-Auflagen oder andere Vorschriften nicht eingehalten werden oder wenn wichtige
-öffentliche oder private Interessen es erfordern.
+###### Art. 10 Aufzeichnungen
 
-Bewilligungsentzug
+<sup>1</sup> Der Bewilligungsinhaber sowie die ihm fachlich unterstellten Personen haben über ihre Berufstätigkeit Aufzeichnungen zu machen, welche Angaben zur behandelnden Person sowie das Wesentliche über Zeitraum und Art der Behandlung enthalten. Die Aufzeichnungen sind während mindestens zehn Jahren aufzubewahren.
 
-Art. 9 1
-1
+###### Art. 11 Stellvertretung
 
-Die Ausübung eines bewilligungspflichtigen Berufes darf nur ankündigen, wer die
-zur Berufsausübung erforderliche Bewilligung besitzt. Die Ankündigung hat auf den
-Bewilligungsinhaber zu lauten.
+<sup>1</sup> Eine Stellvertretung kann, soweit dieser Beschluss nichts anderes bestimmt, nur übernehmen, wer die fachlichen und persönlichen Voraussetzungen für die Erteilung der Berufsausübungsbewilligung erfüllt.
 
-Ankündigung
+###### Art. 12 Schweigepflicht
 
-2
+<sup>1</sup> Der Bewilligungsinhaber bewahrt Stillschweigen über Wahrnehmungen, die ihm in Folge seines Berufes anvertraut worden sind.
 
-Die Ankündigung muss sachlich und darf nicht aufdringlich sein. Sie darf nicht zu
-Täuschungen Anlass geben. Die Angaben zu Spezialgebieten ist erlaubt.
-Art. 10
-Der Bewilligungsinhaber sowie die ihm fachlich unterstellten Personen haben über
-ihre Berufstätigkeit Aufzeichnungen zu machen, welche Angaben zur behandelnden
-Person sowie das Wesentliche über Zeitraum und Art der Behandlung enthalten.
-Die Aufzeichnungen sind während mindestens zehn Jahren aufzubewahren.
+# II. Besondere Bestimmungen für einzelne Berufe
 
-Aufzeichnungen
+###### Art. 13 Augenoptiker \*
 
-Art. 11
-Eine Stellvertretung kann, soweit dieser Beschluss nichts anderes bestimmt, nur
-übernehmen, wer die fachlichen und persönlichen Voraussetzungen für die Erteilung der Berufsausübungsbewilligung erfüllt.
+<sup>1</sup> Als Augenoptiker wird zugelassen, wer sich über das eidgenössische höhere Fachdiplom als Augenoptiker ausweist.
 
-Stellvertretung
+<sup>2</sup> Augenoptiker sind berechtigt, Korrektionsbestimmungen und kontaktlose Augendruckmessungen vorzunehmen sowie Kontaktlinsen anzupassen und abzugeben.
 
-Art. 12
-Der Bewilligungsinhaber bewahrt Stillschweigen über Wahrnehmungen, die ihm in
-Folge seines Berufes anvertraut worden sind.
+###### Art. 14 Chiropraktiker \*
 
-Schweigepflicht
+<sup>1</sup> Als Chiropraktor wird zugelassen, wer den Ausweis der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die bestandene interkantonale Fachprüfung für Chiropraktoren besitzt. \*
 
-II. Besondere Bestimmungen für einzelne Berufe
+<sup>2</sup> Der Chiropraktor kann auf seinem Fachgebiet Patienten nach eigener Diagnose behandeln. Er ist zur Aufnahme von Röntgenbildern befugt.
 
-Art. 13 2
-1
+<sup>3</sup> Absolventen des für die Zulassung zur interkantonalen Prüfung geforderten Praktikums können während ihrer Assistenztätigkeit für befristete Vertretungen zugelassen werden. \*
 
-Als Augenoptiker wird zugelassen, wer sich über das eidgenössische höhere Fachdiplom als Augenoptiker ausweist.
-2
+###### Art. 15 Dentalhygieniker \*
 
-Augenoptiker sind berechtigt, Korrektionsbestimmungen und kontaktlose Augendruckmessungen vorzunehmen sowie Kontaktlinsen anzupassen und abzugeben.
+<sup>1</sup> Als Dentalhygieniker wird zugelassen, wer sich ausweist über:
 
-1 Abgeändert (Marginalie) durch StKB vom 16. August 2004.
-2 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
+- a) einen Prüfungsausweis des Schweizerischen Roten Kreuzes SRK oder über eine dreijährige ausländische Ausbildung und einem vom SRK anerkannten Fachausweis nach zweijähriger unselbstständiger praktischer Tätigkeit in der Schweiz;
+- b) einen Prüfungsausweis der Schweizerischen Zahnärztegesellschaft SSO oder eine zweijährige ausländische Ausbildung und ein vom SRK anerkannter Fachausweis nach dreijähriger unselbstständiger praktischer Tätigkeit in der Schweiz und dem Nachweis von 120 Stunden fachbezogener Fort- und Weiterbildung.
 
-Augenoptiker
+<sup>2</sup> Der Dentalhygieniker ist berechtigt:
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+- a) selbstständig Zahnreinigungen und Zahnsteinentfernungen vorzunehmen, Patientinnen und Patienten bezüglich Mundhygiene und Prophylaxe zu beraten und anzuleiten sowie allgemeine Diagnostik zu betreiben;
+- b) auf Verordnung eines praxisberechtigten Zahnarztes bzw. Arztes paradontal-therapeutische Leistungen zu erbringen, soweit diese Behandlung keine zahnärztlichen Fachkenntnisse voraussetzt;
+- c) \* …
 
-811.002
+<sup>3</sup> Dem Dentalhygieniker ist es untersagt, medizinische Risikopatienten zu behandeln, sowie Leitungs-, Lokal- und Oberflächenanästhesien durchzuführen.
 
-4
+###### Art. 16 Drogist \*
 
-Art. 14 1
-Chiropraktiker
+<sup>1</sup> Als Drogist wird zugelassen, wer das Diplom der eidgenössischen höheren Fachprüfung als Drogist besitzt.
 
-1
+<sup>2</sup> Der Drogist führt als verantwortlicher Leiter eine Drogerie. Der Bewilligungsinhaber hat in der Regel während der Öffnungszeiten des Betriebes anwesend zu sein.
 
-Als Chiropraktor wird zugelassen, wer den Ausweis der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die bestandene
-interkantonale Fachprüfung für Chiropraktoren besitzt.
-2
+<sup>3</sup> Als Stellvertreter wird zugelassen: \*
 
-Der Chiropraktor kann auf seinem Fachgebiet Patienten nach eigener Diagnose
-behandeln. Er ist zur Aufnahme von Röntgenbildern befugt.
-3
+- a) wer die Voraussetzungen für die selbständige Berufsausübung erfüllt;
+- b) Personen mit dafür geeigneter Grund- und spezifischer Zusatzausbildung. Das Departement erlässt hierzu nähere Bestimmungen.
 
-Absolventen des für die Zulassung zur interkantonalen Prüfung geforderten Praktikums können während ihrer Assistenztätigkeit für befristete Vertretungen zugelassen werden.
-Art. 15 2
-Dentalhygieniker
+###### Art. 17 Ergotherapeut \*
 
-1
+<sup>1</sup> Als Ergotherapeut wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Schule für Ergotherapie ausweist.
 
-Als Dentalhygieniker wird zugelassen, wer sich ausweist über:
-a) einen Prüfungsausweis des Schweizerischen Roten Kreuzes SRK oder über
-eine dreijährige ausländische Ausbildung und einem vom SRK anerkannten
-Fachausweis nach zweijähriger unselbstständiger praktischer Tätigkeit in der
-Schweiz;
-b) einen Prüfungsausweis der Schweizerischen Zahnärztegesellschaft SSO oder
-eine zweijährige ausländische Ausbildung und ein vom SRK anerkannter Fachausweis nach dreijähriger unselbstständiger praktischer Tätigkeit in der
-Schweiz und dem Nachweis von 120 Stunden fachbezogener Fort- und Weiterbildung.
-2
+<sup>2</sup> Der Ergotherapeut führt nach ärztlicher Anordnung Behandlungen durch, die darauf ausgerichtet sind, die körperlichen, kognitiven und sozialen Funktionen zu verbessern oder zu kompensieren.
 
-Der Dentalhygieniker ist berechtigt:
-a) selbstständig Zahnreinigungen und Zahnsteinentfernungen vorzunehmen, Patientinnen und Patienten bezüglich Mundhygiene und Prophylaxe zu beraten und
-anzuleiten sowie allgemeine Diagnostik zu betreiben;
-b) auf Verordnung eines praxisberechtigten Zahnarztes bzw. Arztes paradontaltherapeutische Leistungen zu erbringen, soweit diese Behandlung keine zahnärztliche Fachkenntnisse voraussetzt;
-c) Die für die Berufsausübung gebräuchlichen, nicht apothekenpflichtigen Arzneimittel beziehen, anzuwenden und zu empfehlen.
-3
+###### Art. 18 Ernährungsberater \*
 
-Dem Dentalhygieniker ist es untersagt, medizinische Risikopatienten zu behandeln,
-sowie Leitungs-, Lokal- und Oberflächenanästhesien durchzuführen.
-Art. 16 3
-Drogist
+<sup>1</sup> Als Ernährungsberater wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Ausbildungsinstitution ausweist.
 
-1
+<sup>2</sup> Der Ernährungsberater zeigt Zusammenhänge zwischen Ernährung und Krankheit auf und erstellt auf Grund der ärztlichen Diagnose ein dem Krankheitszustand angepasstes Ernährungsprogramm.
 
-Als Drogist wird zugelassen, wer das Diplom der eidgenössischen höheren Fachprüfung als Drogist besitzt.
-1 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004. Abgeändert
-(Abs. 1 und 3) durch StKB vom 13. Mai 2008.
-2 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-3 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
+###### Art. 19 Fachmann für Hörhilfe und Orthopädist \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-5
+<sup>1</sup> Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss nach den Vorschriften des Bundes. \*
 
-811.002
+<sup>2</sup> Der Fachmann für Hörhilfe und der Orthopädist fertigen und passen Geräte und Heilvorrichtungen an.
 
-2
+###### Art. 20 Hebamme \*
 
-Der Drogist führt als verantwortlicher Leiter eine Drogerie. Der Bewilligungsinhaber
-hat in der Regel während der Öffnungszeiten des Betriebes anwesend zu sein.
-Art. 17 1
-1
+<sup>1</sup> Als Hebamme wird zugelassen, wer ein vom Departement anerkanntes Diplom als Hebamme besitzt.
 
-Als Ergotherapeut wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Schule für Ergotherapie ausweist.
+<sup>2</sup> Die Hebamme berät, betreut und überwacht Schwangere, bereitet diese auf die Geburt vor, leitet Geburten und pflegt Wöchnerinnen und Neugeborene.
 
-Ergotherapeut
+<sup>3</sup> Bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbettes ist die Hebamme verpflichtet, einen Arzt beizuziehen.
 
-2
+<sup>4</sup> Aussergewöhnliche Befunde bei Mutter und Kind hat sie unverzüglich dem Arzt zu melden.
 
-Der Ergotherapeut führt nach ärztlicher Anordnung Behandlungen durch, die darauf
-ausgerichtet sind, die körperlichen, kognitiven und sozialen Funktionen zu verbessern oder zu kompensieren.
-Art. 18 2
-1
+<sup>5</sup> Bei Totgeburten ist die Hebamme verpflichtet, den Kantonsarzt zu benachrichtigen.
 
-Als Ernährungsberater wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Ausbildungsinstitution ausweist.
+<sup>6</sup> … \*
 
-Ernährungsberater
+###### Art. 21 Krankenschwester / Krankenpfleger \*
 
-2
+<sup>1</sup> Als Krankenschwester / Krankenpfleger wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Gesundheits- und Krankenpflegeschule ausweist.
 
-Der Ernährungsberater zeigt Zusammenhänge zwischen Ernährung und Krankheit
-auf und erstellt auf Grund der ärztlichen Diagnose ein dem Krankheitszustand angepasstes Ernährungsprogramm.
-Art. 19 3
-1
+<sup>2</sup> Diplome in allgemeiner Krankenpflege, psychiatrischer Krankenpflege, Kinderkrankenpflege sowie Wochen- und Säuglingspflege sind dem Diplomniveau II gleichgestellt. \*
 
-Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss nach
-den Vorschriften des Bundes.
-2
+<sup>3</sup> Fähigkeitsausweise für die praktische Krankenpflege werden dem Diplomniveau I gleichgestellt, sofern der Inhaber eine vom Departement anerkannte Weiterbildung absolviert hat.
 
-Der Fachmann für Hörhilfe und der Orthopädist fertigen und passen Geräte und
-Heilvorrichtungen an.
+<sup>4</sup> Der Krankenpfleger pflegt und betreut Kranke, Verunfallte oder Behinderte gemäss ihrem Ausbildungsniveau.
 
-Fachmann für
-Hörhilfe und Orthopädist
+<sup>5</sup> Diagnostische und therapeutische Verrichtungen dürfen nur nach Anordnung eines Arztes ausgeführt werden.
 
-Art. 20 4
-1
+<sup>6</sup> Nicht bewilligungspflichtig ist:
 
-Als Hebamme wird zugelassen, wer ein vom Departement anerkanntes Diplom als
-Hebamme besitzt.
-2
+- a) die Tätigkeit in einem Spital oder in einem Alters- und Pflegeheim;
+- b) die Pflege von Familienangehörigen;
+- c) die häusliche Betreuung, bei der nicht die Pflege von Kranken im Vordergrund steht.
 
-Die Hebamme berät, betreut und überwacht Schwangere, bereitet diese auf die
-Geburt vor, leitet Geburten und pflegt Wöchnerinnen und Neugeborene.
-3
+###### Art. 22 Logopäde \*
 
-Bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbettes ist die Hebamme verpflichtet, einen Arzt beizuziehen.
-4
+<sup>1</sup> Als Logopäde wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Ausbildungsinstitution ausweist.
 
-Aussergewöhnliche Befunde bei Mutter und Kind hat sie unverzüglich dem Arzt zu
-melden.
-5
+<sup>2</sup> Der Logopäde ist befugt, Patienten mit komplexen Sprach-, Sprech-, Stimm- oder Schluckstörungen unter Berücksichtigung des klinisch-medizinischen Zustandes abzuklären und zu behandeln sowie die Angehörigen zu beraten.
 
-Bei Totgeburten ist die Hebamme verpflichtet, den Kantonsarzt zu benachrichtigen.
+###### Art. 23 Medizinischer Masseur \*
 
-1 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-2 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-3 Abgeändert (Abs. 1 und Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-4 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
+<sup>1</sup> Als medizinischer Masseur wird zugelassen, wer sich über einen Abschluss an einer vom Departement anerkannten Ausbildungsinstitution ausweist.
 
-Hebamme
+<sup>2</sup> Der medizinische Masseur führt nach ärztlicher Anordnung passive physikalische Therapien durch.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+###### Art. 24 \* Naturheilpraktiker \*
 
-811.002
+<sup>1</sup> Zur Betätigung als Naturheilpraktiker wird zugelassen, wer eine der folgenden Voraussetzungen erfüllt:
 
-6
+- a) bestandene eidgenössische höhere Fachprüfung im Berufsfeld der Alternativmedizin;
+- b) bestandene Prüfung der Schulprüfungs- und Anerkennungs-Kommission der Naturärztevereinigung der Schweiz;
+- c) bestandene Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
+- d) bestandene Prüfung beim Verein Schweizerische Homöopathie Prüfung;
+- e) Registrierung beim Erfahrungsmedizinischen Register;
+- f) anderes Qualitätslabel oder andere Prüfung von gesamtschweizerisch tätigen Institutionen oder Verbänden, soweit das Departement dieses bzw. diese anerkennt.
 
-6
+<sup>2</sup> Der Naturheilpraktiker wendet jene Therapiemethode oder -methodengruppe an, über deren Registrierung oder bestandene Prüfung er sich bei der Erteilung der Bewilligung ausgewiesen hat. \*
 
-Die Hebamme ist befugt, zur Linderung von Geburtsschmerzen analgetische und
-spasmolytische Suppositorien anzuwenden.
-Art. 21 1
-Krankenschwester / Krankenpfleger
+<sup>3</sup> Den Naturheilpraktikern sind untersagt:
 
-1
+- a) chirurgische und geburtshilfliche Verrichtungen sowie die Behandlung von Geschlechtskrankheiten und übertragbaren Krankheiten;
+- b) venöse Blutentnahmen und Injektionen;
+- c) Manipulationen an der Wirbelsäule;
+- d) Elektrotherapien.
 
-Als Krankenschwester/ Krankenpfleger wird zugelassen, wer sich über ein Diplom
-einer vom Departement anerkannten Gesundheits- und Krankenpflegeschule ausweist.
-2
+<sup>4</sup> Der Naturheilpraktiker verweist den Patienten an einen Arzt, wenn der Zustand des Patienten eine ärztliche Untersuchung oder Behandlung erfordert.
 
-Diplome in allgemeiner Krankenpflege, psychiatrischer Krankenpflege, Kinderkrankenpflege sowie Wochen- und Säuglingspflege sind dem Diplomniveau II gleichgestellt.
-3
+<sup>5</sup> Er führt seine Praxis in geeigneten und zweckmässig eingerichteten Räumen.
 
-Fähigkeitsausweise für die praktische Krankenpflege werden dem Diplomniveau I
-gleichgestellt, sofern der Inhaber eine vom Departement anerkannte Weiterbildung
-absolviert hat.
-4
+###### Art. 24<sup>bis</sup> \* Osteopath
 
-Der Krankenpfleger pflegt und betreut Kranke, Verunfallte oder Behinderte gemäss
-ihrem Ausbildungsniveau.
-5
+<sup>1</sup> Als Osteopath wird zugelassen, wer den Ausweis der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die bestandene interkantonale Fachprüfung für Osteopathen besitzt.
 
-Diagnostische und therapeutische Verrichtungen dürfen nur nach Anordnung eines
-Arztes ausgeführt werden.
-6
+<sup>2</sup> Der Osteopath behandelt nach eigener osteopathischer Diagnose mit Hilfe osteopathischer Techniken und Manipulationen Gewebezustände, die sich in Einschränkungen der Beweglichkeit und funktionellen Störungen des Organismus äussern.
 
-Nicht bewilligungspflichtig ist:
-a) die Tätigkeit in einem Spital oder in einem Alters- und Pflegeheim;
-b) die Pflege von Familienangehörigen;
-c) die häusliche Betreuung, bei der nicht die Pflege von Kranken im Vordergrund
-steht.
-Art. 22 2
-Logopäde
+<sup>3</sup> Der Osteopath darf keine anderen Interventionen vornehmen, keine Arzneimittel verschreiben, abgeben oder verabreichen und keine radiologischen Verfahren anwenden.
 
-1
+<sup>4</sup> Er verweist den Patienten an einen Arzt, einen Zahnarzt oder einen Chiropraktor, wenn der Zustand eine ärztliche oder chiropraktische Untersuchung oder Behandlung erfordert.
 
-Als Logopäde wird zugelassen, wer sich über ein Diplom einer vom Departement
-anerkannten Ausbildungsinstitution ausweist.
-2
+###### Art. 25 Physiotherapeut \*
 
-Der Logopäde ist befugt, Patienten mit komplexen Sprach-, Sprech-, Stimm- oder
-Schluckstörungen unter Berücksichtigung des klinisch-medizinischen Zustandes
-abzuklären und zu behandeln sowie die Angehörigen zu beraten.
-Art. 23 3
-Medizinischer
-Masseur
+<sup>1</sup> Als Physiotherapeut wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Schule für Physiotherapie ausweist.
 
-1
+<sup>2</sup> Der Physiotherapeut führt nach ärztlicher Anordnung aktive und passive physikalische Heilanwendungen durch, die darauf ausgerichtet sind, gestörte Funktionen des Bewegungsapparates und des Nervensystems zu verbessern sowie Schmerzen und Entzündungen zu lindern.
 
-Als medizinischer Masseur wird zugelassen, wer sich über einen Abschluss an einer vom Departement anerkannten Ausbildungsinstitution ausweist.
-2
+###### Art. 26 \* Podologe (medizinische Fusspflege)
 
-Der medizinische Masseur führt nach ärztlicher Anordnung passive physikalische
-Therapien durch.
+<sup>1</sup> Als Podologe wird zugelassen, wer sich über eine dreijährige Ausbildung bei einem vom Berufsverband anerkannten Lehrmeister oder einer vom Departement anerkannten Ausbildungsstätte ausweist.
 
-1 Abgeändert (Abs. 2 und Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-2 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-3 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
+<sup>2</sup> Der Podologe behandelt Hühneraugen, Schwielen, Verhornungen und Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-7
+<sup>3</sup> Er bringt am Fuss Wund- und Druckverbände an und betreibt Fussmassage und Fussgymnastik.
 
-811.002
+<sup>4</sup> Er darf Fussstützen abgeben, die als Heilvorrichtungen registriert sind.
 
-Art. 24 1
-1
+###### Art. 27 Psychologe \*
 
-Zur Betätigung als Naturheilpraktiker wird zugelassen, wer eine der folgenden Voraussetzungen erfüllt:
-a) bestandene eidgenössische höhere Fachprüfung im Berufsfeld der Alternativmedizin;
-b) bestandene Prüfung der Schulprüfungs- und Anerkennungs-Kommission der
-Naturärztevereinigung der Schweiz;
-c) bestandene Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
-d) bestandene Prüfung beim Verein Schweizerische Homöopathie Prüfung;
-e) Registrierung beim Erfahrungsmedizinischen Register;
-f) anderes Qualitätslabel oder andere Prüfung von gesamtschweizerisch tätigen
-Institutionen oder Verbänden, soweit das Departement dieses bzw. diese anerkennt.
+<sup>1</sup> Als Psychologe wird zugelassen, wer sich ausweist über:
 
-Naturheilpraktiker
+- a) einen Studienabschluss in Psychologie als Hauptfach oder in einer entsprechenden Fächerverbindung an einer schweizerischen Universität;
+- b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
+- c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende Weiterbildung in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen.
 
-2
+<sup>2</sup> Der Psychologe ist zur psychologischen Beratung und zur psychodiagnostischen Beurteilung bei seelischen Krankheiten und seelischen Gesundheitsstörungen berechtigt.
 
-Der Naturheilpraktiker wendet jene Therapiemethode oder -methodengruppe an,
-über deren Registrierung oder bestandene Prüfung er sich bei der Erteilung der
-Bewilligung ausgewiesen hat. Dabei ist er berechtigt, phytotherapeutische und homöopathische Präparate anzuwenden, soweit sie nicht apothekenpflichtig sind.
-3
+<sup>3</sup> Der Bewilligungsinhaber ist verpflichtet, einen Arzt beizuziehen, wenn der Zustand des Patienten ärztliche Abklärung oder Behandlung erfordert.
 
-Den Naturheilpraktikern sind untersagt:
-a) chirurgische und geburtshilfliche Verrichtungen sowie die Behandlung von Geschlechtskrankheiten und übertragbaren Krankheiten;
-b) venöse Blutentnahmen und Injektionen;
-c) Manipulationen an der Wirbelsäule;
-d) Elektrotherapien.
-4
+###### Art. 28 Psychotherapeut \*
 
-Der Naturheilpraktiker verweist den Patienten an einen Arzt, wenn der Zustand des
-Patienten eine ärztliche Untersuchung oder Behandlung erfordert.
-5
+<sup>1</sup> Die Bewilligung zur psychotherapeutischen Tätigkeit wird Bewerbern ohne eidgenössisches Arztdiplom erteilt, wenn sie sich ausweisen über:
 
-Er führt seine Praxis in geeigneten und zweckmässig eingerichteten Räumen.
-Art. 24bis 2
+- a) einen Studienabschluss in Psychologie als Hauptfach oder einer entsprechenden Fächerverbindung an einer schweizerischen Universität. Das Departement kann in begründeten Fällen eine abweichende Grundausbildung anerkennen;
+- b) einen vom Departement anerkannten Ausweis einer integralen psychotherapeutischen Spezialausbildung;
+- c) eine in der Regel insgesamt zweijährige Praxis in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Personen.
 
-1
+<sup>2</sup> Das Departement ist befugt, die Zulassungserfordernisse zu konkretisieren.
 
-Als Osteopath wird zugelassen, wer den Ausweis der Schweizerischen Konferenz
-der kantonalen Gesundheitsdirektorinnen und -direktoren über die bestandene interkantonale Fachprüfung für Osteopathen besitzt.
-2
+<sup>3</sup> Der Psychotherapeut behandelt nach eigener Diagnose seelische Krankheiten und Verhaltensstörungen, bei denen Psychotherapie fachlich angezeigt ist.
 
-Der Osteopath behandelt nach eigener osteopathischer Diagnose mit Hilfe osteopathischer Techniken und Manipulationen Gewebezustände, die sich in Einschränkungen der Beweglichkeit und funktionellen Störungen des Organismus äussern.
+<sup>4</sup> Der Bewilligungsinhaber ist verpflichtet, einen Arzt beizuziehen, wenn der Zustand des Patienten ärztliche Abklärung oder Behandlung erfordert.
 
-1 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004. Abgeändert
-durch StKB vom 13. Mai 2008.
-2 Eingefügt durch StKB vom 13. Mai 2008.
+###### Art. 29 Rettungssanitäter \*
 
-Osteopath
+<sup>1</sup> Als Rettungssanitäter wird zugelassen, wer über eine vom SRK oder dem Interverband für Rettungswesen anerkannte Ausbildung als Rettungssanitäter oder Transporthelfer verfügt. \*
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+<sup>2</sup> Für den Rettungsdienst und die Tätigkeit des Rettungssanitäters sind die Richtlinien des Interverbandes für Rettungswesen massgeblich. Der verantwortliche Notarzt sorgt für die medizinische Qualität der Rettung und für die medizinischen Fortbildungsinhalte. Er hat bei der Delegation der Aufgaben und Kompetenzen die speziell erworbenen Kenntnisse des Rettungssanitäters zu berücksichtigen.
 
-811.002
+###### Art. 30 \* Zahnprothetiker / Zahntechniker
 
-8
+<sup>1</sup> Als Zahnprothetiker / Zahntechniker wird zugelassen, wer eine in der Schweiz anerkannte Ausbildung mit Diplom abgeschlossen hat.
 
-3
+<sup>2</sup> Der Zahnprothetiker ist berechtigt, selbstständig abnehmbaren Zahnersatz herzustellen und die dazu erforderlichen Zahnreinigungen, Abdrücke und Einpassungen vorzunehmen. Er darf die für die Berufsausübung gebräuchlichen, nicht rezeptpflichtigen Arzneimittel beziehen, anwenden und empfehlen. Er darf keine zahnärztlichen Eingriffe durchführen. Dies gilt namentlich für das Beschleifen von Zähnen sowie konservierende, orthodentische, chirurgische und parodontologische Behandlungen.
 
-Der Osteopath darf keine anderen Interventionen vornehmen, keine Arzneimittel
-verschreiben, abgeben oder verabreichen und keine radiologischen Verfahren anwenden.
-4
+<sup>3</sup> Der Zahntechniker betreibt ein zahntechnisches Laboratorium und führt technische Arbeiten aus, die ihm vom Zahnarzt zugewiesen werden. Verrichtungen an Patienten sind nur gestattet, wenn der behandelnde Zahnarzt diese durch schriftliche Erklärung bewilligt und die Verantwortung hiefür übernimmt.
 
-Er verweist den Patienten an einen Arzt, einen Zahnarzt oder einen Chiropraktor,
-wenn der Zustand eine ärztliche oder chiropraktische Untersuchung oder Behandlung erfordert.
-Art. 25 1
-Physiotherapeut
+# III. Übergangs- und Schlussbestimmungen
 
-1
+###### Art. 31 Bestehende Bewilligungen
 
-Als Physiotherapeut wird zugelassen, wer sich über ein Diplom einer vom Departement anerkannten Schule für Physiotherapie ausweist.
-2
+<sup>1</sup> Eine in diesem Beschluss erwähnte Tätigkeit, welche sich auf eine vor Inkrafttreten dieses Beschlusses erteilte Bewilligung stützt, wird weiterhin im Rahmen der erteilten Bewilligung gestattet.
 
-Der Physiotherapeut führt nach ärztlicher Anordnung aktive und passive physikalische Heilanwendungen durch, die darauf ausgerichtet sind, gestörte Funktionen des
-Bewegungsapparates und des Nervensystems zu verbessern sowie Schmerzen
-und Entzündungen zu lindern.
-Art. 26 2
-1
+###### Art. 32 \* …
 
-Als Podologe wird zugelassen, wer sich über eine dreijährige Ausbildung bei einem vom Berufsverband anerkannten Lehrmeister oder einer
-vom Departement anerkannten Ausbildungsstätte ausweist.
+###### Art. 33 \* …
 
-Podologe (medizinische Fusspflege)
+###### Art. 34 Inkrafttreten
 
-2
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Der Podologe behandelt Hühneraugen, Schwielen, Verhornungen und Warzen an
-den Füssen sowie verformte oder eingewachsene Zehennägel.
-3
+cGS -
 
-Er bringt am Fuss Wund- und Druckverbände an und betreibt Fussmassage und
-Fussgymnastik.
-4
+# Änderungstabelle – Nach Beschluss
 
-Er darf Fussstützen abgeben, die als Heilvorrichtungen registriert sind.
-Art. 27 3
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 27.06.2000 | 27.06.2000 | Erlass | Erstfassung | - |
+| 16.08.2004 | 16.08.2004 | Erlasstitel | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 2 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 5 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 6 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 7 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 9 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 13 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 14 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 15 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 16 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 17 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 18 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 19 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 19 Abs. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 20 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 21 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 21 Abs. 2 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 22 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 23 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 24 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 25 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 26 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 27 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 28 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 29 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 29 Abs. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 30 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 32 | aufgehoben | - |
+| 16.08.2004 | 16.08.2004 | Art. 33 | aufgehoben | - |
+| 13.05.2008 | 13.05.2008 | Art. 6<sup>bis</sup> | eingefügt | - |
+| 13.05.2008 | 13.05.2008 | Art. 7 | geändert | - |
+| 13.05.2008 | 13.05.2008 | Art. 14 Abs. 1 | geändert | - |
+| 13.05.2008 | 13.05.2008 | Art. 14 Abs. 3 | geändert | - |
+| 13.05.2008 | 13.05.2008 | Art. 24 | geändert | - |
+| 13.05.2008 | 13.05.2008 | Art. 24<sup>bis</sup> | eingefügt | - |
+| 16.12.2008 | 01.01.2009 | Art. 15 Abs. 2, c) | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 16 Abs. 3 | eingefügt | - |
+| 16.12.2008 | 01.01.2009 | Art. 20 Abs. 6 | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 24 Abs. 2 | geändert | - |
 
-Psychologe
+# Änderungstabelle – Nach Artikel
 
-1
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 27.06.2000 | 27.06.2000 | Erstfassung | - |
+| Erlasstitel | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 2 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 5 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 6 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 6<sup>bis</sup> | 13.05.2008 | 13.05.2008 | eingefügt | - |
+| Art. 7 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 7 | 13.05.2008 | 13.05.2008 | geändert | - |
+| Art. 9 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 13 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 14 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 14 Abs. 1 | 13.05.2008 | 13.05.2008 | geändert | - |
+| Art. 14 Abs. 3 | 13.05.2008 | 13.05.2008 | geändert | - |
+| Art. 15 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 15 Abs. 2, c) | 16.12.2008 | 01.01.2009 | aufgehoben | - |
+| Art. 16 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 16 Abs. 3 | 16.12.2008 | 01.01.2009 | eingefügt | - |
+| Art. 17 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 18 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 19 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 19 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 20 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 20 Abs. 6 | 16.12.2008 | 01.01.2009 | aufgehoben | - |
+| Art. 21 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 21 Abs. 2 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 22 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 23 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 24 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 24 | 13.05.2008 | 13.05.2008 | geändert | - |
+| Art. 24 Abs. 2 | 16.12.2008 | 01.01.2009 | geändert | - |
+| Art. 24<sup>bis</sup> | 13.05.2008 | 13.05.2008 | eingefügt | - |
+| Art. 25 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 26 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 27 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 28 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 29 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 29 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 30 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 32 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
+| Art. 33 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
 
-Als Psychologe wird zugelassen, wer sich ausweist über:
-a) einen Studienabschluss in Psychologie als Hauptfach oder in einer entsprechenden Fächerverbindung an einer schweizerischen Universität;
-b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
-c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende Weiterbildung in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen.
-
-1 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-2 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-3 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-9
-
-811.002
-
-2
-
-Der Psychologe ist zur psychologischen Beratung und zur psychodiagnostischen
-Beurteilung bei seelischen Krankheiten und seelischen Gesundheitsstörungen berechtigt.
-3
-
-Der Bewilligungsinhaber ist verpflichtet, einen Arzt beizuziehen, wenn der Zustand
-des Patienten ärztliche Abklärung oder Behandlung erfordert.
-Art. 28 1
-1
-
-Die Bewilligung zur psychotherapeutischen Tätigkeit wird Bewerbern ohne eidgenössisches Arztdiplom erteilt, wenn sie sich ausweisen über:
-a) einen Studienabschluss in Psychologie als Hauptfach oder einer entsprechenden Fächerverbindung an einer schweizerischen Universität. Das Departement
-kann in begründeten Fällen eine abweichende Grundausbildung anerkennen;
-b) einen vom Departement anerkannten Ausweis einer integralen psychotherapeutischen Spezialausbildung;
-c) eine in der Regel insgesamt zweijährige Praxis in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Personen.
-
-Psychotherapeut
-
-2
-
-Das Departement ist befugt, die Zulassungserfordernisse zu konkretisieren.
-
-3
-
-Der Psychotherapeut behandelt nach eigener Diagnose seelische Krankheiten und
-Verhaltensstörungen, bei denen Psychotherapie fachlich angezeigt ist.
-4
-
-Der Bewilligungsinhaber ist verpflichtet, einen Arzt beizuziehen, wenn der Zustand
-des Patienten ärztliche Abklärung oder Behandlung erfordert.
-Art. 29 2
-1
-
-Als Rettungssanitäter wird zugelassen, wer über eine vom SRK oder dem Interverband für Rettungswesen anerkannte Ausbildung als Rettungssanitäter oder Transporthelfer verfügt.
-
-Rettungssanitäter
-
-2
-
-Für den Rettungsdienst und die Tätigkeit des Rettungssanitäters sind die Richtlinien des Interverbandes für Rettungswesen massgeblich. Der verantwortliche Notarzt sorgt für die medizinische Qualität der Rettung und für die medizinischen Fortbildungsinhalte. Er hat bei der Delegation der Aufgaben und Kompetenzen die
-speziell erworbenen Kenntnisse des Rettungssanitäters zu berücksichtigen.
-Art. 30 3
-1
-
-Als Zahnprothetiker/Zahntechniker wird zugelassen, wer eine in der Schweiz anerkannte Ausbildung mit Diplom abgeschlossen hat.
-
-1 Abgeändert (Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-2 Abgeändert (Abs. 1 und Marginalie) und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-3 Abgeändert und aufgehoben (Überschrift) durch StKB vom 16. August 2004.
-
-Zahnprothetiker/Zahntechniker
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-811.002
-
-10
-
-2
-
-Der Zahnprothetiker ist berechtigt, selbstständig abnehmbaren Zahnersatz herzustellen und die dazu erforderlichen Zahnreinigungen, Abdrücke und Einpassungen
-vorzunehmen. Er darf die für die Berufsausübung gebräuchlichen, nicht rezeptpflichtigen Arzneimittel beziehen, anwenden und empfehlen. Er darf keine zahnärztlichen
-Eingriffe durchführen. Dies gilt namentlich für das Beschleifen von Zähnen sowie
-konservierende, orthodentische, chirurgische und parodontologische Behandlungen.
-3
-
-Der Zahntechniker betreibt ein zahntechnisches Laboratorium und führt technische
-Arbeiten aus, die ihm vom Zahnarzt zugewiesen werden. Verrichtungen an Patienten sind nur gestattet, wenn der behandelnde Zahnarzt diese durch schriftliche Erklärung bewilligt und die Verantwortung hiefür übernimmt.
-III. Übergangs- und Schlussbestimmungen
-Art. 31
-Bestehende Bewilligungen
-
-Eine in diesem Beschluss erwähnte Tätigkeit, welche sich auf eine vor Inkrafttreten
-dieses Beschlusses erteilte Bewilligung stützt, wird weiterhin im Rahmen der erteilten Bewilligung gestattet.
-Art. 32 - Art. 33 1
-Art. 34
-
-Inkrafttreten
-
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
-
-1 Aufgehoben durch StKB vom 16. August 2004.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter
