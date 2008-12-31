@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/110467/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110477/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -411,9 +411,10 @@ verschweigt.
 4 Anstiftung und Gehilfenschaft sind strafbar.
 
 VII. Rechtspflege
-Art. 28
-Die Verfügungen unterliegen der Beschwerde gemäss den Bestimmungen des
-Verwaltungsrechtspflegegesetzes.
+Art. 28 [Fassung vom 10. 4. 2008]
+Gegen Verfügungen einer Direktion oder der Staatskanzlei kann Einsprache erhoben werden. Im Übrigen
+richtet sich der Rechtsschutz nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 VIII. Übergangs- und Schlussbestimmungen
 Art. 29
 Änderung von bestehenden Erlassen und Staatsbeitragsverhältnissen
@@ -434,7 +435,7 @@ Die Präsidentin: Zbinden
 Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 746 vom 9. März 1994:
 Inkraftsetzung auf den 1. Juni 1994.
-Anhang I [ [Fassung vom 22. 11. 2005]]
+Anhang I [ [Fassung vom 4. 6. 2008]]
 (Artikel 18, Absatz 1)
 BSG Nummer
 
@@ -882,22 +883,6 @@ Regionalplanung, Erschliessung usw.)
 Baugesetz vom 9. 6. 85
 Art. 138–140 (Beiträge an die Kosten der Ortsund Regionalplanung, Erschliessung usw.)
 
-732.11
-
-Gesetz vom 2. 6. 64 über den Bau und Unterhalt
-der Strassen
-Art. 39 (Beiträge an die Neuanlage und den
-Ausbau von Gemeindestrassen)
-Art. 46 (Beiträge an den Unterhalt von
-Gemeindestrassen)
-Art. 47 (Beiträge an den Winterdienst)
-
-732.123.42
-
-Strassenfinanzierungsdekret vom 12. 2. 85
-Art. 11–16 (Beiträge nach Art. 39, 46, 47 Abs. 8
-SBG)
-
 741.1
 
 Energiegesetz vom 14. 5. 81
@@ -940,10 +925,10 @@ Art. 23–25 (Beiträge an die Schiffahrt)
 811.01
 
 Gesundheitsgesetz vom 2. 12. 84
-
 Art. 42–44 (Beiträge an die Kosten für die
 Gesundheitspolizei und Verwaltung sowie für die
 öffentliche Gesundheitspflege)
+
 812.11
 
 Gesetz vom 2. 12. 73 über Spitäler und Schulen
@@ -1102,9 +1087,9 @@ Massnahmen)
 854.13
 
 Dekret vom 10. 11. 80 (Dekret II)
+
 Art. 1/4 (Beiträge an die Kosten zur Verbesserung
 der Wohnverhältnisse)
-
 854.14
 
 Dekret vom 11. 11. 80 (Dekret III)
@@ -1165,12 +1150,12 @@ behinderte Kinder)
 
 Dekret vom 7. 11. 74 über den
 Naturschadenfonds
-
 Art. 1 ff. (Beiträge an die durch Naturereignisse
 verursachten Schäden an Grundstücken und an
 die Kosten von Massnahmen zur Abwendung
 drohender Elementarschäden und Beteiligungen
 an Hilfsaktionen)
+
 875.1
 
 Gesetz vom 6. 7. 52 über die Wehrdienste
@@ -1188,6 +1173,7 @@ die Wehrdienste)
 
 Gesetz vom 12. 12. 71 über die Förderung der
 Wirtschaft
+
 Art. 1 ff. (Vergünstigungen im Zusammenhang mit
 Grundstückgeschäften, Beiträge und Darlehen für
 Strukturverbesserungen und Innovationen, zur
@@ -1195,7 +1181,6 @@ Erleichterung von Geschäftsübernahmen,
 Firmengründungen und
 Unternehmensansiedlungen usw., Garantien für
 Bürgschaftsverluste)
-
 901.21
 
 Dekret vom 15. 9. 71 über die Organisation der
@@ -1257,9 +1242,9 @@ Art. 10 (Beiträge an landwirtschaftliche
 Hochbauten)
 Art. 10a (Beiträge an einzelbetriebliche
 Massnahmen)
+
 Art. 11 (Beiträge an Wasserversorgungen)
 Art. 12 (Beiträge an Wiederaufbaukosten)
-
 914.1
 
 EG vom 8. 12. 63 zum BG vom 23. 3. 62 über
@@ -1313,10 +1298,10 @@ Kleinviehzucht)
 916.61
 
 Viehversicherungsgesetz vom 5. 2. 74
-
 Art. 22 (Beiträge an die freiwillige Versicherung,
 Beiträge an Versicherungskassen,
 Betriebsbeiträge an die Ziegenversicherung)
+
 917.14
 
 Gesetz vom 10. 11. 83 über Familienzulagen in
@@ -1401,6 +1386,7 @@ Angebotes)
 
 Gesetz vom 12. 2. 90 über die Förderung des
 Tourismus
+
 Art. 3 ff. (Beiträge an
 
 –
@@ -1444,3 +1430,7 @@ BAG 04–71, in Kraft am 1. 1. 2005
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+4.6.2008 G
+Strassengesetz, BAG 08–131 (Art. 96), in Kraft am 1. 1. 2009
