@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101566/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -434,8 +434,9 @@ Rechtsmittel
 Feuerschutzauflagen (Art. 6) sind im Rahmen des entsprechenden Bewilligungsverfahrens anfechtbar.
 Art. 37
 2. gegen Massnahmen
-1 Verfügungen gestützt auf Artikel 7 Absatz 3 können mit Verwaltungsbeschwerde angefochten werden
+1 Verfügungen gestützt auf Artikel 7 Absatz 3 können mit Beschwerde [Fassung vom 29. 10. 2008]
 
+angefochten werden
 a
 
 bei der Volkswirtschaftsdirektion, wenn die Gebäudeversicherung verfügt hat, und
@@ -444,10 +445,9 @@ b
 
 bei der Regierungsstatthalterin oder dem Regierungsstatthalter, wenn die Gemeinde verfügt hat.
 
-2 Im übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes [BSG
+2 Im übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
 
-155.21].
-
+Verwaltungsrechtspflege (VRPG [BSG 155.21]) [Fassung vom 29. 10. 2008] .
 Art. 38
 Gebühren
 Die zuständigen Behörden können für den Vollzug des Feuerschutzes kostendeckende Gebühren
@@ -482,8 +482,8 @@ Regierungsstatthalter.
 2 Die Aufsichtsbehörde kann Kaminfegerinnen oder Kaminfeger bei wiederholten Amtspflichtverletzungen
 
 verwarnen oder ins Provisorium versetzen. Bei groben Amtspflichtverletzungen kann sie die vorzeitige
-Entlassung verfügen.
 
+Entlassung verfügen.
 Art. 42
 Rechtspflege
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage hin vermögensrechtliche
@@ -491,10 +491,8 @@ Rechtspflege
 Streitigkeiten zwischen Hauseigentümerin oder Hauseigentümer und Kaminfegerin oder Kaminfeger.
 2 In den übrigen Streitigkeiten trifft die Regierungsstatthalterin oder der Regierungsstatthalter eine
 
-Verfügung. Diese unterliegt der Verwaltungsbeschwerde an die Volkswirtschaftsdirektion.
-3 Im übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes [BSG
-
-155.21].
+Verfügung. Diese unterliegt der Beschwerde [Fassung vom 29. 10. 2008] an die Volkswirtschaftsdirektion.
+3 Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG [Fassung vom 29. 10. 2008] .
 
 4. Schadenbekämpfung
 Art. 43
@@ -518,20 +516,18 @@ Tunneln. [Eingefügt am 25. 3. 2002]
 Leistungsvereinbarung zu regeln. [Eingefügt am 25. 3. 2002]
 Art. 45
 Rechtspflege
-1 Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter gemäss Artikel 43 Absatz 2
+1 Gegen Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter gemäss Artikel 43 Absatz
 
-unterliegen der Verwaltungsbeschwerde an den Regierungsrat; dieser entscheidet endgültig.
+2 kann beim Regierungsrat Beschwerde geführt werden. [Fassung vom 10. 4. 2008]
 2 Verfügungen der Gemeinde betreffend Feuerwehrdienstpflicht [Fassung vom 25. 3. 2002] ,
 
-Pflichtersatzabgabe, Einforderung von Einsatzkosten und Löschbeitrag unterliegen der
-Verwaltungsbeschwerde an die Regierungsstatthalterin oder den Regierungsstatthalter.
+Pflichtersatzabgabe, Einforderung von Einsatzkosten und Löschbeitrag unterliegen der Beschwerde
+[Fassung vom 29. 10. 2008] an die Regierungsstatthalterin oder den Regierungsstatthalter.
 3 Verfügungen, welche die Gebäudeversicherung im Rahmen von Aufgaben erlässt, die ihr gestützt auf
 
-Artikel 44 Absatz 3 übertragen worden sind, unterliegen der Verwaltungsbeschwerde an die sachlich
-zuständige Direktion. [Fassung vom 25. 3. 2002]
-4 Im übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes [BSG
-
-155.21]. [Entspricht dem bisherigen Absatz 3]
+Artikel 44 Absatz 3 übertragen worden sind, unterliegen der Beschwerde [Fassung vom 29. 10. 2008] an die
+sachlich zuständige Direktion. [Fassung vom 25. 3. 2002]
+4 Im übrigen richtet sich das Verfahren nach den Vorschriften des VRPG [Fassung vom 29. 10. 2008] .
 
 5. Ausführungsbestimmungen
 Art. 46
@@ -623,3 +619,7 @@ BAG 02–67, in Kraft am 1. 1. 2003
 Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BAG 04–100 (Art. 82), in Kraft am 1. 1. 2005
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
