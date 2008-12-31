@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/122736/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Nachwahl anzuordnen.20
 leitung die Wahlakten. Der Rat erwahrt die Ergebnisse der Wahlen auf der Wahlakten
 Grund des Berichts und Antrages des Regierungsrates.
 2 Mitglieder, deren Wahl angefochten ist, treten bei der Behandlung des Rekurses in den Ausstand.
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 1
 
@@ -138,7 +138,7 @@ Geschäftsleitung oder einer Kommission strafrechtlich nicht verfolgt
 werden. Der Kantonsrat kann indessen die Immunität im Verfahren
 gemäss § 37 aufheben.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 3
 
@@ -158,9 +158,9 @@ Verhandlungsgegenstände
 
 § 12.20 Verhandlungsgegenstände des Kantonsrates sind:
 a. Wahlen, die ihm gemäss Verfassung und Gesetz zustehen,
-b.32 Berichte und Anträge des Regierungsrates, des Kassationsgerichts,
+b.39 Berichte und Anträge des Regierungsrates, des Kassationsgerichts,
 des Obergerichts, des Sozialversicherungsgerichts, des Verwaltungsgerichts, des Landwirtschaftsgerichts, der von der Verfassung anerkannten kantonalen kirchlichen Körperschaften, der
-von der Verfassung anerkannten jüdischen Gemeinden, der Ombudsperson sowie der Organe der antragsberechtigten selbstständigen Anstalten,
+von der Verfassung anerkannten jüdischen Gemeinden, der Ombudsperson, der Finanzkontrolle sowie der Organe der antragsberechtigten selbstständigen Anstalten,
 c.25 Erwahrung des Ergebnisses der Kantonsratswahl,
 d. Volksinitiativen, Einzelinitiativen und Behördeninitiativen,
 e. Parlamentarische Vorstösse (Motionen und Postulate, Parlamentarische Initiativen und Interpellationen),
@@ -222,7 +222,7 @@ sammen mit seinem Bericht und Antrag.
 2 Eine Erstreckung dieser Frist um höchstens ein Jahr ist auf Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen. Das Gesuch ist drei Monate vor Ablauf der
 Frist einzureichen.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 5
 
@@ -316,7 +316,7 @@ Bericht abweichende Stellungnahme abgeben. Das Verfahren ist damit beendet.20
 5 Lehnt der Kantonsrat den Antrag ab, bleibt der Regierungsrat zur
 Berichterstattung verpflichtet. Nach der Ablehnung steht dem Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.20
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 7
 
@@ -410,7 +410,7 @@ innert 50 Tagen nach dem Beschluss über die vorläufige Unterstützung
 durch den Kantonsrat oder nach Einreichung des Begehrens des
 Regierungsrates.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 9
 
@@ -502,7 +502,7 @@ d. im Einvernehmen mit dem für die Dienstaufsicht zuständigen
 Organ in der Verwaltung Besichtigungen vornehmen,
 e.20 Sachverständige zu Befragungen beiziehen oder bei ihnen Gutachten in Auftrag geben sowie Augenscheine vornehmen,
 f.20 Vertretungen interessierter Kreise anhören,
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 11
 
@@ -589,7 +589,7 @@ des § 34 i dieses Gesetzes nach den Bestimmungen der Zivilprozessordnung8.
 forderlich, dass die Mitglieder des Regierungsrates und die Personen
 aus der Verwaltung vom Amtsgeheimnis entbunden werden. Aktenherausgabe und Aussagen können nicht mit dem Hinweis auf das
 Amtsgeheimnis verweigert werden.
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 13
 
@@ -671,7 +671,7 @@ Kassationsgericht, dem Obergericht, dem Sozialversicherungsgericht,
 dem Verwaltungsgericht oder der Ombudsperson zur Last gelegten
 Verletzung von Verfassung, Gesetzen oder Amtspflichten eine Ermahnung beantragen will.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 15
 
@@ -761,7 +761,7 @@ Kommission erstattet der Geschäftsleitung über das Ergebnis ihrer
 Untersuchung Bericht.
 5 Sie kann zur Behandlung aller dem Rat vorliegenden Geschäfte
 Antrag stellen.
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 17
 
@@ -836,15 +836,15 @@ Indikatoren eines Leistungsgruppenbudgets orientiert der Regierungsrat oder die 
 administrativ unterstellt sind.
 5 Der Kantonsrat kann das Präsidium und die Mitglieder der ständigen Kommissionen im Laufe der Amtsdauer aus wichtigen Gründen
 absetzen.
-§ 49 a.36 1 Die Finanzkommission überwacht die Haushaltsfüh- Finanzrung der staatlichen Verwaltung und der Justizverwaltung nach Mass- kommission
-gabe des Gesetzes über Controlling und Rechnungslegung. Sie prüft in
+§ 49 a. 1 Die Finanzkommission überwacht die Haushaltsführung Finanzder staatlichen Verwaltung und der Justizverwaltung nach Massgabe kommission
+des Gesetzes über Controlling und Rechnungslegung. Sie prüft in
 Koordination mit den zuständigen Kommissionen die Auswirkungen
-der mittelfristigen Planung, Budget, Nachtragskredite, Jahresrechnung
-und konsolidierte Rechnung, die Vorlage zur Festsetzung des Staatssteuerfusses sowie weitere ihr zugewiesene Geschäfte.
+der mittelfristigen Planung, das Budget, die Nachtragskredite, die Jahresrechnung und konsolidierte Rechnung, die Vorlage zur Festsetzung
+des Staatssteuerfusses, den Tätigkeitsbericht der Finanzkontrolle sowie
+weitere ihr zugewiesene Geschäfte.39
 2 Jede Kommission, die ein Geschäft mit erheblichen finanziellen
 Auswirkungen oder ein Globalbudget berät, informiert die Finanzkommission über das Ergebnis ihrer Beratungen.
-
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 19
 
@@ -938,7 +938,7 @@ ihrer Tätigkeit. Dieser setzt sich zusammen aus einem Grundbetrag
 und einem Zuschlag für jedes Fraktionsmitglied.
 2 Der Rat setzt die Entschädigung fest6.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 21
 
@@ -989,7 +989,6 @@ LS 101.
 8 LS 271.
 9 LS 321.
 10 LS 611.
-11 SR 101.
 2
 
 22
@@ -998,10 +997,11 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
-12
+11
 
+SR 101.
 SR 311.0.
-Text siehe OS 48, 158.
+13 Text siehe OS 48, 158.
 14 In Kraft seit 1. Oktober 1981 (OS 48, 181).
 15 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli
 1992 (OS 52, 159).
@@ -1041,9 +1041,9 @@ Kraft seit 1. April 2008.
 seit 1. April 2008.
 35 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-13
+12
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 23
 
@@ -1058,5 +1058,7 @@ Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
 317).
 38 Aufgehoben durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
+39 Fassung gemäss Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl
+2007, 2325). In Kraft seit 1. Januar 2009.
 
 24
